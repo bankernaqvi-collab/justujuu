@@ -47,6 +47,9 @@ shutil.rmtree(PUB, ignore_errors=True)  # only the generated site folder is repl
 os.makedirs(os.path.join(PUB, 'assets')); os.makedirs(os.path.join(PUB, 'data')); os.makedirs(os.path.join(PUB, 'mcqs'))
 urls = []
 
+from urllib.parse import quote
+UR_MOTTO = 'امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت سہولت'
+UR_TEXT = quote(''.join(sorted(set('جستجو' + UR_MOTTO.replace(' ', '')))))
 LOGO = '''<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>'''
 
 def page(path, title, desc, body, active='', urdu=False, head_extra=''):
@@ -57,7 +60,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
         urls.append(canon)
     fonts = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap'
     ur_font = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">' if urdu else
-               '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%AC%D8%B3%D8%AA%D9%88">')
+               '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=' + UR_TEXT + '">')
     def nav(href, label, key, ext=False):
         cur = ' aria-current="page"' if key == active else ''
         tgt = ' target="_blank" rel="noopener"' if ext else ''
@@ -97,7 +100,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 {body}
 </main>
 <footer class="band"><div class="wrap">
-<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">Free education for everyone<br><span lang="ur">تعلیم سب کے لیے، بالکل مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">Free facilitation for exams, jobs and professional tests<br><span lang="ur">امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت سہولت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
 <div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
@@ -116,7 +119,7 @@ def write(path, content):
 def yt_band(compact=False):
     return f'''<section class="band soft"><div class="wrap yt">
 <div><h2>Watch lectures on JUSTUJU <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
-<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>free education for everyone</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>free facilitation for every exam, job test and professional test</b>. Watch the explanation, then practise the MCQs on this site.</p>
 <div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Open channel</a></div></div>
 <button type="button" class="ytbox" data-list="{YT_LIST}" aria-label="Play the latest videos from JUSTUJU"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
 </div></section>'''
@@ -218,7 +221,7 @@ def exam_card(ex, root=''):
 exams_teaser = ''.join(exam_card(x) for x in EXAMS)
 
 home = f'''<section class="band hero"><div class="wrap">
-<div><p class="motto">Free education for everyone<span lang="ur">تعلیم سب کے لیے، بالکل مفت</span></p>
+<div><p class="motto">Free facilitation for exams, jobs and professional tests<span lang="ur">امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت سہولت</span></p>
 <h1>Free MCQs for PPSC, PMS and CSS</h1>
 <p class="lead">MCQs with answers and study notes in {len(data)} subjects. Practise topic by topic, take mock tests with topic-wise analysis, and track your results. No fees, ever.</p>
 <div class="btns"><a class="btn red" href="mcqs.html">Start practising</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Watch on YouTube</a></div></div>
@@ -467,7 +470,7 @@ def law_live(sj):
     rows = ''.join(f'<div class="topic"><a class="t" href="{t["npath"] or t["path"]}">Chapter {t["chapter"]}: {e(t["name"])}</a>' + (f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["npath"]}">Notes</a>' if t["npath"] else '') + f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}">MCQs</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}#testmount">Test</a></div>' for t in sj['topics'])
     return f'<section class="band"><div class="wrap"><span class="badge ok">Now live</span><h2>{e(sj["name"])}</h2><p class="note">Six chapters of notes with examples, and MCQs for each chapter. Start with the notes, then test yourself.</p>{rows}<div class="btns" style="margin-top:16px"><a class="btn red" href="mcqs/{sj["slug"]}.html#testmount">Mixed test from all chapters</a></div></div></section>'
 write('law.html', page('law.html', 'Law for CSS and PMS: Free Modules | Justujuu', 'Free law modules for the CSS and PMS law papers: Constitutional Law notes and MCQs now live; Criminal, International, Muslim and Mercantile Law coming soon.',
-  f'''<section class="band pagehead"><div class="wrap"><h1>Law for CSS and PMS</h1><p>Free study modules for the law papers of CSS and PMS: notes, MCQs and tests for each subject, with lectures on our YouTube channel. Free education for everyone, law included.</p>
+  f'''<section class="band pagehead"><div class="wrap"><h1>Law for CSS and PMS</h1><p>Free study modules for the law papers of CSS and PMS: notes, MCQs and tests for each subject, with lectures on our YouTube channel. All free, law included.</p>
 <div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe to hear when new modules go live</a><a class="btn ghost" href="css.html">CSS at a glance</a></div></div></section>
 {"".join(law_live(x) for x in live)}
 <section class="band soft"><div class="wrap"><h2>Coming soon</h2><p class="note">These modules are being prepared and will be added one by one.</p><div class="grid">{lawcards}</div></div></section>
@@ -521,7 +524,7 @@ write('css.html', page('css.html', 'CSS Examination at a Glance: Eligibility, MP
 # ---------- about, privacy, 404 ----------
 write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the free MCQ practice website of the JUSTUJU YouTube channel.',
   f'''<section class="band pagehead"><div class="wrap"><h1>About Justujuu</h1><p><span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif">جستجو</span> means "the search" or "the quest". It is the companion website of the JUSTUJU YouTube channel.</p></div></section>
-<section class="band"><div class="wrap prose"><h2>Our mission: free education for everyone</h2><p>Good preparation should not depend on money. Every MCQ, study note, mock test and video on Justujuu and our YouTube channel is free, and always will be.</p><h2>What we do</h2><p>Justujuu gives students preparing for CSS, PMS, PPSC, FPSC and other competitive exams a free place to practise. Every MCQ has its answer, every topic can be taken as a timed test, and students with a free account can save their results and track their progress.</p>
+<section class="band"><div class="wrap prose"><h2>Our mission: free facilitation for exams, jobs and professional tests</h2><p>Good preparation should not depend on money. Every MCQ, study note, mock test and video on Justujuu and our YouTube channel is free, and always will be.</p><h2>What we do</h2><p>Justujuu gives students preparing for CSS, PMS, PPSC, FPSC and other competitive exams a free place to practise. Every MCQ has its answer, every topic can be taken as a timed test, and students with a free account can save their results and track their progress.</p>
 <h2>What's coming</h2><p>We will keep adding more MCQs, exam guides, job and scholarship updates, e-magazines and e-books.</p>
 <h2>Contact</h2><p>For questions, suggestions or to report a wrong answer, message us through our YouTube channel.</p><a class="btn red" href="{YT}" target="_blank" rel="noopener">JUSTUJU on YouTube</a></div></section>''', 'about'))
 write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Justujuu handles your account and test data.',

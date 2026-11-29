@@ -18,7 +18,7 @@ Free MCQ practice site for PMS, PPSC and CSS students in Pakistan. Companion to 
 - `firestore.rules`: database rules to paste into Firebase.
 
 ## Owner's content rules
-- Motto, shown on home hero, YouTube band, footer, About: "Free education for everyone · تعلیم سب کے لیے، بالکل مفت".
+- Motto, shown on home hero, YouTube band, footer, About: "Free facilitation for exams, jobs and professional tests · امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت سہولت". The site is facilitation (free resources), not "education"; it will grow beyond PPSC/CSS to GAT, LAT, MDCAT, job and professional tests.
 - Do not show MCQ counts on the site (no "300 MCQs", no totals). Official exam formats ("100 MCQs, 90 minutes") are fine.
 - No "Practice Set" names and no 1–50 set buttons.
 - Every test ends with a topic-wise (or syllabus-wise) analysis.
