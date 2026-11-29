@@ -1,0 +1,582 @@
+"""Build the Justujuu static site from mcqs.json.
+Usage: python3 build.py <mcqs.json> <src dir> <out project dir>
+"""
+import json, re, sys, os, shutil, html, random
+
+SRC_JSON, NOTES_JSON, SRC, OUT = sys.argv[1:5]
+PAST = json.load(open(sys.argv[5], encoding='utf-8')) if len(sys.argv) > 5 else []
+PUB = os.path.join(OUT, 'public')
+DOMAIN = 'https://justujuu.org'
+YT = 'https://www.youtube.com/@justuju601'
+YT_SUB = YT + '?sub_confirmation=1'
+YT_LIST = 'UU6ErSgx8nAHRRazR9GWM8ww'
+YEAR = '2026'
+e = lambda s: html.escape(str(s), quote=True)
+
+data = json.load(open(SRC_JSON, encoding='utf-8'))
+NOTES = json.load(open(NOTES_JSON, encoding='utf-8'))
+
+def slugify(s, n=60):
+    s = re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+    if len(s) > n:
+        s = s[:n].rsplit('-', 1)[0]
+    return s
+
+for sj in data:
+    sj['slug'] = slugify(sj['name'])
+    seen = set()
+    for t in sj['topics']:
+        s = slugify(t['name'])
+        while s in seen: s += '-2'
+        seen.add(s); t['slug'] = s
+    sj['count'] = sum(len(t['qs']) for t in sj['topics'])
+    sj['ur'] = sj['name'] == 'Urdu'
+    for t in sj['topics']:
+        t['path'] = f"mcqs/{sj['slug']}/{t['slug']}.html"
+        t['note'] = NOTES.get(f"{sj['name']}|{t['name']}")
+        t['npath'] = t['path'][:-5] + '-notes.html' if t['note'] else ''
+        plain = t.get('xl') or t['name'] == sj['name'] or t['name'].startswith('Mixed ')
+        t['title'] = f"{t['name']} MCQs" if plain or sj['name'] not in ('English', 'Urdu', 'Islamic Studies') else f"{sj['name']} MCQs: {t['name']}"
+NOTE_COUNT = sum(1 for s in data for t in s['topics'] if t['note'])
+TOPIC = {(s['name'], t['name']): (s, t) for s in data for t in s['topics']}
+TOTAL = sum(s['count'] for s in data)
+NTOP = sum(len(s['topics']) for s in data)
+fmt = lambda n: f'{n:,}'
+
+shutil.rmtree(PUB, ignore_errors=True)  # only the generated site folder is replaced
+os.makedirs(os.path.join(PUB, 'assets')); os.makedirs(os.path.join(PUB, 'data')); os.makedirs(os.path.join(PUB, 'mcqs'))
+urls = []
+
+LOGO = '''<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>'''
+
+def page(path, title, desc, body, active='', urdu=False, head_extra=''):
+    depth = path.count('/')
+    root = '/' if path == '404.html' else '../' * depth
+    canon = DOMAIN + '/' + ('' if path == 'index.html' else path[:-5])
+    if path not in ('login.html', 'account.html', '404.html'):
+        urls.append(canon)
+    fonts = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap'
+    ur_font = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">' if urdu else
+               '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%AC%D8%B3%D8%AA%D9%88">')
+    def nav(href, label, key, ext=False):
+        cur = ' aria-current="page"' if key == active else ''
+        tgt = ' target="_blank" rel="noopener"' if ext else ''
+        return f'<a href="{href}"{cur}{tgt}>{label}</a>'
+    navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
+                    nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'search.html', 'Search', 'search'),
+                    nav(YT, 'YouTube', 'yt', True)])
+    foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:6])
+    foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{canon}">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{canon}">
+<meta property="og:site_name" content="Justujuu">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{fonts}">
+{ur_font}
+<link rel="stylesheet" href="{root}assets/style.css">
+{head_extra}
+</head>
+<body data-root="{root}">
+<header class="top"><div class="wrap">
+<a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main">{navs}</nav><a class="cta" id="authLink" href="{root}login.html">Log in</a>
+</div></header>
+<main>
+{body}
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">Free education for everyone<br><span lang="ur">تعلیم سب کے لیے، بالکل مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+<div><h3>Subjects</h3>{foot_subj}</div>
+<div><h3>More subjects</h3>{foot_subj2}</div>
+<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
+<script src="{root}assets/firebase-config.js"></script>
+<script src="{root}assets/app.js"></script>
+</body>
+</html>
+'''
+
+def write(path, content):
+    full = os.path.join(PUB, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    open(full, 'w', encoding='utf-8').write(content)
+
+def yt_band(compact=False):
+    return f'''<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on JUSTUJU <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>free education for everyone</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Open channel</a></div></div>
+<button type="button" class="ytbox" data-list="{YT_LIST}" aria-label="Play the latest videos from JUSTUJU"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>'''
+
+def jsonblob(o):
+    return json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+
+# ---------- data files ----------
+for sj in data:
+    d = {'name': sj['name'], 'slug': sj['slug'], 'topics': [{'name': t['name'], 'slug': t['slug'], 'notes': bool(t['note']), 'qs': [[q['q'], q['o'], q['a']] + ([q['img']] if q.get('img') else []) for q in t['qs']]} for t in sj['topics']]}
+    open(os.path.join(PUB, 'data', sj['slug'] + '.json'), 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+
+# ---------- exams announced (syllabus covered on this site) ----------
+ALL = None
+def docs(sname): return [t['name'] for t in TOPIC_LIST(sname) if not t.get('xl')]
+def TOPIC_LIST(sname): return next(x for x in data if x['name'] == sname)['topics']
+def every(sname): return [(sname, t['name']) for t in TOPIC_LIST(sname)]
+CA, PS, BS, ES, FS, CS = 'Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Environment Studies', 'Food Sciences', 'Computer Science and Information Technology'
+EXAMS = [
+ {'slug': 'ppsc-junior-patrol-officer-2026', 'short': 'Junior Patrol Officer (JPO)', 'org': 'PPSC',
+  'title': 'PPSC Junior Patrol Officer (BS-11) 2026', 'badge': 'Applications open', 'closing': '07 December 2026',
+  'intro': 'PPSC has advertised 187 posts of Junior Patrol Officer (JPO), BS-11, for the Punjab Ring Road Authority (C&W Department). The written test is a General Ability paper on ten subjects, and all ten are covered on this site.',
+  'facts': [('Advertisement', 'No. 13/2026, case 07-RK/2026'), ('Posts', '187: Open merit 150, Women 28, Minority 9'), ('Scale', 'BS-11, contract for 3 years (extendable)'),
+            ('Qualification', 'Graduation from a recognised university'), ('Age', '22 to 25 years, no relaxation'), ('Domicile', 'Punjab'),
+            ('Written test', '100 MCQs, 100 marks, 90 minutes'), ('Last date to apply', '07 December 2026')],
+  'extra': '<h3>Physical standard</h3><ul><li>Height: 5 ft 7 in for men, 5 ft 2 in for women</li><li>Chest (men only): 33 × 34.5 inches</li><li>Eyesight: distant vision 6/9 in each eye, with or without glasses; near vision not less than J-1</li></ul><p>Posting: Lahore, Rawalpindi and other places as directed.</p>',
+  'full': 100, 'mins': 90,
+  'areas': [('General Knowledge', 10, every('General')),
+            ('Pakistan Studies', 10, every('Pakistan Studies') + [(CA, t) for t in ('Political Issues', 'Economic Issues', 'Social Issues', 'Regional Disparities', 'Water Scarcity')]),
+            ('Current Affairs', 10, [(CA, t) for t in docs(CA) if t not in ('Political Issues', 'Economic Issues', 'Social Issues', 'Regional Disparities', 'Water Scarcity')] + [(CA, 'Mixed Current Affairs')]),
+            ('Islamic Studies', 10, every('Islamic Studies')),
+            ('Geography', 10, every('Geography') + [(PS, 'Solar System, Galaxies and the Universe'), (PS, 'Natural Hazards, Disasters and Disaster Risk Management'), (PS, 'Minerals and Their Mining'), (ES, 'Ecosystem, Biodiversity, Climate Change, Water Cycle, Biosphere and Rock Types')]),
+            ('Basic Mathematics', 10, every('Basic Mathematics')),
+            ('English', 10, every('English')),
+            ('Urdu', 10, every('Urdu')),
+            ('Everyday Science', 10, every('Everyday Science') + [(PS, 'Energy Sources: Fossil Fuels, Renewables and Sustainable Use'), (PS, 'Basics of Physics and Chemistry: Atomic Structure, Bonding, Radiation, Laws and Principles'), (PS, 'Materials, Chemicals and Their Properties'),
+                                                                 (BS, 'The Human Body: Parts, Organs and Their Functions'), (BS, 'Common Diseases, Prevention, Vitamins and Vaccines'), (BS, 'Plant and Animal Life'), (FS, 'Human Food and Diet; Essential Compounds in Food')]),
+            ('Basic Computer Studies', 10, [(CS, 'Basic Computer Studies'), (CS, 'Computer Hardware and Software Fundamentals'), (CS, 'Data Processing; MS Word, MS Excel and MS PowerPoint'), (CS, 'Communication Technology: Networking, Email and Social Media'), (CS, 'Information Security and Privacy')])],
+  'note': 'Islamic Studies is replaced by General Knowledge for non-Muslim candidates.'},
+ {'slug': 'ppsc-junior-computer-operator-ctd-2026', 'short': 'Junior Computer Operator (CTD)', 'org': 'PPSC',
+  'title': 'PPSC Junior Computer Operator (BS-12), CTD Punjab Police 2026', 'badge': 'Applications open', 'closing': '07 December 2026',
+  'intro': 'PPSC has advertised 17 posts of Junior Computer Operator, BS-12, in the Counter Terrorism Department, Punjab Police. The written test is entirely MS Office and IT questions, covered by the Computer Science and IT section of this site.',
+  'facts': [('Advertisement', 'No. 13/2026, case 18-RH/2026'), ('Posts', '17: Open merit 3, Women 11, Special persons 2, Minority 1'), ('Scale', 'BS-12, contract for 3 years'),
+            ('Qualification', 'Intermediate (2nd division) with a 3-month MS Office diploma, or ICS (2nd division); English typing at 40 words per minute'),
+            ('Age', '18 to 25 years, upper limit 30 for men and 33 for women with general relaxation'), ('Domicile', 'All Punjab basis'),
+            ('Written test', '100 MCQs, 100 marks, 90 minutes'), ('Last date to apply', '07 December 2026')],
+  'extra': '<p>Only candidates who pass the written test are called for the English typing test and proficiency test. This site covers the written test only.</p>',
+  'full': 100, 'mins': 90,
+  'areas': [('MS Word, Excel and PowerPoint', 40, [(CS, 'Data Processing; MS Word, MS Excel and MS PowerPoint')]),
+            ('Computer basics', 25, [(CS, 'Basic Computer Studies'), (CS, 'Computer Hardware and Software Fundamentals')]),
+            ('Internet, networking and email', 15, [(CS, 'Communication Technology: Networking, Email and Social Media'), (CS, 'Telecommunication: Telephone, Mobile, Satellite, GPS and Fibre Optics')]),
+            ('Information security', 10, [(CS, 'Information Security and Privacy')]),
+            ('Latest IT and AI', 10, [(CS, 'Artificial Intelligence'), (CS, 'Latest Developments in Computer Science and IT, 2024–26')])],
+  'note': 'The syllabus in the advertisement says only "MS Office and IT related questions"; the split above is our practice guide, not an official breakdown.'},
+ {'slug': 'ppsc-pms-general-knowledge', 'short': 'PMS General Knowledge', 'org': 'PPSC',
+  'title': 'PPSC PMS: General Knowledge Paper', 'badge': 'Full syllabus covered', 'closing': '',
+  'intro': "The General Knowledge paper of PPSC's Provincial Management Service (PMS) exam covers sections (a) to (k) below. Every topic in this syllabus has its own MCQs and study notes on this site.",
+  'facts': [('Syllabus sections', '11, from (a) Current Affairs to (k) Islamic Studies'), ('Topics', '62'), ('Study notes', '62 topic notes'), ('Fee', 'Free, always')],
+  'extra': '', 'full': 100, 'mins': 100,
+  'areas': [], 'note': 'The mock spreads 100 questions across the sections in proportion to their number of topics. It is for practice; check the current paper pattern on the PPSC website.'},
+]
+pms_secs = ['Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Environment Studies', 'Food Sciences', CS, 'Basic Mathematics', 'General', 'English', 'Urdu', 'Islamic Studies']
+counts = [len(docs(x)) for x in pms_secs]; tot = sum(counts)
+alloc = [max(2, round(100 * c / tot)) for c in counts]; alloc[0] += 100 - sum(alloc)
+EXAMS[2]['areas'] = [(f"({'abcdefghijk'[i]}) {n if n != CS else 'Computer Science and IT'}", alloc[i], [(n, t) for t in docs(n)]) for i, n in enumerate(pms_secs)]
+rnd = random.Random(11)
+for ex in EXAMS:
+    tlist, tidx, areas = [], {}, []
+    for ai, (aname, n, keys) in enumerate(ex['areas']):
+        qs = []
+        for k in keys:
+            sj, t = TOPIC[k]
+            if k not in tidx: tidx[k] = len(tlist); tlist.append([t['name'], t['path'], t['npath']])
+            qs += [[q['q'], q['o'], q['a'], tidx[k]] for q in t['qs'] if not q.get('img')]
+        rnd.shuffle(qs)
+        areas.append({'name': aname, 'id': slugify(aname), 'n': n, 'qs': qs[:300]})
+    ex['pool'] = sum(len(a['qs']) for a in areas)
+    open(os.path.join(PUB, 'data', 'exam-' + ex['slug'] + '.json'), 'w', encoding='utf-8').write(json.dumps({'name': ex['title'], 'full': ex['full'], 'mins': ex['mins'], 'areas': areas, 'topics': tlist}, ensure_ascii=False, separators=(',', ':')))
+
+# ---------- home ----------
+import random
+random.seed(7)
+rows = ''
+for i in range(20):
+    a = random.randrange(4)
+    filled = i < 14
+    rows += f'<div class="row"><i>{i+1}</i>' + ''.join(
+        f'<span class="bub{" f" if filled and j == a else ""}" style="--d:{i}">{"ABCD"[j]}</span>' for j in range(4)) + '</div>'
+sheet = f'''<div class="sheet" role="img" aria-label="An answer sheet: {len(data)} subjects, {NTOP} topics, {NOTE_COUNT} study notes, free for everyone">
+<div class="sheet-head"><div class="box"><span>Subjects</span><b>{len(data)}</b></div><div class="box"><span>Topics</span><b>{NTOP}</b></div><div class="box"><span>Study notes</span><b>{NOTE_COUNT}</b></div><div class="box"><span>Fee</span><b>Free</b></div></div>
+<div class="rows">{rows}</div></div>'''
+
+cards = ''.join(f'''<a class="card" href="mcqs/{s["slug"]}.html"><span class="count">{len(s["topics"])} topic{"s" if len(s["topics"])>1 else ""}</span><h3>{e(s["name"])}</h3><p>{e("; ".join(t["name"] for t in s["topics"][:3]))}{"…" if len(s["topics"])>3 else ""}</p></a>''' for s in data)
+
+def exam_card(ex, root=''):
+    b = f'<span class="badge{"" if ex["closing"] else " ok"}">{e(ex["badge"])}</span>'
+    when = f'<p><b>Last date: {e(ex["closing"])}</b></p>' if ex['closing'] else ''
+    return f'<a class="card" href="{root}exams/{ex["slug"]}.html">{b}<h3>{e(ex["title"])}</h3>{when}<p>Syllabus-wise MCQs, notes and a {ex["full"]}-question mock test with topic-wise analysis.</p></a>'
+exams_teaser = ''.join(exam_card(x) for x in EXAMS)
+
+home = f'''<section class="band hero"><div class="wrap">
+<div><p class="motto">Free education for everyone<span lang="ur">تعلیم سب کے لیے، بالکل مفت</span></p>
+<h1>Free MCQs for PPSC, PMS and CSS</h1>
+<p class="lead">MCQs with answers and study notes in {len(data)} subjects. Practise topic by topic, take mock tests with topic-wise analysis, and track your results. No fees, ever.</p>
+<div class="btns"><a class="btn red" href="mcqs.html">Start practising</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Watch on YouTube</a></div></div>
+{sheet}
+</div></section>
+<section class="band"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
+<div class="grid">{cards}</div></div></section>
+<section class="band soft"><div class="wrap"><h2>Two ways to study</h2><div class="grid">
+<div class="card"><h3>Practice mode</h3><p>Read through the MCQs of a topic. Tap an option and see the correct answer straight away.</p></div>
+<div class="card"><h3>Test mode</h3><p>Pick 10, 25, 50 or 100 random questions, with or without a timer. Get your score and a full answer review.</p></div>
+<div class="card"><h3>Track your progress</h3><p>Make a free account to save every result and see your accuracy by subject.</p></div>
+<div class="card"><h3>Topic-wise analysis</h3><p>After every test, see your score in each topic, weakest first, with links to practise and read the notes.</p></div>
+<a class="card" href="notes.html"><h3>Study notes corner</h3><p>Short, fact-packed notes for every PMS General Knowledge topic, plus Constitutional Law. Read them, then test yourself.</p></a>
+</div></div></section>
+<section class="band"><div class="wrap"><h2>Real past papers</h2><p class="note">Questions that actually appeared in PMS General Knowledge papers from 2005 to 2026 and in other PPSC tests. Attempt a full paper and see your subject-wise analysis.</p><div class="btns"><a class="btn red" href="past-papers.html">Open past papers</a></div></div></section>
+<section class="band soft"><div class="wrap"><h2>Law for CSS and PMS</h2><p class="note">Constitutional Law is now live, with chapter notes and MCQs. Criminal, International, Muslim and Mercantile Law are on the way.</p><div class="btns"><a class="btn" href="law.html">Open the law section</a><a class="btn ghost" href="css.html">CSS at a glance</a></div></div></section>
+<section class="band"><div class="wrap"><h2>Prepare for announced exams</h2><p class="note">When PPSC or another commission announces a post whose syllabus we cover, it gets its own tab with a full mock test.</p><div class="grid">{exams_teaser}</div><p style="margin-top:16px"><a href="exams.html">All exams and guides</a></p></div></section>
+{yt_band()}'''
+write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
+      f'Free MCQs with answers and study notes for PPSC, PMS, CSS and FPSC: Current Affairs, Pakistan Affairs, Everyday Science, Computer, Maths, English, Urdu and Islamic Studies.',
+      home, 'home', head_extra='<script type="application/ld+json">' + jsonblob({"@context": "https://schema.org", "@type": "WebSite", "name": "Justujuu", "url": DOMAIN + "/", "sameAs": [YT]}) + '</script>'))
+
+# ---------- all MCQs ----------
+allb = ''.join(f'''<section class="band{" soft" if i % 2 else ""}"><div class="wrap"><h2><a href="mcqs/{s["slug"]}.html" style="color:inherit;text-decoration:none">{e(s["name"])}</a></h2>
+{"".join(f'<div class="topic"><a class="t" href="mcqs/{s["slug"]}/{t["slug"]}.html">{e(t["name"])}</a></div>' for t in s["topics"])}</div></section>''' for i, s in enumerate(data))
+write('mcqs.html', page('mcqs.html', 'All MCQs by Subject and Topic | Justujuu',
+      f'Browse free MCQs with answers in {len(data)} subjects and {NTOP} topics for PPSC, PMS and CSS preparation.',
+      f'<section class="band pagehead"><div class="wrap"><h1>All MCQs</h1><p>Free MCQs with answers in {len(data)} subjects and {NTOP} topics. Pick a topic to practise or take a test.</p></div></section>' + allb, 'mcqs'))
+
+# ---------- subject + topic pages ----------
+def notes_btn(t, rel, cls='btn ghost'):
+    return f'<a class="{cls}" href="{rel}{t["slug"]}-notes.html">Read study notes</a>' if t['note'] else ''
+for s in data:
+    def trow(t):
+        nb = f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{s["slug"]}/{t["slug"]}-notes.html">Notes</a>' if t['note'] else ''
+        label = (f'Chapter {t["chapter"]}: ' if t.get('chapter') else '') + t['name']
+        return f'<div class="topic"><a class="t" href="{s["slug"]}/{t["slug"]}.html">{e(label)}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{s["slug"]}/{t["slug"]}.html#testmount">Test</a></div>'
+    tl = ''.join(trow(t) for t in s['topics'])
+    mixed = len(s['topics']) > 1
+    sec = ('../law.html', 'Law') if s.get('law') else ('../mcqs.html', 'MCQs')
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
+<h1>{e(s["name"])}{"" if s.get("law") else " MCQs"}</h1><p>{("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
+{'<div class="btns"><a class="btn red" href="#testmount">Mixed test from all topics</a></div>' if mixed else ''}</div></section>
+<section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
+{f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
+{yt_band()}"""
+    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
+          f'Free {s["name"]} MCQs with answers in {len(s["topics"])} topics. Practise free or take a timed test for PPSC, PMS and CSS.', body, 'law' if s.get('law') else 'mcqs', urdu=s['ur']))
+
+    for ti, t in enumerate(s['topics']):
+        ur = ' lang="ur" dir="rtl"' if s['ur'] else ''
+        items = []
+        for qi, q in enumerate(t['qs']):
+            opts = ''.join(f'<button type="button" class="opt{" key" if j == q["a"] else ""}" data-i="{j}"><span class="bub">{"ABCD"[j]}</span><span dir="auto">{e(o)}</span></button>' for j, o in enumerate(q['o']))
+            img = f'<img class="qimg" src="../../assets/img/maths/{q["img"]}" alt="Diagram for question {qi+1}" loading="lazy">' if q.get('img') else ''
+            items.append(f'<article class="mcq" id="q{qi+1}" data-a="{q["a"]}"><div class="qn"><span class="no">{qi+1}.</span><span dir="auto">{e(q["q"])}</span></div>{img}<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}</p></article>')
+        n = len(t['qs'])
+        sets = '' if n <= 50 else '<div class="sets" id="sets" role="group" aria-label="Question sets">' + ''.join(f'<button type="button" data-set="{k+1}" aria-pressed="{str(k==0).lower()}">{k*50+1}–{min(n,(k+1)*50)}</button>' for k in range((n + 49)//50)) + '<button type="button" data-set="all" aria-pressed="false">All</button></div>'
+        prev_t = s['topics'][ti-1] if ti > 0 else None
+        next_t = s['topics'][ti+1] if ti + 1 < len(s['topics']) else None
+        short = lambda x: e(x['name'][:40]) + ('…' if len(x['name']) > 40 else '')
+        pn = '<div class="navrow" style="max-width:760px">' + (f'<a class="btn ghost" href="{prev_t["slug"]}.html">‹ {short(prev_t)}</a>' if prev_t else '<span></span>') + (f'<a class="btn" href="{next_t["slug"]}.html">{short(next_t)} ›</a>' if next_t else '<a class="btn" href="../../mcqs.html">All subjects ›</a>') + '</div>'
+        title = t['title']
+        sec2 = ('../../law.html', 'Law') if s.get('law') else ('../../mcqs.html', 'MCQs')
+        body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="{sec2[0]}">{sec2[1]}</a> › <a href="../{s["slug"]}.html">{e(s["name"])}</a></p>
+<h1>{e(title)}</h1><p>MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option to check your answer, or take a timed test and get a topic-wise analysis.</p>
+<div class="btns"><a class="btn red" href="#testmount">Take a test</a><a class="btn ghost" href="#practice">Practise MCQs</a>{notes_btn(t, '', 'btn light')}</div></div></section>
+<section class="band soft"><div class="wrap"><div id="testmount" data-title="{e(title)}" data-subject="{e(s["name"])}" data-topic="{e(t["name"])}" data-path="{t["path"]}" data-notes="{t["npath"]}" data-ur="{1 if s["ur"] else 0}"></div></div></section>
+<section class="band" id="practice"><div class="wrap">
+<h2>Practice</h2>
+<div class="tools"><span class="score" id="pscore" aria-live="polite"></span><span class="btns"><button type="button" class="btn ghost" id="revealAll" aria-pressed="false" style="min-height:40px;padding:6px 14px">Show all answers</button><button type="button" class="btn ghost" id="resetPractice" style="min-height:40px;padding:6px 14px">Reset</button></span></div>
+<div id="qlist"{ur}>{"".join(items)}</div>
+<div style="margin-top:26px">{pn}</div></div></section>
+{yt_band()}"""
+        write(t['path'], page(t['path'], f'{title} with Answers | Justujuu', f'Free {title} with answers for PPSC, PMS and CSS. Practise free online or take a timed test on Justujuu.', body, 'law' if s.get('law') else 'mcqs', urdu=s['ur']))
+
+        if t['note']:
+            nh = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', t['note']['html'], flags=re.S)
+            npn = []
+            prevn = next((x for x in reversed(s['topics'][:ti]) if x['note']), None)
+            nextn = next((x for x in s['topics'][ti+1:] if x['note']), None)
+            nav = '<div class="navrow" style="max-width:780px">' + (f'<a class="btn ghost" href="{prevn["slug"]}-notes.html">‹ {short(prevn)}</a>' if prevn else '<span></span>') + (f'<a class="btn" href="{nextn["slug"]}-notes.html">{short(nextn)} ›</a>' if nextn else f'<a class="btn" href="../{s["slug"]}.html">All {e(s["name"])} topics ›</a>') + '</div>'
+            heading = t['note']['title'] if t['note']['title'] != t['name'] else t['name']
+            nbody = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../{s["slug"]}.html">{e(s["name"])}</a></p>
+<h1>{e(heading)}: Study Notes</h1><p>{("Chapter " + t["chapter"] + " of the CSS and PMS " + e(s["name"]) + " notes: the main principles, each explained with a simple example. Read them, then test yourself.") if t.get("chapter") else ("Key facts, dates and names for the " + e(s["name"]) + " part of the PMS General Knowledge syllabus. Read them, then test yourself.")}</p>
+<div class="btns"><a class="btn red" href="{t["slug"]}.html#testmount">Test yourself</a><a class="btn ghost" href="{t["slug"]}.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><article class="notes prose"{ur}>{nh}</article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="{t["slug"]}.html#testmount">Test yourself on this topic</a></div>{nav}</div></section>
+{yt_band()}"""
+            write(t['npath'], page(t['npath'], f'{heading}: Study Notes for PMS and PPSC | Justujuu', f'Study notes on {t["name"]} for the PMS General Knowledge paper and PPSC tests: key facts, dates and names, with practice MCQs.', nbody, 'notes', urdu=s['ur']))
+
+# ---------- exam tabs ----------
+for ex in EXAMS:
+    facts = ''.join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in ex['facts'])
+    areas = ''
+    for aname, n, keys in ex['areas']:
+        chips = ''
+        for k in keys:
+            sj, t = TOPIC[k]
+            nm = t['name']
+            chips += f'<a href="../{t["path"]}">{e(nm)}</a>' + (f'<a class="n" href="../{t["npath"]}">Notes</a>' if t['npath'] else '')
+        areas += f'<div class="area" id="area-{slugify(aname)}"><h3>{e(aname)} <span class="note" style="font-weight:400">· about {n} questions in the mock</span></h3><div class="chips">{chips}</div></div>'
+    when = f' Last date to apply: <b>{e(ex["closing"])}</b>.' if ex['closing'] else ''
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
+<span class="badge{"" if ex["closing"] else " ok"}">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
+<div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
+<section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Key facts</h2><div class="facts">{facts}</div>{ex["extra"]}
+<p class="note">Source: PPSC Advertisement No. 13/2026, published 22 November 2026. Always confirm details and apply on the official website, ppsc.gop.pk.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
+<span class="badge ok">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}</p>
+<div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
+<section class="band"><div class="wrap"><div class="facts">{facts}</div></div></section>"""
+    body += f"""<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/exam-{ex["slug"]}.json" data-title="{e(ex["short"])}: mock test" data-subject="{e(ex["short"])} mock" data-path="exams/{ex["slug"]}.html"></div></div></section>
+<section class="band" id="syllabus"><div class="wrap"><h2>Syllabus and where to practise</h2><p class="note">{e(ex["note"])} Tap a topic to practise its MCQs or read its notes.</p>{areas}</div></section>
+{yt_band()}"""
+    write(f'exams/{ex["slug"]}.html', page(f'exams/{ex["slug"]}.html', f'{ex["title"]}: Syllabus, MCQs and Mock Test | Justujuu',
+          f'{ex["title"]}: syllabus, key facts and a free {ex["full"]}-question mock test with topic-wise analysis, plus MCQs and study notes for every part of the syllabus.', body, 'exams'))
+
+# ---------- search ----------
+write('search.html', page('search.html', 'Search MCQs | Justujuu', 'Search all MCQs with answers by keyword.',
+  f'''<section class="band pagehead"><div class="wrap"><h1>Search MCQs</h1><p>Find any question on the site by a word or name.</p>
+<form id="sform" role="search" style="display:flex;gap:10px;flex-wrap:wrap;max-width:620px"><input id="sq" type="search" placeholder="e.g. Indus Waters Treaty" aria-label="Search MCQs" style="flex:1 1 260px"><button class="btn red" type="submit">Search</button></form></div></section>
+<section class="band"><div class="wrap" id="searchmount" data-subjects='{e(json.dumps([s["slug"] for s in data] + (["past-papers"] if PAST else [])))}'><div id="sres" class="prose"></div></div></section>''', 'search', urdu=True))
+
+# ---------- login, account ----------
+write('login.html', page('login.html', 'Log in or Sign up | Justujuu', 'Create a free Justujuu account to save your test results.',
+  '<section class="band pagehead"><div class="wrap"><h1>Your free account</h1><p>Save every test result and see your progress by subject.</p></div></section><section class="band"><div class="wrap" id="loginmount" style="max-width:460px;margin:0"></div></section>', 'login'))
+write('account.html', page('account.html', 'My Results | Justujuu', 'Your saved Justujuu test results.',
+  '<section class="band pagehead"><div class="wrap"><h1>My results</h1><p>Your saved tests, accuracy by subject and best scores.</p></div></section><section class="band"><div class="wrap" id="accountmount"></div></section>', 'login'))
+
+# ---------- exams ----------
+ex = [
+ ('css', 'CSS: Central Superior Services', 'CSS is the competitive exam for the federal civil service in Pakistan, held by the Federal Public Service Commission (FPSC). Successful candidates join groups such as the Pakistan Administrative Service, Police Service, Foreign Service and Inland Revenue Service at BS-17.',
+  ['A written exam of compulsory papers (including Essay, English, General Science and Ability, Current Affairs, Pakistan Affairs and Islamic Studies) and optional subjects', 'Medical, psychological assessment and interview after the written exam', 'Practise here: Current Affairs, Physical and Biological Sciences, Basic Mathematics, English, Islamic Studies']),
+ ('pms', 'PMS: Provincial Management Service', 'PMS is the provincial counterpart of CSS. Each province holds its own exam through its public service commission: PPSC in Punjab, SPSC in Sindh, KPPSC in Khyber Pakhtunkhwa and BPSC in Balochistan. Officers serve in provincial administration.',
+  ['Written papers usually include a General Knowledge paper covering current affairs, Pakistan affairs, everyday science, computer studies and basic maths', 'This MCQ bank was written for the PMS General Knowledge paper', 'Practise here: every subject on this site']),
+ ('ppsc', 'PPSC: Punjab Public Service Commission', 'PPSC recruits for Punjab government posts such as lecturers, tehsildars, inspectors and many officer-level jobs. Most posts have a written MCQ test followed by an interview.',
+  ['Tests usually mix general knowledge, Pakistan affairs, current affairs, Islamic studies, English, Urdu, maths and computer basics with subject questions for the post', 'Official website: ppsc.gop.pk']),
+ ('fpsc', 'FPSC: Federal Public Service Commission', 'Besides CSS, FPSC recruits for federal government posts through general recruitment. Many posts have an MCQ-based screening test followed by an interview.',
+  ['Screening tests often include English, general knowledge, current affairs, Pakistan affairs, Islamic studies and basic maths', 'Official website: fpsc.gov.pk']),
+]
+exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
+    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css.html">CSS examination at a glance</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
+exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, subscribe to our YouTube channel.</p><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a>
+<p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
+write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
+  '<section class="band pagehead"><div class="wrap"><h1>Exams and opportunities</h1><p>Announced posts whose syllabus is covered on this site, each with its own mock test. Below them, short guides to the main competitive exams.</p></div></section>'
+  + '<section class="band"><div class="wrap"><h2>Announced exams</h2><div class="grid">' + ''.join(exam_card(x) for x in EXAMS) + '</div></div></section>'
+  + '<section class="band soft"><div class="wrap"><h2>Exam guides</h2><div class="btns">' + ''.join(f'<a class="btn ghost" href="#{k}">{n.split(":")[0]}</a>' for k, n, _, _ in ex) + '</div></div></section>' + exb, 'exams'))
+
+# ---------- past papers ----------
+if PAST:
+    PP_NOTE = '<p class="notice">These questions were collected from past-paper archives and candidates\' recollections. We have checked the answers, but they are not official PPSC papers or answer keys, and some papers are incomplete.</p>'
+    for sj in PAST:
+        sj['slug'] = slugify(sj['name'])
+        sj['path'] = f'past-papers/{sj["slug"]}.html'
+        sj['ur'] = sj['name'] == 'Urdu'
+        for q in sj['qs']: q['subj'] = sj
+    allp = [q for sj in PAST for q in sj['qs']]
+    def pkey(src):
+        m = re.match(r'^PMS (GK|Ministerial Quota) (\d{4})(.*)$', src)
+        return ('pms', int(m.group(2)), src) if m else ('ppsc', 0, src)
+    papers = {}
+    for q in allp: papers.setdefault(q['src'], []).append(q)
+    pms_papers = sorted([k for k in papers if pkey(k)[0] == 'pms'], key=lambda k: (-pkey(k)[1], k))
+    other_papers = sorted([k for k in papers if pkey(k)[0] != 'pms'], key=lambda k: (-int((re.findall(r'(20\d\d)', k) or ['0'])[0]), k))
+    paper_slug = lambda k: slugify(k.replace('PMS GK', 'pms-gk'))
+
+    def pp_article(i, q, show_subject=False):
+        opts = ''.join(f'<button type="button" class="opt{" key" if j == q["a"] else ""}" data-i="{j}"><span class="bub">{"ABCD"[j]}</span><span dir="auto">{e(o)}</span></button>' for j, o in enumerate(q['o']))
+        sj = q['subj']; tag = e(q['src']) + (f' · {e(sj["name"])}' if show_subject else '')
+        lang = ' lang="ur"' if re.search('[\u0600-\u06FF]', q['q'] + ''.join(q['o'])) else ''
+        return (f'<article class="mcq" id="q{i}" data-a="{q["a"]}" data-t="Past papers: {e(sj["name"])}" data-tu="{sj["path"]}"{lang}>'
+                f'<div class="qn"><span class="no">{i}.</span><span dir="auto">{e(q["q"])}</span></div><p class="src">{tag}</p><div class="opts">{opts}</div>'
+                f'<p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}</p></article>')
+
+    def pp_page(path, title, h1, intro, qs_html, crumb, test_title, subject, desc, urdu=False, single_topic=None):
+        tattr = f' data-topic="{e(single_topic)}"' if single_topic else ''
+        body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">{crumb}</p>
+<h1>{e(h1)}</h1><p>{intro}</p>
+<div class="btns"><a class="btn red" href="#testmount">Attempt as a test</a><a class="btn ghost" href="#practice">Practise</a></div></div></section>
+<section class="band soft"><div class="wrap"><div id="testmount" data-title="{e(test_title)}" data-subject="{e(subject)}" data-path="{path}"{tattr}></div></div></section>
+<section class="band" id="practice"><div class="wrap">{PP_NOTE}
+<h2>Practice</h2>
+<div class="tools"><span class="score" id="pscore" aria-live="polite"></span><span class="btns"><button type="button" class="btn ghost" id="revealAll" aria-pressed="false" style="min-height:40px;padding:6px 14px">Show all answers</button><button type="button" class="btn ghost" id="resetPractice" style="min-height:40px;padding:6px 14px">Reset</button></span></div>
+<div id="qlist">{qs_html}</div>
+<div class="btns" style="margin-top:26px"><a class="btn" href="../past-papers.html">All past papers ›</a></div></div></section>
+{yt_band()}"""
+        write(path, page(path, title, desc, body, 'past', urdu=urdu))
+
+    crumb = '<a href="../index.html">Home</a> › <a href="../past-papers.html">Past papers</a>'
+    # subject pages
+    for sj in PAST:
+        html_q = ''.join(pp_article(i + 1, q) for i, q in enumerate(sj['qs']))
+        pp_page(sj['path'], f'{sj["name"]} Past Paper MCQs: PMS and PPSC | Justujuu', f'{sj["name"]}: Past Paper MCQs',
+                f'{e(sj["name"])} questions that appeared in PMS General Knowledge and other PPSC papers, with answers. Each question shows the paper it came from.',
+                html_q, crumb + f' › {e(sj["name"])}', f'Past papers: {sj["name"]}', 'Past papers', f'{sj["name"]} MCQs from real PMS and PPSC past papers, with answers and the paper each question came from. Practise free or attempt them as a test.', urdu=sj['ur'], single_topic=f'Past papers: {sj["name"]}')
+    # PMS paper pages
+    for k in pms_papers:
+        qs = sorted(papers[k], key=lambda q: q['n'])
+        html_q = ''.join(pp_article(i + 1, q, True) for i, q in enumerate(qs))
+        urdu = any(q['subj']['ur'] for q in qs)
+        pp_page(f'past-papers/{paper_slug(k)}.html', f'{k} Past Paper MCQs with Answers | Justujuu', f'{k} Past Paper',
+                f'Questions from the {e(k)} paper, with answers. Attempt them as a test to see how you would have scored, with a subject-wise analysis.',
+                html_q, crumb + f' › {e(k)}', f'{k} past paper', 'Past papers', f'{k} past paper MCQs with answers. Attempt the real PMS General Knowledge questions free on Justujuu.', urdu=urdu)
+    # other PPSC papers: one page grouped by paper
+    groups, i = '', 0
+    for k in other_papers:
+        groups += f'<h3 id="{paper_slug(k)}" style="margin-top:28px">{e(k)}</h3>'
+        for q in sorted(papers[k], key=lambda q: q['n']):
+            i += 1; groups += pp_article(i, q, True)
+    pp_page('past-papers/other-ppsc-papers.html', 'PPSC Past Paper MCQs: Police, Assistant, Clerk and More | Justujuu', 'Other PPSC Past Papers',
+            'General knowledge questions from recent PPSC tests for posts such as Assistant Punjab Police, Sub Inspector, Junior Clerk and Deputy Accountant, grouped by paper.',
+            groups, crumb + ' › Other PPSC papers', 'Other PPSC past papers', 'Past papers', 'General knowledge MCQs from recent PPSC tests, including Assistant Punjab Police, Sub Inspector, Junior Clerk and more, with answers.', urdu=True)
+    # mock data (exam format: areas by subject)
+    tot = len(allp)
+    pareas = []
+    for sj in PAST:
+        n = max(3, round(100 * len(sj['qs']) / tot))
+        pareas.append({'name': sj['name'], 'id': sj['slug'], 'n': n, 'qs': [[q['q'], q['o'], q['a'], PAST.index(sj)] for q in sj['qs']]})
+    diff = 100 - sum(a['n'] for a in pareas); max(pareas, key=lambda a: a['n'])['n'] += diff
+    open(os.path.join(PUB, 'data', 'exam-past-papers.json'), 'w', encoding='utf-8').write(json.dumps({'name': 'Past papers mock', 'full': 100, 'mins': 100, 'areas': pareas, 'topics': [[f'Past papers: {sj["name"]}', sj['path'], ''] for sj in PAST]}, ensure_ascii=False, separators=(',', ':')))
+    # search data
+    open(os.path.join(PUB, 'data', 'past-papers.json'), 'w', encoding='utf-8').write(json.dumps({'name': 'Past papers', 'slug': 'past-papers', 'topics': [{'name': sj['name'], 'slug': sj['slug'], 'url': sj['path'], 'qs': [[q['q'], q['o'], q['a']] for q in sj['qs']]} for sj in PAST]}, ensure_ascii=False, separators=(',', ':')))
+    # hub
+    pms_cards = ''.join(f'<a class="card" href="past-papers/{paper_slug(k)}.html"><h3>{e(k)}</h3><p>Attempt the questions from this paper</p></a>' for k in pms_papers)
+    subj_cards = ''.join(f'<a class="card" href="{sj["path"]}"><h3>{e(sj["name"])}</h3><p>Past paper questions with answers</p></a>' for sj in PAST)
+    other_links = ''.join(f'<a href="past-papers/other-ppsc-papers.html#{paper_slug(k)}">{e(k)}</a>' for k in other_papers)
+    hub = f"""<section class="band pagehead"><div class="wrap"><h1>Past Papers: PMS and PPSC</h1><p>Questions that actually appeared in PMS General Knowledge papers from 2005 to 2026 and in other PPSC tests, with answers. Attempt a real paper, or take a mixed past-paper mock with a subject-wise analysis.</p>
+<div class="btns"><a class="btn red" href="#testmount">Past-paper mock test</a><a class="btn ghost" href="#pms">PMS GK papers</a><a class="btn ghost" href="#subjects">By subject</a></div></div></section>
+<section class="band" id="pms"><div class="wrap"><h2>PMS General Knowledge papers</h2><p class="note">Pick a year and attempt it as a test.</p><div class="grid">{pms_cards}</div></div></section>
+<section class="band soft"><div class="wrap"><div id="testmount" data-src="data/exam-past-papers.json" data-title="Past papers mock" data-subject="Past papers" data-path="past-papers.html"></div></div></section>
+<section class="band" id="subjects"><div class="wrap"><h2>By subject</h2><div class="grid">{subj_cards}</div></div></section>
+<section class="band soft" id="ppsc"><div class="wrap"><h2>Other PPSC papers</h2><p class="note">Recent PPSC tests for police, assistant, clerk, inspector and other posts.</p><div class="chips">{other_links}</div><div class="btns" style="margin-top:16px"><a class="btn" href="past-papers/other-ppsc-papers.html">Open all PPSC papers</a></div></div></section>
+<section class="band"><div class="wrap">{PP_NOTE}</div></section>
+{yt_band()}"""
+    write('past-papers.html', page('past-papers.html', 'PMS and PPSC Past Papers: Real MCQs with Answers | Justujuu', 'Real PMS General Knowledge past papers from 2005 to 2026 and other PPSC test questions, with answers. Attempt them free as tests with subject-wise analysis.', hub, 'past'))
+
+# ---------- law ----------
+LAW = [('Criminal Law', 'Pakistan Penal Code, Code of Criminal Procedure and Qanun-e-Shahadat (law of evidence).'),
+       ('International Law', 'Sources, states and recognition, treaties, the law of the sea, the UN system and international disputes.'),
+       ('Muslim Law and Jurisprudence', 'Sources of Islamic law, schools of thought, family law, inheritance and Islamic jurisprudence.'),
+       ('Mercantile Law', 'Contract Act, Sale of Goods, Partnership, Negotiable Instruments and company law basics.')]
+lawcards = ''.join(f'<div class="card"><span class="badge ok" style="background:var(--blue)">Coming soon</span><h3>{e(n)}</h3><p>{e(d)}</p></div>' for n, d in LAW)
+live = [x for x in data if x.get('law')]
+def law_live(sj):
+    rows = ''.join(f'<div class="topic"><a class="t" href="{t["npath"] or t["path"]}">Chapter {t["chapter"]}: {e(t["name"])}</a>' + (f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["npath"]}">Notes</a>' if t["npath"] else '') + f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}">MCQs</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}#testmount">Test</a></div>' for t in sj['topics'])
+    return f'<section class="band"><div class="wrap"><span class="badge ok">Now live</span><h2>{e(sj["name"])}</h2><p class="note">Six chapters of notes with examples, and MCQs for each chapter. Start with the notes, then test yourself.</p>{rows}<div class="btns" style="margin-top:16px"><a class="btn red" href="mcqs/{sj["slug"]}.html#testmount">Mixed test from all chapters</a></div></div></section>'
+write('law.html', page('law.html', 'Law for CSS and PMS: Free Modules | Justujuu', 'Free law modules for the CSS and PMS law papers: Constitutional Law notes and MCQs now live; Criminal, International, Muslim and Mercantile Law coming soon.',
+  f'''<section class="band pagehead"><div class="wrap"><h1>Law for CSS and PMS</h1><p>Free study modules for the law papers of CSS and PMS: notes, MCQs and tests for each subject, with lectures on our YouTube channel. Free education for everyone, law included.</p>
+<div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe to hear when new modules go live</a><a class="btn ghost" href="css.html">CSS at a glance</a></div></div></section>
+{"".join(law_live(x) for x in live)}
+<section class="band soft"><div class="wrap"><h2>Coming soon</h2><p class="note">These modules are being prepared and will be added one by one.</p><div class="grid">{lawcards}</div></div></section>
+{yt_band()}''', 'law'))
+
+# ---------- study notes corner ----------
+groups = ''
+for sj in data:
+    ns = [t for t in sj['topics'] if t['note']]
+    if not ns: continue
+    rows = ''.join(f'<div class="topic"><a class="t" href="{t["npath"]}">{e((("Chapter " + t["chapter"] + ": ") if t.get("chapter") else "") + t["note"]["title"])}</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}#testmount">Test</a></div>' for t in ns)
+    groups += f'<section class="band{" soft" if len(groups) % 2 else ""}" id="{sj["slug"]}"><div class="wrap"><h2>{e(sj["name"])}</h2>{rows}</div></section>'
+chips = ''.join(f'<a href="#{sj["slug"]}">{e(sj["name"])}</a>' for sj in data if any(t['note'] for t in sj['topics']))
+write('notes.html', page('notes.html', 'Free Study Notes for PMS, PPSC and CSS | Justujuu', 'Free study notes for every PMS General Knowledge topic and for CSS and PMS Constitutional Law, each linked to a test.',
+  f"""<section class="band pagehead"><div class="wrap"><h1>Study notes corner</h1><p>Short, fact-packed notes for every topic of the PMS General Knowledge syllabus, and chapter notes for Constitutional Law. Read a topic, then test yourself on it straight away.</p>
+<div class="chips" style="margin-top:14px">{chips}</div></div></section>{groups}{yt_band()}""", 'notes'))
+
+# ---------- CSS at a glance ----------
+def tbl(head, rows, cls='stack'):
+    th = ''.join(f'<th{" class=num" if i and h in ("Marks", "Marks allowed", "Passing marks") else ""}>{e(h)}</th>' for i, h in enumerate(head))
+    tr = ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows)
+    return f'<table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table>'
+CSS_BASIC = [('Conducting authority', 'FPSC'), ('Qualification', 'Bachelor degree (Second Division)'), ('Age', '21–30 years'), ('Age relaxation', '2 years for specified categories'),
+             ('Maximum attempts', '3'), ('Cut-off date', '31 December of preceding year'), ('Nationality', 'Pakistani'), ('Appointment', 'BS-17')]
+css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › CSS</p>
+<h1>CSS Examination: At a Glance</h1><p>Everything about the Central Superior Services exam on one page: eligibility, stages, papers, passing marks, groups and merit.</p>
+<div class="chips" style="margin-top:14px"><a href="#basic">Requirements</a><a href="#stages">Stages</a><a href="#mpt">MPT</a><a href="#written">Written exam</a><a href="#passing">Passing marks</a><a href="#groups">Groups</a><a href="#facts">Other facts</a></div></div></section>
+<section class="band" id="basic"><div class="wrap prose" style="max-width:1000px"><h2>1. Basic requirements</h2><div class="facts">{"".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in CSS_BASIC)}</div></div></section>
+<section class="band soft" id="stages"><div class="wrap prose"><h2>2. Examination stages</h2>
+<ol class="steps"><li>MPT (screening test)</li><li>Written examination</li><li>Medical examination</li><li>Psychological assessment</li><li>Viva voce (interview)</li><li>Allocation</li></ol></div></section>
+<section class="band" id="mpt"><div class="wrap prose"><h2>3. MPT (screening test)</h2>
+{tbl(["Subject", "Marks"], [["English", "50"], ["Urdu", "20"], ["Islamic Studies / Civics and Ethics", "20"], ["General Abilities", "60"], ["General Knowledge", "50"], ["<b>Total</b>", "<b>200</b>"]])}
+<ul><li>Duration: 200 minutes</li><li>Passing marks: 66 (33%)</li><li>No negative marking</li><li>Not counted as a CSS attempt</li><li>Marks excluded from final merit</li></ul>
+<div class="btns"><a class="btn" href="mcqs.html">Practise MCQs for the MPT</a></div></div></section>
+<section class="band soft" id="written"><div class="wrap prose" style="max-width:1000px"><h2>4. Written examination (1,200 marks)</h2>
+<h3>Compulsory subjects (600 marks)</h3>
+{tbl(["Subject", "Marks"], [["English Essay", "100"], ["English Precis and Composition", "100"], ["General Science and Ability", "100"], ["Current Affairs", "100"], ["Pakistan Affairs", "100"], ["Islamic Studies / Comparative Study of Major Religions", "100"]])}
+<h3 style="margin-top:24px">Optional subjects (600 marks)</h3>
+{tbl(["Group", "Subjects", "Marks allowed"], [["I", "Accountancy, Economics, Computer Science, Political Science, International Relations", "200"], ["II", "Physics, Chemistry, Applied Mathematics, Pure Mathematics, Statistics, Geology", "200"], ["III", "Business Administration, Public Administration, Governance and Public Policies, Town Planning", "100"], ["IV", "Pakistan and India History, Islamic History, British History, European History, USA History", "100"], ["V", "Gender Studies, Environmental Sciences, Agriculture and Forestry, Botany, Zoology, English Literature, Urdu Literature", "100"], ["VI", '<a href="law.html">Law, Constitutional Law</a>, International Law, Muslim Law, Mercantile Law, Criminology, Philosophy', "100"], ["VII", "Journalism, Psychology, Geography, Sociology, Anthropology, Punjabi, Sindhi, Pashto, Balochi, Persian, Arabic", "100"]])}
+<p class="note" style="margin-top:12px">Select optional subjects worth 600 marks according to group restrictions.</p></div></section>
+<section class="band" id="passing"><div class="wrap prose"><h2>5. Passing marks</h2>
+{tbl(["Component", "Passing marks"], [["Essay", "40%"], ["English Precis", "40%"], ["Islamic Studies", "40%"], ["General Knowledge (three papers combined)", "120/300"], ["Each optional subject", "33%"], ["Written aggregate", "600/1,200"], ["Interview", "100/300"]])}</div></section>
+<section class="band soft" id="groups"><div class="wrap prose"><h2>6. Occupational groups (12)</h2>
+<ol class="groups"><li>Pakistan Administrative Service (PAS)</li><li>Police Service of Pakistan (PSP)</li><li>Foreign Service of Pakistan (FSP)</li><li>Inland Revenue Service (IRS)</li><li>Pakistan Customs Service (PCS)</li><li>Pakistan Audit and Accounts Service (PAAS)</li><li>Office Management Group (OMG)</li><li>Information Group (IG)</li><li>Commerce and Trade Group (CTG)</li><li>Military Lands and Cantonments Group (MLCG)</li><li>Postal Group</li><li>Railways Commercial and Transportation Group</li></ol></div></section>
+<section class="band" id="facts"><div class="wrap prose"><h2>7. Other important facts</h2>
+<ul><li><b>Final merit:</b> 1,500 marks (Written 1,200 + Interview 300).</li><li><b>Allocation:</b> merit, domicile, quota, preferences, suitability and vacancies.</li><li><b>Quota:</b> open merit 7.5%; regional quota 92.5%.</li><li><b>Reservations:</b> women 10%; minorities 5% within applicable quotas.</li><li><b>Attempt:</b> appearing in one written paper consumes an attempt.</li><li><b>Training:</b> Common Training Programme (CTP) and Specialised Training Programme (STP).</li><li><b>Psychological assessment:</b> no separate marks.</li><li><b>CSS 2027:</b> written examination tentatively starts on 27 January 2027.</li></ul>
+<p class="notice" style="margin-top:18px">Official sources: <a href="https://cp.fpsc.gov.pk/mpt/Final_Approved_Rules_CE-2019_and_onwards.pdf" target="_blank" rel="noopener">CSS Rules</a> · <a href="https://www.fpsc.gov.pk/assets/media/2024-06-13-MPT-rules.pdf" target="_blank" rel="noopener">MPT Rules</a> · <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">FPSC</a>. Always confirm dates and rules with FPSC before applying.</p></div></section>
+{yt_band()}"""
+write('css.html', page('css.html', 'CSS Examination at a Glance: Eligibility, MPT, Papers, Marks | Justujuu', 'CSS exam at a glance: eligibility, age and attempts, MPT screening test, compulsory and optional papers, passing marks, 12 occupational groups and final merit.', css_body, 'exams'))
+
+# ---------- about, privacy, 404 ----------
+write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the free MCQ practice website of the JUSTUJU YouTube channel.',
+  f'''<section class="band pagehead"><div class="wrap"><h1>About Justujuu</h1><p><span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif">جستجو</span> means "the search" or "the quest". It is the companion website of the JUSTUJU YouTube channel.</p></div></section>
+<section class="band"><div class="wrap prose"><h2>Our mission: free education for everyone</h2><p>Good preparation should not depend on money. Every MCQ, study note, mock test and video on Justujuu and our YouTube channel is free, and always will be.</p><h2>What we do</h2><p>Justujuu gives students preparing for CSS, PMS, PPSC, FPSC and other competitive exams a free place to practise. Every MCQ has its answer, every topic can be taken as a timed test, and students with a free account can save their results and track their progress.</p>
+<h2>What's coming</h2><p>We will keep adding more MCQs, exam guides, job and scholarship updates, e-magazines and e-books.</p>
+<h2>Contact</h2><p>For questions, suggestions or to report a wrong answer, message us through our YouTube channel.</p><a class="btn red" href="{YT}" target="_blank" rel="noopener">JUSTUJU on YouTube</a></div></section>''', 'about'))
+write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Justujuu handles your account and test data.',
+  f'''<section class="band pagehead"><div class="wrap"><h1>Privacy policy</h1><p>Last updated: November {YEAR}</p></div></section>
+<section class="band"><div class="wrap prose">
+<h2>What we collect</h2><p>You can practise MCQs and take tests without an account. If you create an account, we store your name, email address and your test results (score, topic, date and time taken). If you sign in with Google, we receive your name and email from Google.</p>
+<h2>How we use it</h2><p>Only to run your account and show your results and progress. We do not sell your personal information.</p>
+<h2>Where it is stored</h2><p>Accounts and results are stored with Google Firebase, which keeps the data secure. Only you can read your results.</p>
+<h2>Cookies and advertising</h2><p>The site uses your browser's storage to keep you logged in. If we show advertisements in the future, ad providers such as Google may use cookies to show relevant ads, and this policy will be updated.</p>
+<h2>Deleting your data</h2><p>To delete your account and results, contact us through our <a href="{YT}" target="_blank" rel="noopener">YouTube channel</a>.</p></div></section>''', 'about'))
+write('404.html', page('404.html', 'Page not found | Justujuu', 'Page not found.',
+  '<section class="band pagehead"><div class="wrap"><h1>Page not found</h1><p>This page does not exist. Try the MCQs list or search.</p><div class="btns"><a class="btn red" href="/mcqs">All MCQs</a><a class="btn ghost" href="/search">Search</a></div></div></section>'))
+
+# ---------- assets ----------
+shutil.copy(os.path.join(SRC, 'style.css'), os.path.join(PUB, 'assets', 'style.css'))
+shutil.copy(os.path.join(SRC, 'app.js'), os.path.join(PUB, 'assets', 'app.js'))
+if os.path.isdir(os.path.join(SRC, 'img')): shutil.copytree(os.path.join(SRC, 'img'), os.path.join(PUB, 'assets', 'img'))
+open(os.path.join(PUB, 'assets', 'favicon.svg'), 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><rect width="34" height="34" rx="8" fill="#141a3e"/>' + LOGO.split('aria-hidden="true">')[1])
+_fc = os.path.join(SRC, 'firebase-config.js')
+if os.path.exists(_fc): shutil.copy(_fc, os.path.join(PUB, 'assets', 'firebase-config.js'))
+else: open(os.path.join(PUB, 'assets', 'firebase-config.js'), 'w').write('''/* Paste your Firebase web app config here (Firebase console > Project settings > Your apps).
+   While apiKey is empty, the site runs in preview mode and saves accounts in the visitor's browser only. */
+window.FIREBASE_CONFIG = {
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: ""
+};
+''')
+open(os.path.join(PUB, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /login\nSitemap: {DOMAIN}/sitemap.xml\n')
+open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    ''.join(f'<url><loc>{u}</loc><lastmod>2026-11-25</lastmod></url>\n' for u in urls) + '</urlset>\n')
+
+# ---------- Firebase project files ----------
+json.dump({"hosting": {"public": "public", "cleanUrls": True, "trailingSlash": False, "ignore": ["firebase.json", "**/.*"],
+           "headers": [{"source": "**/*.@(css|js|json|svg)", "headers": [{"key": "Cache-Control", "value": "public, max-age=3600"}]}]},
+           "firestore": {"rules": "firestore.rules"}}, open(os.path.join(OUT, 'firebase.json'), 'w'), indent=2)
+open(os.path.join(OUT, 'firestore.rules'), 'w').write('''rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each student can read and write only their own profile and results.
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+      match /results/{rid} {
+        allow read: if request.auth != null && request.auth.uid == uid;
+        allow create: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.total is int && request.resource.data.total <= 6500
+          && request.resource.data.correct is int && request.resource.data.correct <= request.resource.data.total;
+        allow update: if false;
+        allow delete: if request.auth != null && request.auth.uid == uid;
+      }
+    }
+  }
+}
+''')
+print('pages', len(urls) + 3, 'MCQs', TOTAL, 'topics', NTOP)

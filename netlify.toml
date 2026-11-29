@@ -1,0 +1,4 @@
+# Netlify publishes the ready-made site in public/. There is no build step.
+[build]
+  publish = "public"
+  command = ""

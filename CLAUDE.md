@@ -1,0 +1,29 @@
+# Justujuu website (justujuu.org)
+
+Free MCQ practice site for PMS, PPSC and CSS students in Pakistan. Companion to the YouTube channel JUSTUJU جستجو (https://www.youtube.com/@justuju601). The owner is not a programmer; explain steps in plain words.
+
+## How publishing works
+- The GitHub repo is public (Netlify's free plan only auto-publishes private repos for verified members). Never commit personal data or the owner's original files.
+- Netlify is linked to this repo and publishes the `public/` folder (see `netlify.toml`). There is no build step on Netlify.
+- To change the site: edit `source/`, run `./build.sh` (regenerates all of `public/`), check it, commit **both** `source/` and `public/`, push to `main`. Netlify goes live in a minute or two.
+- Never edit files in `public/` by hand; they are overwritten by `./build.sh`.
+
+## Layout
+- `source/scripts/build.py`: the site generator: all page templates, the EXAMS list (exam tabs), the LAW module list, past papers, sitemap, robots. Domain is `DOMAIN = 'https://justujuu.org'`.
+- `source/assets/app.js`, `style.css`: quiz engine (practice, tests, topic-wise analysis), accounts, search.
+- `source/assets/firebase-config.js`: Firebase web config. While `apiKey` is empty the site runs in "preview mode" (accounts saved in the visitor's browser only). Firebase is not set up yet.
+- `source/data/mcqs3.json`: 16 subjects, 106 topics, 25,920 MCQs (the bank the site uses). `notes3.json`: 68 study-notes pages keyed `Subject|Topic`. `past.json`: 722 past-paper MCQs with their source paper. A question may carry `img` (a diagram in `source/assets/img/maths/`); exam mock pools leave those out.
+- Subjects with `"law": true` (Constitutional Law) appear under the Law tab; their topics carry a `chapter` numeral.
+- `source/inputs/`: the owner's original Word/Excel/PDF files. **Not stored in this public repo** (git-ignored); the owner keeps them. The site only needs `source/data/`. To re-create data from the originals, put them back in `source/inputs/`, then: `parse.py` (Word bank) → `merge.py` (adds the Excel bank) → `notes.py` → `parse_new.py` (Constitutional Law, International Organizations, Mathematics, Four Leaders → mcqs3/notes3); `parse_past.py` for past papers.
+- `firestore.rules`: database rules to paste into Firebase.
+
+## Owner's content rules
+- Motto, shown on home hero, YouTube band, footer, About: "Free education for everyone · تعلیم سب کے لیے، بالکل مفت".
+- Do not show MCQ counts on the site (no "300 MCQs", no totals). Official exam formats ("100 MCQs, 90 minutes") are fine.
+- No "Practice Set" names and no 1–50 set buttons.
+- Every test ends with a topic-wise (or syllabus-wise) analysis.
+- Past papers are unofficial compilations: keep the notice that they are not official PPSC keys.
+- New exam announcements: add an entry to `EXAMS` in build.py only if the syllabus is covered by the site's subjects.
+- Law section: Constitutional Law is live; other modules stay "coming soon" until the owner sends material.
+- Site pages besides the generator's loops: Study notes corner (`notes.html`), CSS at a glance (`css.html`, owner-supplied facts).
+- Firebase and Google Analytics are not set up yet (waiting for the owner's config / G- ID).

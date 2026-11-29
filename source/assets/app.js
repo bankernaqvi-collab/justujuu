@@ -1,0 +1,461 @@
+/* Justujuu — site script: accounts, practice mode, tests, results, search. */
+{
+const ROOT = document.body.dataset.root || '';
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+const SS = {
+  get(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+};
+const L = 'ABCD';
+const fmtTime = s => { s = Math.max(0, Math.round(s)); const m = Math.floor(s / 60); return m + ':' + String(s % 60).padStart(2, '0'); };
+const fmtDate = ts => { try { return new Date(ts).toLocaleDateString(undefined, {day:'numeric', month:'short', year:'numeric'}); } catch (e) { return ''; } };
+
+/* ---------- Accounts and results (Firebase, or this-browser preview mode) ---------- */
+const cfg = window.FIREBASE_CONFIG || {};
+let mode = cfg.apiKey ? 'firebase' : 'local';
+let user = null, ready = false, fb = null;
+const listeners = [];
+const emit = () => { ready = true; listeners.forEach(f => f(user)); };
+
+const friendly = e => {
+  const c = (e && e.code) || '';
+  const m = {
+    'auth/invalid-email': 'Please enter a valid email address.',
+    'auth/email-already-in-use': 'An account with this email already exists. Please log in.',
+    'auth/weak-password': 'Password should be at least 6 characters.',
+    'auth/invalid-credential': 'Email or password is incorrect.',
+    'auth/wrong-password': 'Email or password is incorrect.',
+    'auth/user-not-found': 'No account found with this email.',
+    'auth/too-many-requests': 'Too many attempts. Please wait a few minutes and try again.',
+    'auth/popup-closed-by-user': 'Google sign-in was closed before finishing.',
+    'auth/network-request-failed': 'No internet connection. Please try again.'
+  };
+  return m[c] || (e && e.message) || 'Something went wrong. Please try again.';
+};
+
+async function sha(s) {
+  try {
+    const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+    return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+  } catch (e) { return 'p:' + s; }
+}
+
+const Local = {
+  init() {
+    const em = LS.get('jj_session', null), users = LS.get('jj_users', {});
+    user = em && users[em] ? {uid: em, name: users[em].name, email: em} : null;
+    emit();
+  },
+  async signUp(name, email, pw) {
+    email = email.trim().toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw {code: 'auth/invalid-email'};
+    if (pw.length < 6) throw {code: 'auth/weak-password'};
+    const users = LS.get('jj_users', {});
+    if (users[email]) throw {code: 'auth/email-already-in-use'};
+    users[email] = {name: name || email.split('@')[0], pw: await sha(pw)};
+    LS.set('jj_users', users); LS.set('jj_session', email); Local.init();
+  },
+  async signIn(email, pw) {
+    email = email.trim().toLowerCase();
+    const users = LS.get('jj_users', {});
+    if (!users[email] || users[email].pw !== await sha(pw)) throw {code: 'auth/invalid-credential'};
+    LS.set('jj_session', email); Local.init();
+  },
+  async google() { throw {message: 'Google sign-in starts working once the site is connected to Firebase.'}; },
+  async reset() { throw {message: 'Password reset emails start working once the site is connected to Firebase.'}; },
+  async signOut() { LS.set('jj_session', null); Local.init(); },
+  async save(r) { const k = 'jj_res_' + user.uid, a = LS.get(k, []); a.unshift(r); LS.set(k, a.slice(0, 300)); },
+  async results() { return LS.get('jj_res_' + user.uid, []); }
+};
+
+const Fire = {
+  async init() {
+    const B = 'https://www.gstatic.com/firebasejs/10.14.1/';
+    const [app, auth, fs] = await Promise.all([import(B + 'firebase-app.js'), import(B + 'firebase-auth.js'), import(B + 'firebase-firestore.js')]);
+    const a = app.initializeApp(cfg);
+    fb = {auth, fs, au: auth.getAuth(a), db: fs.getFirestore(a)};
+    auth.onAuthStateChanged(fb.au, u => {
+      user = u ? {uid: u.uid, name: u.displayName || (u.email || 'Student').split('@')[0], email: u.email} : null;
+      emit();
+    });
+  },
+  async profile(u, name) {
+    try { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', u.uid), {name: name || u.displayName || '', email: u.email || '', joined: Date.now()}, {merge: true}); } catch (e) {}
+  },
+  async signUp(name, email, pw) {
+    const c = await fb.auth.createUserWithEmailAndPassword(fb.au, email.trim(), pw);
+    if (name) await fb.auth.updateProfile(c.user, {displayName: name});
+    await Fire.profile(c.user, name);
+    user = {uid: c.user.uid, name: name || email.split('@')[0], email: c.user.email}; emit();
+  },
+  async signIn(email, pw) { await fb.auth.signInWithEmailAndPassword(fb.au, email.trim(), pw); },
+  async google() { const c = await fb.auth.signInWithPopup(fb.au, new fb.auth.GoogleAuthProvider()); await Fire.profile(c.user, c.user.displayName); },
+  async reset(email) { await fb.auth.sendPasswordResetEmail(fb.au, email.trim()); },
+  async signOut() { await fb.auth.signOut(fb.au); },
+  async save(r) { await fb.fs.addDoc(fb.fs.collection(fb.db, 'users', user.uid, 'results'), r); },
+  async results() {
+    const q = fb.fs.query(fb.fs.collection(fb.db, 'users', user.uid, 'results'), fb.fs.orderBy('ts', 'desc'), fb.fs.limit(300));
+    return (await fb.fs.getDocs(q)).docs.map(d => d.data());
+  }
+};
+
+let S = mode === 'firebase' ? Fire : Local;
+const Store = {
+  onAuth(f) { listeners.push(f); if (ready) f(user); },
+  get user() { return user; },
+  get mode() { return mode; },
+  signUp: (...a) => S.signUp(...a), signIn: (...a) => S.signIn(...a), google: () => S.google(),
+  reset: e => S.reset(e), signOut: () => S.signOut(), save: r => S.save(r), results: () => S.results()
+};
+(async () => {
+  if (mode === 'firebase') {
+    try { await Fire.init(); return; } catch (e) { console.warn('Firebase could not load; using this-browser mode', e); mode = 'local'; S = Local; }
+  }
+  Local.init();
+})();
+
+const previewNote = () => Store.mode === 'local'
+  ? '<p class="notice">Preview mode: the site is not connected to Firebase yet, so accounts and results are saved in this browser only.</p>' : '';
+
+/* header link */
+Store.onAuth(u => {
+  const a = $('#authLink'); if (!a) return;
+  a.textContent = u ? 'My results' : 'Log in';
+  a.href = ROOT + (u ? 'account.html' : 'login.html');
+});
+const goLogin = () => { SS.set('jj_return', location.href); location.href = ROOT + 'login.html'; };
+
+/* ---------- YouTube: load the player only when tapped ---------- */
+$$('.ytbox').forEach(b => b.addEventListener('click', () => {
+  if (b.querySelector('iframe')) return;
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(b.dataset.list) + '&autoplay=1';
+  f.title = 'Latest videos from JUSTUJU'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+  b.appendChild(f);
+}));
+
+/* ---------- Practice mode (tap an option to check it) ---------- */
+const list = $('#qlist');
+if (list) {
+  let c = 0, w = 0;
+  const total = $$('.mcq', list).length;
+  const upd = () => { const s = $('#pscore'); if (s) s.innerHTML = `Attempted ${c + w} · <span class="c">${c} correct</span> · <span class="w">${w} wrong</span>`; };
+  list.addEventListener('click', e => {
+    const b = e.target.closest('.opt'); if (!b) return;
+    const m = b.closest('.mcq'); if (m.classList.contains('done')) return;
+    const a = +m.dataset.a, i = +b.dataset.i;
+    m.classList.add('done');
+    $$('.opt', m)[a].classList.add('right');
+    if (i === a) c++; else { b.classList.add('wrong'); w++; }
+    upd();
+  });
+  const rv = $('#revealAll');
+  rv && rv.addEventListener('click', () => {
+    const on = list.classList.toggle('reveal');
+    rv.textContent = on ? 'Hide answers' : 'Show all answers';
+    rv.setAttribute('aria-pressed', on);
+  });
+  const rs = $('#resetPractice');
+  rs && rs.addEventListener('click', () => {
+    $$('.mcq', list).forEach(m => { m.classList.remove('done'); $$('.opt', m).forEach(o => o.classList.remove('right', 'wrong')); });
+    c = w = 0; upd();
+  });
+  upd();
+  const sets = $('#sets');
+  if (sets) {
+    const show = k => {
+      $$('.mcq', list).forEach(m => m.classList.toggle('hide', k !== 'all' && m.dataset.set !== k));
+      $$('button', sets).forEach(b => b.setAttribute('aria-pressed', b.dataset.set === k));
+    };
+    sets.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; show(b.dataset.set); list.scrollIntoView({block: 'start'}); });
+    const h = location.hash.match(/^#q(\d+)$/);
+    show(h ? String(Math.floor((+h[1] - 1) / 50) + 1) : '1');
+    if (h) { const el = document.getElementById('q' + h[1]); el && el.scrollIntoView(); }
+  }
+}
+
+/* ---------- Topic-wise analysis ---------- */
+function breakdown(qs, ans, key, fallback) {
+  const m = new Map();
+  qs.forEach((q, i) => {
+    const k = q[key] || fallback;
+    const e = m.get(k) || {name: k, c: 0, n: 0, tu: q.tu || '', nu: q.nu || '', gid: q.gid || ''};
+    e.n++; if (ans[i] === q.a) e.c++;
+    m.set(k, e);
+  });
+  return [...m.values()].sort((a, b) => a.c / a.n - b.c / b.n || b.n - a.n);
+}
+const verdict = p => p >= 80 ? '<span class="tag good">Strong</span>' : p >= 50 ? '<span class="tag">Fair</span>' : '<span class="tag bad">Needs work</span>';
+function analysisTable(rows, label, linkFn) {
+  return `<table class="stack an"><thead><tr><th>${label}</th><th class="num">Score</th><th>Accuracy</th><th>Study</th></tr></thead><tbody>${rows.map(x => {
+    const p = Math.round(x.c / x.n * 100);
+    return `<tr><td data-l="${label}">${esc(x.name)}</td><td class="num" data-l="Score">${x.c}/${x.n}</td><td data-l="Accuracy"><span class="mini"><i style="width:${p}%"></i></span> <b>${p}%</b> ${verdict(p)}</td><td data-l="Study">${linkFn(x)}</td></tr>`;
+  }).join('')}</tbody></table>`;
+}
+const topicLinks = x => [x.tu ? `<a href="${esc(ROOT + x.tu)}">Practise</a>` : '', x.nu ? `<a href="${esc(ROOT + x.nu)}">Notes</a>` : ''].filter(Boolean).join(' · ') || '–';
+
+/* ---------- Test engine ---------- */
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+function Test(mount, pool, meta) {
+  const ex = meta.areas;
+  let opts = ex ? {n: meta.full, t: meta.pace} : {n: Math.min(25, pool.length), t: 0}, qs = [], ans = [], idx = 0, t0 = 0, limit = 0, tick = null, confirming = false, last = null;
+  const practice = $('#practice');
+  const guard = e => { e.preventDefault(); e.returnValue = ''; };
+  const counts = ex ? [10, 25, 50, meta.full] : [10, 25, 50, 100].filter(n => n < pool.length).concat([pool.length]);
+  const timers = ex ? [[0, 'No timer'], [meta.pace, `Exam timing (${meta.mins} min for ${meta.full})`]] : [[0, 'No timer'], [60, '1 min per question'], [36, '36 sec per question']];
+  let authHooked = false;
+  function pick(n) {
+    if (!ex) return shuffle(pool).slice(0, n);
+    const tot = ex.reduce((s, a) => s + a.n, 0);
+    let rem = n, out = [];
+    ex.forEach((a, i) => {
+      const k = i === ex.length - 1 ? rem : Math.min(rem, Math.round(n * a.n / tot));
+      rem -= k; out = out.concat(shuffle(pool.filter(q => q.g === a.name)).slice(0, k));
+    });
+    return shuffle(out);
+  }
+
+  function setup() {
+    stop(); practice && practice.classList.remove('hide');
+    mount.innerHTML = `<div class="panel"><h2>${ex ? 'Mock test' : 'Take a test'}</h2>
+      <p class="note">${ex ? `Questions are drawn from every part of the syllabus in the same proportion as the real paper. The full mock is ${meta.full} MCQs in ${meta.mins} minutes.` : `Questions are picked at random${meta.mixed ? ' from all topics of this subject' : ' from this topic'}.`} At the end you get your score, a topic-wise analysis and every correct answer.</p>
+      <div class="label" id="lbn">Number of questions</div>
+      <div class="choice" role="group" aria-labelledby="lbn" data-k="n">${counts.map(n => `<button type="button" data-v="${n}" aria-pressed="${n === opts.n}">${ex && n === meta.full ? n + ' (full mock)' : n === pool.length && n > 100 ? 'All' : n}</button>`).join('')}</div>
+      <div class="label" id="lbt">Timer</div>
+      <div class="choice" role="group" aria-labelledby="lbt" data-k="t">${timers.map(([v, l]) => `<button type="button" data-v="${v}" aria-pressed="${v === opts.t}">${l}</button>`).join('')}</div>
+      <div class="btns"><button class="btn red" type="button" id="tStart">Start test</button></div>
+      <p class="note" id="tLogin" style="margin-top:12px"></p></div>`;
+    $$('.choice', mount).forEach(g => g.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      opts[g.dataset.k] = +b.dataset.v;
+      $$('button', g).forEach(x => x.setAttribute('aria-pressed', x === b));
+    }));
+    $('#tStart', mount).onclick = () => start(pick(opts.n));
+    const hook = u => { const p = $('#tLogin', mount); if (p) p.innerHTML = u ? `Logged in as ${esc(u.name)}. Your result will be saved.` : `<a href="${ROOT}login.html" class="jj-login">Log in</a> to save your results and track progress. You can also test without an account.`; };
+    if (!authHooked) { authHooked = true; Store.onAuth(hook); } else hook(Store.user);
+  }
+
+  function start(list) {
+    qs = list; ans = new Array(qs.length).fill(-1); idx = 0; t0 = Date.now(); confirming = false;
+    limit = opts.t ? opts.t * qs.length : 0;
+    practice && practice.classList.add('hide');
+    addEventListener('beforeunload', guard);
+    tick = setInterval(timer, 1000);
+    show(); mount.scrollIntoView({block: 'start'});
+  }
+  function stop() { clearInterval(tick); tick = null; removeEventListener('beforeunload', guard); }
+  function timer() {
+    const el = $('.timer', mount), used = (Date.now() - t0) / 1000;
+    if (!el) return;
+    if (limit) { el.textContent = fmtTime(limit - used) + ' left'; if (used >= limit) finish(true); }
+    else el.textContent = fmtTime(used);
+  }
+  function show() {
+    const q = qs[idx], done = ans.filter(a => a >= 0).length;
+    mount.innerHTML = `<div class="panel" ${meta.ur ? 'lang="ur"' : ''}>
+      <div class="tbar"><span>Question ${idx + 1} of ${qs.length}</span><span class="timer" aria-live="off"></span></div>
+      <div class="prog"><i style="width:${(done / qs.length) * 100}%"></i></div>
+      ${meta.mixed && (q.g || q.t) ? `<p class="note">${esc(q.g || q.t)}</p>` : ''}
+      <div class="qn"><span class="no">${idx + 1}.</span><span dir="auto">${esc(q.q)}</span></div>
+      ${q.img ? `<img class="qimg" src="${esc(q.img)}" alt="Diagram for this question">` : ''}
+      <div class="opts">${q.o.map((o, i) => `<button type="button" class="opt ${ans[idx] === i ? 'sel' : ''}" data-i="${i}"><span class="bub">${L[i]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
+      <div class="navrow"><button type="button" class="btn ghost" data-act="prev" ${idx ? '' : 'disabled'}>Previous</button>
+      <button type="button" class="btn" data-act="next" ${idx < qs.length - 1 ? '' : 'disabled'}>Next</button></div>
+      <div class="navrow" style="align-items:center"><span class="note">${done} of ${qs.length} answered</span><button type="button" class="btn red" data-act="submit">Submit test</button></div>
+      ${confirming ? `<div class="warn">You have ${qs.length - done} unanswered question${qs.length - done === 1 ? '' : 's'}. Submit anyway?
+        <div class="btns" style="margin-top:10px"><button type="button" class="btn red" data-act="yes">Yes, submit</button><button type="button" class="btn ghost" data-act="no">Keep going</button></div></div>` : ''}
+      <details style="margin-top:16px"><summary>Jump to a question</summary>
+      <div class="palette">${qs.map((_, i) => `<button type="button" data-go="${i}" class="${ans[i] >= 0 ? 'a' : ''} ${i === idx ? 'cur' : ''}" aria-label="Question ${i + 1}">${i + 1}</button>`).join('')}</div></details></div>`;
+    timer();
+  }
+  mount.addEventListener('click', e => {
+    if (!tick) return;
+    const o = e.target.closest('.opt'), b = e.target.closest('[data-act],[data-go]');
+    if (o) { ans[idx] = +o.dataset.i; show(); if (idx < qs.length - 1) setTimeout(() => { if (tick && qs[idx] && ans[idx] >= 0) { idx++; show(); } }, 350); return; }
+    if (!b) return;
+    if (b.dataset.go) { idx = +b.dataset.go; confirming = false; show(); return; }
+    const act = b.dataset.act;
+    if (act === 'prev' && idx) idx--;
+    if (act === 'next' && idx < qs.length - 1) idx++;
+    if (act === 'submit') { if (ans.includes(-1)) confirming = true; else return finish(); }
+    if (act === 'yes') return finish();
+    if (act === 'no') confirming = false;
+    show();
+  });
+
+  async function finish(timeUp) {
+    const secs = Math.round((Date.now() - t0) / 1000);
+    stop();
+    const correct = qs.filter((q, i) => ans[i] === q.a).length, skipped = ans.filter(a => a < 0).length, wrong = qs.length - correct - skipped;
+    const pct = Math.round((correct / qs.length) * 100);
+    const wrongQs = qs.filter((q, i) => ans[i] !== q.a);
+    const byTopic = breakdown(qs, ans, 't', meta.title), byArea = ex ? breakdown(qs, ans, 'g', meta.title) : null;
+    const r = {title: meta.title, subject: meta.subject, url: meta.path || '', total: qs.length, correct, wrong, skipped, pct, secs, ts: Date.now(),
+      topics: byTopic.map(x => ({t: x.name, u: x.tu, s: x.nu, n: x.n, c: x.c}))};
+    const weak = (byArea || byTopic).filter(x => x.n >= 2 && x.c / x.n < 0.6).slice(0, 3).map(x => x.name);
+    const areaLink = x => `<a href="${esc(meta.path ? ROOT + meta.path : '')}#area-${esc(x.gid)}">Topics and notes</a>`;
+    const analysis = `<h3 style="margin-top:26px">${byArea ? 'Syllabus-wise analysis' : 'Topic-wise analysis'}</h3>
+      <p class="note">${weak.length ? 'Focus next on: <b>' + weak.map(esc).join(', ') + '</b>.' : 'No weak areas in this test. Well done.'} Weakest areas are listed first.</p>
+      ${byArea ? analysisTable(byArea, 'Syllabus area', areaLink) + `<details style="margin-top:14px"><summary>Topic-wise analysis (${byTopic.length} topics)</summary>${analysisTable(byTopic, 'Topic', topicLinks)}</details>` : analysisTable(byTopic, 'Topic', topicLinks)}`;
+    last = {r, wrongQs, given: ans.slice(), list: qs};
+    mount.innerHTML = `<div class="panel" ${meta.ur ? 'lang="ur"' : ''}>
+      <p class="label">${timeUp ? 'Time is up. ' : ''}Your result: ${esc(meta.title)}</p>
+      <div class="big">${correct}/${qs.length}</div>
+      <p style="font-size:20px;font-weight:600;margin-top:6px">${pct}% · ${pct >= 80 ? 'Excellent work.' : pct >= 60 ? 'Good, keep practising.' : pct >= 40 ? 'Fair. Review the answers below.' : 'Keep going. Practice makes it stick.'}</p>
+      <div class="stats"><div class="stat"><b style="color:var(--ok)">${correct}</b><span>Correct</span></div><div class="stat"><b style="color:var(--omr)">${wrong}</b><span>Wrong</span></div><div class="stat"><b>${skipped}</b><span>Skipped</span></div><div class="stat"><b>${fmtTime(secs)}</b><span>Time taken</span></div></div>
+      <p class="note" id="saveMsg">Saving…</p>
+      <div class="btns"><button type="button" class="btn red" data-r="again">New test</button>
+      ${wrongQs.length ? `<button type="button" class="btn" data-r="mistakes">Retest ${wrongQs.length} wrong or skipped</button>` : ''}
+      <button type="button" class="btn ghost" data-r="setup">Change settings</button></div>
+      ${analysis}
+      <h3 style="margin-top:26px">Review answers</h3>
+      ${qs.map((q, i) => { const g = ans[i]; return `<div class="rv"><div class="qn"><span class="no">${i + 1}.</span><span dir="auto">${esc(q.q)}</span></div>
+        <div dir="auto">${g < 0 ? '<span class="y">Not answered</span>' : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}</div></div>`; }).join('')}
+      </div>`;
+    mount.scrollIntoView({block: 'start'});
+    const sm = $('#saveMsg', mount);
+    if (Store.user) {
+      try { await Store.save(r); sm.textContent = 'Saved to My results.'; sm.innerHTML += ` <a href="${ROOT}account.html">See all results</a>`; }
+      catch (e) { sm.textContent = 'Could not save this result: ' + friendly(e); }
+    } else {
+      SS.set('jj_pending', JSON.stringify(r));
+      sm.innerHTML = `<a href="${ROOT}login.html" class="jj-login">Log in or sign up</a> to save this result and track your progress.`;
+    }
+  }
+  mount.addEventListener('click', e => {
+    const b = e.target.closest('[data-r]'); if (!b || tick) return;
+    if (b.dataset.r === 'again') start(pick(opts.n));
+    if (b.dataset.r === 'mistakes' && last) start(shuffle(last.wrongQs));
+    if (b.dataset.r === 'setup') { setup(); mount.scrollIntoView({block: 'start'}); }
+  });
+  mount.addEventListener('click', e => { if (e.target.closest('.jj-login')) { e.preventDefault(); goLogin(); } });
+  setup();
+}
+
+const tm = $('#testmount');
+if (tm) {
+  const D = tm.dataset;
+  const meta = {title: D.title, subject: D.subject, ur: D.ur === '1', mixed: !!D.src, path: D.path};
+  const fail = () => { tm.innerHTML = '<p class="notice">Could not load the questions. Please check your internet connection and refresh the page.</p>'; };
+  if (D.src) {
+    tm.innerHTML = '<p class="note">Loading questions…</p>';
+    fetch(D.src).then(r => r.json()).then(d => {
+      if (d.areas) {  // exam mock: questions grouped by syllabus area
+        Object.assign(meta, {areas: d.areas.map(a => ({name: a.name, n: a.n})), full: d.full, mins: d.mins, pace: Math.round(d.mins * 60 / d.full)});
+        Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti]) => { const t = d.topics[ti]; return {q, o, a: a2, g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
+      } else {
+        Test(tm, d.topics.flatMap(t => { const tu = 'mcqs/' + d.slug + '/' + t.slug + '.html'; return t.qs.map(([q, o, a, img]) => ({q, o, a, img: img ? ROOT + 'assets/img/maths/' + img : '', t: t.name, tu, nu: t.notes ? tu.replace(/\.html$/, '-notes.html') : ''})); }), meta);
+      }
+    }).catch(fail);
+  } else {
+    const pool = $$('#qlist .mcq').map(m => ({img: ($('.qimg', m) || {}).src || '', q: $('.qn span[dir]', m).textContent, o: $$('.opt span[dir]', m).map(x => x.textContent), a: +m.dataset.a, t: m.dataset.t || D.topic, tu: m.dataset.tu || D.path, nu: D.notes || ''}));
+    pool.length ? Test(tm, pool, meta) : fail();
+  }
+  $$('[data-open-test]').forEach(b => b.addEventListener('click', () => tm.scrollIntoView({block: 'start'})));
+}
+
+/* ---------- Login / sign up ---------- */
+const lm = $('#loginmount');
+if (lm) {
+  let tab = 'in';
+  const after = async () => {
+    const p = SS.get('jj_pending');
+    if (p) { try { await Store.save(JSON.parse(p)); } catch (e) {} SS.set('jj_pending', ''); }
+    const back = SS.get('jj_return'); SS.set('jj_return', '');
+    location.href = back && back.indexOf('login') < 0 ? back : ROOT + 'account.html';
+  };
+  const draw = () => {
+    lm.innerHTML = `${previewNote()}<div class="tabs" role="tablist"><button type="button" role="tab" data-t="in" aria-selected="${tab === 'in'}">Log in</button><button type="button" role="tab" data-t="up" aria-selected="${tab === 'up'}">Sign up</button></div>
+      <form class="f" id="lf" novalidate>
+        ${tab === 'up' ? '<label>Your name<input id="fName" autocomplete="name" required></label>' : ''}
+        <label>Email<input id="fEmail" type="email" autocomplete="email" required></label>
+        <label>Password<input id="fPw" type="password" autocomplete="${tab === 'up' ? 'new-password' : 'current-password'}" minlength="6" required></label>
+        <p class="msg" id="fMsg" role="status"></p>
+        <button class="btn red" type="submit">${tab === 'up' ? 'Create free account' : 'Log in'}</button>
+        <button class="btn ghost" type="button" id="fGoogle">Continue with Google</button>
+        ${tab === 'in' ? '<button class="btn ghost" type="button" id="fReset" style="border:0;text-decoration:underline">Forgot password?</button>' : ''}
+      </form>`;
+    const msg = (t, ok) => { const m = $('#fMsg'); m.textContent = t; m.classList.toggle('ok', !!ok); };
+    $$('[data-t]', lm).forEach(b => b.onclick = () => { tab = b.dataset.t; draw(); });
+    $('#lf').onsubmit = async e => {
+      e.preventDefault();
+      const em = $('#fEmail').value, pw = $('#fPw').value;
+      if (!em || !pw) return msg('Please enter your email and password.');
+      msg('Please wait…', true);
+      try { tab === 'up' ? await Store.signUp($('#fName').value.trim(), em, pw) : await Store.signIn(em, pw); after(); }
+      catch (err) { msg(friendly(err)); }
+    };
+    $('#fGoogle').onclick = async () => { try { await Store.google(); after(); } catch (err) { msg(friendly(err)); } };
+    const r = $('#fReset');
+    r && (r.onclick = async () => {
+      const em = $('#fEmail').value; if (!em) return msg('Type your email above first, then tap Forgot password.');
+      try { await Store.reset(em); msg('Password reset email sent. Please check your inbox.', true); } catch (err) { msg(friendly(err)); }
+    });
+  };
+  draw();
+  Store.onAuth(u => { if (u && !lm.dataset.busy) { lm.dataset.busy = 1; /* already logged in */ lm.insertAdjacentHTML('afterbegin', `<p class="notice">You are logged in as ${esc(u.name)}. <a href="${ROOT}account.html">Go to My results</a></p>`); } });
+}
+
+/* ---------- My results ---------- */
+const am = $('#accountmount');
+if (am) {
+  Store.onAuth(async u => {
+    if (!u) { am.innerHTML = `<p>Log in to see your saved test results.</p><div class="btns"><a class="btn red" href="${ROOT}login.html">Log in or sign up</a></div>`; return; }
+    am.innerHTML = '<p class="note">Loading your results…</p>';
+    let rs = [];
+    try { rs = await Store.results(); } catch (e) { am.innerHTML = '<p class="notice">Could not load results: ' + esc(friendly(e)) + '</p>'; return; }
+    const n = rs.length, qs = rs.reduce((s, r) => s + r.total, 0), cor = rs.reduce((s, r) => s + r.correct, 0);
+    const best = n ? Math.max(...rs.map(r => r.pct)) : 0;
+    const bySub = {};
+    rs.forEach(r => { const b = bySub[r.subject] = bySub[r.subject] || {c: 0, t: 0}; b.c += r.correct; b.t += r.total; });
+    am.innerHTML = `${previewNote()}<h2>Assalam-o-Alaikum, ${esc(u.name)}</h2><p class="note">${esc(u.email || '')}</p>
+      <div class="stats"><div class="stat"><b>${n}</b><span>Tests taken</span></div><div class="stat"><b>${qs.toLocaleString()}</b><span>MCQs attempted</span></div>
+      <div class="stat"><b>${qs ? Math.round(cor / qs * 100) : 0}%</b><span>Overall accuracy</span></div><div class="stat"><b>${best}%</b><span>Best score</span></div></div>
+      ${n ? `<h3 style="margin-top:24px">Accuracy by subject</h3><div class="bars">${Object.entries(bySub).sort((a, b) => b[1].t - a[1].t).map(([s, b]) => { const p = Math.round(b.c / b.t * 100); return `<div class="bar"><span>${esc(s)}</span><span class="tr"><i style="width:${p}%"></i></span><b>${p}%</b></div>`; }).join('')}</div>
+      ${(() => {
+        const tp = new Map();
+        rs.forEach(r => (r.topics || []).forEach(x => { const e = tp.get(x.t) || {name: x.t, c: 0, n: 0, tu: x.u, nu: x.s || ''}; e.c += x.c; e.n += x.n; tp.set(x.t, e); }));
+        const rows = [...tp.values()].sort((a, b) => a.c / a.n - b.c / b.n || b.n - a.n);
+        return rows.length ? `<h3 style="margin-top:28px">Topic-wise performance</h3><p class="note">All your tests combined, weakest topics first. Practise these next.</p>${analysisTable(rows, 'Topic', topicLinks)}` : '';
+      })()}
+      <h3 style="margin-top:28px">Test history</h3>
+      <table class="stack"><thead><tr><th>Date</th><th>Test</th><th class="num">Score</th><th class="num">%</th><th class="num">Time</th></tr></thead>
+      <tbody>${rs.map(r => `<tr><td data-l="Date">${fmtDate(r.ts)}</td><td data-l="Test"><a href="${esc(r.url ? (/^\//.test(r.url) ? r.url : ROOT + r.url) : '#')}">${esc(r.title)}</a></td><td class="num" data-l="Score">${r.correct}/${r.total}</td><td class="num" data-l="Percent">${r.pct}%</td><td class="num" data-l="Time">${fmtTime(r.secs)}</td></tr>`).join('')}</tbody></table>`
+      : `<p>You haven't taken a test yet. Pick a topic and tap <b>Take a test</b>.</p><div class="btns"><a class="btn red" href="${ROOT}mcqs.html">Browse MCQs</a></div>`}
+      <div class="btns" style="margin-top:28px"><button class="btn ghost" type="button" id="logout">Log out</button></div>`;
+    $('#logout').onclick = async () => { await Store.signOut(); location.href = ROOT + 'index.html'; };
+  });
+}
+
+/* ---------- Search all MCQs ---------- */
+const sm = $('#searchmount');
+if (sm) {
+  const subs = JSON.parse(sm.dataset.subjects);
+  let all = null;
+  const inp = $('#sq'), out = $('#sres');
+  const load = () => all || (all = Promise.all(subs.map(s => fetch(ROOT + 'data/' + s + '.json').then(r => r.json()))).then(ds => ds.flatMap(d => d.topics.flatMap(t => t.qs.map(([q, o, a], i) => ({q, o, a, i, t: t.name, s: d.name, u: ROOT + (t.url || 'mcqs/' + d.slug + '/' + t.slug + '.html') + '#q' + (i + 1)}))))));
+  const hl = (s, w) => esc(s).replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>');
+  let timer;
+  const run = async () => {
+    const w = inp.value.trim();
+    if (w.length < 3) { out.innerHTML = '<p class="note">Type at least 3 letters, for example "Indus", "vitamin" or "Simla".</p>'; return; }
+    out.innerHTML = '<p class="note">Searching…</p>';
+    let d; try { d = await load(); } catch (e) { all = null; out.innerHTML = '<p class="notice">Could not load the questions. Please check your connection.</p>'; return; }
+    const lw = w.toLowerCase();
+    const hits = d.filter(x => x.q.toLowerCase().includes(lw) || x.o.some(o => o.toLowerCase().includes(lw)));
+    out.innerHTML = `<p class="note">${hits.length} MCQ${hits.length === 1 ? '' : 's'} found${hits.length > 60 ? ', showing the first 60' : ''}.</p>` +
+      hits.slice(0, 60).map(x => `<div class="hit"><small>${esc(x.s)} · ${esc(x.t)}</small><div class="qn" style="margin:4px 0"><span dir="auto">${hl(x.q, w)}</span></div>
+      <div dir="auto" class="note">${x.o.map((o, i) => `${L[i]}) ${hl(o, w)}`).join(' &nbsp; ')}</div><div dir="auto" class="k" style="color:var(--ok);font-weight:600">Answer: ${L[x.a]}) ${esc(x.o[x.a])}</div><a href="${esc(x.u)}">Practise this topic</a></div>`).join('');
+  };
+  inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 250); });
+  $('#sform').addEventListener('submit', e => { e.preventDefault(); run(); });
+  run();
+}
+}
