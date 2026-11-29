@@ -131,6 +131,31 @@ Store.onAuth(u => {
 });
 const goLogin = () => { SS.set('jj_return', location.href); location.href = ROOT + 'login.html'; };
 
+/* ---------- Upcoming exams board: pick the current stage, count the days, hide finished exams ---------- */
+{
+  const board = $('#upcoming');
+  if (board) {
+    const now = Date.now(), cards = [];
+    $$('.up', board).forEach(c => {
+      const phases = c.dataset.phases.split('|').map(x => { const [d, m] = x.split('~'); return {t: new Date(d + 'T23:59:59').getTime(), m}; });
+      const cur = phases.find(p => p.t >= now);
+      if (!cur) { c.remove(); return; }
+      $('.up-when', c).textContent = cur.m;
+      const open = !/announced|progress/i.test(cur.m);
+      const days = Math.floor((cur.t - now) / 864e5);
+      const left = $('.left', c);
+      if (open && days <= 120) {
+        left.textContent = days <= 0 ? 'Last day today' : days === 1 ? '1 day left' : `${days} days ${/starts|from/i.test(cur.m) ? 'to go' : 'left'}`;
+        left.hidden = false;
+      }
+      cards.push({c, k: open ? cur.t : 9e15});
+    });
+    const note = $('.board-note', board);
+    cards.sort((a, b) => a.k - b.k).forEach(({c}) => board.insertBefore(c, note));
+    if (!cards.length) note.insertAdjacentHTML('beforebegin', '<p class="up-when">New exam announcements will appear here.</p>');
+  }
+}
+
 /* ---------- YouTube: load the player only when tapped ---------- */
 $$('.ytbox').forEach(b => b.addEventListener('click', () => {
   if (b.querySelector('iframe')) return;

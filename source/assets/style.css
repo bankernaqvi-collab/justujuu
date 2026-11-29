@@ -206,3 +206,20 @@ ol.steps{counter-reset:s;list-style:none;padding:0;display:flex;flex-wrap:wrap;g
 ol.steps li{counter-increment:s;background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600}
 ol.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--omr);color:#fff;font-size:13px;margin-right:8px}
 ol.groups{columns:2 280px;padding-left:1.4em}ol.groups li{margin:.3em 0;break-inside:avoid}
+
+/* upcoming exams board (home hero) */
+.board{background:#fff;color:#141a3e;border-radius:16px;padding:clamp(16px,2.4vw,24px);border-top:10px solid #d23f5a;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.board-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.board-head h2{font-size:24px;margin:0}.board-head a{color:#2a3cb0;font-weight:600;white-space:nowrap}
+.up{border-bottom:1px dashed #f4ccd4;padding:14px 0}
+.up-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.org{font-weight:700;font-size:12.5px;background:#141a3e;color:#fff;border-radius:6px;padding:3px 9px}
+.left{font-weight:700;color:#d23f5a;font-size:14.5px;white-space:nowrap}
+.up h3{margin:8px 0 2px;font-size:19px}
+.up-sub{color:#555c80;font-size:14px;margin:0}
+.up-when{font-weight:600;margin:6px 0 10px}
+.up .btn{min-height:40px;padding:6px 14px;font-size:14.5px}
+.up .btn.ghost{color:#141a3e;border-color:#c9cff0}
+.board-note{font-size:13px;color:#555c80;margin:12px 0 0}
+@media(min-width:960px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start}}
+.hstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px;max-width:560px}.hstats div{border:1.5px solid rgba(255,255,255,.22);border-radius:10px;padding:10px 12px}.hstats b{display:block;font-size:26px;line-height:1.1}.hstats span{font-size:13.5px;color:#c9cff5}@media(max-width:600px){.hstats{grid-template-columns:repeat(2,minmax(0,1fr))}}

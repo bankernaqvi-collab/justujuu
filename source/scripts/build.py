@@ -48,7 +48,7 @@ os.makedirs(os.path.join(PUB, 'assets')); os.makedirs(os.path.join(PUB, 'data'))
 urls = []
 
 from urllib.parse import quote
-UR_MOTTO = 'ملازمت، داخلہ اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت معاونت'
+UR_MOTTO = 'تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت'
 UR_TEXT = quote(''.join(sorted(set('جستجو' + UR_MOTTO.replace(' ', '')))))
 LOGO = '''<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>'''
 
@@ -100,7 +100,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 {body}
 </main>
 <footer class="band"><div class="wrap">
-<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">Free preparation support for job, admission and professional tests<br><span lang="ur">ملازمت، داخلہ اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت معاونت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
 <div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
@@ -119,7 +119,7 @@ def write(path, content):
 def yt_band(compact=False):
     return f'''<section class="band soft"><div class="wrap yt">
 <div><h2>Watch lectures on JUSTUJU <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
-<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>free preparation support for job, admission and professional tests</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
 <div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Open channel</a></div></div>
 <button type="button" class="ytbox" data-list="{YT_LIST}" aria-label="Play the latest videos from JUSTUJU"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
 </div></section>'''
@@ -175,9 +175,11 @@ EXAMS = [
             ('Latest IT and AI', 10, [(CS, 'Artificial Intelligence'), (CS, 'Latest Developments in Computer Science and IT, 2024–26')])],
   'note': 'The syllabus in the advertisement says only "MS Office and IT related questions"; the split above is our practice guide, not an official breakdown.'},
  {'slug': 'ppsc-pms-general-knowledge', 'short': 'PMS General Knowledge', 'org': 'PPSC',
-  'title': 'PPSC PMS: General Knowledge Paper', 'badge': 'Full syllabus covered', 'closing': '',
-  'intro': "The General Knowledge paper of PPSC's Provincial Management Service (PMS) exam covers sections (a) to (k) below. Every topic in this syllabus has its own MCQs and study notes on this site.",
-  'facts': [('Syllabus sections', '11, from (a) Current Affairs to (k) Islamic Studies'), ('Topics', '62'), ('Study notes', '62 topic notes'), ('Fee', 'Free, always')],
+  'title': 'PPSC PMS 2026: General Knowledge Paper', 'badge': 'Applications open', 'closing': '30 November 2026',
+  'intro': "PPSC has advertised the Combined Competitive Examination 2026 (PMS) for 48 BS-17 posts. Its General Knowledge paper covers sections (a) to (k) below, and every topic has its own MCQs and study notes on this site.",
+  'facts': [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'), ('Qualification', 'Graduate (Second Division)'), ('Age', '21 to 32 years on 1 January 2027 (one-time relaxation)'),
+            ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Objective (MCQs), 100 marks'), ('Written exam', 'Date to be announced by PPSC'), ('Last date to apply', '30 November 2026')],
+  'source': 'PPSC Advertisement No. 12/2026 (8 November 2026). PPSC has also announced a revised paper pattern for this examination, including a separate Mental Ability and Reasoning paper.',
   'extra': '', 'full': 100, 'mins': 100,
   'areas': [], 'note': 'The mock spreads 100 questions across the sections in proportion to their number of topics. It is for practice; check the current paper pattern on the PPSC website.'},
 ]
@@ -220,12 +222,39 @@ def exam_card(ex, root=''):
     return f'<a class="card" href="{root}exams/{ex["slug"]}.html">{b}<h3>{e(ex["title"])}</h3>{when}<p>Syllabus-wise MCQs, notes and a {ex["full"]}-question mock test with topic-wise analysis.</p></a>'
 exams_teaser = ''.join(exam_card(x) for x in EXAMS)
 
+# Each phase: (show until this date, message). The browser shows the first phase not yet past,
+# counts the days left, and hides the card once every phase is over.
+UPCOMING = [
+ {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
+  'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-12-31', 'Written exam: date to be announced by PPSC')],
+  'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('past-papers.html#pms', 'Past papers')]},
+ {'org': 'FPSC', 'title': 'CSS 2027 written examination', 'sub': 'Written exam in 19 cities',
+  'phases': [('2026-12-04', 'Send printed application to FPSC by 4 December 2026'), ('2027-01-27', 'Written exam starts 27 January 2027'), ('2027-02-20', 'Written exam in progress')],
+  'links': [('css.html', 'CSS at a glance'), ('law.html', 'Constitutional Law')]},
+ {'org': 'KPPSC', 'title': 'KP PMS written examination', 'sub': 'PMS Officer BPS-17',
+  'phases': [('2026-12-30', 'Compulsory papers from 30 December 2026'), ('2027-01-16', 'Exam in progress: optional papers until 16 January 2027')],
+  'links': [('mcqs.html', 'Practise MCQs'), ('notes.html', 'Study notes')]},
+ {'org': 'PPSC', 'title': 'Junior Patrol Officer (BS-11)', 'sub': '187 posts · Punjab Ring Road Authority',
+  'phases': [('2026-12-07', 'Last date to apply: 7 December 2026'), ('2027-06-30', 'Written test: date to be announced')],
+  'links': [('exams/ppsc-junior-patrol-officer-2026.html', 'JPO mock test')]},
+ {'org': 'PPSC', 'title': 'Junior Computer Operator (BS-12)', 'sub': '17 posts · CTD Punjab Police',
+  'phases': [('2026-12-07', 'Last date to apply: 7 December 2026'), ('2027-06-30', 'Written test: date to be announced')],
+  'links': [('exams/ppsc-junior-computer-operator-ctd-2026.html', 'JCO mock test')]},
+]
+def up_card(u):
+    ph = '|'.join(f'{d}~{m}' for d, m in u['phases'])
+    first = u['phases'][0][1]
+    links = ''.join(f'<a class="btn{" red" if i == 0 else " ghost"}" href="{h}">{e(l)}</a>' for i, (h, l) in enumerate(u['links']))
+    return (f'<article class="up" data-phases="{e(ph)}"><div class="up-top"><span class="org">{e(u["org"])}</span><span class="left" hidden></span></div>'
+            f'<h3>{e(u["title"])}</h3><p class="up-sub">{e(u["sub"])}</p><p class="up-when">{e(first)}</p><div class="btns">{links}</div></article>')
+board = f'<div class="board" id="upcoming"><div class="board-head"><h2>Upcoming exams</h2><a href="exams.html">All exams ›</a></div>{"".join(up_card(u) for u in UPCOMING)}<p class="board-note">Dates from official announcements. Always confirm on the commission\'s website.</p></div>'
+
 home = f'''<section class="band hero"><div class="wrap">
-<div><p class="motto">Free preparation support for job, admission and professional tests<span lang="ur">ملازمت، داخلہ اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت معاونت</span></p>
-<h1>Free MCQs for PPSC, PMS and CSS</h1>
-<p class="lead">MCQs with answers and study notes in {len(data)} subjects. Practise topic by topic, take mock tests with topic-wise analysis, and track your results. No fees, ever.</p>
-<div class="btns"><a class="btn red" href="mcqs.html">Start practising</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Watch on YouTube</a></div></div>
-{sheet}
+<div><p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p>
+<h1>Exams are coming. Start preparing today.</h1>
+<p class="lead">MCQs, study notes, past papers and mock tests for PMS, CSS and PPSC exams, each test ending with a topic-wise analysis. No fees, ever.</p>
+<div class="btns"><a class="btn red" href="#upcoming">See upcoming exams</a><a class="btn ghost" href="mcqs.html">Practise MCQs</a></div><div class="hstats"><div><b>{len(data)}</b><span>Subjects</span></div><div><b>{NTOP}</b><span>Topics</span></div><div><b>{NOTE_COUNT}</b><span>Study notes</span></div><div><b>Free</b><span>Always</span></div></div></div>
+{board}
 </div></section>
 <section class="band"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
 <div class="grid">{cards}</div></div></section>
@@ -238,7 +267,7 @@ home = f'''<section class="band hero"><div class="wrap">
 </div></div></section>
 <section class="band"><div class="wrap"><h2>Real past papers</h2><p class="note">Questions that actually appeared in PMS General Knowledge papers from 2005 to 2026 and in other PPSC tests. Attempt a full paper and see your subject-wise analysis.</p><div class="btns"><a class="btn red" href="past-papers.html">Open past papers</a></div></div></section>
 <section class="band soft"><div class="wrap"><h2>Law for CSS and PMS</h2><p class="note">Constitutional Law is now live, with chapter notes and MCQs. Criminal, International, Muslim and Mercantile Law are on the way.</p><div class="btns"><a class="btn" href="law.html">Open the law section</a><a class="btn ghost" href="css.html">CSS at a glance</a></div></div></section>
-<section class="band"><div class="wrap"><h2>Prepare for announced exams</h2><p class="note">When PPSC or another commission announces a post whose syllabus we cover, it gets its own tab with a full mock test.</p><div class="grid">{exams_teaser}</div><p style="margin-top:16px"><a href="exams.html">All exams and guides</a></p></div></section>
+<section class="band"><div class="wrap"><h2>Exam tabs with mock tests</h2><p class="note">When PPSC or another commission announces a post whose syllabus we cover, it gets its own tab with a full mock test.</p><div class="grid">{exams_teaser}</div><p style="margin-top:16px"><a href="exams.html">All exams and guides</a></p></div></section>
 {yt_band()}'''
 write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
       f'Free MCQs with answers and study notes for PPSC, PMS, CSS and FPSC: Current Affairs, Pakistan Affairs, Everyday Science, Computer, Maths, English, Urdu and Islamic Studies.',
@@ -329,7 +358,7 @@ for ex in EXAMS:
 <span class="badge{"" if ex["closing"] else " ok"}">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Key facts</h2><div class="facts">{facts}</div>{ex["extra"]}
-<p class="note">Source: PPSC Advertisement No. 13/2026, published 22 November 2026. Always confirm details and apply on the official website, ppsc.gop.pk.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
+<p class="note">Source: {e(ex.get("source", "PPSC Advertisement No. 13/2026, published 22 November 2026."))} Always confirm details and apply on the official website, ppsc.gop.pk.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
 <span class="badge ok">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">{facts}</div></div></section>"""
@@ -524,7 +553,7 @@ write('css.html', page('css.html', 'CSS Examination at a Glance: Eligibility, MP
 # ---------- about, privacy, 404 ----------
 write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the free MCQ practice website of the JUSTUJU YouTube channel.',
   f'''<section class="band pagehead"><div class="wrap"><h1>About Justujuu</h1><p><span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif">جستجو</span> means "the search" or "the quest". It is the companion website of the JUSTUJU YouTube channel.</p></div></section>
-<section class="band"><div class="wrap prose"><h2>Our mission: free preparation support for job, admission and professional tests</h2><p>Good preparation should not depend on money. Every MCQ, study note, mock test and video on Justujuu and our YouTube channel is free, and always will be.</p><h2>What we do</h2><p>Justujuu gives students preparing for CSS, PMS, PPSC, FPSC and other competitive exams a free place to practise. Every MCQ has its answer, every topic can be taken as a timed test, and students with a free account can save their results and track their progress.</p>
+<section class="band"><div class="wrap prose"><h2>Our mission: a completely free educational and professional resource</h2><p>Good preparation should not depend on money. Every MCQ, study note, mock test and video on Justujuu and our YouTube channel is free, and always will be.</p><h2>What we do</h2><p>Justujuu gives students preparing for CSS, PMS, PPSC, FPSC and other competitive exams a free place to practise. Every MCQ has its answer, every topic can be taken as a timed test, and students with a free account can save their results and track their progress.</p>
 <h2>What's coming</h2><p>We will keep adding more MCQs, exam guides, job and scholarship updates, e-magazines and e-books.</p>
 <h2>Contact</h2><p>For questions, suggestions or to report a wrong answer, message us through our YouTube channel.</p><a class="btn red" href="{YT}" target="_blank" rel="noopener">JUSTUJU on YouTube</a></div></section>''', 'about'))
 write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Justujuu handles your account and test data.',
