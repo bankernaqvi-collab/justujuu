@@ -48,7 +48,7 @@ os.makedirs(os.path.join(PUB, 'assets')); os.makedirs(os.path.join(PUB, 'data'))
 urls = []
 
 from urllib.parse import quote
-UR_MOTTO = 'امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت سہولت'
+UR_MOTTO = 'امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت معاونت'
 UR_TEXT = quote(''.join(sorted(set('جستجو' + UR_MOTTO.replace(' ', '')))))
 LOGO = '''<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>'''
 
@@ -100,7 +100,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 {body}
 </main>
 <footer class="band"><div class="wrap">
-<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">Free facilitation for exams, jobs and professional tests<br><span lang="ur">امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت سہولت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">Free preparation support for exams, jobs and professional tests<br><span lang="ur">امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت معاونت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
 <div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
@@ -119,7 +119,7 @@ def write(path, content):
 def yt_band(compact=False):
     return f'''<section class="band soft"><div class="wrap yt">
 <div><h2>Watch lectures on JUSTUJU <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
-<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>free facilitation for every exam, job test and professional test</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>free preparation support for every exam, job test and professional test</b>. Watch the explanation, then practise the MCQs on this site.</p>
 <div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Open channel</a></div></div>
 <button type="button" class="ytbox" data-list="{YT_LIST}" aria-label="Play the latest videos from JUSTUJU"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
 </div></section>'''
@@ -221,7 +221,7 @@ def exam_card(ex, root=''):
 exams_teaser = ''.join(exam_card(x) for x in EXAMS)
 
 home = f'''<section class="band hero"><div class="wrap">
-<div><p class="motto">Free facilitation for exams, jobs and professional tests<span lang="ur">امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت سہولت</span></p>
+<div><p class="motto">Free preparation support for exams, jobs and professional tests<span lang="ur">امتحانات، ملازمتوں اور پیشہ ورانہ ٹیسٹوں کی تیاری میں مفت معاونت</span></p>
 <h1>Free MCQs for PPSC, PMS and CSS</h1>
 <p class="lead">MCQs with answers and study notes in {len(data)} subjects. Practise topic by topic, take mock tests with topic-wise analysis, and track your results. No fees, ever.</p>
 <div class="btns"><a class="btn red" href="mcqs.html">Start practising</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Watch on YouTube</a></div></div>
@@ -524,7 +524,7 @@ write('css.html', page('css.html', 'CSS Examination at a Glance: Eligibility, MP
 # ---------- about, privacy, 404 ----------
 write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the free MCQ practice website of the JUSTUJU YouTube channel.',
   f'''<section class="band pagehead"><div class="wrap"><h1>About Justujuu</h1><p><span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif">جستجو</span> means "the search" or "the quest". It is the companion website of the JUSTUJU YouTube channel.</p></div></section>
-<section class="band"><div class="wrap prose"><h2>Our mission: free facilitation for exams, jobs and professional tests</h2><p>Good preparation should not depend on money. Every MCQ, study note, mock test and video on Justujuu and our YouTube channel is free, and always will be.</p><h2>What we do</h2><p>Justujuu gives students preparing for CSS, PMS, PPSC, FPSC and other competitive exams a free place to practise. Every MCQ has its answer, every topic can be taken as a timed test, and students with a free account can save their results and track their progress.</p>
+<section class="band"><div class="wrap prose"><h2>Our mission: free preparation support for exams, jobs and professional tests</h2><p>Good preparation should not depend on money. Every MCQ, study note, mock test and video on Justujuu and our YouTube channel is free, and always will be.</p><h2>What we do</h2><p>Justujuu gives students preparing for CSS, PMS, PPSC, FPSC and other competitive exams a free place to practise. Every MCQ has its answer, every topic can be taken as a timed test, and students with a free account can save their results and track their progress.</p>
 <h2>What's coming</h2><p>We will keep adding more MCQs, exam guides, job and scholarship updates, e-magazines and e-books.</p>
 <h2>Contact</h2><p>For questions, suggestions or to report a wrong answer, message us through our YouTube channel.</p><a class="btn red" href="{YT}" target="_blank" rel="noopener">JUSTUJU on YouTube</a></div></section>''', 'about'))
 write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Justujuu handles your account and test data.',
