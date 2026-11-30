@@ -5,6 +5,10 @@ import json, re, sys, os, shutil, html, random
 
 SRC_JSON, NOTES_JSON, SRC, OUT = sys.argv[1:5]
 PAST = json.load(open(sys.argv[5], encoding='utf-8')) if len(sys.argv) > 5 else []
+BOOKS = json.load(open(sys.argv[6], encoding='utf-8')) if len(sys.argv) > 6 else []
+for b in BOOKS:
+    b['path'] = f'notes/{b["slug"]}.html'
+    for c in b['chapters']: c['path'] = f'notes/{b["slug"]}/{c["slug"]}.html'
 PUB = os.path.join(OUT, 'public')
 DOMAIN = 'https://justujuu.org'
 YT = 'https://www.youtube.com/@justuju601'
@@ -37,6 +41,7 @@ for sj in data:
         t['npath'] = t['path'][:-5] + '-notes.html' if t['note'] else ''
         plain = t.get('xl') or t['name'] == sj['name'] or t['name'].startswith('Mixed ')
         t['title'] = f"{t['name']} MCQs" if plain or sj['name'] not in ('English', 'Urdu', 'Islamic Studies') else f"{sj['name']} MCQs: {t['name']}"
+        if sj.get('compulsory'): t['title'] = f"{sj['name']} MCQs: {t['name']}"
 NOTE_COUNT = sum(1 for s in data for t in s['topics'] if t['note'])
 TOPIC = {(s['name'], t['name']): (s, t) for s in data for t in s['topics']}
 TOTAL = sum(s['count'] for s in data)
@@ -293,7 +298,7 @@ for s in data:
     sec = ('../law.html', 'Law') if s.get('law') else ('../mcqs.html', 'MCQs')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
 <h1>{e(s["name"])}{"" if s.get("law") else " MCQs"}</h1><p>{("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
-{'<div class="btns"><a class="btn red" href="#testmount">Mixed test from all topics</a></div>' if mixed else ''}</div></section>
+{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
@@ -306,7 +311,9 @@ for s in data:
         for qi, q in enumerate(t['qs']):
             opts = ''.join(f'<button type="button" class="opt{" key" if j == q["a"] else ""}" data-i="{j}"><span class="bub">{"ABCD"[j]}</span><span dir="auto">{e(o)}</span></button>' for j, o in enumerate(q['o']))
             img = f'<img class="qimg" src="../../assets/img/maths/{q["img"]}" alt="Diagram for question {qi+1}" loading="lazy">' if q.get('img') else ''
-            items.append(f'<article class="mcq" id="q{qi+1}" data-a="{q["a"]}"><div class="qn"><span class="no">{qi+1}.</span><span dir="auto">{e(q["q"])}</span></div>{img}<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}</p></article>')
+            exw = f'<span class="exw">Working: {e(q["ex"])}</span>' if q.get('ex') else ''
+            exa = f' data-ex="{e(q["ex"])}"' if q.get('ex') else ''
+            items.append(f'<article class="mcq" id="q{qi+1}" data-a="{q["a"]}"{exa}><div class="qn"><span class="no">{qi+1}.</span><span dir="auto">{e(q["q"])}</span></div>{img}<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{exw}</p></article>')
         n = len(t['qs'])
         sets = '' if n <= 50 else '<div class="sets" id="sets" role="group" aria-label="Question sets">' + ''.join(f'<button type="button" data-set="{k+1}" aria-pressed="{str(k==0).lower()}">{k*50+1}–{min(n,(k+1)*50)}</button>' for k in range((n + 49)//50)) + '<button type="button" data-set="all" aria-pressed="false">All</button></div>'
         prev_t = s['topics'][ti-1] if ti > 0 else None
@@ -335,7 +342,7 @@ for s in data:
             nav = '<div class="navrow" style="max-width:780px">' + (f'<a class="btn ghost" href="{prevn["slug"]}-notes.html">‹ {short(prevn)}</a>' if prevn else '<span></span>') + (f'<a class="btn" href="{nextn["slug"]}-notes.html">{short(nextn)} ›</a>' if nextn else f'<a class="btn" href="../{s["slug"]}.html">All {e(s["name"])} topics ›</a>') + '</div>'
             heading = t['note']['title'] if t['note']['title'] != t['name'] else t['name']
             nbody = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../{s["slug"]}.html">{e(s["name"])}</a></p>
-<h1>{e(heading)}: Study Notes</h1><p>{("Chapter " + t["chapter"] + " of the CSS and PMS " + e(s["name"]) + " notes: the main principles, each explained with a simple example. Read them, then test yourself.") if t.get("chapter") else ("Key facts, dates and names for the " + e(s["name"]) + " part of the PMS General Knowledge syllabus. Read them, then test yourself.")}</p>
+<h1>{e(heading)}: Study Notes</h1><p>{e(s["notes_intro"]) if s.get("notes_intro") else ("Chapter " + t["chapter"] + " of the CSS and PMS " + e(s["name"]) + " notes: the main principles, each explained with a simple example. Read them, then test yourself.") if t.get("chapter") else ("Key facts, dates and names for the " + e(s["name"]) + " part of the PMS General Knowledge syllabus. Read them, then test yourself.")}</p>
 <div class="btns"><a class="btn red" href="{t["slug"]}.html#testmount">Test yourself</a><a class="btn ghost" href="{t["slug"]}.html#practice">Practise MCQs</a></div></div></section>
 <section class="band"><div class="wrap"><article class="notes prose"{ur}>{nh}</article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="{t["slug"]}.html#testmount">Test yourself on this topic</a></div>{nav}</div></section>
@@ -502,8 +509,34 @@ write('law.html', page('law.html', 'Law for CSS and PMS: Free Modules | Justujuu
   f'''<section class="band pagehead"><div class="wrap"><h1>Law for CSS and PMS</h1><p>Free study modules for the law papers of CSS and PMS: notes, MCQs and tests for each subject, with lectures on our YouTube channel. All free, law included.</p>
 <div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe to hear when new modules go live</a><a class="btn ghost" href="css.html">CSS at a glance</a></div></div></section>
 {"".join(law_live(x) for x in live)}
+{"".join(f'<section class="band soft"><div class="wrap"><span class="badge ok">Now live</span><h2>{e(b["title"])}</h2><p class="note">{e(b["intro"])}</p>' + "".join(f'<div class="topic"><a class="t" href="{c["path"]}">{e(c["title"])}</a><span class="n">{e(c["sub"])}</span></div>' for c in b["chapters"]) + '</div></section>' for b in BOOKS if b["section"] == "law")}
 <section class="band soft"><div class="wrap"><h2>Coming soon</h2><p class="note">These modules are being prepared and will be added one by one.</p><div class="grid">{lawcards}</div></div></section>
 {yt_band()}''', 'law'))
+
+# ---------- notes books (case notes, Urdu PDF notes) ----------
+for b in BOOKS:
+    ur = b['lang'] == 'ur'
+    sec = ('law.html', 'Law', 'law') if b['section'] == 'law' else ('notes.html', 'Study notes', 'notes')
+    pdf_btn = f'<a class="btn light" href="../{b["pdf"]}" target="_blank" rel="noopener">Download full PDF</a>' if b.get('pdf') else ''
+    rows = ''.join(f'<div class="topic"><a class="t" href="{b["slug"]}/{c["slug"]}.html"{" lang=ur" if ur else ""}>{e(c["title"])}</a>' + (f'<span class="n">{e(c["sub"])}</span>' if c.get('sub') else '') + '</div>' for c in b['chapters'])
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../{sec[0]}">{sec[1]}</a></p>
+<h1{" lang=ur" if ur else ""}>{e(b["title"])}</h1><p>{e(b["intro"])}</p><div class="btns"><a class="btn red" href="{b["slug"]}/{b["chapters"][0]["slug"]}.html">Start reading</a>{pdf_btn}</div></div></section>
+<section class="band"><div class="wrap">{rows}</div></section>{yt_band()}"""
+    write(b['path'], page(b['path'], f'{b["short"]}: Study Notes for CSS and PMS | Justujuu', b['intro'], body, sec[2], urdu=ur))
+    for i, c in enumerate(b['chapters']):
+        prv = b['chapters'][i - 1] if i else None
+        nxt = b['chapters'][i + 1] if i + 1 < len(b['chapters']) else None
+        nav = '<div class="navrow" style="max-width:820px">' + (f'<a class="btn ghost" href="{prv["slug"]}.html"{" lang=ur" if ur else ""}>‹ {e(prv["title"][:42])}</a>' if prv else '<span></span>') + (f'<a class="btn" href="{nxt["slug"]}.html"{" lang=ur" if ur else ""}>{e(nxt["title"][:42])} ›</a>' if nxt else f'<a class="btn" href="../{b["slug"]}.html">All parts ›</a>') + '</div>'
+        if c.get('pages'):
+            content = '<p class="note">On a phone, tap a page to open it full size and zoom in, or download the full PDF.</p><div class="pdfpages" lang="ur">' + ''.join(f'<a href="../../assets/img/urdu/p{n:02d}.webp" target="_blank" rel="noopener"><img src="../../assets/img/urdu/p{n:02d}.webp" alt="{e(c["title"])}، صفحہ {n}" width="1020" height="1320" loading="lazy"></a>' for n in c['pages']) + '</div>'
+        else:
+            content = f'<article class="notes prose">{c["html"]}</article>'
+        sub = f'<p>{e(c["sub"])}</p>' if c.get('sub') else ''
+        cbody = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../{sec[0]}">{sec[1]}</a> › <a href="../{b["slug"]}.html"{" lang=ur" if ur else ""}>{e(b["short"])}</a></p>
+<h1{" lang=ur" if ur else ""}>{e(c["title"])}</h1>{sub}{('<div class="btns">' + pdf_btn.replace('href="../', 'href="../../') + '</div>') if pdf_btn else ''}</div></section>
+<section class="band"><div class="wrap">{content}<div style="margin-top:28px">{nav}</div></div></section>{yt_band()}"""
+        desc = (c.get('sub') and f'Case notes: {c["title"]} ({c["sub"]}). Background, facts, questions, reasoning and significance for CSS and PMS Constitutional Law.') or f'{b["intro"]}'
+        write(c['path'], page(c['path'], f'{c["title"]} | {b["short"]} | Justujuu', desc, cbody, sec[2], urdu=ur))
 
 # ---------- study notes corner ----------
 groups = ''
@@ -511,10 +544,13 @@ for sj in data:
     ns = [t for t in sj['topics'] if t['note']]
     if not ns: continue
     rows = ''.join(f'<div class="topic"><a class="t" href="{t["npath"]}">{e((("Chapter " + t["chapter"] + ": ") if t.get("chapter") else "") + t["note"]["title"])}</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}#testmount">Test</a></div>' for t in ns)
+    for b in BOOKS:
+        if b['subject'] == sj['name']:
+            rows += f'<div class="topic"><a class="t" href="{b["path"]}"{" lang=ur" if b["lang"] == "ur" else ""}>{e(b["title"])}</a><span class="n">{len(b["chapters"])} parts</span></div>'
     groups += f'<section class="band{" soft" if len(groups) % 2 else ""}" id="{sj["slug"]}"><div class="wrap"><h2>{e(sj["name"])}</h2>{rows}</div></section>'
 chips = ''.join(f'<a href="#{sj["slug"]}">{e(sj["name"])}</a>' for sj in data if any(t['note'] for t in sj['topics']))
-write('notes.html', page('notes.html', 'Free Study Notes for PMS, PPSC and CSS | Justujuu', 'Free study notes for every PMS General Knowledge topic and for CSS and PMS Constitutional Law, each linked to a test.',
-  f"""<section class="band pagehead"><div class="wrap"><h1>Study notes corner</h1><p>Short, fact-packed notes for every topic of the PMS General Knowledge syllabus, and chapter notes for Constitutional Law. Read a topic, then test yourself on it straight away.</p>
+write('notes.html', page('notes.html', 'Free Study Notes for PMS, PPSC and CSS | Justujuu', 'Free study notes for every PMS General Knowledge topic, Pakistan Economy, Urdu, Constitutional Law and 18 leading constitutional cases.',
+  f"""<section class="band pagehead"><div class="wrap"><h1>Study notes corner</h1><p>Fact-packed notes for every PMS General Knowledge topic, PMS compulsory Pakistan Economy and Urdu, Constitutional Law chapters and leading constitutional cases. Read a topic, then test yourself on it straight away.</p>
 <div class="chips" style="margin-top:14px">{chips}</div></div></section>{groups}{yt_band()}""", 'notes'))
 
 # ---------- CSS at a glance ----------
@@ -571,6 +607,7 @@ write('404.html', page('404.html', 'Page not found | Justujuu', 'Page not found.
 shutil.copy(os.path.join(SRC, 'style.css'), os.path.join(PUB, 'assets', 'style.css'))
 shutil.copy(os.path.join(SRC, 'app.js'), os.path.join(PUB, 'assets', 'app.js'))
 if os.path.isdir(os.path.join(SRC, 'img')): shutil.copytree(os.path.join(SRC, 'img'), os.path.join(PUB, 'assets', 'img'))
+if os.path.isdir(os.path.join(SRC, 'files')): shutil.copytree(os.path.join(SRC, 'files'), os.path.join(PUB, 'assets', 'files'))
 open(os.path.join(PUB, 'assets', 'favicon.svg'), 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><rect width="34" height="34" rx="8" fill="#141a3e"/>' + LOGO.split('aria-hidden="true">')[1])
 _fc = os.path.join(SRC, 'firebase-config.js')
 if os.path.exists(_fc): shutil.copy(_fc, os.path.join(PUB, 'assets', 'firebase-config.js'))

@@ -12,9 +12,9 @@ Free MCQ practice site for PMS, PPSC and CSS students in Pakistan. Companion to 
 - `source/scripts/build.py`: the site generator: all page templates, the EXAMS list (exam tabs), the LAW module list, past papers, sitemap, robots. Domain is `DOMAIN = 'https://justujuu.org'`.
 - `source/assets/app.js`, `style.css`: quiz engine (practice, tests, topic-wise analysis), accounts, search.
 - `source/assets/firebase-config.js`: Firebase web config. While `apiKey` is empty the site runs in "preview mode" (accounts saved in the visitor's browser only). Firebase is not set up yet.
-- `source/data/mcqs3.json`: 16 subjects, 106 topics, 25,920 MCQs (the bank the site uses). `notes3.json`: 68 study-notes pages keyed `Subject|Topic`. `past.json`: 722 past-paper MCQs with their source paper. A question may carry `img` (a diagram in `source/assets/img/maths/`); exam mock pools leave those out.
+- `source/data/mcqs4.json`: 17 subjects, 122 topics, 26,920 MCQs (the bank the site uses; mcqs3 + Pakistan Economy and Development). `notes4.json`: 84 study-notes pages keyed `Subject|Topic`. `books.json`: notes-only books (18 Leading Constitutional Cases under Law; Urdu Zaban o Adab as page images of the owner's PDF, whose text layer is garbled, in `source/assets/img/urdu/` + `assets/files/`). A question may carry `ex` (worked calculation shown under the answer). `past.json`: 722 past-paper MCQs with their source paper. A question may carry `img` (a diagram in `source/assets/img/maths/`); exam mock pools leave those out.
 - Subjects with `"law": true` (Constitutional Law) appear under the Law tab; their topics carry a `chapter` numeral.
-- `source/inputs/`: the owner's original Word/Excel/PDF files. **Not stored in this public repo** (git-ignored); the owner keeps them. The site only needs `source/data/`. To re-create data from the originals, put them back in `source/inputs/`, then: `parse.py` (Word bank) → `merge.py` (adds the Excel bank) → `notes.py` → `parse_new.py` (Constitutional Law, International Organizations, Mathematics, Four Leaders → mcqs3/notes3); `parse_past.py` for past papers.
+- `source/inputs/`: the owner's original Word/Excel/PDF files. **Not stored in this public repo** (git-ignored); the owner keeps them. The site only needs `source/data/`. To re-create data from the originals, put them back in `source/inputs/`, then: `parse.py` (Word bank) → `merge.py` (adds the Excel bank) → `notes.py` → `parse_new.py` (Constitutional Law, International Organizations, Mathematics, Four Leaders → mcqs3/notes3) → `parse_nov30.py` (Pakistan Economy, constitutional case notes, Urdu PDF → mcqs4/notes4/books); `parse_past.py` for past papers.
 - `firestore.rules`: database rules to paste into Firebase.
 
 ## Owner's content rules
@@ -25,6 +25,7 @@ Free MCQ practice site for PMS, PPSC and CSS students in Pakistan. Companion to 
 - Every test ends with a topic-wise (or syllabus-wise) analysis.
 - Past papers are unofficial compilations: keep the notice that they are not official PPSC keys.
 - New exam announcements: add an entry to `EXAMS` in build.py only if the syllabus is covered by the site's subjects.
-- Law section: Constitutional Law is live; other modules stay "coming soon" until the owner sends material.
+- Pakistan Economy and Development and Urdu are PMS compulsory subjects (new PPSC pattern).
+- Law section: Constitutional Law (6 chapters + 18 leading cases) is live; other modules stay "coming soon" until the owner sends material.
 - Site pages besides the generator's loops: Study notes corner (`notes.html`), CSS at a glance (`css.html`, owner-supplied facts).
 - Firebase and Google Analytics are not set up yet (waiting for the owner's config / G- ID).
