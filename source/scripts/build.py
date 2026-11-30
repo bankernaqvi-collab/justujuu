@@ -192,6 +192,30 @@ pms_secs = ['Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Envi
 counts = [len(docs(x)) for x in pms_secs]; tot = sum(counts)
 alloc = [max(2, round(100 * c / tot)) for c in counts]; alloc[0] += 100 - sum(alloc)
 EXAMS[2]['areas'] = [(f"({'abcdefghijk'[i]}) {n if n != CS else 'Computer Science and IT'}", alloc[i], [(n, t) for t in docs(n)]) for i, n in enumerate(pms_secs)]
+# PMS compulsory papers added by PPSC's revised pattern: Pakistan Economy and Development, and Urdu.
+PMS_FACTS = [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'), ('Paper', 'Compulsory, 100 marks (revised PMS pattern)'),
+             ('Written exam', 'Date to be announced by PPSC'), ('Last date to apply', '30 November 2026')]
+PMS_SRC = 'PPSC Advertisement No. 12/2026 (8 November 2026) and PPSC\'s revised PMS scheme of 10 compulsory papers of 100 marks each, which include Economy and Development and Urdu.'
+ECO = 'Pakistan Economy and Development'
+eco_t = docs(ECO); eco_n = [100 // len(eco_t)] * len(eco_t)
+for i in range(100 - sum(eco_n)): eco_n[i] += 1
+EXAMS += [
+ {'slug': 'ppsc-pms-pakistan-economy-and-development', 'short': 'PMS Economy and Development', 'org': 'PPSC',
+  'title': 'PPSC PMS 2026: Pakistan Economy and Development Paper', 'badge': 'Applications open', 'closing': '30 November 2026',
+  'intro': 'Pakistan Economy and Development is a compulsory paper in PPSC\'s revised PMS pattern. Every part of it below has its own MCQs and study notes on this site, and the mock test draws from all of them.',
+  'facts': PMS_FACTS, 'source': PMS_SRC, 'extra': '', 'full': 100, 'mins': 100,
+  'areas': [(t, eco_n[i], [(ECO, t)]) for i, t in enumerate(eco_t)],
+  'note': 'The mock spreads 100 questions evenly across the parts of the syllabus. It is for practice: PPSC has not yet published how much of this paper is objective, so check the current paper pattern on the PPSC website.'},
+ {'slug': 'ppsc-pms-urdu', 'short': 'PMS Urdu', 'org': 'PPSC', 'ur': True,
+  'title': 'PPSC PMS 2026: Urdu Paper', 'badge': 'Applications open', 'closing': '30 November 2026',
+  'intro': 'Urdu is a compulsory paper in PMS. Practise grammar, correct usage, idioms, proverbs and Urdu literature here, and read the full Urdu Zaban o Adab notes for the written part.',
+  'facts': PMS_FACTS, 'source': PMS_SRC,
+  'extra': '<h3>Study notes</h3><p>The Urdu notes, <span lang="ur">اردو زبان و ادب: فہم اور اظہار</span>, cover grammar, correct usage, idioms and proverbs, literary history, prose and poetry, letters, essays and précis.</p><p><a class="btn" href="../notes/urdu-zaban-o-adab.html">Read the Urdu notes</a></p>',
+  'full': 100, 'mins': 100,
+  'areas': [('Grammar, correct usage, idioms, proverbs and literature', 60, [('Urdu', 'Correct Usage, Grammar, Idioms, Proverbs and Literature')]),
+            ('Mixed Urdu', 40, [('Urdu', 'Mixed Urdu')])],
+  'note': 'The mock covers the objective side of the Urdu paper. It is for practice: the written part (essay, letters, précis and translation) is covered in the Urdu notes.'},
+]
 rnd = random.Random(11)
 for ex in EXAMS:
     tlist, tidx, areas = [], {}, []
@@ -232,7 +256,7 @@ exams_teaser = ''.join(exam_card(x) for x in EXAMS)
 UPCOMING = [
  {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
   'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-12-31', 'Written exam: date to be announced by PPSC')],
-  'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('past-papers.html#pms', 'Past papers')]},
+  'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('past-papers.html#pms', 'Past papers')]},
  {'org': 'FPSC', 'title': 'CSS 2027 written examination', 'sub': 'Written exam in 19 cities',
   'phases': [('2026-12-04', 'Send printed application to FPSC by 4 December 2026'), ('2027-01-27', 'Written exam starts 27 January 2027'), ('2027-02-20', 'Written exam in progress')],
   'links': [('css.html', 'CSS at a glance'), ('law.html', 'Constitutional Law')]},
@@ -369,11 +393,11 @@ for ex in EXAMS:
 <span class="badge ok">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">{facts}</div></div></section>"""
-    body += f"""<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/exam-{ex["slug"]}.json" data-title="{e(ex["short"])}: mock test" data-subject="{e(ex["short"])} mock" data-path="exams/{ex["slug"]}.html"></div></div></section>
+    body += f"""<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/exam-{ex["slug"]}.json" data-title="{e(ex["short"])}: mock test" data-subject="{e(ex["short"])} mock" data-path="exams/{ex["slug"]}.html" data-ur="{1 if ex.get("ur") else 0}"></div></div></section>
 <section class="band" id="syllabus"><div class="wrap"><h2>Syllabus and where to practise</h2><p class="note">{e(ex["note"])} Tap a topic to practise its MCQs or read its notes.</p>{areas}</div></section>
 {yt_band()}"""
     write(f'exams/{ex["slug"]}.html', page(f'exams/{ex["slug"]}.html', f'{ex["title"]}: Syllabus, MCQs and Mock Test | Justujuu',
-          f'{ex["title"]}: syllabus, key facts and a free {ex["full"]}-question mock test with topic-wise analysis, plus MCQs and study notes for every part of the syllabus.', body, 'exams'))
+          f'{ex["title"]}: syllabus, key facts and a free {ex["full"]}-question mock test with topic-wise analysis, plus MCQs and study notes for every part of the syllabus.', body, 'exams', urdu=bool(ex.get('ur'))))
 
 # ---------- search ----------
 write('search.html', page('search.html', 'Search MCQs | Justujuu', 'Search all MCQs with answers by keyword.',

@@ -324,7 +324,7 @@ function Test(mount, pool, meta) {
     const byTopic = breakdown(qs, ans, 't', meta.title), byArea = ex ? breakdown(qs, ans, 'g', meta.title) : null;
     const r = {title: meta.title, subject: meta.subject, url: meta.path || '', total: qs.length, correct, wrong, skipped, pct, secs, ts: Date.now(),
       topics: byTopic.map(x => ({t: x.name, u: x.tu, s: x.nu, n: x.n, c: x.c}))};
-    const weak = (byArea || byTopic).filter(x => x.n >= 2 && x.c / x.n < 0.6).slice(0, 3).map(x => x.name);
+    const low = (byArea || byTopic).filter(x => x.c / x.n < 0.6), weak = (low.some(x => x.n >= 2) ? low.filter(x => x.n >= 2) : low).slice(0, 3).map(x => x.name);
     const areaLink = x => `<a href="${esc(meta.path ? ROOT + meta.path : '')}#area-${esc(x.gid)}">Topics and notes</a>`;
     const analysis = `<h3 style="margin-top:26px">${byArea ? 'Syllabus-wise analysis' : 'Topic-wise analysis'}</h3>
       <p class="note">${weak.length ? 'Focus next on: <b>' + weak.map(esc).join(', ') + '</b>.' : 'No weak areas in this test. Well done.'} Weakest areas are listed first.</p>

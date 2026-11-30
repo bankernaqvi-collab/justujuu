@@ -9,7 +9,7 @@ Free MCQ practice site for PMS, PPSC and CSS students in Pakistan. Companion to 
 - Never edit files in `public/` by hand; they are overwritten by `./build.sh`.
 
 ## Layout
-- `source/scripts/build.py`: the site generator: all page templates, the EXAMS list (exam tabs), the LAW module list, past papers, sitemap, robots. Domain is `DOMAIN = 'https://justujuu.org'`.
+- `source/scripts/build.py`: the site generator: all page templates, the EXAMS list (exam tabs: JPO, JCO, and three PMS papers: General Knowledge, Pakistan Economy and Development, Urdu), the LAW module list, past papers, sitemap, robots. Domain is `DOMAIN = 'https://justujuu.org'`.
 - `source/assets/app.js`, `style.css`: quiz engine (practice, tests, topic-wise analysis), accounts, search.
 - `source/assets/firebase-config.js`: Firebase web config. While `apiKey` is empty the site runs in "preview mode" (accounts saved in the visitor's browser only). Firebase is not set up yet.
 - `source/data/mcqs4.json`: 17 subjects, 122 topics, 26,920 MCQs (the bank the site uses; mcqs3 + Pakistan Economy and Development). `notes4.json`: 84 study-notes pages keyed `Subject|Topic`. `books.json`: notes-only books (18 Leading Constitutional Cases under Law; Urdu Zaban o Adab as page images of the owner's PDF, whose text layer is garbled, in `source/assets/img/urdu/` + `assets/files/`). A question may carry `ex` (worked calculation shown under the answer). `past.json`: 722 past-paper MCQs with their source paper. A question may carry `img` (a diagram in `source/assets/img/maths/`); exam mock pools leave those out.
