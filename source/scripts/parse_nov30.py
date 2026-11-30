@@ -136,6 +136,19 @@ for c in EC:
     econ['topics'].append({'name': c['title'], 'chapter': str(c['num']), 'qs': [{k: v for k, v in x.items() if k != 'n'} for x in c['qs']]})
     notes[f'{econ["name"]}|{c["title"]}'] = {'title': c['title'], 'html': c['html']}
 bank.insert([s['name'] for s in bank].index('Pakistan Studies') + 1, econ)
+# The Constitutional Law chapter "Constitutional Cases" now uses the uploaded case notes (replacing its old summaries).
+def opening(h, limit=420):
+    m = re.search(r'<p>(.*?)</p>', h, re.S); t = html.unescape(m.group(1)) if m else ''
+    if len(t) <= limit: return t
+    cut = t[:limit]; k = cut.rfind('. ')
+    return (cut[:k + 1] if k > 150 else cut.rsplit(' ', 1)[0] + '…')
+idx = ('<p>Notes on the 18 landmark constitutional cases of Pakistan, in chronological order. Each case has its own page '
+       'with the background, facts, questions, arguments, the court\'s reasoning and its significance.</p>')
+for i, c in enumerate(CA, 1):
+    idx += (f'<h3>{i}. {e(c["title"])}</h3><p class="note">{e(c["cite"])}</p><p>{e(opening(c["html"]))}</p>'
+            f'<p><a href="../../notes/constitutional-cases/{c["slug"]}.html">Read the full case notes ›</a></p>')
+assert 'Constitutional Law|Constitutional Cases' in notes
+notes['Constitutional Law|Constitutional Cases'] = {'title': 'Constitutional Cases', 'html': idx}
 books = [
     {'slug': 'constitutional-cases', 'title': 'Leading Constitutional Cases', 'short': 'Constitutional cases', 'subject': 'Constitutional Law', 'section': 'law', 'lang': 'en',
      'intro': 'Case notes on the 18 landmark constitutional cases of Pakistan, in chronological order: background, facts, questions, arguments, reasoning and significance.',
