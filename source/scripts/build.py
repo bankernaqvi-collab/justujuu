@@ -73,7 +73,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
     navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
                     nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'search.html', 'Search', 'search'),
                     nav(YT, 'YouTube', 'yt', True)])
-    eng_js = f'\n<script src="{root}assets/english.js"></script>' if active == 'english' else ''
+    eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js"></script>') if active == 'english' else ''
     foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:6])
     foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
     return f'''<!DOCTYPE html>
@@ -702,7 +702,7 @@ if ENG:
     hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › CSS English</p>
 <h1>CSS English: Essay and Precis &amp; Composition</h1>
 <p>A free, step-by-step preparation path for both compulsory CSS English papers. Build your grammar and vocabulary first, then precis and comprehension, and then the essay. Every exercise is checked on the spot, and your progress report shows exactly what to fix next.</p>
-<div class="btns"><button type="button" class="btn red" id="engstart">Start my preparation</button><a class="btn ghost" href="english/vocabulary-builder.html">Today's word</a><a class="btn ghost" href="english/my-progress.html">My progress</a></div></div></section>
+<div class="btns"><button type="button" class="btn red" id="engstart">Start my preparation</button><a class="btn ghost" href="english/vocabulary-builder.html">Today's word</a><a class="btn ghost" href="english/my-progress.html">My progress</a><a class="btn ghost" href="#feedback">Give feedback</a></div></div></section>
 <section class="band"><div class="wrap"><div id="engsum"></div>
 <h2>Your path, step by step</h2><p class="note">Open a step to see its chapters. Ticks show what you have studied; tags show exercises that need work.</p>
 <div class="esteps">{steps_html}</div></div></section>

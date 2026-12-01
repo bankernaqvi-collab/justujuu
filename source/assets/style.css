@@ -326,3 +326,9 @@ details.more{margin:10px 0}details.more>summary{cursor:pointer;color:var(--blue)
 .estep .eng-row{padding:12px 16px}
 #engstart{font:inherit;font-weight:700}
 .btns .tag{align-self:center}
+.fbfloat{position:fixed;right:14px;bottom:14px;z-index:40;background:var(--omr);color:#fff;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);font-size:15px}
+.fbfloat:hover{filter:brightness(1.08)}
+@media print{.fbfloat{display:none}}
+#feedback{scroll-margin-top:110px}#feedback h2{scroll-margin-top:110px}
+.fbform .chk{display:flex;align-items:center;gap:10px}.fbform .chk input{width:22px;height:22px;flex:none;margin:0}
+.fbform button{font:inherit;font-weight:700}
