@@ -181,10 +181,10 @@ EXAMS = [
             ('Latest IT and AI', 10, [(CS, 'Artificial Intelligence'), (CS, 'Latest Developments in Computer Science and IT, 2024–26')])],
   'note': 'The syllabus in the advertisement says only "MS Office and IT related questions"; the split above is our practice guide, not an official breakdown.'},
  {'slug': 'ppsc-pms-general-knowledge', 'short': 'PMS General Knowledge', 'org': 'PPSC',
-  'title': 'PPSC PMS 2026: General Knowledge Paper', 'badge': 'Applications open', 'closing': '30 November 2026',
+  'title': 'PPSC PMS 2026: General Knowledge Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
   'intro': "PPSC has advertised the Combined Competitive Examination 2026 (PMS) for 48 BS-17 posts. Its General Knowledge paper covers sections (a) to (k) below, and every topic has its own MCQs and study notes on this site.",
   'facts': [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'), ('Qualification', 'Graduate (Second Division)'), ('Age', '21 to 32 years on 1 January 2027 (one-time relaxation)'),
-            ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Objective (MCQs), 100 marks'), ('Written exam', 'Date to be announced by PPSC'), ('Last date to apply', '30 November 2026')],
+            ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Objective (MCQs), 100 marks'), ('Written exam', 'Date to be announced by PPSC'), ('Applications', 'Closed on 30 November 2026')],
   'source': 'PPSC Advertisement No. 12/2026 (8 November 2026). PPSC has also announced a revised paper pattern for this examination, including a separate Mental Ability and Reasoning paper.',
   'extra': '', 'full': 100, 'mins': 100,
   'areas': [], 'note': 'The mock spreads 100 questions across the sections in proportion to their number of topics. It is for practice; check the current paper pattern on the PPSC website.'},
@@ -195,20 +195,20 @@ alloc = [max(2, round(100 * c / tot)) for c in counts]; alloc[0] += 100 - sum(al
 EXAMS[2]['areas'] = [(f"({'abcdefghijk'[i]}) {n if n != CS else 'Computer Science and IT'}", alloc[i], [(n, t) for t in docs(n)]) for i, n in enumerate(pms_secs)]
 # PMS compulsory papers added by PPSC's revised pattern: Pakistan Economy and Development, and Urdu.
 PMS_FACTS = [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'), ('Paper', 'Compulsory, 100 marks (revised PMS pattern)'),
-             ('Written exam', 'Date to be announced by PPSC'), ('Last date to apply', '30 November 2026')]
+             ('Written exam', 'Date to be announced by PPSC'), ('Applications', 'Closed on 30 November 2026')]
 PMS_SRC = 'PPSC Advertisement No. 12/2026 (8 November 2026) and PPSC\'s revised PMS scheme of 10 compulsory papers of 100 marks each, which include Economy and Development and Urdu.'
 ECO = 'Pakistan Economy and Development'
 eco_t = docs(ECO); eco_n = [100 // len(eco_t)] * len(eco_t)
 for i in range(100 - sum(eco_n)): eco_n[i] += 1
 EXAMS += [
  {'slug': 'ppsc-pms-pakistan-economy-and-development', 'short': 'PMS Economy and Development', 'org': 'PPSC',
-  'title': 'PPSC PMS 2026: Pakistan Economy and Development Paper', 'badge': 'Applications open', 'closing': '30 November 2026',
+  'title': 'PPSC PMS 2026: Pakistan Economy and Development Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
   'intro': 'Pakistan Economy and Development is a compulsory paper in PPSC\'s revised PMS pattern. Every part of it below has its own MCQs and study notes on this site, and the mock test draws from all of them.',
   'facts': PMS_FACTS, 'source': PMS_SRC, 'extra': '', 'full': 100, 'mins': 100,
   'areas': [(t, eco_n[i], [(ECO, t)]) for i, t in enumerate(eco_t)],
   'note': 'The mock spreads 100 questions evenly across the parts of the syllabus. It is for practice: PPSC has not yet published how much of this paper is objective, so check the current paper pattern on the PPSC website.'},
  {'slug': 'ppsc-pms-urdu', 'short': 'PMS Urdu', 'org': 'PPSC', 'ur': True,
-  'title': 'PPSC PMS 2026: Urdu Paper', 'badge': 'Applications open', 'closing': '30 November 2026',
+  'title': 'PPSC PMS 2026: Urdu Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
   'intro': 'Urdu is a compulsory paper in PMS. Practise grammar, correct usage, idioms, proverbs and Urdu literature here, and read the full Urdu Zaban o Adab notes for the written part.',
   'facts': PMS_FACTS, 'source': PMS_SRC,
   'extra': '<h3>Study notes</h3><p>The Urdu notes, <span lang="ur">اردو زبان و ادب: فہم اور اظہار</span>, cover grammar, correct usage, idioms and proverbs, literary history, prose and poetry, letters, essays and précis.</p><p><a class="btn" href="../notes/urdu-zaban-o-adab.html">Read the Urdu notes</a></p>',
@@ -218,6 +218,27 @@ EXAMS += [
   'note': 'The mock covers the objective side of the Urdu paper. It is for practice: the written part (essay, letters, précis and translation) is covered in the Urdu notes.'},
 ]
 rnd = random.Random(11)
+# FPSC Senior Auditor (BS-16), Consolidated Advertisement No. 4-B/2026 (Balochistan quota)
+ACC = 'Accounting, Auditing and Public Finance'
+acc_t = docs(ACC)
+ACC_W = [10, 5, 5, 7, 7, 5, 6, 5, 6, 6, 7, 5, 3, 3]
+assert len(acc_t) == len(ACC_W) == 14 and sum(ACC_W) == 80
+EXAMS.append(
+ {'slug': 'fpsc-senior-auditor-2026', 'short': 'Senior Auditor (FPSC)', 'org': 'FPSC',
+  'title': 'FPSC Senior Auditor (BS-16) 2026: Balochistan Quota', 'badge': 'Applications open', 'closing': '14 December 2026',
+  'intro': 'FPSC Consolidated Advertisement No. 4-B/2026 offers 160 posts of Senior Auditor (BS-16) on Balochistan quota in four departments. FPSC\'s Senior Auditor tests usually carry 20 marks of English and 80 marks of professional (accounting and auditing) questions. Both parts are covered on this site, and the mock test below follows that pattern.',
+  'facts': [('Advertisement', 'Consolidated No. 4-B/2026 (27 November 2026), "Join Public Service: Balochistan Quota"'),
+            ('Posts', '160 Senior Auditor (BS-16): Controller General of Accounts 73, Pakistan Military Accounts Department 44, Auditor General of Pakistan 29, Federal Board of Revenue 14'),
+            ('Qualification', "Second Class or Grade 'C' Master's or 4-year Bachelor's in Business Administration, Commerce, Accounting and Finance, Economics, Statistics or Mathematics; or a 2-year Bachelor's with ICMA (Operational Level), CA (Foundation/CAF) or ACCA (Knowledge Level). FBR posts: Master's in Commerce or Business Administration, or a Bachelor's in these with 3 years of accounting or auditing experience"),
+            ('Age', '20 to 28 years, plus 5 years general relaxation'), ('Domicile', 'Balochistan'),
+            ('Test', 'To be held shortly; FPSC will publish the schedule and syllabus on fpsc.gov.pk'), ('Last date to apply', '14 December 2026')],
+  'source': 'FPSC Consolidated Advertisement No. 4-B/2026 (27 November 2026). Test pattern from FPSC syllabi for earlier Senior Auditor tests.',
+  'extra': '<h3>Expected test pattern</h3><p>In earlier FPSC syllabi, the Senior Auditor test is an objective (MCQ) test: <b>Part I English, 20 marks</b> (grammar usage, sentence structuring, vocabulary) and <b>Part II Professional Test, 80 marks</b> (accounting principles and procedures; journal, ledger and cash book; annual budget; adjustments and depreciation; financial planning and cost accounting; heads of account and re-appropriation; audit objections; pension documents; public procurement rules).</p><p>FPSC\'s recent BS-16 and BS-17 syllabi also state a qualifying standard of 40% and negative marking of 0.25 for each wrong answer. Check the official syllabus for this advertisement when FPSC issues it.</p><div class="btns"><a class="btn" href="../mcqs/accounting-auditing-and-public-finance.html">Accounting and auditing MCQs and notes</a><a class="btn ghost" href="../mcqs/english.html">English MCQs</a></div>',
+  'full': 100, 'mins': 100,
+  'areas': [('English: Vocabulary', 7, [('English', 'Vocabulary: Synonyms and Antonyms')]), ('English: Grammar', 7, [('English', 'English Grammar')]),
+            ('English: Sentence structure and correction', 6, [('English', 'Sentence Structure and Correction')])]
+           + [(t, ACC_W[i], [(ACC, t)]) for i, t in enumerate(acc_t)],
+  'note': 'The split of the 80 professional marks across topics is our practice guide, weighted towards accounting and auditing as in earlier FPSC syllabi. It is not an official breakdown.'})
 for ex in EXAMS:
     tlist, tidx, areas = [], {}, []
     for ai, (aname, n, keys) in enumerate(ex['areas']):
@@ -258,6 +279,9 @@ UPCOMING = [
  {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
   'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-12-31', 'Written exam: date to be announced by PPSC')],
   'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('past-papers.html#pms', 'Past papers')]},
+ {'org': 'FPSC', 'title': 'Senior Auditor (BS-16), Balochistan quota', 'sub': '160 posts · Advertisement 4-B/2026',
+  'phases': [('2026-12-14', 'Last date to apply: 14 December 2026'), ('2027-06-30', 'Test: date to be announced by FPSC')],
+  'links': [('exams/fpsc-senior-auditor-2026.html', 'Senior Auditor mock test'), ('mcqs/accounting-auditing-and-public-finance.html', 'Accounting MCQs'), ('mcqs/english.html', 'English MCQs')]},
  {'org': 'FPSC', 'title': 'CSS 2027 written examination', 'sub': 'Written exam in 19 cities',
   'phases': [('2026-12-04', 'Send printed application to FPSC by 4 December 2026'), ('2027-01-27', 'Written exam starts 27 January 2027'), ('2027-02-20', 'Written exam in progress')],
   'links': [('css.html', 'CSS at a glance'), ('english.html', 'CSS English'), ('law.html', 'Constitutional Law')]},
@@ -286,6 +310,15 @@ home = f'''<section class="band hero"><div class="wrap">
 <div class="btns"><a class="btn red" href="#upcoming">See upcoming exams</a><a class="btn ghost" href="mcqs.html">Practise MCQs</a></div><div class="hstats"><div><b>{len(data)}</b><span>Subjects</span></div><div><b>{NTOP}</b><span>Topics</span></div><div><b>{NOTE_COUNT}</b><span>Study notes</span></div><div><b>Free</b><span>Always</span></div></div></div>
 {board}
 </div></section>
+<section class="band pmsband" id="pms"><div class="wrap"><p class="kicker">PPSC PMS 2026 · exam date awaited</p><h2>Applications have closed. Now prepare for PMS here, free.</h2>
+<p class="note">Everything for the PMS written exam in one place. Start with General Knowledge: every section has study notes, topic MCQs and a full mock test with a section-wise analysis.</p>
+<div class="grid pmsgrid">
+<a class="card pmsmain" href="exams/ppsc-pms-general-knowledge.html"><h3>General Knowledge mock test</h3><p>100 MCQs across all sections (a) to (k): current affairs, sciences, computer, maths, English, Urdu and Islamic Studies.</p><span class="go">Start the GK mock ›</span></a>
+<a class="card" href="notes.html"><h3>GK study notes</h3><p>Fact-packed notes for every General Knowledge topic.</p></a>
+<a class="card" href="past-papers.html#pms"><h3>PMS GK past papers</h3><p>Questions from real PMS papers, 2005 to 2026.</p></a>
+<a class="card" href="exams/ppsc-pms-pakistan-economy-and-development.html"><h3>Pakistan Economy and Development</h3><p>Compulsory paper: notes, MCQs and a mock test.</p></a>
+<a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and a mock test.</p></a>
+</div></div></section>
 <section class="band soft"><div class="wrap"><h2>New: CSS English preparation</h2><p class="note">Study notes for the English Essay and Precis &amp; Composition papers, exercises you can check on the spot, mock papers, and a personal progress report that shows your weak areas. Register free and start.</p><div class="btns"><a class="btn red" href="english.html">Start CSS English</a><a class="btn ghost" href="english/my-progress.html">My English progress</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
 <div class="grid">{cards}</div></div></section>
@@ -373,7 +406,10 @@ for s in data:
 <section class="band"><div class="wrap"><article class="notes prose"{ur}>{nh}</article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="{t["slug"]}.html#testmount">Test yourself on this topic</a></div>{nav}</div></section>
 {yt_band()}"""
-            write(t['npath'], page(t['npath'], f'{heading}: Study Notes for PMS and PPSC | Justujuu', f'Study notes on {t["name"]} for the PMS General Knowledge paper and PPSC tests: key facts, dates and names, with practice MCQs.', nbody, 'notes', urdu=s['ur']))
+            if s.get('professional'):
+                write(t['npath'], page(t['npath'], f'{heading}: Study Notes for FPSC Senior Auditor and Professional Tests | Justujuu', f'Study notes on {t["name"]} for FPSC Senior Auditor and other accounting and auditing tests, with practice MCQs.', nbody, 'notes'))
+            else:
+                write(t['npath'], page(t['npath'], f'{heading}: Study Notes for PMS and PPSC | Justujuu', f'Study notes on {t["name"]} for the PMS General Knowledge paper and PPSC tests: key facts, dates and names, with practice MCQs.', nbody, 'notes', urdu=s['ur']))
 
 # ---------- exam tabs ----------
 for ex in EXAMS:

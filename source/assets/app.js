@@ -307,7 +307,7 @@ function Test(mount, pool, meta) {
   mount.addEventListener('click', e => {
     if (!tick) return;
     const o = e.target.closest('.opt'), b = e.target.closest('[data-act],[data-go]');
-    if (o) { ans[idx] = +o.dataset.i; show(); if (idx < qs.length - 1) setTimeout(() => { if (tick && qs[idx] && ans[idx] >= 0) { idx++; show(); } }, 350); return; }
+    if (o) { ans[idx] = +o.dataset.i; show(); if (idx < qs.length - 1) setTimeout(() => { if (tick && idx < qs.length - 1 && ans[idx] >= 0) { idx++; show(); } }, 350); return; }
     if (!b) return;
     if (b.dataset.go) { idx = +b.dataset.go; confirming = false; show(); return; }
     const act = b.dataset.act;

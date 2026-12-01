@@ -281,3 +281,10 @@ tr.grp td{background:var(--soft);font-weight:700;color:var(--blue)}
 .eng-row .st{display:flex;gap:6px}
 .steps li{margin:.4em 0}
 details.more{margin:10px 0}details.more>summary{cursor:pointer;color:var(--blue);font-weight:600;padding:6px 0}
+/* PMS resources banner */
+.pmsband{background:linear-gradient(135deg,var(--deep),#24306e);color:#fff}
+.pmsband h2{color:#fff}.pmsband .note{color:#dfe3f7;max-width:760px}
+.pmsband .kicker{display:inline-block;background:var(--omr);color:#fff;font-weight:700;font-size:13.5px;letter-spacing:.03em;padding:5px 12px;border-radius:999px;margin:0 0 10px}
+.pmsgrid{margin-top:18px}.pmsgrid .card{background:#fff;color:var(--ink);text-decoration:none}
+.pmsgrid .pmsmain{border:2px solid var(--omr)}.pmsgrid .pmsmain .go{display:inline-block;margin-top:8px;font-weight:700;color:var(--omr)}
+@media(min-width:900px){.pmsgrid .pmsmain{grid-column:span 2}}
