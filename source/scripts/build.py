@@ -628,52 +628,67 @@ if ENG:
         return (f'<div class="ex" id="ex-{x["id"]}" data-ex="{x["id"]}"><h3>Exercise {x["id"]}: {e(x["title"])}</h3>'
                 f'{x["ins"]}{x["passage"]}{lst}{x.get("after", "")}<p class="note ex-js">Loading the exercise…</p></div>')
     def wrap_tables(h): return re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', h, flags=re.S)
-    # ---- learning path: basic skills first, essay last (essay unlocks after the foundations) ----
-    STEPS = [
-        ('start', 'Start here', 'How the module works and your study plan.', ['start-here']),
-        ('step1', 'Step 1: Grammar and sentence structure', 'The rules every answer depends on: tenses, articles, prepositions, conjunctions, punctuation, voice, narration, and correcting sentences.',
-         ['tenses', 'articles', 'prepositions', 'conjunctions', 'punctuation', 'active-passive-voice', 'direct-indirect-narration', 'modals-gerunds-clauses-tags', 'sentence-correction']),
-        ('step2', 'Step 2: Vocabulary builder', 'A new word every day with its meaning and usage, plus phrasal verbs, synonyms and antonyms, idioms and confusing pairs of words.',
-         ['vocabulary-builder', 'phrasal-verbs', 'vocabulary-grouping', 'idioms-one-word-substitutes', 'pairs-of-words']),
-        ('step3', 'Step 3: Precis, comprehension and translation', 'Read closely, shorten in your own words, answer to the point, and translate Urdu into clean English.',
-         ['precis-writing', 'precis-practice', 'reading-comprehension', 'comprehension-practice', 'translation']),
-        ('step4', 'Step 4: Essay', 'Topic analysis, research, outlines, thesis, paragraphs and style, a model essay and the marking rubric. Opens once your basic skills are built.',
-         ['essay-paper', 'choosing-the-topic', 'reading-research-notes', 'outline', 'writing-the-essay', 'paragraphs-hooks-sentences', 'style-and-exam-technique', 'model-essay', 'essay-rubric', 'essay-exercises']),
-        ('step5', 'Step 5: Exam practice', 'Paper strategy, two full Precis and Composition mock papers, and timed mock essays.',
-         ['attempting-the-paper', 'mock-paper-1', 'mock-paper-2', 'mock-essays']),
+    # ---- two corners (Paper 1 Essay, Paper 2 Precis & Composition), each built level by level ----
+    CORNERS = [
+        ('paper2', 'Paper 2: Precis & Composition', 'english/precis-corner.html',
+         'Grammar, vocabulary, sentence correction, comprehension, precis and translation: built from the sentence up, level by level.', [
+            ('Sentence foundations', 'Parts of speech, how sentences are built, and subject–verb agreement.', ['parts-of-speech', 'sentence-structure', 'subject-verb-agreement']),
+            ('Verbs and tenses', 'Tenses, modals and verb patterns, voice and narration.', ['tenses', 'modals-gerunds-clauses-tags', 'active-passive-voice', 'direct-indirect-narration']),
+            ('Articles, prepositions and connectors', 'The small words that carry big marks, plus pronouns, adjectives and adverbs.', ['articles', 'prepositions', 'conjunctions', 'pronouns-adjectives-adverbs']),
+            ('Punctuation and sentence correction', 'Punctuation rules, common errors of Pakistani English, and the correction question.', ['punctuation', 'common-errors', 'sentence-correction']),
+            ('Vocabulary', 'The daily word, roots and affixes, phrasal verbs, synonyms and antonyms, idioms and pairs of words.', ['vocabulary-builder', 'word-building', 'phrasal-verbs', 'vocabulary-grouping', 'synonyms-antonyms-practice', 'idioms-one-word-substitutes', 'pairs-of-words']),
+            ('Comprehension and precis', 'Read closely, answer in your own words, and write precis with titles.', ['reading-comprehension', 'comprehension-practice', 'precis-writing', 'precis-practice']),
+            ('Translation', 'Urdu into clear, correct English.', ['translation']),
+            ('Exam practice', 'Paper strategy and two full three-hour mock papers.', ['attempting-the-paper', 'mock-paper-1', 'mock-paper-2'])]),
+        ('paper1', 'Paper 1: English Essay', 'english/essay-corner.html',
+         'From a clear sentence to a full three-hour essay: paragraphs, arguments, thesis, outline, writing and self-marking, level by level.', [
+            ('Writing foundations', 'Clear formal sentences and well-built paragraphs.', ['writing-clear-sentences', 'building-paragraphs', 'paragraphs-hooks-sentences']),
+            ('The essay paper and the topic', 'What examiners reward and how to choose and analyse a topic.', ['essay-paper', 'choosing-the-topic']),
+            ('Thinking and research', 'Arguments, evidence, counter-arguments, fallacies, reading and notes.', ['critical-thinking-arguments', 'reading-research-notes']),
+            ('Thesis and outline', 'The thesis statement, the outline, and six model outlines.', ['thesis-workshop', 'outline', 'model-outlines']),
+            ('Writing the essay', 'Introduction, body and conclusion; style, coherence and exam technique.', ['writing-the-essay', 'style-and-exam-technique']),
+            ('Model essay and self-marking', 'A full model essay, the marking rubric and essay exercises.', ['model-essay', 'essay-rubric', 'essay-exercises']),
+            ('Mock essays', 'Timed essays from five topic sets, marked with the rubric.', ['mock-essays'])]),
     ]
-    LOCKED = set(STEPS[4][3]) | {'mock-essays'}
-    UNLOCK = {'n': 8, 'avg': 60}
+    LEVEL_RULE = {'cap': 6, 'avg': 60}   # next level opens when this level's chapters are studied and min(6, half) of its exercises are tried with 60% average
     VB = {'slug': 'vocabulary-builder', 'title': 'Daily vocabulary builder', 'kind': 'words', 'exercises': [], 'path': 'english/vocabulary-builder.html'}
     BYSLUG = {c['slug']: c for c in ECH}; BYSLUG['vocabulary-builder'] = VB
-    ORDER = [BYSLUG[s] for _, _, _, sl in STEPS for s in sl]
-    assert len(ORDER) == len(ECH) + 1 and {c['slug'] for c in ORDER} >= {c['slug'] for c in ECH}
-    STEP_OF = {s: (k, st) for k, st in enumerate(STEPS) for s in st[3]}
+    POS = {}   # slug -> (corner index, level index, chapter index in level)
+    for ci, (cid, ct, cp, cd, levels) in enumerate(CORNERS):
+        for li, (lt, ld, sl) in enumerate(levels):
+            for k, s in enumerate(sl): assert s not in POS, s; POS[s] = (ci, li, k)
+    assert set(POS) | {'start-here'} == set(BYSLUG), set(BYSLUG) ^ (set(POS) | {'start-here'})
     def ch_label(c): return c['title']
     WORDS = json.load(open(os.path.join(os.path.dirname(sys.argv[7]), 'words.json'), encoding='utf-8'))
     FEEDBACK = json.load(open(os.path.join(os.path.dirname(sys.argv[7]), 'feedback.json'), encoding='utf-8'))
     open(os.path.join(PUB, 'data', 'english-words.json'), 'w', encoding='utf-8').write(json.dumps(WORDS, ensure_ascii=False, separators=(',', ':')))
-    # the start page: replace the printed map and plan with the website's own path and plan
-    PLAN = [('1', 'Tenses and articles', 'Start the daily word habit'), ('2', 'Prepositions, conjunctions, voice and narration', 'Phrasal verbs'),
-            ('3', 'Punctuation, modals, gerunds, tags; sentence correction', 'Synonyms, antonyms and grouping of words'), ('4', 'Revise your mistake list', 'Idioms, one-word substitutes, pairs of words'),
-            ('5', 'Precis method: 3 precis a week from now on', 'Keep the daily word going'), ('6', 'Reading comprehension and translation', 'Essay opens: the paper, topic analysis, research'),
-            ('7', 'Precis and comprehension practice', 'Outlines and thesis statements; first timed essay'), ('8', 'Mixed revision of grammar and vocabulary', 'Paragraphs, style; second and third essays'),
-            ('9', 'Mock Paper 1 (3 hours)', 'Fourth essay; current-affairs topics'), ('10', 'Mock Paper 2 (3 hours)', 'Two timed mock essays')]
-    path_tbl = ('<h3>Your path through this module</h3><div class="scroll"><table><thead><tr><th>Step</th><th>What you will build</th></tr></thead><tbody>'
-                + ''.join(f'<tr><td>{e(t)}</td><td>{e(d)}</td></tr>' for sid, t, d, _ in STEPS[1:]) + '</tbody></table></div>'
-                + f'<p>The essay step opens after you have tried at least {UNLOCK["n"]} exercises in Steps 1 and 2 with an average score of {UNLOCK["avg"]}% or more. Strong grammar and vocabulary are what make an essay readable, so this order saves time.</p>')
-    plan_tbl = ('<h3>Suggested 10-week plan (about 2 hours a day)</h3><div class="scroll"><table><thead><tr><th>Week</th><th>Main work</th><th>Alongside</th></tr></thead><tbody>'
+    # start page: the two corners and the 10-week plan
+    PLAN = [('1', 'Sentence foundations', 'Writing clear sentences'), ('2', 'Verbs and tenses', 'Building paragraphs; hooks and variety'),
+            ('3', 'Articles, prepositions, connectors', 'The essay paper; choosing the topic'), ('4', 'Punctuation, common errors, correction', 'Critical thinking; research and notes'),
+            ('5', 'Vocabulary (keep the daily word going)', 'Thesis workshop; the outline'), ('6', 'Vocabulary practice', 'Model outlines; write three outlines'),
+            ('7', 'Comprehension and precis', 'Writing the essay; first timed essay'), ('8', 'Precis practice; translation', 'Style; model essay; second essay'),
+            ('9', 'Mock Paper 1 (3 hours)', 'Self-marking; third and fourth essays'), ('10', 'Mock Paper 2 (3 hours)', 'Two timed mock essays')]
+    path_tbl = ('<h3>Two corners, built level by level</h3><p>After you log in, the module opens into two corners, one for each paper. Work in both side by side: grammar and vocabulary make your essay readable, and essay skills make your precis and answers sharper.</p>'
+                + ''.join(f'<h3>{e(ct)}</h3><ol>' + ''.join(f'<li><b>{e(lt)}</b>: {e(ld)}</li>' for lt, ld, _ in levels) + '</ol>' for cid, ct, cp, cd, levels in CORNERS)
+                + f'<p>Level 1 of each corner is open from the start. Each next level opens when you have marked the chapters of the level before it as studied and tried at least half of its exercises (at most {LEVEL_RULE["cap"]}) with an average of {LEVEL_RULE["avg"]}% or more.</p>')
+    plan_tbl = ('<h3>Suggested 10-week plan (about 2 hours a day)</h3><div class="scroll"><table><thead><tr><th>Week</th><th>Paper 2: Precis &amp; Composition</th><th>Paper 1: Essay</th></tr></thead><tbody>'
                 + ''.join(f'<tr><td>{w}</td><td>{e(a)}</td><td>{e(b)}</td></tr>' for w, a, b in PLAN) + '</tbody></table></div>')
     st = BYSLUG['start-here']
-    st['html'] = re.sub(r'<h3>Map of these notes</h3>\s*<table>.*?</table>', path_tbl, st['html'], flags=re.S)
+    if 'Map of these notes' in st['html']:
+        st['html'] = re.sub(r'<h3>Map of these notes</h3>\s*<table>.*?</table>', path_tbl, st['html'], flags=re.S)
     st['html'] = re.sub(r'<h3>Suggested 10-week plan.*?</table>', plan_tbl, st['html'], flags=re.S)
     st['html'] = st['html'].replace('Daily habits that matter most: read one quality editorial or long-form article, note 10 new words with a sentence each,',
                                     'Daily habits that matter most: learn the <a href="vocabulary-builder.html">word of the day</a>, read one quality editorial or long-form article,')
+    st['html'] = st['html'].replace('These notes cover every part of the two CSS English papers set by FPSC, topic by topic, each with rules, examples and exercises; answers appear when you check your work on this website. The grammar rules follow the approach of the FPSC suggested books, but every explanation, passage and exercise here is written fresh for practice.',
+                                    'This module covers every part of the two CSS English papers set by FPSC, level by level, each lesson with rules, examples and exercises; answers appear when you check your work. The grammar rules follow the approach of the FPSC suggested books, but every explanation, passage and exercise here is written fresh for practice.')
     for c in ECH: c['html'] = c['html'].replace('Section 5B', 'the self-marking rubric chapter')
-    assert 'Your path through this module' in st['html'] and 'Main work' in st['html']
+    assert 'Two corners, built level by level' in st['html'] and 'Paper 1: Essay' in st['html']
 
-    idx = {'chapters': [{'slug': c['slug'], 'num': c.get('num', ''), 'title': c['title'], 'part': c.get('part', ''), 'kind': c['kind'], 'ex': c['exercises'], 'step': STEP_OF[c['slug']][0]} for c in ORDER],
-           'steps': [{'id': sid, 'title': t, 'chapters': sl} for sid, t, _, sl in STEPS], 'locked': sorted(LOCKED), 'unlock': UNLOCK,
+    idx = {'chapters': [{'slug': c['slug'], 'title': c['title'], 'kind': c['kind'], 'ex': c['exercises'],
+                         'corner': POS[c['slug']][0] if c['slug'] in POS else -1, 'level': POS[c['slug']][1] if c['slug'] in POS else -1}
+                        for c in [BYSLUG['start-here']] + [BYSLUG[s] for _, _, _, _, lv in CORNERS for _, _, sl in lv for s in sl]],
+           'corners': [{'id': cid, 'title': ct, 'path': cp, 'levels': [{'title': lt, 'chapters': sl} for lt, ld, sl in levels]} for cid, ct, cp, cd, levels in CORNERS],
+           'rule': LEVEL_RULE,
            'exercises': {k: {'id': k, 'title': x['title'], 'area': x['area'], 'chapter': x['chapter'], 'kind': x['kind'], 'max': x['max']} for k, x in EEX.items()},
            'rubric': ENG['rubric'], 'rubric_help': ENG['rubric_help'],
            'mocks': [{'slug': c['slug'], 'id': c['mock'], 'qs': c['qs']} for c in ECH if c['kind'] == 'mock']}
@@ -681,12 +696,13 @@ if ENG:
 
     def ch_row(c, root=''):
         exs = c['exercises']
-        sub = ('Exercises ' + (exs[0] if len(exs) == 1 else exs[0] + ' to ' + exs[-1])) if exs else ('A new word every day' if c['kind'] == 'words' else 'Full paper, self-marked' if c['kind'] == 'mock' else 'Write and self-mark' if c['kind'] == 'essays' else 'Notes')
-        return f'<div class="topic eng-row"><a class="t" href="{root}{c["path"]}">{e(ch_label(c))}</a><span class="n">{e(sub)}</span><span class="st" data-ch="{c["slug"]}"></span></div>'
-    steps_html = ''.join(
-        f'<details class="estep" id="{sid}" data-step="{k}"{" open" if k <= 1 else ""}><summary><span class="snum">{"★" if k == 0 else k}</span><span class="stitle"><b>{e(t)}</b><small>{e(d)}</small></span><span class="sprog" data-sprog="{k}"></span></summary>'
-        + (f'<div class="elock" data-lock="1" hidden></div>' if sid == 'step4' else '')
-        + ''.join(ch_row(BYSLUG[s]) for s in sl) + '</details>' for k, (sid, t, d, sl) in enumerate(STEPS))
+        sub = ('Exercises ' + (exs[0] if len(exs) == 1 else exs[0] + ' to ' + exs[-1])) if exs else ('A new word every day' if c['kind'] == 'words' else 'Full paper, self-marked' if c['kind'] == 'mock' else 'Write and self-mark' if c['kind'] == 'essays' else 'Lesson')
+        return f'<div class="topic eng-row"><a class="t" href="{root}{c["path"]}">{e(ch_label(c))}{" <span class=\"tag good\">New</span>" if c.get("new") else ""}</a><span class="n">{e(sub)}</span><span class="st" data-ch="{c["slug"]}"></span></div>'
+    def levels_html(ci, root=''):
+        cid, ct, cp, cd, levels = CORNERS[ci]
+        return ''.join(f'<details class="estep" id="{cid}-l{li + 1}" data-corner="{ci}" data-level="{li}"{" open" if li == 0 else ""}><summary><span class="snum">{li + 1}</span>'
+                       f'<span class="stitle"><b>Level {li + 1}: {e(lt)}</b><small>{e(ld)}</small></span><span class="sprog" data-lprog="{ci}-{li}"></span></summary>'
+                       f'<div class="elock" data-llock="{ci}-{li}" hidden></div>' + ''.join(ch_row(BYSLUG[s], root) for s in sl) + '</details>' for li, (lt, ld, sl) in enumerate(levels))
     fb_items = ''.join(f'<figure class="fbq"><blockquote>{e(f["text"])}</blockquote><figcaption>{e(f.get("name") or "A student")}{(" · " + e(f["where"])) if f.get("where") else ""}</figcaption></figure>' for f in FEEDBACK if f.get('approved'))
     def feedback_form(where):
         return f"""<section class="band soft" id="feedback"><div class="wrap" style="max-width:820px">{f'<h2>What students say</h2><div class="fbgrid">{fb_items}</div>' if fb_items else ''}
@@ -699,13 +715,16 @@ if ENG:
 <label>Your feedback<textarea name="message" rows="4" maxlength="1500" required></textarea></label>
 <label class="chk"><input type="checkbox" name="may_publish" value="yes"> You may show my feedback on the site (after approval)</label>
 <div class="btns"><button type="submit" class="btn red">Send feedback</button></div><p class="fbmsg note" role="status"></p></form></div></section>"""
+    corner_cards = ''.join(f"""<div class="corner" data-corner="{ci}"><p class="label">{'Paper 1' if cid == 'paper1' else 'Paper 2'} · {len(levels)} levels</p><h3>{e(ct.split(': ', 1)[1])}</h3><p>{e(cd)}</p>
+<ol class="clevels">{''.join(f'<li data-cl="{ci}-{li}">{e(lt)}</li>' for li, (lt, ld, sl) in enumerate(levels))}</ol>
+<div class="cprog" data-cprog="{ci}"></div><div class="btns"><a class="btn red" href="{cp}" data-cgo="{ci}">Enter the {'Essay' if cid == 'paper1' else 'Precis &amp; Composition'} corner</a></div></div>""" for ci, (cid, ct, cp, cd, levels) in enumerate(CORNERS))
     hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › CSS English</p>
 <h1>CSS English: Essay and Precis &amp; Composition</h1>
-<p>A free, step-by-step preparation path for both compulsory CSS English papers. Build your grammar and vocabulary first, then precis and comprehension, and then the essay. Every exercise is checked on the spot, and your progress report shows exactly what to fix next.</p>
+<p>A free, complete preparation path for both compulsory CSS English papers. Log in and the module opens into two corners, one for each paper, each built level by level from the basics to full three-hour mock papers. Every exercise is checked on the spot, and your progress report shows exactly what to fix next.</p>
 <div class="btns"><button type="button" class="btn red" id="engstart">Start my preparation</button><a class="btn ghost" href="english/vocabulary-builder.html">Today's word</a><a class="btn ghost" href="english/my-progress.html">My progress</a><a class="btn ghost" href="#feedback">Give feedback</a></div></div></section>
 <section class="band"><div class="wrap"><div id="engsum"></div>
-<h2>Your path, step by step</h2><p class="note">Open a step to see its chapters. Ticks show what you have studied; tags show exercises that need work.</p>
-<div class="esteps">{steps_html}</div></div></section>
+<h2>Your two corners</h2><p class="note">Work in both side by side. Level 1 of each corner is open from the start; each next level opens when you finish the one before it. New here? Read <a href="english/start-here.html">Start here</a> first.</p>
+<div class="corners">{corner_cards}</div></div></section>
 <section class="band soft"><div class="wrap prose" style="max-width:1000px"><h2>The two papers (FPSC syllabus)</h2><div class="scroll"><table class="stack"><thead><tr><th>Paper</th><th>Part</th><th class="num">Marks</th></tr></thead><tbody>
 <tr><td>English Essay</td><td>One or more essays from a wide choice of topics: research-based knowledge, articulation, expression and essay technique</td><td>100</td></tr>
 <tr><td>Precis and Composition</td><td>Precis writing (15 for the precis, 5 for the title)</td><td>20</td></tr>
@@ -716,27 +735,45 @@ if ENG:
 <tr><td>Precis and Composition</td><td>Pairs of words: explain and use five of ten confusing pairs</td><td>10</td></tr>
 <tr><td>Precis and Composition</td><td>Translation: ten Urdu sentences into English</td><td>10</td></tr></tbody></table></div>
 <p class="note">Suggested books in the FPSC syllabus: English Grammar in Use (Raymond Murphy), Practical English Usage (Michael Swan), The Little, Brown Handbook, A University Grammar of English (Quirk and Greenbaum), Write Better, Speak Better (Reader's Digest) and Modern English in Action (Henry Christ). Confirm the current syllabus on <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">fpsc.gov.pk</a>.</p></div></section>
-<section class="band"><div class="wrap"><h2>How it works</h2><ol class="steps"><li><b>Register free.</b> Your account keeps your scores, your words and your mistakes.</li><li><b>Follow the steps.</b> Grammar and sentence structure, then vocabulary, then precis and comprehension, then the essay.</li><li><b>Do the exercises.</b> Short answers are marked automatically; for longer ones you compare with the model answer and mark yourself.</li><li><b>Learn a word a day.</b> Meaning, Urdu meaning, usage and a quick check.</li><li><b>See your progress.</b> Scores by area, weak spots first, your mistake list and essay and precis trends.</li></ol></div></section>
+<section class="band"><div class="wrap"><h2>How it works</h2><ol class="steps"><li><b>Register free.</b> Your account keeps your scores, your words and your mistakes.</li><li><b>Enter a corner.</b> Paper 1 (Essay) and Paper 2 (Precis &amp; Composition), each in levels from the basics up.</li><li><b>Study and practise.</b> Every lesson has exercises. Short answers are marked automatically; for longer ones you compare with the model answer and mark yourself.</li><li><b>Open the next level.</b> Finish a level's chapters and exercises and the next level opens.</li><li><b>Learn a word a day</b> and <b>watch your progress</b>: scores by area, weak spots first, your mistake list, and essay, precis and mock records.</li></ol></div></section>
 {feedback_form('hub')}{yt_band()}"""
     write('english.html', page('english.html', 'CSS English Essay and Precis & Composition: Free Preparation Module | Justujuu',
-          'Free step-by-step CSS English preparation: grammar and sentence structure, a daily vocabulary builder, precis and comprehension, then the essay. Exercises checked on the spot and a progress report that shows your weak areas.', hub, 'english'))
+          'Free CSS English preparation in two corners, Essay and Precis & Composition, built level by level: lessons, extensive exercises checked on the spot, a daily vocabulary builder, mock papers and a progress report.', hub, 'english'))
+    for ci, (cid, ct, cp, cd, levels) in enumerate(CORNERS):
+        body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › {e(ct)}</p>
+<h1>{e(ct)}</h1><p>{e(cd)}</p><div class="btns"><a class="btn red" href="#" id="cgo" data-corner="{ci}">Start Level 1</a><a class="btn ghost" href="my-progress.html">My progress</a></div><div id="cbar" data-corner="{ci}"></div></div></section>
+<section class="band"><div class="wrap"><p class="note">Open a level to see its lessons. Ticks show what you have studied; tags show exercises that need work. Each next level opens when you finish the one before it.</p>
+<div class="esteps" data-corner="{ci}">{levels_html(ci, '../')}</div>
+<p style="margin-top:22px"><a href="{'precis-corner' if cid == 'paper1' else 'essay-corner'}.html">Go to the {'Precis &amp; Composition' if cid == 'paper1' else 'Essay'} corner ›</a></p></div></section>
+<script type="application/json" id="engdata">{jsonblob({'chapter': cid + '-corner', 'exercises': {}, 'corner': ci})}</script>
+{feedback_form(cid + '-corner')}{yt_band()}"""
+        write(cp, page(cp, f'{ct} Corner | CSS English | Justujuu', f'{ct}: free CSS English preparation level by level, with lessons, exercises checked online and a saved progress report.', body, 'english'))
 
-    def nav_for(i):
-        prev_, next_ = (ORDER[i - 1] if i else None), (ORDER[i + 1] if i + 1 < len(ORDER) else None)
-        return ('<div class="navrow">' + (f'<a class="btn ghost" href="{prev_["slug"]}.html">‹ {e(ch_label(prev_))}</a>' if prev_ else '<span></span>')
-                + (f'<a class="btn" href="{next_["slug"]}.html">{e(ch_label(next_))} ›</a>' if next_ else '<a class="btn" href="my-progress.html">My progress ›</a>') + '</div>')
+    def seq_for(c):
+        if c['slug'] == 'start-here': return None, BYSLUG[CORNERS[0][4][0][2][0]]
+        ci, li, k = POS[c['slug']]
+        flat = [s for _, _, sl in CORNERS[ci][4] for s in sl]
+        i = flat.index(c['slug'])
+        return (BYSLUG[flat[i - 1]] if i else None), (BYSLUG[flat[i + 1]] if i + 1 < len(flat) else None)
+    def nav_for(c):
+        prev_, next_ = seq_for(c)
+        cp = CORNERS[POS[c['slug']][0]][2].split('/')[-1] if c['slug'] in POS else '../english.html'
+        return ('<div class="navrow">' + (f'<a class="btn ghost" href="{prev_["slug"]}.html">‹ {e(ch_label(prev_))}</a>' if prev_ else f'<a class="btn ghost" href="{cp}">‹ Corner</a>' if c['slug'] in POS else '<span></span>')
+                + (f'<a class="btn" href="{next_["slug"]}.html">{e(ch_label(next_))} ›</a>' if next_ else f'<a class="btn" href="{cp}">Back to the corner ›</a>') + '</div>')
     def crumb_for(c):
-        k, (sid, t, _, sl) = STEP_OF[c['slug']]
-        pos = f' · chapter {sl.index(c["slug"]) + 1} of {len(sl)}' if len(sl) > 1 else ''
-        return t, f'<p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › <a href="../english.html#{sid}">{e(t)}</a></p>', pos
-    for i, c in enumerate(ORDER):
+        if c['slug'] == 'start-here':
+            return 'How the module works, the two papers and a 10-week plan', '<p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › Start here</p>', ''
+        ci, li, k = POS[c['slug']]; cid, ct, cp, cd, levels = CORNERS[ci]; lt, ld, sl = levels[li]
+        pos = f' · lesson {k + 1} of {len(sl)}' if len(sl) > 1 else ''
+        return (f'{ct} · Level {li + 1}: {lt}', f'<p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › <a href="{cp.split("/")[-1]}">{e(ct)}</a> › <a href="{cp.split("/")[-1]}#{cid}-l{li + 1}">Level {li + 1}</a></p>', pos)
+    for c in [BYSLUG['start-here']] + [BYSLUG[s] for s in POS]:
         stitle, crumb, pos = crumb_for(c)
-        lock_attr = ' data-locked="1"' if c['slug'] in LOCKED else ''
+        lockdiv = f'<div id="englock" data-corner="{POS[c["slug"]][0]}" data-level="{POS[c["slug"]][1]}"></div>' if c['slug'] in POS else '<div id="englock"></div>'
         if c['kind'] == 'words':
             body = f"""<section class="band pagehead"><div class="wrap">{crumb}
 <h1>Daily vocabulary builder</h1><p>One new word every day: its meaning, Urdu meaning, how to use it, and a quick check. Words you learn are saved to your progress.</p>
 <div class="btns"><a class="btn ghost" href="#wordbank">Word bank</a><a class="btn ghost" href="my-progress.html">My progress</a></div><div id="engbar"></div></div></section>
-<section class="band"><div class="wrap"><div id="engwords" class="eng"><p class="note">Loading today's word…</p></div>{nav_for(i)}</div></section>
+<section class="band"><div class="wrap"><div id="engwords" class="eng"><p class="note">Loading today's word…</p></div>{nav_for(c)}</div></section>
 <script type="application/json" id="engdata">{jsonblob({'chapter': 'vocabulary-builder', 'exercises': {}, 'words': True})}</script>
 {feedback_form('vocabulary-builder')}{yt_band()}"""
             write(c['path'], page(c['path'], 'Daily Vocabulary Builder: Word of the Day for CSS English | Justujuu',
@@ -757,15 +794,15 @@ if ENG:
         body = f"""<section class="band pagehead"><div class="wrap">{crumb}
 <h1>{e(ch_label(c))}</h1><p>{e(stitle)}{e(pos)}</p>
 <div class="btns">{exbtn}<a class="btn ghost" href="my-progress.html">My progress</a></div><div id="engbar"></div></div></section>
-<section class="band"><div class="wrap"><div id="englock"{lock_attr}></div><div class="eng-body"><article class="notes prose eng">{h}</article>{mount}
-<div id="engchap" data-ch="{c['slug']}"></div></div>{nav_for(i)}</div></section>
+<section class="band"><div class="wrap">{lockdiv}<div class="eng-body"><article class="notes prose eng">{h}</article>{mount}
+<div id="engchap" data-ch="{c['slug']}"></div></div>{nav_for(c)}</div></section>
 <script type="application/json" id="engdata">{jsonblob(data_)}</script>
 {yt_band()}"""
-        desc = f'{ch_label(c)}: free CSS English notes with exercises you can check online and a saved progress report. {stitle} of the Justujuu CSS English module.'
+        desc = f'{ch_label(c)}: free CSS English lesson with exercises you can check online and a saved progress report. {stitle}.'
         write(c['path'], page(c['path'], f'{ch_label(c)} | CSS English | Justujuu', desc, body, 'english', urdu=c['slug'] in ('translation', 'mock-paper-1', 'mock-paper-2')))
-    write('english/my-progress.html', page('english/my-progress.html', 'My CSS English Progress | Justujuu', 'Your CSS English preparation report: scores by area, weak topics, mistakes, essay and precis trends.',
+    write('english/my-progress.html', page('english/my-progress.html', 'My CSS English Progress | Justujuu', 'Your CSS English preparation report: both corners, scores by area, weak topics, mistakes, essay and precis trends.',
           """<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › My progress</p>
-<h1>My CSS English progress</h1><p>Your scores by area, the topics that need work, your mistake list, and your words, essay, precis and mock-paper records.</p></div></section>
+<h1>My CSS English progress</h1><p>Your levels in both corners, scores by area, the topics that need work, your mistake list, and your words, essay, precis and mock-paper records.</p></div></section>
 <section class="band"><div class="wrap" id="engprog"><p class="note">Loading your progress…</p></div></section>""" + feedback_form('my-progress'), 'english'))
 
 # ---------- CSS at a glance ----------

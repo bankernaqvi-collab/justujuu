@@ -332,3 +332,18 @@ details.more{margin:10px 0}details.more>summary{cursor:pointer;color:var(--blue)
 #feedback{scroll-margin-top:110px}#feedback h2{scroll-margin-top:110px}
 .fbform .chk{display:flex;align-items:center;gap:10px}.fbform .chk input{width:22px;height:22px;flex:none;margin:0}
 .fbform button{font:inherit;font-weight:700}
+/* CSS English: two corners */
+.corners{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:14px;max-width:1100px}
+.corner{border:2px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,24px);background:var(--bg);display:flex;flex-direction:column;gap:6px}
+.corner[data-corner="0"]{border-top:6px solid var(--blue)}.corner[data-corner="1"]{border-top:6px solid var(--omr)}
+.corners .corner:nth-child(1){border-top:6px solid var(--blue)}.corners .corner:nth-child(2){border-top:6px solid var(--omr)}
+.corner .label{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin:0}
+.corner h3{margin:0;font-size:22px}.corner>p{margin:4px 0}
+.clevels{margin:8px 0;padding-left:0;list-style:none;counter-reset:lv;display:grid;gap:4px}
+.clevels li{counter-increment:lv;padding:6px 10px;border-radius:8px;background:var(--soft);font-size:15px}
+.clevels li::before{content:counter(lv) ". ";font-weight:700}
+.clevels li.ok{background:var(--okbg)}.clevels li.ok::after{content:" ✓";color:var(--ok);font-weight:800}
+.clevels li.now{outline:2px solid var(--blue);background:var(--bg)}.clevels li.now::after{content:"  ◀ you are here";color:var(--blue);font-weight:700;font-size:13px}
+.clevels li.lk{opacity:.6}.clevels li.lk::after{content:" 🔒"}
+.cprog p{margin:6px 0 4px}.cprog .mini{width:100%;display:block}
+.corner .btns{margin-top:auto;padding-top:10px}
