@@ -6,11 +6,11 @@ const DATA = (() => { try { return JSON.parse($('#engdata').textContent); } catc
 const AREAS = ['Essay', 'Precis', 'Comprehension', 'Grammar', 'Vocabulary', 'Correction', 'Translation'];
 const AREA_HOME = {Essay: 'essay-exercises', Precis: 'precis-writing', Comprehension: 'reading-comprehension', Grammar: 'tenses', Vocabulary: 'vocabulary-grouping', Correction: 'sentence-correction', Translation: 'translation'};
 const MOCK_HELP = {Q1: 'precis-writing', Q2: 'reading-comprehension', Q3: 'tenses', Q4: 'sentence-correction', Q5: 'vocabulary-grouping', Q6: 'pairs-of-words', Q7: 'translation'};
-const PLAN = [['Tenses and articles', 'Read about the Essay paper and topic analysis'], ['Prepositions and conjunctions', 'Outline making: make 5 outlines'],
-  ['Punctuation and sentence correction', 'Introductions and thesis statements: write 5 introductions'], ['Phrasal verbs and pairs of words (first half)', 'First full essay, timed (3 hours)'],
-  ['Pairs of words (second half) and grouping of words', 'Body paragraphs, evidence, counter-arguments'], ['Precis method: 3 precis a week from now on', 'Second full essay; get it checked'],
-  ['Reading comprehension: 3 passages a week', 'Style, transitions, common mistakes'], ['Translation and idioms', 'Third and fourth essays'],
-  ['Mixed revision of all exercises', 'Fifth essay; current-affairs topics'], ['Two full mock papers (3 hours each)', 'Two full mock essays']];
+const PLAN = [['Tenses and articles', 'Start the daily word habit'], ['Prepositions, conjunctions, voice and narration', 'Phrasal verbs'],
+  ['Punctuation, modals, gerunds, tags; sentence correction', 'Synonyms, antonyms and grouping of words'], ['Revise your mistake list', 'Idioms, one-word substitutes, pairs of words'],
+  ['Precis method: 3 precis a week from now on', 'Keep the daily word going'], ['Reading comprehension and translation', 'Essay opens: the paper, topic analysis, research'],
+  ['Precis and comprehension practice', 'Outlines and thesis statements; first timed essay'], ['Mixed revision of grammar and vocabulary', 'Paragraphs, style; second and third essays'],
+  ['Mock Paper 1 (3 hours)', 'Fourth essay; current-affairs topics'], ['Mock Paper 2 (3 hours)', 'Two timed mock essays']];
 const PREFILL = /^(T2|A2|PR2|CJ2|PU1|PU2|SC\d|E4|T5|PU3)$/;
 const chURL = slug => ROOT + 'english/' + slug + '.html';
 const pct = (s, m) => m ? Math.round(s / m * 100) : 0;
@@ -24,7 +24,7 @@ const norm = (s, strict) => {
 
 /* ---------- saved progress ---------- */
 let P = null;
-const blank = () => ({v: 1, start: 0, read: {}, ex: {}, done: {}, essays: [], precis: [], mocks: [], errs: []});
+const blank = () => ({v: 1, start: 0, read: {}, ex: {}, done: {}, essays: [], precis: [], mocks: [], errs: [], words: {}, wsent: {}, wq: []});
 async function getP() {
   if (!Store.user) return null;
   if (!P) { P = Object.assign(blank(), (await Store.engLoad()) || {}); }
@@ -37,6 +37,26 @@ function exStat(id) {
   if (!a.length) return {st: 'Not started', best: null, last: null, n: 0};
   const ps = a.map(x => pct(x.s, x.m)), best = Math.max(...ps), last2 = ps.slice(-2);
   return {st: a.length >= 2 && last2.every(p => p >= 80) ? 'Mastered' : best >= 60 ? 'Developing' : 'Learning', best, last: ps[ps.length - 1], n: a.length};
+}
+/* Essay unlocks after the foundations (Steps 1 and 2): enough exercises tried with a decent average. */
+const FOUND = ['Grammar', 'Vocabulary', 'Correction'];
+function unlockState(ix) {
+  const u = ix.unlock, list = Object.values(ix.exercises).filter(x => x.kind !== 'practice' && FOUND.includes(x.area) && P && (P.ex[x.id] || []).length);
+  const avg = list.length ? Math.round(list.reduce((a, x) => a + exStat(x.id).best, 0) / list.length) : 0;
+  return {ok: !!P && list.length >= u.n && avg >= u.avg, tried: list.length, avg, need: u};
+}
+const lockMsg = (ls, signed) => `<div class="elock-in"><p class="label">🔒 The essay step opens after the basics</p>
+  <p>Strong grammar and vocabulary are what make an essay readable. Try at least <b>${ls.need.n} exercises</b> from Steps 1 and 2 with an average of <b>${ls.need.avg}%</b> or more.</p>
+  ${signed ? `<div class="unl"><span>Exercises tried: <b>${Math.min(ls.tried, ls.need.n)}/${ls.need.n}</b></span><span class="mini"><i style="width:${Math.min(100, ls.tried / ls.need.n * 100)}%"></i></span><span>Average: <b>${ls.avg}%</b> (need ${ls.need.avg}%)</span><span class="mini"><i style="width:${Math.min(100, ls.avg / ls.need.avg * 100)}%"></i></span></div>`
+    : '<p class="note">Register free so the site can track your exercises and open the essay step for you.</p>'}
+  <div class="btns"><a class="btn" href="${chURL('tenses')}">Step 1: Grammar</a><a class="btn ghost" href="${chURL('vocabulary-builder')}">Step 2: Vocabulary</a>${signed ? '' : `<button type="button" class="btn red" data-act="login">Sign up free</button>`}</div></div>`;
+const dayNo = ts => Math.floor((ts + 5 * 3600e3) / 864e5);            // Pakistan date
+const EPOCH = Date.UTC(2026, 11, 1);
+function wordDay(W) { const start = dayNo(P && P.start ? P.start : EPOCH); return Math.max(0, dayNo(Date.now()) - start); }
+function streak() {
+  if (!P) return 0;
+  const days = new Set(Object.values(P.words).map(dayNo)); let d = dayNo(Date.now()); if (!days.has(d)) d--;
+  let n = 0; while (days.has(d)) { n++; d--; } return n;
 }
 const stTag = st => `<span class="tag ${st === 'Mastered' ? 'good' : st === 'Learning' ? 'bad' : ''}">${esc(st)}</span>`;
 
@@ -52,6 +72,8 @@ async function record(rec) {
   if (rec.precis) P.precis.push(Object.assign({ts: now}, rec.precis));
   if (rec.essay) P.essays.push(Object.assign({ts: now}, rec.essay));
   if (rec.mock) P.mocks.push(Object.assign({ts: now}, rec.mock));
+  if (rec.word) { P.words[rec.word] = now; if (rec.sent) P.wsent[rec.word] = rec.sent.slice(0, 300); }
+  if (rec.wq) { P.wq.push(Object.assign({ts: now}, rec.wq)); P.wq = P.wq.slice(-60); }
   if (!P.start) P.start = now;
   try { await putP(); } catch (e) { alert('Could not save: ' + friendly(e)); return false; }
   refreshBar();
@@ -404,12 +426,94 @@ if (DATA) {
     if ($('#engmock')) MockPaper($('#engmock'));
     if ($('#engessay')) EssayLog($('#engessay'));
     chapterButton(); refreshBar();
+    if ($('#engwords')) WordsPage($('#engwords'));
   };
-  waitAuth().then(async u => { if (u) { try { await getP(); } catch (e) { console.warn(e); } } boot(); });
+  waitAuth().then(async u => {
+    if (u) { try { await getP(); } catch (e) { console.warn(e); } }
+    const lk = $('#englock[data-locked]');
+    if (lk) {
+      const ix = await loadIdx(), ls = unlockState(ix);
+      if (!ls.ok) {
+        lk.innerHTML = lockMsg(ls, !!u); lk.classList.add('elock');
+        const body = $('.eng-body'); if (body) body.hidden = true;
+        const b = $('[data-act=login]', lk); if (b) b.onclick = goLogin;
+        return;
+      }
+    }
+    boot();
+  });
 }
 
+/* ---------- daily vocabulary builder ---------- */
+const wordCard = (w, opts = {}) => `<div class="wcard${opts.big ? ' big' : ''}"><div class="whead"><h2>${esc(w.w)}</h2><span class="tag">${esc(w.pos)}</span></div>
+  <p class="wm">${esc(w.m)}</p><p class="wur" lang="ur" dir="rtl">${esc(w.ur)}</p><p class="wex"><b>Example:</b> ${esc(w.ex).replace(new RegExp('\\b(' + w.w.slice(0, Math.max(4, w.w.length - 2)) + '\\w*)', 'i'), '<mark>$1</mark>')}</p>
+  <p class="wsa"><span><b>Synonyms:</b> ${esc(w.syn)}</span><span><b>Opposite:</b> ${esc(w.ant)}</span></p></div>`;
+async function WordsPage(el) {
+  const W = await loadWords(), d = wordDay(W), N = W.length;
+  const todayIx = d % N, bank = (d >= N ? W.map((_, i) => i) : Array.from({length: d + 1}, (_, i) => i)).reverse();
+  const draw = () => {
+    const w = W[todayIx], learnt = P && P.words[w.w];
+    const known = P ? Object.keys(P.words).length : 0;
+    el.innerHTML = `${Store.user ? `<div class="stats wstats"><div class="stat"><b>${known}</b><span>Words learnt</span></div><div class="stat"><b>${streak()}</b><span>Day streak</span></div><div class="stat"><b>Day ${d + 1}</b><span>of your word plan</span></div></div>` : ''}
+      <p class="label wlabel">Word of the day</p>${wordCard(w, {big: true})}
+      <div class="wuse"><label class="lbl" for="wsent">Use it: write your own sentence with “${esc(w.w)}”</label>
+      <textarea id="wsent" rows="2" placeholder="Write one sentence of your own">${esc((P && P.wsent[w.w]) || '')}</textarea>
+      <div class="btns">${learnt ? `<span class="tag good">Learnt on ${fmtDate(learnt)}</span><button type="button" class="btn ghost" data-act="learn">Update my sentence</button>` : `<button type="button" class="btn red" data-act="learn">I've learnt this word</button>`}</div>
+      <p class="note">Tip: say the word aloud, then use it once today in speech or writing. Come back tomorrow for a new word.</p></div>
+      <section class="wquiz"><h2>Quick check</h2><p class="note">${bank.length >= 5 ? 'Five questions on words you have met so far.' : 'Five questions from the first words of your plan.'} Choose the correct meaning.</p><div id="wq"><button type="button" class="btn" data-act="quiz">Start the quick check</button></div></section>
+      <section id="wordbank"><h2>Word bank</h2><p class="note">Every word you have met so far, newest first. Tap a word to see it in full.</p>
+      <div class="wbank">${bank.map(i => { const x = W[i], k = P && P.words[x.w]; return `<details class="wb${k ? ' ok' : ''}"><summary><b>${esc(x.w)}</b> <span class="note">${esc(x.m)}</span>${k ? ' <span class="tag good">Learnt</span>' : ''}</summary>${wordCard(x)}</details>`; }).join('')}</div></section>`;
+    $('[data-act=learn]', el).onclick = async ev => {
+      const sent = $('#wsent', el).value.trim();
+      if (sent && !new RegExp(w.w.slice(0, Math.max(4, w.w.length - 2)), 'i').test(sent)) { if (!confirm(`Your sentence does not seem to use “${w.w}”. Save anyway?`)) return; }
+      ev.target.disabled = true;
+      if (await record({word: w.w, sent})) { toast('Saved. See you tomorrow for a new word!'); draw(); } else ev.target.disabled = false;
+    };
+    $('[data-act=quiz]', el).onclick = () => quiz($('#wq', el));
+  };
+  function quiz(box) {
+    const pool = bank.length >= 5 ? bank : W.map((_, i) => i).slice(0, 12);
+    const pick = pool.slice().sort(() => Math.random() - 0.5).slice(0, 5);
+    const qs = pick.map(i => { const others = W.map((_, j) => j).filter(j => j !== i).sort(() => Math.random() - 0.5).slice(0, 3); const opts = [i, ...others].sort(() => Math.random() - 0.5); return {i, opts}; });
+    let k = 0, got = 0; const wrong = [];
+    const show = () => {
+      if (k === qs.length) {
+        box.innerHTML = `<div class="ex-score"><b>${got} / ${qs.length}</b> <span class="note">${pct(got, qs.length)}%</span></div>${wrong.length ? `<p>Revise: ${wrong.map(i => `<b>${esc(W[i].w)}</b> (${esc(W[i].m)})`).join('; ')}</p>` : '<p>All correct. Well done!</p>'}
+          ${saveRow()}<div class="btns"><button type="button" class="btn ghost" data-act="again">Another check</button></div>`;
+        $('[data-act=again]', box).onclick = () => quiz(box);
+        $('[data-act=save]', box).onclick = async ev => { ev.target.disabled = true; const errs = wrong.map(i => ({ex: 'Words', area: 'Vocabulary', q: 'Meaning of “' + W[i].w + '”', a: '', c: W[i].m})); if (await record({wq: {s: got, m: qs.length}, errs})) { ev.target.parentElement.innerHTML = '<span class="tag good">Saved to your progress</span>'; } else ev.target.disabled = false; };
+        return;
+      }
+      const q = qs[k];
+      box.innerHTML = `<p class="note">Question ${k + 1} of ${qs.length}</p><p class="wqq">What does <b>${esc(W[q.i].w)}</b> mean?</p><div class="lopts">${q.opts.map((j, n) => `<button type="button" class="lopt" data-j="${j}"><b>${'abcd'[n]}</b> ${esc(W[j].m)}</button>`).join('')}</div>`;
+      $$('.lopt', box).forEach(b => b.onclick = () => {
+        const ok = +b.dataset.j === q.i; if (ok) got++; else wrong.push(q.i);
+        $$('.lopt', box).forEach(o => { o.disabled = true; if (+o.dataset.j === q.i) o.classList.add('right'); else if (o === b) o.classList.add('wrong'); });
+        setTimeout(() => { k++; show(); }, ok ? 700 : 1600);
+      });
+    };
+    show();
+  }
+  draw();
+}
+
+/* ---------- feedback (Netlify Forms: read first, shown on the site only after approval) ---------- */
+$$('form.fbform').forEach(f => f.addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const msg = $('.fbmsg', f), btn = $('button[type=submit]', f);
+  if (!f.message.value.trim()) { msg.textContent = 'Please write your feedback first.'; return; }
+  btn.disabled = true; msg.textContent = 'Sending…';
+  try {
+    const r = await fetch('/', {method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(new FormData(f)).toString()});
+    if (!r.ok) throw new Error(r.status);
+    f.reset(); msg.textContent = 'Thank you! Your feedback has been sent. If you allowed it, it may appear here after approval.';
+  } catch (e) { msg.textContent = 'Sorry, your feedback could not be sent just now. Please try again later.'; }
+  btn.disabled = false;
+}));
+
 /* ---------- progress report (shared by the hub summary and the full report) ---------- */
-let IDX = null;
+let IDX = null, WRD = null;
+const loadWords = () => WRD || (WRD = fetch(ROOT + 'data/english-words.json').then(r => r.json()));
 const loadIdx = () => IDX || (IDX = fetch(ROOT + 'data/english-index.json').then(r => r.json()));
 function analyse(ix) {
   const exs = Object.values(ix.exercises), scored = exs.filter(x => x.kind !== 'practice');
@@ -420,11 +524,13 @@ function analyse(ix) {
     return {a, total: list.length, tried: tried.length, mast: list.filter(x => st[x.id].st === 'Mastered').length, avg};
   });
   const chap = Object.fromEntries(ix.chapters.map(c => [c.slug, c]));
-  const weak = [];
+  const ls = unlockState(ix), weak = [];
   const learn = scored.filter(x => st[x.id].st === 'Learning').sort((a, b) => st[a.id].best - st[b.id].best);
   learn.slice(0, 6).forEach(x => weak.push({lvl: 3, html: `<b>${esc(x.id)} ${esc(x.title)}</b>: best ${st[x.id].best}%. Re-read <a href="${chURL(x.chapter)}">${esc(chap[x.chapter].title)}</a> and redo it after 3 days.`}));
   areas.filter(r => r.tried >= 2 && r.avg < 60).forEach(r => weak.push({lvl: 3, html: `<b>${r.a}</b> needs work overall: your average best score across ${r.tried} exercises is ${r.avg}%.`}));
-  if (P.essays.length) {
+  if (!ls.ok) weak.push({lvl: 1, html: `<b>Essay step:</b> opens after the basics. Exercises tried in Steps 1 and 2: ${Math.min(ls.tried, ls.need.n)}/${ls.need.n}, average ${ls.avg}% (need ${ls.need.avg}%).`});
+  if (!Object.values(P.words || {}).some(t => dayNo(t) === dayNo(Date.now()))) weak.push({lvl: 1, html: `Learn <a href="${chURL('vocabulary-builder')}">today's word</a> and use it in a sentence.`});
+  if (!ls.ok) {} else if (P.essays.length) {
     const avgs = ix.rubric.map(([c, mx], k) => ({c, mx, p: pct(P.essays.reduce((s, e) => s + e.scores[k], 0) / P.essays.length, mx)})).sort((a, b) => a.p - b.p);
     if (avgs[0].p < 70) weak.push({lvl: 2, html: `<b>Essay: ${esc(avgs[0].c)}</b> is your weakest rubric line (average ${avgs[0].p}%). Study <a href="${chURL(ix.rubric_help[avgs[0].c])}">this chapter</a> and focus on it in your next essay.`});
     const last = P.essays[P.essays.length - 1];
@@ -447,37 +553,62 @@ function analyse(ix) {
   open.forEach(e => { byArea[e.area] = (byArea[e.area] || 0) + 1; });
   const top = Object.entries(byArea).sort((a, b) => b[1] - a[1])[0];
   if (top && top[1] >= 5) weak.push({lvl: 2, html: `You have <b>${top[1]} open mistakes in ${esc(top[0])}</b>. Go through <a href="#mistakes">your mistake list</a> and mark the ones you have fixed.`});
-  areas.filter(r => !r.tried).forEach(r => weak.push({lvl: 1, html: `You have not tried any <b>${r.a}</b> exercises yet. <a href="${chURL(AREA_HOME[r.a])}">Start here</a>.`}));
+  areas.filter(r => !r.tried && (ls.ok || r.a !== 'Essay')).forEach(r => weak.push({lvl: 1, html: `You have not tried any <b>${r.a}</b> exercises yet. <a href="${chURL(AREA_HOME[r.a])}">Start here</a>.`}));
   const close = scored.filter(x => st[x.id].st === 'Developing' && st[x.id].best >= 80);
   if (close.length) weak.push({lvl: 0, html: `Close to mastery: ${close.slice(0, 8).map(x => `<a href="${chURL(x.chapter)}#ex-${x.id}">${esc(x.id)}</a>`).join(', ')}. Redo each once more, a few days later.`});
   weak.sort((a, b) => b.lvl - a.lvl);
-  return {scored, st, areas, weak, chap, open};
+  return {scored, st, areas, weak, chap, open, ls};
 }
 const week = () => P.start ? Math.min(10, Math.floor((Date.now() - P.start) / 6048e5) + 1) : 1;
-const planBox = () => { const w = week(), p = PLAN[w - 1]; return `<div class="eng-plan"><p class="label">Week ${w} of your 10-week plan</p><p><b>Precis and Composition:</b> ${esc(p[0])}<br><b>Essay:</b> ${esc(p[1])}</p><p class="note">Daily habit: read one quality editorial, note 10 new words with a sentence each, and write one paragraph by hand.</p></div>`; };
+const planBox = () => { const w = week(), p = PLAN[w - 1]; return `<div class="eng-plan"><p class="label">Week ${w} of your 10-week plan</p><p><b>Main work:</b> ${esc(p[0])}<br><b>Alongside:</b> ${esc(p[1])}</p><p class="note">Daily habit: learn <a href="${chURL('vocabulary-builder')}">today's word</a>, read one quality editorial, and write one paragraph by hand.</p></div>`; };
 const lvlTag = l => l >= 3 ? '<span class="tag bad">Fix first</span>' : l === 2 ? '<span class="tag bad">Weak spot</span>' : l === 1 ? '<span class="tag">To do</span>' : '<span class="tag good">Nearly there</span>';
 
 // Hub: start button, summary, chapter statuses
 const startBtn = $('#engstart');
+function nextChapter(ix) {
+  const ls = unlockState(ix);
+  const anyRead = Object.keys(P.read).some(k => k !== 'start-here');
+  const c = ix.chapters.find(c => c.slug !== 'vocabulary-builder' && !(c.slug === 'start-here' && anyRead) && !P.read[c.slug] && (ls.ok || !ix.locked.includes(c.slug)));
+  return c ? c.slug : 'vocabulary-builder';
+}
 if (startBtn) startBtn.onclick = async () => {
   if (!Store.user) { SSJ.set('jj_eng_go', 1); goLogin(); return; }
-  await getP(); if (!P.start) await record({});
-  location.href = chURL('start-here');
+  await getP();
+  if (!P.start) { await record({}); location.href = chURL('start-here'); return; }
+  location.href = chURL(nextChapter(await loadIdx()));
 };
 const sum = $('#engsum');
 if (sum) waitAuth().then(async u => {
   if (u && SSJ.get('jj_eng_go')) { SSJ.set('jj_eng_go', null); await getP(); if (!P.start) await record({}); location.href = chURL('start-here'); return; }
-  if (!u) { sum.innerHTML = `<div class="eng-cta"><h2>Register free and start</h2><p>Make a free account so the site can save your scores, keep a list of your mistakes and point out your weak areas.</p><div class="btns"><a class="btn red" href="${ROOT}login.html" id="engreg">Sign up or log in</a></div></div>`; $('#engreg').onclick = e => { e.preventDefault(); goLogin(); }; return; }
+  const todayW = async () => { try { const W = await loadWords(); const w = W[wordDay(W) % W.length]; return `<a class="wmini" href="${chURL('vocabulary-builder')}"><span class="label">Today's word</span><b>${esc(w.w)}</b><span>${esc(w.m)}</span><span class="go">Learn it ›</span></a>`; } catch (e) { return ''; } };
+  if (!u) { sum.innerHTML = `<div class="eng-cta"><h2>Register free and start</h2><p>Make a free account so the site can save your scores, your words and your mistakes, point out your weak areas, and open each step as you are ready.</p><div class="btns"><a class="btn red" href="${ROOT}login.html" id="engreg">Sign up or log in</a></div>${await todayW()}</div>`; $('#engreg').onclick = e => { e.preventDefault(); goLogin(); };
+    try { const ix = await loadIdx(); const k = ix.steps.findIndex(x => x.id === 'step4'); const sp = $(`[data-sprog="${k}"]`); if (sp) sp.innerHTML = '<span class="tag">🔒 Locked</span>';
+      const lk = $('.elock[data-lock]'); if (lk) { lk.hidden = false; lk.innerHTML = lockMsg({tried: 0, avg: 0, need: ix.unlock}, false); const b = $('[data-act=login]', lk); if (b) b.onclick = goLogin; } } catch (e) {}
+    return; }
   let ix; try { await getP(); ix = await loadIdx(); } catch (e) { sum.innerHTML = '<p class="notice">Could not load your progress: ' + esc(friendly(e)) + '</p>'; return; }
   const r = analyse(ix);
+  if (P.start && startBtn) startBtn.textContent = 'Continue where I left off';
+  ix.steps.forEach((stp, k) => {
+    const el = $(`[data-sprog="${k}"]`); if (!el) return;
+    const chs = stp.chapters.filter(sl => sl !== 'vocabulary-builder'), d = chs.filter(sl => P.read[sl]).length;
+    const locked = stp.chapters.every(sl => ix.locked.includes(sl)) && !r.ls.ok;
+    el.innerHTML = locked ? '<span class="tag">🔒 Locked</span>' : `<span class="mini"><i style="width:${chs.length ? d / chs.length * 100 : 0}%"></i></span><small>${d}/${chs.length}</small>`;
+  });
+  const lk = $('.elock[data-lock]');
+  if (lk && !r.ls.ok) { lk.hidden = false; lk.innerHTML = lockMsg(r.ls, true); }
   $$('.st[data-ch]').forEach(s => {
     const c = r.chap[s.dataset.ch]; if (!c) return;
+    if (c.slug === 'vocabulary-builder') { const n = Object.keys(P.words || {}).length; s.innerHTML = n ? `<span class="tag good">${n} learnt</span>` : ''; return; }
+    if (ix.locked.includes(c.slug) && !r.ls.ok) { s.innerHTML = '<span class="tag">🔒</span>'; return; }
     const sc = c.ex.filter(id => r.st[id]), tried = sc.filter(id => r.st[id].n), m = sc.filter(id => r.st[id].st === 'Mastered').length, l = sc.filter(id => r.st[id].st === 'Learning').length;
     s.innerHTML = (P.read[c.slug] ? '<span class="tag good">Studied</span> ' : '') + (sc.length && m === sc.length ? '<span class="tag good">Mastered</span>' : l ? '<span class="tag bad">Needs work</span>' : tried.length ? `<span class="tag">${tried.length}/${sc.length} tried</span>` : '');
   });
   const tried = r.scored.filter(x => r.st[x.id].n).length, mast = r.scored.filter(x => r.st[x.id].st === 'Mastered').length, studied = Object.keys(P.read).length;
+  const nx = r.chap[nextChapter(ix)];
   sum.innerHTML = `${previewNote()}<div class="eng-cta"><h2>Welcome back, ${esc(u.name)}</h2>
-    <div class="stats"><div class="stat"><b>${studied}/${ix.chapters.length}</b><span>Chapters studied</span></div><div class="stat"><b>${tried}/${r.scored.length}</b><span>Exercises tried</span></div><div class="stat"><b>${mast}</b><span>Mastered</span></div><div class="stat"><b>${P.essays.length}</b><span>Essays marked</span></div></div>
+    <div class="btns" style="margin:0 0 14px"><a class="btn red" href="${chURL(nx.slug)}">Continue: ${esc(nx.title)} ›</a></div>
+    <div class="stats"><div class="stat"><b>${studied}/${ix.chapters.length - 1}</b><span>Chapters studied</span></div><div class="stat"><b>${tried}/${r.scored.length}</b><span>Exercises tried</span></div><div class="stat"><b>${Object.keys(P.words || {}).length}</b><span>Words learnt</span></div><div class="stat"><b>${streak()}</b><span>Day streak</span></div></div>
+    ${await todayW()}
     ${planBox()}${r.weak.length ? `<h3>Work on these next</h3><ul class="weak">${r.weak.slice(0, 3).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul>` : ''}
     <div class="btns"><a class="btn red" href="${ROOT}english/my-progress.html">Full progress report</a></div></div>`;
 });
@@ -498,10 +629,11 @@ if (prog) waitAuth().then(async u => {
     }).join('');
     const rub = ix.rubric;
     prog.innerHTML = `${previewNote()}<h2>Assalam-o-Alaikum, ${esc(u.name)}</h2>
-      <div class="stats"><div class="stat"><b>${Object.keys(P.read).length}/${ix.chapters.length}</b><span>Chapters studied</span></div><div class="stat"><b>${tried}/${r.scored.length}</b><span>Exercises tried</span></div>
+      <div class="stats"><div class="stat"><b>${Object.keys(P.read).length}/${ix.chapters.length - 1}</b><span>Chapters studied</span></div><div class="stat"><b>${tried}/${r.scored.length}</b><span>Exercises tried</span></div>
       <div class="stat"><b>${mast}</b><span>Mastered</span></div><div class="stat"><b>${avgAll === null ? '–' : avgAll + '%'}</b><span>Average best score</span></div>
+      <div class="stat"><b>${Object.keys(P.words || {}).length}</b><span>Words learnt · ${streak()}-day streak</span></div>
       <div class="stat"><b>${lastEssay === null ? '–' : lastEssay}</b><span>Latest essay /100</span></div><div class="stat"><b>${bestMock === null ? '–' : bestMock}</b><span>Best mock paper /100</span></div></div>
-      ${planBox()}
+      ${planBox()}${r.ls.ok ? '' : `<div class="elock">${lockMsg(r.ls, true)}</div>`}
       <h2 style="margin-top:28px">Your weak areas and what to do</h2>
       ${r.weak.length ? `<ul class="weak">${r.weak.slice(0, 8).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul>${r.weak.length > 8 ? `<details class="more"><summary>Show ${r.weak.length - 8} more</summary><ul class="weak">${r.weak.slice(8).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul></details>` : ''}` : '<p>No weak areas found yet. Keep going!</p>'}
       <h2 style="margin-top:28px">Scores by area</h2>

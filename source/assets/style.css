@@ -288,3 +288,41 @@ details.more{margin:10px 0}details.more>summary{cursor:pointer;color:var(--blue)
 .pmsgrid{margin-top:18px}.pmsgrid .card{background:#fff;color:var(--ink);text-decoration:none}
 .pmsgrid .pmsmain{border:2px solid var(--omr)}.pmsgrid .pmsmain .go{display:inline-block;margin-top:8px;font-weight:700;color:var(--omr)}
 @media(min-width:900px){.pmsgrid .pmsmain{grid-column:span 2}}
+/* CSS English: step-by-step path */
+.esteps{display:grid;gap:12px;max-width:980px;margin-top:14px}
+.estep{border:1.5px solid var(--line);border-radius:14px;background:var(--bg);overflow:hidden}
+.estep>summary{list-style:none;display:flex;align-items:center;gap:14px;padding:14px 16px;cursor:pointer}
+.estep>summary::-webkit-details-marker{display:none}
+.estep[open]>summary{border-bottom:1.5px solid var(--line);background:var(--soft)}
+.snum{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:18px;background:var(--deep);color:#fff}
+.stitle{flex:1;display:grid;gap:2px}.stitle b{font-size:17px}.stitle small{color:var(--mute);font-size:14px;line-height:1.4}
+.sprog{flex:none;display:flex;align-items:center;gap:6px}.sprog .mini{width:70px}
+.estep .eng-row{margin:0;border-radius:0;border-width:0 0 1px}.estep .eng-row:last-child{border-bottom:0}
+@media(max-width:600px){.stitle small{display:none}.estep>summary{gap:10px;padding:12px}.snum{width:34px;height:34px;font-size:16px}.sprog .mini{width:44px}}
+.elock{border:2px dashed var(--omr);border-radius:14px;padding:clamp(14px,3vw,22px);margin:12px;background:var(--bg)}
+#englock.elock{margin:0 0 24px;max-width:820px}
+.elock-in .label{font-weight:800;color:var(--omr);font-size:18px;margin:0 0 6px}
+.unl{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;align-items:center;margin:12px 0;max-width:520px}.unl .mini{width:100%}
+/* daily vocabulary builder */
+.wlabel{font-weight:800;color:var(--omr);letter-spacing:.04em;text-transform:uppercase;font-size:13.5px;margin:18px 0 6px}
+.wcard{border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--bg);max-width:760px}
+.wcard.big{border:2px solid var(--deep);box-shadow:0 6px 20px rgba(20,30,80,.08)}
+.whead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.whead h2{margin:0;font-size:clamp(26px,5vw,34px)}
+.wm{font-size:18px;margin:8px 0 4px}.wur{font-family:'Noto Nastaliq Urdu',serif;font-size:19px;line-height:2.1;margin:0 0 6px;color:var(--blue)}
+.wex mark{background:#fde7a8;padding:0 2px;border-radius:3px}.wsa{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:var(--mute);margin:6px 0 0}
+.wuse{max-width:760px;margin:16px 0}.wquiz,#wordbank{margin-top:30px;max-width:760px}
+.wqq{font-size:18px}.lopt.right{background:var(--okbg);border-color:var(--ok)}.lopt.wrong{background:var(--badbg);border-color:var(--omr)}
+.wbank{display:grid;gap:8px}.wb{border:1.5px solid var(--line);border-radius:10px;padding:8px 12px}.wb.ok{border-color:var(--ok)}
+.wb>summary{cursor:pointer}.wb .wcard{border:0;padding:8px 0 0}
+.wstats{margin-bottom:6px}
+.wmini{display:grid;gap:2px;margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--soft);border-left:4px solid var(--omr);color:var(--ink);text-decoration:none;max-width:520px}
+.wmini .label{font-size:13px;font-weight:800;color:var(--omr);text-transform:uppercase;letter-spacing:.04em}.wmini b{font-size:22px}.wmini .go{font-weight:700;color:var(--blue)}
+/* feedback */
+.fbform{display:grid;gap:12px;max-width:640px}.fbform label{display:grid;gap:4px;font-weight:600}
+.fbform input[type=text],.fbform select,.fbform textarea{font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--ink);font-weight:400}
+.fbform .chk{display:flex;font-weight:400}
+.fbgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-bottom:26px}
+.fbq{margin:0;padding:14px 16px;border-radius:12px;background:var(--bg);border:1.5px solid var(--line)}.fbq blockquote{margin:0 0 8px;font-style:italic}.fbq figcaption{color:var(--mute);font-size:14px}
+.estep .eng-row{padding:12px 16px}
+#engstart{font:inherit;font-weight:700}
+.btns .tag{align-self:center}
