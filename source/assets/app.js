@@ -71,7 +71,9 @@ const Local = {
   async reset() { throw {message: 'Password reset emails start working once the site is connected to Firebase.'}; },
   async signOut() { LS.set('jj_session', null); Local.init(); },
   async save(r) { const k = 'jj_res_' + user.uid, a = LS.get(k, []); a.unshift(r); LS.set(k, a.slice(0, 300)); },
-  async results() { return LS.get('jj_res_' + user.uid, []); }
+  async results() { return LS.get('jj_res_' + user.uid, []); },
+  async engLoad() { return LS.get('jj_eng_' + user.uid, null); },
+  async engSave(p) { LS.set('jj_eng_' + user.uid, p); }
 };
 
 const Fire = {
@@ -102,7 +104,9 @@ const Fire = {
   async results() {
     const q = fb.fs.query(fb.fs.collection(fb.db, 'users', user.uid, 'results'), fb.fs.orderBy('ts', 'desc'), fb.fs.limit(300));
     return (await fb.fs.getDocs(q)).docs.map(d => d.data());
-  }
+  },
+  async engLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'english', 'progress')); return d.exists() ? d.data() : null; },
+  async engSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'english', 'progress'), p); }
 };
 
 let S = mode === 'firebase' ? Fire : Local;
@@ -111,7 +115,7 @@ const Store = {
   get user() { return user; },
   get mode() { return mode; },
   signUp: (...a) => S.signUp(...a), signIn: (...a) => S.signIn(...a), google: () => S.google(),
-  reset: e => S.reset(e), signOut: () => S.signOut(), save: r => S.save(r), results: () => S.results()
+  reset: e => S.reset(e), signOut: () => S.signOut(), save: r => S.save(r), results: () => S.results(), engLoad: () => S.engLoad(), engSave: p => S.engSave(p)
 };
 (async () => {
   if (mode === 'firebase') {
@@ -458,6 +462,8 @@ if (am) {
     $('#logout').onclick = async () => { await Store.signOut(); location.href = ROOT + 'index.html'; };
   });
 }
+
+window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly};
 
 /* ---------- Search all MCQs ---------- */
 const sm = $('#searchmount');

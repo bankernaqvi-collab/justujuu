@@ -71,8 +71,9 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
         tgt = ' target="_blank" rel="noopener"' if ext else ''
         return f'<a href="{href}"{cur}{tgt}>{label}</a>'
     navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
-                    nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'search.html', 'Search', 'search'),
+                    nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'search.html', 'Search', 'search'),
                     nav(YT, 'YouTube', 'yt', True)])
+    eng_js = f'\n<script src="{root}assets/english.js"></script>' if active == 'english' else ''
     foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:6])
     foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
     return f'''<!DOCTYPE html>
@@ -111,7 +112,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
-<script src="{root}assets/app.js"></script>
+<script src="{root}assets/app.js"></script>{eng_js}
 </body>
 </html>
 '''
@@ -259,7 +260,7 @@ UPCOMING = [
   'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('past-papers.html#pms', 'Past papers')]},
  {'org': 'FPSC', 'title': 'CSS 2027 written examination', 'sub': 'Written exam in 19 cities',
   'phases': [('2026-12-04', 'Send printed application to FPSC by 4 December 2026'), ('2027-01-27', 'Written exam starts 27 January 2027'), ('2027-02-20', 'Written exam in progress')],
-  'links': [('css.html', 'CSS at a glance'), ('law.html', 'Constitutional Law')]},
+  'links': [('css.html', 'CSS at a glance'), ('english.html', 'CSS English'), ('law.html', 'Constitutional Law')]},
  {'org': 'KPPSC', 'title': 'KP PMS written examination', 'sub': 'PMS Officer BPS-17',
   'phases': [('2026-12-30', 'Compulsory papers from 30 December 2026'), ('2027-01-16', 'Exam in progress: optional papers until 16 January 2027')],
   'links': [('mcqs.html', 'Practise MCQs'), ('notes.html', 'Study notes')]},
@@ -285,6 +286,7 @@ home = f'''<section class="band hero"><div class="wrap">
 <div class="btns"><a class="btn red" href="#upcoming">See upcoming exams</a><a class="btn ghost" href="mcqs.html">Practise MCQs</a></div><div class="hstats"><div><b>{len(data)}</b><span>Subjects</span></div><div><b>{NTOP}</b><span>Topics</span></div><div><b>{NOTE_COUNT}</b><span>Study notes</span></div><div><b>Free</b><span>Always</span></div></div></div>
 {board}
 </div></section>
+<section class="band soft"><div class="wrap"><h2>New: CSS English preparation</h2><p class="note">Study notes for the English Essay and Precis &amp; Composition papers, exercises you can check on the spot, mock papers, and a personal progress report that shows your weak areas. Register free and start.</p><div class="btns"><a class="btn red" href="english.html">Start CSS English</a><a class="btn ghost" href="english/my-progress.html">My English progress</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
 <div class="grid">{cards}</div></div></section>
 <section class="band soft"><div class="wrap"><h2>Two ways to study</h2><div class="grid">
@@ -423,7 +425,7 @@ ex = [
   ['Screening tests often include English, general knowledge, current affairs, Pakistan affairs, Islamic studies and basic maths', 'Official website: fpsc.gov.pk']),
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
-    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css.html">CSS examination at a glance</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
+    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css.html">CSS examination at a glance</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
 exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, subscribe to our YouTube channel.</p><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a>
 <p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
 write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
@@ -575,7 +577,88 @@ for sj in data:
 chips = ''.join(f'<a href="#{sj["slug"]}">{e(sj["name"])}</a>' for sj in data if any(t['note'] for t in sj['topics']))
 write('notes.html', page('notes.html', 'Free Study Notes for PMS, PPSC and CSS | Justujuu', 'Free study notes for every PMS General Knowledge topic, Pakistan Economy, Urdu, Constitutional Law and 18 leading constitutional cases.',
   f"""<section class="band pagehead"><div class="wrap"><h1>Study notes corner</h1><p>Fact-packed notes for every PMS General Knowledge topic, PMS compulsory Pakistan Economy and Urdu, Constitutional Law chapters and leading constitutional cases. Read a topic, then test yourself on it straight away.</p>
-<div class="chips" style="margin-top:14px">{chips}</div></div></section>{groups}{yt_band()}""", 'notes'))
+<div class="chips" style="margin-top:14px">{chips}<a href="english.html">CSS English</a></div></div></section>{groups}
+<section class="band{" soft" if groups.count('<section') % 2 else ""}" id="css-english"><div class="wrap"><h2>CSS English: Essay and Precis &amp; Composition</h2><div class="topic"><a class="t" href="english.html">Complete CSS English module: notes, exercises with checking, mock papers and a progress report</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="english/start-here.html">Start</a></div></div></section>{yt_band()}""", 'notes'))
+
+# ---------- CSS English module (notes, interactive exercises, progress tracking) ----------
+ENG = json.load(open(sys.argv[7], encoding='utf-8')) if len(sys.argv) > 7 else None
+if ENG:
+    ECH, EEX = ENG['chapters'], ENG['exercises']
+    for c in ECH: c['path'] = f'english/{c["slug"]}.html'
+    def ch_label(c): return (c['num'] + '. ' if c['num'] else '') + c['title']
+    def static_ex(x):
+        items = ''.join(f'<li>{i}</li>' for i in x['items'])
+        lst = (f'<ol>{items}</ol>' if x['kind'] != 'order' else f'<ul>{items}</ul>') if items else ''
+        if x['kind'] == 'group': lst = '<p>' + e(', '.join(x['words'])) + '</p>'
+        return (f'<div class="ex" id="ex-{x["id"]}" data-ex="{x["id"]}"><h3>Exercise {x["id"]}: {e(x["title"])}</h3>'
+                f'{x["ins"]}{x["passage"]}{lst}{x.get("after", "")}<p class="note ex-js">Loading the exercise…</p></div>')
+    def wrap_tables(h): return re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', h, flags=re.S)
+    idx = {'chapters': [{'slug': c['slug'], 'num': c['num'], 'title': c['title'], 'part': c['part'], 'kind': c['kind'], 'ex': c['exercises']} for c in ECH],
+           'exercises': {k: {'id': k, 'title': x['title'], 'area': x['area'], 'chapter': x['chapter'], 'kind': x['kind'], 'max': x['max']} for k, x in EEX.items()},
+           'rubric': ENG['rubric'], 'rubric_help': ENG['rubric_help'],
+           'mocks': [{'slug': c['slug'], 'id': c['mock'], 'qs': c['qs']} for c in ECH if c['kind'] == 'mock']}
+    open(os.path.join(PUB, 'data', 'english-index.json'), 'w', encoding='utf-8').write(json.dumps(idx, ensure_ascii=False, separators=(',', ':')))
+    GROUPS = [('Start', 'Start here', lambda c: c['part'] == 'Start'),
+              ('essay', 'Paper 1: English Essay', lambda c: c['part'] == 'Essay'),
+              ('precis', 'Paper 2: Precis and comprehension', lambda c: c['num'] in ('7', '7A', '8', '8A')),
+              ('grammar', 'Paper 2: Grammar', lambda c: c['num'] in ('9', '10', '11', '12', '13', '13A', '13B', '13C')),
+              ('vocab', 'Paper 2: Vocabulary', lambda c: c['num'] in ('14', '15', '15A', '17')),
+              ('correction', 'Paper 2: Sentence correction and translation', lambda c: c['num'] in ('16', '18')),
+              ('exam', 'Exam practice: mock papers and mock essays', lambda c: c['part'] == 'Exam practice')]
+    def ch_row(c, root=''):
+        exs = c['exercises']
+        sub = ('Exercises ' + (exs[0] if len(exs) == 1 else exs[0] + ' to ' + exs[-1])) if exs else ('Full paper, self-marked' if c['kind'] == 'mock' else 'Write and self-mark' if c['kind'] == 'essays' else 'Notes')
+        return f'<div class="topic eng-row"><a class="t" href="{root}{c["path"]}">{e(ch_label(c))}</a><span class="n">{e(sub)}</span><span class="st" data-ch="{c["slug"]}"></span></div>'
+    groups_html = ''.join(f'<section class="band{" soft" if i % 2 else ""}" id="{gid}"><div class="wrap"><h2>{e(gname)}</h2>{"".join(ch_row(c) for c in ECH if f(c))}</div></section>'
+                          for i, (gid, gname, f) in enumerate(GROUPS))
+    hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › CSS English</p>
+<h1>CSS English: Essay and Precis &amp; Composition</h1>
+<p>A complete preparation module for the two compulsory CSS English papers. Register free, study each chapter, do its exercises and check them on the spot. Your progress is saved, and your weak areas are pointed out so you know what to fix next.</p>
+<div class="btns"><button type="button" class="btn red" id="engstart">Start my preparation</button><a class="btn ghost" href="english/my-progress.html">My progress</a></div></div></section>
+<section class="band"><div class="wrap"><div id="engsum"></div>
+<h2>How it works</h2><ol class="steps"><li><b>Register free.</b> Your account keeps your scores and your mistakes.</li><li><b>Study a chapter.</b> Rules, examples and model answers, chapter by chapter.</li><li><b>Do the exercises.</b> Write your answers, then check them. Short answers are marked automatically; for longer ones you compare with the model answer and mark yourself.</li><li><b>See your progress.</b> Scores by area, weakest topics first, your mistake list and essay and precis trends.</li></ol></div></section>
+<section class="band soft"><div class="wrap prose" style="max-width:1000px"><h2>The two papers (FPSC syllabus)</h2><div class="scroll"><table class="stack"><thead><tr><th>Paper</th><th>Part</th><th class="num">Marks</th></tr></thead><tbody>
+<tr><td>English Essay</td><td>One or more essays from a wide choice of topics: research-based knowledge, articulation, expression and essay technique</td><td>100</td></tr>
+<tr><td>Precis and Composition</td><td>Precis writing (15 for the precis, 5 for the title)</td><td>20</td></tr>
+<tr><td>Precis and Composition</td><td>Reading comprehension: five questions of 4 marks</td><td>20</td></tr>
+<tr><td>Precis and Composition</td><td>Grammar and vocabulary: tense, articles, prepositions, conjunctions, punctuation, phrasal verbs, synonyms, antonyms</td><td>20</td></tr>
+<tr><td>Precis and Composition</td><td>Sentence correction (2 to 3 punctuation sentences)</td><td>10</td></tr>
+<tr><td>Precis and Composition</td><td>Grouping of words: twenty words in pairs of similar or opposite meaning</td><td>10</td></tr>
+<tr><td>Precis and Composition</td><td>Pairs of words: explain and use five of ten confusing pairs</td><td>10</td></tr>
+<tr><td>Precis and Composition</td><td>Translation: ten Urdu sentences into English</td><td>10</td></tr></tbody></table></div>
+<p class="note">Suggested books in the FPSC syllabus: English Grammar in Use (Raymond Murphy), Practical English Usage (Michael Swan), The Little, Brown Handbook, A University Grammar of English (Quirk and Greenbaum), Write Better, Speak Better (Reader's Digest) and Modern English in Action (Henry Christ). Confirm the current syllabus on <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">fpsc.gov.pk</a>.</p></div></section>
+{groups_html}{yt_band()}"""
+    write('english.html', page('english.html', 'CSS English Essay and Precis & Composition: Free Preparation Module | Justujuu',
+          'Free CSS English preparation: study notes for the Essay and Precis & Composition papers, exercises with instant checking, mock papers, and a progress report that shows your weak areas.', hub, 'english'))
+    for i, c in enumerate(ECH):
+        h = c['html']
+        for k in c['exercises']: h = h.replace(f'<!--EX:{k}-->', static_ex(EEX[k]))
+        h = wrap_tables(h)
+        data_ = {'chapter': c['slug'], 'exercises': {k: EEX[k] for k in c['exercises']}}
+        mount = ''
+        if c['kind'] == 'mock':
+            data_.update(mock=c['mock'], qs=c['qs'], answer=wrap_tables(c['answer']))
+            mount = '<div id="engmock"></div>'
+        if c['kind'] == 'essays':
+            data_.update(sets=c['sets'], rubric=ENG['rubric'])
+            mount = '<div id="engessay"></div>'
+        prev_, next_ = (ECH[i - 1] if i else None), (ECH[i + 1] if i + 1 < len(ECH) else None)
+        nav_ = ('<div class="navrow">' + (f'<a class="btn ghost" href="{prev_["slug"]}.html">‹ {e(ch_label(prev_))}</a>' if prev_ else '<span></span>')
+                + (f'<a class="btn" href="{next_["slug"]}.html">{e(ch_label(next_))} ›</a>' if next_ else '<a class="btn" href="my-progress.html">My progress ›</a>') + '</div>')
+        exbtn = f'<a class="btn ghost" href="#ex-{c["exercises"][0]}">Go to the exercises</a>' if c['exercises'] else ''
+        body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › {e(c['part'] if c['part'] != 'Start' else 'Start here')}</p>
+<h1>{e(ch_label(c))}</h1><p>{'CSS English Essay paper' if c['part'] == 'Essay' else 'CSS English Precis and Composition paper' if c['part'] == 'Precis & Composition' else 'Exam practice for both CSS English papers' if c['part'] == 'Exam practice' else 'How this module works, the two papers, and a 10-week plan'}</p>
+<div class="btns">{exbtn}<a class="btn ghost" href="my-progress.html">My progress</a></div><div id="engbar"></div></div></section>
+<section class="band"><div class="wrap"><article class="notes prose eng">{h}</article>{mount}
+<div id="engchap" data-ch="{c['slug']}"></div>{nav_}</div></section>
+<script type="application/json" id="engdata">{jsonblob(data_)}</script>
+{yt_band()}"""
+        desc = f'{ch_label(c)}: free CSS English notes with exercises you can check online and a saved progress report. Part of the Justujuu CSS English module.'
+        write(c['path'], page(c['path'], f'{ch_label(c)} | CSS English | Justujuu', desc, body, 'english', urdu=c['num'] in ('18', '18B', '18C')))
+    write('english/my-progress.html', page('english/my-progress.html', 'My CSS English Progress | Justujuu', 'Your CSS English preparation report: scores by area, weak topics, mistakes, essay and precis trends.',
+          """<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › My progress</p>
+<h1>My CSS English progress</h1><p>Your scores by area, the topics that need work, your mistake list, and your essay, precis and mock-paper records.</p></div></section>
+<section class="band"><div class="wrap" id="engprog"><p class="note">Loading your progress…</p></div></section>""", 'english'))
 
 # ---------- CSS at a glance ----------
 def tbl(head, rows, cls='stack'):
@@ -596,7 +679,7 @@ css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <div class="btns"><a class="btn" href="mcqs.html">Practise MCQs for the MPT</a></div></div></section>
 <section class="band soft" id="written"><div class="wrap prose" style="max-width:1000px"><h2>4. Written examination (1,200 marks)</h2>
 <h3>Compulsory subjects (600 marks)</h3>
-{tbl(["Subject", "Marks"], [["English Essay", "100"], ["English Precis and Composition", "100"], ["General Science and Ability", "100"], ["Current Affairs", "100"], ["Pakistan Affairs", "100"], ["Islamic Studies / Comparative Study of Major Religions", "100"]])}
+{tbl(["Subject", "Marks"], [['<a href="english.html">English Essay</a>', "100"], ['<a href="english.html">English Precis and Composition</a>', "100"], ["General Science and Ability", "100"], ["Current Affairs", "100"], ["Pakistan Affairs", "100"], ["Islamic Studies / Comparative Study of Major Religions", "100"]])}
 <h3 style="margin-top:24px">Optional subjects (600 marks)</h3>
 {tbl(["Group", "Subjects", "Marks allowed"], [["I", "Accountancy, Economics, Computer Science, Political Science, International Relations", "200"], ["II", "Physics, Chemistry, Applied Mathematics, Pure Mathematics, Statistics, Geology", "200"], ["III", "Business Administration, Public Administration, Governance and Public Policies, Town Planning", "100"], ["IV", "Pakistan and India History, Islamic History, British History, European History, USA History", "100"], ["V", "Gender Studies, Environmental Sciences, Agriculture and Forestry, Botany, Zoology, English Literature, Urdu Literature", "100"], ["VI", '<a href="law.html">Law, Constitutional Law</a>, International Law, Muslim Law, Mercantile Law, Criminology, Philosophy', "100"], ["VII", "Journalism, Psychology, Geography, Sociology, Anthropology, Punjabi, Sindhi, Pashto, Balochi, Persian, Arabic", "100"]])}
 <p class="note" style="margin-top:12px">Select optional subjects worth 600 marks according to group restrictions.</p></div></section>
@@ -619,7 +702,7 @@ write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the fr
 write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Justujuu handles your account and test data.',
   f'''<section class="band pagehead"><div class="wrap"><h1>Privacy policy</h1><p>Last updated: November {YEAR}</p></div></section>
 <section class="band"><div class="wrap prose">
-<h2>What we collect</h2><p>You can practise MCQs and take tests without an account. If you create an account, we store your name, email address and your test results (score, topic, date and time taken). If you sign in with Google, we receive your name and email from Google.</p>
+<h2>What we collect</h2><p>You can practise MCQs and take tests without an account. If you create an account, we store your name, email address, your test results (score, topic, date and time taken) and, if you use the CSS English module, your exercise scores, essay and precis marks and the mistakes you choose to save. If you sign in with Google, we receive your name and email from Google.</p>
 <h2>How we use it</h2><p>Only to run your account and show your results and progress. We do not sell your personal information.</p>
 <h2>Where it is stored</h2><p>Accounts and results are stored with Google Firebase, which keeps the data secure. Only you can read your results.</p>
 <h2>Cookies and advertising</h2><p>The site uses your browser's storage to keep you logged in. If we show advertisements in the future, ad providers such as Google may use cookies to show relevant ads, and this policy will be updated.</p>
@@ -630,6 +713,7 @@ write('404.html', page('404.html', 'Page not found | Justujuu', 'Page not found.
 # ---------- assets ----------
 shutil.copy(os.path.join(SRC, 'style.css'), os.path.join(PUB, 'assets', 'style.css'))
 shutil.copy(os.path.join(SRC, 'app.js'), os.path.join(PUB, 'assets', 'app.js'))
+if os.path.exists(os.path.join(SRC, 'english.js')): shutil.copy(os.path.join(SRC, 'english.js'), os.path.join(PUB, 'assets', 'english.js'))
 if os.path.isdir(os.path.join(SRC, 'img')): shutil.copytree(os.path.join(SRC, 'img'), os.path.join(PUB, 'assets', 'img'))
 if os.path.isdir(os.path.join(SRC, 'files')): shutil.copytree(os.path.join(SRC, 'files'), os.path.join(PUB, 'assets', 'files'))
 open(os.path.join(PUB, 'assets', 'favicon.svg'), 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><rect width="34" height="34" rx="8" fill="#141a3e"/>' + LOGO.split('aria-hidden="true">')[1])
@@ -660,6 +744,10 @@ service cloud.firestore {
     // Each student can read and write only their own profile and results.
     match /users/{uid} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
+      // CSS English module: one progress document per student.
+      match /english/{doc} {
+        allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
+      }
       match /results/{rid} {
         allow read: if request.auth != null && request.auth.uid == uid;
         allow create: if request.auth != null && request.auth.uid == uid

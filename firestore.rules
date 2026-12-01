@@ -4,6 +4,10 @@ service cloud.firestore {
     // Each student can read and write only their own profile and results.
     match /users/{uid} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
+      // CSS English module: one progress document per student.
+      match /english/{doc} {
+        allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
+      }
       match /results/{rid} {
         allow read: if request.auth != null && request.auth.uid == uid;
         allow create: if request.auth != null && request.auth.uid == uid
