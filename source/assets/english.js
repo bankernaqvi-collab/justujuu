@@ -124,14 +124,14 @@ const aiStatus = () => AIP || (AIP = (async () => {
 })());
 async function aiMark(payload, onTick) {
   const day = dayNo(Date.now()), c = LS.get('jj_ai_n', {d: 0, n: 0}), used = c.d === day ? c.n : 0;
-  if (used >= AI_DAILY) throw new Error(`You have used today's ${AI_DAILY} AI checks. Please come back tomorrow; meanwhile, mark yourself with the rubric.`);
+  if (used >= AI_DAILY) throw new Error(`You have used today's ${AI_DAILY} examiner checks. Please come back tomorrow; meanwhile, mark yourself with the rubric.`);
   let r;
   try { r = await fetch(AI_URL, {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(payload)}); }
-  catch (e) { throw new Error('Could not reach the AI examiner. Check your internet connection and try again.'); }
+  catch (e) { throw new Error('Could not reach the examiner. Check your internet connection and try again.'); }
   if (!r.ok) {
     let m = ''; try { m = (await r.json()).error || ''; } catch (e) { /* not JSON */ }
     if (r.status === 503) { SS.set('jj_ai_on', '0'); }
-    throw new Error(r.status === 429 ? 'Too many checks in a short time. Please wait two or three minutes and try again.' : (m || 'The AI examiner is not available right now. Please try again later.'));
+    throw new Error(r.status === 429 ? 'Too many checks in a short time. Please wait two or three minutes and try again.' : (m || 'The examiner is not available right now. Please try again later.'));
   }
   LS.set('jj_ai_n', {d: day, n: used + 1});
   const rd = r.body.getReader(), dec = new TextDecoder();
@@ -146,12 +146,12 @@ async function aiMark(payload, onTick) {
       let j; try { j = JSON.parse(line.slice(5)); } catch (e) { continue; }
       if (j.type === 'content_block_delta' && j.delta && j.delta.type === 'text_delta') { out += j.delta.text; if (onTick) onTick(out.length); }
       else if (j.type === 'message_delta' && j.delta) stop = j.delta.stop_reason || stop;
-      else if (j.type === 'error') throw new Error('The AI examiner is busy. Please try again in a few minutes.');
+      else if (j.type === 'error') throw new Error('The examiner is busy. Please try again in a few minutes.');
     }
   }
   const a = out.indexOf('{'), b = out.lastIndexOf('}');
   let res = null; try { res = JSON.parse(out.slice(a, b + 1)); } catch (e) { /* below */ }
-  if (!res || !Array.isArray(res.scores)) throw new Error(stop === 'max_tokens' ? 'The feedback was too long and got cut off. Try sending a shorter piece.' : 'The AI examiner did not return a clear result. Please try again.');
+  if (!res || !Array.isArray(res.scores)) throw new Error(stop === 'max_tokens' ? 'The feedback was too long and got cut off. Try sending a shorter piece.' : 'The examiner did not return a clear result. Please try again.');
   return aiClean(res);
 }
 function aiClean(r) {
@@ -163,7 +163,7 @@ function aiClean(r) {
 }
 function aiView(r) {
   const p = pct(r.total, r.max), li = a => a.map(x => `<li>${esc(x)}</li>`).join('');
-  return `<div class="aifb"><div class="aihead"><span class="label">AI examiner</span><b class="aiscore">${r.total}/${r.max}</b><span class="mini"><i style="width:${p}%"></i></span> <b>${p}%</b>${r.band ? ` <span class="tag ${p >= 60 ? 'good' : p < 40 ? 'bad' : ''}">${esc(r.band)}</span>` : ''}</div>
+  return `<div class="aifb"><div class="aihead"><span class="label">Essay examiner</span><b class="aiscore">${r.total}/${r.max}</b><span class="mini"><i style="width:${p}%"></i></span> <b>${p}%</b>${r.band ? ` <span class="tag ${p >= 60 ? 'good' : p < 40 ? 'bad' : ''}">${esc(r.band)}</span>` : ''}</div>
     ${r.summary ? `<p>${esc(r.summary)}</p>` : ''}
     <table class="stack an"><thead><tr><th>Criterion</th><th class="num">Marks</th><th>Comment</th></tr></thead><tbody>${r.scores.map(s => `<tr><td data-l="Criterion">${esc(s.criterion)}</td><td class="num" data-l="Marks">${s.score}/${s.max}</td><td data-l="Comment">${esc(s.comment)}</td></tr>`).join('')}</tbody></table>
     ${r.strengths.length ? `<h4>What works</h4><ul>${li(r.strengths)}</ul>` : ''}
@@ -171,10 +171,10 @@ function aiView(r) {
     ${r.errors.length ? `<h4>Language corrections</h4><table class="stack"><thead><tr><th>You wrote</th><th>Better</th><th>Why</th></tr></thead><tbody>${r.errors.map(e => `<tr><td data-l="You wrote" class="bad">${esc(e.wrong)}</td><td data-l="Better" class="good">${esc(e.right)}</td><td data-l="Why">${esc(e.why)}</td></tr>`).join('')}</tbody></table>` : ''}
     ${r.better ? `<h4>A stronger version</h4><div class="model block" dir="auto">${esc(r.better)}</div>` : ''}
     ${r.next.length ? `<h4>Next steps</h4><ul>${li(r.next)}</ul>` : ''}
-    <p class="note">AI feedback is a guide to help you improve; a real examiner may mark differently. For important essays, also ask a teacher.</p></div>`;
+    <p class="note">This feedback is generated automatically (AI) as a guide; a real examiner may mark differently. For important essays, also ask a teacher.</p></div>`;
 }
 // Adds a "Get AI feedback" button to wrap (only when the AI examiner is on). build() returns the request or null.
-function aiMount(wrap, build, onRes, label = 'Get AI feedback') {
+function aiMount(wrap, build, onRes, label = 'Get examiner feedback') {
   if (!wrap) return;
   aiStatus().then(on => {
     if (!on) return;
@@ -183,7 +183,7 @@ function aiMount(wrap, build, onRes, label = 'Get AI feedback') {
     b.onclick = async () => {
       if (!Store.user) { goLogin(); return; }
       const pl = build(); if (!pl) return;
-      b.disabled = true; out.innerHTML = ''; st.textContent = 'The AI examiner is reading your work. This takes up to a minute…';
+      b.disabled = true; out.innerHTML = ''; st.textContent = 'The examiner is reading your work. This takes up to a minute…';
       try {
         const r = await aiMark(pl, n => { st.textContent = `Writing your feedback… ${Math.min(99, Math.round(n / 25))}%`; });
         st.textContent = ''; out.innerHTML = aiView(r); if (onRes) onRes(r, out);
@@ -437,7 +437,7 @@ function PracticeEx(el, x) {
   const draw = () => {
     el.innerHTML = head(x, el) + x.ins + x.passage + (x.items.length ? `<ol>${x.items.map(i => `<li>${i}</li>`).join('')}</ol>` : '') + (x.after || '') +
       (x.model ? `<details class="model block"><summary>Show the sample answers</summary>${x.model}</details>` : '') +
-      (x.area === 'Essay' ? `<p class="note">Wrote an outline, thesis or essay for this practice? <a href="${chURL('ai-examiner')}">Get AI feedback on it</a> (when available).</p>` : '') +
+      (x.area === 'Essay' ? `<p class="note">Wrote an outline, thesis or essay for this practice? <a href="${chURL('essay-examiner')}">Get examiner feedback on it</a> (when available).</p>` : '') +
       (x.id === 'E6' || x.id === 'E15' ? `<p class="note">Wrote a full essay? Mark it with the rubric and log it on the <a href="${chURL('mock-essays')}#essay-log">mock essays page</a>.</p>` : '') +
       `<div class="btns">${isDone() ? `<span class="tag good">Done on ${fmtDate(P.done[x.id])}</span>` : `<button type="button" class="btn" data-act="done">Mark as done</button>`}</div>`;
     const b = $('[data-act=done]', el);
@@ -517,13 +517,13 @@ function EssayLog(mount) {
   aiMount($('.aibox', mount), () => {
     const topic = sel.value === '__own' ? own.value.trim() : sel.value;
     if (!topic) { alert('Choose or type the essay topic first.'); return null; }
-    if (words(ta.value) < 150) { alert('Write at least 150 words before asking the AI examiner.'); return null; }
+    if (words(ta.value) < 150) { alert('Write at least 150 words before asking the examiner.'); return null; }
     return {type: 'essay', topic, text: ta.value};
   }, r => {
     rubric.forEach(([c], k) => { const s = r.scores.find(x => x.criterion.toLowerCase() === c.toLowerCase()) || r.scores[k]; if (s) ins[k].value = s.score; });
     $('.etot', mount).textContent = tot(); usedAI = true;
-    toast('The AI marks are filled in below. Change any you disagree with, then save.');
-  }, 'Mark my essay with AI');
+    toast('The marks from the examiner are filled in below. Change any you disagree with, then save.');
+  }, 'Mark my essay with the examiner');
   $('[data-act=save]', mount).onclick = async ev => {
     const topic = sel.value === '__own' ? own.value.trim() : sel.value;
     if (!topic) { alert('Choose or type the essay topic first.'); return; }
@@ -543,7 +543,7 @@ function EssayLog(mount) {
 function AiExaminer(mount) {
   const sets = DATA.sets || [], d = LS.get('jj_engdraft_ai', {type: 'essay', topic: '', text: ''});
   let last = null;
-  mount.innerHTML = `<section class="eng-mock"><h2>Get feedback on your writing</h2><div class="aistate"><p class="note">Checking the AI examiner…</p></div>
+  mount.innerHTML = `<section class="eng-mock"><h2>Get feedback on your writing</h2><div class="aistate"><p class="note">Checking the examiner…</p></div>
     <div class="aiform" hidden>
     <label class="lbl">What are you sending?</label><div class="pills aitypes">${Object.entries(AI_TYPES).map(([k, [n, mx]]) => `<label class="pill"><input type="radio" name="aitype" value="${k}"${k === d.type ? ' checked' : ''}> ${esc(n)} <small>/${mx}</small></label>`).join('')}</div>
     <label class="lbl">Essay topic or question</label><input type="text" class="aitopic" list="ai-topics" maxlength="300" placeholder="Type or pick the topic" value="${esc(d.topic)}">
@@ -556,7 +556,7 @@ function AiExaminer(mount) {
   [ta, tp].forEach(x => x.addEventListener('input', upd)); $$('input[name=aitype]', mount).forEach(x => x.addEventListener('change', upd)); upd();
   aiStatus().then(on => {
     $('.aistate', mount).innerHTML = on ? `<p class="note">Choose what you are sending, give the topic, and paste your work. You get marks for each part of the rubric, the errors to fix and a stronger version. Up to ${AI_DAILY} checks a day.</p>`
-      : `<p class="notice">The AI examiner is being set up and will open soon. Meanwhile, mark your essay with the rubric on the <a href="${chURL('mock-essays')}#essay-log">mock essays page</a> and compare your outlines and paragraphs with the model answers.</p>`;
+      : `<p class="notice">The essay examiner is being set up and will open soon. Meanwhile, mark your essay with the rubric on the <a href="${chURL('mock-essays')}#essay-log">mock essays page</a> and compare your outlines and paragraphs with the model answers.</p>`;
     form.hidden = !on;
   });
   aiMount($('.aibox', mount), () => {
@@ -578,7 +578,7 @@ function AiExaminer(mount) {
       if (await record(rec)) { sv.innerHTML = `<p class="notice">Saved. <a href="${ROOT}english/my-progress.html">See my progress</a></p>`; }
       else ev.target.disabled = false;
     };
-  }, 'Get AI feedback');
+  }, 'Get examiner feedback');
 }
 
 /* ---------- diagnostic test ---------- */
@@ -661,7 +661,7 @@ function DiagTest(mount) {
       ws.innerHTML = `<p class="note">Topic: ${esc(W.topics[st.w.topic] || '')} · ${wn} words</p><div class="model block" dir="auto">${esc(wtext)}</div>
         <div class="dchk"><p><b>Check it yourself:</b> tick what is true.</p>${W.check.map((c, i) => `<label class="chk"><input type="checkbox" data-c="${i}"> ${esc(c)}</label>`).join('')}<p class="note dchks"></p></div><div class="aibox"></div>`;
       $$('[data-c]', ws).forEach(c => c.onchange = () => { const n = $$('[data-c]:checked', ws).length; $('.dchks', ws).textContent = `${n} of ${W.check.length}: ${n >= 5 ? 'a well-built paragraph.' : n >= 3 ? 'a fair start; see Building paragraphs.' : 'study Building paragraphs and the PEEL method.'}`; });
-      aiMount($('.aibox', ws), () => ({type: 'paragraph', topic: W.topics[st.w.topic] || '', text: wtext}), r => { wres = r; if (saved) record({ai: {type: 'paragraph', topic: 'Diagnostic writing sample', total: r.total, max: r.max, words: wn}}); }, 'Mark my paragraph with AI');
+      aiMount($('.aibox', ws), () => ({type: 'paragraph', topic: W.topics[st.w.topic] || '', text: wtext}), r => { wres = r; if (saved) record({ai: {type: 'paragraph', topic: 'Diagnostic writing sample', total: r.total, max: r.max, words: wn}}); }, 'Mark my paragraph with the examiner');
     }
     $('[data-act=save]', mount).onclick = async ev => {
       ev.target.disabled = true;
@@ -925,7 +925,7 @@ if (prog) waitAuth().then(async u => {
           <tr class="grp"><td>Total</td>${two ? `<td class="num">${f.total}/${f.max}</td>` : ''}<td><b>${l.total}/${l.max}</b> (${pct(l.total, l.max)}%)${l.w ? ` · writing ${l.w[0]}/${l.w[1]}` : ''}</td>${two ? `<td class="num">${(l.total - f.total > 0 ? '+' : '') + (l.total - f.total)}</td>` : ''}</tr></tbody></table>
           <p class="note"><a href="${chURL('diagnostic')}">Take the test again</a> every four to six weeks to measure your progress.</p>`; })()
         : `<p class="note">You have not taken the diagnostic test yet. <a href="${chURL('diagnostic')}">Take it now</a> (about 30 minutes) to see where you stand.</p>`}
-      ${(P.ai || []).length ? `<h2 style="margin-top:28px">AI feedback log</h2><table class="stack"><thead><tr><th>Date</th><th>Task</th><th>Topic</th><th class="num">Marks</th></tr></thead><tbody>${P.ai.slice().reverse().map(a => `<tr><td data-l="Date">${fmtDate(a.ts)}</td><td data-l="Task">${esc((AI_TYPES[a.type] || ['Exercise'])[0])}</td><td data-l="Topic">${esc(a.topic || '–')}</td><td class="num" data-l="Marks">${a.total}/${a.max}</td></tr>`).join('')}</tbody></table>` : ''}
+      ${(P.ai || []).length ? `<h2 style="margin-top:28px">Examiner feedback log</h2><table class="stack"><thead><tr><th>Date</th><th>Task</th><th>Topic</th><th class="num">Marks</th></tr></thead><tbody>${P.ai.slice().reverse().map(a => `<tr><td data-l="Date">${fmtDate(a.ts)}</td><td data-l="Task">${esc((AI_TYPES[a.type] || ['Exercise'])[0])}</td><td data-l="Topic">${esc(a.topic || '–')}</td><td class="num" data-l="Marks">${a.total}/${a.max}</td></tr>`).join('')}</tbody></table>` : ''}
       <h2 style="margin-top:28px">Your weak areas and what to do</h2>
       ${r.weak.length ? `<ul class="weak">${r.weak.slice(0, 8).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul>${r.weak.length > 8 ? `<details class="more"><summary>Show ${r.weak.length - 8} more</summary><ul class="weak">${r.weak.slice(8).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul></details>` : ''}` : '<p>No weak areas found yet. Keep going!</p>'}
       <h2 style="margin-top:28px">Scores by area</h2>
