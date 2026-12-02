@@ -377,3 +377,9 @@ h2[id],h3[id]{scroll-margin-top:110px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.pill{display:inline-flex;gap:6px;align-items:center;padding:8px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);cursor:pointer}
 .pill:has(input:checked){border-color:var(--blue)}
 .aitopic{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+/* typing test */
+.trow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:6px}.trow label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+.trow select{padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+.tstat{font-weight:600;margin:8px 0}.tref{max-height:180px;overflow:auto;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--soft);font:18px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;user-select:none}
+.tref .ok{color:var(--ok)}.tref .bad{color:var(--omr);background:var(--badbg);text-decoration:underline}.tref .cur{background:var(--blue);color:var(--bg)}
+#typing textarea{font:17px/1.6 ui-monospace,Menlo,Consolas,monospace}

@@ -346,7 +346,7 @@ if SCP:
       areas=SC_ENG(6, 7, 7) + [('MS Office, internet and email', 15, [S('MS Office, Internet and Email')]),
              ('Computer basics and MS Office', 15, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Basic Computer Studies'), ('Computer Science and Information Technology', 'Communication Technology: Networking, Email and Social Media')]),
              ('Analytical reasoning', 10, [S('Analytical Reasoning')]), ('Office procedure: filing, noting and correspondence', 10, [S('Office Procedure: Filing, Noting and Correspondence')])],
-      note='Tentative. The typing test (40 words a minute; Urdu word processing preferred), essay (20) and letter (10) are separate: practise typing daily, and use the letter format in the Office Procedure notes.'))
+      note='Tentative. The typing test (40 words a minute; Urdu word processing preferred), essay (20) and letter (10) are separate: practise on the typing speed test page daily, and use the letter format in the Office Procedure notes.'))
     EXAMS.append(dict(SC_BASE, slug='supreme-court-protocol-2026', short='SC Protocol Assistant',
       title='Supreme Court of Pakistan Jobs 2026: Protocol and Junior Protocol Assistant', full=70, mins=70,
       intro='The Supreme Court of Pakistan is recruiting 2 Protocol Assistants (BPS-14) and 3 Junior Protocol Assistants (BPS-11) through ETC (HEC). No syllabus has been announced; this mock follows the MCQ part of the Court\'s previous syllabus for these posts: English, MS Office, analytical reasoning, current affairs, general knowledge, business communication, and security matters with dealing with the district administration and police.',
@@ -360,6 +360,40 @@ if SCP:
       areas=[('Caretaker duties, maintenance and safety', 22, [S('Caretaker: Duties, Maintenance and Safety')]), ('Security of the building', 8, [S('Security, District Administration and Police')]),
              ('IQ and analytical reasoning', 20, [S('Analytical Reasoning'), ('Basic Mathematics', 'Series')])],
       note='Tentative. The essay (20) is separate: practise short essays on cleanliness, safety and public service using the CSS English writing lessons.'))
+
+# Punjab Safe Cities Authority: Police Communication Officer (NTS), advertisement on nts.org.pk, 2 December 2026; test content approved for the post
+CS = 'Computer Science and Information Technology'
+EXAMS.append(
+ {'slug': 'psca-police-communication-officer-2026', 'short': 'PSCA Police Communication Officer', 'org': 'PSCA (NTS)',
+  'title': 'Punjab Safe Cities Authority Jobs 2026: Police Communication Officer', 'badge': 'Applications open', 'closing': '15 December 2026', 'site': 'nts.org.pk',
+  'intro': 'The Punjab Safe Cities Authority (PSCA) is recruiting 294 Police Communication Officers through NTS, for its Smart City command centres across Punjab. The test follows the approved content for the post: English 20%, Introduction to Information Technology 20%, Basic Computer Knowledge (MS Office) 20%, General Knowledge 10%, a typing test 10% and an essay 20%. This mock covers the MCQ parts in the same proportions.',
+  'facts': [('Posts', '294 Police Communication Officers (may increase), contract basis, anywhere in Punjab'), ('Salary', 'PKR 85,000 a month to start, with family health insurance'),
+            ('Qualification', 'BCS, BBIT, BS Telecom, MBA-IT, MCS, MSc IT or any equivalent IT-related 16 years of education'),
+            ('Age', 'Male up to 25 years, female up to 28 years, on the closing date'), ('Domicile', 'Punjab'),
+            ('Skills', 'Typing at least 30 words a minute; MS Office; strong spoken and written Urdu and English'),
+            ('Test', 'Computer-based test by NTS; roll number slips at least a week before; result shown on screen'), ('Fee', 'Rs 1,150, paid within 15 days of the advertisement'),
+            ('Last date to apply', '15 December 2026, 11:59 pm, on nts.org.pk')],
+  'source': 'PSCA advertisement published by NTS (December 2026) and the approved test content and weightage for Police Communication Officer.',
+  'extra': '<h3>Approved test content</h3><div class="scroll"><table><thead><tr><th>Part</th><th class="num">Weight</th><th>Prepare on Justujuu</th></tr></thead><tbody>'
+           '<tr><td>English (grammar, vocabulary and comprehension)</td><td class="num">20%</td><td><a href="../mcqs/english.html">English MCQs</a> and the <a href="../english/diagnostic.html">English diagnostic test</a></td></tr>'
+           '<tr><td>Introduction to Information Technology</td><td class="num">20%</td><td><a href="../mcqs/computer-science-and-information-technology.html">Computer Science and IT MCQs</a></td></tr>'
+           '<tr><td>Basic Computer Knowledge (Microsoft Office etc.)</td><td class="num">20%</td><td><a href="../mcqs/computer-science-and-information-technology.html">MS Office MCQs</a></td></tr>'
+           '<tr><td>General Knowledge (current affairs and Pakistan affairs)</td><td class="num">10%</td><td><a href="../mcqs/current-affairs.html">Current Affairs</a> and <a href="../mcqs/pakistan-studies.html">Pakistan Studies</a></td></tr>'
+           '<tr><td>Skill test: typing, at least 30 words a minute</td><td class="num">10%</td><td><a href="../typing-test.html">Typing speed test</a></td></tr>'
+           '<tr><td>Descriptive test: essay writing</td><td class="num">20%</td><td><a href="../english/essay-examiner.html">Essay examiner</a> and the <a href="../english/essay-corner.html">Essay corner</a></td></tr>'
+           '</tbody></table></div><p class="note">The weights are from the approved content for this post. The number of MCQs and the time of the NTS test are not given; the mock below uses 70 MCQs in the same proportions.</p>',
+  'full': 70, 'mins': 70,
+  'areas': [('English: grammar and sentence correction', 7, [('English', 'English Grammar'), ('English', 'Sentence Structure and Correction')]),
+            ('English: vocabulary', 7, [('English', 'Vocabulary: Synonyms and Antonyms')]),
+            ('English: usage, idioms and comprehension', 6, [('English', 'Grammar, Usage, Vocabulary, Idioms and Analogies')] + ([S('English for the Judicial Assistant Test')] if SCP else [])),
+            ('IT: hardware, software and computer basics', 8, [(CS, 'Computer Hardware and Software Fundamentals'), (CS, 'Basic Computer Studies')]),
+            ('IT: networks, internet and telecommunication', 6, [(CS, 'Communication Technology: Networking, Email and Social Media'), (CS, 'Telecommunication: Telephone, Mobile, Satellite, GPS and Fibre Optics')]),
+            ('IT: security, AI and new technology', 6, [(CS, 'Information Security and Privacy'), (CS, 'Artificial Intelligence'), (CS, 'Latest Developments in Computer Science and IT, 2024–26')]),
+            ('Computer knowledge: MS Word, Excel and PowerPoint', 12, [(CS, 'Data Processing; MS Word, MS Excel and MS PowerPoint')]),
+            ('Computer knowledge: MS Office, internet and email', 8, [S('MS Office, Internet and Email')] if SCP else [(CS, 'Basic Computer Studies')]),
+            ('General knowledge: current affairs', 5, [('Current Affairs', 'Evolving Situation in Pakistan and the World, and Important Events (2025–26)'), ('Current Affairs', 'Mixed Current Affairs')]),
+            ('General knowledge: Pakistan affairs', 5, [('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah')])],
+  'note': 'The typing test (10%) and the essay (20%) are separate: practise them with the typing speed test and the Essay examiner.'})
 
 # FPSC Senior Auditor (BS-16), Consolidated Advertisement No. 4-B/2026 (Balochistan quota)
 ACC = 'Accounting, Auditing and Public Finance'
@@ -419,6 +453,9 @@ exams_teaser = ''.join(exam_card(x) for x in EXAMS)
 # Each phase: (show until this date, message). The browser shows the first phase not yet past,
 # counts the days left, and hides the card once every phase is over.
 UPCOMING = [
+ {'org': 'PSCA (NTS)', 'title': 'Police Communication Officer, Punjab Safe Cities Authority', 'sub': '294 posts · PKR 85,000 a month · apply on nts.org.pk',
+  'phases': [('2026-12-15', 'Last date to apply: 15 December 2026 (pay the Rs 1,150 fee within 15 days of the advertisement)'), ('2027-06-30', 'Computer-based test by NTS: date to be announced; roll number slips a week before')],
+  'links': [('exams/psca-police-communication-officer-2026.html', 'PCO mock test'), ('typing-test.html', 'Typing speed test'), ('english/essay-examiner.html', 'Essay examiner')]},
  {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
   'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-12-31', 'Written exam: date to be announced by PPSC')],
   'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('past-papers.html#pms', 'Past papers')]},
@@ -986,6 +1023,74 @@ if ENG:
 <li>Your text is sent to the marking service only to produce the feedback; it is not published. Do not include personal details.</li></ul></div></div></section>
 <script type="application/json" id="engdata">{jsonblob({'chapter': '', 'exercises': {}, 'sets': BYSLUG['mock-essays']['sets']})}</script>
 {feedback_form('ai-examiner')}{yt_band()}""", 'english'))
+
+# ---------- typing speed test (PSCA needs 30 wpm, the Supreme Court LDC 40) ----------
+TYPING = [
+ "The Punjab Safe Cities Authority links cameras, emergency calls and police response into one command system. When a citizen calls for help, the call reaches a trained officer who records the details, checks the nearest cameras and sends the right team. Speed matters, but so does accuracy: a wrong address or a missing detail can delay help. A good communication officer listens calmly, types quickly and confirms each fact before passing it on. Clear records also help investigators later, because every call, message and video clip becomes part of the evidence.",
+ "A computer is only as useful as the person who operates it. Most offices in Pakistan now keep their files, letters and records on computers, so every employee is expected to type, save, search and share documents without help. Learning keyboard shortcuts such as Ctrl+C to copy, Ctrl+V to paste and Ctrl+S to save can double your speed. Regular practice is the key. Type for fifteen minutes every day, keep your eyes on the screen, and let your fingers return to the home keys after each word.",
+ "Education opens the door to opportunity. When young people learn to read carefully, think clearly and write well, they can compete for jobs in every field. Public service examinations test these skills because government work depends on them. An officer must understand rules, explain decisions to citizens and keep accurate records. None of this requires genius; it requires steady effort. A student who studies a little every day, revises regularly and practises past papers will usually do better than one who studies hard only in the last week.",
+ "Clean water is one of the most precious resources on earth. Farmers need it for crops, cities need it for homes and factories, and rivers need it to stay alive. Yet much of our water is wasted through leaking pipes, open canals and careless use. Small changes at home can make a real difference: turn off the tap while brushing your teeth, fix leaks quickly and water plants in the evening. If every family saved a few buckets a day, the total saving across the country would be enormous.",
+ "Good communication is polite, clear and complete. When you answer a phone call at work, greet the caller, give the name of your office and ask how you can help. Listen without interrupting, note the key details and repeat them back to make sure you have understood. If you cannot solve the problem yourself, tell the caller who will help and when. Always end the call politely. People may forget exactly what you said, but they will remember how you made them feel.",
+]
+TYPING_JS = r"""<script>
+(function () {
+  var P = JSON.parse(document.getElementById('typedata').textContent), box = document.getElementById('typing');
+  var ref = '', tsel = box.querySelector('.tmin'), psel = box.querySelector('.tpass'), show = box.querySelector('.tref'), ta = box.querySelector('textarea'),
+      st = box.querySelector('.tstat'), out = box.querySelector('.tout'), t0 = 0, tick = null, done = false, secs = 60;
+  function esc(c) { return c === '<' ? '&lt;' : c === '>' ? '&gt;' : c === '&' ? '&amp;' : c; }
+  function setup() {
+    var k = +psel.value; ref = P.slice(k).concat(P.slice(0, k)).join(' ');
+    secs = +tsel.value * 60; t0 = 0; done = false; clearInterval(tick); tick = null;
+    ta.value = ''; ta.disabled = false; out.innerHTML = ''; paint(); st.textContent = 'Start typing in the box below; the clock starts with your first key. Time: ' + tsel.value + ' min';
+  }
+  function paint() {
+    var v = ta.value, h = '', n = Math.min(ref.length, v.length + 400);
+    for (var i = 0; i < n; i++) h += '<span class="' + (i < v.length ? (v[i] === ref[i] ? 'ok' : 'bad') : i === v.length ? 'cur' : '') + '">' + esc(ref[i]) + '</span>';
+    show.innerHTML = h;
+    var c = show.querySelector('.cur'); if (c) show.scrollTop = Math.max(0, c.offsetTop - show.offsetTop - 40);
+  }
+  function score(final) {
+    var v = ta.value, ok = 0, mins = Math.max(1 / 60, ((t0 ? Date.now() - t0 : 0) / 60000));
+    if (final) mins = Math.min(mins, secs / 60);
+    for (var i = 0; i < v.length; i++) if (v[i] === ref[i]) ok++;
+    return {net: Math.round(ok / 5 / mins), gross: Math.round(v.length / 5 / mins), acc: v.length ? Math.round(ok / v.length * 100) : 0, err: v.length - ok, mins: mins};
+  }
+  function finish() {
+    if (done) return; done = true; clearInterval(tick); ta.disabled = true;
+    var r = score(true), best = +(localStorage.getItem('jj_typing_best') || 0);
+    if (r.net > best) localStorage.setItem('jj_typing_best', r.net);
+    out.innerHTML = '<div class="eng-cta"><p class="label">Your result</p><h2>' + r.net + ' words a minute</h2><p>Accuracy <b>' + r.acc + '%</b> · mistakes ' + r.err + ' · raw speed ' + r.gross + ' wpm</p>' +
+      '<p>' + (r.net >= 40 ? '<span class="tag good">Above 40 wpm</span> Enough for the PSCA test (30) and the Supreme Court LDC test (40).' : r.net >= 30 ? '<span class="tag good">Above 30 wpm</span> Enough for the PSCA test (30). Aim for 40 for the Supreme Court LDC test.' : '<span class="tag bad">Below 30 wpm</span> Practise 15 minutes a day: accuracy first, then speed.') + '</p>' +
+      '<p class="note">Your best: ' + Math.max(best, r.net) + ' wpm (kept in this browser). Speed here counts only correct characters (5 characters = 1 word); the official test may count differently.</p>' +
+      '<div class="btns"><button type="button" class="btn red" data-again>Try again</button></div></div>';
+    out.querySelector('[data-again]').onclick = function () { psel.value = (+psel.value + 1) % P.length; setup(); ta.focus(); };
+  }
+  ta.addEventListener('paste', function (e) { e.preventDefault(); });
+  ta.addEventListener('drop', function (e) { e.preventDefault(); });
+  ta.addEventListener('input', function () {
+    if (done) return;
+    if (!t0) { t0 = Date.now(); tick = setInterval(function () { var left = Math.max(0, secs - (Date.now() - t0) / 1000), r = score(false);
+      st.textContent = Math.floor(left / 60) + ':' + ('0' + Math.floor(left % 60)).slice(-2) + ' left · ' + r.net + ' wpm · accuracy ' + r.acc + '%'; if (left <= 0) finish(); }, 250); }
+    paint(); if (ta.value.length >= ref.length) finish();
+  });
+  tsel.onchange = setup; psel.onchange = setup; box.querySelector('[data-reset]').onclick = function () { setup(); ta.focus(); };
+  psel.value = Math.floor(Math.random() * P.length); setup();
+  var b = localStorage.getItem('jj_typing_best'); if (b) box.querySelector('.tbest').textContent = 'Your best so far: ' + b + ' wpm.';
+})();
+</script>"""
+tbody = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › Typing speed test</p>
+<h1>Typing speed test</h1><p>Many job tests include a typing test: the Punjab Safe Cities Authority asks for at least 30 words a minute, and the Supreme Court's Lower Division Clerk post 40. Type the passage as fast and as accurately as you can; your speed counts only correct characters.</p>
+<div class="btns"><a class="btn ghost" href="exams/psca-police-communication-officer-2026.html">PSCA mock test</a><a class="btn ghost" href="supreme-court.html#ldc">Supreme Court LDC</a></div></div></section>
+<section class="band"><div class="wrap" style="max-width:900px"><div id="typing" class="eng">
+<div class="trow"><label>Time <select class="tmin"><option value="1">1 minute</option><option value="2">2 minutes</option><option value="3">3 minutes</option><option value="5" selected>5 minutes</option></select></label>
+<label>Passage <select class="tpass">{''.join(f'<option value="{i}">Passage {i + 1}</option>' for i in range(len(TYPING)))}</select></label><button type="button" class="btn ghost" data-reset>Restart</button></div>
+<p class="note tbest"></p><p class="tstat" role="status"></p><div class="tref" aria-hidden="true"></div>
+<label class="lbl" for="tin">Type here</label><textarea id="tin" class="big" rows="6" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea><div class="tout"></div>
+<div class="prose" style="margin-top:22px"><h2>How to get faster</h2><ul><li>Keep your fingers on the home keys (A S D F and J K L ;) and use all ten fingers.</li><li>Look at the screen, not the keyboard.</li><li>Accuracy first: every mistake costs more time than typing a little slower.</li><li>Practise 15 minutes every day; most people gain 10 to 15 words a minute in a month.</li></ul></div></div></div></section>
+<script type="application/json" id="typedata">{json.dumps(TYPING)}</script>{TYPING_JS}
+{yt_band()}"""
+write('typing-test.html', page('typing-test.html', 'Free Typing Speed Test (WPM) for Job Tests: PSCA, Supreme Court and More | Justujuu',
+      'Free online typing speed test in words a minute with accuracy, for job tests such as the PSCA Police Communication Officer (30 wpm) and Supreme Court LDC (40 wpm).', tbody, 'exams'))
 
 # ---------- Supreme Court jobs hub ----------
 if SCP:
