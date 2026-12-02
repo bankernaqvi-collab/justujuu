@@ -20,6 +20,57 @@ e = lambda s: html.escape(str(s), quote=True)
 data = json.load(open(SRC_JSON, encoding='utf-8'))
 NOTES = json.load(open(NOTES_JSON, encoding='utf-8'))
 
+# ---------- LAW-GAT (HEC Law Graduate Assessment Test) ----------
+GAT = json.load(open(sys.argv[8], encoding='utf-8')) if len(sys.argv) > 8 else None
+GAT_NAME = 'LAW-GAT'
+GAT_PAST_NOTE = ('These questions are re-worded from facts reported in online reconstructions of LAW-GAT sittings (2018 to 2026). '
+                 'They are not the official HEC booklets or answer keys; each question shows the sitting it is attributed to and the provision behind the answer.')
+GAT_CASES = [  # the eight cases in the HEC syllabus -> the Leading Constitutional Cases notes already on the site (or the GAT notes section)
+    ('Maulvi Tamiz-ud-Din Khan v. Federation of Pakistan', 'PLD 1955 FC 240', 'federation-of-pakistan-v-moulvi-tamizuddin-khan-1955', None),
+    ('The State v. Dosso and another', 'PLD 1958 SC 533', 'the-state-v-dosso-and-others-1958', None),
+    ('Miss Asma Jilani v. Government of the Punjab', 'PLD 1972 SC 139', 'asma-jilani-v-government-of-the-punjab-and-others-1972', None),
+    ('Begum Nusrat Bhutto v. Chief of Army Staff', 'PLD 1977 SC 657', 'begum-nusrat-bhutto-v-chief-of-army-staff-and-federation-of', None),
+    ('Muhammad Nawaz Sharif v. President of Pakistan', 'PLD 1993 SC 473', 'mian-muhammad-nawaz-sharif-v-president-of-pakistan-1993', None),
+    ('Al-Jehad Trust v. Federation of Pakistan (Judges case)', 'PLD 1996 SC 324', None, '2.6'),
+    ('Syed Zafar Ali Shah v. General Pervez Musharraf', 'PLD 2000 SC 869', 'syed-zafar-ali-shah-v-general-pervez-musharraf-2000', None),
+    ('Khan Asfandyar Wali v. Federation of Pakistan', 'PLD 2001 SC 607', None, '2.8'),
+]
+if GAT:
+    CASEBOOK = next((b for b in BOOKS if b['slug'] == 'constitutional-cases'), None)
+    def _opening(h, limit=330):
+        m = re.search(r'<p>(.*?)</p>', h or '', re.S); t = re.sub('<[^>]+>', '', html.unescape(m.group(1))) if m else ''
+        if len(t) <= limit: return t
+        cut = t[:limit]; k = cut.rfind('. ')
+        return cut[:k + 1] if k > 120 else cut.rsplit(' ', 1)[0] + '…'
+    N = GAT['notes']
+    extra = N['cases_extra']
+    def _sec(code): return next((v for k, v in extra.items() if k.startswith(code + ' ')), '')
+    cases_html = ('<p>The HEC syllabus prescribes eight landmark cases on Pakistan\'s constitutional history (5 questions). Six of them are covered in full in the '
+                  '<a href="../../notes/constitutional-cases.html">Leading Constitutional Cases</a> notes on this site; the other two are summarised below. '
+                  'Learn each case\'s facts, the question before the court, the decision and the doctrine it stands for.</p>')
+    for i, (name, cite, slug, code) in enumerate(GAT_CASES, 1):
+        ch = next((c for c in CASEBOOK['chapters'] if c['slug'] == slug), None) if (CASEBOOK and slug) else None
+        if ch:
+            cases_html += (f'<h3>{i}. {e(name)}</h3><p class="note">{e(cite)}</p><p>{e(_opening(ch.get("html", "")))}</p>'
+                           f'<p><a href="../../{ch["path"]}">Read the full case notes ›</a></p>')
+        else:
+            cases_html += f'<h3>{i}. {e(name)}</h3><p class="note">{e(cite)}</p>{_sec(code)}'
+    cases_html += '<h3>Comparison of doctrines</h3>' + _sec('2.9')
+    GNOTE = {'cases': cases_html, 'constitution': N['constitution'], 'intl': N['intl'], 'eng-juris': N['eng-juris'], 'isl-juris': N['isl-juris'],
+             'cpc': N['cpc'], 'ppc': N['ppc'], 'crpc': N['crpc'] + '<h2>Revision: key distinctions and amendments</h2>' + N['criminal-revision'],
+             'evidence': N['evidence'], 'ethics': N['ethics']}
+    gt = [{'name': t['name'], 'qs': t['qs'], 'gkey': t['key']} for t in GAT['topics']]
+    gt.append({'name': 'Past LAW-GAT Questions (2018–2026)', 'gkey': 'past', 'notice': GAT_PAST_NOTE,
+               'qs': [{'q': x['q'], 'o': x['o'], 'a': x['a'], 'src': x['src'], 'ref': (', '.join(y for y in [x['area'], x['ref']] if y)) if x['ref'] else x['area']} for x in GAT['past']]})
+    data.append({'name': GAT_NAME, 'gat': True, 'topics': gt,
+                 'notes_intro': 'Study notes for the HEC Law Graduate Assessment Test (LAW-GAT), following the HEC syllabus. Read the unit, then test yourself.'})
+    for t in gt:
+        if t['gkey'] in GNOTE: NOTES[f'{GAT_NAME}|{t["name"]}'] = {'title': t['name'], 'html': GNOTE[t['gkey']]}
+def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
+    if sj.get('gat'): return (up + 'law-gat.html', 'LAW-GAT', 'gat')
+    if sj.get('law'): return (up + 'law.html', 'Law', 'law')
+    return (up + 'mcqs.html', 'MCQs', 'mcqs')
+
 def slugify(s, n=60):
     s = re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
     if len(s) > n:
@@ -42,6 +93,7 @@ for sj in data:
         plain = t.get('xl') or t['name'] == sj['name'] or t['name'].startswith('Mixed ')
         t['title'] = f"{t['name']} MCQs" if plain or sj['name'] not in ('English', 'Urdu', 'Islamic Studies') else f"{sj['name']} MCQs: {t['name']}"
         if sj.get('compulsory'): t['title'] = f"{sj['name']} MCQs: {t['name']}"
+        if sj.get('gat'): t['title'] = t['name'] if t['name'].startswith('Past LAW-GAT') else f"LAW-GAT MCQs: {t['name']}"
 NOTE_COUNT = sum(1 for s in data for t in s['topics'] if t['note'])
 TOPIC = {(s['name'], t['name']): (s, t) for s in data for t in s['topics']}
 TOTAL = sum(s['count'] for s in data)
@@ -71,9 +123,9 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
         tgt = ' target="_blank" rel="noopener"' if ext else ''
         return f'<a href="{href}"{cur}{tgt}>{label}</a>'
     navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
-                    nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'search.html', 'Search', 'search'),
+                    nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'law-gat.html', 'LAW-GAT', 'gat'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'search.html', 'Search', 'search'), nav(root + 'feedback.html', 'Feedback', 'feedback'),
                     nav(YT, 'YouTube', 'yt', True)])
-    eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js"></script>') if active == 'english' else ''
+    eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
     foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:6])
     foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
     return f'''<!DOCTYPE html>
@@ -109,7 +161,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
-<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>{eng_js}
@@ -218,6 +270,24 @@ EXAMS += [
   'note': 'The mock covers the objective side of the Urdu paper. It is for practice: the written part (essay, letters, précis and translation) is covered in the Urdu notes.'},
 ]
 rnd = random.Random(11)
+# HEC LAW-GAT: mock follows the HEC syllabus distribution of 100 MCQs
+if GAT:
+    GW = [5, 10, 5, 5, 5, 20, 10, 10, 20, 10]
+    gtopics = [t['name'] for t in GAT['topics']]
+    assert len(gtopics) == len(GW) and sum(GW) == 100
+    EXAMS.append(
+     {'slug': 'hec-law-gat', 'short': 'LAW-GAT (HEC)', 'org': 'HEC',
+      'title': 'HEC LAW-GAT: Law Graduate Assessment Test', 'badge': 'Next test 20 December 2026', 'closing': '',
+      'intro': 'Passing the LAW-GAT is required before a law graduate can seek enrolment with the Bar as an advocate. The Education Testing Council (ETC) of HEC holds it four times a year. This mock follows the HEC syllabus: 100 MCQs spread across the six subjects exactly as HEC distributes them.',
+      'facts': [('Conducted by', 'Education Testing Council (ETC), Higher Education Commission'), ('Who sits it', 'Holders of an LLB or equivalent degree recognised by HEC/PBC'),
+                ('Test', '100 MCQs on the HEC LAW-GAT syllabus'), ('Qualifying score', '50 out of 100; scores valid for two years'),
+                ('Next test', 'Sunday 20 December 2026 (registration closed 29 November; roll number slips 11 December; result 31 December)'), ('Frequency', 'Four tests a year')],
+      'source': 'HEC LAW-GAT syllabus and ETC Test Calendar 2026 (revised 25 August 2026).',
+      'extra': '<h3>HEC syllabus distribution</h3><div class="scroll"><table><thead><tr><th>Subject</th><th class="num">MCQs</th></tr></thead><tbody><tr><td>Constitution: leading cases 5, Constitution of Pakistan 1973 10, international law 5</td><td>20</td></tr><tr><td>Jurisprudence: English 5, Islamic 5</td><td>10</td></tr><tr><td>Civil Procedure Code</td><td>20</td></tr><tr><td>Criminal law: PPC 10, CrPC 10</td><td>20</td></tr><tr><td>Law of Evidence (Qanun-e-Shahadat Order, 1984)</td><td>20</td></tr><tr><td>Professional Ethics (Chapter XII, PLP &amp; BC Rules 1976)</td><td>10</td></tr></tbody></table></div><div class="btns"><a class="btn" href="../law-gat.html">LAW-GAT notes and MCQs</a><a class="btn ghost" href="../mcqs/law-gat/past-law-gat-questions-2018-2026.html">Past LAW-GAT questions</a></div>',
+      'full': 100, 'mins': 100,
+      'areas': [(t, GW[i], [(GAT_NAME, t)]) for i, t in enumerate(gtopics)],
+      'note': 'The questions in this mock are practice questions written on the HEC syllabus, not official HEC questions. The 100-minute limit is for practice; check the time allowed on your roll number slip.'})
+
 # FPSC Senior Auditor (BS-16), Consolidated Advertisement No. 4-B/2026 (Balochistan quota)
 ACC = 'Accounting, Auditing and Public Finance'
 acc_t = docs(ACC)
@@ -279,6 +349,9 @@ UPCOMING = [
  {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
   'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-12-31', 'Written exam: date to be announced by PPSC')],
   'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('past-papers.html#pms', 'Past papers')]},
+ {'org': 'HEC', 'title': 'LAW-GAT (Law Graduate Assessment Test)', 'sub': 'For law graduates seeking enrolment with the Bar',
+  'phases': [('2026-12-11', 'Roll number slips: 11 December 2026'), ('2026-12-20', 'Test: Sunday 20 December 2026'), ('2026-12-31', 'Result: 31 December 2026')],
+  'links': [('exams/hec-law-gat.html', 'LAW-GAT mock test'), ('law-gat.html', 'Notes and MCQs'), ('mcqs/law-gat/past-law-gat-questions-2018-2026.html', 'Past questions')]},
  {'org': 'FPSC', 'title': 'Senior Auditor (BS-16), Balochistan quota', 'sub': '160 posts · Advertisement 4-B/2026',
   'phases': [('2026-12-14', 'Last date to apply: 14 December 2026'), ('2027-06-30', 'Test: date to be announced by FPSC')],
   'links': [('exams/fpsc-senior-auditor-2026.html', 'Senior Auditor mock test'), ('mcqs/accounting-auditing-and-public-finance.html', 'Accounting MCQs'), ('mcqs/english.html', 'English MCQs')]},
@@ -319,6 +392,7 @@ home = f'''<section class="band hero"><div class="wrap">
 <a class="card" href="exams/ppsc-pms-pakistan-economy-and-development.html"><h3>Pakistan Economy and Development</h3><p>Compulsory paper: notes, MCQs and a mock test.</p></a>
 <a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and a mock test.</p></a>
 </div></div></section>
+<section class="band gatband"><div class="wrap"><h2>New: LAW-GAT preparation</h2><p class="note">For law graduates: notes on the full HEC syllabus, practice MCQs with legal references, past LAW-GAT questions and a full mock test. Next test: Sunday 20 December 2026.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="exams/hec-law-gat.html">Mock test</a></div></div></section>
 <section class="band soft"><div class="wrap"><h2>New: CSS English preparation</h2><p class="note">Study notes for the English Essay and Precis &amp; Composition papers, exercises you can check on the spot, mock papers, and a personal progress report that shows your weak areas. Register free and start.</p><div class="btns"><a class="btn red" href="english.html">Start CSS English</a><a class="btn ghost" href="english/my-progress.html">My English progress</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
 <div class="grid">{cards}</div></div></section>
@@ -354,15 +428,15 @@ for s in data:
         return f'<div class="topic"><a class="t" href="{s["slug"]}/{t["slug"]}.html">{e(label)}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{s["slug"]}/{t["slug"]}.html#testmount">Test</a></div>'
     tl = ''.join(trow(t) for t in s['topics'])
     mixed = len(s['topics']) > 1
-    sec = ('../law.html', 'Law') if s.get('law') else ('../mcqs.html', 'MCQs')
+    sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{"" if s.get("law") else " MCQs"}</h1><p>{("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") else "" if s.get("law") else " MCQs"}</h1><p>{"Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
 {'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
     write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
-          f'Free {s["name"]} MCQs with answers in {len(s["topics"])} topics. Practise free or take a timed test for PPSC, PMS and CSS.', body, 'law' if s.get('law') else 'mcqs', urdu=s['ur']))
+          f'Free {s["name"]} MCQs with answers in {len(s["topics"])} topics. Practise free or take a timed test for PPSC, PMS and CSS.', body, SEC(s, '')[2], urdu=s['ur']))
 
     for ti, t in enumerate(s['topics']):
         ur = ' lang="ur" dir="rtl"' if s['ur'] else ''
@@ -372,7 +446,9 @@ for s in data:
             img = f'<img class="qimg" src="../../assets/img/maths/{q["img"]}" alt="Diagram for question {qi+1}" loading="lazy">' if q.get('img') else ''
             exw = f'<span class="exw">Working: {e(q["ex"])}</span>' if q.get('ex') else ''
             exa = f' data-ex="{e(q["ex"])}"' if q.get('ex') else ''
-            items.append(f'<article class="mcq" id="q{qi+1}" data-a="{q["a"]}"{exa}><div class="qn"><span class="no">{qi+1}.</span><span dir="auto">{e(q["q"])}</span></div>{img}<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{exw}</p></article>')
+            if q.get('ref'): exw += f'<span class="exw">Reference: {e(q["ref"])}</span>'; exa += f' data-ref="{e(q["ref"])}"'
+            srcp = f'<p class="src">{e(q["src"])}</p>' if q.get('src') else ''
+            items.append(f'<article class="mcq" id="q{qi+1}" data-a="{q["a"]}"{exa}><div class="qn"><span class="no">{qi+1}.</span><span dir="auto">{e(q["q"])}</span></div>{srcp}{img}<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{exw}</p></article>')
         n = len(t['qs'])
         sets = '' if n <= 50 else '<div class="sets" id="sets" role="group" aria-label="Question sets">' + ''.join(f'<button type="button" data-set="{k+1}" aria-pressed="{str(k==0).lower()}">{k*50+1}–{min(n,(k+1)*50)}</button>' for k in range((n + 49)//50)) + '<button type="button" data-set="all" aria-pressed="false">All</button></div>'
         prev_t = s['topics'][ti-1] if ti > 0 else None
@@ -380,18 +456,18 @@ for s in data:
         short = lambda x: e(x['name'][:40]) + ('…' if len(x['name']) > 40 else '')
         pn = '<div class="navrow" style="max-width:760px">' + (f'<a class="btn ghost" href="{prev_t["slug"]}.html">‹ {short(prev_t)}</a>' if prev_t else '<span></span>') + (f'<a class="btn" href="{next_t["slug"]}.html">{short(next_t)} ›</a>' if next_t else '<a class="btn" href="../../mcqs.html">All subjects ›</a>') + '</div>'
         title = t['title']
-        sec2 = ('../../law.html', 'Law') if s.get('law') else ('../../mcqs.html', 'MCQs')
+        sec2 = SEC(s, '../../')
         body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="{sec2[0]}">{sec2[1]}</a> › <a href="../{s["slug"]}.html">{e(s["name"])}</a></p>
-<h1>{e(title)}</h1><p>MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option to check your answer, or take a timed test and get a topic-wise analysis.</p>
+<h1>{e(title)}</h1><p>{"LAW-GAT MCQs with answers and legal references, following the HEC syllabus. Tap an option" if s.get("gat") else "MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option"} to check your answer, or take a timed test and get a topic-wise analysis.</p>
 <div class="btns"><a class="btn red" href="#testmount">Take a test</a><a class="btn ghost" href="#practice">Practise MCQs</a>{notes_btn(t, '', 'btn light')}</div></div></section>
 <section class="band soft"><div class="wrap"><div id="testmount" data-title="{e(title)}" data-subject="{e(s["name"])}" data-topic="{e(t["name"])}" data-path="{t["path"]}" data-notes="{t["npath"]}" data-ur="{1 if s["ur"] else 0}"></div></div></section>
-<section class="band" id="practice"><div class="wrap">
+<section class="band" id="practice"><div class="wrap">{f'<p class="notice">{e(t["notice"])}</p>' if t.get("notice") else ""}
 <h2>Practice</h2>
 <div class="tools"><span class="score" id="pscore" aria-live="polite"></span><span class="btns"><button type="button" class="btn ghost" id="revealAll" aria-pressed="false" style="min-height:40px;padding:6px 14px">Show all answers</button><button type="button" class="btn ghost" id="resetPractice" style="min-height:40px;padding:6px 14px">Reset</button></span></div>
 <div id="qlist"{ur}>{"".join(items)}</div>
 <div style="margin-top:26px">{pn}</div></div></section>
 {yt_band()}"""
-        write(t['path'], page(t['path'], f'{title} with Answers | Justujuu', f'Free {title} with answers for PPSC, PMS and CSS. Practise free online or take a timed test on Justujuu.', body, 'law' if s.get('law') else 'mcqs', urdu=s['ur']))
+        write(t['path'], page(t['path'], f'{title} with Answers | Justujuu', f'Free {title} with answers for PPSC, PMS and CSS. Practise free online or take a timed test on Justujuu.', body, SEC(s, '')[2], urdu=s['ur']))
 
         if t['note']:
             nh = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', t['note']['html'], flags=re.S)
@@ -406,7 +482,9 @@ for s in data:
 <section class="band"><div class="wrap"><article class="notes prose"{ur}>{nh}</article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="{t["slug"]}.html#testmount">Test yourself on this topic</a></div>{nav}</div></section>
 {yt_band()}"""
-            if s.get('professional'):
+            if s.get('gat'):
+                write(t['npath'], page(t['npath'], f'{heading}: LAW-GAT Study Notes | Justujuu', f'LAW-GAT study notes on {t["name"]}, following the HEC syllabus, with MCQs and legal references.', nbody, 'gat'))
+            elif s.get('professional'):
                 write(t['npath'], page(t['npath'], f'{heading}: Study Notes for FPSC Senior Auditor and Professional Tests | Justujuu', f'Study notes on {t["name"]} for FPSC Senior Auditor and other accounting and auditing tests, with practice MCQs.', nbody, 'notes'))
             else:
                 write(t['npath'], page(t['npath'], f'{heading}: Study Notes for PMS and PPSC | Justujuu', f'Study notes on {t["name"]} for the PMS General Knowledge paper and PPSC tests: key facts, dates and names, with practice MCQs.', nbody, 'notes', urdu=s['ur']))
@@ -573,6 +651,7 @@ write('law.html', page('law.html', 'Law for CSS and PMS: Free Modules | Justujuu
 {"".join(law_live(x) for x in live)}
 {"".join(f'<section class="band soft"><div class="wrap"><span class="badge ok">Now live</span><h2>{e(b["title"])}</h2><p class="note">{e(b["intro"])}</p>' + "".join(f'<div class="topic"><a class="t" href="{c["path"]}">{e(c["title"])}</a><span class="n">{e(c["sub"])}</span></div>' for c in b["chapters"]) + '</div></section>' for b in BOOKS if b["section"] == "law")}
 <section class="band soft"><div class="wrap"><h2>Coming soon</h2><p class="note">These modules are being prepared and will be added one by one.</p><div class="grid">{lawcards}</div></div></section>
+<section class="band gatband"><div class="wrap"><h2>Law graduates: LAW-GAT preparation</h2><p class="note">Notes on the full HEC LAW-GAT syllabus, practice MCQs with legal references, past LAW-GAT questions and a 100-question mock test.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a></div></div></section>
 {yt_band()}''', 'law'))
 
 # ---------- notes books (case notes, Urdu PDF notes) ----------
@@ -804,6 +883,59 @@ if ENG:
           """<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › My progress</p>
 <h1>My CSS English progress</h1><p>Your levels in both corners, scores by area, the topics that need work, your mistake list, and your words, essay, precis and mock-paper records.</p></div></section>
 <section class="band"><div class="wrap" id="engprog"><p class="note">Loading your progress…</p></div></section>""" + feedback_form('my-progress'), 'english'))
+
+# ---------- LAW-GAT tab ----------
+if GAT:
+    gsj = next(x for x in data if x.get('gat'))
+    W = dict(zip([t['name'] for t in GAT['topics']], [5, 10, 5, 5, 5, 20, 10, 10, 20, 10]))
+    GROUPS = [('Constitution (20 MCQs)', gsj['topics'][0:3]), ('Jurisprudence (10 MCQs)', gsj['topics'][3:5]), ('Civil Procedure Code (20 MCQs)', gsj['topics'][5:6]),
+              ('Criminal Law (20 MCQs)', gsj['topics'][6:8]), ('Law of Evidence (20 MCQs)', gsj['topics'][8:9]), ('Professional Ethics (10 MCQs)', gsj['topics'][9:10])]
+    def grow(t):
+        nb = f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["npath"]}">Notes</a>' if t.get('npath') else ''
+        return (f'<div class="topic"><a class="t" href="{t["path"]}">{e(t["name"])}</a><span class="n">{W.get(t["name"], "")} in the test</span>{nb}'
+                f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}#testmount">Test</a></div>')
+    past_t = gsj['topics'][-1]
+    cases_t = gsj['topics'][0]
+    case_links = ''.join(
+        (f'<li><a href="notes/constitutional-cases/{slug}.html">{e(n)}</a> <span class="note">{e(c)}</span></li>' if slug else f'<li><a href="{cases_t["npath"]}">{e(n)}</a> <span class="note">{e(c)}</span></li>')
+        for n, c, slug, code in GAT_CASES)
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › LAW-GAT</p>
+<h1>LAW-GAT: Law Graduate Assessment Test</h1>
+<p>Free, complete preparation for HEC's LAW-GAT, which law graduates must pass before seeking enrolment with the Bar as advocates: study notes for every unit of the HEC syllabus, practice MCQs with legal references, past LAW-GAT questions, and a full 100-question mock test with a syllabus-wise analysis.</p>
+<div class="btns"><a class="btn red" href="exams/hec-law-gat.html">Take the full mock test</a><a class="btn ghost" href="{past_t["path"]}">Past LAW-GAT questions</a><a class="btn ghost" href="{cases_t["npath"]}">Start with the leading cases</a></div></div></section>
+<section class="band"><div class="wrap"><div class="facts">
+<div class="fact"><span>Next test</span><b>Sunday 20 December 2026</b></div><div class="fact"><span>Roll number slips</span><b>11 December 2026</b></div>
+<div class="fact"><span>Result</span><b>31 December 2026</b></div><div class="fact"><span>Test</span><b>100 MCQs, HEC syllabus</b></div>
+<div class="fact"><span>Qualifying score</span><b>50 out of 100</b></div><div class="fact"><span>Score valid for</span><b>Two years</b></div></div>
+<p class="note">Dates from the ETC Test Calendar 2026 (revised 25 August 2026). Registration for this test closed on 29 November 2026. HEC holds the LAW-GAT four times a year; check <a href="https://www.hec.gov.pk/" target="_blank" rel="noopener">hec.gov.pk</a> for the next announcement.</p></div></section>
+{''.join(f'<section class="band{" soft" if i % 2 == 0 else ""}"><div class="wrap"><h2>{e(g)}</h2>{"".join(grow(t) for t in ts)}</div></section>' for i, (g, ts) in enumerate(GROUPS))}
+<section class="band"><div class="wrap"><h2>The eight prescribed constitutional cases</h2><p class="note">The HEC syllabus prescribes eight landmark cases. Six are covered in full in the Leading Constitutional Cases notes on this site; the other two are summarised in the LAW-GAT case notes.</p><ol class="caselist">{case_links}</ol>
+<div class="btns"><a class="btn" href="{cases_t["path"]}">Leading cases MCQs</a><a class="btn ghost" href="notes/constitutional-cases.html">All 18 leading cases</a></div></div></section>
+<section class="band soft"><div class="wrap"><h2>Past LAW-GAT questions (2018 to 2026)</h2><p class="note">{e(GAT_PAST_NOTE)}</p><div class="btns"><a class="btn red" href="{past_t["path"]}#testmount">Attempt as a test</a><a class="btn ghost" href="{past_t["path"]}#practice">Practise</a></div></div></section>
+<section class="band"><div class="wrap"><p class="note">The practice MCQs and notes follow the HEC syllabus. They are written for practice and are not official HEC questions. Laws change: the notes use the Constitution as amended up to the Twenty-seventh Amendment (2025). Check the current text of the law before relying on it.</p></div></section>
+{yt_band()}"""
+    write('law-gat.html', page('law-gat.html', 'LAW-GAT Preparation: Notes, MCQs, Past Questions and Mock Test | Justujuu',
+          'Free HEC LAW-GAT preparation: study notes on the full syllabus (Constitution, jurisprudence, CPC, PPC, CrPC, evidence, ethics), practice MCQs with legal references, past LAW-GAT questions and a 100-question mock test.', body, 'gat'))
+
+# ---------- feedback ----------
+FEEDBACK_ALL = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'feedback.json'), encoding='utf-8')) if os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'feedback.json')) else []
+fb_all = ''.join(f'<figure class="fbq"><blockquote>{e(f["text"])}</blockquote><figcaption>{e(f.get("name") or "A student")}{(" · " + e(f["where"])) if f.get("where") else ""}</figcaption></figure>' for f in FEEDBACK_ALL if f.get('approved'))
+write('feedback.html', page('feedback.html', 'Feedback | Justujuu', 'Tell Justujuu what helps and what should improve. Approved feedback from students appears on this page.', f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › Feedback</p>
+<h1>Your feedback</h1><p>Justujuu is free and built for students. Tell us what helps you, what is missing and what should improve: a subject, a mistake in an answer, a new exam, anything.</p></div></section>
+{f'<section class="band"><div class="wrap"><h2>What students say</h2><div class="fbgrid">{fb_all}</div></div></section>' if fb_all else ''}
+<section class="band soft" id="feedback"><div class="wrap" style="max-width:820px"><h2>Send us your feedback</h2><p class="note">Feedback is read first; it appears on this site only after it is approved.</p>
+<form name="feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="fbform" action="feedback.html">
+<input type="hidden" name="form-name" value="feedback"><input type="hidden" name="page" value="site">
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
+<label>Your name (optional)<input type="text" name="name" maxlength="60" autocomplete="name"></label>
+<label>Which part of the site?<select name="section"><option value="">Choose</option><option>MCQs and tests</option><option>Past papers</option><option>Study notes</option><option>CSS English</option><option>Law and LAW-GAT</option><option>Exams and announcements</option><option>Something else</option></select></label>
+<label>How useful is Justujuu for you?<select name="rating"><option value="">Choose</option><option>5: Excellent</option><option>4: Good</option><option>3: Fair</option><option>2: Needs work</option><option>1: Poor</option></select></label>
+<label>Your feedback<textarea name="message" rows="5" maxlength="2000" required></textarea></label>
+<label class="chk"><input type="checkbox" name="may_publish" value="yes"> You may show my feedback on the site (after approval)</label>
+<div class="btns"><button type="submit" class="btn red">Send feedback</button></div><p class="fbmsg note" role="status"></p></form></div></section>
+<script>document.querySelectorAll('form.fbform').forEach(f=>f.addEventListener('submit',async ev=>{{ev.preventDefault();const m=f.querySelector('.fbmsg'),b=f.querySelector('button[type=submit]');if(!f.message.value.trim()){{m.textContent='Please write your feedback first.';return}}b.disabled=true;m.textContent='Sending…';try{{const r=await fetch('/',{{method:'POST',headers:{{'Content-Type':'application/x-www-form-urlencoded'}},body:new URLSearchParams(new FormData(f)).toString()}});if(!r.ok)throw 0;f.reset();m.textContent='Thank you! Your feedback has been sent. If you allowed it, it may appear here after approval.'}}catch(e){{m.textContent='Sorry, your feedback could not be sent just now. Please try again later.'}}b.disabled=false}}));</script>
+{yt_band()}""", 'feedback'))
+
 
 # ---------- CSS at a glance ----------
 def tbl(head, rows, cls='stack'):

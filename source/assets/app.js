@@ -346,7 +346,7 @@ function Test(mount, pool, meta) {
       ${analysis}
       <h3 style="margin-top:26px">Review answers</h3>
       ${qs.map((q, i) => { const g = ans[i]; return `<div class="rv"><div class="qn"><span class="no">${i + 1}.</span><span dir="auto">${esc(q.q)}</span></div>
-        <div dir="auto">${g < 0 ? '<span class="y">Not answered</span>' : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}${q.ex ? `<div class="note">Working: ${esc(q.ex)}</div>` : ''}</div></div>`; }).join('')}
+        <div dir="auto">${g < 0 ? '<span class="y">Not answered</span>' : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}${q.ex ? `<div class="note">Working: ${esc(q.ex)}</div>` : ''}${q.ref ? `<div class="note">Reference: ${esc(q.ref)}</div>` : ''}</div></div>`; }).join('')}
       </div>`;
     mount.scrollIntoView({block: 'start'});
     const sm = $('#saveMsg', mount);
@@ -384,7 +384,7 @@ if (tm) {
       }
     }).catch(fail);
   } else {
-    const pool = $$('#qlist .mcq').map(m => ({ex: m.dataset.ex || '', img: ($('.qimg', m) || {}).src || '', q: $('.qn span[dir]', m).textContent, o: $$('.opt span[dir]', m).map(x => x.textContent), a: +m.dataset.a, t: m.dataset.t || D.topic, tu: m.dataset.tu || D.path, nu: D.notes || ''}));
+    const pool = $$('#qlist .mcq').map(m => ({ex: m.dataset.ex || '', ref: m.dataset.ref || '', img: ($('.qimg', m) || {}).src || '', q: $('.qn span[dir]', m).textContent, o: $$('.opt span[dir]', m).map(x => x.textContent), a: +m.dataset.a, t: m.dataset.t || D.topic, tu: m.dataset.tu || D.path, nu: D.notes || ''}));
     pool.length ? Test(tm, pool, meta) : fail();
   }
   $$('[data-open-test]').forEach(b => b.addEventListener('click', () => tm.scrollIntoView({block: 'start'})));
