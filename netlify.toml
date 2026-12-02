@@ -2,3 +2,7 @@
 [build]
   publish = "public"
   command = ""
+
+# Server functions (the AI essay examiner): netlify/functions/*.mjs, no build needed.
+[functions]
+  directory = "netlify/functions"

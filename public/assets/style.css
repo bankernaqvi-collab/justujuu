@@ -362,3 +362,19 @@ details.more{margin:10px 0}details.more>summary{cursor:pointer;color:var(--blue)
 .nav a[href$="feedback.html"]:hover,.nav a[href$="feedback.html"][aria-current]{background:#b8324c;color:#fff}
 h2[id],h3[id]{scroll-margin-top:110px}
 .scband{background:linear-gradient(135deg,#1d2b5c,#30458f)}.scband .note{color:#dfe5fb}
+/* diagnostic test and AI examiner */
+.dbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px}.dbar .mini{flex:1;min-width:120px}
+.dsec h2{margin-top:6px}.dpass{background:var(--soft,#f5f6fb);border-left:4px solid var(--omr,#d23f5a);padding:12px 16px;border-radius:10px;margin:12px 0 18px}
+.dq{margin:0 0 18px;padding:14px 16px;border:1px solid #e3e6f0;border-radius:12px;background:#fff}.dq p{margin:0 0 10px}
+.dopts{display:grid;gap:8px}.dopt{display:flex;gap:8px;align-items:flex-start;padding:10px 12px;border:1px solid #dfe3ee;border-radius:10px;cursor:pointer;line-height:1.45}
+.dopt input{margin-top:4px}.dopt.on{border-color:#2c3f86;background:#eef1fb}.dopt span{font-weight:700}
+.dparts{margin:10px 0 0 18px}.dres h2{font-size:2rem;margin:4px 0}
+.aifb{margin-top:16px;padding:16px;border:1px solid #d7dcf0;border-radius:14px;background:#fbfcff}.aihead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:8px}
+.aihead .mini{min-width:120px;flex:0 1 200px}.aiscore{font-size:1.6rem}.aifb h4{margin:16px 0 6px}
+.btn.ai{background:linear-gradient(135deg,#2c3f86,#5b3fa8);color:#fff;border-color:transparent}.aibtns{align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.pill{display:inline-flex;gap:6px;align-items:center;padding:8px 12px;border:1px solid #dfe3ee;border-radius:999px;cursor:pointer}
+.pill:has(input:checked){border-color:#2c3f86;background:#eef1fb}
+.aitopic{width:100%;padding:10px 12px;border:1px solid #cfd4e2;border-radius:10px;font:inherit}
+.dopt input[type=radio],.pill input[type=radio],.dchk input[type=checkbox]{width:18px;height:18px;min-height:0;flex:0 0 18px;margin:3px 0 0;padding:0}
+.dopt{justify-content:flex-start;text-align:left}.dopt>span{flex:none}
+.dchk .chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0}

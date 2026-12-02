@@ -1,0 +1,624 @@
+{
+ "sections": [
+  {
+   "id": "G",
+   "area": "Grammar",
+   "title": "Grammar",
+   "ins": "Choose the word or form that correctly completes each sentence.",
+   "help": [
+    [
+     "parts-of-speech",
+     "Parts of speech"
+    ],
+    [
+     "tenses",
+     "Tenses"
+    ],
+    [
+     "subject-verb-agreement",
+     "Subject–verb agreement"
+    ],
+    [
+     "articles",
+     "Articles"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "She ___ in Lahore since 2015.",
+     "o": [
+      "lived",
+      "lives",
+      "has lived",
+      "is living"
+     ],
+     "a": 2,
+     "why": "\"Since\" with a point in time needs the present perfect: has lived."
+    },
+    {
+     "q": "Neither the minister nor his advisers ___ present at the meeting.",
+     "o": [
+      "were",
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 0,
+     "why": "With neither…nor, the verb agrees with the nearer subject, \"advisers\" (plural): were."
+    },
+    {
+     "q": "He is ___ honest man.",
+     "o": [
+      "(no article)",
+      "a",
+      "an",
+      "the"
+     ],
+     "a": 2,
+     "why": "\"Honest\" begins with a vowel sound (the h is silent), so it takes \"an\"."
+    },
+    {
+     "q": "She is very good ___ mathematics.",
+     "o": [
+      "with",
+      "at",
+      "in",
+      "on"
+     ],
+     "a": 1,
+     "why": "We are good at a subject or skill."
+    },
+    {
+     "q": "If I ___ you, I would accept the offer.",
+     "o": [
+      "am",
+      "will be",
+      "were",
+      "had"
+     ],
+     "a": 2,
+     "why": "An imaginary present condition uses \"were\" for all persons: If I were you…"
+    },
+    {
+     "q": "Choose the passive form of: \"The police arrested the thief.\"",
+     "o": [
+      "The thief is arrested by the police.",
+      "The thief was being arrested by the police.",
+      "The thief was arrested by the police.",
+      "The thief has been arrested by the police."
+     ],
+     "a": 2,
+     "why": "Simple past active (arrested) becomes simple past passive (was arrested)."
+    },
+    {
+     "q": "Choose the indirect form of: He said, \"I am tired.\"",
+     "o": [
+      "He told that he was tired.",
+      "He said that he was tired.",
+      "He said that I am tired.",
+      "He said that he is being tired."
+     ],
+     "a": 1,
+     "why": "After \"said\", the present \"am\" moves back to \"was\", and \"I\" becomes \"he\". \"Told\" needs an object (told me)."
+    },
+    {
+     "q": "By the time we reached the station, the train ___.",
+     "o": [
+      "has left",
+      "is leaving",
+      "had left",
+      "leaves"
+     ],
+     "a": 2,
+     "why": "The earlier of two past actions takes the past perfect: had left."
+    },
+    {
+     "q": "Each of the candidates ___ given a roll number slip.",
+     "o": [
+      "have been",
+      "were",
+      "are",
+      "was"
+     ],
+     "a": 3,
+     "why": "\"Each\" is singular, so the verb is singular: was."
+    },
+    {
+     "q": "In \"She spoke very softly\", the word \"very\" is:",
+     "o": [
+      "a conjunction",
+      "an adverb",
+      "an adjective",
+      "a preposition"
+     ],
+     "a": 1,
+     "why": "\"Very\" modifies the adverb \"softly\", so it is an adverb."
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "area": "Correction",
+   "title": "Sentence correction",
+   "ins": "Choose the sentence that is correct.",
+   "help": [
+    [
+     "common-errors",
+     "Common errors"
+    ],
+    [
+     "sentence-correction",
+     "Sentence correction"
+    ],
+    [
+     "punctuation",
+     "Punctuation"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Which sentence is correct?",
+     "o": [
+      "He not came to the office yesterday.",
+      "He did not come to the office yesterday.",
+      "He did not came to the office yesterday.",
+      "He does not came to the office yesterday."
+     ],
+     "a": 1,
+     "why": "After \"did not\", use the base form of the verb: did not come."
+    },
+    {
+     "q": "Which sentence is correct?",
+     "o": [
+      "I am looking forward to meet you.",
+      "I look forward to meeting you.",
+      "I look forward to meet you.",
+      "I look forward for meeting you."
+     ],
+     "a": 1,
+     "why": "In \"look forward to\", \"to\" is a preposition, so it is followed by the -ing form."
+    },
+    {
+     "q": "Which sentence is correct?",
+     "o": [
+      "The furniture in this room are new.",
+      "The furniture in this room is new.",
+      "The furnitures in this room are new.",
+      "The furnitures in this room is new."
+     ],
+     "a": 1,
+     "why": "\"Furniture\" is uncountable: no plural form, and it takes a singular verb."
+    },
+    {
+     "q": "Which sentence is correct?",
+     "o": [
+      "We discussed on the problem at length.",
+      "We discussed the problem at length.",
+      "We discussed about the problem at length.",
+      "We did discussion about the problem at length."
+     ],
+     "a": 1,
+     "why": "\"Discuss\" takes a direct object: discuss the problem (not \"discuss about\")."
+    },
+    {
+     "q": "Which sentence is punctuated correctly?",
+     "o": [
+      "The CSS exam, which is held every year, is highly competitive.",
+      "The CSS exam which is held every year, is highly competitive.",
+      "The CSS exam, which is held every year is highly competitive.",
+      "The CSS exam which, is held every year is highly competitive."
+     ],
+     "a": 0,
+     "why": "A non-essential \"which\" clause is enclosed by a pair of commas."
+    },
+    {
+     "q": "Which sentence is correct?",
+     "o": [
+      "Hardly he had left when it began to rain.",
+      "Hardly had he left when it began to rain.",
+      "Hardly had he left than it began to rain.",
+      "Hardly did he left when it began to rain."
+     ],
+     "a": 1,
+     "why": "\"Hardly\" is followed by inverted word order (had he left) and pairs with \"when\", not \"than\"."
+    }
+   ]
+  },
+  {
+   "id": "V",
+   "area": "Vocabulary",
+   "title": "Vocabulary",
+   "ins": "Choose the best answer.",
+   "help": [
+    [
+     "vocabulary-builder",
+     "Daily vocabulary builder"
+    ],
+    [
+     "synonyms-antonyms-practice",
+     "Synonyms and antonyms"
+    ],
+    [
+     "idioms-one-word-substitutes",
+     "Idioms"
+    ],
+    [
+     "pairs-of-words",
+     "Pairs of words"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "A word closest in meaning to CANDID is:",
+     "o": [
+      "frank",
+      "hidden",
+      "cruel",
+      "careful"
+     ],
+     "a": 0,
+     "why": "Candid means honest and direct: frank."
+    },
+    {
+     "q": "A word closest in meaning to EPHEMERAL is:",
+     "o": [
+      "short-lived",
+      "peaceful",
+      "important",
+      "permanent"
+     ],
+     "a": 0,
+     "why": "Ephemeral means lasting a very short time."
+    },
+    {
+     "q": "A word closest in meaning to MITIGATE is:",
+     "o": [
+      "measure",
+      "worsen",
+      "imitate",
+      "lessen"
+     ],
+     "a": 3,
+     "why": "To mitigate is to make something less severe."
+    },
+    {
+     "q": "The word most nearly OPPOSITE to FRUGAL is:",
+     "o": [
+      "thrifty",
+      "simple",
+      "careful",
+      "extravagant"
+     ],
+     "a": 3,
+     "why": "Frugal means spending little; extravagant means spending too much."
+    },
+    {
+     "q": "The word most nearly OPPOSITE to AMBIGUOUS is:",
+     "o": [
+      "vague",
+      "clear",
+      "uncertain",
+      "doubtful"
+     ],
+     "a": 1,
+     "why": "Ambiguous means open to more than one meaning; its opposite is clear."
+    },
+    {
+     "q": "\"To bell the cat\" means:",
+     "o": [
+      "to waste time",
+      "to make a lot of noise",
+      "to be cruel to animals",
+      "to take on a dangerous task for others"
+     ],
+     "a": 3,
+     "why": "From the fable: someone must risk tying the bell on the cat."
+    },
+    {
+     "q": "\"The meeting was called off\" means the meeting was:",
+     "o": [
+      "announced",
+      "postponed",
+      "started",
+      "cancelled"
+     ],
+     "a": 3,
+     "why": "\"Call off\" = cancel. (\"Put off\" = postpone.)"
+    },
+    {
+     "q": "Choose the correct word: The new policy will ___ thousands of farmers.",
+     "o": [
+      "affect",
+      "afect",
+      "effects",
+      "effect"
+     ],
+     "a": 0,
+     "why": "\"Affect\" is the verb (to influence); \"effect\" is usually the noun (a result)."
+    }
+   ]
+  },
+  {
+   "id": "R",
+   "area": "Comprehension",
+   "title": "Reading comprehension",
+   "ins": "Read the passage, then answer the questions.",
+   "passage": "<p>Pakistan is often described as a water-stressed country, but the description hides a more uncomfortable truth: much of the problem is one of management rather than scarcity. Agriculture uses more than ninety per cent of the water we withdraw, yet a large share is lost through seepage from unlined canals and through flood irrigation, a method that drowns fields instead of watering roots. Meanwhile, water is priced so cheaply that farmers have little reason to save it, and cities pump groundwater faster than the rains can replace it.</p><p>None of this means that new dams are unnecessary. Storage matters in a country whose rivers carry most of their flow in a few summer months. But building reservoirs while ignoring waste is like buying a larger bucket for a leaking roof. Lining canals, metering urban supply and encouraging drip irrigation would cost less than a single large dam and would save water from the first year. The real obstacle is not money but will: each reform asks some powerful group to change its habits, and governments prefer projects they can inaugurate to policies they must enforce.</p>",
+   "help": [
+    [
+     "reading-comprehension",
+     "Reading comprehension"
+    ],
+    [
+     "comprehension-practice",
+     "Comprehension practice"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "What is the main idea of the passage?",
+     "o": [
+      "Farmers alone are responsible for all water loss.",
+      "Cities use more water than agriculture.",
+      "Pakistan's water problem is mainly one of poor management, not only of shortage.",
+      "Pakistan urgently needs more dams and nothing else."
+     ],
+     "a": 2,
+     "why": "The first sentence states it: the problem is \"one of management rather than scarcity\"."
+    },
+    {
+     "q": "Why does the writer criticise flood irrigation?",
+     "o": [
+      "It wastes water by drowning fields instead of watering roots.",
+      "It damages the canals.",
+      "It is too expensive for farmers.",
+      "It is banned in the cities."
+     ],
+     "a": 0,
+     "why": "The passage says it \"drowns fields instead of watering roots\"."
+    },
+    {
+     "q": "Why, according to the passage, do farmers have little reason to save water?",
+     "o": [
+      "Dams already store enough water.",
+      "Rain is plentiful all year.",
+      "The canals are lined.",
+      "Water is priced very cheaply."
+     ],
+     "a": 3,
+     "why": "\"Water is priced so cheaply that farmers have little reason to save it.\""
+    },
+    {
+     "q": "The comparison with \"a larger bucket for a leaking roof\" suggests that:",
+     "o": [
+      "adding storage without stopping waste will not solve the problem",
+      "many roofs in Pakistan leak",
+      "dams should never be built",
+      "buckets are cheaper than dams"
+     ],
+     "a": 0,
+     "why": "A bigger bucket does not fix the leak: storage alone does not fix waste."
+    },
+    {
+     "q": "What is the writer's view of new dams?",
+     "o": [
+      "They are useful but not enough on their own.",
+      "They are the only solution.",
+      "The writer does not mention them.",
+      "They are a complete waste of money."
+     ],
+     "a": 0,
+     "why": "\"None of this means that new dams are unnecessary\", but reforms must come with them."
+    },
+    {
+     "q": "In the last line, \"inaugurate\" most nearly means:",
+     "o": [
+      "pay for",
+      "criticise",
+      "design",
+      "formally open"
+     ],
+     "a": 3,
+     "why": "Governments like projects they can open at a ceremony."
+    }
+   ]
+  },
+  {
+   "id": "P",
+   "area": "Precis",
+   "title": "Precis skills",
+   "ins": "These questions are about the same passage.",
+   "help": [
+    [
+     "precis-writing",
+     "Precis writing"
+    ],
+    [
+     "precis-practice",
+     "Precis practice"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Which is the best title for the passage?",
+     "o": [
+      "Summer Rains in Pakistan",
+      "The History of Dams in Pakistan",
+      "The Life of a Farmer",
+      "Managing Water, Not Just Storing It"
+     ],
+     "a": 3,
+     "why": "A precis title states the central idea in a few words."
+    },
+    {
+     "q": "Which sentence is the best one-sentence precis of the passage?",
+     "o": [
+      "Agriculture uses more than ninety per cent of the water, and cities pump groundwater.",
+      "Pakistan should immediately build five new dams to end its water crisis forever.",
+      "Pakistan's water crisis comes more from waste and weak management than from shortage, so cheap reforms such as lined canals, metering and drip irrigation must accompany new dams, though they need political will.",
+      "Building a larger bucket for a leaking roof is like building reservoirs while ignoring waste, as the writer says."
+     ],
+     "a": 2,
+     "why": "It keeps the central idea and the main reasons, in your own words, without copying examples or adding opinions."
+    },
+    {
+     "q": "A precis of a 300-word passage should normally be about:",
+     "o": [
+      "200 words",
+      "100 words",
+      "30 words",
+      "300 words"
+     ],
+     "a": 1,
+     "why": "A precis is about one-third of the original."
+    },
+    {
+     "q": "Which of these should usually be LEFT OUT of a precis?",
+     "o": [
+      "The writer's main conclusion",
+      "Examples and comparisons such as the bucket image",
+      "The key reasons that support the idea",
+      "The central idea"
+     ],
+     "a": 1,
+     "why": "Illustrations and figures of speech are dropped; ideas and reasons stay."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "area": "Essay",
+   "title": "Essay skills",
+   "ins": "Choose the best answer.",
+   "help": [
+    [
+     "writing-clear-sentences",
+     "Writing clear sentences"
+    ],
+    [
+     "building-paragraphs",
+     "Building paragraphs"
+    ],
+    [
+     "critical-thinking-arguments",
+     "Critical thinking"
+    ],
+    [
+     "thesis-workshop",
+     "Thesis workshop"
+    ],
+    [
+     "outline",
+     "The outline"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Which is the best thesis statement for the topic \"Is democracy the best form of government for Pakistan?\"",
+     "o": [
+      "Democracy is a form of government in which people elect their rulers.",
+      "In this essay I will discuss democracy in Pakistan.",
+      "Some people like democracy and some people do not.",
+      "Democracy remains the best system for Pakistan because it gives citizens a peaceful way to hold rulers to account, but it will deliver only if local government, accountability and education are strengthened."
+     ],
+     "a": 3,
+     "why": "A thesis takes a clear position, answers the question and gives the main reasons."
+    },
+    {
+     "q": "In a body paragraph, the topic sentence:",
+     "o": [
+      "must come at the end",
+      "gives a statistic",
+      "states the main point of the paragraph",
+      "summarises the whole essay"
+     ],
+     "a": 2,
+     "why": "The topic sentence (the P in PEEL) tells the reader what the paragraph will prove."
+    },
+    {
+     "q": "\"My uncle smoked all his life and lived to ninety, so smoking is harmless.\" This argument is weak because it:",
+     "o": [
+      "uses too many statistics",
+      "quotes an expert",
+      "treats a single example as proof (hasty generalisation)",
+      "considers the other side"
+     ],
+     "a": 2,
+     "why": "One case cannot prove a general rule."
+    },
+    {
+     "q": "Choose the best connector: \"Pakistan has rich natural resources. ___, it imports much of its energy.\"",
+     "o": [
+      "For example",
+      "However",
+      "Therefore",
+      "Similarly"
+     ],
+     "a": 1,
+     "why": "The second sentence contrasts with the first, so a contrast connector is needed."
+    },
+    {
+     "q": "Which is the most logical order for an argumentative essay?",
+     "o": [
+      "Counter-argument → conclusion → introduction → arguments",
+      "Arguments → thesis → introduction → conclusion",
+      "Conclusion → introduction → arguments → thesis",
+      "Introduction with thesis → arguments → counter-argument and rebuttal → conclusion"
+     ],
+     "a": 3,
+     "why": "The thesis comes first, the arguments prove it, objections are answered, and the conclusion returns to the thesis."
+    },
+    {
+     "q": "Which sentence suits a formal CSS essay best?",
+     "o": [
+      "Rising inflation has reduced the purchasing power of salaried families.",
+      "Inflation, inflation everywhere, and not a rupee to spend!",
+      "Everybody knows inflation is killing us, right?",
+      "Inflation is like super bad for everyone these days."
+     ],
+     "a": 0,
+     "why": "Formal, precise and free of slang, exaggeration and rhetorical questions."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "title": "Writing sample (optional)",
+  "words": [
+   120,
+   180
+  ],
+  "ins": "Write ONE paragraph of 120 to 180 words on one of these topics. Start with a clear topic sentence, support it with a reason and an example, and end with a linking sentence.",
+  "topics": [
+   "Social media has done more harm than good to young people in Pakistan.",
+   "Education is the key to Pakistan's economic progress.",
+   "Climate change is the biggest threat Pakistan faces today."
+  ],
+  "check": [
+   "My paragraph opens with a clear topic sentence that takes a position.",
+   "I gave at least one reason and one specific example.",
+   "I explained how the example supports my point.",
+   "Every sentence stays on the topic.",
+   "I ended with a sentence that links back to the point.",
+   "I checked spelling, tenses and subject–verb agreement."
+  ]
+ },
+ "minutes": 30,
+ "bands": [
+  [
+   75,
+   "Strong foundations",
+   "You have the basics for the exam. Keep working through both corners and start timed practice early."
+  ],
+  [
+   50,
+   "Developing",
+   "You have a base to build on. Work through the corners level by level and give extra time to your weaker parts below."
+  ],
+  [
+   0,
+   "Foundation",
+   "Start with the basics. Follow the corners from Level 1, learn a word a day, and take this test again in four to six weeks."
+  ]
+ ]
+}

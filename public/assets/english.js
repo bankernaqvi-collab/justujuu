@@ -24,7 +24,7 @@ const norm = (s, strict) => {
 
 /* ---------- saved progress ---------- */
 let P = null;
-const blank = () => ({v: 1, start: 0, read: {}, ex: {}, done: {}, essays: [], precis: [], mocks: [], errs: [], words: {}, wsent: {}, wq: []});
+const blank = () => ({v: 1, start: 0, read: {}, ex: {}, done: {}, essays: [], precis: [], mocks: [], errs: [], words: {}, wsent: {}, wq: [], diag: [], ai: []});
 async function getP() {
   if (!Store.user) return null;
   if (!P) { P = Object.assign(blank(), (await Store.engLoad()) || {}); }
@@ -95,6 +95,8 @@ async function record(rec) {
   if (rec.mock) P.mocks.push(Object.assign({ts: now}, rec.mock));
   if (rec.word) { P.words[rec.word] = now; if (rec.sent) P.wsent[rec.word] = rec.sent.slice(0, 300); }
   if (rec.wq) { P.wq.push(Object.assign({ts: now}, rec.wq)); P.wq = P.wq.slice(-60); }
+  if (rec.diag) { P.diag = (P.diag || []).concat([Object.assign({ts: now}, rec.diag)]).slice(-10); }
+  if (rec.ai) { P.ai = (P.ai || []).concat([Object.assign({ts: now}, rec.ai)]).slice(-40); }
   if (!P.start) P.start = now;
   try { await putP(); } catch (e) { alert('Could not save: ' + friendly(e)); return false; }
   refreshBar();
@@ -109,6 +111,87 @@ function toast(msg) {
   setTimeout(() => t.remove(), 3500);
 }
 const saveRow = (label = 'Save to my progress') => `<div class="btns eng-save"><button type="button" class="btn red" data-act="save">${label}</button>${Store.user ? '' : '<span class="note">You will be asked to log in or sign up (free). Your work is kept.</span>'}</div>`;
+
+/* ---------- AI examiner (Netlify function /api/essay-feedback; off until the owner switches it on) ---------- */
+const AI_URL = '/api/essay-feedback', AI_DAILY = 6;
+const AI_TYPES = {essay: ['Full essay', 100, 150], outline: ['Outline', 20, 30], thesis: ['Thesis or introduction', 20, 15], paragraph: ['One paragraph', 20, 40]};
+let AIP = null;
+const aiStatus = () => AIP || (AIP = (async () => {
+  const c = SS.get('jj_ai_on'); if (c) return c === '1';
+  let on = false;
+  try { const r = await fetch(AI_URL, {headers: {accept: 'application/json'}}); if (r.ok) on = !!(await r.json()).on; } catch (e) { /* offline or no function */ }
+  SS.set('jj_ai_on', on ? '1' : '0'); return on;
+})());
+async function aiMark(payload, onTick) {
+  const day = dayNo(Date.now()), c = LS.get('jj_ai_n', {d: 0, n: 0}), used = c.d === day ? c.n : 0;
+  if (used >= AI_DAILY) throw new Error(`You have used today's ${AI_DAILY} AI checks. Please come back tomorrow; meanwhile, mark yourself with the rubric.`);
+  let r;
+  try { r = await fetch(AI_URL, {method: 'POST', headers: {'content-type': 'application/json'}, body: JSON.stringify(payload)}); }
+  catch (e) { throw new Error('Could not reach the AI examiner. Check your internet connection and try again.'); }
+  if (!r.ok) {
+    let m = ''; try { m = (await r.json()).error || ''; } catch (e) { /* not JSON */ }
+    if (r.status === 503) { SS.set('jj_ai_on', '0'); }
+    throw new Error(r.status === 429 ? 'Too many checks in a short time. Please wait two or three minutes and try again.' : (m || 'The AI examiner is not available right now. Please try again later.'));
+  }
+  LS.set('jj_ai_n', {d: day, n: used + 1});
+  const rd = r.body.getReader(), dec = new TextDecoder();
+  let buf = '', out = '', stop = '';
+  for (;;) {
+    const {done, value} = await rd.read(); if (done) break;
+    buf += dec.decode(value, {stream: true});
+    let k;
+    while ((k = buf.indexOf('\n\n')) >= 0) {
+      const ev = buf.slice(0, k); buf = buf.slice(k + 2);
+      const line = ev.split('\n').find(l => l.startsWith('data:')); if (!line) continue;
+      let j; try { j = JSON.parse(line.slice(5)); } catch (e) { continue; }
+      if (j.type === 'content_block_delta' && j.delta && j.delta.type === 'text_delta') { out += j.delta.text; if (onTick) onTick(out.length); }
+      else if (j.type === 'message_delta' && j.delta) stop = j.delta.stop_reason || stop;
+      else if (j.type === 'error') throw new Error('The AI examiner is busy. Please try again in a few minutes.');
+    }
+  }
+  const a = out.indexOf('{'), b = out.lastIndexOf('}');
+  let res = null; try { res = JSON.parse(out.slice(a, b + 1)); } catch (e) { /* below */ }
+  if (!res || !Array.isArray(res.scores)) throw new Error(stop === 'max_tokens' ? 'The feedback was too long and got cut off. Try sending a shorter piece.' : 'The AI examiner did not return a clear result. Please try again.');
+  return aiClean(res);
+}
+function aiClean(r) {
+  const arr = (x, n) => (Array.isArray(x) ? x : []).filter(v => v && (typeof v === 'string' || typeof v === 'object')).slice(0, n);
+  const scores = arr(r.scores, 12).map(s => { const mx = Math.max(1, Math.round(+s.max || 0)); return {criterion: String(s.criterion || ''), max: mx, score: Math.max(0, Math.min(mx, Math.round(+s.score || 0))), comment: String(s.comment || '')}; });
+  const max = scores.reduce((t, s) => t + s.max, 0), total = scores.reduce((t, s) => t + s.score, 0);
+  return {scores, max, total, band: String(r.band || ''), summary: String(r.summary || ''), strengths: arr(r.strengths, 5).map(String), improvements: arr(r.improvements, 6).map(String),
+    errors: arr(r.errors, 8).filter(e => typeof e === 'object').map(e => ({wrong: String(e.wrong || ''), right: String(e.right || ''), why: String(e.why || '')})), better: String(r.better || ''), next: arr(r.next, 4).map(String)};
+}
+function aiView(r) {
+  const p = pct(r.total, r.max), li = a => a.map(x => `<li>${esc(x)}</li>`).join('');
+  return `<div class="aifb"><div class="aihead"><span class="label">AI examiner</span><b class="aiscore">${r.total}/${r.max}</b><span class="mini"><i style="width:${p}%"></i></span> <b>${p}%</b>${r.band ? ` <span class="tag ${p >= 60 ? 'good' : p < 40 ? 'bad' : ''}">${esc(r.band)}</span>` : ''}</div>
+    ${r.summary ? `<p>${esc(r.summary)}</p>` : ''}
+    <table class="stack an"><thead><tr><th>Criterion</th><th class="num">Marks</th><th>Comment</th></tr></thead><tbody>${r.scores.map(s => `<tr><td data-l="Criterion">${esc(s.criterion)}</td><td class="num" data-l="Marks">${s.score}/${s.max}</td><td data-l="Comment">${esc(s.comment)}</td></tr>`).join('')}</tbody></table>
+    ${r.strengths.length ? `<h4>What works</h4><ul>${li(r.strengths)}</ul>` : ''}
+    ${r.improvements.length ? `<h4>How to improve</h4><ol>${li(r.improvements)}</ol>` : ''}
+    ${r.errors.length ? `<h4>Language corrections</h4><table class="stack"><thead><tr><th>You wrote</th><th>Better</th><th>Why</th></tr></thead><tbody>${r.errors.map(e => `<tr><td data-l="You wrote" class="bad">${esc(e.wrong)}</td><td data-l="Better" class="good">${esc(e.right)}</td><td data-l="Why">${esc(e.why)}</td></tr>`).join('')}</tbody></table>` : ''}
+    ${r.better ? `<h4>A stronger version</h4><div class="model block" dir="auto">${esc(r.better)}</div>` : ''}
+    ${r.next.length ? `<h4>Next steps</h4><ul>${li(r.next)}</ul>` : ''}
+    <p class="note">AI feedback is a guide to help you improve; a real examiner may mark differently. For important essays, also ask a teacher.</p></div>`;
+}
+// Adds a "Get AI feedback" button to wrap (only when the AI examiner is on). build() returns the request or null.
+function aiMount(wrap, build, onRes, label = 'Get AI feedback') {
+  if (!wrap) return;
+  aiStatus().then(on => {
+    if (!on) return;
+    wrap.innerHTML = `<div class="btns aibtns"><button type="button" class="btn ai" data-act="ai">✨ ${label}</button><span class="note aistat" role="status"></span></div><div class="aiout"></div>`;
+    const b = $('[data-act=ai]', wrap), st = $('.aistat', wrap), out = $('.aiout', wrap);
+    b.onclick = async () => {
+      if (!Store.user) { goLogin(); return; }
+      const pl = build(); if (!pl) return;
+      b.disabled = true; out.innerHTML = ''; st.textContent = 'The AI examiner is reading your work. This takes up to a minute…';
+      try {
+        const r = await aiMark(pl, n => { st.textContent = `Writing your feedback… ${Math.min(99, Math.round(n / 25))}%`; });
+        st.textContent = ''; out.innerHTML = aiView(r); if (onRes) onRes(r, out);
+      } catch (e) { st.textContent = ''; out.innerHTML = `<p class="notice">${esc(e.message)}</p>`; }
+      b.disabled = false; b.textContent = '✨ Check again';
+    };
+  });
+}
 
 /* ---------- exercise widgets ---------- */
 function head(x, el) {
@@ -266,8 +349,12 @@ function WrittenEx(el, x) {
     const d = LS.get(draftKey(x.id), null);
     el.innerHTML = head(x, el) + x.ins + x.passage + (x.items.length ? `<ol>${x.items.map(i => `<li>${i}</li>`).join('')}</ol>` : '') + (x.after || '') +
       `<label class="lbl">Your answer</label><textarea class="big" rows="8" dir="auto">${esc(d != null ? d : pre)}</textarea>
-      <div class="btns"><button type="button" class="btn" data-act="show">Show the model answer</button></div><div class="ex-out"></div>`;
+      <div class="btns"><button type="button" class="btn" data-act="show">Show the model answer</button></div><div class="aibox"></div><div class="ex-out"></div>`;
     const ta = $('textarea', el); ta.addEventListener('input', () => LS.set(draftKey(x.id), ta.value));
+    if (x.area === 'Essay') aiMount($('.aibox', el), () => {
+      if (words(ta.value) < 5) { alert('Write your answer first.'); return null; }
+      return {type: 'exercise', text: ta.value, max: x.max, task: plain(x.ins + x.passage + (x.items.length ? x.items.map((i, k) => `\n${k + 1}. ${i}`).join('') : '') + (x.after || '')), model: plain(x.model)};
+    });
     $('[data-act=show]', el).onclick = () => {
       $('[data-act=show]', el).parentElement.remove();
       const out = $('.ex-out', el);
@@ -350,6 +437,7 @@ function PracticeEx(el, x) {
   const draw = () => {
     el.innerHTML = head(x, el) + x.ins + x.passage + (x.items.length ? `<ol>${x.items.map(i => `<li>${i}</li>`).join('')}</ol>` : '') + (x.after || '') +
       (x.model ? `<details class="model block"><summary>Show the sample answers</summary>${x.model}</details>` : '') +
+      (x.area === 'Essay' ? `<p class="note">Wrote an outline, thesis or essay for this practice? <a href="${chURL('ai-examiner')}">Get AI feedback on it</a> (when available).</p>` : '') +
       (x.id === 'E6' || x.id === 'E15' ? `<p class="note">Wrote a full essay? Mark it with the rubric and log it on the <a href="${chURL('mock-essays')}#essay-log">mock essays page</a>.</p>` : '') +
       `<div class="btns">${isDone() ? `<span class="tag good">Done on ${fmtDate(P.done[x.id])}</span>` : `<button type="button" class="btn" data-act="done">Mark as done</button>`}</div>`;
     const b = $('[data-act=done]', el);
@@ -410,7 +498,7 @@ function EssayLog(mount) {
     <input type="text" class="eown" placeholder="Type your topic" hidden value="">
     <details class="model block"><summary>Write here (optional)</summary><p class="note">You can write the essay here; it is kept in this browser only. In the real exam you write by hand, so practise on paper too.</p>
     <div class="btns"><button type="button" class="btn ghost" data-act="timer">Start 3-hour timer</button><span class="etime note"></span></div>
-    <textarea class="big" rows="16">${esc(d.text)}</textarea><p class="wc note"></p></details>
+    <textarea class="big" rows="16">${esc(d.text)}</textarea><p class="wc note"></p><div class="aibox"></div></details>
     <h3>Mark with the rubric</h3><div class="mockq">${rubric.map(([c, mx], k) => `<label>${esc(c)} <span class="note">/ ${mx}</span><input type="number" min="0" max="${mx}" inputmode="numeric" data-k="${k}" data-max="${mx}"></label>`).join('')}
     <label>Language errors on one page <input type="number" min="0" max="99" inputmode="numeric" class="eerr"></label><label>Minutes taken <input type="number" min="0" max="400" inputmode="numeric" class="emin"></label></div>
     <p class="ex-score">Total: <b class="etot">0</b> / 100</p>${saveRow('Save this essay to my progress')}<div class="essay-out"></div></section>`;
@@ -425,13 +513,24 @@ function EssayLog(mount) {
   };
   const ins = $$('[data-k]', mount), tot = () => ins.reduce((s, i) => s + Math.min(+i.dataset.max, Math.max(0, +i.value || 0)), 0);
   ins.forEach(i => i.addEventListener('input', () => { $('.etot', mount).textContent = tot(); }));
+  let usedAI = false;
+  aiMount($('.aibox', mount), () => {
+    const topic = sel.value === '__own' ? own.value.trim() : sel.value;
+    if (!topic) { alert('Choose or type the essay topic first.'); return null; }
+    if (words(ta.value) < 150) { alert('Write at least 150 words before asking the AI examiner.'); return null; }
+    return {type: 'essay', topic, text: ta.value};
+  }, r => {
+    rubric.forEach(([c], k) => { const s = r.scores.find(x => x.criterion.toLowerCase() === c.toLowerCase()) || r.scores[k]; if (s) ins[k].value = s.score; });
+    $('.etot', mount).textContent = tot(); usedAI = true;
+    toast('The AI marks are filled in below. Change any you disagree with, then save.');
+  }, 'Mark my essay with AI');
   $('[data-act=save]', mount).onclick = async ev => {
     const topic = sel.value === '__own' ? own.value.trim() : sel.value;
     if (!topic) { alert('Choose or type the essay topic first.'); return; }
     if (ins.some(i => i.value === '')) { alert('Give a mark for every rubric line.'); return; }
     ev.target.disabled = true;
     const scores = ins.map(i => Math.min(+i.dataset.max, Math.max(0, +i.value || 0)));
-    const essay = {topic, scores, total: tot(), errs: +$('.eerr', mount).value || null, mins: +$('.emin', mount).value || null, words: words(ta.value) || null};
+    const essay = {topic, scores, total: tot(), errs: +$('.eerr', mount).value || null, mins: +$('.emin', mount).value || null, words: words(ta.value) || null, ai: usedAI};
     if (await record({essay})) {
       const weak = rubric.map(([c, mx], k) => ({c, p: pct(scores[k], mx)})).sort((a, b) => a.p - b.p)[0];
       $('.essay-out', mount).innerHTML = `<p class="notice">Saved: ${essay.total}/100. Your weakest part was <b>${esc(weak.c)}</b> (${weak.p}%). Rewrite your weakest paragraph using the PEEL method. <a href="${ROOT}english/my-progress.html">My progress</a></p>`;
@@ -440,12 +539,150 @@ function EssayLog(mount) {
   };
 }
 
+/* ---------- AI examiner page ---------- */
+function AiExaminer(mount) {
+  const sets = DATA.sets || [], d = LS.get('jj_engdraft_ai', {type: 'essay', topic: '', text: ''});
+  let last = null;
+  mount.innerHTML = `<section class="eng-mock"><h2>Get feedback on your writing</h2><div class="aistate"><p class="note">Checking the AI examiner…</p></div>
+    <div class="aiform" hidden>
+    <label class="lbl">What are you sending?</label><div class="pills aitypes">${Object.entries(AI_TYPES).map(([k, [n, mx]]) => `<label class="pill"><input type="radio" name="aitype" value="${k}"${k === d.type ? ' checked' : ''}> ${esc(n)} <small>/${mx}</small></label>`).join('')}</div>
+    <label class="lbl">Essay topic or question</label><input type="text" class="aitopic" list="ai-topics" maxlength="300" placeholder="Type or pick the topic" value="${esc(d.topic)}">
+    <datalist id="ai-topics">${sets.map(st => st.topics.map(t => `<option value="${esc(t)}">`).join('')).join('')}</datalist>
+    <label class="lbl">Your text</label><textarea class="big aitext" rows="14" dir="auto" placeholder="Paste or type your work here">${esc(d.text)}</textarea><p class="wc note"></p>
+    <div class="aibox"></div><div class="aisave"></div></div></section>`;
+  const form = $('.aiform', mount), ta = $('.aitext', mount), tp = $('.aitopic', mount), wc = $('.wc', mount);
+  const type = () => ($('input[name=aitype]:checked', mount) || {}).value || 'essay';
+  const upd = () => { const t = AI_TYPES[type()]; wc.textContent = `${words(ta.value)} words · at least ${t[2]} needed` + (type() === 'essay' ? ' · a CSS essay is usually 2,500 to 3,500 words' : ''); LS.set('jj_engdraft_ai', {type: type(), topic: tp.value, text: ta.value}); };
+  [ta, tp].forEach(x => x.addEventListener('input', upd)); $$('input[name=aitype]', mount).forEach(x => x.addEventListener('change', upd)); upd();
+  aiStatus().then(on => {
+    $('.aistate', mount).innerHTML = on ? `<p class="note">Choose what you are sending, give the topic, and paste your work. You get marks for each part of the rubric, the errors to fix and a stronger version. Up to ${AI_DAILY} checks a day.</p>`
+      : `<p class="notice">The AI examiner is being set up and will open soon. Meanwhile, mark your essay with the rubric on the <a href="${chURL('mock-essays')}#essay-log">mock essays page</a> and compare your outlines and paragraphs with the model answers.</p>`;
+    form.hidden = !on;
+  });
+  aiMount($('.aibox', mount), () => {
+    const t = type(), [n, , mn] = AI_TYPES[t];
+    if (!tp.value.trim() && t !== 'paragraph') { alert('Type or pick the essay topic first.'); tp.focus(); return null; }
+    if (words(ta.value) < mn) { alert(`Please write at least ${mn} words for: ${n}.`); ta.focus(); return null; }
+    return {type: t, topic: tp.value.trim(), text: ta.value};
+  }, r => {
+    last = {type: type(), topic: tp.value.trim(), words: words(ta.value), r};
+    const sv = $('.aisave', mount); sv.innerHTML = saveRow(last.type === 'essay' ? 'Save to my essay log' : 'Save to my progress');
+    $('[data-act=save]', sv).onclick = async ev => {
+      ev.target.disabled = true;
+      const rec = {ai: {type: last.type, topic: last.topic, total: r.total, max: r.max, words: last.words}};
+      if (last.type === 'essay') {
+        const ix = await loadIdx();
+        const scores = ix.rubric.map(([c], k) => { const s = r.scores.find(x => x.criterion.toLowerCase() === c.toLowerCase()) || r.scores[k]; return s ? s.score : 0; });
+        rec.essay = {topic: last.topic, scores, total: scores.reduce((a, b) => a + b, 0), words: last.words, ai: true, errs: null, mins: null};
+      }
+      if (await record(rec)) { sv.innerHTML = `<p class="notice">Saved. <a href="${ROOT}english/my-progress.html">See my progress</a></p>`; }
+      else ev.target.disabled = false;
+    };
+  }, 'Get AI feedback');
+}
+
+/* ---------- diagnostic test ---------- */
+const DIAG_HELP = {Grammar: ['parts-of-speech', 'Parts of speech'], Correction: ['common-errors', 'Common errors'], Vocabulary: ['vocabulary-builder', 'the daily vocabulary builder'],
+  Comprehension: ['reading-comprehension', 'Reading comprehension'], Precis: ['precis-writing', 'Precis writing'], Essay: ['writing-clear-sentences', 'Writing clear sentences']};
+const lvlOf = p => p >= 80 ? ['Strong', 'good'] : p >= 60 ? ['Developing', ''] : ['Needs work', 'bad'];
+function DiagTest(mount) {
+  const D = DATA.diag, S = D.sections, NQ = S.reduce((n, s) => n + s.qs.length, 0);
+  let st = SSJ.get('jj_diag') || {step: -1, ans: S.map(s => s.qs.map(() => -1)), t0: 0, w: {topic: 0, text: ''}};
+  const save = () => SSJ.set('jj_diag', st);
+  const answered = () => st.ans.flat().filter(a => a >= 0).length;
+  const top = () => window.scrollTo({top: mount.getBoundingClientRect().top + window.scrollY - 120, behavior: 'smooth'});
+  const draw = () => {
+    if (st.step < 0) {
+      mount.innerHTML = `<div class="eng-cta"><h2>Ready?</h2><p>${NQ} questions in ${S.length} parts, then an optional short paragraph. Allow about ${D.minutes} minutes. Do it alone, without a dictionary, so the result shows where you really stand.</p>
+        <ol class="dparts">${S.map(s => `<li><b>${esc(s.title)}</b> <span class="note">${s.qs.length} questions</span></li>`).join('')}<li><b>${esc(D.writing.title)}</b></li></ol>
+        <div class="btns"><button type="button" class="btn red" data-act="go">${answered() ? 'Continue the test' : 'Start the test'}</button>${answered() ? '<button type="button" class="btn ghost" data-act="reset">Start again</button>' : ''}</div></div>`;
+      $('[data-act=go]', mount).onclick = () => { if (!st.t0) st.t0 = Date.now(); st.step = Math.max(0, st.ans.findIndex(a => a.some(x => x < 0))); if (st.step < 0) st.step = S.length; save(); draw(); top(); };
+      const r = $('[data-act=reset]', mount); if (r) r.onclick = () => { SSJ.set('jj_diag', null); st = {step: -1, ans: S.map(s => s.qs.map(() => -1)), t0: 0, w: {topic: 0, text: ''}}; draw(); };
+      return;
+    }
+    if (st.step >= S.length + 1) { result(); return; }
+    const bar = `<div class="dbar"><span class="tag">${st.step < S.length ? `Part ${st.step + 1} of ${S.length}` : 'Last step'}</span> <span class="note">answered ${answered()} of ${NQ}</span><span class="mini"><i style="width:${pct(answered(), NQ)}%"></i></span></div>`;
+    if (st.step === S.length) {
+      const W = D.writing;
+      mount.innerHTML = `${bar}<div class="dsec"><h2>${esc(W.title)}</h2><p>${esc(W.ins)}</p>
+        <label class="lbl">Topic</label><select class="wtopic">${W.topics.map((t, i) => `<option value="${i}"${i === st.w.topic ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select>
+        <label class="lbl">Your paragraph</label><textarea class="big" rows="9" dir="auto">${esc(st.w.text)}</textarea><p class="wc note"></p>
+        <div class="btns"><button type="button" class="btn ghost" data-act="back">‹ Back</button><button type="button" class="btn red" data-act="next">See my result</button></div></div>`;
+      const ta = $('textarea', mount), wc = $('.wc', mount), sl = $('.wtopic', mount);
+      const upd = () => { st.w = {topic: +sl.value, text: ta.value}; save(); const n = words(ta.value); wc.textContent = `${n} words` + (n ? (n < W.words[0] ? ` · aim for ${W.words[0]} to ${W.words[1]}` : n > W.words[1] ? ' · a little long' : ' · good length') : ' · you may skip this step'); };
+      ta.addEventListener('input', upd); sl.onchange = upd; upd();
+      $('[data-act=back]', mount).onclick = () => { st.step--; save(); draw(); top(); };
+      $('[data-act=next]', mount).onclick = () => {
+        const miss = answered() < NQ ? NQ - answered() : 0;
+        if (miss && !confirm(`${miss} question${miss > 1 ? 's are' : ' is'} unanswered and will count as wrong. See your result anyway?`)) return;
+        st.step = S.length + 1; save(); draw(); top();
+      };
+      return;
+    }
+    const sec = S[st.step];
+    let qn = S.slice(0, st.step).reduce((n, s) => n + s.qs.length, 0);
+    mount.innerHTML = `${bar}<div class="dsec"><h2>${esc(sec.title)}</h2><p class="note">${esc(sec.ins)}</p>${sec.passage ? `<div class="dpass prose">${sec.passage}</div>` : ''}
+      ${sec.qs.map((q, i) => `<div class="dq"><p><b>${++qn}.</b> ${esc(q.q)}</p><div class="dopts">${q.o.map((o, k) => `<label class="dopt${st.ans[st.step][i] === k ? ' on' : ''}"><input type="radio" name="dq${i}" value="${k}"${st.ans[st.step][i] === k ? ' checked' : ''}> <span>${'ABCD'[k]}.</span> ${esc(o)}</label>`).join('')}</div></div>`).join('')}
+      <div class="btns"><button type="button" class="btn ghost" data-act="back">‹ ${st.step ? 'Back' : 'Instructions'}</button><button type="button" class="btn red" data-act="next">${st.step + 1 < S.length ? 'Next part ›' : 'Next: writing ›'}</button></div></div>`;
+    $$('.dq input', mount).forEach(inp => inp.onchange = () => {
+      const i = +inp.name.slice(2); st.ans[st.step][i] = +inp.value; save();
+      $$(`input[name=dq${i}]`, mount).forEach(x => x.parentElement.classList.toggle('on', x.checked));
+      $('.dbar .note', mount).textContent = `answered ${answered()} of ${NQ}`; $('.dbar i', mount).style.width = pct(answered(), NQ) + '%';
+    });
+    $('[data-act=back]', mount).onclick = () => { st.step--; save(); draw(); top(); };
+    $('[data-act=next]', mount).onclick = () => { st.step++; save(); draw(); top(); };
+  };
+  function result() {
+    const sc = {}, wrong = [];
+    let tot = 0, qn = 0;
+    S.forEach((s, si) => { let n = 0; s.qs.forEach((q, i) => { qn++; const a = st.ans[si][i]; if (a === q.a) n++; else wrong.push({n: qn, q, a, s}); }); sc[s.area] = [n, s.qs.length]; tot += n; });
+    const p = pct(tot, NQ), band = D.bands.find(b => p >= b[0]), mins = st.t0 ? Math.round((Date.now() - st.t0) / 60000) : null;
+    const order = S.slice().sort((a, b) => pct(...sc[a.area]) - pct(...sc[b.area]));
+    const weak = order.filter(s => pct(...sc[s.area]) < 60);
+    const prev = P && P.diag && P.diag.length ? P.diag[P.diag.length - 1] : null;
+    const W = D.writing, wtext = (st.w.text || '').trim(), wn = words(wtext);
+    let wres = null, saved = false;
+    mount.innerHTML = `<div class="eng-cta dres"><p class="label">Your diagnostic result</p><h2>${tot}/${NQ} · ${p}%</h2><p><span class="tag ${p >= 75 ? 'good' : p < 50 ? 'bad' : ''}">${esc(band[1])}</span> ${esc(band[2])}</p>
+      ${prev ? `<p class="note">Last time (${fmtDate(prev.ts)}): ${prev.total}/${prev.max}. ${tot > prev.total ? `Up by ${tot - prev.total}. Well done!` : tot === prev.total ? 'The same as last time.' : `Down by ${prev.total - tot}.`}</p>` : ''}
+      ${mins ? `<p class="note">Time taken: ${mins} minutes.</p>` : ''}</div>
+      <h2>Where you stand, part by part</h2>
+      <table class="stack an"><thead><tr><th>Part</th><th class="num">Score</th><th>Level</th><th>Study</th></tr></thead><tbody>${order.map(s => { const [n, m] = sc[s.area], q = pct(n, m), [lv, cl] = lvlOf(q);
+        return `<tr><td data-l="Part">${esc(s.title)}</td><td class="num" data-l="Score">${n}/${m}</td><td data-l="Level"><span class="mini"><i style="width:${q}%"></i></span> <b>${q}%</b> <span class="tag ${cl}">${lv}</span></td><td data-l="Study">${s.help.map(([sl, t]) => `<a href="${chURL(sl)}">${esc(t)}</a>`).join(', ')}</td></tr>`; }).join('')}</tbody></table>
+      <div class="eng-plan"><p class="label">What to do next</p>
+      ${weak.length ? `<p>Give extra time to <b>${weak.map(s => esc(s.title)).join('</b>, <b>')}</b>. Start with ${weak.map(s => `<a href="${chURL(s.help[0][0])}">${esc(s.help[0][1])}</a>`).join(', ')}.</p>` : '<p>No part is below 60%. Keep going level by level and begin timed practice early.</p>'}
+      <p>Work in both corners side by side: the <a href="${chURL('precis-corner')}">Precis &amp; Composition corner</a> for grammar, vocabulary, comprehension and precis, and the <a href="${chURL('essay-corner')}">Essay corner</a> for writing. Lessons open level by level. Take this test again in four to six weeks to see how far you have come.</p></div>
+      <h2>Your writing sample</h2><div class="wsamp"></div>
+      <div class="dsave">${saveRow('Save my result')}</div>
+      <details class="more"><summary><b>Review the questions you missed (${wrong.length})</b></summary><div class="mist">${wrong.map(w => `<div class="mi"><small>Question ${w.n} · ${esc(w.s.title)}</small><div>${esc(w.q.q)}</div><div class="bad">Yours: ${w.a >= 0 ? esc(w.q.o[w.a]) : '(not answered)'}</div><div class="good">Correct: ${esc(w.q.o[w.q.a])}</div><div class="note">${esc(w.q.why)}</div></div>`).join('') || '<p>None. Excellent!</p>'}</div></details>
+      <div class="btns" style="margin-top:22px"><a class="btn" href="${chURL('start-here')}">Next: read Start here</a><button type="button" class="btn ghost" data-act="again">Take the test again</button></div>`;
+    const ws = $('.wsamp', mount);
+    if (wn < 40) ws.innerHTML = `<p class="note">${wn ? 'Your paragraph is too short to judge (under 40 words).' : 'You skipped the writing sample.'} You can practise paragraphs in <a href="${chURL('building-paragraphs')}">Building paragraphs</a>.</p>`;
+    else {
+      ws.innerHTML = `<p class="note">Topic: ${esc(W.topics[st.w.topic] || '')} · ${wn} words</p><div class="model block" dir="auto">${esc(wtext)}</div>
+        <div class="dchk"><p><b>Check it yourself:</b> tick what is true.</p>${W.check.map((c, i) => `<label class="chk"><input type="checkbox" data-c="${i}"> ${esc(c)}</label>`).join('')}<p class="note dchks"></p></div><div class="aibox"></div>`;
+      $$('[data-c]', ws).forEach(c => c.onchange = () => { const n = $$('[data-c]:checked', ws).length; $('.dchks', ws).textContent = `${n} of ${W.check.length}: ${n >= 5 ? 'a well-built paragraph.' : n >= 3 ? 'a fair start; see Building paragraphs.' : 'study Building paragraphs and the PEEL method.'}`; });
+      aiMount($('.aibox', ws), () => ({type: 'paragraph', topic: W.topics[st.w.topic] || '', text: wtext}), r => { wres = r; if (saved) record({ai: {type: 'paragraph', topic: 'Diagnostic writing sample', total: r.total, max: r.max, words: wn}}); }, 'Mark my paragraph with AI');
+    }
+    $('[data-act=save]', mount).onclick = async ev => {
+      ev.target.disabled = true;
+      const rec = {diag: {sc, total: tot, max: NQ, mins, w: wres ? [wres.total, wres.max] : null}};
+      if (wres) rec.ai = {type: 'paragraph', topic: 'Diagnostic writing sample', total: wres.total, max: wres.max, words: wn};
+      if (await record(rec)) { saved = true; $('.dsave', mount).innerHTML = `<p class="notice">Saved to your progress. <a href="${ROOT}english/my-progress.html#diagnostic">My progress</a></p>`; }
+      else ev.target.disabled = false;
+    };
+    $('[data-act=again]', mount).onclick = () => { if (!confirm('Clear your answers and start the test again?')) return; SSJ.set('jj_diag', null); st = {step: -1, ans: S.map(s => s.qs.map(() => -1)), t0: 0, w: {topic: 0, text: ''}}; draw(); top(); };
+  }
+  draw();
+}
+
 if (DATA) {
   // render the static exercise blocks as interactive widgets
   const boot = () => {
     $$('.ex[data-ex]').forEach(el => { const x = DATA.exercises[el.dataset.ex]; if (x && KINDS[x.kind]) { el.classList.add('live', 'k-' + x.kind); KINDS[x.kind](el, x); } });
     if ($('#engmock')) MockPaper($('#engmock'));
     if ($('#engessay')) EssayLog($('#engessay'));
+    if ($('#engai')) AiExaminer($('#engai'));
+    if ($('#engdiag')) DiagTest($('#engdiag'));
     chapterButton(); refreshBar();
     if ($('#engwords')) WordsPage($('#engwords'));
   };
@@ -577,6 +814,10 @@ function analyse(ix) {
   areas.filter(r => !r.tried && slugOpen(ix, AREA_HOME[r.a])).forEach(r => weak.push({lvl: 1, html: `You have not tried any <b>${r.a}</b> exercises yet. <a href="${chURL(AREA_HOME[r.a])}">Start here</a>.`}));
   const close = scored.filter(x => st[x.id].st === 'Developing' && st[x.id].best >= 80);
   if (close.length) weak.push({lvl: 0, html: `Close to mastery: ${close.slice(0, 8).map(x => `<a href="${chURL(x.chapter)}#ex-${x.id}">${esc(x.id)}</a>`).join(', ')}. Redo each once more, a few days later.`});
+  if (P.diag && P.diag.length) {
+    const dg = P.diag[P.diag.length - 1];
+    Object.entries(dg.sc || {}).forEach(([a, [n, m]]) => { const r = areas.find(x => x.a === a); if (pct(n, m) < 60 && (!r || r.tried < 2) && DIAG_HELP[a]) weak.push({lvl: 2, html: `Your diagnostic test showed <b>${esc(a)}</b> at ${pct(n, m)}%. Start with <a href="${chURL(DIAG_HELP[a][0])}">${esc(DIAG_HELP[a][1])}</a>.`}); });
+  } else weak.push({lvl: 1, html: `Take the <a href="${chURL('diagnostic')}">diagnostic test</a> (about 30 minutes) to see where you stand.`});
   weak.sort((a, b) => b.lvl - a.lvl);
   ix.corners.forEach((c, ci) => { const li = cornerLevel(ix, ci), inf = levelInfo(ix, ci, li); if (!inf.done && li + 1 < c.levels.length) weak.push({lvl: 1, html: `<b>${esc(c.title)}</b>: you are on Level ${li + 1}, ${esc(inf.title)}. Lessons studied ${inf.studied}/${inf.chs.length}${inf.need ? `, exercises tried ${Math.min(inf.tried, inf.need)}/${inf.need} (average ${inf.avg}%, need ${ix.rule.avg}%)` : ''} to open Level ${li + 2}. <a href="${ROOT}${c.path}#${c.id}-l${li + 1}">Go there</a>.`}); });
   return {scored, st, areas, weak, chap, open};
@@ -591,7 +832,7 @@ const todayW = async () => { try { const W = await loadWords(); const w = W[word
 if (startBtn) startBtn.onclick = async () => {
   if (!Store.user) { SSJ.set('jj_eng_go', 1); goLogin(); return; }
   await getP();
-  if (!P.start) { await record({}); location.href = chURL('start-here'); return; }
+  if (!P.start) { location.href = chURL((P.diag || []).length ? 'start-here' : 'diagnostic'); return; }
   const ix = await loadIdx(); const n = nextIn(ix, 0); location.href = chURL(n.slug || 'start-here');
 };
 function chapterStatus(ix, r) {
@@ -649,6 +890,8 @@ if ($('#engsum') || cornerPage) waitAuth().then(async u => {
   sum.innerHTML = `${previewNote()}<div class="eng-cta"><h2>Welcome back, ${esc(u.name)}</h2>
     <div class="stats"><div class="stat"><b>${studied}/${ix.chapters.length - 1}</b><span>Lessons studied</span></div><div class="stat"><b>${tried}/${r.scored.length}</b><span>Exercises tried</span></div><div class="stat"><b>${Object.keys(P.words || {}).length}</b><span>Words learnt</span></div><div class="stat"><b>${streak()}</b><span>Day streak</span></div></div>
     ${await todayW()}
+    ${(P.diag || []).length ? (() => { const dg = P.diag[P.diag.length - 1]; return `<p class="note">Diagnostic test: <b>${dg.total}/${dg.max}</b> on ${fmtDate(dg.ts)}. <a href="${chURL('diagnostic')}">Take it again</a> after four to six weeks to measure your progress.</p>`; })()
+      : `<div class="eng-plan"><p class="label">Step 1</p><p><b>Take the diagnostic test</b> (about 30 minutes) to see where you stand in grammar, vocabulary, comprehension, precis and essay skills.</p><div class="btns"><a class="btn red" href="${chURL('diagnostic')}">Take the test</a></div></div>`}
     ${planBox()}${r.weak.length ? `<h3>Work on these next</h3><ul class="weak">${r.weak.slice(0, 3).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul>` : ''}
     <div class="btns"><a class="btn red" href="${ROOT}english/my-progress.html">Full progress report</a></div></div>`;
 });
@@ -675,6 +918,14 @@ if (prog) waitAuth().then(async u => {
       <div class="stat"><b>${lastEssay === null ? '–' : lastEssay}</b><span>Latest essay /100</span></div><div class="stat"><b>${bestMock === null ? '–' : bestMock}</b><span>Best mock paper /100</span></div></div>
       ${planBox()}
       <h2 style="margin-top:28px">Your two corners</h2><div class="corners">${ix.corners.map((c, ci) => `<div class="corner"><h3>${esc(c.title)}</h3><ol class="clevels">${c.levels.map((lv, li) => { const o = levelOpen(ix, ci, li), inf = levelInfo(ix, ci, li); return `<li class="${!o ? 'lk' : inf.done ? 'ok' : 'now'}">${esc(lv.title)} <small class="note">${!o ? 'locked' : inf.done ? 'done' : `studied ${inf.studied}/${inf.chs.length}${inf.need ? `, exercises ${Math.min(inf.tried, inf.need)}/${inf.need}, avg ${inf.avg}%` : ''}`}</small></li>`; }).join('')}</ol><div class="btns"><a class="btn" href="${ROOT}${c.path}">Open the corner</a></div></div>`).join('')}</div>
+      <h2 style="margin-top:28px" id="diagnostic">Diagnostic test</h2>
+      ${(P.diag || []).length ? (() => { const f = P.diag[0], l = P.diag[P.diag.length - 1], two = P.diag.length > 1;
+        return `<table class="stack an"><thead><tr><th>Part</th>${two ? `<th class="num">First (${fmtDate(f.ts)})</th>` : ''}<th>Latest (${fmtDate(l.ts)})</th>${two ? '<th class="num">Change</th>' : ''}</tr></thead><tbody>${Object.entries(l.sc).map(([a, [n, m]]) => { const q = pct(n, m), [lv, cl] = lvlOf(q), o = f.sc[a];
+          return `<tr><td data-l="Part">${esc(a)}</td>${two ? `<td class="num" data-l="First">${o ? `${o[0]}/${o[1]}` : '–'}</td>` : ''}<td data-l="Latest"><span class="mini"><i style="width:${q}%"></i></span> <b>${n}/${m}</b> <span class="tag ${cl}">${lv}</span></td>${two ? `<td class="num" data-l="Change">${o ? (n - o[0] > 0 ? '+' : '') + (n - o[0]) : '–'}</td>` : ''}</tr>`; }).join('')}
+          <tr class="grp"><td>Total</td>${two ? `<td class="num">${f.total}/${f.max}</td>` : ''}<td><b>${l.total}/${l.max}</b> (${pct(l.total, l.max)}%)${l.w ? ` · writing ${l.w[0]}/${l.w[1]}` : ''}</td>${two ? `<td class="num">${(l.total - f.total > 0 ? '+' : '') + (l.total - f.total)}</td>` : ''}</tr></tbody></table>
+          <p class="note"><a href="${chURL('diagnostic')}">Take the test again</a> every four to six weeks to measure your progress.</p>`; })()
+        : `<p class="note">You have not taken the diagnostic test yet. <a href="${chURL('diagnostic')}">Take it now</a> (about 30 minutes) to see where you stand.</p>`}
+      ${(P.ai || []).length ? `<h2 style="margin-top:28px">AI feedback log</h2><table class="stack"><thead><tr><th>Date</th><th>Task</th><th>Topic</th><th class="num">Marks</th></tr></thead><tbody>${P.ai.slice().reverse().map(a => `<tr><td data-l="Date">${fmtDate(a.ts)}</td><td data-l="Task">${esc((AI_TYPES[a.type] || ['Exercise'])[0])}</td><td data-l="Topic">${esc(a.topic || '–')}</td><td class="num" data-l="Marks">${a.total}/${a.max}</td></tr>`).join('')}</tbody></table>` : ''}
       <h2 style="margin-top:28px">Your weak areas and what to do</h2>
       ${r.weak.length ? `<ul class="weak">${r.weak.slice(0, 8).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul>${r.weak.length > 8 ? `<details class="more"><summary>Show ${r.weak.length - 8} more</summary><ul class="weak">${r.weak.slice(8).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul></details>` : ''}` : '<p>No weak areas found yet. Keep going!</p>'}
       <h2 style="margin-top:28px">Scores by area</h2>
