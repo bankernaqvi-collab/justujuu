@@ -288,6 +288,52 @@ if GAT:
       'areas': [(t, GW[i], [(GAT_NAME, t)]) for i, t in enumerate(gtopics)],
       'note': 'The questions in this mock are practice questions written on the HEC syllabus, not official HEC questions. The 100-minute limit is for practice; check the time allowed on your roll number slip.'})
 
+# Supreme Court of Pakistan jobs through ETC (HEC), last date 10 December 2026. No syllabus in the advertisement:
+# the tentative pattern below follows the Supreme Court's own syllabus for these posts in its previous recruitment.
+SCP_FACTS = [('Recruiting body', 'Supreme Court of Pakistan, through the Education Testing Council (ETC), HEC'),
+             ('Posts', '32: Judicial Assistant (BPS-16) 5, Protocol Assistant (BPS-14) 2, Junior Protocol Assistant (BPS-11) 3, Caretaker (BPS-11) 2, Lower Division Clerk (BPS-11) 20'),
+             ('How to apply', 'Online only at etc.hec.gov.pk; test fee Rs 1,000 through 1Link/1Bill'), ('Selection', 'Shortlisted candidates are called for the written test and interview'),
+             ('Last date to apply', '10 December 2026 (4 pm deadline on the portal)')]
+SCP_SRC = 'Supreme Court of Pakistan advertisement "Situations Vacant" (through ETC-HEC), last date 10 December 2026. Tentative syllabus based on the Supreme Court\'s published syllabus for the same posts in its previous recruitment.'
+SCP_TABLE = """<h3>Posts and eligibility</h3><div class="scroll"><table><thead><tr><th>Post</th><th class="num">Posts</th><th>Age limit</th><th>Qualification</th><th>Domicile / posting</th></tr></thead><tbody>
+<tr><td>Judicial Assistant (BPS-16), regular</td><td>5</td><td>33</td><td>Law graduate; proficiency in MS Office</td><td>Punjab/Islamabad 1 (women), Punjab/Islamabad 1 (minorities), Sindh Urban 1, Sindh Rural 1, AJK 1</td></tr>
+<tr><td>Protocol Assistant (BPS-14), contract</td><td>2</td><td>30</td><td>Bachelor's degree; fluent communication; MS Office; aptitude or relevant experience</td><td>Open merit; posting at Lahore and Karachi</td></tr>
+<tr><td>Junior Protocol Assistant (BPS-11), contract</td><td>3</td><td>30</td><td>Intermediate; fluent communication; MS Office; aptitude or relevant experience</td><td>Open merit; posting at Islamabad, Lahore and Karachi</td></tr>
+<tr><td>Caretaker (BPS-11), contract</td><td>2</td><td>30</td><td>Matriculation; 3 years' relevant experience</td><td>Open merit; posting at Lahore and Karachi</td></tr>
+<tr><td>Lower Division Clerk (BPS-11), regular</td><td>20</td><td>30</td><td>Matriculation; one-year IT diploma or MS Office; typing 40 wpm (Urdu word processing preferred)</td><td>Punjab/Islamabad 12 (merit 7, women 2, minorities 2, disabled 1), Sindh Urban 2, Sindh Rural 4, KP 1 (women), Gilgit-Baltistan 1</td></tr></tbody></table></div>
+<h3 id="tentative">Tentative syllabus (not yet announced)</h3><p class="notice">The advertisement does not give a syllabus. The pattern below follows the syllabus the Supreme Court published for the same posts in its previous recruitment (100 marks each). ETC may change it: check etc.hec.gov.pk and your roll number slip.</p>
+<div class="scroll"><table><thead><tr><th>Post</th><th>Tentative test (100 marks)</th></tr></thead><tbody>
+<tr><td>Judicial Assistant</td><td>Computer skill test (MS Office) 15; descriptive 20 (law questions 10, essay 10); MCQs 65: English 16 (comprehension, voice, tenses, synonyms and antonyms), analytical reasoning 10, MS Office 9, law 30 (principles of criminal law, English jurisprudence, PPC, Constitution of 1973, Contract Act, CPC, CrPC, Qanun-e-Shahadat, Limitation Act, Arbitration Act, Court Fees Act)</td></tr>
+<tr><td>Protocol Assistant and Junior Protocol Assistant</td><td>Essay 20 and letter 10; MCQs 70: English 20, MS Office 10, analytical reasoning 8, current affairs 8, general knowledge 8, business communication 6, security matters and dealing with district administration and police 10</td></tr>
+<tr><td>Lower Division Clerk</td><td>Typing test 40 wpm; essay 20 and letter 10; MCQs 70: English 20, MS Office 30, analytical reasoning 10, office procedure (filing, correspondence and noting) 10</td></tr>
+<tr><td>Caretaker</td><td>Basic knowledge of duties 30, job-related MCQs 30, IQ 20, essay 20</td></tr></tbody></table></div>
+<p class="note">Not yet on this site: Contract, Limitation, Arbitration and Court Fees Acts; office procedure; business communication; caretaking duties. For essays and letters, use the <a href="../english.html">CSS English</a> writing lessons.</p>"""
+CA_T = ['Economic Issues', 'Political Issues', 'Social Issues', 'Global Issues']
+EXAMS.append(
+ {'slug': 'supreme-court-judicial-assistant-2026', 'short': 'SC Judicial Assistant', 'org': 'Supreme Court',
+  'title': 'Supreme Court of Pakistan Jobs 2026: Judicial Assistant (BPS-16)', 'badge': 'Applications open', 'closing': '10 December 2026',
+  'intro': 'The Supreme Court of Pakistan is recruiting 32 staff through ETC (HEC), including 5 Judicial Assistants for law graduates. The advertisement gives no syllabus, so this page sets out a tentative syllabus based on the Court\'s previous recruitment, and the mock test covers its MCQ part that this site already teaches: English, analytical reasoning, MS Office and law.',
+  'facts': SCP_FACTS, 'source': SCP_SRC, 'extra': SCP_TABLE, 'full': 55, 'mins': 55,
+  'areas': [('English: synonyms, antonyms and vocabulary', 6, [('English', 'Vocabulary: Synonyms and Antonyms')]), ('English: grammar, tenses and voice', 5, [('English', 'English Grammar')]),
+            ('English: sentence structure and correction', 5, [('English', 'Sentence Structure and Correction')]),
+            ('Analytical reasoning', 10, [('Basic Mathematics', 'Time and Work, Distance and Speed, Ages and Directions'), ('Basic Mathematics', 'Series'), ('Basic Mathematics', 'Mixed Mathematics')]),
+            ('MS Office, internet and email', 9, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Communication Technology: Networking, Email and Social Media')])]
+           + ([('Law: principles of criminal law and PPC', 5, [(GAT_NAME, 'Pakistan Penal Code, 1860')]), ('Law: English jurisprudence', 3, [(GAT_NAME, 'English Jurisprudence (Salmond)')]),
+               ('Law: Constitution of Pakistan, 1973', 3, [(GAT_NAME, 'Constitution of Pakistan, 1973')]), ('Law: Civil Procedure Code', 3, [(GAT_NAME, 'Civil Procedure Code, 1908')]),
+               ('Law: Criminal Procedure Code', 3, [(GAT_NAME, 'Code of Criminal Procedure, 1898')]), ('Law: Qanun-e-Shahadat Order, 1984', 3, [(GAT_NAME, 'Law of Evidence: Qanun-e-Shahadat Order, 1984')])] if GAT else []),
+  'note': 'Tentative: the mock covers 55 of the 65 MCQ marks in the previous syllabus. The other 10 (Contract, Limitation, Arbitration and Court Fees Acts) are not yet on this site. The skill test and descriptive paper are separate.'})
+EXAMS.append(
+ {'slug': 'supreme-court-ldc-protocol-2026', 'short': 'SC LDC and Protocol', 'org': 'Supreme Court',
+  'title': 'Supreme Court of Pakistan Jobs 2026: LDC, Protocol and Junior Protocol Assistant', 'badge': 'Applications open', 'closing': '10 December 2026',
+  'intro': 'The Supreme Court of Pakistan is recruiting 20 Lower Division Clerks, 2 Protocol Assistants and 3 Junior Protocol Assistants through ETC (HEC). No syllabus has been announced; this mock follows the MCQ subjects common to these posts in the Court\'s previous recruitment: English, MS Office, analytical reasoning, current affairs and general knowledge.',
+  'facts': SCP_FACTS, 'source': SCP_SRC, 'extra': SCP_TABLE.replace('../english.html', '../english.html'), 'full': 70, 'mins': 70,
+  'areas': [('English: synonyms, antonyms and vocabulary', 7, [('English', 'Vocabulary: Synonyms and Antonyms')]), ('English: grammar, tenses and voice', 7, [('English', 'English Grammar')]),
+            ('English: sentence structure and correction', 6, [('English', 'Sentence Structure and Correction')]),
+            ('MS Office, internet and email', 20, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Communication Technology: Networking, Email and Social Media'), ('Computer Science and Information Technology', 'Basic Computer Studies')]),
+            ('Analytical reasoning', 10, [('Basic Mathematics', 'Time and Work, Distance and Speed, Ages and Directions'), ('Basic Mathematics', 'Series'), ('Basic Mathematics', 'Mixed Mathematics')]),
+            ('Current affairs', 10, [('Current Affairs', t) for t in CA_T]), ('General knowledge', 10, [('General', 'General Knowledge'), ('Everyday Science', 'Everyday Science'), ('Pakistan Studies', 'Pakistan Studies')])],
+  'note': 'Tentative: LDC candidates should give MS Office extra time (30 marks in the previous syllabus) and also prepare office procedure; protocol candidates should prepare business communication and security matters. Typing, essay and letter tests are separate.'})
+
 # FPSC Senior Auditor (BS-16), Consolidated Advertisement No. 4-B/2026 (Balochistan quota)
 ACC = 'Accounting, Auditing and Public Finance'
 acc_t = docs(ACC)
@@ -349,6 +395,9 @@ UPCOMING = [
  {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
   'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-12-31', 'Written exam: date to be announced by PPSC')],
   'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('past-papers.html#pms', 'Past papers')]},
+ {'org': 'Supreme Court', 'title': 'Supreme Court of Pakistan: 32 posts through ETC', 'sub': 'Judicial Assistant, Protocol Assistant, Junior Protocol Assistant, Caretaker, LDC',
+  'phases': [('2026-12-10', 'Last date to apply: 10 December 2026'), ('2027-06-30', 'Test: ETC will inform shortlisted candidates')],
+  'links': [('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-protocol-2026.html', 'LDC and Protocol mock'), ('exams/supreme-court-judicial-assistant-2026.html#tentative', 'Tentative syllabus')]},
  {'org': 'HEC', 'title': 'LAW-GAT (Law Graduate Assessment Test)', 'sub': 'For law graduates seeking enrolment with the Bar',
   'phases': [('2026-12-11', 'Roll number slips: 11 December 2026'), ('2026-12-20', 'Test: Sunday 20 December 2026'), ('2026-12-31', 'Result: 31 December 2026')],
   'links': [('exams/hec-law-gat.html', 'LAW-GAT mock test'), ('law-gat.html', 'Notes and MCQs'), ('mcqs/law-gat/past-law-gat-questions-2018-2026.html', 'Past questions')]},

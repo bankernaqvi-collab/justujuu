@@ -360,3 +360,4 @@ details.more{margin:10px 0}details.more>summary{cursor:pointer;color:var(--blue)
 .caselist{display:grid;gap:6px;padding-left:1.4em}.caselist li{padding:4px 0}
 .nav a[href$="feedback.html"]{background:var(--omr);color:#fff}
 .nav a[href$="feedback.html"]:hover,.nav a[href$="feedback.html"][aria-current]{background:#b8324c;color:#fff}
+h2[id],h3[id]{scroll-margin-top:110px}
