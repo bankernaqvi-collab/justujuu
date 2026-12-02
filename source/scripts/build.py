@@ -66,7 +66,21 @@ if GAT:
                  'notes_intro': 'Study notes for the HEC Law Graduate Assessment Test (LAW-GAT), following the HEC syllabus. Read the unit, then test yourself.'})
     for t in gt:
         if t['gkey'] in GNOTE: NOTES[f'{GAT_NAME}|{t["name"]}'] = {'title': t['name'], 'html': GNOTE[t['gkey']]}
+# ---------- Supreme Court of Pakistan jobs 2026 (owner's Judicial Assistant notes and MCQ bank + Justujuu notes for the other posts) ----------
+SCP = json.load(open(sys.argv[9], encoding='utf-8')) if len(sys.argv) > 9 else None
+SCP_NAME = 'Supreme Court Jobs'
+SCP_NOTICE = {
+    'ja': 'Original practice MCQs for the Supreme Court Judicial Assistant test 2026, not past-paper questions. Constitutional questions follow the 26th and 27th Amendments; check the latest bare acts before the test.',
+    'ldc': 'Practice MCQs written by Justujuu for the Supreme Court 2026 test, based on the Federal Government\'s Secretariat Instructions (Edition 2021). They are not past-paper questions.',
+    'protocol': 'Practice MCQs written by Justujuu for the Supreme Court 2026 Protocol and Junior Protocol Assistant test, from standard protocol, office and security practice. They are not past-paper questions.',
+    'caretaker': 'Practice MCQs written by Justujuu for the Supreme Court 2026 Caretaker test, from standard building, store and safety practice. They are not past-paper questions.'}
+if SCP:
+    st = [{'name': t['name'], 'qs': t['qs'], 'post': t['post'], 'notice': SCP_NOTICE[t['post']]} for t in SCP['topics']]
+    data.append({'name': SCP_NAME, 'scp': True, 'topics': st,
+                 'notes_intro': 'Study notes for the Supreme Court of Pakistan jobs 2026 (through ETC-HEC). Read the notes, then test yourself on the practice MCQs.'})
+    for t in SCP['topics']: NOTES[f'{SCP_NAME}|{t["name"]}'] = {'title': t['name'], 'html': t['notes']}
 def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
+    if sj.get('scp'): return (up + 'supreme-court.html', 'Supreme Court jobs', 'exams')
     if sj.get('gat'): return (up + 'law-gat.html', 'LAW-GAT', 'gat')
     if sj.get('law'): return (up + 'law.html', 'Law', 'law')
     return (up + 'mcqs.html', 'MCQs', 'mcqs')
@@ -94,6 +108,7 @@ for sj in data:
         t['title'] = f"{t['name']} MCQs" if plain or sj['name'] not in ('English', 'Urdu', 'Islamic Studies') else f"{sj['name']} MCQs: {t['name']}"
         if sj.get('compulsory'): t['title'] = f"{sj['name']} MCQs: {t['name']}"
         if sj.get('gat'): t['title'] = t['name'] if t['name'].startswith('Past LAW-GAT') else f"LAW-GAT MCQs: {t['name']}"
+        if sj.get('scp'): t['title'] = f"Supreme Court Jobs MCQs: {t['name']}"
 NOTE_COUNT = sum(1 for s in data for t in s['topics'] if t['note'])
 TOPIC = {(s['name'], t['name']): (s, t) for s in data for t in s['topics']}
 TOTAL = sum(s['count'] for s in data)
@@ -307,32 +322,44 @@ SCP_TABLE = """<h3>Posts and eligibility</h3><div class="scroll"><table><thead><
 <tr><td>Protocol Assistant and Junior Protocol Assistant</td><td>Essay 20 and letter 10; MCQs 70: English 20, MS Office 10, analytical reasoning 8, current affairs 8, general knowledge 8, business communication 6, security matters and dealing with district administration and police 10</td></tr>
 <tr><td>Lower Division Clerk</td><td>Typing test 40 wpm; essay 20 and letter 10; MCQs 70: English 20, MS Office 30, analytical reasoning 10, office procedure (filing, correspondence and noting) 10</td></tr>
 <tr><td>Caretaker</td><td>Basic knowledge of duties 30, job-related MCQs 30, IQ 20, essay 20</td></tr></tbody></table></div>
-<p class="note">Not yet on this site: Contract, Limitation, Arbitration and Court Fees Acts; office procedure; business communication; caretaking duties. For essays and letters, use the <a href="../english.html">CSS English</a> writing lessons.</p>"""
+<p class="note">Study notes and practice MCQs for every post, including the Contract, Limitation, Arbitration and Court Fees Acts, office procedure, protocol, security and caretaking: <a href="../supreme-court.html">Supreme Court jobs preparation</a>. For essays and letters, use the <a href="../english.html">CSS English</a> writing lessons.</p>"""
 CA_T = ['Economic Issues', 'Political Issues', 'Social Issues', 'Global Issues']
-EXAMS.append(
- {'slug': 'supreme-court-judicial-assistant-2026', 'short': 'SC Judicial Assistant', 'org': 'Supreme Court',
-  'title': 'Supreme Court of Pakistan Jobs 2026: Judicial Assistant (BPS-16)', 'badge': 'Applications open', 'closing': '10 December 2026',
-  'intro': 'The Supreme Court of Pakistan is recruiting 32 staff through ETC (HEC), including 5 Judicial Assistants for law graduates. The advertisement gives no syllabus, so this page sets out a tentative syllabus based on the Court\'s previous recruitment, and the mock test covers its MCQ part that this site already teaches: English, analytical reasoning, MS Office and law.',
-  'facts': SCP_FACTS, 'source': SCP_SRC, 'extra': SCP_TABLE, 'full': 55, 'mins': 55,
-  'areas': [('English: synonyms, antonyms and vocabulary', 6, [('English', 'Vocabulary: Synonyms and Antonyms')]), ('English: grammar, tenses and voice', 5, [('English', 'English Grammar')]),
-            ('English: sentence structure and correction', 5, [('English', 'Sentence Structure and Correction')]),
-            ('Analytical reasoning', 10, [('Basic Mathematics', 'Time and Work, Distance and Speed, Ages and Directions'), ('Basic Mathematics', 'Series'), ('Basic Mathematics', 'Mixed Mathematics')]),
-            ('MS Office, internet and email', 9, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Communication Technology: Networking, Email and Social Media')])]
-           + ([('Law: principles of criminal law and PPC', 5, [(GAT_NAME, 'Pakistan Penal Code, 1860')]), ('Law: English jurisprudence', 3, [(GAT_NAME, 'English Jurisprudence (Salmond)')]),
-               ('Law: Constitution of Pakistan, 1973', 3, [(GAT_NAME, 'Constitution of Pakistan, 1973')]), ('Law: Civil Procedure Code', 3, [(GAT_NAME, 'Civil Procedure Code, 1908')]),
-               ('Law: Criminal Procedure Code', 3, [(GAT_NAME, 'Code of Criminal Procedure, 1898')]), ('Law: Qanun-e-Shahadat Order, 1984', 3, [(GAT_NAME, 'Law of Evidence: Qanun-e-Shahadat Order, 1984')])] if GAT else []),
-  'note': 'Tentative: the mock covers 55 of the 65 MCQ marks in the previous syllabus. The other 10 (Contract, Limitation, Arbitration and Court Fees Acts) are not yet on this site. The skill test and descriptive paper are separate.'})
-EXAMS.append(
- {'slug': 'supreme-court-ldc-protocol-2026', 'short': 'SC LDC and Protocol', 'org': 'Supreme Court',
-  'title': 'Supreme Court of Pakistan Jobs 2026: LDC, Protocol and Junior Protocol Assistant', 'badge': 'Applications open', 'closing': '10 December 2026',
-  'intro': 'The Supreme Court of Pakistan is recruiting 20 Lower Division Clerks, 2 Protocol Assistants and 3 Junior Protocol Assistants through ETC (HEC). No syllabus has been announced; this mock follows the MCQ subjects common to these posts in the Court\'s previous recruitment: English, MS Office, analytical reasoning, current affairs and general knowledge.',
-  'facts': SCP_FACTS, 'source': SCP_SRC, 'extra': SCP_TABLE.replace('../english.html', '../english.html'), 'full': 70, 'mins': 70,
-  'areas': [('English: synonyms, antonyms and vocabulary', 7, [('English', 'Vocabulary: Synonyms and Antonyms')]), ('English: grammar, tenses and voice', 7, [('English', 'English Grammar')]),
-            ('English: sentence structure and correction', 6, [('English', 'Sentence Structure and Correction')]),
-            ('MS Office, internet and email', 20, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Communication Technology: Networking, Email and Social Media'), ('Computer Science and Information Technology', 'Basic Computer Studies')]),
-            ('Analytical reasoning', 10, [('Basic Mathematics', 'Time and Work, Distance and Speed, Ages and Directions'), ('Basic Mathematics', 'Series'), ('Basic Mathematics', 'Mixed Mathematics')]),
-            ('Current affairs', 10, [('Current Affairs', t) for t in CA_T]), ('General knowledge', 10, [('General', 'General Knowledge'), ('Everyday Science', 'Everyday Science'), ('Pakistan Studies', 'Pakistan Studies')])],
-  'note': 'Tentative: LDC candidates should give MS Office extra time (30 marks in the previous syllabus) and also prepare office procedure; protocol candidates should prepare business communication and security matters. Typing, essay and letter tests are separate.'})
+S = lambda n: (SCP_NAME, n)
+SC_ENG = lambda a, b, c: [('English: voice, tenses and comprehension', a, [S('English for the Judicial Assistant Test')]), ('English: synonyms and antonyms', b, [('English', 'Vocabulary: Synonyms and Antonyms')]),
+                          ('English: grammar and sentence correction', c, [('English', 'English Grammar'), ('English', 'Sentence Structure and Correction')])]
+SC_GK = [('General', 'General Knowledge'), ('Everyday Science', 'Everyday Science'), ('Pakistan Studies', 'Pakistan Studies')]
+SC_BASE = {'org': 'Supreme Court', 'badge': 'Applications open', 'closing': '10 December 2026', 'facts': SCP_FACTS, 'source': SCP_SRC, 'extra': SCP_TABLE, 'site': 'etc.hec.gov.pk'}
+if SCP:
+    EXAMS.append(dict(SC_BASE, slug='supreme-court-judicial-assistant-2026', short='SC Judicial Assistant',
+      title='Supreme Court of Pakistan Jobs 2026: Judicial Assistant (BPS-16)', full=65, mins=65,
+      intro='The Supreme Court of Pakistan is recruiting 32 staff through ETC (HEC), including 5 Judicial Assistants for law graduates. The advertisement gives no syllabus, so this page sets out a tentative syllabus based on the Court\'s previous recruitment. The mock test covers its full MCQ part: English 16, analytical reasoning 10, MS Office 9 and law 30, spread across all eleven law subjects.',
+      areas=SC_ENG(8, 4, 4) + [('Analytical reasoning', 10, [S('Analytical Reasoning')]), ('MS Office, internet and email', 9, [S('MS Office, Internet and Email')]),
+             ('Law: principles of criminal law', 2, [S('Principles of Criminal Law'), S('Applied Legal Questions and Descriptive Answers')]), ('Law: English jurisprudence', 3, [S('English Jurisprudence')]),
+             ('Law: Pakistan Penal Code', 3, [S('Pakistan Penal Code, 1860')]), ('Law: Constitution of Pakistan, 1973', 3, [S('Constitution of Pakistan, 1973 (after the 26th and 27th Amendments)')]),
+             ('Law: Contract Act, 1872', 3, [S('Contract Act, 1872')]), ('Law: Civil Procedure Code', 3, [S('Code of Civil Procedure, 1908')]), ('Law: Criminal Procedure Code', 3, [S('Code of Criminal Procedure, 1898')]),
+             ('Law: Qanun-e-Shahadat Order, 1984', 3, [S('Qanun-e-Shahadat Order, 1984')]), ('Law: Limitation Act, 1908', 3, [S('Limitation Act, 1908')]),
+             ('Law: Arbitration Act, 1940', 2, [S('Arbitration Act, 1940')]), ('Law: Court Fees Act, 1870', 2, [S('Court Fees Act, 1870')])],
+      note='Tentative: the mock follows the 65 MCQ marks of the previous syllabus. The computer skill test (15) and the descriptive paper (law questions and essay, 20) are separate: answer outlines and essay topics are in the Applied Legal Questions notes.'))
+    EXAMS.append(dict(SC_BASE, slug='supreme-court-ldc-2026', short='SC Lower Division Clerk',
+      title='Supreme Court of Pakistan Jobs 2026: Lower Division Clerk (BPS-11)', full=70, mins=70,
+      intro='The Supreme Court of Pakistan is recruiting 20 Lower Division Clerks through ETC (HEC). No syllabus has been announced; this mock follows the MCQ part of the Court\'s previous LDC syllabus: English 20, MS Office 30, analytical reasoning 10, and office procedure (filing, correspondence and noting) 10.',
+      areas=SC_ENG(6, 7, 7) + [('MS Office, internet and email', 15, [S('MS Office, Internet and Email')]),
+             ('Computer basics and MS Office', 15, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Basic Computer Studies'), ('Computer Science and Information Technology', 'Communication Technology: Networking, Email and Social Media')]),
+             ('Analytical reasoning', 10, [S('Analytical Reasoning')]), ('Office procedure: filing, noting and correspondence', 10, [S('Office Procedure: Filing, Noting and Correspondence')])],
+      note='Tentative. The typing test (40 words a minute; Urdu word processing preferred), essay (20) and letter (10) are separate: practise typing daily, and use the letter format in the Office Procedure notes.'))
+    EXAMS.append(dict(SC_BASE, slug='supreme-court-protocol-2026', short='SC Protocol Assistant',
+      title='Supreme Court of Pakistan Jobs 2026: Protocol and Junior Protocol Assistant', full=70, mins=70,
+      intro='The Supreme Court of Pakistan is recruiting 2 Protocol Assistants (BPS-14) and 3 Junior Protocol Assistants (BPS-11) through ETC (HEC). No syllabus has been announced; this mock follows the MCQ part of the Court\'s previous syllabus for these posts: English, MS Office, analytical reasoning, current affairs, general knowledge, business communication, and security matters with dealing with the district administration and police.',
+      areas=SC_ENG(6, 7, 7) + [('MS Office, internet and email', 10, [S('MS Office, Internet and Email')]), ('Analytical reasoning', 8, [S('Analytical Reasoning')]),
+             ('Current affairs', 8, [('Current Affairs', t) for t in CA_T]), ('General knowledge', 8, SC_GK),
+             ('Protocol and business communication', 6, [S('Protocol and Business Communication')]), ('Security, district administration and police', 10, [S('Security, District Administration and Police')])],
+      note='Tentative. The essay (20) and letter (10) are separate: see the letter practice in the Protocol and Business Communication notes.'))
+    EXAMS.append(dict(SC_BASE, slug='supreme-court-caretaker-2026', short='SC Caretaker',
+      title='Supreme Court of Pakistan Jobs 2026: Caretaker (BPS-11)', full=50, mins=50,
+      intro='The Supreme Court of Pakistan is recruiting 2 Caretakers (BPS-11) for Lahore and Karachi through ETC (HEC). No syllabus has been announced; the Court\'s previous Caretaker test had basic knowledge of duties 30, job-related MCQs 30, IQ 20 and essay 20. This mock covers the job knowledge and IQ parts.',
+      areas=[('Caretaker duties, maintenance and safety', 22, [S('Caretaker: Duties, Maintenance and Safety')]), ('Security of the building', 8, [S('Security, District Administration and Police')]),
+             ('IQ and analytical reasoning', 20, [S('Analytical Reasoning'), ('Basic Mathematics', 'Series')])],
+      note='Tentative. The essay (20) is separate: practise short essays on cleanliness, safety and public service using the CSS English writing lessons.'))
 
 # FPSC Senior Auditor (BS-16), Consolidated Advertisement No. 4-B/2026 (Balochistan quota)
 ACC = 'Accounting, Auditing and Public Finance'
@@ -342,7 +369,7 @@ assert len(acc_t) == len(ACC_W) == 14 and sum(ACC_W) == 80
 EXAMS.append(
  {'slug': 'fpsc-senior-auditor-2026', 'short': 'Senior Auditor (FPSC)', 'org': 'FPSC',
   'title': 'FPSC Senior Auditor (BS-16) 2026: Balochistan Quota', 'badge': 'Applications open', 'closing': '14 December 2026',
-  'intro': 'FPSC Consolidated Advertisement No. 4-B/2026 offers 160 posts of Senior Auditor (BS-16) on Balochistan quota in four departments. FPSC\'s Senior Auditor tests usually carry 20 marks of English and 80 marks of professional (accounting and auditing) questions. Both parts are covered on this site, and the mock test below follows that pattern.',
+  'site': 'fpsc.gov.pk', 'intro': 'FPSC Consolidated Advertisement No. 4-B/2026 offers 160 posts of Senior Auditor (BS-16) on Balochistan quota in four departments. FPSC\'s Senior Auditor tests usually carry 20 marks of English and 80 marks of professional (accounting and auditing) questions. Both parts are covered on this site, and the mock test below follows that pattern.',
   'facts': [('Advertisement', 'Consolidated No. 4-B/2026 (27 November 2026), "Join Public Service: Balochistan Quota"'),
             ('Posts', '160 Senior Auditor (BS-16): Controller General of Accounts 73, Pakistan Military Accounts Department 44, Auditor General of Pakistan 29, Federal Board of Revenue 14'),
             ('Qualification', "Second Class or Grade 'C' Master's or 4-year Bachelor's in Business Administration, Commerce, Accounting and Finance, Economics, Statistics or Mathematics; or a 2-year Bachelor's with ICMA (Operational Level), CA (Foundation/CAF) or ACCA (Knowledge Level). FBR posts: Master's in Commerce or Business Administration, or a Bachelor's in these with 3 years of accounting or auditing experience"),
@@ -397,7 +424,7 @@ UPCOMING = [
   'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('past-papers.html#pms', 'Past papers')]},
  {'org': 'Supreme Court', 'title': 'Supreme Court of Pakistan: 32 posts through ETC', 'sub': 'Judicial Assistant, Protocol Assistant, Junior Protocol Assistant, Caretaker, LDC',
   'phases': [('2026-12-10', 'Last date to apply: 10 December 2026'), ('2027-06-30', 'Test: ETC will inform shortlisted candidates')],
-  'links': [('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-protocol-2026.html', 'LDC and Protocol mock'), ('exams/supreme-court-judicial-assistant-2026.html#tentative', 'Tentative syllabus')]},
+  'links': [('supreme-court.html', 'Preparation for every post'), ('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-2026.html', 'LDC mock'), ('exams/supreme-court-protocol-2026.html', 'Protocol mock'), ('exams/supreme-court-caretaker-2026.html', 'Caretaker mock')]},
  {'org': 'HEC', 'title': 'LAW-GAT (Law Graduate Assessment Test)', 'sub': 'For law graduates seeking enrolment with the Bar',
   'phases': [('2026-12-11', 'Roll number slips: 11 December 2026'), ('2026-12-20', 'Test: Sunday 20 December 2026'), ('2026-12-31', 'Result: 31 December 2026')],
   'links': [('exams/hec-law-gat.html', 'LAW-GAT mock test'), ('law-gat.html', 'Notes and MCQs'), ('mcqs/law-gat/past-law-gat-questions-2018-2026.html', 'Past questions')]},
@@ -441,6 +468,7 @@ home = f'''<section class="band hero"><div class="wrap">
 <a class="card" href="exams/ppsc-pms-pakistan-economy-and-development.html"><h3>Pakistan Economy and Development</h3><p>Compulsory paper: notes, MCQs and a mock test.</p></a>
 <a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and a mock test.</p></a>
 </div></div></section>
+<section class="band gatband scband"><div class="wrap"><h2>New: Supreme Court jobs preparation</h2><p class="note">32 posts through ETC, last date 10 December 2026. Free notes, practice MCQs and a mock test for each post: Judicial Assistant (all eleven law subjects), Lower Division Clerk (office procedure), Protocol Assistant (protocol, business communication, security) and Caretaker.</p><div class="btns"><a class="btn red" href="supreme-court.html">Start preparing</a><a class="btn ghost" href="exams/supreme-court-judicial-assistant-2026.html#tentative">Tentative syllabus</a></div></div></section>
 <section class="band gatband"><div class="wrap"><h2>New: LAW-GAT preparation</h2><p class="note">For law graduates: notes on the full HEC syllabus, practice MCQs with legal references, past LAW-GAT questions and a full mock test. Next test: Sunday 20 December 2026.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="exams/hec-law-gat.html">Mock test</a></div></div></section>
 <section class="band soft"><div class="wrap"><h2>New: CSS English preparation</h2><p class="note">Study notes for the English Essay and Precis &amp; Composition papers, exercises you can check on the spot, mock papers, and a personal progress report that shows your weak areas. Register free and start.</p><div class="btns"><a class="btn red" href="english.html">Start CSS English</a><a class="btn ghost" href="english/my-progress.html">My English progress</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
@@ -479,12 +507,12 @@ for s in data:
     mixed = len(s['topics']) > 1
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") else "" if s.get("law") else " MCQs"}</h1><p>{"Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") else " MCQs"}</h1><p>{"Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
 {'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
-    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
+    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
           f'Free {s["name"]} MCQs with answers in {len(s["topics"])} topics. Practise free or take a timed test for PPSC, PMS and CSS.', body, SEC(s, '')[2], urdu=s['ur']))
 
     for ti, t in enumerate(s['topics']):
@@ -507,7 +535,7 @@ for s in data:
         title = t['title']
         sec2 = SEC(s, '../../')
         body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="{sec2[0]}">{sec2[1]}</a> › <a href="../{s["slug"]}.html">{e(s["name"])}</a></p>
-<h1>{e(title)}</h1><p>{"LAW-GAT MCQs with answers and legal references, following the HEC syllabus. Tap an option" if s.get("gat") else "MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option"} to check your answer, or take a timed test and get a topic-wise analysis.</p>
+<h1>{e(title)}</h1><p>{"Practice MCQs with answers for the Supreme Court of Pakistan jobs 2026 test. Tap an option" if s.get("scp") else "LAW-GAT MCQs with answers and legal references, following the HEC syllabus. Tap an option" if s.get("gat") else "MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option"} to check your answer, or take a timed test and get a topic-wise analysis.</p>
 <div class="btns"><a class="btn red" href="#testmount">Take a test</a><a class="btn ghost" href="#practice">Practise MCQs</a>{notes_btn(t, '', 'btn light')}</div></div></section>
 <section class="band soft"><div class="wrap"><div id="testmount" data-title="{e(title)}" data-subject="{e(s["name"])}" data-topic="{e(t["name"])}" data-path="{t["path"]}" data-notes="{t["npath"]}" data-ur="{1 if s["ur"] else 0}"></div></div></section>
 <section class="band" id="practice"><div class="wrap">{f'<p class="notice">{e(t["notice"])}</p>' if t.get("notice") else ""}
@@ -516,7 +544,7 @@ for s in data:
 <div id="qlist"{ur}>{"".join(items)}</div>
 <div style="margin-top:26px">{pn}</div></div></section>
 {yt_band()}"""
-        write(t['path'], page(t['path'], f'{title} with Answers | Justujuu', f'Free {title} with answers for PPSC, PMS and CSS. Practise free online or take a timed test on Justujuu.', body, SEC(s, '')[2], urdu=s['ur']))
+        write(t['path'], page(t['path'], f'{title} with Answers | Justujuu', f'Free {title} with answers for the Supreme Court of Pakistan jobs 2026 test. Practise free online or take a timed test on Justujuu.' if s.get('scp') else f'Free {title} with answers for PPSC, PMS and CSS. Practise free online or take a timed test on Justujuu.', body, SEC(s, '')[2], urdu=s['ur']))
 
         if t['note']:
             nh = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', t['note']['html'], flags=re.S)
@@ -533,6 +561,8 @@ for s in data:
 {yt_band()}"""
             if s.get('gat'):
                 write(t['npath'], page(t['npath'], f'{heading}: LAW-GAT Study Notes | Justujuu', f'LAW-GAT study notes on {t["name"]}, following the HEC syllabus, with MCQs and legal references.', nbody, 'gat'))
+            elif s.get('scp'):
+                write(t['npath'], page(t['npath'], f'{heading}: Study Notes for Supreme Court Jobs 2026 | Justujuu', f'Study notes on {t["name"]} for the Supreme Court of Pakistan jobs 2026 test (ETC-HEC), with practice MCQs.', nbody, 'exams'))
             elif s.get('professional'):
                 write(t['npath'], page(t['npath'], f'{heading}: Study Notes for FPSC Senior Auditor and Professional Tests | Justujuu', f'Study notes on {t["name"]} for FPSC Senior Auditor and other accounting and auditing tests, with practice MCQs.', nbody, 'notes'))
             else:
@@ -554,7 +584,7 @@ for ex in EXAMS:
 <span class="badge{"" if ex["closing"] else " ok"}">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Key facts</h2><div class="facts">{facts}</div>{ex["extra"]}
-<p class="note">Source: {e(ex.get("source", "PPSC Advertisement No. 13/2026, published 22 November 2026."))} Always confirm details and apply on the official website, ppsc.gop.pk.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
+<p class="note">Source: {e(ex.get("source", "PPSC Advertisement No. 13/2026, published 22 November 2026."))} Always confirm details and apply on the official website, {e(ex.get("site", "ppsc.gop.pk"))}.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
 <span class="badge ok">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">{facts}</div></div></section>"""
@@ -932,6 +962,47 @@ if ENG:
           """<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › My progress</p>
 <h1>My CSS English progress</h1><p>Your levels in both corners, scores by area, the topics that need work, your mistake list, and your words, essay, precis and mock-paper records.</p></div></section>
 <section class="band"><div class="wrap" id="engprog"><p class="note">Loading your progress…</p></div></section>""" + feedback_form('my-progress'), 'english'))
+
+# ---------- Supreme Court jobs hub ----------
+if SCP:
+    ssj = next(x for x in data if x.get('scp'))
+    def sct(name): return TOPIC[(SCP_NAME, name)][1]
+    def chip(k):
+        t = TOPIC[k][1]
+        return f'<a href="{t["path"]}">{e(t["name"])}</a>' + (f'<a class="n" href="{t["npath"]}">Notes</a>' if t['npath'] else '')
+    COMMON = [S('English for the Judicial Assistant Test'), ('English', 'Vocabulary: Synonyms and Antonyms'), ('English', 'English Grammar'), S('MS Office, Internet and Email'), S('Analytical Reasoning')]
+    POSTS = [
+        ('ja', 'Judicial Assistant (BPS-16)', 'Law graduates. Tentative test: MCQs 65 (law 30, English 16, analytical reasoning 10, MS Office 9), descriptive law and essay 20, computer skill test 15.',
+         [S(t['name']) for t in ssj['topics'] if t['post'] == 'ja'], [], 'supreme-court-judicial-assistant-2026'),
+        ('ldc', 'Lower Division Clerk (BPS-11)', 'Matric with an IT diploma or MS Office, typing 40 wpm. Tentative test: MCQs 70 (MS Office 30, English 20, analytical reasoning 10, office procedure 10), typing test, essay 20 and letter 10.',
+         [S('Office Procedure: Filing, Noting and Correspondence')] + COMMON, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Basic Computer Studies')], 'supreme-court-ldc-2026'),
+        ('protocol', 'Protocol Assistant (BPS-14) and Junior Protocol Assistant (BPS-11)', 'Tentative test: MCQs 70 (English 20, MS Office 10, security and dealing with district administration and police 10, analytical reasoning 8, current affairs 8, general knowledge 8, business communication 6), essay 20 and letter 10.',
+         [S('Protocol and Business Communication'), S('Security, District Administration and Police')] + COMMON, [('Current Affairs', t) for t in CA_T] + SC_GK, 'supreme-court-protocol-2026'),
+        ('caretaker', 'Caretaker (BPS-11)', 'Matric with 3 years\' relevant experience. Tentative test: basic knowledge of duties 30, job-related MCQs 30, IQ 20, essay 20.',
+         [S('Caretaker: Duties, Maintenance and Safety'), S('Security, District Administration and Police'), S('Analytical Reasoning')], [('Basic Mathematics', 'Series')], 'supreme-court-caretaker-2026')]
+    psec = ''
+    for i, (pk, pname, syl, own, more, slug) in enumerate(POSTS):
+        psec += (f'<section class="band{"" if i % 2 else " soft"}" id="{pk}"><div class="wrap"><h2>{e(pname)}</h2><p class="note">{e(syl)}</p>'
+                 f'<h3>Study notes and practice MCQs</h3><div class="chips">{"".join(chip(k) for k in own)}</div>'
+                 + (f'<h3>Also practise</h3><div class="chips">{"".join(chip(k) for k in more)}</div>' if more else '') +
+                 f'<div class="btns" style="margin-top:18px"><a class="btn red" href="exams/{slug}.html#testmount">Take the {e(pname.split(" (")[0])} mock test</a><a class="btn ghost" href="english.html">Essay and letter writing</a></div></div></section>')
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › Supreme Court jobs</p>
+<span class="badge">Last date 10 December 2026</span><h1>Supreme Court of Pakistan Jobs 2026: Free Preparation</h1>
+<p>The Supreme Court of Pakistan is recruiting 32 staff through the Education Testing Council (ETC) of HEC. The advertisement gives no syllabus, so preparation here follows the Court's syllabus for the same posts in its previous recruitment. Choose your post: each has study notes, practice MCQs and a mock test with a topic-wise analysis.</p>
+<div class="btns"><a class="btn red" href="#ja">Judicial Assistant</a><a class="btn ghost" href="#ldc">Lower Division Clerk</a><a class="btn ghost" href="#protocol">Protocol Assistant</a><a class="btn ghost" href="#caretaker">Caretaker</a></div></div></section>
+{psec}
+<section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Posts, eligibility and tentative syllabus</h2><div class="facts">{"".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in SCP_FACTS)}</div>
+{SCP_TABLE.replace('../supreme-court.html', '#ja').replace('../english.html', 'english.html')}
+<p class="note">Source: {e(SCP_SRC)} Always confirm details and apply on the official website, etc.hec.gov.pk.</p></div></section>
+{yt_band()}"""
+    write('supreme-court.html', page('supreme-court.html', 'Supreme Court of Pakistan Jobs 2026: Syllabus, Notes, MCQs and Mock Tests | Justujuu',
+          'Free preparation for the Supreme Court of Pakistan jobs 2026 through ETC-HEC: tentative syllabus, study notes, practice MCQs and mock tests for Judicial Assistant, LDC, Protocol Assistant and Caretaker.', body, 'exams'))
+    # the earlier combined LDC and Protocol mock is now two mocks: keep its address working
+    write('exams/supreme-court-ldc-protocol-2026.html', page('exams/supreme-court-ldc-protocol-2026.html', 'Supreme Court Jobs 2026: LDC and Protocol Mock Tests | Justujuu',
+          'The Supreme Court LDC and Protocol mock is now two separate mock tests.',
+          '<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../supreme-court.html">Supreme Court jobs</a></p><h1>LDC and Protocol mock tests</h1><p>This mock is now two separate tests, each following its own post\'s syllabus.</p>'
+          '<div class="btns"><a class="btn red" href="supreme-court-ldc-2026.html">Lower Division Clerk mock</a><a class="btn red" href="supreme-court-protocol-2026.html">Protocol Assistant mock</a><a class="btn ghost" href="../supreme-court.html">All Supreme Court posts</a></div></div></section>', 'exams'))
+    urls.pop()
 
 # ---------- LAW-GAT tab ----------
 if GAT:
