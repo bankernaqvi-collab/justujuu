@@ -232,6 +232,36 @@ for c in CATS:
         out.setdefault(c, {}).setdefault(tp, []).append({'q': text, 'o': q['o'], 'a': a})
 bad_sent = {k: v for k, v in SENT.items() if len(v) > 1}
 print('sentence patterns:', len(SENT), 'inconsistent:', len(bad_sent)); [print('  INCONSISTENT', k, v) for k, v in list(bad_sent.items())[:10]]
+# ------------------------------------------------------------------ trim repetition (owner's choice, 3 Dec 2026)
+# The bank repeats each pattern many times with different names or numbers. Keep a varied sample of each pattern
+# (spread evenly through the bank) so the practice stays varied and every topic fits on one page.
+def spread(items, k):
+    if len(items) <= k: return items
+    return [items[round(i * (len(items) - 1) / (k - 1))] for i in range(k)] if k > 1 else items[:1]
+def by_stem(qs):   # groups of questions sharing one passage or puzzle, in order
+    groups, cur, last = [], [], None
+    for q in qs:
+        st = q['q'].split('\n\n')[0]
+        if cur and st != last: groups.append(cur); cur = []
+        cur.append(q); last = st
+    if cur: groups.append(cur)
+    return groups
+def keep_groups(qs, fam, plan):   # plan: family -> number of passages/puzzles to keep
+    gs = by_stem(qs); out_ = []
+    for f, k in plan.items(): out_ += [q for g in spread([g for g in gs if fam(g[0]['q']) == f], k) for q in g]
+    return out_
+def keep_patterns(qs, key, k):    # same pattern, different names/numbers: keep k of each
+    pats = {}
+    for q in qs: pats.setdefault(key(q['q']), []).append(q)
+    return [q for v in pats.values() for q in spread(v, k)]
+before = sum(len(v) for c in out.values() for v in c.values())
+V, A, Qn = out['Verbal Reasoning'], out['Analytical Reasoning'], out['Quantitative Reasoning']
+V['Reading comprehension'] = keep_groups(V['Reading comprehension'], lambda t: 'register' in t.split('\n\n')[0], {True: 10, False: 10})
+V['Sentence completion and correction'] = keep_patterns(V['Sentence completion and correction'], lambda t: re.sub(r'^Complete: The \w+ ', '', t), 3)
+A['Ordering and conditional logic'] = keep_groups(A['Ordering and conditional logic'], lambda t: bool(re.search(r'precedes [A-Z] and [A-Z]', t)), {True: 15, False: 20})
+A['Critical reasoning: arguments'] = keep_groups(A['Critical reasoning: arguments'], lambda t: 1, {1: 10})
+for tn in list(Qn): Qn[tn] = keep_patterns(Qn[tn], lambda t: re.sub(r'-?\d+(\.\d+)?', '#', t.replace('−', '-')), 10)
+print('kept', sum(len(v) for c in out.values() for v in c.values()), 'of', before, 'after trimming repetition')
 ORDER = {'Verbal Reasoning': ['Synonyms and antonyms', 'Analogies', 'Sentence completion and correction', 'Reading comprehension'],
          'Analytical Reasoning': ['Ordering and conditional logic', 'Critical reasoning: arguments'],
          'Quantitative Reasoning': ['Arithmetic: percentages, profit, interest and speed', 'Algebra, logarithms and polynomials', 'Sequences and series', 'Geometry and measurement', 'Probability and statistics', 'Complex numbers']}
