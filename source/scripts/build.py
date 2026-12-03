@@ -86,7 +86,26 @@ LAT_NOTE = ('Recalled by candidates after the 2026 LAT sittings (25 January, 12 
             'These are not official HEC papers or answer keys: the wording is condensed and the options are ours. The sitting is shown with each question.')
 if LAT:
     data.append({'name': LAT_NAME, 'lat': True, 'topics': [{'name': f"Past LAT Questions 2026: {a['area']}", 'qs': a['qs'], 'notice': LAT_NOTE} for a in LAT['areas']]})
+# ---------- HEC HAT (Higher Education Aptitude Test): owner's practice bank, Verbal / Analytical / Quantitative ----------
+HAT = json.load(open(sys.argv[11], encoding='utf-8')) if len(sys.argv) > 11 else None
+HAT_NOTE = 'Original practice questions in the HAT format (Justujuu practice bank). They are not official HEC past papers. Where a question is based on a passage or a puzzle, it is shown above the question.'
+HAT_SUBJ, HAT_PARTS = {}, {}   # section -> subject name; (section, topic) -> [topic names after splitting]
+if HAT:
+    for c in HAT['categories']:
+        sname = f"HAT {c['name']}"; HAT_SUBJ[c['name']] = sname; tps = []
+        for t in c['topics']:
+            chunks, cur = [], []
+            for q in t['qs']:   # keep each passage or puzzle with its questions; at most 300 questions a page
+                stem = q['q'].split('\n\n')[0] if '\n\n' in q['q'] else None
+                if len(cur) >= 300 and (stem is None or stem != (cur[-1]['q'].split('\n\n')[0] if '\n\n' in cur[-1]['q'] else None)): chunks.append(cur); cur = []
+                cur.append(q)
+            chunks.append(cur)
+            names = [t['name'] if len(chunks) == 1 else f"{t['name']} ({k + 1})" for k in range(len(chunks))]
+            HAT_PARTS[(c['name'], t['name'])] = names
+            tps += [{'name': n, 'qs': ch, 'notice': HAT_NOTE} for n, ch in zip(names, chunks)]
+        data.append({'name': sname, 'hat': True, 'topics': tps})
 def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
+    if sj.get('hat'): return (up + 'hat.html', 'HAT', 'exams')
     if sj.get('lat'): return (up + 'lat.html', 'LAT', 'gat')
     if sj.get('scp'): return (up + 'supreme-court.html', 'Supreme Court jobs', 'exams')
     if sj.get('gat'): return (up + 'law-gat.html', 'LAW-GAT', 'gat')
@@ -369,6 +388,33 @@ if SCP:
              ('IQ and analytical reasoning', 20, [S('Analytical Reasoning'), ('Basic Mathematics', 'Series')])],
       note='Tentative. The essay (20) is separate: practise short essays on cleanliness, safety and public service using the CSS English writing lessons.'))
 
+# HEC Higher Education Aptitude Test (HAT): 100 MCQs in 120 minutes; category weights from the HEC/ETC advertisement
+if HAT:
+    def hk(sec, tname): return [(HAT_SUBJ[sec], n) for n in HAT_PARTS[(sec, tname)]]
+    def split(total, shares):   # whole numbers that add up to total, in proportion to shares
+        raw = [total * w / sum(shares) for w in shares]; out = [int(x) for x in raw]
+        for k in sorted(range(len(raw)), key=lambda k: raw[k] - out[k], reverse=True)[:total - sum(out)]: out[k] += 1
+        return out
+    V_T = [('Synonyms and antonyms', 30), ('Analogies', 15), ('Sentence completion and correction', 30), ('Reading comprehension', 25)]
+    A_T = [('Ordering and conditional logic', 70), ('Critical reasoning: arguments', 30)]
+    Q_T = [('Arithmetic: percentages, profit, interest and speed', 25), ('Algebra, logarithms and polynomials', 25), ('Sequences and series', 15), ('Geometry and measurement', 15), ('Probability and statistics', 10), ('Complex numbers', 10)]
+    HAT_CATS = [('hat-1', 'HAT-I', 'Engineering and Technology, Computer Science, Mathematics, Statistics, Physics', 30, 30, 40),
+                ('hat-2', 'HAT-II', 'Management Sciences, Business Education', 30, 40, 30),
+                ('hat-3', 'HAT-III', 'Arts and Humanities, Social Sciences, Psychology (Clinical and Applied) and Law', 40, 35, 25),
+                ('hat-4', 'HAT-IV', 'Agriculture and Veterinary Sciences, Biological and Medical Sciences, Physical Sciences, Education, Media and Mass Communication', 40, 30, 30),
+                ('hat-general', 'HAT-General', 'Religious Studies (Madrasa graduates)', 40, 30, 30)]
+    for slug, nm, disc, v, a, q in HAT_CATS:
+        areas = []
+        for sec, tl, tot in (('Verbal Reasoning', V_T, v), ('Analytical Reasoning', A_T, a), ('Quantitative Reasoning', Q_T, q)):
+            for (tname, _), n in zip(tl, split(tot, [w for _, w in tl])):
+                areas.append((f"{sec.split()[0]}: {tname}", n, hk(sec, tname)))
+        EXAMS.append({'slug': f'hec-{slug}', 'short': f'HEC {nm}', 'org': 'HEC (ETC)', 'title': f'HEC {nm} Mock Test (Higher Education Aptitude Test)', 'badge': 'Test on 13 December', 'closing': '', 'site': 'etc.hec.gov.pk',
+          'intro': f'{nm} is the HAT category for {disc}. The test has 100 MCQs in 120 minutes: English/verbal reasoning {v}%, analytical reasoning {a}% and quantitative reasoning {q}%. This mock follows the same split.',
+          'facts': [('Category', f'{nm}: {disc}'), ('Test', '100 MCQs, 120 minutes'), ('Split', f'Verbal {v}% · Analytical {a}% · Quantitative {q}%'), ('Qualifying score', '50 out of 100, valid for two years'), ('Next test', 'Sunday 13 December 2026 (registration closed)')],
+          'source': 'HEC/ETC HAT advertisement (category weights); test schedule from the ETC Test Calendar 2026.',
+          'extra': '<p class="note">All five HAT categories, practice by section and how to choose your category: <a href="../hat.html">HAT preparation page</a>. The questions are original practice questions, not official past papers.</p>',
+          'full': 100, 'mins': 120, 'areas': areas, 'note': 'Practice mock in the official proportions; the split inside each section is our guide.'})
+
 # HEC Law Admission Test (LAT): official content weightage, Part I 75 MCQs in 100 minutes
 if LAT:
     LP = lambda a: (LAT_NAME, f'Past LAT Questions 2026: {a}')
@@ -484,6 +530,9 @@ exams_teaser = ''.join(exam_card(x) for x in EXAMS)
 # Each phase: (show until this date, message). The browser shows the first phase not yet past,
 # counts the days left, and hides the card once every phase is over.
 UPCOMING = [
+ {'org': 'HEC (ETC)', 'title': 'HAT: Higher Education Aptitude Test', 'sub': 'For MS/MPhil admission and HEC scholarships · 100 MCQs, 120 minutes',
+  'phases': [('2026-12-13', 'Test on Sunday 13 December 2026 (registration closed; roll number slips from 4 December)'), ('2026-12-31', 'Result expected on 31 December 2026'), ('2027-03-31', 'Next HAT: 2027 dates to be announced by ETC (HAT is held about every quarter)')],
+  'links': [('hat.html', 'HAT preparation'), ('exams/hec-hat-1.html', 'HAT-I mock'), ('exams/hec-hat-3.html', 'HAT-III mock')]},
  {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
   'phases': [('2026-12-24', 'Result of the 15 November LAT expected on 24 December 2026'), ('2027-03-31', 'Next LAT: 2027 dates to be announced by ETC on etc.hec.gov.pk')],
   'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
@@ -578,7 +627,7 @@ for s in data:
     mixed = len(s['topics']) > 1
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
 {'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
@@ -606,7 +655,7 @@ for s in data:
         title = t['title']
         sec2 = SEC(s, '../../')
         body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="{sec2[0]}">{sec2[1]}</a> › <a href="../{s["slug"]}.html">{e(s["name"])}</a></p>
-<h1>{e(title)}</h1><p>{"Questions recalled from the 2026 HEC LAT sittings, as MCQs with answers. Tap an option" if s.get("lat") else "Practice MCQs with answers for the Supreme Court of Pakistan jobs 2026 test. Tap an option" if s.get("scp") else "LAW-GAT MCQs with answers and legal references, following the HEC syllabus. Tap an option" if s.get("gat") else "MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option"} to check your answer, or take a timed test and get a topic-wise analysis.</p>
+<h1>{e(title)}</h1><p>{"HAT-style practice MCQs with answers. Tap an option" if s.get("hat") else "Questions recalled from the 2026 HEC LAT sittings, as MCQs with answers. Tap an option" if s.get("lat") else "Practice MCQs with answers for the Supreme Court of Pakistan jobs 2026 test. Tap an option" if s.get("scp") else "LAW-GAT MCQs with answers and legal references, following the HEC syllabus. Tap an option" if s.get("gat") else "MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option"} to check your answer, or take a timed test and get a topic-wise analysis.</p>
 <div class="btns"><a class="btn red" href="#testmount">Take a test</a><a class="btn ghost" href="#practice">Practise MCQs</a>{notes_btn(t, '', 'btn light')}</div></div></section>
 <section class="band soft"><div class="wrap"><div id="testmount" data-title="{e(title)}" data-subject="{e(s["name"])}" data-topic="{e(t["name"])}" data-path="{t["path"]}" data-notes="{t["npath"]}" data-ur="{1 if s["ur"] else 0}"></div></div></section>
 <section class="band" id="practice"><div class="wrap">{f'<p class="notice">{e(t["notice"])}</p>' if t.get("notice") else ""}
@@ -1166,6 +1215,35 @@ if SCP:
           '<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../supreme-court.html">Supreme Court jobs</a></p><h1>LDC and Protocol mock tests</h1><p>This mock is now two separate tests, each following its own post\'s syllabus.</p>'
           '<div class="btns"><a class="btn red" href="supreme-court-ldc-2026.html">Lower Division Clerk mock</a><a class="btn red" href="supreme-court-protocol-2026.html">Protocol Assistant mock</a><a class="btn ghost" href="../supreme-court.html">All Supreme Court posts</a></div></div></section>', 'exams'))
     urls.pop()
+
+# ---------- HAT hub ----------
+if HAT:
+    sec_html = ''
+    for c in HAT['categories']:
+        sj = next(x for x in data if x.get('hat') and x['name'] == HAT_SUBJ[c['name']])
+        chips = ''.join(f'<a href="{t["path"]}">{e(t["name"])}</a>' for t in sj['topics'])
+        sec_html += f'<h3>{e(c["name"])}</h3><div class="chips">{chips}</div>'
+    cat_rows = ''.join(f'<tr><td data-l="Category"><b>{e(nm)}</b></td><td data-l="Disciplines">{e(disc)}</td><td class="num" data-l="Verbal">{v}%</td><td class="num" data-l="Analytical">{a}%</td><td class="num" data-l="Quantitative">{q}%</td><td data-l="Mock"><a class="btn red" style="min-height:38px;padding:6px 14px" href="exams/hec-{slug}.html#testmount">{e(nm)} mock</a></td></tr>' for slug, nm, disc, v, a, q in HAT_CATS)
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › HAT</p>
+<h1>HAT: HEC Higher Education Aptitude Test</h1><p>Free preparation for the HAT that HEC's Education Testing Council holds for admission to MS/MPhil programmes and for HEC scholarships: practice MCQs for verbal, analytical and quantitative reasoning, with a full 100-question mock for each of the five HAT categories.</p>
+<div class="btns"><a class="btn red" href="#categories">Choose your category</a><a class="btn ghost" href="#practice">Practise by section</a></div></div></section>
+<section class="band"><div class="wrap"><div class="facts">
+<div class="fact"><span>Next test</span><b>Sunday 13 December 2026</b></div><div class="fact"><span>Roll number slips</span><b>From 4 December 2026</b></div>
+<div class="fact"><span>Result</span><b>31 December 2026 (expected)</b></div><div class="fact"><span>Test</span><b>100 MCQs, 120 minutes</b></div>
+<div class="fact"><span>Qualifying score</span><b>50 out of 100</b></div><div class="fact"><span>Score valid for</span><b>Two years</b></div></div>
+<p class="note">Registration for the 13 December test has closed. ETC holds the HAT about every quarter; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for the 2027 dates.</p></div></section>
+<section class="band soft" id="categories"><div class="wrap"><h2>The five HAT categories</h2><p class="note">Choose the category that matches your 16-year degree and the university's requirement. Once chosen at registration, it cannot be changed.</p>
+<table class="stack"><thead><tr><th>Category</th><th>Disciplines</th><th class="num">Verbal</th><th class="num">Analytical</th><th class="num">Quantitative</th><th>Mock test</th></tr></thead><tbody>{cat_rows}</tbody></table></div></section>
+<section class="band" id="practice"><div class="wrap"><h2>Practise by section</h2><p class="note">{e(HAT_NOTE)}</p>{sec_html}</div></section>
+<section class="band soft"><div class="wrap prose" style="max-width:900px"><h2>How to prepare</h2><ul>
+<li><b>Pace:</b> 100 questions in 120 minutes is about 72 seconds a question. Skip anything that takes too long and come back to it.</li>
+<li><b>Verbal:</b> learn a few new words a day (synonyms, antonyms, analogies); for sentence completion, check prepositions, tenses and verb forms; for passages, read the questions first.</li>
+<li><b>Analytical:</b> for ordering puzzles, draw six slots and fill the fixed rules first; for arguments, ask what would make the claim false (weaken) or rule out other causes (strengthen).</li>
+<li><b>Quantitative:</b> revise percentages, profit and loss, simple interest, speed, progressions, areas and volumes, logarithms, simple equations and complex numbers.</li>
+<li>Take one full mock a week in your category and read the topic-wise analysis at the end.</li></ul></div></section>
+{yt_band()}"""
+    write('hat.html', page('hat.html', 'HAT Preparation: HEC Higher Education Aptitude Test MCQs and Mock Tests | Justujuu',
+          'Free HEC HAT preparation: verbal, analytical and quantitative reasoning practice MCQs and a 100-question mock for each HAT category (HAT-I, II, III, IV and General). Next test 13 December 2026.', body, 'exams'))
 
 # ---------- LAT hub ----------
 if LAT:

@@ -383,3 +383,4 @@ h2[id],h3[id]{scroll-margin-top:110px}
 .tstat{font-weight:600;margin:8px 0}.tref{max-height:180px;overflow:auto;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--soft);font:18px/1.7 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word;user-select:none}
 .tref .ok{color:var(--ok)}.tref .bad{color:var(--omr);background:var(--badbg);text-decoration:underline}.tref .cur{background:var(--blue);color:var(--bg)}
 #typing textarea{font:17px/1.6 ui-monospace,Menlo,Consolas,monospace}
+.qn>span[dir]{white-space:pre-line}
