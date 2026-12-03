@@ -178,6 +178,8 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-STEM4RDFJD');</script>
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -1423,11 +1425,12 @@ write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the fr
 <h2>What's coming</h2><p>We will keep adding more MCQs, exam guides, job and scholarship updates, e-magazines and e-books.</p>
 <h2>Contact</h2><p>For questions, suggestions or to report a wrong answer, message us through our YouTube channel.</p><a class="btn red" href="{YT}" target="_blank" rel="noopener">JUSTUJU on YouTube</a></div></section>''', 'about'))
 write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Justujuu handles your account and test data.',
-  f'''<section class="band pagehead"><div class="wrap"><h1>Privacy policy</h1><p>Last updated: November {YEAR}</p></div></section>
+  f'''<section class="band pagehead"><div class="wrap"><h1>Privacy policy</h1><p>Last updated: December {YEAR}</p></div></section>
 <section class="band"><div class="wrap prose">
 <h2>What we collect</h2><p>You can practise MCQs and take tests without an account. If you create an account, we store your name, email address, your test results (score, topic, date and time taken) and, if you use the CSS English module, your exercise scores, essay and precis marks and the mistakes you choose to save. If you sign in with Google, we receive your name and email from Google.</p>
 <h2>How we use it</h2><p>Only to run your account and show your results and progress. We do not sell your personal information.</p>
 <h2>Where it is stored</h2><p>Accounts and results are stored with Google Firebase, which keeps the data secure. Only you can read your results.</p>
+<h2>Visitor statistics</h2><p>We use Google Analytics to count visits and see which pages are most useful (for example, which pages are opened, from which country or city, and on what kind of device). Google Analytics uses cookies; it does not tell us who you are. You can block it with your browser\'s privacy settings or Google\'s opt-out add-on.</p>
 <h2>Cookies and advertising</h2><p>The site uses your browser's storage to keep you logged in. If we show advertisements in the future, ad providers such as Google may use cookies to show relevant ads, and this policy will be updated.</p>
 <h2>Deleting your data</h2><p>To delete your account and results, contact us through our <a href="{YT}" target="_blank" rel="noopener">YouTube channel</a>.</p></div></section>''', 'about'))
 write('404.html', page('404.html', 'Page not found | Justujuu', 'Page not found.',
