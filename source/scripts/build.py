@@ -177,6 +177,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -1454,7 +1455,7 @@ window.FIREBASE_CONFIG = {
 ''')
 open(os.path.join(PUB, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /login\nSitemap: {DOMAIN}/sitemap.xml\n')
 open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    ''.join(f'<url><loc>{u}</loc><lastmod>2026-11-25</lastmod></url>\n' for u in urls) + '</urlset>\n')
+    ''.join(f'<url><loc>{u}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for u in urls) + '</urlset>\n')
 
 # ---------- Firebase project files ----------
 json.dump({"hosting": {"public": "public", "cleanUrls": True, "trailingSlash": False, "ignore": ["firebase.json", "**/.*"],
