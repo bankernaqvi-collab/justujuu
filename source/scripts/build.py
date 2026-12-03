@@ -79,7 +79,15 @@ if SCP:
     data.append({'name': SCP_NAME, 'scp': True, 'topics': st,
                  'notes_intro': 'Study notes for the Supreme Court of Pakistan jobs 2026 (through ETC-HEC). Read the notes, then test yourself on the practice MCQs.'})
     for t in SCP['topics']: NOTES[f'{SCP_NAME}|{t["name"]}'] = {'title': t['name'], 'html': t['notes']}
+# ---------- HEC Law Admission Test (LAT): recalled 2026 questions, by part ----------
+LAT = json.load(open(sys.argv[10], encoding='utf-8')) if len(sys.argv) > 10 else None
+LAT_NAME = 'LAT Past Questions'
+LAT_NOTE = ('Recalled by candidates after the 2026 LAT sittings (25 January, 12 April, 21 June, 6 September and 15 November) and written as MCQs by Justujuu. '
+            'These are not official HEC papers or answer keys: the wording is condensed and the options are ours. The sitting is shown with each question.')
+if LAT:
+    data.append({'name': LAT_NAME, 'lat': True, 'topics': [{'name': f"Past LAT Questions 2026: {a['area']}", 'qs': a['qs'], 'notice': LAT_NOTE} for a in LAT['areas']]})
 def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
+    if sj.get('lat'): return (up + 'lat.html', 'LAT', 'gat')
     if sj.get('scp'): return (up + 'supreme-court.html', 'Supreme Court jobs', 'exams')
     if sj.get('gat'): return (up + 'law-gat.html', 'LAW-GAT', 'gat')
     if sj.get('law'): return (up + 'law.html', 'Law', 'law')
@@ -361,6 +369,29 @@ if SCP:
              ('IQ and analytical reasoning', 20, [S('Analytical Reasoning'), ('Basic Mathematics', 'Series')])],
       note='Tentative. The essay (20) is separate: practise short essays on cleanliness, safety and public service using the CSS English writing lessons.'))
 
+# HEC Law Admission Test (LAT): official content weightage, Part I 75 MCQs in 100 minutes
+if LAT:
+    LP = lambda a: (LAT_NAME, f'Past LAT Questions 2026: {a}')
+    EXAMS.append(
+     {'slug': 'hec-lat', 'short': 'HEC LAT (Law Admission Test)', 'org': 'HEC (ETC)', 'title': 'HEC Law Admission Test (LAT): Mock Test', 'badge': 'Next dates awaited', 'closing': '', 'site': 'etc.hec.gov.pk',
+      'intro': 'The Law Admission Test (LAT) of HEC\'s Education Testing Council is required for admission to the LLB degree programme. Part I has 75 MCQs in 100 minutes: English 20, General Knowledge 20, Pakistan Studies 10, Islamiat 10, Urdu 10 and Mathematics 5. Part II (40 minutes) has an essay (15 marks) and a personal statement (10 marks). This mock follows Part I exactly, with questions recalled from the 2026 sittings mixed in.',
+      'facts': [('Eligibility', '12 years of education (intermediate or equivalent) in any discipline'), ('Part I', '75 MCQs in 100 minutes'),
+                ('Part II', 'Essay, one of three topics, in English or Urdu (15 marks), and a personal statement in English or Urdu (10 marks), in 40 minutes'),
+                ('Pass mark', '50 out of 100'), ('Held', 'Several times a year by ETC, HEC; the 2026 sittings were in January, April, June, September and November'),
+                ('Next test', 'The 2027 dates are awaited; check etc.hec.gov.pk')],
+      'source': 'HEC Content Weightages for the Law Admission Test (LAT); questions recalled from the 2026 sittings.',
+      'extra': '<p class="note">Study by part, see the recalled 2026 questions and prepare for the essay and personal statement on the <a href="../lat.html">LAT preparation page</a>.</p>',
+      'full': 75, 'mins': 100,
+      'areas': [('English: recalled LAT questions', 6, [LP('English')]), ('English: synonyms and antonyms', 6, [('English', 'Vocabulary: Synonyms and Antonyms')]),
+                ('English: prepositions, grammar and usage', 8, [('English', 'English Grammar'), ('English', 'Grammar, Usage, Vocabulary, Idioms and Analogies')]),
+                ('General knowledge: recalled LAT questions', 6, [LP('General Knowledge')]), ('General knowledge: world and general', 8, [('General', 'General Knowledge'), ('Geography', 'Geography')]),
+                ('General knowledge: science and organisations', 6, [('Everyday Science', 'Everyday Science'), ('International Organizations', 'United Nations (UN)')]),
+                ('Pakistan Studies: recalled LAT questions', 3, [LP('Pakistan Studies')]), ('Pakistan Studies', 7, [('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah')]),
+                ('Islamiat: recalled LAT questions', 3, [LP('Islamic Studies')]), ('Islamiat', 7, [('Islamic Studies', 'Quran, Hadith, Seerah, Khulafa-e-Rashideen, Pillars, Beliefs and History')]),
+                ('Urdu: recalled LAT questions', 3, [LP('Urdu')]), ('Urdu', 7, [('Urdu', 'Correct Usage, Grammar, Idioms, Proverbs and Literature')]),
+                ('Mathematics: recalled LAT questions', 2, [LP('Mathematics')]), ('Mathematics', 3, [('Basic Mathematics', 'Arithmetic, Algebra, Geometry, Averages, Ratios, Percentages, Sets, Equations, Areas, Matrices and Sequences'), ('Basic Mathematics', 'Number System, HCF and LCM')])],
+      'note': 'Part II (essay and personal statement) is written separately: see the guide on the LAT preparation page.'})
+
 # Punjab Safe Cities Authority: Police Communication Officer (NTS), advertisement on nts.org.pk, 2 December 2026; test content approved for the post
 CS = 'Computer Science and Information Technology'
 EXAMS.append(
@@ -453,6 +484,9 @@ exams_teaser = ''.join(exam_card(x) for x in EXAMS)
 # Each phase: (show until this date, message). The browser shows the first phase not yet past,
 # counts the days left, and hides the card once every phase is over.
 UPCOMING = [
+ {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
+  'phases': [('2026-12-24', 'Result of the 15 November LAT expected on 24 December 2026'), ('2027-03-31', 'Next LAT: 2027 dates to be announced by ETC on etc.hec.gov.pk')],
+  'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
  {'org': 'PSCA (NTS)', 'title': 'Police Communication Officer, Punjab Safe Cities Authority', 'sub': '294 posts · PKR 85,000 a month · apply on nts.org.pk',
   'phases': [('2026-12-15', 'Last date to apply: 15 December 2026 (pay the Rs 1,150 fee within 15 days of the advertisement)'), ('2027-06-30', 'Computer-based test by NTS: date to be announced; roll number slips a week before')],
   'links': [('exams/psca-police-communication-officer-2026.html', 'PCO mock test'), ('typing-test.html', 'Typing speed test'), ('english/essay-examiner.html', 'Essay examiner')]},
@@ -506,7 +540,7 @@ home = f'''<section class="band hero"><div class="wrap">
 <a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and a mock test.</p></a>
 </div></div></section>
 <section class="band gatband scband"><div class="wrap"><h2>New: Supreme Court jobs preparation</h2><p class="note">32 posts through ETC, last date 10 December 2026. Free notes, practice MCQs and a mock test for each post: Judicial Assistant (all eleven law subjects), Lower Division Clerk (office procedure), Protocol Assistant (protocol, business communication, security) and Caretaker.</p><div class="btns"><a class="btn red" href="supreme-court.html">Start preparing</a><a class="btn ghost" href="exams/supreme-court-judicial-assistant-2026.html#tentative">Tentative syllabus</a></div></div></section>
-<section class="band gatband"><div class="wrap"><h2>New: LAW-GAT preparation</h2><p class="note">For law graduates: notes on the full HEC syllabus, practice MCQs with legal references, past LAW-GAT questions and a full mock test. Next test: Sunday 20 December 2026.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="exams/hec-law-gat.html">Mock test</a></div></div></section>
+<section class="band gatband"><div class="wrap"><h2>New: LAW-GAT preparation</h2><p class="note">For law graduates: notes on the full HEC syllabus, practice MCQs with legal references, past LAW-GAT questions and a full mock test. Next test: Sunday 20 December 2026.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="exams/hec-law-gat.html">Mock test</a><a class="btn ghost" href="lat.html">LAT (LLB admission)</a></div></div></section>
 <section class="band soft"><div class="wrap"><h2>New: CSS English preparation</h2><p class="note">Study notes for the English Essay and Precis &amp; Composition papers, exercises you can check on the spot, mock papers, and a personal progress report that shows your weak areas. Register free and start.</p><div class="btns"><a class="btn red" href="english.html">Start CSS English</a><a class="btn ghost" href="english/my-progress.html">My English progress</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
 <div class="grid">{cards}</div></div></section>
@@ -544,7 +578,7 @@ for s in data:
     mixed = len(s['topics']) > 1
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") else " MCQs"}</h1><p>{"Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
 {'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
@@ -572,7 +606,7 @@ for s in data:
         title = t['title']
         sec2 = SEC(s, '../../')
         body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="{sec2[0]}">{sec2[1]}</a> › <a href="../{s["slug"]}.html">{e(s["name"])}</a></p>
-<h1>{e(title)}</h1><p>{"Practice MCQs with answers for the Supreme Court of Pakistan jobs 2026 test. Tap an option" if s.get("scp") else "LAW-GAT MCQs with answers and legal references, following the HEC syllabus. Tap an option" if s.get("gat") else "MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option"} to check your answer, or take a timed test and get a topic-wise analysis.</p>
+<h1>{e(title)}</h1><p>{"Questions recalled from the 2026 HEC LAT sittings, as MCQs with answers. Tap an option" if s.get("lat") else "Practice MCQs with answers for the Supreme Court of Pakistan jobs 2026 test. Tap an option" if s.get("scp") else "LAW-GAT MCQs with answers and legal references, following the HEC syllabus. Tap an option" if s.get("gat") else "MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option"} to check your answer, or take a timed test and get a topic-wise analysis.</p>
 <div class="btns"><a class="btn red" href="#testmount">Take a test</a><a class="btn ghost" href="#practice">Practise MCQs</a>{notes_btn(t, '', 'btn light')}</div></div></section>
 <section class="band soft"><div class="wrap"><div id="testmount" data-title="{e(title)}" data-subject="{e(s["name"])}" data-topic="{e(t["name"])}" data-path="{t["path"]}" data-notes="{t["npath"]}" data-ur="{1 if s["ur"] else 0}"></div></div></section>
 <section class="band" id="practice"><div class="wrap">{f'<p class="notice">{e(t["notice"])}</p>' if t.get("notice") else ""}
@@ -767,7 +801,7 @@ write('law.html', page('law.html', 'Law for CSS and PMS: Free Modules | Justujuu
 {"".join(law_live(x) for x in live)}
 {"".join(f'<section class="band soft"><div class="wrap"><span class="badge ok">Now live</span><h2>{e(b["title"])}</h2><p class="note">{e(b["intro"])}</p>' + "".join(f'<div class="topic"><a class="t" href="{c["path"]}">{e(c["title"])}</a><span class="n">{e(c["sub"])}</span></div>' for c in b["chapters"]) + '</div></section>' for b in BOOKS if b["section"] == "law")}
 <section class="band soft"><div class="wrap"><h2>Coming soon</h2><p class="note">These modules are being prepared and will be added one by one.</p><div class="grid">{lawcards}</div></div></section>
-<section class="band gatband"><div class="wrap"><h2>Law graduates: LAW-GAT preparation</h2><p class="note">Notes on the full HEC LAW-GAT syllabus, practice MCQs with legal references, past LAW-GAT questions and a 100-question mock test.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a></div></div></section>
+<section class="band gatband"><div class="wrap"><h2>Law graduates: LAW-GAT preparation</h2><p class="note">Notes on the full HEC LAW-GAT syllabus, practice MCQs with legal references, past LAW-GAT questions and a 100-question mock test.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="lat.html">LAT: Law Admission Test</a></div></div></section>
 {yt_band()}''', 'law'))
 
 # ---------- notes books (case notes, Urdu PDF notes) ----------
@@ -1133,6 +1167,50 @@ if SCP:
           '<div class="btns"><a class="btn red" href="supreme-court-ldc-2026.html">Lower Division Clerk mock</a><a class="btn red" href="supreme-court-protocol-2026.html">Protocol Assistant mock</a><a class="btn ghost" href="../supreme-court.html">All Supreme Court posts</a></div></div></section>', 'exams'))
     urls.pop()
 
+# ---------- LAT hub ----------
+if LAT:
+    lsj = next(x for x in data if x.get('lat'))
+    LPARTS = [('English', 20, 'English', [('English', 'Vocabulary: Synonyms and Antonyms'), ('English', 'English Grammar'), ('English', 'Grammar, Usage, Vocabulary, Idioms and Analogies')], 'Synonyms, antonyms, prepositions, spelling and one-word substitutes come up in every sitting.'),
+              ('General Knowledge', 20, 'General Knowledge', [('General', 'General Knowledge'), ('Geography', 'Geography'), ('Everyday Science', 'Everyday Science'), ('International Organizations', 'United Nations (UN)')], 'Capitals and currencies, the UN and other organisations, science basics, sports and "firsts".'),
+              ('Pakistan Studies', 10, 'Pakistan Studies', [('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah'), ('Pakistan Studies', 'Allama Muhammad Iqbal')], 'Constitutional history, rivers and dams, parks and lakes, the Indus Waters Treaty and key personalities.'),
+              ('Islamiat', 10, 'Islamic Studies', [('Islamic Studies', 'Quran, Hadith, Seerah, Khulafa-e-Rashideen, Pillars, Beliefs and History'), ('Islamic Studies', 'Mixed Islamic Studies')], 'Compilation of the Quran, the Prophets and their families, names of Allah, Hajj and Zakat.'),
+              ('Urdu', 10, 'Urdu', [('Urdu', 'Correct Usage, Grammar, Idioms, Proverbs and Literature'), ('Urdu', 'Mixed Urdu')], 'Mostly meanings and synonyms of Urdu words (ہم معنی الفاظ).'),
+              ('Mathematics', 5, 'Mathematics', [('Basic Mathematics', 'Arithmetic, Algebra, Geometry, Averages, Ratios, Percentages, Sets, Equations, Areas, Matrices and Sequences'), ('Basic Mathematics', 'Number System, HCF and LCM'), ('Basic Mathematics', 'Basic Statistics')], 'Percentages, profit, speed, LCM, area, simple equations and the median.')]
+    def lchip(k):
+        t = TOPIC[k][1]
+        return f'<a href="{t["path"]}">{e(t["name"])}</a>'
+    prow = ''.join(f'<tr><td data-l="Part"><b>{e(n)}</b><br><span class="note">{e(tip)}</span></td><td class="num" data-l="MCQs">{m}</td><td data-l="Practise"><div class="chips">'
+                   f'<a href="{TOPIC[(LAT_NAME, "Past LAT Questions 2026: " + a)][1]["path"]}"><b>Recalled 2026 questions</b></a>{"".join(lchip(k) for k in more)}</div></td></tr>' for n, m, a, more, tip in LPARTS)
+    topics_reported = ', '.join(LAT.get('essay_topics') or [])
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="law-gat.html">Law tests</a> › LAT</p>
+<h1>LAT: HEC Law Admission Test</h1><p>Free preparation for the Law Admission Test that HEC's Education Testing Council holds for admission to the LLB degree programme: every part of the test, questions recalled from all five 2026 sittings, a full mock test, and a guide to the essay and personal statement.</p>
+<div class="btns"><a class="btn red" href="exams/hec-lat.html#testmount">Take the full mock test</a><a class="btn ghost" href="mcqs/lat-past-questions.html">Recalled 2026 questions</a><a class="btn ghost" href="#part2">Essay and personal statement</a></div></div></section>
+<section class="band"><div class="wrap"><div class="facts">
+<div class="fact"><span>Eligibility</span><b>12 years of education, any discipline</b></div><div class="fact"><span>Part I</span><b>75 MCQs, 100 minutes</b></div>
+<div class="fact"><span>Part II</span><b>Essay 15 + personal statement 10, 40 minutes</b></div><div class="fact"><span>Pass mark</span><b>50 out of 100</b></div>
+<div class="fact"><span>Last test</span><b>15 November 2026; result expected 24 December</b></div><div class="fact"><span>Next test</span><b>2027 dates awaited</b></div></div>
+<p class="note">Test pattern from HEC's Content Weightages for the LAT. ETC holds the LAT several times a year; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for registration and dates.</p></div></section>
+<section class="band soft"><div class="wrap"><h2>Part I: 75 MCQs, part by part</h2>
+<table class="stack"><thead><tr><th>Part</th><th class="num">MCQs</th><th>Practise</th></tr></thead><tbody>{prow}</tbody></table>
+<p class="note" style="margin-top:14px">{e(LAT_NOTE)}</p></div></section>
+<section class="band" id="part2"><div class="wrap prose" style="max-width:900px"><h2>Part II: essay and personal statement (40 minutes)</h2>
+<p>You choose one of three essay topics and write it in English or Urdu (15 marks), then write a personal statement in English or Urdu (10 marks). Plan your time: about 25 minutes for the essay and 15 for the statement.</p>
+<h3>The essay (15 marks)</h3><ul>
+<li><b>Choose the topic you can argue best,</b> not the one that sounds grand. Decide your position in one sentence before you write.</li>
+<li><b>Structure:</b> an introduction ending in a clear thesis; two or three body paragraphs, each with one point, a reason and an example (from Pakistan where you can); a short conclusion that returns to the thesis.</li>
+<li><b>Length:</b> about 300 to 400 words is enough in 25 minutes. Clear, correct sentences earn more than long, careless ones.</li>
+<li><b>Topics reported from the November 2026 sitting:</b> {e(topics_reported)}. Practise one essay a week on topics like these.</li></ul>
+<h3>The personal statement (10 marks)</h3><p>A short piece (about 200 to 250 words) about you and why you want to study law. A simple plan:</p><ol>
+<li><b>Opening:</b> a moment or experience that drew you to law (a case in the news, an injustice you saw, a debate you took part in).</li>
+<li><b>Why law:</b> what you hope to learn and the kind of lawyer, judge or public servant you want to become.</li>
+<li><b>What you bring:</b> two or three qualities with brief proof: reading, debating, leadership, hard work, community service.</li>
+<li><b>Closing:</b> your goal and how this degree leads to it.</li></ol>
+<p class="note">Be honest and specific, write in the first person, avoid clichés such as "since childhood I dreamed", and check spelling and grammar. Write in the language you write best.</p>
+<h3>Practise your writing</h3><p>Use the <a href="english/building-paragraphs.html">Building paragraphs</a> and <a href="english/writing-clear-sentences.html">Writing clear sentences</a> lessons, and send a paragraph or short essay to the <a href="english/essay-examiner.html">Essay examiner</a> for feedback (choose "One paragraph" or "Thesis or introduction").</p></div></section>
+{yt_band()}"""
+    write('lat.html', page('lat.html', 'LAT Preparation 2027: HEC Law Admission Test MCQs, Past Questions and Mock Test | Justujuu',
+          'Free HEC LAT preparation: questions recalled from all five 2026 LAT sittings, practice MCQs for every part (English, general knowledge, Pakistan Studies, Islamiat, Urdu, mathematics), a 75-question mock test and a guide to the essay and personal statement.', body, 'gat'))
+
 # ---------- LAW-GAT tab ----------
 if GAT:
     gsj = next(x for x in data if x.get('gat'))
@@ -1149,6 +1227,7 @@ if GAT:
         (f'<li><a href="notes/constitutional-cases/{slug}.html">{e(n)}</a> <span class="note">{e(c)}</span></li>' if slug else f'<li><a href="{cases_t["npath"]}">{e(n)}</a> <span class="note">{e(c)}</span></li>')
         for n, c, slug, code in GAT_CASES)
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › LAW-GAT</p>
+<p class="note">Seeking admission to LLB? See the <a href="lat.html"><b>LAT (Law Admission Test) preparation</b></a>.</p>
 <h1>LAW-GAT: Law Graduate Assessment Test</h1>
 <p>Free, complete preparation for HEC's LAW-GAT, which law graduates must pass before seeking enrolment with the Bar as advocates: study notes for every unit of the HEC syllabus, practice MCQs with legal references, past LAW-GAT questions, and a full 100-question mock test with a syllabus-wise analysis.</p>
 <div class="btns"><a class="btn red" href="exams/hec-law-gat.html">Take the full mock test</a><a class="btn ghost" href="{past_t["path"]}">Past LAW-GAT questions</a><a class="btn ghost" href="{cases_t["npath"]}">Start with the leading cases</a></div></div></section>

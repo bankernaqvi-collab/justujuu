@@ -2,4 +2,4 @@
 # Rebuild the website into public/ from the data in source/.
 set -e
 cd "$(dirname "$0")"
-python3 -I source/scripts/build.py source/data/mcqs5.json source/data/notes5.json source/assets . source/data/past.json source/data/books.json source/data/english2.json source/data/gat.json source/data/scp.json
+python3 -I source/scripts/build.py source/data/mcqs5.json source/data/notes5.json source/assets . source/data/past.json source/data/books.json source/data/english2.json source/data/gat.json source/data/scp.json source/data/lat.json
