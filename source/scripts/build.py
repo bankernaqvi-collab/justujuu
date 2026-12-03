@@ -206,7 +206,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
-<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>{eng_js}
@@ -281,9 +281,9 @@ EXAMS = [
   'title': 'PPSC PMS 2026: General Knowledge Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
   'intro': "PPSC has advertised the Combined Competitive Examination 2026 (PMS) for 48 BS-17 posts. Its General Knowledge paper covers sections (a) to (k) below, and every topic has its own MCQs and study notes on this site.",
   'facts': [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'), ('Qualification', 'Graduate (Second Division)'), ('Age', '21 to 32 years on 1 January 2027 (one-time relaxation)'),
-            ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Objective (MCQs), 100 marks'), ('Written exam', 'Date to be announced by PPSC'), ('Applications', 'Closed on 30 November 2026')],
-  'source': 'PPSC Advertisement No. 12/2026 (8 November 2026). PPSC has also announced a revised paper pattern for this examination, including a separate Mental Ability and Reasoning paper.',
-  'extra': '', 'full': 100, 'mins': 100,
+            ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Paper I: objective (MCQs), 100 marks'), ('Written exam', 'Date to be announced by PPSC'), ('Applications', 'Closed on 30 November 2026')],
+  'source': 'PPSC Advertisement No. 12/2026 (8 November 2026). The new pattern has eleven papers; General Knowledge is Paper I.',
+  'extra': '<p><a class="btn ghost" href="../pms-syllabus.html">See the full PMS syllabus (all 11 papers)</a></p>', 'full': 100, 'mins': 100,
   'areas': [], 'note': 'The mock spreads 100 questions across the sections in proportion to their number of topics. It is for practice; check the current paper pattern on the PPSC website.'},
 ]
 pms_secs = ['Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Environment Studies', 'Food Sciences', CS, 'Basic Mathematics', 'General', 'English', 'Urdu', 'Islamic Studies']
@@ -291,28 +291,29 @@ counts = [len(docs(x)) for x in pms_secs]; tot = sum(counts)
 alloc = [max(2, round(100 * c / tot)) for c in counts]; alloc[0] += 100 - sum(alloc)
 EXAMS[2]['areas'] = [(f"({'abcdefghijk'[i]}) {n if n != CS else 'Computer Science and IT'}", alloc[i], [(n, t) for t in docs(n)]) for i, n in enumerate(pms_secs)]
 # PMS compulsory papers added by PPSC's revised pattern: Pakistan Economy and Development, and Urdu.
-PMS_FACTS = [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'), ('Paper', 'Compulsory, 100 marks (revised PMS pattern)'),
+PMS_FACTS = [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'),
              ('Written exam', 'Date to be announced by PPSC'), ('Applications', 'Closed on 30 November 2026')]
-PMS_SRC = 'PPSC Advertisement No. 12/2026 (8 November 2026) and PPSC\'s revised PMS scheme of 10 compulsory papers of 100 marks each, which include Economy and Development and Urdu.'
+PMS_SRC = 'PPSC Advertisement No. 12/2026 (8 November 2026): ten compulsory papers and one optional paper of 100 marks each.'
+PMS_SYL_LINK = '<p><a class="btn ghost" href="../pms-syllabus.html">See the full PMS syllabus (all 11 papers)</a></p>'
 ECO = 'Pakistan Economy and Development'
 eco_t = docs(ECO); eco_n = [100 // len(eco_t)] * len(eco_t)
 for i in range(100 - sum(eco_n)): eco_n[i] += 1
 EXAMS += [
  {'slug': 'ppsc-pms-pakistan-economy-and-development', 'short': 'PMS Economy and Development', 'org': 'PPSC',
   'title': 'PPSC PMS 2026: Pakistan Economy and Development Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
-  'intro': 'Pakistan Economy and Development is a compulsory paper in PPSC\'s revised PMS pattern. Every part of it below has its own MCQs and study notes on this site, and the mock test draws from all of them.',
-  'facts': PMS_FACTS, 'source': PMS_SRC, 'extra': '', 'full': 100, 'mins': 100,
+  'intro': 'Economy and Development is Paper X of the new PMS pattern: 25 marks of MCQs and 75 marks of written answers. Every part of it below has its own MCQs and study notes on this site, and the mock test draws from all of them.',
+  'facts': PMS_FACTS[:2] + [('Paper', 'Paper X, 100 marks: 25 marks MCQs + 75 marks written')] + PMS_FACTS[2:], 'source': PMS_SRC, 'extra': PMS_SYL_LINK, 'full': 100, 'mins': 100,
   'areas': [(t, eco_n[i], [(ECO, t)]) for i, t in enumerate(eco_t)],
-  'note': 'The mock spreads 100 questions evenly across the parts of the syllabus. It is for practice: PPSC has not yet published how much of this paper is objective, so check the current paper pattern on the PPSC website.'},
+  'note': 'The mock spreads 100 questions evenly across the parts of the syllabus to build the knowledge for both parts of Paper X. In the exam the MCQ part is 25 marks; the other 75 marks are written answers, so read the study notes for each part too.'},
  {'slug': 'ppsc-pms-urdu', 'short': 'PMS Urdu', 'org': 'PPSC', 'ur': True,
   'title': 'PPSC PMS 2026: Urdu Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
-  'intro': 'Urdu is a compulsory paper in PMS. Practise grammar, correct usage, idioms, proverbs and Urdu literature here, and read the full Urdu Zaban o Adab notes for the written part.',
-  'facts': PMS_FACTS, 'source': PMS_SRC,
-  'extra': '<h3>Study notes</h3><p>The Urdu notes, <span lang="ur">اردو زبان و ادب: فہم اور اظہار</span>, cover grammar, correct usage, idioms and proverbs, literary history, prose and poetry, letters, essays and précis.</p><p><a class="btn" href="../notes/urdu-zaban-o-adab.html">Read the Urdu notes</a></p>',
+  'intro': 'Urdu is Paper V of the new PMS pattern, a written paper. Practise grammar, correct usage, idioms, proverbs and Urdu literature here, and read the full Urdu Zaban o Adab notes for the written part.',
+  'facts': PMS_FACTS[:2] + [('Paper', 'Paper V, 100 marks, written (essay, precis, comprehension, grammar, translation)')] + PMS_FACTS[2:], 'source': PMS_SRC,
+  'extra': PMS_SYL_LINK + '<h3>Study notes</h3><p>The Urdu notes, <span lang="ur">اردو زبان و ادب: فہم اور اظہار</span>, cover grammar, correct usage, idioms and proverbs, literary history, prose and poetry, letters, essays and précis.</p><p><a class="btn" href="../notes/urdu-zaban-o-adab.html">Read the Urdu notes</a></p>',
   'full': 100, 'mins': 100,
   'areas': [('Grammar, correct usage, idioms, proverbs and literature', 60, [('Urdu', 'Correct Usage, Grammar, Idioms, Proverbs and Literature')]),
             ('Mixed Urdu', 40, [('Urdu', 'Mixed Urdu')])],
-  'note': 'The mock covers the objective side of the Urdu paper. It is for practice: the written part (essay, letters, précis and translation) is covered in the Urdu notes.'},
+  'note': 'Paper V is a written paper. This practice test checks the grammar, correct usage, idioms and proverbs you need for it; prepare the essay, précis, comprehension and translation from the Urdu notes.'},
 ]
 rnd = random.Random(11)
 # HEC LAW-GAT: mock follows the HEC syllabus distribution of 100 MCQs
@@ -544,7 +545,7 @@ UPCOMING = [
   'links': [('exams/psca-police-communication-officer-2026.html', 'PCO mock test'), ('typing-test.html', 'Typing speed test'), ('english/essay-examiner.html', 'Essay examiner')]},
  {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
   'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-12-31', 'Written exam: date to be announced by PPSC')],
-  'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('past-papers.html#pms', 'Past papers')]},
+  'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('pms-syllabus.html', 'Full syllabus'), ('past-papers.html#pms', 'Past papers')]},
  {'org': 'Supreme Court', 'title': 'Supreme Court of Pakistan: 32 posts through ETC', 'sub': 'Judicial Assistant, Protocol Assistant, Junior Protocol Assistant, Caretaker, LDC',
   'phases': [('2026-12-10', 'Last date to apply: 10 December 2026'), ('2027-06-30', 'Test: ETC will inform shortlisted candidates')],
   'links': [('supreme-court.html', 'Preparation for every post'), ('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-2026.html', 'LDC mock'), ('exams/supreme-court-protocol-2026.html', 'Protocol mock'), ('exams/supreme-court-caretaker-2026.html', 'Caretaker mock')]},
@@ -583,13 +584,14 @@ home = f'''<section class="band hero"><div class="wrap">
 {board}
 </div></section>
 <section class="band pmsband" id="pms"><div class="wrap"><p class="kicker">PPSC PMS 2026 · exam date awaited</p><h2>Applications have closed. Now prepare for PMS here, free.</h2>
-<p class="note">Everything for the PMS written exam in one place. Start with General Knowledge: every section has study notes, topic MCQs and a full mock test with a section-wise analysis.</p>
+<p class="note">Everything for the PMS written exam in one place (<a href="pms-syllabus.html" style="color:#fff">see the new 11-paper syllabus</a>). Start with General Knowledge: every section has study notes, topic MCQs and a full mock test with a section-wise analysis.</p>
 <div class="grid pmsgrid">
 <a class="card pmsmain" href="exams/ppsc-pms-general-knowledge.html"><h3>General Knowledge mock test</h3><p>100 MCQs across all sections (a) to (k): current affairs, sciences, computer, maths, English, Urdu and Islamic Studies.</p><span class="go">Start the GK mock ›</span></a>
 <a class="card" href="notes.html"><h3>GK study notes</h3><p>Fact-packed notes for every General Knowledge topic.</p></a>
 <a class="card" href="past-papers.html#pms"><h3>PMS GK past papers</h3><p>Questions from real PMS papers, 2005 to 2026.</p></a>
 <a class="card" href="exams/ppsc-pms-pakistan-economy-and-development.html"><h3>Pakistan Economy and Development</h3><p>Compulsory paper: notes, MCQs and a mock test.</p></a>
 <a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and a mock test.</p></a>
+<a class="card" href="pms-syllabus.html"><h3>Full PMS syllabus</h3><p>All 11 papers of the new pattern, and where to prepare each one.</p></a>
 </div></div></section>
 <section class="band gatband scband"><div class="wrap"><h2>New: Supreme Court jobs preparation</h2><p class="note">32 posts through ETC, last date 10 December 2026. Free notes, practice MCQs and a mock test for each post: Judicial Assistant (all eleven law subjects), Lower Division Clerk (office procedure), Protocol Assistant (protocol, business communication, security) and Caretaker.</p><div class="btns"><a class="btn red" href="supreme-court.html">Start preparing</a><a class="btn ghost" href="exams/supreme-court-judicial-assistant-2026.html#tentative">Tentative syllabus</a></div></div></section>
 <section class="band gatband"><div class="wrap"><h2>New: LAW-GAT preparation</h2><p class="note">For law graduates: notes on the full HEC syllabus, practice MCQs with legal references, past LAW-GAT questions and a full mock test. Next test: Sunday 20 December 2026.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="exams/hec-law-gat.html">Mock test</a><a class="btn ghost" href="lat.html">LAT (LLB admission)</a></div></div></section>
@@ -734,14 +736,14 @@ ex = [
  ('css', 'CSS: Central Superior Services', 'CSS is the competitive exam for the federal civil service in Pakistan, held by the Federal Public Service Commission (FPSC). Successful candidates join groups such as the Pakistan Administrative Service, Police Service, Foreign Service and Inland Revenue Service at BS-17.',
   ['A written exam of compulsory papers (including Essay, English, General Science and Ability, Current Affairs, Pakistan Affairs and Islamic Studies) and optional subjects', 'Medical, psychological assessment and interview after the written exam', 'Practise here: Current Affairs, Physical and Biological Sciences, Basic Mathematics, English, Islamic Studies']),
  ('pms', 'PMS: Provincial Management Service', 'PMS is the provincial counterpart of CSS. Each province holds its own exam through its public service commission: PPSC in Punjab, SPSC in Sindh, KPPSC in Khyber Pakhtunkhwa and BPSC in Balochistan. Officers serve in provincial administration.',
-  ['Written papers usually include a General Knowledge paper covering current affairs, Pakistan affairs, everyday science, computer studies and basic maths', 'This MCQ bank was written for the PMS General Knowledge paper', 'Practise here: every subject on this site']),
+  ['Punjab (PPSC, CCE 2026): eleven papers of 100 marks, from General Knowledge and a reasoning test to Pakistan Studies, International Affairs and Economy. <a href="pms-syllabus.html">See the full PMS syllabus</a>', 'This MCQ bank was written for the PMS General Knowledge paper', 'Practise here: every subject on this site']),
  ('ppsc', 'PPSC: Punjab Public Service Commission', 'PPSC recruits for Punjab government posts such as lecturers, tehsildars, inspectors and many officer-level jobs. Most posts have a written MCQ test followed by an interview.',
   ['Tests usually mix general knowledge, Pakistan affairs, current affairs, Islamic studies, English, Urdu, maths and computer basics with subject questions for the post', 'Official website: ppsc.gop.pk']),
  ('fpsc', 'FPSC: Federal Public Service Commission', 'Besides CSS, FPSC recruits for federal government posts through general recruitment. Many posts have an MCQ-based screening test followed by an interview.',
   ['Screening tests often include English, general knowledge, current affairs, Pakistan affairs, Islamic studies and basic maths', 'Official website: fpsc.gov.pk']),
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
-    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css.html">CSS examination at a glance</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
+    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
 exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, subscribe to our YouTube channel.</p><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a>
 <p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
 write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
@@ -828,12 +830,13 @@ if PAST:
     subj_cards = ''.join(f'<a class="card" href="{sj["path"]}"><h3>{e(sj["name"])}</h3><p>Past paper questions with answers</p></a>' for sj in PAST)
     other_links = ''.join(f'<a href="past-papers/other-ppsc-papers.html#{paper_slug(k)}">{e(k)}</a>' for k in other_papers)
     hub = f"""<section class="band pagehead"><div class="wrap"><h1>Past Papers: PMS and PPSC</h1><p>Questions that actually appeared in PMS General Knowledge papers from 2005 to 2026 and in other PPSC tests, with answers. Attempt a real paper, or take a mixed past-paper mock with a subject-wise analysis.</p>
-<div class="btns"><a class="btn red" href="#testmount">Past-paper mock test</a><a class="btn ghost" href="#pms">PMS GK papers</a><a class="btn ghost" href="#subjects">By subject</a></div></div></section>
+<div class="btns"><a class="btn red" href="#testmount">Past-paper mock test</a><a class="btn ghost" href="#pms">PMS GK papers</a><a class="btn ghost" href="#subjects">By subject</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div></div></section>
 <section class="band" id="pms"><div class="wrap"><h2>PMS General Knowledge papers</h2><p class="note">Pick a year and attempt it as a test.</p><div class="grid">{pms_cards}</div></div></section>
 <section class="band soft"><div class="wrap"><div id="testmount" data-src="data/exam-past-papers.json" data-title="Past papers mock" data-subject="Past papers" data-path="past-papers.html"></div></div></section>
 <section class="band" id="subjects"><div class="wrap"><h2>By subject</h2><div class="grid">{subj_cards}</div></div></section>
 <section class="band soft" id="ppsc"><div class="wrap"><h2>Other PPSC papers</h2><p class="note">Recent PPSC tests for police, assistant, clerk, inspector and other posts.</p><div class="chips">{other_links}</div><div class="btns" style="margin-top:16px"><a class="btn" href="past-papers/other-ppsc-papers.html">Open all PPSC papers</a></div></div></section>
-<section class="band"><div class="wrap">{PP_NOTE}</div></section>
+<section class="band" id="css"><div class="wrap"><h2>CSS past papers</h2><p class="note">FPSC's own question papers for the CSS compulsory subjects, 2023 to 2026, with links to practise each paper here.</p><div class="btns"><a class="btn" href="css-past-papers.html">Open CSS past papers</a><a class="btn ghost" href="css-syllabus.html">CSS syllabus</a></div></div></section>
+<section class="band soft"><div class="wrap">{PP_NOTE}</div></section>
 {yt_band()}"""
     write('past-papers.html', page('past-papers.html', 'PMS and PPSC Past Papers: Real MCQs with Answers | Justujuu', 'Real PMS General Knowledge past papers from 2005 to 2026 and other PPSC test questions, with answers. Attempt them free as tests with subject-wise analysis.', hub, 'past'))
 
@@ -1394,6 +1397,7 @@ CSS_BASIC = [('Conducting authority', 'FPSC'), ('Qualification', 'Bachelor degre
              ('Maximum attempts', '3'), ('Cut-off date', '31 December of preceding year'), ('Nationality', 'Pakistani'), ('Appointment', 'BS-17')]
 css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › CSS</p>
 <h1>CSS Examination: At a Glance</h1><p>Everything about the Central Superior Services exam on one page: eligibility, stages, papers, passing marks, groups and merit.</p>
+<div class="btns"><a class="btn red" href="css-syllabus.html">Full CSS syllabus</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
 <div class="chips" style="margin-top:14px"><a href="#basic">Requirements</a><a href="#stages">Stages</a><a href="#mpt">MPT</a><a href="#written">Written exam</a><a href="#passing">Passing marks</a><a href="#groups">Groups</a><a href="#facts">Other facts</a></div></div></section>
 <section class="band" id="basic"><div class="wrap prose" style="max-width:1000px"><h2>1. Basic requirements</h2><div class="facts">{"".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in CSS_BASIC)}</div></div></section>
 <section class="band soft" id="stages"><div class="wrap prose"><h2>2. Examination stages</h2>
@@ -1417,6 +1421,165 @@ css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <p class="notice" style="margin-top:18px">Official sources: <a href="https://cp.fpsc.gov.pk/mpt/Final_Approved_Rules_CE-2019_and_onwards.pdf" target="_blank" rel="noopener">CSS Rules</a> · <a href="https://www.fpsc.gov.pk/assets/media/2024-06-13-MPT-rules.pdf" target="_blank" rel="noopener">MPT Rules</a> · <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">FPSC</a>. Always confirm dates and rules with FPSC before applying.</p></div></section>
 {yt_band()}"""
 write('css.html', page('css.html', 'CSS Examination at a Glance: Eligibility, MPT, Papers, Marks | Justujuu', 'CSS exam at a glance: eligibility, age and attempts, MPT screening test, compulsory and optional papers, passing marks, 12 occupational groups and final merit.', css_body, 'exams'))
+
+# ---------- CSS syllabus, CSS past papers, PMS (CCE 2026) syllabus ----------
+SJ_BY = {s['name']: s for s in data}
+def sjl(name, label=None):
+    s = SJ_BY.get(name)
+    return f'<a href="mcqs/{s["slug"]}.html">{e(label or name)}</a>' if s else e(label or name)
+def links(*items): return ' · '.join(items)
+FPSC_SYL = 'https://fpsc.gov.pk/assets/media/2024-10-22-01-45-26-Syllabus_for_CE-2016_and_onwards.pdf'
+FPSC_PAPERS = 'https://www.fpsc.gov.pk/Schedule?section=Previous+Question+Papers%2FCSS'
+def ol(items, cls=''): return (f'<ul class="{cls}">' if cls else '<ul>') + ''.join(f'<li>{x}</li>' for x in items) + '</ul>'
+CSS_COMP = [
+ ('essay', 'English Essay (100 marks)', [
+   'No fixed topics: candidates write one essay from a wide choice of subjects.',
+   'Examiners look for broad, research-based knowledge, clear articulation and expression, and a proper essay style (outline, thesis, argument, conclusion).'],
+  links('<a href="english/essay-corner.html">Essay corner (step-by-step lessons)</a>', '<a href="english/essay-examiner.html">Essay examiner</a>')),
+ ('precis', 'English (Precis and Composition) (100 marks)', [
+   '<b>Precis (20):</b> shorten a passage and give it a title (15 for the precis, 5 for the title).',
+   '<b>Reading comprehension (20):</b> one passage, five questions of 4 marks each.',
+   '<b>Grammar and vocabulary (20):</b> tenses, articles, prepositions, conjunctions, punctuation, phrasal verbs, synonyms, antonyms and similar items.',
+   '<b>Sentence correction (10):</b> fix errors of structure or punctuation with the fewest changes.',
+   '<b>Grouping of words (10):</b> pair twenty words by similar or opposite meaning.',
+   '<b>Pairs of words (10):</b> show the difference in meaning of five confusable pairs, in sentences.',
+   '<b>Translation (10):</b> ten short Urdu sentences into English, including idioms.'],
+  links('<a href="english/precis-corner.html">Precis and Composition corner</a>', '<a href="english/diagnostic.html">Diagnostic test</a>', sjl('English', 'English MCQs'))),
+ ('gsa', 'General Science and Ability (100 marks)', [
+   '<b>Part I, General Science (60):</b>',
+   'Physical sciences: universe, galaxies, solar system, eclipses, weather; natural hazards and disaster risk management; renewable and non-renewable energy; atomic structure, bonding, radiation; ceramics, plastics, semiconductors, antibiotics, vaccines, fertilisers and pesticides.',
+   'Biological sciences: the cell; proteins, lipids, carbohydrates and enzymes; plant and animal kingdoms; human physiology; polio, diarrhoea, malaria, hepatitis and dengue; biofuels.',
+   'Environmental science: atmosphere, hydrosphere, biosphere, lithosphere; air pollution, acid rain, ozone depletion, global warming, Montreal and Kyoto Protocols; water pollution and drinking-water standards; solid waste; remote sensing and GIS; population planning.',
+   'Food science: balanced diet and nutrients; food quality, additives, preservatives and antioxidants; deterioration, adulteration and preservation.',
+   'Information technology: hardware and software, storage, networks and the internet, application software, social media, information systems, basics of AI; wireless, satellite, GPS and fibre-optic communication.',
+   '<b>Part II, General Ability (40):</b> quantitative ability (arithmetic, algebra, geometry, sampling), logical and analytical reasoning, and mental abilities (verbal, mechanical, numerical, social).'],
+  links(sjl('Physical Sciences'), sjl('Biological Sciences'), sjl('Environment Studies'), sjl('Food Sciences'), sjl('Computer Science and Information Technology', 'Computer and IT'), sjl('Basic Mathematics'), sjl('HAT Analytical Reasoning', 'Logical reasoning'))),
+ ('ca', 'Current Affairs (100 marks)', [
+   "<b>Pakistan's domestic affairs (20):</b> political, economic and social.",
+   "<b>Pakistan's external affairs (40):</b> relations with neighbours (India, China, Afghanistan, Russia), the Muslim world (Iran, Saudi Arabia, Indonesia, Turkey) and the United States; the UN, SAARC, ECO, OIC, WTO and GCC.",
+   '<b>Global issues (40):</b> international security and political economy, human rights, climate and environment, population, terrorism, energy politics, nuclear proliferation and South Asian nuclear politics, world trade, the Indian Ocean and Pacific, development goals, globalisation, the Middle East, Kashmir and Palestine.'],
+  links(sjl('Current Affairs'), sjl('International Organizations'))),
+ ('pa', 'Pakistan Affairs (100 marks)', [
+   'Ideology of Pakistan: its background, Muslim rule and decline, the reform movements (Sirhindi, Shah Waliullah, Sayyid Ahmad Shaheed, Aligarh, Deoband, Nadwah and others) and the ideology in the words of Iqbal and Jinnah.',
+   'Land and people: geography, society, natural resources, agriculture, industry and education.',
+   'Political evolution since 1971, the democratic system, civil-military relations, constitutional and legal debates, amendments and the role of the higher courts.',
+   'Economy: challenges, energy, the latest Economic Survey and budgets.',
+   'Security: the nuclear programme, national security, non-traditional threats, proxy wars, the war on terror, challenges to sovereignty and national interest.',
+   'Foreign relations: the region, SAARC, ECO and SCO, foreign policy after 9/11, relations with neighbours, Pakistan-India relations, Kashmir, Afghanistan since 1979, Palestine.',
+   'Society: ethnic issues and national integration, water and hydropolitics, poverty, education, health and sanitation.'],
+  links(sjl('Pakistan Studies'), sjl('Pakistan Economy and Development', 'Pakistan Economy'), sjl('Geography'), sjl('Constitutional Law'))),
+ ('is', 'Islamic Studies (100 marks), or Comparative Study of Major Religions for non-Muslims', [
+   'Introduction to Islam: Din, beliefs, fundamentals and worship, and their effect on the individual and society.',
+   'The Sirah of the Holy Prophet (PBUH) as a role model: individual, diplomat, educator, military strategist and peacemaker.',
+   'Human rights and the status of women in Islam.',
+   'Islamic civilisation and culture: Tawhid, self-purification, human dignity, equality, social justice, tolerance and rule of law.',
+   'Islam and the world: Islamic and Western civilisations, the modern world, challenges to the Muslim world, extremism.',
+   'Public administration and governance in Islam: Shura, sources of law, the Rightly Guided Caliphs, the letters of Hazrat Umar and Hazrat Ali to their officials, duties of civil servants, accountability (hisbah).',
+   'The Islamic code of life: social, political, economic, judicial and administrative systems; ijma and ijtihad.',
+   '<b>Comparative Study of Major Religions:</b> the study of religion, Hinduism, Buddhism, Judaism, Christianity and Islam (history, scriptures, beliefs, practices, sects and modern movements).'],
+  links(sjl('Islamic Studies'))),
+]
+CSS_OPT = [["I", "Accountancy and Auditing, Economics, Computer Science, Political Science, International Relations", "200"],
+           ["II", "Physics, Chemistry (200 each); Applied Mathematics, Pure Mathematics, Statistics, Geology (100 each)", "200"],
+           ["III", "Business Administration, Public Administration, Governance and Public Policies, Town Planning and Urban Management", "100"],
+           ["IV", "History of Pakistan and India, Islamic History and Culture, British History, European History, History of the USA", "100"],
+           ["V", "Gender Studies, Environmental Sciences, Agriculture and Forestry, Botany, Zoology, English Literature, Urdu Literature", "100"],
+           ["VI", '<a href="law.html">Law, Constitutional Law</a>, International Law, Muslim Law and Jurisprudence, Mercantile Law, Criminology, Philosophy', "100"],
+           ["VII", "Journalism and Mass Communication, Psychology, Geography, Sociology, Anthropology, Punjabi, Sindhi, Pashto, Balochi, Persian, Arabic", "100"]]
+comp_secs = ''.join(f'''<section class="band{" soft" if i % 2 == 0 else ""}" id="{k}"><div class="wrap prose" style="max-width:1000px"><h2>{i + 1}. {e(t)}</h2>{ol(items)}
+<p class="pract"><b>Practise on Justujuu:</b> {pr}</p></div></section>''' for i, (k, t, items, pr) in enumerate(CSS_COMP))
+css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Syllabus</p>
+<h1>CSS Syllabus: All Compulsory and Optional Papers</h1><p>The full CSS written-exam syllabus set by FPSC, explained in plain words, with links to practise each paper on this site.</p>
+<div class="btns"><a class="btn red" href="css-past-papers.html">CSS past papers</a><a class="btn ghost" href="css.html">CSS at a glance</a><a class="btn ghost" href="{FPSC_SYL}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div>
+<div class="chips" style="margin-top:14px">{''.join(f'<a href="#{k}">{e(t.split(" (")[0])}</a>' for k, t, _, _ in CSS_COMP)}<a href="#optional">Optional subjects</a></div></div></section>
+<section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Scheme of the written exam</h2>
+{tbl(["Part", "Papers", "Marks"], [["Compulsory", "Six papers of 100 marks each", "600"], ["Optional", "Subjects worth 600 marks, chosen from Groups I to VII", "600"], ["<b>Written total</b>", "", "<b>1,200</b>"]])}
+<ul><li>Each paper is 3 hours. A 200-mark subject has two papers.</li><li>Each compulsory paper except the Essay, and each optional paper except Pure and Applied Mathematics, has an objective part of 20 MCQs (20 marks); the rest is written.</li><li>Answers are written in English, except Islamic Studies or Comparative Study of Major Religions, which may be answered in English or Urdu.</li></ul></div></section>
+{comp_secs}
+<section class="band" id="optional"><div class="wrap prose" style="max-width:1000px"><h2>Optional subjects (600 marks)</h2>
+{tbl(["Group", "Subjects", "Marks allowed"], CSS_OPT)}
+<ul><li>Choose subjects worth 600 marks, taking no more from a group than its "marks allowed": one 200-mark subject from Group I; one 200-mark subject or two 100-mark subjects from Group II; and one subject from each of Groups III to VII.</li><li>The detailed outline of every optional subject, with its recommended books, is in FPSC's official syllabus.</li></ul>
+<div class="btns"><a class="btn" href="{FPSC_SYL}" target="_blank" rel="noopener">Open the official FPSC syllabus (PDF)</a><a class="btn ghost" href="law.html">Law papers on Justujuu</a></div></div></section>
+<section class="band soft"><div class="wrap"><p class="notice">Source: FPSC, Syllabus for the Competitive Examination (CE-2016 and onwards). The outlines above are summaries in our own words; the official PDF is the authority. Always confirm the scheme and rules with FPSC.</p></div></section>
+{yt_band()}"""
+write('css-syllabus.html', page('css-syllabus.html', 'CSS Syllabus 2027: Compulsory and Optional Papers Explained | Justujuu', 'Complete CSS syllabus by FPSC in plain words: English Essay, Precis and Composition, General Science and Ability, Current Affairs, Pakistan Affairs, Islamic Studies and all optional groups.', css_syl, 'exams'))
+
+U = 'https://www.fpsc.gov.pk/uploads/content/'
+CSS_PAPERS = [  # FPSC's own question-paper files (Competitive Examination, compulsory papers)
+ ('2026', [('English Essay', '1782899057049_ESSAY_26.pdf'), ('English (Precis and Composition)', '1782899025347_ENGLISH_P_C_.pdf'), ('General Science and Ability', '1782899111895_GK-I_.pdf'),
+           ('Current Affairs', '1782899093320_GK2_CA_.pdf'), ('Pakistan Affairs', '1782899102392_GK3_PAK_AFFAIRS_.pdf'), ('Islamic Studies', '1782899188485_ISLAMIC_STUDIES.pdf')]),
+ ('2025', [('English Essay', '1781593519918_ESSAY.pdf'), ('English (Precis and Composition)', '1781593353365_ENGLISH_P_C_.pdf'), ('General Science and Ability', '1781593733687_GK-I.pdf'),
+           ('Current Affairs', '1781593708923_GK2_CA_.pdf'), ('Pakistan Affairs', '1781593721080_GK3_PAK_AFFAIRS_.pdf'), ('Islamic Studies', '1781594039147_ISLAMIC_STUDIES.pdf')]),
+ ('2024', [('English Essay', '1783311926959_ESSAY.pdf'), ('English (Precis and Composition)', '1783311891604_ENGLISH_P_C_.pdf'), ('General Science and Ability', '1783311986592_GK-I.pdf'),
+           ('Current Affairs', '1783311968019_GK2_CA_.pdf'), ('Pakistan Affairs', '1783311977399_GK3_PAK_AFFAIRS_.pdf'), ('Islamic Studies', '1783312061799_ISLAMIC_STUDIES.pdf'),
+           ('Comparative Study of Major Religions', '1783311821217_COMARATIVE_ST._NM_.pdf')]),
+ ('2023', [('English Essay', '1783316397681_Essay.pdf'), ('English (Precis and Composition)', '1783316367641_English_P_C_subjective.pdf'), ('General Science and Ability', '1783316446932_GK-I_General_Science_and_Ability_.pdf'),
+           ('Pakistan Affairs', '1783316436932_GK3_Pakistan_Affairs_.pdf'), ('Islamic Studies', '1783316519430_Islamic_Studies.pdf')]),
+]
+PRACT = {'English Essay': '<a href="english/essay-corner.html">Essay corner</a>', 'English (Precis and Composition)': '<a href="english/precis-corner.html">Precis corner</a>',
+         'General Science and Ability': sjl('Physical Sciences', 'Science MCQs'), 'Current Affairs': sjl('Current Affairs', 'Current Affairs MCQs'),
+         'Pakistan Affairs': sjl('Pakistan Studies', 'Pakistan Studies MCQs'), 'Islamic Studies': sjl('Islamic Studies', 'Islamic Studies MCQs'), 'Comparative Study of Major Religions': ''}
+def paper_row(n, f):
+    return [f'<a href="{U}{f}" target="_blank" rel="noopener">{e(n)}</a>', PRACT.get(n, '')]
+css_pp = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Past papers</p>
+<h1>CSS Past Papers: Compulsory Subjects, 2023 to 2026</h1><p>The real question papers of the CSS written exam, as published by FPSC. Each paper opens from FPSC's website. Next to it is where to practise that paper on Justujuu.</p>
+<div class="btns"><a class="btn red" href="#y2026">CSS 2026 papers</a><a class="btn ghost" href="css-syllabus.html">CSS syllabus</a><a class="btn ghost" href="{FPSC_PAPERS}" target="_blank" rel="noopener">All subjects on FPSC</a></div>
+<div class="chips" style="margin-top:14px">{''.join(f'<a href="#y{y}">CSS {y}</a>' for y, _ in CSS_PAPERS)}<a href="#optional-papers">Optional subjects</a></div></div></section>
+{''.join(f'<section class="band{" soft" if i % 2 else ""}" id="y{y}"><div class="wrap prose" style="max-width:1000px"><h2>CSS {y}: compulsory papers</h2>{tbl(["Question paper (FPSC)", "Practise on Justujuu"], [paper_row(n, f) for n, f in ps])}{"<p class=note>FPSC has not posted the 2023 Current Affairs paper on this list; check FPSC&#39;s papers page.</p>" if y == "2023" else ""}</div></section>' for i, (y, ps) in enumerate(CSS_PAPERS))}
+<section class="band soft" id="optional-papers"><div class="wrap prose"><h2>Optional subjects and other years</h2><p>FPSC keeps the question papers of every optional subject (Accountancy, Economics, Political Science, International Relations, the histories, Law, Criminology, Sociology, the languages and the rest) on one official page, year by year.</p>
+<div class="btns"><a class="btn" href="{FPSC_PAPERS}" target="_blank" rel="noopener">FPSC: Previous Question Papers (CSS)</a><a class="btn ghost" href="css-syllabus.html#optional">Optional subjects syllabus</a></div></div></section>
+<section class="band"><div class="wrap"><p class="notice">These are FPSC's own files and open on fpsc.gov.pk. If a link does not open, FPSC may have moved the file: use the Previous Question Papers page above. FPSC does not publish answer keys.</p></div></section>
+{yt_band()}"""
+write('css-past-papers.html', page('css-past-papers.html', 'CSS Past Papers 2026, 2025, 2024, 2023: Compulsory Subjects | Justujuu', 'CSS past papers from FPSC: English Essay, Precis and Composition, General Science and Ability, Current Affairs, Pakistan Affairs and Islamic Studies, 2023 to 2026, with links to practise each paper.', css_pp, 'past'))
+
+PMS_PAPERS = [
+ ('I', 'General Knowledge', 'MCQs', '<a href="exams/ppsc-pms-general-knowledge.html">GK mock test</a> · <a href="#gk">GK syllabus below</a>'),
+ ('II', 'Mental Ability and Reasoning Test (MART): logical and analytical reasoning, quantitative and numerical processing, reading and verbal comprehension, decision-making and problem-solving', 'MCQs',
+  links(sjl('HAT Analytical Reasoning', 'Analytical reasoning'), sjl('HAT Quantitative Reasoning', 'Quantitative reasoning'), sjl('HAT Verbal Reasoning', 'Verbal reasoning'), sjl('Basic Mathematics'))),
+ ('III', 'English Essay', 'Subjective', '<a href="english/essay-corner.html">Essay corner</a> · <a href="english/essay-examiner.html">Essay examiner</a>'),
+ ('IV', 'English (Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="english/precis-corner.html">Precis and Composition corner</a> · ' + sjl('English', 'English MCQs')),
+ ('V', 'Urdu (Essay, Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="notes/urdu-zaban-o-adab.html">Urdu notes</a> · <a href="exams/ppsc-pms-urdu.html">Urdu practice test</a>'),
+ ('VI', 'Islamic Studies (Ethics for non-Muslim candidates)', '25 MCQs + 75 subjective', sjl('Islamic Studies', 'Islamic Studies MCQs and notes')),
+ ('VII', 'Pakistan Studies-I: history of Pakistan before and after independence', '25 MCQs + 75 subjective', sjl('Pakistan Studies', 'Pakistan Studies and the four leaders')),
+ ('VIII', 'Pakistan Studies-II: geography, society, culture, institutions and governance', '25 MCQs + 75 subjective', links(sjl('Geography'), sjl('Constitutional Law'), sjl('Pakistan Studies'))),
+ ('IX', 'International Affairs', '25 MCQs + 75 subjective', links(sjl('Current Affairs'), sjl('International Organizations'))),
+ ('X', 'Economy and Development', '25 MCQs + 75 subjective', '<a href="exams/ppsc-pms-pakistan-economy-and-development.html">Economy mock test</a> · ' + sjl('Pakistan Economy and Development', 'notes and MCQs')),
+ ('XI', 'One optional subject (from the list below)', 'Subjective', '<a href="law.html">Law</a> and more as they are added'),
+]
+PMS_GK = [('a', 'Current Affairs', 'Pakistan\'s economic, social and political issues, regional disparities, water scarcity and cyber laws; relations with neighbours, the Muslim world, the US, China, the EU and Russia; Pakistan and the UN, EU, ECO, SAARC, SCO, ASEAN and ARF; global issues; India and Kashmir; the Middle East; personalities and organisations; globalisation; sports, culture and literature.', ['Current Affairs', 'International Organizations']),
+          ('b', 'Physical Sciences', 'The universe and solar system; natural hazards and disaster management; energy sources; basics of physics and chemistry; materials and chemicals; minerals and mining.', ['Physical Sciences']),
+          ('c', 'Biological Sciences', 'The cell; biomolecules; plant and animal life; the human body; common diseases, vitamins and vaccines; ecology; biodiversity; genetics and biotechnology; synthetic biology.', ['Biological Sciences']),
+          ('d', 'Environment Studies', 'Ecosystems and climate change; air pollution, ozone and the greenhouse effect; environmental conventions; water pollution and waste; the SDGs; smog and the Air Quality Index; water scarcity; energy conservation.', ['Environment Studies']),
+          ('e', 'Food Sciences', 'Diet and nutrients; food quality and preservation; food security; public health nutrition; food safety and adulteration.', ['Food Sciences']),
+          ('f', 'Computer Science and IT', 'Hardware and software; MS Word, Excel and PowerPoint; networks, email and social media; telecommunication, GPS and fibre optics; artificial intelligence; information security; latest developments.', ['Computer Science and Information Technology']),
+          ('g', 'Basic Mathematics', 'Arithmetic, algebra, geometry, averages, ratios, percentages, sets and sequences; time and work, speed and distance, ages and directions; basic statistics.', ['Basic Mathematics']),
+          ('h', 'General', 'Famous scientists; inventions, discoveries, laws and theories; units and instruments of measurement.', ['General']),
+          ('i', 'English', 'Grammar, parts of speech, punctuation, voice, idioms, synonyms, antonyms and sentence construction.', ['English']),
+          ('j', 'Urdu', 'Correct usage, grammar, idioms and proverbs.', ['Urdu']),
+          ('k', 'Islamic Studies', 'The Quran, Hadith, the Seerah, the Khulafa-e-Rashideen, the pillars of Islam, basic beliefs and Islamic history (general knowledge for non-Muslim candidates).', ['Islamic Studies'])]
+PMS_OPT = ['Agriculture', 'Arabic', 'Botany', 'Business Administration', 'Chemistry', 'Commerce', 'Computer Science', 'Economics', 'Education', 'Engineering (Food, Dairy and Agricultural Engineering Management, or Engineering Fundamentals and Management)',
+           'English Literature', 'Geography', 'Geology', 'History', '<a href="law.html">Law</a>', 'Mass Communication', 'Mathematics', 'Persian', 'Philosophy', 'Physics', 'Political Science', 'Psychology',
+           'Public Administration', 'Punjabi', 'Social Work', 'Sociology', 'Statistics', 'Urdu', 'Veterinary Science', 'Zoology']
+pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › PMS syllabus</p>
+<h1>PMS Syllabus 2026: PPSC Combined Competitive Examination</h1><p>The new PPSC pattern: eleven papers of 100 marks each, with what each paper covers and where to prepare it on Justujuu.</p>
+<div class="btns"><a class="btn red" href="exams/ppsc-pms-general-knowledge.html">Start with the GK mock</a><a class="btn ghost" href="#gk">GK syllabus</a><a class="btn ghost" href="past-papers.html#pms">PMS past papers</a></div></div></section>
+<section class="band"><div class="wrap"><div class="facts">
+<div class="fact"><span>Advertisement</span><b>No. 12/2026 (CCE 2026)</b></div><div class="fact"><span>Posts</span><b>48 BS-17: PMS, Excise and Taxation, Local Fund Audit</b></div>
+<div class="fact"><span>Written exam</span><b>1,100 marks, 11 papers</b></div><div class="fact"><span>Interview</span><b>300 marks</b></div>
+<div class="fact"><span>Total</span><b>1,400 marks</b></div><div class="fact"><span>Exam date</span><b>To be announced by PPSC</b></div></div></div></section>
+<section class="band soft" id="papers"><div class="wrap prose" style="max-width:1100px"><h2>The eleven papers</h2>
+{tbl(["Paper", "Subject", "Type", "Prepare on Justujuu"], [[p, e(s) if '<' not in s else s, t, pr] for p, s, t, pr in PMS_PAPERS])}
+<ul><li>Every paper carries 100 marks. Papers VI to X each have 25 marks of MCQs and 75 marks of written questions.</li><li>Papers I to X are compulsory; Paper XI is one optional subject.</li></ul></div></section>
+<section class="band" id="qualify"><div class="wrap prose"><h2>Qualifying marks</h2>
+{tbl(["Requirement", "Passing marks"], [["Mental Ability and Reasoning Test (Paper II)", "33%"], ["Every other paper", "40%"], ["Written aggregate, to be called for interview", "50%"], ["Interview", "50%"]])}
+<p class="note">Wrong MCQ answers carry negative marking (one quarter of a mark for each wrong answer, as stated for the General Knowledge paper). Confirm the rules in the advertisement and on the PPSC website.</p></div></section>
+<section class="band soft" id="gk"><div class="wrap prose" style="max-width:1000px"><h2>Paper I: General Knowledge syllabus</h2><p>PPSC's outline has eleven sections. Every section has topic MCQs and study notes here, and the <a href="exams/ppsc-pms-general-knowledge.html">GK mock test</a> covers all of them with a section-wise analysis.</p>
+{"".join(f'<h3>({k}) {e(n)}</h3><p>{e(d)}</p><p class="pract"><b>Practise:</b> {links(*[sjl(x) for x in xs])}</p>' for k, n, d, xs in PMS_GK)}
+<p class="note">PPSC says these topics are a guide only; questions may come from related areas.</p></div></section>
+<section class="band" id="optional"><div class="wrap prose"><h2>Paper XI: optional subjects (choose one)</h2>{ol(PMS_OPT, 'cols')}</div></section>
+<section class="band soft"><div class="wrap"><p class="notice">Source: PPSC Advertisement No. 12/2026 (Combined Competitive Examination 2026, published 8 November 2026) and PPSC's syllabus outlines. Detailed outlines of each paper are on the <a href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener">PPSC website</a>; they are the authority. Applications closed on 30 November 2026.</p></div></section>
+{yt_band()}"""
+write('pms-syllabus.html', page('pms-syllabus.html', 'PMS Syllabus 2026: PPSC CCE New Pattern, 11 Papers Explained | Justujuu', 'PPSC PMS (Combined Competitive Examination 2026) syllabus: all eleven papers including General Knowledge, MART, Pakistan Studies I and II, International Affairs and Economy, qualifying marks and optional subjects.', pms_syl, 'exams'))
 
 # ---------- about, privacy, 404 ----------
 write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the free MCQ practice website of the JUSTUJU YouTube channel.',

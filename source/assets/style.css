@@ -351,7 +351,7 @@ details.more{margin:10px 0}details.more>summary{cursor:pointer;color:var(--blue)
 .pmsgrid .card{border:0;color:#141a3e;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .pmsgrid .card h3{color:#141a3e}.pmsgrid .card p{color:#353b5e}
 .pmsgrid .card:nth-child(2){background:#fde9b0}.pmsgrid .card:nth-child(3){background:#cdeedb}
-.pmsgrid .card:nth-child(4){background:#d6e0ff}.pmsgrid .card:nth-child(5){background:#fbd3dc}
+.pmsgrid .card:nth-child(4){background:#d6e0ff}.pmsgrid .card:nth-child(5){background:#fbd3dc}.pmsgrid .card:nth-child(6){background:#e6dcf7}
 .pmsgrid .pmsmain{background:#d23f5a;border:0}.pmsgrid .pmsmain h3,.pmsgrid .pmsmain p{color:#fff}.pmsgrid .pmsmain .go{color:#fff;text-decoration:underline}
 .pmsgrid .card:hover{transform:translateY(-2px);transition:transform .15s}
 /* LAW-GAT home band and case list */
@@ -384,3 +384,7 @@ h2[id],h3[id]{scroll-margin-top:110px}
 .tref .ok{color:var(--ok)}.tref .bad{color:var(--omr);background:var(--badbg);text-decoration:underline}.tref .cur{background:var(--blue);color:var(--bg)}
 #typing textarea{font:17px/1.6 ui-monospace,Menlo,Consolas,monospace}
 .qn>span[dir]{white-space:pre-line}
+
+.pract{margin-top:10px;padding:10px 14px;border-left:4px solid var(--blue);background:var(--soft);border-radius:6px}
+ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.cols li{break-inside:avoid}
+.pagehead .chips a{color:#fff;border-color:rgba(255,255,255,.45)}.pagehead .chips a:hover{border-color:#fff}
