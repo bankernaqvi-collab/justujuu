@@ -1180,11 +1180,22 @@ if LAT:
         t = TOPIC[k][1]
         return f'<a href="{t["path"]}">{e(t["name"])}</a>'
     prow = ''.join(f'<tr><td data-l="Part"><b>{e(n)}</b><br><span class="note">{e(tip)}</span></td><td class="num" data-l="MCQs">{m}</td><td data-l="Practise"><div class="chips">'
-                   f'<a href="{TOPIC[(LAT_NAME, "Past LAT Questions 2026: " + a)][1]["path"]}"><b>Recalled 2026 questions</b></a>{"".join(lchip(k) for k in more)}</div></td></tr>' for n, m, a, more, tip in LPARTS)
+                   f'<a href="#lat-{slugify(a)}"><b>Recalled 2026 questions</b></a>{"".join(lchip(k) for k in more)}</div></td></tr>' for n, m, a, more, tip in LPARTS)
     topics_reported = ', '.join(LAT.get('essay_topics') or [])
+    LAREA = {'Islamic Studies': 'Islamiat'}
+    qhtml, qn = '', 0
+    for a in LAT['areas']:
+        ur = ' lang="ur" dir="rtl"' if a['area'] == 'Urdu' else ''
+        qhtml += f'<h3 class="latpart" id="lat-{slugify(a["area"])}">{e(LAREA.get(a["area"], a["area"]))}</h3>'
+        for q in a['qs']:
+            qn += 1
+            opts = ''.join(f'<button type="button" class="opt{" key" if j == q["a"] else ""}" data-i="{j}"><span class="bub">{"ABCD"[j]}</span><span dir="auto">{e(o)}</span></button>' for j, o in enumerate(q['o']))
+            qhtml += (f'<article class="mcq" id="q{qn}" data-a="{q["a"]}"{ur}><div class="qn"><span class="no">{qn}.</span><span dir="auto">{e(q["q"])}</span></div><p class="src">{e(q["src"])}</p>'
+                      f'<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}</p></article>')
+    qjump = ''.join(f'<a href="#lat-{slugify(a["area"])}">{e(LAREA.get(a["area"], a["area"]))}</a>' for a in LAT['areas'])
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="law-gat.html">Law tests</a> › LAT</p>
 <h1>LAT: HEC Law Admission Test</h1><p>Free preparation for the Law Admission Test that HEC's Education Testing Council holds for admission to the LLB degree programme: every part of the test, questions recalled from all five 2026 sittings, a full mock test, and a guide to the essay and personal statement.</p>
-<div class="btns"><a class="btn red" href="exams/hec-lat.html#testmount">Take the full mock test</a><a class="btn ghost" href="mcqs/lat-past-questions.html">Recalled 2026 questions</a><a class="btn ghost" href="#part2">Essay and personal statement</a></div></div></section>
+<div class="btns"><a class="btn red" href="exams/hec-lat.html#testmount">Take the full mock test</a><a class="btn ghost" href="#practice">Recalled 2026 questions</a><a class="btn ghost" href="#part2">Essay and personal statement</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">
 <div class="fact"><span>Eligibility</span><b>12 years of education, any discipline</b></div><div class="fact"><span>Part I</span><b>75 MCQs, 100 minutes</b></div>
 <div class="fact"><span>Part II</span><b>Essay 15 + personal statement 10, 40 minutes</b></div><div class="fact"><span>Pass mark</span><b>50 out of 100</b></div>
@@ -1193,6 +1204,11 @@ if LAT:
 <section class="band soft"><div class="wrap"><h2>Part I: 75 MCQs, part by part</h2>
 <table class="stack"><thead><tr><th>Part</th><th class="num">MCQs</th><th>Practise</th></tr></thead><tbody>{prow}</tbody></table>
 <p class="note" style="margin-top:14px">{e(LAT_NOTE)}</p></div></section>
+<section class="band" id="practice"><div class="wrap" style="max-width:860px"><h2>Recalled 2026 LAT questions</h2><p class="note">Tap an option to check your answer. Questions from all five 2026 sittings, part by part; the sitting is shown under each question.</p>
+<div class="chips" style="margin:10px 0 16px">{qjump}</div>
+<div class="tools"><span class="score" id="pscore" aria-live="polite"></span><span class="btns"><button type="button" class="btn ghost" id="revealAll" aria-pressed="false" style="min-height:40px;padding:6px 14px">Show all answers</button><button type="button" class="btn ghost" id="resetPractice" style="min-height:40px;padding:6px 14px">Reset</button></span></div>
+<div id="qlist" class="qlist">{qhtml}</div>
+<div class="btns" style="margin-top:20px"><a class="btn red" href="exams/hec-lat.html#testmount">Now take the full mock test</a></div></div></section>
 <section class="band" id="part2"><div class="wrap prose" style="max-width:900px"><h2>Part II: essay and personal statement (40 minutes)</h2>
 <p>You choose one of three essay topics and write it in English or Urdu (15 marks), then write a personal statement in English or Urdu (10 marks). Plan your time: about 25 minutes for the essay and 15 for the statement.</p>
 <h3>The essay (15 marks)</h3><ul>
