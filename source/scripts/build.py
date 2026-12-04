@@ -1614,7 +1614,7 @@ write('pms-syllabus.html', page('pms-syllabus.html', 'PMS Syllabus 2026: PPSC CC
 # ---------- PMS GK (Phase I, 10 Jan 2027) preparation page ----------
 GKWEEKS = [
  ('Week 1', '5 to 11 December', '(a) Current Affairs', [sjl(CA, 'Current Affairs topics')] + [f'<a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, [])] + ['<a href="international-events.html">International Events explained</a>'],
-  'Current affairs is the longest section of PPSC's GK outline. Read the notes for each topic, then do the 2026 events and the world issues.'),
+  'Current affairs is the longest section of PPSC’s GK outline. Read the notes for each topic, then do the 2026 events and the world issues.'),
  ('Week 2', '12 to 18 December', '(b) to (e) Sciences and environment', [sjl('Physical Sciences'), sjl('Biological Sciences'), sjl('Environment Studies'), sjl('Food Sciences')] + [f'<a href="{TOPIC[("Geography", t)][1]["path"]}">{e(t)}</a>' for t in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds') if ("Geography", t) in TOPIC],
   'Universe, natural hazards, energy, the human body, diseases, pollution, climate change, nutrition and food safety.'),
  ('Week 3', '19 to 25 December', '(f) Computer, (g) Basic Maths, (h) General', [sjl('Computer Science and Information Technology', 'Computer and IT'), sjl('Basic Mathematics'), sjl('General'), sjl('Geography', 'World and Pakistan geography')],
