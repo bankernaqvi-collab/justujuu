@@ -9996,6 +9996,256 @@
 "name": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
 "qs": [
 {
+"q": "Which round of the Pakistan–China Foreign Ministers’ Strategic Dialogue was held in Beijing on 4 January 2026?",
+"o": [
+"Sixth",
+"Fifth",
+"Seventh",
+"Eighth"
+],
+"a": 2
+},
+{
+"q": "Who co-chaired the Pakistan–China Foreign Ministers’ Strategic Dialogue with Ishaq Dar in January 2026?",
+"o": [
+"Li Qiang",
+"Ding Xuexiang",
+"Han Zheng",
+"Wang Yi"
+],
+"a": 3
+},
+{
+"q": "At the January 2026 strategic dialogue in Beijing, Ishaq Dar and Wang Yi jointly unveiled the logo for:",
+"o": [
+"CPEC Phase III",
+"The SCO summit in Bishkek",
+"The Gwadar airport",
+"The 75th anniversary of Pakistan–China diplomatic relations"
+],
+"a": 3
+},
+{
+"q": "The World Economic Forum meeting held in Davos in January 2026 was its:",
+"o": [
+"50th annual meeting",
+"56th annual meeting",
+"53rd annual meeting",
+"60th annual meeting"
+],
+"a": 1
+},
+{
+"q": "Prime Minister Shehbaz Sharif signed the charter of the Gaza “Board of Peace” on 22 January 2026 in:",
+"o": [
+"Doha",
+"Davos",
+"Sharm el-Sheikh",
+"Washington"
+],
+"a": 1
+},
+{
+"q": "Which UN Security Council resolution (November 2025) authorised the Board of Peace?",
+"o": [
+"Resolution 242",
+"Resolution 2803",
+"Resolution 2720",
+"Resolution 1701"
+],
+"a": 1
+},
+{
+"q": "The Board of Peace, which Pakistan joined as a founding member in January 2026, was launched by:",
+"o": [
+"UN Secretary-General António Guterres",
+"US President Donald Trump",
+"The European Union",
+"Saudi Crown Prince Mohammed bin Salman"
+],
+"a": 1
+},
+{
+"q": "President Asif Ali Zardari’s official visit to the UAE in January 2026 lasted:",
+"o": [
+"A week (22–29 January)",
+"Two days (26–27 January)",
+"One day (27 January)",
+"Four days (26–29 January)"
+],
+"a": 3
+},
+{
+"q": "During his January 2026 visit to Abu Dhabi, President Zardari met the UAE President:",
+"o": [
+"Sheikh Tamim bin Hamad Al Thani",
+"Sheikh Mohamed bin Zayed Al Nahyan",
+"Sheikh Mohammed bin Rashid Al Maktoum",
+"Sheikh Khalifa bin Zayed Al Nahyan"
+],
+"a": 1
+},
+{
+"q": "The Islamabad Talks of 11–12 April 2026 were the highest-level direct talks between the United States and Iran since:",
+"o": [
+"2015",
+"1979",
+"2001",
+"1991"
+],
+"a": 1
+},
+{
+"q": "Which two Chinese provinces did President Zardari visit in late April and early May 2026?",
+"o": [
+"Hunan and Hainan",
+"Xinjiang and Tibet",
+"Guangdong and Fujian",
+"Sichuan and Yunnan"
+],
+"a": 0
+},
+{
+"q": "Pakistan and the People’s Republic of China established diplomatic relations on:",
+"o": [
+"1 October 1949",
+"21 May 1951",
+"14 August 1950",
+"2 March 1963"
+],
+"a": 1
+},
+{
+"q": "Pakistan was the first ______ country to establish diplomatic relations with the People’s Republic of China.",
+"o": [
+"Islamic (Muslim-majority)",
+"South Asian",
+"Commonwealth",
+"SEATO member"
+],
+"a": 0
+},
+{
+"q": "During his official visit to China (23–26 May 2026), PM Shehbaz Sharif met President Xi Jinping on 25 May at:",
+"o": [
+"Zhongnanhai, Beijing",
+"The Great Hall of the People, Beijing",
+"The West Lake State Guesthouse, Hangzhou",
+"Diaoyutai State Guesthouse, Beijing"
+],
+"a": 1
+},
+{
+"q": "Besides Beijing, which city did PM Shehbaz Sharif visit during his May 2026 trip to China?",
+"o": [
+"Kashgar",
+"Hangzhou",
+"Chengdu",
+"Shanghai"
+],
+"a": 1
+},
+{
+"q": "The SCO Council of Heads of State met in Bishkek (31 August–1 September 2026) for its:",
+"o": [
+"20th meeting",
+"24th meeting",
+"26th meeting",
+"30th meeting"
+],
+"a": 2
+},
+{
+"q": "The Bishkek Declaration of 1 September 2026 marked which anniversary of the Shanghai Cooperation Organisation?",
+"o": [
+"30th",
+"10th",
+"25th",
+"20th"
+],
+"a": 2
+},
+{
+"q": "At the Bishkek summit Pakistan took over the chairmanship of the SCO Council of Heads of State for:",
+"o": [
+"2025–26",
+"2026–27",
+"2027–28",
+"2026 only"
+],
+"a": 1
+},
+{
+"q": "Which country will host the SCO Council of Heads of State summit in 2027?",
+"o": [
+"China",
+"Russia",
+"Kyrgyzstan",
+"Pakistan"
+],
+"a": 3
+},
+{
+"q": "The UN General Assembly session held in New York in September 2026 was its:",
+"o": [
+"79th session",
+"80th session",
+"81st session",
+"82nd session"
+],
+"a": 2
+},
+{
+"q": "The China-hosted talks between Pakistan and Afghanistan in March–April 2026 were held in:",
+"o": [
+"Kashgar",
+"Urumqi",
+"Beijing",
+"Shanghai"
+],
+"a": 1
+},
+{
+"q": "Where was the inaugural meeting of the Pakistan–China Boundary Joint Commission held (16–17 September 2026)?",
+"o": [
+"Kashgar",
+"Islamabad",
+"Gilgit",
+"Beijing"
+],
+"a": 1
+},
+{
+"q": "The Pakistan–China Boundary Joint Commission was envisaged under the China–Pakistan Agreement on the Boundary Management System of:",
+"o": [
+"2013",
+"2006",
+"1982",
+"1963"
+],
+"a": 0
+},
+{
+"q": "The Sino-Pakistan Boundary Agreement was signed on:",
+"o": [
+"2 March 1963",
+"21 May 1951",
+"18 June 1978",
+"5 July 2013"
+],
+"a": 0
+},
+{
+"q": "Which country rejected the Pakistan–China Boundary Joint Commission as having “no legal basis” in September 2026?",
+"o": [
+"Iran",
+"India",
+"Afghanistan",
+"Tajikistan"
+],
+"a": 1
+},
+{
 "q": "Where did this take place: Pakistan–China foreign ministers’ strategic dialogue?",
 "o": [
 "Gilgit-Baltistan",
@@ -10522,6 +10772,236 @@
 "name": "Pakistan Current Affairs 2026: Security and Defence",
 "qs": [
 {
+"q": "Iran’s Supreme Leader Ali Khamenei was killed in US–Israeli strikes on:",
+"o": [
+"13 June 2025",
+"8 March 2026",
+"1 March 2026",
+"28 February 2026"
+],
+"a": 3
+},
+{
+"q": "Who was named Iran’s Supreme Leader in March 2026 after Ali Khamenei’s death?",
+"o": [
+"Masoud Pezeshkian",
+"Ali Larijani",
+"Mohammad Bagher Ghalibaf",
+"Mojtaba Khamenei"
+],
+"a": 3
+},
+{
+"q": "After protests over Khamenei’s killing turned deadly on 1 March 2026, a three-day curfew was imposed in:",
+"o": [
+"Karachi and Hyderabad",
+"Gilgit and Skardu",
+"Lahore and Multan",
+"Quetta and Gwadar"
+],
+"a": 1
+},
+{
+"q": "In Karachi on 1 March 2026, protesters over Khamenei’s killing tried to storm the:",
+"o": [
+"US Consulate",
+"Iranian Consulate",
+"UN office",
+"Sindh Assembly"
+],
+"a": 0
+},
+{
+"q": "Protesters in Gilgit-Baltistan set fire to the offices of which UN body on 1 March 2026?",
+"o": [
+"UNDP",
+"UNHCR",
+"UNICEF",
+"UNMOGIP"
+],
+"a": 3
+},
+{
+"q": "The Makkah Joint Defence Agreement of 7 August 2026 was signed by Pakistan, Saudi Arabia and:",
+"o": [
+"Iran",
+"Türkiye",
+"Egypt",
+"Qatar"
+],
+"a": 1
+},
+{
+"q": "Where in Makkah was the Makkah Joint Defence Agreement signed?",
+"o": [
+"Al-Safa Palace",
+"Masjid al-Haram",
+"Al-Yamamah Palace",
+"King Abdulaziz Palace"
+],
+"a": 0
+},
+{
+"q": "Under the Makkah Joint Defence Agreement:",
+"o": [
+"Members may not buy foreign weapons",
+"An armed attack on one country is an attack on all three",
+"Each country must send 10,000 troops a year",
+"The three countries share one army chief"
+],
+"a": 1
+},
+{
+"q": "Who signed the Makkah Joint Defence Agreement for Türkiye?",
+"o": [
+"Vice-President Cevdet Yılmaz",
+"Speaker Numan Kurtulmuş",
+"President Recep Tayyip Erdoğan",
+"Foreign Minister Hakan Fidan"
+],
+"a": 2
+},
+{
+"q": "Before the Makkah pact, Pakistan and Saudi Arabia had signed a bilateral mutual defence agreement in:",
+"o": [
+"August 2023",
+"September 2025",
+"March 2026",
+"January 2024"
+],
+"a": 1
+},
+{
+"q": "The Strategic Political and Defence Committee of the Makkah pact decided on 5 October 2026 to move to practical implementation at a meeting in:",
+"o": [
+"Ankara",
+"Makkah",
+"Islamabad",
+"Riyadh"
+],
+"a": 3
+},
+{
+"q": "By what vote did Türkiye’s parliament ratify the Makkah Joint Defence Agreement on 5 November 2026?",
+"o": [
+"301 to 89",
+"279 to 119",
+"199 to 179",
+"250 to 150"
+],
+"a": 1
+},
+{
+"q": "Türkiye completed ratification of the Makkah pact when President Erdoğan’s approval was published in the Official Gazette on:",
+"o": [
+"5 November 2026",
+"14 November 2026",
+"7 August 2026",
+"27 November 2026"
+],
+"a": 3
+},
+{
+"q": "Who attended the 28 November 2026 send-off of Pakistani troops going to Saudi Arabia, along with the Saudi ambassador?",
+"o": [
+"Defence Minister Khawaja Asif",
+"Foreign Minister Ishaq Dar",
+"President Asif Ali Zardari",
+"Interior Minister Mohsin Naqvi"
+],
+"a": 0
+},
+{
+"q": "Pakistan’s deployment of troops to Saudi Arabia in November 2026 came amid attacks on the kingdom by:",
+"o": [
+"Yemen’s Houthis",
+"Al-Shabaab",
+"Hezbollah",
+"ISIS-Khorasan"
+],
+"a": 0
+},
+{
+"q": "The fourth round of the Pakistan–US Counterterrorism Dialogue was held on 4 August 2026 in:",
+"o": [
+"New York",
+"Islamabad",
+"Doha",
+"Washington"
+],
+"a": 3
+},
+{
+"q": "Who led Pakistan’s side at the fourth Pakistan–US Counterterrorism Dialogue?",
+"o": [
+"Interior Minister Mohsin Naqvi",
+"Ambassador Rizwan Saeed Sheikh",
+"Special Secretary Nabeel Munir",
+"NACTA chief Faisal Naseer"
+],
+"a": 2
+},
+{
+"q": "Which groups did Pakistan and the US name in their August 2026 counterterrorism statement?",
+"o": [
+"Hamas, Hezbollah and the Houthis",
+"Al-Shabaab, Boko Haram and ISIS",
+"TTP, BLA and ISIS-Khorasan",
+"LeT, JeM and HuM"
+],
+"a": 2
+},
+{
+"q": "Which Pakistan Navy ship was reported in the collision with an Indian warship on 15 September 2026?",
+"o": [
+"PNS Zulfiquar",
+"PNS Tughril",
+"PNS Hunain",
+"PNS Babur"
+],
+"a": 2
+},
+{
+"q": "A 1991 India–Pakistan agreement, cited after the September 2026 naval collision, requires warships of the two countries to stay at least how far apart in international waters?",
+"o": [
+"200 nautical miles",
+"One nautical mile",
+"Three nautical miles",
+"Ten nautical miles"
+],
+"a": 2
+},
+{
+"q": "Who was appointed National Coordinator of NACTA in September 2026?",
+"o": [
+"Khalid Khattak",
+"Jawad Ahmed Dogar",
+"Major General Faisal Naseer",
+"Mohsin Naqvi"
+],
+"a": 2
+},
+{
+"q": "For what term was the NACTA National Coordinator appointed in September 2026?",
+"o": [
+"Four years",
+"Two years",
+"Three years",
+"Five years"
+],
+"a": 2
+},
+{
+"q": "NACTA was established under the NACTA Act of:",
+"o": [
+"2013",
+"2015",
+"2001",
+"2009"
+],
+"a": 0
+},
+{
 "q": "When did this take place in 2026: US–Israeli strikes on Iran (start of the Iran war)?",
 "o": [
 "11 October",
@@ -11008,6 +11488,176 @@
 "name": "Pakistan Current Affairs 2026: Politics and Governance",
 "qs": [
 {
+"q": "Gilgit-Baltistan Assembly elections were held on:",
+"o": [
+"6 July 2026",
+"28 August 2026",
+"22 June 2026",
+"7 June 2026"
+],
+"a": 3
+},
+{
+"q": "Which party emerged as the largest in the 2026 Gilgit-Baltistan Assembly elections?",
+"o": [
+"PPP",
+"MQM-P",
+"PML-N",
+"PTI"
+],
+"a": 0
+},
+{
+"q": "Amjad Hussain was elected chief minister of Gilgit-Baltistan in June 2026:",
+"o": [
+"After a run-off",
+"By a two-thirds majority",
+"By one vote",
+"Unopposed"
+],
+"a": 3
+},
+{
+"q": "Amjad Hussain became which number chief minister of Gilgit-Baltistan?",
+"o": [
+"Fourth",
+"Fifth",
+"Seventh",
+"Third"
+],
+"a": 1
+},
+{
+"q": "Who administered the oath to Gilgit-Baltistan Chief Minister Amjad Hussain on 6 July 2026?",
+"o": [
+"President Asif Ali Zardari",
+"Speaker Imran Nadeem",
+"Governor Syed Mehdi Shah",
+"Chief Justice of Pakistan"
+],
+"a": 2
+},
+{
+"q": "Who was elected the 17th prime minister of Azad Jammu and Kashmir on 28 August 2026?",
+"o": [
+"Sardar Tanveer Ilyas",
+"Chaudhry Anwarul Haq",
+"Barrister Syed Iftikhar Ali Gillani",
+"Raja Farooq Haider"
+],
+"a": 2
+},
+{
+"q": "How many votes did Iftikhar Gillani receive in the AJK prime minister election of August 2026?",
+"o": [
+"30",
+"32",
+"45",
+"27"
+],
+"a": 0
+},
+{
+"q": "Which party nominated Iftikhar Gillani for AJK prime minister in 2026?",
+"o": [
+"Muslim Conference",
+"PTI",
+"PPP",
+"PML-N"
+],
+"a": 3
+},
+{
+"q": "Dr Najeeb Naqi was elected President of Azad Jammu and Kashmir on 24 September 2026 as the:",
+"o": [
+"17th president",
+"20th president",
+"30th president",
+"25th president"
+],
+"a": 3
+},
+{
+"q": "Dr Najeeb Naqi defeated which PPP candidate in the AJK presidential election of September 2026?",
+"o": [
+"Mukhtar Ahmed Abbasi",
+"Barrister Sultan Mahmood",
+"Chaudhry Latif Akbar",
+"Chaudhry Yasin"
+],
+"a": 2
+},
+{
+"q": "The AJK presidency had been vacant since January 2026 after the death of:",
+"o": [
+"Sardar Masood Khan",
+"Raja Farooq Haider",
+"Barrister Sultan Mahmood Chaudhry",
+"Sardar Muhammad Yaqoob Khan"
+],
+"a": 2
+},
+{
+"q": "Who was Speaker of the AJK Legislative Assembly after the 2026 elections?",
+"o": [
+"Imran Nadeem Shigri",
+"Mukhtar Ahmed Abbasi",
+"Malik Kifayat ur Rehman",
+"Chaudhry Tariq Farooq"
+],
+"a": 3
+},
+{
+"q": "Emergency and governor’s rule were imposed in Khyber Pakhtunkhwa on:",
+"o": [
+"13 October 2026",
+"7 August 2026",
+"4 October 2026",
+"11 October 2026"
+],
+"a": 3
+},
+{
+"q": "Which article of the Constitution of Pakistan provides for the proclamation of emergency due to war or internal disturbance?",
+"o": [
+"Article 234",
+"Article 232",
+"Article 233",
+"Article 245"
+],
+"a": 1
+},
+{
+"q": "Article 234 of the Constitution deals with:",
+"o": [
+"Financial emergency",
+"Failure of constitutional machinery in a province",
+"Calling in the armed forces",
+"Suspension of fundamental rights"
+],
+"a": 1
+},
+{
+"q": "Who signed the summary imposing emergency in Khyber Pakhtunkhwa in October 2026, on the Prime Minister’s advice?",
+"o": [
+"Governor of Khyber Pakhtunkhwa",
+"Chairman Senate",
+"President Asif Ali Zardari",
+"Chief Justice of Pakistan"
+],
+"a": 2
+},
+{
+"q": "Before 2026, the province now called Khyber Pakhtunkhwa had been placed under governor’s rule in:",
+"o": [
+"1988, 1990 and 1993",
+"1975, 1994 and 1999",
+"2002, 2007 and 2013",
+"1958, 1969 and 1977"
+],
+"a": 1
+},
+{
 "q": "Which 2026 event is linked to the date “7 June”?",
 "o": [
 "Pakistan–India naval collision",
@@ -11253,6 +11903,196 @@
 {
 "name": "Pakistan Current Affairs 2026: Economy and Finance",
 "qs": [
+{
+"q": "The first Critical Minerals Ministerial was hosted in Washington on 4 February 2026 by:",
+"o": [
+"US Secretary of State Marco Rubio",
+"The IMF",
+"US Treasury Secretary",
+"The World Bank"
+],
+"a": 0
+},
+{
+"q": "Who represented Pakistan at the Critical Minerals Ministerial in Washington in February 2026?",
+"o": [
+"PM Shehbaz Sharif",
+"Energy Minister Ali Pervaiz Malik",
+"Finance Minister Muhammad Aurangzeb",
+"Commerce Minister Jam Kamal Khan"
+],
+"a": 1
+},
+{
+"q": "On 20 February 2026 the US Supreme Court held that the president cannot impose tariffs under:",
+"o": [
+"The Smoot–Hawley Tariff Act",
+"Section 232 of the Trade Expansion Act",
+"The Defense Production Act",
+"IEEPA (International Emergency Economic Powers Act)"
+],
+"a": 3
+},
+{
+"q": "By what majority did the US Supreme Court strike down the IEEPA tariffs in February 2026?",
+"o": [
+"7–2",
+"5–4",
+"9–0",
+"6–3"
+],
+"a": 3
+},
+{
+"q": "After the Supreme Court ruling, President Trump announced a 10% global tariff under Section 122 of the:",
+"o": [
+"Tariff Act of 1930",
+"Trade Act of 1974",
+"Trade Expansion Act of 1962",
+"IEEPA of 1977"
+],
+"a": 1
+},
+{
+"q": "What was the total outlay of the federal budget for 2026–27 presented on 12 June 2026?",
+"o": [
+"About Rs14.5 trillion",
+"About Rs21 trillion",
+"About Rs18.8 trillion",
+"About Rs17.6 trillion"
+],
+"a": 2
+},
+{
+"q": "What GDP growth target did the 2026–27 federal budget set?",
+"o": [
+"5.5 percent",
+"2.5 percent",
+"4 percent",
+"6 percent"
+],
+"a": 2
+},
+{
+"q": "On which day did the National Assembly pass the Finance Bill 2026–27?",
+"o": [
+"12 June 2026",
+"1 July 2026",
+"30 June 2026",
+"23 June 2026"
+],
+"a": 3
+},
+{
+"q": "How much did Pakistan raise through its September 2026 dual-tranche Eurobond?",
+"o": [
+"$750 million",
+"$5 billion",
+"$1.5 billion",
+"$3 billion"
+],
+"a": 3
+},
+{
+"q": "The 10-year tranche of Pakistan’s September 2026 Eurobond carried a coupon of:",
+"o": [
+"7.50%",
+"6.25%",
+"8.75%",
+"7.90%"
+],
+"a": 3
+},
+{
+"q": "Investor demand for Pakistan’s September 2026 Eurobond was nearly:",
+"o": [
+"$3 billion",
+"$6 billion",
+"$4 billion",
+"$12 billion"
+],
+"a": 1
+},
+{
+"q": "On 29 September 2026 Shehbaz Sharif became the first Pakistani prime minister to open trading at the:",
+"o": [
+"Shanghai Stock Exchange",
+"New York Stock Exchange",
+"Pakistan Stock Exchange",
+"London Stock Exchange"
+],
+"a": 3
+},
+{
+"q": "Pakistan’s 37-month Extended Fund Facility with the IMF, approved in September 2024, is worth about:",
+"o": [
+"$3 billion",
+"$7 billion",
+"$1.2 billion",
+"$10 billion"
+],
+"a": 1
+},
+{
+"q": "The staff-level agreement reached with the IMF on 7 October 2026 covered the fourth review of the EFF and the third review of the:",
+"o": [
+"Resilience and Sustainability Facility",
+"Flexible Credit Line",
+"Rapid Financing Instrument",
+"Stand-By Arrangement"
+],
+"a": 0
+},
+{
+"q": "The Pakistan Minerals Investment Forum 2026 (PMIF26) was held on 12–13 November at:",
+"o": [
+"Expo Centre, Karachi",
+"Jinnah Convention Centre, Islamabad",
+"Serena Hotel, Quetta",
+"Expo Centre, Lahore"
+],
+"a": 1
+},
+{
+"q": "PMIF26, held in November 2026, had originally been planned for:",
+"o": [
+"December 2026",
+"April 2026",
+"August 2026",
+"January 2026"
+],
+"a": 1
+},
+{
+"q": "Which body endorsed the Pakistan Minerals Investment Forum 2026?",
+"o": [
+"Special Investment Facilitation Council (SIFC)",
+"NDMA",
+"Board of Investment only",
+"Planning Commission"
+],
+"a": 0
+},
+{
+"q": "The State Bank’s Annual Report on the State of Pakistan’s Economy for FY26 (released 16 November 2026) carried a special chapter on:",
+"o": [
+"Islamic banking",
+"Climate finance",
+"Structural challenges to job creation",
+"Digital banking"
+],
+"a": 2
+},
+{
+"q": "Under which law does the State Bank submit its annual reports to Parliament?",
+"o": [
+"SBP Act, 1956",
+"Banking Companies Ordinance, 1962",
+"Public Finance Management Act, 2019",
+"Foreign Exchange Regulation Act, 1947"
+],
+"a": 0
+},
 {
 "q": "When did this take place in 2026: Critical Minerals Ministerial?",
 "o": [
@@ -11800,6 +12640,116 @@
 "name": "Pakistan Current Affairs 2026: Space, Floods and Environment",
 "qs": [
 {
+"q": "Pakistan’s first astronaut to reach orbit, Muhammad Zeeshan Ali, is a former pilot of the:",
+"o": [
+"Army Aviation",
+"Pakistan Navy",
+"PIA",
+"Pakistan Air Force"
+],
+"a": 3
+},
+{
+"q": "Shenzhou-24, carrying Pakistan’s first astronaut, was launched on 25 November 2026 from:",
+"o": [
+"Xichang Satellite Launch Centre",
+"Jiuquan Satellite Launch Centre",
+"Wenchang Space Launch Site",
+"Taiyuan Satellite Launch Centre"
+],
+"a": 1
+},
+{
+"q": "Which rocket launched Shenzhou-24?",
+"o": [
+"Long March-2F",
+"Soyuz-2",
+"Falcon 9",
+"Long March-5"
+],
+"a": 0
+},
+{
+"q": "Who commanded the Shenzhou-24 mission that carried Muhammad Zeeshan Ali?",
+"o": [
+"Tang Hongbo",
+"Wu Yi",
+"Zhang Zhiyuan",
+"Yang Liwei"
+],
+"a": 0
+},
+{
+"q": "Muhammad Zeeshan Ali was the first foreign astronaut to board:",
+"o": [
+"The International Space Station",
+"Mir",
+"Skylab",
+"China’s Tiangong space station"
+],
+"a": 3
+},
+{
+"q": "What role did Muhammad Zeeshan Ali have on the Shenzhou-24 crew?",
+"o": [
+"Mission commander",
+"Flight engineer",
+"Spacewalk lead",
+"Payload specialist"
+],
+"a": 3
+},
+{
+"q": "About how long did Muhammad Zeeshan Ali spend aboard Tiangong?",
+"o": [
+"About one month",
+"About five days",
+"About six months",
+"One day"
+],
+"a": 1
+},
+{
+"q": "Muhammad Zeeshan Ali returned to Earth on 30 November 2026 aboard:",
+"o": [
+"Mengzhou-1",
+"Shenzhou-23",
+"Tianzhou-9",
+"Shenzhou-24"
+],
+"a": 1
+},
+{
+"q": "Where did the Shenzhou-23 capsule carrying Pakistan’s astronaut land?",
+"o": [
+"Jiuquan, Gansu",
+"Gobi Desert, Mongolia",
+"Hainan Island",
+"Dongfeng landing site, Inner Mongolia"
+],
+"a": 3
+},
+{
+"q": "Which Pakistani pilot was selected with Muhammad Zeeshan Ali in April 2026 for astronaut training in China?",
+"o": [
+"Sufiyan Muqeem",
+"Hasan Nawaz",
+"Khurram Daud",
+"Ali Raza"
+],
+"a": 2
+},
+{
+"q": "Which Pakistani organisation worked with China on the country’s first human spaceflight?",
+"o": [
+"PAEC",
+"SUPARCO",
+"NESCOM",
+"PCSIR"
+],
+"a": 1
+},
+{
 "q": "When did this take place in 2026: First Pakistani astronaut in orbit?",
 "o": [
 "September",
@@ -12055,6 +13005,226 @@
 {
 "name": "Pakistan Current Affairs 2026: Sports",
 "qs": [
+{
+"q": "Pakistan qualified for the 2026 Hockey World Cup by beating which team 4–3 in the qualifier semi-final on 6 March?",
+"o": [
+"Japan",
+"China",
+"Malaysia",
+"England"
+],
+"a": 0
+},
+{
+"q": "Where was the FIH Hockey World Cup qualifier won by Pakistan’s semi-final victory held?",
+"o": [
+"Dhaka, Bangladesh",
+"Ismailia, Egypt",
+"Valencia, Spain",
+"Muscat, Oman"
+],
+"a": 1
+},
+{
+"q": "Pakistan’s 2026 Hockey World Cup qualification ended a wait of:",
+"o": [
+"Eight years",
+"Twenty years",
+"Twelve years",
+"Four years"
+],
+"a": 0
+},
+{
+"q": "Which countries co-hosted the 2026 FIH Hockey World Cup?",
+"o": [
+"India and Pakistan",
+"Germany and Spain",
+"Australia and New Zealand",
+"Belgium and the Netherlands"
+],
+"a": 3
+},
+{
+"q": "Pakistan finished 11th at the 2026 Hockey World Cup by beating which team in a penalty shoot-out?",
+"o": [
+"South Africa",
+"Japan",
+"Wales",
+"Chile"
+],
+"a": 0
+},
+{
+"q": "How many times has Pakistan won the Hockey World Cup?",
+"o": [
+"Five",
+"Three",
+"Four",
+"Two"
+],
+"a": 2
+},
+{
+"q": "Which team did Peshawar Zalmi beat in the PSL 11 final on 3 May 2026?",
+"o": [
+"Lahore Qalandars",
+"Islamabad United",
+"Hyderabad Kingsmen",
+"Multan Sultans"
+],
+"a": 2
+},
+{
+"q": "Where was the PSL 11 final played?",
+"o": [
+"National Stadium, Karachi",
+"Rawalpindi Cricket Stadium",
+"Multan Cricket Stadium",
+"Gaddafi Stadium, Lahore"
+],
+"a": 3
+},
+{
+"q": "Who captained Peshawar Zalmi to the PSL 11 title?",
+"o": [
+"Mohammad Rizwan",
+"Babar Azam",
+"Shadab Khan",
+"Shaheen Shah Afridi"
+],
+"a": 1
+},
+{
+"q": "Who was Player of the Match in the PSL 11 final (4 wickets and an unbeaten fifty)?",
+"o": [
+"Nahid Rana",
+"Marnus Labuschagne",
+"Aaron Hardie",
+"Babar Azam"
+],
+"a": 2
+},
+{
+"q": "Who was named Player of the Tournament in PSL 11 with 22 wickets?",
+"o": [
+"Aaron Hardie",
+"Haris Rauf",
+"Shaheen Shah Afridi",
+"Sufiyan Muqeem"
+],
+"a": 3
+},
+{
+"q": "PSL 11 was Peshawar Zalmi’s:",
+"o": [
+"Third PSL title",
+"Fourth PSL title",
+"First PSL title",
+"Second PSL title"
+],
+"a": 3
+},
+{
+"q": "Fatima Zahra won Pakistan’s first medal of the 2026 Commonwealth Games in:",
+"o": [
+"Women’s wrestling",
+"Women’s javelin",
+"Women’s 60kg boxing",
+"Women’s weightlifting"
+],
+"a": 2
+},
+{
+"q": "Where were the 2026 Commonwealth Games held?",
+"o": [
+"Birmingham",
+"Glasgow",
+"Gold Coast",
+"Victoria"
+],
+"a": 1
+},
+{
+"q": "Fatima Zahra’s 2026 Commonwealth Games medal made her the first Pakistani woman to win a Commonwealth Games medal in:",
+"o": [
+"Shooting",
+"Boxing",
+"Athletics",
+"Squash"
+],
+"a": 1
+},
+{
+"q": "How many medals did Pakistan win at the 2026 Commonwealth Games?",
+"o": [
+"None",
+"Five",
+"One",
+"Three"
+],
+"a": 2
+},
+{
+"q": "The 2026 Asian Games (the 20th) were held in:",
+"o": [
+"Hangzhou, China",
+"Jakarta, Indonesia",
+"Aichi-Nagoya, Japan",
+"Doha, Qatar"
+],
+"a": 2
+},
+{
+"q": "Which team beat Pakistan in the men’s cricket final at the 2026 Asian Games?",
+"o": [
+"Afghanistan",
+"Sri Lanka",
+"Bangladesh",
+"India"
+],
+"a": 3
+},
+{
+"q": "Pakistan’s men’s hockey team won bronze at the 2026 Asian Games by beating:",
+"o": [
+"Japan",
+"Malaysia",
+"China",
+"South Korea"
+],
+"a": 3
+},
+{
+"q": "Pakistan’s men’s volleyball bronze at the 2026 Asian Games was its first Asian Games volleyball medal since:",
+"o": [
+"1962",
+"2006",
+"1974",
+"1990"
+],
+"a": 0
+},
+{
+"q": "How many medals did Pakistan win at the 2026 Asian Games?",
+"o": [
+"10 (2 silver, 8 bronze)",
+"13 (1 gold, 6 silver, 6 bronze)",
+"3 (1 silver, 2 bronze)",
+"6 (1 gold, 5 bronze)"
+],
+"a": 0
+},
+{
+"q": "Besides men’s cricket, in which event did Pakistan win silver at the 2026 Asian Games?",
+"o": [
+"Men’s volleyball",
+"Javelin throw",
+"Men’s hockey",
+"Men’s squash team"
+],
+"a": 3
+},
 {
 "q": "When did this take place in 2026: Pakistan qualifies for the Hockey World Cup?",
 "o": [

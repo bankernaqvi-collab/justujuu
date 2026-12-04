@@ -210,6 +210,11 @@ for tname, evs in TOPICS:
             qs.append({'q': q, 'o': o, 'a': a})
     ca.append({'name': tname, 'qs': qs})
     print(f'ca {tname}: {len(qs)}')
+import sys; sys.path.insert(0, HERE)
+from ca2026_extra import EXTRA                    # Justujuu-written, fact-checked questions on the same events
+for t in ca:
+    t['qs'] = EXTRA.get(t['name'], []) + t['qs']
+    print(f"ca {t['name']}: +{len(EXTRA.get(t['name'], []))} written")
 CA_NOTICE = ('Events of 2026 from the Justujuu current-affairs bank. Each event was checked against news reports (Dawn, Reuters, AP, Arab News, '
              'Express Tribune and official statements) in December 2026.')
 for t in ca: t['notice'] = CA_NOTICE
