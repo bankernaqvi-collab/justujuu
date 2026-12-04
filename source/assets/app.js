@@ -490,3 +490,9 @@ if (sm) {
   run();
 }
 }
+
+// days-left countdowns (PMS GK etc.)
+document.querySelectorAll('[data-countdown]').forEach(el => {
+  const d = Math.ceil((new Date(el.dataset.countdown + 'T09:00:00+05:00') - Date.now()) / 864e5);
+  el.textContent = d > 1 ? d + ' days left' : d === 1 ? 'tomorrow' : d === 0 ? 'today' : 'paper held';
+});

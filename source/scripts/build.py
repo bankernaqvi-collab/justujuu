@@ -219,7 +219,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="{WA}" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
-<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>{eng_js}
@@ -292,11 +292,11 @@ EXAMS = [
   'note': 'The syllabus in the advertisement says only "MS Office and IT related questions"; the split above is our practice guide, not an official breakdown.'},
  {'slug': 'ppsc-pms-general-knowledge', 'short': 'PMS General Knowledge', 'org': 'PPSC',
   'title': 'PPSC PMS 2026: General Knowledge Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
-  'intro': "PPSC has advertised the Combined Competitive Examination 2026 (PMS) for 48 BS-17 posts. Its General Knowledge paper covers sections (a) to (k) below, and every topic has its own MCQs and study notes on this site.",
+  'intro': "PPSC will hold the Combined Competitive Examination 2026 (PMS, 48 BS-17 posts) in two phases. Phase I is this 100-MCQ General Knowledge paper, tentatively on Sunday 10 January 2027; only candidates who pass it sit the remaining papers. The paper covers sections (a) to (k) below, and every topic has its own MCQs and study notes on this site.",
   'facts': [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'), ('Qualification', 'Graduate (Second Division)'), ('Age', '21 to 32 years on 1 January 2027 (one-time relaxation)'),
-            ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Paper I: objective (MCQs), 100 marks'), ('Written exam', 'Date to be announced by PPSC'), ('Applications', 'Closed on 30 November 2026')],
-  'source': 'PPSC Advertisement No. 12/2026 (8 November 2026). The new pattern has eleven papers; General Knowledge is Paper I.',
-  'extra': '<p><a class="btn ghost" href="../pms-syllabus.html">See the full PMS syllabus (all 11 papers)</a></p>', 'full': 100, 'mins': 100,
+            ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Paper I: objective (MCQs), 100 marks'), ('GK paper date', 'Phase I: Sunday 10 January 2027 (tentative)'), ('Phase II', 'Remaining papers only for candidates who pass GK'), ('Applications', 'Closed on 30 November 2026')],
+  'source': 'PPSC Advertisement No. 12/2026 (8 November 2026) and PPSC public notice of 4 December 2026 (two phases; GK paper tentatively on 10 January 2027).',
+  'extra': '<p><a class="btn red" href="../pms-gk.html">PMS GK 5-week plan to 10 January</a> <a class="btn ghost" href="../pms-syllabus.html">See the full PMS syllabus (all 11 papers)</a></p>', 'full': 100, 'mins': 100,
   'areas': [], 'note': 'The mock spreads 100 questions across the sections in proportion to their number of topics. It is for practice; check the current paper pattern on the PPSC website.'},
 ]
 pms_secs = ['Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Environment Studies', 'Food Sciences', CS, 'Basic Mathematics', 'General', 'English', 'Urdu', 'Islamic Studies']
@@ -310,7 +310,7 @@ _EXTRA = {0: [(CA, t) for t in GK26_TOPICS.get('Current Affairs', [])],
 EXAMS[2]['areas'] = [(n, k, src + _EXTRA.get(i, [])) for i, (n, k, src) in enumerate(EXAMS[2]['areas'])]
 # PMS compulsory papers added by PPSC's revised pattern: Pakistan Economy and Development, and Urdu.
 PMS_FACTS = [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'),
-             ('Written exam', 'Date to be announced by PPSC'), ('Applications', 'Closed on 30 November 2026')]
+             ('Exam', 'Phase I: GK paper on 10 January 2027 (tentative); this paper is in Phase II, only for those who pass GK'), ('Applications', 'Closed on 30 November 2026')]
 PMS_SRC = 'PPSC Advertisement No. 12/2026 (8 November 2026): ten compulsory papers and one optional paper of 100 marks each.'
 PMS_SYL_LINK = '<p><a class="btn ghost" href="../pms-syllabus.html">See the full PMS syllabus (all 11 papers)</a></p>'
 ECO = 'Pakistan Economy and Development'
@@ -562,8 +562,8 @@ UPCOMING = [
   'phases': [('2026-12-15', 'Last date to apply: 15 December 2026 (pay the Rs 1,150 fee within 15 days of the advertisement)'), ('2027-06-30', 'Computer-based test by NTS: date to be announced; roll number slips a week before')],
   'links': [('exams/psca-police-communication-officer-2026.html', 'PCO mock test'), ('typing-test.html', 'Typing speed test'), ('english/essay-examiner.html', 'Essay examiner')]},
  {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
-  'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-12-31', 'Written exam: date to be announced by PPSC')],
-  'links': [('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('pms-syllabus.html', 'Full syllabus'), ('past-papers.html#pms', 'Past papers')]},
+  'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-01-10', 'Phase I: General Knowledge paper (100 MCQs) on Sunday 10 January 2027 (tentative). Only those who pass it sit the other papers.'), ('2027-12-31', 'Phase II: remaining papers for candidates who pass GK; dates to be announced by PPSC')],
+  'links': [('pms-gk.html', 'GK 5-week plan'), ('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('pms-syllabus.html', 'Full syllabus'), ('past-papers.html#pms', 'Past papers')]},
  {'org': 'Supreme Court', 'title': 'Supreme Court of Pakistan: 32 posts through ETC', 'sub': 'Judicial Assistant, Protocol Assistant, Junior Protocol Assistant, Caretaker, LDC',
   'phases': [('2026-12-10', 'Last date to apply: 10 December 2026'), ('2027-06-30', 'Test: ETC will inform shortlisted candidates')],
   'links': [('supreme-court.html', 'Preparation for every post'), ('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-2026.html', 'LDC mock'), ('exams/supreme-court-protocol-2026.html', 'Protocol mock'), ('exams/supreme-court-caretaker-2026.html', 'Caretaker mock')]},
@@ -602,8 +602,16 @@ home = f'''<section class="band hero"><div class="wrap">
 {board}
 </div></section>
 {wa_band()}
-<section class="band pmsband" id="pms"><div class="wrap"><p class="kicker">PPSC PMS 2026 · exam date awaited</p><h2>Applications have closed. Now prepare for PMS here, free.</h2>
-<p class="note">Everything for the PMS written exam in one place (<a href="pms-syllabus.html" style="color:#fff">see the new 11-paper syllabus</a>). Start with General Knowledge: every section has study notes, topic MCQs and a full mock test with a section-wise analysis.</p>
+<section class="band pmsband" id="pms"><div class="wrap"><p class="kicker">PMS GK paper · Sunday 10 January 2027 · <span data-countdown="2027-01-10">soon</span></p><h2>PMS starts with General Knowledge. Pass it to reach the other papers.</h2>
+<p class="note">PPSC's notice of 4 December: Phase I is a 100-MCQ General Knowledge paper, tentatively on 10 January 2027; only those who pass it sit Phase II (<a href="pms-syllabus.html" style="color:#fff">the other 10 papers</a>). Justujuu covers PPSC's GK outline section by section, free.</p>
+<div class="gkwhy">
+<div><b>Follows PPSC's outline</b><span>Sections (a) to (k), topic by topic</span></div>
+<div><b>Notes + MCQs</b><span>Study notes and practice MCQs for every topic</span></div>
+<div><b>2026 current affairs</b><span>Fact-checked events and world news explained</span></div>
+<div><b>Real past papers</b><span>PMS GK questions from 2005 to 2026</span></div>
+<div><b>Full 100-MCQ mocks</b><span>Each ends with a section-wise analysis</span></div>
+</div>
+<div class="btns" style="margin:6px 0 18px"><a class="btn red" href="pms-gk.html">See the 5-week plan to 10 January</a><a class="btn ghost" href="exams/ppsc-pms-general-knowledge.html" style="color:#fff;border-color:#fff">Take a GK mock now</a></div>
 <div class="grid pmsgrid">
 <a class="card pmsmain" href="exams/ppsc-pms-general-knowledge.html"><h3>General Knowledge mock test</h3><p>100 MCQs across all sections (a) to (k): current affairs, sciences, computer, maths, English, Urdu and Islamic Studies.</p><span class="go">Start the GK mock ›</span></a>
 <a class="card" href="notes.html"><h3>GK study notes</h3><p>Fact-packed notes for every General Knowledge topic.</p></a>
@@ -1588,10 +1596,10 @@ pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <section class="band"><div class="wrap"><div class="facts">
 <div class="fact"><span>Advertisement</span><b>No. 12/2026 (CCE 2026)</b></div><div class="fact"><span>Posts</span><b>48 BS-17: PMS, Excise and Taxation, Local Fund Audit</b></div>
 <div class="fact"><span>Written exam</span><b>1,100 marks, 11 papers</b></div><div class="fact"><span>Interview</span><b>300 marks</b></div>
-<div class="fact"><span>Total</span><b>1,400 marks</b></div><div class="fact"><span>Exam date</span><b>To be announced by PPSC</b></div></div></div></section>
+<div class="fact"><span>Total</span><b>1,400 marks</b></div><div class="fact"><span>Phase I: GK paper</span><b>Sun 10 January 2027 (tentative)</b></div></div></div></section>
 <section class="band soft" id="papers"><div class="wrap prose" style="max-width:1100px"><h2>The eleven papers</h2>
 {tbl(["Paper", "Subject", "Type", "Prepare on Justujuu"], [[p, e(s) if '<' not in s else s, t, pr] for p, s, t, pr in PMS_PAPERS])}
-<ul><li>Every paper carries 100 marks. Papers VI to X each have 25 marks of MCQs and 75 marks of written questions.</li><li>Papers I to X are compulsory; Paper XI is one optional subject.</li></ul></div></section>
+<ul><li><b>Two phases (PPSC notice, 4 December 2026):</b> Phase I is the General Knowledge paper, tentatively on Sunday 10 January 2027. Only candidates who pass it are called for the remaining papers in Phase II. <a href="pms-gk.html">See the GK preparation plan</a>.</li><li>Every paper carries 100 marks. Papers VI to X each have 25 marks of MCQs and 75 marks of written questions.</li><li>Papers I to X are compulsory; Paper XI is one optional subject.</li></ul></div></section>
 <section class="band" id="qualify"><div class="wrap prose"><h2>Qualifying marks</h2>
 {tbl(["Requirement", "Passing marks"], [["Mental Ability and Reasoning Test (Paper II)", "33%"], ["Every other paper", "40%"], ["Written aggregate, to be called for interview", "50%"], ["Interview", "50%"]])}
 <p class="note">Wrong MCQ answers carry negative marking (one quarter of a mark for each wrong answer, as stated for the General Knowledge paper). Confirm the rules in the advertisement and on the PPSC website.</p></div></section>
@@ -1602,6 +1610,39 @@ pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <section class="band soft"><div class="wrap"><p class="notice">Source: PPSC Advertisement No. 12/2026 (Combined Competitive Examination 2026, published 8 November 2026) and PPSC's syllabus outlines. Detailed outlines of each paper are on the <a href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener">PPSC website</a>; they are the authority. Applications closed on 30 November 2026.</p></div></section>
 {yt_band()}"""
 write('pms-syllabus.html', page('pms-syllabus.html', 'PMS Syllabus 2026: PPSC CCE New Pattern, 11 Papers Explained | Justujuu', 'PPSC PMS (Combined Competitive Examination 2026) syllabus: all eleven papers including General Knowledge, MART, Pakistan Studies I and II, International Affairs and Economy, qualifying marks and optional subjects.', pms_syl, 'exams'))
+
+# ---------- PMS GK (Phase I, 10 Jan 2027) preparation page ----------
+GKWEEKS = [
+ ('Week 1', '5 to 11 December', '(a) Current Affairs', [sjl(CA, 'Current Affairs topics')] + [f'<a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, [])] + ['<a href="international-events.html">International Events explained</a>'],
+  'Current affairs is the longest section of PPSC's GK outline. Read the notes for each topic, then do the 2026 events and the world issues.'),
+ ('Week 2', '12 to 18 December', '(b) to (e) Sciences and environment', [sjl('Physical Sciences'), sjl('Biological Sciences'), sjl('Environment Studies'), sjl('Food Sciences')] + [f'<a href="{TOPIC[("Geography", t)][1]["path"]}">{e(t)}</a>' for t in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds') if ("Geography", t) in TOPIC],
+  'Universe, natural hazards, energy, the human body, diseases, pollution, climate change, nutrition and food safety.'),
+ ('Week 3', '19 to 25 December', '(f) Computer, (g) Basic Maths, (h) General', [sjl('Computer Science and Information Technology', 'Computer and IT'), sjl('Basic Mathematics'), sjl('General'), sjl('Geography', 'World and Pakistan geography')],
+  'MS Office and IT terms; arithmetic, percentages, ratios and averages (practise with a timer); inventions, scientists and units.'),
+ ('Week 4', '26 December to 1 January', '(i) English, (j) Urdu, (k) Islamic Studies', [sjl('English'), sjl('Urdu'), sjl('Islamic Studies')],
+  'Grammar, idioms, synonyms and antonyms; Urdu usage, idioms and proverbs; the Quran, Hadith, Seerah and Islamic history.'),
+ ('Week 5', '2 to 9 January', 'Past papers and full mocks', ['<a href="past-papers.html#pms">PMS GK past papers 2005 to 2026</a>', '<a href="exams/ppsc-pms-general-knowledge.html">Full 100-MCQ GK mock</a>', '<a href="notes.html">Study notes for revision</a>'],
+  'Attempt a full mock every other day under time. Read the section-wise analysis after each one and revise your two weakest sections from the notes. Keep 9 January light.'),
+]
+gk_rows = ''.join(f'<div class="gkweek"><p class="wk">{w} · {d}</p><h3>{e(t)}</h3><p>{e(tip)}</p><p class="pract"><b>Use:</b> {" · ".join(ls)}</p></div>' for w, d, t, ls, tip in GKWEEKS)
+gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms-syllabus.html">PMS</a> › GK paper</p>
+<h1>PMS GK Paper 2027: Prepare in 5 Weeks, Free</h1><p>PPSC will hold the Combined Competitive Examination 2026 in two phases. Phase I is a 100-MCQ General Knowledge paper, tentatively on <b>Sunday 10 January 2027</b>. Only candidates who pass it are called for the remaining papers.</p>
+<p class="wupd"><span data-countdown="2027-01-10">Coming soon</span> · PPSC public notice, 4 December 2026</p>
+<div class="btns"><a class="btn red" href="exams/ppsc-pms-general-knowledge.html">Take a full GK mock</a><a class="btn ghost" href="#plan">See the 5-week plan</a><a class="btn ghost" href="pms-syllabus.html#gk">GK syllabus</a></div></div></section>
+<section class="band"><div class="wrap"><h2>Why prepare PMS GK on Justujuu</h2><div class="gkwhy light">
+<div><b>Built on PPSC's outline</b><span>Every section (a) to (k) of the GK syllabus, topic by topic, in PPSC's order.</span></div>
+<div><b>Notes first, then MCQs</b><span>Short study notes for each topic, followed by practice MCQs with answers.</span></div>
+<div><b>Up to date</b><span>Pakistan's 2026 current affairs, checked against news reports, and world issues explained in plain words.</span></div>
+<div><b>Real PMS papers</b><span>GK questions from PMS papers 2005 to 2026, to see how PPSC asks.</span></div>
+<div><b>Exam-style mocks</b><span>100 MCQs like the real paper, with a section-wise analysis that shows where to revise.</span></div>
+<div><b>Completely free</b><span>No fees, no sign-up needed to practise; works on your phone.</span></div></div></div></section>
+<section class="band soft" id="plan"><div class="wrap"><h2>Your 5-week plan to 10 January</h2><p class="note">Every day: read the notes for one or two topics (about an hour), then do their MCQs, then a 25-question topic test. Every Sunday: one full 100-MCQ GK mock.</p>{gk_rows}</div></section>
+<section class="band"><div class="wrap prose"><h2>On the day</h2><ul><li>The paper is 100 MCQs. PPSC marks wrong answers negatively (see the advertisement): answer when you can rule out at least two options, and leave blind guesses.</li>
+<li>Go through the paper once answering what you know, then return to the rest.</li><li>Check the date, centre and roll number slip on the <a href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener">PPSC website</a>: the date is tentative.</li></ul></div></section>
+{wa_band("Follow the Justuju WhatsApp channel for PMS updates, the roll number slip notice and daily GK practice.")}
+{yt_band()}"""
+write('pms-gk.html', page('pms-gk.html', 'PMS GK Paper 10 January 2027: 5-Week Preparation Plan, MCQs and Mocks | Justujuu',
+      'PPSC PMS 2026 General Knowledge paper (Phase I) on 10 January 2027: a free 5-week plan following the GK syllabus (a) to (k), with notes, MCQs, 2026 current affairs, past papers and full mocks.', gk_body, 'exams'))
 
 # ---------- International Events corner (source/data/world.json, written by hand from news reports) ----------
 WORLD = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'world.json'), encoding='utf-8'))

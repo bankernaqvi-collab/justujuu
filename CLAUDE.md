@@ -37,6 +37,7 @@ Free MCQ practice site for PMS, PPSC and CSS students in Pakistan. Companion to 
 
 ## Owner's content rules
 - Motto (owner-chosen wording), shown on home hero, YouTube band, footer, About: "A completely free educational and professional resource · تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت". The site is free preparation support (facilitation), not "education"; it will grow beyond PPSC/CSS to GAT, LAT, MDCAT, job and professional tests.
+- PPSC notice 4 Dec 2026: CCE-2026 in two phases; Phase I = 100-MCQ GK paper, tentatively Sunday 10 Jan 2027; only GK passers sit Phase II. Shown on the home PMS banner (kicker with `data-countdown` days-left, "Why prepare PMS GK on Justujuu" boxes `.gkwhy`), the Upcoming card, GK/Economy/Urdu exam pages, pms-syllabus.html and the new `pms-gk.html` (5-week plan GKWEEKS, 5 Dec–9 Jan, footer link). Countdown script is at the end of app.js.
 - Below the Upcoming board the home page has a PMS resources banner (`#pms`, GK mock first): keep it while the PMS written exam is pending.
 - Home page leads with the "Upcoming exams" board: the `UPCOMING` list in build.py. Each card has dated phases; the browser picks the current phase, shows days left and hides finished exams. Add new announcements there (with dates checked on the commission's site) and remove old ones.
 - Do not show MCQ counts on the site (no "300 MCQs", no totals). Official exam formats ("100 MCQs, 90 minutes") are fine.
