@@ -13,6 +13,10 @@ PUB = os.path.join(OUT, 'public')
 DOMAIN = 'https://justujuu.org'
 YT = 'https://www.youtube.com/@justuju601'
 YT_SUB = YT + '?sub_confirmation=1'
+WA = 'https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O'   # owner's WhatsApp channel 'Justuju'
+WA_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>'
+def wa_band(text='New jobs, exam announcements, test dates and results: get them first on the Justuju WhatsApp channel. Free, one tap to follow.'):
+    return f'<section class="band waband"><div class="wrap"><div><h2>Get alerts on WhatsApp</h2><p>{text}</p></div><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justuju on WhatsApp</a></div></section>'
 YT_LIST = 'UU6ErSgx8nAHRRazR9GWM8ww'
 YEAR = '2026'
 e = lambda s: html.escape(str(s), quote=True)
@@ -203,7 +207,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 {body}
 </main>
 <footer class="band"><div class="wrap">
-<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="{WA}" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
 <div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
@@ -223,7 +227,7 @@ def yt_band(compact=False):
     return f'''<section class="band soft"><div class="wrap yt">
 <div><h2>Watch lectures on JUSTUJU <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
 <p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
-<div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Open channel</a></div></div>
+<div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} WhatsApp channel</a></div></div>
 <button type="button" class="ytbox" data-list="{YT_LIST}" aria-label="Play the latest videos from JUSTUJU"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
 </div></section>'''
 
@@ -583,6 +587,7 @@ home = f'''<section class="band hero"><div class="wrap">
 <div class="btns"><a class="btn red" href="#upcoming">See upcoming exams</a><a class="btn ghost" href="mcqs.html">Practise MCQs</a></div><div class="hstats"><div><b>MCQs</b><span>With answers</span></div><div><b>Notes</b><span>Topic by topic</span></div><div><b>Mocks</b><span>With analysis</span></div><div><b>Free</b><span>Always</span></div></div></div>
 {board}
 </div></section>
+{wa_band()}
 <section class="band pmsband" id="pms"><div class="wrap"><p class="kicker">PPSC PMS 2026 · exam date awaited</p><h2>Applications have closed. Now prepare for PMS here, free.</h2>
 <p class="note">Everything for the PMS written exam in one place (<a href="pms-syllabus.html" style="color:#fff">see the new 11-paper syllabus</a>). Start with General Knowledge: every section has study notes, topic MCQs and a full mock test with a section-wise analysis.</p>
 <div class="grid pmsgrid">
@@ -716,6 +721,7 @@ for ex in EXAMS:
 <section class="band"><div class="wrap"><div class="facts">{facts}</div></div></section>"""
     body += f"""<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/exam-{ex["slug"]}.json" data-title="{e(ex["short"])}: mock test" data-subject="{e(ex["short"])} mock" data-path="exams/{ex["slug"]}.html" data-ur="{1 if ex.get("ur") else 0}"></div></div></section>
 <section class="band" id="syllabus"><div class="wrap"><h2>Syllabus and where to practise</h2><p class="note">{e(ex["note"])} Tap a topic to practise its MCQs or read its notes.</p>{areas}</div></section>
+{wa_band("New jobs and tests like this one are announced every week. Follow the Justuju WhatsApp channel to hear about them first, with links to free practice here.")}
 {yt_band()}"""
     write(f'exams/{ex["slug"]}.html', page(f'exams/{ex["slug"]}.html', f'{ex["title"]}: Syllabus, MCQs and Mock Test | Justujuu',
           f'{ex["title"]}: syllabus, key facts and a free {ex["full"]}-question mock test with topic-wise analysis, plus MCQs and study notes for every part of the syllabus.', body, 'exams', urdu=bool(ex.get('ur'))))
@@ -745,7 +751,7 @@ ex = [
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
     f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
-exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, subscribe to our YouTube channel.</p><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a>
+exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justuju on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
 write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
   '<section class="band pagehead"><div class="wrap"><h1>Exams and opportunities</h1><p>Announced posts whose syllabus is covered on this site, each with its own mock test. Below them, short guides to the main competitive exams.</p></div></section>'
@@ -1599,6 +1605,7 @@ w_hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a
 {w_secs}
 <section class="band"><div class="wrap"><h2>Practise current affairs</h2><div class="btns">{sjl('Current Affairs', 'Current Affairs MCQs')}{sjl('International Organizations', 'International Organizations MCQs')}{sjl('Environment Studies', 'Environment MCQs')}</div>
 <p class="notice" style="margin-top:16px">Summaries are written by Justujuu in our own words from international and Pakistani news reports, which are listed on each page. News changes quickly: check the date on each item.</p></div></section>
+{wa_band("Follow the Justuju WhatsApp channel for world news updates, new jobs and exam announcements.")}
 {yt_band()}"""
 w_hub = w_hub.replace('<a href="mcqs/', '<a class="btn ghost" href="mcqs/')
 write('international-events.html', page('international-events.html', 'International Events: World News Explained for CSS and PMS | Justujuu',
@@ -1616,6 +1623,7 @@ for it in WORLD['items']:
 <h3>Sources</h3><ul class="wsrc">{"".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(n)}</a></li>' for n, u in it["sources"])}</ul>
 <p class="note">Written by Justujuu in our own words from the reports above.</p></div></section>
 <section class="band soft"><div class="wrap"><h2>More international events</h2><div class="grid">{"".join(w_card(x, "../") for x in others[:6])}</div><div class="btns" style="margin-top:14px"><a class="btn" href="../international-events.html">All international events</a></div></div></section>
+{wa_band("Follow the Justuju WhatsApp channel for world news updates, new jobs and exam announcements.")}
 {yt_band()}"""
     write(f'world/{it["slug"]}.html', page(f'world/{it["slug"]}.html', f'{it["title"]}: Latest News and Summary | Justujuu International Events', it['summary'][:155], body, 'world'))
 

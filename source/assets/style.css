@@ -398,3 +398,8 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 @media(min-width:721px) and (max-width:1500px){.nav a{padding:10px 8px;font-size:14.5px}.nav{gap:2px}}
 @media(max-width:600px){.wnews b{display:block;min-width:0}}
 .brand{flex:none}
+.waband{background:#e7f8ee;border-top:1px solid #bfe9cf;border-bottom:1px solid #bfe9cf}
+.waband .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.waband h2{margin:0 0 6px;color:#0b5e33}.waband p{margin:0;color:#21462f;max-width:62ch}
+.btn.wabtn{background:#25d366;color:#08311a;border-color:#25d366;display:inline-flex;align-items:center;gap:8px;font-weight:700}
+.btn.wabtn:hover{background:#1ebe5b;border-color:#1ebe5b}
