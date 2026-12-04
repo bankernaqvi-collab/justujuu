@@ -152,7 +152,7 @@ const goLogin = () => { SS.set('jj_return', location.href); location.href = ROOT
         left.textContent = days <= 0 ? 'Last day today' : days === 1 ? '1 day left' : `${days} days ${/starts|from/i.test(cur.m) ? 'to go' : 'left'}`;
         left.hidden = false;
       }
-      cards.push({c, k: open ? cur.t : 9e15});
+      cards.push({c, k: c.dataset.pin ? -1 : open ? cur.t : 9e15});
     });
     const note = $('.board-note', board);
     cards.sort((a, b) => a.k - b.k).forEach(({c}) => board.insertBefore(c, note));

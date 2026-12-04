@@ -177,7 +177,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
         cur = ' aria-current="page"' if key == active else ''
         tgt = ' target="_blank" rel="noopener"' if ext else ''
         return f'<a href="{href}"{cur}{tgt}>{label}</a>'
-    navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
+    navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
                     nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'law-gat.html', 'LAW-GAT', 'gat'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'search.html', 'Search', 'search'), nav(root + 'feedback.html', 'Feedback', 'feedback'),
                     nav(YT, 'YouTube', 'yt', True)])
     eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
@@ -590,20 +590,16 @@ def up_card(u):
     ph = '|'.join(f'{d}~{m}' for d, m in u['phases'])
     first = u['phases'][0][1]
     links = ''.join(f'<a class="btn{" red" if i == 0 else " ghost"}" href="{h}">{e(l)}</a>' for i, (h, l) in enumerate(u['links']))
-    return (f'<article class="up" data-phases="{e(ph)}"><div class="up-top"><span class="org">{e(u["org"])}</span><span class="left" hidden></span></div>'
+    return (f'<article class="up{" pin" if u.get("pin") else ""}" data-phases="{e(ph)}"{" data-pin=\"1\"" if u.get("pin") else ""}><div class="up-top"><span class="org">{e(u["org"])}</span><span class="left" hidden></span></div>'
             f'<h3>{e(u["title"])}</h3><p class="up-sub">{e(u["sub"])}</p><p class="up-when">{e(first)}</p><div class="btns">{links}</div></article>')
+for _u in UPCOMING:
+    if _u['org'] == 'PPSC' and _u['title'].startswith('PMS'): _u['pin'] = True   # owner: PMS always first
+UPCOMING.sort(key=lambda u: 0 if u.get('pin') else 1)
 board = f'<div class="board" id="upcoming"><div class="board-head"><h2>Upcoming exams</h2><a href="exams.html">All exams ›</a></div>{"".join(up_card(u) for u in UPCOMING)}<p class="board-note">Dates from official announcements. Always confirm on the commission\'s website.</p></div>'
 
-home = f'''<section class="band hero"><div class="wrap">
-<div><p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p>
-<h1>Exams are coming. Start preparing today.</h1>
-<p class="lead">MCQs, study notes, past papers and mock tests for PMS, CSS and PPSC exams, each test ending with a topic-wise analysis. No fees, ever.</p>
-<div class="btns"><a class="btn red" href="#upcoming">See upcoming exams</a><a class="btn ghost" href="mcqs.html">Practise MCQs</a></div><div class="hstats"><div><b>MCQs</b><span>With answers</span></div><div><b>Notes</b><span>Topic by topic</span></div><div><b>Mocks</b><span>With analysis</span></div><div><b>Free</b><span>Always</span></div></div></div>
-{board}
-</div></section>
-{wa_band()}
-<section class="band pmsband" id="pms"><div class="wrap"><p class="kicker">PMS GK paper · Sunday 10 January 2027 · <span data-countdown="2027-01-10">soon</span></p><h2>PMS starts with General Knowledge. Pass it to reach the other papers.</h2>
+home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="kicker">PMS GK paper · Sunday 10 January 2027 · <span data-countdown="2027-01-10">soon</span></p><h2>PMS starts with General Knowledge. Pass it to reach the other papers.</h2>
 <p class="note">PPSC's notice of 4 December: Phase I is a 100-MCQ General Knowledge paper, tentatively on 10 January 2027; only those who pass it sit Phase II (<a href="pms-syllabus.html" style="color:#fff">the other 10 papers</a>). Justujuu covers PPSC's GK outline section by section, free.</p>
+<div class="btns" style="margin:6px 0 18px"><a class="btn red" href="pms-gk.html">See the 5-week plan to 10 January</a><a class="btn ghost" href="exams/ppsc-pms-general-knowledge.html" style="color:#fff;border-color:#fff">Take a GK mock now</a></div>
 <div class="gkwhy">
 <div><b>Follows PPSC's outline</b><span>Sections (a) to (k), topic by topic</span></div>
 <div><b>Notes + MCQs</b><span>Study notes and practice MCQs for every topic</span></div>
@@ -611,7 +607,6 @@ home = f'''<section class="band hero"><div class="wrap">
 <div><b>Real past papers</b><span>PMS GK questions from 2005 to 2026</span></div>
 <div><b>Full 100-MCQ mocks</b><span>Each ends with a section-wise analysis</span></div>
 </div>
-<div class="btns" style="margin:6px 0 18px"><a class="btn red" href="pms-gk.html">See the 5-week plan to 10 January</a><a class="btn ghost" href="exams/ppsc-pms-general-knowledge.html" style="color:#fff;border-color:#fff">Take a GK mock now</a></div>
 <div class="grid pmsgrid">
 <a class="card pmsmain" href="exams/ppsc-pms-general-knowledge.html"><h3>General Knowledge mock test</h3><p>100 MCQs across all sections (a) to (k): current affairs, sciences, computer, maths, English, Urdu and Islamic Studies.</p><span class="go">Start the GK mock ›</span></a>
 <a class="card" href="notes.html"><h3>GK study notes</h3><p>Fact-packed notes for every General Knowledge topic.</p></a>
@@ -620,6 +615,14 @@ home = f'''<section class="band hero"><div class="wrap">
 <a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and a mock test.</p></a>
 <a class="card" href="pms-syllabus.html"><h3>Full PMS syllabus</h3><p>All 11 papers of the new pattern, and where to prepare each one.</p></a>
 </div></div></section>
+<section class="band hero"><div class="wrap">
+<div><p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p>
+<h1>Exams are coming. Start preparing today.</h1>
+<p class="lead">MCQs, study notes, past papers and mock tests for PMS, CSS and PPSC exams, each test ending with a topic-wise analysis. No fees, ever.</p>
+<div class="btns"><a class="btn red" href="#upcoming">See upcoming exams</a><a class="btn ghost" href="mcqs.html">Practise MCQs</a></div><div class="hstats"><div><b>MCQs</b><span>With answers</span></div><div><b>Notes</b><span>Topic by topic</span></div><div><b>Mocks</b><span>With analysis</span></div><div><b>Free</b><span>Always</span></div></div></div>
+{board}
+</div></section>
+{wa_band()}
 <section class="band worldband"><div class="wrap"><h2>International Events</h2><p class="note">The world news that matters for your exam, explained in plain words: the Iran war and the Strait of Hormuz, Russia–Ukraine, the Houthis and the Red Sea, Gaza, Pakistan–Afghanistan, Pakistan–India, the IMF, COP31 and smog.</p><div class="btns"><a class="btn red" href="international-events.html">Read the latest</a></div></div></section>
 <section class="band gatband scband"><div class="wrap"><h2>New: Supreme Court jobs preparation</h2><p class="note">32 posts through ETC, last date 10 December 2026. Free notes, practice MCQs and a mock test for each post: Judicial Assistant (all eleven law subjects), Lower Division Clerk (office procedure), Protocol Assistant (protocol, business communication, security) and Caretaker.</p><div class="btns"><a class="btn red" href="supreme-court.html">Start preparing</a><a class="btn ghost" href="exams/supreme-court-judicial-assistant-2026.html#tentative">Tentative syllabus</a></div></div></section>
 <section class="band gatband"><div class="wrap"><h2>New: LAW-GAT preparation</h2><p class="note">For law graduates: notes on the full HEC syllabus, practice MCQs with legal references, past LAW-GAT questions and a full mock test. Next test: Sunday 20 December 2026.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="exams/hec-law-gat.html">Mock test</a><a class="btn ghost" href="lat.html">LAT (LLB admission)</a></div></div></section>
@@ -1642,7 +1645,7 @@ gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 {wa_band("Follow the Justuju WhatsApp channel for PMS updates, the roll number slip notice and daily GK practice.")}
 {yt_band()}"""
 write('pms-gk.html', page('pms-gk.html', 'PMS GK Paper 10 January 2027: 5-Week Preparation Plan, MCQs and Mocks | Justujuu',
-      'PPSC PMS 2026 General Knowledge paper (Phase I) on 10 January 2027: a free 5-week plan following the GK syllabus (a) to (k), with notes, MCQs, 2026 current affairs, past papers and full mocks.', gk_body, 'exams'))
+      'PPSC PMS 2026 General Knowledge paper (Phase I) on 10 January 2027: a free 5-week plan following the GK syllabus (a) to (k), with notes, MCQs, 2026 current affairs, past papers and full mocks.', gk_body, 'pmsgk'))
 
 # ---------- International Events corner (source/data/world.json, written by hand from news reports) ----------
 WORLD = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'world.json'), encoding='utf-8'))
