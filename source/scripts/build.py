@@ -23,6 +23,15 @@ e = lambda s: html.escape(str(s), quote=True)
 
 data = json.load(open(SRC_JSON, encoding='utf-8'))
 NOTES = json.load(open(NOTES_JSON, encoding='utf-8'))
+# Owner's Dec 2026 banks (parse_gk2026.py): Geography topics + Pakistan Current Affairs 2026 topics (fact-checked), no notes pages
+GK26 = os.path.join(os.path.dirname(SRC_JSON), 'gk2026.json')
+GK26_TOPICS = {}
+if os.path.exists(GK26):
+    for _sn, _tps in json.load(open(GK26, encoding='utf-8')).items():
+        _sj = next(x for x in data if x['name'] == _sn)
+        _new = [{'name': t['name'], 'qs': t['qs'], 'xl': True, **({'notice': t['notice']} if t.get('notice') else {})} for t in _tps]
+        _sj['topics'] = (_new + _sj['topics']) if _sn == 'Current Affairs' else (_sj['topics'] + _new)
+        GK26_TOPICS[_sn] = [t['name'] for t in _tps]
 
 # ---------- LAW-GAT (HEC Law Graduate Assessment Test) ----------
 GAT = json.load(open(sys.argv[8], encoding='utf-8')) if len(sys.argv) > 8 else None
@@ -256,7 +265,7 @@ EXAMS = [
   'full': 100, 'mins': 90,
   'areas': [('General Knowledge', 10, every('General')),
             ('Pakistan Studies', 10, every('Pakistan Studies') + [(CA, t) for t in ('Political Issues', 'Economic Issues', 'Social Issues', 'Regional Disparities', 'Water Scarcity')]),
-            ('Current Affairs', 10, [(CA, t) for t in docs(CA) if t not in ('Political Issues', 'Economic Issues', 'Social Issues', 'Regional Disparities', 'Water Scarcity')] + [(CA, 'Mixed Current Affairs')]),
+            ('Current Affairs', 10, [(CA, t) for t in docs(CA) if t not in ('Political Issues', 'Economic Issues', 'Social Issues', 'Regional Disparities', 'Water Scarcity')] + [(CA, 'Mixed Current Affairs')] + [(CA, t) for t in GK26_TOPICS.get(CA, [])]),
             ('Islamic Studies', 10, every('Islamic Studies')),
             ('Geography', 10, every('Geography') + [(PS, 'Solar System, Galaxies and the Universe'), (PS, 'Natural Hazards, Disasters and Disaster Risk Management'), (PS, 'Minerals and Their Mining'), (ES, 'Ecosystem, Biodiversity, Climate Change, Water Cycle, Biosphere and Rock Types')]),
             ('Basic Mathematics', 10, every('Basic Mathematics')),
@@ -294,6 +303,11 @@ pms_secs = ['Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Envi
 counts = [len(docs(x)) for x in pms_secs]; tot = sum(counts)
 alloc = [max(2, round(100 * c / tot)) for c in counts]; alloc[0] += 100 - sum(alloc)
 EXAMS[2]['areas'] = [(f"({'abcdefghijk'[i]}) {n if n != CS else 'Computer Science and IT'}", alloc[i], [(n, t) for t in docs(n)]) for i, n in enumerate(pms_secs)]
+_G26 = GK26_TOPICS.get('Geography', [])
+_EXTRA = {0: [(CA, t) for t in GK26_TOPICS.get('Current Affairs', [])],
+          1: [('Geography', t) for t in _G26 if t in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds')],
+          7: [('Geography', t) for t in _G26 if t not in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds')]}
+EXAMS[2]['areas'] = [(n, k, src + _EXTRA.get(i, [])) for i, (n, k, src) in enumerate(EXAMS[2]['areas'])]
 # PMS compulsory papers added by PPSC's revised pattern: Pakistan Economy and Development, and Urdu.
 PMS_FACTS = [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'),
              ('Written exam', 'Date to be announced by PPSC'), ('Applications', 'Closed on 30 November 2026')]
@@ -476,7 +490,7 @@ EXAMS.append(
             ('IT: security, AI and new technology', 6, [(CS, 'Information Security and Privacy'), (CS, 'Artificial Intelligence'), (CS, 'Latest Developments in Computer Science and IT, 2024–26')]),
             ('Computer knowledge: MS Word, Excel and PowerPoint', 12, [(CS, 'Data Processing; MS Word, MS Excel and MS PowerPoint')]),
             ('Computer knowledge: MS Office, internet and email', 8, [S('MS Office, Internet and Email')] if SCP else [(CS, 'Basic Computer Studies')]),
-            ('General knowledge: current affairs', 5, [('Current Affairs', 'Evolving Situation in Pakistan and the World, and Important Events (2025–26)'), ('Current Affairs', 'Mixed Current Affairs')]),
+            ('General knowledge: current affairs', 5, [('Current Affairs', 'Evolving Situation in Pakistan and the World, and Important Events (2025–26)'), ('Current Affairs', 'Mixed Current Affairs')] + [('Current Affairs', t) for t in GK26_TOPICS.get('Current Affairs', [])]),
             ('General knowledge: Pakistan affairs', 5, [('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah')])],
   'note': 'The typing test (10%) and the essay (20%) are separate: practise them with the typing speed test and the Essay examiner.'})
 
@@ -1567,6 +1581,7 @@ PMS_GK = [('a', 'Current Affairs', 'Pakistan\'s economic, social and political i
 PMS_OPT = ['Agriculture', 'Arabic', 'Botany', 'Business Administration', 'Chemistry', 'Commerce', 'Computer Science', 'Economics', 'Education', 'Engineering (Food, Dairy and Agricultural Engineering Management, or Engineering Fundamentals and Management)',
            'English Literature', 'Geography', 'Geology', 'History', '<a href="law.html">Law</a>', 'Mass Communication', 'Mathematics', 'Persian', 'Philosophy', 'Physics', 'Political Science', 'Psychology',
            'Public Administration', 'Punjabi', 'Social Work', 'Sociology', 'Statistics', 'Urdu', 'Veterinary Science', 'Zoology']
+CA26_LINKS = ''.join(f' · <a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, []))
 pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › PMS syllabus</p>
 <h1>PMS Syllabus 2026: PPSC Combined Competitive Examination</h1><p>The new PPSC pattern: eleven papers of 100 marks each, with what each paper covers and where to prepare it on Justujuu.</p>
 <div class="btns"><a class="btn red" href="exams/ppsc-pms-general-knowledge.html">Start with the GK mock</a><a class="btn ghost" href="#gk">GK syllabus</a><a class="btn ghost" href="past-papers.html#pms">PMS past papers</a></div></div></section>
@@ -1581,7 +1596,7 @@ pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 {tbl(["Requirement", "Passing marks"], [["Mental Ability and Reasoning Test (Paper II)", "33%"], ["Every other paper", "40%"], ["Written aggregate, to be called for interview", "50%"], ["Interview", "50%"]])}
 <p class="note">Wrong MCQ answers carry negative marking (one quarter of a mark for each wrong answer, as stated for the General Knowledge paper). Confirm the rules in the advertisement and on the PPSC website.</p></div></section>
 <section class="band soft" id="gk"><div class="wrap prose" style="max-width:1000px"><h2>Paper I: General Knowledge syllabus</h2><p>PPSC's outline has eleven sections. Every section has topic MCQs and study notes here, and the <a href="exams/ppsc-pms-general-knowledge.html">GK mock test</a> covers all of them with a section-wise analysis.</p>
-{"".join(f'<h3>({k}) {e(n)}</h3><p>{e(d)}</p><p class="pract"><b>Practise:</b> {links(*[sjl(x) for x in xs])}</p>' for k, n, d, xs in PMS_GK)}
+{"".join(f'<h3>({k}) {e(n)}</h3><p>{e(d)}</p><p class="pract"><b>Practise:</b> {links(*[sjl(x) for x in xs])}{CA26_LINKS if k == 'a' else ''}</p>' for k, n, d, xs in PMS_GK)}
 <p class="note">PPSC says these topics are a guide only; questions may come from related areas.</p></div></section>
 <section class="band" id="optional"><div class="wrap prose"><h2>Paper XI: optional subjects (choose one)</h2>{ol(PMS_OPT, 'cols')}</div></section>
 <section class="band soft"><div class="wrap"><p class="notice">Source: PPSC Advertisement No. 12/2026 (Combined Competitive Examination 2026, published 8 November 2026) and PPSC's syllabus outlines. Detailed outlines of each paper are on the <a href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener">PPSC website</a>; they are the authority. Applications closed on 30 November 2026.</p></div></section>
@@ -1603,7 +1618,7 @@ w_hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a
 <p class="wupd">Last updated: {wdate(WORLD["updated"])}</p>
 <div class="chips" style="margin-top:10px">{''.join(f'<a href="#{slugify(c)}">{W_ICON.get(c, "")} {e(c)}</a>' for c in WORLD['cats'])}</div></div></section>
 {w_secs}
-<section class="band"><div class="wrap"><h2>Practise current affairs</h2><div class="btns">{sjl('Current Affairs', 'Current Affairs MCQs')}{sjl('International Organizations', 'International Organizations MCQs')}{sjl('Environment Studies', 'Environment MCQs')}</div>
+<section class="band"><div class="wrap"><h2>Practise current affairs</h2><p class="note">Pakistan's 2026 events as MCQs:</p><div class="chips" style="margin-bottom:14px">{''.join(f'<a href="{TOPIC[(CA, t)][1]["path"]}">{e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, []))}</div><div class="btns">{sjl('Current Affairs', 'Current Affairs MCQs')}{sjl('International Organizations', 'International Organizations MCQs')}{sjl('Environment Studies', 'Environment MCQs')}</div>
 <p class="notice" style="margin-top:16px">Summaries are written by Justujuu in our own words from international and Pakistani news reports, which are listed on each page. News changes quickly: check the date on each item.</p></div></section>
 {wa_band("Follow the Justuju WhatsApp channel for world news updates, new jobs and exam announcements.")}
 {yt_band()}"""
