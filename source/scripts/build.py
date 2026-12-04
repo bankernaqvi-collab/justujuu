@@ -165,7 +165,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
         tgt = ' target="_blank" rel="noopener"' if ext else ''
         return f'<a href="{href}"{cur}{tgt}>{label}</a>'
     navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
-                    nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'law-gat.html', 'LAW-GAT', 'gat'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'search.html', 'Search', 'search'), nav(root + 'feedback.html', 'Feedback', 'feedback'),
+                    nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'law-gat.html', 'LAW-GAT', 'gat'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'search.html', 'Search', 'search'), nav(root + 'feedback.html', 'Feedback', 'feedback'),
                     nav(YT, 'YouTube', 'yt', True)])
     eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
     foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:6])
@@ -206,7 +206,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
-<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>{eng_js}
@@ -519,11 +519,11 @@ for i in range(20):
     filled = i < 14
     rows += f'<div class="row"><i>{i+1}</i>' + ''.join(
         f'<span class="bub{" f" if filled and j == a else ""}" style="--d:{i}">{"ABCD"[j]}</span>' for j in range(4)) + '</div>'
-sheet = f'''<div class="sheet" role="img" aria-label="An answer sheet: {len(data)} subjects, {NTOP} topics, {NOTE_COUNT} study notes, free for everyone">
-<div class="sheet-head"><div class="box"><span>Subjects</span><b>{len(data)}</b></div><div class="box"><span>Topics</span><b>{NTOP}</b></div><div class="box"><span>Study notes</span><b>{NOTE_COUNT}</b></div><div class="box"><span>Fee</span><b>Free</b></div></div>
+sheet = f'''<div class="sheet" role="img" aria-label="An answer sheet: practice MCQs, study notes and mock tests, free for everyone">
+<div class="sheet-head"><div class="box"><span>Practice</span><b>MCQs</b></div><div class="box"><span>Study</span><b>Notes</b></div><div class="box"><span>Mock</span><b>Tests</b></div><div class="box"><span>Fee</span><b>Free</b></div></div>
 <div class="rows">{rows}</div></div>'''
 
-cards = ''.join(f'''<a class="card" href="mcqs/{s["slug"]}.html"><span class="count">{len(s["topics"])} topic{"s" if len(s["topics"])>1 else ""}</span><h3>{e(s["name"])}</h3><p>{e("; ".join(t["name"] for t in s["topics"][:3]))}{"…" if len(s["topics"])>3 else ""}</p></a>''' for s in data)
+cards = ''.join(f'''<a class="card" href="mcqs/{s["slug"]}.html"><h3>{e(s["name"])}</h3><p>{e("; ".join(t["name"] for t in s["topics"][:3]))}{"…" if len(s["topics"])>3 else ""}</p></a>''' for s in data)
 
 def exam_card(ex, root=''):
     b = f'<span class="badge{"" if ex["closing"] else " ok"}">{e(ex["badge"])}</span>'
@@ -580,7 +580,7 @@ home = f'''<section class="band hero"><div class="wrap">
 <div><p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p>
 <h1>Exams are coming. Start preparing today.</h1>
 <p class="lead">MCQs, study notes, past papers and mock tests for PMS, CSS and PPSC exams, each test ending with a topic-wise analysis. No fees, ever.</p>
-<div class="btns"><a class="btn red" href="#upcoming">See upcoming exams</a><a class="btn ghost" href="mcqs.html">Practise MCQs</a></div><div class="hstats"><div><b>{len(data)}</b><span>Subjects</span></div><div><b>{NTOP}</b><span>Topics</span></div><div><b>{NOTE_COUNT}</b><span>Study notes</span></div><div><b>Free</b><span>Always</span></div></div></div>
+<div class="btns"><a class="btn red" href="#upcoming">See upcoming exams</a><a class="btn ghost" href="mcqs.html">Practise MCQs</a></div><div class="hstats"><div><b>MCQs</b><span>With answers</span></div><div><b>Notes</b><span>Topic by topic</span></div><div><b>Mocks</b><span>With analysis</span></div><div><b>Free</b><span>Always</span></div></div></div>
 {board}
 </div></section>
 <section class="band pmsband" id="pms"><div class="wrap"><p class="kicker">PPSC PMS 2026 · exam date awaited</p><h2>Applications have closed. Now prepare for PMS here, free.</h2>
@@ -593,6 +593,7 @@ home = f'''<section class="band hero"><div class="wrap">
 <a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and a mock test.</p></a>
 <a class="card" href="pms-syllabus.html"><h3>Full PMS syllabus</h3><p>All 11 papers of the new pattern, and where to prepare each one.</p></a>
 </div></div></section>
+<section class="band worldband"><div class="wrap"><h2>International Events</h2><p class="note">The world news that matters for your exam, explained in plain words: the Iran war and the Strait of Hormuz, Russia–Ukraine, the Houthis and the Red Sea, Gaza, Pakistan–Afghanistan, Pakistan–India, the IMF, COP31 and smog.</p><div class="btns"><a class="btn red" href="international-events.html">Read the latest</a></div></div></section>
 <section class="band gatband scband"><div class="wrap"><h2>New: Supreme Court jobs preparation</h2><p class="note">32 posts through ETC, last date 10 December 2026. Free notes, practice MCQs and a mock test for each post: Judicial Assistant (all eleven law subjects), Lower Division Clerk (office procedure), Protocol Assistant (protocol, business communication, security) and Caretaker.</p><div class="btns"><a class="btn red" href="supreme-court.html">Start preparing</a><a class="btn ghost" href="exams/supreme-court-judicial-assistant-2026.html#tentative">Tentative syllabus</a></div></div></section>
 <section class="band gatband"><div class="wrap"><h2>New: LAW-GAT preparation</h2><p class="note">For law graduates: notes on the full HEC syllabus, practice MCQs with legal references, past LAW-GAT questions and a full mock test. Next test: Sunday 20 December 2026.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="exams/hec-law-gat.html">Mock test</a><a class="btn ghost" href="lat.html">LAT (LLB admission)</a></div></div></section>
 <section class="band soft"><div class="wrap"><h2>New: CSS English preparation</h2><p class="note">Study notes for the English Essay and Precis &amp; Composition papers, exercises you can check on the spot, mock papers, and a personal progress report that shows your weak areas. Register free and start.</p><div class="btns"><a class="btn red" href="english.html">Start CSS English</a><a class="btn ghost" href="english/my-progress.html">My English progress</a></div></div></section>
@@ -617,8 +618,8 @@ write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CS
 allb = ''.join(f'''<section class="band{" soft" if i % 2 else ""}"><div class="wrap"><h2><a href="mcqs/{s["slug"]}.html" style="color:inherit;text-decoration:none">{e(s["name"])}</a></h2>
 {"".join(f'<div class="topic"><a class="t" href="mcqs/{s["slug"]}/{t["slug"]}.html">{e(t["name"])}</a></div>' for t in s["topics"])}</div></section>''' for i, s in enumerate(data))
 write('mcqs.html', page('mcqs.html', 'All MCQs by Subject and Topic | Justujuu',
-      f'Browse free MCQs with answers in {len(data)} subjects and {NTOP} topics for PPSC, PMS and CSS preparation.',
-      f'<section class="band pagehead"><div class="wrap"><h1>All MCQs</h1><p>Free MCQs with answers in {len(data)} subjects and {NTOP} topics. Pick a topic to practise or take a test.</p></div></section>' + allb, 'mcqs'))
+      'Browse free MCQs with answers, subject by subject and topic by topic, for PPSC, PMS and CSS preparation.',
+      f'<section class="band pagehead"><div class="wrap"><h1>All MCQs</h1><p>Free MCQs with answers, subject by subject. Pick a topic to practise or take a test.</p></div></section>' + allb, 'mcqs'))
 
 # ---------- subject + topic pages ----------
 def notes_btn(t, rel, cls='btn ghost'):
@@ -1458,7 +1459,7 @@ CSS_COMP = [
    "<b>Pakistan's domestic affairs (20):</b> political, economic and social.",
    "<b>Pakistan's external affairs (40):</b> relations with neighbours (India, China, Afghanistan, Russia), the Muslim world (Iran, Saudi Arabia, Indonesia, Turkey) and the United States; the UN, SAARC, ECO, OIC, WTO and GCC.",
    '<b>Global issues (40):</b> international security and political economy, human rights, climate and environment, population, terrorism, energy politics, nuclear proliferation and South Asian nuclear politics, world trade, the Indian Ocean and Pacific, development goals, globalisation, the Middle East, Kashmir and Palestine.'],
-  links(sjl('Current Affairs'), sjl('International Organizations'))),
+  links(sjl('Current Affairs'), sjl('International Organizations'), '<a href="international-events.html">International Events</a>')),
  ('pa', 'Pakistan Affairs (100 marks)', [
    'Ideology of Pakistan: its background, Muslim rule and decline, the reform movements (Sirhindi, Shah Waliullah, Sayyid Ahmad Shaheed, Aligarh, Deoband, Nadwah and others) and the ideology in the words of Iqbal and Jinnah.',
    'Land and people: geography, society, natural resources, agriculture, industry and education.',
@@ -1542,7 +1543,7 @@ PMS_PAPERS = [
  ('VI', 'Islamic Studies (Ethics for non-Muslim candidates)', '25 MCQs + 75 subjective', sjl('Islamic Studies', 'Islamic Studies MCQs and notes')),
  ('VII', 'Pakistan Studies-I: history of Pakistan before and after independence', '25 MCQs + 75 subjective', sjl('Pakistan Studies', 'Pakistan Studies and the four leaders')),
  ('VIII', 'Pakistan Studies-II: geography, society, culture, institutions and governance', '25 MCQs + 75 subjective', links(sjl('Geography'), sjl('Constitutional Law'), sjl('Pakistan Studies'))),
- ('IX', 'International Affairs', '25 MCQs + 75 subjective', links(sjl('Current Affairs'), sjl('International Organizations'))),
+ ('IX', 'International Affairs', '25 MCQs + 75 subjective', links(sjl('Current Affairs'), sjl('International Organizations'), '<a href="international-events.html">International Events</a>')),
  ('X', 'Economy and Development', '25 MCQs + 75 subjective', '<a href="exams/ppsc-pms-pakistan-economy-and-development.html">Economy mock test</a> · ' + sjl('Pakistan Economy and Development', 'notes and MCQs')),
  ('XI', 'One optional subject (from the list below)', 'Subjective', '<a href="law.html">Law</a> and more as they are added'),
 ]
@@ -1580,6 +1581,43 @@ pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <section class="band soft"><div class="wrap"><p class="notice">Source: PPSC Advertisement No. 12/2026 (Combined Competitive Examination 2026, published 8 November 2026) and PPSC's syllabus outlines. Detailed outlines of each paper are on the <a href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener">PPSC website</a>; they are the authority. Applications closed on 30 November 2026.</p></div></section>
 {yt_band()}"""
 write('pms-syllabus.html', page('pms-syllabus.html', 'PMS Syllabus 2026: PPSC CCE New Pattern, 11 Papers Explained | Justujuu', 'PPSC PMS (Combined Competitive Examination 2026) syllabus: all eleven papers including General Knowledge, MART, Pakistan Studies I and II, International Affairs and Economy, qualifying marks and optional subjects.', pms_syl, 'exams'))
+
+# ---------- International Events corner (source/data/world.json, written by hand from news reports) ----------
+WORLD = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'world.json'), encoding='utf-8'))
+def wdate(d):
+    import datetime as _dt
+    x = _dt.date.fromisoformat(d); return f'{x.day} {x.strftime("%B %Y")}'
+W_ICON = {'Middle East': '🕌', 'Europe': '🌍', 'Pakistan': '🇵🇰', 'Environment': '🌱'}
+def w_card(it, root=''):
+    return f'<a class="card wcard" href="{root}world/{it["slug"]}.html"><span class="wcat">{e(it["cat"])} · {wdate(it["date"])}</span><h3>{e(it["title"])}</h3><p>{e(it["summary"].split(". ")[0].rstrip("."))}.</p></a>'
+w_secs = ''.join(f'<section class="band{" soft" if k % 2 else ""}" id="{slugify(c)}"><div class="wrap"><h2>{W_ICON.get(c, "")} {e(c)}</h2><div class="grid">{"".join(w_card(it) for it in WORLD["items"] if it["cat"] == c)}</div></div></section>'
+                 for k, c in enumerate(WORLD['cats']))
+w_hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › International Events</p>
+<h1>International Events</h1><p>The big world issues in the news, explained in plain words: what happened, the background, why it matters for Pakistan and the key terms to remember for PMS, CSS and other tests.</p>
+<p class="wupd">Last updated: {wdate(WORLD["updated"])}</p>
+<div class="chips" style="margin-top:10px">{''.join(f'<a href="#{slugify(c)}">{W_ICON.get(c, "")} {e(c)}</a>' for c in WORLD['cats'])}</div></div></section>
+{w_secs}
+<section class="band"><div class="wrap"><h2>Practise current affairs</h2><div class="btns">{sjl('Current Affairs', 'Current Affairs MCQs')}{sjl('International Organizations', 'International Organizations MCQs')}{sjl('Environment Studies', 'Environment MCQs')}</div>
+<p class="notice" style="margin-top:16px">Summaries are written by Justujuu in our own words from international and Pakistani news reports, which are listed on each page. News changes quickly: check the date on each item.</p></div></section>
+{yt_band()}"""
+w_hub = w_hub.replace('<a href="mcqs/', '<a class="btn ghost" href="mcqs/')
+write('international-events.html', page('international-events.html', 'International Events: World News Explained for CSS and PMS | Justujuu',
+      'Latest international events explained in plain words: the Iran war and Strait of Hormuz, Russia-Ukraine, the Houthis and Red Sea, Gaza, Pakistan-Afghanistan, Pakistan-India, IMF, COP31 and smog.', w_hub, 'world'))
+for it in WORLD['items']:
+    others = [x for x in WORLD['items'] if x['slug'] != it['slug']]
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../international-events.html">International Events</a> › {e(it["cat"])}</p>
+<h1>{e(it["title"])}</h1><p class="wupd">{e(it["cat"])} · updated {wdate(it["date"])}</p></div></section>
+<section class="band"><div class="wrap prose" style="max-width:900px">
+<div class="wsum"><h2>In short</h2><p>{e(it["summary"])}</p></div>
+<h2>Latest news</h2><ul class="wnews">{"".join(f'<li><b>{e(d)}</b> {e(t)}</li>' for d, t in it["news"])}</ul>
+<h2>Background</h2>{ol([e(x) for x in it["background"]])}
+<h2>Why it matters for Pakistan</h2><p>{e(it["pakistan"])}</p>
+<h2>Key terms for the exam</h2>{ol([e(x) for x in it["terms"]])}
+<h3>Sources</h3><ul class="wsrc">{"".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(n)}</a></li>' for n, u in it["sources"])}</ul>
+<p class="note">Written by Justujuu in our own words from the reports above.</p></div></section>
+<section class="band soft"><div class="wrap"><h2>More international events</h2><div class="grid">{"".join(w_card(x, "../") for x in others[:6])}</div><div class="btns" style="margin-top:14px"><a class="btn" href="../international-events.html">All international events</a></div></div></section>
+{yt_band()}"""
+    write(f'world/{it["slug"]}.html', page(f'world/{it["slug"]}.html', f'{it["title"]}: Latest News and Summary | Justujuu International Events', it['summary'][:155], body, 'world'))
 
 # ---------- about, privacy, 404 ----------
 write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the free MCQ practice website of the JUSTUJU YouTube channel.',
