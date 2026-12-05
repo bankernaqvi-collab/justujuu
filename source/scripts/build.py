@@ -177,7 +177,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
         cur = ' aria-current="page"' if key == active else ''
         tgt = ' target="_blank" rel="noopener"' if ext else ''
         return f'<a href="{href}"{cur}{tgt}>{label}</a>'
-    navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
+    navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'css-written.html', 'CSS 2027', 'css'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
                     nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'law-gat.html', 'LAW-GAT', 'gat'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'search.html', 'Search', 'search'), nav(root + 'feedback.html', 'Feedback', 'feedback'),
                     nav(YT, 'YouTube', 'yt', True)])
     eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
@@ -219,7 +219,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="{WA}" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
-<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>{eng_js}
@@ -575,7 +575,7 @@ UPCOMING = [
   'links': [('exams/fpsc-senior-auditor-2026.html', 'Senior Auditor mock test'), ('mcqs/accounting-auditing-and-public-finance.html', 'Accounting MCQs'), ('mcqs/english.html', 'English MCQs')]},
  {'org': 'FPSC', 'title': 'CSS 2027 written examination', 'sub': 'Written exam in 19 cities',
   'phases': [('2026-12-04', 'Send printed application to FPSC by 4 December 2026'), ('2027-01-27', 'Written exam starts 27 January 2027'), ('2027-02-20', 'Written exam in progress')],
-  'links': [('css.html', 'CSS at a glance'), ('english.html', 'CSS English'), ('law.html', 'Constitutional Law')]},
+  'links': [('css-written.html', '7-week plan'), ('english.html', 'CSS English'), ('css-past-papers.html', 'Past papers'), ('css.html', 'CSS at a glance')]},
  {'org': 'KPPSC', 'title': 'KP PMS written examination', 'sub': 'PMS Officer BPS-17',
   'phases': [('2026-12-30', 'Compulsory papers from 30 December 2026'), ('2027-01-16', 'Exam in progress: optional papers until 16 January 2027')],
   'links': [('mcqs.html', 'Practise MCQs'), ('notes.html', 'Study notes')]},
@@ -623,6 +623,7 @@ home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="ki
 {board}
 </div></section>
 {wa_band()}
+<section class="band cssband"><div class="wrap"><h2>CSS 2027 written exam: <span data-countdown="2027-01-27">from 27 January</span></h2><p class="note">FPSC’s written papers start on Wednesday 27 January 2027. A free 7-week plan for the six compulsory papers, with the English Essay and Precis corners, notes, world issues and FPSC’s own past papers.</p><div class="btns"><a class="btn red" href="css-written.html">See the 7-week plan</a><a class="btn ghost" href="english.html">CSS English</a></div></div></section>
 <section class="band worldband"><div class="wrap"><h2>International Events</h2><p class="note">The world news that matters for your exam, explained in plain words: the Iran war and the Strait of Hormuz, Russia–Ukraine, the Houthis and the Red Sea, Gaza, Pakistan–Afghanistan, Pakistan–India, the IMF, COP31 and smog.</p><div class="btns"><a class="btn red" href="international-events.html">Read the latest</a></div></div></section>
 <section class="band gatband scband"><div class="wrap"><h2>New: Supreme Court jobs preparation</h2><p class="note">32 posts through ETC, last date 10 December 2026. Free notes, practice MCQs and a mock test for each post: Judicial Assistant (all eleven law subjects), Lower Division Clerk (office procedure), Protocol Assistant (protocol, business communication, security) and Caretaker.</p><div class="btns"><a class="btn red" href="supreme-court.html">Start preparing</a><a class="btn ghost" href="exams/supreme-court-judicial-assistant-2026.html#tentative">Tentative syllabus</a></div></div></section>
 <section class="band gatband"><div class="wrap"><h2>New: LAW-GAT preparation</h2><p class="note">For law graduates: notes on the full HEC syllabus, practice MCQs with legal references, past LAW-GAT questions and a full mock test. Next test: Sunday 20 December 2026.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="exams/hec-law-gat.html">Mock test</a><a class="btn ghost" href="lat.html">LAT (LLB admission)</a></div></div></section>
@@ -775,7 +776,7 @@ ex = [
   ['Screening tests often include English, general knowledge, current affairs, Pakistan affairs, Islamic studies and basic maths', 'Official website: fpsc.gov.pk']),
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
-    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
+    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css-written.html">CSS 2027 written exam: 7-week plan</a><a class="btn" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
 exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justuju on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
 write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
@@ -1429,7 +1430,7 @@ CSS_BASIC = [('Conducting authority', 'FPSC'), ('Qualification', 'Bachelor degre
              ('Maximum attempts', '3'), ('Cut-off date', '31 December of preceding year'), ('Nationality', 'Pakistani'), ('Appointment', 'BS-17')]
 css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › CSS</p>
 <h1>CSS Examination: At a Glance</h1><p>Everything about the Central Superior Services exam on one page: eligibility, stages, papers, passing marks, groups and merit.</p>
-<div class="btns"><a class="btn red" href="css-syllabus.html">Full CSS syllabus</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
+<div class="btns"><a class="btn red" href="css-written.html">Written exam 2027: 7-week plan</a><a class="btn ghost" href="css-syllabus.html">Full CSS syllabus</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
 <div class="chips" style="margin-top:14px"><a href="#basic">Requirements</a><a href="#stages">Stages</a><a href="#mpt">MPT</a><a href="#written">Written exam</a><a href="#passing">Passing marks</a><a href="#groups">Groups</a><a href="#facts">Other facts</a></div></div></section>
 <section class="band" id="basic"><div class="wrap prose" style="max-width:1000px"><h2>1. Basic requirements</h2><div class="facts">{"".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in CSS_BASIC)}</div></div></section>
 <section class="band soft" id="stages"><div class="wrap prose"><h2>2. Examination stages</h2>
@@ -1452,7 +1453,7 @@ css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <ul><li><b>Final merit:</b> 1,500 marks (Written 1,200 + Interview 300).</li><li><b>Allocation:</b> merit, domicile, quota, preferences, suitability and vacancies.</li><li><b>Quota:</b> open merit 7.5%; regional quota 92.5%.</li><li><b>Reservations:</b> women 10%; minorities 5% within applicable quotas.</li><li><b>Attempt:</b> appearing in one written paper consumes an attempt.</li><li><b>Training:</b> Common Training Programme (CTP) and Specialised Training Programme (STP).</li><li><b>Psychological assessment:</b> no separate marks.</li><li><b>CSS 2027:</b> written examination tentatively starts on 27 January 2027.</li></ul>
 <p class="notice" style="margin-top:18px">Official sources: <a href="https://cp.fpsc.gov.pk/mpt/Final_Approved_Rules_CE-2019_and_onwards.pdf" target="_blank" rel="noopener">CSS Rules</a> · <a href="https://www.fpsc.gov.pk/assets/media/2024-06-13-MPT-rules.pdf" target="_blank" rel="noopener">MPT Rules</a> · <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">FPSC</a>. Always confirm dates and rules with FPSC before applying.</p></div></section>
 {yt_band()}"""
-write('css.html', page('css.html', 'CSS Examination at a Glance: Eligibility, MPT, Papers, Marks | Justujuu', 'CSS exam at a glance: eligibility, age and attempts, MPT screening test, compulsory and optional papers, passing marks, 12 occupational groups and final merit.', css_body, 'exams'))
+write('css.html', page('css.html', 'CSS Examination at a Glance: Eligibility, MPT, Papers, Marks | Justujuu', 'CSS exam at a glance: eligibility, age and attempts, MPT screening test, compulsory and optional papers, passing marks, 12 occupational groups and final merit.', css_body, 'css'))
 
 # ---------- CSS syllabus, CSS past papers, PMS (CCE 2026) syllabus ----------
 SJ_BY = {s['name']: s for s in data}
@@ -1534,7 +1535,7 @@ css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <div class="btns"><a class="btn" href="{FPSC_SYL}" target="_blank" rel="noopener">Open the official FPSC syllabus (PDF)</a><a class="btn ghost" href="law.html">Law papers on Justujuu</a></div></div></section>
 <section class="band soft"><div class="wrap"><p class="notice">Source: FPSC, Syllabus for the Competitive Examination (CE-2016 and onwards). The outlines above are summaries in our own words; the official PDF is the authority. Always confirm the scheme and rules with FPSC.</p></div></section>
 {yt_band()}"""
-write('css-syllabus.html', page('css-syllabus.html', 'CSS Syllabus 2027: Compulsory and Optional Papers Explained | Justujuu', 'Complete CSS syllabus by FPSC in plain words: English Essay, Precis and Composition, General Science and Ability, Current Affairs, Pakistan Affairs, Islamic Studies and all optional groups.', css_syl, 'exams'))
+write('css-syllabus.html', page('css-syllabus.html', 'CSS Syllabus 2027: Compulsory and Optional Papers Explained | Justujuu', 'Complete CSS syllabus by FPSC in plain words: English Essay, Precis and Composition, General Science and Ability, Current Affairs, Pakistan Affairs, Islamic Studies and all optional groups.', css_syl, 'css'))
 
 U = 'https://www.fpsc.gov.pk/uploads/content/'
 CSS_PAPERS = [  # FPSC's own question-paper files (Competitive Examination, compulsory papers)
@@ -1646,6 +1647,57 @@ gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 {yt_band()}"""
 write('pms-gk.html', page('pms-gk.html', 'PMS GK Paper 10 January 2027: 5-Week Preparation Plan, MCQs and Mocks | Justujuu',
       'PPSC PMS 2026 General Knowledge paper (Phase I) on 10 January 2027: a free 5-week plan following the GK syllabus (a) to (k), with notes, MCQs, 2026 current affairs, past papers and full mocks.', gk_body, 'pmsgk'))
+
+# ---------- CSS 2027 written exam (from 27 Jan 2027) preparation page ----------
+CSSWEEKS = [
+ ('Week 1', '6 to 12 December', 'Start: diagnostic test and Pakistan Affairs', ['<a href="english/diagnostic.html">English diagnostic test</a>', '<a href="english/essay-corner.html">Essay corner, level 1</a>', sjl('Pakistan Studies'), sjl('Constitutional Law')],
+  'Take the diagnostic test first: it shows which parts of English need the most work. Then read Pakistan Affairs: ideology, the freedom movement, constitutional history and the amendments.'),
+ ('Week 2', '13 to 19 December', 'Current Affairs: Pakistan at home and abroad', [sjl(CA, 'Current Affairs topics')] + [f'<a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, [])[:3]] + [sjl('International Organizations')],
+  'Domestic politics and economy, and Pakistan’s relations with India, China, Afghanistan, Iran, the Gulf, Russia and the United States. Note two or three recent facts for each.'),
+ ('Week 3', '20 to 26 December', 'Global issues, economy and the region', ['<a href="international-events.html">International Events explained</a>', sjl('Pakistan Economy and Development', 'Pakistan Economy'), sjl('Geography', 'Geography of Pakistan and the world')],
+  'The Middle East, Russia–Ukraine, climate, energy, terrorism, Kashmir and Palestine. Each International Events page has a “Why it matters for Pakistan” section: use it to end your answers.'),
+ ('Week 4', '27 December to 2 January', 'General Science', [sjl('Physical Sciences'), sjl('Biological Sciences'), sjl('Environment Studies'), sjl('Food Sciences'), sjl('Computer Science and Information Technology', 'Computer and IT')],
+  'Read the notes and practise the MCQs, then write short answers with a labelled diagram where it helps (eclipse, cell, ozone layer, a computer network).'),
+ ('Week 5', '3 to 9 January', 'General Ability and Islamic Studies', [sjl('Basic Mathematics'), sjl('HAT Analytical Reasoning', 'Logical reasoning'), sjl('Islamic Studies')],
+  'Solve maths and reasoning questions every day with a timer; show working step by step. Start Islamic Studies: beliefs, Seerah, governance in Islam and the Islamic code of life.'),
+ ('Week 6', '10 to 16 January', 'Islamic Studies and English mock papers', [sjl('Islamic Studies'), '<a href="english/mock-paper-1.html">English mock paper 1</a>', '<a href="english/mock-paper-2.html">English mock paper 2</a>', '<a href="english/mock-essays.html">Mock essays</a>'],
+  'Finish Islamic Studies with Quranic verses and Hadith you can quote. Sit both Precis and Composition mock papers in three hours each.'),
+ ('Week 7', '17 to 26 January', 'Past papers, revision and rest', ['<a href="css-past-papers.html">FPSC past papers 2023 to 2026</a>', '<a href="notes.html">Study notes for revision</a>', '<a href="english/my-progress.html">My English progress</a>'],
+  'Answer one past paper of each compulsory subject in three hours. Revise your weak areas from the progress page. Keep 26 January light and check your roll number slip and centre.'),
+]
+CSS_TIPS = {'essay': 'Write an outline every day (15 minutes) and one full essay every Sunday in three hours. Mark it against the rubric.',
+            'precis': 'One precis or comprehension passage a day, plus grammar, correction and pairs of words in short bursts.',
+            'gsa': 'Facts from the notes and MCQs, written as short answers with diagrams; maths and reasoning with working shown.',
+            'ca': 'Organise notes by country and issue: background, latest facts, Pakistan’s position, way forward.',
+            'pa': 'History, constitution, economy, security and foreign policy, with recent figures from the Economic Survey and the budget.',
+            'is': 'Learn the topics with references: verses, Hadith and examples from the Seerah and the Rightly Guided Caliphs.'}
+css_rows = ''.join(f'<div class="gkweek"><p class="wk">{w} · {d}</p><h3>{e(t)}</h3><p>{e(tip)}</p><p class="pract"><b>Use:</b> {" · ".join(ls)}</p></div>' for w, d, t, ls, tip in CSSWEEKS)
+css_papers = ''.join(f'<h3>{e(n)}</h3><p>{e(CSS_TIPS[k])}</p><p class="pract"><b>Prepare:</b> {lk} · <a href="css-syllabus.html#{k}">syllabus</a></p>' for k, n, _b, lk in CSS_COMP)
+csw_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Written exam 2027</p>
+<h1>CSS 2027 Written Exam: Prepare in 7 Weeks, Free</h1><p>FPSC’s written examination for CSS 2027 starts on <b>Wednesday 27 January 2027</b>. Candidates who passed the MPT and applied for the written exam sit six compulsory papers and their optional subjects.</p>
+<p class="wupd"><span data-countdown="2027-01-27">Coming soon</span> · FPSC schedule for CE-2027</p>
+<div class="btns"><a class="btn red" href="#plan">See the 7-week plan</a><a class="btn ghost" href="english.html">CSS English module</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
+<div class="chips" style="margin-top:14px"><a href="#plan">7-week plan</a><a href="#papers">Paper by paper</a><a href="#optional">Optional subjects</a><a href="#day">Exam days</a></div></div></section>
+<section class="band"><div class="wrap"><h2>The written exam in brief</h2><div class="facts">
+<div class="fact"><span>Starts</span><b>Wed 27 January 2027</b></div><div class="fact"><span>Who sits</span><b>MPT passers who applied</b></div>
+<div class="fact"><span>Total marks</span><b>1,200</b></div><div class="fact"><span>Compulsory</span><b>6 papers, 600 marks</b></div>
+<div class="fact"><span>Optional</span><b>600 marks</b></div><div class="fact"><span>To pass</span><b>600 of 1,200 overall</b></div></div>
+<p class="note" style="margin-top:12px">Also needed: 40% in Essay, in Precis and Composition and in Islamic Studies; 120 of 300 in General Science and Ability, Current Affairs and Pakistan Affairs together; 33% in each optional subject. <a href="css.html#passing">More on passing marks</a>.</p></div></section>
+<section class="band soft"><div class="wrap"><h2>Why prepare CSS on Justujuu</h2><div class="gkwhy light">
+<div><b>English, step by step</b><span>Essay and Precis corners that open level by level, with exercises, mock papers and a progress report that shows weak areas.</span></div>
+<div><b>FPSC syllabus in plain words</b><span>All six compulsory papers explained, each linked to the notes and practice on this site.</span></div>
+<div><b>Notes for every paper</b><span>Pakistan Affairs, Current Affairs, General Science and Islamic Studies: read the notes, then test yourself.</span></div>
+<div><b>World issues explained</b><span>International Events: the background, the latest news and why it matters for Pakistan.</span></div>
+<div><b>FPSC’s own past papers</b><span>The compulsory papers 2023 to 2026, to practise in three hours.</span></div>
+<div><b>Completely free</b><span>No fees and no sign-up needed to practise; works on your phone.</span></div></div></div></section>
+<section class="band" id="plan"><div class="wrap"><h2>Your 7-week plan to 27 January</h2><p class="note">Every day: 45 minutes of writing (an essay outline one day, a precis or comprehension passage the next), then two hours on the week’s paper: read the notes, practise the MCQs, and write one short answer in your own words. Every Sunday: one full essay in three hours.</p>{css_rows}</div></section>
+<section class="band soft" id="papers"><div class="wrap prose"><h2>Paper by paper</h2><p class="note">The written papers are answered in writing. Use the MCQs to fix the facts, then practise writing them up: a heading, an introduction, facts and figures, and a conclusion.</p>{css_papers}</div></section>
+<section class="band" id="optional"><div class="wrap prose"><h2>Optional subjects (600 marks)</h2><p>Keep about a third of each day for your optional subjects. For Constitutional Law, use the <a href="law.html">Law section</a> (chapters and the leading cases). For every other optional, practise with FPSC’s <a href="{FPSC_PAPERS}" target="_blank" rel="noopener">previous question papers</a> and see the <a href="css-syllabus.html#optional">optional groups</a>.</p></div></section>
+<section class="band soft" id="day"><div class="wrap prose"><h2>On the exam days</h2><ul><li>Each paper is three hours. Spend the first ten minutes choosing questions and planning answers.</li><li>Divide the time by marks, and attempt every required question; an unanswered question scores nothing.</li><li>Write headings, short paragraphs and a conclusion; underline key facts sparingly.</li><li>Check the date sheet, roll number slip and centre on the <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">FPSC website</a>. FPSC’s announcements are the authority.</li></ul></div></section>
+{wa_band("Follow the Justuju WhatsApp channel for CSS updates, the date sheet and roll number notices.")}
+{yt_band()}"""
+write('css-written.html', page('css-written.html', 'CSS 2027 Written Exam from 27 January: 7-Week Preparation Plan | Justujuu',
+      'CSS 2027 written examination starts 27 January 2027: a free 7-week plan for the six compulsory papers (Essay, Precis, General Science, Current Affairs, Pakistan Affairs, Islamic Studies) with notes, practice and FPSC past papers.', csw_body, 'css'))
 
 # ---------- International Events corner (source/data/world.json, written by hand from news reports) ----------
 WORLD = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'world.json'), encoding='utf-8'))

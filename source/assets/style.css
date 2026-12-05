@@ -411,3 +411,5 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 .gkweek .wk{margin:0;font-weight:700;color:#d23f5a;font-size:14px}.gkweek h3{margin:4px 0 6px}
 .up.pin{border:2px solid #d23f5a;box-shadow:0 0 0 3px rgba(210,63,90,.15)}
 .nav a[href$="pms-gk.html"]{background:#f4c542;color:#1b1f3b;font-weight:700}.nav a[href$="pms-gk.html"]:hover,.nav a[href$="pms-gk.html"][aria-current]{background:#ffd75e;color:#1b1f3b}
+.cssband{background:linear-gradient(135deg,#1b1f3b,#0b6e4f);color:#fff}.cssband h2{color:#fff}.cssband .note{color:#e3f5ec}.cssband .btn.ghost{color:#fff;border-color:#fff}
+.nav a[href$="css-written.html"]{background:#0b6e4f;color:#fff;font-weight:700}
