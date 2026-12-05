@@ -306,7 +306,7 @@ EXAMS[2]['areas'] = [(f"({'abcdefghijk'[i]}) {n if n != CS else 'Computer Scienc
 _G26 = GK26_TOPICS.get('Geography', [])
 _EXTRA = {0: [(CA, t) for t in GK26_TOPICS.get('Current Affairs', [])],
           1: [('Geography', t) for t in _G26 if t in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds')],
-          7: [('Geography', t) for t in _G26 if t not in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds')]}
+          7: [('Geography', t) for t in _G26 if t not in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds')] + [('General', t) for t in GK26_TOPICS.get('General', [])]}
 EXAMS[2]['areas'] = [(n, k, src + _EXTRA.get(i, [])) for i, (n, k, src) in enumerate(EXAMS[2]['areas'])]
 # PMS compulsory papers added by PPSC's revised pattern: Pakistan Economy and Development, and Urdu.
 PMS_FACTS = [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'),
@@ -452,7 +452,7 @@ if LAT:
       'full': 75, 'mins': 100,
       'areas': [('English: recalled LAT questions', 6, [LP('English')]), ('English: synonyms and antonyms', 6, [('English', 'Vocabulary: Synonyms and Antonyms')]),
                 ('English: prepositions, grammar and usage', 8, [('English', 'English Grammar'), ('English', 'Grammar, Usage, Vocabulary, Idioms and Analogies')]),
-                ('General knowledge: recalled LAT questions', 6, [LP('General Knowledge')]), ('General knowledge: world and general', 8, [('General', 'General Knowledge'), ('Geography', 'Geography')]),
+                ('General knowledge: recalled LAT questions', 6, [LP('General Knowledge')]), ('General knowledge: world and general', 8, [('General', 'General Knowledge'), ('Geography', 'Geography')] + [('General', t) for t in GK26_TOPICS.get('General', [])]),
                 ('General knowledge: science and organisations', 6, [('Everyday Science', 'Everyday Science'), ('International Organizations', 'United Nations (UN)')]),
                 ('Pakistan Studies: recalled LAT questions', 3, [LP('Pakistan Studies')]), ('Pakistan Studies', 7, [('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah')]),
                 ('Islamiat: recalled LAT questions', 3, [LP('Islamic Studies')]), ('Islamiat', 7, [('Islamic Studies', 'Quran, Hadith, Seerah, Khulafa-e-Rashideen, Pillars, Beliefs and History')]),
@@ -664,13 +664,13 @@ for s in data:
     mixed = len(s['topics']) > 1
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers in " + str(len(s["topics"])) + " topic" + ("s" if mixed else "") + ", for PPSC, PMS and CSS preparation.")}</p>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
 {'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
     write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
-          f'Free {s["name"]} MCQs with answers in {len(s["topics"])} topics. Practise free or take a timed test for PPSC, PMS and CSS.', body, SEC(s, '')[2], urdu=s['ur']))
+          f'Free {s["name"]} MCQs with answers, topic by topic. Practise free or take a timed test for PPSC, PMS and CSS.', body, SEC(s, '')[2], urdu=s['ur']))
 
     for ti, t in enumerate(s['topics']):
         ur = ' lang="ur" dir="rtl"' if s['ur'] else ''
@@ -1622,7 +1622,7 @@ GKWEEKS = [
  ('Week 2', '12 to 18 December', '(b) to (e) Sciences and environment', [sjl('Physical Sciences'), sjl('Biological Sciences'), sjl('Environment Studies'), sjl('Food Sciences')] + [f'<a href="{TOPIC[("Geography", t)][1]["path"]}">{e(t)}</a>' for t in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds') if ("Geography", t) in TOPIC],
   'Universe, natural hazards, energy, the human body, diseases, pollution, climate change, nutrition and food safety.'),
  ('Week 3', '19 to 25 December', '(f) Computer, (g) Basic Maths, (h) General', [sjl('Computer Science and Information Technology', 'Computer and IT'), sjl('Basic Mathematics'), sjl('General'), sjl('Geography', 'World and Pakistan geography')],
-  'MS Office and IT terms; arithmetic, percentages, ratios and averages (practise with a timer); inventions, scientists and units.'),
+  'MS Office and IT terms; arithmetic, percentages, ratios and averages (practise with a timer); inventions, scientists and units; sports and Nobel Prizes.'),
  ('Week 4', '26 December to 1 January', '(i) English, (j) Urdu, (k) Islamic Studies', [sjl('English'), sjl('Urdu'), sjl('Islamic Studies')],
   'Grammar, idioms, synonyms and antonyms; Urdu usage, idioms and proverbs; the Quran, Hadith, Seerah and Islamic history.'),
  ('Week 5', '2 to 9 January', 'Past papers and full mocks', ['<a href="past-papers.html#pms">PMS GK past papers 2005 to 2026</a>', '<a href="exams/ppsc-pms-general-knowledge.html">Full 100-MCQ GK mock</a>', '<a href="notes.html">Study notes for revision</a>'],

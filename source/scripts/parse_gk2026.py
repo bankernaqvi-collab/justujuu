@@ -1,6 +1,7 @@
 """Owner's two banks (Dec 2026) -> source/data/gk2026.json
    inputs/gk2026/geography.docx  (Geography 1,000 MCQs, 12 sections)
    inputs/gk2026/current.docx    (Pakistan Current Affairs 2026, 53 events x 19 template questions)
+   inputs/gk2026/sports.docx, nobel.docx  (Sports with reference to Pakistan 500, Nobel Prize 100 -> General subject)
 Run: python3 source/scripts/parse_gk2026.py   (needs pandoc)
 
 Geography: questions kept as written, awkward stems reworded; a question is dropped when a wrong option is also
@@ -218,5 +219,85 @@ for t in ca:
 CA_NOTICE = ('Events of 2026 from the Justujuu current-affairs bank. Each event was checked against news reports (Dawn, Reuters, AP, Arab News, '
              'Express Tribune and official statements) in December 2026.')
 for t in ca: t['notice'] = CA_NOTICE
-json.dump({'Geography': geo, 'Current Affairs': ca}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+# ---------- General: owner's Sports (500) and Nobel Prize (100) banks, Dec 2026 ----------
+# inputs/gk2026/sports.docx, nobel.docx. Every answer was checked (ICC, FIFA, FIH, Olympedia, nobelprize.org, news reports).
+# Fixes: four questions had a second true option (FIX_OPT); template stems are reworded (STEMS); exact repeats dropped.
+def bank(name, heads):
+    out, sec, cur = [], None, None
+    for l in lines(name):
+        if l in heads: sec = l; continue
+        m = re.match(r'^(\d+)\.\s+(.*)', l)
+        if m: cur = {'n': int(m[1]), 'sec': sec, 'q': m[2], 'opt': ''}; out.append(cur); continue
+        if cur and l.startswith('Answer:'): cur['ans'] = l[7:].strip(); continue
+        if cur and re.match(r'^[A-D]\.\s', l): cur['opt'] += ' ' + l
+    for c in out:
+        o, pos, st = ' ' + c.pop('opt').replace('|', ' '), [], 0
+        for x in 'ABCD':
+            m = re.compile(r'\s' + x + r'\.\s').search(o, st); pos.append(m.start()); st = m.end()
+        pos.append(len(o))
+        c['o'] = [o[pos[k]:pos[k + 1]].strip()[2:].strip() for k in range(4)]
+        a = re.match(r'([A-D])\.\s*(.*)', c.pop('ans')); c['a'] = 'ABCD'.index(a[1])
+        assert c['o'][c['a']] == a[2].strip(), c
+    return out
+SP_HEADS = {'Cricket', 'Field Hockey', 'Football', 'Squash', 'Olympic Games', 'Asian Games', 'Commonwealth Games',
+            'Tennis, badminton and other sports', 'Additional championships and sports history'}
+NB_HEADS = {'History and General Information', 'Nobel Prize and Pakistan', 'Nobel Peace Prize', 'Physics, Chemistry and Medicine',
+            'Literature', 'Economic Sciences', 'Recent Awards and Miscellaneous Facts'}
+SP_TOPIC = {'Cricket': 'Sports: Cricket', 'Field Hockey': 'Sports: Hockey, Football and Squash', 'Football': 'Sports: Hockey, Football and Squash',
+            'Squash': 'Sports: Hockey, Football and Squash', 'Olympic Games': 'Sports: Olympic, Asian and Commonwealth Games',
+            'Asian Games': 'Sports: Olympic, Asian and Commonwealth Games', 'Commonwealth Games': 'Sports: Olympic, Asian and Commonwealth Games',
+            'Tennis, badminton and other sports': 'Sports: Other Games, Rules and Records', 'Additional championships and sports history': 'Sports: Other Games, Rules and Records'}
+FIX_OPT = {274: ('Athletics', 'Hammer throw'), 351: ('Golf', 'Sailing'), 450: ('Cortina d’Ampezzo', 'Sapporo'), 486: ('2020', '2012')}
+DROP = {478}                                     # "In which year was Pakistan’s 1992 World Cup victory recorded?" gives the answer away
+STEMS = {51: 'How many balls are there in a standard over?', 52: 'What is the maximum number of overs per side in an ODI?',
+         53: 'What is the maximum number of overs per side in a T20 match?', 54: 'For how many days is a Test match scheduled?',
+         55: 'How many players are there in a cricket side?', 56: 'How many stumps make up a wicket?', 57: 'How many bails sit on a wicket?',
+         58: 'How long is a cricket pitch, in yards?', 59: 'How many runs are scored for a boundary that crosses the rope along the ground?',
+         60: 'How many runs are scored for a hit that clears the boundary on the full?', 151: 'How many players per side are on the field in field hockey?',
+         152: 'How many quarters are there in a field hockey match?', 153: 'How long is each quarter in field hockey, in minutes?',
+         154: 'How many minutes of regulation play are there in a field hockey match?', 155: 'About how many yards from the goal line is the penalty spot in field hockey?',
+         156: 'What is the approximate radius of the shooting circle in field hockey, in metres?', 479: 'In which year did Pakistan play its first Test match?',
+         484: 'In which year was the first PSL season held?', 32: 'Who was Player of the Match in the 1992 World Cup final?',
+         33: 'Who was Player of the Match in the 2009 T20 World Cup final?', 34: 'Who was Player of the Match in the 2017 Champions Trophy final?',
+         35: 'Who was Pakistan’s leading wicket-taker at the 2017 Champions Trophy?', 36: 'Who was Pakistan’s leading run-scorer at the 1992 World Cup?',
+         37: 'Who was Pakistan’s leading wicket-taker at the 1992 World Cup?', 31: 'Which Pakistani bowler is credited with the first officially recorded 100 mph delivery?',
+         39: 'Who was the first Pakistani woman to take 100 ODI wickets?', 40: 'Who was the first Pakistani woman to score an ODI century?'}
+def restem(c):
+    q = STEMS.get(c['n'], c['q'])
+    q = re.sub(r'^Which winning (team|country|franchise) is associated with the (.+)\?$', r'Which \1 won the \2?', q)
+    q = re.sub(r'^Which host country is associated with the (.+)\?$', r'Which country hosted the \1?', q)
+    m = re.match(r'^Which (city|city or region) hosted or is scheduled to host the (\d{4})( \(scheduled\))? (.+)\?$', q)
+    if m: q = f"Which {m[1]} {'will host' if m[3] else 'hosted'} the {m[2]} {m[4]}?"
+    q = re.sub(r'^In which year was Pakistan’s (.+) recorded\?$', r'In which year did Pakistan win its \1?', q)
+    q = re.sub(r'^What is the points for (the|a) (.+) in snooker\?$', r'How many points is \1 \2 worth in snooker?', q)
+    q = re.sub(r'^What is the number of (.+)\?$', r'What is the number of \1?', q)
+    return q
+def general():
+    from gk_general_extra import EXTRA as GX
+    topics = {}
+    for fname, heads, tmap in (('sports.docx', SP_HEADS, SP_TOPIC), ('nobel.docx', NB_HEADS, None)):
+        if not os.path.exists(os.path.join(SRC, fname)): continue
+        seen = set()
+        for c in bank(fname, heads):
+            if fname == 'sports.docx' and c['n'] in DROP: continue
+            if fname == 'sports.docx' and c['n'] in FIX_OPT:
+                old, new = FIX_OPT[c['n']]; i = c['o'].index(old); assert i != c['a']; c['o'][i] = new
+            q = restem(c) if fname == 'sports.docx' else c['q']
+            key = re.sub(r'\W', '', q.lower())
+            if key in seen: continue
+            seen.add(key)
+            topics.setdefault(tmap[c['sec']] if tmap else 'Nobel Prizes', []).append({'q': q, 'o': c['o'], 'a': c['a']})
+    order = ['Sports: Cricket', 'Sports: Hockey, Football and Squash', 'Sports: Olympic, Asian and Commonwealth Games', 'Sports: Other Games, Rules and Records', 'Nobel Prizes']
+    out = []
+    for n in order:
+        if n not in topics: continue
+        qs = topics[n] + GX.get(n, [])
+        out.append({'name': n, 'qs': qs, 'notice': GEN_NOTICE})
+        print(f'general {n}: {len(topics[n])} + {len(GX.get(n, []))} written')
+    return out
+GEN_NOTICE = ('From the Justujuu sports and Nobel Prize bank. Answers were checked against official records (ICC, FIFA, FIH, Olympedia, '
+              'nobelprize.org) and news reports in December 2026; the 2025 and 2026 results are included.')
+gen = general()
+
+json.dump({'Geography': geo, 'Current Affairs': ca, **({'General': gen} if gen else {})}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print('geo', sum(len(t['qs']) for t in geo), 'ca', sum(len(t['qs']) for t in ca))

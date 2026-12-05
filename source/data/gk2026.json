@@ -13538,5 +13538,6417 @@
 ],
 "notice": "Events of 2026 from the Justujuu current-affairs bank. Each event was checked against news reports (Dawn, Reuters, AP, Arab News, Express Tribune and official statements) in December 2026."
 }
+],
+"General": [
+{
+"name": "Sports: Cricket",
+"qs": [
+{
+"q": "Which team won the 1975 men’s ODI World Cup?",
+"o": [
+"England",
+"West Indies",
+"India",
+"Pakistan"
+],
+"a": 1
+},
+{
+"q": "Which team won the 1979 men’s ODI World Cup?",
+"o": [
+"West Indies",
+"India",
+"Pakistan",
+"Australia"
+],
+"a": 0
+},
+{
+"q": "Which team won the 1983 men’s ODI World Cup?",
+"o": [
+"India",
+"Sri Lanka",
+"West Indies",
+"England"
+],
+"a": 0
+},
+{
+"q": "Which team won the 1987 men’s ODI World Cup?",
+"o": [
+"Pakistan",
+"India",
+"England",
+"Australia"
+],
+"a": 3
+},
+{
+"q": "Which team won the 1992 men’s ODI World Cup?",
+"o": [
+"England",
+"Pakistan",
+"West Indies",
+"Australia"
+],
+"a": 1
+},
+{
+"q": "Which team won the 1996 men’s ODI World Cup?",
+"o": [
+"West Indies",
+"Australia",
+"Sri Lanka",
+"England"
+],
+"a": 2
+},
+{
+"q": "Which team won the 1999 men’s ODI World Cup?",
+"o": [
+"West Indies",
+"Australia",
+"Sri Lanka",
+"England"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2003 men’s ODI World Cup?",
+"o": [
+"Pakistan",
+"Australia",
+"Sri Lanka",
+"West Indies"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2007 men’s ODI World Cup?",
+"o": [
+"Pakistan",
+"England",
+"Australia",
+"Sri Lanka"
+],
+"a": 2
+},
+{
+"q": "Which team won the 2011 men’s ODI World Cup?",
+"o": [
+"Pakistan",
+"West Indies",
+"India",
+"England"
+],
+"a": 2
+},
+{
+"q": "Which team won the 2015 men’s ODI World Cup?",
+"o": [
+"India",
+"Australia",
+"West Indies",
+"England"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2019 men’s ODI World Cup?",
+"o": [
+"India",
+"England",
+"Sri Lanka",
+"Australia"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2023 men’s ODI World Cup?",
+"o": [
+"Pakistan",
+"Australia",
+"West Indies",
+"India"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2007 men’s T20 World Cup?",
+"o": [
+"Sri Lanka",
+"India",
+"Australia",
+"West Indies"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2009 men’s T20 World Cup?",
+"o": [
+"India",
+"Pakistan",
+"England",
+"Australia"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2010 men’s T20 World Cup?",
+"o": [
+"England",
+"Pakistan",
+"India",
+"West Indies"
+],
+"a": 0
+},
+{
+"q": "Which team won the 2012 men’s T20 World Cup?",
+"o": [
+"Australia",
+"West Indies",
+"Sri Lanka",
+"India"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2014 men’s T20 World Cup?",
+"o": [
+"Australia",
+"England",
+"West Indies",
+"Sri Lanka"
+],
+"a": 3
+},
+{
+"q": "Which team won the 2016 men’s T20 World Cup?",
+"o": [
+"Pakistan",
+"India",
+"England",
+"West Indies"
+],
+"a": 3
+},
+{
+"q": "Which team won the 2021 men’s T20 World Cup?",
+"o": [
+"India",
+"Australia",
+"England",
+"Pakistan"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2022 men’s T20 World Cup?",
+"o": [
+"Australia",
+"India",
+"Pakistan",
+"England"
+],
+"a": 3
+},
+{
+"q": "Which team won the 2024 men’s T20 World Cup?",
+"o": [
+"West Indies",
+"India",
+"Sri Lanka",
+"Australia"
+],
+"a": 1
+},
+{
+"q": "Who was Pakistan’s first Test captain?",
+"o": [
+"Abdul Hafeez Kardar",
+"Hasan Ali",
+"Sana Mir",
+"Fakhar Zaman"
+],
+"a": 0
+},
+{
+"q": "Who was Pakistan’s 1992 World Cup captain?",
+"o": [
+"Imran Khan",
+"Sarfraz Ahmed",
+"Shahid Afridi",
+"Shoaib Akhtar"
+],
+"a": 0
+},
+{
+"q": "Who was Pakistan’s 2009 T20 World Cup captain?",
+"o": [
+"Younis Khan",
+"Sarfraz Ahmed",
+"Nain Abidi",
+"Hasan Ali"
+],
+"a": 0
+},
+{
+"q": "Who was Pakistan’s 2017 Champions Trophy captain?",
+"o": [
+"Javed Miandad",
+"Sarfraz Ahmed",
+"Sana Mir",
+"Hasan Ali"
+],
+"a": 1
+},
+{
+"q": "Who was Pakistan’s first Test triple centurion?",
+"o": [
+"Hanif Mohammad",
+"Hasan Ali",
+"Sana Mir",
+"Younis Khan"
+],
+"a": 0
+},
+{
+"q": "Who was Pakistan’s first ODI double centurion?",
+"o": [
+"Fakhar Zaman",
+"Shahid Afridi",
+"Abdul Hafeez Kardar",
+"Imran Khan"
+],
+"a": 0
+},
+{
+"q": "Who was Pakistan’s first bowler to take 500 ODI wickets?",
+"o": [
+"Javed Miandad",
+"Sarfraz Ahmed",
+"Wasim Akram",
+"Abdul Hafeez Kardar"
+],
+"a": 2
+},
+{
+"q": "Who was Pakistan’s first batter to score 10,000 Test runs?",
+"o": [
+"Imran Khan",
+"Younis Khan",
+"Sarfraz Ahmed",
+"Hasan Ali"
+],
+"a": 1
+},
+{
+"q": "Which Pakistani bowler is credited with the first officially recorded 100 mph delivery?",
+"o": [
+"Younis Khan",
+"Hanif Mohammad",
+"Hasan Ali",
+"Shoaib Akhtar"
+],
+"a": 3
+},
+{
+"q": "Who was Player of the Match in the 1992 World Cup final?",
+"o": [
+"Nain Abidi",
+"Wasim Akram",
+"Hanif Mohammad",
+"Shoaib Akhtar"
+],
+"a": 1
+},
+{
+"q": "Who was Player of the Match in the 2009 T20 World Cup final?",
+"o": [
+"Sana Mir",
+"Shahid Afridi",
+"Sarfraz Ahmed",
+"Imran Khan"
+],
+"a": 1
+},
+{
+"q": "Who was Player of the Match in the 2017 Champions Trophy final?",
+"o": [
+"Fakhar Zaman",
+"Sarfraz Ahmed",
+"Javed Miandad",
+"Hasan Ali"
+],
+"a": 0
+},
+{
+"q": "Who was Pakistan’s leading wicket-taker at the 2017 Champions Trophy?",
+"o": [
+"Hasan Ali",
+"Abdul Hafeez Kardar",
+"Nain Abidi",
+"Sana Mir"
+],
+"a": 0
+},
+{
+"q": "Who was Pakistan’s leading run-scorer at the 1992 World Cup?",
+"o": [
+"Fakhar Zaman",
+"Shahid Afridi",
+"Javed Miandad",
+"Imran Khan"
+],
+"a": 2
+},
+{
+"q": "Who was Pakistan’s leading wicket-taker at the 1992 World Cup?",
+"o": [
+"Younis Khan",
+"Hasan Ali",
+"Sarfraz Ahmed",
+"Wasim Akram"
+],
+"a": 3
+},
+{
+"q": "Who was Pakistan’s first Test hat-trick bowler?",
+"o": [
+"Wasim Akram",
+"Sarfraz Ahmed",
+"Imran Khan",
+"Shoaib Akhtar"
+],
+"a": 0
+},
+{
+"q": "Who was the first Pakistani woman to take 100 ODI wickets?",
+"o": [
+"Wasim Akram",
+"Fakhar Zaman",
+"Javed Miandad",
+"Sana Mir"
+],
+"a": 3
+},
+{
+"q": "Who was the first Pakistani woman to score an ODI century?",
+"o": [
+"Nain Abidi",
+"Imran Khan",
+"Sana Mir",
+"Javed Miandad"
+],
+"a": 0
+},
+{
+"q": "In which city is Gaddafi Stadium located?",
+"o": [
+"Rawalpindi",
+"Lahore",
+"Hyderabad",
+"Peshawar"
+],
+"a": 1
+},
+{
+"q": "In which city is National Bank Stadium located?",
+"o": [
+"Karachi",
+"Multan",
+"Sialkot",
+"Rawalpindi"
+],
+"a": 0
+},
+{
+"q": "In which city is Rawalpindi Cricket Stadium located?",
+"o": [
+"Sheikhupura",
+"Sialkot",
+"Rawalpindi",
+"Karachi"
+],
+"a": 2
+},
+{
+"q": "In which city is Multan Cricket Stadium located?",
+"o": [
+"Karachi",
+"Hyderabad",
+"Peshawar",
+"Multan"
+],
+"a": 3
+},
+{
+"q": "In which city is Arbab Niaz Stadium located?",
+"o": [
+"Lahore",
+"Multan",
+"Peshawar",
+"Sialkot"
+],
+"a": 2
+},
+{
+"q": "In which city is Iqbal Stadium located?",
+"o": [
+"Sialkot",
+"Hyderabad",
+"Peshawar",
+"Faisalabad"
+],
+"a": 3
+},
+{
+"q": "In which city is Bugti Stadium located?",
+"o": [
+"Karachi",
+"Hyderabad",
+"Quetta",
+"Sheikhupura"
+],
+"a": 2
+},
+{
+"q": "In which city is Jinnah Stadium (cricket) located?",
+"o": [
+"Hyderabad",
+"Sialkot",
+"Lahore",
+"Faisalabad"
+],
+"a": 1
+},
+{
+"q": "In which city is Sheikhupura Stadium located?",
+"o": [
+"Rawalpindi",
+"Lahore",
+"Sheikhupura",
+"Sialkot"
+],
+"a": 2
+},
+{
+"q": "In which city is Niaz Stadium located?",
+"o": [
+"Multan",
+"Hyderabad",
+"Sialkot",
+"Karachi"
+],
+"a": 1
+},
+{
+"q": "How many balls are there in a standard over?",
+"o": [
+"50",
+"3",
+"4",
+"6"
+],
+"a": 3
+},
+{
+"q": "What is the maximum number of overs per side in an ODI?",
+"o": [
+"50",
+"20",
+"3",
+"2"
+],
+"a": 0
+},
+{
+"q": "What is the maximum number of overs per side in a T20 match?",
+"o": [
+"22",
+"20",
+"50",
+"2"
+],
+"a": 1
+},
+{
+"q": "For how many days is a Test match scheduled?",
+"o": [
+"6",
+"11",
+"5",
+"50"
+],
+"a": 2
+},
+{
+"q": "How many players are there in a cricket side?",
+"o": [
+"20",
+"50",
+"11",
+"3"
+],
+"a": 2
+},
+{
+"q": "How many stumps make up a wicket?",
+"o": [
+"50",
+"11",
+"3",
+"5"
+],
+"a": 2
+},
+{
+"q": "How many bails sit on a wicket?",
+"o": [
+"6",
+"11",
+"2",
+"3"
+],
+"a": 2
+},
+{
+"q": "How long is a cricket pitch, in yards?",
+"o": [
+"50",
+"11",
+"22",
+"3"
+],
+"a": 2
+},
+{
+"q": "How many runs are scored for a boundary that crosses the rope along the ground?",
+"o": [
+"5",
+"4",
+"20",
+"3"
+],
+"a": 1
+},
+{
+"q": "How many runs are scored for a hit that clears the boundary on the full?",
+"o": [
+"6",
+"5",
+"50",
+"4"
+],
+"a": 0
+},
+{
+"q": "What does LBW stand for in cricket?",
+"o": [
+"Leg before wicket",
+"Decision Review System",
+"Marylebone Cricket Club",
+"Duckworth–Lewis–Stern"
+],
+"a": 0
+},
+{
+"q": "What does DRS stand for in cricket?",
+"o": [
+"Duckworth–Lewis–Stern",
+"Pakistan Cricket Board",
+"Marylebone Cricket Club",
+"Decision Review System"
+],
+"a": 3
+},
+{
+"q": "What does ICC stand for in cricket?",
+"o": [
+"International Cricket Council",
+"Decision Review System",
+"One Day International",
+"World Test Championship"
+],
+"a": 0
+},
+{
+"q": "What does PCB stand for in cricket?",
+"o": [
+"Pakistan Super League",
+"Pakistan Cricket Board",
+"One Day International",
+"International Cricket Council"
+],
+"a": 1
+},
+{
+"q": "What does PSL stand for in cricket?",
+"o": [
+"Pakistan Super League",
+"One Day International",
+"International Cricket Council",
+"Leg before wicket"
+],
+"a": 0
+},
+{
+"q": "What does MCC stand for in cricket?",
+"o": [
+"One Day International",
+"Decision Review System",
+"Twenty20 International",
+"Marylebone Cricket Club"
+],
+"a": 3
+},
+{
+"q": "What does ODI stand for in cricket?",
+"o": [
+"Twenty20 International",
+"Pakistan Cricket Board",
+"One Day International",
+"International Cricket Council"
+],
+"a": 2
+},
+{
+"q": "What does T20I stand for in cricket?",
+"o": [
+"Marylebone Cricket Club",
+"International Cricket Council",
+"One Day International",
+"Twenty20 International"
+],
+"a": 3
+},
+{
+"q": "What does DLS stand for in cricket?",
+"o": [
+"One Day International",
+"Duckworth–Lewis–Stern",
+"International Cricket Council",
+"Pakistan Super League"
+],
+"a": 1
+},
+{
+"q": "What does WTC stand for in cricket?",
+"o": [
+"Twenty20 International",
+"Decision Review System",
+"Pakistan Cricket Board",
+"World Test Championship"
+],
+"a": 3
+},
+{
+"q": "Which franchise won the 2016 Pakistan Super League?",
+"o": [
+"Quetta Gladiators",
+"Peshawar Zalmi",
+"Islamabad United",
+"Lahore Qalandars"
+],
+"a": 2
+},
+{
+"q": "Which franchise won the 2017 Pakistan Super League?",
+"o": [
+"Karachi Kings",
+"Islamabad United",
+"Peshawar Zalmi",
+"Quetta Gladiators"
+],
+"a": 2
+},
+{
+"q": "Which franchise won the 2018 Pakistan Super League?",
+"o": [
+"Peshawar Zalmi",
+"Islamabad United",
+"Karachi Kings",
+"Lahore Qalandars"
+],
+"a": 1
+},
+{
+"q": "Which franchise won the 2019 Pakistan Super League?",
+"o": [
+"Quetta Gladiators",
+"Karachi Kings",
+"Islamabad United",
+"Lahore Qalandars"
+],
+"a": 0
+},
+{
+"q": "Which franchise won the 2020 Pakistan Super League?",
+"o": [
+"Peshawar Zalmi",
+"Karachi Kings",
+"Lahore Qalandars",
+"Quetta Gladiators"
+],
+"a": 1
+},
+{
+"q": "Which franchise won the 2021 Pakistan Super League?",
+"o": [
+"Islamabad United",
+"Lahore Qalandars",
+"Quetta Gladiators",
+"Multan Sultans"
+],
+"a": 3
+},
+{
+"q": "Which franchise won the 2022 Pakistan Super League?",
+"o": [
+"Quetta Gladiators",
+"Karachi Kings",
+"Lahore Qalandars",
+"Islamabad United"
+],
+"a": 2
+},
+{
+"q": "Which franchise won the 2023 Pakistan Super League?",
+"o": [
+"Islamabad United",
+"Quetta Gladiators",
+"Lahore Qalandars",
+"Karachi Kings"
+],
+"a": 2
+},
+{
+"q": "Which franchise won the 2024 Pakistan Super League?",
+"o": [
+"Multan Sultans",
+"Karachi Kings",
+"Islamabad United",
+"Lahore Qalandars"
+],
+"a": 2
+},
+{
+"q": "Which franchise won the 2025 Pakistan Super League?",
+"o": [
+"Karachi Kings",
+"Peshawar Zalmi",
+"Quetta Gladiators",
+"Lahore Qalandars"
+],
+"a": 3
+},
+{
+"q": "Which team was Pakistan’s first Test series opponent (1952)?",
+"o": [
+"India",
+"England",
+"Australia",
+"Sri Lanka"
+],
+"a": 0
+},
+{
+"q": "Which team was Pakistan’s opponent in the 1992 World Cup final?",
+"o": [
+"India",
+"Sri Lanka",
+"Australia",
+"England"
+],
+"a": 3
+},
+{
+"q": "Which team was Pakistan’s opponent in the 1999 World Cup final?",
+"o": [
+"Australia",
+"Sri Lanka",
+"England",
+"India"
+],
+"a": 0
+},
+{
+"q": "Which team was Pakistan’s opponent in the 2007 T20 World Cup final?",
+"o": [
+"Australia",
+"India",
+"England",
+"Sri Lanka"
+],
+"a": 1
+},
+{
+"q": "Which team was Pakistan’s opponent in the 2009 T20 World Cup final?",
+"o": [
+"Australia",
+"England",
+"Sri Lanka",
+"India"
+],
+"a": 2
+},
+{
+"q": "Which team was Pakistan’s opponent in the 2017 Champions Trophy final?",
+"o": [
+"England",
+"Australia",
+"Sri Lanka",
+"India"
+],
+"a": 3
+},
+{
+"q": "Which team was Pakistan’s opponent in the 2022 T20 World Cup final?",
+"o": [
+"Australia",
+"India",
+"Sri Lanka",
+"England"
+],
+"a": 3
+},
+{
+"q": "Which team was Pakistan’s opponent in its first Test victory?",
+"o": [
+"England",
+"Australia",
+"Sri Lanka",
+"India"
+],
+"a": 3
+},
+{
+"q": "Which team was Pakistan’s opponent in the 1986 Austral-Asia Cup final?",
+"o": [
+"England",
+"India",
+"Sri Lanka",
+"Australia"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 1992 ODI World Cup final?",
+"o": [
+"Johannesburg",
+"Mumbai",
+"Lahore",
+"Melbourne"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1999 ODI World Cup final?",
+"o": [
+"Ahmedabad",
+"Johannesburg",
+"Mumbai",
+"London"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 2009 T20 World Cup final?",
+"o": [
+"Johannesburg",
+"Mumbai",
+"London",
+"Lahore"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 2017 Champions Trophy final?",
+"o": [
+"Melbourne",
+"London",
+"Lahore",
+"Johannesburg"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 2007 T20 World Cup final?",
+"o": [
+"London",
+"Johannesburg",
+"Ahmedabad",
+"Melbourne"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 2022 T20 World Cup final?",
+"o": [
+"Melbourne",
+"Ahmedabad",
+"Johannesburg",
+"Sharjah"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1996 ODI World Cup final?",
+"o": [
+"Ahmedabad",
+"Mumbai",
+"Johannesburg",
+"Lahore"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 2011 ODI World Cup final?",
+"o": [
+"Melbourne",
+"Lahore",
+"Sharjah",
+"Mumbai"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 2023 ODI World Cup final?",
+"o": [
+"Sharjah",
+"Johannesburg",
+"Lahore",
+"Ahmedabad"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1986 Austral-Asia Cup final?",
+"o": [
+"Johannesburg",
+"Lahore",
+"London",
+"Sharjah"
+],
+"a": 3
+},
+{
+"q": "Which team won the ICC Men’s T20 World Cup 2026?",
+"o": [
+"England",
+"New Zealand",
+"South Africa",
+"India"
+],
+"a": 3
+},
+{
+"q": "Whom did India beat in the final of the ICC Men’s T20 World Cup 2026?",
+"o": [
+"New Zealand",
+"England",
+"South Africa",
+"Australia"
+],
+"a": 0
+},
+{
+"q": "Where was the final of the ICC Men’s T20 World Cup 2026 played?",
+"o": [
+"Colombo",
+"Ahmedabad",
+"Kolkata",
+"Mumbai"
+],
+"a": 1
+},
+{
+"q": "Which two countries co-hosted the ICC Men’s T20 World Cup 2026?",
+"o": [
+"Australia and New Zealand",
+"India and Bangladesh",
+"West Indies and USA",
+"India and Sri Lanka"
+],
+"a": 3
+},
+{
+"q": "By what margin did India win the T20 World Cup 2026 final?",
+"o": [
+"9 wickets",
+"5 wickets",
+"96 runs",
+"7 runs"
+],
+"a": 2
+},
+{
+"q": "With the 2026 title, India became the first team to win the Men’s T20 World Cup:",
+"o": [
+"Away from home",
+"Four times",
+"Twice",
+"Three times"
+],
+"a": 3
+},
+{
+"q": "Who captained India to the T20 World Cup 2026 title?",
+"o": [
+"Hardik Pandya",
+"Shubman Gill",
+"Rohit Sharma",
+"Suryakumar Yadav"
+],
+"a": 3
+},
+{
+"q": "Who was named Player of the Tournament at the ICC Men’s T20 World Cup 2026?",
+"o": [
+"Mitchell Santner",
+"Sanju Samson",
+"Jasprit Bumrah",
+"Abhishek Sharma"
+],
+"a": 1
+},
+{
+"q": "Which countries will host the next ICC Men’s T20 World Cup in 2028?",
+"o": [
+"South Africa and Zimbabwe",
+"Australia and New Zealand",
+"England and Ireland",
+"Pakistan and UAE"
+],
+"a": 1
+}
+],
+"notice": "From the Justujuu sports and Nobel Prize bank. Answers were checked against official records (ICC, FIFA, FIH, Olympedia, nobelprize.org) and news reports in December 2026; the 2025 and 2026 results are included."
+},
+{
+"name": "Sports: Hockey, Football and Squash",
+"qs": [
+{
+"q": "Which country won the 1971 men’s Hockey World Cup?",
+"o": [
+"Australia",
+"Germany",
+"Belgium",
+"Pakistan"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1973 men’s Hockey World Cup?",
+"o": [
+"Australia",
+"Netherlands",
+"India",
+"Germany"
+],
+"a": 1
+},
+{
+"q": "Which country won the 1975 men’s Hockey World Cup?",
+"o": [
+"Germany",
+"Belgium",
+"Pakistan",
+"India"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1978 men’s Hockey World Cup?",
+"o": [
+"Australia",
+"India",
+"Pakistan",
+"Germany"
+],
+"a": 2
+},
+{
+"q": "Which country won the 1982 men’s Hockey World Cup?",
+"o": [
+"India",
+"Australia",
+"Germany",
+"Pakistan"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1986 men’s Hockey World Cup?",
+"o": [
+"India",
+"Australia",
+"Pakistan",
+"Germany"
+],
+"a": 1
+},
+{
+"q": "Which country won the 1990 men’s Hockey World Cup?",
+"o": [
+"Netherlands",
+"Germany",
+"Pakistan",
+"Belgium"
+],
+"a": 0
+},
+{
+"q": "Which country won the 1994 men’s Hockey World Cup?",
+"o": [
+"Netherlands",
+"Belgium",
+"Pakistan",
+"India"
+],
+"a": 2
+},
+{
+"q": "Which country won the 1998 men’s Hockey World Cup?",
+"o": [
+"Netherlands",
+"Belgium",
+"India",
+"Germany"
+],
+"a": 0
+},
+{
+"q": "Which country won the 2002 men’s Hockey World Cup?",
+"o": [
+"Pakistan",
+"Germany",
+"Belgium",
+"Australia"
+],
+"a": 1
+},
+{
+"q": "Which country won the 2006 men’s Hockey World Cup?",
+"o": [
+"Germany",
+"Netherlands",
+"India",
+"Australia"
+],
+"a": 0
+},
+{
+"q": "Which country won the 2010 men’s Hockey World Cup?",
+"o": [
+"India",
+"Australia",
+"Germany",
+"Pakistan"
+],
+"a": 1
+},
+{
+"q": "Which country won the 2014 men’s Hockey World Cup?",
+"o": [
+"Australia",
+"Germany",
+"India",
+"Belgium"
+],
+"a": 0
+},
+{
+"q": "Which country won the 2018 men’s Hockey World Cup?",
+"o": [
+"Belgium",
+"Netherlands",
+"Australia",
+"Pakistan"
+],
+"a": 0
+},
+{
+"q": "Which country won the 2023 men’s Hockey World Cup?",
+"o": [
+"Australia",
+"Germany",
+"Belgium",
+"Netherlands"
+],
+"a": 1
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1956 Melbourne Olympics?",
+"o": [
+"No medal",
+"Bronze",
+"Gold",
+"Silver"
+],
+"a": 3
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1960 Rome Olympics?",
+"o": [
+"Gold",
+"Bronze",
+"Silver",
+"No medal"
+],
+"a": 0
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1964 Tokyo Olympics?",
+"o": [
+"Silver",
+"Gold",
+"No medal",
+"Bronze"
+],
+"a": 0
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1968 Mexico City Olympics?",
+"o": [
+"Silver",
+"Gold",
+"Bronze",
+"No medal"
+],
+"a": 1
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1972 Munich Olympics?",
+"o": [
+"Silver",
+"Gold",
+"Bronze",
+"No medal"
+],
+"a": 0
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1976 Montreal Olympics?",
+"o": [
+"No medal",
+"Bronze",
+"Silver",
+"Gold"
+],
+"a": 1
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1984 Los Angeles Olympics?",
+"o": [
+"Silver",
+"Bronze",
+"Gold",
+"No medal"
+],
+"a": 2
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1992 Barcelona Olympics?",
+"o": [
+"Silver",
+"Gold",
+"Bronze",
+"No medal"
+],
+"a": 2
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1988 Seoul Olympics?",
+"o": [
+"Gold",
+"No medal",
+"Bronze",
+"Silver"
+],
+"a": 1
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1948 London Olympics?",
+"o": [
+"No medal",
+"Silver",
+"Gold",
+"Bronze"
+],
+"a": 0
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1952 Helsinki Olympics?",
+"o": [
+"Bronze",
+"No medal",
+"Gold",
+"Silver"
+],
+"a": 1
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1958 Tokyo Asian Games?",
+"o": [
+"Silver",
+"Bronze",
+"Gold",
+"No medal"
+],
+"a": 2
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1962 Jakarta Asian Games?",
+"o": [
+"Silver",
+"Gold",
+"No medal",
+"Bronze"
+],
+"a": 1
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1966 Bangkok Asian Games?",
+"o": [
+"Gold",
+"Bronze",
+"Silver",
+"No medal"
+],
+"a": 2
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1970 Bangkok Asian Games?",
+"o": [
+"Gold",
+"Bronze",
+"Silver",
+"No medal"
+],
+"a": 0
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1974 Tehran Asian Games?",
+"o": [
+"No medal",
+"Gold",
+"Bronze",
+"Silver"
+],
+"a": 1
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1978 Bangkok Asian Games?",
+"o": [
+"Gold",
+"Silver",
+"No medal",
+"Bronze"
+],
+"a": 0
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1982 New Delhi Asian Games?",
+"o": [
+"Silver",
+"Gold",
+"Bronze",
+"No medal"
+],
+"a": 1
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1986 Seoul Asian Games?",
+"o": [
+"No medal",
+"Gold",
+"Bronze",
+"Silver"
+],
+"a": 3
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1990 Beijing Asian Games?",
+"o": [
+"No medal",
+"Silver",
+"Bronze",
+"Gold"
+],
+"a": 3
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1994 Hiroshima Asian Games?",
+"o": [
+"Bronze",
+"Silver",
+"No medal",
+"Gold"
+],
+"a": 0
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 1998 Bangkok Asian Games?",
+"o": [
+"Bronze",
+"No medal",
+"Silver",
+"Gold"
+],
+"a": 0
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 2006 Doha Asian Games?",
+"o": [
+"Gold",
+"No medal",
+"Silver",
+"Bronze"
+],
+"a": 3
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 2010 Guangzhou Asian Games?",
+"o": [
+"Bronze",
+"Silver",
+"Gold",
+"No medal"
+],
+"a": 2
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 2014 Incheon Asian Games?",
+"o": [
+"Gold",
+"No medal",
+"Silver",
+"Bronze"
+],
+"a": 2
+},
+{
+"q": "What was Pakistan’s men’s hockey medal result at the 2018 Jakarta Asian Games?",
+"o": [
+"Bronze",
+"Silver",
+"No medal",
+"Gold"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the men’s 1971 Hockey World Cup?",
+"o": [
+"Mumbai",
+"Buenos Aires",
+"Barcelona",
+"Mönchengladbach"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the men’s 1978 Hockey World Cup?",
+"o": [
+"London",
+"Mumbai",
+"Buenos Aires",
+"Sydney"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the men’s 1982 Hockey World Cup?",
+"o": [
+"London",
+"Mumbai",
+"Sydney",
+"New Delhi"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the men’s 1990 Hockey World Cup?",
+"o": [
+"The Hague",
+"Lahore",
+"Bhubaneswar",
+"New Delhi"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the men’s 1994 Hockey World Cup?",
+"o": [
+"Barcelona",
+"Lahore",
+"Sydney",
+"Bhubaneswar"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the men’s 2010 Hockey World Cup?",
+"o": [
+"Sydney",
+"Mumbai",
+"London",
+"New Delhi"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the men’s 2014 Hockey World Cup?",
+"o": [
+"Bhubaneswar",
+"Barcelona",
+"London",
+"The Hague"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the men’s 2018 Hockey World Cup?",
+"o": [
+"London",
+"Mönchengladbach",
+"Bhubaneswar",
+"New Delhi"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the men’s 1986 Hockey World Cup?",
+"o": [
+"Bhubaneswar",
+"The Hague",
+"Mumbai",
+"London"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the men’s 2006 Hockey World Cup?",
+"o": [
+"Mönchengladbach",
+"Bhubaneswar",
+"Buenos Aires",
+"Mumbai"
+],
+"a": 0
+},
+{
+"q": "How many players per side are on the field in field hockey?",
+"o": [
+"60",
+"7",
+"4",
+"11"
+],
+"a": 3
+},
+{
+"q": "How many quarters are there in a field hockey match?",
+"o": [
+"15",
+"60",
+"7",
+"4"
+],
+"a": 3
+},
+{
+"q": "How long is each quarter in field hockey, in minutes?",
+"o": [
+"11",
+"7",
+"15",
+"4"
+],
+"a": 2
+},
+{
+"q": "How many minutes of regulation play are there in a field hockey match?",
+"o": [
+"60",
+"7",
+"14.63",
+"11"
+],
+"a": 0
+},
+{
+"q": "About how many yards from the goal line is the penalty spot in field hockey?",
+"o": [
+"11",
+"14.63",
+"15",
+"7"
+],
+"a": 3
+},
+{
+"q": "What is the approximate radius of the shooting circle in field hockey, in metres?",
+"o": [
+"11",
+"7",
+"14.63",
+"60"
+],
+"a": 2
+},
+{
+"q": "Which country won the 1930 FIFA men’s World Cup?",
+"o": [
+"Spain",
+"England",
+"Argentina",
+"Uruguay"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1934 FIFA men’s World Cup?",
+"o": [
+"West Germany",
+"Italy",
+"Brazil",
+"England"
+],
+"a": 1
+},
+{
+"q": "Which country won the 1938 FIFA men’s World Cup?",
+"o": [
+"Italy",
+"Brazil",
+"Spain",
+"Argentina"
+],
+"a": 0
+},
+{
+"q": "Which country won the 1950 FIFA men’s World Cup?",
+"o": [
+"Germany",
+"Spain",
+"Argentina",
+"Uruguay"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1954 FIFA men’s World Cup?",
+"o": [
+"Germany",
+"Spain",
+"Brazil",
+"West Germany"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1958 FIFA men’s World Cup?",
+"o": [
+"Italy",
+"France",
+"England",
+"Brazil"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1962 FIFA men’s World Cup?",
+"o": [
+"Uruguay",
+"West Germany",
+"France",
+"Brazil"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1966 FIFA men’s World Cup?",
+"o": [
+"Germany",
+"Spain",
+"England",
+"France"
+],
+"a": 2
+},
+{
+"q": "Which country won the 1970 FIFA men’s World Cup?",
+"o": [
+"Brazil",
+"Argentina",
+"West Germany",
+"Spain"
+],
+"a": 0
+},
+{
+"q": "Which country won the 1974 FIFA men’s World Cup?",
+"o": [
+"Argentina",
+"West Germany",
+"England",
+"Italy"
+],
+"a": 1
+},
+{
+"q": "Which country won the 1978 FIFA men’s World Cup?",
+"o": [
+"France",
+"Argentina",
+"Spain",
+"Germany"
+],
+"a": 1
+},
+{
+"q": "Which country won the 1982 FIFA men’s World Cup?",
+"o": [
+"Brazil",
+"Argentina",
+"Germany",
+"Italy"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1986 FIFA men’s World Cup?",
+"o": [
+"France",
+"Germany",
+"Spain",
+"Argentina"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1990 FIFA men’s World Cup?",
+"o": [
+"Uruguay",
+"West Germany",
+"Germany",
+"Argentina"
+],
+"a": 1
+},
+{
+"q": "Which country won the 1994 FIFA men’s World Cup?",
+"o": [
+"France",
+"Uruguay",
+"England",
+"Brazil"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1998 FIFA men’s World Cup?",
+"o": [
+"Italy",
+"France",
+"Germany",
+"Argentina"
+],
+"a": 1
+},
+{
+"q": "Which country won the 2002 FIFA men’s World Cup?",
+"o": [
+"France",
+"Brazil",
+"Spain",
+"Uruguay"
+],
+"a": 1
+},
+{
+"q": "Which country won the 2006 FIFA men’s World Cup?",
+"o": [
+"West Germany",
+"Spain",
+"Germany",
+"Italy"
+],
+"a": 3
+},
+{
+"q": "Which country won the 2010 FIFA men’s World Cup?",
+"o": [
+"Italy",
+"West Germany",
+"Uruguay",
+"Spain"
+],
+"a": 3
+},
+{
+"q": "Which country won the 2014 FIFA men’s World Cup?",
+"o": [
+"Spain",
+"Italy",
+"Germany",
+"England"
+],
+"a": 2
+},
+{
+"q": "Which country won the 2018 FIFA men’s World Cup?",
+"o": [
+"France",
+"Argentina",
+"West Germany",
+"Germany"
+],
+"a": 0
+},
+{
+"q": "Which country won the 2022 FIFA men’s World Cup?",
+"o": [
+"West Germany",
+"Uruguay",
+"Argentina",
+"Brazil"
+],
+"a": 2
+},
+{
+"q": "Which country hosted the 1930 FIFA men’s World Cup?",
+"o": [
+"Sweden",
+"South Africa",
+"United States",
+"Uruguay"
+],
+"a": 3
+},
+{
+"q": "Which country hosted the 1934 FIFA men’s World Cup?",
+"o": [
+"Mexico",
+"South Africa",
+"Italy",
+"Germany"
+],
+"a": 2
+},
+{
+"q": "Which country hosted the 1938 FIFA men’s World Cup?",
+"o": [
+"France",
+"Argentina",
+"United States",
+"Sweden"
+],
+"a": 0
+},
+{
+"q": "Which country hosted the 1950 FIFA men’s World Cup?",
+"o": [
+"Brazil",
+"Uruguay",
+"Argentina",
+"West Germany"
+],
+"a": 0
+},
+{
+"q": "Which country hosted the 1954 FIFA men’s World Cup?",
+"o": [
+"Argentina",
+"Switzerland",
+"Russia",
+"Germany"
+],
+"a": 1
+},
+{
+"q": "Which country hosted the 1958 FIFA men’s World Cup?",
+"o": [
+"Spain",
+"Mexico",
+"Sweden",
+"Brazil"
+],
+"a": 2
+},
+{
+"q": "Which country hosted the 1962 FIFA men’s World Cup?",
+"o": [
+"Chile",
+"Spain",
+"Russia",
+"Brazil"
+],
+"a": 0
+},
+{
+"q": "Which country hosted the 1966 FIFA men’s World Cup?",
+"o": [
+"Sweden",
+"England",
+"Italy",
+"Argentina"
+],
+"a": 1
+},
+{
+"q": "Which country hosted the 1970 FIFA men’s World Cup?",
+"o": [
+"Mexico",
+"Chile",
+"Spain",
+"United States"
+],
+"a": 0
+},
+{
+"q": "Which country hosted the 1974 FIFA men’s World Cup?",
+"o": [
+"West Germany",
+"Mexico",
+"United States",
+"Russia"
+],
+"a": 0
+},
+{
+"q": "Which country hosted the 1978 FIFA men’s World Cup?",
+"o": [
+"Argentina",
+"Germany",
+"Qatar",
+"Switzerland"
+],
+"a": 0
+},
+{
+"q": "Which country hosted the 1982 FIFA men’s World Cup?",
+"o": [
+"France",
+"Spain",
+"Germany",
+"Qatar"
+],
+"a": 1
+},
+{
+"q": "Which country hosted the 1986 FIFA men’s World Cup?",
+"o": [
+"Germany",
+"Italy",
+"United States",
+"Mexico"
+],
+"a": 3
+},
+{
+"q": "Which country hosted the 1990 FIFA men’s World Cup?",
+"o": [
+"Switzerland",
+"Mexico",
+"Italy",
+"Chile"
+],
+"a": 2
+},
+{
+"q": "Which country hosted the 1994 FIFA men’s World Cup?",
+"o": [
+"Argentina",
+"Spain",
+"United States",
+"Italy"
+],
+"a": 2
+},
+{
+"q": "Which country hosted the 1998 FIFA men’s World Cup?",
+"o": [
+"France",
+"Spain",
+"Argentina",
+"Russia"
+],
+"a": 0
+},
+{
+"q": "Which country hosted the 2006 FIFA men’s World Cup?",
+"o": [
+"Russia",
+"Qatar",
+"Germany",
+"Spain"
+],
+"a": 2
+},
+{
+"q": "Which country hosted the 2010 FIFA men’s World Cup?",
+"o": [
+"South Africa",
+"Uruguay",
+"France",
+"Brazil"
+],
+"a": 0
+},
+{
+"q": "Which country hosted the 2014 FIFA men’s World Cup?",
+"o": [
+"Switzerland",
+"Qatar",
+"Brazil",
+"Italy"
+],
+"a": 2
+},
+{
+"q": "Which country hosted the 2018 FIFA men’s World Cup?",
+"o": [
+"Argentina",
+"Spain",
+"Qatar",
+"Russia"
+],
+"a": 3
+},
+{
+"q": "Which country hosted the 2022 FIFA men’s World Cup?",
+"o": [
+"Germany",
+"Argentina",
+"Italy",
+"Qatar"
+],
+"a": 3
+},
+{
+"q": "What does FIFA stand for?",
+"o": [
+"Fédération Internationale de Football Association",
+"Asian Football Confederation",
+"Pakistan Football Federation",
+"International Football Association Board"
+],
+"a": 0
+},
+{
+"q": "What does AFC stand for?",
+"o": [
+"Asian Football Confederation",
+"Union of European Football Associations",
+"International Football Association Board",
+"South Asian Football Federation"
+],
+"a": 0
+},
+{
+"q": "What does UEFA stand for?",
+"o": [
+"Fédération Internationale de Football Association",
+"International Football Association Board",
+"Pakistan Football Federation",
+"Union of European Football Associations"
+],
+"a": 3
+},
+{
+"q": "What does PFF stand for?",
+"o": [
+"Pakistan Football Federation",
+"Fédération Internationale de Football Association",
+"International Football Association Board",
+"South Asian Football Federation"
+],
+"a": 0
+},
+{
+"q": "What does SAFF stand for?",
+"o": [
+"South Asian Football Federation",
+"Fédération Internationale de Football Association",
+"International Football Association Board",
+"Union of European Football Associations"
+],
+"a": 0
+},
+{
+"q": "What does IFAB stand for?",
+"o": [
+"Union of European Football Associations",
+"International Football Association Board",
+"Fédération Internationale de Football Association",
+"Asian Football Confederation"
+],
+"a": 1
+},
+{
+"q": "How many British Open men’s singles titles did Jahangir Khan win?",
+"o": [
+"4",
+"10",
+"7",
+"6"
+],
+"a": 1
+},
+{
+"q": "How many British Open men’s singles titles did Jansher Khan win?",
+"o": [
+"10",
+"1",
+"6",
+"4"
+],
+"a": 2
+},
+{
+"q": "How many British Open men’s singles titles did Hashim Khan win?",
+"o": [
+"6",
+"10",
+"7",
+"4"
+],
+"a": 2
+},
+{
+"q": "How many British Open men’s singles titles did Azam Khan win?",
+"o": [
+"1",
+"4",
+"6",
+"10"
+],
+"a": 1
+},
+{
+"q": "How many British Open men’s singles titles did Roshan Khan win?",
+"o": [
+"7",
+"1",
+"6",
+"4"
+],
+"a": 1
+},
+{
+"q": "How many British Open men’s singles titles did Qamar Zaman win?",
+"o": [
+"7",
+"10",
+"6",
+"1"
+],
+"a": 3
+},
+{
+"q": "How many British Open men’s singles titles did Mohibullah Khan (senior) win?",
+"o": [
+"6",
+"10",
+"7",
+"1"
+],
+"a": 3
+},
+{
+"q": "How many men’s World Open / World Championship singles titles did Jahangir Khan win?",
+"o": [
+"8",
+"6",
+"3",
+"4"
+],
+"a": 1
+},
+{
+"q": "How many men’s World Open / World Championship singles titles did Jansher Khan win?",
+"o": [
+"6",
+"8",
+"3",
+"4"
+],
+"a": 1
+},
+{
+"q": "How many men’s World Open / World Championship singles titles did Geoff Hunt win?",
+"o": [
+"3",
+"4",
+"6",
+"8"
+],
+"a": 1
+},
+{
+"q": "How many men’s World Open / World Championship singles titles did Ramy Ashour win?",
+"o": [
+"8",
+"6",
+"4",
+"3"
+],
+"a": 3
+},
+{
+"q": "How many men’s World Open / World Championship singles titles did Nick Matthew win?",
+"o": [
+"8",
+"3",
+"4",
+"6"
+],
+"a": 1
+},
+{
+"q": "How many men’s World Open / World Championship singles titles did Amr Shabana win?",
+"o": [
+"3",
+"4",
+"6",
+"8"
+],
+"a": 1
+},
+{
+"q": "Which Pakistani won the men’s British Open squash title in 1951?",
+"o": [
+"Jahangir Khan",
+"Hashim Khan",
+"Jansher Khan",
+"Roshan Khan"
+],
+"a": 1
+},
+{
+"q": "Which Pakistani won the men’s British Open squash title in 1957?",
+"o": [
+"Roshan Khan",
+"Mohibullah Khan (senior)",
+"Azam Khan",
+"Jansher Khan"
+],
+"a": 0
+},
+{
+"q": "Which Pakistani won the men’s British Open squash title in 1959?",
+"o": [
+"Jansher Khan",
+"Hashim Khan",
+"Azam Khan",
+"Qamar Zaman"
+],
+"a": 2
+},
+{
+"q": "Which Pakistani won the men’s British Open squash title in 1963?",
+"o": [
+"Mohibullah Khan (senior)",
+"Jansher Khan",
+"Hashim Khan",
+"Azam Khan"
+],
+"a": 0
+},
+{
+"q": "Which Pakistani won the men’s British Open squash title in 1975?",
+"o": [
+"Jahangir Khan",
+"Qamar Zaman",
+"Roshan Khan",
+"Jansher Khan"
+],
+"a": 1
+},
+{
+"q": "Which Pakistani won the men’s British Open squash title in 1982?",
+"o": [
+"Jahangir Khan",
+"Hashim Khan",
+"Roshan Khan",
+"Azam Khan"
+],
+"a": 0
+},
+{
+"q": "Which Pakistani won the men’s British Open squash title in 1992?",
+"o": [
+"Jansher Khan",
+"Roshan Khan",
+"Mohibullah Khan (senior)",
+"Qamar Zaman"
+],
+"a": 0
+},
+{
+"q": "Who won the men’s World Open squash championship in 1981?",
+"o": [
+"Jansher Khan",
+"Jahangir Khan",
+"Geoff Hunt",
+"Rodney Martin"
+],
+"a": 1
+},
+{
+"q": "Who won the men’s World Open squash championship in 1982?",
+"o": [
+"Geoff Hunt",
+"Rodney Martin",
+"Jansher Khan",
+"Jahangir Khan"
+],
+"a": 3
+},
+{
+"q": "Who won the men’s World Open squash championship in 1983?",
+"o": [
+"Geoff Hunt",
+"Rodney Martin",
+"Jahangir Khan",
+"Jansher Khan"
+],
+"a": 2
+},
+{
+"q": "Who won the men’s World Open squash championship in 1984?",
+"o": [
+"Rodney Martin",
+"Jahangir Khan",
+"Geoff Hunt",
+"Jansher Khan"
+],
+"a": 1
+},
+{
+"q": "Who won the men’s World Open squash championship in 1985?",
+"o": [
+"Jahangir Khan",
+"Rodney Martin",
+"Geoff Hunt",
+"Jansher Khan"
+],
+"a": 0
+},
+{
+"q": "Who won the men’s World Open squash championship in 1987?",
+"o": [
+"Geoff Hunt",
+"Jahangir Khan",
+"Rodney Martin",
+"Jansher Khan"
+],
+"a": 3
+},
+{
+"q": "Who won the men’s World Open squash championship in 1988?",
+"o": [
+"Geoff Hunt",
+"Jahangir Khan",
+"Rodney Martin",
+"Jansher Khan"
+],
+"a": 1
+},
+{
+"q": "Who won the men’s World Open squash championship in 1989?",
+"o": [
+"Rodney Martin",
+"Geoff Hunt",
+"Jansher Khan",
+"Jahangir Khan"
+],
+"a": 2
+},
+{
+"q": "Who won the men’s World Open squash championship in 1990?",
+"o": [
+"Jahangir Khan",
+"Geoff Hunt",
+"Jansher Khan",
+"Rodney Martin"
+],
+"a": 2
+},
+{
+"q": "Who won the men’s World Open squash championship in 1991?",
+"o": [
+"Jansher Khan",
+"Rodney Martin",
+"Jahangir Khan",
+"Geoff Hunt"
+],
+"a": 1
+},
+{
+"q": "Who won the men’s World Open squash championship in 1992?",
+"o": [
+"Jansher Khan",
+"Jahangir Khan",
+"Geoff Hunt",
+"Rodney Martin"
+],
+"a": 0
+},
+{
+"q": "Who won the men’s World Open squash championship in 1993?",
+"o": [
+"Jahangir Khan",
+"Jansher Khan",
+"Rodney Martin",
+"Geoff Hunt"
+],
+"a": 1
+},
+{
+"q": "Who won the men’s World Open squash championship in 1994?",
+"o": [
+"Geoff Hunt",
+"Rodney Martin",
+"Jahangir Khan",
+"Jansher Khan"
+],
+"a": 3
+},
+{
+"q": "Who won the men’s World Open squash championship in 1995?",
+"o": [
+"Jahangir Khan",
+"Rodney Martin",
+"Geoff Hunt",
+"Jansher Khan"
+],
+"a": 3
+},
+{
+"q": "Who won the men’s World Open squash championship in 1996?",
+"o": [
+"Geoff Hunt",
+"Jansher Khan",
+"Jahangir Khan",
+"Rodney Martin"
+],
+"a": 1
+},
+{
+"q": "Who won the men’s World Open squash championship in 1980?",
+"o": [
+"Jahangir Khan",
+"Geoff Hunt",
+"Jansher Khan",
+"Rodney Martin"
+],
+"a": 1
+},
+{
+"q": "Which country won the FIFA World Cup 2026?",
+"o": [
+"France",
+"Argentina",
+"Brazil",
+"Spain"
+],
+"a": 3
+},
+{
+"q": "Whom did Spain beat in the FIFA World Cup 2026 final?",
+"o": [
+"Portugal",
+"Argentina",
+"Germany",
+"France"
+],
+"a": 1
+},
+{
+"q": "Who scored the only goal of the FIFA World Cup 2026 final, in extra time?",
+"o": [
+"Lamine Yamal",
+"Mikel Merino",
+"Lionel Messi",
+"Ferran Torres"
+],
+"a": 3
+},
+{
+"q": "Where was the FIFA World Cup 2026 final played?",
+"o": [
+"Rose Bowl, Pasadena",
+"New York New Jersey Stadium, East Rutherford",
+"BMO Field, Toronto",
+"Estadio Azteca, Mexico City"
+],
+"a": 1
+},
+{
+"q": "Which three countries jointly hosted the FIFA World Cup 2026?",
+"o": [
+"United States, Canada and Brazil",
+"Canada, Mexico and Cuba",
+"United States, Canada and Mexico",
+"United States, Mexico and Costa Rica"
+],
+"a": 2
+},
+{
+"q": "The FIFA World Cup 2026 was the first with how many teams?",
+"o": [
+"48",
+"40",
+"32",
+"64"
+],
+"a": 0
+},
+{
+"q": "The 2026 title was Spain’s FIFA World Cup win number:",
+"o": [
+"One",
+"Four",
+"Three",
+"Two"
+],
+"a": 3
+},
+{
+"q": "Which three countries will be the main hosts of the FIFA World Cup 2030?",
+"o": [
+"Brazil, Colombia and Chile",
+"England, Scotland and Ireland",
+"Morocco, Portugal and Spain",
+"Saudi Arabia, Egypt and Greece"
+],
+"a": 2
+},
+{
+"q": "Which country will host the FIFA World Cup 2034?",
+"o": [
+"Australia",
+"Saudi Arabia",
+"Qatar",
+"China"
+],
+"a": 1
+}
+],
+"notice": "From the Justujuu sports and Nobel Prize bank. Answers were checked against official records (ICC, FIFA, FIH, Olympedia, nobelprize.org) and news reports in December 2026; the 2025 and 2026 results are included."
+},
+{
+"name": "Sports: Olympic, Asian and Commonwealth Games",
+"qs": [
+{
+"q": "Which city hosted the 1896 Summer Olympics?",
+"o": [
+"Munich",
+"Berlin",
+"Atlanta",
+"Athens"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1900 Summer Olympics?",
+"o": [
+"Rome",
+"Mexico City",
+"Paris",
+"Melbourne"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1904 Summer Olympics?",
+"o": [
+"Seoul",
+"St Louis",
+"Beijing",
+"London"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 1908 Summer Olympics?",
+"o": [
+"London",
+"Antwerp",
+"Tokyo",
+"Beijing"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1912 Summer Olympics?",
+"o": [
+"Stockholm",
+"Helsinki",
+"Amsterdam",
+"Los Angeles"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1920 Summer Olympics?",
+"o": [
+"Amsterdam",
+"Beijing",
+"Moscow",
+"Antwerp"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1924 Summer Olympics?",
+"o": [
+"Rio de Janeiro",
+"Atlanta",
+"Paris",
+"Beijing"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1928 Summer Olympics?",
+"o": [
+"Stockholm",
+"St Louis",
+"Montreal",
+"Amsterdam"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1932 Summer Olympics?",
+"o": [
+"Atlanta",
+"Helsinki",
+"Los Angeles",
+"Paris"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1936 Summer Olympics?",
+"o": [
+"Berlin",
+"Paris",
+"Montreal",
+"Melbourne"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1948 Summer Olympics?",
+"o": [
+"Sydney",
+"St Louis",
+"Beijing",
+"London"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1952 Summer Olympics?",
+"o": [
+"Montreal",
+"Beijing",
+"Helsinki",
+"Atlanta"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1956 Summer Olympics?",
+"o": [
+"Paris",
+"Stockholm",
+"Seoul",
+"Melbourne"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1960 Summer Olympics?",
+"o": [
+"Rome",
+"Seoul",
+"Brisbane",
+"St Louis"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1964 Summer Olympics?",
+"o": [
+"Brisbane",
+"Seoul",
+"Tokyo",
+"Montreal"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1968 Summer Olympics?",
+"o": [
+"Tokyo",
+"Helsinki",
+"Mexico City",
+"Munich"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1972 Summer Olympics?",
+"o": [
+"Munich",
+"Melbourne",
+"Beijing",
+"St Louis"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1976 Summer Olympics?",
+"o": [
+"Rio de Janeiro",
+"Helsinki",
+"Montreal",
+"Berlin"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1980 Summer Olympics?",
+"o": [
+"Atlanta",
+"Moscow",
+"Rio de Janeiro",
+"Stockholm"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 1984 Summer Olympics?",
+"o": [
+"Los Angeles",
+"Brisbane",
+"Sydney",
+"Stockholm"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1988 Summer Olympics?",
+"o": [
+"Seoul",
+"Melbourne",
+"Stockholm",
+"Beijing"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1992 Summer Olympics?",
+"o": [
+"Barcelona",
+"Moscow",
+"Rome",
+"Athens"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1996 Summer Olympics?",
+"o": [
+"Atlanta",
+"Montreal",
+"Amsterdam",
+"Melbourne"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 2000 Summer Olympics?",
+"o": [
+"St Louis",
+"Sydney",
+"Helsinki",
+"Stockholm"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 2004 Summer Olympics?",
+"o": [
+"Rio de Janeiro",
+"Athens",
+"Sydney",
+"Rome"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 2008 Summer Olympics?",
+"o": [
+"Stockholm",
+"Beijing",
+"Brisbane",
+"Antwerp"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 2012 Summer Olympics?",
+"o": [
+"Paris",
+"Tokyo",
+"London",
+"Munich"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 2016 Summer Olympics?",
+"o": [
+"Munich",
+"Seoul",
+"Rio de Janeiro",
+"Los Angeles"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 2020 Summer Olympics?",
+"o": [
+"Amsterdam",
+"Rio de Janeiro",
+"Rome",
+"Tokyo"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 2024 Summer Olympics?",
+"o": [
+"Paris",
+"Munich",
+"Mexico City",
+"Seoul"
+],
+"a": 0
+},
+{
+"q": "Which city will host the 2028 Summer Olympics?",
+"o": [
+"Beijing",
+"Helsinki",
+"Paris",
+"Los Angeles"
+],
+"a": 3
+},
+{
+"q": "Which city will host the 2032 Summer Olympics?",
+"o": [
+"Moscow",
+"Brisbane",
+"Rio de Janeiro",
+"London"
+],
+"a": 1
+},
+{
+"q": "In which sport did Pakistani Olympian Arshad Nadeem compete?",
+"o": [
+"Judo",
+"Weightlifting",
+"Javelin throw",
+"Hammer throw"
+],
+"a": 2
+},
+{
+"q": "In which sport did Pakistani Olympian Muhammad Bashir compete?",
+"o": [
+"Alpine skiing",
+"Wrestling",
+"Athletics",
+"Shooting"
+],
+"a": 1
+},
+{
+"q": "In which sport did Pakistani Olympian Hussain Shah compete?",
+"o": [
+"Wrestling",
+"Swimming",
+"Badminton",
+"Boxing"
+],
+"a": 3
+},
+{
+"q": "In which sport did Pakistani Olympian Muhammad Abbas compete?",
+"o": [
+"Alpine skiing",
+"Javelin throw",
+"Boxing",
+"Shooting"
+],
+"a": 0
+},
+{
+"q": "In which sport did Pakistani Olympian Ghulam Mustafa Bashir compete?",
+"o": [
+"Shooting",
+"Boxing",
+"Judo",
+"Javelin throw"
+],
+"a": 0
+},
+{
+"q": "In which sport did Pakistani Olympian Talha Talib compete?",
+"o": [
+"Judo",
+"Shooting",
+"Weightlifting",
+"Athletics"
+],
+"a": 2
+},
+{
+"q": "In which sport did Pakistani Olympian Bisma Khan compete?",
+"o": [
+"Shooting",
+"Swimming",
+"Badminton",
+"Alpine skiing"
+],
+"a": 1
+},
+{
+"q": "In which sport did Pakistani Olympian Mahoor Shahzad compete?",
+"o": [
+"Shooting",
+"Badminton",
+"Wrestling",
+"Judo"
+],
+"a": 1
+},
+{
+"q": "In which sport did Pakistani Olympian Najma Parveen compete?",
+"o": [
+"Swimming",
+"Weightlifting",
+"Alpine skiing",
+"Athletics"
+],
+"a": 3
+},
+{
+"q": "In which sport did Pakistani Olympian Shah Hussain Shah compete?",
+"o": [
+"Judo",
+"Badminton",
+"Weightlifting",
+"Javelin throw"
+],
+"a": 0
+},
+{
+"q": "In which year did Pakistan’s Olympic debut occur?",
+"o": [
+"1948",
+"2024",
+"2010",
+"1956"
+],
+"a": 0
+},
+{
+"q": "In which year did Pakistan’s first Olympic medal occur?",
+"o": [
+"1948",
+"1956",
+"1960",
+"2010"
+],
+"a": 1
+},
+{
+"q": "In which year did Pakistan’s first Olympic gold occur?",
+"o": [
+"2024",
+"1948",
+"1988",
+"1960"
+],
+"a": 3
+},
+{
+"q": "In which year did Pakistan’s first Winter Olympics appearance occur?",
+"o": [
+"1960",
+"2010",
+"1948",
+"1988"
+],
+"a": 1
+},
+{
+"q": "In which year did Arshad Nadeem’s Olympic gold occur?",
+"o": [
+"2024",
+"1948",
+"1960",
+"1988"
+],
+"a": 0
+},
+{
+"q": "In which year did Hussain Shah’s Olympic bronze occur?",
+"o": [
+"2010",
+"1956",
+"1960",
+"1988"
+],
+"a": 3
+},
+{
+"q": "In which year did Muhammad Bashir’s Olympic bronze occur?",
+"o": [
+"2010",
+"1948",
+"1956",
+"1960"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 1951 Asian Games?",
+"o": [
+"Jakarta and Palembang",
+"New Delhi",
+"Beijing",
+"Manila"
+],
+"a": 1
+},
+{
+"q": "Which city or region hosted the 1954 Asian Games?",
+"o": [
+"Beijing",
+"Doha",
+"Busan",
+"Manila"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 1958 Asian Games?",
+"o": [
+"Tokyo",
+"Tehran",
+"Seoul",
+"Beijing"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 1962 Asian Games?",
+"o": [
+"Busan",
+"Jakarta",
+"Manila",
+"Jakarta and Palembang"
+],
+"a": 1
+},
+{
+"q": "Which city or region hosted the 1966 Asian Games?",
+"o": [
+"Bangkok",
+"Riyadh",
+"Aichi–Nagoya",
+"Beijing"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 1970 Asian Games?",
+"o": [
+"Bangkok",
+"Seoul",
+"Riyadh",
+"Jakarta and Palembang"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 1974 Asian Games?",
+"o": [
+"Tokyo",
+"Tehran",
+"Doha",
+"Beijing"
+],
+"a": 1
+},
+{
+"q": "Which city or region hosted the 1978 Asian Games?",
+"o": [
+"Guangzhou",
+"Manila",
+"Bangkok",
+"Aichi–Nagoya"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 1982 Asian Games?",
+"o": [
+"Riyadh",
+"Hiroshima",
+"Doha",
+"New Delhi"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 1986 Asian Games?",
+"o": [
+"Incheon",
+"Hiroshima",
+"Seoul",
+"New Delhi"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 1990 Asian Games?",
+"o": [
+"Jakarta and Palembang",
+"Guangzhou",
+"Beijing",
+"Busan"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 1994 Asian Games?",
+"o": [
+"Hiroshima",
+"Jakarta and Palembang",
+"Incheon",
+"Busan"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 1998 Asian Games?",
+"o": [
+"Tokyo",
+"New Delhi",
+"Bangkok",
+"Aichi–Nagoya"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 2002 Asian Games?",
+"o": [
+"Seoul",
+"Busan",
+"Doha",
+"Incheon"
+],
+"a": 1
+},
+{
+"q": "Which city or region hosted the 2006 Asian Games?",
+"o": [
+"Tehran",
+"Riyadh",
+"Aichi–Nagoya",
+"Doha"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 2010 Asian Games?",
+"o": [
+"Seoul",
+"Guangzhou",
+"Incheon",
+"Tehran"
+],
+"a": 1
+},
+{
+"q": "Which city or region hosted the 2014 Asian Games?",
+"o": [
+"New Delhi",
+"Guangzhou",
+"Tokyo",
+"Incheon"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 2018 Asian Games?",
+"o": [
+"Jakarta",
+"Bangkok",
+"Jakarta and Palembang",
+"Incheon"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 2022 Asian Games?",
+"o": [
+"Busan",
+"Bangkok",
+"Seoul",
+"Hangzhou"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 2026 Asian Games?",
+"o": [
+"Manila",
+"Jakarta and Palembang",
+"Bangkok",
+"Aichi–Nagoya"
+],
+"a": 3
+},
+{
+"q": "Which city or region will host the 2030 Asian Games?",
+"o": [
+"Tokyo",
+"Jakarta and Palembang",
+"Doha",
+"Guangzhou"
+],
+"a": 2
+},
+{
+"q": "Which city or region will host the 2034 Asian Games?",
+"o": [
+"Riyadh",
+"Tokyo",
+"Hiroshima",
+"Hangzhou"
+],
+"a": 0
+},
+{
+"q": "In which event or sport did Ghulam Abbas (1990) win Asian Games gold for Pakistan?",
+"o": [
+"400 m hurdles",
+"Wrestling",
+"Squash",
+"Boxing"
+],
+"a": 0
+},
+{
+"q": "In which event or sport did Shoukat Ali (1998) win Asian Games gold for Pakistan?",
+"o": [
+"Snooker",
+"Wrestling",
+"Sailing",
+"Squash"
+],
+"a": 0
+},
+{
+"q": "In which event or sport did Zarak Jehan Khan (1998) win Asian Games gold for Pakistan?",
+"o": [
+"Boxing",
+"Snooker",
+"Squash",
+"Wrestling"
+],
+"a": 2
+},
+{
+"q": "In which event or sport did Mehrullah (2002) win Asian Games gold for Pakistan?",
+"o": [
+"Squash",
+"Wrestling",
+"Sailing",
+"Boxing"
+],
+"a": 3
+},
+{
+"q": "In which event or sport did Abdul Majeed (1986) win Asian Games gold for Pakistan?",
+"o": [
+"Wrestling",
+"Boxing",
+"Squash",
+"Snooker"
+],
+"a": 0
+},
+{
+"q": "In which event or sport did Munir Sadiq and Zakaullah (1986) win Asian Games gold for Pakistan?",
+"o": [
+"400 m hurdles",
+"Sailing",
+"Wrestling",
+"Squash"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 1930 Commonwealth Games?",
+"o": [
+"Vancouver",
+"Glasgow",
+"Hamilton",
+"Sydney"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1934 Commonwealth Games?",
+"o": [
+"Perth",
+"Brisbane",
+"London",
+"Edinburgh"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1938 Commonwealth Games?",
+"o": [
+"Sydney",
+"Christchurch",
+"Auckland",
+"Kingston"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1950 Commonwealth Games?",
+"o": [
+"Auckland",
+"Gold Coast",
+"Glasgow",
+"Sydney"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1954 Commonwealth Games?",
+"o": [
+"Brisbane",
+"London",
+"Vancouver",
+"Perth"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1958 Commonwealth Games?",
+"o": [
+"Christchurch",
+"Birmingham",
+"Kingston",
+"Cardiff"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1962 Commonwealth Games?",
+"o": [
+"Perth",
+"Delhi",
+"Gold Coast",
+"Edmonton"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 1966 Commonwealth Games?",
+"o": [
+"Edmonton",
+"Kingston",
+"Melbourne",
+"Kuala Lumpur"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 1970 Commonwealth Games?",
+"o": [
+"Manchester",
+"Cardiff",
+"Melbourne",
+"Edinburgh"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1974 Commonwealth Games?",
+"o": [
+"Brisbane",
+"Vancouver",
+"Christchurch",
+"Birmingham"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 1978 Commonwealth Games?",
+"o": [
+"Victoria",
+"Edmonton",
+"Vancouver",
+"Kuala Lumpur"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 1982 Commonwealth Games?",
+"o": [
+"Auckland",
+"Edinburgh",
+"Melbourne",
+"Brisbane"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1986 Commonwealth Games?",
+"o": [
+"Auckland",
+"London",
+"Edmonton",
+"Edinburgh"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1990 Commonwealth Games?",
+"o": [
+"Perth",
+"Auckland",
+"Edinburgh",
+"Brisbane"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 1994 Commonwealth Games?",
+"o": [
+"Delhi",
+"Melbourne",
+"Glasgow",
+"Victoria"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 1998 Commonwealth Games?",
+"o": [
+"Sydney",
+"Victoria",
+"Hamilton",
+"Kuala Lumpur"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 2002 Commonwealth Games?",
+"o": [
+"Manchester",
+"London",
+"Brisbane",
+"Birmingham"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 2006 Commonwealth Games?",
+"o": [
+"Hamilton",
+"Melbourne",
+"Christchurch",
+"Delhi"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 2010 Commonwealth Games?",
+"o": [
+"Delhi",
+"Brisbane",
+"Edinburgh",
+"Victoria"
+],
+"a": 0
+},
+{
+"q": "Which city hosted the 2014 Commonwealth Games?",
+"o": [
+"London",
+"Gold Coast",
+"Glasgow",
+"Perth"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 2018 Commonwealth Games?",
+"o": [
+"Sydney",
+"Victoria",
+"Delhi",
+"Gold Coast"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 2022 Commonwealth Games?",
+"o": [
+"Auckland",
+"Gold Coast",
+"Vancouver",
+"Birmingham"
+],
+"a": 3
+},
+{
+"q": "Which city hosted the 2026 Commonwealth Games?",
+"o": [
+"Gold Coast",
+"Glasgow",
+"Vancouver",
+"Brisbane"
+],
+"a": 1
+}
+],
+"notice": "From the Justujuu sports and Nobel Prize bank. Answers were checked against official records (ICC, FIFA, FIH, Olympedia, nobelprize.org) and news reports in December 2026; the 2025 and 2026 results are included."
+},
+{
+"name": "Sports: Other Games, Rules and Records",
+"qs": [
+{
+"q": "Which sport or competition is associated with the Davis Cup?",
+"o": [
+"Indian domestic cricket",
+"Women’s team tennis",
+"Men’s team tennis",
+"Women’s team golf"
+],
+"a": 2
+},
+{
+"q": "Which sport or competition is associated with the Billie Jean King Cup?",
+"o": [
+"Women’s team tennis",
+"Sailing",
+"Pakistani first-class cricket",
+"Women’s team golf"
+],
+"a": 0
+},
+{
+"q": "Which sport or competition is associated with the Thomas Cup?",
+"o": [
+"Ice hockey",
+"Pakistani first-class cricket",
+"Men’s team badminton",
+"Field hockey"
+],
+"a": 2
+},
+{
+"q": "Which sport or competition is associated with the Uber Cup?",
+"o": [
+"Field hockey",
+"Ice hockey",
+"Women’s team golf",
+"Women’s team badminton"
+],
+"a": 3
+},
+{
+"q": "Which sport or competition is associated with the Sudirman Cup?",
+"o": [
+"Men’s team tennis",
+"Sailing",
+"Mixed team badminton",
+"Ice hockey"
+],
+"a": 2
+},
+{
+"q": "Which sport or competition is associated with the Ryder Cup?",
+"o": [
+"Golf",
+"Field hockey",
+"Mixed team badminton",
+"Rugby union"
+],
+"a": 0
+},
+{
+"q": "Which sport or competition is associated with the Stanley Cup?",
+"o": [
+"Ice hockey",
+"Mixed team badminton",
+"Field hockey",
+"Indian domestic cricket"
+],
+"a": 0
+},
+{
+"q": "Which sport or competition is associated with the Webb Ellis Cup?",
+"o": [
+"Sailing",
+"Men’s team badminton",
+"Field hockey",
+"Rugby union"
+],
+"a": 3
+},
+{
+"q": "Which sport or competition is associated with the America’s Cup?",
+"o": [
+"Women’s team tennis",
+"Sailing",
+"Men’s team tennis",
+"Field hockey"
+],
+"a": 1
+},
+{
+"q": "Which sport or competition is associated with the Solheim Cup?",
+"o": [
+"Ice hockey",
+"Sailing",
+"Men’s team badminton",
+"Women’s team golf"
+],
+"a": 3
+},
+{
+"q": "Which sport or competition is associated with the Sultan Azlan Shah Cup?",
+"o": [
+"Sailing",
+"Ice hockey",
+"Women’s team golf",
+"Field hockey"
+],
+"a": 3
+},
+{
+"q": "Which sport or competition is associated with the Ranji Trophy?",
+"o": [
+"Pakistani first-class cricket",
+"Indian domestic cricket",
+"Sailing",
+"Men’s team badminton"
+],
+"a": 1
+},
+{
+"q": "Which sport or competition is associated with the Quaid-e-Azam Trophy?",
+"o": [
+"Sailing",
+"Field hockey",
+"Rugby union",
+"Pakistani first-class cricket"
+],
+"a": 3
+},
+{
+"q": "Which sport is associated with Pakistani athlete Aisam-ul-Haq Qureshi?",
+"o": [
+"Boxing",
+"Squash",
+"Tennis",
+"Discus throw"
+],
+"a": 2
+},
+{
+"q": "Which sport is associated with Pakistani athlete Aqeel Khan?",
+"o": [
+"Football",
+"Wrestling",
+"Tennis",
+"Boxing"
+],
+"a": 2
+},
+{
+"q": "Which sport is associated with Pakistani athlete Saeed Hai?",
+"o": [
+"Wrestling",
+"Tennis",
+"Field hockey",
+"Weightlifting"
+],
+"a": 1
+},
+{
+"q": "Which sport is associated with Pakistani athlete Mahoor Shahzad?",
+"o": [
+"Badminton",
+"Discus throw",
+"Boxing",
+"Karate"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Palwasha Bashir?",
+"o": [
+"Football",
+"Squash",
+"Field hockey",
+"Badminton"
+],
+"a": 3
+},
+{
+"q": "Which sport is associated with Pakistani athlete Muhammad Asif?",
+"o": [
+"Weightlifting",
+"Sprint running",
+"Snooker",
+"Tennis"
+],
+"a": 2
+},
+{
+"q": "Which sport is associated with Pakistani athlete Muhammad Yousuf?",
+"o": [
+"Boxing",
+"Weightlifting",
+"Discus throw",
+"Snooker"
+],
+"a": 3
+},
+{
+"q": "Which sport is associated with Pakistani athlete Naseem Hameed?",
+"o": [
+"Weightlifting",
+"Sprint running",
+"Squash",
+"Karate"
+],
+"a": 1
+},
+{
+"q": "Which sport is associated with Pakistani athlete Inam Butt?",
+"o": [
+"Wrestling",
+"Sprint running",
+"Football",
+"Karate"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Nooh Dastgir Butt?",
+"o": [
+"Weightlifting",
+"Tennis",
+"Sprint running",
+"Field hockey"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Haider Ali (Paralympian)?",
+"o": [
+"Discus throw",
+"Badminton",
+"Karate",
+"Boxing"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Samina Baig?",
+"o": [
+"Field hockey",
+"Discus throw",
+"Boxing",
+"Mountaineering"
+],
+"a": 3
+},
+{
+"q": "Which sport is associated with Pakistani athlete Ashraf Aman?",
+"o": [
+"Weightlifting",
+"Karate",
+"Mountaineering",
+"Wrestling"
+],
+"a": 2
+},
+{
+"q": "Which sport is associated with Pakistani athlete Naila Kiani?",
+"o": [
+"Tennis",
+"Snooker",
+"Squash",
+"Mountaineering"
+],
+"a": 3
+},
+{
+"q": "Which sport is associated with Pakistani athlete Sajid Sadpara?",
+"o": [
+"Boxing",
+"Mountaineering",
+"Discus throw",
+"Snooker"
+],
+"a": 1
+},
+{
+"q": "Which sport is associated with Pakistani athlete Hussain Shah?",
+"o": [
+"Boxing",
+"Field hockey",
+"Football",
+"Wrestling"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Muhammad Waseem?",
+"o": [
+"Squash",
+"Field hockey",
+"Mountaineering",
+"Boxing"
+],
+"a": 3
+},
+{
+"q": "Which sport is associated with Pakistani athlete Maria Toorpakai Wazir?",
+"o": [
+"Squash",
+"Sprint running",
+"Wrestling",
+"Badminton"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Hajra Khan?",
+"o": [
+"Football",
+"Wrestling",
+"Snooker",
+"Field hockey"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Kaleemullah Khan?",
+"o": [
+"Wrestling",
+"Football",
+"Sprint running",
+"Squash"
+],
+"a": 1
+},
+{
+"q": "Which sport is associated with Pakistani athlete Otis Khan?",
+"o": [
+"Weightlifting",
+"Football",
+"Boxing",
+"Discus throw"
+],
+"a": 1
+},
+{
+"q": "Which sport is associated with Pakistani athlete Shahlyla Baloch?",
+"o": [
+"Karate",
+"Football",
+"Snooker",
+"Mountaineering"
+],
+"a": 1
+},
+{
+"q": "Which sport is associated with Pakistani athlete Sohail Abbas?",
+"o": [
+"Wrestling",
+"Sprint running",
+"Discus throw",
+"Field hockey"
+],
+"a": 3
+},
+{
+"q": "Which sport is associated with Pakistani athlete Shahbaz Ahmed Sr.?",
+"o": [
+"Field hockey",
+"Football",
+"Squash",
+"Wrestling"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Mansoor Ahmed?",
+"o": [
+"Field hockey",
+"Tennis",
+"Sprint running",
+"Karate"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Samiullah Khan?",
+"o": [
+"Discus throw",
+"Snooker",
+"Field hockey",
+"Boxing"
+],
+"a": 2
+},
+{
+"q": "Which sport is associated with Pakistani athlete Islahuddin Siddique?",
+"o": [
+"Field hockey",
+"Weightlifting",
+"Football",
+"Wrestling"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Kaleemullah (1984 Olympic champion)?",
+"o": [
+"Mountaineering",
+"Field hockey",
+"Snooker",
+"Karate"
+],
+"a": 1
+},
+{
+"q": "Which sport is associated with Pakistani athlete Shahida Abbasi?",
+"o": [
+"Karate",
+"Boxing",
+"Sprint running",
+"Football"
+],
+"a": 0
+},
+{
+"q": "Which sport is associated with Pakistani athlete Awais Munir?",
+"o": [
+"Boxing",
+"Snooker",
+"Squash",
+"Karate"
+],
+"a": 1
+},
+{
+"q": "What is the marathon distance in kilometres?",
+"o": [
+"42.195",
+"50",
+"10",
+"147"
+],
+"a": 0
+},
+{
+"q": "What is the Olympic swimming pool length in metres?",
+"o": [
+"4",
+"10",
+"800",
+"50"
+],
+"a": 3
+},
+{
+"q": "What is the standard outdoor running track length in metres?",
+"o": [
+"400",
+"7",
+"1",
+"5"
+],
+"a": 0
+},
+{
+"q": "What is the men’s standard javelin weight in grams?",
+"o": [
+"15",
+"800",
+"1",
+"42.195"
+],
+"a": 1
+},
+{
+"q": "What is the women’s standard javelin weight in grams?",
+"o": [
+"1",
+"7",
+"42.195",
+"600"
+],
+"a": 3
+},
+{
+"q": "What is the men’s standard shot put weight in kilograms?",
+"o": [
+"42.195",
+"7.26",
+"5",
+"2"
+],
+"a": 1
+},
+{
+"q": "What is the women’s standard shot put weight in kilograms?",
+"o": [
+"42.195",
+"7",
+"50",
+"4"
+],
+"a": 3
+},
+{
+"q": "What is the men’s standard discus weight in kilograms?",
+"o": [
+"50",
+"42.195",
+"10",
+"2"
+],
+"a": 3
+},
+{
+"q": "What is the women’s standard discus weight in kilograms?",
+"o": [
+"4",
+"1",
+"15",
+"400"
+],
+"a": 1
+},
+{
+"q": "What is the number of events in a decathlon?",
+"o": [
+"2",
+"7.26",
+"4",
+"10"
+],
+"a": 3
+},
+{
+"q": "What is the number of events in a heptathlon?",
+"o": [
+"6",
+"7",
+"1",
+"3"
+],
+"a": 1
+},
+{
+"q": "What is the number of players on a volleyball court per side?",
+"o": [
+"400",
+"50",
+"1",
+"6"
+],
+"a": 3
+},
+{
+"q": "What is the number of players on a basketball court per side?",
+"o": [
+"5",
+"42.195",
+"800",
+"6"
+],
+"a": 0
+},
+{
+"q": "What is the number of players in a standard kabaddi side on court?",
+"o": [
+"6",
+"5",
+"1",
+"7"
+],
+"a": 3
+},
+{
+"q": "What is the number of red balls at the start of standard snooker?",
+"o": [
+"3",
+"147",
+"800",
+"15"
+],
+"a": 3
+},
+{
+"q": "What is the maximum conventional snooker break?",
+"o": [
+"6",
+"800",
+"147",
+"600"
+],
+"a": 2
+},
+{
+"q": "How many points is the black ball worth in snooker?",
+"o": [
+"7",
+"42.195",
+"10",
+"15"
+],
+"a": 0
+},
+{
+"q": "How many points is the pink ball worth in snooker?",
+"o": [
+"10",
+"50",
+"42.195",
+"6"
+],
+"a": 3
+},
+{
+"q": "How many points is the blue ball worth in snooker?",
+"o": [
+"42.195",
+"800",
+"6",
+"5"
+],
+"a": 3
+},
+{
+"q": "How many points is the brown ball worth in snooker?",
+"o": [
+"15",
+"800",
+"4",
+"10"
+],
+"a": 2
+},
+{
+"q": "How many points is the green ball worth in snooker?",
+"o": [
+"800",
+"15",
+"3",
+"6"
+],
+"a": 2
+},
+{
+"q": "How many points is the yellow ball worth in snooker?",
+"o": [
+"800",
+"400",
+"2",
+"600"
+],
+"a": 2
+},
+{
+"q": "How many points is a red ball worth in snooker?",
+"o": [
+"600",
+"1",
+"10",
+"42.195"
+],
+"a": 1
+},
+{
+"q": "Which Pakistani won gold at the 2022 Commonwealth Games in weightlifting?",
+"o": [
+"Arshad Nadeem",
+"Inam Butt",
+"Nooh Dastgir Butt",
+"Talha Talib"
+],
+"a": 2
+},
+{
+"q": "Which Pakistani won gold at the 2022 Commonwealth Games in javelin?",
+"o": [
+"Talha Talib",
+"Inam Butt",
+"Nooh Dastgir Butt",
+"Arshad Nadeem"
+],
+"a": 3
+},
+{
+"q": "Which Pakistani won the 2012 IBSF World Snooker Championship?",
+"o": [
+"Babar Masih",
+"Muhammad Asif",
+"Shoukat Ali",
+"Muhammad Yousuf"
+],
+"a": 1
+},
+{
+"q": "Which Pakistani won the 1994 IBSF World Snooker Championship?",
+"o": [
+"Muhammad Yousuf",
+"Muhammad Asif",
+"Shoukat Ali",
+"Awais Munir"
+],
+"a": 0
+},
+{
+"q": "Which team won the 2025 ICC Champions Trophy?",
+"o": [
+"New Zealand",
+"Australia",
+"India",
+"Pakistan"
+],
+"a": 2
+},
+{
+"q": "Which city hosted the 2025 ICC Champions Trophy final?",
+"o": [
+"Lahore",
+"Dubai",
+"Karachi",
+"Rawalpindi"
+],
+"a": 1
+},
+{
+"q": "Which country did Pakistan defeat in its first FIFA World Cup qualifying match victory in 2023?",
+"o": [
+"Maldives",
+"Bhutan",
+"Cambodia",
+"Nepal"
+],
+"a": 2
+},
+{
+"q": "Which city is famous for manufacturing footballs in Pakistan?",
+"o": [
+"Sukkur",
+"Quetta",
+"Sialkot",
+"Multan"
+],
+"a": 2
+},
+{
+"q": "Which country did Pakistan defeat in its first Olympic hockey gold final?",
+"o": [
+"India",
+"Netherlands",
+"Germany",
+"Australia"
+],
+"a": 0
+},
+{
+"q": "Which Pakistani won the 2025 inaugural U23 World Squash men’s championship?",
+"o": [
+"Hamza Khan",
+"Noor Zaman",
+"Nasir Iqbal",
+"Tayyab Aslam"
+],
+"a": 1
+},
+{
+"q": "Which Pakistani won the 2023 World Junior Squash men’s title?",
+"o": [
+"Aamir Atlas Khan",
+"Hamza Khan",
+"Farhan Mehboob",
+"Noor Zaman"
+],
+"a": 1
+},
+{
+"q": "Which city hosted the 2010 US Open tennis tournament where Aisam reached two finals?",
+"o": [
+"New York",
+"Melbourne",
+"London",
+"Paris"
+],
+"a": 0
+},
+{
+"q": "Which country hosted the 2020 circle-style Kabaddi World Cup won by Pakistan?",
+"o": [
+"Pakistan",
+"Iran",
+"India",
+"Bangladesh"
+],
+"a": 0
+},
+{
+"q": "Which city hosted Pakistan’s first National Games in 1948?",
+"o": [
+"Karachi",
+"Peshawar",
+"Lahore",
+"Quetta"
+],
+"a": 0
+},
+{
+"q": "How many Olympic medals had Pakistan won through Paris 2024?",
+"o": [
+"11",
+"8",
+"10",
+"12"
+],
+"a": 0
+},
+{
+"q": "How many Olympic gold medals had Pakistan won through Paris 2024?",
+"o": [
+"5",
+"4",
+"2",
+"3"
+],
+"a": 1
+},
+{
+"q": "Who won silver behind Arshad Nadeem at Paris 2024?",
+"o": [
+"Julian Weber",
+"Neeraj Chopra",
+"Anderson Peters",
+"Jakub Vadlejch"
+],
+"a": 1
+},
+{
+"q": "What distance earned Arshad Nadeem Olympic gold in Paris?",
+"o": [
+"92.97 m",
+"89.45 m",
+"90.18 m",
+"91.79 m"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 1924 Winter Olympics?",
+"o": [
+"Garmisch-Partenkirchen",
+"Lake Placid",
+"Chamonix",
+"Vancouver"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 1928 Winter Olympics?",
+"o": [
+"St Moritz",
+"Garmisch-Partenkirchen",
+"Cortina d’Ampezzo",
+"Grenoble"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 1932 Winter Olympics?",
+"o": [
+"Lake Placid",
+"Salt Lake City",
+"Albertville",
+"Vancouver"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 1936 Winter Olympics?",
+"o": [
+"Chamonix",
+"Beijing",
+"Turin",
+"Garmisch-Partenkirchen"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 1948 Winter Olympics?",
+"o": [
+"St Moritz",
+"Sapporo",
+"Vancouver",
+"Sochi"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 1952 Winter Olympics?",
+"o": [
+"Oslo",
+"Beijing",
+"Squaw Valley",
+"Garmisch-Partenkirchen"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 1956 Winter Olympics?",
+"o": [
+"Beijing",
+"Cortina d’Ampezzo",
+"Vancouver",
+"Sapporo"
+],
+"a": 1
+},
+{
+"q": "Which city or region hosted the 1960 Winter Olympics?",
+"o": [
+"Albertville",
+"Lake Placid",
+"Lillehammer",
+"Squaw Valley"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 1964 Winter Olympics?",
+"o": [
+"Lake Placid",
+"Sarajevo",
+"Innsbruck",
+"Grenoble"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 1968 Winter Olympics?",
+"o": [
+"Milan–Cortina",
+"Sochi",
+"Lillehammer",
+"Grenoble"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 1972 Winter Olympics?",
+"o": [
+"Cortina d’Ampezzo",
+"Lake Placid",
+"Turin",
+"Sapporo"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 1976 Winter Olympics?",
+"o": [
+"Garmisch-Partenkirchen",
+"Vancouver",
+"Innsbruck",
+"PyeongChang"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 1980 Winter Olympics?",
+"o": [
+"Sapporo",
+"Turin",
+"Lake Placid",
+"PyeongChang"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 1984 Winter Olympics?",
+"o": [
+"St Moritz",
+"Sochi",
+"Sarajevo",
+"PyeongChang"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 1988 Winter Olympics?",
+"o": [
+"Oslo",
+"PyeongChang",
+"Squaw Valley",
+"Calgary"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 1992 Winter Olympics?",
+"o": [
+"Cortina d’Ampezzo",
+"PyeongChang",
+"Innsbruck",
+"Albertville"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 1994 Winter Olympics?",
+"o": [
+"Oslo",
+"Lillehammer",
+"Albertville",
+"Lake Placid"
+],
+"a": 1
+},
+{
+"q": "Which city or region hosted the 1998 Winter Olympics?",
+"o": [
+"Lillehammer",
+"Innsbruck",
+"Nagano",
+"Lake Placid"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 2002 Winter Olympics?",
+"o": [
+"Grenoble",
+"Sarajevo",
+"Chamonix",
+"Salt Lake City"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 2006 Winter Olympics?",
+"o": [
+"Albertville",
+"Sochi",
+"Calgary",
+"Turin"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 2010 Winter Olympics?",
+"o": [
+"Vancouver",
+"Lake Placid",
+"Sapporo",
+"Beijing"
+],
+"a": 0
+},
+{
+"q": "Which city or region hosted the 2014 Winter Olympics?",
+"o": [
+"Grenoble",
+"Lake Placid",
+"Oslo",
+"Sochi"
+],
+"a": 3
+},
+{
+"q": "Which city or region hosted the 2018 Winter Olympics?",
+"o": [
+"Sarajevo",
+"Calgary",
+"PyeongChang",
+"Albertville"
+],
+"a": 2
+},
+{
+"q": "Which city or region hosted the 2022 Winter Olympics?",
+"o": [
+"Nagano",
+"Beijing",
+"Sapporo",
+"Calgary"
+],
+"a": 1
+},
+{
+"q": "Which city or region hosted the 2026 Winter Olympics?",
+"o": [
+"Lake Placid",
+"Sapporo",
+"Lillehammer",
+"Milan–Cortina"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1956 AFC Asian Cup?",
+"o": [
+"Israel",
+"Iran",
+"South Korea",
+"Australia"
+],
+"a": 2
+},
+{
+"q": "Which country won the 1960 AFC Asian Cup?",
+"o": [
+"South Korea",
+"Saudi Arabia",
+"Australia",
+"Iraq"
+],
+"a": 0
+},
+{
+"q": "Which country won the 1964 AFC Asian Cup?",
+"o": [
+"Israel",
+"Australia",
+"South Korea",
+"Qatar"
+],
+"a": 0
+},
+{
+"q": "Which country won the 1968 AFC Asian Cup?",
+"o": [
+"Australia",
+"Iran",
+"Israel",
+"Qatar"
+],
+"a": 1
+},
+{
+"q": "Which country won the 1972 AFC Asian Cup?",
+"o": [
+"Qatar",
+"South Korea",
+"Iran",
+"Israel"
+],
+"a": 2
+},
+{
+"q": "Which country won the 1976 AFC Asian Cup?",
+"o": [
+"Iran",
+"Saudi Arabia",
+"Kuwait",
+"Australia"
+],
+"a": 0
+},
+{
+"q": "Which country won the 1980 AFC Asian Cup?",
+"o": [
+"Iraq",
+"Saudi Arabia",
+"Australia",
+"Kuwait"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1984 AFC Asian Cup?",
+"o": [
+"Saudi Arabia",
+"South Korea",
+"Qatar",
+"Israel"
+],
+"a": 0
+},
+{
+"q": "Which country won the 1988 AFC Asian Cup?",
+"o": [
+"Iraq",
+"Japan",
+"Australia",
+"Saudi Arabia"
+],
+"a": 3
+},
+{
+"q": "Which country won the 1992 AFC Asian Cup?",
+"o": [
+"Iraq",
+"Qatar",
+"Japan",
+"Kuwait"
+],
+"a": 2
+},
+{
+"q": "Which country won the 1996 AFC Asian Cup?",
+"o": [
+"Kuwait",
+"Iran",
+"Saudi Arabia",
+"Qatar"
+],
+"a": 2
+},
+{
+"q": "Which country won the 2000 AFC Asian Cup?",
+"o": [
+"Iraq",
+"Saudi Arabia",
+"Australia",
+"Japan"
+],
+"a": 3
+},
+{
+"q": "Which country won the 2004 AFC Asian Cup?",
+"o": [
+"Iran",
+"Iraq",
+"Kuwait",
+"Japan"
+],
+"a": 3
+},
+{
+"q": "Which country won the 2007 AFC Asian Cup?",
+"o": [
+"Iraq",
+"Kuwait",
+"Australia",
+"Saudi Arabia"
+],
+"a": 0
+},
+{
+"q": "Which country won the 2011 AFC Asian Cup?",
+"o": [
+"Israel",
+"Qatar",
+"Iraq",
+"Japan"
+],
+"a": 3
+},
+{
+"q": "Which country won the 2015 AFC Asian Cup?",
+"o": [
+"Iraq",
+"Australia",
+"Kuwait",
+"Japan"
+],
+"a": 1
+},
+{
+"q": "Which country won the 2019 AFC Asian Cup?",
+"o": [
+"Kuwait",
+"Qatar",
+"Japan",
+"Iran"
+],
+"a": 1
+},
+{
+"q": "Which country won the 2023 AFC Asian Cup?",
+"o": [
+"Iraq",
+"South Korea",
+"Kuwait",
+"Qatar"
+],
+"a": 3
+},
+{
+"q": "Which team won the 1998 ICC Champions Trophy?",
+"o": [
+"Australia",
+"South Africa",
+"Pakistan",
+"India"
+],
+"a": 1
+},
+{
+"q": "Which team won the 2000 ICC Champions Trophy?",
+"o": [
+"New Zealand",
+"South Africa",
+"West Indies",
+"India and Sri Lanka"
+],
+"a": 0
+},
+{
+"q": "Which team won the 2002 ICC Champions Trophy?",
+"o": [
+"Australia",
+"West Indies",
+"India",
+"India and Sri Lanka"
+],
+"a": 3
+},
+{
+"q": "Which team won the 2004 ICC Champions Trophy?",
+"o": [
+"South Africa",
+"New Zealand",
+"West Indies",
+"India and Sri Lanka"
+],
+"a": 2
+},
+{
+"q": "Which team won the 2006 ICC Champions Trophy?",
+"o": [
+"Australia",
+"Pakistan",
+"West Indies",
+"New Zealand"
+],
+"a": 0
+},
+{
+"q": "Which team won the 2009 ICC Champions Trophy?",
+"o": [
+"India and Sri Lanka",
+"West Indies",
+"Australia",
+"South Africa"
+],
+"a": 2
+},
+{
+"q": "Which team won the 2013 ICC Champions Trophy?",
+"o": [
+"Australia",
+"Pakistan",
+"India and Sri Lanka",
+"India"
+],
+"a": 3
+},
+{
+"q": "Which team won the 2017 ICC Champions Trophy?",
+"o": [
+"India and Sri Lanka",
+"West Indies",
+"South Africa",
+"Pakistan"
+],
+"a": 3
+},
+{
+"q": "In which year did Pakistan play its first Test match?",
+"o": [
+"1971",
+"1994",
+"1952",
+"2017"
+],
+"a": 2
+},
+{
+"q": "In which year did Pakistan win its first T20 World Cup title?",
+"o": [
+"1971",
+"2021",
+"2024",
+"2009"
+],
+"a": 3
+},
+{
+"q": "In which year did Pakistan win its first Champions Trophy title?",
+"o": [
+"2024",
+"2017",
+"1971",
+"2009"
+],
+"a": 1
+},
+{
+"q": "In which year did Pakistan win its first men’s Hockey World Cup title?",
+"o": [
+"2024",
+"1971",
+"2017",
+"2021"
+],
+"a": 1
+},
+{
+"q": "In which year did Pakistan win its fourth men’s Hockey World Cup title?",
+"o": [
+"1971",
+"1994",
+"2024",
+"2017"
+],
+"a": 1
+},
+{
+"q": "In which year was the first PSL season held?",
+"o": [
+"2016",
+"2009",
+"2020",
+"2021"
+],
+"a": 0
+},
+{
+"q": "In which year did Pakistan win its first individual Olympic gold?",
+"o": [
+"1952",
+"1971",
+"1994",
+"2024"
+],
+"a": 3
+},
+{
+"q": "In which year did Pakistan win its first Paralympic gold?",
+"o": [
+"2021",
+"1971",
+"2012",
+"2016"
+],
+"a": 0
+},
+{
+"q": "In which year did Pakistan win its first circle-style Kabaddi World Cup title?",
+"o": [
+"2009",
+"2024",
+"2020",
+"2016"
+],
+"a": 2
+},
+{
+"q": "Which sport is governed internationally by FIBA?",
+"o": [
+"Volleyball",
+"Field hockey",
+"Basketball",
+"Judo"
+],
+"a": 2
+},
+{
+"q": "Which sport is governed internationally by BWF?",
+"o": [
+"Tennis",
+"Badminton",
+"Volleyball",
+"Field hockey"
+],
+"a": 1
+},
+{
+"q": "Which sport is governed internationally by ITF?",
+"o": [
+"Field hockey",
+"Chess",
+"Gymnastics",
+"Tennis"
+],
+"a": 3
+},
+{
+"q": "Which sport is governed internationally by FIH?",
+"o": [
+"Field hockey",
+"Swimming",
+"Track and field",
+"Judo"
+],
+"a": 0
+},
+{
+"q": "Which sport is governed internationally by WSF?",
+"o": [
+"Swimming",
+"Tennis",
+"Squash",
+"Wrestling"
+],
+"a": 2
+},
+{
+"q": "Which sport is governed internationally by UWW?",
+"o": [
+"Volleyball",
+"Wrestling",
+"Basketball",
+"Gymnastics"
+],
+"a": 1
+},
+{
+"q": "Which sport is governed internationally by FIVB?",
+"o": [
+"Field hockey",
+"Track and field",
+"Chess",
+"Volleyball"
+],
+"a": 3
+},
+{
+"q": "Which sport is governed internationally by FIDE?",
+"o": [
+"Chess",
+"Judo",
+"Volleyball",
+"Swimming"
+],
+"a": 0
+},
+{
+"q": "Which sport is governed internationally by World Aquatics?",
+"o": [
+"Swimming",
+"Squash",
+"Field hockey",
+"Basketball"
+],
+"a": 0
+},
+{
+"q": "Which sport is governed internationally by World Athletics?",
+"o": [
+"Chess",
+"Tennis",
+"Gymnastics",
+"Track and field"
+],
+"a": 3
+},
+{
+"q": "Which sport is governed internationally by FIG?",
+"o": [
+"Badminton",
+"Track and field",
+"Gymnastics",
+"Squash"
+],
+"a": 2
+},
+{
+"q": "Which sport is governed internationally by IJF?",
+"o": [
+"Swimming",
+"Cycling",
+"Judo",
+"Chess"
+],
+"a": 2
+},
+{
+"q": "Which sport is governed internationally by UCI?",
+"o": [
+"Cycling",
+"Gymnastics",
+"Judo",
+"Field hockey"
+],
+"a": 0
+}
+],
+"notice": "From the Justujuu sports and Nobel Prize bank. Answers were checked against official records (ICC, FIFA, FIH, Olympedia, nobelprize.org) and news reports in December 2026; the 2025 and 2026 results are included."
+},
+{
+"name": "Nobel Prizes",
+"qs": [
+{
+"q": "Who established the Nobel Prize?",
+"o": [
+"Albert Einstein",
+"Alfred Nobel",
+"Isaac Newton",
+"Louis Pasteur"
+],
+"a": 1
+},
+{
+"q": "Alfred Nobel belonged to which country?",
+"o": [
+"Norway",
+"Germany",
+"Sweden",
+"Switzerland"
+],
+"a": 2
+},
+{
+"q": "In which year were the Nobel Prizes first awarded?",
+"o": [
+"1895",
+"1896",
+"1900",
+"1901"
+],
+"a": 3
+},
+{
+"q": "Alfred Nobel is famous for the invention of:",
+"o": [
+"Dynamite",
+"Telephone",
+"Radio",
+"Electric bulb"
+],
+"a": 0
+},
+{
+"q": "Nobel Prizes are traditionally presented on:",
+"o": [
+"10 November",
+"10 December",
+"15 December",
+"24 October"
+],
+"a": 1
+},
+{
+"q": "Alfred Nobel died in which year?",
+"o": [
+"1890",
+"1895",
+"1896",
+"1901"
+],
+"a": 2
+},
+{
+"q": "How many Nobel Prize categories were originally established?",
+"o": [
+"Four",
+"Five",
+"Six",
+"Seven"
+],
+"a": 1
+},
+{
+"q": "How many Nobel and associated Economic Sciences prize categories exist today?",
+"o": [
+"Five",
+"Six",
+"Seven",
+"Eight"
+],
+"a": 1
+},
+{
+"q": "Which subject was not included in the original Nobel Prizes?",
+"o": [
+"Physics",
+"Chemistry",
+"Economics",
+"Literature"
+],
+"a": 2
+},
+{
+"q": "Which subject has no separate Nobel Prize?",
+"o": [
+"Chemistry",
+"Physics",
+"Medicine",
+"Mathematics"
+],
+"a": 3
+},
+{
+"q": "The Nobel Peace Prize is presented in:",
+"o": [
+"Stockholm",
+"Oslo",
+"Geneva",
+"Copenhagen"
+],
+"a": 1
+},
+{
+"q": "All Nobel Prizes except the Peace Prize are presented in:",
+"o": [
+"Paris",
+"London",
+"Stockholm",
+"Helsinki"
+],
+"a": 2
+},
+{
+"q": "Which institution selects Nobel Peace Prize winners?",
+"o": [
+"United Nations",
+"Swedish Academy",
+"Norwegian Nobel Committee",
+"European Parliament"
+],
+"a": 2
+},
+{
+"q": "Which institution awards the Nobel Prize in Literature?",
+"o": [
+"Swedish Academy",
+"Oxford University",
+"Norwegian Parliament",
+"UNESCO"
+],
+"a": 0
+},
+{
+"q": "Which institution awards Nobel Prizes in Physics and Chemistry?",
+"o": [
+"Royal Society of London",
+"Royal Swedish Academy of Sciences",
+"Karolinska Institute",
+"Nobel Peace Centre"
+],
+"a": 1
+},
+{
+"q": "Which institution selects Nobel Prize winners in Physiology or Medicine?",
+"o": [
+"WHO",
+"Nobel Assembly at the Karolinska Institute",
+"Harvard Medical School",
+"Swedish Parliament"
+],
+"a": 1
+},
+{
+"q": "The Nobel Foundation was established in:",
+"o": [
+"1895",
+"1896",
+"1900",
+"1910"
+],
+"a": 2
+},
+{
+"q": "Alfred Nobel signed his final will in:",
+"o": [
+"1885",
+"1890",
+"1895",
+"1900"
+],
+"a": 2
+},
+{
+"q": "Nobel Prize winners are commonly known as:",
+"o": [
+"Nobel Fellows",
+"Nobel Laureates",
+"Nobel Scholars",
+"Nobel Ambassadors"
+],
+"a": 1
+},
+{
+"q": "Nobel Prize money is denominated in:",
+"o": [
+"Euros",
+"US dollars",
+"Swiss francs",
+"Swedish kronor"
+],
+"a": 3
+},
+{
+"q": "Who was the first Pakistani Nobel laureate?",
+"o": [
+"Malala Yousafzai",
+"Dr Abdul Qadeer Khan",
+"Dr Abdus Salam",
+"Abdul Sattar Edhi"
+],
+"a": 2
+},
+{
+"q": "Dr Abdus Salam received the Nobel Prize in:",
+"o": [
+"1975",
+"1979",
+"1982",
+"1985"
+],
+"a": 1
+},
+{
+"q": "Dr Abdus Salam received the Nobel Prize in which field?",
+"o": [
+"Chemistry",
+"Medicine",
+"Physics",
+"Mathematics"
+],
+"a": 2
+},
+{
+"q": "Dr Abdus Salam was born in:",
+"o": [
+"Lahore",
+"Jhang",
+"Multan",
+"Sialkot"
+],
+"a": 1
+},
+{
+"q": "Dr Abdus Salam shared the Nobel Prize with:",
+"o": [
+"Einstein and Bohr",
+"Sheldon Glashow and Steven Weinberg",
+"Planck and Dirac",
+"Rutherford and Chadwick"
+],
+"a": 1
+},
+{
+"q": "Dr Abdus Salam received the Nobel Prize for his contribution to:",
+"o": [
+"Quantum gravity",
+"Nuclear fission",
+"Electroweak theory",
+"Theory of relativity"
+],
+"a": 2
+},
+{
+"q": "Malala Yousafzai received the Nobel Peace Prize in:",
+"o": [
+"2012",
+"2013",
+"2014",
+"2015"
+],
+"a": 2
+},
+{
+"q": "Malala Yousafzai shared the Nobel Peace Prize with:",
+"o": [
+"Muhammad Yunus",
+"Kailash Satyarthi",
+"Dalai Lama",
+"Kofi Annan"
+],
+"a": 1
+},
+{
+"q": "How old was Malala when she received the Nobel Peace Prize?",
+"o": [
+"15 years",
+"16 years",
+"17 years",
+"19 years"
+],
+"a": 2
+},
+{
+"q": "Malala Yousafzai is associated primarily with the promotion of:",
+"o": [
+"Environmental protection",
+"Girls' education",
+"Nuclear disarmament",
+"Religious harmony"
+],
+"a": 1
+},
+{
+"q": "Malala Yousafzai was born in:",
+"o": [
+"Peshawar",
+"Mingora",
+"Abbottabad",
+"Mardan"
+],
+"a": 1
+},
+{
+"q": "Who is the youngest Nobel laureate in history?",
+"o": [
+"Lawrence Bragg",
+"Marie Curie",
+"Malala Yousafzai",
+"Nadia Murad"
+],
+"a": 2
+},
+{
+"q": "Which Nobel laureate founded the International Centre for Theoretical Physics in Trieste?",
+"o": [
+"Dr Abdus Salam",
+"Albert Einstein",
+"Richard Feynman",
+"Niels Bohr"
+],
+"a": 0
+},
+{
+"q": "Dr Abdus Salam died in:",
+"o": [
+"1990",
+"1994",
+"1996",
+"2000"
+],
+"a": 2
+},
+{
+"q": "Which university awarded Dr Abdus Salam his PhD?",
+"o": [
+"Oxford",
+"Cambridge",
+"Harvard",
+"University of London"
+],
+"a": 1
+},
+{
+"q": "Who were the first Nobel Peace Prize recipients?",
+"o": [
+"Henry Dunant and Frédéric Passy",
+"Wilson and Roosevelt",
+"Nobel and Dunant",
+"Mandela and King"
+],
+"a": 0
+},
+{
+"q": "Henry Dunant helped found which humanitarian movement?",
+"o": [
+"Amnesty International",
+"Red Cross",
+"UNICEF",
+"Médecins Sans Frontières"
+],
+"a": 1
+},
+{
+"q": "Which organization has received the Nobel Peace Prize three times?",
+"o": [
+"United Nations",
+"UNICEF",
+"International Committee of the Red Cross",
+"Amnesty International"
+],
+"a": 2
+},
+{
+"q": "Who was the first woman to receive the Nobel Peace Prize?",
+"o": [
+"Mother Teresa",
+"Bertha von Suttner",
+"Jane Addams",
+"Marie Curie"
+],
+"a": 1
+},
+{
+"q": "Martin Luther King Jr. received the Nobel Peace Prize in:",
+"o": [
+"1960",
+"1962",
+"1964",
+"1968"
+],
+"a": 2
+},
+{
+"q": "Nelson Mandela shared the 1993 Nobel Peace Prize with:",
+"o": [
+"Desmond Tutu",
+"F. W. de Klerk",
+"Thabo Mbeki",
+"Kofi Annan"
+],
+"a": 1
+},
+{
+"q": "Mother Teresa received the Nobel Peace Prize in:",
+"o": [
+"1975",
+"1977",
+"1979",
+"1981"
+],
+"a": 2
+},
+{
+"q": "The Dalai Lama received the Nobel Peace Prize in:",
+"o": [
+"1985",
+"1987",
+"1989",
+"1991"
+],
+"a": 2
+},
+{
+"q": "Which US president received the Nobel Peace Prize in 2009?",
+"o": [
+"George W. Bush",
+"Barack Obama",
+"Bill Clinton",
+"Jimmy Carter"
+],
+"a": 1
+},
+{
+"q": "Which US president received the Nobel Peace Prize in 2002?",
+"o": [
+"Ronald Reagan",
+"Richard Nixon",
+"Jimmy Carter",
+"George H. W. Bush"
+],
+"a": 2
+},
+{
+"q": "Who was the first sitting US president to receive the Nobel Peace Prize?",
+"o": [
+"Woodrow Wilson",
+"Theodore Roosevelt",
+"Franklin Roosevelt",
+"Harry Truman"
+],
+"a": 1
+},
+{
+"q": "Woodrow Wilson received the 1919 Nobel Peace Prize primarily for his role in establishing the:",
+"o": [
+"United Nations",
+"League of Nations",
+"European Union",
+"International Court of Justice"
+],
+"a": 1
+},
+{
+"q": "Muhammad Yunus received the Nobel Peace Prize in:",
+"o": [
+"2004",
+"2005",
+"2006",
+"2008"
+],
+"a": 2
+},
+{
+"q": "Muhammad Yunus shared the Nobel Peace Prize with:",
+"o": [
+"World Bank",
+"Grameen Bank",
+"Asian Development Bank",
+"Bangladesh Bank"
+],
+"a": 1
+},
+{
+"q": "Who was the first Muslim woman to receive the Nobel Peace Prize?",
+"o": [
+"Malala Yousafzai",
+"Tawakkol Karman",
+"Shirin Ebadi",
+"Narges Mohammadi"
+],
+"a": 2
+},
+{
+"q": "Shirin Ebadi belongs to:",
+"o": [
+"Iraq",
+"Iran",
+"Egypt",
+"Turkey"
+],
+"a": 1
+},
+{
+"q": "Tawakkol Karman belongs to:",
+"o": [
+"Yemen",
+"Syria",
+"Libya",
+"Jordan"
+],
+"a": 0
+},
+{
+"q": "Kofi Annan shared the 2001 Nobel Peace Prize with:",
+"o": [
+"African Union",
+"United Nations",
+"European Union",
+"WHO"
+],
+"a": 1
+},
+{
+"q": "Which organization received the Nobel Peace Prize in 2012?",
+"o": [
+"NATO",
+"European Union",
+"ASEAN",
+"African Union"
+],
+"a": 1
+},
+{
+"q": "Which organization received the Nobel Peace Prize in 2020?",
+"o": [
+"World Food Programme",
+"WHO",
+"UNESCO",
+"UNICEF"
+],
+"a": 0
+},
+{
+"q": "Who received the first Nobel Prize in Physics?",
+"o": [
+"Albert Einstein",
+"Wilhelm Conrad Röntgen",
+"Max Planck",
+"Niels Bohr"
+],
+"a": 1
+},
+{
+"q": "Wilhelm Röntgen discovered:",
+"o": [
+"Electrons",
+"Neutrons",
+"X-rays",
+"Gamma rays"
+],
+"a": 2
+},
+{
+"q": "Albert Einstein received the Nobel Prize in Physics particularly for:",
+"o": [
+"General relativity",
+"Special relativity",
+"Photoelectric effect",
+"Nuclear fission"
+],
+"a": 2
+},
+{
+"q": "Albert Einstein was awarded the Nobel Prize in Physics for which year?",
+"o": [
+"1905",
+"1915",
+"1921",
+"1930"
+],
+"a": 2
+},
+{
+"q": "Who was the first woman to receive a Nobel Prize?",
+"o": [
+"Mother Teresa",
+"Marie Curie",
+"Dorothy Hodgkin",
+"Jane Addams"
+],
+"a": 1
+},
+{
+"q": "Marie Curie received Nobel Prizes in which two fields?",
+"o": [
+"Physics and Medicine",
+"Chemistry and Medicine",
+"Physics and Chemistry",
+"Physics and Literature"
+],
+"a": 2
+},
+{
+"q": "Marie Curie received her second Nobel Prize in:",
+"o": [
+"1905",
+"1911",
+"1915",
+"1920"
+],
+"a": 1
+},
+{
+"q": "Who received the 1908 Nobel Prize in Chemistry for research on radioactive substances?",
+"o": [
+"Ernest Rutherford",
+"James Chadwick",
+"Niels Bohr",
+"Max Planck"
+],
+"a": 0
+},
+{
+"q": "James Chadwick received the Nobel Prize for the discovery of the:",
+"o": [
+"Proton",
+"Electron",
+"Neutron",
+"Positron"
+],
+"a": 2
+},
+{
+"q": "Alexander Fleming received the Nobel Prize for the discovery of:",
+"o": [
+"Insulin",
+"Penicillin",
+"Aspirin",
+"Streptomycin"
+],
+"a": 1
+},
+{
+"q": "Alexander Fleming shared the Nobel Prize in Medicine in:",
+"o": [
+"1935",
+"1940",
+"1945",
+"1950"
+],
+"a": 2
+},
+{
+"q": "Frederick Banting received the Nobel Prize for the discovery of:",
+"o": [
+"Penicillin",
+"Insulin",
+"Vitamin C",
+"DNA"
+],
+"a": 1
+},
+{
+"q": "Watson, Crick and Wilkins received the Nobel Prize in 1962 for research concerning:",
+"o": [
+"RNA synthesis",
+"DNA structure",
+"Human blood groups",
+"Stem cells"
+],
+"a": 1
+},
+{
+"q": "Who received Nobel Prizes in both Chemistry and Peace?",
+"o": [
+"Marie Curie",
+"Linus Pauling",
+"John Bardeen",
+"Frederick Sanger"
+],
+"a": 1
+},
+{
+"q": "Who received the Nobel Prize in Physics twice?",
+"o": [
+"Albert Einstein",
+"Max Planck",
+"John Bardeen",
+"Stephen Hawking"
+],
+"a": 2
+},
+{
+"q": "Frederick Sanger received two Nobel Prizes in:",
+"o": [
+"Physics",
+"Chemistry",
+"Medicine",
+"Economics"
+],
+"a": 1
+},
+{
+"q": "Who received the 1930 Nobel Prize in Physics for research on the scattering of light?",
+"o": [
+"C. V. Raman",
+"Homi Bhabha",
+"Satyendra Nath Bose",
+"Jagadish Chandra Bose"
+],
+"a": 0
+},
+{
+"q": "Who received the 1918 Nobel Prize in Physics for the discovery of energy quanta?",
+"o": [
+"Max Planck",
+"Albert Einstein",
+"Werner Heisenberg",
+"Paul Dirac"
+],
+"a": 0
+},
+{
+"q": "Who received the first Nobel Prize in Physiology or Medicine?",
+"o": [
+"Robert Koch",
+"Emil von Behring",
+"Louis Pasteur",
+"Alexander Fleming"
+],
+"a": 1
+},
+{
+"q": "Robert Koch received the Nobel Prize in 1905 for research on:",
+"o": [
+"Malaria",
+"Tuberculosis",
+"Cholera",
+"Diabetes"
+],
+"a": 1
+},
+{
+"q": "Who received the first Nobel Prize in Literature?",
+"o": [
+"Leo Tolstoy",
+"Rudyard Kipling",
+"Sully Prudhomme",
+"George Bernard Shaw"
+],
+"a": 2
+},
+{
+"q": "Who was the first Asian Nobel laureate?",
+"o": [
+"C. V. Raman",
+"Rabindranath Tagore",
+"Yasunari Kawabata",
+"Abdus Salam"
+],
+"a": 1
+},
+{
+"q": "Rabindranath Tagore received the Nobel Prize in Literature in:",
+"o": [
+"1905",
+"1910",
+"1913",
+"1920"
+],
+"a": 2
+},
+{
+"q": "Which literary work is most closely associated with Tagore's Nobel Prize?",
+"o": [
+"Gitanjali",
+"The Home and the World",
+"Gora",
+"The Post Office"
+],
+"a": 0
+},
+{
+"q": "Winston Churchill received the Nobel Prize in which category?",
+"o": [
+"Peace",
+"Literature",
+"Economics",
+"Physics"
+],
+"a": 1
+},
+{
+"q": "Winston Churchill received the Nobel Prize in:",
+"o": [
+"1945",
+"1950",
+"1953",
+"1960"
+],
+"a": 2
+},
+{
+"q": "Who was the first Arab writer to receive the Nobel Prize in Literature?",
+"o": [
+"Naguib Mahfouz",
+"Khalil Gibran",
+"Mahmoud Darwish",
+"Taha Hussein"
+],
+"a": 0
+},
+{
+"q": "Naguib Mahfouz belonged to:",
+"o": [
+"Lebanon",
+"Egypt",
+"Iraq",
+"Syria"
+],
+"a": 1
+},
+{
+"q": "Who voluntarily declined the Nobel Prize in Literature in 1964?",
+"o": [
+"Ernest Hemingway",
+"Jean-Paul Sartre",
+"Albert Camus",
+"Samuel Beckett"
+],
+"a": 1
+},
+{
+"q": "Bob Dylan received the Nobel Prize in Literature in:",
+"o": [
+"2012",
+"2014",
+"2016",
+"2018"
+],
+"a": 2
+},
+{
+"q": "The Nobel Memorial Prize in Economic Sciences was established in:",
+"o": [
+"1945",
+"1955",
+"1968",
+"1975"
+],
+"a": 2
+},
+{
+"q": "The first Nobel Memorial Prize in Economic Sciences was awarded in:",
+"o": [
+"1965",
+"1968",
+"1969",
+"1970"
+],
+"a": 2
+},
+{
+"q": "Which institution established the Nobel Memorial Prize in Economic Sciences?",
+"o": [
+"World Bank",
+"IMF",
+"Sveriges Riksbank",
+"European Central Bank"
+],
+"a": 2
+},
+{
+"q": "Who were the first recipients of the Nobel Memorial Prize in Economic Sciences?",
+"o": [
+"Smith and Ricardo",
+"Ragnar Frisch and Jan Tinbergen",
+"Friedman and Samuelson",
+"Nash and Solow"
+],
+"a": 1
+},
+{
+"q": "Amartya Sen received the Nobel Memorial Prize in Economic Sciences in:",
+"o": [
+"1990",
+"1995",
+"1998",
+"2001"
+],
+"a": 2
+},
+{
+"q": "Amartya Sen received the prize for his contributions to:",
+"o": [
+"Monetary economics",
+"Welfare economics",
+"International trade",
+"Behavioural finance"
+],
+"a": 1
+},
+{
+"q": "Who was the first woman to receive the Nobel Memorial Prize in Economic Sciences?",
+"o": [
+"Claudia Goldin",
+"Esther Duflo",
+"Elinor Ostrom",
+"Joan Robinson"
+],
+"a": 2
+},
+{
+"q": "John Nash received the 1994 Nobel Memorial Prize in Economic Sciences for contributions to:",
+"o": [
+"Game theory",
+"Monetary theory",
+"Development economics",
+"International trade"
+],
+"a": 0
+},
+{
+"q": "Milton Friedman received the Nobel Memorial Prize in Economic Sciences in:",
+"o": [
+"1969",
+"1972",
+"1976",
+"1980"
+],
+"a": 2
+},
+{
+"q": "Who received the 2024 Economics prize for research on institutions and prosperity?",
+"o": [
+"Krugman, Stiglitz and Sen",
+"Daron Acemoglu, Simon Johnson and James A. Robinson",
+"Banerjee, Duflo and Kremer",
+"Bernanke, Diamond and Dybvig"
+],
+"a": 1
+},
+{
+"q": "Who received the Nobel Peace Prize in 2023?",
+"o": [
+"Maria Ressa",
+"Narges Mohammadi",
+"Nadia Murad",
+"Shirin Ebadi"
+],
+"a": 1
+},
+{
+"q": "Which organization received the Nobel Peace Prize in 2024?",
+"o": [
+"Amnesty International",
+"Nihon Hidankyo",
+"Human Rights Watch",
+"IAEA"
+],
+"a": 1
+},
+{
+"q": "Who received the Nobel Prize in Literature in 2024?",
+"o": [
+"Jon Fosse",
+"Annie Ernaux",
+"Han Kang",
+"Abdulrazak Gurnah"
+],
+"a": 2
+},
+{
+"q": "Who received the 2024 Physics prize for work enabling machine learning with artificial neural networks?",
+"o": [
+"John Hopfield and Geoffrey Hinton",
+"David Baker and John Jumper",
+"Roger Penrose and Andrea Ghez",
+"Alain Aspect and Anton Zeilinger"
+],
+"a": 0
+},
+{
+"q": "Which prominent leader was nominated several times but never received the Nobel Peace Prize?",
+"o": [
+"Nelson Mandela",
+"Mahatma Gandhi",
+"Martin Luther King Jr.",
+"Mother Teresa"
+],
+"a": 1
+},
+{
+"q": "Who received the Nobel Peace Prize 2026?",
+"o": [
+"Narges Mohammadi",
+"Antonio Guterres",
+"María Corina Machado",
+"Navi Pillay"
+],
+"a": 3
+},
+{
+"q": "Navi Pillay, the 2026 Nobel Peace laureate, is a jurist from:",
+"o": [
+"Nigeria",
+"Kenya",
+"South Africa",
+"India"
+],
+"a": 2
+},
+{
+"q": "The Nobel Peace Prize 2026 was awarded to Navi Pillay for her efforts to promote:",
+"o": [
+"Girls’ education",
+"Press freedom",
+"Peace and international law",
+"Nuclear disarmament"
+],
+"a": 2
+},
+{
+"q": "Navi Pillay earlier headed which UN office?",
+"o": [
+"UN Environment Programme",
+"UN Development Programme",
+"UN High Commissioner for Refugees",
+"UN High Commissioner for Human Rights"
+],
+"a": 3
+},
+{
+"q": "Who received the Nobel Prize in Literature 2026?",
+"o": [
+"Anne Carson",
+"Margaret Atwood",
+"Han Kang",
+"László Krasznahorkai"
+],
+"a": 0
+},
+{
+"q": "Anne Carson, the 2026 Literature laureate, is a poet and translator from:",
+"o": [
+"Canada",
+"Australia",
+"Ireland",
+"United States"
+],
+"a": 0
+},
+{
+"q": "Who alone received the Nobel Prize in Physics 2026?",
+"o": [
+"Francis Halzen",
+"Geoffrey Hinton",
+"Roger Penrose",
+"John Clarke"
+],
+"a": 0
+},
+{
+"q": "The Nobel Prize in Physics 2026 honoured work on the IceCube observatory and the discovery of high-energy:",
+"o": [
+"Gravitational waves",
+"Dark matter particles",
+"Neutrinos from space",
+"Gamma-ray bursts"
+],
+"a": 2
+},
+{
+"q": "The IceCube Neutrino Observatory, linked to the 2026 Physics prize, is located at the:",
+"o": [
+"Mauna Kea, Hawaii",
+"Atacama Desert",
+"North Pole",
+"South Pole"
+],
+"a": 3
+},
+{
+"q": "Who shared the Nobel Prize in Chemistry 2026?",
+"o": [
+"Henri B. Kagan and Kenso Soai",
+"Susumu Kitagawa and Omar Yaghi",
+"David Baker and John Jumper",
+"Moungi Bawendi and Louis Brus"
+],
+"a": 0
+},
+{
+"q": "The Nobel Prize in Chemistry 2026 was for discoveries in asymmetric organic synthesis, which concerns molecules that are:",
+"o": [
+"Mirror images of each other",
+"Metal–organic frameworks",
+"Long polymer chains",
+"Radioactive isotopes"
+],
+"a": 0
+},
+{
+"q": "The Nobel Prize in Physiology or Medicine 2026 was awarded for discoveries concerning:",
+"o": [
+"Regulatory T cells",
+"Light-gated ion channels and optogenetics",
+"MicroRNA",
+"mRNA vaccines"
+],
+"a": 1
+},
+{
+"q": "Which trio received the Nobel Prize in Physiology or Medicine 2026?",
+"o": [
+"Victor Ambros and Gary Ruvkun",
+"Katalin Karikó and Drew Weissman",
+"Mary Brunkow, Fred Ramsdell and Shimon Sakaguchi",
+"Karl Deisseroth, Peter Hegemann and Georg Nagel"
+],
+"a": 3
+},
+{
+"q": "Who shared the Economics prize 2026 for microeconomic foundations of macroeconomic stabilisation?",
+"o": [
+"Abhijit Banerjee and Esther Duflo",
+"Ben Bernanke and Douglas Diamond",
+"Joel Mokyr and Philippe Aghion",
+"Robert E. Hall and Michael Woodford"
+],
+"a": 3
+},
+{
+"q": "Who received the Nobel Peace Prize 2025?",
+"o": [
+"Nihon Hidankyo",
+"María Corina Machado",
+"Navi Pillay",
+"Narges Mohammadi"
+],
+"a": 1
+},
+{
+"q": "María Corina Machado, the 2025 Nobel Peace laureate, is an opposition leader from:",
+"o": [
+"Bolivia",
+"Venezuela",
+"Colombia",
+"Cuba"
+],
+"a": 1
+},
+{
+"q": "Who received the Nobel Prize in Literature 2025?",
+"o": [
+"Jon Fosse",
+"Han Kang",
+"Anne Carson",
+"László Krasznahorkai"
+],
+"a": 3
+},
+{
+"q": "László Krasznahorkai, the 2025 Literature laureate, is a writer from:",
+"o": [
+"Hungary",
+"Romania",
+"Poland",
+"Czech Republic"
+],
+"a": 0
+},
+{
+"q": "The Nobel Prize in Physics 2025 (John Clarke, Michel Devoret and John Martinis) was for showing quantum tunnelling in:",
+"o": [
+"A neutron star",
+"A living cell",
+"An electric circuit",
+"A laser beam"
+],
+"a": 2
+},
+{
+"q": "The Nobel Prize in Chemistry 2025 (Kitagawa, Robson and Yaghi) was for developing:",
+"o": [
+"CRISPR gene editing",
+"Lithium-ion batteries",
+"Quantum dots",
+"Metal–organic frameworks"
+],
+"a": 3
+},
+{
+"q": "The Nobel Prize in Physiology or Medicine 2025 (Brunkow, Ramsdell and Sakaguchi) was for discoveries about:",
+"o": [
+"Optogenetics",
+"The hepatitis C virus",
+"MicroRNA",
+"Peripheral immune tolerance"
+],
+"a": 3
+},
+{
+"q": "Who shared the Economics prize 2025 for explaining innovation-driven economic growth?",
+"o": [
+"Robert E. Hall and Michael Woodford",
+"Daron Acemoglu, Simon Johnson and James A. Robinson",
+"Joel Mokyr, Philippe Aghion and Peter Howitt",
+"Claudia Goldin and Esther Duflo"
+],
+"a": 2
+}
+],
+"notice": "From the Justujuu sports and Nobel Prize bank. Answers were checked against official records (ICC, FIFA, FIH, Olympedia, nobelprize.org) and news reports in December 2026; the 2025 and 2026 results are included."
+}
 ]
 }
