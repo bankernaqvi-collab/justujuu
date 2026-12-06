@@ -30,6 +30,8 @@ if os.path.exists(GK26):
     for _sn, _tps in json.load(open(GK26, encoding='utf-8')).items():
         _sj = next(x for x in data if x['name'] == _sn)
         _new = [{'name': t['name'], 'qs': t['qs'], 'xl': True, **({'notice': t['notice']} if t.get('notice') else {})} for t in _tps]
+        for t in _tps:
+            if t.get('notes'): NOTES[f"{_sn}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
         _sj['topics'] = (_new + _sj['topics']) if _sn == 'Current Affairs' else (_sj['topics'] + _new)
         GK26_TOPICS[_sn] = [t['name'] for t in _tps]
 
@@ -304,7 +306,7 @@ counts = [len(docs(x)) for x in pms_secs]; tot = sum(counts)
 alloc = [max(2, round(100 * c / tot)) for c in counts]; alloc[0] += 100 - sum(alloc)
 EXAMS[2]['areas'] = [(f"({'abcdefghijk'[i]}) {n if n != CS else 'Computer Science and IT'}", alloc[i], [(n, t) for t in docs(n)]) for i, n in enumerate(pms_secs)]
 _G26 = GK26_TOPICS.get('Geography', [])
-_EXTRA = {0: [(CA, t) for t in GK26_TOPICS.get('Current Affairs', [])],
+_EXTRA = {0: [(CA, t) for t in GK26_TOPICS.get('Current Affairs', [])] + [('International Organizations', t['name']) for t in next(x for x in data if x['name'] == 'International Organizations')['topics']],
           1: [('Geography', t) for t in _G26 if t in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds')],
           7: [('Geography', t) for t in _G26 if t not in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds')] + [('General', t) for t in GK26_TOPICS.get('General', [])]}
 EXAMS[2]['areas'] = [(n, k, src + _EXTRA.get(i, [])) for i, (n, k, src) in enumerate(EXAMS[2]['areas'])]
@@ -453,7 +455,7 @@ if LAT:
       'areas': [('English: recalled LAT questions', 6, [LP('English')]), ('English: synonyms and antonyms', 6, [('English', 'Vocabulary: Synonyms and Antonyms')]),
                 ('English: prepositions, grammar and usage', 8, [('English', 'English Grammar'), ('English', 'Grammar, Usage, Vocabulary, Idioms and Analogies')]),
                 ('General knowledge: recalled LAT questions', 6, [LP('General Knowledge')]), ('General knowledge: world and general', 8, [('General', 'General Knowledge'), ('Geography', 'Geography')] + [('General', t) for t in GK26_TOPICS.get('General', [])]),
-                ('General knowledge: science and organisations', 6, [('Everyday Science', 'Everyday Science'), ('International Organizations', 'United Nations (UN)')]),
+                ('General knowledge: science and organisations', 6, [('Everyday Science', 'Everyday Science'), ('International Organizations', 'United Nations (UN)')] + [('International Organizations', t) for t in GK26_TOPICS.get('International Organizations', [])]),
                 ('Pakistan Studies: recalled LAT questions', 3, [LP('Pakistan Studies')]), ('Pakistan Studies', 7, [('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah')]),
                 ('Islamiat: recalled LAT questions', 3, [LP('Islamic Studies')]), ('Islamiat', 7, [('Islamic Studies', 'Quran, Hadith, Seerah, Khulafa-e-Rashideen, Pillars, Beliefs and History')]),
                 ('Urdu: recalled LAT questions', 3, [LP('Urdu')]), ('Urdu', 7, [('Urdu', 'Correct Usage, Grammar, Idioms, Proverbs and Literature')]),

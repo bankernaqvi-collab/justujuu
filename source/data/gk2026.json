@@ -19950,5 +19950,3755 @@
 ],
 "notice": "From the Justujuu sports and Nobel Prize bank. Answers were checked against official records (ICC, FIFA, FIH, Olympedia, nobelprize.org) and news reports in December 2026; the 2025 and 2026 results are included."
 }
+],
+"International Organizations": [
+{
+"name": "Pakistan and the UN System",
+"qs": [
+{
+"q": "What is the full name of UN?",
+"o": [
+"Organisation of Islamic Cooperation",
+"United Nations",
+"North Atlantic Treaty Organization",
+"BRICS forum"
+],
+"a": 1
+},
+{
+"q": "What is the short form of United Nations?",
+"o": [
+"UN",
+"IsDB",
+"AIIB",
+"FATF"
+],
+"a": 0
+},
+{
+"q": "What is the year of origin of UN?",
+"o": [
+"2020",
+"1944",
+"1945",
+"1923"
+],
+"a": 2
+},
+{
+"q": "Where is the headquarters or secretariat of UN?",
+"o": [
+"New York",
+"Kathmandu",
+"Riyadh",
+"Astana"
+],
+"a": 0
+},
+{
+"q": "What is the main focus of UN?",
+"o": [
+"Food security and agriculture",
+"South Asian regional cooperation",
+"International peace and security",
+"Solidarity among Muslim countries"
+],
+"a": 2
+},
+{
+"q": "Which organisation’s main focus is international peace and security?",
+"o": [
+"WTO",
+"UN",
+"ADB",
+"AIIB"
+],
+"a": 1
+},
+{
+"q": "What is Pakistan’s status in UN?",
+"o": [
+"Joined in 1947; rejoined in 1989",
+"Member since 1947",
+"Associate member since 2015",
+"Full member since 2017"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the main focus of UN and WIPO, in that order?",
+"o": [
+"international peace and security / individual criminal responsibility for grave international crimes",
+"international peace and security / global economic policy coordination",
+"international peace and security / chemical weapons prohibition",
+"international peace and security / intellectual property cooperation"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of UN and BRICS, in that order?",
+"o": [
+"international peace and security / cooperation among emerging economies",
+"international peace and security / monetary stability and balance of payments support",
+"international peace and security / development finance in Asia and the Pacific",
+"international peace and security / maritime safety and pollution prevention"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of UN and ADB, in that order?",
+"o": [
+"No permanent headquarters / Manila",
+"New York / New York",
+"New York / Rome",
+"New York / Manila"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of UN and SAARC, in that order?",
+"o": [
+"New York / Jeddah",
+"Jakarta / Kathmandu",
+"No permanent headquarters / Kathmandu",
+"New York / Kathmandu"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded earlier than UN?",
+"o": [
+"DCO",
+"IMO",
+"AIIB",
+"ILO"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded later than UN?",
+"o": [
+"WB",
+"G-77",
+"FAO",
+"PCA"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded later than UN?",
+"o": [
+"CICA",
+"ILO",
+"IMF",
+"PCA"
+],
+"a": 0
+},
+{
+"q": "What is the full name of WHO?",
+"o": [
+"Nuclear Suppliers Group",
+"World Health Organization",
+"Asia/Pacific Group on Money Laundering",
+"Asian Development Bank"
+],
+"a": 1
+},
+{
+"q": "What is the short form of World Health Organization?",
+"o": [
+"NATO",
+"IsDB",
+"CERN",
+"WHO"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of WHO?",
+"o": [
+"1948",
+"1951",
+"1985",
+"1989"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of WHO?",
+"o": [
+"Montreal",
+"Geneva",
+"Washington DC",
+"Sydney"
+],
+"a": 1
+},
+{
+"q": "What is the main focus of WHO?",
+"o": [
+"Multilateral trade rules",
+"International civil aviation standards",
+"Southeast Asian regional cooperation",
+"Global public health"
+],
+"a": 3
+},
+{
+"q": "Which organisation’s main focus is global public health?",
+"o": [
+"OPCW",
+"WHO",
+"APG",
+"SCO"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of WHO and D-8, in that order?",
+"o": [
+"Astana / Istanbul",
+"Lyon / Istanbul",
+"Geneva / Istanbul",
+"Jeddah / Istanbul"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of WHO and FATF, in that order?",
+"o": [
+"global public health / human development and institutional support",
+"global public health / intellectual property cooperation",
+"global public health / development finance consistent with Islamic principles",
+"global public health / standards against illicit finance"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of WHO and G-77, in that order?",
+"o": [
+"global public health / collective interests of developing countries",
+"global public health / solidarity among Muslim countries",
+"global public health / Eurasian security and economic cooperation",
+"global public health / international peace and security"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded later than WHO?",
+"o": [
+"IMF",
+"DCO",
+"FAO",
+"UNESCO"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of WHO and NATO, in that order?",
+"o": [
+"Lyon / Brussels",
+"Jakarta / Brussels",
+"Geneva / Paris",
+"Geneva / Brussels"
+],
+"a": 3
+},
+{
+"q": "What is the full name of UNESCO?",
+"o": [
+"United Nations",
+"Commonwealth of Nations",
+"United Nations Educational, Scientific and Cultural Organization",
+"Nuclear Suppliers Group"
+],
+"a": 2
+},
+{
+"q": "What is the short form of United Nations Educational, Scientific and Cultural Organization?",
+"o": [
+"ILO",
+"Commonwealth",
+"UNESCO",
+"IMCTC"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of UNESCO?",
+"o": [
+"1967",
+"2001",
+"1945",
+"1919"
+],
+"a": 2
+},
+{
+"q": "Where is the headquarters or secretariat of UNESCO?",
+"o": [
+"Jakarta",
+"Kathmandu",
+"London",
+"Paris"
+],
+"a": 3
+},
+{
+"q": "What is the main focus of UNESCO?",
+"o": [
+"Education, science and culture",
+"Chemical weapons prohibition",
+"Development finance consistent with Islamic principles",
+"International peace and security"
+],
+"a": 0
+},
+{
+"q": "Which organisation’s main focus is education, science and culture?",
+"o": [
+"OIC",
+"UNESCO",
+"CERN",
+"IAEA"
+],
+"a": 1
+},
+{
+"q": "What is Pakistan’s status in UNESCO?",
+"o": [
+"Sectoral dialogue partner",
+"Programme partner",
+"Member since 1949",
+"Contracting party"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded later than UNESCO?",
+"o": [
+"PCA",
+"UN",
+"FAO",
+"NSG"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of UNESCO and AIIB, in that order?",
+"o": [
+"Paris / Istanbul",
+"Jakarta / Beijing",
+"Paris / Beijing",
+"Beijing / Beijing"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded later than UNESCO?",
+"o": [
+"APG",
+"PCA",
+"IMF",
+"UN"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of UNESCO and G20, in that order?",
+"o": [
+"Paris / Meyrin near Geneva",
+"Paris / No permanent headquarters",
+"Paris / Tehran",
+"Astana / No permanent headquarters"
+],
+"a": 1
+},
+{
+"q": "What is the full name of ILO?",
+"o": [
+"World Health Organization",
+"International Labour Organization",
+"Financial Action Task Force",
+"Nuclear Suppliers Group"
+],
+"a": 1
+},
+{
+"q": "What is the short form of International Labour Organization?",
+"o": [
+"CP",
+"ASEAN",
+"ILO",
+"CICA"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of ILO?",
+"o": [
+"1964",
+"1919",
+"1995",
+"1992"
+],
+"a": 1
+},
+{
+"q": "Where is the headquarters or secretariat of ILO?",
+"o": [
+"Manila",
+"Sydney",
+"Montreal",
+"Geneva"
+],
+"a": 3
+},
+{
+"q": "What is the main focus of ILO?",
+"o": [
+"Solidarity among Muslim countries",
+"Child welfare and rights",
+"Labour rights and decent work",
+"Maritime safety and pollution prevention"
+],
+"a": 2
+},
+{
+"q": "Which organisation’s main focus is labour rights and decent work?",
+"o": [
+"ICAO",
+"WB",
+"ILO",
+"CP"
+],
+"a": 2
+},
+{
+"q": "What is Pakistan’s status in ILO?",
+"o": [
+"Joined in 1947; rejoined in 1989",
+"Member since 1950",
+"Member since 1949",
+"Member since 1947"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of ILO and WHO, in that order?",
+"o": [
+"labour rights and decent work / global public health",
+"labour rights and decent work / monetary stability and balance of payments support",
+"labour rights and decent work / infrastructure finance",
+"labour rights and decent work / Asian security dialogue"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of ILO and IsDB, in that order?",
+"o": [
+"labour rights and decent work / chemical weapons prohibition",
+"labour rights and decent work / human development and institutional support",
+"labour rights and decent work / international civil aviation standards",
+"labour rights and decent work / development finance consistent with Islamic principles"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of ILO and BRICS, in that order?",
+"o": [
+"Astana / No permanent headquarters",
+"New York / No permanent headquarters",
+"Geneva / The Hague",
+"Geneva / No permanent headquarters"
+],
+"a": 3
+},
+{
+"q": "What is the full name of UNDP?",
+"o": [
+"Commonwealth of Nations",
+"United Nations Development Programme",
+"International Criminal Court",
+"World Intellectual Property Organization"
+],
+"a": 1
+},
+{
+"q": "What is the short form of United Nations Development Programme?",
+"o": [
+"IsDB",
+"UN",
+"CICA",
+"UNDP"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of UNDP?",
+"o": [
+"1951",
+"1975",
+"1965",
+"1919"
+],
+"a": 2
+},
+{
+"q": "Where is the headquarters or secretariat of UNDP?",
+"o": [
+"New York",
+"Lyon",
+"The Hague",
+"Sydney"
+],
+"a": 0
+},
+{
+"q": "What is the main focus of UNDP?",
+"o": [
+"Human development and institutional support",
+"Economic cooperation among developing countries",
+"Collective interests of developing countries",
+"Chemical weapons prohibition"
+],
+"a": 0
+},
+{
+"q": "Which organisation’s main focus is human development and institutional support?",
+"o": [
+"DCO",
+"UNDP",
+"OPCW",
+"NATO"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of UNDP and BRICS, in that order?",
+"o": [
+"New York / Kathmandu",
+"Washington DC / No permanent headquarters",
+"New York / No permanent headquarters",
+"New York / Meyrin near Geneva"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of UNDP and IMCTC, in that order?",
+"o": [
+"New York / Riyadh",
+"Sydney / Riyadh",
+"New York / No permanent headquarters",
+"New York / Manila"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded earlier than UNDP?",
+"o": [
+"AIIB",
+"IAEA",
+"NSG",
+"ADB"
+],
+"a": 1
+},
+{
+"q": "What is the full name of UNICEF?",
+"o": [
+"Conference on Interaction and Confidence Building Measures in Asia",
+"World Trade Organization",
+"Asian Development Bank",
+"United Nations Children’s Fund"
+],
+"a": 3
+},
+{
+"q": "What is the short form of United Nations Children’s Fund?",
+"o": [
+"ICAO",
+"UNICEF",
+"ECO",
+"NATO"
+],
+"a": 1
+},
+{
+"q": "What is the year of origin of UNICEF?",
+"o": [
+"1944",
+"1946",
+"1966",
+"1954"
+],
+"a": 1
+},
+{
+"q": "Where is the headquarters or secretariat of UNICEF?",
+"o": [
+"New York",
+"Istanbul",
+"Vienna",
+"Brussels"
+],
+"a": 0
+},
+{
+"q": "What is the main focus of UNICEF?",
+"o": [
+"Development finance and poverty reduction",
+"Child welfare and rights",
+"International civil aviation standards",
+"Chemical weapons prohibition"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of UNICEF and WIPO, in that order?",
+"o": [
+"New York / The Hague",
+"Montreal / Geneva",
+"New York / Geneva",
+"New York / Sydney"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded later than UNICEF?",
+"o": [
+"UNESCO",
+"ECO",
+"IMF",
+"FAO"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than UNICEF?",
+"o": [
+"ILO",
+"CP",
+"IMCTC",
+"BRICS"
+],
+"a": 0
+},
+{
+"q": "What is the full name of FAO?",
+"o": [
+"BRICS forum",
+"Conference on Interaction and Confidence Building Measures in Asia",
+"Asian Infrastructure Investment Bank",
+"Food and Agriculture Organization"
+],
+"a": 3
+},
+{
+"q": "What is the short form of Food and Agriculture Organization?",
+"o": [
+"CP",
+"FAO",
+"NAM",
+"ICC"
+],
+"a": 1
+},
+{
+"q": "What is the year of origin of FAO?",
+"o": [
+"1951",
+"1945",
+"1964",
+"1965"
+],
+"a": 1
+},
+{
+"q": "Where is the headquarters or secretariat of FAO?",
+"o": [
+"Beijing",
+"Rome",
+"The Hague",
+"Montreal"
+],
+"a": 1
+},
+{
+"q": "What is the main focus of FAO?",
+"o": [
+"Monetary stability and balance of payments support",
+"Food security and agriculture",
+"Multilateral trade rules",
+"Development finance and poverty reduction"
+],
+"a": 1
+},
+{
+"q": "Which organisation’s main focus is food security and agriculture?",
+"o": [
+"FAO",
+"SAARC",
+"UN",
+"SCO"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of FAO and ECO, in that order?",
+"o": [
+"Colombo / Tehran",
+"Rome / Manila",
+"Astana / Tehran",
+"Rome / Tehran"
+],
+"a": 3
+},
+{
+"q": "What is the full name of IAEA?",
+"o": [
+"International Monetary Fund",
+"International Atomic Energy Agency",
+"Islamic Military Counter Terrorism Coalition",
+"World Intellectual Property Organization"
+],
+"a": 1
+},
+{
+"q": "What is the short form of International Atomic Energy Agency?",
+"o": [
+"ASEAN",
+"IAEA",
+"ECO",
+"PCA"
+],
+"a": 1
+},
+{
+"q": "What is the year of origin of IAEA?",
+"o": [
+"1985",
+"1923",
+"2002",
+"1957"
+],
+"a": 3
+},
+{
+"q": "Where is the headquarters or secretariat of IAEA?",
+"o": [
+"Geneva",
+"Vienna",
+"Meyrin near Geneva",
+"Colombo"
+],
+"a": 1
+},
+{
+"q": "What is the main focus of IAEA?",
+"o": [
+"International civil aviation standards",
+"Economic cooperation among developing countries",
+"Peaceful nuclear technology and safeguards",
+"International peace and security"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded earlier than IAEA?",
+"o": [
+"ICC",
+"UNDP",
+"ILO",
+"IMCTC"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of IAEA and SAARC, in that order?",
+"o": [
+"Istanbul / Kathmandu",
+"Lyon / Kathmandu",
+"Vienna / Meyrin near Geneva",
+"Vienna / Kathmandu"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of IAEA and WIPO, in that order?",
+"o": [
+"Vienna / Geneva",
+"Vienna / Kathmandu",
+"The Hague / Geneva",
+"Vienna / Lyon"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of IAEA and NSG, in that order?",
+"o": [
+"peaceful nuclear technology and safeguards / nuclear export controls",
+"peaceful nuclear technology and safeguards / international peace and security",
+"peaceful nuclear technology and safeguards / global public health",
+"peaceful nuclear technology and safeguards / multilateral trade rules"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded later than IAEA?",
+"o": [
+"NAM",
+"FAO",
+"ICAO",
+"IMF"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of IAEA and IMO, in that order?",
+"o": [
+"peaceful nuclear technology and safeguards / maritime safety and pollution prevention",
+"peaceful nuclear technology and safeguards / cooperation among emerging economies",
+"peaceful nuclear technology and safeguards / Eurasian security and economic cooperation",
+"peaceful nuclear technology and safeguards / standards against illicit finance"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded later than IAEA?",
+"o": [
+"SAARC",
+"CERN",
+"WHO",
+"CP"
+],
+"a": 0
+},
+{
+"q": "What is the full name of ICAO?",
+"o": [
+"International Civil Aviation Organization",
+"Permanent Court of Arbitration",
+"World Intellectual Property Organization",
+"Islamic Military Counter Terrorism Coalition"
+],
+"a": 0
+},
+{
+"q": "What is the short form of International Civil Aviation Organization?",
+"o": [
+"IAEA",
+"AIIB",
+"INTERPOL",
+"ICAO"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of ICAO?",
+"o": [
+"1948",
+"1967",
+"1965",
+"1944"
+],
+"a": 3
+},
+{
+"q": "Where is the headquarters or secretariat of ICAO?",
+"o": [
+"Geneva",
+"Rome",
+"New York",
+"Montreal"
+],
+"a": 3
+},
+{
+"q": "What is the full name of IMO?",
+"o": [
+"International Maritime Organization",
+"International Civil Aviation Organization",
+"Shanghai Cooperation Organisation",
+"Group of 77"
+],
+"a": 0
+},
+{
+"q": "What is the short form of International Maritime Organization?",
+"o": [
+"ICAO",
+"DCO",
+"IsDB",
+"IMO"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of IMO?",
+"o": [
+"1965",
+"2020",
+"1948",
+"1992"
+],
+"a": 2
+},
+{
+"q": "Where is the headquarters or secretariat of IMO?",
+"o": [
+"London",
+"Brussels",
+"Geneva",
+"Kathmandu"
+],
+"a": 0
+},
+{
+"q": "What is the full name of WIPO?",
+"o": [
+"Asian Infrastructure Investment Bank",
+"International Atomic Energy Agency",
+"World Intellectual Property Organization",
+"International Civil Aviation Organization"
+],
+"a": 2
+},
+{
+"q": "What is the short form of World Intellectual Property Organization?",
+"o": [
+"ADB",
+"NAM",
+"D-8",
+"WIPO"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of WIPO?",
+"o": [
+"1967",
+"2009",
+"1957",
+"1995"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of WIPO?",
+"o": [
+"Meyrin near Geneva",
+"Geneva",
+"Montreal",
+"Rome"
+],
+"a": 1
+}
+],
+"notice": "From the Justujuu International Organizations bank. Facts checked in December 2026; where books give two founding years, the notes show both and such year questions are left out.",
+"notes": "<p>The bodies below in brief: when each was founded, where it is based, what it does, and where Pakistan stands. Learn the Pakistan column well: PMS and CSS often ask about Pakistan’s membership and role.</p><table><thead><tr><th>Organisation</th><th>Founded</th><th>Headquarters</th><th>Main focus</th><th>Pakistan</th></tr></thead><tbody><tr><td><b>United Nations</b> (UN)</td><td>1945</td><td>New York</td><td>International peace and security</td><td>Member since 1947</td></tr><tr><td><b>World Health Organization</b> (WHO)</td><td>1948</td><td>Geneva</td><td>Global public health</td><td>Member</td></tr><tr><td><b>United Nations Educational, Scientific and Cultural Organization</b> (UNESCO)</td><td>1945</td><td>Paris</td><td>Education, science and culture</td><td>Member since 1949</td></tr><tr><td><b>International Labour Organization</b> (ILO)</td><td>1919</td><td>Geneva</td><td>Labour rights and decent work</td><td>Member since 1947</td></tr><tr><td><b>United Nations Development Programme</b> (UNDP)</td><td>1965</td><td>New York</td><td>Human development and institutional support</td><td>Programme partner</td></tr><tr><td><b>United Nations Children’s Fund</b> (UNICEF)</td><td>1946</td><td>New York</td><td>Child welfare and rights</td><td>Programme partner</td></tr><tr><td><b>Food and Agriculture Organization</b> (FAO)</td><td>1945</td><td>Rome</td><td>Food security and agriculture</td><td>Member</td></tr><tr><td><b>International Atomic Energy Agency</b> (IAEA)</td><td>1957</td><td>Vienna</td><td>Peaceful nuclear technology and safeguards</td><td>Member since 1957</td></tr><tr><td><b>International Civil Aviation Organization</b> (ICAO)</td><td>1944 (Chicago Convention)</td><td>Montreal</td><td>International civil aviation standards</td><td>Member</td></tr><tr><td><b>International Maritime Organization</b> (IMO)</td><td>1948 (in force 1958)</td><td>London</td><td>Maritime safety and pollution prevention</td><td>Member</td></tr><tr><td><b>World Intellectual Property Organization</b> (WIPO)</td><td>1967</td><td>Geneva</td><td>Intellectual property cooperation</td><td>Member</td></tr></tbody></table>"
+},
+{
+"name": "Pakistan and Finance and Trade Bodies",
+"qs": [
+{
+"q": "What is the full name of IMF?",
+"o": [
+"International Criminal Court",
+"Developing Eight Organization for Economic Cooperation",
+"International Monetary Fund",
+"Organisation of Islamic Cooperation"
+],
+"a": 2
+},
+{
+"q": "What is the short form of International Monetary Fund?",
+"o": [
+"UNICEF",
+"IMO",
+"IMF",
+"WHO"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of IMF?",
+"o": [
+"2015",
+"1985",
+"1957",
+"1944"
+],
+"a": 3
+},
+{
+"q": "Where is the headquarters or secretariat of IMF?",
+"o": [
+"Sydney",
+"Washington DC",
+"Kathmandu",
+"New York"
+],
+"a": 1
+},
+{
+"q": "Which organisation’s main focus is monetary stability and balance of payments support?",
+"o": [
+"WIPO",
+"IMF",
+"IMO",
+"ICAO"
+],
+"a": 1
+},
+{
+"q": "What is Pakistan’s status in IMF?",
+"o": [
+"Member since 1950",
+"Sectoral dialogue partner",
+"Member since 1949",
+"State party to the Chemical Weapons Convention"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of IMF and PCA, in that order?",
+"o": [
+"Geneva / The Hague",
+"Montreal / The Hague",
+"Washington DC / The Hague",
+"Washington DC / No permanent headquarters"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of IMF and OPCW, in that order?",
+"o": [
+"monetary stability and balance of payments support / chemical weapons prohibition",
+"monetary stability and balance of payments support / development finance and poverty reduction",
+"monetary stability and balance of payments support / international police cooperation",
+"monetary stability and balance of payments support / development finance in Asia and the Pacific"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of IMF and SAARC, in that order?",
+"o": [
+"Washington DC / Kathmandu",
+"Washington DC / Jeddah",
+"Meyrin near Geneva / Kathmandu",
+"Washington DC / Colombo"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of IMF and IAEA, in that order?",
+"o": [
+"monetary stability and balance of payments support / peaceful nuclear technology and safeguards",
+"monetary stability and balance of payments support / development finance and poverty reduction",
+"monetary stability and balance of payments support / regional implementation of FATF standards",
+"monetary stability and balance of payments support / maritime safety and pollution prevention"
+],
+"a": 0
+},
+{
+"q": "What is the full name of WB?",
+"o": [
+"International Maritime Organization",
+"South Asian Association for Regional Cooperation",
+"Developing Eight Organization for Economic Cooperation",
+"World Bank"
+],
+"a": 3
+},
+{
+"q": "What is the short form of World Bank?",
+"o": [
+"FAO",
+"CP",
+"UNICEF",
+"WB"
+],
+"a": 3
+},
+{
+"q": "Where is the headquarters or secretariat of WB?",
+"o": [
+"Washington DC",
+"Vienna",
+"Tehran",
+"Jakarta"
+],
+"a": 0
+},
+{
+"q": "Which organisation’s main focus is development finance and poverty reduction?",
+"o": [
+"NATO",
+"NSG",
+"WB",
+"APG"
+],
+"a": 2
+},
+{
+"q": "What is Pakistan’s status in WB?",
+"o": [
+"Full member since 2017",
+"Member since 1950",
+"Sectoral dialogue partner",
+"Not a member"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of WB and CICA, in that order?",
+"o": [
+"Washington DC / Vienna",
+"Washington DC / Astana",
+"Washington DC / Rome",
+"Vienna / Astana"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of WB and WTO, in that order?",
+"o": [
+"Colombo / Geneva",
+"Washington DC / No permanent headquarters",
+"Washington DC / Geneva",
+"Washington DC / Lyon"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of WB and ICC, in that order?",
+"o": [
+"development finance and poverty reduction / particle physics research",
+"development finance and poverty reduction / intellectual property cooperation",
+"development finance and poverty reduction / human development and institutional support",
+"development finance and poverty reduction / individual criminal responsibility for grave international crimes"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of WB and IMO, in that order?",
+"o": [
+"development finance and poverty reduction / child welfare and rights",
+"development finance and poverty reduction / maritime safety and pollution prevention",
+"development finance and poverty reduction / chemical weapons prohibition",
+"development finance and poverty reduction / regional trade and connectivity"
+],
+"a": 1
+},
+{
+"q": "What is the full name of WTO?",
+"o": [
+"Asian Development Bank",
+"Financial Action Task Force",
+"Shanghai Cooperation Organisation",
+"World Trade Organization"
+],
+"a": 3
+},
+{
+"q": "What is the short form of World Trade Organization?",
+"o": [
+"D-8",
+"WTO",
+"WIPO",
+"OPCW"
+],
+"a": 1
+},
+{
+"q": "What is the year of origin of WTO?",
+"o": [
+"2016",
+"1995",
+"1985",
+"1992"
+],
+"a": 1
+},
+{
+"q": "Where is the headquarters or secretariat of WTO?",
+"o": [
+"Beijing",
+"Manila",
+"Geneva",
+"The Hague"
+],
+"a": 2
+},
+{
+"q": "What is the main focus of WTO?",
+"o": [
+"International dispute resolution",
+"Peaceful nuclear technology and safeguards",
+"Multilateral trade rules",
+"Individual criminal responsibility for grave international crimes"
+],
+"a": 2
+},
+{
+"q": "What is Pakistan’s status in WTO?",
+"o": [
+"Member since 1947",
+"Applied for membership in 2023",
+"Full member since 2017",
+"Founding member"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of WTO and SCO, in that order?",
+"o": [
+"Kathmandu / Beijing",
+"Geneva / New York",
+"Geneva / Colombo",
+"Geneva / Beijing"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of WTO and G20, in that order?",
+"o": [
+"Geneva / Lyon",
+"Jeddah / No permanent headquarters",
+"Geneva / Geneva",
+"Geneva / No permanent headquarters"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded earlier than WTO?",
+"o": [
+"IMCTC",
+"WIPO",
+"AIIB",
+"D-8"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the main focus of WTO and WB, in that order?",
+"o": [
+"multilateral trade rules / multilateral trade rules",
+"multilateral trade rules / regional implementation of FATF standards",
+"multilateral trade rules / development finance and poverty reduction",
+"multilateral trade rules / chemical weapons prohibition"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded later than WTO?",
+"o": [
+"DCO",
+"G-77",
+"ADB",
+"IsDB"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded later than WTO?",
+"o": [
+"INTERPOL",
+"NSG",
+"FAO",
+"SCO"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of WTO and ILO, in that order?",
+"o": [
+"multilateral trade rules / international peace and security",
+"multilateral trade rules / collective interests of developing countries",
+"multilateral trade rules / development finance in Asia and the Pacific",
+"multilateral trade rules / labour rights and decent work"
+],
+"a": 3
+},
+{
+"q": "What is the full name of ADB?",
+"o": [
+"World Bank",
+"Asian Development Bank",
+"Shanghai Cooperation Organisation",
+"Asia/Pacific Group on Money Laundering"
+],
+"a": 1
+},
+{
+"q": "What is the short form of Asian Development Bank?",
+"o": [
+"NAM",
+"ICAO",
+"ADB",
+"IMO"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of ADB?",
+"o": [
+"1966",
+"1948",
+"1946",
+"1985"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of ADB?",
+"o": [
+"Jeddah",
+"Tehran",
+"Colombo",
+"Manila"
+],
+"a": 3
+},
+{
+"q": "What is the main focus of ADB?",
+"o": [
+"International dispute resolution",
+"Maritime safety and pollution prevention",
+"Development finance in Asia and the Pacific",
+"South Asian regional cooperation"
+],
+"a": 2
+},
+{
+"q": "Which organisation’s main focus is development finance in Asia and the Pacific?",
+"o": [
+"ADB",
+"Commonwealth",
+"IMO",
+"IMCTC"
+],
+"a": 0
+},
+{
+"q": "What is Pakistan’s status in ADB?",
+"o": [
+"Founding member",
+"Associate member since 2015",
+"Contracting party",
+"Member since 1947"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of ADB and D-8, in that order?",
+"o": [
+"Geneva / Istanbul",
+"Manila / Istanbul",
+"Washington DC / Istanbul",
+"Jakarta / Istanbul"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of ADB and ILO, in that order?",
+"o": [
+"Jakarta / Geneva",
+"Manila / Geneva",
+"Colombo / Geneva",
+"Manila / Manila"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded later than ADB?",
+"o": [
+"WB",
+"SCO",
+"ILO",
+"ICAO"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than ADB?",
+"o": [
+"IsDB",
+"ICC",
+"NAM",
+"G20"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded earlier than ADB?",
+"o": [
+"D-8",
+"AIIB",
+"APG",
+"IAEA"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of ADB and OPCW, in that order?",
+"o": [
+"development finance in Asia and the Pacific / multilateral trade rules",
+"development finance in Asia and the Pacific / individual criminal responsibility for grave international crimes",
+"development finance in Asia and the Pacific / food security and agriculture",
+"development finance in Asia and the Pacific / chemical weapons prohibition"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of ADB and IAEA, in that order?",
+"o": [
+"development finance in Asia and the Pacific / particle physics research",
+"development finance in Asia and the Pacific / global public health",
+"development finance in Asia and the Pacific / Eurasian security and economic cooperation",
+"development finance in Asia and the Pacific / peaceful nuclear technology and safeguards"
+],
+"a": 3
+},
+{
+"q": "What is the full name of AIIB?",
+"o": [
+"Conference on Interaction and Confidence Building Measures in Asia",
+"Asian Infrastructure Investment Bank",
+"Food and Agriculture Organization",
+"Nuclear Suppliers Group"
+],
+"a": 1
+},
+{
+"q": "What is the short form of Asian Infrastructure Investment Bank?",
+"o": [
+"AIIB",
+"INTERPOL",
+"FAO",
+"ILO"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of AIIB?",
+"o": [
+"Beijing",
+"Manila",
+"New York",
+"Sydney"
+],
+"a": 0
+},
+{
+"q": "What is Pakistan’s status in AIIB?",
+"o": [
+"Not a member",
+"Not a state party",
+"Member since 1950",
+"Founding member"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of AIIB and UNDP, in that order?",
+"o": [
+"infrastructure finance / human development and institutional support",
+"infrastructure finance / chemical weapons prohibition",
+"infrastructure finance / cooperation among independent states",
+"infrastructure finance / Asian security dialogue"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of AIIB and IsDB, in that order?",
+"o": [
+"infrastructure finance / maritime safety and pollution prevention",
+"infrastructure finance / global public health",
+"infrastructure finance / nuclear export controls",
+"infrastructure finance / development finance consistent with Islamic principles"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of AIIB and OPCW, in that order?",
+"o": [
+"Beijing / The Hague",
+"Beijing / Manila",
+"Montreal / The Hague",
+"Sydney / The Hague"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of AIIB and ASEAN, in that order?",
+"o": [
+"Vienna / Jakarta",
+"Beijing / Montreal",
+"Beijing / Sydney",
+"Beijing / Jakarta"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded later than AIIB?",
+"o": [
+"DCO",
+"UNDP",
+"CICA",
+"D-8"
+],
+"a": 0
+},
+{
+"q": "What is the full name of IsDB?",
+"o": [
+"Asian Infrastructure Investment Bank",
+"South Asian Association for Regional Cooperation",
+"Islamic Development Bank",
+"Permanent Court of Arbitration"
+],
+"a": 2
+},
+{
+"q": "What is the short form of Islamic Development Bank?",
+"o": [
+"CERN",
+"UNDP",
+"ADB",
+"IsDB"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of IsDB?",
+"o": [
+"1975",
+"1967",
+"1995",
+"1964"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of IsDB?",
+"o": [
+"New York",
+"The Hague",
+"Brussels",
+"Jeddah"
+],
+"a": 3
+},
+{
+"q": "Which organisation’s main focus is development finance consistent with Islamic principles?",
+"o": [
+"SAARC",
+"ASEAN",
+"IsDB",
+"FATF"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded later than IsDB?",
+"o": [
+"IAEA",
+"WIPO",
+"UNICEF",
+"D-8"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of IsDB and ICAO, in that order?",
+"o": [
+"Beijing / Montreal",
+"Jeddah / Rome",
+"Jeddah / Vienna",
+"Jeddah / Montreal"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of IsDB and OPCW, in that order?",
+"o": [
+"London / The Hague",
+"Vienna / The Hague",
+"Jeddah / The Hague",
+"Meyrin near Geneva / The Hague"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of IsDB and ICC, in that order?",
+"o": [
+"development finance consistent with Islamic principles / labour rights and decent work",
+"development finance consistent with Islamic principles / international civil aviation standards",
+"development finance consistent with Islamic principles / individual criminal responsibility for grave international crimes",
+"development finance consistent with Islamic principles / independent foreign policy and cooperation"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of IsDB and UNESCO, in that order?",
+"o": [
+"development finance consistent with Islamic principles / international peace and security",
+"development finance consistent with Islamic principles / multilateral trade rules",
+"development finance consistent with Islamic principles / South Asian regional cooperation",
+"development finance consistent with Islamic principles / education, science and culture"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded later than IsDB?",
+"o": [
+"CICA",
+"ADB",
+"UN",
+"ICAO"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded earlier than IsDB?",
+"o": [
+"SAARC",
+"NAM",
+"AIIB",
+"FATF"
+],
+"a": 1
+},
+{
+"q": "What is the full name of FATF?",
+"o": [
+"North Atlantic Treaty Organization",
+"International Criminal Police Organization",
+"Asian Infrastructure Investment Bank",
+"Financial Action Task Force"
+],
+"a": 3
+},
+{
+"q": "What is the short form of Financial Action Task Force?",
+"o": [
+"FATF",
+"IMF",
+"ASEAN",
+"ADB"
+],
+"a": 0
+},
+{
+"q": "What is the year of origin of FATF?",
+"o": [
+"1954",
+"1999",
+"1995",
+"1989"
+],
+"a": 3
+},
+{
+"q": "Where is the headquarters or secretariat of FATF?",
+"o": [
+"Lyon",
+"Colombo",
+"Paris",
+"Meyrin near Geneva"
+],
+"a": 2
+},
+{
+"q": "What is the main focus of FATF?",
+"o": [
+"Development finance consistent with Islamic principles",
+"Asian security dialogue",
+"Collective interests of developing countries",
+"Standards against illicit finance"
+],
+"a": 3
+},
+{
+"q": "Which organisation’s main focus is standards against illicit finance?",
+"o": [
+"UNICEF",
+"OIC",
+"FAO",
+"FATF"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded earlier than FATF?",
+"o": [
+"NSG",
+"CICA",
+"ICC",
+"BRICS"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of FATF and APG, in that order?",
+"o": [
+"Paris / Sydney",
+"Paris / Jakarta",
+"Paris / Kathmandu",
+"Meyrin near Geneva / Sydney"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of FATF and PCA, in that order?",
+"o": [
+"Paris / Jeddah",
+"Paris / Jakarta",
+"Paris / Geneva",
+"Paris / The Hague"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of FATF and IsDB, in that order?",
+"o": [
+"standards against illicit finance / economic cooperation among developing countries",
+"standards against illicit finance / regional implementation of FATF standards",
+"standards against illicit finance / global economic policy coordination",
+"standards against illicit finance / development finance consistent with Islamic principles"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded earlier than FATF?",
+"o": [
+"IMCTC",
+"UN",
+"OPCW",
+"ICC"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded later than FATF?",
+"o": [
+"ECO",
+"NAM",
+"BRICS",
+"UNDP"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of FATF and OIC, in that order?",
+"o": [
+"standards against illicit finance / global economic policy coordination",
+"standards against illicit finance / independent foreign policy and cooperation",
+"standards against illicit finance / child welfare and rights",
+"standards against illicit finance / solidarity among Muslim countries"
+],
+"a": 3
+},
+{
+"q": "What is the full name of APG?",
+"o": [
+"United Nations Development Programme",
+"International Civil Aviation Organization",
+"International Labour Organization",
+"Asia/Pacific Group on Money Laundering"
+],
+"a": 3
+},
+{
+"q": "What is the short form of Asia/Pacific Group on Money Laundering?",
+"o": [
+"G20",
+"FATF",
+"APG",
+"INTERPOL"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of APG?",
+"o": [
+"1997",
+"1954",
+"1923",
+"1944"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of APG?",
+"o": [
+"New York",
+"Sydney",
+"Washington DC",
+"Jeddah"
+],
+"a": 1
+},
+{
+"q": "Which organisation’s main focus is regional implementation of FATF standards?",
+"o": [
+"FAO",
+"APG",
+"WB",
+"BRICS"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the main focus of APG and ICAO, in that order?",
+"o": [
+"regional implementation of FATF standards / international civil aviation standards",
+"regional implementation of FATF standards / solidarity among Muslim countries",
+"regional implementation of FATF standards / South Asian regional cooperation",
+"regional implementation of FATF standards / collective interests of developing countries"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of APG and UNESCO, in that order?",
+"o": [
+"regional implementation of FATF standards / food security and agriculture",
+"regional implementation of FATF standards / education, science and culture",
+"regional implementation of FATF standards / peaceful nuclear technology and safeguards",
+"regional implementation of FATF standards / Asian security dialogue"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than APG?",
+"o": [
+"DCO",
+"SAARC",
+"G20",
+"BRICS"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than APG?",
+"o": [
+"G20",
+"AIIB",
+"NATO",
+"OPCW"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of APG and WIPO, in that order?",
+"o": [
+"Riyadh / Geneva",
+"Sydney / Istanbul",
+"Sydney / Geneva",
+"Paris / Geneva"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of APG and CP, in that order?",
+"o": [
+"Sydney / Astana",
+"Sydney / Colombo",
+"Tehran / Colombo",
+"Riyadh / Colombo"
+],
+"a": 1
+},
+{
+"q": "What is the full name of G20?",
+"o": [
+"South Asian Association for Regional Cooperation",
+"Group of Twenty",
+"Shanghai Cooperation Organisation",
+"Association of Southeast Asian Nations"
+],
+"a": 1
+},
+{
+"q": "What is the short form of Group of Twenty?",
+"o": [
+"IsDB",
+"IAEA",
+"G20",
+"FAO"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of G20?",
+"o": [
+"1946",
+"1999",
+"1969",
+"1995"
+],
+"a": 1
+},
+{
+"q": "Where is the permanent headquarters of G20?",
+"o": [
+"Jeddah",
+"Washington DC",
+"Sydney",
+"No permanent headquarters"
+],
+"a": 3
+},
+{
+"q": "Which organisation’s main focus is global economic policy coordination?",
+"o": [
+"NSG",
+"IMCTC",
+"INTERPOL",
+"G20"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of G20 and ADB, in that order?",
+"o": [
+"No permanent headquarters / Manila",
+"New York / Manila",
+"No permanent headquarters / Brussels",
+"Istanbul / Manila"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of G20 and WIPO, in that order?",
+"o": [
+"No permanent headquarters / Geneva",
+"No permanent headquarters / Riyadh",
+"Riyadh / Geneva",
+"Lyon / Geneva"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded later than G20?",
+"o": [
+"NATO",
+"CICA",
+"UNESCO",
+"AIIB"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded later than G20?",
+"o": [
+"NAM",
+"IMCTC",
+"ADB",
+"ASEAN"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than G20?",
+"o": [
+"AIIB",
+"BRICS",
+"WTO",
+"IMCTC"
+],
+"a": 2
+},
+{
+"q": "What is the full name of BRICS?",
+"o": [
+"Islamic Military Counter Terrorism Coalition",
+"BRICS forum",
+"United Nations",
+"Financial Action Task Force"
+],
+"a": 1
+},
+{
+"q": "What is the short form of BRICS forum?",
+"o": [
+"UNESCO",
+"BRICS",
+"DCO",
+"G20"
+],
+"a": 1
+},
+{
+"q": "What is the year of origin of BRICS?",
+"o": [
+"1945",
+"1948",
+"1992",
+"2009"
+],
+"a": 3
+},
+{
+"q": "Where is the permanent headquarters of BRICS?",
+"o": [
+"New York",
+"No permanent headquarters",
+"Istanbul",
+"Lyon"
+],
+"a": 1
+},
+{
+"q": "Which organisation’s main focus is cooperation among emerging economies?",
+"o": [
+"BRICS",
+"UN",
+"AIIB",
+"ICAO"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of BRICS and IAEA, in that order?",
+"o": [
+"No permanent headquarters / Vienna",
+"Montreal / Vienna",
+"No permanent headquarters / Beijing",
+"No permanent headquarters / Jakarta"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded earlier than BRICS?",
+"o": [
+"IMCTC",
+"FATF",
+"DCO",
+"AIIB"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than BRICS?",
+"o": [
+"AIIB",
+"IMCTC",
+"ECO",
+"DCO"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of BRICS and NATO, in that order?",
+"o": [
+"Manila / Brussels",
+"Meyrin near Geneva / Brussels",
+"No permanent headquarters / Brussels",
+"Geneva / Brussels"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of BRICS and WIPO, in that order?",
+"o": [
+"cooperation among emerging economies / intellectual property cooperation",
+"cooperation among emerging economies / international civil aviation standards",
+"cooperation among emerging economies / human development and institutional support",
+"cooperation among emerging economies / Southeast Asian regional cooperation"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded earlier than BRICS?",
+"o": [
+"IMCTC",
+"WHO",
+"AIIB",
+"DCO"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the main focus of BRICS and WHO, in that order?",
+"o": [
+"cooperation among emerging economies / international dispute resolution",
+"cooperation among emerging economies / human development and institutional support",
+"cooperation among emerging economies / global public health",
+"cooperation among emerging economies / cooperation among independent states"
+],
+"a": 2
+}
+],
+"notice": "From the Justujuu International Organizations bank. Facts checked in December 2026; where books give two founding years, the notes show both and such year questions are left out.",
+"notes": "<p>The bodies below in brief: when each was founded, where it is based, what it does, and where Pakistan stands. Learn the Pakistan column well: PMS and CSS often ask about Pakistan’s membership and role.</p><table><thead><tr><th>Organisation</th><th>Founded</th><th>Headquarters</th><th>Main focus</th><th>Pakistan</th></tr></thead><tbody><tr><td><b>International Monetary Fund</b> (IMF)</td><td>1944</td><td>Washington DC</td><td>Monetary stability and balance of payments support</td><td>Member since 1950</td></tr><tr><td><b>World Bank</b> (WB)</td><td>1944</td><td>Washington DC</td><td>Development finance and poverty reduction</td><td>Member since 1950</td></tr><tr><td><b>World Trade Organization</b> (WTO)</td><td>1995 (replaced GATT)</td><td>Geneva</td><td>Multilateral trade rules</td><td>Founding member</td></tr><tr><td><b>Asian Development Bank</b> (ADB)</td><td>1966</td><td>Manila</td><td>Development finance in Asia and the Pacific</td><td>Founding member</td></tr><tr><td><b>Asian Infrastructure Investment Bank</b> (AIIB)</td><td>2016 (began work)</td><td>Beijing</td><td>Infrastructure finance</td><td>Founding member</td></tr><tr><td><b>Islamic Development Bank</b> (IsDB)</td><td>1975 (agreed 1973)</td><td>Jeddah</td><td>Development finance consistent with Islamic principles</td><td>Founding member</td></tr><tr><td><b>Financial Action Task Force</b> (FATF)</td><td>1989</td><td>Paris</td><td>Standards against illicit finance</td><td>Not a direct member; participates through APG</td></tr><tr><td><b>Asia/Pacific Group on Money Laundering</b> (APG)</td><td>1997</td><td>Sydney</td><td>Regional implementation of FATF standards</td><td>Member</td></tr><tr><td><b>Group of Twenty</b> (G20)</td><td>1999</td><td>No permanent headquarters</td><td>Global economic policy coordination</td><td>Not a member</td></tr><tr><td><b>BRICS forum</b> (BRICS)</td><td>2009 (first summit)</td><td>No permanent headquarters</td><td>Cooperation among emerging economies</td><td>Applied for membership in 2023</td></tr></tbody></table>"
+},
+{
+"name": "Pakistan and Regional and Islamic Bodies",
+"qs": [
+{
+"q": "What is the full name of SCO?",
+"o": [
+"Asian Infrastructure Investment Bank",
+"Group of Twenty",
+"South Asian Association for Regional Cooperation",
+"Shanghai Cooperation Organisation"
+],
+"a": 3
+},
+{
+"q": "What is the short form of Shanghai Cooperation Organisation?",
+"o": [
+"G20",
+"SCO",
+"CICA",
+"WB"
+],
+"a": 1
+},
+{
+"q": "What is the year of origin of SCO?",
+"o": [
+"2001",
+"1923",
+"1997",
+"1949"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of SCO?",
+"o": [
+"Riyadh",
+"Montreal",
+"The Hague",
+"Beijing"
+],
+"a": 3
+},
+{
+"q": "Which organisation’s main focus is Eurasian security and economic cooperation?",
+"o": [
+"SCO",
+"AIIB",
+"APG",
+"PCA"
+],
+"a": 0
+},
+{
+"q": "What is Pakistan’s status in SCO?",
+"o": [
+"Full member since 2017",
+"Member since 1957",
+"Member since 1950",
+"Not a direct member; participates through APG"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of SCO and INTERPOL, in that order?",
+"o": [
+"Brussels / Lyon",
+"Beijing / Meyrin near Geneva",
+"Beijing / Lyon",
+"Beijing / Colombo"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of SCO and PCA, in that order?",
+"o": [
+"Eurasian security and economic cooperation / counterterrorism cooperation",
+"Eurasian security and economic cooperation / nuclear export controls",
+"Eurasian security and economic cooperation / regional trade and connectivity",
+"Eurasian security and economic cooperation / international dispute resolution"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of SCO and ICAO, in that order?",
+"o": [
+"Beijing / Montreal",
+"New York / Montreal",
+"Astana / Montreal",
+"Jeddah / Montreal"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of SCO and OIC, in that order?",
+"o": [
+"Eurasian security and economic cooperation / multilateral trade rules",
+"Eurasian security and economic cooperation / solidarity among Muslim countries",
+"Eurasian security and economic cooperation / nuclear export controls",
+"Eurasian security and economic cooperation / particle physics research"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than SCO?",
+"o": [
+"AIIB",
+"WHO",
+"BRICS",
+"DCO"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than SCO?",
+"o": [
+"IsDB",
+"DCO",
+"IMCTC",
+"AIIB"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded earlier than SCO?",
+"o": [
+"IMCTC",
+"UNESCO",
+"DCO",
+"BRICS"
+],
+"a": 1
+},
+{
+"q": "What is the full name of OIC?",
+"o": [
+"Association of Southeast Asian Nations",
+"International Maritime Organization",
+"Nuclear Suppliers Group",
+"Organisation of Islamic Cooperation"
+],
+"a": 3
+},
+{
+"q": "What is the short form of Organisation of Islamic Cooperation?",
+"o": [
+"G-77",
+"DCO",
+"OIC",
+"CERN"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of OIC?",
+"o": [
+"1969",
+"1964",
+"1995",
+"2001"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of OIC?",
+"o": [
+"Washington DC",
+"Brussels",
+"Jeddah",
+"London"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of OIC and D-8, in that order?",
+"o": [
+"Washington DC / Istanbul",
+"Jeddah / London",
+"London / Istanbul",
+"Jeddah / Istanbul"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of OIC and UNDP, in that order?",
+"o": [
+"Jakarta / New York",
+"Jeddah / Montreal",
+"Jeddah / New York",
+"Riyadh / New York"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded earlier than OIC?",
+"o": [
+"NSG",
+"CP",
+"DCO",
+"FATF"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the main focus of OIC and FATF, in that order?",
+"o": [
+"solidarity among Muslim countries / individual criminal responsibility for grave international crimes",
+"solidarity among Muslim countries / nuclear export controls",
+"solidarity among Muslim countries / global economic policy coordination",
+"solidarity among Muslim countries / standards against illicit finance"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of OIC and ADB, in that order?",
+"o": [
+"solidarity among Muslim countries / international police cooperation",
+"solidarity among Muslim countries / South Asian regional cooperation",
+"solidarity among Muslim countries / child welfare and rights",
+"solidarity among Muslim countries / development finance in Asia and the Pacific"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded earlier than OIC?",
+"o": [
+"SAARC",
+"NAM",
+"OPCW",
+"WTO"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than OIC?",
+"o": [
+"CICA",
+"ASEAN",
+"WTO",
+"IsDB"
+],
+"a": 1
+},
+{
+"q": "What is the full name of SAARC?",
+"o": [
+"Islamic Development Bank",
+"South Asian Association for Regional Cooperation",
+"International Criminal Court",
+"World Intellectual Property Organization"
+],
+"a": 1
+},
+{
+"q": "What is the short form of South Asian Association for Regional Cooperation?",
+"o": [
+"IMF",
+"SAARC",
+"IsDB",
+"IMCTC"
+],
+"a": 1
+},
+{
+"q": "What is the year of origin of SAARC?",
+"o": [
+"1946",
+"1997",
+"1985",
+"2001"
+],
+"a": 2
+},
+{
+"q": "Where is the headquarters or secretariat of SAARC?",
+"o": [
+"London",
+"Washington DC",
+"Kathmandu",
+"Vienna"
+],
+"a": 2
+},
+{
+"q": "What is Pakistan’s status in SAARC?",
+"o": [
+"Founding member",
+"Applied for membership in 2016",
+"Associate member since 2015",
+"Contracting party"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of SAARC and ICAO, in that order?",
+"o": [
+"Colombo / Montreal",
+"Manila / Montreal",
+"Kathmandu / Manila",
+"Kathmandu / Montreal"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded later than SAARC?",
+"o": [
+"UNICEF",
+"ADB",
+"ICAO",
+"SCO"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of SAARC and UNDP, in that order?",
+"o": [
+"South Asian regional cooperation / human development and institutional support",
+"South Asian regional cooperation / Eurasian security and economic cooperation",
+"South Asian regional cooperation / infrastructure finance",
+"South Asian regional cooperation / individual criminal responsibility for grave international crimes"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of SAARC and WIPO, in that order?",
+"o": [
+"South Asian regional cooperation / global public health",
+"South Asian regional cooperation / counterterrorism cooperation",
+"South Asian regional cooperation / intellectual property cooperation",
+"South Asian regional cooperation / nuclear export controls"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded earlier than SAARC?",
+"o": [
+"BRICS",
+"FAO",
+"G20",
+"FATF"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of SAARC and WB, in that order?",
+"o": [
+"Kathmandu / Paris",
+"Kathmandu / Astana",
+"Kathmandu / Manila",
+"Kathmandu / Washington DC"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded earlier than SAARC?",
+"o": [
+"ICC",
+"ADB",
+"IMCTC",
+"WTO"
+],
+"a": 1
+},
+{
+"q": "What is the full name of ECO?",
+"o": [
+"Economic Cooperation Organization",
+"International Labour Organization",
+"Asian Infrastructure Investment Bank",
+"United Nations Children’s Fund"
+],
+"a": 0
+},
+{
+"q": "What is the short form of Economic Cooperation Organization?",
+"o": [
+"G20",
+"FATF",
+"WIPO",
+"ECO"
+],
+"a": 3
+},
+{
+"q": "Where is the headquarters or secretariat of ECO?",
+"o": [
+"Manila",
+"Tehran",
+"Jakarta",
+"Rome"
+],
+"a": 1
+},
+{
+"q": "What is the main focus of ECO?",
+"o": [
+"Development finance consistent with Islamic principles",
+"International peace and security",
+"Regional trade and connectivity",
+"Individual criminal responsibility for grave international crimes"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded later than ECO?",
+"o": [
+"UNESCO",
+"WB",
+"Commonwealth",
+"WTO"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of ECO and ADB, in that order?",
+"o": [
+"Rome / Manila",
+"Colombo / Manila",
+"Istanbul / Manila",
+"Tehran / Manila"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of ECO and ASEAN, in that order?",
+"o": [
+"regional trade and connectivity / particle physics research",
+"regional trade and connectivity / Southeast Asian regional cooperation",
+"regional trade and connectivity / standards against illicit finance",
+"regional trade and connectivity / intellectual property cooperation"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of ECO and WTO, in that order?",
+"o": [
+"Tehran / Geneva",
+"Tehran / Brussels",
+"Tehran / Washington DC",
+"Istanbul / Geneva"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of ECO and CERN, in that order?",
+"o": [
+"regional trade and connectivity / particle physics research",
+"regional trade and connectivity / Eurasian security and economic cooperation",
+"regional trade and connectivity / maritime safety and pollution prevention",
+"regional trade and connectivity / nuclear export controls"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded earlier than ECO?",
+"o": [
+"SCO",
+"IMO",
+"WTO",
+"FATF"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than ECO?",
+"o": [
+"G20",
+"IMCTC",
+"UNICEF",
+"APG"
+],
+"a": 2
+},
+{
+"q": "What is the full name of D-8?",
+"o": [
+"Asian Development Bank",
+"Developing Eight Organization for Economic Cooperation",
+"Digital Cooperation Organization",
+"World Intellectual Property Organization"
+],
+"a": 1
+},
+{
+"q": "What is the short form of Developing Eight Organization for Economic Cooperation?",
+"o": [
+"D-8",
+"CICA",
+"NATO",
+"UN"
+],
+"a": 0
+},
+{
+"q": "What is the year of origin of D-8?",
+"o": [
+"1997",
+"2020",
+"1954",
+"1957"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of D-8?",
+"o": [
+"London",
+"Istanbul",
+"Vienna",
+"No permanent headquarters"
+],
+"a": 1
+},
+{
+"q": "What is the main focus of D-8?",
+"o": [
+"Economic cooperation among developing countries",
+"Intellectual property cooperation",
+"Standards against illicit finance",
+"Infrastructure finance"
+],
+"a": 0
+},
+{
+"q": "Which organisation’s main focus is economic cooperation among developing countries?",
+"o": [
+"UN",
+"D-8",
+"IMO",
+"INTERPOL"
+],
+"a": 1
+},
+{
+"q": "What is Pakistan’s status in D-8?",
+"o": [
+"Contracting party",
+"Not a state party",
+"Founding member",
+"Full member since 2017"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded earlier than D-8?",
+"o": [
+"APG",
+"OPCW",
+"IMO",
+"AIIB"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of D-8 and APG, in that order?",
+"o": [
+"economic cooperation among developing countries / counterterrorism cooperation",
+"economic cooperation among developing countries / chemical weapons prohibition",
+"economic cooperation among developing countries / regional trade and connectivity",
+"economic cooperation among developing countries / regional implementation of FATF standards"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of D-8 and DCO, in that order?",
+"o": [
+"Kathmandu / Riyadh",
+"Istanbul / Astana",
+"Istanbul / Riyadh",
+"Geneva / Riyadh"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of D-8 and NAM, in that order?",
+"o": [
+"Meyrin near Geneva / No permanent headquarters",
+"Montreal / No permanent headquarters",
+"Istanbul / Jakarta",
+"Istanbul / No permanent headquarters"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of D-8 and UNDP, in that order?",
+"o": [
+"economic cooperation among developing countries / cooperation among emerging economies",
+"economic cooperation among developing countries / solidarity among Muslim countries",
+"economic cooperation among developing countries / human development and institutional support",
+"economic cooperation among developing countries / international civil aviation standards"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded earlier than D-8?",
+"o": [
+"IMCTC",
+"G20",
+"ICC",
+"NATO"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded earlier than D-8?",
+"o": [
+"G20",
+"BRICS",
+"NAM",
+"APG"
+],
+"a": 2
+},
+{
+"q": "What is the full name of ASEAN?",
+"o": [
+"Group of Twenty",
+"World Health Organization",
+"Association of Southeast Asian Nations",
+"Shanghai Cooperation Organisation"
+],
+"a": 2
+},
+{
+"q": "What is the short form of Association of Southeast Asian Nations?",
+"o": [
+"ECO",
+"UNICEF",
+"ASEAN",
+"ILO"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of ASEAN?",
+"o": [
+"1919",
+"1899",
+"1985",
+"1967"
+],
+"a": 3
+},
+{
+"q": "Where is the headquarters or secretariat of ASEAN?",
+"o": [
+"Istanbul",
+"New York",
+"Washington DC",
+"Jakarta"
+],
+"a": 3
+},
+{
+"q": "What is Pakistan’s status in ASEAN?",
+"o": [
+"Sectoral dialogue partner",
+"Member since 1947",
+"Full member since 2017",
+"Member since 1979"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of ASEAN and WB, in that order?",
+"o": [
+"Southeast Asian regional cooperation / food security and agriculture",
+"Southeast Asian regional cooperation / development finance and poverty reduction",
+"Southeast Asian regional cooperation / multilateral trade rules",
+"Southeast Asian regional cooperation / cooperation among independent states"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of ASEAN and NATO, in that order?",
+"o": [
+"Jakarta / Brussels",
+"Astana / Brussels",
+"Washington DC / Brussels",
+"London / Brussels"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded later than ASEAN?",
+"o": [
+"WHO",
+"CERN",
+"BRICS",
+"ADB"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of ASEAN and NSG, in that order?",
+"o": [
+"Manila / No permanent headquarters",
+"Jakarta / No permanent headquarters",
+"Jakarta / Vienna",
+"Jakarta / Kathmandu"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the main focus of ASEAN and OIC, in that order?",
+"o": [
+"Southeast Asian regional cooperation / global economic policy coordination",
+"Southeast Asian regional cooperation / regional implementation of FATF standards",
+"Southeast Asian regional cooperation / child welfare and rights",
+"Southeast Asian regional cooperation / solidarity among Muslim countries"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded later than ASEAN?",
+"o": [
+"Commonwealth",
+"D-8",
+"INTERPOL",
+"CERN"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded later than ASEAN?",
+"o": [
+"WB",
+"UNDP",
+"UN",
+"OIC"
+],
+"a": 3
+},
+{
+"q": "What is the full name of Commonwealth?",
+"o": [
+"South Asian Association for Regional Cooperation",
+"Commonwealth of Nations",
+"World Trade Organization",
+"Shanghai Cooperation Organisation"
+],
+"a": 1
+},
+{
+"q": "What is the short form of Commonwealth of Nations?",
+"o": [
+"SCO",
+"IMF",
+"CP",
+"Commonwealth"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of Commonwealth?",
+"o": [
+"1949",
+"1965",
+"1975",
+"1995"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of Commonwealth?",
+"o": [
+"Montreal",
+"London",
+"Istanbul",
+"Washington DC"
+],
+"a": 1
+},
+{
+"q": "Which organisation’s main focus is cooperation among independent states?",
+"o": [
+"CP",
+"IMF",
+"Commonwealth",
+"IMCTC"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of Commonwealth and UN, in that order?",
+"o": [
+"London / Montreal",
+"London / New York",
+"London / Rome",
+"Jakarta / New York"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the main focus of Commonwealth and APG, in that order?",
+"o": [
+"cooperation among independent states / collective interests of developing countries",
+"cooperation among independent states / regional implementation of FATF standards",
+"cooperation among independent states / maritime safety and pollution prevention",
+"cooperation among independent states / human development and institutional support"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of Commonwealth and DCO, in that order?",
+"o": [
+"London / Manila",
+"Geneva / Riyadh",
+"London / Riyadh",
+"London / Rome"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of Commonwealth and NAM, in that order?",
+"o": [
+"cooperation among independent states / international dispute resolution",
+"cooperation among independent states / independent foreign policy and cooperation",
+"cooperation among independent states / individual criminal responsibility for grave international crimes",
+"cooperation among independent states / food security and agriculture"
+],
+"a": 1
+},
+{
+"q": "What is the full name of NAM?",
+"o": [
+"Asia/Pacific Group on Money Laundering",
+"Food and Agriculture Organization",
+"Non-Aligned Movement",
+"International Atomic Energy Agency"
+],
+"a": 2
+},
+{
+"q": "What is the short form of Non-Aligned Movement?",
+"o": [
+"IMO",
+"WTO",
+"G20",
+"NAM"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of NAM?",
+"o": [
+"1957",
+"1961",
+"1944",
+"2002"
+],
+"a": 1
+},
+{
+"q": "Where is the permanent headquarters of NAM?",
+"o": [
+"No permanent headquarters",
+"New York",
+"Paris",
+"Kathmandu"
+],
+"a": 0
+},
+{
+"q": "Which organisation’s main focus is independent foreign policy and cooperation?",
+"o": [
+"NAM",
+"DCO",
+"IMCTC",
+"SCO"
+],
+"a": 0
+},
+{
+"q": "What is Pakistan’s status in NAM?",
+"o": [
+"Member since 1949",
+"Sectoral dialogue partner",
+"State party to the Chemical Weapons Convention",
+"Member since 1979"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded later than NAM?",
+"o": [
+"PCA",
+"IAEA",
+"OIC",
+"WHO"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of NAM and IAEA, in that order?",
+"o": [
+"independent foreign policy and cooperation / child welfare and rights",
+"independent foreign policy and cooperation / intellectual property cooperation",
+"independent foreign policy and cooperation / international police cooperation",
+"independent foreign policy and cooperation / peaceful nuclear technology and safeguards"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of NAM and FATF, in that order?",
+"o": [
+"independent foreign policy and cooperation / standards against illicit finance",
+"independent foreign policy and cooperation / peaceful nuclear technology and safeguards",
+"independent foreign policy and cooperation / Eurasian security and economic cooperation",
+"independent foreign policy and cooperation / cooperation among independent states"
+],
+"a": 0
+},
+{
+"q": "Which of these was founded later than NAM?",
+"o": [
+"INTERPOL",
+"FATF",
+"IAEA",
+"UN"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of NAM and OIC, in that order?",
+"o": [
+"Jeddah / Jeddah",
+"No permanent headquarters / Manila",
+"No permanent headquarters / Jakarta",
+"No permanent headquarters / Jeddah"
+],
+"a": 3
+},
+{
+"q": "What is the full name of G-77?",
+"o": [
+"World Health Organization",
+"Islamic Military Counter Terrorism Coalition",
+"Developing Eight Organization for Economic Cooperation",
+"Group of 77"
+],
+"a": 3
+},
+{
+"q": "What is the short form of Group of 77?",
+"o": [
+"G-77",
+"CP",
+"ASEAN",
+"Commonwealth"
+],
+"a": 0
+},
+{
+"q": "What is the year of origin of G-77?",
+"o": [
+"1899",
+"1999",
+"1964",
+"1919"
+],
+"a": 2
+},
+{
+"q": "Where is the headquarters or secretariat of G-77?",
+"o": [
+"Rome",
+"Jakarta",
+"New York",
+"Colombo"
+],
+"a": 2
+},
+{
+"q": "Which organisation’s main focus is collective interests of developing countries?",
+"o": [
+"NSG",
+"G-77",
+"UNDP",
+"FAO"
+],
+"a": 1
+},
+{
+"q": "What is Pakistan’s status in G-77?",
+"o": [
+"Not a direct member; participates through APG",
+"Not a state party",
+"Founding member",
+"Member since 1950"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the headquarters of G-77 and D-8, in that order?",
+"o": [
+"Brussels / Istanbul",
+"New York / Brussels",
+"New York / Geneva",
+"New York / Istanbul"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of G-77 and NATO, in that order?",
+"o": [
+"collective interests of developing countries / standards against illicit finance",
+"collective interests of developing countries / infrastructure finance",
+"collective interests of developing countries / solidarity among Muslim countries",
+"collective interests of developing countries / collective defence"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of G-77 and IsDB, in that order?",
+"o": [
+"Jakarta / Jeddah",
+"New York / The Hague",
+"Montreal / Jeddah",
+"New York / Jeddah"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the main focus of G-77 and BRICS, in that order?",
+"o": [
+"collective interests of developing countries / Eurasian security and economic cooperation",
+"collective interests of developing countries / Southeast Asian regional cooperation",
+"collective interests of developing countries / international dispute resolution",
+"collective interests of developing countries / cooperation among emerging economies"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded later than G-77?",
+"o": [
+"WTO",
+"INTERPOL",
+"IMF",
+"WB"
+],
+"a": 0
+},
+{
+"q": "What is the full name of CICA?",
+"o": [
+"International Atomic Energy Agency",
+"Conference on Interaction and Confidence Building Measures in Asia",
+"International Criminal Police Organization",
+"Organisation of Islamic Cooperation"
+],
+"a": 1
+},
+{
+"q": "What is the short form of Conference on Interaction and Confidence Building Measures in Asia?",
+"o": [
+"CICA",
+"ICAO",
+"IMF",
+"INTERPOL"
+],
+"a": 0
+},
+{
+"q": "What is the year of origin of CICA?",
+"o": [
+"2002",
+"1992",
+"1997",
+"1969"
+],
+"a": 1
+},
+{
+"q": "Where is the headquarters or secretariat of CICA?",
+"o": [
+"Astana",
+"Brussels",
+"London",
+"Montreal"
+],
+"a": 0
+},
+{
+"q": "What is the full name of DCO?",
+"o": [
+"Islamic Military Counter Terrorism Coalition",
+"Colombo Plan",
+"Digital Cooperation Organization",
+"United Nations Development Programme"
+],
+"a": 2
+},
+{
+"q": "What is the short form of Digital Cooperation Organization?",
+"o": [
+"UNDP",
+"PCA",
+"ICAO",
+"DCO"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of DCO?",
+"o": [
+"1961",
+"2020",
+"2002",
+"1957"
+],
+"a": 1
+},
+{
+"q": "Where is the headquarters or secretariat of DCO?",
+"o": [
+"Lyon",
+"London",
+"The Hague",
+"Riyadh"
+],
+"a": 3
+},
+{
+"q": "What is the full name of CP?",
+"o": [
+"South Asian Association for Regional Cooperation",
+"Colombo Plan",
+"Organisation of Islamic Cooperation",
+"World Bank"
+],
+"a": 1
+},
+{
+"q": "What is the short form of Colombo Plan?",
+"o": [
+"ECO",
+"CP",
+"WIPO",
+"FATF"
+],
+"a": 1
+},
+{
+"q": "What is the year of origin of CP?",
+"o": [
+"1985",
+"1944",
+"1957",
+"1951"
+],
+"a": 3
+},
+{
+"q": "Where is the headquarters or secretariat of CP?",
+"o": [
+"Sydney",
+"Jeddah",
+"Washington DC",
+"Colombo"
+],
+"a": 3
+},
+{
+"q": "What is the full name of IMCTC?",
+"o": [
+"North Atlantic Treaty Organization",
+"International Labour Organization",
+"Organisation of Islamic Cooperation",
+"Islamic Military Counter Terrorism Coalition"
+],
+"a": 3
+},
+{
+"q": "What is the short form of Islamic Military Counter Terrorism Coalition?",
+"o": [
+"IMCTC",
+"WHO",
+"APG",
+"ILO"
+],
+"a": 0
+},
+{
+"q": "What is the year of origin of IMCTC?",
+"o": [
+"2015",
+"1966",
+"1949",
+"2020"
+],
+"a": 0
+},
+{
+"q": "Where is the headquarters or secretariat of IMCTC?",
+"o": [
+"Riyadh",
+"Beijing",
+"Jakarta",
+"Geneva"
+],
+"a": 0
+}
+],
+"notice": "From the Justujuu International Organizations bank. Facts checked in December 2026; where books give two founding years, the notes show both and such year questions are left out.",
+"notes": "<p>The bodies below in brief: when each was founded, where it is based, what it does, and where Pakistan stands. Learn the Pakistan column well: PMS and CSS often ask about Pakistan’s membership and role.</p><table><thead><tr><th>Organisation</th><th>Founded</th><th>Headquarters</th><th>Main focus</th><th>Pakistan</th></tr></thead><tbody><tr><td><b>Shanghai Cooperation Organisation</b> (SCO)</td><td>2001 (from the Shanghai Five, 1996)</td><td>Beijing</td><td>Eurasian security and economic cooperation</td><td>Full member since 2017</td></tr><tr><td><b>Organisation of Islamic Cooperation</b> (OIC)</td><td>1969 (charter 1972)</td><td>Jeddah</td><td>Solidarity among Muslim countries</td><td>Founding member</td></tr><tr><td><b>South Asian Association for Regional Cooperation</b> (SAARC)</td><td>1985</td><td>Kathmandu</td><td>South Asian regional cooperation</td><td>Founding member</td></tr><tr><td><b>Economic Cooperation Organization</b> (ECO)</td><td>1985 (successor of RCD, 1964)</td><td>Tehran</td><td>Regional trade and connectivity</td><td>Founding member</td></tr><tr><td><b>Developing Eight Organization for Economic Cooperation</b> (D-8)</td><td>1997</td><td>Istanbul</td><td>Economic cooperation among developing countries</td><td>Founding member</td></tr><tr><td><b>Association of Southeast Asian Nations</b> (ASEAN)</td><td>1967</td><td>Jakarta</td><td>Southeast Asian regional cooperation</td><td>Sectoral dialogue partner</td></tr><tr><td><b>Commonwealth of Nations</b> (Commonwealth)</td><td>1949 (London Declaration)</td><td>London</td><td>Cooperation among independent states</td><td>Joined in 1947; rejoined in 1989</td></tr><tr><td><b>Non-Aligned Movement</b> (NAM)</td><td>1961</td><td>No permanent headquarters</td><td>Independent foreign policy and cooperation</td><td>Member since 1979</td></tr><tr><td><b>Group of 77</b> (G-77)</td><td>1964</td><td>New York</td><td>Collective interests of developing countries</td><td>Founding member</td></tr><tr><td><b>Conference on Interaction and Confidence Building Measures in Asia</b> (CICA)</td><td>1992</td><td>Astana</td><td>Asian security dialogue</td><td>Member</td></tr><tr><td><b>Digital Cooperation Organization</b> (DCO)</td><td>2020</td><td>Riyadh</td><td>Digital economic cooperation</td><td>Founding member</td></tr><tr><td><b>Colombo Plan</b> (Colombo Plan)</td><td>1951</td><td>Colombo</td><td>Technical cooperation and human resource development</td><td>Member</td></tr><tr><td><b>Islamic Military Counter Terrorism Coalition</b> (IMCTC)</td><td>2015</td><td>Riyadh</td><td>Counterterrorism cooperation</td><td>Member</td></tr></tbody></table>"
+},
+{
+"name": "Pakistan and Security, Law and Science Bodies",
+"qs": [
+{
+"q": "What is the full name of NATO?",
+"o": [
+"United Nations",
+"United Nations Educational, Scientific and Cultural Organization",
+"European Organization for Nuclear Research",
+"North Atlantic Treaty Organization"
+],
+"a": 3
+},
+{
+"q": "What is the short form of North Atlantic Treaty Organization?",
+"o": [
+"G-77",
+"ILO",
+"NATO",
+"WB"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of NATO?",
+"o": [
+"2002",
+"1949",
+"1948",
+"1992"
+],
+"a": 1
+},
+{
+"q": "Where is the headquarters or secretariat of NATO?",
+"o": [
+"Washington DC",
+"Manila",
+"Brussels",
+"Paris"
+],
+"a": 2
+},
+{
+"q": "What is the main focus of NATO?",
+"o": [
+"Collective defence",
+"Individual criminal responsibility for grave international crimes",
+"Global economic policy coordination",
+"Collective interests of developing countries"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the headquarters of NATO and FATF, in that order?",
+"o": [
+"Brussels / London",
+"Brussels / Paris",
+"Brussels / Colombo",
+"Brussels / Montreal"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the headquarters of NATO and IMO, in that order?",
+"o": [
+"Brussels / London",
+"Beijing / London",
+"Brussels / Kathmandu",
+"Brussels / Istanbul"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of NATO and BRICS, in that order?",
+"o": [
+"collective defence / standards against illicit finance",
+"collective defence / development finance and poverty reduction",
+"collective defence / Southeast Asian regional cooperation",
+"collective defence / cooperation among emerging economies"
+],
+"a": 3
+},
+{
+"q": "Which of these was founded later than NATO?",
+"o": [
+"IMF",
+"NAM",
+"ILO",
+"FAO"
+],
+"a": 1
+},
+{
+"q": "Which pair correctly gives the main focus of NATO and WB, in that order?",
+"o": [
+"collective defence / regional trade and connectivity",
+"collective defence / development finance and poverty reduction",
+"collective defence / counterterrorism cooperation",
+"collective defence / child welfare and rights"
+],
+"a": 1
+},
+{
+"q": "Which of these was founded earlier than NATO?",
+"o": [
+"G-77",
+"G20",
+"UNESCO",
+"CERN"
+],
+"a": 2
+},
+{
+"q": "Which of these was founded earlier than NATO?",
+"o": [
+"ASEAN",
+"CICA",
+"WIPO",
+"WHO"
+],
+"a": 3
+},
+{
+"q": "What is the full name of NSG?",
+"o": [
+"Organisation of Islamic Cooperation",
+"North Atlantic Treaty Organization",
+"International Criminal Court",
+"Nuclear Suppliers Group"
+],
+"a": 3
+},
+{
+"q": "What is the short form of Nuclear Suppliers Group?",
+"o": [
+"IMO",
+"NAM",
+"OIC",
+"NSG"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of NSG?",
+"o": [
+"2001",
+"1964",
+"2002",
+"1975"
+],
+"a": 3
+},
+{
+"q": "Where is the permanent headquarters of NSG?",
+"o": [
+"Lyon",
+"No permanent headquarters",
+"Meyrin near Geneva",
+"Washington DC"
+],
+"a": 1
+},
+{
+"q": "What is the main focus of NSG?",
+"o": [
+"Standards against illicit finance",
+"Cooperation among emerging economies",
+"Monetary stability and balance of payments support",
+"Nuclear export controls"
+],
+"a": 3
+},
+{
+"q": "Which organisation’s main focus is nuclear export controls?",
+"o": [
+"IMCTC",
+"APG",
+"NSG",
+"WTO"
+],
+"a": 2
+},
+{
+"q": "What is Pakistan’s status in NSG?",
+"o": [
+"Applied for membership in 2016",
+"Member since 1979",
+"Joined in 1947; rejoined in 1989",
+"Founding member"
+],
+"a": 0
+},
+{
+"q": "Which pair correctly gives the main focus of NSG and IMO, in that order?",
+"o": [
+"nuclear export controls / development finance in Asia and the Pacific",
+"nuclear export controls / human development and institutional support",
+"nuclear export controls / chemical weapons prohibition",
+"nuclear export controls / maritime safety and pollution prevention"
+],
+"a": 3
+},
+{
+"q": "What is the full name of OPCW?",
+"o": [
+"Nuclear Suppliers Group",
+"International Criminal Police Organization",
+"Organisation for the Prohibition of Chemical Weapons",
+"United Nations"
+],
+"a": 2
+},
+{
+"q": "What is the short form of Organisation for the Prohibition of Chemical Weapons?",
+"o": [
+"APG",
+"NSG",
+"OPCW",
+"SAARC"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of OPCW?",
+"o": [
+"2009",
+"1997",
+"1964",
+"1967"
+],
+"a": 1
+},
+{
+"q": "Where is the headquarters or secretariat of OPCW?",
+"o": [
+"The Hague",
+"Kathmandu",
+"Manila",
+"Sydney"
+],
+"a": 0
+},
+{
+"q": "What is the full name of PCA?",
+"o": [
+"International Civil Aviation Organization",
+"Permanent Court of Arbitration",
+"Asian Development Bank",
+"Group of Twenty"
+],
+"a": 1
+},
+{
+"q": "What is the short form of Permanent Court of Arbitration?",
+"o": [
+"CERN",
+"PCA",
+"ADB",
+"OPCW"
+],
+"a": 1
+},
+{
+"q": "What is the year of origin of PCA?",
+"o": [
+"1967",
+"1946",
+"1899",
+"1919"
+],
+"a": 2
+},
+{
+"q": "Where is the headquarters or secretariat of PCA?",
+"o": [
+"Colombo",
+"London",
+"No permanent headquarters",
+"The Hague"
+],
+"a": 3
+},
+{
+"q": "What is the full name of ICC?",
+"o": [
+"Group of 77",
+"Asian Development Bank",
+"International Criminal Court",
+"United Nations Children’s Fund"
+],
+"a": 2
+},
+{
+"q": "What is the short form of International Criminal Court?",
+"o": [
+"SAARC",
+"NSG",
+"IAEA",
+"ICC"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of ICC?",
+"o": [
+"2015",
+"2009",
+"1995",
+"2002"
+],
+"a": 3
+},
+{
+"q": "Where is the headquarters or secretariat of ICC?",
+"o": [
+"Paris",
+"Washington DC",
+"The Hague",
+"Brussels"
+],
+"a": 2
+},
+{
+"q": "What is the full name of INTERPOL?",
+"o": [
+"World Intellectual Property Organization",
+"World Health Organization",
+"International Criminal Police Organization",
+"Developing Eight Organization for Economic Cooperation"
+],
+"a": 2
+},
+{
+"q": "What is the short form of International Criminal Police Organization?",
+"o": [
+"IMCTC",
+"WTO",
+"APG",
+"INTERPOL"
+],
+"a": 3
+},
+{
+"q": "What is the year of origin of INTERPOL?",
+"o": [
+"2009",
+"1919",
+"1923",
+"1999"
+],
+"a": 2
+},
+{
+"q": "Where is the headquarters or secretariat of INTERPOL?",
+"o": [
+"Colombo",
+"Washington DC",
+"Lyon",
+"Istanbul"
+],
+"a": 2
+},
+{
+"q": "What is the main focus of INTERPOL?",
+"o": [
+"Asian security dialogue",
+"International civil aviation standards",
+"Labour rights and decent work",
+"International police cooperation"
+],
+"a": 3
+},
+{
+"q": "Which organisation’s main focus is international police cooperation?",
+"o": [
+"ICAO",
+"NSG",
+"INTERPOL",
+"ECO"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of INTERPOL and IAEA, in that order?",
+"o": [
+"international police cooperation / human development and institutional support",
+"international police cooperation / economic cooperation among developing countries",
+"international police cooperation / peaceful nuclear technology and safeguards",
+"international police cooperation / development finance in Asia and the Pacific"
+],
+"a": 2
+},
+{
+"q": "Which pair correctly gives the main focus of INTERPOL and WHO, in that order?",
+"o": [
+"international police cooperation / nuclear export controls",
+"international police cooperation / solidarity among Muslim countries",
+"international police cooperation / cooperation among emerging economies",
+"international police cooperation / global public health"
+],
+"a": 3
+},
+{
+"q": "Which pair correctly gives the headquarters of INTERPOL and UN, in that order?",
+"o": [
+"New York / New York",
+"Lyon / Lyon",
+"Lyon / New York",
+"Lyon / Istanbul"
+],
+"a": 2
+},
+{
+"q": "What is the full name of CERN?",
+"o": [
+"United Nations",
+"European Organization for Nuclear Research",
+"International Atomic Energy Agency",
+"Food and Agriculture Organization"
+],
+"a": 1
+},
+{
+"q": "What is the short form of European Organization for Nuclear Research?",
+"o": [
+"FAO",
+"UNICEF",
+"CERN",
+"BRICS"
+],
+"a": 2
+},
+{
+"q": "What is the year of origin of CERN?",
+"o": [
+"1997",
+"1954",
+"1899",
+"1951"
+],
+"a": 1
+},
+{
+"q": "Where is the headquarters or secretariat of CERN?",
+"o": [
+"Manila",
+"Colombo",
+"Meyrin near Geneva",
+"Geneva"
+],
+"a": 2
+}
+],
+"notice": "From the Justujuu International Organizations bank. Facts checked in December 2026; where books give two founding years, the notes show both and such year questions are left out.",
+"notes": "<p>The bodies below in brief: when each was founded, where it is based, what it does, and where Pakistan stands. Learn the Pakistan column well: PMS and CSS often ask about Pakistan’s membership and role.</p><table><thead><tr><th>Organisation</th><th>Founded</th><th>Headquarters</th><th>Main focus</th><th>Pakistan</th></tr></thead><tbody><tr><td><b>North Atlantic Treaty Organization</b> (NATO)</td><td>1949</td><td>Brussels</td><td>Collective defence</td><td>Not a member</td></tr><tr><td><b>Nuclear Suppliers Group</b> (NSG)</td><td>1975 (after India’s 1974 test)</td><td>No permanent headquarters</td><td>Nuclear export controls</td><td>Applied for membership in 2016</td></tr><tr><td><b>Organisation for the Prohibition of Chemical Weapons</b> (OPCW)</td><td>1997</td><td>The Hague</td><td>Chemical weapons prohibition</td><td>State party to the Chemical Weapons Convention</td></tr><tr><td><b>Permanent Court of Arbitration</b> (PCA)</td><td>1899</td><td>The Hague</td><td>International dispute resolution</td><td>Contracting party</td></tr><tr><td><b>International Criminal Court</b> (ICC)</td><td>2002 (Rome Statute 1998)</td><td>The Hague</td><td>Individual criminal responsibility for grave international crimes</td><td>Not a state party</td></tr><tr><td><b>International Criminal Police Organization</b> (INTERPOL)</td><td>1923</td><td>Lyon</td><td>International police cooperation</td><td>Member</td></tr><tr><td><b>European Organization for Nuclear Research</b> (CERN)</td><td>1954</td><td>Meyrin near Geneva</td><td>Particle physics research</td><td>Associate member since 2015</td></tr></tbody></table>"
+}
 ]
 }

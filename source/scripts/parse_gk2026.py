@@ -1,6 +1,7 @@
 """Owner's two banks (Dec 2026) -> source/data/gk2026.json
    inputs/gk2026/geography.docx  (Geography 1,000 MCQs, 12 sections)
    inputs/gk2026/current.docx    (Pakistan Current Affairs 2026, 53 events x 19 template questions)
+   inputs/gk2026/intlorg.docx    (International Organizations: notes on 40 bodies + 1,000 MCQs)
    inputs/gk2026/sports.docx, nobel.docx  (Sports with reference to Pakistan 500, Nobel Prize 100 -> General subject)
 Run: python3 source/scripts/parse_gk2026.py   (needs pandoc)
 
@@ -8,7 +9,7 @@ Geography: questions kept as written, awkward stems reworded; a question is drop
 true (AMBIG list below). Current affairs: every event was checked against news reports (Dec 2026); the template
 wording ("according to the notes") is rewritten, the repetitive pair questions are cut to one, and any question
 whose wrong options overlap the answer (same month, same place) is dropped."""
-import json, os, re, subprocess, random, hashlib
+import html, json, os, re, subprocess, random, hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, '..', 'inputs', 'gk2026')
@@ -299,5 +300,116 @@ GEN_NOTICE = ('From the Justujuu sports and Nobel Prize bank. Answers were check
               'nobelprize.org) and news reports in December 2026; the 2025 and 2026 results are included.')
 gen = general()
 
-json.dump({'Geography': geo, 'Current Affairs': ca, **({'General': gen} if gen else {})}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+# ---------- International Organizations: owner's bank (Dec 2026; inputs/gk2026/intlorg.docx: notes on 40 bodies + 1,000 template MCQs) ----------
+# Every question is checked against the notes; dropped when a second option could also be right (similar bodies, disputed
+# founding years, overlapping Pakistan statuses); repetition trimmed. Statuses checked in Dec 2026 (BRICS and NSG: applied, not admitted).
+IO_GROUPS = {
+ 'Pakistan and the UN System': ['UN', 'WHO', 'UNESCO', 'ILO', 'UNDP', 'UNICEF', 'FAO', 'IAEA', 'ICAO', 'IMO', 'WIPO'],
+ 'Pakistan and Finance and Trade Bodies': ['IMF', 'WB', 'WTO', 'ADB', 'AIIB', 'IsDB', 'FATF', 'APG', 'G20', 'BRICS'],
+ 'Pakistan and Regional and Islamic Bodies': ['SCO', 'OIC', 'SAARC', 'ECO', 'D-8', 'ASEAN', 'Commonwealth', 'NAM', 'G-77', 'CICA', 'DCO', 'CP', 'IMCTC'],
+ 'Pakistan and Security, Law and Science Bodies': ['NATO', 'NSG', 'OPCW', 'PCA', 'ICC', 'INTERPOL', 'CERN']}
+IO_YEARS = {'UNESCO': {1945, 1946}, 'IMO': {1948, 1958}, 'ICAO': {1944, 1947}, 'IsDB': {1973, 1975}, 'NSG': {1974, 1975}, 'BRICS': {2006, 2009},
+            'AIIB': {2015, 2016}, 'Commonwealth': {1931, 1949}, 'UNDP': {1965, 1966}, 'ECO': {1964, 1985}, 'SCO': {1996, 2001}, 'INTERPOL': {1923, 1956},
+            'PCA': {1899, 1900}, 'IMF': {1944, 1945}, 'WB': {1944, 1945}, 'WHO': {1946, 1948}, 'OIC': {1969, 1972}, 'CICA': {1992, 1999},
+            'CP': {1950, 1951}, 'WIPO': {1967, 1970}, 'ICC': {1998, 2002}, 'WTO': {1995}, 'IAEA': {1956, 1957}}
+IO_SHOW = {'IMO': '1948 (in force 1958)', 'ICAO': '1944 (Chicago Convention)', 'IsDB': '1975 (agreed 1973)', 'NSG': '1975 (after India’s 1974 test)',
+           'BRICS': '2009 (first summit)', 'AIIB': '2016 (began work)', 'Commonwealth': '1949 (London Declaration)', 'ECO': '1985 (successor of RCD, 1964)',
+           'SCO': '2001 (from the Shanghai Five, 1996)', 'WTO': '1995 (replaced GATT)', 'ICC': '2002 (Rome Statute 1998)', 'OIC': '1969 (charter 1972)'}
+IO_SIMILAR = [{'WB', 'ADB', 'AIIB', 'IsDB', 'IMF'}, {'UN', 'NATO', 'SCO', 'CICA', 'IMCTC'}, {'SAARC', 'ECO', 'ASEAN', 'D-8', 'SCO', 'OIC', 'Commonwealth', 'CICA'},
+              {'G-77', 'NAM', 'D-8', 'BRICS', 'G20', 'Commonwealth'}, {'IAEA', 'NSG', 'OPCW'}, {'ICC', 'PCA'}, {'FATF', 'APG', 'INTERPOL'},
+              {'UNDP', 'UNICEF', 'CP', 'UNESCO'}, {'IMCTC', 'INTERPOL'}, {'WTO', 'ECO', 'SAARC', 'D-8', 'DCO'}]
+IO_NOTMEMBER = {'NATO', 'G20', 'ICC', 'BRICS', 'NSG', 'FATF'}
+IO_NOTICE = ('From the Justujuu International Organizations bank. Facts checked in December 2026; where books give two founding years, '
+             'the notes show both and such year questions are left out.')
+def intlorg():
+    L = lines('intlorg.docx'); k = L.index('Part II — Practice MCQs')
+    orgs, i = {}, L.index('Part I — Brief notes') + 1
+    while i < k:
+        m = re.match(r'^(.+) \((.+)\)$', L[i])
+        f = re.match(r'^Year of origin: (\d{4})\. Headquarters or secretariat: (.+?)\. Its main focus is (.+?)\. Pakistan: (.+?)\.?$', L[i + 1]) if m and i + 1 < k else None
+        if f: orgs[m[2]] = {'name': m[1], 'year': int(f[1]), 'hq': f[2], 'focus': f[3], 'pk': f[4]}; i += 2
+        else: i += 1
+    assert sorted(orgs) == sorted(a for g in IO_GROUPS.values() for a in g), set(orgs) ^ {a for g in IO_GROUPS.values() for a in g}
+    by_focus = {o['focus']: a for a, o in orgs.items()}
+    yrs = lambda a: IO_YEARS.get(a, {orgs[a]['year']})
+    sim = lambda a, b: a != b and any(a in g and b in g for g in IO_SIMILAR)
+    qs, cur, c = [], None, None
+    for l in L[k + 1:]:
+        h = re.match(r'^(\S+) — \d+ questions$', l)
+        if h: cur = h[1]; continue
+        m = re.match(r'^(\d+)\.\s+(.*)', l)
+        if m: c = {'org': cur, 'q': m[2], 'opt': ''}; qs.append(c); continue
+        if c and l.startswith('Answer:'): c['ans'] = l[7:].strip(); continue
+        if c and re.match(r'^[A-D]\.\s', l): c['opt'] += ' ' + l
+    kept, stat = {}, {}
+    for c in qs:
+        o, pos, st = ' ' + c.pop('opt'), [], 0
+        for x in 'ABCD':
+            mm = re.compile(r'\s' + x + r'\.\s').search(o, st); pos.append(mm.start()); st = mm.end()
+        pos.append(len(o)); opts = [o[pos[j]:pos[j + 1]].strip()[2:].strip() for j in range(4)]
+        a = re.match(r'([A-D])\.\s*(.*)', c['ans']); ai = 'ABCD'.index(a[1]); assert opts[ai] == a[2].strip()
+        A, q, wrong = c['org'], c['q'], [x for j, x in enumerate(opts) if j != ai]
+        if len(set(opts)) < 4: continue
+        kind, ok = None, True
+        if (mm := re.match(r'^What is the full name of (\S+)\?$', q)):
+            kind = 'name'; ok = opts[ai] == orgs[mm[1]]['name']
+        elif (mm := re.match(r'^Which institution corresponds to (.+)\?$', q)):
+            t = mm[1]
+            if t in by_focus:
+                kind = 'focus2'; ok = opts[ai] == by_focus[t] and not any(sim(by_focus[t], w) for w in wrong); q = f'Which organisation’s main focus is {t}?'
+            else:
+                kind = 'acr'; ok = orgs[opts[ai]]['name'] == t; q = f'What is the short form of {t}?'
+        elif (mm := re.match(r'^What is the year of origin of (\S+)\?$', q)):
+            kind = 'year'; X = mm[1]; ok = int(opts[ai]) == orgs[X]['year'] and not any(w.isdigit() and int(w) in yrs(X) for w in wrong)
+        elif (mm := re.match(r'^What is the headquarters or secretariat of (\S+)\?$', q)):
+            kind = 'hq'; X = mm[1]; ok = opts[ai] == orgs[X]['hq']; q = f'Where is the headquarters or secretariat of {X}?'
+            if orgs[X]['hq'].startswith('No permanent'): q = f'Where is the permanent headquarters of {X}?'
+        elif (mm := re.match(r'^What is the main focus of (\S+)\?$', q)):
+            kind = 'focus'; X = mm[1]; ok = opts[ai] == orgs[X]['focus'] and not any(sim(X, by_focus.get(w, '')) for w in wrong)
+            opts = [x[0].upper() + x[1:] for x in opts]
+        elif (mm := re.match(r'^What is the Pakistan status of (\S+)\?$', q)):
+            kind = 'pk'; X = mm[1]; ans = opts[ai]; q = f'What is Pakistan’s status in {X}?'
+            ok = ans == orgs[X]['pk'] and ans not in ('Member', 'Programme partner', 'Contracting party')
+            if any(w == 'Member' for w in wrong) and X not in IO_NOTMEMBER: ok = False
+            if X in IO_NOTMEMBER and any(w.startswith(('Not a', 'Applied')) for w in wrong): ok = False
+            if X == 'IAEA' and 'Founding member' in wrong: ok = False
+        elif (mm := re.match(r'^Which pair correctly identifies the institutional seat of (\S+) and (\S+), respectively\?$', q)):
+            kind = 'pairhq'; X, Y = mm[1], mm[2]; ok = opts[ai] == f"{orgs[X]['hq']} / {orgs[Y]['hq']}"
+            q = f'Which pair correctly gives the headquarters of {X} and {Y}, in that order?'
+        elif (mm := re.match(r'^Which pair correctly states the main focus of (\S+) and (\S+), respectively\?$', q)):
+            kind = 'pairfocus'; X, Y = mm[1], mm[2]; ok = opts[ai] == f"{orgs[X]['focus']} / {orgs[Y]['focus']}"
+            for w in wrong:
+                p = w.split(' / ')
+                if len(p) != 2 or sim(X, by_focus.get(p[0], '')) or sim(Y, by_focus.get(p[1], '')): ok = False
+            q = f'Which pair correctly gives the main focus of {X} and {Y}, in that order?'
+        elif (mm := re.match(r'^Which institution has an? (earlier|later) year of origin than (\S+)\?$', q)):
+            kind = 'cmp'; X, later = mm[2], mm[1] == 'later'; yx = yrs(X)
+            def surely(b): return min(yrs(b)) > max(yx) if later else max(yrs(b)) < min(yx)
+            def never(b): return max(yrs(b)) <= min(yx) if later else min(yrs(b)) >= max(yx)
+            ok = surely(opts[ai]) and all(never(w) for w in wrong)
+            q = f'Which of these was founded {"later" if later else "earlier"} than {X}?'
+        else:
+            raise SystemExit('unknown stem: ' + q)
+        stat[kind, ok] = stat.get((kind, ok), 0) + 1
+        if not ok: continue
+        lim = {'pairhq': 2, 'pairfocus': 2, 'cmp': 3}.get(kind, 9)
+        key = (A, kind)
+        if sum(1 for x in kept.get(A, []) if x[0] == kind) >= lim: continue
+        if any(x[1]['q'] == q and x[1]['o'][x[1]['a']] == opts[ai] for x in kept.get(A, [])): continue
+        kept.setdefault(A, []).append((kind, {'q': q, 'o': opts, 'a': ai}))
+    print('intlorg checks (kind, passed): ', sorted(stat.items()))
+    out = []
+    for tname, members in IO_GROUPS.items():
+        rows = ''.join(f"<tr><td><b>{html.escape(orgs[a]['name'])}</b> ({html.escape(a if a != 'CP' else 'Colombo Plan')})</td><td>{IO_SHOW.get(a, orgs[a]['year'])}</td>"
+                       f"<td>{html.escape(orgs[a]['hq'])}</td><td>{html.escape(orgs[a]['focus'][0].upper() + orgs[a]['focus'][1:])}</td><td>{html.escape(orgs[a]['pk'])}</td></tr>" for a in members)
+        note = ('<p>The bodies below in brief: when each was founded, where it is based, what it does, and where Pakistan stands. '
+                'Learn the Pakistan column well: PMS and CSS often ask about Pakistan’s membership and role.</p>'
+                f'<table><thead><tr><th>Organisation</th><th>Founded</th><th>Headquarters</th><th>Main focus</th><th>Pakistan</th></tr></thead><tbody>{rows}</tbody></table>')
+        tq = [x[1] for a in members for x in kept.get(a, [])]
+        out.append({'name': tname, 'qs': tq, 'notice': IO_NOTICE, 'notes': note})
+        print(f'intlorg {tname}: {len(tq)}')
+    return out
+io = intlorg() if os.path.exists(os.path.join(SRC, 'intlorg.docx')) else []
+
+json.dump({'Geography': geo, 'Current Affairs': ca, **({'General': gen} if gen else {}), **({'International Organizations': io} if io else {})}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print('geo', sum(len(t['qs']) for t in geo), 'ca', sum(len(t['qs']) for t in ca))
