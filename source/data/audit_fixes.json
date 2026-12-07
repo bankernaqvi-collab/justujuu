@@ -86,6 +86,19 @@
    "a": 2,
    "ex": "Living Indus was launched by Pakistan in 2022 to restore the ecological health of the Indus basin; in February 2024 the UN named it one of its World Restoration Flagships.",
    "ref": "UNEP, World Restoration Flagships announcement, 13 February 2024"
+  },
+  {
+   "match": "According to the International Diabetes Federation, Pakistan ranks among the top three countries by:",
+   "q": "According to the IDF Diabetes Atlas 2025, Pakistan has the world's highest:",
+   "o": [
+    "Number of adults living with diabetes",
+    "Age-standardised rate of diabetes among adults",
+    "Spending per diabetes patient",
+    "Number of diabetes clinics"
+   ],
+   "a": 1,
+   "ex": "The IDF Diabetes Atlas 2025 put Pakistan's age-standardised adult diabetes rate at about 31%, the highest in the world; by number of patients (about 34.5 million) it is fourth, after China, India and the United States.",
+   "ref": "International Diabetes Federation, IDF Diabetes Atlas, 11th edition (2025)"
   }
  ],
  "drop": [],
