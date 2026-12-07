@@ -40,6 +40,8 @@ GRAMMAR = [
     (re.compile(r'\b(\d*[02-9]|)1th\b'), r'\g<1>1st'),
     (re.compile(r'\b(\d*[02-9]|)2th\b'), r'\g<1>2nd'),
     (re.compile(r'\b(\d*[02-9]|)3th\b'), r'\g<1>3rd'),
+    # "A office" / "A archive" in the HAT passage templates
+    (re.compile(r'^A (office|archive)\b'), r'An \1'),
 ]
 
 
