@@ -99,6 +99,45 @@
    "a": 1,
    "ex": "The IDF Diabetes Atlas 2025 put Pakistan's age-standardised adult diabetes rate at about 31%, the highest in the world; by number of patients (about 34.5 million) it is fourth, after China, India and the United States.",
    "ref": "International Diabetes Federation, IDF Diabetes Atlas, 11th edition (2025)"
+  },
+  {
+   "match": "The largest source of Pakistan's electricity generation in most recent years is:",
+   "q": "In July–March FY2026, which group of sources produced the largest share of Pakistan's electricity?",
+   "o": [
+    "Thermal plants (gas, RLNG, coal and oil)",
+    "Hydropower plants",
+    "Nuclear power plants",
+    "Solar and wind plants"
+   ],
+   "a": 0,
+   "ex": "The Pakistan Economic Survey 2025-26 put generation in July–March FY2026 at 92,835 GWh: thermal 46.9%, hydel 30.1%, nuclear 18.5% and renewables 4.5%. Thermal is still the largest single group, though hydel, nuclear and renewables together now make up just over half.",
+   "ref": "Pakistan Economic Survey 2025-26, Energy chapter"
+  },
+  {
+   "match": "UNEP's Food Waste Index estimates that households waste roughly what share of food available to consumers?",
+   "q": "UNEP's Food Waste Index Report 2024 estimates that retail, food service and households together waste roughly what share of the food available to consumers?",
+   "o": [
+    "About one-fifth",
+    "About one-twentieth",
+    "About one-tenth",
+    "About one-half"
+   ],
+   "a": 0,
+   "ex": "UNEP's Food Waste Index Report 2024 found that 1.05 billion tonnes of food were wasted in 2022, about 19% (one-fifth) of the food available to consumers. Households caused about 60% of that waste, food service 28% and retail 12%.",
+   "ref": "UNEP Food Waste Index Report 2024 (data for 2022)"
+  },
+  {
+   "match": "The share of household income spent on food in Pakistan is roughly:",
+   "q": "According to HIES 2024-25, roughly what share of household consumption spending in Pakistan goes on food?",
+   "o": [
+    "About 37%",
+    "About 15%",
+    "About 60%",
+    "About 5%"
+   ],
+   "a": 0,
+   "ex": "The Household Integrated Economic Survey 2024-25 (PBS) found that food and non-alcoholic beverages made up 36.72% of household consumption spending, the largest category; housing, electricity and gas came next at about 26%.",
+   "ref": "Pakistan Bureau of Statistics, HIES 2024-25"
   }
  ],
  "drop": [],
