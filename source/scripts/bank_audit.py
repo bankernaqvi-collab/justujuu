@@ -196,8 +196,9 @@ def run(data, past):
             kinds = {('year' if YEAR.match(str(q['o'][q['a']]).strip()) else 'other') for q in grp}
             if len(grp) > 1 and len(kinds) > 1 and re.search(r'\bin:?$', grp[0]['q'].strip()):
                 for q in grp:
-                    yr = YEAR.match(str(q['o'][q['a']]).strip())
-                    q['q'] = re.sub(r'\bin:?$', 'in which year?' if yr else 'in (which place)?', q['q'].strip())
+                    a_ = str(q['o'][q['a']]).strip()
+                    how = 'in which year?' if YEAR.match(a_) else 'in which month and year?' if re.search(r'\b(1[0-9]{3}|20[0-9]{2})\b', a_) else 'in which place?'
+                    q['q'] = re.sub(r'\bin:?$', how, q['q'].strip())
                     STAT['clarified: same question, different kind of answer'] += 1
         # 4. dedupe within the subject
         seen = collections.defaultdict(list)
