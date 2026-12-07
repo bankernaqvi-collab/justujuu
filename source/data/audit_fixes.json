@@ -55,6 +55,19 @@
   {
    "match": "The EU–Pakistan third-generation Cooperation Agreement was signed in:",
    "q": "The EU–Pakistan third-generation Cooperation Agreement (signed in 2001) came into force in:"
+  },
+  {
+   "match": "The 2026 US midterms were seen largely as a verdict on high prices and the:",
+   "q": "According to NPR's election coverage, the 2026 US midterm campaign was defined mainly by voters' frustration with:",
+   "o": [
+    "The high cost of living and perceived public corruption",
+    "Rising crime in big cities",
+    "US aid to Ukraine",
+    "The pace of the space programme"
+   ],
+   "a": 0,
+   "ex": "NPR reported that the campaign was defined by frustration with the high cost of living and perceived public corruption; Democrats went on to win both the House and the Senate on 3 November 2026.",
+   "ref": "NPR, 'Democrats win full control of Congress', 4 November 2026"
   }
  ],
  "drop": [],
