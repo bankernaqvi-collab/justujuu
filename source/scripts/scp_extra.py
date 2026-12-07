@@ -388,7 +388,7 @@ CARETAKER_NOTES = """
 </ul>
 
 <h2>7. The Supreme Court buildings</h2>
-<p>Under Article 178 of the Constitution, the permanent seat of the Supreme Court is at Islamabad, where its building on Constitution Avenue was designed by the Japanese architect Kenzo Tange. The Court also sits at its branch registries in Lahore, Karachi, Peshawar and Quetta. The Caretaker posts in this advertisement are for Lahore and Karachi.</p>
+<p>Under Article 183 of the Constitution, the permanent seat of the Supreme Court is at Islamabad, where its building on Constitution Avenue was designed by the Japanese architect Kenzo Tange. The Court also sits at its branch registries in Lahore, Karachi, Peshawar and Quetta. The Caretaker posts in this advertisement are for Lahore and Karachi.</p>
 """
 
 CARETAKER_QS = [
@@ -425,7 +425,7 @@ CARETAKER_QS = [
     Q('The caretaker\'s daily round of a building should include:', 'Lights, taps, locks, washrooms and cleanliness', 'Only the lawns', 'Only the kitchen', 'Only the main gate'),
     Q('The duty roster of sweepers and gardeners is prepared to:', 'Assign duties and times so that every area is covered', 'Fix their salaries', 'Record visitors', 'Book rooms'),
     Q('High electricity bills with no extra use may show:', 'A leakage or wastage that should be reported', 'Good management', 'That the meter is new', 'Nothing at all'),
-    Q('Under Article 178 of the Constitution, the permanent seat of the Supreme Court is at:', 'Islamabad', 'Lahore', 'Karachi', 'Rawalpindi', 'Constitution of Pakistan, Article 178'),
+    Q('Under Article 183 of the Constitution, the permanent seat of the Supreme Court is at:', 'Islamabad', 'Lahore', 'Karachi', 'Rawalpindi', 'Constitution of Pakistan, Article 183'),
     Q('The Supreme Court building in Islamabad was designed by the Japanese architect:', 'Kenzo Tange', 'Le Corbusier', 'Vedat Dalokay', 'Michel Ecochard'),
     Q('The Supreme Court has branch registries at:', 'Lahore, Karachi, Peshawar and Quetta', 'Multan, Hyderabad, Sukkur and Gwadar', 'Lahore only', 'Islamabad only'),
     Q('Rescue 1122 should be called first in case of:', 'A person collapsing or a serious injury', 'A broken chair', 'A late newspaper', 'A missing pen'),
