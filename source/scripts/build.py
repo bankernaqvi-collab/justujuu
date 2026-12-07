@@ -234,6 +234,10 @@ for _s in PAST:
 for _s in PAST:
     for _q in _s['qs']: _qfix(_q)
 print('quality pass:', dict(QSTAT))
+import bank_audit
+print('audit:', dict(bank_audit.run(data, PAST)))
+if os.environ.get('JJ_DUMP'):
+    json.dump({'data': data, 'past': PAST}, open(os.environ['JJ_DUMP'], 'w'), ensure_ascii=False, default=str)
 # ---------- central question bank: labels on every topic (bank_labels.py) ----------
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bank_labels as BL, fnmatch
@@ -373,6 +377,13 @@ def TOPIC_LIST(sname): return next(x for x in data if x['name'] == sname)['topic
 def every(sname): return [(sname, t['name']) for t in TOPIC_LIST(sname)]
 CA, PS, BS, ES, FS, CS = 'Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Environment Studies', 'Food Sciences', 'Computer Science and Information Technology'
 import datetime as _dt
+LVNAME = {1: 'Basic', 2: 'Intermediate', 3: 'Advanced'}
+def lvchip(q):
+    """Estimated difficulty chip shown after the question (bank_audit.level)."""
+    lv = q.get('lv')
+    return f'<span class="lv lv{lv}" title="Estimated level">{LVNAME[lv]}</span>' if lv else ''
+def lvattr(q):
+    return f' data-lv="{q["lv"]}"' if q.get('lv') else ''
 def close_attr(ex):
     """Badges saying 'Applications open' switch to 'Applications closed' in the browser after the last date."""
     if ex.get('badge') != 'Applications open' or not ex.get('closing'): return ''
@@ -880,7 +891,7 @@ for s in data:
             exa = f' data-ex="{e(q["ex"])}"' if q.get('ex') else ''
             if q.get('ref'): exw += f'<span class="exw">Reference: {e(q["ref"])}</span>'; exa += f' data-ref="{e(q["ref"])}"'
             srcp = f'<p class="src">{e(q["src"])}</p>' if q.get('src') else ''
-            items.append(f'<article class="mcq" id="q{qi+1}" data-a="{q["a"]}"{exa}><div class="qn"><span class="no">{qi+1}.</span><span dir="auto">{e(q["q"])}</span></div>{srcp}{img}<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{exw}</p></article>')
+            items.append(f'<article class="mcq" id="q{qi+1}" data-a="{q["a"]}"{exa}{lvattr(q)}><div class="qn"><span class="no">{qi+1}.</span><span dir="auto">{e(q["q"])}</span>{lvchip(q)}</div>{srcp}{img}<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{exw}</p></article>')
         n = len(t['qs'])
         sets = '' if n <= 50 else '<div class="sets" id="sets" role="group" aria-label="Question sets">' + ''.join(f'<button type="button" data-set="{k+1}" aria-pressed="{str(k==0).lower()}">{k*50+1}–{min(n,(k+1)*50)}</button>' for k in range((n + 49)//50)) + '<button type="button" data-set="all" aria-pressed="false">All</button></div>'
         prev_t = s['topics'][ti-1] if ti > 0 else None
@@ -1045,9 +1056,12 @@ if PAST:
         opts = ''.join(f'<button type="button" class="opt{" key" if j == q["a"] else ""}" data-i="{j}"><span class="bub">{"ABCD"[j]}</span><span dir="auto">{e(o)}</span></button>' for j, o in enumerate(q['o']))
         sj = q['subj']; tag = e(q['src']) + (f' · {e(sj["name"])}' if show_subject else '')
         lang = ' lang="ur"' if re.search('[\u0600-\u06FF]', q['q'] + ''.join(q['o'])) else ''
-        return (f'<article class="mcq" id="q{i}" data-a="{q["a"]}" data-t="Past papers: {e(sj["name"])}" data-tu="{sj["path"]}"{lang}>'
-                f'<div class="qn"><span class="no">{i}.</span><span dir="auto">{e(q["q"])}</span></div><p class="src">{tag}</p><div class="opts">{opts}</div>'
-                f'<p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}</p></article>')
+        exw = f'<span class="exw">Explanation: {e(q["ex"])}</span>' if q.get('ex') else ''
+        exa = f' data-ex="{e(q["ex"])}"' if q.get('ex') else ''
+        if q.get('ref'): exw += f'<span class="exw">Reference: {e(q["ref"])}</span>'; exa += f' data-ref="{e(q["ref"])}"'
+        return (f'<article class="mcq" id="q{i}" data-a="{q["a"]}" data-t="Past papers: {e(sj["name"])}" data-tu="{sj["path"]}"{lang}{exa}{lvattr(q)}>'
+                f'<div class="qn"><span class="no">{i}.</span><span dir="auto">{e(q["q"])}</span>{lvchip(q)}</div><p class="src">{tag}</p><div class="opts">{opts}</div>'
+                f'<p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{exw}</p></article>')
 
     def pp_page(path, title, h1, intro, qs_html, crumb, test_title, subject, desc, urdu=False, single_topic=None):
         tattr = f' data-topic="{e(single_topic)}"' if single_topic else ''

@@ -1,0 +1,101 @@
+{
+ "edit": [
+  {
+   "match": "The current OIC Secretary-General, from Chad, is:",
+   "q": "The OIC Secretary-General elected in August 2026, a Mauritanian diplomat, is:",
+   "o": [
+    "Ismail Ould Cheikh Ahmed",
+    "Hissein Brahim Taha",
+    "Yousef Al-Othaimeen",
+    "Iyad Madani"
+   ],
+   "a": 0,
+   "ex": "Ismail Ould Cheikh Ahmed of Mauritania was elected unanimously by OIC foreign ministers in Jeddah on 27 August 2026, succeeding Chad's Hissein Brahim Taha (in office since 2021).",
+   "ref": "OIC handover press release, 28 August 2026; Gulf News, 27 August 2026"
+  },
+  {
+   "match": "Israel's Prime Minister is:",
+   "q": "After Israel's general election of 27 October 2026, President Isaac Herzog asked which opposition leader to try to form a government?",
+   "o": [
+    "Gadi Eisenkot",
+    "Naftali Bennett",
+    "Yair Lapid",
+    "Benny Gantz"
+   ],
+   "a": 0,
+   "ex": "No bloc won a majority (Netanyahu's bloc 53 seats, the opposition bloc 48, Arab parties 19). In November 2026 Herzog asked Eisenkot of the Yashar party to form a government; Netanyahu stayed on as caretaker prime minister.",
+   "ref": "Israel Central Elections Committee results via JNS and Arab News (Oct 2026); Associated Press, 7 November 2026"
+  },
+  {
+   "match": "The President of the 80th UN General Assembly (2025–26) is:",
+   "q": "The President of the 80th session of the UN General Assembly (2025–26) was:"
+  },
+  {
+   "match": "The President of the 80th session of the UN General Assembly (2025-26) is:",
+   "q": "Who presided over the 80th session of the UN General Assembly (2025–26)?"
+  },
+  {
+   "match": "France's Prime Minister appointed in September 2025 is:",
+   "q": "Who was appointed France's Prime Minister in September 2025?"
+  },
+  {
+   "match": "As of 27 November 2026, where was the December 2026 UN Water Conference scheduled?",
+   "q": "The 2026 UN Water Conference (8–10 December 2026), co-hosted by the UAE and Senegal, was held in:",
+   "ref": "UN DESA conference page; IISD Earth Negotiations Bulletin (8–10 December 2026, Abu Dhabi)"
+  },
+  {
+   "match": "As of 27 November 2026, what were the scheduled dates of the 2026 UN Water Conference?",
+   "q": "What were the dates of the 2026 UN Water Conference in Abu Dhabi?",
+   "ref": "UN DESA conference page; UAE Ministry of Foreign Affairs, 17 June 2026"
+  },
+  {
+   "match": "What were the scheduled dates of COP31?",
+   "q": "What were the dates of COP31?"
+  }
+ ],
+ "drop": [],
+ "add": [
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Brazil's presidential run-off of 25 October 2026 was won by:",
+   "o": [
+    "Luiz Inácio Lula da Silva",
+    "Flávio Bolsonaro",
+    "Tarcísio de Freitas",
+    "Ciro Gomes"
+   ],
+   "a": 0,
+   "ex": "Lula won 51.79% of valid votes to Flávio Bolsonaro’s 48.21%, giving him a fourth, non-consecutive term from January 2027.",
+   "ref": "Superior Electoral Court (TSE) result, reported by Al Jazeera and AP, 26 October 2026"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Who presides over the 81st session of the UN General Assembly (2026–27)?",
+   "o": [
+    "Khalilur Rahman",
+    "Annalena Baerbock",
+    "Philemon Yang",
+    "Dennis Francis"
+   ],
+   "a": 0,
+   "ex": "Khalilur Rahman presides over the 81st session, which opened in September 2026. Baerbock (80th), Yang (79th) and Francis (78th) were his predecessors.",
+   "ref": "United Nations, Office of the President of the General Assembly (un.org/pga/81)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Which Gulf state announced in 2026 that it was leaving OPEC?",
+   "o": [
+    "United Arab Emirates",
+    "Qatar",
+    "Kuwait",
+    "Oman"
+   ],
+   "a": 0,
+   "ex": "The UAE announced its exit in 2026. Qatar had left earlier, in January 2019; Kuwait remains a member and Oman was never a member.",
+   "ref": "Dawn, editorial \"UAE’s Opec exit\", 30 April 2026"
+  }
+ ]
+}

@@ -117,6 +117,22 @@
     });
   }
 
+  /* ---------- level filter (Basic / Intermediate / Advanced, estimated by the bank audit) ---------- */
+  if (list && $('.mcq[data-lv]', list)) {
+    const bar = document.createElement('div');
+    bar.className = 'lvbar'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Show questions by level');
+    const n = k => $$(k ? `.mcq[data-lv="${k}"]` : '.mcq', list).length;
+    bar.innerHTML = '<span>Level:</span>' + [['', 'All'], ['1', 'Basic'], ['2', 'Intermediate'], ['3', 'Advanced']]
+      .filter(([k]) => !k || n(k)).map(([k, t]) => `<button type="button" data-lvf="${k}" aria-pressed="${!k}">${t}</button>`).join('');
+    bar.addEventListener('click', ev => {
+      const b = ev.target.closest('[data-lvf]'); if (!b) return;
+      $$('[data-lvf]', bar).forEach(x => x.setAttribute('aria-pressed', x === b));
+      const k = b.dataset.lvf;
+      $$('.mcq', list).forEach(m => m.classList.toggle('lvoff', !!k && m.dataset.lv !== k));
+    });
+    list.before(bar);
+  }
+
   /* ---------- tests: wrong or skipped answers go to the mistakes bank; tools on every reviewed answer ---------- */
   document.addEventListener('jj:testdone', ev => {
     const {qs, ans, mount} = ev.detail;
