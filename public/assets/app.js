@@ -165,7 +165,7 @@ $$('.ytbox').forEach(b => b.addEventListener('click', () => {
   if (b.querySelector('iframe')) return;
   const f = document.createElement('iframe');
   f.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(b.dataset.list) + '&autoplay=1';
-  f.title = 'Latest videos from JUSTUJU'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+  f.title = 'Latest videos from Justujuu'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
   b.appendChild(f);
 }));
 
@@ -351,6 +351,7 @@ function Test(mount, pool, meta) {
         <div dir="auto">${g < 0 ? '<span class="y">Not answered</span>' : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}${q.ex ? `<div class="note">Explanation: ${esc(q.ex)}</div>` : ''}${q.ref ? `<div class="note">Reference: ${esc(q.ref)}</div>` : ''}</div></div>`; }).join('')}
       </div>`;
     mount.scrollIntoView({block: 'start'});
+    document.dispatchEvent(new CustomEvent('jj:testdone', {detail: {qs, ans, mount, title: meta.title}}));
     const sm = $('#saveMsg', mount);
     if (Store.user) {
       try { await Store.save(r); sm.textContent = 'Saved to My results.'; sm.innerHTML += ` <a href="${ROOT}account.html">See all results</a>`; }
@@ -498,3 +499,14 @@ document.querySelectorAll('[data-countdown]').forEach(el => {
   const d = Math.ceil((new Date(el.dataset.countdown + 'T09:00:00+05:00') - Date.now()) / 864e5);
   el.textContent = d > 1 ? d + ' days left' : d === 1 ? 'tomorrow' : d === 0 ? 'today' : 'paper held';
 });
+
+// Exam badges: "Applications open" turns into "Applications closed" after the last date (data-close="YYYY-MM-DD").
+(function () {
+  const now = Date.now();
+  document.querySelectorAll('[data-close]').forEach(b => {
+    if (new Date(b.dataset.close + 'T23:59:59').getTime() < now) {
+      b.textContent = 'Applications closed · prepare for the test';
+      b.classList.add('ok');
+    }
+  });
+})();

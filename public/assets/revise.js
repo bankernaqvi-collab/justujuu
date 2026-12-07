@@ -1,0 +1,269 @@
+/* Justujuu: revision tools.
+   - Save (bookmark) any question; "Report a mistake" on every question (Netlify form "report").
+   - Mistakes bank: every question answered wrongly in practice or a test is kept and comes back for
+     revision after 1, 3, 7 and 14 days (spaced revision); answered right four times in a row, it is learnt.
+   - Daily challenge: the same 10 PMS GK questions for everyone each day, with a streak.
+   Everything is kept in this browser (localStorage) until accounts move to Firebase. */
+(function () {
+  const ROOT = document.body.dataset.root || '';
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+  const LS = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  const L = 'ABCD';
+  const GAP = [1, 3, 7, 14];                       // days until the next revision, by box
+  const pad = n => String(n).padStart(2, '0');
+  const iso = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  const today = () => iso(new Date());
+  const plus = (s, n) => { const d = new Date(s + 'T12:00:00'); d.setDate(d.getDate() + n); return iso(d); };
+  const hash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return 'q' + (h >>> 0).toString(36); };
+  const keyOf = q => hash(q.q + '|' + q.o[q.a]);
+
+  const Rev = {
+    all() { return LS.get('jj_rev', {}); },
+    put(o) { LS.set('jj_rev', o); badge(); },
+    miss(q) {                                       // answered wrongly: back to box 0, due tomorrow
+      const o = this.all(), k = keyOf(q), old = o[k] || {};
+      o[k] = {q: q.q, o: q.o, a: q.a, ex: q.ex || '', ref: q.ref || '', t: q.t || '', u: q.u || '', box: 0, due: plus(today(), 1), n: (old.n || 0) + 1, ts: Date.now()};
+      this.put(o);
+    },
+    result(k, right) {                              // answered in revision
+      const o = this.all(), x = o[k]; if (!x) return;
+      if (right) { x.box++; if (x.box >= GAP.length) { delete o[k]; } else x.due = plus(today(), GAP[x.box]); }
+      else { x.box = 0; x.due = plus(today(), 1); x.n = (x.n || 0) + 1; }
+      this.put(o);
+    },
+    due() { const t = today(); return Object.entries(this.all()).filter(([, x]) => x.due <= t); }
+  };
+  const Saved = {
+    all() { return LS.get('jj_saved', {}); },
+    has(q) { return !!this.all()[keyOf(q)]; },
+    toggle(q) {
+      const o = this.all(), k = keyOf(q);
+      if (o[k]) delete o[k]; else o[k] = {q: q.q, o: q.o, a: q.a, ex: q.ex || '', ref: q.ref || '', t: q.t || '', u: q.u || '', ts: Date.now()};
+      LS.set('jj_saved', o); return !!o[k];
+    }
+  };
+
+  function badge() {
+    const b = $('#revCount'); if (!b) return;
+    const n = Rev.due().length;
+    b.hidden = !n; b.textContent = n > 99 ? '99+' : n;
+  }
+
+  /* ---------- toolbar under a question: Save · Report a mistake ---------- */
+  function tools(q) {
+    const d = document.createElement('div');
+    d.className = 'qtools';
+    const on = Saved.has(q);
+    d.innerHTML = `<button type="button" class="qt-save" aria-pressed="${on}">${on ? '★ Saved' : '☆ Save'}</button><button type="button" class="qt-rep">⚑ Report a mistake</button>`;
+    d.addEventListener('click', ev => {
+      const b = ev.target.closest('button'); if (!b) return;
+      ev.stopPropagation();
+      if (b.classList.contains('qt-save')) {
+        const now = Saved.toggle(q);
+        b.textContent = now ? '★ Saved' : '☆ Save'; b.setAttribute('aria-pressed', now);
+        if (now) note(d, `Saved. Find it any time in <a href="${ROOT}revision.html#saved">My revision</a>.`);
+      } else report(d, q);
+    });
+    return d;
+  }
+  function note(d, html) {
+    let p = $('.qt-note', d);
+    if (!p) { p = document.createElement('p'); p.className = 'qt-note'; d.appendChild(p); }
+    p.innerHTML = html;
+  }
+  function report(d, q) {
+    if ($('form', d)) { $('form', d).remove(); return; }
+    const f = document.createElement('form');
+    f.className = 'qt-form';
+    f.innerHTML = `<label>What is wrong with this question?<textarea name="problem" rows="3" required placeholder="For example: the answer should be B, because… (a source helps us check)"></textarea></label>
+      <label>Your name (optional)<input name="name" autocomplete="name"></label>
+      <div class="btns"><button class="btn red" type="submit">Send report</button><button class="btn ghost" type="button" data-x>Cancel</button></div>`;
+    f.addEventListener('click', ev => { if (ev.target.closest('[data-x]')) f.remove(); });
+    f.addEventListener('submit', async ev => {
+      ev.preventDefault();
+      const body = new URLSearchParams({'form-name': 'report', question: q.q, options: q.o.map((o, i) => L[i] + ') ' + o).join(' | '),
+        answer: L[q.a] + ') ' + q.o[q.a], page: location.href, topic: q.t || '', problem: f.problem.value, name: f.name.value});
+      const btn = $('button[type=submit]', f); btn.disabled = true; btn.textContent = 'Sending…';
+      try {
+        const r = await fetch('/', {method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body});
+        if (!r.ok) throw new Error(r.status);
+        f.remove(); note(d, 'Thank you. Your report has reached the Justujuu team; we check every report against a source and correct the question.');
+      } catch (e) {
+        btn.disabled = false; btn.textContent = 'Send report';
+        note(d, `Could not send just now. Please try again, or write to us on the <a href="${ROOT}feedback.html">Feedback page</a>.`);
+      }
+    });
+    d.appendChild(f);
+    f.problem.focus();
+  }
+
+  /* ---------- practice pages (#qlist .mcq) ---------- */
+  const list = $('#qlist');
+  if (list) {
+    const tm = $('#testmount'), D = tm ? tm.dataset : {};
+    const qOf = m => ({q: $('.qn span[dir]', m).textContent, o: $$('.opt span[dir]', m).map(x => x.textContent), a: +m.dataset.a,
+      ex: m.dataset.ex || '', ref: m.dataset.ref || '', t: m.dataset.t || D.topic || D.subject || document.title.split('|')[0].trim(),
+      u: location.pathname + '#' + m.id});
+    $$('.mcq', list).forEach(m => m.appendChild(tools(qOf(m))));
+    list.addEventListener('click', e => {           // runs after the practice handler has marked the answer
+      const b = e.target.closest('.opt'); if (!b) return;
+      const m = b.closest('.mcq');
+      if (b.classList.contains('wrong') && !m.dataset.logged) { m.dataset.logged = 1; Rev.miss(qOf(m)); }
+    });
+  }
+
+  /* ---------- tests: wrong or skipped answers go to the mistakes bank; tools on every reviewed answer ---------- */
+  document.addEventListener('jj:testdone', ev => {
+    const {qs, ans, mount} = ev.detail;
+    const rows = $$('.rv', mount);
+    let n = 0;
+    qs.forEach((x, i) => {
+      const q = {q: x.q, o: x.o, a: x.a, ex: x.ex || '', ref: x.ref || '', t: x.t || '', u: x.tu || ''};
+      if (ans[i] >= 0 && ans[i] !== x.a) { Rev.miss(q); n++; }
+      if (rows[i]) rows[i].appendChild(tools(q));
+    });
+    if (n) {
+      const p = document.createElement('p');
+      p.className = 'note revnote';
+      p.innerHTML = `📌 Your ${n} wrong answer${n > 1 ? 's have' : ' has'} been added to <a href="${ROOT}revision.html">My revision</a>. They come back tomorrow, then after 3, 7 and 14 days, until you have them right.`;
+      const h = [...$$('h3', mount)].find(x => /Review answers/.test(x.textContent));
+      h ? h.before(p) : mount.appendChild(p);
+    }
+  });
+
+  /* ---------- reminder: questions due today (shown once a day, not on the revision page) ---------- */
+  function reminder() {
+    if ($('#revmount')) return;
+    const n = Rev.due().length, t = today();
+    if (!n || LS.get('jj_rev_hide', '') === t) return;
+    const main = $('main'); if (!main) return;
+    const bar = document.createElement('div');
+    bar.className = 'revbar';
+    bar.innerHTML = `<div class="wrap"><span>📌 <b>${n}</b> question${n > 1 ? 's' : ''} from your past mistakes ${n > 1 ? 'are' : 'is'} due for revision today.</span>
+      <a class="btn red" href="${ROOT}revision.html#due">Revise now</a><button type="button" aria-label="Hide until tomorrow">✕</button></div>`;
+    $('button', bar).addEventListener('click', () => { LS.set('jj_rev_hide', t); bar.remove(); });
+    main.prepend(bar);
+  }
+
+  /* ---------- the revision page ---------- */
+  const mount = $('#revmount');
+  if (mount) {
+    const daily = () => LS.get('jj_daily', {streak: 0, best: 0, last: '', done: {}});
+    function home() {
+      const due = Rev.due(), all = Object.keys(Rev.all()).length, sv = Object.values(Saved.all()), d = daily(), t = today();
+      const doneToday = d.done[t];
+      const live = d.last === t || d.last === plus(t, -1) ? d.streak : 0;
+      mount.innerHTML = `
+        <div class="revgrid">
+          <section class="revcard daily" id="daily"><p class="label">Daily challenge · ${new Date().toLocaleDateString(undefined, {weekday: 'long', day: 'numeric', month: 'long'})}</p>
+            <h2>Today's 10 PMS GK questions</h2>
+            <p>The same ten questions for every Justujuu student today. A new set every day at midnight.</p>
+            <p class="streak">🔥 Streak: <b>${live}</b> day${live === 1 ? '' : 's'} · Best: <b>${d.best || 0}</b></p>
+            ${doneToday ? `<p class="done">Done today: <b>${doneToday}/10</b>. Come back tomorrow to keep your streak.</p><div class="btns"><button class="btn ghost" data-go="daily">Try today's set again</button></div>`
+                        : `<div class="btns"><button class="btn red" data-go="daily">Start today's challenge</button></div>`}
+          </section>
+          <section class="revcard" id="due"><p class="label">Mistakes to revise</p>
+            <h2>${due.length ? `${due.length} due today` : 'Nothing due today'}</h2>
+            <p>Every question you get wrong in practice or a test is kept here. It comes back after 1, 3, 7 and 14 days; get it right four times and it is learnt.</p>
+            <p class="streak">In your mistakes bank: <b>${all}</b></p>
+            <div class="btns">${due.length ? `<button class="btn red" data-go="due">Revise now</button>` : ''}${all ? `<button class="btn ghost" data-go="allrev">Revise all my mistakes</button>` : ''}</div>
+          </section>
+          <section class="revcard" id="saved"><p class="label">Saved questions</p>
+            <h2>${sv.length ? `${sv.length} saved` : 'No saved questions yet'}</h2>
+            <p>Tap <b>☆ Save</b> under any question to keep it here.</p>
+            <div class="btns">${sv.length ? `<button class="btn red" data-go="saved">Test me on saved questions</button><button class="btn ghost" data-go="list">See the list</button>` : `<a class="btn ghost" href="${ROOT}mcqs.html">Go to MCQs</a>`}</div>
+          </section>
+        </div>
+        <p class="note">Your revision is kept in this browser on this device. Clearing the browser's data removes it.</p>`;
+      if (location.hash === '#daily' || location.hash === '#due' || location.hash === '#saved') { const el = $(location.hash, mount); el && el.classList.add('flash'); }
+    }
+    function savedList() {
+      const sv = Object.entries(Saved.all()).sort((a, b) => b[1].ts - a[1].ts);
+      mount.innerHTML = `<div class="btns"><button class="btn ghost" data-go="home">‹ Back</button></div><h2>Saved questions</h2>` +
+        sv.map(([k, x]) => `<div class="rv"><div class="qn"><span dir="auto">${esc(x.q)}</span></div><div dir="auto"><span class="k">${L[x.a]}) ${esc(x.o[x.a])}</span></div>
+          ${x.ex ? `<div class="note">Explanation: ${esc(x.ex)}</div>` : ''}<p class="src">${x.u ? `<a href="${esc(x.u)}">${esc(x.t || 'Open topic')}</a> · ` : ''}<button type="button" class="linkbtn" data-del="${k}">Remove</button></p></div>`).join('');
+    }
+    function quiz(items, kind) {
+      let i = 0, right = 0;
+      const show = () => {
+        if (i >= items.length) return end();
+        const x = items[i];
+        mount.innerHTML = `<div class="panel revq"><p class="label">${kind === 'daily' ? 'Daily challenge' : kind === 'saved' ? 'Saved questions' : 'Revision'} · question ${i + 1} of ${items.length}</p>
+          <div class="qn"><span dir="auto">${esc(x.q)}</span></div>
+          <div class="opts">${x.o.map((o, j) => `<button type="button" class="opt" data-i="${j}"><span class="bub">${L[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
+          <div class="after" hidden></div></div>`;
+        const box = $('.revq', mount);
+        box.addEventListener('click', ev => {
+          const b = ev.target.closest('.opt'); if (!b || box.classList.contains('done')) return;
+          box.classList.add('done');
+          const g = +b.dataset.i, ok = g === x.a;
+          $$('.opt', box)[x.a].classList.add('right'); if (!ok) b.classList.add('wrong');
+          if (ok) right++;
+          if (kind === 'rev') Rev.result(x.k, ok); else if (!ok) Rev.miss(x);
+          const af = $('.after', box); af.hidden = false;
+          af.innerHTML = `<p class="${ok ? 'c' : 'w'}"><b>${ok ? 'Right.' : 'Not quite.'}</b> Answer: ${L[x.a]}) ${esc(x.o[x.a])}</p>${x.ex ? `<p class="note">Explanation: ${esc(x.ex)}</p>` : ''}${x.ref ? `<p class="note">Reference: ${esc(x.ref)}</p>` : ''}
+            ${x.u ? `<p class="src">Topic: <a href="${esc(x.u.startsWith('/') ? x.u : ROOT + x.u)}">${esc(x.t || 'study the topic')}</a></p>` : ''}
+            <div class="btns"><button type="button" class="btn red" data-next>${i + 1 < items.length ? 'Next question' : 'See my score'}</button></div>`;
+          af.appendChild(tools(x));
+          $('[data-next]', af).addEventListener('click', () => { i++; show(); });
+        });
+      };
+      const end = () => {
+        let extra = '';
+        if (kind === 'daily') {
+          const d = daily(), t = today();
+          if (!d.done[t]) {
+            d.streak = d.last === plus(t, -1) ? d.streak + 1 : (d.last === t ? d.streak : 1);
+            d.last = t; d.best = Math.max(d.best || 0, d.streak);
+          }
+          d.done[t] = Math.max(d.done[t] || 0, right);
+          LS.set('jj_daily', d);
+          const msg = `I scored ${right}/10 in today's Justujuu PMS GK daily challenge. Can you beat it? ${location.origin}${location.pathname}`;
+          extra = `<p class="streak">🔥 Streak: <b>${d.streak}</b> day${d.streak === 1 ? '' : 's'} · Best: <b>${d.best}</b></p>
+            <div class="btns"><a class="btn wa" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Challenge a friend on WhatsApp</a></div>`;
+        }
+        const wrong = items.length - right;
+        mount.innerHTML = `<div class="panel"><p class="label">Your score</p><h2>${right} out of ${items.length}</h2>${extra}
+          <p>${kind === 'rev' ? 'Right answers move to a later revision day; wrong ones come back tomorrow.' : wrong ? `Your ${wrong} wrong answer${wrong > 1 ? 's are' : ' is'} now in your mistakes bank for revision.` : 'All right. Well done.'}</p>
+          <div class="btns"><button class="btn" data-go="home">Back to My revision</button></div></div>`;
+        window.scrollTo({top: 0});
+      };
+      show();
+    }
+    async function startDaily() {
+      const t = today();
+      mount.innerHTML = '<p class="note">Loading today\'s questions…</p>';
+      try {
+        const r = await fetch(ROOT + 'data/daily/' + t.slice(0, 7) + '.json');
+        const m = await r.json(), set = m[t];
+        if (!set) throw new Error('none');
+        quiz(set.map(x => ({q: x[0], o: x[1], a: x[2], ex: x[3], ref: x[4], t: x[5], u: x[6]})), 'daily');
+      } catch (e) { mount.innerHTML = `<p class="note">Today's set could not be loaded. Please check your connection and try again.</p><button class="btn" data-go="home">Back</button>`; }
+    }
+    const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    mount.addEventListener('click', ev => {
+      const del = ev.target.closest('[data-del]');
+      if (del) { const o = Saved.all(); delete o[del.dataset.del]; LS.set('jj_saved', o); return savedList(); }
+      const b = ev.target.closest('[data-go]'); if (!b) return;
+      const g = b.dataset.go;
+      if (g === 'home') home();
+      else if (g === 'daily') startDaily();
+      else if (g === 'list') savedList();
+      else if (g === 'saved') quiz(shuffle(Object.values(Saved.all())).slice(0, 20), 'saved');
+      else {
+        const src = g === 'due' ? Rev.due() : Object.entries(Rev.all());
+        quiz(shuffle(src.map(([k, x]) => Object.assign({k}, x))).slice(0, 20), 'rev');
+      }
+      window.scrollTo({top: mount.getBoundingClientRect().top + scrollY - 90});
+    });
+    home();
+  }
+
+  badge();
+  reminder();
+})();

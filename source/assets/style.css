@@ -418,3 +418,49 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 .martgrid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.card.mart .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.card.mart .chips a{font-size:13px;padding:4px 10px;border-radius:999px;background:#eef1fb;color:#1b1f3b;text-decoration:none}
 .tscroll{overflow-x:auto;margin:12px 0}.tscroll table{min-width:520px}.prose .gsub{margin-top:26px;color:#1b1f3b}
 .tscroll table.qfacts{min-width:0;width:100%}.qfacts td{padding:8px 10px;vertical-align:top;border-bottom:1px solid #e5e8f2}.qfacts td:last-child{width:50%}
+/* ---------- revision tools (revise.js) ---------- */
+.revlink{flex:none;display:inline-flex;align-items:center;gap:5px;color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;padding:7px 10px;border-radius:8px;margin-left:6px;white-space:nowrap;position:relative}
+.revlink:hover{background:rgba(255,255,255,.12)}
+.revlink b{position:static;display:inline-block;margin:0;background:var(--omr);color:#fff;border-radius:99px;font-size:11.5px;line-height:1;padding:3px 6px;min-width:18px;text-align:center}
+@media (max-width:640px){.revlink span{display:none}}
+.qtools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.qtools>button{background:none;border:1px solid var(--line);color:var(--mute);font:inherit;font-size:13.5px;padding:4px 10px;border-radius:99px;cursor:pointer}
+.qtools>button:hover{border-color:var(--blue);color:var(--blue)}
+.qtools>.qt-save[aria-pressed=true]{color:var(--blue);border-color:var(--blue);font-weight:600}
+.qt-note{flex-basis:100%;font-size:14px;color:var(--mute);margin:4px 0 0}
+.qt-form{flex-basis:100%;display:grid;gap:8px;margin-top:6px;background:var(--soft);padding:12px;border-radius:10px}
+.qt-form label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.qt-form textarea,.qt-form input{font:inherit;font-weight:400;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.revbar{background:var(--badbg);border-bottom:1px solid var(--rule)}
+.revbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:10px 20px}
+.revbar span{flex:1 1 260px}
+.revbar .btn{padding:7px 14px;font-size:14.5px}
+.revbar button{background:none;border:0;color:var(--mute);font-size:18px;cursor:pointer}
+.revgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.revcard{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.revcard.daily{border:2px solid var(--omr)}
+.revcard.flash{box-shadow:0 0 0 3px var(--blue)}
+.revcard h2{font-size:24px}
+.streak{font-size:15.5px}
+.revnote{background:var(--okbg);padding:10px 14px;border-radius:10px}
+.revq .qn{font-size:18px;font-weight:600;margin:6px 0 12px}
+.revq .after .c{color:var(--ok)}.revq .after .w{color:var(--omr)}
+.btn.wa{background:#1f9d55;color:#fff;border-color:#1f9d55}
+.linkbtn{background:none;border:0;color:var(--omr);font:inherit;cursor:pointer;padding:0;text-decoration:underline}
+/* ---------- home: simplified entry points (Dec 2026) ---------- */
+.doors{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.door{display:grid;gap:4px;padding:18px;border-radius:14px;background:var(--bg);border:1.5px solid var(--line);text-decoration:none;color:var(--ink)}
+.door:hover{border-color:var(--blue)}
+.door .ic{font-size:26px;line-height:1}
+.door b{font-size:19px}
+.door span:last-child{color:var(--mute);font-size:15px}
+.door.red{background:var(--omr);border-color:var(--omr);color:#fff}
+.door.red span:last-child{color:#fff;opacity:.92}
+.tiles{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.tile{display:grid;gap:2px;padding:14px 16px;border-radius:12px;text-decoration:none;color:#fff;background:var(--deep2)}
+.tile b{font-size:17px}.tile>span{font-size:14.5px;opacity:.9}
+.tile:hover{filter:brightness(1.12)}
+.t-css{background:#0f7d55}.t-eng{background:#2a3cb0}.t-world{background:#14506b}.t-past{background:#6b3fa0}
+.t-law{background:#7a2e3b}.t-sc{background:#5a4a12}.t-hat{background:#a1491b}.t-all{background:var(--deep)}
+@media(max-width:720px){.revlink{margin-left:auto;padding:6px 4px}.revlink+.cta{margin-left:0}.top .wrap{gap:10px 12px}}
+@media(max-width:380px){.brand small{display:none}}

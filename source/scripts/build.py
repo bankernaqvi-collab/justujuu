@@ -1,7 +1,7 @@
 """Build the Justujuu static site from mcqs.json.
 Usage: python3 build.py <mcqs.json> <src dir> <out project dir>
 """
-import json, re, sys, os, shutil, html, random, itertools
+import json, re, sys, os, shutil, html, random, itertools, collections
 
 SRC_JSON, NOTES_JSON, SRC, OUT = sys.argv[1:5]
 PAST = json.load(open(sys.argv[5], encoding='utf-8')) if len(sys.argv) > 5 else []
@@ -23,10 +23,10 @@ PUB = os.path.join(OUT, 'public')
 DOMAIN = 'https://justujuu.org'
 YT = 'https://www.youtube.com/@justuju601'
 YT_SUB = YT + '?sub_confirmation=1'
-WA = 'https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O'   # owner's WhatsApp channel 'Justuju'
+WA = 'https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O'   # owner's WhatsApp channel 'Justujuu'
 WA_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>'
-def wa_band(text='New jobs, exam announcements, test dates and results: get them first on the Justuju WhatsApp channel. Free, one tap to follow.'):
-    return f'<section class="band waband"><div class="wrap"><div><h2>Get alerts on WhatsApp</h2><p>{text}</p></div><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justuju on WhatsApp</a></div></section>'
+def wa_band(text='New jobs, exam announcements, test dates and results: get them first on the Justujuu WhatsApp channel. Free, one tap to follow.'):
+    return f'<section class="band waband"><div class="wrap"><div><h2>Get alerts on WhatsApp</h2><p>{text}</p></div><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justujuu on WhatsApp</a></div></section>'
 YT_LIST = 'UU6ErSgx8nAHRRazR9GWM8ww'
 YEAR = '2026'
 e = lambda s: html.escape(str(s), quote=True)
@@ -175,6 +175,65 @@ for sj in data:
         if sj.get('scp'): t['title'] = f"Supreme Court Jobs MCQs: {t['name']}"
         if sj.get('mart'): t['title'] = f"Mental Ability MCQs: {t['name']}"
 NOTE_COUNT = sum(1 for s in data for t in s['topics'] if t['note'])
+# ---------- MCQ quality pass (Dec 2026, owner's assessment: no obvious wrong options) ----------
+# 1) quality_fixes.json: better wrong options written by Justujuu for questions whose wrong options were
+#    much shorter or plainly silly next to the right answer (kept by question text + answer text, so a
+#    re-parse of the owner's files keeps the fix). 2) Rules: a date answer like "May 2024" among bare
+#    years becomes "2024"; a lettered Article answer (10A) among plain numbers gets lettered neighbours.
+QFIX = {(x['q'], x['a']): x['w'] for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'quality_fixes.json'), encoding='utf-8'))}
+_YR = re.compile(r'^(1[0-9]{3}|20[0-9]{2})$')
+_ART = ['2A', '10A', '19A', '25A', '63A', '140A', '175A', '203C', '270A']
+QSTAT = collections.Counter()
+def _qfix(q):
+    o, a = q['o'], q['a']
+    if not isinstance(o, list) or not (0 <= a < len(o)): return
+    ans = o[a]
+    w = QFIX.get((q['q'], ans))
+    if w:
+        it = iter(w); q['o'] = [ans if i == a else next(it, x) for i, x in enumerate(o)]; QSTAT['better wrong options'] += 1; return
+    others = [x for i, x in enumerate(o) if i != a]
+    m = re.search(r'\b(1[0-9]{3}|20[0-9]{2})\b', str(ans))
+    if m and not _YR.match(str(ans).strip()) and others and all(_YR.match(str(x).strip()) for x in others) and m.group(1) not in others \
+       and re.fullmatch(r'(?:(?:early|mid|late)\s+|(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+)?\d{4}', str(ans).strip()):
+        o[a] = m.group(1); QSTAT['date answer made a bare year'] += 1; return
+    if re.fullmatch(r'\d+[A-Z]', str(ans)) and others and all(re.fullmatch(r'\d+', str(x)) for x in others) and 'Article' in q['q']:
+        pool = [x for x in _ART if x != ans and x not in o]
+        k = 0
+        for i in range(len(o)):
+            if i != a and k < 2 and pool:
+                o[i] = pool.pop(len(pool) // 2 if k else 0); k += 1
+        QSTAT['lettered Article neighbours'] += 1
+# 3) Questions that give their answer away in the question itself are left out (exact question text).
+QDROP = {
+    'Which option correctly describes Debt to equity denominator?',
+    'Which concept, institution or provision matches this description? A federal investigation agency established under the FIA Act, 1974, for offences within its legal jurisdiction.',
+    'ISSCR, the body that issues guidelines on stem-cell research, stands for the International Society for:',
+    'The National Transmission and Despatch Company (NTDC) is responsible for electricity:',
+    "Singapore's Protection from Online Falsehoods and Manipulation Act (POFMA) of 2019 mainly targets:",
+    'Termez, the starting point of the planned Uzbekistan–Afghanistan–Pakistan railway, is in:',
+    'In which city is Rawalpindi Cricket Stadium located?', 'In which city is Multan Cricket Stadium located?', 'In which city is Sheikhupura Stadium located?',
+    'AFP (Agence France-Presse) is a news agency of which country?', 'APP (Associated Press of Pakistan) is a news agency of which country?', 'PTI (Press Trust of India) is a news agency of which country?',
+    'Which country has Singapore as its capital?', 'Which country has Kuwait City as its capital?', 'What is the capital of Singapore?', 'Which country has Mexico City as its capital?',
+    'Which description correctly matches Mount Kenya?', 'Which description correctly matches Mount Cameroon?', 'Which country has the capital Kuwait City?',
+    'Which island or peninsula fits this description: shared by Indonesia and Papua New Guinea?',
+    'Which Pakistani geographical feature or place fits this description: administrative capital of Gilgit-Baltistan?',
+    'Which country is the capital city Kuwait City located in?', 'Which location or number is associated with Founding Bandung Conference city?',
+    'What is the short form of BRICS forum?', 'What is the short form of Commonwealth of Nations?',
+    'Which offence is punished under the ordinary dacoity penalty?', 'Which term denotes a magistrate\'s or court\'s inquiry other than a trial?',
+    'Who must prove a fact especially within that person\'s own knowledge?', 'Where is Ziarat Residency located?', "What was Jauhar's pen name?",
+    'At which conference were the Bretton Woods institutions conceived?',
+}
+for _s in data:
+    for _t in _s['topics']:
+        _n = len(_t['qs']); _t['qs'] = [q for q in _t['qs'] if not (isinstance(q, dict) and q['q'] in QDROP)]
+        QSTAT['left out: answer in question'] += _n - len(_t['qs'])
+        for _q in _t['qs']:
+            if isinstance(_q, dict): _qfix(_q)
+for _s in PAST:
+    _n = len(_s['qs']); _s['qs'] = [q for q in _s['qs'] if q['q'] not in QDROP]; QSTAT['left out: answer in question'] += _n - len(_s['qs'])
+for _s in PAST:
+    for _q in _s['qs']: _qfix(_q)
+print('quality pass:', dict(QSTAT))
 # ---------- central question bank: labels on every topic (bank_labels.py) ----------
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bank_labels as BL, fnmatch
@@ -268,7 +327,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <body data-root="{root}">
 <header class="top"><div class="wrap">
 <a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
-<nav class="nav" aria-label="Main">{navs}</nav><a class="cta" id="authLink" href="{root}login.html">Log in</a>
+<nav class="nav" aria-label="Main">{navs}</nav><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
 </div></header>
 <main>
 {body}
@@ -280,7 +339,8 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}pms-mental-ability.html">PMS Paper II: Mental Ability</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
-<script src="{root}assets/app.js"></script>{eng_js}
+<script src="{root}assets/app.js"></script>
+<script src="{root}assets/revise.js"></script>{eng_js}
 </body>
 </html>
 '''
@@ -292,10 +352,10 @@ def write(path, content):
 
 def yt_band(compact=False):
     return f'''<section class="band soft"><div class="wrap yt">
-<div><h2>Watch lectures on JUSTUJU <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
 <p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
 <div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} WhatsApp channel</a></div></div>
-<button type="button" class="ytbox" data-list="{YT_LIST}" aria-label="Play the latest videos from JUSTUJU"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+<button type="button" class="ytbox" data-list="{YT_LIST}" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
 </div></section>'''
 
 def jsonblob(o):
@@ -312,6 +372,13 @@ def docs(sname): return [t['name'] for t in TOPIC_LIST(sname) if not t.get('xl')
 def TOPIC_LIST(sname): return next(x for x in data if x['name'] == sname)['topics']
 def every(sname): return [(sname, t['name']) for t in TOPIC_LIST(sname)]
 CA, PS, BS, ES, FS, CS = 'Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Environment Studies', 'Food Sciences', 'Computer Science and Information Technology'
+import datetime as _dt
+def close_attr(ex):
+    """Badges saying 'Applications open' switch to 'Applications closed' in the browser after the last date."""
+    if ex.get('badge') != 'Applications open' or not ex.get('closing'): return ''
+    try: d = _dt.datetime.strptime(ex['closing'], '%d %B %Y').date()
+    except ValueError: return ''
+    return f' data-close="{d.isoformat()}"'
 EXAMS = [
  {'slug': 'ppsc-junior-patrol-officer-2026', 'short': 'Junior Patrol Officer (JPO)', 'org': 'PPSC',
   'title': 'PPSC Junior Patrol Officer (BS-11) 2026', 'badge': 'Applications open', 'closing': '07 December 2026',
@@ -349,7 +416,7 @@ EXAMS = [
             ('Latest IT and AI', 10, [(CS, 'Artificial Intelligence'), (CS, 'Latest Developments in Computer Science and IT, 2024–26')])],
   'note': 'The syllabus in the advertisement says only "MS Office and IT related questions"; the split above is our practice guide, not an official breakdown.'},
  {'slug': 'ppsc-pms-general-knowledge', 'short': 'PMS General Knowledge', 'org': 'PPSC',
-  'title': 'PPSC PMS 2026: General Knowledge Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
+  'title': 'PPSC PMS 2026: General Knowledge Paper', 'badge': 'Phase I: Sun 10 Jan 2027 (tentative)', 'closing': '30 November 2026 (closed)',
   'intro': "PPSC will hold the Combined Competitive Examination 2026 (PMS, 48 BS-17 posts) in two phases. Phase I is this 100-MCQ General Knowledge paper, tentatively on Sunday 10 January 2027; only candidates who pass it sit the remaining papers. The paper covers sections (a) to (k) below, and every topic has its own MCQs and study notes on this site.",
   'facts': [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'), ('Qualification', 'Graduate (Second Division)'), ('Age', '21 to 32 years on 1 January 2027 (one-time relaxation)'),
             ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Paper I: objective (MCQs), 100 marks'), ('GK paper date', 'Phase I: Sunday 10 January 2027 (tentative)'), ('Phase II', 'Remaining papers only for candidates who pass GK'), ('Applications', 'Closed on 30 November 2026')],
@@ -380,7 +447,7 @@ PMS_SYL_LINK = '<p><a class="btn ghost" href="../pms-syllabus.html">See the full
 if MART:
     EXAMS.append(
      {'slug': 'ppsc-pms-mental-ability', 'short': 'PMS Mental Ability (Paper II)', 'org': 'PPSC',
-      'title': 'PPSC PMS: Mental Ability and Reasoning Test (Paper II)', 'badge': 'New paper', 'closing': '30 November 2026 (closed)',
+      'title': 'PPSC PMS: Mental Ability and Reasoning Test (Paper II)', 'badge': 'Phase II paper: dates awaited', 'closing': '30 November 2026 (closed)',
       'intro': ('Paper II of the new PMS scheme is the Mental Ability and Reasoning Test: an MCQ paper of 100 marks in four parts, logical and analytical reasoning, '
                 'quantitative and numerical processing, reading and verbal comprehension, and problem-solving and decision-making. You need 33% to qualify, and wrong answers carry negative marking. '
                 'This mock draws 25 questions from each part, and every question has an explanation.'),
@@ -399,13 +466,13 @@ eco_t = docs(ECO); eco_n = [100 // len(eco_t)] * len(eco_t)
 for i in range(100 - sum(eco_n)): eco_n[i] += 1
 EXAMS += [
  {'slug': 'ppsc-pms-pakistan-economy-and-development', 'short': 'PMS Economy and Development', 'org': 'PPSC',
-  'title': 'PPSC PMS 2026: Pakistan Economy and Development Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
+  'title': 'PPSC PMS 2026: Pakistan Economy and Development Paper', 'badge': 'Phase II paper: dates awaited', 'closing': '30 November 2026 (closed)',
   'intro': 'Economy and Development is Paper X of the new PMS pattern: 25 marks of MCQs and 75 marks of written answers. Every part of it below has its own MCQs and study notes on this site, and the mock test draws from all of them.',
   'facts': PMS_FACTS[:2] + [('Paper', 'Paper X, 100 marks: 25 marks MCQs + 75 marks written')] + PMS_FACTS[2:], 'source': PMS_SRC, 'extra': PMS_SYL_LINK, 'full': 100, 'mins': 100,
   'areas': [(t, eco_n[i], [(ECO, t)]) for i, t in enumerate(eco_t)],
   'note': 'The mock spreads 100 questions evenly across the parts of the syllabus to build the knowledge for both parts of Paper X. In the exam the MCQ part is 25 marks; the other 75 marks are written answers, so read the study notes for each part too.'},
  {'slug': 'ppsc-pms-urdu', 'short': 'PMS Urdu', 'org': 'PPSC', 'ur': True,
-  'title': 'PPSC PMS 2026: Urdu Paper', 'badge': 'Exam date awaited', 'closing': '30 November 2026 (closed)',
+  'title': 'PPSC PMS 2026: Urdu Paper', 'badge': 'Phase II paper: dates awaited', 'closing': '30 November 2026 (closed)',
   'intro': 'Urdu is Paper V of the new PMS pattern, a written paper. Practise grammar, correct usage, idioms, proverbs and Urdu literature here, and read the full Urdu Zaban o Adab notes for the written part.',
   'facts': PMS_FACTS[:2] + [('Paper', 'Paper V, 100 marks, written (essay, precis, comprehension, grammar, translation)')] + PMS_FACTS[2:], 'source': PMS_SRC,
   'extra': PMS_SYL_LINK + '<h3>Study notes</h3><p>The Urdu notes, <span lang="ur">اردو زبان و ادب: فہم اور اظہار</span>, cover grammar, correct usage, idioms and proverbs, literary history, prose and poetry, letters, essays and précis.</p><p><a class="btn" href="../notes/urdu-zaban-o-adab.html">Read the Urdu notes</a></p>',
@@ -639,6 +706,23 @@ for ex in EXAMS:
     ex['pool'] = sum(len(a['qs']) for a in areas)
     open(os.path.join(PUB, 'data', 'exam-' + ex['slug'] + '.json'), 'w', encoding='utf-8').write(json.dumps({'name': ex['title'], 'full': ex['full'], 'mins': ex['mins'], 'areas': areas, 'topics': tlist, **({'neg': ex['neg']} if ex.get('neg') else {}), **({'pass': ex['pass']} if ex.get('pass') else {})}, ensure_ascii=False, separators=(',', ':')))
 
+# ---------- daily challenge (retention): 10 PMS GK questions a day, the same for every student ----------
+# Monthly files data/daily/YYYY-MM.json = {"YYYY-MM-DD": [[q, o, a, ex, ref, topic, url], ...10]}, drawn from the PMS GK mock pool
+# in a fixed shuffled order so a question does not come back for about a year.
+_gkd = json.load(open(os.path.join(PUB, 'data', 'exam-ppsc-pms-general-knowledge.json'), encoding='utf-8'))
+_dpool = [q for a in _gkd['areas'] for q in a['qs']]
+random.Random(2026).shuffle(_dpool)
+os.makedirs(os.path.join(PUB, 'data', 'daily'), exist_ok=True)
+import datetime as _dtd
+_d0 = _dtd.date(2026, 12, 1); _month = {}
+for _k in range(400):
+    _day = _d0 + _dtd.timedelta(days=_k)
+    _set = [_dpool[(_k * 10 + j) % len(_dpool)] for j in range(10)]
+    _month.setdefault(_day.strftime('%Y-%m'), {})[_day.isoformat()] = [
+        [q[0], q[1], q[2], q[4] if len(q) > 4 else '', q[5] if len(q) > 5 else '', _gkd['topics'][q[3]][0], _gkd['topics'][q[3]][1]] for q in _set]
+for _m, _v in _month.items():
+    open(os.path.join(PUB, 'data', 'daily', _m + '.json'), 'w', encoding='utf-8').write(json.dumps(_v, ensure_ascii=False, separators=(',', ':')))
+
 # ---------- home ----------
 import random
 random.seed(7)
@@ -655,10 +739,9 @@ sheet = f'''<div class="sheet" role="img" aria-label="An answer sheet: practice 
 cards = ''.join(f'''<a class="card" href="mcqs/{s["slug"]}.html"><h3>{e(s["name"])}</h3><p>{e("; ".join(t["name"] for t in s["topics"][:3]))}{"…" if len(s["topics"])>3 else ""}</p></a>''' for s in data)
 
 def exam_card(ex, root=''):
-    b = f'<span class="badge{"" if ex["closing"] else " ok"}">{e(ex["badge"])}</span>'
+    b = f'<span class="badge{"" if ex["closing"] else " ok"}"{close_attr(ex)}>{e(ex["badge"])}</span>'
     when = f'<p><b>Last date: {e(ex["closing"])}</b></p>' if ex['closing'] else ''
     return f'<a class="card" href="{root}exams/{ex["slug"]}.html">{b}<h3>{e(ex["title"])}</h3>{when}<p>Syllabus-wise MCQs, notes and a {ex["full"]}-question mock test with topic-wise analysis.</p></a>'
-exams_teaser = ''.join(exam_card(x) for x in EXAMS)
 
 # Each phase: (show until this date, message). The browser shows the first phase not yet past,
 # counts the days left, and hides the card once every phase is over.
@@ -735,23 +818,26 @@ home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="ki
 {board}
 </div></section>
 {wa_band()}
-<section class="band cssband"><div class="wrap"><h2>CSS 2027 written exam: <span data-countdown="2027-01-27">from 27 January</span></h2><p class="note">FPSC’s written papers start on Wednesday 27 January 2027. A free 7-week plan for the six compulsory papers, with the English Essay and Precis corners, notes, world issues and FPSC’s own past papers.</p><div class="btns"><a class="btn red" href="css-written.html">See the 7-week plan</a><a class="btn ghost" href="english.html">CSS English</a></div></div></section>
-<section class="band worldband"><div class="wrap"><h2>International Events</h2><p class="note">The world news that matters for your exam, explained in plain words: the Iran war and the Strait of Hormuz, Russia–Ukraine, the Houthis and the Red Sea, Gaza, Pakistan–Afghanistan, Pakistan–India, the IMF, COP31 and smog.</p><div class="btns"><a class="btn red" href="international-events.html">Read the latest</a></div></div></section>
-<section class="band gatband scband"><div class="wrap"><h2>New: Supreme Court jobs preparation</h2><p class="note">32 posts through ETC, last date 10 December 2026. Free notes, practice MCQs and a mock test for each post: Judicial Assistant (all eleven law subjects), Lower Division Clerk (office procedure), Protocol Assistant (protocol, business communication, security) and Caretaker.</p><div class="btns"><a class="btn red" href="supreme-court.html">Start preparing</a><a class="btn ghost" href="exams/supreme-court-judicial-assistant-2026.html#tentative">Tentative syllabus</a></div></div></section>
-<section class="band gatband"><div class="wrap"><h2>New: LAW-GAT preparation</h2><p class="note">For law graduates: notes on the full HEC syllabus, practice MCQs with legal references, past LAW-GAT questions and a full mock test. Next test: Sunday 20 December 2026.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="exams/hec-law-gat.html">Mock test</a><a class="btn ghost" href="lat.html">LAT (LLB admission)</a></div></div></section>
-<section class="band soft"><div class="wrap"><h2>New: CSS English preparation</h2><p class="note">Study notes for the English Essay and Precis &amp; Composition papers, exercises you can check on the spot, mock papers, and a personal progress report that shows your weak areas. Register free and start.</p><div class="btns"><a class="btn red" href="english.html">Start CSS English</a><a class="btn ghost" href="english/my-progress.html">My English progress</a></div></div></section>
-<section class="band"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
-<div class="grid">{cards}</div></div></section>
-<section class="band soft"><div class="wrap"><h2>Two ways to study</h2><div class="grid">
-<div class="card"><h3>Practice mode</h3><p>Read through the MCQs of a topic. Tap an option and see the correct answer straight away.</p></div>
-<div class="card"><h3>Test mode</h3><p>Pick 10, 25, 50 or 100 random questions, with or without a timer. Get your score and a full answer review.</p></div>
-<div class="card"><h3>Track your progress</h3><p>Make a free account to save every result and see your accuracy by subject.</p></div>
-<div class="card"><h3>Topic-wise analysis</h3><p>After every test, see your score in each topic, weakest first, with links to practise and read the notes.</p></div>
-<a class="card" href="notes.html"><h3>Study notes corner</h3><p>Short, fact-packed notes for every PMS General Knowledge topic, plus Constitutional Law. Read them, then test yourself.</p></a>
+<section class="band soft" id="start"><div class="wrap"><h2>Practise every day</h2>
+<div class="doors">
+<a class="door red" href="revision.html#daily"><span class="ic">🔥</span><b>Daily challenge</b><span>10 PMS GK questions, the same for everyone today. Keep your streak going.</span></a>
+<a class="door" href="revision.html#due"><span class="ic">📌</span><b>My revision</b><span>Questions you got wrong come back after 1, 3, 7 and 14 days, with your saved questions.</span></a>
+<a class="door" href="mcqs.html"><span class="ic">✍️</span><b>Practise MCQs</b><span>Topic by topic, with study notes. Tap an answer to check it.</span></a>
+<a class="door" href="exams.html"><span class="ic">⏱️</span><b>Take a mock test</b><span>Full exam-pattern tests that end with a topic-wise analysis.</span></a>
 </div></div></section>
-<section class="band"><div class="wrap"><h2>Real past papers</h2><p class="note">Questions that actually appeared in PMS General Knowledge papers from 2005 to 2026 and in other PPSC tests. Attempt a full paper and see your subject-wise analysis.</p><div class="btns"><a class="btn red" href="past-papers.html">Open past papers</a></div></div></section>
-<section class="band soft"><div class="wrap"><h2>Law for CSS and PMS</h2><p class="note">Constitutional Law is now live, with chapter notes and MCQs. Criminal, International, Muslim and Mercantile Law are on the way.</p><div class="btns"><a class="btn" href="law.html">Open the law section</a><a class="btn ghost" href="css.html">CSS at a glance</a></div></div></section>
-<section class="band"><div class="wrap"><h2>Exam tabs with mock tests</h2><p class="note">When PPSC or another commission announces a post whose syllabus we cover, it gets its own tab with a full mock test.</p><div class="grid">{exams_teaser}</div><p style="margin-top:16px"><a href="exams.html">All exams and guides</a></p></div></section>
+<section class="band"><div class="wrap"><h2>Prepare for your exam</h2>
+<div class="tiles">
+<a class="tile t-css" href="css-written.html"><b>CSS 2027 written exam</b><span>From 27 January · <span data-countdown="2027-01-27">7-week plan</span></span></a>
+<a class="tile t-eng" href="english.html"><b>CSS English</b><span>Essay and Precis: lessons, exercises, progress report</span></a>
+<a class="tile t-world" href="international-events.html"><b>International Events</b><span>World news for your exam, in plain words</span></a>
+<a class="tile t-past" href="past-papers.html"><b>Past papers</b><span>PMS GK 2005–2026 and CSS papers</span></a>
+<a class="tile t-law" href="law-gat.html"><b>LAW-GAT and LAT</b><span>Law tests by HEC: notes, MCQs and mocks</span></a>
+<a class="tile t-sc" href="supreme-court.html"><b>Supreme Court jobs</b><span>Notes and a mock test for every post</span></a>
+<a class="tile t-hat" href="hat.html"><b>HEC HAT</b><span>Verbal, analytical and quantitative reasoning</span></a>
+<a class="tile t-all" href="exams.html"><b>All exams and jobs ›</b><span>PPSC, FPSC, NTS, ETC and more</span></a>
+</div></div></section>
+<section class="band soft"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
+<div class="grid">{cards}</div></div></section>
 {yt_band()}'''
 write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
       f'Free MCQs with answers and study notes for PPSC, PMS, CSS and FPSC: Current Affairs, Pakistan Affairs, Everyday Science, Computer, Maths, English, Urdu and Islamic Studies.',
@@ -853,7 +939,7 @@ for ex in EXAMS:
         areas += f'<div class="area" id="area-{slugify(aname)}"><h3>{e(aname)} <span class="note" style="font-weight:400">· about {n} questions in the mock</span></h3><div class="chips">{chips}</div>{rel}</div>'
     when = f' Last date to apply: <b>{e(ex["closing"])}</b>.' if ex['closing'] else ''
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
-<span class="badge{"" if ex["closing"] else " ok"}">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
+<span class="badge{"" if ex["closing"] else " ok"}"{close_attr(ex)}>{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Key facts</h2><div class="facts">{facts}</div>{ex["extra"]}
 <p class="note">Source: {e(ex.get("source", "PPSC Advertisement No. 13/2026, published 22 November 2026."))} Always confirm details and apply on the official website, {e(ex.get("site", "ppsc.gop.pk"))}.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
@@ -862,7 +948,7 @@ for ex in EXAMS:
 <section class="band"><div class="wrap"><div class="facts">{facts}</div></div></section>"""
     body += f"""<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/exam-{ex["slug"]}.json" data-title="{e(ex["short"])}: mock test" data-subject="{e(ex["short"])} mock" data-path="exams/{ex["slug"]}.html" data-ur="{1 if ex.get("ur") else 0}"></div></div></section>
 <section class="band" id="syllabus"><div class="wrap"><h2>Syllabus and where to practise</h2><p class="note">{e(ex["note"])} Tap a topic to practise its MCQs or read its notes.</p>{areas}</div></section>
-{wa_band("New jobs and tests like this one are announced every week. Follow the Justuju WhatsApp channel to hear about them first, with links to free practice here.")}
+{wa_band("New jobs and tests like this one are announced every week. Follow the Justujuu WhatsApp channel to hear about them first, with links to free practice here.")}
 {yt_band()}"""
     write(f'exams/{ex["slug"]}.html', page(f'exams/{ex["slug"]}.html', f'{ex["title"]}: Syllabus, MCQs and Mock Test | Justujuu',
           f'{ex["title"]}: syllabus, key facts and a free {ex["full"]}-question mock test with topic-wise analysis, plus MCQs and study notes for every part of the syllabus.', body, 'exams', urdu=bool(ex.get('ur'))))
@@ -930,7 +1016,7 @@ ex = [
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
     f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css-written.html">CSS 2027 written exam: 7-week plan</a><a class="btn" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
-exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justuju on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justujuu on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
 write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
   '<section class="band pagehead"><div class="wrap"><h1>Exams and opportunities</h1><p>Announced posts whose syllabus is covered on this site, each with its own mock test. Below them, short guides to the main competitive exams.</p></div></section>'
@@ -1571,7 +1657,16 @@ write('feedback.html', page('feedback.html', 'Feedback | Justujuu', 'Tell Justuj
 <label class="chk"><input type="checkbox" name="may_publish" value="yes"> You may show my feedback on the site (after approval)</label>
 <div class="btns"><button type="submit" class="btn red">Send feedback</button></div><p class="fbmsg note" role="status"></p></form></div></section>
 <script>document.querySelectorAll('form.fbform').forEach(f=>f.addEventListener('submit',async ev=>{{ev.preventDefault();const m=f.querySelector('.fbmsg'),b=f.querySelector('button[type=submit]');if(!f.message.value.trim()){{m.textContent='Please write your feedback first.';return}}b.disabled=true;m.textContent='Sending…';try{{const r=await fetch('/',{{method:'POST',headers:{{'Content-Type':'application/x-www-form-urlencoded'}},body:new URLSearchParams(new FormData(f)).toString()}});if(!r.ok)throw 0;f.reset();m.textContent='Thank you! Your feedback has been sent. If you allowed it, it may appear here after approval.'}}catch(e){{m.textContent='Sorry, your feedback could not be sent just now. Please try again later.'}}b.disabled=false}}));</script>
+<section class="band" id="report-help"><div class="wrap" style="max-width:820px"><h2>Found a mistake in a question?</h2><p>Every question on Justujuu has a <b>⚑ Report a mistake</b> button under it. Tap it, say what is wrong (a source helps), and send. We check each report against a source and correct the question.</p></div></section>
+<form name="report" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="question"><input name="options"><input name="answer"><input name="page"><input name="topic"><textarea name="problem"></textarea><input name="name"><input name="bot-field"></form>
 {yt_band()}""", 'feedback'))
+
+# ---------- My revision (retention): daily challenge, mistakes bank, saved questions (revise.js) ----------
+write('revision.html', page('revision.html', 'My revision: daily challenge, mistakes and saved questions | Justujuu',
+      'A free daily PMS GK challenge, your saved questions and the questions you got wrong, brought back for revision after 1, 3, 7 and 14 days.',
+      """<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › My revision</p>
+<h1>My revision</h1><p>Three ways to make your practice stick: a daily challenge, a mistakes bank that brings back what you got wrong, and the questions you saved.</p></div></section>
+<section class="band soft"><div class="wrap"><div id="revmount"><p class="note">Loading…</p></div></div></section>""", 'revision'))
 
 
 # ---------- CSS at a glance ----------
@@ -1796,7 +1891,7 @@ gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <section class="band soft" id="plan"><div class="wrap"><h2>Your 5-week plan to 10 January</h2><p class="note">Every day: read the notes for one or two topics (about an hour), then do their MCQs, then a 25-question topic test. Every Sunday: one full 100-MCQ GK mock.</p>{gk_rows}</div></section>
 <section class="band"><div class="wrap prose"><h2>On the day</h2><ul><li>The paper is 100 MCQs. PPSC marks wrong answers negatively (see the advertisement): answer when you can rule out at least two options, and leave blind guesses.</li>
 <li>Go through the paper once answering what you know, then return to the rest.</li><li>Check the date, centre and roll number slip on the <a href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener">PPSC website</a>: the date is tentative.</li></ul></div></section>
-{wa_band("Follow the Justuju WhatsApp channel for PMS updates, the roll number slip notice and daily GK practice.")}
+{wa_band("Follow the Justujuu WhatsApp channel for PMS updates, the roll number slip notice and daily GK practice.")}
 {yt_band()}"""
 write('pms-gk.html', page('pms-gk.html', 'PMS GK Paper 10 January 2027: 5-Week Preparation Plan, MCQs and Mocks | Justujuu',
       'PPSC PMS 2026 General Knowledge paper (Phase I) on 10 January 2027: a free 5-week plan following the GK syllabus (a) to (k), with notes, MCQs, 2026 current affairs, past papers and full mocks.', gk_body, 'pmsgk'))
@@ -1855,7 +1950,7 @@ if MART:
 <div><b>A full mock test</b><span>Questions from all four parts, a score with negative marking, and an analysis that shows your weak parts.</span></div>
 <div><b>Completely free</b><span>No fees and no sign-up needed to practise; works on your phone.</span></div></div></div></section>
 <section class="band soft"><div class="wrap prose"><h2>Negative marking: should you guess?</h2><p>Leave a question blank and you lose nothing; answer it wrongly and you lose part of a mark. So guess only when you can rule out some options. If a wrong answer costs a quarter of a mark, a guess pays off on average once you are more than 20% sure; with a third of a mark, once you are more than 25% sure. PPSC has not yet said how much a wrong answer will cost in this paper, so check the instructions on the day. More in the <a href="pms-mental-ability-guide.html#strategy">study guide</a>.</p></div></section>
-{wa_band("Follow the Justuju WhatsApp channel for PMS updates, Paper II news and new practice material.")}
+{wa_band("Follow the Justujuu WhatsApp channel for PMS updates, Paper II news and new practice material.")}
 {yt_band()}'''
     write('pms-mental-ability.html', page('pms-mental-ability.html', 'PMS Mental Ability and Reasoning Test (Paper II): Free Preparation and Mock Test | Justujuu',
           'Prepare free for PPSC PMS Paper II, the new Mental Ability and Reasoning Test: logical, quantitative, verbal and problem-solving MCQs with explanations, a study guide and a mock test with negative marking.', mart_body, 'exams'))
@@ -1906,7 +2001,7 @@ csw_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <section class="band soft" id="papers"><div class="wrap prose"><h2>Paper by paper</h2><p class="note">The written papers are answered in writing. Use the MCQs to fix the facts, then practise writing them up: a heading, an introduction, facts and figures, and a conclusion.</p>{css_papers}</div></section>
 <section class="band" id="optional"><div class="wrap prose"><h2>Optional subjects (600 marks)</h2><p>Keep about a third of each day for your optional subjects. For Constitutional Law, use the <a href="law.html">Law section</a> (chapters and the leading cases). For every other optional, practise with FPSC’s <a href="{FPSC_PAPERS}" target="_blank" rel="noopener">previous question papers</a> and see the <a href="css-syllabus.html#optional">optional groups</a>.</p></div></section>
 <section class="band soft" id="day"><div class="wrap prose"><h2>On the exam days</h2><ul><li>Each paper is three hours. Spend the first ten minutes choosing questions and planning answers.</li><li>Divide the time by marks, and attempt every required question; an unanswered question scores nothing.</li><li>Write headings, short paragraphs and a conclusion; underline key facts sparingly.</li><li>Check the date sheet, roll number slip and centre on the <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">FPSC website</a>. FPSC’s announcements are the authority.</li></ul></div></section>
-{wa_band("Follow the Justuju WhatsApp channel for CSS updates, the date sheet and roll number notices.")}
+{wa_band("Follow the Justujuu WhatsApp channel for CSS updates, the date sheet and roll number notices.")}
 {yt_band()}"""
 write('css-written.html', page('css-written.html', 'CSS 2027 Written Exam from 27 January: 7-Week Preparation Plan | Justujuu',
       'CSS 2027 written examination starts 27 January 2027: a free 7-week plan for the six compulsory papers (Essay, Precis, General Science, Current Affairs, Pakistan Affairs, Islamic Studies) with notes, practice and FPSC past papers.', csw_body, 'css'))
@@ -1928,7 +2023,7 @@ w_hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a
 {w_secs}
 <section class="band"><div class="wrap"><h2>Practise current affairs</h2><p class="note">Pakistan's 2026 events as MCQs:</p><div class="chips" style="margin-bottom:14px">{''.join(f'<a href="{TOPIC[(CA, t)][1]["path"]}">{e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, []))}</div><div class="btns">{sjl('Current Affairs', 'Current Affairs MCQs')}{sjl('International Organizations', 'International Organizations MCQs')}{sjl('Environment Studies', 'Environment MCQs')}</div>
 <p class="notice" style="margin-top:16px">Summaries are written by Justujuu in our own words from international and Pakistani news reports, which are listed on each page. News changes quickly: check the date on each item.</p></div></section>
-{wa_band("Follow the Justuju WhatsApp channel for world news updates, new jobs and exam announcements.")}
+{wa_band("Follow the Justujuu WhatsApp channel for world news updates, new jobs and exam announcements.")}
 {yt_band()}"""
 w_hub = w_hub.replace('<a href="mcqs/', '<a class="btn ghost" href="mcqs/')
 write('international-events.html', page('international-events.html', 'International Events: World News Explained for CSS and PMS | Justujuu',
@@ -1946,16 +2041,16 @@ for it in WORLD['items']:
 <h3>Sources</h3><ul class="wsrc">{"".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(n)}</a></li>' for n, u in it["sources"])}</ul>
 <p class="note">Written by Justujuu in our own words from the reports above.</p></div></section>
 <section class="band soft"><div class="wrap"><h2>More international events</h2><div class="grid">{"".join(w_card(x, "../") for x in others[:6])}</div><div class="btns" style="margin-top:14px"><a class="btn" href="../international-events.html">All international events</a></div></div></section>
-{wa_band("Follow the Justuju WhatsApp channel for world news updates, new jobs and exam announcements.")}
+{wa_band("Follow the Justujuu WhatsApp channel for world news updates, new jobs and exam announcements.")}
 {yt_band()}"""
     write(f'world/{it["slug"]}.html', page(f'world/{it["slug"]}.html', f'{it["title"]}: Latest News and Summary | Justujuu International Events', it['summary'][:155], body, 'world'))
 
 # ---------- about, privacy, 404 ----------
-write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the free MCQ practice website of the JUSTUJU YouTube channel.',
-  f'''<section class="band pagehead"><div class="wrap"><h1>About Justujuu</h1><p><span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif">جستجو</span> means "the search" or "the quest". It is the companion website of the JUSTUJU YouTube channel.</p></div></section>
+write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the free MCQ practice website of the Justujuu YouTube channel.',
+  f'''<section class="band pagehead"><div class="wrap"><h1>About Justujuu</h1><p><span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif">جستجو</span> means "the search" or "the quest". It is the companion website of the Justujuu YouTube channel.</p></div></section>
 <section class="band"><div class="wrap prose"><h2>Our mission: a completely free educational and professional resource</h2><p>Good preparation should not depend on money. Every MCQ, study note, mock test and video on Justujuu and our YouTube channel is free, and always will be.</p><h2>What we do</h2><p>Justujuu gives students preparing for CSS, PMS, PPSC, FPSC and other competitive exams a free place to practise. Every MCQ has its answer, every topic can be taken as a timed test, and students with a free account can save their results and track their progress.</p>
 <h2>What's coming</h2><p>We will keep adding more MCQs, exam guides, job and scholarship updates, e-magazines and e-books.</p>
-<h2>Contact</h2><p>For questions, suggestions or to report a wrong answer, message us through our YouTube channel.</p><a class="btn red" href="{YT}" target="_blank" rel="noopener">JUSTUJU on YouTube</a></div></section>''', 'about'))
+<h2>Contact</h2><p>For questions, suggestions or to report a wrong answer, message us through our YouTube channel.</p><a class="btn red" href="{YT}" target="_blank" rel="noopener">Justujuu on YouTube</a></div></section>''', 'about'))
 write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Justujuu handles your account and test data.',
   f'''<section class="band pagehead"><div class="wrap"><h1>Privacy policy</h1><p>Last updated: December {YEAR}</p></div></section>
 <section class="band"><div class="wrap prose">
@@ -1971,6 +2066,7 @@ write('404.html', page('404.html', 'Page not found | Justujuu', 'Page not found.
 # ---------- assets ----------
 shutil.copy(os.path.join(SRC, 'style.css'), os.path.join(PUB, 'assets', 'style.css'))
 shutil.copy(os.path.join(SRC, 'app.js'), os.path.join(PUB, 'assets', 'app.js'))
+shutil.copy(os.path.join(SRC, 'revise.js'), os.path.join(PUB, 'assets', 'revise.js'))
 if os.path.exists(os.path.join(SRC, 'english.js')): shutil.copy(os.path.join(SRC, 'english.js'), os.path.join(PUB, 'assets', 'english.js'))
 if os.path.isdir(os.path.join(SRC, 'img')): shutil.copytree(os.path.join(SRC, 'img'), os.path.join(PUB, 'assets', 'img'))
 if os.path.isdir(os.path.join(SRC, 'files')): shutil.copytree(os.path.join(SRC, 'files'), os.path.join(PUB, 'assets', 'files'))
