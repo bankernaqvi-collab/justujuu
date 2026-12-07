@@ -51,6 +51,14 @@
   {
    "match": "What were the scheduled dates of COP31?",
    "q": "What were the dates of COP31?"
+  },
+  {
+   "match": "The Indo-Soviet Treaty of Peace, Friendship and Cooperation was signed in (which place)?",
+   "q": "The Indo-Soviet Treaty of Peace, Friendship and Cooperation was signed in:"
+  },
+  {
+   "match": "The EU–Pakistan third-generation Cooperation Agreement was signed in:",
+   "q": "The EU–Pakistan third-generation Cooperation Agreement (signed in 2001) came into force in:"
   }
  ],
  "drop": [],
