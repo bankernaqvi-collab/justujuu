@@ -184,6 +184,8 @@ def run(data, past):
     for m in set(edits) | drops:
         if m not in used: print('AUDIT WARNING: fix matched nothing:', m[:90])
 
+    bx = os.path.join(HERE, '..', 'data', 'explanations.json')
+    BX = json.load(open(bx, encoding='utf-8')) if os.path.exists(bx) else {}
     for s in data:
         qs = [q for t in s['topics'] for q in t['qs'] if isinstance(q, dict)]
         for q in qs: grammar(q)
@@ -215,6 +217,8 @@ def run(data, past):
         for t in s['topics']:
             for q in t['qs']:
                 if not isinstance(q, dict): continue
+                x = BX.get(f"{q['q']}|{q['o'][q['a']]}")
+                if x and not q.get('ex'): q['ex'] = x; STAT['explanations: written for bank questions'] += 1
                 explain(q); reference(q); level(q, s['name'])
     px = os.path.join(HERE, '..', 'data', 'past_explanations.json')
     PX = json.load(open(px, encoding='utf-8')) if os.path.exists(px) else {}
