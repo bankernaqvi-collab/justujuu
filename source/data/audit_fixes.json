@@ -73,6 +73,19 @@
    "match": "As of 27 November 2026, where was the December 2026 UN Water Conference scheduled?",
    "q": "The 2026 UN Water Conference (8–10 December 2026), co-hosted by the UAE and Senegal, is held in:",
    "ex": "The UAE and Senegal co-host the 2026 UN Water Conference in Abu Dhabi from 8 to 10 December 2026, the second such conference after New York in 2023."
+  },
+  {
+   "match": "\"Living Indus\", named a UN World Restoration Flagship in 2022, aims to:",
+   "q": "\"Living Indus\", launched in 2022 and named a UN World Restoration Flagship in 2024, aims to:",
+   "o": [
+    "Build ten new dams",
+    "Export Indus water to China",
+    "Restore the ecological health of the Indus basin",
+    "Divert the Indus to Balochistan"
+   ],
+   "a": 2,
+   "ex": "Living Indus was launched by Pakistan in 2022 to restore the ecological health of the Indus basin; in February 2024 the UN named it one of its World Restoration Flagships.",
+   "ref": "UNEP, World Restoration Flagships announcement, 13 February 2024"
   }
  ],
  "drop": [],
