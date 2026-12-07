@@ -5,6 +5,16 @@ import json, re, sys, os, shutil, html, random, itertools
 
 SRC_JSON, NOTES_JSON, SRC, OUT = sys.argv[1:5]
 PAST = json.load(open(sys.argv[5], encoding='utf-8')) if len(sys.argv) > 5 else []
+# Justujuu additions to the past-paper archive (past_extra.py): our wording and options, answers checked
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+if PAST:
+    import past_extra, hashlib
+    _seen = {(q['src'], q['q']) for _s in PAST for q in _s['qs']}
+    for _sn, _src, _q, _r, *_w in past_extra.PAST_EXTRA:
+        _sj = next(x for x in PAST if x['name'] == _sn)
+        if (_src, _q) in _seen: continue
+        _o = [_r] + _w; random.Random(hashlib.md5(_q.encode()).hexdigest()).shuffle(_o)
+        _sj['qs'].append({'n': len(_sj['qs']) + 1, 'q': _q, 'o': _o, 'a': _o.index(_r), 'src': _src})
 BOOKS = json.load(open(sys.argv[6], encoding='utf-8')) if len(sys.argv) > 6 else []
 for b in BOOKS:
     b['path'] = f'notes/{b["slug"]}.html'
