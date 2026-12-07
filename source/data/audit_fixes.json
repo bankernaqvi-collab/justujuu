@@ -68,6 +68,11 @@
    "a": 0,
    "ex": "NPR reported that the campaign was defined by frustration with the high cost of living and perceived public corruption; Democrats went on to win both the House and the Senate on 3 November 2026.",
    "ref": "NPR, 'Democrats win full control of Congress', 4 November 2026"
+  },
+  {
+   "match": "The 2026 UN Water Conference (8–10 December 2026), co-hosted by the UAE and Senegal, was held in:",
+   "q": "The 2026 UN Water Conference (8–10 December 2026), co-hosted by the UAE and Senegal, is held in:",
+   "ex": "The UAE and Senegal co-host the 2026 UN Water Conference in Abu Dhabi from 8 to 10 December 2026, the second such conference after New York in 2023."
   }
  ],
  "drop": [],
