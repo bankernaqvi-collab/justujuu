@@ -23,17 +23,18 @@ e = lambda s: html.escape(str(s), quote=True)
 
 data = json.load(open(SRC_JSON, encoding='utf-8'))
 NOTES = json.load(open(NOTES_JSON, encoding='utf-8'))
-# Owner's Dec 2026 banks (parse_gk2026.py): Geography topics + Pakistan Current Affairs 2026 topics (fact-checked), no notes pages
 GK26 = os.path.join(os.path.dirname(SRC_JSON), 'gk2026.json')
 GK26_TOPICS = {}
-if os.path.exists(GK26):
-    for _sn, _tps in json.load(open(GK26, encoding='utf-8')).items():
+# gk2026.json: owner's Dec 2026 banks (parse_gk2026.py); gk_extra.json: Justujuu-written gap topics from the PMS GK audit (make_gk_extra.py)
+for _f in (GK26, os.path.join(os.path.dirname(SRC_JSON), 'gk_extra.json')):
+    if not os.path.exists(_f): continue
+    for _sn, _tps in json.load(open(_f, encoding='utf-8')).items():
         _sj = next(x for x in data if x['name'] == _sn)
         _new = [{'name': t['name'], 'qs': t['qs'], 'xl': True, **({'notice': t['notice']} if t.get('notice') else {})} for t in _tps]
         for t in _tps:
             if t.get('notes'): NOTES[f"{_sn}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
         _sj['topics'] = (_new + _sj['topics']) if _sn == 'Current Affairs' else (_sj['topics'] + _new)
-        GK26_TOPICS[_sn] = [t['name'] for t in _tps]
+        GK26_TOPICS.setdefault(_sn, []).extend(t['name'] for t in _tps)
 
 # ---------- LAW-GAT (HEC Law Graduate Assessment Test) ----------
 GAT = json.load(open(sys.argv[8], encoding='utf-8')) if len(sys.argv) > 8 else None
@@ -188,6 +189,16 @@ def area_labels(ex, area):
                 if area[0].startswith(pre): return labs
     return []
 TOPIC = {(s['name'], t['name']): (s, t) for s in data for t in s['topics']}
+# real past-paper questions join the bank (labels in BL.PAST_LABELS); each question shows its paper, e.g. [PMS GK 2016]
+PAST_SUBJ = 'Past PPSC papers'
+for _ps in PAST:
+    _labs = BL.PAST_LABELS.get(_ps['name'], [])
+    if not _labs: print(f'WARNING: past-paper subject without labels: {_ps["name"]}'); continue
+    _slug = slugify(_ps['name'])
+    _t = {'name': f'Past PPSC papers: {_ps["name"]}', 'slug': 'past-' + _slug, 'path': f'past-papers/{_slug}.html', 'npath': '', 'note': None, 'labels': _labs,
+          'qs': [{'q': f'{q["q"]} [{q["src"]}]', 'o': q['o'], 'a': q['a']} for q in _ps['qs']]}
+    TOPIC[(PAST_SUBJ, _ps['name'])] = ({'name': PAST_SUBJ}, _t)
+    for l in _labs: LBL[l].append((PAST_SUBJ, _ps['name']))
 TOTAL = sum(s['count'] for s in data)
 NTOP = sum(len(s['topics']) for s in data)
 fmt = lambda n: f'{n:,}'
@@ -334,11 +345,16 @@ EXAMS = [
             ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Paper I: objective (MCQs), 100 marks'), ('GK paper date', 'Phase I: Sunday 10 January 2027 (tentative)'), ('Phase II', 'Remaining papers only for candidates who pass GK'), ('Applications', 'Closed on 30 November 2026')],
   'source': 'PPSC Advertisement No. 12/2026 (8 November 2026) and PPSC public notice of 4 December 2026 (two phases; GK paper tentatively on 10 January 2027).',
   'extra': '<p><a class="btn red" href="../pms-gk.html">PMS GK 5-week plan to 10 January</a> <a class="btn ghost" href="../pms-syllabus.html">See the full PMS syllabus (all 11 papers)</a></p>', 'full': 100, 'mins': 100,
-  'areas': [], 'note': 'The mock spreads 100 questions across the sections in proportion to their number of topics. It is for practice; check the current paper pattern on the PPSC website.'},
+  'areas': [], 'note': 'PPSC gives no marks for each section, so the mock follows the mix of recent PMS GK papers: General (section h, with world geography, books, history, days and firsts) is the largest part, then current and Pakistan affairs, sciences, English and the rest. Real questions from past PPSC papers are mixed in, marked with their paper. It is for practice; check the current paper pattern on the PPSC website.'},
 ]
 pms_secs = ['Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Environment Studies', 'Food Sciences', CS, 'Basic Mathematics', 'General', 'English', 'Urdu', 'Islamic Studies']
 counts = [len(docs(x)) for x in pms_secs]; tot = sum(counts)
 alloc = [max(2, round(100 * c / tot)) for c in counts]; alloc[0] += 100 - sum(alloc)
+# Section weights for the GK mock: PPSC gives none for the eleven sections, so we follow the mix of recent PMS GK papers
+# (general knowledge and geography about 40%, science about 20%, current and Pakistan affairs about 20%, English and Urdu about 10%).
+PMS_GK_WEIGHTS = [20, 8, 8, 6, 4, 6, 6, 26, 8, 4, 4]
+assert len(PMS_GK_WEIGHTS) == len(pms_secs) and sum(PMS_GK_WEIGHTS) == 100
+alloc = PMS_GK_WEIGHTS
 EXAMS[2]['areas'] = [(f"({'abcdefghijk'[i]}) {n if n != CS else 'Computer Science and IT'}", alloc[i], [(n, t) for t in docs(n)]) for i, n in enumerate(pms_secs)]
 _G26 = GK26_TOPICS.get('Geography', [])
 _EXTRA = {0: [(CA, t) for t in GK26_TOPICS.get('Current Affairs', [])] + [('International Organizations', t['name']) for t in next(x for x in data if x['name'] == 'International Organizations')['topics']],
@@ -384,9 +400,11 @@ EXAMS += [
   'facts': PMS_FACTS[:2] + [('Paper', 'Paper V, 100 marks, written (essay, precis, comprehension, grammar, translation)')] + PMS_FACTS[2:], 'source': PMS_SRC,
   'extra': PMS_SYL_LINK + '<h3>Study notes</h3><p>The Urdu notes, <span lang="ur">اردو زبان و ادب: فہم اور اظہار</span>, cover grammar, correct usage, idioms and proverbs, literary history, prose and poetry, letters, essays and précis.</p><p><a class="btn" href="../notes/urdu-zaban-o-adab.html">Read the Urdu notes</a></p>',
   'full': 100, 'mins': 100,
-  'areas': [('Grammar, correct usage, idioms, proverbs and literature', 60, [('Urdu', 'Correct Usage, Grammar, Idioms, Proverbs and Literature')]),
-            ('Mixed Urdu', 40, [('Urdu', 'Mixed Urdu')])],
-  'note': 'Paper V is a written paper. This practice test checks the grammar, correct usage, idioms and proverbs you need for it; prepare the essay, précis, comprehension and translation from the Urdu notes.'},
+  'areas': [('Grammar, correct usage, idioms and proverbs', 45, [('Urdu', 'Correct Usage, Grammar, Idioms, Proverbs and Literature')]),
+            ('Literary genres and figures of speech', 20, [('Urdu', 'Urdu Literary Genres and Figures of Speech')] if ('Urdu', 'Urdu Literary Genres and Figures of Speech') in TOPIC else []),
+            ('Writers, their titles and works', 20, [('Urdu', 'Urdu Literature: Writers, Titles and Works')] if ('Urdu', 'Urdu Literature: Writers, Titles and Works') in TOPIC else []),
+            ('Mixed Urdu', 15, [('Urdu', 'Mixed Urdu')])],
+  'note': 'Paper V is a written paper. This practice test checks the grammar, correct usage, idioms, proverbs, literary terms and writers you need for it, with real Urdu questions from past PPSC papers mixed in; prepare the essay, précis, comprehension and translation from the Urdu notes.'},
 ]
 rnd = random.Random(11)
 # HEC LAW-GAT: mock follows the HEC syllabus distribution of 100 MCQs
@@ -1736,10 +1754,10 @@ GKWEEKS = [
   'Current affairs is the longest section of PPSC’s GK outline. Read the notes for each topic, then do the 2026 events and the world issues.'),
  ('Week 2', '12 to 18 December', '(b) to (e) Sciences and environment', [sjl('Physical Sciences'), sjl('Biological Sciences'), sjl('Environment Studies'), sjl('Food Sciences')] + [f'<a href="{TOPIC[("Geography", t)][1]["path"]}">{e(t)}</a>' for t in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds') if ("Geography", t) in TOPIC],
   'Universe, natural hazards, energy, the human body, diseases, pollution, climate change, nutrition and food safety.'),
- ('Week 3', '19 to 25 December', '(f) Computer, (g) Basic Maths, (h) General', [sjl('Computer Science and Information Technology', 'Computer and IT'), sjl('Basic Mathematics'), sjl('General'), sjl('Geography', 'World and Pakistan geography')],
-  'MS Office and IT terms; arithmetic, percentages, ratios and averages (practise with a timer); inventions, scientists and units; sports and Nobel Prizes.'),
- ('Week 4', '26 December to 1 January', '(i) English, (j) Urdu, (k) Islamic Studies', [sjl('English'), sjl('Urdu'), sjl('Islamic Studies')],
-  'Grammar, idioms, synonyms and antonyms; Urdu usage, idioms and proverbs; the Quran, Hadith, Seerah and Islamic history.'),
+ ('Week 3', '19 to 25 December', '(f) Computer, (g) Basic Maths, (h) General', [sjl('Computer Science and Information Technology', 'Computer and IT'), sjl('Basic Mathematics'), sjl('General'), sjl('Geography', 'World and Pakistan geography')] + [f'<a href="{TOPIC[("General", t)][1]["path"]}">{e(t)}</a>' for t in ('Books and Authors', 'World History: Events and Dates', 'International Days and Observances', 'Countries: Parliaments, Agencies, Residences and Currencies') if ('General', t) in TOPIC],
+  'MS Office and IT terms; arithmetic, percentages, ratios and averages (practise with a timer). Section (h) is the biggest part of recent papers: inventions, scientists and units; books and authors; world history and famous people; international days; parliaments, currencies and agencies; former names and disputes; sports and Nobel Prizes.'),
+ ('Week 4', '26 December to 1 January', '(i) English, (j) Urdu, (k) Islamic Studies', [sjl('English'), sjl('Urdu'), sjl('Islamic Studies')] + [f'<a href="{TOPIC[(sn, t)][1]["path"]}">{e(t)}</a>' for sn, t in (('English', 'Foreign Words and Phrases'), ('Urdu', 'Urdu Literary Genres and Figures of Speech'), ('Urdu', 'Urdu Literature: Writers, Titles and Works')) if (sn, t) in TOPIC],
+  'Grammar, idioms, synonyms, antonyms and foreign phrases; Urdu usage, idioms, proverbs, literary terms (تلمیح، کنایہ، مسدس) and writers with their works; the Quran, Hadith, Seerah and Islamic history.'),
  ('Week 5', '2 to 9 January', 'Past papers and full mocks', ['<a href="past-papers.html#pms">PMS GK past papers 2005 to 2026</a>', '<a href="exams/ppsc-pms-general-knowledge.html">Full 100-MCQ GK mock</a>', '<a href="notes.html">Study notes for revision</a>'],
   'Attempt a full mock every other day under time. Read the section-wise analysis after each one and revise your two weakest sections from the notes. Keep 9 January light.'),
 ]

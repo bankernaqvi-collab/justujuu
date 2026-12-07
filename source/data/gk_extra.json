@@ -1,0 +1,8634 @@
+{
+"General": [
+{
+"name": "Books and Authors",
+"qs": [
+{
+"q": "Who wrote \"Nineteen Eighty-Four\"?",
+"o": [
+"George Orwell",
+"Homer",
+"Niccolò Machiavelli",
+"Larry Collins and Dominique Lapierre"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Animal Farm\"?",
+"o": [
+"Choudhry Khaliquzzaman",
+"Larry Collins and Dominique Lapierre",
+"George Orwell",
+"Harriet Beecher Stowe"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"A Tale of Two Cities\"?",
+"o": [
+"Ayub Khan",
+"Victor Hugo",
+"Leo Tolstoy",
+"Charles Dickens"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Oliver Twist\"?",
+"o": [
+"Charles Dickens",
+"William Shakespeare",
+"Ernest Hemingway",
+"Arundhati Roy"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Pride and Prejudice\"?",
+"o": [
+"Firdausi",
+"Leo Tolstoy",
+"Dante Alighieri",
+"Jane Austen"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"War and Peace\"?",
+"o": [
+"Karl Marx",
+"Napoleon Hill",
+"Al-Biruni",
+"Leo Tolstoy"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Crime and Punishment\"?",
+"o": [
+"Jane Austen",
+"Harriet Beecher Stowe",
+"Fyodor Dostoevsky",
+"Thomas More"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"Hamlet\"?",
+"o": [
+"Adolf Hitler",
+"George Orwell",
+"Jawaharlal Nehru",
+"William Shakespeare"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Paradise Lost\"?",
+"o": [
+"Ayub Khan",
+"Charles Darwin",
+"John Milton",
+"Chaudhri Muhammad Ali"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"The Divine Comedy\"?",
+"o": [
+"Khaled Hosseini",
+"Dante Alighieri",
+"Gunnar Myrdal",
+"Geoffrey Chaucer"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"Don Quixote\"?",
+"o": [
+"Rabindranath Tagore",
+"Allama Muhammad Iqbal",
+"Miguel de Cervantes",
+"Saadi Shirazi"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"Les Misérables\"?",
+"o": [
+"Thomas Hobbes",
+"Victor Hugo",
+"Al-Biruni",
+"Charles Dickens"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"The Prince\"?",
+"o": [
+"Niccolò Machiavelli",
+"Ayub Khan",
+"Arundhati Roy",
+"Victor Hugo"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Das Kapital\"?",
+"o": [
+"Ernest Hemingway",
+"Karl Marx",
+"Homer",
+"Bapsi Sidhwa"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"The Wealth of Nations\"?",
+"o": [
+"Stephen Hawking",
+"Thomas Hobbes",
+"Khaled Hosseini",
+"Adam Smith"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"The Republic\"?",
+"o": [
+"Gabriel García Márquez",
+"Charles Dickens",
+"Johann Wolfgang von Goethe",
+"Plato"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Leviathan\"?",
+"o": [
+"Daniel Defoe",
+"Jawaharlal Nehru",
+"Jane Austen",
+"Thomas Hobbes"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"The Social Contract\"?",
+"o": [
+"Adolf Hitler",
+"Jean-Jacques Rousseau",
+"Benazir Bhutto",
+"Nelson Mandela"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"On the Origin of Species\"?",
+"o": [
+"George Orwell",
+"Charles Darwin",
+"Franz Kafka",
+"Larry Collins and Dominique Lapierre"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"A Brief History of Time\"?",
+"o": [
+"Stephen Hawking",
+"Jean-Jacques Rousseau",
+"Rabindranath Tagore",
+"Adolf Hitler"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"The Old Man and the Sea\"?",
+"o": [
+"Ahmed Ali",
+"Mohsin Hamid",
+"Rabindranath Tagore",
+"Ernest Hemingway"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Gitanjali\"?",
+"o": [
+"Rabindranath Tagore",
+"Chaudhri Muhammad Ali",
+"Charles Darwin",
+"Saadi Shirazi"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"The Discovery of India\"?",
+"o": [
+"Gunnar Myrdal",
+"Jalaluddin Rumi",
+"Anwar Sadat",
+"Jawaharlal Nehru"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Long Walk to Freedom\"?",
+"o": [
+"Adolf Hitler",
+"Kautilya (Chanakya)",
+"Miguel de Cervantes",
+"Nelson Mandela"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"In the Line of Fire\"?",
+"o": [
+"Kahlil Gibran",
+"Khaled Hosseini",
+"Ibn Khaldun",
+"Pervez Musharraf"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Friends Not Masters\"?",
+"o": [
+"Ayub Khan",
+"Johann Wolfgang von Goethe",
+"Daniel Defoe",
+"William Shakespeare"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Daughter of the East\"?",
+"o": [
+"Napoleon Hill",
+"Gunnar Myrdal",
+"Benazir Bhutto",
+"Khaled Hosseini"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"The Myth of Independence\"?",
+"o": [
+"Bapsi Sidhwa",
+"Zulfikar Ali Bhutto",
+"Fyodor Dostoevsky",
+"Adolf Hitler"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"The Reconstruction of Religious Thought in Islam\"?",
+"o": [
+"Thomas More",
+"Harriet Beecher Stowe",
+"Kautilya (Chanakya)",
+"Allama Muhammad Iqbal"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Jinnah of Pakistan\"?",
+"o": [
+"Stanley Wolpert",
+"Jean-Jacques Rousseau",
+"Adam Smith",
+"Daniel Defoe"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Pathway to Pakistan\"?",
+"o": [
+"Zulfikar Ali Bhutto",
+"Gunnar Myrdal",
+"Salman Rushdie",
+"Choudhry Khaliquzzaman"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"The Emergence of Pakistan\"?",
+"o": [
+"Chaudhri Muhammad Ali",
+"Victor Hugo",
+"Mahatma Gandhi",
+"George Orwell"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Muqaddimah\"?",
+"o": [
+"Zulfikar Ali Bhutto",
+"Chinua Achebe",
+"Victor Hugo",
+"Ibn Khaldun"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Kitab al-Hind\"?",
+"o": [
+"Larry Collins and Dominique Lapierre",
+"Samuel P. Huntington",
+"Firdausi",
+"Al-Biruni"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Shahnameh\"?",
+"o": [
+"Firdausi",
+"Stanley Wolpert",
+"Miguel de Cervantes",
+"Karl Marx"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Gulistan\"?",
+"o": [
+"Jonathan Swift",
+"Ibn Khaldun",
+"Saadi Shirazi",
+"Daniel Defoe"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"Masnavi\"?",
+"o": [
+"Gabriel García Márquez",
+"Jalaluddin Rumi",
+"Jonathan Swift",
+"Geoffrey Chaucer"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"The Prophet\"?",
+"o": [
+"Ahmed Ali",
+"Khaled Hosseini",
+"Chinua Achebe",
+"Kahlil Gibran"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"A Promised Land\"?",
+"o": [
+"John Milton",
+"Samuel P. Huntington",
+"Chinua Achebe",
+"Barack Obama"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Think and Grow Rich\"?",
+"o": [
+"Napoleon Hill",
+"Gabriel García Márquez",
+"Arundhati Roy",
+"Pervez Musharraf"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"The Alchemist\"?",
+"o": [
+"Paulo Coelho",
+"Adolf Hitler",
+"Samuel P. Huntington",
+"Larry Collins and Dominique Lapierre"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Midnight’s Children\"?",
+"o": [
+"Salman Rushdie",
+"Mohsin Hamid",
+"Firdausi",
+"Gabriel García Márquez"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"The God of Small Things\"?",
+"o": [
+"Saadi Shirazi",
+"Jalaluddin Rumi",
+"Allama Muhammad Iqbal",
+"Arundhati Roy"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"The Kite Runner\"?",
+"o": [
+"Paulo Coelho",
+"William Shakespeare",
+"Khaled Hosseini",
+"Bapsi Sidhwa"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"The Reluctant Fundamentalist\"?",
+"o": [
+"Choudhry Khaliquzzaman",
+"Pervez Musharraf",
+"Mohsin Hamid",
+"Anwar Sadat"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"Ice-Candy-Man\"?",
+"o": [
+"Bapsi Sidhwa",
+"Rabindranath Tagore",
+"John Milton",
+"Stephen Hawking"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Twilight in Delhi\"?",
+"o": [
+"Thomas More",
+"Ahmed Ali",
+"Al-Biruni",
+"Khaled Hosseini"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"The Clash of Civilizations\"?",
+"o": [
+"Firdausi",
+"Jawaharlal Nehru",
+"Thomas Hobbes",
+"Samuel P. Huntington"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"The End of History and the Last Man\"?",
+"o": [
+"Karl Marx",
+"Arundhati Roy",
+"Francis Fukuyama",
+"Mohsin Hamid"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"Asian Drama\"?",
+"o": [
+"Nelson Mandela",
+"Gabriel García Márquez",
+"Ayub Khan",
+"Gunnar Myrdal"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Utopia\"?",
+"o": [
+"Barack Obama",
+"Arundhati Roy",
+"Thomas More",
+"Chaudhri Muhammad Ali"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"The Canterbury Tales\"?",
+"o": [
+"Charles Dickens",
+"Geoffrey Chaucer",
+"Al-Biruni",
+"Ayub Khan"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"Gulliver’s Travels\"?",
+"o": [
+"Johann Wolfgang von Goethe",
+"Nelson Mandela",
+"Jonathan Swift",
+"Mohsin Hamid"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"Robinson Crusoe\"?",
+"o": [
+"Sun Tzu",
+"Geoffrey Chaucer",
+"Daniel Defoe",
+"Bapsi Sidhwa"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"Faust\"?",
+"o": [
+"Karl Marx",
+"Mohsin Hamid",
+"Johann Wolfgang von Goethe",
+"Charles Dickens"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"The Art of War\"?",
+"o": [
+"Thomas Hobbes",
+"Firdausi",
+"Paulo Coelho",
+"Sun Tzu"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Uncle Tom’s Cabin\"?",
+"o": [
+"Paulo Coelho",
+"Ayub Khan",
+"Jane Austen",
+"Harriet Beecher Stowe"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Things Fall Apart\"?",
+"o": [
+"Khaled Hosseini",
+"Chinua Achebe",
+"Karl Marx",
+"Mohsin Hamid"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"One Hundred Years of Solitude\"?",
+"o": [
+"Plato",
+"Gabriel García Márquez",
+"Geoffrey Chaucer",
+"Homer"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"My Experiments with Truth\"?",
+"o": [
+"Mahatma Gandhi",
+"Daniel Defoe",
+"Plato",
+"Ahmed Ali"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"In Search of Identity\"?",
+"o": [
+"Adam Smith",
+"Anwar Sadat",
+"Karl Marx",
+"Barack Obama"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"The Metamorphosis\"?",
+"o": [
+"Charles Dickens",
+"Leo Tolstoy",
+"Jane Austen",
+"Franz Kafka"
+],
+"a": 3
+},
+{
+"q": "Who wrote \"Arthashastra\"?",
+"o": [
+"Franz Kafka",
+"Kautilya (Chanakya)",
+"Francis Fukuyama",
+"Napoleon Hill"
+],
+"a": 1
+},
+{
+"q": "Who wrote \"The Iliad\"?",
+"o": [
+"Mohsin Hamid",
+"Ibn Khaldun",
+"Homer",
+"Bapsi Sidhwa"
+],
+"a": 2
+},
+{
+"q": "Who wrote \"Mein Kampf\"?",
+"o": [
+"Adolf Hitler",
+"Zulfikar Ali Bhutto",
+"Firdausi",
+"Jonathan Swift"
+],
+"a": 0
+},
+{
+"q": "Who wrote \"Freedom at Midnight\"?",
+"o": [
+"Jean-Jacques Rousseau",
+"Homer",
+"Larry Collins and Dominique Lapierre",
+"Charles Dickens"
+],
+"a": 2
+},
+{
+"q": "Which fictional detective or character was created by Arthur Conan Doyle?",
+"o": [
+"Sherlock Holmes",
+"Robinson Crusoe",
+"James Bond",
+"Don Quixote"
+],
+"a": 0
+},
+{
+"q": "Which fictional detective or character was created by Agatha Christie?",
+"o": [
+"Robinson Crusoe",
+"Don Quixote",
+"Harry Potter",
+"Hercule Poirot"
+],
+"a": 3
+},
+{
+"q": "Which fictional detective or character was created by J. K. Rowling?",
+"o": [
+"Harry Potter",
+"Robinson Crusoe",
+"Sherlock Holmes",
+"Don Quixote"
+],
+"a": 0
+},
+{
+"q": "Which fictional detective or character was created by Miguel de Cervantes?",
+"o": [
+"Don Quixote",
+"Harry Potter",
+"Sherlock Holmes",
+"Hercule Poirot"
+],
+"a": 0
+},
+{
+"q": "Which fictional detective or character was created by Daniel Defoe?",
+"o": [
+"Hercule Poirot",
+"Sherlock Holmes",
+"Robinson Crusoe",
+"James Bond"
+],
+"a": 2
+},
+{
+"q": "Which fictional detective or character was created by Ian Fleming?",
+"o": [
+"Harry Potter",
+"James Bond",
+"Sherlock Holmes",
+"Hercule Poirot"
+],
+"a": 1
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Nineteen Eighty-Four</td><td><b>George Orwell</b></td></tr><tr><td>Animal Farm</td><td><b>George Orwell</b></td></tr><tr><td>A Tale of Two Cities</td><td><b>Charles Dickens</b></td></tr><tr><td>Oliver Twist</td><td><b>Charles Dickens</b></td></tr><tr><td>Pride and Prejudice</td><td><b>Jane Austen</b></td></tr><tr><td>War and Peace</td><td><b>Leo Tolstoy</b></td></tr><tr><td>Crime and Punishment</td><td><b>Fyodor Dostoevsky</b></td></tr><tr><td>Hamlet</td><td><b>William Shakespeare</b></td></tr><tr><td>Paradise Lost</td><td><b>John Milton</b></td></tr><tr><td>The Divine Comedy</td><td><b>Dante Alighieri</b></td></tr><tr><td>Don Quixote</td><td><b>Miguel de Cervantes</b></td></tr><tr><td>Les Misérables</td><td><b>Victor Hugo</b></td></tr><tr><td>The Prince</td><td><b>Niccolò Machiavelli</b></td></tr><tr><td>Das Kapital</td><td><b>Karl Marx</b></td></tr><tr><td>The Wealth of Nations</td><td><b>Adam Smith</b></td></tr><tr><td>The Republic</td><td><b>Plato</b></td></tr><tr><td>Leviathan</td><td><b>Thomas Hobbes</b></td></tr><tr><td>The Social Contract</td><td><b>Jean-Jacques Rousseau</b></td></tr><tr><td>On the Origin of Species</td><td><b>Charles Darwin</b></td></tr><tr><td>A Brief History of Time</td><td><b>Stephen Hawking</b></td></tr><tr><td>The Old Man and the Sea</td><td><b>Ernest Hemingway</b></td></tr><tr><td>Gitanjali</td><td><b>Rabindranath Tagore</b></td></tr><tr><td>The Discovery of India</td><td><b>Jawaharlal Nehru</b></td></tr><tr><td>Long Walk to Freedom</td><td><b>Nelson Mandela</b></td></tr><tr><td>In the Line of Fire</td><td><b>Pervez Musharraf</b></td></tr><tr><td>Friends Not Masters</td><td><b>Ayub Khan</b></td></tr><tr><td>Daughter of the East</td><td><b>Benazir Bhutto</b></td></tr><tr><td>The Myth of Independence</td><td><b>Zulfikar Ali Bhutto</b></td></tr><tr><td>The Reconstruction of Religious Thought in Islam</td><td><b>Allama Muhammad Iqbal</b></td></tr><tr><td>Jinnah of Pakistan</td><td><b>Stanley Wolpert</b></td></tr><tr><td>Pathway to Pakistan</td><td><b>Choudhry Khaliquzzaman</b></td></tr><tr><td>The Emergence of Pakistan</td><td><b>Chaudhri Muhammad Ali</b></td></tr><tr><td>Muqaddimah</td><td><b>Ibn Khaldun</b></td></tr><tr><td>Kitab al-Hind</td><td><b>Al-Biruni</b></td></tr><tr><td>Shahnameh</td><td><b>Firdausi</b></td></tr><tr><td>Gulistan</td><td><b>Saadi Shirazi</b></td></tr><tr><td>Masnavi</td><td><b>Jalaluddin Rumi</b></td></tr><tr><td>The Prophet</td><td><b>Kahlil Gibran</b></td></tr><tr><td>A Promised Land</td><td><b>Barack Obama</b></td></tr><tr><td>Think and Grow Rich</td><td><b>Napoleon Hill</b></td></tr><tr><td>The Alchemist</td><td><b>Paulo Coelho</b></td></tr><tr><td>Midnight’s Children</td><td><b>Salman Rushdie</b></td></tr><tr><td>The God of Small Things</td><td><b>Arundhati Roy</b></td></tr><tr><td>The Kite Runner</td><td><b>Khaled Hosseini</b></td></tr><tr><td>The Reluctant Fundamentalist</td><td><b>Mohsin Hamid</b></td></tr><tr><td>Ice-Candy-Man</td><td><b>Bapsi Sidhwa</b></td></tr><tr><td>Twilight in Delhi</td><td><b>Ahmed Ali</b></td></tr><tr><td>The Clash of Civilizations</td><td><b>Samuel P. Huntington</b></td></tr><tr><td>The End of History and the Last Man</td><td><b>Francis Fukuyama</b></td></tr><tr><td>Asian Drama</td><td><b>Gunnar Myrdal</b></td></tr><tr><td>Utopia</td><td><b>Thomas More</b></td></tr><tr><td>The Canterbury Tales</td><td><b>Geoffrey Chaucer</b></td></tr><tr><td>Gulliver’s Travels</td><td><b>Jonathan Swift</b></td></tr><tr><td>Robinson Crusoe</td><td><b>Daniel Defoe</b></td></tr><tr><td>Faust</td><td><b>Johann Wolfgang von Goethe</b></td></tr><tr><td>The Art of War</td><td><b>Sun Tzu</b></td></tr><tr><td>Uncle Tom’s Cabin</td><td><b>Harriet Beecher Stowe</b></td></tr><tr><td>Things Fall Apart</td><td><b>Chinua Achebe</b></td></tr><tr><td>One Hundred Years of Solitude</td><td><b>Gabriel García Márquez</b></td></tr><tr><td>My Experiments with Truth</td><td><b>Mahatma Gandhi</b></td></tr><tr><td>In Search of Identity</td><td><b>Anwar Sadat</b></td></tr><tr><td>The Metamorphosis</td><td><b>Franz Kafka</b></td></tr><tr><td>Arthashastra</td><td><b>Kautilya (Chanakya)</b></td></tr><tr><td>The Iliad</td><td><b>Homer</b></td></tr><tr><td>Mein Kampf</td><td><b>Adolf Hitler</b></td></tr><tr><td>Freedom at Midnight</td><td><b>Larry Collins and Dominique Lapierre</b></td></tr><tr><td>Arthur Conan Doyle</td><td><b>Sherlock Holmes</b></td></tr><tr><td>Agatha Christie</td><td><b>Hercule Poirot</b></td></tr><tr><td>J. K. Rowling</td><td><b>Harry Potter</b></td></tr><tr><td>Miguel de Cervantes</td><td><b>Don Quixote</b></td></tr><tr><td>Daniel Defoe</td><td><b>Robinson Crusoe</b></td></tr><tr><td>Ian Fleming</td><td><b>James Bond</b></td></tr></tbody></table></div>"
+},
+{
+"name": "World History: Events and Dates",
+"qs": [
+{
+"q": "In which year was the Magna Carta sealed in England?",
+"o": [
+"1526",
+"1453",
+"1498",
+"1215"
+],
+"a": 3
+},
+{
+"q": "In which year did Constantinople fall to the Ottomans?",
+"o": [
+"1492",
+"1453",
+"1526",
+"1498"
+],
+"a": 1
+},
+{
+"q": "In which year did Christopher Columbus reach the Americas?",
+"o": [
+"1453",
+"1492",
+"1526",
+"1757"
+],
+"a": 1
+},
+{
+"q": "In which year did Vasco da Gama reach India by sea?",
+"o": [
+"1492",
+"1498",
+"1757",
+"1526"
+],
+"a": 1
+},
+{
+"q": "In which year did Babur win the First Battle of Panipat and found the Mughal Empire?",
+"o": [
+"1776",
+"1526",
+"1453",
+"1757"
+],
+"a": 1
+},
+{
+"q": "In which year was the Battle of Plassey fought?",
+"o": [
+"1815",
+"1789",
+"1757",
+"1871"
+],
+"a": 2
+},
+{
+"q": "In which year did the American colonies declare independence?",
+"o": [
+"1776",
+"1871",
+"1789",
+"1757"
+],
+"a": 0
+},
+{
+"q": "In which year did the French Revolution begin?",
+"o": [
+"1789",
+"1815",
+"1776",
+"1857"
+],
+"a": 0
+},
+{
+"q": "In which year was Napoleon defeated at Waterloo?",
+"o": [
+"1871",
+"1757",
+"1815",
+"1789"
+],
+"a": 2
+},
+{
+"q": "In which year did the War of Independence (the uprising of 1857) take place in the subcontinent?",
+"o": [
+"1857",
+"1917",
+"1914",
+"1815"
+],
+"a": 0
+},
+{
+"q": "In which year was Germany unified under Bismarck?",
+"o": [
+"1871",
+"1919",
+"1917",
+"1914"
+],
+"a": 0
+},
+{
+"q": "In which year did the First World War begin?",
+"o": [
+"1923",
+"1924",
+"1914",
+"1939"
+],
+"a": 2
+},
+{
+"q": "In which year did the Bolshevik Revolution take place in Russia?",
+"o": [
+"1924",
+"1923",
+"1917",
+"1939"
+],
+"a": 2
+},
+{
+"q": "In which year was the Treaty of Versailles signed?",
+"o": [
+"1939",
+"1924",
+"1919",
+"1914"
+],
+"a": 2
+},
+{
+"q": "In which year was the Republic of Turkey proclaimed?",
+"o": [
+"1917",
+"1923",
+"1924",
+"1939"
+],
+"a": 1
+},
+{
+"q": "In which year was the Caliphate abolished in Turkey?",
+"o": [
+"1914",
+"1924",
+"1939",
+"1923"
+],
+"a": 1
+},
+{
+"q": "In which year did the Second World War begin?",
+"o": [
+"1945",
+"1949",
+"1923",
+"1939"
+],
+"a": 3
+},
+{
+"q": "In which year was the Pearl Harbor attack?",
+"o": [
+"1949",
+"1945",
+"1941",
+"1939"
+],
+"a": 2
+},
+{
+"q": "In which year were atomic bombs dropped on Hiroshima and Nagasaki?",
+"o": [
+"1961",
+"1949",
+"1939",
+"1945"
+],
+"a": 3
+},
+{
+"q": "In which year was the People’s Republic of China proclaimed?",
+"o": [
+"1939",
+"1945",
+"1961",
+"1949"
+],
+"a": 3
+},
+{
+"q": "In which year did Egypt nationalise the Suez Canal?",
+"o": [
+"1962",
+"1956",
+"1967",
+"1949"
+],
+"a": 1
+},
+{
+"q": "In which year was the Berlin Wall built?",
+"o": [
+"1949",
+"1956",
+"1967",
+"1961"
+],
+"a": 3
+},
+{
+"q": "In which year did the Cuban Missile Crisis take place?",
+"o": [
+"1961",
+"1962",
+"1967",
+"1978"
+],
+"a": 1
+},
+{
+"q": "In which year was the Six-Day Arab-Israeli War fought?",
+"o": [
+"1956",
+"1962",
+"1967",
+"1961"
+],
+"a": 2
+},
+{
+"q": "In which year were the Camp David Accords signed?",
+"o": [
+"1967",
+"1989",
+"1978",
+"1991"
+],
+"a": 2
+},
+{
+"q": "In which year did the Iranian Revolution take place?",
+"o": [
+"1978",
+"1979",
+"1990",
+"1967"
+],
+"a": 1
+},
+{
+"q": "In which year did the Berlin Wall fall?",
+"o": [
+"2001",
+"1989",
+"1991",
+"1990"
+],
+"a": 1
+},
+{
+"q": "In which year was Germany reunified?",
+"o": [
+"1991",
+"1990",
+"2001",
+"1978"
+],
+"a": 1
+},
+{
+"q": "In which year was the Soviet Union dissolved?",
+"o": [
+"1991",
+"1989",
+"1990",
+"2001"
+],
+"a": 0
+},
+{
+"q": "In which year did the 9/11 attacks take place in the United States?",
+"o": [
+"1979",
+"1978",
+"1990",
+"2001"
+],
+"a": 3
+},
+{
+"q": "Which event is generally taken as the immediate cause of the First World War?",
+"o": [
+"The invasion of Belgium",
+"The Russian Revolution",
+"The sinking of the Lusitania",
+"The assassination of Archduke Franz Ferdinand in Sarajevo"
+],
+"a": 3
+},
+{
+"q": "Which country did Germany invade on 1 September 1939, starting the Second World War?",
+"o": [
+"France",
+"Belgium",
+"Czechoslovakia",
+"Poland"
+],
+"a": 3
+},
+{
+"q": "How many independent republics emerged from the dissolution of the Soviet Union?",
+"o": [
+"12",
+"17",
+"9",
+"15"
+],
+"a": 3
+},
+{
+"q": "Which civilisation arose between the Tigris and Euphrates rivers?",
+"o": [
+"Indus Valley",
+"Mesopotamian",
+"Greek",
+"Egyptian"
+],
+"a": 1
+},
+{
+"q": "Mohenjo-daro and Harappa are sites of which ancient civilisation?",
+"o": [
+"Gandhara civilisation",
+"Indus Valley Civilisation",
+"Persian civilisation",
+"Mesopotamian civilisation"
+],
+"a": 1
+},
+{
+"q": "Which ancient Greek is traditionally called the father of history?",
+"o": [
+"Homer",
+"Thucydides",
+"Plutarch",
+"Herodotus"
+],
+"a": 3
+},
+{
+"q": "In which country did the Renaissance begin?",
+"o": [
+"Spain",
+"France",
+"Italy",
+"England"
+],
+"a": 2
+},
+{
+"q": "In which country did the Industrial Revolution begin?",
+"o": [
+"France",
+"Germany",
+"Britain",
+"United States"
+],
+"a": 2
+},
+{
+"q": "Which line divided the Korean Peninsula after the Second World War?",
+"o": [
+"The Radcliffe Line",
+"The 17th parallel",
+"The 38th parallel",
+"The Durand Line"
+],
+"a": 2
+},
+{
+"q": "Who founded the Republic of Turkey?",
+"o": [
+"Sultan Abdul Hamid II",
+"Mustafa Kemal Atatürk",
+"Ismet Inönü",
+"Enver Pasha"
+],
+"a": 1
+},
+{
+"q": "Who led the Bolshevik Revolution of 1917?",
+"o": [
+"Nicholas II",
+"Joseph Stalin",
+"Leon Trotsky",
+"Vladimir Lenin"
+],
+"a": 3
+},
+{
+"q": "Who led the Communist revolution that founded the People’s Republic of China?",
+"o": [
+"Chiang Kai-shek",
+"Deng Xiaoping",
+"Sun Yat-sen",
+"Mao Zedong"
+],
+"a": 3
+},
+{
+"q": "Which Soviet leader introduced the reforms known as glasnost and perestroika?",
+"o": [
+"Boris Yeltsin",
+"Mikhail Gorbachev",
+"Leonid Brezhnev",
+"Nikita Khrushchev"
+],
+"a": 1
+},
+{
+"q": "Which leader helped unify Italy in the 19th century?",
+"o": [
+"Benito Mussolini",
+"Giuseppe Garibaldi",
+"Napoleon III",
+"Otto von Bismarck"
+],
+"a": 1
+},
+{
+"q": "Mussolini established a fascist government in which country?",
+"o": [
+"Portugal",
+"Germany",
+"Spain",
+"Italy"
+],
+"a": 3
+},
+{
+"q": "The Gestapo was the secret police of which state?",
+"o": [
+"The Soviet Union",
+"Nazi Germany",
+"East Germany",
+"Fascist Italy"
+],
+"a": 1
+},
+{
+"q": "SAVAK was the intelligence service of which country before 1979?",
+"o": [
+"Iraq",
+"Egypt",
+"Turkey",
+"Iran"
+],
+"a": 3
+},
+{
+"q": "The Watergate scandal led to the resignation of which US president?",
+"o": [
+"Richard Nixon",
+"Jimmy Carter",
+"Lyndon Johnson",
+"Gerald Ford"
+],
+"a": 0
+},
+{
+"q": "Which US president issued the Emancipation Proclamation against slavery?",
+"o": [
+"Abraham Lincoln",
+"Ulysses S. Grant",
+"George Washington",
+"Thomas Jefferson"
+],
+"a": 0
+},
+{
+"q": "Who was the first President of the United States?",
+"o": [
+"Benjamin Franklin",
+"John Adams",
+"George Washington",
+"Thomas Jefferson"
+],
+"a": 2
+},
+{
+"q": "Who was British Prime Minister for most of the Second World War?",
+"o": [
+"Clement Attlee",
+"Winston Churchill",
+"Anthony Eden",
+"Neville Chamberlain"
+],
+"a": 1
+},
+{
+"q": "Which leader signed the Camp David Accords for Egypt?",
+"o": [
+"King Farouk",
+"Anwar Sadat",
+"Hosni Mubarak",
+"Gamal Abdel Nasser"
+],
+"a": 1
+},
+{
+"q": "Apartheid was a system of institutional racial segregation in which country?",
+"o": [
+"Kenya",
+"South Africa",
+"Namibia",
+"Zimbabwe"
+],
+"a": 1
+},
+{
+"q": "For about how many years was Nelson Mandela imprisoned before his release in 1990?",
+"o": [
+"32 years",
+"17 years",
+"27 years",
+"10 years"
+],
+"a": 2
+},
+{
+"q": "Which country invaded Afghanistan in December 1979?",
+"o": [
+"Iran",
+"The United States",
+"The Soviet Union",
+"China"
+],
+"a": 2
+},
+{
+"q": "Under which agreements of 1988 did Soviet troops withdraw from Afghanistan?",
+"o": [
+"The Camp David Accords",
+"The Tashkent Declaration",
+"The Geneva Accords",
+"The Simla Agreement"
+],
+"a": 2
+},
+{
+"q": "In which country did the Arab Spring begin in late 2010?",
+"o": [
+"Egypt",
+"Tunisia",
+"Libya",
+"Syria"
+],
+"a": 1
+},
+{
+"q": "Where was the League of Nations headquartered?",
+"o": [
+"Geneva",
+"New York",
+"The Hague",
+"Paris"
+],
+"a": 0
+},
+{
+"q": "Where was the Charter of the United Nations signed in June 1945?",
+"o": [
+"San Francisco",
+"New York",
+"London",
+"Yalta"
+],
+"a": 0
+},
+{
+"q": "Which Mughal emperor built the Taj Mahal?",
+"o": [
+"Shah Jahan",
+"Akbar",
+"Aurangzeb",
+"Jahangir"
+],
+"a": 0
+},
+{
+"q": "Who was the last Mughal emperor?",
+"o": [
+"Aurangzeb",
+"Bahadur Shah Zafar",
+"Shah Alam II",
+"Akbar II"
+],
+"a": 1
+},
+{
+"q": "Who founded the Ottoman dynasty?",
+"o": [
+"Mehmed II",
+"Osman I",
+"Suleiman the Magnificent",
+"Orhan"
+],
+"a": 1
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>was the Magna Carta sealed in England</td><td><b>1215</b></td></tr><tr><td>did Constantinople fall to the Ottomans</td><td><b>1453</b></td></tr><tr><td>did Christopher Columbus reach the Americas</td><td><b>1492</b></td></tr><tr><td>did Vasco da Gama reach India by sea</td><td><b>1498</b></td></tr><tr><td>did Babur win the First Battle of Panipat and found the Mughal Empire</td><td><b>1526</b></td></tr><tr><td>was the Battle of Plassey fought</td><td><b>1757</b></td></tr><tr><td>did the American colonies declare independence</td><td><b>1776</b></td></tr><tr><td>did the French Revolution begin</td><td><b>1789</b></td></tr><tr><td>was Napoleon defeated at Waterloo</td><td><b>1815</b></td></tr><tr><td>did the War of Independence (the uprising of 1857) take place in the subcontinent</td><td><b>1857</b></td></tr><tr><td>was Germany unified under Bismarck</td><td><b>1871</b></td></tr><tr><td>did the First World War begin</td><td><b>1914</b></td></tr><tr><td>did the Bolshevik Revolution take place in Russia</td><td><b>1917</b></td></tr><tr><td>was the Treaty of Versailles signed</td><td><b>1919</b></td></tr><tr><td>was the Republic of Turkey proclaimed</td><td><b>1923</b></td></tr><tr><td>was the Caliphate abolished in Turkey</td><td><b>1924</b></td></tr><tr><td>did the Second World War begin</td><td><b>1939</b></td></tr><tr><td>was the Pearl Harbor attack</td><td><b>1941</b></td></tr><tr><td>were atomic bombs dropped on Hiroshima and Nagasaki</td><td><b>1945</b></td></tr><tr><td>was the People’s Republic of China proclaimed</td><td><b>1949</b></td></tr><tr><td>did Egypt nationalise the Suez Canal</td><td><b>1956</b></td></tr><tr><td>was the Berlin Wall built</td><td><b>1961</b></td></tr><tr><td>did the Cuban Missile Crisis take place</td><td><b>1962</b></td></tr><tr><td>was the Six-Day Arab-Israeli War fought</td><td><b>1967</b></td></tr><tr><td>were the Camp David Accords signed</td><td><b>1978</b></td></tr><tr><td>did the Iranian Revolution take place</td><td><b>1979</b></td></tr><tr><td>did the Berlin Wall fall</td><td><b>1989</b></td></tr><tr><td>was Germany reunified</td><td><b>1990</b></td></tr><tr><td>was the Soviet Union dissolved</td><td><b>1991</b></td></tr><tr><td>did the 9/11 attacks take place in the United States</td><td><b>2001</b></td></tr><tr><td>Which event is generally taken as the immediate cause of the First World War?</td><td><b>The assassination of Archduke Franz Ferdinand in Sarajevo</b></td></tr><tr><td>Which country did Germany invade on 1 September 1939, starting the Second World War?</td><td><b>Poland</b></td></tr><tr><td>How many independent republics emerged from the dissolution of the Soviet Union?</td><td><b>15</b></td></tr><tr><td>Which civilisation arose between the Tigris and Euphrates rivers?</td><td><b>Mesopotamian</b></td></tr><tr><td>Mohenjo-daro and Harappa are sites of which ancient civilisation?</td><td><b>Indus Valley Civilisation</b></td></tr><tr><td>Which ancient Greek is traditionally called the father of history?</td><td><b>Herodotus</b></td></tr><tr><td>In which country did the Renaissance begin?</td><td><b>Italy</b></td></tr><tr><td>In which country did the Industrial Revolution begin?</td><td><b>Britain</b></td></tr><tr><td>Which line divided the Korean Peninsula after the Second World War?</td><td><b>The 38th parallel</b></td></tr><tr><td>Who founded the Republic of Turkey?</td><td><b>Mustafa Kemal Atatürk</b></td></tr><tr><td>Who led the Bolshevik Revolution of 1917?</td><td><b>Vladimir Lenin</b></td></tr><tr><td>Who led the Communist revolution that founded the People’s Republic of China?</td><td><b>Mao Zedong</b></td></tr><tr><td>Which Soviet leader introduced the reforms known as glasnost and perestroika?</td><td><b>Mikhail Gorbachev</b></td></tr><tr><td>Which leader helped unify Italy in the 19th century?</td><td><b>Giuseppe Garibaldi</b></td></tr><tr><td>Mussolini established a fascist government in which country?</td><td><b>Italy</b></td></tr><tr><td>The Gestapo was the secret police of which state?</td><td><b>Nazi Germany</b></td></tr><tr><td>SAVAK was the intelligence service of which country before 1979?</td><td><b>Iran</b></td></tr><tr><td>The Watergate scandal led to the resignation of which US president?</td><td><b>Richard Nixon</b></td></tr><tr><td>Which US president issued the Emancipation Proclamation against slavery?</td><td><b>Abraham Lincoln</b></td></tr><tr><td>Who was the first President of the United States?</td><td><b>George Washington</b></td></tr><tr><td>Who was British Prime Minister for most of the Second World War?</td><td><b>Winston Churchill</b></td></tr><tr><td>Which leader signed the Camp David Accords for Egypt?</td><td><b>Anwar Sadat</b></td></tr><tr><td>Apartheid was a system of institutional racial segregation in which country?</td><td><b>South Africa</b></td></tr><tr><td>For about how many years was Nelson Mandela imprisoned before his release in 1990?</td><td><b>27 years</b></td></tr><tr><td>Which country invaded Afghanistan in December 1979?</td><td><b>The Soviet Union</b></td></tr><tr><td>Under which agreements of 1988 did Soviet troops withdraw from Afghanistan?</td><td><b>The Geneva Accords</b></td></tr><tr><td>In which country did the Arab Spring begin in late 2010?</td><td><b>Tunisia</b></td></tr><tr><td>Where was the League of Nations headquartered?</td><td><b>Geneva</b></td></tr><tr><td>Where was the Charter of the United Nations signed in June 1945?</td><td><b>San Francisco</b></td></tr><tr><td>Which Mughal emperor built the Taj Mahal?</td><td><b>Shah Jahan</b></td></tr><tr><td>Who was the last Mughal emperor?</td><td><b>Bahadur Shah Zafar</b></td></tr><tr><td>Who founded the Ottoman dynasty?</td><td><b>Osman I</b></td></tr></tbody></table></div>"
+},
+{
+"name": "Famous Personalities",
+"qs": [
+{
+"q": "Florence Nightingale is best known as a pioneer or figure of which field?",
+"o": [
+"Linguistics",
+"Nursing",
+"Astronomy and physics",
+"Genetics"
+],
+"a": 1
+},
+{
+"q": "Louis Braille is best known as a pioneer or figure of which field?",
+"o": [
+"Astronomy and physics",
+"Algebra",
+"Linguistics",
+"Reading and writing for the blind"
+],
+"a": 3
+},
+{
+"q": "Sigmund Freud is best known as a pioneer or figure of which field?",
+"o": [
+"Economics",
+"Medicine and philosophy",
+"Psychoanalysis",
+"Linguistics"
+],
+"a": 2
+},
+{
+"q": "Noam Chomsky is best known as a pioneer or figure of which field?",
+"o": [
+"Economics",
+"Linguistics",
+"Geometry",
+"Classification of living things"
+],
+"a": 1
+},
+{
+"q": "Adam Smith is best known as a pioneer or figure of which field?",
+"o": [
+"Astronomy and physics",
+"Economics",
+"Nursing",
+"Genetics"
+],
+"a": 1
+},
+{
+"q": "Ibn Khaldun is best known as a pioneer or figure of which field?",
+"o": [
+"Historiography and sociology",
+"Nursing",
+"Genetics",
+"Algebra"
+],
+"a": 0
+},
+{
+"q": "Euclid is best known as a pioneer or figure of which field?",
+"o": [
+"Algebra",
+"Geometry",
+"Astronomy and physics",
+"Economics"
+],
+"a": 1
+},
+{
+"q": "Al-Khwarizmi is best known as a pioneer or figure of which field?",
+"o": [
+"Genetics",
+"Economics",
+"Geometry",
+"Algebra"
+],
+"a": 3
+},
+{
+"q": "Ibn Sina (Avicenna) is best known as a pioneer or figure of which field?",
+"o": [
+"Psychoanalysis",
+"Historiography and sociology",
+"Algebra",
+"Medicine and philosophy"
+],
+"a": 3
+},
+{
+"q": "Carl Linnaeus is best known as a pioneer or figure of which field?",
+"o": [
+"Classification of living things",
+"Reading and writing for the blind",
+"Geometry",
+"Linguistics"
+],
+"a": 0
+},
+{
+"q": "Gregor Mendel is best known as a pioneer or figure of which field?",
+"o": [
+"Geometry",
+"Genetics",
+"Astronomy and physics",
+"Nursing"
+],
+"a": 1
+},
+{
+"q": "Galileo Galilei is best known as a pioneer or figure of which field?",
+"o": [
+"Reading and writing for the blind",
+"Classification of living things",
+"Medicine and philosophy",
+"Astronomy and physics"
+],
+"a": 3
+},
+{
+"q": "Who painted or created \"Mona Lisa\"?",
+"o": [
+"Leonardo da Vinci",
+"Rembrandt",
+"Vincent van Gogh",
+"Michelangelo"
+],
+"a": 0
+},
+{
+"q": "Who painted or created \"The Night Watch\"?",
+"o": [
+"Pablo Picasso",
+"Leonardo da Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+],
+"a": 3
+},
+{
+"q": "Who painted or created \"Sunflowers\"?",
+"o": [
+"Rembrandt",
+"Vincent van Gogh",
+"Leonardo da Vinci",
+"Pablo Picasso"
+],
+"a": 1
+},
+{
+"q": "Who painted or created \"Guernica\"?",
+"o": [
+"Pablo Picasso",
+"Rembrandt",
+"Vincent van Gogh",
+"Leonardo da Vinci"
+],
+"a": 0
+},
+{
+"q": "Who painted or created \"The ceiling of the Sistine Chapel\"?",
+"o": [
+"Michelangelo",
+"Rembrandt",
+"Leonardo da Vinci",
+"Pablo Picasso"
+],
+"a": 0
+},
+{
+"q": "Who painted or created \"The Last Supper\"?",
+"o": [
+"Michelangelo",
+"Leonardo da Vinci",
+"Rembrandt",
+"Vincent van Gogh"
+],
+"a": 1
+},
+{
+"q": "Marco Polo is chiefly remembered as a what?",
+"o": [
+"Unifier of Germany",
+"Moroccan traveller",
+"Venetian traveller to China",
+"Missionary nun in Kolkata"
+],
+"a": 2
+},
+{
+"q": "Ibn Battuta is chiefly remembered as a what?",
+"o": [
+"Moroccan traveller",
+"Unifier of Germany",
+"Missionary nun in Kolkata",
+"US civil rights leader"
+],
+"a": 0
+},
+{
+"q": "Vasco da Gama is chiefly remembered as a what?",
+"o": [
+"A founding father of the United States",
+"Missionary nun in Kolkata",
+"Revolutionary in the Cuban Revolution",
+"Portuguese navigator"
+],
+"a": 3
+},
+{
+"q": "Franz Kafka is chiefly remembered as a what?",
+"o": [
+"Missionary nun in Kolkata",
+"Novelist",
+"Moroccan traveller",
+"Lebanese-born poet and writer"
+],
+"a": 1
+},
+{
+"q": "Martin Luther King Jr. is chiefly remembered as a what?",
+"o": [
+"US civil rights leader",
+"Venetian traveller to China",
+"Boxer",
+"Moroccan traveller"
+],
+"a": 0
+},
+{
+"q": "Che Guevara is chiefly remembered as a what?",
+"o": [
+"Revolutionary in the Cuban Revolution",
+"Brazilian footballer",
+"Boxer",
+"Venetian traveller to China"
+],
+"a": 0
+},
+{
+"q": "Mother Teresa is chiefly remembered as a what?",
+"o": [
+"Venetian traveller to China",
+"Boxer",
+"Missionary nun in Kolkata",
+"Moroccan traveller"
+],
+"a": 2
+},
+{
+"q": "Kahlil Gibran is chiefly remembered as a what?",
+"o": [
+"Boxer",
+"Lebanese-born poet and writer",
+"Unifier of Germany",
+"Founder of WikiLeaks"
+],
+"a": 1
+},
+{
+"q": "Julian Assange is chiefly remembered as a what?",
+"o": [
+"Brazilian footballer",
+"Founder of WikiLeaks",
+"Venetian traveller to China",
+"Portuguese navigator"
+],
+"a": 1
+},
+{
+"q": "Pelé is chiefly remembered as a what?",
+"o": [
+"A founding father of the United States",
+"Novelist",
+"Unifier of Germany",
+"Brazilian footballer"
+],
+"a": 3
+},
+{
+"q": "Muhammad Ali is chiefly remembered as a what?",
+"o": [
+"Moroccan traveller",
+"Boxer",
+"Lebanese-born poet and writer",
+"Novelist"
+],
+"a": 1
+},
+{
+"q": "Benjamin Franklin is chiefly remembered as a what?",
+"o": [
+"A founding father of the United States",
+"Unifier of Germany",
+"Venetian traveller to China",
+"Revolutionary in the Cuban Revolution"
+],
+"a": 0
+},
+{
+"q": "Otto von Bismarck is chiefly remembered as a what?",
+"o": [
+"A founding father of the United States",
+"Novelist",
+"Unifier of Germany",
+"Missionary nun in Kolkata"
+],
+"a": 2
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Florence Nightingale</td><td><b>Nursing</b></td></tr><tr><td>Louis Braille</td><td><b>Reading and writing for the blind</b></td></tr><tr><td>Sigmund Freud</td><td><b>Psychoanalysis</b></td></tr><tr><td>Noam Chomsky</td><td><b>Linguistics</b></td></tr><tr><td>Adam Smith</td><td><b>Economics</b></td></tr><tr><td>Ibn Khaldun</td><td><b>Historiography and sociology</b></td></tr><tr><td>Euclid</td><td><b>Geometry</b></td></tr><tr><td>Al-Khwarizmi</td><td><b>Algebra</b></td></tr><tr><td>Ibn Sina (Avicenna)</td><td><b>Medicine and philosophy</b></td></tr><tr><td>Carl Linnaeus</td><td><b>Classification of living things</b></td></tr><tr><td>Gregor Mendel</td><td><b>Genetics</b></td></tr><tr><td>Galileo Galilei</td><td><b>Astronomy and physics</b></td></tr><tr><td>Mona Lisa</td><td><b>Leonardo da Vinci</b></td></tr><tr><td>The Night Watch</td><td><b>Rembrandt</b></td></tr><tr><td>Sunflowers</td><td><b>Vincent van Gogh</b></td></tr><tr><td>Guernica</td><td><b>Pablo Picasso</b></td></tr><tr><td>The ceiling of the Sistine Chapel</td><td><b>Michelangelo</b></td></tr><tr><td>The Last Supper</td><td><b>Leonardo da Vinci</b></td></tr><tr><td>Marco Polo</td><td><b>Venetian traveller to China</b></td></tr><tr><td>Ibn Battuta</td><td><b>Moroccan traveller</b></td></tr><tr><td>Vasco da Gama</td><td><b>Portuguese navigator</b></td></tr><tr><td>Franz Kafka</td><td><b>Novelist</b></td></tr><tr><td>Martin Luther King Jr.</td><td><b>US civil rights leader</b></td></tr><tr><td>Che Guevara</td><td><b>Revolutionary in the Cuban Revolution</b></td></tr><tr><td>Mother Teresa</td><td><b>Missionary nun in Kolkata</b></td></tr><tr><td>Kahlil Gibran</td><td><b>Lebanese-born poet and writer</b></td></tr><tr><td>Julian Assange</td><td><b>Founder of WikiLeaks</b></td></tr><tr><td>Pelé</td><td><b>Brazilian footballer</b></td></tr><tr><td>Muhammad Ali</td><td><b>Boxer</b></td></tr><tr><td>Benjamin Franklin</td><td><b>A founding father of the United States</b></td></tr><tr><td>Otto von Bismarck</td><td><b>Unifier of Germany</b></td></tr></tbody></table></div>"
+},
+{
+"name": "International Days and Observances",
+"qs": [
+{
+"q": "On which date is International Mother Language Day observed?",
+"o": [
+"21 February",
+"22 March",
+"17 May",
+"15 March"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 21 February?",
+"o": [
+"World Food Day",
+"International Mother Language Day",
+"World Soil Day",
+"World Press Freedom Day"
+],
+"a": 1
+},
+{
+"q": "On which date is International Women’s Day observed?",
+"o": [
+"16 November",
+"27 September",
+"21 February",
+"8 March"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 8 March?",
+"o": [
+"International Day of Democracy",
+"International Day of Peace",
+"International Women’s Day",
+"World Mental Health Day"
+],
+"a": 2
+},
+{
+"q": "On which date is International Day to Combat Islamophobia observed?",
+"o": [
+"10 December",
+"15 March",
+"21 September",
+"3 December"
+],
+"a": 1
+},
+{
+"q": "Which international observance falls on 15 March?",
+"o": [
+"World Oceans Day",
+"World Mental Health Day",
+"International Mountain Day",
+"International Day to Combat Islamophobia"
+],
+"a": 3
+},
+{
+"q": "On which date is World Water Day observed?",
+"o": [
+"16 September",
+"23 April",
+"16 October",
+"22 March"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 22 March?",
+"o": [
+"World Water Day",
+"International Day of Families",
+"International Day to Combat Islamophobia",
+"World Oceans Day"
+],
+"a": 0
+},
+{
+"q": "On which date is World Health Day observed?",
+"o": [
+"27 September",
+"31 May",
+"7 April",
+"8 September"
+],
+"a": 2
+},
+{
+"q": "Which international observance falls on 7 April?",
+"o": [
+"World Health Day",
+"International Workers’ Day (Labour Day)",
+"International Day of Families",
+"International Day for Tolerance"
+],
+"a": 0
+},
+{
+"q": "On which date is World Book and Copyright Day observed?",
+"o": [
+"21 February",
+"15 September",
+"14 November",
+"23 April"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 23 April?",
+"o": [
+"World Telecommunication and Information Society Day",
+"International Anti-Corruption Day",
+"World Book and Copyright Day",
+"World Health Day"
+],
+"a": 2
+},
+{
+"q": "On which date is World Malaria Day observed?",
+"o": [
+"11 July",
+"1 May",
+"25 April",
+"3 December"
+],
+"a": 2
+},
+{
+"q": "Which international observance falls on 25 April?",
+"o": [
+"World Malaria Day",
+"International Mother Language Day",
+"World Oceans Day",
+"Human Rights Day"
+],
+"a": 0
+},
+{
+"q": "On which date is International Workers’ Day (Labour Day) observed?",
+"o": [
+"15 September",
+"5 December",
+"25 April",
+"1 May"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 1 May?",
+"o": [
+"International Workers’ Day (Labour Day)",
+"World No Tobacco Day",
+"International Youth Day",
+"World Population Day"
+],
+"a": 0
+},
+{
+"q": "On which date is World Press Freedom Day observed?",
+"o": [
+"24 October",
+"14 November",
+"3 May",
+"11 October"
+],
+"a": 2
+},
+{
+"q": "Which international observance falls on 3 May?",
+"o": [
+"World Environment Day",
+"World Oceans Day",
+"Human Rights Day",
+"World Press Freedom Day"
+],
+"a": 3
+},
+{
+"q": "On which date is International Day of Families observed?",
+"o": [
+"15 May",
+"17 May",
+"3 May",
+"23 April"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 15 May?",
+"o": [
+"World Diabetes Day",
+"World Food Day",
+"International Day of Families",
+"World Environment Day"
+],
+"a": 2
+},
+{
+"q": "On which date is World Telecommunication and Information Society Day observed?",
+"o": [
+"17 May",
+"10 October",
+"15 September",
+"12 August"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 17 May?",
+"o": [
+"World Telecommunication and Information Society Day",
+"World AIDS Day",
+"World Teachers’ Day",
+"World Water Day"
+],
+"a": 0
+},
+{
+"q": "On which date is World No Tobacco Day observed?",
+"o": [
+"24 October",
+"14 June",
+"31 May",
+"11 October"
+],
+"a": 2
+},
+{
+"q": "Which international observance falls on 31 May?",
+"o": [
+"World Telecommunication and Information Society Day",
+"World AIDS Day",
+"International Women’s Day",
+"World No Tobacco Day"
+],
+"a": 3
+},
+{
+"q": "On which date is World Environment Day observed?",
+"o": [
+"11 December",
+"14 November",
+"3 May",
+"5 June"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 5 June?",
+"o": [
+"World Blood Donor Day",
+"World Environment Day",
+"International Day to Combat Islamophobia",
+"World Water Day"
+],
+"a": 1
+},
+{
+"q": "On which date is World Oceans Day observed?",
+"o": [
+"11 December",
+"8 June",
+"7 April",
+"31 May"
+],
+"a": 1
+},
+{
+"q": "Which international observance falls on 8 June?",
+"o": [
+"World Blood Donor Day",
+"United Nations Day",
+"World Oceans Day",
+"International Day against Drug Abuse and Illicit Trafficking"
+],
+"a": 2
+},
+{
+"q": "On which date is World Blood Donor Day observed?",
+"o": [
+"14 June",
+"27 September",
+"23 April",
+"5 December"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 14 June?",
+"o": [
+"International Day for Tolerance",
+"World Blood Donor Day",
+"International Day of Democracy",
+"International Workers’ Day (Labour Day)"
+],
+"a": 1
+},
+{
+"q": "On which date is World Refugee Day observed?",
+"o": [
+"5 October",
+"20 June",
+"9 December",
+"14 June"
+],
+"a": 1
+},
+{
+"q": "Which international observance falls on 20 June?",
+"o": [
+"International Day of Peace",
+"World Refugee Day",
+"World Environment Day",
+"International Day to Combat Islamophobia"
+],
+"a": 1
+},
+{
+"q": "On which date is International Day against Drug Abuse and Illicit Trafficking observed?",
+"o": [
+"9 December",
+"26 June",
+"3 May",
+"10 December"
+],
+"a": 1
+},
+{
+"q": "Which international observance falls on 26 June?",
+"o": [
+"World Hepatitis Day",
+"World Teachers’ Day",
+"World Environment Day",
+"International Day against Drug Abuse and Illicit Trafficking"
+],
+"a": 3
+},
+{
+"q": "On which date is World Population Day observed?",
+"o": [
+"16 September",
+"3 May",
+"25 April",
+"11 July"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 11 July?",
+"o": [
+"International Day for Tolerance",
+"World Water Day",
+"International Women’s Day",
+"World Population Day"
+],
+"a": 3
+},
+{
+"q": "On which date is World Hepatitis Day observed?",
+"o": [
+"5 October",
+"15 March",
+"28 July",
+"12 August"
+],
+"a": 2
+},
+{
+"q": "Which international observance falls on 28 July?",
+"o": [
+"International Youth Day",
+"International Workers’ Day (Labour Day)",
+"International Day of the Girl Child",
+"World Hepatitis Day"
+],
+"a": 3
+},
+{
+"q": "On which date is International Youth Day observed?",
+"o": [
+"12 August",
+"11 October",
+"1 May",
+"15 September"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 12 August?",
+"o": [
+"World Food Day",
+"World Blood Donor Day",
+"World Oceans Day",
+"International Youth Day"
+],
+"a": 3
+},
+{
+"q": "On which date is International Literacy Day observed?",
+"o": [
+"8 September",
+"5 October",
+"8 March",
+"5 December"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 8 September?",
+"o": [
+"International Day for the Preservation of the Ozone Layer",
+"International Mother Language Day",
+"International Day of Persons with Disabilities",
+"International Literacy Day"
+],
+"a": 3
+},
+{
+"q": "On which date is International Day of Democracy observed?",
+"o": [
+"8 September",
+"9 December",
+"15 September",
+"16 November"
+],
+"a": 2
+},
+{
+"q": "Which international observance falls on 15 September?",
+"o": [
+"International Workers’ Day (Labour Day)",
+"International Day of Families",
+"International Anti-Corruption Day",
+"International Day of Democracy"
+],
+"a": 3
+},
+{
+"q": "On which date is International Day for the Preservation of the Ozone Layer observed?",
+"o": [
+"5 October",
+"3 May",
+"9 December",
+"16 September"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 16 September?",
+"o": [
+"World Hepatitis Day",
+"International Day for the Preservation of the Ozone Layer",
+"International Day of Democracy",
+"World Population Day"
+],
+"a": 1
+},
+{
+"q": "On which date is International Day of Peace observed?",
+"o": [
+"27 September",
+"21 September",
+"14 June",
+"21 February"
+],
+"a": 1
+},
+{
+"q": "Which international observance falls on 21 September?",
+"o": [
+"World Food Day",
+"World AIDS Day",
+"World Diabetes Day",
+"International Day of Peace"
+],
+"a": 3
+},
+{
+"q": "On which date is World Tourism Day observed?",
+"o": [
+"24 October",
+"14 June",
+"21 February",
+"27 September"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 27 September?",
+"o": [
+"World Tourism Day",
+"World Health Day",
+"World AIDS Day",
+"International Day of Families"
+],
+"a": 0
+},
+{
+"q": "On which date is World Teachers’ Day observed?",
+"o": [
+"8 March",
+"5 October",
+"24 October",
+"5 December"
+],
+"a": 1
+},
+{
+"q": "Which international observance falls on 5 October?",
+"o": [
+"World Book and Copyright Day",
+"World Refugee Day",
+"World Teachers’ Day",
+"International Day against Drug Abuse and Illicit Trafficking"
+],
+"a": 2
+},
+{
+"q": "On which date is World Mental Health Day observed?",
+"o": [
+"10 October",
+"8 September",
+"12 August",
+"21 February"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 10 October?",
+"o": [
+"World Mental Health Day",
+"International Day against Drug Abuse and Illicit Trafficking",
+"World Refugee Day",
+"International Workers’ Day (Labour Day)"
+],
+"a": 0
+},
+{
+"q": "On which date is International Day of the Girl Child observed?",
+"o": [
+"11 October",
+"14 November",
+"10 December",
+"21 February"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 11 October?",
+"o": [
+"World Food Day",
+"International Day of the Girl Child",
+"International Youth Day",
+"International Mother Language Day"
+],
+"a": 1
+},
+{
+"q": "On which date is World Food Day observed?",
+"o": [
+"16 October",
+"16 November",
+"27 September",
+"11 December"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 16 October?",
+"o": [
+"International Day of Persons with Disabilities",
+"World Population Day",
+"International Mountain Day",
+"World Food Day"
+],
+"a": 3
+},
+{
+"q": "On which date is United Nations Day observed?",
+"o": [
+"24 October",
+"26 June",
+"3 December",
+"27 September"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 24 October?",
+"o": [
+"United Nations Day",
+"International Workers’ Day (Labour Day)",
+"International Day for the Preservation of the Ozone Layer",
+"World Hepatitis Day"
+],
+"a": 0
+},
+{
+"q": "On which date is World Diabetes Day observed?",
+"o": [
+"3 May",
+"14 November",
+"31 May",
+"16 November"
+],
+"a": 1
+},
+{
+"q": "Which international observance falls on 14 November?",
+"o": [
+"World Diabetes Day",
+"World Hepatitis Day",
+"International Day of Democracy",
+"World AIDS Day"
+],
+"a": 0
+},
+{
+"q": "On which date is International Day for Tolerance observed?",
+"o": [
+"10 December",
+"3 December",
+"16 November",
+"5 October"
+],
+"a": 2
+},
+{
+"q": "Which international observance falls on 16 November?",
+"o": [
+"International Literacy Day",
+"International Day for Tolerance",
+"World Telecommunication and Information Society Day",
+"International Day of the Girl Child"
+],
+"a": 1
+},
+{
+"q": "On which date is World AIDS Day observed?",
+"o": [
+"7 April",
+"1 December",
+"11 July",
+"28 July"
+],
+"a": 1
+},
+{
+"q": "Which international observance falls on 1 December?",
+"o": [
+"International Day to Combat Islamophobia",
+"International Day of Democracy",
+"World AIDS Day",
+"International Mother Language Day"
+],
+"a": 2
+},
+{
+"q": "On which date is International Day of Persons with Disabilities observed?",
+"o": [
+"5 June",
+"8 March",
+"15 May",
+"3 December"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 3 December?",
+"o": [
+"International Literacy Day",
+"International Day of Persons with Disabilities",
+"World Press Freedom Day",
+"World Teachers’ Day"
+],
+"a": 1
+},
+{
+"q": "On which date is World Soil Day observed?",
+"o": [
+"11 July",
+"23 April",
+"5 December",
+"1 May"
+],
+"a": 2
+},
+{
+"q": "Which international observance falls on 5 December?",
+"o": [
+"International Day of Families",
+"World Soil Day",
+"World Refugee Day",
+"International Women’s Day"
+],
+"a": 1
+},
+{
+"q": "On which date is International Anti-Corruption Day observed?",
+"o": [
+"31 May",
+"8 March",
+"7 April",
+"9 December"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 9 December?",
+"o": [
+"World Diabetes Day",
+"World Telecommunication and Information Society Day",
+"World Teachers’ Day",
+"International Anti-Corruption Day"
+],
+"a": 3
+},
+{
+"q": "On which date is Human Rights Day observed?",
+"o": [
+"20 June",
+"15 September",
+"8 September",
+"10 December"
+],
+"a": 3
+},
+{
+"q": "Which international observance falls on 10 December?",
+"o": [
+"World Oceans Day",
+"World Diabetes Day",
+"International Workers’ Day (Labour Day)",
+"Human Rights Day"
+],
+"a": 3
+},
+{
+"q": "On which date is International Mountain Day observed?",
+"o": [
+"11 December",
+"16 October",
+"3 December",
+"23 April"
+],
+"a": 0
+},
+{
+"q": "Which international observance falls on 11 December?",
+"o": [
+"World Book and Copyright Day",
+"World No Tobacco Day",
+"International Workers’ Day (Labour Day)",
+"International Mountain Day"
+],
+"a": 3
+},
+{
+"q": "On which date does Pakistan observe Kashmir Solidarity Day?",
+"o": [
+"28 May",
+"5 February",
+"14 August",
+"25 December"
+],
+"a": 1
+},
+{
+"q": "Which day does Pakistan observe on 5 February?",
+"o": [
+"Kashmir Solidarity Day",
+"Pakistan Day",
+"Defence Day",
+"Quaid-e-Azam Day"
+],
+"a": 0
+},
+{
+"q": "On which date does Pakistan observe Pakistan Day?",
+"o": [
+"9 November",
+"23 March",
+"14 August",
+"5 February"
+],
+"a": 1
+},
+{
+"q": "Which day does Pakistan observe on 23 March?",
+"o": [
+"Independence Day",
+"Kashmir Solidarity Day",
+"Iqbal Day",
+"Pakistan Day"
+],
+"a": 3
+},
+{
+"q": "On which date does Pakistan observe Youm-e-Takbeer?",
+"o": [
+"28 May",
+"25 December",
+"5 February",
+"23 March"
+],
+"a": 0
+},
+{
+"q": "Which day does Pakistan observe on 28 May?",
+"o": [
+"Youm-e-Takbeer",
+"Iqbal Day",
+"Pakistan Day",
+"Independence Day"
+],
+"a": 0
+},
+{
+"q": "On which date does Pakistan observe Independence Day?",
+"o": [
+"28 May",
+"25 December",
+"14 August",
+"6 September"
+],
+"a": 2
+},
+{
+"q": "Which day does Pakistan observe on 14 August?",
+"o": [
+"Pakistan Day",
+"Youm-e-Takbeer",
+"Independence Day",
+"Iqbal Day"
+],
+"a": 2
+},
+{
+"q": "On which date does Pakistan observe Defence Day?",
+"o": [
+"23 March",
+"25 December",
+"9 November",
+"6 September"
+],
+"a": 3
+},
+{
+"q": "Which day does Pakistan observe on 6 September?",
+"o": [
+"Kashmir Solidarity Day",
+"Quaid-e-Azam Day",
+"Independence Day",
+"Defence Day"
+],
+"a": 3
+},
+{
+"q": "On which date does Pakistan observe Iqbal Day?",
+"o": [
+"5 February",
+"9 November",
+"14 August",
+"23 March"
+],
+"a": 1
+},
+{
+"q": "Which day does Pakistan observe on 9 November?",
+"o": [
+"Youm-e-Takbeer",
+"Kashmir Solidarity Day",
+"Iqbal Day",
+"Quaid-e-Azam Day"
+],
+"a": 2
+},
+{
+"q": "On which date does Pakistan observe Quaid-e-Azam Day?",
+"o": [
+"25 December",
+"9 November",
+"5 February",
+"23 March"
+],
+"a": 0
+},
+{
+"q": "Which day does Pakistan observe on 25 December?",
+"o": [
+"Quaid-e-Azam Day",
+"Youm-e-Takbeer",
+"Independence Day",
+"Iqbal Day"
+],
+"a": 0
+},
+{
+"q": "France celebrates Bastille Day, its national day, on which date?",
+"o": [
+"1 May",
+"4 July",
+"14 July",
+"11 November"
+],
+"a": 2
+},
+{
+"q": "The United States celebrates Independence Day on which date?",
+"o": [
+"1 July",
+"4 July",
+"14 July",
+"17 September"
+],
+"a": 1
+},
+{
+"q": "The UN’s International Day to Combat Islamophobia (15 March) was adopted in 2022 on a resolution presented by which country for the OIC?",
+"o": [
+"Pakistan",
+"Saudi Arabia",
+"Malaysia",
+"Turkey"
+],
+"a": 0
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>International Mother Language Day</td><td><b>21 February</b></td></tr><tr><td>International Women’s Day</td><td><b>8 March</b></td></tr><tr><td>International Day to Combat Islamophobia</td><td><b>15 March</b></td></tr><tr><td>World Water Day</td><td><b>22 March</b></td></tr><tr><td>World Health Day</td><td><b>7 April</b></td></tr><tr><td>World Book and Copyright Day</td><td><b>23 April</b></td></tr><tr><td>World Malaria Day</td><td><b>25 April</b></td></tr><tr><td>International Workers’ Day (Labour Day)</td><td><b>1 May</b></td></tr><tr><td>World Press Freedom Day</td><td><b>3 May</b></td></tr><tr><td>International Day of Families</td><td><b>15 May</b></td></tr><tr><td>World Telecommunication and Information Society Day</td><td><b>17 May</b></td></tr><tr><td>World No Tobacco Day</td><td><b>31 May</b></td></tr><tr><td>World Environment Day</td><td><b>5 June</b></td></tr><tr><td>World Oceans Day</td><td><b>8 June</b></td></tr><tr><td>World Blood Donor Day</td><td><b>14 June</b></td></tr><tr><td>World Refugee Day</td><td><b>20 June</b></td></tr><tr><td>International Day against Drug Abuse and Illicit Trafficking</td><td><b>26 June</b></td></tr><tr><td>World Population Day</td><td><b>11 July</b></td></tr><tr><td>World Hepatitis Day</td><td><b>28 July</b></td></tr><tr><td>International Youth Day</td><td><b>12 August</b></td></tr><tr><td>International Literacy Day</td><td><b>8 September</b></td></tr><tr><td>International Day of Democracy</td><td><b>15 September</b></td></tr><tr><td>International Day for the Preservation of the Ozone Layer</td><td><b>16 September</b></td></tr><tr><td>International Day of Peace</td><td><b>21 September</b></td></tr><tr><td>World Tourism Day</td><td><b>27 September</b></td></tr><tr><td>World Teachers’ Day</td><td><b>5 October</b></td></tr><tr><td>World Mental Health Day</td><td><b>10 October</b></td></tr><tr><td>International Day of the Girl Child</td><td><b>11 October</b></td></tr><tr><td>World Food Day</td><td><b>16 October</b></td></tr><tr><td>United Nations Day</td><td><b>24 October</b></td></tr><tr><td>World Diabetes Day</td><td><b>14 November</b></td></tr><tr><td>International Day for Tolerance</td><td><b>16 November</b></td></tr><tr><td>World AIDS Day</td><td><b>1 December</b></td></tr><tr><td>International Day of Persons with Disabilities</td><td><b>3 December</b></td></tr><tr><td>World Soil Day</td><td><b>5 December</b></td></tr><tr><td>International Anti-Corruption Day</td><td><b>9 December</b></td></tr><tr><td>Human Rights Day</td><td><b>10 December</b></td></tr><tr><td>International Mountain Day</td><td><b>11 December</b></td></tr><tr><td>Kashmir Solidarity Day</td><td><b>5 February</b></td></tr><tr><td>Pakistan Day</td><td><b>23 March</b></td></tr><tr><td>Youm-e-Takbeer</td><td><b>28 May</b></td></tr><tr><td>Independence Day</td><td><b>14 August</b></td></tr><tr><td>Defence Day</td><td><b>6 September</b></td></tr><tr><td>Iqbal Day</td><td><b>9 November</b></td></tr><tr><td>Quaid-e-Azam Day</td><td><b>25 December</b></td></tr><tr><td>France celebrates Bastille Day, its national day, on which date?</td><td><b>14 July</b></td></tr><tr><td>The United States celebrates Independence Day on which date?</td><td><b>4 July</b></td></tr><tr><td>The UN’s International Day to Combat Islamophobia (15 March) was adopted in 2022 on a resolution presented by which country for the OIC?</td><td><b>Pakistan</b></td></tr></tbody></table></div>"
+},
+{
+"name": "Countries: Parliaments, Agencies, Residences and Currencies",
+"qs": [
+{
+"q": "Which country’s legislature is called the Knesset?",
+"o": [
+"Poland",
+"Norway",
+"Israel",
+"Denmark"
+],
+"a": 2
+},
+{
+"q": "What is the name of the national legislature of Israel?",
+"o": [
+"Knesset",
+"Lok Sabha (lower house)",
+"Riksdag",
+"Storting"
+],
+"a": 0
+},
+{
+"q": "Which country’s legislature is called the National Diet?",
+"o": [
+"Japan",
+"Finland",
+"Russia",
+"Norway"
+],
+"a": 0
+},
+{
+"q": "What is the name of the national legislature of Japan?",
+"o": [
+"National Diet",
+"Storting",
+"Majlis-e-Shoora",
+"Congress"
+],
+"a": 0
+},
+{
+"q": "Which country’s legislature is called the Folketing?",
+"o": [
+"Spain",
+"Russia",
+"Denmark",
+"Iran"
+],
+"a": 2
+},
+{
+"q": "What is the name of the national legislature of Denmark?",
+"o": [
+"Sejm (lower house)",
+"Knesset",
+"Jatiya Sangsad",
+"Folketing"
+],
+"a": 3
+},
+{
+"q": "Which country’s legislature is called the State Duma (lower house)?",
+"o": [
+"Germany",
+"Sweden",
+"Russia",
+"Japan"
+],
+"a": 2
+},
+{
+"q": "Which country’s legislature is called the Bundestag?",
+"o": [
+"India",
+"Bangladesh",
+"Germany",
+"Pakistan"
+],
+"a": 2
+},
+{
+"q": "What is the name of the national legislature of Germany?",
+"o": [
+"Bundestag",
+"Eduskunta",
+"Jatiya Sangsad",
+"Storting"
+],
+"a": 0
+},
+{
+"q": "Which country’s legislature is called the Riksdag?",
+"o": [
+"Norway",
+"Denmark",
+"Sweden",
+"Finland"
+],
+"a": 2
+},
+{
+"q": "What is the name of the national legislature of Sweden?",
+"o": [
+"Sejm (lower house)",
+"Folketing",
+"Riksdag",
+"Storting"
+],
+"a": 2
+},
+{
+"q": "Which country’s legislature is called the Storting?",
+"o": [
+"Bangladesh",
+"Norway",
+"Russia",
+"Poland"
+],
+"a": 1
+},
+{
+"q": "What is the name of the national legislature of Norway?",
+"o": [
+"Storting",
+"State Duma (lower house)",
+"Cortes Generales",
+"Knesset"
+],
+"a": 0
+},
+{
+"q": "Which country’s legislature is called the Althing?",
+"o": [
+"Iceland",
+"India",
+"Iran",
+"Norway"
+],
+"a": 0
+},
+{
+"q": "What is the name of the national legislature of Iceland?",
+"o": [
+"Grand National Assembly",
+"Althing",
+"Knesset",
+"Islamic Consultative Assembly (Majlis)"
+],
+"a": 1
+},
+{
+"q": "Which country’s legislature is called the Cortes Generales?",
+"o": [
+"Sweden",
+"China",
+"Spain",
+"Turkey"
+],
+"a": 2
+},
+{
+"q": "What is the name of the national legislature of Spain?",
+"o": [
+"Cortes Generales",
+"Sejm (lower house)",
+"Islamic Consultative Assembly (Majlis)",
+"Storting"
+],
+"a": 0
+},
+{
+"q": "Which country’s legislature is called the Sejm (lower house)?",
+"o": [
+"Sweden",
+"Norway",
+"Denmark",
+"Poland"
+],
+"a": 3
+},
+{
+"q": "Which country’s legislature is called the Grand National Assembly?",
+"o": [
+"Turkey",
+"Norway",
+"Russia",
+"China"
+],
+"a": 0
+},
+{
+"q": "What is the name of the national legislature of Turkey?",
+"o": [
+"National People’s Congress",
+"Majlis-e-Shoora",
+"Grand National Assembly",
+"Folketing"
+],
+"a": 2
+},
+{
+"q": "Which country’s legislature is called the Jatiya Sangsad?",
+"o": [
+"India",
+"Germany",
+"Denmark",
+"Bangladesh"
+],
+"a": 3
+},
+{
+"q": "What is the name of the national legislature of Bangladesh?",
+"o": [
+"Jatiya Sangsad",
+"National People’s Congress",
+"Majlis-e-Shoora",
+"State Duma (lower house)"
+],
+"a": 0
+},
+{
+"q": "Which country’s legislature is called the National People’s Congress?",
+"o": [
+"Japan",
+"China",
+"Finland",
+"United States"
+],
+"a": 1
+},
+{
+"q": "What is the name of the national legislature of China?",
+"o": [
+"Riksdag",
+"Grand National Assembly",
+"National People’s Congress",
+"Bundestag"
+],
+"a": 2
+},
+{
+"q": "Which country’s legislature is called the Majlis-e-Shoora?",
+"o": [
+"Pakistan",
+"Russia",
+"Spain",
+"United States"
+],
+"a": 0
+},
+{
+"q": "What is the name of the national legislature of Pakistan?",
+"o": [
+"Majlis-e-Shoora",
+"Islamic Consultative Assembly (Majlis)",
+"Eduskunta",
+"State Duma (lower house)"
+],
+"a": 0
+},
+{
+"q": "Which country’s legislature is called the Eduskunta?",
+"o": [
+"Iceland",
+"Turkey",
+"Iran",
+"Finland"
+],
+"a": 3
+},
+{
+"q": "What is the name of the national legislature of Finland?",
+"o": [
+"Althing",
+"National Diet",
+"Eduskunta",
+"National People’s Congress"
+],
+"a": 2
+},
+{
+"q": "Which country’s legislature is called the Lok Sabha (lower house)?",
+"o": [
+"India",
+"China",
+"Iran",
+"Denmark"
+],
+"a": 0
+},
+{
+"q": "Which country’s legislature is called the Islamic Consultative Assembly (Majlis)?",
+"o": [
+"Turkey",
+"Iran",
+"Russia",
+"Sweden"
+],
+"a": 1
+},
+{
+"q": "What is the name of the national legislature of Iran?",
+"o": [
+"Islamic Consultative Assembly (Majlis)",
+"Riksdag",
+"Folketing",
+"Knesset"
+],
+"a": 0
+},
+{
+"q": "Which country’s legislature is called the Congress?",
+"o": [
+"Denmark",
+"Pakistan",
+"Turkey",
+"United States"
+],
+"a": 3
+},
+{
+"q": "What is the name of the national legislature of United States?",
+"o": [
+"Cortes Generales",
+"Folketing",
+"Lok Sabha (lower house)",
+"Congress"
+],
+"a": 3
+},
+{
+"q": "CIA is (or was) an intelligence or security agency of which country?",
+"o": [
+"Soviet Union",
+"United States",
+"India",
+"East Germany"
+],
+"a": 1
+},
+{
+"q": "MI6 is (or was) an intelligence or security agency of which country?",
+"o": [
+"Australia",
+"United Kingdom",
+"France",
+"Germany"
+],
+"a": 1
+},
+{
+"q": "Mossad is (or was) an intelligence or security agency of which country?",
+"o": [
+"United States",
+"Israel",
+"Soviet Union",
+"Pakistan"
+],
+"a": 1
+},
+{
+"q": "RAW is (or was) an intelligence or security agency of which country?",
+"o": [
+"Israel",
+"France",
+"India",
+"United Kingdom"
+],
+"a": 2
+},
+{
+"q": "KGB is (or was) an intelligence or security agency of which country?",
+"o": [
+"Russia",
+"Israel",
+"Soviet Union",
+"United States"
+],
+"a": 2
+},
+{
+"q": "FSB is (or was) an intelligence or security agency of which country?",
+"o": [
+"India",
+"Germany",
+"Pakistan",
+"Russia"
+],
+"a": 3
+},
+{
+"q": "ISI is (or was) an intelligence or security agency of which country?",
+"o": [
+"Pakistan",
+"Soviet Union",
+"Israel",
+"Australia"
+],
+"a": 0
+},
+{
+"q": "Stasi is (or was) an intelligence or security agency of which country?",
+"o": [
+"East Germany",
+"Soviet Union",
+"Germany",
+"Pakistan"
+],
+"a": 0
+},
+{
+"q": "BND is (or was) an intelligence or security agency of which country?",
+"o": [
+"United States",
+"Germany",
+"Russia",
+"Australia"
+],
+"a": 1
+},
+{
+"q": "DGSE is (or was) an intelligence or security agency of which country?",
+"o": [
+"Israel",
+"United Kingdom",
+"France",
+"Germany"
+],
+"a": 2
+},
+{
+"q": "ASIS is (or was) an intelligence or security agency of which country?",
+"o": [
+"East Germany",
+"Pakistan",
+"France",
+"Australia"
+],
+"a": 3
+},
+{
+"q": "Reuters is a news agency of which country?",
+"o": [
+"Turkey",
+"Iran",
+"United Kingdom",
+"United Arab Emirates"
+],
+"a": 2
+},
+{
+"q": "Which news agency is based in United Kingdom?",
+"o": [
+"WAM",
+"AFP (Agence France-Presse)",
+"Reuters",
+"Associated Press"
+],
+"a": 2
+},
+{
+"q": "Associated Press is a news agency of which country?",
+"o": [
+"South Korea",
+"United States",
+"Russia",
+"Saudi Arabia"
+],
+"a": 1
+},
+{
+"q": "Which news agency is based in United States?",
+"o": [
+"Kyodo",
+"Associated Press",
+"PTI (Press Trust of India)",
+"TASS"
+],
+"a": 1
+},
+{
+"q": "AFP (Agence France-Presse) is a news agency of which country?",
+"o": [
+"Pakistan",
+"United States",
+"France",
+"South Korea"
+],
+"a": 2
+},
+{
+"q": "Which news agency is based in France?",
+"o": [
+"AFP (Agence France-Presse)",
+"PTI (Press Trust of India)",
+"Anadolu Agency",
+"TASS"
+],
+"a": 0
+},
+{
+"q": "TASS is a news agency of which country?",
+"o": [
+"Saudi Arabia",
+"France",
+"Pakistan",
+"Russia"
+],
+"a": 3
+},
+{
+"q": "Which news agency is based in Russia?",
+"o": [
+"Reuters",
+"Associated Press",
+"SPA (Saudi Press Agency)",
+"TASS"
+],
+"a": 3
+},
+{
+"q": "Xinhua is a news agency of which country?",
+"o": [
+"China",
+"Japan",
+"Malaysia",
+"United Arab Emirates"
+],
+"a": 0
+},
+{
+"q": "Which news agency is based in China?",
+"o": [
+"Xinhua",
+"WAM",
+"PTI (Press Trust of India)",
+"Associated Press"
+],
+"a": 0
+},
+{
+"q": "APP (Associated Press of Pakistan) is a news agency of which country?",
+"o": [
+"Malaysia",
+"Pakistan",
+"France",
+"United Kingdom"
+],
+"a": 1
+},
+{
+"q": "Which news agency is based in Pakistan?",
+"o": [
+"APP (Associated Press of Pakistan)",
+"AFP (Agence France-Presse)",
+"Xinhua",
+"SPA (Saudi Press Agency)"
+],
+"a": 0
+},
+{
+"q": "PTI (Press Trust of India) is a news agency of which country?",
+"o": [
+"United States",
+"India",
+"China",
+"United Arab Emirates"
+],
+"a": 1
+},
+{
+"q": "Which news agency is based in India?",
+"o": [
+"Associated Press",
+"Kyodo",
+"PTI (Press Trust of India)",
+"APP (Associated Press of Pakistan)"
+],
+"a": 2
+},
+{
+"q": "Kyodo is a news agency of which country?",
+"o": [
+"Turkey",
+"United Arab Emirates",
+"Malaysia",
+"Japan"
+],
+"a": 3
+},
+{
+"q": "Which news agency is based in Japan?",
+"o": [
+"AFP (Agence France-Presse)",
+"Yonhap",
+"PTI (Press Trust of India)",
+"Kyodo"
+],
+"a": 3
+},
+{
+"q": "IRNA is a news agency of which country?",
+"o": [
+"Pakistan",
+"Iran",
+"Turkey",
+"France"
+],
+"a": 1
+},
+{
+"q": "Which news agency is based in Iran?",
+"o": [
+"PTI (Press Trust of India)",
+"Associated Press",
+"Reuters",
+"IRNA"
+],
+"a": 3
+},
+{
+"q": "Anadolu Agency is a news agency of which country?",
+"o": [
+"Turkey",
+"Saudi Arabia",
+"United States",
+"Iran"
+],
+"a": 0
+},
+{
+"q": "Which news agency is based in Turkey?",
+"o": [
+"Anadolu Agency",
+"TASS",
+"APP (Associated Press of Pakistan)",
+"Yonhap"
+],
+"a": 0
+},
+{
+"q": "Bernama is a news agency of which country?",
+"o": [
+"Russia",
+"India",
+"Malaysia",
+"Turkey"
+],
+"a": 2
+},
+{
+"q": "Which news agency is based in Malaysia?",
+"o": [
+"Bernama",
+"SPA (Saudi Press Agency)",
+"Yonhap",
+"Anadolu Agency"
+],
+"a": 0
+},
+{
+"q": "Yonhap is a news agency of which country?",
+"o": [
+"Turkey",
+"South Korea",
+"United Kingdom",
+"France"
+],
+"a": 1
+},
+{
+"q": "Which news agency is based in South Korea?",
+"o": [
+"Bernama",
+"PTI (Press Trust of India)",
+"Yonhap",
+"APP (Associated Press of Pakistan)"
+],
+"a": 2
+},
+{
+"q": "WAM is a news agency of which country?",
+"o": [
+"Japan",
+"United Arab Emirates",
+"Malaysia",
+"India"
+],
+"a": 1
+},
+{
+"q": "Which news agency is based in United Arab Emirates?",
+"o": [
+"SPA (Saudi Press Agency)",
+"Anadolu Agency",
+"WAM",
+"IRNA"
+],
+"a": 2
+},
+{
+"q": "SPA (Saudi Press Agency) is a news agency of which country?",
+"o": [
+"United Arab Emirates",
+"Saudi Arabia",
+"Iran",
+"Pakistan"
+],
+"a": 1
+},
+{
+"q": "Which news agency is based in Saudi Arabia?",
+"o": [
+"Xinhua",
+"APP (Associated Press of Pakistan)",
+"Anadolu Agency",
+"SPA (Saudi Press Agency)"
+],
+"a": 3
+},
+{
+"q": "10 Downing Street is the official residence or office of whom?",
+"o": [
+"The German President",
+"The British Prime Minister",
+"The US President",
+"The President of Pakistan"
+],
+"a": 1
+},
+{
+"q": "The White House is the official residence or office of whom?",
+"o": [
+"The French President",
+"The British monarch",
+"The President of Pakistan",
+"The US President"
+],
+"a": 3
+},
+{
+"q": "The Élysée Palace is the official residence or office of whom?",
+"o": [
+"The British monarch",
+"The French President",
+"The Indian President",
+"The German President"
+],
+"a": 1
+},
+{
+"q": "Rashtrapati Bhavan is the official residence or office of whom?",
+"o": [
+"The German President",
+"The Indian President",
+"The US President",
+"The British monarch"
+],
+"a": 1
+},
+{
+"q": "Aiwan-e-Sadr is the official residence or office of whom?",
+"o": [
+"The President of Pakistan",
+"The British Prime Minister",
+"The President of Argentina",
+"The Japanese Prime Minister"
+],
+"a": 0
+},
+{
+"q": "Buckingham Palace is the official residence or office of whom?",
+"o": [
+"The British monarch",
+"The French President",
+"The Indian President",
+"The British Prime Minister"
+],
+"a": 0
+},
+{
+"q": "The Kantei is the official residence or office of whom?",
+"o": [
+"The British Prime Minister",
+"The British monarch",
+"The Japanese Prime Minister",
+"The President of Pakistan"
+],
+"a": 2
+},
+{
+"q": "Casa Rosada is the official residence or office of whom?",
+"o": [
+"The British Prime Minister",
+"The President of Argentina",
+"The German President",
+"The French President"
+],
+"a": 1
+},
+{
+"q": "The Quirinal Palace is the official residence or office of whom?",
+"o": [
+"The British Prime Minister",
+"The Italian President",
+"The German President",
+"The French President"
+],
+"a": 1
+},
+{
+"q": "Bellevue Palace is the official residence or office of whom?",
+"o": [
+"The US President",
+"The President of Pakistan",
+"The President of Argentina",
+"The German President"
+],
+"a": 3
+},
+{
+"q": "What is the currency of Japan?",
+"o": [
+"Rand",
+"Forint",
+"Dinar",
+"Yen"
+],
+"a": 3
+},
+{
+"q": "What is the currency of China?",
+"o": [
+"Dinar",
+"Pound sterling",
+"Dong",
+"Renminbi (yuan)"
+],
+"a": 3
+},
+{
+"q": "What is the currency of South Korea?",
+"o": [
+"Riyal",
+"Yen",
+"Forint",
+"Won"
+],
+"a": 3
+},
+{
+"q": "What is the currency of Thailand?",
+"o": [
+"Ngultrum",
+"Dong",
+"Baht",
+"Ruble"
+],
+"a": 2
+},
+{
+"q": "What is the currency of Myanmar?",
+"o": [
+"Baht",
+"Kyat",
+"Euro",
+"Hryvnia"
+],
+"a": 1
+},
+{
+"q": "What is the currency of Bangladesh?",
+"o": [
+"Forint",
+"Zloty",
+"Taka",
+"Dram"
+],
+"a": 2
+},
+{
+"q": "What is the currency of Afghanistan?",
+"o": [
+"Rand",
+"Afghani",
+"Taka",
+"Krona"
+],
+"a": 1
+},
+{
+"q": "What is the currency of Saudi Arabia?",
+"o": [
+"Riyal",
+"Pound sterling",
+"Zloty",
+"Renminbi (yuan)"
+],
+"a": 0
+},
+{
+"q": "What is the currency of United Arab Emirates?",
+"o": [
+"Baht",
+"Dirham",
+"Birr",
+"Ngultrum"
+],
+"a": 1
+},
+{
+"q": "What is the currency of Kuwait?",
+"o": [
+"Dinar",
+"Euro",
+"Cedi",
+"Riyal"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Turkey?",
+"o": [
+"Birr",
+"Euro",
+"Tenge",
+"Lira"
+],
+"a": 3
+},
+{
+"q": "What is the currency of Malaysia?",
+"o": [
+"Rupiah",
+"Lira",
+"Ringgit",
+"Hryvnia"
+],
+"a": 2
+},
+{
+"q": "What is the currency of Indonesia?",
+"o": [
+"Rupiah",
+"Won",
+"Cedi",
+"Dirham"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Russia?",
+"o": [
+"Ruble",
+"Zloty",
+"Hryvnia",
+"Somoni"
+],
+"a": 0
+},
+{
+"q": "What is the currency of South Africa?",
+"o": [
+"Rand",
+"Real",
+"Ruble",
+"Lari"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Nigeria?",
+"o": [
+"Naira",
+"Birr",
+"Lari",
+"Yen"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Brazil?",
+"o": [
+"Real",
+"Peso",
+"Lari",
+"Ruble"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Mexico?",
+"o": [
+"Baht",
+"Birr",
+"Somoni",
+"Peso"
+],
+"a": 3
+},
+{
+"q": "What is the currency of Vietnam?",
+"o": [
+"Dong",
+"Rupiah",
+"Rand",
+"Peso"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Bhutan?",
+"o": [
+"Won",
+"Shekel",
+"Real",
+"Ngultrum"
+],
+"a": 3
+},
+{
+"q": "What is the currency of Maldives?",
+"o": [
+"Rufiyaa",
+"Cedi",
+"Yen",
+"Rupiah"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Israel?",
+"o": [
+"Baht",
+"Euro",
+"Shekel",
+"Swiss franc"
+],
+"a": 2
+},
+{
+"q": "What is the currency of Kazakhstan?",
+"o": [
+"Peso",
+"Tenge",
+"Dirham",
+"Dong"
+],
+"a": 1
+},
+{
+"q": "What is the currency of Tajikistan?",
+"o": [
+"Cedi",
+"Somoni",
+"Shekel",
+"Birr"
+],
+"a": 1
+},
+{
+"q": "What is the currency of Georgia?",
+"o": [
+"Lari",
+"Rand",
+"Pound sterling",
+"Ringgit"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Armenia?",
+"o": [
+"Euro",
+"Real",
+"Dram",
+"Birr"
+],
+"a": 2
+},
+{
+"q": "What is the currency of Poland?",
+"o": [
+"Dinar",
+"Renminbi (yuan)",
+"Zloty",
+"Afghani"
+],
+"a": 2
+},
+{
+"q": "What is the currency of Hungary?",
+"o": [
+"Dram",
+"Forint",
+"Ruble",
+"Dinar"
+],
+"a": 1
+},
+{
+"q": "What is the currency of Ukraine?",
+"o": [
+"Ngultrum",
+"Hryvnia",
+"Somoni",
+"Rand"
+],
+"a": 1
+},
+{
+"q": "What is the currency of Ethiopia?",
+"o": [
+"Birr",
+"Rupiah",
+"Won",
+"Yen"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Ghana?",
+"o": [
+"Kyat",
+"Cedi",
+"Tenge",
+"Zloty"
+],
+"a": 1
+},
+{
+"q": "What is the currency of Switzerland?",
+"o": [
+"Swiss franc",
+"Rand",
+"Riyal",
+"Ringgit"
+],
+"a": 0
+},
+{
+"q": "What is the currency of Sweden?",
+"o": [
+"Ruble",
+"Krona",
+"Lari",
+"Cedi"
+],
+"a": 1
+},
+{
+"q": "What is the currency of Portugal?",
+"o": [
+"Zloty",
+"Renminbi (yuan)",
+"Peso",
+"Euro"
+],
+"a": 3
+},
+{
+"q": "What is the currency of United Kingdom?",
+"o": [
+"Rand",
+"Kyat",
+"Pound sterling",
+"Yen"
+],
+"a": 2
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Knesset</td><td><b>Israel</b></td></tr><tr><td>National Diet</td><td><b>Japan</b></td></tr><tr><td>Folketing</td><td><b>Denmark</b></td></tr><tr><td>State Duma (lower house)</td><td><b>Russia</b></td></tr><tr><td>Bundestag</td><td><b>Germany</b></td></tr><tr><td>Riksdag</td><td><b>Sweden</b></td></tr><tr><td>Storting</td><td><b>Norway</b></td></tr><tr><td>Althing</td><td><b>Iceland</b></td></tr><tr><td>Cortes Generales</td><td><b>Spain</b></td></tr><tr><td>Sejm (lower house)</td><td><b>Poland</b></td></tr><tr><td>Grand National Assembly</td><td><b>Turkey</b></td></tr><tr><td>Jatiya Sangsad</td><td><b>Bangladesh</b></td></tr><tr><td>National People’s Congress</td><td><b>China</b></td></tr><tr><td>Majlis-e-Shoora</td><td><b>Pakistan</b></td></tr><tr><td>Eduskunta</td><td><b>Finland</b></td></tr><tr><td>Lok Sabha (lower house)</td><td><b>India</b></td></tr><tr><td>Islamic Consultative Assembly (Majlis)</td><td><b>Iran</b></td></tr><tr><td>Congress</td><td><b>United States</b></td></tr><tr><td>CIA</td><td><b>United States</b></td></tr><tr><td>MI6</td><td><b>United Kingdom</b></td></tr><tr><td>Mossad</td><td><b>Israel</b></td></tr><tr><td>RAW</td><td><b>India</b></td></tr><tr><td>KGB</td><td><b>Soviet Union</b></td></tr><tr><td>FSB</td><td><b>Russia</b></td></tr><tr><td>ISI</td><td><b>Pakistan</b></td></tr><tr><td>Stasi</td><td><b>East Germany</b></td></tr><tr><td>BND</td><td><b>Germany</b></td></tr><tr><td>DGSE</td><td><b>France</b></td></tr><tr><td>ASIS</td><td><b>Australia</b></td></tr><tr><td>Reuters</td><td><b>United Kingdom</b></td></tr><tr><td>Associated Press</td><td><b>United States</b></td></tr><tr><td>AFP (Agence France-Presse)</td><td><b>France</b></td></tr><tr><td>TASS</td><td><b>Russia</b></td></tr><tr><td>Xinhua</td><td><b>China</b></td></tr><tr><td>APP (Associated Press of Pakistan)</td><td><b>Pakistan</b></td></tr><tr><td>PTI (Press Trust of India)</td><td><b>India</b></td></tr><tr><td>Kyodo</td><td><b>Japan</b></td></tr><tr><td>IRNA</td><td><b>Iran</b></td></tr><tr><td>Anadolu Agency</td><td><b>Turkey</b></td></tr><tr><td>Bernama</td><td><b>Malaysia</b></td></tr><tr><td>Yonhap</td><td><b>South Korea</b></td></tr><tr><td>WAM</td><td><b>United Arab Emirates</b></td></tr><tr><td>SPA (Saudi Press Agency)</td><td><b>Saudi Arabia</b></td></tr><tr><td>10 Downing Street</td><td><b>The British Prime Minister</b></td></tr><tr><td>The White House</td><td><b>The US President</b></td></tr><tr><td>The Élysée Palace</td><td><b>The French President</b></td></tr><tr><td>Rashtrapati Bhavan</td><td><b>The Indian President</b></td></tr><tr><td>Aiwan-e-Sadr</td><td><b>The President of Pakistan</b></td></tr><tr><td>Buckingham Palace</td><td><b>The British monarch</b></td></tr><tr><td>The Kantei</td><td><b>The Japanese Prime Minister</b></td></tr><tr><td>Casa Rosada</td><td><b>The President of Argentina</b></td></tr><tr><td>The Quirinal Palace</td><td><b>The Italian President</b></td></tr><tr><td>Bellevue Palace</td><td><b>The German President</b></td></tr><tr><td>Japan</td><td><b>Yen</b></td></tr><tr><td>China</td><td><b>Renminbi (yuan)</b></td></tr><tr><td>South Korea</td><td><b>Won</b></td></tr><tr><td>Thailand</td><td><b>Baht</b></td></tr><tr><td>Myanmar</td><td><b>Kyat</b></td></tr><tr><td>Bangladesh</td><td><b>Taka</b></td></tr><tr><td>Afghanistan</td><td><b>Afghani</b></td></tr><tr><td>Saudi Arabia</td><td><b>Riyal</b></td></tr><tr><td>United Arab Emirates</td><td><b>Dirham</b></td></tr><tr><td>Kuwait</td><td><b>Dinar</b></td></tr><tr><td>Turkey</td><td><b>Lira</b></td></tr><tr><td>Malaysia</td><td><b>Ringgit</b></td></tr><tr><td>Indonesia</td><td><b>Rupiah</b></td></tr><tr><td>Russia</td><td><b>Ruble</b></td></tr><tr><td>South Africa</td><td><b>Rand</b></td></tr><tr><td>Nigeria</td><td><b>Naira</b></td></tr><tr><td>Brazil</td><td><b>Real</b></td></tr><tr><td>Mexico</td><td><b>Peso</b></td></tr><tr><td>Vietnam</td><td><b>Dong</b></td></tr><tr><td>Bhutan</td><td><b>Ngultrum</b></td></tr><tr><td>Maldives</td><td><b>Rufiyaa</b></td></tr><tr><td>Israel</td><td><b>Shekel</b></td></tr><tr><td>Kazakhstan</td><td><b>Tenge</b></td></tr><tr><td>Tajikistan</td><td><b>Somoni</b></td></tr><tr><td>Georgia</td><td><b>Lari</b></td></tr><tr><td>Armenia</td><td><b>Dram</b></td></tr><tr><td>Poland</td><td><b>Zloty</b></td></tr><tr><td>Hungary</td><td><b>Forint</b></td></tr><tr><td>Ukraine</td><td><b>Hryvnia</b></td></tr><tr><td>Ethiopia</td><td><b>Birr</b></td></tr><tr><td>Ghana</td><td><b>Cedi</b></td></tr><tr><td>Switzerland</td><td><b>Swiss franc</b></td></tr><tr><td>Sweden</td><td><b>Krona</b></td></tr><tr><td>Portugal</td><td><b>Euro</b></td></tr><tr><td>United Kingdom</td><td><b>Pound sterling</b></td></tr></tbody></table></div>"
+},
+{
+"name": "Political, Economic and Diplomatic Terms",
+"qs": [
+{
+"q": "What does \"Hung parliament\" mean?",
+"o": [
+"No party has an outright majority in parliament",
+"Minimal state interference in the economy",
+"A formal charge against a high official for misconduct",
+"High inflation combined with stagnant growth and unemployment"
+],
+"a": 0
+},
+{
+"q": "Which term means: No party has an outright majority in parliament?",
+"o": [
+"Ultimatum",
+"Track II diplomacy",
+"Hung parliament",
+"Devaluation"
+],
+"a": 2
+},
+{
+"q": "What does \"Shadow cabinet\" mean?",
+"o": [
+"Unofficial dialogue between non-state participants",
+"A parliament with two houses",
+"Senior opposition members who mirror government ministers",
+"Drawing constituency boundaries to favour a party"
+],
+"a": 2
+},
+{
+"q": "Which term means: Senior opposition members who mirror government ministers?",
+"o": [
+"Hung parliament",
+"Dumping",
+"Shadow cabinet",
+"Track II diplomacy"
+],
+"a": 2
+},
+{
+"q": "What does \"Track II diplomacy\" mean?",
+"o": [
+"Senior opposition members who mirror government ministers",
+"Exporting goods below their home-market price",
+"Covert supporters of an enemy inside a country",
+"Unofficial dialogue between non-state participants"
+],
+"a": 3
+},
+{
+"q": "Which term means: Unofficial dialogue between non-state participants?",
+"o": [
+"Fiscal policy",
+"Gresham’s law",
+"Track II diplomacy",
+"Deflation"
+],
+"a": 2
+},
+{
+"q": "What does \"Laissez-faire\" mean?",
+"o": [
+"A diplomat declared unacceptable by the host country",
+"Minimal state interference in the economy",
+"An official serving out a term after a successor is chosen",
+"Drawing constituency boundaries to favour a party"
+],
+"a": 1
+},
+{
+"q": "Which term means: Minimal state interference in the economy?",
+"o": [
+"Hung parliament",
+"Gerrymandering",
+"Shadow cabinet",
+"Laissez-faire"
+],
+"a": 3
+},
+{
+"q": "What does \"Brain drain\" mean?",
+"o": [
+"Emigration of skilled and educated people",
+"The easing of tension between rival states",
+"An official ban on trade with a country",
+"Minimal state interference in the economy"
+],
+"a": 0
+},
+{
+"q": "Which term means: Emigration of skilled and educated people?",
+"o": [
+"Shadow cabinet",
+"Brain drain",
+"Gresham’s law",
+"Fiscal policy"
+],
+"a": 1
+},
+{
+"q": "What does \"Bear market\" mean?",
+"o": [
+"Rule by the wealthy",
+"Covert supporters of an enemy inside a country",
+"A market in which prices are falling",
+"A final demand backed by a threat"
+],
+"a": 2
+},
+{
+"q": "Which term means: A market in which prices are falling?",
+"o": [
+"Shadow cabinet",
+"Hung parliament",
+"Bear market",
+"Bicameral legislature"
+],
+"a": 2
+},
+{
+"q": "What does \"Bull market\" mean?",
+"o": [
+"A parliament with two houses",
+"A market in which prices are rising",
+"The easing of tension between rival states",
+"The minimum number of members needed to conduct business"
+],
+"a": 1
+},
+{
+"q": "Which term means: A market in which prices are rising?",
+"o": [
+"Plutocracy",
+"Bull market",
+"Deflation",
+"Theocracy"
+],
+"a": 1
+},
+{
+"q": "What does \"Filibuster\" mean?",
+"o": [
+"Exporting goods below their home-market price",
+"A market in which prices are falling",
+"Prolonged speaking to delay or block a vote",
+"An official serving out a term after a successor is chosen"
+],
+"a": 2
+},
+{
+"q": "Which term means: Prolonged speaking to delay or block a vote?",
+"o": [
+"Persona non grata",
+"Détente",
+"Bull market",
+"Filibuster"
+],
+"a": 3
+},
+{
+"q": "What does \"Gerrymandering\" mean?",
+"o": [
+"Drawing constituency boundaries to favour a party",
+"An official lowering of a currency’s value",
+"Unofficial dialogue between non-state participants",
+"Government by religious authority"
+],
+"a": 0
+},
+{
+"q": "Which term means: Drawing constituency boundaries to favour a party?",
+"o": [
+"Gresham’s law",
+"Bull market",
+"Gerrymandering",
+"Track II diplomacy"
+],
+"a": 2
+},
+{
+"q": "What does \"Lame duck\" mean?",
+"o": [
+"A measure of income inequality",
+"The easing of tension between rival states",
+"A general fall in the price level",
+"An official serving out a term after a successor is chosen"
+],
+"a": 3
+},
+{
+"q": "Which term means: An official serving out a term after a successor is chosen?",
+"o": [
+"Gini coefficient",
+"Protectionism",
+"Lame duck",
+"Détente"
+],
+"a": 2
+},
+{
+"q": "What does \"Veto\" mean?",
+"o": [
+"High inflation combined with stagnant growth and unemployment",
+"A measure of income inequality",
+"The power to reject a decision or proposal",
+"Exporting goods below their home-market price"
+],
+"a": 2
+},
+{
+"q": "Which term means: The power to reject a decision or proposal?",
+"o": [
+"Veto",
+"Monetary policy",
+"Plutocracy",
+"Fiscal policy"
+],
+"a": 0
+},
+{
+"q": "What does \"Quorum\" mean?",
+"o": [
+"The minimum number of members needed to conduct business",
+"Unofficial dialogue between non-state participants",
+"Rule by the wealthy",
+"Shielding domestic industry with tariffs and quotas"
+],
+"a": 0
+},
+{
+"q": "Which term means: The minimum number of members needed to conduct business?",
+"o": [
+"Bull market",
+"Quorum",
+"Gini coefficient",
+"Brain drain"
+],
+"a": 1
+},
+{
+"q": "What does \"Referendum\" mean?",
+"o": [
+"A direct vote of the people on a single question",
+"Rule by the wealthy",
+"Cutting public spending to reduce a deficit",
+"Shielding domestic industry with tariffs and quotas"
+],
+"a": 0
+},
+{
+"q": "Which term means: A direct vote of the people on a single question?",
+"o": [
+"Fiscal policy",
+"Protectionism",
+"Veto",
+"Referendum"
+],
+"a": 3
+},
+{
+"q": "What does \"Persona non grata\" mean?",
+"o": [
+"A diplomat declared unacceptable by the host country",
+"An official lowering of a currency’s value",
+"An official ban on trade with a country",
+"Cutting public spending to reduce a deficit"
+],
+"a": 0
+},
+{
+"q": "Which term means: A diplomat declared unacceptable by the host country?",
+"o": [
+"Stagflation",
+"Persona non grata",
+"Plutocracy",
+"Ultimatum"
+],
+"a": 1
+},
+{
+"q": "What does \"Détente\" mean?",
+"o": [
+"A measure of income inequality",
+"The easing of tension between rival states",
+"A diplomat declared unacceptable by the host country",
+"A final demand backed by a threat"
+],
+"a": 1
+},
+{
+"q": "Which term means: The easing of tension between rival states?",
+"o": [
+"Plutocracy",
+"Austerity",
+"Détente",
+"Protectionism"
+],
+"a": 2
+},
+{
+"q": "What does \"Embargo\" mean?",
+"o": [
+"An official lowering of a currency’s value",
+"An official ban on trade with a country",
+"An official serving out a term after a successor is chosen",
+"A diplomat declared unacceptable by the host country"
+],
+"a": 1
+},
+{
+"q": "Which term means: An official ban on trade with a country?",
+"o": [
+"Track II diplomacy",
+"Stagflation",
+"Embargo",
+"Fifth column"
+],
+"a": 2
+},
+{
+"q": "What does \"Stagflation\" mean?",
+"o": [
+"An official serving out a term after a successor is chosen",
+"Minimal state interference in the economy",
+"Prolonged speaking to delay or block a vote",
+"High inflation combined with stagnant growth and unemployment"
+],
+"a": 3
+},
+{
+"q": "Which term means: High inflation combined with stagnant growth and unemployment?",
+"o": [
+"Devaluation",
+"Quorum",
+"Stagflation",
+"Gresham’s law"
+],
+"a": 2
+},
+{
+"q": "What does \"Deflation\" mean?",
+"o": [
+"Exporting goods below their home-market price",
+"High inflation combined with stagnant growth and unemployment",
+"A general fall in the price level",
+"Rule by the wealthy"
+],
+"a": 2
+},
+{
+"q": "Which term means: A general fall in the price level?",
+"o": [
+"Brain drain",
+"Deflation",
+"Persona non grata",
+"Fiscal policy"
+],
+"a": 1
+},
+{
+"q": "What does \"Devaluation\" mean?",
+"o": [
+"Senior opposition members who mirror government ministers",
+"A measure of income inequality",
+"An official lowering of a currency’s value",
+"Unofficial dialogue between non-state participants"
+],
+"a": 2
+},
+{
+"q": "Which term means: An official lowering of a currency’s value?",
+"o": [
+"Devaluation",
+"Oligarchy",
+"Gerrymandering",
+"Deflation"
+],
+"a": 0
+},
+{
+"q": "What does \"Austerity\" mean?",
+"o": [
+"Cutting public spending to reduce a deficit",
+"Government taxation and spending decisions",
+"The power to reject a decision or proposal",
+"A measure of income inequality"
+],
+"a": 0
+},
+{
+"q": "Which term means: Cutting public spending to reduce a deficit?",
+"o": [
+"Gerrymandering",
+"Bull market",
+"Lame duck",
+"Austerity"
+],
+"a": 3
+},
+{
+"q": "What does \"Fiscal policy\" mean?",
+"o": [
+"Covert supporters of an enemy inside a country",
+"A final demand backed by a threat",
+"Government taxation and spending decisions",
+"A market in which prices are rising"
+],
+"a": 2
+},
+{
+"q": "Which term means: Government taxation and spending decisions?",
+"o": [
+"Fiscal policy",
+"Stagflation",
+"Plutocracy",
+"Devaluation"
+],
+"a": 0
+},
+{
+"q": "What does \"Monetary policy\" mean?",
+"o": [
+"A direct vote of the people on a single question",
+"Prolonged speaking to delay or block a vote",
+"Central bank control of money supply and interest rates",
+"Drawing constituency boundaries to favour a party"
+],
+"a": 2
+},
+{
+"q": "Which term means: Central bank control of money supply and interest rates?",
+"o": [
+"Monetary policy",
+"Veto",
+"Brain drain",
+"Gresham’s law"
+],
+"a": 0
+},
+{
+"q": "What does \"Gini coefficient\" mean?",
+"o": [
+"Government taxation and spending decisions",
+"A measure of income inequality",
+"Exporting goods below their home-market price",
+"A parliament with two houses"
+],
+"a": 1
+},
+{
+"q": "Which term means: A measure of income inequality?",
+"o": [
+"Détente",
+"Embargo",
+"Gini coefficient",
+"Ultimatum"
+],
+"a": 2
+},
+{
+"q": "What does \"Dumping\" mean?",
+"o": [
+"Government taxation and spending decisions",
+"A diplomat declared unacceptable by the host country",
+"Exporting goods below their home-market price",
+"Senior opposition members who mirror government ministers"
+],
+"a": 2
+},
+{
+"q": "Which term means: Exporting goods below their home-market price?",
+"o": [
+"Veto",
+"Lame duck",
+"Dumping",
+"Track II diplomacy"
+],
+"a": 2
+},
+{
+"q": "What does \"Protectionism\" mean?",
+"o": [
+"Emigration of skilled and educated people",
+"Minimal state interference in the economy",
+"Rule by a small group",
+"Shielding domestic industry with tariffs and quotas"
+],
+"a": 3
+},
+{
+"q": "Which term means: Shielding domestic industry with tariffs and quotas?",
+"o": [
+"Embargo",
+"Protectionism",
+"Lame duck",
+"Impeachment"
+],
+"a": 1
+},
+{
+"q": "What does \"Gresham’s law\" mean?",
+"o": [
+"Bad money drives out good",
+"Shielding domestic industry with tariffs and quotas",
+"Government by religious authority",
+"A general fall in the price level"
+],
+"a": 0
+},
+{
+"q": "Which term means: Bad money drives out good?",
+"o": [
+"Gresham’s law",
+"Fiscal policy",
+"Shadow cabinet",
+"Deflation"
+],
+"a": 0
+},
+{
+"q": "What does \"Impeachment\" mean?",
+"o": [
+"A formal charge against a high official for misconduct",
+"Exporting goods below their home-market price",
+"Cutting public spending to reduce a deficit",
+"Government taxation and spending decisions"
+],
+"a": 0
+},
+{
+"q": "Which term means: A formal charge against a high official for misconduct?",
+"o": [
+"Track II diplomacy",
+"Impeachment",
+"Filibuster",
+"Quorum"
+],
+"a": 1
+},
+{
+"q": "What does \"Bicameral legislature\" mean?",
+"o": [
+"Drawing constituency boundaries to favour a party",
+"Rule by the wealthy",
+"A final demand backed by a threat",
+"A parliament with two houses"
+],
+"a": 3
+},
+{
+"q": "Which term means: A parliament with two houses?",
+"o": [
+"Gini coefficient",
+"Austerity",
+"Monetary policy",
+"Bicameral legislature"
+],
+"a": 3
+},
+{
+"q": "What does \"Theocracy\" mean?",
+"o": [
+"Government by religious authority",
+"Emigration of skilled and educated people",
+"A measure of income inequality",
+"A formal charge against a high official for misconduct"
+],
+"a": 0
+},
+{
+"q": "Which term means: Government by religious authority?",
+"o": [
+"Gerrymandering",
+"Filibuster",
+"Gresham’s law",
+"Theocracy"
+],
+"a": 3
+},
+{
+"q": "What does \"Oligarchy\" mean?",
+"o": [
+"Covert supporters of an enemy inside a country",
+"Bad money drives out good",
+"A market in which prices are rising",
+"Rule by a small group"
+],
+"a": 3
+},
+{
+"q": "Which term means: Rule by a small group?",
+"o": [
+"Shadow cabinet",
+"Oligarchy",
+"Veto",
+"Impeachment"
+],
+"a": 1
+},
+{
+"q": "What does \"Plutocracy\" mean?",
+"o": [
+"Shielding domestic industry with tariffs and quotas",
+"A market in which prices are falling",
+"Prolonged speaking to delay or block a vote",
+"Rule by the wealthy"
+],
+"a": 3
+},
+{
+"q": "Which term means: Rule by the wealthy?",
+"o": [
+"Fifth column",
+"Devaluation",
+"Embargo",
+"Plutocracy"
+],
+"a": 3
+},
+{
+"q": "What does \"Fifth column\" mean?",
+"o": [
+"A market in which prices are falling",
+"Covert supporters of an enemy inside a country",
+"A parliament with two houses",
+"Government taxation and spending decisions"
+],
+"a": 1
+},
+{
+"q": "Which term means: Covert supporters of an enemy inside a country?",
+"o": [
+"Fifth column",
+"Détente",
+"Oligarchy",
+"Shadow cabinet"
+],
+"a": 0
+},
+{
+"q": "What does \"Ultimatum\" mean?",
+"o": [
+"Government by religious authority",
+"An official serving out a term after a successor is chosen",
+"High inflation combined with stagnant growth and unemployment",
+"A final demand backed by a threat"
+],
+"a": 3
+},
+{
+"q": "Which term means: A final demand backed by a threat?",
+"o": [
+"Referendum",
+"Protectionism",
+"Deflation",
+"Ultimatum"
+],
+"a": 3
+},
+{
+"q": "Which market collapse was central to the 2008 global financial crisis?",
+"o": [
+"The Chinese stock market",
+"The oil market",
+"The European bond market",
+"The US housing and mortgage market"
+],
+"a": 3
+},
+{
+"q": "How often does the presidency of the UN Security Council rotate?",
+"o": [
+"Every year",
+"Every month",
+"Every two years",
+"Every six months"
+],
+"a": 1
+},
+{
+"q": "Which country has no single codified constitution?",
+"o": [
+"United Kingdom",
+"United States",
+"India",
+"France"
+],
+"a": 0
+},
+{
+"q": "A vote of no confidence is moved to remove whom?",
+"o": [
+"A government or its head",
+"The army chief",
+"A judge of the High Court",
+"A provincial governor"
+],
+"a": 0
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Hung parliament</td><td><b>No party has an outright majority in parliament</b></td></tr><tr><td>Shadow cabinet</td><td><b>Senior opposition members who mirror government ministers</b></td></tr><tr><td>Track II diplomacy</td><td><b>Unofficial dialogue between non-state participants</b></td></tr><tr><td>Laissez-faire</td><td><b>Minimal state interference in the economy</b></td></tr><tr><td>Brain drain</td><td><b>Emigration of skilled and educated people</b></td></tr><tr><td>Bear market</td><td><b>A market in which prices are falling</b></td></tr><tr><td>Bull market</td><td><b>A market in which prices are rising</b></td></tr><tr><td>Filibuster</td><td><b>Prolonged speaking to delay or block a vote</b></td></tr><tr><td>Gerrymandering</td><td><b>Drawing constituency boundaries to favour a party</b></td></tr><tr><td>Lame duck</td><td><b>An official serving out a term after a successor is chosen</b></td></tr><tr><td>Veto</td><td><b>The power to reject a decision or proposal</b></td></tr><tr><td>Quorum</td><td><b>The minimum number of members needed to conduct business</b></td></tr><tr><td>Referendum</td><td><b>A direct vote of the people on a single question</b></td></tr><tr><td>Persona non grata</td><td><b>A diplomat declared unacceptable by the host country</b></td></tr><tr><td>Détente</td><td><b>The easing of tension between rival states</b></td></tr><tr><td>Embargo</td><td><b>An official ban on trade with a country</b></td></tr><tr><td>Stagflation</td><td><b>High inflation combined with stagnant growth and unemployment</b></td></tr><tr><td>Deflation</td><td><b>A general fall in the price level</b></td></tr><tr><td>Devaluation</td><td><b>An official lowering of a currency’s value</b></td></tr><tr><td>Austerity</td><td><b>Cutting public spending to reduce a deficit</b></td></tr><tr><td>Fiscal policy</td><td><b>Government taxation and spending decisions</b></td></tr><tr><td>Monetary policy</td><td><b>Central bank control of money supply and interest rates</b></td></tr><tr><td>Gini coefficient</td><td><b>A measure of income inequality</b></td></tr><tr><td>Dumping</td><td><b>Exporting goods below their home-market price</b></td></tr><tr><td>Protectionism</td><td><b>Shielding domestic industry with tariffs and quotas</b></td></tr><tr><td>Gresham’s law</td><td><b>Bad money drives out good</b></td></tr><tr><td>Impeachment</td><td><b>A formal charge against a high official for misconduct</b></td></tr><tr><td>Bicameral legislature</td><td><b>A parliament with two houses</b></td></tr><tr><td>Theocracy</td><td><b>Government by religious authority</b></td></tr><tr><td>Oligarchy</td><td><b>Rule by a small group</b></td></tr><tr><td>Plutocracy</td><td><b>Rule by the wealthy</b></td></tr><tr><td>Fifth column</td><td><b>Covert supporters of an enemy inside a country</b></td></tr><tr><td>Ultimatum</td><td><b>A final demand backed by a threat</b></td></tr><tr><td>Which market collapse was central to the 2008 global financial crisis?</td><td><b>The US housing and mortgage market</b></td></tr><tr><td>How often does the presidency of the UN Security Council rotate?</td><td><b>Every month</b></td></tr><tr><td>Which country has no single codified constitution?</td><td><b>United Kingdom</b></td></tr><tr><td>A vote of no confidence is moved to remove whom?</td><td><b>A government or its head</b></td></tr></tbody></table></div>"
+},
+{
+"name": "Fields of Study, Arts and Hobbies",
+"qs": [
+{
+"q": "What is studied or practised in \"Philately\"?",
+"o": [
+"Collecting postage stamps",
+"Human societies and cultures",
+"Fossils",
+"Compiling dictionaries"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Collecting postage stamps?",
+"o": [
+"Philately",
+"Penology",
+"Lexicography",
+"Oncology"
+],
+"a": 0
+},
+{
+"q": "What is studied or practised in \"Numismatics\"?",
+"o": [
+"Coins and currency",
+"Collecting postage stamps",
+"Bee-keeping",
+"Poisons"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Coins and currency?",
+"o": [
+"Oncology",
+"Herpetology",
+"Numismatics",
+"Apiculture"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Pedagogy\"?",
+"o": [
+"Teaching",
+"Knowledge",
+"Earthquakes",
+"Care of the elderly"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Teaching?",
+"o": [
+"Pedagogy",
+"Speleology",
+"Criminology",
+"Mycology"
+],
+"a": 0
+},
+{
+"q": "What is studied or practised in \"Epistemology\"?",
+"o": [
+"The kidneys",
+"Reptiles and amphibians",
+"Knowledge",
+"Decorative handwriting"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: Knowledge?",
+"o": [
+"Epistemology",
+"Entomology",
+"Psychology",
+"Apiculture"
+],
+"a": 0
+},
+{
+"q": "What is studied or practised in \"Aesthetics\"?",
+"o": [
+"Bee-keeping",
+"Compiling dictionaries",
+"Beauty and taste",
+"Reptiles and amphibians"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: Beauty and taste?",
+"o": [
+"Ornithology",
+"Penology",
+"Nephrology",
+"Aesthetics"
+],
+"a": 3
+},
+{
+"q": "What is studied or practised in \"Ornithology\"?",
+"o": [
+"Human societies and cultures",
+"Cancer",
+"Birds",
+"Reptiles and amphibians"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: Birds?",
+"o": [
+"Meteorology",
+"Ornithology",
+"Numismatics",
+"Penology"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Entomology\"?",
+"o": [
+"Medical care of children",
+"Insects",
+"Fungi",
+"Coins and currency"
+],
+"a": 1
+},
+{
+"q": "Which term names the study or practice of: Insects?",
+"o": [
+"Penology",
+"Ornithology",
+"Entomology",
+"Anthropology"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Ichthyology\"?",
+"o": [
+"Fish",
+"Cancer",
+"The kidneys",
+"Bee-keeping"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Fish?",
+"o": [
+"Toxicology",
+"Ichthyology",
+"Archaeology",
+"Herpetology"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Herpetology\"?",
+"o": [
+"Reptiles and amphibians",
+"Silk production",
+"Cancer",
+"The kidneys"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Reptiles and amphibians?",
+"o": [
+"Numismatics",
+"Speleology",
+"Herpetology",
+"Calligraphy"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Mycology\"?",
+"o": [
+"Punishment and prisons",
+"Fungi",
+"Fish",
+"Remains of past human life"
+],
+"a": 1
+},
+{
+"q": "Which term names the study or practice of: Fungi?",
+"o": [
+"Paediatrics",
+"Apiculture",
+"Mycology",
+"Horticulture"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Cardiology\"?",
+"o": [
+"Insects",
+"Human societies and cultures",
+"The heart",
+"Making maps"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: The heart?",
+"o": [
+"Cardiology",
+"Epistemology",
+"Pisciculture",
+"Ornithology"
+],
+"a": 0
+},
+{
+"q": "What is studied or practised in \"Nephrology\"?",
+"o": [
+"Human populations",
+"The kidneys",
+"Remains of past human life",
+"The skin"
+],
+"a": 1
+},
+{
+"q": "Which term names the study or practice of: The kidneys?",
+"o": [
+"Paediatrics",
+"Horticulture",
+"Nephrology",
+"Philately"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Dermatology\"?",
+"o": [
+"The skin",
+"Poisons",
+"Caves",
+"Fish farming"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: The skin?",
+"o": [
+"Lexicography",
+"Horticulture",
+"Paediatrics",
+"Dermatology"
+],
+"a": 3
+},
+{
+"q": "What is studied or practised in \"Ophthalmology\"?",
+"o": [
+"The eyes",
+"Collecting postage stamps",
+"Bee-keeping",
+"Making maps"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: The eyes?",
+"o": [
+"Ophthalmology",
+"Anthropology",
+"Entomology",
+"Oncology"
+],
+"a": 0
+},
+{
+"q": "What is studied or practised in \"Oncology\"?",
+"o": [
+"Cancer",
+"Caves",
+"Family history",
+"The eyes"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Cancer?",
+"o": [
+"Archaeology",
+"Demography",
+"Penology",
+"Oncology"
+],
+"a": 3
+},
+{
+"q": "What is studied or practised in \"Seismology\"?",
+"o": [
+"Earthquakes",
+"Reptiles and amphibians",
+"Origins of words",
+"Human societies and cultures"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Earthquakes?",
+"o": [
+"Demography",
+"Seismology",
+"Epistemology",
+"Horticulture"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Meteorology\"?",
+"o": [
+"Weather and climate",
+"The kidneys",
+"Poisons",
+"Birds"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Weather and climate?",
+"o": [
+"Meteorology",
+"Cardiology",
+"Speleology",
+"Genealogy"
+],
+"a": 0
+},
+{
+"q": "What is studied or practised in \"Cartography\"?",
+"o": [
+"Medical care of children",
+"Composing dance",
+"Reptiles and amphibians",
+"Making maps"
+],
+"a": 3
+},
+{
+"q": "Which term names the study or practice of: Making maps?",
+"o": [
+"Apiculture",
+"Choreography",
+"Cartography",
+"Ophthalmology"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Anthropology\"?",
+"o": [
+"Human societies and cultures",
+"The eyes",
+"Fish",
+"Making maps"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Human societies and cultures?",
+"o": [
+"Herpetology",
+"Archaeology",
+"Ophthalmology",
+"Anthropology"
+],
+"a": 3
+},
+{
+"q": "What is studied or practised in \"Archaeology\"?",
+"o": [
+"Remains of past human life",
+"Human populations",
+"Birds",
+"Collecting postage stamps"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Remains of past human life?",
+"o": [
+"Nephrology",
+"Aesthetics",
+"Archaeology",
+"Psychology"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Palaeontology\"?",
+"o": [
+"The skin",
+"Fish",
+"Fossils",
+"Codes and ciphers"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: Fossils?",
+"o": [
+"Ichthyology",
+"Numismatics",
+"Palaeontology",
+"Paediatrics"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Etymology\"?",
+"o": [
+"Family history",
+"Origins of words",
+"Caves",
+"Teaching"
+],
+"a": 1
+},
+{
+"q": "Which term names the study or practice of: Origins of words?",
+"o": [
+"Oncology",
+"Etymology",
+"Pedagogy",
+"Horticulture"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Lexicography\"?",
+"o": [
+"Punishment and prisons",
+"Beauty and taste",
+"Compiling dictionaries",
+"Medical care of children"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: Compiling dictionaries?",
+"o": [
+"Genealogy",
+"Lexicography",
+"Meteorology",
+"Ichthyology"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Calligraphy\"?",
+"o": [
+"Compiling dictionaries",
+"Human societies and cultures",
+"Decorative handwriting",
+"The heart"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: Decorative handwriting?",
+"o": [
+"Ophthalmology",
+"Geriatrics",
+"Calligraphy",
+"Seismology"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Choreography\"?",
+"o": [
+"Composing dance",
+"Remains of past human life",
+"Insects",
+"The eyes"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Composing dance?",
+"o": [
+"Criminology",
+"Aesthetics",
+"Dermatology",
+"Choreography"
+],
+"a": 3
+},
+{
+"q": "What is studied or practised in \"Criminology\"?",
+"o": [
+"Insects",
+"Earthquakes",
+"Crime and criminals",
+"Fish farming"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: Crime and criminals?",
+"o": [
+"Criminology",
+"Entomology",
+"Psychology",
+"Geriatrics"
+],
+"a": 0
+},
+{
+"q": "What is studied or practised in \"Penology\"?",
+"o": [
+"Bee-keeping",
+"Punishment and prisons",
+"The heart",
+"Mind and behaviour"
+],
+"a": 1
+},
+{
+"q": "Which term names the study or practice of: Punishment and prisons?",
+"o": [
+"Palaeontology",
+"Aesthetics",
+"Epistemology",
+"Penology"
+],
+"a": 3
+},
+{
+"q": "What is studied or practised in \"Cryptography\"?",
+"o": [
+"Codes and ciphers",
+"Crime and criminals",
+"Fungi",
+"The heart"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Codes and ciphers?",
+"o": [
+"Horticulture",
+"Cryptography",
+"Toxicology",
+"Geriatrics"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Horticulture\"?",
+"o": [
+"Gardening and garden crops",
+"Beauty and taste",
+"Human populations",
+"The kidneys"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Gardening and garden crops?",
+"o": [
+"Epistemology",
+"Genealogy",
+"Horticulture",
+"Etymology"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Apiculture\"?",
+"o": [
+"Compiling dictionaries",
+"Bee-keeping",
+"Human societies and cultures",
+"Collecting postage stamps"
+],
+"a": 1
+},
+{
+"q": "Which term names the study or practice of: Bee-keeping?",
+"o": [
+"Ichthyology",
+"Apiculture",
+"Entomology",
+"Nephrology"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Sericulture\"?",
+"o": [
+"Silk production",
+"Punishment and prisons",
+"Fungi",
+"The kidneys"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Silk production?",
+"o": [
+"Apiculture",
+"Cryptography",
+"Sericulture",
+"Palaeontology"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Pisciculture\"?",
+"o": [
+"Fish farming",
+"Beauty and taste",
+"Birds",
+"Decorative handwriting"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Fish farming?",
+"o": [
+"Ophthalmology",
+"Philately",
+"Pisciculture",
+"Etymology"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Speleology\"?",
+"o": [
+"Caves",
+"Medical care of children",
+"Human populations",
+"The eyes"
+],
+"a": 0
+},
+{
+"q": "Which term names the study or practice of: Caves?",
+"o": [
+"Toxicology",
+"Speleology",
+"Cardiology",
+"Nephrology"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Genealogy\"?",
+"o": [
+"Reptiles and amphibians",
+"Making maps",
+"Family history",
+"Silk production"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: Family history?",
+"o": [
+"Herpetology",
+"Genealogy",
+"Oncology",
+"Philately"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Demography\"?",
+"o": [
+"Family history",
+"Human populations",
+"Teaching",
+"The heart"
+],
+"a": 1
+},
+{
+"q": "Which term names the study or practice of: Human populations?",
+"o": [
+"Cartography",
+"Mycology",
+"Demography",
+"Toxicology"
+],
+"a": 2
+},
+{
+"q": "What is studied or practised in \"Geriatrics\"?",
+"o": [
+"Fish farming",
+"Care of the elderly",
+"Bee-keeping",
+"Human societies and cultures"
+],
+"a": 1
+},
+{
+"q": "Which term names the study or practice of: Care of the elderly?",
+"o": [
+"Criminology",
+"Geriatrics",
+"Nephrology",
+"Palaeontology"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Paediatrics\"?",
+"o": [
+"Mind and behaviour",
+"Medical care of children",
+"Codes and ciphers",
+"Earthquakes"
+],
+"a": 1
+},
+{
+"q": "Which term names the study or practice of: Medical care of children?",
+"o": [
+"Criminology",
+"Paediatrics",
+"Sericulture",
+"Mycology"
+],
+"a": 1
+},
+{
+"q": "What is studied or practised in \"Toxicology\"?",
+"o": [
+"Mind and behaviour",
+"Composing dance",
+"Poisons",
+"Bee-keeping"
+],
+"a": 2
+},
+{
+"q": "Which term names the study or practice of: Poisons?",
+"o": [
+"Toxicology",
+"Epistemology",
+"Entomology",
+"Pisciculture"
+],
+"a": 0
+},
+{
+"q": "What is studied or practised in \"Psychology\"?",
+"o": [
+"Caves",
+"Fossils",
+"The heart",
+"Mind and behaviour"
+],
+"a": 3
+},
+{
+"q": "Which term names the study or practice of: Mind and behaviour?",
+"o": [
+"Psychology",
+"Entomology",
+"Cardiology",
+"Horticulture"
+],
+"a": 0
+},
+{
+"q": "Ikebana is the Japanese art of what?",
+"o": [
+"Calligraphy",
+"Tea ceremony",
+"Paper folding",
+"Flower arrangement"
+],
+"a": 3
+},
+{
+"q": "Origami is the Japanese art of what?",
+"o": [
+"Miniature trees",
+"Paper folding",
+"Woodblock printing",
+"Flower arrangement"
+],
+"a": 1
+},
+{
+"q": "Bonsai is the art of growing what?",
+"o": [
+"Orchids",
+"Rice",
+"Bamboo",
+"Miniature trees"
+],
+"a": 3
+},
+{
+"q": "Which branch of philosophy deals with right and wrong conduct?",
+"o": [
+"Aesthetics",
+"Epistemology",
+"Logic",
+"Ethics"
+],
+"a": 3
+},
+{
+"q": "Which ethical theory judges actions by duties and moral rules?",
+"o": [
+"Utilitarianism",
+"Deontology",
+"Hedonism",
+"Relativism"
+],
+"a": 1
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Philately</td><td><b>Collecting postage stamps</b></td></tr><tr><td>Numismatics</td><td><b>Coins and currency</b></td></tr><tr><td>Pedagogy</td><td><b>Teaching</b></td></tr><tr><td>Epistemology</td><td><b>Knowledge</b></td></tr><tr><td>Aesthetics</td><td><b>Beauty and taste</b></td></tr><tr><td>Ornithology</td><td><b>Birds</b></td></tr><tr><td>Entomology</td><td><b>Insects</b></td></tr><tr><td>Ichthyology</td><td><b>Fish</b></td></tr><tr><td>Herpetology</td><td><b>Reptiles and amphibians</b></td></tr><tr><td>Mycology</td><td><b>Fungi</b></td></tr><tr><td>Cardiology</td><td><b>The heart</b></td></tr><tr><td>Nephrology</td><td><b>The kidneys</b></td></tr><tr><td>Dermatology</td><td><b>The skin</b></td></tr><tr><td>Ophthalmology</td><td><b>The eyes</b></td></tr><tr><td>Oncology</td><td><b>Cancer</b></td></tr><tr><td>Seismology</td><td><b>Earthquakes</b></td></tr><tr><td>Meteorology</td><td><b>Weather and climate</b></td></tr><tr><td>Cartography</td><td><b>Making maps</b></td></tr><tr><td>Anthropology</td><td><b>Human societies and cultures</b></td></tr><tr><td>Archaeology</td><td><b>Remains of past human life</b></td></tr><tr><td>Palaeontology</td><td><b>Fossils</b></td></tr><tr><td>Etymology</td><td><b>Origins of words</b></td></tr><tr><td>Lexicography</td><td><b>Compiling dictionaries</b></td></tr><tr><td>Calligraphy</td><td><b>Decorative handwriting</b></td></tr><tr><td>Choreography</td><td><b>Composing dance</b></td></tr><tr><td>Criminology</td><td><b>Crime and criminals</b></td></tr><tr><td>Penology</td><td><b>Punishment and prisons</b></td></tr><tr><td>Cryptography</td><td><b>Codes and ciphers</b></td></tr><tr><td>Horticulture</td><td><b>Gardening and garden crops</b></td></tr><tr><td>Apiculture</td><td><b>Bee-keeping</b></td></tr><tr><td>Sericulture</td><td><b>Silk production</b></td></tr><tr><td>Pisciculture</td><td><b>Fish farming</b></td></tr><tr><td>Speleology</td><td><b>Caves</b></td></tr><tr><td>Genealogy</td><td><b>Family history</b></td></tr><tr><td>Demography</td><td><b>Human populations</b></td></tr><tr><td>Geriatrics</td><td><b>Care of the elderly</b></td></tr><tr><td>Paediatrics</td><td><b>Medical care of children</b></td></tr><tr><td>Toxicology</td><td><b>Poisons</b></td></tr><tr><td>Psychology</td><td><b>Mind and behaviour</b></td></tr><tr><td>Ikebana is the Japanese art of what?</td><td><b>Flower arrangement</b></td></tr><tr><td>Origami is the Japanese art of what?</td><td><b>Paper folding</b></td></tr><tr><td>Bonsai is the art of growing what?</td><td><b>Miniature trees</b></td></tr><tr><td>Which branch of philosophy deals with right and wrong conduct?</td><td><b>Ethics</b></td></tr><tr><td>Which ethical theory judges actions by duties and moral rules?</td><td><b>Deontology</b></td></tr></tbody></table></div>"
+},
+{
+"name": "Famous Firsts: World and Pakistan",
+"qs": [
+{
+"q": "Who was the first human to walk on the Moon?",
+"o": [
+"Buzz Aldrin",
+"Neil Armstrong",
+"Michael Collins",
+"Yuri Gagarin"
+],
+"a": 1
+},
+{
+"q": "Who was the first human in space (1961)?",
+"o": [
+"Neil Armstrong",
+"Alan Shepard",
+"Yuri Gagarin",
+"John Glenn"
+],
+"a": 2
+},
+{
+"q": "Who was the first woman in space (1963)?",
+"o": [
+"Sally Ride",
+"Kalpana Chawla",
+"Valentina Tereshkova",
+"Svetlana Savitskaya"
+],
+"a": 2
+},
+{
+"q": "Which country launched Sputnik 1, the first artificial satellite, in 1957?",
+"o": [
+"China",
+"United Kingdom",
+"Soviet Union",
+"United States"
+],
+"a": 2
+},
+{
+"q": "Who first reached the summit of Mount Everest in 1953?",
+"o": [
+"Edmund Hillary and Tenzing Norgay",
+"George Mallory and Andrew Irvine",
+"Junko Tabei",
+"Reinhold Messner"
+],
+"a": 0
+},
+{
+"q": "Who became the world’s first woman prime minister, in Sri Lanka in 1960?",
+"o": [
+"Margaret Thatcher",
+"Sirimavo Bandaranaike",
+"Golda Meir",
+"Indira Gandhi"
+],
+"a": 1
+},
+{
+"q": "Who was the first woman to head the government of a Muslim-majority country?",
+"o": [
+"Megawati Sukarnoputri",
+"Khaleda Zia",
+"Benazir Bhutto",
+"Tansu Çiller"
+],
+"a": 2
+},
+{
+"q": "Who was the first Secretary-General of the United Nations?",
+"o": [
+"Dag Hammarskjöld",
+"Kurt Waldheim",
+"U Thant",
+"Trygve Lie"
+],
+"a": 3
+},
+{
+"q": "Who became the first woman President of the UN General Assembly, in 1953?",
+"o": [
+"Golda Meir",
+"Indira Gandhi",
+"Vijaya Lakshmi Pandit",
+"Eleanor Roosevelt"
+],
+"a": 2
+},
+{
+"q": "Which was the first country to give women the right to vote in national elections, in 1893?",
+"o": [
+"United States",
+"New Zealand",
+"Finland",
+"United Kingdom"
+],
+"a": 1
+},
+{
+"q": "Where were the first modern Olympic Games held, in 1896?",
+"o": [
+"Paris",
+"Athens",
+"Rome",
+"London"
+],
+"a": 1
+},
+{
+"q": "Which country hosted and won the first FIFA World Cup in 1930?",
+"o": [
+"Uruguay",
+"Argentina",
+"Italy",
+"Brazil"
+],
+"a": 0
+},
+{
+"q": "Who was the first Governor-General of Pakistan?",
+"o": [
+"Khawaja Nazimuddin",
+"Ghulam Muhammad",
+"Quaid-e-Azam Muhammad Ali Jinnah",
+"Liaquat Ali Khan"
+],
+"a": 2
+},
+{
+"q": "Who was the first Prime Minister of Pakistan?",
+"o": [
+"Liaquat Ali Khan",
+"Khawaja Nazimuddin",
+"I. I. Chundrigar",
+"Muhammad Ali Bogra"
+],
+"a": 0
+},
+{
+"q": "Who was the first President of Pakistan (1956)?",
+"o": [
+"Ayub Khan",
+"Ghulam Muhammad",
+"Fazal Ilahi Chaudhry",
+"Iskander Mirza"
+],
+"a": 3
+},
+{
+"q": "Who was the first Governor of the State Bank of Pakistan?",
+"o": [
+"Ghulam Muhammad",
+"Abdul Qadir",
+"Zahid Hussain",
+"Shamshad Akhtar"
+],
+"a": 2
+},
+{
+"q": "Who was the first woman Governor of the State Bank of Pakistan?",
+"o": [
+"Fehmida Mirza",
+"Hina Rabbani Khar",
+"Benazir Bhutto",
+"Shamshad Akhtar"
+],
+"a": 3
+},
+{
+"q": "Who was the first woman Speaker of Pakistan’s National Assembly?",
+"o": [
+"Fehmida Mirza",
+"Hina Rabbani Khar",
+"Sherry Rehman",
+"Benazir Bhutto"
+],
+"a": 0
+},
+{
+"q": "Who became the first woman judge of the Supreme Court of Pakistan, in 2022?",
+"o": [
+"Justice Musarrat Hilali",
+"Justice Majida Rizvi",
+"Justice Ayesha Malik",
+"Justice Fakhrunnisa Khokhar"
+],
+"a": 2
+},
+{
+"q": "Who was the first permanent president of the All-India Muslim League?",
+"o": [
+"Allama Muhammad Iqbal",
+"Nawab Salimullah Khan",
+"Quaid-e-Azam Muhammad Ali Jinnah",
+"Aga Khan III"
+],
+"a": 3
+},
+{
+"q": "In which city was the All-India Muslim League founded in 1906?",
+"o": [
+"Lucknow",
+"Aligarh",
+"Lahore",
+"Dhaka"
+],
+"a": 3
+},
+{
+"q": "In which year did Pakistan adopt its first constitution?",
+"o": [
+"1956",
+"1949",
+"1962",
+"1973"
+],
+"a": 0
+},
+{
+"q": "In which year were Pakistan’s first general elections on adult franchise held?",
+"o": [
+"1956",
+"1970",
+"1977",
+"1962"
+],
+"a": 1
+},
+{
+"q": "What was Pakistan’s first satellite, launched in 1990?",
+"o": [
+"Badr-B",
+"PRSS-1",
+"PakSat-1R",
+"Badr-1"
+],
+"a": 3
+},
+{
+"q": "Which was Pakistan’s first motorway, opened in 1997?",
+"o": [
+"M-9 Karachi–Hyderabad",
+"M-1 Islamabad–Peshawar",
+"M-4 Pindi Bhattian–Multan",
+"M-2 Lahore–Islamabad"
+],
+"a": 3
+},
+{
+"q": "Where did Pakistan carry out its nuclear tests on 28 May 1998?",
+"o": [
+"Thar, Sindh",
+"Chagai, Balochistan",
+"Kharan, Balochistan",
+"Kala Chitta, Punjab"
+],
+"a": 1
+},
+{
+"q": "Who was the first Pakistani to climb Mount Everest, in 2000?",
+"o": [
+"Hassan Sadpara",
+"Nazir Sabir",
+"Nazir Ahmed",
+"Ashraf Aman"
+],
+"a": 1
+},
+{
+"q": "Who was the first Pakistani woman to climb Mount Everest, in 2013?",
+"o": [
+"Sana Mir",
+"Naila Kiani",
+"Samina Baig",
+"Shehroze Kashif"
+],
+"a": 2
+},
+{
+"q": "Who was the first Pakistani to climb K2, in 1977?",
+"o": [
+"Little Karim",
+"Ashraf Aman",
+"Muhammad Ali Sadpara",
+"Nazir Sabir"
+],
+"a": 1
+},
+{
+"q": "Who won Pakistan’s first Nobel Prize?",
+"o": [
+"Dr Abdus Salam",
+"Malala Yousafzai",
+"Dr Atta-ur-Rahman",
+"Dr Abdul Qadeer Khan"
+],
+"a": 0
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Who was the first human to walk on the Moon?</td><td><b>Neil Armstrong</b></td></tr><tr><td>Who was the first human in space (1961)?</td><td><b>Yuri Gagarin</b></td></tr><tr><td>Who was the first woman in space (1963)?</td><td><b>Valentina Tereshkova</b></td></tr><tr><td>Which country launched Sputnik 1, the first artificial satellite, in 1957?</td><td><b>Soviet Union</b></td></tr><tr><td>Who first reached the summit of Mount Everest in 1953?</td><td><b>Edmund Hillary and Tenzing Norgay</b></td></tr><tr><td>Who became the world’s first woman prime minister, in Sri Lanka in 1960?</td><td><b>Sirimavo Bandaranaike</b></td></tr><tr><td>Who was the first woman to head the government of a Muslim-majority country?</td><td><b>Benazir Bhutto</b></td></tr><tr><td>Who was the first Secretary-General of the United Nations?</td><td><b>Trygve Lie</b></td></tr><tr><td>Who became the first woman President of the UN General Assembly, in 1953?</td><td><b>Vijaya Lakshmi Pandit</b></td></tr><tr><td>Which was the first country to give women the right to vote in national elections, in 1893?</td><td><b>New Zealand</b></td></tr><tr><td>Where were the first modern Olympic Games held, in 1896?</td><td><b>Athens</b></td></tr><tr><td>Which country hosted and won the first FIFA World Cup in 1930?</td><td><b>Uruguay</b></td></tr><tr><td>Who was the first Governor-General of Pakistan?</td><td><b>Quaid-e-Azam Muhammad Ali Jinnah</b></td></tr><tr><td>Who was the first Prime Minister of Pakistan?</td><td><b>Liaquat Ali Khan</b></td></tr><tr><td>Who was the first President of Pakistan (1956)?</td><td><b>Iskander Mirza</b></td></tr><tr><td>Who was the first Governor of the State Bank of Pakistan?</td><td><b>Zahid Hussain</b></td></tr><tr><td>Who was the first woman Governor of the State Bank of Pakistan?</td><td><b>Shamshad Akhtar</b></td></tr><tr><td>Who was the first woman Speaker of Pakistan’s National Assembly?</td><td><b>Fehmida Mirza</b></td></tr><tr><td>Who became the first woman judge of the Supreme Court of Pakistan, in 2022?</td><td><b>Justice Ayesha Malik</b></td></tr><tr><td>Who was the first permanent president of the All-India Muslim League?</td><td><b>Aga Khan III</b></td></tr><tr><td>In which city was the All-India Muslim League founded in 1906?</td><td><b>Dhaka</b></td></tr><tr><td>In which year did Pakistan adopt its first constitution?</td><td><b>1956</b></td></tr><tr><td>In which year were Pakistan’s first general elections on adult franchise held?</td><td><b>1970</b></td></tr><tr><td>What was Pakistan’s first satellite, launched in 1990?</td><td><b>Badr-1</b></td></tr><tr><td>Which was Pakistan’s first motorway, opened in 1997?</td><td><b>M-2 Lahore–Islamabad</b></td></tr><tr><td>Where did Pakistan carry out its nuclear tests on 28 May 1998?</td><td><b>Chagai, Balochistan</b></td></tr><tr><td>Who was the first Pakistani to climb Mount Everest, in 2000?</td><td><b>Nazir Sabir</b></td></tr><tr><td>Who was the first Pakistani woman to climb Mount Everest, in 2013?</td><td><b>Samina Baig</b></td></tr><tr><td>Who was the first Pakistani to climb K2, in 1977?</td><td><b>Ashraf Aman</b></td></tr><tr><td>Who won Pakistan’s first Nobel Prize?</td><td><b>Dr Abdus Salam</b></td></tr></tbody></table></div>"
+}
+],
+"Geography": [
+{
+"name": "Former Names and Disputed Territories",
+"qs": [
+{
+"q": "What is the present name of the country formerly called Ceylon?",
+"o": [
+"Indonesia",
+"Sri Lanka",
+"Burkina Faso",
+"Ghana"
+],
+"a": 1
+},
+{
+"q": "What was Sri Lanka formerly called?",
+"o": [
+"Burma",
+"Nyasaland",
+"East Pakistan",
+"Ceylon"
+],
+"a": 3
+},
+{
+"q": "What is the present name of the country formerly called Burma?",
+"o": [
+"Zambia",
+"Bangladesh",
+"Indonesia",
+"Myanmar"
+],
+"a": 3
+},
+{
+"q": "What was Myanmar formerly called?",
+"o": [
+"Burma",
+"Basutoland",
+"Kampuchea",
+"Siam"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the country formerly called Siam?",
+"o": [
+"Thailand",
+"Sri Lanka",
+"Myanmar",
+"Zambia"
+],
+"a": 0
+},
+{
+"q": "What was Thailand formerly called?",
+"o": [
+"Siam",
+"Gold Coast",
+"Dutch East Indies",
+"Abyssinia"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the country formerly called Persia?",
+"o": [
+"Bangladesh",
+"Cambodia",
+"Malawi",
+"Iran"
+],
+"a": 3
+},
+{
+"q": "What was Iran formerly called?",
+"o": [
+"Persia",
+"Swaziland",
+"Dahomey",
+"Ceylon"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the country formerly called Gold Coast?",
+"o": [
+"Bangladesh",
+"Thailand",
+"Democratic Republic of the Congo",
+"Ghana"
+],
+"a": 3
+},
+{
+"q": "What was Ghana formerly called?",
+"o": [
+"Gold Coast",
+"East Pakistan",
+"Persia",
+"Basutoland"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the country formerly called Abyssinia?",
+"o": [
+"Indonesia",
+"Zambia",
+"Ethiopia",
+"Burkina Faso"
+],
+"a": 2
+},
+{
+"q": "What was Ethiopia formerly called?",
+"o": [
+"Dutch East Indies",
+"Bechuanaland",
+"Ceylon",
+"Abyssinia"
+],
+"a": 3
+},
+{
+"q": "What is the present name of the country formerly called Dahomey?",
+"o": [
+"Benin",
+"Eswatini",
+"Sri Lanka",
+"Zambia"
+],
+"a": 0
+},
+{
+"q": "What was Benin formerly called?",
+"o": [
+"Siam",
+"Dahomey",
+"Ceylon",
+"Nyasaland"
+],
+"a": 1
+},
+{
+"q": "What is the present name of the country formerly called Upper Volta?",
+"o": [
+"Burkina Faso",
+"Thailand",
+"Myanmar",
+"Zambia"
+],
+"a": 0
+},
+{
+"q": "What was Burkina Faso formerly called?",
+"o": [
+"Upper Volta",
+"Dutch East Indies",
+"Zaire",
+"Nyasaland"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the country formerly called Zaire?",
+"o": [
+"Democratic Republic of the Congo",
+"Botswana",
+"Indonesia",
+"Ghana"
+],
+"a": 0
+},
+{
+"q": "What was Democratic Republic of the Congo formerly called?",
+"o": [
+"Persia",
+"East Pakistan",
+"Zaire",
+"Nyasaland"
+],
+"a": 2
+},
+{
+"q": "What is the present name of the country formerly called Kampuchea?",
+"o": [
+"Indonesia",
+"Ethiopia",
+"Sri Lanka",
+"Cambodia"
+],
+"a": 3
+},
+{
+"q": "What was Cambodia formerly called?",
+"o": [
+"Persia",
+"Dutch East Indies",
+"Kampuchea",
+"Swaziland"
+],
+"a": 2
+},
+{
+"q": "What is the present name of the country formerly called East Pakistan?",
+"o": [
+"Thailand",
+"Benin",
+"Bangladesh",
+"Burkina Faso"
+],
+"a": 2
+},
+{
+"q": "What was Bangladesh formerly called?",
+"o": [
+"Siam",
+"Swaziland",
+"Ceylon",
+"East Pakistan"
+],
+"a": 3
+},
+{
+"q": "What is the present name of the country formerly called Swaziland?",
+"o": [
+"Eswatini",
+"Burkina Faso",
+"Cambodia",
+"Botswana"
+],
+"a": 0
+},
+{
+"q": "What was Eswatini formerly called?",
+"o": [
+"Swaziland",
+"Zaire",
+"Kampuchea",
+"Dahomey"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the country formerly called Bechuanaland?",
+"o": [
+"Democratic Republic of the Congo",
+"Botswana",
+"Lesotho",
+"Sri Lanka"
+],
+"a": 1
+},
+{
+"q": "What was Botswana formerly called?",
+"o": [
+"Kampuchea",
+"Bechuanaland",
+"East Pakistan",
+"Upper Volta"
+],
+"a": 1
+},
+{
+"q": "What is the present name of the country formerly called Basutoland?",
+"o": [
+"Iran",
+"Lesotho",
+"Botswana",
+"Sri Lanka"
+],
+"a": 1
+},
+{
+"q": "What was Lesotho formerly called?",
+"o": [
+"Persia",
+"Burma",
+"Abyssinia",
+"Basutoland"
+],
+"a": 3
+},
+{
+"q": "What is the present name of the country formerly called Nyasaland?",
+"o": [
+"Zambia",
+"Malawi",
+"Bangladesh",
+"Democratic Republic of the Congo"
+],
+"a": 1
+},
+{
+"q": "What was Malawi formerly called?",
+"o": [
+"Nyasaland",
+"Dutch East Indies",
+"Bechuanaland",
+"Northern Rhodesia"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the country formerly called Northern Rhodesia?",
+"o": [
+"Zambia",
+"Cambodia",
+"Iran",
+"Democratic Republic of the Congo"
+],
+"a": 0
+},
+{
+"q": "What was Zambia formerly called?",
+"o": [
+"Northern Rhodesia",
+"Zaire",
+"Abyssinia",
+"Burma"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the country formerly called Dutch East Indies?",
+"o": [
+"Indonesia",
+"Myanmar",
+"Burkina Faso",
+"Cambodia"
+],
+"a": 0
+},
+{
+"q": "What was Indonesia formerly called?",
+"o": [
+"Northern Rhodesia",
+"Dutch East Indies",
+"Bechuanaland",
+"Zaire"
+],
+"a": 1
+},
+{
+"q": "What is the present name of the city formerly called Bombay?",
+"o": [
+"Jakarta",
+"New York",
+"Mumbai",
+"Istanbul"
+],
+"a": 2
+},
+{
+"q": "What was Mumbai formerly called?",
+"o": [
+"Madras",
+"Saigon",
+"Batavia",
+"Bombay"
+],
+"a": 3
+},
+{
+"q": "What is the present name of the city formerly called Madras?",
+"o": [
+"Attock",
+"Mumbai",
+"Kolkata",
+"Chennai"
+],
+"a": 3
+},
+{
+"q": "What was Chennai formerly called?",
+"o": [
+"Lyallpur",
+"Constantinople",
+"Calcutta",
+"Madras"
+],
+"a": 3
+},
+{
+"q": "What is the present name of the city formerly called Calcutta?",
+"o": [
+"Kolkata",
+"Beijing",
+"Mumbai",
+"Istanbul"
+],
+"a": 0
+},
+{
+"q": "What was Kolkata formerly called?",
+"o": [
+"Calcutta",
+"Lyallpur",
+"Montgomery",
+"Batavia"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the city formerly called Peking?",
+"o": [
+"Chennai",
+"Beijing",
+"Ho Chi Minh City",
+"Attock"
+],
+"a": 1
+},
+{
+"q": "What was Beijing formerly called?",
+"o": [
+"Peking",
+"Rangoon",
+"Bombay",
+"Saigon"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the city formerly called Constantinople?",
+"o": [
+"Istanbul",
+"New York",
+"Mumbai",
+"Kolkata"
+],
+"a": 0
+},
+{
+"q": "What was Istanbul formerly called?",
+"o": [
+"Madras",
+"Constantinople",
+"Fort Sandeman",
+"Peking"
+],
+"a": 1
+},
+{
+"q": "What is the present name of the city formerly called Leningrad?",
+"o": [
+"Mumbai",
+"Chennai",
+"Saint Petersburg",
+"Istanbul"
+],
+"a": 2
+},
+{
+"q": "What was Saint Petersburg formerly called?",
+"o": [
+"Leningrad",
+"Madras",
+"Bombay",
+"Constantinople"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the city formerly called Saigon?",
+"o": [
+"Ho Chi Minh City",
+"Chennai",
+"Beijing",
+"Istanbul"
+],
+"a": 0
+},
+{
+"q": "What was Ho Chi Minh City formerly called?",
+"o": [
+"Saigon",
+"Montgomery",
+"Constantinople",
+"Calcutta"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the city formerly called Batavia?",
+"o": [
+"Ho Chi Minh City",
+"Beijing",
+"Jakarta",
+"Istanbul"
+],
+"a": 2
+},
+{
+"q": "What was Jakarta formerly called?",
+"o": [
+"Calcutta",
+"Madras",
+"Leningrad",
+"Batavia"
+],
+"a": 3
+},
+{
+"q": "What is the present name of the city formerly called Rangoon?",
+"o": [
+"Saint Petersburg",
+"Mumbai",
+"Beijing",
+"Yangon"
+],
+"a": 3
+},
+{
+"q": "What was Yangon formerly called?",
+"o": [
+"Montgomery",
+"Rangoon",
+"New Amsterdam",
+"Fort Sandeman"
+],
+"a": 1
+},
+{
+"q": "What is the present name of the city formerly called Edo?",
+"o": [
+"Sahiwal",
+"Chennai",
+"Tokyo",
+"Istanbul"
+],
+"a": 2
+},
+{
+"q": "What was Tokyo formerly called?",
+"o": [
+"Edo",
+"Saigon",
+"Batavia",
+"Peking"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the city formerly called New Amsterdam?",
+"o": [
+"Attock",
+"Ho Chi Minh City",
+"Chennai",
+"New York"
+],
+"a": 3
+},
+{
+"q": "What was New York formerly called?",
+"o": [
+"New Amsterdam",
+"Bombay",
+"Calcutta",
+"Montgomery"
+],
+"a": 0
+},
+{
+"q": "What is the present name of the city formerly called Lyallpur?",
+"o": [
+"Kolkata",
+"Mumbai",
+"Faisalabad",
+"Attock"
+],
+"a": 2
+},
+{
+"q": "What was Faisalabad formerly called?",
+"o": [
+"New Amsterdam",
+"Montgomery",
+"Lyallpur",
+"Rangoon"
+],
+"a": 2
+},
+{
+"q": "What is the present name of the city formerly called Montgomery?",
+"o": [
+"Faisalabad",
+"Chennai",
+"Beijing",
+"Sahiwal"
+],
+"a": 3
+},
+{
+"q": "What was Sahiwal formerly called?",
+"o": [
+"Fort Sandeman",
+"Rangoon",
+"Madras",
+"Montgomery"
+],
+"a": 3
+},
+{
+"q": "What is the present name of the city formerly called Campbellpur?",
+"o": [
+"Beijing",
+"Yangon",
+"Attock",
+"Mumbai"
+],
+"a": 2
+},
+{
+"q": "What was Attock formerly called?",
+"o": [
+"Calcutta",
+"Madras",
+"Campbellpur",
+"Lyallpur"
+],
+"a": 2
+},
+{
+"q": "What is the present name of the city formerly called Fort Sandeman?",
+"o": [
+"Zhob",
+"Tokyo",
+"Ho Chi Minh City",
+"Sahiwal"
+],
+"a": 0
+},
+{
+"q": "What was Zhob formerly called?",
+"o": [
+"Saigon",
+"Bombay",
+"Lyallpur",
+"Fort Sandeman"
+],
+"a": 3
+},
+{
+"q": "Which countries dispute Kashmir?",
+"o": [
+"Pakistan and India",
+"United Kingdom and Argentina",
+"Venezuela and Guyana",
+"Japan and China"
+],
+"a": 0
+},
+{
+"q": "Which countries dispute the Siachen Glacier?",
+"o": [
+"Pakistan and India",
+"China and Vietnam",
+"India and China",
+"Venezuela and Guyana"
+],
+"a": 0
+},
+{
+"q": "Which countries dispute Sir Creek?",
+"o": [
+"Iran and Iraq",
+"Japan and China",
+"Pakistan and India",
+"Russia and Japan"
+],
+"a": 2
+},
+{
+"q": "Which countries dispute Aksai Chin?",
+"o": [
+"Russia and Japan",
+"Sudan and South Sudan",
+"Iran and Iraq",
+"India and China"
+],
+"a": 3
+},
+{
+"q": "Which countries dispute the Senkaku (Diaoyu) Islands?",
+"o": [
+"India and China",
+"United Kingdom and Spain",
+"Russia and Japan",
+"Japan and China"
+],
+"a": 3
+},
+{
+"q": "Which countries dispute the Kuril Islands?",
+"o": [
+"Japan and China",
+"United Kingdom and Spain",
+"India and China",
+"Russia and Japan"
+],
+"a": 3
+},
+{
+"q": "Which countries dispute the Falkland Islands?",
+"o": [
+"Pakistan and India",
+"China and Vietnam",
+"Iran and Iraq",
+"United Kingdom and Argentina"
+],
+"a": 3
+},
+{
+"q": "Which countries dispute Gibraltar?",
+"o": [
+"United Kingdom and Spain",
+"Japan and China",
+"Iran and Iraq",
+"Pakistan and India"
+],
+"a": 0
+},
+{
+"q": "Which countries dispute the Paracel Islands?",
+"o": [
+"Iran and Iraq",
+"India and China",
+"China and Vietnam",
+"Pakistan and India"
+],
+"a": 2
+},
+{
+"q": "Which countries dispute Essequibo?",
+"o": [
+"Japan and China",
+"Iran and Iraq",
+"Venezuela and Guyana",
+"United Kingdom and Argentina"
+],
+"a": 2
+},
+{
+"q": "Which countries dispute Abyei?",
+"o": [
+"China and Vietnam",
+"Sudan and South Sudan",
+"United Kingdom and Argentina",
+"Iran and Iraq"
+],
+"a": 1
+},
+{
+"q": "Which countries dispute the Shatt al-Arab waterway?",
+"o": [
+"India and China",
+"Sudan and South Sudan",
+"Iran and Iraq",
+"Venezuela and Guyana"
+],
+"a": 2
+},
+{
+"q": "The Durand Line is a boundary between which two countries?",
+"o": [
+"Pakistan and Afghanistan",
+"North Korea and South Korea",
+"Pakistan and India",
+"India and China"
+],
+"a": 0
+},
+{
+"q": "The Radcliffe Line is a boundary between which two countries?",
+"o": [
+"India and China",
+"Pakistan and India",
+"North Korea and South Korea",
+"Pakistan and Afghanistan"
+],
+"a": 1
+},
+{
+"q": "The McMahon Line is a boundary between which two countries?",
+"o": [
+"Pakistan and Afghanistan",
+"North Korea and South Korea",
+"India and China",
+"Pakistan and India"
+],
+"a": 2
+},
+{
+"q": "The 38th parallel is a boundary between which two countries?",
+"o": [
+"Pakistan and Afghanistan",
+"North Korea and South Korea",
+"India and China",
+"Pakistan and India"
+],
+"a": 1
+},
+{
+"q": "Which territory, captured from Syria in 1967, is occupied by Israel?",
+"o": [
+"The Gaza Strip",
+"The Golan Heights",
+"The Sinai Peninsula",
+"South Lebanon"
+],
+"a": 1
+},
+{
+"q": "Which Indian state does China claim as \"South Tibet\"?",
+"o": [
+"Sikkim",
+"Arunachal Pradesh",
+"Ladakh",
+"Assam"
+],
+"a": 1
+},
+{
+"q": "Besides China, which countries claim parts of the Spratly Islands?",
+"o": [
+"Vietnam, the Philippines and Malaysia",
+"India and Myanmar",
+"Indonesia and Thailand",
+"Japan and South Korea"
+],
+"a": 0
+},
+{
+"q": "Which peninsula did Russia annex from Ukraine in 2014?",
+"o": [
+"Kamchatka",
+"Taman",
+"Crimea",
+"Kola"
+],
+"a": 2
+},
+{
+"q": "Western Sahara is disputed between Morocco and which movement?",
+"o": [
+"The PLO",
+"The African National Congress",
+"The Polisario Front",
+"Hamas"
+],
+"a": 2
+},
+{
+"q": "The Farakka Barrage dispute is between which two countries?",
+"o": [
+"India and Bangladesh",
+"India and Nepal",
+"Bangladesh and Myanmar",
+"India and Pakistan"
+],
+"a": 0
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Ceylon</td><td><b>Sri Lanka</b></td></tr><tr><td>Burma</td><td><b>Myanmar</b></td></tr><tr><td>Siam</td><td><b>Thailand</b></td></tr><tr><td>Persia</td><td><b>Iran</b></td></tr><tr><td>Gold Coast</td><td><b>Ghana</b></td></tr><tr><td>Abyssinia</td><td><b>Ethiopia</b></td></tr><tr><td>Dahomey</td><td><b>Benin</b></td></tr><tr><td>Upper Volta</td><td><b>Burkina Faso</b></td></tr><tr><td>Zaire</td><td><b>Democratic Republic of the Congo</b></td></tr><tr><td>Kampuchea</td><td><b>Cambodia</b></td></tr><tr><td>East Pakistan</td><td><b>Bangladesh</b></td></tr><tr><td>Swaziland</td><td><b>Eswatini</b></td></tr><tr><td>Bechuanaland</td><td><b>Botswana</b></td></tr><tr><td>Basutoland</td><td><b>Lesotho</b></td></tr><tr><td>Nyasaland</td><td><b>Malawi</b></td></tr><tr><td>Northern Rhodesia</td><td><b>Zambia</b></td></tr><tr><td>Dutch East Indies</td><td><b>Indonesia</b></td></tr><tr><td>Bombay</td><td><b>Mumbai</b></td></tr><tr><td>Madras</td><td><b>Chennai</b></td></tr><tr><td>Calcutta</td><td><b>Kolkata</b></td></tr><tr><td>Peking</td><td><b>Beijing</b></td></tr><tr><td>Constantinople</td><td><b>Istanbul</b></td></tr><tr><td>Leningrad</td><td><b>Saint Petersburg</b></td></tr><tr><td>Saigon</td><td><b>Ho Chi Minh City</b></td></tr><tr><td>Batavia</td><td><b>Jakarta</b></td></tr><tr><td>Rangoon</td><td><b>Yangon</b></td></tr><tr><td>Edo</td><td><b>Tokyo</b></td></tr><tr><td>New Amsterdam</td><td><b>New York</b></td></tr><tr><td>Lyallpur</td><td><b>Faisalabad</b></td></tr><tr><td>Montgomery</td><td><b>Sahiwal</b></td></tr><tr><td>Campbellpur</td><td><b>Attock</b></td></tr><tr><td>Fort Sandeman</td><td><b>Zhob</b></td></tr><tr><td>Kashmir</td><td><b>Pakistan and India</b></td></tr><tr><td>the Siachen Glacier</td><td><b>Pakistan and India</b></td></tr><tr><td>Sir Creek</td><td><b>Pakistan and India</b></td></tr><tr><td>Aksai Chin</td><td><b>India and China</b></td></tr><tr><td>the Senkaku (Diaoyu) Islands</td><td><b>Japan and China</b></td></tr><tr><td>the Kuril Islands</td><td><b>Russia and Japan</b></td></tr><tr><td>the Falkland Islands</td><td><b>United Kingdom and Argentina</b></td></tr><tr><td>Gibraltar</td><td><b>United Kingdom and Spain</b></td></tr><tr><td>the Paracel Islands</td><td><b>China and Vietnam</b></td></tr><tr><td>Essequibo</td><td><b>Venezuela and Guyana</b></td></tr><tr><td>Abyei</td><td><b>Sudan and South Sudan</b></td></tr><tr><td>the Shatt al-Arab waterway</td><td><b>Iran and Iraq</b></td></tr><tr><td>Durand Line</td><td><b>Pakistan and Afghanistan</b></td></tr><tr><td>Radcliffe Line</td><td><b>Pakistan and India</b></td></tr><tr><td>McMahon Line</td><td><b>India and China</b></td></tr><tr><td>38th parallel</td><td><b>North Korea and South Korea</b></td></tr><tr><td>Which territory, captured from Syria in 1967, is occupied by Israel?</td><td><b>The Golan Heights</b></td></tr><tr><td>Which Indian state does China claim as &quot;South Tibet&quot;?</td><td><b>Arunachal Pradesh</b></td></tr><tr><td>Besides China, which countries claim parts of the Spratly Islands?</td><td><b>Vietnam, the Philippines and Malaysia</b></td></tr><tr><td>Which peninsula did Russia annex from Ukraine in 2014?</td><td><b>Crimea</b></td></tr><tr><td>Western Sahara is disputed between Morocco and which movement?</td><td><b>The Polisario Front</b></td></tr><tr><td>The Farakka Barrage dispute is between which two countries?</td><td><b>India and Bangladesh</b></td></tr></tbody></table></div>"
+}
+],
+"English": [
+{
+"name": "Foreign Words and Phrases",
+"qs": [
+{
+"q": "What does \"Carte blanche\" mean?",
+"o": [
+"A favour given in return for something",
+"The school or university one attended",
+"For each person",
+"Complete freedom to act"
+],
+"a": 3
+},
+{
+"q": "Which expression means: Complete freedom to act?",
+"o": [
+"Pro rata",
+"En route",
+"Vice versa",
+"Carte blanche"
+],
+"a": 3
+},
+{
+"q": "What does \"Faux pas\" mean?",
+"o": [
+"A social blunder",
+"Genuine; in good faith",
+"Among other things",
+"The reason for existing"
+],
+"a": 0
+},
+{
+"q": "Which expression means: A social blunder?",
+"o": [
+"Verbatim",
+"Mea culpa",
+"Status quo",
+"Faux pas"
+],
+"a": 3
+},
+{
+"q": "What does \"De facto\" mean?",
+"o": [
+"Existing in practice, whether legal or not",
+"Complete freedom to act",
+"The school or university one attended",
+"Made for a particular purpose only"
+],
+"a": 0
+},
+{
+"q": "Which expression means: Existing in practice, whether legal or not?",
+"o": [
+"Ad infinitum",
+"De jure",
+"Per capita",
+"De facto"
+],
+"a": 3
+},
+{
+"q": "What does \"De jure\" mean?",
+"o": [
+"By law; legally recognised",
+"In private, not in open court",
+"Beyond one’s legal powers",
+"Word for word"
+],
+"a": 0
+},
+{
+"q": "Which expression means: By law; legally recognised?",
+"o": [
+"De jure",
+"Verbatim",
+"Status quo",
+"Habeas corpus"
+],
+"a": 0
+},
+{
+"q": "What does \"Bona fide\" mean?",
+"o": [
+"The reason for existing",
+"By law; legally recognised",
+"Genuine; in good faith",
+"At first sight; on the face of it"
+],
+"a": 2
+},
+{
+"q": "Which expression means: Genuine; in good faith?",
+"o": [
+"Bona fide",
+"Verbatim",
+"Sine die",
+"Ultra vires"
+],
+"a": 0
+},
+{
+"q": "What does \"Ad hoc\" mean?",
+"o": [
+"A feeling of having experienced something before",
+"Made for a particular purpose only",
+"Among other things",
+"In private, not in open court"
+],
+"a": 1
+},
+{
+"q": "Which expression means: Made for a particular purpose only?",
+"o": [
+"Ad hoc",
+"In camera",
+"Faux pas",
+"Non sequitur"
+],
+"a": 0
+},
+{
+"q": "What does \"Status quo\" mean?",
+"o": [
+"A social blunder",
+"The existing state of affairs",
+"By virtue of one’s position",
+"The other way round"
+],
+"a": 1
+},
+{
+"q": "Which expression means: The existing state of affairs?",
+"o": [
+"Status quo",
+"Ad infinitum",
+"Verbatim",
+"In camera"
+],
+"a": 0
+},
+{
+"q": "What does \"Coup d’état\" mean?",
+"o": [
+"Have a good journey",
+"Genuine; in good faith",
+"Complete freedom to act",
+"A sudden seizure of government power"
+],
+"a": 3
+},
+{
+"q": "Which expression means: A sudden seizure of government power?",
+"o": [
+"Vice versa",
+"De jure",
+"Coup d’état",
+"Rendezvous"
+],
+"a": 2
+},
+{
+"q": "What does \"Fait accompli\" mean?",
+"o": [
+"The existing state of affairs",
+"Made for a particular purpose only",
+"A thing already done and not reversible",
+"The reason for existing"
+],
+"a": 2
+},
+{
+"q": "Which expression means: A thing already done and not reversible?",
+"o": [
+"De jure",
+"Sine die",
+"Ad hoc",
+"Fait accompli"
+],
+"a": 3
+},
+{
+"q": "What does \"Modus operandi\" mean?",
+"o": [
+"A particular way of doing something",
+"The reason for existing",
+"By virtue of one’s position",
+"Genuine; in good faith"
+],
+"a": 0
+},
+{
+"q": "Which expression means: A particular way of doing something?",
+"o": [
+"Modus operandi",
+"Coup d’état",
+"Rendezvous",
+"De jure"
+],
+"a": 0
+},
+{
+"q": "What does \"Sine die\" mean?",
+"o": [
+"Without fixing a day to meet again",
+"Genuine; in good faith",
+"A favour given in return for something",
+"The school or university one attended"
+],
+"a": 0
+},
+{
+"q": "Which expression means: Without fixing a day to meet again?",
+"o": [
+"Faux pas",
+"Sine die",
+"Per capita",
+"Ad infinitum"
+],
+"a": 1
+},
+{
+"q": "What does \"Ex officio\" mean?",
+"o": [
+"By virtue of one’s position",
+"Without fixing a day to meet again",
+"A thing already done and not reversible",
+"Made for a particular purpose only"
+],
+"a": 0
+},
+{
+"q": "Which expression means: By virtue of one’s position?",
+"o": [
+"Raison d’être",
+"Per capita",
+"Ex officio",
+"Fait accompli"
+],
+"a": 2
+},
+{
+"q": "What does \"Prima facie\" mean?",
+"o": [
+"A sudden seizure of government power",
+"At first sight; on the face of it",
+"By virtue of one’s position",
+"Under judicial consideration"
+],
+"a": 1
+},
+{
+"q": "Which expression means: At first sight; on the face of it?",
+"o": [
+"Verbatim",
+"Déjà vu",
+"Sine die",
+"Prima facie"
+],
+"a": 3
+},
+{
+"q": "What does \"Alma mater\" mean?",
+"o": [
+"The reason for existing",
+"The school or university one attended",
+"An admission of one’s fault",
+"A meeting at an agreed time and place"
+],
+"a": 1
+},
+{
+"q": "Which expression means: The school or university one attended?",
+"o": [
+"Verbatim",
+"Carte blanche",
+"Persona grata",
+"Alma mater"
+],
+"a": 3
+},
+{
+"q": "What does \"Vice versa\" mean?",
+"o": [
+"The other way round",
+"By law; legally recognised",
+"A thing already done and not reversible",
+"On the way"
+],
+"a": 0
+},
+{
+"q": "Which expression means: The other way round?",
+"o": [
+"Per capita",
+"Ad infinitum",
+"Bon voyage",
+"Vice versa"
+],
+"a": 3
+},
+{
+"q": "What does \"Verbatim\" mean?",
+"o": [
+"Word for word",
+"A conclusion that does not follow",
+"At first sight; on the face of it",
+"By virtue of one’s position"
+],
+"a": 0
+},
+{
+"q": "Which expression means: Word for word?",
+"o": [
+"Sub judice",
+"Coup d’état",
+"En route",
+"Verbatim"
+],
+"a": 3
+},
+{
+"q": "What does \"Per capita\" mean?",
+"o": [
+"Existing in practice, whether legal or not",
+"For each person",
+"The reason for existing",
+"A particular way of doing something"
+],
+"a": 1
+},
+{
+"q": "Which expression means: For each person?",
+"o": [
+"Carte blanche",
+"Quid pro quo",
+"Non sequitur",
+"Per capita"
+],
+"a": 3
+},
+{
+"q": "What does \"En route\" mean?",
+"o": [
+"On the way",
+"For each person",
+"At first sight; on the face of it",
+"A social blunder"
+],
+"a": 0
+},
+{
+"q": "Which expression means: On the way?",
+"o": [
+"En route",
+"Prima facie",
+"Bon voyage",
+"In camera"
+],
+"a": 0
+},
+{
+"q": "What does \"Déjà vu\" mean?",
+"o": [
+"A feeling of having experienced something before",
+"At first sight; on the face of it",
+"An acceptable or welcome person",
+"A favour given in return for something"
+],
+"a": 0
+},
+{
+"q": "Which expression means: A feeling of having experienced something before?",
+"o": [
+"Non sequitur",
+"Déjà vu",
+"De jure",
+"Raison d’être"
+],
+"a": 1
+},
+{
+"q": "What does \"Raison d’être\" mean?",
+"o": [
+"Word for word",
+"Made for a particular purpose only",
+"An acceptable or welcome person",
+"The reason for existing"
+],
+"a": 3
+},
+{
+"q": "Which expression means: The reason for existing?",
+"o": [
+"Magnum opus",
+"Rendezvous",
+"Raison d’être",
+"En route"
+],
+"a": 2
+},
+{
+"q": "What does \"Quid pro quo\" mean?",
+"o": [
+"A favour given in return for something",
+"A person’s greatest work",
+"A particular way of doing something",
+"Genuine; in good faith"
+],
+"a": 0
+},
+{
+"q": "Which expression means: A favour given in return for something?",
+"o": [
+"Ad infinitum",
+"Ex officio",
+"Bon voyage",
+"Quid pro quo"
+],
+"a": 3
+},
+{
+"q": "What does \"Magnum opus\" mean?",
+"o": [
+"Have a good journey",
+"In proportion",
+"The existing state of affairs",
+"A person’s greatest work"
+],
+"a": 3
+},
+{
+"q": "Which expression means: A person’s greatest work?",
+"o": [
+"Habeas corpus",
+"Magnum opus",
+"Per capita",
+"Inter alia"
+],
+"a": 1
+},
+{
+"q": "What does \"Sub judice\" mean?",
+"o": [
+"A sudden seizure of government power",
+"A meeting at an agreed time and place",
+"Under judicial consideration",
+"In proportion"
+],
+"a": 2
+},
+{
+"q": "Which expression means: Under judicial consideration?",
+"o": [
+"Quid pro quo",
+"Sub judice",
+"En route",
+"De facto"
+],
+"a": 1
+},
+{
+"q": "What does \"In camera\" mean?",
+"o": [
+"For each person",
+"A feeling of having experienced something before",
+"A meeting at an agreed time and place",
+"In private, not in open court"
+],
+"a": 3
+},
+{
+"q": "Which expression means: In private, not in open court?",
+"o": [
+"Ultra vires",
+"Sine die",
+"In camera",
+"Per capita"
+],
+"a": 2
+},
+{
+"q": "What does \"Habeas corpus\" mean?",
+"o": [
+"Without fixing a day to meet again",
+"Beyond one’s legal powers",
+"An order to bring a detained person before a court",
+"In private, not in open court"
+],
+"a": 2
+},
+{
+"q": "Which expression means: An order to bring a detained person before a court?",
+"o": [
+"Habeas corpus",
+"Non sequitur",
+"Déjà vu",
+"En route"
+],
+"a": 0
+},
+{
+"q": "What does \"Ultra vires\" mean?",
+"o": [
+"Beyond one’s legal powers",
+"Among other things",
+"Have a good journey",
+"On the way"
+],
+"a": 0
+},
+{
+"q": "Which expression means: Beyond one’s legal powers?",
+"o": [
+"Inter alia",
+"Ad infinitum",
+"De jure",
+"Ultra vires"
+],
+"a": 3
+},
+{
+"q": "What does \"Inter alia\" mean?",
+"o": [
+"A sudden seizure of government power",
+"A conclusion that does not follow",
+"A favour given in return for something",
+"Among other things"
+],
+"a": 3
+},
+{
+"q": "Which expression means: Among other things?",
+"o": [
+"En route",
+"Inter alia",
+"Fait accompli",
+"Magnum opus"
+],
+"a": 1
+},
+{
+"q": "What does \"Non sequitur\" mean?",
+"o": [
+"A conclusion that does not follow",
+"By law; legally recognised",
+"In private, not in open court",
+"At first sight; on the face of it"
+],
+"a": 0
+},
+{
+"q": "Which expression means: A conclusion that does not follow?",
+"o": [
+"Persona grata",
+"Non sequitur",
+"Pro rata",
+"Raison d’être"
+],
+"a": 1
+},
+{
+"q": "What does \"Mea culpa\" mean?",
+"o": [
+"The existing state of affairs",
+"An admission of one’s fault",
+"Have a good journey",
+"A social blunder"
+],
+"a": 1
+},
+{
+"q": "Which expression means: An admission of one’s fault?",
+"o": [
+"Ad hoc",
+"Ultra vires",
+"Faux pas",
+"Mea culpa"
+],
+"a": 3
+},
+{
+"q": "What does \"Ad infinitum\" mean?",
+"o": [
+"Endlessly; forever",
+"By virtue of one’s position",
+"The existing state of affairs",
+"Word for word"
+],
+"a": 0
+},
+{
+"q": "Which expression means: Endlessly; forever?",
+"o": [
+"Mea culpa",
+"Persona grata",
+"Ad infinitum",
+"Déjà vu"
+],
+"a": 2
+},
+{
+"q": "What does \"Rendezvous\" mean?",
+"o": [
+"Endlessly; forever",
+"An order to bring a detained person before a court",
+"A meeting at an agreed time and place",
+"By law; legally recognised"
+],
+"a": 2
+},
+{
+"q": "Which expression means: A meeting at an agreed time and place?",
+"o": [
+"Raison d’être",
+"Modus operandi",
+"Rendezvous",
+"En route"
+],
+"a": 2
+},
+{
+"q": "What does \"Bon voyage\" mean?",
+"o": [
+"The reason for existing",
+"Made for a particular purpose only",
+"Have a good journey",
+"A favour given in return for something"
+],
+"a": 2
+},
+{
+"q": "Which expression means: Have a good journey?",
+"o": [
+"Non sequitur",
+"Verbatim",
+"Bon voyage",
+"Pro rata"
+],
+"a": 2
+},
+{
+"q": "What does \"Persona grata\" mean?",
+"o": [
+"An acceptable or welcome person",
+"The reason for existing",
+"Without fixing a day to meet again",
+"In private, not in open court"
+],
+"a": 0
+},
+{
+"q": "Which expression means: An acceptable or welcome person?",
+"o": [
+"Modus operandi",
+"Fait accompli",
+"De jure",
+"Persona grata"
+],
+"a": 3
+},
+{
+"q": "What does \"Pro rata\" mean?",
+"o": [
+"In proportion",
+"Without fixing a day to meet again",
+"An order to bring a detained person before a court",
+"A social blunder"
+],
+"a": 0
+},
+{
+"q": "Which expression means: In proportion?",
+"o": [
+"Carte blanche",
+"Pro rata",
+"Sine die",
+"Raison d’être"
+],
+"a": 1
+},
+{
+"q": "From which language did English borrow the word \"tsunami\"?",
+"o": [
+"Hindi",
+"Malay",
+"Japanese",
+"Chinese"
+],
+"a": 2
+},
+{
+"q": "A corrigendum is issued to do what?",
+"o": [
+"Extend a deadline",
+"Cancel a tender",
+"Correct an error in a published document",
+"Announce a new appointment"
+],
+"a": 2
+},
+{
+"q": "What does the word \"causeway\" denote?",
+"o": [
+"A canal lock",
+"A covered walkway",
+"A mountain pass",
+"A raised road across low or wet ground"
+],
+"a": 3
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Carte blanche</td><td><b>Complete freedom to act</b></td></tr><tr><td>Faux pas</td><td><b>A social blunder</b></td></tr><tr><td>De facto</td><td><b>Existing in practice, whether legal or not</b></td></tr><tr><td>De jure</td><td><b>By law; legally recognised</b></td></tr><tr><td>Bona fide</td><td><b>Genuine; in good faith</b></td></tr><tr><td>Ad hoc</td><td><b>Made for a particular purpose only</b></td></tr><tr><td>Status quo</td><td><b>The existing state of affairs</b></td></tr><tr><td>Coup d’état</td><td><b>A sudden seizure of government power</b></td></tr><tr><td>Fait accompli</td><td><b>A thing already done and not reversible</b></td></tr><tr><td>Modus operandi</td><td><b>A particular way of doing something</b></td></tr><tr><td>Sine die</td><td><b>Without fixing a day to meet again</b></td></tr><tr><td>Ex officio</td><td><b>By virtue of one’s position</b></td></tr><tr><td>Prima facie</td><td><b>At first sight; on the face of it</b></td></tr><tr><td>Alma mater</td><td><b>The school or university one attended</b></td></tr><tr><td>Vice versa</td><td><b>The other way round</b></td></tr><tr><td>Verbatim</td><td><b>Word for word</b></td></tr><tr><td>Per capita</td><td><b>For each person</b></td></tr><tr><td>En route</td><td><b>On the way</b></td></tr><tr><td>Déjà vu</td><td><b>A feeling of having experienced something before</b></td></tr><tr><td>Raison d’être</td><td><b>The reason for existing</b></td></tr><tr><td>Quid pro quo</td><td><b>A favour given in return for something</b></td></tr><tr><td>Magnum opus</td><td><b>A person’s greatest work</b></td></tr><tr><td>Sub judice</td><td><b>Under judicial consideration</b></td></tr><tr><td>In camera</td><td><b>In private, not in open court</b></td></tr><tr><td>Habeas corpus</td><td><b>An order to bring a detained person before a court</b></td></tr><tr><td>Ultra vires</td><td><b>Beyond one’s legal powers</b></td></tr><tr><td>Inter alia</td><td><b>Among other things</b></td></tr><tr><td>Non sequitur</td><td><b>A conclusion that does not follow</b></td></tr><tr><td>Mea culpa</td><td><b>An admission of one’s fault</b></td></tr><tr><td>Ad infinitum</td><td><b>Endlessly; forever</b></td></tr><tr><td>Rendezvous</td><td><b>A meeting at an agreed time and place</b></td></tr><tr><td>Bon voyage</td><td><b>Have a good journey</b></td></tr><tr><td>Persona grata</td><td><b>An acceptable or welcome person</b></td></tr><tr><td>Pro rata</td><td><b>In proportion</b></td></tr><tr><td>From which language did English borrow the word &quot;tsunami&quot;?</td><td><b>Japanese</b></td></tr><tr><td>A corrigendum is issued to do what?</td><td><b>Correct an error in a published document</b></td></tr><tr><td>What does the word &quot;causeway&quot; denote?</td><td><b>A raised road across low or wet ground</b></td></tr></tbody></table></div>"
+}
+],
+"Urdu": [
+{
+"name": "Urdu Literary Genres and Figures of Speech",
+"qs": [
+{
+"q": "غزل سے کیا مراد ہے؟",
+"o": [
+"رسولِ اکرم ﷺ کی تعریف میں کہی گئی نظم",
+"غزل کا سب سے عمدہ شعر",
+"کسی شخصیت کی تعریف و توصیف میں لکھی گئی نظم",
+"وہ صنفِ سخن جس کا ہر شعر عموماً الگ مضمون رکھتا ہے اور موضوع زیادہ تر عشق و محبت ہوتا ہے"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: وہ صنفِ سخن جس کا ہر شعر عموماً الگ مضمون رکھتا ہے اور موضوع زیادہ تر عشق و محبت ہوتا ہے؟",
+"o": [
+"غزل",
+"مسدس",
+"آزاد نظم",
+"تشبیہ"
+],
+"a": 0
+},
+{
+"q": "مثنوی سے کیا مراد ہے؟",
+"o": [
+"شعر میں کسی تاریخی، مذہبی واقعے یا مشہور قصے کی طرف اشارہ",
+"طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں",
+"کسی واقعے یا تقریب کا آنکھوں دیکھا ادبی بیان",
+"کسی کی برائی یا مذمت میں کہی گئی نظم"
+],
+"a": 1
+},
+{
+"q": "کس اصطلاح سے مراد ہے: طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں؟",
+"o": [
+"آزاد نظم",
+"تشبیہ",
+"مخمس",
+"مثنوی"
+],
+"a": 3
+},
+{
+"q": "قصیدہ سے کیا مراد ہے؟",
+"o": [
+"کسی شخصیت کی تعریف و توصیف میں لکھی گئی نظم",
+"شاعر کا وہ مختصر نام جو وہ شعر میں استعمال کرتا ہے",
+"ایسا لفظ جس کے مجازی معنی مراد ہوں مگر حقیقی معنی بھی ممکن ہوں",
+"ایسی نظم جس میں مصرعوں کی لمبائی برابر نہ ہو اور قافیے کی پابندی نہ ہو"
+],
+"a": 0
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی شخصیت کی تعریف و توصیف میں لکھی گئی نظم؟",
+"o": [
+"قصیدہ",
+"غزل",
+"لقب",
+"نظمِ معریٰ"
+],
+"a": 0
+},
+{
+"q": "مرثیہ سے کیا مراد ہے؟",
+"o": [
+"ایسی نظم جس کا ہر بند چھ مصرعوں پر مشتمل ہو",
+"اللہ تعالیٰ کی تعریف میں کہی گئی نظم",
+"بغیر تیاری کے فوراً شعر کہنا",
+"کسی کی وفات پر یا شہدائے کربلا کے غم میں لکھی گئی نظم"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی کی وفات پر یا شہدائے کربلا کے غم میں لکھی گئی نظم؟",
+"o": [
+"کنایہ",
+"ردیف",
+"مصرع",
+"مرثیہ"
+],
+"a": 3
+},
+{
+"q": "رباعی سے کیا مراد ہے؟",
+"o": [
+"غزل کا پہلا شعر جس کے دونوں مصرعے ہم قافیہ ہوں",
+"چار مصرعوں کی نظم جو مخصوص اوزان میں کہی جاتی ہے",
+"صحابۂ کرام اور بزرگانِ دین کی تعریف میں کہی گئی نظم",
+"غزل کا سب سے عمدہ شعر"
+],
+"a": 1
+},
+{
+"q": "کس اصطلاح سے مراد ہے: چار مصرعوں کی نظم جو مخصوص اوزان میں کہی جاتی ہے؟",
+"o": [
+"مقطع",
+"رباعی",
+"مطلع",
+"تلمیح"
+],
+"a": 1
+},
+{
+"q": "مسدس سے کیا مراد ہے؟",
+"o": [
+"کسی مشترک صفت کی بنا پر ایک چیز کو دوسری چیز کی مانند قرار دینا",
+"صحابۂ کرام اور بزرگانِ دین کی تعریف میں کہی گئی نظم",
+"ایسی نظم جس کا ہر بند چھ مصرعوں پر مشتمل ہو",
+"بغیر تیاری کے فوراً شعر کہنا"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: ایسی نظم جس کا ہر بند چھ مصرعوں پر مشتمل ہو؟",
+"o": [
+"استعارہ",
+"لقب",
+"مسدس",
+"مخمس"
+],
+"a": 2
+},
+{
+"q": "مخمس سے کیا مراد ہے؟",
+"o": [
+"صحابۂ کرام اور بزرگانِ دین کی تعریف میں کہی گئی نظم",
+"رسولِ اکرم ﷺ کی تعریف میں کہی گئی نظم",
+"ایسی نظم جس کا ہر بند پانچ مصرعوں پر مشتمل ہو",
+"طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: ایسی نظم جس کا ہر بند پانچ مصرعوں پر مشتمل ہو؟",
+"o": [
+"بدیہہ گوئی",
+"تشبیہ",
+"مثنوی",
+"مخمس"
+],
+"a": 3
+},
+{
+"q": "حمد سے کیا مراد ہے؟",
+"o": [
+"چار مصرعوں کی نظم جو مخصوص اوزان میں کہی جاتی ہے",
+"کسی مشترک صفت کی بنا پر ایک چیز کو دوسری چیز کی مانند قرار دینا",
+"شعر کی ایک سطر",
+"اللہ تعالیٰ کی تعریف میں کہی گئی نظم"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: اللہ تعالیٰ کی تعریف میں کہی گئی نظم؟",
+"o": [
+"لقب",
+"حمد",
+"رپورتاژ",
+"مبالغہ"
+],
+"a": 1
+},
+{
+"q": "نعت سے کیا مراد ہے؟",
+"o": [
+"ایسی نظم جس میں مصرعوں کی لمبائی برابر نہ ہو اور قافیے کی پابندی نہ ہو",
+"کسی دوسرے کا شعر یا مضمون اپنے نام سے پیش کرنا",
+"طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں",
+"رسولِ اکرم ﷺ کی تعریف میں کہی گئی نظم"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: رسولِ اکرم ﷺ کی تعریف میں کہی گئی نظم؟",
+"o": [
+"لقب",
+"مثنوی",
+"نعت",
+"نظمِ معریٰ"
+],
+"a": 2
+},
+{
+"q": "منقبت سے کیا مراد ہے؟",
+"o": [
+"رسولِ اکرم ﷺ کی تعریف میں کہی گئی نظم",
+"حرفِ تشبیہ کے بغیر ایک چیز کو دوسری چیز ہی کہہ دینا",
+"غزل کا سب سے عمدہ شعر",
+"صحابۂ کرام اور بزرگانِ دین کی تعریف میں کہی گئی نظم"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: صحابۂ کرام اور بزرگانِ دین کی تعریف میں کہی گئی نظم؟",
+"o": [
+"آزاد نظم",
+"انشائیہ",
+"منقبت",
+"مبالغہ"
+],
+"a": 2
+},
+{
+"q": "ہجو سے کیا مراد ہے؟",
+"o": [
+"غزل کا سب سے عمدہ شعر",
+"غزل کا پہلا شعر جس کے دونوں مصرعے ہم قافیہ ہوں",
+"کسی کی برائی یا مذمت میں کہی گئی نظم",
+"طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی کی برائی یا مذمت میں کہی گئی نظم؟",
+"o": [
+"ہجو",
+"آزاد نظم",
+"لقب",
+"مسدس"
+],
+"a": 0
+},
+{
+"q": "شہر آشوب سے کیا مراد ہے؟",
+"o": [
+"ایسی نظم جس کا ہر بند پانچ مصرعوں پر مشتمل ہو",
+"کسی شہر کی تباہی اور زوال کا بیان کرنے والی نظم",
+"طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں",
+"وہ صنفِ سخن جس کا ہر شعر عموماً الگ مضمون رکھتا ہے اور موضوع زیادہ تر عشق و محبت ہوتا ہے"
+],
+"a": 1
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی شہر کی تباہی اور زوال کا بیان کرنے والی نظم؟",
+"o": [
+"نعت",
+"منقبت",
+"مبالغہ",
+"شہر آشوب"
+],
+"a": 3
+},
+{
+"q": "نظمِ معریٰ سے کیا مراد ہے؟",
+"o": [
+"شعر میں ایک دوسرے کے الٹ معنی رکھنے والے الفاظ لانا",
+"غزل کا آخری شعر جس میں شاعر اپنا تخلص لاتا ہے",
+"ایسی نظم جس میں وزن کی پابندی ہو مگر قافیہ نہ ہو",
+"کسی شخصیت کی جیتی جاگتی تصویر کھینچنے والی نثری تحریر"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: ایسی نظم جس میں وزن کی پابندی ہو مگر قافیہ نہ ہو؟",
+"o": [
+"نظمِ معریٰ",
+"صنعتِ تضاد",
+"مخمس",
+"نعت"
+],
+"a": 0
+},
+{
+"q": "آزاد نظم سے کیا مراد ہے؟",
+"o": [
+"کسی شہر کی تباہی اور زوال کا بیان کرنے والی نظم",
+"صحابۂ کرام اور بزرگانِ دین کی تعریف میں کہی گئی نظم",
+"ایسی نظم جس میں مصرعوں کی لمبائی برابر نہ ہو اور قافیے کی پابندی نہ ہو",
+"کسی مشترک صفت کی بنا پر ایک چیز کو دوسری چیز کی مانند قرار دینا"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: ایسی نظم جس میں مصرعوں کی لمبائی برابر نہ ہو اور قافیے کی پابندی نہ ہو؟",
+"o": [
+"بدیہہ گوئی",
+"آزاد نظم",
+"حسنِ تعلیل",
+"ردیف"
+],
+"a": 1
+},
+{
+"q": "تلمیح سے کیا مراد ہے؟",
+"o": [
+"کسی بات کی کوئی خیالی مگر دلکش وجہ بیان کرنا",
+"شعر میں ایک دوسرے کے الٹ معنی رکھنے والے الفاظ لانا",
+"شعر میں کسی تاریخی، مذہبی واقعے یا مشہور قصے کی طرف اشارہ",
+"غزل کا پہلا شعر جس کے دونوں مصرعے ہم قافیہ ہوں"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: شعر میں کسی تاریخی، مذہبی واقعے یا مشہور قصے کی طرف اشارہ؟",
+"o": [
+"تخلص",
+"صنعتِ تضاد",
+"تلمیح",
+"لقب"
+],
+"a": 2
+},
+{
+"q": "تشبیہ سے کیا مراد ہے؟",
+"o": [
+"کسی مشترک صفت کی بنا پر ایک چیز کو دوسری چیز کی مانند قرار دینا",
+"شاعر کا وہ مختصر نام جو وہ شعر میں استعمال کرتا ہے",
+"ایسی نظم جس کا ہر بند پانچ مصرعوں پر مشتمل ہو",
+"کسی واقعے یا تقریب کا آنکھوں دیکھا ادبی بیان"
+],
+"a": 0
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی مشترک صفت کی بنا پر ایک چیز کو دوسری چیز کی مانند قرار دینا؟",
+"o": [
+"بدیہہ گوئی",
+"مراعاۃ النظیر",
+"شہر آشوب",
+"تشبیہ"
+],
+"a": 3
+},
+{
+"q": "استعارہ سے کیا مراد ہے؟",
+"o": [
+"کسی کی برائی یا مذمت میں کہی گئی نظم",
+"حرفِ تشبیہ کے بغیر ایک چیز کو دوسری چیز ہی کہہ دینا",
+"چار مصرعوں کی نظم جو مخصوص اوزان میں کہی جاتی ہے",
+"غزل کا سب سے عمدہ شعر"
+],
+"a": 1
+},
+{
+"q": "کس اصطلاح سے مراد ہے: حرفِ تشبیہ کے بغیر ایک چیز کو دوسری چیز ہی کہہ دینا؟",
+"o": [
+"سرقہ",
+"استعارہ",
+"تلمیح",
+"لقب"
+],
+"a": 1
+},
+{
+"q": "کنایہ سے کیا مراد ہے؟",
+"o": [
+"حرفِ تشبیہ کے بغیر ایک چیز کو دوسری چیز ہی کہہ دینا",
+"غزل کا آخری شعر جس میں شاعر اپنا تخلص لاتا ہے",
+"ایسا لفظ جس کے مجازی معنی مراد ہوں مگر حقیقی معنی بھی ممکن ہوں",
+"شعر میں ایک دوسرے کے الٹ معنی رکھنے والے الفاظ لانا"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: ایسا لفظ جس کے مجازی معنی مراد ہوں مگر حقیقی معنی بھی ممکن ہوں؟",
+"o": [
+"تخلص",
+"کنایہ",
+"خاکہ",
+"صنعتِ تضاد"
+],
+"a": 1
+},
+{
+"q": "مبالغہ سے کیا مراد ہے؟",
+"o": [
+"کسی کی برائی یا مذمت میں کہی گئی نظم",
+"ایسی نظم جس میں مصرعوں کی لمبائی برابر نہ ہو اور قافیے کی پابندی نہ ہو",
+"ہلکے پھلکے انداز میں کسی موضوع پر ذاتی تاثرات بیان کرنے والی نثری صنف",
+"کسی بات کو حد سے بڑھا کر بیان کرنا"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی بات کو حد سے بڑھا کر بیان کرنا؟",
+"o": [
+"صنعتِ تضاد",
+"مقطع",
+"رپورتاژ",
+"مبالغہ"
+],
+"a": 3
+},
+{
+"q": "حسنِ تعلیل سے کیا مراد ہے؟",
+"o": [
+"کسی بات کی کوئی خیالی مگر دلکش وجہ بیان کرنا",
+"شعر میں کسی تاریخی، مذہبی واقعے یا مشہور قصے کی طرف اشارہ",
+"کسی شہر کی تباہی اور زوال کا بیان کرنے والی نظم",
+"کسی نمایاں وصف کی بنا پر دیا گیا نام"
+],
+"a": 0
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی بات کی کوئی خیالی مگر دلکش وجہ بیان کرنا؟",
+"o": [
+"حسنِ تعلیل",
+"قصیدہ",
+"لقب",
+"ردیف"
+],
+"a": 0
+},
+{
+"q": "صنعتِ تضاد سے کیا مراد ہے؟",
+"o": [
+"چار مصرعوں کی نظم جو مخصوص اوزان میں کہی جاتی ہے",
+"شعر میں ایک دوسرے کے الٹ معنی رکھنے والے الفاظ لانا",
+"کسی کی برائی یا مذمت میں کہی گئی نظم",
+"وہ صنفِ سخن جس کا ہر شعر عموماً الگ مضمون رکھتا ہے اور موضوع زیادہ تر عشق و محبت ہوتا ہے"
+],
+"a": 1
+},
+{
+"q": "کس اصطلاح سے مراد ہے: شعر میں ایک دوسرے کے الٹ معنی رکھنے والے الفاظ لانا؟",
+"o": [
+"سرقہ",
+"انشائیہ",
+"رباعی",
+"صنعتِ تضاد"
+],
+"a": 3
+},
+{
+"q": "مراعاۃ النظیر سے کیا مراد ہے؟",
+"o": [
+"وہ صنفِ سخن جس کا ہر شعر عموماً الگ مضمون رکھتا ہے اور موضوع زیادہ تر عشق و محبت ہوتا ہے",
+"ایسی نظم جس میں مصرعوں کی لمبائی برابر نہ ہو اور قافیے کی پابندی نہ ہو",
+"شعر میں ایک دوسرے سے مناسبت رکھنے والے الفاظ جمع کرنا",
+"کسی شخصیت کی تعریف و توصیف میں لکھی گئی نظم"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: شعر میں ایک دوسرے سے مناسبت رکھنے والے الفاظ جمع کرنا؟",
+"o": [
+"مراعاۃ النظیر",
+"سرقہ",
+"حسنِ تعلیل",
+"غزل"
+],
+"a": 0
+},
+{
+"q": "بدیہہ گوئی سے کیا مراد ہے؟",
+"o": [
+"غزل کا سب سے عمدہ شعر",
+"بغیر تیاری کے فوراً شعر کہنا",
+"ہلکے پھلکے انداز میں کسی موضوع پر ذاتی تاثرات بیان کرنے والی نثری صنف",
+"غزل کا پہلا شعر جس کے دونوں مصرعے ہم قافیہ ہوں"
+],
+"a": 1
+},
+{
+"q": "کس اصطلاح سے مراد ہے: بغیر تیاری کے فوراً شعر کہنا؟",
+"o": [
+"ہجو",
+"بدیہہ گوئی",
+"مثنوی",
+"مرثیہ"
+],
+"a": 1
+},
+{
+"q": "تخلص سے کیا مراد ہے؟",
+"o": [
+"کسی نمایاں وصف کی بنا پر دیا گیا نام",
+"کسی شخصیت کی تعریف و توصیف میں لکھی گئی نظم",
+"شعر میں ایک دوسرے کے الٹ معنی رکھنے والے الفاظ لانا",
+"شاعر کا وہ مختصر نام جو وہ شعر میں استعمال کرتا ہے"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: شاعر کا وہ مختصر نام جو وہ شعر میں استعمال کرتا ہے؟",
+"o": [
+"حسنِ تعلیل",
+"آزاد نظم",
+"سرقہ",
+"تخلص"
+],
+"a": 3
+},
+{
+"q": "مطلع سے کیا مراد ہے؟",
+"o": [
+"بغیر تیاری کے فوراً شعر کہنا",
+"وہ لفظ یا الفاظ جو ہر شعر میں قافیے کے بعد بار بار آئیں",
+"شعر میں کسی تاریخی، مذہبی واقعے یا مشہور قصے کی طرف اشارہ",
+"غزل کا پہلا شعر جس کے دونوں مصرعے ہم قافیہ ہوں"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: غزل کا پہلا شعر جس کے دونوں مصرعے ہم قافیہ ہوں؟",
+"o": [
+"مقطع",
+"حمد",
+"قصیدہ",
+"مطلع"
+],
+"a": 3
+},
+{
+"q": "مقطع سے کیا مراد ہے؟",
+"o": [
+"کسی کی وفات پر یا شہدائے کربلا کے غم میں لکھی گئی نظم",
+"شعر میں ایک دوسرے کے الٹ معنی رکھنے والے الفاظ لانا",
+"غزل کا آخری شعر جس میں شاعر اپنا تخلص لاتا ہے",
+"طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: غزل کا آخری شعر جس میں شاعر اپنا تخلص لاتا ہے؟",
+"o": [
+"کنایہ",
+"صنعتِ تضاد",
+"مقطع",
+"سرقہ"
+],
+"a": 2
+},
+{
+"q": "ردیف سے کیا مراد ہے؟",
+"o": [
+"ایسی نظم جس کا ہر بند پانچ مصرعوں پر مشتمل ہو",
+"وہ لفظ یا الفاظ جو ہر شعر میں قافیے کے بعد بار بار آئیں",
+"ایسی نظم جس میں مصرعوں کی لمبائی برابر نہ ہو اور قافیے کی پابندی نہ ہو",
+"کسی شخصیت کی تعریف و توصیف میں لکھی گئی نظم"
+],
+"a": 1
+},
+{
+"q": "کس اصطلاح سے مراد ہے: وہ لفظ یا الفاظ جو ہر شعر میں قافیے کے بعد بار بار آئیں؟",
+"o": [
+"مرثیہ",
+"مسدس",
+"ردیف",
+"آزاد نظم"
+],
+"a": 2
+},
+{
+"q": "مصرع سے کیا مراد ہے؟",
+"o": [
+"شعر میں ایک دوسرے سے مناسبت رکھنے والے الفاظ جمع کرنا",
+"حرفِ تشبیہ کے بغیر ایک چیز کو دوسری چیز ہی کہہ دینا",
+"وہ لفظ یا الفاظ جو ہر شعر میں قافیے کے بعد بار بار آئیں",
+"شعر کی ایک سطر"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: شعر کی ایک سطر؟",
+"o": [
+"مرثیہ",
+"مصرع",
+"بدیہہ گوئی",
+"تخلص"
+],
+"a": 1
+},
+{
+"q": "بیت الغزل سے کیا مراد ہے؟",
+"o": [
+"غزل کا سب سے عمدہ شعر",
+"کسی واقعے یا تقریب کا آنکھوں دیکھا ادبی بیان",
+"کسی بات کی کوئی خیالی مگر دلکش وجہ بیان کرنا",
+"کسی شخصیت کی تعریف و توصیف میں لکھی گئی نظم"
+],
+"a": 0
+},
+{
+"q": "کس اصطلاح سے مراد ہے: غزل کا سب سے عمدہ شعر؟",
+"o": [
+"قصیدہ",
+"رباعی",
+"غزل",
+"بیت الغزل"
+],
+"a": 3
+},
+{
+"q": "سرقہ سے کیا مراد ہے؟",
+"o": [
+"شاعر کا وہ مختصر نام جو وہ شعر میں استعمال کرتا ہے",
+"کسی دوسرے کا شعر یا مضمون اپنے نام سے پیش کرنا",
+"وہ لفظ یا الفاظ جو ہر شعر میں قافیے کے بعد بار بار آئیں",
+"اللہ تعالیٰ کی تعریف میں کہی گئی نظم"
+],
+"a": 1
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی دوسرے کا شعر یا مضمون اپنے نام سے پیش کرنا؟",
+"o": [
+"تشبیہ",
+"سرقہ",
+"حسنِ تعلیل",
+"تلمیح"
+],
+"a": 1
+},
+{
+"q": "لقب سے کیا مراد ہے؟",
+"o": [
+"کسی شخصیت کی تعریف و توصیف میں لکھی گئی نظم",
+"بغیر تیاری کے فوراً شعر کہنا",
+"طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں",
+"کسی نمایاں وصف کی بنا پر دیا گیا نام"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی نمایاں وصف کی بنا پر دیا گیا نام؟",
+"o": [
+"نعت",
+"کنایہ",
+"لقب",
+"منقبت"
+],
+"a": 2
+},
+{
+"q": "انشائیہ سے کیا مراد ہے؟",
+"o": [
+"طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں",
+"کسی شخصیت کی جیتی جاگتی تصویر کھینچنے والی نثری تحریر",
+"کسی کی برائی یا مذمت میں کہی گئی نظم",
+"ہلکے پھلکے انداز میں کسی موضوع پر ذاتی تاثرات بیان کرنے والی نثری صنف"
+],
+"a": 3
+},
+{
+"q": "کس اصطلاح سے مراد ہے: ہلکے پھلکے انداز میں کسی موضوع پر ذاتی تاثرات بیان کرنے والی نثری صنف؟",
+"o": [
+"انشائیہ",
+"نعت",
+"مقطع",
+"شہر آشوب"
+],
+"a": 0
+},
+{
+"q": "خاکہ سے کیا مراد ہے؟",
+"o": [
+"کسی کی برائی یا مذمت میں کہی گئی نظم",
+"ایسی نظم جس کا ہر بند چھ مصرعوں پر مشتمل ہو",
+"کسی شخصیت کی جیتی جاگتی تصویر کھینچنے والی نثری تحریر",
+"شاعر کا وہ مختصر نام جو وہ شعر میں استعمال کرتا ہے"
+],
+"a": 2
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی شخصیت کی جیتی جاگتی تصویر کھینچنے والی نثری تحریر؟",
+"o": [
+"صنعتِ تضاد",
+"استعارہ",
+"تلمیح",
+"خاکہ"
+],
+"a": 3
+},
+{
+"q": "رپورتاژ سے کیا مراد ہے؟",
+"o": [
+"غزل کا سب سے عمدہ شعر",
+"کسی واقعے یا تقریب کا آنکھوں دیکھا ادبی بیان",
+"صحابۂ کرام اور بزرگانِ دین کی تعریف میں کہی گئی نظم",
+"شعر کی ایک سطر"
+],
+"a": 1
+},
+{
+"q": "کس اصطلاح سے مراد ہے: کسی واقعے یا تقریب کا آنکھوں دیکھا ادبی بیان؟",
+"o": [
+"غزل",
+"مقطع",
+"رپورتاژ",
+"مبالغہ"
+],
+"a": 2
+}
+],
+"notice": "یہ سوالات جستجو نے پی پی ایس سی کے سابقہ پرچوں کو دیکھ کر تیار کیے ہیں۔ پہلے نوٹس کا جدول پڑھ لیں۔",
+"notes": "<p dir=\"rtl\" lang=\"ur\">فوری دہرائی کے لیے اہم نکات:</p><div class=\"tscroll\"><table class=\"qfacts\" dir=\"rtl\" lang=\"ur\"><tbody><tr><td>غزل</td><td><b>وہ صنفِ سخن جس کا ہر شعر عموماً الگ مضمون رکھتا ہے اور موضوع زیادہ تر عشق و محبت ہوتا ہے</b></td></tr><tr><td>مثنوی</td><td><b>طویل نظم جس کے ہر شعر کے دونوں مصرعے ہم قافیہ ہوں</b></td></tr><tr><td>قصیدہ</td><td><b>کسی شخصیت کی تعریف و توصیف میں لکھی گئی نظم</b></td></tr><tr><td>مرثیہ</td><td><b>کسی کی وفات پر یا شہدائے کربلا کے غم میں لکھی گئی نظم</b></td></tr><tr><td>رباعی</td><td><b>چار مصرعوں کی نظم جو مخصوص اوزان میں کہی جاتی ہے</b></td></tr><tr><td>مسدس</td><td><b>ایسی نظم جس کا ہر بند چھ مصرعوں پر مشتمل ہو</b></td></tr><tr><td>مخمس</td><td><b>ایسی نظم جس کا ہر بند پانچ مصرعوں پر مشتمل ہو</b></td></tr><tr><td>حمد</td><td><b>اللہ تعالیٰ کی تعریف میں کہی گئی نظم</b></td></tr><tr><td>نعت</td><td><b>رسولِ اکرم ﷺ کی تعریف میں کہی گئی نظم</b></td></tr><tr><td>منقبت</td><td><b>صحابۂ کرام اور بزرگانِ دین کی تعریف میں کہی گئی نظم</b></td></tr><tr><td>ہجو</td><td><b>کسی کی برائی یا مذمت میں کہی گئی نظم</b></td></tr><tr><td>شہر آشوب</td><td><b>کسی شہر کی تباہی اور زوال کا بیان کرنے والی نظم</b></td></tr><tr><td>نظمِ معریٰ</td><td><b>ایسی نظم جس میں وزن کی پابندی ہو مگر قافیہ نہ ہو</b></td></tr><tr><td>آزاد نظم</td><td><b>ایسی نظم جس میں مصرعوں کی لمبائی برابر نہ ہو اور قافیے کی پابندی نہ ہو</b></td></tr><tr><td>تلمیح</td><td><b>شعر میں کسی تاریخی، مذہبی واقعے یا مشہور قصے کی طرف اشارہ</b></td></tr><tr><td>تشبیہ</td><td><b>کسی مشترک صفت کی بنا پر ایک چیز کو دوسری چیز کی مانند قرار دینا</b></td></tr><tr><td>استعارہ</td><td><b>حرفِ تشبیہ کے بغیر ایک چیز کو دوسری چیز ہی کہہ دینا</b></td></tr><tr><td>کنایہ</td><td><b>ایسا لفظ جس کے مجازی معنی مراد ہوں مگر حقیقی معنی بھی ممکن ہوں</b></td></tr><tr><td>مبالغہ</td><td><b>کسی بات کو حد سے بڑھا کر بیان کرنا</b></td></tr><tr><td>حسنِ تعلیل</td><td><b>کسی بات کی کوئی خیالی مگر دلکش وجہ بیان کرنا</b></td></tr><tr><td>صنعتِ تضاد</td><td><b>شعر میں ایک دوسرے کے الٹ معنی رکھنے والے الفاظ لانا</b></td></tr><tr><td>مراعاۃ النظیر</td><td><b>شعر میں ایک دوسرے سے مناسبت رکھنے والے الفاظ جمع کرنا</b></td></tr><tr><td>بدیہہ گوئی</td><td><b>بغیر تیاری کے فوراً شعر کہنا</b></td></tr><tr><td>تخلص</td><td><b>شاعر کا وہ مختصر نام جو وہ شعر میں استعمال کرتا ہے</b></td></tr><tr><td>مطلع</td><td><b>غزل کا پہلا شعر جس کے دونوں مصرعے ہم قافیہ ہوں</b></td></tr><tr><td>مقطع</td><td><b>غزل کا آخری شعر جس میں شاعر اپنا تخلص لاتا ہے</b></td></tr><tr><td>ردیف</td><td><b>وہ لفظ یا الفاظ جو ہر شعر میں قافیے کے بعد بار بار آئیں</b></td></tr><tr><td>مصرع</td><td><b>شعر کی ایک سطر</b></td></tr><tr><td>بیت الغزل</td><td><b>غزل کا سب سے عمدہ شعر</b></td></tr><tr><td>سرقہ</td><td><b>کسی دوسرے کا شعر یا مضمون اپنے نام سے پیش کرنا</b></td></tr><tr><td>لقب</td><td><b>کسی نمایاں وصف کی بنا پر دیا گیا نام</b></td></tr><tr><td>انشائیہ</td><td><b>ہلکے پھلکے انداز میں کسی موضوع پر ذاتی تاثرات بیان کرنے والی نثری صنف</b></td></tr><tr><td>خاکہ</td><td><b>کسی شخصیت کی جیتی جاگتی تصویر کھینچنے والی نثری تحریر</b></td></tr><tr><td>رپورتاژ</td><td><b>کسی واقعے یا تقریب کا آنکھوں دیکھا ادبی بیان</b></td></tr></tbody></table></div>"
+},
+{
+"name": "Urdu Literature: Writers, Titles and Works",
+"qs": [
+{
+"q": "بانگِ درا کس کی تصنیف ہے؟",
+"o": [
+"علامہ شبلی نعمانی",
+"علامہ محمد اقبال",
+"میر امن",
+"محمد حسین آزاد"
+],
+"a": 1
+},
+{
+"q": "بالِ جبریل کس کی تصنیف ہے؟",
+"o": [
+"امجد اسلام امجد",
+"محمد حسین آزاد",
+"علامہ محمد اقبال",
+"اشفاق احمد"
+],
+"a": 2
+},
+{
+"q": "ضربِ کلیم کس کی تصنیف ہے؟",
+"o": [
+"علامہ محمد اقبال",
+"منشی پریم چند",
+"رتن ناتھ سرشار",
+"سر سید احمد خان"
+],
+"a": 0
+},
+{
+"q": "ارمغانِ حجاز کس کی تصنیف ہے؟",
+"o": [
+"عبداللہ حسین",
+"پطرس بخاری",
+"جوش ملیح آبادی",
+"علامہ محمد اقبال"
+],
+"a": 3
+},
+{
+"q": "مسدسِ حالی (مد و جزرِ اسلام) کس کی تصنیف ہے؟",
+"o": [
+"پروین شاکر",
+"پطرس بخاری",
+"مولانا الطاف حسین حالی",
+"مرزا اسد اللہ خان غالب"
+],
+"a": 2
+},
+{
+"q": "مقدمۂ شعر و شاعری کس کی تصنیف ہے؟",
+"o": [
+"فیض احمد فیض",
+"قدرت اللہ شہاب",
+"عبداللہ حسین",
+"مولانا الطاف حسین حالی"
+],
+"a": 3
+},
+{
+"q": "حیاتِ جاوید کس کی تصنیف ہے؟",
+"o": [
+"مولانا الطاف حسین حالی",
+"پروین شاکر",
+"رتن ناتھ سرشار",
+"مرزا اسد اللہ خان غالب"
+],
+"a": 0
+},
+{
+"q": "یادگارِ غالب کس کی تصنیف ہے؟",
+"o": [
+"مرزا اسد اللہ خان غالب",
+"مولانا الطاف حسین حالی",
+"رجب علی بیگ سرور",
+"قدرت اللہ شہاب"
+],
+"a": 1
+},
+{
+"q": "آثار الصنادید کس کی تصنیف ہے؟",
+"o": [
+"احمد ندیم قاسمی",
+"سر سید احمد خان",
+"ممتاز مفتی",
+"پروین شاکر"
+],
+"a": 1
+},
+{
+"q": "مراۃ العروس کس کی تصنیف ہے؟",
+"o": [
+"شوکت صدیقی",
+"مرزا اسد اللہ خان غالب",
+"سعادت حسن منٹو",
+"ڈپٹی نذیر احمد"
+],
+"a": 3
+},
+{
+"q": "توبۃ النصوح کس کی تصنیف ہے؟",
+"o": [
+"مرزا اسد اللہ خان غالب",
+"ڈپٹی نذیر احمد",
+"سعادت حسن منٹو",
+"فیض احمد فیض"
+],
+"a": 1
+},
+{
+"q": "فسانۂ آزاد کس کی تصنیف ہے؟",
+"o": [
+"رتن ناتھ سرشار",
+"عبداللہ حسین",
+"فیض احمد فیض",
+"مشتاق احمد یوسفی"
+],
+"a": 0
+},
+{
+"q": "باغ و بہار کس کی تصنیف ہے؟",
+"o": [
+"میر امن",
+"مولانا الطاف حسین حالی",
+"منشی پریم چند",
+"احمد ندیم قاسمی"
+],
+"a": 0
+},
+{
+"q": "فسانۂ عجائب کس کی تصنیف ہے؟",
+"o": [
+"مرزا اسد اللہ خان غالب",
+"رجب علی بیگ سرور",
+"ابنِ انشا",
+"قرۃ العین حیدر"
+],
+"a": 1
+},
+{
+"q": "آبِ حیات کس کی تصنیف ہے؟",
+"o": [
+"محمد حسین آزاد",
+"انتظار حسین",
+"مشتاق احمد یوسفی",
+"احمد ندیم قاسمی"
+],
+"a": 0
+},
+{
+"q": "الفاروق کس کی تصنیف ہے؟",
+"o": [
+"عصمت چغتائی",
+"قرۃ العین حیدر",
+"علامہ شبلی نعمانی",
+"احمد ندیم قاسمی"
+],
+"a": 2
+},
+{
+"q": "پطرس کے مضامین کس کی تصنیف ہے؟",
+"o": [
+"انتظار حسین",
+"منشی پریم چند",
+"شوکت صدیقی",
+"پطرس بخاری"
+],
+"a": 3
+},
+{
+"q": "خدا کی بستی کس کی تصنیف ہے؟",
+"o": [
+"سعادت حسن منٹو",
+"پروین شاکر",
+"شوکت صدیقی",
+"جوش ملیح آبادی"
+],
+"a": 2
+},
+{
+"q": "راجہ گدھ کس کی تصنیف ہے؟",
+"o": [
+"رتن ناتھ سرشار",
+"اشفاق احمد",
+"بانو قدسیہ",
+"رجب علی بیگ سرور"
+],
+"a": 2
+},
+{
+"q": "آگ کا دریا کس کی تصنیف ہے؟",
+"o": [
+"احمد ندیم قاسمی",
+"ڈپٹی نذیر احمد",
+"رتن ناتھ سرشار",
+"قرۃ العین حیدر"
+],
+"a": 3
+},
+{
+"q": "اداس نسلیں کس کی تصنیف ہے؟",
+"o": [
+"انتظار حسین",
+"اشفاق احمد",
+"عبداللہ حسین",
+"علامہ محمد اقبال"
+],
+"a": 2
+},
+{
+"q": "آبِ گم کس کی تصنیف ہے؟",
+"o": [
+"میر امن",
+"مشتاق احمد یوسفی",
+"امجد اسلام امجد",
+"رتن ناتھ سرشار"
+],
+"a": 1
+},
+{
+"q": "زرگزشت کس کی تصنیف ہے؟",
+"o": [
+"رتن ناتھ سرشار",
+"انتظار حسین",
+"منشی پریم چند",
+"مشتاق احمد یوسفی"
+],
+"a": 3
+},
+{
+"q": "چراغ تلے کس کی تصنیف ہے؟",
+"o": [
+"مشتاق احمد یوسفی",
+"جوش ملیح آبادی",
+"ابنِ انشا",
+"بانو قدسیہ"
+],
+"a": 0
+},
+{
+"q": "اردو کی آخری کتاب کس کی تصنیف ہے؟",
+"o": [
+"ابنِ انشا",
+"مولانا الطاف حسین حالی",
+"سر سید احمد خان",
+"مشتاق احمد یوسفی"
+],
+"a": 0
+},
+{
+"q": "چلتے ہو تو چین کو چلیے کس کی تصنیف ہے؟",
+"o": [
+"شوکت صدیقی",
+"پطرس بخاری",
+"مولانا الطاف حسین حالی",
+"ابنِ انشا"
+],
+"a": 3
+},
+{
+"q": "نقشِ فریادی کس کی تصنیف ہے؟",
+"o": [
+"بانو قدسیہ",
+"منشی پریم چند",
+"عبداللہ حسین",
+"فیض احمد فیض"
+],
+"a": 3
+},
+{
+"q": "دستِ صبا کس کی تصنیف ہے؟",
+"o": [
+"انتظار حسین",
+"فیض احمد فیض",
+"عبداللہ حسین",
+"ممتاز مفتی"
+],
+"a": 1
+},
+{
+"q": "زنداں نامہ کس کی تصنیف ہے؟",
+"o": [
+"فیض احمد فیض",
+"جوش ملیح آبادی",
+"قدرت اللہ شہاب",
+"شوکت صدیقی"
+],
+"a": 0
+},
+{
+"q": "یادوں کی بارات کس کی تصنیف ہے؟",
+"o": [
+"ابنِ انشا",
+"سعادت حسن منٹو",
+"میر امن",
+"جوش ملیح آبادی"
+],
+"a": 3
+},
+{
+"q": "شہاب نامہ کس کی تصنیف ہے؟",
+"o": [
+"ڈپٹی نذیر احمد",
+"حفیظ جالندھری",
+"قدرت اللہ شہاب",
+"امجد اسلام امجد"
+],
+"a": 2
+},
+{
+"q": "علی پور کا ایلی کس کی تصنیف ہے؟",
+"o": [
+"سعادت حسن منٹو",
+"محمد حسین آزاد",
+"فیض احمد فیض",
+"ممتاز مفتی"
+],
+"a": 3
+},
+{
+"q": "لبیک کس کی تصنیف ہے؟",
+"o": [
+"پطرس بخاری",
+"قدرت اللہ شہاب",
+"امجد اسلام امجد",
+"ممتاز مفتی"
+],
+"a": 3
+},
+{
+"q": "خوشبو کس کی تصنیف ہے؟",
+"o": [
+"مشتاق احمد یوسفی",
+"مولانا الطاف حسین حالی",
+"حفیظ جالندھری",
+"پروین شاکر"
+],
+"a": 3
+},
+{
+"q": "شاہنامۂ اسلام کس کی تصنیف ہے؟",
+"o": [
+"سعادت حسن منٹو",
+"ابنِ انشا",
+"علامہ محمد اقبال",
+"حفیظ جالندھری"
+],
+"a": 3
+},
+{
+"q": "گئودان کس کی تصنیف ہے؟",
+"o": [
+"رتن ناتھ سرشار",
+"منشی پریم چند",
+"امجد اسلام امجد",
+"پطرس بخاری"
+],
+"a": 1
+},
+{
+"q": "کفن کس کی تصنیف ہے؟",
+"o": [
+"پطرس بخاری",
+"منشی پریم چند",
+"عبداللہ حسین",
+"علامہ محمد اقبال"
+],
+"a": 1
+},
+{
+"q": "ٹوبہ ٹیک سنگھ کس کی تصنیف ہے؟",
+"o": [
+"پروین شاکر",
+"سر سید احمد خان",
+"بانو قدسیہ",
+"سعادت حسن منٹو"
+],
+"a": 3
+},
+{
+"q": "ٹھنڈا گوشت کس کی تصنیف ہے؟",
+"o": [
+"اشفاق احمد",
+"سر سید احمد خان",
+"سعادت حسن منٹو",
+"محمد حسین آزاد"
+],
+"a": 2
+},
+{
+"q": "لحاف کس کی تصنیف ہے؟",
+"o": [
+"اشفاق احمد",
+"شوکت صدیقی",
+"منشی پریم چند",
+"عصمت چغتائی"
+],
+"a": 3
+},
+{
+"q": "بستی کس کی تصنیف ہے؟",
+"o": [
+"انتظار حسین",
+"قدرت اللہ شہاب",
+"سر سید احمد خان",
+"رتن ناتھ سرشار"
+],
+"a": 0
+},
+{
+"q": "کپاس کا پھول کس کی تصنیف ہے؟",
+"o": [
+"احمد ندیم قاسمی",
+"رتن ناتھ سرشار",
+"مشتاق احمد یوسفی",
+"قدرت اللہ شہاب"
+],
+"a": 0
+},
+{
+"q": "وارث (ٹی وی ڈراما) کس کی تصنیف ہے؟",
+"o": [
+"رتن ناتھ سرشار",
+"قدرت اللہ شہاب",
+"امجد اسلام امجد",
+"فیض احمد فیض"
+],
+"a": 2
+},
+{
+"q": "گڈریا کس کی تصنیف ہے؟",
+"o": [
+"انتظار حسین",
+"اشفاق احمد",
+"ڈپٹی نذیر احمد",
+"رجب علی بیگ سرور"
+],
+"a": 1
+},
+{
+"q": "عودِ ہندی (خطوط) کس کی تصنیف ہے؟",
+"o": [
+"مرزا اسد اللہ خان غالب",
+"پطرس بخاری",
+"محمد حسین آزاد",
+"ممتاز مفتی"
+],
+"a": 0
+},
+{
+"q": "اردوئے معلیٰ (خطوط) کس کی تصنیف ہے؟",
+"o": [
+"قدرت اللہ شہاب",
+"جوش ملیح آبادی",
+"مرزا اسد اللہ خان غالب",
+"مولانا الطاف حسین حالی"
+],
+"a": 2
+},
+{
+"q": "\"شاعرِ مشرق\" کس کا لقب ہے؟",
+"o": [
+"میر تقی میر",
+"علامہ محمد اقبال",
+"ولی دکنی",
+"نظیر اکبر آبادی"
+],
+"a": 1
+},
+{
+"q": "علامہ محمد اقبال کا مشہور لقب کیا ہے؟",
+"o": [
+"بابائے اردو",
+"شاعرِ مشرق",
+"خدائے سخن",
+"لسان العصر"
+],
+"a": 1
+},
+{
+"q": "\"خدائے سخن\" کس کا لقب ہے؟",
+"o": [
+"ولی دکنی",
+"علامہ راشد الخیری",
+"میر تقی میر",
+"علامہ محمد اقبال"
+],
+"a": 2
+},
+{
+"q": "میر تقی میر کا مشہور لقب کیا ہے؟",
+"o": [
+"شاعرِ انقلاب",
+"خدائے سخن",
+"بابائے اردو",
+"شاعرِ مشرق"
+],
+"a": 1
+},
+{
+"q": "\"بابائے اردو\" کس کا لقب ہے؟",
+"o": [
+"مولوی عبدالحق",
+"علامہ راشد الخیری",
+"اکبر الہ آبادی",
+"علامہ محمد اقبال"
+],
+"a": 0
+},
+{
+"q": "مولوی عبدالحق کا مشہور لقب کیا ہے؟",
+"o": [
+"لسان العصر",
+"بابائے ریختہ",
+"بابائے اردو",
+"شاعرِ رومان"
+],
+"a": 2
+},
+{
+"q": "\"شاعرِ انقلاب\" کس کا لقب ہے؟",
+"o": [
+"جوش ملیح آبادی",
+"اکبر الہ آبادی",
+"علامہ راشد الخیری",
+"علامہ محمد اقبال"
+],
+"a": 0
+},
+{
+"q": "جوش ملیح آبادی کا مشہور لقب کیا ہے؟",
+"o": [
+"خدائے سخن",
+"شاعرِ انقلاب",
+"شاعرِ رومان",
+"شاعرِ مشرق"
+],
+"a": 1
+},
+{
+"q": "\"مصورِ غم\" کس کا لقب ہے؟",
+"o": [
+"نظیر اکبر آبادی",
+"میر تقی میر",
+"علامہ راشد الخیری",
+"جوش ملیح آبادی"
+],
+"a": 2
+},
+{
+"q": "علامہ راشد الخیری کا مشہور لقب کیا ہے؟",
+"o": [
+"مصورِ غم",
+"خدائے سخن",
+"شاعرِ رومان",
+"بابائے اردو"
+],
+"a": 0
+},
+{
+"q": "\"لسان العصر\" کس کا لقب ہے؟",
+"o": [
+"علامہ محمد اقبال",
+"علامہ راشد الخیری",
+"اکبر الہ آبادی",
+"اختر شیرانی"
+],
+"a": 2
+},
+{
+"q": "اکبر الہ آبادی کا مشہور لقب کیا ہے؟",
+"o": [
+"شاعرِ انقلاب",
+"عوامی شاعر",
+"بابائے ریختہ",
+"لسان العصر"
+],
+"a": 3
+},
+{
+"q": "\"عوامی شاعر\" کس کا لقب ہے؟",
+"o": [
+"اکبر الہ آبادی",
+"نظیر اکبر آبادی",
+"علامہ محمد اقبال",
+"میر تقی میر"
+],
+"a": 1
+},
+{
+"q": "نظیر اکبر آبادی کا مشہور لقب کیا ہے؟",
+"o": [
+"مصورِ غم",
+"شاعرِ رومان",
+"عوامی شاعر",
+"خدائے سخن"
+],
+"a": 2
+},
+{
+"q": "\"شاعرِ رومان\" کس کا لقب ہے؟",
+"o": [
+"نظیر اکبر آبادی",
+"اختر شیرانی",
+"مولوی عبدالحق",
+"اکبر الہ آبادی"
+],
+"a": 1
+},
+{
+"q": "اختر شیرانی کا مشہور لقب کیا ہے؟",
+"o": [
+"مصورِ غم",
+"شاعرِ انقلاب",
+"شاعرِ رومان",
+"شاعرِ مشرق"
+],
+"a": 2
+},
+{
+"q": "\"بابائے ریختہ\" کس کا لقب ہے؟",
+"o": [
+"اختر شیرانی",
+"جوش ملیح آبادی",
+"ولی دکنی",
+"مولوی عبدالحق"
+],
+"a": 2
+},
+{
+"q": "ولی دکنی کا مشہور لقب کیا ہے؟",
+"o": [
+"شاعرِ رومان",
+"لسان العصر",
+"عوامی شاعر",
+"بابائے ریختہ"
+],
+"a": 3
+},
+{
+"q": "پاکستان کا قومی ترانہ کس نے لکھا؟",
+"o": [
+"فیض احمد فیض",
+"علامہ محمد اقبال",
+"احمد ندیم قاسمی",
+"حفیظ جالندھری"
+],
+"a": 3
+},
+{
+"q": "لفظ \"اردو\" کس زبان سے آیا ہے؟",
+"o": [
+"فارسی",
+"سنسکرت",
+"ترکی",
+"عربی"
+],
+"a": 2
+},
+{
+"q": "شکوہ اور جوابِ شکوہ علامہ اقبال کے کس مجموعۂ کلام میں شامل ہیں؟",
+"o": [
+"بانگِ درا",
+"ضربِ کلیم",
+"ارمغانِ حجاز",
+"بالِ جبریل"
+],
+"a": 0
+},
+{
+"q": "غالب کا اصل نام کیا تھا؟",
+"o": [
+"مرزا محمد رفیع",
+"نواب مرزا خان",
+"شیخ ابراہیم",
+"مرزا اسد اللہ خان"
+],
+"a": 3
+},
+{
+"q": "ابنِ انشا کس حیثیت سے مشہور ہیں؟",
+"o": [
+"مرثیہ نگار",
+"شاعر، سفرنامہ نگار اور کالم نگار",
+"ناول نگار اور ڈراما نگار",
+"نقاد اور محقق"
+],
+"a": 1
+},
+{
+"q": "مرثیہ نگاری میں میر انیس کا ہم عصر اور حریف کون سا شاعر مشہور ہے؟",
+"o": [
+"مرزا غالب",
+"شیخ ابراہیم ذوق",
+"مرزا دبیر",
+"داغ دہلوی"
+],
+"a": 2
+},
+{
+"q": "بہادر شاہ ظفر کے استاد کون سے شاعر تھے؟",
+"o": [
+"حالی",
+"میر تقی میر",
+"شیخ ابراہیم ذوق",
+"مومن خان مومن"
+],
+"a": 2
+}
+],
+"notice": "یہ سوالات جستجو نے پی پی ایس سی کے سابقہ پرچوں کو دیکھ کر تیار کیے ہیں۔ پہلے نوٹس کا جدول پڑھ لیں۔",
+"notes": "<p dir=\"rtl\" lang=\"ur\">فوری دہرائی کے لیے اہم نکات:</p><div class=\"tscroll\"><table class=\"qfacts\" dir=\"rtl\" lang=\"ur\"><tbody><tr><td>بانگِ درا</td><td><b>علامہ محمد اقبال</b></td></tr><tr><td>بالِ جبریل</td><td><b>علامہ محمد اقبال</b></td></tr><tr><td>ضربِ کلیم</td><td><b>علامہ محمد اقبال</b></td></tr><tr><td>ارمغانِ حجاز</td><td><b>علامہ محمد اقبال</b></td></tr><tr><td>مسدسِ حالی (مد و جزرِ اسلام)</td><td><b>مولانا الطاف حسین حالی</b></td></tr><tr><td>مقدمۂ شعر و شاعری</td><td><b>مولانا الطاف حسین حالی</b></td></tr><tr><td>حیاتِ جاوید</td><td><b>مولانا الطاف حسین حالی</b></td></tr><tr><td>یادگارِ غالب</td><td><b>مولانا الطاف حسین حالی</b></td></tr><tr><td>آثار الصنادید</td><td><b>سر سید احمد خان</b></td></tr><tr><td>مراۃ العروس</td><td><b>ڈپٹی نذیر احمد</b></td></tr><tr><td>توبۃ النصوح</td><td><b>ڈپٹی نذیر احمد</b></td></tr><tr><td>فسانۂ آزاد</td><td><b>رتن ناتھ سرشار</b></td></tr><tr><td>باغ و بہار</td><td><b>میر امن</b></td></tr><tr><td>فسانۂ عجائب</td><td><b>رجب علی بیگ سرور</b></td></tr><tr><td>آبِ حیات</td><td><b>محمد حسین آزاد</b></td></tr><tr><td>الفاروق</td><td><b>علامہ شبلی نعمانی</b></td></tr><tr><td>پطرس کے مضامین</td><td><b>پطرس بخاری</b></td></tr><tr><td>خدا کی بستی</td><td><b>شوکت صدیقی</b></td></tr><tr><td>راجہ گدھ</td><td><b>بانو قدسیہ</b></td></tr><tr><td>آگ کا دریا</td><td><b>قرۃ العین حیدر</b></td></tr><tr><td>اداس نسلیں</td><td><b>عبداللہ حسین</b></td></tr><tr><td>آبِ گم</td><td><b>مشتاق احمد یوسفی</b></td></tr><tr><td>زرگزشت</td><td><b>مشتاق احمد یوسفی</b></td></tr><tr><td>چراغ تلے</td><td><b>مشتاق احمد یوسفی</b></td></tr><tr><td>اردو کی آخری کتاب</td><td><b>ابنِ انشا</b></td></tr><tr><td>چلتے ہو تو چین کو چلیے</td><td><b>ابنِ انشا</b></td></tr><tr><td>نقشِ فریادی</td><td><b>فیض احمد فیض</b></td></tr><tr><td>دستِ صبا</td><td><b>فیض احمد فیض</b></td></tr><tr><td>زنداں نامہ</td><td><b>فیض احمد فیض</b></td></tr><tr><td>یادوں کی بارات</td><td><b>جوش ملیح آبادی</b></td></tr><tr><td>شہاب نامہ</td><td><b>قدرت اللہ شہاب</b></td></tr><tr><td>علی پور کا ایلی</td><td><b>ممتاز مفتی</b></td></tr><tr><td>لبیک</td><td><b>ممتاز مفتی</b></td></tr><tr><td>خوشبو</td><td><b>پروین شاکر</b></td></tr><tr><td>شاہنامۂ اسلام</td><td><b>حفیظ جالندھری</b></td></tr><tr><td>گئودان</td><td><b>منشی پریم چند</b></td></tr><tr><td>کفن</td><td><b>منشی پریم چند</b></td></tr><tr><td>ٹوبہ ٹیک سنگھ</td><td><b>سعادت حسن منٹو</b></td></tr><tr><td>ٹھنڈا گوشت</td><td><b>سعادت حسن منٹو</b></td></tr><tr><td>لحاف</td><td><b>عصمت چغتائی</b></td></tr><tr><td>بستی</td><td><b>انتظار حسین</b></td></tr><tr><td>کپاس کا پھول</td><td><b>احمد ندیم قاسمی</b></td></tr><tr><td>وارث (ٹی وی ڈراما)</td><td><b>امجد اسلام امجد</b></td></tr><tr><td>گڈریا</td><td><b>اشفاق احمد</b></td></tr><tr><td>عودِ ہندی (خطوط)</td><td><b>مرزا اسد اللہ خان غالب</b></td></tr><tr><td>اردوئے معلیٰ (خطوط)</td><td><b>مرزا اسد اللہ خان غالب</b></td></tr><tr><td>شاعرِ مشرق</td><td><b>علامہ محمد اقبال</b></td></tr><tr><td>خدائے سخن</td><td><b>میر تقی میر</b></td></tr><tr><td>بابائے اردو</td><td><b>مولوی عبدالحق</b></td></tr><tr><td>شاعرِ انقلاب</td><td><b>جوش ملیح آبادی</b></td></tr><tr><td>مصورِ غم</td><td><b>علامہ راشد الخیری</b></td></tr><tr><td>لسان العصر</td><td><b>اکبر الہ آبادی</b></td></tr><tr><td>عوامی شاعر</td><td><b>نظیر اکبر آبادی</b></td></tr><tr><td>شاعرِ رومان</td><td><b>اختر شیرانی</b></td></tr><tr><td>بابائے ریختہ</td><td><b>ولی دکنی</b></td></tr><tr><td>پاکستان کا قومی ترانہ کس نے لکھا؟</td><td><b>حفیظ جالندھری</b></td></tr><tr><td>لفظ &quot;اردو&quot; کس زبان سے آیا ہے؟</td><td><b>ترکی</b></td></tr><tr><td>شکوہ اور جوابِ شکوہ علامہ اقبال کے کس مجموعۂ کلام میں شامل ہیں؟</td><td><b>بانگِ درا</b></td></tr><tr><td>غالب کا اصل نام کیا تھا؟</td><td><b>مرزا اسد اللہ خان</b></td></tr><tr><td>ابنِ انشا کس حیثیت سے مشہور ہیں؟</td><td><b>شاعر، سفرنامہ نگار اور کالم نگار</b></td></tr><tr><td>مرثیہ نگاری میں میر انیس کا ہم عصر اور حریف کون سا شاعر مشہور ہے؟</td><td><b>مرزا دبیر</b></td></tr><tr><td>بہادر شاہ ظفر کے استاد کون سے شاعر تھے؟</td><td><b>شیخ ابراہیم ذوق</b></td></tr></tbody></table></div>"
+}
+]
+}

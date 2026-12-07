@@ -417,3 +417,4 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 .pmsgrid .card:nth-child(7){background:#ffe0c7}
 .martgrid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.card.mart .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.card.mart .chips a{font-size:13px;padding:4px 10px;border-radius:999px;background:#eef1fb;color:#1b1f3b;text-decoration:none}
 .tscroll{overflow-x:auto;margin:12px 0}.tscroll table{min-width:520px}.prose .gsub{margin-top:26px;color:#1b1f3b}
+.tscroll table.qfacts{min-width:0;width:100%}.qfacts td{padding:8px 10px;vertical-align:top;border-bottom:1px solid #e5e8f2}.qfacts td:last-child{width:50%}

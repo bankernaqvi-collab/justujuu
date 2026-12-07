@@ -20,6 +20,8 @@ LABELS = {
  'economy': ('Economy of Pakistan', 'Pakistan’s economy, development, budget and the IMF'),
  'islamic-studies': ('Islamic Studies', 'Quran, Hadith, Seerah, beliefs, pillars and Islamic history'),
  'general-knowledge': ('General knowledge', 'Scientists, inventions, units, firsts and general facts'),
+ 'books-authors': ('Books and authors', 'Famous books, memoirs and their authors, world and Pakistan'),
+ 'world-history': ('World history and personalities', 'Major events, dates, revolutions, wars and famous people'),
  'sports': ('Sports', 'Cricket, hockey, squash, Olympics and other sports, with Pakistan’s record'),
  'awards': ('Nobel Prizes and awards', 'Nobel laureates and major awards'),
  'geography': ('Geography', 'World and Pakistan geography, countries, capitals and physical features'),
@@ -103,12 +105,17 @@ RULES = [
  ('General', None, ['general-knowledge']),
  ('General', r'^Sports', ['sports']),
  ('General', r'^Nobel', ['awards']),
+ ('General', r'^Books', ['books-authors']),
+ ('General', r'^(World History|Famous Personalities)', ['world-history']),
+ ('General', r'^Famous Firsts', ['world-history', 'pakistan-affairs']),
+ ('General', r'^Political, Economic', ['current-affairs']),
  ('Geography', None, ['geography']),
  ('Geography', r'Pakistan', ['geography-pakistan', 'pakistan-affairs']),
  ('Geography', r'Solar System|Earthquakes|Climate', ['physical-sciences']),
  ('English', None, ['english']),
  ('English', r'Synonyms|Vocabulary', ['english-vocabulary']),
  ('English', r'Grammar|Sentence|Mixed', ['english-grammar']),
+ ('English', r'^Foreign Words', ['english-vocabulary']),
  ('Urdu', None, ['urdu']),
  ('Islamic Studies', None, ['islamic-studies']),
  ('Constitutional Law', None, ['constitution']),
@@ -178,12 +185,12 @@ RULES = [
 # Mock-test sections: exam slug -> {start of the section name: [labels]}.
 # A new exam can instead give each area a fourth item, its labels: (name, questions, own topics, [labels]).
 AREA_LABELS = {
- 'ppsc-pms-general-knowledge': {'(a)': ['current-affairs', 'international-organizations'], '(b)': ['physical-sciences'], '(c)': ['biological-sciences'],
-                                '(d)': ['environment'], '(e)': ['food-sciences'], '(f)': ['computer'], '(g)': ['maths'], '(h)': ['general-knowledge', 'geography', 'sports', 'awards'],
+ 'ppsc-pms-general-knowledge': {'(a)': ['current-affairs', 'international-organizations', 'pakistan-affairs'], '(b)': ['physical-sciences'], '(c)': ['biological-sciences'],
+                                '(d)': ['environment'], '(e)': ['food-sciences'], '(f)': ['computer'], '(g)': ['maths'], '(h)': ['general-knowledge', 'geography', 'sports', 'awards', 'books-authors', 'world-history'],
                                 '(i)': ['english-vocabulary', 'english-grammar', 'analogies'], '(j)': ['urdu'], '(k)': ['islamic-studies']},
  'ppsc-pms-mental-ability': {'Logical': ['logical-reasoning'], 'Quantitative': ['arithmetic', 'algebra', 'probability-statistics'],
                              'Reading': ['english-vocabulary', 'analogies', 'reading-comprehension'], 'Problem': ['decision-making', 'administrative-judgement']},
- 'ppsc-pms-urdu': {'Grammar': ['urdu'], 'Mixed': ['urdu']},
+ 'ppsc-pms-urdu': {'Grammar': ['urdu'], 'Mixed': ['urdu']},   # the two literature sections use their own topics only
  'ppsc-junior-patrol-officer-2026': {'General Knowledge': ['general-knowledge', 'sports', 'awards'], 'Pakistan Studies': ['pakistan-affairs'], 'Current Affairs': ['current-affairs'],
                                      'Islamic Studies': ['islamic-studies'], 'Geography': ['geography'], 'Basic Mathematics': ['maths', 'arithmetic'], 'English': ['english-vocabulary', 'english-grammar'],
                                      'Urdu': ['urdu'], 'Everyday Science': ['everyday-science'], 'Basic Computer': ['computer']},
@@ -211,7 +218,7 @@ AREA_LABELS = {
 
 # How the labels are grouped on the "Practise by skill" page (skills.html). Every label must appear once.
 GROUPS = [
- ('Current affairs and general knowledge', ['current-affairs', 'current-affairs-2026', 'international-organizations', 'general-knowledge', 'sports', 'awards', 'geography', 'geography-pakistan']),
+ ('Current affairs and general knowledge', ['current-affairs', 'current-affairs-2026', 'international-organizations', 'general-knowledge', 'books-authors', 'world-history', 'sports', 'awards', 'geography', 'geography-pakistan']),
  ('Pakistan, economy and Islamic Studies', ['pakistan-affairs', 'economy', 'islamic-studies']),
  ('Sciences', ['everyday-science', 'physical-sciences', 'biological-sciences', 'environment', 'food-sciences']),
  ('Computer and IT', ['computer', 'computer-basics', 'ms-office', 'networking', 'information-security', 'latest-it']),
@@ -221,3 +228,11 @@ GROUPS = [
  ('Law', ['constitution', 'constitutional-cases', 'law-jurisprudence', 'law-islamic', 'law-ppc', 'law-crpc', 'law-cpc', 'law-evidence', 'law-international', 'law-other']),
  ('Accounts and office work', ['accounting', 'auditing', 'public-finance', 'office-procedure', 'protocol', 'security-administration', 'caretaker']),
 ]
+
+# Real past-paper questions (past.json, by subject) join the central bank with these labels, so every mock section
+# that needs a skill also draws real PPSC questions for it. (Shown on the past-papers pages, not as topics.)
+PAST_LABELS = {
+ 'Pakistan Studies': ['pakistan-affairs'], 'Current Affairs': ['current-affairs'], 'Islamic Studies and General Religion': ['islamic-studies'],
+ 'Geography': ['geography'], 'Basic Mathematics': ['maths', 'arithmetic'], 'English': ['english', 'books-authors'], 'Urdu': ['urdu'],
+ 'Everyday Science': ['everyday-science', 'physical-sciences'], 'Basic Computer Studies': ['computer'], 'General Knowledge': ['general-knowledge', 'world-history'],
+}
