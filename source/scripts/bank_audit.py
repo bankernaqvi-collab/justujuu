@@ -36,6 +36,10 @@ GRAMMAR = [
     (re.compile(r'^What is the year of origin of (.+?)\?$'), r'In which year was \1 founded?'),
     (re.compile(r'^In which year did this event take place: (.+?)\?$'), r'In which year did this happen: \1?'),
     (re.compile(r'^In which year did (?!this )(.+?) take place\?$'), r'In which year did this happen: \1?'),
+    # wrong ordinals such as "61th", "62th", "63th" (keep 11th, 12th, 13th)
+    (re.compile(r'\b(\d*[02-9]|)1th\b'), r'\g<1>1st'),
+    (re.compile(r'\b(\d*[02-9]|)2th\b'), r'\g<1>2nd'),
+    (re.compile(r'\b(\d*[02-9]|)3th\b'), r'\g<1>3rd'),
 ]
 
 
