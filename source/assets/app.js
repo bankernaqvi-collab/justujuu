@@ -382,7 +382,7 @@ if (tm) {
         Object.assign(meta, {areas: d.areas.map(a => ({name: a.name, n: a.n})), full: d.full, mins: d.mins, pace: Math.round(d.mins * 60 / d.full), neg: d.neg || 0, pass: d.pass || 0});
         Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti, ex, ref]) => { const t = d.topics[ti]; return {q, o, a: a2, ex: ex || '', ref: ref || '', g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
       } else {
-        Test(tm, d.topics.flatMap(t => { const tu = 'mcqs/' + d.slug + '/' + t.slug + '.html'; return t.qs.map(([q, o, a, img]) => ({q, o, a, img: img ? ROOT + 'assets/img/maths/' + img : '', t: t.name, tu, nu: t.notes ? tu.replace(/\.html$/, '-notes.html') : ''})); }), meta);
+        Test(tm, d.topics.flatMap(t => { const tu = t.url || ('mcqs/' + d.slug + '/' + t.slug + '.html'); return t.qs.map(([q, o, a, img, ex, ref]) => ({q, o, a, img: img ? ROOT + 'assets/img/maths/' + img : '', ex: ex || '', ref: ref || '', t: t.name, tu, nu: t.notes ? tu.replace(/\.html$/, '-notes.html') : ''})); }), meta);
       }
     }).catch(fail);
   } else {

@@ -1,7 +1,7 @@
 """Build the Justujuu static site from mcqs.json.
 Usage: python3 build.py <mcqs.json> <src dir> <out project dir>
 """
-import json, re, sys, os, shutil, html, random
+import json, re, sys, os, shutil, html, random, itertools
 
 SRC_JSON, NOTES_JSON, SRC, OUT = sys.argv[1:5]
 PAST = json.load(open(sys.argv[5], encoding='utf-8')) if len(sys.argv) > 5 else []
@@ -164,6 +164,29 @@ for sj in data:
         if sj.get('scp'): t['title'] = f"Supreme Court Jobs MCQs: {t['name']}"
         if sj.get('mart'): t['title'] = f"Mental Ability MCQs: {t['name']}"
 NOTE_COUNT = sum(1 for s in data for t in s['topics'] if t['note'])
+# ---------- central question bank: labels on every topic (bank_labels.py) ----------
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bank_labels as BL, fnmatch
+LBL = {k: [] for k in BL.LABELS}      # label -> [(subject, topic)]
+for sj in data:
+    for t in sj['topics']:
+        t['labels'] = []
+        for sn, pat, labs in BL.RULES:
+            if sn == sj['name'] and (pat is None or re.search(pat, t['name'])):
+                for l in labs:
+                    assert l in BL.LABELS, f'unknown label {l}'
+                    if l not in t['labels']: t['labels'].append(l)
+        for l in t['labels']: LBL[l].append((sj['name'], t['name']))
+        if not t['labels']: print(f'WARNING: topic without a label (add a RULES line in bank_labels.py): {sj["name"]} | {t["name"]}')
+for l, ks in LBL.items():
+    if not ks: print(f'WARNING: label with no topics: {l}')
+def area_labels(ex, area):
+    if len(area) > 3: return list(area[3])
+    for pat, m in BL.AREA_LABELS.items():
+        if fnmatch.fnmatch(ex['slug'], pat):
+            for pre, labs in m.items():
+                if area[0].startswith(pre): return labs
+    return []
 TOPIC = {(s['name'], t['name']): (s, t) for s in data for t in s['topics']}
 TOTAL = sum(s['count'] for s in data)
 NTOP = sum(len(s['topics']) for s in data)
@@ -233,7 +256,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="{WA}" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
-<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}pms-mental-ability.html">PMS Paper II: Mental Ability</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}pms-mental-ability.html">PMS Paper II: Mental Ability</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>{eng_js}
@@ -259,7 +282,7 @@ def jsonblob(o):
 
 # ---------- data files ----------
 for sj in data:
-    d = {'name': sj['name'], 'slug': sj['slug'], 'topics': [{'name': t['name'], 'slug': t['slug'], 'notes': bool(t['note']), 'qs': [[q['q'], q['o'], q['a']] + ([q['img']] if q.get('img') else []) for q in t['qs']]} for t in sj['topics']]}
+    d = {'name': sj['name'], 'slug': sj['slug'], 'topics': [{'name': t['name'], 'slug': t['slug'], 'notes': bool(t['note']), 'qs': [[q['q'], q['o'], q['a']] + ([q.get('img', ''), q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else [q['img']] if q.get('img') else []) for q in t['qs']]} for t in sj['topics']]}
     open(os.path.join(PUB, 'data', sj['slug'] + '.json'), 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
 
 # ---------- exams announced (syllabus covered on this site) ----------
@@ -547,14 +570,32 @@ EXAMS.append(
             ('English: Sentence structure and correction', 6, [('English', 'Sentence Structure and Correction')])]
            + [(t, ACC_W[i], [(ACC, t)]) for i, t in enumerate(acc_t)],
   'note': 'The split of the 80 professional marks across topics is our practice guide, weighted towards accounting and auditing as in earlier FPSC syllabi. It is not an official breakdown.'})
+POOL = 300   # questions kept per mock section
+def _interleave(keys, tidx, tlist):
+    """Equal share for every topic: shuffle each topic, then take one question from each in turn."""
+    lists = []
+    for k in keys:
+        sj, t = TOPIC[k]
+        if k not in tidx: tidx[k] = len(tlist); tlist.append([t['name'], t['path'], t['npath']])
+        qs = [[q['q'], q['o'], q['a'], tidx[k]] + ([q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in t['qs'] if not q.get('img')]
+        rnd.shuffle(qs); lists.append(qs)
+    out = []
+    for row in itertools.zip_longest(*lists):
+        out += [x for x in row if x is not None]
+    return out
 for ex in EXAMS:
     tlist, tidx, areas = [], {}, []
-    for ai, (aname, n, keys) in enumerate(ex['areas']):
-        qs = []
-        for k in keys:
-            sj, t = TOPIC[k]
-            if k not in tidx: tidx[k] = len(tlist); tlist.append([t['name'], t['path'], t['npath']])
-            qs += [[q['q'], q['o'], q['a'], tidx[k]] + ([q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in t['qs'] if not q.get('img')]
+    ex['xareas'] = []
+    for ai, area in enumerate(ex['areas']):
+        aname, n, keys = area[:3]
+        labs = area_labels(ex, area)
+        extra = [k for l in labs for k in LBL[l] if k not in keys]
+        extra = list(dict.fromkeys(extra))
+        ex['xareas'].append((labs, extra))
+        own = _interleave(keys, tidx, tlist)
+        rel = _interleave(extra, tidx, tlist) if extra else []
+        take = POOL - min(len(rel), int(POOL * 0.4)) if rel else POOL
+        qs = own[:take]; qs += rel[:POOL - len(qs)]
         rnd.shuffle(qs)
         areas.append({'name': aname, 'id': slugify(aname), 'n': n, 'qs': qs[:300]})
     ex['pool'] = sum(len(a['qs']) for a in areas)
@@ -683,7 +724,7 @@ allb = ''.join(f'''<section class="band{" soft" if i % 2 else ""}"><div class="w
 {"".join(f'<div class="topic"><a class="t" href="mcqs/{s["slug"]}/{t["slug"]}.html">{e(t["name"])}</a></div>' for t in s["topics"])}</div></section>''' for i, s in enumerate(data))
 write('mcqs.html', page('mcqs.html', 'All MCQs by Subject and Topic | Justujuu',
       'Browse free MCQs with answers, subject by subject and topic by topic, for PPSC, PMS and CSS preparation.',
-      f'<section class="band pagehead"><div class="wrap"><h1>All MCQs</h1><p>Free MCQs with answers, subject by subject. Pick a topic to practise or take a test.</p></div></section>' + allb, 'mcqs'))
+      f'<section class="band pagehead"><div class="wrap"><h1>All MCQs</h1><p>Free MCQs with answers, subject by subject. Pick a topic to practise or take a test.</p><div class="btns"><a class="btn red" href="skills.html">Practise by skill, across all subjects</a></div></div></section>' + allb, 'mcqs'))
 
 # ---------- subject + topic pages ----------
 def notes_btn(t, rel, cls='btn ghost'):
@@ -762,13 +803,16 @@ for s in data:
 for ex in EXAMS:
     facts = ''.join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in ex['facts'])
     areas = ''
-    for aname, n, keys in ex['areas']:
+    for ai, area in enumerate(ex['areas']):
+        aname, n, keys = area[:3]
         chips = ''
         for k in keys:
             sj, t = TOPIC[k]
             nm = t['name']
             chips += f'<a href="../{t["path"]}">{e(nm)}</a>' + (f'<a class="n" href="../{t["npath"]}">Notes</a>' if t['npath'] else '')
-        areas += f'<div class="area" id="area-{slugify(aname)}"><h3>{e(aname)} <span class="note" style="font-weight:400">· about {n} questions in the mock</span></h3><div class="chips">{chips}</div></div>'
+        labs, extra = ex['xareas'][ai]
+        rel = (f'<p class="note rel">Also from the central question bank: ' + ', '.join(f'<a href="../skills/{l}.html">{e(BL.LABELS[l][0])}</a>' for l in labs) + '</p>') if extra else ''
+        areas += f'<div class="area" id="area-{slugify(aname)}"><h3>{e(aname)} <span class="note" style="font-weight:400">· about {n} questions in the mock</span></h3><div class="chips">{chips}</div>{rel}</div>'
     when = f' Last date to apply: <b>{e(ex["closing"])}</b>.' if ex['closing'] else ''
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
 <span class="badge{"" if ex["closing"] else " ok"}">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
@@ -784,6 +828,44 @@ for ex in EXAMS:
 {yt_band()}"""
     write(f'exams/{ex["slug"]}.html', page(f'exams/{ex["slug"]}.html', f'{ex["title"]}: Syllabus, MCQs and Mock Test | Justujuu',
           f'{ex["title"]}: syllabus, key facts and a free {ex["full"]}-question mock test with topic-wise analysis, plus MCQs and study notes for every part of the syllabus.', body, 'exams', urdu=bool(ex.get('ur'))))
+
+# ---------- Practise by skill: one page per label of the central question bank ----------
+assert sorted(l for _, ls in BL.GROUPS for l in ls) == sorted(BL.LABELS), set(BL.LABELS) ^ {l for _, ls in BL.GROUPS for l in ls}
+SKILL_EX = {l: [] for l in BL.LABELS}      # label -> exams that use it
+for ex in EXAMS:
+    for ai, area in enumerate(ex['areas']):
+        own_l = {l for k in area[2] for l in TOPIC[k][1]['labels']}
+        for l in set(ex['xareas'][ai][0]) | own_l:
+            if ex not in SKILL_EX[l]: SKILL_EX[l].append(ex)
+srnd = random.Random(23)
+for l, (lname, ldesc) in BL.LABELS.items():
+    keys = LBL[l]; bysub = {}
+    for sn, tn in keys: bysub.setdefault(sn, []).append(TOPIC[(sn, tn)][1])
+    groups = ''.join(f'<div class="area"><h3>{e(sn)}</h3><div class="chips">' + ''.join(f'<a href="../{t["path"]}">{e(t["name"])}</a>' + (f'<a class="n" href="../{t["npath"]}">Notes</a>' if t['npath'] else '') for t in ts) + '</div></div>' for sn, ts in bysub.items())
+    tps = []
+    for sn, tn in keys:
+        sj, t = TOPIC[(sn, tn)]
+        qs = [q for q in t['qs'] if not q.get('img')]; srnd.shuffle(qs)
+        tps.append({'name': t['name'], 'slug': t['slug'], 'url': t['path'], 'notes': bool(t['note']),
+                    'qs': [[q['q'], q['o'], q['a']] + (['', q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in qs[:80]]})
+    open(os.path.join(PUB, 'data', f'skill-{l}.json'), 'w', encoding='utf-8').write(json.dumps({'name': lname, 'slug': 'skill-' + l, 'topics': tps}, ensure_ascii=False, separators=(',', ':')))
+    used = ''.join(f'<a href="../exams/{x["slug"]}.html">{e(x["short"])}</a>' for x in SKILL_EX[l])
+    ur = l == 'urdu'
+    body = f'''<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../skills.html">Practise by skill</a> › {e(lname)}</p>
+<h1>{e(lname)}: practise from the whole question bank</h1><p>{e(ldesc)}. Every topic on Justujuu that tests this skill, from every subject and exam section, in one place, with a mixed test.</p>
+<div class="btns"><a class="btn red" href="#testmount">Mixed test</a><a class="btn ghost" href="#topics">Topics</a></div></div></section>
+<section class="band" id="topics"><div class="wrap"><h2>Topics with this skill</h2>{groups}</div></section>
+<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/skill-{l}.json" data-title="{e(lname)}: mixed test" data-subject="{e(lname)}" data-path="skills/{l}.html" data-ur="{1 if ur else 0}"></div></div></section>
+{f'<section class="band"><div class="wrap"><h2>Mock tests that use this skill</h2><p class="note">These mock tests draw questions for this skill from the topics above.</p><div class="chips">{used}</div></div></section>' if used else ''}
+{yt_band()}'''
+    write(f'skills/{l}.html', page(f'skills/{l}.html', f'{lname} MCQs from All Subjects: Practise and Mixed Test | Justujuu',
+          f'{lname}: {ldesc}. Practise every related topic on Justujuu in one place and take a mixed test with topic-wise analysis.', body, 'mcqs', urdu=ur))
+sk_cards = ''.join(f'<section class="band{" soft" if i % 2 else ""}"><div class="wrap"><h2>{e(g)}</h2><div class="grid">' + ''.join(
+    f'<a class="card" href="skills/{l}.html"><h3>{e(BL.LABELS[l][0])}</h3><p>{e(BL.LABELS[l][1])}.</p><p class="note">From: {e(", ".join(dict.fromkeys(sn for sn, _ in LBL[l])))}</p></a>' for l in ls) + '</div></div></section>'
+    for i, (g, ls) in enumerate(BL.GROUPS))
+write('skills.html', page('skills.html', 'Practise by Skill: MCQs from the Whole Question Bank | Justujuu',
+      'Practise MCQs by skill across every subject on Justujuu: current affairs, synonyms, reasoning, arithmetic, law and more, each with a mixed test.',
+      '<section class="band pagehead"><div class="wrap"><h1>Practise by skill</h1><p>Justujuu keeps one central question bank. Every topic, in whatever subject or exam it was added, is labelled with the skills it tests. Pick a skill to practise everything on it in one place. The same labels feed every mock test, so new material reaches each exam that needs it.</p></div></section>' + sk_cards + yt_band(), 'mcqs'))
 
 # ---------- search ----------
 write('search.html', page('search.html', 'Search MCQs | Justujuu', 'Search all MCQs with answers by keyword.',
