@@ -413,3 +413,7 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 .nav a[href$="pms-gk.html"]{background:#f4c542;color:#1b1f3b;font-weight:700}.nav a[href$="pms-gk.html"]:hover,.nav a[href$="pms-gk.html"][aria-current]{background:#ffd75e;color:#1b1f3b}
 .cssband{background:linear-gradient(135deg,#1b1f3b,#0b6e4f);color:#fff}.cssband h2{color:#fff}.cssband .note{color:#e3f5ec}.cssband .btn.ghost{color:#fff;border-color:#fff}
 .nav a[href$="css-written.html"]{background:#0b6e4f;color:#fff;font-weight:700}
+.negline{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#fff6e5;border:1px solid #f0d28a;font-size:15px}.negline .c{color:var(--ok)}.negline .w{color:var(--omr)}
+.pmsgrid .card:nth-child(7){background:#ffe0c7}
+.martgrid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.card.mart .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.card.mart .chips a{font-size:13px;padding:4px 10px;border-radius:999px;background:#eef1fb;color:#1b1f3b;text-decoration:none}
+.tscroll{overflow-x:auto;margin:12px 0}.tscroll table{min-width:520px}.prose .gsub{margin-top:26px;color:#1b1f3b}

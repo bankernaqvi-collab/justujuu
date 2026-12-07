@@ -119,7 +119,18 @@ if HAT:
             HAT_PARTS[(c['name'], t['name'])] = names
             tps += [{'name': n, 'qs': ch, 'notice': HAT_NOTE} for n, ch in zip(names, chunks)]
         data.append({'name': sname, 'hat': True, 'topics': tps})
+# ---------- PMS Paper II: Mental Ability and Reasoning Test (owner's banks, parse_mart.py -> mart.json) ----------
+MART = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'mart.json'), encoding='utf-8')) if os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'mart.json')) else None
+MART_NOTE = ('Original practice questions for PPSC’s Mental Ability and Reasoning Test (PMS Paper II), each with an explanation. '
+             'They are not past papers; PPSC has not published a detailed syllabus or sample paper for this test.')
+MART_SUBJ = {}   # section key -> subject name
+if MART:
+    for sec in MART['sections']:
+        MART_SUBJ[sec['key']] = sec['name']
+        data.append({'name': sec['name'], 'mart': True, 'mkey': sec['key'], 'intro': sec['intro'], 'tips': sec['tips'],
+                     'topics': [{'name': t['name'], 'qs': t['qs'], 'notice': MART_NOTE} for t in sec['topics']]})
 def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
+    if sj.get('mart'): return (up + 'pms-mental-ability.html', 'PMS Paper II: Mental Ability', 'exams')
     if sj.get('hat'): return (up + 'hat.html', 'HAT', 'exams')
     if sj.get('lat'): return (up + 'lat.html', 'LAT', 'gat')
     if sj.get('scp'): return (up + 'supreme-court.html', 'Supreme Court jobs', 'exams')
@@ -151,6 +162,7 @@ for sj in data:
         if sj.get('compulsory'): t['title'] = f"{sj['name']} MCQs: {t['name']}"
         if sj.get('gat'): t['title'] = t['name'] if t['name'].startswith('Past LAW-GAT') else f"LAW-GAT MCQs: {t['name']}"
         if sj.get('scp'): t['title'] = f"Supreme Court Jobs MCQs: {t['name']}"
+        if sj.get('mart'): t['title'] = f"Mental Ability MCQs: {t['name']}"
 NOTE_COUNT = sum(1 for s in data for t in s['topics'] if t['note'])
 TOPIC = {(s['name'], t['name']): (s, t) for s in data for t in s['topics']}
 TOTAL = sum(s['count'] for s in data)
@@ -221,7 +233,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="{WA}" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
-<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}pms-mental-ability.html">PMS Paper II: Mental Ability</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>{eng_js}
@@ -315,6 +327,24 @@ PMS_FACTS = [('Advertisement', 'No. 12/2026, Combined Competitive Examination 20
              ('Exam', 'Phase I: GK paper on 10 January 2027 (tentative); this paper is in Phase II, only for those who pass GK'), ('Applications', 'Closed on 30 November 2026')]
 PMS_SRC = 'PPSC Advertisement No. 12/2026 (8 November 2026): ten compulsory papers and one optional paper of 100 marks each.'
 PMS_SYL_LINK = '<p><a class="btn ghost" href="../pms-syllabus.html">See the full PMS syllabus (all 11 papers)</a></p>'
+# PMS Paper II: Mental Ability and Reasoning Test (PPSC press release, Nov 2026: MCQs, 100 marks, 33% to qualify, negative marking)
+if MART:
+    EXAMS.append(
+     {'slug': 'ppsc-pms-mental-ability', 'short': 'PMS Mental Ability (Paper II)', 'org': 'PPSC',
+      'title': 'PPSC PMS: Mental Ability and Reasoning Test (Paper II)', 'badge': 'New paper', 'closing': '30 November 2026 (closed)',
+      'intro': ('Paper II of the new PMS scheme is the Mental Ability and Reasoning Test: an MCQ paper of 100 marks in four parts, logical and analytical reasoning, '
+                'quantitative and numerical processing, reading and verbal comprehension, and problem-solving and decision-making. You need 33% to qualify, and wrong answers carry negative marking. '
+                'This mock draws 25 questions from each part, and every question has an explanation.'),
+      'facts': PMS_FACTS[:2] + [('Paper', 'Paper II, 100 marks, MCQs'), ('Qualifying marks', '33%, with negative marking'),
+                                ('When', 'Phase II, for candidates who pass the GK paper (dates awaited)')] + PMS_FACTS[2:],
+      'source': 'PPSC press release on the revised CCE syllabus (November 2026) and Advertisement No. 12/2026.',
+      'extra': ('<p><a class="btn red" href="../pms-mental-ability.html">Paper II preparation page</a> <a class="btn" href="../pms-mental-ability-guide.html">Study guide</a> '
+                '<a class="btn ghost" href="../pms-syllabus.html">Full PMS syllabus</a></p>'
+                '<p class="note">PPSC has not announced the number of questions, the time allowed, the penalty for a wrong answer or the marks for each part. '
+                'This mock uses 100 questions in 120 minutes, 25 from each part, and shows your score with a quarter mark taken off for each wrong answer as an illustration.</p>'),
+      'full': 100, 'mins': 120, 'neg': 0.25, 'pass': 33,
+      'areas': [(MART_SUBJ[k], 25, every(MART_SUBJ[k])) for k in ('logical', 'quant', 'verbal', 'problem')],
+      'note': 'Equal weight for the four parts is our assumption until PPSC gives the split.'})
 ECO = 'Pakistan Economy and Development'
 eco_t = docs(ECO); eco_n = [100 // len(eco_t)] * len(eco_t)
 for i in range(100 - sum(eco_n)): eco_n[i] += 1
@@ -524,11 +554,11 @@ for ex in EXAMS:
         for k in keys:
             sj, t = TOPIC[k]
             if k not in tidx: tidx[k] = len(tlist); tlist.append([t['name'], t['path'], t['npath']])
-            qs += [[q['q'], q['o'], q['a'], tidx[k]] for q in t['qs'] if not q.get('img')]
+            qs += [[q['q'], q['o'], q['a'], tidx[k]] + ([q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in t['qs'] if not q.get('img')]
         rnd.shuffle(qs)
         areas.append({'name': aname, 'id': slugify(aname), 'n': n, 'qs': qs[:300]})
     ex['pool'] = sum(len(a['qs']) for a in areas)
-    open(os.path.join(PUB, 'data', 'exam-' + ex['slug'] + '.json'), 'w', encoding='utf-8').write(json.dumps({'name': ex['title'], 'full': ex['full'], 'mins': ex['mins'], 'areas': areas, 'topics': tlist}, ensure_ascii=False, separators=(',', ':')))
+    open(os.path.join(PUB, 'data', 'exam-' + ex['slug'] + '.json'), 'w', encoding='utf-8').write(json.dumps({'name': ex['title'], 'full': ex['full'], 'mins': ex['mins'], 'areas': areas, 'topics': tlist, **({'neg': ex['neg']} if ex.get('neg') else {}), **({'pass': ex['pass']} if ex.get('pass') else {})}, ensure_ascii=False, separators=(',', ':')))
 
 # ---------- home ----------
 import random
@@ -565,7 +595,7 @@ UPCOMING = [
   'links': [('exams/psca-police-communication-officer-2026.html', 'PCO mock test'), ('typing-test.html', 'Typing speed test'), ('english/essay-examiner.html', 'Essay examiner')]},
  {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
   'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-01-10', 'Phase I: General Knowledge paper (100 MCQs) on Sunday 10 January 2027 (tentative). Only those who pass it sit the other papers.'), ('2027-12-31', 'Phase II: remaining papers for candidates who pass GK; dates to be announced by PPSC')],
-  'links': [('pms-gk.html', 'GK 5-week plan'), ('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('pms-syllabus.html', 'Full syllabus'), ('past-papers.html#pms', 'Past papers')]},
+  'links': [('pms-gk.html', 'GK 5-week plan'), ('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('pms-mental-ability.html', 'Paper II: Mental Ability'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('pms-syllabus.html', 'Full syllabus'), ('past-papers.html#pms', 'Past papers')]},
  {'org': 'Supreme Court', 'title': 'Supreme Court of Pakistan: 32 posts through ETC', 'sub': 'Judicial Assistant, Protocol Assistant, Junior Protocol Assistant, Caretaker, LDC',
   'phases': [('2026-12-10', 'Last date to apply: 10 December 2026'), ('2027-06-30', 'Test: ETC will inform shortlisted candidates')],
   'links': [('supreme-court.html', 'Preparation for every post'), ('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-2026.html', 'LDC mock'), ('exams/supreme-court-protocol-2026.html', 'Protocol mock'), ('exams/supreme-court-caretaker-2026.html', 'Caretaker mock')]},
@@ -611,6 +641,7 @@ home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="ki
 </div>
 <div class="grid pmsgrid">
 <a class="card pmsmain" href="exams/ppsc-pms-general-knowledge.html"><h3>General Knowledge mock test</h3><p>100 MCQs across all sections (a) to (k): current affairs, sciences, computer, maths, English, Urdu and Islamic Studies.</p><span class="go">Start the GK mock ›</span></a>
+<a class="card" href="pms-mental-ability.html"><h3>Paper II: Mental Ability</h3><p>New paper: study guide, explained MCQs and a mock test.</p></a>
 <a class="card" href="notes.html"><h3>GK study notes</h3><p>Fact-packed notes for every General Knowledge topic.</p></a>
 <a class="card" href="past-papers.html#pms"><h3>PMS GK past papers</h3><p>Questions from real PMS papers, 2005 to 2026.</p></a>
 <a class="card" href="exams/ppsc-pms-pakistan-economy-and-development.html"><h3>Pakistan Economy and Development</h3><p>Compulsory paper: notes, MCQs and a mock test.</p></a>
@@ -666,8 +697,8 @@ for s in data:
     mixed = len(s['topics']) > 1
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
-{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{(e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
+{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
@@ -680,7 +711,7 @@ for s in data:
         for qi, q in enumerate(t['qs']):
             opts = ''.join(f'<button type="button" class="opt{" key" if j == q["a"] else ""}" data-i="{j}"><span class="bub">{"ABCD"[j]}</span><span dir="auto">{e(o)}</span></button>' for j, o in enumerate(q['o']))
             img = f'<img class="qimg" src="../../assets/img/maths/{q["img"]}" alt="Diagram for question {qi+1}" loading="lazy">' if q.get('img') else ''
-            exw = f'<span class="exw">Working: {e(q["ex"])}</span>' if q.get('ex') else ''
+            exw = f'<span class="exw">Explanation: {e(q["ex"])}</span>' if q.get('ex') else ''
             exa = f' data-ex="{e(q["ex"])}"' if q.get('ex') else ''
             if q.get('ref'): exw += f'<span class="exw">Reference: {e(q["ref"])}</span>'; exa += f' data-ref="{e(q["ref"])}"'
             srcp = f'<p class="src">{e(q["src"])}</p>' if q.get('src') else ''
@@ -1329,7 +1360,7 @@ if LAT:
             for q in random.Random('lat-' + k[1]).sample(cand, min(n, len(cand))):
                 bn += 1
                 opts = ''.join(f'<button type="button" class="opt{" key" if j == q["a"] else ""}" data-i="{j}"><span class="bub">{"ABCD"[j]}</span><span dir="auto">{e(o)}</span></button>' for j, o in enumerate(q['o']))
-                exw = f'<span class="exw">Working: {e(q["ex"])}</span>' if q.get('ex') else ''
+                exw = f'<span class="exw">Explanation: {e(q["ex"])}</span>' if q.get('ex') else ''
                 bhtml += (f'<article class="mcq" id="b{bn}" data-a="{q["a"]}"{ur}><div class="qn"><span class="no">{bn}.</span><span dir="auto">{e(q["q"])}</span></div>'
                           f'<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{exw}</p></article>')
         bhtml += '<p class="more">More ' + e(part) + ' practice: ' + ', '.join(f'<a href="{TOPIC[k][1]["path"]}">{e(TOPIC[k][1]["name"])}</a>' for k, n in picks) + '</p>'
@@ -1570,7 +1601,7 @@ write('css-past-papers.html', page('css-past-papers.html', 'CSS Past Papers 2026
 PMS_PAPERS = [
  ('I', 'General Knowledge', 'MCQs', '<a href="exams/ppsc-pms-general-knowledge.html">GK mock test</a> · <a href="#gk">GK syllabus below</a>'),
  ('II', 'Mental Ability and Reasoning Test (MART): logical and analytical reasoning, quantitative and numerical processing, reading and verbal comprehension, decision-making and problem-solving', 'MCQs',
-  links(sjl('HAT Analytical Reasoning', 'Analytical reasoning'), sjl('HAT Quantitative Reasoning', 'Quantitative reasoning'), sjl('HAT Verbal Reasoning', 'Verbal reasoning'), sjl('Basic Mathematics'))),
+  ('<a href="pms-mental-ability.html">Paper II preparation</a> · <a href="pms-mental-ability-guide.html">study guide</a> · <a href="exams/ppsc-pms-mental-ability.html">mock test</a>' if MART else links(sjl('HAT Analytical Reasoning', 'Analytical reasoning'), sjl('HAT Quantitative Reasoning', 'Quantitative reasoning'), sjl('HAT Verbal Reasoning', 'Verbal reasoning'), sjl('Basic Mathematics')))),
  ('III', 'English Essay', 'Subjective', '<a href="english/essay-corner.html">Essay corner</a> · <a href="english/essay-examiner.html">Essay examiner</a>'),
  ('IV', 'English (Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="english/precis-corner.html">Precis and Composition corner</a> · ' + sjl('English', 'English MCQs')),
  ('V', 'Urdu (Essay, Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="notes/urdu-zaban-o-adab.html">Urdu notes</a> · <a href="exams/ppsc-pms-urdu.html">Urdu practice test</a>'),
@@ -1649,6 +1680,65 @@ gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 {yt_band()}"""
 write('pms-gk.html', page('pms-gk.html', 'PMS GK Paper 10 January 2027: 5-Week Preparation Plan, MCQs and Mocks | Justujuu',
       'PPSC PMS 2026 General Knowledge paper (Phase I) on 10 January 2027: a free 5-week plan following the GK syllabus (a) to (k), with notes, MCQs, 2026 current affairs, past papers and full mocks.', gk_body, 'pmsgk'))
+
+# ---------- PMS Paper II hub and study guide (owner's MART study guide, parse_mart.py) ----------
+if MART:
+    _g = MART['guide']
+    for a, b in (('The supplied PPSC press release', 'PPSC’s press release'), ('the four companion question banks', 'the four practice sections on Justujuu'),
+                 ('The four companion question banks provide', 'The four practice sections on Justujuu provide'), ('the corresponding 1,000-question bank', 'the matching practice section on Justujuu'),
+                 ('Use it before the four companion question banks.', 'Read it before the practice sections.')):
+        _g = _g.replace(a, b)
+    _g = re.sub(r'<p>(?:PART [IV]+|EXAMINATION STRATEGY|PREPARATION PROGRAMME)[^<]*</p>\s*', '', _g)
+    _g = re.sub(r'<p>PMS 2027 \| Comprehensive preparation guide</p>\s*', '', _g)
+    _g = re.sub(r'<table>', '<div class="tscroll"><table>', _g).replace('</table>', '</table></div>')
+    _g = re.sub(r'<h3>', '<h4>', _g).replace('</h3>', '</h4>')
+    _g = re.sub(r'<h2>', '<h3>', _g).replace('</h2>', '</h3>')
+    _parts = re.split(r'<h1>(.*?)</h1>', _g)          # [intro, title1, body1, title2, body2, ...]
+    _chunks = [(_parts[i], _parts[i + 1]) for i in range(1, len(_parts), 2)]
+    GUIDE_SECS = [('intro', 'What this test is about', [('', _parts[0])]),
+                  ('logical', 'Part 1: Logical and Analytical Reasoning', _chunks[0:2]),
+                  ('quant', 'Part 2: Quantitative and Numerical Processing', _chunks[2:5]),
+                  ('verbal', 'Part 3: Reading and Verbal Comprehension', _chunks[5:7]),
+                  ('problem', 'Part 4: Problem-Solving and Decision-Making', _chunks[7:9]),
+                  ('strategy', 'How to attempt the paper', _chunks[9:10]),
+                  ('plan', 'Four-week preparation plan', _chunks[10:])]
+    assert sum(len(c) for _, _, c in GUIDE_SECS[1:]) == len(_chunks), [t for t, _ in _chunks]
+    def _gsec(i, k, title, chunks):
+        inner = ''.join((f'<h3 class="gsub">{t}</h3>' if t and j > 0 else '') + b for j, (t, b) in enumerate(chunks))
+        prac = (f'<p class="pract"><b>Practise:</b> <a href="mcqs/{slugify(MART_SUBJ[k])}.html">{e(MART_SUBJ[k])} MCQs with explanations</a></p>' if k in MART_SUBJ else '')
+        return f'<section class="band{" soft" if i % 2 else ""}" id="{k}"><div class="wrap prose"><h2>{e(title)}</h2>{inner}{prac}</div></section>'
+    guide_body = (f'''<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms-mental-ability.html">PMS Paper II</a> › Study guide</p>
+<h1>Mental Ability and Reasoning: Study Guide</h1><p>What each part of PMS Paper II tests, how to attempt each type of question, worked examples, the traps to avoid, how to handle negative marking, and a four-week plan.</p>
+<div class="chips" style="margin-top:14px">{"".join(f'<a href="#{k}">{e(t.split(": ")[-1])}</a>' for k, t, _ in GUIDE_SECS)}</div></div></section>'''
+                  + ''.join(_gsec(i, k, t, c) for i, (k, t, c) in enumerate(GUIDE_SECS))
+                  + '<section class="band"><div class="wrap"><div class="btns"><a class="btn red" href="exams/ppsc-pms-mental-ability.html">Take the Paper II mock test</a><a class="btn ghost" href="pms-mental-ability.html">Back to Paper II</a></div></div></section>' + yt_band())
+    write('pms-mental-ability-guide.html', page('pms-mental-ability-guide.html', 'PMS Mental Ability and Reasoning Test: Study Guide with Worked Examples | Justujuu',
+          'Free study guide for PPSC PMS Paper II, the Mental Ability and Reasoning Test: logical, quantitative, verbal and problem-solving questions explained, with methods, worked examples and a four-week plan.', guide_body, 'exams'))
+
+    _core = {'logical': 'What follows from the information?', 'quant': 'What do the numbers mean?', 'verbal': 'What does the text actually say or imply?', 'problem': 'Which feasible action is most appropriate?'}
+    _part_cards = ''.join(f'''<div class="card mart"><p class="label">Part {i + 1}</p><h3>{e(sec["name"])}</h3><p><i>{e(_core[sec["key"]])}</i> {e(sec["intro"])}</p>
+<p class="chips">{"".join(f'<a href="mcqs/{slugify(sec["name"])}/{slugify(t["name"])}.html">{e(t["name"])}</a>' for t in sec["topics"])}</p>
+<p><a class="btn" href="mcqs/{slugify(sec["name"])}.html">Practise this part</a> <a class="btn ghost" href="pms-mental-ability-guide.html#{sec["key"]}">Read the guide</a></p></div>''' for i, sec in enumerate(MART['sections']))
+    mart_body = f'''<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms-syllabus.html">PMS syllabus</a> › Paper II</p>
+<h1>PMS Paper II: Mental Ability and Reasoning Test</h1><p>A new paper in PPSC’s Combined Competitive Examination. It tests how you use information, not what you remember: reasoning, numbers, reading and judgement. Prepare free here: a study guide, practice questions with an explanation for every answer, and a full mock test.</p>
+<div class="btns"><a class="btn red" href="exams/ppsc-pms-mental-ability.html">Take the mock test</a><a class="btn ghost" href="pms-mental-ability-guide.html">Read the study guide</a><a class="btn ghost" href="#parts">Practise by part</a></div></div></section>
+<section class="band"><div class="wrap"><h2>The paper in brief</h2><div class="facts">
+<div class="fact"><span>Paper</span><b>Paper II, MCQs</b></div><div class="fact"><span>Marks</span><b>100</b></div>
+<div class="fact"><span>To qualify</span><b>33%</b></div><div class="fact"><span>Wrong answers</span><b>Negative marking</b></div>
+<div class="fact"><span>Parts</span><b>Four (listed below)</b></div><div class="fact"><span>When</span><b>Phase II, after the GK paper</b></div></div>
+<p class="note" style="margin-top:12px">From PPSC’s press release on the revised syllabus (November 2026). PPSC says the 33% qualifying mark and negative marking apply in the forthcoming CCE and may be revised later. It has not yet announced the number of questions, the time allowed, the penalty for each wrong answer or the marks for each part, and it has published no detailed syllabus. The topics below are our preparation plan, not an official syllabus. Phase I, the GK paper, is tentatively on Sunday 10 January 2027; only those who pass it sit the remaining papers.</p></div></section>
+<section class="band soft" id="parts"><div class="wrap"><h2>The four parts</h2><div class="grid martgrid">{_part_cards}</div></div></section>
+<section class="band"><div class="wrap"><h2>Why prepare Paper II on Justujuu</h2><div class="gkwhy light">
+<div><b>An explanation for every answer</b><span>See why the answer is right and the others are not: the working for sums, the rule for series and codes, the line in the passage.</span></div>
+<div><b>A study guide first</b><span>Methods, worked examples and common traps for each part, before you practise.</span></div>
+<div><b>Practice unit by unit</b><span>Series, coding, syllogisms, percentages, ratios, passages, scheduling, judgement and more.</span></div>
+<div><b>A full mock test</b><span>Questions from all four parts, a score with negative marking, and an analysis that shows your weak parts.</span></div>
+<div><b>Completely free</b><span>No fees and no sign-up needed to practise; works on your phone.</span></div></div></div></section>
+<section class="band soft"><div class="wrap prose"><h2>Negative marking: should you guess?</h2><p>Leave a question blank and you lose nothing; answer it wrongly and you lose part of a mark. So guess only when you can rule out some options. If a wrong answer costs a quarter of a mark, a guess pays off on average once you are more than 20% sure; with a third of a mark, once you are more than 25% sure. PPSC has not yet said how much a wrong answer will cost in this paper, so check the instructions on the day. More in the <a href="pms-mental-ability-guide.html#strategy">study guide</a>.</p></div></section>
+{wa_band("Follow the Justuju WhatsApp channel for PMS updates, Paper II news and new practice material.")}
+{yt_band()}'''
+    write('pms-mental-ability.html', page('pms-mental-ability.html', 'PMS Mental Ability and Reasoning Test (Paper II): Free Preparation and Mock Test | Justujuu',
+          'Prepare free for PPSC PMS Paper II, the new Mental Ability and Reasoning Test: logical, quantitative, verbal and problem-solving MCQs with explanations, a study guide and a mock test with negative marking.', mart_body, 'exams'))
 
 # ---------- CSS 2027 written exam (from 27 Jan 2027) preparation page ----------
 CSSWEEKS = [

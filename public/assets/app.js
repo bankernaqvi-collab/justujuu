@@ -339,6 +339,8 @@ function Test(mount, pool, meta) {
       <div class="big">${correct}/${qs.length}</div>
       <p style="font-size:20px;font-weight:600;margin-top:6px">${pct}% · ${pct >= 80 ? 'Excellent work.' : pct >= 60 ? 'Good, keep practising.' : pct >= 40 ? 'Fair. Review the answers below.' : 'Keep going. Practice makes it stick.'}</p>
       <div class="stats"><div class="stat"><b style="color:var(--ok)">${correct}</b><span>Correct</span></div><div class="stat"><b style="color:var(--omr)">${wrong}</b><span>Wrong</span></div><div class="stat"><b>${skipped}</b><span>Skipped</span></div><div class="stat"><b>${fmtTime(secs)}</b><span>Time taken</span></div></div>
+      ${meta.neg ? (() => { const net = Math.max(0, correct - wrong * meta.neg), np = Math.round(net / qs.length * 1000) / 10;
+        return `<p class="negline">With negative marking (${meta.neg} of a mark taken off for each wrong answer; skipped questions lose nothing): <b>${Math.round(net * 100) / 100}/${qs.length} = ${np}%</b>${meta.pass ? ` · qualifying mark ${meta.pass}%: <b class="${np >= meta.pass ? 'c' : 'w'}">${np >= meta.pass ? 'passed' : 'not yet'}</b>` : ''}.</p>`; })() : ''}
       <p class="note" id="saveMsg">Saving…</p>
       <div class="btns"><button type="button" class="btn red" data-r="again">New test</button>
       ${wrongQs.length ? `<button type="button" class="btn" data-r="mistakes">Retest ${wrongQs.length} wrong or skipped</button>` : ''}
@@ -346,7 +348,7 @@ function Test(mount, pool, meta) {
       ${analysis}
       <h3 style="margin-top:26px">Review answers</h3>
       ${qs.map((q, i) => { const g = ans[i]; return `<div class="rv"><div class="qn"><span class="no">${i + 1}.</span><span dir="auto">${esc(q.q)}</span></div>
-        <div dir="auto">${g < 0 ? '<span class="y">Not answered</span>' : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}${q.ex ? `<div class="note">Working: ${esc(q.ex)}</div>` : ''}${q.ref ? `<div class="note">Reference: ${esc(q.ref)}</div>` : ''}</div></div>`; }).join('')}
+        <div dir="auto">${g < 0 ? '<span class="y">Not answered</span>' : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}${q.ex ? `<div class="note">Explanation: ${esc(q.ex)}</div>` : ''}${q.ref ? `<div class="note">Reference: ${esc(q.ref)}</div>` : ''}</div></div>`; }).join('')}
       </div>`;
     mount.scrollIntoView({block: 'start'});
     const sm = $('#saveMsg', mount);
@@ -377,8 +379,8 @@ if (tm) {
     tm.innerHTML = '<p class="note">Loading questions…</p>';
     fetch(D.src).then(r => r.json()).then(d => {
       if (d.areas) {  // exam mock: questions grouped by syllabus area
-        Object.assign(meta, {areas: d.areas.map(a => ({name: a.name, n: a.n})), full: d.full, mins: d.mins, pace: Math.round(d.mins * 60 / d.full)});
-        Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti]) => { const t = d.topics[ti]; return {q, o, a: a2, g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
+        Object.assign(meta, {areas: d.areas.map(a => ({name: a.name, n: a.n})), full: d.full, mins: d.mins, pace: Math.round(d.mins * 60 / d.full), neg: d.neg || 0, pass: d.pass || 0});
+        Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti, ex, ref]) => { const t = d.topics[ti]; return {q, o, a: a2, ex: ex || '', ref: ref || '', g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
       } else {
         Test(tm, d.topics.flatMap(t => { const tu = 'mcqs/' + d.slug + '/' + t.slug + '.html'; return t.qs.map(([q, o, a, img]) => ({q, o, a, img: img ? ROOT + 'assets/img/maths/' + img : '', t: t.name, tu, nu: t.notes ? tu.replace(/\.html$/, '-notes.html') : ''})); }), meta);
       }
