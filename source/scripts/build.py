@@ -604,16 +604,26 @@ def _interleave(keys, tidx, tlist):
 for ex in EXAMS:
     tlist, tidx, areas = [], {}, []
     ex['xareas'] = []
+    used = set()   # a question goes into one section of a mock only
+    own_all = {k for area in ex['areas'] for k in area[2]}   # a section's own topics are never borrowed by another section
     for ai, area in enumerate(ex['areas']):
         aname, n, keys = area[:3]
         labs = area_labels(ex, area)
-        extra = [k for l in labs for k in LBL[l] if k not in keys]
+        extra = [k for l in labs for k in LBL[l] if k not in own_all]
         extra = list(dict.fromkeys(extra))
         ex['xareas'].append((labs, extra))
-        own = _interleave(keys, tidx, tlist)
-        rel = _interleave(extra, tidx, tlist) if extra else []
+        def _fresh(lst):
+            out = []
+            for q in lst:
+                if q[0] not in used: used.add(q[0]); out.append(q)
+            return out
+        own = _fresh(_interleave(keys, tidx, tlist))
+        rel = _fresh(_interleave(extra, tidx, tlist)) if extra else []
         take = POOL - min(len(rel), int(POOL * 0.4)) if rel else POOL
         qs = own[:take]; qs += rel[:POOL - len(qs)]
+        kept = {q[0] for q in qs}
+        for q in own + rel:
+            if q[0] not in kept: used.discard(q[0])   # questions not kept stay free for later sections
         rnd.shuffle(qs)
         areas.append({'name': aname, 'id': slugify(aname), 'n': n, 'qs': qs[:300]})
     ex['pool'] = sum(len(a['qs']) for a in areas)
