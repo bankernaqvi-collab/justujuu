@@ -504,36 +504,69 @@ body.standalone .fbfloat{bottom:12px}
 .appbar .ax{flex:none;background:none;border:0;color:#fff;font-size:18px;cursor:pointer;opacity:.8;padding:4px}
 .noappbar .appbar,body.standalone .appbar{display:none}
 @media(max-width:480px){.appbar p span{display:none}.appbar p b{font-size:14px}.appbar img{width:34px;height:34px}.appbar .abtn{padding:8px 12px}}
-/* App home screen (start.html): icons only */
-.ahome{max-width:560px;margin:0 auto;padding:14px 16px 28px;color:#fff;min-height:100vh;background:radial-gradient(120% 60% at 50% 0,#27306b 0,#141a3e 70%)}
-.atop{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
-.abrand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:22px}
+/* ===== App home screens (start*.html) ===== */
+.ahome{position:relative;overflow:hidden;max-width:560px;margin:0 auto;padding:16px 18px 30px;color:#fff;min-height:100vh;background:linear-gradient(180deg,#1b2357 0,#0e1330 55%)}
+.ablob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none}
+.ablob.b1{width:260px;height:260px;background:#d23f5a;top:-110px;right:-90px}
+.ablob.b2{width:240px;height:240px;background:#2a6bff;top:210px;left:-150px;opacity:.35}
+.ahome>*:not(.ablob){position:relative}
+.atop{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.abrand{display:flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font-size:22px;letter-spacing:-.2px}
 .abrand small{font-family:'Noto Nastaliq Urdu',serif;font-size:15px;opacity:.8}
-.alog{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;text-decoration:none;font-size:18px}
-.ahero{display:block;text-decoration:none;color:#fff;border-radius:22px;padding:18px 20px;margin-bottom:20px;background:linear-gradient(135deg,#f5c542,#ff7a45 45%,#d23f5a);box-shadow:0 10px 24px rgba(210,63,90,.35)}
-.ahero b{display:block;font-size:30px;line-height:1.15;margin:6px 0 2px}
-.ahero .ahk{display:inline-block;background:rgba(20,26,62,.85);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
-.agrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 8px}
-.aico{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;color:#fff;font-size:12.5px;font-weight:600;text-align:center;line-height:1.2}
-.aico i{font-style:normal;width:62px;height:62px;border-radius:19px;display:grid;place-items:center;font-size:30px;box-shadow:0 6px 14px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .12s}
-.aico:active i{transform:scale(.9)}
-@media(max-width:340px){.agrid{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:520px){.aico i{width:72px;height:72px;font-size:34px}.aico{font-size:14px}}
-/* Inside the installed app: app-style chrome (bottom tab bar, back button, no website menu or footer) */
+.aright{display:flex;align-items:center;gap:8px}
+.alog,.aback{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);display:grid;place-items:center;text-decoration:none;font-size:18px;color:#fff;backdrop-filter:blur(8px)}
+.aback{font-size:28px;line-height:1;padding-bottom:4px}
+.astreak{display:flex;align-items:center;gap:4px;height:42px;padding:0 13px;border-radius:999px;background:rgba(255,138,69,.2);border:1px solid rgba(255,160,90,.45);color:#ffd9b8;text-decoration:none;font-size:15px}
+.atitle{font-size:19px}
+.agreet{margin:0 2px 16px;font-size:15px;color:#c3cbf2}
+.agreet b{display:block;color:#fff;font-size:25px;line-height:1.2;letter-spacing:-.3px;margin-top:2px}
+.ahero{position:relative;overflow:hidden;border-radius:26px;padding:18px 18px 16px;margin-bottom:20px;color:#fff;background:linear-gradient(135deg,#ffb53d 0,#ff6f4d 42%,#d2315a 100%);box-shadow:0 18px 36px -12px rgba(226,70,90,.65),inset 0 1px 0 rgba(255,255,255,.35)}
+.atarget{position:absolute;right:-14px;top:-18px;font-size:120px;opacity:.22;transform:rotate(12deg)}
+.ahk{display:inline-block;background:rgba(14,19,48,.78);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700}
+.adays{display:flex;align-items:flex-end;gap:10px;margin:10px 0 14px}
+.adays b{font-size:64px;line-height:.9;letter-spacing:-2px;text-shadow:0 3px 0 rgba(0,0,0,.12)}
+.adays span{font-size:15px;font-weight:600;line-height:1.25;padding-bottom:4px}
+.abtns{display:flex;gap:8px;flex-wrap:wrap}
+.abtns a{flex:1 1 auto;text-align:center;text-decoration:none;font-weight:700;font-size:14.5px;border-radius:14px;padding:11px 12px;white-space:nowrap}
+.ab1{background:#fff;color:#c22c50;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.ab2{background:rgba(14,19,48,.82);color:#fff}
+.atiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.atile{position:relative;overflow:hidden;display:block;min-height:118px;border-radius:22px;padding:14px 14px 13px;color:#fff;text-decoration:none;background:linear-gradient(140deg,var(--c1),var(--c2));box-shadow:0 12px 22px -12px var(--c2),inset 0 1px 0 rgba(255,255,255,.32);transition:transform .12s;animation:apop .45s cubic-bezier(.2,.9,.3,1.2) both}
+.atile:active{transform:scale(.95)}
+.atile::after{content:"";position:absolute;right:-28px;bottom:-34px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.13)}
+.atile i{font-style:normal;display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:rgba(255,255,255,.24);font-size:26px;margin-bottom:10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.atile b{display:block;font-size:17px;line-height:1.15;letter-spacing:-.2px}
+.atile span{display:block;font-size:12.5px;opacity:.92;margin-top:3px;line-height:1.25}
+.atile:nth-child(2){animation-delay:.04s}.atile:nth-child(3){animation-delay:.08s}.atile:nth-child(4){animation-delay:.12s}.atile:nth-child(5){animation-delay:.16s}.atile:nth-child(6){animation-delay:.2s}.atile:nth-child(7){animation-delay:.24s}.atile:nth-child(8){animation-delay:.28s}
+@keyframes apop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+.amotto{text-align:center;margin:22px 0 0;font-size:13px;color:#8f99c9}
+@media(prefers-reduced-motion:reduce){.atile{animation:none}}
+/* ===== Inside the installed app: app-style chrome ===== */
 .tabbar,.appback{display:none}
 @media(display-mode:standalone){
- .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#141a3e;border-top:1px solid rgba(255,255,255,.14);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
- .tabbar a{flex:1;text-align:center;color:#c9cfe8;text-decoration:none;font-size:11.5px;font-weight:600}
- .tabbar a i{display:block;font-style:normal;font-size:21px;line-height:1.2}
- .tabbar a.on{color:#fff}.tabbar a.on i{transform:scale(1.15)}
- body{padding-bottom:64px}
+ @view-transition{navigation:auto}
+ .tabbar{display:flex;position:fixed;left:10px;right:10px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:60;background:rgba(18,24,58,.92);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:7px 6px;box-shadow:0 12px 28px rgba(5,8,30,.45)}
+ .tabbar a{flex:1;text-align:center;color:#9aa5d4;text-decoration:none;font-size:11px;font-weight:600;border-radius:15px;padding:5px 0 3px;transition:background .15s,color .15s}
+ .tabbar a i{display:block;font-style:normal;line-height:0;margin-bottom:2px}
+ .tabbar a.on{color:#fff;background:linear-gradient(135deg,#ff6f4d,#d2315a)}
+ body{padding-bottom:calc(86px + env(safe-area-inset-bottom))}
  header.top .nav,header.top .navmore,header.top .revlink,footer.band,.fbfloat,.appbar{display:none!important}
- header.top{position:sticky;top:0;z-index:50}
- .appback{display:block;background:none;border:0;color:#fff;font-size:30px;line-height:1;padding:0 10px 4px 0;cursor:pointer}
+ header.top{position:sticky;top:0;z-index:50;border-bottom:0;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+ header.top .wrap{flex-wrap:nowrap;padding:8px 14px;gap:8px}
+ header.top .brand{font-size:18px;gap:8px}header.top .brand svg{width:26px;height:26px}header.top .brand small{display:none}
+ header.top .cta{margin-left:auto;padding:7px 14px;font-size:13px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);color:#fff}
+ .appback{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);border:0;color:#fff;font-size:26px;line-height:1;padding:0 0 3px;cursor:pointer;flex:none}
+ .pagehead{border-radius:0 0 26px 26px}
+ .pagehead .wrap{padding-top:16px;padding-bottom:20px}
+ .pagehead h1{font-size:25px;line-height:1.2}
+ .pagehead p{font-size:15px;line-height:1.5}
+ .pagehead .crumb{font-size:12.5px;opacity:.8}
+ .btn{border-radius:14px}
 }
-.agrid.big{grid-template-columns:repeat(3,1fr);gap:26px 10px;margin-top:6px}
-.agrid.big .aico{font-size:14.5px;gap:9px}
-.agrid.big .aico i{width:84px;height:84px;border-radius:25px;font-size:40px}
-.aback{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;color:#fff;text-decoration:none;font-size:28px;line-height:1;padding-bottom:4px}
-.atitle{font-size:20px}
-.atop{margin-bottom:22px}
+.astreak[hidden]{display:none}
+.abtns{flex-wrap:nowrap}.abtns a{flex:1 1 0;font-size:13.5px;padding:11px 6px}
+.atile{min-height:0;padding:13px 13px 12px;display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:10px;row-gap:7px}
+.atile i{width:42px;height:42px;font-size:24px;margin:0;border-radius:14px}
+.atile b{font-size:16.5px}
+.atile span{grid-column:1/-1;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.adays{margin:8px 0 12px}.adays b{font-size:58px}

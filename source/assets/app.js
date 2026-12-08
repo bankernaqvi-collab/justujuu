@@ -607,3 +607,22 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
   const l2 = document.getElementById('authLink2'), l1 = document.getElementById('authLink');
   if (l2 && l1) setTimeout(() => { l2.href = l1.href; }, 600);
 })();
+
+// App home screen: greeting by time of day, days-left number, streak chip; inside the app "Home" in breadcrumbs goes to the app home.
+(function () {
+  const g = document.querySelector('[data-greet]');
+  if (g) { const h = new Date().getHours(); g.textContent = h < 5 ? 'Studying late' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : h < 21 ? 'Good evening' : 'Assalam-o-Alaikum'; }
+  document.querySelectorAll('[data-days]').forEach(el => {
+    const d = Math.ceil((new Date(el.dataset.days + 'T09:00:00+05:00') - Date.now()) / 864e5);
+    const box = el.closest('.adays');
+    if (d > 0) el.textContent = d; else if (box) box.innerHTML = '<span style="font-size:22px;font-weight:700;padding:8px 0">' + (d === 0 ? 'The GK paper is today. Best of luck!' : 'Keep practising for Phase II') + '</span>';
+  });
+  try {
+    const s = JSON.parse(localStorage.getItem('jj_daily') || '{}'), chip = document.querySelector('[data-streak]');
+    if (chip && s.streak > 0) { chip.querySelector('b').textContent = s.streak; chip.hidden = false; }
+  } catch (e) {}
+  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) {
+    const root = document.body.dataset.root || '';
+    document.querySelectorAll('.crumb a').forEach(a => { if (/(^|\/)index\.html$/.test(a.getAttribute('href'))) a.href = root + 'start.html'; });
+  }
+})();

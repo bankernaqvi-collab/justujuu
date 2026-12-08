@@ -384,7 +384,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>More subjects</h3>{foot_subj2}</div>
 <div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}pms-mental-ability.html">PMS Paper II: Mental Ability</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}app.html">Get the app</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
-<nav class="tabbar" aria-label="App"><a href="{root}start.html"><i>🏠</i>Home</a><a href="{root}mcqs.html"><i>📚</i>MCQs</a><a href="{root}exams.html"><i>📝</i>Mocks</a><a href="{root}revision.html"><i>📌</i>Revise</a><a href="{root}search.html"><i>🔍</i>Search</a></nav>
+<nav class="tabbar" aria-label="App"><a href="{root}start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="{root}mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="{root}exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="{root}revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="{root}search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>
 <script src="{root}assets/revise.js"></script>{eng_js}
@@ -2186,48 +2186,51 @@ for _m in {_now.strftime('%Y-%m'), (_now + _dt.timedelta(days=31)).strftime('%Y-
     if os.path.exists(os.path.join(PUB, 'data', 'daily', f'{_m}.json')): PRECACHE.append(f'/data/daily/{_m}.json')
 
 # App home screen (owner, 8 Dec 2026: "must look like an app; on the app's home page only catchy icons").
-def _ico(href, emoji, label, col, ext=False):
+def _ico(href, emoji, label, sub, c1, c2, ext=False):
     t = ' target="_blank" rel="noopener"' if ext else ''
-    return f'<a class="aico" href="{href}"{t}><i style="background:{col}">{emoji}</i><span>{label}</span></a>'
-_G = lambda c1, c2: f'linear-gradient(135deg,{c1},{c2})'
-_APPCSS = '<style>header.top,footer.band,.appbar,.fbfloat{display:none!important}body{background:#141a3e}</style>'
+    return f'<a class="atile" href="{href}"{t} style="--c1:{c1};--c2:{c2}"><i>{emoji}</i><b>{label}</b><span>{sub}</span></a>'
+_APPCSS = '<style>header.top,footer.band,.appbar,.fbfloat{display:none!important}body{background:#0e1330}</style>'
 def app_screen(path, title, desc, inner):
-    write(path, page(path, title, desc, f'<div class="ahome">{inner}</div>', 'home', head_extra=_APPCSS))
-# Front screen: the minimum (owner: "minimum at front, then next"). PMS card + six big icons; two of them open a second screen.
+    write(path, page(path, title, desc, f'<div class="ahome"><span class="ablob b1"></span><span class="ablob b2"></span>{inner}<p class="amotto">Completely free · <span lang="ur">سب کے لیے مفت</span></p></div>', 'home', head_extra=_APPCSS))
+# Front screen: the minimum (owner: "minimum at front, then next"): greeting, PMS card, eight tiles; two tiles open a second screen.
 app_screen('start.html', 'Justujuu app: PMS, CSS and PPSC preparation | Justujuu', 'The Justujuu app home screen.',
-  f"""<div class="atop"><a class="abrand" href="start.html">{LOGO}<b>Justujuu</b><small lang="ur">جستجو</small></a><a class="alog" id="authLink2" href="login.html">👤</a></div>
-<a class="ahero" href="pms-gk.html"><span class="ahk">PMS GK paper · <span data-countdown="2027-01-10">10 January</span></span><b>🎯 PMS GK</b><span>5-week plan, notes, MCQs and mocks</span></a>
-<div class="agrid big">
-{_ico('mcqs.html', '📚', 'MCQs', _G('#3f7cff', '#2748b8'))}
-{_ico('exams.html', '📝', 'Mock tests', _G('#d23f5a', '#8e1f3a'))}
-{_ico('notes.html', '📖', 'Notes', _G('#19b58f', '#0f6b5c'))}
-{_ico('past-papers.html', '🗂️', 'Past papers', _G('#f5b93a', '#c97a10'))}
-{_ico('law-gat.html', '⚖️', 'LAW-GAT', _G('#b0475a', '#7a2e3b'))}
-{_ico('lat.html', '🎓', 'LAT', _G('#e8873a', '#a1491b'))}
-{_ico('start-exams.html', '🏛️', 'Other exams ›', _G('#9b5cf6', '#5b2fb5'))}
-{_ico('start-more.html', '✨', 'More ›', _G('#6b7896', '#3b4664'))}
+  f"""<div class="atop"><a class="abrand" href="start.html">{LOGO}<b>Justujuu</b><small lang="ur">جستجو</small></a><span class="aright"><a class="astreak" href="revision.html#daily" data-streak hidden>🔥 <b>0</b></a><a class="alog" id="authLink2" href="login.html" aria-label="My account">👤</a></span></div>
+<p class="agreet"><span data-greet>Assalam-o-Alaikum</span> 👋<b>What will you study today?</b></p>
+<div class="ahero"><span class="atarget">🎯</span><span class="ahk">PMS GK · Phase I · Sunday 10 January (tentative)</span>
+<p class="adays"><b data-days="2027-01-10">–</b><span>days left<br>to the GK paper</span></p>
+<div class="abtns"><a class="ab1" href="pms-gk.html">My 5-week plan ›</a><a class="ab2" href="revision.html#daily">🔥 Today’s 10 questions</a></div></div>
+<div class="atiles">
+{_ico('mcqs.html', '📚', 'MCQs', 'All subjects, with answers', '#4f8cff', '#2a4fd0')}
+{_ico('exams.html', '📝', 'Mock tests', 'Timed, like the exam', '#ff5d7a', '#b8234a')}
+{_ico('notes.html', '📖', 'Notes', 'Short and topic-wise', '#1fc9a0', '#0c7a66')}
+{_ico('past-papers.html', '🗂️', 'Past papers', 'PMS and CSS papers', '#ffb938', '#d9770a')}
+{_ico('law-gat.html', '⚖️', 'LAW-GAT', 'Units, cases and mocks', '#c65a72', '#7a2e3b')}
+{_ico('lat.html', '🎓', 'LAT', 'Recalled papers, mock', '#ff9455', '#b9501a')}
+{_ico('start-exams.html', '🏛️', 'Other exams', 'CSS, HAT and more ›', '#a06bff', '#5b2fb5')}
+{_ico('start-more.html', '✨', 'More', 'Results, offline ›', '#7d8bb0', '#3b4664')}
 </div>""")
-_sub = lambda t: f'<div class="atop"><a class="aback" href="start.html" aria-label="Back">‹</a><b class="atitle">{t}</b><span style="width:40px"></span></div>'
-app_screen('start-exams.html', 'Other exams | Justujuu app', 'CSS, Mental Ability, LAW-GAT, LAT, HAT, Supreme Court jobs and current affairs.',
-  _sub('Other exams') + f"""<div class="agrid big">
-{_ico('css-written.html', '🏛️', 'CSS 2027', _G('#12907a', '#0b5a4c'))}
-{_ico('english.html', '✍️', 'CSS English', _G('#5c7cfa', '#364fc7'))}
-{_ico('pms-mental-ability.html', '🧠', 'Mental ability', _G('#ff6fa3', '#c2306b'))}
-{_ico('hat.html', '🧩', 'HAT', _G('#7b61ff', '#4a35c0'))}
-{_ico('supreme-court.html', '👨‍⚖️', 'Supreme Court', _G('#a08a2c', '#5a4a12'))}
-{_ico('mcqs/current-affairs.html', '📰', 'Current affairs', _G('#00a8c6', '#0a6f8a'))}
-{_ico('international-events.html', '🌍', 'World events', _G('#2fbf71', '#147a45'))}
+_sub = lambda t, d: f'<div class="atop"><a class="aback" href="start.html" aria-label="Back">‹</a><b class="atitle">{t}</b><span style="width:42px"></span></div><p class="agreet"><b>{d}</b></p>'
+app_screen('start-exams.html', 'Other exams | Justujuu app', 'CSS, Mental Ability, HAT, Supreme Court jobs and current affairs.',
+  _sub('Other exams', 'Pick your exam') + f"""<div class="atiles">
+{_ico('css-written.html', '🏛️', 'CSS 2027', 'Written exam plan', '#1fb598', '#0b5a4c')}
+{_ico('english.html', '✍️', 'CSS English', 'Essay and Precis', '#6f8cff', '#364fc7')}
+{_ico('pms-mental-ability.html', '🧠', 'Mental ability', 'PMS Paper II', '#ff7fb0', '#c2306b')}
+{_ico('hat.html', '🧩', 'HAT', 'Verbal, analytical, quant', '#8f78ff', '#4a35c0')}
+{_ico('supreme-court.html', '👨‍⚖️', 'Supreme Court', 'Notes and mocks', '#c4a93a', '#6b5713')}
+{_ico('mcqs/current-affairs.html', '📰', 'Current affairs', 'Pakistan 2026 and more', '#19bfdc', '#0a6f8a')}
+{_ico('international-events.html', '🌍', 'World events', 'News in plain words', '#3fd087', '#147a45')}
+{_ico('exams.html', '📋', 'All exams', 'PPSC, FPSC, NTS, ETC', '#7d8bb0', '#3b4664')}
 </div>""")
 app_screen('start-more.html', 'More | Justujuu app', 'Daily challenge, results, offline pack, skills, typing test and our channels.',
-  _sub('More') + f"""<div class="agrid big">
-{_ico('revision.html', '🔥', 'Daily challenge', _G('#ff7a45', '#d23f5a'))}
-{_ico('account.html', '📊', 'My results', _G('#ff9f43', '#d9601a'))}
-{_ico('pms-gk.html#offline', '📥', 'Offline pack', _G('#3ac27a', '#1c7d49'))}
-{_ico('skills.html', '🎯', 'By skill', _G('#20c9c9', '#0d8080'))}
-{_ico('typing-test.html', '⌨️', 'Typing test', _G('#748ffc', '#3b5bdb'))}
-{_ico('feedback.html', '💌', 'Feedback', _G('#f06595', '#a61e4d'))}
-{_ico(WA, '💬', 'WhatsApp', _G('#25d366', '#128c4a'), True)}
-{_ico(YT, '▶️', 'YouTube', _G('#ff4d4d', '#b80f0f'), True)}
+  _sub('More', 'Tools and channels') + f"""<div class="atiles">
+{_ico('revision.html#daily', '🔥', 'Daily challenge', '10 questions every day', '#ff8a55', '#d23f5a')}
+{_ico('account.html', '📊', 'My results', 'Scores by subject', '#ffad5c', '#d9601a')}
+{_ico('pms-gk.html#offline', '📥', 'Offline pack', 'PMS GK without internet', '#4fd58c', '#1c7d49')}
+{_ico('skills.html', '🎯', 'By skill', 'Practise one skill', '#2fd6d6', '#0d8080')}
+{_ico('typing-test.html', '⌨️', 'Typing test', 'Words a minute', '#8aa0ff', '#3b5bdb')}
+{_ico('feedback.html', '💌', 'Feedback', 'Tell us what to improve', '#ff7aa8', '#a61e4d')}
+{_ico(WA, '💬', 'WhatsApp', 'Exam alerts channel', '#3be07c', '#128c4a', True)}
+{_ico(YT, '▶️', 'YouTube', 'Free lectures', '#ff6161', '#b80f0f', True)}
 </div>""")
 write('app.html', page('app.html', 'Get the Justujuu app: install on your phone, practise offline | Justujuu',
   'Install Justujuu on your Android phone or iPhone for free. Open PMS GK, MCQs and mock tests from your home screen and practise without internet.',
