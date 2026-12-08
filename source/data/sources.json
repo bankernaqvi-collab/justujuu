@@ -48,5 +48,170 @@
   "topic": "Pakistan Current Affairs 2026: Economy and Finance",
   "match": "State Bank|SBP|FY 2025.26",
   "ref": "State Bank of Pakistan press release, 16 November 2026, and the Annual Report 2025–26 (sbp.org.pk) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Politics and Governance",
+  "match": "Gilgit-Baltistan|Amjad Hussain|Mehdi Shah|7 June",
+  "ref": "Dawn, 9 and 23 June 2026; Geo News, 22 June and 6 July 2026; Arab News, 22 June 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Politics and Governance",
+  "match": "Speaker of the AJK|Tariq Farooq",
+  "ref": "Radio Pakistan, 25 August 2026; Dawn, 26 August 2026 (Tariq Farooq elected 16th Speaker) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Politics and Governance",
+  "match": "prime minister of Azad|AJK prime minister|Gillani|28 August",
+  "ref": "Express Tribune, 28–29 August 2026 (Gillani sworn in as 17th AJK prime minister); Geo News, 28 August 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Politics and Governance",
+  "match": "Najeeb Naqi|AJK presiden|President of Azad|Sultan Mahmood",
+  "ref": "Dawn, Geo News and Express Tribune, 24 September 2026 (Najeeb Naqi elected 25th AJK president, 32 votes to 13) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Politics and Governance",
+  "match": "proclamation of emergency due to war",
+  "ref": "Constitution of Pakistan, Article 232 (proclamation of emergency) and Article 234 (failure of constitutional machinery in a province)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Politics and Governance",
+  "match": "Khyber Pakhtunkhwa|Articles? 23[24]|governor’s rule",
+  "ref": "Express Tribune, 11 October 2026; Al Jazeera, 12 October 2026 (emergency under Articles 232(1) and 234(1)) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "take place in 2026: 75th anniversary",
+  "ref": "Diplomatic relations established on 21 May 1951; China–Pakistan Joint Statement, 26 May 2026 (commemoration of the 75th anniversary) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "Strategic Dialogue|75th anniversary|4 January",
+  "ref": "Joint press communiqué of the 7th China–Pakistan Foreign Ministers’ Strategic Dialogue, Ministry of Foreign Affairs, January 2026; Dawn, 5 January 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "Board of Peace|World Economic Forum|Davos|Switzerland|Gaza|2803",
+  "ref": "Dawn, 23 and 28 January 2026; Arab News, 22 January 2026 (charter signed at the 56th WEF annual meeting) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "UAE|Abu Dhabi",
+  "ref": "Ministry of Foreign Affairs curtain raiser, 26 January 2026; Dawn, 26–27 January 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "Islamabad Talks",
+  "ref": "Express Tribune, 12 April 2026; Al Jazeera, 13 April 2026 (Vance–Ghalibaf talks in Islamabad) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "Hunan|Hainan|visit to China|Xi Jinping|Hangzhou|Beijing, which city",
+  "ref": "China–Pakistan Joint Statement, 26 May 2026 (Ministry of Foreign Affairs); Express Tribune, 26 May 2026; Dawn, 23 May 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "SCO|Bishkek|Heads of State",
+  "ref": "SCO Secretariat, 1 September 2026 (26th Council of Heads of State, Bishkek); Express Tribune, 2 September 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "General Assembly|81st session",
+  "ref": "APP, 9 September 2026 (81st session opens); UN News and Express Tribune, 25–26 September 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "Urumqi|China-hosted talks",
+  "ref": "Chinese Ministry of Foreign Affairs, 8 April 2026 (informal meeting in Urumqi, 1–7 April); Dawn, 8 April 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Diplomacy and Foreign Relations",
+  "match": "Boundary Joint Commission",
+  "ref": "Dawn, 18 September 2026 (inaugural meeting, Islamabad, 16–17 September); The Wire, 16 September 2026 (India’s rejection) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Security and Defence",
+  "match": "Khamenei|Supreme Leader|UNMOGIP|US Consulate|strikes on Iran|Iran war",
+  "ref": "Dawn, 1–2 and 9 March 2026; Al Jazeera, 2 March 2026; Reuters, 2 March 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Security and Defence",
+  "match": "ratif|Official Gazette",
+  "ref": "Al Jazeera, 6 November 2026 (Turkish parliament, 279 to 119); Reuters, 27 November 2026 (Erdoğan’s approval published in the Official Gazette) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Security and Defence",
+  "match": "5 October|Strategic Political and Defence Committee|put into practice",
+  "ref": "Joint statement of the Strategic Political and Defence Committee, Riyadh, 5 October 2026 (Turkish Foreign Ministry); Express Tribune, 6 October 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Security and Defence",
+  "match": "troops|29 November",
+  "ref": "ISPR statement, 29 November 2026, as reported by Dawn and Al Jazeera (send-off ceremony on 28 November) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Security and Defence",
+  "match": "Makkah|Al-Safa|Pakistan, Saudi Arabia and Türkiye|mutual defence agreement",
+  "ref": "Joint statement, Makkah, 7 August 2026 (Ministry of Foreign Affairs); Dawn and Saudi Gazette, 7 August 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Security and Defence",
+  "match": "Afghanistan open conflict",
+  "ref": "Al Jazeera, 2 April 2026 (worst Pakistan–Afghanistan fighting since 2021); AP, 3 April 2026; Express Tribune, 1 April 2026 (Pakistan’s demand on TTP sanctuaries) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Security and Defence",
+  "match": "Counterterrorism|counterterrorism|TTP|Fourth round",
+  "ref": "Joint statement on the fourth Pakistan–US Counterterrorism Dialogue, 5 August 2026 (Ministry of Foreign Affairs); Dawn, 5 August 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Security and Defence",
+  "match": "Hunain|naval collision|1991|warship",
+  "ref": "Al Jazeera, 16–17 September 2026 (Article 10 of the 1991 agreement: three nautical miles); ThePrint, 16 September 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Security and Defence",
+  "match": "NACTA",
+  "ref": "Establishment Division notification, 4 September 2026, as reported by Express Tribune and Geo News (Section 9(1), NACTA Act 2013) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Space, Floods and Environment",
+  "match": "Khurram|SUPARCO|selected",
+  "ref": "China Manned Space Agency, 22 April 2026; Dawn, 23 April 2026 (two Pakistani astronaut candidates) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Space, Floods and Environment",
+  "match": "Shenzhou-23|return|spend",
+  "ref": "Xinhua, 30 November 2026 (Shenzhou-23 lands at Dongfeng); Al Jazeera, 30 November 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Space, Floods and Environment",
+  "match": "Shenzhou|Zeeshan|astronaut|orbit|Tiangong",
+  "ref": "China Manned Space Agency via CGTN, 25 November 2026; Global Times, 25 November 2026 (Shenzhou-24 crew and launch) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Sports",
+  "match": "11th|Eleventh|South Africa",
+  "ref": "Geo News and Express Tribune, 28 August 2026 (Pakistan beat South Africa 4-3 on penalties, Amstelveen) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Sports",
+  "match": "Hockey World Cup|qualif",
+  "ref": "Dawn, 6–7 March 2026 (Pakistan beat Japan 4-3 in Ismailia; four-time world champions; World Cup in Belgium and the Netherlands) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Sports",
+  "match": "PSL|Zalmi|3 May|Kingsmen",
+  "ref": "Dawn, 4 May 2026; ESPNcricinfo, 3 May 2026 (PSL 11 final at Gaddafi Stadium) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Sports",
+  "match": "Commonwealth|Fatima Zahra|Glasgow",
+  "ref": "Dawn, 1 August 2026; ProPakistani, 3 August 2026 (Pakistan’s only medal at Glasgow 2026) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Pakistan Current Affairs 2026: Sports",
+  "match": "Asian Games|Silver|Bronze|Aichi",
+  "ref": "Business Recorder, 4 October 2026 (two silver, eight bronze); The News, 4 October 2026 (checked 8 December 2026)"
  }
 ]
