@@ -33,6 +33,12 @@ e = lambda s: html.escape(str(s), quote=True)
 
 data = json.load(open(SRC_JSON, encoding='utf-8'))
 NOTES = json.load(open(NOTES_JSON, encoding='utf-8'))
+# notes_extra.json: Justujuu-written sections added to the end of an existing notes page (key Subject|Topic), e.g. the in-depth FCC section.
+_NX = os.path.join(os.path.dirname(NOTES_JSON), 'notes_extra.json')
+if os.path.exists(_NX):
+    for _k, _h in json.load(open(_NX, encoding='utf-8')).items():
+        if _k in NOTES: NOTES[_k]['html'] += _h
+        else: print('WARNING: notes_extra key not found:', _k)
 GK26 = os.path.join(os.path.dirname(SRC_JSON), 'gk2026.json')
 GK26_TOPICS = {}
 _CA26_DROP = re.compile(r'^(Which pair of details goes with|Which 2026 event matches both|Where did this take place|Which name or detail goes with|Which 2026 event is linked to the place)')
