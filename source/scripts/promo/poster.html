@@ -1,0 +1,110 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(poppins-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:P;src:url(poppins-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:P;src:url(poppins-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:U;src:url(noto-nastaliq-urdu-arabic-700-normal.woff2);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:#fff;overflow:hidden}
+.c{position:relative;overflow:hidden;background:radial-gradient(90% 60% at 85% 10%,rgba(210,49,90,.55),transparent 60%),radial-gradient(70% 50% at 0% 60%,rgba(42,107,255,.35),transparent 60%),linear-gradient(170deg,#1d2560 0,#0e1330 70%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.5px,transparent 1.6px);background-size:28px 28px;mask-image:linear-gradient(180deg,#000,transparent 70%)}
+.brand{display:flex;align-items:center;gap:18px}
+.brand img{width:96px;height:96px;border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.45),0 0 0 3px rgba(255,255,255,.15)}
+.brand b{font-family:P;font-weight:700;font-size:46px;letter-spacing:-.5px;line-height:1}
+.brand .ur{font-family:U;font-size:30px;opacity:.85;margin-left:6px;position:relative;top:-4px}
+.brand small{display:block;font-size:20px;color:#b9c3f0;font-weight:500;margin-top:6px;letter-spacing:.2px}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.25);border-radius:999px;padding:10px 22px;font-weight:700;font-size:22px;letter-spacing:1.5px}
+.pill i{width:12px;height:12px;border-radius:50%;background:#3be07c;box-shadow:0 0 0 5px rgba(59,224,124,.25)}
+h1{font-family:P;font-weight:800;letter-spacing:-2px;line-height:.98}
+h1 em{font-style:normal;background:linear-gradient(90deg,#ffc94d,#ff7a4d 55%,#ff4f7b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#d3d9f7;font-weight:500;line-height:1.35}
+.ben{list-style:none;display:grid;gap:16px}
+.ben li{display:flex;align-items:center;gap:16px;font-weight:600;line-height:1.2}
+.ben li i{font-style:normal;flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:17px;font-size:30px;background:linear-gradient(140deg,var(--a),var(--b));box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 18px -8px var(--b)}
+.ben li span small{display:block;font-weight:500;color:#aeb8e6;font-size:.78em;margin-top:3px}
+.phone{position:absolute;border-radius:58px;padding:14px;background:linear-gradient(145deg,#3a4370,#12173a);box-shadow:0 40px 80px -20px rgba(0,0,0,.7),0 0 0 2px rgba(255,255,255,.12),0 0 120px rgba(255,111,77,.35)}
+.phone img{display:block;width:100%;border-radius:46px}
+.phone::before{display:none;content:"";position:absolute;top:26px;left:50%;transform:translateX(-50%);width:110px;height:30px;border-radius:20px;background:#0b0e22;z-index:2}
+.ur-line{font-family:U;font-weight:700;direction:rtl;line-height:1.75;z-index:3;text-align:center;background:rgba(14,19,48,.88);border:1.5px solid rgba(255,255,255,.16);border-radius:26px;padding:6px 24px 18px;box-shadow:0 18px 36px -14px rgba(0,0,0,.7);backdrop-filter:blur(6px)}
+.cta{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(90deg,#ffb53d,#ff6f4d 45%,#d2315a)}
+.cta b{font-family:P;font-weight:800;letter-spacing:-.5px;line-height:1.05}
+.cta span{font-weight:600;opacity:.95}
+.cta .url{background:#0e1330;color:#fff;border-radius:22px;font-family:P;font-weight:700;white-space:nowrap;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
+.cta .url i{font-style:normal;color:#ffc94d}
+/* poster 1080x1350 */
+.post{width:1080px;height:1350px;padding:64px 64px 0}
+.post .pill{margin:46px 0 22px}
+.post h1{font-size:104px}
+.post .sub{font-size:30px;margin:22px 0 34px;max-width:560px}
+.post .ben{font-size:27px;max-width:560px}
+.post .phone{width:420px;right:-40px;top:250px;transform:rotate(5deg)}
+.post .ur-line{position:absolute;left:56px;right:56px;bottom:205px;font-size:34px}
+.post .cta{height:180px;padding:0 56px}
+.post .cta b{font-size:44px}.post .cta span{display:block;font-size:22px;margin-top:6px}
+.post .url{font-size:36px;padding:22px 30px}
+/* status 1080x1920 */
+.stat{width:1080px;height:1920px;padding:80px 70px 0;text-align:center}
+.stat .brand{justify-content:center}
+.stat .pill{margin:44px 0 24px}
+.stat h1{font-size:118px}
+.stat .sub{font-size:32px;margin:22px auto 0;max-width:900px}
+.stat .phone{width:430px;left:50%;top:660px;transform:translateX(-50%) rotate(-3deg)}
+.stat .ben{position:absolute;left:70px;right:70px;top:1735px}
+.stat .ur-line{position:absolute;left:50px;right:50px;bottom:240px;font-size:34px}
+.stat .chips{position:absolute;left:60px;right:60px;top:650px;height:0}
+.chip{position:absolute;background:rgba(14,19,48,.82);border:1.5px solid rgba(255,255,255,.2);border-radius:22px;padding:16px 20px;font-weight:700;font-size:27px;display:flex;align-items:center;gap:12px;box-shadow:0 18px 30px -12px rgba(0,0,0,.6);backdrop-filter:blur(6px);text-align:left;white-space:nowrap}
+.chip i{font-style:normal;font-size:34px}
+.chip small{display:block;font-weight:500;font-size:20px;color:#aeb8e6}
+.stat .cta{height:220px;padding:0 60px;flex-direction:column;justify-content:center;gap:14px}
+.stat .cta b{font-size:46px}
+.stat .url{font-size:42px;padding:20px 36px}
+/* share 1200x630 */
+.share{width:1200px;height:630px;padding:56px 60px}
+.share .brand img{width:78px;height:78px;border-radius:20px}.share .brand b{font-size:38px}.share .brand small{font-size:17px}
+.share h1{font-size:84px;margin-top:40px}
+.share .sub{font-size:26px;margin:18px 0 0;max-width:640px}
+.share .phone{width:330px;right:70px;top:60px;transform:rotate(6deg)}
+.share .cta{position:absolute;left:60px;right:auto;bottom:56px;background:none;justify-content:flex-start}
+.share .url{font-size:30px;padding:18px 28px;background:linear-gradient(90deg,#ffb53d,#ff6f4d 45%,#d2315a)}
+.share .free{position:absolute;left:640px;bottom:72px;font-weight:700;font-size:22px;color:#b9c3f0}
+</style></head><body>
+
+<div class="c post" id="post"><div class="dots"></div>
+ <div class="brand"><img src="icon-512.png"><div><b>Justujuu<span class="ur">جستجو</span></b><small>Free preparation for PMS · CSS · PPSC</small></div></div>
+ <div class="pill"><i></i>NEW · FREE MOBILE APP</div>
+ <h1><em>PMS GK</em><br>in your<br>pocket</h1>
+ <p class="sub">Prepare for PPSC's GK paper anywhere, even without internet.</p>
+ <ul class="ben">
+  <li><i style="--a:#4f8cff;--b:#2a4fd0">🎯</i><span>Every GK section (a) to (k)<small>Notes and MCQs, topic by topic</small></span></li>
+  <li><i style="--a:#ff5d7a;--b:#b8234a">📝</i><span>Full 100-MCQ mock tests<small>Timed, with negative marking</small></span></li>
+  <li><i style="--a:#ff8a55;--b:#d23f5a">🔥</i><span>A daily challenge<small>Fresh questions every day</small></span></li>
+  <li><i style="--a:#4fd58c;--b:#1c7d49">📥</i><span>Works offline<small>Study on the bus, anywhere</small></span></li>
+ </ul>
+ <div class="phone"><img src="screen-home.jpg"></div>
+ <p class="ur-line">پی ایم ایس جی کے کی تیاری، اب آپ کے موبائل میں — بالکل مفت</p>
+ <div class="cta"><div><b>100% free. Install now!</b><span>Open in Chrome, tap Install. No Play Store needed.</span></div><div class="url"><i>➜</i> justujuu.org/app</div></div>
+</div>
+
+<div class="c stat" id="stat"><div class="dots"></div>
+ <div class="brand"><img src="icon-512.png"><div style="text-align:left"><b>Justujuu<span class="ur">جستجو</span></b><small>Free preparation for PMS · CSS · PPSC</small></div></div>
+ <div class="pill"><i></i>NEW · FREE MOBILE APP</div>
+ <h1><em>PMS GK</em><br>in your pocket</h1>
+ <p class="sub">GK paper: Sunday 10 January (tentative).<br>Prepare anywhere, even without internet.</p>
+ <div class="phone"><img src="screen-home.jpg"></div>
+ <div class="chips">
+  <div class="chip" style="left:-10px;top:110px"><i>🎯</i><span>Sections (a) to (k)<small>Notes and MCQs</small></span></div>
+  <div class="chip" style="right:-10px;top:330px"><i>📝</i><span>100-MCQ mocks<small>With negative marking</small></span></div>
+  <div class="chip" style="left:-10px;top:560px"><i>🔥</i><span>Daily challenge<small>Every single day</small></span></div>
+  <div class="chip" style="right:-10px;top:770px"><i>📥</i><span>Works offline<small>Study anywhere</small></span></div>
+ </div>
+ <p class="ur-line">پی ایم ایس جی کے کی تیاری، اب آپ کے موبائل میں — بالکل مفت</p>
+ <div class="cta"><b>100% free. Install now!</b><div class="url"><i>➜</i> justujuu.org/app</div></div>
+</div>
+
+<div class="c share" id="share"><div class="dots"></div>
+ <div class="brand"><img src="icon-512.png"><div><b>Justujuu<span class="ur">جستجو</span></b><small>Free preparation for PMS · CSS · PPSC</small></div></div>
+ <h1><em>PMS GK</em> in<br>your pocket</h1>
+ <p class="sub">The free Justujuu app: notes, MCQs, full mock tests and a daily challenge. Works offline.</p>
+ <div class="phone"><img src="screen-home.jpg"></div>
+ <div class="cta"><div class="url">Install free ➜ justujuu.org/app</div></div>
+</div>
+</body></html>

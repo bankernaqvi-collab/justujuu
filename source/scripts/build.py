@@ -314,7 +314,7 @@ UR_MOTTO = 'تعلیم اور پیشہ ورانہ رہنمائی، سب کے ل�
 UR_TEXT = quote(''.join(sorted(set('جستجو' + UR_MOTTO.replace(' ', '')))))
 LOGO = '''<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>'''
 
-def page(path, title, desc, body, active='', urdu=False, head_extra=''):
+def page(path, title, desc, body, active='', urdu=False, head_extra='', og='assets/og.png'):
     depth = path.count('/')
     root = '/' if path == '404.html' else '../' * depth
     canon = DOMAIN + '/' + ('' if path == 'index.html' else path[:-5])
@@ -354,7 +354,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <meta property="og:type" content="website">
 <meta property="og:url" content="{canon}">
 <meta property="og:site_name" content="Justujuu">
-<meta property="og:image" content="{DOMAIN}/assets/og.png">
+<meta property="og:image" content="{DOMAIN}/{og}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -2162,6 +2162,7 @@ window.FIREBASE_CONFIG = {
 # The same site installs on a phone as an app (Android: "Install"; iPhone: Share > Add to Home Screen).
 # The service worker (public/sw.js, from assets/sw.template.js) keeps every page a student opens, plus the PMS GK
 # pack they choose to save, so practice works without internet. A Google Play version (Trusted Web Activity) wraps this app.
+if os.path.isdir(os.path.join(SRC, 'promo')): shutil.copytree(os.path.join(SRC, 'promo'), os.path.join(PUB, 'assets', 'promo'), dirs_exist_ok=True)
 if os.path.isdir(os.path.join(SRC, 'icons')): shutil.copytree(os.path.join(SRC, 'icons'), os.path.join(PUB, 'assets', 'icons'), dirs_exist_ok=True)
 APP_START = 'start.html'           # owner (8 Dec): the app opens on an icons-only home screen; PMS GK is its first, biggest icon
 _ic = lambda: [{'src': '/assets/icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}]
@@ -2198,9 +2199,9 @@ app_screen('start.html', 'Justujuu app: PMS, CSS and PPSC preparation | Justujuu
 <p class="agreet"><span data-greet>Assalam-o-Alaikum</span> 👋<b>What will you study today?</b></p>
 <div class="ahero"><span class="atarget">🎯</span><span class="ahk">PMS GK · Phase I · Sunday 10 January (tentative)</span>
 <p class="adays"><b data-days="2027-01-10">–</b><span>days left<br>to the GK paper</span></p>
-<div class="abtns"><a class="ab1" href="pms-gk.html">My 5-week plan ›</a><a class="ab2" href="revision.html#daily">🔥 Today’s 10 questions</a></div></div>
+<div class="abtns"><a class="ab1" href="pms-gk.html">My 5-week plan ›</a><a class="ab2" href="revision.html#daily">🔥 Daily challenge</a></div></div>
 <div class="atiles">
-{_ico('mcqs.html', '📚', 'MCQs', 'All subjects, with answers', '#4f8cff', '#2a4fd0')}
+{_ico('mcqs.html', '📚', 'MCQs', 'All subjects', '#4f8cff', '#2a4fd0')}
 {_ico('exams.html', '📝', 'Mock tests', 'Timed, like the exam', '#ff5d7a', '#b8234a')}
 {_ico('notes.html', '📖', 'Notes', 'Short and topic-wise', '#1fc9a0', '#0c7a66')}
 {_ico('past-papers.html', '🗂️', 'Past papers', 'PMS and CSS papers', '#ffb938', '#d9770a')}
@@ -2232,23 +2233,63 @@ app_screen('start-more.html', 'More | Justujuu app', 'Daily challenge, results, 
 {_ico(WA, '💬', 'WhatsApp', 'Exam alerts channel', '#3be07c', '#128c4a', True)}
 {_ico(YT, '▶️', 'YouTube', 'Free lectures', '#ff6161', '#b80f0f', True)}
 </div>""")
-write('app.html', page('app.html', 'Get the Justujuu app: install on your phone, practise offline | Justujuu',
-  'Install Justujuu on your Android phone or iPhone for free. Open PMS GK, MCQs and mock tests from your home screen and practise without internet.',
-  '''<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › Get the app</p>
-<h1>📲 The Justujuu app</h1><p>Justujuu installs on your phone like an app, free. It opens full screen on the PMS GK page, keeps the pages you study for offline use and takes very little space.</p>
-<div class="btns"><button type="button" class="btn red" data-install hidden>Install Justujuu</button><a class="btn ghost" href="pms-gk.html#offline">Save PMS GK for offline</a></div>
-<p class="note" data-install-note></p></div></section>
-<section class="band"><div class="wrap"><h2>How to install</h2><div class="appsteps">
-<div><b>Android (Chrome)</b><ol><li>Open justujuu.org in Chrome.</li><li>Tap <b>Install Justujuu</b> above, or Chrome's menu ⋮ › <b>Install app</b> (or <b>Add to Home screen</b>).</li><li>The Justujuu icon appears with your other apps.</li></ol></div>
-<div><b>iPhone and iPad (Safari)</b><ol><li>Open justujuu.org in Safari.</li><li>Tap the Share button (the square with an arrow).</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol></div>
+# App promo page (owner, 8 Dec 2026: "promotional message for the app: PMS GK, free, urge to install now, how it works, why it helps, app icon; link it on the website").
+# Posters in assets/promo/ are drawn by source/scripts/promo/poster.html (render.py with Playwright); re-render them when the app home changes.
+from urllib.parse import quote as _q
+APP_URL = DOMAIN + '/app'
+APP_MSG_EN = ("📲 *PMS GK in your pocket: the free Justujuu app*\n\nPPSC's GK paper: Sunday 10 January (tentative).\n\n"
+  "✅ Every GK section (a) to (k): notes and MCQs\n✅ Full 100-MCQ mock tests, with negative marking\n✅ A daily challenge to keep you sharp\n"
+  "✅ Works even without internet\n💯 Completely free. No fees, no sign-up.\n\nInstall now (open in Chrome, tap Install):\n" + APP_URL)
+APP_MSG_UR = ("📲 *پی ایم ایس جی کے کی تیاری، اب آپ کے موبائل میں: جستجو ایپ، بالکل مفت*\n\nپی پی ایس سی کا جی کے پیپر: اتوار 10 جنوری (متوقع)\n\n"
+  "✅ جی کے کے تمام حصے (a) سے (k): نوٹس اور ایم سی کیوز\n✅ سو سوالات کے مکمل موک ٹیسٹ، منفی مارکنگ کے ساتھ\n✅ روزانہ کا چیلنج\n"
+  "✅ انٹرنیٹ کے بغیر بھی چلتی ہے\n💯 مکمل مفت، کوئی فیس نہیں، کوئی رجسٹریشن نہیں\n\nابھی انسٹال کریں (کروم میں کھولیں اور Install دبائیں):\n" + APP_URL)
+_ben = lambda e, a, b, t, d: f'<div class="apb"><i style="--a:{a};--b:{b}">{e}</i><b>{t}</b><span>{d}</span></div>'
+write('app.html', page('app.html', 'PMS GK in your pocket: the free Justujuu app | Install now',
+  'The free Justujuu app for PMS GK, CSS and PPSC: every GK section (a) to (k), full mock tests with negative marking, a daily challenge, and it works without internet. Install in 10 seconds, no Play Store needed.',
+  f'''<section class="aphero"><div class="wrap">
+<div class="apt"><p class="crumb"><a href="index.html">Home</a> › Get the app</p>
+<span class="appill"><i></i>New · Free mobile app</span>
+<h1><em>PMS GK</em> in your pocket</h1>
+<p class="aplead">PPSC's GK paper is on <b>Sunday 10 January</b> (tentative, <span data-countdown="2027-01-10">soon</span>). The free Justujuu app puts the whole preparation on your phone: notes, MCQs, full mock tests and a daily challenge. It even works without internet.</p>
+<div class="btns"><button type="button" class="btn red big" data-install hidden>📲 Install Justujuu, free</button><a class="btn red big" href="#install" data-install-alt>📲 Install the app, free</a><a class="btn ghost" href="#share">Share with friends</a></div>
+<p class="note" data-install-note></p>
+<p class="apur" lang="ur">پی ایم ایس جی کے کی تیاری، اب آپ کے موبائل میں، بالکل مفت</p></div>
+<div class="apphone"><img src="assets/icons/icon-192.png" alt="Justujuu app icon" class="apicon" width="96" height="96"><div class="apframe"><img src="assets/promo/screen-home.jpg" alt="The Justujuu app home screen: PMS GK countdown, MCQs, mock tests, notes, past papers, LAW-GAT and LAT" width="390" height="844" loading="eager"></div></div>
+</div></section>
+
+<section class="band"><div class="wrap"><h2>Why students love it</h2><div class="apben">
+{_ben('🎯', '#4f8cff', '#2a4fd0', 'Built on PPSC’s outline', 'Every GK section (a) to (k), topic by topic: short notes first, then MCQs with answers and explanations.')}
+{_ben('📝', '#ff5d7a', '#b8234a', 'Real exam practice', 'Full 100-MCQ mock tests with a timer and negative marking, then a section-wise report that shows what to revise.')}
+{_ben('🔥', '#ff8a55', '#d23f5a', 'A habit, not a chore', 'Ten fresh questions every day, a streak to keep, and your mistakes come back until you get them right.')}
+{_ben('📥', '#4fd58c', '#1c7d49', 'Works offline', 'Save the PMS GK pack once and practise on the bus, at home or wherever the signal drops.')}
+{_ben('⚡', '#a06bff', '#5b2fb5', 'Light and fast', 'No big download and no Play Store needed. It takes less space than a few photos.')}
+{_ben('💯', '#ffb938', '#d9770a', 'Completely free', 'No fees, no ads in the way, no sign-up needed to practise. Free, always.')}
+</div></div></section>
+
+<section class="band soft"><div class="wrap"><h2>How it works</h2><ol class="apsteps">
+<li><b>Open justujuu.org/app in Chrome</b><span>On iPhone, use Safari.</span></li>
+<li><b>Tap “Install”</b><span>Or Chrome menu ⋮ › Install app. On iPhone: Share › Add to Home Screen.</span></li>
+<li><b>Open Justujuu from your home screen</b><span>It opens like any app, straight to your PMS GK countdown.</span></li>
+<li><b>Save PMS GK for offline</b><span>One tap on the PMS GK page, and you can practise without internet.</span></li>
+</ol></div></section>
+
+<section class="band" id="install"><div class="wrap"><h2>Install in 10 seconds</h2><div class="appsteps">
+<div><b>Android (Chrome)</b><ol><li>Open justujuu.org/app in Chrome.</li><li>Tap <b>Install Justujuu</b> at the top of this page, or Chrome's menu ⋮ › <b>Install app</b> (or <b>Add to Home screen</b>).</li><li>The Justujuu icon appears with your other apps.</li></ol></div>
+<div><b>iPhone and iPad (Safari)</b><ol><li>Open justujuu.org/app in Safari.</li><li>Tap the Share button (the square with an arrow).</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol></div>
 <div><b>Computer (Chrome or Edge)</b><ol><li>Open justujuu.org.</li><li>Click the install icon at the right end of the address bar.</li><li>Justujuu opens in its own window.</li></ol></div></div></div></section>
-<section class="band soft"><div class="wrap prose"><h2>What works without internet</h2><ul>
-<li>Every page you have opened once: topics, notes, mock tests and past papers, with answers checked as usual.</li>
-<li>The whole PMS GK pack, after you tap <a href="pms-gk.html#offline">Save PMS GK for offline</a>.</li>
-<li>Your saved questions, mistakes list and daily challenge streak (they stay on your phone).</li></ul>
-<p>Needs internet: logging in, the Essay examiner, and the WhatsApp and YouTube links. When you are back online, saved pages update themselves.</p>
-<h2>Coming next</h2><p>Justujuu on Google Play, and a daily reminder for the daily challenge and revision.</p></div></section>
-''' + yt_band(True), 'home'))
+
+<section class="band soft" id="share"><div class="wrap"><h2>Tell your friends</h2><p>Studying together works better. Send the app to your PMS group with one tap.</p>
+<div class="btns"><a class="btn wa" href="https://wa.me/?text={_q(APP_MSG_EN)}" target="_blank" rel="noopener">💬 Share on WhatsApp</a><a class="btn wa" href="https://wa.me/?text={_q(APP_MSG_UR)}" target="_blank" rel="noopener">💬 اردو میں شیئر کریں</a><button type="button" class="btn ghost" data-copy="{APP_URL}">🔗 Copy link</button></div>
+<div class="apposters"><a href="assets/promo/justujuu-app-poster.jpg" download><img src="assets/promo/justujuu-app-poster.jpg" alt="Justujuu app poster" width="1080" height="1350"><span>⬇ Poster for groups and Facebook</span></a><a href="assets/promo/justujuu-app-status.jpg" download><img src="assets/promo/justujuu-app-status.jpg" alt="Justujuu app poster for WhatsApp Status" width="1080" height="1920"><span>⬇ Poster for WhatsApp Status</span></a></div></div></section>
+
+<section class="band"><div class="wrap prose"><h2>Questions</h2>
+<details><summary>Is it really free?</summary><p>Yes. Justujuu is a completely free educational resource. There is nothing to pay, now or later.</p></details>
+<details><summary>Why is it not on the Play Store?</summary><p>You do not need the Play Store: Chrome installs it straight from our website in seconds. A Play Store version is on its way.</p></details>
+<details><summary>How much space and data does it use?</summary><p>Very little. The app itself is smaller than a few photos. The PMS GK offline pack is about 9 MB, saved only if you choose to.</p></details>
+<details><summary>What works without internet?</summary><p>Every page you have opened once (topics, notes, mock tests, past papers), the whole PMS GK pack after you save it, and your saved questions, mistakes list and streak. Logging in and the WhatsApp and YouTube links need internet.</p></details>
+<details><summary>Is it only for PMS GK?</summary><p>No. Everything on Justujuu is in the app: CSS, CSS English, LAW-GAT, LAT, HAT, Supreme Court jobs, past papers and more. PMS GK is simply at the front while that paper is coming up.</p></details>
+</div></section>
+''' + yt_band(True), 'home', urdu=True, og='assets/promo/app-share.jpg'))
 write('offline.html', page('offline.html', 'You are offline | Justujuu', 'This page is not saved on your phone yet.',
   '''<section class="band pagehead"><div class="wrap"><h1>You are offline</h1><p>This page has not been saved on your phone yet. Open it once when you have internet and it will work offline after that.</p>
 <div class="btns"><a class="btn red" href="/pms-gk.html">PMS GK page</a><a class="btn ghost" href="/revision.html">My revision</a></div></div></section>

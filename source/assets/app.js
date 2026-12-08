@@ -626,3 +626,11 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
     document.querySelectorAll('.crumb a').forEach(a => { if (/(^|\/)index\.html$/.test(a.getAttribute('href'))) a.href = root + 'start.html'; });
   }
 })();
+
+// Copy-link buttons (app promo page)
+document.addEventListener('click', async ev => {
+  const b = ev.target.closest('[data-copy]'); if (!b) return;
+  const old = b.textContent;
+  try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = '✓ Link copied'; } catch (e) { prompt('Copy this link:', b.dataset.copy); }
+  setTimeout(() => { b.textContent = old; }, 2000);
+});

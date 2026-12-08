@@ -570,3 +570,40 @@ body.standalone .fbfloat{bottom:12px}
 .atile b{font-size:16.5px}
 .atile span{grid-column:1/-1;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .adays{margin:8px 0 12px}.adays b{font-size:58px}
+/* ===== App promo page (app.html) ===== */
+.aphero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(70% 60% at 90% 10%,rgba(210,49,90,.5),transparent 60%),radial-gradient(60% 50% at 0 80%,rgba(42,107,255,.32),transparent 60%),linear-gradient(170deg,#1d2560,#0e1330 75%)}
+.aphero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:34px;padding-bottom:48px}
+.aphero .crumb a,.aphero .crumb{color:#c9cff5}
+.appill{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 16px;font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;margin:10px 0 14px}
+.appill i{width:9px;height:9px;border-radius:50%;background:#3be07c;box-shadow:0 0 0 4px rgba(59,224,124,.25)}
+.aphero h1{font-size:clamp(42px,7vw,72px);line-height:1;letter-spacing:-1.5px;margin:0 0 16px}
+.aphero h1 em{font-style:normal;background:linear-gradient(90deg,#ffc94d,#ff7a4d 55%,#ff4f7b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.aplead{font-size:18px;line-height:1.55;color:#d3d9f7;max-width:56ch}
+.aphero .btn.big{font-size:18px;padding:15px 26px;border-radius:16px;box-shadow:0 12px 26px -10px rgba(210,49,90,.8)}
+.aphero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.aphero .note{color:#c9cff5}
+.apur{font-family:'Noto Nastaliq Urdu',serif;font-size:22px;line-height:2;color:#ffd9b8;margin-top:10px}
+.apphone{position:relative;justify-self:center;width:min(300px,78vw)}
+.apframe{border-radius:44px;padding:11px;background:linear-gradient(145deg,#3a4370,#12173a);box-shadow:0 40px 80px -20px rgba(0,0,0,.7),0 0 0 2px rgba(255,255,255,.12),0 0 110px rgba(255,111,77,.35);transform:rotate(4deg)}
+.apframe img{display:block;width:100%;height:auto;border-radius:34px}
+.apicon{position:absolute;z-index:2;left:-34px;top:40px;width:84px;height:84px;border-radius:22px;box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 0 3px rgba(255,255,255,.2);transform:rotate(-8deg);animation:apfloat 4s ease-in-out infinite}
+@keyframes apfloat{50%{transform:rotate(-8deg) translateY(-10px)}}
+.apben{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:16px}
+.apb{background:#fff;border:1px solid #e6e9f2;border-radius:20px;padding:20px;box-shadow:0 10px 24px -18px rgba(20,26,62,.5)}
+.apb i{font-style:normal;display:grid;place-items:center;width:52px;height:52px;border-radius:16px;font-size:27px;margin-bottom:12px;background:linear-gradient(140deg,var(--a),var(--b));box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 16px -8px var(--b)}
+.apb b{display:block;font-size:18px;margin-bottom:6px}
+.apb span{color:#4a5275;line-height:1.5}
+.apsteps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:16px 0 0;padding:0}
+.apsteps li{counter-increment:s;position:relative;background:#fff;border-radius:20px;padding:56px 18px 18px;border:1px solid #e6e9f2}
+.apsteps li::before{content:counter(s);position:absolute;left:18px;top:14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,#ff6f4d,#d2315a)}
+.apsteps b{display:block;font-size:17px;margin-bottom:4px}.apsteps span{color:#4a5275}
+.apposters{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
+.apposters a{display:block;width:min(240px,44vw);text-decoration:none;color:inherit;font-weight:600;font-size:14px}
+.apposters img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 14px 28px -16px rgba(20,26,62,.7);margin-bottom:8px}
+#share .btn.wa{font-weight:700}
+.prose details{border:1px solid #e6e9f2;border-radius:14px;padding:12px 16px;margin:10px 0;background:#fff}
+.prose details summary{font-weight:700;cursor:pointer}
+@media(max-width:760px){.aphero .wrap{grid-template-columns:1fr;gap:26px}.apphone{order:2}.apicon{left:-18px;width:70px;height:70px}}
+[hidden]{display:none!important}
+.aphero .wrap{padding-left:max(5vw,18px);padding-right:max(5vw,18px)}
+.aphero .apt{min-width:0}
