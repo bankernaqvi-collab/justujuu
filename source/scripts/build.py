@@ -269,7 +269,8 @@ for _ps in PAST:
     if not _labs: print(f'WARNING: past-paper subject without labels: {_ps["name"]}'); continue
     _slug = slugify(_ps['name'])
     _t = {'name': f'Past PPSC papers: {_ps["name"]}', 'slug': 'past-' + _slug, 'path': f'past-papers/{_slug}.html', 'npath': '', 'note': None, 'labels': _labs,
-          'qs': [{'q': f'{q["q"]} [{q["src"]}]', 'o': q['o'], 'a': q['a']} for q in _ps['qs']]}
+          'qs': [dict({'q': f'{q["q"]} [{q["src"]}]', 'o': q['o'], 'a': q['a']}, **{k: q[k] for k in ('ex', 'ref', 'lv') if q.get(k)})
+                 for q in _ps['qs']]}
     TOPIC[(PAST_SUBJ, _ps['name'])] = ({'name': PAST_SUBJ}, _t)
     for l in _labs: LBL[l].append((PAST_SUBJ, _ps['name']))
 TOTAL = sum(s['count'] for s in data)
