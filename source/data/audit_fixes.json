@@ -586,6 +586,19 @@
    "a": 0,
    "ex": "BRICS is formed from the initials of its first five members: Brazil, Russia, India and China (BRIC, first summit 2009), joined by South Africa in 2010. It has since expanded (Egypt, Ethiopia, Iran and the UAE in 2024, Indonesia in 2025) but kept the name. It has no permanent secretariat.",
    "ref": "BRICS official information (brics.br / brics-russia2024.ru), checked Dec 2026"
+  },
+  {
+   "match": "The WTO has how many members (after Comoros and Afghanistan joined in 2024)?",
+   "q": "The WTO has how many members (after Comoros and Timor-Leste joined in 2024)?",
+   "o": [
+    "160",
+    "164",
+    "166",
+    "170"
+   ],
+   "a": 2,
+   "ex": "The WTO has 166 members. Ministers approved the accessions of Comoros and Timor-Leste at the 13th Ministerial Conference (Abu Dhabi, February 2024), and both became members in August 2024. Afghanistan had joined earlier, in July 2016.",
+   "ref": "WTO, Members and Observers (wto.org)"
   }
  ],
  "drop": [],
