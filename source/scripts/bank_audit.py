@@ -480,5 +480,7 @@ def run(data, past):
             grammar(q)
             x = PX.get(f"{q.get('src', '')}|{q['q']}")
             if x and not q.get('ex'): q['ex'] = x; STAT['explanations: written for past-paper questions'] += 1
+            r_ = RX.get(f"{q['q']}|{q['o'][q['a']]}")
+            if r_: q['ex'] = r_; STAT['explanations: fuller (rich) for past-paper questions'] += 1
             explain(q); reference(q); level(q, s.get('name', ''))
     return STAT
