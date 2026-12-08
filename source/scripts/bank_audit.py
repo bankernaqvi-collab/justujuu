@@ -97,7 +97,7 @@ _PAST_RX = '|'.join(sorted(map(re.escape, PAST), key=len, reverse=True))
 
 DESC_TOPIC = {   # "Which description correctly matches X?" by topic: (stem, article rule)
     'World Geography: Mountains and Peaks': 'loc', 'World Geography: Rivers and Waterfalls': 'river',
-    'World Geography: Oceans, Seas and Gulfs': 'the', 'World Geography: Deserts and Plateaus': 'the',
+    'World Geography: Oceans, Seas and Gulfs': 'the', 'World Geography: Deserts and Plateaus': 'desert',
     'World Geography: Lakes and Glaciers': 'lake', 'World Geography: Straits, Canals and Channels': 'the',
     'World Geography: Islands and Peninsulas': 'pen', 'Geography of Pakistan': 'pak', 'Countries and Capitals': 'cap',
     'Solar System and Astronomy': 'sky', 'Climate, Atmosphere and Winds': 'term', 'Earth, Earthquakes and Volcanoes': 'term'}
@@ -143,6 +143,8 @@ def _desc(x, kind):
         n = x if x.endswith('Falls') else 'the ' + x if x.endswith('River') else f'the {x} River'
     elif kind == 'the':
         n = 'the ' + x
+    elif kind == 'desert':
+        n = 'the ' + (x if re.search(r'(Desert|Plateau|Highlands|Altiplano|Central)$', x) else x + ' Desert')
     elif kind == 'lake':
         n = x if x.startswith(('Lake ', 'Issyk')) else 'the ' + x
     elif kind == 'pen':
@@ -446,6 +448,7 @@ def run(data, past):
                 if not isinstance(q, dict): continue
                 a_ = q['o'][q['a']]
                 x = BX.get(f"{q['q']}|{a_}") or BX.get(f"{q.pop('_orig', None)}|{a_}")
+                q0_ = q['q']
                 polish(q, t['name'])
                 w_ = QF.get((q['q'], str(a_)))
                 if w_ and [x for i, x in enumerate(q['o']) if i != q['a']] != w_:
@@ -453,7 +456,7 @@ def run(data, past):
                     STAT['better wrong options (matched after polish)'] += 1
                 x = x or BX.get(f"{q['q']}|{a_}")              # keys may use the polished text too
                 if x and not q.get('ex'): q['ex'] = x; STAT['explanations: written for bank questions'] += 1
-                r_ = RX.get(f"{q['q']}|{a_}")
+                r_ = RX.get(f"{q['q']}|{a_}") or RX.get(f"{q0_}|{a_}")
                 if r_: q['ex'] = r_; STAT['explanations: fuller explanation'] += 1
                 explain(q); reference(q); level(q, s['name'])
         # a polished stem can repeat another question in the subject word for word: keep the copy in the
