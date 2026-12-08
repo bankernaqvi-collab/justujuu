@@ -372,7 +372,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 </head>
 <body data-root="{root}">
 {appbar}<header class="top"><div class="wrap">
-<a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='{root}start.html'" aria-label="Back">‹</button><a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
 <nav class="nav" aria-label="Main">{navs}</nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel">{navs}</div></details><a class="revlink srchlink" href="{root}search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
 </div></header>
 <main>
@@ -384,6 +384,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>More subjects</h3>{foot_subj2}</div>
 <div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}pms-mental-ability.html">PMS Paper II: Mental Ability</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}app.html">Get the app</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="{root}start.html"><i>🏠</i>Home</a><a href="{root}mcqs.html"><i>📚</i>MCQs</a><a href="{root}exams.html"><i>📝</i>Mocks</a><a href="{root}revision.html"><i>📌</i>Revise</a><a href="{root}search.html"><i>🔍</i>Search</a></nav>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>
 <script src="{root}assets/revise.js"></script>{eng_js}
@@ -2162,7 +2163,7 @@ window.FIREBASE_CONFIG = {
 # The service worker (public/sw.js, from assets/sw.template.js) keeps every page a student opens, plus the PMS GK
 # pack they choose to save, so practice works without internet. A Google Play version (Trusted Web Activity) wraps this app.
 if os.path.isdir(os.path.join(SRC, 'icons')): shutil.copytree(os.path.join(SRC, 'icons'), os.path.join(PUB, 'assets', 'icons'), dirs_exist_ok=True)
-APP_START = 'pms-gk.html'          # owner: the app opens on the PMS GK page while the PMS exam is pending
+APP_START = 'start.html'           # owner (8 Dec): the app opens on an icons-only home screen; PMS GK is its first, biggest icon
 _ic = lambda: [{'src': '/assets/icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}]
 open(os.path.join(PUB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps({
   'id': '/', 'name': 'Justujuu: PMS, CSS and PPSC MCQs', 'short_name': 'Justujuu',
@@ -2178,12 +2179,46 @@ open(os.path.join(PUB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(jso
                 {'name': 'Justujuu home', 'short_name': 'Home', 'url': '/index.html?source=app', 'icons': _ic()}],
 }, ensure_ascii=False, indent=1))
 _now = _dt.datetime.now()
-PRECACHE = ['/', '/index.html', '/' + APP_START, '/revision.html', '/offline.html', '/app.html',
+PRECACHE = ['/', '/index.html', '/' + APP_START, '/pms-gk.html', '/revision.html', '/offline.html', '/app.html',
             '/assets/style.css', '/assets/app.js', '/assets/revise.js', '/assets/firebase-config.js', '/assets/favicon.svg',
             '/assets/icons/icon-192.png', '/manifest.webmanifest']
 for _m in {_now.strftime('%Y-%m'), (_now + _dt.timedelta(days=31)).strftime('%Y-%m')}:
     if os.path.exists(os.path.join(PUB, 'data', 'daily', f'{_m}.json')): PRECACHE.append(f'/data/daily/{_m}.json')
 
+# App home screen (owner, 8 Dec 2026: "must look like an app; on the app's home page only catchy icons").
+def _ico(href, emoji, label, col, ext=False):
+    t = ' target="_blank" rel="noopener"' if ext else ''
+    return f'<a class="aico" href="{href}"{t}><i style="background:{col}">{emoji}</i><span>{label}</span></a>'
+START_BODY = f"""<div class="ahome"><div class="atop"><a class="abrand" href="start.html">{LOGO}<b>Justujuu</b><small lang="ur">جستجو</small></a><a class="alog" id="authLink2" href="login.html">👤</a></div>
+<a class="ahero" href="pms-gk.html"><span class="ahk">PMS GK paper · <span data-countdown="2027-01-10">10 January</span></span><b>🎯 PMS GK</b><span>5-week plan, notes, MCQs and mocks</span></a>
+<div class="agrid">
+{_ico('revision.html', '🔥', 'Daily challenge', 'linear-gradient(135deg,#ff7a45,#d23f5a)')}
+{_ico('exams/ppsc-pms-general-knowledge.html', '📝', 'GK mock test', 'linear-gradient(135deg,#d23f5a,#8e1f3a)')}
+{_ico('mcqs.html', '📚', 'All MCQs', 'linear-gradient(135deg,#3f7cff,#2748b8)')}
+{_ico('notes.html', '📖', 'Study notes', 'linear-gradient(135deg,#19b58f,#0f6b5c)')}
+{_ico('past-papers.html', '🗂️', 'Past papers', 'linear-gradient(135deg,#f5b93a,#c97a10)')}
+{_ico('exams.html', '⏱️', 'Mock tests', 'linear-gradient(135deg,#9b5cf6,#5b2fb5)')}
+{_ico('mcqs/current-affairs.html', '📰', 'Current affairs', 'linear-gradient(135deg,#00a8c6,#0a6f8a)')}
+{_ico('international-events.html', '🌍', 'World events', 'linear-gradient(135deg,#2fbf71,#147a45)')}
+{_ico('pms-mental-ability.html', '🧠', 'Mental ability', 'linear-gradient(135deg,#ff6fa3,#c2306b)')}
+{_ico('css-written.html', '🏛️', 'CSS 2027', 'linear-gradient(135deg,#12907a,#0b5a4c)')}
+{_ico('english.html', '✍️', 'CSS English', 'linear-gradient(135deg,#5c7cfa,#364fc7)')}
+{_ico('law-gat.html', '⚖️', 'LAW-GAT', 'linear-gradient(135deg,#b0475a,#7a2e3b)')}
+{_ico('lat.html', '🎓', 'LAT', 'linear-gradient(135deg,#e8873a,#a1491b)')}
+{_ico('hat.html', '🧩', 'HAT', 'linear-gradient(135deg,#7b61ff,#4a35c0)')}
+{_ico('supreme-court.html', '👨‍⚖️', 'Supreme Court', 'linear-gradient(135deg,#a08a2c,#5a4a12)')}
+{_ico('skills.html', '🎯', 'By skill', 'linear-gradient(135deg,#20c9c9,#0d8080)')}
+{_ico('search.html', '🔍', 'Search', 'linear-gradient(135deg,#6b7896,#3b4664)')}
+{_ico('pms-gk.html#offline', '📥', 'Offline pack', 'linear-gradient(135deg,#3ac27a,#1c7d49)')}
+{_ico('account.html', '📊', 'My results', 'linear-gradient(135deg,#ff9f43,#d9601a)')}
+{_ico(WA, '💬', 'WhatsApp', 'linear-gradient(135deg,#25d366,#128c4a)', True)}
+{_ico(YT, '▶️', 'YouTube', 'linear-gradient(135deg,#ff4d4d,#b80f0f)', True)}
+{_ico('feedback.html', '💌', 'Feedback', 'linear-gradient(135deg,#f06595,#a61e4d)')}
+{_ico('typing-test.html', '⌨️', 'Typing test', 'linear-gradient(135deg,#748ffc,#3b5bdb)')}
+{_ico('app.html', '📲', 'Install app', 'linear-gradient(135deg,#0f6b5c,#073b33)')}
+</div></div>"""
+write('start.html', page('start.html', 'Justujuu app: PMS, CSS and PPSC preparation | Justujuu', 'The Justujuu app home screen: PMS GK, daily challenge, MCQs, notes, mock tests, past papers and more.',
+      START_BODY, 'home', head_extra='<style>header.top,footer.band,.appbar,.fbfloat{display:none!important}body{background:#141a3e}</style>'))
 write('app.html', page('app.html', 'Get the Justujuu app: install on your phone, practise offline | Justujuu',
   'Install Justujuu on your Android phone or iPhone for free. Open PMS GK, MCQs and mock tests from your home screen and practise without internet.',
   '''<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › Get the app</p>

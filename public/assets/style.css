@@ -504,3 +504,30 @@ body.standalone .fbfloat{bottom:12px}
 .appbar .ax{flex:none;background:none;border:0;color:#fff;font-size:18px;cursor:pointer;opacity:.8;padding:4px}
 .noappbar .appbar,body.standalone .appbar{display:none}
 @media(max-width:480px){.appbar p span{display:none}.appbar p b{font-size:14px}.appbar img{width:34px;height:34px}.appbar .abtn{padding:8px 12px}}
+/* App home screen (start.html): icons only */
+.ahome{max-width:560px;margin:0 auto;padding:14px 16px 28px;color:#fff;min-height:100vh;background:radial-gradient(120% 60% at 50% 0,#27306b 0,#141a3e 70%)}
+.atop{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.abrand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:22px}
+.abrand small{font-family:'Noto Nastaliq Urdu',serif;font-size:15px;opacity:.8}
+.alog{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;text-decoration:none;font-size:18px}
+.ahero{display:block;text-decoration:none;color:#fff;border-radius:22px;padding:18px 20px;margin-bottom:20px;background:linear-gradient(135deg,#f5c542,#ff7a45 45%,#d23f5a);box-shadow:0 10px 24px rgba(210,63,90,.35)}
+.ahero b{display:block;font-size:30px;line-height:1.15;margin:6px 0 2px}
+.ahero .ahk{display:inline-block;background:rgba(20,26,62,.85);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+.agrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 8px}
+.aico{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;color:#fff;font-size:12.5px;font-weight:600;text-align:center;line-height:1.2}
+.aico i{font-style:normal;width:62px;height:62px;border-radius:19px;display:grid;place-items:center;font-size:30px;box-shadow:0 6px 14px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .12s}
+.aico:active i{transform:scale(.9)}
+@media(max-width:340px){.agrid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:520px){.aico i{width:72px;height:72px;font-size:34px}.aico{font-size:14px}}
+/* Inside the installed app: app-style chrome (bottom tab bar, back button, no website menu or footer) */
+.tabbar,.appback{display:none}
+@media(display-mode:standalone){
+ .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#141a3e;border-top:1px solid rgba(255,255,255,.14);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+ .tabbar a{flex:1;text-align:center;color:#c9cfe8;text-decoration:none;font-size:11.5px;font-weight:600}
+ .tabbar a i{display:block;font-style:normal;font-size:21px;line-height:1.2}
+ .tabbar a.on{color:#fff}.tabbar a.on i{transform:scale(1.15)}
+ body{padding-bottom:64px}
+ header.top .nav,header.top .navmore,header.top .revlink,footer.band,.fbfloat,.appbar{display:none!important}
+ header.top{position:sticky;top:0;z-index:50}
+ .appback{display:block;background:none;border:0;color:#fff;font-size:30px;line-height:1;padding:0 10px 4px 0;cursor:pointer}
+}

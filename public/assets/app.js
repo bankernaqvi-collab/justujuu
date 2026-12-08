@@ -592,3 +592,18 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
     if (t) document.querySelectorAll('[data-offline-status]').forEach(n => { n.textContent = '✓ Saved on this phone on ' + new Date(+t).toLocaleDateString() + '. Tap again to refresh it.'; });
   } catch (e) {}
 })();
+
+// Inside the installed app: the logo goes to the icon home screen, and the bottom tab for this page is lit.
+(function () {
+  const root = document.body.dataset.root || '';
+  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) {
+    const b = document.querySelector('header.top .brand'); if (b) b.href = root + 'start.html';
+  }
+  const here = location.pathname.replace(/\/$/, '/start.html');
+  document.querySelectorAll('.tabbar a').forEach(a => {
+    const p = new URL(a.href).pathname, dir = p.replace('.html', '/');
+    if (here === p || here.startsWith(dir) || (p.endsWith('/exams.html') && here.includes('/exams/'))) a.classList.add('on');
+  });
+  const l2 = document.getElementById('authLink2'), l1 = document.getElementById('authLink');
+  if (l2 && l1) setTimeout(() => { l2.href = l1.href; }, 600);
+})();

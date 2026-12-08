@@ -3,7 +3,7 @@
  "name": "Justujuu: PMS, CSS and PPSC MCQs",
  "short_name": "Justujuu",
  "description": "Free MCQs, notes and mock tests for PMS, CSS, PPSC and other exams in Pakistan. Works offline.",
- "start_url": "/pms-gk.html?source=app",
+ "start_url": "/start.html?source=app",
  "scope": "/",
  "display": "standalone",
  "orientation": "portrait",
