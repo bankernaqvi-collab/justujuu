@@ -491,4 +491,21 @@ def run(data, past):
             r_ = RX.get(f"{q['q']}|{q['o'][q['a']]}")
             if r_: q['ex'] = r_; STAT['explanations: fuller (rich) for past-paper questions'] += 1
             explain(q); reference(q); level(q, s.get('name', ''))
+    # Sources for current-affairs questions (site review, Dec 2026): source/data/sources.json is a list of
+    # {"topic": ..., "match": regex on the question, "ref": "Publication, date (checked ...)"}; the first match gives the question its reference.
+    sp = os.path.join(HERE, '..', 'data', 'sources.json')
+    if os.path.exists(sp):
+        SRC = [(x['topic'], re.compile(x['match'], re.I), x['ref']) for x in json.load(open(sp, encoding='utf-8'))]
+        hit = set()
+        for s in data:
+            for t in s['topics']:
+                rules = [(i, r, ref) for i, (tn, r, ref) in enumerate(SRC) if tn == t['name']]
+                if not rules: continue
+                for q in t['qs']:
+                    if not isinstance(q, dict) or q.get('ref'): continue
+                    for i, r, ref in rules:
+                        if r.search(q['q']) or r.search(str(q['o'][q['a']])):
+                            q['ref'] = ref; hit.add(i); STAT['references: news source added'] += 1; break
+        for i, (tn, r, ref) in enumerate(SRC):
+            if i not in hit: print('AUDIT WARNING: source rule matched nothing:', tn, '|', r.pattern)
     return STAT
