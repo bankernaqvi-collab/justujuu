@@ -1,0 +1,85 @@
+{
+ "id": "/",
+ "name": "Justujuu: PMS, CSS and PPSC MCQs",
+ "short_name": "Justujuu",
+ "description": "Free MCQs, notes and mock tests for PMS, CSS, PPSC and other exams in Pakistan. Works offline.",
+ "start_url": "/pms-gk.html?source=app",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#141a3e",
+ "theme_color": "#141a3e",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "/assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Daily challenge and revision",
+   "short_name": "Revise",
+   "url": "/revision.html?source=app",
+   "icons": [
+    {
+     "src": "/assets/icons/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "PMS GK mock test",
+   "short_name": "GK mock",
+   "url": "/exams/ppsc-pms-general-knowledge.html?source=app",
+   "icons": [
+    {
+     "src": "/assets/icons/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Search MCQs",
+   "short_name": "Search",
+   "url": "/search.html?source=app",
+   "icons": [
+    {
+     "src": "/assets/icons/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Justujuu home",
+   "short_name": "Home",
+   "url": "/index.html?source=app",
+   "icons": [
+    {
+     "src": "/assets/icons/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}

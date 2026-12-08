@@ -355,6 +355,9 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#141a3e">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="{root}manifest.webmanifest">
+<link rel="apple-touch-icon" href="{root}assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{fonts}">
 {ur_font}
@@ -373,7 +376,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="{WA}" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
 <div><h3>Subjects</h3>{foot_subj}</div>
 <div><h3>More subjects</h3>{foot_subj2}</div>
-<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}pms-mental-ability.html">PMS Paper II: Mental Ability</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}pms-mental-ability.html">PMS Paper II: Mental Ability</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}app.html">Get the app</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <script src="{root}assets/firebase-config.js"></script>
 <script src="{root}assets/app.js"></script>
@@ -885,6 +888,7 @@ home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="ki
 <a class="tile t-law" href="law-gat.html"><b>LAW-GAT and LAT</b><span>Law tests by HEC: notes, MCQs and mocks</span></a>
 <a class="tile t-sc" href="supreme-court.html"><b>Supreme Court jobs</b><span>Notes and a mock test for every post</span></a>
 <a class="tile t-hat" href="hat.html"><b>HEC HAT</b><span>Verbal, analytical and quantitative reasoning</span></a>
+<a class="tile t-app" href="app.html"><b>📲 Get the Justujuu app</b><span>Install on your phone · practise offline</span></a>
 <a class="tile t-all" href="exams.html"><b>All exams and jobs ›</b><span>PPSC, FPSC, NTS, ETC and more</span></a>
 </div></div></section>
 <section class="band soft"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
@@ -1947,6 +1951,8 @@ gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <div><b>Exam-style mocks</b><span>100 MCQs like the real paper, with a section-wise analysis that shows where to revise.</span></div>
 <div><b>Completely free</b><span>No fees, no sign-up needed to practise; works on your phone.</span></div></div></div></section>
 <section class="band soft" id="plan"><div class="wrap"><h2>Your 5-week plan to 10 January</h2><p class="note">Every day: read the notes for one or two topics (about an hour), then do their MCQs, then a 25-question topic test. Every Sunday: one full 100-MCQ GK mock.</p>{gk_rows}</div></section>
+<section class="band soft" id="offline"><div class="wrap"><h2>Practise without internet</h2><p>Save this page, the GK mock and every topic linked above on your phone (about {{PACKMB}} MB). Then practise on the bus or when the signal drops. Saved pages refresh themselves the next time you are online.</p>
+<div class="btns"><button type="button" class="btn red" data-offline-pack="main">Save PMS GK for offline</button><a class="btn ghost" href="app.html">Install the Justujuu app</a></div><p class="note" data-offline-status></p></div></section>
 <section class="band"><div class="wrap prose"><h2>On the day</h2><ul><li>The paper is 100 MCQs. PPSC marks wrong answers negatively (see the advertisement): answer when you can rule out at least two options, and leave blind guesses.</li>
 <li>Go through the paper once answering what you know, then return to the rest.</li><li>Check the date, centre and roll number slip on the <a href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener">PPSC website</a>: the date is tentative.</li></ul></div></section>
 {wa_band("Follow the Justujuu WhatsApp channel for PMS updates, the roll number slip notice and daily GK practice.")}
@@ -2145,6 +2151,71 @@ window.FIREBASE_CONFIG = {
   appId: ""
 };
 ''')
+# ---------- Installable app (PWA): icons, manifest, service worker, app.html, offline.html ----------
+# The same site installs on a phone as an app (Android: "Install"; iPhone: Share > Add to Home Screen).
+# The service worker (public/sw.js, from assets/sw.template.js) keeps every page a student opens, plus the PMS GK
+# pack they choose to save, so practice works without internet. A Google Play version (Trusted Web Activity) wraps this app.
+if os.path.isdir(os.path.join(SRC, 'icons')): shutil.copytree(os.path.join(SRC, 'icons'), os.path.join(PUB, 'assets', 'icons'), dirs_exist_ok=True)
+APP_START = 'pms-gk.html'          # owner: the app opens on the PMS GK page while the PMS exam is pending
+_ic = lambda: [{'src': '/assets/icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}]
+open(os.path.join(PUB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps({
+  'id': '/', 'name': 'Justujuu: PMS, CSS and PPSC MCQs', 'short_name': 'Justujuu',
+  'description': 'Free MCQs, notes and mock tests for PMS, CSS, PPSC and other exams in Pakistan. Works offline.',
+  'start_url': '/' + APP_START + '?source=app', 'scope': '/', 'display': 'standalone', 'orientation': 'portrait',
+  'background_color': '#141a3e', 'theme_color': '#141a3e', 'lang': 'en', 'dir': 'ltr', 'categories': ['education'],
+  'icons': [{'src': '/assets/icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
+            {'src': '/assets/icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png'},
+            {'src': '/assets/icons/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}],
+  'shortcuts': [{'name': 'Daily challenge and revision', 'short_name': 'Revise', 'url': '/revision.html?source=app', 'icons': _ic()},
+                {'name': 'PMS GK mock test', 'short_name': 'GK mock', 'url': '/exams/ppsc-pms-general-knowledge.html?source=app', 'icons': _ic()},
+                {'name': 'Search MCQs', 'short_name': 'Search', 'url': '/search.html?source=app', 'icons': _ic()},
+                {'name': 'Justujuu home', 'short_name': 'Home', 'url': '/index.html?source=app', 'icons': _ic()}],
+}, ensure_ascii=False, indent=1))
+_now = _dt.datetime.now()
+PRECACHE = ['/', '/index.html', '/' + APP_START, '/revision.html', '/offline.html', '/app.html',
+            '/assets/style.css', '/assets/app.js', '/assets/revise.js', '/assets/firebase-config.js', '/assets/favicon.svg',
+            '/assets/icons/icon-192.png', '/manifest.webmanifest']
+for _m in {_now.strftime('%Y-%m'), (_now + _dt.timedelta(days=31)).strftime('%Y-%m')}:
+    if os.path.exists(os.path.join(PUB, 'data', 'daily', f'{_m}.json')): PRECACHE.append(f'/data/daily/{_m}.json')
+
+write('app.html', page('app.html', 'Get the Justujuu app: install on your phone, practise offline | Justujuu',
+  'Install Justujuu on your Android phone or iPhone for free. Open PMS GK, MCQs and mock tests from your home screen and practise without internet.',
+  '''<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › Get the app</p>
+<h1>📲 The Justujuu app</h1><p>Justujuu installs on your phone like an app, free. It opens full screen on the PMS GK page, keeps the pages you study for offline use and takes very little space.</p>
+<div class="btns"><button type="button" class="btn red" data-install hidden>Install Justujuu</button><a class="btn ghost" href="pms-gk.html#offline">Save PMS GK for offline</a></div>
+<p class="note" data-install-note></p></div></section>
+<section class="band"><div class="wrap"><h2>How to install</h2><div class="appsteps">
+<div><b>Android (Chrome)</b><ol><li>Open justujuu.org in Chrome.</li><li>Tap <b>Install Justujuu</b> above, or Chrome's menu ⋮ › <b>Install app</b> (or <b>Add to Home screen</b>).</li><li>The Justujuu icon appears with your other apps.</li></ol></div>
+<div><b>iPhone and iPad (Safari)</b><ol><li>Open justujuu.org in Safari.</li><li>Tap the Share button (the square with an arrow).</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol></div>
+<div><b>Computer (Chrome or Edge)</b><ol><li>Open justujuu.org.</li><li>Click the install icon at the right end of the address bar.</li><li>Justujuu opens in its own window.</li></ol></div></div></div></section>
+<section class="band soft"><div class="wrap prose"><h2>What works without internet</h2><ul>
+<li>Every page you have opened once: topics, notes, mock tests and past papers, with answers checked as usual.</li>
+<li>The whole PMS GK pack, after you tap <a href="pms-gk.html#offline">Save PMS GK for offline</a>.</li>
+<li>Your saved questions, mistakes list and daily challenge streak (they stay on your phone).</li></ul>
+<p>Needs internet: logging in, the Essay examiner, and the WhatsApp and YouTube links. When you are back online, saved pages update themselves.</p>
+<h2>Coming next</h2><p>Justujuu on Google Play, and a daily reminder for the daily challenge and revision.</p></div></section>
+''' + yt_band(True), 'home'))
+write('offline.html', page('offline.html', 'You are offline | Justujuu', 'This page is not saved on your phone yet.',
+  '''<section class="band pagehead"><div class="wrap"><h1>You are offline</h1><p>This page has not been saved on your phone yet. Open it once when you have internet and it will work offline after that.</p>
+<div class="btns"><a class="btn red" href="/pms-gk.html">PMS GK page</a><a class="btn ghost" href="/revision.html">My revision</a></div></div></section>
+<section class="band"><div class="wrap"><h2>Saved on this phone</h2><div class="offlist" id="offlist"><p class="note">Checking…</p></div></div></section>
+<script>(async()=>{const box=document.getElementById('offlist');try{const c=await caches.open('jj-run');const seen=new Set();const items=(await c.keys()).map(r=>new URL(r.url)).filter(u=>u.origin===location.origin&&/(\\.html|\\/)$/.test(u.pathname)&&!/offline|login|account/.test(u.pathname)&&!seen.has(u.pathname)&&seen.add(u.pathname)).map(u=>{const n=decodeURIComponent(u.pathname.split('/').filter(Boolean).pop()||'home').replace('.html','').replace(/-/g,' ');return '<a href="'+u.pathname+'">'+n.charAt(0).toUpperCase()+n.slice(1)+'</a>'});box.innerHTML=items.length?items.join(''):'<p class="note">Nothing saved yet.</p>'}catch(e){box.innerHTML='<p class="note">Saved pages are not available in this browser.</p>'}})();</script>''', 'home'))
+
+def _pack_mb():   # size of the PMS GK offline pack, shown on its button
+    h = open(os.path.join(PUB, 'pms-gk.html'), encoding='utf-8').read(); main = h.split('<main>')[1].split('</main>')[0]
+    tot = len(h.encode())
+    for l in set(re.findall(r'href="([^"#?]+)"', main)):
+        f = os.path.normpath(os.path.join(PUB, l))
+        if l.startswith('http') or not (os.path.isfile(f) and f.endswith('.html')): continue
+        tot += os.path.getsize(f)
+        for d in re.findall(r'data-src="([^"]+)"', open(f, encoding='utf-8').read()):
+            df = os.path.normpath(os.path.join(os.path.dirname(f), d))
+            if os.path.isfile(df): tot += os.path.getsize(df)
+    return max(1, round(tot / 1e6))
+_gk = os.path.join(PUB, 'pms-gk.html'); _gkh = open(_gk, encoding='utf-8').read().replace('{PACKMB}', str(_pack_mb())); open(_gk, 'w', encoding='utf-8').write(_gkh)
+open(os.path.join(PUB, 'sw.js'), 'w', encoding='utf-8').write(open(os.path.join(SRC, 'sw.template.js'), encoding='utf-8').read()
+     .replace('__VERSION__', _now.strftime('%Y%m%d%H%M%S')).replace('__PRECACHE__', json.dumps(PRECACHE)))
+
 open(os.path.join(PUB, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /login\nSitemap: {DOMAIN}/sitemap.xml\n')
 open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     ''.join(f'<url><loc>{u}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for u in urls) + '</urlset>\n')

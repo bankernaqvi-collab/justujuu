@@ -531,3 +531,58 @@ document.querySelectorAll('[data-countdown]').forEach(el => {
 // "More" menu in the header: close it when the visitor taps elsewhere or presses Escape.
 document.addEventListener('click', ev => { document.querySelectorAll('details.navmore[open]').forEach(d => { if (!d.contains(ev.target)) d.open = false; }); });
 document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.querySelectorAll('details.navmore[open]').forEach(d => { d.open = false; }); });
+
+// ---------- Installable app: service worker, install button, "save for offline" ----------
+(function () {
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (standalone) document.body.classList.add('standalone');
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+  }
+  // Install button (Android/desktop Chrome and Edge give us an install prompt; iPhone needs Share > Add to Home Screen).
+  let prompt = null;
+  const btns = () => document.querySelectorAll('[data-install]');
+  const note = t => document.querySelectorAll('[data-install-note]').forEach(n => { n.textContent = t; });
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  if (standalone) note('✓ You are using the installed Justujuu app.');
+  else if (ios) note('On iPhone: tap Share, then "Add to Home Screen".');
+  addEventListener('beforeinstallprompt', ev => {
+    ev.preventDefault(); prompt = ev;
+    btns().forEach(b => { b.hidden = false; });
+  });
+  document.addEventListener('click', async ev => {
+    const b = ev.target.closest('[data-install]'); if (!b || !prompt) return;
+    prompt.prompt(); const r = await prompt.userChoice; prompt = null;
+    btns().forEach(x => { x.hidden = true; });
+    if (r && r.outcome === 'accepted') note('✓ Installed. Find Justujuu with your other apps.');
+  });
+  addEventListener('appinstalled', () => { btns().forEach(x => { x.hidden = true; }); note('✓ Installed. Find Justujuu with your other apps.'); });
+
+  // "Save for offline": saves this page and every page linked in the chosen area (with the test data they load).
+  document.addEventListener('click', async ev => {
+    const b = ev.target.closest('[data-offline-pack]'); if (!b) return;
+    const out = b.closest('section').querySelector('[data-offline-status]') || b;
+    const say = t => { out.textContent = t; };
+    if (!('serviceWorker' in navigator) || !('caches' in window)) return say('This browser cannot save pages for offline use. Try Chrome.');
+    if (!navigator.onLine) return say('You are offline. Connect to the internet to save the pack.');
+    const reg = await navigator.serviceWorker.ready.catch(() => null);
+    if (!reg || !reg.active) return say('Getting ready… please tap again in a few seconds.');
+    const area = document.querySelector(b.dataset.offlinePack) || document.body;
+    const urls = [location.href.split('#')[0].split('?')[0]];
+    area.querySelectorAll('a[href]').forEach(a => {
+      const u = new URL(a.getAttribute('href'), location.href);
+      if (u.origin === location.origin && /\.html$/.test(u.pathname) && !/login|account|feedback/.test(u.pathname)) urls.push(u.origin + u.pathname);
+    });
+    b.disabled = true; say('Saving… 0%');
+    const ch = new MessageChannel();
+    ch.port1.onmessage = m => {
+      const d = m.data; say(d.end ? (d.failed ? `Saved, except ${d.failed} item(s); tap again on a better connection.` : '✓ Saved on this phone. It now works without internet.') : `Saving… ${Math.round(100 * d.done / d.total)}%`);
+      if (d.end) { b.disabled = false; try { localStorage.setItem('jj_offline_' + location.pathname, Date.now()); } catch (e) {} }
+    };
+    reg.active.postMessage({ type: 'save', urls: [...new Set(urls)] }, [ch.port2]);
+  });
+  try {
+    const t = localStorage.getItem('jj_offline_' + location.pathname);
+    if (t) document.querySelectorAll('[data-offline-status]').forEach(n => { n.textContent = '✓ Saved on this phone on ' + new Date(+t).toLocaleDateString() + '. Tap again to refresh it.'; });
+  } catch (e) {}
+})();

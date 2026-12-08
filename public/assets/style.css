@@ -461,7 +461,7 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 .tile b{font-size:17px}.tile>span{font-size:14.5px;opacity:.9}
 .tile:hover{filter:brightness(1.12)}
 .t-css{background:#0f7d55}.t-eng{background:#2a3cb0}.t-world{background:#14506b}.t-past{background:#6b3fa0}
-.t-law{background:#7a2e3b}.t-sc{background:#5a4a12}.t-hat{background:#a1491b}.t-all{background:var(--deep)}
+.t-law{background:#7a2e3b}.t-sc{background:#5a4a12}.t-hat{background:#a1491b}.t-all{background:var(--deep)}.t-app{background:#0f6b5c}
 @media(max-width:720px){.revlink{margin-left:auto;padding:6px 4px}.revlink+.cta{margin-left:0}.top .wrap{gap:10px 12px}}
 @media(max-width:380px){.brand small{display:none}}
 /* ---------- question levels (bank audit) ---------- */
@@ -484,3 +484,11 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 @media(max-width:720px){.top .wrap{position:relative}.navmore{order:3;margin-left:0;margin-right:6px;position:static}.navmore summary{padding:8px 10px;font-size:14px}.top .nav{order:4;width:auto;flex:1 1 0;min-width:0}.navpanel{grid-template-columns:1fr 1fr;left:12px;right:12px;top:100%;width:auto}.top .srchlink{margin-left:auto}.top .cta{margin-left:6px}}
 @media(max-width:640px){.srchlink span{display:none}}
 @media(max-width:480px){.top .brand small{display:none}.top .revlink{padding:7px 6px;margin-left:2px}}
+/* App install and offline (app.html, PMS GK offline pack) */
+.appsteps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0}
+.appsteps>div{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:16px}
+.appsteps>div>b{display:block;margin-bottom:6px}
+.appsteps ol{margin:6px 0 0 18px;padding:0}
+[data-offline-status]{min-height:1.4em}
+.offlist a{display:block;padding:8px 0;border-bottom:1px solid #eee}
+body.standalone .fbfloat{bottom:12px}
