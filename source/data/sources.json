@@ -213,5 +213,950 @@
   "topic": "Pakistan Current Affairs 2026: Sports",
   "match": "Asian Games|Silver|Bronze|Aichi",
   "ref": "Business Recorder, 4 October 2026 (two silver, eight bronze); The News, 4 October 2026 (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ total\\ outlay\\ of\\ Pakistan's\\ federal\\ budget\\ for\\ FY2026\\-27\\ is\\ about:|The\\ FY2026\\-27\\ federal\\ budget\\ was\\ presented\\ on:|The\\ GDP\\ growth\\ target\\ for\\ FY2026\\-27\\ is:|Defence\\ spending\\ in\\ the\\ FY2026\\-27\\ budget\\ is\\ about:|The\\ FBR's\\ tax\\ collection\\ target\\ for\\ FY2026\\-27\\ is\\ about:|The\\ largest\\ expenditure\\ head\\ in\\ the\\ FY2026\\-27\\ budget\\ is:|The\\ inflation\\ target\\ set\\ for\\ FY2026\\-27\\ is\\ about:)$",
+  "ref": "Budget speech, 12 June 2026; Dawn and Business Recorder, 12–13 June 2026 (outlay Rs18.77tr, defence Rs3tr, FBR target Rs15.26tr, growth 4%, inflation 8.2%) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Bangladesh's\\ general\\ election\\ of\\ February\\ 2026\\ was\\ won\\ by\\ the:|Bangladesh's\\ Prime\\ Minister\\ sworn\\ in\\ on\\ 17\\ February\\ 2026\\ is:|Bangladesh's\\ general\\ election\\ of\\ February\\ 2026\\ was\\ held\\ alongside\\ a\\ referendum\\ on\\ the:)$",
+  "ref": "Al Jazeera and AP, 17 February 2026 (Tarique Rahman sworn in after the 12 February election and July Charter referendum) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Bangladesh's\\ former\\ PM\\ Sheikh\\ Hasina,\\ sentenced\\ to\\ death\\ in\\ absentia\\ in\\ 2025,\\ lives\\ in:|The\\ International\\ Crimes\\ Tribunal\\ of\\ Bangladesh\\ sentenced\\ Sheikh\\ Hasina\\ to\\ death\\ in:)$",
+  "ref": "Reuters and Dawn, 17 November 2025 (International Crimes Tribunal verdict in absentia; Hasina in India since August 2024)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ the\\ US\\ midterm\\ elections\\ of\\ 3\\ November\\ 2026:|The\\ US\\ Senate\\ Democratic\\ leader\\ after\\ the\\ 2026\\ midterms\\ is:)$",
+  "ref": "AP and NPR, 4 November 2026 (Democrats win both chambers; Schumer to return as majority leader) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Donald\\ Trump\\ was\\ sworn\\ in\\ as\\ the\\ 47th\\ US\\ President\\ on:)$",
+  "ref": "US National Archives / White House, inauguration of 20 January 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Islamabad\\ Memorandum\\ of\\ Understanding\\ \\(2026\\)\\ was\\ signed\\ by\\ Trump,\\ Pezeshkian\\ and:)$",
+  "ref": "Express Tribune and Dawn, 18–19 June 2026 (Islamabad MoU signed by Trump, Pezeshkian and, as mediator, Shehbaz Sharif) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pope\\ Francis\\ died\\ in:)$",
+  "ref": "Vatican News, 21 April 2025 (death of Pope Francis)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ first\\ Chief\\ of\\ Defence\\ Forces,\\ under\\ the\\ 27th\\ Amendment,\\ is:|Under\\ the\\ 27th\\ Amendment,\\ the\\ rank\\ of\\ Field\\ Marshal\\ is\\ held:|The\\ last\\ Chairman\\ Joint\\ Chiefs\\ of\\ Staff\\ Committee,\\ whose\\ post\\ ended\\ with\\ the\\ 27th\\ Amendment,\\ was:)$",
+  "ref": "27th Constitutional Amendment Act, November 2025 (Chief of Defence Forces; CJCSC post abolished); ISPR"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Chief\\ of\\ the\\ Air\\ Staff\\ during\\ the\\ May\\ 2025\\ conflict\\ with\\ India\\ was:)$",
+  "ref": "ISPR briefings, May 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ KSE\\-100\\ index\\ first\\ crossed\\ 140,000\\ points\\ in:)$",
+  "ref": "Dawn, Daily Times and Mettis Global, 18 July 2025 (KSE-100 crosses 140,000) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan\\ won\\ its\\ 2025–26\\ UN\\ Security\\ Council\\ seat\\ in\\ June\\ 2024\\ with\\ how\\ many\\ votes\\?)$",
+  "ref": "UN General Assembly vote, 6 June 2024 (UN News)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Imran\\ Khan\\ was\\ sentenced\\ in\\ January\\ 2025\\ in\\ the:|In\\ the\\ £190\\ million\\ case\\ verdict\\ of\\ January\\ 2025,\\ Bushra\\ Bibi\\ was\\ sentenced\\ to:)$",
+  "ref": "Dawn, 17 January 2025 (Al-Qadir Trust case verdict: Imran Khan 14 years, Bushra Bibi 7 years)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Imran\\ Khan\\ has\\ been\\ held\\ since\\ 2023\\ in:)$",
+  "ref": "Dawn reporting on Adiala Jail, Rawalpindi (2023–26)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:A\\ suicide\\ bombing\\ outside\\ the\\ district\\ courts\\ in\\ Islamabad\\ took\\ place\\ on:)$",
+  "ref": "Dawn, 12 November 2025 (Islamabad district courts bombing)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ cloudburst\\ that\\ killed\\ hundreds\\ in\\ Khyber\\ Pakhtunkhwa\\ in\\ August\\ 2025\\ hit\\ mainly:)$",
+  "ref": "NDMA and Dawn, August 2025 (Buner cloudburst)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Punjab's\\ floods\\ of\\ August–September\\ 2025\\ came\\ from\\ the\\ Ravi,\\ Sutlej\\ and:)$",
+  "ref": "NDMA and Punjab PDMA, August–September 2025 (Ravi, Sutlej and Chenab floods)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ first\\ country\\ to\\ formally\\ recognise\\ the\\ Taliban\\ government\\ \\(July\\ 2025\\)\\ is:)$",
+  "ref": "Reuters, 3 July 2025 (Russia recognises Taliban government)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ deadly\\ earthquake\\ of\\ 31\\ August\\ 2025\\ struck\\ eastern\\ Afghanistan\\ in:)$",
+  "ref": "Reuters and USGS, 1 September 2025 (Kunar earthquake)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ magnitude\\-7\\.7\\ earthquake\\ of\\ March\\ 2025\\ struck:)$",
+  "ref": "USGS, 28 March 2025 (M7.7 Myanmar earthquake)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Air\\ India\\ Boeing\\ 787\\ crash\\ of\\ June\\ 2025\\ took\\ place\\ at:)$",
+  "ref": "Reuters, 12 June 2025 (Air India flight AI171, Ahmedabad)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:South\\ Korea's\\ President\\ Yoon\\ Suk\\ Yeol\\ was\\ removed\\ from\\ office\\ in\\ April\\ 2025\\ after\\ declaring:)$",
+  "ref": "Constitutional Court of Korea ruling, 4 April 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Canada's\\ April\\ 2025\\ election\\ was\\ won\\ by\\ the\\ Liberals\\ under:)$",
+  "ref": "Elections Canada results, 28 April 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Australia's\\ May\\ 2025\\ election\\ returned\\ Prime\\ Minister:)$",
+  "ref": "Australian Electoral Commission results, 3 May 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Who\\ was\\ appointed\\ France's\\ Prime\\ Minister\\ in\\ September\\ 2025\\?)$",
+  "ref": "Élysée announcement, 9 September 2025 (Sébastien Lecornu)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Nepal's\\ Gen\\ Z\\ protests\\ of\\ September\\ 2025\\ were\\ triggered\\ by\\ a\\ ban\\ on:)$",
+  "ref": "Reuters, 8–9 September 2025 (Nepal social media ban protests)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Trump–Putin\\ summit\\ of\\ August\\ 2025\\ was\\ held\\ in:)$",
+  "ref": "Reuters, 15 August 2025 (Trump–Putin summit, Anchorage)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Armenia–Azerbaijan\\ peace\\ declaration\\ of\\ August\\ 2025\\ was\\ signed\\ at:)$",
+  "ref": "White House, 8 August 2025 (Armenia–Azerbaijan declaration)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ DRC–Rwanda\\ peace\\ agreement\\ of\\ June\\ 2025\\ was\\ signed\\ in:)$",
+  "ref": "US State Department, 27 June 2025 (DRC–Rwanda peace agreement, Washington)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Sudan's\\ city\\ of\\ El\\ Fasher\\ fell\\ to\\ the\\ RSF\\ in:)$",
+  "ref": "Reuters and UN OCHA, 26–27 October 2025 (fall of El Fasher)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:China's\\ military\\ parade\\ marking\\ 80\\ years\\ since\\ the\\ end\\ of\\ World\\ War\\ II\\ was\\ held\\ on:)$",
+  "ref": "Xinhua, 3 September 2025 (Victory Day parade, Beijing)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ UN\\ marked\\ its\\ 80th\\ anniversary\\ in:)$",
+  "ref": "UN, 80th anniversary of the UN Charter, 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ G20\\ summit\\ of\\ November\\ 2025\\ was\\ the\\ first\\ held\\ in:|The\\ US\\ boycotted\\ the\\ 2025\\ G20\\ summit\\ hosted\\ by:)$",
+  "ref": "Reuters, 22–23 November 2025 (G20 Johannesburg summit; US boycott)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ OpenAI\\ model\\ released\\ in\\ August\\ 2025\\ is:)$",
+  "ref": "OpenAI, 7 August 2025 (GPT-5 release)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Chinese\\ AI\\ model\\ that\\ shook\\ global\\ tech\\ markets\\ in\\ January\\ 2025\\ is:)$",
+  "ref": "Reuters, 27 January 2025 (DeepSeek-R1 and market sell-off)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Gilgit\\-Baltistan's\\ 2026\\ elections\\ led\\ to\\ a\\ government\\ formed\\ by\\ the:)$",
+  "ref": "Dawn, 9 and 23 June 2026 (Gilgit-Baltistan elections and PPP government) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ 2025,\\ Pakistan\\ and\\ the\\ US\\ agreed\\ a\\ trade\\ deal\\ setting\\ a\\ tariff\\ on\\ Pakistani\\ goods\\ of:)$",
+  "ref": "White House and Pakistan Ministry of Finance, 31 July 2025 (19% tariff)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ 2025,\\ Pakistan\\ and\\ Saudi\\ Arabia\\ signed\\ a:)$",
+  "ref": "Joint statement, Riyadh, 17 September 2025 (Strategic Mutual Defence Agreement)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Gaza\\ ceasefire\\ based\\ on\\ President\\ Trump's\\ 20\\-point\\ plan\\ took\\ effect\\ on:)$",
+  "ref": "Reuters, 10 October 2025 (Gaza ceasefire takes effect)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ \"Liberation\\ Day\"\\ US\\ tariffs\\ were\\ announced\\ on:)$",
+  "ref": "White House, 2 April 2025 (“Liberation Day” tariffs)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ ceasefire\\ in\\ the\\ US–Iran\\ war,\\ brokered\\ by\\ Pakistan,\\ began\\ on:)$",
+  "ref": "Business Standard and Reuters, 8–12 April 2026 (US–Iran ceasefire of 8 April) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ main\\ reason\\ for\\ Pakistan's\\ record\\ fuel\\ prices\\ in\\ 2026\\ was:)$",
+  "ref": "Dawn, 7 March 2026; AP, 3 April 2026 (record fuel price rises after the Hormuz closure) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Germany's\\ federal\\ election\\ that\\ brought\\ Friedrich\\ Merz\\ to\\ power\\ was\\ held\\ in:)$",
+  "ref": "Federal Returning Officer (Germany), election of 23 February 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Japan's\\ Prime\\ Minister\\ Sanae\\ Takaichi\\ succeeded:)$",
+  "ref": "Reuters, 21 October 2025 (Sanae Takaichi elected prime minister, succeeding Shigeru Ishiba)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Timor\\-Leste\\ was\\ admitted\\ to\\ ASEAN\\ at\\ the\\ summit\\ held\\ in\\ October\\ 2025\\ in:)$",
+  "ref": "ASEAN Secretariat, 26 October 2025 (Timor-Leste admitted, Kuala Lumpur)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Kazakhstan\\ announced\\ it\\ would\\ join\\ the\\ Abraham\\ Accords\\ in:)$",
+  "ref": "White House, 6 November 2025 (Kazakhstan joins the Abraham Accords)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ UN\\ Security\\ Council\\ resolution\\ endorsing\\ the\\ Gaza\\ peace\\ plan\\ \\(November\\ 2025\\)\\ is:)$",
+  "ref": "UN Security Council Resolution 2803, 17 November 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ GDP\\ growth\\ in\\ FY2025\\-26\\ was:)$",
+  "ref": "Pakistan Economic Survey 2025-26, 11 June 2026; Dawn, 11 June 2026 (GDP growth 3.7%) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Pakistan–Afghanistan\\ peace\\ talks\\ hosted\\ by\\ China\\ in\\ April\\ 2026\\ were\\ held\\ in:)$",
+  "ref": "Chinese Ministry of Foreign Affairs, 8 April 2026 (Urumqi meeting, 1–7 April) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Moscow\\ Format\\ meeting\\ on\\ Afghanistan\\ in\\ October\\ 2026\\ ended:)$",
+  "ref": "Express Tribune, 6 October 2026; Afghanistan International, 5 October 2026 (eighth Moscow Format ends without a joint statement) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ Federal\\ Constitutional\\ Court\\ was\\ created\\ in:|The\\ first\\ Chief\\ Justice\\ of\\ the\\ Federal\\ Constitutional\\ Court,\\ sworn\\ in\\ on\\ 14\\ November\\ 2025,\\ is:)$",
+  "ref": "27th Constitutional Amendment Act, November 2025; Dawn, 14 November 2025 (Federal Constitutional Court and its first Chief Justice)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ US\\ formally\\ left\\ the\\ WHO\\ in:)$",
+  "ref": "US Department of Health and Human Services, 22 January 2026 (withdrawal from WHO takes effect)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ UN\\ High\\ Seas\\ Treaty\\ entered\\ into\\ force\\ in:)$",
+  "ref": "UN, 17 January 2026 (BBNJ/High Seas Treaty enters into force)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ WTO's\\ 14th\\ Ministerial\\ Conference\\ \\(March\\ 2026\\)\\ was\\ held\\ in:)$",
+  "ref": "WTO, MC14 Yaoundé, Cameroon, March 2026"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ AI\\ Impact\\ Summit\\ of\\ February\\ 2026\\ was\\ held\\ in:)$",
+  "ref": "Government of India, AI Impact Summit, New Delhi, February 2026"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ 2026\\ Winter\\ Olympics\\ were\\ held\\ in:)$",
+  "ref": "International Olympic Committee, Milano Cortina 2026"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ 2026\\ FIFA\\ World\\ Cup\\ was\\ co\\-hosted\\ by\\ the\\ USA,\\ Canada\\ and:|The\\ number\\ of\\ teams\\ at\\ the\\ 2026\\ FIFA\\ World\\ Cup\\ is:)$",
+  "ref": "FIFA, World Cup 2026 (USA, Canada, Mexico; 48 teams)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ Federal\\ Board\\ of\\ Revenue\\ targeted\\ the\\ retail\\ sector\\ in\\ 2024\\ through\\ the:)$",
+  "ref": "FBR, Tajir Dost Scheme notification, 2024"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ National\\ Fiscal\\ Pact\\ between\\ the\\ federation\\ and\\ provinces\\ was\\ agreed\\ in:)$",
+  "ref": "Ministry of Finance, National Fiscal Pact, September 2024"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ current\\ account\\ posted\\ its\\ first\\ annual\\ surplus\\ in\\ 14\\ years\\ in:)$",
+  "ref": "State Bank of Pakistan, balance of payments data, July 2025 (FY25 current-account surplus)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ national\\ economic\\ plan\\ \"Uraan\\ Pakistan\"\\ was\\ launched\\ by\\ PM\\ Shehbaz\\ Sharif\\ in:)$",
+  "ref": "Prime Minister’s Office and Planning Commission, 31 December 2024 (Uraan Pakistan launch)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Digital\\ Nation\\ Pakistan\\ Act\\ was\\ passed\\ in:)$",
+  "ref": "Digital Nation Pakistan Act 2025 (Senate passage, January 2025)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ PECA\\ amendment\\ that\\ created\\ a\\ social\\ media\\ regulator\\ was\\ enacted\\ in:|Under\\ the\\ PECA\\ amendments\\ of\\ 2025,\\ the\\ FIA's\\ Cyber\\ Crime\\ Wing\\ was\\ replaced\\ by\\ the:|The\\ social\\ media\\ regulator\\ created\\ by\\ the\\ PECA\\ amendments\\ of\\ 2025\\ is\\ called\\ the:)$",
+  "ref": "Prevention of Electronic Crimes (Amendment) Act 2025, January 2025 (SMPRA and NCCIA)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Supreme\\ Court\\ restored\\ military\\ trials\\ of\\ civilians\\ in\\ the\\ May\\ 9\\ cases\\ in:)$",
+  "ref": "Supreme Court of Pakistan constitutional bench, 7 May 2025 (military trials restored)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Israel's\\ strike\\ on\\ Hamas\\ leaders\\ in\\ Doha\\ took\\ place\\ in:)$",
+  "ref": "Reuters, 9 September 2025 (Israeli strike in Doha)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Grand\\ Ethiopian\\ Renaissance\\ Dam\\ was\\ inaugurated\\ in\\ which\\ month\\ and\\ year\\?)$",
+  "ref": "Reuters, 9 September 2025 (GERD inauguration)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ first\\ American\\ Pope,\\ elected\\ in\\ May\\ 2025,\\ took\\ the\\ name:|Pope\\ Leo\\ XIV\\ belongs\\ to\\ the\\ religious\\ order\\ of\\ the:)$",
+  "ref": "Vatican News, 8 May 2025 (election of Pope Leo XIV, an Augustinian)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ Defence\\ Day\\ falls\\ on:|Pakistan's\\ Air\\ Force\\ Day\\ falls\\ on:|Pakistan's\\ Navy\\ Day\\ falls\\ on:)$",
+  "ref": "ISPR and Government of Pakistan, Defence (6 September), Air Force (7 September) and Navy (8 September) Days"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Iqbal\\ Day\\ \\(9\\ November\\)\\ was\\ restored\\ as\\ a\\ public\\ holiday\\ in:)$",
+  "ref": "Cabinet Division notification, November 2022 (Iqbal Day holiday restored)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:\"Youm\\-e\\-Marka\\-e\\-Haq\"\\ commemorates\\ the\\ events\\ of:)$",
+  "ref": "Government of Pakistan, Youm-e-Marka-e-Haq, 10 May 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:India's\\ Supreme\\ Court\\ upheld\\ the\\ revocation\\ of\\ Article\\ 370\\ in:)$",
+  "ref": "Supreme Court of India, judgment of 11 December 2023 (Article 370)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ US\\ designated\\ the\\ BLA\\ as\\ a\\ Foreign\\ Terrorist\\ Organization\\ in:)$",
+  "ref": "US State Department, 11 August 2025 (BLA designated FTO)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Jaffar\\ Express\\ hijacking\\ took\\ place\\ in:)$",
+  "ref": "ISPR and Dawn, 11–12 March 2025 (Jaffar Express hijacking)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ \"Engage\\ Africa\"\\ and\\ \"Vision\\ Central\\ Asia\"\\ policies\\ reflect\\ its\\ focus\\ on:)$",
+  "ref": "Ministry of Foreign Affairs, Engage Africa and Vision Central Asia policies"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ counter\\-terrorism\\ operation\\ announced\\ in\\ June\\ 2024\\ is:)$",
+  "ref": "Prime Minister’s Office, 22 June 2024 (Azm-e-Istehkam)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Ayatollah\\ Khomeini,\\ leader\\ of\\ Iran's\\ revolution,\\ died\\ in:)$",
+  "ref": "Iranian state records: Ayatollah Khomeini died on 3 June 1989"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ 2024\\ general\\ election\\ was\\ held\\ on:|In\\ March\\ 2024,\\ Shehbaz\\ Sharif\\ was\\ elected\\ Prime\\ Minister\\ for\\ a\\ second\\ time,\\ securing:|In\\ the\\ presidential\\ election\\ of\\ March\\ 2024,\\ Asif\\ Ali\\ Zardari\\ defeated:|Maryam\\ Nawaz\\ took\\ oath\\ as\\ Pakistan's\\ first\\ woman\\ chief\\ minister\\ in:|Sarfraz\\ Bugti\\ became\\ Chief\\ Minister\\ of\\ Balochistan\\ in\\ 2024\\ as\\ a\\ member\\ of\\ the:|The\\ Chairman\\ of\\ the\\ Senate\\ elected\\ in\\ April\\ 2024\\ was:|The\\ Speaker\\ of\\ the\\ National\\ Assembly\\ elected\\ after\\ the\\ 2024\\ general\\ election\\ was:|Ishaq\\ Dar\\ was\\ appointed\\ Deputy\\ Prime\\ Minister\\ of\\ Pakistan\\ in:)$",
+  "ref": "Election Commission of Pakistan and Dawn, February–April 2024 (general election, PM, President, CMs, Senate Chairman, Speaker, DPM)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ 26th\\ Constitutional\\ Amendment\\ was\\ passed\\ by\\ Parliament\\ in:|Under\\ the\\ 26th\\ Amendment,\\ the\\ Chief\\ Justice\\ of\\ Pakistan\\ is\\ nominated\\ by\\ a\\ Special\\ Parliamentary\\ Committee\\ from\\ among\\ the:|The\\ 26th\\ Amendment\\ fixed\\ the\\ tenure\\ of\\ the\\ Chief\\ Justice\\ of\\ Pakistan\\ at:|The\\ Chief\\ Justice\\ of\\ Pakistan\\ who\\ took\\ oath\\ on\\ 26\\ October\\ 2024\\ was:|Which\\ article\\ on\\ the\\ right\\ to\\ a\\ clean\\ and\\ healthy\\ environment\\ was\\ inserted\\ by\\ the\\ 26th\\ Amendment\\?|The\\ 26th\\ Amendment\\ set\\ a\\ target\\ to\\ eliminate\\ riba,\\ preferably\\ by\\ 1\\ January:|The\\ 26th\\ Amendment\\ created\\ which\\ of\\ the\\ following\\ in\\ the\\ Supreme\\ Court\\ and\\ High\\ Courts\\?)$",
+  "ref": "Constitution (Twenty-sixth Amendment) Act, 2024 (21 October 2024); Supreme Court, oath of CJP Yahya Afridi, 26 October 2024"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Justice\\ Mansoor\\ Ali\\ Shah\\ resigned\\ from\\ the\\ Supreme\\ Court\\ in\\ protest\\ against\\ the\\ 27th\\ Amendment\\ along\\ with:)$",
+  "ref": "Dawn, 13–14 November 2025 (resignations of Justices Mansoor Ali Shah and Athar Minallah)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:General\\ Asim\\ Munir\\ was\\ promoted\\ to\\ the\\ rank\\ of\\ Field\\ Marshal\\ in:|Field\\ Marshal\\ Asim\\ Munir\\ is\\ Pakistan's\\ second\\ Field\\ Marshal\\ after:)$",
+  "ref": "ISPR and Prime Minister’s Office, 20 May 2025 (promotion to Field Marshal; Ayub Khan the first)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ November\\ 2024,\\ Parliament\\ raised\\ the\\ tenure\\ of\\ the\\ services\\ chiefs\\ to:|In\\ November\\ 2024,\\ the\\ sanctioned\\ strength\\ of\\ the\\ Supreme\\ Court\\ \\(including\\ the\\ Chief\\ Justice\\)\\ was\\ raised\\ to:)$",
+  "ref": "Pakistan Army (Amendment) Act and Supreme Court (Number of Judges) (Amendment) Act, November 2024"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ July\\ 2024,\\ the\\ Supreme\\ Court\\ held\\ PTI\\ entitled\\ to\\ reserved\\ seats\\ by\\ a\\ majority\\ of:|The\\ July\\ 2024\\ reserved\\-seats\\ verdict\\ was\\ set\\ aside\\ on\\ review\\ by\\ a\\ constitutional\\ bench\\ in:)$",
+  "ref": "Supreme Court of Pakistan, short order of 12 July 2024 and review judgment of 27 June 2025 (reserved seats)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Islamabad\\ High\\ Court\\ acquitted\\ Imran\\ Khan\\ and\\ Shah\\ Mahmood\\ Qureshi\\ in\\ the\\ cipher\\ case\\ in:)$",
+  "ref": "Islamabad High Court, 3 June 2024 (cipher case acquittal)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ December\\ 2025,\\ Imran\\ Khan\\ and\\ Bushra\\ Bibi\\ were\\ each\\ sentenced\\ in\\ the\\ Toshakhana\\-II\\ case\\ to:)$",
+  "ref": "Dawn and APP, 20–21 December 2025 (Toshakhana-II verdict, 17 years each) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:PTI's\\ \"final\\ call\"\\ protest\\ march\\ to\\ D\\-Chowk,\\ Islamabad,\\ took\\ place\\ in:)$",
+  "ref": "Dawn, 24–27 November 2024 (PTI march to D-Chowk)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Governor\\ of\\ Punjab\\ appointed\\ in\\ May\\ 2024\\ was:)$",
+  "ref": "Presidency, May 2024 (appointment of Governor Punjab)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ April\\ 2025,\\ the\\ plan\\ to\\ build\\ new\\ canals\\ to\\ irrigate\\ Cholistan\\ was\\ halted\\ pending\\ consensus\\ by\\ the:)$",
+  "ref": "Council of Common Interests meeting, 28 April 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ IMF\\ Executive\\ Board\\ approved\\ Pakistan's\\ \\$7\\ billion\\ Extended\\ Fund\\ Facility\\ in:|The\\ IMF\\ Extended\\ Fund\\ Facility\\ approved\\ for\\ Pakistan\\ in\\ 2024\\ runs\\ for:)$",
+  "ref": "IMF press release, 25 September 2024 ($7bn, 37-month EFF)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ May\\ 2025,\\ the\\ IMF\\ approved\\ climate\\ financing\\ for\\ Pakistan\\ under\\ the\\ Resilience\\ and\\ Sustainability\\ Facility\\ of\\ about:)$",
+  "ref": "IMF press release, 9 May 2025 (RSF of about $1.4bn)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ IMF\\ Stand\\-By\\ Arrangement\\ that\\ Pakistan\\ completed\\ in\\ April\\ 2024\\ was\\ worth:)$",
+  "ref": "IMF press release, 29 April 2024 (completion of the $3bn SBA)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ total\\ outlay\\ of\\ Pakistan's\\ federal\\ budget\\ for\\ FY2025\\-26\\ was\\ about:|The\\ federal\\ budget\\ for\\ FY2025\\-26\\ was\\ presented\\ on:|The\\ defence\\ allocation\\ in\\ Pakistan's\\ FY2025\\-26\\ budget\\ was\\ about:|The\\ carbon\\ levy\\ on\\ petroleum\\ products\\ introduced\\ in\\ the\\ FY2025\\-26\\ budget\\ was:)$",
+  "ref": "Budget speech, 10 June 2025; Dawn, 10–11 June 2025 (FY26 outlay Rs17.573tr, defence Rs2.55tr, carbon levy)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ FBR's\\ tax\\ collection\\ target\\ for\\ FY2024\\-25\\ was\\ about:)$",
+  "ref": "Budget speech, 12 June 2024 (FBR target Rs12,970bn)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ April\\ 2025,\\ Pakistan's\\ year\\-on\\-year\\ CPI\\ inflation\\ fell\\ to\\ about:)$",
+  "ref": "Pakistan Bureau of Statistics, CPI April 2025 (0.3% year on year)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Fitch\\ upgraded\\ Pakistan's\\ sovereign\\ rating\\ to\\ 'B\\-'\\ in:)$",
+  "ref": "Fitch Ratings, 18 April 2025 (upgrade to B-)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:\"Uraan\\ Pakistan\"\\ aims\\ to\\ make\\ Pakistan\\ a\\ \\$1\\ trillion\\ economy\\ by:|Which\\ of\\ the\\ following\\ is\\ NOT\\ one\\ of\\ the\\ \"5Es\"\\ of\\ Uraan\\ Pakistan\\?)$",
+  "ref": "Planning Commission, Uraan Pakistan 2024–29 (5Es framework)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ winning\\ bidder\\ in\\ PIA's\\ privatisation\\ auction\\ of\\ December\\ 2025\\ was:|The\\ winning\\ bid\\ for\\ a\\ 75%\\ stake\\ in\\ PIA\\ in\\ December\\ 2025\\ was\\ about:)$",
+  "ref": "Privatisation Commission and Dawn, 23 December 2025 (PIA auction, about Rs135bn)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ KSE\\-100\\ index\\ first\\ crossed\\ 100,000\\ points\\ in:)$",
+  "ref": "Pakistan Stock Exchange and Dawn, 28 November 2024 (KSE-100 crosses 100,000)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Gwadar\\ New\\ International\\ Airport\\ received\\ its\\ first\\ commercial\\ flight\\ in:)$",
+  "ref": "Dawn, 20 January 2025 (first flight at New Gwadar International Airport)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ federal\\ cabinet\\ approved\\ the\\ National\\ Artificial\\ Intelligence\\ Policy\\ in:)$",
+  "ref": "Federal Cabinet decision, 30 July 2025 (National AI Policy)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:X\\ \\(formerly\\ Twitter\\),\\ blocked\\ in\\ Pakistan\\ after\\ the\\ February\\ 2024\\ election,\\ became\\ accessible\\ again\\ in:)$",
+  "ref": "Dawn, May 2025 (X restored)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan\\ reported\\ how\\ many\\ wild\\ poliovirus\\ cases\\ in\\ 2024\\?)$",
+  "ref": "Pakistan Polio Eradication Programme, 2024 case count"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ PAKSAT\\-MM1,\\ launched\\ in\\ May\\ 2024,\\ is\\ a:)$",
+  "ref": "SUPARCO, 30 May 2024 (PAKSAT-MM1 launch)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ lunar\\ cubesat\\ iCube\\-Qamar\\ was\\ carried\\ to\\ the\\ Moon\\ in\\ 2024\\ by\\ China's:)$",
+  "ref": "SUPARCO and CNSA, May 2024 (iCube-Qamar on Chang’e-6)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ 2025–26\\ term\\ on\\ the\\ UN\\ Security\\ Council\\ is\\ its:|In\\ 2025,\\ Pakistan\\ was\\ made\\ chair\\ of\\ the\\ UN\\ Security\\ Council's\\ Taliban\\ sanctions\\ committee\\ established\\ under\\ resolution:)$",
+  "ref": "UN Security Council, 2025 (Pakistan’s eighth term; chair of the 1988 Committee)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ terrorist\\ attack\\ at\\ Pahalgam\\ in\\ Indian\\ Illegally\\ Occupied\\ Jammu\\ and\\ Kashmir\\ took\\ place\\ on:|The\\ Pahalgam\\ attack\\ of\\ April\\ 2025\\ took\\ place\\ at:|India's\\ missile\\ strikes\\ on\\ Pakistan\\ on\\ 7\\ May\\ 2025\\ were\\ codenamed:|Pakistan's\\ retaliatory\\ military\\ operation\\ against\\ India\\ on\\ 10\\ May\\ 2025\\ was\\ named:|The\\ India–Pakistan\\ ceasefire\\ of\\ 10\\ May\\ 2025\\ was\\ first\\ announced\\ publicly\\ by:)$",
+  "ref": "Dawn and Reuters, 22 April–10 May 2025 (Pahalgam attack, Operation Sindoor, Bunyan-um-Marsoos, ceasefire)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Indus\\ Waters\\ Treaty,\\ which\\ India\\ declared\\ \"in\\ abeyance\"\\ in\\ April\\ 2025,\\ was\\ signed\\ in:|The\\ Court\\ of\\ Arbitration\\ hearing\\ Pakistan's\\ Indus\\ Waters\\ Treaty\\ case\\ is\\ administered\\ by\\ the:|The\\ two\\ Indian\\ hydropower\\ projects\\ at\\ the\\ centre\\ of\\ Pakistan's\\ Indus\\ Waters\\ arbitration\\ are:)$",
+  "ref": "Indus Waters Treaty 1960; Permanent Court of Arbitration, Indus Waters arbitration (Kishenganga and Ratle)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:President\\ Trump\\ hosted\\ Field\\ Marshal\\ Asim\\ Munir\\ at\\ a\\ private\\ White\\ House\\ lunch\\ in:)$",
+  "ref": "Reuters, 18 June 2025 (White House lunch)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ US\\ imposed\\ sanctions\\ on\\ Pakistan's\\ National\\ Development\\ Complex\\ over\\ the\\ missile\\ programme\\ in:)$",
+  "ref": "US State Department, 18 December 2024 (sanctions on NDC)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Pakistan–Afghanistan\\ ceasefire\\ talks\\ held\\ in\\ Doha\\ in\\ October\\ 2025\\ were\\ mediated\\ by\\ Qatar\\ and:|The\\ follow\\-up\\ Pakistan–Afghanistan\\ talks\\ of\\ late\\ October\\ 2025\\ were\\ held\\ in:)$",
+  "ref": "Qatar and Türkiye foreign ministries, 19 and 25–30 October 2025 (Doha and Istanbul talks)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan\\ upgraded\\ its\\ diplomatic\\ relations\\ with\\ Afghanistan\\ to\\ ambassador\\ level\\ in:)$",
+  "ref": "Ministry of Foreign Affairs, 30 May 2025 (ambassador-level relations)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ retaliatory\\ strikes\\ inside\\ Iran\\ in\\ January\\ 2024\\ were\\ codenamed:)$",
+  "ref": "ISPR, 18 January 2024 (Marg Bar Sarmachar)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Iranian\\ President\\ who\\ visited\\ Pakistan\\ in\\ April\\ 2024\\ and\\ died\\ in\\ a\\ helicopter\\ crash\\ in\\ May\\ 2024\\ was:|President\\ Raisi's\\ helicopter\\ crashed\\ in\\ May\\ 2024\\ in\\ Iran's\\ province\\ of:)$",
+  "ref": "Reuters, 20 May 2024 (Raisi crash, East Azerbaijan)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Islamabad\\ hosted\\ the\\ SCO\\ Council\\ of\\ Heads\\ of\\ Government\\ meeting\\ in:)$",
+  "ref": "Ministry of Foreign Affairs, SCO CHG meeting, Islamabad, 15–16 October 2024"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Chinese\\ engineers\\ killed\\ in\\ the\\ Besham\\ suicide\\ attack\\ of\\ March\\ 2024\\ were\\ working\\ on\\ the:)$",
+  "ref": "Dawn, 26 March 2024 (Besham attack, Dasu project)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ suicide\\ bombing\\ at\\ Quetta\\ railway\\ station\\ that\\ killed\\ over\\ two\\ dozen\\ people\\ occurred\\ in:)$",
+  "ref": "Dawn, 9 November 2024 (Quetta railway station bombing)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Ishaq\\ Dar's\\ visit\\ to\\ Dhaka\\ in\\ August\\ 2025\\ was\\ the\\ first\\ by\\ a\\ Pakistani\\ foreign\\ minister\\ in\\ about:)$",
+  "ref": "Ministry of Foreign Affairs, 23–24 August 2025 (Dar visits Dhaka)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:From\\ April\\ 2025,\\ Pakistan's\\ repatriation\\ drive\\ was\\ extended\\ to\\ Afghans\\ holding:)$",
+  "ref": "Ministry of Interior, March–April 2025 (ACC holders included)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Mahrang\\ Baloch,\\ arrested\\ in\\ March\\ 2025,\\ heads\\ the:)$",
+  "ref": "Dawn, 22 March 2025 (Mahrang Baloch arrested)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Reko\\ Diq\\ copper\\-gold\\ project\\ is\\ located\\ in\\ Balochistan's\\ district:)$",
+  "ref": "Barrick Gold, Reko Diq project, Chagai district"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Punjab\\ government's\\ \"Apni\\ Chhat\\ Apna\\ Ghar\"\\ programme\\ provides:)$",
+  "ref": "Punjab government, Apni Chhat Apna Ghar programme"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Pakistan's\\ ODI\\ series\\ win\\ in\\ Australia\\ in\\ November\\ 2024\\ was\\ its\\ first\\ there\\ since:)$",
+  "ref": "ESPNcricinfo, 10 November 2024 (ODI series win in Australia)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Arshad\\ Nadeem\\ won\\ Olympic\\ javelin\\ gold\\ at\\ Paris\\ 2024\\ with\\ an\\ Olympic\\ record\\ throw\\ of:|Arshad\\ Nadeem's\\ gold\\ at\\ Paris\\ 2024\\ was\\ Pakistan's\\ first\\ Olympic\\ gold\\ medal\\ since:)$",
+  "ref": "Olympics.com, 8 August 2024 (Arshad Nadeem, 92.97 m)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ final\\ of\\ the\\ ICC\\ Champions\\ Trophy\\ 2025,\\ hosted\\ by\\ Pakistan,\\ was\\ played\\ in:)$",
+  "ref": "ICC, Champions Trophy 2025 final, Dubai, 9 March 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Who\\ was\\ appointed\\ Pakistan's\\ white\\-ball\\ head\\ coach\\ in\\ May\\ 2025\\?)$",
+  "ref": "PCB, 19 May 2025 (Mike Hesson appointed)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ winner\\ of\\ PSL\\ 10\\ in\\ 2025\\ was:)$",
+  "ref": "PCB, PSL 10 final, 25 May 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ the\\ PSL\\ 11\\ final\\ of\\ May\\ 2026,\\ Peshawar\\ Zalmi\\ defeated:|Peshawar\\ Zalmi\\ won\\ the\\ PSL\\ 11\\ title\\ in\\ 2026\\ under\\ the\\ captaincy\\ of:)$",
+  "ref": "Dawn, 4 May 2026 (PSL 11 final) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ October\\ 2025,\\ Shaheen\\ Shah\\ Afridi\\ was\\ named\\ Pakistan's\\ ODI\\ captain,\\ replacing:)$",
+  "ref": "PCB, 20 October 2025 (Shaheen Shah Afridi named ODI captain)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Ismaili\\ leader\\ who\\ became\\ Aga\\ Khan\\ V\\ in\\ February\\ 2025\\ is:|Prince\\ Karim\\ Aga\\ Khan\\ IV\\ died\\ in\\ Lisbon\\ in:)$",
+  "ref": "Aga Khan Development Network, 4–5 February 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ ICC\\ chairman\\ who\\ took\\ office\\ in\\ December\\ 2024\\ is:)$",
+  "ref": "ICC, 1 December 2024 (Jay Shah takes office)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ UK\\ general\\ election\\ won\\ by\\ the\\ Labour\\ Party\\ under\\ Keir\\ Starmer\\ was\\ held\\ on:|In\\ the\\ UK\\ general\\ election\\ of\\ July\\ 2024,\\ Labour\\ won:|The\\ leader\\ of\\ the\\ UK\\ Conservative\\ Party\\ elected\\ in\\ November\\ 2024\\ is:)$",
+  "ref": "UK Parliament and BBC, July and November 2024 (general election results; Conservative leadership)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Michel\\ Barnier's\\ French\\ government\\ fell\\ in\\ a\\ no\\-confidence\\ vote\\ in:)$",
+  "ref": "French National Assembly vote, 4 December 2024"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Friedrich\\ Merz\\ became\\ German\\ Chancellor\\ in\\ May\\ 2025\\ heading\\ a\\ coalition\\ of\\ the\\ CDU/CSU\\ and\\ the:)$",
+  "ref": "Bundestag, 6 May 2025 (CDU/CSU–SPD coalition)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:South\\ Korea's\\ presidential\\ election\\ of\\ June\\ 2025\\ was\\ won\\ by:)$",
+  "ref": "National Election Commission of Korea, 3 June 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ India's\\ 2024\\ Lok\\ Sabha\\ election,\\ the\\ BJP\\ on\\ its\\ own\\ won:)$",
+  "ref": "Election Commission of India, 4 June 2024 (BJP 240 seats)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Sri\\ Lanka's\\ presidential\\ election\\ of\\ September\\ 2024\\ was\\ won\\ by:|Who\\ was\\ appointed\\ Prime\\ Minister\\ of\\ Sri\\ Lanka\\ in\\ September\\ 2024\\?)$",
+  "ref": "Election Commission of Sri Lanka and President’s Office, September 2024"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Sheikh\\ Hasina\\ resigned\\ and\\ fled\\ Bangladesh\\ on:)$",
+  "ref": "Reuters, 5 August 2024 (Sheikh Hasina resigns and flees)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Bangladesh's\\ former\\ Prime\\ Minister\\ Khaleda\\ Zia\\ died\\ in:)$",
+  "ref": "AP and Dawn, 30 December 2025 (death of Khaleda Zia) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Nepal's\\ general\\ election\\ of\\ March\\ 2026\\ was\\ won\\ in\\ a\\ landslide\\ by\\ the\\ party\\ of:|Before\\ entering\\ national\\ politics,\\ Balendra\\ Shah\\ was\\ the\\ mayor\\ of:)$",
+  "ref": "Nepal Election Commission, March 2026 (RSP landslide; Balendra Shah, former Kathmandu mayor)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ Iran's\\ presidential\\ runoff\\ of\\ July\\ 2024,\\ Masoud\\ Pezeshkian\\ defeated:)$",
+  "ref": "Iran Interior Ministry, 6 July 2024 (runoff result)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:After\\ Ayatollah\\ Ali\\ Khamenei\\ was\\ killed\\ in\\ the\\ US–Israeli\\ strikes\\ of\\ February\\ 2026,\\ Iran's\\ new\\ Supreme\\ Leader\\ became:)$",
+  "ref": "Dawn, 9 March 2026 (Assembly of Experts names Mojtaba Khamenei) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Israel's\\ military\\ operation\\ against\\ Iran\\ launched\\ on\\ 13\\ June\\ 2025\\ was\\ codenamed:|The\\ US\\ strikes\\ on\\ Iranian\\ nuclear\\ facilities\\ in\\ June\\ 2025\\ were\\ codenamed:|The\\ US\\ strikes\\ of\\ June\\ 2025\\ hit\\ Iran's\\ nuclear\\ sites\\ at\\ Fordow,\\ Natanz\\ and:)$",
+  "ref": "Reuters, 13 and 22 June 2025 (Operation Rising Lion; Operation Midnight Hammer on Fordow, Natanz and Isfahan)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Hezbollah's\\ Secretary\\-General\\ chosen\\ after\\ Hassan\\ Nasrallah\\ was\\ killed\\ in\\ 2024\\ is:|The\\ Israel–Hezbollah\\ ceasefire\\ in\\ Lebanon\\ took\\ effect\\ in:)$",
+  "ref": "Reuters, 29 October and 27 November 2024 (Naim Qassem; Lebanon ceasefire)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Assad\\ regime\\ in\\ Syria\\ collapsed\\ on:|After\\ his\\ fall\\ in\\ December\\ 2024,\\ Bashar\\ al\\-Assad\\ fled\\ to:|Syria's\\ interim\\ President,\\ who\\ led\\ the\\ HTS\\ offensive\\ of\\ 2024,\\ is:)$",
+  "ref": "Reuters, 8–9 December 2024 and January 2025 (fall of Assad; Ahmed al-Sharaa)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ International\\ Criminal\\ Court\\ issued\\ an\\ arrest\\ warrant\\ for\\ Benjamin\\ Netanyahu\\ in:)$",
+  "ref": "International Criminal Court, 21 November 2024"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ UK,\\ Canada\\ and\\ Australia\\ formally\\ recognised\\ the\\ State\\ of\\ Palestine\\ in:)$",
+  "ref": "Reuters, 21 September 2025 (UK, Canada and Australia recognise Palestine)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Gaza\\ ceasefire\\ of\\ January\\ 2025\\ collapsed\\ when\\ Israel\\ resumed\\ large\\-scale\\ strikes\\ in:)$",
+  "ref": "Reuters, 18 March 2025 (Israel resumes strikes on Gaza)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ August\\ 2024,\\ Ukrainian\\ forces\\ launched\\ a\\ cross\\-border\\ incursion\\ into\\ Russia's:)$",
+  "ref": "Reuters, 6 August 2024 (Kursk incursion)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ televised\\ Oval\\ Office\\ clash\\ between\\ Donald\\ Trump\\ and\\ Volodymyr\\ Zelensky\\ took\\ place\\ in:|The\\ US–Ukraine\\ agreement\\ signed\\ on\\ 30\\ April\\ 2025\\ mainly\\ concerned:)$",
+  "ref": "Reuters, 28 February and 30 April 2025 (Oval Office meeting; minerals agreement)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ first\\ direct\\ Russia–Ukraine\\ peace\\ talks\\ since\\ 2022\\ were\\ held\\ in\\ May\\ 2025\\ in:)$",
+  "ref": "Reuters, 16 May 2025 (Istanbul talks)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ assassination\\ attempt\\ on\\ Donald\\ Trump\\ at\\ a\\ campaign\\ rally\\ on\\ 13\\ July\\ 2024\\ took\\ place\\ in:|Joe\\ Biden\\ withdrew\\ from\\ the\\ 2024\\ US\\ presidential\\ race\\ on:|In\\ the\\ 2024\\ US\\ presidential\\ election,\\ Donald\\ Trump\\ won:)$",
+  "ref": "AP, 13 and 21 July 2024; National Archives, 2024 electoral vote count (312)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:President\\ Trump\\ signed\\ the\\ \"One\\ Big\\ Beautiful\\ Bill\\ Act\"\\ into\\ law\\ on:)$",
+  "ref": "White House, 4 July 2025 (One Big Beautiful Bill Act signed)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ US\\ federal\\ government\\ shutdown\\ of\\ October–November\\ 2025,\\ the\\ longest\\ in\\ US\\ history,\\ lasted:)$",
+  "ref": "Reuters, 12 November 2025 (shutdown ends after 43 days)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:US\\ conservative\\ activist\\ Charlie\\ Kirk\\ was\\ assassinated\\ in\\ September\\ 2025\\ at:)$",
+  "ref": "AP, 10 September 2025 (Charlie Kirk shot at Utah Valley University)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ mayoral\\ election\\ of\\ New\\ York\\ City\\ in\\ November\\ 2025\\ was\\ won\\ by:)$",
+  "ref": "New York City Board of Elections, 4 November 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:US\\ forces\\ captured\\ Venezuela's\\ President\\ Nicolás\\ Maduro\\ in:|After\\ Maduro's\\ capture,\\ Venezuela\\ came\\ under\\ the\\ interim\\ leadership\\ of:)$",
+  "ref": "Reuters, 3–5 January 2026 (Maduro captured; Delcy Rodríguez interim leader)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Mexico's\\ first\\ woman\\ President,\\ who\\ took\\ office\\ in\\ October\\ 2024,\\ is:)$",
+  "ref": "Reuters, 1 October 2024 (Sheinbaum takes office)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Romania's\\ presidential\\ election\\ re\\-run\\ of\\ May\\ 2025\\ was\\ won\\ by:|Poland's\\ presidential\\ election\\ of\\ June\\ 2025\\ was\\ won\\ by:)$",
+  "ref": "Romanian and Polish electoral commissions, 18 May and 1 June 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ former\\ Philippine\\ President\\ arrested\\ in\\ March\\ 2025\\ on\\ an\\ ICC\\ warrant\\ is:)$",
+  "ref": "International Criminal Court, 11–12 March 2025 (Duterte arrest)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Chile's\\ presidential\\ runoff\\ of\\ December\\ 2025\\ was\\ won\\ by:)$",
+  "ref": "Chile’s electoral service (Servel), runoff of 14 December 2025"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ country\\ that\\ topped\\ the\\ medal\\ table\\ at\\ the\\ Paris\\ 2024\\ Olympics\\ was:)$",
+  "ref": "Olympics.com, Paris 2024 medal table"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Who\\ presided\\ over\\ the\\ 80th\\ session\\ of\\ the\\ UN\\ General\\ Assembly\\ \\(2025–26\\)\\?)$",
+  "ref": "UN General Assembly, election of 2 June 2025 (Annalena Baerbock)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ first\\ woman\\ President\\ of\\ the\\ International\\ Olympic\\ Committee,\\ elected\\ in\\ March\\ 2025,\\ is:)$",
+  "ref": "IOC, 20 March 2025 (Kirsty Coventry elected)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Mahmoud\\ Ali\\ Youssouf,\\ elected\\ Chairperson\\ of\\ the\\ African\\ Union\\ Commission\\ in\\ February\\ 2025,\\ is\\ from:)$",
+  "ref": "African Union, 15 February 2025 (Mahmoud Ali Youssouf of Djibouti)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Khaled\\ El\\-Enany,\\ elected\\ Director\\-General\\ of\\ UNESCO\\ in\\ November\\ 2025,\\ is\\ from:)$",
+  "ref": "UNESCO General Conference, November 2025 (Khaled El-Enany of Egypt)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ NATO\\ Secretary\\ General\\ who\\ took\\ office\\ on\\ 1\\ October\\ 2024\\ is:|At\\ the\\ 2025\\ Hague\\ summit,\\ NATO\\ allies\\ agreed\\ to\\ raise\\ total\\ defence\\-related\\ spending\\ by\\ 2035\\ to:|Sweden\\ became\\ NATO's\\ 32nd\\ member\\ in:)$",
+  "ref": "NATO, 1 October 2024; Hague Summit Declaration, 25 June 2025; Sweden’s accession, 7 March 2024"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Indonesia\\ became\\ a\\ full\\ member\\ of\\ BRICS\\ in:|The\\ 16th\\ BRICS\\ summit\\ of\\ October\\ 2024\\ was\\ hosted\\ in:|The\\ 17th\\ BRICS\\ summit\\ of\\ July\\ 2025\\ was\\ held\\ in:|The\\ SCO\\ summit\\ of\\ August–September\\ 2025\\ was\\ hosted\\ in:)$",
+  "ref": "BRICS chairs and SCO Secretariat, 2024–25 (Indonesia joins January 2025; Kazan, Rio de Janeiro and Tianjin summits)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:India's\\ former\\ Prime\\ Minister\\ Manmohan\\ Singh\\ died\\ in:|India's\\ industrialist\\ Ratan\\ Tata\\ died\\ in:)$",
+  "ref": "Reuters, 26 December 2024 (Manmohan Singh) and 9 October 2024 (Ratan Tata)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:COP29\\ \\(November\\ 2024\\)\\ was\\ held\\ in:|Under\\ the\\ New\\ Collective\\ Quantified\\ Goal\\ agreed\\ at\\ COP29,\\ developed\\ countries\\ are\\ to\\ lead\\ in\\ mobilising\\ climate\\ finance\\ for\\ developing\\ countries\\ by\\ 2035\\ of\\ at\\ least:)$",
+  "ref": "UNFCCC, COP29 Baku, November 2024 (NCQG of $300bn a year)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:COP31\\ \\(2026\\)\\ is\\ hosted\\ by\\ Türkiye,\\ while\\ the\\ presidency\\ of\\ the\\ negotiations\\ is\\ held\\ by:)$",
+  "ref": "UNFCCC, COP30 decision, November 2025 (COP31 in Türkiye with an Australian-led negotiation presidency)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ UN\\ General\\ Assembly's\\ request\\ for\\ the\\ ICJ's\\ 2025\\ advisory\\ opinion\\ on\\ climate\\ change\\ was\\ led\\ by:)$",
+  "ref": "International Court of Justice, advisory opinion of 23 July 2025 (request led by Vanuatu)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:2024\\ was\\ the\\ first\\ calendar\\ year\\ in\\ which\\ global\\ average\\ temperature\\ exceeded\\ pre\\-industrial\\ levels\\ by\\ more\\ than:)$",
+  "ref": "World Meteorological Organization, January 2025 (2024 above 1.5°C)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ UN\\ declared\\ 2025\\ the\\ International\\ Year\\ of:)$",
+  "ref": "UN General Assembly resolution 77/158 (2025 International Year of Glaciers’ Preservation)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ quantum\\ computing\\ chip\\ unveiled\\ by\\ Google\\ in\\ December\\ 2024\\ is:)$",
+  "ref": "Google, 9 December 2024 (Willow chip)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ \"Stargate\"\\ AI\\ infrastructure\\ project\\ announced\\ in\\ January\\ 2025\\ pledged\\ investment\\ of\\ up\\ to:)$",
+  "ref": "White House and OpenAI, 21 January 2025 (Stargate)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ EU\\ Artificial\\ Intelligence\\ Act\\ entered\\ into\\ force\\ in:)$",
+  "ref": "European Commission, 1 August 2024 (AI Act enters into force)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Nvidia\\ became\\ the\\ first\\ company\\ to\\ reach\\ a\\ market\\ value\\ of\\ \\$5\\ trillion\\ in:)$",
+  "ref": "Reuters, 29 October 2025 (Nvidia reaches $5tn)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Bitcoin\\ crossed\\ \\$100,000\\ for\\ the\\ first\\ time\\ in:)$",
+  "ref": "Reuters, 5 December 2024 (Bitcoin above $100,000)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ price\\ of\\ gold\\ first\\ crossed\\ \\$4,000\\ per\\ ounce\\ in:)$",
+  "ref": "Reuters, 8 October 2025 (gold above $4,000)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:NASA\\ astronauts\\ Sunita\\ Williams\\ and\\ Butch\\ Wilmore\\ returned\\ in\\ March\\ 2025\\ after\\ a\\ nine\\-month\\ stay\\ caused\\ by\\ problems\\ with\\ the:)$",
+  "ref": "NASA, 18 March 2025 (Williams and Wilmore return)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ Grand\\ Egyptian\\ Museum\\ near\\ Giza\\ was\\ officially\\ opened\\ in:)$",
+  "ref": "Egyptian Ministry of Tourism and Antiquities, 1 November 2025 (Grand Egyptian Museum)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Hurricane\\ Melissa\\ made\\ landfall\\ as\\ a\\ Category\\ 5\\ storm\\ in\\ October\\ 2025\\ in:)$",
+  "ref": "US National Hurricane Center, 28 October 2025 (Hurricane Melissa, Jamaica)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ magnitude\\-8\\.8\\ earthquake\\ of\\ July\\ 2025\\ struck\\ off\\ the\\ coast\\ of:)$",
+  "ref": "USGS, 29–30 July 2025 (M8.8 Kamchatka earthquake)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:Spain\\ won\\ the\\ 2026\\ FIFA\\ World\\ Cup\\ by\\ defeating\\ in\\ the\\ final:)$",
+  "ref": "FIFA media release, 20 July 2026 (Spain 1–0 Argentina after extra time) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:India\\ won\\ the\\ ICC\\ Men's\\ T20\\ World\\ Cup\\ 2026\\ by\\ defeating\\ in\\ the\\ final:)$",
+  "ref": "ICC and Al Jazeera, 8 March 2026 (India beat New Zealand by 96 runs, Ahmedabad) (checked 8 December 2026)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:India\\ won\\ the\\ ICC\\ Men's\\ T20\\ World\\ Cup\\ 2024\\ by\\ beating\\ South\\ Africa\\ in\\ the\\ final\\ at:)$",
+  "ref": "ICC, 29 June 2024 (T20 World Cup final, Barbados)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ ICC\\ World\\ Test\\ Championship\\ final\\ of\\ June\\ 2025\\ at\\ Lord's\\ was\\ won\\ by:)$",
+  "ref": "ICC, 14 June 2025 (WTC final, Lord’s)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ ICC\\ Women's\\ ODI\\ World\\ Cup\\ 2025\\ was\\ won\\ by:)$",
+  "ref": "ICC, 2 November 2025 (Women’s World Cup final)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:In\\ the\\ Asia\\ Cup\\ 2025\\ final\\ in\\ Dubai,\\ India\\ defeated:)$",
+  "ref": "Asian Cricket Council, 28 September 2025 (Asia Cup final, Dubai)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ 2030\\ Commonwealth\\ Games\\ were\\ awarded\\ in\\ November\\ 2025\\ to:)$",
+  "ref": "Commonwealth Sport, 26 November 2025 (Ahmedabad awarded 2030 Games)"
+ },
+ {
+  "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+  "match": "^(?:The\\ host\\ of\\ the\\ 2034\\ FIFA\\ World\\ Cup,\\ confirmed\\ in\\ December\\ 2024,\\ is:)$",
+  "ref": "FIFA Congress, 11 December 2024 (Saudi Arabia to host 2034)"
  }
 ]
