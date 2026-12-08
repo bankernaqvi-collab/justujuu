@@ -1107,7 +1107,7 @@ if PAST:
     pareas = []
     for sj in PAST:
         n = max(3, round(100 * len(sj['qs']) / tot))
-        pareas.append({'name': sj['name'], 'id': sj['slug'], 'n': n, 'qs': [[q['q'], q['o'], q['a'], PAST.index(sj)] for q in sj['qs']]})
+        pareas.append({'name': sj['name'], 'id': sj['slug'], 'n': n, 'qs': [[q['q'], q['o'], q['a'], PAST.index(sj)] + ([q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in sj['qs']]})
     diff = 100 - sum(a['n'] for a in pareas); max(pareas, key=lambda a: a['n'])['n'] += diff
     open(os.path.join(PUB, 'data', 'exam-past-papers.json'), 'w', encoding='utf-8').write(json.dumps({'name': 'Past papers mock', 'full': 100, 'mins': 100, 'areas': pareas, 'topics': [[f'Past papers: {sj["name"]}', sj['path'], ''] for sj in PAST]}, ensure_ascii=False, separators=(',', ':')))
     # search data
