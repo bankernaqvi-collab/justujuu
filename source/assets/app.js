@@ -254,7 +254,7 @@ function Test(mount, pool, meta) {
   function setup() {
     stop(); practice && practice.classList.remove('hide');
     mount.innerHTML = `<div class="panel"><h2>${ex ? 'Mock test' : 'Take a test'}</h2>
-      <p class="note">${ex ? `Questions are drawn from every part of the syllabus in the same proportion as the real paper. The full mock is ${meta.full} MCQs in ${meta.mins} minutes.` : `Questions are picked at random${meta.mixed ? ' from all topics of this subject' : ' from this topic'}.`} At the end you get your score, a topic-wise analysis and every correct answer.</p>
+      <p class="note">${ex ? `Questions are drawn from every part of the syllabus. Section weights follow the official pattern where the examining body publishes one; otherwise they are our estimate for practice. The full mock is ${meta.full} MCQs in ${meta.mins} minutes.` : `Questions are picked at random${meta.mixed ? ' from all topics of this subject' : ' from this topic'}.`} At the end you get your score, a topic-wise analysis and every correct answer.</p>
       <div class="label" id="lbn">Number of questions</div>
       <div class="choice" role="group" aria-labelledby="lbn" data-k="n">${counts.map(n => `<button type="button" data-v="${n}" aria-pressed="${n === opts.n}">${ex && n === meta.full ? n + ' (full mock)' : n === pool.length && n > 100 ? 'All' : n}</button>`).join('')}</div>
       <div class="label" id="lbt">Timer</div>
@@ -348,7 +348,7 @@ function Test(mount, pool, meta) {
       ${analysis}
       <h3 style="margin-top:26px">Review answers</h3>
       ${qs.map((q, i) => { const g = ans[i]; return `<div class="rv"><div class="qn"><span class="no">${i + 1}.</span><span dir="auto">${esc(q.q)}</span></div>
-        <div dir="auto">${g < 0 ? '<span class="y">Not answered</span>' : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}${q.ex ? `<div class="note">Explanation: ${esc(q.ex)}</div>` : ''}${q.ref ? `<div class="note">Reference: ${esc(q.ref)}</div>` : ''}</div></div>`; }).join('')}
+        <div dir="auto">${g < 0 ? `<span class="y">Not answered</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>` : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}${q.ex ? `<div class="note">Explanation: ${esc(q.ex)}</div>` : ''}${q.ref ? `<div class="note">Reference: ${esc(q.ref)}</div>` : ''}</div></div>`; }).join('')}
       </div>`;
     mount.scrollIntoView({block: 'start'});
     document.dispatchEvent(new CustomEvent('jj:testdone', {detail: {qs, ans, mount, title: meta.title}}));
@@ -475,18 +475,35 @@ if (sm) {
   let all = null;
   const inp = $('#sq'), out = $('#sres');
   const load = () => all || (all = Promise.all(subs.map(s => fetch(ROOT + 'data/' + s + '.json').then(r => r.json()))).then(ds => ds.flatMap(d => d.topics.flatMap(t => t.qs.map(([q, o, a], i) => ({q, o, a, i, t: t.name, s: d.name, u: ROOT + (t.url || 'mcqs/' + d.slug + '/' + t.slug + '.html') + '#q' + (i + 1)}))))));
-  const hl = (s, w) => esc(s).replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>');
-  let timer;
+  const rx = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  // Short terms (UN, EU, AI, IT, GDP) match whole words only, so "UN" does not find "under".
+  const finder = w => new RegExp(w.length <= 3 ? '(^|[^A-Za-z0-9])(' + rx(w) + ')(?![A-Za-z0-9])' : '()(' + rx(w) + ')', w.length <= 3 && w === w.toUpperCase() ? 'g' : 'gi');
+  const hl = (s, re) => { let out = '', last = 0, m; re.lastIndex = 0; while ((m = re.exec(s))) { const at = m.index + m[1].length; out += esc(s.slice(last, at)) + '<mark>' + esc(m[2]) + '</mark>'; last = at + m[2].length; if (!m[0].length) re.lastIndex++; } return out + esc(s.slice(last)); };
+  const PAGE = 40;
+  let timer, hits = [], shown = 0, re = null;
+  const card = x => `<div class="hit"><small>${esc(x.s)} · ${esc(x.t)}</small><div class="qn" style="margin:4px 0"><span dir="auto">${hl(x.q, re)}</span></div>
+      <div dir="auto" class="note">${x.o.map((o, i) => `${L[i]}) ${hl(o, re)}`).join(' &nbsp; ')}</div><div dir="auto" class="k" style="color:var(--ok);font-weight:600">Answer: ${L[x.a]}) ${esc(x.o[x.a])}</div><a href="${esc(x.u)}">Practise this topic</a></div>`;
+  const more = () => {
+    const box = $('#shits', out); if (!box) return;
+    box.insertAdjacentHTML('beforeend', hits.slice(shown, shown + PAGE).map(card).join('')); shown = Math.min(hits.length, shown + PAGE);
+    const b = $('#smore', out); if (b) { b.hidden = shown >= hits.length; b.textContent = `Show more (${hits.length - shown} left)`; }
+    const c = $('#scount', out); if (c) c.textContent = `Showing ${shown} of ${hits.length}.`;
+  };
   const run = async () => {
     const w = inp.value.trim();
-    if (w.length < 3) { out.innerHTML = '<p class="note">Type at least 3 letters, for example "Indus", "vitamin" or "Simla".</p>'; return; }
+    if (w.length < 2) { out.innerHTML = '<p class="note">Type at least 2 letters, for example "UN", "IMF", "Indus" or "vitamin".</p>'; return; }
     out.innerHTML = '<p class="note">Searching…</p>';
     let d; try { d = await load(); } catch (e) { all = null; out.innerHTML = '<p class="notice">Could not load the questions. Please check your connection.</p>'; return; }
-    const lw = w.toLowerCase();
-    const hits = d.filter(x => x.q.toLowerCase().includes(lw) || x.o.some(o => o.toLowerCase().includes(lw)));
-    out.innerHTML = `<p class="note">${hits.length} MCQ${hits.length === 1 ? '' : 's'} found${hits.length > 60 ? ', showing the first 60' : ''}.</p>` +
-      hits.slice(0, 60).map(x => `<div class="hit"><small>${esc(x.s)} · ${esc(x.t)}</small><div class="qn" style="margin:4px 0"><span dir="auto">${hl(x.q, w)}</span></div>
-      <div dir="auto" class="note">${x.o.map((o, i) => `${L[i]}) ${hl(o, w)}`).join(' &nbsp; ')}</div><div dir="auto" class="k" style="color:var(--ok);font-weight:600">Answer: ${L[x.a]}) ${esc(x.o[x.a])}</div><a href="${esc(x.u)}">Practise this topic</a></div>`).join('');
+    re = finder(w);
+    const has = t => { re.lastIndex = 0; return re.test(t); };
+    // Rank: in the question and the answer, then the question, then the answer, then only in a wrong option.
+    hits = [];
+    d.forEach((x, n) => { const inQ = has(x.q), inA = has(x.o[x.a]), inO = !inQ && !inA && x.o.some(has); if (inQ || inA || inO) hits.push({x, n, r: inQ && inA ? 0 : inQ ? 1 : inA ? 2 : 3}); });
+    hits.sort((p, q) => p.r - q.r || p.n - q.n); hits = hits.map(h => h.x); shown = 0;
+    out.innerHTML = `<p class="note">${hits.length} MCQ${hits.length === 1 ? '' : 's'} found. <span id="scount"></span> Matches in the question or the correct answer come first.</p><div id="shits"></div>
+      <p style="margin-top:14px"><button type="button" class="btn" id="smore" hidden>Show more</button></p>`;
+    if (!hits.length) { $('#scount', out).textContent = ''; return; }
+    more(); $('#smore', out).addEventListener('click', more);
   };
   inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 250); });
   $('#sform').addEventListener('submit', e => { e.preventDefault(); run(); });
@@ -510,3 +527,7 @@ document.querySelectorAll('[data-countdown]').forEach(el => {
     }
   });
 })();
+
+// "More" menu in the header: close it when the visitor taps elsewhere or presses Escape.
+document.addEventListener('click', ev => { document.querySelectorAll('details.navmore[open]').forEach(d => { if (!d.contains(ev.target)) d.open = false; }); });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.querySelectorAll('details.navmore[open]').forEach(d => { d.open = false; }); });

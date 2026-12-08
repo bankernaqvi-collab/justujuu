@@ -123,7 +123,8 @@
     bar.className = 'lvbar'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Show questions by level');
     const n = k => $$(k ? `.mcq[data-lv="${k}"]` : '.mcq', list).length;
     bar.innerHTML = '<span>Level:</span>' + [['', 'All'], ['1', 'Basic'], ['2', 'Intermediate'], ['3', 'Advanced']]
-      .filter(([k]) => !k || n(k)).map(([k, t]) => `<button type="button" data-lvf="${k}" aria-pressed="${!k}">${t}</button>`).join('');
+      .filter(([k]) => !k || n(k)).map(([k, t]) => `<button type="button" data-lvf="${k}" aria-pressed="${!k}">${t}</button>`).join('') +
+      '<small style="flex-basis:100%;opacity:.8">Basic: a well-known fact · Intermediate: a precise detail · Advanced: reasoning, a calculation or judging between statements</small>';
     bar.addEventListener('click', ev => {
       const b = ev.target.closest('[data-lvf]'); if (!b) return;
       $$('[data-lvf]', bar).forEach(x => x.setAttribute('aria-pressed', x === b));

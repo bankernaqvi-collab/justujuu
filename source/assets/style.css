@@ -472,3 +472,15 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 .lvbar button{font:inherit;font-size:14px;padding:4px 12px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .lvbar button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
 .mcq.lvoff{display:none!important}
+
+/* Site review, 8 Dec 2026: a "More" control that lists every section, and a search link that is always visible */
+.navmore{flex:none;position:relative;margin-left:4px}
+.navmore summary{list-style:none;cursor:pointer;color:#fff;font-weight:700;font-size:14.5px;padding:9px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.45);white-space:nowrap}
+.navmore summary::-webkit-details-marker{display:none}
+.navmore[open] summary,.navmore summary:hover{background:rgba(255,255,255,.14)}
+.navpanel{position:absolute;right:0;top:calc(100% + 8px);z-index:60;background:var(--deep,#141a3e);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:8px;display:grid;grid-template-columns:repeat(2,minmax(150px,1fr));gap:4px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.navpanel a{color:#fff;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
+.navpanel a:hover,.navpanel a[aria-current]{background:rgba(255,255,255,.16)}
+@media(max-width:720px){.top .wrap{position:relative}.navmore{order:3;margin-left:0;margin-right:6px;position:static}.navmore summary{padding:8px 10px;font-size:14px}.top .nav{order:4;width:auto;flex:1 1 0;min-width:0}.navpanel{grid-template-columns:1fr 1fr;left:12px;right:12px;top:100%;width:auto}.top .srchlink{margin-left:auto}.top .cta{margin-left:6px}}
+@media(max-width:640px){.srchlink span{display:none}}
+@media(max-width:480px){.top .brand small{display:none}.top .revlink{padding:7px 6px;margin-left:2px}}

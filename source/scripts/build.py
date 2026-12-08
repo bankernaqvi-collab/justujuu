@@ -35,11 +35,33 @@ data = json.load(open(SRC_JSON, encoding='utf-8'))
 NOTES = json.load(open(NOTES_JSON, encoding='utf-8'))
 GK26 = os.path.join(os.path.dirname(SRC_JSON), 'gk2026.json')
 GK26_TOPICS = {}
+_CA26_DROP = re.compile(r'^(Which pair of details goes with|Which 2026 event matches both|Where did this take place|Which name or detail goes with|Which 2026 event is linked to the place)')
+def _ca26_trim(qs):
+    """Keep the hand-written questions; of the template ones keep at most two per event: one on its date (only a real date, not a bare month)
+    and one linking it to a name or detail. Options of the dropped types mixed people, places, scores and terms."""
+    out, dated, named = [], set(), set()
+    for q in qs:
+        s = q['q']; ans = str(q['o'][q['a']])
+        if _CA26_DROP.match(s): continue
+        m = re.match(r'^When did this take place in 2026: (.+)\?$', s)
+        if m:
+            if not re.search(r'\d', ans) or m.group(1) in dated: continue
+            dated.add(m.group(1))
+        elif s.startswith('Which 2026 event is linked to the date'):
+            if not re.search(r'\d', s.split('date', 1)[1]) or ans in dated: continue
+            dated.add(ans)
+        elif s.startswith('Which 2026 event is linked to'):
+            if ans in named: continue
+            named.add(ans)
+        out.append(q)
+    return out
 # gk2026.json: owner's Dec 2026 banks (parse_gk2026.py); gk_extra.json: Justujuu-written gap topics from the PMS GK audit (make_gk_extra.py)
 for _f in (GK26, os.path.join(os.path.dirname(SRC_JSON), 'gk_extra.json')):
     if not os.path.exists(_f): continue
     for _sn, _tps in json.load(open(_f, encoding='utf-8')).items():
         _sj = next(x for x in data if x['name'] == _sn)
+        if _sn == 'Current Affairs':                         # site review, 8 Dec 2026: template questions repeated one fact and mixed option types
+            for t in _tps: t['qs'] = _ca26_trim(t['qs'])
         _new = [{'name': t['name'], 'qs': t['qs'], 'xl': True, **({'notice': t['notice']} if t.get('notice') else {})} for t in _tps]
         for t in _tps:
             if t.get('notes'): NOTES[f"{_sn}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
@@ -321,6 +343,10 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <meta property="og:type" content="website">
 <meta property="og:url" content="{canon}">
 <meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="{DOMAIN}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#141a3e">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -332,7 +358,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <body data-root="{root}">
 <header class="top"><div class="wrap">
 <a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
-<nav class="nav" aria-label="Main">{navs}</nav><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
+<nav class="nav" aria-label="Main">{navs}</nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel">{navs}</div></details><a class="revlink srchlink" href="{root}search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
 </div></header>
 <main>
 {body}
@@ -385,6 +411,13 @@ def lvchip(q):
     return f'<span class="lv lv{lv}" title="Estimated level">{LVNAME[lv]}</span>' if lv else ''
 def lvattr(q):
     return f' data-lv="{q["lv"]}"' if q.get('lv') else ''
+def badge_text(ex):
+    """The badge as it should read on the day the site is built, so the page is right even before the browser script runs."""
+    if ex.get('badge') == 'Applications open' and ex.get('closing'):
+        try:
+            if _dt.datetime.strptime(ex['closing'], '%d %B %Y').date() < _dt.date.today(): return 'Applications closed · prepare for the test'
+        except ValueError: pass
+    return ex['badge']
 def close_attr(ex):
     """Badges saying 'Applications open' switch to 'Applications closed' in the browser after the last date."""
     if ex.get('badge') != 'Applications open' or not ex.get('closing'): return ''
@@ -433,7 +466,7 @@ EXAMS = [
   'facts': [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'), ('Qualification', 'Graduate (Second Division)'), ('Age', '21 to 32 years on 1 January 2027 (one-time relaxation)'),
             ('Attempts', '4 (one-time relaxation)'), ('Domicile', 'Punjab'), ('General Knowledge paper', 'Paper I: objective (MCQs), 100 marks'), ('GK paper date', 'Phase I: Sunday 10 January 2027 (tentative)'), ('Phase II', 'Remaining papers only for candidates who pass GK'), ('Applications', 'Closed on 30 November 2026')],
   'source': 'PPSC Advertisement No. 12/2026 (8 November 2026) and PPSC public notice of 4 December 2026 (two phases; GK paper tentatively on 10 January 2027).',
-  'extra': '<p><a class="btn red" href="../pms-gk.html">PMS GK 5-week plan to 10 January</a> <a class="btn ghost" href="../pms-syllabus.html">See the full PMS syllabus (all 11 papers)</a></p>', 'full': 100, 'mins': 100,
+  'extra': '<p><a class="btn red" href="../pms-gk.html">PMS GK 5-week plan to 10 January</a> <a class="btn ghost" href="../pms-syllabus.html">See the full PMS syllabus (all 11 papers)</a></p>', 'full': 100, 'mins': 100, 'neg': 0.25,
   'areas': [], 'note': 'PPSC gives no marks for each section, so the mock follows the mix of recent PMS GK papers: General (section h, with world geography, books, history, days and firsts) is the largest part, then current and Pakistan affairs, sciences, English and the rest. Real questions from past PPSC papers are mixed in, marked with their paper. It is for practice; check the current paper pattern on the PPSC website.'},
 ]
 pms_secs = ['Current Affairs', 'Physical Sciences', 'Biological Sciences', 'Environment Studies', 'Food Sciences', CS, 'Basic Mathematics', 'General', 'English', 'Urdu', 'Islamic Studies']
@@ -751,7 +784,7 @@ sheet = f'''<div class="sheet" role="img" aria-label="An answer sheet: practice 
 cards = ''.join(f'''<a class="card" href="mcqs/{s["slug"]}.html"><h3>{e(s["name"])}</h3><p>{e("; ".join(t["name"] for t in s["topics"][:3]))}{"…" if len(s["topics"])>3 else ""}</p></a>''' for s in data)
 
 def exam_card(ex, root=''):
-    b = f'<span class="badge{"" if ex["closing"] else " ok"}"{close_attr(ex)}>{e(ex["badge"])}</span>'
+    b = f'<span class="badge{"" if ex["closing"] else " ok"}"{close_attr(ex)}>{e(badge_text(ex))}</span>'
     when = f'<p><b>Last date: {e(ex["closing"])}</b></p>' if ex['closing'] else ''
     return f'<a class="card" href="{root}exams/{ex["slug"]}.html">{b}<h3>{e(ex["title"])}</h3>{when}<p>Syllabus-wise MCQs, notes and a {ex["full"]}-question mock test with topic-wise analysis.</p></a>'
 
@@ -780,7 +813,7 @@ UPCOMING = [
   'phases': [('2026-12-14', 'Last date to apply: 14 December 2026'), ('2027-06-30', 'Test: date to be announced by FPSC')],
   'links': [('exams/fpsc-senior-auditor-2026.html', 'Senior Auditor mock test'), ('mcqs/accounting-auditing-and-public-finance.html', 'Accounting MCQs'), ('mcqs/english.html', 'English MCQs')]},
  {'org': 'FPSC', 'title': 'CSS 2027 written examination', 'sub': 'Written exam in 19 cities',
-  'phases': [('2026-12-04', 'Send printed application to FPSC by 4 December 2026'), ('2027-01-27', 'Written exam starts 27 January 2027'), ('2027-02-20', 'Written exam in progress')],
+  'phases': [('2026-12-04', 'Send printed application to FPSC by 4 December 2026'), ('2027-01-27', 'Written exam starts 27 January 2027 (tentative; watch for the FPSC date sheet)'), ('2027-02-20', 'Written exam in progress')],
   'links': [('css-written.html', '7-week plan'), ('english.html', 'CSS English'), ('css-past-papers.html', 'Past papers'), ('css.html', 'CSS at a glance')]},
  {'org': 'KPPSC', 'title': 'KP PMS written examination', 'sub': 'PMS Officer BPS-17',
   'phases': [('2026-12-30', 'Compulsory papers from 30 December 2026'), ('2027-01-16', 'Exam in progress: optional papers until 16 January 2027')],
@@ -839,7 +872,7 @@ home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="ki
 </div></div></section>
 <section class="band"><div class="wrap"><h2>Prepare for your exam</h2>
 <div class="tiles">
-<a class="tile t-css" href="css-written.html"><b>CSS 2027 written exam</b><span>From 27 January · <span data-countdown="2027-01-27">7-week plan</span></span></a>
+<a class="tile t-css" href="css-written.html"><b>CSS 2027 written exam</b><span>From 27 January (tentative) · <span data-countdown="2027-01-27">7-week plan</span></span></a>
 <a class="tile t-eng" href="english.html"><b>CSS English</b><span>Essay and Precis: lessons, exercises, progress report</span></a>
 <a class="tile t-world" href="international-events.html"><b>International Events</b><span>World news for your exam, in plain words</span></a>
 <a class="tile t-past" href="past-papers.html"><b>Past papers</b><span>PMS GK 2005–2026 and CSS papers</span></a>
@@ -951,7 +984,7 @@ for ex in EXAMS:
         areas += f'<div class="area" id="area-{slugify(aname)}"><h3>{e(aname)} <span class="note" style="font-weight:400">· about {n} questions in the mock</span></h3><div class="chips">{chips}</div>{rel}</div>'
     when = f' Last date to apply: <b>{e(ex["closing"])}</b>.' if ex['closing'] else ''
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
-<span class="badge{"" if ex["closing"] else " ok"}"{close_attr(ex)}>{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
+<span class="badge{"" if ex["closing"] else " ok"}"{close_attr(ex)}>{e(badge_text(ex))}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Key facts</h2><div class="facts">{facts}</div>{ex["extra"]}
 <p class="note">Source: {e(ex.get("source", "PPSC Advertisement No. 13/2026, published 22 November 2026."))} Always confirm details and apply on the official website, {e(ex.get("site", "ppsc.gop.pk"))}.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
@@ -1086,12 +1119,16 @@ if PAST:
                 f'{e(sj["name"])} questions that appeared in PMS General Knowledge and other PPSC papers, with answers. Each question shows the paper it came from.',
                 html_q, crumb + f' › {e(sj["name"])}', f'Past papers: {sj["name"]}', 'Past papers', f'{sj["name"]} MCQs from real PMS and PPSC past papers, with answers and the paper each question came from. Practise free or attempt them as a test.', urdu=sj['ur'], single_topic=f'Past papers: {sj["name"]}')
     # PMS paper pages
+    def pp_status(k):
+        """Review, 8 Dec 2026: say beside each paper that it is recalled and how complete it is (in words; the owner wants no counts)."""
+        n = len(papers[k])
+        return 'Recalled paper · ' + ('complete or nearly complete' if n >= 95 else 'more than half of the paper' if n >= 50 else 'partial: a selection of the questions')
     for k in pms_papers:
         qs = sorted(papers[k], key=lambda q: q['n'])
         html_q = ''.join(pp_article(i + 1, q, True) for i, q in enumerate(qs))
         urdu = any(q['subj']['ur'] for q in qs)
         pp_page(f'past-papers/{paper_slug(k)}.html', f'{k} Past Paper MCQs with Answers | Justujuu', f'{k} Past Paper',
-                f'Questions from the {e(k)} paper, with answers. Attempt them as a test to see how you would have scored, with a subject-wise analysis.',
+                f'Questions from the {e(k)} paper, with answers. <b>{pp_status(k)}.</b> The questions were rebuilt from archives and candidates\' recollections, in our wording; this is not an official PPSC paper or key. Attempt them as a test, with a subject-wise analysis.',
                 html_q, crumb + f' › {e(k)}', f'{k} past paper', 'Past papers', f'{k} past paper MCQs with answers. Attempt the real PMS General Knowledge questions free on Justujuu.', urdu=urdu)
     # other PPSC papers: one page grouped by paper
     groups, i = '', 0
@@ -1113,7 +1150,7 @@ if PAST:
     # search data
     open(os.path.join(PUB, 'data', 'past-papers.json'), 'w', encoding='utf-8').write(json.dumps({'name': 'Past papers', 'slug': 'past-papers', 'topics': [{'name': sj['name'], 'slug': sj['slug'], 'url': sj['path'], 'qs': [[q['q'], q['o'], q['a']] for q in sj['qs']]} for sj in PAST]}, ensure_ascii=False, separators=(',', ':')))
     # hub
-    pms_cards = ''.join(f'<a class="card" href="past-papers/{paper_slug(k)}.html"><h3>{e(k)}</h3><p>Attempt the questions from this paper</p></a>' for k in pms_papers)
+    pms_cards = ''.join(f'<a class="card" href="past-papers/{paper_slug(k)}.html"><h3>{e(k)}</h3><p><span class="badge" style="background:var(--blue)">{pp_status(k)}</span></p><p>Attempt the questions from this paper</p></a>' for k in pms_papers)
     subj_cards = ''.join(f'<a class="card" href="{sj["path"]}"><h3>{e(sj["name"])}</h3><p>Past paper questions with answers</p></a>' for sj in PAST)
     other_links = ''.join(f'<a href="past-papers/other-ppsc-papers.html#{paper_slug(k)}">{e(k)}</a>' for k in other_papers)
     hub = f"""<section class="band pagehead"><div class="wrap"><h1>Past Papers: PMS and PPSC</h1><p>Questions that actually appeared in PMS General Knowledge papers from 2005 to 2026 and in other PPSC tests, with answers. Attempt a real paper, or take a mixed past-paper mock with a subject-wise analysis.</p>
@@ -1996,12 +2033,12 @@ CSS_TIPS = {'essay': 'Write an outline every day (15 minutes) and one full essay
 css_rows = ''.join(f'<div class="gkweek"><p class="wk">{w} · {d}</p><h3>{e(t)}</h3><p>{e(tip)}</p><p class="pract"><b>Use:</b> {" · ".join(ls)}</p></div>' for w, d, t, ls, tip in CSSWEEKS)
 css_papers = ''.join(f'<h3>{e(n)}</h3><p>{e(CSS_TIPS[k])}</p><p class="pract"><b>Prepare:</b> {lk} · <a href="css-syllabus.html#{k}">syllabus</a></p>' for k, n, _b, lk in CSS_COMP)
 csw_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Written exam 2027</p>
-<h1>CSS 2027 Written Exam: Prepare in 7 Weeks, Free</h1><p>FPSC’s written examination for CSS 2027 starts on <b>Wednesday 27 January 2027</b>. Candidates who passed the MPT and applied for the written exam sit six compulsory papers and their optional subjects.</p>
+<h1>CSS 2027 Written Exam: Prepare in 7 Weeks, Free</h1><p>FPSC’s schedule puts the start of the CSS 2027 written examination on <b>Wednesday 27 January 2027</b>. The date is tentative until FPSC issues the date sheet, so check <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">fpsc.gov.pk</a>. Candidates who passed the MPT and applied for the written exam sit six compulsory papers and their optional subjects.</p>
 <p class="wupd"><span data-countdown="2027-01-27">Coming soon</span> · FPSC schedule for CE-2027</p>
 <div class="btns"><a class="btn red" href="#plan">See the 7-week plan</a><a class="btn ghost" href="english.html">CSS English module</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
 <div class="chips" style="margin-top:14px"><a href="#plan">7-week plan</a><a href="#papers">Paper by paper</a><a href="#optional">Optional subjects</a><a href="#day">Exam days</a></div></div></section>
 <section class="band"><div class="wrap"><h2>The written exam in brief</h2><div class="facts">
-<div class="fact"><span>Starts</span><b>Wed 27 January 2027</b></div><div class="fact"><span>Who sits</span><b>MPT passers who applied</b></div>
+<div class="fact"><span>Starts</span><b>Wed 27 January 2027 (tentative)</b></div><div class="fact"><span>Who sits</span><b>MPT passers who applied</b></div>
 <div class="fact"><span>Total marks</span><b>1,200</b></div><div class="fact"><span>Compulsory</span><b>6 papers, 600 marks</b></div>
 <div class="fact"><span>Optional</span><b>600 marks</b></div><div class="fact"><span>To pass</span><b>600 of 1,200 overall</b></div></div>
 <p class="note" style="margin-top:12px">Also needed: 40% in Essay, in Precis and Composition and in Islamic Studies; 120 of 300 in General Science and Ability, Current Affairs and Pakistan Affairs together; 33% in each optional subject. <a href="css.html#passing">More on passing marks</a>.</p></div></section>
@@ -2012,14 +2049,14 @@ csw_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <div><b>World issues explained</b><span>International Events: the background, the latest news and why it matters for Pakistan.</span></div>
 <div><b>FPSC’s own past papers</b><span>The compulsory papers 2023 to 2026, to practise in three hours.</span></div>
 <div><b>Completely free</b><span>No fees and no sign-up needed to practise; works on your phone.</span></div></div></div></section>
-<section class="band" id="plan"><div class="wrap"><h2>Your 7-week plan to 27 January</h2><p class="note">Every day: 45 minutes of writing (an essay outline one day, a precis or comprehension passage the next), then two hours on the week’s paper: read the notes, practise the MCQs, and write one short answer in your own words. Every Sunday: one full essay in three hours.</p>{css_rows}</div></section>
+<section class="band" id="plan"><div class="wrap"><h2>Your 7-week plan to 27 January (tentative date)</h2><p class="note">Every day: 45 minutes of writing (an essay outline one day, a precis or comprehension passage the next), then two hours on the week’s paper: read the notes, practise the MCQs, and write one short answer in your own words. Every Sunday: one full essay in three hours.</p>{css_rows}</div></section>
 <section class="band soft" id="papers"><div class="wrap prose"><h2>Paper by paper</h2><p class="note">The written papers are answered in writing. Use the MCQs to fix the facts, then practise writing them up: a heading, an introduction, facts and figures, and a conclusion.</p>{css_papers}</div></section>
 <section class="band" id="optional"><div class="wrap prose"><h2>Optional subjects (600 marks)</h2><p>Keep about a third of each day for your optional subjects. For Constitutional Law, use the <a href="law.html">Law section</a> (chapters and the leading cases). For every other optional, practise with FPSC’s <a href="{FPSC_PAPERS}" target="_blank" rel="noopener">previous question papers</a> and see the <a href="css-syllabus.html#optional">optional groups</a>.</p></div></section>
 <section class="band soft" id="day"><div class="wrap prose"><h2>On the exam days</h2><ul><li>Each paper is three hours. Spend the first ten minutes choosing questions and planning answers.</li><li>Divide the time by marks, and attempt every required question; an unanswered question scores nothing.</li><li>Write headings, short paragraphs and a conclusion; underline key facts sparingly.</li><li>Check the date sheet, roll number slip and centre on the <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">FPSC website</a>. FPSC’s announcements are the authority.</li></ul></div></section>
 {wa_band("Follow the Justujuu WhatsApp channel for CSS updates, the date sheet and roll number notices.")}
 {yt_band()}"""
-write('css-written.html', page('css-written.html', 'CSS 2027 Written Exam from 27 January: 7-Week Preparation Plan | Justujuu',
-      'CSS 2027 written examination starts 27 January 2027: a free 7-week plan for the six compulsory papers (Essay, Precis, General Science, Current Affairs, Pakistan Affairs, Islamic Studies) with notes, practice and FPSC past papers.', csw_body, 'css'))
+write('css-written.html', page('css-written.html', 'CSS 2027 Written Exam (tentatively from 27 January): 7-Week Plan | Justujuu',
+      'CSS 2027 written examination is tentatively set to start on 27 January 2027: a free 7-week plan for the six compulsory papers (Essay, Precis, General Science, Current Affairs, Pakistan Affairs, Islamic Studies) with notes, practice and FPSC past papers.', csw_body, 'css'))
 
 # ---------- International Events corner (source/data/world.json, written by hand from news reports) ----------
 WORLD = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'world.json'), encoding='utf-8'))
@@ -2073,8 +2110,10 @@ write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Jus
 <h2>How we use it</h2><p>Only to run your account and show your results and progress. We do not sell your personal information.</p>
 <h2>Where it is stored</h2><p>Accounts and results are stored with Google Firebase, which keeps the data secure. Only you can read your results.</p>
 <h2>Visitor statistics</h2><p>We use Google Analytics to count visits and see which pages are most useful (for example, which pages are opened, from which country or city, and on what kind of device). Google Analytics uses cookies; it does not tell us who you are. You can block it with your browser\'s privacy settings or Google\'s opt-out add-on.</p>
+<h2>Essay examiner</h2><p>When the Essay examiner is switched on and you ask for feedback, the text you submit (your essay, outline, precis or answer) is sent through our server to an artificial-intelligence service run by Anthropic, which writes the feedback. Our server passes the text on and does not keep a copy. Anthropic processes it under its own privacy terms and may keep it for a limited period for safety checks. The marks and feedback are then saved with your progress, in your browser or in your account. Do not put your name, roll number, phone number or other personal details in an essay.</p>
+<h2>Saved in your browser</h2><p>Saved questions, your mistakes list, the daily challenge streak and, until you make an account, your results are kept only in your own browser. Clearing your browser data removes them.</p>
 <h2>Cookies and advertising</h2><p>The site uses your browser's storage to keep you logged in. If we show advertisements in the future, ad providers such as Google may use cookies to show relevant ads, and this policy will be updated.</p>
-<h2>Deleting your data</h2><p>To delete your account and results, contact us through our <a href="{YT}" target="_blank" rel="noopener">YouTube channel</a>.</p></div></section>''', 'about'))
+<h2>Deleting your data and other requests</h2><p>To delete your account, results or essay feedback, or to ask what we hold about you, write to us through the <a href="feedback.html">Feedback page</a>. Messages sent there go privately to the site owner and are not published. Give the email address of your account so that we can find it. You can also reach us through our <a href="{YT}" target="_blank" rel="noopener">YouTube channel</a>.</p></div></section>''', 'about'))
 write('404.html', page('404.html', 'Page not found | Justujuu', 'Page not found.',
   '<section class="band pagehead"><div class="wrap"><h1>Page not found</h1><p>This page does not exist. Try the MCQs list or search.</p><div class="btns"><a class="btn red" href="/mcqs">All MCQs</a><a class="btn ghost" href="/search">Search</a></div></div></section>'))
 
@@ -2083,6 +2122,7 @@ shutil.copy(os.path.join(SRC, 'style.css'), os.path.join(PUB, 'assets', 'style.c
 shutil.copy(os.path.join(SRC, 'app.js'), os.path.join(PUB, 'assets', 'app.js'))
 shutil.copy(os.path.join(SRC, 'revise.js'), os.path.join(PUB, 'assets', 'revise.js'))
 if os.path.exists(os.path.join(SRC, 'english.js')): shutil.copy(os.path.join(SRC, 'english.js'), os.path.join(PUB, 'assets', 'english.js'))
+if os.path.exists(os.path.join(SRC, 'og.png')): shutil.copy(os.path.join(SRC, 'og.png'), os.path.join(PUB, 'assets', 'og.png'))   # share image for WhatsApp and Facebook
 if os.path.isdir(os.path.join(SRC, 'img')): shutil.copytree(os.path.join(SRC, 'img'), os.path.join(PUB, 'assets', 'img'))
 if os.path.isdir(os.path.join(SRC, 'files')): shutil.copytree(os.path.join(SRC, 'files'), os.path.join(PUB, 'assets', 'files'))
 open(os.path.join(PUB, 'assets', 'favicon.svg'), 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><rect width="34" height="34" rx="8" fill="#141a3e"/>' + LOGO.split('aria-hidden="true">')[1])

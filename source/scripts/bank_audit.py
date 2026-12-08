@@ -348,6 +348,7 @@ BASE = {'Everyday Science': 0, 'Islamic Studies': 0, 'General': 1, 'Geography': 
 EASY = re.compile(r'^(What is the capital of|What is the SI unit|What does .{1,12} stand for|What is the full name of|What is the short form of'
                   r'|Which country has .+ as its capital|What is the currency of|Choose the (closest )?(synonym|antonym)|The SI unit of)', re.I)
 HARD = re.compile(r'\b(NOT|EXCEPT|incorrect|correctly matched|in that order|both|neither|least likely|most likely|strengthens|weakens|assumption)\b')
+REASON = re.compile(r'\b(why|because|best explains|best describes|most appropriate|statement|implies|infer|conclusion|follows|distinguish|difference between|principle|applies|should|would|scenario|case of)\b', re.I)
 DETAIL = re.compile(r'\b(how many votes|which round|lasted|scored|margin|per cent|percent|%|million|billion|crore|lakh|km|metres|\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December))\b', re.I)
 
 
@@ -369,6 +370,13 @@ def level(q, subj):
         sc += 1                                              # a wrong option that looks very like the answer
     if q.get('src') and 'PMS' in str(q.get('src')): sc += 1
     if len(re.findall(r'\d+(?:\.\d+)?', s)) >= 3: sc += 1          # several figures: a calculation
+    # Standard (site review, 8 Dec 2026): Advanced is kept for questions that need reasoning, a calculation, a long passage or
+    # a judgement between statements. A question answered by recalling one fact is Basic or Intermediate, however precise the fact.
+    reasoning = (bool(HARD.search(s)) or len(s) > 220 or '\n' in s or bool(REASON.search(s))
+                 or (len(re.findall(r'\d+(?:\.\d+)?', s)) >= 3 and subj in ('Accounting, Auditing and Public Finance', 'Pakistan Economy and Development'))
+                 or subj.startswith(('HAT', 'Mental')) or subj in ('Logical and Analytical Reasoning', 'Reading and Verbal Comprehension',
+                 'Quantitative and Numerical Processing', 'Problem-Solving and Decision-Making', 'Basic Mathematics'))
+    if not reasoning: sc = min(sc, 2)
     q['lv'] = 1 if sc <= 1 else 2 if sc == 2 else 3
     STAT[f'level {q["lv"]}'] += 1
 
