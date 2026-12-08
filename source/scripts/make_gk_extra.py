@@ -2,7 +2,7 @@
 Pairs blocks make one question per item (and a reverse question where the answer is unique in its block and not a lower house);
 wrong options come from other answers in the same block, never equal to the right one. Fixed random seed, so builds are stable."""
 import hashlib, html, json, os, random
-from gk_extra_facts import TOPICS
+from gk_extra_facts import TOPICS, NOTICES
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', 'data', 'gk_extra.json')
 NOTICE = ('Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. '
@@ -33,6 +33,6 @@ for subj, name, blocks in TOPICS:
     ur = subj == 'Urdu'
     head = ('<p dir="rtl" lang="ur">فوری دہرائی کے لیے اہم نکات:</p>' if ur else '<p>Quick-revision table: read it once, then test yourself.</p>')
     table = (f'<div class="tscroll"><table class="qfacts"{" dir=\"rtl\" lang=\"ur\"" if ur else ""}><tbody>' + ''.join(f'<tr><td>{html.escape(a)}</td><td><b>{html.escape(b)}</b></td></tr>' for a, b in rows) + '</tbody></table></div>')
-    out.setdefault(subj, []).append({'name': name, 'qs': qs, 'notice': NOTICE_UR if ur else NOTICE, 'notes': head + table})
+    out.setdefault(subj, []).append({'name': name, 'qs': qs, 'notice': NOTICE_UR if ur else NOTICES.get(name, NOTICE), 'notes': head + table})
     print(subj, '|', name, len(qs))
 json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

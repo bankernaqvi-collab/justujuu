@@ -9652,6 +9652,443 @@
 ],
 "notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
 "notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>In which year did the English East India Company receive its charter?</td><td><b>1600</b></td></tr><tr><td>Who led the East India Company to victory at Plassey in 1757?</td><td><b>Robert Clive</b></td></tr><tr><td>Whom did the British defeat at the Battle of Plassey?</td><td><b>Nawab Siraj-ud-Daulah</b></td></tr><tr><td>Which battle in 1764 confirmed British power in Bengal?</td><td><b>Battle of Buxar</b></td></tr><tr><td>Who was the first Governor-General of Bengal (1773)?</td><td><b>Warren Hastings</b></td></tr><tr><td>Who was the first Governor-General of India (1833)?</td><td><b>Lord William Bentinck</b></td></tr><tr><td>Who was the first Viceroy of India (1858)?</td><td><b>Lord Canning</b></td></tr><tr><td>Who was the last Viceroy of British India?</td><td><b>Lord Mountbatten</b></td></tr><tr><td>Which Governor-General introduced the Permanent Settlement of land revenue in 1793?</td><td><b>Lord Cornwallis</b></td></tr><tr><td>The Doctrine of Lapse is associated with which Governor-General?</td><td><b>Lord Dalhousie</b></td></tr><tr><td>Which British general conquered Sindh in 1843 after the Battle of Miani?</td><td><b>Charles Napier</b></td></tr><tr><td>In which year did the British annex the Punjab?</td><td><b>1849</b></td></tr><tr><td>Who partitioned Bengal in 1905?</td><td><b>Lord Curzon</b></td></tr><tr><td>In which year was the partition of Bengal annulled and the capital moved from Calcutta to Delhi?</td><td><b>1911</b></td></tr><tr><td>Who led the Muslim delegation (the Simla Deputation) to Lord Minto in 1906?</td><td><b>Aga Khan III</b></td></tr><tr><td>Which reforms of 1909 gave Muslims separate electorates?</td><td><b>Minto-Morley Reforms</b></td></tr><tr><td>Which reforms of 1919 introduced dyarchy in the provinces?</td><td><b>Montagu-Chelmsford Reforms</b></td></tr><tr><td>Which law of 1935 gave provincial autonomy?</td><td><b>Government of India Act 1935</b></td></tr><tr><td>Where did the Jallianwala Bagh massacre take place in April 1919?</td><td><b>Amritsar</b></td></tr><tr><td>Who founded the Indian National Congress in 1885?</td><td><b>A. O. Hume</b></td></tr><tr><td>In which year did Sir Syed Ahmad Khan found the Muhammadan Anglo-Oriental College at Aligarh?</td><td><b>1875</b></td></tr><tr><td>Who suggested the name &quot;All-India Muslim League&quot; in 1906?</td><td><b>Nawab Salimullah Khan</b></td></tr><tr><td>In which year did Quaid-e-Azam present his Fourteen Points?</td><td><b>1929</b></td></tr><tr><td>Where were the Round Table Conferences of 1930–32 held?</td><td><b>London</b></td></tr><tr><td>In which year did Allama Iqbal deliver his Allahabad Address?</td><td><b>1930</b></td></tr><tr><td>Who coined the name &quot;Pakistan&quot; in his 1933 pamphlet Now or Never?</td><td><b>Choudhry Rahmat Ali</b></td></tr><tr><td>Who moved the Lahore Resolution on 23 March 1940?</td><td><b>A. K. Fazlul Haq</b></td></tr><tr><td>Where in Lahore was the Lahore Resolution passed?</td><td><b>Minto Park (now Iqbal Park)</b></td></tr><tr><td>Which mission came to India in 1942?</td><td><b>Cripps Mission</b></td></tr><tr><td>On which date was Direct Action Day observed?</td><td><b>16 August 1946</b></td></tr><tr><td>Which plan of 3 June 1947 set out the partition of India?</td><td><b>The Mountbatten Plan</b></td></tr><tr><td>Who drew the boundary between India and Pakistan in 1947?</td><td><b>Sir Cyril Radcliffe</b></td></tr><tr><td>Which commission, with no Indian member, visited India in 1928?</td><td><b>Simon Commission</b></td></tr></tbody></table></div>"
+},
+{
+"name": "Khyber Pakhtunkhwa: Places, People and Facts",
+"qs": [
+{
+"q": "In which district of Khyber Pakhtunkhwa is the Buddhist monastery of Takht-i-Bahi?",
+"o": [
+"Swat",
+"Chitral",
+"Abbottabad",
+"Mardan"
+],
+"a": 3
+},
+{
+"q": "In which district of Khyber Pakhtunkhwa is the Malam Jabba ski resort?",
+"o": [
+"Peshawar",
+"Swat",
+"Chitral",
+"Haripur"
+],
+"a": 1
+},
+{
+"q": "In which district of Khyber Pakhtunkhwa is Lake Saiful Muluk?",
+"o": [
+"Mardan",
+"Swat",
+"Mansehra",
+"Swabi"
+],
+"a": 2
+},
+{
+"q": "In which district of Khyber Pakhtunkhwa is the Kalash valleys of Bumburet, Rumbur and Birir?",
+"o": [
+"Haripur",
+"Chitral",
+"Swabi",
+"Swat"
+],
+"a": 1
+},
+{
+"q": "In which district of Khyber Pakhtunkhwa is the Pakistan Military Academy, Kakul?",
+"o": [
+"Mardan",
+"Abbottabad",
+"Chitral",
+"Swabi"
+],
+"a": 1
+},
+{
+"q": "In which district of Khyber Pakhtunkhwa is the Ghulam Ishaq Khan Institute (GIKI), Topi?",
+"o": [
+"Swabi",
+"Haripur",
+"Mansehra",
+"Abbottabad"
+],
+"a": 0
+},
+{
+"q": "In which district of Khyber Pakhtunkhwa is the Mahabat Khan Mosque?",
+"o": [
+"Chitral",
+"Swat",
+"Mardan",
+"Peshawar"
+],
+"a": 3
+},
+{
+"q": "In which district of Khyber Pakhtunkhwa is Khanpur Dam?",
+"o": [
+"Swabi",
+"Peshawar",
+"Chitral",
+"Haripur"
+],
+"a": 3
+},
+{
+"q": "What is the capital of Khyber Pakhtunkhwa?",
+"o": [
+"Abbottabad",
+"Mingora",
+"Peshawar",
+"Mardan"
+],
+"a": 2
+},
+{
+"q": "What was Khyber Pakhtunkhwa called before 2010?",
+"o": [
+"North-West Frontier Province (NWFP)",
+"Sarhad Union",
+"Pakhtunistan",
+"Frontier Agencies Province"
+],
+"a": 0
+},
+{
+"q": "Which constitutional amendment renamed NWFP as Khyber Pakhtunkhwa?",
+"o": [
+"19th Amendment (2011)",
+"17th Amendment (2003)",
+"18th Amendment (2010)",
+"25th Amendment (2018)"
+],
+"a": 2
+},
+{
+"q": "Which constitutional amendment merged FATA into Khyber Pakhtunkhwa?",
+"o": [
+"21st Amendment (2015)",
+"18th Amendment (2010)",
+"23rd Amendment (2017)",
+"25th Amendment (2018)"
+],
+"a": 3
+},
+{
+"q": "In 1947, how did the North-West Frontier Province decide to join Pakistan?",
+"o": [
+"By an award of the Boundary Commission",
+"By the accession of a ruler",
+"Through a referendum",
+"By a vote of the provincial assembly"
+],
+"a": 2
+},
+{
+"q": "Khyber Pakhtunkhwa shares an international border with which country?",
+"o": [
+"Afghanistan",
+"China",
+"Iran",
+"India"
+],
+"a": 0
+},
+{
+"q": "Jamrud Fort, built by the Sikh general Hari Singh Nalwa in 1836, guards the mouth of which pass?",
+"o": [
+"Khyber Pass",
+"Malakand Pass",
+"Kohat Pass",
+"Lowari Pass"
+],
+"a": 0
+},
+{
+"q": "Which pass links Peshawar with Afghanistan through Torkham?",
+"o": [
+"Bolan Pass",
+"Khunjerab Pass",
+"Khyber Pass",
+"Babusar Pass"
+],
+"a": 2
+},
+{
+"q": "Which is the highest peak of the Hindu Kush, in Chitral?",
+"o": [
+"Nanga Parbat",
+"K2",
+"Rakaposhi",
+"Tirich Mir"
+],
+"a": 3
+},
+{
+"q": "Which tunnel links Dir with Chitral all year round?",
+"o": [
+"Attabad Tunnel",
+"Lowari Tunnel",
+"Khojak Tunnel",
+"Kohat Tunnel"
+],
+"a": 1
+},
+{
+"q": "The Kohat Tunnel, between Peshawar and Kohat, was built with the help of which country?",
+"o": [
+"China",
+"South Korea",
+"Japan",
+"Germany"
+],
+"a": 2
+},
+{
+"q": "Tarbela Dam, in Khyber Pakhtunkhwa, is built on which river?",
+"o": [
+"Swat",
+"Kabul",
+"Indus",
+"Jhelum"
+],
+"a": 2
+},
+{
+"q": "Warsak Dam near Peshawar is built on which river?",
+"o": [
+"Indus",
+"Kunhar River",
+"Swat River",
+"Kabul River"
+],
+"a": 3
+},
+{
+"q": "Which river flows through the Kaghan Valley?",
+"o": [
+"Swat River",
+"Kurram River",
+"Kunhar River",
+"Panjkora River"
+],
+"a": 2
+},
+{
+"q": "Near which town does the Kabul River join the Indus?",
+"o": [
+"Attock",
+"Dera Ismail Khan",
+"Mianwali",
+"Nowshera"
+],
+"a": 0
+},
+{
+"q": "Which pass links the Kaghan Valley with Chilas in Gilgit-Baltistan?",
+"o": [
+"Lowari Pass",
+"Khyber Pass",
+"Khunjerab Pass",
+"Babusar Pass"
+],
+"a": 3
+},
+{
+"q": "Which ancient civilisation, famous for its Buddhist sculpture, flourished in the Peshawar valley?",
+"o": [
+"Mesopotamian",
+"Mehrgarh",
+"Indus Valley",
+"Gandhara"
+],
+"a": 3
+},
+{
+"q": "Takht-i-Bahi in Mardan is the ruin of what?",
+"o": [
+"A Mughal fort",
+"A Buddhist monastery",
+"A British cantonment",
+"A Sikh gurdwara"
+],
+"a": 1
+},
+{
+"q": "Who founded the Khudai Khidmatgar (Servants of God) movement?",
+"o": [
+"Khan Abdul Wali Khan",
+"Sahibzada Abdul Qayyum Khan",
+"Khan Abdul Ghaffar Khan",
+"Abdul Qaiyum Khan"
+],
+"a": 2
+},
+{
+"q": "Which leader was called the \"Frontier Gandhi\"?",
+"o": [
+"Dr Khan Sahib",
+"Abdul Samad Achakzai",
+"Khan Abdul Ghaffar Khan",
+"Khan Abdul Wali Khan"
+],
+"a": 2
+},
+{
+"q": "Who founded Islamia College Peshawar in 1913 together with Sir George Roos-Keppel?",
+"o": [
+"Khan Abdul Ghaffar Khan",
+"Sahibzada Abdul Qayyum Khan",
+"Sir Syed Ahmad Khan",
+"Dr Khan Sahib"
+],
+"a": 1
+},
+{
+"q": "Rahman Baba, whose shrine is in Peshawar, was a great poet of which language?",
+"o": [
+"Hindko",
+"Khowar",
+"Persian",
+"Pashto"
+],
+"a": 3
+},
+{
+"q": "Which 17th-century Pashto poet was also a chief of the Khattak tribe who fought the Mughals?",
+"o": [
+"Hamza Shinwari",
+"Ghani Khan",
+"Khushal Khan Khattak",
+"Rahman Baba"
+],
+"a": 2
+},
+{
+"q": "In which Peshawar bazaar did British troops fire on unarmed protesters on 23 April 1930?",
+"o": [
+"Qissa Khwani Bazaar",
+"Raja Bazaar",
+"Mina Bazaar",
+"Anarkali Bazaar"
+],
+"a": 0
+},
+{
+"q": "Which language is mainly spoken in Chitral?",
+"o": [
+"Balti",
+"Hindko",
+"Khowar",
+"Shina"
+],
+"a": 2
+},
+{
+"q": "Hindko is mainly spoken in which parts of Khyber Pakhtunkhwa?",
+"o": [
+"Chitral",
+"Bannu",
+"Waziristan",
+"Hazara and Peshawar city"
+],
+"a": 3
+},
+{
+"q": "Abbottabad is named after which British officer?",
+"o": [
+"Robert Warburton",
+"John Nicholson",
+"James Abbott",
+"Herbert Edwardes"
+],
+"a": 2
+},
+{
+"q": "Which former princely states became part of the province in 1969?",
+"o": [
+"Swat, Dir and Chitral",
+"Hunza, Nagar and Gilgit",
+"Kalat, Kharan and Makran",
+"Bahawalpur, Khairpur and Kalat"
+],
+"a": 0
+},
+{
+"q": "How many divisions does Khyber Pakhtunkhwa have?",
+"o": [
+"10",
+"5",
+"7",
+"9"
+],
+"a": 2
+},
+{
+"q": "How many seats does the Khyber Pakhtunkhwa Assembly have since the merger of FATA?",
+"o": [
+"99",
+"124",
+"168",
+"145"
+],
+"a": 3
+},
+{
+"q": "In which year was the Peshawar High Court set up as a separate high court?",
+"o": [
+"1947",
+"1956",
+"1973",
+"1970"
+],
+"a": 3
+},
+{
+"q": "In which year was the University of Peshawar founded?",
+"o": [
+"1950",
+"1947",
+"1962",
+"1913"
+],
+"a": 0
+},
+{
+"q": "Which historic fort in Peshawar now houses the headquarters of the Frontier Corps?",
+"o": [
+"Rohtas Fort",
+"Bala Hisar Fort",
+"Derawar Fort",
+"Jamrud Fort"
+],
+"a": 1
+},
+{
+"q": "Which motorway links Islamabad with Peshawar?",
+"o": [
+"M-2",
+"M-1",
+"M-3",
+"M-5"
+],
+"a": 1
+},
+{
+"q": "Which city is the headquarters of Hazara Division?",
+"o": [
+"Abbottabad",
+"Haripur",
+"Mansehra",
+"Battagram"
+],
+"a": 0
+}
+],
+"notice": "Written by Justujuu for KPPSC tests such as the ASI Traffic Warden written exam (GK and Current Affairs paper). Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>the Buddhist monastery of Takht-i-Bahi</td><td><b>Mardan</b></td></tr><tr><td>the Malam Jabba ski resort</td><td><b>Swat</b></td></tr><tr><td>Lake Saiful Muluk</td><td><b>Mansehra</b></td></tr><tr><td>the Kalash valleys of Bumburet, Rumbur and Birir</td><td><b>Chitral</b></td></tr><tr><td>the Pakistan Military Academy, Kakul</td><td><b>Abbottabad</b></td></tr><tr><td>the Ghulam Ishaq Khan Institute (GIKI), Topi</td><td><b>Swabi</b></td></tr><tr><td>the Mahabat Khan Mosque</td><td><b>Peshawar</b></td></tr><tr><td>Khanpur Dam</td><td><b>Haripur</b></td></tr><tr><td>What is the capital of Khyber Pakhtunkhwa?</td><td><b>Peshawar</b></td></tr><tr><td>What was Khyber Pakhtunkhwa called before 2010?</td><td><b>North-West Frontier Province (NWFP)</b></td></tr><tr><td>Which constitutional amendment renamed NWFP as Khyber Pakhtunkhwa?</td><td><b>18th Amendment (2010)</b></td></tr><tr><td>Which constitutional amendment merged FATA into Khyber Pakhtunkhwa?</td><td><b>25th Amendment (2018)</b></td></tr><tr><td>In 1947, how did the North-West Frontier Province decide to join Pakistan?</td><td><b>Through a referendum</b></td></tr><tr><td>Khyber Pakhtunkhwa shares an international border with which country?</td><td><b>Afghanistan</b></td></tr><tr><td>Jamrud Fort, built by the Sikh general Hari Singh Nalwa in 1836, guards the mouth of which pass?</td><td><b>Khyber Pass</b></td></tr><tr><td>Which pass links Peshawar with Afghanistan through Torkham?</td><td><b>Khyber Pass</b></td></tr><tr><td>Which is the highest peak of the Hindu Kush, in Chitral?</td><td><b>Tirich Mir</b></td></tr><tr><td>Which tunnel links Dir with Chitral all year round?</td><td><b>Lowari Tunnel</b></td></tr><tr><td>The Kohat Tunnel, between Peshawar and Kohat, was built with the help of which country?</td><td><b>Japan</b></td></tr><tr><td>Tarbela Dam, in Khyber Pakhtunkhwa, is built on which river?</td><td><b>Indus</b></td></tr><tr><td>Warsak Dam near Peshawar is built on which river?</td><td><b>Kabul River</b></td></tr><tr><td>Which river flows through the Kaghan Valley?</td><td><b>Kunhar River</b></td></tr><tr><td>Near which town does the Kabul River join the Indus?</td><td><b>Attock</b></td></tr><tr><td>Which pass links the Kaghan Valley with Chilas in Gilgit-Baltistan?</td><td><b>Babusar Pass</b></td></tr><tr><td>Which ancient civilisation, famous for its Buddhist sculpture, flourished in the Peshawar valley?</td><td><b>Gandhara</b></td></tr><tr><td>Takht-i-Bahi in Mardan is the ruin of what?</td><td><b>A Buddhist monastery</b></td></tr><tr><td>Who founded the Khudai Khidmatgar (Servants of God) movement?</td><td><b>Khan Abdul Ghaffar Khan</b></td></tr><tr><td>Which leader was called the &quot;Frontier Gandhi&quot;?</td><td><b>Khan Abdul Ghaffar Khan</b></td></tr><tr><td>Who founded Islamia College Peshawar in 1913 together with Sir George Roos-Keppel?</td><td><b>Sahibzada Abdul Qayyum Khan</b></td></tr><tr><td>Rahman Baba, whose shrine is in Peshawar, was a great poet of which language?</td><td><b>Pashto</b></td></tr><tr><td>Which 17th-century Pashto poet was also a chief of the Khattak tribe who fought the Mughals?</td><td><b>Khushal Khan Khattak</b></td></tr><tr><td>In which Peshawar bazaar did British troops fire on unarmed protesters on 23 April 1930?</td><td><b>Qissa Khwani Bazaar</b></td></tr><tr><td>Which language is mainly spoken in Chitral?</td><td><b>Khowar</b></td></tr><tr><td>Hindko is mainly spoken in which parts of Khyber Pakhtunkhwa?</td><td><b>Hazara and Peshawar city</b></td></tr><tr><td>Abbottabad is named after which British officer?</td><td><b>James Abbott</b></td></tr><tr><td>Which former princely states became part of the province in 1969?</td><td><b>Swat, Dir and Chitral</b></td></tr><tr><td>How many divisions does Khyber Pakhtunkhwa have?</td><td><b>7</b></td></tr><tr><td>How many seats does the Khyber Pakhtunkhwa Assembly have since the merger of FATA?</td><td><b>145</b></td></tr><tr><td>In which year was the Peshawar High Court set up as a separate high court?</td><td><b>1970</b></td></tr><tr><td>In which year was the University of Peshawar founded?</td><td><b>1950</b></td></tr><tr><td>Which historic fort in Peshawar now houses the headquarters of the Frontier Corps?</td><td><b>Bala Hisar Fort</b></td></tr><tr><td>Which motorway links Islamabad with Peshawar?</td><td><b>M-1</b></td></tr><tr><td>Which city is the headquarters of Hazara Division?</td><td><b>Abbottabad</b></td></tr></tbody></table></div>"
 }
 ],
 "Islamic Studies": [

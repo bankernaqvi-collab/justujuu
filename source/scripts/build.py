@@ -705,6 +705,38 @@ EXAMS.append(
             ('General knowledge: Pakistan affairs', 5, [('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah')])],
   'note': 'The typing test (10%) and the essay (20%) are separate: practise them with the typing speed test and the Essay examiner.'})
 
+# KPPSC ASI (Traffic Warden System), KP Police, Advertisement 07/2026 S.No. 1 (owner's screenshot of the advertisement, 8 Dec 2026);
+# written exam 9-12 Feb 2027 per KPPSC's "3rd Schedule 2027" (listed on kppsc.gov.pk; dates as reported by pakera.pk, 8 Dec 2026)
+KP_T = ('Pakistan Studies', 'Khyber Pakhtunkhwa: Places, People and Facts')
+EXAMS.append(
+ {'slug': 'kppsc-asi-traffic-warden-2027', 'short': 'KPPSC ASI Traffic Warden', 'org': 'KPPSC',
+  'title': 'KPPSC ASI (Traffic Warden System) Written Exam 2027', 'badge': 'Written exam: 9–12 February 2027', 'closing': '', 'site': 'kppsc.gov.pk',
+  'intro': 'KPPSC is recruiting 123 Assistant Sub-Inspectors (BPS-11) for the Traffic Warden System of Khyber Pakhtunkhwa Police (Advertisement No. 07/2026). Candidates who passed the physical endurance test now sit four written papers of one hour each, from 9 to 12 February 2027. This page covers all four papers; the mock test below practises the General Knowledge and Current Affairs paper and the Computer Literacy paper.',
+  'facts': [('Posts', '123 Assistant Sub-Inspectors of Police (BPS-11), Traffic Warden System, KP Police'), ('Advertisement', 'KPPSC No. 07/2026, Serial No. 1 (last date to apply was 14 May 2026)'),
+            ('Qualification', 'Higher Secondary School Certificate (intermediate) or equivalent'), ('Age', '18 to 25 years'),
+            ('Stages', 'Physical endurance test → written exam → psychological test → viva voce; then medical examination'),
+            ('Written exam', 'Urdu Essay and Comprehension 75, English Essay and Comprehension 75, General Knowledge and Current Affairs 50, Computer Literacy (MS Word, PowerPoint, Excel, internet and email) 50; one hour each'),
+            ('Viva voce', '50 marks; total 300'), ('Qualifying marks', '40% in each paper'),
+            ('Written exam dates', '9 to 12 February 2027, 10:00 to 11:00 am each day (provisional; KPPSC sends call letters about 15 days before)')],
+  'source': 'KPPSC Advertisement No. 07/2026 and KPPSC’s 3rd Schedule 2027 for the written examination (Adv 07/2026, S.No. 1). Always confirm dates and your centre on kppsc.gov.pk.',
+  'extra': '<h3>The four written papers</h3><div class="scroll"><table><thead><tr><th>Date (2027)</th><th>Paper</th><th class="num">Marks</th><th>Prepare on Justujuu</th></tr></thead><tbody>'
+           '<tr><td>Tue 9 February</td><td>Urdu Essay and Comprehension</td><td class="num">75</td><td><a href="../mcqs/urdu.html">Urdu grammar, idioms and literature</a> and the <a href="ppsc-pms-urdu.html">Urdu mock</a></td></tr>'
+           '<tr><td>Wed 10 February</td><td>English Essay and Comprehension</td><td class="num">75</td><td><a href="../english/essay-corner.html">Essay corner</a>, <a href="../english/precis-corner.html">Precis and comprehension corner</a> and the <a href="../english/essay-examiner.html">Essay examiner</a></td></tr>'
+           '<tr><td>Thu 11 February</td><td>General Knowledge and Current Affairs</td><td class="num">50</td><td><a href="../mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html">Khyber Pakhtunkhwa facts</a>, <a href="../mcqs/current-affairs.html">Current Affairs 2026</a> and the mock below</td></tr>'
+           '<tr><td>Fri 12 February</td><td>Computer Literacy: MS Word, PowerPoint, Excel, internet and email</td><td class="num">50</td><td><a href="../mcqs/computer-science-and-information-technology.html">Computer MCQs and notes</a> and the mock below</td></tr>'
+           '</tbody></table></div><p class="note">Each paper is one hour, 10:00 to 11:00 am; reporting time 9:00 am. You need 40% in every paper. KPPSC has not said which papers are objective (MCQs) and which are written, so prepare both: practise MCQs here and write one short essay and one comprehension answer in Urdu and in English every few days.</p>'
+           '<h3>Tips for the essay and comprehension papers</h3><ul><li>Plan for five minutes: a clear opening line, three body paragraphs with one idea each, and a short conclusion.</li><li>Topics for police posts are often on road safety, traffic discipline, public service, drugs, terrorism, the role of the police and social problems.</li><li>In comprehension, answer in your own words, keep to the passage, and write the title last.</li></ul>',
+  'full': 100, 'mins': 120, 'pass': 40,
+  'areas': [('GK: Khyber Pakhtunkhwa', 8, [KP_T], []),
+            ('GK: Pakistan affairs, history and geography', 8, [('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah'), ('Geography', 'Geography of Pakistan')], ['pakistan-affairs', 'geography-pakistan']),
+            ('Current affairs: Pakistan 2026', 12, [('Current Affairs', t) for t in GK26_TOPICS.get('Current Affairs', [])] + [('Current Affairs', 'Evolving Situation in Pakistan and the World, and Important Events (2025–26)')], ['current-affairs-2026', 'current-affairs']),
+            ('Current affairs: world and international organizations', 8, [('Current Affairs', 'Global Issues'), ('Current Affairs', 'Mixed Current Affairs')] + [('International Organizations', t) for t in GK26_TOPICS.get('International Organizations', [])], ['current-affairs', 'international-organizations']),
+            ('GK: general knowledge, science and sports', 14, [('General', 'General Knowledge'), ('Geography', 'Countries and Capitals'), ('General', 'Famous Inventions, Discoveries, Laws and Theories'), ('General', 'Sports: Cricket'), ('General', 'Famous Firsts: World and Pakistan')], ['general-knowledge', 'everyday-science', 'sports']),
+            ('Computer literacy: MS Word, Excel and PowerPoint', 22, [(CS, 'Data Processing; MS Word, MS Excel and MS PowerPoint')], ['ms-office']),
+            ('Computer literacy: internet and email', 14, [(CS, 'Communication Technology: Networking, Email and Social Media')] + ([S('MS Office, Internet and Email')] if SCP else []), ['networking', 'ms-office']),
+            ('Computer literacy: computer basics', 14, [(CS, 'Basic Computer Studies'), (CS, 'Computer Hardware and Software Fundamentals')], ['computer-basics', 'information-security'])],
+  'note': 'The mock has 50 GK and current-affairs questions and 50 computer-literacy questions, as in the 50-mark papers. KPPSC has not announced the number of questions; 40% in each paper is the qualifying mark. The Urdu and English essay and comprehension papers are written: practise them with the links above.'})
+
 # FPSC Senior Auditor (BS-16), Consolidated Advertisement No. 4-B/2026 (Balochistan quota)
 ACC = 'Accounting, Auditing and Public Finance'
 acc_t = docs(ACC)
@@ -831,6 +863,9 @@ UPCOMING = [
  {'org': 'FPSC', 'title': 'CSS 2027 written examination', 'sub': 'Written exam in 19 cities',
   'phases': [('2026-12-04', 'Send printed application to FPSC by 4 December 2026'), ('2027-01-27', 'Written exam starts 27 January 2027 (tentative; watch for the FPSC date sheet)'), ('2027-02-20', 'Written exam in progress')],
   'links': [('css-written.html', '7-week plan'), ('english.html', 'CSS English'), ('css-past-papers.html', 'Past papers'), ('css.html', 'CSS at a glance')]},
+ {'org': 'KPPSC', 'title': 'ASI (Traffic Warden System), KP Police', 'sub': '123 posts · BPS-11 · Advertisement 07/2026 · for candidates who passed the physical test',
+  'phases': [('2027-02-12', 'Written exam 9–12 February 2027: Urdu, English, GK and Current Affairs, Computer Literacy (10–11 am daily; call letters about 15 days before)'), ('2027-06-30', 'Psychological test and viva for those with 40% in every paper: dates by KPPSC')],
+  'links': [('exams/kppsc-asi-traffic-warden-2027.html', 'ASI mock and syllabus'), ('mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html', 'Khyber Pakhtunkhwa GK'), ('mcqs/computer-science-and-information-technology.html', 'Computer MCQs')]},
  {'org': 'KPPSC', 'title': 'KP PMS written examination', 'sub': 'PMS Officer BPS-17',
   'phases': [('2026-12-30', 'Compulsory papers from 30 December 2026'), ('2027-01-16', 'Exam in progress: optional papers until 16 January 2027')],
   'links': [('mcqs.html', 'Practise MCQs'), ('notes.html', 'Study notes')]},
@@ -2211,13 +2246,15 @@ app_screen('start.html', 'Justujuu app: PMS, CSS and PPSC preparation | Justujuu
 {_ico('start-more.html', '✨', 'More', 'Results, offline ›', '#7d8bb0', '#3b4664')}
 </div>""")
 _sub = lambda t, d: f'<div class="atop"><a class="aback" href="start.html" aria-label="Back">‹</a><b class="atitle">{t}</b><span style="width:42px"></span></div><p class="agreet"><b>{d}</b></p>'
-app_screen('start-exams.html', 'Other exams | Justujuu app', 'CSS, Mental Ability, HAT, Supreme Court jobs and current affairs.',
+app_screen('start-exams.html', 'Other exams | Justujuu app', 'CSS, Mental Ability, HAT, Supreme Court, police jobs and current affairs.',
   _sub('Other exams', 'Pick your exam') + f"""<div class="atiles">
 {_ico('css-written.html', '🏛️', 'CSS 2027', 'Written exam plan', '#1fb598', '#0b5a4c')}
 {_ico('english.html', '✍️', 'CSS English', 'Essay and Precis', '#6f8cff', '#364fc7')}
 {_ico('pms-mental-ability.html', '🧠', 'Mental ability', 'PMS Paper II', '#ff7fb0', '#c2306b')}
 {_ico('hat.html', '🧩', 'HAT', 'Verbal, analytical, quant', '#8f78ff', '#4a35c0')}
 {_ico('supreme-court.html', '👨‍⚖️', 'Supreme Court', 'Notes and mocks', '#c4a93a', '#6b5713')}
+{_ico('exams/kppsc-asi-traffic-warden-2027.html', '🚦', 'KP ASI Traffic', 'Written exam, Feb 2027', '#ff9f43', '#c0392b')}
+{_ico('exams/psca-police-communication-officer-2026.html', '📡', 'Police PCO', 'Punjab Safe Cities mock', '#5bc0eb', '#1d6fa3')}
 {_ico('mcqs/current-affairs.html', '📰', 'Current affairs', 'Pakistan 2026 and more', '#19bfdc', '#0a6f8a')}
 {_ico('international-events.html', '🌍', 'World events', 'News in plain words', '#3fd087', '#147a45')}
 {_ico('exams.html', '📋', 'All exams', 'PPSC, FPSC, NTS, ETC', '#7d8bb0', '#3b4664')}

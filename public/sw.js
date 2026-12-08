@@ -1,5 +1,5 @@
 /* Justujuu service worker: offline practice. Written by build.py from source/assets/sw.template.js; do not edit public/sw.js by hand. */
-const VERSION = '20261208182548';
+const VERSION = '20261208211003';
 const PRE = 'jj-pre-' + VERSION;          // app shell, replaced on every build
 const RUN = 'jj-run';                      // pages and data the student opened or saved; kept across builds
 const PRECACHE = ["/", "/index.html", "/start.html", "/start-exams.html", "/start-more.html", "/pms-gk.html", "/revision.html", "/offline.html", "/app.html", "/assets/style.css", "/assets/app.js", "/assets/revise.js", "/assets/firebase-config.js", "/assets/favicon.svg", "/assets/icons/icon-192.png", "/manifest.webmanifest", "/data/daily/2026-12.json", "/data/daily/2027-01.json"];
