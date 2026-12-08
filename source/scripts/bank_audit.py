@@ -409,6 +409,9 @@ def run(data, past):
     QF = {(x['q'], x['a']): x['w'] for x in json.load(open(qf, encoding='utf-8'))} if os.path.exists(qf) else {}
     bx = os.path.join(HERE, '..', 'data', 'explanations.json')
     BX = json.load(open(bx, encoding='utf-8')) if os.path.exists(bx) else {}
+    # fuller explanations (Dec 2026, owner's list item 6) replace one-line ones that only restated the answer
+    rx_ = os.path.join(HERE, '..', 'data', 'explanations_rich.json')
+    RX = json.load(open(rx_, encoding='utf-8')) if os.path.exists(rx_) else {}
     for s in data:
         qs = [q for t in s['topics'] for q in t['qs'] if isinstance(q, dict)]
         for q in qs: grammar(q)
@@ -450,6 +453,8 @@ def run(data, past):
                     STAT['better wrong options (matched after polish)'] += 1
                 x = x or BX.get(f"{q['q']}|{a_}")              # keys may use the polished text too
                 if x and not q.get('ex'): q['ex'] = x; STAT['explanations: written for bank questions'] += 1
+                r_ = RX.get(f"{q['q']}|{a_}")
+                if r_: q['ex'] = r_; STAT['explanations: fuller explanation'] += 1
                 explain(q); reference(q); level(q, s['name'])
         # a polished stem can repeat another question in the subject word for word: keep the copy in the
         # more specific topic ("Countries and Capitals" rather than the general "Geography" topic)

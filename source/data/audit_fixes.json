@@ -573,6 +573,19 @@
    "a": 0,
    "ex": "Eugene Meyer was the first President of the World Bank and served only from June to December 1946. John J. McCloy followed (1947–1949) and Eugene Black after him (1949–1962).",
    "ref": "World Bank, Past Presidents (worldbank.org)"
+  },
+  {
+   "match": "What is the full name of BRICS?",
+   "q": "What do the letters in BRICS stand for?",
+   "o": [
+    "Brazil, Russia, India, China and South Africa",
+    "Britain, Russia, India, Canada and Singapore",
+    "Brazil, Romania, Indonesia, Chile and Saudi Arabia",
+    "Bangladesh, Russia, Iran, China and Sri Lanka"
+   ],
+   "a": 0,
+   "ex": "BRICS is formed from the initials of its first five members: Brazil, Russia, India and China (BRIC, first summit 2009), joined by South Africa in 2010. It has since expanded (Egypt, Ethiopia, Iran and the UAE in 2024, Indonesia in 2025) but kept the name. It has no permanent secretariat.",
+   "ref": "BRICS official information (brics.br / brics-russia2024.ru), checked Dec 2026"
   }
  ],
  "drop": [],
