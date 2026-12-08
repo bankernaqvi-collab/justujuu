@@ -2202,7 +2202,9 @@ app_screen('start.html', 'Justujuu app: PMS, CSS and PPSC preparation | Justujuu
 {_ico('exams.html', '📝', 'Mock tests', _G('#d23f5a', '#8e1f3a'))}
 {_ico('notes.html', '📖', 'Notes', _G('#19b58f', '#0f6b5c'))}
 {_ico('past-papers.html', '🗂️', 'Past papers', _G('#f5b93a', '#c97a10'))}
-{_ico('start-exams.html', '🎓', 'Other exams ›', _G('#9b5cf6', '#5b2fb5'))}
+{_ico('law-gat.html', '⚖️', 'LAW-GAT', _G('#b0475a', '#7a2e3b'))}
+{_ico('lat.html', '🎓', 'LAT', _G('#e8873a', '#a1491b'))}
+{_ico('start-exams.html', '🏛️', 'Other exams ›', _G('#9b5cf6', '#5b2fb5'))}
 {_ico('start-more.html', '✨', 'More ›', _G('#6b7896', '#3b4664'))}
 </div>""")
 _sub = lambda t: f'<div class="atop"><a class="aback" href="start.html" aria-label="Back">‹</a><b class="atitle">{t}</b><span style="width:40px"></span></div>'
@@ -2211,8 +2213,6 @@ app_screen('start-exams.html', 'Other exams | Justujuu app', 'CSS, Mental Abilit
 {_ico('css-written.html', '🏛️', 'CSS 2027', _G('#12907a', '#0b5a4c'))}
 {_ico('english.html', '✍️', 'CSS English', _G('#5c7cfa', '#364fc7'))}
 {_ico('pms-mental-ability.html', '🧠', 'Mental ability', _G('#ff6fa3', '#c2306b'))}
-{_ico('law-gat.html', '⚖️', 'LAW-GAT', _G('#b0475a', '#7a2e3b'))}
-{_ico('lat.html', '🎓', 'LAT', _G('#e8873a', '#a1491b'))}
 {_ico('hat.html', '🧩', 'HAT', _G('#7b61ff', '#4a35c0'))}
 {_ico('supreme-court.html', '👨‍⚖️', 'Supreme Court', _G('#a08a2c', '#5a4a12'))}
 {_ico('mcqs/current-affairs.html', '📰', 'Current affairs', _G('#00a8c6', '#0a6f8a'))}
