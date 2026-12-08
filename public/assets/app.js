@@ -599,7 +599,7 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
   if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) {
     const b = document.querySelector('header.top .brand'); if (b) b.href = root + 'start.html';
   }
-  const here = location.pathname.replace(/\/$/, '/start.html');
+  const here = location.pathname.replace(/\/$/, '/start.html').replace(/start-(exams|more)\.html$/, 'start.html');
   document.querySelectorAll('.tabbar a').forEach(a => {
     const p = new URL(a.href).pathname, dir = p.replace('.html', '/');
     if (here === p || here.startsWith(dir) || (p.endsWith('/exams.html') && here.includes('/exams/'))) a.classList.add('on');

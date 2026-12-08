@@ -531,3 +531,9 @@ body.standalone .fbfloat{bottom:12px}
  header.top{position:sticky;top:0;z-index:50}
  .appback{display:block;background:none;border:0;color:#fff;font-size:30px;line-height:1;padding:0 10px 4px 0;cursor:pointer}
 }
+.agrid.big{grid-template-columns:repeat(3,1fr);gap:26px 10px;margin-top:6px}
+.agrid.big .aico{font-size:14.5px;gap:9px}
+.agrid.big .aico i{width:84px;height:84px;border-radius:25px;font-size:40px}
+.aback{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;color:#fff;text-decoration:none;font-size:28px;line-height:1;padding-bottom:4px}
+.atitle{font-size:20px}
+.atop{margin-bottom:22px}
