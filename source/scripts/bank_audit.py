@@ -2,7 +2,8 @@
 
 Passes, in order, over every subject (and the past papers):
   1. audit_fixes.json  - hand corrections: edit a question, drop it, or add new ones (dated facts that changed).
-  2. grammar           - rewrites of machine-made question templates into plain English.
+  2. grammar           - rewrites of machine-made question templates into plain English (and, after the
+                         dedupe, a topic-aware 'polish' of the rest: articles, tense, capitals).
   3. clarify           - the same question asked with answers of different kinds (a year in one, a place in
                          another) gets "which year" / "where" so the question has one right answer.
   4. dedupe            - within a subject, the same fact asked twice (same answer, near-identical wording)
@@ -55,6 +56,219 @@ def grammar(q):
             return
 
 
+# ---------- 2b. polish: topic-aware rewrites of the remaining machine templates (Dec 2026, owner's list item 3) ----------
+ORD = ('First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth|Thirteenth|Fourteenth|Fifteenth'
+       '|Sixteenth|Seventeenth|Eighteenth|Nineteenth|Twentieth')
+THE_INIT = ('UN|IMF|WTO|OIC|SCO|ECO|ADB|AIIB|IsDB|WHO|ILO|ICJ|IAEA|EU|AU|GCC|FATF|APG|NAM|IDB|ITU|IOM|UNDP|UNEP|D-8|G20|G7|IFAD|FAO'
+            '|IMO|ICAO|UPU|WMO|IPU|IFC|IDA|IBRD|MIGA|ICSID|NDB|CICA|ICC|WFP|UNHCR|UNFPA|UNCTAD|UNIDO|OHCHR|IOC|AMF|CPEC|SBP|ECP|FBR|NFC')
+HEADS = ('Council|Charter|Convention|Bank|Fund|University|Organization|Organisation|Treaty|Agreement|Conference|Summit|summit|Programme'
+         '|Commission|Court|Union|Forum|Assembly|Secretariat|Protocol|Amendment|Articles|Facility|Trust|Agency|Centre|Center|Institute'
+         '|Corporation|Committee|Declaration|Pact|Revolution|Empire|Republic|Movement|Crisis|Office|Authority|Board|Ombudsman|Framework'
+         '|Index|Partnership|Initiative|Group|Association|Federation|Community|Development|League|Act|Resolution|Plan|Accord|Accords|Mission'
+         '|Congress|movement|Movement|Instrument|Panel|Goals|Covenants|Services|Nations|Constitution|Report|Wall|Address')
+FIRSTW = ('War|Battle|Treaty|Fall|Partition|Siege|Conquest|Accession|Migration|Hijrah|Battles|Death|Signing|Compilation|Farewell'
+          '|Opening|Construction|Unification|Fourth|Original|Second|Third|First|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Great|Cold|Industrial'
+          '|Soviet|German|French|Russian|American|Chinese|Cuban|Arab|Ottoman|Mughal|Berlin|Suez|Korean|Vietnam|Gulf|Iran|Iraq|Islamic'
+          '|Universal|Convention|Declaration|Sustainable|League|United|European|Indian|Khilafat|Special|Rapid|International|Cairo'
+          '|People’s|Permanent|Accession|Heavily|Euro|\\d+(?:st|nd|rd|th)')
+_THE_RX = re.compile(rf'^(?:.+ (?:Conference|Convention|Agreement|Declaration) on .+|(?:{ORD}|Original|New|Revised|Present|Largest)\b|(?:{THE_INIT})\b(?!’s|\'s)|.*\b(?:{HEADS})$|(?:{FIRSTW})\b(?!’s|\'s))')
+_ORD_LOW = re.compile(rf'^({ORD}|Original|New|Revised|Present|Largest)\b')
+
+
+def the_(x):
+    """Put "the" before an event or body name that needs it ("Second World War" -> "the Second World War")."""
+    if x == 'Organization': return 'the organisation'
+    if x.startswith('Euro '): return 'euro ' + x[5:]
+    if re.match(r'(?i)^(the|a|an)\b', x) or (re.search(r'’s\b|\'s\b', x.split(' ')[0]) and not x.startswith('People’s')) \
+       or not _THE_RX.match(x): return x
+    if re.match(r'^(Pakistan|India|China|Iran|Columbus|Muhammad|Quaid|Allama|Jinnah|Iqbal|UN Women|Magna Carta)\b', x): return x
+    # "first General Assembly session", "thirteenth NAM summit" - but "the First World War" keeps its capitals
+    if re.search(r'\b[a-z]{3,}\b', x) or re.match(r'^(Original|New|Present|Largest)\b', x): x = _ORD_LOW.sub(lambda m: m[1].lower(), x)
+    return 'the ' + x
+
+
+PAST = {'began': 'begin', 'reached': 'reach', 'ended': 'end', 'fell': 'fall', 'landed': 'land', 'started': 'start', 'won': 'win',
+        'collapsed': 'collapse', 'broke out': 'break out', 'took effect': 'take effect', 'entered into force': 'enter into force',
+        'came into force': 'come into force', 'joined': 'join', 'left': 'leave', 'withdrew': 'withdraw'}
+PASSIVE = ('proclaimed|dissolved|established|founded|signed|launched|abolished|adopted|formed|created|introduced|unified|partitioned'
+           '|assassinated|opened|set up|inaugurated|declared|ratified|renamed|enacted|approved|issued|elected|discovered|invented|built'
+           '|held|sealed|admitted|published|enlarged|circulated|passed|conducted|tested|discontinued|delivered')
+_PAST_RX = '|'.join(sorted(map(re.escape, PAST), key=len, reverse=True))
+
+DESC_TOPIC = {   # "Which description correctly matches X?" by topic: (stem, article rule)
+    'World Geography: Mountains and Peaks': 'loc', 'World Geography: Rivers and Waterfalls': 'river',
+    'World Geography: Oceans, Seas and Gulfs': 'the', 'World Geography: Deserts and Plateaus': 'the',
+    'World Geography: Lakes and Glaciers': 'lake', 'World Geography: Straits, Canals and Channels': 'the',
+    'World Geography: Islands and Peninsulas': 'pen', 'Geography of Pakistan': 'pak', 'Countries and Capitals': 'cap',
+    'Solar System and Astronomy': 'sky', 'Climate, Atmosphere and Winds': 'term', 'Earth, Earthquakes and Volcanoes': 'term'}
+PROPER_TERMS = {'Pangaea', 'Panthalassa', 'Laurasia', 'Gondwana', 'Moho', 'Gutenberg discontinuity', 'Lehmann discontinuity',
+                'Love waves', 'Rayleigh waves', 'P waves', 'S waves', 'El Niño', 'La Niña', 'Foehn', 'Mistral', 'Sirocco',
+                'Harmattan', 'Loo'}
+SKY_TERMS = {'Photosphere', 'Corona', 'Chromosphere', 'Solar wind', 'Perihelion', 'Aphelion', 'Perigee', 'Apogee', 'Solar eclipse',
+             'Lunar eclipse', 'Light-year', 'Astronomical unit'}
+THE_COUNTRY = {'Maldives', 'United Arab Emirates', 'Philippines', 'United States', 'United Kingdom', 'Netherlands', 'Bahamas',
+               'Gambia', 'Czech Republic', 'Central African Republic', 'Dominican Republic', 'Comoros', 'Solomon Islands'}
+
+
+def _be(x):
+    return 'were' if re.search(r'(Goals|Covenants|coins|tests|Accords)$', x) else 'was'
+
+
+HAPPEN_VERB = [(r'\bAct$', 'was {x} passed'), (r'\bAddress$', 'was {x} delivered'), (r'\b(Treaty|Agreement|Pact|Accord)$', 'was {x} signed'),
+               (r'Tashkent Declaration$', 'was {x} signed'), (r'\b(Resolution|Constitution of Pakistan|Declaration)$', 'was {x} adopted'),
+               (r'\bReport\b.*$', 'was {x} published'), (r'\bproposal\b', 'was {x} made'),
+               (r'\b(Mission|Conference|War|Summit|summit|Partition|tests|allocation|Crisis|Revolution|movement|session|Independence)\b', 'did {x} take place')]
+
+
+def _happen(x):
+    t = the_(x)
+    for rx, f in HAPPEN_VERB:
+        if re.search(rx, x):
+            v = f.format(x=t)
+            return f'In which year {v.replace("was ", _be(x) + " ", 1) if v.startswith("was ") else v}?'
+    return f'In which year did this happen: {t}?'
+
+
+def _desc(x, kind):
+    if kind == 'cap':
+        return f'What is the capital of {"the " + x if x in THE_COUNTRY else x}?'
+    if kind == 'term' or (kind == 'sky' and x in SKY_TERMS):
+        t = x if x in PROPER_TERMS else x[0].lower() + x[1:]
+        return f'What is meant by “{t}”?'
+    if kind == 'sky':
+        n = {'Sun': 'the Sun', 'Moon': 'the Moon', 'Halley comet': 'Halley’s Comet'}.get(x, x)
+        if re.search(r'\b(Belt|Cloud|Way|Galaxy|belt)$', n): n = 'the ' + n
+        return f'Which of these correctly describes {n}?'
+    if kind == 'river':
+        n = x if x.endswith('Falls') else 'the ' + x if x.endswith('River') else f'the {x} River'
+    elif kind == 'the':
+        n = 'the ' + x
+    elif kind == 'lake':
+        n = x if x.startswith(('Lake ', 'Issyk')) else 'the ' + x
+    elif kind == 'pen':
+        n = 'the ' + x if x.endswith('Peninsula') else x
+    elif kind == 'pak':
+        n = 'the ' + x if re.search(r'\b(Pass|Range|Hills|Coast)$', x) else x
+    else:
+        n = x
+    return f'Which of these correctly describes or locates {n}?'
+
+
+def _low(x):
+    """Lower-case a common term written with a capital ("Materiality" -> "materiality"), but not names or abbreviations."""
+    return x[0].lower() + x[1:] if re.match(r'^[A-Z][a-z][a-z\- ]*$', x) else x
+
+
+POLISH = [
+    # straits: "associated with Alaska–Russia separation"
+    (r'^Which strait, canal or channel is associated with (.+?)–(.+?) separation\?$',
+     lambda m: 'Which strait, canal or channel separates {} and {}?'.format(
+         *[('the ' + p if re.search(r'(Peninsula|archipelago)$', p) else p) for p in (m[1], m[2])])),
+    # "In which year did German Empire proclaimed occur?"
+    (rf'^In which (Hijri )?year did (.+?) ({PASSIVE})( .+?)? occur\?$',
+     lambda m: f'In which {m[1] or ""}year {_be(m[2])} {the_(m[2])} {m[3]}{m[4] or ""}?'),
+    (rf'^In which (Hijri )?year did (.+?) ({_PAST_RX})( .+?)? occur\?$',
+     lambda m: f'In which {m[1] or ""}year did {the_(m[2])} {PAST[m[3]]}{m[4] or ""}?'),
+    (r'^In which year did (.+?)’s (first )?(Olympic (?:gold|silver|bronze|medal)) occur\?$',
+     lambda m: f'In which year did {m[1]} win {"its first " if m[2] else ""}{m[3]}?'),
+    (r'^In which year did Pakistan’s (first )?(Olympic debut|Winter Olympics appearance) occur\?$',
+     lambda m: f'In which year did Pakistan make its {m[1] or ""}{m[2]}?'),
+    (r'^In which year did (.+Declaration of Independence) occur\?$', lambda m: f'In which year was {the_(m[1])} adopted?'),
+    (r'^In which (Hijri )?year did (.+) occur\?$', lambda m: f'In which {m[1] or ""}year did {the_(m[2])} take place?'),
+    # "In which year did this happen: Fourth NAM summit at Algiers?"
+    (rf'^In which year did this happen: ((?:{ORD}|\d+(?:st|nd|rd|th))\b.*?) (at|in) ([^?]+)\?$',
+     lambda m: f'In which year was {the_(m[1])} held {m[2]} {m[3]}?'),
+    (r'^In which year did this happen: (.+? (?:Conference|Summit|summit|Congress|meeting|Meeting|session|Session)) (at|in) ([^?]+)\?$',
+     lambda m: f'In which year was {the_(m[1])} held {m[2]} {m[3]}?'),
+    (r'^In which year did this happen: (.+?) established (the framework for .+|responsibility to protect .+)\?$',
+     lambda m: f'In which year did {the_(m[1])} establish {m[2]}?'),
+    (r'^In which year did this happen: 19th summit scheduled in Islamabad was postponed\?$',
+     lambda m: 'In which year was the 19th SAARC summit, due in Islamabad, postponed?'),
+    (rf'^In which year did this happen: (.+?) ({PASSIVE})( .+?)?\?$',
+     lambda m: f'In which year {_be(m[1])} {the_(m[1])} {m[2]}{m[3] or ""}?'),
+    (rf'^In which year did this happen: (.+?) ({_PAST_RX})( .+?)?\?$',
+     lambda m: f'In which year did {the_(m[1])} {PAST[m[2]]}{m[3] or ""}?'),
+    (r'^In which year did this happen: (.+)\?$', lambda m: _happen(m[1])),
+    # Hijri months, capitals of ordinals
+    (rf'^Which Hijri month is ({ORD}) in the calendar\?$', lambda m: f'Which Hijri month is the {m[1].lower()} in the calendar?'),
+    (r'^(.+?) is chiefly remembered as a what\?$', lambda m: f'What is {m[1]} chiefly remembered as?'),
+    (r'^Which news agency is based in (United .+)\?$', lambda m: f'Which news agency is based in the {m[1]}?'),
+    (r'^Which term names the study or practice of: ([A-Z][a-z ]+)\?$', lambda m: f'Which term names the study or practice of {m[1].lower()}?'),
+    (r'^What is the SI unit of ([A-Z][a-z ]+)\?$', lambda m: f'What is the SI unit of {m[1].lower()}?'),
+    (r'^What is the chemical formula or symbol for ([A-Z][a-z ]+)\?$', lambda m: f'What is the chemical formula or symbol for {m[1].lower()}?'),
+    (r'^What is a principal function of the ([A-Z][a-z ]+)\?$', lambda m: f'What is a principal function of the {m[1].lower()}?'),
+    (r'^What does ([A-Z][a-z]+(?: [a-z]+)?) (mean|refer to)\?$', lambda m: f'What does “{_low(m[1])}” {m[2]}?'),
+    (r'^Which (statement best describes|description defines) ([A-Z][a-z][a-z\- ]*)\?$', lambda m: f'Which {m[1]} {_low(m[2])}?'),
+    # full names of bodies need "the"
+    (r'^(Which abbreviation (?:denotes|stands for|refers to)|What is the short form of|What is the principal role of'
+     r'|Which subject is (?:addressed|covered) by|Where is the headquarters(?: or secretariat)? of) ((?!the )(?:[A-Z][\w’\'-]*\s?(?:of |and |for |on |the )*)+?)\?$',
+     lambda m: f'{m[1]} {"the " + m[2] if re.search(rf"\b(?:{HEADS}|Nations|Programme|Union|Secretariat)$", m[2]) else m[2]}?'),
+    (r'^Where is ((?!the )[A-Z][^?]*?) (headquartered|based|headquartered or based)\?$',
+     lambda m: f'Where is {"the " + m[1] if re.search(rf"\b(?:{HEADS}|Nations|Programme)$", m[1]) else m[1]} {m[2]}?'),
+]
+POLISH = [(re.compile(r), f) for r, f in POLISH]
+_INIT_RX = re.compile(rf'\b(of|in|than|by|and|was|is|joined|from) ({THE_INIT})(?=\?|,| and | founded| headquartered| based| in that)')
+
+
+# noun fragments left by older templates ("ECO Secretariat location:") written as questions
+POLISH_EXACT = {
+    "Permanent Security Council members:": "How many permanent members does the UN Security Council have?",
+    "NAM Coordinating Bureau location:": "Where is the NAM Coordinating Bureau located?",
+    "NAM Science and Technology Centre location:": "Where is the NAM Science and Technology Centre located?",
+    "NAM Centre for South-South Technical Cooperation location:": "Where is the NAM Centre for South-South Technical Cooperation located?",
+    "First NAM summit host city:": "Which city hosted the first NAM summit?",
+    "First SDR allocation year:": "In which year did the IMF make its first SDR allocation?",
+    "Pakistan membership date:": "On which date did Pakistan become a member of the IMF?",
+    "IMF headquarters:": "Where is the IMF headquartered?",
+    "Bretton Woods location:": "Bretton Woods, where the 1944 conference that created the IMF met, is in which US state?",
+    "Which SCO-related fact is associated with Shanghai Five membership count?": "How many members did the Shanghai Five have?",
+    "Which SCO-related fact is associated with SCO Secretariat location?": "Where is the SCO Secretariat located?",
+    "Which SCO-related fact is associated with Working languages?": "What are the working languages of the SCO?",
+    "Which SCO-related fact is associated with SCO founding date?": "On which date was the SCO founded?",
+    "Which SCO-related fact is associated with 2026 Secretary-General?": "As of December 2026, who is the SCO Secretary-General?",
+    "Which SCO-related fact is associated with 2024 Council of Heads of Government meeting host?": "Which city hosted the 2024 meeting of the SCO Council of Heads of Government?",
+    "Which SCO-related fact is associated with Membership count after Belarus joined?": "How many member states did the SCO have after Belarus joined?",
+    "Which SCO-related fact is associated with RATS Executive Committee location?": "Where is the Executive Committee of the SCO's Regional Anti-Terrorist Structure (RATS) located?",
+    "Which SCO-related fact is associated with 2026–2027 SCO Tourism and Cultural Capital?": "Which city is the SCO Tourism and Cultural Capital for 2026–2027?",
+    "Which SCO-related fact is associated with Founding membership count?": "How many founding members did the SCO have?",
+    "Which SCO-related fact is associated with Charter signing date?": "On which date was the SCO Charter signed?",
+    "Which SCO-related fact is associated with Pakistan full membership summit?": "At which summit did Pakistan become a full member of the SCO?",
+    "Official language:": "What is the official language of SAARC?",
+    "Founding membership count:": "How many founding members did the ECO have?",
+    "30th Council of Ministers meeting date:": "On which date did the ECO Council of Ministers hold its 30th meeting?",
+    "ECO Cultural Institute headquarters:": "Where is the ECO Cultural Institute headquartered?",
+    "ECO working language:": "What is the working language of the ECO?",
+    "ECO Secretariat location:": "Where is the ECO Secretariat located?",
+    "ECO Trade and Development Bank headquarters:": "Where is the ECO Trade and Development Bank headquartered?",
+    "ECO Science Foundation headquarters:": "Where is the ECO Science Foundation headquartered?",
+    "Rare earth elements number:": "How many elements are counted as rare earth elements?",
+    "The UN's official languages number:": "How many official languages does the UN have?",
+    "The 2026 title was Spain’s FIFA World Cup win number:": "With its 2026 title, how many FIFA World Cups had Spain won?"
+}
+
+
+def polish(q, topic):
+    s = q['q']
+    if s in POLISH_EXACT:
+        q['q'] = POLISH_EXACT[s]; STAT['grammar: template polished'] += 1; return
+    if re.match(r'^Which (OIC|ECO)-related (institution|city) is ', s):
+        s2 = re.sub(r'^Which OIC-related institution', 'Which OIC institution', s)
+        s2 = re.sub(r'^Which ECO-related city is in', 'Which of these ECO cities is in', s2)
+        q['q'] = s2; STAT['grammar: template polished'] += 1; return
+    m = re.match(r'^Which description correctly matches (.+)\?$', s)
+    if m and topic in DESC_TOPIC:
+        new = _desc(m[1], DESC_TOPIC[topic])
+    else:
+        new = s
+        for rx, f in POLISH:
+            m = rx.match(s)
+            if m: new = f(m); break
+    new = _INIT_RX.sub(r'\1 the \2', new)
+    if new != s:
+        q['q'] = new[0].upper() + new[1:]
+        STAT['grammar: template polished'] += 1
+
+
 # ---------- 5. explanations from safe templates ----------
 def _fact(q):
     s, a = q['q'].strip(), str(q['o'][q['a']]).strip()
@@ -89,7 +303,7 @@ def explain(q):
     if q.get('ex') or not isinstance(q.get('o'), list) or re.search(r'[؀-ۿ]', q['q']): return
     f = _fact(q)
     if f:
-        q['ex'] = f; STAT['explanations: fact sentence added'] += 1
+        q['ex'] = f[0].upper() + f[1:]; STAT['explanations: fact sentence added'] += 1
 
 
 # ---------- 6. references for named reports and official data ----------
@@ -177,6 +391,7 @@ def run(data, past):
                 x = edits.get(q['q'])
                 if x:
                     used.add(q['q'])
+                    if 'q' in x: q['_orig'] = q['q']
                     for k in ('q', 'o', 'a', 'ex', 'ref'):
                         if k in x: q[k] = x[k]
                     STAT['hand fixes: corrected'] += 1
@@ -190,6 +405,8 @@ def run(data, past):
     for m in set(edits) | drops:
         if m not in used: print('AUDIT WARNING: fix matched nothing:', m[:90])
 
+    qf = os.path.join(HERE, '..', 'data', 'quality_fixes.json')     # better wrong options, also matched on the polished text
+    QF = {(x['q'], x['a']): x['w'] for x in json.load(open(qf, encoding='utf-8'))} if os.path.exists(qf) else {}
     bx = os.path.join(HERE, '..', 'data', 'explanations.json')
     BX = json.load(open(bx, encoding='utf-8')) if os.path.exists(bx) else {}
     for s in data:
@@ -224,9 +441,30 @@ def run(data, past):
         for t in s['topics']:
             for q in t['qs']:
                 if not isinstance(q, dict): continue
-                x = BX.get(f"{q['q']}|{q['o'][q['a']]}")
+                a_ = q['o'][q['a']]
+                x = BX.get(f"{q['q']}|{a_}") or BX.get(f"{q.pop('_orig', None)}|{a_}")
+                polish(q, t['name'])
+                w_ = QF.get((q['q'], str(a_)))
+                if w_ and [x for i, x in enumerate(q['o']) if i != q['a']] != w_:
+                    it_ = iter(w_); q['o'] = [x if i == q['a'] else next(it_, x) for i, x in enumerate(q['o'])]
+                    STAT['better wrong options (matched after polish)'] += 1
+                x = x or BX.get(f"{q['q']}|{a_}")              # keys may use the polished text too
                 if x and not q.get('ex'): q['ex'] = x; STAT['explanations: written for bank questions'] += 1
                 explain(q); reference(q); level(q, s['name'])
+        # a polished stem can repeat another question in the subject word for word: keep the copy in the
+        # more specific topic ("Countries and Capitals" rather than the general "Geography" topic)
+        broad = lambda tn: tn == s['name'] or tn.startswith(('General Knowledge', 'Mixed'))
+        home = {}
+        for t in sorted(s['topics'], key=lambda t: broad(t['name'])):
+            for q in t['qs']:
+                if isinstance(q, dict): home.setdefault((q['q'], str(q['o'][q['a']])), id(q))
+        for t in s['topics']:
+            keep = []
+            for q in t['qs']:
+                if isinstance(q, dict) and home.get((q['q'], str(q['o'][q['a']]))) != id(q):
+                    STAT['duplicates removed (same fact, same subject)'] += 1; continue
+                keep.append(q)
+            t['qs'] = keep
     px = os.path.join(HERE, '..', 'data', 'past_explanations.json')
     PX = json.load(open(px, encoding='utf-8')) if os.path.exists(px) else {}
     for s in past:

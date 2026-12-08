@@ -207,15 +207,6 @@
   ]
  },
  {
-  "q": "A federal procurement is estimated at Rs 6 million. What additional publication requirement applies under Rule 18, besides online publication?",
-  "a": "Wide-circulation print media or newspapers, principally two national dailies in English and Urdu",
-  "w": [
-   "Only the procuring agency's own notice board",
-   "Only a private email to selected suppliers",
-   "One regional newspaper in any single language"
-  ]
- },
- {
   "q": "Which concept, institution or provision matches this description? The federal regulator responsible for the federal public procurement framework.",
   "a": "Public Procurement Regulatory Authority",
   "w": [
@@ -1224,15 +1215,6 @@
   ]
  },
  {
-  "q": "A \"multimodal\" AI model can handle:",
-  "a": "Several types of input such as text, images and audio",
-  "w": [
-   "Only text, in many languages",
-   "Only numbers and tables",
-   "Only images and video"
-  ]
- },
- {
   "q": "AI \"inference\" means:",
   "a": "Using a trained model to make predictions",
   "w": [
@@ -1557,15 +1539,6 @@
   ]
  },
  {
-  "q": "\"Agentic AI\" refers to AI that can:",
-  "a": "Plan and carry out multi-step tasks with some autonomy",
-  "w": [
-   "Only answer questions it is asked",
-   "Only draw images from text",
-   "Only translate between languages"
-  ]
- },
- {
   "q": "Satellite constellations such as Starlink, OneWeb and Amazon's Kuiper aim to provide:",
   "a": "Global broadband internet from low Earth orbit",
   "w": [
@@ -1653,15 +1626,6 @@
    "Delete code they do not need",
    "Hack into other systems",
    "Work without the internet"
-  ]
- },
- {
-  "q": "A \"super app\" combines in one app:",
-  "a": "Many services such as messaging, payments and shopping",
-  "w": [
-   "Only games",
-   "Only maps and navigation",
-   "Only email"
   ]
  },
  {
@@ -2322,15 +2286,6 @@
   ]
  },
  {
-  "q": "Glass can be recycled:",
-  "a": "Indefinitely without loss of quality",
-  "w": [
-   "Only once",
-   "Twice at most",
-   "Never"
-  ]
- },
- {
   "q": "A sanitary landfill is:",
   "a": "An engineered site with a liner and daily cover",
   "w": [
@@ -2601,15 +2556,6 @@
   ]
  },
  {
-  "q": "\"Moderate\" AQI air is acceptable, but may affect:",
-  "a": "A small number of very sensitive people",
-  "w": [
-   "No one at all",
-   "Everyone, severely",
-   "Only plants and crops"
-  ]
- },
- {
   "q": "The AQI formula is applied pollutant by pollutant using:",
   "a": "Breakpoints for each concentration band",
   "w": [
@@ -2778,15 +2724,6 @@
    "Rivers dry up completely",
    "Glaciers disappear",
    "The population falls"
-  ]
- },
- {
-  "q": "A \"water footprint\" of a nation includes:",
-  "a": "Water used in all goods and services it consumes",
-  "w": [
-   "Only household water use",
-   "Only industrial water use",
-   "Only the rainfall it receives"
   ]
  },
  {
@@ -3408,15 +3345,6 @@
    "Families with unhealthy children",
    "Rich families only",
    "Patients in hospital"
-  ]
- },
- {
-  "q": "Nutrition-sensitive interventions address:",
-  "a": "Underlying causes such as water, sanitation, education and agriculture",
-  "w": [
-   "Only clinical treatment of malnutrition",
-   "Only vitamin supplements",
-   "Only breastfeeding promotion"
   ]
  },
  {
@@ -4329,24 +4257,6 @@
   ]
  },
  {
-  "q": "In matters outside Article 17(2)(a), subject to special law, what may the court act upon?",
-  "a": "One man's or one woman's testimony or other evidence warranted by circumstances",
-  "w": [
-   "Only documentary evidence produced by a party",
-   "Only the testimony of two adult male witnesses",
-   "Only a confession recorded before a magistrate"
-  ]
- },
- {
-  "q": "When may an oral admission about a document's contents be relevant?",
-  "a": "When secondary evidence is permitted or genuineness of the produced document is in question",
-  "w": [
-   "Whenever the maker cannot recall its date",
-   "Only after a final decree is passed",
-   "Whenever counsel prefers oral proof"
-  ]
- },
- {
   "q": "What should a suitable judicial candidate be willing to give up where necessary?",
   "a": "Outside engagements that compromise independent consideration",
   "w": [
@@ -4380,15 +4290,6 @@
    "One man only, if he is of good character",
    "Four adult men only",
    "One woman only, with a written note"
-  ]
- },
- {
-  "q": "What does fiscal federalism examine?",
-  "a": "Division of revenue, spending and transfers across government levels",
-  "w": [
-   "Only the saving choices of households",
-   "Only trading in foreign exchange markets",
-   "Only the dividends paid by private companies"
   ]
  },
  {
@@ -4443,15 +4344,6 @@
    "A customs rule on imported machinery",
    "A guarantee of every bank loan by the state",
    "A complete ban on bank lending"
-  ]
- },
- {
-  "q": "What distinguishes bilateral from multilateral debt?",
-  "a": "Bilateral lenders are individual governments, while multilateral lenders are institutions with multiple members",
-  "w": [
-   "Both mean debt owed only to private banks",
-   "Multilateral debt never carries any conditions",
-   "Bilateral debt must always be repaid in rupees"
   ]
  },
  {
@@ -4698,15 +4590,6 @@
   ]
  },
  {
-  "q": "A \"smart grid\" mainly uses:",
-  "a": "Digital communication and control to manage electricity supply and demand",
-  "w": [
-   "Only underground cables",
-   "Only coal-fired power plants",
-   "Diesel generators at every home"
-  ]
- },
- {
   "q": "A \"carbon tax\" is a charge levied on:",
   "a": "The carbon content of fuels or the CO₂ they emit",
   "w": [
@@ -4938,15 +4821,6 @@
    "Burning the infested wood",
    "Watering the walls",
    "Closing all windows"
-  ]
- },
- {
-  "q": "The caretaker's daily round of a building should include:",
-  "a": "Lights, taps, locks, washrooms and cleanliness",
-  "w": [
-   "Only the lawns",
-   "Only the kitchen",
-   "Only the main gate"
   ]
  },
  {
@@ -6279,6 +6153,3255 @@
    "Theft of movable property",
    "Assault or criminal force",
    "Mischief causing damage"
+  ]
+ },
+ {
+  "q": "Which team won the 2002 ICC Champions Trophy?",
+  "a": "India and Sri Lanka",
+  "w": [
+   "Australia",
+   "West Indies",
+   "Pakistan"
+  ]
+ },
+ {
+  "q": "Choose the best antonym of “Dense”.",
+  "a": "Sparse",
+  "w": [
+   "Minor",
+   "Sweet",
+   "Thick"
+  ]
+ },
+ {
+  "q": "Choose the closest synonym of “Serene”.",
+  "a": "Calm",
+  "w": [
+   "Determined",
+   "Approve",
+   "Anxious"
+  ]
+ },
+ {
+  "q": "Choose the best antonym of “Lenient”.",
+  "a": "Strict",
+  "w": [
+   "Merciful",
+   "Irrational",
+   "Tolerant"
+  ]
+ },
+ {
+  "q": "Choose the word most nearly SIMILAR to COMPASSIONATE.",
+  "a": "sympathetic",
+  "w": [
+   "cautious",
+   "heartless",
+   "stubborn"
+  ]
+ },
+ {
+  "q": "Choose the word most nearly SIMILAR to GENUINE.",
+  "a": "real",
+  "w": [
+   "steady",
+   "fragile",
+   "counterfeit"
+  ]
+ },
+ {
+  "q": "Choose the word most nearly SIMILAR to SCARCE.",
+  "a": "limited",
+  "w": [
+   "credible",
+   "abundant",
+   "hidden"
+  ]
+ },
+ {
+  "q": "Choose the word most nearly OPPOSITE to INTRICATE.",
+  "a": "simple",
+  "w": [
+   "imprudent",
+   "elaborate",
+   "complex"
+  ]
+ },
+ {
+  "q": "Which word is most nearly opposite in meaning to \"explicit\"?",
+  "a": "implicit",
+  "w": [
+   "prevalent",
+   "precise",
+   "direct"
+  ]
+ },
+ {
+  "q": "Which word and synonym pair is correctly matched?",
+  "a": "Reluctant — Unwilling",
+  "w": [
+   "Persistent — Agree",
+   "Conceal — Concise",
+   "Serene — Anxious"
+  ]
+ },
+ {
+  "q": "Which statement best describes audit evidence?",
+  "a": "Information used to reach audit conclusions",
+  "w": [
+   "The auditor's opinion on the financial statements",
+   "Management's assertions in the financial statements",
+   "Working papers recording the audit plan"
+  ]
+ },
+ {
+  "q": "Which statement best describes analytical procedures?",
+  "a": "Evaluation of plausible relationships among data",
+  "w": [
+   "Direct confirmation of balances with third parties",
+   "Physical inspection of assets and records",
+   "Re-performance of controls by the auditor"
+  ]
+ },
+ {
+  "q": "Which statement best describes permanent audit file?",
+  "a": "Information of continuing relevance",
+  "w": [
+   "Documentation specific to the current engagement",
+   "Working papers on current-year tests",
+   "Correspondence on current-year adjustments"
+  ]
+ },
+ {
+  "q": "Which statement best describes current audit file?",
+  "a": "Documentation specific to current engagement",
+  "w": [
+   "Information of continuing relevance to future audits",
+   "Copies of the entity's constitutional documents",
+   "Long-term contracts and organisation charts"
+  ]
+ },
+ {
+  "q": "Which statement best describes audit documentation?",
+  "a": "Record of procedures evidence and conclusions",
+  "w": [
+   "The entity's own accounting records",
+   "The auditor's report to shareholders",
+   "Management's letter of representation"
+  ]
+ },
+ {
+  "q": "Which statement best describes performance audit?",
+  "a": "Examination of economy efficiency and effectiveness",
+  "w": [
+   "Assessment of financial statements against a framework",
+   "Examination of compliance with laws and regulations",
+   "Review of internal controls over cash"
+  ]
+ },
+ {
+  "q": "Which statement best describes financial audit?",
+  "a": "Assessment of financial information against reporting framework",
+  "w": [
+   "Examination of economy, efficiency and effectiveness",
+   "Examination of compliance with authorities",
+   "Investigation of suspected fraud and misconduct"
+  ]
+ },
+ {
+  "q": "Mixed cost contains",
+  "a": "Fixed and variable elements",
+  "w": [
+   "Prime cost and overheads",
+   "Direct material and direct labour",
+   "Sunk and committed costs"
+  ]
+ },
+ {
+  "q": "Joint products arise",
+  "a": "From a common process before split-off",
+  "w": [
+   "After split-off from separate processes",
+   "As by-products of minor value",
+   "From further processing of scrap"
+  ]
+ },
+ {
+  "q": "Activity-based costing uses",
+  "a": "Activity cost drivers",
+  "w": [
+   "A single plant-wide overhead rate",
+   "Departmental absorption rates",
+   "Standard costs and variances"
+  ]
+ },
+ {
+  "q": "A cash budget forecasts",
+  "a": "Cash receipts and payments",
+  "w": [
+   "Profit for the period on an accruals basis",
+   "Sales and production volumes in units",
+   "Changes in assets, liabilities and equity"
+  ]
+ },
+ {
+  "q": "A master budget integrates",
+  "a": "Functional budgets",
+  "w": [
+   "Variance reports of past periods",
+   "Flexible budgets at actual activity",
+   "Standard cost cards"
+  ]
+ },
+ {
+  "q": "Dissolution of firm entails",
+  "a": "Winding up partnership business",
+  "w": [
+   "Admission of a new partner",
+   "Change in profit-sharing ratio",
+   "Retirement of one partner while others continue"
+  ]
+ },
+ {
+  "q": "A rights issue is generally offered to",
+  "a": "Existing shareholders",
+  "w": [
+   "The general public through a prospectus",
+   "Debenture holders",
+   "Employees under a share option scheme"
+  ]
+ },
+ {
+  "q": "A convertible debenture may be converted into",
+  "a": "Shares under specified terms",
+  "w": [
+   "A fixed deposit with the company's bank",
+   "A charge on the company's assets",
+   "Redeemable government bonds"
+  ]
+ },
+ {
+  "q": "Which organisations are directly covered by the federal Public Procurement Rules, 2026?",
+  "a": "Federal government procuring agencies, within or outside Pakistan",
+  "w": [
+   "Provincial departments procuring with provincial funds",
+   "Private companies bidding for public contracts",
+   "Foreign governments funding projects in Pakistan"
+  ]
+ },
+ {
+  "q": "Where must the annual procurement plan be published under Rule 15?",
+  "a": "EPADS and PPRA website",
+  "w": [
+   "Official Gazette of Pakistan",
+   "Notice board and one newspaper",
+   "Planning Commission website"
+  ]
+ },
+ {
+  "q": "A federal procurement is estimated at Rs 6 million. What additional publication requirement applies under Rule 18, besides online publication?",
+  "a": "Wide-circulation print media or newspapers, principally two national dailies in English and Urdu",
+  "w": [
+   "The procuring agency's website alone",
+   "One regional newspaper in any single language",
+   "The Official Gazette of Pakistan"
+  ]
+ },
+ {
+  "q": "The pair of equations x + 2y = 3 and 2x + 4y = 7 has:",
+  "a": "No solution",
+  "w": [
+   "Infinitely many solutions",
+   "One solution, x = 1 and y = 1",
+   "One solution, x = 3 and y = 0"
+  ]
+ },
+ {
+  "q": "Secondary data is data that is:",
+  "a": "Collected earlier by someone else",
+  "w": [
+   "Collected first-hand by the researcher",
+   "Data arranged in a frequency table",
+   "Data obtained from a pilot survey"
+  ]
+ },
+ {
+  "q": "Herd immunity is achieved when:",
+  "a": "Enough people are immune to stop the spread",
+  "w": [
+   "A vaccine is first approved for use",
+   "Infection rates peak in a population",
+   "Antibodies pass from mother to child"
+  ]
+ },
+ {
+  "q": "Linked genes are genes that:",
+  "a": "Lie on the same chromosome and tend to be inherited together",
+  "w": [
+   "Lie on different chromosomes",
+   "Control the same trait as alleles",
+   "Are carried on mitochondrial DNA"
+  ]
+ },
+ {
+  "q": "Editing the human germline affects:",
+  "a": "Future generations",
+  "w": [
+   "The treated patient's somatic cells",
+   "Adult organs of the patient",
+   "The patient's immune response"
+  ]
+ },
+ {
+  "q": "AI \"agents\" are systems that can:",
+  "a": "Plan and take actions to complete tasks",
+  "w": [
+   "Generate text without taking actions",
+   "Store and retrieve data on request",
+   "Classify images into labels"
+  ]
+ },
+ {
+  "q": "A \"multimodal\" AI model can handle:",
+  "a": "Several types of input such as text, images and audio",
+  "w": [
+   "Text in many languages",
+   "Very long documents in one go",
+   "Tasks without any training data"
+  ]
+ },
+ {
+  "q": "The self-attention mechanism in a transformer allows the model to:",
+  "a": "Weigh how relevant every other token is to each token",
+  "w": [
+   "Process tokens strictly one after another",
+   "Remove low-frequency words from the input",
+   "Compress the model's weights"
+  ]
+ },
+ {
+  "q": "Clicking 'Reply All' sends your reply to:",
+  "a": "The sender and all the other visible recipients",
+  "w": [
+   "The original sender",
+   "The sender and the BCC recipients",
+   "Everyone in your contact list"
+  ]
+ },
+ {
+  "q": "Unlike VGA, an HDMI cable carries:",
+  "a": "Digital video and audio together",
+  "w": [
+   "Analog video signals",
+   "Audio without video",
+   "Power for the monitor"
+  ]
+ },
+ {
+  "q": "A header and footer appear:",
+  "a": "At the top and bottom of every page",
+  "w": [
+   "On the first page of each section",
+   "In the left and right margins",
+   "As notes at the end of the document"
+  ]
+ },
+ {
+  "q": "A computer virus differs from a worm because a virus:",
+  "a": "Needs a host file or program to spread",
+  "w": [
+   "Spreads by itself across networks",
+   "Infects hardware rather than software",
+   "Cannot be removed by antivirus software"
+  ]
+ },
+ {
+  "q": "Pseudonymised data differs from anonymised data because pseudonymised data:",
+  "a": "Can be linked back to a person using additional information",
+  "w": [
+   "Has had all identifiers permanently removed",
+   "Is outside the scope of data protection law",
+   "Must be encrypted with a public key"
+  ]
+ },
+ {
+  "q": "Non-repudiation in security means:",
+  "a": "A sender cannot later deny having sent a message",
+  "w": [
+   "Data cannot be altered without detection",
+   "Only authorised users can read a message",
+   "A system stays available during attacks"
+  ]
+ },
+ {
+  "q": "\"Agentic AI\" refers to AI that can:",
+  "a": "Plan and carry out multi-step tasks with some autonomy",
+  "w": [
+   "Answer questions in a chat window",
+   "Generate images from text prompts",
+   "Translate text between languages"
+  ]
+ },
+ {
+  "q": "A \"super app\" combines in one app:",
+  "a": "Many services such as messaging, payments and shopping",
+  "w": [
+   "Games and entertainment",
+   "Maps and navigation",
+   "Email and calendar"
+  ]
+ },
+ {
+  "q": "In May 2025, Pakistan announced the creation of a national:",
+  "a": "Strategic Bitcoin Reserve",
+  "w": [
+   "Ban on crypto trading",
+   "Ban on crypto mining",
+   "Gold-backed digital coin"
+  ]
+ },
+ {
+  "q": "Why must a proposed amendment be distinguished from an enacted amendment?",
+  "a": "A bill does not change the Constitution unless the required process is completed",
+  "w": [
+   "A bill becomes law once the Cabinet approves it",
+   "An amendment takes effect when it is introduced in the Senate",
+   "Passage by the National Assembly alone is enough"
+  ]
+ },
+ {
+  "q": "An uncodified constitution is best described as one whose rules are found where?",
+  "a": "In several legal and political sources",
+  "w": [
+   "In a single written document",
+   "In the decisions of the highest court",
+   "In customs with no legal force"
+  ]
+ },
+ {
+  "q": "How does judicial review differ from an ordinary merits appeal?",
+  "a": "It focuses on legality within its jurisdiction",
+  "w": [
+   "It lets the court substitute its own policy choice",
+   "It reopens all findings of fact",
+   "It allows courts to act beyond their jurisdiction"
+  ]
+ },
+ {
+  "q": "The 2013 report of the UN Group of Governmental Experts affirmed that:",
+  "a": "International law, in particular the UN Charter, applies to cyberspace",
+  "w": [
+   "Domestic law alone governs cyberspace",
+   "A new cyber treaty must replace the UN Charter",
+   "Cyber operations can never be attributed to states"
+  ]
+ },
+ {
+  "q": "A \"prosumer\" in energy is someone who:",
+  "a": "Both produces and consumes electricity",
+  "w": [
+   "Buys electricity from the grid",
+   "Sells fuel to power plants",
+   "Regulates electricity tariffs"
+  ]
+ },
+ {
+  "q": "The Air Quality Life Index ranks Pakistan among countries where air pollution cuts life expectancy:",
+  "a": "The most",
+  "w": [
+   "Slightly",
+   "Not at all",
+   "Less than the world average"
+  ]
+ },
+ {
+  "q": "\"Moderate\" AQI air is acceptable, but may affect:",
+  "a": "A small number of very sensitive people",
+  "w": [
+   "Everyone, with serious effects",
+   "Healthy adults during exercise",
+   "Crops and plants but not people"
+  ]
+ },
+ {
+  "q": "A \"just transition\" means moving to a low-carbon economy:",
+  "a": "Fairly, protecting workers and communities",
+  "w": [
+   "As fast as possible regardless of cost",
+   "By rich countries before poor ones",
+   "By shutting fossil-fuel plants overnight"
+  ]
+ },
+ {
+  "q": "A \"water footprint\" of a nation includes:",
+  "a": "Water used in all goods and services it consumes",
+  "w": [
+   "Household and municipal water use",
+   "Water withdrawn by industry",
+   "Rainfall falling on its territory"
+  ]
+ },
+ {
+  "q": "Glass can be recycled:",
+  "a": "Indefinitely without loss of quality",
+  "w": [
+   "Once",
+   "Twice at most",
+   "About seven times before quality falls"
+  ]
+ },
+ {
+  "q": "A life cycle assessment (LCA) evaluates a product's environmental impact:",
+  "a": "From raw material extraction to final disposal",
+  "w": [
+   "During the product's use phase",
+   "Within the factory gate",
+   "At the waste-disposal stage"
+  ]
+ },
+ {
+  "q": "\"Empty calories\" are foods that provide:",
+  "a": "Energy but few nutrients",
+  "w": [
+   "No energy",
+   "Protein without fat",
+   "Fibre but little energy"
+  ]
+ },
+ {
+  "q": "The vicious cycle of malnutrition and infection means:",
+  "a": "Malnutrition weakens immunity and infection worsens malnutrition",
+  "w": [
+   "Poor diet leads to obesity and then diabetes",
+   "Infection causes malnutrition, which ends once infection clears",
+   "Malnutrition is passed from mother to child at birth"
+  ]
+ },
+ {
+  "q": "Nutrition-sensitive interventions address:",
+  "a": "Underlying causes such as water, sanitation, education and agriculture",
+  "w": [
+   "Clinical treatment of acute malnutrition",
+   "Vitamin and mineral supplementation",
+   "Promotion of exclusive breastfeeding"
+  ]
+ },
+ {
+  "q": "Cooking with iodised salt is best done by adding salt:",
+  "a": "Towards the end of cooking",
+  "w": [
+   "Before boiling for a long time",
+   "At the start of frying",
+   "To the water before soaking pulses"
+  ]
+ },
+ {
+  "q": "Le Chatelier's principle states that a system at equilibrium:",
+  "a": "Shifts to oppose a change imposed on it",
+  "w": [
+   "Releases heat",
+   "Stays unchanged by pressure changes",
+   "Moves to favour the faster reaction"
+  ]
+ },
+ {
+  "q": "A multimeter can measure:",
+  "a": "Voltage, current and resistance",
+  "w": [
+   "Power and energy used",
+   "Frequency and wavelength",
+   "Temperature and humidity"
+  ]
+ },
+ {
+  "q": "What does a judgment principally contain?",
+  "a": "Statement of grounds for a decree or order",
+  "w": [
+   "The formal expression of the adjudication",
+   "A list of documents produced by the parties",
+   "The plaint and written statement"
+  ]
+ },
+ {
+  "q": "Which person can fall within the definition of legal representative?",
+  "a": "Person legally representing a deceased person's estate",
+  "w": [
+   "Any creditor of the deceased",
+   "A pleader engaged by a party",
+   "A government officer appointed by the court"
+  ]
+ },
+ {
+  "q": "What does the statutory definition of rules include?",
+  "a": "First Schedule rules and forms and rules made under the Code",
+  "w": [
+   "Rules under the Code of Criminal Procedure",
+   "Instructions issued by a ministry",
+   "Bye-laws of a municipal committee"
+  ]
+ },
+ {
+  "q": "What is the normal effect of the CPC on a special procedure expressly preserved by law?",
+  "a": "It does not displace it unless specifically provided",
+  "w": [
+   "It automatically repeals it",
+   "It overrides it whenever they conflict",
+   "It applies once the parties agree"
+  ]
+ },
+ {
+  "q": "Which suits can ordinary civil courts hear as a general rule?",
+  "a": "Suits of a civil nature unless jurisdiction is barred",
+  "w": [
+   "Matters assigned to revenue courts",
+   "Service matters of civil servants",
+   "Offences triable by a magistrate"
+  ]
+ },
+ {
+  "q": "How may civil jurisdiction be excluded?",
+  "a": "Expressly or by necessary implication of law",
+  "w": [
+   "By the defendant's absence",
+   "By agreement of the parties",
+   "By the plaintiff's choice of forum"
+  ]
+ },
+ {
+  "q": "Which type of issue is ordinarily relevant to the res judicata bar?",
+  "a": "A matter directly and substantially in issue",
+  "w": [
+   "A matter collaterally or incidentally in issue",
+   "A question decided by a court without jurisdiction",
+   "A point mentioned in arguments"
+  ]
+ },
+ {
+  "q": "Which suit is the former suit for res judicata purposes?",
+  "a": "The suit decided earlier, irrespective of institution date",
+  "w": [
+   "The suit instituted first",
+   "The suit filed by the defendant",
+   "The suit with the greater claim value"
+  ]
+ },
+ {
+  "q": "How is competence of the former court assessed for res judicata?",
+  "a": "Irrespective of provisions concerning a right of appeal",
+  "w": [
+   "Subject to a right of appeal having existed",
+   "If the court was of a higher grade",
+   "By the outcome of any appeal"
+  ]
+ },
+ {
+  "q": "How must the matter have featured in the former suit under Explanation III?",
+  "a": "Alleged by one party and admitted or denied expressly or impliedly by the other",
+  "w": [
+   "First introduced after final judgment",
+   "Mentioned in evidence but not in pleadings",
+   "Raised by the court on its own"
+  ]
+ },
+ {
+  "q": "A ground could and ought to have been raised in the former suit. How is it treated?",
+  "a": "Deemed directly and substantially in issue",
+  "w": [
+   "Treated as a fresh cause of action",
+   "Open to be raised in a later suit",
+   "Collaterally and incidentally in issue"
+  ]
+ },
+ {
+  "q": "Persons bona fide litigate a public or common private right. Who may be bound?",
+  "a": "Persons interested in that right who are deemed to claim under the litigants",
+  "w": [
+   "The named parties alone",
+   "All residents of the locality",
+   "Persons later added by the court"
+  ]
+ },
+ {
+  "q": "When may the personal-obedience proviso apply to specified immovable property suits?",
+  "a": "When relief can entirely be obtained through the defendant's personal obedience and other conditions are met",
+  "w": [
+   "When the property is outside Pakistan",
+   "When the plaintiff resides in another district",
+   "When the defendant consents to the forum"
+  ]
+ },
+ {
+  "q": "A disputed estate lies in two court districts. Which forum may entertain the whole claim?",
+  "a": "A court where part lies and which is competent for the entire claim value",
+  "w": [
+   "The court where the larger part lies",
+   "Any court regardless of pecuniary limits",
+   "The High Court on its original side"
+  ]
+ },
+ {
+  "q": "A defendant residing in Lahore damages a vehicle in Multan. Subject to statutory conditions, where may compensation be claimed?",
+  "a": "Either competent forum",
+  "w": [
+   "The Multan court alone",
+   "The Lahore court alone",
+   "The High Court at Lahore"
+  ]
+ },
+ {
+  "q": "When is a subordinate office relevant to corporate territorial jurisdiction under the explanation?",
+  "a": "When the cause of action arises at that place",
+  "w": [
+   "Whenever the company is registered there",
+   "Wherever a director resides",
+   "Whenever the plaintiff chooses that place"
+  ]
+ },
+ {
+  "q": "Can an appeal lie from an original decree passed ex parte?",
+  "a": "Yes",
+  "w": [
+   "No, only a review lies",
+   "No, only an application to set it aside lies",
+   "Yes, but only with leave of the court"
+  ]
+ },
+ {
+  "q": "What does subsection (2) provide about a further appeal from an order passed in an appeal under section 104?",
+  "a": "No such further appeal lies",
+  "w": [
+   "A fresh civil suit is compulsory",
+   "A second appeal lies to the High Court",
+   "A further appeal lies with leave"
+  ]
+ },
+ {
+  "q": "Several passengers injured in one accident share common legal issues. When may they join as plaintiffs?",
+  "a": "Relief arises from the same transaction or series and a common question would arise",
+  "w": [
+   "When they are related to each other",
+   "When each claims the same amount",
+   "When all were injured to the same degree"
+  ]
+ },
+ {
+  "q": "How may judgment be given in a properly joined suit?",
+  "a": "For or against parties according to their respective entitlement or liability",
+  "w": [
+   "Against all defendants jointly and equally",
+   "For all plaintiffs or for none",
+   "Against the first-named defendant"
+  ]
+ },
+ {
+  "q": "Who may the court give conduct of a suit to as it deems proper?",
+  "a": "Such person as it deems proper",
+  "w": [
+   "The plaintiff named first",
+   "The senior-most advocate",
+   "The defendant who appears first"
+  ]
+ },
+ {
+  "q": "How should one of several parties authorize another to appear or act on their behalf under the rule?",
+  "a": "Authority in writing signed by the party and filed in court",
+  "w": [
+   "Oral permission given in court",
+   "A notice published in a newspaper",
+   "Permission of a witness"
+  ]
+ },
+ {
+  "q": "When should an ordinary misjoinder objection generally be raised?",
+  "a": "Earliest opportunity, normally at or before settlement of issues",
+  "w": [
+   "After the final decree",
+   "At the appeal stage",
+   "At the execution stage"
+  ]
+ },
+ {
+  "q": "A plaint alleges fraud in a sale. What should it include where applicable?",
+  "a": "Specific particulars of the fraud",
+  "w": [
+   "A criminal conviction as an absolute prerequisite",
+   "The word 'fraud' without details",
+   "A general allegation of dishonesty"
+  ]
+ },
+ {
+  "q": "A bare denial of a contract ordinarily denies what under this rule?",
+  "a": "Existence of the express contract or facts implying it, not necessarily its legal sufficiency",
+  "w": [
+   "Every legal consequence whether pleaded or not",
+   "The legal sufficiency of the contract",
+   "The identity of the parties to it"
+  ]
+ },
+ {
+  "q": "How may a party generally allege knowledge or malice under the rule?",
+  "a": "Allege it as a fact without pleading all circumstances from which it is inferred",
+  "w": [
+   "By pleading all circumstances from which it is inferred",
+   "After a criminal finding on the same facts",
+   "Through affidavits of witnesses"
+  ]
+ },
+ {
+  "q": "What must a plaint seeking immovable property provide?",
+  "a": "Description sufficient to identify the property",
+  "w": [
+   "Its market value alone",
+   "The name of the property dealer",
+   "A general reference to the district"
+  ]
+ },
+ {
+  "q": "How should the relief claimed be stated in a plaint?",
+  "a": "Specifically, either simply or in the alternative",
+  "w": [
+   "Generally, leaving it to the court",
+   "Orally at the first hearing",
+   "In the written statement"
+  ]
+ },
+ {
+  "q": "Where relief is claimed on separate grounds founded on separate and distinct claims, how should they be stated?",
+  "a": "Separately and distinctly as far as possible",
+  "w": [
+   "Together in a single paragraph",
+   "Orally at the hearing",
+   "In the prayer clause alone"
+  ]
+ },
+ {
+  "q": "How should distinct grounds of defence or set-off be pleaded?",
+  "a": "Separately and distinctly as far as possible",
+  "w": [
+   "Together in one general denial",
+   "In an appeal",
+   "During execution"
+  ]
+ },
+ {
+  "q": "Can a ground of defence arising after institution or presentation of the written statement be raised under the applicable rule?",
+  "a": "Yes, as provided by the rule",
+  "w": [
+   "No, never",
+   "By a separate suit",
+   "In execution proceedings"
+  ]
+ },
+ {
+  "q": "When are parties ordinarily required to appear in answer to summons?",
+  "a": "On the day fixed in the summons",
+  "w": [
+   "On any day before the decree",
+   "On the date chosen by the plaintiff",
+   "Within thirty days of service"
+  ]
+ },
+ {
+  "q": "Defendant was served but had insufficient time to appear. What should the court do?",
+  "a": "Postpone hearing and give notice of the new date",
+  "w": [
+   "Proceed ex parte on that day",
+   "Dismiss the suit for default",
+   "Reject the plaint"
+  ]
+ },
+ {
+  "q": "What may happen if a party ordered to appear personally fails to do so without sufficient cause?",
+  "a": "Consequences of non-appearance under the preceding rules may follow",
+  "w": [
+   "The court loses jurisdiction",
+   "The suit is transferred to another court",
+   "The suit is stayed until the party appears"
+  ]
+ },
+ {
+  "q": "What may happen when an ex parte decree cannot be set aside against one defendant alone?",
+  "a": "It may be set aside against other defendants also as permitted",
+  "w": [
+   "It becomes a consent decree",
+   "It stands against all defendants",
+   "It cannot be set aside against anyone"
+  ]
+ },
+ {
+  "q": "Before setting aside an ex parte decree under rule 13, who must receive notice of application?",
+  "a": "Opposite party",
+  "w": [
+   "The court's own officer",
+   "The police station concerned",
+   "The plaintiff's witnesses"
+  ]
+ },
+ {
+  "q": "At the preliminary stage, what may the appellate court do after hearing the appellant as prescribed?",
+  "a": "Dismiss the appeal without issuing notice to respondent",
+  "w": [
+   "Require the appellant to file a fresh suit",
+   "Allow the appeal without hearing the respondent",
+   "Remand the case to the trial court for retrial"
+  ]
+ },
+ {
+  "q": "What may the appellate court do if the appellant fails to appear when the appeal is called?",
+  "a": "Dismiss the appeal for default",
+  "w": [
+   "Decide the appeal on merits in his absence",
+   "Set aside the decree under appeal",
+   "Issue a warrant for the appellant's arrest"
+  ]
+ },
+ {
+  "q": "If evidence on record is sufficient to decide the case, what may the appellate court do under the rule?",
+  "a": "Determine the suit finally",
+  "w": [
+   "Remand the case to the trial court",
+   "Order a fresh trial by another court",
+   "Dismiss the appeal without reasons"
+  ]
+ },
+ {
+  "q": "How are offences under special legislation generally dealt with?",
+  "a": "Under the CrPC subject to special statutory procedure",
+  "w": [
+   "Under the CPC as civil disputes",
+   "Under the special law alone, excluding the CrPC",
+   "By the executive without court proceedings"
+  ]
+ },
+ {
+  "q": "A suspect voluntarily submits to lawful custody by words. Is physical touching invariably necessary to complete the arrest?",
+  "a": "No, submission can suffice",
+  "w": [
+   "Yes, in every case",
+   "Yes, unless the suspect is a woman",
+   "No, but a warrant must be shown"
+  ]
+ },
+ {
+  "q": "What must the initial written show-cause order state?",
+  "a": "Substance of information, bond amount, period and required sureties",
+  "w": [
+   "The proposed punishment and the accused's record",
+   "The police station and the investigating officer",
+   "The magistrate's name and the date of hearing"
+  ]
+ },
+ {
+  "q": "What may follow if a recipient neither complies nor appears as legally required?",
+  "a": "The order may be made absolute and statutory penal consequences may follow",
+  "w": [
+   "The order lapses after sixty days",
+   "The magistrate loses jurisdiction",
+   "The matter is sent to a civil court"
+  ]
+ },
+ {
+  "q": "What should ordinarily be recorded in an urgent written order?",
+  "a": "Material facts justifying the direction",
+  "w": [
+   "The official's signature alone",
+   "The likely sentence on conviction",
+   "The names of all residents of the area"
+  ]
+ },
+ {
+  "q": "When may an urgent order be made ex parte under the general framework?",
+  "a": "In an emergency or where timely service of notice is impracticable",
+  "w": [
+   "Whenever the magistrate considers notice unnecessary",
+   "Only after the person has been heard",
+   "Whenever the police request it in writing"
+  ]
+ },
+ {
+  "q": "Which constitutional approach is appropriate to restrictions on public assembly imposed under urgent preventive powers?",
+  "a": "Restrictions must comply with lawful constitutional limits",
+  "w": [
+   "Executive orders prevail over fundamental rights",
+   "Fundamental rights are suspended during the order",
+   "No judicial scrutiny is possible"
+  ]
+ },
+ {
+  "q": "Information discloses only a non-cognizable offence. What is the general investigation rule?",
+  "a": "Police require an order of a competent magistrate to investigate",
+  "w": [
+   "Police may investigate it like a cognizable offence",
+   "The informant must first obtain a civil decree",
+   "Police must refer the information to the High Court"
+  ]
+ },
+ {
+  "q": "Whose attendance may an investigating police officer require by written order within the statutory territorial conditions?",
+  "a": "A person apparently acquainted with the circumstances of the case",
+  "w": [
+   "Any resident of the district",
+   "Only persons named in the FIR",
+   "Persons already convicted of an offence"
+  ]
+ },
+ {
+  "q": "Should a witness sign a statement made to police during investigation and reduced to writing under this rule?",
+  "a": "No",
+  "w": [
+   "Yes, in every case",
+   "Yes, if the witness can read",
+   "Only when the statement is recorded on oath"
+  ]
+ },
+ {
+  "q": "What must an investigating officer ordinarily record before conducting a search under this section?",
+  "a": "Grounds of belief and the thing sought as far as possible",
+  "w": [
+   "The likely sentence if the suspect is convicted",
+   "The suspect's income and assets",
+   "The names of all witnesses to the offence"
+  ]
+ },
+ {
+  "q": "After dispensing with the accused’s personal attendance, may the magistrate later require it?",
+  "a": "Yes, at any stage in the exercise of statutory discretion",
+  "w": [
+   "No, the dispensation is final",
+   "Only with the complainant's consent",
+   "Only at the time of judgment"
+  ]
+ },
+ {
+  "q": "What is the general rule concerning criminal appeals?",
+  "a": "An appeal lies only where provided by the Code or another law",
+  "w": [
+   "An appeal lies from every order as of right",
+   "Only convictions by Sessions Courts are appealable",
+   "Every interlocutory order is appealable"
+  ]
+ },
+ {
+  "q": "How may a prisoner present an appeal under this provision?",
+  "a": "Through the officer in charge of the jail",
+  "w": [
+   "Through the complainant",
+   "Through the police station where the case was registered",
+   "In person after release on bail"
+  ]
+ },
+ {
+  "q": "What may an appellate court do in a conviction appeal, subject to the statutory limits?",
+  "a": "Reverse the finding and acquit, discharge or order retrial as appropriate",
+  "w": [
+   "Enhance the sentence without notice to the accused",
+   "Only confirm or dismiss the conviction",
+   "Convict for an offence not charged without limit"
+  ]
+ },
+ {
+  "q": "An appellate court considers additional evidence necessary. What may it do under the prescribed procedure?",
+  "a": "Record reasons and take or direct the taking of additional evidence",
+  "w": [
+   "Treat the new material as proved",
+   "Dismiss the appeal for want of evidence",
+   "Order a fresh investigation by the police"
+  ]
+ },
+ {
+  "q": "Subject to statutory restrictions, which grounds may ordinarily be raised in an appeal?",
+  "a": "Questions of fact as well as law",
+  "w": [
+   "Questions of law alone",
+   "Questions of sentence alone",
+   "Only grounds raised at the trial"
+  ]
+ },
+ {
+  "q": "A person accused of a bailable offence is prepared to furnish the required bail. What is the general rule?",
+  "a": "Release on bail is a right",
+  "w": [
+   "Bail is in the discretion of the court",
+   "Bail is possible only after the charge",
+   "Release needs the complainant's consent"
+  ]
+ },
+ {
+  "q": "Which courts have express power under this section to direct admission to bail or reduction of bail?",
+  "a": "High Court and Court of Session",
+  "w": [
+   "Any magistrate of the first class",
+   "The police officer in charge of the station",
+   "A civil judge"
+  ]
+ },
+ {
+  "q": "What is the constitutional character of an assembly protected under Article 16?",
+  "a": "Peaceful and unarmed",
+  "w": [
+   "Officially sponsored",
+   "Held indoors",
+   "Armed and unrestricted"
+  ]
+ },
+ {
+  "q": "Does the equality clause prohibit protective provisions for women and children?",
+  "a": "No, such special provisions are permitted",
+  "w": [
+   "Yes, in all circumstances",
+   "Yes, except for children",
+   "Only if Parliament passes a special law"
+  ]
+ },
+ {
+  "q": "Which proposition follows from the 1993 restoration judgment?",
+  "a": "Presidential discretion can be judicially reviewed",
+  "w": [
+   "Dissolution can never be challenged",
+   "The Senate alone can restore the Assembly",
+   "The President's discretion is beyond review"
+  ]
+ },
+ {
+  "q": "According to Salmond, jurisprudence in its narrower sense studies what?",
+  "a": "Fundamental principles of civil law",
+  "w": [
+   "Rules of public international law",
+   "The principles of criminal law",
+   "The general history of legal systems"
+  ]
+ },
+ {
+  "q": "Which proposition best reflects the rule of law?",
+  "a": "Public power must be exercised under law",
+  "w": [
+   "Officials are above ordinary law",
+   "Executive orders override statutes",
+   "Judicial review of executive action is unlawful"
+  ]
+ },
+ {
+  "q": "What is the difference between codification and mere consolidation?",
+  "a": "Codification systematically organizes and may restate legal rules",
+  "w": [
+   "Consolidation reorganises law and changes its substance",
+   "Codification only collects statutes without change",
+   "There is no distinction between them"
+  ]
+ },
+ {
+  "q": "What distinguishes a vested right from a contingent right?",
+  "a": "A vested right is not dependent on an unfulfilled condition precedent to vesting",
+  "w": [
+   "A vested right must be exercised immediately",
+   "A contingent right cannot be transferred at all",
+   "A vested right cannot be taken away by law"
+  ]
+ },
+ {
+  "q": "What is an accessory right?",
+  "a": "A right dependent on or attached to a principal right",
+  "w": [
+   "A right in rem against the whole world",
+   "A right that exists independently of any other",
+   "A right that can never be enforced"
+  ]
+ },
+ {
+  "q": "What is a legal person?",
+  "a": "An entity recognized by law as capable of legal rights or duties",
+  "w": [
+   "Any human being of full age",
+   "A human with full contractual capacity",
+   "Any physical object owned by a person"
+  ]
+ },
+ {
+  "q": "Which statement about unborn children is generally accurate?",
+  "a": "Law may protect conditional interests, subject to applicable rules",
+  "w": [
+   "They have full contractual capacity",
+   "They are incorporated entities",
+   "They can never benefit from legal protection"
+  ]
+ },
+ {
+  "q": "How must UN members fulfil Charter obligations?",
+  "a": "In good faith",
+  "w": [
+   "With the prior permission of the ICJ",
+   "After ratification by national referendum",
+   "As the Security Council directs in each case"
+  ]
+ },
+ {
+  "q": "Does the domestic jurisdiction principle prevent Chapter VII enforcement measures?",
+  "a": "No",
+  "w": [
+   "Yes, without exception",
+   "Only for states that are not UN members",
+   "Only when the General Assembly agrees"
+  ]
+ },
+ {
+  "q": "What is the basic membership criterion stated in Article 4?",
+  "a": "Peace-loving state accepting Charter obligations and able and willing to carry them out",
+  "w": [
+   "Any state with a seat in the League of Nations",
+   "Any state that has signed the Geneva Conventions",
+   "Any state recognised by all permanent members"
+  ]
+ },
+ {
+  "q": "Who comprises the General Assembly?",
+  "a": "All UN member states",
+  "w": [
+   "The permanent Security Council members",
+   "The original UN members",
+   "States elected to ECOSOC"
+  ]
+ },
+ {
+  "q": "May a retiring non-permanent Security Council member be immediately re-elected?",
+  "a": "No",
+  "w": [
+   "Yes, without restriction",
+   "Yes, with a two-thirds majority",
+   "Only with the consent of the permanent members"
+  ]
+ },
+ {
+  "q": "Does a permanent member's voluntary abstention ordinarily constitute a veto?",
+  "a": "No",
+  "w": [
+   "Yes, always",
+   "Only in procedural votes",
+   "Only when all non-permanent members abstain"
+  ]
+ },
+ {
+  "q": "What happens when Charter obligations conflict with obligations under another international agreement?",
+  "a": "Charter obligations prevail",
+  "w": [
+   "The later agreement prevails",
+   "Both obligations lapse",
+   "Domestic law prevails"
+  ]
+ },
+ {
+  "q": "Do all UN members automatically become parties to the ICJ Statute?",
+  "a": "Yes",
+  "w": [
+   "No, a separate accession is required",
+   "Only permanent members do",
+   "Only after accepting compulsory jurisdiction"
+  ]
+ },
+ {
+  "q": "Can two ICJ judges be nationals of the same state?",
+  "a": "No",
+  "w": [
+   "Yes, always",
+   "Only if one is the President",
+   "Only if nominated by a permanent member"
+  ]
+ },
+ {
+  "q": "May ICJ judges be re-elected?",
+  "a": "Yes",
+  "w": [
+   "No",
+   "Only once",
+   "Only if their state is a permanent member"
+  ]
+ },
+ {
+  "q": "When may the ICJ decide ex aequo et bono?",
+  "a": "If the parties agree",
+  "w": [
+   "Whenever any judge requests",
+   "Whenever the law is unclear",
+   "When the Security Council so decides"
+  ]
+ },
+ {
+  "q": "What is the ordinary legal character of an ICJ advisory opinion?",
+  "a": "Non-binding but legally authoritative",
+  "w": [
+   "Binding on all UN members",
+   "An appealable domestic order",
+   "A treaty once adopted"
+  ]
+ },
+ {
+  "q": "What does usul al-fiqh primarily study?",
+  "a": "Methods and principles for deriving juristic rules",
+  "w": [
+   "Inheritance calculations",
+   "Rules of judicial appointment",
+   "The history of the caliphate"
+  ]
+ },
+ {
+  "q": "What is the primary distinction between qiyas and istishab?",
+  "a": "Qiyas extends a rule by analogy; istishab preserves an established state",
+  "w": [
+   "Qiyas preserves existing facts; istishab extends rules by analogy",
+   "Both require unanimous consensus of jurists",
+   "Istishab repeals earlier rulings"
+  ]
+ },
+ {
+  "q": "Which maxim states that the legal assessment of matters depends on their purposes?",
+  "a": "Matters are judged by their objectives",
+  "w": [
+   "Harm is to be removed",
+   "Certainty is not removed by doubt",
+   "Custom is authoritative"
+  ]
+ },
+ {
+  "q": "Does a juristic opinion automatically become enforceable Pakistani statutory law solely because a scholar issues it?",
+  "a": "No, its legal effect depends on the applicable constitutional and legal framework",
+  "w": [
+   "Yes, it binds all courts in Pakistan",
+   "Yes, once published in the Gazette by the scholar",
+   "Yes, if the Council of Islamic Ideology is informed"
+  ]
+ },
+ {
+  "q": "In matters outside Article 17(2)(a), subject to special law, what may the court act upon?",
+  "a": "One man's or one woman's testimony or other evidence warranted by circumstances",
+  "w": [
+   "Documentary evidence produced by a party",
+   "The testimony of two adult male witnesses",
+   "A confession recorded before a magistrate"
+  ]
+ },
+ {
+  "q": "What is the ordinary direction in which admissions are proved?",
+  "a": "Against the maker or representative in interest",
+  "w": [
+   "In favour of the maker",
+   "Against any stranger to the suit",
+   "Against the court"
+  ]
+ },
+ {
+  "q": "A confession otherwise relevant was made without a warning. Does this fact alone make it irrelevant under Article 42?",
+  "a": "No, subject to other legal and constitutional safeguards",
+  "w": [
+   "Yes, always under Article 42 alone",
+   "It establishes guilt without other proof",
+   "It must be treated as a civil admission"
+  ]
+ },
+ {
+  "q": "Which statement about an admission is accurate?",
+  "a": "It is not conclusive proof, though it may create estoppel",
+  "w": [
+   "It is always conclusive proof",
+   "It is necessarily a confession",
+   "It can never be relevant"
+  ]
+ },
+ {
+  "q": "When may an oral admission about a document's contents be relevant?",
+  "a": "When secondary evidence is permitted or genuineness of the produced document is in question",
+  "w": [
+   "After a final decree is passed",
+   "Whenever counsel prefers oral proof",
+   "Whenever the maker cannot recall its date"
+  ]
+ },
+ {
+  "q": "Can regularly kept account entries alone charge a person with liability?",
+  "a": "No; the entries alone are insufficient",
+  "w": [
+   "Yes, they establish liability conclusively",
+   "Yes, if kept in the course of business",
+   "They are irrelevant"
+  ]
+ },
+ {
+  "q": "In the case of a statement as to cause of death under Article 46(1), must the maker have expected death?",
+  "a": "No; expectation of death is not required",
+  "w": [
+   "Yes, in every case",
+   "Only if a police officer was present",
+   "Only if recorded by a magistrate"
+  ]
+ },
+ {
+  "q": "Where numerous documents cannot conveniently be examined in court, who may give evidence of the general result under Article 76(g)?",
+  "a": "A person who examined them and is skilled in examining such documents",
+  "w": [
+   "Any person who has heard about them",
+   "The party who produced them",
+   "The court reader"
+  ]
+ },
+ {
+  "q": "May the court direct a person present in court to write words or figures for comparison?",
+  "a": "Yes, for the statutory comparison purpose",
+  "w": [
+   "No, under any circumstances",
+   "Only if the person is a party to the suit",
+   "Only with the person's consent"
+  ]
+ },
+ {
+  "q": "Which item is a recognised form of secondary evidence?",
+  "a": "A copy compared with the original",
+  "w": [
+   "A witness's account of a copy he never saw",
+   "An unsupported estimate of its contents",
+   "A draft prepared before the original"
+  ]
+ },
+ {
+  "q": "How must a map specially made for a particular case be treated as to accuracy?",
+  "a": "Its accuracy must be proved",
+  "w": [
+   "It is a public document",
+   "Its accuracy is presumed",
+   "It is excluded from evidence"
+  ]
+ },
+ {
+  "q": "Must cross-examination be confined to facts mentioned in examination-in-chief?",
+  "a": "No, it may extend to relevant facts beyond chief",
+  "w": [
+   "Yes, in every case",
+   "Only if the witness consents",
+   "Only where the witness is an expert"
+  ]
+ },
+ {
+  "q": "Which entity can be a person for PPC purposes?",
+  "a": "An unincorporated association",
+  "w": [
+   "A natural person alone",
+   "A government department alone",
+   "An adult citizen alone"
+  ]
+ },
+ {
+  "q": "Two people participate in a criminal act with a common intention. What is the principle of attribution?",
+  "a": "Each may be liable as if acting alone",
+  "w": [
+   "Only the person who physically completes the act is liable",
+   "Each must commit a different offence",
+   "Each is liable only for half of the offence"
+  ]
+ },
+ {
+  "q": "Which type of harm can be an injury in the PPC sense?",
+  "a": "Illegal harm to reputation",
+  "w": [
+   "Harm causing death alone",
+   "Loss of land alone",
+   "Physical wounds alone"
+  ]
+ },
+ {
+  "q": "A clerk holds property on behalf of an employer. How can the property be treated for PPC purposes?",
+  "a": "As being in the employer's possession",
+  "w": [
+   "As the clerk's absolute ownership",
+   "As stolen property",
+   "As property without any possessor"
+  ]
+ },
+ {
+  "q": "When the PPC refers to acts, what may the reference extend to unless a contrary intention appears?",
+  "a": "Illegal omissions",
+  "w": [
+   "Lawful omissions",
+   "Written contracts",
+   "Verbal statements"
+  ]
+ },
+ {
+  "q": "Can participants in the same criminal transaction be guilty of different offences?",
+  "a": "Yes, depending on their respective conduct and mental elements",
+  "w": [
+   "No, all must be convicted of the same offence",
+   "No, the most serious offence applies to all",
+   "Only if they acted without common intention"
+  ]
+ },
+ {
+  "q": "When is legal incapacity due to unsoundness of mind assessed?",
+  "a": "At the time of the act",
+  "w": [
+   "At sentencing",
+   "At the time of the trial",
+   "When the FIR is recorded"
+  ]
+ },
+ {
+  "q": "Whose body may a person lawfully defend, subject to statutory limits?",
+  "a": "One's own body or another person's body",
+  "w": [
+   "One's own body alone",
+   "A relative's body alone",
+   "A public servant's body alone"
+  ]
+ },
+ {
+  "q": "What is the general legal effect of a lawful exercise of private defence?",
+  "a": "The act is not an offence",
+  "w": [
+   "It is punishable but mitigated",
+   "It is a civil wrong",
+   "It needs a later pardon"
+  ]
+ },
+ {
+  "q": "When does the right of private defence of the body commence?",
+  "a": "When a reasonable apprehension of danger to the body arises from an attempt or threat",
+  "w": [
+   "After a physical injury has occurred",
+   "When the attacker has fled",
+   "After the police are informed"
+  ]
+ },
+ {
+  "q": "Which is a punishment category for qatl-i-amd under the statutory conditions?",
+  "a": "Death as qisas",
+  "w": [
+   "Community service",
+   "A fine alone",
+   "Mandatory acquittal"
+  ]
+ },
+ {
+  "q": "Which is a recognized mode of proving qatl-i-amd liable to qisas?",
+  "a": "A voluntary and true confession before a competent court",
+  "w": [
+   "A police officer's personal suspicion",
+   "A newspaper report",
+   "Statements of two hearsay witnesses"
+  ]
+ },
+ {
+  "q": "Which bodily location distinguishes shajjah from other wounds?",
+  "a": "Head or face",
+  "w": [
+   "Abdomen",
+   "Chest",
+   "Limbs"
+  ]
+ },
+ {
+  "q": "Which duration triggers the specified aggravated confinement provision?",
+  "a": "Three days or more",
+  "w": [
+   "Ten days or more",
+   "One month or more",
+   "One day or more"
+  ]
+ },
+ {
+  "q": "Can assault be established without physical contact?",
+  "a": "Yes, where a gesture or preparation causes apprehension of criminal force",
+  "w": [
+   "No, physical contact is necessary",
+   "No, a bodily wound is necessary",
+   "Only when property changes hands"
+  ]
+ },
+ {
+  "q": "Which victim's official status is relevant where criminal force is used to deter lawful duty?",
+  "a": "A public servant",
+  "w": [
+   "A family member",
+   "A private creditor",
+   "A shop customer"
+  ]
+ },
+ {
+  "q": "Which statement about consent under the rape provision is correct?",
+  "a": "Consent must be a legally valid voluntary agreement",
+  "w": [
+   "Consent is presumed from silence",
+   "Absence of resistance proves consent",
+   "Consent is irrelevant in all circumstances"
+  ]
+ },
+ {
+  "q": "Which location aggravates theft under the dwelling-house provision?",
+  "a": "A building used for human dwelling or custody of property",
+  "w": [
+   "A moving train",
+   "A public road",
+   "An open field"
+  ]
+ },
+ {
+  "q": "Which type of evidence can establish facts other than documentary contents under Article 70?",
+  "a": "Oral evidence",
+  "w": [
+   "Certified records",
+   "Affidavits",
+   "Expert reports"
+  ]
+ },
+ {
+  "q": "Who bears the burden when that party would lose if neither side supplied evidence?",
+  "a": "The party who would fail",
+  "w": [
+   "The plaintiff in every case",
+   "The defendant in every case",
+   "The party who first files a document"
+  ]
+ },
+ {
+  "q": "In which kind of case can character be relevant to the amount of damages?",
+  "a": "Civil",
+  "w": [
+   "Criminal",
+   "Election",
+   "Constitutional"
+  ]
+ },
+ {
+  "q": "Who may take special measures for socially or educationally disadvantaged classes under Article 22(4)?",
+  "a": "Public authority",
+  "w": [
+   "Private schools",
+   "The Senate",
+   "The Supreme Court"
+  ]
+ },
+ {
+  "q": "What type of state is eligible for UN membership under Article 4, subject to the other conditions?",
+  "a": "Peace-loving state",
+  "w": [
+   "Founding state",
+   "Nuclear-weapon state",
+   "Non-aligned state"
+  ]
+ },
+ {
+  "q": "Which organ bears the Article 37(g) obligation to prevent gambling and injurious drugs?",
+  "a": "State",
+  "w": [
+   "Courts",
+   "Municipal bodies",
+   "Bar associations"
+  ]
+ },
+ {
+  "q": "Which entity must protect marriage, family, mothers and children under Article 35?",
+  "a": "State",
+  "w": [
+   "Parents",
+   "Courts",
+   "Municipal councils"
+  ]
+ },
+ {
+  "q": "Are admissions necessarily conclusive proof?",
+  "a": "No, although they may operate as estoppel",
+  "w": [
+   "Yes, always",
+   "Yes, in criminal cases",
+   "No, because they are never relevant"
+  ]
+ },
+ {
+  "q": "In which proceedings can a without-prejudice agreement render admissions irrelevant?",
+  "a": "Civil cases",
+  "w": [
+   "Criminal cases",
+   "Election trials",
+   "Military courts"
+  ]
+ },
+ {
+  "q": "Where an attesting witness denies execution, how may execution be established?",
+  "a": "By other evidence",
+  "w": [
+   "By a fresh contract",
+   "It cannot be proved",
+   "By a criminal conviction"
+  ]
+ },
+ {
+  "q": "Who is constitutionally responsible for eliminating exploitation under Article 3?",
+  "a": "State",
+  "w": [
+   "Courts",
+   "Civil service",
+   "Parliament"
+  ]
+ },
+ {
+  "q": "How should distinct claims based on separate grounds be set out in a plaint?",
+  "a": "Separately as far as practicable",
+  "w": [
+   "Together in one paragraph",
+   "Orally at the first hearing",
+   "In separate suits in every case"
+  ]
+ },
+ {
+  "q": "What does a judgment state under section 2(9)?",
+  "a": "Grounds of a decree or order",
+  "w": [
+   "The decree-holder's name",
+   "Court fees payable",
+   "Addresses of witnesses"
+  ]
+ },
+ {
+  "q": "Does the pronoun he in the statutory general explanation apply to both sexes?",
+  "a": "Yes",
+  "w": [
+   "Only males",
+   "Only public officers",
+   "Only where the context requires"
+  ]
+ },
+ {
+  "q": "Which authority may impound a thing or document produced before it under the Code?",
+  "a": "Any court under the provision",
+  "w": [
+   "The prosecutor",
+   "A police station",
+   "The Supreme Court alone"
+  ]
+ },
+ {
+  "q": "A previous judgment about a public right of way may have what evidentiary status?",
+  "a": "Relevant but not conclusive",
+  "w": [
+   "Conclusive",
+   "Inadmissible",
+   "A confession"
+  ]
+ },
+ {
+  "q": "What can the court do to an existing injunction on an appropriate application?",
+  "a": "Discharge, vary or set it aside",
+  "w": [
+   "Convert it into a decree",
+   "Refer it to arbitration",
+   "Nothing; it cannot be altered"
+  ]
+ },
+ {
+  "q": "If one fact constitutes conclusive proof of another, can contrary evidence be admitted to disprove the latter?",
+  "a": "No",
+  "w": [
+   "Yes",
+   "Only with a police report",
+   "Only if the evidence is oral"
+  ]
+ },
+ {
+  "q": "Against whom are admissions generally provable?",
+  "a": "The maker or representative in interest",
+  "w": [
+   "The investigating officer",
+   "The judge",
+   "Strangers to the suit"
+  ]
+ },
+ {
+  "q": "Can a person submit to custody by words or actions without physical touching to complete an arrest?",
+  "a": "Yes",
+  "w": [
+   "No",
+   "Only after conviction",
+   "Only by a written undertaking"
+  ]
+ },
+ {
+  "q": "Who must conduct the search of a woman under section 52?",
+  "a": "Another woman with strict regard to decency",
+  "w": [
+   "Any available officer",
+   "A judge",
+   "A male relative of the woman"
+  ]
+ },
+ {
+  "q": "Police may pursue a person into what territory for arrest under section 58?",
+  "a": "Anywhere in Pakistan",
+  "w": [
+   "Within the same police station area",
+   "Within the same province",
+   "Within the same district"
+  ]
+ },
+ {
+  "q": "When summoned only to produce a document, can a person comply by causing the document to be produced rather than attending personally?",
+  "a": "Yes",
+  "w": [
+   "No, personal attendance is compulsory",
+   "Only with leave of the court",
+   "Only if the document is a public document"
+  ]
+ },
+ {
+  "q": "Before accepting employment, a relevant connection with the opponent must be disclosed to whom?",
+  "a": "Prospective client",
+  "w": [
+   "The court",
+   "The Bar Council",
+   "The opposing counsel"
+  ]
+ },
+ {
+  "q": "What is the preferred approach to controversies over fees with clients?",
+  "a": "Avoid them where possible",
+  "w": [
+   "Settle them through the Bar Council in every case",
+   "Sue the client promptly for the fee",
+   "Withhold the client's file until paid"
+  ]
+ },
+ {
+  "q": "A judge is elected to fill an unexpired ICJ vacancy. What term does the replacement serve?",
+  "a": "Remainder of predecessor's term",
+  "w": [
+   "A new nine-year term",
+   "A three-year term",
+   "A term ending at the next triennial election plus nine years"
+  ]
+ },
+ {
+  "q": "When does the basic duty to protect professional dignity apply?",
+  "a": "At all times",
+  "w": [
+   "During court proceedings",
+   "While acting for a paying client",
+   "During Bar Council elections"
+  ]
+ },
+ {
+  "q": "When must counsel disclose a relationship with the opposing party or an interest in the subject?",
+  "a": "Before accepting professional employment",
+  "w": [
+   "After the first hearing",
+   "On receipt of the full fee",
+   "When the court asks"
+  ]
+ },
+ {
+  "q": "Counsel personally suspects the accused is guilty but has no knowledge of guilt. May counsel undertake the defence?",
+  "a": "Yes, personal opinion does not itself prevent the defence",
+  "w": [
+   "No, suspicion bars representation",
+   "Only if the accused waives his rights",
+   "Only with the court's permission"
+  ]
+ },
+ {
+  "q": "When should an advocate avoid testifying for the client?",
+  "a": "Generally, unless testimony is essential to justice",
+  "w": [
+   "In civil cases alone",
+   "Only when the fee is unpaid",
+   "Never; counsel may always testify"
+  ]
+ },
+ {
+  "q": "What kind of testimony is specifically protected from attempts to make it unavailable?",
+  "a": "Testimony that could establish or help establish a material fact",
+  "w": [
+   "Testimony favourable to the advocate's own client",
+   "Evidence already admitted on appeal",
+   "Statements made by a judicial officer"
+  ]
+ },
+ {
+  "q": "Which type of material is covered by the prohibition on intentional misquotation?",
+  "a": "Witness testimony, opposing arguments and documents",
+  "w": [
+   "The text of statutes alone",
+   "Signed contracts alone",
+   "Judgments of the superior courts alone"
+  ]
+ },
+ {
+  "q": "Which type of litigation is expressly included alongside pending cases in the newspaper-publicity provision?",
+  "a": "Anticipated litigation",
+  "w": [
+   "Cases dismissed on appeal",
+   "Cases under execution",
+   "Completed litigation"
+  ]
+ },
+ {
+  "q": "When must an advocate ordinarily appear in court?",
+  "a": "When the matter is called",
+  "w": [
+   "When opposing counsel is present",
+   "When final judgment is delivered",
+   "When the client confirms attendance"
+  ]
+ },
+ {
+  "q": "An advocate approaches a licensing board on behalf of a business. What must counsel disclose first?",
+  "a": "That counsel represents interests potentially affected by the decision",
+  "w": [
+   "The client's office address",
+   "The advocate's fee",
+   "Nothing if the meeting is informal"
+  ]
+ },
+ {
+  "q": "Where does the restriction on former designations apply?",
+  "a": "Professional letterheads, boards, cards and other forms during practice",
+  "w": [
+   "The enrolment application",
+   "Newspaper interviews",
+   "Oral submissions in court"
+  ]
+ },
+ {
+  "q": "An actively practising advocate accepts a salaried position in a private institution covered by the rule. What is the relevant ethical restriction?",
+  "a": "Concurrent practice and the prohibited employment are incompatible",
+  "w": [
+   "Private salaried service is exempt",
+   "Only government employment is restricted",
+   "The restriction applies only to criminal advocates"
+  ]
+ },
+ {
+  "q": "What does land reform address?",
+  "a": "Ownership, access and tenancy arrangements",
+  "w": [
+   "The national exchange rate",
+   "Customs duties on farm inputs",
+   "Support prices for wheat"
+  ]
+ },
+ {
+  "q": "What is a fiscal risk of large public crop procurement?",
+  "a": "Storage, financing and disposal can create losses",
+  "w": [
+   "Procurement removes the need for subsidies",
+   "Stocks always gain in value",
+   "The purchase price needs no financing"
+  ]
+ },
+ {
+  "q": "Why can lower cotton output affect textile exports?",
+  "a": "Mills may need more imported fibre and face higher costs",
+  "w": [
+   "It raises spinning efficiency",
+   "Cotton is a minor input in textiles",
+   "Cotton imports carry no cost"
+  ]
+ },
+ {
+  "q": "What is food security?",
+  "a": "Reliable access to sufficient, safe and nutritious food",
+  "w": [
+   "A ban on food imports",
+   "Record grain output",
+   "Equal farmland for every household"
+  ]
+ },
+ {
+  "q": "The Sixth Plan placed greater emphasis on which source of investment?",
+  "a": "Private investment",
+  "w": [
+   "Household jewellery",
+   "Foreign military grants",
+   "Nationalised industries"
+  ]
+ },
+ {
+  "q": "Why must plan costs be compared at consistent prices?",
+  "a": "Inflation can make later nominal costs appear larger",
+  "w": [
+   "Real and nominal values are identical",
+   "All allocations are measured in dollars",
+   "Population is constant across plans"
+  ]
+ },
+ {
+  "q": "Why is an oil-importing economy exposed to world oil prices?",
+  "a": "Higher prices raise its foreign exchange import bill",
+  "w": [
+   "World prices do not affect transport",
+   "It receives oil export royalties",
+   "Oil payments carry no external cost"
+  ]
+ },
+ {
+  "q": "What is an imported inflation channel?",
+  "a": "Foreign price or exchange rate increases raise domestic costs",
+  "w": [
+   "A rise in government employment",
+   "A change in census coverage",
+   "An increase in local school fees"
+  ]
+ },
+ {
+  "q": "What is a cross-border acquisition?",
+  "a": "Purchase of an existing enterprise or ownership stake",
+  "w": [
+   "A cash gift to relatives abroad",
+   "Building an entirely new factory",
+   "Export of an agricultural crop"
+  ]
+ },
+ {
+  "q": "What is the difference between gross and net FDI?",
+  "a": "Net FDI accounts for relevant outward or disinvestment flows",
+  "w": [
+   "Net FDI is larger than gross inflows",
+   "They are identical",
+   "Gross FDI excludes reinvested earnings"
+  ]
+ },
+ {
+  "q": "What attracts an efficiency-seeking investor?",
+  "a": "Competitive costs and reliable production conditions",
+  "w": [
+   "A large domestic consumer market",
+   "Tax holidays alone",
+   "High barriers to imported inputs"
+  ]
+ },
+ {
+  "q": "What attracts a market-seeking investor?",
+  "a": "Access to domestic customers",
+  "w": [
+   "Low-cost labour for export production",
+   "Access to natural resources",
+   "Tax incentives for export processing zones"
+  ]
+ },
+ {
+  "q": "Why may an investment memorandum fail to become real FDI?",
+  "a": "Financing, approvals or commercial feasibility may remain unresolved",
+  "w": [
+   "Memoranda are cash transfers on signing",
+   "Announcements create factories",
+   "Investment needs no execution"
+  ]
+ },
+ {
+  "q": "What is country risk?",
+  "a": "Risk linked to economic, political and institutional conditions",
+  "w": [
+   "The age of a bank's management",
+   "The physical size of a factory",
+   "A guaranteed return on sovereign debt"
+  ]
+ },
+ {
+  "q": "What is trade finance?",
+  "a": "Financial support for transactions in goods and services across borders",
+  "w": [
+   "Household pensions",
+   "Fiscal transfers to districts",
+   "A census grant"
+  ]
+ },
+ {
+  "q": "Why can aid dependence create policy vulnerability?",
+  "a": "Funding can change with donor priorities and conditions",
+  "w": [
+   "Assistance is permanent and unconditional",
+   "Aid does not affect spending plans",
+   "Aid rises in every crisis"
+  ]
+ },
+ {
+  "q": "What is the difference between an external grant and FDI?",
+  "a": "A grant lacks the ownership claim associated with FDI",
+  "w": [
+   "They have identical income flows",
+   "FDI is nonrepayable budget aid",
+   "A grant creates a direct investment stake"
+  ]
+ },
+ {
+  "q": "What is a supply-chain disruption?",
+  "a": "Interruption in the flow of inputs, production or delivery",
+  "w": [
+   "An expansion of inventories",
+   "A rise in retail advertising",
+   "A permanent increase in worker skills"
+  ]
+ },
+ {
+  "q": "How can better regional connectivity help investment?",
+  "a": "It widens access to markets and inputs",
+  "w": [
+   "It makes domestic infrastructure irrelevant",
+   "It removes border procedures",
+   "It guarantees free trade"
+  ]
+ },
+ {
+  "q": "Which measure best identifies realised investment?",
+  "a": "Actual capital deployed and operations established",
+  "w": [
+   "Signed letters of intent",
+   "Pledged amounts",
+   "Applications received"
+  ]
+ },
+ {
+  "q": "What is fiscal policy primarily concerned with?",
+  "a": "Public revenue and expenditure",
+  "w": [
+   "Money supply and interest rates",
+   "Regulation of private export contracts",
+   "Bank reserve requirements"
+  ]
+ },
+ {
+  "q": "What is an indirect tax?",
+  "a": "A tax imposed on transactions, goods or services",
+  "w": [
+   "A tax on personal income",
+   "A tax on wealth or property",
+   "A tax on corporate profits"
+  ]
+ },
+ {
+  "q": "What is tax incidence?",
+  "a": "Who ultimately bears the economic burden of a tax",
+  "w": [
+   "The person named on the payment form",
+   "The location of the tax office",
+   "The amount announced in the budget"
+  ]
+ },
+ {
+  "q": "What is a tax base?",
+  "a": "The income, transaction or asset subject to tax",
+  "w": [
+   "The amount collected last year",
+   "The tax rate",
+   "The number of registered taxpayers"
+  ]
+ },
+ {
+  "q": "What is public development expenditure intended to support?",
+  "a": "Projects and capacity with development objectives",
+  "w": [
+   "Interest on past borrowing",
+   "Salaries and pensions",
+   "Subsidies on consumer goods"
+  ]
+ },
+ {
+  "q": "Why is maintenance spending economically important?",
+  "a": "It preserves the services and value of existing assets",
+  "w": [
+   "It counts as new construction",
+   "It eliminates future capital needs",
+   "It has no effect on returns"
+  ]
+ },
+ {
+  "q": "What is the bank lending channel?",
+  "a": "Monetary conditions affect loan supply and borrowing",
+  "w": [
+   "Public procurement determines deposits",
+   "The census determines interest rates",
+   "Imports determine bank ownership"
+  ]
+ },
+ {
+  "q": "What is headline inflation?",
+  "a": "Inflation measured across the full relevant consumer basket",
+  "w": [
+   "Energy inflation",
+   "Inflation excluding food and energy",
+   "Food inflation"
+  ]
+ },
+ {
+  "q": "What is core inflation intended to indicate?",
+  "a": "A measure of underlying price pressures",
+  "w": [
+   "A fixed ceiling on food prices",
+   "The exchange value of gold",
+   "Inflation in the full consumer basket"
+  ]
+ },
+ {
+  "q": "What is cost-push inflation?",
+  "a": "Rising production costs create price pressures",
+  "w": [
+   "Rising household saving",
+   "Falling import tariffs",
+   "Rising consumer demand"
+  ]
+ },
+ {
+  "q": "What does year-on-year inflation compare?",
+  "a": "Prices with the same period a year earlier",
+  "w": [
+   "Prices with the previous month",
+   "Prices with a base year",
+   "Prices in two consecutive weeks"
+  ]
+ },
+ {
+  "q": "What does month-on-month inflation compare?",
+  "a": "Prices with the immediately preceding month",
+  "w": [
+   "Prices with ten years earlier",
+   "Prices with the same month last year",
+   "Prices with the base year"
+  ]
+ },
+ {
+  "q": "Why can tight monetary policy raise fiscal costs?",
+  "a": "It may increase interest costs on repricing or new debt",
+  "w": [
+   "It cancels domestic debt",
+   "It lowers tax rates",
+   "It removes financing needs"
+  ]
+ },
+ {
+  "q": "What is a policy mix?",
+  "a": "The combination of fiscal and monetary stances",
+  "w": [
+   "The mix of crops on a farm",
+   "The distribution of tax offices",
+   "The choice of customs forms"
+  ]
+ },
+ {
+  "q": "Which comparison best evaluates stabilisation policy?",
+  "a": "Inflation and external stability alongside output, jobs and distribution",
+  "w": [
+   "The policy rate alone",
+   "The number of bank branches",
+   "The size of the budget speech"
+  ]
+ },
+ {
+  "q": "What does fiscal federalism examine?",
+  "a": "Division of revenue, spending and transfers across government levels",
+  "w": [
+   "Saving choices of households",
+   "Trading in foreign exchange markets",
+   "Dividends paid by private companies"
+  ]
+ },
+ {
+  "q": "Which minister is part of the constitutional NFC membership?",
+  "a": "The federal finance minister",
+  "w": [
+   "The federal information minister",
+   "The federal planning minister",
+   "The federal foreign minister"
+  ]
+ },
+ {
+  "q": "Why can transfers reduce incentives to raise own revenue?",
+  "a": "Governments may rely on shared revenue while avoiding local tax costs",
+  "w": [
+   "Every province has identical tax effort",
+   "Transfers abolish provincial taxes",
+   "Transfers fund all future needs"
+  ]
+ },
+ {
+  "q": "What is a Provincial Finance Commission meant to address?",
+  "a": "Distribution of resources within a province to local governments",
+  "w": [
+   "The national policy rate",
+   "Federal customs collections",
+   "International lending"
+  ]
+ },
+ {
+  "q": "Why should spending responsibilities match finance?",
+  "a": "Otherwise services can remain underfunded despite formal authority",
+  "w": [
+   "Legislation alone determines service quality",
+   "Revenue follows every new duty",
+   "Every government can create foreign exchange"
+  ]
+ },
+ {
+  "q": "What is intergovernmental fiscal coordination?",
+  "a": "Cooperation on revenue, spending and borrowing across government levels",
+  "w": [
+   "The removal of municipal boundaries",
+   "A common school timetable",
+   "A merger of all private banks"
+  ]
+ },
+ {
+  "q": "Why can tax fragmentation raise business costs?",
+  "a": "Different jurisdictions can impose overlapping procedures and definitions",
+  "w": [
+   "Businesses never operate across provinces",
+   "All tax systems are harmonised",
+   "Multiple authorities reduce compliance work"
+  ]
+ },
+ {
+  "q": "Why are intermediate goods excluded from the final expenditure total?",
+  "a": "Their value is already embodied in final output",
+  "w": [
+   "They have no market price",
+   "They are imported",
+   "They are produced only by government"
+  ]
+ },
+ {
+  "q": "What is human capital?",
+  "a": "Productive knowledge, skills and health embodied in people",
+  "w": [
+   "Financial wealth held in banks",
+   "Buildings and machines used by firms",
+   "The total amount of currency printed"
+  ]
+ },
+ {
+  "q": "What is learning poverty?",
+  "a": "Inability to read and understand a simple text by about age ten",
+  "w": [
+   "A shortage of school buildings",
+   "Household income below the poverty line",
+   "The number of graduates abroad"
+  ]
+ },
+ {
+  "q": "What is a social return to education?",
+  "a": "Benefits to society including spillovers beyond private earnings",
+  "w": [
+   "School fees paid by parents",
+   "One student's wage",
+   "The value of school furniture"
+  ]
+ },
+ {
+  "q": "What is TVET mainly concerned with?",
+  "a": "Technical and vocational skills for work",
+  "w": [
+   "Monetary policy",
+   "Border management",
+   "Agricultural land ownership"
+  ]
+ },
+ {
+  "q": "What is underemployment?",
+  "a": "Work that uses less labour time or capacity than available",
+  "w": [
+   "Complete absence of work",
+   "Unpaid school attendance",
+   "Every formal job"
+  ]
+ },
+ {
+  "q": "Why must the age base accompany a labour statistic?",
+  "a": "Different age coverage changes comparability",
+  "w": [
+   "Age does not affect participation",
+   "Only the year matters",
+   "All surveys use the same age limit"
+  ]
+ },
+ {
+  "q": "What is unpaid care work?",
+  "a": "Unpaid work supporting household members and dependants",
+  "w": [
+   "Paid factory overtime",
+   "Commercial exports",
+   "Government procurement"
+  ]
+ },
+ {
+  "q": "Why should migration policy address recruitment costs?",
+  "a": "High fees and weak protection can expose workers to exploitation",
+  "w": [
+   "Recruitment costs do not affect workers",
+   "Migration carries no risk",
+   "Every recruiter supplies identical information"
+  ]
+ },
+ {
+  "q": "How should human resource policy performance be judged?",
+  "a": "Learning, health, participation and decent work outcomes",
+  "w": [
+   "University rankings",
+   "The number of training certificates issued",
+   "Spending regardless of outcomes"
+  ]
+ },
+ {
+  "q": "What is heavy industry mainly associated with?",
+  "a": "Basic materials and capital-intensive production",
+  "w": [
+   "Household embroidery",
+   "Unprocessed grain sales",
+   "Small retail shops"
+  ]
+ },
+ {
+  "q": "What is a forward linkage?",
+  "a": "One sector supplies inputs used by another",
+  "w": [
+   "One sector buys inputs from another",
+   "A transfer to a retired worker",
+   "A fall in imports"
+  ]
+ },
+ {
+  "q": "What is an economy of scale?",
+  "a": "Average cost falls as output expands over a relevant range",
+  "w": [
+   "Unit cost rises with production",
+   "All firms have the same size",
+   "Total cost falls as output rises"
+  ]
+ },
+ {
+  "q": "What is a risk of indefinite protection?",
+  "a": "Firms may retain high costs without competitive pressure",
+  "w": [
+   "Consumers receive lower prices",
+   "All firms become world leaders",
+   "Output rises without limit"
+  ]
+ },
+ {
+  "q": "Why are reliable utilities important to industry?",
+  "a": "Interruptions raise costs and reduce capacity use",
+  "w": [
+   "Water supply does not affect output",
+   "Factories can store unlimited electricity",
+   "They matter only to households"
+  ]
+ },
+ {
+  "q": "How can energy cross-subsidies affect export competitiveness?",
+  "a": "They may raise industrial costs relative to competitors",
+  "w": [
+   "They eliminate power bills",
+   "They create foreign demand",
+   "They have no effect on unit costs"
+  ]
+ },
+ {
+  "q": "Why should industrial policy consider competition?",
+  "a": "Competition encourages cost control and innovation",
+  "w": [
+   "Protection produces the same discipline",
+   "Consumer welfare is unrelated to production",
+   "Every subsidy improves efficiency"
+  ]
+ },
+ {
+  "q": "Which measure best assesses industrial employment quality?",
+  "a": "Earnings, safety, skills and security as well as job numbers",
+  "w": [
+   "The announced investment amount",
+   "The number of factories",
+   "The advertising budget"
+  ]
+ },
+ {
+  "q": "Why can rapid population growth strain public services?",
+  "a": "Service demand can grow faster than capacity and revenue",
+  "w": [
+   "It raises resources per child",
+   "It lowers the dependency ratio",
+   "It makes schooling unnecessary"
+  ]
+ },
+ {
+  "q": "Why can elite capture persist through legal policy?",
+  "a": "Benefits may be embedded in lawful exemptions and subsidies",
+  "w": [
+   "Legal rules never favour particular groups",
+   "Only cash theft distorts policy",
+   "All capture requires a criminal conviction"
+  ]
+ },
+ {
+  "q": "Why can high debt service hinder development?",
+  "a": "It limits resources for other priorities",
+  "w": [
+   "It increases health budgets",
+   "It is a productive investment",
+   "It eliminates future tax obligations"
+  ]
+ },
+ {
+  "q": "What is the main risk of relying on one-off asset sales?",
+  "a": "They cannot permanently replace recurring revenue",
+  "w": [
+   "They fund expenditure permanently",
+   "They increase output",
+   "They eliminate future operating costs"
+  ]
+ },
+ {
+  "q": "Why can reform fail after correct diagnosis?",
+  "a": "Vested interests and weak enforcement block implementation",
+  "w": [
+   "Implementation does not matter",
+   "Diagnosis changes incentives by itself",
+   "Every stakeholder benefits equally"
+  ]
+ },
+ {
+  "q": "Why can a consumption-led recovery create another external crisis?",
+  "a": "Import demand may outgrow foreign exchange earnings",
+  "w": [
+   "Domestic consumption creates exports",
+   "Imports are funded by taxes",
+   "Reserves rise whenever imports rise"
+  ]
+ },
+ {
+  "q": "What is the main limitation of repeated stabilisation without reform?",
+  "a": "The same underlying constraints may recreate the crisis",
+  "w": [
+   "Inflation cannot fall",
+   "Reserves cannot increase",
+   "Budget data become unmeasurable"
+  ]
+ },
+ {
+  "q": "How can depreciation support adjustment?",
+  "a": "It can change relative prices and restrain demand for imports",
+  "w": [
+   "It removes foreign debt",
+   "It lowers imported fuel costs",
+   "It guarantees higher exports the next day"
+  ]
+ },
+ {
+  "q": "What is the difference between a loan and a grant?",
+  "a": "A loan normally creates a repayment obligation",
+  "w": [
+   "A loan is nonrepayable",
+   "A grant carries commercial interest",
+   "They are identical accounting items"
+  ]
+ },
+ {
+  "q": "Which assessment of IMF support is most balanced?",
+  "a": "It can ease external stress while reform outcomes depend on implementation",
+  "w": [
+   "It creates permanent prosperity by itself",
+   "It cannot prevent a payment crisis",
+   "It removes the need for domestic policy choices"
+  ]
+ },
+ {
+  "q": "What is relative poverty?",
+  "a": "Deprivation measured against prevailing social income or living standards",
+  "w": [
+   "A temporary fall in exports",
+   "Inability to buy any food",
+   "A measure independent of the society considered"
+  ]
+ },
+ {
+  "q": "What does the poverty gap capture?",
+  "a": "The average shortfall from the poverty line, with a stated normalisation",
+  "w": [
+   "The income of the richest group",
+   "The number of poor people",
+   "The share of income spent on food"
+  ]
+ },
+ {
+  "q": "What is multidimensional poverty?",
+  "a": "Overlapping deprivation in several aspects of life",
+  "w": [
+   "Low exports per person",
+   "Income below one cash threshold",
+   "Unemployment among graduates"
+  ]
+ },
+ {
+  "q": "Which household may be MPI-poor despite some cash income?",
+  "a": "One with severe overlapping deficits in health, schooling and living conditions",
+  "w": [
+   "A household outside the labour force",
+   "A household without a bank account",
+   "One with complete services and no deprivation"
+  ]
+ },
+ {
+  "q": "What is a vulnerability-to-poverty measure concerned with?",
+  "a": "Risk of falling into poverty after a shock",
+  "w": [
+   "A country's land area",
+   "Present export values",
+   "The wealth of the richest households"
+  ]
+ },
+ {
+  "q": "What is a social safety net?",
+  "a": "Noncontributory support intended to protect vulnerable people",
+  "w": [
+   "An export credit scheme",
+   "A central bank reserve requirement",
+   "Private life insurance"
+  ]
+ },
+ {
+  "q": "What is benefit adequacy?",
+  "a": "Whether assistance is sufficient relative to the relevant need",
+  "w": [
+   "Programme publicity",
+   "The number of payment centres",
+   "The speed of enrolment"
+  ]
+ },
+ {
+  "q": "What is social insurance?",
+  "a": "Protection financed through contributions against specified risks",
+  "w": [
+   "Support financed from general taxation",
+   "An export tariff rebate",
+   "A one-time foreign grant"
+  ]
+ },
+ {
+  "q": "Why can environmental degradation worsen poverty?",
+  "a": "Poor households often depend directly on vulnerable natural resources",
+  "w": [
+   "It does not affect health",
+   "It creates stable farm income",
+   "It affects only high-income investors"
+  ]
+ },
+ {
+  "q": "What is public debt?",
+  "a": "Debt owed by government under the stated coverage",
+  "w": [
+   "Annual government salaries",
+   "Foreign currency held in banks",
+   "Loans taken by private households"
+  ]
+ },
+ {
+  "q": "How is external debt classified in international statistics?",
+  "a": "By the nonresident status of the creditor",
+  "w": [
+   "By whether the lender is a bank",
+   "By the borrower's citizenship",
+   "By the currency of the bond"
+  ]
+ },
+ {
+  "q": "Why can domestic-currency debt still be external debt?",
+  "a": "A nonresident may be the creditor",
+  "w": [
+   "Domestic currency cannot cross borders",
+   "External debt must be in dollars",
+   "Every rupee bond is owned by a resident"
+  ]
+ },
+ {
+  "q": "What is debt service?",
+  "a": "Interest and principal payments falling due",
+  "w": [
+   "The cost of tax collection",
+   "The value of new exports",
+   "The annual fiscal deficit"
+  ]
+ },
+ {
+  "q": "What is refinancing risk?",
+  "a": "Risk of difficulty replacing debt when it matures",
+  "w": [
+   "A change in export packaging",
+   "A fall in crop area",
+   "A guarantee that loans will be renewed"
+  ]
+ },
+ {
+  "q": "What is interest rate risk in public debt?",
+  "a": "Debt costs can rise when rates change",
+  "w": [
+   "Every loan has a fixed lifetime rate",
+   "Only foreign grants carry interest risk",
+   "Interest rates do not affect budgets"
+  ]
+ },
+ {
+  "q": "What is exchange rate risk in public debt?",
+  "a": "Currency depreciation can raise the domestic cost of foreign-currency liabilities",
+  "w": [
+   "Foreign currency debt does not affect the budget",
+   "All debt is hedged",
+   "Depreciation cancels foreign principal"
+  ]
+ },
+ {
+  "q": "What is a stock-flow adjustment in debt analysis?",
+  "a": "A change in debt not explained by the measured deficit alone",
+  "w": [
+   "A new population estimate",
+   "A fall in exports",
+   "A tax increase"
+  ]
+ },
+ {
+  "q": "What is concessional borrowing?",
+  "a": "Finance on terms more favourable than market alternatives",
+  "w": [
+   "A private equity investment",
+   "A grant that is never repayable",
+   "A commercial loan at a penalty rate"
+  ]
+ },
+ {
+  "q": "What distinguishes bilateral from multilateral debt?",
+  "a": "Bilateral lenders are individual governments, while multilateral lenders are institutions with multiple members",
+  "w": [
+   "Multilateral debt carries no conditions",
+   "Bilateral debt must be repaid in rupees",
+   "Both mean debt owed to private banks"
+  ]
+ },
+ {
+  "q": "What is sovereign borrowing from capital markets?",
+  "a": "Government raises funds from investors through debt instruments",
+  "w": [
+   "A central bank currency swap",
+   "Provincial tax collection",
+   "A grant from a foreign treasury"
+  ]
+ },
+ {
+  "q": "What is a debt restructuring?",
+  "a": "A change in debt terms agreed or imposed through a restructuring process",
+  "w": [
+   "A change in the name of a ministry",
+   "The publication of GDP data",
+   "A compulsory increase in taxes"
+  ]
+ },
+ {
+  "q": "Why is debt relief different from new borrowing?",
+  "a": "Relief changes existing obligations while borrowing creates new claims",
+  "w": [
+   "Both increase principal by the same amount",
+   "New borrowing needs no repayment",
+   "Relief is identical to an export receipt"
+  ]
+ },
+ {
+  "q": "What is fiscal consolidation?",
+  "a": "Policy action to improve the budget balance",
+  "w": [
+   "A change in currency denominations",
+   "The merger of two bank branches",
+   "A rise in every spending item"
+  ]
+ },
+ {
+  "q": "What does an interest-to-revenue ratio indicate?",
+  "a": "How much revenue is absorbed by interest payments",
+  "w": [
+   "The share of workers employed by banks",
+   "The share of imports in GDP",
+   "The number of loans outstanding"
+  ]
+ },
+ {
+  "q": "Why should debt coverage accompany any quoted total?",
+  "a": "Totals differ across institutions and liabilities included",
+  "w": [
+   "Only the number of decimal places matters",
+   "The currency denomination is irrelevant",
+   "All debt definitions are identical"
+  ]
+ },
+ {
+  "q": "What is a medium-term debt strategy?",
+  "a": "A planned borrowing mix based on costs and risks",
+  "w": [
+   "Tomorrow's cash payment list",
+   "A political speech on debt",
+   "A target to borrow from one lender"
+  ]
+ },
+ {
+  "q": "What must connect a transport corridor to industrial development?",
+  "a": "Competitive firms, logistics, skills and market access",
+  "w": [
+   "The announced project value",
+   "A tax holiday",
+   "The road surface alone"
+  ]
+ },
+ {
+  "q": "What is the main development test for CPEC industrial zones?",
+  "a": "Whether they generate viable production, jobs, exports and local links",
+  "w": [
+   "Land acquisition",
+   "The length of the zone boundary",
+   "The number of signing ceremonies"
+  ]
+ },
+ {
+  "q": "Why can additional generation fail to solve an electricity sector crisis?",
+  "a": "Distribution losses, collections and contractual costs may remain",
+  "w": [
+   "More plants remove all arrears",
+   "Demand is unlimited",
+   "Generation and billing are the same activity"
+  ]
+ },
+ {
+  "q": "What is a capacity payment in an electricity contract?",
+  "a": "Payment for contracted available capacity under the agreement",
+  "w": [
+   "The cost of imported vehicles",
+   "A tax on renewable energy",
+   "Payment for a customer's meter"
+  ]
+ },
+ {
+  "q": "What is disaster risk reduction?",
+  "a": "Action to reduce exposure, vulnerability and potential losses",
+  "w": [
+   "Reducing export tariffs",
+   "Revising the policy rate",
+   "Compensation after disasters"
+  ]
+ },
+ {
+  "q": "What is the main fiscal concern with loss-making SOEs?",
+  "a": "Losses and guarantees may require public resources",
+  "w": [
+   "Public guarantees can never be called",
+   "SOE losses are private",
+   "Losses eliminate debt service"
+  ]
+ },
+ {
+  "q": "What is inclusive human development?",
+  "a": "Expansion of capabilities and opportunities across groups",
+  "w": [
+   "Growth of bank deposits",
+   "Higher output in the richest district",
+   "A favourable credit rating"
+  ]
+ },
+ {
+  "q": "What supports a viable digital export sector?",
+  "a": "Skills, reliable connectivity, payments and trust",
+  "w": [
+   "Internet access without skills",
+   "A new slogan",
+   "A ban on international payments"
+  ]
+ },
+ {
+  "q": "What is a cybersecurity concern in digital growth?",
+  "a": "Loss or misuse of data and disruption of systems",
+  "w": [
+   "A shortage of foreign currency coins",
+   "A change in crop area",
+   "A rise in electricity generation"
+  ]
+ },
+ {
+  "q": "What is geo-economics?",
+  "a": "Use and significance of economic instruments in strategic relations",
+  "w": [
+   "Urban population statistics",
+   "Monetary accounting",
+   "The study of soil types"
+  ]
+ },
+ {
+  "q": "What is political economy analysis concerned with?",
+  "a": "How power and interests shape economic choices",
+  "w": [
+   "Describing physical resources",
+   "Calculating inflation",
+   "Listing office-holders"
+  ]
+ },
+ {
+  "q": "Why can reform create resistance even if total gains are positive?",
+  "a": "Losses may be concentrated among influential groups",
+  "w": [
+   "No one values existing privileges",
+   "Transition costs are zero",
+   "Every group gains equally"
+  ]
+ },
+ {
+  "q": "What is an integrated reform agenda?",
+  "a": "Connected measures addressing fiscal, productive and social constraints",
+  "w": [
+   "A change in the policy rate",
+   "A list of unrelated announcements",
+   "A single loan without implementation"
+  ]
+ },
+ {
+  "q": "What is the strongest overall test of economic progress?",
+  "a": "Sustained productive capacity with improved living conditions",
+  "w": [
+   "A larger nominal GDP",
+   "The volume of foreign borrowing",
+   "One favourable monthly indicator"
+  ]
+ },
+ {
+  "q": "What does the balance of payments record?",
+  "a": "Transactions between residents and nonresidents over a period",
+  "w": [
+   "Central bank loans",
+   "Cash held by government",
+   "Exports of goods"
+  ]
+ },
+ {
+  "q": "What does the financial account record?",
+  "a": "Transactions in financial assets and liabilities",
+  "w": [
+   "Current transfers such as household gifts",
+   "Domestic income tax",
+   "Merchandise exports"
+  ]
+ },
+ {
+  "q": "What is a current account deficit most directly associated with?",
+  "a": "Domestic investment exceeding national saving, under the accounting identity",
+  "w": [
+   "A fall in the population",
+   "National saving exceeding investment",
+   "A guarantee of zero capital inflows"
+  ]
+ },
+ {
+  "q": "Can a country have a trade deficit and a current account surplus?",
+  "a": "Yes, other current receipts can offset the goods deficit",
+  "w": [
+   "No, the balances are identical",
+   "Only if the country has no services trade",
+   "Only if imports are unrecorded"
+  ]
+ },
+ {
+  "q": "Why can import compression improve the current account without healthy growth?",
+  "a": "Lower demand and restricted inputs can reduce imports",
+  "w": [
+   "It diversifies exports",
+   "It raises investment",
+   "It strengthens productive capacity"
+  ]
+ },
+ {
+  "q": "What is export competitiveness?",
+  "a": "Ability to sell sustainably on price, quality and reliability",
+  "w": [
+   "The existence of a port",
+   "A low nominal wage",
+   "A currency devaluation"
+  ]
+ },
+ {
+  "q": "What is the J-curve effect?",
+  "a": "The trade balance may initially worsen after depreciation before quantities adjust",
+  "w": [
+   "Exports rise before prices change",
+   "Foreign debt is cancelled",
+   "The fiscal deficit disappears"
+  ]
+ },
+ {
+  "q": "Why might exporters underuse a trade preference?",
+  "a": "Compliance costs and origin requirements may be difficult",
+  "w": [
+   "Preferences apply without documentation",
+   "Market demand does not matter",
+   "Every exporter sells the same product"
+  ]
+ },
+ {
+  "q": "What does trade facilitation mainly improve?",
+  "a": "Customs, documentation and border procedures",
+  "w": [
+   "The policy interest rate",
+   "Ownership of public banks",
+   "The population census"
+  ]
+ },
+ {
+  "q": "Why does exporting require quality and reliability as well as price?",
+  "a": "Buyers need standards compliance and timely delivery",
+  "w": [
+   "A low price guarantees unlimited demand",
+   "Shipping delays do not affect contracts",
+   "Standards apply only to local goods"
+  ]
+ },
+ {
+  "q": "What is exchange rate pass-through?",
+  "a": "Effect of currency movements on domestic prices",
+  "w": [
+   "A tax transfer to districts",
+   "A change in central bank staffing",
+   "An increase in crop acreage"
+  ]
+ },
+ {
+  "q": "How did early import controls assist domestic consumer goods producers?",
+  "a": "They reduced competition from foreign products",
+  "w": [
+   "They made local quality irrelevant abroad",
+   "They guaranteed export orders",
+   "They removed input costs"
+  ]
+ },
+ {
+  "q": "What distinguishes reversing new nationalisation from privatising old units?",
+  "a": "The first stops expansion of state ownership while the second transfers existing assets",
+  "w": [
+   "The first abolishes private investment",
+   "Both mean the sale of every public firm",
+   "The second means government buys companies"
+  ]
+ },
+ {
+  "q": "Which external inflow supported demand during parts of the 1980s?",
+  "a": "Workers' remittances",
+  "w": [
+   "WTO grants",
+   "Cryptocurrency exports",
+   "A permanent trade surplus"
+  ]
+ },
+ {
+  "q": "Why can privatisation and regulation need to proceed together?",
+  "a": "A private monopoly can still exploit market power",
+  "w": [
+   "Utilities have many competing networks",
+   "Private ownership creates perfect competition",
+   "Regulation is relevant only to public firms"
+  ]
+ },
+ {
+  "q": "What can make an asset sale fiscally disappointing?",
+  "a": "Sale proceeds may be offset by liabilities and continuing losses",
+  "w": [
+   "Employees leave public obligations",
+   "Proceeds are recurring revenue",
+   "Every buyer funds historic liabilities"
+  ]
+ },
+ {
+  "q": "Why can manufacturing share fall while output still rises?",
+  "a": "Other sectors may grow faster",
+  "w": [
+   "The denominator never changes",
+   "A falling share means zero production",
+   "Manufacturing is excluded from GDP"
+  ]
+ },
+ {
+  "q": "What is a social indicator?",
+  "a": "A measure of conditions such as health, learning or access",
+  "w": [
+   "A customs duty percentage",
+   "A market exchange rate",
+   "The number of government bonds"
+  ]
+ },
+ {
+  "q": "What is under-five mortality?",
+  "a": "Risk or rate of death before age five under the stated measure",
+  "w": [
+   "Mortality among teenagers",
+   "Infant deaths after age one",
+   "The number of births in a year"
+  ]
+ },
+ {
+  "q": "What is financial protection in healthcare?",
+  "a": "Reducing hardship from paying for needed care",
+  "w": [
+   "Building a hospital",
+   "Increasing medical imports",
+   "Free treatment for every condition"
+  ]
+ },
+ {
+  "q": "What is catastrophic health expenditure?",
+  "a": "Health spending that exceeds a stated share of household resources",
+  "w": [
+   "Government hospital construction",
+   "Foreign medical insurance",
+   "Any purchase of a medicine"
+  ]
+ },
+ {
+  "q": "What is gender inequality in development?",
+  "a": "Unequal access, opportunities and outcomes linked to gender",
+  "w": [
+   "Different population totals",
+   "A difference in retirement ages",
+   "The number of women in one office"
+  ]
+ },
+ {
+  "q": "What is a gender wage gap?",
+  "a": "A difference in earnings between women and men under a specified measure",
+  "w": [
+   "The total national wage bill",
+   "Unpaid school attendance",
+   "A difference in unemployment rates"
+  ]
+ },
+ {
+  "q": "What is urbanisation?",
+  "a": "An increase in the proportion living in urban areas",
+  "w": [
+   "The growth of the largest city",
+   "Conversion of farmland to industry",
+   "Any increase in city population"
+  ]
+ },
+ {
+  "q": "What is an informal settlement often characterised by?",
+  "a": "Insecure tenure and inadequate services",
+  "w": [
+   "Temporary tourist accommodation",
+   "State-owned factories",
+   "Secure titles and complete utilities"
+  ]
+ },
+ {
+  "q": "What is housing tenure security?",
+  "a": "Confidence in continued rights to occupy or use a home",
+  "w": [
+   "A guarantee that house prices rise",
+   "A low mortgage rate",
+   "Ownership of expensive property"
+  ]
+ },
+ {
+  "q": "What is an infrastructure maintenance deficit?",
+  "a": "Upkeep is insufficient to preserve existing assets and services",
+  "w": [
+   "A shortage of new announcements",
+   "A low customs tariff",
+   "A surplus in the capital account"
+  ]
+ },
+ {
+  "q": "What is digital exclusion?",
+  "a": "Limited ability to access or use useful digital services",
+  "w": [
+   "A fall in software exports",
+   "Not owning a luxury smartphone",
+   "Every cash transaction"
+  ]
+ },
+ {
+  "q": "Why can inequality affect opportunity?",
+  "a": "Access to assets, education and influence can be uneven",
+  "w": [
+   "All households can borrow equally",
+   "Initial conditions do not affect achievement",
+   "Public policy has no distributional effect"
+  ]
+ },
+ {
+  "q": "What is a universal basic service approach?",
+  "a": "Broad access to essential services such as health and education",
+  "w": [
+   "Identical cash transfers",
+   "Emergency foreign borrowing",
+   "Support for exporters"
+  ]
+ },
+ {
+  "q": "Ionic compounds such as common salt conduct electricity:",
+  "a": "When molten or dissolved in water",
+  "w": [
+   "In the solid state",
+   "When cooled to very low temperatures",
+   "When mixed with dry sand"
+  ]
+ },
+ {
+  "q": "A \"smart grid\" mainly uses:",
+  "a": "Digital communication and control to manage electricity supply and demand",
+  "w": [
+   "Underground cables",
+   "Coal-fired power plants",
+   "Diesel generators at every home"
+  ]
+ },
+ {
+  "q": "In a district administration, a rumour causes confusion about a public service deadline. What is the most appropriate initial response?",
+  "a": "Verify the official deadline and communicate a clear correction through accessible channels.",
+  "w": [
+   "Wait for affected people to complain individually.",
+   "Extend the deadline at once to stop the confusion.",
+   "Let staff answer questions informally without a written notice."
+  ]
+ },
+ {
+  "q": "In a public-sector field unit, a rumour causes confusion about a public service deadline. What is the most appropriate initial response?",
+  "a": "Verify the official deadline and communicate a clear correction through accessible channels.",
+  "w": [
+   "Wait for affected people to complain individually.",
+   "Extend the deadline at once to stop the confusion.",
+   "Let staff answer questions informally without a written notice."
+  ]
+ },
+ {
+  "q": "Physical verification of stores should be done at least:",
+  "a": "Once a year and when the person in charge changes",
+  "w": [
+   "Once every five years",
+   "When an item is reported lost",
+   "At the end of each month"
+  ]
+ },
+ {
+  "q": "The caretaker's daily round of a building should include:",
+  "a": "Lights, taps, locks, washrooms and cleanliness",
+  "w": [
+   "The lawns",
+   "The kitchen",
+   "The main gate"
+  ]
+ },
+ {
+  "q": "Before sending a confidential court document, what should be checked first?",
+  "a": "Authorization, recipient and attachment",
+  "w": [
+   "The file extension",
+   "The font size",
+   "The screen brightness"
+  ]
+ },
+ {
+  "q": "Keys of offices and record rooms should be issued and returned:",
+  "a": "Against signature in a key register",
+  "w": [
+   "To any staff member who asks",
+   "Through a phone call to the office",
+   "By leaving them with the guard without record"
   ]
  }
 ]

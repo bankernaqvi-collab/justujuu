@@ -138,6 +138,441 @@
    "a": 0,
    "ex": "The Household Integrated Economic Survey 2024-25 (PBS) found that food and non-alcoholic beverages made up 36.72% of household consumption spending, the largest category; housing, electricity and gas came next at about 26%.",
    "ref": "Pakistan Bureau of Statistics, HIES 2024-25"
+  },
+  {
+   "match": "PIA's 75% stake was sold in December 2025 to a consortium led by:",
+   "q": "PIA's 75% stake was sold in December 2025 to a consortium led by:",
+   "o": [
+    "Lucky Cement",
+    "Arif Habib",
+    "Airblue",
+    "Hashoo Group"
+   ],
+   "a": 1,
+   "ex": "On 23 December 2025 the Arif Habib-led consortium bid Rs135 billion for 75% of PIA, beating Lucky Cement (Rs134 billion) and Airblue. The consortium took over management on 29 June 2026 and later bought the remaining 25%.",
+   "ref": "Dawn, 24 December 2025; Privatisation Commission, 29 June 2026"
+  },
+  {
+   "match": "The new owners of PIA were expected to take over management by:",
+   "q": "The Arif Habib-led consortium formally took over the management of PIA on:",
+   "o": [
+    "1 April 2026",
+    "29 June 2026",
+    "25 May 2026",
+    "14 August 2026"
+   ],
+   "a": 1,
+   "ex": "Management had been expected to pass in April 2026 and then by 25 May, but the transfer came on 29 June 2026, when the Privatisation Commission announced the first financial close and handed control to PIA Equity Ltd, the consortium’s special purpose vehicle.",
+   "ref": "Privatisation Commission announcement, 29 June 2026; Express Tribune, 30 June 2026"
+  },
+  {
+   "match": "Pakistan's PIA was privatised in:",
+   "q": "The auction in which the Arif Habib-led consortium won a 75% stake in PIA was held in:",
+   "o": [
+    "October 2024",
+    "June 2025",
+    "December 2025",
+    "April 2026"
+   ],
+   "a": 2,
+   "ex": "The auction was held on 23 December 2025 (winning bid Rs135 billion). The sale was completed, and management handed over, on 29 June 2026.",
+   "ref": "Dawn, 24 December 2025; Privatisation Commission, 29 June 2026"
+  },
+  {
+   "match": "Thailand and Cambodia fought a border conflict in:",
+   "q": "Thailand and Cambodia fought a five-day border war, ended by a ceasefire brokered with Malaysia's help, in:",
+   "o": [
+    "July 2025",
+    "May 2024",
+    "March 2026",
+    "October 2023"
+   ],
+   "a": 0,
+   "ex": "The five-day war in July 2025 ended with a ceasefire brokered by Malaysia with US and Chinese pressure. That truce broke down in early December 2025, and a second ceasefire was signed on 27 December 2025.",
+   "ref": "Reuters and AP, December 2025"
+  },
+  {
+   "match": "The advisory jurisdiction of the Supreme Court on a reference by the President is given in Article:",
+   "q": "Before the 27th Amendment (2025), the Supreme Court's advisory jurisdiction on a reference by the President was given in Article:",
+   "o": [
+    "183",
+    "184",
+    "185",
+    "186"
+   ],
+   "a": 3,
+   "ex": "Article 186 gave the Supreme Court advisory jurisdiction. The 27th Amendment (November 2025) removed Articles 184, 186 and 191A, and references by the President now go to the Federal Constitutional Court.",
+   "ref": "Constitution (Twenty-seventh Amendment) Act 2025; Express Tribune, 21 November 2025"
+  },
+  {
+   "match": "Article 184(3) concerns the Supreme Court's:",
+   "q": "Before the 27th Amendment (2025) removed it, Article 184(3) concerned the Supreme Court's:",
+   "o": [
+    "Appellate jurisdiction over High Court judgments",
+    "Power to review its own judgments",
+    "Original jurisdiction in questions of public importance involving fundamental rights",
+    "Advisory jurisdiction on references from the President"
+   ],
+   "a": 2,
+   "ex": "Article 184(3) let the Supreme Court act on questions of public importance involving fundamental rights. The 27th Amendment removed Article 184; a similar power now rests with the Federal Constitutional Court under Article 175E(3).",
+   "ref": "Constitution (Twenty-seventh Amendment) Act 2025, Articles 175E and 184"
+  },
+  {
+   "match": "The oath of the President is administered by the:",
+   "q": "The oath of the President is administered by the:",
+   "o": [
+    "Speaker of the National Assembly",
+    "Chairman of the Senate",
+    "Chief Justice of Pakistan",
+    "Chief Election Commissioner"
+   ],
+   "a": 2,
+   "ex": "Under Article 42 the President takes oath before the Chief Justice of Pakistan. A draft of the 27th Amendment proposed moving this to the Chief Justice of the Federal Constitutional Court, but that change was dropped from the final text.",
+   "ref": "Constitution, Article 42; Express Tribune, 13 November 2025"
+  },
+  {
+   "match": "The current Governor of the State Bank of Pakistan is:",
+   "q": "As of December 2026, the Governor of the State Bank of Pakistan is:",
+   "o": [
+    "Reza Baqir",
+    "Tariq Bajwa",
+    "Shamshad Akhtar",
+    "Jameel Ahmad"
+   ],
+   "a": 3,
+   "ex": "Jameel Ahmad took office on 26 August 2022 for a five-year term; he was still Governor when the SBP issued its 2025-26 annual report in November 2026.",
+   "ref": "Governor’s Annual Report 2025-26, SBP, 17 November 2026"
+  },
+  {
+   "match": "Pakistan's current Federal Finance Minister is:",
+   "q": "As of December 2026, pakistan's Federal Finance Minister is:",
+   "o": [
+    "Ishaq Dar",
+    "Muhammad Aurangzeb",
+    "Miftah Ismail",
+    "Shaukat Tarin"
+   ],
+   "a": 1,
+   "ex": "Muhammad Aurangzeb, a former banker, has been Finance Minister since March 2024 and presented the FY2026-27 budget in June 2026.",
+   "ref": "Finance Division press releases, November 2026"
+  },
+  {
+   "match": "The current Chief Justice of Pakistan (Supreme Court) is:",
+   "q": "As of December 2026, the Chief Justice of Pakistan (Supreme Court) is:",
+   "o": [
+    "Qazi Faez Isa",
+    "Mansoor Ali Shah",
+    "Yahya Afridi",
+    "Umar Ata Bandial"
+   ],
+   "a": 2,
+   "ex": "Yahya Afridi took office on 26 October 2024 for three years. The 27th Amendment lets him keep the title of Chief Justice of Pakistan for the rest of his term.",
+   "ref": "Constitution, Article 176 (27th Amendment); Dawn, 13 November 2025"
+  },
+  {
+   "match": "The current Speaker of the National Assembly is:",
+   "q": "As of December 2026, the Speaker of the National Assembly is:",
+   "o": [
+    "Raja Pervaiz Ashraf",
+    "Asad Qaiser",
+    "Sardar Ayaz Sadiq",
+    "Ghulam Murtaza Satti"
+   ],
+   "a": 2,
+   "ex": "Sardar Ayaz Sadiq (PML-N) was elected Speaker in March 2024 after the February 2024 election.",
+   "ref": "National Assembly of Pakistan, 2026"
+  },
+  {
+   "match": "The current Chairman of the Senate is:",
+   "q": "As of December 2026, the Chairman of the Senate is:",
+   "o": [
+    "Sadiq Sanjrani",
+    "Yousaf Raza Gilani",
+    "Raza Rabbani",
+    "Syedaal Khan Nasar"
+   ],
+   "a": 1,
+   "ex": "Syed Yousaf Raza Gilani (PPP) was elected Chairman of the Senate in April 2024.",
+   "ref": "Senate of Pakistan, Parliamentary Year Report 2025-26"
+  },
+  {
+   "match": "The current Leader of the Opposition in the National Assembly is:",
+   "q": "As of December 2026, the Leader of the Opposition in the National Assembly is:",
+   "o": [
+    "Omar Ayub Khan",
+    "Raja Riaz",
+    "Mahmood Khan Achakzai",
+    "Barrister Gohar Ali Khan"
+   ],
+   "a": 2,
+   "ex": "Mahmood Khan Achakzai was declared Leader of the Opposition from 16 January 2026, filling a post vacant since Omar Ayub’s disqualification in August 2025.",
+   "ref": "National Assembly notification, 16 January 2026; Dawn, 17 January 2026"
+  },
+  {
+   "match": "The supreme leader of the Afghan Taliban is:",
+   "q": "As of December 2026, the supreme leader of the Afghan Taliban is:",
+   "o": [
+    "Mullah Baradar",
+    "Hibatullah Akhundzada",
+    "Sirajuddin Haqqani",
+    "Amir Khan Muttaqi"
+   ],
+   "a": 1,
+   "ex": "Hibatullah Akhundzada has led the Taliban since 2016; he visited Kabul in November 2026.",
+   "ref": "Afghanistan International, 17–19 November 2026"
+  },
+  {
+   "match": "The Afghan Taliban's foreign minister is:",
+   "q": "As of December 2026, the Afghan Taliban's foreign minister is:",
+   "o": [
+    "Amir Khan Muttaqi",
+    "Zabihullah Mujahid",
+    "Mullah Yaqoob",
+    "Abdul Ghani Baradar"
+   ],
+   "a": 0,
+   "ex": "Amir Khan Muttaqi has been foreign minister since September 2021 and was confirmed in the post in August 2025.",
+   "ref": "Afghanistan International, November 2026"
+  },
+  {
+   "match": "The chief of the banned Tehreek-e-Taliban Pakistan (TTP) is:",
+   "q": "As of December 2026, the chief of the banned Tehreek-e-Taliban Pakistan (TTP) is:",
+   "o": [
+    "Hakimullah Mehsud",
+    "Fazlullah",
+    "Noor Wali Mehsud",
+    "Baitullah Mehsud"
+   ],
+   "a": 2,
+   "ex": "Noor Wali Mehsud has led the TTP since June 2018; Pakistan says he is sheltered in Afghanistan.",
+   "ref": "Reuters; The News, March 2026"
+  },
+  {
+   "match": "Pakistan's Deputy Prime Minister and Foreign Minister is:",
+   "q": "As of December 2026, pakistan's Deputy Prime Minister and Foreign Minister is:",
+   "o": [
+    "Ishaq Dar",
+    "Bilawal Bhutto Zardari",
+    "Jalil Abbas Jilani",
+    "Hina Rabbani Khar"
+   ],
+   "a": 0,
+   "ex": "Ishaq Dar became Foreign Minister in March 2024 and was also made Deputy Prime Minister in April 2024.",
+   "ref": "Dawn, May 2026"
+  },
+  {
+   "match": "Pakistan's Interior Minister is:",
+   "q": "As of December 2026, pakistan's Interior Minister is:",
+   "o": [
+    "Rana Sanaullah",
+    "Mohsin Naqvi",
+    "Talal Chaudhry",
+    "Sheikh Rashid"
+   ],
+   "a": 1,
+   "ex": "Mohsin Naqvi has been Interior Minister since 11 March 2024; he is also PCB chairman and Asian Cricket Council president.",
+   "ref": "Dawn; ESPNcricinfo, 2026"
+  },
+  {
+   "match": "The chairman of the Pakistan Cricket Board (and President of the Asian Cricket Council) is:",
+   "q": "As of December 2026, the chairman of the Pakistan Cricket Board (and President of the Asian Cricket Council) is:",
+   "o": [
+    "Ramiz Raja",
+    "Zaka Ashraf",
+    "Najam Sethi",
+    "Mohsin Naqvi"
+   ],
+   "a": 3,
+   "ex": "Mohsin Naqvi has chaired the PCB since February 2024 and became ACC president on 3 April 2025; he is also the federal Interior Minister.",
+   "ref": "ESPNcricinfo, 3 April 2025; 2026 reports"
+  },
+  {
+   "match": "The Director General of the IAEA is:",
+   "q": "As of December 2026, the Director General of the IAEA is:",
+   "o": [
+    "Yukiya Amano",
+    "Rafael Grossi",
+    "Mohamed ElBaradei",
+    "Hans Blix"
+   ],
+   "a": 1,
+   "ex": "Rafael Grossi has led the IAEA since December 2019. In 2026 he was also a candidate for UN Secretary-General.",
+   "ref": "Al Jazeera, 18 November 2026"
+  },
+  {
+   "match": "The Palestinian Authority's President is:",
+   "q": "As of December 2026, the Palestinian Authority's President is:",
+   "o": [
+    "Yasser Arafat",
+    "Mahmoud Abbas",
+    "Ismail Haniyeh",
+    "Mohammad Mustafa"
+   ],
+   "a": 1,
+   "ex": "Mahmoud Abbas has been President since 2005. In October 2026 he postponed the planned elections and set presidential and legislative polls for 2027.",
+   "ref": "Al Jazeera and The National, 10 October 2026"
+  },
+  {
+   "match": "Iran's Foreign Minister is:",
+   "q": "As of December 2026, iran's Foreign Minister is:",
+   "o": [
+    "Javad Zarif",
+    "Abbas Araghchi",
+    "Hossein Amir-Abdollahian",
+    "Ali Akbar Velayati"
+   ],
+   "a": 1,
+   "ex": "Abbas Araghchi has been Iran’s Foreign Minister since August 2024 and stayed in post through the 2026 war.",
+   "ref": "2026 reports"
+  },
+  {
+   "match": "Iran's current President, who visited Pakistan in August 2025, is:",
+   "q": "As of December 2026, iran's President, who visited Pakistan in August 2025, is:",
+   "o": [
+    "Ebrahim Raisi",
+    "Hassan Rouhani",
+    "Masoud Pezeshkian",
+    "Mohammad Bagher Ghalibaf"
+   ],
+   "a": 2,
+   "ex": "Masoud Pezeshkian was elected in July 2024. After Ali Khamenei was killed on 28 February 2026, he served on the interim leadership council until Mojtaba Khamenei was named Supreme Leader on 8 March 2026.",
+   "ref": "2026 reports"
+  },
+  {
+   "match": "The Chief Minister of Khyber Pakhtunkhwa elected in October 2025 after Ali Amin Gandapur's resignation is:",
+   "q": "Who was elected Chief Minister of Khyber Pakhtunkhwa in October 2025 after Ali Amin Gandapur resigned?",
+   "o": [
+    "Sohail Afridi",
+    "Junaid Akbar",
+    "Asad Qaiser",
+    "Taimur Saleem Jhagra"
+   ],
+   "a": 0,
+   "ex": "Sohail Afridi (PTI) took office on 15 October 2025. On 11 October 2026 the federal government imposed governor’s rule and an emergency in Khyber Pakhtunkhwa, suspending his government, and he was detained.",
+   "ref": "Express Tribune and Al Jazeera, 11–12 October 2026"
+  },
+  {
+   "match": "Nepal's first woman Prime Minister, appointed after the Gen Z protests of September 2025, is:",
+   "q": "Who became Nepal's first woman Prime Minister after the Gen Z protests of September 2025?",
+   "o": [
+    "Bidya Devi Bhandari",
+    "Sushila Karki",
+    "Hisila Yami",
+    "Arzu Rana Deuba"
+   ],
+   "a": 1,
+   "ex": "Former Chief Justice Sushila Karki was sworn in on 12 September 2025 to lead an interim government. After the 5 March 2026 election, Balendra Shah of the Rastriya Swatantra Party succeeded her on 27 March 2026.",
+   "ref": "Dawn, 28 March 2026; US Congressional Research Service, 31 March 2026"
+  },
+  {
+   "match": "Nepal's first woman Prime Minister, who headed the interim government from September 2025, is:",
+   "q": "Who became Nepal's first woman Prime Minister, heading the interim government after the Gen Z protests of September 2025?",
+   "o": [
+    "Bidya Devi Bhandari",
+    "Sujata Koirala",
+    "Pampha Bhusal",
+    "Sushila Karki"
+   ],
+   "a": 3,
+   "ex": "Former Chief Justice Sushila Karki was sworn in on 12 September 2025 to lead an interim government. After the 5 March 2026 election, Balendra Shah of the Rastriya Swatantra Party succeeded her on 27 March 2026.",
+   "ref": "Dawn, 28 March 2026; US Congressional Research Service, 31 March 2026"
+  },
+  {
+   "match": "Japan's first woman Prime Minister (October 2025) is:",
+   "q": "Who became Japan's first woman Prime Minister in October 2025?",
+   "o": [
+    "Yuriko Koike",
+    "Sanae Takaichi",
+    "Seiko Noda",
+    "Yoko Kamikawa"
+   ],
+   "a": 1,
+   "ex": "Sanae Takaichi became Japan's first woman Prime Minister in October 2025.",
+   "ref": ""
+  },
+  {
+   "match": "The Prime Minister of Sri Lanka appointed in September 2024 is:",
+   "q": "Who was appointed Prime Minister of Sri Lanka in September 2024?",
+   "o": [
+    "Harini Amarasuriya",
+    "Dinesh Gunawardena",
+    "Vijitha Herath",
+    "Sajith Premadasa"
+   ],
+   "a": 0,
+   "ex": "Harini Amarasuriya became Sri Lanka's Prime Minister in September 2024.",
+   "ref": ""
+  },
+  {
+   "match": "Pakistan's white-ball head coach appointed in May 2025 is:",
+   "q": "Who was appointed Pakistan's white-ball head coach in May 2025?",
+   "o": [
+    "Gary Kirsten",
+    "Jason Gillespie",
+    "Aaqib Javed",
+    "Mike Hesson"
+   ],
+   "a": 3,
+   "ex": "Mike Hesson became Pakistan's white-ball head coach in May 2025.",
+   "ref": ""
+  },
+  {
+   "match": "The current base year of Pakistan's national accounts is:",
+   "q": "As of December 2026, Pakistan's national accounts are still compiled on the base year:",
+   "o": [
+    "2005-06",
+    "2015-16",
+    "2025-26",
+    "1999-2000"
+   ],
+   "a": 1,
+   "ex": "PBS still publishes GDP on the 2015-16 base (e.g. the Q3 FY2025-26 accounts). In January 2026 the government approved rebasing to 2025-26, which is expected to be in use by about 2027-28.",
+   "ref": "PBS Quarterly National Accounts Q3 2025-26; The News, 27 January 2026"
+  },
+  {
+   "match": "Pakistan suspended bilateral trade with India in:",
+   "q": "After India revoked the special status of Indian-held Kashmir, Pakistan suspended bilateral trade with India in:",
+   "o": [
+    "February 2019",
+    "August 2019",
+    "January 2020",
+    "March 2021"
+   ],
+   "a": 1,
+   "ex": "Pakistan suspended trade on 7 August 2019, two days after India revoked Article 370. It suspended all trade with India again in April 2025 after the Pahalgam attack.",
+   "ref": "National Security Committee decision, 7 August 2019; Dawn, April 2025"
+  },
+  {
+   "match": "Which statement best describes Four years?",
+   "q": "Under Article 168, what is the significance of “four years” for the Auditor-General?"
+  },
+  {
+   "match": "Which statement best describes Sixty-five years?",
+   "q": "Under Article 168, what is the significance of “sixty-five years” for the Auditor-General?"
+  },
+  {
+   "match": "Which statement best describes Two years?",
+   "q": "Under Article 168, what is the significance of “two years” for a former Auditor-General?"
+  },
+  {
+   "match": "Which statement best describes Date of assumption of office?",
+   "q": "Under Article 168, what is the significance of the Auditor-General’s date of assumption of office?"
+  },
+  {
+   "match": "Which statement best describes Earlier of the two limits?",
+   "q": "Under Article 168, what does “whichever is earlier” decide about the Auditor-General’s tenure?"
+  },
+  {
+   "match": "During which period did Eugene Meyer serve as World Bank President?",
+   "o": [
+    "June–December 1946",
+    "1946–1949",
+    "1947–1952",
+    "1949–1962"
+   ],
+   "a": 0,
+   "ex": "Eugene Meyer was the first President of the World Bank and served only from June to December 1946. John J. McCloy followed (1947–1949) and Eugene Black after him (1949–1962).",
+   "ref": "World Bank, Past Presidents (worldbank.org)"
   }
  ],
  "drop": [],
@@ -183,6 +618,104 @@
    "a": 0,
    "ex": "The UAE announced its exit in 2026. Qatar had left earlier, in January 2019; Kuwait remains a member and Oman was never a member.",
    "ref": "Dawn, editorial \"UAE’s Opec exit\", 30 April 2026"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "The special purpose vehicle through which the Arif Habib-led consortium took control of PIA in 2026 is:",
+   "o": [
+    "PIA Equity Ltd",
+    "Pakistan Aviation Holdings Ltd",
+    "National Airline Ventures Ltd",
+    "Green Skies Holdings Ltd"
+   ],
+   "a": 0,
+   "ex": "The consortium set up PIA Equity Ltd in April–May 2026. Its shareholders include Arif Habib Corporation, Fatima Fertiliser, Fauji Fertiliser, Lake City Holdings, AKD Group and The City School; it took over PIA’s management on 29 June 2026.",
+   "ref": "Dawn, 1 May 2026; Express Tribune, 30 June 2026"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "After buying the government's remaining 25% stake, the Arif Habib-led consortium came to own what share of PIA?",
+   "o": [
+    "75%",
+    "51%",
+    "100%",
+    "90%"
+   ],
+   "a": 2,
+   "ex": "The consortium won 75% in December 2025 and then exercised its option on the remaining 25%, so PIA passed fully into private ownership when management was transferred on 29 June 2026.",
+   "ref": "Brecorder, 5 May 2026; Express Tribune, 30 June 2026"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "After renewed fighting broke out in early December 2025, Thailand and Cambodia signed a new ceasefire on:",
+   "o": [
+    "27 December 2025",
+    "28 July 2025",
+    "15 January 2026",
+    "8 December 2025"
+   ],
+   "a": 0,
+   "ex": "The defence ministers of the two countries signed the ceasefire at a border checkpoint in Chanthaburi province; it took effect at noon on 27 December 2025. The renewed fighting had killed more than 100 people.",
+   "ref": "Reuters, AP and Al Jazeera, 27 December 2025"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Political Issues",
+   "q": "After the 27th Amendment (2025), a reference by the President seeking an opinion on a question of law goes to the:",
+   "o": [
+    "Supreme Court",
+    "Federal Constitutional Court",
+    "Federal Shariat Court",
+    "Islamabad High Court"
+   ],
+   "a": 1,
+   "ex": "The 27th Amendment created the Federal Constitutional Court (Articles 175B–175L) with original, appellate, advisory and review jurisdiction in constitutional matters, and removed the Supreme Court’s advisory jurisdiction (Article 186).",
+   "ref": "Constitution (Twenty-seventh Amendment) Act 2025; Business Recorder, 14 November 2025"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Prominent Personalities, Opinion Makers, NGOs, INGOs and Non-State Actors",
+   "q": "Who became the UK's Prime Minister on 20 July 2026 after Keir Starmer resigned?",
+   "o": [
+    "Andy Burnham",
+    "Wes Streeting",
+    "Angela Rayner",
+    "Kemi Badenoch"
+   ],
+   "a": 0,
+   "ex": "Starmer announced his resignation in June 2026. Andy Burnham, the former Mayor of Greater Manchester, was the only candidate for the Labour leadership, was declared leader on 17 July and became Prime Minister on 20 July 2026. Kemi Badenoch leads the Conservative opposition.",
+   "ref": "ABC News and Al Jazeera, 17–20 July 2026"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Who was sworn in as Nepal's Prime Minister on 27 March 2026 after his party's landslide election win?",
+   "o": [
+    "Balendra Shah",
+    "Sushila Karki",
+    "Rabi Lamichhane",
+    "Gagan Thapa"
+   ],
+   "a": 0,
+   "ex": "Balendra Shah, a former rapper and Mayor of Kathmandu, led the Rastriya Swatantra Party to 182 of 275 seats in the 5 March 2026 election, the first since the Gen Z protests. He succeeded interim Prime Minister Sushila Karki.",
+   "ref": "Dawn and Al Jazeera, 27–28 March 2026"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "In November 2026 the ICC Board reappointed which chairman, unopposed, for a second two-year term?",
+   "o": [
+    "Jay Shah",
+    "Greg Barclay",
+    "Mohsin Naqvi",
+    "Shashank Manohar"
+   ],
+   "a": 0,
+   "ex": "Jay Shah, chairman since December 2024, was reappointed unopposed at the ICC Board meetings in Bali on 16 November 2026. His second term covers the 2027 ODI World Cup and cricket’s return at the 2028 Los Angeles Olympics.",
+   "ref": "ICC media release and Reuters, 16 November 2026"
   }
  ]
 }
