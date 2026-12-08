@@ -330,6 +330,11 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
     navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'css-written.html', 'CSS 2027', 'css'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
                     nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'law-gat.html', 'LAW-GAT', 'gat'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'search.html', 'Search', 'search'), nav(root + 'feedback.html', 'Feedback', 'feedback'),
                     nav(YT, 'YouTube', 'yt', True)])
+    appbar = '' if path == 'app.html' else (f'<div class="appbar" role="region" aria-label="Justujuu app"><div class="wrap">'
+              f'<img src="{root}assets/icons/icon-192.png" alt="" width="40" height="40">'
+              f'<p><b>📲 Get the free Justujuu app</b><span>All MCQs, notes and mocks on your phone · practise without internet</span></p>'
+              f'<button type="button" class="abtn" data-install hidden>Install now</button><a class="abtn" href="{root}app.html" data-install-alt>Get the app</a>'
+              f'<button type="button" class="ax" data-appbar-close aria-label="Hide">✕</button></div></div>\n')
     eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
     foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:6])
     foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
@@ -355,6 +360,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#141a3e">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<script>try{{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar')}}catch(e){{}}</script>
 <link rel="manifest" href="{root}manifest.webmanifest">
 <link rel="apple-touch-icon" href="{root}assets/icons/apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
@@ -365,7 +371,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra=''):
 {head_extra}
 </head>
 <body data-root="{root}">
-<header class="top"><div class="wrap">
+{appbar}<header class="top"><div class="wrap">
 <a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
 <nav class="nav" aria-label="Main">{navs}</nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel">{navs}</div></details><a class="revlink srchlink" href="{root}search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
 </div></header>

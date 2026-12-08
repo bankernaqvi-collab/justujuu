@@ -492,3 +492,15 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 [data-offline-status]{min-height:1.4em}
 .offlist a{display:block;padding:8px 0;border-bottom:1px solid #eee}
 body.standalone .fbfloat{bottom:12px}
+/* App strip at the very top of every page (hidden in the installed app and for 3 days after ✕) */
+.appbar{background:linear-gradient(90deg,#0f6b5c,#12907a 55%,#d23f5a);color:#fff}
+.appbar .wrap{display:flex;align-items:center;gap:12px;padding-top:9px;padding-bottom:9px}
+.appbar img{border-radius:10px;flex:none;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.appbar p{margin:0;flex:1;line-height:1.25}
+.appbar p b{display:block;font-size:16px}
+.appbar p span{font-size:13px;opacity:.95}
+.appbar .abtn{flex:none;background:#fff;color:#0f6b5c;border:0;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.appbar .abtn:hover{background:#ffe9ee}
+.appbar .ax{flex:none;background:none;border:0;color:#fff;font-size:18px;cursor:pointer;opacity:.8;padding:4px}
+.noappbar .appbar,body.standalone .appbar{display:none}
+@media(max-width:480px){.appbar p span{display:none}.appbar p b{font-size:14px}.appbar img{width:34px;height:34px}.appbar .abtn{padding:8px 12px}}

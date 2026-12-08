@@ -549,12 +549,18 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
   addEventListener('beforeinstallprompt', ev => {
     ev.preventDefault(); prompt = ev;
     btns().forEach(b => { b.hidden = false; });
+    document.querySelectorAll('[data-install-alt]').forEach(a => { a.hidden = true; });
   });
   document.addEventListener('click', async ev => {
     const b = ev.target.closest('[data-install]'); if (!b || !prompt) return;
     prompt.prompt(); const r = await prompt.userChoice; prompt = null;
     btns().forEach(x => { x.hidden = true; });
     if (r && r.outcome === 'accepted') note('✓ Installed. Find Justujuu with your other apps.');
+  });
+  document.addEventListener('click', ev => {
+    if (!ev.target.closest('[data-appbar-close]')) return;
+    document.documentElement.classList.add('noappbar');
+    try { localStorage.setItem('jj_appbar_x', Date.now() + 3 * 864e5); } catch (e) {}
   });
   addEventListener('appinstalled', () => { btns().forEach(x => { x.hidden = true; }); note('✓ Installed. Find Justujuu with your other apps.'); });
 
