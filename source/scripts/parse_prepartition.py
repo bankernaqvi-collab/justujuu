@@ -53,13 +53,142 @@ QFIX = {
    'ex': 'Jinnah answered Gandhi’s “Quit India” with “Divide and Quit”: the British should settle partition before leaving, so that power did not pass to a single Congress-led centre. “Do or die” was Gandhi’s own call.'},
 }
 EXFIX = [('The notes describe ships from Ceylon', 'The traditional account describes ships from Ceylon'), (' discussed in the notes', '')]
-# a few dates in the owner's notes corrected
-BODY_FIX = {'In the beginning of 1946, political tension': 'By the middle of 1945, political tension',
-            'Jinnah opposed and left the Congress on 13th April 1923, because': 'Jinnah opposed it and soon left the Congress, because'}
+# slips in the owner's notes corrected (fact-check, 9 Dec 2026): dates, names, spellings, a few doubtful quotations turned into paraphrase
+BODY_FIX = {
+ # topic 0: ideology
+ 'TThough': 'Though',
+ 'Jinnah himself admitted:': 'Jinnah later acknowledged the debt: in his foreword to Iqbal’s letters to him (published 1942) he wrote that Iqbal’s views were substantially in line with his own and had led him to the same conclusions.',
+ '“Iqbal was the first to give the idea of a separate Muslim State in India. He was the originator of Pakistan.”his was the first formal demand for a separate Muslim political entity.”':
+     'The Allahabad Address was the first proposal of a consolidated Muslim state in the north-west made from the presidential platform of the Muslim League.',
+ 'appears to me to be the final destiny of the Muslims, at least of North-West India.': 'appears to me to be the final destiny of the Muslims, at least of North-West India.”',
+ 'Lahore Session, 23 March 1940': 'Lahore Session: presidential address, 22 March 1940',
+ 'Address to the Muslim League, 1946': 'Message to the Frontier Muslim Students Federation, 18 June 1945',
+ 'Speech at Aligarh University, 1944': 'Letter to Gandhi, 17 September 1944',
+ # topic 1: Arabs, Ghaznavids, Ghurids, Delhi Sultanate overview
+ 'through the Persian Gulf and Mediterranean.': 'through the Persian Gulf and the Arabian Sea.',
+ 'later secured Hyderabad, Sehwan Sharif,': 'later secured Nirun (near present-day Hyderabad), Sehwan,',
+ 'from Ray and Samarkand to the Yamuna River': 'from Ray in Iran to the Punjab, with raids as far as the Yamuna and the Ganges',
+ 'One of his generals reflected on his governance philosophy:': 'The chronicler Minhaj-us-Siraj (Tabaqat-i-Nasiri) reports him as saying:',
+ '1144–1206 AD; ruled Ghor from 1173; Indian conquests 1175–daily Timeline':
+     'Muhammad Ghori (about 1144–1206) ruled Ghazni from 1173 while his elder brother Ghiyas-ud-Din ruled Ghor. His Indian campaigns ran from 1175 to 1206: Multan and Uch, the Punjab, Tarain (1191 and 1192), Chandawar (1194) and, through his generals, Bihar and Bengal.',
+ 'expanded till 1206 Key Multan, Uch, Punjab, Tarain (1191–92), Chandawar (1194), Bengal Campaigns expansion Administration Delegated Indian rule to slave generals (notably Aibak), no direct centralization Death Assassinated at Dhamiak near Jhelum in 1206 Legacy Catalyst for Delhi Sultanate and sustained Muslim rule in South Asia':
+     'He left the government of his Indian lands to slave generals, above all Aibak, without building a central administration. He was assassinated at Dhamiak near Jhelum in 1206, and his conquests became the base of the Delhi Sultanate.',
+ 'Historian K.A. Nizami observes:': 'Historians such as K.A. Nizami stress that the Sultanate brought a new political pattern to India: centralised rule under a monarch.',
+ '“The Delhi Sultanate infused a new political pattern into India, centralization under monarchy.”': '',
+ 'Historian R.C. Majumdar remarks:': 'Historians also see it as a cultural turning point, not only a political regime.',
+ '“The Delhi Sultanate was not merely a political regime, but also a cultural revolution in India.”': '',
+ 'Introduction of new crops (e.g., sugarcane, cotton).': 'Wider use of the Persian wheel (rahat) for irrigation and growth of cash crops.',
+ # topic 2: Khilji to Lodhi
+ 'the largest under any Delhi Sultan before the Mughals.': 'one of the largest under any Delhi Sultan (it was widest under Muhammad bin Tughlaq).',
+ 'Tried to conquer Khurasan (Iran), Transoxiana, and China but failed due to over-stretched resources.':
+     'Planned an expedition to Khurasan (later given up) and sent a disastrous expedition into the Qarachil (Kumaon) hills; both drained his resources.',
+ 'Nephew of Muhammad bin Tughlaq.': 'Cousin of Muhammad bin Tughlaq.',
+ 'In 1526, Afghan nobles invited Babur, the ruler of Kabul, to invade India.':
+     'Daulat Khan Lodhi, governor of the Punjab, and other discontented nobles had invited Babur, the ruler of Kabul, to invade India; he came in force in 1526.',
+ # topic 4: companies to 1900
+ 'where Mughal authority collapsed further, leaving': 'where he crushed the Marathas; neither they nor the weakened Mughals could fill the gap, leaving',
+ 'cartridge controversy in 1856': 'cartridge controversy of early 1857',
+ 'Bahadur Shah Zafar II': 'Bahadur Shah II (Zafar)',
+ 'The Act abolished the East India Company, ending its dual role as a trading and governing body.':
+     'The Act ended the East India Company’s rule in India (the Company itself was wound up in 1874).',
+ 'nearly 28,000 miles': 'nearly 25,000 miles',
+ # topic 5: Aligarh to 1909
+ 'Twenty years after his death AligarhCollege was made a University in 1920.': 'In 1920, twenty-two years after his death, the college became Aligarh Muslim University.',
+ 'AligarhCollege': 'Aligarh College',
+ 'MuhammadanAngloOrientalHigh School': 'Muhammadan Anglo-Oriental High School',
+ 'shifted the Society of Scientific Knowledge to Aligarh': 'shifted the Scientific Society, founded at Ghazipur in 1864, to Aligarh',
+ 'in his magazine “Causes of Indian Revolt”': 'in his pamphlet “Asbab-e-Baghawat-e-Hind” (The Causes of the Indian Revolt, 1859)',
+ 'He established Urdu Defence Society and defended Urdu language.': 'He defended Urdu all his life, and his followers formed the Urdu Defence Association in 1900.',
+ 'William Meore': 'William Muir',
+ 'This demand was supported by organizations like the Nagari Pracharini Sabha.': 'The demand was later taken up by bodies such as the Nagari Pracharini Sabha (founded 1893).',
+ ' mple of how language can influence national politics and identity formation.': '',
+ 'named as Western Bengal and Eastern Bengal. The new province of Eastern Bengal consisted of': 'named Bengal and Eastern Bengal and Assam. The new province of Eastern Bengal and Assam consisted of',
+ 'Hindu Majority an that the intersts of both the nations runs counter': 'Hindu majority and that the interests of the two nations ran counter',
+ 'Demolition of the mosque in Kawnpur (1913)': 'demolition of part of a mosque in Kanpur (Cawnpore) in 1913',
+ 'Government of India Act, 1909': 'Indian Councils Act, 1909',
+ 'Separate Electorate was accepted for minorities.': 'Separate electorates were accepted for Muslims.',
+ 'The membership of the provinces of Bengal, U.P., Bihar, Bombay, Madras and Orissa was fixed at 50 members whereas the membership of the provinces of Punjab, Burma, and Assam was fixed at 30 members.':
+     'The larger provinces (Bengal, the United Provinces, Bombay, Madras, and Eastern Bengal and Assam) could have up to 50 additional members, and the Punjab and Burma up to 30.',
+ 'Lt. Governors were appointed in Bengal, Bombay and Madras. These provinces were given right to form their own Councils.':
+     'Bengal, Bombay and Madras already had executive councils; the Act allowed them to be set up in provinces under Lieutenant-Governors as well.',
+ # topic 6: 1909-39
+ 'Mahasbaha': 'Mahasabha',
+ 'Sir Muhammad Shaft’s': 'Sir Muhammad Shafi’s',
+ 'Secretary of State Montague': 'Secretary of State Montagu',
+ '145 members (105 elected, 40 nominated)': '145 members (104 elected, 41 nominated)',
+ 'Three-Year Review': 'Ten-Year Review',
+ 'In 1940, by killing Governor Punjab, Sir Michaal O’ Dayer, ‘Ram Muhammad Singh Azad’ got revenge of the Indian massacre.':
+     'In March 1940, in London, Udham Singh, who called himself ‘Ram Mohammad Singh Azad’, shot dead Sir Michael O’Dwyer, Lieutenant-Governor of the Punjab at the time of the massacre.',
+ 'Darul Harab': 'Dar-ul-Harb',
+ 'near Kalicut': 'near Calicut',
+ 'Chorachori Incident': 'Chauri Chaura incident',
+ '21 policemen were killed': '22 policemen were killed',
+ 'In 1922 Attaturk emerged as a national leader and restricted powers of Sultan. Next he was appointed Chief of the state by Grand National Assembly.':
+     'In November 1922 the Grand National Assembly, led by Atatürk, abolished the Sultanate; in October 1923 Turkey became a republic with Atatürk as President.',
+ 'Attaturk': 'Atatürk',
+ 'the last Caliph Sultan Abdul Majeed was banished': 'the last Caliph, Abdul Majid II, was banished',
+ 'Shuddi and Sanghtan': 'Shuddhi and Sangathan',
+ 'Lord Brikenhead': 'Lord Birkenhead',
+ 'appointed a 10-member committee in May 1928': 'appointed a committee in May 1928',
+ 'the Hind Mahasabha': 'the Hindu Mahasabha',
+ 'Canarese-speakingProvince': 'Canarese-speaking province',
+ 'Hindi should be the official language of India.': 'Hindustani, written in either the Devanagari or the Urdu script, should be the language of India, with English also allowed.',
+ 'concurrence of the State’s contribution of the Indian Federation': 'concurrence of the States constituting the Indian Federation',
+ 'won 704 out of 1585 general seats': 'won 707 of the 1,585 provincial seats',
+ 'Widdia Mander': 'Vidya Mandir',
+ 'It was introduced in all educational institutions. ': '',
+ 'Dr. Zakir Hussain, a Congress Muslim, was the author of this scheme.':
+     'It was introduced in the Central Provinces by the education minister, Pandit Ravi Shankar Shukla. Dr. Zakir Hussain, a Muslim educationist close to the Congress, had chaired the committee that drew up the Wardha Scheme.',
+ 'set up a committee under Abdur Rahman Shahabuddin, known as the Sharif Committee': 'set up a committee under S. M. Sharif, known as the Sharif Committee',
+ 'secured less than 40% of the seats, winning around 750 out of 1,771 in 8 provinces, predominantly in areas with a Hindu majority':
+     'won 707 of the 1,585 provincial seats (about 45 per cent), mostly in Hindu-majority areas',
+ "securing only 106 out of 491 Muslim-designated seats, with Congress taking 26 of these": 'winning only about 106 of the 482 seats reserved for Muslims, while the Congress won just 26 of the 58 Muslim seats it contested',
+ 'Sir Muhammad Sadulla of the Assam Valley Muslim Party was invited by the Governor to establish the ministry, and Congress joined this ruling coalition.':
+     'Sir Muhammad Saadulla of the Assam Valley Muslim Party was invited by the Governor to form the ministry; the Congress stayed in opposition until September 1938, when it formed a coalition ministry under Gopinath Bordoloi.',
+ 'demanded complete control over defence before offering support': 'demanded a statement of Britain’s war aims and a promise of independence before offering support',
+ 'As Jinnah remarked, “The Congress rule has demonstrated once for all that Hindus and Muslims are two nations.”': 'For Jinnah, Congress rule had shown that Hindus and Muslims were two nations.',
+ # topic 7: 1940-47
+ 'The Cripps Mission could not hold talks with the Indian leaders and left after a fortnight. The Cripps Mission, however, submitted its own suggestions to the Government in April 1942 for constitutional reforms.':
+     'Its proposals (the Draft Declaration) were made public on 30 March 1942. Cripps held talks with Indian leaders for about three weeks, but no major party accepted the offer and he left India on 12 April 1942.',
+ 'Labour Party came to power in Britain and decided to transfer power to Indians at the earliest. ': 'With the war in Europe over (May 1945), Britain wanted a settlement in India. ',
+ 'It proposed inclusion of Indians in all departments except defence and foreign affairs which were to remain under British control for the time being.':
+     'All its members except the Viceroy and the Commander-in-Chief were to be Indians, so only defence stayed in British hands; external affairs would go to an Indian member.',
+ 'mission of three Cabinet members of India': 'mission of three Cabinet members to India',
+ 'Lord Pathick Lawrence': 'Lord Pethick-Lawrence',
+ 'On May 1946,': 'On 16 May 1946,',
+ 'Referendum was held to join East Bengal for joining Pakistan.': 'A referendum in Sylhet district of Assam voted to join East Bengal, and so Pakistan.',
+ 'Referendum decided in favour of Pakistan while Dr. Khan’s govt. boycotted it after it became clear that it would lose.':
+     'The referendum went in favour of Pakistan; Dr. Khan Sahib’s government and the Khudai Khidmatgars boycotted it, asking for a third choice of an independent Pakhtunistan.',
+ '1st meeting of the Constituent Assembly was held on August 11, 1947 and the ceremonies on August 14.':
+     'The Constituent Assembly of Pakistan first met on 10 August 1947 and elected Jinnah its President on 11 August, when he gave his famous address; the transfer ceremonies were held on 14 August.',
+ 'Redcliffe arrived in India on July,8 1947': 'Radcliffe arrived in India on 8 July 1947',
+ 'Lord Redcliffe, as the Chairman': 'Radcliffe, as the Chairman',
+ 'Redcliffe': 'Radcliffe',
+ 'Mukherjee on behalf on India': 'Mukherjea on behalf of India',
+ 'In Jullundur district the Muslim majority areas of Zira and Ferozpur in the Ferozepur district, were also given to India.': 'The Muslim-majority tehsils of Ferozepur and Zira in Ferozepur district were also given to India.',
+ 'Mountbatten had entered into a secret agreement with the Congress leaders to get Calcutta for India.': 'Muslim League leaders alleged that Mountbatten had a secret understanding with the Congress leaders over Calcutta.',
+ 'with each part holding a referendum to decide whether to join India or Pakistan': 'with the members of each part of the provincial assembly voting on whether to divide the province',
+ 'This decision was to be made through referendums in the provinces of Bengal and Punjab to ascertain the wishes of their people.':
+     'This was decided by the members of the two provincial assemblies, sitting in two parts; referendums were held only in the NWFP and in Sylhet.',
+ 'Referendums in Bengal and Punjab:': 'Votes in the Bengal and Punjab Assemblies:',
+ 'officially known as the Indian Independence Act of 1947': 'given legal force by the Indian Independence Act of 1947',
+ 'which later became Pakistan (The Sole Spokesman by Ayesha Jalal).': 'which later became Pakistan.',
+ 'Historical Documents by Safdar Mahmood': 'Historical Documents by G. Allana',
+ 'demanded ‘Divide India and go’': 'answered with ‘Divide and Quit’',
+ # earlier fixes
+ 'In the beginning of 1946, political tension': 'By the middle of 1945, political tension',
+ 'Jinnah opposed and left the Congress on 13th April 1923, because': 'Jinnah opposed it and soon left the Congress, because',
+ 'Introducton': 'Introduction',
+}
+# stray items in the owner's notes left out (exact text)
+DROP_ITEMS = {'7.'}
+USED = set()
 
 def fix(s):
-    for a, b in BODY_FIX.items(): s = s.replace(a, b)
-    for a, b in HEAD_FIX.items(): s = s.replace(a, b)
+    for a, b in BODY_FIX.items():
+        if a in s: USED.add(a); s = s.replace(a, b)
+    for a, b in HEAD_FIX.items():
+        if a in s: USED.add(a); s = s.replace(a, b)
     return s
 
 # ---------------- notes ----------------
@@ -149,7 +278,13 @@ def to_items(lines):
             close(); cur = ['p', body, ln['page'], ln['left']]
         prev = ln
     close()
-    return [(k, fix(t), pg) for k, t, pg, *rest in items]
+    merged = []
+    for it in items:
+        if merged and merged[-1][0] == 'h2' and it[0] == 'h2' and len(re.sub('<[^>]+>', '', merged[-1][1]).split()) <= 1:
+            merged[-1][1] = re.sub('</?b>', '', merged[-1][1]).strip() + ' ' + re.sub('</?b>', '', it[1]).strip(); continue
+        merged.append(it)
+    out = [(k, fix(t), pg) for k, t, pg, *rest in merged if re.sub('<[^>]+>', '', t).strip() not in DROP_ITEMS]
+    return [(k, t, pg) for k, t, pg in out if re.sub('<[^>]+>', '', t).strip()]
 
 def render(items):
     out, inlist = [], False
@@ -230,6 +365,8 @@ def mcqs():
 
 def main():
     qs, nt = mcqs(), notes()
+    miss = [k for k in list(BODY_FIX) + list(HEAD_FIX) if k not in USED]
+    if miss: print('WARNING: notes fixes that matched nothing:', *miss, sep='\n  ')
     n = sum(len(v) for v in qs.values())
     nums = sorted(x['n'] for v in qs.values() for x in v)
     assert nums == list(range(1, 401)), 'questions missing or repeated'
