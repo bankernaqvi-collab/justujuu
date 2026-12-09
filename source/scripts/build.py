@@ -276,6 +276,20 @@ for _s in PAST:
 print('quality pass:', dict(QSTAT))
 import bank_audit
 print('audit:', dict(bank_audit.run(data, PAST)))
+# Quick-revision sheets (PMS GK review, 9 Dec 2026): a GK topic with no written notes gets a notes page listing every question
+# with its answer and the explanation, built after the audit so the explanations are the final ones.
+REV_SUBJ = {'Current Affairs', 'International Organizations', 'General', 'Geography', 'Computer Science and Information Technology', 'Everyday Science', 'Pakistan Studies', 'Islamic Studies'}
+_nrev = 0
+for sj in data:
+    if sj['name'] not in REV_SUBJ: continue
+    for t in sj['topics']:
+        if t['note'] or t['name'].startswith('Mixed') or len(t['qs']) < 10: continue
+        rows = ''.join(f'<tr><td>{e(q["q"])}</td><td><b>{e(q["o"][q["a"]])}</b>' + (f'<br><small>{e(q["ex"])}</small>' if q.get('ex') else '') + '</td></tr>'
+                       for q in t['qs'] if not q.get('img'))
+        t['note'] = {'title': t['name'], 'auto': True, 'html': '<p>Quick-revision sheet: every question in this topic with its answer and the key fact behind it. '
+                     'Read it once, then test yourself.</p><div class="tscroll"><table class="qfacts"><tbody>' + rows + '</tbody></table></div>'}
+        t['npath'] = t['path'][:-5] + '-notes.html'; _nrev += 1
+print('quick-revision sheets:', _nrev)
 if os.environ.get('JJ_DUMP'):
     json.dump({'data': data, 'past': PAST}, open(os.environ['JJ_DUMP'], 'w'), ensure_ascii=False, default=str)
 # ---------- central question bank: labels on every topic (bank_labels.py) ----------
@@ -510,6 +524,10 @@ _G26 = GK26_TOPICS.get('Geography', [])
 _EXTRA = {0: [(CA, t) for t in GK26_TOPICS.get('Current Affairs', [])] + [('International Organizations', t['name']) for t in next(x for x in data if x['name'] == 'International Organizations')['topics']],
           1: [('Geography', t) for t in _G26 if t in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds')],
           7: [('Geography', t) for t in _G26 if t not in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds')] + [('General', t) for t in GK26_TOPICS.get('General', [])]}
+# every Justujuu-written or owner-bank topic (xl) of a section's own subject belongs to that section too (PMS GK review, 9 Dec 2026)
+for _i, _n in enumerate(pms_secs):
+    if _i in (0, 1, 7) or _n == 'Geography': continue
+    _EXTRA.setdefault(_i, []).extend((_n, t) for t in GK26_TOPICS.get(_n, []) if (_n, t) not in _EXTRA.get(_i, []))
 EXAMS[2]['areas'] = [(n, k, src + _EXTRA.get(i, [])) for i, (n, k, src) in enumerate(EXAMS[2]['areas'])]
 # PMS compulsory papers added by PPSC's revised pattern: Pakistan Economy and Development, and Urdu.
 PMS_FACTS = [('Advertisement', 'No. 12/2026, Combined Competitive Examination 2026'), ('Posts', '48 BS-17 posts'),
@@ -1959,14 +1977,14 @@ PMS_PAPERS = [
  ('X', 'Economy and Development', '25 MCQs + 75 subjective', '<a href="exams/ppsc-pms-pakistan-economy-and-development.html">Economy MCQ practice</a> · ' + sjl('Pakistan Economy and Development', 'notes and MCQs')),
  ('XI', 'One optional subject (from the list below)', 'Subjective', '<a href="law.html">Law</a> and more as they are added'),
 ]
-PMS_GK = [('a', 'Current Affairs', 'Pakistan\'s economic, social and political issues, regional disparities, water scarcity and cyber laws; relations with neighbours, the Muslim world, the US, China, the EU and Russia; Pakistan and the UN, EU, ECO, SAARC, SCO, ASEAN and ARF; global issues; India and Kashmir; the Middle East; personalities and organisations; globalisation; sports, culture and literature.', ['Current Affairs', 'International Organizations']),
+PMS_GK = [('a', 'Current Affairs', 'Pakistan\'s economic, social and political issues, regional disparities, water scarcity and cyber laws; relations with neighbours, the Muslim world, the US, China, the EU and Russia; Pakistan and the UN, EU, ECO, SAARC, SCO, ASEAN and ARF; global issues; India and Kashmir; the Middle East; personalities and organisations; globalisation; sports, culture and literature.', ['Current Affairs', 'International Organizations', 'Pakistan Studies', 'Pre-Partition History']),
           ('b', 'Physical Sciences', 'The universe and solar system; natural hazards and disaster management; energy sources; basics of physics and chemistry; materials and chemicals; minerals and mining.', ['Physical Sciences']),
           ('c', 'Biological Sciences', 'The cell; biomolecules; plant and animal life; the human body; common diseases, vitamins and vaccines; ecology; biodiversity; genetics and biotechnology; synthetic biology.', ['Biological Sciences']),
           ('d', 'Environment Studies', 'Ecosystems and climate change; air pollution, ozone and the greenhouse effect; environmental conventions; water pollution and waste; the SDGs; smog and the Air Quality Index; water scarcity; energy conservation.', ['Environment Studies']),
           ('e', 'Food Sciences', 'Diet and nutrients; food quality and preservation; food security; public health nutrition; food safety and adulteration.', ['Food Sciences']),
           ('f', 'Computer Science and IT', 'Hardware and software; MS Word, Excel and PowerPoint; networks, email and social media; telecommunication, GPS and fibre optics; artificial intelligence; information security; latest developments.', ['Computer Science and Information Technology']),
           ('g', 'Basic Mathematics', 'Arithmetic, algebra, geometry, averages, ratios, percentages, sets and sequences; time and work, speed and distance, ages and directions; basic statistics.', ['Basic Mathematics']),
-          ('h', 'General', 'Famous scientists; inventions, discoveries, laws and theories; units and instruments of measurement.', ['General']),
+          ('h', 'General', 'Famous scientists; inventions, discoveries, laws and theories; units and instruments of measurement. Recent papers also ask world and Pakistan geography, books and authors, history, treaties, days, currencies and firsts.', ['General', 'Geography']),
           ('i', 'English', 'Grammar, parts of speech, punctuation, voice, idioms, synonyms, antonyms and sentence construction.', ['English']),
           ('j', 'Urdu', 'Correct usage, grammar, idioms and proverbs.', ['Urdu']),
           ('k', 'Islamic Studies', 'The Quran, Hadith, the Seerah, the Khulafa-e-Rashideen, the pillars of Islam, basic beliefs and Islamic history (general knowledge for non-Muslim candidates).', ['Islamic Studies'])]
@@ -1997,12 +2015,13 @@ write('pms-syllabus.html', page('pms-syllabus.html', 'PMS Syllabus 2026: PPSC CC
 
 # ---------- PMS GK (Phase I, 10 Jan 2027) preparation page ----------
 GKWEEKS = [
- ('Week 1', '5 to 11 December', '(a) Current Affairs', [sjl(CA, 'Current Affairs topics')] + [f'<a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, [])] + ['<a href="international-events.html">International Events explained</a>'],
-  'Current affairs is the longest section of PPSC’s GK outline. Read the notes for each topic, then do the 2026 events and the world issues.'),
+ ('Week 1', '5 to 11 December', '(a) Current Affairs', [sjl(CA, 'Current Affairs topics')] + [f'<a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, [])] + ['<a href="international-events.html">International Events explained</a>', sjl('Pakistan Studies', 'Pakistan Studies'), sjl('Pre-Partition History', 'Pre-partition history')],
+  'Current affairs is the longest section of PPSC’s GK outline. Read the notes for each topic, then do the 2026 events and the world issues. Past papers also ask Pakistan’s history and first office-holders, so revise Pakistan Studies too.'),
  ('Week 2', '12 to 18 December', '(b) to (e) Sciences and environment', [sjl('Physical Sciences'), sjl('Biological Sciences'), sjl('Environment Studies'), sjl('Food Sciences')] + [f'<a href="{TOPIC[("Geography", t)][1]["path"]}">{e(t)}</a>' for t in ('Solar System and Astronomy', 'Earth, Earthquakes and Volcanoes', 'Climate, Atmosphere and Winds') if ("Geography", t) in TOPIC],
   'Universe, natural hazards, energy, the human body, diseases, pollution, climate change, nutrition and food safety.'),
- ('Week 3', '19 to 25 December', '(f) Computer, (g) Basic Maths, (h) General', [sjl('Computer Science and Information Technology', 'Computer and IT'), sjl('Basic Mathematics'), sjl('General'), sjl('Geography', 'World and Pakistan geography')] + [f'<a href="{TOPIC[("General", t)][1]["path"]}">{e(t)}</a>' for t in ('Books and Authors', 'World History: Events and Dates', 'International Days and Observances', 'Countries: Parliaments, Agencies, Residences and Currencies') if ('General', t) in TOPIC],
-  'MS Office and IT terms; arithmetic, percentages, ratios and averages (practise with a timer). Section (h) is the biggest part of recent papers: inventions, scientists and units; books and authors; world history and famous people; international days; parliaments, currencies and agencies; former names and disputes; sports and Nobel Prizes.'),
+ ('Week 3', '19 to 25 December', '(f) Computer, (g) Basic Maths, (h) General', [sjl('Computer Science and Information Technology', 'Computer and IT'), sjl('Basic Mathematics'), sjl('General'), sjl('Geography', 'World and Pakistan geography')] + [f'<a href="{TOPIC[("General", t)][1]["path"]}">{e(t)}</a>' for t in ('Books and Authors', 'World History: Events and Dates', 'Treaties, Agreements and Conferences', 'International Days and Observances', 'Countries: Parliaments, Agencies, Residences and Currencies') if ('General', t) in TOPIC]
+  + [f'<a href="{TOPIC[(sn, t)][1]["path"]}">{e(t)}</a>' for sn, t in (('Geography', 'World Regions, Famous Cities, Landmarks and Airlines'), ('Geography', 'Geographical Terms and Landforms'), ('Geography', 'Pakistan: Passes, Dams, Barrages, Lakes and National Parks'), (CS, 'Computer Abbreviations, Shortcuts and Units')) if (sn, t) in TOPIC],
+  'MS Office, abbreviations and shortcuts; arithmetic, percentages, ratios and averages (practise with a timer). Section (h) is the biggest part of recent papers: inventions, scientists and units; books and authors; world history, treaties and famous people; landmarks, regions, airlines and geographical terms; Pakistan’s passes, dams and parks; international days; parliaments, currencies and agencies; former names and disputes; sports and Nobel Prizes.'),
  ('Week 4', '26 December to 1 January', '(i) English, (j) Urdu, (k) Islamic Studies', [sjl('English'), sjl('Urdu'), sjl('Islamic Studies')] + [f'<a href="{TOPIC[(sn, t)][1]["path"]}">{e(t)}</a>' for sn, t in (('English', 'Foreign Words and Phrases'), ('Urdu', 'Urdu Literary Genres and Figures of Speech'), ('Urdu', 'Urdu Literature: Writers, Titles and Works')) if (sn, t) in TOPIC],
   'Grammar, idioms, synonyms, antonyms and foreign phrases; Urdu usage, idioms, proverbs, literary terms (تلمیح، کنایہ، مسدس) and writers with their works; the Quran, Hadith, Seerah and Islamic history.'),
  ('Week 5', '2 to 9 January', 'Past papers and full mocks', ['<a href="past-papers.html#pms">PMS GK past papers 2005 to 2026</a>', '<a href="exams/ppsc-pms-general-knowledge.html">Full 100-MCQ GK mock</a>', '<a href="notes.html">Study notes for revision</a>'],

@@ -5932,6 +5932,541 @@
 ],
 "notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
 "notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Sadequain</td><td><b>Calligraphy and murals</b></td></tr><tr><td>Abdur Rahman Chughtai</td><td><b>Painting in the Mughal-Persian style</b></td></tr><tr><td>Ustad Allah Bakhsh</td><td><b>Painting of rural Punjab</b></td></tr><tr><td>Nusrat Fateh Ali Khan</td><td><b>Qawwali</b></td></tr><tr><td>Abida Parveen</td><td><b>Sufi music</b></td></tr><tr><td>Mehdi Hassan</td><td><b>Ghazal singing</b></td></tr><tr><td>Reshma</td><td><b>Folk singing</b></td></tr><tr><td>Abdul Sattar Edhi</td><td><b>Humanitarian service and ambulances</b></td></tr><tr><td>Dr Ruth Pfau</td><td><b>Fighting leprosy</b></td></tr><tr><td>Akhtar Hameed Khan</td><td><b>Rural and community development (Orangi Pilot Project)</b></td></tr><tr><td>Hakim Muhammad Said</td><td><b>Eastern medicine and Hamdard</b></td></tr><tr><td>Moin Akhtar</td><td><b>Comedy and acting</b></td></tr><tr><td>Arfa Karim</td><td><b>Computing (youngest Microsoft-certified professional)</b></td></tr><tr><td>Which singer is known as &quot;Malika-e-Tarannum&quot;?</td><td><b>Noor Jehan</b></td></tr><tr><td>Which singer is known as &quot;Shahenshah-e-Ghazal&quot;?</td><td><b>Mehdi Hassan</b></td></tr><tr><td>Which singer is known as &quot;Shahenshah-e-Qawwali&quot;?</td><td><b>Nusrat Fateh Ali Khan</b></td></tr><tr><td>Who designed the Faisal Mosque in Islamabad?</td><td><b>Vedat Dalokay</b></td></tr><tr><td>Who designed the Minar-e-Pakistan?</td><td><b>Nasreddin Murat-Khan</b></td></tr><tr><td>Who designed the Mazar-e-Quaid in Karachi?</td><td><b>Yahya Merchant</b></td></tr><tr><td>Who composed the music of Pakistan’s national anthem?</td><td><b>Ahmed Ghulamali Chagla</b></td></tr><tr><td>Who designed the national flag of Pakistan?</td><td><b>Syed Amir-uddin Kedwaii</b></td></tr><tr><td>Who won Pakistan’s first Oscar, in 2012, for the documentary Saving Face?</td><td><b>Sharmeen Obaid-Chinoy</b></td></tr><tr><td>Who became the first Pakistani to win a Grammy, in 2022?</td><td><b>Arooj Aftab</b></td></tr><tr><td>Who was the first Chief Minister of the Punjab after independence?</td><td><b>Iftikhar Hussain Khan Mamdot</b></td></tr><tr><td>Who was Pakistan’s first ambassador to the United States?</td><td><b>M. A. H. Ispahani</b></td></tr><tr><td>Who was Pakistan’s first Foreign Minister?</td><td><b>Sir Zafarullah Khan</b></td></tr><tr><td>Who was Pakistan’s first Finance Minister?</td><td><b>Ghulam Muhammad</b></td></tr><tr><td>Who was the first Chief Justice of Pakistan?</td><td><b>Sir Abdul Rashid</b></td></tr><tr><td>Who became the first Pakistani Commander-in-Chief of the Pakistan Army, in 1951?</td><td><b>General Ayub Khan</b></td></tr></tbody></table></div>"
+},
+{
+"name": "Treaties, Agreements and Conferences",
+"qs": [
+{
+"q": "In which year was the Peace of Westphalia signed?",
+"o": [
+"1783",
+"1941",
+"1648",
+"1944"
+],
+"a": 2,
+"ex": "It ended the Thirty Years’ War in Europe and is seen as the start of the modern system of sovereign states."
+},
+{
+"q": "In which year was the Treaty of Paris signed, ending the American War of Independence?",
+"o": [
+"1783",
+"1815",
+"1941",
+"1945"
+],
+"a": 0,
+"ex": "In it Britain recognised the independence of the United States."
+},
+{
+"q": "In which year was the Congress of Vienna concluded?",
+"o": [
+"1949",
+"1815",
+"1783",
+"1941"
+],
+"a": 1,
+"ex": "It redrew the map of Europe after Napoleon’s defeat."
+},
+{
+"q": "In which year was the Atlantic Charter issued?",
+"o": [
+"1944",
+"1949",
+"1968",
+"1941"
+],
+"a": 3,
+"ex": "Roosevelt and Churchill set out their aims for the post-war world; its ideas shaped the UN Charter."
+},
+{
+"q": "In which year was the Bretton Woods Conference held?",
+"o": [
+"1968",
+"1945",
+"1941",
+"1944"
+],
+"a": 3,
+"ex": "Held in New Hampshire, USA, it set up the IMF and the World Bank."
+},
+{
+"q": "In which year was the Yalta Conference held?",
+"o": [
+"1944",
+"1945",
+"1941",
+"1949"
+],
+"a": 1,
+"ex": "Roosevelt, Churchill and Stalin met in Crimea in February 1945 to plan post-war Europe and the UN."
+},
+{
+"q": "In which year was the North Atlantic Treaty that created NATO signed?",
+"o": [
+"1968",
+"1944",
+"1941",
+"1949"
+],
+"a": 3,
+"ex": "Twelve countries signed it in Washington on 4 April 1949."
+},
+{
+"q": "In which year was the Nuclear Non-Proliferation Treaty (NPT) opened for signature?",
+"o": [
+"1949",
+"1992",
+"1975",
+"1968"
+],
+"a": 3,
+"ex": "It came into force in 1970; Pakistan, India and Israel have never joined it."
+},
+{
+"q": "In which year was the Helsinki Final Act signed?",
+"o": [
+"1975",
+"1995",
+"1998",
+"1993"
+],
+"a": 0,
+"ex": "Thirty-five countries of Europe and North America agreed on borders, cooperation and human rights during the Cold War."
+},
+{
+"q": "In which year was the Maastricht Treaty signed?",
+"o": [
+"1992",
+"1993",
+"1995",
+"1999"
+],
+"a": 0,
+"ex": "It created the European Union and set the path to the euro."
+},
+{
+"q": "In which year was the Oslo Accords signed?",
+"o": [
+"1998",
+"1975",
+"1999",
+"1993"
+],
+"a": 3,
+"ex": "Israel and the PLO recognised each other, and the Palestinian Authority was set up."
+},
+{
+"q": "In which year was the Dayton Agreement signed?",
+"o": [
+"1995",
+"1993",
+"1975",
+"1992"
+],
+"a": 0,
+"ex": "Negotiated in Dayton, Ohio and signed in Paris, it ended the war in Bosnia and Herzegovina."
+},
+{
+"q": "In which year was the Good Friday Agreement signed?",
+"o": [
+"2015",
+"1993",
+"1995",
+"1998"
+],
+"a": 3,
+"ex": "It brought peace and power-sharing to Northern Ireland."
+},
+{
+"q": "In which year was the Lahore Declaration signed?",
+"o": [
+"1993",
+"1999",
+"1998",
+"2015"
+],
+"a": 1,
+"ex": "Nawaz Sharif and Atal Bihari Vajpayee signed it in February 1999 after Vajpayee’s bus journey to Lahore."
+},
+{
+"q": "In which year was the Paris Agreement on climate change adopted?",
+"o": [
+"2015",
+"1999",
+"1998",
+"2020"
+],
+"a": 0,
+"ex": "Adopted at COP21, it aims to keep warming well below 2 °C and preferably at 1.5 °C."
+},
+{
+"q": "In which year was the Doha Agreement between the United States and the Taliban signed?",
+"o": [
+"1993",
+"2020",
+"1999",
+"1995"
+],
+"a": 1,
+"ex": "Signed on 29 February 2020, it set the terms for the withdrawal of US troops from Afghanistan."
+},
+{
+"q": "What was the main purpose of the Bretton Woods Conference?",
+"o": [
+"Creating the European Union",
+"Binding greenhouse-gas cuts for developed countries",
+"Setting up the IMF and the World Bank",
+"Ending the war in Bosnia and Herzegovina"
+],
+"a": 2,
+"ex": "The 1944 conference also fixed currencies to the US dollar, which was tied to gold until 1971."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Setting up the IMF and the World Bank?",
+"o": [
+"The Doha Agreement of 2020",
+"The Beijing Declaration and Platform for Action (1995)",
+"The Dayton Agreement",
+"The Bretton Woods Conference"
+],
+"a": 3,
+"ex": "The 1944 conference also fixed currencies to the US dollar, which was tied to gold until 1971."
+},
+{
+"q": "What was the main purpose of the Maastricht Treaty?",
+"o": [
+"Protecting minorities in Pakistan and India",
+"Ending the Thirty Years’ War",
+"US troop withdrawal from Afghanistan in return for Taliban guarantees",
+"Creating the European Union"
+],
+"a": 3,
+"ex": "Signed in the Netherlands in 1992, it took effect in 1993."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Creating the European Union?",
+"o": [
+"The Maastricht Treaty",
+"The Good Friday Agreement",
+"The Indus Waters Treaty",
+"The Oslo Accords"
+],
+"a": 0,
+"ex": "Signed in the Netherlands in 1992, it took effect in 1993."
+},
+{
+"q": "What was the main purpose of the Montreal Protocol?",
+"o": [
+"Setting up the IMF and the World Bank",
+"Women’s rights and gender equality",
+"US troop withdrawal from Afghanistan in return for Taliban guarantees",
+"Phasing out substances that damage the ozone layer"
+],
+"a": 3,
+"ex": "Because of it, the ozone hole over Antarctica is slowly recovering."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Phasing out substances that damage the ozone layer?",
+"o": [
+"The Good Friday Agreement",
+"The Montreal Protocol",
+"The Maastricht Treaty",
+"The Doha Agreement of 2020"
+],
+"a": 1,
+"ex": "Because of it, the ozone hole over Antarctica is slowly recovering."
+},
+{
+"q": "What was the main purpose of the Kyoto Protocol?",
+"o": [
+"Binding greenhouse-gas cuts for developed countries",
+"Ending the war in Bosnia and Herzegovina",
+"Creating the European Union",
+"US troop withdrawal from Afghanistan in return for Taliban guarantees"
+],
+"a": 0,
+"ex": "The United States never ratified it; the Paris Agreement of 2015 followed it."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Binding greenhouse-gas cuts for developed countries?",
+"o": [
+"The Peace of Westphalia",
+"The Beijing Declaration and Platform for Action (1995)",
+"The Simla Agreement",
+"The Kyoto Protocol"
+],
+"a": 3,
+"ex": "The United States never ratified it; the Paris Agreement of 2015 followed it."
+},
+{
+"q": "What was the main purpose of the Nuclear Non-Proliferation Treaty?",
+"o": [
+"Women’s rights and gender equality",
+"Stopping the spread of nuclear weapons",
+"Settling Pakistan–India relations after the 1971 war",
+"Setting up the IMF and the World Bank"
+],
+"a": 1,
+"ex": "It recognises five nuclear-weapon states: the US, Russia, the UK, France and China."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Stopping the spread of nuclear weapons?",
+"o": [
+"The Dayton Agreement",
+"The Tashkent Declaration",
+"The Indus Waters Treaty",
+"The Nuclear Non-Proliferation Treaty"
+],
+"a": 3,
+"ex": "It recognises five nuclear-weapon states: the US, Russia, the UK, France and China."
+},
+{
+"q": "What was the main purpose of the Indus Waters Treaty?",
+"o": [
+"Setting up the IMF and the World Bank",
+"Stopping the spread of nuclear weapons",
+"Creating the European Union",
+"Sharing the Indus river system between Pakistan and India"
+],
+"a": 3,
+"ex": "India got the eastern rivers (Ravi, Beas and Sutlej); in April 2025 India said it was holding the treaty “in abeyance”, which Pakistan rejects."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Sharing the Indus river system between Pakistan and India?",
+"o": [
+"The Liaquat–Nehru Pact",
+"The Indus Waters Treaty",
+"The Kyoto Protocol",
+"The Peace of Westphalia"
+],
+"a": 1,
+"ex": "India got the eastern rivers (Ravi, Beas and Sutlej); in April 2025 India said it was holding the treaty “in abeyance”, which Pakistan rejects."
+},
+{
+"q": "What was the main purpose of the Tashkent Declaration?",
+"o": [
+"A framework for Israeli–Palestinian peace",
+"Restoring peace between Pakistan and India after the 1965 war",
+"Women’s rights and gender equality",
+"US troop withdrawal from Afghanistan in return for Taliban guarantees"
+],
+"a": 1,
+"ex": "Shastri died in Tashkent the day after signing it."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Restoring peace between Pakistan and India after the 1965 war?",
+"o": [
+"The Bretton Woods Conference",
+"The Tashkent Declaration",
+"The Liaquat–Nehru Pact",
+"The Montreal Protocol"
+],
+"a": 1,
+"ex": "Shastri died in Tashkent the day after signing it."
+},
+{
+"q": "What was the main purpose of the Simla Agreement?",
+"o": [
+"Setting up the IMF and the World Bank",
+"Recognising the borders of modern Turkey",
+"Settling Pakistan–India relations after the 1971 war",
+"Ending the war in Bosnia and Herzegovina"
+],
+"a": 2,
+"ex": "It provided for the return of territory and for settling disputes between the two countries bilaterally."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Settling Pakistan–India relations after the 1971 war?",
+"o": [
+"The Liaquat–Nehru Pact",
+"The Simla Agreement",
+"The Maastricht Treaty",
+"The Oslo Accords"
+],
+"a": 1,
+"ex": "It provided for the return of territory and for settling disputes between the two countries bilaterally."
+},
+{
+"q": "What was the main purpose of the Oslo Accords?",
+"o": [
+"A framework for Israeli–Palestinian peace",
+"Women’s rights and gender equality",
+"Binding greenhouse-gas cuts for developed countries",
+"Protecting minorities in Pakistan and India"
+],
+"a": 0,
+"ex": "They were negotiated secretly in Norway and signed at the White House in 1993."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: A framework for Israeli–Palestinian peace?",
+"o": [
+"The Oslo Accords",
+"The Liaquat–Nehru Pact",
+"The Tashkent Declaration",
+"The Kyoto Protocol"
+],
+"a": 0,
+"ex": "They were negotiated secretly in Norway and signed at the White House in 1993."
+},
+{
+"q": "What was the main purpose of the Dayton Agreement?",
+"o": [
+"Ending the Thirty Years’ War",
+"Creating the European Union",
+"Ending the war in Bosnia and Herzegovina",
+"Recognising the borders of modern Turkey"
+],
+"a": 2,
+"ex": "It divided Bosnia into two entities, the Federation and the Republika Srpska."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Ending the war in Bosnia and Herzegovina?",
+"o": [
+"The Kyoto Protocol",
+"The Simla Agreement",
+"The Treaty of Lausanne",
+"The Dayton Agreement"
+],
+"a": 3,
+"ex": "It divided Bosnia into two entities, the Federation and the Republika Srpska."
+},
+{
+"q": "What was the main purpose of the Good Friday Agreement?",
+"o": [
+"A framework for Israeli–Palestinian peace",
+"Bringing peace to Northern Ireland",
+"Ending the war in Bosnia and Herzegovina",
+"Recognising the borders of modern Turkey"
+],
+"a": 1,
+"ex": "It was approved by referendums in both parts of Ireland in May 1998."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Bringing peace to Northern Ireland?",
+"o": [
+"The Good Friday Agreement",
+"The Peace of Westphalia",
+"The Oslo Accords",
+"The Bretton Woods Conference"
+],
+"a": 0,
+"ex": "It was approved by referendums in both parts of Ireland in May 1998."
+},
+{
+"q": "What was the main purpose of the Peace of Westphalia?",
+"o": [
+"Setting up the IMF and the World Bank",
+"Ending the Thirty Years’ War",
+"Women’s rights and gender equality",
+"Binding greenhouse-gas cuts for developed countries"
+],
+"a": 1,
+"ex": "The treaties were signed at Osnabrück and Münster in Germany in 1648."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Ending the Thirty Years’ War?",
+"o": [
+"The Treaty of Lausanne",
+"The Doha Agreement of 2020",
+"The Montreal Protocol",
+"The Peace of Westphalia"
+],
+"a": 3,
+"ex": "The treaties were signed at Osnabrück and Münster in Germany in 1648."
+},
+{
+"q": "What was the main purpose of the Liaquat–Nehru Pact?",
+"o": [
+"A framework for Israeli–Palestinian peace",
+"Ending the war in Bosnia and Herzegovina",
+"Protecting minorities in Pakistan and India",
+"Creating the European Union"
+],
+"a": 2,
+"ex": "It followed communal violence in East and West Bengal in 1950."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Protecting minorities in Pakistan and India?",
+"o": [
+"The Liaquat–Nehru Pact",
+"The Beijing Declaration and Platform for Action (1995)",
+"The Maastricht Treaty",
+"The Treaty of Lausanne"
+],
+"a": 0,
+"ex": "It followed communal violence in East and West Bengal in 1950."
+},
+{
+"q": "What was the main purpose of the Beijing Declaration and Platform for Action (1995)?",
+"o": [
+"Restoring peace between Pakistan and India after the 1965 war",
+"Sharing the Indus river system between Pakistan and India",
+"Stopping the spread of nuclear weapons",
+"Women’s rights and gender equality"
+],
+"a": 3,
+"ex": "It was adopted at the UN Fourth World Conference on Women in Beijing."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Women’s rights and gender equality?",
+"o": [
+"The Treaty of Lausanne",
+"The Montreal Protocol",
+"The Beijing Declaration and Platform for Action (1995)",
+"The Liaquat–Nehru Pact"
+],
+"a": 2,
+"ex": "It was adopted at the UN Fourth World Conference on Women in Beijing."
+},
+{
+"q": "What was the main purpose of the Doha Agreement of 2020?",
+"o": [
+"Ending the war in Bosnia and Herzegovina",
+"Stopping the spread of nuclear weapons",
+"US troop withdrawal from Afghanistan in return for Taliban guarantees",
+"Binding greenhouse-gas cuts for developed countries"
+],
+"a": 2,
+"ex": "The last US troops left Kabul on 30 August 2021."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: US troop withdrawal from Afghanistan in return for Taliban guarantees?",
+"o": [
+"The Doha Agreement of 2020",
+"The Good Friday Agreement",
+"The Beijing Declaration and Platform for Action (1995)",
+"The Simla Agreement"
+],
+"a": 0,
+"ex": "The last US troops left Kabul on 30 August 2021."
+},
+{
+"q": "What was the main purpose of the Treaty of Lausanne?",
+"o": [
+"Setting up the IMF and the World Bank",
+"Recognising the borders of modern Turkey",
+"Bringing peace to Northern Ireland",
+"Creating the European Union"
+],
+"a": 1,
+"ex": "It replaced the harsher Treaty of Sèvres of 1920."
+},
+{
+"q": "Which agreement or conference is linked with this purpose: Recognising the borders of modern Turkey?",
+"o": [
+"The Maastricht Treaty",
+"The Indus Waters Treaty",
+"The Treaty of Lausanne",
+"The Oslo Accords"
+],
+"a": 2,
+"ex": "It replaced the harsher Treaty of Sèvres of 1920."
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>the Peace of Westphalia signed</td><td><b>1648</b><br><small>It ended the Thirty Years’ War in Europe and is seen as the start of the modern system of sovereign states.</small></td></tr><tr><td>the Treaty of Paris signed, ending the American War of Independence</td><td><b>1783</b><br><small>In it Britain recognised the independence of the United States.</small></td></tr><tr><td>the Congress of Vienna concluded</td><td><b>1815</b><br><small>It redrew the map of Europe after Napoleon’s defeat.</small></td></tr><tr><td>the Atlantic Charter issued</td><td><b>1941</b><br><small>Roosevelt and Churchill set out their aims for the post-war world; its ideas shaped the UN Charter.</small></td></tr><tr><td>the Bretton Woods Conference held</td><td><b>1944</b><br><small>Held in New Hampshire, USA, it set up the IMF and the World Bank.</small></td></tr><tr><td>the Yalta Conference held</td><td><b>1945</b><br><small>Roosevelt, Churchill and Stalin met in Crimea in February 1945 to plan post-war Europe and the UN.</small></td></tr><tr><td>the North Atlantic Treaty that created NATO signed</td><td><b>1949</b><br><small>Twelve countries signed it in Washington on 4 April 1949.</small></td></tr><tr><td>the Nuclear Non-Proliferation Treaty (NPT) opened for signature</td><td><b>1968</b><br><small>It came into force in 1970; Pakistan, India and Israel have never joined it.</small></td></tr><tr><td>the Helsinki Final Act signed</td><td><b>1975</b><br><small>Thirty-five countries of Europe and North America agreed on borders, cooperation and human rights during the Cold War.</small></td></tr><tr><td>the Maastricht Treaty signed</td><td><b>1992</b><br><small>It created the European Union and set the path to the euro.</small></td></tr><tr><td>the Oslo Accords signed</td><td><b>1993</b><br><small>Israel and the PLO recognised each other, and the Palestinian Authority was set up.</small></td></tr><tr><td>the Dayton Agreement signed</td><td><b>1995</b><br><small>Negotiated in Dayton, Ohio and signed in Paris, it ended the war in Bosnia and Herzegovina.</small></td></tr><tr><td>the Good Friday Agreement signed</td><td><b>1998</b><br><small>It brought peace and power-sharing to Northern Ireland.</small></td></tr><tr><td>the Lahore Declaration signed</td><td><b>1999</b><br><small>Nawaz Sharif and Atal Bihari Vajpayee signed it in February 1999 after Vajpayee’s bus journey to Lahore.</small></td></tr><tr><td>the Paris Agreement on climate change adopted</td><td><b>2015</b><br><small>Adopted at COP21, it aims to keep warming well below 2 °C and preferably at 1.5 °C.</small></td></tr><tr><td>the Doha Agreement between the United States and the Taliban signed</td><td><b>2020</b><br><small>Signed on 29 February 2020, it set the terms for the withdrawal of US troops from Afghanistan.</small></td></tr><tr><td>the Bretton Woods Conference</td><td><b>Setting up the IMF and the World Bank</b><br><small>The 1944 conference also fixed currencies to the US dollar, which was tied to gold until 1971.</small></td></tr><tr><td>the Maastricht Treaty</td><td><b>Creating the European Union</b><br><small>Signed in the Netherlands in 1992, it took effect in 1993.</small></td></tr><tr><td>the Montreal Protocol</td><td><b>Phasing out substances that damage the ozone layer</b><br><small>Because of it, the ozone hole over Antarctica is slowly recovering.</small></td></tr><tr><td>the Kyoto Protocol</td><td><b>Binding greenhouse-gas cuts for developed countries</b><br><small>The United States never ratified it; the Paris Agreement of 2015 followed it.</small></td></tr><tr><td>the Nuclear Non-Proliferation Treaty</td><td><b>Stopping the spread of nuclear weapons</b><br><small>It recognises five nuclear-weapon states: the US, Russia, the UK, France and China.</small></td></tr><tr><td>the Indus Waters Treaty</td><td><b>Sharing the Indus river system between Pakistan and India</b><br><small>India got the eastern rivers (Ravi, Beas and Sutlej); in April 2025 India said it was holding the treaty “in abeyance”, which Pakistan rejects.</small></td></tr><tr><td>the Tashkent Declaration</td><td><b>Restoring peace between Pakistan and India after the 1965 war</b><br><small>Shastri died in Tashkent the day after signing it.</small></td></tr><tr><td>the Simla Agreement</td><td><b>Settling Pakistan–India relations after the 1971 war</b><br><small>It provided for the return of territory and for settling disputes between the two countries bilaterally.</small></td></tr><tr><td>the Oslo Accords</td><td><b>A framework for Israeli–Palestinian peace</b><br><small>They were negotiated secretly in Norway and signed at the White House in 1993.</small></td></tr><tr><td>the Dayton Agreement</td><td><b>Ending the war in Bosnia and Herzegovina</b><br><small>It divided Bosnia into two entities, the Federation and the Republika Srpska.</small></td></tr><tr><td>the Good Friday Agreement</td><td><b>Bringing peace to Northern Ireland</b><br><small>It was approved by referendums in both parts of Ireland in May 1998.</small></td></tr><tr><td>the Peace of Westphalia</td><td><b>Ending the Thirty Years’ War</b><br><small>The treaties were signed at Osnabrück and Münster in Germany in 1648.</small></td></tr><tr><td>the Liaquat–Nehru Pact</td><td><b>Protecting minorities in Pakistan and India</b><br><small>It followed communal violence in East and West Bengal in 1950.</small></td></tr><tr><td>the Beijing Declaration and Platform for Action (1995)</td><td><b>Women’s rights and gender equality</b><br><small>It was adopted at the UN Fourth World Conference on Women in Beijing.</small></td></tr><tr><td>the Doha Agreement of 2020</td><td><b>US troop withdrawal from Afghanistan in return for Taliban guarantees</b><br><small>The last US troops left Kabul on 30 August 2021.</small></td></tr><tr><td>the Treaty of Lausanne</td><td><b>Recognising the borders of modern Turkey</b><br><small>It replaced the harsher Treaty of Sèvres of 1920.</small></td></tr></tbody></table></div>"
 }
 ],
 "Geography": [
@@ -6801,6 +7336,2073 @@
 ],
 "notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
 "notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Ceylon</td><td><b>Sri Lanka</b></td></tr><tr><td>Burma</td><td><b>Myanmar</b></td></tr><tr><td>Siam</td><td><b>Thailand</b></td></tr><tr><td>Persia</td><td><b>Iran</b></td></tr><tr><td>Gold Coast</td><td><b>Ghana</b></td></tr><tr><td>Abyssinia</td><td><b>Ethiopia</b></td></tr><tr><td>Dahomey</td><td><b>Benin</b></td></tr><tr><td>Upper Volta</td><td><b>Burkina Faso</b></td></tr><tr><td>Zaire</td><td><b>Democratic Republic of the Congo</b></td></tr><tr><td>Kampuchea</td><td><b>Cambodia</b></td></tr><tr><td>East Pakistan</td><td><b>Bangladesh</b></td></tr><tr><td>Swaziland</td><td><b>Eswatini</b></td></tr><tr><td>Bechuanaland</td><td><b>Botswana</b></td></tr><tr><td>Basutoland</td><td><b>Lesotho</b></td></tr><tr><td>Nyasaland</td><td><b>Malawi</b></td></tr><tr><td>Northern Rhodesia</td><td><b>Zambia</b></td></tr><tr><td>Dutch East Indies</td><td><b>Indonesia</b></td></tr><tr><td>Bombay</td><td><b>Mumbai</b></td></tr><tr><td>Madras</td><td><b>Chennai</b></td></tr><tr><td>Calcutta</td><td><b>Kolkata</b></td></tr><tr><td>Peking</td><td><b>Beijing</b></td></tr><tr><td>Constantinople</td><td><b>Istanbul</b></td></tr><tr><td>Leningrad</td><td><b>Saint Petersburg</b></td></tr><tr><td>Saigon</td><td><b>Ho Chi Minh City</b></td></tr><tr><td>Batavia</td><td><b>Jakarta</b></td></tr><tr><td>Rangoon</td><td><b>Yangon</b></td></tr><tr><td>Edo</td><td><b>Tokyo</b></td></tr><tr><td>New Amsterdam</td><td><b>New York</b></td></tr><tr><td>Lyallpur</td><td><b>Faisalabad</b></td></tr><tr><td>Montgomery</td><td><b>Sahiwal</b></td></tr><tr><td>Campbellpur</td><td><b>Attock</b></td></tr><tr><td>Fort Sandeman</td><td><b>Zhob</b></td></tr><tr><td>Kashmir</td><td><b>Pakistan and India</b></td></tr><tr><td>the Siachen Glacier</td><td><b>Pakistan and India</b></td></tr><tr><td>Sir Creek</td><td><b>Pakistan and India</b></td></tr><tr><td>Aksai Chin</td><td><b>India and China</b></td></tr><tr><td>the Senkaku (Diaoyu) Islands</td><td><b>Japan and China</b></td></tr><tr><td>the Kuril Islands</td><td><b>Russia and Japan</b></td></tr><tr><td>the Falkland Islands</td><td><b>United Kingdom and Argentina</b></td></tr><tr><td>Gibraltar</td><td><b>United Kingdom and Spain</b></td></tr><tr><td>the Paracel Islands</td><td><b>China and Vietnam</b></td></tr><tr><td>Essequibo</td><td><b>Venezuela and Guyana</b></td></tr><tr><td>Abyei</td><td><b>Sudan and South Sudan</b></td></tr><tr><td>the Shatt al-Arab waterway</td><td><b>Iran and Iraq</b></td></tr><tr><td>Durand Line</td><td><b>Pakistan and Afghanistan</b></td></tr><tr><td>Radcliffe Line</td><td><b>Pakistan and India</b></td></tr><tr><td>McMahon Line</td><td><b>India and China</b></td></tr><tr><td>38th parallel</td><td><b>North Korea and South Korea</b></td></tr><tr><td>Which territory, captured from Syria in 1967, is occupied by Israel?</td><td><b>The Golan Heights</b></td></tr><tr><td>Which Indian state does China claim as &quot;South Tibet&quot;?</td><td><b>Arunachal Pradesh</b></td></tr><tr><td>Besides China, which countries claim parts of the Spratly Islands?</td><td><b>Vietnam, the Philippines and Malaysia</b></td></tr><tr><td>Which peninsula did Russia annex from Ukraine in 2014?</td><td><b>Crimea</b></td></tr><tr><td>Western Sahara is disputed between Morocco and which movement?</td><td><b>The Polisario Front</b></td></tr><tr><td>The Farakka Barrage dispute is between which two countries?</td><td><b>India and Bangladesh</b></td></tr></tbody></table></div>"
+},
+{
+"name": "World Regions, Famous Cities, Landmarks and Airlines",
+"qs": [
+{
+"q": "In which country is the Leaning Tower of Pisa?",
+"o": [
+"Italy",
+"Jordan",
+"Myanmar",
+"Canada"
+],
+"a": 0,
+"ex": "The bell tower of Pisa Cathedral in Tuscany began to lean during building in the 12th century because of soft ground."
+},
+{
+"q": "In which country is Petra?",
+"o": [
+"Canada",
+"Greece",
+"United States",
+"Jordan"
+],
+"a": 3,
+"ex": "Petra, the rock-cut city of the Nabataeans in southern Jordan, is called the “Rose City” for the colour of its stone."
+},
+{
+"q": "In which country is the Sydney Opera House?",
+"o": [
+"Australia",
+"Turkey",
+"Malaysia",
+"China"
+],
+"a": 0,
+"ex": "Designed by the Danish architect Jørn Utzon, it opened on Sydney Harbour in 1973."
+},
+{
+"q": "In which country is the Golden Gate Bridge?",
+"o": [
+"United States",
+"Australia",
+"Turkey",
+"Myanmar"
+],
+"a": 0,
+"ex": "The suspension bridge spans the Golden Gate strait at San Francisco and opened in 1937."
+},
+{
+"q": "In which country is the Parthenon?",
+"o": [
+"Jordan",
+"Greece",
+"Malaysia",
+"Italy"
+],
+"a": 1,
+"ex": "The Parthenon, a temple to the goddess Athena on the Acropolis of Athens, was built in the 5th century BC."
+},
+{
+"q": "In which country is the Hagia Sophia?",
+"o": [
+"Turkey",
+"Iran",
+"Australia",
+"Myanmar"
+],
+"a": 0,
+"ex": "Built in Constantinople (Istanbul) in 537 as a cathedral, it became a mosque after the Ottoman conquest of 1453."
+},
+{
+"q": "In which country is the Petronas Twin Towers?",
+"o": [
+"Turkey",
+"Greece",
+"Malaysia",
+"Canada"
+],
+"a": 2,
+"ex": "The twin towers in Kuala Lumpur were the world’s tallest buildings from 1998 to 2004."
+},
+{
+"q": "In which country is Persepolis?",
+"o": [
+"Myanmar",
+"Italy",
+"United States",
+"Iran"
+],
+"a": 3,
+"ex": "Persepolis near Shiraz was a ceremonial capital of the Achaemenid Persian Empire, begun by Darius I in about 518 BC."
+},
+{
+"q": "In which country is the Potala Palace?",
+"o": [
+"United States",
+"China",
+"Greece",
+"Iran"
+],
+"a": 1,
+"ex": "The Potala Palace in Lhasa, Tibet, was the winter residence of the Dalai Lamas."
+},
+{
+"q": "In which country is the Shwedagon Pagoda?",
+"o": [
+"United States",
+"Canada",
+"Myanmar",
+"Italy"
+],
+"a": 2,
+"ex": "The gilded Shwedagon Pagoda in Yangon is the most sacred Buddhist site in Myanmar."
+},
+{
+"q": "In which country is the CN Tower?",
+"o": [
+"Jordan",
+"United States",
+"Canada",
+"Australia"
+],
+"a": 2,
+"ex": "The CN Tower in Toronto, about 553 metres tall, opened in 1976."
+},
+{
+"q": "In which country is the city of Haifa?",
+"o": [
+"Kazakhstan",
+"Egypt",
+"Israel",
+"Netherlands"
+],
+"a": 2,
+"ex": "Haifa is a Mediterranean port in northern Israel on the slopes of Mount Carmel."
+},
+{
+"q": "In which country is the city of Benghazi?",
+"o": [
+"Libya",
+"Morocco",
+"Egypt",
+"Israel"
+],
+"a": 0,
+"ex": "Benghazi is Libya’s second city, on the Mediterranean coast of Cyrenaica in the east."
+},
+{
+"q": "In which country is the city of Waterloo?",
+"o": [
+"Libya",
+"Israel",
+"Bangladesh",
+"Belgium"
+],
+"a": 3,
+"ex": "Waterloo, south of Brussels, gave its name to the battle of 1815 in which Napoleon was finally defeated."
+},
+{
+"q": "In which country is the city of Herat?",
+"o": [
+"Iran",
+"Afghanistan",
+"Sri Lanka",
+"Bangladesh"
+],
+"a": 1,
+"ex": "Herat in western Afghanistan was a Timurid capital and lies close to the Iranian border."
+},
+{
+"q": "In which country is the city of Mosul?",
+"o": [
+"Netherlands",
+"Iraq",
+"Sri Lanka",
+"Afghanistan"
+],
+"a": 1,
+"ex": "Mosul on the Tigris in northern Iraq stands opposite the ruins of ancient Nineveh."
+},
+{
+"q": "In which country is the city of Aleppo?",
+"o": [
+"Kazakhstan",
+"Syria",
+"Uzbekistan",
+"Egypt"
+],
+"a": 1,
+"ex": "Aleppo in northern Syria is one of the oldest continuously inhabited cities in the world."
+},
+{
+"q": "In which country is the city of Mashhad?",
+"o": [
+"Syria",
+"Afghanistan",
+"Iran",
+"Egypt"
+],
+"a": 2,
+"ex": "Mashhad in north-eastern Iran is home to the shrine of Imam Reza, the eighth Shia imam."
+},
+{
+"q": "In which country is the city of Izmir?",
+"o": [
+"Kenya",
+"Turkey",
+"Netherlands",
+"United States"
+],
+"a": 1,
+"ex": "Izmir, formerly Smyrna, is Turkey’s third-largest city, on the Aegean coast."
+},
+{
+"q": "In which country is the city of Casablanca?",
+"o": [
+"Morocco",
+"Syria",
+"Israel",
+"Uzbekistan"
+],
+"a": 0,
+"ex": "Casablanca is Morocco’s largest city and main port, on the Atlantic coast; the capital is Rabat."
+},
+{
+"q": "In which country is the city of Alexandria?",
+"o": [
+"Egypt",
+"Kenya",
+"Belgium",
+"Israel"
+],
+"a": 0,
+"ex": "Alexandria on the Mediterranean was founded by Alexander the Great in 331 BC and was famous for its ancient library and lighthouse."
+},
+{
+"q": "In which country is the city of Chittagong?",
+"o": [
+"Bangladesh",
+"United States",
+"Belgium",
+"Netherlands"
+],
+"a": 0,
+"ex": "Chittagong (Chattogram) on the Bay of Bengal is Bangladesh’s main seaport."
+},
+{
+"q": "In which country is the city of Kandy?",
+"o": [
+"Morocco",
+"Afghanistan",
+"Israel",
+"Sri Lanka"
+],
+"a": 3,
+"ex": "Kandy in the central hills was the last royal capital of Sri Lanka and houses the Temple of the Tooth."
+},
+{
+"q": "In which country is the city of Busan?",
+"o": [
+"Bangladesh",
+"South Korea",
+"Libya",
+"Israel"
+],
+"a": 1,
+"ex": "Busan is South Korea’s second-largest city and its largest port."
+},
+{
+"q": "In which country is the city of Rotterdam?",
+"o": [
+"Iraq",
+"Afghanistan",
+"Libya",
+"Netherlands"
+],
+"a": 3,
+"ex": "Rotterdam is the largest seaport in Europe, on the Rhine–Meuse delta."
+},
+{
+"q": "In which country is the city of Mombasa?",
+"o": [
+"Uzbekistan",
+"Kenya",
+"South Korea",
+"Sri Lanka"
+],
+"a": 1,
+"ex": "Mombasa is Kenya’s main port on the Indian Ocean."
+},
+{
+"q": "In which country is the city of Samarkand?",
+"o": [
+"Uzbekistan",
+"Morocco",
+"United States",
+"Belgium"
+],
+"a": 0,
+"ex": "Samarkand was Timur’s capital on the Silk Road; its Registan square is lined with three madrasas."
+},
+{
+"q": "In which country is the city of Almaty?",
+"o": [
+"Libya",
+"Bangladesh",
+"Kazakhstan",
+"Afghanistan"
+],
+"a": 2,
+"ex": "Almaty was Kazakhstan’s capital until 1997, when the capital moved to Astana."
+},
+{
+"q": "In which country is the city of Seattle?",
+"o": [
+"Turkey",
+"Egypt",
+"Iraq",
+"United States"
+],
+"a": 3,
+"ex": "Seattle is a Pacific port city in Washington State, in the north-west of the United States."
+},
+{
+"q": "Which regional group of countries does Somalia belong to?",
+"o": [
+"Sahel",
+"Scandinavia",
+"Horn of Africa",
+"Central Asian republics"
+],
+"a": 2,
+"ex": "The Horn of Africa is the peninsula of north-east Africa made up of Somalia, Ethiopia, Eritrea and Djibouti."
+},
+{
+"q": "Which country is part of the Horn of Africa?",
+"o": [
+"Serbia",
+"Somalia",
+"Estonia",
+"Morocco"
+],
+"a": 1,
+"ex": "The Horn of Africa is the peninsula of north-east Africa made up of Somalia, Ethiopia, Eritrea and Djibouti."
+},
+{
+"q": "Which regional group of countries does Estonia belong to?",
+"o": [
+"Benelux",
+"Baltic states",
+"Sahel",
+"Central Asian republics"
+],
+"a": 1,
+"ex": "Estonia, Latvia and Lithuania on the Baltic Sea are the Baltic states; they regained independence from the Soviet Union in 1991."
+},
+{
+"q": "Which country is part of the Baltic states?",
+"o": [
+"Estonia",
+"Norway",
+"Syria",
+"Morocco"
+],
+"a": 0,
+"ex": "Estonia, Latvia and Lithuania on the Baltic Sea are the Baltic states; they regained independence from the Soviet Union in 1991."
+},
+{
+"q": "Which regional group of countries does Syria belong to?",
+"o": [
+"Indochina",
+"Baltic states",
+"Scandinavia",
+"Levant"
+],
+"a": 3,
+"ex": "The Levant is the eastern Mediterranean region of Syria, Lebanon, Jordan, Palestine and Israel."
+},
+{
+"q": "Which country is part of the Levant?",
+"o": [
+"Syria",
+"Morocco",
+"Estonia",
+"Azerbaijan"
+],
+"a": 0,
+"ex": "The Levant is the eastern Mediterranean region of Syria, Lebanon, Jordan, Palestine and Israel."
+},
+{
+"q": "Which regional group of countries does Morocco belong to?",
+"o": [
+"Baltic states",
+"Sahel",
+"Scandinavia",
+"Maghreb"
+],
+"a": 3,
+"ex": "The Maghreb (“the west” in Arabic) is north-west Africa: Morocco, Algeria, Tunisia, Libya and Mauritania."
+},
+{
+"q": "Which country is part of the Maghreb?",
+"o": [
+"Mali",
+"Laos",
+"Morocco",
+"Syria"
+],
+"a": 2,
+"ex": "The Maghreb (“the west” in Arabic) is north-west Africa: Morocco, Algeria, Tunisia, Libya and Mauritania."
+},
+{
+"q": "Which regional group of countries does Luxembourg belong to?",
+"o": [
+"Levant",
+"Baltic states",
+"Central Asian republics",
+"Benelux"
+],
+"a": 3,
+"ex": "Benelux is the union of Belgium, the Netherlands and Luxembourg, formed after the Second World War."
+},
+{
+"q": "Which country is part of the Benelux?",
+"o": [
+"Syria",
+"Laos",
+"Morocco",
+"Luxembourg"
+],
+"a": 3,
+"ex": "Benelux is the union of Belgium, the Netherlands and Luxembourg, formed after the Second World War."
+},
+{
+"q": "Which regional group of countries does Norway belong to?",
+"o": [
+"Scandinavia",
+"Benelux",
+"Maghreb",
+"Central Asian republics"
+],
+"a": 0,
+"ex": "In the strict sense Scandinavia is Norway, Sweden and Denmark."
+},
+{
+"q": "Which country is part of the Scandinavia?",
+"o": [
+"Norway",
+"Mali",
+"Somalia",
+"Serbia"
+],
+"a": 0,
+"ex": "In the strict sense Scandinavia is Norway, Sweden and Denmark."
+},
+{
+"q": "Which regional group of countries does Serbia belong to?",
+"o": [
+"Benelux",
+"Balkans",
+"Maghreb",
+"Horn of Africa"
+],
+"a": 1,
+"ex": "The Balkans are the peninsula of south-eastern Europe, including Serbia, Bosnia, Albania, North Macedonia, Bulgaria and Greece."
+},
+{
+"q": "Which country is part of the Balkans?",
+"o": [
+"Somalia",
+"Serbia",
+"Syria",
+"Mali"
+],
+"a": 1,
+"ex": "The Balkans are the peninsula of south-eastern Europe, including Serbia, Bosnia, Albania, North Macedonia, Bulgaria and Greece."
+},
+{
+"q": "Which regional group of countries does Azerbaijan belong to?",
+"o": [
+"Maghreb",
+"Central Asian republics",
+"Caucasus",
+"Scandinavia"
+],
+"a": 2,
+"ex": "The Caucasus lies between the Black and Caspian Seas; Georgia, Armenia and Azerbaijan are its three independent states."
+},
+{
+"q": "Which country is part of the Caucasus?",
+"o": [
+"Serbia",
+"Azerbaijan",
+"Norway",
+"Syria"
+],
+"a": 1,
+"ex": "The Caucasus lies between the Black and Caspian Seas; Georgia, Armenia and Azerbaijan are its three independent states."
+},
+{
+"q": "Which regional group of countries does Mali belong to?",
+"o": [
+"Indochina",
+"Scandinavia",
+"Sahel",
+"Horn of Africa"
+],
+"a": 2,
+"ex": "The Sahel is the semi-arid belt south of the Sahara, from Senegal and Mali to Chad and Sudan."
+},
+{
+"q": "Which country is part of the Sahel?",
+"o": [
+"Laos",
+"Estonia",
+"Norway",
+"Mali"
+],
+"a": 3,
+"ex": "The Sahel is the semi-arid belt south of the Sahara, from Senegal and Mali to Chad and Sudan."
+},
+{
+"q": "Which regional group of countries does Laos belong to?",
+"o": [
+"Indochina",
+"Benelux",
+"Levant",
+"Baltic states"
+],
+"a": 0,
+"ex": "Indochina is the mainland South-East Asian region of Vietnam, Laos and Cambodia."
+},
+{
+"q": "Which country is part of the Indochina?",
+"o": [
+"Serbia",
+"Mali",
+"Estonia",
+"Laos"
+],
+"a": 3,
+"ex": "Indochina is the mainland South-East Asian region of Vietnam, Laos and Cambodia."
+},
+{
+"q": "Which regional group of countries does Turkmenistan belong to?",
+"o": [
+"Horn of Africa",
+"Scandinavia",
+"Maghreb",
+"Central Asian republics"
+],
+"a": 3,
+"ex": "Central Asia’s five former Soviet republics are Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan."
+},
+{
+"q": "Which country is part of the Central Asian republics?",
+"o": [
+"Luxembourg",
+"Estonia",
+"Serbia",
+"Turkmenistan"
+],
+"a": 3,
+"ex": "Central Asia’s five former Soviet republics are Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan."
+},
+{
+"q": "Biman is the national airline of which country?",
+"o": [
+"Bangladesh",
+"Ireland",
+"South Korea",
+"Saudi Arabia"
+],
+"a": 0,
+"ex": "Biman Bangladesh Airlines, founded in 1972, is the flag carrier of Bangladesh; “biman” means aircraft in Bengali."
+},
+{
+"q": "What is the national airline of Bangladesh?",
+"o": [
+"Garuda",
+"El Al",
+"Lufthansa",
+"Biman"
+],
+"a": 3,
+"ex": "Biman Bangladesh Airlines, founded in 1972, is the flag carrier of Bangladesh; “biman” means aircraft in Bengali."
+},
+{
+"q": "Aeroflot is the national airline of which country?",
+"o": [
+"Spain",
+"Colombia",
+"Indonesia",
+"Russia"
+],
+"a": 3,
+"ex": "Aeroflot, founded in 1923, was the Soviet airline and is still Russia’s flag carrier."
+},
+{
+"q": "What is the national airline of Russia?",
+"o": [
+"Lufthansa",
+"Korean Air",
+"Ariana",
+"Aeroflot"
+],
+"a": 3,
+"ex": "Aeroflot, founded in 1923, was the Soviet airline and is still Russia’s flag carrier."
+},
+{
+"q": "Lufthansa is the national airline of which country?",
+"o": [
+"Ireland",
+"Afghanistan",
+"Israel",
+"Germany"
+],
+"a": 3,
+"ex": "Lufthansa, with its main hub at Frankfurt, is Germany’s flag carrier."
+},
+{
+"q": "What is the national airline of Germany?",
+"o": [
+"Lufthansa",
+"Korean Air",
+"Iberia",
+"KLM"
+],
+"a": 0,
+"ex": "Lufthansa, with its main hub at Frankfurt, is Germany’s flag carrier."
+},
+{
+"q": "KLM is the national airline of which country?",
+"o": [
+"Israel",
+"South Korea",
+"Netherlands",
+"Colombia"
+],
+"a": 2,
+"ex": "KLM Royal Dutch Airlines, founded in 1919, is the oldest airline still flying under its original name."
+},
+{
+"q": "What is the national airline of Netherlands?",
+"o": [
+"KLM",
+"Iberia",
+"Biman",
+"Qantas"
+],
+"a": 0,
+"ex": "KLM Royal Dutch Airlines, founded in 1919, is the oldest airline still flying under its original name."
+},
+{
+"q": "Qantas is the national airline of which country?",
+"o": [
+"Afghanistan",
+"Spain",
+"Australia",
+"Indonesia"
+],
+"a": 2,
+"ex": "Qantas (Queensland and Northern Territory Aerial Services) was founded in 1920 and is Australia’s flag carrier."
+},
+{
+"q": "What is the national airline of Australia?",
+"o": [
+"Avianca",
+"Korean Air",
+"Qantas",
+"Aeroflot"
+],
+"a": 2,
+"ex": "Qantas (Queensland and Northern Territory Aerial Services) was founded in 1920 and is Australia’s flag carrier."
+},
+{
+"q": "Garuda is the national airline of which country?",
+"o": [
+"Netherlands",
+"Indonesia",
+"Russia",
+"Australia"
+],
+"a": 1,
+"ex": "Garuda Indonesia is named after the mythical bird Garuda, which is also Indonesia’s national emblem."
+},
+{
+"q": "What is the national airline of Indonesia?",
+"o": [
+"Lufthansa",
+"Avianca",
+"Iberia",
+"Garuda"
+],
+"a": 3,
+"ex": "Garuda Indonesia is named after the mythical bird Garuda, which is also Indonesia’s national emblem."
+},
+{
+"q": "Saudia is the national airline of which country?",
+"o": [
+"Afghanistan",
+"Saudi Arabia",
+"Bangladesh",
+"Germany"
+],
+"a": 1,
+"ex": "Saudia, based in Jeddah, is the national airline of Saudi Arabia."
+},
+{
+"q": "What is the national airline of Saudi Arabia?",
+"o": [
+"Aeroflot",
+"Korean Air",
+"El Al",
+"Saudia"
+],
+"a": 3,
+"ex": "Saudia, based in Jeddah, is the national airline of Saudi Arabia."
+},
+{
+"q": "El Al is the national airline of which country?",
+"o": [
+"Afghanistan",
+"Indonesia",
+"Israel",
+"Colombia"
+],
+"a": 2,
+"ex": "El Al (“to the skies” in Hebrew) is Israel’s flag carrier, founded in 1948."
+},
+{
+"q": "What is the national airline of Israel?",
+"o": [
+"Aer Lingus",
+"Iberia",
+"Korean Air",
+"El Al"
+],
+"a": 3,
+"ex": "El Al (“to the skies” in Hebrew) is Israel’s flag carrier, founded in 1948."
+},
+{
+"q": "Ariana is the national airline of which country?",
+"o": [
+"Ireland",
+"Afghanistan",
+"Bangladesh",
+"Spain"
+],
+"a": 1,
+"ex": "Ariana Afghan Airlines, founded in 1955, is Afghanistan’s national airline."
+},
+{
+"q": "What is the national airline of Afghanistan?",
+"o": [
+"El Al",
+"Ariana",
+"Avianca",
+"Biman"
+],
+"a": 1,
+"ex": "Ariana Afghan Airlines, founded in 1955, is Afghanistan’s national airline."
+},
+{
+"q": "Iberia is the national airline of which country?",
+"o": [
+"Bangladesh",
+"Australia",
+"Netherlands",
+"Spain"
+],
+"a": 3,
+"ex": "Iberia, based in Madrid, is the flag carrier of Spain."
+},
+{
+"q": "What is the national airline of Spain?",
+"o": [
+"Ariana",
+"Aeroflot",
+"Avianca",
+"Iberia"
+],
+"a": 3,
+"ex": "Iberia, based in Madrid, is the flag carrier of Spain."
+},
+{
+"q": "Aer Lingus is the national airline of which country?",
+"o": [
+"Saudi Arabia",
+"Ireland",
+"Germany",
+"Spain"
+],
+"a": 1,
+"ex": "Aer Lingus, founded in 1936, is the flag carrier of Ireland."
+},
+{
+"q": "What is the national airline of Ireland?",
+"o": [
+"Biman",
+"Korean Air",
+"Aeroflot",
+"Aer Lingus"
+],
+"a": 3,
+"ex": "Aer Lingus, founded in 1936, is the flag carrier of Ireland."
+},
+{
+"q": "Korean Air is the national airline of which country?",
+"o": [
+"South Korea",
+"Spain",
+"Bangladesh",
+"Germany"
+],
+"a": 0,
+"ex": "Korean Air is South Korea’s flag carrier; Asiana is the country’s other major airline."
+},
+{
+"q": "What is the national airline of South Korea?",
+"o": [
+"Avianca",
+"Aeroflot",
+"Korean Air",
+"Iberia"
+],
+"a": 2,
+"ex": "Korean Air is South Korea’s flag carrier; Asiana is the country’s other major airline."
+},
+{
+"q": "Avianca is the national airline of which country?",
+"o": [
+"Germany",
+"Spain",
+"South Korea",
+"Colombia"
+],
+"a": 3,
+"ex": "Avianca, founded in 1919, is Colombia’s flag carrier and one of the oldest airlines in the Americas."
+},
+{
+"q": "What is the national airline of Colombia?",
+"o": [
+"Iberia",
+"Biman",
+"Avianca",
+"Aeroflot"
+],
+"a": 2,
+"ex": "Avianca, founded in 1919, is Colombia’s flag carrier and one of the oldest airlines in the Americas."
+},
+{
+"q": "Mindanao is a large island of which country?",
+"o": [
+"Malaysia",
+"Indonesia",
+"Japan",
+"Philippines"
+],
+"a": 3,
+"ex": "Mindanao is the second-largest island of the Philippines, after Luzon."
+},
+{
+"q": "Diego Garcia, the site of a US–UK military base, lies in which ocean?",
+"o": [
+"Atlantic Ocean",
+"Arctic Ocean",
+"Pacific Ocean",
+"Indian Ocean"
+],
+"a": 3,
+"ex": "Diego Garcia is in the Chagos Archipelago, south of the Maldives."
+},
+{
+"q": "Which country did the Dutch navigator Abel Tasman reach in 1642, the first known European to do so?",
+"o": [
+"Japan",
+"Sri Lanka",
+"New Zealand",
+"Madagascar"
+],
+"a": 2,
+"ex": "On the same voyage Tasman sighted Tasmania, which is named after him; the Tasman Sea lies between Australia and New Zealand."
+},
+{
+"q": "Which European country has a large part of its land below sea level, protected by dykes?",
+"o": [
+"Netherlands",
+"Denmark",
+"Belgium",
+"Poland"
+],
+"a": 0,
+"ex": "About a quarter of the Netherlands lies below sea level; dykes, dunes and pumped polders keep the sea out."
+},
+{
+"q": "Which country’s flag has a red maple leaf?",
+"o": [
+"Japan",
+"Canada",
+"Switzerland",
+"Lebanon"
+],
+"a": 1,
+"ex": "Canada adopted the maple-leaf flag in 1965; Lebanon’s flag has a green cedar tree."
+},
+{
+"q": "Which became the 50th state of the United States in 1959?",
+"o": [
+"Texas",
+"Puerto Rico",
+"Hawaii",
+"Alaska"
+],
+"a": 2,
+"ex": "Alaska became the 49th state earlier in 1959; Puerto Rico is a US territory, not a state."
+},
+{
+"q": "In which island group is the Cellular Jail, where the British held Indian freedom fighters?",
+"o": [
+"Chagos Islands",
+"Andaman Islands",
+"Maldives",
+"Lakshadweep"
+],
+"a": 1,
+"ex": "The jail at Port Blair was built between 1896 and 1906; prisoners sent there were said to be sent to “Kala Pani”."
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>the Leaning Tower of Pisa</td><td><b>Italy</b><br><small>The bell tower of Pisa Cathedral in Tuscany began to lean during building in the 12th century because of soft ground.</small></td></tr><tr><td>Petra</td><td><b>Jordan</b><br><small>Petra, the rock-cut city of the Nabataeans in southern Jordan, is called the “Rose City” for the colour of its stone.</small></td></tr><tr><td>the Sydney Opera House</td><td><b>Australia</b><br><small>Designed by the Danish architect Jørn Utzon, it opened on Sydney Harbour in 1973.</small></td></tr><tr><td>the Golden Gate Bridge</td><td><b>United States</b><br><small>The suspension bridge spans the Golden Gate strait at San Francisco and opened in 1937.</small></td></tr><tr><td>the Parthenon</td><td><b>Greece</b><br><small>The Parthenon, a temple to the goddess Athena on the Acropolis of Athens, was built in the 5th century BC.</small></td></tr><tr><td>the Hagia Sophia</td><td><b>Turkey</b><br><small>Built in Constantinople (Istanbul) in 537 as a cathedral, it became a mosque after the Ottoman conquest of 1453.</small></td></tr><tr><td>the Petronas Twin Towers</td><td><b>Malaysia</b><br><small>The twin towers in Kuala Lumpur were the world’s tallest buildings from 1998 to 2004.</small></td></tr><tr><td>Persepolis</td><td><b>Iran</b><br><small>Persepolis near Shiraz was a ceremonial capital of the Achaemenid Persian Empire, begun by Darius I in about 518 BC.</small></td></tr><tr><td>the Potala Palace</td><td><b>China</b><br><small>The Potala Palace in Lhasa, Tibet, was the winter residence of the Dalai Lamas.</small></td></tr><tr><td>the Shwedagon Pagoda</td><td><b>Myanmar</b><br><small>The gilded Shwedagon Pagoda in Yangon is the most sacred Buddhist site in Myanmar.</small></td></tr><tr><td>the CN Tower</td><td><b>Canada</b><br><small>The CN Tower in Toronto, about 553 metres tall, opened in 1976.</small></td></tr><tr><td>Haifa</td><td><b>Israel</b><br><small>Haifa is a Mediterranean port in northern Israel on the slopes of Mount Carmel.</small></td></tr><tr><td>Benghazi</td><td><b>Libya</b><br><small>Benghazi is Libya’s second city, on the Mediterranean coast of Cyrenaica in the east.</small></td></tr><tr><td>Waterloo</td><td><b>Belgium</b><br><small>Waterloo, south of Brussels, gave its name to the battle of 1815 in which Napoleon was finally defeated.</small></td></tr><tr><td>Herat</td><td><b>Afghanistan</b><br><small>Herat in western Afghanistan was a Timurid capital and lies close to the Iranian border.</small></td></tr><tr><td>Mosul</td><td><b>Iraq</b><br><small>Mosul on the Tigris in northern Iraq stands opposite the ruins of ancient Nineveh.</small></td></tr><tr><td>Aleppo</td><td><b>Syria</b><br><small>Aleppo in northern Syria is one of the oldest continuously inhabited cities in the world.</small></td></tr><tr><td>Mashhad</td><td><b>Iran</b><br><small>Mashhad in north-eastern Iran is home to the shrine of Imam Reza, the eighth Shia imam.</small></td></tr><tr><td>Izmir</td><td><b>Turkey</b><br><small>Izmir, formerly Smyrna, is Turkey’s third-largest city, on the Aegean coast.</small></td></tr><tr><td>Casablanca</td><td><b>Morocco</b><br><small>Casablanca is Morocco’s largest city and main port, on the Atlantic coast; the capital is Rabat.</small></td></tr><tr><td>Alexandria</td><td><b>Egypt</b><br><small>Alexandria on the Mediterranean was founded by Alexander the Great in 331 BC and was famous for its ancient library and lighthouse.</small></td></tr><tr><td>Chittagong</td><td><b>Bangladesh</b><br><small>Chittagong (Chattogram) on the Bay of Bengal is Bangladesh’s main seaport.</small></td></tr><tr><td>Kandy</td><td><b>Sri Lanka</b><br><small>Kandy in the central hills was the last royal capital of Sri Lanka and houses the Temple of the Tooth.</small></td></tr><tr><td>Busan</td><td><b>South Korea</b><br><small>Busan is South Korea’s second-largest city and its largest port.</small></td></tr><tr><td>Rotterdam</td><td><b>Netherlands</b><br><small>Rotterdam is the largest seaport in Europe, on the Rhine–Meuse delta.</small></td></tr><tr><td>Mombasa</td><td><b>Kenya</b><br><small>Mombasa is Kenya’s main port on the Indian Ocean.</small></td></tr><tr><td>Samarkand</td><td><b>Uzbekistan</b><br><small>Samarkand was Timur’s capital on the Silk Road; its Registan square is lined with three madrasas.</small></td></tr><tr><td>Almaty</td><td><b>Kazakhstan</b><br><small>Almaty was Kazakhstan’s capital until 1997, when the capital moved to Astana.</small></td></tr><tr><td>Seattle</td><td><b>United States</b><br><small>Seattle is a Pacific port city in Washington State, in the north-west of the United States.</small></td></tr><tr><td>Somalia</td><td><b>Horn of Africa</b><br><small>The Horn of Africa is the peninsula of north-east Africa made up of Somalia, Ethiopia, Eritrea and Djibouti.</small></td></tr><tr><td>Estonia</td><td><b>Baltic states</b><br><small>Estonia, Latvia and Lithuania on the Baltic Sea are the Baltic states; they regained independence from the Soviet Union in 1991.</small></td></tr><tr><td>Syria</td><td><b>Levant</b><br><small>The Levant is the eastern Mediterranean region of Syria, Lebanon, Jordan, Palestine and Israel.</small></td></tr><tr><td>Morocco</td><td><b>Maghreb</b><br><small>The Maghreb (“the west” in Arabic) is north-west Africa: Morocco, Algeria, Tunisia, Libya and Mauritania.</small></td></tr><tr><td>Luxembourg</td><td><b>Benelux</b><br><small>Benelux is the union of Belgium, the Netherlands and Luxembourg, formed after the Second World War.</small></td></tr><tr><td>Norway</td><td><b>Scandinavia</b><br><small>In the strict sense Scandinavia is Norway, Sweden and Denmark.</small></td></tr><tr><td>Serbia</td><td><b>Balkans</b><br><small>The Balkans are the peninsula of south-eastern Europe, including Serbia, Bosnia, Albania, North Macedonia, Bulgaria and Greece.</small></td></tr><tr><td>Azerbaijan</td><td><b>Caucasus</b><br><small>The Caucasus lies between the Black and Caspian Seas; Georgia, Armenia and Azerbaijan are its three independent states.</small></td></tr><tr><td>Mali</td><td><b>Sahel</b><br><small>The Sahel is the semi-arid belt south of the Sahara, from Senegal and Mali to Chad and Sudan.</small></td></tr><tr><td>Laos</td><td><b>Indochina</b><br><small>Indochina is the mainland South-East Asian region of Vietnam, Laos and Cambodia.</small></td></tr><tr><td>Turkmenistan</td><td><b>Central Asian republics</b><br><small>Central Asia’s five former Soviet republics are Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan.</small></td></tr><tr><td>Biman</td><td><b>Bangladesh</b><br><small>Biman Bangladesh Airlines, founded in 1972, is the flag carrier of Bangladesh; “biman” means aircraft in Bengali.</small></td></tr><tr><td>Aeroflot</td><td><b>Russia</b><br><small>Aeroflot, founded in 1923, was the Soviet airline and is still Russia’s flag carrier.</small></td></tr><tr><td>Lufthansa</td><td><b>Germany</b><br><small>Lufthansa, with its main hub at Frankfurt, is Germany’s flag carrier.</small></td></tr><tr><td>KLM</td><td><b>Netherlands</b><br><small>KLM Royal Dutch Airlines, founded in 1919, is the oldest airline still flying under its original name.</small></td></tr><tr><td>Qantas</td><td><b>Australia</b><br><small>Qantas (Queensland and Northern Territory Aerial Services) was founded in 1920 and is Australia’s flag carrier.</small></td></tr><tr><td>Garuda</td><td><b>Indonesia</b><br><small>Garuda Indonesia is named after the mythical bird Garuda, which is also Indonesia’s national emblem.</small></td></tr><tr><td>Saudia</td><td><b>Saudi Arabia</b><br><small>Saudia, based in Jeddah, is the national airline of Saudi Arabia.</small></td></tr><tr><td>El Al</td><td><b>Israel</b><br><small>El Al (“to the skies” in Hebrew) is Israel’s flag carrier, founded in 1948.</small></td></tr><tr><td>Ariana</td><td><b>Afghanistan</b><br><small>Ariana Afghan Airlines, founded in 1955, is Afghanistan’s national airline.</small></td></tr><tr><td>Iberia</td><td><b>Spain</b><br><small>Iberia, based in Madrid, is the flag carrier of Spain.</small></td></tr><tr><td>Aer Lingus</td><td><b>Ireland</b><br><small>Aer Lingus, founded in 1936, is the flag carrier of Ireland.</small></td></tr><tr><td>Korean Air</td><td><b>South Korea</b><br><small>Korean Air is South Korea’s flag carrier; Asiana is the country’s other major airline.</small></td></tr><tr><td>Avianca</td><td><b>Colombia</b><br><small>Avianca, founded in 1919, is Colombia’s flag carrier and one of the oldest airlines in the Americas.</small></td></tr><tr><td>Mindanao is a large island of which country?</td><td><b>Philippines</b><br><small>Mindanao is the second-largest island of the Philippines, after Luzon.</small></td></tr><tr><td>Diego Garcia, the site of a US–UK military base, lies in which ocean?</td><td><b>Indian Ocean</b><br><small>Diego Garcia is in the Chagos Archipelago, south of the Maldives.</small></td></tr><tr><td>Which country did the Dutch navigator Abel Tasman reach in 1642, the first known European to do so?</td><td><b>New Zealand</b><br><small>On the same voyage Tasman sighted Tasmania, which is named after him; the Tasman Sea lies between Australia and New Zealand.</small></td></tr><tr><td>Which European country has a large part of its land below sea level, protected by dykes?</td><td><b>Netherlands</b><br><small>About a quarter of the Netherlands lies below sea level; dykes, dunes and pumped polders keep the sea out.</small></td></tr><tr><td>Which country’s flag has a red maple leaf?</td><td><b>Canada</b><br><small>Canada adopted the maple-leaf flag in 1965; Lebanon’s flag has a green cedar tree.</small></td></tr><tr><td>Which became the 50th state of the United States in 1959?</td><td><b>Hawaii</b><br><small>Alaska became the 49th state earlier in 1959; Puerto Rico is a US territory, not a state.</small></td></tr><tr><td>In which island group is the Cellular Jail, where the British held Indian freedom fighters?</td><td><b>Andaman Islands</b><br><small>The jail at Port Blair was built between 1896 and 1906; prisoners sent there were said to be sent to “Kala Pani”.</small></td></tr></tbody></table></div>"
+},
+{
+"name": "Geographical Terms and Landforms",
+"qs": [
+{
+"q": "What is meant by “archipelago” in geography?",
+"o": [
+"A group or chain of islands",
+"A line on a map joining points of equal height above sea level",
+"A wide area of high, fairly flat land",
+"A slow-moving mass of ice formed from compacted snow"
+],
+"a": 0,
+"ex": "Indonesia, with more than 17,000 islands, is the largest archipelagic state in the world."
+},
+{
+"q": "Which geographical term means: A group or chain of islands?",
+"o": [
+"Archipelago",
+"Monsoon",
+"Fjord",
+"Isobar"
+],
+"a": 0,
+"ex": "Indonesia, with more than 17,000 islands, is the largest archipelagic state in the world."
+},
+{
+"q": "What is meant by “oasis” in geography?",
+"o": [
+"A line on a map joining places of equal rainfall",
+"A slow-moving mass of ice formed from compacted snow",
+"A plain of river sediment where a river splits into channels before the sea",
+"A fertile spot in a desert with a water supply"
+],
+"a": 3,
+"ex": "Oases are fed by springs or underground water; Siwa in Egypt is a famous example."
+},
+{
+"q": "Which geographical term means: A fertile spot in a desert with a water supply?",
+"o": [
+"Ring of Fire",
+"Isohyet",
+"Oasis",
+"Contour line"
+],
+"a": 2,
+"ex": "Oases are fed by springs or underground water; Siwa in Egypt is a famous example."
+},
+{
+"q": "What is meant by “glacier” in geography?",
+"o": [
+"The time when the sun is overhead at a tropic, giving the longest or shortest day",
+"A wide area of high, fairly flat land",
+"A slow-moving mass of ice formed from compacted snow",
+"A seasonal reversal of winds that brings a rainy season"
+],
+"a": 2,
+"ex": "The Karakoram has some of the longest glaciers outside the polar regions, such as Siachen, Biafo and Baltoro."
+},
+{
+"q": "Which geographical term means: A slow-moving mass of ice formed from compacted snow?",
+"o": [
+"Ring of Fire",
+"Delta",
+"Doldrums",
+"Glacier"
+],
+"a": 3,
+"ex": "The Karakoram has some of the longest glaciers outside the polar regions, such as Siachen, Biafo and Baltoro."
+},
+{
+"q": "What is meant by “delta” in geography?",
+"o": [
+"A plain of river sediment where a river splits into channels before the sea",
+"A line on a map joining places of equal rainfall",
+"A narrow strip of land joining two larger land areas",
+"A series of huge sea waves caused by an undersea earthquake or eruption"
+],
+"a": 0,
+"ex": "The Indus Delta near Thatta and the Ganges–Brahmaputra Delta in Bengal are examples; the Greek letter Δ gave it the name."
+},
+{
+"q": "Which geographical term means: A plain of river sediment where a river splits into channels before the sea?",
+"o": [
+"Delta",
+"Tsunami",
+"Oasis",
+"Lithosphere"
+],
+"a": 0,
+"ex": "The Indus Delta near Thatta and the Ganges–Brahmaputra Delta in Bengal are examples; the Greek letter Δ gave it the name."
+},
+{
+"q": "What is meant by “estuary” in geography?",
+"o": [
+"A series of huge sea waves caused by an undersea earthquake or eruption",
+"A slow-moving mass of ice formed from compacted snow",
+"The rigid outer shell of the earth: the crust and the upper mantle",
+"The tidal mouth of a river where fresh water and sea water mix"
+],
+"a": 3,
+"ex": "The Thames in England and the Río de la Plata in South America are well-known estuaries."
+},
+{
+"q": "Which geographical term means: The tidal mouth of a river where fresh water and sea water mix?",
+"o": [
+"Glacier",
+"Isotherm",
+"Estuary",
+"Plateau"
+],
+"a": 2,
+"ex": "The Thames in England and the Río de la Plata in South America are well-known estuaries."
+},
+{
+"q": "What is meant by “fjord” in geography?",
+"o": [
+"Land surrounded by water on three sides",
+"A long, deep, narrow sea inlet between steep cliffs, cut by glaciers",
+"The rigid outer shell of the earth: the crust and the upper mantle",
+"A line on a map joining places of equal temperature"
+],
+"a": 1,
+"ex": "Norway’s coast is famous for its fjords; the Sognefjord is the longest there."
+},
+{
+"q": "Which geographical term means: A long, deep, narrow sea inlet between steep cliffs, cut by glaciers?",
+"o": [
+"Isotherm",
+"Fjord",
+"Estuary",
+"Glacier"
+],
+"a": 1,
+"ex": "Norway’s coast is famous for its fjords; the Sognefjord is the longest there."
+},
+{
+"q": "What is meant by “isthmus” in geography?",
+"o": [
+"A ring-shaped coral reef or island enclosing a lagoon",
+"The tidal mouth of a river where fresh water and sea water mix",
+"A narrow strip of land joining two larger land areas",
+"The time when day and night are nearly equal all over the world"
+],
+"a": 2,
+"ex": "The Isthmus of Panama joins North and South America; the Isthmus of Suez joins Africa and Asia."
+},
+{
+"q": "Which geographical term means: A narrow strip of land joining two larger land areas?",
+"o": [
+"Epicentre",
+"Contour line",
+"Tsunami",
+"Isthmus"
+],
+"a": 3,
+"ex": "The Isthmus of Panama joins North and South America; the Isthmus of Suez joins Africa and Asia."
+},
+{
+"q": "What is meant by “peninsula” in geography?",
+"o": [
+"The calm belt of light, changeable winds near the equator",
+"Land surrounded by water on three sides",
+"The rigid outer shell of the earth: the crust and the upper mantle",
+"A seasonal reversal of winds that brings a rainy season"
+],
+"a": 1,
+"ex": "The Arabian Peninsula is the largest peninsula in the world."
+},
+{
+"q": "Which geographical term means: Land surrounded by water on three sides?",
+"o": [
+"Continental drift",
+"Oasis",
+"Peninsula",
+"Tributary"
+],
+"a": 2,
+"ex": "The Arabian Peninsula is the largest peninsula in the world."
+},
+{
+"q": "What is meant by “atoll” in geography?",
+"o": [
+"A ring-shaped coral reef or island enclosing a lagoon",
+"The time when the sun is overhead at a tropic, giving the longest or shortest day",
+"A long, deep, narrow sea inlet between steep cliffs, cut by glaciers",
+"A line on a map joining places of equal temperature"
+],
+"a": 0,
+"ex": "The Maldives are made up of 26 natural atolls in the Indian Ocean."
+},
+{
+"q": "Which geographical term means: A ring-shaped coral reef or island enclosing a lagoon?",
+"o": [
+"Ring of Fire",
+"Atoll",
+"Archipelago",
+"Equinox"
+],
+"a": 1,
+"ex": "The Maldives are made up of 26 natural atolls in the Indian Ocean."
+},
+{
+"q": "What is meant by “plateau” in geography?",
+"o": [
+"A wide area of high, fairly flat land",
+"A slow-moving mass of ice formed from compacted snow",
+"The tidal mouth of a river where fresh water and sea water mix",
+"A plain of river sediment where a river splits into channels before the sea"
+],
+"a": 0,
+"ex": "The Tibetan Plateau is the highest and largest; the Potohar and Balochistan plateaus are Pakistani examples."
+},
+{
+"q": "Which geographical term means: A wide area of high, fairly flat land?",
+"o": [
+"Plateau",
+"Isohyet",
+"Archipelago",
+"Glacier"
+],
+"a": 0,
+"ex": "The Tibetan Plateau is the highest and largest; the Potohar and Balochistan plateaus are Pakistani examples."
+},
+{
+"q": "What is meant by “tributary” in geography?",
+"o": [
+"A series of huge sea waves caused by an undersea earthquake or eruption",
+"A fertile spot in a desert with a water supply",
+"The rigid outer shell of the earth: the crust and the upper mantle",
+"A stream or river that flows into a larger river"
+],
+"a": 3,
+"ex": "The Jhelum, Chenab, Ravi and Sutlej are tributaries of the Indus."
+},
+{
+"q": "Which geographical term means: A stream or river that flows into a larger river?",
+"o": [
+"Tributary",
+"Contour line",
+"Tsunami",
+"Peninsula"
+],
+"a": 0,
+"ex": "The Jhelum, Chenab, Ravi and Sutlej are tributaries of the Indus."
+},
+{
+"q": "What is meant by “equinox” in geography?",
+"o": [
+"A plain of river sediment where a river splits into channels before the sea",
+"A stream or river that flows into a larger river",
+"The time when day and night are nearly equal all over the world",
+"The point on the surface directly above an earthquake’s focus"
+],
+"a": 2,
+"ex": "The equinoxes fall on about 21 March and 23 September, when the sun is overhead at the equator."
+},
+{
+"q": "Which geographical term means: The time when day and night are nearly equal all over the world?",
+"o": [
+"Epicentre",
+"Fjord",
+"Equinox",
+"Isthmus"
+],
+"a": 2,
+"ex": "The equinoxes fall on about 21 March and 23 September, when the sun is overhead at the equator."
+},
+{
+"q": "What is meant by “solstice” in geography?",
+"o": [
+"The time when day and night are nearly equal all over the world",
+"A narrow strip of land joining two larger land areas",
+"The time when the sun is overhead at a tropic, giving the longest or shortest day",
+"A slow-moving mass of ice formed from compacted snow"
+],
+"a": 2,
+"ex": "In the northern hemisphere about 21 June is the longest day and about 21 or 22 December the shortest."
+},
+{
+"q": "Which geographical term means: The time when the sun is overhead at a tropic, giving the longest or shortest day?",
+"o": [
+"Isthmus",
+"Contour line",
+"Solstice",
+"Estuary"
+],
+"a": 2,
+"ex": "In the northern hemisphere about 21 June is the longest day and about 21 or 22 December the shortest."
+},
+{
+"q": "What is meant by “isobar” in geography?",
+"o": [
+"A line on a map joining places of equal rainfall",
+"A seasonal reversal of winds that brings a rainy season",
+"A line on a map joining places of equal air pressure",
+"A group or chain of islands"
+],
+"a": 2,
+"ex": "Isobars drawn close together on a weather map mean strong winds."
+},
+{
+"q": "Which geographical term means: A line on a map joining places of equal air pressure?",
+"o": [
+"Tributary",
+"Isotherm",
+"Oasis",
+"Isobar"
+],
+"a": 3,
+"ex": "Isobars drawn close together on a weather map mean strong winds."
+},
+{
+"q": "What is meant by “isotherm” in geography?",
+"o": [
+"A seasonal reversal of winds that brings a rainy season",
+"A line on a map joining places of equal temperature",
+"The time when the sun is overhead at a tropic, giving the longest or shortest day",
+"A long, deep, narrow sea inlet between steep cliffs, cut by glaciers"
+],
+"a": 1,
+"ex": "“Iso” means equal and “therm” means heat."
+},
+{
+"q": "Which geographical term means: A line on a map joining places of equal temperature?",
+"o": [
+"Peninsula",
+"Isotherm",
+"Tributary",
+"Isohyet"
+],
+"a": 1,
+"ex": "“Iso” means equal and “therm” means heat."
+},
+{
+"q": "What is meant by “isohyet” in geography?",
+"o": [
+"The calm belt of light, changeable winds near the equator",
+"Land surrounded by water on three sides",
+"A line on a map joining places of equal rainfall",
+"A narrow strip of land joining two larger land areas"
+],
+"a": 2,
+"ex": "Rainfall maps use isohyets; the wettest parts of Pakistan lie along the Murree–Islamabad hills."
+},
+{
+"q": "Which geographical term means: A line on a map joining places of equal rainfall?",
+"o": [
+"Isobar",
+"Isthmus",
+"Continental drift",
+"Isohyet"
+],
+"a": 3,
+"ex": "Rainfall maps use isohyets; the wettest parts of Pakistan lie along the Murree–Islamabad hills."
+},
+{
+"q": "What is meant by “contour line” in geography?",
+"o": [
+"The slow movement of the continents across the earth’s surface",
+"A long, deep, narrow sea inlet between steep cliffs, cut by glaciers",
+"A plain of river sediment where a river splits into channels before the sea",
+"A line on a map joining points of equal height above sea level"
+],
+"a": 3,
+"ex": "Contour lines drawn close together show a steep slope."
+},
+{
+"q": "Which geographical term means: A line on a map joining points of equal height above sea level?",
+"o": [
+"Peninsula",
+"Doldrums",
+"Isotherm",
+"Contour line"
+],
+"a": 3,
+"ex": "Contour lines drawn close together show a steep slope."
+},
+{
+"q": "What is meant by “monsoon” in geography?",
+"o": [
+"A group or chain of islands",
+"A line on a map joining places of equal air pressure",
+"A fertile spot in a desert with a water supply",
+"A seasonal reversal of winds that brings a rainy season"
+],
+"a": 3,
+"ex": "The word comes from the Arabic mausim, “season”; Pakistan gets most of its rain from the summer monsoon, July to September."
+},
+{
+"q": "Which geographical term means: A seasonal reversal of winds that brings a rainy season?",
+"o": [
+"Monsoon",
+"Peninsula",
+"Continental drift",
+"Fjord"
+],
+"a": 0,
+"ex": "The word comes from the Arabic mausim, “season”; Pakistan gets most of its rain from the summer monsoon, July to September."
+},
+{
+"q": "What is meant by “doldrums” in geography?",
+"o": [
+"The calm belt of light, changeable winds near the equator",
+"A ring-shaped coral reef or island enclosing a lagoon",
+"A stream or river that flows into a larger river",
+"A seasonal reversal of winds that brings a rainy season"
+],
+"a": 0,
+"ex": "Sailing ships could be stuck there for weeks; it is also called the Intertropical Convergence Zone."
+},
+{
+"q": "Which geographical term means: The calm belt of light, changeable winds near the equator?",
+"o": [
+"Monsoon",
+"Doldrums",
+"Isohyet",
+"Estuary"
+],
+"a": 1,
+"ex": "Sailing ships could be stuck there for weeks; it is also called the Intertropical Convergence Zone."
+},
+{
+"q": "What is meant by “epicentre” in geography?",
+"o": [
+"The point on the surface directly above an earthquake’s focus",
+"A series of huge sea waves caused by an undersea earthquake or eruption",
+"A line on a map joining places of equal rainfall",
+"A stream or river that flows into a larger river"
+],
+"a": 0,
+"ex": "The focus (hypocentre) is where the rock breaks underground; shaking is usually strongest at the epicentre."
+},
+{
+"q": "Which geographical term means: The point on the surface directly above an earthquake’s focus?",
+"o": [
+"Epicentre",
+"Tsunami",
+"Isobar",
+"Estuary"
+],
+"a": 0,
+"ex": "The focus (hypocentre) is where the rock breaks underground; shaking is usually strongest at the epicentre."
+},
+{
+"q": "What is meant by “lithosphere” in geography?",
+"o": [
+"The time when the sun is overhead at a tropic, giving the longest or shortest day",
+"The rigid outer shell of the earth: the crust and the upper mantle",
+"The tidal mouth of a river where fresh water and sea water mix",
+"The point on the surface directly above an earthquake’s focus"
+],
+"a": 1,
+"ex": "The lithosphere is broken into tectonic plates that move over the softer asthenosphere."
+},
+{
+"q": "Which geographical term means: The rigid outer shell of the earth: the crust and the upper mantle?",
+"o": [
+"Lithosphere",
+"Isohyet",
+"Peninsula",
+"Estuary"
+],
+"a": 0,
+"ex": "The lithosphere is broken into tectonic plates that move over the softer asthenosphere."
+},
+{
+"q": "What is meant by “continental drift” in geography?",
+"o": [
+"A ring-shaped coral reef or island enclosing a lagoon",
+"The belt of volcanoes and earthquakes around the Pacific Ocean",
+"The slow movement of the continents across the earth’s surface",
+"A line on a map joining places of equal air pressure"
+],
+"a": 2,
+"ex": "Alfred Wegener proposed it in 1912; plate tectonics later explained how it happens."
+},
+{
+"q": "Which geographical term means: The slow movement of the continents across the earth’s surface?",
+"o": [
+"Tsunami",
+"Lithosphere",
+"Continental drift",
+"Solstice"
+],
+"a": 2,
+"ex": "Alfred Wegener proposed it in 1912; plate tectonics later explained how it happens."
+},
+{
+"q": "What is meant by “Ring of Fire” in geography?",
+"o": [
+"Land surrounded by water on three sides",
+"A fertile spot in a desert with a water supply",
+"The belt of volcanoes and earthquakes around the Pacific Ocean",
+"A long, deep, narrow sea inlet between steep cliffs, cut by glaciers"
+],
+"a": 2,
+"ex": "About three quarters of the world’s active volcanoes lie along it, from Chile and Japan to Indonesia and New Zealand."
+},
+{
+"q": "Which geographical term means: The belt of volcanoes and earthquakes around the Pacific Ocean?",
+"o": [
+"Monsoon",
+"Contour line",
+"Isohyet",
+"Ring of Fire"
+],
+"a": 3,
+"ex": "About three quarters of the world’s active volcanoes lie along it, from Chile and Japan to Indonesia and New Zealand."
+},
+{
+"q": "What is meant by “tsunami” in geography?",
+"o": [
+"A stream or river that flows into a larger river",
+"A line on a map joining places of equal temperature",
+"A series of huge sea waves caused by an undersea earthquake or eruption",
+"The rigid outer shell of the earth: the crust and the upper mantle"
+],
+"a": 2,
+"ex": "The word is Japanese for “harbour wave”; the 2004 Indian Ocean tsunami killed more than 200,000 people."
+},
+{
+"q": "Which geographical term means: A series of huge sea waves caused by an undersea earthquake or eruption?",
+"o": [
+"Continental drift",
+"Plateau",
+"Peninsula",
+"Tsunami"
+],
+"a": 3,
+"ex": "The word is Japanese for “harbour wave”; the 2004 Indian Ocean tsunami killed more than 200,000 people."
+},
+{
+"q": "Which three classes of rock make up the earth’s crust?",
+"o": [
+"Metamorphic, basalt and marble",
+"Sedimentary, alluvial and limestone",
+"Igneous, volcanic and granite",
+"Igneous, sedimentary and metamorphic"
+],
+"a": 3,
+"ex": "Igneous rocks form from cooled magma, sedimentary rocks from layers of deposits, and metamorphic rocks from rocks changed by heat and pressure."
+},
+{
+"q": "Which type of rock most often contains fossils?",
+"o": [
+"Metamorphic",
+"Igneous",
+"Volcanic",
+"Sedimentary"
+],
+"a": 3,
+"ex": "Fossils are preserved in layers of sand, mud and lime that harden into sedimentary rock; the heat that forms other rocks destroys them."
+},
+{
+"q": "About what share of the earth’s surface is covered by oceans?",
+"o": [
+"About 85%",
+"About 60%",
+"About 50%",
+"About 71%"
+],
+"a": 3,
+"ex": "Oceans cover about 361 million of the earth’s 510 million square kilometres; the Pacific alone is larger than all the land."
+},
+{
+"q": "At about what latitude is the Tropic of Cancer?",
+"o": [
+"23.5° N",
+"23.5° S",
+"0°",
+"66.5° N"
+],
+"a": 0,
+"ex": "The sun is overhead at the Tropic of Cancer at the June solstice; the line passes south of Pakistan, through Gujarat in India."
+},
+{
+"q": "Through which place does the Prime Meridian (0° longitude) pass?",
+"o": [
+"Cairo",
+"Paris",
+"Washington, DC",
+"Greenwich, London"
+],
+"a": 3,
+"ex": "An international conference chose the Greenwich meridian as 0° in 1884; it divides the eastern and western hemispheres."
+},
+{
+"q": "The International Date Line roughly follows which line of longitude?",
+"o": [
+"180°",
+"0°",
+"90° E",
+"90° W"
+],
+"a": 0,
+"ex": "Crossing it westward adds a day and eastward takes one away; it bends to keep island groups on one date."
+},
+{
+"q": "How many degrees of longitude make a time difference of one hour?",
+"o": [
+"24°",
+"1°",
+"10°",
+"15°"
+],
+"a": 3,
+"ex": "The earth turns 360° in 24 hours, so 15° an hour; Pakistan Standard Time (UTC+5) is based on 75° E."
+},
+{
+"q": "Roughly how long is the earth’s circumference at the equator?",
+"o": [
+"About 150,000 km",
+"About 12,756 km",
+"About 40,075 km",
+"About 24,900 km"
+],
+"a": 2,
+"ex": "The earth’s diameter at the equator is about 12,756 km; the circumference is π times that."
+},
+{
+"q": "Which layer of the atmosphere contains the ozone layer?",
+"o": [
+"Exosphere",
+"Troposphere",
+"Mesosphere",
+"Stratosphere"
+],
+"a": 3,
+"ex": "The ozone layer, roughly 15 to 35 km up, absorbs most of the sun’s ultraviolet radiation."
+},
+{
+"q": "Which scale describes wind speed by its observed effects?",
+"o": [
+"Beaufort scale",
+"Mohs scale",
+"Richter scale",
+"pH scale"
+],
+"a": 0,
+"ex": "Francis Beaufort devised it in 1805; it runs from 0 (calm) to 12 (hurricane force)."
+},
+{
+"q": "Where do day and night stay almost equal all year round?",
+"o": [
+"Near the poles",
+"Along the Arctic Circle",
+"Along the Tropic of Cancer",
+"Near the equator"
+],
+"a": 3,
+"ex": "At the equator the day is about 12 hours long all year; near the poles it ranges from 0 to 24 hours."
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>archipelago</td><td><b>A group or chain of islands</b><br><small>Indonesia, with more than 17,000 islands, is the largest archipelagic state in the world.</small></td></tr><tr><td>oasis</td><td><b>A fertile spot in a desert with a water supply</b><br><small>Oases are fed by springs or underground water; Siwa in Egypt is a famous example.</small></td></tr><tr><td>glacier</td><td><b>A slow-moving mass of ice formed from compacted snow</b><br><small>The Karakoram has some of the longest glaciers outside the polar regions, such as Siachen, Biafo and Baltoro.</small></td></tr><tr><td>delta</td><td><b>A plain of river sediment where a river splits into channels before the sea</b><br><small>The Indus Delta near Thatta and the Ganges–Brahmaputra Delta in Bengal are examples; the Greek letter Δ gave it the name.</small></td></tr><tr><td>estuary</td><td><b>The tidal mouth of a river where fresh water and sea water mix</b><br><small>The Thames in England and the Río de la Plata in South America are well-known estuaries.</small></td></tr><tr><td>fjord</td><td><b>A long, deep, narrow sea inlet between steep cliffs, cut by glaciers</b><br><small>Norway’s coast is famous for its fjords; the Sognefjord is the longest there.</small></td></tr><tr><td>isthmus</td><td><b>A narrow strip of land joining two larger land areas</b><br><small>The Isthmus of Panama joins North and South America; the Isthmus of Suez joins Africa and Asia.</small></td></tr><tr><td>peninsula</td><td><b>Land surrounded by water on three sides</b><br><small>The Arabian Peninsula is the largest peninsula in the world.</small></td></tr><tr><td>atoll</td><td><b>A ring-shaped coral reef or island enclosing a lagoon</b><br><small>The Maldives are made up of 26 natural atolls in the Indian Ocean.</small></td></tr><tr><td>plateau</td><td><b>A wide area of high, fairly flat land</b><br><small>The Tibetan Plateau is the highest and largest; the Potohar and Balochistan plateaus are Pakistani examples.</small></td></tr><tr><td>tributary</td><td><b>A stream or river that flows into a larger river</b><br><small>The Jhelum, Chenab, Ravi and Sutlej are tributaries of the Indus.</small></td></tr><tr><td>equinox</td><td><b>The time when day and night are nearly equal all over the world</b><br><small>The equinoxes fall on about 21 March and 23 September, when the sun is overhead at the equator.</small></td></tr><tr><td>solstice</td><td><b>The time when the sun is overhead at a tropic, giving the longest or shortest day</b><br><small>In the northern hemisphere about 21 June is the longest day and about 21 or 22 December the shortest.</small></td></tr><tr><td>isobar</td><td><b>A line on a map joining places of equal air pressure</b><br><small>Isobars drawn close together on a weather map mean strong winds.</small></td></tr><tr><td>isotherm</td><td><b>A line on a map joining places of equal temperature</b><br><small>“Iso” means equal and “therm” means heat.</small></td></tr><tr><td>isohyet</td><td><b>A line on a map joining places of equal rainfall</b><br><small>Rainfall maps use isohyets; the wettest parts of Pakistan lie along the Murree–Islamabad hills.</small></td></tr><tr><td>contour line</td><td><b>A line on a map joining points of equal height above sea level</b><br><small>Contour lines drawn close together show a steep slope.</small></td></tr><tr><td>monsoon</td><td><b>A seasonal reversal of winds that brings a rainy season</b><br><small>The word comes from the Arabic mausim, “season”; Pakistan gets most of its rain from the summer monsoon, July to September.</small></td></tr><tr><td>doldrums</td><td><b>The calm belt of light, changeable winds near the equator</b><br><small>Sailing ships could be stuck there for weeks; it is also called the Intertropical Convergence Zone.</small></td></tr><tr><td>epicentre</td><td><b>The point on the surface directly above an earthquake’s focus</b><br><small>The focus (hypocentre) is where the rock breaks underground; shaking is usually strongest at the epicentre.</small></td></tr><tr><td>lithosphere</td><td><b>The rigid outer shell of the earth: the crust and the upper mantle</b><br><small>The lithosphere is broken into tectonic plates that move over the softer asthenosphere.</small></td></tr><tr><td>continental drift</td><td><b>The slow movement of the continents across the earth’s surface</b><br><small>Alfred Wegener proposed it in 1912; plate tectonics later explained how it happens.</small></td></tr><tr><td>Ring of Fire</td><td><b>The belt of volcanoes and earthquakes around the Pacific Ocean</b><br><small>About three quarters of the world’s active volcanoes lie along it, from Chile and Japan to Indonesia and New Zealand.</small></td></tr><tr><td>tsunami</td><td><b>A series of huge sea waves caused by an undersea earthquake or eruption</b><br><small>The word is Japanese for “harbour wave”; the 2004 Indian Ocean tsunami killed more than 200,000 people.</small></td></tr><tr><td>Which three classes of rock make up the earth’s crust?</td><td><b>Igneous, sedimentary and metamorphic</b><br><small>Igneous rocks form from cooled magma, sedimentary rocks from layers of deposits, and metamorphic rocks from rocks changed by heat and pressure.</small></td></tr><tr><td>Which type of rock most often contains fossils?</td><td><b>Sedimentary</b><br><small>Fossils are preserved in layers of sand, mud and lime that harden into sedimentary rock; the heat that forms other rocks destroys them.</small></td></tr><tr><td>About what share of the earth’s surface is covered by oceans?</td><td><b>About 71%</b><br><small>Oceans cover about 361 million of the earth’s 510 million square kilometres; the Pacific alone is larger than all the land.</small></td></tr><tr><td>At about what latitude is the Tropic of Cancer?</td><td><b>23.5° N</b><br><small>The sun is overhead at the Tropic of Cancer at the June solstice; the line passes south of Pakistan, through Gujarat in India.</small></td></tr><tr><td>Through which place does the Prime Meridian (0° longitude) pass?</td><td><b>Greenwich, London</b><br><small>An international conference chose the Greenwich meridian as 0° in 1884; it divides the eastern and western hemispheres.</small></td></tr><tr><td>The International Date Line roughly follows which line of longitude?</td><td><b>180°</b><br><small>Crossing it westward adds a day and eastward takes one away; it bends to keep island groups on one date.</small></td></tr><tr><td>How many degrees of longitude make a time difference of one hour?</td><td><b>15°</b><br><small>The earth turns 360° in 24 hours, so 15° an hour; Pakistan Standard Time (UTC+5) is based on 75° E.</small></td></tr><tr><td>Roughly how long is the earth’s circumference at the equator?</td><td><b>About 40,075 km</b><br><small>The earth’s diameter at the equator is about 12,756 km; the circumference is π times that.</small></td></tr><tr><td>Which layer of the atmosphere contains the ozone layer?</td><td><b>Stratosphere</b><br><small>The ozone layer, roughly 15 to 35 km up, absorbs most of the sun’s ultraviolet radiation.</small></td></tr><tr><td>Which scale describes wind speed by its observed effects?</td><td><b>Beaufort scale</b><br><small>Francis Beaufort devised it in 1805; it runs from 0 (calm) to 12 (hurricane force).</small></td></tr><tr><td>Where do day and night stay almost equal all year round?</td><td><b>Near the equator</b><br><small>At the equator the day is about 12 hours long all year; near the poles it ranges from 0 to 24 hours.</small></td></tr></tbody></table></div>"
+},
+{
+"name": "Pakistan: Passes, Dams, Barrages, Lakes and National Parks",
+"qs": [
+{
+"q": "On which river is Warsak Dam built?",
+"o": [
+"Indus",
+"Korang",
+"Kabul",
+"Sutlej"
+],
+"a": 2,
+"ex": "Warsak Dam near Peshawar was completed in 1960 with Canadian help under the Colombo Plan."
+},
+{
+"q": "On which river is Mohmand Dam (under construction) built?",
+"o": [
+"Korang",
+"Haro",
+"Swat",
+"Kabul"
+],
+"a": 2,
+"ex": "Mohmand Dam is being built on the Swat River in Mohmand district for power, flood control and Peshawar’s water supply."
+},
+{
+"q": "On which river is Khanpur Dam built?",
+"o": [
+"Dasht",
+"Haro",
+"Ravi",
+"Swat"
+],
+"a": 1,
+"ex": "Khanpur Dam in Haripur district supplies water to Islamabad and Rawalpindi."
+},
+{
+"q": "On which river is Hub Dam built?",
+"o": [
+"Sutlej",
+"Ravi",
+"Hub",
+"Jhelum"
+],
+"a": 2,
+"ex": "Hub Dam on the Sindh–Balochistan border supplies water to Karachi and Lasbela."
+},
+{
+"q": "On which river is Rawal Dam built?",
+"o": [
+"Kabul",
+"Korang",
+"Indus",
+"Jhelum"
+],
+"a": 1,
+"ex": "Rawal Dam on the Korang River in Islamabad supplies water to Rawalpindi."
+},
+{
+"q": "On which river is Mirani Dam built?",
+"o": [
+"Indus",
+"Sutlej",
+"Hub",
+"Dasht"
+],
+"a": 3,
+"ex": "Mirani Dam near Turbat in Kech district, Balochistan, stores water from the Dasht River."
+},
+{
+"q": "On which river is Marala Headworks built?",
+"o": [
+"Swat",
+"Chenab",
+"Korang",
+"Hub"
+],
+"a": 1,
+"ex": "Marala Headworks near Sialkot is where the Chenab enters Pakistan; the Upper Chenab Canal starts there."
+},
+{
+"q": "On which river is Rasul Barrage built?",
+"o": [
+"Korang",
+"Chenab",
+"Dasht",
+"Jhelum"
+],
+"a": 3,
+"ex": "Rasul Barrage on the Jhelum in Mandi Bahauddin district feeds the Rasul–Qadirabad link canal."
+},
+{
+"q": "On which river is Sulemanki Headworks built?",
+"o": [
+"Sutlej",
+"Kabul",
+"Indus",
+"Dasht"
+],
+"a": 0,
+"ex": "Sulemanki Headworks on the Sutlej, close to the Indian border, feeds canals of southern Punjab."
+},
+{
+"q": "On which river is Balloki Headworks built?",
+"o": [
+"Chenab",
+"Korang",
+"Indus",
+"Ravi"
+],
+"a": 3,
+"ex": "Balloki Headworks on the Ravi in Kasur district also receives Chenab water through link canals."
+},
+{
+"q": "On which river is Guddu Barrage built?",
+"o": [
+"Dasht",
+"Indus",
+"Hub",
+"Korang"
+],
+"a": 1,
+"ex": "Guddu Barrage near Kashmore is the first barrage on the Indus in Sindh."
+},
+{
+"q": "On which river is Jinnah Barrage built?",
+"o": [
+"Kabul",
+"Haro",
+"Indus",
+"Jhelum"
+],
+"a": 2,
+"ex": "Jinnah Barrage near Kalabagh in Mianwali district was completed in 1946 and feeds the Thal Canal."
+},
+{
+"q": "Which pass links Quetta with the Kachhi plain near Sibi?",
+"o": [
+"Shandur Pass",
+"Kohat Pass",
+"Bolan Pass",
+"Gomal Pass"
+],
+"a": 2,
+"ex": "The railway and highway from Sibi to Quetta run through the Bolan Pass."
+},
+{
+"q": "Which pass links Gilgit-Baltistan with Xinjiang in China?",
+"o": [
+"Khunjerab Pass",
+"Shandur Pass",
+"Kohat Pass",
+"Lowari Pass"
+],
+"a": 0,
+"ex": "At about 4,693 metres on the Karakoram Highway, the Khunjerab Pass is one of the highest paved border crossings in the world."
+},
+{
+"q": "Which pass links Dir with Chitral?",
+"o": [
+"Malakand Pass",
+"Bolan Pass",
+"Lowari Pass",
+"Kohat Pass"
+],
+"a": 2,
+"ex": "The Lowari Tunnel, opened in 2017, now keeps this route open through the winter snows."
+},
+{
+"q": "Which pass links Chitral with Gilgit?",
+"o": [
+"Khunjerab Pass",
+"Bolan Pass",
+"Kohat Pass",
+"Shandur Pass"
+],
+"a": 3,
+"ex": "The Shandur Pass hosts a yearly polo festival on one of the world’s highest polo grounds."
+},
+{
+"q": "Which pass links Mardan with the Swat valley?",
+"o": [
+"Khunjerab Pass",
+"Bolan Pass",
+"Malakand Pass",
+"Lowari Pass"
+],
+"a": 2,
+"ex": "The Malakand Pass was the gateway to Swat; Winston Churchill wrote about the fighting there in 1897."
+},
+{
+"q": "Which pass links Peshawar with Kohat?",
+"o": [
+"Bolan Pass",
+"Kohat Pass",
+"Lowari Pass",
+"Gomal Pass"
+],
+"a": 1,
+"ex": "A Japanese-built tunnel under the Kohat Pass opened in 2003."
+},
+{
+"q": "Which pass links Dera Ismail Khan with Afghanistan through South Waziristan?",
+"o": [
+"Shandur Pass",
+"Gomal Pass",
+"Bolan Pass",
+"Kohat Pass"
+],
+"a": 1,
+"ex": "The Gomal Pass follows the Gomal River, an old route of the Powinda traders."
+},
+{
+"q": "In which province or territory is Manchar Lake?",
+"o": [
+"Sindh",
+"Punjab",
+"Islamabad Capital Territory",
+"Balochistan"
+],
+"a": 0,
+"ex": "Manchar, near Sehwan in Jamshoro district, is the largest freshwater lake in Pakistan."
+},
+{
+"q": "In which province or territory is Keenjhar Lake?",
+"o": [
+"Khyber Pakhtunkhwa",
+"Sindh",
+"Balochistan",
+"Gilgit-Baltistan"
+],
+"a": 1,
+"ex": "Keenjhar (Kalri) Lake near Thatta supplies much of Karachi’s water."
+},
+{
+"q": "In which province or territory is Hanna Lake?",
+"o": [
+"Balochistan",
+"Khyber Pakhtunkhwa",
+"Gilgit-Baltistan",
+"Punjab"
+],
+"a": 0,
+"ex": "Hanna Lake is a reservoir in the hills just outside Quetta, built in the British period."
+},
+{
+"q": "In which province or territory is Attabad Lake?",
+"o": [
+"Islamabad Capital Territory",
+"Gilgit-Baltistan",
+"Balochistan",
+"Punjab"
+],
+"a": 1,
+"ex": "Attabad Lake in Hunza formed when a landslide blocked the Hunza River in January 2010."
+},
+{
+"q": "In which province or territory is Satpara Lake?",
+"o": [
+"Balochistan",
+"Gilgit-Baltistan",
+"Sindh",
+"Punjab"
+],
+"a": 1,
+"ex": "A dam on Satpara Lake near Skardu supplies the town with water and power."
+},
+{
+"q": "In which province or territory is Kallar Kahar Lake?",
+"o": [
+"Sindh",
+"Gilgit-Baltistan",
+"Islamabad Capital Territory",
+"Punjab"
+],
+"a": 3,
+"ex": "Kallar Kahar is a salt-water lake in the Salt Range of Chakwal district."
+},
+{
+"q": "In which province or territory is Hingol National Park?",
+"o": [
+"Khyber Pakhtunkhwa",
+"Punjab",
+"Gilgit-Baltistan",
+"Balochistan"
+],
+"a": 3,
+"ex": "Hingol, on the Makran coast, is Pakistan’s largest national park and contains the Hinglaj temple and the Princess of Hope rock."
+},
+{
+"q": "In which province or territory is Lal Suhanra National Park?",
+"o": [
+"Islamabad Capital Territory",
+"Balochistan",
+"Sindh",
+"Punjab"
+],
+"a": 3,
+"ex": "Lal Suhanra near Bahawalpur combines desert, forest and lake and is a UNESCO biosphere reserve."
+},
+{
+"q": "In which province or territory is Deosai National Park?",
+"o": [
+"Gilgit-Baltistan",
+"Punjab",
+"Balochistan",
+"Khyber Pakhtunkhwa"
+],
+"a": 0,
+"ex": "Deosai, one of the highest plateaus in the world, protects the Himalayan brown bear."
+},
+{
+"q": "In which province or territory is Kirthar National Park?",
+"o": [
+"Sindh",
+"Khyber Pakhtunkhwa",
+"Balochistan",
+"Punjab"
+],
+"a": 0,
+"ex": "Kirthar, in the hills north of Karachi, protects the Sindh ibex and the urial."
+},
+{
+"q": "In which province or territory is Ayubia National Park?",
+"o": [
+"Khyber Pakhtunkhwa",
+"Gilgit-Baltistan",
+"Islamabad Capital Territory",
+"Sindh"
+],
+"a": 0,
+"ex": "Ayubia, in the Galiyat near Murree, protects moist temperate forest and the common leopard."
+},
+{
+"q": "In which province or territory is Khunjerab National Park?",
+"o": [
+"Khyber Pakhtunkhwa",
+"Balochistan",
+"Gilgit-Baltistan",
+"Islamabad Capital Territory"
+],
+"a": 2,
+"ex": "Khunjerab National Park was set up in 1975 to protect the Marco Polo sheep and the snow leopard."
+},
+{
+"q": "In which province or territory is Margalla Hills National Park?",
+"o": [
+"Balochistan",
+"Sindh",
+"Khyber Pakhtunkhwa",
+"Islamabad Capital Territory"
+],
+"a": 3,
+"ex": "The Margalla Hills form the northern edge of Islamabad; Daman-e-Koh and Pir Sohawa are in the park."
+},
+{
+"q": "In which province or territory is the Cholistan Desert?",
+"o": [
+"Khyber Pakhtunkhwa",
+"Gilgit-Baltistan",
+"Islamabad Capital Territory",
+"Punjab"
+],
+"a": 3,
+"ex": "Cholistan, near Bahawalpur, is the Pakistani continuation of the Thar Desert; Derawar Fort stands in it."
+},
+{
+"q": "In which province or territory is the Kharan Desert?",
+"o": [
+"Punjab",
+"Sindh",
+"Balochistan",
+"Islamabad Capital Territory"
+],
+"a": 2,
+"ex": "The sandy Kharan Desert was the site of Pakistan’s second nuclear test, on 30 May 1998."
+},
+{
+"q": "In which province or territory is the Thal Desert?",
+"o": [
+"Balochistan",
+"Sindh",
+"Punjab",
+"Gilgit-Baltistan"
+],
+"a": 2,
+"ex": "The Thal Desert lies between the Indus and Jhelum rivers, in districts such as Bhakkar, Layyah and Khushab."
+},
+{
+"q": "What was the Sukkur Barrage called when it opened in 1932?",
+"o": [
+"Lloyd Barrage",
+"Jinnah Barrage",
+"Ghulam Muhammad Barrage",
+"Trimmu Barrage"
+],
+"a": 0,
+"ex": "It was named after Sir George Lloyd, Governor of Bombay; its seven canals irrigate much of Sindh."
+},
+{
+"q": "What was the Kotri Barrage first named?",
+"o": [
+"Ghulam Muhammad Barrage",
+"Taunsa Barrage",
+"Guddu Barrage",
+"Lloyd Barrage"
+],
+"a": 0,
+"ex": "Opened in 1955 near Hyderabad, it was named after Governor-General Ghulam Muhammad."
+},
+{
+"q": "Which railway line links Pakistan with Iran?",
+"o": [
+"Lahore–Wagah",
+"Karachi–Gwadar",
+"Peshawar–Torkham",
+"Quetta–Taftan–Zahedan"
+],
+"a": 3,
+"ex": "The British-built line runs from Quetta through Nushki to the border at Taftan and on to Zahedan in Iran."
+},
+{
+"q": "Which railway tunnel near Chaman, opened in 1891, was long the longest in South Asia?",
+"o": [
+"Kohat Tunnel",
+"Attabad Tunnel",
+"Lowari Tunnel",
+"Khojak Tunnel"
+],
+"a": 3,
+"ex": "The Khojak Tunnel, about 3.9 km long, carries the railway under the Khojak Pass towards Chaman on the Afghan border."
+},
+{
+"q": "Which highway links Pakistan with China?",
+"o": [
+"Indus Highway (N-55)",
+"Makran Coastal Highway (N-10)",
+"Grand Trunk Road (N-5)",
+"Karakoram Highway (N-35)"
+],
+"a": 3,
+"ex": "The KKH, completed in 1979, runs from Hasan Abdal through Gilgit and Hunza to the Khunjerab Pass and on to Kashgar."
+},
+{
+"q": "Which deep-sea port on the Makran coast is the southern end of CPEC?",
+"o": [
+"Port Qasim",
+"Pasni",
+"Ormara",
+"Gwadar"
+],
+"a": 3,
+"ex": "Pakistan bought Gwadar from Oman in 1958; a Chinese state company has operated the port since 2013."
+},
+{
+"q": "Which is the highest peak of the Salt Range?",
+"o": [
+"Tilla Jogian",
+"Sakesar",
+"Tirich Mir",
+"Takht-e-Sulaiman"
+],
+"a": 1,
+"ex": "Sakesar, about 1,522 metres high, is in Khushab district."
+},
+{
+"q": "Takht-e-Sulaiman is the highest peak of which range?",
+"o": [
+"Kirthar Range",
+"Hindu Kush",
+"Sulaiman Range",
+"Salt Range"
+],
+"a": 2,
+"ex": "The Sulaiman Mountains run along the borders of Punjab, Balochistan and Khyber Pakhtunkhwa."
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>Warsak Dam</td><td><b>Kabul</b><br><small>Warsak Dam near Peshawar was completed in 1960 with Canadian help under the Colombo Plan.</small></td></tr><tr><td>Mohmand Dam (under construction)</td><td><b>Swat</b><br><small>Mohmand Dam is being built on the Swat River in Mohmand district for power, flood control and Peshawar’s water supply.</small></td></tr><tr><td>Khanpur Dam</td><td><b>Haro</b><br><small>Khanpur Dam in Haripur district supplies water to Islamabad and Rawalpindi.</small></td></tr><tr><td>Hub Dam</td><td><b>Hub</b><br><small>Hub Dam on the Sindh–Balochistan border supplies water to Karachi and Lasbela.</small></td></tr><tr><td>Rawal Dam</td><td><b>Korang</b><br><small>Rawal Dam on the Korang River in Islamabad supplies water to Rawalpindi.</small></td></tr><tr><td>Mirani Dam</td><td><b>Dasht</b><br><small>Mirani Dam near Turbat in Kech district, Balochistan, stores water from the Dasht River.</small></td></tr><tr><td>Marala Headworks</td><td><b>Chenab</b><br><small>Marala Headworks near Sialkot is where the Chenab enters Pakistan; the Upper Chenab Canal starts there.</small></td></tr><tr><td>Rasul Barrage</td><td><b>Jhelum</b><br><small>Rasul Barrage on the Jhelum in Mandi Bahauddin district feeds the Rasul–Qadirabad link canal.</small></td></tr><tr><td>Sulemanki Headworks</td><td><b>Sutlej</b><br><small>Sulemanki Headworks on the Sutlej, close to the Indian border, feeds canals of southern Punjab.</small></td></tr><tr><td>Balloki Headworks</td><td><b>Ravi</b><br><small>Balloki Headworks on the Ravi in Kasur district also receives Chenab water through link canals.</small></td></tr><tr><td>Guddu Barrage</td><td><b>Indus</b><br><small>Guddu Barrage near Kashmore is the first barrage on the Indus in Sindh.</small></td></tr><tr><td>Jinnah Barrage</td><td><b>Indus</b><br><small>Jinnah Barrage near Kalabagh in Mianwali district was completed in 1946 and feeds the Thal Canal.</small></td></tr><tr><td>Quetta with the Kachhi plain near Sibi</td><td><b>Bolan Pass</b><br><small>The railway and highway from Sibi to Quetta run through the Bolan Pass.</small></td></tr><tr><td>Gilgit-Baltistan with Xinjiang in China</td><td><b>Khunjerab Pass</b><br><small>At about 4,693 metres on the Karakoram Highway, the Khunjerab Pass is one of the highest paved border crossings in the world.</small></td></tr><tr><td>Dir with Chitral</td><td><b>Lowari Pass</b><br><small>The Lowari Tunnel, opened in 2017, now keeps this route open through the winter snows.</small></td></tr><tr><td>Chitral with Gilgit</td><td><b>Shandur Pass</b><br><small>The Shandur Pass hosts a yearly polo festival on one of the world’s highest polo grounds.</small></td></tr><tr><td>Mardan with the Swat valley</td><td><b>Malakand Pass</b><br><small>The Malakand Pass was the gateway to Swat; Winston Churchill wrote about the fighting there in 1897.</small></td></tr><tr><td>Peshawar with Kohat</td><td><b>Kohat Pass</b><br><small>A Japanese-built tunnel under the Kohat Pass opened in 2003.</small></td></tr><tr><td>Dera Ismail Khan with Afghanistan through South Waziristan</td><td><b>Gomal Pass</b><br><small>The Gomal Pass follows the Gomal River, an old route of the Powinda traders.</small></td></tr><tr><td>Manchar Lake</td><td><b>Sindh</b><br><small>Manchar, near Sehwan in Jamshoro district, is the largest freshwater lake in Pakistan.</small></td></tr><tr><td>Keenjhar Lake</td><td><b>Sindh</b><br><small>Keenjhar (Kalri) Lake near Thatta supplies much of Karachi’s water.</small></td></tr><tr><td>Hanna Lake</td><td><b>Balochistan</b><br><small>Hanna Lake is a reservoir in the hills just outside Quetta, built in the British period.</small></td></tr><tr><td>Attabad Lake</td><td><b>Gilgit-Baltistan</b><br><small>Attabad Lake in Hunza formed when a landslide blocked the Hunza River in January 2010.</small></td></tr><tr><td>Satpara Lake</td><td><b>Gilgit-Baltistan</b><br><small>A dam on Satpara Lake near Skardu supplies the town with water and power.</small></td></tr><tr><td>Kallar Kahar Lake</td><td><b>Punjab</b><br><small>Kallar Kahar is a salt-water lake in the Salt Range of Chakwal district.</small></td></tr><tr><td>Hingol National Park</td><td><b>Balochistan</b><br><small>Hingol, on the Makran coast, is Pakistan’s largest national park and contains the Hinglaj temple and the Princess of Hope rock.</small></td></tr><tr><td>Lal Suhanra National Park</td><td><b>Punjab</b><br><small>Lal Suhanra near Bahawalpur combines desert, forest and lake and is a UNESCO biosphere reserve.</small></td></tr><tr><td>Deosai National Park</td><td><b>Gilgit-Baltistan</b><br><small>Deosai, one of the highest plateaus in the world, protects the Himalayan brown bear.</small></td></tr><tr><td>Kirthar National Park</td><td><b>Sindh</b><br><small>Kirthar, in the hills north of Karachi, protects the Sindh ibex and the urial.</small></td></tr><tr><td>Ayubia National Park</td><td><b>Khyber Pakhtunkhwa</b><br><small>Ayubia, in the Galiyat near Murree, protects moist temperate forest and the common leopard.</small></td></tr><tr><td>Khunjerab National Park</td><td><b>Gilgit-Baltistan</b><br><small>Khunjerab National Park was set up in 1975 to protect the Marco Polo sheep and the snow leopard.</small></td></tr><tr><td>Margalla Hills National Park</td><td><b>Islamabad Capital Territory</b><br><small>The Margalla Hills form the northern edge of Islamabad; Daman-e-Koh and Pir Sohawa are in the park.</small></td></tr><tr><td>the Cholistan Desert</td><td><b>Punjab</b><br><small>Cholistan, near Bahawalpur, is the Pakistani continuation of the Thar Desert; Derawar Fort stands in it.</small></td></tr><tr><td>the Kharan Desert</td><td><b>Balochistan</b><br><small>The sandy Kharan Desert was the site of Pakistan’s second nuclear test, on 30 May 1998.</small></td></tr><tr><td>the Thal Desert</td><td><b>Punjab</b><br><small>The Thal Desert lies between the Indus and Jhelum rivers, in districts such as Bhakkar, Layyah and Khushab.</small></td></tr><tr><td>What was the Sukkur Barrage called when it opened in 1932?</td><td><b>Lloyd Barrage</b><br><small>It was named after Sir George Lloyd, Governor of Bombay; its seven canals irrigate much of Sindh.</small></td></tr><tr><td>What was the Kotri Barrage first named?</td><td><b>Ghulam Muhammad Barrage</b><br><small>Opened in 1955 near Hyderabad, it was named after Governor-General Ghulam Muhammad.</small></td></tr><tr><td>Which railway line links Pakistan with Iran?</td><td><b>Quetta–Taftan–Zahedan</b><br><small>The British-built line runs from Quetta through Nushki to the border at Taftan and on to Zahedan in Iran.</small></td></tr><tr><td>Which railway tunnel near Chaman, opened in 1891, was long the longest in South Asia?</td><td><b>Khojak Tunnel</b><br><small>The Khojak Tunnel, about 3.9 km long, carries the railway under the Khojak Pass towards Chaman on the Afghan border.</small></td></tr><tr><td>Which highway links Pakistan with China?</td><td><b>Karakoram Highway (N-35)</b><br><small>The KKH, completed in 1979, runs from Hasan Abdal through Gilgit and Hunza to the Khunjerab Pass and on to Kashgar.</small></td></tr><tr><td>Which deep-sea port on the Makran coast is the southern end of CPEC?</td><td><b>Gwadar</b><br><small>Pakistan bought Gwadar from Oman in 1958; a Chinese state company has operated the port since 2013.</small></td></tr><tr><td>Which is the highest peak of the Salt Range?</td><td><b>Sakesar</b><br><small>Sakesar, about 1,522 metres high, is in Khushab district.</small></td></tr><tr><td>Takht-e-Sulaiman is the highest peak of which range?</td><td><b>Sulaiman Range</b><br><small>The Sulaiman Mountains run along the borders of Punjab, Balochistan and Khyber Pakhtunkhwa.</small></td></tr></tbody></table></div>"
 }
 ],
 "English": [
@@ -11144,6 +13746,1071 @@
 ],
 "notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
 "notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>the area of a circle</td><td><b>πr²</b></td></tr><tr><td>the circumference of a circle</td><td><b>2πr</b></td></tr><tr><td>the volume of a sphere</td><td><b>4πr³/3</b></td></tr><tr><td>the surface area of a sphere</td><td><b>4πr²</b></td></tr><tr><td>the volume of a cylinder</td><td><b>πr²h</b></td></tr><tr><td>the volume of a cone</td><td><b>πr²h/3</b></td></tr><tr><td>the area of a triangle</td><td><b>½ × base × height</b></td></tr><tr><td>the area of a trapezium</td><td><b>½(a + b)h</b></td></tr><tr><td>simple interest</td><td><b>P × R × T / 100</b></td></tr><tr><td>the sum of the interior angles of a polygon with n sides</td><td><b>(n − 2) × 180°</b></td></tr><tr><td>Chord</td><td><b>A line segment joining two points on a circle</b></td></tr><tr><td>Congruent figures</td><td><b>Figures identical in shape and size</b></td></tr><tr><td>Similar figures</td><td><b>Figures with equal angles and proportional sides</b></td></tr><tr><td>Acute angle</td><td><b>An angle less than 90°</b></td></tr><tr><td>Obtuse angle</td><td><b>An angle between 90° and 180°</b></td></tr><tr><td>Reflex angle</td><td><b>An angle between 180° and 360°</b></td></tr><tr><td>Complementary angles</td><td><b>Two angles adding up to 90°</b></td></tr><tr><td>Supplementary angles</td><td><b>Two angles adding up to 180°</b></td></tr><tr><td>Isosceles triangle</td><td><b>A triangle with two equal sides</b></td></tr><tr><td>Scalene triangle</td><td><b>A triangle with no equal sides</b></td></tr><tr><td>Prime number</td><td><b>A number with exactly two factors, 1 and itself</b></td></tr><tr><td>In a right-angled triangle with hypotenuse c, which relation holds?</td><td><b>a² + b² = c²</b></td></tr><tr><td>In the equation y = mx + c, what does c stand for?</td><td><b>The y-intercept</b></td></tr><tr><td>In the equation y = mx + c, what does m stand for?</td><td><b>The slope (gradient)</b></td></tr><tr><td>Splitting the middle term is a method of factorising which kind of expression?</td><td><b>A quadratic expression</b></td></tr><tr><td>About how many acres make one hectare?</td><td><b>2.47</b></td></tr><tr><td>About how many miles make one kilometre?</td><td><b>0.62</b></td></tr><tr><td>Which is the smallest prime number?</td><td><b>2</b></td></tr><tr><td>How many sides does a hexagon have?</td><td><b>6</b></td></tr><tr><td>How many sides does an octagon have?</td><td><b>8</b></td></tr><tr><td>What is the sum of the angles of a triangle?</td><td><b>180°</b></td></tr><tr><td>What is 0.004 × 0.5?</td><td><b>0.002</b></td></tr><tr><td>What comes next in the series 486, 162, 54, 18, 6, ...?</td><td><b>2</b></td></tr></tbody></table></div>"
+}
+],
+"Computer Science and Information Technology": [
+{
+"name": "Computer Abbreviations, Shortcuts and Units",
+"qs": [
+{
+"q": "What does CPU stand for?",
+"o": [
+"Computer Personal Unit",
+"Control Processing Utility",
+"Central Program Unit",
+"Central Processing Unit"
+],
+"a": 3,
+"ex": "The CPU carries out program instructions; its main parts are the control unit and the arithmetic logic unit (ALU)."
+},
+{
+"q": "What does RAM stand for?",
+"o": [
+"Read And Modify Memory",
+"Random Access Memory",
+"Rapid Action Memory",
+"Run Access Module"
+],
+"a": 1,
+"ex": "RAM is volatile: its contents are lost when the power goes off, unlike ROM or a hard disk."
+},
+{
+"q": "What does ROM stand for?",
+"o": [
+"Read-Only Memory",
+"Random Output Memory",
+"Rewritable Optical Memory",
+"Run-Only Module"
+],
+"a": 0,
+"ex": "ROM keeps its contents without power and holds start-up firmware such as the BIOS."
+},
+{
+"q": "What does BIOS stand for?",
+"o": [
+"Built-In Operating Software",
+"Basic Internal Office System",
+"Basic Input/Output System",
+"Binary Integrated Operating System"
+],
+"a": 2,
+"ex": "The BIOS (now usually UEFI) checks the hardware and loads the operating system when the computer starts."
+},
+{
+"q": "What does USB stand for?",
+"o": [
+"Universal Serial Bus",
+"User Serial Bridge",
+"Universal Storage Block",
+"Unified System Board"
+],
+"a": 0,
+"ex": "USB, introduced in 1996, connects keyboards, drives, phones and other devices and can also supply power."
+},
+{
+"q": "What does URL stand for?",
+"o": [
+"Uniform Resource Locator",
+"User Resource Library",
+"Universal Reference Link",
+"Unified Routing Line"
+],
+"a": 0,
+"ex": "A URL is a web address, such as https://www.example.com, giving the protocol and the location of a resource."
+},
+{
+"q": "What does HTTP stand for?",
+"o": [
+"High Transfer Text Process",
+"Hypertext Transfer Protocol",
+"Hyperlink Text Transmission Program",
+"Home Tool Transfer Protocol"
+],
+"a": 1,
+"ex": "HTTP carries web pages between servers and browsers; HTTPS is its encrypted (secure) form."
+},
+{
+"q": "What does HTML stand for?",
+"o": [
+"Hypertext Markup Language",
+"Hyperlink and Text Management Language",
+"High-level Text Machine Language",
+"Home Tool Markup Language"
+],
+"a": 0,
+"ex": "HTML describes the structure of web pages with tags; Tim Berners-Lee created it with the World Wide Web around 1990–91."
+},
+{
+"q": "What does LAN stand for?",
+"o": [
+"Large Access Network",
+"Linked Application Node",
+"Line Area Network",
+"Local Area Network"
+],
+"a": 3,
+"ex": "A LAN links computers in one building or campus; a WAN (wide area network) covers cities or countries."
+},
+{
+"q": "What does ISP stand for?",
+"o": [
+"Internet Service Provider",
+"Internal System Protocol",
+"Integrated Signal Processor",
+"Internet Security Program"
+],
+"a": 0,
+"ex": "An ISP, such as a broadband company or mobile operator, connects customers to the internet."
+},
+{
+"q": "What does PDF stand for?",
+"o": [
+"Personal Data Format",
+"Printed Data File",
+"Portable Document Format",
+"Public Document File"
+],
+"a": 2,
+"ex": "Adobe created PDF in 1993 so that a document looks the same on any device."
+},
+{
+"q": "What does GUI stand for?",
+"o": [
+"Graphical User Interface",
+"General Utility Instruction",
+"Guided User Input",
+"Graphic Unit Integration"
+],
+"a": 0,
+"ex": "A GUI uses windows, icons, menus and a pointer instead of typed commands, as in Windows."
+},
+{
+"q": "What does OCR stand for?",
+"o": [
+"Online Content Reader",
+"Optical Code Register",
+"Optical Character Recognition",
+"Output Character Routine"
+],
+"a": 2,
+"ex": "OCR software turns scanned or photographed text into editable text."
+},
+{
+"q": "What does MICR, used for processing cheques, stand for?",
+"o": [
+"Magnetic Input Control Routine",
+"Micro Ink Code Register",
+"Magnetic Ink Character Recognition",
+"Machine Integrated Card Reader"
+],
+"a": 2,
+"ex": "MICR characters printed in magnetic ink at the bottom of cheques let banks sort them by machine."
+},
+{
+"q": "What does ALU stand for?",
+"o": [
+"Arithmetic Logic Unit",
+"Address Location Unit",
+"Automatic Load Unit",
+"Advanced Language Utility"
+],
+"a": 0,
+"ex": "The ALU is the part of the CPU that does calculations and comparisons."
+},
+{
+"q": "What does DNS stand for?",
+"o": [
+"Domain Name System",
+"Direct Name Search",
+"Data Node Server",
+"Digital Network Service"
+],
+"a": 0,
+"ex": "DNS turns names such as example.com into the numeric IP addresses that computers use."
+},
+{
+"q": "What does SMTP stand for?",
+"o": [
+"Simple Media Transfer Program",
+"Simple Mail Transfer Protocol",
+"Secure Message Transmission Process",
+"Standard Mail Text Protocol"
+],
+"a": 1,
+"ex": "SMTP sends email between servers; POP3 and IMAP are used to receive it."
+},
+{
+"q": "What does FTP stand for?",
+"o": [
+"Fast Text Processing",
+"File Transmission Program",
+"Format Transfer Package",
+"File Transfer Protocol"
+],
+"a": 3,
+"ex": "FTP moves files between computers over a network."
+},
+{
+"q": "What does VoIP stand for?",
+"o": [
+"Virtual Online IP Phone",
+"Voice over Internet Protocol",
+"Voice Operated Input Processing",
+"Video over Internal Phone"
+],
+"a": 1,
+"ex": "VoIP carries phone calls over the internet; WhatsApp and Skype calls use it."
+},
+{
+"q": "What does VPN stand for?",
+"o": [
+"Virtual Private Network",
+"Verified Public Node",
+"Visual Personal Network",
+"Virtual Protocol Number"
+],
+"a": 0,
+"ex": "A VPN sends traffic through an encrypted tunnel to another server, hiding it from the local network."
+},
+{
+"q": "What does SSD stand for?",
+"o": [
+"System Startup Disk",
+"Secure Storage Device",
+"Super Speed Disk",
+"Solid-State Drive"
+],
+"a": 3,
+"ex": "An SSD stores data on flash memory with no moving parts, so it is faster and tougher than a hard disk drive (HDD)."
+},
+{
+"q": "What does LCD stand for?",
+"o": [
+"Low Current Device",
+"Light Colour Diode",
+"Linear Circuit Display",
+"Liquid Crystal Display"
+],
+"a": 3,
+"ex": "LCD screens use liquid crystals that control how light passes through; most are lit from behind by LEDs."
+},
+{
+"q": "What does DPI, used for printers and scanners, stand for?",
+"o": [
+"Display pixel intensity",
+"Data per image",
+"Dots per inch",
+"Digital print index"
+],
+"a": 2,
+"ex": "A higher DPI means finer detail in a printed or scanned image."
+},
+{
+"q": "What does IoT stand for?",
+"o": [
+"Internet over Telephone",
+"Integration of Technology",
+"Input-Output Terminal",
+"Internet of Things"
+],
+"a": 3,
+"ex": "The IoT is the network of everyday devices, such as meters, cameras and appliances, that are connected to the internet."
+},
+{
+"q": "What does JPEG stand for?",
+"o": [
+"Joint Photographic Experts Group",
+"Java Pixel Embedded Graphics",
+"Just Photo Exchange Graphic",
+"Joint Picture Encoding Graphics"
+],
+"a": 0,
+"ex": "JPEG is a compressed format for photographs, named after the committee that created it in 1992."
+},
+{
+"q": "How many bits make one byte?",
+"o": [
+"2",
+"4",
+"16",
+"8"
+],
+"a": 3,
+"ex": "A byte of 8 bits can hold 256 different values, enough for one character in ASCII."
+},
+{
+"q": "What is half a byte (4 bits) called?",
+"o": [
+"Nibble",
+"Word",
+"Bit",
+"Kilobit"
+],
+"a": 0,
+"ex": "A nibble holds one hexadecimal digit, 0 to F."
+},
+{
+"q": "In the binary system used for memory, one kilobyte equals how many bytes?",
+"o": [
+"1,000",
+"2,048",
+"512",
+"1,024"
+],
+"a": 3,
+"ex": "1,024 is 2 to the power 10; storage makers often count 1 KB as 1,000 bytes, so binary units are sometimes written KiB."
+},
+{
+"q": "Which of these units of storage is the largest?",
+"o": [
+"Megabyte",
+"Kilobyte",
+"Terabyte",
+"Gigabyte"
+],
+"a": 2,
+"ex": "Each step up is 1,024 times bigger: kilobyte, megabyte, gigabyte, terabyte, then petabyte."
+},
+{
+"q": "Which number system do computers use internally?",
+"o": [
+"Octal (base 8)",
+"Roman numerals",
+"Binary (base 2)",
+"Decimal (base 10)"
+],
+"a": 2,
+"ex": "Binary uses only 0 and 1, which match the off and on states of electronic switches."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to undo the last action?",
+"o": [
+"Ctrl+Z",
+"F5",
+"Alt+F4",
+"Ctrl+C"
+],
+"a": 0,
+"ex": "Ctrl+Y redoes what was undone."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+Z do?",
+"o": [
+"Print the document",
+"Redo an action that was undone",
+"Paste from the clipboard",
+"Undo the last action"
+],
+"a": 3,
+"ex": "Ctrl+Y redoes what was undone."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to redo an action that was undone?",
+"o": [
+"Ctrl+Y",
+"Ctrl+;",
+"F5",
+"Ctrl+N"
+],
+"a": 0,
+"ex": "Ctrl+Z undoes the last action and Ctrl+Y brings it back."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+Y do?",
+"o": [
+"Save the current file",
+"Switch between open windows",
+"Enter today’s date in an Excel cell",
+"Redo an action that was undone"
+],
+"a": 3,
+"ex": "Ctrl+Z undoes the last action and Ctrl+Y brings it back."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to select everything in a document or folder?",
+"o": [
+"Ctrl+I",
+"Ctrl+A",
+"F5",
+"Ctrl+P"
+],
+"a": 1,
+"ex": "The “A” stands for all."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+A do?",
+"o": [
+"Open an existing file",
+"Select everything in a document or folder",
+"Lock the computer",
+"Make selected text bold"
+],
+"a": 1,
+"ex": "The “A” stands for all."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to cut the selected text?",
+"o": [
+"Ctrl+X",
+"F7",
+"Ctrl+U",
+"Ctrl+P"
+],
+"a": 0,
+"ex": "Cut removes the selection to the clipboard; Ctrl+V pastes it elsewhere."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+X do?",
+"o": [
+"Start a PowerPoint slide show from the first slide",
+"Save the current file",
+"Cut the selected text",
+"Paste from the clipboard"
+],
+"a": 2,
+"ex": "Cut removes the selection to the clipboard; Ctrl+V pastes it elsewhere."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to copy the selected text?",
+"o": [
+"Ctrl+C",
+"F7",
+"Ctrl+O",
+"Ctrl+F"
+],
+"a": 0,
+"ex": "Copy leaves the selection in place and puts a copy on the clipboard."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+C do?",
+"o": [
+"Select everything in a document or folder",
+"Enter today’s date in an Excel cell",
+"Copy the selected text",
+"Underline selected text"
+],
+"a": 2,
+"ex": "Copy leaves the selection in place and puts a copy on the clipboard."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to paste from the clipboard?",
+"o": [
+"Ctrl+O",
+"Ctrl+M",
+"Ctrl+V",
+"Ctrl+E"
+],
+"a": 2,
+"ex": "Ctrl+V pastes whatever was last cut or copied."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+V do?",
+"o": [
+"Centre a paragraph in Word",
+"Open Task Manager directly",
+"Paste from the clipboard",
+"Redo an action that was undone"
+],
+"a": 2,
+"ex": "Ctrl+V pastes whatever was last cut or copied."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to print the document?",
+"o": [
+"Ctrl+C",
+"Ctrl+P",
+"Alt+=",
+"Ctrl+Y"
+],
+"a": 1,
+"ex": "Ctrl+P opens the print options in almost every program."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+P do?",
+"o": [
+"Print the document",
+"Find text in a document",
+"Redo an action that was undone",
+"Underline selected text"
+],
+"a": 0,
+"ex": "Ctrl+P opens the print options in almost every program."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to find text in a document?",
+"o": [
+"F12",
+"Ctrl+B",
+"Ctrl+M",
+"Ctrl+F"
+],
+"a": 3,
+"ex": "In Word, Ctrl+F opens the search pane; Ctrl+H opens Find and Replace."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+F do?",
+"o": [
+"Start a PowerPoint slide show from the current slide",
+"Find text in a document",
+"Print the document",
+"Paste from the clipboard"
+],
+"a": 1,
+"ex": "In Word, Ctrl+F opens the search pane; Ctrl+H opens Find and Replace."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to open Find and Replace in Word?",
+"o": [
+"Alt+=",
+"Shift+F5",
+"Ctrl+H",
+"Alt+F4"
+],
+"a": 2,
+"ex": "The Replace tab can change every instance of a word at once."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+H do?",
+"o": [
+"Lock the computer",
+"Open Find and Replace in Word",
+"Close the active window or program",
+"Print the document"
+],
+"a": 1,
+"ex": "The Replace tab can change every instance of a word at once."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to insert a hyperlink?",
+"o": [
+"Ctrl+Enter",
+"Ctrl+K",
+"Ctrl+B",
+"Ctrl+C"
+],
+"a": 1,
+"ex": "Ctrl+K opens the Insert Hyperlink box in Word, Excel and PowerPoint."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+K do?",
+"o": [
+"Open the Save As dialog box",
+"Insert a hyperlink",
+"Find text in a document",
+"Close the active window or program"
+],
+"a": 1,
+"ex": "Ctrl+K opens the Insert Hyperlink box in Word, Excel and PowerPoint."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to make selected text bold?",
+"o": [
+"Ctrl+B",
+"Ctrl+O",
+"Shift+F5",
+"Ctrl+X"
+],
+"a": 0,
+"ex": "Ctrl+I makes text italic and Ctrl+U underlines it."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+B do?",
+"o": [
+"Enter today’s date in an Excel cell",
+"Print the document",
+"Make selected text bold",
+"Make a cell reference absolute while editing an Excel formula"
+],
+"a": 2,
+"ex": "Ctrl+I makes text italic and Ctrl+U underlines it."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to make selected text italic?",
+"o": [
+"Ctrl+I",
+"F7",
+"Ctrl+A",
+"Ctrl+O"
+],
+"a": 0,
+"ex": "Ctrl+B makes text bold and Ctrl+U underlines it."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+I do?",
+"o": [
+"Centre a paragraph in Word",
+"Make selected text italic",
+"Open Task Manager directly",
+"Switch between open windows"
+],
+"a": 1,
+"ex": "Ctrl+B makes text bold and Ctrl+U underlines it."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to underline selected text?",
+"o": [
+"Ctrl+;",
+"F7",
+"Ctrl+U",
+"Ctrl+Y"
+],
+"a": 2,
+"ex": "Ctrl+B makes text bold and Ctrl+I italic."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+U do?",
+"o": [
+"Undo the last action",
+"Underline selected text",
+"Enter today’s date in an Excel cell",
+"Switch between open windows"
+],
+"a": 1,
+"ex": "Ctrl+B makes text bold and Ctrl+I italic."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to centre a paragraph in Word?",
+"o": [
+"Ctrl+P",
+"Alt+Tab",
+"Shift+F5",
+"Ctrl+E"
+],
+"a": 3,
+"ex": "Ctrl+L aligns left, Ctrl+R aligns right and Ctrl+J justifies."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+E do?",
+"o": [
+"Start a PowerPoint slide show from the first slide",
+"Open Task Manager directly",
+"Centre a paragraph in Word",
+"Make selected text italic"
+],
+"a": 2,
+"ex": "Ctrl+L aligns left, Ctrl+R aligns right and Ctrl+J justifies."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to justify a paragraph in Word?",
+"o": [
+"F4",
+"Ctrl+J",
+"Ctrl+A",
+"F2"
+],
+"a": 1,
+"ex": "Justified text lines up with both the left and the right margins."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+J do?",
+"o": [
+"Justify a paragraph in Word",
+"Underline selected text",
+"Make a cell reference absolute while editing an Excel formula",
+"Print the document"
+],
+"a": 0,
+"ex": "Justified text lines up with both the left and the right margins."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to insert a new slide in PowerPoint?",
+"o": [
+"Ctrl+H",
+"Ctrl+Z",
+"Ctrl+F",
+"Ctrl+M"
+],
+"a": 3,
+"ex": "The new slide appears after the current one."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+M do?",
+"o": [
+"Underline selected text",
+"Insert a new slide in PowerPoint",
+"Save the current file",
+"Switch between open windows"
+],
+"a": 1,
+"ex": "The new slide appears after the current one."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to start a PowerPoint slide show from the first slide?",
+"o": [
+"Alt+=",
+"F5",
+"Ctrl+M",
+"Ctrl+U"
+],
+"a": 1,
+"ex": "Shift+F5 starts from the current slide; Esc ends the show."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut F5 do?",
+"o": [
+"Make selected text bold",
+"Close the active window or program",
+"Edit the active cell in Excel",
+"Start a PowerPoint slide show from the first slide"
+],
+"a": 3,
+"ex": "Shift+F5 starts from the current slide; Esc ends the show."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to start a PowerPoint slide show from the current slide?",
+"o": [
+"Ctrl+U",
+"Ctrl+Y",
+"Shift+F5",
+"Ctrl+V"
+],
+"a": 2,
+"ex": "F5 alone starts from the first slide."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Shift+F5 do?",
+"o": [
+"Start a PowerPoint slide show from the current slide",
+"Underline selected text",
+"Open Find and Replace in Word",
+"Close the active window or program"
+],
+"a": 0,
+"ex": "F5 alone starts from the first slide."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to check spelling and grammar?",
+"o": [
+"Ctrl+P",
+"Ctrl+Y",
+"Alt+Tab",
+"F7"
+],
+"a": 3,
+"ex": "F7 opens the spelling and grammar check in Word and the spell check in Excel and PowerPoint."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut F7 do?",
+"o": [
+"Start a PowerPoint slide show from the first slide",
+"Find text in a document",
+"Check spelling and grammar",
+"Open Task Manager directly"
+],
+"a": 2,
+"ex": "F7 opens the spelling and grammar check in Word and the spell check in Excel and PowerPoint."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to open the Save As dialog box?",
+"o": [
+"F12",
+"Ctrl+H",
+"Ctrl+Shift+Esc",
+"Shift+F5"
+],
+"a": 0,
+"ex": "Ctrl+S saves the file under its current name."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut F12 do?",
+"o": [
+"Save the current file",
+"Close the active window or program",
+"Open the Save As dialog box",
+"Make selected text italic"
+],
+"a": 2,
+"ex": "Ctrl+S saves the file under its current name."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to save the current file?",
+"o": [
+"Ctrl+E",
+"Ctrl+S",
+"Ctrl+Enter",
+"Shift+F5"
+],
+"a": 1,
+"ex": "For a new file, Ctrl+S asks for a name and a place, like Save As."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+S do?",
+"o": [
+"Open an existing file",
+"Save the current file",
+"Copy the selected text",
+"Insert AutoSum in Excel"
+],
+"a": 1,
+"ex": "For a new file, Ctrl+S asks for a name and a place, like Save As."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to insert a page break in Word?",
+"o": [
+"Ctrl+Enter",
+"Ctrl+J",
+"Ctrl+C",
+"Ctrl+O"
+],
+"a": 0,
+"ex": "The text after the cursor moves to the top of a new page."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+Enter do?",
+"o": [
+"Lock the computer",
+"Underline selected text",
+"Insert a page break in Word",
+"Show the desktop"
+],
+"a": 2,
+"ex": "The text after the cursor moves to the top of a new page."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to close the active window or program?",
+"o": [
+"Alt+F4",
+"Ctrl+F",
+"Windows key+L",
+"Alt+="
+],
+"a": 0,
+"ex": "Ctrl+W closes only the current document or browser tab."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Alt+F4 do?",
+"o": [
+"Select everything in a document or folder",
+"Start a PowerPoint slide show from the current slide",
+"Save the current file",
+"Close the active window or program"
+],
+"a": 3,
+"ex": "Ctrl+W closes only the current document or browser tab."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to switch between open windows?",
+"o": [
+"Ctrl+Y",
+"Alt+Tab",
+"Alt+=",
+"Ctrl+K"
+],
+"a": 1,
+"ex": "Hold Alt and press Tab repeatedly to move through the open windows."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Alt+Tab do?",
+"o": [
+"Open a new blank document",
+"Copy the selected text",
+"Switch between open windows",
+"Undo the last action"
+],
+"a": 2,
+"ex": "Hold Alt and press Tab repeatedly to move through the open windows."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to open Task Manager directly?",
+"o": [
+"Ctrl+Shift+Esc",
+"Alt+F4",
+"Ctrl+K",
+"Ctrl+M"
+],
+"a": 0,
+"ex": "Task Manager shows running programs and can close one that has stopped responding."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+Shift+Esc do?",
+"o": [
+"Make a cell reference absolute while editing an Excel formula",
+"Open Task Manager directly",
+"Check spelling and grammar",
+"Justify a paragraph in Word"
+],
+"a": 1,
+"ex": "Task Manager shows running programs and can close one that has stopped responding."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to lock the computer?",
+"o": [
+"Windows key+L",
+"Shift+F5",
+"Ctrl+C",
+"Windows key+D"
+],
+"a": 0,
+"ex": "Locking keeps programs running but needs the password or PIN to get back in."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Windows key+L do?",
+"o": [
+"Check spelling and grammar",
+"Make a cell reference absolute while editing an Excel formula",
+"Insert AutoSum in Excel",
+"Lock the computer"
+],
+"a": 3,
+"ex": "Locking keeps programs running but needs the password or PIN to get back in."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to show the desktop?",
+"o": [
+"Alt+=",
+"Alt+Tab",
+"Windows key+D",
+"F2"
+],
+"a": 2,
+"ex": "Pressing it again brings the windows back."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Windows key+D do?",
+"o": [
+"Open the Save As dialog box",
+"Undo the last action",
+"Show the desktop",
+"Insert a page break in Word"
+],
+"a": 2,
+"ex": "Pressing it again brings the windows back."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to enter today’s date in an Excel cell?",
+"o": [
+"Ctrl+V",
+"F2",
+"Ctrl+;",
+"Ctrl+N"
+],
+"a": 2,
+"ex": "Ctrl+Shift+; enters the current time."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+; do?",
+"o": [
+"Enter today’s date in an Excel cell",
+"Open the Save As dialog box",
+"Cut the selected text",
+"Open Task Manager directly"
+],
+"a": 0,
+"ex": "Ctrl+Shift+; enters the current time."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to make a cell reference absolute while editing an Excel formula?",
+"o": [
+"Windows key+L",
+"Shift+F5",
+"Ctrl+E",
+"F4"
+],
+"a": 3,
+"ex": "F4 adds dollar signs, turning A1 into $A$1, so the reference does not change when the formula is copied."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut F4 do?",
+"o": [
+"Cut the selected text",
+"Make a cell reference absolute while editing an Excel formula",
+"Print the document",
+"Switch between open windows"
+],
+"a": 1,
+"ex": "F4 adds dollar signs, turning A1 into $A$1, so the reference does not change when the formula is copied."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to edit the active cell in Excel?",
+"o": [
+"F2",
+"Ctrl+X",
+"Ctrl+V",
+"Ctrl+J"
+],
+"a": 0,
+"ex": "F2 puts the cursor at the end of the cell’s contents; in File Explorer it renames the selected file."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut F2 do?",
+"o": [
+"Copy the selected text",
+"Select everything in a document or folder",
+"Undo the last action",
+"Edit the active cell in Excel"
+],
+"a": 3,
+"ex": "F2 puts the cursor at the end of the cell’s contents; in File Explorer it renames the selected file."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to insert AutoSum in Excel?",
+"o": [
+"Ctrl+A",
+"Alt+=",
+"Ctrl+X",
+"F5"
+],
+"a": 1,
+"ex": "AutoSum puts in a SUM formula for the numbers above or to the left."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Alt+= do?",
+"o": [
+"Insert AutoSum in Excel",
+"Undo the last action",
+"Save the current file",
+"Open a new blank document"
+],
+"a": 0,
+"ex": "AutoSum puts in a SUM formula for the numbers above or to the left."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to open a new blank document?",
+"o": [
+"Ctrl+I",
+"Ctrl+P",
+"Ctrl+N",
+"Ctrl+C"
+],
+"a": 2,
+"ex": "Ctrl+O opens an existing file."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+N do?",
+"o": [
+"Redo an action that was undone",
+"Open a new blank document",
+"Edit the active cell in Excel",
+"Start a PowerPoint slide show from the first slide"
+],
+"a": 1,
+"ex": "Ctrl+O opens an existing file."
+},
+{
+"q": "In MS Office or Windows, which keyboard shortcut is used to open an existing file?",
+"o": [
+"Ctrl+H",
+"Ctrl+O",
+"Ctrl+U",
+"Ctrl+N"
+],
+"a": 1,
+"ex": "Ctrl+N creates a new blank file."
+},
+{
+"q": "In MS Office or Windows, what does the shortcut Ctrl+O do?",
+"o": [
+"Open an existing file",
+"Redo an action that was undone",
+"Print the document",
+"Find text in a document"
+],
+"a": 0,
+"ex": "Ctrl+N creates a new blank file."
+}
+],
+"notice": "Written by Justujuu for PPSC’s General Knowledge paper after comparing past PMS GK papers with this question bank. Stable facts only; read the quick-revision table in the notes first.",
+"notes": "<p>Quick-revision table: read it once, then test yourself.</p><div class=\"tscroll\"><table class=\"qfacts\"><tbody><tr><td>What does CPU stand for?</td><td><b>Central Processing Unit</b><br><small>The CPU carries out program instructions; its main parts are the control unit and the arithmetic logic unit (ALU).</small></td></tr><tr><td>What does RAM stand for?</td><td><b>Random Access Memory</b><br><small>RAM is volatile: its contents are lost when the power goes off, unlike ROM or a hard disk.</small></td></tr><tr><td>What does ROM stand for?</td><td><b>Read-Only Memory</b><br><small>ROM keeps its contents without power and holds start-up firmware such as the BIOS.</small></td></tr><tr><td>What does BIOS stand for?</td><td><b>Basic Input/Output System</b><br><small>The BIOS (now usually UEFI) checks the hardware and loads the operating system when the computer starts.</small></td></tr><tr><td>What does USB stand for?</td><td><b>Universal Serial Bus</b><br><small>USB, introduced in 1996, connects keyboards, drives, phones and other devices and can also supply power.</small></td></tr><tr><td>What does URL stand for?</td><td><b>Uniform Resource Locator</b><br><small>A URL is a web address, such as https://www.example.com, giving the protocol and the location of a resource.</small></td></tr><tr><td>What does HTTP stand for?</td><td><b>Hypertext Transfer Protocol</b><br><small>HTTP carries web pages between servers and browsers; HTTPS is its encrypted (secure) form.</small></td></tr><tr><td>What does HTML stand for?</td><td><b>Hypertext Markup Language</b><br><small>HTML describes the structure of web pages with tags; Tim Berners-Lee created it with the World Wide Web around 1990–91.</small></td></tr><tr><td>What does LAN stand for?</td><td><b>Local Area Network</b><br><small>A LAN links computers in one building or campus; a WAN (wide area network) covers cities or countries.</small></td></tr><tr><td>What does ISP stand for?</td><td><b>Internet Service Provider</b><br><small>An ISP, such as a broadband company or mobile operator, connects customers to the internet.</small></td></tr><tr><td>What does PDF stand for?</td><td><b>Portable Document Format</b><br><small>Adobe created PDF in 1993 so that a document looks the same on any device.</small></td></tr><tr><td>What does GUI stand for?</td><td><b>Graphical User Interface</b><br><small>A GUI uses windows, icons, menus and a pointer instead of typed commands, as in Windows.</small></td></tr><tr><td>What does OCR stand for?</td><td><b>Optical Character Recognition</b><br><small>OCR software turns scanned or photographed text into editable text.</small></td></tr><tr><td>What does MICR, used for processing cheques, stand for?</td><td><b>Magnetic Ink Character Recognition</b><br><small>MICR characters printed in magnetic ink at the bottom of cheques let banks sort them by machine.</small></td></tr><tr><td>What does ALU stand for?</td><td><b>Arithmetic Logic Unit</b><br><small>The ALU is the part of the CPU that does calculations and comparisons.</small></td></tr><tr><td>What does DNS stand for?</td><td><b>Domain Name System</b><br><small>DNS turns names such as example.com into the numeric IP addresses that computers use.</small></td></tr><tr><td>What does SMTP stand for?</td><td><b>Simple Mail Transfer Protocol</b><br><small>SMTP sends email between servers; POP3 and IMAP are used to receive it.</small></td></tr><tr><td>What does FTP stand for?</td><td><b>File Transfer Protocol</b><br><small>FTP moves files between computers over a network.</small></td></tr><tr><td>What does VoIP stand for?</td><td><b>Voice over Internet Protocol</b><br><small>VoIP carries phone calls over the internet; WhatsApp and Skype calls use it.</small></td></tr><tr><td>What does VPN stand for?</td><td><b>Virtual Private Network</b><br><small>A VPN sends traffic through an encrypted tunnel to another server, hiding it from the local network.</small></td></tr><tr><td>What does SSD stand for?</td><td><b>Solid-State Drive</b><br><small>An SSD stores data on flash memory with no moving parts, so it is faster and tougher than a hard disk drive (HDD).</small></td></tr><tr><td>What does LCD stand for?</td><td><b>Liquid Crystal Display</b><br><small>LCD screens use liquid crystals that control how light passes through; most are lit from behind by LEDs.</small></td></tr><tr><td>What does DPI, used for printers and scanners, stand for?</td><td><b>Dots per inch</b><br><small>A higher DPI means finer detail in a printed or scanned image.</small></td></tr><tr><td>What does IoT stand for?</td><td><b>Internet of Things</b><br><small>The IoT is the network of everyday devices, such as meters, cameras and appliances, that are connected to the internet.</small></td></tr><tr><td>What does JPEG stand for?</td><td><b>Joint Photographic Experts Group</b><br><small>JPEG is a compressed format for photographs, named after the committee that created it in 1992.</small></td></tr><tr><td>How many bits make one byte?</td><td><b>8</b><br><small>A byte of 8 bits can hold 256 different values, enough for one character in ASCII.</small></td></tr><tr><td>What is half a byte (4 bits) called?</td><td><b>Nibble</b><br><small>A nibble holds one hexadecimal digit, 0 to F.</small></td></tr><tr><td>In the binary system used for memory, one kilobyte equals how many bytes?</td><td><b>1,024</b><br><small>1,024 is 2 to the power 10; storage makers often count 1 KB as 1,000 bytes, so binary units are sometimes written KiB.</small></td></tr><tr><td>Which of these units of storage is the largest?</td><td><b>Terabyte</b><br><small>Each step up is 1,024 times bigger: kilobyte, megabyte, gigabyte, terabyte, then petabyte.</small></td></tr><tr><td>Which number system do computers use internally?</td><td><b>Binary (base 2)</b><br><small>Binary uses only 0 and 1, which match the off and on states of electronic switches.</small></td></tr><tr><td>undo the last action</td><td><b>Ctrl+Z</b><br><small>Ctrl+Y redoes what was undone.</small></td></tr><tr><td>redo an action that was undone</td><td><b>Ctrl+Y</b><br><small>Ctrl+Z undoes the last action and Ctrl+Y brings it back.</small></td></tr><tr><td>select everything in a document or folder</td><td><b>Ctrl+A</b><br><small>The “A” stands for all.</small></td></tr><tr><td>cut the selected text</td><td><b>Ctrl+X</b><br><small>Cut removes the selection to the clipboard; Ctrl+V pastes it elsewhere.</small></td></tr><tr><td>copy the selected text</td><td><b>Ctrl+C</b><br><small>Copy leaves the selection in place and puts a copy on the clipboard.</small></td></tr><tr><td>paste from the clipboard</td><td><b>Ctrl+V</b><br><small>Ctrl+V pastes whatever was last cut or copied.</small></td></tr><tr><td>print the document</td><td><b>Ctrl+P</b><br><small>Ctrl+P opens the print options in almost every program.</small></td></tr><tr><td>find text in a document</td><td><b>Ctrl+F</b><br><small>In Word, Ctrl+F opens the search pane; Ctrl+H opens Find and Replace.</small></td></tr><tr><td>open Find and Replace in Word</td><td><b>Ctrl+H</b><br><small>The Replace tab can change every instance of a word at once.</small></td></tr><tr><td>insert a hyperlink</td><td><b>Ctrl+K</b><br><small>Ctrl+K opens the Insert Hyperlink box in Word, Excel and PowerPoint.</small></td></tr><tr><td>make selected text bold</td><td><b>Ctrl+B</b><br><small>Ctrl+I makes text italic and Ctrl+U underlines it.</small></td></tr><tr><td>make selected text italic</td><td><b>Ctrl+I</b><br><small>Ctrl+B makes text bold and Ctrl+U underlines it.</small></td></tr><tr><td>underline selected text</td><td><b>Ctrl+U</b><br><small>Ctrl+B makes text bold and Ctrl+I italic.</small></td></tr><tr><td>centre a paragraph in Word</td><td><b>Ctrl+E</b><br><small>Ctrl+L aligns left, Ctrl+R aligns right and Ctrl+J justifies.</small></td></tr><tr><td>justify a paragraph in Word</td><td><b>Ctrl+J</b><br><small>Justified text lines up with both the left and the right margins.</small></td></tr><tr><td>insert a new slide in PowerPoint</td><td><b>Ctrl+M</b><br><small>The new slide appears after the current one.</small></td></tr><tr><td>start a PowerPoint slide show from the first slide</td><td><b>F5</b><br><small>Shift+F5 starts from the current slide; Esc ends the show.</small></td></tr><tr><td>start a PowerPoint slide show from the current slide</td><td><b>Shift+F5</b><br><small>F5 alone starts from the first slide.</small></td></tr><tr><td>check spelling and grammar</td><td><b>F7</b><br><small>F7 opens the spelling and grammar check in Word and the spell check in Excel and PowerPoint.</small></td></tr><tr><td>open the Save As dialog box</td><td><b>F12</b><br><small>Ctrl+S saves the file under its current name.</small></td></tr><tr><td>save the current file</td><td><b>Ctrl+S</b><br><small>For a new file, Ctrl+S asks for a name and a place, like Save As.</small></td></tr><tr><td>insert a page break in Word</td><td><b>Ctrl+Enter</b><br><small>The text after the cursor moves to the top of a new page.</small></td></tr><tr><td>close the active window or program</td><td><b>Alt+F4</b><br><small>Ctrl+W closes only the current document or browser tab.</small></td></tr><tr><td>switch between open windows</td><td><b>Alt+Tab</b><br><small>Hold Alt and press Tab repeatedly to move through the open windows.</small></td></tr><tr><td>open Task Manager directly</td><td><b>Ctrl+Shift+Esc</b><br><small>Task Manager shows running programs and can close one that has stopped responding.</small></td></tr><tr><td>lock the computer</td><td><b>Windows key+L</b><br><small>Locking keeps programs running but needs the password or PIN to get back in.</small></td></tr><tr><td>show the desktop</td><td><b>Windows key+D</b><br><small>Pressing it again brings the windows back.</small></td></tr><tr><td>enter today’s date in an Excel cell</td><td><b>Ctrl+;</b><br><small>Ctrl+Shift+; enters the current time.</small></td></tr><tr><td>make a cell reference absolute while editing an Excel formula</td><td><b>F4</b><br><small>F4 adds dollar signs, turning A1 into $A$1, so the reference does not change when the formula is copied.</small></td></tr><tr><td>edit the active cell in Excel</td><td><b>F2</b><br><small>F2 puts the cursor at the end of the cell’s contents; in File Explorer it renames the selected file.</small></td></tr><tr><td>insert AutoSum in Excel</td><td><b>Alt+=</b><br><small>AutoSum puts in a SUM formula for the numbers above or to the left.</small></td></tr><tr><td>open a new blank document</td><td><b>Ctrl+N</b><br><small>Ctrl+O opens an existing file.</small></td></tr><tr><td>open an existing file</td><td><b>Ctrl+O</b><br><small>Ctrl+N creates a new blank file.</small></td></tr></tbody></table></div>"
 }
 ]
 }
