@@ -74,6 +74,18 @@ for _f in (GK26, os.path.join(os.path.dirname(SRC_JSON), 'gk_extra.json')):
         _sj['topics'] = (_new + _sj['topics']) if _sn == 'Current Affairs' else (_sj['topics'] + _new)
         GK26_TOPICS.setdefault(_sn, []).extend(t['name'] for t in _tps)
 
+# ---------- Pre-Partition History (owner's notes + 400 explained MCQs, Dec 2026; parse_prepartition.py -> prepartition.json) ----------
+# PMS Paper VII (Pakistan Studies-I) and CSS Pakistan Affairs; placed right after Pakistan Studies in the subject list.
+_PPF = os.path.join(os.path.dirname(SRC_JSON), 'prepartition.json')
+PREP = json.load(open(_PPF, encoding='utf-8')) if os.path.exists(_PPF) else None
+PREP_NAME = PREP['subject'] if PREP else None
+if PREP:
+    _i = next(i for i, x in enumerate(data) if x['name'] == 'Pakistan Studies')
+    data.insert(_i + 1, {'name': PREP_NAME, 'prep': True, 'topics': [{'name': t['name'], 'qs': t['qs']} for t in PREP['topics']],
+                         'notes_intro': 'History of the subcontinent before 1947, for PMS Paper VII (Pakistan Studies-I) and CSS Pakistan Affairs, with answers to past CSS questions. Read the chapter, then test yourself.'})
+    for t in PREP['topics']:
+        if t['notes']: NOTES[f"{PREP_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
+
 # ---------- LAW-GAT (HEC Law Graduate Assessment Test) ----------
 GAT = json.load(open(sys.argv[8], encoding='utf-8')) if len(sys.argv) > 8 else None
 GAT_NAME = 'LAW-GAT'
@@ -544,6 +556,21 @@ EXAMS += [
             ('Mixed Urdu', 15, [('Urdu', 'Mixed Urdu')])],
   'note': 'Paper V is a written paper, so this is MCQ practice, not a mock of the paper. It checks the grammar, correct usage, idioms, proverbs, literary terms and writers you need for it, with real Urdu questions from past PPSC papers mixed in; prepare the essay, précis, comprehension and translation from the Urdu notes.'},
 ]
+if PREP:   # PMS Paper VII: Pakistan Studies-I (25 MCQs + 75 written): MCQ practice for the objective part
+    _PT = [t['name'] for t in PREP['topics']]
+    _pk = lambda *names: [k for k in names if k in TOPIC]
+    EXAMS.append(
+     {'slug': 'ppsc-pms-pakistan-studies-1', 'short': 'PMS Pakistan Studies-I', 'org': 'PPSC', 'practice': True,
+      'title': 'PPSC PMS 2026: Pakistan Studies-I Paper (Paper VII)', 'badge': 'Phase II paper: dates awaited', 'closing': '30 November 2026 (closed)',
+      'intro': 'Pakistan Studies-I is Paper VII of the new PMS pattern: the history of Pakistan before and after independence, with 25 marks of MCQs and 75 marks of written answers. This MCQ practice has 25 questions, like the objective part; for the written part read the pre-partition history notes and the past CSS answers in them.',
+      'facts': PMS_FACTS[:2] + [('Paper', 'Paper VII, 100 marks: 25 marks MCQs + 75 marks written')] + PMS_FACTS[2:], 'source': PMS_SRC,
+      'extra': PMS_SYL_LINK + f'<h3>Study notes</h3><p>Chapter-wise notes from Muslim rule to the Radcliffe Award, with answers to past CSS questions on Iqbal, the Congress ministries, the 3rd June Plan and Jinnah’s leadership.</p><p><a class="btn" href="../mcqs/{slugify(PREP_NAME)}.html">Pre-partition history: notes and MCQs</a></p>',
+      'full': 25, 'mins': 30, 'neg': 0.25,
+      'areas': [('Ideology of Pakistan and Muslim rule', 6, [(PREP_NAME, t) for t in _PT[0:4]] + _pk(('Pakistan Studies', 'Muslim Rule in the Subcontinent: Arabs, Sultans and Mughals')), []),
+                ('British rule, reform and the Muslim League (1757–1909)', 5, [(PREP_NAME, t) for t in _PT[4:6]] + _pk(('Pakistan Studies', 'British India: Company Rule, Governors-General and Reforms')), []),
+                ('Freedom movement and the creation of Pakistan (1909–1947)', 8, [(PREP_NAME, t) for t in _PT[6:9]] + _pk(('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah'), ('Pakistan Studies', 'Allama Muhammad Iqbal'), ('Pakistan Studies', 'Maulana Muhammad Ali Jauhar')), []),
+                ('Pakistan after independence', 6, _pk(('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Liaquat Ali Khan'), ('Constitutional Law', 'Constitutional History of Pakistan')), ['pakistan-affairs', 'constitution'])],
+      'note': 'Paper VII has 25 marks of MCQs and 75 of written answers, so this is MCQ practice, not a mock of the whole paper. The split between the parts of history is our estimate; PPSC gives none.'})
 rnd = random.Random(11)
 # HEC LAW-GAT: mock follows the HEC syllabus distribution of 100 MCQs
 if GAT:
@@ -1853,7 +1880,7 @@ CSS_COMP = [
    'Security: the nuclear programme, national security, non-traditional threats, proxy wars, the war on terror, challenges to sovereignty and national interest.',
    'Foreign relations: the region, SAARC, ECO and SCO, foreign policy after 9/11, relations with neighbours, Pakistan-India relations, Kashmir, Afghanistan since 1979, Palestine.',
    'Society: ethnic issues and national integration, water and hydropolitics, poverty, education, health and sanitation.'],
-  links(sjl('Pakistan Studies'), sjl('Pakistan Economy and Development', 'Pakistan Economy'), sjl('Geography'), sjl('Constitutional Law'))),
+  links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies'), sjl('Pakistan Economy and Development', 'Pakistan Economy'), sjl('Geography'), sjl('Constitutional Law'))),
  ('is', 'Islamic Studies (100 marks), or Comparative Study of Major Religions for non-Muslims', [
    'Introduction to Islam: Din, beliefs, fundamentals and worship, and their effect on the individual and society.',
    'The Sirah of the Holy Prophet (PBUH) as a role model: individual, diplomat, educator, military strategist and peacemaker.',
@@ -1904,7 +1931,7 @@ CSS_PAPERS = [  # FPSC's own question-paper files (Competitive Examination, comp
 ]
 PRACT = {'English Essay': '<a href="english/essay-corner.html">Essay corner</a>', 'English (Precis and Composition)': '<a href="english/precis-corner.html">Precis corner</a>',
          'General Science and Ability': sjl('Physical Sciences', 'Science MCQs'), 'Current Affairs': sjl('Current Affairs', 'Current Affairs MCQs'),
-         'Pakistan Affairs': sjl('Pakistan Studies', 'Pakistan Studies MCQs'), 'Islamic Studies': sjl('Islamic Studies', 'Islamic Studies MCQs'), 'Comparative Study of Major Religions': ''}
+         'Pakistan Affairs': links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies', 'Pakistan Studies MCQs')), 'Islamic Studies': sjl('Islamic Studies', 'Islamic Studies MCQs'), 'Comparative Study of Major Religions': ''}
 def paper_row(n, f):
     return [f'<a href="{U}{f}" target="_blank" rel="noopener">{e(n)}</a>', PRACT.get(n, '')]
 css_pp = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Past papers</p>
@@ -1926,7 +1953,7 @@ PMS_PAPERS = [
  ('IV', 'English (Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="english/precis-corner.html">Precis and Composition corner</a> · ' + sjl('English', 'English MCQs')),
  ('V', 'Urdu (Essay, Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="notes/urdu-zaban-o-adab.html">Urdu notes</a> · <a href="exams/ppsc-pms-urdu.html">Urdu MCQ practice</a>'),
  ('VI', 'Islamic Studies (Ethics for non-Muslim candidates)', '25 MCQs + 75 subjective', sjl('Islamic Studies', 'Islamic Studies MCQs and notes')),
- ('VII', 'Pakistan Studies-I: history of Pakistan before and after independence', '25 MCQs + 75 subjective', sjl('Pakistan Studies', 'Pakistan Studies and the four leaders')),
+ ('VII', 'Pakistan Studies-I: history of Pakistan before and after independence', '25 MCQs + 75 subjective', links(sjl('Pre-Partition History', 'Pre-partition history notes and MCQs'), '<a href="exams/ppsc-pms-pakistan-studies-1.html">Paper VII MCQ practice</a>', sjl('Pakistan Studies', 'Pakistan Studies and the four leaders'))),
  ('VIII', 'Pakistan Studies-II: geography, society, culture, institutions and governance', '25 MCQs + 75 subjective', links(sjl('Geography'), sjl('Constitutional Law'), sjl('Pakistan Studies'))),
  ('IX', 'International Affairs', '25 MCQs + 75 subjective', links(sjl('Current Affairs'), sjl('International Organizations'), '<a href="international-events.html">International Events</a>')),
  ('X', 'Economy and Development', '25 MCQs + 75 subjective', '<a href="exams/ppsc-pms-pakistan-economy-and-development.html">Economy MCQ practice</a> · ' + sjl('Pakistan Economy and Development', 'notes and MCQs')),
@@ -2064,8 +2091,8 @@ if MART:
 
 # ---------- CSS 2027 written exam (from 27 Jan 2027) preparation page ----------
 CSSWEEKS = [
- ('Week 1', '6 to 12 December', 'Start: diagnostic test and Pakistan Affairs', ['<a href="english/diagnostic.html">English diagnostic test</a>', '<a href="english/essay-corner.html">Essay corner, level 1</a>', sjl('Pakistan Studies'), sjl('Constitutional Law')],
-  'Take the diagnostic test first: it shows which parts of English need the most work. Then read Pakistan Affairs: ideology, the freedom movement, constitutional history and the amendments.'),
+ ('Week 1', '6 to 12 December', 'Start: diagnostic test and Pakistan Affairs', ['<a href="english/diagnostic.html">English diagnostic test</a>', '<a href="english/essay-corner.html">Essay corner, level 1</a>', sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies'), sjl('Constitutional Law')],
+  'Take the diagnostic test first: it shows which parts of English need the most work. Then read Pakistan Affairs: ideology, the freedom movement (the pre-partition history notes include answers to past CSS questions), constitutional history and the amendments.'),
  ('Week 2', '13 to 19 December', 'Current Affairs: Pakistan at home and abroad', [sjl(CA, 'Current Affairs topics')] + [f'<a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, [])[:3]] + [sjl('International Organizations')],
   'Domestic politics and economy, and Pakistan’s relations with India, China, Afghanistan, Iran, the Gulf, Russia and the United States. Note two or three recent facts for each.'),
  ('Week 3', '20 to 26 December', 'Global issues, economy and the region', ['<a href="international-events.html">International Events explained</a>', sjl('Pakistan Economy and Development', 'Pakistan Economy'), sjl('Geography', 'Geography of Pakistan and the world')],

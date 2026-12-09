@@ -84,6 +84,8 @@ RULES = [
  ('Current Affairs', r'Environment', ['environment']),
  ('International Organizations', None, ['international-organizations']),
  ('Pakistan Studies', None, ['pakistan-affairs']),
+ ('Pre-Partition History', None, ['pakistan-affairs']),
+ ('Pre-Partition History', r'^(Early Muslim|The Delhi|The Mughal|European)', ['world-history']),
  ('Pakistan Studies', r'^(Muslim Rule|British India)', ['world-history']),
  ('Islamic Studies', r'^World Religions', ['general-knowledge']),
  ('General', r'^Pakistani Personalities', ['pakistan-affairs']),
