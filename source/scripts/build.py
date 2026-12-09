@@ -526,13 +526,13 @@ ECO = 'Pakistan Economy and Development'
 eco_t = docs(ECO); eco_n = [100 // len(eco_t)] * len(eco_t)
 for i in range(100 - sum(eco_n)): eco_n[i] += 1
 EXAMS += [
- {'slug': 'ppsc-pms-pakistan-economy-and-development', 'short': 'PMS Economy and Development', 'org': 'PPSC',
+ {'slug': 'ppsc-pms-pakistan-economy-and-development', 'short': 'PMS Economy and Development', 'org': 'PPSC', 'practice': True,
   'title': 'PPSC PMS 2026: Pakistan Economy and Development Paper', 'badge': 'Phase II paper: dates awaited', 'closing': '30 November 2026 (closed)',
-  'intro': 'Economy and Development is Paper X of the new PMS pattern: 25 marks of MCQs and 75 marks of written answers. Every part of it below has its own MCQs and study notes on this site, and the mock test draws from all of them.',
+  'intro': 'Economy and Development is Paper X of the new PMS pattern: 25 marks of MCQs and 75 marks of written answers. Every part of it below has its own MCQs and study notes on this site, and the MCQ practice test draws from all of them. It is MCQ practice, not a mock of Paper X, which is mostly written.',
   'facts': PMS_FACTS[:2] + [('Paper', 'Paper X, 100 marks: 25 marks MCQs + 75 marks written')] + PMS_FACTS[2:], 'source': PMS_SRC, 'extra': PMS_SYL_LINK, 'full': 100, 'mins': 100,
   'areas': [(t, eco_n[i], [(ECO, t)]) for i, t in enumerate(eco_t)],
-  'note': 'The mock spreads 100 questions evenly across the parts of the syllabus to build the knowledge for both parts of Paper X. In the exam the MCQ part is 25 marks; the other 75 marks are written answers, so read the study notes for each part too.'},
- {'slug': 'ppsc-pms-urdu', 'short': 'PMS Urdu', 'org': 'PPSC', 'ur': True,
+  'note': 'The MCQ practice spreads 100 questions evenly across the parts of the syllabus to build the knowledge for both parts of Paper X. In the exam the MCQ part is 25 marks; the other 75 marks are written answers, so read the study notes for each part too.'},
+ {'slug': 'ppsc-pms-urdu', 'short': 'PMS Urdu', 'org': 'PPSC', 'ur': True, 'practice': True,
   'title': 'PPSC PMS 2026: Urdu Paper', 'badge': 'Phase II paper: dates awaited', 'closing': '30 November 2026 (closed)',
   'intro': 'Urdu is Paper V of the new PMS pattern, a written paper. Practise grammar, correct usage, idioms, proverbs and Urdu literature here, and read the full Urdu Zaban o Adab notes for the written part.',
   'facts': PMS_FACTS[:2] + [('Paper', 'Paper V, 100 marks, written (essay, precis, comprehension, grammar, translation)')] + PMS_FACTS[2:], 'source': PMS_SRC,
@@ -542,7 +542,7 @@ EXAMS += [
             ('Literary genres and figures of speech', 20, [('Urdu', 'Urdu Literary Genres and Figures of Speech')] if ('Urdu', 'Urdu Literary Genres and Figures of Speech') in TOPIC else []),
             ('Writers, their titles and works', 20, [('Urdu', 'Urdu Literature: Writers, Titles and Works')] if ('Urdu', 'Urdu Literature: Writers, Titles and Works') in TOPIC else []),
             ('Mixed Urdu', 15, [('Urdu', 'Mixed Urdu')])],
-  'note': 'Paper V is a written paper. This practice test checks the grammar, correct usage, idioms, proverbs, literary terms and writers you need for it, with real Urdu questions from past PPSC papers mixed in; prepare the essay, précis, comprehension and translation from the Urdu notes.'},
+  'note': 'Paper V is a written paper, so this is MCQ practice, not a mock of the paper. It checks the grammar, correct usage, idioms, proverbs, literary terms and writers you need for it, with real Urdu questions from past PPSC papers mixed in; prepare the essay, précis, comprehension and translation from the Urdu notes.'},
 ]
 rnd = random.Random(11)
 # HEC LAW-GAT: mock follows the HEC syllabus distribution of 100 MCQs
@@ -720,7 +720,7 @@ EXAMS.append(
             ('Written exam dates', '9 to 12 February 2027, 10:00 to 11:00 am each day (provisional; KPPSC sends call letters about 15 days before)')],
   'source': 'KPPSC Advertisement No. 07/2026 and KPPSC’s 3rd Schedule 2027 for the written examination (Adv 07/2026, S.No. 1). Always confirm dates and your centre on kppsc.gov.pk.',
   'extra': '<h3>The four written papers</h3><div class="scroll"><table><thead><tr><th>Date (2027)</th><th>Paper</th><th class="num">Marks</th><th>Prepare on Justujuu</th></tr></thead><tbody>'
-           '<tr><td>Tue 9 February</td><td>Urdu Essay and Comprehension</td><td class="num">75</td><td><a href="../mcqs/urdu.html">Urdu grammar, idioms and literature</a> and the <a href="ppsc-pms-urdu.html">Urdu mock</a></td></tr>'
+           '<tr><td>Tue 9 February</td><td>Urdu Essay and Comprehension</td><td class="num">75</td><td><a href="../mcqs/urdu.html">Urdu grammar, idioms and literature</a> and <a href="ppsc-pms-urdu.html">Urdu MCQ practice</a></td></tr>'
            '<tr><td>Wed 10 February</td><td>English Essay and Comprehension</td><td class="num">75</td><td><a href="../english/essay-corner.html">Essay corner</a>, <a href="../english/precis-corner.html">Precis and comprehension corner</a> and the <a href="../english/essay-examiner.html">Essay examiner</a></td></tr>'
            '<tr><td>Thu 11 February</td><td>General Knowledge and Current Affairs</td><td class="num">50</td><td><a href="../mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html">Khyber Pakhtunkhwa facts</a>, <a href="../mcqs/current-affairs.html">Current Affairs 2026</a> and the mock below</td></tr>'
            '<tr><td>Fri 12 February</td><td>Computer Literacy: MS Word, PowerPoint, Excel, internet and email</td><td class="num">50</td><td><a href="../mcqs/computer-science-and-information-technology.html">Computer MCQs and notes</a> and the mock below</td></tr>'
@@ -834,7 +834,7 @@ cards = ''.join(f'''<a class="card" href="mcqs/{s["slug"]}.html"><h3>{e(s["name"
 def exam_card(ex, root=''):
     b = f'<span class="badge{"" if ex["closing"] else " ok"}"{close_attr(ex)}>{e(badge_text(ex))}</span>'
     when = f'<p><b>Last date: {e(ex["closing"])}</b></p>' if ex['closing'] else ''
-    return f'<a class="card" href="{root}exams/{ex["slug"]}.html">{b}<h3>{e(ex["title"])}</h3>{when}<p>Syllabus-wise MCQs, notes and a {ex["full"]}-question mock test with topic-wise analysis.</p></a>'
+    return f'<a class="card" href="{root}exams/{ex["slug"]}.html">{b}<h3>{e(ex["title"])}</h3>{when}<p>Syllabus-wise MCQs, notes and a {ex["full"]}-question {"MCQ practice test" if ex.get("practice") else "mock test"} with topic-wise analysis.</p></a>'
 
 # Each phase: (show until this date, message). The browser shows the first phase not yet past,
 # counts the days left, and hides the card once every phase is over.
@@ -850,7 +850,7 @@ UPCOMING = [
   'links': [('exams/psca-police-communication-officer-2026.html', 'PCO mock test'), ('typing-test.html', 'Typing speed test'), ('english/essay-examiner.html', 'Essay examiner')]},
  {'org': 'PPSC', 'title': 'PMS: Combined Competitive Exam 2026', 'sub': '48 BS-17 posts · Advertisement 12/2026',
   'phases': [('2026-11-30', 'Last date to apply: 30 November 2026'), ('2027-01-10', 'Phase I: General Knowledge paper (100 MCQs) on Sunday 10 January 2027 (tentative). Only those who pass it sit the other papers.'), ('2027-12-31', 'Phase II: remaining papers for candidates who pass GK; dates to be announced by PPSC')],
-  'links': [('pms-gk.html', 'GK 5-week plan'), ('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('pms-mental-ability.html', 'Paper II: Mental Ability'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy mock test'), ('exams/ppsc-pms-urdu.html', 'Urdu mock test'), ('pms-syllabus.html', 'Full syllabus'), ('past-papers.html#pms', 'Past papers')]},
+  'links': [('pms-gk.html', 'GK 5-week plan'), ('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('pms-mental-ability.html', 'Paper II: Mental Ability'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy MCQ practice'), ('exams/ppsc-pms-urdu.html', 'Urdu MCQ practice'), ('pms-syllabus.html', 'Full syllabus'), ('past-papers.html#pms', 'Past papers')]},
  {'org': 'Supreme Court', 'title': 'Supreme Court of Pakistan: 32 posts through ETC', 'sub': 'Judicial Assistant, Protocol Assistant, Junior Protocol Assistant, Caretaker, LDC',
   'phases': [('2026-12-10', 'Last date to apply: 10 December 2026'), ('2027-06-30', 'Test: ETC will inform shortlisted candidates')],
   'links': [('supreme-court.html', 'Preparation for every post'), ('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-2026.html', 'LDC mock'), ('exams/supreme-court-protocol-2026.html', 'Protocol mock'), ('exams/supreme-court-caretaker-2026.html', 'Caretaker mock')]},
@@ -902,8 +902,8 @@ home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="ki
 <a class="card" href="pms-mental-ability.html"><h3>Paper II: Mental Ability</h3><p>New paper: study guide, explained MCQs and a mock test.</p></a>
 <a class="card" href="notes.html"><h3>GK study notes</h3><p>Fact-packed notes for every General Knowledge topic.</p></a>
 <a class="card" href="past-papers.html#pms"><h3>PMS GK past papers</h3><p>Questions from real PMS papers, 2005 to 2026.</p></a>
-<a class="card" href="exams/ppsc-pms-pakistan-economy-and-development.html"><h3>Pakistan Economy and Development</h3><p>Compulsory paper: notes, MCQs and a mock test.</p></a>
-<a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and a mock test.</p></a>
+<a class="card" href="exams/ppsc-pms-pakistan-economy-and-development.html"><h3>Pakistan Economy and Development</h3><p>Compulsory paper: notes and MCQ practice (the paper is mostly written).</p></a>
+<a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and MCQ practice (the paper is written).</p></a>
 <a class="card" href="pms-syllabus.html"><h3>Full PMS syllabus</h3><p>All 11 papers of the new pattern, and where to prepare each one.</p></a>
 </div></div></section>
 <section class="band hero"><div class="wrap">
@@ -1022,6 +1022,7 @@ for s in data:
 
 # ---------- exam tabs ----------
 for ex in EXAMS:
+    MW = 'MCQ practice' if ex.get('practice') else 'mock test'   # mostly-written papers are not simulated
     facts = ''.join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in ex['facts'])
     areas = ''
     for ai, area in enumerate(ex['areas']):
@@ -1033,22 +1034,22 @@ for ex in EXAMS:
             chips += f'<a href="../{t["path"]}">{e(nm)}</a>' + (f'<a class="n" href="../{t["npath"]}">Notes</a>' if t['npath'] else '')
         labs, extra = ex['xareas'][ai]
         rel = (f'<p class="note rel">Also from the central question bank: ' + ', '.join(f'<a href="../skills/{l}.html">{e(BL.LABELS[l][0])}</a>' for l in labs) + '</p>') if extra else ''
-        areas += f'<div class="area" id="area-{slugify(aname)}"><h3>{e(aname)} <span class="note" style="font-weight:400">· about {n} questions in the mock</span></h3><div class="chips">{chips}</div>{rel}</div>'
+        areas += f'<div class="area" id="area-{slugify(aname)}"><h3>{e(aname)} <span class="note" style="font-weight:400">· about {n} questions in the {"practice test" if ex.get("practice") else "mock"}</span></h3><div class="chips">{chips}</div>{rel}</div>'
     when = f' Last date to apply: <b>{e(ex["closing"])}</b>.' if ex['closing'] else ''
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
 <span class="badge{"" if ex["closing"] else " ok"}"{close_attr(ex)}>{e(badge_text(ex))}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
-<div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
+<div class="btns"><a class="btn red" href="#testmount">Start the {MW}</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Key facts</h2><div class="facts">{facts}</div>{ex["extra"]}
 <p class="note">Source: {e(ex.get("source", "PPSC Advertisement No. 13/2026, published 22 November 2026."))} Always confirm details and apply on the official website, {e(ex.get("site", "ppsc.gop.pk"))}.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
 <span class="badge ok">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}</p>
-<div class="btns"><a class="btn red" href="#testmount">Start the mock test</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
+<div class="btns"><a class="btn red" href="#testmount">Start the {MW}</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">{facts}</div></div></section>"""
-    body += f"""<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/exam-{ex["slug"]}.json" data-title="{e(ex["short"])}: mock test" data-subject="{e(ex["short"])} mock" data-path="exams/{ex["slug"]}.html" data-ur="{1 if ex.get("ur") else 0}"></div></div></section>
+    body += f"""<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/exam-{ex["slug"]}.json" data-title="{e(ex["short"])}: {MW}" data-subject="{e(ex["short"])} {"MCQ practice" if ex.get("practice") else "mock"}" data-path="exams/{ex["slug"]}.html" data-ur="{1 if ex.get("ur") else 0}" data-practice="{1 if ex.get("practice") else 0}"></div></div></section>
 <section class="band" id="syllabus"><div class="wrap"><h2>Syllabus and where to practise</h2><p class="note">{e(ex["note"])} Tap a topic to practise its MCQs or read its notes.</p>{areas}</div></section>
 {wa_band("New jobs and tests like this one are announced every week. Follow the Justujuu WhatsApp channel to hear about them first, with links to free practice here.")}
 {yt_band()}"""
-    write(f'exams/{ex["slug"]}.html', page(f'exams/{ex["slug"]}.html', f'{ex["title"]}: Syllabus, MCQs and Mock Test | Justujuu',
-          f'{ex["title"]}: syllabus, key facts and a free {ex["full"]}-question mock test with topic-wise analysis, plus MCQs and study notes for every part of the syllabus.', body, 'exams', urdu=bool(ex.get('ur'))))
+    write(f'exams/{ex["slug"]}.html', page(f'exams/{ex["slug"]}.html', f'{ex["title"]}: Syllabus, MCQs and {"MCQ Practice" if ex.get("practice") else "Mock Test"} | Justujuu',
+          f'{ex["title"]}: syllabus, key facts and a free {ex["full"]}-question {MW} with topic-wise analysis, plus MCQs and study notes for every part of the syllabus.', body, 'exams', urdu=bool(ex.get('ur'))))
 
 # ---------- Practise by skill: one page per label of the central question bank ----------
 assert sorted(l for _, ls in BL.GROUPS for l in ls) == sorted(BL.LABELS), set(BL.LABELS) ^ {l for _, ls in BL.GROUPS for l in ls}
@@ -1077,7 +1078,7 @@ for l, (lname, ldesc) in BL.LABELS.items():
 <div class="btns"><a class="btn red" href="#testmount">Mixed test</a><a class="btn ghost" href="#topics">Topics</a></div></div></section>
 <section class="band" id="topics"><div class="wrap"><h2>Topics with this skill</h2>{groups}</div></section>
 <section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/skill-{l}.json" data-title="{e(lname)}: mixed test" data-subject="{e(lname)}" data-path="skills/{l}.html" data-ur="{1 if ur else 0}"></div></div></section>
-{f'<section class="band"><div class="wrap"><h2>Mock tests that use this skill</h2><p class="note">These mock tests draw questions for this skill from the topics above.</p><div class="chips">{used}</div></div></section>' if used else ''}
+{f'<section class="band"><div class="wrap"><h2>Exam tests that use this skill</h2><p class="note">These mock tests and MCQ practice tests draw questions for this skill from the topics above.</p><div class="chips">{used}</div></div></section>' if used else ''}
 {yt_band()}'''
     write(f'skills/{l}.html', page(f'skills/{l}.html', f'{lname} MCQs from All Subjects: Practise and Mixed Test | Justujuu',
           f'{lname}: {ldesc}. Practise every related topic on Justujuu in one place and take a mixed test with topic-wise analysis.', body, 'mcqs', urdu=ur))
@@ -1923,12 +1924,12 @@ PMS_PAPERS = [
   ('<a href="pms-mental-ability.html">Paper II preparation</a> · <a href="pms-mental-ability-guide.html">study guide</a> · <a href="exams/ppsc-pms-mental-ability.html">mock test</a>' if MART else links(sjl('HAT Analytical Reasoning', 'Analytical reasoning'), sjl('HAT Quantitative Reasoning', 'Quantitative reasoning'), sjl('HAT Verbal Reasoning', 'Verbal reasoning'), sjl('Basic Mathematics')))),
  ('III', 'English Essay', 'Subjective', '<a href="english/essay-corner.html">Essay corner</a> · <a href="english/essay-examiner.html">Essay examiner</a>'),
  ('IV', 'English (Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="english/precis-corner.html">Precis and Composition corner</a> · ' + sjl('English', 'English MCQs')),
- ('V', 'Urdu (Essay, Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="notes/urdu-zaban-o-adab.html">Urdu notes</a> · <a href="exams/ppsc-pms-urdu.html">Urdu practice test</a>'),
+ ('V', 'Urdu (Essay, Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="notes/urdu-zaban-o-adab.html">Urdu notes</a> · <a href="exams/ppsc-pms-urdu.html">Urdu MCQ practice</a>'),
  ('VI', 'Islamic Studies (Ethics for non-Muslim candidates)', '25 MCQs + 75 subjective', sjl('Islamic Studies', 'Islamic Studies MCQs and notes')),
  ('VII', 'Pakistan Studies-I: history of Pakistan before and after independence', '25 MCQs + 75 subjective', sjl('Pakistan Studies', 'Pakistan Studies and the four leaders')),
  ('VIII', 'Pakistan Studies-II: geography, society, culture, institutions and governance', '25 MCQs + 75 subjective', links(sjl('Geography'), sjl('Constitutional Law'), sjl('Pakistan Studies'))),
  ('IX', 'International Affairs', '25 MCQs + 75 subjective', links(sjl('Current Affairs'), sjl('International Organizations'), '<a href="international-events.html">International Events</a>')),
- ('X', 'Economy and Development', '25 MCQs + 75 subjective', '<a href="exams/ppsc-pms-pakistan-economy-and-development.html">Economy mock test</a> · ' + sjl('Pakistan Economy and Development', 'notes and MCQs')),
+ ('X', 'Economy and Development', '25 MCQs + 75 subjective', '<a href="exams/ppsc-pms-pakistan-economy-and-development.html">Economy MCQ practice</a> · ' + sjl('Pakistan Economy and Development', 'notes and MCQs')),
  ('XI', 'One optional subject (from the list below)', 'Subjective', '<a href="law.html">Law</a> and more as they are added'),
 ]
 PMS_GK = [('a', 'Current Affairs', 'Pakistan\'s economic, social and political issues, regional disparities, water scarcity and cyber laws; relations with neighbours, the Muslim world, the US, China, the EU and Russia; Pakistan and the UN, EU, ECO, SAARC, SCO, ASEAN and ARF; global issues; India and Kashmir; the Middle East; personalities and organisations; globalisation; sports, culture and literature.', ['Current Affairs', 'International Organizations']),

@@ -214,18 +214,38 @@ function breakdown(qs, ans, key, fallback) {
   const m = new Map();
   qs.forEach((q, i) => {
     const k = q[key] || fallback;
-    const e = m.get(k) || {name: k, c: 0, n: 0, tu: q.tu || '', nu: q.nu || '', gid: q.gid || ''};
-    e.n++; if (ans[i] === q.a) e.c++;
+    const e = m.get(k) || {name: k, c: 0, n: 0, a: 0, tu: q.tu || '', nu: q.nu || '', gid: q.gid || ''};
+    e.n++; if (ans[i] >= 0) e.a++; if (ans[i] === q.a) e.c++;
     m.set(k, e);
   });
-  return [...m.values()].sort((a, b) => a.c / a.n - b.c / b.n || b.n - a.n);
+  return sortAreas([...m.values()]);
 }
+/* A section is rated only on the questions actually answered, and only when there are enough of them.
+   Skipped questions are "Unattempted", not weakness; 1 or 2 answers are "too few to judge". */
+const MINJ = 3;
+const att = x => x.a == null ? x.n : x.a;            // older saved results have no attempted count
+const judged = x => att(x) >= MINJ;
+const rank = x => att(x) === 0 ? 2 : judged(x) ? 0 : 1;
+function sortAreas(rows) { return rows.sort((a, b) => rank(a) - rank(b) || (judged(a) && judged(b) ? a.c / att(a) - b.c / att(b) : 0) || b.n - a.n); }
 const verdict = p => p >= 80 ? '<span class="tag good">Strong</span>' : p >= 50 ? '<span class="tag">Fair</span>' : '<span class="tag bad">Needs work</span>';
+function accCell(x) {
+  const a = att(x), sk = x.n - a, skn = sk ? ` <span class="note">(${sk} skipped)</span>` : '';
+  if (!a) return `<span class="tag">Unattempted</span>`;
+  if (a < MINJ) return `<b>${x.c} of ${a}</b> correct <span class="tag">Too few to judge</span>${skn}`;
+  const p = Math.round(x.c / a * 100);
+  return `<span class="mini"><i style="width:${p}%"></i></span> <b>${p}%</b> ${verdict(p)}${sk ? ` <span class="note">(of ${a} answered)</span>` : ''}`;
+}
 function analysisTable(rows, label, linkFn) {
-  return `<table class="stack an"><thead><tr><th>${label}</th><th class="num">Score</th><th>Accuracy</th><th>Study</th></tr></thead><tbody>${rows.map(x => {
-    const p = Math.round(x.c / x.n * 100);
-    return `<tr><td data-l="${label}">${esc(x.name)}</td><td class="num" data-l="Score">${x.c}/${x.n}</td><td data-l="Accuracy"><span class="mini"><i style="width:${p}%"></i></span> <b>${p}%</b> ${verdict(p)}</td><td data-l="Study">${linkFn(x)}</td></tr>`;
-  }).join('')}</tbody></table>`;
+  return `<table class="stack an"><thead><tr><th>${label}</th><th class="num">Score</th><th>Accuracy</th><th>Study</th></tr></thead><tbody>${rows.map(x =>
+    `<tr><td data-l="${label}">${esc(x.name)}</td><td class="num" data-l="Score">${x.c}/${x.n}</td><td data-l="Accuracy">${accCell(x)}</td><td data-l="Study">${linkFn(x)}</td></tr>`).join('')}</tbody></table>`;
+}
+function focusNote(rows, what) {
+  const j = rows.filter(judged), weak = j.filter(x => x.c / att(x) < 0.6).slice(0, 3).map(x => x.name), un = rows.filter(x => !att(x)).map(x => x.name);
+  const few = rows.filter(x => att(x) && !judged(x)).length;
+  let t = weak.length ? `Focus next on: <b>${weak.map(esc).join(', ')}</b>.` : j.length ? `No weak ${what} among those you answered enough of. Well done.` : `You answered too few questions in each ${what.replace(/s$/, '')} to judge your strengths and weaknesses. Answer more of them, or take a longer test.`;
+  if (few && (weak.length || j.length)) t += ` ${few === 1 ? 'One' : few} ${few === 1 ? what.replace(/s$/, '') + ' has' : what + ' have'} only one or two answers, too few to judge.`;
+  if (un.length) t += ` Not rated because you skipped every question: ${un.map(esc).join(', ')}.`;
+  return t + ` A ${what.replace(/s$/, '')} is rated once you answer at least ${MINJ} of its questions; weakest first.`;
 }
 const topicLinks = x => [x.tu ? `<a href="${esc(ROOT + x.tu)}">Practise</a>` : '', x.nu ? `<a href="${esc(ROOT + x.nu)}">Notes</a>` : ''].filter(Boolean).join(' · ') || '–';
 
@@ -253,10 +273,10 @@ function Test(mount, pool, meta) {
 
   function setup() {
     stop(); practice && practice.classList.remove('hide');
-    mount.innerHTML = `<div class="panel"><h2>${ex ? 'Mock test' : 'Take a test'}</h2>
-      <p class="note">${ex ? `Questions are drawn from every part of the syllabus. Section weights follow the official pattern where the examining body publishes one; otherwise they are our estimate for practice. The full mock is ${meta.full} MCQs in ${meta.mins} minutes.` : `Questions are picked at random${meta.mixed ? ' from all topics of this subject' : ' from this topic'}.`} At the end you get your score, a topic-wise analysis and every correct answer.</p>
+    mount.innerHTML = `<div class="panel"><h2>${ex ? (meta.practice ? 'MCQ practice' : 'Mock test') : 'Take a test'}</h2>
+      <p class="note">${ex && meta.practice ? `This is MCQ practice, not a mock of the paper: the real paper is mostly written. Questions are drawn from every part of the syllabus; the full set is ${meta.full} MCQs in ${meta.mins} minutes.` : ex ? `Questions are drawn from every part of the syllabus. Section weights follow the official pattern where the examining body publishes one; otherwise they are our estimate for practice. The full mock is ${meta.full} MCQs in ${meta.mins} minutes.` : `Questions are picked at random${meta.mixed ? ' from all topics of this subject' : ' from this topic'}.`} At the end you get your score, a topic-wise analysis and every correct answer.</p>
       <div class="label" id="lbn">Number of questions</div>
-      <div class="choice" role="group" aria-labelledby="lbn" data-k="n">${counts.map(n => `<button type="button" data-v="${n}" aria-pressed="${n === opts.n}">${ex && n === meta.full ? n + ' (full mock)' : n === pool.length && n > 100 ? 'All' : n}</button>`).join('')}</div>
+      <div class="choice" role="group" aria-labelledby="lbn" data-k="n">${counts.map(n => `<button type="button" data-v="${n}" aria-pressed="${n === opts.n}">${ex && n === meta.full ? n + (meta.practice ? ' (full set)' : ' (full mock)') : n === pool.length && n > 100 ? 'All' : n}</button>`).join('')}</div>
       <div class="label" id="lbt">Timer</div>
       <div class="choice" role="group" aria-labelledby="lbt" data-k="t">${timers.map(([v, l]) => `<button type="button" data-v="${v}" aria-pressed="${v === opts.t}">${l}</button>`).join('')}</div>
       <div class="btns"><button class="btn red" type="button" id="tStart">Start test</button></div>
@@ -323,24 +343,26 @@ function Test(mount, pool, meta) {
     const secs = Math.round((Date.now() - t0) / 1000);
     stop();
     const correct = qs.filter((q, i) => ans[i] === q.a).length, skipped = ans.filter(a => a < 0).length, wrong = qs.length - correct - skipped;
-    const pct = Math.round((correct / qs.length) * 100);
+    const raw = Math.round((correct / qs.length) * 100);
+    // With negative marking the exam-style score is the headline; the raw count is shown under it.
+    const net = meta.neg ? Math.max(0, correct - wrong * meta.neg) : correct, netR = Math.round(net * 100) / 100;
+    const pct = meta.neg ? Math.round(net / qs.length * 1000) / 10 : raw;
     const wrongQs = qs.filter((q, i) => ans[i] !== q.a);
     const byTopic = breakdown(qs, ans, 't', meta.title), byArea = ex ? breakdown(qs, ans, 'g', meta.title) : null;
-    const r = {title: meta.title, subject: meta.subject, url: meta.path || '', total: qs.length, correct, wrong, skipped, pct, secs, ts: Date.now(),
-      topics: byTopic.map(x => ({t: x.name, u: x.tu, s: x.nu, n: x.n, c: x.c}))};
-    const low = (byArea || byTopic).filter(x => x.c / x.n < 0.6), weak = (low.some(x => x.n >= 2) ? low.filter(x => x.n >= 2) : low).slice(0, 3).map(x => x.name);
+    const r = {title: meta.title, subject: meta.subject, url: meta.path || '', total: qs.length, correct, wrong, skipped, pct, secs, ts: Date.now(), ...(meta.neg ? {net: netR, raw} : {}),
+      topics: byTopic.map(x => ({t: x.name, u: x.tu, s: x.nu, n: x.n, c: x.c, a: x.a}))};
     const areaLink = x => `<a href="${esc(meta.path ? ROOT + meta.path : '')}#area-${esc(x.gid)}">Topics and notes</a>`;
     const analysis = `<h3 style="margin-top:26px">${byArea ? 'Syllabus-wise analysis' : 'Topic-wise analysis'}</h3>
-      <p class="note">${weak.length ? 'Focus next on: <b>' + weak.map(esc).join(', ') + '</b>.' : 'No weak areas in this test. Well done.'} Weakest areas are listed first.</p>
+      <p class="note">${focusNote(byArea || byTopic, byArea ? 'sections' : 'topics')}</p>
       ${byArea ? analysisTable(byArea, 'Syllabus area', areaLink) + `<details style="margin-top:14px"><summary>Topic-wise analysis (${byTopic.length} topics)</summary>${analysisTable(byTopic, 'Topic', topicLinks)}</details>` : analysisTable(byTopic, 'Topic', topicLinks)}`;
     last = {r, wrongQs, given: ans.slice(), list: qs};
     mount.innerHTML = `<div class="panel" ${meta.ur ? 'lang="ur"' : ''}>
       <p class="label">${timeUp ? 'Time is up. ' : ''}Your result: ${esc(meta.title)}</p>
-      <div class="big">${correct}/${qs.length}</div>
+      <div class="big">${netR}/${qs.length}</div>
       <p style="font-size:20px;font-weight:600;margin-top:6px">${pct}% · ${pct >= 80 ? 'Excellent work.' : pct >= 60 ? 'Good, keep practising.' : pct >= 40 ? 'Fair. Review the answers below.' : 'Keep going. Practice makes it stick.'}</p>
       <div class="stats"><div class="stat"><b style="color:var(--ok)">${correct}</b><span>Correct</span></div><div class="stat"><b style="color:var(--omr)">${wrong}</b><span>Wrong</span></div><div class="stat"><b>${skipped}</b><span>Skipped</span></div><div class="stat"><b>${fmtTime(secs)}</b><span>Time taken</span></div></div>
-      ${meta.neg ? (() => { const net = Math.max(0, correct - wrong * meta.neg), np = Math.round(net / qs.length * 1000) / 10;
-        return `<p class="negline">With negative marking (${meta.neg} of a mark taken off for each wrong answer; skipped questions lose nothing): <b>${Math.round(net * 100) / 100}/${qs.length} = ${np}%</b>${meta.pass ? ` · qualifying mark ${meta.pass}%: <b class="${np >= meta.pass ? 'c' : 'w'}">${np >= meta.pass ? 'passed' : 'not yet'}</b>` : ''}.</p>`; })() : ''}
+      ${meta.neg ? `<p class="negline">Exam-style score with negative marking: ${correct} correct − ${wrong} wrong × ${meta.neg} = <b>${netR}/${qs.length} (${pct}%)</b>. Skipped questions lose nothing. Without negative marking: ${correct}/${qs.length} (${raw}%).</p>` : ''}
+      ${meta.pass ? `<p class="negline">Qualifying mark ${meta.pass}%: <b class="${pct >= meta.pass ? 'c' : 'w'}">${pct >= meta.pass ? 'passed' : 'not yet'}</b>.</p>` : ''}
       <p class="note" id="saveMsg">Saving…</p>
       <div class="btns"><button type="button" class="btn red" data-r="again">New test</button>
       ${wrongQs.length ? `<button type="button" class="btn" data-r="mistakes">Retest ${wrongQs.length} wrong or skipped</button>` : ''}
@@ -374,7 +396,7 @@ function Test(mount, pool, meta) {
 const tm = $('#testmount');
 if (tm) {
   const D = tm.dataset;
-  const meta = {title: D.title, subject: D.subject, ur: D.ur === '1', mixed: !!D.src, path: D.path};
+  const meta = {title: D.title, subject: D.subject, ur: D.ur === '1', mixed: !!D.src, path: D.path, practice: D.practice === '1'};
   const fail = () => { tm.innerHTML = '<p class="notice">Could not load the questions. Please check your internet connection and refresh the page.</p>'; };
   if (D.src) {
     tm.innerHTML = '<p class="note">Loading questions…</p>';
@@ -443,23 +465,23 @@ if (am) {
     am.innerHTML = '<p class="note">Loading your results…</p>';
     let rs = [];
     try { rs = await Store.results(); } catch (e) { am.innerHTML = '<p class="notice">Could not load results: ' + esc(friendly(e)) + '</p>'; return; }
-    const n = rs.length, qs = rs.reduce((s, r) => s + r.total, 0), cor = rs.reduce((s, r) => s + r.correct, 0);
+    const n = rs.length, done = r => r.total - (r.skipped || 0), qs = rs.reduce((s, r) => s + done(r), 0), cor = rs.reduce((s, r) => s + r.correct, 0);
     const best = n ? Math.max(...rs.map(r => r.pct)) : 0;
     const bySub = {};
-    rs.forEach(r => { const b = bySub[r.subject] = bySub[r.subject] || {c: 0, t: 0}; b.c += r.correct; b.t += r.total; });
+    rs.forEach(r => { const b = bySub[r.subject] = bySub[r.subject] || {c: 0, t: 0}; b.c += r.correct; b.t += done(r); });
     am.innerHTML = `${previewNote()}<h2>Assalam-o-Alaikum, ${esc(u.name)}</h2><p class="note">${esc(u.email || '')}</p>
       <div class="stats"><div class="stat"><b>${n}</b><span>Tests taken</span></div><div class="stat"><b>${qs.toLocaleString()}</b><span>MCQs attempted</span></div>
       <div class="stat"><b>${qs ? Math.round(cor / qs * 100) : 0}%</b><span>Overall accuracy</span></div><div class="stat"><b>${best}%</b><span>Best score</span></div></div>
-      ${n ? `<h3 style="margin-top:24px">Accuracy by subject</h3><div class="bars">${Object.entries(bySub).sort((a, b) => b[1].t - a[1].t).map(([s, b]) => { const p = Math.round(b.c / b.t * 100); return `<div class="bar"><span>${esc(s)}</span><span class="tr"><i style="width:${p}%"></i></span><b>${p}%</b></div>`; }).join('')}</div>
+      ${n ? `<h3 style="margin-top:24px">Accuracy by subject</h3><div class="bars">${Object.entries(bySub).filter(([, b]) => b.t).sort((a, b) => b[1].t - a[1].t).map(([s, b]) => { const p = Math.round(b.c / b.t * 100); return `<div class="bar"><span>${esc(s)}</span><span class="tr"><i style="width:${p}%"></i></span><b>${p}%</b></div>`; }).join('')}</div>
       ${(() => {
         const tp = new Map();
-        rs.forEach(r => (r.topics || []).forEach(x => { const e = tp.get(x.t) || {name: x.t, c: 0, n: 0, tu: x.u, nu: x.s || ''}; e.c += x.c; e.n += x.n; tp.set(x.t, e); }));
-        const rows = [...tp.values()].sort((a, b) => a.c / a.n - b.c / b.n || b.n - a.n);
-        return rows.length ? `<h3 style="margin-top:28px">Topic-wise performance</h3><p class="note">All your tests combined, weakest topics first. Practise these next.</p>${analysisTable(rows, 'Topic', topicLinks)}` : '';
+        rs.forEach(r => (r.topics || []).forEach(x => { const e = tp.get(x.t) || {name: x.t, c: 0, n: 0, a: 0, tu: x.u, nu: x.s || ''}; e.c += x.c; e.n += x.n; e.a += x.a == null ? x.n : x.a; tp.set(x.t, e); }));
+        const rows = sortAreas([...tp.values()]);
+        return rows.length ? `<h3 style="margin-top:28px">Topic-wise performance</h3><p class="note">All your tests combined. ${focusNote(rows, 'topics')}</p>${analysisTable(rows, 'Topic', topicLinks)}` : '';
       })()}
       <h3 style="margin-top:28px">Test history</h3>
       <table class="stack"><thead><tr><th>Date</th><th>Test</th><th class="num">Score</th><th class="num">%</th><th class="num">Time</th></tr></thead>
-      <tbody>${rs.map(r => `<tr><td data-l="Date">${fmtDate(r.ts)}</td><td data-l="Test"><a href="${esc(r.url ? (/^\//.test(r.url) ? r.url : ROOT + r.url) : '#')}">${esc(r.title)}</a></td><td class="num" data-l="Score">${r.correct}/${r.total}</td><td class="num" data-l="Percent">${r.pct}%</td><td class="num" data-l="Time">${fmtTime(r.secs)}</td></tr>`).join('')}</tbody></table>`
+      <tbody>${rs.map(r => `<tr><td data-l="Date">${fmtDate(r.ts)}</td><td data-l="Test"><a href="${esc(r.url ? (/^\//.test(r.url) ? r.url : ROOT + r.url) : '#')}">${esc(r.title)}</a></td><td class="num" data-l="Score">${r.net != null ? r.net : r.correct}/${r.total}</td><td class="num" data-l="Percent">${r.pct}%</td><td class="num" data-l="Time">${fmtTime(r.secs)}</td></tr>`).join('')}</tbody></table>`
       : `<p>You haven't taken a test yet. Pick a topic and tap <b>Take a test</b>.</p><div class="btns"><a class="btn red" href="${ROOT}mcqs.html">Browse MCQs</a></div>`}
       <div class="btns" style="margin-top:28px"><button class="btn ghost" type="button" id="logout">Log out</button></div>`;
     $('#logout').onclick = async () => { await Store.signOut(); location.href = ROOT + 'index.html'; };
