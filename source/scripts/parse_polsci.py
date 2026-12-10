@@ -37,6 +37,7 @@ def topic_of(h1):
     return next((i for i, (k, _, _) in enumerate(TOPICS) if re.sub(r'^Paper II, ', '', k) == h), None)
 
 # corrections after checking (Justujuu, Dec 2026): question text -> fields to change
+GUIDE = ('Exam Guide',)   # chapter(s) of the notes file that become the guide page, not a topic
 QFIX = {
  # sources differ on India's 2026 HDI rank (130 or 127), so the India clause is left out
  'The rank of Pakistan in the UNDP Human Development Index of 2026 is:': {'other': '158 and 172 are distractors. Pakistan was 168th in the previous report, so the 2026 report moved it up two places and into the medium category.'},
@@ -161,7 +162,7 @@ def notes():
     for h1, els in parts.items():
         ti = topic_of(h1)
         if ti is None:
-            if h1.startswith('Exam Guide'): guide = render(els, None)
+            if h1.startswith(GUIDE): guide = render(els, None)
             else: raise SystemExit('unmatched chapter: ' + h1)
         else: per[ti] = render(els, ti)
     return guide, per

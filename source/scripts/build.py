@@ -102,6 +102,22 @@ if PS2:
     for t in PS2['topics']:
         if t['notes']: NOTES[f"{PS2_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
 
+# ---------- Islamic Studies for CSS and PMS (owner's notes + 720 MCQs, Dec 2026; parse_islamiat.py -> islamiat.json) ----------
+# CSS compulsory paper (100 marks: 20 MCQs + 80 written) and PMS Paper VI (25 MCQs + 75 written), one combined syllabus of
+# nine topics; placed after the general Islamic Studies subject, with its own hub islamic-studies-css-pms.html.
+_ISF = os.path.join(os.path.dirname(SRC_JSON), 'islamiat.json')
+ISL = json.load(open(_ISF, encoding='utf-8')) if os.path.exists(_ISF) else None
+ISL_NAME = ISL['subject'] if ISL else None
+ISL_NOTE = ('CSS and PMS Islamic Studies (combined syllabus). Questions marked “Past paper” are from FPSC’s CSS papers, typed again (not an official key); '
+            'the rest follow the same pattern. Quranic verses are quoted in Pickthall’s translation. As in the exam, “None of these” is sometimes the right answer.')
+if ISL:
+    _i = next((i for i, x in enumerate(data) if x['name'] == 'Islamic Studies'), len(data) - 1)
+    data.insert(_i + 1, {'name': ISL_NAME, 'islcp': True,
+                         'topics': [{'name': t['name'], 'qs': t['qs'], 'notice': ISL_NOTE} for t in ISL['topics']],
+                         'notes_intro': 'Notes for the CSS and PMS Islamic Studies papers on one combined syllabus, with Quranic and classical extracts, summary boxes, past questions and answer outlines. Read the chapter, then test yourself.'})
+    for t in ISL['topics']:
+        if t['notes']: NOTES[f"{ISL_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
+
 # ---------- Political Science (owner's CSS notes + MCQs, Dec 2026; parse_polsci.py -> polsci.json) ----------
 # CSS optional Group I (two papers, 200 marks) and PMS Paper XI optional; placed after Constitutional Law.
 _PSF = os.path.join(os.path.dirname(SRC_JSON), 'polsci.json')
@@ -219,6 +235,7 @@ def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
     if sj.get('gat'): return (up + 'law-gat.html', 'LAW-GAT', 'gat')
     if sj.get('law'): return (up + 'law.html', 'Law', 'law')
     if sj.get('polsci'): return (up + 'political-science.html', 'Political Science', 'css')
+    if sj.get('islcp'): return (up + 'islamic-studies-css-pms.html', 'Islamic Studies for CSS and PMS', 'css')
     return (up + 'mcqs.html', 'MCQs', 'mcqs')
 
 def slugify(s, n=60):
@@ -638,6 +655,29 @@ if PS2:   # PMS Paper VIII: Pakistan Studies-II (25 MCQs + 75 written): MCQ prac
                 ('Part B: climate change and disaster risk management', 5, _p2n('Climate Change', 'Disaster Risk Management in Pakistan')
                     + _pk(('Environment Studies', 'Sustainable Development Goals, Climate Adaptation and Mitigation'), ('Environment Studies', 'Ecosystem, Biodiversity, Climate Change, Water Cycle, Biosphere and Rock Types'), ('Geography', 'Climate, Atmosphere and Winds'), ('Geography', 'Earth, Earthquakes and Volcanoes')), [])],
       'note': 'Paper VIII has 25 marks of MCQs and 75 of written answers, so this is MCQ practice, not a mock of the whole paper. The split between the parts is our estimate; PPSC gives none. Until the notes of Part B are ready, its questions come from the site’s Geography and Environment Studies topics.'})
+if ISL:   # Islamic Studies: CSS (20 MCQs, 30 min, no negative mark) and PMS Paper VI (25 MCQs, quarter mark off)
+    _IT = [t['name'] for t in ISL['topics']]
+    _iarea = lambda ns: [('Introduction to Islam', ns[0], [(ISL_NAME, _IT[0])], []), ('Seerat-un-Nabi (PBUH)', ns[1], [(ISL_NAME, _IT[1])], []),
+                         ('Pious Khilafat and its governance', ns[2], [(ISL_NAME, _IT[2])], []), ('Human rights, women and minorities', ns[3], [(ISL_NAME, _IT[3])], []),
+                         ('Islamic civilization and culture', ns[4], [(ISL_NAME, _IT[4])], []), ('Islam and the world', ns[5], [(ISL_NAME, _IT[5])], []),
+                         ('Public administration and governance', ns[6], [(ISL_NAME, _IT[6])], []), ('Islamic code of life', ns[7], [(ISL_NAME, _IT[7])], []),
+                         ('Sources of Islamic law, ijma and ijtihad', ns[8], [(ISL_NAME, _IT[8])], [])]
+    _ixtra = '<h3>Study notes and guide</h3><p>Notes on all nine topics of the combined CSS and PMS syllabus, with verses and references, summary boxes, past questions and answer outlines.</p><p><a class="btn" href="../islamic-studies-css-pms.html">Islamic Studies for CSS and PMS: guide, notes and MCQs</a></p>'
+    EXAMS.append(
+     {'slug': 'css-islamic-studies', 'short': 'CSS Islamic Studies', 'org': 'FPSC', 'practice': True,
+      'title': 'CSS Islamic Studies: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'intro': 'Islamic Studies is a compulsory CSS paper of 100 marks (Comparative Study of Major Religions for non-Muslim candidates). It opens with 20 MCQs in 30 minutes, followed by written questions for 80 marks, and a candidate needs 40 to pass. This practice has 20 MCQs in 30 minutes, like the objective part, with no negative marking.',
+      'facts': [('Paper', 'Islamic Studies, 100 marks: 20 MCQs + 80 written'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking'), ('Pass mark', '40 out of 100')],
+      'source': 'FPSC scheme of the Competitive Examination and its syllabus for Islamic Studies.', 'extra': _ixtra,
+      'full': 20, 'mins': 30, 'areas': _iarea([3, 3, 2, 2, 2, 2, 2, 2, 2]),
+      'note': 'The real paper has 20 MCQs and written questions for 80 marks, so this is MCQ practice, not a mock of the whole paper. The split between topics is our estimate; FPSC gives none.'})
+    EXAMS.append(
+     {'slug': 'ppsc-pms-islamic-studies', 'short': 'PMS Islamic Studies', 'org': 'PPSC', 'practice': True,
+      'title': 'PPSC PMS 2026: Islamic Studies Paper (Paper VI)', 'badge': 'Phase II paper: dates awaited', 'closing': '30 November 2026 (closed)',
+      'intro': 'Islamic Studies is Paper VI of the new PMS pattern (Ethics for non-Muslim candidates), with 25 marks of MCQs and 75 marks of written answers. This MCQ practice has 25 questions, like the objective part; for the written part read the notes, their past questions and answer outlines.',
+      'facts': PMS_FACTS[:2] + [('Paper', 'Paper VI, 100 marks: 25 marks MCQs + 75 marks written')] + PMS_FACTS[2:], 'source': PMS_SRC,
+      'extra': PMS_SYL_LINK + _ixtra, 'full': 25, 'mins': 30, 'neg': 0.25, 'areas': _iarea([3, 3, 3, 3, 3, 3, 2, 3, 2]),
+      'note': 'Paper VI has 25 marks of MCQs and 75 of written answers, so this is MCQ practice, not a mock of the whole paper. The split between topics is our estimate; PPSC gives none.'})
 if POLSCI:   # CSS Political Science: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark)
     _P = lambda *names: [(POLSCI_NAME, n) for n in names]
     _CSS_PS = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
@@ -1079,12 +1119,12 @@ for s in data:
     mixed = len(s['topics']) > 1
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") or s.get("polsci") or s.get("ps2") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Notes and MCQs for PMS Paper VIII, Pakistan Studies-II (society, culture, geography, climate change and disaster management), following the PPSC syllabus; also useful for CSS Pakistan Affairs. Every answer has an explanation. Topics are added as they are ready." if s.get("ps2") else "Notes and MCQs for the CSS Political Science papers (optional Group I, 200 marks) and the PMS optional paper, following the FPSC syllabus: ten topics of Paper I and six of Paper II, with past CSS questions and an explanation for every answer." if s.get("polsci") else (e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
-{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + ('<a class="btn light" href="../political-science.html">Exam guide</a><a class="btn light" href="../exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-political-science-paper-2.html">Paper II MCQ practice</a>' if s.get('polsci') else '') + ('<a class="btn light" href="../exams/ppsc-pms-pakistan-studies-2.html">Paper VIII MCQ practice</a><a class="btn light" href="../pms-syllabus.html">PMS syllabus</a>' if s.get('ps2') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") or s.get("polsci") or s.get("ps2") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Notes and MCQs for the CSS Islamic Studies paper (compulsory, 100 marks) and PMS Paper VI on one combined syllabus: the introduction to Islam, the Seerah, the Pious Khilafat, human rights, civilization, Islam and the world, governance, the Islamic code of life and the sources of Islamic law, with past questions and an explanation for every answer." if s.get("islcp") else "Notes and MCQs for PMS Paper VIII, Pakistan Studies-II (society, culture, geography, climate change and disaster management), following the PPSC syllabus; also useful for CSS Pakistan Affairs. Every answer has an explanation. Topics are added as they are ready." if s.get("ps2") else "Notes and MCQs for the CSS Political Science papers (optional Group I, 200 marks) and the PMS optional paper, following the FPSC syllabus: ten topics of Paper I and six of Paper II, with past CSS questions and an explanation for every answer." if s.get("polsci") else (e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
+{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + ('<a class="btn light" href="../political-science.html">Exam guide</a><a class="btn light" href="../exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-political-science-paper-2.html">Paper II MCQ practice</a>' if s.get('polsci') else '') + ('<a class="btn light" href="../exams/ppsc-pms-pakistan-studies-2.html">Paper VIII MCQ practice</a><a class="btn light" href="../pms-syllabus.html">PMS syllabus</a>' if s.get('ps2') else '') + ('<a class="btn light" href="../islamic-studies-css-pms.html">Guide</a><a class="btn light" href="../exams/css-islamic-studies.html">CSS MCQ practice</a><a class="btn light" href="../exams/ppsc-pms-islamic-studies.html">PMS Paper VI MCQ practice</a>' if s.get('islcp') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
-    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else 'Political Science for CSS and PMS: Notes and MCQs | Justujuu' if s.get('polsci') else 'Pakistan Studies-II (PMS Paper VIII): Notes and MCQs | Justujuu' if s.get('ps2') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
+    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else 'Political Science for CSS and PMS: Notes and MCQs | Justujuu' if s.get('polsci') else 'Pakistan Studies-II (PMS Paper VIII): Notes and MCQs | Justujuu' if s.get('ps2') else 'Islamic Studies for CSS and PMS: Notes and MCQs | Justujuu' if s.get('islcp') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
           f'Free {s["name"]} MCQs with answers, topic by topic. Practise free or take a timed test for PPSC, PMS and CSS.', body, SEC(s, '')[2], urdu=s['ur']))
 
     for ti, t in enumerate(s['topics']):
@@ -1135,6 +1175,8 @@ for s in data:
                 write(t['npath'], page(t['npath'], f'{heading}: LAW-GAT Study Notes | Justujuu', f'LAW-GAT study notes on {t["name"]}, following the HEC syllabus, with MCQs and legal references.', nbody, 'gat'))
             elif s.get('scp'):
                 write(t['npath'], page(t['npath'], f'{heading}: Study Notes for Supreme Court Jobs 2026 | Justujuu', f'Study notes on {t["name"]} for the Supreme Court of Pakistan jobs 2026 test (ETC-HEC), with practice MCQs.', nbody, 'exams'))
+            elif s.get('islcp'):
+                write(t['npath'], page(t['npath'], f'{heading}: CSS and PMS Islamic Studies Notes | Justujuu', f'Islamic Studies notes on {t["name"]} for CSS (compulsory paper) and PMS Paper VI: verses with references, extracts, summary boxes, past questions, answer outlines and practice MCQs.', nbody, 'css'))
             elif s.get('ps2'):
                 write(t['npath'], page(t['npath'], f'{heading}: PMS Pakistan Studies-II Notes | Justujuu', f'Notes on {t["name"]} for PMS Paper VIII (Pakistan Studies-II) and CSS Pakistan Affairs: concepts, thinkers, Census 2023 figures, constitutional articles, likely questions and practice MCQs.', nbody, 'mcqs'))
             elif s.get('polsci'):
@@ -1987,7 +2029,7 @@ CSS_COMP = [
    'Public administration and governance in Islam: Shura, sources of law, the Rightly Guided Caliphs, the letters of Hazrat Umar and Hazrat Ali to their officials, duties of civil servants, accountability (hisbah).',
    'The Islamic code of life: social, political, economic, judicial and administrative systems; ijma and ijtihad.',
    '<b>Comparative Study of Major Religions:</b> the study of religion, Hinduism, Buddhism, Judaism, Christianity and Islam (history, scriptures, beliefs, practices, sects and modern movements).'],
-  links(sjl('Islamic Studies'))),
+  links(*(['<a href="islamic-studies-css-pms.html">Islamic Studies for CSS and PMS: notes and MCQs</a>', '<a href="exams/css-islamic-studies.html">CSS MCQ practice</a>'] if ISL else []), sjl('Islamic Studies', 'Islamic Studies GK MCQs'))),
 ]
 CSS_OPT = [["I", "Accountancy and Auditing, Economics, Computer Science, " + ('<a href="political-science.html">Political Science</a>' if POLSCI else "Political Science") + ", International Relations", "200"],
            ["II", "Physics, Chemistry (200 each); Applied Mathematics, Pure Mathematics, Statistics, Geology (100 each)", "200"],
@@ -2012,6 +2054,23 @@ css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <div class="btns"><a class="btn" href="{FPSC_SYL}" target="_blank" rel="noopener">Open the official FPSC syllabus (PDF)</a><a class="btn ghost" href="law.html">Law papers on Justujuu</a></div></div></section>
 <section class="band soft"><div class="wrap"><p class="notice">Source: FPSC, Syllabus for the Competitive Examination (CE-2016 and onwards). The outlines above are summaries in our own words; the official PDF is the authority. Always confirm the scheme and rules with FPSC.</p></div></section>
 {yt_band()}"""
+if ISL:   # Islamic Studies hub: guide (how the two syllabi are combined), topics, MCQ practice
+    _rows = ''
+    for t in ISL['topics']:
+        _s, _t = TOPIC[(ISL_NAME, t['name'])]
+        nb = f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["npath"]}">Notes</a>' if _t['note'] else ''
+        _rows += f'<div class="topic"><a class="t" href="{_t["path"]}">{e(t["name"])}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["path"]}#testmount">Test</a></div>'
+    _guide = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', ISL['guide'], flags=re.S)
+    isl_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Islamic Studies</p>
+<h1>Islamic Studies for CSS and PMS: Notes, MCQs and Guide</h1><p>Islamic Studies is a compulsory paper in both exams: 100 marks in CSS (20 MCQs, then written answers; 40 to pass) and Paper VI in PMS (25 marks of MCQs and 75 written). The two syllabi are combined here into nine topics, each with notes, verses with references, past questions, answer outlines and MCQs with explanations.</p>
+<div class="btns"><a class="btn red" href="exams/css-islamic-studies.html">CSS MCQ practice</a><a class="btn" href="exams/ppsc-pms-islamic-studies.html">PMS Paper VI MCQ practice</a><a class="btn ghost" href="#guide">How the syllabi are combined</a><a class="btn ghost" href="{FPSC_SYL}" target="_blank" rel="noopener">CSS syllabus (FPSC, PDF)</a></div></div></section>
+<section class="band"><div class="wrap"><h2>The nine topics</h2><p class="note">Each topic covers the heads of both syllabi; the notes say which head comes from CSS and which from PMS.</p>{_rows}
+<div class="btns" style="margin-top:18px"><a class="btn" href="mcqs/{slugify(ISL_NAME)}.html#testmount">Mixed test from all topics</a><a class="btn ghost" href="mcqs/{SJ_BY['Islamic Studies']['slug']}.html">General-knowledge Islamic Studies MCQs</a></div></div></section>
+<section class="band soft" id="guide"><div class="wrap"><h2>How the CSS and PMS syllabi are combined</h2><article class="notes prose">{_guide}</article>
+<p class="notice" style="margin-top:20px">Non-Muslim candidates take Comparative Study of Major Religions in CSS and Ethics in PMS instead. CSS past papers are on <a href="css-past-papers.html">our CSS past papers page</a>.</p></div></section>
+{yt_band()}"""
+    write('islamic-studies-css-pms.html', page('islamic-studies-css-pms.html', 'Islamic Studies for CSS and PMS: Notes, MCQs and Guide | Justujuu',
+          'Free CSS and PMS Islamic Studies preparation on one combined syllabus: notes with verses and references, past questions, answer outlines, MCQs with explanations and MCQ practice tests.', isl_body, 'css'))
 if POLSCI:   # Political Science hub: exam guide, topics by paper, MCQ practice
     def _ps_rows(paper):
         out = ''
@@ -2049,7 +2108,7 @@ CSS_PAPERS = [  # FPSC's own question-paper files (Competitive Examination, comp
 ]
 PRACT = {'English Essay': '<a href="english/essay-corner.html">Essay corner</a>', 'English (Precis and Composition)': '<a href="english/precis-corner.html">Precis corner</a>',
          'General Science and Ability': sjl('Physical Sciences', 'Science MCQs'), 'Current Affairs': sjl('Current Affairs', 'Current Affairs MCQs'),
-         'Pakistan Affairs': links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies', 'Pakistan Studies MCQs'), *([sjl(PS2_NAME, 'Pakistani society')] if PS2 else [])), 'Islamic Studies': sjl('Islamic Studies', 'Islamic Studies MCQs'), 'Comparative Study of Major Religions': ''}
+         'Pakistan Affairs': links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies', 'Pakistan Studies MCQs'), *([sjl(PS2_NAME, 'Pakistani society')] if PS2 else [])), 'Islamic Studies': links(*(['<a href="islamic-studies-css-pms.html">Notes and MCQs (CSS and PMS)</a>', '<a href="exams/css-islamic-studies.html">MCQ practice</a>'] if ISL else []), sjl('Islamic Studies', 'Islamic Studies MCQs')), 'Comparative Study of Major Religions': ''}
 def paper_row(n, f):
     return [f'<a href="{U}{f}" target="_blank" rel="noopener">{e(n)}</a>', PRACT.get(n, '')]
 css_pp = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Past papers</p>
@@ -2070,7 +2129,7 @@ PMS_PAPERS = [
  ('III', 'English Essay', 'Subjective', '<a href="english/essay-corner.html">Essay corner</a> · <a href="english/essay-examiner.html">Essay examiner</a>'),
  ('IV', 'English (Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="english/precis-corner.html">Precis and Composition corner</a> · ' + sjl('English', 'English MCQs')),
  ('V', 'Urdu (Essay, Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="notes/urdu-zaban-o-adab.html">Urdu notes</a> · <a href="exams/ppsc-pms-urdu.html">Urdu MCQ practice</a>'),
- ('VI', 'Islamic Studies (Ethics for non-Muslim candidates)', '25 MCQs + 75 subjective', sjl('Islamic Studies', 'Islamic Studies MCQs and notes')),
+ ('VI', 'Islamic Studies (Ethics for non-Muslim candidates)', '25 MCQs + 75 subjective', links(*(['<a href="islamic-studies-css-pms.html">Islamic Studies notes and MCQs</a>', '<a href="exams/ppsc-pms-islamic-studies.html">Paper VI MCQ practice</a>'] if ISL else []), sjl('Islamic Studies', 'Islamic Studies GK MCQs'))),
  ('VII', 'Pakistan Studies-I: history of Pakistan before and after independence', '25 MCQs + 75 subjective', links(sjl('Pre-Partition History', 'Pre-partition history notes and MCQs'), '<a href="exams/ppsc-pms-pakistan-studies-1.html">Paper VII MCQ practice</a>', sjl('Pakistan Studies', 'Pakistan Studies and the four leaders'))),
  ('VIII', 'Pakistan Studies-II: society and culture, the land and people of Pakistan, climate change and disaster risk management', '25 MCQs + 75 subjective', links(*([sjl(PS2_NAME, 'Pakistan Studies-II notes and MCQs'), '<a href="exams/ppsc-pms-pakistan-studies-2.html">Paper VIII MCQ practice</a>'] if PS2 else []), sjl('Geography'), sjl('Environment Studies'))),
  ('IX', 'International Affairs', '25 MCQs + 75 subjective', links(sjl('Current Affairs'), sjl('International Organizations'), '<a href="international-events.html">International Events</a>')),
@@ -2218,7 +2277,7 @@ CSSWEEKS = [
   'The Middle East, Russia–Ukraine, climate, energy, terrorism, Kashmir and Palestine. Each International Events page has a “Why it matters for Pakistan” section: use it to end your answers.'),
  ('Week 4', '27 December to 2 January', 'General Science', [sjl('Physical Sciences'), sjl('Biological Sciences'), sjl('Environment Studies'), sjl('Food Sciences'), sjl('Computer Science and Information Technology', 'Computer and IT')],
   'Read the notes and practise the MCQs, then write short answers with a labelled diagram where it helps (eclipse, cell, ozone layer, a computer network).'),
- ('Week 5', '3 to 9 January', 'General Ability and Islamic Studies', [sjl('Basic Mathematics'), sjl('HAT Analytical Reasoning', 'Logical reasoning'), sjl('Islamic Studies')],
+ ('Week 5', '3 to 9 January', 'General Ability and Islamic Studies', [sjl('Basic Mathematics'), sjl('HAT Analytical Reasoning', 'Logical reasoning')] + (['<a href="islamic-studies-css-pms.html">Islamic Studies notes</a>', '<a href="exams/css-islamic-studies.html">Islamic Studies MCQ practice</a>'] if ISL else [sjl('Islamic Studies')]),
   'Solve maths and reasoning questions every day with a timer; show working step by step. Start Islamic Studies: beliefs, Seerah, governance in Islam and the Islamic code of life.'),
  ('Week 6', '10 to 16 January', 'Islamic Studies and English mock papers', [sjl('Islamic Studies'), '<a href="english/mock-paper-1.html">English mock paper 1</a>', '<a href="english/mock-paper-2.html">English mock paper 2</a>', '<a href="english/mock-essays.html">Mock essays</a>'],
   'Finish Islamic Studies with Quranic verses and Hadith you can quote. Sit both Precis and Composition mock papers in three hours each.'),

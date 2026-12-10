@@ -89,6 +89,7 @@ RULES = [
  ('Pakistan Studies II', r'^(Pakistani Society|Pakistani Culture|Modernization|Social Problems|National Identity)', ['pakistan-affairs']),
  ('Pakistan Studies II', r'^(Physical|Human|Economic and Commercial) Geography of Pakistan', ['pakistan-affairs', 'geography-pakistan']),
  ('Pakistan Studies II', r'^(Climate Change|Disaster Risk Management)', ['pakistan-affairs', 'environment']),
+ ('Islamic Studies for CSS and PMS', None, ['islamic-studies']),
  ('Political Science', None, ['political-science']),
  ('Political Science', r'^(Western|Muslim) Political Thought', ['books-authors']),
  ('Political Science', r'^(Political Movements in India|Government and Politics in Pakistan)', ['pakistan-affairs']),
