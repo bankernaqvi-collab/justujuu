@@ -15,6 +15,8 @@ if PAST:
         if (_src, _q) in _seen: continue
         _o = [_r] + _w; random.Random(hashlib.md5(_q.encode()).hexdigest()).shuffle(_o)
         _sj['qs'].append({'n': len(_sj['qs']) + 1, 'q': _q, 'o': _o, 'a': _o.index(_r), 'src': _src})
+# titles matched to what students search (Search Console, Dec 2026)
+EN_SEO = {'precis-writing': 'Precis Writing for CSS: Rules, Steps and Solved Examples'}
 BOOKS = json.load(open(sys.argv[6], encoding='utf-8')) if len(sys.argv) > 6 else []
 for b in BOOKS:
     b['path'] = f'notes/{b["slug"]}.html'
@@ -1425,7 +1427,9 @@ for b in BOOKS:
 <h1{" lang=ur" if ur else ""}>{e(c["title"])}</h1>{sub}{('<div class="btns">' + pdf_btn.replace('href="../', 'href="../../') + '</div>') if pdf_btn else ''}</div></section>
 <section class="band"><div class="wrap">{content}<div style="margin-top:28px">{nav}</div></div></section>{yt_band()}"""
         desc = (c.get('sub') and f'Case notes: {c["title"]} ({c["sub"]}). Background, facts, questions, reasoning and significance for CSS and PMS Constitutional Law.') or f'{b["intro"]}'
-        write(c['path'], page(c['path'], f'{c["title"]} | {b["short"]} | Justujuu', desc, cbody, sec[2], urdu=ur))
+        _yr = re.search(r'(1[89]\d\d|20\d\d)$', c['slug'])   # case notes: searchers type "<name> case" (Search Console, Dec 2026)
+        _ct = (f'{c["title"]}' + (f' ({_yr.group(1)})' if _yr and _yr.group(1) not in c['title'] else '') + ': Case Summary, Facts and Judgment | Justujuu') if b['slug'] == 'constitutional-cases' else f'{c["title"]} | {b["short"]} | Justujuu'
+        write(c['path'], page(c['path'], _ct, desc, cbody, sec[2], urdu=ur))
 
 # ---------- study notes corner ----------
 groups = ''
@@ -1627,7 +1631,7 @@ if ENG:
 <script type="application/json" id="engdata">{jsonblob(data_)}</script>
 {yt_band()}"""
         desc = f'{ch_label(c)}: free CSS English lesson with exercises you can check online and a saved progress report. {stitle}.'
-        write(c['path'], page(c['path'], f'{ch_label(c)} | CSS English | Justujuu', desc, body, 'english', urdu=c['slug'] in ('translation', 'mock-paper-1', 'mock-paper-2')))
+        write(c['path'], page(c['path'], EN_SEO.get(c['slug'], f'{ch_label(c)} | CSS English') + ' | Justujuu', desc, body, 'english', urdu=c['slug'] in ('translation', 'mock-paper-1', 'mock-paper-2')))
     write('english/my-progress.html', page('english/my-progress.html', 'My CSS English Progress | Justujuu', 'Your CSS English preparation report: both corners, scores by area, weak topics, mistakes, essay and precis trends.',
           """<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › My progress</p>
 <h1>My CSS English progress</h1><p>Your levels in both corners, scores by area, the topics that need work, your mistake list, and your words, essay, precis and mock-paper records.</p></div></section>
