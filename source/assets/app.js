@@ -257,7 +257,7 @@ function Test(mount, pool, meta) {
   let opts = ex ? {n: meta.full, t: meta.pace} : {n: Math.min(25, pool.length), t: 0}, qs = [], ans = [], idx = 0, t0 = 0, limit = 0, tick = null, confirming = false, last = null;
   const practice = $('#practice');
   const guard = e => { e.preventDefault(); e.returnValue = ''; };
-  const counts = ex ? [10, 25, 50, meta.full] : [10, 25, 50, 100].filter(n => n < pool.length).concat([pool.length]);
+  const counts = ex ? [10, 25, 50].filter(n => n < meta.full).concat([meta.full]) : [10, 25, 50, 100].filter(n => n < pool.length).concat([pool.length]);
   const timers = ex ? [[0, 'No timer'], [meta.pace, `Exam timing (${meta.mins} min for ${meta.full})`]] : [[0, 'No timer'], [60, '1 min per question'], [36, '36 sec per question']];
   let authHooked = false;
   function pick(n) {

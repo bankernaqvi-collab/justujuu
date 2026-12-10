@@ -86,6 +86,22 @@ if PREP:
     for t in PREP['topics']:
         if t['notes']: NOTES[f"{PREP_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
 
+# ---------- Pakistan Studies II (owner's PMS Paper VIII notes + MCQs, Dec 2026; parse_pakstudies2.py -> pakstudies2.json) ----------
+# PMS Paper VIII (society, culture, geography, climate change, disasters) and CSS Pakistan Affairs; after Pre-Partition History.
+# The owner sends the syllabus topic by topic: only topics already in the files are listed.
+_P2F = os.path.join(os.path.dirname(SRC_JSON), 'pakstudies2.json')
+PS2 = json.load(open(_P2F, encoding='utf-8')) if os.path.exists(_P2F) else None
+PS2_NAME = PS2['subject'] if PS2 else None
+PS2_NOTE = ('PMS Paper VIII (Pakistan Studies-II), Part {p}; also useful for CSS Pakistan Affairs. Figures are from the Census of 2023 and surveys up to 2025, checked in December 2026. '
+            'As in the exam, “None of these” is sometimes the right answer.')
+if PS2:
+    _i = next((i for i, x in enumerate(data) if x['name'] == (PREP_NAME or 'Pakistan Studies')), len(data) - 1)
+    data.insert(_i + 1, {'name': PS2_NAME, 'ps2': True,
+                         'topics': [{'name': t['name'], 'qs': t['qs'], 'notice': PS2_NOTE.format(p=t['part'])} for t in PS2['topics']],
+                         'notes_intro': 'Notes for PMS Paper VIII (Pakistan Studies-II) and CSS Pakistan Affairs, following the PPSC syllabus, with extracts, summary boxes, the latest figures and likely exam questions. Read the chapter, then test yourself.'})
+    for t in PS2['topics']:
+        if t['notes']: NOTES[f"{PS2_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
+
 # ---------- Political Science (owner's CSS notes + MCQs, Dec 2026; parse_polsci.py -> polsci.json) ----------
 # CSS optional Group I (two papers, 200 marks) and PMS Paper XI optional; placed after Constitutional Law.
 _PSF = os.path.join(os.path.dirname(SRC_JSON), 'polsci.json')
@@ -605,6 +621,23 @@ if PREP:   # PMS Paper VII: Pakistan Studies-I (25 MCQs + 75 written): MCQ pract
                 ('Freedom movement and the creation of Pakistan (1909–1947)', 8, [(PREP_NAME, t) for t in _PT[6:9]] + _pk(('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah'), ('Pakistan Studies', 'Allama Muhammad Iqbal'), ('Pakistan Studies', 'Maulana Muhammad Ali Jauhar')), []),
                 ('Pakistan after independence', 6, _pk(('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Liaquat Ali Khan'), ('Constitutional Law', 'Constitutional History of Pakistan')), ['pakistan-affairs', 'constitution'])],
       'note': 'Paper VII has 25 marks of MCQs and 75 of written answers, so this is MCQ practice, not a mock of the whole paper. The split between the parts of history is our estimate; PPSC gives none.'})
+if PS2:   # PMS Paper VIII: Pakistan Studies-II (25 MCQs + 75 written): MCQ practice for the objective part
+    _pk = lambda *names: [k for k in names if k in TOPIC]
+    _p2 = lambda part: [(PS2_NAME, t['name']) for t in PS2['topics'] if t['part'] == part]
+    _p2n = lambda *names: [(PS2_NAME, n) for n in names if (PS2_NAME, n) in TOPIC]
+    EXAMS.append(
+     {'slug': 'ppsc-pms-pakistan-studies-2', 'short': 'PMS Pakistan Studies-II', 'org': 'PPSC', 'practice': True,
+      'title': 'PPSC PMS 2026: Pakistan Studies-II Paper (Paper VIII)', 'badge': 'Phase II paper: dates awaited', 'closing': '30 November 2026 (closed)',
+      'intro': 'Pakistan Studies-II is Paper VIII of the new PMS pattern: Pakistani society and culture, the land and people of Pakistan, climate change and disaster risk management, with 25 marks of MCQs and 75 marks of written answers. This MCQ practice has 25 questions, like the objective part; for the written part read the notes and their likely exam questions.',
+      'facts': PMS_FACTS[:2] + [('Paper', 'Paper VIII, 100 marks: 25 marks MCQs + 75 marks written')] + PMS_FACTS[2:], 'source': PMS_SRC,
+      'extra': PMS_SYL_LINK + f'<h3>Study notes</h3><p>Topic-wise notes on Pakistani society, with Census 2023 figures, constitutional articles, extracts and likely exam questions; more topics of the syllabus are added as they are ready.</p><p><a class="btn" href="../mcqs/{slugify(PS2_NAME)}.html">Pakistan Studies-II: notes and MCQs</a></p>',
+      'full': 25, 'mins': 30, 'neg': 0.25,
+      'areas': [('Part A: Pakistani society and culture', 10, _p2('A'), []),
+                ('Part B: land and people of Pakistan', 10, _p2n('Physical Geography of Pakistan', 'Human Geography of Pakistan', 'Economic and Commercial Geography of Pakistan')
+                    + _pk(('Geography', 'Geography of Pakistan'), ('Geography', 'Pakistan: Passes, Dams, Barrages, Lakes and National Parks')), []),
+                ('Part B: climate change and disaster risk management', 5, _p2n('Climate Change', 'Disaster Risk Management in Pakistan')
+                    + _pk(('Environment Studies', 'Sustainable Development Goals, Climate Adaptation and Mitigation'), ('Environment Studies', 'Ecosystem, Biodiversity, Climate Change, Water Cycle, Biosphere and Rock Types'), ('Geography', 'Climate, Atmosphere and Winds'), ('Geography', 'Earth, Earthquakes and Volcanoes')), [])],
+      'note': 'Paper VIII has 25 marks of MCQs and 75 of written answers, so this is MCQ practice, not a mock of the whole paper. The split between the parts is our estimate; PPSC gives none. Until the notes of Part B are ready, its questions come from the site’s Geography and Environment Studies topics.'})
 if POLSCI:   # CSS Political Science: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark)
     _P = lambda *names: [(POLSCI_NAME, n) for n in names]
     _CSS_PS = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
@@ -1046,12 +1079,12 @@ for s in data:
     mixed = len(s['topics']) > 1
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") or s.get("polsci") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Notes and MCQs for the CSS Political Science papers (optional Group I, 200 marks) and the PMS optional paper, following the FPSC syllabus: ten topics of Paper I and six of Paper II, with past CSS questions and an explanation for every answer." if s.get("polsci") else (e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
-{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + ('<a class="btn light" href="../political-science.html">Exam guide</a><a class="btn light" href="../exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-political-science-paper-2.html">Paper II MCQ practice</a>' if s.get('polsci') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") or s.get("polsci") or s.get("ps2") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Notes and MCQs for PMS Paper VIII, Pakistan Studies-II (society, culture, geography, climate change and disaster management), following the PPSC syllabus; also useful for CSS Pakistan Affairs. Every answer has an explanation. Topics are added as they are ready." if s.get("ps2") else "Notes and MCQs for the CSS Political Science papers (optional Group I, 200 marks) and the PMS optional paper, following the FPSC syllabus: ten topics of Paper I and six of Paper II, with past CSS questions and an explanation for every answer." if s.get("polsci") else (e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
+{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + ('<a class="btn light" href="../political-science.html">Exam guide</a><a class="btn light" href="../exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-political-science-paper-2.html">Paper II MCQ practice</a>' if s.get('polsci') else '') + ('<a class="btn light" href="../exams/ppsc-pms-pakistan-studies-2.html">Paper VIII MCQ practice</a><a class="btn light" href="../pms-syllabus.html">PMS syllabus</a>' if s.get('ps2') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
-    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else 'Political Science for CSS and PMS: Notes and MCQs | Justujuu' if s.get('polsci') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
+    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else 'Political Science for CSS and PMS: Notes and MCQs | Justujuu' if s.get('polsci') else 'Pakistan Studies-II (PMS Paper VIII): Notes and MCQs | Justujuu' if s.get('ps2') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
           f'Free {s["name"]} MCQs with answers, topic by topic. Practise free or take a timed test for PPSC, PMS and CSS.', body, SEC(s, '')[2], urdu=s['ur']))
 
     for ti, t in enumerate(s['topics']):
@@ -1102,6 +1135,8 @@ for s in data:
                 write(t['npath'], page(t['npath'], f'{heading}: LAW-GAT Study Notes | Justujuu', f'LAW-GAT study notes on {t["name"]}, following the HEC syllabus, with MCQs and legal references.', nbody, 'gat'))
             elif s.get('scp'):
                 write(t['npath'], page(t['npath'], f'{heading}: Study Notes for Supreme Court Jobs 2026 | Justujuu', f'Study notes on {t["name"]} for the Supreme Court of Pakistan jobs 2026 test (ETC-HEC), with practice MCQs.', nbody, 'exams'))
+            elif s.get('ps2'):
+                write(t['npath'], page(t['npath'], f'{heading}: PMS Pakistan Studies-II Notes | Justujuu', f'Notes on {t["name"]} for PMS Paper VIII (Pakistan Studies-II) and CSS Pakistan Affairs: concepts, thinkers, Census 2023 figures, constitutional articles, likely questions and practice MCQs.', nbody, 'mcqs'))
             elif s.get('polsci'):
                 write(t['npath'], page(t['npath'], f'{heading}: CSS and PMS Political Science Notes | Justujuu', f'Political Science notes on {t["name"]} for CSS (Group I optional) and PMS: thinkers, concepts and systems, with extracts, past CSS questions, answer outlines and practice MCQs.', nbody, 'css'))
             elif s.get('professional'):
@@ -1942,7 +1977,7 @@ CSS_COMP = [
    'Security: the nuclear programme, national security, non-traditional threats, proxy wars, the war on terror, challenges to sovereignty and national interest.',
    'Foreign relations: the region, SAARC, ECO and SCO, foreign policy after 9/11, relations with neighbours, Pakistan-India relations, Kashmir, Afghanistan since 1979, Palestine.',
    'Society: ethnic issues and national integration, water and hydropolitics, poverty, education, health and sanitation.'],
-  links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies'), sjl('Pakistan Economy and Development', 'Pakistan Economy'), sjl('Geography'), sjl('Constitutional Law'))),
+  links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies'), *([sjl(PS2_NAME, 'Pakistani society (Pakistan Studies-II)')] if PS2 else []), sjl('Pakistan Economy and Development', 'Pakistan Economy'), sjl('Geography'), sjl('Constitutional Law'))),
  ('is', 'Islamic Studies (100 marks), or Comparative Study of Major Religions for non-Muslims', [
    'Introduction to Islam: Din, beliefs, fundamentals and worship, and their effect on the individual and society.',
    'The Sirah of the Holy Prophet (PBUH) as a role model: individual, diplomat, educator, military strategist and peacemaker.',
@@ -2014,7 +2049,7 @@ CSS_PAPERS = [  # FPSC's own question-paper files (Competitive Examination, comp
 ]
 PRACT = {'English Essay': '<a href="english/essay-corner.html">Essay corner</a>', 'English (Precis and Composition)': '<a href="english/precis-corner.html">Precis corner</a>',
          'General Science and Ability': sjl('Physical Sciences', 'Science MCQs'), 'Current Affairs': sjl('Current Affairs', 'Current Affairs MCQs'),
-         'Pakistan Affairs': links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies', 'Pakistan Studies MCQs')), 'Islamic Studies': sjl('Islamic Studies', 'Islamic Studies MCQs'), 'Comparative Study of Major Religions': ''}
+         'Pakistan Affairs': links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies', 'Pakistan Studies MCQs'), *([sjl(PS2_NAME, 'Pakistani society')] if PS2 else [])), 'Islamic Studies': sjl('Islamic Studies', 'Islamic Studies MCQs'), 'Comparative Study of Major Religions': ''}
 def paper_row(n, f):
     return [f'<a href="{U}{f}" target="_blank" rel="noopener">{e(n)}</a>', PRACT.get(n, '')]
 css_pp = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Past papers</p>
@@ -2037,7 +2072,7 @@ PMS_PAPERS = [
  ('V', 'Urdu (Essay, Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="notes/urdu-zaban-o-adab.html">Urdu notes</a> · <a href="exams/ppsc-pms-urdu.html">Urdu MCQ practice</a>'),
  ('VI', 'Islamic Studies (Ethics for non-Muslim candidates)', '25 MCQs + 75 subjective', sjl('Islamic Studies', 'Islamic Studies MCQs and notes')),
  ('VII', 'Pakistan Studies-I: history of Pakistan before and after independence', '25 MCQs + 75 subjective', links(sjl('Pre-Partition History', 'Pre-partition history notes and MCQs'), '<a href="exams/ppsc-pms-pakistan-studies-1.html">Paper VII MCQ practice</a>', sjl('Pakistan Studies', 'Pakistan Studies and the four leaders'))),
- ('VIII', 'Pakistan Studies-II: geography, society, culture, institutions and governance', '25 MCQs + 75 subjective', links(sjl('Geography'), sjl('Constitutional Law'), sjl('Pakistan Studies'))),
+ ('VIII', 'Pakistan Studies-II: society and culture, the land and people of Pakistan, climate change and disaster risk management', '25 MCQs + 75 subjective', links(*([sjl(PS2_NAME, 'Pakistan Studies-II notes and MCQs'), '<a href="exams/ppsc-pms-pakistan-studies-2.html">Paper VIII MCQ practice</a>'] if PS2 else []), sjl('Geography'), sjl('Environment Studies'))),
  ('IX', 'International Affairs', '25 MCQs + 75 subjective', links(sjl('Current Affairs'), sjl('International Organizations'), '<a href="international-events.html">International Events</a>')),
  ('X', 'Economy and Development', '25 MCQs + 75 subjective', '<a href="exams/ppsc-pms-pakistan-economy-and-development.html">Economy MCQ practice</a> · ' + sjl('Pakistan Economy and Development', 'notes and MCQs')),
  ('XI', 'One optional subject (from the list below)', 'Subjective', '<a href="law.html">Law</a>, ' + ('<a href="political-science.html">Political Science</a>, ' if POLSCI else '') + 'and more as they are added'),
