@@ -416,6 +416,13 @@ if (tm) {
 }
 
 /* ---------- Login / sign up ---------- */
+// Count sign-ups and log-ins in Google Analytics (Reports → Engagement → Events: sign_up, login). Only the event and
+// the method are sent, never a name or email. Waits up to 0.8 s so the event leaves before the page changes.
+const track = (ev, p) => new Promise(res => {
+  if (typeof window.gtag !== 'function') return res();
+  const t = setTimeout(res, 800);
+  try { gtag('event', ev, Object.assign({transport_type: 'beacon', event_callback: () => { clearTimeout(t); res(); }}, p || {})); } catch (e) { res(); }
+});
 const lm = $('#loginmount');
 if (lm) {
   let tab = 'in';
@@ -443,10 +450,10 @@ if (lm) {
       const em = $('#fEmail').value, pw = $('#fPw').value;
       if (!em || !pw) return msg('Please enter your email and password.');
       msg('Please wait…', true);
-      try { tab === 'up' ? await Store.signUp($('#fName').value.trim(), em, pw) : await Store.signIn(em, pw); after(); }
+      try { tab === 'up' ? await Store.signUp($('#fName').value.trim(), em, pw) : await Store.signIn(em, pw); await track(tab === 'up' ? 'sign_up' : 'login', {method: 'email'}); after(); }
       catch (err) { msg(friendly(err)); }
     };
-    $('#fGoogle').onclick = async () => { try { await Store.google(); after(); } catch (err) { msg(friendly(err)); } };
+    $('#fGoogle').onclick = async () => { try { await Store.google(); await track('login', {method: 'Google'}); after(); } catch (err) { msg(friendly(err)); } };
     const r = $('#fReset');
     r && (r.onclick = async () => {
       const em = $('#fEmail').value; if (!em) return msg('Type your email above first, then tap Forgot password.');
