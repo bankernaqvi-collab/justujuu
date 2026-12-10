@@ -43,10 +43,17 @@ P.QFIX = {
  'The Census of 2023 counted about how many mosques in Pakistan?': {'o': ['600,000', '300,000', '900,000', 'None of these'], 'a': 0,
      'why': 'The first Economic Census, taken with the 2023 census and released in August 2025, counted about 600,000 mosques and more than 36,000 madrassas.',
      'other': 'It found only about 23,000 factories. The mosque is the centre of community life.'},
+ # Pakistan's record is 53.7 degrees at Turbat (28 May 2017, accepted by the WMO); Mohenjo-daro's 53.5 (2010) is second
+ 'The highest temperature recorded in Pakistan, 53.5 degrees Celsius, was at:': {
+     'q': 'A temperature of 53.5 degrees Celsius, one of the highest ever recorded in Asia, was measured in May 2010 at:',
+     'why': 'Mohenjo-daro in Sindh recorded 53.5 degrees Celsius on 26 May 2010.',
+     'other': "Pakistan's record is 53.7 degrees at Turbat, Balochistan, on 28 May 2017. Jacobabad is also among the hottest cities on Earth."},
 }
 P.NOTE_FIX = {'Single National Curriculum, launched in 2020,': 'Single National Curriculum, launched in August 2021,',
               'The Census of 2023 counted about 611,000 mosques.': 'The first Economic Census, taken with the 2023 census, counted about 600,000 mosques.',
-              'SNC 2020': 'SNC 2021', ', 611,000 mosques,': ', about 600,000 mosques,'}
+              'SNC 2020': 'SNC 2021', ', 611,000 mosques,': ', about 600,000 mosques,',
+              'record 53.5 degrees at Mohenjo-daro (2010);': '53.5 degrees at Mohenjo-daro (2010) and a record 53.7 at Turbat (2017);',
+              '53.5 degrees Celsius at Mohenjo-daro in May 2010, one of the highest temperatures ever recorded in Asia.': '53.5 degrees Celsius at Mohenjo-daro in May 2010, one of the highest temperatures ever recorded in Asia; the national record is 53.7 degrees at Turbat on 28 May 2017.'}
 
 def main():
     qs = P.mcqs()
