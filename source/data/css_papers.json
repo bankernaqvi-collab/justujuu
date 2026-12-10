@@ -1,0 +1,2616 @@
+{
+ "groups": [
+  {
+   "name": "Compulsory subjects",
+   "subjects": [
+    {
+     "name": "English Essay",
+     "slug": "english-essay",
+     "years": {
+      "2016": {
+       "file": "english-essay-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "english-essay-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "english-essay-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "english-essay-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "english-essay-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "english-essay-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "english-essay-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "english-essay-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "english-essay-2024.pdf",
+       "pages": 1
+      },
+      "2025": {
+       "file": "english-essay-2025.pdf",
+       "pages": 1
+      },
+      "2026": {
+       "file": "english-essay-2026.pdf",
+       "pages": 1
+      }
+     }
+    },
+    {
+     "name": "English (Precis and Composition)",
+     "slug": "english-precis-and-composition",
+     "years": {
+      "2016": {
+       "file": "english-precis-and-composition-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "english-precis-and-composition-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "english-precis-and-composition-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "english-precis-and-composition-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "english-precis-and-composition-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "english-precis-and-composition-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "english-precis-and-composition-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "english-precis-and-composition-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "english-precis-and-composition-2024.pdf",
+       "pages": 3
+      },
+      "2025": {
+       "file": "english-precis-and-composition-2025.pdf",
+       "pages": 4
+      },
+      "2026": {
+       "file": "english-precis-and-composition-2026.pdf",
+       "pages": 5
+      }
+     }
+    },
+    {
+     "name": "General Science and Ability",
+     "slug": "general-science-and-ability",
+     "years": {
+      "2016": {
+       "file": "general-science-and-ability-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "general-science-and-ability-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "general-science-and-ability-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "general-science-and-ability-2019.pdf",
+       "pages": 3
+      },
+      "2020": {
+       "file": "general-science-and-ability-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "general-science-and-ability-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "general-science-and-ability-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "general-science-and-ability-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "general-science-and-ability-2024.pdf",
+       "pages": 3
+      },
+      "2025": {
+       "file": "general-science-and-ability-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "general-science-and-ability-2026.pdf",
+       "pages": 5
+      }
+     }
+    },
+    {
+     "name": "Current Affairs",
+     "slug": "current-affairs",
+     "years": {
+      "2016": {
+       "file": "current-affairs-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "current-affairs-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "current-affairs-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "current-affairs-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "current-affairs-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "current-affairs-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "current-affairs-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "current-affairs-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "current-affairs-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "current-affairs-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "current-affairs-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Pakistan Affairs",
+     "slug": "pakistan-affairs",
+     "years": {
+      "2016": {
+       "file": "pakistan-affairs-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "pakistan-affairs-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "pakistan-affairs-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "pakistan-affairs-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "pakistan-affairs-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "pakistan-affairs-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "pakistan-affairs-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "pakistan-affairs-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "pakistan-affairs-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "pakistan-affairs-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "pakistan-affairs-2026.pdf",
+       "pages": 3
+      }
+     }
+    },
+    {
+     "name": "Islamic Studies",
+     "slug": "islamic-studies",
+     "years": {
+      "2016": {
+       "file": "islamic-studies-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "islamic-studies-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "islamic-studies-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "islamic-studies-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "islamic-studies-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "islamic-studies-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "islamic-studies-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "islamic-studies-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "islamic-studies-2024.pdf",
+       "pages": 3
+      },
+      "2025": {
+       "file": "islamic-studies-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "islamic-studies-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Comparative Study of Major Religions",
+     "slug": "comparative-study-of-major-religions",
+     "years": {
+      "2016": {
+       "file": "comparative-study-of-major-religions-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "comparative-study-of-major-religions-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "comparative-study-of-major-religions-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "comparative-study-of-major-religions-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "comparative-study-of-major-religions-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "comparative-study-of-major-religions-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "comparative-study-of-major-religions-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "comparative-study-of-major-religions-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "comparative-study-of-major-religions-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "comparative-study-of-major-religions-2025.pdf",
+       "pages": 3
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Optional Group I",
+   "subjects": [
+    {
+     "name": "Accountancy and Auditing",
+     "slug": "accountancy-and-auditing",
+     "years": {
+      "2016": {
+       "file": "accountancy-and-auditing-2016.pdf",
+       "pages": 6
+      },
+      "2017": {
+       "file": "accountancy-and-auditing-2017.pdf",
+       "pages": 5
+      },
+      "2018": {
+       "file": "accountancy-and-auditing-2018.pdf",
+       "pages": 6
+      },
+      "2019": {
+       "file": "accountancy-and-auditing-2019.pdf",
+       "pages": 4
+      },
+      "2020": {
+       "file": "accountancy-and-auditing-2020.pdf",
+       "pages": 5
+      },
+      "2021": {
+       "file": "accountancy-and-auditing-2021.pdf",
+       "pages": 4
+      },
+      "2022": {
+       "file": "accountancy-and-auditing-2022.pdf",
+       "pages": 6
+      },
+      "2023": {
+       "file": "accountancy-and-auditing-2023.pdf",
+       "pages": 6
+      },
+      "2024": {
+       "file": "accountancy-and-auditing-2024.pdf",
+       "pages": 6
+      },
+      "2025": {
+       "file": "accountancy-and-auditing-2025.pdf",
+       "pages": 8
+      },
+      "2026": {
+       "file": "accountancy-and-auditing-2026.pdf",
+       "pages": 7
+      }
+     }
+    },
+    {
+     "name": "Economics",
+     "slug": "economics",
+     "years": {
+      "2016": {
+       "file": "economics-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "economics-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "economics-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "economics-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "economics-2020.pdf",
+       "pages": 2
+      },
+      "2021": {
+       "file": "economics-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "economics-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "economics-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "economics-2024.pdf",
+       "pages": 4
+      },
+      "2025": {
+       "file": "economics-2025.pdf",
+       "pages": 4
+      },
+      "2026": {
+       "file": "economics-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Computer Science",
+     "slug": "computer-science",
+     "years": {
+      "2016": {
+       "file": "computer-science-2016.pdf",
+       "pages": 4
+      },
+      "2017": {
+       "file": "computer-science-2017.pdf",
+       "pages": 4
+      },
+      "2018": {
+       "file": "computer-science-2018.pdf",
+       "pages": 5
+      },
+      "2019": {
+       "file": "computer-science-2019.pdf",
+       "pages": 4
+      },
+      "2020": {
+       "file": "computer-science-2020.pdf",
+       "pages": 3
+      },
+      "2021": {
+       "file": "computer-science-2021.pdf",
+       "pages": 4
+      },
+      "2022": {
+       "file": "computer-science-2022.pdf",
+       "pages": 5
+      },
+      "2023": {
+       "file": "computer-science-2023.pdf",
+       "pages": 4
+      },
+      "2024": {
+       "file": "computer-science-2024.pdf",
+       "pages": 6
+      },
+      "2025": {
+       "file": "computer-science-2025.pdf",
+       "pages": 7
+      },
+      "2026": {
+       "file": "computer-science-2026.pdf",
+       "pages": 5
+      }
+     }
+    },
+    {
+     "name": "Political Science",
+     "slug": "political-science",
+     "years": {
+      "2016": {
+       "file": "political-science-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "political-science-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "political-science-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "political-science-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "political-science-2020.pdf",
+       "pages": 2
+      },
+      "2021": {
+       "file": "political-science-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "political-science-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "political-science-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "political-science-2024.pdf",
+       "pages": 4
+      },
+      "2026": {
+       "file": "political-science-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "International Relations",
+     "slug": "international-relations",
+     "years": {
+      "2016": {
+       "file": "international-relations-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "international-relations-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "international-relations-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "international-relations-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "international-relations-2020.pdf",
+       "pages": 2
+      },
+      "2021": {
+       "file": "international-relations-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "international-relations-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "international-relations-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "international-relations-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "international-relations-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "international-relations-2026.pdf",
+       "pages": 4
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Optional Group II",
+   "subjects": [
+    {
+     "name": "Physics",
+     "slug": "physics",
+     "years": {
+      "2016": {
+       "file": "physics-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "physics-2017.pdf",
+       "pages": 3
+      },
+      "2018": {
+       "file": "physics-2018.pdf",
+       "pages": 3
+      },
+      "2019": {
+       "file": "physics-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "physics-2020.pdf",
+       "pages": 3
+      },
+      "2021": {
+       "file": "physics-2021.pdf",
+       "pages": 3
+      },
+      "2022": {
+       "file": "physics-2022.pdf",
+       "pages": 4
+      },
+      "2023": {
+       "file": "physics-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "physics-2024.pdf",
+       "pages": 3
+      },
+      "2025": {
+       "file": "physics-2025.pdf",
+       "pages": 6
+      },
+      "2026": {
+       "file": "physics-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Chemistry",
+     "slug": "chemistry",
+     "years": {
+      "2016": {
+       "file": "chemistry-2016.pdf",
+       "pages": 5
+      },
+      "2017": {
+       "file": "chemistry-2017.pdf",
+       "pages": 4
+      },
+      "2018": {
+       "file": "chemistry-2018.pdf",
+       "pages": 3
+      },
+      "2019": {
+       "file": "chemistry-2019.pdf",
+       "pages": 3
+      },
+      "2020": {
+       "file": "chemistry-2020.pdf",
+       "pages": 2
+      },
+      "2021": {
+       "file": "chemistry-2021.pdf",
+       "pages": 3
+      },
+      "2022": {
+       "file": "chemistry-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "chemistry-2023.pdf",
+       "pages": 4
+      },
+      "2024": {
+       "file": "chemistry-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "chemistry-2025.pdf",
+       "pages": 5
+      },
+      "2026": {
+       "file": "chemistry-2026.pdf",
+       "pages": 5
+      }
+     }
+    },
+    {
+     "name": "Applied Mathematics",
+     "slug": "applied-mathematics",
+     "years": {
+      "2016": {
+       "file": "applied-mathematics-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "applied-mathematics-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "applied-mathematics-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "applied-mathematics-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "applied-mathematics-2020.pdf",
+       "pages": 2
+      },
+      "2021": {
+       "file": "applied-mathematics-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "applied-mathematics-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "applied-mathematics-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "applied-mathematics-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "applied-mathematics-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "applied-mathematics-2026.pdf",
+       "pages": 3
+      }
+     }
+    },
+    {
+     "name": "Pure Mathematics",
+     "slug": "pure-mathematics",
+     "years": {
+      "2016": {
+       "file": "pure-mathematics-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "pure-mathematics-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "pure-mathematics-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "pure-mathematics-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "pure-mathematics-2020.pdf",
+       "pages": 2
+      },
+      "2021": {
+       "file": "pure-mathematics-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "pure-mathematics-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "pure-mathematics-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "pure-mathematics-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "pure-mathematics-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "pure-mathematics-2026.pdf",
+       "pages": 3
+      }
+     }
+    },
+    {
+     "name": "Statistics",
+     "slug": "statistics",
+     "years": {
+      "2016": {
+       "file": "statistics-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "statistics-2017.pdf",
+       "pages": 3
+      },
+      "2018": {
+       "file": "statistics-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "statistics-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "statistics-2020.pdf",
+       "pages": 2
+      },
+      "2021": {
+       "file": "statistics-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "statistics-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "statistics-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "statistics-2024.pdf",
+       "pages": 3
+      },
+      "2025": {
+       "file": "statistics-2025.pdf",
+       "pages": 6
+      },
+      "2026": {
+       "file": "statistics-2026.pdf",
+       "pages": 5
+      }
+     }
+    },
+    {
+     "name": "Geology",
+     "slug": "geology",
+     "years": {
+      "2016": {
+       "file": "geology-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "geology-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "geology-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "geology-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "geology-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "geology-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "geology-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "geology-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "geology-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "geology-2025.pdf",
+       "pages": 5
+      },
+      "2026": {
+       "file": "geology-2026.pdf",
+       "pages": 4
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Optional Group III",
+   "subjects": [
+    {
+     "name": "Business Administration",
+     "slug": "business-administration",
+     "years": {
+      "2016": {
+       "file": "business-administration-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "business-administration-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "business-administration-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "business-administration-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "business-administration-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "business-administration-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "business-administration-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "business-administration-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "business-administration-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "business-administration-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "business-administration-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Public Administration",
+     "slug": "public-administration",
+     "years": {
+      "2016": {
+       "file": "public-administration-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "public-administration-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "public-administration-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "public-administration-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "public-administration-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "public-administration-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "public-administration-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "public-administration-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "public-administration-2024.pdf",
+       "pages": 1
+      },
+      "2025": {
+       "file": "public-administration-2025.pdf",
+       "pages": 1
+      },
+      "2026": {
+       "file": "public-administration-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Governance and Public Policies",
+     "slug": "governance-and-public-policies",
+     "years": {
+      "2016": {
+       "file": "governance-and-public-policies-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "governance-and-public-policies-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "governance-and-public-policies-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "governance-and-public-policies-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "governance-and-public-policies-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "governance-and-public-policies-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "governance-and-public-policies-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "governance-and-public-policies-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "governance-and-public-policies-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "governance-and-public-policies-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "governance-and-public-policies-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Town Planning and Urban Management",
+     "slug": "town-planning-and-urban-management",
+     "years": {
+      "2016": {
+       "file": "town-planning-and-urban-management-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "town-planning-and-urban-management-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "town-planning-and-urban-management-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "town-planning-and-urban-management-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "town-planning-and-urban-management-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "town-planning-and-urban-management-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "town-planning-and-urban-management-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "town-planning-and-urban-management-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "town-planning-and-urban-management-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "town-planning-and-urban-management-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "town-planning-and-urban-management-2026.pdf",
+       "pages": 4
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Optional Group IV",
+   "subjects": [
+    {
+     "name": "History of Pakistan and India",
+     "slug": "history-of-pakistan-and-india",
+     "years": {
+      "2016": {
+       "file": "history-of-pakistan-and-india-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "history-of-pakistan-and-india-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "history-of-pakistan-and-india-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "history-of-pakistan-and-india-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "history-of-pakistan-and-india-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "history-of-pakistan-and-india-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "history-of-pakistan-and-india-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "history-of-pakistan-and-india-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "history-of-pakistan-and-india-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "history-of-pakistan-and-india-2025.pdf",
+       "pages": 4
+      },
+      "2026": {
+       "file": "history-of-pakistan-and-india-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Islamic History and Culture",
+     "slug": "islamic-history-and-culture",
+     "years": {
+      "2016": {
+       "file": "islamic-history-and-culture-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "islamic-history-and-culture-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "islamic-history-and-culture-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "islamic-history-and-culture-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "islamic-history-and-culture-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "islamic-history-and-culture-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "islamic-history-and-culture-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "islamic-history-and-culture-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "islamic-history-and-culture-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "islamic-history-and-culture-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "islamic-history-and-culture-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "British History",
+     "slug": "british-history",
+     "years": {
+      "2016": {
+       "file": "british-history-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "british-history-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "british-history-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "british-history-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "british-history-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "british-history-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "british-history-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "british-history-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "british-history-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "british-history-2025.pdf",
+       "pages": 1
+      },
+      "2026": {
+       "file": "british-history-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "European History",
+     "slug": "european-history",
+     "years": {
+      "2016": {
+       "file": "european-history-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "european-history-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "european-history-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "european-history-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "european-history-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "european-history-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "european-history-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "european-history-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "european-history-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "european-history-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "european-history-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "History of USA",
+     "slug": "history-of-usa",
+     "years": {
+      "2016": {
+       "file": "history-of-usa-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "history-of-usa-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "history-of-usa-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "history-of-usa-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "history-of-usa-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "history-of-usa-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "history-of-usa-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "history-of-usa-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "history-of-usa-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "history-of-usa-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "history-of-usa-2026.pdf",
+       "pages": 4
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Optional Group V",
+   "subjects": [
+    {
+     "name": "Gender Studies",
+     "slug": "gender-studies",
+     "years": {
+      "2016": {
+       "file": "gender-studies-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "gender-studies-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "gender-studies-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "gender-studies-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "gender-studies-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "gender-studies-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "gender-studies-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "gender-studies-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "gender-studies-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "gender-studies-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "gender-studies-2026.pdf",
+       "pages": 5
+      }
+     }
+    },
+    {
+     "name": "Environmental Sciences",
+     "slug": "environmental-sciences",
+     "years": {
+      "2016": {
+       "file": "environmental-sciences-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "environmental-sciences-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "environmental-sciences-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "environmental-sciences-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "environmental-sciences-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "environmental-sciences-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "environmental-sciences-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "environmental-sciences-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "environmental-sciences-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "environmental-sciences-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "environmental-sciences-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Agriculture and Forestry",
+     "slug": "agriculture-and-forestry",
+     "years": {
+      "2016": {
+       "file": "agriculture-and-forestry-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "agriculture-and-forestry-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "agriculture-and-forestry-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "agriculture-and-forestry-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "agriculture-and-forestry-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "agriculture-and-forestry-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "agriculture-and-forestry-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "agriculture-and-forestry-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "agriculture-and-forestry-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "agriculture-and-forestry-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "agriculture-and-forestry-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Botany",
+     "slug": "botany",
+     "years": {
+      "2016": {
+       "file": "botany-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "botany-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "botany-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "botany-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "botany-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "botany-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "botany-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "botany-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "botany-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "botany-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "botany-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Zoology",
+     "slug": "zoology",
+     "years": {
+      "2016": {
+       "file": "zoology-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "zoology-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "zoology-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "zoology-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "zoology-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "zoology-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "zoology-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "zoology-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "zoology-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "zoology-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "zoology-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "English Literature",
+     "slug": "english-literature",
+     "years": {
+      "2016": {
+       "file": "english-literature-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "english-literature-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "english-literature-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "english-literature-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "english-literature-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "english-literature-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "english-literature-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "english-literature-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "english-literature-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "english-literature-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "english-literature-2026.pdf",
+       "pages": 5
+      }
+     }
+    },
+    {
+     "name": "Urdu Literature",
+     "slug": "urdu-literature",
+     "years": {
+      "2016": {
+       "file": "urdu-literature-2016.pdf",
+       "pages": 2
+      },
+      "2017": {
+       "file": "urdu-literature-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "urdu-literature-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "urdu-literature-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "urdu-literature-2020.pdf",
+       "pages": 2
+      },
+      "2021": {
+       "file": "urdu-literature-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "urdu-literature-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "urdu-literature-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "urdu-literature-2024.pdf",
+       "pages": 3
+      },
+      "2025": {
+       "file": "urdu-literature-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "urdu-literature-2026.pdf",
+       "pages": 5
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Optional Group VI",
+   "subjects": [
+    {
+     "name": "Law",
+     "slug": "law",
+     "years": {
+      "2016": {
+       "file": "law-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "law-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "law-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "law-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "law-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "law-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "law-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "law-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "law-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "law-2025.pdf",
+       "pages": 2
+      }
+     }
+    },
+    {
+     "name": "Constitutional Law",
+     "slug": "constitutional-law",
+     "years": {
+      "2016": {
+       "file": "constitutional-law-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "constitutional-law-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "constitutional-law-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "constitutional-law-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "constitutional-law-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "constitutional-law-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "constitutional-law-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "constitutional-law-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "constitutional-law-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "constitutional-law-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "constitutional-law-2026.pdf",
+       "pages": 5
+      }
+     }
+    },
+    {
+     "name": "International Law",
+     "slug": "international-law",
+     "years": {
+      "2016": {
+       "file": "international-law-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "international-law-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "international-law-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "international-law-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "international-law-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "international-law-2021.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "international-law-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "international-law-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "international-law-2026.pdf",
+       "pages": 5
+      }
+     }
+    },
+    {
+     "name": "Muslim Law and Jurisprudence",
+     "slug": "muslim-law-and-jurisprudence",
+     "years": {
+      "2016": {
+       "file": "muslim-law-and-jurisprudence-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "muslim-law-and-jurisprudence-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "muslim-law-and-jurisprudence-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "muslim-law-and-jurisprudence-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "muslim-law-and-jurisprudence-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "muslim-law-and-jurisprudence-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "muslim-law-and-jurisprudence-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "muslim-law-and-jurisprudence-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "muslim-law-and-jurisprudence-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "muslim-law-and-jurisprudence-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "muslim-law-and-jurisprudence-2026.pdf",
+       "pages": 3
+      }
+     }
+    },
+    {
+     "name": "Mercantile Law",
+     "slug": "mercantile-law",
+     "years": {
+      "2016": {
+       "file": "mercantile-law-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "mercantile-law-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "mercantile-law-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "mercantile-law-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "mercantile-law-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "mercantile-law-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "mercantile-law-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "mercantile-law-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "mercantile-law-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "mercantile-law-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "mercantile-law-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Criminology",
+     "slug": "criminology",
+     "years": {
+      "2016": {
+       "file": "criminology-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "criminology-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "criminology-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "criminology-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "criminology-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "criminology-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "criminology-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "criminology-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "criminology-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "criminology-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "criminology-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Philosophy",
+     "slug": "philosophy",
+     "years": {
+      "2016": {
+       "file": "philosophy-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "philosophy-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "philosophy-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "philosophy-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "philosophy-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "philosophy-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "philosophy-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "philosophy-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "philosophy-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "philosophy-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "philosophy-2026.pdf",
+       "pages": 3
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Optional Group VII",
+   "subjects": [
+    {
+     "name": "Journalism and Mass Communication",
+     "slug": "journalism-and-mass-communication",
+     "years": {
+      "2016": {
+       "file": "journalism-and-mass-communication-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "journalism-and-mass-communication-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "journalism-and-mass-communication-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "journalism-and-mass-communication-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "journalism-and-mass-communication-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "journalism-and-mass-communication-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "journalism-and-mass-communication-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "journalism-and-mass-communication-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "journalism-and-mass-communication-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "journalism-and-mass-communication-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "journalism-and-mass-communication-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Psychology",
+     "slug": "psychology",
+     "years": {
+      "2016": {
+       "file": "psychology-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "psychology-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "psychology-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "psychology-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "psychology-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "psychology-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "psychology-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "psychology-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "psychology-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "psychology-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "psychology-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Geography",
+     "slug": "geography",
+     "years": {
+      "2016": {
+       "file": "geography-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "geography-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "geography-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "geography-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "geography-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "geography-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "geography-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "geography-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "geography-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "geography-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "geography-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Sociology",
+     "slug": "sociology",
+     "years": {
+      "2016": {
+       "file": "sociology-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "sociology-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "sociology-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "sociology-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "sociology-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "sociology-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "sociology-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "sociology-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "sociology-2024.pdf",
+       "pages": 3
+      },
+      "2025": {
+       "file": "sociology-2025.pdf",
+       "pages": 3
+      },
+      "2026": {
+       "file": "sociology-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Anthropology",
+     "slug": "anthropology",
+     "years": {
+      "2016": {
+       "file": "anthropology-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "anthropology-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "anthropology-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "anthropology-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "anthropology-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "anthropology-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "anthropology-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "anthropology-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "anthropology-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "anthropology-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "anthropology-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Punjabi",
+     "slug": "punjabi",
+     "years": {
+      "2016": {
+       "file": "punjabi-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "punjabi-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "punjabi-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "punjabi-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "punjabi-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "punjabi-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "punjabi-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "punjabi-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "punjabi-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "punjabi-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "punjabi-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Sindhi",
+     "slug": "sindhi",
+     "years": {
+      "2016": {
+       "file": "sindhi-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "sindhi-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "sindhi-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "sindhi-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "sindhi-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "sindhi-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "sindhi-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "sindhi-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "sindhi-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "sindhi-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "sindhi-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Pashto",
+     "slug": "pashto",
+     "years": {
+      "2016": {
+       "file": "pashto-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "pashto-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "pashto-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "pashto-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "pashto-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "pashto-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "pashto-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "pashto-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "pashto-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "pashto-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "pashto-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Balochi",
+     "slug": "balochi",
+     "years": {
+      "2016": {
+       "file": "balochi-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "balochi-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "balochi-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "balochi-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "balochi-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "balochi-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "balochi-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "balochi-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "balochi-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "balochi-2025.pdf",
+       "pages": 2
+      },
+      "2026": {
+       "file": "balochi-2026.pdf",
+       "pages": 4
+      }
+     }
+    },
+    {
+     "name": "Persian",
+     "slug": "persian",
+     "years": {
+      "2016": {
+       "file": "persian-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "persian-2017.pdf",
+       "pages": 2
+      },
+      "2018": {
+       "file": "persian-2018.pdf",
+       "pages": 2
+      },
+      "2019": {
+       "file": "persian-2019.pdf",
+       "pages": 2
+      },
+      "2020": {
+       "file": "persian-2020.pdf",
+       "pages": 2
+      },
+      "2021": {
+       "file": "persian-2021.pdf",
+       "pages": 2
+      },
+      "2022": {
+       "file": "persian-2022.pdf",
+       "pages": 2
+      },
+      "2023": {
+       "file": "persian-2023.pdf",
+       "pages": 2
+      },
+      "2024": {
+       "file": "persian-2024.pdf",
+       "pages": 3
+      },
+      "2025": {
+       "file": "persian-2025.pdf",
+       "pages": 2
+      }
+     }
+    },
+    {
+     "name": "Arabic",
+     "slug": "arabic",
+     "years": {
+      "2016": {
+       "file": "arabic-2016.pdf",
+       "pages": 1
+      },
+      "2017": {
+       "file": "arabic-2017.pdf",
+       "pages": 1
+      },
+      "2018": {
+       "file": "arabic-2018.pdf",
+       "pages": 1
+      },
+      "2019": {
+       "file": "arabic-2019.pdf",
+       "pages": 1
+      },
+      "2020": {
+       "file": "arabic-2020.pdf",
+       "pages": 1
+      },
+      "2021": {
+       "file": "arabic-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "arabic-2022.pdf",
+       "pages": 1
+      },
+      "2023": {
+       "file": "arabic-2023.pdf",
+       "pages": 1
+      },
+      "2024": {
+       "file": "arabic-2024.pdf",
+       "pages": 2
+      },
+      "2025": {
+       "file": "arabic-2025.pdf",
+       "pages": 2
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
