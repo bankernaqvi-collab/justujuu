@@ -86,6 +86,21 @@ if PREP:
     for t in PREP['topics']:
         if t['notes']: NOTES[f"{PREP_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
 
+# ---------- Political Science (owner's CSS notes + MCQs, Dec 2026; parse_polsci.py -> polsci.json) ----------
+# CSS optional Group I (two papers, 200 marks) and PMS Paper XI optional; placed after Constitutional Law.
+_PSF = os.path.join(os.path.dirname(SRC_JSON), 'polsci.json')
+POLSCI = json.load(open(_PSF, encoding='utf-8')) if os.path.exists(_PSF) else None
+POLSCI_NAME = POLSCI['subject'] if POLSCI else None
+POLSCI_NOTE = ('CSS Political Science, Paper {p}. Questions marked “Past paper” are from FPSC’s CSS papers, typed again (not an official FPSC key); '
+               '“Theme of a past CSS question” tests the same point in new words. As in the exam, “None of these” is often the right answer.')
+if POLSCI:
+    _i = next((i for i, x in enumerate(data) if x['name'] == 'Constitutional Law'), len(data) - 1)
+    data.insert(_i + 1, {'name': POLSCI_NAME, 'polsci': True,
+                         'topics': [{'name': t['name'], 'qs': t['qs'], 'notice': POLSCI_NOTE.format(p=t['paper'])} for t in POLSCI['topics']],
+                         'notes_intro': 'Notes for the CSS and PMS Political Science papers, following the FPSC syllabus, with extracts, summary boxes, past questions and answer outlines. Read the chapter, then test yourself.'})
+    for t in POLSCI['topics']:
+        if t['notes']: NOTES[f"{POLSCI_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
+
 # ---------- LAW-GAT (HEC Law Graduate Assessment Test) ----------
 GAT = json.load(open(sys.argv[8], encoding='utf-8')) if len(sys.argv) > 8 else None
 GAT_NAME = 'LAW-GAT'
@@ -187,6 +202,7 @@ def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
     if sj.get('scp'): return (up + 'supreme-court.html', 'Supreme Court jobs', 'exams')
     if sj.get('gat'): return (up + 'law-gat.html', 'LAW-GAT', 'gat')
     if sj.get('law'): return (up + 'law.html', 'Law', 'law')
+    if sj.get('polsci'): return (up + 'political-science.html', 'Political Science', 'css')
     return (up + 'mcqs.html', 'MCQs', 'mcqs')
 
 def slugify(s, n=60):
@@ -589,6 +605,32 @@ if PREP:   # PMS Paper VII: Pakistan Studies-I (25 MCQs + 75 written): MCQ pract
                 ('Freedom movement and the creation of Pakistan (1909–1947)', 8, [(PREP_NAME, t) for t in _PT[6:9]] + _pk(('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah'), ('Pakistan Studies', 'Allama Muhammad Iqbal'), ('Pakistan Studies', 'Maulana Muhammad Ali Jauhar')), []),
                 ('Pakistan after independence', 6, _pk(('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Liaquat Ali Khan'), ('Constitutional Law', 'Constitutional History of Pakistan')), ['pakistan-affairs', 'constitution'])],
       'note': 'Paper VII has 25 marks of MCQs and 75 of written answers, so this is MCQ practice, not a mock of the whole paper. The split between the parts of history is our estimate; PPSC gives none.'})
+if POLSCI:   # CSS Political Science: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark)
+    _P = lambda *names: [(POLSCI_NAME, n) for n in names]
+    _CSS_PS = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
+               'source': 'FPSC scheme of the Competitive Examination and its syllabus for Political Science (optional Group I, two papers of 100 marks).',
+               'extra': '<h3>Study notes and exam guide</h3><p>Notes on every syllabus topic, with extracts, summary boxes, past CSS questions and answer outlines, and a guide to how the papers are set.</p><p><a class="btn" href="../political-science.html">Political Science: guide, notes and MCQs</a></p>',
+               'note': 'The real paper has 20 MCQs in the first 30 minutes and seven written questions for 80 marks, so this is MCQ practice, not a mock of the whole paper. The split between topics is our estimate; FPSC gives none.'}
+    EXAMS.append(dict(_CSS_PS, slug='css-political-science-paper-1', short='CSS Political Science I',
+      title='CSS Political Science Paper I: MCQ Practice',
+      intro='Political Science is a 200-mark optional subject in Group I of the CSS examination, in two papers. Paper I covers Western and Muslim political thought, the state, political concepts, comparative politics, participation, institutions, forms of government, ideologies and local government. This practice has 20 MCQs in 30 minutes, like the objective part of the paper, with no negative marking.',
+      facts=[('Paper', 'Political Science Paper I: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking'), ('Subject', 'CSS optional Group I (200 marks); also a PMS optional (Paper XI)')],
+      areas=[('Western political thought', 5, _P('Western Political Thought'), []),
+             ('Muslim political thought', 3, _P('Muslim Political Thought'), []),
+             ('State system and political concepts', 3, _P('State System', 'Political Concepts (Western and Islamic)'), []),
+             ('Comparative politics and participation', 3, _P('Comparative Politics', 'Political Participation'), []),
+             ('Institutions and forms of government', 3, _P('Political Institutions and Role of Government', 'Forms of Government'), []),
+             ('Ideologies and local government', 3, _P('Political Ideologies', 'Local Self-Government'), [])]))
+    EXAMS.append(dict(_CSS_PS, slug='css-political-science-paper-2', short='CSS Political Science II',
+      title='CSS Political Science Paper II: MCQ Practice',
+      intro='Paper II of CSS Political Science covers the political systems of the USA, UK, France and Germany, global and regional integration, the systems of Turkey, Iran, Malaysia, India and China, the political movements of colonial India, government and politics in Pakistan, and international relations. This practice has 20 MCQs in 30 minutes, like the objective part of the paper, with no negative marking.',
+      facts=[('Paper', 'Political Science Paper II: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking'), ('Subject', 'CSS optional Group I (200 marks); also a PMS optional (Paper XI)')],
+      areas=[('USA, UK, France and Germany', 3, _P('Political Systems of the USA, UK, France and Germany'), []),
+             ('Global and regional integration', 3, _P('Global and Regional Integration'), []),
+             ('Turkey, Iran, Malaysia, India and China', 3, _P('Political Systems of Turkey, Iran, Malaysia, India and China'), []),
+             ('Political movements in colonial India', 3, _P('Political Movements in India (Colonial Period)'), []),
+             ('Government and politics in Pakistan', 4, _P('Government and Politics in Pakistan'), []),
+             ('International relations', 4, _P('International Relations'), [])]))
 rnd = random.Random(11)
 # HEC LAW-GAT: mock follows the HEC syllabus distribution of 100 MCQs
 if GAT:
@@ -1004,12 +1046,12 @@ for s in data:
     mixed = len(s['topics']) > 1
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{(e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
-{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") or s.get("polsci") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Notes and MCQs for the CSS Political Science papers (optional Group I, 200 marks) and the PMS optional paper, following the FPSC syllabus: ten topics of Paper I and six of Paper II, with past CSS questions and an explanation for every answer." if s.get("polsci") else (e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
+{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + ('<a class="btn light" href="../political-science.html">Exam guide</a><a class="btn light" href="../exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-political-science-paper-2.html">Paper II MCQ practice</a>' if s.get('polsci') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
-    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
+    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else 'Political Science for CSS and PMS: Notes and MCQs | Justujuu' if s.get('polsci') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
           f'Free {s["name"]} MCQs with answers, topic by topic. Practise free or take a timed test for PPSC, PMS and CSS.', body, SEC(s, '')[2], urdu=s['ur']))
 
     for ti, t in enumerate(s['topics']):
@@ -1060,6 +1102,8 @@ for s in data:
                 write(t['npath'], page(t['npath'], f'{heading}: LAW-GAT Study Notes | Justujuu', f'LAW-GAT study notes on {t["name"]}, following the HEC syllabus, with MCQs and legal references.', nbody, 'gat'))
             elif s.get('scp'):
                 write(t['npath'], page(t['npath'], f'{heading}: Study Notes for Supreme Court Jobs 2026 | Justujuu', f'Study notes on {t["name"]} for the Supreme Court of Pakistan jobs 2026 test (ETC-HEC), with practice MCQs.', nbody, 'exams'))
+            elif s.get('polsci'):
+                write(t['npath'], page(t['npath'], f'{heading}: CSS and PMS Political Science Notes | Justujuu', f'Political Science notes on {t["name"]} for CSS (Group I optional) and PMS: thinkers, concepts and systems, with extracts, past CSS questions, answer outlines and practice MCQs.', nbody, 'css'))
             elif s.get('professional'):
                 write(t['npath'], page(t['npath'], f'{heading}: Study Notes for FPSC Senior Auditor and Professional Tests | Justujuu', f'Study notes on {t["name"]} for FPSC Senior Auditor and other accounting and auditing tests, with practice MCQs.', nbody, 'notes'))
             else:
@@ -1841,7 +1885,7 @@ css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <h3>Compulsory subjects (600 marks)</h3>
 {tbl(["Subject", "Marks"], [['<a href="english.html">English Essay</a>', "100"], ['<a href="english.html">English Precis and Composition</a>', "100"], ["General Science and Ability", "100"], ["Current Affairs", "100"], ["Pakistan Affairs", "100"], ["Islamic Studies / Comparative Study of Major Religions", "100"]])}
 <h3 style="margin-top:24px">Optional subjects (600 marks)</h3>
-{tbl(["Group", "Subjects", "Marks allowed"], [["I", "Accountancy, Economics, Computer Science, Political Science, International Relations", "200"], ["II", "Physics, Chemistry, Applied Mathematics, Pure Mathematics, Statistics, Geology", "200"], ["III", "Business Administration, Public Administration, Governance and Public Policies, Town Planning", "100"], ["IV", "Pakistan and India History, Islamic History, British History, European History, USA History", "100"], ["V", "Gender Studies, Environmental Sciences, Agriculture and Forestry, Botany, Zoology, English Literature, Urdu Literature", "100"], ["VI", '<a href="law.html">Law, Constitutional Law</a>, International Law, Muslim Law, Mercantile Law, Criminology, Philosophy', "100"], ["VII", "Journalism, Psychology, Geography, Sociology, Anthropology, Punjabi, Sindhi, Pashto, Balochi, Persian, Arabic", "100"]])}
+{tbl(["Group", "Subjects", "Marks allowed"], [["I", "Accountancy, Economics, Computer Science, " + ('<a href="political-science.html">Political Science</a>' if POLSCI else "Political Science") + ", International Relations", "200"], ["II", "Physics, Chemistry, Applied Mathematics, Pure Mathematics, Statistics, Geology", "200"], ["III", "Business Administration, Public Administration, Governance and Public Policies, Town Planning", "100"], ["IV", "Pakistan and India History, Islamic History, British History, European History, USA History", "100"], ["V", "Gender Studies, Environmental Sciences, Agriculture and Forestry, Botany, Zoology, English Literature, Urdu Literature", "100"], ["VI", '<a href="law.html">Law, Constitutional Law</a>, International Law, Muslim Law, Mercantile Law, Criminology, Philosophy', "100"], ["VII", "Journalism, Psychology, Geography, Sociology, Anthropology, Punjabi, Sindhi, Pashto, Balochi, Persian, Arabic", "100"]])}
 <p class="note" style="margin-top:12px">Select optional subjects worth 600 marks according to group restrictions.</p></div></section>
 <section class="band" id="passing"><div class="wrap prose"><h2>5. Passing marks</h2>
 {tbl(["Component", "Passing marks"], [["Essay", "40%"], ["English Precis", "40%"], ["Islamic Studies", "40%"], ["General Knowledge (three papers combined)", "120/300"], ["Each optional subject", "33%"], ["Written aggregate", "600/1,200"], ["Interview", "100/300"]])}</div></section>
@@ -1910,7 +1954,7 @@ CSS_COMP = [
    '<b>Comparative Study of Major Religions:</b> the study of religion, Hinduism, Buddhism, Judaism, Christianity and Islam (history, scriptures, beliefs, practices, sects and modern movements).'],
   links(sjl('Islamic Studies'))),
 ]
-CSS_OPT = [["I", "Accountancy and Auditing, Economics, Computer Science, Political Science, International Relations", "200"],
+CSS_OPT = [["I", "Accountancy and Auditing, Economics, Computer Science, " + ('<a href="political-science.html">Political Science</a>' if POLSCI else "Political Science") + ", International Relations", "200"],
            ["II", "Physics, Chemistry (200 each); Applied Mathematics, Pure Mathematics, Statistics, Geology (100 each)", "200"],
            ["III", "Business Administration, Public Administration, Governance and Public Policies, Town Planning and Urban Management", "100"],
            ["IV", "History of Pakistan and India, Islamic History and Culture, British History, European History, History of the USA", "100"],
@@ -1933,7 +1977,28 @@ css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <div class="btns"><a class="btn" href="{FPSC_SYL}" target="_blank" rel="noopener">Open the official FPSC syllabus (PDF)</a><a class="btn ghost" href="law.html">Law papers on Justujuu</a></div></div></section>
 <section class="band soft"><div class="wrap"><p class="notice">Source: FPSC, Syllabus for the Competitive Examination (CE-2016 and onwards). The outlines above are summaries in our own words; the official PDF is the authority. Always confirm the scheme and rules with FPSC.</p></div></section>
 {yt_band()}"""
-write('css-syllabus.html', page('css-syllabus.html', 'CSS Syllabus 2027: Compulsory and Optional Papers Explained | Justujuu', 'Complete CSS syllabus by FPSC in plain words: English Essay, Precis and Composition, General Science and Ability, Current Affairs, Pakistan Affairs, Islamic Studies and all optional groups.', css_syl, 'css'))
+if POLSCI:   # Political Science hub: exam guide, topics by paper, MCQ practice
+    def _ps_rows(paper):
+        out = ''
+        for t in POLSCI['topics']:
+            if t['paper'] != paper: continue
+            _s, _t = TOPIC[(POLSCI_NAME, t['name'])]
+            nb = f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["npath"]}">Notes</a>' if _t['note'] else ''
+            out += f'<div class="topic"><a class="t" href="{_t["path"]}">{e(t["name"])}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["path"]}#testmount">Test</a></div>'
+        return out
+    _guide = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', POLSCI['guide'], flags=re.S)
+    ps_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Political Science</p>
+<h1>Political Science for CSS and PMS: Notes, MCQs and Exam Guide</h1><p>Political Science is a 200-mark optional subject in Group I of the CSS examination (two papers) and one of the optional subjects for PMS Paper XI. Here are notes on the full FPSC syllabus, MCQs with explanations for every topic, past CSS questions and a guide to writing a twenty-mark answer.</p>
+<div class="btns"><a class="btn red" href="exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn" href="exams/css-political-science-paper-2.html">Paper II MCQ practice</a><a class="btn ghost" href="#guide">Exam guide</a><a class="btn ghost" href="{FPSC_SYL}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div></div></section>
+<section class="band"><div class="wrap"><h2>Paper I: political theory and institutions</h2><p class="note">Section A: Western and Muslim political thought. Section B: the state, concepts, comparative politics, participation, institutions, forms of government, ideologies and local government.</p>{_ps_rows('I')}</div></section>
+<section class="band soft"><div class="wrap"><h2>Paper II: comparative systems, Pakistan and international relations</h2><p class="note">Section A: the USA, UK, France and Germany, and global and regional integration. Section B: Turkey, Iran, Malaysia, India and China, the freedom movement, government and politics in Pakistan, and international relations.</p>{_ps_rows('II')}
+<div class="btns" style="margin-top:18px"><a class="btn" href="mcqs/{slugify(POLSCI_NAME)}.html#testmount">Mixed test from all topics</a></div></div></section>
+<section class="band" id="guide"><div class="wrap"><h2>Exam guide and past papers</h2><article class="notes prose">{_guide}</article>
+<p class="notice" style="margin-top:20px">PMS candidates: Paper XI is a written optional paper of 100 marks; the same notes cover it. CSS past papers of every optional subject are on <a href="{FPSC_PAPERS}" target="_blank" rel="noopener">FPSC’s Previous Question Papers page</a>.</p></div></section>
+{yt_band()}"""
+    write('political-science.html', page('political-science.html', 'Political Science for CSS and PMS: Notes, MCQs and Exam Guide | Justujuu',
+          'Free CSS and PMS Political Science preparation: notes on the full FPSC syllabus (Paper I and II), MCQs with explanations, past CSS questions, answer outlines and MCQ practice tests.', ps_body, 'css'))
+write('css-syllabus.html', page('css-syllabus.html','CSS Syllabus 2027: Compulsory and Optional Papers Explained | Justujuu', 'Complete CSS syllabus by FPSC in plain words: English Essay, Precis and Composition, General Science and Ability, Current Affairs, Pakistan Affairs, Islamic Studies and all optional groups.', css_syl, 'css'))
 
 U = 'https://www.fpsc.gov.pk/uploads/content/'
 CSS_PAPERS = [  # FPSC's own question-paper files (Competitive Examination, compulsory papers)
@@ -1957,7 +2022,7 @@ css_pp = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><
 <div class="btns"><a class="btn red" href="#y2026">CSS 2026 papers</a><a class="btn ghost" href="css-syllabus.html">CSS syllabus</a><a class="btn ghost" href="{FPSC_PAPERS}" target="_blank" rel="noopener">All subjects on FPSC</a></div>
 <div class="chips" style="margin-top:14px">{''.join(f'<a href="#y{y}">CSS {y}</a>' for y, _ in CSS_PAPERS)}<a href="#optional-papers">Optional subjects</a></div></div></section>
 {''.join(f'<section class="band{" soft" if i % 2 else ""}" id="y{y}"><div class="wrap prose" style="max-width:1000px"><h2>CSS {y}: compulsory papers</h2>{tbl(["Question paper (FPSC)", "Practise on Justujuu"], [paper_row(n, f) for n, f in ps])}{"<p class=note>FPSC has not posted the 2023 Current Affairs paper on this list; check FPSC&#39;s papers page.</p>" if y == "2023" else ""}</div></section>' for i, (y, ps) in enumerate(CSS_PAPERS))}
-<section class="band soft" id="optional-papers"><div class="wrap prose"><h2>Optional subjects and other years</h2><p>FPSC keeps the question papers of every optional subject (Accountancy, Economics, Political Science, International Relations, the histories, Law, Criminology, Sociology, the languages and the rest) on one official page, year by year.</p>
+<section class="band soft" id="optional-papers"><div class="wrap prose"><h2>Optional subjects and other years</h2><p>FPSC keeps the question papers of every optional subject (Accountancy, Economics, Political Science, International Relations, the histories, Law, Criminology, Sociology, the languages and the rest) on one official page, year by year. For Political Science, the past CSS questions of each topic, with answer outlines, are also in our <a href="political-science.html">Political Science notes</a>.</p>
 <div class="btns"><a class="btn" href="{FPSC_PAPERS}" target="_blank" rel="noopener">FPSC: Previous Question Papers (CSS)</a><a class="btn ghost" href="css-syllabus.html#optional">Optional subjects syllabus</a></div></div></section>
 <section class="band"><div class="wrap"><p class="notice">These are FPSC's own files and open on fpsc.gov.pk. If a link does not open, FPSC may have moved the file: use the Previous Question Papers page above. FPSC does not publish answer keys.</p></div></section>
 {yt_band()}"""
@@ -1975,7 +2040,7 @@ PMS_PAPERS = [
  ('VIII', 'Pakistan Studies-II: geography, society, culture, institutions and governance', '25 MCQs + 75 subjective', links(sjl('Geography'), sjl('Constitutional Law'), sjl('Pakistan Studies'))),
  ('IX', 'International Affairs', '25 MCQs + 75 subjective', links(sjl('Current Affairs'), sjl('International Organizations'), '<a href="international-events.html">International Events</a>')),
  ('X', 'Economy and Development', '25 MCQs + 75 subjective', '<a href="exams/ppsc-pms-pakistan-economy-and-development.html">Economy MCQ practice</a> · ' + sjl('Pakistan Economy and Development', 'notes and MCQs')),
- ('XI', 'One optional subject (from the list below)', 'Subjective', '<a href="law.html">Law</a> and more as they are added'),
+ ('XI', 'One optional subject (from the list below)', 'Subjective', '<a href="law.html">Law</a>, ' + ('<a href="political-science.html">Political Science</a>, ' if POLSCI else '') + 'and more as they are added'),
 ]
 PMS_GK = [('a', 'Current Affairs', 'Pakistan\'s economic, social and political issues, regional disparities, water scarcity and cyber laws; relations with neighbours, the Muslim world, the US, China, the EU and Russia; Pakistan and the UN, EU, ECO, SAARC, SCO, ASEAN and ARF; global issues; India and Kashmir; the Middle East; personalities and organisations; globalisation; sports, culture and literature.', ['Current Affairs', 'International Organizations', 'Pakistan Studies', 'Pre-Partition History']),
           ('b', 'Physical Sciences', 'The universe and solar system; natural hazards and disaster management; energy sources; basics of physics and chemistry; materials and chemicals; minerals and mining.', ['Physical Sciences']),
@@ -1989,7 +2054,7 @@ PMS_GK = [('a', 'Current Affairs', 'Pakistan\'s economic, social and political i
           ('j', 'Urdu', 'Correct usage, grammar, idioms and proverbs.', ['Urdu']),
           ('k', 'Islamic Studies', 'The Quran, Hadith, the Seerah, the Khulafa-e-Rashideen, the pillars of Islam, basic beliefs and Islamic history (general knowledge for non-Muslim candidates).', ['Islamic Studies'])]
 PMS_OPT = ['Agriculture', 'Arabic', 'Botany', 'Business Administration', 'Chemistry', 'Commerce', 'Computer Science', 'Economics', 'Education', 'Engineering (Food, Dairy and Agricultural Engineering Management, or Engineering Fundamentals and Management)',
-           'English Literature', 'Geography', 'Geology', 'History', '<a href="law.html">Law</a>', 'Mass Communication', 'Mathematics', 'Persian', 'Philosophy', 'Physics', 'Political Science', 'Psychology',
+           'English Literature', 'Geography', 'Geology', 'History', '<a href="law.html">Law</a>', 'Mass Communication', 'Mathematics', 'Persian', 'Philosophy', 'Physics', '<a href="political-science.html">Political Science</a>' if POLSCI else 'Political Science', 'Psychology',
            'Public Administration', 'Punjabi', 'Social Work', 'Sociology', 'Statistics', 'Urdu', 'Veterinary Science', 'Zoology']
 CA26_LINKS = ''.join(f' · <a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, []))
 pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › PMS syllabus</p>
@@ -2152,7 +2217,7 @@ csw_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <div><b>Completely free</b><span>No fees and no sign-up needed to practise; works on your phone.</span></div></div></div></section>
 <section class="band" id="plan"><div class="wrap"><h2>Your 7-week plan to 27 January (tentative date)</h2><p class="note">Every day: 45 minutes of writing (an essay outline one day, a precis or comprehension passage the next), then two hours on the week’s paper: read the notes, practise the MCQs, and write one short answer in your own words. Every Sunday: one full essay in three hours.</p>{css_rows}</div></section>
 <section class="band soft" id="papers"><div class="wrap prose"><h2>Paper by paper</h2><p class="note">The written papers are answered in writing. Use the MCQs to fix the facts, then practise writing them up: a heading, an introduction, facts and figures, and a conclusion.</p>{css_papers}</div></section>
-<section class="band" id="optional"><div class="wrap prose"><h2>Optional subjects (600 marks)</h2><p>Keep about a third of each day for your optional subjects. For Constitutional Law, use the <a href="law.html">Law section</a> (chapters and the leading cases). For every other optional, practise with FPSC’s <a href="{FPSC_PAPERS}" target="_blank" rel="noopener">previous question papers</a> and see the <a href="css-syllabus.html#optional">optional groups</a>.</p></div></section>
+<section class="band" id="optional"><div class="wrap prose"><h2>Optional subjects (600 marks)</h2><p>Keep about a third of each day for your optional subjects. For Constitutional Law, use the <a href="law.html">Law section</a> (chapters and the leading cases); for Political Science, the <a href="political-science.html">Political Science notes, MCQs and exam guide</a>. For every other optional, practise with FPSC’s <a href="{FPSC_PAPERS}" target="_blank" rel="noopener">previous question papers</a> and see the <a href="css-syllabus.html#optional">optional groups</a>.</p></div></section>
 <section class="band soft" id="day"><div class="wrap prose"><h2>On the exam days</h2><ul><li>Each paper is three hours. Spend the first ten minutes choosing questions and planning answers.</li><li>Divide the time by marks, and attempt every required question; an unanswered question scores nothing.</li><li>Write headings, short paragraphs and a conclusion; underline key facts sparingly.</li><li>Check the date sheet, roll number slip and centre on the <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">FPSC website</a>. FPSC’s announcements are the authority.</li></ul></div></section>
 {wa_band("Follow the Justujuu WhatsApp channel for CSS updates, the date sheet and roll number notices.")}
 {yt_band()}"""

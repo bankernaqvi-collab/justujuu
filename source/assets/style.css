@@ -607,3 +607,13 @@ body.standalone .fbfloat{bottom:12px}
 [hidden]{display:none!important}
 .aphero .wrap{padding-left:max(5vw,18px);padding-right:max(5vw,18px)}
 .aphero .apt{min-width:0}
+.notes nav.toc{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:0 0 22px}
+.notes nav.toc ol{columns:2 240px;margin:8px 0 0;font-size:15px}
+.notes nav.toc li{margin:.2em 0;break-inside:avoid}
+.notes .sumbox{background:var(--soft);border:1.5px solid var(--line);border-left:5px solid var(--omr);border-radius:8px;padding:12px 16px;margin:20px 0;font-size:15.5px}
+.notes .sumbox p{margin:.4em 0}
+.notes .sumbox p:first-child strong{font-size:17px;color:var(--blue)}
+.notes ol.fns{font-size:13.5px;color:#555}
+.notes ol.fns li{margin:.25em 0}
+.notes sup a{text-decoration:none;font-size:11px;padding:0 1px}
+.notes .sumbox>:first-child{margin-top:0}.notes .sumbox>:last-child{margin-bottom:0}
