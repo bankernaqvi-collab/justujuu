@@ -50,8 +50,34 @@ TOPICS = [  # (number, name on the site, part)
  (30, 'Future and Non-Traditional Security Challenges', 'C')]
 
 P.GUIDE = ('About These',)
-QFIX = {}       # question text -> fields to change (after fact-checking)
-NOTE_FIX = {}   # exact substring in notes HTML -> replacement
+QFIX = {       # question text -> fields to change (after fact-checking, 11 Dec 2026); stems that said "the notes" reworded
+ 'Which factor most limits the freedom of choice of Pakistan abroad, in the view of the notes?': {'q': 'Which factor most limits the freedom of choice of Pakistan in foreign policy?'},
+ 'The main threat to Pakistan from Afghanistan, as the notes list it, is:': {'q': 'What is the main threat to Pakistan from Afghanistan?'},
+ 'The second phase of CPEC is linked in the notes with which opportunity?': {'q': 'The second phase of CPEC is linked with which opportunity for the foreign policy of Pakistan?'},
+ 'The notes advise conflict management with India through:': {'q': 'Which approach to managing conflict with India is commonly advised?'},
+ 'Which of these is NOT in the way forward for the foreign policy of Pakistan in the notes?': {'q': 'Which of these is NOT part of a sound way forward for the foreign policy of Pakistan?', 'why': 'Balance with all great powers is advised instead.'},
+ 'The notes give the size of the active Pakistan Army as about:': {'q': 'The active strength of the Pakistan Army is about:'},
+ 'The notes put the public debt of Pakistan near:': {'q': 'The public debt of Pakistan is near:'},
+ 'Which definition of food security is used in the notes?': {'q': 'Which is the standard definition of food security?'},
+ 'The notes name the first defence against hybrid war as:': {'q': 'What is often called the first defence against hybrid war?'},
+ 'The Indian move to hold the Indus Waters Treaty in abeyance is cited in the notes as an example of:': {'q': 'The Indian move to hold the Indus Waters Treaty in abeyance is often cited as an example of:'},
+ 'Which risk of AI in nuclear systems is stressed in the notes?': {'q': 'Which risk of AI in nuclear systems is most often stressed?'},
+ 'Which of these is listed as a global challenge in the notes?': {'q': 'Which of these is a global non-traditional security challenge?'},
+ 'Abroad, the notes advise Pakistan to address non-traditional threats through:': {'q': 'Abroad, Pakistan is advised to address non-traditional threats through:'},
+ # dated figures corrected by search, 11 Dec 2026
+ 'Circular debt in the power sector of Pakistan is over:': {'q': 'At the end of June 2026 the circular debt of the power sector of Pakistan stood at about:',
+     'o': ['Rs1.8 billion', 'Rs1.8 trillion', 'Rs180 million', 'Rs18 trillion'], 'a': 1,
+     'why': 'Official data put it at about Rs1.84 trillion, above the Rs1.614 trillion ceiling agreed with the IMF; it had been Rs2.4 trillion a year earlier, before refinancing. Capacity payments, losses and weak recoveries feed it.'},
+ 'The number of forcibly displaced people in the world now exceeds:': {'q': 'UNHCR counted about how many forcibly displaced people in the world at the end of 2025?',
+     'o': ['118 million', '500 million', '12 million', '50 million'], 'a': 0,
+     'why': 'Its Global Trends report (June 2026) gave 117.8 million, down from 123.2 million at the end of 2024 as many returned home. War, persecution and disasters are the causes.'},
+}
+NOTE_FIX = {    # exact substring in notes HTML -> replacement
+ 'circular debt of over two trillion rupees in the power sector': 'power-sector circular debt of about Rs1.8 trillion (June 2026)',
+ 'circular debt over two trillion rupees': 'circular debt about Rs1.8 trillion',
+ 'over 120 million people are forcibly displaced': 'about 118 million people are forcibly displaced (UNHCR, end of 2025)',
+ 'displacement (over 120 million)': 'displacement (about 118 million)',
+}
 P.QFIX, P.NOTE_FIX = QFIX, NOTE_FIX
 # checked by hand, 11 Dec 2026: question text (start) -> topic number, where the automatic placement was wrong
 MOVE = [('Cricket diplomacy began when General Zia', 12), ('In An Agenda for Peace (1992)', 4), ('On 31 August 2026 the Court of Arbitration held', 17),
@@ -103,6 +129,17 @@ def main():
             if any(q['q'].startswith(p) for p in DROP) or any(q['q'] == x['q'] for v in per.values() for x in v): continue
             i = next((n - 1 for p, n in MOVE if q['q'].startswith(p)), i)
             per[i].append(q)
+    # second file (11 Dec 2026): MCQs for topic 18 and Part C, grouped by topic ("Part C, Topic 19. ...")
+    if os.path.exists(os.path.join(P.INP, 'mcqs_c.docx')):
+        P.MCQ_FILE = 'mcqs_c.docx'
+        byt = P.mcqs()
+        P.MCQ_FILE = 'mcqs.docx'
+        for i, qs in byt.items():
+            for q in qs:
+                if any(q['q'] == x['q'] for v in per.values() for x in v): continue
+                per[i].append(q)
+    for k in QFIX:
+        if not any(q['q'] == k for v in per.values() for q in v): print('WARNING: QFIX matches nothing:', k[:70])
     for p in DROP + [m for m, _ in MOVE]:
         if not any(q['q'].startswith(p) for qs in byp.values() for q in qs): print('WARNING: DROP/MOVE matches nothing:', p)
     topics = []

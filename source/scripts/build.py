@@ -901,12 +901,13 @@ if IA:   # PMS Paper IX: International Affairs (25 MCQs + 75 written): MCQ pract
       'full': 25, 'mins': 30, 'neg': 0.25,
       'areas': [('Part A: Global order, great powers and power transitions', 4, _ia(1, 2, 8), []),
                 ('Part A: South Asia, globalization, climate and technology', 3, _ia(3, 4, 5), []),
-                ('Part A: Institutions, energy and multilateralism', 3, _ia(6, 7, 9), []),
+                ('Part A: Institutions, energy and multilateralism', 2, _ia(6, 7, 9), []),
                 ('Part B: Pakistan’s significance, foreign policy and neighbours', 4, _ia(10, 11, 12, 18), []),
                 ('Part B: Muslim world, major powers and organizations', 3, _ia(13, 14, 15), []),
-                ('Part B: Kashmir, Palestine, water, trade and maritime diplomacy', 3, _ia(16, 17), []),
-                ('Part C: National security', 5, _iac or (_ir('Strategic Approach: War, Strategic Culture and Deterrence', 'Weapons of Mass Destruction', 'International Political Security: Security, Power, Balance of Power, Foreign Policy and Sovereignty') + _ca('Pakistan Current Affairs 2026: Security and Defence', 'Cyber Laws', 'Water Scarcity')), [])],
-      'note': 'Paper IX has 25 marks of MCQs and 75 of written answers, so this is MCQ practice, not a mock of the whole paper. The sections follow PPSC’s three parts; the split between them is our estimate, as PPSC gives none.' + ('' if _iac else ' Until our Part C questions are ready, its section draws on the International Relations and Current Affairs topics on security.')})
+                ('Part B: Kashmir, Palestine, water, trade and maritime diplomacy', 2, _ia(16, 17), []),
+                ('Part C: Concepts, defence, armed forces and internal security', 4, _ia(19, 20, 21, 22, 23, 24), []),
+                ('Part C: Economic, human and nuclear security; new forms of warfare', 3, _ia(25, 26, 27, 28, 29, 30), [])],
+      'note': 'Paper IX has 25 marks of MCQs and 75 of written answers, so this is MCQ practice, not a mock of the whole paper. The sections follow PPSC’s three parts; the split between them is our estimate, as PPSC gives none.'})
 if IR:   # CSS International Relations: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark)
     _R = lambda *nums: [(IR_NAME, IR['topics'][n - 1]['name']) for n in nums]
     _CSS_IR = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,

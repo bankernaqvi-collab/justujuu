@@ -2956,79 +2956,2446 @@
 "name": "Future Prospects and Emerging Challenges for the Foreign Policy of Pakistan",
 "part": "B",
 "notes": "<h2 id=\"future-prospects-and-emerging-challenges-for-the-foreign-pol\">Future Prospects and Emerging Challenges for the Foreign Policy of Pakistan</h2><h3>Challenges</h3><p>1. <strong>Economic weakness:</strong> debt, low exports and reliance on the IMF limit freedom of choice abroad.</p><p>2. <strong>Balance between the USA and China</strong> as their rivalry deepens.</p><p>3. <strong>India:</strong> no dialogue, a stronger Indian economy and military, the Indus Waters Treaty in abeyance and the risk of a new crisis.</p><p>4. <strong>Afghanistan:</strong> terrorism from Afghan soil and repeated border clashes.</p><p>5. <strong>The Gulf and Iran:</strong> war and rivalry among friends of Pakistan; new duties under the defence pact with Saudi Arabia.</p><p>6. <strong>Terrorism at home:</strong> attacks in Khyber Pakhtunkhwa and Balochistan deter investors and endanger CPEC.</p><p>7. <strong>Climate change and water stress.</strong></p><p>8. <strong>Image and narrative:</strong> hostile information campaigns and concerns abroad about democracy and rights.</p><p>9. <strong>Technology:</strong> risk of exclusion from supply chains for chips and AI.</p><h3>Prospects and Opportunities</h3><ul>\n<li><strong>Higher diplomatic status</strong> after May 2025, the Security Council term, mediation between the USA and Iran and a seat on the Board of Peace.</li>\n<li><strong>Geoeconomics:</strong> CPEC second phase, minerals, IT exports and Gulf investment.</li>\n<li><strong>Connectivity</strong> with Central Asia if Afghanistan settles.</li>\n<li><strong>New partners:</strong> Bangladesh, Azerbaijan, Africa, ASEAN and Russia.</li>\n<li><strong>A young population and a large diaspora</strong> as economic and soft power assets.</li>\n</ul><h3>The Way Forward</h3><p>1. Put <strong>economic security at the centre</strong>, as the National Security Policy says: reform, exports and investment give strength abroad.</p><p>2. Keep <strong>balanced relations</strong> with all great powers and avoid camp politics.</p><p>3. Seek <strong>conflict management with India</strong> through back channels, risk reduction measures and third-party help, without compromise on Kashmir.</p><p>4. Pursue a <strong>firm but patient policy on Afghanistan:</strong> pressure on the TTP issue together with trade and regional diplomacy.</p><p>5. Build <strong>political stability and consensus</strong> at home, since a divided state cannot conduct a strong foreign policy.</p><p>6. Invest in <strong>diplomatic capacity:</strong> economic and digital diplomacy, lawfare skills and a professional foreign service.</p><p>7. Lead on <strong>climate, debt and Islamophobia</strong> in multilateral forums.</p><div class=\"sumbox\"><p><strong>Summary: Future Prospects and Challenges</strong></p>\n<p>Challenges: weak economy, US-China balance, India and water, Afghanistan and the TTP, Gulf and Iran, terrorism at home, climate, image, technology. Opportunities: higher status (May 2025, Security Council, Iran mediation, Board of Peace), geoeconomics, connectivity, new partners, youth and diaspora. Way forward: economic security first, balance among powers, conflict management with India, firm and patient Afghan policy, stability at home, stronger diplomatic capacity, leadership on climate and debt.</p>\n<p><strong>Remember:</strong> <em>a strong foreign policy begins with a strong economy and stability at home.</em></p></div>",
-"qs": []
+"qs": [
+{
+"q": "The National Security Policy of Pakistan says that a strong foreign policy rests above all on:",
+"o": [
+"Economic security at home",
+"A larger army",
+"New alliances in the West",
+"Nuclear expansion"
+],
+"a": 0,
+"ex": "Reform, exports and investment give strength abroad. Political stability at home is the second base."
+},
+{
+"q": "Which factor most limits the freedom of choice of Pakistan in foreign policy?",
+"o": [
+"A shortage of diplomats",
+"Debt, low exports and reliance on the IMF",
+"Membership of the SCO",
+"The size of the diaspora"
+],
+"a": 1,
+"ex": "Dependence on lenders narrows foreign policy options. Economic weakness heads the list of challenges."
+},
+{
+"q": "The challenge of balance between two great powers for Pakistan refers to:",
+"o": [
+"The USA and China",
+"Turkey and the EU",
+"Iran and Saudi Arabia",
+"Russia and India"
+],
+"a": 0,
+"ex": "Their rivalry is deeper each year. Pakistan seeks to avoid camp politics."
+},
+{
+"q": "India placed the Indus Waters Treaty in abeyance in:",
+"o": [
+"February 2019",
+"May 1998",
+"April 2025",
+"August 2019"
+],
+"a": 2,
+"ex": "Pakistan has said any diversion of its water would be an act of war. The treaty was signed in 1960 with World Bank mediation."
+},
+{
+"q": "What is the main threat to Pakistan from Afghanistan?",
+"o": [
+"Trade competition",
+"Naval rivalry",
+"Terrorism from Afghan soil and border clashes",
+"Water disputes over the Indus"
+],
+"a": 2,
+"ex": "The TTP uses sanctuaries across the border. The way forward is a firm but patient policy."
+},
+{
+"q": "Which of these is listed as a new diplomatic opportunity for Pakistan after 2025?",
+"o": [
+"Membership of the G7",
+"Permanent membership of the Security Council",
+"Membership of NATO",
+"A seat on the Board of Peace"
+],
+"a": 3,
+"ex": "Pakistan joined the Board of Peace on Gaza. Its non-permanent Security Council term (2025 to 2026) also raised its profile."
+},
+{
+"q": "Pakistan acted as a mediator in 2026 between:",
+"o": [
+"India and China",
+"The USA and Iran",
+"Russia and Ukraine",
+"Israel and Egypt"
+],
+"a": 1,
+"ex": "This raised its diplomatic status. It also holds a defence pact with Saudi Arabia."
+},
+{
+"q": "The defence agreement that gave Pakistan new duties in the Gulf was signed with:",
+"o": [
+"Qatar",
+"Oman",
+"Iran",
+"Saudi Arabia"
+],
+"a": 3,
+"ex": "It was signed in September 2025. War and rivalry among Gulf friends is a listed challenge."
+},
+{
+"q": "The second phase of CPEC is linked with which opportunity for the foreign policy of Pakistan?",
+"o": [
+"Nuclear deterrence",
+"Lawfare",
+"Space research",
+"Geoeconomics"
+],
+"a": 3,
+"ex": "Minerals, IT exports and Gulf investment are other parts. Terrorism in Balochistan threatens CPEC."
+},
+{
+"q": "Connectivity with which region depends on peace in Afghanistan?",
+"o": [
+"North Africa",
+"Central Asia",
+"Eastern Europe",
+"South-East Asia"
+],
+"a": 1,
+"ex": "Trade and energy routes run through Afghanistan. CASA-1000 and TAPI are examples of such projects."
+},
+{
+"q": "Which pair is listed among the new partners of Pakistan?",
+"o": [
+"Bangladesh and Azerbaijan",
+"India and Nepal",
+"Israel and Armenia",
+"Cuba and Venezuela"
+],
+"a": 0,
+"ex": "Africa, ASEAN and Russia are also listed. Relations with Bangladesh improved after 2024."
+},
+{
+"q": "Which approach to managing conflict with India is commonly advised?",
+"o": [
+"Recognition of the Line of Control as a border",
+"Back channels, risk reduction measures and third-party help",
+"Complete silence",
+"A new war"
+],
+"a": 1,
+"ex": "This must come without compromise on Kashmir. Pakistan supports a just settlement under UN resolutions."
+},
+{
+"q": "Which of these is NOT part of a sound way forward for the foreign policy of Pakistan?",
+"o": [
+"Investment in diplomatic capacity",
+"Choice of one camp in great power rivalry",
+"Economic security at the centre",
+"Stability and consensus at home"
+],
+"a": 1,
+"ex": "Balance with all great powers is advised instead. Camp politics is what the National Security Policy rejects."
+},
+{
+"q": "Two assets of Pakistan listed as sources of economic and soft power are:",
+"o": [
+"A veto and a seat in the G20",
+"A large navy and bases abroad",
+"Oil and gas reserves",
+"A young population and a large diaspora"
+],
+"a": 3,
+"ex": "The diaspora also sends large remittances. Youth is a dividend only if educated and employed."
+},
+{
+"q": "Pakistan seeks to lead in multilateral forums on:",
+"o": [
+"Space mining",
+"Climate, debt and Islamophobia",
+"Arctic shipping",
+"Whaling"
+],
+"a": 1,
+"ex": "These are issues where Pakistan has a strong voice. The UN adopted 15 March as the International Day to Combat Islamophobia in 2022."
+},
+{
+"q": "A risk of exclusion from supply chains for chips and AI is listed as a challenge of:",
+"o": [
+"Terrorism",
+"Technology",
+"Water",
+"Image"
+],
+"a": 1,
+"ex": "Access to advanced technology is now a matter of foreign policy. The National AI Policy of Pakistan was approved in 2025."
+}
+]
 },
 {
 "name": "Concept, Evolution and Dimensions of National Security",
 "part": "C",
 "notes": "<h2 id=\"conceptualization-of-security-in-the-twenty-first-century\">Conceptualization of Security in the Twenty-First Century</h2><h3>Introduction</h3><p>Security is the most basic aim of states and people. In its simplest sense it means freedom from threats to what we value. Arnold Wolfers (1952) described security, in an objective sense, as the absence of threats to acquired values and, in a subjective sense, as the absence of fear that such values will be attacked. For most of the twentieth century, security meant the military defence of the territory and independence of the state. In the twenty-first century the concept has widened to new threats (climate change, pandemics, terrorism, cyber attacks, economic crises) and deepened to new referents, so that we now ask security for whom: the state, society, or the individual.</p><p>The world still spends heavily on traditional security. World military expenditure reached a record $2,887 billion in 2025, up 2.9 per cent in real terms, the eleventh year of growth in a row. China spent $336 billion, India $92.1 billion (fifth in the world) and Pakistan $11.9 billion, an increase of 11 per cent.</p><h3>Central Points</h3><ul>\n<li><strong>Traditional (realist) security:</strong> state-centric, military, focused on external threats and national survival.</li>\n<li><strong>Non-traditional security:</strong> wider threats, often transnational and non-military, such as climate, health, food, water, energy, cyber and terrorism.</li>\n<li><strong>Widening and deepening:</strong> more sectors of threat (widening) and more referent objects, from the state down to the individual and up to humanity (deepening).</li>\n<li><strong>Human security:</strong> freedom from fear and freedom from want for individuals (UNDP, 1994).</li>\n<li><strong>Securitization:</strong> an issue becomes a security issue when leaders present it as an existential threat and the audience accepts emergency measures (Copenhagen School).</li>\n</ul><h3>Traditional and Non-Traditional Security</h3><table>\n\n<thead>\n<tr>\n<th><strong>Point</strong></th>\n<th><strong>Traditional Security</strong></th>\n<th><strong>Non-Traditional Security</strong></th>\n</tr>\n<tr>\n<th>Referent object</th>\n<th>The state</th>\n<th>Individuals, communities, the environment, humanity</th>\n</tr>\n<tr>\n<th>Main threats</th>\n<th>Military attack by other states</th>\n<th>Terrorism, climate change, pandemics, poverty, cyber attacks, food and water scarcity, migration</th>\n</tr>\n<tr>\n<th>Main means</th>\n<th>Armed forces, alliances, deterrence, balance of power</th>\n<th>Cooperation, development, institutions, health and climate policies</th>\n</tr>\n<tr>\n<th>Main actors</th>\n<th>States and armies</th>\n<th>States, IGOs, NGOs, communities, private firms</th>\n</tr>\n<tr>\n<th>Theory</th>\n<th>Realism and neorealism</th>\n<th>Liberalism, constructivism, critical and feminist theories, Copenhagen School</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Five Sectors of Security (Barry Buzan)</h3><p>In People, States and Fear (1983; second edition 1991), Barry Buzan widened security into five sectors:</p><p>1. <strong>Military:</strong> the armed offensive and defensive capabilities of states and their perceptions of each other.</p><p>2. <strong>Political:</strong> the stability of states, their systems of government and the ideologies that give them legitimacy.</p><p>3. <strong>Economic:</strong> access to resources, finance and markets needed to sustain welfare and state power.</p><p>4. <strong>Societal:</strong> the survival of language, culture, religion and national identity.</p><p>5. <strong>Environmental:</strong> the maintenance of the local and planetary biosphere on which all human life depends.</p><h3>The Copenhagen School and Securitization</h3><p>Barry Buzan, Ole Wæver and Jaap de Wilde, in Security: A New Framework for Analysis (1998), argued that security is a speech act. An actor (usually a government) declares that a referent object faces an existential threat; if the audience accepts this, the issue moves out of normal politics and justifies emergency measures such as secrecy, force or the suspension of rights. Desecuritization returns an issue to normal politics. Examples include the securitization of migration in Europe, of terrorism after 2001 and of COVID-19 in 2020.</p><h3>Human Security</h3><p>The Human Development Report of the United Nations Development Programme (UNDP) in 1994, inspired by the Pakistani economist Mahbub ul Haq, shifted the focus from the security of territory to the security of people. It listed seven dimensions:</p><table>\n\n<thead>\n<tr>\n<th><strong>Dimension</strong></th>\n<th><strong>Main Threat</strong></th>\n</tr>\n<tr>\n<th>Economic security</th>\n<th>Poverty and unemployment</th>\n</tr>\n<tr>\n<th>Food security</th>\n<th>Hunger and famine</th>\n</tr>\n<tr>\n<th>Health security</th>\n<th>Disease, poor sanitation, lack of health care</th>\n</tr>\n<tr>\n<th>Environmental security</th>\n<th>Pollution, deforestation, natural disasters, climate change</th>\n</tr>\n<tr>\n<th>Personal security</th>\n<th>Physical violence, crime, domestic violence, war</th>\n</tr>\n<tr>\n<th>Community security</th>\n<th>Ethnic and sectarian tension</th>\n</tr>\n<tr>\n<th>Political security</th>\n<th>Repression and abuse of human rights</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p>Human security rests on two freedoms: freedom from fear (violence) and freedom from want (poverty). It is the base of ideas such as the Responsibility to Protect (2005) and the Sustainable Development Goals (2015).</p><h3>New Threats of the Twenty-First Century</h3><p>1. <strong>Terrorism and violent extremism:</strong> transnational networks such as Al-Qaeda and ISIS, and groups such as the TTP and the BLA in Pakistan.</p><p>2. <strong>Climate change:</strong> floods, droughts, heatwaves and sea-level rise; the floods of 2022 in Pakistan affected about 33 million people and caused damage and losses of about $30 billion.</p><p>3. <strong>Pandemics:</strong> COVID-19 showed that health threats can shut down economies.</p><p>4. <strong>Cyber and hybrid threats:</strong> attacks on infrastructure, disinformation, election interference.</p><p>5. <strong>Artificial intelligence and new technologies:</strong> autonomous weapons, drones, deepfakes.</p><p>6. <strong>Economic and energy security:</strong> debt, sanctions, supply chains and the control of critical minerals such as rare earths.</p><p>7. <strong>Water and food security:</strong> disputes over rivers, such as the Indus Waters Treaty, which India declared in abeyance in April 2025.</p><p>8. <strong>Great power rivalry and nuclear risks:</strong> the return of state-centric threats after the war in Ukraine (2022) and the India-Pakistan conflict of May 2025.</p><h3>Security in Pakistan</h3><p>Pakistan issued its first National Security Policy in January 2022 (for 2022 to 2026). It set out a comprehensive, citizen-centric concept of security, with economic security at its core, and added human security issues such as population, health, climate and water to the traditional concerns of defence and territorial integrity.</p><div class=\"sumbox\"><p><strong>Summary: Security in the Twenty-First Century</strong></p>\n<p>Security: freedom from threats to values (Wolfers, 1952: objective absence of threats, subjective absence of fear). World military expenditure: $2,887 billion in 2025 (+2.9 per cent; eleventh year of growth); China $336 billion, India $92.1 billion, Pakistan $11.9 billion (+11 per cent). Traditional (state, military, realism) versus non-traditional (individuals, climate, health, cyber, terrorism). Widening and deepening. Buzan, People, States and Fear (1983): military, political, economic, societal and environmental sectors. Copenhagen School (Buzan, Wæver, de Wilde, 1998): securitization as a speech act; existential threat; emergency measures; desecuritization. Human security: UNDP Human Development Report 1994 (Mahbub ul Haq); seven dimensions; freedom from fear and from want. New threats: terrorism, climate (Pakistan floods 2022: 33 million affected, about $30 billion), pandemics, cyber, AI, economy, water (Indus Waters Treaty in abeyance, April 2025), great power rivalry. Pakistan National Security Policy (January 2022): comprehensive, citizen-centric, economic security at the core.</p>\n<p><strong>Remember:</strong> <em>five sectors of Buzan, seven dimensions of human security, eight new threats.</em></p></div><h2 id=\"national-security-concept-evolution-and-the-national-securit\">National Security: Concept, Evolution and the National Security Policy of Pakistan</h2><h3>Evolution of the Concept</h3><ul>\n<li><strong>Traditional view:</strong> national security means the defence of territory and sovereignty against military threats from other states. Walter Lippmann (1943) wrote that a nation is secure when it need not sacrifice its core values to avoid war and can defend them by victory if challenged. The US National Security Act of 1947 gave the term its modern use.</li>\n<li><strong>Broadened view:</strong> Barry Buzan, in People, States and Fear (1983), added political, economic, societal and environmental sectors to the military one.</li>\n<li><strong>Human security:</strong> the UNDP Human Development Report of 1994, led by Mahbub ul Haq of Pakistan, shifted the focus from the state to the person: “freedom from fear and freedom from want”.</li>\n<li><strong>Comprehensive security:</strong> today most states treat military, economic, human, cyber and environmental security as one whole.</li>\n</ul><h3>Dimensions of National Security</h3><table>\n\n<thead>\n<tr>\n<th><strong>Dimension</strong></th>\n<th><strong>Content</strong></th>\n</tr>\n<tr>\n<th>Military</th>\n<th>Defence against external attack; deterrence</th>\n</tr>\n<tr>\n<th>Political</th>\n<th>Stability of the state, its institutions and its legitimacy</th>\n</tr>\n<tr>\n<th>Economic</th>\n<th>Growth, solvency, jobs, and freedom from coercion by lenders</th>\n</tr>\n<tr>\n<th>Societal</th>\n<th>Cohesion and identity; freedom from ethnic and sectarian conflict</th>\n</tr>\n<tr>\n<th>Human</th>\n<th>Health, education, food and personal safety of citizens</th>\n</tr>\n<tr>\n<th>Energy, water and food</th>\n<th>Assured and affordable supply</th>\n</tr>\n<tr>\n<th>Environmental and climate</th>\n<th>Protection from disasters and decline of the natural base</th>\n</tr>\n<tr>\n<th>Cyber and information</th>\n<th>Safety of networks, data and public opinion from attack</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>The National Security Policy of Pakistan, 2022 to 2026</h3><p>Pakistan issued its first written National Security Policy in January 2022, after approval by the National Security Committee and the Cabinet in December 2021. Its main ideas are:</p><p>1. <strong>A citizen-centric approach:</strong> the safety, dignity and prosperity of the citizen is the final aim of security.</p><p>2. <strong>Economic security at the core:</strong> a strong economy creates the resources for defence and human welfare; hence the stress on geoeconomics.</p><p>3. <strong>Comprehensive national security:</strong> traditional and non-traditional elements together.</p><p>4. <strong>National cohesion:</strong> unity in diversity, federalism and inclusive development.</p><p>5. <strong>Defence and territorial integrity:</strong> deterrence at the least cost; a just and peaceful resolution of the Kashmir dispute as a vital interest.</p><p>6. <strong>Internal security:</strong> zero tolerance for terrorism, extremism and sectarianism.</p><p>7. <strong>Foreign policy:</strong> peace in the neighbourhood, no camp politics and economic diplomacy.</p><p>8. <strong>Human security:</strong> population, health, climate, water, food and gender.</p><p><strong>Assessment:</strong> the policy was praised as the first effort to define security broadly and in public, but critics noted that it was drafted with little debate in Parliament, that funds did not follow its priorities, and that political instability soon overtook it. A review is due as its term ends in 2026.</p><div class=\"sumbox\"><p><strong>Summary: National Security and the National Security Policy</strong></p>\n<p>Evolution: traditional (Lippmann, 1943; US Act of 1947), broadened (Buzan, 1983: five sectors), human security (UNDP, 1994; Mahbub ul Haq), comprehensive security. Dimensions: military, political, economic, societal, human, energy and water and food, environmental, cyber and information. National Security Policy (public version January 2022; term 2022 to 2026): citizen-centric, economic security at the core, comprehensive security, national cohesion, deterrence and Kashmir, zero tolerance for terrorism, no camp politics, human security. Critique: little debate, weak funds, instability.</p>\n<p><strong>Remember:</strong> <em>the policy of 2022 placed economic security at the core of national security.</em></p></div>",
-"qs": []
+"qs": [
+{
+"q": "People, States and Fear (1983), which widened security to five sectors, was written by:",
+"o": [
+"Kenneth Waltz",
+"Robert Jervis",
+"Barry Buzan",
+"Walter Lippmann"
+],
+"a": 2,
+"ex": "The sectors are military, political, economic, societal and environmental. Buzan is linked with the Copenhagen School."
+},
+{
+"q": "The concept of human security was introduced to the world in the:",
+"o": [
+"Brandt Report of 1980",
+"Millennium Declaration of 2000",
+"UN Charter of 1945",
+"UNDP Human Development Report of 1994"
+],
+"a": 3,
+"ex": "Mahbub ul Haq of Pakistan led the report. It spoke of freedom from fear and freedom from want."
+},
+{
+"q": "How many components of human security did the UNDP report of 1994 list?",
+"o": [
+"Ten",
+"Seven",
+"Three",
+"Five"
+],
+"a": 1,
+"ex": "Economic, food, health, environmental, personal, community and political. The focus shifts from the state to the person."
+},
+{
+"q": "The public version of the first National Security Policy of Pakistan was launched in:",
+"o": [
+"December 2014",
+"August 2023",
+"March 2018",
+"January 2022"
+],
+"a": 3,
+"ex": "It covers 2022 to 2026. The National Security Committee approved it in December 2021."
+},
+{
+"q": "The National Security Policy of Pakistan places at the core of national security:",
+"o": [
+"Territorial expansion",
+"Foreign alliances",
+"Economic security",
+"Nuclear weapons"
+],
+"a": 2,
+"ex": "A strong economy creates resources for defence and welfare. The policy is described as citizen-centric."
+},
+{
+"q": "The US law that gave the term national security its modern use was passed in:",
+"o": [
+"1947",
+"1933",
+"1919",
+"1961"
+],
+"a": 0,
+"ex": "The National Security Act created the National Security Council and the CIA. Lippmann wrote on the concept in 1943."
+},
+{
+"q": "In securitization theory, an issue becomes a security issue when:",
+"o": [
+"It causes more than a thousand deaths",
+"The UN Security Council debates it",
+"An actor presents it as an existential threat and the audience accepts it",
+"It involves nuclear weapons"
+],
+"a": 2,
+"ex": "Security is seen as a speech act that justifies emergency measures. Migration, terrorism and COVID-19 are often cited as examples."
+},
+{
+"q": "Which of these is NOT one of the five sectors of security of Barry Buzan?",
+"o": [
+"Economic",
+"Technological",
+"Societal",
+"Environmental"
+],
+"a": 1,
+"ex": "The five sectors are military, political, economic, societal and environmental. The societal sector concerns language, culture, religion and identity."
+},
+{
+"q": "The Pakistani economist who inspired the Human Development Reports and the idea of human security was:",
+"o": [
+"Atif Mian",
+"Mahbub ul Haq",
+"Abdus Salam",
+"Ishrat Husain"
+],
+"a": 1,
+"ex": "Mahbub ul Haq launched the Human Development Report in 1990 and created the Human Development Index with Amartya Sen. The 1994 report introduced human security."
+},
+{
+"q": "Human security rests on two freedoms. They are:",
+"o": [
+"Freedom of speech and freedom of religion",
+"Freedom of trade and freedom of the seas",
+"Freedom from fear and freedom from want",
+"Freedom from debt and freedom from sanctions"
+],
+"a": 2,
+"ex": "Freedom from fear concerns violence; freedom from want concerns poverty. The phrase draws on the Four Freedoms of Franklin Roosevelt (1941)."
+},
+{
+"q": "The failure of the USA in Vietnam despite superior resources illustrates the:",
+"o": [
+"Balance of threat",
+"Security dilemma",
+"Tragedy of the commons",
+"Paradox of power"
+],
+"a": 3,
+"ex": "Resources do not always turn into outcomes; power depends on context. Afghanistan (2021) is a more recent example."
+},
+{
+"q": "Which of these is NOT one of the seven dimensions of human security in the 1994 report?",
+"o": [
+"Food security",
+"Community security",
+"Military security",
+"Health security"
+],
+"a": 2,
+"ex": "The seven dimensions are economic, food, health, environmental, personal, community and political security. Human security focuses on people rather than on military defence of the state."
+},
+{
+"q": "Walter Lippmann (1943) wrote that a nation is secure when it:",
+"o": [
+"Has the largest army",
+"Need not sacrifice its core values to avoid war and can defend them by victory if challenged",
+"Has no enemies at all",
+"Belongs to an alliance"
+],
+"a": 1,
+"ex": "This is the classic traditional definition. The US National Security Act of 1947 gave the term modern use."
+},
+{
+"q": "Security: A New Framework for Analysis (1998), which set out securitization, was written by:",
+"o": [
+"Buzan, Waever and de Wilde",
+"Keohane and Nye",
+"Wendt and Katzenstein",
+"Waltz and Mearsheimer"
+],
+"a": 0,
+"ex": "This is the Copenhagen School. Desecuritization returns an issue to normal politics."
+},
+{
+"q": "SIPRI put world military expenditure in 2025 at about:",
+"o": [
+"$900 billion",
+"$5,000 billion",
+"$1,200 billion",
+"$2,887 billion"
+],
+"a": 3,
+"ex": "It was the eleventh year of growth in a row. Pakistan spent about $11.9 billion, an increase of 11 per cent."
+}
+]
 },
 {
 "name": "External Security Environment, Strategic Position and Defence Doctrine",
 "part": "C",
 "notes": "<h2 id=\"external-security-environment-and-defence-doctrine-of-pakist\">External Security Environment and Defence Doctrine of Pakistan</h2><h3>The External Security Environment</h3><table>\n\n<thead>\n<tr>\n<th><strong>Front</strong></th>\n<th><strong>Nature of the Threat or Concern</strong></th>\n</tr>\n<tr>\n<th>India (east)</th>\n<th>The main conventional and nuclear rival; Kashmir; doctrines of limited war (Cold Start, surgical strikes, the strikes of May 2025); naval and missile build-up; hostile information campaigns</th>\n</tr>\n<tr>\n<th>Afghanistan (west)</th>\n<th>Sanctuaries of the TTP and other groups; an unrecognised border; clashes in 2025 and 2026</th>\n</tr>\n<tr>\n<th>Iran (south-west)</th>\n<th>Militants and smugglers on the border of Balochistan; spillover of the war of 2026</th>\n</tr>\n<tr>\n<th>Arabian Sea</th>\n<th>Security of sea lanes, ports and the coast; Indian naval power</th>\n</tr>\n<tr>\n<th>Great power rivalry</th>\n<th>Pressure from the US-China contest; US support for Indian military growth</th>\n</tr>\n<tr>\n<th>Non-state and hybrid threats</th>\n<th>Terrorism, cyber attacks, disinformation and economic coercion</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p>The result is the classic problem of a <strong>two-front situation</strong>: a large rival in the east and an unstable border in the west, with limited resources for both.</p><h3>Defence Doctrine</h3><p>Pakistan has no single published defence doctrine, but its main lines are clear from official statements.</p><p>1. <strong>Deterrence, not aggression:</strong> the aim is to prevent war and to defend territory if war is forced.</p><p>2. <strong>Credible minimum deterrence and full spectrum deterrence:</strong> nuclear weapons offset the conventional advantage of India at the strategic, operational and tactical levels; there is no pledge of no first use.</p><p>3. <strong>Conventional readiness:</strong> after 2004, exercises such as Azm-e-Nau produced a New Concept of War Fighting to answer Cold Start with quick mobilisation and joint action.</p><p>4. <strong>Quid pro quo plus:</strong> each Indian strike is to be answered in kind and a step more, as in Operation Swift Retort (February 2019) and Operation Bunyan-um-Marsoos (May 2025).</p><p>5. <strong>Internal security as part of defence:</strong> since 2008 the army has treated militancy as a primary threat.</p><p>6. <strong>Defence partnerships:</strong> China as the main supplier; Turkey; and the defence agreement with Saudi Arabia.</p><p>7. <strong>Multi-domain capability:</strong> air power with long-range missiles, drones, electronic warfare, cyber and space, whose value the conflict of May 2025 confirmed; an Army Rocket Force Command was announced in August 2025.</p><h3>Lessons of May 2025</h3><p>The four-day conflict was fought with aircraft that did not cross the border, missiles, drones and air defences. It showed that limited war under the nuclear shadow is possible, that escalation can be quick, that information and outside mediation matter, and that both states will now invest in missiles, drones and air defence.</p><div class=\"sumbox\"><p><strong>Summary: External Environment and Defence Doctrine</strong></p>\n<p>Environment: India (conventional and nuclear rival; limited war doctrines), Afghanistan (TTP sanctuaries; clashes), Iran border, Arabian Sea, great power rivalry, hybrid threats; a two-front situation. Doctrine: deterrence; credible minimum and full spectrum deterrence without a no-first-use pledge; New Concept of War Fighting against Cold Start; quid pro quo plus (Swift Retort, 2019; Bunyan-um-Marsoos, 2025); internal security as defence; partnerships with China, Turkey and Saudi Arabia; multi-domain capability and the Army Rocket Force Command (August 2025). Lessons of May 2025: limited war under the nuclear shadow, quick escalation, the weight of information and mediation.</p>\n<p><strong>Remember:</strong> <em>full spectrum deterrence and quid pro quo plus are the two pillars of the present posture.</em></p></div><h2 id=\"strategic-culture-determinants-of-pakistani-strategic-cultur\">Strategic Culture: Determinants of Pakistani Strategic Culture</h2><h3>Concept of Strategic Culture</h3><p>Strategic culture is the set of shared beliefs, assumptions, attitudes and habits, rooted in the history, geography and identity of a nation, that shapes how its leaders think about threats, the use of force and the ends and means of security. It explains why states with similar power and threats often choose different strategies.</p><p><strong>Development of the concept:</strong></p><p>1. <strong>Jack Snyder (1977)</strong> coined the term in a RAND study of Soviet nuclear strategy, which argued that the USSR had a distinct strategic culture shaped by its history.</p><p>2. <strong>Ken Booth, Strategy and Ethnocentrism (1979),</strong> warned that strategists misread rivals when they assume that others think as they do.</p><p>3. <strong>Colin Gray</strong> argued that strategic culture is the context that gives sense to all strategic behaviour.</p><p>4. <strong>Alastair Iain Johnston, Cultural Realism (1995),</strong> studied the strategic culture of Ming China, described three generations of strategic culture research, and tried to test the concept in a scientific way.</p><p><strong>Sources of strategic culture:</strong> geography and climate; history and experience of war; political system and civil-military relations; religion, ideology and myths; the role of key institutions, especially the armed forces; and technology.</p><p><strong>Indian strategic culture:</strong> the American scholar George Tanham (1992) argued that India lacked a tradition of systematic strategic thought, while others point to the realism of Kautilya, the legacy of non-alignment, a regional hegemonic outlook and, more recently, a more assertive posture of punitive strikes.</p><h3>Determinants of Pakistani Strategic Culture</h3><p>1. <strong>Geography:</strong> Pakistan is a long, narrow country with little strategic depth; key cities, roads and rail lines such as Lahore, Sialkot and the Grand Trunk Road lie close to the border with India. It faces a potential two-front threat, from India in the east and instability along the long border with Afghanistan in the west, and it has a coastline on the Arabian Sea that is vulnerable to blockade, as in 1971.</p><p>2. <strong>History and the trauma of partition:</strong> the violence of 1947, the unequal division of assets, the disputes over Kashmir and the princely states, and the loss of East Pakistan in 1971 created a deep sense of insecurity and a belief that India has not accepted the existence of Pakistan.</p><p>3. <strong>The threat from India:</strong> a large asymmetry in size, population, economy and conventional forces, together with wars in 1948, 1965, 1971 and 1999 and repeated crises, makes Pakistani strategy India-centric.</p><p>4. <strong>Religion and ideology:</strong> the Islamic identity of the state, the two-nation theory, and concepts of jihad and shahadat (martyrdom) shape military ethos; the motto of the army is Iman, Taqwa, Jihad fi Sabilillah (faith, piety, and struggle in the path of Allah). The Quran (Surah Al-Anfal 8:60) urges Muslims to prepare all the strength they can to deter the enemy, and the name of Operation Bunyan-um-Marsoos (May 2025) comes from Surah As-Saff (61:4), which praises those who fight in ranks like a solid structure.</p><p>5. <strong>Kashmir:</strong> seen as the unfinished business of partition and a matter of national identity, it is the main cause of conflict with India.</p><p>6. <strong>The central role of the military:</strong> long periods of military rule and the influence of the army in security and foreign policy give a strong military imprint to strategy.</p><p>7. <strong>Alliances and external dependence:</strong> a search for external balance through alliances with the USA (SEATO 1954, CENTO 1955, the Afghan war of the 1980s and the war on terror after 2001) and a long, trusted partnership with China; experience of US sanctions (Pressler Amendment, 1990) created a belief that allies can be unreliable.</p><p>8. <strong>Nuclear weapons:</strong> seen as the great equaliser against the conventional superiority of India and as the ultimate guarantee of survival since 1998.</p><p>9. <strong>Afghanistan and the western border:</strong> the Durand Line dispute and the fear of an Afghanistan hostile to Pakistan or close to India shaped the old idea of strategic depth; now terrorism by the TTP from Afghan soil is a major concern.</p><p>10. <strong>Economic constraints:</strong> limited resources force a reliance on deterrence and alliances rather than an arms race of equal size with India.</p><h3>Main Features of Pakistani Strategic Culture</h3><ul>\n<li><strong>India-centric threat perception</strong> and a defensive orientation with offensive elements (offensive defence).</li>\n<li><strong>Reliance on nuclear deterrence:</strong> credible minimum deterrence, later full-spectrum deterrence, with no declared no-first-use policy.</li>\n<li><strong>Quick and proportionate response:</strong> after the Indian strike at Balakot in February 2019, Pakistan responded the next day (Operation Swift Retort); in May 2025 it responded to Indian strikes with Operation Bunyan-um-Marsoos within days, under a stated policy of a quid pro quo plus response.</li>\n<li><strong>Search for external balance</strong> through great power partners, chiefly China, and ties with the Muslim world, such as the defence agreement with Saudi Arabia (September 2025).</li>\n<li><strong>Primacy of the armed forces</strong> in national security policy, together with strong public support for the military in times of crisis.</li>\n<li><strong>Pursuit of the Kashmir cause</strong> through diplomatic, political and moral support.</li>\n<li><strong>Resilience and a high threshold of sacrifice,</strong> linked to religious and national narratives.</li>\n</ul><h3>Criticism and Debate</h3><p>Some Western writers describe Pakistani strategic culture as revisionist and reliant on non-state actors. Pakistani scholars reply that it is defensive and reactive, shaped by real threats from a much larger neighbour, by the experience of 1971 and by unreliable allies, and that Pakistan itself is the main victim of terrorism, with tens of thousands of civilian and military deaths since 2001. Scholars on both sides agree that geography, history and the India factor are the main determinants.</p><div class=\"sumbox\"><p><strong>Summary: Strategic Culture</strong></p>\n<p>Definition: shared beliefs, assumptions and habits from history, geography and identity that shape views on threats and the use of force. Jack Snyder (1977, RAND, Soviet strategic culture) coined the term; Booth (1979, ethnocentrism); Colin Gray (context); Johnston, Cultural Realism (1995, Ming China; three generations). Sources: geography, history, political system, religion and myth, institutions, technology. India: Tanham (1992) lack of strategic thought; Kautilya. Pakistan determinants: geography (no strategic depth, two fronts, coast), partition and 1971, India threat and asymmetry, religion (Iman, Taqwa, Jihad fi Sabilillah; Al-Anfal 8:60; Bunyan-um-Marsoos from As-Saff 61:4), Kashmir, role of the military, alliances (SEATO, CENTO, USA; China; Pressler 1990), nuclear weapons (1998), Afghanistan and the Durand Line, economic limits. Features: India-centric, offensive defence, nuclear deterrence (credible minimum to full-spectrum; no no-first-use), quick response (Swift Retort 2019; Bunyan-um-Marsoos 2025; quid pro quo plus), external balance (China, Saudi pact 2025), military primacy, Kashmir cause, resilience.</p>\n<p><strong>Remember:</strong> <em>ten determinants and seven features of Pakistani strategic culture.</em></p></div>",
-"qs": []
+"qs": [
+{
+"q": "The nuclear posture of Pakistan that covers strategic, operational and tactical levels is called:",
+"o": [
+"No first use",
+"Flexible response",
+"Full spectrum deterrence",
+"Massive retaliation"
+],
+"a": 2,
+"ex": "It grew out of credible minimum deterrence. Pakistan gives no pledge of no first use."
+},
+{
+"q": "The Indian doctrine of quick, limited strikes with integrated battle groups is known as:",
+"o": [
+"Brasstacks",
+"Parakram",
+"Cold Start",
+"Sundarji Doctrine"
+],
+"a": 2,
+"ex": "Pakistan answered with the New Concept of War Fighting and tactical nuclear weapons. Operation Parakram was the Indian mobilisation of 2001 to 2002."
+},
+{
+"q": "The policy of Pakistan to answer each Indian strike in kind and a step more is called:",
+"o": [
+"Strategic restraint",
+"Quid pro quo plus",
+"Offensive defence",
+"Massive retaliation"
+],
+"a": 1,
+"ex": "Operation Swift Retort (2019) is an example. Operation Bunyan-um-Marsoos followed in May 2025."
+},
+{
+"q": "The Army Rocket Force Command of Pakistan was announced in:",
+"o": [
+"May 1998",
+"February 2019",
+"March 2022",
+"August 2025"
+],
+"a": 3,
+"ex": "It followed the lessons of the conflict of May 2025. It is meant to manage conventional missile forces."
+},
+{
+"q": "Perception and Misperception in International Politics (1976) was written by:",
+"o": [
+"Robert Keohane",
+"Robert Jervis",
+"Robert Putnam",
+"Robert Gilpin"
+],
+"a": 1,
+"ex": "Jervis showed how the images and beliefs of leaders distort decisions. He also developed the security dilemma."
+},
+{
+"q": "The Kargil conflict of 1999 is best described as a:",
+"o": [
+"Limited war between nuclear states",
+"Guerrilla war of liberation",
+"Total war",
+"Civil war"
+],
+"a": 0,
+"ex": "It was confined to the Kargil sector and ended in July 1999 after US pressure. It was the first conflict between declared nuclear states."
+},
+{
+"q": "Which of these is an example of a limited war?",
+"o": [
+"Second World War",
+"First World War",
+"Napoleonic Wars",
+"Korean War (1950 to 1953)"
+],
+"a": 3,
+"ex": "The Korean War was fought for limited aims in a limited area, without nuclear weapons. Robert Osgood wrote Limited War in 1957."
+},
+{
+"q": "Which of these is a civil war?",
+"o": [
+"The Kargil conflict (1999)",
+"The war in Sudan since 2023",
+"The Gulf War (1991)",
+"The Falklands War (1982)"
+],
+"a": 1,
+"ex": "The war in Sudan pits the army against the Rapid Support Forces. The others were wars between states."
+},
+{
+"q": "The two-front problem of Pakistan refers to:",
+"o": [
+"Two internal insurgencies only",
+"Threats from China and Iran",
+"Sea and air threats",
+"A large rival in the east and an unstable border in the west"
+],
+"a": 3,
+"ex": "India in the east and Afghanistan in the west. Limited resources must cover both fronts."
+},
+{
+"q": "The New Concept of War Fighting was a Pakistani answer to:",
+"o": [
+"Cold Start",
+"Massive retaliation",
+"The Monroe Doctrine",
+"Mutual assured destruction"
+],
+"a": 0,
+"ex": "It stresses quick mobilisation and joint action. It grew from exercises such as Azm-e-Nau after 2004."
+},
+{
+"q": "Operation Swift Retort (February 2019) followed the Indian strike at:",
+"o": [
+"Balakot",
+"Kargil",
+"Pathankot",
+"Uri"
+],
+"a": 0,
+"ex": "Pakistan answered the next day. It is an example of quid pro quo plus."
+},
+{
+"q": "The Pakistani response to Indian strikes in May 2025 was named:",
+"o": [
+"Operation Swift Retort",
+"Operation Bunyan-um-Marsoos",
+"Operation Rah-e-Rast",
+"Operation Zarb-e-Azb"
+],
+"a": 1,
+"ex": "The name comes from Surah As-Saff (61:4). The conflict lasted four days."
+},
+{
+"q": "The term strategic culture was coined in a RAND study of Soviet nuclear strategy in 1977 by:",
+"o": [
+"Ken Booth",
+"Jack Snyder",
+"Alastair Iain Johnston",
+"Colin Gray"
+],
+"a": 1,
+"ex": "He argued that history shapes strategy. Johnston wrote Cultural Realism (1995)."
+},
+{
+"q": "Strategy and Ethnocentrism (1979), which warned against the assumption that rivals think as we do, was written by:",
+"o": [
+"Bernard Brodie",
+"Ken Booth",
+"George Tanham",
+"Jack Snyder"
+],
+"a": 1,
+"ex": "Ethnocentrism leads strategists to misread rivals. Colin Gray saw strategic culture as context."
+},
+{
+"q": "George Tanham (1992) argued that India:",
+"o": [
+"Was a status quo naval power",
+"Lacked a tradition of systematic strategic thought",
+"Followed a policy of strategic depth",
+"Had the oldest nuclear doctrine"
+],
+"a": 1,
+"ex": "Others point to the realism of Kautilya. Indian posture has become more assertive since 2016."
+},
+{
+"q": "The US arms embargo on Pakistan in 1990 that shaped its view of unreliable allies was imposed under the:",
+"o": [
+"Kerry-Lugar Act",
+"Pressler Amendment",
+"Symington Amendment",
+"Brown Amendment"
+],
+"a": 1,
+"ex": "It cut aid over the nuclear programme. This deepened trust in the partnership with China."
+}
+]
 },
 {
 "name": "Armed Forces of Pakistan and Civil-Military Dimensions of National Security",
 "part": "C",
 "notes": "<h2 id=\"armed-forces-of-pakistan-and-civil-military-relations\">Armed Forces of Pakistan and Civil-Military Relations</h2><h3>Structure and Constitutional Position</h3><p>The armed forces consist of the Army (the largest service, with about 560,000 active troops), the Navy and the Air Force, supported by paramilitary forces such as the Rangers, the Frontier Corps and the Coast Guards. The Strategic Plans Division serves as the secretariat of the National Command Authority, which controls nuclear weapons.</p><p>The Constitution defines the role of the forces<sup><a href=\"#fn1\" id=\"fr1\">1</a></sup>:</p><blockquote>\n<p><em>“The Armed Forces shall, under the directions of the Federal Government, defend Pakistan against external aggression or threat of war, and, subject to law, act in aid of civil power when called upon to do so.”</em></p>\n</blockquote><p>Article 243 vests control and command of the forces in the Federal Government, and Article 244 requires every member to take an oath to uphold the Constitution and not to engage in political activity. The <strong>Twenty-seventh Amendment (November 2025)</strong> recast Article 243: it created the office of <strong>Chief of Defence Forces</strong>, held by the Chief of Army Staff (Field Marshal Asim Munir, promoted in May 2025), abolished the post of Chairman of the Joint Chiefs of Staff Committee, and created a Commander of the National Strategic Command for the nuclear forces. Laws of 2026 set up a Defence Forces Headquarters under the new chief.</p><h3>Roles of the Armed Forces</h3><p>Defence of borders; nuclear deterrence; counter-terrorism operations; aid to civil power in floods, earthquakes, elections and the census; UN peacekeeping; and a role in development and the economy (the Frontier Works Organization, the National Logistics Cell, the Special Investment Facilitation Council).</p><h3>Theories of Civil-Military Relations</h3><table>\n\n<thead>\n<tr>\n<th><strong>Scholar</strong></th>\n<th><strong>Work</strong></th>\n<th><strong>Main Idea</strong></th>\n</tr>\n<tr>\n<th>Samuel Huntington</th>\n<th>The Soldier and the State (1957)</th>\n<th>Objective civilian control: a professional army kept out of politics; subjective control ties the army to civilian groups</th>\n</tr>\n<tr>\n<th>Morris Janowitz</th>\n<th>The Professional Soldier (1960)</th>\n<th>The army should share the values of society; a constabulary role</th>\n</tr>\n<tr>\n<th>Samuel Finer</th>\n<th>The Man on Horseback (1962)</th>\n<th>Armies intervene where political culture and civil institutions are weak</th>\n</tr>\n<tr>\n<th>Hasan Askari Rizvi</th>\n<th>The Military and Politics in Pakistan</th>\n<th>Weak parties and early security threats gave the military a permanent political role</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>The Record in Pakistan</h3><p>Martial law was imposed in <strong>1958</strong> (Ayub Khan), <strong>1969</strong> (Yahya Khan), <strong>1977</strong> (Zia-ul-Haq) and <strong>1999</strong> (Pervez Musharraf); the military has ruled directly for about half the life of the state and has kept a strong voice in security and foreign policy under civilian governments, a pattern often called a hybrid system.</p><p><strong>Causes:</strong> the early death of the founders and weak political parties; the threat from India and the Kashmir war from the first year; alliances that strengthened the army; the failure of civilians to govern well or to complete terms; judicial approval of coups under the doctrine of necessity; and a region in constant crisis.</p><p><strong>Effects:</strong> continuity in defence policy and crisis response, but weak democratic institutions, an unbalanced share of resources and recurrent crises of legitimacy.</p><h3>Toward Balance</h3><p>A stable balance needs civilian capacity (strong parties, an effective Parliament and its defence committees, a capable Ministry of Defence), regular meetings of the National Security Committee, good governance that removes the excuse for intervention, respect for the oath under Article 244, and a shared view that economic and human security are the base of national defence.</p><div class=\"sumbox\"><p><strong>Summary: Armed Forces and Civil-Military Relations</strong></p>\n<p>Structure: Army (about 560,000), Navy, Air Force, paramilitary forces, National Command Authority and Strategic Plans Division. Constitution: Article 243 (command), Article 244 (oath), Article 245 (defend Pakistan and aid civil power). Twenty-seventh Amendment (November 2025): Chief of Defence Forces, end of the post of Chairman Joint Chiefs, National Strategic Command; Defence Forces Headquarters (2026). Roles: defence, deterrence, counter-terrorism, aid to civil power, peacekeeping, economy. Theories: Huntington (1957, objective control), Janowitz (1960), Finer (1962), Rizvi. Record: martial law in 1958, 1969, 1977 and 1999; hybrid system. Causes: weak parties, Indian threat, alliances, poor governance, doctrine of necessity. Balance: civilian capacity, National Security Committee, good governance.</p>\n<p><strong>Remember:</strong> <em>Article 245 states the two tasks of the forces: defence against external aggression and aid to civil power.</em></p></div><h2 id=\"sources\">Sources and notes</h2><ol class=\"fns\"><li id=\"fn1\"><em>Constitution of the Islamic Republic of Pakistan, 1973, Article 245, clause 1.</em> <a href=\"#fr1\" aria-label=\"Back\">↩</a></li></ol>",
-"qs": []
+"qs": [
+{
+"q": "Which article of the Constitution states that the Armed Forces shall defend Pakistan against external aggression and act in aid of civil power?",
+"o": [
+"Article 243",
+"Article 244",
+"Article 245",
+"Article 6"
+],
+"a": 2,
+"ex": "They act under the directions of the Federal Government. Article 6 deals with high treason."
+},
+{
+"q": "The oath of members of the Armed Forces is prescribed under:",
+"o": [
+"Article 91",
+"Article 245",
+"Article 62",
+"Article 244"
+],
+"a": 3,
+"ex": "They swear to uphold the Constitution and not to engage in political activity. The form is given in the Third Schedule."
+},
+{
+"q": "The office of Chief of Defence Forces was created by the:",
+"o": [
+"Twenty-seventh Amendment (November 2025)",
+"Twenty-fifth Amendment (2018)",
+"Twenty-first Amendment (2015)",
+"Eighteenth Amendment (2010)"
+],
+"a": 0,
+"ex": "It is held by the Chief of Army Staff. The post of Chairman Joint Chiefs of Staff Committee was abolished."
+},
+{
+"q": "Which body controls the nuclear weapons of Pakistan?",
+"o": [
+"National Command Authority",
+"Pakistan Atomic Energy Commission",
+"National Security Committee",
+"Strategic Plans Division alone"
+],
+"a": 0,
+"ex": "The Strategic Plans Division is its secretariat. It was set up in 2000."
+},
+{
+"q": "The Soldier and the State (1957), on objective civilian control, was written by:",
+"o": [
+"Morris Janowitz",
+"Samuel Huntington",
+"Stephen Cohen",
+"Samuel Finer"
+],
+"a": 1,
+"ex": "A professional army should be kept out of politics. Janowitz wrote The Professional Soldier (1960)."
+},
+{
+"q": "The Man on Horseback (1962), on military intervention in politics, was written by:",
+"o": [
+"Samuel Huntington",
+"Hasan Askari Rizvi",
+"Morris Janowitz",
+"Samuel Finer"
+],
+"a": 3,
+"ex": "Armies intervene where political culture is weak. Stephen Cohen wrote The Pakistan Army."
+},
+{
+"q": "Martial law was first imposed in the whole of Pakistan in:",
+"o": [
+"1953",
+"1958",
+"1969",
+"1977"
+],
+"a": 1,
+"ex": "Ayub Khan took power in October 1958. Martial law in Lahore alone was imposed in 1953."
+},
+{
+"q": "The military takeover of 5 July 1977 was led by:",
+"o": [
+"Yahya Khan",
+"Pervez Musharraf",
+"Zia-ul-Haq",
+"Ayub Khan"
+],
+"a": 2,
+"ex": "It removed Zulfikar Ali Bhutto. Musharraf took power on 12 October 1999."
+},
+{
+"q": "The active strength of the Pakistan Army is about:",
+"o": [
+"1.4 million",
+"150,000",
+"50,000",
+"560,000"
+],
+"a": 3,
+"ex": "It is the largest of the three services. Paramilitary forces include the Rangers, Frontier Corps and Coast Guards."
+},
+{
+"q": "Which article of the Constitution vests control and command of the Armed Forces in the Federal Government?",
+"o": [
+"Article 6",
+"Article 243",
+"Article 245",
+"Article 199"
+],
+"a": 1,
+"ex": "Article 244 deals with the oath and Article 245 with functions. The Twenty-seventh Amendment recast Article 243 in 2025."
+},
+{
+"q": "The Twenty-seventh Amendment (November 2025) abolished the post of:",
+"o": [
+"Chief of Army Staff",
+"Chief of Naval Staff",
+"Defence Secretary",
+"Chairman Joint Chiefs of Staff Committee"
+],
+"a": 3,
+"ex": "It created the office of Chief of Defence Forces. It also created a Commander of the National Strategic Command."
+},
+{
+"q": "Asim Munir was promoted to the rank of Field Marshal in:",
+"o": [
+"January 2026",
+"May 2025",
+"November 2022",
+"August 2023"
+],
+"a": 1,
+"ex": "He also holds the office of Chief of Defence Forces. The promotion followed the conflict of May 2025."
+},
+{
+"q": "The Professional Soldier (1960), which saw a constabulary role for the army, was written by:",
+"o": [
+"Samuel Finer",
+"Hasan Askari Rizvi",
+"Samuel Huntington",
+"Morris Janowitz"
+],
+"a": 3,
+"ex": "He argued the army should share the values of society. Huntington stressed objective civilian control."
+},
+{
+"q": "Martial law was imposed in 1969 by:",
+"o": [
+"Zia-ul-Haq",
+"Yahya Khan",
+"Ayub Khan",
+"Pervez Musharraf"
+],
+"a": 1,
+"ex": "Ayub Khan imposed it in 1958. Musharraf took over in 1999."
+},
+{
+"q": "Judicial approval of military takeovers in Pakistan rested on the:",
+"o": [
+"Monroe Doctrine",
+"Doctrine of lapse",
+"Doctrine of basic structure",
+"Doctrine of necessity"
+],
+"a": 3,
+"ex": "Courts used it to validate coups. The Constitution now treats abrogation as high treason under Article 6."
+},
+{
+"q": "Which joint civil-military body coordinates national security policy in Pakistan?",
+"o": [
+"The National Security Committee",
+"The Council of Common Interests",
+"The Election Commission",
+"The National Finance Commission"
+],
+"a": 0,
+"ex": "Regular meetings are advised for a stable balance. It approved the National Security Policy in December 2021."
+}
+]
 },
 {
 "name": "Internal Security: Extremism, Terrorism, Sectarianism, Crime and Civil Unrest",
 "part": "C",
 "notes": "<h2 id=\"terrorism\">Terrorism</h2><h3>Definition</h3><p>There is no definition of terrorism agreed by all states; talks on a UN Comprehensive Convention on International Terrorism have stalled since 1996, mainly over whether the armed struggle of peoples under foreign occupation can be excluded. Most definitions share these elements:</p><p>1. The use or threat of violence,</p><p>2. against civilians or non-combatants,</p><p>3. by non-state groups (and, in some views, by states),</p><p>4. to spread fear beyond the immediate victims,</p><p>5. in order to achieve political, religious or ideological goals.</p><p>UN Security Council Resolution 1566 (2004) described terrorism as criminal acts, among them those against civilians, committed with the intent to cause death or serious injury, in order to provoke terror, intimidate a population or compel a government to act.</p><h3>Kinds of Terrorism</h3><p>1. <strong>Ethno-nationalist and separatist terrorism:</strong> to create a separate state, such as the BLA in Pakistan or the LTTE in Sri Lanka.</p><p>2. <strong>Religious terrorism:</strong> justified in religious terms, such as Al-Qaeda, ISIS and the TTP, but also extremist Hindu, Jewish and Christian groups.</p><p>3. <strong>Left-wing and right-wing terrorism:</strong> such as the Red Brigades of Italy in the 1970s, or white supremacist attacks such as Christchurch (2019).</p><p>4. <strong>State terrorism:</strong> the use of terror by a state against its own people or others.</p><p>5. <strong>State-sponsored terrorism:</strong> support by a state for terrorist groups that act against another state.</p><p>6. <strong>Cyber terrorism and lone wolf attacks.</strong></p><p><strong>State terrorism and the freedom struggle debate:</strong> the CSS paper of 2026 asked about state terrorism. Pakistan and the OIC argue that the term must cover the use of terror by states against civilians under occupation, and that the legitimate struggle of peoples for self-determination, such as in Kashmir and Palestine, must be distinguished from terrorism; the OIC Convention on Combating International Terrorism (1999) excludes such struggle from its definition. Pakistan also accuses India of support for terrorism in Balochistan and Khyber Pakhtunkhwa, and cites the case of Kulbhushan Jadhav (arrested in 2016). Western states generally resist any exclusion for armed struggle.</p><p><strong>Waves of modern terrorism (David Rapoport):</strong> the anarchist wave (from the 1880s), the anti-colonial wave (from the 1920s), the new left wave (from the 1960s) and the religious wave (from 1979, after the Iranian Revolution and the Soviet invasion of Afghanistan).</p><h3>Causes of Terrorism</h3><p>1. <strong>Political grievances:</strong> occupation, denial of self-determination, repression and foreign intervention.</p><p>2. <strong>Socio-economic factors:</strong> poverty, unemployment and inequality, though many terrorists are educated.</p><p>3. <strong>Ideology and religious extremism.</strong></p><p>4. <strong>Weak or failed states</strong> that cannot control territory.</p><p>5. <strong>State sponsorship and proxy wars.</strong></p><p>6. <strong>Globalization and technology:</strong> the internet, social media and cheap travel aid recruitment and attacks.</p><h3>The Attacks of 11 September 2001 and the War on Terror</h3><p>On 11 September 2001, Al-Qaeda hijackers flew airliners into the World Trade Center and the Pentagon; nearly 3,000 people died. The USA launched a Global War on Terror:</p><ul>\n<li><strong>Afghanistan (7 October 2001):</strong> the USA and its allies overthrew the Taliban government; NATO invoked Article 5 for the first time.</li>\n<li><strong>Bush Doctrine:</strong> preventive war, the right to act alone, and the principle that states that harbour terrorists will be treated as terrorists.</li>\n<li><strong>Iraq (2003):</strong> invasion on the false claim of weapons of mass destruction and links to Al-Qaeda.</li>\n<li><strong>The rise of ISIS:</strong> in June 2014 it declared a caliphate across Iraq and Syria; a US-led coalition defeated it territorially by March 2019, but affiliates remain active.</li>\n<li><strong>US withdrawal from Afghanistan:</strong> after the Doha Agreement (29 February 2020), US forces left, and the Taliban returned to power on 15 August 2021.</li>\n</ul><h3>The International Framework against Terrorism</h3><p>The CSS paper of 2026 asked about the role of UN Security Council resolutions and the FATF in counter-terrorism.</p><table>\n\n<thead>\n<tr>\n<th><strong>Instrument</strong></th>\n<th><strong>Year</strong></th>\n<th><strong>Main Content</strong></th>\n</tr>\n<tr>\n<th>UNSC Resolution 1267</th>\n<th>1999</th>\n<th>Sanctions on the Taliban, later Al-Qaeda and ISIS; a committee lists individuals and groups for asset freezes, travel bans and arms embargoes</th>\n</tr>\n<tr>\n<th>UNSC Resolution 1373</th>\n<th>28 September 2001</th>\n<th>Under Chapter VII, binding on all states: criminalise terrorist finance, freeze assets, deny safe haven; created the Counter-Terrorism Committee</th>\n</tr>\n<tr>\n<th>UNSC Resolution 1540</th>\n<th>2004</th>\n<th>Prevent the acquisition of weapons of mass destruction by non-state actors</th>\n</tr>\n<tr>\n<th>UNSC Resolution 1624</th>\n<th>2005</th>\n<th>Prohibit incitement to terrorism</th>\n</tr>\n<tr>\n<th>UNSC Resolution 2178</th>\n<th>2014</th>\n<th>Stop the flow of foreign terrorist fighters</th>\n</tr>\n<tr>\n<th>UN Global Counter-Terrorism Strategy</th>\n<th>8 September 2006</th>\n<th>Four pillars: address conditions conducive to terrorism; prevent and combat terrorism; build the capacity of states; respect human rights and the rule of law</th>\n</tr>\n<tr>\n<th>UN Office of Counter-Terrorism</th>\n<th>2017</th>\n<th>Coordinates UN counter-terrorism work</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>Financial Action Task Force (FATF):</strong> set up by the G7 in Paris in 1989 to fight money laundering; its mandate was widened to terrorist finance after 2001. It sets 40 Recommendations and reviews states through mutual evaluations. States with strategic deficiencies are placed under increased monitoring (the grey list) or, in grave cases, subject to a call for action (the black list, such as North Korea, Iran and Myanmar). Pakistan was on the grey list in 2008, from 2012 to 2015, and from June 2018 to October 2022. It completed two action plans with 34 items (27 on terrorist finance and 7 on money laundering) and was removed from the grey list on 21 October 2022. Grey-list status raises the cost of trade and loans and harms the reputation of a state.</p><h3>Pakistan and Terrorism</h3><p>1. <strong>Costs:</strong> Pakistan has suffered more than 80,000 casualties, civil and military, since 2001, and economic losses of well over $100 billion.</p><p>2. <strong>Major attacks:</strong> the assassination of Benazir Bhutto (27 December 2007), the Marriott Hotel attack (2008), and the attack on the Army Public School in Peshawar (16 December 2014), which killed about 150 people, most of them children.</p><p>3. <strong>Military operations:</strong> Rah-e-Rast in Swat (2009), Zarb-e-Azb in North Waziristan (June 2014), Radd-ul-Fasaad (February 2017), and Azm-e-Istehkam (announced June 2024).</p><p>4. <strong>National Action Plan (December 2014):</strong> a 20-point plan after the school attack: military courts, action against hate speech and terrorist finance, and registration of madrassas.</p><p>5. <strong>Resurgence since 2021:</strong> after the return of the Taliban in Kabul, attacks by the TTP and BLA rose sharply. The Global Terrorism Index 2026 ranked Pakistan first in the world for the first time, with 1,139 terrorism deaths and 1,045 incidents in 2025, its highest level since 2013; the TTP alone caused 56 per cent of these deaths. Pakistan blames the use of Afghan soil and Indian support for these groups.</p><p>6. <strong>Policy:</strong> Pakistan calls for action against all forms of terrorism without double standards, attention to root causes, and a clear distinction between terrorism and legitimate struggles for self-determination.</p><div class=\"sumbox\"><p><strong>Summary: Terrorism</strong></p>\n<p>No agreed definition (Comprehensive Convention stalled since 1996); elements: violence, civilians, non-state (or state) actors, fear, political aims; UNSC 1566 (2004). Kinds: separatist (BLA, LTTE), religious (Al-Qaeda, ISIS, TTP), left and right wing, state terrorism (CSS 2026), state-sponsored, cyber and lone wolf. Freedom struggle debate: OIC Convention (1999); Kashmir and Palestine; Jadhav (2016). Rapoport four waves: anarchist (1880s), anti-colonial (1920s), new left (1960s), religious (1979). Causes: grievances, economy, ideology, weak states, sponsorship, technology. 9/11 (nearly 3,000 killed); Afghanistan (7 October 2001); Article 5; Bush Doctrine; Iraq (2003); ISIS caliphate (June 2014) defeated territorially (March 2019); Doha Agreement (29 February 2020); Taliban return (15 August 2021). Framework (CSS 2026): UNSC 1267 (1999), 1373 (28 September 2001; CTC), 1540 (2004), 1624 (2005), 2178 (2014); UN Strategy (8 September 2006; four pillars); UNOCT (2017). FATF (G7, Paris, 1989; 40 Recommendations; grey and black lists); Pakistan grey listed 2008, 2012 to 2015, June 2018 to October 2022; 34 items; removed 21 October 2022. Pakistan: over 80,000 casualties; Benazir (2007), APS Peshawar (16 December 2014); operations Rah-e-Rast (2009), Zarb-e-Azb (2014), Radd-ul-Fasaad (2017), Azm-e-Istehkam (2024); National Action Plan (20 points, December 2014); GTI 2026: first in the world, 1,139 deaths and 1,045 incidents in 2025; TTP 56 per cent.</p>\n<p><strong>Remember:</strong> <em>the UNSC resolutions and FATF record of Pakistan for the CSS 2026 question.</em></p></div><h2 id=\"internal-security-of-pakistan-extremism-terrorism-sectariani\">Internal Security of Pakistan: Extremism, Terrorism, Sectarianism, Crime and Civil Unrest</h2><h3>Key Terms</h3><ul>\n<li><strong>Extremism:</strong> rigid beliefs that reject other views; violent extremism accepts force to impose them.</li>\n<li><strong>Radicalization:</strong> the process by which a person comes to accept extremist views.</li>\n<li><strong>Terrorism:</strong> the use or threat of violence against civilians or the state to spread fear for a political, religious or ideological aim (see the Anti-Terrorism Act, 1997).</li>\n<li><strong>Sectarianism:</strong> hostility and violence between sects, mainly Sunni and Shia groups in Pakistan.</li>\n<li><strong>Insurgency:</strong> an organised armed revolt against the state, often for separation or autonomy.</li>\n</ul><h3>The Threat Landscape</h3><table>\n\n<thead>\n<tr>\n<th><strong>Threat</strong></th>\n<th><strong>Main Actors</strong></th>\n<th><strong>Areas and Features</strong></th>\n</tr>\n<tr>\n<th>Religious militancy</th>\n<th>Tehreek-i-Taliban Pakistan (formed December 2007), which the state calls Fitna al-Khawarij; Islamic State Khorasan</th>\n<th>Khyber Pakhtunkhwa and the merged districts; attacks on police and soldiers; sanctuaries in Afghanistan</th>\n</tr>\n<tr>\n<th>Ethnic and separatist insurgency</th>\n<th>Baloch Liberation Army and allied groups</th>\n<th>Balochistan; attacks on security forces, Chinese nationals and CPEC; the hijack of the Jaffar Express (March 2025)</th>\n</tr>\n<tr>\n<th>Sectarian violence</th>\n<th>Lashkar-e-Jhangvi and others</th>\n<th>Kurram, Quetta (attacks on Hazaras), Karachi and parts of Punjab</th>\n</tr>\n<tr>\n<th>Violent religious protest</th>\n<th>Tehreek-e-Labbaik Pakistan (proscribed in 2025)</th>\n<th>Blockades and clashes in Punjab</th>\n</tr>\n<tr>\n<th>Organized crime</th>\n<th>Gangs, smugglers, kidnappers, drug and arms traffickers; bandits of the riverine (katcha) areas</th>\n<th>Karachi, upper Sindh, southern Punjab, the western borders</th>\n</tr>\n<tr>\n<th>Civil unrest</th>\n<th>Political confrontation and protests over prices, power bills and rights</th>\n<th>The riots of 9 May 2023; protests in Azad Kashmir and Gilgit-Baltistan</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p>Pakistan ranked first in the Global Terrorism Index 2026, with 1,139 deaths from terrorism in 2025; the year 2026 has seen further growth in attacks. By official estimates, terrorism has cost Pakistan over 80,000 lives since 2001.</p><h3>Causes</h3><p>1. <strong>The Afghan wars:</strong> the jihad of the 1980s brought weapons, militant networks and madrassas; the war after 2001 pushed fighters into the tribal areas; the Taliban victory of 2021 gave the TTP space.</p><p>2. <strong>State policies of the past:</strong> use of militant proxies and the Islamization of the Zia period.</p><p>3. <strong>Governance gaps:</strong> weak police, slow courts, low conviction rates, and the old status of FATA outside normal law.</p><p>4. <strong>Poverty, unemployment and a youth bulge</strong> in neglected regions.</p><p>5. <strong>Grievances in Balochistan:</strong> disputes over resources, development, representation and missing persons.</p><p>6. <strong>Foreign hands:</strong> Pakistan accuses India of support for Baloch and other groups and points to the arrest of Kulbhushan Jadhav (March 2016).</p><p>7. <strong>Sectarian rivalry</strong> fed by the Saudi-Iranian contest after 1979.</p><p>8. <strong>Online radicalization</strong> through social media.</p><h3>Effects</h3><p>Loss of life; economic loss in investment, tourism and trade; pressure on CPEC; displacement of people; damage to the image of the country; and the growth of a security state at the cost of social services.</p><div class=\"sumbox\"><p><strong>Summary: Internal Security</strong></p>\n<p>Terms: extremism, radicalization, terrorism, sectarianism, insurgency. Threats: TTP (December 2007) and Islamic State Khorasan in Khyber Pakhtunkhwa; Baloch insurgents (Jaffar Express, March 2025); sectarian groups (Kurram, Quetta); Tehreek-e-Labbaik (proscribed 2025); organized crime (Karachi, katcha areas); civil unrest (9 May 2023). Global Terrorism Index 2026: Pakistan first (1,139 deaths in 2025). Causes: Afghan wars, past proxy and Islamization policies, weak governance, poverty and youth bulge, Baloch grievances, foreign support, sectarian rivalry, online radicalization. Effects: lives, economy, CPEC, displacement, image.</p>\n<p><strong>Remember:</strong> <em>the threat has three faces: religious militancy in the north-west, separatism in Balochistan and sectarian violence in pockets.</em></p></div>",
-"qs": []
+"qs": [
+{
+"q": "The Tehreek-i-Taliban Pakistan (TTP) was formed in:",
+"o": [
+"September 2001",
+"June 2014",
+"August 2021",
+"December 2007"
+],
+"a": 3,
+"ex": "Baitullah Mehsud was its first leader. The state now refers to it as Fitna al-Khawarij."
+},
+{
+"q": "The attack on the Army Public School, Peshawar, took place on:",
+"o": [
+"8 June 2014",
+"24 December 2014",
+"16 December 2014",
+"27 December 2007"
+],
+"a": 2,
+"ex": "About 150 people, most of them children, were killed. It led to the National Action Plan."
+},
+{
+"q": "The Jaffar Express was hijacked by Baloch militants in:",
+"o": [
+"May 2023",
+"January 2018",
+"March 2025",
+"August 2021"
+],
+"a": 2,
+"ex": "The train was on its way from Quetta to Peshawar. The Baloch Liberation Army claimed the attack."
+},
+{
+"q": "In the Global Terrorism Index 2026, Pakistan was ranked:",
+"o": [
+"Twentieth",
+"Tenth",
+"Fifth",
+"First"
+],
+"a": 3,
+"ex": "It recorded 1,139 deaths from terrorism in 2025. Khyber Pakhtunkhwa and Balochistan were worst hit."
+},
+{
+"q": "The riots of 9 May 2023 followed the arrest of:",
+"o": [
+"Nawaz Sharif",
+"Altaf Hussain",
+"Asif Zardari",
+"Imran Khan"
+],
+"a": 3,
+"ex": "Military sites were attacked in several cities. It is the main recent case of civil unrest."
+},
+{
+"q": "UN Security Council Resolution 1267 (1999) set up:",
+"o": [
+"The FATF",
+"The Counter-Terrorism Committee",
+"Sanctions on the Taliban, later extended to Al-Qaeda and ISIS",
+"The UN Office of Counter-Terrorism"
+],
+"a": 2,
+"ex": "Its committee lists individuals and groups for asset freezes and travel bans. Resolution 1373 created the Counter-Terrorism Committee."
+},
+{
+"q": "The scholar who described four waves of modern terrorism is:",
+"o": [
+"Martha Crenshaw",
+"David Rapoport",
+"Bruce Hoffman",
+"Robert Pape"
+],
+"a": 1,
+"ex": "The waves are anarchist, anti-colonial, new left and religious. The religious wave began around 1979."
+},
+{
+"q": "The Global Terrorism Index is published by the:",
+"o": [
+"United Nations",
+"FATF",
+"SIPRI",
+"Institute for Economics and Peace"
+],
+"a": 3,
+"ex": "The 2026 edition ranked 163 countries. It found that terrorism deaths fell worldwide in 2025 but rose in Pakistan."
+},
+{
+"q": "In the Global Terrorism Index 2026, the TTP was responsible for what share of terrorism deaths in Pakistan in 2025?",
+"o": [
+"33 per cent",
+"90 per cent",
+"15 per cent",
+"56 per cent"
+],
+"a": 3,
+"ex": "The TTP caused 637 deaths. Khyber Pakhtunkhwa and Balochistan saw most attacks."
+},
+{
+"q": "The Financial Action Task Force was set up in 1989 by:",
+"o": [
+"The G7",
+"The OIC",
+"The UN Security Council",
+"The IMF"
+],
+"a": 0,
+"ex": "It was created in Paris to fight money laundering, and later terrorist finance. It sets 40 Recommendations."
+},
+{
+"q": "The religious wave of terrorism is usually dated from:",
+"o": [
+"1920",
+"1979",
+"1880",
+"2001"
+],
+"a": 1,
+"ex": "It followed the Iranian Revolution and the Soviet invasion of Afghanistan. Al-Qaeda and ISIS belong to this wave."
+},
+{
+"q": "The UN Security Council resolution of 2014 on foreign terrorist fighters is:",
+"o": [
+"Resolution 1566",
+"Resolution 1540",
+"Resolution 1624",
+"Resolution 2178"
+],
+"a": 3,
+"ex": "It required states to stop the flow of fighters to groups such as ISIS. Resolution 1624 (2005) concerns incitement."
+},
+{
+"q": "UN Security Council Resolution 1373 was adopted on:",
+"o": [
+"11 September 2001",
+"8 September 2006",
+"28 September 2001",
+"16 December 2014"
+],
+"a": 2,
+"ex": "It is binding under Chapter VII and created the Counter-Terrorism Committee. Resolution 1267 dates from 1999."
+},
+{
+"q": "Tehreek-e-Labbaik Pakistan was proscribed in:",
+"o": [
+"2019",
+"2008",
+"2014",
+"2025"
+],
+"a": 3,
+"ex": "It is linked with violent religious protest in Punjab. The state calls the TTP Fitna al-Khawarij."
+}
+]
 },
 {
 "name": "National Response to Extremism and Terrorism",
 "part": "C",
 "notes": "<h2 id=\"national-response-to-extremism-and-terrorism\">National Response to Extremism and Terrorism</h2><h3>Military Operations</h3><table>\n\n<thead>\n<tr>\n<th><strong>Operation</strong></th>\n<th><strong>Year</strong></th>\n<th><strong>Area and Aim</strong></th>\n</tr>\n<tr>\n<th>Rah-e-Rast</th>\n<th>2009</th>\n<th>Swat and Malakand; removed the local Taliban</th>\n</tr>\n<tr>\n<th>Rah-e-Nijat</th>\n<th>2009</th>\n<th>South Waziristan; struck the base of the TTP</th>\n</tr>\n<tr>\n<th>Zarb-e-Azb</th>\n<th>June 2014</th>\n<th>North Waziristan; broke the main sanctuaries after the attack on Karachi airport</th>\n</tr>\n<tr>\n<th>Karachi operation</th>\n<th>From September 2013</th>\n<th>Rangers and police against target killers, extortion and militant wings</th>\n</tr>\n<tr>\n<th>Radd-ul-Fasaad</th>\n<th>February 2017</th>\n<th>Country-wide; intelligence-based operations against residual cells</th>\n</tr>\n<tr>\n<th>Azm-e-Istehkam</th>\n<th>June 2024</th>\n<th>A renewed national counter-terrorism campaign of kinetic and non-kinetic measures</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Legal and Institutional Measures</h3><ul>\n<li><strong>Anti-Terrorism Act, 1997:</strong> special courts, the Fourth Schedule (watch list) and the proscription of organisations.</li>\n<li><strong>Twenty-first Amendment (January 2015):</strong> military courts for terrorism cases for a limited period after the attack on the Army Public School, Peshawar (16 December 2014).</li>\n<li><strong>Twenty-fifth Amendment (May 2018):</strong> merger of FATA with Khyber Pakhtunkhwa and extension of normal law and courts.</li>\n<li><strong>National Internal Security Policy (2014 and 2018 to 2023):</strong> the first policies to map threats and assign tasks to federal and provincial bodies.</li>\n<li><strong>Counter Terrorism Departments</strong> in the provincial police; intelligence coordination; a fence along the Afghan border.</li>\n<li><strong>Measures against terror finance:</strong> laws against money laundering and the action plans completed for the FATF (grey list exit, October 2022).</li>\n<li><strong>Border and refugee management:</strong> documentation rules and the return of undocumented foreigners since 2023.</li>\n</ul><h3>Assessment</h3><p><strong>Gains:</strong> deaths from terrorism fell sharply from 2014 to 2019; Karachi became much safer; the tribal areas were cleared and merged. <strong>Limits:</strong> the gains eroded after 2021 as militants regrouped in Afghanistan; civilian parts of the plan (police, courts, madrassa and curriculum reform, development of the merged districts) lagged behind the military part; talks with the TTP in 2021 and 2022 allowed fighters to return; and political division weakened national consensus.</p><div class=\"sumbox\"><p><strong>Summary: National Response</strong></p>\n<p>Operations: Rah-e-Rast (Swat, 2009), Rah-e-Nijat (South Waziristan, 2009), Zarb-e-Azb (North Waziristan, June 2014), Karachi (from September 2013), Radd-ul-Fasaad (February 2017), Azm-e-Istehkam (June 2024). Law and institutions: Anti-Terrorism Act (1997), Twenty-first Amendment (military courts, 2015), Twenty-fifth Amendment (FATA merger, 2018), National Internal Security Policies (2014; 2018 to 2023), Counter Terrorism Departments, border fence, FATF action plans (exit October 2022). Gains from 2014 to 2019; erosion after 2021; civilian reforms lag.</p>\n<p><strong>Remember:</strong> <em>kinetic success does not last without police, courts, development and political consensus.</em></p></div>",
-"qs": []
+"qs": [
+{
+"q": "Operation Zarb-e-Azb was launched in June 2014 in:",
+"o": [
+"Karachi",
+"Swat",
+"North Waziristan",
+"South Waziristan"
+],
+"a": 2,
+"ex": "It followed the attack on Karachi airport. Rah-e-Rast (2009) was the operation in Swat."
+},
+{
+"q": "Operation Rah-e-Nijat (2009) was conducted in:",
+"o": [
+"Swat",
+"Bajaur",
+"South Waziristan",
+"Khyber"
+],
+"a": 2,
+"ex": "It struck the base of the TTP. Rah-e-Rast cleared Swat in the same year."
+},
+{
+"q": "Operation Radd-ul-Fasaad was launched in:",
+"o": [
+"February 2017",
+"May 2009",
+"June 2024",
+"June 2014"
+],
+"a": 0,
+"ex": "It was a country-wide, intelligence-based operation. Azm-e-Istehkam was announced in June 2024."
+},
+{
+"q": "The main anti-terrorism law of Pakistan, which created special courts and the Fourth Schedule, was passed in:",
+"o": [
+"2001",
+"1973",
+"1997",
+"2014"
+],
+"a": 2,
+"ex": "It is the Anti-Terrorism Act. The Protection of Pakistan Act was passed in 2014."
+},
+{
+"q": "Military courts for terrorism cases were set up in January 2015 by the:",
+"o": [
+"Twenty-first Amendment",
+"Eighteenth Amendment",
+"Twenty-fifth Amendment",
+"Seventeenth Amendment"
+],
+"a": 0,
+"ex": "They were created for a limited period. It followed the Army Public School attack."
+},
+{
+"q": "FATA was merged with Khyber Pakhtunkhwa in May 2018 by the:",
+"o": [
+"Twenty-fifth Amendment",
+"Twenty-seventh Amendment",
+"Nineteenth Amendment",
+"Twenty-first Amendment"
+],
+"a": 0,
+"ex": "It ended the Frontier Crimes Regulation. Normal law and courts were extended to the merged districts."
+},
+{
+"q": "Pakistan completed FATF action plans with a total of how many items?",
+"o": [
+"40",
+"20",
+"34",
+"27"
+],
+"a": 2,
+"ex": "27 items concerned terrorist finance and 7 concerned money laundering. It was removed from the grey list on 21 October 2022."
+},
+{
+"q": "The Twenty-fifth Amendment (May 2018) provided for:",
+"o": [
+"Provincial autonomy",
+"The office of Chief of Defence Forces",
+"The merger of FATA with Khyber Pakhtunkhwa",
+"Military courts"
+],
+"a": 2,
+"ex": "It extended normal law and courts to the tribal areas. Military courts came under the Twenty-first Amendment (2015)."
+},
+{
+"q": "The Karachi operation of the Rangers and police began in:",
+"o": [
+"February 2017",
+"September 2013",
+"June 2014",
+"June 2024"
+],
+"a": 1,
+"ex": "It targeted target killers, extortion and militant wings. Karachi became much safer afterwards."
+},
+{
+"q": "Operation Rah-e-Rast (2009) was conducted in:",
+"o": [
+"Karachi",
+"Kurram",
+"North Waziristan",
+"Swat and Malakand"
+],
+"a": 3,
+"ex": "It removed the local Taliban. Rah-e-Nijat was in South Waziristan."
+},
+{
+"q": "Pakistan left the FATF grey list in:",
+"o": [
+"June 2015",
+"February 2020",
+"June 2018",
+"October 2022"
+],
+"a": 3,
+"ex": "It completed the action plans it was given. It had been placed on the list in June 2018."
+},
+{
+"q": "The first National Internal Security Policy of Pakistan was issued in:",
+"o": [
+"1997",
+"2001",
+"2014",
+"2022"
+],
+"a": 2,
+"ex": "A second policy covered 2018 to 2023. These policies mapped threats and assigned tasks."
+},
+{
+"q": "A main reason the gains against terrorism eroded after 2021 was that:",
+"o": [
+"Militants regrouped in Afghanistan after the Taliban returned",
+"The army left the tribal areas",
+"The NAP was cancelled",
+"FATF placed Pakistan on its black list"
+],
+"a": 0,
+"ex": "Talks with the TTP also let fighters return. Civilian reforms lagged behind military action."
+},
+{
+"q": "Provincial police units dedicated to counter-terrorism are called:",
+"o": [
+"Counter Terrorism Departments",
+"Frontier Constabulary",
+"Levies",
+"Rangers"
+],
+"a": 0,
+"ex": "They are part of the legal and institutional response. A fence along the Afghan border is another measure."
+}
+]
 },
 {
 "name": "National Action Plan, Paigham-e-Pakistan, NACTA and Countering Violent Extremism",
 "part": "C",
 "notes": "<h2 id=\"the-national-action-plan-paigham-e-pakistan-nacta-and-counte\">The National Action Plan, Paigham-e-Pakistan, NACTA and Countering Violent Extremism</h2><h3>The National Action Plan (NAP)</h3><p>After the massacre at the Army Public School, Peshawar (16 December 2014), in which about 150 people, most of them children, were killed, all parties agreed on a twenty-point plan, announced on 24 December 2014.</p><table>\n\n<thead>\n<tr>\n<th><strong>Group</strong></th>\n<th><strong>Points of the Plan</strong></th>\n</tr>\n<tr>\n<th>Justice</th>\n<th>Execution of convicted terrorists; special trial courts under the army for two years; reform of the criminal justice system</th>\n</tr>\n<tr>\n<th>Armed groups</th>\n<th>No armed militias; action against proscribed groups and their return under new names; zero tolerance for militancy in Punjab</th>\n</tr>\n<tr>\n<th>Finance</th>\n<th>Choke the funds of terrorists and their organisations</th>\n</tr>\n<tr>\n<th>Ideas and media</th>\n<th>Action against hate speech and extremist literature; ban on glorification of terrorists in the media; measures against abuse of the internet and social media</th>\n</tr>\n<tr>\n<th>Religious sphere</th>\n<th>Registration and regulation of madrassas; action against sectarian terrorists; protection of minorities</th>\n</tr>\n<tr>\n<th>Institutions</th>\n<th>Strengthen NACTA; a dedicated counter-terrorism force</th>\n</tr>\n<tr>\n<th>Regions</th>\n<th>Reforms in FATA and return of displaced persons; take the Karachi operation to its end; political reconciliation in Balochistan</th>\n</tr>\n<tr>\n<th>Borders and refugees</th>\n<th>A policy for the registration of Afghan refugees; dismantle communication networks of terrorists</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p>A <strong>Revised NAP (2021)</strong> reduced the plan to fourteen points in kinetic and non-kinetic domains and added cyber security, espionage and capacity of the legal system. <strong>Record:</strong> strong on executions, military courts, the Karachi operation and the FATA merger; weak on madrassa reform, justice reform, proscribed groups, Balochistan and NACTA.</p><h3>The National Counter Terrorism Authority (NACTA)</h3><p>NACTA was set up administratively in 2008 and given a legal basis by the <strong>NACTA Act, 2013</strong>. Its Board of Governors is headed by the Prime Minister. Its tasks are to collect and share intelligence, prepare counter-terrorism and counter-extremism strategies and action plans, coordinate federal and provincial bodies, conduct research, and liaise with foreign partners. It keeps the list of proscribed organisations and has issued policy guidelines against extremism. <strong>Weaknesses:</strong> disputes over whether it reports to the Prime Minister or the Interior Ministry, few funds and staff, the reluctance of intelligence services to share, and rare meetings of its board.</p><h3>Paigham-e-Pakistan</h3><p>Paigham-e-Pakistan (Message of Pakistan) is a national narrative against extremism in the form of a unanimous religious decree. It was prepared by the Islamic Research Institute of the International Islamic University, Islamabad, signed by more than 1,800 scholars of all schools of thought, and launched at the Presidency on 16 January 2018. Its main verdicts are:</p><p>1. Suicide attacks are forbidden (haram).</p><p>2. Armed struggle against the state, its forces or its people is rebellion.</p><p>3. Only the state may declare jihad or use force.</p><p>4. No person or group may declare others to be infidels (takfir) or take the law into its own hands.</p><p>5. Sectarian hatred and the imposition of beliefs by force are against Islam.</p><p>6. The Constitution of Pakistan is Islamic, and the rights of non-Muslim citizens must be protected.</p><p>Its value is that it denies religious cover to militants; its limit is weak follow-up in mosques, madrassas, schools and the media.</p><h3>Countering Violent Extremism (CVE)</h3><p>Counter-terrorism uses force and law against those who attack; <strong>CVE</strong> uses non-coercive means to keep people out of violent groups and to bring them back.</p><ul>\n<li><strong>Counter-narratives:</strong> Paigham-e-Pakistan; media and curriculum reform.</li>\n<li><strong>De-radicalization and rehabilitation:</strong> centres such as Sabaoon and Mishal in Swat for former militants.</li>\n<li><strong>Education and madrassa reform:</strong> registration, wider curricula and links with the mainstream.</li>\n<li><strong>Youth engagement:</strong> jobs, sport, culture and civic education.</li>\n<li><strong>Community police work</strong> and the role of women, teachers and religious leaders.</li>\n<li><strong>Regulation of online space</strong> against hate and recruitment.</li>\n<li><strong>Policy:</strong> NACTA guidelines of 2018 and a National Prevention of Violent Extremism Policy approved in 2024, which stresses prevention, outreach and the return of former extremists to society.</li>\n</ul><div class=\"sumbox\"><p><strong>Summary: NAP, NACTA, Paigham-e-Pakistan and CVE</strong></p>\n<p>NAP: twenty points (24 December 2014) after the Army Public School attack (16 December 2014): executions and military courts, no militias, proscribed groups, terror finance, hate speech, media, madrassas, sectarian groups, minorities, NACTA, FATA reform, Karachi, Balochistan, Afghan refugees, justice reform; Revised NAP (2021) of fourteen points. NACTA: administrative body (2008), Act of 2013, board under the Prime Minister; coordination, intelligence, strategy, research; weak in funds and authority. Paigham-e-Pakistan (16 January 2018): decree of over 1,800 scholars; suicide attacks forbidden, armed struggle against the state is rebellion, jihad only by the state, no takfir. CVE: non-coercive prevention; counter-narratives, de-radicalization (Sabaoon, Mishal), education and madrassa reform, youth, community police work, online regulation; policy of 2024.</p>\n<p><strong>Remember:</strong> <em>NAP is the plan, NACTA the coordinator, Paigham-e-Pakistan the narrative.</em></p></div>",
-"qs": []
+"qs": [
+{
+"q": "The National Action Plan announced on 24 December 2014 had:",
+"o": [
+"Ten points",
+"Thirty points",
+"Twenty points",
+"Fourteen points"
+],
+"a": 2,
+"ex": "All parties agreed on it after the Peshawar attack. The Revised NAP of 2021 has fourteen points."
+},
+{
+"q": "Which of these was NOT a point of the National Action Plan?",
+"o": [
+"Registration and regulation of madrassas",
+"Abolition of the provinces",
+"A stronger NACTA",
+"Action against hate speech"
+],
+"a": 1,
+"ex": "The plan dealt with terrorism and extremism. It also covered terror finance and FATA reform."
+},
+{
+"q": "NACTA received its legal basis through an Act of:",
+"o": [
+"2013",
+"2008",
+"2018",
+"2001"
+],
+"a": 0,
+"ex": "It had been set up administratively in 2008. Its Board of Governors is headed by the Prime Minister."
+},
+{
+"q": "The Board of Governors of NACTA is chaired by the:",
+"o": [
+"Interior Minister",
+"Prime Minister",
+"Chief Justice",
+"Chief of Army Staff"
+],
+"a": 1,
+"ex": "The board has met rarely, which is a noted weakness. NACTA coordinates federal and provincial bodies."
+},
+{
+"q": "Paigham-e-Pakistan was launched on:",
+"o": [
+"16 January 2018",
+"14 August 2017",
+"23 March 2019",
+"24 December 2014"
+],
+"a": 0,
+"ex": "It was launched at the Presidency. More than 1,800 scholars signed the decree."
+},
+{
+"q": "Paigham-e-Pakistan was prepared by the:",
+"o": [
+"NACTA",
+"Wafaq-ul-Madaris",
+"Islamic Research Institute, International Islamic University, Islamabad",
+"Council of Islamic Ideology"
+],
+"a": 2,
+"ex": "Scholars of all schools of thought endorsed it. The Council of Islamic Ideology is a constitutional body."
+},
+{
+"q": "Under Paigham-e-Pakistan, who alone may declare jihad?",
+"o": [
+"Tribal elders",
+"Any armed group",
+"The state",
+"Any religious scholar"
+],
+"a": 2,
+"ex": "Armed struggle against the state is termed rebellion. Suicide attacks are declared forbidden."
+},
+{
+"q": "Non-coercive measures that keep people out of violent groups are known as:",
+"o": [
+"Kinetic operations",
+"Deterrence by denial",
+"Counter-insurgency",
+"Countering violent extremism (CVE)"
+],
+"a": 3,
+"ex": "Counter-narratives and rehabilitation are its tools. Sabaoon and Mishal in Swat are rehabilitation centres."
+},
+{
+"q": "The National Action Plan of 2014 had how many points?",
+"o": [
+"Fourteen",
+"Thirty",
+"Twenty",
+"Ten"
+],
+"a": 2,
+"ex": "It was announced on 24 December 2014. The Revised NAP (2021) had fourteen points."
+},
+{
+"q": "The Revised National Action Plan (2021) reduced the plan to:",
+"o": [
+"Fourteen points",
+"Seven points",
+"Twelve points",
+"Twenty points"
+],
+"a": 0,
+"ex": "It added cyber security, espionage and legal capacity. The original plan had twenty points."
+},
+{
+"q": "NACTA was first set up administratively in:",
+"o": [
+"2018",
+"2008",
+"2001",
+"2013"
+],
+"a": 1,
+"ex": "The NACTA Act of 2013 gave it a legal basis. Its board is chaired by the Prime Minister."
+},
+{
+"q": "Paigham-e-Pakistan was signed by more than:",
+"o": [
+"180 scholars",
+"1,800 scholars",
+"18,000 scholars",
+"500 scholars"
+],
+"a": 1,
+"ex": "Scholars of all schools of thought signed it. It was launched on 16 January 2018."
+},
+{
+"q": "Sabaoon and Mishal in Swat are examples of:",
+"o": [
+"Madrassa boards",
+"Counter Terrorism Departments",
+"De-radicalization and rehabilitation centres",
+"Military academies"
+],
+"a": 2,
+"ex": "They help former militants return to society. This is part of countering violent extremism."
+},
+{
+"q": "The National Prevention of Violent Extremism Policy of Pakistan was approved in:",
+"o": [
+"2014",
+"2024",
+"2008",
+"2018"
+],
+"a": 1,
+"ex": "It stresses prevention, outreach and the return of former extremists. NACTA issued guidelines in 2018."
+},
+{
+"q": "Which statement best sums up the roles of NAP, NACTA and Paigham-e-Pakistan?",
+"o": [
+"All three are military operations",
+"NAP is the plan, NACTA the coordinator, Paigham-e-Pakistan the narrative",
+"All three are laws of Parliament",
+"NAP is a court and NACTA a police force"
+],
+"a": 1,
+"ex": "Each has a different function in the response. Weak follow-up limits all three."
+}
+]
 },
 {
 "name": "Economic, Energy, Water and Food Security",
 "part": "C",
-"notes": "<h2 id=\"economic-energy-water-and-food-security\">Economic, Energy, Water and Food Security</h2><h3>Economic Security</h3><p>Economic security means that a state can pay its way, provide for its people and resist economic pressure. The National Security Policy places it at the core of national security.</p><ul>\n<li><strong>Weaknesses:</strong> slow growth (about 3 percent in recent years against a population growth of about 2.5 percent); public debt near 70 percent of GDP, with interest that absorbs about half of federal revenue; a tax-to-GDP ratio near 10 percent; exports under 10 percent of GDP; repeated balance of payments crises and IMF programmes; state enterprises that lose money.</li>\n<li><strong>Security effects:</strong> dependence on lenders narrows foreign policy choices; less money for defence and development; unemployment feeds crime and extremism.</li>\n<li><strong>Remedies:</strong> a wider tax base, export-led growth, reform of state enterprises and energy, investment in people, and political stability.</li>\n</ul><h3>Energy Security</h3><ul>\n<li><strong>Problems:</strong> reliance on imported oil and LNG; circular debt of over two trillion rupees in the power sector; costly capacity payments; losses and theft in distribution; gas shortages in winter; exposure to shocks such as the Hormuz crisis of 2026.</li>\n<li><strong>Assets:</strong> hydropower potential of about 60,000 megawatts; Thar coal; nuclear plants (about 3,500 megawatts); a rapid spread of solar panels since 2023.</li>\n<li><strong>Policy:</strong> more local and renewable sources, dams such as Diamer-Bhasha and Mohmand, regional projects (CASA-1000, TAPI), reform of distribution companies and energy conservation.</li>\n</ul><h3>Water Security</h3><ul>\n<li><strong>Scarcity:</strong> water available per person has fallen from over 5,000 cubic metres in 1951 to below 1,000, the mark of scarcity.</li>\n<li><strong>Causes:</strong> population growth; storage for only about thirty days of flow; waste in agriculture, which uses over 90 percent of water; pollution; overuse of ground water; climate change and glacier melt.</li>\n<li><strong>External side:</strong> the rivers rise in or pass through Indian-held territory; India held the Indus Waters Treaty in abeyance in April 2025, and Pakistan has declared that any diversion of its water would be an act of war.</li>\n<li><strong>Internal side:</strong> disputes among provinces over the Water Accord of 1991 and new canals and dams.</li>\n<li><strong>Policy:</strong> the National Water Policy (2018); new storage; lined canals and drip irrigation; fair prices; legal and diplomatic defence of the treaty.</li>\n</ul><h3>Food Security</h3><p>Food security exists when all people at all times have access to enough safe and nutritious food (World Food Summit, 1996); its four pillars are availability, access, utilization and stability. Pakistan grows large crops of wheat, rice and sugarcane, yet about two in five children under five are stunted, because the poor cannot afford a balanced diet. Threats are floods and heat, water stress, low yields, costly inputs, black markets, and the loss of farmland to new suburbs. Policy includes the National Food Security Policy (2018), better seed and storage, support for small farmers and social protection through the Benazir Income Support Programme.</p><h3>The Nexus</h3><p>Water, energy and food depend on one another: dams give both water and power; tube wells need energy; crops need water. A shock in one, such as the floods of 2022, spreads to all and then to the economy and public order.</p><div class=\"sumbox\"><p><strong>Summary: Economic, Energy, Water and Food Security</strong></p>\n<p>Economy: growth near 3 percent; debt near 70 percent of GDP; interest about half of federal revenue; tax ratio near 10 percent; low exports; IMF dependence. Energy: imported fuel, circular debt over two trillion rupees, capacity payments; hydropower potential of about 60,000 megawatts, Thar coal, nuclear, solar; Diamer-Bhasha and Mohmand dams. Water: under 1,000 cubic metres per person; storage of about thirty days; agriculture uses over 90 percent; Indus Waters Treaty in abeyance (April 2025); Water Accord (1991); National Water Policy (2018). Food: four pillars (availability, access, utilization, stability); stunted children about two in five; National Food Security Policy (2018); BISP. Nexus of water, energy and food.</p>\n<p><strong>Remember:</strong> <em>economic security is the base; water is the most urgent of the three resource risks.</em></p></div>",
-"qs": []
+"notes": "<h2 id=\"economic-energy-water-and-food-security\">Economic, Energy, Water and Food Security</h2><h3>Economic Security</h3><p>Economic security means that a state can pay its way, provide for its people and resist economic pressure. The National Security Policy places it at the core of national security.</p><ul>\n<li><strong>Weaknesses:</strong> slow growth (about 3 percent in recent years against a population growth of about 2.5 percent); public debt near 70 percent of GDP, with interest that absorbs about half of federal revenue; a tax-to-GDP ratio near 10 percent; exports under 10 percent of GDP; repeated balance of payments crises and IMF programmes; state enterprises that lose money.</li>\n<li><strong>Security effects:</strong> dependence on lenders narrows foreign policy choices; less money for defence and development; unemployment feeds crime and extremism.</li>\n<li><strong>Remedies:</strong> a wider tax base, export-led growth, reform of state enterprises and energy, investment in people, and political stability.</li>\n</ul><h3>Energy Security</h3><ul>\n<li><strong>Problems:</strong> reliance on imported oil and LNG; power-sector circular debt of about Rs1.8 trillion (June 2026); costly capacity payments; losses and theft in distribution; gas shortages in winter; exposure to shocks such as the Hormuz crisis of 2026.</li>\n<li><strong>Assets:</strong> hydropower potential of about 60,000 megawatts; Thar coal; nuclear plants (about 3,500 megawatts); a rapid spread of solar panels since 2023.</li>\n<li><strong>Policy:</strong> more local and renewable sources, dams such as Diamer-Bhasha and Mohmand, regional projects (CASA-1000, TAPI), reform of distribution companies and energy conservation.</li>\n</ul><h3>Water Security</h3><ul>\n<li><strong>Scarcity:</strong> water available per person has fallen from over 5,000 cubic metres in 1951 to below 1,000, the mark of scarcity.</li>\n<li><strong>Causes:</strong> population growth; storage for only about thirty days of flow; waste in agriculture, which uses over 90 percent of water; pollution; overuse of ground water; climate change and glacier melt.</li>\n<li><strong>External side:</strong> the rivers rise in or pass through Indian-held territory; India held the Indus Waters Treaty in abeyance in April 2025, and Pakistan has declared that any diversion of its water would be an act of war.</li>\n<li><strong>Internal side:</strong> disputes among provinces over the Water Accord of 1991 and new canals and dams.</li>\n<li><strong>Policy:</strong> the National Water Policy (2018); new storage; lined canals and drip irrigation; fair prices; legal and diplomatic defence of the treaty.</li>\n</ul><h3>Food Security</h3><p>Food security exists when all people at all times have access to enough safe and nutritious food (World Food Summit, 1996); its four pillars are availability, access, utilization and stability. Pakistan grows large crops of wheat, rice and sugarcane, yet about two in five children under five are stunted, because the poor cannot afford a balanced diet. Threats are floods and heat, water stress, low yields, costly inputs, black markets, and the loss of farmland to new suburbs. Policy includes the National Food Security Policy (2018), better seed and storage, support for small farmers and social protection through the Benazir Income Support Programme.</p><h3>The Nexus</h3><p>Water, energy and food depend on one another: dams give both water and power; tube wells need energy; crops need water. A shock in one, such as the floods of 2022, spreads to all and then to the economy and public order.</p><div class=\"sumbox\"><p><strong>Summary: Economic, Energy, Water and Food Security</strong></p>\n<p>Economy: growth near 3 percent; debt near 70 percent of GDP; interest about half of federal revenue; tax ratio near 10 percent; low exports; IMF dependence. Energy: imported fuel, circular debt about Rs1.8 trillion, capacity payments; hydropower potential of about 60,000 megawatts, Thar coal, nuclear, solar; Diamer-Bhasha and Mohmand dams. Water: under 1,000 cubic metres per person; storage of about thirty days; agriculture uses over 90 percent; Indus Waters Treaty in abeyance (April 2025); Water Accord (1991); National Water Policy (2018). Food: four pillars (availability, access, utilization, stability); stunted children about two in five; National Food Security Policy (2018); BISP. Nexus of water, energy and food.</p>\n<p><strong>Remember:</strong> <em>economic security is the base; water is the most urgent of the three resource risks.</em></p></div>",
+"qs": [
+{
+"q": "Water availability per person in Pakistan has fallen below the scarcity mark of:",
+"o": [
+"100 cubic metres",
+"2,500 cubic metres",
+"5,000 cubic metres",
+"1,000 cubic metres"
+],
+"a": 3,
+"ex": "It was over 5,000 cubic metres in 1951. Agriculture uses over 90 percent of the water."
+},
+{
+"q": "The Water Apportionment Accord among the provinces was signed in:",
+"o": [
+"1991",
+"1973",
+"2010",
+"1960"
+],
+"a": 0,
+"ex": "The Indus River System Authority applies it. The Indus Waters Treaty with India dates from 1960."
+},
+{
+"q": "The first National Water Policy of Pakistan was approved in:",
+"o": [
+"2022",
+"2018",
+"2005",
+"1991"
+],
+"a": 1,
+"ex": "It calls for more storage and better use. Diamer-Bhasha and Mohmand are the main dams under construction."
+},
+{
+"q": "The four pillars of food security are availability, access, utilization and:",
+"o": [
+"Stability",
+"Subsidy",
+"Export",
+"Storage"
+],
+"a": 0,
+"ex": "The definition comes from the World Food Summit of 1996. Stunted growth affects about two in five young children in Pakistan."
+},
+{
+"q": "The Hualong One reactors K-2 and K-3 at Karachi were built with the help of:",
+"o": [
+"France",
+"China",
+"Russia",
+"South Korea"
+],
+"a": 1,
+"ex": "K-2 began operation in 2021 and K-3 in 2022. They are under IAEA safeguards."
+},
+{
+"q": "The public debt of Pakistan is near:",
+"o": [
+"20 per cent of GDP",
+"5 per cent of GDP",
+"150 per cent of GDP",
+"70 per cent of GDP"
+],
+"a": 3,
+"ex": "Interest absorbs about half of federal revenue. The tax-to-GDP ratio is near 10 per cent."
+},
+{
+"q": "The tax-to-GDP ratio of Pakistan is near:",
+"o": [
+"45 per cent",
+"2 per cent",
+"10 per cent",
+"30 per cent"
+],
+"a": 2,
+"ex": "A narrow tax base is a core economic weakness. Exports are also under 10 per cent of GDP."
+},
+{
+"q": "The hydropower potential of Pakistan is about:",
+"o": [
+"16,000 megawatts",
+"600,000 megawatts",
+"6,000 megawatts",
+"60,000 megawatts"
+],
+"a": 3,
+"ex": "Dams such as Diamer-Bhasha and Mohmand aim to tap it. Nuclear plants supply about 3,500 megawatts."
+},
+{
+"q": "At the end of June 2026 the circular debt of the power sector of Pakistan stood at about:",
+"o": [
+"Rs1.8 billion",
+"Rs1.8 trillion",
+"Rs180 million",
+"Rs18 trillion"
+],
+"a": 1,
+"ex": "Official data put it at about Rs1.84 trillion, above the Rs1.614 trillion ceiling agreed with the IMF; it had been Rs2.4 trillion a year earlier, before refinancing. Capacity payments, losses and weak recoveries feed it. It is a key problem of energy security."
+},
+{
+"q": "CASA-1000 is a regional project for:",
+"o": [
+"Gas from Turkmenistan",
+"Electricity from Central Asia",
+"Coal from Thar",
+"Oil from Iran"
+],
+"a": 1,
+"ex": "TAPI is the gas pipeline from Turkmenistan. Both depend on peace in Afghanistan."
+},
+{
+"q": "Water available per person in Pakistan in 1951 was over:",
+"o": [
+"1,000 cubic metres",
+"50,000 cubic metres",
+"500 cubic metres",
+"5,000 cubic metres"
+],
+"a": 3,
+"ex": "It has now fallen below 1,000, the scarcity mark. Population growth is the main cause."
+},
+{
+"q": "Pakistan can store about how many days of river flow?",
+"o": [
+"Thirty",
+"Ninety",
+"Three hundred",
+"Seven"
+],
+"a": 0,
+"ex": "This storage is very low by world standards. New dams aim to raise it."
+},
+{
+"q": "Agriculture uses what share of water in Pakistan?",
+"o": [
+"About 50 per cent",
+"About 25 per cent",
+"About 10 per cent",
+"Over 90 per cent"
+],
+"a": 3,
+"ex": "Waste in flood irrigation is high. Lined canals and drip irrigation are proposed remedies."
+},
+{
+"q": "Which is the standard definition of food security?",
+"o": [
+"A country grows all its own wheat",
+"Food prices never rise",
+"All people at all times have access to enough safe and nutritious food",
+"Every farmer owns land"
+],
+"a": 2,
+"ex": "It comes from the World Food Summit of 1996. Its pillars are availability, access, utilization and stability."
+},
+{
+"q": "About what share of children under five in Pakistan are stunted?",
+"o": [
+"One in twenty",
+"Two in five",
+"One in a hundred",
+"Four in five"
+],
+"a": 1,
+"ex": "The poor cannot afford a balanced diet. The Benazir Income Support Programme gives social protection."
+}
+]
 },
 {
 "name": "Human, Environmental, Climate and Health Security",
 "part": "C",
 "notes": "<h2 id=\"human-environmental-climate-and-health-security\">Human, Environmental, Climate and Health Security</h2><h3>Human Security</h3><p>The UNDP Human Development Report of 1994 listed seven components of human security: <strong>economic, food, health, environmental, personal, community and political</strong>. The idea is that a state is not secure if its people are hungry, sick, unsafe or without rights.</p><p><strong>Pakistan:</strong> it ranks in the low human development group (168th of 193 in the report of 2025). About 25 million children are out of school; literacy is near 60 percent; poverty rose after the floods and inflation of 2022 to 2023; women lag in work and education; and violence, weak justice and intolerance threaten personal and community security.</p><h3>Environmental and Climate Security</h3><ul>\n<li><strong>Hazards:</strong> floods (2010, 2022 and 2025), heatwaves, drought, glacial lake outburst floods in the north (Pakistan has over 7,000 glaciers), sea intrusion in the Indus delta, smog in Punjab and deforestation.</li>\n<li><strong>The floods of 2022:</strong> a third of the country under water, 33 million people affected, over 1,700 dead and damage and loss of about $30 billion.</li>\n<li><strong>Security effects:</strong> displacement and migration to cities, loss of crops and income, disputes over water, pressure on the state and room for militant charities.</li>\n<li><strong>Policy:</strong> the National Climate Change Policy (2012, updated 2021); the Climate Change Act (2017); the National Adaptation Plan (2023); the Living Indus initiative; the NDMA and provincial disaster authorities; and claims on the Loss and Damage Fund and other climate finance.</li>\n</ul><h3>Health Security</h3><p>Health security means protection from disease outbreaks and access to basic care.</p><ul>\n<li><strong>COVID-19</strong> (2020 to 2022) showed that a virus can shut economies and borders; Pakistan managed it through the National Command and Operation Centre, a joint civil-military body.</li>\n<li><strong>Polio:</strong> Pakistan and Afghanistan are the last two states where wild poliovirus is endemic; cases rose again in 2024.</li>\n<li><strong>Other burdens:</strong> hepatitis, tuberculosis, dengue, malnutrition, high maternal and infant death rates, unsafe water and air pollution.</li>\n<li><strong>Weaknesses:</strong> public outlay on health near one percent of GDP, few doctors and nurses in rural areas, weak disease surveillance.</li>\n<li><strong>Global side:</strong> the International Health Regulations (2005) and the WHO Pandemic Agreement (May 2025) set duties of preparation and exchange of data.</li>\n</ul><div class=\"sumbox\"><p><strong>Summary: Human, Environmental, Climate and Health Security</strong></p>\n<p>Human security (UNDP, 1994): economic, food, health, environmental, personal, community, political. Pakistan: low human development (168th of 193), about 25 million children out of school, literacy near 60 percent. Environment and climate: floods (2010, 2022, 2025), heat, glacial lake floods, over 7,000 glaciers, smog; floods of 2022 (33 million affected, about $30 billion); Climate Change Policy (2012, 2021), Act (2017), Adaptation Plan (2023), Living Indus, NDMA. Health: COVID-19 and the NCOC; polio endemic only in Pakistan and Afghanistan; health budget near one percent of GDP; International Health Regulations (2005); Pandemic Agreement (May 2025).</p>\n<p><strong>Remember:</strong> <em>the seven components of human security and the lesson of the floods of 2022.</em></p></div>",
-"qs": []
+"qs": [
+{
+"q": "Which two states are the last where wild poliovirus remains endemic?",
+"o": [
+"Pakistan and Nigeria",
+"Pakistan and Afghanistan",
+"India and Afghanistan",
+"Nigeria and Somalia"
+],
+"a": 1,
+"ex": "Cases in Pakistan rose again in 2024. Nigeria was declared free of wild polio in 2020."
+},
+{
+"q": "The body that managed the COVID-19 response of Pakistan was the:",
+"o": [
+"National Command and Operation Centre",
+"NACTA",
+"Council of Common Interests",
+"National Disaster Risk Fund"
+],
+"a": 0,
+"ex": "It was a joint civil-military body. The NDMA handled supplies."
+},
+{
+"q": "In the Human Development Report of 2025, Pakistan ranked:",
+"o": [
+"168th of 193",
+"193rd of 193",
+"18th of 193",
+"68th of 193"
+],
+"a": 0,
+"ex": "It is in the low human development group. About 25 million children are out of school."
+},
+{
+"q": "About how many children in Pakistan are out of school?",
+"o": [
+"25 million",
+"2.5 million",
+"60 million",
+"250,000"
+],
+"a": 0,
+"ex": "It is a serious gap in human security. Literacy is near 60 per cent."
+},
+{
+"q": "Pakistan has over how many glaciers?",
+"o": [
+"70,000",
+"7,000",
+"70",
+"700"
+],
+"a": 1,
+"ex": "Their melt causes glacial lake outburst floods. Climate change speeds the melt."
+},
+{
+"q": "Pakistan passed its Climate Change Act in:",
+"o": [
+"2017",
+"2012",
+"2005",
+"2023"
+],
+"a": 0,
+"ex": "The National Climate Change Policy dates from 2012 (updated 2021). The National Adaptation Plan came in 2023."
+},
+{
+"q": "The National Adaptation Plan of Pakistan was launched in:",
+"o": [
+"2017",
+"2023",
+"2008",
+"2012"
+],
+"a": 1,
+"ex": "It sets out ways to adapt to climate risks. The Living Indus initiative aims to restore the river."
+},
+{
+"q": "Which body manages disaster response at the national level in Pakistan?",
+"o": [
+"The SIFC",
+"NACTA",
+"The NCOC",
+"The NDMA"
+],
+"a": 3,
+"ex": "Provincial disaster authorities work under it. The NCOC managed COVID-19."
+},
+{
+"q": "The floods of 2022 caused damage and loss of about:",
+"o": [
+"$3 billion",
+"$1 billion",
+"$300 billion",
+"$30 billion"
+],
+"a": 3,
+"ex": "A third of the country was under water. About 33 million people were affected."
+},
+{
+"q": "Public outlay on health in Pakistan is near:",
+"o": [
+"Ten per cent of GDP",
+"One per cent of GDP",
+"Five per cent of GDP",
+"Twenty per cent of GDP"
+],
+"a": 1,
+"ex": "Few doctors serve rural areas. Disease surveillance is weak."
+},
+{
+"q": "Which pair of freedoms forms the base of human security?",
+"o": [
+"Freedom from debt and freedom from war",
+"Freedom of speech and freedom of trade",
+"Freedom of religion and freedom of movement",
+"Freedom from fear and freedom from want"
+],
+"a": 3,
+"ex": "This idea came from the UNDP report of 1994. Mahbub ul Haq inspired the report."
+},
+{
+"q": "Which of these is NOT one of the seven components of human security in the UNDP report of 1994?",
+"o": [
+"Military security",
+"Community security",
+"Food security",
+"Political security"
+],
+"a": 0,
+"ex": "The seven are economic, food, health, environmental, personal, community and political. Military security belongs to the traditional view."
+},
+{
+"q": "Pakistan has suffered major floods in recent years, among them those of:",
+"o": [
+"2010, 2022 and 2025",
+"2001, 2003 and 2005",
+"2015, 2016 and 2017",
+"1990, 1995 and 1999"
+],
+"a": 0,
+"ex": "Floods are the main climate hazard. Heat, drought and smog are others."
+}
+]
 },
 {
 "name": "Nuclear Deterrence and Strategic Stability",
 "part": "C",
 "notes": "<nav class=\"toc\"><b>In this chapter</b><ol><li><a href=\"#deterrence-theory-and-practice-with-special-reference-to-ind\">Deterrence: Theory and Practice with Special Reference to India and Pakistan</a></li><li><a href=\"#proliferation-of-nuclear-weapons-and-nuclear-postures\">Proliferation of Nuclear Weapons and Nuclear Postures</a></li><li><a href=\"#missile-defence-and-the-weaponization-of-space\">Missile Defence and the Weaponization of Space</a></li></ol></nav><h2 id=\"deterrence-theory-and-practice-with-special-reference-to-ind\">Deterrence: Theory and Practice with Special Reference to India and Pakistan</h2><h3>Concept of Deterrence</h3><p>Deterrence is a strategy that prevents an adversary from an unwanted action, such as an attack, by the threat of unacceptable costs. The CSS paper of 2026 asked about its core idea: the threat of retaliation prevents aggression. Deterrence works on the mind of the opponent: it does not stop an attack physically but persuades the opponent that an attack will cost more than it can gain.</p><p>Deterrence is old, but nuclear weapons made it the centre of strategy. In The Absolute Weapon (1946), Bernard Brodie argued that the chief purpose of military forces would henceforth be to avert wars, not to win them.</p><h3>Key Concepts of Deterrence</h3><table>\n\n<thead>\n<tr>\n<th><strong>Term</strong></th>\n<th><strong>Definition</strong></th>\n</tr>\n<tr>\n<th>Deterrence by punishment</th>\n<th>The threat of severe retaliation after an attack, such as a nuclear strike on cities (Glenn Snyder, 1961)</th>\n</tr>\n<tr>\n<th>Deterrence by denial</th>\n<th>The ability to defeat an attack or deny its gains, such as strong defences, so that aggression cannot succeed</th>\n</tr>\n<tr>\n<th>Compellence</th>\n<th>The use of threats to force an opponent to do something or to undo an action already taken; harder than deterrence (Thomas Schelling, Arms and Influence, 1966)</th>\n</tr>\n<tr>\n<th>Three Cs of deterrence</th>\n<th>Capability (the means to inflict costs), credibility (the will to use them, as the opponent sees it) and communication (clear signals to the opponent)</th>\n</tr>\n<tr>\n<th>First strike</th>\n<th>A surprise nuclear attack that aims to destroy the forces of the enemy before it can use them</th>\n</tr>\n<tr>\n<th>Second strike capability</th>\n<th>The ability to survive a first strike and still retaliate with unacceptable damage; the base of stable deterrence (submarines, mobile missiles)</th>\n</tr>\n<tr>\n<th>Mutually assured destruction (MAD)</th>\n<th>A situation in which each side can destroy the other even after a first strike, so neither will start a nuclear war</th>\n</tr>\n<tr>\n<th>Extended deterrence</th>\n<th>The threat by a great power to protect its allies, such as the US nuclear umbrella over NATO and Japan</th>\n</tr>\n<tr>\n<th>Minimum deterrence</th>\n<th>A small but survivable nuclear force able to inflict unacceptable damage</th>\n</tr>\n<tr>\n<th>Escalation ladder</th>\n<th>The steps by which a conflict can rise from crisis to all-out nuclear war; Herman Kahn, On Escalation (1965), described 44 rungs</th>\n</tr>\n<tr>\n<th>Stability-instability paradox</th>\n<th>Stability at the nuclear level makes lower-level conflict more likely, because each side believes the other will not escalate to nuclear war (Glenn Snyder, 1965)</th>\n</tr>\n<tr>\n<th>Nuclear taboo</th>\n<th>A norm against the use of nuclear weapons, unbroken since 1945 (Nina Tannenwald)</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Theories and Waves of Deterrence</h3><p>Robert Jervis (1979) described three waves of deterrence theory:</p><p>1. <strong>First wave (late 1940s):</strong> Bernard Brodie and others grasped that nuclear weapons changed the purpose of military power.</p><p>2. <strong>Second wave (1950s and 1960s):</strong> rational deterrence theory, based on game theory: Thomas Schelling (The Strategy of Conflict, 1960), Herman Kahn (On Thermonuclear War, 1960), Albert Wohlstetter (The Delicate Balance of Terror, 1959) and Glenn Snyder.</p><p>3. <strong>Third wave (1970s):</strong> empirical studies of cases showed that deterrence often fails because of misperception, domestic politics and irrational leaders (Alexander George and Richard Smoke, 1974).</p><p>A fourth wave since the 1990s studies deterrence of terrorists and rogue states, cyber deterrence and deterrence in multipolar and regional nuclear dyads such as India and Pakistan.</p><p><strong>Conditions for successful deterrence:</strong> rational actors who value survival; credible threats; survivable forces (second strike); clear communication of red lines; and a clear grasp of what the opponent values.</p><p><strong>Criticism:</strong> it assumes rationality; it can fail through accident, miscalculation, or unauthorised use; it encourages arms races; it rests on threats of mass murder; and its success is hard to prove, since we cannot know whether an attack would have taken place without it.</p><h3>Nuclear Weapons in South Asia</h3><p>India conducted its first nuclear test, which it called a peaceful nuclear explosion, at Pokhran on 18 May 1974 (Smiling Buddha). India tested again on 11 and 13 May 1998 (Pokhran II), and Pakistan responded with tests at Chagai on 28 May 1998 (now marked as Youm-e-Takbeer) and at Kharan on 30 May 1998. Both states have stayed outside the NPT.</p><p>SIPRI estimates that, as of January 2026, India had about 190 nuclear warheads and Pakistan about 170, and that India had for the first time kept a small number (about 12) deployed on missiles in peacetime. China had about 620. The world had about 12,187 warheads, of which about 9,745 were in military stockpiles.</p><h3>Nuclear Doctrines of India and Pakistan</h3><table>\n\n<thead>\n<tr>\n<th><strong>Point</strong></th>\n<th><strong>India</strong></th>\n<th><strong>Pakistan</strong></th>\n</tr>\n<tr>\n<th>Official doctrine</th>\n<th>Draft doctrine (1999); official doctrine announced in January 2003</th>\n<th>No formal published doctrine; principles stated by the National Command Authority (NCA, 2000)</th>\n</tr>\n<tr>\n<th>Size of force</th>\n<th>Credible minimum deterrence</th>\n<th>Credible minimum deterrence, later full-spectrum deterrence (stated around 2013 and 2015)</th>\n</tr>\n<tr>\n<th>First use</th>\n<th>No first use, but use in response to a chemical or biological attack</th>\n<th>No declared no-first-use; nuclear weapons deter both nuclear and large conventional attack</th>\n</tr>\n<tr>\n<th>Retaliation</th>\n<th>Massive retaliation to inflict unacceptable damage</th>\n<th>Response across the full spectrum of threats, from tactical to strategic</th>\n</tr>\n<tr>\n<th>Command and control</th>\n<th>Nuclear Command Authority with a Political Council headed by the Prime Minister</th>\n<th>National Command Authority headed by the Prime Minister; Strategic Plans Division as its secretariat; Army Rocket Force Command announced in August 2025</th>\n</tr>\n<tr>\n<th>Key systems</th>\n<th>Agni series (Agni-V with MIRV, tested in March 2024), K-4 and K-15 submarine missiles on the Arihant class</th>\n<th>Shaheen and Ghauri missiles, Ababeel (MIRV), Babur cruise missiles, Nasr short-range system (2011), Babur-3 submarine-launched missile</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>Indian conventional doctrines:</strong> the Cold Start doctrine (2004) planned quick, limited strikes by integrated battle groups below the nuclear threshold; Pakistan answered with the Nasr short-range system and full-spectrum deterrence, to close the space for limited war.</p><h3>Deterrence in Practice: India-Pakistan Crises</h3><table>\n\n<thead>\n<tr>\n<th><strong>Year</strong></th>\n<th><strong>Crisis</strong></th>\n<th><strong>Role of Deterrence</strong></th>\n</tr>\n<tr>\n<th>1986 to 1987</th>\n<th>Brasstacks exercise of the Indian army near the border</th>\n<th>Signals of a covert nuclear capability by Pakistan helped calm the crisis</th>\n</tr>\n<tr>\n<th>1990</th>\n<th>Kashmir revolt and troop movements</th>\n<th>US mediation (Gates mission); the first crisis in the shadow of covert nuclear capabilities</th>\n</tr>\n<tr>\n<th>1999</th>\n<th>Kargil conflict, two months after the Lahore Declaration (February 1999)</th>\n<th>First conflict between declared nuclear states; kept limited; ended after US pressure (Washington Declaration, 4 July 1999)</th>\n</tr>\n<tr>\n<th>2001 to 2002</th>\n<th>Attack on the Indian Parliament; Operation Parakram (Twin Peaks crisis), mobilisation of about a million troops</th>\n<th>Deterrence and US diplomacy prevented war; troops withdrew in October 2002</th>\n</tr>\n<tr>\n<th>2008</th>\n<th>Mumbai attacks (November 2008)</th>\n<th>India did not use force; diplomacy and pressure instead</th>\n</tr>\n<tr>\n<th>2016</th>\n<th>Uri attack; Indian claim of surgical strikes across the Line of Control</th>\n<th>Pakistan denied the strikes; little escalation</th>\n</tr>\n<tr>\n<th>2019</th>\n<th>Pulwama attack (14 February); Indian air strike at Balakot (26 February); Pakistani response (Operation Swift Retort, 27 February), an Indian aircraft shot down and its pilot captured and returned on 1 March</th>\n<th>First air strikes across the international border between nuclear states; quick de-escalation with outside help</th>\n</tr>\n<tr>\n<th>2025</th>\n<th>Pahalgam attack (22 April); suspension of the Indus Waters Treaty by India; Indian strikes (Operation Sindoor, 7 May); Pakistani response (Operation Bunyan-um-Marsoos, 10 May); ceasefire on 10 May after US mediation</th>\n<th>The most serious crisis between the two since 1971; a four-day conflict with missiles and drones that stopped short of nuclear use</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>The Conflict of May 2025 and Deterrence</h3><p>The CSS paper of 2026 asked how the May 2025 conflict tested deterrence.</p><p>1. <strong>Background:</strong> an attack on tourists at Pahalgam in Indian-held Kashmir on 22 April 2025 killed 26 people. India blamed Pakistan, which denied any role and offered a neutral investigation. India put the Indus Waters Treaty in abeyance and cut diplomatic ties further.</p><p>2. <strong>Indian strikes:</strong> on 7 May India launched Operation Sindoor with missile strikes on nine sites in Pakistan and Azad Kashmir, which it said were militant camps; Pakistan reported civilian deaths, and its air force engaged Indian aircraft, some of which Pakistan said it shot down.</p><p>3. <strong>Escalation:</strong> both sides used drones and missiles over the next days; on 10 May India struck Pakistani air bases.</p><p>4. <strong>Pakistani response:</strong> on 10 May Pakistan launched Operation Bunyan-um-Marsoos with missiles and drones against Indian military targets. Pakistan calls the whole conflict Marka-e-Haq.</p><p>5. <strong>Ceasefire:</strong> a ceasefire took effect the same afternoon after US mediation and contacts between the military operations directorates.</p><p><strong>Lessons for deterrence:</strong></p><ul>\n<li><strong>Nuclear deterrence held at the strategic level:</strong> neither side crossed the nuclear threshold, and outside powers moved quickly to stop escalation.</li>\n<li><strong>Stability-instability paradox:</strong> nuclear weapons did not prevent a conventional conflict; both sides believed there was space for limited strikes below the nuclear threshold.</li>\n<li><strong>Conventional deterrence matters:</strong> the Pakistani response showed that it could impose costs without nuclear use, which restored deterrence by punishment at the conventional level.</li>\n<li><strong>New technologies:</strong> drones, long-range missiles, air combat beyond visual range and information warfare compress decision time and raise the risk of miscalculation.</li>\n<li><strong>Third-party role:</strong> as in 1999, 2002 and 2019, US and other outside diplomacy was vital to end the crisis.</li>\n<li><strong>Risks:</strong> the absence of a stable dialogue, the suspension of the Indus Waters Treaty and the Indian claim of a new normal of punitive strikes make future crises more dangerous.</li>\n</ul><h3>Confidence-Building Measures (CBMs)</h3><ul>\n<li>Agreement on the Prohibition of Attack against Nuclear Installations and Facilities (signed 1988, in force 1991), with an exchange of lists of nuclear sites every 1 January.</li>\n<li>Hotline between the Directors General of Military Operations (DGMOs).</li>\n<li>Agreement on Advance Notice of Military Exercises (1991) and on the prevention of airspace violations (1991).</li>\n<li>Lahore Declaration and Memorandum of Understanding (February 1999).</li>\n<li>Agreement on Pre-Notification of Flight Testing of Ballistic Missiles (2005).</li>\n<li>Agreement on Reducing the Risk from Accidents Relating to Nuclear Weapons (2007, extended since).</li>\n<li>Ceasefire along the Line of Control (2003, renewed in February 2021).</li>\n</ul><h3>Pakistani Proposals for Strategic Stability</h3><p>Pakistan has proposed a Strategic Restraint Regime (1998) to cover nuclear restraint, conventional balance and the settlement of disputes, a bilateral moratorium on nuclear tests, and a South Asian zone free of nuclear weapons (first proposed in 1974). India has rejected most of these, with the argument that its deterrent must also address China.</p><div class=\"sumbox\"><p><strong>Summary: Deterrence</strong></p>\n<p>Definition: prevent an action by the threat of unacceptable costs (CSS 2026: threat of retaliation prevents aggression); Brodie (1946). Concepts: punishment and denial (Glenn Snyder, 1961); compellence (Schelling, 1966); capability, credibility, communication; first strike; second strike; MAD; extended; minimum; escalation ladder (Kahn, 1965, 44 rungs); stability-instability paradox (Snyder, 1965); nuclear taboo (Tannenwald). Waves (Jervis, 1979): Brodie; Schelling, Kahn, Wohlstetter; George and Smoke (1974); fourth wave. Tests: India 1974 (Smiling Buddha), 11 and 13 May 1998; Pakistan 28 May (Chagai, Youm-e-Takbeer) and 30 May 1998. SIPRI (January 2026): India 190, Pakistan 170, China 620; world 12,187. Doctrines: India NFU (2003), massive retaliation, Cold Start (2004); Pakistan NCA (2000), credible minimum to full-spectrum deterrence, no NFU, Nasr (2011), Army Rocket Force Command (August 2025). Crises: Brasstacks, 1990, Kargil 1999, Twin Peaks 2001 to 2002, Mumbai 2008, Uri 2016, Pulwama and Balakot 2019 (Swift Retort), May 2025 (Pahalgam 22 April; Sindoor 7 May; Bunyan-um-Marsoos 10 May; ceasefire 10 May; Marka-e-Haq). Lessons: strategic deterrence held; stability-instability paradox; conventional deterrence; drones and missiles; third parties. CBMs: nuclear installations (1988), DGMO hotline, missile test notice (2005), nuclear accidents (2007), LoC ceasefire (2003, 2021). Pakistan: Strategic Restraint Regime (1998), test moratorium, nuclear-free zone (1974).</p>\n<p><strong>Remember:</strong> <em>the three Cs, the stability-instability paradox and the timeline of May 2025.</em></p></div><h2 id=\"proliferation-of-nuclear-weapons-and-nuclear-postures\">Proliferation of Nuclear Weapons and Nuclear Postures</h2><h3>Weapons of Mass Destruction</h3><p>Weapons of mass destruction (WMD) are weapons able to kill large numbers of people and cause great damage indiscriminately. The term usually covers nuclear, biological and chemical weapons, often with radiological weapons (CBRN). Nuclear weapons are unique in their destructive power: a single modern warhead can destroy a city. Chemical weapons are banned by the Chemical Weapons Convention (1993) and biological weapons by the Biological Weapons Convention (1972); nuclear weapons are limited but not banned for the nuclear-weapon states recognised by the NPT.</p><h3>Spread of Nuclear Weapons</h3><table>\n\n<thead>\n<tr>\n<th><strong>State</strong></th>\n<th><strong>First Test</strong></th>\n<th><strong>Notes</strong></th>\n</tr>\n<tr>\n<th>USA</th>\n<th>16 July 1945 (Trinity)</th>\n<th>Used atomic bombs on Hiroshima and Nagasaki (August 1945)</th>\n</tr>\n<tr>\n<th>USSR / Russia</th>\n<th>29 August 1949</th>\n<th>Ended the US monopoly</th>\n</tr>\n<tr>\n<th>United Kingdom</th>\n<th>3 October 1952</th>\n<th>Close nuclear cooperation with the USA</th>\n</tr>\n<tr>\n<th>France</th>\n<th>13 February 1960</th>\n<th>Independent force de frappe</th>\n</tr>\n<tr>\n<th>China</th>\n<th>16 October 1964</th>\n<th>Last of the five NPT nuclear-weapon states</th>\n</tr>\n<tr>\n<th>Israel</th>\n<th>No declared test</th>\n<th>Undeclared arsenal since about 1967; policy of opacity (amimut)</th>\n</tr>\n<tr>\n<th>India</th>\n<th>18 May 1974; May 1998</th>\n<th>Peaceful nuclear explosion (1974); declared weapons state after Pokhran II (1998)</th>\n</tr>\n<tr>\n<th>Pakistan</th>\n<th>28 and 30 May 1998</th>\n<th>Chagai and Kharan tests in response to India</th>\n</tr>\n<tr>\n<th>North Korea</th>\n<th>9 October 2006</th>\n<th>Six tests (2006 to 2017); left the NPT (2003)</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>States that gave up nuclear weapons or programmes:</strong> South Africa built six devices and dismantled them (1989 to 1991) before it joined the NPT; Ukraine, Belarus and Kazakhstan handed over Soviet weapons to Russia under the Budapest Memorandum (1994), in return for security assurances; Libya abandoned its programme in December 2003. Iraq (Osirak, bombed by Israel in 1981; programme ended after 1991) and Syria (Al Kibar reactor, bombed in 2007) had covert programmes. Brazil, Argentina, South Korea and Taiwan once explored the option.</p><p><strong>Present arsenals (SIPRI, January 2026):</strong> the world held about 12,187 warheads, of which about 9,745 were in military stockpiles and about 4,012 were deployed. Russia (about 5,420) and the USA (about 5,200) hold most of them; China had about 620, and its arsenal grows fastest; France, the UK, India (about 190), Pakistan (about 170), Israel and North Korea hold smaller arsenals. SIPRI warns that states now rely more on nuclear weapons as instruments of national power and that the long decline of global numbers may soon reverse.</p><h3>Why States Build Nuclear Weapons</h3><p>Scott Sagan, in Why Do States Build Nuclear Weapons? Three Models in Search of a Bomb (1996 and 1997), offered three models:</p><p>1. <strong>Security model:</strong> states build bombs to counter threats from a nuclear or much stronger rival (the USSR after the USA, China after the USA and USSR, Pakistan after India).</p><p>2. <strong>Domestic politics model:</strong> scientists, the military and political leaders push for the bomb for their own interests.</p><p>3. <strong>Norms model:</strong> nuclear weapons are symbols of modernity, prestige and great power status (France, India).</p><p><strong>Is proliferation good or bad?</strong> Kenneth Waltz, in The Spread of Nuclear Weapons: More May Be Better (1981), argued that nuclear weapons make states cautious and that their gradual spread can strengthen peace through deterrence. Scott Sagan replied, in their joint book The Spread of Nuclear Weapons: A Debate (1995), that new nuclear states may lack secure second-strike forces, civilian control and safe procedures, so that accidents, preventive war and theft become more likely.</p><h3>Nuclear Weapon States: Programmes and Postures</h3><table>\n\n<thead>\n<tr>\n<th><strong>State</strong></th>\n<th><strong>Posture and Doctrine</strong></th>\n</tr>\n<tr>\n<th>USA</th>\n<th>Triad of missiles, submarines and bombers; extended deterrence to allies; first use not ruled out; large modernisation (Sentinel missile, Columbia submarine, B-21 bomber)</th>\n</tr>\n<tr>\n<th>Russia</th>\n<th>Triad; doctrine revised in November 2024 lowered the threshold of use and covers attacks by non-nuclear states backed by nuclear ones; new systems such as Avangard and Sarmat</th>\n</tr>\n<tr>\n<th>China</th>\n<th>No first use since 1964; minimum deterrence, now in transition to a larger force with hundreds of new missile silos and a sea-based leg</th>\n</tr>\n<tr>\n<th>United Kingdom</th>\n<th>Submarine-based force only (Trident); raised the cap on its stockpile in 2021</th>\n</tr>\n<tr>\n<th>France</th>\n<th>Submarine and air-launched forces; strict sufficiency; President Macron has offered a European dimension to its deterrent</th>\n</tr>\n<tr>\n<th>Israel</th>\n<th>Opacity: neither confirms nor denies; widely believed to have about 90 warheads</th>\n</tr>\n<tr>\n<th>India</th>\n<th>Credible minimum deterrence; no first use; massive retaliation; triad completed with the Arihant submarine; Agni-V with MIRV (2024)</th>\n</tr>\n<tr>\n<th>Pakistan</th>\n<th>Credible minimum deterrence and full-spectrum deterrence; no declared no-first-use; land, air and sea-based (Babur-3) systems; Ababeel MIRV</th>\n</tr>\n<tr>\n<th>North Korea</th>\n<th>Nuclear status written into its constitution (2023); a law of 2022 allows pre-emptive use; larger ICBM and tactical forces</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Nuclear Doctrines of India and Pakistan</h3><p>The doctrines and the record of crises are treated in detail in the section on deterrence above. The key points are:</p><ul>\n<li><strong>India (official doctrine, January 2003):</strong> credible minimum deterrence; no first use, but nuclear retaliation against a major biological or chemical attack; retaliation to a first strike will be massive and designed to inflict unacceptable damage; authorisation only by the civilian political leadership through the Nuclear Command Authority. Indian leaders have at times suggested that no first use may change with circumstances (2019).</li>\n<li><strong>Pakistan:</strong> no formal published doctrine; the National Command Authority (2000), with the Strategic Plans Division; credible minimum deterrence, later full-spectrum deterrence to cover the whole range of threats; no declared no-first-use, since nuclear weapons offset the conventional superiority of India; the Nasr short-range system against limited Indian strikes; development of second-strike capability at sea.</li>\n<li><strong>Comparison:</strong> India stresses no first use and massive retaliation; Pakistan stresses flexible, full-spectrum deterrence to deter conventional war as well. Both face the stability-instability paradox, short flight times and the risks of new technologies, as seen in the conflict of May 2025.</li>\n</ul><div class=\"sumbox\"><p><strong>Summary: Proliferation and Postures</strong></p>\n<p>WMD: nuclear, biological, chemical, radiological; CWC (1993), BWC (1972). Tests: USA (16 July 1945), USSR (29 August 1949), UK (3 October 1952), France (13 February 1960), China (16 October 1964), Israel (no test; opacity), India (18 May 1974; May 1998), Pakistan (28 and 30 May 1998), North Korea (9 October 2006; six tests). Rollback: South Africa (1989 to 1991), Ukraine, Belarus, Kazakhstan (Budapest Memorandum 1994), Libya (2003); Iraq (Osirak 1981), Syria (Al Kibar 2007). SIPRI (January 2026): 12,187 total, 9,745 stockpiled, 4,012 deployed; Russia about 5,420, USA about 5,200, China 620, India 190, Pakistan 170. Sagan (1996 to 1997): security, domestic politics and norms models; Waltz (1981): more may be better; Sagan and Waltz debate (1995). Postures: USA triad and extended deterrence; Russia doctrine (November 2024); China NFU and silo growth; UK Trident; France strict sufficiency; Israel opacity; India NFU and massive retaliation (2003); Pakistan full-spectrum deterrence, no NFU, Nasr, Babur-3, Ababeel; North Korea constitution (2023), pre-emptive law (2022).</p>\n<p><strong>Remember:</strong> <em>the dates of first tests, the three models of Sagan, and the India-Pakistan contrast.</em></p></div><h2 id=\"missile-defence-and-the-weaponization-of-space\">Missile Defence and the Weaponization of Space</h2><h3>Missile Defence Systems</h3><p>Ballistic missile defence (BMD) aims to detect, track and destroy missiles in flight. Interception can take place in the boost phase (just after launch), the midcourse phase (in space) or the terminal phase (as the warhead re-enters the atmosphere). A layered system combines sensors in space, radars and interceptors on land, at sea and, in plans, in space.</p><p><strong>History:</strong> the Anti-Ballistic Missile (ABM) Treaty of 1972 limited the USA and USSR to two (later one) defensive sites each, on the logic that mutual vulnerability keeps deterrence stable. The Strategic Defense Initiative of Reagan (1983) sought a space-based shield. The USA withdrew from the ABM Treaty in June 2002 to build a national missile defence against states such as North Korea and Iran.</p><p><strong>Main systems:</strong></p><ul>\n<li><strong>USA:</strong> Ground-Based Midcourse Defense (Alaska and California), Aegis ships, THAAD and Patriot. In 2025 President Trump ordered a Golden Dome for America, a layered shield with space-based interceptors; he first put its cost at $175 billion, but the Congressional Budget Office estimated in May 2026 that a full system would cost about $1.2 trillion over twenty years.</li>\n<li><strong>Israel:</strong> Iron Dome (rockets), David's Sling and the Arrow system (ballistic missiles), tested heavily in the wars of 2024 to 2026.</li>\n<li><strong>Russia:</strong> the A-135 and A-235 around Moscow; S-400 and S-500.</li>\n<li><strong>China:</strong> midcourse interceptors under development and early warning systems.</li>\n<li><strong>India:</strong> a two-tier BMD programme (Prithvi Air Defence and Advanced Air Defence) and the Russian S-400 (deal of 2018), used in the conflict of May 2025.</li>\n<li><strong>Pakistan:</strong> Chinese HQ-9 long-range air defence and other systems; its main answer to Indian BMD is offensive: MIRV warheads (Ababeel), cruise missiles (Babur, Ra'ad) and a larger number of missiles.</li>\n</ul><h3>Impact of Missile Defence on the Strategic Environment</h3><p>1. <strong>Undermines mutual vulnerability:</strong> a state protected by defences may feel free to strike first, so its rival fears for its second strike.</p><p>2. <strong>Arms races:</strong> rivals respond with more missiles, decoys, MIRVs and new systems that evade defences, such as hypersonic glide vehicles (Russian Avangard, 2019; Chinese DF-17) and nuclear-powered cruise missiles; Russia and China cite US defences, above all Golden Dome, as a reason for their buildup.</p><p>3. <strong>Crisis instability:</strong> in a crisis, a side may fear that its forces could be destroyed and then the rest intercepted, which creates pressure to use them first.</p><p>4. <strong>Cost and effectiveness:</strong> defences are expensive and can be overwhelmed by cheaper offensive missiles and decoys.</p><p>5. <strong>Extended deterrence and alliances:</strong> defences reassure allies (NATO sites in Romania and Poland; THAAD in South Korea), but anger rivals (Chinese sanctions on South Korea after THAAD in 2017).</p><p>6. <strong>South Asia:</strong> Indian BMD and the S-400 push Pakistan toward MIRVs, more missiles and sea-based forces, which adds to the arms race and to the risk of miscalculation.</p><p>7. <strong>Defenders argue</strong> that missile defence protects against rogue states, accidents and small attacks, and strengthens deterrence by denial.</p><h3>Militarization and Weaponization of Space</h3><ul>\n<li><strong>Militarization</strong> of space means the use of space for military support: satellites for communication, navigation (GPS, GLONASS, BeiDou), reconnaissance, early warning and targeting. It began with the first satellites and is now universal.</li>\n<li><strong>Weaponization</strong> means the placement of weapons in space or the use of weapons against objects in space, such as anti-satellite (ASAT) weapons, space-based interceptors, or attacks from space on targets on earth.</li>\n</ul><p><strong>Legal framework:</strong> the Outer Space Treaty (1967), the base of space law, bans weapons of mass destruction in orbit, but not conventional weapons<sup><a href=\"#fn1\" id=\"fr1\">1</a></sup>:</p><blockquote>\n<p><em>“States Parties to the Treaty undertake not to place in orbit around the earth any objects carrying nuclear weapons or any other kinds of weapons of mass destruction, install such weapons on celestial bodies, or station such weapons in outer space in any other manner.”</em></p>\n</blockquote><p>Other treaties include the Rescue Agreement (1968), the Liability Convention (1972), the Registration Convention (1975) and the Moon Agreement (1979).</p><p><strong>Anti-satellite tests and space forces:</strong></p><table>\n\n<thead>\n<tr>\n<th><strong>Year</strong></th>\n<th><strong>Event</strong></th>\n<th><strong>Significance</strong></th>\n</tr>\n<tr>\n<th>1985</th>\n<th>US air-launched ASAT test (ASM-135)</th>\n<th>Cold War ASAT rivalry with Soviet co-orbital systems</th>\n</tr>\n<tr>\n<th>11 January 2007</th>\n<th>China destroyed its own weather satellite with a missile</th>\n<th>Created over 3,000 pieces of tracked debris</th>\n</tr>\n<tr>\n<th>February 2008</th>\n<th>USA shot down its satellite USA-193 from a ship</th>\n<th>Response to the Chinese test</th>\n</tr>\n<tr>\n<th>27 March 2019</th>\n<th>India tested an ASAT missile (Mission Shakti)</th>\n<th>India became the fourth state with a direct-ascent ASAT capability</th>\n</tr>\n<tr>\n<th>December 2019</th>\n<th>USA created the Space Force</th>\n<th>Space recognised as a warfighting domain; NATO did the same (2019)</th>\n</tr>\n<tr>\n<th>15 November 2021</th>\n<th>Russia destroyed a defunct satellite (Kosmos 1408)</th>\n<th>Debris threatened the International Space Station</th>\n</tr>\n<tr>\n<th>2022</th>\n<th>US moratorium on destructive direct-ascent ASAT tests; UN General Assembly resolution that called on all states to follow</th>\n<th>More than thirty states joined the pledge</th>\n</tr>\n<tr>\n<th>April 2024</th>\n<th>Russia vetoed a Security Council resolution against nuclear weapons in orbit</th>\n<th>Reports of a Russian nuclear ASAT project</th>\n</tr>\n<tr>\n<th>2025 to 2026</th>\n<th>US Golden Dome plan with space-based interceptors</th>\n<th>A major step toward the weaponization of space</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>Other threats:</strong> jamming and spoofing of signals, cyber attacks, lasers that blind satellites, co-orbital satellites that can approach and damage others, and the military use of commercial constellations such as Starlink in Ukraine.</p><p><strong>Efforts at arms control in space:</strong> the Prevention of an Arms Race in Outer Space (PAROS) has been on the agenda of the Conference on Disarmament since 1982; Russia and China proposed a Treaty on the Prevention of the Placement of Weapons in Outer Space (PPWT, 2008 and 2014), which the USA rejects as unverifiable and silent on ground-based ASATs; Western states prefer norms of responsible behaviour.</p><p><strong>Pakistan and space:</strong> Pakistan supports PAROS and a legally binding ban on weapons in space. Its space agency, SUPARCO (1961), operates communication and remote sensing satellites, many launched with Chinese help, such as PRSS-1 (2018) and PakSat-MM1 (2024), and sent a small satellite, iCube-Qamar, to the moon on the Chinese Chang'e-6 mission (May 2024). The expanded military use of space by India and the Indian ASAT test are concerns for Pakistan.</p><div class=\"sumbox\"><p><strong>Summary: Missile Defence and Space</strong></p>\n<p>BMD: boost, midcourse, terminal phases; layered systems. History: ABM Treaty (1972); SDI (1983); US exit from ABM (June 2002). Systems: USA (GMD, Aegis, THAAD, Patriot; Golden Dome 2025: $175 billion claimed, CBO $1.2 trillion over twenty years, May 2026); Israel (Iron Dome, David's Sling, Arrow); Russia (A-135, A-235, S-400, S-500); China; India (PAD and AAD, S-400); Pakistan (HQ-9; MIRV Ababeel, Babur, Ra'ad). Impact: undermines mutual vulnerability; arms races and hypersonics (Avangard 2019, DF-17); crisis instability; cost; alliances (THAAD and China, 2017); South Asian arms race; defence of BMD. Space: militarization (support) versus weaponization (weapons); Outer Space Treaty (1967), Article IV; Rescue (1968), Liability (1972), Registration (1975), Moon (1979). ASAT: US (1985), China (11 January 2007; over 3,000 debris pieces), US (February 2008), India Mission Shakti (27 March 2019), US Space Force (December 2019), Russia Kosmos 1408 (15 November 2021), ASAT test moratorium (2022), Russian veto (April 2024), Golden Dome. Threats: jamming, cyber, lasers, co-orbital, Starlink. Arms control: PAROS (since 1982), PPWT (2008, 2014). Pakistan: supports PAROS; SUPARCO (1961); PRSS-1 (2018), PakSat-MM1 (2024), iCube-Qamar (May 2024).</p>\n<p><strong>Remember:</strong> <em>the five impacts of BMD, the difference between militarization and weaponization, and the ASAT timeline.</em></p></div><h2 id=\"sources\">Sources and notes</h2><ol class=\"fns\"><li id=\"fn1\"><em>Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space (1967), Article IV.</em> <a href=\"#fr1\" aria-label=\"Back\">↩</a></li></ol>",
-"qs": []
+"qs": [
+{
+"q": "The use of threats to force an opponent to do something or to undo an action is called:",
+"o": [
+"Compellence",
+"Appeasement",
+"Containment",
+"Deterrence"
+],
+"a": 0,
+"ex": "Thomas Schelling coined the term in Arms and Influence (1966). Compellence is harder than deterrence."
+},
+{
+"q": "Bernard Brodie argued in 1946 that the chief purpose of military forces in the nuclear age would be to:",
+"o": [
+"Avert wars",
+"Win wars quickly",
+"Occupy territory",
+"Protect trade"
+],
+"a": 0,
+"ex": "Brodie edited The Absolute Weapon (1946). He is seen as the father of nuclear strategy."
+},
+{
+"q": "Which Pakistani short-range missile system, first tested in 2011, was designed to counter limited Indian strikes?",
+"o": [
+"Ghauri",
+"Shaheen-III",
+"Babur",
+"Nasr"
+],
+"a": 3,
+"ex": "Nasr is part of full-spectrum deterrence. Shaheen-III has a range of about 2,750 km."
+},
+{
+"q": "Mutually assured destruction (MAD) means that:",
+"o": [
+"Both sides have disarmed",
+"Nuclear weapons cannot reach enemy cities",
+"Only one side has nuclear weapons",
+"Each side can destroy the other even after a first strike"
+],
+"a": 3,
+"ex": "Because neither side can win a nuclear war, neither will start one. MAD described the US-Soviet balance in the Cold War."
+},
+{
+"q": "India announced its official nuclear doctrine, with a policy of no first use, in:",
+"o": [
+"August 1999",
+"May 1998",
+"December 2010",
+"January 2003"
+],
+"a": 3,
+"ex": "The doctrine promised massive retaliation to inflict unacceptable damage. India would also respond with nuclear weapons to a major chemical or biological attack."
+},
+{
+"q": "The three Cs of deterrence are:",
+"o": [
+"Command, control and communication",
+"Cooperation, compromise and conciliation",
+"Capability, credibility and communication",
+"Coercion, compellence and containment"
+],
+"a": 2,
+"ex": "The opponent must believe that the deterrer has the means and the will, and must receive clear signals. If any one is absent, deterrence may fail."
+},
+{
+"q": "Under a confidence-building agreement, India and Pakistan exchange lists of their nuclear installations every year on:",
+"o": [
+"1 January",
+"5 February",
+"14 August",
+"28 May"
+],
+"a": 0,
+"ex": "The agreement was signed in 1988 and came into force in 1991. Neither side may attack the listed sites."
+},
+{
+"q": "The idea that stability at the nuclear level makes lower-level conflict more likely is called the:",
+"o": [
+"Stability-instability paradox",
+"Paradox of power",
+"Commitment problem",
+"Security dilemma"
+],
+"a": 0,
+"ex": "Glenn Snyder described it in 1965. Kargil (1999) and the conflict of May 2025 are often cited as examples."
+},
+{
+"q": "SIPRI estimated that, as of January 2026, Pakistan had about how many nuclear warheads?",
+"o": [
+"620",
+"90",
+"190",
+"170"
+],
+"a": 3,
+"ex": "India had about 190 and China about 620. The world total was about 12,187 warheads."
+},
+{
+"q": "Pakistan conducted its nuclear tests at Chagai on:",
+"o": [
+"11 May 1998",
+"28 May 1998",
+"6 August 1998",
+"13 May 1998"
+],
+"a": 1,
+"ex": "The day is marked in Pakistan as Youm-e-Takbeer. Pakistan conducted another test at Kharan on 30 May 1998."
+},
+{
+"q": "The ability to survive a nuclear attack and still retaliate is called:",
+"o": [
+"Counterforce",
+"First strike capability",
+"Second strike capability",
+"Launch on warning"
+],
+"a": 2,
+"ex": "Second strike capability is the base of stable deterrence. Submarines and mobile missiles make forces survivable."
+},
+{
+"q": "The Indian Cold Start doctrine (2004) planned:",
+"o": [
+"A nuclear first strike on Pakistan",
+"Quick, limited conventional strikes below the nuclear threshold",
+"A full mobilisation over several weeks",
+"Disarmament talks with Pakistan"
+],
+"a": 1,
+"ex": "Integrated battle groups were meant to strike before Pakistan could respond. It was a lesson from the slow mobilisation of 2001 and 2002."
+},
+{
+"q": "The core idea of deterrence is that:",
+"o": [
+"Alliances always cause war",
+"International law alone stops attacks",
+"The threat of retaliation prevents aggression",
+"Disarmament prevents war"
+],
+"a": 2,
+"ex": "Deterrence persuades an opponent that the costs of an attack will exceed its gains. It works on the mind of the opponent."
+},
+{
+"q": "State A refrains from an attack on State B because B has shown it can survive a first strike and retaliate. This is an example of:",
+"o": [
+"Collective security",
+"Deterrence by punishment",
+"Appeasement",
+"Compellence"
+],
+"a": 1,
+"ex": "The threat of costly retaliation after an attack deters it. A secure second strike capability makes the threat credible."
+},
+{
+"q": "Who described three waves of deterrence theory in 1979?",
+"o": [
+"Robert Jervis",
+"Lawrence Freedman",
+"Thomas Schelling",
+"Glenn Snyder"
+],
+"a": 0,
+"ex": "The waves are Brodie and the first strategists; rational deterrence theory; and empirical case studies. A fourth wave studies terrorists, rogue states and regional nuclear dyads."
+},
+{
+"q": "On Escalation (1965), which described an escalation ladder with 44 rungs, was written by:",
+"o": [
+"Herman Kahn",
+"Henry Kissinger",
+"Albert Wohlstetter",
+"Thomas Schelling"
+],
+"a": 0,
+"ex": "Kahn also wrote On Thermonuclear War (1960). The ladder runs from crisis to all-out nuclear war."
+},
+{
+"q": "The nuclear umbrella of the USA over NATO and Japan is an example of:",
+"o": [
+"Deterrence by denial",
+"Compellence",
+"Extended deterrence",
+"Minimum deterrence"
+],
+"a": 2,
+"ex": "A great power threatens to retaliate on behalf of its allies. Its credibility is often doubted."
+},
+{
+"q": "India tested an anti-satellite missile in an operation called:",
+"o": [
+"Operation Meghdoot",
+"Mission Shakti-II",
+"Operation Sindoor",
+"Mission Shakti"
+],
+"a": 3,
+"ex": "The test took place on 27 March 2019. India became the fourth state with such a capability."
+},
+{
+"q": "In April 2024 Russia vetoed a Security Council resolution on:",
+"o": [
+"Syrian chemical weapons",
+"Nuclear weapons in orbit",
+"North Korean sanctions",
+"Ukraine grain exports"
+],
+"a": 1,
+"ex": "The veto came amid reports of a Russian nuclear anti-satellite project. The Outer Space Treaty already bans WMD in orbit."
+},
+{
+"q": "The International Monitoring System of the CTBTO has about how many stations?",
+"o": [
+"About 50",
+"Over 300",
+"About 30",
+"About 3,000"
+],
+"a": 1,
+"ex": "They use seismic, hydroacoustic, infrasound and radionuclide technology. They detected all six North Korean tests."
+},
+{
+"q": "Which of these is NOT usually seen as an effect of missile defence on strategic stability?",
+"o": [
+"It encourages rivals to build more missiles",
+"It ends all arms races",
+"It can undermine second-strike capability",
+"It can create crisis instability"
+],
+"a": 1,
+"ex": "Defences often spur offensive buildups such as hypersonic weapons. Supporters stress protection against rogue states and accidents."
+},
+{
+"q": "The Partial Test Ban Treaty was signed at Moscow on:",
+"o": [
+"1 July 1968",
+"5 August 1963",
+"26 May 1972",
+"24 September 1996"
+],
+"a": 1,
+"ex": "It was signed by the USA, the UK and the USSR. It banned tests in the atmosphere, outer space and under water."
+},
+{
+"q": "The main response of Pakistan to Indian missile defence has been:",
+"o": [
+"Surrender of its arsenal",
+"Entry into the NPT",
+"A space station",
+"MIRV warheads, cruise missiles and more missiles"
+],
+"a": 3,
+"ex": "The Ababeel missile is designed to carry multiple warheads. Babur and Ra'ad cruise missiles fly low to avoid defences."
+},
+{
+"q": "Article IV of the Outer Space Treaty (1967) prohibits:",
+"o": [
+"Commercial space flights",
+"All military satellites",
+"Weapons of mass destruction in orbit or on celestial bodies",
+"All conventional weapons in space"
+],
+"a": 2,
+"ex": "It does not ban conventional weapons in space. This gap is a central issue in debates on space arms control."
+},
+{
+"q": "For the CTBT to enter into force, it must be ratified by all the states listed in:",
+"o": [
+"Article VI",
+"Protocol II",
+"Annex 2 (44 states)",
+"Annex 1 (193 states)"
+],
+"a": 2,
+"ex": "These were states with nuclear reactors in 1996. Nine of them lack ratification."
+},
+{
+"q": "Which type of nuclear test did the Partial Test Ban Treaty allow?",
+"o": [
+"Atmospheric tests",
+"Underwater tests",
+"Tests in outer space",
+"Underground tests"
+],
+"a": 3,
+"ex": "The CTBT (1996) later banned all nuclear explosions. France and China tested in the atmosphere until 1974 and 1980."
+},
+{
+"q": "The US Space Force was established in:",
+"o": [
+"December 2001",
+"October 1957",
+"December 2019",
+"April 2024"
+],
+"a": 2,
+"ex": "Space was recognised as a warfighting domain. NATO also declared space an operational domain in 2019."
+},
+{
+"q": "The illicit nuclear network of A. Q. Khan was exposed in:",
+"o": [
+"2011",
+"1990",
+"2004",
+"1998"
+],
+"a": 2,
+"ex": "It had supplied technology to Iran, Libya and North Korea. Pakistan then strengthened its export control laws."
+},
+{
+"q": "Which of these states withdrew its ratification of the CTBT in November 2023?",
+"o": [
+"China",
+"India",
+"Russia",
+"USA"
+],
+"a": 2,
+"ex": "Russia said it wanted parity with the USA, which has signed but not ratified. The CTBTO in Vienna runs the monitoring system."
+},
+{
+"q": "Which state maintains a policy of nuclear opacity, so that it neither confirms nor denies its arsenal?",
+"o": [
+"India",
+"France",
+"North Korea",
+"Israel"
+],
+"a": 3,
+"ex": "It is believed to have had weapons since about 1967. It has never joined the NPT."
+},
+{
+"q": "States outside the NPT, such as Pakistan and India, have which type of IAEA safeguards agreement?",
+"o": [
+"Item-specific (INFCIRC/66)",
+"None at all",
+"Voluntary offer",
+"Comprehensive (INFCIRC/153)"
+],
+"a": 0,
+"ex": "These cover only the designated facilities. Comprehensive safeguards apply to non-nuclear NPT parties."
+},
+{
+"q": "Libya abandoned its nuclear weapons programme in:",
+"o": [
+"June 1981",
+"March 2011",
+"May 1998",
+"December 2003"
+],
+"a": 3,
+"ex": "It followed secret talks with the USA and UK. It revealed links to the A. Q. Khan network."
+},
+{
+"q": "China conducted its first nuclear test on:",
+"o": [
+"16 October 1964",
+"18 May 1974",
+"13 February 1960",
+"9 October 2006"
+],
+"a": 0,
+"ex": "It was the last of the five nuclear-weapon states recognised by the NPT. China declared a policy of no first use at once."
+},
+{
+"q": "The Biological Weapons Convention, which bans biological weapons, was opened for signature in:",
+"o": [
+"1968",
+"1972",
+"1925",
+"1993"
+],
+"a": 1,
+"ex": "It came into force in 1975 but lacks a verification body. The Chemical Weapons Convention (1993) is verified by the OPCW."
+},
+{
+"q": "In October 2025, which leader said he had ordered his military to begin tests of nuclear weapons on an equal basis with other powers?",
+"o": [
+"Vladimir Putin",
+"Kim Jong Un",
+"Donald Trump",
+"Xi Jinping"
+],
+"a": 2,
+"ex": "US officials later said explosive tests were not planned for now. The USA has not conducted a nuclear explosive test since 1992."
+}
+]
 },
 {
 "name": "Hybrid, Grey-Zone, Information and Emerging Forms of Warfare",
 "part": "C",
 "notes": "<h2 id=\"hybrid-grey-zone-information-and-emerging-forms-of-warfare\">Hybrid, Grey-Zone, Information and Emerging Forms of Warfare</h2><h3>Key Terms</h3><ul>\n<li><strong>Hybrid warfare:</strong> the blended use of regular forces, irregular fighters, terrorism, cyber attacks, economic pressure and information operations in one campaign (Frank Hoffman, 2007).</li>\n<li><strong>Grey-zone conflict:</strong> hostile acts that stay below the threshold of open war, so that the victim finds it hard to justify a military reply.</li>\n<li><strong>Information warfare:</strong> the use of information to shape what a rival population and its leaders believe: propaganda, disinformation and psychological operations.</li>\n<li><strong>Fifth-generation warfare:</strong> a popular term, common in Pakistan, for conflict fought mainly through perception, information and non-kinetic means.</li>\n<li><strong>Lawfare:</strong> the use of law and legal forums as a weapon.</li>\n<li><strong>Proxy war:</strong> war fought through third parties.</li>\n<li><strong>Gerasimov doctrine:</strong> a label drawn from an article of the Russian General Valery Gerasimov (2013) on the larger role of non-military means in modern conflict.</li>\n</ul><h3>Tools and Examples</h3><table>\n\n<thead>\n<tr>\n<th><strong>Tool</strong></th>\n<th><strong>Example</strong></th>\n</tr>\n<tr>\n<th>Unmarked troops and proxies</th>\n<th>Russian \"little green men\" in Crimea (2014); militias backed by states in the Middle East</th>\n</tr>\n<tr>\n<th>Maritime militia and coast guards</th>\n<th>Chinese pressure on the Philippines in the South China Sea</th>\n</tr>\n<tr>\n<th>Cyber attack</th>\n<th>Attacks on the power grid of Ukraine (2015 and 2016)</th>\n</tr>\n<tr>\n<th>Disinformation</th>\n<th>Fake outlets and networks exposed by EU DisinfoLab (2020); false claims in the conflict of May 2025</th>\n</tr>\n<tr>\n<th>Economic coercion</th>\n<th>Trade bans, sanctions, pressure through financial bodies</th>\n</tr>\n<tr>\n<th>Lawfare</th>\n<th>Use of courts and treaty bodies; the Indian move to hold the Indus Waters Treaty in abeyance</th>\n</tr>\n<tr>\n<th>Sabotage of infrastructure</th>\n<th>Damage to undersea cables and pipelines in the Baltic Sea</th>\n</tr>\n<tr>\n<th>Drones and precision strikes</th>\n<th>Use of cheap drones by states and armed groups</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Why These Forms Have Spread</h3><p>Nuclear weapons make open war between major rivals too costly; technology gives cheap tools with wide reach; open societies and social media are easy targets; and attribution is hard, so the attacker can deny its role.</p><h3>Pakistan</h3><p>Pakistan sees itself as a target of hybrid war: support from outside for militants in Balochistan and Khyber Pakhtunkhwa, efforts to isolate it in bodies such as the FATF, disinformation campaigns, cyber attacks, and pressure on CPEC. Critics at home warn that the term can also be misused to silence dissent. <strong>Response:</strong> national cohesion and the redress of grievances that outsiders exploit; a credible national narrative and media literacy; cyber defence; stronger economy and diplomacy; legal expertise; and coordination of civil and military bodies in a whole-of-nation approach.</p><div class=\"sumbox\"><p><strong>Summary: Hybrid, Grey-Zone and Information Warfare</strong></p>\n<p>Terms: hybrid warfare (Hoffman, 2007), grey zone (below the threshold of war), information warfare, fifth-generation warfare, lawfare, proxy war, Gerasimov doctrine (2013). Tools: unmarked troops (Crimea, 2014), maritime militia (South China Sea), cyber attack (Ukraine grid), disinformation (EU DisinfoLab, 2020; May 2025), economic coercion, lawfare (Indus Waters Treaty), sabotage of cables, drones. Causes: nuclear deterrence, cheap technology, open societies, hard attribution. Pakistan: support for militants, FATF pressure, disinformation, cyber, CPEC; response through cohesion, narrative, cyber defence, economy, law and a whole-of-nation approach.</p>\n<p><strong>Remember:</strong> <em>hybrid war exploits internal fault lines, so the first defence is national cohesion.</em></p></div>",
-"qs": []
+"qs": [
+{
+"q": "The term hybrid warfare is most closely linked with:",
+"o": [
+"Basil Liddell Hart",
+"Alfred Mahan",
+"Frank Hoffman",
+"Carl von Clausewitz"
+],
+"a": 2,
+"ex": "He used it in 2007 for the blend of regular, irregular and other means. The Gerasimov doctrine is a label from a Russian article of 2013."
+},
+{
+"q": "Hostile acts that stay below the threshold of open war are described as:",
+"o": [
+"Grey-zone conflict",
+"Limited nuclear war",
+"Total war",
+"Collective defence"
+],
+"a": 0,
+"ex": "The victim finds it hard to justify a military reply. Maritime militia in the South China Sea are an example."
+},
+{
+"q": "The use of law and legal forums as a weapon is called:",
+"o": [
+"Welfare",
+"Legislation",
+"Lawfare",
+"Arbitration"
+],
+"a": 2,
+"ex": "It is one of the tools of hybrid conflict. Proxy war is fought through third parties."
+},
+{
+"q": "The “little green men” of 2014 were unmarked Russian troops in:",
+"o": [
+"Georgia",
+"Moldova",
+"Syria",
+"Crimea"
+],
+"a": 3,
+"ex": "They are a classic example of hybrid warfare. Russia annexed Crimea in March 2014."
+},
+{
+"q": "The concept of hybrid warfare is linked with Frank Hoffman, who wrote about it in:",
+"o": [
+"2001",
+"1991",
+"2007",
+"2014"
+],
+"a": 2,
+"ex": "It blends regular forces, irregulars, terrorism, cyber and information means. Grey-zone acts stay below the threshold of war."
+},
+{
+"q": "The label Gerasimov doctrine comes from an article by a Russian general in:",
+"o": [
+"2013",
+"2022",
+"2007",
+"1999"
+],
+"a": 0,
+"ex": "It stressed the role of non-military means. Russia used such means in Crimea in 2014."
+},
+{
+"q": "Chinese pressure on the Philippines through maritime militia is an example of:",
+"o": [
+"Humanitarian intervention",
+"Grey-zone conflict",
+"Nuclear deterrence",
+"Open conventional war"
+],
+"a": 1,
+"ex": "It stays below the threshold of war. It takes place in the South China Sea."
+},
+{
+"q": "Fake outlets and networks against Pakistan were exposed by EU DisinfoLab in:",
+"o": [
+"2025",
+"2020",
+"2016",
+"2010"
+],
+"a": 1,
+"ex": "It is an example of disinformation. False claims also spread in the conflict of May 2025."
+},
+{
+"q": "Attacks on the power grid of Ukraine in 2015 and 2016 are examples of:",
+"o": [
+"Cyber attack",
+"Lawfare",
+"Proxy war",
+"Economic coercion"
+],
+"a": 0,
+"ex": "Cyber attacks target critical infrastructure. Stuxnet (2010) is an earlier case."
+},
+{
+"q": "The term fifth-generation warfare, common in Pakistan, refers to conflict fought mainly through:",
+"o": [
+"Nuclear weapons",
+"Tanks and artillery",
+"Perception, information and non-kinetic means",
+"Naval blockades"
+],
+"a": 2,
+"ex": "Critics warn the term can be misused to silence dissent. Hybrid and information warfare are related terms."
+},
+{
+"q": "Why have hybrid and grey-zone forms of conflict spread?",
+"o": [
+"States no longer have rivals",
+"Nuclear weapons make open war too costly and attribution is hard",
+"The UN has banned cyber war",
+"Armies have grown larger"
+],
+"a": 1,
+"ex": "Cheap technology and open societies also help. The attacker can deny its role."
+},
+{
+"q": "What is often called the first defence against hybrid war?",
+"o": [
+"Ban on all media",
+"Closure of all borders",
+"A larger nuclear arsenal",
+"National cohesion"
+],
+"a": 3,
+"ex": "Hybrid war exploits internal fault lines. A credible narrative and media literacy also matter."
+},
+{
+"q": "War fought through third parties is called:",
+"o": [
+"Total war",
+"Civil war",
+"Proxy war",
+"Cold war"
+],
+"a": 2,
+"ex": "States support armed groups against rivals. Pakistan accuses India of support for militants in Balochistan."
+},
+{
+"q": "Damage to undersea cables and pipelines in the Baltic Sea is an example of:",
+"o": [
+"Lawfare",
+"Sabotage of infrastructure",
+"Peacekeeping",
+"Nuclear coercion"
+],
+"a": 1,
+"ex": "It is a hybrid tool hard to attribute. Drones and precision strikes are other tools."
+},
+{
+"q": "The Indian move to hold the Indus Waters Treaty in abeyance is often cited as an example of:",
+"o": [
+"Lawfare",
+"Maritime militia",
+"Nuclear signalling",
+"Cyber attack"
+],
+"a": 0,
+"ex": "Lawfare uses law and legal forums as a weapon. Pakistan has challenged the move in legal forums."
+}
+]
 },
 {
 "name": "Artificial Intelligence, Cyber Security and Emerging Technologies",
 "part": "C",
 "notes": "<h2 id=\"artificial-intelligence-cyber-security-and-emerging-technolo\">Artificial Intelligence, Cyber Security and Emerging Technologies in National Security</h2><h3>Military Uses of New Technology</h3><table>\n\n<thead>\n<tr>\n<th><strong>Technology</strong></th>\n<th><strong>Military Use</strong></th>\n<th><strong>Example</strong></th>\n</tr>\n<tr>\n<th>Artificial intelligence</th>\n<th>Intelligence analysis, choice of targets, logistics, command support, autonomous systems</th>\n<th>AI-assisted choice of targets reported in recent wars</th>\n</tr>\n<tr>\n<th>Drones and loitering munitions</th>\n<th>Surveillance and strike at low cost</th>\n<th>Nagorno-Karabakh (2020); Ukraine; the India-Pakistan conflict of May 2025</th>\n</tr>\n<tr>\n<th>Lethal autonomous weapons systems</th>\n<th>Weapons that select and engage targets without human control</th>\n<th>Debated at the UN; no treaty yet</th>\n</tr>\n<tr>\n<th>Hypersonic missiles</th>\n<th>Speed above Mach 5 with manoeuvre; hard to intercept</th>\n<th>Russian, Chinese and US programmes</th>\n</tr>\n<tr>\n<th>Cyber weapons</th>\n<th>Disable networks, air defences and infrastructure</th>\n<th>Stuxnet (2010)</th>\n</tr>\n<tr>\n<th>Space systems</th>\n<th>Navigation, communication, early warning; anti-satellite weapons</th>\n<th>Tests by the USA, Russia, China and India</th>\n</tr>\n<tr>\n<th>Quantum technology</th>\n<th>Breach of codes, secure communication, sensors</th>\n<th>Research race among great powers</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Risks</h3><p>1. <strong>Speed and escalation:</strong> machines act faster than human judgment; errors can start a crisis.</p><p>2. <strong>Nuclear stability:</strong> AI in early warning or command, and cyber attacks on nuclear systems, raise the risk of accidental war.</p><p>3. <strong>Lower threshold of war:</strong> drones make the use of force cheap and deniable.</p><p>4. <strong>Accountability:</strong> who is responsible when an autonomous weapon kills wrongly?</p><p>5. <strong>Spread to armed groups:</strong> cheap drones and AI tools reach terrorists.</p><p>6. <strong>A new arms race</strong> in which poorer states fall behind.</p><h3>Efforts at Control</h3><p>Talks on lethal autonomous weapons have run since 2014 under the Convention on Certain Conventional Weapons; the General Assembly has passed resolutions on the subject since 2023; summits on Responsible AI in the Military Domain met at The Hague (2023) and Seoul (2024); and the UN Secretary-General has called for a treaty by 2026. The major military powers resist binding limits.</p><h3>Pakistan</h3><p><strong>Developments:</strong> use of drones and electronic warfare in May 2025; the National Cyber Security Policy (2021) and PKCERT; the National AI Policy (2025); centres for AI and high-performance computers in universities and the armed forces; cooperation with China and Turkey. <strong>Position:</strong> Pakistan was the first state to call for a ban on lethal autonomous weapons (2013) and supports a legal instrument. <strong>Needs:</strong> protection of critical infrastructure and nuclear command systems, skilled manpower, data protection law, local industry and rules for safe use.</p><div class=\"sumbox\"><p><strong>Summary: AI, Cyber and Emerging Technologies in Security</strong></p>\n<p>Technologies: AI, drones (Nagorno-Karabakh 2020, Ukraine, May 2025), lethal autonomous weapons, hypersonic missiles, cyber weapons (Stuxnet, 2010), space and anti-satellite systems, quantum. Risks: speed and escalation, nuclear stability, lower threshold of war, accountability, spread to armed groups, arms race. Control: talks under the Convention on Certain Conventional Weapons since 2014; General Assembly resolutions since 2023; REAIM summits (The Hague 2023, Seoul 2024); no treaty. Pakistan: drones in May 2025, Cyber Security Policy (2021), PKCERT, AI Policy (2025); first to call for a ban on autonomous weapons (2013).</p>\n<p><strong>Remember:</strong> <em>the central demand is meaningful human control over the use of force.</em></p></div>",
-"qs": []
+"qs": [
+{
+"q": "The Stuxnet worm, an early example of cyber war, targeted:",
+"o": [
+"Chinese satellites",
+"US power grids",
+"Iranian nuclear centrifuges",
+"Russian banks"
+],
+"a": 2,
+"ex": "Stuxnet damaged centrifuges at Natanz around 2010. It showed that code can cause physical damage."
+},
+{
+"q": "Weapons that select and engage targets without human control are known as:",
+"o": [
+"Directed energy weapons",
+"Lethal autonomous weapons systems",
+"Loitering munitions only",
+"Hypersonic glide vehicles"
+],
+"a": 1,
+"ex": "Talks on them have run since 2014 under the Convention on Certain Conventional Weapons. Pakistan called for a ban in 2013."
+},
+{
+"q": "Hypersonic missiles travel at speeds above:",
+"o": [
+"Mach 5",
+"Mach 1",
+"Mach 2",
+"Mach 20 only"
+],
+"a": 0,
+"ex": "They also manoeuvre, which makes them hard to intercept. Russia, China and the USA have such programmes."
+},
+{
+"q": "The war of 2020 in which drones proved decisive was fought over:",
+"o": [
+"Idlib",
+"Nagorno-Karabakh",
+"Tigray",
+"Crimea"
+],
+"a": 1,
+"ex": "Azerbaijan used Turkish and Israeli drones against Armenia. Drones were also central in the conflict of May 2025."
+},
+{
+"q": "Pakistan was the first state to call for a ban on lethal autonomous weapons, in:",
+"o": [
+"2023",
+"2013",
+"2001",
+"2019"
+],
+"a": 1,
+"ex": "It supports a legal instrument. Talks have run under the CCW since 2014."
+},
+{
+"q": "Talks on lethal autonomous weapons have run since 2014 under the:",
+"o": [
+"Nuclear Non-Proliferation Treaty",
+"Outer Space Treaty",
+"Chemical Weapons Convention",
+"Convention on Certain Conventional Weapons"
+],
+"a": 3,
+"ex": "No treaty has yet been agreed. The General Assembly has passed resolutions since 2023."
+},
+{
+"q": "Summits on Responsible AI in the Military Domain were held at The Hague (2023) and:",
+"o": [
+"Seoul (2024)",
+"Beijing (2024)",
+"New York (2025)",
+"Geneva (2024)"
+],
+"a": 0,
+"ex": "They are known as REAIM summits. The major powers resist binding limits."
+},
+{
+"q": "The National Cyber Security Policy of Pakistan was issued in:",
+"o": [
+"2015",
+"2021",
+"2025",
+"2010"
+],
+"a": 1,
+"ex": "PKCERT is the national computer emergency response team. Critical infrastructure needs protection."
+},
+{
+"q": "Pakistan approved its National AI Policy in:",
+"o": [
+"2025",
+"2015",
+"2021",
+"2018"
+],
+"a": 0,
+"ex": "It aims at skills, research and safe use. Centres for AI exist in universities and the armed forces."
+},
+{
+"q": "The central demand in the debate on autonomous weapons is:",
+"o": [
+"Cheaper drones",
+"Faster weapons",
+"Secret research",
+"Meaningful human control over the use of force"
+],
+"a": 3,
+"ex": "Accountability is hard when machines kill wrongly. Speed and escalation are other risks."
+},
+{
+"q": "Which risk of AI in nuclear systems is most often stressed?",
+"o": [
+"Accidental war through errors in early warning or command",
+"Fewer missiles",
+"Lower cost of reactors",
+"Better arms control"
+],
+"a": 0,
+"ex": "Cyber attacks on nuclear systems add to the risk. AI acts faster than human judgment."
+},
+{
+"q": "Quantum technology is relevant to national security mainly because it can:",
+"o": [
+"Replace all soldiers",
+"Break codes and secure communication",
+"End climate change",
+"Build dams"
+],
+"a": 1,
+"ex": "Great powers race in quantum research. It also improves sensors."
+},
+{
+"q": "Cheap drones lower the threshold of war because:",
+"o": [
+"They cannot be seen",
+"They make force cheap and deniable",
+"They are banned by the UN",
+"They carry nuclear weapons"
+],
+"a": 1,
+"ex": "Armed groups also gain access to them. Drones were used widely in May 2025."
+},
+{
+"q": "The UN Secretary-General has called for a treaty on lethal autonomous weapons by:",
+"o": [
+"2035",
+"2024",
+"2030",
+"2026"
+],
+"a": 3,
+"ex": "No such treaty exists yet. Pakistan backs a binding instrument."
+},
+{
+"q": "Wide reports name which states as the authors of the Stuxnet worm against Iranian centrifuges?",
+"o": [
+"China",
+"The USA and Israel",
+"Russia",
+"North Korea"
+],
+"a": 1,
+"ex": "It is an early example of cyber war (2010). Cyber weapons can disable infrastructure."
+}
+]
 },
 {
 "name": "Future and Non-Traditional Security Challenges",
 "part": "C",
-"notes": "<h2 id=\"future-and-non-traditional-security-challenges\">Future and Non-Traditional Security Challenges</h2><h3>What Non-Traditional Security Means</h3><p>Non-traditional security threats are challenges to the survival and welfare of peoples and states that arise mainly from non-military sources. They cross borders, cannot be solved by force, and need cooperation.</p><h3>Challenges for Pakistan</h3><table>\n\n<thead>\n<tr>\n<th><strong>Challenge</strong></th>\n<th><strong>Why It Matters</strong></th>\n</tr>\n<tr>\n<th>Population growth</th>\n<th>241.5 million in 2023 and a growth rate of 2.55 percent; pressure on jobs, schools, water and cities</th>\n</tr>\n<tr>\n<th>Youth bulge</th>\n<th>About two thirds under thirty; a dividend if educated and employed, a risk if not</th>\n</tr>\n<tr>\n<th>Climate change</th>\n<th>Floods, heat and water stress; internal displacement</th>\n</tr>\n<tr>\n<th>Water scarcity</th>\n<th>Below the scarcity line; disputes inside the country and with India</th>\n</tr>\n<tr>\n<th>Rapid urban growth</th>\n<th>Slums, crime and weak services in Karachi, Lahore and other cities</th>\n</tr>\n<tr>\n<th>Pandemics</th>\n<th>Weak health system; lessons of COVID-19</th>\n</tr>\n<tr>\n<th>Cyber and information threats</th>\n<th>Attacks on banks, grids and public opinion</th>\n</tr>\n<tr>\n<th>Narcotics and transnational crime</th>\n<th>Routes from Afghanistan; illegal trade in people, arms and goods</th>\n</tr>\n<tr>\n<th>Migration and refugees</th>\n<th>Afghan refugees; brain drain of skilled youth; risky illegal migration to Europe</th>\n</tr>\n<tr>\n<th>Economic fragility</th>\n<th>Debt and dependence that limit sovereignty</th>\n</tr>\n<tr>\n<th>Polarization and misinformation</th>\n<th>Loss of trust in institutions</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Challenges for the International Community</h3><p>1. <strong>Climate breakdown</strong> and loss of biodiversity.</p><p>2. <strong>Pandemics</strong> and resistance to antibiotics.</p><p>3. <strong>Unregulated AI</strong> and the risk of autonomous weapons.</p><p>4. <strong>Cyber crime</strong> and attacks on infrastructure.</p><p>5. <strong>Mass migration</strong> driven by war, poverty and climate; over 120 million people are forcibly displaced.</p><p>6. <strong>Food and water crises.</strong></p><p>7. <strong>Terrorism and organized crime</strong> across borders.</p><p>8. <strong>Inequality and debt</strong> in the developing world.</p><p>9. <strong>Nuclear risk</strong> as arms control treaties expire (New START ended in February 2026).</p><p>10. <strong>Weak global institutions</strong> at the very time when cooperation is most needed.</p><h3>The Way Forward</h3><ul>\n<li><strong>At home:</strong> invest in people (education, health, family planning, skills); build climate resilience and water storage; strengthen local government and disaster bodies; protect cyber space; and widen the idea of security in budgets as well as in words.</li>\n<li><strong>Abroad:</strong> work through the UN, the SCO and regional bodies on climate, health, crime and technology; seek climate finance and debt relief; share early warning and data with neighbours.</li>\n</ul><div class=\"sumbox\"><p><strong>Summary: Future and Non-Traditional Security Challenges</strong></p>\n<p>Non-traditional threats: non-military, cross-border, need cooperation. Pakistan: population (241.5 million; growth 2.55 percent), youth bulge, climate, water scarcity, urban growth, pandemics, cyber, narcotics and crime, migration and brain drain, economic fragility, polarization. World: climate, pandemics, AI, cyber crime, displacement (over 120 million), food and water, terrorism, inequality and debt, nuclear risk (New START ended February 2026), weak institutions. Way forward: invest in people, resilience, local government and cyber defence; cooperation through the UN and regional bodies; climate finance and debt relief.</p>\n<p><strong>Remember:</strong> <em>non-traditional threats cannot be solved by force or by one state alone.</em></p></div><h2 id=\"likely-exam-questions-international-affairs\">Likely Exam Questions: International Affairs</h2><h3>Part A</h3><ul>\n<li>Trace the evolution of the global order from bipolarity to multipolarity. Is the present order multipolar?</li>\n<li>Discuss the geopolitics of maritime chokepoints with reference to the Hormuz crisis of 2026.</li>\n<li>Do sanctions work? Discuss with examples.</li>\n<li>Examine the challenges that climate change and artificial intelligence pose to global governance.</li>\n<li>What are the main challenges to the multilateral order, and how can it be reformed?</li>\n</ul><h3>Part B</h3><ul>\n<li>Discuss the geostrategic and geoeconomic significance of Pakistan.</li>\n<li>Analyse the determinants and the evolution of the foreign policy of Pakistan.</li>\n<li>Evaluate relations of Pakistan with the USA and China. Can it balance the two?</li>\n<li>Assess the relations of Pakistan with Afghanistan since August 2021.</li>\n<li>Discuss the role of Pakistan in the UN and the OIC.</li>\n<li>How can economic and maritime diplomacy serve the national interest of Pakistan?</li>\n</ul><h3>Part C</h3><ul>\n<li>Define national security and discuss its dimensions with reference to the National Security Policy of Pakistan.</li>\n<li>Critically evaluate the National Action Plan.</li>\n<li>What is Paigham-e-Pakistan? Assess its role in countering violent extremism.</li>\n<li>Discuss nuclear deterrence and strategic stability in South Asia after May 2025.</li>\n<li>What is hybrid warfare? How should Pakistan respond to it?</li>\n<li>Examine the non-traditional security challenges of Pakistan.</li>\n</ul><h3>Outline: A Critical Evaluation of the National Action Plan</h3><ul>\n<li><strong>Introduction:</strong> the Army Public School attack and the national consensus of December 2014.</li>\n<li><strong>Content:</strong> the twenty points in groups; the revision of 2021.</li>\n<li><strong>Successes:</strong> military courts, Zarb-e-Azb and later operations, Karachi, the FATA merger, action on terror finance and the FATF.</li>\n<li><strong>Failures:</strong> madrassa and justice reform, proscribed groups, NACTA, Balochistan, hate speech.</li>\n<li><strong>Causes of failure:</strong> weak civilian capacity, divided politics, few funds, confusion between federal and provincial roles.</li>\n<li><strong>Present context:</strong> the return of militancy since 2021 and Azm-e-Istehkam.</li>\n<li><strong>Way forward:</strong> an empowered NACTA, police and court reform, development of the merged districts, a counter-narrative built on Paigham-e-Pakistan, and regional diplomacy on Afghanistan.</li>\n<li><strong>Conclusion:</strong> the plan was sound, but only its hard half was carried out.</li>\n</ul><div class=\"sumbox\"><p><strong>Summary: Exam Focus</strong></p>\n<p>Part A: global order, great power competition, chokepoints, sanctions, climate and AI, multilateral order. Part B: significance, determinants, relations with the USA, China, Afghanistan and the Muslim world, organizations, economic and maritime diplomacy. Part C: national security and the policy of 2022, armed forces and Article 245, internal security, NAP, NACTA, Paigham-e-Pakistan, resource and human security, deterrence, hybrid warfare, new technology, non-traditional threats.</p>\n<p><strong>Remember:</strong> <em>link every answer to the interests of Pakistan and support it with one current fact.</em></p></div>",
-"qs": []
+"notes": "<h2 id=\"future-and-non-traditional-security-challenges\">Future and Non-Traditional Security Challenges</h2><h3>What Non-Traditional Security Means</h3><p>Non-traditional security threats are challenges to the survival and welfare of peoples and states that arise mainly from non-military sources. They cross borders, cannot be solved by force, and need cooperation.</p><h3>Challenges for Pakistan</h3><table>\n\n<thead>\n<tr>\n<th><strong>Challenge</strong></th>\n<th><strong>Why It Matters</strong></th>\n</tr>\n<tr>\n<th>Population growth</th>\n<th>241.5 million in 2023 and a growth rate of 2.55 percent; pressure on jobs, schools, water and cities</th>\n</tr>\n<tr>\n<th>Youth bulge</th>\n<th>About two thirds under thirty; a dividend if educated and employed, a risk if not</th>\n</tr>\n<tr>\n<th>Climate change</th>\n<th>Floods, heat and water stress; internal displacement</th>\n</tr>\n<tr>\n<th>Water scarcity</th>\n<th>Below the scarcity line; disputes inside the country and with India</th>\n</tr>\n<tr>\n<th>Rapid urban growth</th>\n<th>Slums, crime and weak services in Karachi, Lahore and other cities</th>\n</tr>\n<tr>\n<th>Pandemics</th>\n<th>Weak health system; lessons of COVID-19</th>\n</tr>\n<tr>\n<th>Cyber and information threats</th>\n<th>Attacks on banks, grids and public opinion</th>\n</tr>\n<tr>\n<th>Narcotics and transnational crime</th>\n<th>Routes from Afghanistan; illegal trade in people, arms and goods</th>\n</tr>\n<tr>\n<th>Migration and refugees</th>\n<th>Afghan refugees; brain drain of skilled youth; risky illegal migration to Europe</th>\n</tr>\n<tr>\n<th>Economic fragility</th>\n<th>Debt and dependence that limit sovereignty</th>\n</tr>\n<tr>\n<th>Polarization and misinformation</th>\n<th>Loss of trust in institutions</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Challenges for the International Community</h3><p>1. <strong>Climate breakdown</strong> and loss of biodiversity.</p><p>2. <strong>Pandemics</strong> and resistance to antibiotics.</p><p>3. <strong>Unregulated AI</strong> and the risk of autonomous weapons.</p><p>4. <strong>Cyber crime</strong> and attacks on infrastructure.</p><p>5. <strong>Mass migration</strong> driven by war, poverty and climate; about 118 million people are forcibly displaced (UNHCR, end of 2025).</p><p>6. <strong>Food and water crises.</strong></p><p>7. <strong>Terrorism and organized crime</strong> across borders.</p><p>8. <strong>Inequality and debt</strong> in the developing world.</p><p>9. <strong>Nuclear risk</strong> as arms control treaties expire (New START ended in February 2026).</p><p>10. <strong>Weak global institutions</strong> at the very time when cooperation is most needed.</p><h3>The Way Forward</h3><ul>\n<li><strong>At home:</strong> invest in people (education, health, family planning, skills); build climate resilience and water storage; strengthen local government and disaster bodies; protect cyber space; and widen the idea of security in budgets as well as in words.</li>\n<li><strong>Abroad:</strong> work through the UN, the SCO and regional bodies on climate, health, crime and technology; seek climate finance and debt relief; share early warning and data with neighbours.</li>\n</ul><div class=\"sumbox\"><p><strong>Summary: Future and Non-Traditional Security Challenges</strong></p>\n<p>Non-traditional threats: non-military, cross-border, need cooperation. Pakistan: population (241.5 million; growth 2.55 percent), youth bulge, climate, water scarcity, urban growth, pandemics, cyber, narcotics and crime, migration and brain drain, economic fragility, polarization. World: climate, pandemics, AI, cyber crime, displacement (about 118 million), food and water, terrorism, inequality and debt, nuclear risk (New START ended February 2026), weak institutions. Way forward: invest in people, resilience, local government and cyber defence; cooperation through the UN and regional bodies; climate finance and debt relief.</p>\n<p><strong>Remember:</strong> <em>non-traditional threats cannot be solved by force or by one state alone.</em></p></div><h2 id=\"likely-exam-questions-international-affairs\">Likely Exam Questions: International Affairs</h2><h3>Part A</h3><ul>\n<li>Trace the evolution of the global order from bipolarity to multipolarity. Is the present order multipolar?</li>\n<li>Discuss the geopolitics of maritime chokepoints with reference to the Hormuz crisis of 2026.</li>\n<li>Do sanctions work? Discuss with examples.</li>\n<li>Examine the challenges that climate change and artificial intelligence pose to global governance.</li>\n<li>What are the main challenges to the multilateral order, and how can it be reformed?</li>\n</ul><h3>Part B</h3><ul>\n<li>Discuss the geostrategic and geoeconomic significance of Pakistan.</li>\n<li>Analyse the determinants and the evolution of the foreign policy of Pakistan.</li>\n<li>Evaluate relations of Pakistan with the USA and China. Can it balance the two?</li>\n<li>Assess the relations of Pakistan with Afghanistan since August 2021.</li>\n<li>Discuss the role of Pakistan in the UN and the OIC.</li>\n<li>How can economic and maritime diplomacy serve the national interest of Pakistan?</li>\n</ul><h3>Part C</h3><ul>\n<li>Define national security and discuss its dimensions with reference to the National Security Policy of Pakistan.</li>\n<li>Critically evaluate the National Action Plan.</li>\n<li>What is Paigham-e-Pakistan? Assess its role in countering violent extremism.</li>\n<li>Discuss nuclear deterrence and strategic stability in South Asia after May 2025.</li>\n<li>What is hybrid warfare? How should Pakistan respond to it?</li>\n<li>Examine the non-traditional security challenges of Pakistan.</li>\n</ul><h3>Outline: A Critical Evaluation of the National Action Plan</h3><ul>\n<li><strong>Introduction:</strong> the Army Public School attack and the national consensus of December 2014.</li>\n<li><strong>Content:</strong> the twenty points in groups; the revision of 2021.</li>\n<li><strong>Successes:</strong> military courts, Zarb-e-Azb and later operations, Karachi, the FATA merger, action on terror finance and the FATF.</li>\n<li><strong>Failures:</strong> madrassa and justice reform, proscribed groups, NACTA, Balochistan, hate speech.</li>\n<li><strong>Causes of failure:</strong> weak civilian capacity, divided politics, few funds, confusion between federal and provincial roles.</li>\n<li><strong>Present context:</strong> the return of militancy since 2021 and Azm-e-Istehkam.</li>\n<li><strong>Way forward:</strong> an empowered NACTA, police and court reform, development of the merged districts, a counter-narrative built on Paigham-e-Pakistan, and regional diplomacy on Afghanistan.</li>\n<li><strong>Conclusion:</strong> the plan was sound, but only its hard half was carried out.</li>\n</ul><div class=\"sumbox\"><p><strong>Summary: Exam Focus</strong></p>\n<p>Part A: global order, great power competition, chokepoints, sanctions, climate and AI, multilateral order. Part B: significance, determinants, relations with the USA, China, Afghanistan and the Muslim world, organizations, economic and maritime diplomacy. Part C: national security and the policy of 2022, armed forces and Article 245, internal security, NAP, NACTA, Paigham-e-Pakistan, resource and human security, deterrence, hybrid warfare, new technology, non-traditional threats.</p>\n<p><strong>Remember:</strong> <em>link every answer to the interests of Pakistan and support it with one current fact.</em></p></div>",
+"qs": [
+{
+"q": "The New START treaty between the USA and Russia expired in:",
+"o": [
+"February 2021",
+"February 2026",
+"August 2019",
+"December 2030"
+],
+"a": 1,
+"ex": "It was the last treaty that limited their strategic arsenals. The INF Treaty ended in August 2019."
+},
+{
+"q": "Which of these is a non-traditional security threat?",
+"o": [
+"Climate change",
+"A naval blockade by a rival state",
+"An armoured invasion",
+"A border skirmish"
+],
+"a": 0,
+"ex": "Such threats arise mainly from non-military sources. They cross borders and need cooperation."
+},
+{
+"q": "The population of Pakistan in the census of 2023 was about:",
+"o": [
+"241.5 million",
+"207.7 million",
+"300 million",
+"180 million"
+],
+"a": 0,
+"ex": "The growth rate was 2.55 percent. The census of 2017 recorded 207.7 million."
+},
+{
+"q": "UNHCR counted about how many forcibly displaced people in the world at the end of 2025?",
+"o": [
+"118 million",
+"500 million",
+"12 million",
+"50 million"
+],
+"a": 0,
+"ex": "Its Global Trends report (June 2026) gave 117.8 million, down from 123.2 million at the end of 2024 as many returned home. War, persecution and disasters are the causes. UNHCR publishes the figures each year."
+},
+{
+"q": "Non-traditional security threats are best described as:",
+"o": [
+"Non-military, cross-border threats that need cooperation",
+"Military threats from neighbours",
+"Threats only to the armed forces",
+"Threats that can be solved by force"
+],
+"a": 0,
+"ex": "Climate, pandemics and crime are examples. No state can solve them alone."
+},
+{
+"q": "The population growth rate of Pakistan in the census of 2023 was:",
+"o": [
+"2.55 per cent",
+"1.0 per cent",
+"0.5 per cent",
+"4.5 per cent"
+],
+"a": 0,
+"ex": "It puts pressure on jobs, schools, water and cities. The population was about 241.5 million."
+},
+{
+"q": "About what share of the population of Pakistan is under thirty?",
+"o": [
+"One tenth",
+"One third",
+"Nine tenths",
+"Two thirds"
+],
+"a": 3,
+"ex": "This youth bulge is a dividend or a risk. Education and jobs decide which."
+},
+{
+"q": "Which of these is NOT listed as a non-traditional challenge for Pakistan?",
+"o": [
+"Population growth",
+"Brain drain of skilled youth",
+"Narcotics and transnational crime",
+"A naval blockade by a great power"
+],
+"a": 3,
+"ex": "A blockade is a traditional military threat. Migration and refugees are also listed."
+},
+{
+"q": "Resistance to antibiotics is listed as part of which global challenge?",
+"o": [
+"Pandemics and health",
+"Cyber crime",
+"Nuclear risk",
+"Debt"
+],
+"a": 0,
+"ex": "It makes common infections harder to treat. COVID-19 showed the cost of weak health systems."
+},
+{
+"q": "Which of these is a global non-traditional security challenge?",
+"o": [
+"Too many arms control treaties",
+"A surplus of water",
+"The end of all wars",
+"Weak global institutions when cooperation is most needed"
+],
+"a": 3,
+"ex": "Nuclear risk grows as treaties expire. New START ended in February 2026."
+},
+{
+"q": "The way forward at home for non-traditional security includes:",
+"o": [
+"Closure of universities",
+"A ban on social media",
+"An end to local government",
+"Investment in education, health and family planning"
+],
+"a": 3,
+"ex": "Climate resilience and water storage are also needed. Local government and disaster bodies should be strengthened."
+},
+{
+"q": "Abroad, Pakistan is advised to address non-traditional threats through:",
+"o": [
+"Withdrawal from the UN",
+"Unilateral military action",
+"Arms races",
+"The UN, the SCO and regional bodies"
+],
+"a": 3,
+"ex": "Climate finance and debt relief are goals. Early warning data can be shared with neighbours."
+},
+{
+"q": "Afghan refugees and risky illegal migration to Europe fall under which challenge?",
+"o": [
+"Water scarcity",
+"Migration and refugees",
+"Cyber threats",
+"Pandemics"
+],
+"a": 1,
+"ex": "Brain drain of skilled youth is part of the same challenge. Pakistan has returned many undocumented foreigners since 2023."
+},
+{
+"q": "Polarization and misinformation threaten security mainly through:",
+"o": [
+"Higher exports",
+"Lower inflation",
+"Better cyber defence",
+"Loss of trust in institutions"
+],
+"a": 3,
+"ex": "They weaken national cohesion. Media literacy is part of the response."
+},
+{
+"q": "Rapid urban growth threatens security through:",
+"o": [
+"More forests",
+"Lower population",
+"Slums, crime and weak services",
+"Fewer floods"
+],
+"a": 2,
+"ex": "Karachi and Lahore show the strain. Urban planning is part of resilience."
+}
+]
 }
 ]
 }

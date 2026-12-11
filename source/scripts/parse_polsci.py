@@ -47,8 +47,9 @@ NOTE_FIX = {}     # exact substring in a topic's notes HTML -> replacement
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 # ---------------- MCQs ----------------
+MCQ_FILE = 'mcqs.docx'   # a subject's parser may point this at a second MCQ file
 def mcqs():
-    d = docx.Document(os.path.join(INP, 'mcqs.docx'))
+    d = docx.Document(os.path.join(INP, MCQ_FILE))
     out = {i: [] for i in range(len(TOPICS))}
     ti, part, pend, cur, ans = None, None, {}, None, None
     for p in d.paragraphs:
