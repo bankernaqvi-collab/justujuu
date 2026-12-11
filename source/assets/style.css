@@ -655,5 +655,6 @@ body.standalone .fbfloat{bottom:12px}
 .t-law{background:#8c2f46}.t-sc{background:#4a5578}.t-hat{background:#a3461f}.t-app{background:#c0394f}.t-all{background:var(--deep)}
 .t-ajk{background:#17683f;box-shadow:0 0 0 3px var(--amber) inset}
 .t-kp{background:#1f4e79;box-shadow:0 0 0 3px var(--amber) inset}
+.t-sp{background:#6b2f6b;box-shadow:0 0 0 3px var(--amber) inset}
 .cssband{background:linear-gradient(135deg,var(--deep),var(--teal2))}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .board{color:#141a3e}}

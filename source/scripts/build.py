@@ -1233,6 +1233,9 @@ UPCOMING = [
  {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
   'phases': [('2026-12-24', 'Result of the 15 November LAT expected on 24 December 2026'), ('2027-03-31', 'Next LAT: 2027 dates to be announced by ETC on etc.hec.gov.pk')],
   'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
+ {'org': 'SPSC', 'title': 'SPSC Advertisement 09/2026: 62 posts', 'sub': 'Law Officers, Planning Officers, Assistants, Clinical Psychologists and more · preparation coming soon', 'new': True,
+  'phases': [('2026-12-28', 'Last date to apply: 28 December 2026, 5:00 pm (online on spsc.gov.pk)'), ('2027-06-30', 'SPSC tests: schedule on spsc.gov.pk; preparation on Justujuu coming soon')],
+  'links': [('spsc-jobs-advt-09-2026.html', 'All posts and how to apply')]},
  {'org': 'KPPSC', 'title': 'KPPSC Advertisement 10/2026: 176 posts', 'sub': 'Sub Accountant, Forest and Wildlife Officers, Veterinary Officers, Assistant District Attorney and more · preparation coming soon', 'new': True,
   'phases': [('2026-12-17', 'Last date to apply: 17 December 2026, 5:00 pm (online on kppsc.gov.pk)'), ('2027-06-30', 'KPPSC tests: call letters on kppsc.gov.pk; preparation on Justujuu coming soon')],
   'links': [('kppsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
@@ -1324,6 +1327,7 @@ home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="ki
 <a class="tile t-law" href="law-gat.html"><b>LAW-GAT and LAT</b><span>Law tests by HEC: notes, MCQs and mocks</span></a>
 <a class="tile t-sc" href="supreme-court.html"><b>Supreme Court jobs</b><span>Notes and a mock test for every post</span></a>
 <a class="tile t-hat" href="hat.html"><b>HEC HAT</b><span>Verbal, analytical and quantitative reasoning</span></a>
+<a class="tile t-sp" href="spsc-jobs-advt-09-2026.html"><b>🆕 SPSC jobs, Advt 09/2026</b><span>62 posts · apply by 28 December · preparation soon</span></a>
 <a class="tile t-kp" href="kppsc-jobs-advt-10-2026.html"><b>🆕 KPPSC jobs, Advt 10/2026</b><span>176 posts · apply by 17 December · preparation soon</span></a>
 <a class="tile t-ajk" href="ajk-education-jobs-2026.html"><b>🆕 AJK Education jobs (NTS)</b><span>92 posts · apply by 25 December · preparation soon</span></a>
 <a class="tile t-app" href="app.html"><b>📲 Get the Justujuu app</b><span>Install on your phone · practise offline</span></a>
@@ -1530,7 +1534,7 @@ ex = [
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
     f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css-written.html">CSS 2027 written exam: 7-week plan</a><a class="btn" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
-exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><div class="soonbox"><b><span class="newtag">New</span> KPPSC Advertisement 10/2026: 176 posts</b><p>Sub Accountant, Sub Divisional Forest and Wildlife Officers, Veterinary and Research Officers, Assistant District Attorney, Women Medical Officer, Assistant Engineer and more, for Khyber Pakhtunkhwa domicile holders. Apply on kppsc.gov.pk by 17 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="kppsc-jobs-advt-10-2026.html">All posts and how to apply</a></div></div><div class="soonbox" style="margin-top:14px"><b><span class="newtag">New</span> AJK Elementary and Secondary Education: 92 posts through NTS</b><p>Stenographer (B-14), Junior Clerk (B-11), Laboratory Assistant (B-07) and Computer Assistant (B-07). Apply on nts.org.pk by 25 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="ajk-education-jobs-2026.html">Posts, seats and how to apply</a></div></div><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justujuu on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><div class="soonbox"><b><span class="newtag">New</span> SPSC Advertisement 09/2026: 62 posts</b><p>Law Officers, Planning Officers in Planning and Development, Assistants, Assistant Director, MIS Officer, Personal Assistant, Circle Head Draughtsman and Clinical Psychologists, for Sindh domicile holders. Apply on spsc.gov.pk by 28 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="spsc-jobs-advt-09-2026.html">All posts and how to apply</a></div></div><div class="soonbox" style="margin-top:14px"><b><span class="newtag">New</span> KPPSC Advertisement 10/2026: 176 posts</b><p>Sub Accountant, Sub Divisional Forest and Wildlife Officers, Veterinary and Research Officers, Assistant District Attorney, Women Medical Officer, Assistant Engineer and more, for Khyber Pakhtunkhwa domicile holders. Apply on kppsc.gov.pk by 17 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="kppsc-jobs-advt-10-2026.html">All posts and how to apply</a></div></div><div class="soonbox" style="margin-top:14px"><b><span class="newtag">New</span> AJK Elementary and Secondary Education: 92 posts through NTS</b><p>Stenographer (B-14), Junior Clerk (B-11), Laboratory Assistant (B-07) and Computer Assistant (B-07). Apply on nts.org.pk by 25 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="ajk-education-jobs-2026.html">Posts, seats and how to apply</a></div></div><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justujuu on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
 write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
   '<section class="band pagehead"><div class="wrap"><h1>Exams and opportunities</h1><p>Announced posts whose syllabus is covered on this site, each with its own mock test. Below them, short guides to the main competitive exams.</p></div></section>'
@@ -2655,6 +2659,74 @@ kp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 {wa_band()}{yt_band()}"""
 write('kppsc-jobs-advt-10-2026.html', page('kppsc-jobs-advt-10-2026.html', f'KPPSC Jobs 2026, Advertisement 10/2026: {KP_TOTAL} Posts, Last Date 17 December | Justujuu',
       f'KPPSC Advertisement No. 10/2026: {KP_TOTAL} posts including Sub Accountant, SDFO, Wildlife Officer, Veterinary Officer, Assistant District Attorney and Assistant Engineer; qualification, age, zone-wise seats, fee and last date 17 December 2026.', kp_body, 'exams'))
+
+# ---------- SPSC Consolidated Advertisement 09/2026 dated 11 Dec 2026 (owner's scanned PDF, read from page images): 21 serials, 62 posts ----------
+# (serial, department letter, post, BPS, seats, quota rows [(label, rural, urban)], (min, max age), qualification in short)
+SP_DEPTS = {'A': 'Law, Parliamentary Affairs and Criminal Prosecution', 'B': 'Excise, Taxation and Narcotics Control', 'C': 'College Education Works, College Education',
+            'D': 'Planning and Development', 'E': 'Planning and Development: Directorate of People’s Poverty Reduction', 'F': 'Sindh Public Service Commission',
+            'G': 'Home Department: Inspectorate General of Sindh Prisons and Corrections'}
+_OM = 'Open merit (M/F)'
+SP_POSTS = [
+ (1, 'A', 'Law Officer', 18, 3, [(_OM, 2, 1)], (25, 35), 'Law graduate (HEC-recognised university), at least seven years at the Bar, enrolled as an advocate of the High Court'),
+ (2, 'B', 'Law Officer', 17, 2, [(_OM, 1, 1)], (25, 35), 'Law graduate with five years as a practising lawyer of the High Court or as a judicial officer'),
+ (3, 'C', 'Circle Head Draughtsman', 16, 2, [(_OM, 1, 1)], (21, 28), 'B.E. (Civil or Architecture), or a three-year diploma (Civil), or B.Tech (Civil), at least second division'),
+ (4, 'C', 'Assistant', 16, 10, [(_OM, 6, 4)], (21, 28), 'Graduate, at least second division, from an HEC-recognised university, with a computer certificate course in MS Office'),
+ (5, 'D', 'Planning Officer, Industries Section', 17, 2, [(_OM, 1, 1)], (21, 28), 'B.E. Mechanical, Industrial or Mining Engineering, at least second division or equivalent CGPA; computer literate'),
+ (6, 'D', 'Planning Officer, Water and Drainage Section', 17, 1, [(_OM, 1, 0)], (21, 28), 'B.E. Civil, at least second division or equivalent CGPA; computer literate'),
+ (7, 'D', 'Planning Officer, Livestock and Fisheries Section', 17, 1, [(_OM, 1, 0)], (21, 28), 'Master’s in Agriculture Engineering, Agriculture Economics, Agriculture, Fisheries, Livestock or Animal Husbandry, or DVM, at least second division; computer literate'),
+ (8, 'D', 'Planning Officer, Education Section', 17, 2, [(_OM, 1, 1)], (21, 28), 'Two-thirds of posts: Master’s in Education; one-third: Bachelor’s in Civil Engineering; at least second division; computer literate'),
+ (9, 'D', 'Planning Officer, Sports, Culture and Tourism Section', 17, 1, [(_OM, 1, 0)], (21, 28), 'Half the posts: B.E. Civil; half: Bachelor’s in Architecture; at least second division; computer literate'),
+ (10, 'D', 'Planning Officer, Environment and Climate Change Section', 17, 2, [(_OM, 1, 1)], (21, 28), 'Bachelor’s in Environmental Engineering, or B.E. Civil with a Master’s in Environmental Engineering, at least second division; computer literate'),
+ (11, 'D', 'Planning Officer, Physical Planning and Housing Section', 17, 3, [(_OM, 1, 1), ('Female quota', None, 1)], (21, 28), 'Two-thirds of posts: Bachelor’s in Civil Engineering; one-third: Bachelor’s in Architecture or Urban Planning; at least second division; computer literate'),
+ (12, 'D', 'Planning Officer, Agriculture Section', 17, 1, [(_OM, 1, 0)], (21, 28), 'Master’s in Agriculture or B.E. Agriculture Engineering, at least second division; computer literate'),
+ (13, 'D', 'Planning Officer, Communication Section', 17, 1, [(_OM, 1, 0)], (21, 28), 'B.E. Civil, at least second division or equivalent CGPA; computer literate'),
+ (14, 'D', 'Planning Officer, Economic Wing', 17, 3, [(_OM, 1, 1), ('Female quota', None, 1)], (21, 28), 'Master’s in Economics, or sixteen years’ education, or MBA Finance, or Master’s in Business or Data Analytics, at least second division; computer literate'),
+ (15, 'D', 'Planning Officer, Science and Technology / Energy Section', 17, 1, [(_OM, 1, 0)], (21, 28), 'Half the posts: Bachelor’s in IT, Computer Science or Software Engineering; half: B.E. Electrical; at least second division; computer literate'),
+ (16, 'E', 'Assistant Director', 17, 4, [(_OM, 2, 2)], (21, 28), 'MBA (Finance), MPA, Master’s in Social Science or sixteen years’ education, at least second division'),
+ (17, 'E', 'MIS Officer', 17, 1, [(_OM, 1, 0)], (21, 28), 'Bachelor’s (sixteen years’ education) in Computer Science or IT'),
+ (18, 'E', 'Personal Assistant', 16, 1, [(_OM, 1, 0)], (21, 28), 'Bachelor’s, at least second division; typing 45 words a minute and a shorthand certificate at 100 words a minute'),
+ (19, 'E', 'Assistant', 16, 3, [(_OM, 2, 1)], (21, 28), 'Bachelor’s, at least second division, with a six-month MS Office certificate from an institute recognised by the Sindh Board of Technical Education'),
+ (20, 'F', 'Assistant', 16, 6, [('Open merit (male)', 4, 1), ('Minority quota', 0, 1)], (18, 28), 'Graduate, at least second division, from an HEC-recognised university'),
+ (21, 'G', 'Clinical Psychologist', 17, 12, [(_OM, 6, 4), ('Female quota', 1, 1)], (25, 35), 'MS or MPhil in Psychology, Clinical or Applied Psychology or Behavioural Sciences, or BS Clinical Psychology (sixteen years, second division); plus three years’ practical experience in clinical psychology'),
+]
+for _p in SP_POSTS:   # rural + urban (or the combined figure) must give the seats printed in the advertisement
+    assert sum((r or 0) + (u or 0) for _, r, u in _p[5]) == _p[4], _p[:3]
+SP_TOTAL = sum(p[4] for p in SP_POSTS)
+assert SP_TOTAL == 62, SP_TOTAL
+def _sp_q(rows): return '; '.join(f'{l}: ' + (f'{u} (rural or urban)' if r is None else ', '.join(x for x in ([f'rural {r}'] if r else []) + ([f'urban {u}'] if u else []))) for l, r, u in rows)
+_sp_rows = [[str(n), f'<b>{e(t)}</b><br><span class="note">{e(SP_DEPTS[d])}</span>', f'BPS-{b}', str(c), f'{lo}–{hi}', e(_sp_q(q))] for n, d, t, b, c, q, (lo, hi), ql in SP_POSTS]
+_sp_det = ''.join(f'<details><summary><b>{n}. {e(t)}</b> · BPS-{b} · {c} seat{"s" if c > 1 else ""}</summary><ul><li><b>Qualification:</b> {e(ql)}</li><li><b>Seats:</b> {e(_sp_q(q))}</li><li><b>Age:</b> {lo} to {hi} years</li><li><b>Department:</b> {e(SP_DEPTS[d])}</li></ul></details>' for n, d, t, b, c, q, (lo, hi), ql in SP_POSTS)
+sp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › SPSC Advertisement 09/2026</p>
+<h1>SPSC Jobs 2026: Consolidated Advertisement No. 09/2026 ({SP_TOTAL} Posts)</h1><p>The Sindh Public Service Commission has advertised {SP_TOTAL} posts under 21 serials in departments of the Government of Sindh: Law Officers, Planning Officers in eleven sections of Planning and Development, Assistants, Assistant Director, MIS Officer, Personal Assistant, Circle Head Draughtsman and Clinical Psychologists for Sindh Prisons. Applications are online only, until <b>28 December 2026</b> (5:00 pm on the closing day).</p>
+<div class="btns"><a class="btn red" href="https://www.spsc.gov.pk" target="_blank" rel="noopener">Apply on spsc.gov.pk</a><a class="btn ghost" href="#posts">All posts</a><a class="btn ghost" href="#apply">How to apply</a></div></div></section>
+<section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>MCQs, notes and mock tests for these SPSC tests will be uploaded here shortly. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
+<h2 id="posts" style="margin-top:26px">Posts at a glance</h2>
+{tbl(["Sr.", "Post and department", "Scale", "Seats", "Age", "Seats by quota"], _sp_rows + [["", "<b>Total</b>", "", f"<b>{SP_TOTAL}</b>", "", ""]])}
+<p class="note">Rural and urban are Sindh’s rural and urban quotas, decided by your domicile and PRC (Form D). Posts are open to men and women unless the table says otherwise.</p>
+<h2 style="margin-top:26px">Qualification and seats, post by post</h2><p class="note">Tap a post to see its qualification, seats and age limit.</p>
+{_sp_det}
+<h2 id="apply" style="margin-top:26px">How to apply</h2><ul>
+<li>Register on <a href="https://www.spsc.gov.pk" target="_blank" rel="noopener">www.spsc.gov.pk</a>, then apply through “Available Jobs”. Manual applications are not accepted.</li>
+<li>Closing date: <b>28 December 2026</b>. The online form is open round the clock, except on the closing day, when it closes at 5:00 pm.</li>
+<li>Fee: Rs 500. Generate a PSID first, then pay the challan through any online payment channel using the 1Bill option. One challan covers all quotas of one post.</li>
+<li>Enter your CNIC number and date of birth correctly; a wrong entry leads to rejection.</li>
+<li>Domicile, PRC (Form D), rural or urban quota, age, qualification, experience and examination centre cannot be changed after the closing date.</li></ul>
+<h2 style="margin-top:26px">Main conditions</h2><ul>
+<li>You must hold the qualification and experience, with certificates, on the closing date. Experience counts from the date you obtained the minimum qualification.</li>
+<li>Equivalent degrees are accepted only where the advertisement says so for that post.</li>
+<li>Government and semi-government employees apply through proper channel.</li>
+<li>General age relaxation applies under the Sindh Government’s notification of 6 March 2025 (not for police service or posts filled through the Combined Competitive Examination).</li>
+<li>The number of posts may change without notice.</li></ul>
+<h2 style="margin-top:26px">Start preparing now</h2><p>Until the SPSC material is up, these parts of Justujuu fit several of these tests:</p>
+<ul><li>Law Officers: <a href="law.html">Constitutional Law notes and leading cases</a> and <a href="law-gat.html">LAW-GAT</a></li>
+<li>Assistants, Personal Assistant: {sjl('Computer Science and Information Technology', 'computer and MS Office MCQs')}, {sjl('English', 'English MCQs')} and the <a href="typing-test.html">typing speed test</a></li>
+<li>Planning Officer (Economic Wing), Assistant Director: {sjl('Pakistan Economy and Development', 'Pakistan economy MCQs')}</li>
+<li>General knowledge for any screening test: <a href="mcqs.html">MCQs by subject</a>, {sjl('Pakistan Studies', 'Pakistan Studies')} and {sjl('Current Affairs', 'Current Affairs')}</li></ul>
+<p class="notice">From SPSC Consolidated Advertisement No. 09/2026 dated 11 December 2026 (Secretary, SPSC, Thandi Sarak, Hyderabad; phone 022-9200694). Always confirm on <a href="https://www.spsc.gov.pk" target="_blank" rel="noopener">spsc.gov.pk</a> before you apply.</p>
+</div></section>
+{wa_band()}{yt_band()}"""
+write('spsc-jobs-advt-09-2026.html', page('spsc-jobs-advt-09-2026.html', f'SPSC Jobs 2026, Advertisement 09/2026: {SP_TOTAL} Posts, Last Date 28 December | Justujuu',
+      f'Sindh Public Service Commission Consolidated Advertisement No. 09/2026: {SP_TOTAL} posts including Law Officer, Planning Officer, Assistant, MIS Officer and Clinical Psychologist; qualification, age, rural and urban seats, fee and last date 28 December 2026.', sp_body, 'exams'))
 
 # ---------- CSS past papers 2016-2026, all subjects (owner's compilation, Dec 2026; parse_css_papers.py -> css_papers.json + assets/files/css-papers) ----------
 _CPF = os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json')
