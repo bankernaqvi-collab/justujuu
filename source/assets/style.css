@@ -623,3 +623,35 @@ body.standalone .fbfloat{bottom:12px}
 .soonbox b{font-size:18px;display:block;margin-bottom:4px}.soonbox p{margin:4px 0 0}.soonbox a{color:#7a4b00;font-weight:600}.soonbox .btns{margin-top:12px}
 .newtag{display:inline-block;background:#d23f5a;color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:999px;vertical-align:middle;text-transform:uppercase}
 .t-ajk{background:linear-gradient(135deg,#0c6b3a,#0a8f5a);box-shadow:0 0 0 3px #f0b400 inset}
+
+/* ===== Palette refresh, 11 Dec 2026 =====
+   One system instead of a rainbow: exam-ink navy for structure, OMR red only for the single most important action,
+   one teal for "app/success", and a set of tile colours of equal depth (all pass white-text contrast).
+   Owner's fixed points kept: yellow PMS GK tab, green CSS 2027 tab, coloured PMS cards with the red GK mock card. */
+:root{--teal:#0f766e;--teal2:#0b5f59;--amber:#f2b632;--navy2:#24306b}
+/* app strip: one calm teal instead of teal-to-red */
+.appbar{background:linear-gradient(90deg,var(--teal2),var(--teal))}
+.appbar .abtn{color:var(--teal2)}.appbar .abtn:hover{background:#e6f4f1}
+/* home hero: light paper band so the page is not one long dark block under the PMS banner */
+.hero{background:var(--soft);color:var(--ink)}
+.hero p.lead{color:var(--mute)}
+.hero .motto{background:var(--bg);border:1px solid var(--line);color:var(--ink)}
+.hstats div{border-color:var(--line);background:var(--bg)}.hstats span{color:var(--mute)}
+.board{box-shadow:0 10px 30px rgba(20,26,62,.12);border:1px solid var(--line);border-top:8px solid #d23f5a}
+/* upcoming cards: red only for urgency (days left) and the pinned PMS card; other buttons in navy */
+.up:not(.pin) .btn.red{background:var(--navy2);border-color:var(--navy2)}
+.up:not(.pin) .btn.red:hover{background:#1a2252}
+.up{border-bottom-color:#e3e6f2}
+/* nav tabs: same owner colours, softer tones */
+.nav a[href$="pms-gk.html"]{background:var(--amber)}
+.nav a[href$="css-written.html"]{background:var(--teal)}
+/* PMS cards: softer tints from the same family */
+.pmsgrid .card:nth-child(2){background:#fdf0cf}.pmsgrid .card:nth-child(3){background:#d9f1ea}
+.pmsgrid .card:nth-child(4){background:#dfe6fb}.pmsgrid .card:nth-child(5){background:#f8e1e6}.pmsgrid .card:nth-child(6){background:#ebe4f7}
+.pmsgrid .card:nth-child(7){background:#f9e7d7}
+/* exam tiles: equal depth, no muddy olive */
+.t-css{background:var(--teal)}.t-eng{background:#3343a8}.t-world{background:#1d5f8a}.t-past{background:#5e3a8c}
+.t-law{background:#8c2f46}.t-sc{background:#4a5578}.t-hat{background:#a3461f}.t-app{background:#c0394f}.t-all{background:var(--deep)}
+.t-ajk{background:#17683f;box-shadow:0 0 0 3px var(--amber) inset}
+.cssband{background:linear-gradient(135deg,var(--deep),var(--teal2))}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .board{color:#141a3e}}
