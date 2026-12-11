@@ -161,6 +161,7 @@ RULES = [
  ('English Precis and Composition', r'^(Vocabulary|Phrasal Verbs|Pairs of Words|Grouping of Words)', ['english-vocabulary']),
  ('English Precis and Composition', r'^(Tenses|Articles|Prepositions|Conjunctions|Punctuation|Sentence Correction)', ['english-grammar']),
  ('Urdu', None, ['urdu']),
+ ('Urdu for PMS', None, ['urdu']),
  ('Islamic Studies', None, ['islamic-studies']),
  ('Constitutional Law', None, ['constitution']),
  ('Constitutional Law', r'History', ['pakistan-affairs']),

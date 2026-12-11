@@ -94,9 +94,11 @@ def src_label(s):
     if 'theme' in s: return 'Theme of a past CSS question (' + s.replace(' theme', '') + ')'
     return 'Past paper: ' + s
 
+PREP_HTML = None   # optional function: notes HTML -> notes HTML, set by a subject's parser
 # ---------------- notes ----------------
 def notes():
     h = subprocess.run(['pandoc', os.path.join(INP, 'notes.docx'), '-t', 'html5', '--wrap=none'], capture_output=True, text=True, check=True).stdout
+    if PREP_HTML: h = PREP_HTML(h)   # a subject may reshape the notes (e.g. move chapter breaks) before they are split
     soup = BeautifulSoup(h, 'html.parser')
     fns = {}
     sec = soup.find(['section', 'aside'], class_='footnotes') or soup.find(['section', 'aside'], id='footnotes')
