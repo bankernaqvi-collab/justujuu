@@ -1233,6 +1233,9 @@ UPCOMING = [
  {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
   'phases': [('2026-12-24', 'Result of the 15 November LAT expected on 24 December 2026'), ('2027-03-31', 'Next LAT: 2027 dates to be announced by ETC on etc.hec.gov.pk')],
   'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
+ {'org': 'KPPSC', 'title': 'KPPSC Advertisement 10/2026: 176 posts', 'sub': 'Sub Accountant, Forest and Wildlife Officers, Veterinary Officers, Assistant District Attorney and more · preparation coming soon', 'new': True,
+  'phases': [('2026-12-17', 'Last date to apply: 17 December 2026, 5:00 pm (online on kppsc.gov.pk)'), ('2027-06-30', 'KPPSC tests: call letters on kppsc.gov.pk; preparation on Justujuu coming soon')],
+  'links': [('kppsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
  {'org': 'AJK (NTS)', 'title': 'AJK Education Department: 92 posts', 'sub': 'Stenographer, Junior Clerk, Lab Assistant, Computer Assistant · preparation coming soon', 'new': True,
   'phases': [('2026-12-25', 'Last date to apply: 25 December 2026 (online on nts.org.pk)'), ('2027-06-30', 'NTS screening test: preparation on Justujuu coming soon')],
   'links': [('ajk-education-jobs-2026.html', 'Posts, seats and how to apply'), ('typing-test.html', 'Typing speed test')]},
@@ -1321,6 +1324,7 @@ home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="ki
 <a class="tile t-law" href="law-gat.html"><b>LAW-GAT and LAT</b><span>Law tests by HEC: notes, MCQs and mocks</span></a>
 <a class="tile t-sc" href="supreme-court.html"><b>Supreme Court jobs</b><span>Notes and a mock test for every post</span></a>
 <a class="tile t-hat" href="hat.html"><b>HEC HAT</b><span>Verbal, analytical and quantitative reasoning</span></a>
+<a class="tile t-kp" href="kppsc-jobs-advt-10-2026.html"><b>🆕 KPPSC jobs, Advt 10/2026</b><span>176 posts · apply by 17 December · preparation soon</span></a>
 <a class="tile t-ajk" href="ajk-education-jobs-2026.html"><b>🆕 AJK Education jobs (NTS)</b><span>92 posts · apply by 25 December · preparation soon</span></a>
 <a class="tile t-app" href="app.html"><b>📲 Get the Justujuu app</b><span>Install on your phone · practise offline</span></a>
 <a class="tile t-all" href="exams.html"><b>All exams and jobs ›</b><span>PPSC, FPSC, NTS, ETC and more</span></a>
@@ -1526,7 +1530,7 @@ ex = [
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
     f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css-written.html">CSS 2027 written exam: 7-week plan</a><a class="btn" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
-exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><div class="soonbox"><b><span class="newtag">New</span> AJK Elementary and Secondary Education: 92 posts through NTS</b><p>Stenographer (B-14), Junior Clerk (B-11), Laboratory Assistant (B-07) and Computer Assistant (B-07). Apply on nts.org.pk by 25 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="ajk-education-jobs-2026.html">Posts, seats and how to apply</a></div></div><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justujuu on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><div class="soonbox"><b><span class="newtag">New</span> KPPSC Advertisement 10/2026: 176 posts</b><p>Sub Accountant, Sub Divisional Forest and Wildlife Officers, Veterinary and Research Officers, Assistant District Attorney, Women Medical Officer, Assistant Engineer and more, for Khyber Pakhtunkhwa domicile holders. Apply on kppsc.gov.pk by 17 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="kppsc-jobs-advt-10-2026.html">All posts and how to apply</a></div></div><div class="soonbox" style="margin-top:14px"><b><span class="newtag">New</span> AJK Elementary and Secondary Education: 92 posts through NTS</b><p>Stenographer (B-14), Junior Clerk (B-11), Laboratory Assistant (B-07) and Computer Assistant (B-07). Apply on nts.org.pk by 25 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="ajk-education-jobs-2026.html">Posts, seats and how to apply</a></div></div><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justujuu on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
 write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
   '<section class="band pagehead"><div class="wrap"><h1>Exams and opportunities</h1><p>Announced posts whose syllabus is covered on this site, each with its own mock test. Below them, short guides to the main competitive exams.</p></div></section>'
@@ -2578,6 +2582,79 @@ ajk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 {wa_band()}{yt_band()}"""
 write('ajk-education-jobs-2026.html', page('ajk-education-jobs-2026.html', 'AJK Education Department Jobs 2026 through NTS: 92 Posts, Last Date 25 December | Justujuu',
       'AJK Elementary and Secondary Education Department jobs 2026 through NTS: Stenographer, Junior Clerk, Laboratory Assistant and Computer Assistant; seats by district, qualification, how to apply and last date 25 December 2026.', ajk_body, 'exams'))
+
+# ---------- KPPSC Advertisement 10/2026 (owner's copy of the advertisement, 11 Dec 2026): 25 serials, 176 posts ----------
+# (serial, post, BPS, department, seats, quotas, (min, max age), gender, qualification in short, allocation)
+# allocation: dict of seats by merit/zone/quota where the advertisement gives one, else a short text
+KP_ZONES = ['Merit', 'Zone-I', 'Zone-II', 'Zone-III', 'Zone-IV', 'Zone-V', 'Zone-VI']
+def _kpz(*v, extra=()):
+    cols = KP_ZONES + list(extra)
+    return {c: n for c, n in zip(cols, v) if n}
+KP_POSTS = [
+ (1, 'Female Librarian (minority quota)', 17, 'Elementary and Secondary Education', 1, 'Minority', (21, 35), 'Female', 'At least second-class Master’s or four-year BS in Library and Information Sciences', 'Merit'),
+ (2, 'Sub Accountant', 16, 'Finance', 49, 'General, female, disabled, minority', (21, 35), 'Male and female', 'At least second-class Bachelor’s in Commerce or Business Administration, or ACMA, or MBA', _kpz(8, 5, 7, 5, 5, 4, 5, 6, 3, 1, extra=['Female', 'Minority', 'Disabled'])),
+ (3, 'Sub Divisional Forest Officer', 17, 'Forestry, Environment, Climate Change and Wildlife', 21, 'General, female, minority', (21, 32), 'Male and female', 'Second-class M.Sc or four-year BS in Forestry', _kpz(4, 3, 3, 2, 2, 2, 2, 2, 1, extra=['Female', 'Minority'])),
+ (4, 'Sub Divisional Wildlife Officer', 17, 'Forestry, Environment, Climate Change and Wildlife', 17, 'General, female, minority', (21, 32), 'Male and female', 'Master’s in Wildlife, Forestry or National Park Management; if none is available, M.Sc Zoology or Botany (2nd division), then B.Sc Wildlife/Forestry, B.Sc Animal Husbandry, BVSc or DVM', _kpz(2, 2, 2, 1, 1, 1, 1, 5, 2, extra=['Female', 'Minority'])),
+ (5, 'Veterinary Officer / Surgeon', 17, 'Forestry, Environment, Climate Change and Wildlife', 3, 'General', (18, 28), 'Male and female', 'At least second-division DVM and registration with the Pakistan Veterinary Medical Council', _kpz(1, 1, 1)),
+ (6, 'GIS Specialist', 17, 'Forestry, Environment, Climate Change and Wildlife', 1, 'General', (18, 28), 'Male and female', 'At least second-class Master’s in GIS; if none is available, a Master’s in Computer Science or a postgraduate diploma in GIS', 'Merit'),
+ (7, 'Forest Ranger (minority quota)', 16, 'Forestry, Environment, Climate Change and Wildlife', 1, 'Minority', (18, 30), 'Male', 'B.Sc or four-year BS in Forestry; one year of training at the Pakistan Forest Institute for graduates of other universities, a medical board certificate and a five-year service bond', 'Merit'),
+ (8, 'Assistant Director', 17, 'Forestry, Environment, Climate Change and Wildlife', 3, 'General', (22, 30), 'Male and female', 'At least second-class Master’s in Forestry, Sociology, Rural Sociology, Rural Development, Social Work, Anthropology, Economics, Computer Science or IT', _kpz(1, 1, 1)),
+ (9, 'Assistant Director', 17, 'Forestry, Environment, Climate Change and Wildlife', 2, 'General', (22, 30), 'Male and female', 'At least second-class Master’s in Rural Development, Sociology, Rural Sociology, Social Work, Anthropology, Home Economics, Agriculture Extension, Mass Communication or Forestry', _kpz(1, 1)),
+ (10, 'Senior Band Master', 16, 'Home and Tribal Affairs', 1, 'General', (40, 50), 'Male', 'Ex-serviceman of the Pakistan Army (Naib Subedar or Havaldar) qualified as a Band Master from the Army School of Music', 'Merit'),
+ (11, 'Labour Officer', 16, 'Labour', 1, 'General', (25, 35), 'Male and female', 'At least second-class LLB/BS Law, or a second-class Master’s in Economics, Business or Public Administration, plus a six-month certificate in advanced office automation', 'Zone-II'),
+ (12, 'Assistant District Attorney', 17, 'Law, Parliamentary Affairs and Human Rights', 10, 'General, minority', (25, 35), 'Male and female', 'Practising lawyer with a second-class LLB and three years at the Bar', _kpz(2, 1, 1, 1, 1, 1, 1, 2, extra=['Minority'])),
+ (13, 'Assistant Solicitor', 17, 'Law, Parliamentary Affairs and Human Rights', 1, 'General', (21, 32), 'Male and female', 'At least second-class LLB, five years at the Bar, three of them in the High Court', 'Merit'),
+ (14, 'Deputy District Attorney', 18, 'Law, Parliamentary Affairs and Human Rights', 1, 'General', (25, 40), 'Male and female', 'Practising lawyer with a second-class LLM and five years at the Bar, or a second-class LLB and eight years (three in the High Court); civil side preferred', 'Merit'),
+ (15, 'Veterinary Officer (Health) (minority quota)', 17, 'Livestock, Fisheries and Cooperative', 25, 'Minority', (22, 35), 'Male and female', 'DVM and registration with the Pakistan Veterinary Medical Council', 'Merit among minority candidates'),
+ (16, 'Research Officer (minority quota)', 17, 'Livestock, Fisheries and Cooperative', 2, 'Minority', (21, 32), 'Male and female', 'At least second-class DVM and valid PVMC registration', 'Merit among minority candidates'),
+ (17, 'Research Officer', 17, 'Livestock, Fisheries and Cooperative', 10, 'General, female', (21, 32), 'Male and female', 'At least second-class DVM and valid PVMC registration', _kpz(1, 1, 1, 1, 1, 2, 2, 1, extra=['Female'])),
+ (18, 'Inspector of Mines (minority quota)', 17, 'Mines and Minerals', 1, 'Minority', (21, 35), 'Male and female', 'At least second-class Bachelor’s in Mining Engineering', 'Merit among minority candidates'),
+ (19, 'Women Medical Officer / Deputy District Population Welfare Officer (Technical) / Instructor (Technical) / NSV Surgeon', 17, 'Population Welfare', 10, 'Female', (22, 35), 'Female', 'At least second-class MBBS with house job completed', _kpz(0, 0, 0, 0, 3, 1, 3, 2, 1, extra=['Minority', 'Disabled'])),
+ (20, 'Assistant Network Administrator', 15, 'Population Welfare', 1, 'General', (21, 32), 'Male and female', 'At least second-class Master’s or four-year BS in IT or Computer Science', 'Zone-I'),
+ (21, 'Deputy Demographer', 17, 'Population Welfare', 2, 'General, minority', (22, 30), 'Male and female', 'At least second-class Master’s or four-year BS in Economics, Statistics, Demography, Population Studies or Sociology', _kpz(0, 0, 0, 0, 0, 1, 0, 1, extra=['Minority'])),
+ (22, 'Research Officer', 17, 'Provincial Inspection Team', 1, 'General', (21, 32), 'Male and female', 'Master’s in Social Science or Public Administration', 'Merit'),
+ (23, 'Assistant Engineer / SDO (Civil)', 17, 'Public Health Engineering', 8, 'General', (21, 32), 'Male and female', 'B.E. or B.Sc Engineering (Civil), registered with the Pakistan Engineering Council', _kpz(1, 1, 1, 2, 1, 1, 1)),
+ (24, 'Assistant Engineer / SDO (minority quota)', 17, 'Public Health Engineering', 3, 'Minority', (21, 32), 'Male and female', 'B.E. or B.Sc Engineering (Civil) with PEC registration', 'Merit among minority candidates'),
+ (25, 'Assistant Director Works', 17, 'Sports, Tourism, Archaeology, Museums and Youth Affairs', 1, 'General', (22, 32), 'Male', 'At least second-class four-year B.E./B.Sc Engineering (Civil, Mechanical or Electrical), PEC-recognised; civil engineers preferred', 'Merit'),
+]
+for _p in KP_POSTS:   # each zone split must add up to the seats printed in the advertisement
+    if isinstance(_p[9], dict): assert sum(_p[9].values()) == _p[4], _p[:2]
+KP_TOTAL = sum(p[4] for p in KP_POSTS)
+assert KP_TOTAL == 176, KP_TOTAL
+def _kp_alloc(a): return a if isinstance(a, str) else ', '.join(f'{k} {v}' for k, v in a.items())
+_kp_rows = [[str(n), f'<b>{e(t)}</b><br><span class="note">{e(d)}</span>', f'BPS-{b}', str(c), f'{lo}–{hi}', e(g)] for n, t, b, d, c, q, (lo, hi), g, ql, al in KP_POSTS]
+_kp_det = ''.join(f'<details><summary><b>{n}. {e(t)}</b> · BPS-{b} · {c} seat{"s" if c > 1 else ""}</summary><ul><li><b>Qualification:</b> {e(ql)}</li><li><b>Quota:</b> {e(q)}</li><li><b>Seats:</b> {e(_kp_alloc(al))}</li><li><b>Age:</b> {lo} to {hi} years · {e(g)}</li><li><b>Department:</b> {e(d)}</li></ul></details>' for n, t, b, d, c, q, (lo, hi), g, ql, al in KP_POSTS)
+kp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › KPPSC Advertisement 10/2026</p>
+<h1>KPPSC Jobs 2026: Advertisement No. 10/2026 ({KP_TOTAL} Posts)</h1><p>The Khyber Pakhtunkhwa Public Service Commission has advertised {KP_TOTAL} posts under 25 serials in provincial departments: Sub Accountant, Sub Divisional Forest and Wildlife Officers, Veterinary and Research Officers, Assistant District Attorney, Women Medical Officer, Assistant Engineer and others. Only candidates with a Khyber Pakhtunkhwa domicile may apply, online, until <b>17 December 2026 (5:00 pm)</b>.</p>
+<div class="btns"><a class="btn red" href="https://www.kppsc.gov.pk" target="_blank" rel="noopener">Apply on kppsc.gov.pk</a><a class="btn ghost" href="#posts">All posts</a><a class="btn ghost" href="#apply">How to apply</a></div></div></section>
+<section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>MCQs, notes and mock tests for these KPPSC tests will be uploaded here shortly. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
+<h2 id="posts" style="margin-top:26px">Posts at a glance</h2>
+{tbl(["Sr.", "Post and department", "Scale", "Seats", "Age", "Who can apply"], _kp_rows + [["", "<b>Total</b>", "", f"<b>{KP_TOTAL}</b>", "", ""]])}
+<h2 style="margin-top:26px">Qualification and seats, post by post</h2><p class="note">Tap a post to see its qualification, quota and how its seats are shared between merit, the six zones of Khyber Pakhtunkhwa and the female, minority and disabled quotas.</p>
+{_kp_det}
+<h2 id="apply" style="margin-top:26px">How to apply</h2><ul>
+<li>Apply online only, on <a href="https://www.kppsc.gov.pk" target="_blank" rel="noopener">www.kppsc.gov.pk</a>, by <b>17 December 2026, 5:00 pm</b>.</li>
+<li>Fee: Rs 500 (plus service charges), paid through the 1Bill option in any banking app (NBP, HBL, ABL, BoK and others) or in Easypaisa, JazzCash or Upaisa.</li>
+<li>One application for each serial. If you apply under a quota, write the serial and sub-serial number in the form.</li>
+<li>No documents with the application. Those who pass the test send their documents within 15 days of the result.</li>
+<li>Check the form carefully before you submit: the information you give online is treated as final.</li></ul>
+<h2 style="margin-top:26px">Main conditions</h2><ul>
+<li>Khyber Pakhtunkhwa domicile; a candidate with two domiciles is rejected. A married woman not in government service may keep her own domicile or take her husband’s, and cannot change it later.</li>
+<li>Age is counted on the closing date. Upper age is relaxed by up to 10 years for disabled persons, divorced women, widows and government servants with two years’ continuous service, and by 3 years for candidates from backward areas; minority candidates get 5 years automatically.</li>
+<li>Pass mark in KPPSC ability tests: 33%.</li>
+<li>Where applications far outnumber the posts, KPPSC shortlists by a written test in the subject, a general knowledge or psychological general ability test, or academic record.</li>
+<li>Government employees apply directly and give a departmental permission certificate when asked; minority and disabled candidates give their certificates when asked.</li>
+<li>Call letters for the test are placed on the KPPSC website only, so keep checking it.</li></ul>
+<h2 style="margin-top:26px">Start preparing now</h2><p>Until the KPPSC material is up, these parts of Justujuu fit several of these tests:</p>
+<ul><li>Sub Accountant: {sjl('Accounting, Auditing and Public Finance', 'accounting, auditing and public finance MCQs')}</li>
+<li>Assistant District Attorney, Assistant Solicitor, Deputy District Attorney: <a href="law.html">Constitutional Law notes and leading cases</a> and <a href="law-gat.html">LAW-GAT</a></li>
+<li>Assistant Network Administrator, GIS Specialist: {sjl('Computer Science and Information Technology', 'computer and IT MCQs')}</li>
+<li>General knowledge for any screening test: <a href="mcqs.html">MCQs by subject</a> and {sjl('Pakistan Studies', 'Pakistan Studies')}, including Khyber Pakhtunkhwa facts</li></ul>
+<p class="notice">From KPPSC Advertisement No. 10/2026 (with two corrigenda: the Female Librarian minority post from Advertisement 05/2025, and the qualification for Associate Professor, Pakistan Studies, in Advertisement 08/2026). Always confirm on <a href="https://www.kppsc.gov.pk" target="_blank" rel="noopener">kppsc.gov.pk</a> before you apply.</p>
+</div></section>
+{wa_band()}{yt_band()}"""
+write('kppsc-jobs-advt-10-2026.html', page('kppsc-jobs-advt-10-2026.html', f'KPPSC Jobs 2026, Advertisement 10/2026: {KP_TOTAL} Posts, Last Date 17 December | Justujuu',
+      f'KPPSC Advertisement No. 10/2026: {KP_TOTAL} posts including Sub Accountant, SDFO, Wildlife Officer, Veterinary Officer, Assistant District Attorney and Assistant Engineer; qualification, age, zone-wise seats, fee and last date 17 December 2026.', kp_body, 'exams'))
 
 # ---------- CSS past papers 2016-2026, all subjects (owner's compilation, Dec 2026; parse_css_papers.py -> css_papers.json + assets/files/css-papers) ----------
 _CPF = os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json')
