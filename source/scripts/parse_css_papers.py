@@ -197,7 +197,11 @@ def main():
     for f in sorted(os.listdir(cdir)) if os.path.isdir(cdir) else []:
         m = re.match(r'(.+)-(\d{4})\.pdf$', f)
         if not m or m.group(1) not in names: print('WARNING: clean copy not matched to a subject:', f); continue
-        doc = pymupdf.open(os.path.join(cdir, f)); doc.subset_fonts()
+        doc = pymupdf.open(os.path.join(cdir, f))
+        for k in reversed(range(len(doc))):   # near-empty pages ("Page 4 of 4" only)
+            pm = doc[k].get_pixmap(dpi=36)
+            if len(doc) > 1 and ink(Image.frombytes('RGB', (pm.width, pm.height), pm.samples)) < 0.0015: doc.delete_page(k)
+        doc.subset_fonts()
         doc.set_metadata({'title': f'CSS {m.group(2)}: {names[m.group(1)]}', 'producer': '', 'creator': ''})
         out.setdefault(names[m.group(1)], {})[m.group(2)] = {'file': f, 'pages': len(doc)}
         doc.save(os.path.join(OUTD, f), garbage=4, deflate=True, clean=True); doc.close()
