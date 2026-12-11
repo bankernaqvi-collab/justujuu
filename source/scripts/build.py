@@ -2313,7 +2313,50 @@ CSS_OPT = [["I", "Accountancy and Auditing, Economics, Computer Science, " + ('<
            ["V", "Gender Studies, Environmental Sciences, Agriculture and Forestry, Botany, Zoology, English Literature, Urdu Literature", "100"],
            ["VI", '<a href="law.html">Law, Constitutional Law</a>, International Law, Muslim Law and Jurisprudence, Mercantile Law, Criminology, Philosophy', "100"],
            ["VII", "Journalism and Mass Communication, Psychology, Geography, Sociology, Anthropology, Punjabi, Sindhi, Pashto, Balochi, Persian, Arabic", "100"]]
-comp_secs = ''.join(f'''<section class="band{" soft" if i % 2 == 0 else ""}" id="{k}"><div class="wrap prose" style="max-width:1000px"><h2>{i + 1}. {e(t)}</h2>{ol(items)}
+# FPSC's Pakistan Affairs syllabus, all 28 topics (CE-2016 syllabus, as in css-syllabus/pakistan-affairs.pdf; owner sent it, 11 Dec 2026),
+# each with the Justujuu topics that cover it. Keys are (subject, topic); a missing key is skipped with a warning.
+_PP, _P2, _EC, _IA, _CA, _CL, _IR, _PS = 'Pre-Partition History', 'Pakistan Studies II', 'Pakistan Economy and Development', 'International Affairs for PMS', 'Current Affairs', 'Constitutional Law', 'International Relations', 'Pakistan Studies'
+PA_SYL = [
+ ('I', 'Ideology of Pakistan: definition and elucidation; Muslim rule in the subcontinent, its downfall and efforts for renaissance; reform movements (Shaikh Ahmad Sarhindi, Shah Waliullah, Sayyid Ahmad Shaheed, Aligarh, Deoband, Nadwah, Sindh Madrassah, Islamia College Peshawar); the ideology in the speeches of Allama Iqbal and Quaid-i-Azam',
+  [(_PP, 'Ideology of Pakistan and Muslim Political Thought'), (_PP, 'The Mughal Empire and Regional Powers'), (_PP, 'Aligarh, Hindi-Urdu Controversy and the Muslim League (1857–1909)'), (_PS, 'Allama Muhammad Iqbal'), (_PS, 'Quaid-e-Azam Muhammad Ali Jinnah')]),
+ ('II', 'Land and people of Pakistan: geography, society, natural resources, agriculture, industry and education (characteristics, trends and problems)',
+  [(_P2, 'Physical Geography of Pakistan'), (_P2, 'Human Geography of Pakistan'), (_P2, 'Economic and Commercial Geography of Pakistan'), (_P2, 'Pakistani Society'), (_EC, 'Agriculture'), (_EC, 'Industry')]),
+ ('III', 'Pakistan and the changing regional apparatus', [(_IA, 'Geopolitical and Geostrategic Dynamics of South Asia'), (_IA, 'Geostrategic and Geoeconomic Significance of Pakistan')]),
+ ('IV', 'Nuclear programme of Pakistan, its safety and security; international concerns', [(_IA, 'Nuclear Deterrence and Strategic Stability'), (_IR, 'Weapons of Mass Destruction')]),
+ ('V', 'Regional cooperation organizations (SAARC, ECO, SCO) and the role of Pakistan', [(_IA, 'Role of Pakistan in Regional and International Organizations'), (_CA, 'Pakistan and the UN, EU and Regional Organisations (ECO, SAARC, SCO, ASEAN, ARF)')]),
+ ('VI', 'Civil-military relations in Pakistan', [(_IA, 'Armed Forces of Pakistan and Civil-Military Dimensions of National Security')]),
+ ('VII', 'Economic challenges in Pakistan', [(_EC, 'Obstacles to Economic Development'), (_EC, 'Structural Challenges and Reform'), (_CA, 'Economic Issues')]),
+ ('VIII', 'Non-traditional security threats in Pakistan: role of non-state actors', [(_IA, 'Future and Non-Traditional Security Challenges'), (_IA, 'Internal Security: Extremism, Terrorism, Sectarianism, Crime and Civil Unrest')]),
+ ('IX', 'Pakistan’s role in the region', [(_IA, 'Geostrategic and Geoeconomic Significance of Pakistan'), (_IA, 'Relations with Neighbouring and Regional Countries')]),
+ ('X', 'The Palestine issue', [(_IR, 'Contemporary Issues: Great Power Policies, Kashmir and Palestine'), (_CA, 'Issues of the Middle East and Southwest Asia')]),
+ ('XI', 'Changing security dynamics for Pakistan: challenges to national security', [(_IA, 'Concept, Evolution and Dimensions of National Security'), (_IA, 'External Security Environment, Strategic Position and Defence Doctrine')]),
+ ('XII', 'Political evolution since 1971', [(_CL, 'Constitutional History of Pakistan'), (_CA, 'Political Issues')]),
+ ('XIII', 'Pakistan and the US war on terror', [(_IA, 'National Response to Extremism and Terrorism'), (_IA, 'Relations with Major Global Powers and Emerging Power Centres')]),
+ ('XIV', 'Foreign policy of Pakistan after 9/11', [(_IA, 'Determinants, Objectives and Evolution of the Foreign Policy of Pakistan'), (_CA, 'Pakistan\'s Relations with the US, China, EU and Russia')]),
+ ('XV', 'Evolution of the democratic system in Pakistan', [(_CL, 'Constitutional History of Pakistan'), (_CL, 'Constitution of Pakistan and Its Fundamental Principles')]),
+ ('XVI', 'Ethnic issues and national integration', [(_P2, 'National Identity'), (_CA, 'Regional Disparities')]),
+ ('XVII', 'Hydro-politics: water issues in the domestic and regional context', [(_CA, 'Water Scarcity'), (_IA, 'Security, Kashmir, Water, Economic, Trade and Maritime Diplomacy')]),
+ ('XVIII', 'Pakistan’s national interest', [(_IA, 'Determinants, Objectives and Evolution of the Foreign Policy of Pakistan'), (_IR, 'International Political Security: Security, Power, Balance of Power, Foreign Policy and Sovereignty')]),
+ ('XIX', 'Challenges to sovereignty', [(_IA, 'Hybrid, Grey-Zone, Information and Emerging Forms of Warfare'), (_IA, 'External Security Environment, Strategic Position and Defence Doctrine')]),
+ ('XX', 'Pakistan’s energy problems and their effects', [(_IA, 'Economic, Energy, Water and Food Security'), (_EC, 'Structural Challenges and Reform')]),
+ ('XXI', 'Pakistan’s relations with neighbours (excluding India)', [(_CA, 'Pakistan\'s Relations with Neighbouring Countries'), (_IA, 'Relations with Neighbouring and Regional Countries')]),
+ ('XXII', 'Pakistan and India relations since 1947', [(_CA, 'Relations with India, including the Kashmir Dispute'), (_IR, 'South Asia: Peace Processes, India-Pakistan Relations and Afghanistan')]),
+ ('XXIII', 'The Kashmir issue', [(_CA, 'Relations with India, including the Kashmir Dispute'), (_IA, 'Security, Kashmir, Water, Economic, Trade and Maritime Diplomacy')]),
+ ('XXIV', 'The war in Afghanistan since 1979, its impact on Pakistan and the challenges after 2014', [(_IR, 'South Asia: Peace Processes, India-Pakistan Relations and Afghanistan'), (_IA, 'Relations with Neighbouring and Regional Countries')]),
+ ('XXV', 'Proxy wars: role of external elements', [(_IA, 'Hybrid, Grey-Zone, Information and Emerging Forms of Warfare'), (_IA, 'Internal Security: Extremism, Terrorism, Sectarianism, Crime and Civil Unrest')]),
+ ('XXVI', 'Economic conditions of Pakistan: the latest Economic Survey, the previous and current budgets, problems and performance of the major sectors', [(_EC, 'Fiscal and Monetary Policy and Inflation'), (_EC, 'Public and External Debt'), (_CA, 'Pakistan Current Affairs 2026: Economy and Finance')]),
+ ('XXVII', 'Recent constitutional and legal debates, the latest amendments, important legislation, legal cases and the role of the higher courts', [(_CL, 'Recent Constitutional Debates'), (_CL, 'Constitutional Cases')]),
+ ('XXVIII', 'Prevailing social problems of Pakistan and strategies to deal with them: poverty, education, health and sanitation', [(_P2, 'Social Problems of Pakistan'), (_EC, 'Poverty and Development Challenges'), (_EC, 'The Social Sector')]),
+]
+def _pa_links(keys):
+    out = []
+    for k in keys:
+        if k not in TOPIC: print('WARNING: PA_SYL topic not found:', k); continue
+        out.append(f'<a href="{TOPIC[k][1]["path"]}">{e(k[1])}</a>')
+    return ' · '.join(out)
+PA_TBL = ('<h3>The official syllabus, topic by topic</h3><p class="note">FPSC lists 28 topics for Pakistan Affairs. Each one below links to the notes and MCQs on Justujuu that cover it.</p>'
+          + tbl(['No.', 'FPSC syllabus topic', 'Prepare on Justujuu'], [[r, e(t), _pa_links(ks)] for r, t, ks in PA_SYL]))
+comp_secs = ''.join(f'''<section class="band{" soft" if i % 2 == 0 else ""}" id="{k}"><div class="wrap prose" style="max-width:1000px"><h2>{i + 1}. {e(t)}</h2>{ol(items)}{PA_TBL if k == 'pa' else ''}
 <p class="pract"><b>Official syllabus:</b> {_syl_links(k)}</p>
 <p class="pract"><b>Practise on Justujuu:</b> {pr}</p></div></section>''' for i, (k, t, items, pr) in enumerate(CSS_COMP))
 _cpp = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json'), encoding='utf-8')) if CSSSYL and os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json')) else None
