@@ -1040,6 +1040,9 @@ UPCOMING = [
  {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
   'phases': [('2026-12-24', 'Result of the 15 November LAT expected on 24 December 2026'), ('2027-03-31', 'Next LAT: 2027 dates to be announced by ETC on etc.hec.gov.pk')],
   'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
+ {'org': 'AJK (NTS)', 'title': 'AJK Education Department: 92 posts', 'sub': 'Stenographer, Junior Clerk, Lab Assistant, Computer Assistant · test syllabus awaited', 'new': True,
+  'phases': [('2026-12-25', 'Last date to apply: 25 December 2026 (online on nts.org.pk)'), ('2027-06-30', 'NTS screening test: syllabus and date to be announced; preparation on Justujuu coming soon')],
+  'links': [('ajk-education-jobs-2026.html', 'Posts, seats and how to apply'), ('typing-test.html', 'Typing speed test')]},
  {'org': 'PSCA (NTS)', 'title': 'Police Communication Officer, Punjab Safe Cities Authority', 'sub': '294 posts · PKR 85,000 a month · apply on nts.org.pk',
   'phases': [('2026-12-15', 'Last date to apply: 15 December 2026 (pay the Rs 1,150 fee within 15 days of the advertisement)'), ('2027-06-30', 'Computer-based test by NTS: date to be announced; roll number slips a week before')],
   'links': [('exams/psca-police-communication-officer-2026.html', 'PCO mock test'), ('typing-test.html', 'Typing speed test'), ('english/essay-examiner.html', 'Essay examiner')]},
@@ -1076,7 +1079,7 @@ def up_card(u):
     first = u['phases'][0][1]
     links = ''.join(f'<a class="btn{" red" if i == 0 else " ghost"}" href="{h}">{e(l)}</a>' for i, (h, l) in enumerate(u['links']))
     return (f'<article class="up{" pin" if u.get("pin") else ""}" data-phases="{e(ph)}"{" data-pin=\"1\"" if u.get("pin") else ""}><div class="up-top"><span class="org">{e(u["org"])}</span><span class="left" hidden></span></div>'
-            f'<h3>{e(u["title"])}</h3><p class="up-sub">{e(u["sub"])}</p><p class="up-when">{e(first)}</p><div class="btns">{links}</div></article>')
+            f'<h3>{"<span class=\"newtag\">New</span> " if u.get("new") else ""}{e(u["title"])}</h3><p class="up-sub">{e(u["sub"])}</p><p class="up-when">{e(first)}</p><div class="btns">{links}</div></article>')
 for _u in UPCOMING:
     if _u['org'] == 'PPSC' and _u['title'].startswith('PMS'): _u['pin'] = True   # owner: PMS always first
 UPCOMING.sort(key=lambda u: 0 if u.get('pin') else 1)
@@ -1125,6 +1128,7 @@ home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="ki
 <a class="tile t-law" href="law-gat.html"><b>LAW-GAT and LAT</b><span>Law tests by HEC: notes, MCQs and mocks</span></a>
 <a class="tile t-sc" href="supreme-court.html"><b>Supreme Court jobs</b><span>Notes and a mock test for every post</span></a>
 <a class="tile t-hat" href="hat.html"><b>HEC HAT</b><span>Verbal, analytical and quantitative reasoning</span></a>
+<a class="tile t-ajk" href="ajk-education-jobs-2026.html"><b>🆕 AJK Education jobs (NTS)</b><span>92 posts · apply by 25 December · preparation soon</span></a>
 <a class="tile t-app" href="app.html"><b>📲 Get the Justujuu app</b><span>Install on your phone · practise offline</span></a>
 <a class="tile t-all" href="exams.html"><b>All exams and jobs ›</b><span>PPSC, FPSC, NTS, ETC and more</span></a>
 </div></div></section>
@@ -1317,7 +1321,7 @@ ex = [
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
     f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css-written.html">CSS 2027 written exam: 7-week plan</a><a class="btn" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
-exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justujuu on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><div class="soonbox"><b><span class="newtag">New</span> AJK Elementary and Secondary Education: 92 posts through NTS</b><p>Stenographer (B-14), Junior Clerk (B-11), Laboratory Assistant (B-07) and Computer Assistant (B-07). Apply on nts.org.pk by 25 December 2026. Test preparation will be uploaded here as soon as the syllabus is announced.</p><div class="btns"><a class="btn red" href="ajk-education-jobs-2026.html">Posts, seats and how to apply</a></div></div><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justujuu on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
 <p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
 write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
   '<section class="band pagehead"><div class="wrap"><h1>Exams and opportunities</h1><p>Announced posts whose syllabus is covered on this site, each with its own mock test. Below them, short guides to the main competitive exams.</p></div></section>'
@@ -1982,7 +1986,8 @@ write('revision.html', page('revision.html', 'My revision: daily challenge, mist
 # ---------- CSS at a glance ----------
 def tbl(head, rows, cls='stack'):
     th = ''.join(f'<th{" class=num" if i and h in ("Marks", "Marks allowed", "Passing marks") else ""}>{e(h)}</th>' for i, h in enumerate(head))
-    tr = ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows)
+    lab = [e(re.sub(r'<[^>]+>', '', h)) for h in head]   # mobile: each cell shows its column name (.stack td::before)
+    tr = ''.join('<tr>' + ''.join(f'<td data-l="{lab[i] if i < len(lab) else ""}">{c}</td>' for i, c in enumerate(r)) + '</tr>' for r in rows)
     return f'<table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table>'
 CSS_BASIC = [('Conducting authority', 'FPSC'), ('Qualification', 'Bachelor degree (Second Division)'), ('Age', '21–30 years'), ('Age relaxation', '2 years for specified categories'),
              ('Maximum attempts', '3'), ('Cut-off date', '31 December of preceding year'), ('Nationality', 'Pakistani'), ('Appointment', 'BS-17')]
@@ -2173,6 +2178,47 @@ PRACT = {'English Essay': '<a href="english/essay-corner.html">Essay corner</a>'
          'Pakistan Affairs': links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies', 'Pakistan Studies MCQs'), *([sjl(PS2_NAME, 'Pakistani society')] if PS2 else [])), 'Islamic Studies': links(*(['<a href="islamic-studies-css-pms.html">Notes and MCQs (CSS and PMS)</a>', '<a href="exams/css-islamic-studies.html">MCQ practice</a>'] if ISL else []), sjl('Islamic Studies', 'Islamic Studies MCQs')), 'Comparative Study of Major Religions': ''}
 def paper_row(n, f):
     return [f'<a href="{U}{f}" target="_blank" rel="noopener">{e(n)}</a>', PRACT.get(n, '')]
+# ---------- AJK Elementary and Secondary Education jobs through NTS (owner's advertisement, 11 Dec 2026) ----------
+# Syllabus not announced yet (the advertisement says it will be on www.ese.gok.pk). Preparation to be added when it is.
+AJK_ROWS = [  # district: steno m/f, junior clerk m/f, lab assistant (girls' wing), computer assistant m/f (constituencies summed)
+ ('Muzaffarabad', 0, 0, 1, 0, 0, 0, 0), ('Jhelum Valley', 0, 0, 1, 0, 0, 0, 0), ('Neelum', 0, 1, 2, 1, 0, 0, 0),
+ ('Bagh', 0, 0, 0, 2, 1, 0, 1), ('Haveli', 1, 0, 1, 1, 0, 0, 0), ('Poonch', 1, 1, 6, 5, 0, 0, 0), ('Sudhnoti', 0, 0, 7, 1, 0, 0, 1),
+ ('Kotli', 1, 0, 7, 1, 0, 0, 1), ('Mirpur', 1, 1, 3, 8, 0, 0, 4), ('Bhimber', 0, 0, 8, 12, 1, 6, 3)]
+_ajk_tot = [sum(r[i] for r in AJK_ROWS) for i in range(1, 8)]
+assert _ajk_tot == [4, 3, 36, 31, 2, 6, 10], _ajk_tot   # totals printed in the advertisement
+_z = lambda v: str(v) if v else '–'
+ajk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › AJK Education Department jobs</p>
+<h1>AJK Elementary and Secondary Education Jobs 2026 (NTS)</h1><p>The Department of Elementary and Secondary Education, Azad Government of the State of Jammu and Kashmir, has advertised 92 posts in its schools and offices: Stenographer, Junior Clerk, Laboratory Assistant and Computer Assistant. Applications are online through NTS until <b>25 December 2026</b>.</p>
+<div class="btns"><a class="btn red" href="https://www.nts.org.pk" target="_blank" rel="noopener">Apply on nts.org.pk</a><a class="btn ghost" href="#posts">Posts and seats</a><a class="btn ghost" href="typing-test.html">Typing speed test</a></div></div></section>
+<section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>The syllabus of the NTS screening test has not been announced yet; the Department says it will publish it on <a href="https://www.ese.gok.pk" target="_blank" rel="noopener">www.ese.gok.pk</a>. As soon as it is out, we will upload syllabus-wise MCQs, notes and a mock test here. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
+<h2 id="posts" style="margin-top:26px">Posts, scale and qualification</h2>
+{tbl(["Post", "Scale", "Seats", "Who can apply", "Qualification"], [
+ ["Stenographer", "B-14", "7 (male wing 4, female wing 3)", "Men and women", "Graduation with a 6-month diploma in MS Office (Word, Excel, PowerPoint); typing 40 words a minute in English and Urdu"],
+ ["Junior Clerk", "B-11", "67 (male wing 36, female wing 31)", "Men and women", "Graduation from an HEC-recognised university; typing 25 words a minute in English and Urdu"],
+ ["Laboratory Assistant", "B-07", "2 (female wing)", "Women only", "Graduation (2nd division) with science from an HEC-recognised university"],
+ ["Computer Assistant", "B-07", "16 (male wing 6, female wing 10)", "Men for the male wing, women for the female wing", "Graduation (2nd division) from an HEC-recognised university with a one-year computer course"]])}
+<h2 style="margin-top:26px">Seats by district</h2><p class="note">Seats are filled district-wise (Stenographer, Junior Clerk) and constituency-wise (Laboratory and Computer Assistant). Only candidates with the domicile of a district or constituency that has a seat can apply for it.</p>
+{tbl(["District", "Steno (M / F)", "Junior Clerk (M / F)", "Lab Asst (F)", "Computer Asst (M / F)"],
+     [[d, f"{_z(a)} / {_z(b)}", f"{_z(c)} / {_z(dd)}", _z(lab), f"{_z(cm)} / {_z(cf)}"] for d, a, b, c, dd, lab, cm, cf in AJK_ROWS]
+     + [["<b>Total</b>", "<b>4 / 3</b>", "<b>36 / 31</b>", "<b>2</b>", "<b>6 / 10</b>"]])}
+<p class="note">M and F are the male and female wings (posts in boys' and girls' institutions and offices). Computer Assistant seats: Bagh (LA-16), Sudhnoti (LA-24), Kotli (LA-12), Mirpur (LA-1, LA-2, LA-4) and Bhimber (LA-5, LA-6, LA-7); Laboratory Assistant: Bagh (LA-14) and Bhimber (LA-6). Check your constituency in the advertisement.</p>
+<h2 style="margin-top:26px">How to apply</h2><ul>
+<li>Apply online only, on <a href="https://www.nts.org.pk" target="_blank" rel="noopener">www.nts.org.pk</a>; handwritten or posted applications are not accepted.</li>
+<li>Last date: <b>25 December 2026</b>.</li>
+<li>Test fee: Rs 650 for each post, paid through 1Bill / 1Link (ATM, internet or mobile banking, Easypaisa, JazzCash or TCS counter). Apply and pay separately for each post.</li>
+<li>No documents by post; bring originals to the test or interview.</li></ul>
+<h2 style="margin-top:26px">Main conditions</h2><ul>
+<li>Upper age limit 40 years on the closing date (this already includes the general relaxation).</li>
+<li>Domicile and State Subject certificate of the district or constituency of the seat; a married woman applies on her husband's domicile and State Subject.</li>
+<li>Government servants apply through their department.</li>
+<li>Degrees and certificates must be issued before the closing date; marks are counted, not division or CGPA (convert CGPA to marks before applying).</li>
+<li>NTS screening test: at least 50% marks to pass; roll number slips on the NTS website; bring your CNIC. No TA/DA for the test or interview.</li></ul>
+<p class="notice">From the Department's advertisement (Section Officer (Admin), ESE Department, AJK; NTS helpline 051-8444441). Always confirm on <a href="https://www.nts.org.pk" target="_blank" rel="noopener">nts.org.pk</a> and <a href="https://www.ese.gok.pk" target="_blank" rel="noopener">ese.gok.pk</a> before you apply.</p>
+</div></section>
+{wa_band()}{yt_band()}"""
+write('ajk-education-jobs-2026.html', page('ajk-education-jobs-2026.html', 'AJK Education Department Jobs 2026 through NTS: 92 Posts, Last Date 25 December | Justujuu',
+      'AJK Elementary and Secondary Education Department jobs 2026 through NTS: Stenographer, Junior Clerk, Laboratory Assistant and Computer Assistant; seats by district, qualification, how to apply and last date 25 December 2026.', ajk_body, 'exams'))
+
 # ---------- CSS past papers 2016-2026, all subjects (owner's compilation, Dec 2026; parse_css_papers.py -> css_papers.json + assets/files/css-papers) ----------
 _CPF = os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json')
 CSSPP = json.load(open(_CPF, encoding='utf-8')) if os.path.exists(_CPF) else None

@@ -617,3 +617,9 @@ body.standalone .fbfloat{bottom:12px}
 .notes ol.fns li{margin:.25em 0}
 .notes sup a{text-decoration:none;font-size:11px;padding:0 1px}
 .notes .sumbox>:first-child{margin-top:0}.notes .sumbox>:last-child{margin-bottom:0}
+
+/* announcement highlight (AJK jobs, Dec 2026) */
+.soonbox{margin:6px 0 10px;padding:16px 18px;border-radius:12px;background:#fff7d6;border:2px solid #f0b400;color:#3a2c00}
+.soonbox b{font-size:18px;display:block;margin-bottom:4px}.soonbox p{margin:4px 0 0}.soonbox a{color:#7a4b00;font-weight:600}.soonbox .btns{margin-top:12px}
+.newtag{display:inline-block;background:#d23f5a;color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:999px;vertical-align:middle;text-transform:uppercase}
+.t-ajk{background:linear-gradient(135deg,#0c6b3a,#0a8f5a);box-shadow:0 0 0 3px #f0b400 inset}
