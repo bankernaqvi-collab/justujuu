@@ -199,13 +199,30 @@ if IA:
 _EPF = os.path.join(os.path.dirname(SRC_JSON), 'precis.json')
 EPC = json.load(open(_EPF, encoding='utf-8')) if os.path.exists(_EPF) else None
 EPC_NAME = EPC['subject'] if EPC else None
-EPC_NOTE = ('For the CSS paper English (Precis and Composition) and the PMS English paper. Questions marked “Theme of a past CSS question” use words or patterns '
+# The PMS edition of the same notes and MCQs (owner, 11 Dec 2026; parse_pmsenglish.py -> pmsenglish.json) is a superset: the same text plus a
+# Verbs topic, proverbs, capital letters and two 20-mark translation passages, and a guide to the PPSC paper. It becomes the subject (its
+# topic order and cross-references), with any CSS-edition questions it lacks added to the matching topic.
+_PMF = os.path.join(os.path.dirname(SRC_JSON), 'pmsenglish.json')
+EPC_PMS_GUIDE = ''
+if EPC and os.path.exists(_PMF):
+    _pm = json.load(open(_PMF, encoding='utf-8'))
+    _css = {t['name']: t for t in EPC['topics']}
+    _ren = {'Phrasal Verbs, Idioms and Proverbs': 'Phrasal Verbs and Idioms'}
+    for t in _pm['topics']:
+        old = _css.pop(_ren.get(t['name'], t['name']), None)
+        if old:
+            seen = {q['q'] for q in t['qs']}
+            t['qs'] += [q for q in old['qs'] if q['q'] not in seen]
+    assert not _css, f'CSS English topics with no PMS match: {list(_css)}'
+    EPC = {'subject': EPC['subject'], 'topics': _pm['topics']}
+    EPC_PMS_GUIDE = _pm.get('guide', '')
+EPC_NOTE = ('For the CSS paper English (Precis and Composition) and PMS Paper IV (English: precis, comprehension and translation). Questions marked “Theme of a past CSS question” use words or patterns '
             'set in the CSS 2026 paper (checked against the paper itself).')
 if EPC:
     _i = next((i for i, x in enumerate(data) if x['name'] == 'English'), len(data) - 1)
     data.insert(_i + 1, {'name': EPC_NAME, 'epc': True,
                          'topics': [{'name': t['name'], 'qs': t['qs'], 'notice': EPC_NOTE} for t in EPC['topics']],
-                         'notes_intro': 'Notes for the CSS English (Precis and Composition) paper, following the FPSC syllabus: precis, comprehension, vocabulary, grammar, punctuation, idioms, sentence correction, pairs and grouping of words, and translation from Urdu, with rules, word lists, worked examples and practice plans.'})
+                         'notes_intro': 'Notes for the CSS English (Precis and Composition) paper and PMS Paper IV, following the FPSC and PPSC syllabi: precis, comprehension, vocabulary, grammar, punctuation, idioms, sentence correction, pairs and grouping of words, and translation from Urdu, with rules, word lists, worked examples and practice plans.'})
     for t in EPC['topics']:
         if t['notes']: NOTES[f"{EPC_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
 
@@ -800,7 +817,7 @@ if POLSCI:   # CSS Political Science: each paper opens with 20 MCQs (20 marks, 3
              ('Government and politics in Pakistan', 4, _P('Government and Politics in Pakistan'), []),
              ('International relations', 4, _P('International Relations'), [])]))
 if EPC:   # CSS English (Precis and Composition): Part I has 20 MCQs (20 marks, 30 minutes, no negative mark)
-    _P = lambda *nums: [(EPC_NAME, EPC['topics'][n - 1]['name']) for n in nums]
+    _P = lambda *names: [(EPC_NAME, n) for n in names if (EPC_NAME, n) in TOPIC]
     EXAMS.append({'slug': 'css-english-precis-composition', 'short': 'CSS English (Precis and Composition)', 'org': 'FPSC', 'practice': True,
       'title': 'CSS English (Precis and Composition): MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
       'intro': 'English (Precis and Composition) is a compulsory 100-mark CSS paper. Part I has 20 MCQs in 30 minutes with no negative marking; in 2026 all twenty were synonyms and antonyms. Part II (80 marks) is written: precis, comprehension, sentence correction, punctuation and prepositions, pairs of words and translation from Urdu. This practice puts vocabulary first and adds grammar and usage from the written part.',
@@ -808,10 +825,21 @@ if EPC:   # CSS English (Precis and Composition): Part I has 20 MCQs (20 marks, 
       'source': 'FPSC scheme and syllabus of the Competitive Examination; the CSS 2026 paper of English (Precis and Composition).',
       'extra': '<h3>Notes and the written part</h3><p>Notes on every syllabus topic, and the CSS English module for timed precis, comprehension and translation practice.</p><p><a class="btn" href="../english-precis-composition.html">Precis and Composition: notes and MCQs</a> <a class="btn" href="../english/precis-corner.html">Precis and Composition corner</a></p>',
       'note': 'Twelve vocabulary questions keep the weight of the real Part I; the other eight come from grammar and usage. The split is our estimate; FPSC gives none.',
-      'areas': [('Vocabulary: synonyms and antonyms', 12, _P(3), ['english-vocabulary']),
-                ('Grammar: tenses, articles, prepositions and conjunctions', 4, _P(4, 5, 6, 7), []),
-                ('Punctuation and sentence correction', 2, _P(8, 10), []),
-                ('Idioms, pairs and grouping of words', 2, _P(9, 11, 12), [])]})
+      'areas': [('Vocabulary: synonyms and antonyms', 12, _P('Vocabulary: Synonyms and Antonyms'), ['english-vocabulary']),
+                ('Grammar: tenses, verbs, articles, prepositions and conjunctions', 4, _P('Tenses and Subject-Verb Agreement', 'Verbs', 'Articles and Determiners', 'Prepositions', 'Conjunctions and Sentence Structure'), []),
+                ('Punctuation and sentence correction', 2, _P('Punctuation', 'Sentence Correction'), []),
+                ('Idioms, pairs and grouping of words', 2, _P('Phrasal Verbs, Idioms and Proverbs', 'Pairs of Words', 'Grouping of Words'), [])]})
+    EXAMS.append({'slug': 'ppsc-pms-english', 'short': 'PMS English (Paper IV)', 'org': 'PPSC', 'practice': True,
+      'title': 'PPSC PMS 2026: English Paper (Paper IV)', 'badge': 'Phase II paper: dates awaited', 'closing': '30 November 2026 (closed)',
+      'intro': 'English (precis, comprehension, grammar and translation) is Paper IV of PPSC’s Combined Competitive Examination: 100 marks in three hours, all written. It has a precis, a comprehension passage, grammar and vocabulary, sentence correction (including capital letters), grouping and pairs of words with idioms and proverbs, and a translation of an Urdu passage into English. This practice drills the grammar, vocabulary, idioms and proverbs that every part of the paper needs.',
+      'facts': PMS_FACTS[:2] + [('Paper', 'Paper IV, 100 marks, written (3 hours)')] + PMS_FACTS[2:], 'source': PMS_SRC,
+      'extra': PMS_SYL_LINK + '<h3>Notes and the written part</h3><p>Notes on every topic, with the PPSC paper’s pattern and a plan for the three hours, and timed precis and translation practice in the CSS English module (the skills are the same).</p><p><a class="btn" href="../english-precis-composition.html#pms">English: notes, MCQs and the PPSC paper</a> <a class="btn ghost" href="../english/precis-corner.html">Precis and Composition corner</a></p>',
+      'full': 25, 'mins': 30,
+      'areas': [('Grammar: tenses, verbs, articles, prepositions and conjunctions', 10, _P('Tenses and Subject-Verb Agreement', 'Verbs', 'Articles and Determiners', 'Prepositions', 'Conjunctions and Sentence Structure'), ['english-grammar']),
+                ('Punctuation, capitals and sentence correction', 4, _P('Punctuation', 'Sentence Correction'), []),
+                ('Vocabulary: synonyms and antonyms', 6, _P('Vocabulary: Synonyms and Antonyms'), ['english-vocabulary']),
+                ('Idioms, proverbs, pairs and grouping of words', 5, _P('Phrasal Verbs, Idioms and Proverbs', 'Pairs of Words', 'Grouping of Words'), [])],
+      'note': 'Paper IV is a written paper with no MCQ part, so this is practice for the grammar and vocabulary it tests, not a mock of the paper. The split is our choice.'})
 if IA:   # PMS Paper IX: International Affairs (25 MCQs + 75 written): MCQ practice in PPSC's three parts
     _pk = lambda *names: [k for k in names if k in TOPIC]
     _ia = lambda *nums: _pk(*[(IA_NAME, IA['topics'][n - 1]['name']) for n in nums])
@@ -2287,10 +2315,11 @@ if POLSCI:   # Political Science hub: exam guide, topics by paper, MCQ practice
     write('political-science.html', page('political-science.html', 'Political Science for CSS and PMS: Notes, MCQs and Exam Guide | Justujuu',
           'Free CSS and PMS Political Science preparation: notes on the full FPSC syllabus (Paper I and II), MCQs with explanations, past CSS questions, answer outlines and MCQ practice tests.', ps_body, 'css'))
 if EPC:   # English Precis and Composition hub: paper guide, topics by part, MCQ practice
-    def _epc_rows(nums):
+    def _epc_rows(names):
         out = ''
-        for n in nums:
-            _s, _t = TOPIC[(EPC_NAME, EPC['topics'][n - 1]['name'])]
+        for n in names:
+            if (EPC_NAME, n) not in TOPIC: continue
+            _s, _t = TOPIC[(EPC_NAME, n)]
             nb = f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["npath"]}">Notes</a>' if _t['note'] else ''
             out += f'<div class="topic"><a class="t" href="{_t["path"]}">{e(_t["name"])}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["path"]}#testmount">Test</a></div>'
         return out
@@ -2302,19 +2331,25 @@ if EPC:   # English Precis and Composition hub: paper guide, topics by part, MCQ
         ['Punctuation and prepositions', 'Punctuate a paragraph, and fill in prepositions in five sentences (2026 pattern)', '10'],
         ['Pairs of words', 'Use five of eight confusable pairs in sentences that show the difference', '10'],
         ['Translation', 'Urdu into English, keeping figurative and idiomatic expressions (a short paragraph in 2026)', '10']])
+    _pg = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', EPC_PMS_GUIDE, flags=re.S)
+    _pg = re.sub(r'<(/?)h3', r'<\1h4', _pg)
+    _pg = re.sub(r'<(/?)h2', r'<\1h3', _pg)
+    _epc_pms = (f'<section class="band" id="pms"><div class="wrap prose" style="max-width:1000px"><h2>PMS Paper IV: the PPSC English paper</h2>'
+                f'<p>PPSC’s English paper (precis, comprehension, grammar and translation) tests the same skills as the CSS paper, with a few differences set out below. All the notes and MCQs on this page serve both.</p>'
+                f'<div class="btns"><a class="btn red" href="exams/ppsc-pms-english.html">PMS Paper IV practice (25 MCQs)</a><a class="btn ghost" href="pms-syllabus.html">PMS syllabus</a></div>{_pg}</div></section>') if EPC_PMS_GUIDE else ''
     epc_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="english.html">CSS English</a> › Precis and Composition</p>
-<h1>English Precis and Composition: Notes, MCQs and Paper Guide</h1><p>English (Precis and Composition) is a compulsory 100-mark CSS paper, and PMS has an English paper of the same kind. Here are notes on every topic of the FPSC syllabus, with rules, word lists and worked examples, MCQs with an explanation for every answer, and MCQ practice for Part I.</p>
-<div class="btns"><a class="btn red" href="exams/css-english-precis-composition.html">MCQ practice (20 MCQs, 30 minutes)</a><a class="btn" href="english/precis-corner.html">Precis and Composition corner</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="css-past-papers/english-precis-and-composition.html">CSS past papers</a></div></div></section>
-<section class="band"><div class="wrap"><h2>Precis, comprehension and translation</h2>{_epc_rows([1, 2, 13])}</div></section>
-<section class="band soft"><div class="wrap"><h2>Vocabulary and usage</h2>{_epc_rows([3, 9, 11, 12])}</div></section>
-<section class="band"><div class="wrap"><h2>Grammar, punctuation and correction</h2>{_epc_rows([4, 5, 6, 7, 8, 10])}
+<h1>English Precis and Composition: Notes, MCQs and Paper Guide</h1><p>English (Precis and Composition) is a compulsory 100-mark CSS paper, and PMS Paper IV (PPSC) is a paper of the same kind. Here are notes on every topic of the two syllabi, with rules, word lists and worked examples, MCQs with an explanation for every answer, and MCQ practice for Part I.</p>
+<div class="btns"><a class="btn red" href="exams/css-english-precis-composition.html">MCQ practice (20 MCQs, 30 minutes)</a><a class="btn" href="english/precis-corner.html">Precis and Composition corner</a><a class="btn ghost" href="#guide">CSS paper guide</a><a class="btn ghost" href="#pms">PMS Paper IV</a><a class="btn ghost" href="css-past-papers/english-precis-and-composition.html">CSS past papers</a></div></div></section>
+<section class="band"><div class="wrap"><h2>Precis, comprehension and translation</h2>{_epc_rows(['Precis Writing', 'Reading Comprehension', 'Translation from Urdu into English'])}</div></section>
+<section class="band soft"><div class="wrap"><h2>Vocabulary and usage</h2>{_epc_rows(['Vocabulary: Synonyms and Antonyms', 'Phrasal Verbs, Idioms and Proverbs', 'Pairs of Words', 'Grouping of Words'])}</div></section>
+<section class="band"><div class="wrap"><h2>Grammar, punctuation and correction</h2>{_epc_rows(['Tenses and Subject-Verb Agreement', 'Verbs', 'Articles and Determiners', 'Prepositions', 'Conjunctions and Sentence Structure', 'Punctuation', 'Sentence Correction'])}
 <div class="btns" style="margin-top:18px"><a class="btn" href="mcqs/{slugify(EPC_NAME)}.html#testmount">Mixed test from all topics</a></div></div></section>
 <section class="band soft" id="guide"><div class="wrap prose"><h2>The paper, question by question</h2>{_epc_guide}
 <h3>How to prepare</h3><ul><li>Learn ten new words a day from the word lists in the Vocabulary notes, with their opposites: Part I is all vocabulary in recent papers.</li><li>Write one precis and one comprehension a week against the clock, then check them with the rules in the notes.</li><li>Keep a notebook of your own mistakes in tense, articles and prepositions; most correction sentences test the same few rules.</li><li>Translate a short Urdu paragraph twice a week, aiming for natural English, not word-for-word.</li><li>For timed exercises checked on the spot and full mock papers, use the <a href="english/precis-corner.html">Precis and Composition corner</a> of the CSS English module.</li></ul>
 <p class="note">Pass mark: 40% in this paper. Check the latest pattern on the FPSC website close to your exam.</p></div></section>
-{yt_band()}"""
-    write('english-precis-composition.html', page('english-precis-composition.html', 'CSS English Precis and Composition: Notes, MCQs and Paper Guide | Justujuu',
-          'Free CSS English (Precis and Composition) preparation: notes on every FPSC syllabus topic, MCQs with explanations, synonyms and antonyms practice, and a question-by-question paper guide.', epc_body, 'english'))
+{_epc_pms}{yt_band()}"""
+    write('english-precis-composition.html', page('english-precis-composition.html', 'English Precis and Composition for CSS and PMS: Notes, MCQs and Paper Guide | Justujuu',
+          'Free CSS English (Precis and Composition) and PMS Paper IV English preparation: notes on every FPSC syllabus topic, MCQs with explanations, synonyms and antonyms practice, and a question-by-question paper guide.', epc_body, 'english'))
 if IA:   # PMS International Affairs hub: all thirty syllabus topics by part; MCQ topics and notes-only chapters
     def _ia_rows(part):
         out = ''
@@ -2505,7 +2540,7 @@ PMS_PAPERS = [
  ('II', 'Mental Ability and Reasoning Test (MART): logical and analytical reasoning, quantitative and numerical processing, reading and verbal comprehension, decision-making and problem-solving', 'MCQs',
   ('<a href="pms-mental-ability.html">Paper II preparation</a> · <a href="pms-mental-ability-guide.html">study guide</a> · <a href="exams/ppsc-pms-mental-ability.html">mock test</a>' if MART else links(sjl('HAT Analytical Reasoning', 'Analytical reasoning'), sjl('HAT Quantitative Reasoning', 'Quantitative reasoning'), sjl('HAT Verbal Reasoning', 'Verbal reasoning'), sjl('Basic Mathematics')))),
  ('III', 'English Essay', 'Subjective', '<a href="english/essay-corner.html">Essay corner</a> · <a href="english/essay-examiner.html">Essay examiner</a>'),
- ('IV', 'English (Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="english/precis-corner.html">Precis and Composition corner</a> · ' + ('<a href="english-precis-composition.html">Precis and Composition notes and MCQs</a> · ' if EPC else '') + sjl('English', 'English MCQs')),
+ ('IV', 'English (Precis, Comprehension, Grammar, Translation)', 'Subjective', ('<a href="english-precis-composition.html#pms">English notes, MCQs and the PPSC paper</a> · <a href="exams/ppsc-pms-english.html">Paper IV practice</a> · ' if EPC else '') + '<a href="english/precis-corner.html">Precis and Composition corner</a>'),
  ('V', 'Urdu (Essay, Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="notes/urdu-zaban-o-adab.html">Urdu notes</a> · <a href="exams/ppsc-pms-urdu.html">Urdu MCQ practice</a>'),
  ('VI', 'Islamic Studies (Ethics for non-Muslim candidates)', '25 MCQs + 75 subjective', links(*(['<a href="islamic-studies-css-pms.html">Islamic Studies notes and MCQs</a>', '<a href="exams/ppsc-pms-islamic-studies.html">Paper VI MCQ practice</a>'] if ISL else []), sjl('Islamic Studies', 'Islamic Studies GK MCQs'))),
  ('VII', 'Pakistan Studies-I: the independence movement and ideology, political and constitutional development, and the administrative and legal systems', '25 MCQs + 75 subjective', links(sjl('Pre-Partition History', 'Pre-partition history notes and MCQs'), '<a href="exams/ppsc-pms-pakistan-studies-1.html">Paper VII MCQ practice</a>', sjl('Pakistan Studies', 'Pakistan Studies and the four leaders'))),
@@ -2592,7 +2627,7 @@ pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 {tbl(["Paper", "Subject", "Type", "Prepare on Justujuu"], [[p, e(s) if '<' not in s else s, t, pr] for p, s, t, pr in PMS_PAPERS])}
 <ul><li><b>Two phases (PPSC notice, 4 December 2026):</b> Phase I is the General Knowledge paper, tentatively on Sunday 10 January 2027. Only candidates who pass it are called for the remaining papers in Phase II. <a href="pms-gk.html">See the GK preparation plan</a>.</li><li>Every paper carries 100 marks. Papers VI to X each have 25 marks of MCQs and 75 marks of written questions.</li><li>Papers I to X are compulsory; Paper XI is one optional subject.</li></ul></div></section>
 <section class="band" id="official"><div class="wrap prose" style="max-width:1000px"><h2>PPSC’s syllabus for each paper</h2><p>PPSC has issued a detailed syllabus for each compulsory paper of CCE 2026. Open a paper to see what it covers, download PPSC’s own syllabus, and go to its preparation on Justujuu.</p>
-{PMS_OFFICIAL_HTML}<p class="note">PPSC says the topics are a guide only and not a complete list; each syllabus also suggests books (see the PDFs). Paper IV (English: precis, composition and translation) and the optional subjects are not included here yet.</p></div></section>
+{PMS_OFFICIAL_HTML}<p class="note">PPSC says the topics are a guide only and not a complete list; each syllabus also suggests books (see the PDFs). Paper IV (English) is covered on the <a href="english-precis-composition.html#pms">English Precis and Composition page</a>; the optional subjects are not included here yet.</p></div></section>
 <section class="band soft" id="qualify"><div class="wrap prose"><h2>Qualifying marks</h2>
 {tbl(["Requirement", "Passing marks"], [["Mental Ability and Reasoning Test (Paper II)", "33%"], ["Every other paper", "40%"], ["Written aggregate, to be called for interview", "50%"], ["Interview", "50%"]])}
 <p class="note">Wrong MCQ answers carry negative marking (one quarter of a mark for each wrong answer, as stated for the General Knowledge paper). Confirm the rules in the advertisement and on the PPSC website.</p></div></section>
