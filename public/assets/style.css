@@ -172,6 +172,7 @@ table.an td:nth-child(3){white-space:nowrap}
 .notes{max-width:780px}
 .notes h2{margin-top:1.5em;font-size:24px}
 .notes p strong:only-child{display:block;margin-top:1.3em;font-size:18px;color:var(--blue)}
+.notes p.inl strong:only-child{display:inline;margin-top:0;font-size:inherit;color:inherit}
 .notes ul,.notes ol{padding-left:1.3em}.notes li{margin:.35em 0}
 .notes .scroll{margin:12px 0 20px;border:1px solid var(--line);border-radius:10px}
 .notes table{font-size:15px}.notes th{background:var(--soft)}

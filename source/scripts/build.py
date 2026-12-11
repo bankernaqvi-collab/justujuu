@@ -167,6 +167,21 @@ if IR:
     for t in IR['topics']:
         if t['notes']: NOTES[f"{IR_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
 
+# ---------- English Precis and Composition (owner's CSS notes + MCQs, 11 Dec 2026; parse_precis.py -> precis.json) ----------
+# CSS compulsory paper (100 marks: 20 MCQs + 80 written); also the PMS English paper (Paper IV). Placed after the English subject.
+_EPF = os.path.join(os.path.dirname(SRC_JSON), 'precis.json')
+EPC = json.load(open(_EPF, encoding='utf-8')) if os.path.exists(_EPF) else None
+EPC_NAME = EPC['subject'] if EPC else None
+EPC_NOTE = ('For the CSS paper English (Precis and Composition) and the PMS English paper. Questions marked “Theme of a past CSS question” use words or patterns '
+            'set in the CSS 2026 paper (checked against the paper itself).')
+if EPC:
+    _i = next((i for i, x in enumerate(data) if x['name'] == 'English'), len(data) - 1)
+    data.insert(_i + 1, {'name': EPC_NAME, 'epc': True,
+                         'topics': [{'name': t['name'], 'qs': t['qs'], 'notice': EPC_NOTE} for t in EPC['topics']],
+                         'notes_intro': 'Notes for the CSS English (Precis and Composition) paper, following the FPSC syllabus: precis, comprehension, vocabulary, grammar, punctuation, idioms, sentence correction, pairs and grouping of words, and translation from Urdu, with rules, word lists, worked examples and practice plans.'})
+    for t in EPC['topics']:
+        if t['notes']: NOTES[f"{EPC_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
+
 # ---------- LAW-GAT (HEC Law Graduate Assessment Test) ----------
 GAT = json.load(open(sys.argv[8], encoding='utf-8')) if len(sys.argv) > 8 else None
 GAT_NAME = 'LAW-GAT'
@@ -269,6 +284,7 @@ def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
     if sj.get('gat'): return (up + 'law-gat.html', 'LAW-GAT', 'gat')
     if sj.get('law'): return (up + 'law.html', 'Law', 'law')
     if sj.get('polsci'): return (up + 'political-science.html', 'Political Science', 'css')
+    if sj.get('epc'): return (up + 'english-precis-composition.html', 'English Precis and Composition', 'english')
     if sj.get('ir'): return (up + 'international-relations.html', 'International Relations', 'css')
     if sj.get('islcp'): return (up + 'islamic-studies-css-pms.html', 'Islamic Studies for CSS and PMS', 'css')
     if sj.get('gsa'): return (up + 'general-science-ability.html', 'General Science and Ability', 'css')
@@ -755,6 +771,19 @@ if POLSCI:   # CSS Political Science: each paper opens with 20 MCQs (20 marks, 3
              ('Political movements in colonial India', 3, _P('Political Movements in India (Colonial Period)'), []),
              ('Government and politics in Pakistan', 4, _P('Government and Politics in Pakistan'), []),
              ('International relations', 4, _P('International Relations'), [])]))
+if EPC:   # CSS English (Precis and Composition): Part I has 20 MCQs (20 marks, 30 minutes, no negative mark)
+    _P = lambda *nums: [(EPC_NAME, EPC['topics'][n - 1]['name']) for n in nums]
+    EXAMS.append({'slug': 'css-english-precis-composition', 'short': 'CSS English (Precis and Composition)', 'org': 'FPSC', 'practice': True,
+      'title': 'CSS English (Precis and Composition): MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
+      'intro': 'English (Precis and Composition) is a compulsory 100-mark CSS paper. Part I has 20 MCQs in 30 minutes with no negative marking; in 2026 all twenty were synonyms and antonyms. Part II (80 marks) is written: precis, comprehension, sentence correction, punctuation and prepositions, pairs of words and translation from Urdu. This practice puts vocabulary first and adds grammar and usage from the written part.',
+      'facts': [('Paper', 'English (Precis and Composition): 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking'), ('Pass mark', '40%')],
+      'source': 'FPSC scheme and syllabus of the Competitive Examination; the CSS 2026 paper of English (Precis and Composition).',
+      'extra': '<h3>Notes and the written part</h3><p>Notes on every syllabus topic, and the CSS English module for timed precis, comprehension and translation practice.</p><p><a class="btn" href="../english-precis-composition.html">Precis and Composition: notes and MCQs</a> <a class="btn" href="../english/precis-corner.html">Precis and Composition corner</a></p>',
+      'note': 'Twelve vocabulary questions keep the weight of the real Part I; the other eight come from grammar and usage. The split is our estimate; FPSC gives none.',
+      'areas': [('Vocabulary: synonyms and antonyms', 12, _P(3), ['english-vocabulary']),
+                ('Grammar: tenses, articles, prepositions and conjunctions', 4, _P(4, 5, 6, 7), []),
+                ('Punctuation and sentence correction', 2, _P(8, 10), []),
+                ('Idioms, pairs and grouping of words', 2, _P(9, 11, 12), [])]})
 if IR:   # CSS International Relations: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark)
     _R = lambda *nums: [(IR_NAME, IR['topics'][n - 1]['name']) for n in nums]
     _CSS_IR = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
@@ -993,13 +1022,13 @@ EXAMS.append(
            + [(t, ACC_W[i], [(ACC, t)]) for i, t in enumerate(acc_t)],
   'note': 'The split of the 80 professional marks across topics is our practice guide, weighted towards accounting and auditing as in earlier FPSC syllabi. It is not an official breakdown.'})
 POOL = 300   # questions kept per mock section
-def _interleave(keys, tidx, tlist):
+def _interleave(keys, tidx, tlist, borrow=False):
     """Equal share for every topic: shuffle each topic, then take one question from each in turn."""
     lists = []
     for k in keys:
         sj, t = TOPIC[k]
         if k not in tidx: tidx[k] = len(tlist); tlist.append([t['name'], t['path'], t['npath']])
-        qs = [[q['q'], q['o'], q['a'], tidx[k]] + ([q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in t['qs'] if not q.get('img')]
+        qs = [[q['q'], q['o'], q['a'], tidx[k]] + ([q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in t['qs'] if not q.get('img') and not (borrow and q.get('local'))]
         rnd.shuffle(qs); lists.append(qs)
     out = []
     for row in itertools.zip_longest(*lists):
@@ -1022,7 +1051,7 @@ for ex in EXAMS:
                 if q[0] not in used: used.add(q[0]); out.append(q)
             return out
         own = _fresh(_interleave(keys, tidx, tlist))
-        rel = _fresh(_interleave(extra, tidx, tlist)) if extra else []
+        rel = _fresh(_interleave(extra, tidx, tlist, True)) if extra else []
         take = POOL - min(len(rel), int(POOL * 0.4)) if rel else POOL
         qs = own[:take]; qs += rel[:POOL - len(qs)]
         kept = {q[0] for q in qs}
@@ -1197,12 +1226,12 @@ for s in data:
     mixed = len(s['topics']) > 1
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
-<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") or s.get("polsci") or s.get("ir") or s.get("ps2") or s.get("gsa") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Notes and MCQs for the CSS General Science and Ability paper (General Knowledge Paper I, compulsory, 100 marks) on every topic of the FPSC syllabus: physical, biological, environmental and food science, information technology, and quantitative, logical and mental ability, with past questions and an explanation for every answer." if s.get("gsa") else "Notes and MCQs for the CSS Islamic Studies paper (compulsory, 100 marks) and PMS Paper VI on one combined syllabus: the introduction to Islam, the Seerah, the Pious Khilafat, human rights, civilization, Islam and the world, governance, the Islamic code of life and the sources of Islamic law, with past questions and an explanation for every answer." if s.get("islcp") else "Notes and MCQs for PMS Paper VIII, Pakistan Studies-II (society, culture, geography, climate change and disaster management), following the PPSC syllabus; also useful for CSS Pakistan Affairs. Every answer has an explanation." if s.get("ps2") else "Notes and MCQs for the CSS Political Science papers (optional Group I, 200 marks) and the PMS optional paper, following the FPSC syllabus: ten topics of Paper I and six of Paper II, with past CSS questions and an explanation for every answer." if s.get("polsci") else "Notes and MCQs for the CSS International Relations papers (optional Group I, 200 marks), following the FPSC syllabus: theory, power, security, political economy, peace and institutions in Paper I; the world wars, the Cold War and after, organisations, foreign policies, South Asia, weapons of mass destruction and today’s issues in Paper II. Past CSS questions are marked, and every answer has an explanation." if s.get("ir") else (e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
-{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + ('<a class="btn light" href="../political-science.html">Exam guide</a><a class="btn light" href="../exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-political-science-paper-2.html">Paper II MCQ practice</a>' if s.get('polsci') else '') + ('<a class="btn light" href="../international-relations.html">Exam guide</a><a class="btn light" href="../exams/css-international-relations-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-international-relations-paper-2.html">Paper II MCQ practice</a>' if s.get('ir') else '') + ('<a class="btn light" href="../exams/ppsc-pms-pakistan-studies-2.html">Paper VIII MCQ practice</a><a class="btn light" href="../pms-syllabus.html">PMS syllabus</a>' if s.get('ps2') else '') + ('<a class="btn light" href="../islamic-studies-css-pms.html">Guide</a><a class="btn light" href="../exams/css-islamic-studies.html">CSS MCQ practice</a><a class="btn light" href="../exams/ppsc-pms-islamic-studies.html">PMS Paper VI MCQ practice</a>' if s.get('islcp') else '') + ('<a class="btn light" href="../general-science-ability.html">Guide</a><a class="btn light" href="../exams/css-general-science-ability.html">MCQ practice</a>' if s.get('gsa') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
+<h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") or s.get("polsci") or s.get("ir") or s.get("epc") or s.get("ps2") or s.get("gsa") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Notes and MCQs for the CSS General Science and Ability paper (General Knowledge Paper I, compulsory, 100 marks) on every topic of the FPSC syllabus: physical, biological, environmental and food science, information technology, and quantitative, logical and mental ability, with past questions and an explanation for every answer." if s.get("gsa") else "Notes and MCQs for the CSS Islamic Studies paper (compulsory, 100 marks) and PMS Paper VI on one combined syllabus: the introduction to Islam, the Seerah, the Pious Khilafat, human rights, civilization, Islam and the world, governance, the Islamic code of life and the sources of Islamic law, with past questions and an explanation for every answer." if s.get("islcp") else "Notes and MCQs for PMS Paper VIII, Pakistan Studies-II (society, culture, geography, climate change and disaster management), following the PPSC syllabus; also useful for CSS Pakistan Affairs. Every answer has an explanation." if s.get("ps2") else "Notes and MCQs for the CSS Political Science papers (optional Group I, 200 marks) and the PMS optional paper, following the FPSC syllabus: ten topics of Paper I and six of Paper II, with past CSS questions and an explanation for every answer." if s.get("polsci") else "Notes and MCQs for the CSS International Relations papers (optional Group I, 200 marks), following the FPSC syllabus: theory, power, security, political economy, peace and institutions in Paper I; the world wars, the Cold War and after, organisations, foreign policies, South Asia, weapons of mass destruction and today’s issues in Paper II. Past CSS questions are marked, and every answer has an explanation." if s.get("ir") else "Notes and MCQs for the CSS paper English (Precis and Composition), topic by topic as in the FPSC syllabus: precis, comprehension, synonyms and antonyms, tenses, articles, prepositions, conjunctions, punctuation, idioms, sentence correction, pairs and grouping of words, and translation from Urdu. Every answer has an explanation." if s.get("epc") else (e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
+{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + ('<a class="btn light" href="../political-science.html">Exam guide</a><a class="btn light" href="../exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-political-science-paper-2.html">Paper II MCQ practice</a>' if s.get('polsci') else '') + ('<a class="btn light" href="../international-relations.html">Exam guide</a><a class="btn light" href="../exams/css-international-relations-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-international-relations-paper-2.html">Paper II MCQ practice</a>' if s.get('ir') else '') + ('<a class="btn light" href="../english-precis-composition.html">Paper guide</a><a class="btn light" href="../exams/css-english-precis-composition.html">MCQ practice</a><a class="btn light" href="../english.html">CSS English module</a>' if s.get('epc') else '') + ('<a class="btn light" href="../exams/ppsc-pms-pakistan-studies-2.html">Paper VIII MCQ practice</a><a class="btn light" href="../pms-syllabus.html">PMS syllabus</a>' if s.get('ps2') else '') + ('<a class="btn light" href="../islamic-studies-css-pms.html">Guide</a><a class="btn light" href="../exams/css-islamic-studies.html">CSS MCQ practice</a><a class="btn light" href="../exams/ppsc-pms-islamic-studies.html">PMS Paper VI MCQ practice</a>' if s.get('islcp') else '') + ('<a class="btn light" href="../general-science-ability.html">Guide</a><a class="btn light" href="../exams/css-general-science-ability.html">MCQ practice</a>' if s.get('gsa') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
-    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else 'Political Science for CSS and PMS: Notes and MCQs | Justujuu' if s.get('polsci') else 'International Relations for CSS: Notes and MCQs | Justujuu' if s.get('ir') else 'Pakistan Studies-II (PMS Paper VIII): Notes and MCQs | Justujuu' if s.get('ps2') else 'Islamic Studies for CSS and PMS: Notes and MCQs | Justujuu' if s.get('islcp') else 'CSS General Science and Ability: Notes and MCQs | Justujuu' if s.get('gsa') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
+    write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else 'Political Science for CSS and PMS: Notes and MCQs | Justujuu' if s.get('polsci') else 'International Relations for CSS: Notes and MCQs | Justujuu' if s.get('ir') else 'CSS English Precis and Composition: Notes and MCQs | Justujuu' if s.get('epc') else 'Pakistan Studies-II (PMS Paper VIII): Notes and MCQs | Justujuu' if s.get('ps2') else 'Islamic Studies for CSS and PMS: Notes and MCQs | Justujuu' if s.get('islcp') else 'CSS General Science and Ability: Notes and MCQs | Justujuu' if s.get('gsa') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
           f'Free {s["name"]} MCQs with answers, topic by topic. Practise free or take a timed test for PPSC, PMS and CSS.', body, SEC(s, '')[2], urdu=s['ur']))
 
     for ti, t in enumerate(s['topics']):
@@ -1238,6 +1267,8 @@ for s in data:
 
         if t['note']:
             nh = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', t['note']['html'], flags=re.S)
+            # "4. <strong>Lead-in.</strong> text": the bold is the paragraph's only element, but text comes before it, so keep it inline
+            nh = re.sub(r'<p>(?=[^<]*\S[^<]*<strong>[^<]*</strong>[^<]*</p>)', '<p class="inl">', nh)
             npn = []
             prevn = next((x for x in reversed(s['topics'][:ti]) if x['note']), None)
             nextn = next((x for x in s['topics'][ti+1:] if x['note']), None)
@@ -1261,6 +1292,8 @@ for s in data:
                 write(t['npath'], page(t['npath'], f'{heading}: PMS Pakistan Studies-II Notes | Justujuu', f'Notes on {t["name"]} for PMS Paper VIII (Pakistan Studies-II) and CSS Pakistan Affairs: concepts, thinkers, Census 2023 figures, constitutional articles, likely questions and practice MCQs.', nbody, 'mcqs'))
             elif s.get('polsci'):
                 write(t['npath'], page(t['npath'], f'{heading}: CSS and PMS Political Science Notes | Justujuu', f'Political Science notes on {t["name"]} for CSS (Group I optional) and PMS: thinkers, concepts and systems, with extracts, past CSS questions, answer outlines and practice MCQs.', nbody, 'css'))
+            elif s.get('epc'):
+                write(t['npath'], page(t['npath'], f'{heading}: CSS English Precis and Composition Notes | Justujuu', f'CSS English (Precis and Composition) notes on {t["name"]}: rules, examples, common mistakes and a practice plan, with MCQs and explanations.', nbody, 'english'))
             elif s.get('ir'):
                 write(t['npath'], page(t['npath'], f'{heading}: CSS International Relations Notes | Justujuu', f'CSS International Relations notes on {t["name"]}: theories, events, treaties and policies, with past CSS questions, answer outlines and practice MCQs.', nbody, 'css'))
             elif s.get('professional'):
@@ -1315,7 +1348,7 @@ for l, (lname, ldesc) in BL.LABELS.items():
     tps = []
     for sn, tn in keys:
         sj, t = TOPIC[(sn, tn)]
-        qs = [q for q in t['qs'] if not q.get('img')]; srnd.shuffle(qs)
+        qs = [q for q in t['qs'] if not q.get('img') and not q.get('local')]; srnd.shuffle(qs)
         tps.append({'name': t['name'], 'slug': t['slug'], 'url': t['path'], 'notes': bool(t['note']),
                     'qs': [[q['q'], q['o'], q['a']] + (['', q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in qs[:80]]})
     open(os.path.join(PUB, 'data', f'skill-{l}.json'), 'w', encoding='utf-8').write(json.dumps({'name': lname, 'slug': 'skill-' + l, 'topics': tps}, ensure_ascii=False, separators=(',', ':')))
@@ -1633,7 +1666,7 @@ if ENG:
     hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › CSS English</p>
 <h1>CSS English: Essay and Precis &amp; Composition</h1>
 <p>A free, complete preparation path for both compulsory CSS English papers. Log in and the module opens into two corners, one for each paper, each built level by level from the basics to full three-hour mock papers. Every exercise is checked on the spot, and your progress report shows exactly what to fix next.</p>
-<div class="btns"><button type="button" class="btn red" id="engstart">Start my preparation</button><a class="btn ghost" href="english/diagnostic.html">Diagnostic test</a><a class="btn ghost" href="english/essay-examiner.html">Essay examiner</a><a class="btn ghost" href="english/vocabulary-builder.html">Today's word</a><a class="btn ghost" href="english/my-progress.html">My progress</a><a class="btn ghost" href="#feedback">Give feedback</a></div></div></section>
+<div class="btns"><button type="button" class="btn red" id="engstart">Start my preparation</button><a class="btn ghost" href="english/diagnostic.html">Diagnostic test</a>{'<a class="btn ghost" href="english-precis-composition.html">Precis and Composition notes and MCQs</a>' if EPC else ''}<a class="btn ghost" href="english/essay-examiner.html">Essay examiner</a><a class="btn ghost" href="english/vocabulary-builder.html">Today's word</a><a class="btn ghost" href="english/my-progress.html">My progress</a><a class="btn ghost" href="#feedback">Give feedback</a></div></div></section>
 <section class="band"><div class="wrap"><div id="engsum"></div>
 <h2>Your two corners</h2><p class="note">Work in both side by side. Level 1 of each corner is open from the start; each next level opens when you finish the one before it. New here? Read <a href="english/start-here.html">Start here</a> first.</p>
 <div class="corners">{corner_cards}</div></div></section>
@@ -1653,7 +1686,7 @@ if ENG:
           'Free CSS English preparation in two corners, Essay and Precis & Composition, built level by level: lessons, extensive exercises checked on the spot, a daily vocabulary builder, mock papers and a progress report.', hub, 'english'))
     for ci, (cid, ct, cp, cd, levels) in enumerate(CORNERS):
         body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../english.html">CSS English</a> › {e(ct)}</p>
-<h1>{e(ct)}</h1><p>{e(cd)}</p><div class="btns"><a class="btn red" href="#" id="cgo" data-corner="{ci}">Start Level 1</a>{'<a class="btn ghost" href="essay-examiner.html">Essay examiner</a>' if cid == 'paper1' else ''}<a class="btn ghost" href="diagnostic.html">Diagnostic test</a><a class="btn ghost" href="my-progress.html">My progress</a></div><div id="cbar" data-corner="{ci}"></div></div></section>
+<h1>{e(ct)}</h1><p>{e(cd)}</p><div class="btns"><a class="btn red" href="#" id="cgo" data-corner="{ci}">Start Level 1</a>{'<a class="btn ghost" href="essay-examiner.html">Essay examiner</a>' if cid == 'paper1' else ('<a class="btn ghost" href="../english-precis-composition.html">Notes and MCQs by topic</a><a class="btn ghost" href="../exams/css-english-precis-composition.html">MCQ practice</a>' if EPC else '')}<a class="btn ghost" href="diagnostic.html">Diagnostic test</a><a class="btn ghost" href="my-progress.html">My progress</a></div><div id="cbar" data-corner="{ci}"></div></div></section>
 <section class="band"><div class="wrap"><p class="note">Open a level to see its lessons. Ticks show what you have studied; tags show exercises that need work. Each next level opens when you finish the one before it.</p>
 <div class="esteps" data-corner="{ci}">{levels_html(ci, '../')}</div>
 <p style="margin-top:22px"><a href="{'precis-corner' if cid == 'paper1' else 'essay-corner'}.html">Go to the {'Precis &amp; Composition' if cid == 'paper1' else 'Essay'} corner ›</a></p></div></section>
@@ -2081,7 +2114,7 @@ CSS_COMP = [
    '<b>Grouping of words (10):</b> pair twenty words by similar or opposite meaning.',
    '<b>Pairs of words (10):</b> show the difference in meaning of five confusable pairs, in sentences.',
    '<b>Translation (10):</b> ten short Urdu sentences into English, including idioms.'],
-  links('<a href="english/precis-corner.html">Precis and Composition corner</a>', '<a href="english/diagnostic.html">Diagnostic test</a>', sjl('English', 'English MCQs'))),
+  links('<a href="english/precis-corner.html">Precis and Composition corner</a>', *(['<a href="english-precis-composition.html">Notes and MCQs by topic</a>', '<a href="exams/css-english-precis-composition.html">MCQ practice</a>'] if EPC else []), '<a href="english/diagnostic.html">Diagnostic test</a>', sjl('English', 'English MCQs'))),
  ('gsa', 'General Science and Ability (100 marks)', [
    '<b>Part I, General Science (60):</b>',
    'Physical sciences: universe, galaxies, solar system, eclipses, weather; natural hazards and disaster risk management; renewable and non-renewable energy; atomic structure, bonding, radiation; ceramics, plastics, semiconductors, antibiotics, vaccines, fertilisers and pesticides.',
@@ -2200,6 +2233,35 @@ if POLSCI:   # Political Science hub: exam guide, topics by paper, MCQ practice
 {yt_band()}"""
     write('political-science.html', page('political-science.html', 'Political Science for CSS and PMS: Notes, MCQs and Exam Guide | Justujuu',
           'Free CSS and PMS Political Science preparation: notes on the full FPSC syllabus (Paper I and II), MCQs with explanations, past CSS questions, answer outlines and MCQ practice tests.', ps_body, 'css'))
+if EPC:   # English Precis and Composition hub: paper guide, topics by part, MCQ practice
+    def _epc_rows(nums):
+        out = ''
+        for n in nums:
+            _s, _t = TOPIC[(EPC_NAME, EPC['topics'][n - 1]['name'])]
+            nb = f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["npath"]}">Notes</a>' if _t['note'] else ''
+            out += f'<div class="topic"><a class="t" href="{_t["path"]}">{e(_t["name"])}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["path"]}#testmount">Test</a></div>'
+        return out
+    _epc_guide = tbl(['Question', 'What it asks', 'Marks'], [
+        ['Part I (MCQs)', '20 MCQs on an OMR sheet in the first 30 minutes, no negative marking; in 2026, ten synonyms and ten antonyms', '20'],
+        ['Precis', 'Shorten a passage (about 100 words in 2026) and give it a title: 15 for the precis, 5 for the title', '20'],
+        ['Comprehension', 'One passage, five questions of 4 marks each', '20'],
+        ['Sentence correction', 'Correct five of eight sentences with the fewest changes; two or three test punctuation', '10'],
+        ['Punctuation and prepositions', 'Punctuate a paragraph, and fill in prepositions in five sentences (2026 pattern)', '10'],
+        ['Pairs of words', 'Use five of eight confusable pairs in sentences that show the difference', '10'],
+        ['Translation', 'Urdu into English, keeping figurative and idiomatic expressions (a short paragraph in 2026)', '10']])
+    epc_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="english.html">CSS English</a> › Precis and Composition</p>
+<h1>English Precis and Composition: Notes, MCQs and Paper Guide</h1><p>English (Precis and Composition) is a compulsory 100-mark CSS paper, and PMS has an English paper of the same kind. Here are notes on every topic of the FPSC syllabus, with rules, word lists and worked examples, MCQs with an explanation for every answer, and MCQ practice for Part I.</p>
+<div class="btns"><a class="btn red" href="exams/css-english-precis-composition.html">MCQ practice (20 MCQs, 30 minutes)</a><a class="btn" href="english/precis-corner.html">Precis and Composition corner</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="css-past-papers/english-precis-and-composition.html">CSS past papers</a></div></div></section>
+<section class="band"><div class="wrap"><h2>Precis, comprehension and translation</h2>{_epc_rows([1, 2, 13])}</div></section>
+<section class="band soft"><div class="wrap"><h2>Vocabulary and usage</h2>{_epc_rows([3, 9, 11, 12])}</div></section>
+<section class="band"><div class="wrap"><h2>Grammar, punctuation and correction</h2>{_epc_rows([4, 5, 6, 7, 8, 10])}
+<div class="btns" style="margin-top:18px"><a class="btn" href="mcqs/{slugify(EPC_NAME)}.html#testmount">Mixed test from all topics</a></div></div></section>
+<section class="band soft" id="guide"><div class="wrap prose"><h2>The paper, question by question</h2>{_epc_guide}
+<h3>How to prepare</h3><ul><li>Learn ten new words a day from the word lists in the Vocabulary notes, with their opposites: Part I is all vocabulary in recent papers.</li><li>Write one precis and one comprehension a week against the clock, then check them with the rules in the notes.</li><li>Keep a notebook of your own mistakes in tense, articles and prepositions; most correction sentences test the same few rules.</li><li>Translate a short Urdu paragraph twice a week, aiming for natural English, not word-for-word.</li><li>For timed exercises checked on the spot and full mock papers, use the <a href="english/precis-corner.html">Precis and Composition corner</a> of the CSS English module.</li></ul>
+<p class="note">Pass mark: 40% in this paper. Check the latest pattern on the FPSC website close to your exam.</p></div></section>
+{yt_band()}"""
+    write('english-precis-composition.html', page('english-precis-composition.html', 'CSS English Precis and Composition: Notes, MCQs and Paper Guide | Justujuu',
+          'Free CSS English (Precis and Composition) preparation: notes on every FPSC syllabus topic, MCQs with explanations, synonyms and antonyms practice, and a question-by-question paper guide.', epc_body, 'english'))
 if IR:   # International Relations hub: guide, topics by paper, MCQ practice
     def _ir_rows(paper):
         out = ''
@@ -2238,7 +2300,7 @@ CSS_PAPERS = [  # FPSC's own question-paper files (Competitive Examination, comp
  ('2023', [('English Essay', '1783316397681_Essay.pdf'), ('English (Precis and Composition)', '1783316367641_English_P_C_subjective.pdf'), ('General Science and Ability', '1783316446932_GK-I_General_Science_and_Ability_.pdf'),
            ('Pakistan Affairs', '1783316436932_GK3_Pakistan_Affairs_.pdf'), ('Islamic Studies', '1783316519430_Islamic_Studies.pdf')]),
 ]
-PRACT = {'English Essay': '<a href="english/essay-corner.html">Essay corner</a>', 'English (Precis and Composition)': '<a href="english/precis-corner.html">Precis corner</a>',
+PRACT = {'English Essay': '<a href="english/essay-corner.html">Essay corner</a>', 'English (Precis and Composition)': '<a href="english/precis-corner.html">Precis corner</a>' + (', <a href="english-precis-composition.html">notes and MCQs</a>' if EPC else ''),
          'General Science and Ability': links(*(['<a href="general-science-ability.html">Notes and MCQs</a>', '<a href="exams/css-general-science-ability.html">MCQ practice</a>'] if GSA else [sjl('Physical Sciences', 'Science MCQs')])), 'Current Affairs': sjl('Current Affairs', 'Current Affairs MCQs'),
          'Pakistan Affairs': links(sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies', 'Pakistan Studies MCQs'), *([sjl(PS2_NAME, 'Pakistani society')] if PS2 else [])), 'Islamic Studies': links(*(['<a href="islamic-studies-css-pms.html">Notes and MCQs (CSS and PMS)</a>', '<a href="exams/css-islamic-studies.html">MCQ practice</a>'] if ISL else []), sjl('Islamic Studies', 'Islamic Studies MCQs')), 'Comparative Study of Major Religions': ''}
 def paper_row(n, f):
@@ -2360,7 +2422,7 @@ PMS_PAPERS = [
  ('II', 'Mental Ability and Reasoning Test (MART): logical and analytical reasoning, quantitative and numerical processing, reading and verbal comprehension, decision-making and problem-solving', 'MCQs',
   ('<a href="pms-mental-ability.html">Paper II preparation</a> · <a href="pms-mental-ability-guide.html">study guide</a> · <a href="exams/ppsc-pms-mental-ability.html">mock test</a>' if MART else links(sjl('HAT Analytical Reasoning', 'Analytical reasoning'), sjl('HAT Quantitative Reasoning', 'Quantitative reasoning'), sjl('HAT Verbal Reasoning', 'Verbal reasoning'), sjl('Basic Mathematics')))),
  ('III', 'English Essay', 'Subjective', '<a href="english/essay-corner.html">Essay corner</a> · <a href="english/essay-examiner.html">Essay examiner</a>'),
- ('IV', 'English (Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="english/precis-corner.html">Precis and Composition corner</a> · ' + sjl('English', 'English MCQs')),
+ ('IV', 'English (Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="english/precis-corner.html">Precis and Composition corner</a> · ' + ('<a href="english-precis-composition.html">Precis and Composition notes and MCQs</a> · ' if EPC else '') + sjl('English', 'English MCQs')),
  ('V', 'Urdu (Essay, Precis, Comprehension, Grammar, Translation)', 'Subjective', '<a href="notes/urdu-zaban-o-adab.html">Urdu notes</a> · <a href="exams/ppsc-pms-urdu.html">Urdu MCQ practice</a>'),
  ('VI', 'Islamic Studies (Ethics for non-Muslim candidates)', '25 MCQs + 75 subjective', links(*(['<a href="islamic-studies-css-pms.html">Islamic Studies notes and MCQs</a>', '<a href="exams/ppsc-pms-islamic-studies.html">Paper VI MCQ practice</a>'] if ISL else []), sjl('Islamic Studies', 'Islamic Studies GK MCQs'))),
  ('VII', 'Pakistan Studies-I: history of Pakistan before and after independence', '25 MCQs + 75 subjective', links(sjl('Pre-Partition History', 'Pre-partition history notes and MCQs'), '<a href="exams/ppsc-pms-pakistan-studies-1.html">Paper VII MCQ practice</a>', sjl('Pakistan Studies', 'Pakistan Studies and the four leaders'))),
