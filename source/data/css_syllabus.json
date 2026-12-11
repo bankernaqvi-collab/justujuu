@@ -1,0 +1,271 @@
+{
+ "updated": "7 July 2015",
+ "full": "fpsc-css-syllabus-ce-2016.pdf",
+ "subjects": {
+  "scheme": {
+   "name": "Scheme of the examination",
+   "file": "scheme.pdf",
+   "pages": 3
+  },
+  "english-essay": {
+   "name": "English Essay",
+   "file": "english-essay.pdf",
+   "pages": 1
+  },
+  "english-precis-and-composition": {
+   "name": "English (Precis and Composition)",
+   "file": "english-precis-and-composition.pdf",
+   "pages": 2
+  },
+  "general-science-and-ability": {
+   "name": "General Science and Ability",
+   "file": "general-science-and-ability.pdf",
+   "pages": 3
+  },
+  "current-affairs": {
+   "name": "Current Affairs",
+   "file": "current-affairs.pdf",
+   "pages": 2
+  },
+  "pakistan-affairs": {
+   "name": "Pakistan Affairs",
+   "file": "pakistan-affairs.pdf",
+   "pages": 3
+  },
+  "islamic-studies": {
+   "name": "Islamic Studies",
+   "file": "islamic-studies.pdf",
+   "pages": 5
+  },
+  "comparative-study-of-major-religions": {
+   "name": "Comparative Study of Major Religions",
+   "file": "comparative-study-of-major-religions.pdf",
+   "pages": 3
+  },
+  "accountancy-and-auditing": {
+   "name": "Accountancy and Auditing",
+   "file": "accountancy-and-auditing.pdf",
+   "pages": 5
+  },
+  "agriculture-and-forestry": {
+   "name": "Agriculture and Forestry",
+   "file": "agriculture-and-forestry.pdf",
+   "pages": 2
+  },
+  "anthropology": {
+   "name": "Anthropology",
+   "file": "anthropology.pdf",
+   "pages": 4
+  },
+  "applied-mathematics": {
+   "name": "Applied Mathematics",
+   "file": "applied-mathematics.pdf",
+   "pages": 2
+  },
+  "arabic": {
+   "name": "Arabic",
+   "file": "arabic.pdf",
+   "pages": 3
+  },
+  "balochi": {
+   "name": "Balochi",
+   "file": "balochi.pdf",
+   "pages": 2
+  },
+  "botany": {
+   "name": "Botany",
+   "file": "botany.pdf",
+   "pages": 3
+  },
+  "british-history": {
+   "name": "British History",
+   "file": "british-history.pdf",
+   "pages": 3
+  },
+  "business-administration": {
+   "name": "Business Administration",
+   "file": "business-administration.pdf",
+   "pages": 4
+  },
+  "chemistry": {
+   "name": "Chemistry",
+   "file": "chemistry.pdf",
+   "pages": 5
+  },
+  "computer-science": {
+   "name": "Computer Science",
+   "file": "computer-science.pdf",
+   "pages": 4
+  },
+  "constitutional-law": {
+   "name": "Constitutional Law",
+   "file": "constitutional-law.pdf",
+   "pages": 2
+  },
+  "criminology": {
+   "name": "Criminology",
+   "file": "criminology.pdf",
+   "pages": 3
+  },
+  "economics": {
+   "name": "Economics",
+   "file": "economics.pdf",
+   "pages": 3
+  },
+  "english-literature": {
+   "name": "English Literature",
+   "file": "english-literature.pdf",
+   "pages": 2
+  },
+  "environmental-sciences": {
+   "name": "Environmental Sciences",
+   "file": "environmental-sciences.pdf",
+   "pages": 3
+  },
+  "european-history": {
+   "name": "European History",
+   "file": "european-history.pdf",
+   "pages": 3
+  },
+  "gender-studies": {
+   "name": "Gender Studies",
+   "file": "gender-studies.pdf",
+   "pages": 3
+  },
+  "geography": {
+   "name": "Geography",
+   "file": "geography.pdf",
+   "pages": 3
+  },
+  "geology": {
+   "name": "Geology",
+   "file": "geology.pdf",
+   "pages": 4
+  },
+  "governance-and-public-policies": {
+   "name": "Governance and Public Policies",
+   "file": "governance-and-public-policies.pdf",
+   "pages": 4
+  },
+  "history-of-pakistan-and-india": {
+   "name": "History of Pakistan and India",
+   "file": "history-of-pakistan-and-india.pdf",
+   "pages": 2
+  },
+  "history-of-usa": {
+   "name": "History of USA",
+   "file": "history-of-usa.pdf",
+   "pages": 2
+  },
+  "international-law": {
+   "name": "International Law",
+   "file": "international-law.pdf",
+   "pages": 2
+  },
+  "international-relations": {
+   "name": "International Relations",
+   "file": "international-relations.pdf",
+   "pages": 4
+  },
+  "islamic-history-and-culture": {
+   "name": "Islamic History and Culture",
+   "file": "islamic-history-and-culture.pdf",
+   "pages": 4
+  },
+  "journalism-and-mass-communication": {
+   "name": "Journalism and Mass Communication",
+   "file": "journalism-and-mass-communication.pdf",
+   "pages": 4
+  },
+  "law": {
+   "name": "Law",
+   "file": "law.pdf",
+   "pages": 1
+  },
+  "mercantile-law": {
+   "name": "Mercantile Law",
+   "file": "mercantile-law.pdf",
+   "pages": 4
+  },
+  "muslim-law-and-jurisprudence": {
+   "name": "Muslim Law and Jurisprudence",
+   "file": "muslim-law-and-jurisprudence.pdf",
+   "pages": 2
+  },
+  "pashto": {
+   "name": "Pashto",
+   "file": "pashto.pdf",
+   "pages": 4
+  },
+  "persian": {
+   "name": "Persian",
+   "file": "persian.pdf",
+   "pages": 6
+  },
+  "philosophy": {
+   "name": "Philosophy",
+   "file": "philosophy.pdf",
+   "pages": 1
+  },
+  "physics": {
+   "name": "Physics",
+   "file": "physics.pdf",
+   "pages": 2
+  },
+  "political-science": {
+   "name": "Political Science",
+   "file": "political-science.pdf",
+   "pages": 4
+  },
+  "psychology": {
+   "name": "Psychology",
+   "file": "psychology.pdf",
+   "pages": 2
+  },
+  "public-administration": {
+   "name": "Public Administration",
+   "file": "public-administration.pdf",
+   "pages": 3
+  },
+  "punjabi": {
+   "name": "Punjabi",
+   "file": "punjabi.pdf",
+   "pages": 2
+  },
+  "pure-mathematics": {
+   "name": "Pure Mathematics",
+   "file": "pure-mathematics.pdf",
+   "pages": 2
+  },
+  "sindhi": {
+   "name": "Sindhi",
+   "file": "sindhi.pdf",
+   "pages": 4
+  },
+  "sociology": {
+   "name": "Sociology",
+   "file": "sociology.pdf",
+   "pages": 2
+  },
+  "statistics": {
+   "name": "Statistics",
+   "file": "statistics.pdf",
+   "pages": 3
+  },
+  "town-planning-and-urban-management": {
+   "name": "Town Planning and Urban Management",
+   "file": "town-planning-and-urban-management.pdf",
+   "pages": 2
+  },
+  "urdu-literature": {
+   "name": "Urdu Literature",
+   "file": "urdu-literature.pdf",
+   "pages": 2
+  },
+  "zoology": {
+   "name": "Zoology",
+   "file": "zoology.pdf",
+   "pages": 2
+  }
+ }
+}

@@ -2232,6 +2232,18 @@ def sjl(name, label=None):
 def links(*items): return ' · '.join(items)
 FPSC_SYL = 'https://fpsc.gov.pk/assets/media/2024-10-22-01-45-26-Syllabus_for_CE-2016_and_onwards.pdf'
 FPSC_PAPERS = 'https://www.fpsc.gov.pk/Schedule?section=Previous+Question+Papers%2FCSS'
+# FPSC's syllabus for CE-2016 and onwards, split per subject by split_css_syllabus.py (owner's copy, 11 Dec 2026)
+_CSF = os.path.join(os.path.dirname(SRC_JSON), 'css_syllabus.json')
+CSSSYL = json.load(open(_CSF, encoding='utf-8')) if os.path.exists(_CSF) else None
+SYL_FULL = f'assets/files/css-syllabus/{CSSSYL["full"]}' if CSSSYL else FPSC_SYL
+def syl(slug, up=''):   # this subject's part of FPSC's syllabus (PDF), or the whole syllabus on fpsc.gov.pk
+    return f'{up}assets/files/css-syllabus/{CSSSYL["subjects"][slug]["file"]}' if CSSSYL and slug in CSSSYL['subjects'] else FPSC_SYL
+COMP_SYL = {'essay': ['english-essay'], 'precis': ['english-precis-and-composition'], 'gsa': ['general-science-and-ability'], 'ca': ['current-affairs'],
+            'pa': ['pakistan-affairs'], 'is': ['islamic-studies', 'comparative-study-of-major-religions']}
+def _syl_links(k):
+    sl = COMP_SYL.get(k, [])
+    if len(sl) == 1: return f'<a href="{syl(sl[0])}" target="_blank" rel="noopener">FPSC syllabus for this paper, with recommended books (PDF)</a>'
+    return ' · '.join(f'<a href="{syl(x)}" target="_blank" rel="noopener">{e(CSSSYL["subjects"][x]["name"]) if CSSSYL else x} (PDF)</a>' for x in sl)
 def ol(items, cls=''): return (f'<ul class="{cls}">' if cls else '<ul>') + ''.join(f'<li>{x}</li>' for x in items) + '</ul>'
 CSS_COMP = [
  ('essay', 'English Essay (100 marks)', [
@@ -2289,10 +2301,14 @@ CSS_OPT = [["I", "Accountancy and Auditing, Economics, Computer Science, " + ('<
            ["VI", '<a href="law.html">Law, Constitutional Law</a>, International Law, Muslim Law and Jurisprudence, Mercantile Law, Criminology, Philosophy', "100"],
            ["VII", "Journalism and Mass Communication, Psychology, Geography, Sociology, Anthropology, Punjabi, Sindhi, Pashto, Balochi, Persian, Arabic", "100"]]
 comp_secs = ''.join(f'''<section class="band{" soft" if i % 2 == 0 else ""}" id="{k}"><div class="wrap prose" style="max-width:1000px"><h2>{i + 1}. {e(t)}</h2>{ol(items)}
+<p class="pract"><b>Official syllabus:</b> {_syl_links(k)}</p>
 <p class="pract"><b>Practise on Justujuu:</b> {pr}</p></div></section>''' for i, (k, t, items, pr) in enumerate(CSS_COMP))
+_cpp = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json'), encoding='utf-8')) if CSSSYL and os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json')) else None
+opt_syl = ''.join(f'<h3>{e(g["name"].replace("Optional ", ""))}</h3><div class="chips">' + ''.join(f'<a href="{syl(x["slug"])}" target="_blank" rel="noopener">{e(x["name"])}</a>' for x in g['subjects']) + '</div>'
+                  for g in _cpp['groups'] if not g['name'].startswith('Compulsory')) if _cpp else ''
 css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Syllabus</p>
 <h1>CSS Syllabus: All Compulsory and Optional Papers</h1><p>The full CSS written-exam syllabus set by FPSC, explained in plain words, with links to practise each paper on this site.</p>
-<div class="btns"><a class="btn red" href="css-past-papers.html">CSS past papers</a><a class="btn ghost" href="css.html">CSS at a glance</a><a class="btn ghost" href="{FPSC_SYL}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div>
+<div class="btns"><a class="btn red" href="css-past-papers.html">CSS past papers</a><a class="btn ghost" href="css.html">CSS at a glance</a><a class="btn ghost" href="{SYL_FULL}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div>
 <div class="chips" style="margin-top:14px">{''.join(f'<a href="#{k}">{e(t.split(" (")[0])}</a>' for k, t, _, _ in CSS_COMP)}<a href="#optional">Optional subjects</a></div></div></section>
 <section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Scheme of the written exam</h2>
 {tbl(["Part", "Papers", "Marks"], [["Compulsory", "Six papers of 100 marks each", "600"], ["Optional", "Subjects worth 600 marks, chosen from Groups I to VII", "600"], ["<b>Written total</b>", "", "<b>1,200</b>"]])}
@@ -2300,9 +2316,10 @@ css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 {comp_secs}
 <section class="band" id="optional"><div class="wrap prose" style="max-width:1000px"><h2>Optional subjects (600 marks)</h2>
 {tbl(["Group", "Subjects", "Marks allowed"], CSS_OPT)}
-<ul><li>Choose subjects worth 600 marks, taking no more from a group than its "marks allowed": one 200-mark subject from Group I; one 200-mark subject or two 100-mark subjects from Group II; and one subject from each of Groups III to VII.</li><li>The detailed outline of every optional subject, with its recommended books, is in FPSC's official syllabus.</li></ul>
-<div class="btns"><a class="btn" href="{FPSC_SYL}" target="_blank" rel="noopener">Open the official FPSC syllabus (PDF)</a><a class="btn ghost" href="law.html">Law papers on Justujuu</a></div></div></section>
-<section class="band soft"><div class="wrap"><p class="notice">Source: FPSC, Syllabus for the Competitive Examination (CE-2016 and onwards). The outlines above are summaries in our own words; the official PDF is the authority. Always confirm the scheme and rules with FPSC.</p></div></section>
+<ul><li>Choose subjects worth 600 marks in all, taking no more from a group than its "marks allowed": at most one 200-mark subject from Group I; at most 200 marks from Group II (one 200-mark subject or two 100-mark subjects); and at most one subject from each of Groups III to VII.</li><li>The detailed outline of every optional subject, with its recommended books, is in FPSC's official syllabus. Tap a subject below to open its part.</li></ul>
+{f'<h2 style="margin-top:26px">Official syllabus of each optional subject (PDF)</h2>{opt_syl}' if opt_syl else ''}
+<div class="btns" style="margin-top:18px"><a class="btn" href="{SYL_FULL}" target="_blank" rel="noopener">The whole FPSC syllabus (PDF)</a><a class="btn ghost" href="law.html">Law papers on Justujuu</a></div></div></section>
+<section class="band soft"><div class="wrap"><p class="notice">Source: FPSC, Revised Syllabi for the CSS Competitive Examination (CE-2016 and onwards), also on <a href="{FPSC_SYL}" target="_blank" rel="noopener">fpsc.gov.pk</a>. The outlines above are summaries in our own words; the official PDF is the authority. Always confirm the scheme and rules with FPSC.</p></div></section>
 {yt_band()}"""
 if ISL:   # Islamic Studies hub: guide (how the two syllabi are combined), topics, MCQ practice
     _rows = ''
@@ -2313,7 +2330,7 @@ if ISL:   # Islamic Studies hub: guide (how the two syllabi are combined), topic
     _guide = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', ISL['guide'], flags=re.S)
     isl_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Islamic Studies</p>
 <h1>Islamic Studies for CSS and PMS: Notes, MCQs and Guide</h1><p>Islamic Studies is a compulsory paper in both exams: 100 marks in CSS (20 MCQs, then written answers; 40 to pass) and Paper VI in PMS (25 marks of MCQs and 75 written). The two syllabi are combined here into nine topics, each with notes, verses with references, past questions, answer outlines and MCQs with explanations.</p>
-<div class="btns"><a class="btn red" href="exams/css-islamic-studies.html">CSS MCQ practice</a><a class="btn" href="exams/ppsc-pms-islamic-studies.html">PMS Paper VI MCQ practice</a><a class="btn ghost" href="#guide">How the syllabi are combined</a><a class="btn ghost" href="{FPSC_SYL}" target="_blank" rel="noopener">CSS syllabus (FPSC, PDF)</a></div></div></section>
+<div class="btns"><a class="btn red" href="exams/css-islamic-studies.html">CSS MCQ practice</a><a class="btn" href="exams/ppsc-pms-islamic-studies.html">PMS Paper VI MCQ practice</a><a class="btn ghost" href="#guide">How the syllabi are combined</a><a class="btn ghost" href="{syl('islamic-studies')}" target="_blank" rel="noopener">CSS syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>The nine topics</h2><p class="note">Each topic covers the heads of both syllabi; the notes say which head comes from CSS and which from PMS.</p>{_rows}
 <div class="btns" style="margin-top:18px"><a class="btn" href="mcqs/{slugify(ISL_NAME)}.html#testmount">Mixed test from all topics</a><a class="btn ghost" href="mcqs/{SJ_BY['Islamic Studies']['slug']}.html">General-knowledge Islamic Studies MCQs</a></div></div></section>
 <section class="band soft" id="guide"><div class="wrap"><h2>How the CSS and PMS syllabi are combined</h2><article class="notes prose">{_guide}</article>
@@ -2332,7 +2349,7 @@ if GSA:   # General Science and Ability hub: paper guide, topics by area, MCQ pr
             _rows += f'<div class="topic"><a class="t" href="{_t["path"]}">{e(t["name"])}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["path"]}#testmount">Test</a></div>'
     gsa_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › General Science and Ability</p>
 <h1>CSS General Science and Ability: Notes, MCQs and Guide</h1><p>General Science and Ability (General Knowledge Paper I) is a compulsory CSS paper of 100 marks. Here is every topic of the FPSC syllabus, with notes, recent figures, past questions, answer outlines and MCQs with explanations.</p>
-<div class="btns"><a class="btn red" href="exams/css-general-science-ability.html">MCQ practice (20 MCQs, 30 minutes)</a><a class="btn ghost" href="#guide">How the paper is set</a><a class="btn ghost" href="css-past-papers/general-science-and-ability.html">CSS past papers</a><a class="btn ghost" href="{FPSC_SYL}" target="_blank" rel="noopener">CSS syllabus (FPSC, PDF)</a></div></div></section>
+<div class="btns"><a class="btn red" href="exams/css-general-science-ability.html">MCQ practice (20 MCQs, 30 minutes)</a><a class="btn ghost" href="#guide">How the paper is set</a><a class="btn ghost" href="css-past-papers/general-science-and-ability.html">CSS past papers</a><a class="btn ghost" href="{syl('general-science-and-ability')}" target="_blank" rel="noopener">CSS syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>The 22 topics, by area</h2>{_rows}
 <div class="btns" style="margin-top:18px"><a class="btn" href="mcqs/{slugify(GSA_NAME)}.html#testmount">Mixed test from all topics</a></div></div></section>
 <section class="band soft" id="guide"><div class="wrap prose" style="max-width:1000px"><h2>How the paper is set</h2>
@@ -2356,7 +2373,7 @@ if POLSCI:   # Political Science hub: exam guide, topics by paper, MCQ practice
     _guide = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', POLSCI['guide'], flags=re.S)
     ps_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Political Science</p>
 <h1>Political Science for CSS and PMS: Notes, MCQs and Exam Guide</h1><p>Political Science is a 200-mark optional subject in Group I of the CSS examination (two papers) and one of the optional subjects for PMS Paper XI. Here are notes on the full FPSC syllabus, MCQs with explanations for every topic, past CSS questions and a guide to writing a twenty-mark answer.</p>
-<div class="btns"><a class="btn red" href="exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn" href="exams/css-political-science-paper-2.html">Paper II MCQ practice</a><a class="btn ghost" href="#guide">Exam guide</a><a class="btn ghost" href="css-past-papers/political-science.html">CSS past papers</a><a class="btn ghost" href="{FPSC_SYL}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div></div></section>
+<div class="btns"><a class="btn red" href="exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn" href="exams/css-political-science-paper-2.html">Paper II MCQ practice</a><a class="btn ghost" href="#guide">Exam guide</a><a class="btn ghost" href="css-past-papers/political-science.html">CSS past papers</a><a class="btn ghost" href="{syl('political-science')}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Paper I: political theory and institutions</h2><p class="note">Section A: Western and Muslim political thought. Section B: the state, concepts, comparative politics, participation, institutions, forms of government, ideologies and local government.</p>{_ps_rows('I')}</div></section>
 <section class="band soft"><div class="wrap"><h2>Paper II: comparative systems, Pakistan and international relations</h2><p class="note">Section A: the USA, UK, France and Germany, and global and regional integration. Section B: Turkey, Iran, Malaysia, India and China, the freedom movement, government and politics in Pakistan, and international relations.</p>{_ps_rows('II')}
 <div class="btns" style="margin-top:18px"><a class="btn" href="mcqs/{slugify(POLSCI_NAME)}.html#testmount">Mixed test from all topics</a></div></div></section>
@@ -2390,7 +2407,7 @@ if EPC:   # English Precis and Composition hub: paper guide, topics by part, MCQ
                 f'<div class="btns"><a class="btn red" href="exams/ppsc-pms-english.html">PMS Paper IV practice (25 MCQs)</a><a class="btn ghost" href="pms-syllabus.html">PMS syllabus</a></div>{_pg}</div></section>') if EPC_PMS_GUIDE else ''
     epc_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="english.html">CSS English</a> › Precis and Composition</p>
 <h1>English Precis and Composition: Notes, MCQs and Paper Guide</h1><p>English (Precis and Composition) is a compulsory 100-mark CSS paper, and PMS Paper IV (PPSC) is a paper of the same kind. Here are notes on every topic of the two syllabi, with rules, word lists and worked examples, MCQs with an explanation for every answer, and MCQ practice for Part I.</p>
-<div class="btns"><a class="btn red" href="exams/css-english-precis-composition.html">MCQ practice (20 MCQs, 30 minutes)</a><a class="btn" href="english/precis-corner.html">Precis and Composition corner</a><a class="btn ghost" href="#guide">CSS paper guide</a><a class="btn ghost" href="#pms">PMS Paper IV</a><a class="btn ghost" href="css-past-papers/english-precis-and-composition.html">CSS past papers</a></div></div></section>
+<div class="btns"><a class="btn red" href="exams/css-english-precis-composition.html">MCQ practice (20 MCQs, 30 minutes)</a><a class="btn" href="english/precis-corner.html">Precis and Composition corner</a><a class="btn ghost" href="#guide">CSS paper guide</a><a class="btn ghost" href="#pms">PMS Paper IV</a><a class="btn ghost" href="css-past-papers/english-precis-and-composition.html">CSS past papers</a><a class="btn ghost" href="{syl('english-precis-and-composition')}" target="_blank" rel="noopener">CSS syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Precis, comprehension and translation</h2>{_epc_rows(['Precis Writing', 'Reading Comprehension', 'Translation from Urdu into English'])}</div></section>
 <section class="band soft"><div class="wrap"><h2>Vocabulary and usage</h2>{_epc_rows(['Vocabulary: Synonyms and Antonyms', 'Phrasal Verbs, Idioms and Proverbs', 'Pairs of Words', 'Grouping of Words'])}</div></section>
 <section class="band"><div class="wrap"><h2>Grammar, punctuation and correction</h2>{_epc_rows(['Tenses and Subject-Verb Agreement', 'Verbs', 'Articles and Determiners', 'Prepositions', 'Conjunctions and Sentence Structure', 'Punctuation', 'Sentence Correction'])}
@@ -2491,7 +2508,7 @@ if IR:   # International Relations hub: guide, topics by paper, MCQ practice
         ['Paper II (history and issues)', 'The world between the wars, the Cold War and after; international and regional organisations and their reform; foreign policies of the USA, Russia, China, India and Pakistan and others; South Asia and Afghanistan; weapons of mass destruction; great-power policies, Kashmir and Palestine', '100: 20 MCQs (30 minutes) + 80 written']])
     ir_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › International Relations</p>
 <h1>International Relations for CSS: Notes, MCQs and Guide</h1><p>International Relations is a 200-mark optional subject in Group I of the CSS examination, in two papers. Here are notes on the full FPSC syllabus, MCQs with an explanation for every answer, past CSS questions and MCQ practice for each paper.</p>
-<div class="btns"><a class="btn red" href="exams/css-international-relations-paper-1.html">Paper I MCQ practice</a><a class="btn" href="exams/css-international-relations-paper-2.html">Paper II MCQ practice</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="css-past-papers/international-relations.html">CSS past papers</a><a class="btn ghost" href="{FPSC_SYL}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div></div></section>
+<div class="btns"><a class="btn red" href="exams/css-international-relations-paper-1.html">Paper I MCQ practice</a><a class="btn" href="exams/css-international-relations-paper-2.html">Paper II MCQ practice</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="css-past-papers/international-relations.html">CSS past papers</a><a class="btn ghost" href="{syl('international-relations')}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Paper I: theory, power and institutions</h2>{_ir_rows('I')}</div></section>
 <section class="band soft"><div class="wrap"><h2>Paper II: history, foreign policy and current issues</h2>{_ir_rows('II')}
 <div class="btns" style="margin-top:18px"><a class="btn" href="mcqs/{slugify(IR_NAME)}.html#testmount">Mixed test from all topics</a></div></div></section>
@@ -2594,8 +2611,9 @@ if CSSPP:
             chips = ''.join(f'<a href="{_pp_href(ys[y]["file"])}" target="_blank" rel="noopener">{y}</a>' if y in ys else
                             f'<a href="{FPSC_BY[(sj["name"], y)]}" target="_blank" rel="noopener" title="Opens on fpsc.gov.pk">{y} ↗</a>' for y in _all)
             prep = _pp_prep(sj['name'])
+            _sy = f'<a href="{syl(sj["slug"])}" target="_blank" rel="noopener">Syllabus (PDF)</a>' if CSSSYL and sj['slug'] in CSSSYL['subjects'] else ''
             rows += (f'<div class="ppsubj"><h3><a href="css-past-papers/{sj["slug"]}.html">{e(sj["name"])}</a></h3><div class="chips">{chips}</div>'
-                     + (f'<p class="pract"><b>Prepare on Justujuu:</b> {prep}</p>' if prep else '') + '</div>')
+                     + (f'<p class="pract"><b>Prepare on Justujuu:</b> {prep}{" · " + _sy if _sy else ""}</p>' if prep else (f'<p class="pract">{_sy}</p>' if _sy else '')) + '</div>')
         gid = slugify(g['name'])
         _blocks += f'<section class="band{" soft" if gi % 2 else ""}" id="{gid}"><div class="wrap" style="max-width:1000px"><h2>{e(g["name"])}</h2>{rows}</div></section>'
     css_pp = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Past papers</p>
@@ -2626,7 +2644,7 @@ if CSSPP:
 <section class="band"><div class="wrap" style="max-width:1000px">{f'<p class="pract" style="margin:0 0 20px"><b>Prepare on Justujuu:</b> {_up(prep)}</p>' if prep else ''}<h2>Papers by year</h2>{rows}
 {f'<p class="note" style="margin-top:14px">Coming soon: {", ".join(miss)}.</p>' if miss else ''}</div></section>
 <section class="band soft"><div class="wrap" style="max-width:1000px"><h2>Other subjects in {e(g["name"])}</h2><div class="chips">{others}</div>
-<div class="btns" style="margin-top:18px"><a class="btn" href="../css-past-papers.html">All CSS past papers</a><a class="btn ghost" href="../css-syllabus.html">CSS syllabus</a></div>
+<div class="btns" style="margin-top:18px">{f'<a class="btn red" href="{syl(sj["slug"], "../")}" target="_blank" rel="noopener">{e(sj["name"])} syllabus (FPSC, PDF)</a>' if CSSSYL and sj['slug'] in CSSSYL['subjects'] else ''}<a class="btn" href="../css-past-papers.html">All CSS past papers</a><a class="btn ghost" href="../css-syllabus.html">CSS syllabus</a></div>
 <p class="notice" style="margin-top:18px">Copies of the question papers set by FPSC, given for practice; not official documents. FPSC does not publish answer keys.</p></div></section>
 {yt_band()}"""
             write(f'css-past-papers/{sj["slug"]}.html', page(f'css-past-papers/{sj["slug"]}.html', f'CSS {sj["name"]} Past Papers {min(yrs)}–{max(yrs)} (PDF) | Justujuu',
