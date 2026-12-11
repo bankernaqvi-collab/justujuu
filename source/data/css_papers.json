@@ -96,10 +96,6 @@
       "2025": {
        "file": "english-precis-and-composition-2025.pdf",
        "pages": 4
-      },
-      "2026": {
-       "file": "english-precis-and-composition-2026.pdf",
-       "pages": 5
       }
      }
     },
@@ -146,10 +142,6 @@
       "2025": {
        "file": "general-science-and-ability-2025.pdf",
        "pages": 3
-      },
-      "2026": {
-       "file": "general-science-and-ability-2026.pdf",
-       "pages": 5
       }
      }
     },
@@ -196,10 +188,6 @@
       "2025": {
        "file": "current-affairs-2025.pdf",
        "pages": 2
-      },
-      "2026": {
-       "file": "current-affairs-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -246,10 +234,6 @@
       "2025": {
        "file": "pakistan-affairs-2025.pdf",
        "pages": 2
-      },
-      "2026": {
-       "file": "pakistan-affairs-2026.pdf",
-       "pages": 3
       }
      }
     },
@@ -296,10 +280,6 @@
       "2025": {
        "file": "islamic-studies-2025.pdf",
        "pages": 3
-      },
-      "2026": {
-       "file": "islamic-studies-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -338,10 +318,6 @@
       "2023": {
        "file": "comparative-study-of-major-religions-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "comparative-study-of-major-religions-2024.pdf",
-       "pages": 2
       },
       "2025": {
        "file": "comparative-study-of-major-religions-2025.pdf",
@@ -390,17 +366,9 @@
        "file": "accountancy-and-auditing-2023.pdf",
        "pages": 6
       },
-      "2024": {
-       "file": "accountancy-and-auditing-2024.pdf",
-       "pages": 6
-      },
       "2025": {
        "file": "accountancy-and-auditing-2025.pdf",
        "pages": 8
-      },
-      "2026": {
-       "file": "accountancy-and-auditing-2026.pdf",
-       "pages": 7
       }
      }
     },
@@ -447,10 +415,6 @@
       "2025": {
        "file": "economics-2025.pdf",
        "pages": 4
-      },
-      "2026": {
-       "file": "economics-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -493,14 +457,6 @@
       "2024": {
        "file": "computer-science-2024.pdf",
        "pages": 6
-      },
-      "2025": {
-       "file": "computer-science-2025.pdf",
-       "pages": 7
-      },
-      "2026": {
-       "file": "computer-science-2026.pdf",
-       "pages": 5
       }
      }
     },
@@ -539,14 +495,6 @@
       "2023": {
        "file": "political-science-2023.pdf",
        "pages": 2
-      },
-      "2024": {
-       "file": "political-science-2024.pdf",
-       "pages": 4
-      },
-      "2026": {
-       "file": "political-science-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -593,10 +541,6 @@
       "2025": {
        "file": "international-relations-2025.pdf",
        "pages": 2
-      },
-      "2026": {
-       "file": "international-relations-2026.pdf",
-       "pages": 4
       }
      }
     }
@@ -640,18 +584,6 @@
       "2023": {
        "file": "physics-2023.pdf",
        "pages": 2
-      },
-      "2024": {
-       "file": "physics-2024.pdf",
-       "pages": 3
-      },
-      "2025": {
-       "file": "physics-2025.pdf",
-       "pages": 6
-      },
-      "2026": {
-       "file": "physics-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -690,18 +622,6 @@
       "2023": {
        "file": "chemistry-2023.pdf",
        "pages": 4
-      },
-      "2024": {
-       "file": "chemistry-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "chemistry-2025.pdf",
-       "pages": 5
-      },
-      "2026": {
-       "file": "chemistry-2026.pdf",
-       "pages": 5
       }
      }
     },
@@ -740,18 +660,6 @@
       "2023": {
        "file": "applied-mathematics-2023.pdf",
        "pages": 2
-      },
-      "2024": {
-       "file": "applied-mathematics-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "applied-mathematics-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "applied-mathematics-2026.pdf",
-       "pages": 3
       }
      }
     },
@@ -790,18 +698,6 @@
       "2023": {
        "file": "pure-mathematics-2023.pdf",
        "pages": 2
-      },
-      "2024": {
-       "file": "pure-mathematics-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "pure-mathematics-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "pure-mathematics-2026.pdf",
-       "pages": 3
       }
      }
     },
@@ -840,18 +736,6 @@
       "2023": {
        "file": "statistics-2023.pdf",
        "pages": 2
-      },
-      "2024": {
-       "file": "statistics-2024.pdf",
-       "pages": 3
-      },
-      "2025": {
-       "file": "statistics-2025.pdf",
-       "pages": 6
-      },
-      "2026": {
-       "file": "statistics-2026.pdf",
-       "pages": 5
       }
      }
     },
@@ -890,18 +774,6 @@
       "2023": {
        "file": "geology-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "geology-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "geology-2025.pdf",
-       "pages": 5
-      },
-      "2026": {
-       "file": "geology-2026.pdf",
-       "pages": 4
       }
      }
     }
@@ -945,18 +817,6 @@
       "2023": {
        "file": "business-administration-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "business-administration-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "business-administration-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "business-administration-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -995,18 +855,6 @@
       "2023": {
        "file": "public-administration-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "public-administration-2024.pdf",
-       "pages": 1
-      },
-      "2025": {
-       "file": "public-administration-2025.pdf",
-       "pages": 1
-      },
-      "2026": {
-       "file": "public-administration-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1049,14 +897,6 @@
       "2024": {
        "file": "governance-and-public-policies-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "governance-and-public-policies-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "governance-and-public-policies-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1095,18 +935,6 @@
       "2023": {
        "file": "town-planning-and-urban-management-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "town-planning-and-urban-management-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "town-planning-and-urban-management-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "town-planning-and-urban-management-2026.pdf",
-       "pages": 4
       }
      }
     }
@@ -1154,14 +982,6 @@
       "2024": {
        "file": "history-of-pakistan-and-india-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "history-of-pakistan-and-india-2025.pdf",
-       "pages": 4
-      },
-      "2026": {
-       "file": "history-of-pakistan-and-india-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1204,14 +1024,6 @@
       "2024": {
        "file": "islamic-history-and-culture-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "islamic-history-and-culture-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "islamic-history-and-culture-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1250,18 +1062,6 @@
       "2023": {
        "file": "british-history-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "british-history-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "british-history-2025.pdf",
-       "pages": 1
-      },
-      "2026": {
-       "file": "british-history-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1304,14 +1104,6 @@
       "2024": {
        "file": "european-history-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "european-history-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "european-history-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1358,10 +1150,6 @@
       "2025": {
        "file": "history-of-usa-2025.pdf",
        "pages": 2
-      },
-      "2026": {
-       "file": "history-of-usa-2026.pdf",
-       "pages": 4
       }
      }
     }
@@ -1413,10 +1201,6 @@
       "2025": {
        "file": "gender-studies-2025.pdf",
        "pages": 2
-      },
-      "2026": {
-       "file": "gender-studies-2026.pdf",
-       "pages": 5
       }
      }
     },
@@ -1463,10 +1247,6 @@
       "2025": {
        "file": "environmental-sciences-2025.pdf",
        "pages": 2
-      },
-      "2026": {
-       "file": "environmental-sciences-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1509,14 +1289,6 @@
       "2024": {
        "file": "agriculture-and-forestry-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "agriculture-and-forestry-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "agriculture-and-forestry-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1555,18 +1327,6 @@
       "2023": {
        "file": "botany-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "botany-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "botany-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "botany-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1605,18 +1365,6 @@
       "2023": {
        "file": "zoology-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "zoology-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "zoology-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "zoology-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -1659,14 +1407,6 @@
       "2024": {
        "file": "english-literature-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "english-literature-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "english-literature-2026.pdf",
-       "pages": 5
       }
      }
     },
@@ -1705,18 +1445,6 @@
       "2023": {
        "file": "urdu-literature-2023.pdf",
        "pages": 2
-      },
-      "2024": {
-       "file": "urdu-literature-2024.pdf",
-       "pages": 3
-      },
-      "2025": {
-       "file": "urdu-literature-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "urdu-literature-2026.pdf",
-       "pages": 5
       }
      }
     }
@@ -1810,14 +1538,6 @@
       "2024": {
        "file": "constitutional-law-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "constitutional-law-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "constitutional-law-2026.pdf",
-       "pages": 5
       }
      }
     },
@@ -1852,14 +1572,6 @@
       "2024": {
        "file": "international-law-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "international-law-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "international-law-2026.pdf",
-       "pages": 5
       }
      }
     },
@@ -1902,14 +1614,6 @@
       "2024": {
        "file": "muslim-law-and-jurisprudence-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "muslim-law-and-jurisprudence-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "muslim-law-and-jurisprudence-2026.pdf",
-       "pages": 3
       }
      }
     },
@@ -1948,18 +1652,6 @@
       "2023": {
        "file": "mercantile-law-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "mercantile-law-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "mercantile-law-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "mercantile-law-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2006,10 +1698,6 @@
       "2025": {
        "file": "criminology-2025.pdf",
        "pages": 2
-      },
-      "2026": {
-       "file": "criminology-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2052,14 +1740,6 @@
       "2024": {
        "file": "philosophy-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "philosophy-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "philosophy-2026.pdf",
-       "pages": 3
       }
      }
     }
@@ -2111,10 +1791,6 @@
       "2025": {
        "file": "journalism-and-mass-communication-2025.pdf",
        "pages": 2
-      },
-      "2026": {
-       "file": "journalism-and-mass-communication-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2161,10 +1837,6 @@
       "2025": {
        "file": "psychology-2025.pdf",
        "pages": 2
-      },
-      "2026": {
-       "file": "psychology-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2207,14 +1879,6 @@
       "2024": {
        "file": "geography-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "geography-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "geography-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2253,18 +1917,6 @@
       "2023": {
        "file": "sociology-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "sociology-2024.pdf",
-       "pages": 3
-      },
-      "2025": {
-       "file": "sociology-2025.pdf",
-       "pages": 3
-      },
-      "2026": {
-       "file": "sociology-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2303,18 +1955,6 @@
       "2023": {
        "file": "anthropology-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "anthropology-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "anthropology-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "anthropology-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2353,18 +1993,6 @@
       "2023": {
        "file": "punjabi-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "punjabi-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "punjabi-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "punjabi-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2392,10 +2020,6 @@
        "file": "sindhi-2020.pdf",
        "pages": 1
       },
-      "2021": {
-       "file": "sindhi-2021.pdf",
-       "pages": 1
-      },
       "2022": {
        "file": "sindhi-2022.pdf",
        "pages": 1
@@ -2403,18 +2027,6 @@
       "2023": {
        "file": "sindhi-2023.pdf",
        "pages": 1
-      },
-      "2024": {
-       "file": "sindhi-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "sindhi-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "sindhi-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2457,14 +2069,6 @@
       "2024": {
        "file": "pashto-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "pashto-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "pashto-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2507,14 +2111,6 @@
       "2024": {
        "file": "balochi-2024.pdf",
        "pages": 2
-      },
-      "2025": {
-       "file": "balochi-2025.pdf",
-       "pages": 2
-      },
-      "2026": {
-       "file": "balochi-2026.pdf",
-       "pages": 4
       }
      }
     },
@@ -2540,10 +2136,6 @@
       },
       "2020": {
        "file": "persian-2020.pdf",
-       "pages": 2
-      },
-      "2021": {
-       "file": "persian-2021.pdf",
        "pages": 2
       },
       "2022": {
@@ -2590,10 +2182,6 @@
       },
       "2021": {
        "file": "arabic-2021.pdf",
-       "pages": 1
-      },
-      "2022": {
-       "file": "arabic-2022.pdf",
        "pages": 1
       },
       "2023": {

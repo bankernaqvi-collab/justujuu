@@ -2194,46 +2194,53 @@ if GSA: PRACT['General Science and Ability'] = links('<a href="general-science-a
 def _up(h): return re.sub(r'href="(?!https?:|#|/|\.\./)', 'href="../', h)   # root links on a page one folder down
 def _pp_prep(name): return PRACT.get(name) or PP_EXTRA.get(name, '')
 def _pp_href(f, up=''): return f'{up}assets/files/css-papers/{f}'
+FPSC_BY = {(n, y): U + f for y, ps in CSS_PAPERS for n, f in ps}   # FPSC's own copy fills a year we do not host
 if CSSPP:
     _blocks = ''
     for gi, g in enumerate(CSSPP['groups']):
         rows = ''
         for sj in g['subjects']:
             ys = sj['years']
-            chips = ''.join(f'<a href="{_pp_href(ys[y]["file"])}" target="_blank" rel="noopener">{y}</a>' for y in sorted(ys, reverse=True))
+            _all = sorted(set(ys) | {y for (n, y) in FPSC_BY if n == sj['name']}, reverse=True)
+            chips = ''.join(f'<a href="{_pp_href(ys[y]["file"])}" target="_blank" rel="noopener">{y}</a>' if y in ys else
+                            f'<a href="{FPSC_BY[(sj["name"], y)]}" target="_blank" rel="noopener" title="Opens on fpsc.gov.pk">{y} ↗</a>' for y in _all)
             prep = _pp_prep(sj['name'])
             rows += (f'<div class="ppsubj"><h3><a href="css-past-papers/{sj["slug"]}.html">{e(sj["name"])}</a></h3><div class="chips">{chips}</div>'
                      + (f'<p class="pract"><b>Prepare on Justujuu:</b> {prep}</p>' if prep else '') + '</div>')
         gid = slugify(g['name'])
         _blocks += f'<section class="band{" soft" if gi % 2 else ""}" id="{gid}"><div class="wrap" style="max-width:1000px"><h2>{e(g["name"])}</h2>{rows}</div></section>'
     css_pp = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Past papers</p>
-<h1>CSS Past Papers 2016 to 2026: All Subjects</h1><p>The question papers of the CSS written exam (FPSC Competitive Examination) for every compulsory and optional subject, from 2016 to 2026. Tap a year to open that paper as a PDF, or open a subject for all its years in one place.</p>
+<h1>CSS Past Papers 2016 to 2026: All Subjects</h1><p>The question papers of the CSS written exam (FPSC Competitive Examination) for every compulsory and optional subject, from 2016 to 2026. Tap a year to open that paper as a PDF (a year marked ↗ opens FPSC's own copy), or open a subject for all its years in one place.</p>
 <div class="chips" style="margin-top:14px">{''.join(f'<a href="#{slugify(g["name"])}">{e(g["name"])}</a>' for g in CSSPP['groups'])}<a href="#fpsc">FPSC's own copies</a></div></div></section>
 {_blocks}
 <section class="band soft" id="fpsc"><div class="wrap prose" style="max-width:1000px"><h2>FPSC's own copies</h2><p>FPSC also posts the papers on its website. The compulsory papers of 2023 to 2026 open directly from FPSC here:</p>
 {tbl(["Year", "Compulsory papers on fpsc.gov.pk"], [[y, ' · '.join(f'<a href="{U}{f}" target="_blank" rel="noopener">{e(n)}</a>' for n, f in ps)] for y, ps in CSS_PAPERS])}
 <div class="btns"><a class="btn" href="{FPSC_PAPERS}" target="_blank" rel="noopener">FPSC: Previous Question Papers (CSS)</a><a class="btn ghost" href="css-syllabus.html">CSS syllabus</a></div></div></section>
-<section class="band"><div class="wrap"><p class="notice">The papers are given for practice. They are copies of the question papers set by FPSC, not official documents; FPSC does not publish answer keys. Some 2024 to 2026 papers are photographs, so they may be less sharp. A year that is missing for a subject was not available to us.</p></div></section>
+<section class="band"><div class="wrap"><p class="notice">The papers are given for practice. They are copies of the question papers set by FPSC, not official documents; FPSC does not publish answer keys. Papers for the years not shown are being added.</p></div></section>
 {yt_band()}"""
     write('css-past-papers.html', page('css-past-papers.html', 'CSS Past Papers 2016 to 2026: All Subjects (PDF) | Justujuu', 'Free CSS past papers 2016 to 2026 for every compulsory and optional subject: English Essay, Precis, General Science, Current Affairs, Pakistan Affairs, Islamic Studies and all optional subjects, as PDFs.', css_pp, 'past'))
     for g in CSSPP['groups']:
         for sj in g['subjects']:
-            ys = sj['years']; yrs = sorted(ys, reverse=True)
-            miss = [y for y in PP_YEARS if y not in ys and min(ys) <= y]
-            rows = ''.join(f'<div class="topic"><a class="t" href="{_pp_href(ys[y]["file"], "../")}" target="_blank" rel="noopener">CSS {y}: {e(sj["name"])} question paper</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_pp_href(ys[y]["file"], "../")}" target="_blank" rel="noopener">Open PDF</a></div>' for y in yrs)
+            ys = sj['years']; fp = {y: FPSC_BY[(sj['name'], y)] for (n, y) in FPSC_BY if n == sj['name'] and y not in ys}
+            yrs = sorted(set(ys) | set(fp), reverse=True)
+            miss = [y for y in PP_YEARS if y not in yrs and min(ys) <= y]
+            def _row(y):
+                h, lab = (_pp_href(ys[y]['file'], '../'), 'Open PDF') if y in ys else (fp[y], 'Open on FPSC ↗')
+                return f'<div class="topic"><a class="t" href="{h}" target="_blank" rel="noopener">CSS {y}: {e(sj["name"])} question paper</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{h}" target="_blank" rel="noopener">{lab}</a></div>'
+            rows = ''.join(_row(y) for y in yrs)
             prep = _pp_prep(sj['name'])
             others = ''.join(f'<a href="{o["slug"]}.html">{e(o["name"])}</a>' for o in g['subjects'] if o['slug'] != sj['slug'])
-            span = f'{min(ys)} to {max(ys)}'
+            span = f'{min(yrs)} to {max(yrs)}'
             body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../css.html">CSS</a> › <a href="../css-past-papers.html">Past papers</a> › {e(sj["name"])}</p>
 <h1>CSS {e(sj["name"])} Past Papers ({span})</h1><p>The {e(sj["name"])} question papers of the CSS written exam ({e(g["name"].lower() if g["name"].startswith("Compulsory") else g["name"])}), year by year from {span}. Tap a year to open the paper as a PDF.</p>
 </div></section>
 <section class="band"><div class="wrap" style="max-width:1000px">{f'<p class="pract" style="margin:0 0 20px"><b>Prepare on Justujuu:</b> {_up(prep)}</p>' if prep else ''}<h2>Papers by year</h2>{rows}
-{f'<p class="note" style="margin-top:14px">Not available: {", ".join(miss)}.</p>' if miss else ''}</div></section>
+{f'<p class="note" style="margin-top:14px">Coming soon: {", ".join(miss)}.</p>' if miss else ''}</div></section>
 <section class="band soft"><div class="wrap" style="max-width:1000px"><h2>Other subjects in {e(g["name"])}</h2><div class="chips">{others}</div>
 <div class="btns" style="margin-top:18px"><a class="btn" href="../css-past-papers.html">All CSS past papers</a><a class="btn ghost" href="../css-syllabus.html">CSS syllabus</a></div>
 <p class="notice" style="margin-top:18px">Copies of the question papers set by FPSC, given for practice; not official documents. FPSC does not publish answer keys.</p></div></section>
 {yt_band()}"""
-            write(f'css-past-papers/{sj["slug"]}.html', page(f'css-past-papers/{sj["slug"]}.html', f'CSS {sj["name"]} Past Papers {min(ys)}–{max(ys)} (PDF) | Justujuu',
+            write(f'css-past-papers/{sj["slug"]}.html', page(f'css-past-papers/{sj["slug"]}.html', f'CSS {sj["name"]} Past Papers {min(yrs)}–{max(yrs)} (PDF) | Justujuu',
                   f'Free CSS {sj["name"]} past papers from {span}, year by year as PDFs: the FPSC question papers for practice.', body, 'past'))
 
 PMS_PAPERS = [

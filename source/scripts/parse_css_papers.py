@@ -33,6 +33,62 @@ ORDER = [s for _, ss in GROUPS for s in ss]   # same order as the compilation's 
 # papers filed under the wrong year in the compilation (checked against the paper's own heading)
 WRONG_YEAR = {('Political Science', '2025')}   # is the 2024 Paper II again; 2025 is not in the compilation
 
+# Papers left out because the copy in the compilation carries another website's logo or stamp inside the photo or as an
+# overlay (owner, 11 Dec 2026: "with logos drop"; the owner will send clean copies). Found by colour, photographed pages
+# and full-page overlay images, then checked by eye. Add a clean copy under inputs/csspapers/clean/<slug>-<year>.pdf.
+LOGO = {
+ 'English (Precis and Composition)': ['2026'],
+ 'General Science and Ability': ['2026'],
+ 'Current Affairs': ['2026'],
+ 'Pakistan Affairs': ['2026'],
+ 'Islamic Studies': ['2026'],
+ 'Comparative Study of Major Religions': ['2024'],
+ 'Accountancy and Auditing': ['2024', '2026'],
+ 'Economics': ['2026'],
+ 'Computer Science': ['2025', '2026'],
+ 'Political Science': ['2024', '2026'],
+ 'International Relations': ['2026'],
+ 'Physics': ['2024', '2025', '2026'],
+ 'Chemistry': ['2024', '2025', '2026'],
+ 'Applied Mathematics': ['2024', '2025', '2026'],
+ 'Pure Mathematics': ['2024', '2025', '2026'],
+ 'Statistics': ['2024', '2025', '2026'],
+ 'Geology': ['2024', '2025', '2026'],
+ 'Business Administration': ['2024', '2025', '2026'],
+ 'Public Administration': ['2024', '2025', '2026'],
+ 'Governance and Public Policies': ['2025', '2026'],
+ 'Town Planning and Urban Management': ['2024', '2025', '2026'],
+ 'History of Pakistan and India': ['2025', '2026'],
+ 'Islamic History and Culture': ['2025', '2026'],
+ 'British History': ['2024', '2025', '2026'],
+ 'European History': ['2025', '2026'],
+ 'History of USA': ['2026'],
+ 'Gender Studies': ['2026'],
+ 'Environmental Sciences': ['2026'],
+ 'Agriculture and Forestry': ['2025', '2026'],
+ 'Botany': ['2024', '2025', '2026'],
+ 'Zoology': ['2024', '2025', '2026'],
+ 'English Literature': ['2025', '2026'],
+ 'Urdu Literature': ['2024', '2025', '2026'],
+ 'Constitutional Law': ['2025', '2026'],
+ 'International Law': ['2025', '2026'],
+ 'Muslim Law and Jurisprudence': ['2025', '2026'],
+ 'Mercantile Law': ['2024', '2025', '2026'],
+ 'Criminology': ['2026'],
+ 'Philosophy': ['2025', '2026'],
+ 'Journalism and Mass Communication': ['2026'],
+ 'Psychology': ['2026'],
+ 'Geography': ['2025', '2026'],
+ 'Sociology': ['2024', '2025', '2026'],
+ 'Anthropology': ['2024', '2025', '2026'],
+ 'Punjabi': ['2024', '2025', '2026'],
+ 'Sindhi': ['2021', '2024', '2025', '2026'],
+ 'Pashto': ['2025', '2026'],
+ 'Balochi': ['2025', '2026'],
+ 'Persian': ['2021'],
+ 'Arabic': ['2022']
+}
+
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 AD_TEXT = ("Do you want the Solved CSS Past Papers Booklet? With both Objective (MCQ's) and Subjective answered from the year 2016 "
@@ -91,7 +147,7 @@ def main():
     report = {'papers': 0, 'pages kept': 0, 'blank dropped': 0, 'cleaned': 0, 'emptied by cleaning': 0}
     for k, (ci, year) in enumerate(covers):
         subj = [s for p, s in starts if p <= ci][-1]
-        if (subj, year) in WRONG_YEAR: continue
+        if (subj, year) in WRONG_YEAR or year in LOGO.get(subj, ()): continue
         end = covers[k + 1][0] if k + 1 < len(covers) else n
         pdf = pymupdf.open()
         kept = 0
@@ -135,6 +191,17 @@ def main():
         pdf.save(os.path.join(OUTD, fn), garbage=4, deflate=True, clean=True); pdf.close()
         out.setdefault(subj, {})[year] = {'file': fn, 'pages': kept}
         report['papers'] += 1; report['pages kept'] += kept
+    # clean copies sent later by the owner: inputs/csspapers/clean/<subject-slug>-<year>.pdf
+    cdir = os.path.join(os.path.dirname(INP), 'clean')
+    names = {slug(x): x for x in ORDER}
+    for f in sorted(os.listdir(cdir)) if os.path.isdir(cdir) else []:
+        m = re.match(r'(.+)-(\d{4})\.pdf$', f)
+        if not m or m.group(1) not in names: print('WARNING: clean copy not matched to a subject:', f); continue
+        doc = pymupdf.open(os.path.join(cdir, f)); doc.subset_fonts()
+        doc.set_metadata({'title': f'CSS {m.group(2)}: {names[m.group(1)]}', 'producer': '', 'creator': ''})
+        out.setdefault(names[m.group(1)], {})[m.group(2)] = {'file': f, 'pages': len(doc)}
+        doc.save(os.path.join(OUTD, f), garbage=4, deflate=True, clean=True); doc.close()
+        report['clean copies'] = report.get('clean copies', 0) + 1
     data = {'groups': [{'name': g, 'subjects': [{'name': s, 'slug': slug(s), 'years': dict(sorted(out.get(s, {}).items()))} for s in ss]} for g, ss in GROUPS]}
     json.dump(data, open(OUTJ, 'w'), indent=1)
     print('css papers:', report)
