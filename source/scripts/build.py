@@ -2414,7 +2414,47 @@ def _pa_links(keys):
     return ' · '.join(out)
 PA_TBL = ('<h3>The official syllabus, topic by topic</h3><p class="note">FPSC lists 28 topics for Pakistan Affairs. Each one below links to the notes and MCQs on Justujuu that cover it.</p>'
           + tbl(['No.', 'FPSC syllabus topic', 'Prepare on Justujuu'], [[r, e(t), ' · '.join(x for x in (_paf_link(i), _pa_links(ks)) if x)] for i, (r, t, ks) in enumerate(PA_SYL)]))
-comp_secs = ''.join(f'''<section class="band{" soft" if i % 2 == 0 else ""}" id="{k}"><div class="wrap prose" style="max-width:1000px"><h2>{i + 1}. {e(t)}</h2>{ol(items)}{PA_TBL if k == 'pa' else ''}
+# FPSC's Current Affairs syllabus, head by head (CE-2016 syllabus, as in css-syllabus/current-affairs.pdf; owner sent it, 12 Dec 2026),
+# each with the Justujuu topics that cover it. Keys are (subject, topic); a missing key is skipped with a warning.
+_IO, _PAFN, _ES, _GSA, _ISL, _GEN, _GEO = 'International Organizations', 'Pakistan Affairs', 'Environment Studies', 'General Science and Ability for CSS', 'Islamic Studies for CSS and PMS', 'General', 'Geography'
+CA_SYL = [
+ ("I. Pakistan's domestic affairs (20 marks)", [
+  ('Political', [(_CA, 'Political Issues'), (_CA, 'Pakistan Current Affairs 2026: Politics and Governance'), (_CL, 'Recent Constitutional Debates'), (_PAFN, 'Civil-Military Relations in Pakistan')]),
+  ('Economic', [(_CA, 'Economic Issues'), (_CA, 'Pakistan Current Affairs 2026: Economy and Finance'), (_EC, 'Fiscal and Monetary Policy and Inflation'), (_EC, 'Pakistan and the IMF')]),
+  ('Social', [(_CA, 'Social Issues'), (_CA, 'Regional Disparities'), (_CA, 'Water Scarcity'), (_P2, 'Social Problems of Pakistan')])]),
+ ("II. Pakistan's external affairs (40 marks)", [
+  ("Relations with its neighbours (India, China, Afghanistan, Russia)", [(_CA, "Pakistan's Relations with Neighbouring Countries"), (_CA, 'Relations with India, including the Kashmir Dispute'), (_IA, 'Relations with Neighbouring and Regional Countries'), (_CA, 'Pakistan Current Affairs 2026: Diplomacy and Foreign Relations')]),
+  ("Relations with the Muslim world (Iran, Saudi Arabia, Indonesia, Turkey)", [(_CA, "Pakistan's Relations with the Muslim World"), (_IA, 'Relations with the Muslim World and Islamic Organizations')]),
+  ("Relations with the United States", [(_CA, "Pakistan's Relations with the US, China, EU and Russia"), (_IA, 'Relations with Major Global Powers and Emerging Power Centres'), (_PAFN, 'Foreign Policy of Pakistan after 9/11')]),
+  ("Relations with regional and international organizations (UN, SAARC, ECO, OIC, WTO, GCC)", [(_CA, 'Pakistan and the UN, EU and Regional Organisations (ECO, SAARC, SCO, ASEAN, ARF)'), (_IO, 'Pakistan and the UN System'), (_IO, 'Pakistan and Regional and Islamic Bodies'), (_IO, 'Pakistan and Finance and Trade Bodies'), (_IA, 'Role of Pakistan in Regional and International Organizations')])]),
+ ('III. Global issues (40 marks)', [
+  ('International security', [(_IR, 'International Political Security: Security, Power, Balance of Power, Foreign Policy and Sovereignty'), (_IA, 'Contemporary Global Order, Multipolarity and Great Power Competition'), (_CA, 'Global Issues')]),
+  ('International political economy', [(_IR, 'International Political Economy'), (_IA, 'International Political and Economic Institutions and Their Reform'), (_IA, 'Global Power Transitions, Sanctions and International Economic Leverage')]),
+  ('Human rights', [(_ISL, 'Human Rights, Status of Women, Minorities and Maqasid al-Sharia'), (_IA, 'Human, Environmental, Climate and Health Security'), (_IO, 'Pakistan and the UN System')]),
+  ('Environment: global warming, the Kyoto Protocol, the Copenhagen Accord', [(_ES, 'International Environmental Conventions: Climate Change, Biodiversity, Wetlands, Desertification and Carbon Credits'), (_ES, 'Atmospheric Pollution, Ozone Depletion, Greenhouse Effect and CFCs'), (_P2, 'Climate Change'), (_CA, 'Pakistan Current Affairs 2026: Space, Floods and Environment')]),
+  ('Population: world population trends and policies', [(_GSA, 'Land Pollution, Remote Sensing and GIS, and Population Planning'), (_P2, 'Human Geography of Pakistan')]),
+  ('Terrorism and counter-terrorism', [(_IA, 'Internal Security: Extremism, Terrorism, Sectarianism, Crime and Civil Unrest'), (_IA, 'National Response to Extremism and Terrorism'), (_IA, 'National Action Plan, Paigham-e-Pakistan, NACTA and Countering Violent Extremism'), (_PAFN, 'Pakistan and the US War on Terror')]),
+  ('Global energy politics', [(_IA, 'Geopolitics of Energy, Maritime Chokepoints and Global Strategic Resources'), (_ES, 'Renewable and Non-Renewable Energy Sources and Energy Conservation'), (_PAFN, 'Energy Problems of Pakistan and Their Effects')]),
+  ('Nuclear proliferation and nuclear security', [(_IR, 'Weapons of Mass Destruction'), (_IR, 'Approaches to Peace: Diplomacy, International Law, Arms Control and Non-Proliferation'), (_PAFN, 'Nuclear Programme of Pakistan: Safety, Security and International Concerns')]),
+  ('Nuclear politics in South Asia', [(_IA, 'Nuclear Deterrence and Strategic Stability'), (_IR, 'Strategic Approach: War, Strategic Culture and Deterrence'), (_IR, 'South Asia: Peace Processes, India-Pakistan Relations and Afghanistan')]),
+  ('International trade (the Doha Development Round and the Bali Package)', [(_IO, 'Pakistan and Finance and Trade Bodies'), (_IA, 'International Political and Economic Institutions and Their Reform'), (_EC, 'External Determinants and Global Integration')]),
+  ('Cooperation and competition in the Arabian Sea, Indian and Pacific Oceans', [(_IA, 'Geopolitics of Energy, Maritime Chokepoints and Global Strategic Resources'), (_IA, 'Security, Kashmir, Water, Economic, Trade and Maritime Diplomacy'), (_GEO, 'World Geography: Oceans, Seas and Gulfs')]),
+  ('The Millennium Development Goals and their current status (now the Sustainable Development Goals)', [(_ES, 'Sustainable Development Goals, Climate Adaptation and Mitigation'), (_EC, 'Poverty and Development Challenges')]),
+  ('Globalization', [(_CA, 'Globalization'), (_IR, 'International Political Community: Nationalism, Internationalism and Globalization'), (_IA, 'Globalization, Digital Diplomacy and Strategic Communication')]),
+  ('The Middle East crisis', [(_CA, 'Issues of the Middle East and Southwest Asia'), (_CA, 'Evolving Situation in Pakistan and the World, and Important Events (2025–26)')]),
+  ('The Kashmir issue', [(_CA, 'Relations with India, including the Kashmir Dispute'), (_PAFN, 'The Kashmir Issue'), (_IR, 'Contemporary Issues: Great Power Policies, Kashmir and Palestine')]),
+  ('The Palestine issue', [(_PAFN, 'The Palestine Issue'), (_IR, 'Contemporary Issues: Great Power Policies, Kashmir and Palestine'), (_CA, 'Issues of the Middle East and Southwest Asia')])]),
+]
+_CA_WORLD = {'The Middle East crisis', 'The Palestine issue', 'The Kashmir issue', 'Terrorism and counter-terrorism', 'Global energy politics', 'Relations with its neighbours (India, China, Afghanistan, Russia)'}
+def _ca_links(keys):
+    out = []
+    for k in keys:
+        if k not in TOPIC: print('WARNING: CA_SYL topic not found:', k); continue
+        out.append(f'<a href="{TOPIC[k][1]["path"]}">{e(k[1])}</a>')
+    return ' · '.join(out)
+CA_TBL = ('<h3>The official syllabus, head by head</h3><p class="note">FPSC gives the Current Affairs paper three parts. Each head below links to the notes and MCQs on Justujuu that cover it; for the latest news, see also <a href="international-events.html">International Events</a>.</p>'
+          + ''.join(f'<h4>{e(part)}</h4>' + tbl(['FPSC syllabus head', 'Prepare on Justujuu'], [[e(h), _ca_links(ks) + (' · <a href="international-events.html">International Events</a>' if h in _CA_WORLD else '')] for h, ks in heads]) for part, heads in CA_SYL))
+comp_secs = ''.join(f'''<section class="band{" soft" if i % 2 == 0 else ""}" id="{k}"><div class="wrap prose" style="max-width:1000px"><h2>{i + 1}. {e(t)}</h2>{ol(items)}{PA_TBL if k == 'pa' else CA_TBL if k == 'ca' else ''}
 <p class="pract"><b>Official syllabus:</b> {_syl_links(k)}</p>
 <p class="pract"><b>Practise on Justujuu:</b> {pr}</p></div></section>''' for i, (k, t, items, pr) in enumerate(CSS_COMP))
 _cpp = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json'), encoding='utf-8')) if CSSSYL and os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json')) else None
