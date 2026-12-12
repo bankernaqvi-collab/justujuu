@@ -66,15 +66,15 @@ QFIX = {       # question text -> fields to change (after fact-checking, 11 Dec 
  'Abroad, the notes advise Pakistan to address non-traditional threats through:': {'q': 'Abroad, Pakistan is advised to address non-traditional threats through:'},
  # dated figures corrected by search, 11 Dec 2026
  'Circular debt in the power sector of Pakistan is over:': {'q': 'At the end of June 2026 the circular debt of the power sector of Pakistan stood at about:',
-     'o': ['Rs1.8 billion', 'Rs1.8 trillion', 'Rs180 million', 'Rs18 trillion'], 'a': 1,
-     'why': 'Official data put it at about Rs1.84 trillion, above the Rs1.614 trillion ceiling agreed with the IMF; it had been Rs2.4 trillion a year earlier, before refinancing. Capacity payments, losses and weak recoveries feed it.'},
+     'o': ['Rs1.7 billion', 'Rs1.7 trillion', 'Rs170 million', 'Rs17 trillion'], 'a': 1,
+     'why': 'The Power Division gave Rs1.675 trillion on 30 June 2026 (rechecked 12 Dec 2026), Rs61 billion more than a year earlier and above the Rs1.614 trillion ceiling agreed with the IMF. Capacity payments, losses and weak recoveries feed it.'},
  'The number of forcibly displaced people in the world now exceeds:': {'q': 'UNHCR counted about how many forcibly displaced people in the world at the end of 2025?',
      'o': ['118 million', '500 million', '12 million', '50 million'], 'a': 0,
      'why': 'Its Global Trends report (June 2026) gave 117.8 million, down from 123.2 million at the end of 2024 as many returned home. War, persecution and disasters are the causes.'},
 }
 NOTE_FIX = {    # exact substring in notes HTML -> replacement
- 'circular debt of over two trillion rupees in the power sector': 'power-sector circular debt of about Rs1.8 trillion (June 2026)',
- 'circular debt over two trillion rupees': 'circular debt about Rs1.8 trillion',
+ 'circular debt of over two trillion rupees in the power sector': 'power-sector circular debt of about Rs1.7 trillion (June 2026)',
+ 'circular debt over two trillion rupees': 'circular debt about Rs1.7 trillion',
  'over 120 million people are forcibly displaced': 'about 118 million people are forcibly displaced (UNHCR, end of 2025)',
  'displacement (over 120 million)': 'displacement (about 118 million)',
 }
