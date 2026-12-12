@@ -1,0 +1,7 @@
+[
+ {
+  "key": "Basic Mathematics|Basic Statistics",
+  "find": "Empirical relation: Mode = 3 Median − 2 Mean.",
+  "replace": "Empirical relation (Karl Pearson): Mode ≈ 3 Median − 2 Mean. It is an approximation for moderately skewed unimodal data, not an exact identity; in a symmetric distribution the three coincide."
+ }
+]

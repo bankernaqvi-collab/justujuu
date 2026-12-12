@@ -599,6 +599,255 @@
    "a": 2,
    "ex": "The WTO has 166 members. Ministers approved the accessions of Comoros and Timor-Leste at the 13th Ministerial Conference (Abu Dhabi, February 2024), and both became members in August 2024. Afghanistan had joined earlier, in July 2016.",
    "ref": "WTO, Members and Observers (wto.org)"
+  },
+  {
+   "match": "What is the period under subsection (3) for a complainant to apply for special leave to appeal an acquittal?",
+   "q": "Under section 417(3) CrPC, within what period must a complainant apply for special leave to appeal against an acquittal?",
+   "ex": "Section 417(3) CrPC: an application under section 417(2) for special leave to appeal against an acquittal is not entertained by the High Court after sixty days from the date of the order. If leave is refused, section 417(4) bars the appeal altogether.",
+   "ref": "CrPC s. 417(2) and (3)"
+  },
+  {
+   "match": "The empirical relation between mean, median and mode is:",
+   "q": "Which empirical relation connects the mean, median and mode of a moderately skewed distribution?",
+   "o": [
+    "Mode = Mean − Median",
+    "Mean = 3 Median − 2 Mode",
+    "Mode ≈ 3 Median − 2 Mean",
+    "Median = Mean + Mode"
+   ],
+   "a": 2,
+   "ex": "Karl Pearson's empirical rule is Mode ≈ 3 Median − 2 Mean: it is an approximation for moderately skewed unimodal data, not an exact identity. In a symmetric distribution all three coincide, so the relation also holds there."
+  },
+  {
+   "match": "In a perfectly symmetric distribution:",
+   "q": "In a normal distribution:",
+   "ex": "The normal curve is symmetric about its centre, so the mean, median and mode all fall at the same point. Skewness pulls the mean towards the longer tail: mean > median > mode when the skew is positive."
+  },
+  {
+   "match": "The geometric mean cannot be calculated if any observation is:",
+   "ex": "The geometric mean is the nth root of the product, or the antilog of the mean of the logarithms, so the logarithmic method needs every observation to be strictly positive: the log of zero or of a negative number does not exist. That is why the GM suits growth rates and index numbers, which stay above zero."
+  },
+  {
+   "match": "The central limit theorem states that, for large samples, the sampling distribution of the mean is approximately:",
+   "ex": "For observations that are independent and identically distributed with a finite, positive variance, the distribution of the sample mean approaches a normal curve as n grows, whatever the shape of the parent population. A sample of about 30 is the usual rule of thumb."
+  },
+  {
+   "match": "A crew works 17 hours daily for 16 days. How many days at 34 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 16 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 16 = 80 crew-hours; at 10 hours a day that is 80 ÷ 10 = 8 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 10 hours daily for 12 days. How many days at 20 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 12 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 12 = 60 crew-hours; at 10 hours a day that is 60 ÷ 10 = 6 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 12 hours daily for 16 days. How many days at 24 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 16 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 16 = 80 crew-hours; at 10 hours a day that is 80 ÷ 10 = 8 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 10 hours daily for 16 days. How many days at 20 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 16 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 16 = 80 crew-hours; at 10 hours a day that is 80 ÷ 10 = 8 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 15 hours daily for 30 days. How many days at 30 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 30 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 30 = 150 crew-hours; at 10 hours a day that is 150 ÷ 10 = 15 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 9 hours daily for 22 days. How many days at 18 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 22 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 22 = 110 crew-hours; at 10 hours a day that is 110 ÷ 10 = 11 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 9 hours daily for 10 days. How many days at 18 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 10 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 10 = 50 crew-hours; at 10 hours a day that is 50 ÷ 10 = 5 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 12 hours daily for 8 days. How many days at 24 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 8 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 8 = 40 crew-hours; at 10 hours a day that is 40 ÷ 10 = 4 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 19 hours daily for 30 days. How many days at 38 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 30 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 30 = 150 crew-hours; at 10 hours a day that is 150 ÷ 10 = 15 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 17 hours daily for 26 days. How many days at 34 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 26 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 26 = 130 crew-hours; at 10 hours a day that is 130 ÷ 10 = 13 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 16 hours daily for 20 days. How many days at 32 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 20 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 20 = 100 crew-hours; at 10 hours a day that is 100 ÷ 10 = 10 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "A crew works 11 hours daily for 30 days. How many days at 22 hours daily for the same work?",
+   "q": "A crew works 5 hours daily for 30 days. How many days would the same work take at 10 hours daily?",
+   "ex": "Total work = 5 × 30 = 150 crew-hours; at 10 hours a day that is 150 ÷ 10 = 15 days. Doubling the hours a day halves the number of days, because hours and days are inversely proportional."
+  },
+  {
+   "match": "Two similar triangles have corresponding sides in the ratio 3:5. The ratio of their areas is:",
+   "o": [
+    "3:5",
+    "27:125",
+    "9:25",
+    "25:9"
+   ],
+   "a": 2,
+   "ex": "Areas of similar figures are in the square of the side ratio: 3² : 5² = 9:25. The cube of the ratio, 27:125, would give the ratio of volumes of similar solids."
+  },
+  {
+   "match": "Choose the sentence without a comma splice.",
+   "q": "Which sentence correctly joins two independent clauses using a comma and a coordinating conjunction?",
+   "ex": "Two independent clauses may be joined by a comma plus a coordinating conjunction (and, but, or, so). A comma by itself is a comma splice; a full stop or a semicolon would also be correct."
+  },
+  {
+   "match": "The planet with the most confirmed moons is:",
+   "ex": "NASA puts Saturn at 293 confirmed moons as of August 2026, after 128 were added in March 2025 and 11 more in March 2026. Jupiter is second with 101; most of the new moons are irregular lumps a few kilometres across.",
+   "ref": "NASA, Saturn Moons (as of August 2026)"
+  },
+  {
+   "match": "In which year did this event take place: Pakistan and India admitted as full members?",
+   "q": "In which year were Pakistan and India admitted as full members of the SCO?",
+   "ex": "Pakistan and India joined together at the Astana summit of June 2017, the SCO's first enlargement; their accession process had been launched at Ufa in 2015. Pakistan chairs the organisation for 2026-27."
+  },
+  {
+   "match": "Who must conduct a bodily search of a woman under this provision?",
+   "q": "Under section 52 CrPC, who must conduct the bodily search of a woman?"
+  },
+  {
+   "match": "Which situation is within the subject matter of this provision?",
+   "q": "Which situation falls within the subject matter of section 98 CrPC (search warrant for a suspected place)?"
+  },
+  {
+   "match": "Credible information suggests a person is likely to breach the peace. What is the general maximum period of a bond under this provision?",
+   "q": "Credible information suggests a person is likely to breach the peace. Under section 107 CrPC, what is the general maximum period of the bond?"
+  },
+  {
+   "match": "This provision principally concerns security for good behaviour in relation to which conduct?",
+   "q": "Section 108 CrPC principally concerns security for good behaviour in relation to which conduct?"
+  },
+  {
+   "match": "Which circumstance may justify proceedings under this provision, subject to statutory conditions?",
+   "q": "Which circumstance may justify proceedings under section 109 CrPC, subject to the statutory conditions?"
+  },
+  {
+   "match": "Which category is specifically addressed by this provision?",
+   "q": "Which category of person is specifically addressed by section 110 CrPC (security for good behaviour)?"
+  },
+  {
+   "match": "How is a nuisance order ordinarily communicated under this provision?",
+   "q": "How is a conditional order about a public nuisance ordinarily communicated under section 134 CrPC?"
+  },
+  {
+   "match": "What is the primary character of an order under this provision?",
+   "q": "What is the primary character of an order under section 144 CrPC?"
+  },
+  {
+   "match": "Should a witness sign a statement made to police during investigation and reduced to writing under this rule?",
+   "q": "Under section 162(1) CrPC, should a witness sign a statement made to the police during investigation and reduced to writing?"
+  },
+  {
+   "match": "What must an investigating officer ordinarily record before conducting a search under this section?",
+   "q": "What must an investigating officer ordinarily record before conducting a search under section 165 CrPC?"
+  },
+  {
+   "match": "What is the general maximum period of detention authorized under subsection (2) in the whole, subject to special law and statutory qualifications?",
+   "q": "Under section 167(2) CrPC, what is the general maximum period of detention in police custody in the whole, subject to special law and the statutory qualifications?"
+  },
+  {
+   "match": "Which order is specifically appealable under this provision, subject to statutory exceptions?",
+   "q": "Which order is specifically appealable under section 406 CrPC, subject to the statutory exceptions?"
+  },
+  {
+   "match": "What is the statutory period for an aggrieved person's appeal against acquittal under subsection (2A)?",
+   "q": "Under section 417(2A) CrPC, what is the statutory period for an aggrieved person's appeal against an acquittal?"
+  },
+  {
+   "match": "How may a prisoner present an appeal under this provision?",
+   "q": "How may a prisoner present an appeal under section 420 CrPC?"
+  },
+  {
+   "match": "What may the competent court do if grounds for cancellation of bail under this provision are established?",
+   "q": "What may the competent court do if grounds for cancellation of bail under section 497(5) CrPC are established?"
+  },
+  {
+   "match": "Which courts have express power under this section to direct admission to bail or reduction of bail?",
+   "q": "Which courts have express power under section 498 CrPC to direct admission to bail or reduction of bail?"
+  },
+  {
+   "match": "For an ordinary debt suit, which connection can establish territorial jurisdiction under clause (a)?",
+   "q": "For an ordinary debt suit, which connection establishes territorial jurisdiction under section 20(a) CPC?"
+  },
+  {
+   "match": "Only one of several defendants resides in the chosen jurisdiction. What additional condition may be needed under clause (b)?",
+   "q": "Only one of several defendants resides in the chosen jurisdiction. What further condition may section 20(b) CPC require?"
+  },
+  {
+   "match": "Which original decree is ordinarily not appealable under this subsection?",
+   "q": "Which original decree is ordinarily not appealable under section 96(3) CPC?"
+  },
+  {
+   "match": "A bare denial of a contract ordinarily denies what under this rule?",
+   "q": "Under Order VI rule 8 CPC, what does a bare denial of a contract ordinarily deny?"
+  },
+  {
+   "match": "Which order is appealable under clause (a)?",
+   "q": "Which order is appealable under Order XLIII rule 1(a) CPC?"
+  },
+  {
+   "match": "Which order is specifically appealable under clause (d), in a case open to appeal?",
+   "q": "Which order is specifically appealable under Order XLIII rule 1(d) CPC, in a case open to appeal?"
+  },
+  {
+   "match": "Which category is independently appealable under clause (r)?",
+   "q": "Which category of order is independently appealable under Order XLIII rule 1(r) CPC?"
+  },
+  {
+   "match": "Which combination is required for proper division of professional fees under this rule?",
+   "q": "Which combination does Rule 141 require for a proper division of professional fees?"
+  },
+  {
+   "match": "Which officials enjoy the precedence specifically recognized by this rule?",
+   "q": "Which officials enjoy the precedence specifically recognised by Rule 142?"
+  },
+  {
+   "match": "Which interest is directly prohibited by this rule?",
+   "q": "Which interest is directly prohibited by Rule 145?"
+  },
+  {
+   "match": "Which action is prohibited under this rule?",
+   "q": "Which action is prohibited under Rule 160?"
+  },
+  {
+   "match": "Which communication is improper under this rule?",
+   "q": "Which communication is improper under Rule 162?"
+  },
+  {
+   "match": "What does an advocate's appearance in a proper civil case signify under this rule?",
+   "q": "What does an advocate's appearance in a proper civil case signify under Rule 170?"
+  },
+  {
+   "match": "Is an advocate generally obliged under this rule to accept every prospective client?",
+   "q": "Is an advocate generally obliged under Rule 171 to accept every prospective client?"
+  },
+  {
+   "match": "Which type of interaction falls within this rule?",
+   "q": "Which type of interaction falls within Rule 173?"
+  },
+  {
+   "match": "Which distinction is important when reading this rule with Rule 135?",
+   "q": "Which distinction is important when reading Rule 174-A with Rule 135?"
+  },
+  {
+   "match": "A lawyer deliberately misquotes a judgment and thereby breaches an ethical canon. What general consequence may follow under this rule?",
+   "q": "A lawyer deliberately misquotes a judgment and thereby breaches an ethical canon. What general consequence may follow under Rule 175-A?"
   }
  ],
  "drop": [],
@@ -802,7 +1051,7 @@
   {
    "subject": "Current Affairs",
    "topic": "Pakistan Current Affairs 2026: Economy and Finance",
-   "q": "The 2026–27 budget projected the federal deficit at what share of GDP?",
+   "q": "The 2026–27 budget projected the overall fiscal deficit at what share of GDP?",
    "o": [
     "1.9 percent",
     "3.6 percent",
@@ -810,8 +1059,8 @@
     "7.7 percent"
    ],
    "a": 1,
-   "ex": "The federal deficit was put at about Rs7.02 trillion, or 3.6% of GDP.",
-   "ref": "Budget speech and budget documents, 12 June 2026, as reported by Dawn and Business Recorder (checked 8 December 2026)"
+   "ex": "The federal deficit of Rs7,020 billion (4.89% of GDP) less the expected provincial surplus of Rs1,794 billion leaves an overall fiscal deficit of Rs5,226 billion, 3.6% of a projected GDP of Rs143,604 billion.",
+   "ref": "Budget in Brief 2026-27, Table 2 (Fiscal Deficit and Financing), Finance Division (checked 12 December 2026)"
   },
   {
    "subject": "Current Affairs",

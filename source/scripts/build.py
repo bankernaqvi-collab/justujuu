@@ -41,6 +41,13 @@ if os.path.exists(_NX):
     for _k, _h in json.load(open(_NX, encoding='utf-8')).items():
         if _k in NOTES: NOTES[_k]['html'] += _h
         else: print('WARNING: notes_extra key not found:', _k)
+# notes_fixes.json: corrections inside an existing notes page (list of {key, find, replace}); the build warns if a fix matches nothing.
+_NF = os.path.join(os.path.dirname(NOTES_JSON), 'notes_fixes.json')
+if os.path.exists(_NF):
+    for _x in json.load(open(_NF, encoding='utf-8')):
+        _n = NOTES.get(_x['key'])
+        if _n and _x['find'] in _n['html']: _n['html'] = _n['html'].replace(_x['find'], _x['replace'])
+        else: print('WARNING: notes_fixes matched nothing:', _x['key'], '|', _x['find'][:60])
 GK26 = os.path.join(os.path.dirname(SRC_JSON), 'gk2026.json')
 GK26_TOPICS = {}
 _CA26_DROP = re.compile(r'^(Which pair of details goes with|Which 2026 event matches both|Where did this take place|Which name or detail goes with|Which 2026 event is linked to the place)')
@@ -1304,7 +1311,7 @@ UPCOMING = [
   'phases': [('2026-12-14', 'Last date to apply: 14 December 2026'), ('2027-06-30', 'Test: date to be announced by FPSC')],
   'links': [('exams/fpsc-senior-auditor-2026.html', 'Senior Auditor mock test'), ('mcqs/accounting-auditing-and-public-finance.html', 'Accounting MCQs'), ('mcqs/english.html', 'English MCQs')]},
  {'org': 'FPSC', 'title': 'CSS 2027 written examination', 'sub': 'Written exam in 19 cities',
-  'phases': [('2026-12-04', 'Send printed application to FPSC by 4 December 2026'), ('2027-01-27', 'Written exam starts 27 January 2027 (tentative; watch for the FPSC date sheet)'), ('2027-02-20', 'Written exam in progress')],
+  'phases': [('2026-12-04', 'Applications closed. Signed hard copies and requisite documents were required to reach FPSC before 4 December 2026.'), ('2027-01-27', 'Written exam starts 27 January 2027 (tentative; watch for the FPSC date sheet)'), ('2027-02-20', 'Written exam in progress')],
   'links': [('css-written.html', '7-week plan'), ('english.html', 'CSS English'), ('css-past-papers.html', 'Past papers'), ('css.html', 'CSS at a glance')]},
  {'org': 'KPPSC', 'title': 'ASI (Traffic Warden System), KP Police', 'sub': '123 posts · BPS-11 · Advertisement 07/2026 · for candidates who passed the physical test',
   'phases': [('2027-02-12', 'Written exam 9–12 February 2027: Urdu, English, GK and Current Affairs, Computer Literacy (10–11 am daily; call letters about 15 days before)'), ('2027-06-30', 'Psychological test and viva for those with 40% in every paper: dates by KPPSC')],
