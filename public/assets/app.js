@@ -135,29 +135,52 @@ Store.onAuth(u => {
 });
 const goLogin = () => { SS.set('jj_return', location.href); location.href = ROOT + 'login.html'; };
 
-/* ---------- Upcoming exams board: pick the current stage, count the days, hide finished exams ---------- */
+/* ---------- Dated exam cards: pick the current stage, count the days, hide finished exams ----------
+   [data-upboard] holds cards (.up[data-phases]); "jobs" also sorts each job into Applications open / Prepare for the test.
+   [data-phase-text] shows the current stage of its own data-phases; [data-jobcount] counts jobs still open for applications. */
 {
-  const board = $('#upcoming');
-  if (board) {
-    const now = Date.now(), cards = [];
+  const now = Date.now();
+  const phaseOf = el => {
+    const ps = el.dataset.phases.split('|').map(x => { const [d, m] = x.split('~'); return {t: new Date(d + 'T23:59:59').getTime(), m}; });
+    const i = ps.findIndex(p => p.t >= now);
+    return i < 0 ? null : Object.assign({i}, ps[i]);
+  };
+  $$('[data-phase-text]').forEach(el => { const p = phaseOf(el); if (p) el.textContent = p.m; });
+  $$('[data-jobcount]').forEach(el => {
+    const n = el.dataset.jobcount.split('|').filter(d => d && new Date(d + 'T23:59:59').getTime() >= now).length;
+    el.textContent = n ? `${n} job${n === 1 ? '' : 's'} open for applications` : 'Prepare for upcoming job tests';
+  });
+  $$('[data-upboard]').forEach(board => {
+    const cards = [];
     $$('.up', board).forEach(c => {
-      const phases = c.dataset.phases.split('|').map(x => { const [d, m] = x.split('~'); return {t: new Date(d + 'T23:59:59').getTime(), m}; });
-      const cur = phases.find(p => p.t >= now);
+      const cur = phaseOf(c);
       if (!cur) { c.remove(); return; }
       $('.up-when', c).textContent = cur.m;
+      const apply = cur.i === 0 && /^Last date/i.test(cur.m);
       const open = !/announced|progress/i.test(cur.m);
       const days = Math.floor((cur.t - now) / 864e5);
       const left = $('.left', c);
-      if (open && days <= 120) {
-        left.textContent = days <= 0 ? 'Last day today' : days === 1 ? '1 day left' : `${days} days ${/starts|from/i.test(cur.m) ? 'to go' : 'left'}`;
+      if (left && open && days <= 120) {
+        left.textContent = days <= 0 ? (apply ? 'Last day to apply' : 'Today') : days === 1 ? (apply ? '1 day left to apply' : '1 day left') : `${days} days ${apply ? 'left to apply' : /starts|from/i.test(cur.m) ? 'to go' : 'left'}`;
         left.hidden = false;
       }
-      cards.push({c, k: c.dataset.pin ? -1 : open ? cur.t : 9e15});
+      cards.push({c, apply, k: c.dataset.pin ? -1 : open ? cur.t : 9e15});
     });
+    cards.sort((a, b) => a.k - b.k);
+    if (board.dataset.upboard === 'jobs') {
+      const lo = $('#jobs-open', board), lc = $('#jobs-closed', board);
+      cards.forEach(({c, apply}) => (apply ? lo : lc).appendChild(c));
+      [[lo, 'No applications are open right now. New jobs appear here as soon as they are announced.'], [lc, 'No job tests are waiting right now.']].forEach(([l, msg]) => {
+        if (!$('.up', l)) l.insertAdjacentHTML('beforeend', `<p class="up-when">${msg}</p>`);
+      });
+      return;
+    }
     const note = $('.board-note', board);
-    cards.sort((a, b) => a.k - b.k).forEach(({c}) => board.insertBefore(c, note));
-    if (!cards.length) note.insertAdjacentHTML('beforebegin', '<p class="up-when">New exam announcements will appear here.</p>');
-  }
+    cards.forEach(({c}) => board.insertBefore(c, note));
+    const lim = +board.dataset.limit || 0;
+    if (lim) cards.forEach(({c}, i) => { c.hidden = i >= lim; });
+    if (!cards.length && board.dataset.upboard === 'home') board.insertBefore(Object.assign(document.createElement('p'), {className: 'up-when', textContent: 'New exam announcements will appear here.'}), note);
+  });
 }
 
 /* ---------- YouTube: load the player only when tapped ---------- */
@@ -542,7 +565,7 @@ if (sm) {
 
 // days-left countdowns (PMS GK etc.)
 document.querySelectorAll('[data-countdown]').forEach(el => {
-  const d = Math.ceil((new Date(el.dataset.countdown + 'T09:00:00+05:00') - Date.now()) / 864e5);
+  const d = (() => { const t = new Date(el.dataset.countdown + 'T00:00:00'), n = new Date(); n.setHours(0, 0, 0, 0); return Math.round((t - n) / 864e5); })();   // calendar days, the same count as the key-dates board
   el.textContent = d > 1 ? d + ' days left' : d === 1 ? 'tomorrow' : d === 0 ? 'today' : 'paper held';
 });
 
@@ -642,7 +665,7 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
   const g = document.querySelector('[data-greet]');
   if (g) { const h = new Date().getHours(); g.textContent = h < 5 ? 'Studying late' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : h < 21 ? 'Good evening' : 'Assalam-o-Alaikum'; }
   document.querySelectorAll('[data-days]').forEach(el => {
-    const d = Math.ceil((new Date(el.dataset.days + 'T09:00:00+05:00') - Date.now()) / 864e5);
+    const d = (() => { const t = new Date(el.dataset.days + 'T00:00:00'), n = new Date(); n.setHours(0, 0, 0, 0); return Math.round((t - n) / 864e5); })();   // calendar days, the same count as the key-dates board
     const box = el.closest('.adays');
     if (d > 0) el.textContent = d; else if (box) box.innerHTML = '<span style="font-size:22px;font-weight:700;padding:8px 0">' + (d === 0 ? 'The GK paper is today. Best of luck!' : 'Keep practising for Phase II') + '</span>';
   });

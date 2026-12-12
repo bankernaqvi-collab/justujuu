@@ -382,17 +382,17 @@ if MART:
         data.append({'name': sec['name'], 'mart': True, 'mkey': sec['key'], 'intro': sec['intro'], 'tips': sec['tips'],
                      'topics': [{'name': t['name'], 'qs': t['qs'], 'notice': MART_NOTE} for t in sec['topics']]})
 def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
-    if sj.get('mart'): return (up + 'pms-mental-ability.html', 'PMS Paper II: Mental Ability', 'exams')
-    if sj.get('hat'): return (up + 'hat.html', 'HAT', 'exams')
+    if sj.get('mart'): return (up + 'pms-mental-ability.html', 'PMS Paper II: Mental Ability', 'pms')
+    if sj.get('hat'): return (up + 'hat.html', 'HAT', 'gat')
     if sj.get('lat'): return (up + 'lat.html', 'LAT', 'gat')
-    if sj.get('scp'): return (up + 'supreme-court.html', 'Supreme Court jobs', 'exams')
+    if sj.get('scp'): return (up + 'supreme-court.html', 'Supreme Court jobs', 'jobs')
     if sj.get('gat'): return (up + 'law-gat.html', 'LAW-GAT', 'gat')
     if sj.get('law'): return (up + 'law.html', 'Law', 'law')
     if sj.get('polsci'): return (up + 'political-science.html', 'Political Science', 'css')
     if sj.get('epc'): return (up + 'english-precis-composition.html', 'English Precis and Composition', 'english')
-    if sj.get('eth'): return (up + 'pms-ethics.html', 'Ethics (PMS)', 'exams')
-    if sj.get('pmsu'): return (up + 'pms-urdu.html', 'Urdu (PMS)', 'exams')
-    if sj.get('ia'): return (up + 'pms-international-affairs.html', 'International Affairs (PMS)', 'exams')
+    if sj.get('eth'): return (up + 'pms-ethics.html', 'Ethics (PMS)', 'pms')
+    if sj.get('pmsu'): return (up + 'pms-urdu.html', 'Urdu (PMS)', 'pms')
+    if sj.get('ia'): return (up + 'pms-international-affairs.html', 'International Affairs (PMS)', 'pms')
     if sj.get('paf'): return (up + 'pakistan-affairs.html', 'Pakistan Affairs (CSS)', 'css')
     if sj.get('ir'): return (up + 'international-relations.html', 'International Relations', 'css')
     if sj.get('islcp'): return (up + 'islamic-studies-css-pms.html', 'Islamic Studies for CSS and PMS', 'css')
@@ -550,6 +550,19 @@ UR_MOTTO = 'تعلیم اور پیشہ ورانہ رہنمائی، سب کے ل�
 UR_TEXT = quote(''.join(sorted(set('جستجو' + UR_MOTTO.replace(' ', '')))))
 LOGO = '''<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>'''
 
+def exam_cat(slug):
+    """The corner an exam belongs to: (hub page, name, menu key)."""
+    if slug.startswith('ppsc-pms'): return ('pms.html', 'PMS', 'pms')
+    if slug.startswith('css-'): return ('css-corner.html', 'CSS', 'css')
+    if slug.startswith('hec-'): return ('hec-tests.html', 'LAW-GAT, LAT and HAT', 'gat')
+    return ('job-tests.html', 'Job tests', 'jobs')
+def _cat_active(path):
+    if path.startswith('exams/'): return exam_cat(path[6:-5])[2]
+    if path in ('pms.html', 'pms-syllabus.html', 'pms-mental-ability.html', 'pms-mental-ability-guide.html', 'pms-urdu.html', 'pms-ethics.html', 'pms-international-affairs.html'): return 'pms'
+    if path in ('css-corner.html', 'css.html', 'css-syllabus.html', 'css-written.html', 'css-past-papers.html') or path.startswith('css-past-papers/'): return 'css'
+    if path in ('hec-tests.html', 'hat.html', 'lat.html', 'law-gat.html'): return 'gat'
+    if path in ('job-tests.html', 'supreme-court.html', 'typing-test.html', 'ajk-education-jobs-2026.html') or re.match(r'(kppsc|spsc|bpsc)-jobs-', path): return 'jobs'
+    return ''
 def page(path, title, desc, body, active='', urdu=False, head_extra='', og='assets/og.png'):
     depth = path.count('/')
     root = '/' if path == '404.html' else '../' * depth
@@ -563,16 +576,23 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
         cur = ' aria-current="page"' if key == active else ''
         tgt = ' target="_blank" rel="noopener"' if ext else ''
         return f'<a href="{href}"{cur}{tgt}>{label}</a>'
-    navs = ''.join([nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'css-written.html', 'CSS 2027', 'css'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'past-papers.html', 'Past Papers', 'past'),
-                    nav(root + 'notes.html', 'Notes', 'notes'), nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'law.html', 'Law', 'law'), nav(root + 'law-gat.html', 'LAW-GAT', 'gat'), nav(root + 'exams.html', 'Exams', 'exams'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'search.html', 'Search', 'search'), nav(root + 'feedback.html', 'Feedback', 'feedback'),
-                    nav(YT, 'YouTube', 'yt', True)])
+    ca = _cat_active(path)
+    if ca and active not in ('pmsgk', 'english', 'home'): active = ca
+    main = [nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'pms.html', 'PMS', 'pms'), nav(root + 'css-corner.html', 'CSS', 'css'),
+            nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'job-tests.html', 'Job tests', 'jobs'), nav(root + 'hec-tests.html', 'LAW-GAT · LAT', 'gat'),
+            nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'feedback.html', 'Feedback', 'feedback')]
+    navs = ''.join(main)   # the strip: exam corners first; everything else is under "More"
+    navs_all = ''.join(main[:7] + [nav(root + 'hat.html', 'HAT', 'hat'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[7],
+                       nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), main[8]]
+                       + [nav(root + 'law.html', 'Law', 'law'), nav(root + 'skills.html', 'Practise by skill', 'skills'), nav(root + 'revision.html', 'My revision', 'rev'),
+                          nav(root + 'search.html', 'Search', 'search'), nav(root + 'app.html', 'Get the app', 'app'), main[9], nav(YT, 'YouTube', 'yt', True)])
     appbar = '' if path == 'app.html' else (f'<div class="appbar" role="region" aria-label="Justujuu app"><div class="wrap">'
               f'<img src="{root}assets/icons/icon-192.png" alt="" width="40" height="40">'
               f'<p><b>📲 Get the free Justujuu app</b><span>All MCQs, notes and mocks on your phone · practise without internet</span></p>'
               f'<button type="button" class="abtn" data-install hidden>Install now</button><a class="abtn" href="{root}app.html" data-install-alt>Get the app</a>'
               f'<button type="button" class="ax" data-appbar-close aria-label="Hide">✕</button></div></div>\n')
     eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
-    foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:6])
+    foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:8])
     foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -609,16 +629,15 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 <body data-root="{root}">
 {appbar}<header class="top"><div class="wrap">
 <button type="button" class="appback" onclick="history.length>1?history.back():location.href='{root}start.html'" aria-label="Back">‹</button><a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
-<nav class="nav" aria-label="Main">{navs}</nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel">{navs}</div></details><a class="revlink srchlink" href="{root}search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
+<nav class="nav" aria-label="Main">{navs}</nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel">{navs_all}</div></details><a class="revlink srchlink" href="{root}search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
 </div></header>
 <main>
 {body}
 </main>
 <footer class="band"><div class="wrap">
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="{WA}" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
-<div><h3>Subjects</h3>{foot_subj}</div>
-<div><h3>More subjects</h3>{foot_subj2}</div>
-<div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}pms-gk.html">PMS GK plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}pms-mental-ability.html">PMS Paper II: Mental Ability</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}exams.html">Exams and opportunities</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}law-gat.html">LAW-GAT</a><a href="{root}app.html">Get the app</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Subjects</h3>{foot_subj}<a href="{root}mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="{root}pms.html">PMS</a><a href="{root}pms-gk.html">PMS GK 5-week plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}css-corner.html">CSS</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}english.html">CSS English</a><a href="{root}job-tests.html">Job tests</a><a href="{root}hec-tests.html">LAW-GAT, LAT and HAT</a><a href="{root}exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}app.html">Get the app</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <nav class="tabbar" aria-label="App"><a href="{root}start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="{root}mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="{root}exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="{root}revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="{root}search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
 <script src="{root}assets/firebase-config.js"></script>
@@ -1326,73 +1345,29 @@ UPCOMING = [
   'phases': [('2026-12-07', 'Last date to apply: 7 December 2026'), ('2027-06-30', 'Written test: date to be announced')],
   'links': [('exams/ppsc-junior-computer-operator-ctd-2026.html', 'JCO mock test')]},
 ]
+def _cur_phase(u):
+    """(index, message) of the stage that is current on the day of the build, or (None, None) once every stage is over."""
+    today = _dt.date.today().isoformat()
+    for i, (d, m) in enumerate(u['phases']):
+        if d >= today: return i, m
+    return None, None
+def _applying(u):
+    i, m = _cur_phase(u)
+    return i == 0 and m.startswith('Last date')
 def up_card(u):
     ph = '|'.join(f'{d}~{m}' for d, m in u['phases'])
-    first = u['phases'][0][1]
+    first = _cur_phase(u)[1] or u['phases'][-1][1]   # the stage on the day of the build; app.js keeps it current
     links = ''.join(f'<a class="btn{" red" if i == 0 else " ghost"}" href="{h}">{e(l)}</a>' for i, (h, l) in enumerate(u['links']))
     return (f'<article class="up{" pin" if u.get("pin") else ""}" data-phases="{e(ph)}"{" data-pin=\"1\"" if u.get("pin") else ""}><div class="up-top"><span class="org">{e(u["org"])}</span><span class="left" hidden></span></div>'
             f'<h3>{"<span class=\"newtag\">New</span> " if u.get("new") else ""}{e(u["title"])}</h3><p class="up-sub">{e(u["sub"])}</p><p class="up-when">{e(first)}</p><div class="btns">{links}</div></article>')
 for _u in UPCOMING:
     if _u['org'] == 'PPSC' and _u['title'].startswith('PMS'): _u['pin'] = True   # owner: PMS always first
 UPCOMING.sort(key=lambda u: 0 if u.get('pin') else 1)
+for _u in UPCOMING:   # the corner each dated card belongs to (owner, 13 Dec 2026)
+    _u['cat'] = 'pms' if 'PMS' in _u['title'] else 'css' if _u['title'].startswith('CSS') else 'hec' if _u['org'].startswith('HEC') else 'jobs'
 board = f'<div class="board" id="upcoming"><div class="board-head"><h2>Upcoming exams</h2><a href="exams.html">All exams ›</a></div>{"".join(up_card(u) for u in UPCOMING)}<p class="board-note">Dates from official announcements. Always confirm on the commission\'s website.</p></div>'
 
-home = f'''<section class="band pmsband" id="pms"><div class="wrap"><p class="kicker">PMS GK paper · Sunday 10 January 2027 · <span data-countdown="2027-01-10">soon</span></p><h2>PMS starts with General Knowledge. Pass it to reach the other papers.</h2>
-<p class="note">PPSC's notice of 4 December: Phase I is a 100-MCQ General Knowledge paper, tentatively on 10 January 2027; only those who pass it sit Phase II (<a href="pms-syllabus.html" style="color:#fff">the other 10 papers</a>). Justujuu covers PPSC's GK outline section by section, free.</p>
-<div class="btns" style="margin:6px 0 18px"><a class="btn red" href="pms-gk.html">See the 5-week plan to 10 January</a><a class="btn ghost" href="exams/ppsc-pms-general-knowledge.html" style="color:#fff;border-color:#fff">Take a GK mock now</a></div>
-<div class="gkwhy">
-<div><b>Follows PPSC's outline</b><span>Sections (a) to (k), topic by topic</span></div>
-<div><b>Notes + MCQs</b><span>Study notes and practice MCQs for every topic</span></div>
-<div><b>2026 current affairs</b><span>Fact-checked events and world news explained</span></div>
-<div><b>Real past papers</b><span>PMS GK questions from 2005 to 2026</span></div>
-<div><b>Full 100-MCQ mocks</b><span>Each ends with a section-wise analysis</span></div>
-</div>
-<div class="grid pmsgrid">
-<a class="card pmsmain" href="exams/ppsc-pms-general-knowledge.html"><h3>General Knowledge mock test</h3><p>100 MCQs across all sections (a) to (k): current affairs, sciences, computer, maths, English, Urdu and Islamic Studies.</p><span class="go">Start the GK mock ›</span></a>
-<a class="card" href="pms-mental-ability.html"><h3>Paper II: Mental Ability</h3><p>New paper: study guide, explained MCQs and a mock test.</p></a>
-<a class="card" href="notes.html"><h3>GK study notes</h3><p>Fact-packed notes for every General Knowledge topic.</p></a>
-<a class="card" href="past-papers.html#pms"><h3>PMS GK past papers</h3><p>Questions from real PMS papers, 2005 to 2026.</p></a>
-<a class="card" href="exams/ppsc-pms-pakistan-economy-and-development.html"><h3>Pakistan Economy and Development</h3><p>Compulsory paper: notes and MCQ practice (the paper is mostly written).</p></a>
-<a class="card" href="exams/ppsc-pms-urdu.html"><h3>Urdu</h3><p>Compulsory paper: Urdu notes and MCQ practice (the paper is written).</p></a>
-<a class="card" href="pms-syllabus.html"><h3>Full PMS syllabus</h3><p>All 11 papers of the new pattern, and where to prepare each one.</p></a>
-</div></div></section>
-<section class="band hero"><div class="wrap">
-<div><p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p>
-<h1>Exams are coming. Start preparing today.</h1>
-<p class="lead">MCQs, study notes, past papers and mock tests for PMS, CSS and PPSC exams, each test ending with a topic-wise analysis. No fees, ever.</p>
-<div class="btns"><a class="btn red" href="#upcoming">See upcoming exams</a><a class="btn ghost" href="mcqs.html">Practise MCQs</a></div><div class="hstats"><div><b>MCQs</b><span>With answers</span></div><div><b>Notes</b><span>Topic by topic</span></div><div><b>Mocks</b><span>With analysis</span></div><div><b>Free</b><span>Always</span></div></div></div>
-{board}
-</div></section>
-{wa_band()}
-<section class="band soft" id="start"><div class="wrap"><h2>Practise every day</h2>
-<div class="doors">
-<a class="door red" href="revision.html#daily"><span class="ic">🔥</span><b>Daily challenge</b><span>10 PMS GK questions, the same for everyone today. Keep your streak going.</span></a>
-<a class="door" href="revision.html#due"><span class="ic">📌</span><b>My revision</b><span>Questions you got wrong come back after 1, 3, 7 and 14 days, with your saved questions.</span></a>
-<a class="door" href="mcqs.html"><span class="ic">✍️</span><b>Practise MCQs</b><span>Topic by topic, with study notes. Tap an answer to check it.</span></a>
-<a class="door" href="exams.html"><span class="ic">⏱️</span><b>Take a mock test</b><span>Full exam-pattern tests that end with a topic-wise analysis.</span></a>
-</div></div></section>
-<section class="band"><div class="wrap"><h2>Prepare for your exam</h2>
-<div class="tiles">
-<a class="tile t-css" href="css-written.html"><b>CSS 2027 written exam</b><span>From 27 January (tentative) · <span data-countdown="2027-01-27">7-week plan</span></span></a>
-<a class="tile t-eng" href="english.html"><b>CSS English</b><span>Essay and Precis: lessons, exercises, progress report</span></a>
-<a class="tile t-world" href="international-events.html"><b>International Events</b><span>World news for your exam, in plain words</span></a>
-<a class="tile t-past" href="past-papers.html"><b>Past papers</b><span>PMS GK 2005–2026 and CSS papers</span></a>
-<a class="tile t-law" href="law-gat.html"><b>LAW-GAT and LAT</b><span>Law tests by HEC: notes, MCQs and mocks</span></a>
-<a class="tile t-sc" href="supreme-court.html"><b>Supreme Court jobs</b><span>Notes and a mock test for every post</span></a>
-<a class="tile t-hat" href="hat.html"><b>HEC HAT</b><span>Verbal, analytical and quantitative reasoning</span></a>
-<a class="tile t-bp" href="bpsc-jobs-advt-10-2026.html"><b>🆕 BPSC jobs, Advt 10/2026</b><span>102 posts · apply by 12 January · preparation soon</span></a>
-<a class="tile t-sp" href="spsc-jobs-advt-09-2026.html"><b>🆕 SPSC jobs, Advt 09/2026</b><span>62 posts · apply by 28 December · preparation soon</span></a>
-<a class="tile t-kp" href="kppsc-jobs-advt-10-2026.html"><b>🆕 KPPSC jobs, Advt 10/2026</b><span>176 posts · apply by 17 December · preparation soon</span></a>
-<a class="tile t-ajk" href="ajk-education-jobs-2026.html"><b>🆕 AJK Education jobs (NTS)</b><span>92 posts · apply by 25 December · preparation soon</span></a>
-<a class="tile t-app" href="app.html"><b>📲 Get the Justujuu app</b><span>Install on your phone · practise offline</span></a>
-<a class="tile t-all" href="exams.html"><b>All exams and jobs ›</b><span>PPSC, FPSC, NTS, ETC and more</span></a>
-</div></div></section>
-<section class="band soft"><div class="wrap"><h2>Choose a subject</h2><p class="note">Tap an answer to check it, read the study notes, or take a timed test.</p>
-<div class="grid">{cards}</div></div></section>
-{yt_band()}'''
-write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
-      f'Free MCQs with answers and study notes for PPSC, PMS, CSS and FPSC: Current Affairs, Pakistan Affairs, Everyday Science, Computer, Maths, English, Urdu and Islamic Studies.',
-      home, 'home', head_extra='<script type="application/ld+json">' + jsonblob({"@context": "https://schema.org", "@type": "WebSite", "name": "Justujuu", "url": DOMAIN + "/", "sameAs": [YT]}) + '</script>'))
+# Home page: written near the end of this file, with the exam corners (owner, 13 Dec 2026).
 
 # ---------- all MCQs ----------
 allb = ''.join(f'''<section class="band{" soft" if i % 2 else ""}"><div class="wrap"><h2><a href="mcqs/{s["slug"]}.html" style="color:inherit;text-decoration:none">{e(s["name"])}</a></h2>
@@ -1512,11 +1487,11 @@ for ex in EXAMS:
         rel = (f'<p class="note rel">Also from the central question bank: ' + ', '.join(f'<a href="../skills/{l}.html">{e(BL.LABELS[l][0])}</a>' for l in labs) + '</p>') if extra else ''
         areas += f'<div class="area" id="area-{slugify(aname)}"><h3>{e(aname)} <span class="note" style="font-weight:400">· about {n} questions in the {"practice test" if ex.get("practice") else "mock"}</span></h3><div class="chips">{chips}</div>{rel}</div>'
     when = f' Last date to apply: <b>{e(ex["closing"])}</b>.' if ex['closing'] else ''
-    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../{exam_cat(ex["slug"])[0]}">{exam_cat(ex["slug"])[1]}</a> › {e(ex["short"])}</p>
 <span class="badge{"" if ex["closing"] else " ok"}"{close_attr(ex)}>{e(badge_text(ex))}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}{when}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the {MW}</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Key facts</h2><div class="facts">{facts}</div>{ex["extra"]}
-<p class="note">Source: {e(ex.get("source", "PPSC Advertisement No. 13/2026, published 22 November 2026."))} Always confirm details and apply on the official website, {e(ex.get("site", "ppsc.gop.pk"))}.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../exams.html">Exams</a> › {e(ex["short"])}</p>
+<p class="note">Source: {e(ex.get("source", "PPSC Advertisement No. 13/2026, published 22 November 2026."))} Always confirm details and apply on the official website, {e(ex.get("site", "ppsc.gop.pk"))}.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../{exam_cat(ex["slug"])[0]}">{exam_cat(ex["slug"])[1]}</a> › {e(ex["short"])}</p>
 <span class="badge ok">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the {MW}</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">{facts}</div></div></section>"""
@@ -1589,13 +1564,8 @@ ex = [
   ['Screening tests often include English, general knowledge, current affairs, Pakistan affairs, Islamic studies and basic maths', 'Official website: fpsc.gov.pk']),
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
-    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css-written.html">CSS 2027 written exam: 7-week plan</a><a class="btn" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
-exb += f'''<section class="band"><div class="wrap prose"><h2>Jobs, scholarships and opportunities</h2><div class="soonbox"><b><span class="newtag">New</span> BPSC Advertisement 10/2026: 102 posts</b><p>Head Nurse, Senior Special Education Teacher, Speech Therapist, Pharmacist, Social Welfare Officer, Braille Instructor, engineers, Drug Inspector and more, for Balochistan domicile holders. Apply on bpsc.gob.pk by 12 January 2027. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="bpsc-jobs-advt-10-2026.html">All posts and how to apply</a></div></div><div class="soonbox" style="margin-top:14px"><b><span class="newtag">New</span> SPSC Advertisement 09/2026: 62 posts</b><p>Law Officers, Planning Officers in Planning and Development, Assistants, Assistant Director, MIS Officer, Personal Assistant, Circle Head Draughtsman and Clinical Psychologists, for Sindh domicile holders. Apply on spsc.gov.pk by 28 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="spsc-jobs-advt-09-2026.html">All posts and how to apply</a></div></div><div class="soonbox" style="margin-top:14px"><b><span class="newtag">New</span> KPPSC Advertisement 10/2026: 176 posts</b><p>Sub Accountant, Sub Divisional Forest and Wildlife Officers, Veterinary and Research Officers, Assistant District Attorney, Women Medical Officer, Assistant Engineer and more, for Khyber Pakhtunkhwa domicile holders. Apply on kppsc.gov.pk by 17 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="kppsc-jobs-advt-10-2026.html">All posts and how to apply</a></div></div><div class="soonbox" style="margin-top:14px"><b><span class="newtag">New</span> AJK Elementary and Secondary Education: 92 posts through NTS</b><p>Stenographer (B-14), Junior Clerk (B-11), Laboratory Assistant (B-07) and Computer Assistant (B-07). Apply on nts.org.pk by 25 December 2026. Test preparation coming soon on Justujuu.</p><div class="btns"><a class="btn red" href="ajk-education-jobs-2026.html">Posts, seats and how to apply</a></div></div><p>Updates on new jobs, exam announcements, scholarships and internships will appear here soon. To hear about them first, follow our WhatsApp channel and subscribe on YouTube.</p><div class="btns"><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} Follow Justujuu on WhatsApp</a><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
-<p class="note" style="margin-top:16px">Always check exam dates, syllabus and eligibility on the official commission website before you apply.</p></div></section>'''
-write('exams.html', page('exams.html', 'PPSC, PMS and CSS Exams: Syllabus, MCQs and Mock Tests | Justujuu', 'Announced PPSC exams with syllabus-wise MCQs and mock tests, plus guides to CSS, PMS, PPSC and FPSC.',
-  '<section class="band pagehead"><div class="wrap"><h1>Exams and opportunities</h1><p>Announced posts whose syllabus is covered on this site, each with its own mock test. Below them, short guides to the main competitive exams.</p></div></section>'
-  + '<section class="band"><div class="wrap"><h2>Announced exams</h2><div class="grid">' + ''.join(exam_card(x) for x in EXAMS) + '</div></div></section>'
-  + '<section class="band soft"><div class="wrap"><h2>Exam guides</h2><div class="btns">' + ''.join(f'<a class="btn ghost" href="#{k}">{n.split(":")[0]}</a>' for k, n, _, _ in ex) + '</div></div></section>' + exb, 'exams'))
+    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css-corner.html">CSS corner</a><a class="btn" href="css-written.html">CSS 2027 written exam: 7-week plan</a><a class="btn" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
+# exams.html is written near the end of this file, sorted into the exam corners (owner, 13 Dec 2026).
 
 # ---------- past papers ----------
 if PAST:
@@ -1860,7 +1830,7 @@ if ENG:
     corner_cards = ''.join(f"""<div class="corner" data-corner="{ci}"><p class="label">{'Paper 1' if cid == 'paper1' else 'Paper 2'} · {len(levels)} levels</p><h3>{e(ct.split(': ', 1)[1])}</h3><p>{e(cd)}</p>
 <ol class="clevels">{''.join(f'<li data-cl="{ci}-{li}">{e(lt)}</li>' for li, (lt, ld, sl) in enumerate(levels))}</ol>
 <div class="cprog" data-cprog="{ci}"></div><div class="btns"><a class="btn red" href="{cp}" data-cgo="{ci}">Enter the {'Essay' if cid == 'paper1' else 'Precis &amp; Composition'} corner</a></div></div>""" for ci, (cid, ct, cp, cd, levels) in enumerate(CORNERS))
-    hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › CSS English</p>
+    hub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › CSS English</p>
 <h1>CSS English: Essay and Precis &amp; Composition</h1>
 <p>A free, complete preparation path for both compulsory CSS English papers. Log in and the module opens into two corners, one for each paper, each built level by level from the basics to full three-hour mock papers. Every exercise is checked on the spot, and your progress report shows exactly what to fix next.</p>
 <div class="btns"><button type="button" class="btn red" id="engstart">Start my preparation</button><a class="btn ghost" href="english/diagnostic.html">Diagnostic test</a>{'<a class="btn ghost" href="english-precis-composition.html">Precis and Composition notes and MCQs</a>' if EPC else ''}<a class="btn ghost" href="english/essay-examiner.html">Essay examiner</a><a class="btn ghost" href="english/vocabulary-builder.html">Today's word</a><a class="btn ghost" href="english/my-progress.html">My progress</a><a class="btn ghost" href="#feedback">Give feedback</a></div></div></section>
@@ -2024,7 +1994,7 @@ TYPING_JS = r"""<script>
   var b = localStorage.getItem('jj_typing_best'); if (b) box.querySelector('.tbest').textContent = 'Your best so far: ' + b + ' wpm.';
 })();
 </script>"""
-tbody = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › Typing speed test</p>
+tbody = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › Typing speed test</p>
 <h1>Typing speed test</h1><p>Many job tests include a typing test: the Punjab Safe Cities Authority asks for at least 30 words a minute, and the Supreme Court's Lower Division Clerk post 40. Type the passage as fast and as accurately as you can; your speed counts only correct characters.</p>
 <div class="btns"><a class="btn ghost" href="exams/psca-police-communication-officer-2026.html">PSCA mock test</a><a class="btn ghost" href="supreme-court.html#ldc">Supreme Court LDC</a></div></div></section>
 <section class="band"><div class="wrap" style="max-width:900px"><div id="typing" class="eng">
@@ -2061,7 +2031,7 @@ if SCP:
                  f'<h3>Study notes and practice MCQs</h3><div class="chips">{"".join(chip(k) for k in own)}</div>'
                  + (f'<h3>Also practise</h3><div class="chips">{"".join(chip(k) for k in more)}</div>' if more else '') +
                  f'<div class="btns" style="margin-top:18px"><a class="btn red" href="exams/{slug}.html#testmount">Take the {e(pname.split(" (")[0])} mock test</a><a class="btn ghost" href="english.html">Essay and letter writing</a></div></div></section>')
-    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › Supreme Court jobs</p>
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › Supreme Court jobs</p>
 <span class="badge">Last date 10 December 2026</span><h1>Supreme Court of Pakistan Jobs 2026: Free Preparation</h1>
 <p>The Supreme Court of Pakistan is recruiting 32 staff through the Education Testing Council (ETC) of HEC. The advertisement gives no syllabus, so preparation here follows the Court's syllabus for the same posts in its previous recruitment. Choose your post: each has study notes, practice MCQs and a mock test with a topic-wise analysis.</p>
 <div class="btns"><a class="btn red" href="#ja">Judicial Assistant</a><a class="btn ghost" href="#ldc">Lower Division Clerk</a><a class="btn ghost" href="#protocol">Protocol Assistant</a><a class="btn ghost" href="#caretaker">Caretaker</a></div></div></section>
@@ -2087,7 +2057,7 @@ if HAT:
         chips = ''.join(f'<a href="{t["path"]}">{e(t["name"])}</a>' for t in sj['topics'])
         sec_html += f'<h3>{e(c["name"])}</h3><div class="chips">{chips}</div>'
     cat_rows = ''.join(f'<tr><td data-l="Category"><b>{e(nm)}</b></td><td data-l="Disciplines">{e(disc)}</td><td class="num" data-l="Verbal">{v}%</td><td class="num" data-l="Analytical">{a}%</td><td class="num" data-l="Quantitative">{q}%</td><td data-l="Mock"><a class="btn red" style="min-height:38px;padding:6px 14px" href="exams/hec-{slug}.html#testmount">{e(nm)} mock</a></td></tr>' for slug, nm, disc, v, a, q in HAT_CATS)
-    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › HAT</p>
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="hec-tests.html">LAW-GAT, LAT and HAT</a> › HAT</p>
 <h1>HAT: HEC Higher Education Aptitude Test</h1><p>Free preparation for the HAT that HEC's Education Testing Council holds for admission to MS/MPhil programmes and for HEC scholarships: practice MCQs for verbal, analytical and quantitative reasoning, with a full 100-question mock for each of the five HAT categories.</p>
 <div class="btns"><a class="btn red" href="#categories">Choose your category</a><a class="btn ghost" href="#practice">Practise by section</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">
@@ -2156,7 +2126,7 @@ if LAT:
                           f'<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{exw}</p></article>')
         bhtml += '<p class="more">More ' + e(part) + ' practice: ' + ', '.join(f'<a href="{TOPIC[k][1]["path"]}">{e(TOPIC[k][1]["name"])}</a>' for k, n in picks) + '</p>'
     bjump = ''.join(f'<a href="#bank-{slugify(p_)}">{e(p_)}</a>' for p_, _ in BANKSEL)
-    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="law-gat.html">Law tests</a> › LAT</p>
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="hec-tests.html">LAW-GAT, LAT and HAT</a> › LAT</p>
 <h1>LAT: HEC Law Admission Test</h1><p>Free preparation for the Law Admission Test that HEC's Education Testing Council holds for admission to the LLB degree programme: every part of the test, questions recalled from all five 2026 sittings, a full mock test, and a guide to the essay and personal statement.</p>
 <div class="btns"><a class="btn red" href="exams/hec-lat.html#testmount">Take the full mock test</a><a class="btn ghost" href="#practice">Recalled 2026 questions</a><a class="btn ghost" href="#part2">Essay and personal statement</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">
@@ -2206,7 +2176,7 @@ if GAT:
     case_links = ''.join(
         (f'<li><a href="notes/constitutional-cases/{slug}.html">{e(n)}</a> <span class="note">{e(c)}</span></li>' if slug else f'<li><a href="{cases_t["npath"]}">{e(n)}</a> <span class="note">{e(c)}</span></li>')
         for n, c, slug, code in GAT_CASES)
-    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › LAW-GAT</p>
+    body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="hec-tests.html">LAW-GAT, LAT and HAT</a> › LAW-GAT</p>
 <p class="note">Seeking admission to LLB? See the <a href="lat.html"><b>LAT (Law Admission Test) preparation</b></a>.</p>
 <h1>LAW-GAT: Law Graduate Assessment Test</h1>
 <p>Free, complete preparation for HEC's LAW-GAT, which law graduates must pass before seeking enrolment with the Bar as advocates: study notes for every unit of the HEC syllabus, practice MCQs with legal references, past LAW-GAT questions, and a full 100-question mock test with a syllabus-wise analysis.</p>
@@ -2262,7 +2232,7 @@ def tbl(head, rows, cls='stack'):
     return f'<table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table>'
 CSS_BASIC = [('Conducting authority', 'FPSC'), ('Qualification', 'Bachelor degree (Second Division)'), ('Age', '21–30 years'), ('Age relaxation', '2 years for specified categories'),
              ('Maximum attempts', '3'), ('Cut-off date', '31 December of preceding year'), ('Nationality', 'Pakistani'), ('Appointment', 'BS-17')]
-css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › CSS</p>
+css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › At a glance</p>
 <h1>CSS Examination: At a Glance</h1><p>Everything about the Central Superior Services exam on one page: eligibility, stages, papers, passing marks, groups and merit.</p>
 <div class="btns"><a class="btn red" href="css-written.html">Written exam 2027: 7-week plan</a><a class="btn ghost" href="css-syllabus.html">Full CSS syllabus</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
 <div class="chips" style="margin-top:14px"><a href="#basic">Requirements</a><a href="#stages">Stages</a><a href="#mpt">MPT</a><a href="#written">Written exam</a><a href="#passing">Passing marks</a><a href="#groups">Groups</a><a href="#facts">Other facts</a></div></div></section>
@@ -2460,7 +2430,7 @@ comp_secs = ''.join(f'''<section class="band{" soft" if i % 2 == 0 else ""}" id=
 _cpp = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json'), encoding='utf-8')) if CSSSYL and os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json')) else None
 opt_syl = ''.join(f'<h3>{e(g["name"].replace("Optional ", ""))}</h3><div class="chips">' + ''.join(f'<a href="{syl(x["slug"])}" target="_blank" rel="noopener">{e(x["name"])}</a>' for x in g['subjects']) + '</div>'
                   for g in _cpp['groups'] if not g['name'].startswith('Compulsory')) if _cpp else ''
-css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Syllabus</p>
+css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Syllabus</p>
 <h1>CSS Syllabus: All Compulsory and Optional Papers</h1><p>The full CSS written-exam syllabus set by FPSC, explained in plain words, with links to practise each paper on this site.</p>
 <div class="btns"><a class="btn red" href="css-past-papers.html">CSS past papers</a><a class="btn ghost" href="css.html">CSS at a glance</a><a class="btn ghost" href="{SYL_FULL}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div>
 <div class="chips" style="margin-top:14px">{''.join(f'<a href="#{k}">{e(t.split(" (")[0])}</a>' for k, t, _, _ in CSS_COMP)}<a href="#optional">Optional subjects</a></div></div></section>
@@ -2482,7 +2452,7 @@ if ISL:   # Islamic Studies hub: guide (how the two syllabi are combined), topic
         nb = f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["npath"]}">Notes</a>' if _t['note'] else ''
         _rows += f'<div class="topic"><a class="t" href="{_t["path"]}">{e(t["name"])}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["path"]}#testmount">Test</a></div>'
     _guide = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', ISL['guide'], flags=re.S)
-    isl_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Islamic Studies</p>
+    isl_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Islamic Studies</p>
 <h1>Islamic Studies for CSS and PMS: Notes, MCQs and Guide</h1><p>Islamic Studies is a compulsory paper in both exams: 100 marks in CSS (20 MCQs, then written answers; 40 to pass) and Paper VI in PMS (25 marks of MCQs and 75 written). The two syllabi are combined here into nine topics, each with notes, verses with references, past questions, answer outlines and MCQs with explanations.</p>
 <div class="btns"><a class="btn red" href="exams/css-islamic-studies.html">CSS MCQ practice</a><a class="btn" href="exams/ppsc-pms-islamic-studies.html">PMS Paper VI MCQ practice</a><a class="btn ghost" href="#guide">How the syllabi are combined</a><a class="btn ghost" href="{syl('islamic-studies')}" target="_blank" rel="noopener">CSS syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>The nine topics</h2><p class="note">Each topic covers the heads of both syllabi; the notes say which head comes from CSS and which from PMS.</p>{_rows}
@@ -2501,7 +2471,7 @@ if GSA:   # General Science and Ability hub: paper guide, topics by area, MCQ pr
             _s, _t = TOPIC[(GSA_NAME, t['name'])]
             nb = f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["npath"]}">Notes</a>' if _t['note'] else ''
             _rows += f'<div class="topic"><a class="t" href="{_t["path"]}">{e(t["name"])}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["path"]}#testmount">Test</a></div>'
-    gsa_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › General Science and Ability</p>
+    gsa_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › General Science and Ability</p>
 <h1>CSS General Science and Ability: Notes, MCQs and Guide</h1><p>General Science and Ability (General Knowledge Paper I) is a compulsory CSS paper of 100 marks. Here is every topic of the FPSC syllabus, with notes, recent figures, past questions, answer outlines and MCQs with explanations.</p>
 <div class="btns"><a class="btn red" href="exams/css-general-science-ability.html">MCQ practice (20 MCQs, 30 minutes)</a><a class="btn ghost" href="#guide">How the paper is set</a><a class="btn ghost" href="css-past-papers/general-science-and-ability.html">CSS past papers</a><a class="btn ghost" href="{syl('general-science-and-ability')}" target="_blank" rel="noopener">CSS syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>The 22 topics, by area</h2>{_rows}
@@ -2525,7 +2495,7 @@ if POLSCI:   # Political Science hub: exam guide, topics by paper, MCQ practice
             out += f'<div class="topic"><a class="t" href="{_t["path"]}">{e(t["name"])}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["path"]}#testmount">Test</a></div>'
         return out
     _guide = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', POLSCI['guide'], flags=re.S)
-    ps_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Political Science</p>
+    ps_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Political Science</p>
 <h1>Political Science for CSS and PMS: Notes, MCQs and Exam Guide</h1><p>Political Science is a 200-mark optional subject in Group I of the CSS examination (two papers) and one of the optional subjects for PMS Paper XI. Here are notes on the full FPSC syllabus, MCQs with explanations for every topic, past CSS questions and a guide to writing a twenty-mark answer.</p>
 <div class="btns"><a class="btn red" href="exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn" href="exams/css-political-science-paper-2.html">Paper II MCQ practice</a><a class="btn ghost" href="#guide">Exam guide</a><a class="btn ghost" href="css-past-papers/political-science.html">CSS past papers</a><a class="btn ghost" href="{syl('political-science')}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Paper I: political theory and institutions</h2><p class="note">Section A: Western and Muslim political thought. Section B: the state, concepts, comparative politics, participation, institutions, forms of government, ideologies and local government.</p>{_ps_rows('I')}</div></section>
@@ -2584,7 +2554,7 @@ if ETH:   # PMS Ethics hub: topics, the paper's pattern (from the notes), practi
         return out
     _eg = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', ETH.get('guide', ''), flags=re.S)
     _eg = re.sub(r'<(/?)h3', r'<\1h4', _eg); _eg = re.sub(r'<(/?)h2', r'<\1h3', _eg)
-    et_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms-syllabus.html">PMS</a> › Ethics</p>
+    et_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms.html">PMS</a> › Ethics</p>
 <h1>PMS Ethics for Non-Muslim Candidates (Paper VI): Notes, MCQs and Guide</h1><p>Non-Muslim candidates take Ethics instead of Islamic Studies as Paper VI of PPSC’s Combined Competitive Examination: 100 marks, with 25 marks of MCQs and 75 of written answers. Here are notes on all six topics of PPSC’s syllabus, MCQs with an explanation for every answer, and MCQ practice for the objective part.</p>
 <div class="btns"><a class="btn red" href="exams/ppsc-pms-ethics.html">Paper VI MCQ practice (25 MCQs)</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="assets/files/pms-syllabus/paper-6-ethics-non-muslim-candidates.pdf" target="_blank" rel="noopener">PPSC syllabus (PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Ethics, morality and moral theory</h2>{_et_rows([1, 2, 3, 4])}</div></section>
@@ -2606,7 +2576,7 @@ if PMSU:   # PMS Urdu hub: topics, the paper's outline (Urdu), practice and the 
         return out
     _pg = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', PMSU.get('guide', ''), flags=re.S)
     _pg = re.sub(r'<(/?)h3', r'<\1h4', _pg); _pg = re.sub(r'<(/?)h2', r'<\1h3', _pg)
-    pu_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms-syllabus.html">PMS</a> › Urdu</p>
+    pu_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms.html">PMS</a> › Urdu</p>
 <h1>PMS Urdu (Paper V): Notes, MCQs and Guide</h1><p>Urdu (compulsory) is Paper V of PPSC’s Combined Competitive Examination: 100 marks in three hours, all written. Here are notes in Urdu on every part of the paper, MCQs with an explanation for every answer, and practice for the grammar, usage, idioms and proverbs it tests.</p>
 <p lang="ur" dir="rtl" class="urline">اردو (لازمی): مضمون، تلخیص، فہمِ عبارت، قواعد، جملوں کی اصلاح، محاورات و ضرب الامثال اور ترجمہ</p>
 <div class="btns"><a class="btn red" href="exams/ppsc-pms-urdu.html">Urdu MCQ practice</a><a class="btn ghost" href="#guide">Paper guide (Urdu)</a><a class="btn ghost" href="assets/files/pms-syllabus/paper-5-urdu.pdf" target="_blank" rel="noopener">PPSC syllabus (PDF)</a><a class="btn ghost" href="notes/urdu-zaban-o-adab.html">Urdu Zaban o Adab notes</a></div></div></section>
@@ -2631,7 +2601,7 @@ if PAF:   # CSS Pakistan Affairs hub: all 28 syllabus topics in five groups; MCQ
                 c = next(c for c in PAF_BOOK['chapters'] if c['title'] == t['name'])
                 out += f'<div class="topic"><a class="t" href="{c["path"]}">{t["num"]}. {e(t["name"])}</a><span class="n">Notes · MCQs coming soon</span></div>'
         return out
-    paf_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Pakistan Affairs</p>
+    paf_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Pakistan Affairs</p>
 <h1>CSS Pakistan Affairs: Notes, MCQs and Guide</h1><p>Pakistan Affairs is a compulsory CSS paper (General Knowledge Paper III, 100 marks): 20 MCQs in the first 30 minutes, then written answers. Here are notes on all 28 topics of the FPSC syllabus, MCQs with an explanation for every answer (past CSS questions marked with their year) and MCQ practice for the objective part.</p>
 <div class="btns"><a class="btn red" href="exams/css-pakistan-affairs.html">CSS MCQ practice (20 MCQs)</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="{syl('pakistan-affairs')}" target="_blank" rel="noopener">FPSC syllabus (PDF)</a><a class="btn ghost" href="css-past-papers/pakistan-affairs.html">CSS past papers</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Ideology, history, politics and the Constitution</h2>{_paf_rows([1, 12, 15, 6, 27])}</div></section>
@@ -2666,7 +2636,7 @@ if IA:   # PMS International Affairs hub: all thirty syllabus topics by part; MC
         ['A: International affairs', 'How the global order evolved; multipolarity and great-power competition; South Asia; globalization and digital diplomacy; climate, AI and cyber security; international institutions and their reform; energy, chokepoints and strategic resources; sanctions and economic leverage; challenges to multilateralism'],
         ['B: Foreign policy of Pakistan', 'Pakistan’s geostrategic and geoeconomic significance; the making and evolution of its foreign policy; relations with neighbours, the Muslim world and the major powers; its role in organisations; Kashmir, Palestine and other issues; water, trade and maritime diplomacy; future challenges'],
         ['C: National security', 'The concept of national security; the external environment and defence doctrine; the armed forces and civil–military relations; extremism and terrorism, the National Action Plan, Paigham-e-Pakistan and NACTA; economic, energy, water, food, climate and health security; nuclear deterrence; hybrid and information warfare; AI and cyber security']])
-    ia_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms-syllabus.html">PMS</a> › International Affairs</p>
+    ia_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms.html">PMS</a> › International Affairs</p>
 <h1>PMS International Affairs (Paper IX): Notes, MCQs and Guide</h1><p>International Affairs is Paper IX of PPSC’s Combined Competitive Examination: 100 marks, with 25 marks of MCQs and 75 of written answers. Here are notes on every topic of PPSC’s syllabus in its three parts, MCQs with an explanation for every answer, and MCQ practice for the objective part.</p>
 <div class="btns"><a class="btn red" href="exams/ppsc-pms-international-affairs.html">Paper IX MCQ practice (25 MCQs)</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="assets/files/pms-syllabus/paper-9-international-affairs.pdf" target="_blank" rel="noopener">PPSC syllabus (PDF)</a><a class="btn ghost" href="international-events.html">International Events</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Part A: International affairs</h2>{_ia_rows('A')}</div></section>
@@ -2691,7 +2661,7 @@ if IR:   # International Relations hub: guide, topics by paper, MCQ practice
     _ir_guide = tbl(['Paper', 'What it covers', 'Marks'], [
         ['Paper I (theory)', 'Definition and scope, the nation-state system, realism, liberalism, constructivism and other approaches; power, security, balance of power, foreign policy; war, strategic culture and deterrence; political economy; nationalism and globalization; diplomacy, international law and arms control; the UN, IMF, World Bank and ICJ', '100: 20 MCQs (30 minutes) + 80 written'],
         ['Paper II (history and issues)', 'The world between the wars, the Cold War and after; international and regional organisations and their reform; foreign policies of the USA, Russia, China, India and Pakistan and others; South Asia and Afghanistan; weapons of mass destruction; great-power policies, Kashmir and Palestine', '100: 20 MCQs (30 minutes) + 80 written']])
-    ir_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › International Relations</p>
+    ir_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › International Relations</p>
 <h1>International Relations for CSS: Notes, MCQs and Guide</h1><p>International Relations is a 200-mark optional subject in Group I of the CSS examination, in two papers. Here are notes on the full FPSC syllabus, MCQs with an explanation for every answer, past CSS questions and MCQ practice for each paper.</p>
 <div class="btns"><a class="btn red" href="exams/css-international-relations-paper-1.html">Paper I MCQ practice</a><a class="btn" href="exams/css-international-relations-paper-2.html">Paper II MCQ practice</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="css-past-papers/international-relations.html">CSS past papers</a><a class="btn ghost" href="{syl('international-relations')}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Paper I: theory, power and institutions</h2>{_ir_rows('I')}</div></section>
@@ -2731,7 +2701,7 @@ AJK_ROWS = [  # district: steno m/f, junior clerk m/f, lab assistant (girls' win
 _ajk_tot = [sum(r[i] for r in AJK_ROWS) for i in range(1, 8)]
 assert _ajk_tot == [4, 3, 36, 31, 2, 6, 10], _ajk_tot   # totals printed in the advertisement
 _z = lambda v: str(v) if v else '–'
-ajk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › AJK Education Department jobs</p>
+ajk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › AJK Education Department jobs</p>
 <h1>AJK Elementary and Secondary Education Jobs 2026 (NTS)</h1><p>The Department of Elementary and Secondary Education, Azad Government of the State of Jammu and Kashmir, has advertised 92 posts in its schools and offices: Stenographer, Junior Clerk, Laboratory Assistant and Computer Assistant. Applications are online through NTS until <b>25 December 2026</b>.</p>
 <div class="btns"><a class="btn red" href="https://www.nts.org.pk" target="_blank" rel="noopener">Apply on nts.org.pk</a><a class="btn ghost" href="#posts">Posts and seats</a><a class="btn ghost" href="typing-test.html">Typing speed test</a></div></div></section>
 <section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>MCQs, notes and a mock test for the NTS screening test will be uploaded here shortly. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
@@ -2804,7 +2774,7 @@ assert KP_TOTAL == 176, KP_TOTAL
 def _kp_alloc(a): return a if isinstance(a, str) else ', '.join(f'{k} {v}' for k, v in a.items())
 _kp_rows = [[str(n), f'<b>{e(t)}</b><br><span class="note">{e(d)}</span>', f'BPS-{b}', str(c), f'{lo}–{hi}', e(g)] for n, t, b, d, c, q, (lo, hi), g, ql, al in KP_POSTS]
 _kp_det = ''.join(f'<details><summary><b>{n}. {e(t)}</b> · BPS-{b} · {c} seat{"s" if c > 1 else ""}</summary><ul><li><b>Qualification:</b> {e(ql)}</li><li><b>Quota:</b> {e(q)}</li><li><b>Seats:</b> {e(_kp_alloc(al))}</li><li><b>Age:</b> {lo} to {hi} years · {e(g)}</li><li><b>Department:</b> {e(d)}</li></ul></details>' for n, t, b, d, c, q, (lo, hi), g, ql, al in KP_POSTS)
-kp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › KPPSC Advertisement 10/2026</p>
+kp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › KPPSC Advertisement 10/2026</p>
 <h1>KPPSC Jobs 2026: Advertisement No. 10/2026 ({KP_TOTAL} Posts)</h1><p>The Khyber Pakhtunkhwa Public Service Commission has advertised {KP_TOTAL} posts under 25 serials in provincial departments: Sub Accountant, Sub Divisional Forest and Wildlife Officers, Veterinary and Research Officers, Assistant District Attorney, Women Medical Officer, Assistant Engineer and others. Only candidates with a Khyber Pakhtunkhwa domicile may apply, online, until <b>17 December 2026 (5:00 pm)</b>.</p>
 <div class="btns"><a class="btn red" href="https://www.kppsc.gov.pk" target="_blank" rel="noopener">Apply on kppsc.gov.pk</a><a class="btn ghost" href="#posts">All posts</a><a class="btn ghost" href="#apply">How to apply</a></div></div></section>
 <section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>MCQs, notes and mock tests for these KPPSC tests will be uploaded here shortly. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
@@ -2872,7 +2842,7 @@ assert SP_TOTAL == 62, SP_TOTAL
 def _sp_q(rows): return '; '.join(f'{l}: ' + (f'{u} (rural or urban)' if r is None else ', '.join(x for x in ([f'rural {r}'] if r else []) + ([f'urban {u}'] if u else []))) for l, r, u in rows)
 _sp_rows = [[str(n), f'<b>{e(t)}</b><br><span class="note">{e(SP_DEPTS[d])}</span>', f'BPS-{b}', str(c), f'{lo}–{hi}', e(_sp_q(q))] for n, d, t, b, c, q, (lo, hi), ql in SP_POSTS]
 _sp_det = ''.join(f'<details><summary><b>{n}. {e(t)}</b> · BPS-{b} · {c} seat{"s" if c > 1 else ""}</summary><ul><li><b>Qualification:</b> {e(ql)}</li><li><b>Seats:</b> {e(_sp_q(q))}</li><li><b>Age:</b> {lo} to {hi} years</li><li><b>Department:</b> {e(SP_DEPTS[d])}</li></ul></details>' for n, d, t, b, c, q, (lo, hi), ql in SP_POSTS)
-sp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › SPSC Advertisement 09/2026</p>
+sp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › SPSC Advertisement 09/2026</p>
 <h1>SPSC Jobs 2026: Consolidated Advertisement No. 09/2026 ({SP_TOTAL} Posts)</h1><p>The Sindh Public Service Commission has advertised {SP_TOTAL} posts under 21 serials in departments of the Government of Sindh: Law Officers, Planning Officers in eleven sections of Planning and Development, Assistants, Assistant Director, MIS Officer, Personal Assistant, Circle Head Draughtsman and Clinical Psychologists for Sindh Prisons. Applications are online only, until <b>28 December 2026</b> (5:00 pm on the closing day).</p>
 <div class="btns"><a class="btn red" href="https://www.spsc.gov.pk" target="_blank" rel="noopener">Apply on spsc.gov.pk</a><a class="btn ghost" href="#posts">All posts</a><a class="btn ghost" href="#apply">How to apply</a></div></div></section>
 <section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>MCQs, notes and mock tests for these SPSC tests will be uploaded here shortly. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
@@ -2933,7 +2903,7 @@ assert BP_TOTAL == 102, BP_TOTAL
 def _bp_q(a): return ', '.join(f'{l} {n}' for l, n in a)
 _bp_rows = [[str(n), f'<b>{e(t)}</b><br><span class="note">{e(d)}</span>', f'BPS-{b}', str(c), f'{lo}–{hi}', e(ts)] for n, d, t, b, c, a, x, (lo, hi), ql, ts in BP_POSTS]
 _bp_det = ''.join(f'<details><summary><b>{n}. {e(t)}</b> · BPS-{b} · {c} seat{"s" if c > 1 else ""}</summary><ul><li><b>Qualification:</b> {e(ql)}</li><li><b>Seats:</b> {e(_bp_q(a))}{(" (" + e(x) + ")") if x else ""}</li><li><b>Test:</b> {e(ts)}</li><li><b>Age:</b> {lo} to {hi} years, with the relaxation below · men and women</li><li><b>Department:</b> {e(d)}</li></ul></details>' for n, d, t, b, c, a, x, (lo, hi), ql, ts in BP_POSTS)
-bp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › BPSC Advertisement 10/2026</p>
+bp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › BPSC Advertisement 10/2026</p>
 <h1>BPSC Jobs 2026: Consolidated Advertisement No. 10/2026 ({BP_TOTAL} Posts)</h1><p>The Balochistan Public Service Commission has advertised {BP_TOTAL} posts under 16 serials in departments of the Government of Balochistan: Head Nurses, Senior Special Education Teachers, Speech Therapists, Pharmacists, Social Welfare Officers, Braille Instructors, engineers, Drug Inspectors and others. Applications are online only, until <b>Tuesday 12 January 2027</b>.</p>
 <div class="btns"><a class="btn red" href="https://bpsc.gob.pk" target="_blank" rel="noopener">Apply on bpsc.gob.pk</a><a class="btn ghost" href="#posts">All posts</a><a class="btn ghost" href="#apply">How to apply</a></div></div></section>
 <section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>MCQs, notes and mock tests for these BPSC tests will be uploaded here shortly. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
@@ -3006,7 +2976,7 @@ if CSSPP:
                      + (f'<p class="pract"><b>Prepare on Justujuu:</b> {prep}{" · " + _sy if _sy else ""}</p>' if prep else (f'<p class="pract">{_sy}</p>' if _sy else '')) + '</div>')
         gid = slugify(g['name'])
         _blocks += f'<section class="band{" soft" if gi % 2 else ""}" id="{gid}"><div class="wrap" style="max-width:1000px"><h2>{e(g["name"])}</h2>{rows}</div></section>'
-    css_pp = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Past papers</p>
+    css_pp = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Past papers</p>
 <h1>CSS Past Papers 2016 to 2026: All Subjects</h1><p>The question papers of the CSS written exam (FPSC Competitive Examination) for every compulsory and optional subject, from 2016 to 2026. Tap a year to open that paper as a PDF (a year marked ↗ opens FPSC's own copy), or open a subject for all its years in one place.</p>
 <div class="chips" style="margin-top:14px">{''.join(f'<a href="#{slugify(g["name"])}">{e(g["name"])}</a>' for g in CSSPP['groups'])}<a href="#fpsc">FPSC's own copies</a></div></div></section>
 {_blocks}
@@ -3028,7 +2998,7 @@ if CSSPP:
             prep = _pp_prep(sj['name'])
             others = ''.join(f'<a href="{o["slug"]}.html">{e(o["name"])}</a>' for o in g['subjects'] if o['slug'] != sj['slug'])
             span = f'{min(yrs)} to {max(yrs)}'
-            body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../css.html">CSS</a> › <a href="../css-past-papers.html">Past papers</a> › {e(sj["name"])}</p>
+            body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../css-corner.html">CSS</a> › <a href="../css-past-papers.html">Past papers</a> › {e(sj["name"])}</p>
 <h1>CSS {e(sj["name"])} Past Papers ({span})</h1><p>The {e(sj["name"])} question papers of the CSS written exam ({e(g["name"].lower() if g["name"].startswith("Compulsory") else g["name"])}), year by year from {span}. Tap a year to open the paper as a PDF.</p>
 </div></section>
 <section class="band"><div class="wrap" style="max-width:1000px">{f'<p class="pract" style="margin:0 0 20px"><b>Prepare on Justujuu:</b> {_up(prep)}</p>' if prep else ''}<h2>Papers by year</h2>{rows}
@@ -3121,7 +3091,7 @@ PMS_OFFICIAL_HTML = ''.join(
     + f'<p class="pract"><b>Prepare on Justujuu:</b> {pr}</p></details>'
     for p, t, m, f, parts, pr in PMS_OFFICIAL)
 CA26_LINKS = ''.join(f' · <a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, []))
-pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="exams.html">Exams</a> › PMS syllabus</p>
+pms_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms.html">PMS</a> › Syllabus</p>
 <h1>PMS Syllabus 2026: PPSC Combined Competitive Examination</h1><p>The new PPSC pattern: eleven papers of 100 marks each, with what each paper covers and where to prepare it on Justujuu.</p>
 <div class="btns"><a class="btn red" href="exams/ppsc-pms-general-knowledge.html">Start with the GK mock</a><a class="btn ghost" href="#official">PPSC syllabus of each paper</a><a class="btn ghost" href="#gk">GK syllabus</a><a class="btn ghost" href="past-papers.html#pms">PMS past papers</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">
@@ -3159,7 +3129,7 @@ GKWEEKS = [
   'Attempt a full mock every other day under time. Read the section-wise analysis after each one and revise your two weakest sections from the notes. Keep 9 January light.'),
 ]
 gk_rows = ''.join(f'<div class="gkweek"><p class="wk">{w} · {d}</p><h3>{e(t)}</h3><p>{e(tip)}</p><p class="pract"><b>Use:</b> {" · ".join(ls)}</p></div>' for w, d, t, ls, tip in GKWEEKS)
-gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms-syllabus.html">PMS</a> › GK paper</p>
+gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms.html">PMS</a> › GK paper</p>
 <h1>PMS GK Paper 2027: Prepare in 5 Weeks, Free</h1><p>PPSC will hold the Combined Competitive Examination 2026 in two phases. Phase I is a 100-MCQ General Knowledge paper, tentatively on <b>Sunday 10 January 2027</b>. Only candidates who pass it are called for the remaining papers.</p>
 <p class="wupd"><span data-countdown="2027-01-10">Coming soon</span> · PPSC public notice, 4 December 2026</p>
 <div class="btns"><a class="btn red" href="exams/ppsc-pms-general-knowledge.html">Take a full GK mock</a><a class="btn ghost" href="#plan">See the 5-week plan</a><a class="btn ghost" href="pms-syllabus.html#gk">GK syllabus</a></div></div></section>
@@ -3218,7 +3188,7 @@ if MART:
     _part_cards = ''.join(f'''<div class="card mart"><p class="label">Part {i + 1}</p><h3>{e(sec["name"])}</h3><p><i>{e(_core[sec["key"]])}</i> {e(sec["intro"])}</p>
 <p class="chips">{"".join(f'<a href="mcqs/{slugify(sec["name"])}/{slugify(t["name"])}.html">{e(t["name"])}</a>' for t in sec["topics"])}</p>
 <p><a class="btn" href="mcqs/{slugify(sec["name"])}.html">Practise this part</a> <a class="btn ghost" href="pms-mental-ability-guide.html#{sec["key"]}">Read the guide</a></p></div>''' for i, sec in enumerate(MART['sections']))
-    mart_body = f'''<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms-syllabus.html">PMS syllabus</a> › Paper II</p>
+    mart_body = f'''<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms.html">PMS</a> › Paper II</p>
 <h1>PMS Paper II: Mental Ability and Reasoning Test</h1><p>A new paper in PPSC’s Combined Competitive Examination. It tests how you use information, not what you remember: reasoning, numbers, reading and judgement. Prepare free here: a study guide, practice questions with an explanation for every answer, and a full mock test.</p>
 <div class="btns"><a class="btn red" href="exams/ppsc-pms-mental-ability.html">Take the mock test</a><a class="btn ghost" href="pms-mental-ability-guide.html">Read the study guide</a><a class="btn ghost" href="#parts">Practise by part</a><a class="btn ghost" href="assets/files/pms-syllabus/paper-2-mental-ability-guidebook.pdf" target="_blank" rel="noopener">PPSC’s official guidebook (PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>The paper in brief</h2><div class="facts">
@@ -3264,7 +3234,7 @@ CSS_TIPS = {'essay': 'Write an outline every day (15 minutes) and one full essay
             'is': 'Learn the topics with references: verses, Hadith and examples from the Seerah and the Rightly Guided Caliphs.'}
 css_rows = ''.join(f'<div class="gkweek"><p class="wk">{w} · {d}</p><h3>{e(t)}</h3><p>{e(tip)}</p><p class="pract"><b>Use:</b> {" · ".join(ls)}</p></div>' for w, d, t, ls, tip in CSSWEEKS)
 css_papers = ''.join(f'<h3>{e(n)}</h3><p>{e(CSS_TIPS[k])}</p><p class="pract"><b>Prepare:</b> {lk} · <a href="css-syllabus.html#{k}">syllabus</a></p>' for k, n, _b, lk in CSS_COMP)
-csw_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css.html">CSS</a> › Written exam 2027</p>
+csw_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Written exam 2027</p>
 <h1>CSS 2027 Written Exam: Prepare in 7 Weeks, Free</h1><p>FPSC’s schedule puts the start of the CSS 2027 written examination on <b>Wednesday 27 January 2027</b>. The date is tentative until FPSC issues the date sheet, so check <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">fpsc.gov.pk</a>. Candidates who passed the MPT and applied for the written exam sit six compulsory papers and their optional subjects.</p>
 <p class="wupd"><span data-countdown="2027-01-27">Coming soon</span> · FPSC schedule for CE-2027</p>
 <div class="btns"><a class="btn red" href="#plan">See the 7-week plan</a><a class="btn ghost" href="english.html">CSS English module</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
@@ -3393,7 +3363,196 @@ open(os.path.join(PUB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(jso
                 {'name': 'Justujuu home', 'short_name': 'Home', 'url': '/index.html?source=app', 'icons': _ic()}],
 }, ensure_ascii=False, indent=1))
 _now = _dt.datetime.now()
-PRECACHE = ['/', '/index.html', '/' + APP_START, '/start-exams.html', '/start-more.html', '/pms-gk.html', '/revision.html', '/offline.html', '/app.html',
+# ======================================================================
+# Exam corners (owner, 13 Dec 2026): the site is sorted by exam type.
+#   PMS (permanent: Punjab now, other provinces to follow) · CSS (annual) · CSS English (its own corner)
+#   Job tests: every other recruitment test, in two corners that switch by date: "Applications open" and
+#   "Applications closed: prepare for the test" · LAW-GAT and LAT (with HAT): HEC tests, kept apart.
+# Each dated card comes from UPCOMING (its 'cat'); app.js picks the current stage, so the corners stay right
+# between builds. Pages: pms.html, css-corner.html, job-tests.html, hec-tests.html, exams.html (all mocks), index.html.
+# ======================================================================
+UPC = {c: [u for u in UPCOMING if u['cat'] == c] for c in ('pms', 'css', 'jobs', 'hec')}
+_phs = lambda ph: '|'.join(f'{d}~{m}' for d, m in ph)
+def phase_text(ph, cls='xs'):
+    """A line that always shows the current stage of a list of (date, message)."""
+    cur = next((m for d, m in ph if d >= _dt.date.today().isoformat()), ph[-1][1])
+    return f'<span class="{cls}" data-phase-text data-phases="{e(_phs(ph))}">{e(cur)}</span>'
+DOOR_PH = {
+ 'pms': [('2027-01-10', 'GK paper (Phase I): Sunday 10 January 2027 (tentative)'), ('2027-12-31', 'Phase II papers: dates to be announced by PPSC')],
+ 'css': [('2027-01-27', 'CSS 2027 written exam from 27 January (tentative)'), ('2027-02-20', 'CSS 2027 written exam in progress'), ('2027-12-31', "CSS 2028: watch for FPSC's notice")],
+ 'hec': [('2026-12-20', 'LAW-GAT test: Sunday 20 December 2026'), ('2026-12-31', 'LAW-GAT and HAT results: 31 December 2026'), ('2027-06-30', 'Next tests: 2027 dates to be announced by HEC')],
+}
+_JOBCLOSE = [u['phases'][0][0] for u in UPC['jobs'] if u['phases'][0][1].startswith('Last date')]
+_JOBN = sum(1 for u in UPC['jobs'] if _applying(u))
+def _jobs_line(n): return f'{n} job{"s" if n != 1 else ""} open for applications' if n else 'Prepare for upcoming job tests'
+def xdoor(cls, href, ic, name, line, stat):
+    return f'<a class="xdoor {cls}" href="{href}"><span class="ic" aria-hidden="true">{ic}</span><b>{name}</b><span class="xl">{line}</span>{stat}</a>'
+DOORS = ''.join([
+ xdoor('x-pms', 'pms.html', '🏛️', 'PMS', 'PMS Punjab, paper by paper. Other provinces will follow.', phase_text(DOOR_PH['pms'])),
+ xdoor('x-css', 'css-corner.html', '🎓', 'CSS', 'FPSC, every year: the six compulsory papers and optional subjects.', phase_text(DOOR_PH['css'])),
+ xdoor('x-eng', 'english.html', '✍️', 'CSS English', 'Essay and Precis, level by level, with your own progress report.', '<span class="xs">Start with the diagnostic test</span>'),
+ xdoor('x-job', 'job-tests.html', '💼', 'Job tests', 'PPSC, FPSC, KPPSC, SPSC, BPSC, NTS and other recruitment tests.', f'<span class="xs" data-jobcount="{"|".join(_JOBCLOSE)}">{_jobs_line(_JOBN)}</span>'),
+ xdoor('x-law', 'hec-tests.html', '⚖️', 'LAW-GAT and LAT', 'HEC law tests, plus HAT for MS/MPhil admission.', phase_text(DOOR_PH['hec'])),
+])
+def mini_card(u):
+    pin = ' data-pin="1"' if u.get('pin') else ''
+    return (f'<article class="up kd{" pin" if u.get("pin") else ""}" data-phases="{e(_phs(u["phases"]))}"{pin}><div class="up-top"><span class="org">{e(u["org"])}</span><span class="left" hidden></span></div>'
+            f'<h3><a href="{u["links"][0][0]}">{"<span class=\"newtag\">New</span> " if u.get("new") else ""}{e(u["title"])}</a></h3><p class="up-when">{e(_cur_phase(u)[1] or u["phases"][-1][1])}</p></article>')
+KEYDATES = (f'<div class="board keydates" data-upboard="home" data-limit="6"><div class="board-head"><h2>Key dates</h2><a href="exams.html">All exams ›</a></div>'
+            + ''.join(mini_card(u) for u in UPCOMING) + '<p class="board-note">Nearest first. Dates from official announcements: always confirm on the commission\'s website.</p></div>')
+DATE_NOTE = '<p class="note" style="margin-top:14px">Dates are taken from official announcements. Always confirm them, and apply, on the commission\'s own website.</p>'
+
+# ---------- Home page ----------
+_chips = ''.join(f'<a href="mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data)
+home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p class="kicker">PMS GK paper · Sunday 10 January 2027 (tentative) · <span data-countdown="2027-01-10">soon</span></p>
+<h2>PMS starts with General Knowledge. Pass it to reach the other papers.</h2>
+<p class="note">PPSC's notice of 4 December: Phase I is a 100-MCQ General Knowledge paper; only those who pass it sit Phase II, the other ten papers.</p>
+<div class="btns"><a class="btn red" href="pms-gk.html">5-week plan to 10 January</a><a class="btn ghost onDark" href="exams/ppsc-pms-general-knowledge.html">Take a GK mock</a><a class="btn ghost onDark" href="pms.html">All PMS papers ›</a></div></div></section>
+<section class="band hero"><div class="wrap">
+<div><p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p>
+<h1>Choose your exam</h1>
+<p class="lead">MCQs, notes, past papers and mock tests, sorted by exam. Every test ends with a topic-wise analysis. No fees, ever.</p>
+<div class="xdoors">{DOORS}</div></div>
+{KEYDATES}
+</div></section>
+<section class="band soft" id="start"><div class="wrap"><h2>Practise every day</h2>
+<div class="doors">
+<a class="door red" href="revision.html#daily"><span class="ic">🔥</span><b>Daily challenge</b><span>10 PMS GK questions, the same for everyone today. Keep your streak going.</span></a>
+<a class="door" href="revision.html#due"><span class="ic">📌</span><b>My revision</b><span>Questions you got wrong come back after 1, 3, 7 and 14 days, with your saved questions.</span></a>
+<a class="door" href="mcqs.html"><span class="ic">✍️</span><b>Practise MCQs</b><span>Subject by subject and topic by topic. Tap an answer to check it.</span></a>
+<a class="door" href="exams.html"><span class="ic">⏱️</span><b>Take a mock test</b><span>Every mock test and MCQ practice, sorted by exam.</span></a>
+</div></div></section>
+<section class="band"><div class="wrap"><h2>More ways to study</h2>
+<div class="tiles">
+<a class="tile t-eng" href="notes.html"><b>Study notes</b><span>Short notes for every topic</span></a>
+<a class="tile t-past" href="past-papers.html"><b>Past papers</b><span>PMS GK 2005–2026 and CSS papers</span></a>
+<a class="tile t-world" href="international-events.html"><b>International Events</b><span>World news for your exam, in plain words</span></a>
+<a class="tile t-sc" href="skills.html"><b>Practise by skill</b><span>One skill, such as analogies, across all subjects</span></a>
+<a class="tile t-law" href="law.html"><b>Law</b><span>Constitutional Law and the leading cases</span></a>
+<a class="tile t-app" href="app.html"><b>📲 Get the Justujuu app</b><span>Install on your phone · practise offline</span></a>
+</div>
+<h3 style="margin:26px 0 10px">Subjects</h3><div class="chips">{_chips}</div></div></section>
+{wa_band()}
+{yt_band()}"""
+write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
+      'Free preparation for PMS, CSS, CSS English, PPSC and other job tests, LAW-GAT and LAT: MCQs with answers, study notes, past papers and mock tests.',
+      home, 'home', head_extra='<script type="application/ld+json">' + jsonblob({"@context": "https://schema.org", "@type": "WebSite", "name": "Justujuu", "url": DOMAIN + "/", "sameAs": [YT]}) + '</script>'))
+
+def _corner_head(crumb, h1, intro, btns, stat=''):
+    return (f'<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › {crumb}</p><h1>{h1}</h1><p>{intro}</p>'
+            + (f'<p class="xstat">{stat}</p>' if stat else '') + f'<div class="btns">{btns}</div></div></section>')
+def _pcard(title, desc, items, cls='card pcard'):
+    return f'<div class="{cls}"><h3>{title}</h3><p>{desc}</p><div class="chips">{"".join(items)}</div></div>'
+_a = lambda h, t: f'<a href="{h}">{t}</a>'
+
+# ---------- PMS corner ----------
+_pms_rows = [[f'<b>{r}</b>', t, ty, pr.replace('href="#gk">GK syllabus below', 'href="pms-syllabus.html#gk">GK syllabus')] for r, t, ty, pr in PMS_PAPERS]
+_pms_rows[-1][1] = 'One optional subject (see the <a href="pms-syllabus.html#optional">list of optional subjects</a>)'
+_other_pms = UPC['pms'][1:] if UPC['pms'] and UPC['pms'][0]['org'] == 'PPSC' else [u for u in UPC['pms'] if u['org'] != 'PPSC']
+pms_body = _corner_head('PMS', 'PMS: Provincial Management Service',
+    'PMS officers (BS-17) are chosen by each province through its public service commission, in a Combined Competitive Examination (CCE). Justujuu prepares you paper by paper, starting with PMS Punjab. Other provinces will be added here.',
+    '<a class="btn red" href="#punjab">PMS Punjab</a><a class="btn ghost" href="#papers">All eleven papers</a><a class="btn ghost" href="#provinces">Other provinces</a>') + f"""
+<section class="band pmsband" id="punjab"><div class="wrap"><p class="kicker">Phase I · General Knowledge · Sunday 10 January 2027 (tentative) · <span data-countdown="2027-01-10">soon</span></p>
+<h2>PMS Punjab: PPSC Combined Competitive Exam 2026</h2>
+<p class="note">48 BS-17 posts, Advertisement 12/2026. PPSC's notice of 4 December: Phase I is the 100-MCQ General Knowledge paper; only those who pass it sit Phase II, the other ten papers. Start with GK.</p>
+<div class="grid pmsgrid">
+<a class="card pmsmain" href="exams/ppsc-pms-general-knowledge.html"><h3>General Knowledge mock test</h3><p>100 MCQs across all sections (a) to (k), ending with a section-wise analysis.</p><span class="go">Start the GK mock ›</span></a>
+<a class="card" href="pms-gk.html"><h3>5-week GK plan</h3><p>Week by week to 10 January, with the topics to cover each day.</p></a>
+<a class="card" href="notes.html"><h3>GK study notes</h3><p>Fact-packed notes for every General Knowledge topic.</p></a>
+<a class="card" href="past-papers.html#pms"><h3>PMS GK past papers</h3><p>Questions from real PMS papers, 2005 to 2026.</p></a>
+<a class="card" href="revision.html#daily"><h3>Daily challenge</h3><p>10 GK questions every day, the same for everyone.</p></a>
+<a class="card" href="pms-gk.html#offline"><h3>Save GK for offline</h3><p>Keep the GK notes and mocks on your phone.</p></a>
+</div></div></section>
+<section class="band" id="papers"><div class="wrap prose" style="max-width:1100px"><h2>All eleven papers, and where to prepare each</h2>
+<p class="note">Phase II (Papers II to XI) is for candidates who pass the GK paper. Papers VI to X have 25 MCQs and 75 marks of written answers. <a href="pms-syllabus.html">Full PMS syllabus and PPSC's own syllabus files</a>.</p>
+{tbl(['Paper', 'Subject', 'Type', 'Prepare on Justujuu'], _pms_rows)}</div></section>
+<section class="band soft" id="provinces"><div class="wrap"><h2>PMS in other provinces</h2>
+<p class="note">Each province holds its own PMS. Most of the General Knowledge, Current Affairs, Pakistan Affairs, Islamic Studies and English material on Justujuu fits all of them.</p>
+<div class="jobgrid" data-upboard="pms">{''.join(up_card(u) for u in _other_pms)}</div>
+<div class="grid" style="margin-top:16px">
+{_pcard('Sindh: SPSC CCE', 'Preparation for the Sindh PMS will be added here.', [_a('mcqs/current-affairs.html', 'Current Affairs'), _a('pakistan-affairs.html', 'Pakistan Affairs'), _a('islamic-studies-css-pms.html', 'Islamic Studies')])}
+{_pcard('Balochistan: BPSC CCE', 'Preparation for the Balochistan PMS will be added here.', [_a('mcqs/current-affairs.html', 'Current Affairs'), _a('pakistan-affairs.html', 'Pakistan Affairs'), _a('english-precis-composition.html', 'English')])}
+</div>{DATE_NOTE}</div></section>
+{wa_band()}
+{yt_band()}"""
+write('pms.html', page('pms.html', 'PMS Preparation: PPSC CCE 2026 Paper by Paper, and Other Provinces | Justujuu',
+      'PMS preparation corner: PMS Punjab (PPSC CCE 2026) paper by paper, the GK paper on 10 January 2027 (tentative), and PMS in other provinces.', pms_body, 'pms'))
+
+# ---------- CSS corner ----------
+_cc = []
+_cc.append(_pcard('1. English Essay <span class="mk">100</span>', 'One essay on a chosen topic, written in three hours. 40 marks to pass. Learn it level by level.', [_a('english/essay-corner.html', 'Essay corner'), _a('english/essay-examiner.html', 'Essay examiner'), _a('english/essay-rubric.html', 'How essays are marked')]))
+_cc.append(_pcard('2. English (Precis and Composition) <span class="mk">100</span>', '20 MCQs and 80 marks of precis, comprehension, grammar and composition.', [_a('english/precis-corner.html', 'Precis corner')] + ([_a('english-precis-composition.html', 'Notes and MCQs'), _a('exams/css-english-precis-composition.html', 'MCQ practice')] if EPC else [])))
+if GSA: _cc.append(_pcard('3. General Science and Ability <span class="mk">100</span>', 'General Science 60 and General Ability 40: 20 MCQs and written answers.', [_a('general-science-ability.html', 'Notes and MCQs'), _a('exams/css-general-science-ability.html', 'MCQ practice')]))
+_cc.append(_pcard('4. Current Affairs <span class="mk">100</span>', "Pakistan's domestic and external affairs, and global issues.", [_a('css-syllabus.html#ca', 'Syllabus, head by head'), _a('mcqs/current-affairs.html', 'Current Affairs MCQs'), _a('international-events.html', 'International Events')]))
+if PAF: _cc.append(_pcard('5. Pakistan Affairs <span class="mk">100</span>', "All 28 FPSC topics, from the ideology of Pakistan to today's challenges.", [_a('pakistan-affairs.html', 'Notes and MCQs'), _a('exams/css-pakistan-affairs.html', 'MCQ practice'), _a('css-syllabus.html#pa', 'Syllabus, topic by topic')]))
+if ISL: _cc.append(_pcard('6. Islamic Studies <span class="mk">100</span>', 'Or Comparative Study of Major Religions for non-Muslim candidates. 40 marks to pass.', [_a('islamic-studies-css-pms.html', 'Notes and MCQs'), _a('exams/css-islamic-studies.html', 'MCQ practice')]))
+_oc = []
+if POLSCI: _oc.append(_pcard('Political Science <span class="mk">Group I · 200</span>', 'Two papers: political thought, systems and Pakistan.', [_a('political-science.html', 'Notes and MCQs'), _a('exams/css-political-science-paper-1.html', 'Paper I practice'), _a('exams/css-political-science-paper-2.html', 'Paper II practice')]))
+if IR: _oc.append(_pcard('International Relations <span class="mk">Group I · 200</span>', 'Two papers: theory and history, then today\'s issues.', [_a('international-relations.html', 'Notes and MCQs'), _a('exams/css-international-relations-paper-1.html', 'Paper I practice'), _a('exams/css-international-relations-paper-2.html', 'Paper II practice')]))
+_oc.append(_pcard('Constitutional Law <span class="mk">Group VI · 100</span>', 'Six chapters and the leading constitutional cases.', [_a('law.html', 'Law module'), _a('mcqs/constitutional-law.html', 'MCQs'), _a('notes/constitutional-cases.html', 'Leading cases')]))
+css_body2 = _corner_head('CSS', 'CSS: Central Superior Services',
+    'FPSC holds CSS every year for BS-17 posts in 12 occupational groups: a screening test (MPT), a 1,200-mark written exam of six compulsory papers and optional subjects, then medical and psychological assessment and a 300-mark interview.',
+    '<a class="btn red" href="css-written.html">CSS 2027: 7-week plan</a><a class="btn ghost" href="css.html">CSS at a glance</a><a class="btn ghost" href="css-syllabus.html">Syllabus</a><a class="btn ghost" href="css-past-papers.html">Past papers</a>',
+    phase_text(DOOR_PH['css'], 'xs') + ' · <span data-countdown="2027-01-27">soon</span>') + f"""
+<section class="band" id="compulsory"><div class="wrap"><h2>The six compulsory papers (600 marks)</h2><div class="grid">{''.join(_cc)}</div></div></section>
+<section class="band cssband engcall" id="english"><div class="wrap"><h2>CSS English corner</h2>
+<p>Both English papers in one place: lessons from the basics, exercises that are marked for you, mock papers and a progress report that shows your weak areas. Start with the diagnostic test.</p>
+<div class="btns"><a class="btn red" href="english.html">Open the CSS English corner</a><a class="btn ghost onDark" href="english/diagnostic.html">Diagnostic test</a><a class="btn ghost onDark" href="english/start-here.html">Start here</a><a class="btn ghost onDark" href="english/my-progress.html">My progress</a></div></div></section>
+<section class="band soft" id="optional"><div class="wrap"><h2>Optional subjects (600 marks)</h2>
+<p class="note">Candidates choose 600 marks of optional subjects within FPSC's group rules (<a href="css-syllabus.html#optional">see the groups</a>). Subjects ready on Justujuu are below; more will be added.</p>
+<div class="grid">{''.join(_oc)}</div></div></section>
+{yt_band()}"""
+write('css-corner.html', page('css-corner.html', 'CSS Preparation Corner: CSS 2027, Compulsory and Optional Papers | Justujuu',
+      'CSS preparation corner: the CSS 2027 written exam plan, notes and MCQ practice for the six compulsory papers, CSS English, optional subjects, syllabus and past papers.', css_body2, 'css'))
+
+# ---------- Job tests: two corners by date ----------
+_open = sorted([u for u in UPC['jobs'] if _applying(u)], key=lambda u: u['phases'][0][0])
+_prep = [u for u in UPC['jobs'] if not _applying(u) and _cur_phase(u)[0] is not None]
+jobs_body = _corner_head('Job tests', 'Job tests',
+    'Government jobs from PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, ETC and other testing bodies. Each job sits in one of two corners and moves by itself when its last date passes.',
+    '<a class="btn red" href="#open">Applications open</a><a class="btn ghost" href="#closed">Prepare for the test</a><a class="btn ghost" href="typing-test.html">Typing speed test</a>') + f"""
+<div data-upboard="jobs">
+<section class="band" id="open"><div class="wrap"><h2><span class="dot dgreen"></span>Applications open: apply now</h2>
+<p class="note">Nearest last date first. Apply on the commission's website before the last date; each card links to the posts and to preparation on Justujuu.</p>
+<div class="jobgrid" id="jobs-open">{''.join(up_card(u) for u in _open)}</div></div></section>
+<section class="band soft" id="closed"><div class="wrap"><h2><span class="dot damber"></span>Applications closed: prepare for the test</h2>
+<p class="note">The last date has passed and the test is coming. Use the mock tests and notes while you wait for the roll number slip.</p>
+<div class="jobgrid" id="jobs-closed">{''.join(up_card(u) for u in _prep)}</div>{DATE_NOTE}</div></section>
+</div>
+<section class="band"><div class="wrap"><h2>Looking for something else?</h2><div class="xdoors">{DOORS.replace(DOORS[DOORS.index("<a class=\"xdoor x-job"):DOORS.index("<a class=\"xdoor x-law")], "")}</div></div></section>
+{wa_band()}"""
+write('job-tests.html', page('job-tests.html', 'Job Tests 2026: Applications Open and Test Preparation (PPSC, FPSC, KPPSC, SPSC, BPSC, NTS) | Justujuu',
+      'Government job tests in Pakistan: jobs with applications open now, and jobs whose last date has passed with mock tests and notes to prepare for the test.', jobs_body, 'jobs'))
+
+# ---------- LAW-GAT, LAT and HAT (HEC tests) ----------
+hec_body = _corner_head('LAW-GAT, LAT and HAT', 'LAW-GAT, LAT and HAT',
+    "Three tests held by the Higher Education Commission through its Education Testing Council (ETC): LAW-GAT for law graduates before enrolment with the Bar, LAT for admission to LLB, and HAT for MS/MPhil admission and HEC scholarships.",
+    '<a class="btn red" href="law-gat.html">LAW-GAT</a><a class="btn ghost" href="lat.html">LAT</a><a class="btn ghost" href="hat.html">HAT</a>') + f"""
+<section class="band"><div class="wrap"><h2>Dates and preparation</h2><div class="jobgrid" data-upboard="hec">{''.join(up_card(u) for u in sorted(UPC['hec'], key=lambda u: ('LAW-GAT' not in u['title'], 'LAT' not in u['title'])))}</div>{DATE_NOTE}</div></section>
+<section class="band soft"><div class="wrap"><h2>Law material shared by LAW-GAT and LAT</h2><div class="grid">
+{_pcard('Constitutional Law', 'Six chapters with notes and MCQs.', [_a('law.html', 'Law module'), _a('mcqs/constitutional-law.html', 'MCQs')])}
+{_pcard('Leading constitutional cases', 'Case summaries: facts, judgment and why each matters.', [_a('notes/constitutional-cases.html', 'Case notes'), _a('mcqs/law-gat.html', 'LAW-GAT units')])}
+</div></div></section>
+{yt_band()}"""
+write('hec-tests.html', page('hec-tests.html', 'LAW-GAT, LAT and HAT Preparation: HEC Tests, Dates, MCQs and Mocks | Justujuu',
+      'HEC tests on Justujuu: LAW-GAT for law graduates, LAT for LLB admission and HAT for MS/MPhil admission, with dates, notes, MCQs and mock tests.', hec_body, 'gat'))
+
+# ---------- All exams and mock tests, by corner ----------
+def _xsec(cid, title, hub, hubname, cards, soft):
+    return f'<section class="band{" soft" if soft else ""}" id="{cid}"><div class="wrap"><div class="board-head"><h2>{title}</h2><a href="{hub}">{hubname} ›</a></div><div class="grid">{cards}</div></div></section>'
+_bycat = {k: [x for x in EXAMS if exam_cat(x['slug'])[2] == k] for k in ('pms', 'css', 'jobs', 'gat')}
+_soon = ''.join(f'<a class="card" href="{u["links"][0][0]}"><span class="badge">Preparation coming soon</span><h3>{e(u["title"])}</h3><p>{e(_cur_phase(u)[1] or "")}</p></a>' for u in UPC['jobs'] if not any(h.startswith('exams/') for h, _ in u['links']) and _cur_phase(u)[0] is not None)
+_eng_card = '<a class="card" href="english.html"><span class="badge ok">CSS English corner</span><h3>CSS English: Essay and Precis</h3><p>Lessons, marked exercises, mock papers and a progress report.</p></a>'
+exams_body = ('<section class="band pagehead"><div class="wrap"><h1>All exams and mock tests</h1><p>Every mock test and MCQ practice on Justujuu, sorted into the same corners as the menu. Each test ends with a topic-wise analysis.</p>'
+  '<div class="btns"><a class="btn red" href="#c-pms">PMS</a><a class="btn ghost" href="#c-css">CSS</a><a class="btn ghost" href="#c-jobs">Job tests</a><a class="btn ghost" href="#c-gat">LAW-GAT, LAT and HAT</a><a class="btn ghost" href="#guides">Exam guides</a></div></div></section>'
+  + _xsec('c-pms', 'PMS', 'pms.html', 'PMS corner', ''.join(exam_card(x) for x in _bycat['pms']), False)
+  + _xsec('c-css', 'CSS', 'css-corner.html', 'CSS corner', _eng_card + ''.join(exam_card(x) for x in _bycat['css']), True)
+  + _xsec('c-jobs', 'Job tests', 'job-tests.html', 'Applications open and closed', ''.join(exam_card(x) for x in _bycat['jobs']) + _soon, False)
+  + _xsec('c-gat', 'LAW-GAT, LAT and HAT', 'hec-tests.html', 'HEC tests corner', ''.join(exam_card(x) for x in _bycat['gat']), True)
+  + '<section class="band" id="guides"><div class="wrap"><h2>Exam guides</h2><div class="btns">' + ''.join(f'<a class="btn ghost" href="#{k}">{n.split(":")[0]}</a>' for k, n, _, _ in ex) + '</div></div></section>' + exb)
+write('exams.html', page('exams.html', 'All Exams and Mock Tests: PMS, CSS, Job Tests, LAW-GAT and LAT | Justujuu', 'Every mock test and MCQ practice on Justujuu, sorted by exam: PMS, CSS, job tests, LAW-GAT, LAT and HAT, with short guides to each exam.', exams_body, 'exams'))
+
+PRECACHE = ['/', '/index.html', '/' + APP_START, '/start-exams.html', '/start-more.html', '/pms-gk.html', '/pms.html', '/css-corner.html', '/job-tests.html', '/hec-tests.html', '/revision.html', '/offline.html', '/app.html',
             '/assets/style.css', '/assets/app.js', '/assets/revise.js', '/assets/firebase-config.js', '/assets/favicon.svg',
             '/assets/icons/icon-192.png', '/manifest.webmanifest']
 for _m in {_now.strftime('%Y-%m'), (_now + _dt.timedelta(days=31)).strftime('%Y-%m')}:
@@ -3424,18 +3583,18 @@ app_screen('start.html', 'Justujuu app: PMS, CSS and PPSC preparation | Justujuu
 {_ico('start-more.html', '✨', 'More', 'Results, offline ›', '#7d8bb0', '#3b4664')}
 </div>""")
 _sub = lambda t, d: f'<div class="atop"><a class="aback" href="start.html" aria-label="Back">‹</a><b class="atitle">{t}</b><span style="width:42px"></span></div><p class="agreet"><b>{d}</b></p>'
-app_screen('start-exams.html', 'Other exams | Justujuu app', 'CSS, Mental Ability, HAT, Supreme Court, police jobs and current affairs.',
+app_screen('start-exams.html', 'Other exams | Justujuu app', 'PMS, CSS, CSS English, job tests, HAT and current affairs.',
   _sub('Other exams', 'Pick your exam') + f"""<div class="atiles">
-{_ico('css-written.html', '🏛️', 'CSS 2027', 'Written exam plan', '#1fb598', '#0b5a4c')}
+{_ico('pms.html', '🏛️', 'PMS', 'All eleven papers', '#ffc94d', '#c98a00')}
+{_ico('css-corner.html', '🎓', 'CSS', 'CSS 2027 papers', '#1fb598', '#0b5a4c')}
 {_ico('english.html', '✍️', 'CSS English', 'Essay and Precis', '#6f8cff', '#364fc7')}
-{_ico('pms-mental-ability.html', '🧠', 'Mental ability', 'PMS Paper II', '#ff7fb0', '#c2306b')}
+{_ico('job-tests.html', '💼', 'Job tests', 'Apply now or prepare', '#5bc0eb', '#1d6fa3')}
 {_ico('hat.html', '🧩', 'HAT', 'Verbal, analytical, quant', '#8f78ff', '#4a35c0')}
-{_ico('supreme-court.html', '👨‍⚖️', 'Supreme Court', 'Notes and mocks', '#c4a93a', '#6b5713')}
-{_ico('exams/kppsc-asi-traffic-warden-2027.html', '🚦', 'KP ASI Traffic', 'Written exam, Feb 2027', '#ff9f43', '#c0392b')}
-{_ico('exams/psca-police-communication-officer-2026.html', '📡', 'Police PCO', 'Punjab Safe Cities mock', '#5bc0eb', '#1d6fa3')}
+{_ico('pms-mental-ability.html', '🧠', 'Mental ability', 'PMS Paper II', '#ff7fb0', '#c2306b')}
 {_ico('mcqs/current-affairs.html', '📰', 'Current affairs', 'Pakistan 2026 and more', '#19bfdc', '#0a6f8a')}
 {_ico('international-events.html', '🌍', 'World events', 'News in plain words', '#3fd087', '#147a45')}
-{_ico('exams.html', '📋', 'All exams', 'PPSC, FPSC, NTS, ETC', '#7d8bb0', '#3b4664')}
+{_ico('hec-tests.html', '⚖️', 'LAW-GAT · LAT · HAT', 'HEC tests', '#c65a72', '#7a2e3b')}
+{_ico('exams.html', '📋', 'All exams', 'Every mock test', '#7d8bb0', '#3b4664')}
 </div>""")
 app_screen('start-more.html', 'More | Justujuu app', 'Daily challenge, results, offline pack, skills, typing test and our channels.',
   _sub('More', 'Tools and channels') + f"""<div class="atiles">
