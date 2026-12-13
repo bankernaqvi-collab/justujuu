@@ -19,7 +19,7 @@ const fmtDate = ts => { try { return new Date(ts).toLocaleDateString(undefined, 
 /* ---------- Accounts and results (Firebase, or this-browser preview mode) ---------- */
 const cfg = window.FIREBASE_CONFIG || {};
 let mode = cfg.apiKey ? 'firebase' : 'local';
-let user = null, ready = false, fb = null;
+let user = null, ready = false, fb = null, fbFailed = false;
 const listeners = [];
 const emit = () => { ready = true; listeners.forEach(f => f(user)); };
 
@@ -143,13 +143,19 @@ const Store = {
 };
 (async () => {
   if (mode === 'firebase') {
-    try { await Fire.init(); return; } catch (e) { console.warn('Firebase could not load; using this-browser mode', e); mode = 'local'; S = Local; }
+    // Two tries (a slow phone connection often fails once); then this-browser mode with a clear "could not connect" note.
+    for (let i = 0; i < 2; i++) {
+      try { await Fire.init(); return; } catch (e) { console.warn('Firebase could not load', e); if (!i) await new Promise(r => setTimeout(r, 2500)); }
+    }
+    fbFailed = true; mode = 'local'; S = Local;
   }
   Local.init();
 })();
 
 const previewNote = () => Store.mode === 'local'
-  ? '<p class="notice">Preview mode: the site is not connected to Firebase yet, so accounts and results are saved in this browser only.</p>'
+  ? (fbFailed
+    ? '<p class="notice"><b>Could not connect to Justujuu accounts just now</b> (slow or interrupted internet). Please <a href="" onclick="location.reload();return false">reload this page</a> before you sign up or log in. Anything you do now is saved on this device only.</p>'
+    : '<p class="notice">Preview mode: the site is not connected to Firebase yet, so accounts and results are saved in this browser only.</p>')
   : (!Store.user && Object.keys(LS.get('jj_users', {}) || {}).length
     ? '<p class="notice">Justujuu accounts now work on every phone and computer. If you made an account here before 14 December 2026, please <b>sign up again with the same email</b>: the results and English progress saved in this browser will move to your new account.</p>' : '');
 
@@ -510,6 +516,7 @@ if (lm) {
     });
   };
   draw();
+  Store.onAuth(() => { if (fbFailed && !lm.querySelector('.notice')) lm.insertAdjacentHTML('afterbegin', previewNote()); });   // Firebase gave up after the form was drawn
   Store.onAuth(u => { if (u && !lm.dataset.busy) { lm.dataset.busy = 1; /* already logged in */ lm.insertAdjacentHTML('afterbegin', `<p class="notice">You are logged in as ${esc(u.name)}. <a href="${ROOT}account.html">Go to My results</a></p>`); } });
 }
 

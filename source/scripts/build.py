@@ -563,6 +563,12 @@ def _cat_active(path):
     if path in ('hec-tests.html', 'hat.html', 'lat.html', 'law-gat.html'): return 'gat'
     if path in ('job-tests.html', 'supreme-court.html', 'typing-test.html', 'ajk-education-jobs-2026.html') or re.match(r'(kppsc|spsc|bpsc)-jobs-|ecp-', path): return 'jobs'
     return ''
+# Code version tag (13 Dec 2026): a phone with an old saved app.js or firebase-config.js ran in preview mode after the Firebase
+# switch. Every page now carries the Firebase settings inline and links the code as file?v=<hash>, so a new build is always fresh.
+import hashlib as _hl
+_ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
+_FC_SRC = os.path.join(SRC, 'firebase-config.js')
+_FC_INLINE = re.sub(r'/\*.*?\*/', '', open(_FC_SRC).read(), flags=re.S).strip() if os.path.exists(_FC_SRC) else ''
 def page(path, title, desc, body, active='', urdu=False, head_extra='', og='assets/og.png'):
     depth = path.count('/')
     root = '/' if path == '404.html' else '../' * depth
@@ -591,7 +597,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
               f'<p><b>📲 Get the free Justujuu app</b><span>All MCQs, notes and mocks on your phone · practise without internet</span></p>'
               f'<button type="button" class="abtn" data-install hidden>Install now</button><a class="abtn" href="{root}app.html" data-install-alt>Get the app</a>'
               f'<button type="button" class="ax" data-appbar-close aria-label="Hide">✕</button></div></div>\n')
-    eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
+    eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js?v={_ASSET_V}"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
     foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:8])
     foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
     return f'''<!DOCTYPE html>
@@ -623,7 +629,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{fonts}">
 {ur_font}
-<link rel="stylesheet" href="{root}assets/style.css">
+<link rel="stylesheet" href="{root}assets/style.css?v={_ASSET_V}">
 {head_extra}
 </head>
 <body data-root="{root}">
@@ -640,9 +646,9 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 <div><h3>Exams</h3><a href="{root}pms.html">PMS</a><a href="{root}pms-gk.html">PMS GK 5-week plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}css-corner.html">CSS</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}english.html">CSS English</a><a href="{root}job-tests.html">Job tests</a><a href="{root}hec-tests.html">LAW-GAT, LAT and HAT</a><a href="{root}exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}app.html">Get the app</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <nav class="tabbar" aria-label="App"><a href="{root}start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="{root}mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="{root}exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="{root}revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="{root}search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
-<script src="{root}assets/firebase-config.js"></script>
-<script src="{root}assets/app.js"></script>
-<script src="{root}assets/revise.js"></script>{eng_js}
+<script>{_FC_INLINE}</script>
+<script src="{root}assets/app.js?v={_ASSET_V}"></script>
+<script src="{root}assets/revise.js?v={_ASSET_V}"></script>{eng_js}
 </body>
 </html>
 '''
