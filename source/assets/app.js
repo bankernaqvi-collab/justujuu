@@ -34,7 +34,13 @@ const friendly = e => {
     'auth/user-not-found': 'No account found with this email.',
     'auth/too-many-requests': 'Too many attempts. Please wait a few minutes and try again.',
     'auth/popup-closed-by-user': 'Google sign-in was closed before finishing.',
-    'auth/network-request-failed': 'No internet connection. Please try again.'
+    'auth/network-request-failed': 'No internet connection. Please try again.',
+    'auth/popup-blocked': 'Your browser blocked the Google window. Allow pop-ups for justujuu.org, or sign up with email and password.',
+    'auth/cancelled-popup-request': 'Google sign-in was closed before finishing.',
+    'auth/unauthorized-domain': 'Google sign-in is not switched on for this address yet. Please use email and password for now.',
+    'auth/operation-not-allowed': 'This way of signing in is not switched on yet. Please try the other way, or try again later.',
+    'auth/missing-email': 'Please type your email address first.',
+    'permission-denied': 'Your result could not be saved. Please log out and log in again.'
   };
   return m[c] || (e && e.message) || 'Something went wrong. Please try again.';
 };
@@ -85,7 +91,25 @@ const Fire = {
     auth.onAuthStateChanged(fb.au, u => {
       user = u ? {uid: u.uid, name: u.displayName || (u.email || 'Student').split('@')[0], email: u.email} : null;
       emit();
+      if (u) Fire.migrate(u);
     });
+  },
+  // Accounts made before Firebase (Dec 2026) lived in one browser. When the same email signs up or logs in here,
+  // copy that browser's results and CSS English progress into the new account, once per email.
+  async migrate(u) {
+    try {
+      const em = (u.email || '').toLowerCase(), done = LS.get('jj_migrated', {});
+      if (!em || done[em]) return;
+      const res = LS.get('jj_res_' + em, []), eng = LS.get('jj_eng_' + em, null);
+      for (const r of res.slice(0, 300).reverse()) {
+        if (Number.isInteger(r.total) && Number.isInteger(r.correct)) { try { await fb.fs.addDoc(fb.fs.collection(fb.db, 'users', u.uid, 'results'), r); } catch (e) {} }
+      }
+      if (eng) {
+        const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', u.uid, 'english', 'progress'));
+        if (!d.exists()) await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', u.uid, 'english', 'progress'), eng);
+      }
+      done[em] = Date.now(); LS.set('jj_migrated', done);
+    } catch (e) { console.warn('Could not move this-browser results', e); }
   },
   async profile(u, name) {
     try { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', u.uid), {name: name || u.displayName || '', email: u.email || '', joined: Date.now()}, {merge: true}); } catch (e) {}
@@ -125,7 +149,9 @@ const Store = {
 })();
 
 const previewNote = () => Store.mode === 'local'
-  ? '<p class="notice">Preview mode: the site is not connected to Firebase yet, so accounts and results are saved in this browser only.</p>' : '';
+  ? '<p class="notice">Preview mode: the site is not connected to Firebase yet, so accounts and results are saved in this browser only.</p>'
+  : (!Store.user && Object.keys(LS.get('jj_users', {}) || {}).length
+    ? '<p class="notice">Justujuu accounts now work on every phone and computer. If you made an account here before 14 December 2026, please <b>sign up again with the same email</b>: the results and English progress saved in this browser will move to your new account.</p>' : '');
 
 /* header link */
 Store.onAuth(u => {
