@@ -561,7 +561,7 @@ def _cat_active(path):
     if path in ('pms.html', 'pms-syllabus.html', 'pms-mental-ability.html', 'pms-mental-ability-guide.html', 'pms-urdu.html', 'pms-ethics.html', 'pms-international-affairs.html'): return 'pms'
     if path in ('css-corner.html', 'css.html', 'css-syllabus.html', 'css-written.html', 'css-past-papers.html') or path.startswith('css-past-papers/'): return 'css'
     if path in ('hec-tests.html', 'hat.html', 'lat.html', 'law-gat.html'): return 'gat'
-    if path in ('job-tests.html', 'supreme-court.html', 'typing-test.html', 'ajk-education-jobs-2026.html') or re.match(r'(kppsc|spsc|bpsc)-jobs-', path): return 'jobs'
+    if path in ('job-tests.html', 'supreme-court.html', 'typing-test.html', 'ajk-education-jobs-2026.html') or re.match(r'(kppsc|spsc|bpsc)-jobs-|ecp-', path): return 'jobs'
     return ''
 def page(path, title, desc, body, active='', urdu=False, head_extra='', og='assets/og.png'):
     depth = path.count('/')
@@ -1308,6 +1308,9 @@ UPCOMING = [
  {'org': 'SPSC', 'title': 'SPSC Advertisement 09/2026: 62 posts', 'sub': 'Law Officers, Planning Officers, Assistants, Clinical Psychologists and more · preparation coming soon', 'new': True,
   'phases': [('2026-12-28', 'Last date to apply: 28 December 2026, 5:00 pm (online on spsc.gov.pk)'), ('2027-06-30', 'SPSC tests: schedule on spsc.gov.pk; preparation on Justujuu coming soon')],
   'links': [('spsc-jobs-advt-09-2026.html', 'All posts and how to apply')]},
+ {'org': 'ECP', 'title': 'Assistant Election Commissioner (BS-17): 14 posts', 'sub': 'Election Commission of Pakistan · regular post, anywhere in Pakistan · age 18 to 30 · preparation coming soon', 'new': True,
+  'phases': [('2026-12-31', 'Last date to apply: 31 December 2026 (online on jobs.ecp.gov.pk)'), ('2027-06-30', 'Test and interview: the ECP will call short-listed candidates')],
+  'links': [('ecp-assistant-election-commissioner-2026.html', 'Post, eligibility and how to apply')]},
  {'org': 'KPPSC', 'title': 'KPPSC Advertisement 10/2026: 176 posts', 'sub': 'Sub Accountant, Forest and Wildlife Officers, Veterinary Officers, Assistant District Attorney and more · preparation coming soon', 'new': True,
   'phases': [('2026-12-17', 'Last date to apply: 17 December 2026, 5:00 pm (online on kppsc.gov.pk)'), ('2027-06-30', 'KPPSC tests: call letters on kppsc.gov.pk; preparation on Justujuu coming soon')],
   'links': [('kppsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
@@ -2805,6 +2808,41 @@ kp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 {wa_band()}{yt_band()}"""
 write('kppsc-jobs-advt-10-2026.html', page('kppsc-jobs-advt-10-2026.html', f'KPPSC Jobs 2026, Advertisement 10/2026: {KP_TOTAL} Posts, Last Date 17 December | Justujuu',
       f'KPPSC Advertisement No. 10/2026: {KP_TOTAL} posts including Sub Accountant, SDFO, Wildlife Officer, Veterinary Officer, Assistant District Attorney and Assistant Engineer; qualification, age, zone-wise seats, fee and last date 17 December 2026.', kp_body, 'exams'))
+
+# ---------- ECP: Assistant Election Commissioner (BS-17), 14 posts (owner's screenshots of jobs.ecp.gov.pk JobID 221, 13 Dec 2026) ----------
+ECP_QUOTA = [('Open merit', 12), ('Female quota', 1), ('Non-Muslim (minority) quota', 1)]
+assert sum(n for _, n in ECP_QUOTA) == 14
+ecp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › ECP Assistant Election Commissioner</p>
+<h1>Election Commission Jobs 2026: Assistant Election Commissioner (BS-17), 14 Posts</h1><p>The Election Commission of Pakistan (ECP) is recruiting 14 Assistant Election Commissioners in BS-17. It is a regular post, and you may be posted anywhere in Pakistan. Apply online until <b>31 December 2026</b>.</p>
+<div class="btns"><a class="btn red" href="https://jobs.ecp.gov.pk" target="_blank" rel="noopener">Apply on jobs.ecp.gov.pk</a><a class="btn ghost" href="#who">Who can apply</a><a class="btn ghost" href="#apply">How to apply</a><a class="btn ghost" href="#prepare">Start preparing</a></div></div></section>
+<section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>MCQs, notes and a mock test for the Assistant Election Commissioner test will be uploaded here shortly. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
+<h2 style="margin-top:26px">The post at a glance</h2>
+<ul><li><b>Post:</b> Assistant Election Commissioner (BS-17)</li><li><b>Seats:</b> 14 ({", ".join(f"{l} {n}" for l, n in ECP_QUOTA)})</li><li><b>Age:</b> 18 to 30 years</li><li><b>Type:</b> regular post, posting anywhere in Pakistan</li><li><b>Salary:</b> as per existing law and rules</li><li><b>Last date:</b> 31 December 2026</li></ul>
+<h2 id="who" style="margin-top:26px">Who can apply</h2><p>You need <b>one</b> of these three:</p><ol>
+<li><b>16 years of education:</b> M.A. or M.Sc. (2nd division), or B.A. (Hons), B.Sc. (Hons) or B.Com (Hons) (2nd division), or a five-year LLB (2nd division).</li>
+<li><b>A three-year LLB (2nd division)</b> with two years of service in any government organisation.</li>
+<li><b>B.A. or B.Sc. (2nd division)</b> with two years of continuous service in any government organisation.</li></ol>
+<h2 id="apply" style="margin-top:26px">How to apply</h2><ul>
+<li>Apply online through the ECP's Online Recruitment System at <a href="https://jobs.ecp.gov.pk" target="_blank" rel="noopener">jobs.ecp.gov.pk</a> (also linked from www.ecp.gov.pk), within 20 days of the newspaper advertisement. The portal shows the last date as 31 December 2026.</li>
+<li>Applications delivered by hand are not accepted.</li>
+<li>If you work in a government, semi-government or autonomous body, apply through proper channel.</li>
+<li>Fill in your details exactly as they appear on your certificates and degrees; any mismatch can make you ineligible.</li>
+<li>The advertisement allows relaxation of the upper age limit under the rules; read it on the portal before you apply.</li></ul>
+<h2 style="margin-top:26px">What happens next</h2><ul>
+<li>Only short-listed candidates are called for the test and interview. No TA/DA is paid for attending.</li>
+<li>Incomplete applications and candidates who do not meet the conditions are not considered.</li>
+<li>The ECP may increase or reduce the number of posts, or cancel the recruitment in part or in full.</li></ul>
+<h2 id="prepare" style="margin-top:26px">Start preparing now</h2><p>The ECP has not published a syllabus for the test. Until our material is up, these parts of Justujuu cover what a BS-17 officer test and interview usually ask:</p>
+<ul><li>Elections and the Constitution: {sjl('Constitutional Law', 'Constitutional Law notes and MCQs')} and the <a href="law.html">law module</a></li>
+<li>Current affairs: {sjl('Current Affairs', 'Current Affairs MCQs')} and <a href="international-events.html">International Events</a></li>
+<li>Pakistan affairs: <a href="pakistan-affairs.html">Pakistan Affairs notes and MCQs</a></li>
+<li>English: <a href="english-precis-composition.html">English notes and MCQs</a></li>
+<li>General knowledge and reasoning: <a href="exams/ppsc-pms-general-knowledge.html">a 100-MCQ GK mock</a> and <a href="pms-mental-ability.html">mental ability MCQs</a></li></ul>
+<p class="notice">From the Election Commission of Pakistan's Online Recruitment System (jobs.ecp.gov.pk), read on 13 December 2026. Always confirm on the ECP's website before you apply.</p>
+</div></section>
+{wa_band()}{yt_band()}"""
+write('ecp-assistant-election-commissioner-2026.html', page('ecp-assistant-election-commissioner-2026.html', 'ECP Jobs 2026: Assistant Election Commissioner (BS-17), 14 Posts, Last Date 31 December | Justujuu',
+      'Election Commission of Pakistan jobs 2026: 14 Assistant Election Commissioner (BS-17) posts, age 18 to 30, qualification, quota, how to apply online by 31 December 2026, and how to prepare.', ecp_body, 'jobs'))
 
 # ---------- SPSC Consolidated Advertisement 09/2026 dated 11 Dec 2026 (owner's scanned PDF, read from page images): 21 serials, 62 posts ----------
 # (serial, department letter, post, BPS, seats, quota rows [(label, rural, urban)], (min, max age), qualification in short)
