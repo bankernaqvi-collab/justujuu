@@ -47,12 +47,24 @@ async function asset(req) {
   return hit || (await net) || new Response('', { status: 504, statusText: 'offline' });
 }
 
+// The site's own code and styles: network first, so a new version (e.g. the Firebase switch, 13 Dec 2026) works on the
+// very next visit; the saved copy only when offline or slow.
+async function code(req) {
+  const key = clean(req);
+  try {
+    const net = await Promise.race([fetch(req, { cache: 'no-cache' }), new Promise((_, no) => setTimeout(() => no(new Error('slow')), 5000))]);
+    if (net.ok) { put(key, net.clone()); return net; }
+  } catch (e) {}
+  return (await fromCache(key)) || fetch(req);
+}
+
 self.addEventListener('fetch', ev => {
   const req = ev.request; if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (sameOrigin(url)) {
     if (url.pathname.startsWith('/api/') || url.pathname === '/sw.js') return;
     if (req.mode === 'navigate') return ev.respondWith(page(req));
+    if (/^\/assets\/[^/]+\.(js|css)$/.test(url.pathname)) return ev.respondWith(code(req));
     return ev.respondWith(asset(req));
   }
   if (/^fonts\.(googleapis|gstatic)\.com$/.test(url.hostname)) return ev.respondWith(asset(req));

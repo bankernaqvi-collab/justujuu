@@ -1,5 +1,5 @@
 /* Justujuu service worker: offline practice. Written by build.py from source/assets/sw.template.js; do not edit public/sw.js by hand. */
-const VERSION = '20261213084330';
+const VERSION = '20261213085203';
 const PRE = 'jj-pre-' + VERSION;          // app shell, replaced on every build
 const RUN = 'jj-run';                      // pages and data the student opened or saved; kept across builds
 const PRECACHE = ["/", "/index.html", "/start.html", "/start-exams.html", "/start-more.html", "/pms-gk.html", "/pms.html", "/css-corner.html", "/job-tests.html", "/hec-tests.html", "/revision.html", "/offline.html", "/app.html", "/assets/style.css", "/assets/app.js", "/assets/revise.js", "/assets/firebase-config.js", "/assets/favicon.svg", "/assets/icons/icon-192.png", "/manifest.webmanifest", "/data/daily/2027-01.json", "/data/daily/2026-12.json"];
@@ -47,12 +47,24 @@ async function asset(req) {
   return hit || (await net) || new Response('', { status: 504, statusText: 'offline' });
 }
 
+// The site's own code and styles: network first, so a new version (e.g. the Firebase switch, 13 Dec 2026) works on the
+// very next visit; the saved copy only when offline or slow.
+async function code(req) {
+  const key = clean(req);
+  try {
+    const net = await Promise.race([fetch(req, { cache: 'no-cache' }), new Promise((_, no) => setTimeout(() => no(new Error('slow')), 5000))]);
+    if (net.ok) { put(key, net.clone()); return net; }
+  } catch (e) {}
+  return (await fromCache(key)) || fetch(req);
+}
+
 self.addEventListener('fetch', ev => {
   const req = ev.request; if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (sameOrigin(url)) {
     if (url.pathname.startsWith('/api/') || url.pathname === '/sw.js') return;
     if (req.mode === 'navigate') return ev.respondWith(page(req));
+    if (/^\/assets\/[^/]+\.(js|css)$/.test(url.pathname)) return ev.respondWith(code(req));
     return ev.respondWith(asset(req));
   }
   if (/^fonts\.(googleapis|gstatic)\.com$/.test(url.hostname)) return ev.respondWith(asset(req));
