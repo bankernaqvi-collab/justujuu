@@ -83,7 +83,7 @@ OPT = {
    []),
  'history-of-usa': ('100', [
    'From before 1492 to the colonies and independence; expansion from 13 to 50 states; the Constitution; the Civil War; industrialisation and world power; the two world wars; the Cold War and the sole superpower; the UN; the war on terror and Pakistan; the Progressive Era, the New Deal and civil rights; presidential elections, Congress and the separation of powers.'],
-   []),
+   [H('international-relations.html', 'International Relations notes (the Cold War and US foreign policy)')]),
  # ---------- Group V (one subject, 100 marks) ----------
  'gender-studies': ('100', [
    'Gender studies as a field; the social construction of gender; feminist theories (liberal, radical, Marxist, postmodern and others) and movements in the West and in Pakistan; gender and development (WID, WAD, GAD); the status of women in Pakistan (health, education, work, law); gender and governance; gender-based violence; case studies.'],
@@ -170,5 +170,6 @@ OPT = {
 READY = {
  'political-science': [H('political-science.html', 'Notes, MCQs and exam guide'), H('exams/css-political-science-paper-1.html', 'Paper I MCQ practice'), H('exams/css-political-science-paper-2.html', 'Paper II MCQ practice')],
  'international-relations': [H('international-relations.html', 'Notes, MCQs and guide'), H('exams/css-international-relations-paper-1.html', 'Paper I MCQ practice'), H('exams/css-international-relations-paper-2.html', 'Paper II MCQ practice')],
+ 'history-of-usa': [H('history-of-usa.html', 'Notes, MCQs and guide'), H('exams/css-history-of-usa.html', 'MCQ practice (20 MCQs)')],
  'constitutional-law': [H('law.html', 'Constitutional Law notes (six chapters)'), H('mcqs/constitutional-law.html', 'Constitutional Law MCQs'), H('notes/constitutional-cases.html', 'All eighteen leading cases')],
 }
