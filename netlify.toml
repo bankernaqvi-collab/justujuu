@@ -3,10 +3,6 @@
   publish = "public"
   command = ""
 
-# Netlify's secret scan stopped every deploy after the Firebase switch (13 Dec 2026): it took the Firebase web apiKey
-# for a secret. That key is public by design (Firebase docs); the data is protected by firestore.rules.
-[build.environment]
-  SECRETS_SCAN_SMART_DETECTION_OMIT_VALUES = "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0"
 
 # Server functions (the AI essay examiner): netlify/functions/*.mjs, no build needed.
 [functions]
@@ -22,3 +18,15 @@
   [headers.values]
     Content-Type = "application/manifest+json"
     Cache-Control = "no-cache"
+
+# Safety headers for every page (13 Dec 2026). No strict content policy: the pages use inline scripts, Google
+# fonts/analytics and Firebase. frame-ancestors lets only the site itself and Netlify's dashboard preview show
+# pages in a frame (stops look-alike sites wrapping Justujuu). No COOP header: Google sign-in uses a popup.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "frame-ancestors 'self' https://app.netlify.com"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    Strict-Transport-Security = "max-age=31536000"
