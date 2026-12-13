@@ -29,14 +29,22 @@ async function fromCache(key) {
 }
 
 // Pages: network first (fresh content); if slow or offline, the saved copy; else the offline page.
+// A slow connection with no saved copy keeps waiting for the network (up to 30 s) instead of showing the offline page.
 async function page(req) {
   const key = clean(req);
+  const netP = fetch(req);
+  netP.catch(() => {});
   try {
-    const net = await Promise.race([fetch(req), new Promise((_, no) => setTimeout(() => no(new Error('slow')), 6000))]);
+    const net = await Promise.race([netP, new Promise((_, no) => setTimeout(() => no(new Error('slow')), 6000))]);
     put(key, net.clone()); return net;
   } catch (e) {
     const u = key.split('?')[0];
-    return (await fromCache(u)) || (await fromCache(u.endsWith('/') ? u + 'index.html' : u + '.html')) || caches.match('/offline.html');
+    const saved = (await fromCache(u)) || (await fromCache(u.endsWith('/') ? u + 'index.html' : u + '.html'));
+    if (saved) return saved;
+    try {
+      const net = await Promise.race([netP, new Promise((_, no) => setTimeout(() => no(new Error('slow')), 30000))]);
+      put(key, net.clone()); return net;
+    } catch (e2) { return caches.match('/offline.html'); }
   }
 }
 // Data, styles, scripts, pictures and fonts: the saved copy at once, refreshed in the background.
