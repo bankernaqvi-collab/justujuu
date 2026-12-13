@@ -3,5 +3,15 @@
   "key": "Basic Mathematics|Basic Statistics",
   "find": "Empirical relation: Mode = 3 Median − 2 Mean.",
   "replace": "Empirical relation (Karl Pearson): Mode ≈ 3 Median − 2 Mean. It is an approximation for moderately skewed unimodal data, not an exact identity; in a symmetric distribution the three coincide."
+ },
+ {
+  "key": "Pakistan Affairs|Non-Traditional Security Threats: Role of Non-State Actors",
+  "find": "and <strong>10 in 2026</strong> by late November",
+  "replace": "and <strong>12 in 2026</strong> by early December (10 in Khyber Pakhtunkhwa, 2 in Sindh)"
+ },
+ {
+  "key": "Pakistan Affairs|Political Evolution Since 1971",
+  "find": "a PTI government continues in Khyber Pakhtunkhwa under Sohail Afridi (since October 2025)",
+  "replace": "the PTI government of Sohail Afridi in Khyber Pakhtunkhwa (since October 2025) was suspended on 11 October 2026, when the federal government imposed an emergency and governor rule in the province"
  }
 ]

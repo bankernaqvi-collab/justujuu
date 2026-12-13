@@ -848,6 +848,32 @@
   {
    "match": "A lawyer deliberately misquotes a judgment and thereby breaches an ethical canon. What general consequence may follow under this rule?",
    "q": "A lawyer deliberately misquotes a judgment and thereby breaches an ethical canon. What general consequence may follow under Rule 175-A?"
+  },
+  {
+   "match": "Polio cases in Pakistan numbered 74 in:",
+   "q": "Polio cases in Pakistan numbered 74 in:",
+   "o": [
+    "2024",
+    "2014",
+    "2020",
+    "2026"
+   ],
+   "a": 0,
+   "ex": "Cases fell to 31 in 2025 and to 12 in 2026 (as of 4 December: 10 in Khyber Pakhtunkhwa, 2 in Sindh). Pakistan and Afghanistan are the last two states where wild polio still spreads.",
+   "ref": "National Emergency Operations Centre for Polio Eradication, via Geo News and 24 News, 4 December 2026"
+  },
+  {
+   "match": "Pakistan's Permanent Representative to the UN in New York (from 2025) is:",
+   "q": "Pakistan's Permanent Representative to the UN in New York since November 2026 is:",
+   "o": [
+    "Syed Haider Shah",
+    "Asim Iftikhar Ahmad",
+    "Munir Akram",
+    "Maleeha Lodhi"
+   ],
+   "a": 0,
+   "ex": "Syed Haider Shah, earlier ambassador to the Netherlands, took over in New York in early November 2026. His predecessor Asim Iftikhar Ahmad (envoy from April 2025) became Foreign Secretary on 12 October 2026.",
+   "ref": "The Nation, 25 October 2026; Daily Pakistan, 17 October 2026 (checked 13 December 2026)"
   }
  ],
  "drop": [],

@@ -39,7 +39,9 @@ QFIX = {       # question text -> fields to change (after fact-checking by searc
  'Interest payments in the federal budget for FY2026-27 are about:': {'why': 'Markup takes Rs8.054 trillion, the largest single item and about 43 percent of the federal budget of Rs18.771 trillion.', 'other': 'Defence gets about Rs3 trillion.'},
  'Since the Pahalgam attack of April 2025, Pakistan and India have:': {'why': 'The closure began in April 2025 and has been extended month by month ever since, most recently into late December 2026.'},
 }
-NOTE_FIX = {}   # exact substring in notes HTML -> replacement
+NOTE_FIX = {   # exact substring in notes HTML -> replacement (topics without MCQs are a notes-only book, so notes_fixes.json cannot reach them)
+ 'polio (74 cases in 2024, 31 in 2025, 10 in 2026 by late November)': 'polio (74 cases in 2024, 31 in 2025, 12 in 2026 by early December: 10 in Khyber Pakhtunkhwa, 2 in Sindh)',
+}
 P.QFIX = QFIX
 P.NOTE_FIX = NOTE_FIX
 # questions about the CSS paper itself: never borrowed by other exams
