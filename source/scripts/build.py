@@ -2536,20 +2536,51 @@ comp_secs = ''.join(f'''<section class="band{" soft" if i % 2 == 0 else ""}" id=
 <p class="pract"><b>Official syllabus:</b> {_syl_links(k)}</p>
 <p class="pract"><b>Practise on Justujuu:</b> {pr}</p></div></section>''' for i, (k, t, items, pr) in enumerate(CSS_COMP))
 _cpp = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json'), encoding='utf-8')) if CSSSYL and os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json')) else None
-opt_syl = ''.join(f'<h3>{e(g["name"].replace("Optional ", ""))}</h3><div class="chips">' + ''.join(f'<a href="{syl(x["slug"])}" target="_blank" rel="noopener">{e(x["name"])}</a>' for x in g['subjects']) + '</div>'
+# Optional subjects, one by one (owner, 13 Dec 2026): an outline in our own words for every subject (css_optional.py), the FPSC PDF,
+# past papers and what to practise on Justujuu. Subjects with their own notes and MCQs (CO.READY) are marked and listed first.
+import css_optional as CO
+def _co_link(it):
+    if it[0] == 'href': return f'<a href="{it[1]}">{e(it[2])}</a>'
+    sn, tn, lb = it
+    if tn is None:
+        if sn not in SJ_BY: print('WARNING: css_optional subject not found:', sn); return ''
+        return sjl(sn, lb)
+    if (sn, tn) not in TOPIC: print('WARNING: css_optional topic not found:', sn, '|', tn); return ''
+    return f'<a href="{TOPIC[(sn, tn)][1]["path"]}">{e(lb or tn)}</a>'
+_PP_SLUGS = {x['slug'] for g in _cpp['groups'] for x in g['subjects']} if _cpp else set()
+def _opt_det(x):
+    sl, nm = x['slug'], x['name']
+    if sl not in CO.OPT: print('WARNING: no outline in css_optional.py for', sl); return ''
+    mk, lines, rel = CO.OPT[sl]
+    ready = CO.READY.get(sl)
+    tag = ' <span class="readytag">✓ Notes and MCQs on Justujuu</span>' if ready else ''
+    rl = ' · '.join(y for y in (_co_link(i) for i in rel) if y)
+    pp = f' · <a href="css-past-papers/{sl}.html">Past papers</a>' if sl in _PP_SLUGS else ''
+    return (f'<details class="optd" id="opt-{sl}"{" open" if ready else ""}><summary>{e(nm)} <span class="mk">{e(mk.split()[0])} marks{" · two papers" if "two" in mk else ""}</span>{tag}</summary>'
+            + ('<ul>' + ''.join(f'<li>{l}</li>' for l in lines) + '</ul>')
+            + f'<p class="pract"><b>Official syllabus:</b> <a href="{syl(sl)}" target="_blank" rel="noopener">FPSC syllabus with recommended books (PDF)</a>{pp}</p>'
+            + (f'<p class="pract"><b>Prepare on Justujuu:</b> {" · ".join(_co_link(i) for i in ready)}</p>' if ready else '')
+            + (f'<p class="pract"><b>{"Also useful" if ready else "Related practice on Justujuu"}:</b> {rl}</p>' if rl else '')
+            + '</details>')
+opt_syl = ''.join(f'<h3>{e(g["name"].replace("Optional ", ""))}</h3>' + ''.join(_opt_det(x) for x in g['subjects'])
                   for g in _cpp['groups'] if not g['name'].startswith('Compulsory')) if _cpp else ''
+_rnames = {x['slug']: x['name'] for g in (_cpp['groups'] if _cpp else []) for x in g['subjects']}
+OPT_READY = ('<div class="readybox"><h3>Optional subjects ready on Justujuu</h3><p>Full notes and MCQs, with MCQ practice for each paper:</p><ul>'
+             + ''.join(f'<li><a href="#opt-{sl}"><b>{e(_rnames.get(sl, sl))}</b></a>: ' + ' · '.join(_co_link(i) for i in its) + '</li>' for sl, its in CO.READY.items())
+             + '</ul><p class="note">More optional subjects will be added. For the rest, each outline below links the FPSC syllabus, past papers and any related practice on the site.</p></div>')
 css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Syllabus</p>
-<h1>CSS Syllabus: All Compulsory and Optional Papers</h1><p>The full CSS written-exam syllabus set by FPSC, explained in plain words, with links to practise each paper on this site.</p>
+<h1>CSS Syllabus: All Compulsory and Optional Papers</h1><p>The full CSS written-exam syllabus set by FPSC, explained in plain words for all six compulsory papers and every optional subject, with links to practise each paper on this site.</p>
 <div class="btns"><a class="btn red" href="css-past-papers.html">CSS past papers</a><a class="btn ghost" href="css.html">CSS at a glance</a><a class="btn ghost" href="{SYL_FULL}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div>
-<div class="chips" style="margin-top:14px">{''.join(f'<a href="#{k}">{e(t.split(" (")[0])}</a>' for k, t, _, _ in CSS_COMP)}<a href="#optional">Optional subjects</a></div></div></section>
+<div class="chips" style="margin-top:14px">{''.join(f'<a href="#{k}">{e(t.split(" (")[0])}</a>' for k, t, _, _ in CSS_COMP)}<a href="#optional">Optional subjects</a><a href="#opt-political-science">Political Science</a><a href="#opt-international-relations">International Relations</a><a href="#opt-constitutional-law">Constitutional Law</a></div></div></section>
 <section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Scheme of the written exam</h2>
 {tbl(["Part", "Papers", "Marks"], [["Compulsory", "Six papers of 100 marks each", "600"], ["Optional", "Subjects worth 600 marks, chosen from Groups I to VII", "600"], ["<b>Written total</b>", "", "<b>1,200</b>"]])}
 <ul><li>Each paper is 3 hours. A 200-mark subject has two papers.</li><li>Each compulsory paper except the Essay, and each optional paper except Pure and Applied Mathematics, has an objective part of 20 MCQs (20 marks); the rest is written.</li><li>Answers are written in English, except Islamic Studies or Comparative Study of Major Religions, which may be answered in English or Urdu.</li></ul></div></section>
 {comp_secs}
 <section class="band" id="optional"><div class="wrap prose" style="max-width:1000px"><h2>Optional subjects (600 marks)</h2>
 {tbl(["Group", "Subjects", "Marks allowed"], CSS_OPT)}
-<ul><li>Choose subjects worth 600 marks in all, taking no more from a group than its "marks allowed": at most one 200-mark subject from Group I; at most 200 marks from Group II (one 200-mark subject or two 100-mark subjects); and at most one subject from each of Groups III to VII.</li><li>The detailed outline of every optional subject, with its recommended books, is in FPSC's official syllabus. Tap a subject below to open its part.</li></ul>
-{f'<h2 style="margin-top:26px">Official syllabus of each optional subject (PDF)</h2>{opt_syl}' if opt_syl else ''}
+<ul><li>Choose subjects worth 600 marks in all, taking no more from a group than its "marks allowed": at most one 200-mark subject from Group I; at most 200 marks from Group II (one 200-mark subject or two 100-mark subjects); and at most one subject from each of Groups III to VII.</li><li>Below is a short outline of every optional subject in our own words. Tap a subject to open it; each links its part of FPSC's official syllabus (with the recommended books) and its past papers.</li></ul>
+{OPT_READY if _cpp else ''}
+{f'<h2 style="margin-top:26px">The syllabus of every optional subject</h2>{opt_syl}' if opt_syl else ''}
 <div class="btns" style="margin-top:18px"><a class="btn" href="{SYL_FULL}" target="_blank" rel="noopener">The whole FPSC syllabus (PDF)</a><a class="btn ghost" href="law.html">Law papers on Justujuu</a></div></div></section>
 <section class="band soft"><div class="wrap"><p class="notice">Source: FPSC, Revised Syllabi for the CSS Competitive Examination (CE-2016 and onwards), also on <a href="{FPSC_SYL}" target="_blank" rel="noopener">fpsc.gov.pk</a>. The outlines above are summaries in our own words; the official PDF is the authority. Always confirm the scheme and rules with FPSC.</p></div></section>
 {yt_band()}"""
@@ -3686,17 +3717,18 @@ if ISL: _cc.append(_pcard('6. Islamic Studies <span class="mk">100</span>', 'Or 
 _oc = []
 if POLSCI: _oc.append(_pcard('Political Science <span class="mk">Group I · 200</span>', 'Two papers: political thought, systems and Pakistan.', [_a('political-science.html', 'Notes and MCQs'), _a('exams/css-political-science-paper-1.html', 'Paper I practice'), _a('exams/css-political-science-paper-2.html', 'Paper II practice')]))
 if IR: _oc.append(_pcard('International Relations <span class="mk">Group I · 200</span>', 'Two papers: theory and history, then today\'s issues.', [_a('international-relations.html', 'Notes and MCQs'), _a('exams/css-international-relations-paper-1.html', 'Paper I practice'), _a('exams/css-international-relations-paper-2.html', 'Paper II practice')]))
-_oc.append(_pcard('Constitutional Law <span class="mk">Group VI · 100</span>', 'Six chapters and the leading constitutional cases.', [_a('law.html', 'Law module'), _a('mcqs/constitutional-law.html', 'MCQs'), _a('notes/constitutional-cases.html', 'Leading cases')]))
+_oc.append(_pcard('Constitutional Law <span class="mk">Group VI · 100</span>', 'Six chapters and the leading constitutional cases.', [_a('law.html', 'Notes (Law module)'), _a('mcqs/constitutional-law.html', 'MCQs'), _a('notes/constitutional-cases.html', 'Leading cases'), _a('css-syllabus.html#opt-constitutional-law', 'Syllabus')]))
 css_body2 = _corner_head('CSS', 'CSS: Central Superior Services',
     'FPSC holds CSS every year for BS-17 posts in 12 occupational groups: a screening test (MPT), a 1,200-mark written exam of six compulsory papers and optional subjects, then medical and psychological assessment and a 300-mark interview.',
     '<a class="btn red" href="css-written.html">CSS 2027: 7-week plan</a><a class="btn ghost" href="css.html">CSS at a glance</a><a class="btn ghost" href="css-syllabus.html">Syllabus</a><a class="btn ghost" href="css-past-papers.html">Past papers</a>',
     phase_text(DOOR_PH['css'], 'xs') + ' · <span data-countdown="2027-01-27">soon</span>') + f"""
+<section class="band jumpband"><div class="wrap"><div class="chips"><a href="#compulsory">Compulsory papers</a><a href="#english">CSS English</a><a href="#optional"><b>Optional subjects:</b></a><a href="political-science.html">Political Science</a><a href="international-relations.html">International Relations</a><a href="law.html">Constitutional Law</a><a href="css-syllabus.html#optional">Syllabus of every optional subject</a></div></div></section>
 <section class="band" id="compulsory"><div class="wrap"><h2>The six compulsory papers (600 marks)</h2><div class="grid">{''.join(_cc)}</div></div></section>
 <section class="band cssband engcall" id="english"><div class="wrap"><h2>CSS English corner</h2>
 <p>Both English papers in one place: lessons from the basics, exercises that are marked for you, mock papers and a progress report that shows your weak areas. Start with the diagnostic test.</p>
 <div class="btns"><a class="btn red" href="english.html">Open the CSS English corner</a><a class="btn ghost onDark" href="english/diagnostic.html">Diagnostic test</a><a class="btn ghost onDark" href="english/start-here.html">Start here</a><a class="btn ghost onDark" href="english/my-progress.html">My progress</a></div></div></section>
 <section class="band soft" id="optional"><div class="wrap"><h2>Optional subjects (600 marks)</h2>
-<p class="note">Candidates choose 600 marks of optional subjects within FPSC's group rules (<a href="css-syllabus.html#optional">see the groups</a>). Subjects ready on Justujuu are below; more will be added.</p>
+<p class="note">Candidates choose 600 marks of optional subjects within FPSC's group rules (<a href="css-syllabus.html#optional">see the groups</a>). Subjects with full notes and MCQs on Justujuu are below; more will be added. The <a href="css-syllabus.html#optional">CSS syllabus page</a> outlines every optional subject, with its FPSC syllabus and past papers.</p>
 <div class="grid">{''.join(_oc)}</div></div></section>
 {yt_band()}"""
 write('css-corner.html', page('css-corner.html', 'CSS Preparation Corner: CSS 2027, Compulsory and Optional Papers | Justujuu',

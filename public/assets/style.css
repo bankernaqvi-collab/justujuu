@@ -692,3 +692,10 @@ body.standalone .fbfloat{bottom:12px}
 .xstat{display:inline-block;margin:4px 0 16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:999px;font-size:14.5px;font-weight:700;color:#fff!important}
 .engcall,.engcall h2{color:#fff}.engcall p{color:#dfe3f7;max-width:70ch}
 @media(min-width:721px){.revlink span{display:none}.revlink{margin-left:2px;padding:7px 8px}.top .brand small{display:none}}
+
+/* CSS syllabus: optional subjects one by one (13 Dec 2026) */
+.optd>summary .mk{margin-left:8px}
+.readytag{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:var(--teal,#0f766e);color:#fff;font-size:12.5px;font-weight:700;white-space:nowrap}
+.readybox{border:2px solid var(--teal,#0f766e);border-radius:14px;padding:14px 18px;margin:18px 0;background:var(--soft,#f4f6fb)}
+.readybox h3{margin-top:0}
+.jumpband{padding-top:14px;padding-bottom:4px}
