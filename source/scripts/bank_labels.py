@@ -58,6 +58,7 @@ LABELS = {
  'decision-making': ('Problem-solving and decision-making', 'Allocation, scheduling, priorities, costs and choices'),
  'administrative-judgement': ('Administrative judgement', 'Situational judgement, accountability and public-service ethics'),
  'constitution': ('Constitution of Pakistan', 'The 1973 Constitution, constitutional history and principles'),
+ 'elections-law': ('Elections law', 'The Elections Act 2017: the ECP, delimitation, voter lists, nomination, polling, results, parties, election expenses, disputes and offences'),
  'constitutional-cases': ('Leading constitutional cases', 'Landmark constitutional judgments of Pakistan'),
  'law-jurisprudence': ('Jurisprudence', 'English jurisprudence (Salmond)'),
  'law-islamic': ('Islamic jurisprudence', 'Usul al-fiqh and Islamic jurisprudence (Nyazee)'),
@@ -93,6 +94,7 @@ RULES = [
  ('Pakistan Studies II', r'^(Climate Change|Disaster Risk Management)', ['pakistan-affairs', 'environment']),
  ('Islamic Studies for CSS and PMS', None, ['islamic-studies']),
  ('Ethics for Non-Muslim Candidates', None, ['ethics']),
+ ('Elections Act 2017', None, ['elections-law']),
  ('General Science and Ability for CSS', r'^(Constituents and Structure|Processes of Nature|Natural Hazards|Energy Resources|Atomic Structure|Modern Materials)', ['physical-sciences', 'everyday-science']),
  ('General Science and Ability for CSS', r'^Natural Hazards', ['environment']),
  ('General Science and Ability for CSS', r'^(The Cell|Biomolecules|Plant and Animal|Human Physiology|Common Diseases|Biofuels)', ['biological-sciences', 'everyday-science']),
@@ -279,7 +281,7 @@ GROUPS = [
  ('Mathematics', ['maths', 'arithmetic', 'algebra', 'sequences', 'geometry', 'probability-statistics']),
  ('Reasoning and decision-making', ['logical-reasoning', 'ordering-puzzles', 'critical-reasoning', 'decision-making', 'administrative-judgement']),
  ('English and Urdu', ['english', 'english-vocabulary', 'analogies', 'english-grammar', 'reading-comprehension', 'urdu']),
- ('Law', ['constitution', 'constitutional-cases', 'law-jurisprudence', 'law-islamic', 'law-ppc', 'law-crpc', 'law-cpc', 'law-evidence', 'law-international', 'law-other']),
+ ('Law', ['constitution', 'elections-law', 'constitutional-cases', 'law-jurisprudence', 'law-islamic', 'law-ppc', 'law-crpc', 'law-cpc', 'law-evidence', 'law-international', 'law-other']),
  ('Accounts and office work', ['accounting', 'auditing', 'public-finance', 'office-procedure', 'protocol', 'security-administration', 'caretaker']),
 ]
 

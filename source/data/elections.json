@@ -1,0 +1,1132 @@
+{
+ "subject": "Elections Act 2017",
+ "intro": "<p>This guide explains Pakistan's Elections Act 2017 from the beginning, for the Assistant Election Commissioner (AEC) test, where the Act carries 20 of the 100 marks. If you are new, read Parts 1 and 2 first; the other parts follow an election from start to finish. Each topic has MCQs with an explanation for every answer.</p>",
+ "revision": "<p>Read this table the night before the exam. Every number here has come up in election-law MCQs.</p>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Topic</th>\n<th>Figure</th>\n<th>Where</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Act number</td>\n<td>XXXIII of 2017</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Signed by President</td>\n<td>2 October 2017</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Laws repealed</td>\n<td>8</td>\n<td>s. 241</td>\n</tr>\n<tr>\n<td>Sections / chapters</td>\n<td>241 / 15</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Parliament's power to make election laws</td>\n<td>Article 222</td>\n<td>Constitution</td>\n</tr>\n<tr>\n<td>ECP</td>\n<td>CEC + 4 members</td>\n<td>Art. 218</td>\n</tr>\n<tr>\n<td>ECP term</td>\n<td>5 years</td>\n<td>Art. 215</td>\n</tr>\n<tr>\n<td>Max age: CEC / members</td>\n<td>68 / 65</td>\n<td>Arts. 213, 218</td>\n</tr>\n<tr>\n<td>Executive authorities must assist ECP</td>\n<td>Article 220</td>\n<td>Constitution</td>\n</tr>\n<tr>\n<td>Election plan</td>\n<td>4 months before the poll</td>\n<td>s. 14</td>\n</tr>\n<tr>\n<td>Poll can be cancelled if women's votes are</td>\n<td>under 10% of total votes</td>\n<td>s. 9</td>\n</tr>\n<tr>\n<td>Time for ECP to cancel a poll under s. 9</td>\n<td>60 days after notification</td>\n<td>s. 9</td>\n</tr>\n<tr>\n<td>Population difference between constituencies</td>\n<td>ordinarily not over 10%</td>\n<td>s. 20</td>\n</tr>\n<tr>\n<td>Objections to preliminary delimitation</td>\n<td>30 days</td>\n<td>s. 21</td>\n</tr>\n<tr>\n<td>Gap in male/female voters needing action</td>\n<td>over 10%</td>\n<td>s. 47</td>\n</tr>\n<tr>\n<td>Voting age</td>\n<td>18</td>\n<td>Art. 51</td>\n</tr>\n<tr>\n<td>Candidate age: NA, PA / Senate</td>\n<td>25 / 30</td>\n<td>Art. 62</td>\n</tr>\n<tr>\n<td>Announces poll date</td>\n<td>ECP (since 2023)</td>\n<td>s. 57(1)</td>\n</tr>\n<tr>\n<td>Schedule issued</td>\n<td>within 7 days of date</td>\n<td>s. 57(2)</td>\n</tr>\n<tr>\n<td>Elections after term ends / dissolution</td>\n<td>60 / 90 days</td>\n<td>Art. 224</td>\n</tr>\n<tr>\n<td>Nomination fee: NA / PA</td>\n<td>Rs 30,000 / Rs 20,000</td>\n<td>s. 61</td>\n</tr>\n<tr>\n<td>Polling</td>\n<td>one day</td>\n<td>s. 69</td>\n</tr>\n<tr>\n<td>Recount threshold</td>\n<td>under 5% of votes, or 8,000 (NA) / 4,000 (PA), whichever is less</td>\n<td>s. 95(5)</td>\n</tr>\n<tr>\n<td>Tie</td>\n<td>both returned, half the term each; lots decide who serves first</td>\n<td>s. 97</td>\n</tr>\n<tr>\n<td>No canvassing</td>\n<td>within 400 metres</td>\n<td>s. 177</td>\n</tr>\n<tr>\n<td>Independents join party</td>\n<td>within 3 days</td>\n<td>Art. 51(6)</td>\n</tr>\n<tr>\n<td>Bye-election</td>\n<td>within 60 days</td>\n<td>Art. 224(4)</td>\n</tr>\n<tr>\n<td>Spending limit: Senate / NA / PA</td>\n<td>Rs 1.5 m / Rs 10 m / Rs 4 m</td>\n<td>s. 132</td>\n</tr>\n<tr>\n<td>Assets statement</td>\n<td>by 31 December</td>\n<td>s. 137</td>\n</tr>\n<tr>\n<td>Election petition</td>\n<td>within 45 days</td>\n<td>s. 142</td>\n</tr>\n<tr>\n<td>Tribunal decides</td>\n<td>within 180 days</td>\n<td>s. 148(5)</td>\n</tr>\n<tr>\n<td>Appeal to Supreme Court</td>\n<td>within 30 days</td>\n<td>s. 155</td>\n</tr>\n<tr>\n<td>Corrupt practice penalty</td>\n<td>up to 3 years and/or Rs 100,000</td>\n<td>s. 174</td>\n</tr>\n<tr>\n<td>Party enlistment</td>\n<td>2,000 members + Rs 200,000</td>\n<td>s. 202</td>\n</tr>\n<tr>\n<td>Women's tickets</td>\n<td>at least 5%</td>\n<td>s. 206</td>\n</tr>\n<tr>\n<td>Intra-party elections</td>\n<td>at least every 5 years</td>\n<td>s. 208</td>\n</tr>\n<tr>\n<td>Intra-party election certificate</td>\n<td>within 7 days</td>\n<td>s. 209</td>\n</tr>\n<tr>\n<td>Party accounts</td>\n<td>within 60 days of year end</td>\n<td>s. 210</td>\n</tr>\n<tr>\n<td>Foreign-aided party reference to SC</td>\n<td>within 15 days</td>\n<td>s. 212</td>\n</tr>\n<tr>\n<td>LG elections</td>\n<td>within 120 days of term end</td>\n<td>s. 219(4)</td>\n</tr>\n<tr>\n<td>Max disqualification</td>\n<td>5 years</td>\n<td>s. 232</td>\n</tr>\n<tr>\n<td>NA seats</td>\n<td>336 = 266 + 60 + 10</td>\n<td>Art. 51</td>\n</tr>\n<tr>\n<td>Senate seats</td>\n<td>96 = 23 × 4 + 4</td>\n<td>Art. 59</td>\n</tr>\n<tr>\n<td>Result forms</td>\n<td>45, 46 (PO); 47, 48, 49 (RO)</td>\n<td>Rules</td>\n</tr>\n</tbody>\n</table></div>",
+ "sources": "<p>Section numbers, figures and time limits were checked in December 2026 against the text of the Elections Act 2017 as amended up to 2024, the Constitution and the reports below. Always use the Election Commission's latest copy of the Act for the exam.</p><ul>\n<li><p><a href=\"https://ecp.gov.pk/storage/files/2/Elections%20Act%202017%20updated/Updated%20Elections%20Act%202017-231011-105435.pdf\">ECP: Elections Act 2017, updated to 8 August 2023 (PDF)</a></p></li>\n<li><p><a href=\"https://thenews.com.pk/tns/detail/1095089-electoral-reforms\">The News: Electoral reforms (2023 changes to ss. 57, 58)</a></p></li>\n<li><p><a href=\"https://www.dawn.com/news/1766930\">Dawn: Election Act amended to give caretakers more powers (2023)</a></p></li>\n<li><p><a href=\"https://www.dawn.com/news/1792627\">Dawn: higher campaign spending limits (2023)</a></p></li>\n<li><p><a href=\"https://www.dawn.com/news/1371661\">Dawn: s. 9 and women's turnout</a></p></li>\n<li><p><a href=\"https://www.dawn.com/news/1426325\">Dawn: NA-10 Shangla re-poll over women's turnout</a></p></li>\n<li><p><a href=\"https://www.dawn.com/news/amp/1850590\">Dawn: 2024 Second Amendment, ss. 66, 104 and 104A</a></p></li>\n<li><p><a href=\"https://www.arabnews.com/node/2565021/pakistan\">Arab News: 2024 amendment becomes law</a></p></li>\n<li><p><a href=\"https://thenews.com.pk/print/255097-law-change-likely-to-kill-300-political-parties\">The News: s. 202 enlistment, 2,000 members and Rs 200,000</a></p></li>\n<li><p><a href=\"https://dailytimes.com.pk/1149699/intra-party-election/\">Daily Times: ss. 200–209 on political parties</a></p></li>\n<li><p><a href=\"https://tribune.com.pk/story/1463135/entertainment\">Express Tribune: Elections Bill in 15 chapters, 241 sections</a></p></li>\n</ul>",
+ "topics": [
+  {
+   "name": "Basics, the ECP, Constituencies and Voter Lists",
+   "notes": "<h2 id=\"part-1-introduction\">Part 1 – Introduction</h2>\n<p>The Elections Act 2017 is the main rulebook for every election in Pakistan. It tells everyone involved (voters, candidates, political parties, government officers and the Election Commission) what to do, when to do it, and what happens if they break the rules.</p>\n<h3 id=\"what-is-an-election\">1.1 What is an election?</h3>\n<p>An election is how citizens choose the people who will govern them. In Pakistan, people vote for representatives at three levels:</p>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Body</th>\n<th>How members are chosen</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Federal (national)</td>\n<td>National Assembly (336 seats)</td>\n<td>Directly by voters, plus reserved seats for women and non-Muslims</td>\n</tr>\n<tr>\n<td>Federal (national)</td>\n<td>Senate (96 seats)</td>\n<td>Indirectly, by members of the Provincial Assemblies and the National Assembly</td>\n</tr>\n<tr>\n<td>Provincial</td>\n<td>Punjab, Sindh, KP and Balochistan Assemblies</td>\n<td>Directly by voters, plus reserved seats</td>\n</tr>\n<tr>\n<td>Local</td>\n<td>Union councils, municipal committees, etc.</td>\n<td>Directly by voters, under provincial local government laws</td>\n</tr>\n</tbody>\n</table></div>\n<p>Together the National Assembly and the Senate are called <strong>Parliament</strong> (Majlis-e-Shoora).</p>\n<h3 id=\"why-do-we-need-an-election-law\">1.2 Why do we need an election law?</h3>\n<p>Think of a cricket match. Without fixed rules on how many overs there are, who is out and who decides, every match would end in a fight. Elections are the same, and the stakes are much higher. A law is needed to settle questions such as:</p>\n<ul>\n<li><p>Who can vote, and who can be a candidate?</p></li>\n<li><p>How are the areas (constituencies) for each seat drawn?</p></li>\n<li><p>How are votes cast in secret and counted honestly?</p></li>\n<li><p>How much money can a candidate spend?</p></li>\n<li><p>What happens if someone cheats, or if a candidate thinks the result is wrong?</p></li>\n</ul>\n<h3 id=\"what-is-the-elections-act-2017\">1.3 What is the Elections Act 2017?</h3>\n<ul>\n<li><p>It is a law made by Parliament under <strong>Article 222</strong> of the Constitution, which allows Parliament to make laws about elections.</p></li>\n<li><p>Its official name is <strong>The Elections Act, 2017</strong>, and its number is <strong>Act No. XXXIII of 2017</strong>.</p></li>\n<li><p>The President signed it on <strong>2 October 2017</strong>, and it came into force at once across the whole of Pakistan.</p></li>\n<li><p>It has <strong>241 sections</strong> arranged in <strong>15 chapters</strong>.</p></li>\n<li><p>Its purpose, in its own words, is to amend, consolidate and unify the laws relating to the conduct of elections.</p></li>\n</ul>\n<h3 id=\"how-did-it-come-about\">1.4 How did it come about?</h3>\n<p>Before 2017, election rules were spread across <strong>8 separate laws</strong>. They were made at different times (1974 to 2002) and often overlapped or contradicted each other. After complaints about the 2013 general election, Parliament set up a <strong>Parliamentary Committee on Electoral Reforms</strong> in 2014. It worked for about three years and drafted one combined law: the Elections Act 2017.</p>\n<p>The 8 laws it <strong>repealed</strong> (cancelled and replaced) were:</p>\n<ol type=\"1\">\n<li><p>Electoral Rolls Act, 1974</p></li>\n<li><p>Delimitation of Constituencies Act, 1974</p></li>\n<li><p>Senate (Elections) Act, 1975</p></li>\n<li><p>Representation of the People Act, 1976 (often called ROPA)</p></li>\n<li><p>Election Commission Order, 2002</p></li>\n<li><p>Conduct of General Elections Order, 2002</p></li>\n<li><p>Political Parties Order, 2002</p></li>\n<li><p>Allocation of Symbols Order, 2002</p></li>\n</ol>\n<p>Memory tip: <strong>2 from 1974</strong> (rolls, delimitation), <strong>1 from 1975</strong> (Senate), <strong>1 from 1976</strong> (ROPA) and <strong>4 from 2002</strong> (ECP, conduct of elections, parties, symbols).</p>\n<h3 id=\"where-does-the-act-sit-in-the-legal-system\">1.5 Where does the Act sit in the legal system?</h3>\n<ol type=\"1\">\n<li><p><strong>Constitution of Pakistan</strong> (the highest law). Part VIII (Articles 213–226) deals with elections and creates the Election Commission.</p></li>\n<li><p><strong>Elections Act 2017</strong>, made by Parliament, which gives the detailed rules.</p></li>\n<li><p><strong>Election Rules 2017</strong>, made by the Election Commission under the Act, which give step-by-step procedures and forms.</p></li>\n<li><p><strong>ECP notifications, codes of conduct and directions</strong> for a particular election.</p></li>\n</ol>\n<p>If the Act and the Constitution ever conflict, the Constitution wins.</p>\n<h3 id=\"main-topics-of-the-act-at-a-glance\">1.6 Main topics of the Act at a glance</h3>\n<div class=\"scroll\"><table><thead><tr><th>Topic</th><th>What it covers</th><th>Sections</th></tr></thead><tbody>\n<tr><td>Preliminary</td><td>Name, start date, meanings of words</td><td>ss. 1–2</td></tr>\n<tr><td>Election Commission</td><td>Procedure, directions, assistance, fair elections, void polls (s. 9), contempt (s. 10), action plan (s. 14), annual report</td><td>ss. 3–16</td></tr>\n<tr><td>Delimitation</td><td>Drawing constituency boundaries</td><td>ss. 17–22</td></tr>\n<tr><td>Electoral rolls</td><td>Voter lists, claims and objections, special measures for women and other groups</td><td>ss. 23–49</td></tr>\n<tr><td>Conduct of elections to the assemblies</td><td>Officers, schedule, nomination, scrutiny, withdrawal, symbols, polling, counting, results, bye-elections</td><td>ss. 50–103</td></tr>\n<tr><td>Reserved seats</td><td>Party lists for women and non-Muslims; independents joining a party</td><td>ss. 104–104A</td></tr>\n<tr><td>Senate</td><td>Senate elections</td><td>ss. 105–131</td></tr>\n<tr><td>Election expenses</td><td>Spending limits, bank account, returns, statements of assets</td><td>ss. 132–138</td></tr>\n<tr><td>Election disputes</td><td>Petitions and Election Tribunals</td><td>ss. 139–166</td></tr>\n<tr><td>Offences</td><td>Corrupt and illegal practices, official misconduct, trials</td><td>ss. 167–199</td></tr>\n<tr><td>Political parties</td><td>Formation, enlistment, funding, intra-party elections, accounts, dissolution</td><td>ss. 200–213</td></tr>\n<tr><td>Election symbols</td><td>Lists of symbols and their allocation</td><td>ss. 214–218</td></tr>\n<tr><td>Local government elections</td><td>Rolls, delimitation, officers and polls for local governments</td><td>ss. 219–229</td></tr>\n<tr><td>Caretaker government</td><td>What a caretaker government may and may not do</td><td>s. 230</td></tr>\n<tr><td>Miscellaneous</td><td>Disqualification (s. 232), code of conduct (s. 233), observers (s. 238), rules (s. 239), repeal (s. 241)</td><td>ss. 231–241</td></tr>\n</tbody></table></div>\n\n<h2 id=\"part-2-key-words-explained\">Part 2 – Key words explained</h2>\n<p>These terms appear throughout the Act and in almost every exam. Learn them first, because the rest of the guide uses them.</p>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Term</th>\n<th>Simple meaning</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ECP</td>\n<td>Election Commission of Pakistan, the independent body that runs elections</td>\n</tr>\n<tr>\n<td>CEC</td>\n<td>Chief Election Commissioner, the head of the ECP</td>\n</tr>\n<tr>\n<td>Constituency</td>\n<td>A geographic area that elects one member, e.g. NA-120</td>\n</tr>\n<tr>\n<td>Delimitation</td>\n<td>Drawing the boundaries of constituencies</td>\n</tr>\n<tr>\n<td>Electoral roll</td>\n<td>The official list of voters</td>\n</tr>\n<tr>\n<td>General election</td>\n<td>Election for all seats of the National Assembly and Provincial Assemblies together</td>\n</tr>\n<tr>\n<td>Bye-election</td>\n<td>Election for one seat that has become empty (vacant)</td>\n</tr>\n<tr>\n<td>Election schedule / programme</td>\n<td>The timetable of every step, from nomination to polling day</td>\n</tr>\n<tr>\n<td>Nomination paper</td>\n<td>The form a person files to become a candidate</td>\n</tr>\n<tr>\n<td>Proposer / seconder</td>\n<td>Two voters of the constituency who support a candidate's nomination</td>\n</tr>\n<tr>\n<td>Scrutiny</td>\n<td>Checking nomination papers to see if the candidate is eligible</td>\n</tr>\n<tr>\n<td>Returning Officer (RO)</td>\n<td>Officer in charge of the election in one constituency</td>\n</tr>\n<tr>\n<td>District Returning Officer (DRO)</td>\n<td>Officer who supervises all ROs in a district</td>\n</tr>\n<tr>\n<td>Presiding Officer (PO)</td>\n<td>Officer in charge of one polling station</td>\n</tr>\n<tr>\n<td>Polling station / booth</td>\n<td>Building where people vote / the separate spot inside it where each person marks the ballot</td>\n</tr>\n<tr>\n<td>Polling agent</td>\n<td>Person appointed by a candidate to watch the polling station</td>\n</tr>\n<tr>\n<td>Election agent</td>\n<td>Person appointed by a candidate to act for them in the whole constituency</td>\n</tr>\n<tr>\n<td>Returned candidate</td>\n<td>The winner, officially declared elected</td>\n</tr>\n<tr>\n<td>Gazette notification</td>\n<td>Official government publication announcing the winners</td>\n</tr>\n<tr>\n<td>Reserved seats</td>\n<td>Seats kept for women and non-Muslims, filled from party lists</td>\n</tr>\n<tr>\n<td>Independent candidate</td>\n<td>A candidate not contesting on a party ticket</td>\n</tr>\n<tr>\n<td>Party ticket</td>\n<td>A party's official permission for someone to contest as its candidate</td>\n</tr>\n<tr>\n<td>Election symbol</td>\n<td>Picture on the ballot (e.g. bat, arrow, tiger) used to identify a party or candidate</td>\n</tr>\n<tr>\n<td>Election Tribunal</td>\n<td>Special court that hears complaints (petitions) against election results</td>\n</tr>\n<tr>\n<td>Election petition</td>\n<td>A case filed by a candidate challenging an election result</td>\n</tr>\n<tr>\n<td>Corrupt practice</td>\n<td>Serious election cheating: bribery, personation, undue influence, etc.</td>\n</tr>\n<tr>\n<td>Caretaker government</td>\n<td>Temporary neutral government that runs the country during elections</td>\n</tr>\n<tr>\n<td>Postal ballot</td>\n<td>Voting by post for people who cannot come to the polling station</td>\n</tr>\n<tr>\n<td>Challenged vote</td>\n<td>A vote cast after a polling agent questions the voter's identity</td>\n</tr>\n<tr>\n<td>Tendered vote</td>\n<td>A vote given to a voter when someone else has already voted in his name</td>\n</tr>\n<tr>\n<td>Form 45</td>\n<td>Result of the count at a polling station</td>\n</tr>\n</tbody>\n</table></div>\n<h2 id=\"part-3-the-election-commission-of-pakistan-ecp\">Part 3 – The Election Commission of Pakistan (ECP)</h2>\n<p>The ECP is the referee of elections. The Constitution creates it, and the Elections Act gives it the detailed powers to organise elections and keep them honest. As an AEC you will be an officer of the ECP.</p>\n<h3 id=\"who-is-in-the-ecp\">3.1 Who is in the ECP?</h3>\n<ul>\n<li><p><strong>5 people at the top</strong>: the Chief Election Commissioner (CEC) plus <strong>4 members</strong>, one from each province (Article 218).</p></li>\n<li><p><strong>Term</strong>: 5 years (Article 215). Two members retire every two and a half years, so the Commission never becomes completely new at once.</p></li>\n<li><p><strong>Who can become CEC</strong>: a former judge of the Supreme Court or a High Court, a senior civil servant (BPS-22) or a technocrat. Maximum age <strong>68</strong>. For members, the maximum age is <strong>65</strong>.</p></li>\n<li><p><strong>How the CEC is chosen</strong>: the Prime Minister and the Leader of the Opposition consult and send names to a parliamentary committee; the President appoints the person it confirms (Article 213).</p></li>\n<li><p><strong>Staff</strong>: the ECP Secretariat in Islamabad is headed by the Secretary ECP. Below it are Provincial Election Commissioners, Regional Election Commissioners, District Election Commissioners and <strong>Assistant Election Commissioners</strong> at district and tehsil level.</p></li>\n</ul>\n<h3 id=\"what-does-the-ecp-do-article-219\">3.2 What does the ECP do? (Article 219)</h3>\n<ol type=\"1\">\n<li><p>Prepares the voter lists for the National Assembly, Provincial Assemblies and local governments, and revises them every year.</p></li>\n<li><p>Draws constituency boundaries (delimitation).</p></li>\n<li><p>Holds elections to the Senate, the National Assembly, the Provincial Assemblies and local governments.</p></li>\n<li><p>Appoints Election Tribunals.</p></li>\n<li><p>Regulates political parties (enlistment, accounts, intra-party elections, symbols).</p></li>\n<li><p>Performs any other duty given by law.</p></li>\n</ol>\n<h3 id=\"main-powers-given-by-the-act\">3.3 Main powers given by the Act</h3>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Section</th>\n<th>Power, in simple words</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>s. 3</td>\n<td>Lays down how the Commission works (its procedure); under s. 6 it may delegate its powers to its members and officers</td>\n</tr>\n<tr>\n<td>s. 4</td>\n<td>Can issue orders and directions to anyone, including government departments, to do its work</td>\n</tr>\n<tr>\n<td>s. 5</td>\n<td>Assistance: every executive authority in the Federation and the provinces must help the Commission (as Article 220 also says)</td>\n</tr>\n<tr>\n<td>s. 8</td>\n<td>Can do whatever is needed for a fair election: stop a poll, order a re-poll, cancel an officer's wrong order</td>\n</tr>\n<tr>\n<td>s. 9</td>\n<td>Can declare a poll void (cancelled)</td>\n</tr>\n<tr>\n<td>s. 10</td>\n<td>Can punish for contempt of the Commission, like a High Court</td>\n</tr>\n<tr>\n<td>s. 14</td>\n<td>Must prepare an Action Plan at least <strong>4 months</strong> before a general election is due</td>\n</tr>\n<tr>\n<td>s. 16</td>\n<td>Publishes an annual report</td>\n</tr>\n</tbody>\n</table></div>\n<h3 id=\"section-9-cancelling-a-poll-very-important\">3.4 Section 9: cancelling a poll (very important)</h3>\n<ul>\n<li><p>If the ECP finds <strong>grave illegalities</strong> that materially affected the result, it can declare the poll at one or more polling stations, or in the whole constituency, <strong>void</strong>.</p></li>\n<li><p>This includes cases where women were stopped from voting by an agreement (for example, local elders agreeing that women will not vote).</p></li>\n<li><p><strong>The 10% rule</strong>: if women's votes are <strong>less than 10% of the total votes polled</strong> in a constituency, the ECP <strong>may</strong> presume that women were stopped and may declare the poll void.</p></li>\n<li><p>The ECP must use this power within <strong>60 days</strong> of the official notification of the winner.</p></li>\n<li><p>Real example: in 2018 the ECP cancelled the NA-10 Shangla result because women's votes were about 9.8% of the total.</p></li>\n</ul>\n<h3 id=\"who-must-help-the-ecp\">3.5 Who must help the ECP?</h3>\n<ul>\n<li><p>Under Article 220, <strong>every executive authority</strong> in the Federation and the provinces must help the CEC and the ECP.</p></li>\n<li><p>The ECP can take government staff for election duty and ask for police and other security forces.</p></li>\n<li><p>Every election official takes an <strong>oath</strong> to act honestly and impartially under the Act.</p></li>\n</ul>\n<h2 id=\"part-4-before-the-election-constituencies-and-voter-lists\">Part 4 – Before the election: constituencies and voter lists</h2>\n<p>Two things must be ready long before polling day: the map of constituencies, and the list of people allowed to vote. Without them, nobody knows who votes where.</p>\n<h3 id=\"delimitation-drawing-constituencies-ss.-1722\">4.1 Delimitation: drawing constituencies (ss. 17–22)</h3>\n<p><strong>Why it is needed.</strong> Each seat should represent roughly the same number of people. If one constituency has 500,000 people and another 1,000,000, a vote in the first counts double. Populations change, so boundaries must be redrawn.</p>\n<p><strong>When.</strong> The ECP delimits constituencies after <strong>every census is officially published</strong> (s. 17).</p>\n<p><strong>Principles the ECP follows (s. 20):</strong></p>\n<ul>\n<li><p>Population should be distributed as equally as possible.</p></li>\n<li><p>Constituencies should be compact and the area should be connected (contiguous).</p></li>\n<li><p>Existing administrative boundaries (districts, tehsils) should be followed as far as possible.</p></li>\n<li><p>Communication facilities and public convenience should be kept in mind.</p></li>\n<li><p>The difference in population between constituencies of the same assembly should <strong>ordinarily not exceed 10%</strong>. If it does, the ECP must record reasons.</p></li>\n</ul>\n<p><strong>Process (s. 21):</strong></p>\n<ol type=\"1\">\n<li><p>ECP publishes a <strong>preliminary list</strong> of constituencies.</p></li>\n<li><p>Any voter of a constituency may file an objection (representation) within <strong>30 days</strong>.</p></li>\n<li><p>ECP hears the objections and decides them.</p></li>\n<li><p>ECP publishes the <strong>final list</strong> in the official Gazette.</p></li>\n</ol>\n<p>The ECP may later amend or alter the final list of constituencies, for reasons it records (s. 22). Local government wards are delimited under ss. 221–223.</p>\n<h3 id=\"electoral-rolls-the-voter-list\">4.2 Electoral rolls: the voter list</h3>\n<p><strong>Who can be a voter?</strong> A person whose name is on the electoral roll. To be enrolled you must:</p>\n<ul>\n<li><p>be a citizen of Pakistan;</p></li>\n<li><p>be at least <strong>18 years</strong> old;</p></li>\n<li><p>hold a <strong>CNIC</strong> (computerised national identity card) from NADRA; and</p></li>\n<li><p>not have been declared of unsound mind by a competent court.</p></li>\n</ul>\n<p><strong>How names get onto the list.</strong> Everyone with a CNIC is enrolled automatically, using NADRA's data. The voter is registered at either the <strong>permanent</strong> or the <strong>present (temporary)</strong> address on the CNIC, whichever they choose.</p>\n<p><strong>Who prepares the list.</strong> Registration Officers and Assistant Registration Officers appointed by the ECP. The ECP keeps the lists on its Computerised Electoral Rolls System (CERS).</p>\n<p><strong>Revision.</strong> The list is revised <strong>every year</strong> (Article 219):</p>\n<ol type=\"1\">\n<li><p>A draft list is displayed at <strong>display centres</strong> so people can check it.</p></li>\n<li><p>People file <strong>claims</strong> (to add a name) and <strong>objections</strong> (to remove a wrong name).</p></li>\n<li><p>A <strong>Revising Authority</strong> decides them.</p></li>\n<li><p>The final list is published.</p></li>\n</ol>\n<p><strong>Freeze during elections.</strong> Once the election schedule is announced, the voter list of that constituency cannot be changed until the poll is over.</p>\n<p><strong>Checking your vote.</strong> Voters can find their polling details by sending their CNIC number by SMS to <strong>8300</strong>.</p>\n<h3 id=\"including-women-and-other-groups\">4.3 Including women and other groups</h3>\n<ul>\n<li><p><strong>s. 47</strong>: The ECP keeps separate figures for men and women voters. If the gap between registered men and women in a constituency is <strong>more than 10%</strong>, the ECP must take special steps (such as registration campaigns) to close it.</p></li>\n<li><p><strong>s. 48</strong>: Special steps to enrol non-Muslims, transgender persons and persons with disabilities.</p></li>\n<li><p><strong>s. 206</strong> (see Part 7): parties must give at least <strong>5%</strong> of their general-seat tickets to women.</p></li>\n</ul>\n",
+   "qs": [
+    {
+     "q": "What is the Elections Act 2017?",
+     "o": [
+      "A constitutional amendment",
+      "A presidential ordinance",
+      "An Act of Parliament that combines election laws into one",
+      "Rules made by the ECP"
+     ],
+     "a": 2,
+     "ex": "It is an ordinary Act of Parliament. It amended, consolidated and unified earlier election laws into one law. It is not part of the Constitution, and the ECP's Rules are a separate document made under it."
+    },
+    {
+     "q": "The Elections Act 2017 is Act No.:",
+     "o": [
+      "XXV of 2017",
+      "XXXIII of 2017",
+      "XXXV of 2017",
+      "XLIV of 2017"
+     ],
+     "a": 1,
+     "ex": "Act No. XXXIII (33) of 2017. Act XXXV of 2017 was the first amendment to it, passed later in October 2017."
+    },
+    {
+     "q": "On which date did the President sign the Elections Act 2017?",
+     "o": [
+      "14 August 2017",
+      "22 September 2017",
+      "2 October 2017",
+      "25 July 2018"
+     ],
+     "a": 2,
+     "ex": "The President gave assent on 2 October 2017, and the Act came into force at once. 25 July 2018 was the date of the first general election held under it."
+    },
+    {
+     "q": "Under which Article of the Constitution does Parliament make election laws?",
+     "o": [
+      "Article 218",
+      "Article 222",
+      "Article 225",
+      "Article 226"
+     ],
+     "a": 1,
+     "ex": "Article 222 lets Parliament make laws on elections, delimitation, electoral rolls and related matters. Article 218 creates the ECP, Article 225 deals with election disputes, and Article 226 requires secret ballots."
+    },
+    {
+     "q": "How many earlier laws did the Elections Act 2017 repeal and replace?",
+     "o": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "a": 3,
+     "ex": "Eight laws: two from 1974 (Electoral Rolls, Delimitation), one from 1975 (Senate Elections), one from 1976 (ROPA) and four from 2002 (ECP Order, Conduct of General Elections Order, Political Parties Order, Allocation of Symbols Order)."
+    },
+    {
+     "q": "Which of these laws was NOT repealed by the Elections Act 2017?",
+     "o": [
+      "Representation of the People Act 1976",
+      "Political Parties Order 2002",
+      "NADRA Ordinance 2000",
+      "Senate (Elections) Act 1975"
+     ],
+     "a": 2,
+     "ex": "NADRA's law is still in force; the ECP uses NADRA's CNIC data to make voter lists. The other three were among the eight laws repealed."
+    },
+    {
+     "q": "How many sections does the Elections Act 2017 have?",
+     "o": [
+      "214",
+      "224",
+      "241",
+      "280"
+     ],
+     "a": 2,
+     "ex": "241 sections in 15 chapters. Do not confuse 241 with 214 (a common trap of reversed digits)."
+    },
+    {
+     "q": "Who makes the Election Rules 2017?",
+     "o": [
+      "Parliament",
+      "The ECP",
+      "The President",
+      "The Ministry of Law"
+     ],
+     "a": 1,
+     "ex": "The Act gives the ECP the power to make rules to carry out its provisions. The Rules give detailed procedures and forms such as Form 45."
+    },
+    {
+     "q": "If a provision of the Elections Act conflicts with the Constitution, which one prevails?",
+     "o": [
+      "The Elections Act",
+      "The Election Rules",
+      "The Constitution",
+      "Whichever the ECP chooses"
+     ],
+     "a": 2,
+     "ex": "The Constitution is the supreme law. Any law that conflicts with it is void to that extent."
+    },
+    {
+     "q": "The Election Commission of Pakistan consists of:",
+     "o": [
+      "The CEC and 4 members",
+      "The CEC and 2 members",
+      "The CEC and 5 members",
+      "4 members only"
+     ],
+     "a": 0,
+     "ex": "Under Article 218, the ECP is the Chief Election Commissioner plus four members, one from each province."
+    },
+    {
+     "q": "What is the term of office of the CEC and ECP members?",
+     "o": [
+      "3 years",
+      "4 years",
+      "6 years",
+      "5 years"
+     ],
+     "a": 3,
+     "ex": "Five years under Article 215. Members retire in turns (two every two and a half years) so the Commission keeps experienced people."
+    },
+    {
+     "q": "What is the maximum age for appointment as CEC?",
+     "o": [
+      "60",
+      "65",
+      "68",
+      "70"
+     ],
+     "a": 2,
+     "ex": "The CEC must not be more than 68 years old. For ECP members the limit is 65."
+    },
+    {
+     "q": "Which Article says that all executive authorities must assist the CEC and the ECP?",
+     "o": [
+      "Article 220",
+      "Article 219",
+      "Article 221",
+      "Article 213"
+     ],
+     "a": 0,
+     "ex": "Article 220. This is why government departments, police and other bodies must provide staff and support for elections. Article 219 lists the ECP's duties."
+    },
+    {
+     "q": "Under s. 14, the ECP must prepare a comprehensive election plan at least how long before a general election?",
+     "o": [
+      "2 months",
+      "3 months",
+      "4 months",
+      "6 months"
+     ],
+     "a": 2,
+     "ex": "Four months. The plan sets out every task needed for the election and is meant to make preparation transparent."
+    },
+    {
+     "q": "Under s. 10, the ECP can punish for contempt in the same way as:",
+     "o": [
+      "A Sessions Court",
+      "A High Court",
+      "The Supreme Court",
+      "A Magistrate"
+     ],
+     "a": 1,
+     "ex": "The ECP has the same power as a High Court to punish contempt, for example insulting or defying the Commission."
+    },
+    {
+     "q": "Under s. 5 of the Elections Act 2017, who must assist the Election Commission in its work?",
+     "o": [
+      "Only the provincial governments",
+      "All executive authorities in the Federation and the provinces",
+      "Only the armed forces",
+      "Only the superior courts"
+     ],
+     "a": 1,
+     "ex": "Section 5 (Assistance to the Commission) puts this duty on every executive authority, as Article 220 of the Constitution also does. That is why government departments and the police provide staff and security for elections."
+    },
+    {
+     "q": "Under s. 9, the ECP may presume that women were stopped from voting if women's votes are less than what share of the total votes polled?",
+     "o": [
+      "5%",
+      "15%",
+      "10%",
+      "33%"
+     ],
+     "a": 2,
+     "ex": "10%. This rule was added in 2017 to stop local agreements that kept women from voting. In 2018 the ECP used it to cancel the NA-10 Shangla result."
+    },
+    {
+     "q": "Within how many days of the winner's notification can the ECP declare a poll void under s. 9?",
+     "o": [
+      "30",
+      "45",
+      "90",
+      "60"
+     ],
+     "a": 3,
+     "ex": "60 days. After that, the result can only be challenged through an election petition before a tribunal."
+    },
+    {
+     "q": "Section 9 says the ECP \"may\" declare a poll void when women's turnout is below 10%. What does \"may\" mean here?",
+     "o": [
+      "It must always cancel the poll",
+      "It has discretion to decide",
+      "Only a court can decide",
+      "The President decides"
+     ],
+     "a": 1,
+     "ex": "\"May\" gives discretion; \"shall\" would make it compulsory. The ECP looks at the facts before deciding."
+    },
+    {
+     "q": "When does the ECP redraw constituency boundaries (delimitation)?",
+     "o": [
+      "Before every general election",
+      "Every 5 years",
+      "After every census is officially published",
+      "When the President orders"
+     ],
+     "a": 2,
+     "ex": "Under s. 17, after each census is officially published, because boundaries should reflect where people now live."
+    },
+    {
+     "q": "The population difference between constituencies of the same assembly should ordinarily not exceed:",
+     "o": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+     ],
+     "a": 1,
+     "ex": "10% (s. 20). If the ECP allows more, it must record reasons. The goal is that every vote carries roughly equal weight."
+    },
+    {
+     "q": "Within how many days can a voter object to the preliminary list of constituencies?",
+     "o": [
+      "30",
+      "15",
+      "45",
+      "7"
+     ],
+     "a": 0,
+     "ex": "30 days (s. 21). The ECP hears the objections and then publishes the final list in the official Gazette."
+    },
+    {
+     "q": "Which of these is NOT a requirement for being enrolled as a voter?",
+     "o": [
+      "Being a citizen of Pakistan",
+      "Being at least 18",
+      "Holding a CNIC",
+      "Owning property in the constituency"
+     ],
+     "a": 3,
+     "ex": "Property is not required. A citizen aged 18 or over with a CNIC, who has not been declared of unsound mind by a court, can be enrolled."
+    },
+    {
+     "q": "How often are the electoral rolls revised?",
+     "o": [
+      "Every 5 years",
+      "Only before a general election",
+      "Every 2 years",
+      "Every year"
+     ],
+     "a": 3,
+     "ex": "Every year, as Article 219 requires. Draft lists are displayed, claims and objections are decided, and the final list is published."
+    },
+    {
+     "q": "Under s. 47, the ECP must take special measures when the gap between registered men and women in a constituency is more than:",
+     "o": [
+      "5%",
+      "10%",
+      "20%",
+      "25%"
+     ],
+     "a": 1,
+     "ex": "10%. The ECP then runs campaigns to register more women in that constituency."
+    }
+   ]
+  },
+  {
+   "name": "Nomination, Polling, Counting and Results",
+   "notes": "<h2 id=\"part-5-the-election-step-by-step\">Part 5 – The election step by step</h2>\n<p>A general election runs in a fixed order: the date is announced, candidates file papers, the papers are checked, symbols are given, people vote on one day, and votes are counted and declared. The whole timetable takes about <strong>54 days</strong>.</p>\n<h3 id=\"the-officers-who-run-the-election\">5.1 The officers who run the election</h3>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Officer</th>\n<th>Job, in simple words</th>\n<th>Section</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>District Returning Officer (DRO)</td>\n<td>Supervises and coordinates all ROs in a district</td>\n<td>s. 50</td>\n</tr>\n<tr>\n<td>Returning Officer (RO)</td>\n<td>Runs the election in one constituency: receives and checks nomination papers, sets up polling stations, adds up results</td>\n<td>s. 51</td>\n</tr>\n<tr>\n<td>Assistant Returning Officer (ARO)</td>\n<td>Helps the RO</td>\n<td>s. 51</td>\n</tr>\n<tr>\n<td>Presiding Officer (PO)</td>\n<td>Runs one polling station on polling day and counts its votes</td>\n<td>s. 53</td>\n</tr>\n<tr>\n<td>Assistant Presiding Officer (APO) / Polling Officer</td>\n<td>Help the PO; each handles a booth</td>\n<td>s. 53</td>\n</tr>\n</tbody>\n</table></div>\n<p>The ECP may take these officers from its own staff, from federal or provincial government departments, or from the judiciary. All take an oath to act impartially.</p>\n<h3 id=\"step-1-announcing-the-date-and-schedule-ss.-5758\">5.2 Step 1 – Announcing the date and schedule (ss. 57–58)</h3>\n<ul>\n<li><p>The <strong>ECP</strong> announces the date of a general election by notification in the official Gazette (s. 57(1)). Before the 2023 amendment, the <strong>President</strong> announced the date after consulting the ECP.</p></li>\n<li><p>Within <strong>7 days</strong> of announcing the date, the ECP issues the full <strong>election programme</strong> (schedule) (s. 57(2)).</p></li>\n<li><p>The ECP can change the programme, or even fix a new polling date, for reasons it records in writing (s. 58).</p></li>\n<li><p>The Constitution sets the outer limit: elections within <strong>60 days</strong> if an assembly completes its term, or <strong>90 days</strong> if it is dissolved early (Article 224).</p></li>\n</ul>\n<h3 id=\"step-2-filing-nomination-papers-s.-60\">5.3 Step 2 – Filing nomination papers (s. 60)</h3>\n<p>A person who wants to be a candidate files a nomination paper with the RO. It must include:</p>\n<ul>\n<li><p>the signatures of a <strong>proposer</strong> and a <strong>seconder</strong>, who must be voters of that constituency;</p></li>\n<li><p>a <strong>declaration on oath</strong> that the candidate is qualified (Articles 62 and 63 of the Constitution);</p></li>\n<li><p>a <strong>statement of assets and liabilities</strong> of the candidate, spouse and dependants; and</p></li>\n<li><p>a receipt for the non-refundable deposit (s. 61): <strong>Rs 30,000</strong> for the National Assembly and <strong>Rs 20,000</strong> for a Provincial Assembly. (Under the old law the fees were Rs 4,000 and Rs 2,000.)</p></li>\n</ul>\n<p>The candidate must also open a <strong>separate bank account</strong> for all election spending.</p>\n<h3 id=\"step-3-scrutiny-checking-the-papers-s.-62\">5.4 Step 3 – Scrutiny: checking the papers (s. 62)</h3>\n<ul>\n<li><p>The <strong>RO</strong> checks every nomination paper. Candidates, their agents and any voter of the constituency may raise objections.</p></li>\n<li><p>The RO can <strong>reject</strong> a paper if the candidate is not qualified or is disqualified, the proposer or seconder is not a voter of the constituency, or a declaration is false.</p></li>\n<li><p>The RO should <strong>not</strong> reject a paper for a small defect that is not of a substantial nature (for example, a spelling mistake).</p></li>\n</ul>\n<h3 id=\"step-4-appeals-s.-63\">5.5 Step 4 – Appeals (s. 63)</h3>\n<ul>\n<li><p>If a candidate's paper is rejected, or someone thinks a paper was wrongly accepted, they can appeal to an <strong>Appellate Tribunal</strong>, made up of <strong>High Court judges</strong>.</p></li>\n<li><p>The Tribunal decides quickly, within the dates fixed in the schedule, and its decision is final.</p></li>\n</ul>\n<h3 id=\"step-5-withdrawal-party-tickets-and-symbols-ss.-6467\">5.6 Step 5 – Withdrawal, party tickets and symbols (ss. 64–68, 72)</h3>\n<ol type=\"1\">\n<li><p><strong>Withdrawal (s. 65)</strong>: after the RO publishes the list of validly nominated candidates (s. 64), a candidate can withdraw by written notice to the RO on or before the withdrawal date. The notice cannot be taken back.</p></li>\n<li><p><strong>Party ticket (s. 66)</strong>: a party candidate submits a certificate from the party head confirming they are the party's candidate.</p></li>\n<li><p><strong>Symbols (s. 67)</strong>: each enlisted party gets <strong>one symbol</strong> for all its candidates; independents choose from a list of free symbols.</p></li>\n<li><p>The RO publishes the <strong>final list of contesting candidates</strong>.</p></li>\n<li><p><strong>Retirement (s. 72)</strong>: after the final list is published, a candidate can still retire by written notice to the RO, up to four days before polling day. It cannot be undone, and the candidate is treated as having withdrawn.</p></li>\n</ol>\n<h3 id=\"step-6-polling-day-ss.-59-6994\">5.7 Step 6 – Polling day (ss. 59, 69–94)</h3>\n<ul>\n<li><p><strong>One-day poll (s. 69)</strong>: elections to the National Assembly and all Provincial Assemblies are held on the same day.</p></li>\n<li><p><strong>Hours (s. 70)</strong>: fixed by the ECP. In February 2024, polling ran from 8 a.m. to 5 p.m.</p></li>\n<li><p><strong>Polling stations (s. 59)</strong>: the RO proposes a list; the ECP approves it. There are separate stations or booths for women where needed.</p></li>\n<li><p><strong>How a person votes:</strong></p>\n<ol type=\"1\">\n<li><p>Shows the original CNIC; a polling officer finds the name in the voter list.</p></li>\n<li><p>Indelible ink is put on the thumb so the person cannot vote twice.</p></li>\n<li><p>Receives a ballot paper stamped and signed by the PO.</p></li>\n<li><p>Marks the ballot in secret behind a screen and puts it in the ballot box.</p></li>\n</ol></li>\n<li><p><strong>Challenged vote (s. 86)</strong>: a polling agent doubts the voter's identity; the voter may still vote after the PO's inquiry, and the vote is recorded separately.</p></li>\n<li><p><strong>Tendered vote (s. 85)</strong>: someone has already voted in this voter's name; the real voter gets a tendered ballot paper, kept separately.</p></li>\n<li><p><strong>Postal ballot (s. 93)</strong>: for people on election duty, government servants posted away, persons with disabilities and detainees, as the rules allow.</p></li>\n<li><p><strong>No canvassing</strong> within <strong>400 metres</strong> of a polling station on polling day (s. 177).</p></li>\n<li><p>Accredited <strong>observers</strong> and <strong>media</strong> may watch.</p></li>\n</ul>\n<h3 id=\"step-7-counting-at-the-polling-station\">5.8 Step 7 – Counting at the polling station</h3>\n<ol type=\"1\">\n<li><p>After polling closes, the PO counts the votes in front of the candidates or their polling agents.</p></li>\n<li><p>The PO prepares <strong>Form 45</strong> (Result of the Count) and <strong>Form 46</strong> (Ballot Paper Account).</p></li>\n<li><p>Copies go to the polling agents, and one copy is pasted outside the polling station.</p></li>\n<li><p>The PO sends the result to the RO electronically (through the Election Management System) and physically, without delay. The 2023 amendment made the PO explain any delay.</p></li>\n</ol>\n<h3 id=\"step-8-consolidation-by-the-ro-and-the-result\">5.9 Step 8 – Consolidation by the RO and the result</h3>\n<ul>\n<li><p>The RO adds up the results of all polling stations after giving notice to candidates (s. 95). Postal ballots are counted at this stage.</p></li>\n<li><p><strong>Recount (s. 95(5))</strong>: before adding up, the RO recounts if a candidate asks in writing <strong>and</strong> the winning margin is less than <strong>5% of total votes polled, or 8,000 votes (NA) / 4,000 votes (PA), whichever is less</strong>. Since the August 2023 amendment the RO must then recount; before it, the figure was 10,000 votes and the RO could refuse a request he thought unreasonable.</p></li>\n<li><p><strong>Tie (s. 97)</strong>: if two candidates get equal votes, <strong>both are declared returned</strong> and each serves half of the assembly's term; the RO draws <strong>lots</strong> to decide who serves first.</p></li>\n<li><p><strong>Result forms:</strong></p></li>\n</ul>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Form</th>\n<th>Name</th>\n<th>Made by</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Form 45</td>\n<td>Result of the Count</td>\n<td>Presiding Officer</td>\n</tr>\n<tr>\n<td>Form 46</td>\n<td>Ballot Paper Account</td>\n<td>Presiding Officer</td>\n</tr>\n<tr>\n<td>Form 47</td>\n<td>Provisional Consolidated Statement of Results</td>\n<td>Returning Officer</td>\n</tr>\n<tr>\n<td>Form 48</td>\n<td>Consolidated Statement of Results of the Count</td>\n<td>Returning Officer</td>\n</tr>\n<tr>\n<td>Form 49</td>\n<td>Final Consolidated Result</td>\n<td>Returning Officer</td>\n</tr>\n</tbody>\n</table></div>\n<p>Memory tip: <strong>45–46 = polling station (PO); 47–48–49 = constituency (RO)</strong>.</p>\n<h3 id=\"step-9-official-notification\">5.10 Step 9 – Official notification</h3>\n<ul>\n<li><p>The ECP publishes the names of winners (returned candidates) in the official <strong>Gazette</strong> (s. 98).</p></li>\n<li><p>A winning <strong>independent</strong> may join a political party within <strong>3 days</strong> of this notification (Article 51(6)). Since 2024, that choice cannot be reversed.</p></li>\n<li><p>If a seat later becomes vacant, a <strong>bye-election</strong> is held within <strong>60 days</strong> (Article 224(4)).</p></li>\n</ul>\n",
+   "qs": [
+    {
+     "q": "After the 2023 amendment, who announces the date of a general election?",
+     "o": [
+      "The President",
+      "The Prime Minister",
+      "The Speaker of the National Assembly",
+      "The Election Commission of Pakistan"
+     ],
+     "a": 3,
+     "ex": "Section 57(1), as amended in June 2023, says the ECP announces the date by notification in the official Gazette. This was done to make the ECP more independent."
+    },
+    {
+     "q": "Before the 2023 amendment, who announced the general election date?",
+     "o": [
+      "The President, after consulting the ECP",
+      "The Prime Minister",
+      "The Chief Justice",
+      "The ECP alone"
+     ],
+     "a": 0,
+     "ex": "The original s. 57(1) gave this power to the President after consultation with the ECP. Exams often ask about the change."
+    },
+    {
+     "q": "After announcing the poll date, the ECP must issue the election schedule within:",
+     "o": [
+      "3 days",
+      "15 days",
+      "7 days",
+      "30 days"
+     ],
+     "a": 2,
+     "ex": "Seven days (s. 57(2)). The whole schedule from then to polling day takes about 54 days."
+    },
+    {
+     "q": "If the National Assembly is dissolved before completing its term, the general election must be held within:",
+     "o": [
+      "60 days",
+      "90 days",
+      "120 days",
+      "45 days"
+     ],
+     "a": 1,
+     "ex": "90 days under Article 224(2). If the assembly completes its full term, the limit is 60 days (Article 224(1))."
+    },
+    {
+     "q": "If an assembly completes its term, the general election must be held within:",
+     "o": [
+      "60 days",
+      "90 days",
+      "30 days",
+      "120 days"
+     ],
+     "a": 0,
+     "ex": "60 days of the end of the term (Article 224(1))."
+    },
+    {
+     "q": "The proposer and seconder of a candidate must be:",
+     "o": [
+      "Members of the same party",
+      "Government officers",
+      "Voters of that constituency",
+      "Relatives of the candidate"
+     ],
+     "a": 2,
+     "ex": "Both must be registered voters of the constituency. If not, the RO can reject the nomination paper."
+    },
+    {
+     "q": "What is the nomination fee for a National Assembly seat?",
+     "o": [
+      "Rs 4,000",
+      "Rs 20,000",
+      "Rs 50,000",
+      "Rs 30,000"
+     ],
+     "a": 3,
+     "ex": "Rs 30,000, a non-refundable deposit (s. 61). It was Rs 4,000 under the old law (ROPA 1976); the 2017 Act raised it to discourage non-serious candidates."
+    },
+    {
+     "q": "What is the nomination fee for a Provincial Assembly seat?",
+     "o": [
+      "Rs 10,000",
+      "Rs 20,000",
+      "Rs 30,000",
+      "Rs 2,000"
+     ],
+     "a": 1,
+     "ex": "Rs 20,000, also non-refundable (s. 61). Under the old law it was Rs 2,000."
+    },
+    {
+     "q": "Who scrutinises (checks) nomination papers?",
+     "o": [
+      "The Returning Officer",
+      "The Presiding Officer",
+      "The District Election Commissioner",
+      "The Election Tribunal"
+     ],
+     "a": 0,
+     "ex": "The RO of the constituency (s. 62). The Presiding Officer only works at a polling station on polling day."
+    },
+    {
+     "q": "Who may raise objections during scrutiny of nomination papers?",
+     "o": [
+      "Only other candidates",
+      "Only the ECP",
+      "Candidates, their agents and any voter of the constituency",
+      "Only political parties"
+     ],
+     "a": 2,
+     "ex": "Scrutiny is open so that anyone with knowledge of a candidate's ineligibility can raise it."
+    },
+    {
+     "q": "The RO should NOT reject a nomination paper for:",
+     "o": [
+      "A false declaration",
+      "A defect that is not of a substantial nature",
+      "A proposer who is not a voter of the constituency",
+      "A disqualification under Article 63"
+     ],
+     "a": 1,
+     "ex": "Small technical mistakes (like a spelling error) can be corrected. The other three are serious grounds for rejection."
+    },
+    {
+     "q": "An appeal against the RO's decision on a nomination paper goes to:",
+     "o": [
+      "The ECP",
+      "The Election Tribunal",
+      "The Supreme Court",
+      "An Appellate Tribunal of High Court judges"
+     ],
+     "a": 3,
+     "ex": "Appellate Tribunals (s. 63) are formed from High Court judges and decide quickly. Election Tribunals hear disputes only after the result."
+    },
+    {
+     "q": "A candidate who wants to leave the contest after the last date for withdrawal can still:",
+     "o": [
+      "Retire, by written notice to the Returning Officer",
+      "Withdraw and get the deposit back",
+      "Ask the ECP to postpone the poll",
+      "Pass the party ticket to another person"
+     ],
+     "a": 0,
+     "ex": "Before the withdrawal date a candidate withdraws (s. 65). After the final list is out, the candidate can still retire by written notice to the RO up to four days before polling day (s. 72). Retirement cannot be undone, and the candidate is treated as having withdrawn. The deposit is non-refundable either way (s. 61)."
+    },
+    {
+     "q": "How are election symbols allotted to political parties?",
+     "o": [
+      "A different symbol for each candidate",
+      "By lottery on polling day",
+      "One symbol for all candidates of an enlisted party",
+      "Only independents get symbols"
+     ],
+     "a": 2,
+     "ex": "Under s. 67 each enlisted party gets one symbol for all its candidates, so voters can recognise the party. Independents choose from a list of free symbols."
+    },
+    {
+     "q": "Section 69 provides that elections to the National Assembly and all Provincial Assemblies are held:",
+     "o": [
+      "In phases",
+      "On one day",
+      "On separate days for each province",
+      "Over two days"
+     ],
+     "a": 1,
+     "ex": "A one-day poll across the country, e.g. 8 February 2024."
+    },
+    {
+     "q": "On polling day, canvassing is banned within what distance of a polling station?",
+     "o": [
+      "100 metres",
+      "200 metres",
+      "1 kilometre",
+      "400 metres"
+     ],
+     "a": 3,
+     "ex": "400 metres (s. 177, canvassing in or near a polling station), so that voters are not pressured near the station. It is an illegal practice, punishable under s. 183 with up to 2 years, a fine up to Rs 100,000, or both."
+    },
+    {
+     "q": "A \"tendered vote\" is given when:",
+     "o": [
+      "Someone has already voted in the real voter's name",
+      "A polling agent challenges the voter's identity",
+      "A voter votes by post",
+      "A voter spoils a ballot paper"
+     ],
+     "a": 0,
+     "ex": "The real voter gets a tendered ballot paper, kept separately (s. 85). It is useful evidence of personation if the result is later disputed."
+    },
+    {
+     "q": "A \"challenged vote\" is one where:",
+     "o": [
+      "The voter has no CNIC",
+      "The voter is under 18",
+      "A polling agent questions the voter's identity",
+      "The ballot paper is torn"
+     ],
+     "a": 2,
+     "ex": "The PO looks into the challenge (s. 86); if satisfied, lets the person vote, and the vote is recorded separately."
+    },
+    {
+     "q": "Why is indelible ink put on a voter's thumb?",
+     "o": [
+      "To record the fingerprint",
+      "To stop the person voting twice",
+      "To mark women voters",
+      "To count turnout"
+     ],
+     "a": 1,
+     "ex": "The ink cannot be easily washed off, so anyone trying to vote again can be spotted."
+    },
+    {
+     "q": "Form 45 is:",
+     "o": [
+      "The Final Consolidated Result",
+      "The Ballot Paper Account",
+      "The Provisional Consolidated Statement",
+      "The Result of the Count at a polling station"
+     ],
+     "a": 3,
+     "ex": "The PO prepares Form 45 after counting and gives copies to polling agents. It is the most important evidence of the result at each station."
+    },
+    {
+     "q": "The Final Consolidated Result of a constituency is recorded on:",
+     "o": [
+      "Form 49",
+      "Form 45",
+      "Form 46",
+      "Form 47"
+     ],
+     "a": 0,
+     "ex": "Form 49 is the RO's final result. Form 47 is the provisional result; 45 and 46 are polling-station forms."
+    },
+    {
+     "q": "For a National Assembly seat, a recount may be ordered if the margin of victory is less than 5% of votes polled or how many votes, whichever is less?",
+     "o": [
+      "4,000",
+      "5,000",
+      "8,000",
+      "10,000"
+     ],
+     "a": 2,
+     "ex": "8,000 votes for NA, or 5% of votes polled, whichever is less (s. 95(5)). The candidate must ask in writing before consolidation begins. Since the August 2023 amendment the RO must then recount; before it, the figure was 10,000 votes and the RO could refuse a request he thought unreasonable."
+    },
+    {
+     "q": "For a Provincial Assembly seat, the vote figure for a recount is:",
+     "o": [
+      "2,000",
+      "4,000",
+      "6,000",
+      "8,000"
+     ],
+     "a": 1,
+     "ex": "4,000 votes, or 5% of votes polled, whichever is less. PA constituencies are smaller, so the figure is half the NA figure."
+    },
+    {
+     "q": "Under s. 97, if two contesting candidates finish with exactly equal votes, what happens?",
+     "o": [
+      "The Returning Officer decides by his own casting vote",
+      "Both are returned, each for half of the term",
+      "The candidate with more postal votes is declared elected",
+      "The seat stays vacant until the next general election"
+     ],
+     "a": 1,
+     "ex": "Under the 2017 Act both candidates are returned for half of the assembly's term each, and the RO draws lots to decide who serves first. Under the old law (ROPA 1976) the winner of a draw of lots was simply treated as having one extra vote."
+    },
+    {
+     "q": "A winning independent candidate may join a political party within how many days of the official notification?",
+     "o": [
+      "3 days",
+      "7 days",
+      "15 days",
+      "30 days"
+     ],
+     "a": 0,
+     "ex": "3 days under Article 51(6). Since the 2024 amendment, this decision cannot be changed later."
+    }
+   ]
+  },
+  {
+   "name": "Senate, Reserved Seats, Political Parties and Money",
+   "notes": "<h2 id=\"part-6-senate-elections-and-reserved-seats\">Part 6 – Senate elections and reserved seats</h2>\n<p>Some seats are not filled by ordinary voters directly. Senators are elected by assembly members, and reserved seats for women and non-Muslims are shared among parties according to how many general seats each won.</p>\n<h3 id=\"the-senate\">6.1 The Senate</h3>\n<ul>\n<li><p><strong>96 seats</strong> since the merger of FATA with Khyber Pakhtunkhwa (earlier 104).</p></li>\n<li><p>Each province: <strong>23 seats</strong> = 14 general + 4 women + 4 technocrats/ulema + 1 non-Muslim.</p></li>\n<li><p>Islamabad (ICT): <strong>4 seats</strong> = 2 general + 1 woman + 1 technocrat.</p></li>\n<li><p><strong>Who votes</strong>: members of each Provincial Assembly elect that province's Senators; members of the National Assembly elect Islamabad's Senators.</p></li>\n<li><p><strong>Method</strong>: proportional representation by <strong>single transferable vote</strong> (voters rank candidates 1, 2, 3...).</p></li>\n<li><p><strong>Term</strong>: 6 years. Half the Senators retire every 3 years, so a Senate election is held every 3 years.</p></li>\n<li><p>Elections to fill seats of retiring Senators are held not earlier than <strong>30 days</strong> before their term ends (Article 224(3)).</p></li>\n<li><p><strong>Minimum age</strong>: 30 years for a Senator, compared with 25 for NA and PA members.</p></li>\n</ul>\n<p>Quick check: 4 provinces × 23 = 92, plus 4 for Islamabad = 96.</p>\n<h3 id=\"reserved-seats-s.-104\">6.2 Reserved seats (s. 104)</h3>\n<ul>\n<li><p><strong>National Assembly</strong>: 336 seats = <strong>266 general + 60 women + 10 non-Muslims</strong>.</p></li>\n<li><p>Before the election, each party gives the ECP a <strong>priority list</strong> of its candidates for women and non-Muslim seats, within the time the ECP fixes.</p></li>\n<li><p>After the election, reserved seats are divided among parties <strong>in proportion to the general seats each party won</strong>.</p></li>\n<li><p>Independent winners who join a party within 3 days are counted in that party's total.</p></li>\n<li><p><strong>2024 amendment</strong>: a party that did not submit its list on time cannot get reserved seats later. New <strong>s. 104A</strong> says an independent's decision to join a party is final.</p></li>\n</ul>\n<h2 id=\"part-7-political-parties-ss.-200217\">Part 7 – Political parties (ss. 200–218)</h2>\n<p>A party must be enlisted with the ECP, keep proper membership and accounts, hold internal elections, and follow rules on funding. A party that breaks these rules can lose its election symbol.</p>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Section</th>\n<th>Rule, in simple words</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>s. 200</td>\n<td>Any citizen who is not in government service can form or join a party</td>\n</tr>\n<tr>\n<td>s. 201</td>\n<td>Every party has a constitution setting out its aims, organisation and how its office-bearers are elected; membership rules follow in s. 203</td>\n</tr>\n<tr>\n<td>s. 202</td>\n<td><strong>Enlistment</strong> with the ECP: party constitution, a list of at least <strong>2,000 members</strong> with CNIC copies and signatures, an enlistment fee of <strong>Rs 200,000</strong>, and a statement of accounts. The ECP can cancel enlistment if these are not met</td>\n</tr>\n<tr>\n<td>s. 204</td>\n<td>Money must come from members and supporters. Donations from <strong>foreign governments, multinational companies and foreign nationals are banned</strong></td>\n</tr>\n<tr>\n<td>s. 206</td>\n<td>Candidates must be chosen fairly, and at least <strong>5%</strong> of general-seat tickets must go to <strong>women</strong></td>\n</tr>\n<tr>\n<td>s. 208</td>\n<td>Party office-bearers must be elected at least once every <strong>5 years</strong> (intra-party elections)</td>\n</tr>\n<tr>\n<td>s. 209</td>\n<td>Within <strong>7 days</strong> of intra-party elections, the party sends the ECP a certificate that they were held properly</td>\n</tr>\n<tr>\n<td>s. 210</td>\n<td>Within <strong>60 days</strong> of the end of each financial year, the party sends the ECP an audited statement of income, sources of funds, assets and liabilities</td>\n</tr>\n<tr>\n<td>s. 212</td>\n<td>The Federal Government can declare a party <strong>foreign-aided</strong> or working against Pakistan's sovereignty, and must refer the matter to the <strong>Supreme Court</strong> within 15 days</td>\n</tr>\n<tr>\n<td>s. 215</td>\n<td>A party that does not follow ss. 209 or 210 can be denied its <strong>election symbol</strong></td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Real example</strong>: in January 2024 the Supreme Court upheld the ECP's decision not to give PTI its \"bat\" symbol because its intra-party elections did not meet the law (ss. 208, 209 and 215).</p>\n<h2 id=\"part-8-money-in-elections-ss.-132138\">Part 8 – Money in elections (ss. 132–138)</h2>\n<p>The law limits how much a candidate can spend, so rich candidates cannot simply buy a seat. Elected members must also declare their wealth every year.</p>\n<h3 id=\"spending-limits-s.-132\">8.1 Spending limits (s. 132)</h3>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Seat</th>\n<th>Old limit (2017)</th>\n<th>Current limit (after 2023 amendment)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Senate</td>\n<td>Rs 1.5 million</td>\n<td>Rs 1.5 million</td>\n</tr>\n<tr>\n<td>National Assembly</td>\n<td>Rs 4 million</td>\n<td><strong>Rs 10 million</strong></td>\n</tr>\n<tr>\n<td>Provincial Assembly</td>\n<td>Rs 2 million</td>\n<td><strong>Rs 4 million</strong></td>\n</tr>\n</tbody>\n</table></div>\n<ul>\n<li><p>All election spending goes through the candidate's <strong>exclusive bank account</strong> opened for the election.</p></li>\n<li><p>After the poll, every contesting candidate files a <strong>return of election expenses</strong> with the ECP. Not filing it, or spending above the limit, is an offence.</p></li>\n</ul>\n<h3 id=\"yearly-statement-of-assets-s.-137\">8.2 Yearly statement of assets (s. 137)</h3>\n<ul>\n<li><p>Every member of the Senate, National Assembly and Provincial Assemblies must file a statement of assets and liabilities (own, spouse's and dependants') by <strong>31 December</strong> every year.</p></li>\n<li><p>The ECP publishes these statements.</p></li>\n<li><p>A member who does not file on time is <strong>suspended</strong> by the ECP (from mid-January) until the statement is filed.</p></li>\n<li><p>A false statement is treated as a <strong>corrupt practice</strong>.</p></li>\n</ul>\n",
+   "qs": [
+    {
+     "q": "How many seats does the Senate have now?",
+     "o": [
+      "100",
+      "104",
+      "96",
+      "92"
+     ],
+     "a": 2,
+     "ex": "96. It had 104 seats until FATA's 8 seats ended after FATA merged with Khyber Pakhtunkhwa."
+    },
+    {
+     "q": "How many Senate seats does each province have?",
+     "o": [
+      "23",
+      "20",
+      "24",
+      "22"
+     ],
+     "a": 0,
+     "ex": "23 = 14 general + 4 women + 4 technocrats/ulema + 1 non-Muslim. Four provinces × 23 = 92."
+    },
+    {
+     "q": "How many Senate seats does Islamabad Capital Territory have?",
+     "o": [
+      "2",
+      "3",
+      "6",
+      "4"
+     ],
+     "a": 3,
+     "ex": "4 = 2 general + 1 woman + 1 technocrat. 92 + 4 = 96."
+    },
+    {
+     "q": "Senators are elected by:",
+     "o": [
+      "First-past-the-post",
+      "Proportional representation by single transferable vote",
+      "Show of hands",
+      "Direct public vote"
+     ],
+     "a": 1,
+     "ex": "Assembly members rank candidates by preference (1, 2, 3...). This gives parties seats roughly in proportion to their strength in the assembly."
+    },
+    {
+     "q": "What is a Senator's term?",
+     "o": [
+      "3 years",
+      "5 years",
+      "6 years, with half retiring every 3 years",
+      "4 years"
+     ],
+     "a": 2,
+     "ex": "Six years. Because half retire every three years, the Senate is never dissolved and gives continuity."
+    },
+    {
+     "q": "Senators for a province are elected by:",
+     "o": [
+      "Members of that Provincial Assembly",
+      "Members of the National Assembly",
+      "Voters of that province directly",
+      "The ECP"
+     ],
+     "a": 0,
+     "ex": "Members of the Provincial Assembly. Islamabad's Senators are elected by members of the National Assembly."
+    },
+    {
+     "q": "What is the minimum age to become a Senator?",
+     "o": [
+      "18",
+      "21",
+      "25",
+      "30"
+     ],
+     "a": 3,
+     "ex": "30 years. For the National Assembly and Provincial Assemblies it is 25."
+    },
+    {
+     "q": "How many seats does the National Assembly have in total?",
+     "o": [
+      "342",
+      "336",
+      "272",
+      "266"
+     ],
+     "a": 1,
+     "ex": "336 = 266 general + 60 women + 10 non-Muslims. 342 (with 272 general) was the number before the FATA merger."
+    },
+    {
+     "q": "How many National Assembly seats are reserved for women?",
+     "o": [
+      "33",
+      "50",
+      "60",
+      "70"
+     ],
+     "a": 2,
+     "ex": "60 seats, filled from party lists."
+    },
+    {
+     "q": "How many National Assembly seats are reserved for non-Muslims?",
+     "o": [
+      "10",
+      "4",
+      "8",
+      "12"
+     ],
+     "a": 0,
+     "ex": "10 seats, filled from party lists."
+    },
+    {
+     "q": "How are reserved seats divided among parties?",
+     "o": [
+      "Equally among all parties",
+      "By lottery",
+      "By total votes cast across the country",
+      "In proportion to the general seats each party won"
+     ],
+     "a": 3,
+     "ex": "Under s. 104 and Article 51, in proportion to general seats won, counting independents who join a party within 3 days."
+    },
+    {
+     "q": "Section 104A, added in 2024, provides that:",
+     "o": [
+      "Women get 33% of seats",
+      "An independent's decision to join a party cannot be changed",
+      "Senators are directly elected",
+      "EVMs are compulsory"
+     ],
+     "a": 1,
+     "ex": "The Elections (Second Amendment) Act 2024 made the joining decision irrevocable and barred parties that missed the reserved-seat list deadline from getting those seats later."
+    },
+    {
+     "q": "To be enlisted with the ECP, a party must submit a list of at least how many members?",
+     "o": [
+      "1,000",
+      "5,000",
+      "2,000",
+      "10,000"
+     ],
+     "a": 2,
+     "ex": "2,000 members with CNIC copies and signatures or thumb impressions (s. 202), to filter out parties that exist only on paper."
+    },
+    {
+     "q": "What is the enlistment fee for a political party?",
+     "o": [
+      "Rs 200,000",
+      "Rs 100,000",
+      "Rs 500,000",
+      "Rs 50,000"
+     ],
+     "a": 0,
+     "ex": "Rs 200,000, deposited in the government treasury (s. 202)."
+    },
+    {
+     "q": "Which source of party funding is banned under s. 204?",
+     "o": [
+      "Membership fees",
+      "Donations from Pakistani citizens",
+      "Donations from overseas Pakistanis",
+      "Donations from a foreign government or foreign national"
+     ],
+     "a": 3,
+     "ex": "Money from foreign governments, multinational companies and foreign nationals is banned, so that foreign interests cannot control Pakistani politics."
+    },
+    {
+     "q": "Under s. 206, parties must give women at least what share of tickets for general seats?",
+     "o": [
+      "2%",
+      "5%",
+      "10%",
+      "33%"
+     ],
+     "a": 1,
+     "ex": "5%. This was a new rule in 2017 to bring more women into direct elections."
+    },
+    {
+     "q": "Parties must hold intra-party elections at intervals of not more than:",
+     "o": [
+      "3 years",
+      "4 years",
+      "5 years",
+      "6 years"
+     ],
+     "a": 2,
+     "ex": "5 years (s. 208), so that party leaders are chosen democratically by members."
+    },
+    {
+     "q": "Within how many days of intra-party elections must the party send a certificate to the ECP?",
+     "o": [
+      "7 days",
+      "15 days",
+      "30 days",
+      "60 days"
+     ],
+     "a": 0,
+     "ex": "7 days (s. 209), signed by an office-bearer named by the party head."
+    },
+    {
+     "q": "Within how many days of the end of the financial year must a party submit its audited accounts?",
+     "o": [
+      "30",
+      "45",
+      "90",
+      "60"
+     ],
+     "a": 3,
+     "ex": "60 days (s. 210). The statement shows income, sources of funds, assets and liabilities."
+    },
+    {
+     "q": "What can happen to a party that fails to follow ss. 209 or 210?",
+     "o": [
+      "Its head is jailed",
+      "It can be denied its election symbol",
+      "It is automatically dissolved",
+      "Nothing"
+     ],
+     "a": 1,
+     "ex": "Under s. 215. In January 2024 PTI lost its \"bat\" symbol over its intra-party elections, and the Supreme Court upheld the ECP's decision."
+    },
+    {
+     "q": "If the Federal Government declares a party foreign-aided, it must refer the matter to:",
+     "o": [
+      "The ECP within 30 days",
+      "The High Court within 7 days",
+      "The Supreme Court within 15 days",
+      "Parliament within 60 days"
+     ],
+     "a": 2,
+     "ex": "Supreme Court within 15 days (s. 212). If the Court agrees, the party is dissolved. This links to Article 17 (freedom of association)."
+    },
+    {
+     "q": "After the 2023 amendment, the spending limit for a National Assembly candidate is:",
+     "o": [
+      "Rs 10 million",
+      "Rs 4 million",
+      "Rs 6 million",
+      "Rs 15 million"
+     ],
+     "a": 0,
+     "ex": "Rs 10 million. It was Rs 4 million in the original 2017 Act."
+    },
+    {
+     "q": "After the 2023 amendment, the spending limit for a Provincial Assembly candidate is:",
+     "o": [
+      "Rs 2 million",
+      "Rs 3 million",
+      "Rs 5 million",
+      "Rs 4 million"
+     ],
+     "a": 3,
+     "ex": "Rs 4 million, up from Rs 2 million."
+    },
+    {
+     "q": "Election expenses must be paid through:",
+     "o": [
+      "Cash only",
+      "The party's account",
+      "An exclusive bank account opened by the candidate for the election",
+      "The ECP"
+     ],
+     "a": 2,
+     "ex": "A separate bank account keeps a record of every payment, so the ECP can check that the limit was not crossed."
+    },
+    {
+     "q": "Members of the assemblies and Senate must file their yearly statement of assets by:",
+     "o": [
+      "30 June",
+      "31 December",
+      "15 January",
+      "30 September"
+     ],
+     "a": 1,
+     "ex": "31 December (s. 137). Members who fail to file are suspended by the ECP from mid-January until they do."
+    }
+   ]
+  },
+  {
+   "name": "Disputes, Offences, Caretakers, Local Government and Amendments",
+   "notes": "<h2 id=\"part-9-after-the-election-disputes-and-offences\">Part 9 – After the election: disputes and offences</h2>\n<p>A candidate who thinks an election was unfair cannot go to an ordinary court. The only route is an <strong>election petition</strong> to an <strong>Election Tribunal</strong> (Article 225, s. 139). Cheating in elections is a crime, punishable with jail, fine or both.</p>\n<h3 id=\"election-petitions-step-by-step-ss.-139166\">9.1 Election petitions, step by step (ss. 139–166)</h3>\n<ol type=\"1\">\n<li><p><strong>Who can file</strong>: only a <strong>contesting candidate</strong> of that constituency (s. 139). An ordinary voter cannot.</p></li>\n<li><p><strong>To whom</strong>: an <strong>Election Tribunal</strong> appointed by the ECP (s. 140). For NA, PA and Senate seats, tribunals are High Court judges; the 2024 amendment also allowed retired High Court judges. For local government elections, district judicial officers act as tribunals.</p></li>\n<li><p><strong>Time limit</strong>: within <strong>45 days</strong> of the winner's name being published in the official Gazette (s. 142).</p></li>\n<li><p><strong>Form</strong>: the petition is verified on oath, and all contesting candidates are made respondents (s. 144). If these rules are not followed, the tribunal dismisses it summarily (s. 145).</p></li>\n<li><p><strong>Hearing</strong>: the tribunal hears it day to day and must decide within <strong>180 days</strong> (s. 148).</p></li>\n<li><p><strong>Possible outcomes</strong>:</p>\n<ul>\n<li><p>dismiss the petition;</p></li>\n<li><p>declare the election of the winner <strong>void</strong> (ss. 154 and 156), if the winner was not qualified, won through corrupt or illegal practices, or the result was materially affected by breaking the Act or Rules;</p></li>\n<li><p>declare the petitioner or another candidate elected (s. 157).</p></li>\n</ul></li>\n<li><p><strong>Appeal</strong>: to the <strong>Supreme Court</strong> within <strong>30 days</strong> (s. 155).</p></li>\n</ol>\n<h3 id=\"disqualification-s.-232\">9.2 Disqualification (s. 232)</h3>\n<ul>\n<li><p>Who can and cannot be a member is set by <strong>Articles 62 and 63</strong> of the Constitution.</p></li>\n<li><p>Since the 2023 amendment, if a court declares someone disqualified under Article 62(1)(f) (not \"sadiq and ameen\"), the disqualification lasts <strong>at most 5 years</strong>.</p></li>\n<li><p>In January 2024 the Supreme Court ended \"lifetime\" disqualification, so the 5-year limit in s. 232 applies.</p></li>\n</ul>\n<h3 id=\"corrupt-practices-s.-167-onward\">9.3 Corrupt practices (s. 167 onward)</h3>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Offence</th>\n<th>What it means</th>\n<th>Example</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Bribery (s. 168)</td>\n<td>Giving or taking money or any benefit to vote, not vote, stand or withdraw</td>\n<td>Paying Rs 5,000 per vote</td>\n</tr>\n<tr>\n<td>Personation (s. 169)</td>\n<td>Voting in someone else's name (alive, dead or fake)</td>\n<td>Using a dead relative's CNIC to vote</td>\n</tr>\n<tr>\n<td>Undue influence (s. 170)</td>\n<td>Using force, threats, fraud or religious pressure to control a vote</td>\n<td>Threatening a tenant with eviction</td>\n</tr>\n<tr>\n<td>False statements</td>\n<td>False declaration or assets statement; false statements about a candidate's character</td>\n<td>Hiding property in nomination papers</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Punishment for a corrupt practice (s. 174)</strong>: imprisonment of up to <strong>3 years</strong>, or a fine of up to <strong>Rs 100,000</strong>, or <strong>both</strong>.</p>\n<h3 id=\"other-offences\">9.4 Other offences</h3>\n<ul>\n<li><p>Canvassing within <strong>400 metres</strong> of a polling station on polling day (s. 177). Illegal practices like this are punishable with up to <strong>2 years</strong>, a fine up to <strong>Rs 100,000</strong>, or both (s. 183).</p></li>\n<li><p>Tampering with ballot papers or ballot boxes.</p></li>\n<li><p>Breaking the secrecy of the vote.</p></li>\n<li><p>Disorderly conduct near a polling station.</p></li>\n<li><p>An election official failing to do their duty or acting dishonestly.</p></li>\n</ul>\n<h3 id=\"who-tries-these-offences\">9.5 Who tries these offences?</h3>\n<ul>\n<li><p>The ECP, or an officer it authorises, files a complaint before the <strong>Court of Sessions</strong>, which tries the case.</p></li>\n<li><p>The ECP can also punish <strong>contempt</strong> directly (s. 10) and act on breaches of the code of conduct.</p></li>\n</ul>\n<h2 id=\"part-10-caretaker-government-local-government-elections-and-code-of-conduct\">Part 10 – Caretaker government, local government elections and code of conduct</h2>\n<p>During a general election, a neutral caretaker government runs the country so that the ruling party cannot misuse power. The ECP also holds local government elections and issues codes of conduct that everyone must follow.</p>\n<h3 id=\"caretaker-government-s.-230\">10.1 Caretaker government (s. 230)</h3>\n<ul>\n<li><p><strong>How it is formed</strong> (Article 224(1A)): the outgoing Prime Minister (or Chief Minister) and the Leader of the Opposition agree on a caretaker PM (or CM). If they cannot agree, a parliamentary committee decides; if it also fails, the <strong>ECP</strong> decides (Article 224A).</p></li>\n<li><p><strong>What it may do</strong> (s. 230): run day-to-day government business, help the ECP hold the election, and handle routine matters.</p></li>\n<li><p><strong>What it should not do</strong>: take major policy decisions, make major appointments, or transfer officials without ECP approval.</p></li>\n<li><p><strong>2023 change, s. 230(2A)</strong>: caretakers may now act on <strong>existing</strong> international agreements and projects under the Public Private Partnership Authority Act 2017, the Inter-Governmental Commercial Transactions Act 2022 and the Privatisation Commission Ordinance 2000.</p></li>\n<li><p>Caretaker ministers and their close family <strong>cannot contest</strong> the election held right after their caretaker period.</p></li>\n</ul>\n<h3 id=\"local-government-elections-ss.-218222\">10.2 Local government elections (ss. 219–229)</h3>\n<ul>\n<li><p>Article 140A requires each province to have elected local governments, and the <strong>ECP</strong> holds their elections.</p></li>\n<li><p>The provinces' own local government laws decide the structure (union councils, tehsil councils, etc.).</p></li>\n<li><p><strong>s. 219(4)</strong>: LG elections must be held within <strong>120 days</strong> after the term of the local governments ends.</p></li>\n</ul>\n<h3 id=\"code-of-conduct-s.-233\">10.3 Code of conduct (s. 233)</h3>\n<ul>\n<li><p>The ECP makes codes of conduct for political parties, candidates, election agents, polling agents, observers, media and security staff, after consulting the parties.</p></li>\n<li><p>They cover matters such as rallies, posters and hoarding sizes, use of government resources, and hate speech.</p></li>\n<li><p>Breaking the code can lead to ECP action, including fines and disqualification proceedings.</p></li>\n</ul>\n<h2 id=\"part-11-changes-made-to-the-act-amendments\">Part 11 – Changes made to the Act (amendments)</h2>\n<p>Parliament has changed the Act several times since 2017. For the exam, the most important are the 2023 changes (ECP announces the poll date, a 5-year cap on disqualification, wider caretaker powers, higher spending limits) and the 2024 rules on independents and reserved seats. Newest first:</p>\n<div class=\"scroll\"><table>\n<thead>\n<tr>\n<th>Year</th>\n<th>Amending law</th>\n<th>What changed</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2024</td>\n<td>Elections (Second Amendment) Act, 2024 (signed August 2024)</td>\n<td>Changed ss. 66 and 104 and added s. 104A. An independent who joins a party cannot change that decision. A party that misses the deadline for its reserved-seat list cannot get those seats later. Applied from 2017. (<a href=\"https://www.arabnews.com/node/2565021/pakistan\">Arab News</a>, <a href=\"https://www.dawn.com/news/amp/1850590\">Dawn</a>)</td>\n</tr>\n<tr>\n<td>2024</td>\n<td>Elections (Amendment) Act, 2024</td>\n<td>Changed s. 140 on how Election Tribunals are appointed. (<a href=\"https://www.na.gov.pk/uploads/documents/66866bfa1dc9c_691.pdf\">NA bill</a>)</td>\n</tr>\n<tr>\n<td>2024</td>\n<td>Elections (Amendment) Act, 2024 (a separate Act)</td>\n<td>Renamed s. 232 \"Disqualification on account of declaration by court\"; removed \"FATA\" from Form A. (<a href=\"https://na.gov.pk/uploads/documents/66deaa52eac69_466.pdf\">NA Act</a>)</td>\n</tr>\n<tr>\n<td>2023</td>\n<td>Elections (Second Amendment) Act, 2023 (August 2023)</td>\n<td>About 54 changes, including wider caretaker powers (s. 230(2A)), higher spending limits (NA Rs 10 m, PA Rs 4 m), and duties on POs to send results quickly. (<a href=\"https://www.dawn.com/news/1766930\">Dawn</a>, <a href=\"https://www.dawn.com/news/1792627\">Dawn on limits</a>)</td>\n</tr>\n<tr>\n<td>2023</td>\n<td>Elections (Amendment) Act, 2023 (gazetted 26 June 2023)</td>\n<td><strong>ECP</strong>, not the President, announces the general election date (s. 57(1)); ECP may change the schedule and fix a new poll date (s. 58); disqualification limited to 5 years (s. 232). (<a href=\"https://thenews.com.pk/tns/detail/1095089-electoral-reforms\">The News</a>)</td>\n</tr>\n<tr>\n<td>2022</td>\n<td>Elections (Amendment) Act, 2022</td>\n<td>Reversed compulsory electronic voting machines (EVMs) and internet voting; the ECP may run pilot projects instead.</td>\n</tr>\n<tr>\n<td>2021</td>\n<td>Elections (Amendment) Act, 2021</td>\n<td>Introduced EVMs and internet voting for overseas Pakistanis.</td>\n</tr>\n<tr>\n<td>2017</td>\n<td>Elections (Second Amendment) Act, 2017 (November 2017)</td>\n<td>Restored ss. 7B and 7C of the Conduct of General Elections Order 2002 regarding the status of Ahmadis.</td>\n</tr>\n<tr>\n<td>2017</td>\n<td>Elections (Amendment) Act, 2017 (October 2017)</td>\n<td>Restored the original wording of the Khatm-e-Nabuwwat declaration in the nomination form.</td>\n</tr>\n</tbody>\n</table></div>\n",
+   "qs": [
+    {
+     "q": "Under Article 225, an election to an assembly can be challenged only by:",
+     "o": [
+      "A writ petition in the High Court",
+      "An election petition to an Election Tribunal",
+      "A complaint to the President",
+      "An FIR with the police"
+     ],
+     "a": 1,
+     "ex": "Article 225 and s. 139 make the election petition the only route, so that results are not delayed by cases in many different courts."
+    },
+    {
+     "q": "Who can file an election petition?",
+     "o": [
+      "Any voter",
+      "Any political party",
+      "The ECP",
+      "A contesting candidate of that constituency"
+     ],
+     "a": 3,
+     "ex": "Only a contesting candidate (s. 139). Ordinary voters can complain to the ECP but cannot file a petition."
+    },
+    {
+     "q": "An election petition must be filed within how many days of the winner's name being published in the Gazette?",
+     "o": [
+      "45",
+      "30",
+      "60",
+      "90"
+     ],
+     "a": 0,
+     "ex": "45 days (s. 142). A late petition is dismissed."
+    },
+    {
+     "q": "An Election Tribunal must decide a petition within:",
+     "o": [
+      "90 days",
+      "120 days",
+      "180 days",
+      "One year"
+     ],
+     "a": 2,
+     "ex": "180 days (s. 148), hearing the case day to day."
+    },
+    {
+     "q": "An appeal against an Election Tribunal's decision lies to:",
+     "o": [
+      "The High Court within 30 days",
+      "The Supreme Court within 30 days",
+      "The ECP within 15 days",
+      "The Supreme Court within 90 days"
+     ],
+     "a": 1,
+     "ex": "Supreme Court, within 30 days (s. 155). The tribunal for NA/PA seats is already at High Court level, so the appeal goes higher."
+    },
+    {
+     "q": "Who appoints Election Tribunals?",
+     "o": [
+      "The ECP",
+      "The President",
+      "The Chief Justice of Pakistan",
+      "The Law Ministry"
+     ],
+     "a": 0,
+     "ex": "The ECP (s. 140). For assembly seats they are High Court judges; the 2024 amendment also allowed retired High Court judges."
+    },
+    {
+     "q": "A petition that does not follow the filing rules in ss. 142–144 (time limit, parties, verification) will be:",
+     "o": [
+      "Sent back for correction",
+      "Referred to the ECP",
+      "Heard anyway",
+      "Dismissed summarily"
+     ],
+     "a": 3,
+     "ex": "Section 145 requires summary dismissal. Petitioners must follow procedure strictly."
+    },
+    {
+     "q": "Which of these is NOT a ground for declaring a winner's election void?",
+     "o": [
+      "The winner was disqualified",
+      "The winner's agent committed bribery",
+      "The winner's party lost the national election",
+      "Violations of the Act materially affected the result"
+     ],
+     "a": 2,
+     "ex": "National results have nothing to do with one constituency. The other three are grounds for declaring the returned candidate's election void under s. 156."
+    },
+    {
+     "q": "\"Bribery\" under the Act means:",
+     "o": [
+      "Spending above the limit",
+      "Giving or taking any benefit to vote, not vote, stand or withdraw",
+      "Voting twice",
+      "Putting up large posters"
+     ],
+     "a": 1,
+     "ex": "Bribery (s. 168) covers money, gifts, jobs or any other benefit offered or taken to influence voting or candidacy."
+    },
+    {
+     "q": "A person votes using the CNIC of a dead relative. This is:",
+     "o": [
+      "Personation",
+      "Bribery",
+      "Undue influence",
+      "Illegal canvassing"
+     ],
+     "a": 0,
+     "ex": "Personation (s. 169) means voting in the name of another person, whether living, dead or fictitious."
+    },
+    {
+     "q": "A landlord threatens tenants with eviction unless they vote for his candidate. This is:",
+     "o": [
+      "Personation",
+      "Bribery",
+      "Tampering",
+      "Undue influence"
+     ],
+     "a": 3,
+     "ex": "Undue influence (s. 170) is using force, threats, fraud, or religious or spiritual pressure to control how someone votes."
+    },
+    {
+     "q": "What is the punishment for a corrupt practice?",
+     "o": [
+      "Up to 1 year or Rs 50,000",
+      "Up to 7 years only",
+      "Up to 3 years, or a fine up to Rs 100,000, or both",
+      "A fine only"
+     ],
+     "a": 2,
+     "ex": "Section 174."
+    },
+    {
+     "q": "Which court tries corrupt and illegal practices on a complaint by the ECP?",
+     "o": [
+      "The Election Tribunal",
+      "The Court of Sessions",
+      "An Anti-Terrorism Court",
+      "The Supreme Court"
+     ],
+     "a": 1,
+     "ex": "The Court of Sessions tries them as criminal offences. The Election Tribunal deals only with whether an election result stands."
+    },
+    {
+     "q": "After the 2023 amendment, the maximum period of disqualification under s. 232 is:",
+     "o": [
+      "5 years",
+      "10 years",
+      "Lifetime",
+      "2 years"
+     ],
+     "a": 0,
+     "ex": "5 years for a court declaration under Article 62(1)(f)."
+    },
+    {
+     "q": "In January 2024, which body ended \"lifetime\" disqualification under Article 62(1)(f)?",
+     "o": [
+      "The ECP",
+      "Parliament",
+      "The Islamabad High Court",
+      "The Supreme Court"
+     ],
+     "a": 3,
+     "ex": "A larger bench of the Supreme Court overturned its earlier view and confirmed the 5-year limit set by s. 232."
+    },
+    {
+     "q": "Which section sets out the functions of a caretaker government?",
+     "o": [
+      "s. 218",
+      "s. 224",
+      "s. 230",
+      "s. 232"
+     ],
+     "a": 2,
+     "ex": "Section 230. Do not confuse it with Article 224 of the Constitution, which covers how caretakers are appointed."
+    },
+    {
+     "q": "A caretaker government should NOT ordinarily:",
+     "o": [
+      "Run day-to-day affairs",
+      "Take major policy decisions",
+      "Assist the ECP",
+      "Pay salaries"
+     ],
+     "a": 1,
+     "ex": "Caretakers are temporary and unelected, so they should not take major policy decisions that bind the next elected government."
+    },
+    {
+     "q": "If the outgoing PM, the Leader of the Opposition and the parliamentary committee all fail to agree on a caretaker PM, who decides?",
+     "o": [
+      "The ECP",
+      "The President",
+      "The Chief Justice",
+      "The Senate"
+     ],
+     "a": 0,
+     "ex": "Under Article 224A the matter goes to the ECP, which makes the final choice."
+    },
+    {
+     "q": "What did s. 230(2A), added in 2023, allow caretakers to do?",
+     "o": [
+      "Delay elections",
+      "Amend the Constitution",
+      "Appoint judges",
+      "Act on existing bilateral/multilateral agreements and ongoing projects"
+     ],
+     "a": 3,
+     "ex": "Caretakers may act on existing agreements and projects under the PPP Authority Act 2017, the Inter-Governmental Commercial Transactions Act 2022 and the Privatisation Commission Ordinance 2000."
+    },
+    {
+     "q": "Local government elections must be held within how many days of the end of the local governments' term?",
+     "o": [
+      "60",
+      "120",
+      "90",
+      "180"
+     ],
+     "a": 1,
+     "ex": "120 days (s. 219)."
+    },
+    {
+     "q": "Which Article of the Constitution requires each province to set up elected local governments?",
+     "o": [
+      "51",
+      "218",
+      "140A",
+      "224"
+     ],
+     "a": 2,
+     "ex": "Article 140A. The ECP holds LG elections, but the structure comes from each province's LG law."
+    },
+    {
+     "q": "Under s. 233, who frames the codes of conduct for parties, candidates and others?",
+     "o": [
+      "The ECP, after consulting political parties",
+      "Parliament",
+      "The Interior Ministry",
+      "Each party for itself"
+     ],
+     "a": 0,
+     "ex": "The ECP, after consulting parties. It covers parties, candidates, agents, observers, media and security staff."
+    },
+    {
+     "q": "Which law transferred the power to announce the general election date from the President to the ECP?",
+     "o": [
+      "The 18th Amendment, 2010",
+      "The Elections (Second Amendment) Act, 2024",
+      "The Elections (Amendment) Act, 2017",
+      "The Elections (Amendment) Act, 2023"
+     ],
+     "a": 3,
+     "ex": "The Elections (Amendment) Act 2023 (gazetted 26 June 2023) amended s. 57(1). The same Act also capped disqualification at 5 years."
+    },
+    {
+     "q": "Electronic voting machines (EVMs) and internet voting for overseas Pakistanis were introduced in 2021. What happened in 2022?",
+     "o": [
+      "They were made compulsory nationwide",
+      "They were reversed; the ECP may run pilot projects instead",
+      "They were used in the 2024 election",
+      "They were moved into the Constitution"
+     ],
+     "a": 1,
+     "ex": "The Elections (Amendment) Act 2022 reversed the 2021 changes. The 2024 election used paper ballots."
+    },
+    {
+     "q": "When a seat in an assembly becomes vacant, the bye-election must be held within:",
+     "o": [
+      "30 days",
+      "90 days",
+      "60 days",
+      "120 days"
+     ],
+     "a": 2,
+     "ex": "60 days of the vacancy (Article 224(4))."
+    }
+   ]
+  }
+ ]
+}
