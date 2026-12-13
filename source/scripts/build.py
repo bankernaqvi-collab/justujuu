@@ -1194,12 +1194,12 @@ if HAT:
 if LAT:
     LP = lambda a: (LAT_NAME, f'Past LAT Questions 2026: {a}')
     EXAMS.append(
-     {'slug': 'hec-lat', 'short': 'HEC LAT (Law Admission Test)', 'org': 'HEC (ETC)', 'title': 'HEC Law Admission Test (LAT): Mock Test', 'badge': 'Next dates awaited', 'closing': '', 'site': 'etc.hec.gov.pk',
+     {'slug': 'hec-lat', 'short': 'HEC LAT (Law Admission Test)', 'org': 'HEC (ETC)', 'title': 'HEC Law Admission Test (LAT): Mock Test', 'badge': 'Applications open', 'closing': '28 December 2026', 'site': 'etc.hec.gov.pk',
       'intro': 'The Law Admission Test (LAT) of HEC\'s Education Testing Council is required for admission to the LLB degree programme. Part I has 75 MCQs in 100 minutes: English 20, General Knowledge 20, Pakistan Studies 10, Islamiat 10, Urdu 10 and Mathematics 5. Part II (40 minutes) has an essay (15 marks) and a personal statement (10 marks). This mock follows Part I exactly, with questions recalled from the 2026 sittings mixed in.',
       'facts': [('Eligibility', '12 years of education (intermediate or equivalent) in any discipline'), ('Part I', '75 MCQs in 100 minutes'),
                 ('Part II', 'Essay, one of three topics, in English or Urdu (15 marks), and a personal statement in English or Urdu (10 marks), in 40 minutes'),
                 ('Pass mark', '50 out of 100'), ('Held', 'Several times a year by ETC, HEC; the 2026 sittings were in January, April, June, September and November'),
-                ('Next test', 'The 2027 dates are awaited; check etc.hec.gov.pk')],
+                ('Next test', 'Sunday 31 January 2027 (tentative); apply online on etc.hec.gov.pk by Monday 28 December 2026, 24:00')],
       'source': 'HEC Content Weightages for the Law Admission Test (LAT); questions recalled from the 2026 sittings.',
       'extra': '<p class="note">Study by part, see the recalled 2026 questions and prepare for the essay and personal statement on the <a href="../lat.html">LAT preparation page</a>.</p>',
       'full': 75, 'mins': 100,
@@ -1427,7 +1427,7 @@ UPCOMING = [
   'phases': [('2026-12-13', 'Test on Sunday 13 December 2026 (registration closed; roll number slips from 4 December)'), ('2026-12-31', 'Result expected on 31 December 2026'), ('2027-03-31', 'Next HAT: 2027 dates to be announced by ETC (HAT is held about every quarter)')],
   'links': [('hat.html', 'HAT preparation'), ('exams/hec-hat-1.html', 'HAT-I mock'), ('exams/hec-hat-3.html', 'HAT-III mock')]},
  {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
-  'phases': [('2026-12-24', 'Result of the 15 November LAT expected on 24 December 2026'), ('2027-03-31', 'Next LAT: 2027 dates to be announced by ETC on etc.hec.gov.pk')],
+  'phases': [('2026-12-28', 'Last date to apply: Monday 28 December 2026 (24:00), online on etc.hec.gov.pk · result of the 15 November LAT due 24 December'), ('2027-01-31', 'LAT on Sunday 31 January 2027 (tentative); roll number slips on etc.hec.gov.pk'), ('2027-04-30', 'Next LAT: dates in ETC’s Test Calendar 2027 on etc.hec.gov.pk')],
   'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
  {'org': 'BPSC', 'title': 'BPSC Advertisement 10/2026: 102 posts', 'sub': 'Head Nurse, Special Education Teacher, Speech Therapist, Pharmacist, Social Welfare Officer and more · preparation coming soon', 'new': True,
   'phases': [('2027-01-12', 'Last date to apply: Tuesday 12 January 2027 (online on bpsc.gob.pk)'), ('2027-06-30', 'BPSC tests: roll number slips on bpsc.gob.pk; preparation on Justujuu coming soon')],
@@ -2266,7 +2266,7 @@ if LAT:
 <section class="band"><div class="wrap"><div class="facts">
 <div class="fact"><span>Eligibility</span><b>12 years of education, any discipline</b></div><div class="fact"><span>Part I</span><b>75 MCQs, 100 minutes</b></div>
 <div class="fact"><span>Part II</span><b>Essay 15 + personal statement 10, 40 minutes</b></div><div class="fact"><span>Pass mark</span><b>50 out of 100</b></div>
-<div class="fact"><span>Last test</span><b>15 November 2026; result expected 24 December</b></div><div class="fact"><span>Next test</span><b>2027 dates awaited</b></div></div>
+<div class="fact"><span>Last test</span><b>15 November 2026; result expected 24 December</b></div><div class="fact"><span>Next test</span><b>Sunday 31 January 2027 (tentative)</b></div><div class="fact"><span>Apply by</span><b>Monday 28 December 2026, online on etc.hec.gov.pk</b></div></div>
 <p class="note">Test pattern from HEC's Content Weightages for the LAT. ETC holds the LAT several times a year; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for registration and dates.</p></div></section>
 <section class="band soft"><div class="wrap"><h2>Part I: 75 MCQs, part by part</h2>
 <table class="stack"><thead><tr><th>Part</th><th class="num">MCQs</th><th>Practise</th></tr></thead><tbody>{prow}</tbody></table>
@@ -3673,7 +3673,7 @@ def phase_text(ph, cls='xs'):
 DOOR_PH = {
  'pms': [('2027-01-10', 'GK paper (Phase I): Sunday 10 January 2027 (tentative)'), ('2027-12-31', 'Phase II papers: dates to be announced by PPSC')],
  'css': [('2027-01-27', 'CSS 2027 written exam from 27 January (tentative)'), ('2027-02-20', 'CSS 2027 written exam in progress'), ('2027-12-31', "CSS 2028: watch for FPSC's notice")],
- 'hec': [('2026-12-20', 'LAW-GAT test: Sunday 20 December 2026'), ('2026-12-31', 'LAW-GAT and HAT results: 31 December 2026'), ('2027-06-30', 'Next tests: 2027 dates to be announced by HEC')],
+ 'hec': [('2026-12-20', 'LAW-GAT test: Sunday 20 December 2026'), ('2026-12-31', 'LAW-GAT and HAT results: 31 December 2026'), ('2027-01-31', 'LAT: apply by 28 December; test Sunday 31 January 2027 (tentative)'), ('2027-06-30', 'Next tests: dates in ETC’s Test Calendar 2027')],
 }
 _JOBCLOSE = [u['phases'][0][0] for u in UPC['jobs'] if u['phases'][0][1].startswith('Last date')]
 _JOBN = sum(1 for u in UPC['jobs'] if _applying(u))
