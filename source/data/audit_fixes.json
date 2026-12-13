@@ -23,8 +23,8 @@
     "Benny Gantz"
    ],
    "a": 0,
-   "ex": "No bloc won a majority (Netanyahu's bloc 53 seats, the opposition bloc 48, Arab parties 19). In November 2026 Herzog asked Eisenkot of the Yashar party to form a government; Netanyahu stayed on as caretaker prime minister.",
-   "ref": "Israel Central Elections Committee results via JNS and Arab News (Oct 2026); Associated Press, 7 November 2026"
+   "ex": "No bloc won a majority (Netanyahu's bloc 53 seats, the opposition bloc 48, Arab parties 19). In November 2026 Herzog asked Eisenkot of the Yashar party to form a government, and on 10 December 2026 the Knesset approved his minority government 58–50, so he replaced Netanyahu as prime minister.",
+   "ref": "Israel Central Elections Committee results via JNS and Arab News (Oct 2026); Associated Press, 7 November 2026; Al Jazeera, 10 December 2026 (checked 13 December 2026)"
   },
   {
    "match": "The President of the 80th UN General Assembly (2025–26) is:",
@@ -1129,6 +1129,160 @@
    "a": 2,
    "ex": "Gross revenue of about Rs20.6 trillion (tax Rs15,264 billion plus non-tax Rs5,336 billion) less Rs8,848 billion for the provinces leaves about Rs11.75 trillion.",
    "ref": "Budget speech and budget documents, 12 June 2026, as reported by Dawn and Business Recorder (checked 8 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Who was sworn in as Israel's prime minister on 10 December 2026, ending Benjamin Netanyahu's tenure?",
+   "o": [
+    "Yair Lapid",
+    "Gadi Eisenkot",
+    "Naftali Bennett",
+    "Benny Gantz"
+   ],
+   "a": 1,
+   "ex": "Eisenkot, a former chief of the Israeli army, won a Knesset confidence vote after the election of 27 October 2026 left neither bloc with 61 seats. Netanyahu had led Israel for about 19 years in all, longer than any other prime minister.",
+   "ref": "Al Jazeera, 10 December 2026; Times of Israel, 10 December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "By what vote did the Knesset approve Gadi Eisenkot's minority government on 10 December 2026?",
+   "o": [
+    "61–59",
+    "64–56",
+    "58–50",
+    "60–55"
+   ],
+   "a": 2,
+   "ex": "58 members voted for and 50 against; 11 members of the Arab-led Joint List abstained, which let the government take office without an absolute majority of the 120-seat Knesset.",
+   "ref": "Al Jazeera, 10 December 2026; Times of Oman, 11 December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "On 11 December 2026 the IMF Executive Board completed the fourth review of Pakistan's Extended Fund Facility and the third review of its Resilience and Sustainability Facility. About how much did this release?",
+   "o": [
+    "$1.2 billion",
+    "$3 billion",
+    "$700 million",
+    "$2.5 billion"
+   ],
+   "a": 0,
+   "ex": "About $1 billion came from the EFF and about $210 million from the RSF. The Board also concluded the 2026 Article IV consultation, and urged Pakistan to widen its tax base and tackle energy-sector circular debt.",
+   "ref": "Dawn, 12 December 2026; Business Recorder (Board date 11 December) (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "After the IMF reviews of December 2026, total disbursements to Pakistan under the EFF and RSF reached about:",
+   "o": [
+    "$3.3 billion",
+    "$5.7 billion",
+    "$8.4 billion",
+    "$9.1 billion"
+   ],
+   "a": 1,
+   "ex": "The $7 billion, 37-month EFF was approved in September 2024 and the $1.4 billion RSF alongside it; both run until about September 2027. The December 2026 payment of about $1.2 billion took the total to about $5.7 billion.",
+   "ref": "Dawn, 12 December 2026; The Thursday Times, 12 December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Who was named TIME magazine's Person of the Year for 2026?",
+   "o": [
+    "Sam Altman",
+    "Jensen Huang",
+    "Dario Amodei",
+    "Demis Hassabis"
+   ],
+   "a": 2,
+   "ex": "Dario Amodei is the chief executive and a co-founder of the AI company Anthropic. For 2025, TIME had chosen a group, 'The Architects of AI'.",
+   "ref": "TIME announcement, reported by ABC7 and The Next Web, 10 December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "In December 2026 Pakistan struck a militant site in which Afghan province, saying it was linked to the attack on the Reko Diq mine?",
+   "o": [
+    "Kandahar",
+    "Paktika",
+    "Khost",
+    "Nimroz"
+   ],
+   "a": 3,
+   "ex": "Pakistan said the overnight strike of 8 December killed more than three dozen militants, including Sudais Baloch, whom it linked to the attack of 4–5 December on the mine; Afghan officials said three of their border personnel were killed. Nimroz borders Pakistan's Balochistan and Iran.",
+   "ref": "Arab News and AFP, 8 December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "The attack of 4–5 December 2026 on a workers' camp at the Reko Diq copper-gold project in Chagai, Balochistan, was claimed by the:",
+   "o": [
+    "Balochistan Liberation Front",
+    "Tehrik-e-Taliban Pakistan",
+    "Islamic State Khorasan",
+    "Lashkar-e-Jhangvi"
+   ],
+   "a": 0,
+   "ex": "The BLF claimed it: a car bomb and a hostage-taking, ended the next day by an army special operation that killed all seven attackers. Five Pakistanis, two South Africans and an Australian were among the dead, and Barrick, the Canadian company that runs the project, suspended work.",
+   "ref": "Al Jazeera, 7 December 2026; FDD's Long War Journal, December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "At their first bilateral political dialogue in December 2026, Pakistan and the United Kingdom agreed to:",
+   "o": [
+    "Sign a free trade agreement in 2027",
+    "Hold the dialogue every year, alternating between Islamabad and London",
+    "Restart direct PIA flights to London",
+    "Set up a joint naval task force"
+   ],
+   "a": 1,
+   "ex": "The joint statement said the next round will be held in London in 2027, the 80th year of Pakistan–UK relations; the two sides also agreed to strengthen counter-terrorism cooperation, and the UK condemned the Reko Diq attack.",
+   "ref": "Joint statement, GOV.UK, 11 December 2026; Geo News, 11 December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Iran said in December 2026 that, from 1 January 2027, a ship that calls at an Israeli port will be barred from the Strait of Hormuz for up to:",
+   "o": [
+    "6 months",
+    "12 months",
+    "24 months",
+    "36 months"
+   ],
+   "a": 2,
+   "ex": "Iran's Gulf Strait Authority announced the rule; it covers ships linked to Israel by origin, destination, ownership or charter. The strait has been largely closed since the US–Israeli attack on Iran of 28 February 2026, and the US keeps a naval blockade of Iranian ports.",
+   "ref": "Al Jazeera, 11 December 2026; The Defense Post, 11 December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Which country announced in December 2026 that it would set up its first dedicated foreign intelligence service?",
+   "o": [
+    "Australia",
+    "Germany",
+    "France",
+    "Canada"
+   ],
+   "a": 3,
+   "ex": "Prime Minister Mark Carney announced it with a new foreign policy that stresses strategic autonomy and trade beyond the United States. Australia (ASIS), Germany (BND) and France (DGSE) already have such services.",
+   "ref": "Democracy Now! headlines and 10 Things weekly roundup, 11 December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Pakistan–US political consultations held in Islamabad on 10 December 2026 were led on the US side by Under Secretary of State for Political Affairs:",
+   "o": [
+    "Allison Hooker",
+    "Christopher Landau",
+    "Kurt Campbell",
+    "Victoria Nuland"
+   ],
+   "a": 0,
+   "ex": "Pakistan's side was led by Foreign Secretary Asim Iftikhar Ahmad. The talks covered trade, investment, critical minerals and energy, and Pakistan's mediation between the US and Iran.",
+   "ref": "Arab News, 11 December 2026 (checked 13 December 2026)"
   }
  ]
 }
