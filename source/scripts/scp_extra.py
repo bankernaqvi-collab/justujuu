@@ -7,12 +7,13 @@ Write each question with the correct option FIRST; options are shuffled with a f
 """
 import random, hashlib
 
-def Q(q, right, w1, w2, w3, ref=''):
+def Q(q, right, w1, w2, w3, ref='', ex=''):
     o = [right, w1, w2, w3]
     r = random.Random(int(hashlib.md5(q.encode()).hexdigest()[:8], 16))
     idx = [0, 1, 2, 3]; r.shuffle(idx)
     d = {'q': q, 'o': [o[i] for i in idx], 'a': idx.index(0)}
     if ref: d['ref'] = ref
+    if ex: d['ex'] = ex
     return d
 
 SI = 'Secretariat Instructions, Edition 2021'
@@ -440,3 +441,5 @@ TOPICS = [
 ]
 for t in TOPICS:
     for q in t['qs']: assert len(set(q['o'])) == 4, q
+import scp_extra2   # topics named in ETC's approved content weightages, 14 Dec 2026
+TOPICS += scp_extra2.TOPICS2

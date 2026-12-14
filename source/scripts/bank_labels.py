@@ -207,7 +207,9 @@ RULES = [
  ('Supreme Court Jobs', r'Criminal Law|Penal Code', ['law-ppc']),
  ('Supreme Court Jobs', r'^English Jurisprudence', ['law-jurisprudence']),
  ('Supreme Court Jobs', r'^Constitution', ['constitution']),
- ('Supreme Court Jobs', r'Contract|Limitation|Arbitration|Court Fees|Applied Legal', ['law-other']),
+ ('Supreme Court Jobs', r'Contract|Limitation|Arbitration|Court Fees|Applied Legal|Specific Relief|Supreme Court Rules', ['law-other']),
+ ('Supreme Court Jobs', r'^Management, Ethics', ['protocol', 'ethics']),
+ ('Supreme Court Jobs', r'^Record Keeping', ['office-procedure', 'caretaker']),
  ('Supreme Court Jobs', r'Civil Procedure', ['law-cpc']),
  ('Supreme Court Jobs', r'Criminal Procedure', ['law-crpc']),
  ('Supreme Court Jobs', r'Qanun', ['law-evidence']),
@@ -274,14 +276,6 @@ AREA_LABELS = {
  'psca-police-communication-officer-2026': {'English: grammar': ['english-grammar'], 'English: vocabulary': ['english-vocabulary'], 'English: usage': ['reading-comprehension', 'analogies'],
                                             'IT: hardware': ['computer-basics'], 'IT: networks': ['networking'], 'IT: security': ['information-security', 'latest-it'],
                                             'Computer knowledge: MS Word': ['ms-office'], 'Computer knowledge: MS Office': ['ms-office'], 'General knowledge: current': ['current-affairs'], 'General knowledge: Pakistan': ['pakistan-affairs']},
- 'supreme-court-judicial-assistant-2026': {'English: voice': ['english-grammar'], 'English: synonyms': ['english-vocabulary'], 'English: grammar': ['english-grammar'], 'Analytical': ['logical-reasoning'],
-                                           'MS Office': ['ms-office'], 'Law: principles of criminal': ['law-ppc'], 'Law: English jurisprudence': ['law-jurisprudence'], 'Law: Pakistan Penal': ['law-ppc'],
-                                           'Law: Constitution': ['constitution'], 'Law: Civil Procedure': ['law-cpc'], 'Law: Criminal Procedure': ['law-crpc'], 'Law: Qanun': ['law-evidence']},
- 'supreme-court-ldc-2026': {'English: voice': ['english-grammar'], 'English: synonyms': ['english-vocabulary'], 'English: grammar': ['english-grammar'], 'MS Office': ['ms-office'],
-                            'Computer basics': ['computer-basics'], 'Analytical': ['logical-reasoning'], 'Office procedure': ['office-procedure']},
- 'supreme-court-protocol-2026': {'English: voice': ['english-grammar'], 'English: synonyms': ['english-vocabulary'], 'English: grammar': ['english-grammar'], 'MS Office': ['ms-office'],
-                                 'Analytical': ['logical-reasoning'], 'Current affairs': ['current-affairs'], 'General knowledge': ['general-knowledge'], 'Protocol': ['protocol'], 'Security': ['security-administration']},
- 'supreme-court-caretaker-2026': {'IQ and analytical': ['logical-reasoning', 'arithmetic'], 'Caretaker': ['caretaker'], 'Security of the building': ['security-administration']},
 }
 
 # How the labels are grouped on the "Practise by skill" page (skills.html). Every label must appear once.

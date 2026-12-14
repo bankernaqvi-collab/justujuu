@@ -395,8 +395,8 @@ SCP_NAME = 'Supreme Court Jobs'
 SCP_NOTICE = {
     'ja': 'Original practice MCQs for the Supreme Court Judicial Assistant test 2026, not past-paper questions. Constitutional questions follow the 26th and 27th Amendments; check the latest bare acts before the test.',
     'ldc': 'Practice MCQs written by Justujuu for the Supreme Court 2026 test, based on the Federal Government\'s Secretariat Instructions (Edition 2021). They are not past-paper questions.',
-    'protocol': 'Practice MCQs written by Justujuu for the Supreme Court 2026 Protocol and Junior Protocol Assistant test, from standard protocol, office and security practice. They are not past-paper questions.',
-    'caretaker': 'Practice MCQs written by Justujuu for the Supreme Court 2026 Caretaker test, from standard building, store and safety practice. They are not past-paper questions.'}
+    'protocol': 'Practice MCQs written by Justujuu for the Supreme Court 2026 Protocol and Junior Protocol Assistant test, from standard protocol, management, office and security practice. They are not past-paper questions.',
+    'caretaker': 'Practice MCQs written by Justujuu for the Supreme Court 2026 Caretaker test, from standard record keeping, store, building and safety practice. They are not past-paper questions.'}
 if SCP:
     st = [{'name': t['name'], 'qs': t['qs'], 'post': t['post'], 'notice': SCP_NOTICE[t['post']]} for t in SCP['topics']]
     data.append({'name': SCP_NAME, 'scp': True, 'topics': st,
@@ -1121,63 +1121,98 @@ if GAT:
       'areas': [(t, GW[i], [(GAT_NAME, t)]) for i, t in enumerate(gtopics)],
       'note': 'The questions in this mock are practice questions written on the HEC syllabus, not official HEC questions. The 100-minute limit is for practice; check the time allowed on your roll number slip.'})
 
-# Supreme Court of Pakistan jobs through ETC (HEC), last date 10 December 2026. No syllabus in the advertisement:
-# the tentative pattern below follows the Supreme Court's own syllabus for these posts in its previous recruitment.
+# Supreme Court of Pakistan jobs through ETC (HEC), last date 10 December 2026. ETC-HEC published the approved content
+# weightages on 14 Dec 2026 (owner's screenshot; the same PDF is on hec.gov.pk): the mocks follow them. ETC gives marks per subject
+# only; we take one MCQ per mark and one minute per MCQ.
+SCP_PDF = 'https://www.hec.gov.pk/english/services/students/etc/PublishingImages/Supreme%20Court%20of%20Pakistan-2026%20Approved%20Content%20Weightages.pdf'
 SCP_FACTS = [('Recruiting body', 'Supreme Court of Pakistan, through the Education Testing Council (ETC), HEC'),
              ('Posts', '32: Judicial Assistant (BPS-16) 5, Protocol Assistant (BPS-14) 2, Junior Protocol Assistant (BPS-11) 3, Caretaker (BPS-11) 2, Lower Division Clerk (BPS-11) 20'),
              ('How to apply', 'Online only at etc.hec.gov.pk; test fee Rs 1,000 through 1Link/1Bill'), ('Selection', 'Shortlisted candidates are called for the written test and interview'),
              ('Last date to apply', '10 December 2026 (4 pm deadline on the portal)')]
-SCP_SRC = 'Supreme Court of Pakistan advertisement "Situations Vacant" (through ETC-HEC), last date 10 December 2026. Tentative syllabus based on the Supreme Court\'s published syllabus for the same posts in its previous recruitment.'
-SCP_TABLE = """<h3>Posts and eligibility</h3><div class="scroll"><table><thead><tr><th>Post</th><th class="num">Posts</th><th>Age limit</th><th>Qualification</th><th>Domicile / posting</th></tr></thead><tbody>
+SCP_SRC = 'Supreme Court of Pakistan advertisement "Situations Vacant" (through ETC-HEC), last date 10 December 2026, and ETC-HEC\'s "Approved Content Weightages for the Various Positions for Supreme Court of Pakistan" (2026).'
+SCP_TABLE = f"""<h3>Posts and eligibility</h3><div class="scroll"><table><thead><tr><th>Post</th><th class="num">Posts</th><th>Age limit</th><th>Qualification</th><th>Domicile / posting</th></tr></thead><tbody>
 <tr><td>Judicial Assistant (BPS-16), regular</td><td>5</td><td>33</td><td>Law graduate; proficiency in MS Office</td><td>Punjab/Islamabad 1 (women), Punjab/Islamabad 1 (minorities), Sindh Urban 1, Sindh Rural 1, AJK 1</td></tr>
 <tr><td>Protocol Assistant (BPS-14), contract</td><td>2</td><td>30</td><td>Bachelor's degree; fluent communication; MS Office; aptitude or relevant experience</td><td>Open merit; posting at Lahore and Karachi</td></tr>
 <tr><td>Junior Protocol Assistant (BPS-11), contract</td><td>3</td><td>30</td><td>Intermediate; fluent communication; MS Office; aptitude or relevant experience</td><td>Open merit; posting at Islamabad, Lahore and Karachi</td></tr>
 <tr><td>Caretaker (BPS-11), contract</td><td>2</td><td>30</td><td>Matriculation; 3 years' relevant experience</td><td>Open merit; posting at Lahore and Karachi</td></tr>
 <tr><td>Lower Division Clerk (BPS-11), regular</td><td>20</td><td>30</td><td>Matriculation; one-year IT diploma or MS Office; typing 40 wpm (Urdu word processing preferred)</td><td>Punjab/Islamabad 12 (merit 7, women 2, minorities 2, disabled 1), Sindh Urban 2, Sindh Rural 4, KP 1 (women), Gilgit-Baltistan 1</td></tr></tbody></table></div>
-<h3 id="tentative">Tentative syllabus (not yet announced)</h3><p class="notice">The advertisement does not give a syllabus. The pattern below follows the syllabus the Supreme Court published for the same posts in its previous recruitment (100 marks each). ETC may change it: check etc.hec.gov.pk and your roll number slip.</p>
-<div class="scroll"><table><thead><tr><th>Post</th><th>Tentative test (100 marks)</th></tr></thead><tbody>
-<tr><td>Judicial Assistant</td><td>Computer skill test (MS Office) 15; descriptive 20 (law questions 10, essay 10); MCQs 65: English 16 (comprehension, voice, tenses, synonyms and antonyms), analytical reasoning 10, MS Office 9, law 30 (principles of criminal law, English jurisprudence, PPC, Constitution of 1973, Contract Act, CPC, CrPC, Qanun-e-Shahadat, Limitation Act, Arbitration Act, Court Fees Act)</td></tr>
-<tr><td>Protocol Assistant and Junior Protocol Assistant</td><td>Essay 20 and letter 10; MCQs 70: English 20, MS Office 10, analytical reasoning 8, current affairs 8, general knowledge 8, business communication 6, security matters and dealing with district administration and police 10</td></tr>
-<tr><td>Lower Division Clerk</td><td>Typing test 40 wpm; essay 20 and letter 10; MCQs 70: English 20, MS Office 30, analytical reasoning 10, office procedure (filing, correspondence and noting) 10</td></tr>
-<tr><td>Caretaker</td><td>Basic knowledge of duties 30, job-related MCQs 30, IQ 20, essay 20</td></tr></tbody></table></div>
-<p class="note">Study notes and practice MCQs for every post, including the Contract, Limitation, Arbitration and Court Fees Acts, office procedure, protocol, security and caretaking: <a href="../supreme-court.html">Supreme Court jobs preparation</a>. For essays and letters, use the <a href="../english.html">CSS English</a> writing lessons.</p>"""
+<h3 id="syllabus">Approved test pattern (ETC-HEC)</h3><p>ETC has published the approved content weightages for every post. Marks are given by subject; the number of questions and the time are not stated.</p>
+<div class="scroll"><table><thead><tr><th>Post</th><th>Part I: MCQs</th><th>Part II: written</th><th>Part III: skill test</th><th class="num">Total</th></tr></thead><tbody>
+<tr><td>Judicial Assistant (BPS-16)</td><td>70: English (grammar, vocabulary) 10, analytical reasoning 10, general knowledge, Islamic Studies and Pakistan Studies 10, IT (MS Word, Excel, PowerPoint) 10, law 30 (Constitution of 1973, Civil Procedure Code 1908, Pakistan Penal Code 1860, Criminal Procedure Code 1898, Qanun-e-Shahadat Order 1984, Specific Relief Act 1877, Contract Act 1872, Supreme Court Rules 2025, Limitation Act 1908)</td><td>30: long questions on these laws 20, English essay (one of three) 10</td><td>MS Office, hands-on 20</td><td>120</td></tr>
+<tr><td>Protocol Assistant (BS-14)</td><td>70: English 10, quantitative reasoning 10, IT 10, field subjects 30 (fundamentals of management, core pillars of protocol administration, professional ethics, negotiation skills, business communication, conflict management and public relations), general knowledge, current affairs, Islamic Studies and Pakistan Studies 10</td><td>30: two letters 20, precis 10</td><td>None</td><td>100</td></tr>
+<tr><td>Junior Protocol Assistant (BS-11)</td><td>80: English 10, IQ 10, IT 10, the same field subjects 30, general knowledge, current affairs, Islamic Studies and Pakistan Studies 20</td><td>20: letter 10, precis 10</td><td>None</td><td>100</td></tr>
+<tr><td>Caretaker (BS-11)</td><td>80: English 10, quantitative reasoning 10, IT 10, field subjects 40 (record keeping and office filing, inventory management, fundamentals of management, professional ethics), general knowledge, current affairs, Islamic Studies and Pakistan Studies 10</td><td>20: report 10, letter 10</td><td>None</td><td>100</td></tr>
+<tr><td>Lower Division Clerk (BS-11)</td><td>70: English (grammar, vocabulary, comprehension) 20, quantitative reasoning 10, IT 20, Islamic Studies 10, general knowledge, current affairs and Pakistan Studies 10</td><td>30: essay 10, letter 10, precis 10</td><td>Typing, at least 40 words a minute, 20</td><td>120</td></tr></tbody></table></div>
+<p class="note">The skill tests (MS Office for Judicial Assistants, typing for Lower Division Clerks) are held separately at a later stage. <a href="{SCP_PDF}" target="_blank" rel="noopener">ETC's approved content weightages (PDF)</a>. Study notes and practice MCQs for every subject: <a href="../supreme-court.html">Supreme Court jobs preparation</a>. For essays, letters and precis, use the <a href="../english.html">CSS English</a> writing lessons; for typing, the <a href="../typing-test.html">typing speed test</a>.</p>"""
 CA_T = ['Economic Issues', 'Political Issues', 'Social Issues', 'Global Issues']
 S = lambda n: (SCP_NAME, n)
-SC_ENG = lambda a, b, c: [('English: voice, tenses and comprehension', a, [S('English for the Judicial Assistant Test')]), ('English: synonyms and antonyms', b, [('English', 'Vocabulary: Synonyms and Antonyms')]),
-                          ('English: grammar and sentence correction', c, [('English', 'English Grammar'), ('English', 'Sentence Structure and Correction')])]
-SC_GK = [('General', 'General Knowledge'), ('Everyday Science', 'Everyday Science'), ('Pakistan Studies', 'Pakistan Studies')]
-SC_BASE = {'org': 'Supreme Court', 'badge': 'Applications open', 'closing': '10 December 2026', 'facts': SCP_FACTS, 'source': SCP_SRC, 'extra': SCP_TABLE, 'site': 'etc.hec.gov.pk'}
+def SC_ENG(g, v, c, r=0):   # English: grammar, vocabulary, sentence correction, comprehension
+    out = [('English: grammar', g, [S('English for the Judicial Assistant Test'), ('English', 'English Grammar')], ['english-grammar']),
+           ('English: vocabulary', v, [('English', 'Vocabulary: Synonyms and Antonyms')], ['english-vocabulary']),
+           ('English: sentence correction', c, [('English', 'Sentence Structure and Correction')], ['english-grammar'])]
+    if r: out.append(('English: comprehension', r, [('English Precis and Composition', 'Reading Comprehension')], ['reading-comprehension']))
+    return out
+SC_GK = [('General', 'General Knowledge'), ('Everyday Science', 'Everyday Science')]
+SC_IS = [('Islamic Studies', 'Quran, Hadith, Seerah, Khulafa-e-Rashideen, Pillars, Beliefs and History'), ('Islamic Studies', 'Mixed Islamic Studies')]
+SC_PS = [('Pakistan Studies', 'Pakistan Studies'), ('Pakistan Studies', 'Quaid-e-Azam Muhammad Ali Jinnah')]
+SC_CA = [('Current Affairs', t) for t in CA_T]
+def SC_GEN(gk, ca, isl, ps):
+    return [x for x in [('General knowledge', gk, SC_GK, ['general-knowledge']), ('Current affairs', ca, SC_CA, ['current-affairs']),
+                        ('Islamic Studies', isl, SC_IS, ['islamic-studies']), ('Pakistan Studies', ps, SC_PS, ['pakistan-affairs'])] if x[1]]
+SC_QUANT = lambda n: ('Quantitative reasoning', n, [('Basic Mathematics', 'Percentages'), ('Basic Mathematics', 'Profit, Loss, Discount and Interest'), ('Basic Mathematics', 'Averages and Age Problems'),
+                      ('Basic Mathematics', 'Time and Work'), ('Basic Mathematics', 'Ratio')], ['arithmetic'])
+SC_LOGIC = lambda name, n: (name, n, [S('Analytical Reasoning'), ('Logical and Analytical Reasoning', 'Number series'), ('Logical and Analytical Reasoning', 'Coding and decoding'),
+                            ('Logical and Analytical Reasoning', 'Classification and odd-one-out')], ['logical-reasoning'])
+SC_IT = lambda n: ('IT: MS Word, Excel and PowerPoint', n, [S('MS Office, Internet and Email'), ('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint')], ['ms-office'])
+SC_FIELD = lambda p, m, sec: [('Protocol and business communication', p, [S('Protocol and Business Communication')], ['protocol']),
+                              ('Management, ethics, negotiation, conflict and public relations', m, [S('Management, Ethics, Negotiation and Public Relations')], ['protocol']),
+                              ('Protocol security arrangements', sec, [S('Security, District Administration and Police')], ['security-administration'])]
+SC_BASE = {'org': 'Supreme Court', 'badge': 'Applications open', 'closing': '10 December 2026', 'source': SCP_SRC, 'extra': SCP_TABLE, 'site': 'etc.hec.gov.pk'}
+SC_NOTE = 'ETC gives the marks for each subject but not the number of questions or the time; this mock takes one MCQ per mark and one minute per MCQ. '
 if SCP:
     EXAMS.append(dict(SC_BASE, slug='supreme-court-judicial-assistant-2026', short='SC Judicial Assistant',
-      title='Supreme Court of Pakistan Jobs 2026: Judicial Assistant (BPS-16)', full=65, mins=65,
-      intro='The Supreme Court of Pakistan is recruiting 32 staff through ETC (HEC), including 5 Judicial Assistants for law graduates. The advertisement gives no syllabus, so this page sets out a tentative syllabus based on the Court\'s previous recruitment. The mock test covers its full MCQ part: English 16, analytical reasoning 10, MS Office 9 and law 30, spread across all eleven law subjects.',
-      areas=SC_ENG(8, 4, 4) + [('Analytical reasoning', 10, [S('Analytical Reasoning')]), ('MS Office, internet and email', 9, [S('MS Office, Internet and Email')]),
-             ('Law: principles of criminal law', 2, [S('Principles of Criminal Law'), S('Applied Legal Questions and Descriptive Answers')]), ('Law: English jurisprudence', 3, [S('English Jurisprudence')]),
-             ('Law: Pakistan Penal Code', 3, [S('Pakistan Penal Code, 1860')]), ('Law: Constitution of Pakistan, 1973', 3, [S('Constitution of Pakistan, 1973 (after the 26th and 27th Amendments)')]),
-             ('Law: Contract Act, 1872', 3, [S('Contract Act, 1872')]), ('Law: Civil Procedure Code', 3, [S('Code of Civil Procedure, 1908')]), ('Law: Criminal Procedure Code', 3, [S('Code of Criminal Procedure, 1898')]),
-             ('Law: Qanun-e-Shahadat Order, 1984', 3, [S('Qanun-e-Shahadat Order, 1984')]), ('Law: Limitation Act, 1908', 3, [S('Limitation Act, 1908')]),
-             ('Law: Arbitration Act, 1940', 2, [S('Arbitration Act, 1940')]), ('Law: Court Fees Act, 1870', 2, [S('Court Fees Act, 1870')])],
-      note='Tentative: the mock follows the 65 MCQ marks of the previous syllabus. The computer skill test (15) and the descriptive paper (law questions and essay, 20) are separate: answer outlines and essay topics are in the Applied Legal Questions notes.'))
+      title='Supreme Court of Pakistan Jobs 2026: Judicial Assistant (BPS-16)', full=70, mins=70,
+      facts=SCP_FACTS + [('Approved test', 'MCQs 70 + written 30 + MS Office skill test 20 = 120 marks')],
+      intro='The Supreme Court of Pakistan is recruiting 32 staff through ETC (HEC), including 5 Judicial Assistants for law graduates. ETC has published the approved test: 70 marks of MCQs (law 30, English 10, analytical reasoning 10, general knowledge with Islamic and Pakistan Studies 10, IT 10), a written part of 30 and an MS Office skill test of 20. This mock covers the whole MCQ part, law spread over the nine laws ETC names.',
+      areas=SC_ENG(4, 3, 3) + [SC_LOGIC('Analytical reasoning', 10)] + SC_GEN(4, 0, 3, 3) + [SC_IT(10),
+             ('Law: Constitution of Pakistan, 1973', 4, [S('Constitution of Pakistan, 1973 (after the 26th and 27th Amendments)')], ['constitution']),
+             ('Law: Civil Procedure Code, 1908', 4, [S('Code of Civil Procedure, 1908')], ['law-cpc']),
+             ('Law: Pakistan Penal Code, 1860', 4, [S('Pakistan Penal Code, 1860'), S('Principles of Criminal Law')], ['law-ppc']),
+             ('Law: Criminal Procedure Code, 1898', 4, [S('Code of Criminal Procedure, 1898')], ['law-crpc']),
+             ('Law: Qanun-e-Shahadat Order, 1984', 4, [S('Qanun-e-Shahadat Order, 1984')], ['law-evidence']),
+             ('Law: Specific Relief Act, 1877', 3, [S('Specific Relief Act, 1877')], []),
+             ('Law: Contract Act, 1872', 3, [S('Contract Act, 1872')], []),
+             ('Law: Supreme Court Rules, 2025', 2, [S('Supreme Court Rules, 2025')], []),
+             ('Law: Limitation Act, 1908', 2, [S('Limitation Act, 1908')], [])],
+      note=SC_NOTE + 'The written part (law questions 20, essay 10) and the MS Office skill test (20) are separate: answer outlines and essay topics are in the Applied Legal Questions notes.'))
     EXAMS.append(dict(SC_BASE, slug='supreme-court-ldc-2026', short='SC Lower Division Clerk',
       title='Supreme Court of Pakistan Jobs 2026: Lower Division Clerk (BPS-11)', full=70, mins=70,
-      intro='The Supreme Court of Pakistan is recruiting 20 Lower Division Clerks through ETC (HEC). No syllabus has been announced; this mock follows the MCQ part of the Court\'s previous LDC syllabus: English 20, MS Office 30, analytical reasoning 10, and office procedure (filing, correspondence and noting) 10.',
-      areas=SC_ENG(6, 7, 7) + [('MS Office, internet and email', 15, [S('MS Office, Internet and Email')]),
-             ('Computer basics and MS Office', 15, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Basic Computer Studies'), ('Computer Science and Information Technology', 'Communication Technology: Networking, Email and Social Media')]),
-             ('Analytical reasoning', 10, [S('Analytical Reasoning')]), ('Office procedure: filing, noting and correspondence', 10, [S('Office Procedure: Filing, Noting and Correspondence')])],
-      note='Tentative. The typing test (40 words a minute; Urdu word processing preferred), essay (20) and letter (10) are separate: practise on the typing speed test page daily, and use the letter format in the Office Procedure notes.'))
+      facts=SCP_FACTS + [('Approved test', 'MCQs 70 + written 30 + typing test 20 (at least 40 wpm) = 120 marks')],
+      intro='The Supreme Court of Pakistan is recruiting 20 Lower Division Clerks through ETC (HEC). ETC\'s approved test has 70 marks of MCQs: English (grammar, vocabulary and comprehension) 20, IT 20, quantitative reasoning 10, Islamic Studies 10, and general knowledge, current affairs and Pakistan Studies 10; then essay, letter and precis (30) and a typing test (20). This mock covers the MCQ part.',
+      areas=SC_ENG(6, 6, 4, 4) + [SC_IT(12), ('IT: fundamentals of information technology', 8, [('Computer Science and Information Technology', 'Basic Computer Studies'), ('Computer Science and Information Technology', 'Computer Hardware and Software Fundamentals'), ('Computer Science and Information Technology', 'Communication Technology: Networking, Email and Social Media')], ['computer-basics']),
+             SC_QUANT(10)] + SC_GEN(4, 3, 10, 3),
+      note=SC_NOTE + 'The essay, letter and precis (30) and the typing test (40 words a minute, 20 marks, held later) are separate: practise on the typing speed test page daily, and use the letter format in the Office Procedure notes.'))
     EXAMS.append(dict(SC_BASE, slug='supreme-court-protocol-2026', short='SC Protocol Assistant',
-      title='Supreme Court of Pakistan Jobs 2026: Protocol and Junior Protocol Assistant', full=70, mins=70,
-      intro='The Supreme Court of Pakistan is recruiting 2 Protocol Assistants (BPS-14) and 3 Junior Protocol Assistants (BPS-11) through ETC (HEC). No syllabus has been announced; this mock follows the MCQ part of the Court\'s previous syllabus for these posts: English, MS Office, analytical reasoning, current affairs, general knowledge, business communication, and security matters with dealing with the district administration and police.',
-      areas=SC_ENG(6, 7, 7) + [('MS Office, internet and email', 10, [S('MS Office, Internet and Email')]), ('Analytical reasoning', 8, [S('Analytical Reasoning')]),
-             ('Current affairs', 8, [('Current Affairs', t) for t in CA_T]), ('General knowledge', 8, SC_GK),
-             ('Protocol and business communication', 6, [S('Protocol and Business Communication')]), ('Security, district administration and police', 10, [S('Security, District Administration and Police')])],
-      note='Tentative. The essay (20) and letter (10) are separate: see the letter practice in the Protocol and Business Communication notes.'))
+      title='Supreme Court of Pakistan Jobs 2026: Protocol Assistant (BS-14)', full=70, mins=70,
+      facts=SCP_FACTS + [('Approved test', 'MCQs 70 + letters 20 + precis 10 = 100 marks')],
+      intro='The Supreme Court of Pakistan is recruiting 2 Protocol Assistants (BS-14) through ETC (HEC). ETC\'s approved test has 70 marks of MCQs: field subjects 30 (management, protocol administration, professional ethics, negotiation, business communication, conflict management and public relations), English 10, quantitative reasoning 10, IT 10, and general knowledge, current affairs, Islamic and Pakistan Studies 10; then two letters and a precis (30).',
+      areas=SC_ENG(4, 3, 3) + [SC_QUANT(10), SC_IT(10)] + SC_FIELD(13, 13, 4) + SC_GEN(3, 3, 2, 2),
+      note=SC_NOTE + 'The two letters (20) and the precis (10) are separate: see the letter practice in the Protocol and Business Communication notes and the precis lessons in CSS English.'))
+    EXAMS.append(dict(SC_BASE, slug='supreme-court-junior-protocol-2026', short='SC Junior Protocol Assistant',
+      title='Supreme Court of Pakistan Jobs 2026: Junior Protocol Assistant (BS-11)', full=80, mins=80,
+      facts=SCP_FACTS + [('Approved test', 'MCQs 80 + letter 10 + precis 10 = 100 marks')],
+      intro='The Supreme Court of Pakistan is recruiting 3 Junior Protocol Assistants (BS-11) for Islamabad, Lahore and Karachi through ETC (HEC). ETC\'s approved test has 80 marks of MCQs: field subjects 30 (management, protocol administration, professional ethics, negotiation, business communication, conflict management and public relations), general knowledge, current affairs, Islamic and Pakistan Studies 20, English 10, IQ 10 and IT 10; then a letter and a precis (20).',
+      areas=SC_ENG(4, 3, 3) + [SC_LOGIC('IQ', 10), SC_IT(10)] + SC_FIELD(13, 13, 4) + SC_GEN(5, 5, 5, 5),
+      note=SC_NOTE + 'The letter (10) and the precis (10) are separate: see the letter practice in the Protocol and Business Communication notes and the precis lessons in CSS English.'))
     EXAMS.append(dict(SC_BASE, slug='supreme-court-caretaker-2026', short='SC Caretaker',
-      title='Supreme Court of Pakistan Jobs 2026: Caretaker (BPS-11)', full=50, mins=50,
-      intro='The Supreme Court of Pakistan is recruiting 2 Caretakers (BPS-11) for Lahore and Karachi through ETC (HEC). No syllabus has been announced; the Court\'s previous Caretaker test had basic knowledge of duties 30, job-related MCQs 30, IQ 20 and essay 20. This mock covers the job knowledge and IQ parts.',
-      areas=[('Caretaker duties, maintenance and safety', 22, [S('Caretaker: Duties, Maintenance and Safety')]), ('Security of the building', 8, [S('Security, District Administration and Police')]),
-             ('IQ and analytical reasoning', 20, [S('Analytical Reasoning'), ('Basic Mathematics', 'Series')])],
-      note='Tentative. The essay (20) is separate: practise short essays on cleanliness, safety and public service using the CSS English writing lessons.'))
+      title='Supreme Court of Pakistan Jobs 2026: Caretaker (BS-11)', full=80, mins=80,
+      facts=SCP_FACTS + [('Approved test', 'MCQs 80 + report 10 + letter 10 = 100 marks')],
+      intro='The Supreme Court of Pakistan is recruiting 2 Caretakers (BS-11) for Lahore and Karachi through ETC (HEC). ETC\'s approved test has 80 marks of MCQs: field subjects 40 (record keeping and office filing, inventory management, fundamentals of management and professional ethics), English 10, quantitative reasoning 10, IT 10, and general knowledge, current affairs, Islamic and Pakistan Studies 10; then a report and a letter (20).',
+      areas=SC_ENG(4, 3, 3) + [SC_QUANT(10), SC_IT(10),
+             ('Record keeping and office filing', 12, [S('Record Keeping and Inventory Management'), S('Office Procedure: Filing, Noting and Correspondence')], ['office-procedure']),
+             ('Inventory and store management', 12, [S('Record Keeping and Inventory Management'), S('Caretaker: Duties, Maintenance and Safety')], ['caretaker']),
+             ('Fundamentals of management and professional ethics', 16, [S('Management, Ethics, Negotiation and Public Relations'), ('Problem-Solving and Decision-Making', 'Public interest and ethics')], [])] + SC_GEN(3, 3, 2, 2),
+      note=SC_NOTE + 'The report (10) and letter (10) are separate: the Office Procedure notes show the letter format; a report states the facts, what was found and what is recommended.'))
 
 # HEC Higher Education Aptitude Test (HAT): 100 MCQs in 120 minutes; category weights from the HEC/ETC advertisement
 if HAT:
@@ -1468,7 +1503,7 @@ UPCOMING = [
   'links': [('pms-gk.html', 'GK 5-week plan'), ('exams/ppsc-pms-general-knowledge.html', 'PMS GK mock test'), ('pms-mental-ability.html', 'Paper II: Mental Ability'), ('exams/ppsc-pms-pakistan-economy-and-development.html', 'Economy MCQ practice'), ('exams/ppsc-pms-urdu.html', 'Urdu MCQ practice'), ('pms-syllabus.html', 'Full syllabus'), ('past-papers.html#pms', 'Past papers')]},
  {'org': 'Supreme Court', 'title': 'Supreme Court of Pakistan: 32 posts through ETC', 'sub': 'Judicial Assistant, Protocol Assistant, Junior Protocol Assistant, Caretaker, LDC',
   'phases': [('2026-12-10', 'Last date to apply: 10 December 2026'), ('2027-06-30', 'Test: ETC will inform shortlisted candidates')],
-  'links': [('supreme-court.html', 'Preparation for every post'), ('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-2026.html', 'LDC mock'), ('exams/supreme-court-protocol-2026.html', 'Protocol mock'), ('exams/supreme-court-caretaker-2026.html', 'Caretaker mock')]},
+  'links': [('supreme-court.html', 'Preparation for every post'), ('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-2026.html', 'LDC mock'), ('exams/supreme-court-protocol-2026.html', 'Protocol mock'), ('exams/supreme-court-junior-protocol-2026.html', 'Junior Protocol mock'), ('exams/supreme-court-caretaker-2026.html', 'Caretaker mock')]},
  {'org': 'HEC', 'title': 'LAW-GAT (Law Graduate Assessment Test)', 'sub': 'For law graduates seeking enrolment with the Bar',
   'phases': [('2026-12-11', 'Roll number slips: 11 December 2026'), ('2026-12-20', 'Test: Sunday 20 December 2026'), ('2026-12-31', 'Result: 31 December 2026')],
   'links': [('exams/hec-law-gat.html', 'LAW-GAT mock test'), ('law-gat.html', 'Notes and MCQs'), ('mcqs/law-gat/past-law-gat-questions-2018-2026.html', 'Past questions')]},
@@ -2168,15 +2203,19 @@ if SCP:
         t = TOPIC[k][1]
         return f'<a href="{t["path"]}">{e(t["name"])}</a>' + (f'<a class="n" href="{t["npath"]}">Notes</a>' if t['npath'] else '')
     COMMON = [S('English for the Judicial Assistant Test'), ('English', 'Vocabulary: Synonyms and Antonyms'), ('English', 'English Grammar'), S('MS Office, Internet and Email'), S('Analytical Reasoning')]
+    MGT = S('Management, Ethics, Negotiation and Public Relations')
+    GEN = [('General', 'General Knowledge'), ('Current Affairs', 'Political Issues'), ('Islamic Studies', 'Mixed Islamic Studies'), ('Pakistan Studies', 'Pakistan Studies')]
     POSTS = [
-        ('ja', 'Judicial Assistant (BPS-16)', 'Law graduates. Tentative test: MCQs 65 (law 30, English 16, analytical reasoning 10, MS Office 9), descriptive law and essay 20, computer skill test 15.',
-         [S(t['name']) for t in ssj['topics'] if t['post'] == 'ja'], [], 'supreme-court-judicial-assistant-2026'),
-        ('ldc', 'Lower Division Clerk (BPS-11)', 'Matric with an IT diploma or MS Office, typing 40 wpm. Tentative test: MCQs 70 (MS Office 30, English 20, analytical reasoning 10, office procedure 10), typing test, essay 20 and letter 10.',
-         [S('Office Procedure: Filing, Noting and Correspondence')] + COMMON, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Basic Computer Studies')], 'supreme-court-ldc-2026'),
-        ('protocol', 'Protocol Assistant (BPS-14) and Junior Protocol Assistant (BPS-11)', 'Tentative test: MCQs 70 (English 20, MS Office 10, security and dealing with district administration and police 10, analytical reasoning 8, current affairs 8, general knowledge 8, business communication 6), essay 20 and letter 10.',
-         [S('Protocol and Business Communication'), S('Security, District Administration and Police')] + COMMON, [('Current Affairs', t) for t in CA_T] + SC_GK, 'supreme-court-protocol-2026'),
-        ('caretaker', 'Caretaker (BPS-11)', 'Matric with 3 years\' relevant experience. Tentative test: basic knowledge of duties 30, job-related MCQs 30, IQ 20, essay 20.',
-         [S('Caretaker: Duties, Maintenance and Safety'), S('Security, District Administration and Police'), S('Analytical Reasoning')], [('Basic Mathematics', 'Series')], 'supreme-court-caretaker-2026')]
+        ('ja', 'Judicial Assistant (BPS-16)', 'Law graduates. Approved test: MCQs 70 (law 30; English, analytical reasoning, general knowledge with Islamic and Pakistan Studies, and IT 10 each), written 30 (law questions 20, essay 10), MS Office skill test 20.',
+         [S(t['name']) for t in ssj['topics'] if t['post'] == 'ja'], [('Islamic Studies', 'Mixed Islamic Studies'), ('Pakistan Studies', 'Pakistan Studies')], 'supreme-court-judicial-assistant-2026'),
+        ('ldc', 'Lower Division Clerk (BPS-11)', 'Matric with an IT diploma or MS Office, typing 40 wpm. Approved test: MCQs 70 (English 20, IT 20, quantitative reasoning 10, Islamic Studies 10, general knowledge, current affairs and Pakistan Studies 10), essay, letter and precis 30, typing test 20.',
+         [S('Office Procedure: Filing, Noting and Correspondence')] + COMMON, [('Computer Science and Information Technology', 'Data Processing; MS Word, MS Excel and MS PowerPoint'), ('Computer Science and Information Technology', 'Basic Computer Studies'), ('English Precis and Composition', 'Reading Comprehension'), ('Basic Mathematics', 'Percentages')] + GEN, 'supreme-court-ldc-2026'),
+        ('protocol', 'Protocol Assistant (BS-14)', 'Approved test: MCQs 70 (field subjects 30: management, protocol administration, ethics, negotiation, business communication, conflict management and public relations; English, quantitative reasoning, IT and general knowledge 10 each), two letters 20, precis 10.',
+         [S('Protocol and Business Communication'), MGT, S('Security, District Administration and Police')] + COMMON, [('Basic Mathematics', 'Percentages')] + GEN, 'supreme-court-protocol-2026'),
+        ('jpa', 'Junior Protocol Assistant (BS-11)', 'Approved test: MCQs 80 (field subjects 30, the same as for Protocol Assistant; general knowledge, current affairs, Islamic and Pakistan Studies 20; English, IQ and IT 10 each), letter 10, precis 10.',
+         [S('Protocol and Business Communication'), MGT, S('Security, District Administration and Police')] + COMMON, [('Logical and Analytical Reasoning', 'Number series')] + GEN, 'supreme-court-junior-protocol-2026'),
+        ('caretaker', 'Caretaker (BS-11)', 'Matric with 3 years\' relevant experience. Approved test: MCQs 80 (field subjects 40: record keeping and office filing, inventory management, management and professional ethics; English, quantitative reasoning, IT and general knowledge 10 each), report 10, letter 10.',
+         [S('Record Keeping and Inventory Management'), MGT, S('Office Procedure: Filing, Noting and Correspondence'), S('Caretaker: Duties, Maintenance and Safety')], [S('MS Office, Internet and Email'), ('English', 'English Grammar'), ('Basic Mathematics', 'Percentages')] + GEN, 'supreme-court-caretaker-2026')]
     psec = ''
     for i, (pk, pname, syl, own, more, slug) in enumerate(POSTS):
         psec += (f'<section class="band{"" if i % 2 else " soft"}" id="{pk}"><div class="wrap"><h2>{e(pname)}</h2><p class="note">{e(syl)}</p>'
@@ -2185,15 +2224,15 @@ if SCP:
                  f'<div class="btns" style="margin-top:18px"><a class="btn red" href="exams/{slug}.html#testmount">Take the {e(pname.split(" (")[0])} mock test</a><a class="btn ghost" href="english.html">Essay and letter writing</a></div></div></section>')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › Supreme Court jobs</p>
 <span class="badge">Last date 10 December 2026</span><h1>Supreme Court of Pakistan Jobs 2026: Free Preparation</h1>
-<p>The Supreme Court of Pakistan is recruiting 32 staff through the Education Testing Council (ETC) of HEC. The advertisement gives no syllabus, so preparation here follows the Court's syllabus for the same posts in its previous recruitment. Choose your post: each has study notes, practice MCQs and a mock test with a topic-wise analysis.</p>
-<div class="btns"><a class="btn red" href="#ja">Judicial Assistant</a><a class="btn ghost" href="#ldc">Lower Division Clerk</a><a class="btn ghost" href="#protocol">Protocol Assistant</a><a class="btn ghost" href="#caretaker">Caretaker</a></div></div></section>
+<p>The Supreme Court of Pakistan is recruiting 32 staff through the Education Testing Council (ETC) of HEC. ETC has published the approved test for every post, and preparation here follows it. Choose your post: each has study notes, practice MCQs and a mock test with a topic-wise analysis.</p>
+<div class="btns"><a class="btn red" href="#ja">Judicial Assistant</a><a class="btn ghost" href="#ldc">Lower Division Clerk</a><a class="btn ghost" href="#protocol">Protocol Assistant</a><a class="btn ghost" href="#jpa">Junior Protocol Assistant</a><a class="btn ghost" href="#caretaker">Caretaker</a></div></div></section>
 {psec}
-<section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Posts, eligibility and tentative syllabus</h2><div class="facts">{"".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in SCP_FACTS)}</div>
-{SCP_TABLE.replace('../supreme-court.html', '#ja').replace('../english.html', 'english.html')}
+<section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Posts, eligibility and approved test pattern</h2><div class="facts">{"".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in SCP_FACTS)}</div>
+{SCP_TABLE.replace('../supreme-court.html', '#ja').replace('../english.html', 'english.html').replace('../typing-test.html', 'typing-test.html')}
 <p class="note">Source: {e(SCP_SRC)} Always confirm details and apply on the official website, etc.hec.gov.pk.</p></div></section>
 {yt_band()}"""
     write('supreme-court.html', page('supreme-court.html', 'Supreme Court of Pakistan Jobs 2026: Syllabus, Notes, MCQs and Mock Tests | Justujuu',
-          'Free preparation for the Supreme Court of Pakistan jobs 2026 through ETC-HEC: tentative syllabus, study notes, practice MCQs and mock tests for Judicial Assistant, LDC, Protocol Assistant and Caretaker.', body, 'exams'))
+          'Free preparation for the Supreme Court of Pakistan jobs 2026 through ETC-HEC: approved test pattern, study notes, practice MCQs and mock tests for Judicial Assistant, LDC, Protocol Assistant, Junior Protocol Assistant and Caretaker.', body, 'exams'))
     # the earlier combined LDC and Protocol mock is now two mocks: keep its address working
     write('exams/supreme-court-ldc-protocol-2026.html', page('exams/supreme-court-ldc-protocol-2026.html', 'Supreme Court Jobs 2026: LDC and Protocol Mock Tests | Justujuu',
           'The Supreme Court LDC and Protocol mock is now two separate mock tests.',
