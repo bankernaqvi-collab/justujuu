@@ -30,3 +30,305 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
     Strict-Transport-Security = "max-age=31536000"
+
+# Old addresses (pages renamed or regrouped, 2–11 Dec 2026) -> their new pages, so links and Google results keep working (Search Console 404s, 14 Dec 2026)
+[[redirects]]
+  from = "/english/ai-examiner"
+  to = "/english/essay-examiner"
+  status = 301
+
+[[redirects]]
+  from = "/english/ai-examiner.html"
+  to = "/english/essay-examiner"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/english-precis-and-composition/phrasal-verbs-and-idioms-notes"
+  to = "/mcqs/english-precis-and-composition/phrasal-verbs-idioms-and-proverbs-notes"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/english-precis-and-composition/phrasal-verbs-and-idioms-notes.html"
+  to = "/mcqs/english-precis-and-composition/phrasal-verbs-idioms-and-proverbs-notes"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/english-precis-and-composition/phrasal-verbs-and-idioms"
+  to = "/mcqs/english-precis-and-composition/phrasal-verbs-idioms-and-proverbs"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/english-precis-and-composition/phrasal-verbs-and-idioms.html"
+  to = "/mcqs/english-precis-and-composition/phrasal-verbs-idioms-and-proverbs"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-1"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-1.html"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-2"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-2.html"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-3"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-3.html"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-4"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-4.html"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-5"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic-5.html"
+  to = "/mcqs/hat-analytical-reasoning/ordering-and-conditional-logic"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-quantitative-reasoning/algebra-logarithms-and-polynomials-1"
+  to = "/mcqs/hat-quantitative-reasoning/algebra-logarithms-and-polynomials"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-quantitative-reasoning/algebra-logarithms-and-polynomials-1.html"
+  to = "/mcqs/hat-quantitative-reasoning/algebra-logarithms-and-polynomials"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-quantitative-reasoning/algebra-logarithms-and-polynomials-2"
+  to = "/mcqs/hat-quantitative-reasoning/algebra-logarithms-and-polynomials"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-quantitative-reasoning/algebra-logarithms-and-polynomials-2.html"
+  to = "/mcqs/hat-quantitative-reasoning/algebra-logarithms-and-polynomials"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-quantitative-reasoning/arithmetic-percentages-profit-interest-and-speed-1"
+  to = "/mcqs/hat-quantitative-reasoning/arithmetic-percentages-profit-interest-and-speed"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-quantitative-reasoning/arithmetic-percentages-profit-interest-and-speed-1.html"
+  to = "/mcqs/hat-quantitative-reasoning/arithmetic-percentages-profit-interest-and-speed"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-quantitative-reasoning/arithmetic-percentages-profit-interest-and-speed-2"
+  to = "/mcqs/hat-quantitative-reasoning/arithmetic-percentages-profit-interest-and-speed"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-quantitative-reasoning/arithmetic-percentages-profit-interest-and-speed-2.html"
+  to = "/mcqs/hat-quantitative-reasoning/arithmetic-percentages-profit-interest-and-speed"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-verbal-reasoning/reading-comprehension-1"
+  to = "/mcqs/hat-verbal-reasoning/reading-comprehension"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-verbal-reasoning/reading-comprehension-1.html"
+  to = "/mcqs/hat-verbal-reasoning/reading-comprehension"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-verbal-reasoning/reading-comprehension-2"
+  to = "/mcqs/hat-verbal-reasoning/reading-comprehension"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-verbal-reasoning/reading-comprehension-2.html"
+  to = "/mcqs/hat-verbal-reasoning/reading-comprehension"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-verbal-reasoning/sentence-completion-and-correction-1"
+  to = "/mcqs/hat-verbal-reasoning/sentence-completion-and-correction"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-verbal-reasoning/sentence-completion-and-correction-1.html"
+  to = "/mcqs/hat-verbal-reasoning/sentence-completion-and-correction"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-verbal-reasoning/sentence-completion-and-correction-2"
+  to = "/mcqs/hat-verbal-reasoning/sentence-completion-and-correction"
+  status = 301
+
+[[redirects]]
+  from = "/mcqs/hat-verbal-reasoning/sentence-completion-and-correction-2.html"
+  to = "/mcqs/hat-verbal-reasoning/sentence-completion-and-correction"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes"
+  to = "/pms-international-affairs"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes.html"
+  to = "/pms-international-affairs"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/armed-forces-of-pakistan-and-civil-military-dimensions-of-na"
+  to = "/mcqs/international-affairs-for-pms/armed-forces-of-pakistan-and-civil-military-dimensions-of-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/armed-forces-of-pakistan-and-civil-military-dimensions-of-na.html"
+  to = "/mcqs/international-affairs-for-pms/armed-forces-of-pakistan-and-civil-military-dimensions-of-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/artificial-intelligence-cyber-security-and-emerging-technolo"
+  to = "/mcqs/international-affairs-for-pms/artificial-intelligence-cyber-security-and-emerging-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/artificial-intelligence-cyber-security-and-emerging-technolo.html"
+  to = "/mcqs/international-affairs-for-pms/artificial-intelligence-cyber-security-and-emerging-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/concept-evolution-and-dimensions-of-national-security"
+  to = "/mcqs/international-affairs-for-pms/concept-evolution-and-dimensions-of-national-security-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/concept-evolution-and-dimensions-of-national-security.html"
+  to = "/mcqs/international-affairs-for-pms/concept-evolution-and-dimensions-of-national-security-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/economic-energy-water-and-food-security"
+  to = "/mcqs/international-affairs-for-pms/economic-energy-water-and-food-security-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/economic-energy-water-and-food-security.html"
+  to = "/mcqs/international-affairs-for-pms/economic-energy-water-and-food-security-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/external-security-environment-strategic-position-and-defence"
+  to = "/mcqs/international-affairs-for-pms/external-security-environment-strategic-position-and-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/external-security-environment-strategic-position-and-defence.html"
+  to = "/mcqs/international-affairs-for-pms/external-security-environment-strategic-position-and-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/future-and-non-traditional-security-challenges"
+  to = "/mcqs/international-affairs-for-pms/future-and-non-traditional-security-challenges-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/future-and-non-traditional-security-challenges.html"
+  to = "/mcqs/international-affairs-for-pms/future-and-non-traditional-security-challenges-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/future-prospects-and-emerging-challenges-for-the-foreign-pol"
+  to = "/mcqs/international-affairs-for-pms/future-prospects-and-emerging-challenges-for-the-foreign-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/future-prospects-and-emerging-challenges-for-the-foreign-pol.html"
+  to = "/mcqs/international-affairs-for-pms/future-prospects-and-emerging-challenges-for-the-foreign-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/human-environmental-climate-and-health-security"
+  to = "/mcqs/international-affairs-for-pms/human-environmental-climate-and-health-security-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/human-environmental-climate-and-health-security.html"
+  to = "/mcqs/international-affairs-for-pms/human-environmental-climate-and-health-security-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/hybrid-grey-zone-information-and-emerging-forms-of-warfare"
+  to = "/mcqs/international-affairs-for-pms/hybrid-grey-zone-information-and-emerging-forms-of-warfare-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/hybrid-grey-zone-information-and-emerging-forms-of-warfare.html"
+  to = "/mcqs/international-affairs-for-pms/hybrid-grey-zone-information-and-emerging-forms-of-warfare-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/internal-security-extremism-terrorism-sectarianism-crime-and"
+  to = "/mcqs/international-affairs-for-pms/internal-security-extremism-terrorism-sectarianism-crime-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/internal-security-extremism-terrorism-sectarianism-crime-and.html"
+  to = "/mcqs/international-affairs-for-pms/internal-security-extremism-terrorism-sectarianism-crime-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/national-action-plan-paigham-e-pakistan-nacta-and-countering"
+  to = "/mcqs/international-affairs-for-pms/national-action-plan-paigham-e-pakistan-nacta-and-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/national-action-plan-paigham-e-pakistan-nacta-and-countering.html"
+  to = "/mcqs/international-affairs-for-pms/national-action-plan-paigham-e-pakistan-nacta-and-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/national-response-to-extremism-and-terrorism"
+  to = "/mcqs/international-affairs-for-pms/national-response-to-extremism-and-terrorism-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/national-response-to-extremism-and-terrorism.html"
+  to = "/mcqs/international-affairs-for-pms/national-response-to-extremism-and-terrorism-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/nuclear-deterrence-and-strategic-stability"
+  to = "/mcqs/international-affairs-for-pms/nuclear-deterrence-and-strategic-stability-notes"
+  status = 301
+
+[[redirects]]
+  from = "/notes/pms-international-affairs-notes/nuclear-deterrence-and-strategic-stability.html"
+  to = "/mcqs/international-affairs-for-pms/nuclear-deterrence-and-strategic-stability-notes"
+  status = 301
+
