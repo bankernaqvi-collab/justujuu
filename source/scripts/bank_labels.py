@@ -93,6 +93,7 @@ RULES = [
  ('Pakistan Studies II', r'^(Physical|Human|Economic and Commercial) Geography of Pakistan', ['pakistan-affairs', 'geography-pakistan']),
  ('Pakistan Studies II', r'^(Climate Change|Disaster Risk Management)', ['pakistan-affairs', 'environment']),
  ('Islamic Studies for CSS and PMS', None, ['islamic-studies']),
+ ('Islamic Studies for CSS', None, ['islamic-studies']),
  ('Ethics for Non-Muslim Candidates', None, ['ethics']),
  ('Elections Act 2017', None, ['elections-law']),
  ('General Science and Ability for CSS', r'^(Constituents and Structure|Processes of Nature|Natural Hazards|Energy Resources|Atomic Structure|Modern Materials)', ['physical-sciences', 'everyday-science']),
