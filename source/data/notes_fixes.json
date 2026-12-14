@@ -13,5 +13,15 @@
   "key": "Pakistan Affairs|Political Evolution Since 1971",
   "find": "a PTI government continues in Khyber Pakhtunkhwa under Sohail Afridi (since October 2025)",
   "replace": "the PTI government of Sohail Afridi in Khyber Pakhtunkhwa (since October 2025) was suspended on 11 October 2026, when the federal government imposed an emergency and governor rule in the province"
+ },
+ {
+  "key": "CSS Current Affairs|Middle East Crisis",
+  "find": "coalition talks continue and new elections are possible",
+  "replace": "after weeks of coalition talks the Knesset approved Gadi Eisenkot's minority government 58–50 on 10 December 2026, ending Benjamin Netanyahu's tenure as prime minister"
+ },
+ {
+  "key": "CSS Current Affairs|Palestine Issue",
+  "find": "left no majority (53 seats for the Netanyahu bloc, 48 for the opposition), which keeps the future of settlement and annexation policy uncertain",
+  "replace": "left no majority (53 seats for the Netanyahu bloc, 48 for the opposition); on 10 December 2026 Gadi Eisenkot took office as prime minister at the head of a minority government (Knesset vote 58–50). He has promised to act against settler violence and to carry out the Gaza peace plan, but opposes a Palestinian state, so the future of settlement and annexation policy stays uncertain"
  }
 ]

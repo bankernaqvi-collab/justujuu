@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-13",
  "cats": [
   "Middle East",
   "Europe",
@@ -11,9 +11,13 @@
    "slug": "iran-war-strait-of-hormuz",
    "cat": "Middle East",
    "title": "The Iran war and the Strait of Hormuz",
-   "date": "2026-12-08",
+   "date": "2026-12-11",
    "summary": "Nine months after the United States and Israel attacked Iran, the war has turned into a long stand-off at sea. Iran keeps the Strait of Hormuz, the route for about a fifth of the world's oil, largely closed and attacks ships that defy it, while the US enforces a naval blockade of Iranian ports and is tightening sanctions to cut off Iran's oil income. Each side wants the other to move first, so talks through mediators have stalled. Pakistan, which brokered the first ceasefire and hosted US–Iran talks, remains a key go-between with Qatar.",
    "news": [
+    [
+     "11 Dec 2026",
+     "Iran's Gulf Strait Authority announced that from 1 January 2027 any ship that stops at an Israeli port, or is tied to Israel by origin, destination, ownership or charter, will be barred from the Strait of Hormuz for up to 24 months. Talks remain stuck: Iran wants the US blockade lifted first, while Washington wants a commitment on Iran's nuclear programme. Weekly crossings of the strait are still about a fifth below their late-November level."
+    ],
     [
      "8 Dec 2026",
      "Iran's Revolutionary Guards said two tankers using an 'unauthorised' southern route through the strait hit naval mines and caught fire. Iranian forces had attacked a Qatari LNG tanker in the Gulf the night before, and the US announced new sanctions on dozens of Iran-linked people, companies and ships."
@@ -28,11 +32,7 @@
     ],
     [
      "1 Dec 2026",
-     "The Associated Press reported, citing officials from two Middle Eastern countries, that Israel's prime minister sought US approval for a new strike on Iran but the Trump administration discouraged it. His office called the report false."
-    ],
-    [
-     "Late Nov 2026",
-     "Iran said there was no progress in indirect talks with the US. Its offer stands: it would reopen the strait within days if the US first lifts the blockade and oil sanctions; Washington wants the strait opened first."
+     "The Associated Press reported, citing officials from two Middle Eastern countries, that Benjamin Netanyahu, then still Israel's prime minister, sought US approval for a new strike on Iran but the Trump administration discouraged it. His office called the report false."
     ]
    ],
    "background": [
@@ -52,6 +52,14 @@
     "IAEA: the UN nuclear watchdog"
    ],
    "sources": [
+    [
+     "Al Jazeera, 11 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    ],
+    [
+     "The Defense Post, 11 Dec 2026",
+     "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban"
+    ],
     [
      "CNBC, 7 Dec 2026",
      "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
@@ -162,9 +170,13 @@
    "slug": "gaza-ceasefire",
    "cat": "Middle East",
    "title": "Gaza: a fragile ceasefire",
-   "date": "2026-12-06",
-   "summary": "The US-brokered ceasefire of October 2025 still formally holds, but Israeli strikes continue and reconstruction has not begun. More than a million Palestinians face a second winter in tents. An international stabilisation force is only now preparing to deploy, and the official overseeing the plan warns that if the truce collapses there is no other plan to fall back on.",
+   "date": "2026-12-10",
+   "summary": "The US-brokered ceasefire of October 2025 still formally holds, but Israeli strikes continue and reconstruction has not begun. More than a million Palestinians face a second winter in tents. An international stabilisation force is only now preparing to deploy, and Israel has a new prime minister, Gadi Eisenkot, who says he will carry out the peace plan but rejects a Palestinian state.",
    "news": [
+    [
+     "10 Dec 2026",
+     "Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister. He has promised to carry out President Trump's Gaza peace plan and to act against settler violence, but he opposes a Palestinian state and has said Hamas's armed wing must be destroyed. Winter storms damaged tents across Gaza; an 11-day-old baby died of cold."
+    ],
     [
      "7 Dec 2026",
      "Palestinian President Mahmoud Abbas said the Board of Peace had 'not lifted a finger' so far."
@@ -180,10 +192,6 @@
     [
      "3 Dec 2026",
      "US Major General Jasper Jeffers, commander of the International Stabilisation Force, said about 500 troops could deploy within 60 days, after agreements with Morocco, Kosovo and Albania."
-    ],
-    [
-     "1 Dec 2026",
-     "Gaza's health ministry said at least 1,727 Palestinians have been killed by Israeli fire since the ceasefire began; five more were killed that day."
     ]
    ],
    "background": [
@@ -199,6 +207,14 @@
     "UNRWA: UN agency for Palestinian refugees"
    ],
    "sources": [
+    [
+     "Al Jazeera, 10 Dec 2026",
+     "https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    ],
+    [
+     "Democracy Now! headlines, 11 Dec 2026",
+     "https://www.democracynow.org/2026/12/11/headlines"
+    ],
     [
      "AP via WHIO, 4 Dec 2026",
      "https://www.whio.com/news/world/international-force/DDPLNE6NQQ44ZGLEDLHRAU56GM/"
@@ -233,9 +249,13 @@
    "slug": "russia-ukraine-war",
    "cat": "Europe",
    "title": "The Russia–Ukraine war and the peace talks",
-   "date": "2026-12-07",
+   "date": "2026-12-10",
    "summary": "Russia's full-scale invasion of Ukraine is close to its fifth year. US-led talks restarted in Abu Dhabi in November after a pause caused by the Iran war, but produced only a prisoner swap. After Ukraine struck the Kerch Bridge, President Putin ruled out even a limited ceasefire, and the US Secretary of State has told NATO allies that Russia is not serious about peace.",
    "news": [
+    [
+     "10 Dec 2026",
+     "At his year-end news conference, President Putin said Russia will station upgraded military 'assets' in its Baltic exclave of Kaliningrad and is ready to sign security guarantees as part of a settlement, but gave no date for ending the war; he claimed Russian forces had taken more than 8,000 sq km in Donbas this year. President Zelensky said Russia plans to raise its force in Kaliningrad from about 3,000 to more than 40,000 troops."
+    ],
     [
      "7 Dec 2026",
      "The Kremlin said no new round of US–Russia–Ukraine talks has been agreed before the New Year, pushing the process past Washington's January target. Russian strikes on energy sites, gas fields and railways killed at least four people overnight."
@@ -251,10 +271,6 @@
     [
      "2–3 Dec 2026",
      "At a NATO foreign ministers' meeting, Marco Rubio warned the war could spread beyond Ukraine the longer it lasts, and reportedly told allies Russia was not serious about negotiating, urging Europe to give Ukraine more military help."
-    ],
-    [
-     "19 Nov 2026",
-     "Putin said Russia would not negotiate any limited ceasefire, citing Ukraine's strike on the Kerch Bridge."
     ]
    ],
    "background": [
@@ -271,6 +287,14 @@
     "Security guarantees; ceasefire; annexation"
    ],
    "sources": [
+    [
+     "Al Jazeera, 10 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin"
+    ],
+    [
+     "UPI, 10 Dec 2026",
+     "https://www.upi.com/Top_News/World-News/2026/12/10/ukraine-zelensky-putin-kaliningrad/7551796932185/"
+    ],
     [
      "IntelliNews, 7 Dec 2026",
      "https://www.intellinews.com/kremlin-says-no-new-ukraine-peace-talks-are-planned-before-2027/"
@@ -305,9 +329,13 @@
    "slug": "reko-diq-attack-balochistan",
    "cat": "Pakistan",
    "title": "Attack on the Reko Diq mine in Balochistan",
-   "date": "2026-12-05",
+   "date": "2026-12-11",
    "summary": "On the night of 4 December 2026 the separatist Balochistan Liberation Front (BLF) attacked the workers' camp of the Reko Diq copper-gold project in Chagai district with a huge car bomb and a hostage-taking. Eight hostages were killed: five Pakistanis, two South Africans and an Australian. Army special forces ended the stand-off the next day, killed all seven attackers and evacuated about 1,700 people. Barrick, the Canadian company that runs the mine, suspended all work.",
    "news": [
+    [
+     "10–11 Dec 2026",
+     "At the first Pakistan–UK political dialogue, the UK condemned the attack and both sides agreed to strengthen counter-terrorism cooperation. In separate talks in Islamabad, the US delegation led by Under Secretary Allison Hooker offered condolences."
+    ],
     [
      "8 Dec 2026",
      "Pakistan carried out a strike in Afghanistan's Nimroz province, saying it killed militants linked to the attack; Afghanistan said three of its border personnel died."
@@ -337,6 +365,14 @@
    ],
    "sources": [
     [
+     "Joint statement, GOV.UK, 11 Dec 2026",
+     "https://www.gov.uk/government/publications/inaugural-pakistan-uk-bilateral-political-dialogue/joint-statement-inaugural-pakistan-united-kingdom-bilateral-political-dialogue"
+    ],
+    [
+     "Arab News Pakistan, 11 Dec 2026",
+     "https://www.arabnews.pk/pakistan/pakistan-us-discuss-expanding-trade-investment-ties-during-political-consultations-3009669"
+    ],
+    [
      "Reuters via US News, 7 Dec 2026",
      "https://www.usnews.com/news/world/articles/2026-12-07/bodies-of-three-foreigners-killed-in-pakistan-mine-attack-flown-to-karachi"
     ],
@@ -358,9 +394,17 @@
    "slug": "pakistan-afghanistan-conflict",
    "cat": "Pakistan",
    "title": "Pakistan–Afghanistan conflict and terrorism",
-   "date": "2026-12-08",
+   "date": "2026-12-11",
    "summary": "Pakistan blames a surge of terrorist attacks on the Tehreek-e-Taliban Pakistan (TTP) operating from Afghan soil, a charge the Afghan Taliban deny. The dispute became open fighting in February 2026, when Pakistan struck targets inside Afghanistan and declared 'open war'. Ceasefires and mediation by Qatar, Turkey, Saudi Arabia and China have not ended it, and attacks in Khyber Pakhtunkhwa continue.",
    "news": [
+    [
+     "11 Dec 2026",
+     "Pakistan's envoy told the UN Security Council that Pakistan reserves the right to defend itself against terrorism coming from Afghanistan. A federal minister told the Senate that the border crossings with Afghanistan will stay closed until security improves."
+    ],
+    [
+     "8–9 Dec 2026",
+     "The Afghan Taliban said they struck back with drones at targets in Noshki, Balochistan; local officials said two drones were brought down and no one was hurt. Kabul warned of a stronger response to further Pakistani strikes but also called for dialogue."
+    ],
     [
      "8 Dec 2026",
      "Pakistan struck a site in Afghanistan's Nimroz province overnight. Kabul said three of its border personnel were killed; Information Minister Attaullah Tarar said more than three dozen 'terrorists' linked to the Reko Diq attack died. The army also said 11 TTP militants and four soldiers were killed in clashes along the border in Kurram."
@@ -372,14 +416,6 @@
     [
      "2 Dec 2026",
      "A roadside bomb in Khyber Pakhtunkhwa killed four people and injured seventeen; local officials blamed the Pakistani Taliban."
-    ],
-    [
-     "1 Dec 2026",
-     "In Moscow, Pakistan and Russia jointly called for steps to stop terrorist groups using Afghan territory against its neighbours."
-    ],
-    [
-     "November 2026",
-     "Security forces killed dozens of TTP militants in operations in Mir Ali, Orakzai and elsewhere; on 28 November a house used as a TTP bomb factory exploded next to a school, killing ten students."
     ]
    ],
    "background": [
@@ -396,6 +432,18 @@
     "ISKP: Islamic State Khorasan Province"
    ],
    "sources": [
+    [
+     "Dawn, 11 Dec 2026 (UN Security Council)",
+     "https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc"
+    ],
+    [
+     "Dawn, 11 Dec 2026 (Senate)",
+     "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate"
+    ],
+    [
+     "FDD's Long War Journal, Dec 2026",
+     "https://www.longwarjournal.org/archives/2026/12/taliban-and-pakistan-exchange-airstrikes-following-militant-attack-in-southwest-pakistan.php"
+    ],
     [
      "AFP via France 24, 8 Dec 2026",
      "https://www.france24.com/en/asia-pacific/20261208-pakistan-launches-deadly-attack-on-afghanistan-border-site"
@@ -537,16 +585,20 @@
    "slug": "pakistan-imf-review",
    "cat": "Pakistan",
    "title": "Pakistan's economy: IMF board review on 11 December",
-   "date": "2026-12-04",
-   "summary": "The IMF Executive Board meets on 11 December 2026 to review Pakistan's programme. If approved, Pakistan receives about 1.2 billion dollars: 1 billion under the Extended Fund Facility and about 210 million under the climate-related Resilience and Sustainability Facility. Finance Minister Muhammad Aurangzeb is in Washington briefing the Fund on reforms.",
+   "date": "2026-12-11",
+   "summary": "On 11 December 2026 the IMF Executive Board approved Pakistan's latest reviews, releasing about 1.2 billion dollars: about 1 billion under the Extended Fund Facility and about 210 million under the climate-related Resilience and Sustainability Facility. Total payments under the two programmes now come to about 5.7 billion dollars. The Fund praised Pakistan for coping with the shock of the Middle East war but asked for a wider tax base, action on energy-sector circular debt and a flexible exchange rate.",
    "news": [
+    [
+     "11 Dec 2026",
+     "The IMF board completed the fourth review of the 7-billion-dollar EFF and the third review of the 1.4-billion-dollar RSF, and concluded the 2026 Article IV consultation. Both programmes run to about September 2027. The Fund's figures: growth of about 3.6% in FY26, inflation easing to about 10% by September, and gross reserves of about 21.5 billion dollars at end-September."
+    ],
+    [
+     "Next",
+     "The State Bank announces its interest-rate decision on Monday 14 December; the FBR's July–December revenue target (about Rs7.02 trillion) is the next test under the programme."
+    ],
     [
      "4 Dec 2026",
      "Muhammad Aurangzeb met the IMF's First Deputy Managing Director, Dan Katz, in Washington to brief him on reforms; the Fund urged policies that can withstand shocks."
-    ],
-    [
-     "11 Dec 2026 (scheduled)",
-     "The IMF board will consider Pakistan's 2026 Article IV consultation, the fourth review of the EFF and the third review of the RSF together."
     ],
     [
      "7 Oct 2026",
@@ -566,6 +618,18 @@
     "Staff-level agreement (SLA)"
    ],
    "sources": [
+    [
+     "Dawn, 12 Dec 2026",
+     "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks"
+    ],
+    [
+     "The Thursday Times, 12 Dec 2026",
+     "https://thursdaytimes.com/2026/12/12/news/economy/imf-board-approves-two-pakistan-reviews-unlocking-1-2bn-12-december/"
+    ],
+    [
+     "Business Recorder, board date",
+     "https://www.brecorder.com/news/40451678/imf-board-to-discuss-pakistan-on-11th"
+    ],
     [
      "Arab News Pakistan, 4 Dec 2026",
      "https://www.arabnews.pk/pakistan/pakistan-discusses-economic-performance-reform-efforts-with-imf-officials-in-washington-3008941"
