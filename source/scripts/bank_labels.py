@@ -153,6 +153,7 @@ RULES = [
  ('Biological Sciences', None, ['biological-sciences', 'everyday-science']),
  ('Everyday Science', None, ['everyday-science']),
  ('Environment Studies', None, ['environment', 'everyday-science']),
+ ('Environmental Science for CSS', None, ['environment']),
  ('Food Sciences', None, ['food-sciences', 'everyday-science']),
  ('Computer Science and Information Technology', None, ['computer']),
  ('Computer Science and Information Technology', r'Hardware|Basic Computer', ['computer-basics']),
