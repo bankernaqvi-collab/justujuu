@@ -172,5 +172,6 @@ READY = {
  'international-relations': [H('international-relations.html', 'Notes, MCQs and guide'), H('exams/css-international-relations-paper-1.html', 'Paper I MCQ practice'), H('exams/css-international-relations-paper-2.html', 'Paper II MCQ practice')],
  'history-of-usa': [H('history-of-usa.html', 'Notes, MCQs and guide'), H('exams/css-history-of-usa.html', 'MCQ practice (20 MCQs)')],
  'punjabi': [H('punjabi-css.html', 'Notes, MCQs and guide (in Punjabi)'), H('exams/css-punjabi.html', 'MCQ practice (20 MCQs)')],
+ 'pashto': [H('pashto-css.html', 'Notes, MCQs and guide (in Pashto)'), H('exams/css-pashto.html', 'MCQ practice (20 MCQs)')],
  'constitutional-law': [H('law.html', 'Constitutional Law notes (six chapters)'), H('mcqs/constitutional-law.html', 'Constitutional Law MCQs'), H('notes/constitutional-cases.html', 'All eighteen leading cases')],
 }
