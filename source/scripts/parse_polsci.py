@@ -63,7 +63,7 @@ def mcqs():
             continue
         if ti is None or not t or part is None: continue
         if part == 'q':
-            m = re.match(r'^(\d+)\.\s+(.*?)(?:\s+\[([^\]]+)\])?$', t)
+            m = re.match(r'^(\d+)\.\s+(.*?)(?:\s+\[([^\]]*(?:CSS|PMS|PPSC|\d{4})[^\]]*)\])?$', t)   # a past-paper tag, not a bracket in the text such as [H+]
             if m and not t.startswith('('):
                 cur = {'n': int(m.group(1)), 'q': m.group(2).strip(), 'src': m.group(3) or '', 'o': {}}
                 pend[cur['n']] = cur; continue
@@ -71,7 +71,7 @@ def mcqs():
                 cur['o'][L] = txt.strip()
             continue
         # answers
-        m = re.match(r'^(\d+)\.\s+\(([A-D])\)\s+(.*?)(?:\s+\[([^\]]+)\])?$', t)
+        m = re.match(r'^(\d+)\.\s+\(([A-D])\)\s+(.*?)(?:\s+\[([^\]]*(?:CSS|PMS|PPSC|\d{4})[^\]]*)\])?$', t)
         if m:
             ans = pend[int(m.group(1))]
             ans['a'] = 'ABCD'.index(m.group(2)); ans['atext'] = m.group(3).strip(); ans['why'] = ''; ans['other'] = ''
