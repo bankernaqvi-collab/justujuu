@@ -15,6 +15,16 @@ if PAST:
         if (_src, _q) in _seen: continue
         _o = [_r] + _w; random.Random(hashlib.md5(_q.encode()).hexdigest()).shuffle(_o)
         _sj['qs'].append({'n': len(_sj['qs']) + 1, 'q': _q, 'o': _o, 'a': _o.index(_r), 'src': _src})
+    # ECP Assistant Election Commissioner 2025 paper (past_ecp.py, owner's screenshots, 15 Dec 2026): our wording, answers checked.
+    # n = the question's number in the paper, so the paper page keeps its order; a subject the archive lacks (Elections Act 2017) is added.
+    import past_ecp
+    for _no, _sn, _q, _r, _w, _x, _ref in past_ecp.ECP_2025:
+        _sj = next((x for x in PAST if x['name'] == _sn), None)
+        if _sj is None: _sj = {'name': _sn, 'qs': []}; PAST.append(_sj)
+        _o = [_r] + _w; random.Random(hashlib.md5(_q.encode()).hexdigest()).shuffle(_o)
+        _it = {'n': _no, 'q': _q, 'o': _o, 'a': _o.index(_r), 'src': past_ecp.PAPER, 'ex': _x}
+        if _ref: _it['ref'] = _ref
+        _sj['qs'].append(_it)
 # titles matched to what students search (Search Console, Dec 2026)
 EN_SEO = {'precis-writing': 'Precis Writing for CSS: Rules, Steps and Solved Examples'}
 BOOKS = json.load(open(sys.argv[6], encoding='utf-8')) if len(sys.argv) > 6 else []
@@ -1484,7 +1494,7 @@ def _interleave(keys, tidx, tlist, borrow=False):
 # ---------- ECP Assistant Election Commissioner (BS-17): mock test in the ECP's syllabus (owner's copy of the syllabus, 13 Dec 2026) ----------
 # MCQ test 100 marks, 60% to pass: English 10, Islamiat 10, Current Affairs 10, Pakistan Affairs 10, GK 10, Intelligence/IQ 15,
 # Constitution 15, Elections Act 2017 20; then an English essay (about 1,500 words, 2 hours, one of 10 topics). Time for the MCQ test
-# is not given: 100 minutes is our assumption.
+# is not given in the syllabus; the ECP's 2025 paper (past_ecp.py) had 100 MCQs in 100 minutes, in this order of subjects.
 ECP_SYL = [('English', 10), ('Islamiat', 10), ('Current Affairs', 10), ('Pakistan Affairs', 10), ('General Knowledge', 10),
            ('Intelligence/IQ', 15), ('Constitution of Pakistan', 15), ('The Elections Act 2017', 20)]
 assert sum(n for _, n in ECP_SYL) == 100
@@ -1498,7 +1508,7 @@ if ELA:
      ('General Knowledge', 10, _ek([('General', 'General Knowledge'), ('Geography', 'Countries and Capitals'), ('General', 'Famous Inventions, Discoveries, Laws and Theories'), ('General', 'Famous Firsts: World and Pakistan')]), ['general-knowledge', 'everyday-science', 'geography']),
      ('Intelligence/IQ', 15, _ek(every(MART_SUBJ['logical']) + every(MART_SUBJ['quant'])) if MART_SUBJ else [], ['logical-reasoning', 'analogies', 'sequences', 'arithmetic']),
      ('Constitution of Pakistan', 15, _ek(every('Constitutional Law')), ['constitution']),
-     ('The Elections Act 2017', 20, _ek(every(ELA_NAME)), [])]
+     ('The Elections Act 2017', 20, _ek(every(ELA_NAME) + [(PAST_SUBJ, 'Elections Act 2017')]), [])]
     assert [(a[0], a[1]) for a in ECP_AREAS] == ECP_SYL
     _ecp_tbl = ('<h3>The ECP’s syllabus for the MCQ test</h3><div class="scroll"><table><thead><tr><th>Subject</th><th class="num">Marks</th><th>Prepare on Justujuu</th></tr></thead><tbody>'
         + ''.join(f'<tr><td>{e(n)}</td><td class="num">{m}</td><td>{l}</td></tr>' for (n, m), l in zip(ECP_SYL, [
@@ -1516,11 +1526,11 @@ if ELA:
       'intro': 'The Election Commission of Pakistan is recruiting 14 Assistant Election Commissioners (BS-17). The written test has two parts: a 100-mark MCQ test in eight subjects, with 60% to pass, and an English essay. The Elections Act 2017 carries the most marks (20), then the Constitution and intelligence/IQ (15 each). This mock follows the ECP’s marks for each subject.',
       'facts': [('Posts', '14 Assistant Election Commissioners (BS-17): open merit 12, female 1, non-Muslim 1'), ('Last date to apply', '31 December 2026, online on jobs.ecp.gov.pk'),
                 ('MCQ test', '100 marks: English 10, Islamiat 10, Current Affairs 10, Pakistan Affairs 10, General Knowledge 10, Intelligence/IQ 15, Constitution of Pakistan 15, Elections Act 2017 20'),
-                ('Passing marks', '60%'), ('English essay', 'About 1,500 words on one of ten topics, in 2 hours'), ('Time for the MCQ test', 'Not given in the syllabus; this mock allows 100 minutes')],
+                ('Passing marks', '60%'), ('English essay', 'About 1,500 words on one of ten topics, in 2 hours'), ('Time for the MCQ test', '100 MCQs in 100 minutes, as in the ECP’s 2025 paper')],
       'source': 'The ECP’s syllabus for the post of Assistant Election Commissioner (BS-17) and its job portal (jobs.ecp.gov.pk), December 2026. Confirm the test date and pattern on the ECP’s website.',
-      'extra': _ecp_tbl + '<p><a class="btn ghost" href="../ecp-assistant-election-commissioner-2026.html">The post: eligibility and how to apply</a></p>',
+      'extra': _ecp_tbl + '<p><a class="btn" href="../past-papers/ecp-aec-2025.html">The ECP’s 2025 paper, with answers</a> <a class="btn ghost" href="../ecp-assistant-election-commissioner-2026.html">The post: eligibility and how to apply</a></p>',
       'full': 100, 'mins': 100, 'pass': 60, 'areas': ECP_AREAS,
-      'note': 'Marks for each subject are the ECP’s. The time (100 minutes) and the mix of questions inside each subject are our assumption, and the ECP has not said whether wrong answers lose marks.'})
+      'note': 'Marks for each subject are the ECP’s, and 100 MCQs in 100 minutes is the pattern of its 2025 paper. The mix of questions inside each subject is our estimate, and the ECP has not said whether wrong answers lose marks.'})
 
 for ex in EXAMS:
     tlist, tidx, areas = [], {}, []
@@ -1605,7 +1615,7 @@ UPCOMING = [
   'links': [('spsc-jobs-advt-09-2026.html', 'All posts and how to apply')]},
  {'org': 'ECP', 'title': 'Assistant Election Commissioner (BS-17): 14 posts', 'sub': 'Election Commission of Pakistan · MCQ test (Elections Act 2017 20 marks) + English essay · age 18 to 30', 'new': True,
   'phases': [('2026-12-31', 'Last date to apply: 31 December 2026 (online on jobs.ecp.gov.pk)'), ('2027-06-30', 'Test and interview: the ECP will call short-listed candidates')],
-  'links': [('exams/ecp-assistant-election-commissioner.html', 'AEC mock test'), ('elections-act-2017.html', 'Elections Act 2017 notes'), ('ecp-assistant-election-commissioner-2026.html', 'Post and how to apply')]},
+  'links': [('exams/ecp-assistant-election-commissioner.html', 'AEC mock test'), ('past-papers/ecp-aec-2025.html', '2025 paper'), ('elections-act-2017.html', 'Elections Act 2017 notes'), ('ecp-assistant-election-commissioner-2026.html', 'Post and how to apply')]},
  {'org': 'KPPSC', 'title': 'KPPSC Advertisement 10/2026: 176 posts', 'sub': 'Sub Accountant, Forest and Wildlife Officers, Veterinary Officers, Assistant District Attorney and more · preparation coming soon', 'new': True,
   'phases': [('2026-12-17', 'Last date to apply: 17 December 2026, 5:00 pm (online on kppsc.gov.pk)'), ('2027-06-30', 'KPPSC tests: call letters on kppsc.gov.pk; preparation on Justujuu coming soon')],
   'links': [('kppsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
@@ -1881,7 +1891,7 @@ exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div 
 
 # ---------- past papers ----------
 if PAST:
-    PP_NOTE = '<p class="notice">These questions were collected from past-paper archives and candidates\' recollections. We have checked the answers, but they are not official PPSC papers or answer keys, and some papers are incomplete.</p>'
+    PP_NOTE = '<p class="notice">These questions were collected from past-paper archives, copies of papers and candidates\' recollections, and typed again in our words. We have checked the answers, but they are not official papers or answer keys of PPSC or any other commission, and some papers are incomplete.</p>'
     for sj in PAST:
         sj['slug'] = slugify(sj['name'])
         sj['path'] = f'past-papers/{sj["slug"]}.html'
@@ -1894,7 +1904,8 @@ if PAST:
     papers = {}
     for q in allp: papers.setdefault(q['src'], []).append(q)
     pms_papers = sorted([k for k in papers if pkey(k)[0] == 'pms'], key=lambda k: (-pkey(k)[1], k))
-    other_papers = sorted([k for k in papers if pkey(k)[0] != 'pms'], key=lambda k: (-int((re.findall(r'(20\d\d)', k) or ['0'])[0]), k))
+    ecp_papers = sorted([k for k in papers if k.startswith('ECP ')], reverse=True)
+    other_papers = sorted([k for k in papers if pkey(k)[0] != 'pms' and k not in ecp_papers], key=lambda k: (-int((re.findall(r'(20\d\d)', k) or ['0'])[0]), k))
     paper_slug = lambda k: slugify(k.replace('PMS GK', 'pms-gk'))
 
     def pp_article(i, q, show_subject=False):
@@ -1926,8 +1937,10 @@ if PAST:
     # subject pages
     for sj in PAST:
         html_q = ''.join(pp_article(i + 1, q) for i, q in enumerate(sj['qs']))
-        pp_page(sj['path'], f'{sj["name"]} Past Paper MCQs: PMS and PPSC | Justujuu', f'{sj["name"]}: Past Paper MCQs',
-                f'{e(sj["name"])} questions that appeared in PMS General Knowledge and other PPSC papers, with answers. Each question shows the paper it came from.',
+        _ecp_only = all(q['src'].startswith('ECP ') for q in sj['qs'])
+        pp_page(sj['path'], f'{sj["name"]} Past Paper MCQs: ' + ('ECP Assistant Election Commissioner' if _ecp_only else 'PMS and PPSC') + ' | Justujuu', f'{sj["name"]}: Past Paper MCQs',
+                (f'{e(sj["name"])} questions from the Election Commission’s paper for Assistant Election Commissioners, with answers and explanations.' if _ecp_only else
+                 f'{e(sj["name"])} questions that appeared in PMS General Knowledge, other PPSC papers and the ECP’s Assistant Election Commissioner paper, with answers. Each question shows the paper it came from.'),
                 html_q, crumb + f' › {e(sj["name"])}', f'Past papers: {sj["name"]}', 'Past papers', f'{sj["name"]} MCQs from real PMS and PPSC past papers, with answers and the paper each question came from. Practise free or attempt them as a test.', urdu=sj['ur'], single_topic=f'Past papers: {sj["name"]}')
     # PMS paper pages
     def pp_status(k):
@@ -1941,6 +1954,15 @@ if PAST:
         pp_page(f'past-papers/{paper_slug(k)}.html', f'{k} Past Paper MCQs with Answers | Justujuu', f'{k} Past Paper',
                 f'Questions from the {e(k)} paper, with answers. <b>{pp_status(k)}.</b> The questions were rebuilt from archives and candidates\' recollections, in our wording; this is not an official PPSC paper or key. Attempt them as a test, with a subject-wise analysis.',
                 html_q, crumb + f' › {e(k)}', f'{k} past paper', 'Past papers', f'{k} past paper MCQs with answers. Attempt the real PMS General Knowledge questions free on Justujuu.', urdu=urdu)
+    # ECP papers (Assistant Election Commissioner): one page each, in the order of the paper, with a subject-wise analysis
+    import past_ecp
+    for k in ecp_papers:
+        qs = sorted(papers[k], key=lambda q: q['n'])
+        html_q = ''.join(pp_article(i + 1, q, True) for i, q in enumerate(qs))
+        pp_page(f'past-papers/{paper_slug(k)}.html', f'{past_ecp.PAPER_TITLE} Past Paper MCQs with Answers | Justujuu', f'{past_ecp.PAPER_TITLE}: Past Paper',
+                'The Election Commission’s MCQ paper for Assistant Election Commissioners: 100 MCQs in 100 minutes, in the order English, Islamiat, current affairs, Pakistan affairs and general knowledge, intelligence, the Constitution and the Elections Act 2017. '
+                'Every question is typed again in our words, with the answer checked and an explanation; a few questions that were unclear or had no single right answer are left out. Attempt it as a test for a subject-wise analysis, then take the <a href="../exams/ecp-assistant-election-commissioner.html">full AEC mock test</a>.',
+                html_q, crumb + f' › {e(past_ecp.PAPER_TITLE)}', f'{past_ecp.PAPER_TITLE} past paper', 'Past papers', f'{past_ecp.PAPER_TITLE} paper MCQs with answers and explanations: English, Islamiat, current affairs, IQ, the Constitution and the Elections Act 2017. Attempt it free as a test.')
     # other PPSC papers: one page grouped by paper
     groups, i = '', 0
     for k in other_papers:
@@ -1969,6 +1991,7 @@ if PAST:
 <section class="band" id="pms"><div class="wrap"><h2>PMS General Knowledge papers</h2><p class="note">Pick a year and attempt it as a test.</p><div class="grid">{pms_cards}</div></div></section>
 <section class="band soft"><div class="wrap"><div id="testmount" data-src="data/exam-past-papers.json" data-title="Past papers mock" data-subject="Past papers" data-path="past-papers.html"></div></div></section>
 <section class="band" id="subjects"><div class="wrap"><h2>By subject</h2><div class="grid">{subj_cards}</div></div></section>
+{"".join(f'<section class="band" id="ecp"><div class="wrap"><h2>Election Commission of Pakistan</h2><p class="note">The MCQ paper for Assistant Election Commissioners (B-17), in the order of the paper.</p><div class="grid"><a class="card" href="past-papers/{paper_slug(k)}.html"><h3>{e(past_ecp.PAPER_TITLE)}</h3><p><span class="badge" style="background:var(--blue)">Real paper · typed again in our words</span></p><p>Attempt it as a test, with explanations</p></a></div></div></section>' for k in ecp_papers)}
 <section class="band soft" id="ppsc"><div class="wrap"><h2>Other PPSC papers</h2><p class="note">Recent PPSC tests for police, assistant, clerk, inspector and other posts.</p><div class="chips">{other_links}</div><div class="btns" style="margin-top:16px"><a class="btn" href="past-papers/other-ppsc-papers.html">Open all PPSC papers</a></div></div></section>
 <section class="band" id="css"><div class="wrap"><h2>CSS past papers</h2><p class="note">FPSC's own question papers for the CSS compulsory subjects, 2023 to 2026, with links to practise each paper here.</p><div class="btns"><a class="btn" href="css-past-papers.html">Open CSS past papers</a><a class="btn ghost" href="css-syllabus.html">CSS syllabus</a></div></div></section>
 <section class="band soft"><div class="wrap">{PP_NOTE}</div></section>
@@ -3343,8 +3366,8 @@ write('kppsc-jobs-advt-10-2026.html', page('kppsc-jobs-advt-10-2026.html', f'KPP
 # ---------- ECP: Assistant Election Commissioner (BS-17), 14 posts (owner's screenshots of jobs.ecp.gov.pk JobID 221, 13 Dec 2026) ----------
 ECP_QUOTA = [('Open merit', 12), ('Female quota', 1), ('Non-Muslim (minority) quota', 1)]
 assert sum(n for _, n in ECP_QUOTA) == 14
-_ecp_prep = (f'''<div class="soonbox" style="background:var(--soft);border-color:var(--teal)"><b>✅ Test preparation is ready</b><p>A full mock test in the ECP’s syllabus, and notes and MCQs on the Elections Act 2017, the biggest part of the test.</p><div class="btns"><a class="btn red" href="exams/ecp-assistant-election-commissioner.html">AEC mock test (100 MCQs)</a><a class="btn ghost" href="elections-act-2017.html">Elections Act 2017 notes and MCQs</a></div></div>
-<h2 style="margin-top:26px">The test: ECP’s syllabus</h2><p>An MCQ test of 100 marks (passing marks <b>60%</b>), then an English essay.</p>
+_ecp_prep = (f'''<div class="soonbox" style="background:var(--soft);border-color:var(--teal)"><b>✅ Test preparation is ready</b><p>A full mock test in the ECP’s syllabus, and notes and MCQs on the Elections Act 2017, the biggest part of the test.</p><div class="btns"><a class="btn red" href="exams/ecp-assistant-election-commissioner.html">AEC mock test (100 MCQs)</a><a class="btn" href="past-papers/ecp-aec-2025.html">The ECP’s 2025 paper with answers</a><a class="btn ghost" href="elections-act-2017.html">Elections Act 2017 notes and MCQs</a></div></div>
+<h2 style="margin-top:26px">The test: ECP’s syllabus</h2><p>An MCQ test of 100 marks (passing marks <b>60%</b>), then an English essay. The 2025 paper had <b>100 MCQs in 100 minutes</b>, one mark each, in the order of this table: <a href="past-papers/ecp-aec-2025.html">attempt it with answers</a>.</p>
 <div class="scroll"><table><thead><tr><th>Subject</th><th class="num">Marks</th></tr></thead><tbody>{"".join(f'<tr><td>{e(n)}</td><td class="num">{m}</td></tr>' for n, m in ECP_SYL)}<tr><td><b>Total</b></td><td class="num"><b>100</b></td></tr></tbody></table></div>
 <p><b>English essay:</b> about 1,500 words on one of ten given topics, in two hours. The ECP marks research-based knowledge as well as expression and style. Practise in the <a href="english/essay-corner.html">Essay corner</a>.</p>''' if ELA else '<div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b></div>')
 ecp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › ECP Assistant Election Commissioner</p>
@@ -3392,7 +3415,7 @@ if ELA:   # Elections Act 2017 hub: four topics, revision table, sources
         return out
     el_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › Elections Act 2017</p>
 <h1>Elections Act 2017: Notes and MCQs for the ECP Assistant Election Commissioner Test</h1>{ELA['intro']}
-<div class="btns"><a class="btn red" href="exams/ecp-assistant-election-commissioner.html">AEC mock test (100 MCQs)</a><a class="btn ghost" href="#revision">One-page revision table</a><a class="btn ghost" href="ecp-assistant-election-commissioner-2026.html">The post and how to apply</a></div></div></section>
+<div class="btns"><a class="btn red" href="exams/ecp-assistant-election-commissioner.html">AEC mock test (100 MCQs)</a><a class="btn" href="past-papers/ecp-aec-2025.html">ECP 2025 paper with answers</a><a class="btn ghost" href="#revision">One-page revision table</a><a class="btn ghost" href="ecp-assistant-election-commissioner-2026.html">The post and how to apply</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Read and practise, topic by topic</h2>{_el_rows()}
 <div class="btns" style="margin-top:18px"><a class="btn" href="mcqs/{slugify(ELA_NAME)}.html#testmount">Mixed test from all four topics</a></div></div></section>
 <section class="band soft" id="revision"><div class="wrap prose" style="max-width:1000px"><h2>One-page revision table</h2>{ELA['revision']}</div></section>

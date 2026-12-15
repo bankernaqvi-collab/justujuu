@@ -305,4 +305,5 @@ PAST_LABELS = {
  'Pakistan Studies': ['pakistan-affairs'], 'Current Affairs': ['current-affairs'], 'Islamic Studies and General Religion': ['islamic-studies'],
  'Geography': ['geography'], 'Basic Mathematics': ['maths', 'arithmetic'], 'English': ['english', 'english-vocabulary', 'english-grammar'], 'Urdu': ['urdu'],
  'Everyday Science': ['everyday-science', 'physical-sciences'], 'Basic Computer Studies': ['computer'], 'General Knowledge': ['general-knowledge', 'world-history'],
+ 'Elections Act 2017': ['elections-law'],
 }
