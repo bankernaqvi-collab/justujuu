@@ -173,6 +173,7 @@ READY = {
  'history-of-usa': [H('history-of-usa.html', 'Notes, MCQs and guide'), H('exams/css-history-of-usa.html', 'MCQ practice (20 MCQs)')],
  'punjabi': [H('punjabi-css.html', 'Notes, MCQs and guide (in Punjabi)'), H('exams/css-punjabi.html', 'MCQ practice (20 MCQs)')],
  'pashto': [H('pashto-css.html', 'Notes, MCQs and guide (in Pashto)'), H('exams/css-pashto.html', 'MCQ practice (20 MCQs)')],
+ 'public-administration': [H('public-administration-css.html', 'Notes, MCQs and guide'), H('exams/css-public-administration.html', 'MCQ practice')],
  'governance-and-public-policies': [H('governance-css.html', 'Notes, MCQs and guide'), H('exams/css-governance-public-policies.html', 'MCQ practice')],
  'economics': [H('economics-css.html', 'Notes, MCQs and guide'), H('exams/css-economics-paper-1.html', 'Paper I MCQ practice'), H('exams/css-economics-paper-2.html', 'Paper II MCQ practice')],
  'chemistry': [H('chemistry-css.html', 'Notes, MCQs and guide'), H('exams/css-chemistry-paper-1.html', 'Paper I MCQ practice'), H('exams/css-chemistry-paper-2.html', 'Paper II MCQ practice')],
