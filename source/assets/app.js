@@ -703,9 +703,14 @@ if (sm) {
     const u = Store.user;
     if (!u) { dm.innerHTML = '<p class="notice">Please <a href="" id="dlogin">log in</a> with your team account.</p>'; $('#dlogin').onclick = e => { e.preventDefault(); goLogin(); }; return; }
     const s = F();
-    let me;
-    try { me = await s.getDoc(s.doc(fb.db, 'staff', u.uid)); } catch (e) { me = null; }
-    if (!me || !me.exists()) {
+    let me, err = '';
+    try { me = await s.getDoc(s.doc(fb.db, 'staff', u.uid)); } catch (e) { me = null; err = e.code || e.message || 'error'; }
+    if (err) {
+      dm.innerHTML = `<p class="notice">Firebase did not allow this page to check the team list (${esc(err)}). This means the <b>new database rules are not published yet</b>: Firebase console → Firestore Database → <b>Rules</b> → replace everything with the new rules (they contain <code>match /staff</code> and <code>match /qa</code>) → <b>Publish</b>. Then reload this page.</p>
+        <p>Your account ID is <code style="user-select:all;word-break:break-all">${esc(u.uid)}</code></p>`;
+      return;
+    }
+    if (!me.exists()) {
       dm.innerHTML = `<p class="notice">This page is for the Justujuu team. Your account is not on the team list yet.</p>
         <p>Your account ID is <code style="user-select:all;word-break:break-all">${esc(u.uid)}</code></p>
         <p class="note">To add this account: Firebase console → Firestore Database → Data → <b>staff</b> collection → Add document → Document ID: the account ID above → field <b>name</b> (string): the name to show under answers, for example "Justujuu". Then reload this page.</p>`;
