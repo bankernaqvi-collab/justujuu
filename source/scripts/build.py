@@ -4451,6 +4451,11 @@ json.dump({"hosting": {"public": "public", "cleanUrls": True, "trailingSlash": F
 open(os.path.join(OUT, 'firestore.rules'), 'w').write('''rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    // The Justujuu team: a document staff/{uid} (made by hand in the Firebase console) marks an account that may answer questions.
+    function isStaff() {
+      return request.auth != null && exists(/databases/$(database)/documents/staff/$(request.auth.uid));
+    }
+
     // Each student can read and write only their own profile and results.
     match /users/{uid} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
@@ -4466,6 +4471,45 @@ service cloud.firestore {
         allow update: if false;
         allow delete: if request.auth != null && request.auth.uid == uid;
       }
+    }
+
+    // ---------- Ask Justujuu (students' questions) ----------
+    // staff/{uid}: only that person can read it (so the answer desk can check); never written from the site.
+    match /staff/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
+    }
+    // askers/{uid}: time of a student's last question; one question every 2 minutes.
+    match /askers/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['last']) && request.resource.data.last == request.time;
+      allow update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['last']) && request.resource.data.last == request.time
+        && resource.data.last < request.time - duration.value(2, 'm');
+      allow delete: if false;
+    }
+    // questions/{id}: what students send. Private: the student who asked and the team can read it.
+    match /questions/{id} {
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'q', 'cat', 'page', 'ptitle', 'ctx', 'at', 'status'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && request.resource.data.at == request.time
+        && request.resource.data.q is string && request.resource.data.q.size() >= 10 && request.resource.data.q.size() <= 1500
+        && request.resource.data.name is string && request.resource.data.name.size() <= 40
+        && request.resource.data.cat in ['pms', 'css', 'jobs', 'hec', 'study', 'career', 'other']
+        && request.resource.data.page is string && request.resource.data.page.size() <= 200
+        && request.resource.data.ptitle is string && request.resource.data.ptitle.size() <= 200
+        && request.resource.data.ctx is string && request.resource.data.ctx.size() <= 700
+        && getAfter(/databases/$(database)/documents/askers/$(request.auth.uid)).data.last == request.time;
+      allow read: if request.auth != null && (resource.data.uid == request.auth.uid || isStaff());
+      allow update, delete: if isStaff();
+    }
+    // qa/{id}: published questions and answers, shown on the site. Anyone may read; only the team writes.
+    match /qa/{id} {
+      allow read: if true;
+      allow write: if isStaff();
     }
   }
 }
