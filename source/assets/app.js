@@ -711,9 +711,10 @@ if (sm) {
       return;
     }
     if (!me.exists()) {
-      dm.innerHTML = `<p class="notice">This page is for the Justujuu team. Your account is not on the team list yet.</p>
-        <p>Your account ID is <code style="user-select:all;word-break:break-all">${esc(u.uid)}</code></p>
+      dm.innerHTML = `<p class="notice">The rules are working, but Firebase found no team entry with exactly this ID: <b>staff / ${esc(u.uid)}</b>. The Document ID in Firebase must match it letter for letter (capital O and zero 0 look alike), with no space before or after.</p>
+        <p>Your account ID is <code style="user-select:all;word-break:break-all">${esc(u.uid)}</code> <button type="button" class="btn ghost" id="copyuid">Copy my ID</button> <span id="copied"></span></p>
         <p class="note">To add this account: Firebase console → Firestore Database → Data → <b>staff</b> collection → Add document → Document ID: the account ID above → field <b>name</b> (string): the name to show under answers, for example "Justujuu". Then reload this page.</p>`;
+      $('#copyuid').onclick = async () => { try { await navigator.clipboard.writeText(u.uid); $('#copied').textContent = 'Copied. Now paste it in Firebase with Ctrl+V.'; } catch (e) { $('#copied').textContent = 'Select the ID and press Ctrl+C.'; } };
       return;
     }
     const staffName = (me.data().name || 'Justujuu').slice(0, 60);
