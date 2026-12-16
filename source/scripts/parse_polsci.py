@@ -67,7 +67,11 @@ def mcqs():
             if m and not t.startswith('('):
                 cur = {'n': int(m.group(1)), 'q': m.group(2).strip(), 'src': m.group(3) or '', 'o': {}}
                 pend[cur['n']] = cur; continue
-            for L, txt in re.findall(r'\(([A-D])\)\s*(.*?)(?=\t*\([A-D]\)|$)', t):
+            found = re.findall(r'\(([A-D])\)\s*(.*?)(?=\t*\([A-D]\)|$)', t)
+            if any(not x.strip() for _, x in found) or [L for L, _ in found] != sorted(L for L, _ in found):
+                # an option that names others, e.g. "(D) Both (A) and (B)": split only where a tab or the line start comes before the letter
+                found = re.findall(r'(?:^|\t+)\(([A-D])\)\s*(.*?)(?=\t+\([A-D]\)|$)', t)
+            for L, txt in found:
                 cur['o'][L] = txt.strip()
             continue
         # answers

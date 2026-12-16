@@ -19,6 +19,7 @@ LABELS = {
  'political-science': ('Political science', 'Political thought, concepts, institutions, forms of government and comparative political systems'),
  'international-relations': ('International relations', 'IR theory, power and security, the world wars, the Cold War, diplomacy, arms control and foreign policy'),
  'pakistan-affairs': ('Pakistan affairs', 'History, the freedom movement, leaders, constitution and polity of Pakistan'),
+ 'economics': ('Economics (CSS level)', 'Micro and macroeconomics, money and banking, public finance, trade and development'),
  'economy': ('Economy of Pakistan', 'Pakistan’s economy, development, budget and the IMF'),
  'islamic-studies': ('Islamic Studies', 'Quran, Hadith, Seerah, beliefs, pillars and Islamic history'),
  'ethics': ('Ethics', 'Moral philosophy, moral theories, ethics and society, and the moral teachings of world religions'),
@@ -158,6 +159,8 @@ RULES = [
  ('Environmental Science for CSS', None, ['environment']),
  ('Physics for CSS', None, ['physics']),
  ('Chemistry for CSS', None, ['chemistry']),
+ ('Economics for CSS', None, ['economics']),
+ ('Economics for CSS', r'^(Definition and Measurement|Planning Experience|Agricultural Development|Industrial Development|Role of Foreign Trade|Privatization|Interest-Free|Energy Policy|Social Sector|Major Issues)', ['economy']),
  ('Food Sciences', None, ['food-sciences', 'everyday-science']),
  ('Computer Science and Information Technology', None, ['computer']),
  ('Computer Science and Information Technology', r'Hardware|Basic Computer', ['computer-basics']),
@@ -290,7 +293,7 @@ AREA_LABELS = {
 # How the labels are grouped on the "Practise by skill" page (skills.html). Every label must appear once.
 GROUPS = [
  ('Current affairs and general knowledge', ['current-affairs', 'current-affairs-2026', 'international-organizations', 'general-knowledge', 'books-authors', 'world-history', 'sports', 'awards', 'geography', 'geography-pakistan']),
- ('Pakistan, economy, Islamic Studies and Ethics', ['pakistan-affairs', 'economy', 'islamic-studies', 'ethics']),
+ ('Pakistan, economy, Islamic Studies and Ethics', ['pakistan-affairs', 'economy', 'economics', 'islamic-studies', 'ethics']),
  ('Political science and international relations', ['political-science', 'international-relations']),
  ('Sciences', ['everyday-science', 'physical-sciences', 'physics', 'chemistry', 'biological-sciences', 'environment', 'food-sciences']),
  ('Computer and IT', ['computer', 'computer-basics', 'ms-office', 'networking', 'information-security', 'latest-it']),
