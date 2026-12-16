@@ -344,6 +344,39 @@ if PAD:
     for t in PAD['topics']:
         if t['qs'] and t['notes']: NOTES[f"{PAD_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
 
+# ---------- Pakistan's economy in numbers (owner's statistics sheet, Nov 2026; parse_econstats.py -> econ_stats.json) ----------
+# One page, pakistan-economy-statistics.html, plus a highlighted box (econ_box) on the economy hubs, subject and notes pages,
+# the PMS corner, the PMS GK plan, the notes corner and the economy exam pages.
+_ESF = os.path.join(os.path.dirname(SRC_JSON), 'econ_stats.json')
+ECS = json.load(open(_ESF, encoding='utf-8')) if os.path.exists(_ESF) else None
+ECS_PAGE = 'pakistan-economy-statistics.html'
+def _es(ind, col=1):
+    for p in ECS['parts']:
+        for sec in p['sections']:
+            for r in sec['rows']:
+                if r[0].startswith(ind): return r[col]
+    raise KeyError(ind)
+def econ_box(up='', wrap=True):
+    if not ECS: return ''
+    inner = (f'<a class="statbox" href="{up}{ECS_PAGE}"><span class="sbi" aria-hidden="true">📊</span><span class="sbt"><b><span class="new">NEW</span>Pakistan’s economy in numbers, 2025-26</b>'
+             f'<span>GDP growth {_es("Real GDP growth")} · inflation {_es("Average national consumer price")} · remittances ${_es("Overseas worker remittances")} billion · '
+             f'public debt {_es("Gross public debt as a share")} of GDP · poverty {_es("National poverty rate")}. Official figures with last year’s for comparison, updated November 2026.</span></span>'
+             f'<span class="sbgo">See all the figures ›</span></a>')
+    return f'<section class="band statband"><div class="wrap">{inner}</div></section>\n' if wrap else inner
+def _with_econ(body, up='', after=1):
+    if not ECS: return body
+    i = -1
+    for _ in range(after): i = body.find('</section>', i + 1)
+    return body if i < 0 else body[:i + 10] + '\n' + econ_box(up) + body[i + 10:]
+ECON_NOTES = {('Current Affairs', 'Economic Issues')}
+def _econ_topic(sname, tname):
+    if sname == 'Pakistan Economy and Development': return True
+    if ECN and sname == ECN_NAME: return any(t['name'] == tname and t.get('paper') == 'II' for t in ECN['topics'])
+    if PAF and sname == PAF_NAME: return tname.startswith(('Economic', 'Prevailing Social Problems'))
+    if CSCA and sname == CSCA_NAME: return tname in ('Economic Affairs of Pakistan', 'Social Affairs of Pakistan')
+    if PS2 and sname == PS2_NAME: return tname.startswith('Economic')
+    return (sname, tname) in ECON_NOTES
+
 # ---------- International Affairs for PMS (owner's PPSC CCE Paper IX notes + MCQs, 11 Dec 2026; parse_intaffairs.py -> intaffairs.json) ----------
 # 30 syllabus topics in three parts. Topics that have MCQs are ordinary topics; the others (Part C until its MCQs come) are a
 # notes-only book, so they move to ordinary topics by themselves once their questions are in the file. Placed after International Relations.
@@ -790,7 +823,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
             nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'feedback.html', 'Feedback', 'feedback'), nav(root + 'ask.html', '🙋 Ask a question', 'ask')]
     navs = ''.join(main)   # the strip: exam corners first; everything else is under "More"
     navs_all = ''.join(main[:7] + [nav(root + 'hat.html', 'HAT', 'hat'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[7],
-                       nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), main[8]]
+                       nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), nav(root + ECS_PAGE, '📊 Economy in numbers', 'notes'), main[8]]
                        + [nav(root + 'law.html', 'Law', 'law'), nav(root + 'skills.html', 'Practise by skill', 'skills'), nav(root + 'revision.html', 'My revision', 'rev'),
                           nav(root + 'search.html', 'Search', 'search'), nav(root + 'app.html', 'Get the app', 'app'), main[10], main[9], nav(YT, 'YouTube', 'yt', True)])
     appbar = '' if path == 'app.html' else (f'<div class="appbar" role="region" aria-label="Justujuu app"><div class="wrap">'
@@ -1688,6 +1721,10 @@ if ELA:
       'full': 100, 'mins': 100, 'pass': 60, 'areas': ECP_AREAS,
       'note': 'Marks for each subject are the ECP’s, and 100 MCQs in 100 minutes is the pattern of its 2025 paper. The mix of questions inside each subject is our estimate, and the ECP has not said whether wrong answers lose marks.'})
 
+for ex in EXAMS:   # the economy statistics page, highlighted on the economy exam pages
+    if ex['slug'] in ('ppsc-pms-pakistan-economy-and-development', 'css-economics-paper-1', 'css-economics-paper-2', 'css-pakistan-affairs', 'css-current-affairs'):
+        ex['extra'] = econ_box('../', wrap=False) + ex.get('extra', '')
+
 for ex in EXAMS:
     tlist, tidx, areas = [], {}, []
     ex['xareas'] = []
@@ -1858,6 +1895,7 @@ for s in data:
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
+    if s['name'] in ('Pakistan Economy and Development', ECN_NAME): body = _with_econ(body, '../')
     write(f'mcqs/{s["slug"]}.html', page(f'mcqs/{s["slug"]}.html', 'Supreme Court Jobs 2026: Notes and MCQs for Every Post | Justujuu' if s.get('scp') else 'Political Science for CSS and PMS: Notes and MCQs | Justujuu' if s.get('polsci') else 'International Relations for CSS: Notes and MCQs | Justujuu' if s.get('ir') else 'History of USA for CSS: Notes and MCQs | Justujuu' if s.get('usa') else 'Environmental Science for CSS: Notes and MCQs | Justujuu' if s.get('env') else 'Physics for CSS: Notes and MCQs on the FPSC Syllabus | Justujuu' if s.get('phy') else 'Chemistry for CSS: Notes and MCQs on the FPSC Syllabus | Justujuu' if s.get('chm') else 'Economics for CSS: Notes and MCQs on the FPSC Syllabus | Justujuu' if s.get('ecn') else 'Governance and Public Policies for CSS: Notes and MCQs | Justujuu' if s.get('gov') else 'Public Administration for CSS: Notes and MCQs | Justujuu' if s.get('pad') else 'Punjabi for CSS: Notes and MCQs in Punjabi | Justujuu' if s.get('pj') else 'Pashto for CSS: Notes and MCQs in Pashto | Justujuu' if s.get('ps') else 'Islamic Studies for CSS: Notes and MCQs on the FPSC Syllabus | Justujuu' if s.get('islc') else 'CSS English Precis and Composition: Notes and MCQs | Justujuu' if s.get('epc') else 'PMS International Affairs (Paper IX): Notes and MCQs | Justujuu' if s.get('ia') else 'CSS Pakistan Affairs: Notes and MCQs on the FPSC Syllabus | Justujuu' if s.get('paf') else 'CSS Current Affairs: Notes and MCQs on the FPSC Syllabus | Justujuu' if s.get('csca') else 'PMS Urdu (Paper V): Notes and MCQs in Urdu | Justujuu' if s.get('pmsu') else 'PMS Ethics for Non-Muslim Candidates (Paper VI): Notes and MCQs | Justujuu' if s.get('eth') else 'Pakistan Studies-II (PMS Paper VIII): Notes and MCQs | Justujuu' if s.get('ps2') else 'Islamic Studies for CSS and PMS: Notes and MCQs | Justujuu' if s.get('islcp') else 'CSS General Science and Ability: Notes and MCQs | Justujuu' if s.get('gsa') else f'{s["name"]} MCQs with Answers for PPSC, PMS, CSS | Justujuu',
           f'Free {s["name"]} MCQs with answers, topic by topic. Practise free or take a timed test for PPSC, PMS and CSS.', body, SEC(s, '')[2], urdu=s['ur']))
 
@@ -1907,6 +1945,7 @@ for s in data:
 <section class="band"><div class="wrap"><article class="notes prose"{ur}>{nh}</article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="{t["slug"]}.html#testmount">Test yourself on this topic</a></div>{nav}</div></section>
 {yt_band()}"""
+            if _econ_topic(s['name'], t['name']): nbody = _with_econ(nbody, '../../')
             if s.get('gat'):
                 write(t['npath'], page(t['npath'], f'{heading}: LAW-GAT Study Notes | Justujuu', f'LAW-GAT study notes on {t["name"]}, following the HEC syllabus, with MCQs and legal references.', nbody, 'gat'))
             elif s.get('scp'):
@@ -2224,7 +2263,7 @@ for sj in data:
 chips = ''.join(f'<a href="#{sj["slug"]}">{e(sj["name"])}</a>' for sj in data if any(t['note'] for t in sj['topics']))
 write('notes.html', page('notes.html', 'Free Study Notes for PMS, PPSC and CSS | Justujuu', 'Free study notes for every PMS General Knowledge topic, Pakistan Economy, Urdu, Constitutional Law and 18 leading constitutional cases.',
   f"""<section class="band pagehead"><div class="wrap"><h1>Study notes corner</h1><p>Fact-packed notes for every PMS General Knowledge topic, PMS compulsory Pakistan Economy and Urdu, Constitutional Law chapters and leading constitutional cases. Read a topic, then test yourself on it straight away.</p>
-<div class="chips" style="margin-top:14px">{chips}<a href="english.html">CSS English</a></div></div></section>{groups}
+<div class="chips" style="margin-top:14px">{chips}<a href="english.html">CSS English</a></div></div></section>{econ_box()}{groups}
 <section class="band{" soft" if groups.count('<section') % 2 else ""}" id="css-english"><div class="wrap"><h2>CSS English: Essay and Precis &amp; Composition</h2><div class="topic"><a class="t" href="english.html">Complete CSS English module: notes, exercises with checking, mock papers and a progress report</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="english/start-here.html">Start</a></div></div></section>{yt_band()}""", 'notes'))
 
 # ---------- CSS English module (notes, interactive exercises, progress tracking) ----------
@@ -3259,6 +3298,7 @@ if PAF:   # CSS Pakistan Affairs hub: all 28 syllabus topics in five groups; MCQ
 <li>For the written part, answer with an outline, dates, figures and a clear argument; the notes give model outlines and the themes of past CSS questions.</li></ul>
 <p>See every syllabus topic with the Justujuu pages that cover it on the <a href="css-syllabus.html#pa">CSS syllabus page</a>. Also useful: {sjl('Pre-Partition History', 'Pre-Partition History')}, {sjl(PS2_NAME, 'Pakistan Studies II') if PS2 else ''} and {sjl('Pakistan Economy and Development', 'Pakistan Economy')}.</p></div></section>
 {yt_band()}"""
+    paf_body = _with_econ(paf_body)
     write('pakistan-affairs.html', page('pakistan-affairs.html', 'CSS Pakistan Affairs: Notes, MCQs and Guide (FPSC Syllabus) | Justujuu',
           'Free CSS Pakistan Affairs preparation: notes on all 28 FPSC syllabus topics, MCQs with explanations including past CSS questions, and a 20-MCQ practice test.', paf_body, 'css'))
 if CSCA:   # CSS Current Affairs hub: all 34 syllabus heads by part
@@ -3287,6 +3327,7 @@ if CSCA:   # CSS Current Affairs hub: all 34 syllabus heads by part
 <li>Current affairs change every week: read <a href="international-events.html">International Events</a> for the latest on the big stories, and the <a href="mcqs/current-affairs.html">Current Affairs</a> MCQs for more practice.</li></ul>
 <p>See every syllabus head with all the Justujuu pages that cover it on the <a href="css-syllabus.html#ca">CSS syllabus page</a>. Also useful: <a href="pakistan-affairs.html">Pakistan Affairs</a>, {sjl('International Organizations', 'International Organizations')} and {sjl('Pakistan Economy and Development', 'Pakistan Economy')}.</p></div></section>
 {yt_band()}"""
+    cs_body = _with_econ(cs_body)
     write('css-current-affairs.html', page('css-current-affairs.html', 'CSS Current Affairs: Notes, MCQs and Guide (FPSC Syllabus) | Justujuu',
           'Free CSS Current Affairs preparation: notes on all 34 heads of the FPSC syllabus, MCQs with explanations including past CSS questions, and a 20-MCQ practice test.', cs_body, 'css'))
 if IA:   # PMS International Affairs hub: all thirty syllabus topics by part; MCQ topics and notes-only chapters
@@ -3396,6 +3437,75 @@ if GOV:   # Governance and Public Policies hub: eleven sections in three groups,
 {yt_band()}"""
     write('governance-css.html', page('governance-css.html', 'Governance and Public Policies for CSS: Notes, MCQs and Guide (FPSC Syllabus) | Justujuu',
           'Free CSS Governance and Public Policies preparation: notes on all eleven sections of the FPSC syllabus with Pakistan’s latest facts, MCQs with explanations including past CSS questions, and a 20-MCQ practice.', gov_body, 'css'))
+if ECS:   # Pakistan's economy in numbers: key-figure tiles, revised figures, eight tables with the change, official sources
+    def _num(v):
+        v = v.replace('−', '-').replace(',', '').replace('+', '').replace('%', '').strip()
+        try: return float(v)
+        except ValueError: return None
+    def _chg(a, b):
+        x, y = _num(a), _num(b)
+        if x is None or y is None: return ''
+        if '%' in a:
+            d = round(x - y, 2)
+            return ('▲ ' if d > 0 else '▼ ' if d < 0 else '') + f'{abs(d):g} pts'
+        if x < 0 <= y or y < 0 <= x: return 'Surplus to deficit' if x < 0 else 'Deficit to surplus'
+        if y == 0: return ''
+        d = round((x - y) / abs(y) * 100, 1)
+        return ('▲ ' if d > 0 else '▼ ' if d < 0 else '') + f'{abs(d):g}%'
+    # key figures: (label, indicator in the sheet, unit prefix, unit suffix, True if a rise is good)
+    ES_KEY = [('Real GDP growth', 'Real GDP growth', '', '', True),
+              ('Average inflation (CPI)', 'Average national consumer price', '', '', False),
+              ('Income per person', 'Gross national income per person', '$', '', True),
+              ('Workers’ remittances', 'Overseas worker remittances', '$', ' bn', True),
+              ('Current account', 'Current account balance', '$', ' m', True),
+              ('SBP reserves (30 June)', 'Foreign exchange reserves held by the State Bank', '$', ' bn', True),
+              ('Public debt', 'Gross public debt as a share of GDP', '', ' of GDP', False),
+              ('Overall budget deficit', 'Overall budget deficit as a share', '', ' of GDP', False),
+              ('Primary surplus', 'Primary surplus as a share', '', ' of GDP', True),
+              ('FBR tax collection', 'Federal Board of Revenue tax', 'Rs', ' tr', True),
+              ('Unemployment (LFS)', 'Unemployment rate', '', '', False),
+              ('Poverty rate', 'National poverty rate', '', '', False)]
+    _fy = lambda c: re.sub(r'FY ?(\d{4})-\d\d(\d\d)', r'FY \1-\2', c)
+    def _yr(ind):
+        for p in ECS['parts']:
+            for sec in p['sections']:
+                if any(r[0].startswith(ind) for r in sec['rows']): return sec['cols'][1].split(' ')[0], sec['cols'][2].split(' ')[0]
+    tiles = ''
+    for lab, ind, pre, suf, up_good in ES_KEY:
+        a, b = _es(ind, 1), _es(ind, 2)
+        x, y = _num(a), _num(b)
+        good = (x > y) == up_good if x != y else None
+        y1, y0 = _yr(ind)
+        fmt = lambda v: (('−' if v.startswith(('−', '-')) else '') + pre + v.lstrip('−-+')) + suf
+        tiles += (f'<div class="est{" good" if good else " bad" if good is False else ""}"><span class="l">{e(lab)}</span><span class="v">{e(fmt(a))}</span>'
+                  f'<span class="c">{e(_fy(y1))} · was {e(fmt(b))} in {e(_fy(y0))}</span></div>')
+    srcs = ECS['sources']
+    ref = lambda ns: ' '.join(f'<a href="#src-{n}">[{n}]</a>' for n in ns)
+    parts_html = ''
+    for pi, p in enumerate(ECS['parts']):
+        secs = ''
+        for sec in p['sections']:
+            sec = dict(sec, cols=[_fy(c) for c in sec['cols']])
+            head = ''.join(f'<th>{e(c)}</th>' for c in sec['cols']) + '<th>Change</th>'
+            rows = ''.join('<tr>' + f'<td data-l="{e(sec["cols"][0])}">{e(r[0])}</td>' + ''.join(f'<td data-l="{e(sec["cols"][i])}"><b>{e(v)}</b></td>' if i == 1 else f'<td data-l="{e(sec["cols"][i])}">{e(v)}</td>' for i, v in enumerate(r[1:], 1))
+                           + f'<td data-l="Change" class="chg">{e(_chg(r[1], r[2]))}</td></tr>' for r in sec['rows'])
+            notes = ''.join(f'<li>{e(n)}</li>' for n in sec['notes'])
+            secs += (f'<h3>{e(sec["title"])}</h3><div class="tblwrap"><table class="stack estbl"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+                     f'<ul class="esnote">{notes}<li>Sources: {ref(sec["refs"])}</li></ul>')
+        parts_html += f'<section class="band{" soft" if pi % 2 else ""}" id="part-{pi + 1}"><div class="wrap prose" style="max-width:1000px"><h2>{e(p["title"])}</h2>{secs}</div></section>\n'
+    src_html = ''.join(f'<li id="src-{k}">{e(v["text"])}' + (f' <a href="{e(v["url"])}" target="_blank" rel="noopener">Official source ↗</a>' if v['url'] else '') + '</li>' for k, v in srcs.items())
+    chips = ''.join(f'<a href="#part-{i + 1}">{e(p["title"])}</a>' for i, p in enumerate(ECS['parts']))
+    es_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="notes.html">Study notes</a> › Pakistan’s economy in numbers</p>
+<h1>Pakistan’s Economy in Numbers: Key Statistics 2025-26</h1><p>The official figures for the financial year 2025-26 (1 July 2025 to 30 June 2026), each beside the year before, from the Pakistan Bureau of Statistics, the Finance Division and the State Bank. Learn them for PMS Paper X (Economy and Development), the current-affairs part of the PMS GK paper, CSS Economics, Pakistan Affairs and Current Affairs, and job tests. Updated {e(ECS["date"])}.</p>
+<div class="btns"><a class="btn red" href="#key">The key figures</a>{sjl('Pakistan Economy and Development', 'Pakistan Economy MCQs').replace('<a ', '<a class="btn ghost" ', 1)}<a class="btn ghost" href="exams/ppsc-pms-pakistan-economy-and-development.html">PMS Economy practice</a>{'<a class="btn ghost" href="economics-css.html">CSS Economics</a>' if ECN else ''}</div>
+<div class="chips" style="margin-top:14px">{chips}<a href="#sources">Sources</a></div></div></section>
+<section class="band" id="key"><div class="wrap"><h2>The key figures at a glance</h2><p class="lead">Green means the year got better on that measure, red that it got worse.</p><div class="estiles">{tiles}</div>
+<div class="soonbox" style="margin-top:22px"><b>Which figure should I write? First estimates and revised figures</b><p>Several figures were revised after the Economic Survey (June 2026). The Survey gave GDP growth of 3.7 percent and income per person of $1,901; the revised national accounts (October 2026) give {e(_es("Real GDP growth"))} and ${e(_es("Gross national income per person"))}. The State Bank first reported a current account deficit of $139 million; the revised figure is ${e(_es("Current account balance").lstrip("−-"))} million. MCQs may use either figure, so look at the options; in a written answer give the latest figure and say where it comes from.</p></div></div></section>
+{parts_html}<section class="band" id="sources"><div class="wrap prose" style="max-width:1000px"><h2>Sources</h2><p>{e(" ".join(ECS["intro"]))} Page and table numbers are those of the official publications.</p><ol class="fns">{src_html}</ol>
+<p>Practise: {sjl('Pakistan Economy and Development', 'Pakistan Economy and Development MCQs')}{' · <a href="economics-css.html">Economics for CSS</a>' if ECN else ''}{' · <a href="pakistan-affairs.html">Pakistan Affairs</a>' if PAF else ''}{' · <a href="css-current-affairs.html">CSS Current Affairs</a>' if CSCA else ''}.</p></div></section>
+{yt_band()}"""
+    write(ECS_PAGE, page(ECS_PAGE, 'Pakistan Economy Statistics 2025-26: GDP, Inflation, Debt, Remittances, Poverty | Justujuu',
+          'Pakistan’s key economic statistics for 2025-26 against 2024-25: GDP growth, inflation, remittances, trade, current account, public debt, reserves, budget deficit, Punjab’s finances, employment and poverty, from official sources.', es_body, 'notes'))
 if ECN:   # Economics hub: sixteen topics by paper, guide, two MCQ practices
     def _ecn_rows(rng):
         out = ''
@@ -3419,6 +3529,7 @@ if ECN:   # Economics hub: sixteen topics by paper, guide, two MCQ practices
 <li>For Paper II, learn the latest figures of the Pakistan Economic Survey, the budget and the State Bank’s reports, and say which year each figure belongs to.</li></ul>
 <p>Also useful: <a href="mcqs/{SJ_BY['Pakistan Economy and Development']['slug']}.html">Pakistan Economy and Development MCQs</a> (PMS Paper X) and the <a href="css-current-affairs.html">CSS Current Affairs</a> economic topics.</p></div></section>
 {yt_band()}"""
+    ecn_body = _with_econ(ecn_body)
     write('economics-css.html', page('economics-css.html', 'Economics for CSS: Notes, MCQs and Guide for Papers I and II (FPSC Syllabus) | Justujuu',
           'Free CSS Economics preparation for Papers I and II: notes on all sixteen topics of the FPSC syllabus with Pakistan’s latest figures, MCQs with explanations including past CSS questions, and 20-MCQ practice for each paper.', ecn_body, 'css'))
 if CHM:   # Chemistry hub: twenty topics by paper and branch, guide, two MCQ practices
@@ -4066,6 +4177,7 @@ gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <li>Go through the paper once answering what you know, then return to the rest.</li><li>Check the date, centre and roll number slip on the <a href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener">PPSC website</a>: the date is tentative.</li></ul></div></section>
 {wa_band("Follow the Justujuu WhatsApp channel for PMS updates, the roll number slip notice and daily GK practice.")}
 {yt_band()}"""
+gk_body = _with_econ(gk_body)
 write('pms-gk.html', page('pms-gk.html', 'PMS GK Paper 10 January 2027: 5-Week Preparation Plan, MCQs and Mocks | Justujuu',
       'PPSC PMS 2026 General Knowledge paper (Phase I) on 10 January 2027: a free 5-week plan following the GK syllabus (a) to (k), with notes, MCQs, 2026 current affairs, past papers and full mocks.', gk_body, 'pmsgk'))
 
@@ -4344,6 +4456,7 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <section class="band"><div class="wrap"><h2>More ways to study</h2>
 <div class="tiles">
 <a class="tile t-eng" href="notes.html"><b>Study notes</b><span>Short notes for every topic</span></a>
+<a class="tile t-econ" href="pakistan-economy-statistics.html"><b>📊 Economy in numbers <span class="new">NEW</span></b><span>Pakistan’s key figures, 2025-26</span></a>
 <a class="tile t-past" href="past-papers.html"><b>Past papers</b><span>PMS GK 2005–2026 and CSS papers</span></a>
 <a class="tile t-world" href="international-events.html"><b>International Events</b><span>World news for your exam, in plain words</span></a>
 <a class="tile t-sc" href="skills.html"><b>Practise by skill</b><span>One skill, such as analogies, across all subjects</span></a>
@@ -4394,6 +4507,7 @@ pms_body = _corner_head('PMS', 'PMS: Provincial Management Service',
 </div>{DATE_NOTE}</div></section>
 {wa_band()}
 {yt_band()}"""
+pms_body = _with_econ(pms_body, after=2)
 write('pms.html', page('pms.html', 'PMS Preparation: PPSC CCE 2026 Paper by Paper, and Other Provinces | Justujuu',
       'PMS preparation corner: PMS Punjab (PPSC CCE 2026) paper by paper, the GK paper on 10 January 2027 (tentative), and PMS in other provinces.', pms_body, 'pms'))
 

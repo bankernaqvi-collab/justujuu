@@ -37,11 +37,14 @@ P.GUIDE = ('About These MCQs',)
 # Russia IGC 23-25 Nov and PM visit 30 Nov-3 Dec 2026 ($5bn target), UNSC 2823 (23 June 2026, 153 co-sponsors), Hangor
 # commissioned at Sanya 30 Apr 2026, Operation Ghazab lil-Haq (26-27 Feb 2026), SDR 2026 131st/167, HRCP 273 disappearances,
 # Taftan/Gabd trade halt 17 Oct 2026. Interest is 42.9% of the FY27 outlay (Rs8.054tr of Rs18.771tr), so "43 percent".
+# 17 Dec 2026: LSM FY26 growth 5.01% (PBS national accounts, October 2026 revision; owner's statistics sheet), not 6.1%.
 # The December 2026 "swap of 3,404 prisoners" by Russia and Ukraine could not be confirmed: question dropped, note line cut.
 QFIX = {       # question text -> fields to change
  'In the budget of FY2026-27, interest payments take about:': {'o': ['20 percent of the outlay', '10 percent of the outlay', '60 percent of the outlay', '43 percent of the outlay']},
  'The largest party in the Gilgit-Baltistan Assembly elections of 7 June 2026 was the:': {'why': 'The PPP won nine of the first 21 seats notified by the election commission and the PML-N six.', 'other': 'The polls were delayed from January 2026.'},
  'In the AJK Legislative Assembly elections of July and August 2026, the PML-N won:': {'why': 'The PPP won 12 general seats; the PML-N then took six of the eight reserved seats and formed the government.', 'other': 'Charges of fraud strained the federal coalition of the PML-N and the PPP.'},
+ 'The output of large-scale industry (LSM) grew in FY2025-26 by:': {'o': ['3.5 percent', '9.0 percent', '5 percent', '1.2 percent'],
+     'why': 'In the revised full-year national accounts (PBS, October 2026) LSM grew 5.01 percent, after a fall of 0.69 percent in FY2024-25; industry as a whole grew 3.34 percent.', 'other': ''},
  'The number of polio cases in Pakistan in 2026 was:': {'o': ['12', '0', '74', '31'], 'why': 'As of 4 December 2026, ten cases came from Khyber Pakhtunkhwa and two from Sindh.', 'other': 'There were 74 cases in 2024 and 31 in 2025; Pakistan and Afghanistan are the only states where wild polio remains endemic.'},
 }
 DROP = {'In December 2026 Russia and Ukraine agreed on holiday ceasefires and a swap of:'}

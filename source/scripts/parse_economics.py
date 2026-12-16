@@ -79,47 +79,53 @@ def run(src, dst):
 # remittances FY26 $41.6bn (SBP); LFS 2024-25 unemployment 7.1%, youth 12.9%, female 10.5% (PBS); poverty 2024-25 28.9%, rural 36.2,
 # urban 17.4, Balochistan 47.0, Punjab 23.3, Gini 32.7 (Economic Survey 2025-26); total debt and liabilities Rs98.88tr Sept 2026 (SBP);
 # Islamic banking Sept 2026 assets Rs17.3tr, deposits 13.2tr, financing 6.1tr, 8,422 branches, 25.8% of assets (SBP bulletin);
+# 17 Dec 2026 (owner's statistics sheet of Nov 2026, checked): the current account was revised to a $391m deficit (Finance Division,
+# Monthly Economic Update Oct 2026); net FDI is $1,636.8m (SBP summary, FY26 provisional, −34%): the earlier 'revised to $1.08bn' was
+# wrong and is undone; LSM 5.01% in the October 2026 revision of the national accounts.
 # IMF fourth EFF review completed 11 Dec 2026. Changed: the FY26 current account (SBP reported a $139m deficit on 17 July 2026; the
 # file's second question said $0.65bn), FDI (first reported $1.6bn, down 34%; revised to about $1.08bn, down 49%), public debt (68.3% of
 # GDP in FY26 per Finance Ministry data, not 68.5/68.6), LSM (PBS full year FY26 4.98%; 6.5% was July–March). Also matched: agriculture
 # 2.89%, wheat 29.61 Mt, cotton 7.05m bales, per capita $1,901 (Economic Survey 2025-26).
-CA = 'A small deficit (first reported at $139 million)'
-CA_WHY = 'The SBP reported a full-year deficit of $139 million (0.03 percent of GDP) after a surplus of $1.84 billion in FY2025; a later revision of the June figure widened it slightly.'
+CA = 'A small deficit (about $0.4 billion)'
+CA_WHY = 'First reported by the SBP at $139 million in July 2026, the full-year deficit was revised to $391 million (Finance Division, October 2026), after a surplus of $1.84 billion in FY2025.'
 QFIX = {   # question text -> fields to change (after fact-checking)
     'The current account of Pakistan in FY2026 showed:': {'o': ['Exact balance', 'A deficit of $17 billion', 'A surplus of $1.84 billion', CA],
         'atext': CA, 'why': CA_WHY, 'other': 'Record remittances of $41.6 billion covered most of the trade gap.'},
     'The current account balance of Pakistan in FY2026 was:': {'o': ['A surplus of $1.8 billion', CA, 'A deficit of $17 billion', 'Exactly zero'],
         'atext': CA, 'why': CA_WHY, 'other': 'Remittances financed most of the trade gap.'},
-    'FDI inflows to Pakistan remain low due to:': {'why': 'Net FDI fell sharply in FY2026: first reported at $1.6 billion, then revised to about $1.1 billion, roughly half the FY2025 level.',
+    'FDI inflows to Pakistan remain low due to:': {'why': 'Net FDI fell 34 percent in FY2026, to $1.64 billion from $2.48 billion (SBP), as inflows fell and outflows rose.',
         'other': 'Energy costs and tax disputes add to the problem.'},
-    'The largest source of FDI in Pakistan in FY2026 was:': {'why': 'China remained the largest source, mainly through investment in power projects.', 'other': 'Total net FDI fell to about $1.1 billion in revised SBP data.'},
+    'The largest source of FDI in Pakistan in FY2026 was:': {'why': 'China remained the largest source, mainly through investment in power projects.', 'other': 'Total net FDI fell 34 percent to $1.64 billion (SBP).'},
     'Public debt of Pakistan in FY2026 was about:': {'o': ['35 percent of GDP', '68 percent of GDP', '120 percent of GDP', '100 percent of GDP'], 'atext': '68 percent of GDP',
         'why': 'Gross public debt was about 68.3 percent of GDP at the end of FY2026, down from 75.2 percent in FY2023.', 'other': '(CSS 2017 descriptive) Interest is the largest federal expense.'},
     'Gross public debt of Pakistan in 2026 was about what share of GDP?': {'o': ['68 percent', '55 percent', '90 percent', '40 percent'], 'atext': '68 percent',
         'why': 'About 68.3 percent of GDP at the end of FY2026, down from 75.2 percent in FY2023.', 'other': 'Interest is the largest expenditure.'},
     'Large-scale manufacturing grew in FY2026 by about:': {'o': ['10 percent', '3.7 percent', '1.5 percent', '5 percent'], 'atext': '5 percent',
-        'why': 'PBS put July–June growth at 4.98 percent, after a contraction of 0.69 percent in FY2025; the Economic Survey had reported 6.5 percent for July–March.',
+        'why': 'The revised national accounts (PBS, October 2026) put full-year growth at 5.01 percent, after a contraction of 0.69 percent in FY2025; the Economic Survey had reported 6.5 percent for July–March.',
         'other': 'Manufacturing as a whole grew 6.6 percent in the Survey estimate.'},
     'Industrial growth of Pakistan in FY2022-23 was:': {'other': 'Industry recovered later; LSM grew about 5 percent in FY2026.'},
 }
 NOTE_FIX = {   # exact substring in notes HTML -> replacement (all occurrences; longer strings first)
     'the current account ended with a small deficit of <strong>$649 million</strong> (a surplus the year before)':
-        'the current account ended with a small deficit, first reported at <strong>$139 million</strong> (a surplus the year before; $649 million was the deficit of June alone)',
-    'current account deficit <strong>$649 million</strong>': 'current account deficit <strong>$139 million</strong> (first reported)',
-    'CAD $649 million': 'CAD $139 million (first reported)',
-    '−$0.65 billion': '−$0.14 billion (first report)',
-    '(about 0.1 percent of GDP)': '(about 0.03 percent of GDP)',
+        'the current account ended with a small deficit, first reported at $139 million and revised to <strong>$391 million</strong> (a surplus the year before; $649 million was the deficit of June alone)',
+    'current account deficit <strong>$649 million</strong>': 'current account deficit <strong>$391 million</strong> (revised; first reported at $139 million)',
+    'CAD $649 million': 'CAD $391 million (revised)',
+    '−$0.65 billion': '−$0.39 billion (revised)',
+    '(about 0.1 percent of GDP)': '(under 0.1 percent of GDP)',
     'Net FDI fell 34 percent to <strong>$1.6 billion</strong> in FY2026, under 0.5 percent of GDP; China remained the largest source ($862 million), mainly in power.':
-        'Net FDI fell sharply in FY2026: first reported at $1.6 billion (down 34 percent), it was revised to about <strong>$1.1 billion</strong>, well under 0.5 percent of GDP; China remained the largest source, mainly in power.',
-    'Net FDI fell 34 percent to <strong>$1.6 billion</strong>.': 'Net FDI fell sharply, to about <strong>$1.1 billion</strong> in revised data.',
-    'FDI $1.6 bn (−34 percent); China $862 m;': 'FDI about $1.1 bn (revised, −49 percent); China the largest source;',
-    '<th>$1.6 billion</th>\n<th>−34 percent</th>': '<th>about $1.1 billion (revised)</th>\n<th>−49 percent</th>',
-    'FDI <strong>$1.6 billion</strong>': 'FDI about <strong>$1.1 billion</strong> (revised)',
-    'FDI $1.6 billion': 'FDI about $1.1 billion (revised)',
+        'Net FDI fell 34 percent to <strong>$1.64 billion</strong> in FY2026 (SBP), under 0.5 percent of GDP; China remained the largest source, mainly in power.',
+    'Net FDI fell 34 percent to <strong>$1.6 billion</strong>.': 'Net FDI fell 34 percent to <strong>$1.64 billion</strong>.',
+    'FDI $1.6 bn (−34 percent); China $862 m;': 'FDI $1.64 bn (−34 percent); China the largest source;',
+    '<th>$1.6 billion</th>\n<th>−34 percent</th>': '<th>$1.64 billion</th>\n<th>−34 percent</th>',
+    'FDI <strong>$1.6 billion</strong>': 'FDI <strong>$1.64 billion</strong>',
+    'FDI $1.6 billion': 'FDI $1.64 billion',
+    'current account deficit of $139 million</strong>': 'current account deficit of $391 million</strong> (revised; first reported at $139 million)',
+    '2026: current account deficit $139 million;': '2026: current account deficit $391 million (revised);',
+    'current account deficit of $139 million, its finance': 'current account deficit of $391 million (revised), its finance',
     '68.5 percent': '68.3 percent', '68.6 percent': '68.3 percent',
     # LSM: 6.5 percent was July–March in the Economic Survey; PBS put the full year (July–June 2025-26) at 4.98 percent
-    'and LSM <strong>6.5 percent</strong> in FY2026': 'and LSM about <strong>5 percent</strong> in FY2026 (4.98 percent in PBS full-year data; 6.5 percent in July–March)',
-    '<strong>LSM grew 6.5 percent</strong>': '<strong>LSM grew about 5 percent</strong> (4.98 percent in PBS full-year data; 6.5 percent in July–March)',
+    'and LSM <strong>6.5 percent</strong> in FY2026': 'and LSM about <strong>5 percent</strong> in FY2026 (5.01 percent in the revised full-year data; 6.5 percent in July–March)',
+    '<strong>LSM grew 6.5 percent</strong>': '<strong>LSM grew about 5 percent</strong> (5.01 percent in the revised full-year data; 6.5 percent in July–March)',
     'FY2026: LSM +6.5 percent;': 'FY2026: LSM about +5 percent (+6.5 in July–March);',
 }
 TEXTFIX = {}   # broken sub/superscript runs: substring -> replacement in stems, options and explanations
