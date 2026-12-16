@@ -35566,5 +35566,6 @@
 "”مقدمہ شعر و شاعری“ کے مصنف کون ہیں؟|الطاف حسین حالی": "\"مقدمہ شعر و شاعری\" الطاف حسین حالی کی تنقیدی کتاب ہے۔",
 "”نقش فریادی“ کے مصنف کون ہیں؟|فیض احمد فیض": "\"نقش فریادی\" فیض احمد فیض کا شعری مجموعہ ہے۔",
 "√2 is:|An irrational number": "√2 cannot be written as a fraction, so it is irrational.",
-"√50 + √18 simplifies to:|8√2": "√50 = 5√2 and √18 = 3√2; sum = 8√2."
+"√50 + √18 simplifies to:|8√2": "√50 = 5√2 and √18 = 3√2; sum = 8√2.",
+"Six tasks (U, Q, L, G, T, R) occupy positions 1–6, once each. U precedes Q; L precedes G; T and R are consecutive. U precedes L.\n\nIf T is in position 2, what is the complete list of possible positions for L?|4, 5": "With T in position 2, R is in 1 or 3. If R is 1, U must be 3 (it comes before Q, L and G), so L is 4 or 5 with G after it. If R is 3, U is 1 and the others fill 4–6, so again L is 4 or 5."
 }

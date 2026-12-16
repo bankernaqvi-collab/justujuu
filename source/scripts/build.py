@@ -1394,7 +1394,7 @@ if HAT:
         for k in sorted(range(len(raw)), key=lambda k: raw[k] - out[k], reverse=True)[:total - sum(out)]: out[k] += 1
         return out
     V_T = [('Synonyms and antonyms', 30), ('Analogies', 15), ('Sentence completion and correction', 30), ('Reading comprehension', 25)]
-    A_T = [('Ordering and conditional logic', 70), ('Critical reasoning: arguments', 30)]
+    A_T = [('Ordering and conditional logic', 40), ('Critical reasoning: arguments', 30), ('Logical deduction: syllogisms, relations, directions and codes', 30)]
     Q_T = [('Arithmetic: percentages, profit, interest and speed', 25), ('Algebra, logarithms and polynomials', 25), ('Sequences and series', 15), ('Geometry and measurement', 15), ('Probability and statistics', 10), ('Complex numbers', 10)]
     HAT_CATS = [('hat-1', 'HAT-I', 'Engineering and Technology, Computer Science, Mathematics, Statistics, Physics', 30, 30, 40),
                 ('hat-2', 'HAT-II', 'Management Sciences, Business Education', 30, 40, 30),
@@ -1406,9 +1406,9 @@ if HAT:
         for sec, tl, tot in (('Verbal Reasoning', V_T, v), ('Analytical Reasoning', A_T, a), ('Quantitative Reasoning', Q_T, q)):
             for (tname, _), n in zip(tl, split(tot, [w for _, w in tl])):
                 areas.append((f"{sec.split()[0]}: {tname}", n, hk(sec, tname)))
-        EXAMS.append({'slug': f'hec-{slug}', 'short': f'HEC {nm}', 'org': 'HEC (ETC)', 'title': f'HEC {nm} Mock Test (Higher Education Aptitude Test)', 'badge': 'Test on 13 December', 'closing': '', 'site': 'etc.hec.gov.pk',
+        EXAMS.append({'slug': f'hec-{slug}', 'short': f'HEC {nm}', 'org': 'HEC (ETC)', 'title': f'HEC {nm} Mock Test (Higher Education Aptitude Test)', 'badge': 'Next test date awaited', 'closing': '', 'site': 'etc.hec.gov.pk',
           'intro': f'{nm} is the HAT category for {disc}. The test has 100 MCQs in 120 minutes: English/verbal reasoning {v}%, analytical reasoning {a}% and quantitative reasoning {q}%. This mock follows the same split.',
-          'facts': [('Category', f'{nm}: {disc}'), ('Test', '100 MCQs, 120 minutes'), ('Split', f'Verbal {v}% · Analytical {a}% · Quantitative {q}%'), ('Qualifying score', '50 out of 100, valid for two years'), ('Next test', 'Sunday 13 December 2026 (registration closed)')],
+          'facts': [('Category', f'{nm}: {disc}'), ('Test', '100 MCQs, 120 minutes'), ('Split', f'Verbal {v}% · Analytical {a}% · Quantitative {q}%'), ('Qualifying score', '50 out of 100, valid for two years'), ('Next test', 'ETC holds HAT about every three months; the last test was on 13 December 2026 (result due 31 December). Dates for 2027 are awaited: check etc.hec.gov.pk.')],
           'source': 'HEC/ETC HAT advertisement (category weights); test schedule from the ETC Test Calendar 2026.',
           'extra': '<p class="note">All five HAT categories, practice by section and how to choose your category: <a href="../hat.html">HAT preparation page</a>. The questions are original practice questions, not official past papers.</p>',
           'full': 100, 'mins': 120, 'areas': areas, 'note': 'Practice mock in the official proportions; the split inside each section is our guide.'})
@@ -1524,6 +1524,28 @@ EXAMS.append(
            + [(t, ACC_W[i], [(ACC, t)]) for i, t in enumerate(acc_t)],
   'note': 'The split of the 80 professional marks across topics is our practice guide, weighted towards accounting and auditing as in earlier FPSC syllabi. It is not an official breakdown.'})
 POOL = 300   # questions kept per mock section
+def _vary(lst, cap=2, limit=2500):
+    """Fewer look-alikes in a mock pool (HAT, after a student's comment, 16 Dec 2026): at most `cap` questions from one family of
+    near-identical single questions (same wording with other names or numbers), and one passage or puzzle from each family of
+    near-identical passages, with all of that passage's questions."""
+    fams, out, pkeep = {}, [], {}
+    W = lambda s: frozenset(re.findall(r'[a-z]+', s.lower()))
+    def fam_of(w, kind, th):
+        b = (kind, len(w) // 6)
+        for bb in (b, (kind, b[1] - 1), (kind, b[1] + 1)):
+            for f in fams.get(bb, []):
+                if len(w & f[0]) / max(1, len(w | f[0])) >= th: return f
+        f = [w, 0]; fams.setdefault(b, []).append(f); return f
+    for q in lst[:limit]:
+        if '\n\n' in q[0]:
+            p = q[0].split('\n\n', 1)[0]
+            if p not in pkeep:
+                f = fam_of(W(p), 'p', 0.5); pkeep[p] = f[1] == 0; f[1] += 1
+            if pkeep[p]: out.append(q)
+        else:
+            f = fam_of(W(q[0] + ' ' + ' '.join(map(str, q[1]))), 's', 0.7)
+            if f[1] < cap: f[1] += 1; out.append(q)
+    return out
 def _interleave(keys, tidx, tlist, borrow=False):
     """Equal share for every topic: shuffle each topic, then take one question from each in turn."""
     lists = []
@@ -1594,8 +1616,9 @@ for ex in EXAMS:
                 k = (q[0], q[1][q[2]])   # same stem with a different answer ("Which sentence is correct?") is a different question
                 if k not in used: used.add(k); out.append(q)
             return out
-        own = _fresh(_interleave(keys, tidx, tlist))
-        rel = _fresh(_interleave(extra, tidx, tlist, True)) if extra else []
+        vary = _vary if ex['slug'].startswith('hec-hat') else (lambda x: x)
+        own = _fresh(vary(_interleave(keys, tidx, tlist)))
+        rel = _fresh(vary(_interleave(extra, tidx, tlist, True))) if extra else []
         take = POOL - min(len(rel), int(POOL * 0.4)) if rel else POOL
         qs = own[:take]; qs += rel[:POOL - len(qs)]
         kept = {q[0] for q in qs}
@@ -2450,7 +2473,7 @@ if HAT:
 <div class="fact"><span>Next test</span><b>Sunday 13 December 2026</b></div><div class="fact"><span>Roll number slips</span><b>From 4 December 2026</b></div>
 <div class="fact"><span>Result</span><b>31 December 2026 (expected)</b></div><div class="fact"><span>Test</span><b>100 MCQs, 120 minutes</b></div>
 <div class="fact"><span>Qualifying score</span><b>50 out of 100</b></div><div class="fact"><span>Score valid for</span><b>Two years</b></div></div>
-<p class="note">Registration for the 13 December test has closed. ETC holds the HAT about every quarter; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for the 2027 dates.</p></div></section>
+<p class="note">The last test was on 13 December 2026 (result due 31 December). ETC holds the HAT about every quarter; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for the 2027 dates.</p></div></section>
 <section class="band soft" id="categories"><div class="wrap"><h2>The five HAT categories</h2><p class="note">Choose the category that matches your 16-year degree and the university's requirement. Once chosen at registration, it cannot be changed.</p>
 <table class="stack"><thead><tr><th>Category</th><th>Disciplines</th><th class="num">Verbal</th><th class="num">Analytical</th><th class="num">Quantitative</th><th>Mock test</th></tr></thead><tbody>{cat_rows}</tbody></table></div></section>
 <section class="band" id="practice"><div class="wrap"><h2>Practise by section</h2><p class="note">{e(HAT_NOTE)}</p>{sec_html}</div></section>
@@ -2462,7 +2485,7 @@ if HAT:
 <li>Take one full mock a week in your category and read the topic-wise analysis at the end.</li></ul></div></section>
 {yt_band()}"""
     write('hat.html', page('hat.html', 'HAT Preparation: HEC Higher Education Aptitude Test MCQs and Mock Tests | Justujuu',
-          'Free HEC HAT preparation: verbal, analytical and quantitative reasoning practice MCQs and a 100-question mock for each HAT category (HAT-I, II, III, IV and General). Next test 13 December 2026.', body, 'exams'))
+          'Free HEC HAT preparation: verbal, analytical and quantitative reasoning practice MCQs and a 100-question mock for each HAT category (HAT-I, II, III, IV and General). Next test dates for 2027 awaited from ETC.', body, 'exams'))
 
 # ---------- LAT hub ----------
 if LAT:
