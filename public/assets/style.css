@@ -699,3 +699,38 @@ body.standalone .fbfloat{bottom:12px}
 .readybox{border:2px solid var(--teal,#0f766e);border-radius:14px;padding:14px 18px;margin:18px 0;background:var(--soft,#f4f6fb)}
 .readybox h3{margin-top:0}
 .jumpband{padding-top:14px;padding-bottom:4px}
+/* ===== Ask Justujuu (students' questions, Dec 2026) ===== */
+.askbar{background:#fff3c4;color:#141a3e;border-bottom:1px solid #f0d77a}
+.askbar .wrap{display:flex;align-items:center;gap:12px;padding:8px max(5vw,16px)}
+.askbar i{font-style:normal;font-size:26px;flex:none}
+.askbar p{margin:0;flex:1;line-height:1.3}
+.askbar p b{display:block;font-size:15.5px}
+.askbar p span{font-size:13.5px}
+.askbar p span[lang=ur]{font-family:'Noto Nastaliq Urdu',serif;font-size:13px;line-height:2;display:block}
+.askbar .abtn{flex:none;background:#d23f5a;color:#fff;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.askbar .ax{flex:none;background:none;border:0;color:#5b6280;font-size:18px;cursor:pointer;padding:4px}
+.noaskbar .askbar{display:none}
+@media(max-width:480px){.askbar p span:not([lang]){display:none}.askbar p b{font-size:14px}.askbar .abtn{padding:8px 12px}.askbar i{font-size:22px}}
+.qablock h2,.qablock [data-qalist]{display:none}.qablock.has h2,.qablock.has [data-qalist]{display:block}
+.qaask{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.qaask p{margin:0;flex:1 1 240px}
+.qa{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 12px;background:var(--bg)}
+.qa-q{margin:0;font-weight:600;font-size:16.5px;line-height:1.45;white-space:normal}
+.qa-tag{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:7px;background:#141a3e;color:#fff;font-size:13px;margin-right:8px;vertical-align:1px;flex:none}
+.qa-a .qa-tag{background:#0f8a74}
+.qa-meta{margin:4px 0 0;font-size:13px;color:var(--mute)}
+.qa-ctx{margin:8px 0 0;font-size:13.5px;color:var(--mute);background:var(--soft);border-left:3px solid #c9cfe3;padding:6px 10px;border-radius:6px}
+.qa-a{display:flex;gap:0;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.qa-a>div{flex:1;line-height:1.55}
+.qa-wait{margin:10px 0 0;font-size:14px;color:#9a6a00;font-weight:600}
+.qa-st{font-weight:600;color:#9a6a00}.qa-st.no{color:var(--mute)}
+.askform label{display:block;margin:0 0 12px;font-weight:600}
+.askform input,.askform select,.askform textarea,.qa.desk textarea,.qa.desk select{display:block;width:100%;margin-top:6px;font:inherit;font-weight:400;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;box-sizing:border-box}
+.qa.desk label{display:block;margin:10px 0 0;font-weight:600;font-size:14px}
+.qa.desk .btns{margin-top:12px}
+.okbox{background:var(--okbg);border:1px solid var(--ok);color:var(--ok);padding:12px 14px;border-radius:10px}
+.qachips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.qachips button{font:inherit;font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:inherit;cursor:pointer}
+.qachips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.qtools>.qt-ask{border:1px solid var(--line);color:var(--mute);font-size:13.5px;padding:4px 10px;border-radius:99px;text-decoration:none}
+.qtools>.qt-ask:hover{border-color:var(--blue);color:var(--blue)}

@@ -59,7 +59,7 @@
     const d = document.createElement('div');
     d.className = 'qtools';
     const on = Saved.has(q);
-    d.innerHTML = `<button type="button" class="qt-save" aria-pressed="${on}">${on ? '★ Saved' : '☆ Save'}</button><button type="button" class="qt-rep">⚑ Report a mistake</button>`;
+    d.innerHTML = `<button type="button" class="qt-save" aria-pressed="${on}">${on ? '★ Saved' : '☆ Save'}</button><button type="button" class="qt-rep">⚑ Report a mistake</button><a class="qt-ask" href="${askHref(q)}">❓ Ask about this</a>`;
     d.addEventListener('click', ev => {
       const b = ev.target.closest('button'); if (!b) return;
       ev.stopPropagation();
@@ -70,6 +70,11 @@
       } else report(d, q);
     });
     return d;
+  }
+  // "Ask about this": opens Ask Justujuu with the question (and its options) attached, so the answer appears under this page too.
+  function askHref(q) {
+    const about = (q.q + '  ' + q.o.map((o, i) => L[i] + ') ' + o).join('  ')).slice(0, 680);
+    return ROOT + 'ask.html?' + new URLSearchParams({about, from: location.pathname, t: (q.t || document.title.split('|')[0].trim()).slice(0, 180)});
   }
   function note(d, html) {
     let p = $('.qt-note', d);

@@ -697,9 +697,10 @@ shutil.rmtree(PUB, ignore_errors=True)  # only the generated site folder is repl
 os.makedirs(os.path.join(PUB, 'assets')); os.makedirs(os.path.join(PUB, 'data')); os.makedirs(os.path.join(PUB, 'mcqs'))
 urls = []
 
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 UR_MOTTO = 'تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت'
-UR_TEXT = quote(''.join(sorted(set('جستجو' + UR_MOTTO.replace(' ', '')))))
+ASK_UR = 'مقابلے کے امتحان، تیاری یا کیریئر کے بارے میں کوئی بھی سوال پوچھیں'
+UR_TEXT = quote(''.join(sorted(set('جستجو' + UR_MOTTO.replace(' ', '') + ASK_UR.replace(' ', '')))))
 LOGO = '''<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>'''
 
 def exam_cat(slug):
@@ -725,7 +726,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
     depth = path.count('/')
     root = '/' if path == '404.html' else '../' * depth
     canon = DOMAIN + '/' + ('' if path == 'index.html' else path[:-5])
-    if path not in ('login.html', 'account.html', '404.html'):
+    if path not in ('login.html', 'account.html', '404.html', 'answer-desk.html'):
         urls.append(canon)
     fonts = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap'
     ur_font = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">' if urdu else
@@ -738,17 +739,27 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
     if ca and active not in ('pmsgk', 'english', 'home'): active = ca
     main = [nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'pms.html', 'PMS', 'pms'), nav(root + 'css-corner.html', 'CSS', 'css'),
             nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'job-tests.html', 'Job tests', 'jobs'), nav(root + 'hec-tests.html', 'LAW-GAT · LAT', 'gat'),
-            nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'feedback.html', 'Feedback', 'feedback')]
+            nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'feedback.html', 'Feedback', 'feedback'), nav(root + 'ask.html', '🙋 Ask a question', 'ask')]
     navs = ''.join(main)   # the strip: exam corners first; everything else is under "More"
     navs_all = ''.join(main[:7] + [nav(root + 'hat.html', 'HAT', 'hat'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[7],
                        nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), main[8]]
                        + [nav(root + 'law.html', 'Law', 'law'), nav(root + 'skills.html', 'Practise by skill', 'skills'), nav(root + 'revision.html', 'My revision', 'rev'),
-                          nav(root + 'search.html', 'Search', 'search'), nav(root + 'app.html', 'Get the app', 'app'), main[9], nav(YT, 'YouTube', 'yt', True)])
+                          nav(root + 'search.html', 'Search', 'search'), nav(root + 'app.html', 'Get the app', 'app'), main[10], main[9], nav(YT, 'YouTube', 'yt', True)])
     appbar = '' if path == 'app.html' else (f'<div class="appbar" role="region" aria-label="Justujuu app"><div class="wrap">'
               f'<img src="{root}assets/icons/icon-192.png" alt="" width="40" height="40">'
               f'<p><b>📲 Get the free Justujuu app</b><span>All MCQs, notes and mocks on your phone · practise without internet</span></p>'
               f'<button type="button" class="abtn" data-install hidden>Install now</button><a class="abtn" href="{root}app.html" data-install-alt>Get the app</a>'
               f'<button type="button" class="ax" data-appbar-close aria-label="Hide">✕</button></div></div>\n')
+    # Ask Justujuu (owner, 16 Dec 2026): a banner under the header on every page (✕ hides it for 3 days), and at the foot of content pages
+    # the questions students asked from that page + an "Ask" link (filled in by app.js from Firestore qa/).
+    no_ask = path in ('ask.html', 'answer-desk.html', 'login.html', 'account.html', '404.html', 'offline.html') or path.startswith('start')
+    askbar = '' if no_ask else (f'<div class="askbar" role="region" aria-label="Ask Justujuu"><div class="wrap"><i aria-hidden="true">🙋</i>'
+              f'<p><b>New: Ask Justujuu</b><span>Ask any question about competitive exams, your preparation or your career. The Justujuu team answers.</span><span lang="ur">{ASK_UR}</span></p>'
+              f'<a class="abtn" href="{root}ask.html">Ask a question</a><button type="button" class="ax" data-askbar-close aria-label="Hide">✕</button></div></div>\n')
+    qa_block = '' if (no_ask or path in ('index.html', 'privacy.html', 'about.html', 'feedback.html', 'app.html', 'search.html', 'revision.html')) else (
+        f'<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div>'
+        f'<div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p>'
+        f'<a class="btn" href="{root}ask.html?{e(urlencode({"from": "/" + path, "t": title.split("|")[0].strip()[:180]}))}">Ask a question</a></div></div></section>')
     eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js?v={_ASSET_V}"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
     foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:8])
     foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
@@ -774,7 +785,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#141a3e">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
-<script>try{{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar')}}catch(e){{}}</script>
+<script>try{{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}}catch(e){{}}</script>
 <link rel="manifest" href="{root}manifest.webmanifest">
 <link rel="apple-touch-icon" href="{root}assets/icons/apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
@@ -789,13 +800,14 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 <button type="button" class="appback" onclick="history.length>1?history.back():location.href='{root}start.html'" aria-label="Back">‹</button><a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
 <nav class="nav" aria-label="Main">{navs}</nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel">{navs_all}</div></details><a class="revlink srchlink" href="{root}search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
 </div></header>
-<main>
+{askbar}<main>
 {body}
+{qa_block}
 </main>
 <footer class="band"><div class="wrap">
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="{WA}" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
 <div><h3>Subjects</h3>{foot_subj}<a href="{root}mcqs.html"><b>All subjects ›</b></a></div>
-<div><h3>Exams</h3><a href="{root}pms.html">PMS</a><a href="{root}pms-gk.html">PMS GK 5-week plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}css-corner.html">CSS</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}english.html">CSS English</a><a href="{root}job-tests.html">Job tests</a><a href="{root}hec-tests.html">LAW-GAT, LAT and HAT</a><a href="{root}exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}app.html">Get the app</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Exams</h3><a href="{root}pms.html">PMS</a><a href="{root}pms-gk.html">PMS GK 5-week plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}css-corner.html">CSS</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}english.html">CSS English</a><a href="{root}job-tests.html">Job tests</a><a href="{root}hec-tests.html">LAW-GAT, LAT and HAT</a><a href="{root}exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}app.html">Get the app</a><a href="{root}ask.html">Ask a question</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <nav class="tabbar" aria-label="App"><a href="{root}start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="{root}mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="{root}exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="{root}revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="{root}search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
 <script>{_FC_INLINE}</script>
@@ -2572,6 +2584,35 @@ if GAT:
 # ---------- feedback ----------
 FEEDBACK_ALL = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'feedback.json'), encoding='utf-8')) if os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'feedback.json')) else []
 fb_all = ''.join(f'<figure class="fbq"><blockquote>{e(f["text"])}</blockquote><figcaption>{e(f.get("name") or "A student")}{(" · " + e(f["where"])) if f.get("where") else ""}</figcaption></figure>' for f in FEEDBACK_ALL if f.get('approved'))
+# ---------- Ask Justujuu (owner, 16 Dec 2026): students ask, the team approves and answers (Firestore; code in app.js, rules in firestore.rules) ----------
+_QA_CATS = [('pms', 'PMS'), ('css', 'CSS'), ('jobs', 'Job tests and commissions'), ('hec', 'LAW-GAT, LAT and HAT'), ('study', 'Subjects and preparation'), ('career', 'Career guidance'), ('other', 'Other')]
+write('ask.html', page('ask.html', 'Ask Justujuu: Questions and Answers on CSS, PMS, Job Tests and Careers | Justujuu',
+  'Ask the Justujuu team any question about CSS, PMS, PPSC, FPSC and other competitive exams, your preparation or your career. Free answers, shown on the site.', f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › Ask a question</p>
+<h1>🙋 Ask Justujuu</h1><p>Ask any question about competitive exams (CSS, PMS, PPSC, FPSC, provincial commissions, NTS, ETC, LAW-GAT, LAT and others), a subject or an MCQ, how to prepare, or your career. The Justujuu team checks every question; approved questions appear on this page with the answer under them.</p>
+<p lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;line-height:2.2">{ASK_UR}</p></div></section>
+<section class="band"><div class="wrap" style="max-width:820px">
+<div id="askstate"></div>
+<form id="askform" class="askform card" style="padding:18px">
+<div id="askabout"></div>
+<label>Your question<textarea name="q" rows="5" maxlength="1500" dir="auto" required placeholder="For example: How should I prepare Pakistan Affairs for CSS in two months? / Which books are best for PMS Paper II?"></textarea><small id="qcount" class="note"></small></label>
+<label>Group<select name="cat">{''.join(f'<option value="{k}">{v}</option>' for k, v in _QA_CATS)}</select></label>
+<label>Name to show (first name is enough)<input name="name" maxlength="40" autocomplete="given-name"></label>
+<p class="note" style="margin:0 0 12px">Questions and answers are public. Please do not write phone numbers, emails or links. Questions about other people, adverts or off-topic posts are not published. You can ask five questions a day.</p>
+<button class="btn red" type="submit">Send my question</button>
+</form>
+<div id="askmsg"></div>
+<div id="mine"></div>
+</div></section>
+<section class="band soft"><div class="wrap" style="max-width:820px"><h2>Questions and answers</h2>
+<div class="qachips" id="qachips"><button type="button" data-cat="" aria-pressed="true">All</button>{''.join(f'<button type="button" data-cat="{k}" aria-pressed="false">{v}</button>' for k, v in _QA_CATS)}</div>
+<div id="allqa"><p class="note">Loading…</p></div>
+</div></section>
+<div id="askmount" hidden></div>""", 'ask'))
+write('answer-desk.html', page('answer-desk.html', 'Answer desk | Justujuu', 'For the Justujuu team: approve and answer students’ questions.',
+  """<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="ask.html">Ask a question</a> › Answer desk</p><h1>Answer desk</h1>
+<p>For the Justujuu team. New questions wait here until you approve them. <b>Approve and publish</b> puts a question on the site (with your answer, if you have written one; otherwise it shows “Answer coming soon”). Edit spelling before you publish if needed.</p></div></section>
+<section class="band"><div class="wrap" style="max-width:900px"><div id="deskmount"><p class="note">Loading…</p></div></div></section>""", 'ask', head_extra='<meta name="robots" content="noindex">'))
+
 write('feedback.html', page('feedback.html', 'Feedback | Justujuu', 'Tell Justujuu what helps and what should improve. Approved feedback from students appears on this page.', f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › Feedback</p>
 <h1>Your feedback</h1><p>Justujuu is free and built for students. Tell us what helps you, what is missing and what should improve: a subject, a mistake in an answer, a new exam, anything.</p></div></section>
 {f'<section class="band"><div class="wrap"><h2>What students say</h2><div class="fbgrid">{fb_all}</div></div></section>' if fb_all else ''}
@@ -4252,7 +4293,7 @@ for _m in {_now.strftime('%Y-%m'), (_now + _dt.timedelta(days=31)).strftime('%Y-
 def _ico(href, emoji, label, sub, c1, c2, ext=False):
     t = ' target="_blank" rel="noopener"' if ext else ''
     return f'<a class="atile" href="{href}"{t} style="--c1:{c1};--c2:{c2}"><i>{emoji}</i><b>{label}</b><span>{sub}</span></a>'
-_APPCSS = '<style>header.top,footer.band,.appbar,.fbfloat{display:none!important}body{background:#0e1330}</style>'
+_APPCSS = '<style>header.top,footer.band,.appbar,.askbar,.fbfloat{display:none!important}body{background:#0e1330}</style>'
 def app_screen(path, title, desc, inner):
     write(path, page(path, title, desc, f'<div class="ahome"><span class="ablob b1"></span><span class="ablob b2"></span>{inner}<p class="amotto">Completely free · <span lang="ur">سب کے لیے مفت</span></p></div>', 'home', head_extra=_APPCSS))
 # Front screen: the minimum (owner: "minimum at front, then next"): greeting, PMS card, eight tiles; two tiles open a second screen.
@@ -4288,6 +4329,7 @@ app_screen('start-exams.html', 'Other exams | Justujuu app', 'PMS, CSS, CSS Engl
 </div>""")
 app_screen('start-more.html', 'More | Justujuu app', 'Daily challenge, results, offline pack, skills, typing test and our channels.',
   _sub('More', 'Tools and channels') + f"""<div class="atiles">
+<a class="atile" href="ask.html" style="--c1:#ffcf4d;--c2:#d9890f;grid-column:1/-1"><i>🙋</i><b>Ask a question</b><span>Exams, preparation, career</span></a>
 {_ico('revision.html#daily', '🔥', 'Daily challenge', '10 questions every day', '#ff8a55', '#d23f5a')}
 {_ico('account.html', '📊', 'My results', 'Scores by subject', '#ffad5c', '#d9601a')}
 {_ico('pms-gk.html#offline', '📥', 'Offline pack', 'PMS GK without internet', '#4fd58c', '#1c7d49')}

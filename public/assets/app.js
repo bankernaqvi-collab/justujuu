@@ -594,6 +594,179 @@ if (sm) {
   $('#sform').addEventListener('submit', e => { e.preventDefault(); run(); });
   run();
 }
+
+/* ---------- Ask Justujuu: students ask, the team approves and answers (Firestore: questions = private, qa = published) ----------
+   #askmount on ask.html (form, my questions, all published Q&A); #deskmount on answer-desk.html (team only: staff/{uid});
+   [data-qablock] at the foot of content pages (published Q&A asked from that page + an "Ask" link). */
+{
+  const CATS = {pms: 'PMS', css: 'CSS', jobs: 'Job tests and commissions', hec: 'LAW-GAT, LAT and HAT', study: 'Subjects and preparation', career: 'Career guidance', other: 'Other'};
+  const pageKey = p => (p || '/').replace(/\.html$/, '').replace(/\/index$/, '/') || '/';
+  const ms = t => !t ? 0 : t.toMillis ? t.toMillis() : +t;
+  const when = t => { const m = ms(t); return m ? fmtDate(m) : ''; };
+  const rich = s => esc(s || '').replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)])/g, '<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\n/g, '<br>');
+  const F = () => fb && fb.fs;
+  const fsReady = () => new Promise(res => Store.onAuth(() => res(Store.mode === 'firebase' && !!fb)));
+  const card = (x, opts = {}) => `<article class="qa" id="qa-${esc(x.id)}">
+      <p class="qa-q" dir="auto"><b class="qa-tag">Q</b>${rich(x.q)}</p>
+      <p class="qa-meta">${esc(x.name || 'A student')}${x.at ? ' · ' + when(x.at) : ''} · ${esc(CATS[x.cat] || 'Other')}${!opts.here && x.page && x.page !== '/ask' ? ` · from <a href="${esc(x.page)}">${esc(x.ptitle || 'a Justujuu page')}</a>` : ''}</p>
+      ${x.ctx ? `<p class="qa-ctx" dir="auto">${esc(x.ctx)}</p>` : ''}
+      ${x.a ? `<div class="qa-a" dir="auto"><b class="qa-tag">A</b><div>${rich(x.a)}<p class="qa-meta">${esc(x.aBy || 'Justujuu')}${x.aAt ? ' · ' + when(x.aAt) : ''}</p></div></div>` : '<p class="qa-wait">Answer coming soon</p>'}
+    </article>`;
+  const published = async (cons) => {
+    const s = F(); const snap = await s.getDocs(s.query(s.collection(fb.db, 'qa'), ...cons));
+    return snap.docs.map(d => ({id: d.id, ...d.data()}));
+  };
+
+  /* --- the block at the foot of content pages --- */
+  const blk = $('[data-qablock]');
+  if (blk) (async () => {
+    const list = $('[data-qalist]', blk);
+    if (!(await fsReady())) return;
+    try {
+      const xs = (await published([F().where('page', '==', pageKey(location.pathname))])).sort((a, b) => ms(b.pubAt) - ms(a.pubAt));
+      if (xs.length) { list.innerHTML = xs.slice(0, 20).map(x => card(x, {here: true})).join(''); blk.classList.add('has'); }
+    } catch (e) { console.warn('Q&A', e); }
+  })();
+
+  /* --- ask.html --- */
+  const am = $('#askmount');
+  if (am) (async () => {
+    const P = new URLSearchParams(location.search);
+    let from = P.get('from') || ''; if (!/^\/[\w\-\/.]{0,180}$/.test(from)) from = '';
+    const ptitle = (P.get('t') || '').slice(0, 190), ctx = (P.get('about') || '').slice(0, 690);
+    const form = $('#askform'), mine = $('#mine'), all = $('#allqa'), chips = $('#qachips');
+    if (ctx || ptitle) $('#askabout').innerHTML = `<p class="qa-ctx" dir="auto">${ctx ? '<b>About this question:</b> ' + esc(ctx) : '<b>About:</b> ' + esc(ptitle)}</p>`;
+    if (ctx || from) form.cat.value = 'study';
+    const qbox = form.q, cnt = $('#qcount');
+    const upd = () => { cnt.textContent = `${qbox.value.trim().length} / 1500`; };
+    qbox.addEventListener('input', upd); upd();
+    const ok = await fsReady();
+    const u = Store.user;
+    if (!ok) { $('#askstate').innerHTML = previewNote() || '<p class="notice">Questions can be sent only when the site is connected to Justujuu accounts. Please reload the page.</p>'; form.hidden = true; }
+    else if (!u) { $('#askstate').innerHTML = '<p class="notice">Please <a href="" id="asklogin">log in or sign up (free)</a> to ask a question. It keeps the board free of spam, and you can see your answer here later.</p>'; $('#asklogin').onclick = e => { e.preventDefault(); goLogin(); }; form.hidden = true; }
+    else form.name.value = (u.name || '').split(/\s+/)[0].slice(0, 40);
+    form.addEventListener('submit', async ev => {
+      ev.preventDefault();
+      const msg = $('#askmsg'), q = qbox.value.trim(), btn = $('button[type=submit]', form);
+      if (q.length < 10) { msg.innerHTML = '<p class="notice">Please write your question in a full sentence.</p>'; return; }
+      if (/(\+?92|0)3\d{2}[\s-]?\d{7}|\b[\w.+-]+@[\w-]+\.\w/.test(q)) { msg.innerHTML = '<p class="notice">Please remove phone numbers and email addresses: questions and answers are shown publicly.</p>'; return; }
+      const day = new Date().toISOString().slice(0, 10), cap = LS.get('jj_ask_day', {});
+      if (cap.d === day && cap.n >= 5) { msg.innerHTML = '<p class="notice">You have sent five questions today. Please send more tomorrow.</p>'; return; }
+      btn.disabled = true; btn.textContent = 'Sending…';
+      try {
+        const s = F(), b = s.writeBatch(fb.db), now = s.serverTimestamp();
+        b.set(s.doc(fb.db, 'askers', Store.user.uid), {last: now});
+        b.set(s.doc(s.collection(fb.db, 'questions')), {uid: Store.user.uid, name: form.name.value.trim().slice(0, 40) || 'A student', q: q.slice(0, 1500), cat: form.cat.value,
+          page: from ? pageKey(from) : '/ask', ptitle, ctx, at: now, status: 'pending'});
+        await b.commit();
+        LS.set('jj_ask_day', {d: day, n: (cap.d === day ? cap.n : 0) + 1});
+        qbox.value = ''; upd();
+        msg.innerHTML = '<p class="okbox">Thank you. Your question has reached the Justujuu team. It will appear on the site after it is checked, and the answer will be shown under it. You can follow it below in <b>My questions</b>.</p>';
+        try { gtag('event', 'ask_question', {category: form.cat.value}); } catch (e) {}
+        loadMine();
+      } catch (e) {
+        console.warn(e);
+        msg.innerHTML = `<p class="notice">${/permission/i.test(e.code || e.message || '') ? 'Please wait two minutes between questions, then try again.' : 'Could not send just now. Please check your connection and try again.'}</p>`;
+      }
+      btn.disabled = false; btn.textContent = 'Send my question';
+    });
+    async function loadMine() {
+      if (!ok || !Store.user) return;
+      try {
+        const s = F(), snap = await s.getDocs(s.query(s.collection(fb.db, 'questions'), s.where('uid', '==', Store.user.uid)));
+        const xs = snap.docs.map(d => ({id: d.id, ...d.data()})).sort((a, b) => ms(b.at) - ms(a.at));
+        if (!xs.length) { mine.innerHTML = ''; return; }
+        const pub = {};
+        await Promise.all(xs.filter(x => x.status === 'published').map(async x => { try { const d = await s.getDoc(s.doc(fb.db, 'qa', x.id)); if (d.exists()) pub[x.id] = {id: x.id, ...d.data()}; } catch (e) {} }));
+        mine.innerHTML = '<h2>My questions</h2>' + xs.map(x => pub[x.id] ? card(pub[x.id]) :
+          `<article class="qa mine"><p class="qa-q" dir="auto"><b class="qa-tag">Q</b>${rich(x.q)}</p><p class="qa-meta">${when(x.at)} · ${x.status === 'declined' ? '<span class="qa-st no">Not published</span> (outside the site’s subjects, already answered, or not clear)' : '<span class="qa-st">Waiting for the team to check</span>'}</p></article>`).join('');
+      } catch (e) { console.warn('my questions', e); }
+    }
+    loadMine();
+    if (!ok) { all.innerHTML = ''; return; }
+    let xs = [], cat = '', shown = 15;
+    const draw = () => {
+      const ys = xs.filter(x => !cat || x.cat === cat);
+      all.innerHTML = ys.length ? ys.slice(0, shown).map(x => card(x)).join('') + (ys.length > shown ? '<p><button class="btn ghost" type="button" id="qamore">Show more</button></p>' : '')
+        : '<p class="note">No questions in this group yet. Be the first to ask!</p>';
+      const m = $('#qamore'); if (m) m.onclick = () => { shown += 15; draw(); };
+    };
+    chips.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.cat; shown = 15; $$('button', chips).forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+    try { xs = await published([F().orderBy('pubAt', 'desc'), F().limit(300)]); draw(); if (location.hash.startsWith('#qa-')) { const t = $(location.hash); if (t) t.scrollIntoView(); } }
+    catch (e) { all.innerHTML = '<p class="notice">Could not load the questions just now. Please reload the page.</p>'; }
+  })();
+
+  /* --- answer-desk.html (the Justujuu team) --- */
+  const dm = $('#deskmount');
+  if (dm) (async () => {
+    if (!(await fsReady())) { dm.innerHTML = previewNote() || '<p class="notice">Not connected to Justujuu accounts. Please reload.</p>'; return; }
+    const u = Store.user;
+    if (!u) { dm.innerHTML = '<p class="notice">Please <a href="" id="dlogin">log in</a> with your team account.</p>'; $('#dlogin').onclick = e => { e.preventDefault(); goLogin(); }; return; }
+    const s = F();
+    let me;
+    try { me = await s.getDoc(s.doc(fb.db, 'staff', u.uid)); } catch (e) { me = null; }
+    if (!me || !me.exists()) {
+      dm.innerHTML = `<p class="notice">This page is for the Justujuu team. Your account is not on the team list yet.</p>
+        <p>Your account ID is <code style="user-select:all;word-break:break-all">${esc(u.uid)}</code></p>
+        <p class="note">To add this account: Firebase console → Firestore Database → Data → <b>staff</b> collection → Add document → Document ID: the account ID above → field <b>name</b> (string): the name to show under answers, for example "Justujuu". Then reload this page.</p>`;
+      return;
+    }
+    const staffName = (me.data().name || 'Justujuu').slice(0, 60);
+    const catSel = c => `<select name="cat">${Object.entries(CATS).map(([k, v]) => `<option value="${k}"${k === c ? ' selected' : ''}>${v}</option>`).join('')}</select>`;
+    const meta = x => `<p class="qa-meta">${esc(x.name || 'A student')} · ${when(x.at)}${x.page && x.page !== '/ask' ? ` · from <a href="${esc(x.page)}" target="_blank">${esc(x.ptitle || x.page)}</a>` : ''}</p>${x.ctx ? `<p class="qa-ctx" dir="auto">${esc(x.ctx)}</p>` : ''}`;
+    const edit = (x, kind) => `<form class="qa desk" data-id="${esc(x.id)}" data-kind="${kind}">${meta(x)}
+        <label>Question (you may correct spelling)<textarea name="q" rows="3" dir="auto">${esc(x.q)}</textarea></label>
+        <label>Group ${catSel(x.cat)}</label>
+        <label>Answer${kind === 'new' ? ' (optional now: you can publish first and answer later)' : ''}<textarea name="a" rows="5" dir="auto" placeholder="Write the answer. Links to Justujuu pages are fine.">${esc(x.a || '')}</textarea></label>
+        <div class="btns">${kind === 'new' ? '<button class="btn red" data-do="publish">Approve and publish</button><button class="btn ghost" data-do="decline">Decline</button>'
+          : kind === 'pub' ? `<button class="btn red" data-do="save">Save answer</button><a class="btn ghost" href="${ROOT}ask.html#qa-${esc(x.id)}" target="_blank">View on site</a><button class="btn ghost" data-do="unpublish">Remove from site</button>`
+          : '<button class="btn ghost" data-do="restore">Move back to New</button>'}</div><p class="dmsg"></p></form>`;
+    let N = [], W = [], A = [], D = [];
+    async function load() {
+      dm.innerHTML = '<p class="note">Loading…</p>';
+      try {
+        const qs = (await s.getDocs(s.query(s.collection(fb.db, 'questions'), s.where('status', 'in', ['pending', 'declined'])))).docs.map(d => ({id: d.id, ...d.data()}));
+        N = qs.filter(x => x.status === 'pending').sort((a, b) => ms(a.at) - ms(b.at));
+        D = qs.filter(x => x.status === 'declined').sort((a, b) => ms(b.at) - ms(a.at)).slice(0, 30);
+        const pub = await published([s.orderBy('pubAt', 'desc'), s.limit(300)]);
+        W = pub.filter(x => !x.a).sort((a, b) => ms(a.pubAt) - ms(b.pubAt)); A = pub.filter(x => x.a);
+      } catch (e) { dm.innerHTML = `<p class="notice">Could not load: ${esc(e.code || e.message)}. Check that the new database rules are published in Firebase.</p>`; return; }
+      dm.innerHTML = `<p>Signed in as <b>${esc(staffName)}</b>. Answers show “${esc(staffName)}” under them.</p>
+        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a></nav>
+        <h2 id="d-new">New questions</h2>${N.map(x => edit(x, 'new')).join('') || '<p class="note">No new questions.</p>'}
+        <h2 id="d-wait">Published, waiting for an answer</h2>${W.map(x => edit(x, 'pub')).join('') || '<p class="note">None.</p>'}
+        <h2 id="d-ans">Answered</h2>${A.map(x => edit(x, 'pub')).join('') || '<p class="note">None yet.</p>'}
+        <h2 id="d-dec">Declined (last 30)</h2>${D.map(x => edit(x, 'dec')).join('') || '<p class="note">None.</p>'}`;
+    }
+    dm.addEventListener('click', async ev => {
+      const b = ev.target.closest('button[data-do]'); if (!b) return;
+      ev.preventDefault();
+      const f = b.closest('form'), id = f.dataset.id, msg = $('.dmsg', f), q = f.q.value.trim(), a = f.a.value.trim(), act = b.dataset.do;
+      const x = [...N, ...W, ...A, ...D].find(y => y.id === id) || {};
+      if (act === 'decline' && !confirm('Decline this question? It will not be shown on the site.')) return;
+      if (act === 'unpublish' && !confirm('Remove this question and its answer from the site? It goes back to New.')) return;
+      b.disabled = true; msg.textContent = 'Saving…';
+      try {
+        const now = s.serverTimestamp(), qa = s.doc(fb.db, 'qa', id), qd = s.doc(fb.db, 'questions', id);
+        if (act === 'publish') {
+          const bt = s.writeBatch(fb.db);
+          bt.set(qa, {name: x.name || 'A student', q, cat: f.cat.value, page: x.page || '/ask', ptitle: x.ptitle || '', ctx: x.ctx || '', at: x.at || now, pubAt: now,
+            a, aBy: a ? staffName : '', aAt: a ? now : null});
+          bt.update(qd, {status: 'published'});
+          await bt.commit();
+        } else if (act === 'save') {
+          await s.updateDoc(qa, {q, cat: f.cat.value, a, aBy: a ? (x.aBy || staffName) : '', aAt: a ? (x.aAt || now) : null});
+        } else if (act === 'unpublish') {
+          const bt = s.writeBatch(fb.db); bt.delete(qa); bt.update(qd, {status: 'pending'}); await bt.commit();
+        } else if (act === 'decline') await s.updateDoc(qd, {status: 'declined'});
+        else if (act === 'restore') await s.updateDoc(qd, {status: 'pending'});
+        msg.textContent = 'Done.';
+        setTimeout(load, 500);
+      } catch (e) { b.disabled = false; msg.textContent = 'Could not save: ' + (e.code || e.message); }
+    });
+    load();
+  })();
+}
 }
 
 // days-left countdowns (PMS GK etc.)
@@ -646,6 +819,11 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
     if (!ev.target.closest('[data-appbar-close]')) return;
     document.documentElement.classList.add('noappbar');
     try { localStorage.setItem('jj_appbar_x', Date.now() + 3 * 864e5); } catch (e) {}
+  });
+  document.addEventListener('click', ev => {
+    if (!ev.target.closest('[data-askbar-close]')) return;
+    document.documentElement.classList.add('noaskbar');
+    try { localStorage.setItem('jj_askbar_x', Date.now() + 3 * 864e5); } catch (e) {}
   });
   addEventListener('appinstalled', () => { btns().forEach(x => { x.hidden = true; }); note('✓ Installed. Find Justujuu with your other apps.'); });
 
