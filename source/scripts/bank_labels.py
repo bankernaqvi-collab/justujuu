@@ -116,6 +116,7 @@ RULES = [
  ('Political Science', None, ['political-science']),
  ('Governance and Public Policies for CSS', None, ['governance']),
  ('Public Administration for CSS', None, ['governance']),
+ ('Islamic History and Culture for CSS', None, ['islamic-studies', 'world-history']),
  ('Public Administration for CSS', r'^(Administrative Law|Organization of Provincial)', ['constitution']),
  ('Governance and Public Policies for CSS', r'^(Multi-level Governance|Federalism)', ['constitution']),
  ('Political Science', r'^(Western|Muslim) Political Thought', ['books-authors']),
