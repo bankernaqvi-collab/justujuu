@@ -761,3 +761,27 @@ body.standalone .fbfloat{bottom:12px}
 .prepcard b{font-size:17px;color:#0b4f48}.prepcard span{font-size:14px;color:#334155}.prepcard em{font-style:normal;font-weight:700;color:#0f766e;margin-top:auto}
 .prepok{display:inline-block;font-weight:700;color:#0f766e}
 .prepsoon{display:inline-block;font-size:13.5px;font-weight:600;color:#92400e;background:#fef3c7;border-radius:8px;padding:2px 8px}
+/* Download notes as PDF (print) */
+.pfoot{display:none}
+.pdfhint{margin:6px 0 0;font-size:13px}
+@media print{
+  html,body{background:#fff!important;color:#111!important;color-scheme:light}
+  .appbar,header.top,nav,.askbar,.tabbar,.fbfloat,footer,.qablock,.crumb,.pagehead .btns,.pdfhint,.navrow,.lvbar,.revbar,.statbox,.appback,
+  main>section.band:not(.pagehead):not(:has(article.notes)){display:none!important}
+  main>section.band{padding:0!important;background:#fff!important}
+  .wrap{max-width:none!important;padding:0!important}
+  .pagehead h1{font-size:20pt;margin:0 0 4pt;color:#111!important}
+  .pagehead p{color:#333!important}
+  .prose{font-size:11pt;line-height:1.5;color:#111!important}
+  .prose *{color:#111!important;background:transparent!important;box-shadow:none!important}
+  .prose a{text-decoration:none}
+  .prose table{border-collapse:collapse;width:100%}
+  .prose th,.prose td{border:1px solid #999!important;padding:4pt 6pt}
+  .prose th{background:#eee!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .prose tr,.prose blockquote,.prose .sumbox,.prose li{break-inside:avoid}
+  .prose h2,.prose h3,.prose h4{break-after:avoid}
+  .prose .sumbox,.prose blockquote{border:1px solid #999!important}
+  .tscroll{overflow:visible!important}
+  .pfoot{display:block;margin-top:14pt;padding-top:6pt;border-top:1px solid #999;font-size:9pt;color:#444!important}
+  @page{margin:16mm 14mm}
+}

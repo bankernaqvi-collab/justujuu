@@ -915,3 +915,35 @@ document.addEventListener('click', async ev => {
   try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = '✓ Link copied'; } catch (e) { prompt('Copy this link:', b.dataset.copy); }
   setTimeout(() => { b.textContent = old; }, 2000);
 });
+
+/* ---------- Download notes as PDF (owner, 17 Dec 2026): the browser's print dialog, "Save as PDF" ---------- */
+(() => {
+  const art = [...document.querySelectorAll('main article.notes')].find(a => !a.closest('#guide'));
+  if (!art) return;
+  const h1 = document.querySelector('main h1');
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'btn ghost pdfbtn'; b.textContent = '⬇ Download PDF';
+  b.title = 'Opens the print window: choose "Save as PDF" as the printer';
+  const host = document.querySelector('.pagehead .btns');
+  if (host) host.appendChild(b);
+  else {
+    const d = document.createElement('div'); d.className = 'btns'; d.appendChild(b);
+    const ph = document.querySelector('.pagehead .wrap');
+    ph ? ph.appendChild(d) : art.before(d);
+  }
+  const hint = document.createElement('p'); hint.className = 'note pdfhint';
+  hint.textContent = 'Download PDF opens the print window. Choose “Save as PDF” as the printer, then Save.';
+  b.closest('.btns').after(hint);
+  const foot = document.createElement('p'); foot.className = 'pfoot';
+  foot.textContent = 'From Justujuu (justujuu.org), free notes and MCQs for PMS, CSS and job tests. ' + location.href.split('#')[0].split('?')[0];
+  art.after(foot);
+  b.addEventListener('click', () => {
+    const t0 = document.title;
+    if (h1) document.title = h1.textContent.trim() + ' - Justujuu';
+    document.documentElement.classList.add('pnotes');
+    try { if (typeof gtag === 'function') gtag('event', 'notes_pdf', {page_path: location.pathname}); } catch (e) {}
+    const done = () => { document.documentElement.classList.remove('pnotes'); document.title = t0; removeEventListener('afterprint', done); };
+    addEventListener('afterprint', done);
+    setTimeout(() => window.print(), 50);
+  });
+})();
