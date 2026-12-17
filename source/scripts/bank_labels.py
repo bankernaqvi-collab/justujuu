@@ -117,6 +117,8 @@ RULES = [
  ('Governance and Public Policies for CSS', None, ['governance']),
  ('Public Administration for CSS', None, ['governance']),
  ('Islamic History and Culture for CSS', None, ['islamic-studies', 'world-history']),
+ ('European History for CSS', None, ['world-history']),
+ ('European History for CSS', r'^(Post-War Europe|Cold War Europe|Europe \(1991)', ['international-relations']),
  ('Public Administration for CSS', r'^(Administrative Law|Organization of Provincial)', ['constitution']),
  ('Governance and Public Policies for CSS', r'^(Multi-level Governance|Federalism)', ['constitution']),
  ('Political Science', r'^(Western|Muslim) Political Thought', ['books-authors']),
