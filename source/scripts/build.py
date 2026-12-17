@@ -1645,6 +1645,46 @@ EXAMS.append(
             ('English: Sentence structure and correction', 6, [('English', 'Sentence Structure and Correction')])]
            + [(t, ACC_W[i], [(ACC, t)]) for i, t in enumerate(acc_t)],
   'note': 'The split of the 80 professional marks across topics is our practice guide, weighted towards accounting and auditing as in earlier FPSC syllabi. It is not an official breakdown.'})
+# ---------- PPSC Advertisement 14/2026 (owner's PDF, 17 Dec 2026; closing date 1 January 2027): three mocks for the posts whose
+# written test the bank covers (General Ability; Junior Clerk GA 80 + MS Office 20; Audit, Accounts and Finance). Weights between
+# subjects are our estimate: the advertisement gives only the 80/20 split for Junior Clerk.
+_JPO_A = {a[0]: a[2] for a in next(x for x in EXAMS if x['slug'] == 'ppsc-junior-patrol-officer-2026')['areas']}
+_JCO_A = {a[0]: a[2] for a in next(x for x in EXAMS if x['slug'] == 'ppsc-junior-computer-operator-ctd-2026')['areas']}
+PP14_NOTE = 'Islamic Studies is replaced by General Knowledge for non-Muslim candidates. The advertisement gives no marks for each subject, so the split above is our estimate.'
+PP14_SRC = 'PPSC Advertisement No. 14/2026, published 17 December 2026.'
+EXAMS += [
+ {'slug': 'ppsc-assistant-general-ability-2027', 'short': 'PPSC Assistant / Civil Defence Officer', 'org': 'PPSC',
+  'title': 'PPSC Assistant and Civil Defence Officer 2027: General Ability Test', 'badge': 'Applications open', 'closing': '01 January 2027',
+  'intro': 'PPSC Advertisement 14/2026 sets the same General Ability test, 100 MCQs in 90 minutes on ten subjects, for three posts: Assistant (BS-16) at the Board of Revenue, Lahore; Assistant (BS-16) at the Deputy Commissioner Office, Multan; and Civil Defence Officer / Chief Staff Officer / Provincial Rescue Officer (BS-16), Civil Defence Punjab. All ten subjects are covered on this site.',
+  'facts': [('Advertisement', 'No. 14/2026 (published 17 December 2026)'), ('Posts', 'Assistant, Board of Revenue (case 50-RJ/2026): 10 · Assistant, DC Office Multan (52-RJ/2026): 5 · Civil Defence Officer and allied posts (11-RB/2026): 7'),
+            ('Written test', '100 MCQs, 100 marks, 90 minutes'), ('Subjects', 'General Knowledge, Pakistan Studies, Current Affairs, Islamic Studies, Geography, Basic Mathematics, English, Urdu, Everyday Science, Basic Computer Studies'),
+            ('After the test', 'Board of Revenue Assistants: English typing test on computer (25 words a minute) at a ratio of 1:20'), ('Last date to apply', '01 January 2027')],
+  'source': PP14_SRC, 'extra': '<p><a class="btn ghost" href="../ppsc-jobs-advt-14-2026.html">All posts of Advertisement 14/2026</a> <a class="btn ghost" href="../typing-test.html">Typing speed test</a></p>',
+  'full': 100, 'mins': 90, 'areas': [(k, 10, v) for k, v in _JPO_A.items()], 'note': PP14_NOTE},
+ {'slug': 'ppsc-junior-clerk-2027', 'short': 'PPSC Junior Clerk (Rawalpindi, Multan, Murree)', 'org': 'PPSC',
+  'title': 'PPSC Junior Clerk (BS-11) 2027: Rawalpindi, Multan and Murree', 'badge': 'Applications open', 'closing': '01 January 2027',
+  'intro': 'PPSC Advertisement 14/2026 has 76 posts of Junior Clerk (BS-11) in the Deputy Commissioner Offices of Rawalpindi, Multan and Murree (Board of Revenue). The written test is 100 MCQs in 90 minutes: about 80 percent General Ability and about 20 percent MS Office and computer skills. Everything in it is covered on this site.',
+  'facts': [('Advertisement', 'No. 14/2026 (published 17 December 2026)'), ('Posts', 'Rawalpindi (case 51-RJ/2026): 31 · Multan (55-RJ/2026): 28 · Murree (54-RJ/2026): 17; domicile of that district only'),
+            ('Qualification', 'Intermediate (HSSC, second division); English typing at 25 words a minute; MS Office'), ('Age', '18 to 25 years (up to 30 for men and 33 for women with general relaxation)'),
+            ('Written test', '100 MCQs, 100 marks, 90 minutes: General Ability about 80%, MS Office and computer skills about 20%'),
+            ('After the test', 'English typing and proficiency test on computer at a ratio of 1:20'), ('Last date to apply', '01 January 2027')],
+  'source': PP14_SRC, 'extra': '<p><a class="btn ghost" href="../ppsc-jobs-advt-14-2026.html">All posts of Advertisement 14/2026</a> <a class="btn ghost" href="../typing-test.html">Typing speed test</a></p>',
+  'full': 100, 'mins': 90,
+  'areas': [(k, 8 if k == 'General Knowledge' else 9, v) for k, v in _JPO_A.items() if k != 'Basic Computer Studies']
+           + [('MS Office and computer skills: MS Word, Excel and PowerPoint', 12, _JCO_A['MS Word, Excel and PowerPoint']),
+              ('MS Office and computer skills: computer basics and internet', 8, _JCO_A['Computer basics'] + _JCO_A['Internet, networking and email'])],
+  'note': 'Islamic Studies is replaced by General Knowledge for non-Muslim candidates. The 80/20 split is from the advertisement; the split between subjects is our estimate.'},
+ {'slug': 'ppsc-accounts-officer-2027', 'short': 'PPSC Accounts / Audit Officer (Health)', 'org': 'PPSC',
+  'title': 'PPSC Assistant Director Accounts / Accounts Officer / Audit Officer (BS-17) 2027', 'badge': 'Applications open', 'closing': '01 January 2027',
+  'intro': 'PPSC Advertisement 14/2026 has 63 posts of Assistant Director Accounts / Budget and Accounts Officer / Accounts Officer / Audit Officer (BS-17) in the Specialized Healthcare and Medical Education Department. The written test is 100 MCQs in 90 minutes, all on audit, accounts and finance, covered by the Accounting, Auditing and Public Finance section of this site.',
+  'facts': [('Advertisement', 'No. 14/2026, case 40-RD/2026 (published 17 December 2026)'), ('Posts', '63: open merit 60, minority 3; contract for 3 years (extendable)'),
+            ('Qualification', 'M.Com, B.Com (Hons), or sixteen years of education in Commerce, Finance or Accounting'), ('Age', '21 to 30 years (up to 35 for men and 38 for women with general relaxation)'), ('Domicile', 'Punjab'),
+            ('Written test', '100 MCQs, 100 marks, 90 minutes: questions on audit, accounts and finance'), ('Last date to apply', '01 January 2027')],
+  'source': PP14_SRC, 'extra': '<p><a class="btn ghost" href="../ppsc-jobs-advt-14-2026.html">All posts of Advertisement 14/2026</a></p>',
+  'full': 100, 'mins': 90, 'areas': [(t, w, [(ACC, t)]) for t, w in zip(acc_t, [12, 6, 6, 9, 9, 6, 8, 6, 8, 8, 9, 6, 4, 3])],
+  'note': 'The advertisement says only "questions relating to audit, accounts and finance"; the split across topics is our practice guide.'},
+]
+assert sum(a[1] for x in EXAMS[-3:] for a in x['areas']) == 300
 POOL = 300   # questions kept per mock section
 def _vary(lst, cap=2, limit=2500):
     """Fewer look-alikes in a mock pool (HAT, after a student's comment, 16 Dec 2026): at most `cap` questions from one family of
@@ -1801,6 +1841,9 @@ UPCOMING = [
  {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
   'phases': [('2026-12-28', 'Last date to apply: Monday 28 December 2026 (24:00), online on etc.hec.gov.pk · result of the 15 November LAT due 24 December'), ('2027-01-31', 'LAT on Sunday 31 January 2027 (tentative); roll number slips on etc.hec.gov.pk'), ('2027-04-30', 'Next LAT: dates in ETC’s Test Calendar 2027 on etc.hec.gov.pk')],
   'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
+ {'org': 'PPSC', 'title': 'PPSC Advertisement 14/2026: 266 posts', 'sub': 'Junior Clerks (Rawalpindi, Multan, Murree), Probation Officers, Accounts and Audit Officers, Assistants, Civil Defence Officers and more · mock tests ready', 'new': True,
+  'phases': [('2027-01-01', 'Last date to apply: Friday 1 January 2027 (online on ppsc.gop.pk)'), ('2027-06-30', 'PPSC tests: schedules on ppsc.gop.pk')],
+  'links': [('ppsc-jobs-advt-14-2026.html', 'All posts and how to apply'), ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock'), ('exams/ppsc-assistant-general-ability-2027.html', 'General Ability mock'), ('exams/ppsc-accounts-officer-2027.html', 'Accounts Officer mock')]},
  {'org': 'BPSC', 'title': 'BPSC Advertisement 10/2026: 102 posts', 'sub': 'Head Nurse, Special Education Teacher, Speech Therapist, Pharmacist, Social Welfare Officer and more · preparation coming soon', 'new': True,
   'phases': [('2027-01-12', 'Last date to apply: Tuesday 12 January 2027 (online on bpsc.gob.pk)'), ('2027-06-30', 'BPSC tests: roll number slips on bpsc.gob.pk; preparation on Justujuu coming soon')],
   'links': [('bpsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
@@ -3896,6 +3939,93 @@ sp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 {wa_band()}{yt_band()}"""
 write('spsc-jobs-advt-09-2026.html', page('spsc-jobs-advt-09-2026.html', f'SPSC Jobs 2026, Advertisement 09/2026: {SP_TOTAL} Posts, Last Date 28 December | Justujuu',
       f'Sindh Public Service Commission Consolidated Advertisement No. 09/2026: {SP_TOTAL} posts including Law Officer, Planning Officer, Assistant, MIS Officer and Clinical Psychologist; qualification, age, rural and urban seats, fee and last date 28 December 2026.', sp_body, 'exams'))
+
+# ---------- PPSC Advertisement 14/2026 (owner's PDF, 17 Dec 2026): 14 serials (210-223), 266 posts, closing 1 January 2027 ----------
+# (serial, case, department, post, BPS, seats, quota split, (min, max age), contract, domicile, qualification, test, prep)
+# prep: 'ga' / 'jc' / 'acc' = our mock covers the test; 'type' = skill test (typing practice); 'soon' = material to be developed
+_PB, _PH = 'Board of Revenue, Punjab', 'Home Department, Punjab'
+PP14_POSTS = [
+ (210, '61-RG/2026', 'Crop Reporting Service, Agriculture Department', 'Deputy Director (Statistics)', 18, 6, [('Open merit', 6)], (30, 45), '5 years', 'Punjab',
+  'PhD in Statistics, Mathematics or Economics; or MPhil/MS (second division) in one of them with three years’ experience (after the degree) of crop-cut data and agricultural statistics through sample surveys in BS-17 or equivalent',
+  '100 MCQs, 90 minutes: questions on the qualification (16 years’ education)', 'soon'),
+ (211, '62-RG/2026', 'Pest Warning and Quality Control of Pesticides, Agriculture Department', 'Assistant Director Agriculture (Plant Protection)', 17, 10, [('Open merit', 9), ('Minority', 1)], (21, 30), '5 years', 'Punjab',
+  'B.Sc. (Hons) Agriculture, second division, in Agricultural Entomology or Plant Pathology', '100 MCQs, 90 minutes: questions on the qualification (16 years’ education)', 'soon'),
+ (212, '40-RD/2026', 'Specialized Healthcare and Medical Education Department', 'Assistant Director Accounts / Budget and Accounts Officer / Accounts Officer / Audit Officer', 17, 63, [('Open merit', 60), ('Minority', 3)], (21, 30), '3 years (extendable)', 'Punjab',
+  'M.Com, B.Com (Hons), or sixteen years of education in Commerce, Finance or Accounting', '100 MCQs, 90 minutes: audit, accounts and finance', 'acc'),
+ (213, '49-RJ/2026', _PB + ' (Lahore)', 'Stenographer', 15, 5, [('Open merit', 5)], (18, 30), '5 years', 'Punjab',
+  'Intermediate; English shorthand 80 words a minute and typing 35 words a minute', 'Shorthand test (English, 80 wpm), then English typing (35 wpm) and proficiency test on computer at 1:20', 'type'),
+ (214, '50-RJ/2026', _PB + ' (Lahore)', 'Assistant', 16, 10, [('Open merit', 8), ('Women', 2)], (18, 30), '5 years', 'Punjab',
+  'Bachelor’s degree (second division); typing 25 words a minute on computer in English', '100 MCQs, 90 minutes: General Ability (ten subjects); then English typing test at 1:20', 'ga'),
+ (215, '51-RJ/2026', 'Deputy Commissioner Office, Rawalpindi (Board of Revenue)', 'Junior Clerk', 11, 31, [('Open merit', 17), ('Women', 5), ('Minority', 2), ('Special persons', 1), ('Children of BOR employees', 6)], (18, 25), '3 years', 'District Rawalpindi only',
+  'Intermediate (HSSC, second division); typing 25 words a minute; proficient in MS Office', '100 MCQs, 90 minutes: General Ability about 80%, MS Office and computer about 20%; then typing and proficiency test at 1:20', 'jc'),
+ (216, '52-RJ/2026', 'Deputy Commissioner Office, Multan (Board of Revenue)', 'Assistant', 16, 5, [('Open merit', 4), ('Women', 1)], (18, 25), '3 years', 'District Multan only',
+  'Graduate (second division)', '100 MCQs, 90 minutes: General Ability (ten subjects)', 'ga'),
+ (217, '53-RJ/2026', 'Deputy Commissioner Office, Multan (Board of Revenue)', 'Stenographer', 15, 9, [('Open merit', 8), ('Women', 1)], (18, 25), '3 years', 'District Multan only',
+  'Intermediate (second division); English shorthand 70 words a minute and typing 35; MS Office (Urdu shorthand 60 and typing 25 preferred)', 'Shorthand test (English, 70 wpm), then typing and proficiency test at 1:20, then Urdu shorthand and typing', 'type'),
+ (218, '55-RJ/2026', 'Deputy Commissioner Office, Multan (Board of Revenue)', 'Junior Clerk', 11, 28, [('Open merit', 9), ('Women', 15), ('Minority', 1), ('Special persons', 3)], (18, 25), '3 years', 'District Multan only',
+  'Intermediate (HSSC, second division); typing 25 words a minute; proficient in MS Office', '100 MCQs, 90 minutes: General Ability about 80%, MS Office and computer about 20%; then typing and proficiency test at 1:20', 'jc'),
+ (219, '10-RB/2026', 'Punjab Probation and Parole Service, ' + _PH, 'Probation / Parole Officer', 17, 73, [('Open merit', 57), ('Women', 10), ('Minority', 4), ('Special persons', 2)], (23, 30), '3 years', 'Punjab',
+  'Master’s in Social Work, Social Welfare, Sociology or Rural Sociology', '100 MCQs: Social Work / Social Welfare 30%, Sociology / Rural Sociology 30%, General Ability 40%', 'soon'),
+ (220, '11-RB/2026', 'Civil Defence Punjab, ' + _PH, 'Civil Defence Officer / Chief Staff Officer / Provincial Rescue Officer', 16, 7, [('Open merit', 6), ('Minority', 1)], (21, 28), '3 years', 'Punjab',
+  'Graduate (at least second division)', '100 MCQs, 90 minutes: General Ability (ten subjects)', 'ga'),
+ (221, '54-RJ/2026', 'Deputy Commissioner Office, Murree (Board of Revenue)', 'Junior Clerk', 11, 17, [('Open merit', 9), ('Women', 3), ('Minority', 1), ('Special persons', 1), ('Children of BOR employees', 3)], (18, 25), '3 years (likely to be extended)', 'District Murree only',
+  'Intermediate (HSSC, second division); typing 25 words a minute; proficient in MS Office', '100 MCQs, 90 minutes: General Ability about 80%, MS Office and computer about 20%; then typing and proficiency test at 1:20', 'jc'),
+ (222, '08-RK/2026', 'Forestry and Wildlife Department (GIS Lab, Lahore)', 'GIS Programmer', 17, 1, [('Open merit', 1)], (21, 30), '5 years', 'Punjab',
+  'Master’s (second division) in GIS, Remote Sensing and GIS, or Geo-Informatics, with one year’s experience in GIS programming, ArcGIS/open-source server applications and HTML, JavaScript, PHP', '100 MCQs, 90 minutes: questions on GIS, remote sensing and geo-informatics', 'soon'),
+ (223, '09-RK/2026', 'Forestry and Wildlife Department (GIS Lab, Lahore)', 'Network Administrator', 16, 1, [('Open merit', 1)], (23, 30), '5 years', 'Punjab',
+  'Master’s (second division) in Information Technology or Computer Science, with one year’s experience in computer networking or data-centre handling', '100 MCQs, 90 minutes: questions on IT and computer science (16 years’ education)', 'soon'),
+]
+for _p in PP14_POSTS: assert sum(n for _, n in _p[6]) == _p[5], _p[:4]
+PP14_TOTAL = sum(p[5] for p in PP14_POSTS)
+assert PP14_TOTAL == 266 and len(PP14_POSTS) == 14, PP14_TOTAL
+PP14_PREP = {'ga': ('exams/ppsc-assistant-general-ability-2027.html', 'General Ability mock test'),
+             'jc': ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock test'),
+             'acc': ('exams/ppsc-accounts-officer-2027.html', 'Accounts / Audit Officer mock test')}
+def _pp14_prep(k, short=False):
+    if k in PP14_PREP:
+        h, l = PP14_PREP[k]
+        return f'<a class="prepok" href="{h}">✓ {e(l)}</a>'
+    if k == 'type':
+        return '<a class="prepok" href="typing-test.html">✓ Typing speed test</a>' + ('' if short else ' <span class="prepsoon">Shorthand practice: will be developed soon</span>')
+    return '<span class="prepsoon">Preparation: will be developed soon</span>'
+_pp14_rows = [[str(n), f'<b>{e(t)}</b><br><span class="note">{e(d)}</span>', f'BS-{b}', str(c), e(dom), _pp14_prep(k, True)] for n, cs, d, t, b, c, q, a, ct, dom, ql, ts, k in PP14_POSTS]
+_pp14_det = ''.join(
+    f'<details id="post-{n}"><summary><b>{n}. {e(t)}</b> · BS-{b} · {c} post{"s" if c > 1 else ""}</summary><ul>'
+    f'<li><b>Department:</b> {e(d)}</li><li><b>Case:</b> {e(cs)}</li><li><b>Seats:</b> {e(", ".join(f"{l} {x}" for l, x in q))}</li>'
+    f'<li><b>Qualification:</b> {e(ql)}</li><li><b>Age:</b> {lo} to {hi} years (up to {hi + 5} for men and {hi + 8} for women with general relaxation)</li>'
+    f'<li><b>Domicile:</b> {e(dom)}</li><li><b>Contract:</b> {e(ct)}</li><li><b>Test:</b> {e(ts)}</li>'
+    f'<li><b>Prepare on Justujuu:</b> {_pp14_prep(k)}' + (' <span class="note">Meanwhile, practise the General Ability part (40%) with the <a href="exams/ppsc-assistant-general-ability-2027.html">General Ability mock</a>.</span>' if n == 219 else '') + '</li></ul></details>'
+    for n, cs, d, t, b, c, q, (lo, hi), ct, dom, ql, ts, k in PP14_POSTS)
+pp14_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › PPSC Advertisement 14/2026</p>
+<h1>PPSC Jobs 2026: Advertisement No. 14/2026 ({PP14_TOTAL} Posts, Last Date 1 January 2027)</h1><p>The Punjab Public Service Commission has advertised {PP14_TOTAL} posts under 14 serials (210 to 223): Junior Clerks for Rawalpindi, Multan and Murree, Probation and Parole Officers, Accounts and Audit Officers for the Specialized Healthcare Department, Assistants, Stenographers, Civil Defence Officers and specialist posts in Agriculture and Forestry. All are on contract. Apply online on ppsc.gop.pk by <b>1 January 2027</b>.</p>
+<div class="btns"><a class="btn red" href="https://www.ppsc.gop.pk" target="_blank" rel="noopener">Apply on ppsc.gop.pk</a><a class="btn ghost" href="#prep">Prepare for your test</a><a class="btn ghost" href="#posts">All posts</a></div></div></section>
+<section class="band" id="prep"><div class="wrap" style="max-width:1000px"><h2>Prepare for your test</h2>
+<div class="prepgrid">
+<a class="prepcard" href="exams/ppsc-junior-clerk-2027.html"><b>Junior Clerk mock test</b><span>Rawalpindi, Multan and Murree (76 posts): General Ability 80% + MS Office 20%, 100 MCQs in 90 minutes</span><em>Start the mock ›</em></a>
+<a class="prepcard" href="exams/ppsc-assistant-general-ability-2027.html"><b>General Ability mock test</b><span>Assistant (Board of Revenue; DC Office Multan) and Civil Defence Officer: ten subjects, 100 MCQs in 90 minutes</span><em>Start the mock ›</em></a>
+<a class="prepcard" href="exams/ppsc-accounts-officer-2027.html"><b>Accounts / Audit Officer mock test</b><span>Assistant Director Accounts, Accounts Officer, Audit Officer (63 posts): audit, accounts and finance</span><em>Start the mock ›</em></a>
+<a class="prepcard" href="typing-test.html"><b>Typing speed test</b><span>For Stenographers, Assistants and Junior Clerks: the typing test comes after the written test</span><em>Test your speed ›</em></a>
+</div>
+<div class="soonbox" style="margin-top:18px"><b>📢 Will be developed soon on Justujuu</b><p>Preparation for Deputy Director (Statistics), Assistant Director Agriculture (Plant Protection), Probation / Parole Officer, GIS Programmer, Network Administrator, and shorthand practice for Stenographers. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
+<h2 id="posts" style="margin-top:26px">Posts at a glance</h2>
+{tbl(["Sr.", "Post and department", "Scale", "Posts", "Domicile", "Prepare on Justujuu"], _pp14_rows + [["", "<b>Total</b>", "", f"<b>{PP14_TOTAL}</b>", "", ""]])}
+<h2 style="margin-top:26px">Post by post: qualification, seats, age and test</h2><p class="note">Tap a post to see the details.</p>
+{_pp14_det}
+<h2 style="margin-top:26px">How to apply and main conditions</h2><ul>
+<li>Apply online on <a href="https://www.ppsc.gop.pk" target="_blank" rel="noopener">www.ppsc.gop.pk</a> by <b>1 January 2027</b>. Read PPSC’s “Important Instructions” on fees, tests and interviews first.</li>
+<li>Pay the fee online only: ATM, mobile or internet banking, over the counter at a 1Link member bank, JazzCash, Easypaisa, UPaisa or a micro-finance bank.</li>
+<li>Test schedules and any syllabus are issued only on PPSC’s website; check it often.</li>
+<li>Government servants need a Departmental Permission Certificate or NOC issued on or before the closing date (or proof of having applied by then).</li>
+<li>Bring marks obtained / total marks or percentage certificates of all degrees to the interview: CGPA is not accepted. A claimed equivalent qualification needs an HEC or departmental equivalence certificate.</li>
+<li>Private-sector experience counts only from a firm registered with SECP, the Registrar of Firms or another regulator.</li>
+<li>Shorthand, typing and proficiency tests are held only in Lahore.</li>
+<li>Board of Revenue Junior Clerk posts (Rawalpindi, Murree) include seats reserved for children of serving or retired BOR employees in BS-1 to 5, Junior Clerks and Patwaris; unfilled reserved seats go to open merit.</li>
+<li>Federal government employees get no age concession for their federal service.</li></ul>
+<p class="notice">From PPSC Advertisement No. 14/2026, published in newspapers on 17 December 2026 (Secretary, PPSC, LDA Plaza, Egerton Road, Lahore; UAN 042-111-988-722). Always confirm on <a href="https://www.ppsc.gop.pk" target="_blank" rel="noopener">ppsc.gop.pk</a> before you apply.</p>
+</div></section>
+{wa_band()}{yt_band()}"""
+write('ppsc-jobs-advt-14-2026.html', page('ppsc-jobs-advt-14-2026.html', f'PPSC Jobs Advertisement 14/2026: {PP14_TOTAL} Posts, Last Date 1 January 2027 | Justujuu',
+      f'PPSC Advertisement No. 14/2026: {PP14_TOTAL} posts including Junior Clerk (Rawalpindi, Multan, Murree), Probation Officer, Accounts and Audit Officer, Assistant, Stenographer and Civil Defence Officer; qualification, age, seats, test syllabus and mock tests. Last date 1 January 2027.', pp14_body, 'exams'))
 
 # ---------- BPSC Consolidated Advertisement 10/2026 dated 8 Dec 2026 (owner's PDF, 11 Dec 2026): 16 serials, 102 posts ----------
 # (serial, department, post, BPS, seats, allocation [(label, n)], extra detail, (min, max age), qualification in short, test)
