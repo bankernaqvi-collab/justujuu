@@ -1792,13 +1792,20 @@ def _vary(lst, cap=2, limit=2500):
             f = fam_of(W(q[0] + ' ' + ' '.join(map(str, q[1]))), 's', 0.7)
             if f[1] < cap: f[1] += 1; out.append(q)
     return out
+def _lvmix(lst):
+    """Harder questions (level 2-3) and basic ones in turn, so every mock pool holds enough of both for the Beginner and Advanced choices."""
+    h = [q for q in lst if q[6] >= 2]; b = [q for q in lst if q[6] < 2]
+    out = []
+    for row in itertools.zip_longest(h, b):
+        out += [x for x in row if x is not None]
+    return out
 def _interleave(keys, tidx, tlist, borrow=False):
     """Equal share for every topic: shuffle each topic, then take one question from each in turn."""
     lists = []
     for k in keys:
         sj, t = TOPIC[k]
         if k not in tidx: tidx[k] = len(tlist); tlist.append([t['name'], t['path'], t['npath']])
-        qs = [[q['q'], q['o'], q['a'], tidx[k]] + ([q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in t['qs'] if not q.get('img') and not (borrow and q.get('local'))]
+        qs = [[q['q'], q['o'], q['a'], tidx[k], q.get('ex', ''), q.get('ref', ''), q.get('lv') or 1] for q in t['qs'] if not q.get('img') and not (borrow and q.get('local'))]
         rnd.shuffle(qs); lists.append(qs)
     out = []
     for row in itertools.zip_longest(*lists):
@@ -1867,8 +1874,8 @@ for ex in EXAMS:
                 if k not in used: used.add(k); out.append(q)
             return out
         vary = _vary if ex['slug'].startswith('hec-hat') else (lambda x: x)
-        own = _fresh(vary(_interleave(keys, tidx, tlist)))
-        rel = _fresh(vary(_interleave(extra, tidx, tlist, True))) if extra else []
+        own = _lvmix(_fresh(vary(_interleave(keys, tidx, tlist))))
+        rel = _lvmix(_fresh(vary(_interleave(extra, tidx, tlist, True)))) if extra else []
         take = POOL - min(len(rel), int(POOL * 0.4)) if rel else POOL
         qs = own[:take]; qs += rel[:POOL - len(qs)]
         kept = {q[0] for q in qs}
