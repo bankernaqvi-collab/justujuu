@@ -1973,7 +1973,7 @@ UPCOMING = [
   'phases': [('2026-12-31', 'Last date to apply: 31 December 2026 (online on jobs.ecp.gov.pk)'), ('2027-06-30', 'Test and interview: the ECP will call short-listed candidates')],
   'links': [('exams/ecp-assistant-election-commissioner.html', 'AEC mock test'), ('past-papers/ecp-aec-2025.html', '2025 paper'), ('elections-act-2017.html', 'Elections Act 2017 notes'), ('ecp-assistant-election-commissioner-2026.html', 'Post and how to apply')]},
  {'org': 'KPPSC', 'title': 'KPPSC Advertisement 10/2026: 176 posts', 'sub': 'Sub Accountant, Forest and Wildlife Officers, Veterinary Officers, Assistant District Attorney and more · preparation coming soon', 'new': True,
-  'phases': [('2026-12-17', 'Last date to apply: 17 December 2026, 5:00 pm (online on kppsc.gov.pk)'), ('2027-06-30', 'KPPSC tests: call letters on kppsc.gov.pk; preparation on Justujuu coming soon')],
+  'phases': [('2026-12-17', 'Last date to apply: 17 December 2026, 5:00 pm (online on kppsc.gov.pk)')],   # closed: off the boards from 18 Dec 2026 (owner)
   'links': [('kppsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
  {'org': 'AJK (NTS)', 'title': 'AJK Education Department: 92 posts', 'sub': 'Stenographer, Junior Clerk, Lab Assistant, Computer Assistant · preparation coming soon', 'new': True,
   'phases': [('2026-12-25', 'Last date to apply: 25 December 2026 (online on nts.org.pk)'), ('2027-06-30', 'NTS screening test: preparation on Justujuu coming soon')],
@@ -4007,8 +4007,8 @@ def _kp_alloc(a): return a if isinstance(a, str) else ', '.join(f'{k} {v}' for k
 _kp_rows = [[str(n), f'<b>{e(t)}</b><br><span class="note">{e(d)}</span>', f'BPS-{b}', str(c), f'{lo}–{hi}', e(g)] for n, t, b, d, c, q, (lo, hi), g, ql, al in KP_POSTS]
 _kp_det = ''.join(f'<details><summary><b>{n}. {e(t)}</b> · BPS-{b} · {c} seat{"s" if c > 1 else ""}</summary><ul><li><b>Qualification:</b> {e(ql)}</li><li><b>Quota:</b> {e(q)}</li><li><b>Seats:</b> {e(_kp_alloc(al))}</li><li><b>Age:</b> {lo} to {hi} years · {e(g)}</li><li><b>Department:</b> {e(d)}</li></ul></details>' for n, t, b, d, c, q, (lo, hi), g, ql, al in KP_POSTS)
 kp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › KPPSC Advertisement 10/2026</p>
-<h1>KPPSC Jobs 2026: Advertisement No. 10/2026 ({KP_TOTAL} Posts)</h1><p>The Khyber Pakhtunkhwa Public Service Commission has advertised {KP_TOTAL} posts under 25 serials in provincial departments: Sub Accountant, Sub Divisional Forest and Wildlife Officers, Veterinary and Research Officers, Assistant District Attorney, Women Medical Officer, Assistant Engineer and others. Only candidates with a Khyber Pakhtunkhwa domicile may apply, online, until <b>17 December 2026 (5:00 pm)</b>.</p>
-<div class="btns"><a class="btn red" href="https://www.kppsc.gov.pk" target="_blank" rel="noopener">Apply on kppsc.gov.pk</a><a class="btn ghost" href="#posts">All posts</a><a class="btn ghost" href="#apply">How to apply</a></div></div></section>
+<h1>KPPSC Jobs 2026: Advertisement No. 10/2026 ({KP_TOTAL} Posts)</h1><p>The Khyber Pakhtunkhwa Public Service Commission has advertised {KP_TOTAL} posts under 25 serials in provincial departments: Sub Accountant, Sub Divisional Forest and Wildlife Officers, Veterinary and Research Officers, Assistant District Attorney, Women Medical Officer, Assistant Engineer and others. Only candidates with a Khyber Pakhtunkhwa domicile could apply. <b>Applications closed on 17 December 2026 (5:00 pm).</b> Candidates who applied will find their call letters and test schedule on kppsc.gov.pk.</p>
+<div class="btns"><a class="btn red" href="https://www.kppsc.gov.pk" target="_blank" rel="noopener">KPPSC website</a><a class="btn ghost" href="#posts">All posts</a><a class="btn ghost" href="#apply">How to apply</a></div></div></section>
 <section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>MCQs, notes and mock tests for these KPPSC tests will be uploaded here shortly. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
 <h2 id="posts" style="margin-top:26px">Posts at a glance</h2>
 {tbl(["Sr.", "Post and department", "Scale", "Seats", "Age", "Who can apply"], _kp_rows + [["", "<b>Total</b>", "", f"<b>{KP_TOTAL}</b>", "", ""]])}
@@ -4035,7 +4035,7 @@ kp_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <p class="notice">From KPPSC Advertisement No. 10/2026 (with two corrigenda: the Female Librarian minority post from Advertisement 05/2025, and the qualification for Associate Professor, Pakistan Studies, in Advertisement 08/2026). Always confirm on <a href="https://www.kppsc.gov.pk" target="_blank" rel="noopener">kppsc.gov.pk</a> before you apply.</p>
 </div></section>
 {wa_band()}{yt_band()}"""
-write('kppsc-jobs-advt-10-2026.html', page('kppsc-jobs-advt-10-2026.html', f'KPPSC Jobs 2026, Advertisement 10/2026: {KP_TOTAL} Posts, Last Date 17 December | Justujuu',
+write('kppsc-jobs-advt-10-2026.html', page('kppsc-jobs-advt-10-2026.html', f'KPPSC Jobs 2026, Advertisement 10/2026: {KP_TOTAL} Posts (Applications Closed 17 December) | Justujuu',
       f'KPPSC Advertisement No. 10/2026: {KP_TOTAL} posts including Sub Accountant, SDFO, Wildlife Officer, Veterinary Officer, Assistant District Attorney and Assistant Engineer; qualification, age, zone-wise seats, fee and last date 17 December 2026.', kp_body, 'exams'))
 
 # ---------- ECP: Assistant Election Commissioner (BS-17), 14 posts (owner's screenshots of jobs.ecp.gov.pk JobID 221, 13 Dec 2026) ----------
@@ -4789,8 +4789,13 @@ def mini_card(u):
     pin = ' data-pin="1"' if u.get('pin') else ''
     return (f'<article class="up kd{" pin" if u.get("pin") else ""}" data-phases="{e(_phs(u["phases"]))}"{pin}><div class="up-top"><span class="org">{e(u["org"])}</span><span class="left" hidden></span></div>'
             f'<h3><a href="{u["links"][0][0]}">{"<span class=\"newtag\">New</span> " if u.get("new") else ""}{e(u["title"])}</a></h3><p class="up-when">{e(_cur_phase(u)[1] or u["phases"][-1][1])}</p></article>')
+def _kd_key(u):
+    """Date of the current stage (the same order app.js uses): nearest first; stages still to be announced go last."""
+    i, m = _cur_phase(u)
+    return u['phases'][i][0] if not re.search(r'announced|progress', m, re.I) else '9999'
+_KD = sorted((u for u in UPCOMING if _cur_phase(u)[0] is not None), key=_kd_key)
 KEYDATES = (f'<div class="board keydates" data-upboard="home" data-limit="6"><div class="board-head"><h2>Key dates</h2><a href="exams.html">All exams ›</a></div>'
-            + ''.join(mini_card(u) for u in UPCOMING) + '<p class="board-note">Nearest first. Dates from official announcements: always confirm on the commission\'s website.</p></div>')
+            + ''.join(mini_card(u) for u in _KD) + '<p class="board-note">Nearest first. Dates from official announcements: always confirm on the commission\'s website.</p></div>')
 DATE_NOTE = '<p class="note" style="margin-top:14px">Dates are taken from official announcements. Always confirm them, and apply, on the commission\'s own website.</p>'
 
 # ---------- Home page ----------

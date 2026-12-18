@@ -874,9 +874,551 @@
    "a": 0,
    "ex": "Syed Haider Shah, earlier ambassador to the Netherlands, took over in New York in early November 2026. His predecessor Asim Iftikhar Ahmad (envoy from April 2025) became Foreign Secretary on 12 October 2026.",
    "ref": "The Nation, 25 October 2026; Daily Pakistan, 17 October 2026 (checked 13 December 2026)"
+  },
+  {
+   "match": "The area of Pakistan without Azad Jammu and Kashmir and Gilgit-Baltistan is:",
+   "o": [
+    "796,096 sq km",
+    "881,913 sq km",
+    "652,225 sq km",
+    "923,768 sq km"
+   ],
+   "a": 0
+  },
+  {
+   "match": "The coastline of Pakistan is about:",
+   "o": [
+    "646 km",
+    "846 km",
+    "1,246 km",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "The coastline is about 1,046 km long, from Sir Creek in the east to Jiwani near Iran. Its ports are Karachi, Port Qasim and Gwadar."
+  },
+  {
+   "match": "The narrow strip of Afghan territory that separates Pakistan from Tajikistan is the:",
+   "o": [
+    "Khyber corridor",
+    "Wakhan corridor",
+    "Siachen corridor",
+    "Siliguri corridor"
+   ],
+   "a": 1
+  },
+  {
+   "match": "The border between Pakistan and Afghanistan is known as the:",
+   "o": [
+    "McMahon Line",
+    "Radcliffe Line",
+    "Durand Line",
+    "Line of Control"
+   ],
+   "a": 2,
+   "ex": "It was drawn in 1893 by agreement between British India and Afghanistan. The McMahon Line lies between India and China, and the Radcliffe Line between Pakistan and India."
+  },
+  {
+   "match": "Pakistan and China signed their boundary agreement in:",
+   "o": [
+    "1959",
+    "1971",
+    "1978",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "The boundary agreement was signed on 2 March 1963. The Karakoram Highway, completed in 1978, later linked the two countries through the Khunjerab Pass."
+  },
+  {
+   "match": "In the CIA World Factbook, the longest land border of Pakistan is with:",
+   "o": [
+    "India",
+    "Afghanistan",
+    "Iran",
+    "China"
+   ],
+   "a": 0
+  },
+  {
+   "match": "The border post between Pakistan and Iran on the road to Zahedan is:",
+   "o": [
+    "Chaman",
+    "Taftan",
+    "Torkham",
+    "Wagah"
+   ],
+   "a": 1,
+   "ex": "Taftan lies in Chagai district on the road to Zahedan. Chaman and Torkham are on the border with Afghanistan, and Wagah on the border with India."
+  },
+  {
+   "match": "The largest province of Pakistan by area is:",
+   "o": [
+    "Punjab",
+    "Sindh",
+    "Balochistan",
+    "Khyber Pakhtunkhwa"
+   ],
+   "a": 2
+  },
+  {
+   "match": "The population of Punjab in the Census of 2023 was about:",
+   "o": [
+    "127.69 million",
+    "55.70 million",
+    "40.86 million",
+    "14.89 million"
+   ],
+   "a": 0,
+   "ex": "It is about 53 percent of the national total of 241.49 million. In the same census Sindh had 55.70 million, Khyber Pakhtunkhwa 40.86 million and Balochistan 14.89 million people.",
+   "ref": "Pakistan Bureau of Statistics, 7th Population and Housing Census 2023 (provincial totals)"
+  },
+  {
+   "match": "The capital of Gilgit-Baltistan is:",
+   "o": [
+    "Skardu",
+    "Gilgit",
+    "Hunza",
+    "Chilas"
+   ],
+   "a": 1
+  },
+  {
+   "match": "Gwadar was purchased from Oman in:",
+   "o": [
+    "1947",
+    "1962",
+    "1971",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "Pakistan bought Gwadar from Oman in 1958 and took it over on 8 September 1958. It is now the deep-sea port of CPEC, near the Strait of Hormuz."
+  },
+  {
+   "match": "The China-Pakistan Economic Corridor links western China to the port of:",
+   "o": [
+    "Karachi",
+    "Port Qasim",
+    "Gwadar",
+    "Pasni"
+   ],
+   "a": 2
+  },
+  {
+   "match": "The Khunjerab Pass, on the border with China, is about how high?",
+   "o": [
+    "2,693 m",
+    "3,693 m",
+    "5,693 m",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "The Khunjerab Pass is about 4,693 metres high, one of the highest paved border crossings in the world, in the Karakoram."
+  },
+  {
+   "match": "The second highest mountain of the world, located in Pakistan, is:",
+   "o": [
+    "K2",
+    "Nanga Parbat",
+    "Tirich Mir",
+    "Rakaposhi"
+   ],
+   "a": 0
+  },
+  {
+   "match": "Nanga Parbat belongs to the:",
+   "o": [
+    "Karakoram",
+    "Himalaya",
+    "Hindu Kush",
+    "Sulaiman Range"
+   ],
+   "a": 1
+  },
+  {
+   "match": "The highest peak of the Hindu Kush, in Chitral, is:",
+   "o": [
+    "Rakaposhi",
+    "Sikaram",
+    "Nanga Parbat",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "The highest peak of the Hindu Kush is Tirich Mir (7,708 m) in Chitral. Rakaposhi is in the Karakoram, Nanga Parbat in the Himalaya and Sikaram in the Safed Koh."
+  },
+  {
+   "match": "The Baltoro and Biafo glaciers are in the:",
+   "o": [
+    "Sulaiman Range",
+    "Kirthar Range",
+    "Karakoram",
+    "Hindu Kush"
+   ],
+   "a": 2
+  },
+  {
+   "match": "The highest peak of the Sulaiman Range is:",
+   "o": [
+    "Takht-i-Sulaiman",
+    "Sakesar",
+    "Sikaram",
+    "Tirich Mir"
+   ],
+   "a": 0
+  },
+  {
+   "match": "The Kirthar Range separates:",
+   "o": [
+    "KP and Afghanistan",
+    "Sindh and Balochistan",
+    "Punjab and KP",
+    "Punjab and Sindh"
+   ],
+   "a": 1
+  },
+  {
+   "match": "The Bolan Pass leads to:",
+   "o": [
+    "Peshawar",
+    "Gilgit",
+    "Chitral",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "The Bolan Pass leads from the Sibi plain to Quetta. The Khyber Pass leads from Peshawar to Kabul, and the Lowari Pass to Chitral."
+  },
+  {
+   "match": "The plateau between the Jhelum and the Indus, south of the Margalla hills, is the:",
+   "o": [
+    "Deccan Plateau",
+    "Balochistan Plateau",
+    "Potwar Plateau",
+    "Tibetan Plateau"
+   ],
+   "a": 2
+  },
+  {
+   "match": "The Khewra salt mine is in the:",
+   "o": [
+    "Salt Range",
+    "Chagai hills",
+    "Kirthar Range",
+    "Margalla hills"
+   ],
+   "a": 0
+  },
+  {
+   "match": "The copper and gold deposits of Reko Diq are in:",
+   "o": [
+    "Swat, KP",
+    "Chagai, Balochistan",
+    "Thar, Sindh",
+    "Kohistan, KP"
+   ],
+   "a": 1
+  },
+  {
+   "match": "The doab between the Ravi and the Chenab is called:",
+   "o": [
+    "Chaj",
+    "Bari",
+    "Sindh Sagar",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "It is the Rechna doab. Chaj lies between the Chenab and Jhelum, Bari between the Beas and Ravi, and Sindh Sagar between the Indus and Jhelum."
+  },
+  {
+   "match": "The Sindh Sagar doab lies between the:",
+   "o": [
+    "Ravi and Beas",
+    "Chenab and Ravi",
+    "Indus and Jhelum",
+    "Jhelum and Chenab"
+   ],
+   "a": 2
+  },
+  {
+   "match": "Thar coal deposits are found in:",
+   "o": [
+    "Tharparkar, Sindh",
+    "Cholistan, Punjab",
+    "Kharan, Balochistan",
+    "Makran, Balochistan"
+   ],
+   "a": 0
+  },
+  {
+   "match": "Derawar Fort stands in the:",
+   "o": [
+    "Thar desert",
+    "Cholistan desert",
+    "Kharan desert",
+    "Thal desert"
+   ],
+   "a": 1
+  },
+  {
+   "match": "The river Indus rises near:",
+   "o": [
+    "Verinag in Kashmir",
+    "Rohtang Pass",
+    "Lake Mansarovar in Tibet",
+    "Wular Lake in Kashmir"
+   ],
+   "a": 2
+  },
+  {
+   "match": "The Kabul River joins the Indus at:",
+   "o": [
+    "Attock",
+    "Mithankot",
+    "Kotri",
+    "Trimmu"
+   ],
+   "a": 0
+  },
+  {
+   "match": "The Mangla Dam is built on the:",
+   "o": [
+    "Chenab",
+    "Indus",
+    "Ravi",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "The Mangla Dam is on the Jhelum, completed in 1967. The Tarbela Dam is on the Indus."
+  },
+  {
+   "match": "Under the Indus Waters Treaty of 1960, Pakistan received the waters of the:",
+   "o": [
+    "Kabul and Swat",
+    "Indus, Jhelum and Chenab",
+    "Ravi, Beas and Sutlej",
+    "Indus, Ravi and Sutlej"
+   ],
+   "a": 1
+  },
+  {
+   "match": "India announced that it would hold the Indus Waters Treaty in abeyance in:",
+   "o": [
+    "August 2019",
+    "February 2026",
+    "April 2025",
+    "September 2016"
+   ],
+   "a": 2
+  },
+  {
+   "match": "The Chenab and Jhelum meet at:",
+   "o": [
+    "Attock",
+    "Kotri",
+    "Panjnad",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "They meet at Trimmu in Jhang district. At Panjnad the combined five rivers of Punjab join one another, and the Kabul River joins the Indus at Attock."
+  },
+  {
+   "match": "The highest temperature recorded at Mohenjo-daro in May 2010 was:",
+   "o": [
+    "53.5 degrees Celsius",
+    "48.5 degrees Celsius",
+    "58.5 degrees Celsius",
+    "50.5 degrees Celsius"
+   ],
+   "a": 0
+  },
+  {
+   "match": "Most of the rainfall of Pakistan comes from the:",
+   "o": [
+    "Western disturbances",
+    "Summer monsoon",
+    "Sea breeze",
+    "Tropical cyclones"
+   ],
+   "a": 1
+  },
+  {
+   "match": "Western disturbances, which bring winter rain and snow, originate from the region of the:",
+   "o": [
+    "Pacific Ocean",
+    "Bay of Bengal",
+    "Mediterranean",
+    "Arctic Ocean"
+   ],
+   "a": 2
+  },
+  {
+   "match": "Rainfall in Pakistan generally decreases from:",
+   "o": [
+    "North-east to south-west",
+    "West to east",
+    "South to north",
+    "South-west to north-east"
+   ],
+   "a": 0
+  },
+  {
+   "match": "The area of Pakistan that receives the highest rainfall is the:",
+   "o": [
+    "Thar desert",
+    "Murree and Islamabad region",
+    "Makran coast",
+    "Cholistan desert"
+   ],
+   "a": 1
+  },
+  {
+   "match": "The monsoon is drawn into Pakistan in summer mainly by:",
+   "o": [
+    "Ocean currents",
+    "High pressure over Central Asia",
+    "Low pressure over Balochistan and the Indus plain",
+    "Cold winds from Siberia"
+   ],
+   "a": 2
+  },
+  {
+   "match": "The climate of Karachi is moderate mainly because of its:",
+   "o": [
+    "Nearness to the sea",
+    "Altitude",
+    "Latitude",
+    "Forest cover"
+   ],
+   "a": 0
+  },
+  {
+   "match": "Temperature falls with altitude by about:",
+   "o": [
+    "1.5 degrees Celsius per 1,000 metres",
+    "10.5 degrees Celsius per 1,000 metres",
+    "16.5 degrees Celsius per 1,000 metres",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "The normal lapse rate is about 6.5 degrees Celsius per 1,000 metres. It explains why Murree and Quetta are cooler than the plains."
+  },
+  {
+   "match": "Quetta, Kalat and Zhob fall in which climatic region?",
+   "o": [
+    "Sub-tropical continental lowland",
+    "Sub-tropical continental highland",
+    "Coastal",
+    "Tropical marine"
+   ],
+   "a": 1
+  },
+  {
+   "match": "The northern mountains affect the climate of Pakistan by:",
+   "o": [
+    "A source of sea breezes",
+    "More humidity in Sindh",
+    "A barrier to cold winds from Central Asia",
+    "A cause of western disturbances"
+   ],
+   "a": 2
+  },
+  {
+   "match": "Deodar and blue pine are trees of the:",
+   "o": [
+    "Coniferous forests",
+    "Tropical thorn forests",
+    "Mangrove forests",
+    "Riverine forests"
+   ],
+   "a": 0
+  },
+  {
+   "match": "Phulai and kao (wild olive) are typical of the:",
+   "o": [
+    "Mangrove forests",
+    "Sub-tropical scrub forests",
+    "Alpine forests",
+    "Coniferous forests"
+   ],
+   "a": 1
+  },
+  {
+   "match": "Changa Manga, among the largest man-made forests, was first planted in:",
+   "o": [
+    "1886",
+    "1906",
+    "1947",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "Changa Manga was first planted in 1866 as an irrigated plantation near Lahore. Its trees include shisham and mulberry."
+  },
+  {
+   "match": "The old juniper forest of Pakistan, a UNESCO biosphere reserve, is at:",
+   "o": [
+    "Murree",
+    "Kaghan",
+    "Kalam",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "The old juniper forest is at Ziarat in Balochistan. Some of its trees are among the oldest trees on earth."
+  },
+  {
+   "match": "Mangrove forests are found mainly in the:",
+   "o": [
+    "Thar desert",
+    "Potwar Plateau",
+    "Indus delta",
+    "Salt Range"
+   ],
+   "a": 2
+  },
+  {
+   "match": "New alluvial soil renewed by floods near rivers is called:",
+   "o": [
+    "Khadar",
+    "Bangar",
+    "Loess",
+    "Laterite"
+   ],
+   "a": 0
+  },
+  {
+   "match": "Loess soils, easily eroded into gullies, are found mainly in the:",
+   "o": [
+    "Thar desert",
+    "Potwar Plateau",
+    "Indus delta",
+    "Makran coast"
+   ],
+   "a": 1
+  },
+  {
+   "match": "Waterlogged and saline land in the irrigated plain is caused mainly by:",
+   "o": [
+    "Glaciers",
+    "Mangroves",
+    "Seepage from canals and poor drainage",
+    "Heavy winter snowfall"
+   ],
+   "a": 2
+  },
+  {
+   "match": "The Left Bank Outfall Drain was built to drain saline water in:",
+   "o": [
+    "Balochistan",
+    "Punjab",
+    "Khyber Pakhtunkhwa",
+    "None of these"
+   ],
+   "a": 3,
+   "ex": "The Left Bank Outfall Drain drains saline water from Sindh (Nawabshah, Sanghar, Mirpurkhas and Badin) to the sea. It has had problems with breaches during floods."
   }
  ],
- "drop": [],
+ "drop": [
+  "The Day of Deliverance was observed by the Muslim League on:",
+  "The All-India Muslim League was founded at Dacca in:",
+  "Which Muslim-majority district of Punjab was given to India by the Radcliffe Award, which gave India a land route to Kashmir?",
+  "The Wardha scheme was a scheme of:"
+ ],
  "add": [
   {
    "subject": "Current Affairs",
@@ -1283,6 +1825,33 @@
    "a": 0,
    "ex": "Pakistan's side was led by Foreign Secretary Asim Iftikhar Ahmad. The talks covered trade, investment, critical minerals and energy, and Pakistan's mediation between the US and Iran.",
    "ref": "Arab News, 11 December 2026 (checked 13 December 2026)"
+  },
+  {
+   "subject": "Pre-Partition History",
+   "topic": "Aligarh, Hindi-Urdu Controversy and the Muslim League (1857–1909)",
+   "q": "The All-India Muslim League was founded at Dacca in:",
+   "o": [
+    "1885",
+    "1916",
+    "1906",
+    "1909"
+   ],
+   "a": 2,
+   "ex": "It was founded on 30 December 1906 at the session of the All-India Muhammadan Educational Conference in Dacca. The Indian National Congress was founded in 1885, and the Lucknow Pact was signed in 1916."
+  },
+  {
+   "subject": "Pre-Partition History",
+   "topic": "The Pakistan Demand and the Transfer of Power (1940–1947)",
+   "q": "The Radcliffe Award gave three of the four tehsils of which Muslim-majority district of Punjab to India, giving India a land route to Kashmir?",
+   "o": [
+    "Sialkot",
+    "Lahore",
+    "Gurdaspur",
+    "Amritsar"
+   ],
+   "a": 2,
+   "ex": "The Gurdaspur, Batala and Pathankot tehsils went to India; the fourth, Shakargarh, west of the Ravi, came to Pakistan (it is now in Narowal district). The award was announced on 17 August 1947, after independence.",
+   "ref": "Radcliffe Boundary Award, 17 August 1947"
   }
  ]
 }

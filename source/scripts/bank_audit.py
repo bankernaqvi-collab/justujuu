@@ -508,4 +508,8 @@ def run(data, past):
                             q['ref'] = ref; hit.add(i); STAT['references: news source added'] += 1; break
         for i, (tn, r, ref) in enumerate(SRC):
             if i not in hit: print('AUDIT WARNING: source rule matched nothing:', tn, '|', r.pattern)
+    import late_fixes                      # owner's review list of 18 Dec 2026: percentages, repeats, letters
+    STAT.update(late_fixes.run(data))
+    for m in late_fixes.STEM_FIX:
+        if not late_fixes.STAT['hand fixes: stems']: print('AUDIT WARNING: late stem fix matched nothing:', m[:80])
     return STAT

@@ -196,7 +196,8 @@ const goLogin = () => { SS.set('jj_return', location.href); location.href = ROOT
         left.textContent = days <= 0 ? (apply ? 'Last day to apply' : 'Today') : days === 1 ? (apply ? '1 day left to apply' : '1 day left') : `${days} days ${apply ? 'left to apply' : /starts|from/i.test(cur.m) ? 'to go' : 'left'}`;
         left.hidden = false;
       }
-      cards.push({c, apply, k: c.dataset.pin ? -1 : open ? cur.t : 9e15});
+      // the home Key dates box is strictly by date (owner, 18 Dec 2026); other boards keep the pinned card first
+      cards.push({c, apply, pin: !!c.dataset.pin, k: c.dataset.pin && board.dataset.upboard !== 'home' ? -1 : open ? cur.t : 9e15});
     });
     cards.sort((a, b) => a.k - b.k);
     if (board.dataset.upboard === 'jobs') {
@@ -210,7 +211,7 @@ const goLogin = () => { SS.set('jj_return', location.href); location.href = ROOT
     const note = $('.board-note', board);
     cards.forEach(({c}) => board.insertBefore(c, note));
     const lim = +board.dataset.limit || 0;
-    if (lim) cards.forEach(({c}, i) => { c.hidden = i >= lim; });
+    if (lim) cards.forEach(({c, pin}, i) => { c.hidden = i >= lim && !pin; });   // a pinned card (PMS) always shows, in its place by date
     if (!cards.length && board.dataset.upboard === 'home') board.insertBefore(Object.assign(document.createElement('p'), {className: 'up-when', textContent: 'New exam announcements will appear here.'}), note);
   });
 }
