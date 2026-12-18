@@ -1,0 +1,107 @@
+[
+{
+"q": "Which principle states that it is impossible to determine simultaneously the exact position and momentum of an electron?",
+"a": "Heisenberg uncertainty principle",
+"w": "Hund's rule"
+},
+{
+"q": "In a concentration cell without transference, the cell potential arises from a difference in:",
+"a": "Electrolyte concentration",
+"w": "Colour of the solution"
+},
+{
+"q": "The Nernst equation relates the electrode potential to:",
+"a": "Temperature and concentration",
+"w": "Colour of the electrode"
+},
+{
+"q": "The Born–Haber cycle is used to calculate:",
+"a": "Lattice energy from measurable quantities",
+"w": "Boiling point only"
+},
+{
+"q": "The solubility of a gas is proportional to its partial pressure. This is based on:",
+"a": "Henry's law",
+"w": "Boyle's law"
+},
+{
+"q": "The factor that usually has the greatest effect on the rate of a reaction is:",
+"a": "Temperature",
+"w": "Colour of the vessel"
+},
+{
+"q": "Enzymes catalyse reactions because they:",
+"a": "Lower the activation energy",
+"w": "Change the products formed"
+},
+{
+"q": "The measure of the spread of data around the mean is the:",
+"a": "Standard deviation",
+"w": "Median"
+},
+{
+"q": "Extraction of a solute by repeated contact of a liquid sample with fresh portions of an immiscible solvent is called:",
+"a": "Multiple batch extraction",
+"w": "Sublimation"
+},
+{
+"q": "The mobile phase in gas chromatography is a:",
+"a": "Gas",
+"w": "Plasma"
+},
+{
+"q": "By VSEPR, a molecule of type AX₃E (three bonds and one lone pair) has:",
+"a": "A tetrahedral electron geometry and a trigonal pyramidal shape",
+"w": "A square planar shape"
+},
+{
+"q": "The solubility of a sparingly soluble salt decreases in the presence of:",
+"a": "A common ion",
+"w": "A catalyst"
+},
+{
+"q": "Werner's coordination theory primarily introduced:",
+"a": "Primary and secondary valences",
+"w": "Hybridisation of carbon"
+},
+{
+"q": "In crystal field theory, the energy gap between the t2g and eg sets is denoted by:",
+"a": "10Dq",
+"w": "100Dq"
+},
+{
+"q": "An alkene is converted to an alkyl halide by:",
+"a": "HBr",
+"w": "NaOH"
+},
+{
+"q": "The resonance energy of benzene is about:",
+"a": "150 kJ/mol",
+"w": "15 kJ/mol"
+},
+{
+"q": "Acid hydrolysis of ethyl acetate gives:",
+"a": "Acetic acid and ethanol",
+"w": "Methane and water"
+},
+{
+"q": "Potassium tert-butoxide with a secondary or tertiary alkyl halide mainly brings about:",
+"a": "E2",
+"w": "Free-radical addition"
+},
+{
+"q": "The fingerprint region of an IR spectrum is:",
+"a": "1500–600 cm⁻¹",
+"w": "600–200 cm⁻¹"
+},
+{
+"q": "Which fatty acid is saturated?",
+"a": "Stearic acid",
+"w": "Linolenic acid"
+},
+{
+"q": "Which is used as a brightener (whitener) in paper?",
+"a": "Titanium dioxide",
+"w": "Sodium chloride"
+}
+]

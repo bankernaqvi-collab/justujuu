@@ -122,6 +122,27 @@ EX_FIX = {
         'Each step up is 1,000 times bigger in decimal units (1,024 times in binary units): kilobyte, megabyte, gigabyte, terabyte, then petabyte.',
 }
 
+# ---------- 3b. "None of these" made the right answer (owner, 18 Dec 2026) ----------
+# In the FPSC-style CSS files "None of these" (option D) was almost never right, so students could ignore it.
+# source/data/none_fixes/*.json: [{"q": question as built, "a": right answer, "w": a wrong option written by hand}];
+# the right answer is replaced by w, "None of these" becomes the answer and the explanation starts by naming the answer.
+import glob, json, os
+NONE_FIX = {}
+for _f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), '..', 'data', 'none_fixes', '*.json'))):
+    for _x in json.load(open(_f, encoding='utf-8')): NONE_FIX[(_x['q'], _x['a'])] = _x['w']
+NONE_USED = set()
+
+def none_fix(q):
+    o = [str(x) for x in q['o']]
+    k = (q['q'], o[q['a']])
+    if k not in NONE_FIX or o[-1].lower() != 'none of these' or q['a'] == len(o) - 1: return
+    w = NONE_FIX[k]; NONE_USED.add(k)
+    ans = o[q['a']]
+    q['o'] = o[:q['a']] + [w] + o[q['a'] + 1:]
+    q['a'] = len(o) - 1
+    q['ex'] = f'None of the options given is right: the answer is {ans}. ' + (q.get('ex') or '')
+    STAT['"None of these" made the answer'] += 1
+
 # ---------- 4. Spread the answer letters ----------
 FIXED = re.compile(r'^\s*(all|none|both|neither)\b|\b(of the above|of these|above options)\b|\([a-d]\)|\b[A-D] and [A-D]\b|\b[A-D], [A-D]\b', re.I)
 LETTER_EX = re.compile(r'\(([A-D])\)|\b[Oo]ptions? \(?[A-D]\)?(?![a-z])|\b(first|second|third|fourth|last) option\b|\b[A-D]\) ')
@@ -174,6 +195,8 @@ def run(data):
                 if not isinstance(q, dict): continue
                 if q['q'] in STEM_FIX: q['q'] = STEM_FIX[q['q']]; STAT['hand fixes: stems'] += 1
                 if q['q'] in EX_FIX: q['ex'] = EX_FIX[q['q']]; STAT['hand fixes: explanations'] += 1
+                none_fix(q)
             spread(qs)
             t['qs'] = qs
+    for k in set(NONE_FIX) - NONE_USED: print('LATE WARNING: "None of these" fix matched nothing:', k[0][:70], '|', k[1])
     return STAT

@@ -1,0 +1,657 @@
+[
+{
+"q": "In the view of behaviourism, which of these plays no role in learning?",
+"a": "Nature",
+"w": "Reinforcement"
+},
+{
+"q": "Psychology is best defined today as the scientific study of:",
+"a": "Behaviour and mental processes",
+"w": "Dreams only"
+},
+{
+"q": "The school that analysed consciousness into its basic elements by introspection was:",
+"a": "Structuralism",
+"w": "Behaviourism"
+},
+{
+"q": "The book Cognitive Psychology (1967), which named the new field, was written by:",
+"a": "Ulric Neisser",
+"w": "B.F. Skinner"
+},
+{
+"q": "Random assignment of participants to groups helps to:",
+"a": "Equalize the groups before the experiment",
+"w": "Make the study faster"
+},
+{
+"q": "Explanation of the true purpose of a study to participants after it ends is called:",
+"a": "Debriefing",
+"w": "Deception"
+},
+{
+"q": "The debate over whether behaviour is caused by heredity or by environment is called:",
+"a": "Nature and nurture",
+"w": "Stability and change"
+},
+{
+"q": "The branch of psychology that studies how employees and organizations function is:",
+"a": "Industrial and organizational psychology",
+"w": "Developmental psychology"
+},
+{
+"q": "In Muslim thought, the state of the self in which evil impulses dominate is:",
+"a": "Nafs al-ammarah",
+"w": "Nafs al-radiyah"
+},
+{
+"q": "Which gland lies just above the kidneys?",
+"a": "Adrenal",
+"w": "Thyroid"
+},
+{
+"q": "The resting potential of a neuron is about:",
+"a": "-70 millivolts",
+"w": "-170 millivolts"
+},
+{
+"q": "The neurotransmitter linked to Alzheimer's disease and to muscle action is:",
+"a": "Acetylcholine",
+"w": "Serotonin"
+},
+{
+"q": "The natural opiate-like chemicals that relieve pain are:",
+"a": "Endorphins",
+"w": "Antibodies"
+},
+{
+"q": "The structure most closely linked with fear and emotional memory is the:",
+"a": "Amygdala",
+"w": "Medulla"
+},
+{
+"q": "Slow, effortful speech with good comprehension follows damage to:",
+"a": "Broca's area",
+"w": "The olfactory bulb"
+},
+{
+"q": "In most right-handed people, language is controlled chiefly by the:",
+"a": "Left hemisphere",
+"w": "Corpus callosum"
+},
+{
+"q": "Insulin and glucagon are secreted by the:",
+"a": "Pancreas",
+"w": "Pineal gland"
+},
+{
+"q": "Studies that compare identical and fraternal twins are used to estimate:",
+"a": "Heritability",
+"w": "Response bias"
+},
+{
+"q": "The detection of physical energy by sense receptors and its conversion into neural signals is:",
+"a": "Sensation",
+"w": "Memory"
+},
+{
+"q": "The theory that detection depends on the expectations and motives of the observer as well as the stimulus is:",
+"a": "Signal detection theory",
+"w": "Opponent-process theory"
+},
+{
+"q": "Negative afterimages are best explained by:",
+"a": "Opponent-process theory",
+"w": "Gestalt theory"
+},
+{
+"q": "The theory that different pitches stimulate different points on the basilar membrane is:",
+"a": "Place theory",
+"w": "Gate-control theory"
+},
+{
+"q": "The ability to hear your own name in another conversation at a party is the:",
+"a": "Cocktail-party effect",
+"w": "Stroop effect"
+},
+{
+"q": "The tendency to fill gaps and perceive complete figures is:",
+"a": "Closure",
+"w": "Figure-ground"
+},
+{
+"q": "Rail tracks that seem to meet in the distance illustrate:",
+"a": "Linear perspective",
+"w": "Motion parallax"
+},
+{
+"q": "A perception without any stimulus, such as voices that others do not hear, is a:",
+"a": "Hallucination",
+"w": "Obsession"
+},
+{
+"q": "Food for a hungry person is a:",
+"a": "Primary reinforcer",
+"w": "Token reinforcer"
+},
+{
+"q": "When a CS is repeatedly presented without the UCS, the CR weakens. This is:",
+"a": "Extinction",
+"w": "Spontaneous recovery"
+},
+{
+"q": "Systematic desensitization, based on classical conditioning, was developed by:",
+"a": "Joseph Wolpe",
+"w": "Ivan Pavlov"
+},
+{
+"q": "A seat belt buzzer stops when the belt is fastened. This is:",
+"a": "Negative reinforcement",
+"w": "Shaping"
+},
+{
+"q": "The schedule of reinforcement behind slot machines, which produces the most persistent responses, is:",
+"a": "Variable ratio",
+"w": "Continuous reinforcement"
+},
+{
+"q": "The four processes of observational learning in Bandura's theory are attention, retention, reproduction and:",
+"a": "Motivation",
+"w": "Imprinting"
+},
+{
+"q": "The model with a central executive, phonological loop and visuospatial sketchpad is the:",
+"a": "Working memory model",
+"w": "Serial position model"
+},
+{
+"q": "When an old phone number disrupts recall of a new one, the cause is:",
+"a": "Proactive interference",
+"w": "Repression"
+},
+{
+"q": "Failure to see a box as a possible shelf in Duncker's candle problem is:",
+"a": "Functional fixedness",
+"w": "Insight"
+},
+{
+"q": "The three components of motivated behaviour are activation, persistence and:",
+"a": "Intensity",
+"w": "Habituation"
+},
+{
+"q": "The law that performance is best at a moderate level of arousal is the:",
+"a": "Yerkes-Dodson law",
+"w": "Zipf's law"
+},
+{
+"q": "The hormone secreted by the empty stomach that increases appetite is:",
+"a": "Ghrelin",
+"w": "Melatonin"
+},
+{
+"q": "People high in the need for achievement usually prefer tasks of:",
+"a": "Moderate risk",
+"w": "No risk at all and no feedback"
+},
+{
+"q": "Self-determination theory names three basic needs: autonomy, competence and:",
+"a": "Relatedness",
+"w": "Wealth"
+},
+{
+"q": "The brain structure most central to fear and threat detection is the:",
+"a": "Amygdala",
+"w": "Medulla oblongata"
+},
+{
+"q": "Which was a criticism by Cannon of the James-Lange theory?",
+"a": "Similar visceral changes occur in different emotions",
+"w": "Emotions are learned only from parents"
+},
+{
+"q": "People who held a pen in their teeth rated cartoons as funnier. This supports the:",
+"a": "Facial feedback hypothesis",
+"w": "Cognitive dissonance theory"
+},
+{
+"q": "The sexual response cycle of excitement, plateau, orgasm and resolution was described by:",
+"a": "Masters and Johnson",
+"w": "Kinsey and Freud"
+},
+{
+"q": "A psychological test is best defined as an objective and standardized measure of:",
+"a": "A sample of behaviour",
+"w": "Personal opinion"
+},
+{
+"q": "The MMPI was published by:",
+"a": "Hathaway and McKinley",
+"w": "Binet and Simon"
+},
+{
+"q": "Sentence completion as a projective method is linked with:",
+"a": "Julian Rotter",
+"w": "Ivan Pavlov"
+},
+{
+"q": "The formula used to correct a split-half correlation for the full length of the test is the:",
+"a": "Spearman-Brown formula",
+"w": "Chi-square formula"
+},
+{
+"q": "A test that covers all parts of the syllabus in proper proportion has good:",
+"a": "Content validity",
+"w": "Inter-rater reliability"
+},
+{
+"q": "Which statement about reliability and validity is correct?",
+"a": "A test can be reliable but not valid",
+"w": "A test cannot be reliable at all"
+},
+{
+"q": "The percentage of people in the norm group who score below a given score is its:",
+"a": "Percentile rank",
+"w": "Standard error"
+},
+{
+"q": "Exercises such as in-basket tasks, group discussions and role plays used for selection form a(n):",
+"a": "Assessment centre",
+"w": "Polygraph"
+},
+{
+"q": "A US court case that required employment tests with adverse impact to be job-related was:",
+"a": "Griggs v. Duke Power Co.",
+"w": "Roe v. Wade"
+},
+{
+"q": "Bandura's Bobo doll study supports:",
+"a": "Observational learning in personality development",
+"w": "Classical conditioning of fear"
+},
+{
+"q": "Sheldon's body type linked with an assertive, energetic temperament is the:",
+"a": "Mesomorph",
+"w": "Leptosome"
+},
+{
+"q": "A man who vents his anger at his boss on his family uses:",
+"a": "Displacement",
+"w": "Rationalization"
+},
+{
+"q": "The collective unconscious and archetypes are concepts of:",
+"a": "Carl Jung",
+"w": "B.F. Skinner"
+},
+{
+"q": "The 16PF questionnaire was developed by:",
+"a": "Raymond Cattell",
+"w": "Hans Eysenck"
+},
+{
+"q": "The person-situation debate was sparked by Walter Mischel in:",
+"a": "1968",
+"w": "1958"
+},
+{
+"q": "The “marshmallow” studies of delay of gratification were conducted by:",
+"a": "Walter Mischel",
+"w": "Philip Zimbardo"
+},
+{
+"q": "The MMPI was developed by the method of:",
+"a": "Empirical criterion keying",
+"w": "Free association"
+},
+{
+"q": "A Q-sort, in which a person sorts statements to describe the real and ideal self, is linked with:",
+"a": "Carl Rogers",
+"w": "Ivan Pavlov"
+},
+{
+"q": "“Intelligence is what intelligence tests measure” is an operational definition given by:",
+"a": "E.G. Boring",
+"w": "Howard Gardner"
+},
+{
+"q": "The structure of intellect model, with operations, contents and products, was proposed by:",
+"a": "J.P. Guilford",
+"w": "Howard Gardner"
+},
+{
+"q": "The Cattell-Horn-Carroll (CHC) model is a:",
+"a": "Hierarchical model with g at the top",
+"w": "Theory of motivation"
+},
+{
+"q": "The PASS theory (planning, attention, simultaneous and successive processes) was proposed by:",
+"a": "Das and Naglieri",
+"w": "Binet and Simon"
+},
+{
+"q": "About what percentage of people score between 85 and 115 on an IQ test?",
+"a": "68 per cent",
+"w": "80 per cent"
+},
+{
+"q": "The Stanford-Binet test was published by Lewis Terman in:",
+"a": "1916",
+"w": "1925"
+},
+{
+"q": "The Draw-a-Man test was devised by:",
+"a": "Florence Goodenough",
+"w": "Lewis Terman"
+},
+{
+"q": "The four branches of the ability model of EI are to perceive, use, understand and:",
+"a": "Manage emotions",
+"w": "Hide emotions"
+},
+{
+"q": "The four stages of the Wallas model of creativity are preparation, incubation, illumination and:",
+"a": "Verification",
+"w": "Imitation"
+},
+{
+"q": "The threshold hypothesis holds that creativity:",
+"a": "Requires above-average IQ, but beyond about 120 IQ adds little",
+"w": "Grows in a straight line with IQ"
+},
+{
+"q": "Groupthink leads a group, for the sake of harmony, to disregard:",
+"a": "Alternatives",
+"w": "Deadlines"
+},
+{
+"q": "Reduced effort when individual contributions in a group cannot be identified is:",
+"a": "Social loafing",
+"w": "Deindividuation"
+},
+{
+"q": "The tendency to credit success to oneself and blame failure on circumstances is:",
+"a": "Self-serving bias",
+"w": "Mere exposure effect"
+},
+{
+"q": "Sherif's study of conformity used the:",
+"a": "Autokinetic effect",
+"w": "Prison simulation"
+},
+{
+"q": "The study in which a consistent minority called blue slides “green” was conducted by:",
+"a": "Serge Moscovici",
+"w": "Solomon Asch"
+},
+{
+"q": "In Milgram's variation in which the experimenter gave orders by telephone, obedience fell to about:",
+"a": "20 per cent",
+"w": "40 per cent"
+},
+{
+"q": "In the Darley and Latané seizure study, help fell sharply when participants believed that:",
+"a": "Several other people also heard the emergency",
+"w": "The study was filmed"
+},
+{
+"q": "Greater preference after repeated exposure was shown by:",
+"a": "Robert Zajonc",
+"w": "Sigmund Freud"
+},
+{
+"q": "In the elaboration likelihood model, persuasion through careful thought about arguments follows the:",
+"a": "Central route",
+"w": "Heuristic route"
+},
+{
+"q": "Forming, storming, norming and performing are stages of group development proposed by:",
+"a": "Bruce Tuckman",
+"w": "Abraham Maslow"
+},
+{
+"q": "Which of Piaget's stages is linked to adolescence?",
+"a": "Formal operational",
+"w": "Concrete operational"
+},
+{
+"q": "A design that compares different age groups at one time is:",
+"a": "Cross-sectional",
+"w": "Case study"
+},
+{
+"q": "Most infants walk alone at about:",
+"a": "12 months",
+"w": "18 months"
+},
+{
+"q": "Belief that objects such as the sun are alive is called:",
+"a": "Animism",
+"w": "Conservation"
+},
+{
+"q": "Support from an adult that is reduced as the competence of the child grows is called:",
+"a": "Scaffolding",
+"w": "Habituation"
+},
+{
+"q": "Monotropy and the internal working model are concepts of:",
+"a": "John Bowlby",
+"w": "Jean Piaget"
+},
+{
+"q": "Parents with high control and high warmth, who give reasons for rules, are:",
+"a": "Authoritative",
+"w": "Neglectful"
+},
+{
+"q": "In Piaget's theory of moral development, judgement by consequences and fixed rules is:",
+"a": "Heteronomous morality",
+"w": "Conventional morality"
+},
+{
+"q": "Erikson's stage of the school years is:",
+"a": "Industry v inferiority",
+"w": "Trust v mistrust"
+},
+{
+"q": "The first baby biography in a scientific journal, which recorded a first smile at 45 days, was by:",
+"a": "Charles Darwin",
+"w": "Sigmund Freud"
+},
+{
+"q": "The “four Ds” of abnormality are deviance, distress, dysfunction and:",
+"a": "Danger",
+"w": "Dementia"
+},
+{
+"q": "The model that explains disorder as a predisposition triggered by stress is the:",
+"a": "Diathesis-stress model",
+"w": "Moral model"
+},
+{
+"q": "Intrusive unwanted thoughts with repetitive acts to relieve anxiety characterize:",
+"a": "Obsessive-compulsive disorder",
+"w": "Phobia"
+},
+{
+"q": "Catastrophic misinterpretation of bodily sensations, such as a fast heartbeat taken as a heart attack, explains:",
+"a": "Panic disorder",
+"w": "Dyslexia"
+},
+{
+"q": "Bipolar I disorder requires at least one:",
+"a": "Manic episode",
+"w": "Episode of amnesia"
+},
+{
+"q": "Belief that others plot against a person is a delusion of:",
+"a": "Persecution",
+"w": "Guilt"
+},
+{
+"q": "Family criticism and hostility that predict relapse in schizophrenia are called:",
+"a": "High expressed emotion",
+"w": "Token economy"
+},
+{
+"q": "Loss of dopamine neurons in the substantia nigra causes:",
+"a": "Parkinson's disease",
+"w": "Down syndrome"
+},
+{
+"q": "Unconditional positive regard, empathy and genuineness are core conditions of:",
+"a": "Client-centred therapy",
+"w": "Behaviour therapy"
+},
+{
+"q": "The conclusion that different bona fide therapies give broadly similar outcomes is called the:",
+"a": "Dodo bird verdict",
+"w": "Hawthorne effect"
+},
+{
+"q": "The “father of industrial psychology”, author of Psychology and Industrial Efficiency (1913), was:",
+"a": "Hugo Münsterberg",
+"w": "Wilhelm Wundt"
+},
+{
+"q": "The leadership styles studied by Lewin, Lippitt and White (1939) were:",
+"a": "Autocratic, democratic and laissez-faire",
+"w": "Theory X and Theory Y"
+},
+{
+"q": "The path-goal theory of leadership was proposed by:",
+"a": "Robert House",
+"w": "Fred Fiedler"
+},
+{
+"q": "The choice of the first satisfactory option under limited information is called:",
+"a": "Satisficing",
+"w": "Groupthink"
+},
+{
+"q": "Pay, supervision and conditions of work are, in Herzberg's theory:",
+"a": "Hygiene factors",
+"w": "Self-actualization needs"
+},
+{
+"q": "Specific, difficult and accepted goals with feedback raise performance. This is the theory of:",
+"a": "Edwin Locke",
+"w": "Douglas McGregor"
+},
+{
+"q": "Anticipatory socialization, encounter, and change and acquisition are stages of:",
+"a": "Organizational socialization",
+"w": "Job rotation"
+},
+{
+"q": "The conflict style that is high in both assertiveness and cooperativeness is:",
+"a": "Collaborating",
+"w": "Avoiding"
+},
+{
+"q": "The tendency to appoint women to leadership in times of crisis is the:",
+"a": "Glass cliff",
+"w": "Glass escalator"
+},
+{
+"q": "The model that joins biological, psychological and social factors in health was proposed by:",
+"a": "George Engel",
+"w": "Albert Ellis"
+},
+{
+"q": "Beliefs about the identity, cause, timeline, consequences and control of an illness form the model of:",
+"a": "Howard Leventhal",
+"w": "Aaron Beck"
+},
+{
+"q": "The difference between what people intend to do for their health and what they actually do is the:",
+"a": "Intention-behaviour gap",
+"w": "Sleeper effect"
+},
+{
+"q": "The McGill Pain Questionnaire was developed by:",
+"a": "Ronald Melzack",
+"w": "Hans Eysenck"
+},
+{
+"q": "Minor irritations such as traffic and queues, which may predict health better than major events, are called:",
+"a": "Daily hassles",
+"w": "Flashbulb memories"
+},
+{
+"q": "The cumulative wear and tear of repeated stress responses is called:",
+"a": "Allostatic load",
+"w": "Learned optimism"
+},
+{
+"q": "Commitment, control and challenge are the components of:",
+"a": "Hardiness",
+"w": "Neuroticism"
+},
+{
+"q": "The continuation of intense grief well beyond the normal period, recognized in DSM-5-TR, is:",
+"a": "Prolonged grief disorder",
+"w": "Post-partum depression"
+},
+{
+"q": "In the Alameda County study of Berkman and Syme (1979), the most socially isolated adults had:",
+"a": "About twice the mortality",
+"w": "Higher IQ scores"
+},
+{
+"q": "Positive stress that motivates and energizes is called:",
+"a": "Eustress",
+"w": "Apathy"
+},
+{
+"q": "Forensic psychology differs from forensic science mainly because it studies:",
+"a": "People and their behaviour",
+"w": "Soil and pollen samples"
+},
+{
+"q": "A forensic psychologist who is both therapist and court evaluator of the same client faces a problem of:",
+"a": "Dual roles",
+"w": "Malingering"
+},
+{
+"q": "A polygraph test that asks about details only the guilty would know is the:",
+"a": "Guilty Knowledge (Concealed Information) Test",
+"w": "Lie scale of the MMPI"
+},
+{
+"q": "The classification of false confessions as voluntary, coerced-compliant and coerced-internalized was proposed by:",
+"a": "Kassin and Wrightsman",
+"w": "Darley and Latané"
+},
+{
+"q": "In Pakistan, a confession made to a police officer cannot be proved against an accused under the:",
+"a": "Qanun-e-Shahadat Order, 1984",
+"w": "Pakistan Penal Code, 1860"
+},
+{
+"q": "Which line-up procedure reduces bias?",
+"a": "Double-blind administration",
+"w": "Showing the suspect alone (show-up)"
+},
+{
+"q": "A tool for violence risk with historical, clinical and risk-management items is the:",
+"a": "HCR-20",
+"w": "Stanford-Binet"
+},
+{
+"q": "Adolescence-limited and life-course-persistent offenders were distinguished by:",
+"a": "Terrie Moffitt",
+"w": "Sigmund Freud"
+},
+{
+"q": "Methadone and buprenorphine are used in:",
+"a": "Opioid substitution therapy",
+"w": "Treatment of epilepsy"
+},
+{
+"q": "The doll studies of Kenneth and Mamie Clark were cited by the US Supreme Court in:",
+"a": "Brown v. Board of Education",
+"w": "Miranda v. Arizona"
+}
+]

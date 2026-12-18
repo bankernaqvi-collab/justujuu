@@ -1,0 +1,592 @@
+[
+{
+"q": "Leviathan is the work of:",
+"a": "Hobbes",
+"w": "Rousseau"
+},
+{
+"q": "Separation of ethics from politics was the principal notion in the philosophy of:",
+"a": "Machiavelli",
+"w": "Plato"
+},
+{
+"q": "The main alternative to utilitarianism, which judges actions by duty rather than results, is:",
+"a": "Deontology",
+"w": "Relativism"
+},
+{
+"q": "The Bolshevik movement in Russia was led by:",
+"a": "Lenin",
+"w": "Kerensky"
+},
+{
+"q": "Montesquieu is best known for the theory of:",
+"a": "Separation of powers",
+"w": "Dialectical materialism"
+},
+{
+"q": "The idea of hegemony as cultural leadership of the dominant class is linked with:",
+"a": "Gramsci",
+"w": "Hobbes"
+},
+{
+"q": "“I think, therefore I am” is the first principle of:",
+"a": "Descartes",
+"w": "Hume"
+},
+{
+"q": "The Epicureans held that the highest good of life is:",
+"a": "Pleasure as freedom from pain and anxiety",
+"w": "Obedience to the state"
+},
+{
+"q": "Hobbes described life in the state of nature as:",
+"a": "Solitary, poor, nasty, brutish and short",
+"w": "Orderly and just"
+},
+{
+"q": "Ahya ul Ulum (Ihya Ulum al-Din) is the work of:",
+"a": "Al-Ghazali",
+"w": "Ibn Khaldun"
+},
+{
+"q": "Ibn Khaldun completed the first draft of the Muqaddimah in:",
+"a": "1377",
+"w": "1332"
+},
+{
+"q": "Al-Ahkam al-Sultaniyya was written by:",
+"a": "Al-Mawardi",
+"w": "Ibn Sina"
+},
+{
+"q": "Jamaluddin Afghani is one of the founders of:",
+"a": "Pan-Islamism",
+"w": "The Aligarh Movement"
+},
+{
+"q": "Shah Waliullah used the term irtifaqat for:",
+"a": "Stages of social development",
+"w": "Kinds of prayer"
+},
+{
+"q": "Iqbal saw the modern form of ijma in:",
+"a": "An elected Muslim legislative assembly",
+"w": "A council of kings"
+},
+{
+"q": "“Religion and power are twins” is the view of:",
+"a": "Al-Ghazali",
+"w": "Al-Biruni"
+},
+{
+"q": "“Political Science begins and ends with the state” is the statement of:",
+"a": "Professor Garner",
+"w": "Aristotle"
+},
+{
+"q": "Which element distinguishes the state from all other associations?",
+"a": "Sovereignty",
+"w": "Religion"
+},
+{
+"q": "The organic theory compares the state to:",
+"a": "A biological organism",
+"w": "A social contract"
+},
+{
+"q": "The Montevideo Convention (1933) lists as a criterion of statehood the:",
+"a": "Capacity to enter relations with other states",
+"w": "A written constitution"
+},
+{
+"q": "The word nation comes from the Latin natio, which means:",
+"a": "Birth",
+"w": "Language"
+},
+{
+"q": "Westphalian sovereignty rests mainly on the principle of:",
+"a": "Non-interference in domestic affairs",
+"w": "Balance of payments"
+},
+{
+"q": "One of the oldest theories of rights is the theory of:",
+"a": "Natural rights",
+"w": "Socialist rights"
+},
+{
+"q": "Popular sovereignty means that supreme power rests with:",
+"a": "The people",
+"w": "The army"
+},
+{
+"q": "In Islam, sovereignty belongs to:",
+"a": "Allah",
+"w": "The judiciary"
+},
+{
+"q": "The primary sources of Islamic law are:",
+"a": "Quran, Sunnah, Ijma and Qiyas",
+"w": "Roman law"
+},
+{
+"q": "The Farewell Sermon of the Holy Prophet is often called the first charter of:",
+"a": "Human rights",
+"w": "Taxation"
+},
+{
+"q": "Equality before law and equal protection of law are guaranteed in the Constitution of Pakistan by Article:",
+"a": "25",
+"w": "Article 6"
+},
+{
+"q": "Max Weber identified three types of authority: traditional, charismatic and:",
+"a": "Legal-rational",
+"w": "Economic"
+},
+{
+"q": "The natural rights of life, liberty and property were stressed by:",
+"a": "Locke",
+"w": "Machiavelli"
+},
+{
+"q": "The oldest approach to the study of political science is the:",
+"a": "Philosophical approach",
+"w": "Post-behavioural approach"
+},
+{
+"q": "The behavioural revolution in political science took place mainly in the:",
+"a": "1950s and 1960s",
+"w": "1880s"
+},
+{
+"q": "Political Order in Changing Societies (1968) was written by:",
+"a": "Samuel Huntington",
+"w": "John Rawls"
+},
+{
+"q": "The classical elite theory of politics is associated with:",
+"a": "Pareto, Mosca and Michels",
+"w": "Bentham and Mill"
+},
+{
+"q": "The Stages of Economic Growth (1960), a classic of modernisation theory, was written by:",
+"a": "W. W. Rostow",
+"w": "Adam Smith"
+},
+{
+"q": "Which approach treats politics as inputs, conversion and outputs?",
+"a": "Systems",
+"w": "Institutional"
+},
+{
+"q": "Public Opinion (1922) was written by:",
+"a": "Walter Lippmann",
+"w": "Noam Chomsky"
+},
+{
+"q": "The classic example of a two-party system is:",
+"a": "USA",
+"w": "Switzerland"
+},
+{
+"q": "In Pakistan, the right to form or join a political party is guaranteed by Article:",
+"a": "17",
+"w": "Article 1"
+},
+{
+"q": "Plural votes for the educated were suggested by:",
+"a": "J. S. Mill",
+"w": "Hobbes"
+},
+{
+"q": "A party that seeks votes from all sections and dilutes its ideology is called a:",
+"a": "Catch-all party",
+"w": "Single-issue party"
+},
+{
+"q": "Interest articulation is performed mainly by:",
+"a": "Interest groups",
+"w": "Armed forces"
+},
+{
+"q": "Manufacturing Consent (1988) was written by:",
+"a": "Herman and Chomsky",
+"w": "Marshall McLuhan"
+},
+{
+"q": "The importance of the civil service has grown mainly due to:",
+"a": "Increased state activity",
+"w": "Fewer elections"
+},
+{
+"q": "In a presidential system the executive can be removed:",
+"a": "Through impeachment",
+"w": "By a royal decree"
+},
+{
+"q": "The doctrine of necessity in Pakistan is associated with:",
+"a": "Justice Munir",
+"w": "Justice Iftikhar Chaudhry"
+},
+{
+"q": "Senatorial courtesy is a practice of:",
+"a": "USA",
+"w": "Switzerland"
+},
+{
+"q": "The Pendleton Act (1883) introduced merit recruitment in the:",
+"a": "USA",
+"w": "Japan"
+},
+{
+"q": "The Federal Constitutional Court of Pakistan was created by the:",
+"a": "27th Amendment",
+"w": "21st Amendment"
+},
+{
+"q": "In a federation, the federating units derive their powers from the:",
+"a": "Constitution",
+"w": "Foreign powers"
+},
+{
+"q": "The unitary form of government is practised in:",
+"a": "UK",
+"w": "Canada"
+},
+{
+"q": "A plural (collegial) executive is found in:",
+"a": "Switzerland",
+"w": "UK"
+},
+{
+"q": "Fascism originated in:",
+"a": "Italy",
+"w": "Japan"
+},
+{
+"q": "Government by a few rich persons is called:",
+"a": "Plutocracy",
+"w": "Gerontocracy"
+},
+{
+"q": "The American Articles of Confederation were adopted by Congress in:",
+"a": "1777",
+"w": "1800"
+},
+{
+"q": "Under a presidential system, the head of state and head of government are:",
+"a": "The same person",
+"w": "Hereditary rulers"
+},
+{
+"q": "Huntington called the spread of democracy that began in Portugal in 1974 the:",
+"a": "Third wave",
+"w": "Arab Spring"
+},
+{
+"q": "In the view of socialists, the root cause of all evils is:",
+"a": "Property",
+"w": "Religion"
+},
+{
+"q": "Fabian socialism aims at socialism through:",
+"a": "Gradual reform",
+"w": "Anarchy"
+},
+{
+"q": "Neo-liberalism is linked with the policies of:",
+"a": "Thatcher and Reagan",
+"w": "Nehru and Nasser"
+},
+{
+"q": "The phrase “dictatorship of the proletariat” is associated with:",
+"a": "Marx",
+"w": "Hobbes"
+},
+{
+"q": "Populism divides society into:",
+"a": "The pure people and the corrupt elite",
+"w": "Young and old"
+},
+{
+"q": "The idea of ideology as false consciousness was first stated in those words by:",
+"a": "Engels",
+"w": "Hobbes"
+},
+{
+"q": "Conservatism favours:",
+"a": "Gradual change and tradition",
+"w": "Abolition of religion"
+},
+{
+"q": "Local governments exercise autonomy within limits set by:",
+"a": "Constitution and provincial law",
+"w": "Village elders alone"
+},
+{
+"q": "Local government elections under Zia-ul-Haq were first held in:",
+"a": "1979",
+"w": "1960"
+},
+{
+"q": "The Greater London Council was abolished in:",
+"a": "1986",
+"w": "1965"
+},
+{
+"q": "Panchayati Raj is the local government system of:",
+"a": "India",
+"w": "Sri Lanka"
+},
+{
+"q": "Lord Ripon, called the father of local self-government in India, issued his resolution in:",
+"a": "1882",
+"w": "1858"
+},
+{
+"q": "The system of government based on separation of powers is that of the:",
+"a": "USA",
+"w": "Saudi Arabia"
+},
+{
+"q": "The US Constitution came into force in:",
+"a": "1789",
+"w": "1776"
+},
+{
+"q": "The minimum age to vote in the USA is:",
+"a": "18 years",
+"w": "16 years"
+},
+{
+"q": "Treaties in the USA need the approval of:",
+"a": "Two-thirds of the senators present",
+"w": "The President alone"
+},
+{
+"q": "Magna Carta was sealed in:",
+"a": "1215",
+"w": "1066"
+},
+{
+"q": "The prime minister of the United Kingdom since 20 July 2026 is:",
+"a": "Andy Burnham",
+"w": "Boris Johnson"
+},
+{
+"q": "When the French president and prime minister belong to rival camps, the arrangement is called:",
+"a": "Cohabitation",
+"w": "Hung parliament"
+},
+{
+"q": "The German constitution of 1949 is called the:",
+"a": "Basic Law",
+"w": "Magna Carta"
+},
+{
+"q": "The treaty that established the European Union is the:",
+"a": "Maastricht Treaty",
+"w": "Treaty of Versailles"
+},
+{
+"q": "The SAARC summit of 2014 was held in:",
+"a": "Kathmandu",
+"w": "Colombo"
+},
+{
+"q": "The secretariat of SAARC is located in:",
+"a": "Kathmandu",
+"w": "Colombo"
+},
+{
+"q": "The headquarters of ECO is at:",
+"a": "Tehran",
+"w": "Tashkent"
+},
+{
+"q": "The Brexit referendum was held in:",
+"a": "2016",
+"w": "2020"
+},
+{
+"q": "The headquarters of the IMF is in:",
+"a": "Washington, DC",
+"w": "London"
+},
+{
+"q": "The 14th WTO Ministerial Conference (MC14) was held in March 2026 at:",
+"a": "Yaounde",
+"w": "Nairobi"
+},
+{
+"q": "Turkey was declared a republic on:",
+"a": "29 October 1923",
+"w": "23 April 1920"
+},
+{
+"q": "Turkey moved to a presidential system through a referendum held in:",
+"a": "2017",
+"w": "2002"
+},
+{
+"q": "The Shah of Iran left the country for good on 16 January:",
+"a": "1979",
+"w": "1953"
+},
+{
+"q": "The Supreme Leader of Iran is chosen by the:",
+"a": "Assembly of Experts",
+"w": "Expediency Council"
+},
+{
+"q": "The head of state of Malaysia, chosen from the hereditary rulers, is the:",
+"a": "Yang di-Pertuan Agong",
+"w": "Chief Justice"
+},
+{
+"q": "The basic structure doctrine was laid down in India in the case of:",
+"a": "Kesavananda Bharati",
+"w": "Maneka Gandhi"
+},
+{
+"q": "The highest organ of state power in China is the:",
+"a": "National People Congress",
+"w": "Central Military Commission"
+},
+{
+"q": "The Soviet Union was dissolved in:",
+"a": "1991",
+"w": "1985"
+},
+{
+"q": "Which ideology became the basic ideology of Pakistan?",
+"a": "Two-nation theory",
+"w": "Socialism"
+},
+{
+"q": "Separate electorates for Muslims were granted by the:",
+"a": "Minto-Morley Reforms of 1909",
+"w": "Government of India Act 1935"
+},
+{
+"q": "The Nehru Report was published in:",
+"a": "1928",
+"w": "1932"
+},
+{
+"q": "Iqbal differed from Sir Syed mainly because Iqbal:",
+"a": "Rejected territorial nationalism and stressed the Muslim millat",
+"w": "Wanted the Congress to lead Muslims"
+},
+{
+"q": "The partition of Bengal took place in:",
+"a": "1905",
+"w": "1857"
+},
+{
+"q": "The Cabinet Mission came to India in:",
+"a": "1946",
+"w": "1942"
+},
+{
+"q": "Congress ministries ruled the provinces from:",
+"a": "1937 to 1939",
+"w": "1940 to 1942"
+},
+{
+"q": "Choudhry Rahmat Ali coined the name Pakistan in:",
+"a": "1933",
+"w": "1920"
+},
+{
+"q": "The Basic Principles Committee was formed on:",
+"a": "12 March 1949",
+"w": "14 August 1947"
+},
+{
+"q": "Article 58(2)(b) was used to dissolve the National Assembly:",
+"a": "Four times",
+"w": "Seven times"
+},
+{
+"q": "The 1962 Constitution introduced a:",
+"a": "Presidential system",
+"w": "Federal monarchy"
+},
+{
+"q": "The National Assembly of Pakistan is elected for:",
+"a": "5 years",
+"w": "3 years"
+},
+{
+"q": "Article 63A of the Constitution of Pakistan deals with:",
+"a": "Disqualification on grounds of defection",
+"w": "Foreign policy"
+},
+{
+"q": "The 26th Amendment (2024) created:",
+"a": "Constitutional benches",
+"w": "Accountability courts"
+},
+{
+"q": "The Federal Shariat Court was established in:",
+"a": "1980",
+"w": "1990"
+},
+{
+"q": "The first general elections on adult franchise in Pakistan were held in:",
+"a": "1970",
+"w": "1990"
+},
+{
+"q": "The Supreme Judicial Council of Pakistan is set up under Article:",
+"a": "209",
+"w": "Article 1"
+},
+{
+"q": "How many articles are there in the Charter of the United Nations?",
+"a": "111",
+"w": "51"
+},
+{
+"q": "The main sources of international law are listed in:",
+"a": "Article 38 of the Statute of the ICJ",
+"w": "Article 1 of the Geneva Conventions"
+},
+{
+"q": "Pakistan became a member of the UN on:",
+"a": "30 September 1947",
+"w": "1 January 1948"
+},
+{
+"q": "Pakistan is a non-permanent member of the UN Security Council for the term:",
+"a": "2025 to 2026",
+"w": "2010 to 2011"
+},
+{
+"q": "India conducted its first nuclear test in:",
+"a": "1974",
+"w": "1984"
+},
+{
+"q": "The Baghdad Pact, later called CENTO, was formed in:",
+"a": "1955",
+"w": "1962"
+},
+{
+"q": "The Truman Doctrine of containment was announced in:",
+"a": "1947",
+"w": "1955"
+},
+{
+"q": "The Lahore Declaration was signed in:",
+"a": "1999",
+"w": "2004"
+},
+{
+"q": "The elements of national power were set out in Politics Among Nations (1948) by:",
+"a": "Hans Morgenthau",
+"w": "Karl Marx"
+}
+]
