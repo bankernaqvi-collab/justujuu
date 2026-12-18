@@ -172,6 +172,7 @@ READY = {
  'international-relations': [H('international-relations.html', 'Notes, MCQs and guide'), H('exams/css-international-relations-paper-1.html', 'Paper I MCQ practice'), H('exams/css-international-relations-paper-2.html', 'Paper II MCQ practice')],
  'gender-studies': [H('gender-studies-css.html', 'Notes, MCQs and guide'), H('exams/css-gender-studies.html', 'MCQ practice (20 MCQs)')],
  'sociology': [H('sociology-css.html', 'Notes, MCQs and guide'), H('exams/css-sociology.html', 'MCQ practice (20 MCQs)')],
+ 'anthropology': [H('anthropology-css.html', 'Notes, MCQs and guide'), H('exams/css-anthropology.html', 'MCQ practice (20 MCQs)')],
  'european-history': [H('european-history-css.html', 'Notes, MCQs and guide'), H('exams/css-european-history.html', 'MCQ practice')],
  'islamic-history-and-culture': [H('islamic-history-css.html', 'Notes, MCQs and guide'), H('exams/css-islamic-history-culture.html', 'MCQ practice')],
  'history-of-usa': [H('history-of-usa.html', 'Notes, MCQs and guide'), H('exams/css-history-of-usa.html', 'MCQ practice (20 MCQs)')],
