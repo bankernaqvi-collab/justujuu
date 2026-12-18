@@ -12,7 +12,7 @@
    left as it is if its explanation names an option by letter, if it has a diagram, or if it is in Urdu, Punjabi or Pashto.
    The order depends only on the question text, so it is the same on every build.
 """
-import collections, hashlib, re
+import collections, hashlib, json, os, re
 
 STAT = collections.Counter()
 
@@ -174,6 +174,53 @@ def spread(qs):
         q['o'] = new + q['o'][k:]; q['a'] = pos; used[pos] += 1
 
 
+# ---- Quality audit of 18 Dec 2026 (second list) ----
+# source/data/late_hand_fixes.json: hand fixes keyed by the published stem + its answer text: new stem (nq), new
+# options (o, with the right one named in ans) and/or a new explanation (ex). Also a relabel map for event names
+# used as options in the six "Pakistan Current Affairs 2026" topics.
+_HF = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'late_hand_fixes.json'), encoding='utf-8'))
+HAND = {(e['q'], e['a']): e for e in _HF['fixes']}
+HAND_USED = set()
+
+def hand_fix(q):
+    k = (q['q'], str(q['o'][q['a']]))
+    e = HAND.get(k)
+    if not e: return
+    HAND_USED.add(k)
+    if 'o' in e:
+        q['o'] = list(e['o']); q['a'] = e['o'].index(e['ans'])
+    if 'nq' in e: q['q'] = e['nq']
+    if 'ex' in e: q['ex'] = e['ex']
+    STAT['hand fixes: audit of 18 Dec'] += 1
+
+# Mathematics: where the right answer is the only fraction among whole numbers, give the wrong options the same
+# denominator (values about 10 to 30 per cent away, never whole numbers), so the form no longer gives it away.
+FRAC_TOPICS = {('Basic Mathematics', 'Averages and Age Problems'), ('Basic Mathematics', 'Time and Work'),
+               ('Basic Mathematics', 'Speed, Distance, Time and Directions')}
+_FR = re.compile(r'\d+\s*/\s*\d+|\d+\.\d+|[½¼¾⅓⅔]')
+_PQ = re.compile(r'^(\d+)/(\d+)$')
+
+def frac_fix(q):
+    o = [str(x) for x in q['o']]
+    fr = [bool(_FR.search(x)) for x in o]
+    if sum(fr) != 1 or not fr[q['a']]: return
+    m = _PQ.match(o[q['a']].strip())
+    if not m: return
+    p, d = int(m.group(1)), int(m.group(2))
+    import math, hashlib
+    seed = int(hashlib.md5(q['q'].encode()).hexdigest(), 16)
+    plans = [(-0.22, 0.12, 0.28), (-0.15, -0.3, 0.2), (0.14, 0.27, -0.18), (-0.12, 0.25, 0.4)]
+    used, out = {p}, []
+    for f in plans[seed % 4]:
+        n = max(1, round(p * (1 + f)))
+        step = 1 if f > 0 else -1
+        while n in used or math.gcd(n, d) != 1 or n % d == 0 or n <= 0:
+            n += step
+            if n <= 0: step, n = 1, p + 1
+        used.add(n); out.append(f'{n}/{d}')
+    q['o'] = [o[q['a']]] + out; q['a'] = 0
+    STAT['maths: fractional wrong options'] += 1
+
 def run(data):
     for s in data:
         for t in s['topics']:
@@ -195,8 +242,13 @@ def run(data):
                 if not isinstance(q, dict): continue
                 if q['q'] in STEM_FIX: q['q'] = STEM_FIX[q['q']]; STAT['hand fixes: stems'] += 1
                 if q['q'] in EX_FIX: q['ex'] = EX_FIX[q['q']]; STAT['hand fixes: explanations'] += 1
+                hand_fix(q)
+                if t['name'].startswith(_HF['relabel_topics']):
+                    q['o'] = [_HF['relabel'].get(str(x), x) for x in q['o']]
+                if (s['name'], t['name']) in FRAC_TOPICS: frac_fix(q)
                 none_fix(q)
             spread(qs)
             t['qs'] = qs
+    for k in set(HAND) - HAND_USED: print('LATE WARNING: hand fix matched nothing:', k[0][:70], '|', k[1])
     for k in set(NONE_FIX) - NONE_USED: print('LATE WARNING: "None of these" fix matched nothing:', k[0][:70], '|', k[1])
     return STAT

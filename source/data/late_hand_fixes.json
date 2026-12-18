@@ -1,0 +1,1553 @@
+{
+"fixes": [
+{
+"q": "Is the former Article 58(2)(b) dissolution power still operative in that historical form?",
+"a": "No",
+"o": [
+"No; the 18th Amendment (2010) omitted it",
+"Yes; the 17th Amendment (2003) restored it and it still stands",
+"No; the 13th Amendment (1997) omitted it and it was never restored",
+"Yes; it now applies to the Provincial Assemblies under Article 112"
+],
+"ans": "No; the 18th Amendment (2010) omitted it"
+},
+{
+"q": "Had Article 10A been inserted when Asfandyar Wali was decided?",
+"a": "No, it was inserted in 2010",
+"o": [
+"No, it was inserted in 2010",
+"No, it was inserted in 2018",
+"Yes, it was inserted in 1985",
+"Yes, it was inserted in 1999"
+],
+"ans": "No, it was inserted in 2010"
+},
+{
+"q": "Can a law be challenged solely because it is inconsistent with a Principle of Policy?",
+"a": "No",
+"o": [
+"No; Article 30(2) bars a challenge on that ground",
+"Yes; Article 8 voids a law inconsistent with a Principle of Policy",
+"No, unless the Council of Islamic Ideology objects to it",
+"Yes, in a High Court through a petition under Article 199"
+],
+"ans": "No; Article 30(2) bars a challenge on that ground"
+},
+{
+"q": "Can federal taxation be imposed solely by an administrative circular without statutory authority?",
+"a": "No",
+"o": [
+"No; Article 77 requires an Act of Parliament or authority under one",
+"Yes; Article 90 lets the Federal Government levy taxes by executive order",
+"No, unless the Senate approves the circular within 14 days",
+"Yes; the Finance Division may levy taxes under its Rules of Business"
+],
+"ans": "No; Article 77 requires an Act of Parliament or authority under one"
+},
+{
+"q": "Is an ICJ judgment subject to ordinary appeal?",
+"a": "No, it is final",
+"o": [
+"No; Article 60 of the Statute makes it final and without appeal",
+"Yes; an appeal lies to the Security Council under Article 94 of the Charter",
+"No, but the General Assembly may set it aside by a two-thirds vote",
+"Yes; an appeal lies to the full Court from a judgment of a chamber"
+],
+"ans": "No; Article 60 of the Statute makes it final and without appeal"
+},
+{
+"q": "A person intermeddles with the estate of a deceased litigant. Can the definition extend to that person?",
+"a": "Yes, the definition expressly includes an intermeddler",
+"o": [
+"Yes; section 2(11) expressly includes an intermeddler with the estate",
+"Yes, but only after the court grants letters of administration",
+"No; only an executor or administrator holding a grant qualifies",
+"No; section 2(11) covers only the heirs of the deceased by blood"
+],
+"ans": "Yes; section 2(11) expressly includes an intermeddler with the estate"
+},
+{
+"q": "Does the CPC itself enlarge a court's existing monetary jurisdiction?",
+"a": "No, existing pecuniary limits remain applicable",
+"o": [
+"No; section 6 keeps the existing pecuniary limits",
+"Yes; section 6 lets a court exceed its limits by consent",
+"No, except where the defendant fails to appear",
+"Yes; section 15 enlarges the limits of the lowest court"
+],
+"ans": "No; section 6 keeps the existing pecuniary limits"
+},
+{
+"q": "A dispute over a religious office involves entitlement to property. Is it necessarily outside civil jurisdiction?",
+"a": "No, it can be a suit of civil nature",
+"o": [
+"No; under section 9 it can be a suit of a civil nature",
+"Yes; section 9 excludes every question of religious rites",
+"No, but only if the office carries a fixed salary",
+"Yes, unless a religious scholar certifies the claim"
+],
+"ans": "No; under section 9 it can be a suit of a civil nature"
+},
+{
+"q": "Does a pending foreign suit alone prevent a Pakistani court from trying a suit on the same cause?",
+"a": "No",
+"o": [
+"No; under the Explanation to section 10 a foreign suit is no bar",
+"Yes; section 10 bars a later suit wherever the earlier one is pending",
+"No, unless the foreign court has already framed the issues",
+"Yes, if the foreign court is in another Commonwealth country"
+],
+"ans": "No; under the Explanation to section 10 a foreign suit is no bar"
+},
+{
+"q": "Can inherent powers ordinarily be used to override an express statutory prohibition?",
+"a": "No",
+"o": [
+"No; inherent powers cannot override an express provision",
+"Yes; section 151 overrides every other provision of the Code",
+"No, unless both parties consent to it in writing",
+"Yes, whenever the court thinks the bar causes hardship"
+],
+"ans": "No; inherent powers cannot override an express provision"
+},
+{
+"q": "Must every joined defendant be interested in every relief claimed?",
+"a": "No",
+"o": [
+"No; under Order I rule 5 a defendant need not be interested in all the relief",
+"Yes; Order I rule 3 requires every defendant to be interested in every relief",
+"No, but this exception applies only in suits for the recovery of money",
+"Yes, unless the court gives permission in writing before the suit is filed"
+],
+"ans": "No; under Order I rule 5 a defendant need not be interested in all the relief"
+},
+{
+"q": "Does mere misjoinder of parties ordinarily defeat a suit?",
+"a": "No, the court may deal with the controversy among parties before it",
+"o": [
+"No; under Order I rule 9 no suit is defeated by misjoinder",
+"Yes; under Order VII rule 11 the plaint must be rejected",
+"Yes, if the misjoined party objects in the written statement",
+"No, unless the court finds the misjoinder was deliberate"
+],
+"ans": "No; under Order I rule 9 no suit is defeated by misjoinder"
+},
+{
+"q": "Can a party normally advance an inconsistent new ground departing from an earlier pleading without amendment?",
+"a": "No",
+"o": [
+"No; under Order VI rule 7 it may be raised only by amendment",
+"Yes; Order VI rule 7 allows any new ground at the hearing",
+"No, unless the new ground raises a question of jurisdiction",
+"Yes, if the new ground is supported by the party's affidavit"
+],
+"ans": "No; under Order VI rule 7 it may be raised only by amendment"
+},
+{
+"q": "Must a party normally plead a fact which the law presumes in its favour unless specifically denied?",
+"a": "No",
+"o": [
+"No; under Order VI rule 13 it need not be pleaded unless specifically denied",
+"Yes; Order VI rule 2 requires every such fact to be pleaded in every case",
+"No, but this exception applies only in suits against the Government",
+"Yes, unless the fact has already been admitted in the reply of the other side"
+],
+"ans": "No; under Order VI rule 13 it need not be pleaded unless specifically denied"
+},
+{
+"q": "Is a general denial of all allegations normally sufficient?",
+"a": "No, allegations not admitted should be dealt with specifically",
+"o": [
+"No; under Order VIII rule 3 each allegation must be dealt with specifically",
+"Yes; Order VIII rule 1 allows a single general denial of all the allegations",
+"No, but the specific denial is required only for allegations of fraud",
+"Yes, if the defendant files the written statement within the time allowed"
+],
+"ans": "No; under Order VIII rule 3 each allegation must be dealt with specifically"
+},
+{
+"q": "Does postponing process under section 202 determine guilt finally?",
+"a": "No, it is a preliminary screening procedure",
+"o": [
+"No; it is a preliminary inquiry before process issues",
+"Yes; a dismissal after it amounts to an acquittal",
+"No, but it bars any fresh complaint on the same facts",
+"Yes; the magistrate's findings bind the trial court"
+],
+"ans": "No; it is a preliminary inquiry before process issues"
+},
+{
+"q": "Does release on one bail bond require release from an unrelated lawful detention?",
+"a": "No, independent lawful detention may continue",
+"o": [
+"No; section 500 lets detention for another matter continue",
+"Yes; release on bail ends every other detention as well",
+"No, unless the other detention is under a preventive law",
+"Yes, if the bail bond exceeds the fine in the other case"
+],
+"ans": "No; section 500 lets detention for another matter continue"
+},
+{
+"q": "The other party has counsel. May an advocate privately discuss the dispute with that party while counsel is absent and has not consented?",
+"a": "No",
+"o": [
+"No; Rule 137 bars it without that party's counsel",
+"Yes, if a settlement is proposed in good faith",
+"No, unless the court has fixed a date for hearing",
+"Yes, if the advocate informs the court afterwards"
+],
+"ans": "No; Rule 137 bars it without that party's counsel"
+},
+{
+"q": "A client is wealthy. Does that fact alone justify charging above the real value of the service?",
+"a": "No",
+"o": [
+"No; a fee should not exceed the real value of the service",
+"Yes, if the client agrees to the higher fee in writing",
+"No, unless the case involves property of great value",
+"Yes, in criminal cases where the client's liberty is at stake"
+],
+"ans": "No; a fee should not exceed the real value of the service"
+},
+{
+"q": "Can improper speech be justified because it reflects what the client would have said personally?",
+"a": "No",
+"o": [
+"No; Rule 169 does not excuse it on that ground",
+"Yes, whenever counsel acts on written instructions",
+"No, unless the client repeats the words in court",
+"Yes, in civil cases where the client is present"
+],
+"ans": "No; Rule 169 does not excuse it on that ground"
+},
+{
+"q": "Is an advocate generally obliged under Rule 171 to accept every prospective client?",
+"a": "No, counsel may decline professional employment",
+"o": [
+"No; an advocate may decline professional employment",
+"Yes, if the person offers the advocate's usual fee",
+"No, except a client accused of a criminal offence",
+"Yes; Rule 171 obliges him to accept every brief"
+],
+"ans": "No; an advocate may decline professional employment"
+},
+{
+"q": "Does Rule 175-A itself prescribe a single identical punishment for every breach?",
+"a": "No, it classifies the breach as misconduct and makes disciplinary action possible",
+"o": [
+"No; it makes the breach misconduct, punishable through disciplinary proceedings",
+"Yes; every breach carries the same fixed fine, whatever its seriousness",
+"No, but every breach leads to suspension from practice for one year",
+"Yes; every breach leads to removal of the advocate's name from the roll"
+],
+"ans": "No; it makes the breach misconduct, punishable through disciplinary proceedings"
+},
+{
+"q": "What is the minimum age for membership of the Senate?",
+"a": "30 years",
+"ex": "Article 62(1)(c): a person must be at least 30 years old to be a member of the Senate."
+},
+{
+"q": "Within how many days may the Senate make recommendations on a Money Bill?",
+"a": "14 days",
+"ex": "The proviso to Article 73(1): when a Money Bill is presented in the National Assembly, a copy goes to the Senate, which may make recommendations within 14 days."
+},
+{
+"q": "Does a juristic opinion automatically become enforceable Pakistani statutory law solely because a scholar issues it?",
+"a": "No, its legal effect depends on the applicable constitutional and legal framework",
+"o": [
+"No; its legal effect depends on the Constitution and the law",
+"Yes; a fatwa binds all courts in Pakistan once it is issued",
+"No, unless the Council of Islamic Ideology endorses it",
+"Yes, once the scholar publishes it in the official Gazette"
+],
+"ans": "No; its legal effect depends on the Constitution and the law"
+},
+{
+"q": "Does the seven-year rule by itself establish the exact date of the missing person's death?",
+"a": "No",
+"o": [
+"No; Article 124 presumes death, not the date of death",
+"Yes; death is presumed on the first day of absence",
+"No, unless the person left no heirs behind him",
+"Yes; death is presumed exactly seven years after departure"
+],
+"ans": "No; Article 124 presumes death, not the date of death"
+},
+{
+"q": "Does the accused's burden to establish a statutory exception remove the prosecution's obligation to establish the offence?",
+"a": "No",
+"o": [
+"No; the prosecution must still prove the offence",
+"Yes; the burden shifts entirely to the accused",
+"No, unless the offence is punishable with death",
+"Yes, in all trials held before a magistrate"
+],
+"ans": "No; the prosecution must still prove the offence"
+},
+{
+"q": "Can an original ex parte decree be appealed under the CPC?",
+"a": "Yes",
+"o": [
+"Yes; section 96(2) allows an appeal from it",
+"No; the only remedy is a fresh suit",
+"Yes, but only with the leave of the High Court",
+"No; the only remedy is an application for review"
+],
+"ans": "Yes; section 96(2) allows an appeal from it"
+},
+{
+"q": "May counsel acquire a property interest adverse to a client in the matter in dispute?",
+"a": "No",
+"o": [
+"No; Rule 145 forbids an interest adverse to the client",
+"Yes, if the client is told about it afterwards",
+"No, unless the matter is settled out of court",
+"Yes, once the plaint has been filed in court"
+],
+"ans": "No; Rule 145 forbids an interest adverse to the client"
+},
+{
+"q": "Can counsel accept a case solely to harass another person?",
+"a": "No",
+"o": [
+"No; Rule 168 forbids taking a case to harass",
+"Yes, if the client asks for it in writing",
+"No, unless the case is a civil matter",
+"Yes, if the usual fee has been paid"
+],
+"ans": "No; Rule 168 forbids taking a case to harass"
+},
+{
+"q": "May an urgent order under section 144 address the general public visiting a particular place?",
+"a": "Yes",
+"o": [
+"Yes; section 144(3) allows an order to the public generally",
+"No; section 144 orders may be addressed to individuals only",
+"Yes, but only to residents of the place, not visitors",
+"No; such an order needs the approval of the High Court"
+],
+"ans": "Yes; section 144(3) allows an order to the public generally"
+},
+{
+"q": "A criminal court has made an order. Can a party appeal if no law provides an appeal?",
+"a": "No",
+"o": [
+"No; section 404 allows appeals only where a law provides one",
+"Yes; every order of a criminal court is appealable as of right",
+"No, unless the order was made by a Sessions Court",
+"Yes, if the parties agree to treat the order as appealable"
+],
+"ans": "No; section 404 allows appeals only where a law provides one"
+},
+{
+"q": "Are children automatically incompetent to testify solely because they are children?",
+"a": "No",
+"o": [
+"No; under Article 3 a child who understands questions may testify",
+"Yes; a child under 18 can never give evidence in any court",
+"No, but a child's evidence is never enough without an oath",
+"Yes, unless both parties consent to the child's evidence"
+],
+"ans": "No; under Article 3 a child who understands questions may testify"
+},
+{
+"q": "May legal professional privilege protect a communication made to advance an illegal purpose?",
+"a": "No",
+"o": [
+"No; the proviso to Article 9 removes the privilege",
+"Yes; the privilege covers every client communication",
+"No, unless the advocate was unaware of the purpose",
+"Yes, if the communication was made in writing"
+],
+"ans": "No; the proviso to Article 9 removes the privilege"
+},
+{
+"q": "Can a confession made to a police officer generally be proved against an accused under Article 38?",
+"a": "No",
+"o": [
+"No; Article 38 bars proof of such a confession",
+"Yes, if it was made voluntarily at the police station",
+"No, unless it was made to an officer above inspector",
+"Yes, if it was recorded on video by the police"
+],
+"ans": "No; Article 38 bars proof of such a confession"
+},
+{
+"q": "May an advocate ordinarily solicit professional work by advertisement?",
+"a": "No",
+"o": [
+"No; Rule 135 forbids soliciting work by advertisement",
+"Yes, if the advertisement states only true facts",
+"No, unless the advocate is newly enrolled",
+"Yes, with the consent of the Bar Council"
+],
+"ans": "No; Rule 135 forbids soliciting work by advertisement"
+},
+{
+"q": "May counsel mix a client's money with counsel's own funds?",
+"a": "No",
+"o": [
+"No; Rule 150 requires client money to be kept separate",
+"Yes, if the client agrees to it at the first meeting",
+"No, unless the sum is too small to keep apart",
+"Yes, while the case is pending before the court"
+],
+"ans": "No; Rule 150 requires client money to be kept separate"
+},
+{
+"q": "Can an ICJ judgment be appealed under Article 60?",
+"a": "No",
+"o": [
+"No; Article 60 makes it final and without appeal",
+"Yes; an appeal lies to the General Assembly",
+"No, unless the Security Council refers it back",
+"Yes; an appeal lies to the full Court on a point of law"
+],
+"ans": "No; Article 60 makes it final and without appeal"
+},
+{
+"q": "Which allegation ordinarily qualifies as a complaint under the Code?",
+"a": "An allegation to a magistrate seeking action for an offence, excluding a police report",
+"o": [
+"An allegation to a magistrate seeking action for an offence, excluding a police report",
+"An allegation to the police seeking action for an offence, including a report to a magistrate",
+"A written report by a police officer to a magistrate after an investigation is complete",
+"A civil plaint before a court seeking damages for an alleged wrong, including a criminal one"
+],
+"ans": "An allegation to a magistrate seeking action for an offence, excluding a police report"
+},
+{
+"q": "What distinguishes an inquiry from a trial?",
+"a": "An inquiry is a proceeding under the Code by a court or magistrate other than a trial",
+"o": [
+"An inquiry is a proceeding under the Code by a court or magistrate other than a trial",
+"An inquiry is a proceeding by the police to collect evidence before a charge",
+"An inquiry is the stage of a trial that begins after the charge is framed",
+"An inquiry is a summons-case trial conducted in a summary manner"
+],
+"ans": "An inquiry is a proceeding under the Code by a court or magistrate other than a trial"
+},
+{
+"q": "What is the central purpose of investigation?",
+"a": "Collection of evidence by police or an authorized person other than a magistrate",
+"o": [
+"Collection of evidence by police or an authorized person other than a magistrate",
+"Recording of evidence by a magistrate after the accused has been charged",
+"Determination of guilt by a court after hearing both sides",
+"Inquiry by a magistrate into a complaint before issuing process"
+],
+"ans": "Collection of evidence by police or an authorized person other than a magistrate"
+},
+{
+"q": "How are offences under special legislation generally dealt with?",
+"a": "Under the CrPC subject to special statutory procedure",
+"o": [
+"Under the CrPC subject to special statutory procedure",
+"Under the special law alone, with the Code excluded in every respect",
+"Under the Civil Procedure Code, since special laws are civil",
+"Under rules framed by the department that administers the law"
+],
+"ans": "Under the CrPC subject to special statutory procedure"
+},
+{
+"q": "A non-bailable offence is alleged. Which statement is accurate?",
+"a": "Bail can still be granted subject to the applicable law",
+"o": [
+"Bail can still be granted subject to the applicable law",
+"Bail cannot be granted by any court until the trial ends",
+"Bail can be granted only by the arresting police officer",
+"The offence is, for that reason, non-cognizable as well"
+],
+"ans": "Bail can still be granted subject to the applicable law"
+},
+{
+"q": "An officer authorized to arrest has reason to believe the suspect is inside a building. What duty falls on the person in charge when lawfully required?",
+"a": "Allow entry and reasonable facilities for search",
+"o": [
+"Allow entry and reasonable facilities for search",
+"Require the officer to obtain a civil court decree first",
+"Demand the suspect's written consent before any entry",
+"Refuse entry until a magistrate personally attends"
+],
+"ans": "Allow entry and reasonable facilities for search"
+},
+{
+"q": "Before forced entry under the prescribed conditions, what must ordinarily occur?",
+"a": "Notification of authority and purpose and demand for entry",
+"o": [
+"Notification of authority and purpose and demand for entry",
+"A written order of the Sessions Judge served on the owner",
+"A written complaint by the owner to the officer in charge",
+"Payment of compensation to the owner for the damaged door"
+],
+"ans": "Notification of authority and purpose and demand for entry"
+},
+{
+"q": "An authorized officer lawfully enters to arrest a suspect but is detained inside. What is the relevant statutory purpose of breaking open a door?",
+"a": "Liberation of the officer or other person lawfully detained there",
+"o": [
+"Liberation of the officer or other person lawfully detained there",
+"Seizure of any property found in the building at that time",
+"Arrest of every other person present inside the building",
+"Search of the building for evidence of any other offence"
+],
+"ans": "Liberation of the officer or other person lawfully detained there"
+},
+{
+"q": "What standard applies to restraint of an arrested person?",
+"a": "No more restraint than necessary to prevent escape",
+"o": [
+"No more restraint than necessary to prevent escape",
+"Handcuffs in every case, whatever the risk of escape",
+"Such restraint as the complainant reasonably asks for",
+"Restraint only after a magistrate has remanded him"
+],
+"ans": "No more restraint than necessary to prevent escape"
+},
+{
+"q": "Under the statutory conditions, what may police do with articles found on an arrested person?",
+"a": "Place them in safe custody, subject to the provision's exceptions",
+"o": [
+"Place them in safe custody, subject to the provision's exceptions",
+"Return them at once to the arrested person's family, with a receipt",
+"Hand them to the complainant as security for any loss caused",
+"Deposit them with the civil court until the trial is finished"
+],
+"ans": "Place them in safe custody, subject to the provision's exceptions"
+},
+{
+"q": "Under section 52 CrPC, who must conduct the bodily search of a woman?",
+"a": "Another woman with strict regard to decency",
+"o": [
+"Another woman with strict regard to decency",
+"The arresting officer, in the presence of a witness",
+"A lady doctor of a government hospital only",
+"Any police officer, with due regard to decency"
+],
+"ans": "Another woman with strict regard to decency"
+},
+{
+"q": "Which circumstance can support warrantless arrest under the general Code?",
+"a": "Reasonable suspicion of involvement in a cognizable offence",
+"o": [
+"Reasonable suspicion of involvement in a cognizable offence",
+"Reasonable suspicion of involvement in a non-cognizable offence",
+"A private person's complaint about a civil debt owed to him",
+"A written request from the complainant's lawyer for arrest"
+],
+"ans": "Reasonable suspicion of involvement in a cognizable offence"
+},
+{
+"q": "What must a police officer deputing a subordinate to make a warrantless arrest outside the officer's presence ordinarily provide?",
+"a": "A written order specifying the person and cause of arrest",
+"o": [
+"A written order specifying the person and cause of arrest",
+"An oral order naming the person to be arrested",
+"A warrant issued by a magistrate for that person",
+"A written order naming the offence but not the person"
+],
+"ans": "A written order specifying the person and cause of arrest"
+},
+{
+"q": "A private citizen sees a person commit a cognizable and non-bailable offence. What may the citizen do under the Code?",
+"a": "Arrest and hand the person over to police without unnecessary delay",
+"o": [
+"Arrest and hand the person over to police without unnecessary delay",
+"Arrest the person and keep him until the complainant arrives",
+"Only report the offence, since a private person cannot arrest",
+"Arrest the person and produce him before a civil court"
+],
+"ans": "Arrest and hand the person over to police without unnecessary delay"
+},
+{
+"q": "A court requires a document relevant to a criminal trial. Which ordinary process may it use?",
+"a": "Summons to produce the document",
+"o": [
+"Summons to produce the document",
+"Proclamation for an absconder",
+"Warrant to arrest the holder",
+"Order attaching his property"
+],
+"ans": "Summons to produce the document"
+},
+{
+"q": "A warrant concerns evidence in one specified room. What may the court do?",
+"a": "Restrict the search to that room or specified part",
+"o": [
+"Restrict the search to that room or specified part",
+"Authorize a general search of the whole building",
+"Leave the extent of the search to the police officer",
+"Order the room to be sealed until the trial ends"
+],
+"ans": "Restrict the search to that room or specified part"
+},
+{
+"q": "Which situation falls within the subject matter of section 98 CrPC (search warrant for a suspected place)?",
+"a": "A place suspected of containing stolen property or specified forged articles",
+"o": [
+"A place suspected of containing stolen property or specified forged articles",
+"A place where a person is wrongfully confined and needs to be set free",
+"A place used for an unlawful assembly that is to be dispersed",
+"A place whose owner has not obeyed a nuisance order under section 133"
+],
+"ans": "A place suspected of containing stolen property or specified forged articles"
+},
+{
+"q": "What is the general duty of the person in charge of a closed place liable to lawful search?",
+"a": "Allow access and reasonable facilities on demand and production of warrant",
+"o": [
+"Allow access and reasonable facilities on demand and production of warrant",
+"Allow access only after the owner's own lawyer has examined the warrant",
+"Allow access only in daylight and only in the presence of the owner",
+"Refuse access until the magistrate who issued the warrant attends"
+],
+"ans": "Allow access and reasonable facilities on demand and production of warrant"
+},
+{
+"q": "What ordinarily safeguards transparency during execution of a search?",
+"a": "Independent search witnesses and a list of seized articles",
+"o": [
+"Independent search witnesses and a list of seized articles",
+"A video record kept by the officer in place of any witnesses",
+"The owner's signed consent to every article that is seized",
+"A report to the High Court before the search begins"
+],
+"ans": "Independent search witnesses and a list of seized articles"
+},
+{
+"q": "Section 108 CrPC principally concerns security for good behaviour in relation to which conduct?",
+"a": "Dissemination of specified unlawful matter",
+"o": [
+"Dissemination of specified unlawful matter",
+"Habitual robbery, housebreaking or theft",
+"Concealment of presence to commit an offence",
+"Likelihood of a breach of the peace"
+],
+"ans": "Dissemination of specified unlawful matter"
+},
+{
+"q": "Which circumstance may justify proceedings under section 109 CrPC, subject to the statutory conditions?",
+"a": "Concealment of presence with reason to believe a cognizable offence is intended",
+"o": [
+"Concealment of presence with reason to believe a cognizable offence is intended",
+"Habitual commission of robbery, housebreaking, theft or forgery in the area",
+"Likelihood of a breach of the peace or disturbance of public tranquillity",
+"Dissemination of seditious matter or matter promoting enmity between classes"
+],
+"ans": "Concealment of presence with reason to believe a cognizable offence is intended"
+},
+{
+"q": "Which category of person is specifically addressed by section 110 CrPC (security for good behaviour)?",
+"a": "Habitual offenders within the statutory classes",
+"o": [
+"Habitual offenders within the statutory classes",
+"Persons likely to commit a breach of the peace",
+"Persons who disseminate seditious matter",
+"Suspected persons concealing their presence"
+],
+"ans": "Habitual offenders within the statutory classes"
+},
+{
+"q": "What must the initial written show-cause order state?",
+"a": "Substance of information, bond amount, period and required sureties",
+"o": [
+"Substance of information, bond amount, period and required sureties",
+"The proposed punishment, the person's record and the next hearing date",
+"The police station, the investigating officer and the FIR number",
+"The names of the informants, their statements and the bond amount"
+],
+"ans": "Substance of information, bond amount, period and required sureties"
+},
+{
+"q": "What may a magistrate allow where sufficient cause is shown in security proceedings?",
+"a": "Appearance through a pleader instead of personal attendance",
+"o": [
+"Appearance through a pleader instead of personal attendance",
+"Completion of the inquiry without any evidence being recorded",
+"Release of the person without any inquiry or bond at all",
+"Transfer of the proceeding to the Sessions Court for trial"
+],
+"ans": "Appearance through a pleader instead of personal attendance"
+},
+{
+"q": "What is the purpose of the inquiry after the preliminary order?",
+"a": "To test the truth of the information and necessity of security",
+"o": [
+"To test the truth of the information and necessity of security",
+"To decide whether the person should be convicted of an offence",
+"To fix compensation payable to the informant for the trouble",
+"To decide whether the police should register a fresh FIR"
+],
+"ans": "To test the truth of the information and necessity of security"
+},
+{
+"q": "After inquiry establishes that security is necessary, what may the magistrate order?",
+"a": "A bond within the statutory limits and initial order",
+"o": [
+"A bond within the statutory limits and initial order",
+"A bond of a larger amount than the initial order named",
+"Imprisonment for the period named in the initial order",
+"A bond for a longer period than the initial order named"
+],
+"ans": "A bond within the statutory limits and initial order"
+},
+{
+"q": "What must happen if the necessity for security is not proved?",
+"a": "The person is discharged from the proceeding",
+"o": [
+"The person is discharged from the proceeding",
+"The person must still execute a smaller bond",
+"The informant is ordered to pay a fixed fine",
+"The proceeding becomes a complaint case"
+],
+"ans": "The person is discharged from the proceeding"
+},
+{
+"q": "A person receives a conditional nuisance order and disputes it. What is the appropriate statutory response?",
+"a": "Appear and show cause under the prescribed procedure",
+"o": [
+"Appear and show cause under the prescribed procedure",
+"File a civil suit, which alone can set the order aside",
+"Appeal to the Sessions Judge before the order takes effect",
+"Apply to the police to suspend the order pending inquiry"
+],
+"ans": "Appear and show cause under the prescribed procedure"
+},
+{
+"q": "What may follow if a recipient neither complies nor appears as legally required?",
+"a": "The order may be made absolute and statutory penal consequences may follow",
+"o": [
+"The order may be made absolute and statutory penal consequences may follow",
+"The order lapses and the magistrate must issue a fresh conditional order",
+"The matter must go to a civil court for a declaration of the public right",
+"The recipient is deemed to have shown cause and the order is withdrawn"
+],
+"ans": "The order may be made absolute and statutory penal consequences may follow"
+},
+{
+"q": "A respondent denies the existence of a public right over a disputed way and produces reliable supporting evidence. What is the appropriate statutory course?",
+"a": "Stay the nuisance proceeding pending determination by a competent civil court",
+"o": [
+"Stay the nuisance proceeding pending determination by a competent civil court",
+"Decide the existence of the public right finally in the same proceeding",
+"Make the conditional order absolute, as the denial came too late",
+"Dismiss the denial and refer the respondent to the Sessions Court"
+],
+"ans": "Stay the nuisance proceeding pending determination by a competent civil court"
+},
+{
+"q": "What should ordinarily be recorded in an urgent written order?",
+"a": "Material facts justifying the direction",
+"o": [
+"Material facts justifying the direction",
+"The opinion of the police on the matter",
+"The sentence for breach of the direction",
+"The names of all residents of the area"
+],
+"ans": "Material facts justifying the direction"
+},
+{
+"q": "When may an urgent order be made ex parte under the general framework?",
+"a": "In an emergency or where timely service of notice is impracticable",
+"o": [
+"In an emergency or where timely service of notice is impracticable",
+"Whenever the police ask for it in writing, emergency or not",
+"Only after the person affected has been heard in person",
+"Whenever the magistrate thinks notice unnecessary, emergency or not"
+],
+"ans": "In an emergency or where timely service of notice is impracticable"
+},
+{
+"q": "Which consideration is essential when using urgent preventive powers?",
+"a": "Sufficient grounds and need for immediate prevention or speedy remedy",
+"o": [
+"Sufficient grounds and need for immediate prevention or speedy remedy",
+"A written request from the police and the consent of the complainant",
+"Prior approval of the High Court and notice to every person affected",
+"A pending civil suit about the place and an order of the civil court"
+],
+"ans": "Sufficient grounds and need for immediate prevention or speedy remedy"
+},
+{
+"q": "Which constitutional approach is appropriate to restrictions on public assembly imposed under urgent preventive powers?",
+"a": "Restrictions must comply with lawful constitutional limits",
+"o": [
+"Restrictions must comply with lawful constitutional limits",
+"Fundamental rights are suspended while the order is in force",
+"Courts cannot review an order made under preventive powers",
+"An executive order made in good faith prevails over Article 16"
+],
+"ans": "Restrictions must comply with lawful constitutional limits"
+},
+{
+"q": "How does an urgent preventive order differ from a conditional nuisance order under section 133?",
+"a": "It addresses situations requiring immediate preventive action",
+"o": [
+"It addresses situations requiring immediate preventive action",
+"It permanently settles the private title to the property concerned",
+"It can be made only after a full inquiry with evidence from both sides",
+"It is a conviction for the offence of creating a public nuisance"
+],
+"ans": "It addresses situations requiring immediate preventive action"
+},
+{
+"q": "A person orally reports information disclosing a cognizable offence to the officer in charge. What must ordinarily happen?",
+"a": "Reduce it to writing, read it over and obtain the informant's signature",
+"o": [
+"Reduce it to writing, read it over and obtain the informant's signature",
+"Record it only after a magistrate has approved the information",
+"Send the informant to a magistrate to make a written complaint",
+"Enter only its substance in a book, without taking any signature"
+],
+"ans": "Reduce it to writing, read it over and obtain the informant's signature"
+},
+{
+"q": "Information discloses only a non-cognizable offence. What is the general investigation rule?",
+"a": "Police require an order of a competent magistrate to investigate",
+"o": [
+"Police require an order of a competent magistrate to investigate",
+"Police may investigate it like a cognizable offence",
+"Police must refer the information to the High Court",
+"Police need the accused's written consent to investigate"
+],
+"ans": "Police require an order of a competent magistrate to investigate"
+},
+{
+"q": "What minimum police rank is specified for investigation of an offence under section 295-C PPC in the general Code?",
+"a": "Superintendent of Police",
+"o": [
+"Superintendent of Police",
+"Inspector of Police",
+"Deputy Superintendent of Police",
+"Assistant Sub-Inspector"
+],
+"ans": "Superintendent of Police"
+},
+{
+"q": "What must police ordinarily send to the magistrate when proceeding to investigate a suspected cognizable offence?",
+"a": "A report of the suspected offence",
+"o": [
+"A report of the suspected offence",
+"A copy of the final charge sheet",
+"The signed statements of the witnesses",
+"A request for a warrant of arrest"
+],
+"ans": "A report of the suspected offence"
+},
+{
+"q": "Whose attendance may an investigating police officer require by written order within the statutory territorial conditions?",
+"a": "A person apparently acquainted with the circumstances of the case",
+"o": [
+"A person apparently acquainted with the circumstances of the case",
+"Any resident of the district, whether or not he knows the facts",
+"Only persons named as accused in the first information report",
+"Any person anywhere in Pakistan, whatever the police station"
+],
+"ans": "A person apparently acquainted with the circumstances of the case"
+},
+{
+"q": "What is the principal purpose of examining a witness during police investigation?",
+"a": "Obtaining information about the facts and circumstances",
+"o": [
+"Obtaining information about the facts and circumstances",
+"Recording evidence that the court may use to convict at trial",
+"Obtaining a confession that binds the person at the trial",
+"Deciding whether the witness should also be made an accused"
+],
+"ans": "Obtaining information about the facts and circumstances"
+},
+{
+"q": "What is prohibited in relation to obtaining statements from persons during investigation?",
+"a": "Improper inducement, threat or promise",
+"o": [
+"Improper inducement, threat or promise",
+"Questions put to a witness about the facts",
+"Recording a statement in the first person",
+"Questioning a witness at his own house"
+],
+"ans": "Improper inducement, threat or promise"
+},
+{
+"q": "Before recording a confession, what must a magistrate ensure?",
+"a": "It is voluntary and statutory safeguards are observed",
+"o": [
+"It is voluntary and statutory safeguards are observed",
+"It is recorded in the presence of the investigating officer",
+"It is made on oath and signed by the accused and police",
+"It is written out first by police and read to the accused"
+],
+"ans": "It is voluntary and statutory safeguards are observed"
+},
+{
+"q": "Which special evidentiary procedure is addressed here?",
+"a": "DNA testing in specified sexual offence cases",
+"nq": "Which special evidentiary procedure does section 164B CrPC provide for?",
+"o": [
+"DNA testing in specified sexual offence cases",
+"Recording of a confession by a judicial magistrate",
+"Identification parade held by a magistrate",
+"Postmortem examination in a suspicious death"
+],
+"ans": "DNA testing in specified sexual offence cases"
+},
+{
+"q": "What must an investigating officer ordinarily record before conducting a search under section 165 CrPC?",
+"a": "Grounds of belief and the thing sought as far as possible",
+"o": [
+"Grounds of belief and the thing sought as far as possible",
+"The suspect's income, assets and previous convictions",
+"The likely sentence if the suspect is later convicted",
+"The names of all the witnesses he intends to examine"
+],
+"ans": "Grounds of belief and the thing sought as far as possible"
+},
+{
+"q": "A subordinate police officer completes an investigation. To whom must the result ordinarily be reported?",
+"a": "Officer in charge of the police station",
+"o": [
+"Officer in charge of the police station",
+"The magistrate who will try the case",
+"The Superintendent of Police directly",
+"The public prosecutor of the district"
+],
+"ans": "Officer in charge of the police station"
+},
+{
+"q": "What is the ordinary next step when evidence is sufficient to justify forwarding the accused?",
+"a": "Forward the case to the competent magistrate, with custody or security as applicable",
+"o": [
+"Forward the case to the competent magistrate, with custody or security as applicable",
+"Release the accused and keep the evidence for a later charge sheet at leisure",
+"Send the accused straight to the Sessions Court for trial and sentence",
+"Refer the case to the public prosecutor for a decision on the guilt"
+],
+"ans": "Forward the case to the competent magistrate, with custody or security as applicable"
+},
+{
+"q": "What is the investigation diary intended to record?",
+"a": "Day-to-day proceedings of the investigation",
+"o": [
+"Day-to-day proceedings of the investigation",
+"Statements signed by the witnesses",
+"The accused's confession and its terms",
+"The final opinion on the accused's guilt"
+],
+"ans": "Day-to-day proceedings of the investigation"
+},
+{
+"q": "What is the primary purpose of a police inquest into a suspicious death?",
+"a": "Ascertain the apparent cause of death",
+"o": [
+"Ascertain the apparent cause of death",
+"Decide who is guilty of the death",
+"Fix compensation for the victim's heirs",
+"Record the confession of the suspect"
+],
+"ans": "Ascertain the apparent cause of death"
+},
+{
+"q": "What must a magistrate taking cognizance on a private complaint ordinarily do, subject to statutory exceptions?",
+"a": "Examine the complainant and witnesses present on oath",
+"o": [
+"Examine the complainant and witnesses present on oath",
+"Send the complaint to the police to register an FIR first",
+"Issue process to the accused without any examination",
+"Examine the accused on oath before issuing any process"
+],
+"ans": "Examine the complainant and witnesses present on oath"
+},
+{
+"q": "A written complaint is filed before a magistrate not competent to take cognizance. What should ordinarily happen?",
+"a": "Return it for presentation to the proper court with an endorsement",
+"o": [
+"Return it for presentation to the proper court with an endorsement",
+"Dismiss it, because a complaint cannot be presented a second time",
+"Keep it and take cognizance, because the error is only technical",
+"Forward it to the police for investigation and a report under 173"
+],
+"ans": "Return it for presentation to the proper court with an endorsement"
+},
+{
+"q": "A magistrate wishes to test a complaint's truth before summoning the accused. What may the magistrate do?",
+"a": "Postpone process and use the prescribed inquiry or investigation",
+"o": [
+"Postpone process and use the prescribed inquiry or investigation",
+"Issue process at once and test the truth of the complaint at trial",
+"Send the complaint to a civil court to decide whether it is true",
+"Examine the accused on oath before deciding whether to proceed"
+],
+"ans": "Postpone process and use the prescribed inquiry or investigation"
+},
+{
+"q": "When issuing summons, what may a magistrate permit for sufficient reason?",
+"a": "Appearance through a pleader without personal attendance",
+"o": [
+"Appearance through a pleader without personal attendance",
+"Trial in the absence of the accused without any pleader",
+"Appearance by a relative of the accused in his place",
+"Postponement of the trial until the accused is free"
+],
+"ans": "Appearance through a pleader without personal attendance"
+},
+{
+"q": "In a case for which the Second Schedule indicates a warrant in the first instance, what discretion does the court have?",
+"a": "It may issue a warrant or, if it thinks fit, a summons",
+"o": [
+"It may issue a warrant or, if it thinks fit, a summons",
+"It must issue a warrant and cannot issue a summons",
+"It must issue a summons first and a warrant later",
+"It may issue only a proclamation for the accused"
+],
+"ans": "It may issue a warrant or, if it thinks fit, a summons"
+},
+{
+"q": "After dispensing with the accused’s personal attendance, may the magistrate later require it?",
+"a": "Yes, at any stage in the exercise of statutory discretion",
+"o": [
+"Yes, at any stage in the exercise of statutory discretion",
+"No, the dispensation binds the court for the whole trial",
+"Yes, but only when the court comes to pronounce judgment",
+"No, unless the complainant applies for it in writing"
+],
+"ans": "Yes, at any stage in the exercise of statutory discretion"
+},
+{
+"q": "What is the general rule concerning criminal appeals?",
+"a": "An appeal lies only where provided by the Code or another law",
+"o": [
+"An appeal lies only where provided by the Code or another law",
+"An appeal lies from every order of a criminal court as of right",
+"An appeal lies only from convictions recorded by Sessions Courts",
+"An appeal lies from interlocutory orders but not from final ones"
+],
+"ans": "An appeal lies only where provided by the Code or another law"
+},
+{
+"q": "An application to restore attached property under the relevant provision is rejected. Which remedy is specifically provided?",
+"a": "Appeal to the competent appellate court",
+"nq": "An application under section 89 CrPC to restore attached property is rejected. Which remedy does section 405 provide?",
+"o": [
+"Appeal to the competent appellate court",
+"Revision to the High Court alone",
+"Review by the same magistrate alone",
+"A fresh application to the police"
+],
+"ans": "Appeal to the competent appellate court"
+},
+{
+"q": "Which order is specifically appealable under section 406 CrPC, subject to the statutory exceptions?",
+"a": "Order requiring security for keeping peace or good behaviour",
+"o": [
+"Order requiring security for keeping peace or good behaviour",
+"Order refusing to register an FIR on a complaint of theft",
+"Order directing the police to record a witness statement",
+"Order taking cognizance of an offence on a police report"
+],
+"ans": "Order requiring security for keeping peace or good behaviour"
+},
+{
+"q": "What ordinarily accompanies a written criminal appeal petition unless the court dispenses with it?",
+"a": "Copy of the judgment or order appealed against",
+"o": [
+"Copy of the judgment or order appealed against",
+"A certified copy of the first information report",
+"A copy of the charge framed against the appellant",
+"An affidavit sworn by the appellant's surety"
+],
+"ans": "Copy of the judgment or order appealed against"
+},
+{
+"q": "What may an appellate court do in a conviction appeal, subject to the statutory limits?",
+"a": "Reverse the finding and acquit, discharge or order retrial as appropriate",
+"o": [
+"Reverse the finding and acquit, discharge or order retrial as appropriate",
+"Enhance the sentence without giving the accused any notice or hearing at all",
+"Only confirm or dismiss the conviction, with no power to order a retrial",
+"Convict for any offence, charged or not, without any statutory limit"
+],
+"ans": "Reverse the finding and acquit, discharge or order retrial as appropriate"
+},
+{
+"q": "A convicted prisoner files an appeal and seeks release while it is pending. What provision-specific relief may the appellate court consider?",
+"a": "Suspension of sentence and release on bail for recorded reasons",
+"o": [
+"Suspension of sentence and release on bail for recorded reasons",
+"An order quashing the FIR and the trial from the beginning",
+"An acquittal that follows automatically on filing the appeal",
+"Remission of the sentence by the appellate court itself"
+],
+"ans": "Suspension of sentence and release on bail for recorded reasons"
+},
+{
+"q": "An appellate court considers additional evidence necessary. What may it do under the prescribed procedure?",
+"a": "Record reasons and take or direct the taking of additional evidence",
+"o": [
+"Record reasons and take or direct the taking of additional evidence",
+"Order a fresh investigation by the police and a new charge sheet",
+"Dismiss the appeal, as no new evidence can be taken on appeal",
+"Treat the new material as proved without recording it as evidence"
+],
+"ans": "Record reasons and take or direct the taking of additional evidence"
+},
+{
+"q": "A male accused of a non-capital offence has remained continuously detained for more than one year with trial unfinished. What can arise if statutory exceptions do not apply?",
+"a": "Statutory entitlement to bail on delay",
+"o": [
+"Statutory entitlement to bail on delay",
+"Automatic acquittal of the accused",
+"A civil decree for compensation",
+"Transfer of the trial to the High Court"
+],
+"ans": "Statutory entitlement to bail on delay"
+},
+{
+"q": "What is a statutory restriction on bail orders under sections 497 and 498?",
+"a": "No bail against a case that is not registered, subject to the statutory formulation",
+"o": [
+"No bail against a case that is not registered, subject to the statutory formulation",
+"Bail may cover any future case that may later be registered against the accused",
+"Bail can be granted only to an accused who first surrenders before the police",
+"Pre-arrest bail cannot be granted by any court under section 498 in any case"
+],
+"ans": "No bail against a case that is not registered, subject to the statutory formulation"
+},
+{
+"q": "What is executed before release on bail where sureties are required?",
+"a": "Bond of accused and sureties",
+"o": [
+"Bond of accused and sureties",
+"Surety's property deed",
+"Affidavit of the complainant",
+"Undertaking of the police"
+],
+"ans": "Bond of accused and sureties"
+},
+{
+"q": "If the security initially taken proves insufficient, what may the court require?",
+"a": "Sufficient fresh bail under statutory procedure",
+"o": [
+"Sufficient fresh bail under statutory procedure",
+"Forfeiture of the first bond and a fresh trial",
+"A personal bond only, with all sureties released",
+"Deposit of the full value of the property in dispute"
+],
+"ans": "Sufficient fresh bail under statutory procedure"
+},
+{
+"q": "A surety wishes to end future responsibility under the bail bond. What may the surety do?",
+"a": "Apply for discharge under the prescribed procedure",
+"o": [
+"Apply for discharge under the prescribed procedure",
+"Withdraw by a letter sent to the accused alone",
+"Stop attending court, which ends the bond",
+"Ask the police to cancel the bail bond"
+],
+"ans": "Apply for discharge under the prescribed procedure"
+},
+{
+"q": "Which factor may defeat an otherwise applicable statutory delay claim?",
+"a": "Delay occasioned by an act or omission of the accused or a person acting on his behalf",
+"o": [
+"Delay occasioned by an act or omission of the accused or a person acting on his behalf",
+"The fact that the trial has not ended within the period fixed by the law itself",
+"The fact that the prosecution has already examined most of its witnesses at trial",
+"The fact that the accused has stayed in custody without any break since arrest"
+],
+"ans": "Delay occasioned by an act or omission of the accused or a person acting on his behalf"
+},
+{
+"q": "In Tariq Bashir v. The State, PLD 1995 SC 34, what is the general approach to bail for offences outside the prohibitory clause?",
+"a": "Grant is ordinarily the rule and refusal the exception",
+"o": [
+"Grant is ordinarily the rule and refusal the exception",
+"Refusal is the rule and grant only an exception",
+"Bail is granted only after the charge is framed",
+"Bail is granted only where the complainant agrees"
+],
+"ans": "Grant is ordinarily the rule and refusal the exception"
+},
+{
+"q": "After conclusion of trial but before judgment, the court has reasonable grounds to believe the accused not guilty. What may follow under the provision?",
+"a": "Release on bond without sureties for appearance to hear judgment",
+"o": [
+"Release on bond without sureties for appearance to hear judgment",
+"Release on bail with two sureties until the appeal is decided",
+"Acquittal at once, without waiting to pronounce the judgment",
+"Transfer of the case to another court to hear judgment afresh"
+],
+"ans": "Release on bond without sureties for appearance to hear judgment"
+},
+{
+"q": "A person seeks a blanket bail order for unspecified future cases that are not registered. What is the statutory approach?",
+"a": "Such an order is not authorized under the provision",
+"o": [
+"Such an order is not authorized under the provision",
+"It may be granted if the accused pays a security deposit",
+"It may be granted for cases likely to be registered soon",
+"It must be granted if the accused fears false cases"
+],
+"ans": "Such an order is not authorized under the provision"
+},
+{
+"q": "What is the principal condition of the accused’s bail bond?",
+"a": "Attendance at the time and place specified and continued attendance as directed",
+"o": [
+"Attendance at the time and place specified and continued attendance as directed",
+"Attendance only on the first date fixed, with later dates left to counsel",
+"Attendance at the police station every day until the charge sheet",
+"Payment of the bond amount into court before release from custody"
+],
+"ans": "Attendance at the time and place specified and continued attendance as directed"
+},
+{
+"q": "Can one of several sureties apply for discharge of the bond so far as it relates to that surety?",
+"a": "Yes, under the prescribed procedure",
+"o": [
+"Yes, under the prescribed procedure",
+"No, all the sureties must apply together",
+"No, only the accused can seek a discharge",
+"Yes, but only after the trial has ended"
+],
+"ans": "Yes, under the prescribed procedure"
+},
+{
+"q": "Fill in the blank: “The meeting will start ____ 9 am.”",
+"a": "at",
+"nq": "Fill in the blank: “The meeting will start exactly ____ 9 am.”",
+"ex": "At is used for an exact time: “exactly at 9 am”. By would mean “no later than 9 am”; on is used for days and dates, in for months and years."
+},
+{
+"q": "Fill in the blank: “The board agreed ____ the proposal.”",
+"a": "to",
+"o": [
+"to",
+"for",
+"at",
+"with"
+],
+"ans": "to",
+"ex": "Agree to a proposal or plan; agree with a person or an opinion. “Agree for” and “agree at” are not standard English."
+},
+{
+"q": "A mother is 33 and her child is 22. What will be their combined age in 14 years?",
+"a": "83",
+"nq": "A mother is 43 and her child is 22. What will be their combined age in 14 years?",
+"o": [
+"93",
+"79",
+"65",
+"107"
+],
+"ans": "93",
+"ex": "Each gets 14 years older: 43 + 22 + 2 × 14 = 93."
+},
+{
+"q": "Which 2026 event is linked to the date “4 January”?",
+"a": "Pakistan–China foreign ministers’ strategic dialogue",
+"nq": "Which of the following took place on 4 January 2026?",
+"ex": "The foreign ministers of Pakistan and China held their strategic dialogue in Beijing on 4 January 2026."
+},
+{
+"q": "Which 2026 event is linked to “Switzerland”?",
+"a": "World Economic Forum annual meeting",
+"nq": "Which of these 2026 events was held in Switzerland?",
+"ex": "The World Economic Forum held its annual meeting at Davos, Switzerland, in January 2026."
+},
+{
+"q": "When did this take place in 2026: Pakistan signs the Board of Peace charter?",
+"a": "22 January",
+"nq": "On which date did Pakistan sign the charter of the Board of Peace?",
+"ex": "Prime Minister Shehbaz Sharif signed the charter of the Board of Peace, set up for Gaza, at Davos on 22 January 2026."
+},
+{
+"q": "Which 2026 event is linked to “Gaza”?",
+"a": "Pakistan signs the Board of Peace charter",
+"nq": "Which 2026 event concerned Gaza?",
+"ex": "Pakistan signed the charter of the Board of Peace, set up for Gaza, at Davos on 22 January 2026."
+},
+{
+"q": "When did this take place in 2026: 75th anniversary of Pakistan–China diplomatic relations?",
+"a": "21 May",
+"nq": "On which date in 2026 did Pakistan and China mark 75 years of diplomatic relations?",
+"ex": "Pakistan and China established diplomatic relations on 21 May 1951, so the 75th anniversary fell on 21 May 2026."
+},
+{
+"q": "When did this take place in 2026: PM Shehbaz Sharif’s official visit to China?",
+"a": "23–26 May",
+"nq": "When did Prime Minister Shehbaz Sharif pay an official visit to China in 2026?",
+"ex": "Prime Minister Shehbaz Sharif paid an official visit to China from 23 to 26 May 2026."
+},
+{
+"q": "Which 2026 event is linked to “81st session”?",
+"a": "UN General Assembly session",
+"nq": "Which of the following held its 81st session in 2026?",
+"ex": "The 81st session of the UN General Assembly opened in New York in September 2026."
+},
+{
+"q": "When did this take place in 2026: US–Israeli strikes on Iran (start of the Iran war)?",
+"a": "28 February",
+"nq": "On which date did the US–Israeli strikes on Iran begin the Iran war?",
+"ex": "The United States and Israel struck Iran on 28 February 2026, which began the Iran war."
+},
+{
+"q": "When did this take place in 2026: Makkah Joint Defence Agreement signed?",
+"a": "7 August",
+"nq": "On which date was the Makkah Joint Defence Agreement signed?",
+"ex": "Pakistan, Saudi Arabia and Türkiye signed the Makkah Joint Defence Agreement in Saudi Arabia on 7 August 2026."
+},
+{
+"q": "Which 2026 event is linked to “Pakistan, Saudi Arabia and Türkiye”?",
+"a": "Makkah Joint Defence Agreement signed",
+"nq": "Which 2026 event brought together Pakistan, Saudi Arabia and Türkiye?",
+"ex": "Pakistan, Saudi Arabia and Türkiye signed the Makkah Joint Defence Agreement in Saudi Arabia on 7 August 2026."
+},
+{
+"q": "Which 2026 event is linked to the date “5 October”?",
+"a": "Makkah defence pact put into practice",
+"nq": "Which of the following took place on 5 October 2026?",
+"ex": "The Makkah defence pact, a trilateral defence arrangement, came into operation in Saudi Arabia on 5 October 2026."
+},
+{
+"q": "Which 2026 event is linked to the date “29 November”?",
+"a": "Pakistani troops sent to Saudi Arabia",
+"nq": "Which of the following took place on 29 November 2026?",
+"ex": "Pakistani troops were deployed to Saudi Arabia on 29 November 2026."
+},
+{
+"q": "When did this take place in 2026: Türkiye completes ratification of the Makkah pact?",
+"a": "27 November",
+"nq": "On which date did Türkiye complete its ratification of the Makkah pact?",
+"ex": "Türkiye completed its ratification of the Makkah agreement on 27 November 2026."
+},
+{
+"q": "Which 2026 event is linked to “TTP”?",
+"a": "Pakistan–Afghanistan open conflict",
+"nq": "Which 2026 event is most closely linked with the TTP?",
+"ex": "Open conflict broke out on the Pakistan–Afghanistan border in February–March 2026 over attacks by the TTP (Tehrik-i-Taliban Pakistan)."
+},
+{
+"q": "When did this take place in 2026: Pakistan–US counterterrorism dialogue?",
+"a": "4 August",
+"nq": "On which date was the fourth round of the Pakistan–US counterterrorism dialogue held?",
+"ex": "The fourth round of the Pakistan–US counterterrorism dialogue was held in Washington on 4 August 2026."
+},
+{
+"q": "Which 2026 event is linked to “Fourth round”?",
+"a": "Pakistan–US counterterrorism dialogue",
+"nq": "Which Pakistan–US meeting held its fourth round in Washington in August 2026?",
+"ex": "The fourth round of the Pakistan–US counterterrorism dialogue was held in Washington on 4 August 2026."
+},
+{
+"q": "When did this take place in 2026: Pakistan–India naval collision?",
+"a": "15 September",
+"nq": "On which date did ships of the Pakistan and Indian navies collide?",
+"ex": "Ships of the Pakistan and Indian navies collided in the Arabian Sea on 15 September 2026."
+},
+{
+"q": "Which 2026 event is linked to the date “7 June”?",
+"a": "Gilgit-Baltistan Assembly elections",
+"nq": "Which of the following took place on 7 June 2026?",
+"ex": "Elections to the Gilgit-Baltistan Legislative Assembly were held on 7 June 2026."
+},
+{
+"q": "When did this take place in 2026: Gilgit-Baltistan chief minister election?",
+"a": "22 June",
+"nq": "On which date was the chief minister of Gilgit-Baltistan elected in 2026?",
+"ex": "The Gilgit-Baltistan Assembly elected Amjad Hussain as chief minister on 22 June 2026."
+},
+{
+"q": "Which 2026 event is linked to “Amjad Hussain”?",
+"a": "Gilgit-Baltistan chief minister election",
+"nq": "Amjad Hussain is associated with which 2026 event?",
+"ex": "The Gilgit-Baltistan Assembly elected Amjad Hussain as chief minister on 22 June 2026."
+},
+{
+"q": "Which 2026 event is linked to the date “28 August”?",
+"a": "AJK prime minister election",
+"nq": "Which of the following took place on 28 August 2026?",
+"ex": "The AJK Legislative Assembly elected Syed Iftikhar Ali Gillani prime minister of Azad Jammu and Kashmir on 28 August 2026."
+},
+{
+"q": "Which 2026 event is linked to “Syed Iftikhar Ali Gillani”?",
+"a": "AJK prime minister election",
+"nq": "Syed Iftikhar Ali Gillani is associated with which 2026 event?",
+"ex": "The AJK Legislative Assembly elected Syed Iftikhar Ali Gillani prime minister of Azad Jammu and Kashmir on 28 August 2026."
+},
+{
+"q": "When did this take place in 2026: AJK presidential election?",
+"a": "24 September",
+"nq": "On which date was the President of Azad Jammu and Kashmir elected in 2026?",
+"ex": "Muhammad Najeeb Naqi was elected President of Azad Jammu and Kashmir on 24 September 2026."
+},
+{
+"q": "When did this take place in 2026: Emergency and governor’s rule in Khyber Pakhtunkhwa?",
+"a": "11 October",
+"nq": "On which date were an emergency and governor’s rule imposed in Khyber Pakhtunkhwa?",
+"ex": "An emergency was proclaimed and governor’s rule imposed in Khyber Pakhtunkhwa on 11 October 2026, under Articles 232 and 234 of the Constitution."
+},
+{
+"q": "Which 2026 event is linked to “Articles 232 and 234”?",
+"a": "Emergency and governor’s rule in Khyber Pakhtunkhwa",
+"nq": "Articles 232 and 234 of the Constitution were invoked in which 2026 event?",
+"ex": "An emergency was proclaimed and governor’s rule imposed in Khyber Pakhtunkhwa on 11 October 2026, under Articles 232 and 234 of the Constitution."
+},
+{
+"q": "Which 2026 event is linked to the date “20 February”?",
+"a": "US Supreme Court ruling on tariffs",
+"nq": "Which of the following took place on 20 February 2026?",
+"ex": "The US Supreme Court gave its ruling on tariffs on 20 February 2026."
+},
+{
+"q": "When did this take place in 2026: Federal budget 2026–27 presented?",
+"a": "12 June",
+"nq": "On which date was Pakistan’s federal budget for FY 2026–27 presented?",
+"ex": "Finance Minister Muhammad Aurangzeb presented the federal budget for FY 2026–27 in the National Assembly on 12 June 2026."
+},
+{
+"q": "Which 2026 event is linked to “Muhammad Aurangzeb”?",
+"a": "Federal budget 2026–27 presented",
+"nq": "Finance Minister Muhammad Aurangzeb presented which of the following in 2026?",
+"ex": "Finance Minister Muhammad Aurangzeb presented the federal budget for FY 2026–27 in the National Assembly on 12 June 2026."
+},
+{
+"q": "Which 2026 event is linked to “USD 3 billion”?",
+"a": "Pakistan’s Eurobond issue",
+"nq": "Pakistan raised USD 3 billion in September 2026 through which of the following?",
+"ex": "Pakistan raised USD 3 billion through a Eurobond issue in September 2026."
+},
+{
+"q": "Which 2026 event is linked to “London Stock Exchange”?",
+"a": "Eurobond listing ceremony",
+"nq": "Which 2026 event took place at the London Stock Exchange?",
+"ex": "Pakistan’s new Eurobonds were listed at a ceremony at the London Stock Exchange in September 2026."
+},
+{
+"q": "When did this take place in 2026: IMF staff-level agreement?",
+"a": "7 October",
+"nq": "On which date did Pakistan reach a staff-level agreement with the IMF in 2026?",
+"ex": "Pakistan and the IMF reached a staff-level agreement on 7 October 2026, covering the Extended Fund Facility (EFF) and the Resilience and Sustainability Facility (RSF)."
+},
+{
+"q": "Which 2026 event is linked to “EFF and RSF”?",
+"a": "IMF staff-level agreement",
+"nq": "Which 2026 event covered both the EFF and the RSF?",
+"ex": "Pakistan and the IMF reached a staff-level agreement on 7 October 2026, covering the Extended Fund Facility (EFF) and the Resilience and Sustainability Facility (RSF)."
+},
+{
+"q": "When did this take place in 2026: State Bank annual report on the economy?",
+"a": "16 November",
+"nq": "On which date did the State Bank of Pakistan release its annual report on the economy for FY 2025–26?",
+"ex": "The State Bank of Pakistan released its annual report on the state of the economy for FY 2025–26 on 16 November 2026."
+},
+{
+"q": "Which 2026 event is linked to “FY 2025–26”?",
+"a": "State Bank annual report on the economy",
+"nq": "Which 2026 publication reviewed Pakistan’s economy in FY 2025–26?",
+"ex": "The State Bank of Pakistan released its annual report on the state of the economy for FY 2025–26 on 16 November 2026."
+},
+{
+"q": "When did this take place in 2026: First Pakistani astronaut in orbit?",
+"a": "25 November",
+"nq": "On which date did the first Pakistani astronaut reach orbit?",
+"ex": "Muhammad Zeeshan Ali became the first Pakistani in orbit on 25 November 2026, aboard China’s Shenzhou-24."
+},
+{
+"q": "Which 2026 event is linked to “Muhammad Zeeshan Ali”?",
+"a": "First Pakistani astronaut in orbit",
+"nq": "Muhammad Zeeshan Ali is associated with which 2026 event?",
+"ex": "Muhammad Zeeshan Ali became the first Pakistani in orbit on 25 November 2026, aboard China’s Shenzhou-24."
+},
+{
+"q": "When did this take place in 2026: Shenzhou-24 launch?",
+"a": "25 November",
+"nq": "On which date did China launch Shenzhou-24?",
+"ex": "China launched Shenzhou-24 on 25 November 2026; it carried Pakistan’s first astronaut, Muhammad Zeeshan Ali."
+},
+{
+"q": "Which 2026 event is linked to “Muhammad Zeeshan Ali”?",
+"a": "Pakistani astronaut aboard Tiangong",
+"nq": "In November 2026, which of the following involved Muhammad Zeeshan Ali?",
+"ex": "Muhammad Zeeshan Ali stayed aboard China’s Tiangong space station in November 2026, the first foreign astronaut to do so."
+},
+{
+"q": "When did this take place in 2026: Pakistani astronaut returns to Earth?",
+"a": "30 November",
+"nq": "On which date did the Pakistani astronaut return to Earth?",
+"ex": "Muhammad Zeeshan Ali returned to Earth aboard Shenzhou-23 on 30 November 2026, landing at the Dongfeng site."
+},
+{
+"q": "When did this take place in 2026: Pakistan qualifies for the Hockey World Cup?",
+"a": "6 March",
+"nq": "On which date did Pakistan qualify for the Hockey World Cup in 2026?",
+"ex": "The Pakistan hockey team qualified for the Hockey World Cup on 6 March 2026."
+},
+{
+"q": "Which 2026 event is linked to the date “3 May”?",
+"a": "PSL 11 final",
+"nq": "Which of the following took place on 3 May 2026?",
+"ex": "Peshawar Zalmi won the final of the eleventh Pakistan Super League (PSL 11) on 3 May 2026."
+},
+{
+"q": "Which 2026 event is linked to “Peshawar Zalmi”?",
+"a": "PSL 11 final",
+"nq": "Peshawar Zalmi is associated with which 2026 event?",
+"ex": "Peshawar Zalmi won the final of the eleventh Pakistan Super League (PSL 11) on 3 May 2026."
+},
+{
+"q": "When did this take place in 2026: Commonwealth Games boxing medal?",
+"a": "28 July",
+"nq": "On which date did Pakistan win a boxing medal at the 2026 Commonwealth Games?",
+"ex": "Fatima Zahra won Pakistan’s first medal of the 2026 Commonwealth Games, in women’s 60 kg boxing, on 28 July 2026."
+},
+{
+"q": "Which 2026 event is linked to “Fatima Zahra”?",
+"a": "Commonwealth Games boxing medal",
+"nq": "Fatima Zahra is associated with which 2026 event?",
+"ex": "Fatima Zahra won Pakistan’s first medal of the 2026 Commonwealth Games, in women’s 60 kg boxing, on 28 July 2026."
+},
+{
+"q": "Which 2026 event is linked to “Eleventh place”?",
+"a": "Pakistan’s Hockey World Cup finish",
+"nq": "Pakistan finished eleventh in which 2026 event?",
+"ex": "Pakistan finished eleventh at the Hockey World Cup in August 2026."
+},
+{
+"q": "When did this take place in 2026: Asian Games men’s cricket medal?",
+"a": "3 October",
+"nq": "On which date did Pakistan’s men’s cricket team win a medal at the 2026 Asian Games?",
+"ex": "Pakistan’s men’s cricket team won silver at the Asian Games in Aichi-Nagoya on 3 October 2026."
+},
+{
+"q": "Which 2026 event is linked to “Silver”?",
+"a": "Asian Games men’s cricket medal",
+"nq": "Pakistan’s men won a silver medal in which 2026 event?",
+"ex": "Pakistan’s men’s cricket team won silver at the Asian Games in Aichi-Nagoya on 3 October 2026."
+},
+{
+"q": "When did this take place in 2026: Asian Games hockey and volleyball medals?",
+"a": "3 October",
+"nq": "On which date did Pakistan win Asian Games medals in hockey and volleyball?",
+"ex": "Pakistan won bronze medals in hockey and volleyball at the Asian Games in Aichi-Nagoya on 3 October 2026."
+},
+{
+"q": "Which 2026 event is linked to “Bronze”?",
+"a": "Asian Games hockey and volleyball medals",
+"nq": "Pakistan won bronze medals in hockey and volleyball at which 2026 event?",
+"ex": "Pakistan won bronze medals in hockey and volleyball at the Asian Games in Aichi-Nagoya on 3 October 2026."
+}
+],
+"relabel_topics": "Pakistan Current Affairs 2026: ",
+"relabel": {
+"Federal budget 2026–27 presented": "Presentation of the federal budget 2026–27",
+"Federal budget 2026–27 passed": "Passage of the federal budget 2026–27",
+"Türkiye completes ratification of the Makkah pact": "Türkiye’s ratification of the Makkah pact",
+"Pakistan signs the Board of Peace charter": "Pakistan’s signing of the Board of Peace charter",
+"Makkah Joint Defence Agreement signed": "Signing of the Makkah Joint Defence Agreement",
+"Pakistani troops sent to Saudi Arabia": "Deployment of Pakistani troops to Saudi Arabia",
+"Pakistani astronaut returns to Earth": "Return of the Pakistani astronaut to Earth",
+"Pakistan qualifies for the Hockey World Cup": "Pakistan’s qualification for the Hockey World Cup",
+"Makkah defence pact put into practice": "Makkah defence pact’s entry into operation",
+"Pakistani astronaut aboard Tiangong": "Pakistani astronaut’s stay aboard Tiangong"
+}
+}
