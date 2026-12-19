@@ -27,7 +27,11 @@ def topic_of(h1):
 P.TOPICS = [(n, n, '') for n in TOPICS]
 P.topic_of = topic_of
 P.GUIDE = ('About These MCQs',)
-# Checked 19 Dec 2026: see the comment written after the review.
+# Checked 19 Dec 2026: every key of sections I-IV against the standard texts (Socrates 399 BC, Academy c. 387 BC, Novum Organum
+# idols and the bee, Mill's methods and Neptune as residues, Mill on the syllogism as petitio principii, Bergson's open society,
+# Peirce's fallibilism, Logik der Forschung 1934, the 1919 eclipse, Lakatos, Spinoza's lens grinding, Leibniz's monads and veined
+# marble, Locke's Essay 1690 and mixed modes, Berkeley at Cloyne and New Theory of Vision 1709, Hume's missing shade of blue, fork,
+# theatre and miracles, Kant's dogmatic slumber, Reid). No errors. Past-paper questions keep FPSC's own options, so no None of these fix.
 QFIX = {}
 EX_ADD = {}
 DROP = set()
