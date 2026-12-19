@@ -674,11 +674,16 @@ if (sm) {
       if (cap.d === day && cap.n >= 5) { msg.innerHTML = '<p class="notice">You have sent five questions today. Please send more tomorrow.</p>'; return; }
       btn.disabled = true; btn.textContent = 'Sending…';
       try {
-        const s = F(), b = s.writeBatch(fb.db), now = s.serverTimestamp();
-        b.set(s.doc(fb.db, 'askers', Store.user.uid), {last: now});
-        b.set(s.doc(s.collection(fb.db, 'questions')), {uid: Store.user.uid, name: form.name.value.trim().slice(0, 40) || 'A student', q: q.slice(0, 1500), cat: form.cat.value,
-          page: from ? pageKey(from) : '/ask', ptitle, ctx, at: now, status: 'pending'});
-        await b.commit();
+        const s = F(), now = s.serverTimestamp(), want = !!(form.notify && form.notify.checked && Store.user.email);
+        const send = async mail => {
+          const b = s.writeBatch(fb.db);
+          b.set(s.doc(fb.db, 'askers', Store.user.uid), {last: now});
+          b.set(s.doc(s.collection(fb.db, 'questions')), {uid: Store.user.uid, name: form.name.value.trim().slice(0, 40) || 'A student', q: q.slice(0, 1500), cat: form.cat.value,
+            page: from ? pageKey(from) : '/ask', ptitle, ctx, at: now, status: 'pending', ...(mail ? {notify: true, email: Store.user.email} : {})});
+          await b.commit();
+        };
+        /* If Firebase still has the older rules (without the email fields), send the question without them. */
+        try { await send(want); } catch (e) { if (want && /permission/i.test(e.code || e.message || '')) await send(false); else throw e; }
         LS.set('jj_ask_day', {d: day, n: (cap.d === day ? cap.n : 0) + 1});
         qbox.value = ''; upd();
         msg.innerHTML = '<p class="okbox">Thank you. Your question has reached the Justujuu team. It will appear on the site after it is checked, and the answer will be shown under it. You can follow it below in <b>My questions</b>.</p>';
@@ -764,6 +769,18 @@ if (sm) {
         <h2 id="d-ans">Answered</h2>${A.map(x => edit(x, 'pub')).join('') || '<p class="note">None yet.</p>'}
         <h2 id="d-dec">Declined (last 30)</h2>${D.map(x => edit(x, 'dec')).join('') || '<p class="note">None.</p>'}`;
     }
+    /* Tell the student by email that the answer is ready (Netlify function /api/answer-email; it sends only if the
+       student asked for it, once per question, and only when the owner has switched email on in Netlify). */
+    async function mailStudent(id) {
+      try {
+        const tok = await fb.au.currentUser.getIdToken();
+        const r = await fetch('/api/answer-email', {method: 'POST', headers: {'content-type': 'application/json', authorization: 'Bearer ' + tok}, body: JSON.stringify({id})});
+        const j = await r.json().catch(() => ({}));
+        if (j.sent) return ' Email sent to the student.';
+        return {'not-asked': ' (The student did not ask for an email.)', already: ' (The student was already emailed about this question.)',
+          off: ' (Answer emails are not switched on yet in Netlify.)'}[j.reason] || (r.ok ? '' : ' (The email could not be sent just now.)');
+      } catch (e) { return ' (The email could not be sent just now.)'; }
+    }
     dm.addEventListener('click', async ev => {
       const b = ev.target.closest('button[data-do]'); if (!b) return;
       ev.preventDefault();
@@ -786,8 +803,10 @@ if (sm) {
           const bt = s.writeBatch(fb.db); bt.delete(qa); bt.update(qd, {status: 'pending'}); await bt.commit();
         } else if (act === 'decline') await s.updateDoc(qd, {status: 'declined'});
         else if (act === 'restore') await s.updateDoc(qd, {status: 'pending'});
-        msg.textContent = 'Done.';
-        setTimeout(load, 500);
+        let note = '';
+        if (a && (act === 'publish' || act === 'save')) note = await mailStudent(id);
+        msg.textContent = 'Done.' + note;
+        setTimeout(load, note ? 2500 : 500);
       } catch (e) { b.disabled = false; msg.textContent = 'Could not save: ' + (e.code || e.message); }
     });
     load();

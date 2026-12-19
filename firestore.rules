@@ -42,7 +42,9 @@ service cloud.firestore {
     // questions/{id}: what students send. Private: the student who asked and the team can read it.
     match /questions/{id} {
       allow create: if request.auth != null
-        && request.resource.data.keys().hasOnly(['uid', 'name', 'q', 'cat', 'page', 'ptitle', 'ctx', 'at', 'status'])
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'q', 'cat', 'page', 'ptitle', 'ctx', 'at', 'status', 'notify', 'email'])
+        && (!('notify' in request.resource.data) || request.resource.data.notify is bool)
+        && (!('email' in request.resource.data) || request.resource.data.email == request.auth.token.email)
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.status == 'pending'
         && request.resource.data.at == request.time

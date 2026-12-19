@@ -795,3 +795,6 @@ body.standalone .fbfloat{bottom:12px}
 .askhero .t .ur{font-family:var(--urdu, 'Noto Nastaliq Urdu', serif);font-size:15px;line-height:1.9}
 .askhero .b{display:flex;gap:8px;flex-wrap:wrap}
 .askhero .b .btn.ghost{color:#141a3e;border-color:#141a3e}
+.askform .chkline{display:flex;gap:8px;align-items:flex-start;font-weight:600;margin:4px 0 12px;line-height:1.4}
+.askform .chkline input{width:20px;height:20px;flex:none;margin-top:2px}
+.askform .chkline small{font-weight:400;color:var(--muted,#556)}

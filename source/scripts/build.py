@@ -2984,6 +2984,7 @@ write('ask.html', page('ask.html', 'Ask Justujuu: Questions and Answers on CSS, 
 <label>Your question<textarea name="q" rows="5" maxlength="1500" dir="auto" required placeholder="For example: How should I prepare Pakistan Affairs for CSS in two months? / Which books are best for PMS Paper II?"></textarea><small id="qcount" class="note"></small></label>
 <label>Group<select name="cat">{''.join(f'<option value="{k}">{v}</option>' for k, v in _QA_CATS)}</select></label>
 <label>Name to show (first name is enough)<input name="name" maxlength="40" autocomplete="given-name"></label>
+<label class="chkline"><input type="checkbox" name="notify" checked> Email me when my question is answered <small>(to the address you signed in with; one email per question, nothing else)</small></label>
 <p class="note" style="margin:0 0 12px">Questions and answers are public. Please do not write phone numbers, emails or links. Questions about other people, adverts or off-topic posts are not published. You can ask five questions a day.</p>
 <button class="btn red" type="submit">Send my question</button>
 </form>
@@ -4815,6 +4816,7 @@ write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Jus
 <h2>How we use it</h2><p>Only to run your account and show your results and progress. We do not sell your personal information.</p>
 <h2>Where it is stored</h2><p>Accounts and results are stored with Google Firebase, which keeps the data secure. Only you can read your results.</p>
 <h2>Visitor statistics</h2><p>We use Google Analytics to count visits and see which pages are most useful (for example, which pages are opened, from which country or city, and on what kind of device). Google Analytics uses cookies; it does not tell us who you are. You can block it with your browser\'s privacy settings or Google\'s opt-out add-on.</p>
+<h2>Ask Justujuu</h2><p>When you ask a question, it is kept private until the Justujuu team checks it; your question, the first name you give and our answer are then shown on the site. If you tick “Email me when my question is answered”, the address you signed in with is kept with the question (never shown on the site) and used once, to tell you that the answer is ready. The email is sent through Brevo, an email service. We send nothing else to that address.</p>
 <h2>Essay examiner</h2><p>When the Essay examiner is switched on and you ask for feedback, the text you submit (your essay, outline, precis or answer) is sent through our server to an artificial-intelligence service run by Anthropic, which writes the feedback. Our server passes the text on and does not keep a copy. Anthropic processes it under its own privacy terms and may keep it for a limited period for safety checks. The marks and feedback are then saved with your progress, in your browser or in your account. Do not put your name, roll number, phone number or other personal details in an essay.</p>
 <h2>Saved in your browser</h2><p>Saved questions, your mistakes list, the daily challenge streak and, until you make an account, your results are kept only in your own browser. Clearing your browser data removes them.</p>
 <h2>Cookies and advertising</h2><p>The site uses your browser's storage to keep you logged in. If we show advertisements in the future, ad providers such as Google may use cookies to show relevant ads, and this policy will be updated.</p>
@@ -5267,7 +5269,9 @@ service cloud.firestore {
     // questions/{id}: what students send. Private: the student who asked and the team can read it.
     match /questions/{id} {
       allow create: if request.auth != null
-        && request.resource.data.keys().hasOnly(['uid', 'name', 'q', 'cat', 'page', 'ptitle', 'ctx', 'at', 'status'])
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'q', 'cat', 'page', 'ptitle', 'ctx', 'at', 'status', 'notify', 'email'])
+        && (!('notify' in request.resource.data) || request.resource.data.notify is bool)
+        && (!('email' in request.resource.data) || request.resource.data.email == request.auth.token.email)
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.status == 'pending'
         && request.resource.data.at == request.time
