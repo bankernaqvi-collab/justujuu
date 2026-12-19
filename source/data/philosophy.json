@@ -1,0 +1,1864 @@
+{
+"subject": "Philosophy for CSS",
+"guide": null,
+"topics": [
+{
+"num": "I",
+"name": "Introduction; Socratic and Inductive Methods",
+"notes": "<h2 id=\"definition-nature-and-scope-socrates-bacon-and-mill\">Definition, Nature and Scope; Socrates; Bacon and Mill</h2><h3>Introduction</h3><p>Philosophy is the oldest of the intellectual disciplines and the parent of most of the others. The CSS paper opens with its definition, nature and scope, and then turns to the methods by which philosophers reason. This first section covers the definition and branches of philosophy, its relation to science and religion, a brief map of Greek philosophy, and the first two methods of the syllabus: the <strong>Socratic method</strong> of question and answer, and the <strong>inductive method</strong> of Francis Bacon and John Stuart Mill.</p><p>CSS questions: the definition and branches of philosophy (2018); philosophy and science (2019); philosophy and religion (2020; 2021); the Socratic method (2016); Mill's methods of experimental inquiry (2021); inductive fallacies (2022); MCQs on Greek philosophy (2025, 2026) and reductionism (2024).</p><p>The classical texts used here are in the public domain: Plato in the translation of Benjamin Jowett, Bacon in the translation of James Spedding and others (1858), Mill's System of Logic (third edition, 1851) and Russell's Problems of Philosophy (1912). Extracts are checked against these texts.</p><h3>Central Points</h3><ul>\n<li><strong>Philosophy:</strong> definition, nature, branches; relation to science (2019) and religion (2020; 2021); value (Russell, extract).</li>\n<li><strong>Greek philosophy:</strong> the Presocratics (Pythagoras, 2025 MCQ), Socrates, Plato, Aristotle, Hellenistic schools (Stoicism, 2025 MCQ); speculative character (2026 MCQ).</li>\n<li><strong>Socratic method (2016):</strong> irony, elenchus, definition, maieutics, induction; extracts from the Apology.</li>\n<li><strong>Inductive method:</strong> Bacon (idols, tables, extract); Mill (five methods, extracts; 2021); inductive fallacies (2022); reductionism (2024 MCQ).</li>\n</ul><h2 id=\"1-philosophy-definition-nature-and-scope\">1. Philosophy: Definition, Nature and Scope</h2><h3>Definition</h3><p>The word <strong>philosophy</strong> comes from the Greek philos (love) and sophia (wisdom): the love of wisdom. Tradition credits <strong>Pythagoras</strong> as the first to call himself a philosopher, a lover of wisdom rather than a wise man. Plato and Aristotle both held that philosophy begins in <strong>wonder</strong>: the sense of puzzlement before the world that leads us to ask why the world is as it is.</p><p>Philosophers have defined their subject in different ways:</p><p>1. <strong>Plato:</strong> the knowledge of the eternal and changeless Forms behind the world of change.</p><p>2. <strong>Aristotle:</strong> the science of first principles and causes; “first philosophy” (metaphysics) studies being as being.</p><p>3. <strong>Kant:</strong> the critique of reason, the inquiry into the limits and conditions of human knowledge.</p><p>4. <strong>Analytic philosophy (Russell, Wittgenstein):</strong> the logical clarification of thought and language.</p><p>5. <strong>A practical definition:</strong> philosophy is the rational, critical and systematic inquiry into the most fundamental questions about reality, knowledge, value, reason and purpose.</p><h3>Nature of Philosophy</h3><p>1. <strong>Rational:</strong> it relies on argument and evidence, not on authority or revelation alone.</p><p>2. <strong>Critical:</strong> it examines assumptions, concepts and beliefs that other disciplines take for granted.</p><p>3. <strong>Reflective:</strong> it is thought about thought, a second-order inquiry.</p><p>4. <strong>Comprehensive:</strong> it seeks a unified view of the whole of experience.</p><p>5. <strong>Speculative:</strong> it asks questions that may have no final answer (Greek philosophy was predominantly speculative; 2026 MCQ).</p><p>6. <strong>Normative:</strong> it asks how we ought to think and act, not only how we do.</p><p>7. <strong>Conceptual:</strong> it clarifies the sense of key ideas (justice, truth, cause, mind, freedom).</p><h3>Scope: The Branches of Philosophy (2018)</h3><table>\n\n<thead>\n<tr>\n<th><strong>Branch</strong></th>\n<th><strong>Central questions</strong></th>\n</tr>\n<tr>\n<th>Metaphysics (with ontology)</th>\n<th>What is ultimately real? What is being, substance, cause, time, space? Is there a God? Mind and body; freedom and determinism</th>\n</tr>\n<tr>\n<th>Epistemology</th>\n<th>What is knowledge? What are its sources (reason, experience, intuition) and limits? How can beliefs be justified? Truth and scepticism</th>\n</tr>\n<tr>\n<th>Logic</th>\n<th>What makes an argument valid or sound? Deduction and induction; fallacies</th>\n</tr>\n<tr>\n<th>Ethics</th>\n<th>What is good and right? How should we live? Duty, virtue, consequences, moral relativism</th>\n</tr>\n<tr>\n<th>Aesthetics</th>\n<th>What is beauty? What is art? The nature of aesthetic judgment</th>\n</tr>\n<tr>\n<th>Political and social philosophy</th>\n<th>What is justice? What makes a state legitimate? Rights, liberty, equality, the social contract</th>\n</tr>\n<tr>\n<th>Philosophy of religion</th>\n<th>Arguments for and against the existence of God; faith and reason; the problem of evil</th>\n</tr>\n<tr>\n<th>Philosophy of science</th>\n<th>What is scientific method? Explanation, laws, induction, falsification, paradigms</th>\n</tr>\n<tr>\n<th>Philosophy of mind and language</th>\n<th>Consciousness, the self, mind and body; sense, reference and truth in language</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Philosophy and Science (2019)</h3><p><strong>Historical unity:</strong> until the seventeenth century natural science was part of philosophy, called natural philosophy; Newton titled his great work Mathematical Principles of Natural Philosophy (1687). Physics, astronomy, psychology and economics separated from philosophy as they developed their own methods.</p><p><strong>Differences:</strong></p><p>1. <strong>Method:</strong> science relies on observation, experiment and measurement; philosophy relies on conceptual analysis and argument.</p><p>2. <strong>Questions:</strong> science asks how phenomena occur; philosophy asks what knowledge, cause, law and explanation are, and what follows for value and purpose.</p><p>3. <strong>Answers:</strong> science reaches agreed and cumulative results; philosophy keeps open questions that cannot be settled by experiment.</p><p>4. <strong>Scope:</strong> science studies parts of reality; philosophy seeks a view of the whole.</p><p><strong>Relations:</strong> philosophy supplies science with its foundations (logic, method, concepts of cause and evidence) and examines its ethical uses; science supplies philosophy with facts and challenges (evolution, relativity, neuroscience). Russell wrote that as soon as definite knowledge on a subject becomes possible, the subject ceases to be called philosophy and becomes a separate science.</p><h3>Philosophy and Religion (2020; 2021)</h3><p><strong>Similarities:</strong> both ask ultimate questions (the origin and purpose of the world, the nature of the soul, the good life, death and immortality); both offer a world view and guide conduct.</p><p><strong>Differences:</strong></p><p>1. <strong>Source:</strong> religion rests on revelation, faith and tradition; philosophy rests on reason and argument.</p><p>2. <strong>Attitude:</strong> religion calls for commitment and worship; philosophy calls for critical inquiry and doubt.</p><p>3. <strong>Community:</strong> religion is lived in rituals and institutions; philosophy is an intellectual discipline.</p><p><strong>Models of the relation:</strong></p><p>1. <strong>Harmony:</strong> reason and revelation agree because truth cannot contradict truth (Al-Kindi, Al-Farabi, Ibn Rushd; Thomas Aquinas).</p><p>2. <strong>Subordination:</strong> reason serves faith (philosophy as the handmaid of theology in medieval Christian thought).</p><p>3. <strong>Limits of reason:</strong> reason cannot reach the highest truths, which need revelation and mystical experience (Al-Ghazali; Kant made room for faith through limits on knowledge).</p><p>4. <strong>Conflict:</strong> philosophy criticizes religion as illusion (Hume, Marx, Nietzsche).</p><p>5. <strong>Iqbal:</strong> religion, philosophy and science are complementary paths; Iqbal sought to reconstruct religious thought in Islam in the light of modern philosophy and science.</p><h3>The Value of Philosophy</h3><p>Russell argued that philosophy is valuable not because it supplies certain answers but because it frees the mind from prejudice and enlarges our view:</p><blockquote>\n<p><em>Thus, to sum up our discussion of the value of philosophy; Philosophy is to be studied, not for the sake of any definite answers to its questions, since no definite answers can, as a rule, be known to be true, but rather for the sake of the questions themselves; because these questions enlarge our conception of what is possible, enrich our intellectual imagination and diminish the dogmatic assurance which closes the mind against speculation; but above all because, through the greatness of the universe which philosophy contemplates, the mind also is rendered great, and becomes capable of that union with the universe which constitutes its highest good.</em><sup><a href=\"#fn1\" id=\"fr1\">1</a></sup></p>\n</blockquote><h3>A Map of Greek Philosophy</h3><table>\n\n<thead>\n<tr>\n<th><strong>Thinker or school</strong></th>\n<th><strong>Main idea</strong></th>\n</tr>\n<tr>\n<th>Thales (about 624–546 BC)</th>\n<th>The first philosopher: water is the basic stuff of all that exists</th>\n</tr>\n<tr>\n<th>Anaximenes</th>\n<th>Air is the basic stuff; it condenses and rarefies into all bodies</th>\n</tr>\n<tr>\n<th>Pythagoras (about 570–495 BC)</th>\n<th>The universe is composed of numbers and harmonies (2025 MCQ: the key was None of these, since Pythagoras was not listed)</th>\n</tr>\n<tr>\n<th>Heraclitus</th>\n<th>All is flux; reality is constant change governed by logos</th>\n</tr>\n<tr>\n<th>Parmenides</th>\n<th>Being is one, eternal and changeless; change is illusion</th>\n</tr>\n<tr>\n<th>Democritus</th>\n<th>The world consists of atoms that move in the void</th>\n</tr>\n<tr>\n<th>Socrates (469–399 BC)</th>\n<th>Ethical inquiry through question and answer; virtue is knowledge</th>\n</tr>\n<tr>\n<th>Plato (427–347 BC)</th>\n<th>The theory of Forms; the Republic and the philosopher-king</th>\n</tr>\n<tr>\n<th>Aristotle (384–322 BC)</th>\n<th>Logic, the four causes, virtue ethics, the Golden Mean</th>\n</tr>\n<tr>\n<th>Stoicism (Zeno, Epictetus, Seneca, Marcus Aurelius)</th>\n<th>Live in accord with nature and reason; accept what we cannot control (2025 MCQ: Marcus Aurelius was a Stoic)</th>\n</tr>\n<tr>\n<th>Epicureanism (Epicurus)</th>\n<th>Pleasure, understood as tranquillity and absence of pain, is the highest good</th>\n</tr>\n<tr>\n<th>Scepticism (Pyrrho)</th>\n<th>Suspend judgment, since certain knowledge is impossible</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><div class=\"sumbox\"><p><strong>Philosophy: Definition, Nature and Scope</strong></p>\n<p>- Definition: love of wisdom (Pythagoras); begins in wonder (Plato, Aristotle); views of Plato, Aristotle, Kant, analytic school; rational, critical, systematic inquiry.</p>\n<p>- Nature: rational, critical, reflective, comprehensive, speculative (Greek philosophy, 2026 MCQ), normative, conceptual.</p>\n<p>- Branches (2018): metaphysics and ontology, epistemology, logic, ethics, aesthetics, political philosophy, philosophy of religion, of science, of mind and language.</p>\n<p>- Science (2019): natural philosophy (Newton 1687); differences of method, questions, answers, scope; mutual relations.</p>\n<p>- Religion (2020, 2021): similarities; differences of source, attitude, community; harmony, subordination, limits of reason, conflict, Iqbal.</p>\n<p>- Value: Russell (1912, extract): the questions enlarge the mind.</p>\n<p>- Greek map: Thales, Anaximenes, Pythagoras (numbers, 2025 MCQ), Heraclitus, Parmenides, Democritus, Socrates, Plato, Aristotle; Stoicism (Marcus Aurelius, 2025 MCQ), Epicureanism, Scepticism.</p>\n<p><strong>Remember:</strong> <em>philosophy literally means the love of wisdom.</em></p></div><h3>2. The Socratic Method</h3><p><strong>Socrates.</strong> Socrates (469–399 BC) of Athens wrote no books; we know him through Plato, Xenophon and Aristophanes. He turned philosophy from speculation about nature to the question of how to live. The oracle of Delphi declared that no one was wiser than Socrates; he concluded that he was wiser only in that he knew his own ignorance. In Plato's Apology he says: “for I know that I have no wisdom, small or great.” He spent his life in cross-examination of those who claimed to know, and called himself a gadfly sent to rouse the city. In 399 BC he was tried for impiety and for corruption of the youth, condemned and executed by hemlock. At his trial he declared that “the life which is unexamined is not worth living.”<sup><a href=\"#fn2\" id=\"fr2\">2</a></sup></p><h3>The Socratic Method (2016)</h3><p>The Socratic method (also called <strong>elenchus</strong> or dialectic) is a method of inquiry by question and answer that tests beliefs and seeks clear definitions.</p><p><strong>Stages:</strong></p><p>1. <strong>Irony (eironeia):</strong> Socrates professes ignorance and asks the other person, who claims to know, to teach him.</p><p>2. <strong>Definition sought:</strong> he asks for the definition of a moral concept: “What is piety?” (Euthyphro), “What is courage?” (Laches), “What is justice?” (Republic I), “What is virtue?” (Meno).</p><p>3. <strong>Elenchus (refutation):</strong> through further questions he shows that the proposed definition leads to contradictions with other beliefs of the speaker; the speaker falls into aporia (perplexity).</p><p>4. <strong>Revision:</strong> a better definition is proposed and tested again.</p><p>5. <strong>Maieutics (midwifery):</strong> in the Theaetetus Socrates compares himself to a midwife who helps others give birth to ideas that are already latent in them.</p><p><strong>Features:</strong></p><ul>\n<li><strong>Inductive arguments:</strong> Aristotle credited Socrates with two contributions to science: inductive arguments (from particular examples to a general concept) and universal definitions.</li>\n<li><strong>Conceptual clarity:</strong> the aim is the essence of a concept, valid for all its instances.</li>\n<li><strong>Moral purpose:</strong> knowledge of the good leads to right action (“virtue is knowledge”; no one does wrong willingly).</li>\n<li><strong>Self-knowledge:</strong> “Know thyself”, the inscription at Delphi, guides the inquiry.</li>\n</ul><p><strong>Example: the Euthyphro.</strong> Euthyphro defines piety as what the gods love. Socrates asks: is the pious loved by the gods because it is pious, or is it pious because the gods love it? Either answer creates difficulty, and the dialogue ends without a final definition.</p><p><strong>Example: the Meno.</strong> Socrates leads an uneducated slave boy, only by questions, to discover how to double the area of a square, to show that knowledge is recollection of knowledge already in the soul.</p><p><strong>Evaluation:</strong></p><ul>\n<li><strong>Strengths:</strong> it exposes confusion and dogmatism; it teaches critical thought; it remains a model of education (the Socratic seminar) and of legal cross-examination.</li>\n<li><strong>Weaknesses:</strong> it often ends in aporia without positive answers; it can humiliate interlocutors; the search for a single essence may be mistaken (Wittgenstein's “family resemblance” for concepts such as game).</li>\n</ul><h3>3. The Inductive Method</h3><p><strong>Deduction and induction in brief.</strong> <strong>Deduction</strong> reasons from general premises to a necessary conclusion: if the premises are true and the argument valid, the conclusion must be true (all men are mortal; Socrates is a man; so Socrates is mortal). <strong>Induction</strong> reasons from particular observations to a general conclusion that is probable, not certain (every swan observed so far is white; so all swans are white). Induction extends knowledge beyond what is observed but can never give complete certainty (Section II compares the two methods in full).</p><h3>Francis Bacon</h3><p>Francis Bacon (1561–1626), English statesman and philosopher, Lord Chancellor under James I, set out a new method for science in the Novum Organum (1620), part of his unfinished Great Instauration (renewal) of knowledge. He rejected both the deductive logic of the Aristotelian schools, which drew conclusions from untested first principles, and simple induction by enumeration, which leaps from a few cases to general laws.</p><p><strong>The Idols of the Mind:</strong> before true induction is possible, the mind must be cleared of false notions:</p><blockquote>\n<p><em>There are four classes of Idols which beset men's minds. To these for distinction's sake I have assigned names, calling the first class Idols of the Tribe; the second, Idols of the Cave; the third, Idols of the Market Place; the fourth, Idols of the Theater.</em><sup><a href=\"#fn3\" id=\"fr3\">3</a></sup></p>\n</blockquote><table>\n\n<thead>\n<tr>\n<th><strong>Idol</strong></th>\n<th><strong>Explanation</strong></th>\n</tr>\n<tr>\n<th>Idols of the Tribe</th>\n<th>Errors common to human nature: the senses mislead, and the mind sees more order and purpose than exists and favours evidence that confirms its beliefs</th>\n</tr>\n<tr>\n<th>Idols of the Cave</th>\n<th>Errors of the individual, from personal temperament, education, books and the authority of admired persons</th>\n</tr>\n<tr>\n<th>Idols of the Market Place</th>\n<th>Errors from language: words that name no real object or have vague senses; the most troublesome of all</th>\n</tr>\n<tr>\n<th>Idols of the Theater</th>\n<th>Errors from received systems of philosophy and dogma, which are like stage plays that create fictional worlds</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>The method of tables:</strong> Bacon proposed systematic collection of instances in three tables: a <strong>table of presence</strong> (cases where the phenomenon occurs, such as heat in the sun, fire, friction), a <strong>table of absence</strong> (similar cases where it does not occur, such as the moon), and a <strong>table of degrees</strong> (cases where it varies in intensity). By <strong>exclusion</strong> of factors not always present with the phenomenon, the investigator reaches its true form; Bacon concluded that heat is a kind of motion.</p><p><strong>Key ideas:</strong></p><p>1. <strong>Negative instances:</strong> a single contrary instance can overturn a generalization, so the scientist must seek them deliberately.</p><p>2. <strong>Experiment:</strong> nature must be questioned by experiment, not merely observed.</p><p>3. <strong>Knowledge is power:</strong> science should improve human life through mastery of nature (the New Atlantis, 1627, imagines a research institute, Salomon's House).</p><p>4. <strong>The bee:</strong> Bacon compared empirics to ants that only collect, dogmatists to spiders that spin webs from themselves, and the true philosopher to the bee that gathers material and transforms it.</p><p><strong>Evaluation:</strong> Bacon inspired the Royal Society (1660) and the experimental spirit; but he underrated mathematics and the role of hypothesis (Newton, Galileo), and his tables are hard to apply to complex problems.</p><h3>John Stuart Mill</h3><p>John Stuart Mill (1806–1873), English philosopher and economist, set out in A System of Logic (1843) five methods for the discovery of causes. They rest on the law of universal causation (every event has a cause) and the uniformity of nature.</p><p><strong>1. The Method of Agreement:</strong></p><blockquote>\n<p><em>If two or more instances of the phenomenon under investigation have only one circumstance in common, the circumstance in which alone all the instances agree, is the cause (or effect) of the given phenomenon.</em><sup><a href=\"#fn4\" id=\"fr4\">4</a></sup></p>\n</blockquote><p><em>Example:</em> several people who fall ill after a dinner ate different dishes, but all ate the fish; the fish is probably the cause.</p><p><strong>2. The Method of Difference:</strong></p><blockquote>\n<p><em>If an instance in which the phenomenon under investigation occurs, and an instance in which it does not occur, have every circumstance in common save one, that one occurring only in the former; the circumstance in which alone the two instances differ, is the effect, or cause, or a necessary part of the cause, of the phenomenon.</em><sup><a href=\"#fn5\" id=\"fr5\">5</a></sup></p>\n</blockquote><p><em>Example:</em> two identical plants, one given fertilizer and one not; only the first grows tall; the fertilizer is the cause. This is the logic of the controlled experiment.</p><p><strong>3. The Joint Method of Agreement and Difference:</strong> a set of positive instances agree in one circumstance and a set of negative instances agree only in its absence; that circumstance is the cause.</p><p><strong>4. The Method of Residues:</strong> subtract from a phenomenon the part known to be the effect of certain antecedents; the residue is the effect of the other antecedents. <em>Example:</em> the discovery of Neptune from the unexplained residue in the orbit of Uranus.</p><p><strong>5. The Method of Concomitant Variations:</strong> whatever phenomenon varies whenever another phenomenon varies in a particular manner is causally connected with it. <em>Example:</em> the height of tides varies with the position of the moon.</p><h3>Critical Evaluation of Mill's Methods (2021)</h3><p><strong>Merits:</strong></p><p>1. They make causal inference systematic and are the basis of experimental design in science, medicine and social science.</p><p>2. The method of difference is the strongest and underlies controlled trials.</p><p>3. Concomitant variation is the basis of correlation and statistical methods.</p><p><strong>Limitations:</strong></p><p>1. <strong>Plurality of causes:</strong> the same effect may have different causes in different cases (Mill himself admitted this), which weakens the method of agreement.</p><p>2. <strong>Intermixture of effects:</strong> several causes may combine so that their separate effects cannot be isolated.</p><p>3. <strong>Prior selection of factors:</strong> the methods assume that we already know which circumstances are relevant; they test hypotheses rather than discover them (William Whewell; later Popper).</p><p>4. <strong>Correlation is not causation:</strong> concomitant variation may reflect a common cause.</p><p>5. <strong>The problem of induction:</strong> the methods presuppose the uniformity of nature, which cannot itself be proved without circularity (Hume).</p><h3>Inductive Fallacies (2022)</h3><table>\n\n<thead>\n<tr>\n<th><strong>Fallacy</strong></th>\n<th><strong>Explanation and example</strong></th>\n</tr>\n<tr>\n<th>Hasty generalization</th>\n<th>A conclusion drawn from too few or unrepresentative cases: two rude drivers from a city, so all its drivers are rude</th>\n</tr>\n<tr>\n<th>Biased sample</th>\n<th>A sample that does not represent the whole: an online poll of one website taken as public opinion</th>\n</tr>\n<tr>\n<th>False cause (post hoc ergo propter hoc)</th>\n<th>Because B followed A, A caused B: a cock crows before sunrise, so it causes the sun to rise</th>\n</tr>\n<tr>\n<th>Weak analogy</th>\n<th>Two cases alike in some respects are assumed alike in a relevant respect without warrant</th>\n</tr>\n<tr>\n<th>Slippery slope</th>\n<th>An unwarranted chain of consequences: if we allow one exception, society will collapse</th>\n</tr>\n<tr>\n<th>Appeal to unqualified authority</th>\n<th>A claim accepted because of a source without expertise in the field</th>\n</tr>\n<tr>\n<th>Gambler's fallacy</th>\n<th>The belief that independent chance events balance out: after five heads, tails is \"due\"</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>Reductionism (2024 MCQ):</strong> the explanation of a complex phenomenon in terms of simpler or more basic ones (biology in terms of chemistry, mind in terms of the brain); it is opposed to <strong>holism</strong>, which holds that the whole has properties not reducible to its parts.</p><div class=\"sumbox\"><p><strong>Socratic and Inductive Methods</strong></p>\n<p>- Socrates (469–399 BC): wrote no books; oracle; knows that he has no wisdom; gadfly; trial and hemlock; “the life which is unexamined is not worth living” (Apology).</p>\n<p>- Socratic method (2016): irony, definition, elenchus, aporia, revision, maieutics; inductive arguments and universal definitions (Aristotle); virtue is knowledge; Euthyphro dilemma; Meno and recollection; strengths and weaknesses.</p>\n<p>- Deduction and induction: necessary against probable conclusions.</p>\n<p>- Bacon (1561–1626): Novum Organum (1620); four idols (extract and table); tables of presence, absence and degrees; exclusion; negative instances; experiment; knowledge is power; ant, spider, bee; Royal Society; limits.</p>\n<p>- Mill (1806–1873): System of Logic (1843); agreement and difference (extracts), joint method, residues, concomitant variations; merits and limits (2021).</p>\n<p>- Inductive fallacies (2022): hasty generalization, biased sample, false cause, weak analogy, slippery slope, unqualified authority, gambler's fallacy.</p>\n<p>- Reductionism against holism (2024 MCQ).</p>\n<p><strong>Remember:</strong> <em>Mill's method of difference is the logic of the controlled experiment.</em></p></div><h3>Past CSS Questions on Philosophy, Socratic and Inductive Methods</h3><table>\n\n<thead>\n<tr>\n<th><strong>Year</strong></th>\n<th><strong>Questions</strong></th>\n</tr>\n<tr>\n<th>2016</th>\n<th>The Socratic method (short note)</th>\n</tr>\n<tr>\n<th>2018</th>\n<th>Define philosophy and explain its main branches</th>\n</tr>\n<tr>\n<th>2019</th>\n<th>What is philosophy? Its relation to science</th>\n</tr>\n<tr>\n<th>2020</th>\n<th>Define philosophy; its relationship with religion</th>\n</tr>\n<tr>\n<th>2021</th>\n<th>Mill's methods of experimental inquiry; philosophy and religion (part question)</th>\n</tr>\n<tr>\n<th>2022</th>\n<th>Any four inductive fallacies with examples</th>\n</tr>\n<tr>\n<th>2024</th>\n<th>MCQ on reductionism</th>\n</tr>\n<tr>\n<th>2025</th>\n<th>MCQs on Pythagoras and numbers, and Marcus Aurelius and Stoicism</th>\n</tr>\n<tr>\n<th>2026</th>\n<th>MCQ on the speculative character of Greek philosophy</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Model Answer Outlines</h3><p><strong>Question 1:</strong> Define philosophy and explain its main branches. (CSS 2018)</p><p>1. <strong>Introduction (2 marks):</strong> etymology; wonder.</p><p>2. <strong>Definitions (4 marks):</strong> Plato, Aristotle, Kant, analytic school.</p><p>3. <strong>Nature (4 marks):</strong> seven features.</p><p>4. <strong>Branches (8 marks):</strong> table.</p><p>5. <strong>Conclusion (2 marks):</strong> value (Russell extract).</p><p><strong>Question 2:</strong> What is philosophy? Discuss its relation to science. (CSS 2019)</p><p>1. <strong>Introduction (2 marks).</strong></p><p>2. <strong>Historical unity (4 marks):</strong> natural philosophy, Newton.</p><p>3. <strong>Differences (6 marks).</strong></p><p>4. <strong>Mutual relations (6 marks).</strong></p><p>5. <strong>Conclusion (2 marks).</strong></p><p><strong>Question 3:</strong> Define philosophy. What is its relationship with religion? (CSS 2020)</p><p>1. <strong>Introduction (2 marks).</strong></p><p>2. <strong>Similarities and differences (8 marks).</strong></p><p>3. <strong>Five models (8 marks):</strong> with Muslim and Western examples.</p><p>4. <strong>Conclusion (2 marks).</strong></p><p><strong>Question 4:</strong> Explain the Socratic method. (CSS 2016)</p><p>1. <strong>Introduction (2 marks):</strong> Socrates and the Apology (extracts).</p><p>2. <strong>Stages (8 marks).</strong></p><p>3. <strong>Features and examples (6 marks):</strong> Euthyphro, Meno.</p><p>4. <strong>Evaluation (4 marks).</strong></p><p><strong>Question 5:</strong> Critically evaluate Mill's methods of experimental inquiry. (CSS 2021)</p><p>1. <strong>Introduction (2 marks):</strong> induction; Bacon as forerunner.</p><p>2. <strong>Five methods (10 marks):</strong> extracts and examples.</p><p>3. <strong>Merits (3 marks).</strong></p><p>4. <strong>Limitations (5 marks).</strong></p><p><strong>Question 6:</strong> Discuss any four inductive fallacies with examples. (CSS 2022)</p><p>1. <strong>Introduction (2 marks):</strong> induction and probability.</p><p>2. <strong>Four fallacies (16 marks):</strong> table, with examples.</p><p>3. <strong>Conclusion (2 marks).</strong></p><h2 id=\"sources\">Sources and notes</h2><ol class=\"fns\"><li id=\"fn1\"><em>Bertrand Russell, The Problems of Philosophy (London: Williams and Norgate, 1912), Chapter XV, “The Value of Philosophy”, as transcribed by Standard Ebooks; the punctuation is that of the source.</em> <a href=\"#fr1\" aria-label=\"Back\">↩</a></li><li id=\"fn2\"><em>Plato, Apology, trans. Benjamin Jowett, as printed in The Internet Classics Archive (Massachusetts Institute of Technology).</em> <a href=\"#fr2\" aria-label=\"Back\">↩</a></li><li id=\"fn3\"><em>Francis Bacon, Novum Organum (1620), Book I, Aphorism XXXIX, in the translation of James Spedding, Robert Leslie Ellis and Douglas Denon Heath, The Works of Francis Bacon, vol. IV (London, 1858), as transcribed at the University of Baltimore.</em> <a href=\"#fr3\" aria-label=\"Back\">↩</a></li><li id=\"fn4\"><em>John Stuart Mill, A System of Logic, Ratiocinative and Inductive, third edition (London: John W. Parker, 1851), vol. I, Book III, Chapter VIII, as transcribed in Project Gutenberg eBook 26495.</em> <a href=\"#fr4\" aria-label=\"Back\">↩</a></li><li id=\"fn5\"><em>Mill, A System of Logic (1851), Book III, Chapter VIII, as above; later editions read “an indispensable part”.</em> <a href=\"#fr5\" aria-label=\"Back\">↩</a></li></ol>",
+"qs": [
+{
+"q": "The nature of Greek philosophy is predominantly:",
+"o": [
+"Mythical",
+"Religious",
+"Speculative",
+"None of these"
+],
+"a": 2,
+"ex": "Greek philosophy replaced myth with rational speculation about the origin and nature of the world. Thales, the first philosopher, held that water is the basic stuff of all that exists.",
+"src": "Past paper: CSS 2026"
+},
+{
+"q": "According to _____________ the universe is composed of numbers.",
+"o": [
+"G.E. Moore",
+"Wittgenstein",
+"Spinoza",
+"None of these"
+],
+"a": 3,
+"ex": "The doctrine that the universe is composed of numbers belongs to Pythagoras, who is not among the options. Pythagoras is also credited as the first to call himself a philosopher.",
+"src": "Past paper: CSS 2025"
+},
+{
+"q": "The School of Epicureans promotes:",
+"o": [
+"Pessimism",
+"Pleasure",
+"Withdrawal",
+"None of these"
+],
+"a": 1,
+"ex": "Epicurus held that pleasure, understood as tranquillity and absence of pain, is the highest good. Epicureanism is a form of hedonism.",
+"src": "Past paper: CSS 2025"
+},
+{
+"q": "______________means purpose.",
+"o": [
+"Ontology",
+"De-ontology",
+"Teleology",
+"None of these"
+],
+"a": 2,
+"ex": "Teleology comes from the Greek telos (end or purpose) and explains things by the ends they serve. Aristotle gave the final cause, the purpose, a central place among his four causes.",
+"src": "Past paper: CSS 2025"
+},
+{
+"q": "Marcus Aurelius belonged to School of:",
+"o": [
+"Stoicism",
+"Scepticism",
+"Hedonism",
+"None of these"
+],
+"a": 0,
+"ex": "The Roman emperor Marcus Aurelius wrote the Meditations, a classic of Stoic ethics. Other Stoics include Zeno of Citium, Epictetus and Seneca.",
+"src": "Past paper: CSS 2025"
+},
+{
+"q": "“Explaining something in terms of others” is called:",
+"o": [
+"Holism",
+"Solipsism",
+"Reductionism",
+"Skepticism"
+],
+"a": 2,
+"ex": "Reductionism explains a complex phenomenon in terms of simpler or more basic ones. Holism, its opposite, holds that the whole has properties not reducible to its parts.",
+"src": "Past paper: CSS 2024"
+},
+{
+"q": "Inductive Logic was introduced by:",
+"o": [
+"Socrates",
+"Francis Bacon",
+"Russell",
+"None of these"
+],
+"a": 1,
+"ex": "Bacon set out a new inductive method for science in the Novum Organum (1620). Aristotle had discussed induction, but Bacon made it the method of modern science.",
+"src": "Past paper: CSS 2010"
+},
+{
+"q": "Inference of induction argument is:",
+"o": [
+"necessary",
+"probable",
+"invalid",
+"None of these"
+],
+"a": 1,
+"ex": "An inductive conclusion goes beyond the premises and so is only probable. A valid deductive conclusion, by contrast, follows with necessity.",
+"src": "Past paper: CSS 2010"
+},
+{
+"q": "The word philosophy literally means:",
+"o": [
+"Search for truth",
+"Love of God",
+"Love of wisdom",
+"Science of reason"
+],
+"a": 2,
+"ex": "It comes from the Greek philos (love) and sophia (wisdom). Plato and Aristotle held that philosophy begins in wonder."
+},
+{
+"q": "Who is credited as the first to call himself a philosopher?",
+"o": [
+"Thales",
+"Pythagoras",
+"Plato",
+"Socrates"
+],
+"a": 1,
+"ex": "Tradition holds that Pythagoras called himself a lover of wisdom rather than a wise man. Pythagoras also taught that the universe is composed of numbers."
+},
+{
+"q": "Who is regarded as the first Greek philosopher?",
+"o": [
+"Heraclitus",
+"Thales",
+"Socrates",
+"Parmenides"
+],
+"a": 1,
+"ex": "Thales of Miletus held that water is the basic stuff of all that exists. He belonged to the Milesian school with Anaximander and Anaximenes."
+},
+{
+"q": "Which branch of philosophy studies the nature and sources of knowledge?",
+"o": [
+"Ethics",
+"Aesthetics",
+"Metaphysics",
+"Epistemology"
+],
+"a": 3,
+"ex": "Epistemology (from episteme, knowledge) asks what knowledge is and how beliefs are justified. Its main schools are rationalism, empiricism, transcendentalism and intuitionism."
+},
+{
+"q": "The branch of philosophy that asks what is ultimately real is:",
+"o": [
+"Metaphysics",
+"Logic",
+"Ethics",
+"Aesthetics"
+],
+"a": 0,
+"ex": "Metaphysics, with ontology, studies being, substance, cause and the ultimate nature of reality. Aristotle called it first philosophy."
+},
+{
+"q": "Which branch of philosophy studies beauty and art?",
+"o": [
+"Logic",
+"Epistemology",
+"Aesthetics",
+"Ontology"
+],
+"a": 2,
+"ex": "Aesthetics studies the nature of beauty, art and aesthetic judgment. Ethics and aesthetics together form axiology, the study of value."
+},
+{
+"q": "Ontology is the study of:",
+"o": [
+"Being",
+"Language",
+"Duty",
+"Knowledge"
+],
+"a": 0,
+"ex": "Ontology, a part of metaphysics, studies being and what kinds of entities exist. Aristotle described first philosophy as the study of being as being."
+},
+{
+"q": "Newton called his great work of 1687 the Mathematical Principles of:",
+"o": [
+"Astronomy",
+"Natural Philosophy",
+"Mechanics",
+"Physics"
+],
+"a": 1,
+"ex": "Until the seventeenth century, natural science was part of philosophy, called natural philosophy. Physics, psychology and economics later became separate sciences."
+},
+{
+"q": "Which thinker held that philosophy should be studied for the sake of the questions themselves?",
+"o": [
+"Auguste Comte",
+"Karl Marx",
+"Bertrand Russell",
+"Francis Bacon"
+],
+"a": 2,
+"ex": "Russell argued this in the last chapter of The Problems of Philosophy (1912). He held that such questions enlarge the mind and weaken dogmatism."
+},
+{
+"q": "Who held that all is flux and that one cannot step into the same river twice?",
+"o": [
+"Heraclitus",
+"Zeno",
+"Democritus",
+"Parmenides"
+],
+"a": 0,
+"ex": "Heraclitus taught that reality is constant change governed by logos. Parmenides held the opposite view, that change is illusion."
+},
+{
+"q": "The view that the world consists of atoms that move in the void belongs to:",
+"o": [
+"Plato",
+"Democritus",
+"Thales",
+"Pythagoras"
+],
+"a": 1,
+"ex": "Democritus, with Leucippus, founded ancient atomism. Epicurus later adopted atomism as the basis of his ethics."
+},
+{
+"q": "Which Greek thinker held that being is one and that change is illusion?",
+"o": [
+"Epicurus",
+"Anaximenes",
+"Parmenides",
+"Heraclitus"
+],
+"a": 2,
+"ex": "Parmenides of Elea argued that being is one, eternal and changeless. His pupil Zeno defended this view with his paradoxes of motion."
+},
+{
+"q": "Socrates was sentenced to death in:",
+"o": [
+"322 BC",
+"347 BC",
+"399 BC",
+"469 BC"
+],
+"a": 2,
+"ex": "He was tried for impiety and corruption of the youth and died by hemlock in 399 BC. 469 BC is the year of his birth; Plato died in 347 BC and Aristotle in 322 BC."
+},
+{
+"q": "In Plato's Apology Socrates declares that the unexamined life is:",
+"o": [
+"Not worth living",
+"Unjust",
+"Divine",
+"Unhappy"
+],
+"a": 0,
+"ex": "In the Jowett translation: the life which is unexamined is not worth living. The Apology is the speech of Socrates at his trial."
+},
+{
+"q": "The Socratic technique of refutation by question and answer is called:",
+"o": [
+"Elenchus",
+"Eudaimonia",
+"Aporia",
+"Maieutics"
+],
+"a": 0,
+"ex": "In the elenchus Socrates shows that a proposed definition contradicts other beliefs of the speaker. Aporia is the state of perplexity that follows."
+},
+{
+"q": "Socrates compared himself to a midwife who helps others give birth to ideas. This is called:",
+"o": [
+"Elenchus",
+"Irony",
+"Maieutics",
+"Dialectic of Hegel"
+],
+"a": 2,
+"ex": "Maieutics, from the Greek for midwifery, appears in the Theaetetus. Socrates claimed only to draw out ideas latent in others."
+},
+{
+"q": "Socratic irony means that Socrates:",
+"o": [
+"Mocks the gods",
+"Writes ironic dialogues",
+"Professes ignorance and asks others to teach him",
+"Speaks in riddles"
+],
+"a": 2,
+"ex": "He claims to know no answer and asks the person who claims to know. The oracle of Delphi had said that no one was wiser than Socrates."
+},
+{
+"q": "Which dialogue asks whether the pious is loved by the gods because it is pious?",
+"o": [
+"Phaedo",
+"Meno",
+"Euthyphro",
+"Crito"
+],
+"a": 2,
+"ex": "The Euthyphro dilemma asks whether the gods love the pious because it is pious, or whether it is pious because they love it. The dialogue ends without a final definition of piety."
+},
+{
+"q": "In the Meno, Socrates questions a slave boy to show that knowledge is:",
+"o": [
+"Revelation",
+"Sense experience",
+"Convention",
+"Recollection"
+],
+"a": 3,
+"ex": "By questions alone, the boy discovers how to double a square, which Socrates takes as recollection. Plato links recollection to the immortality of the soul."
+},
+{
+"q": "Which two contributions to science did Aristotle credit to Socrates?",
+"o": [
+"Forms and recollection",
+"Inductive arguments and universal definitions",
+"Syllogism and categories",
+"Atoms and void"
+],
+"a": 1,
+"ex": "Aristotle wrote that Socrates gave inductive arguments and universal definitions. Socrates sought the essence of moral concepts valid for all instances."
+},
+{
+"q": "The Socratic thesis that no one does wrong willingly follows from the view that:",
+"o": [
+"Virtue is knowledge",
+"Might is right",
+"Pleasure is the good",
+"Man is the measure of all things"
+],
+"a": 0,
+"ex": "If virtue is knowledge, wrong action comes from ignorance of the good. Man is the measure of all things is the dictum of the Sophist Protagoras."
+},
+{
+"q": "Bacon set out his new method in:",
+"o": [
+"Novum Organum",
+"The Advancement of Learning",
+"Essays",
+"New Atlantis"
+],
+"a": 0,
+"ex": "The Novum Organum (1620) was part of his unfinished Great Instauration. New Atlantis (1627) imagines a research institute called Salomon's House."
+},
+{
+"q": "Bacon called errors that arise from language and the commerce of men:",
+"o": [
+"Idols of the Theater",
+"Idols of the Cave",
+"Idols of the Market Place",
+"Idols of the Tribe"
+],
+"a": 2,
+"ex": "Bacon judged these idols the most troublesome of all, since words often name no real object. Idols of the Theater come from received systems of philosophy."
+},
+{
+"q": "In Bacon, errors common to human nature as a whole are:",
+"o": [
+"Idols of the Market Place",
+"Idols of the Tribe",
+"Idols of the Theater",
+"Idols of the Cave"
+],
+"a": 1,
+"ex": "The senses mislead, and the mind sees more order than exists. Idols of the Cave are the errors of the individual."
+},
+{
+"q": "Bacon compared the true philosopher to:",
+"o": [
+"The bee",
+"The ant",
+"The spider",
+"The owl"
+],
+"a": 0,
+"ex": "The bee gathers material and transforms it; the ant only collects and the spider spins webs out of itself. The ant stands for crude empirics and the spider for dogmatists."
+},
+{
+"q": "Which phrase is associated with Francis Bacon?",
+"o": [
+"Know thyself",
+"I think, therefore I am",
+"To be is to be perceived",
+"Knowledge is power"
+],
+"a": 3,
+"ex": "Bacon held that science should improve human life through mastery of nature. Know thyself is the inscription at Delphi; the cogito is Descartes; esse est percipi is Berkeley."
+},
+{
+"q": "Mill set out his methods of experimental inquiry in:",
+"o": [
+"Utilitarianism",
+"On Liberty",
+"Principles of Political Economy",
+"A System of Logic"
+],
+"a": 3,
+"ex": "A System of Logic (1843) gives five methods for the discovery of causes. Book III, Chapter VIII treats the methods of agreement and difference."
+},
+{
+"q": "Which of Mill's methods is the logic of the controlled experiment?",
+"o": [
+"Agreement",
+"Difference",
+"Residues",
+"Concomitant variations"
+],
+"a": 1,
+"ex": "Two instances alike in every circumstance save one isolate that one as the cause. Mill regarded the method of difference as the strongest."
+},
+{
+"q": "The discovery of Neptune from an unexplained part of the orbit of Uranus illustrates the method of:",
+"o": [
+"Residues",
+"Difference",
+"Concomitant variations",
+"Agreement"
+],
+"a": 0,
+"ex": "The method of residues subtracts known effects and ascribes the residue to the other antecedents. The planet was found in 1846."
+},
+{
+"q": "The method of concomitant variations is the basis of:",
+"o": [
+"Correlation and statistical method",
+"Syllogistic logic",
+"Dialectic",
+"Phenomenology"
+],
+"a": 0,
+"ex": "Whatever varies whenever another phenomenon varies is causally connected with it. Correlation alone may reflect a common cause."
+},
+{
+"q": "A conclusion drawn from too few cases commits the fallacy of:",
+"o": [
+"Weak analogy",
+"Hasty generalization",
+"Slippery slope",
+"False cause"
+],
+"a": 1,
+"ex": "Hasty generalization leaps from a small or unrepresentative sample to a general law. Bacon criticized simple induction by enumeration for the same fault."
+},
+{
+"q": "“Because B followed A, A caused B” is the fallacy of:",
+"o": [
+"Post hoc ergo propter hoc",
+"Ad hominem",
+"Petitio principii",
+"Gambler's fallacy"
+],
+"a": 0,
+"ex": "Post hoc ergo propter hoc treats mere succession in time as proof of causation. It is a form of false cause."
+}
+]
+},
+{
+"num": "II",
+"name": "Deductive, Dialectical and Fallibilist Methods",
+"notes": "<h2 id=\"aristotle-descartes-hegel-and-popper\">Aristotle, Descartes, Hegel and Popper</h2><h3>Introduction</h3><p>The second part of the syllabus continues the philosophical methods. The <strong>deductive method</strong> moves from general premises to necessary conclusions: Aristotle gave it its first system in the syllogism, and Descartes made it the model for all knowledge with his methodic doubt and the cogito. The <strong>dialectical method</strong> of Hegel sees thought and history as a movement through contradiction to higher unity. The <strong>fallibilist method</strong> of Karl Popper holds that all knowledge is conjecture, tested by attempts at refutation.</p><p>CSS questions: deduction against induction (2016); the deductive method, its strengths and weaknesses (2018; 2021); doubt in the Cartesian method (2020); weaknesses and influence of the cogito (2024); dialectics and Hegel (2017; 2025); Hegel on world history against Kant (2024); Popper and fallibilism (2018; 2019); MCQs on the four causes and German Idealism (2025), Popper (2024), mind and body (2026) and the open society (2026).</p><p>The classical texts used here are in the public domain: Aristotle in the Oxford translation of A. J. Jenkinson (1928), Descartes in the translation of John Veitch, Hegel in the translations of J. Sibree and William Wallace. Popper is still in copyright, so his ideas appear only in paraphrase.</p><h3>Central Points</h3><ul>\n<li><strong>Deduction and induction (2016):</strong> comparison table.</li>\n<li><strong>Aristotle:</strong> syllogism (extract), terms, figures, propositions, rules and fallacies; laws of thought; four causes (2025 MCQ).</li>\n<li><strong>Deductive method (2018; 2021):</strong> strengths and weaknesses.</li>\n<li><strong>Descartes:</strong> four rules (extract), methodic doubt (2020), cogito (extract), weaknesses and influence (2024), dualism (2026 MCQ).</li>\n<li><strong>Hegel:</strong> dialectic (extract; 2017; 2025), Aufhebung, why a new method, world history (extract) against Kant (2024).</li>\n<li><strong>Popper:</strong> problem of induction, falsifiability, conjectures and refutations (2018; 2019; 2024 MCQ), merits and demerits, the open society (2026 MCQ).</li>\n</ul><h2 id=\"1-the-deductive-method\">1. The Deductive Method</h2><h3>Deduction and Induction (2016)</h3><table>\n\n<thead>\n<tr>\n<th><strong>Point</strong></th>\n<th><strong>Deduction</strong></th>\n<th><strong>Induction</strong></th>\n</tr>\n<tr>\n<th>Direction</th>\n<th>From general premises to a particular or general conclusion</th>\n<th>From particular observations to a general conclusion</th>\n</tr>\n<tr>\n<th>Conclusion</th>\n<th>Necessary: if the premises are true and the form valid, the conclusion must be true</th>\n<th>Probable: true premises make the conclusion likely, never certain</th>\n</tr>\n<tr>\n<th>New knowledge</th>\n<th>The conclusion makes explicit what the premises already contain</th>\n<th>The conclusion goes beyond the evidence</th>\n</tr>\n<tr>\n<th>Test</th>\n<th>Validity of form; truth of premises (soundness)</th>\n<th>Strength of the evidence; number and variety of instances</th>\n</tr>\n<tr>\n<th>Model fields</th>\n<th>Mathematics, formal logic, Euclid</th>\n<th>Natural and social sciences</th>\n</tr>\n<tr>\n<th>Main thinkers</th>\n<th>Aristotle, Descartes, Spinoza, Leibniz</th>\n<th>Bacon, Mill; criticized by Hume and Popper</th>\n</tr>\n<tr>\n<th>Example</th>\n<th>All men are mortal; Socrates is a man; so Socrates is mortal</th>\n<th>Every observed crow is black; so all crows are black</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>Relation:</strong> the two methods work together. Induction supplies general premises; deduction draws out their consequences, which are then tested against experience again (the hypothetico-deductive method of modern science).</p><h3>Aristotle and the Syllogism</h3><p>Aristotle (384–322 BC), pupil of Plato and tutor of Alexander, founded formal logic. His logical works were later grouped as the <strong>Organon</strong> (instrument): Categories, On Interpretation, Prior Analytics, Posterior Analytics, Topics and Sophistical Refutations. Aristotle defines the syllogism thus:</p><blockquote>\n<p><em>A syllogism is discourse in which, certain things being stated, something other than what is stated follows of necessity from their being so. I mean by the last phrase that they produce the consequence, and by this, that no further term is required from without in order to make the consequence necessary.</em><sup><a href=\"#fn1\" id=\"fr1\">1</a></sup></p>\n</blockquote><p><strong>Structure of a categorical syllogism:</strong></p><ul>\n<li><strong>Major premise:</strong> All men are mortal (contains the major term, mortal, the predicate of the conclusion).</li>\n<li><strong>Minor premise:</strong> Socrates is a man (contains the minor term, Socrates, the subject of the conclusion).</li>\n<li><strong>Conclusion:</strong> Socrates is mortal.</li>\n<li><strong>Middle term:</strong> man, which appears in both premises and links them, but not in the conclusion.</li>\n</ul><p><strong>Categorical propositions:</strong></p><table>\n\n<thead>\n<tr>\n<th><strong>Type</strong></th>\n<th><strong>Form</strong></th>\n<th><strong>Example</strong></th>\n</tr>\n<tr>\n<th>A (universal affirmative)</th>\n<th>All S is P</th>\n<th>All men are mortal</th>\n</tr>\n<tr>\n<th>E (universal negative)</th>\n<th>No S is P</th>\n<th>No man is a stone</th>\n</tr>\n<tr>\n<th>I (particular affirmative)</th>\n<th>Some S is P</th>\n<th>Some students are clever</th>\n</tr>\n<tr>\n<th>O (particular negative)</th>\n<th>Some S is not P</th>\n<th>Some books are not useful</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>Figures and moods:</strong> the position of the middle term gives four figures (Aristotle recognized three; the fourth is credited to Galen). The mood is the pattern of A, E, I and O propositions; the most famous valid mood is <strong>Barbara</strong> (AAA in the first figure).</p><p><strong>Rules of the categorical syllogism and their fallacies:</strong></p><p>1. Exactly three terms, each used in the same sense (else the <strong>fallacy of four terms</strong>).</p><p>2. The middle term must be distributed at least once (else the <strong>undistributed middle</strong>: all dogs are animals; all cats are animals; so all cats are dogs).</p><p>3. A term distributed in the conclusion must be distributed in its premise (else <strong>illicit major</strong> or <strong>illicit minor</strong>).</p><p>4. No conclusion follows from two negative premises.</p><p>5. If one premise is negative, the conclusion must be negative.</p><p>6. No conclusion follows from two particular premises.</p><p><strong>Laws of thought:</strong> the principles of <strong>identity</strong> (A is A), <strong>non-contradiction</strong> (A cannot both be B and not be B in the same respect) and <strong>excluded middle</strong> (either A or not-A) underlie deductive logic.</p><p><strong>Validity and soundness:</strong> an argument is valid if the conclusion follows from the premises; it is sound if it is valid and its premises are true. A valid argument can have a false conclusion when a premise is false.</p><p><strong>The four causes (2025 MCQ):</strong> Aristotle explains any object by four causes: material (what it is made of: the bronze of a statue), formal (its form or essence: the shape), efficient (what produces it: the sculptor), and final (its purpose: to honour a god). The final cause gives his philosophy its <strong>teleological</strong> character.</p><h3>Strengths and Weaknesses of the Deductive Method (2018; 2021)</h3><p><strong>Strengths:</strong></p><p>1. <strong>Certainty:</strong> a valid argument from true premises guarantees a true conclusion.</p><p>2. <strong>Rigour and clarity:</strong> it exposes hidden assumptions and inconsistencies.</p><p>3. <strong>Systematic knowledge:</strong> it builds whole systems from a few axioms (Euclid; Spinoza, Ethics).</p><p>4. <strong>Science:</strong> it derives testable predictions from hypotheses.</p><p>5. <strong>Law and ethics:</strong> it applies general rules to particular cases.</p><p><strong>Weaknesses:</strong></p><p>1. <strong>No new knowledge:</strong> the conclusion only unfolds what the premises contain.</p><p>2. <strong>Circularity:</strong> Mill argued that every syllogism commits petitio principii, since we cannot know that all men are mortal unless we already know that Socrates is mortal; the real inference is from particulars to particulars.</p><p>3. <strong>Premises from elsewhere:</strong> deduction cannot itself establish its first premises, which come from induction, intuition or assumption.</p><p>4. <strong>Formalism:</strong> a valid form can carry false or empty content; logic alone cannot tell us about the world.</p><p>5. <strong>Rigidity:</strong> Bacon held that the syllogism fixes errors rather than discovers truths; Hegel held that formal logic cannot grasp change and development.</p><h3>René Descartes</h3><p>René Descartes (1596–1650), French philosopher and mathematician, is called the father of modern philosophy. He invented analytic (coordinate) geometry and sought to rebuild all knowledge on foundations as certain as those of mathematics. His chief works are the <strong>Discourse on Method</strong> (1637), the <strong>Meditations on First Philosophy</strong> (1641) and the <strong>Principles of Philosophy</strong> (1644).</p><p><strong>The four rules of method:</strong> in the Discourse, Descartes reduces the method to four precepts:</p><blockquote>\n<p><em>The first was never to accept anything for true which I did not clearly know to be such; that is to say, carefully to avoid precipitancy and prejudice, and to comprise nothing more in my judgement than what was presented to my mind so clearly and distinctly as to exclude all ground of doubt. The second, to divide each of the difficulties under examination into as many parts as possible, and as might be necessary for its adequate solution. The third, to conduct my thoughts in such order that, by commencing with objects the simplest and easiest to know, I might ascend by little and little, and, as it were, step by step, to the knowledge of the more complex; assigning in thought a certain order even to those objects which in their own nature do not stand in a relation of antecedence and sequence. And the last, in every case to make enumerations so complete, and reviews so general, that I might be assured that nothing was omitted.</em><sup><a href=\"#fn2\" id=\"fr2\">2</a></sup></p>\n</blockquote><p>The four rules are <strong>evidence</strong> (accept only what is clear and distinct), <strong>analysis</strong> (divide problems), <strong>synthesis</strong> (proceed from simple to complex) and <strong>enumeration</strong> (review completely).</p><h3>Methodic Doubt (2020)</h3><p>Descartes resolves to doubt all that can possibly be doubted, once in his life, to find a belief beyond all doubt. The doubt is <strong>methodical</strong> (a tool, not a conclusion), <strong>universal</strong> (applied to all beliefs), <strong>hyperbolic</strong> (exaggerated on purpose) and <strong>provisional</strong> (meant to end in certainty). In the First Meditation it proceeds in three waves:</p><p>1. <strong>The senses:</strong> they sometimes deceive us (a distant tower looks round), so they cannot be fully trusted.</p><p>2. <strong>The dream argument:</strong> there are no sure signs to tell dream from reality, so the existence of the physical world, even of my own body, is doubtful.</p><p>3. <strong>The evil demon:</strong> a powerful deceiver might make me err even in mathematics, so that two and three do not make five.</p><p><strong>The cogito:</strong> doubt cannot reach the doubter. To doubt is to think, and to think, I must exist:</p><blockquote>\n<p><em>...and as I observed that this truth, I think, therefore I am (COGITO ERGO SUM), was so certain and of such evidence that no ground of doubt, however extravagant, could be alleged by the sceptics capable of shaking it, I concluded that I might, without scruple, accept it as the first principle of the philosophy of which I was in search.</em><sup><a href=\"#fn3\" id=\"fr3\">3</a></sup></p>\n</blockquote><p><strong>From the cogito to the world:</strong></p><p>1. <strong>I am a thinking thing</strong> (res cogitans), whose essence is thought; I can doubt that I have a body but not that I think.</p><p>2. <strong>Criterion of truth:</strong> whatever I perceive clearly and distinctly is true.</p><p>3. <strong>God:</strong> I have the idea of a perfect God, which I, an imperfect creature, could not have caused; so God exists (the trademark argument); the ontological argument follows in the Fifth Meditation.</p><p>4. <strong>The external world:</strong> a perfect God is no deceiver, so my strong natural belief in bodies is true; matter is extended substance (res extensa).</p><p><strong>Mind–body dualism (2026 MCQ):</strong> mind (thought, unextended) and body (extension, without thought) are two distinct substances; they interact through the pineal gland. The problem of interaction led to the occasionalism of Malebranche, the parallelism of Spinoza and Leibniz, and later materialism.</p><p><strong>Value of methodic doubt:</strong> it frees the mind from prejudice and authority, makes the self the point of departure for philosophy, and sets the standard of certainty for modern rationalism.</p><h3>Weaknesses and Influence of the Cogito (2024)</h3><p><strong>Weaknesses:</strong></p><p>1. <strong>The presupposed I:</strong> Lichtenberg and later Russell objected that Descartes is entitled only to “there is thought”, not to a substantial self that thinks.</p><p>2. <strong>Hidden premise:</strong> read as a syllogism, the cogito needs the premise “whatever thinks exists”, which Descartes had not proved (Gassendi); Descartes replied that it is a single intuition, not an inference.</p><p>3. <strong>No self in experience:</strong> Hume found only a bundle of perceptions and no impression of a self.</p><p>4. <strong>The Cartesian circle:</strong> Descartes proves God with clear and distinct ideas, then uses God to guarantee clear and distinct ideas (Arnauld).</p><p>5. <strong>Solipsism:</strong> from a private mind it is hard to reach other minds and the world.</p><p>6. <strong>Language and society:</strong> Wittgenstein and later critics argue that thought depends on public language, so the isolated thinker is a fiction.</p><p>7. <strong>Dualism:</strong> the separation of mind and body leaves their interaction unexplained (Gilbert Ryle mocked it as “the ghost in the machine”).</p><p><strong>Influence:</strong></p><p>1. It began modern philosophy by a turn to the subject and to epistemology.</p><p>2. It founded continental rationalism (Spinoza, Leibniz) and provoked British empiricism.</p><p>3. It shaped the mind–body problem that still drives the philosophy of mind.</p><p>4. Kant transformed it into the “I think” that accompanies all representations; Husserl built phenomenology on it (Cartesian Meditations, 1931).</p><p>5. Existentialists and postmodernists defined themselves against the Cartesian self.</p><div class=\"sumbox\"><p><strong>The Deductive Method</strong></p>\n<p>- Deduction against induction (2016): necessary against probable; table; hypothetico-deductive method unites them.</p>\n<p>- Aristotle (384–322 BC): Organon; syllogism (extract, Prior Analytics); major, minor and middle terms; A, E, I, O; figures and Barbara; six rules and their fallacies (four terms, undistributed middle, illicit major and minor); laws of thought; validity and soundness; four causes (2025 MCQ).</p>\n<p>- Strengths (2018; 2021): certainty, rigour, systems, predictions, law; weaknesses: no new knowledge, petitio principii (Mill), premises from elsewhere, formalism, rigidity.</p>\n<p>- Descartes (1596–1650): Discourse (1637), Meditations (1641); four rules (extract): evidence, analysis, synthesis, enumeration.</p>\n<p>- Methodic doubt (2020): senses, dream, evil demon; cogito (extract); thinking thing; clear and distinct; God; world; dualism (2026 MCQ).</p>\n<p>- Cogito (2024): weaknesses (presupposed I, hidden premise, Hume, circle, solipsism, language, ghost in the machine); influence (modern subject, rationalism, mind–body problem, Kant, Husserl).</p>\n<p><strong>Remember:</strong> <em>Descartes doubts in order to reach certainty, not to rest in doubt.</em></p></div><h3>2. The Dialectical Method</h3><p><strong>Dialectic before Hegel.</strong> The word dialectic comes from the Greek dialegesthai, to converse. <strong>Zeno of Elea</strong> used arguments that drew contradictions from the position of an opponent; <strong>Socrates</strong> practised dialectic as question and answer; <strong>Plato</strong> made dialectic the highest science, the ascent of reason to the Forms. <strong>Kant</strong> used “transcendental dialectic” for the illusions of reason, and showed in the <strong>antinomies</strong> that reason, applied beyond experience, proves both a thesis and its antithesis (the world has a start in time; it has none). <strong>Fichte</strong> described the self that posits itself and its opposite, and the formula thesis, antithesis, synthesis is usually credited to him; Hegel himself seldom used these terms.</p><h3>Hegel</h3><p>Georg Wilhelm Friedrich Hegel (1770–1831), German philosopher and the chief figure of <strong>German Idealism</strong> (with Kant, Fichte and Schelling), taught at Jena, Heidelberg and Berlin. His main works are the <strong>Phenomenology of Spirit</strong> (1807), the <strong>Science of Logic</strong> (1812–1816), the <strong>Encyclopaedia of the Philosophical Sciences</strong> (1817), the <strong>Philosophy of Right</strong> (1820) and the posthumous <strong>Lectures on the Philosophy of History</strong>. His system is <strong>absolute idealism</strong>: reality is the self-development of Spirit (Geist), which comes to know itself as all reality. In German Idealism, self-consciousness is the key concept (2025 MCQ).</p><h3>Hegel's Dialectic (2017; 2025)</h3><p>For Hegel, dialectic is not only a method of argument but the movement of thought and of reality itself:</p><blockquote>\n<p><em>Wherever there is movement, wherever there is life, wherever anything is carried into effect in the actual world, there Dialectic is at work. It is also the soul of all knowledge which is truly scientific.</em><sup><a href=\"#fn4\" id=\"fr4\">4</a></sup></p>\n</blockquote><p><strong>Three moments of logical thought (Encyclopaedia, §79–82):</strong></p><p>1. <strong>Abstract, or the moment of the Understanding (Verstand):</strong> thought fixes concepts in sharp, separate definitions.</p><p>2. <strong>Dialectical, or negatively rational:</strong> each fixed concept, pressed to its limits, passes into its opposite and shows its own one-sidedness and contradiction.</p><p>3. <strong>Speculative, or positively rational:</strong> reason grasps the unity of the opposites in a higher concept that contains both.</p><p><strong>Aufhebung (sublation):</strong> the higher stage at once <strong>cancels</strong> the lower, <strong>preserves</strong> what was true in it, and <strong>lifts it up</strong> to a higher level. No truth is simply lost.</p><p><strong>The first triad of the Logic:</strong> pure <strong>Being</strong>, without any determination, is empty and so passes into <strong>Nothing</strong>; Nothing, as thought, also is; the truth of both is <strong>Becoming</strong>, the movement of each into the other.</p><p><strong>Other examples:</strong></p><ul>\n<li><strong>Master and slave</strong> (Phenomenology): two self-consciousnesses struggle for recognition; the master wins but depends on the slave, while the slave, through labour and fear, reaches true independence.</li>\n<li><strong>Family, civil society, state</strong> (Philosophy of Right): the immediate unity of the family gives way to the competition of civil society, and both are united in the state.</li>\n</ul><p><strong>Key principles:</strong></p><p>1. <strong>“The true is the whole”:</strong> truth is the complete system, not any isolated statement.</p><p>2. <strong>Contradiction is the motor of development</strong>, not simply a sign of error.</p><p>3. <strong>The rational is real and the real is rational:</strong> reason is actual in the world.</p><p>4. <strong>Negation of the negation:</strong> development proceeds through opposition and its resolution.</p><h3>Why a New Method (2025)</h3><p>1. <strong>Against formal logic:</strong> the law of non-contradiction fixes concepts as static and separate; Hegel wanted a logic of movement and development.</p><p>2. <strong>Against Kant:</strong> Kant left the thing-in-itself unknowable and treated the antinomies as illusions; Hegel took contradiction as the way reason grasps reality, and denied any unknowable beyond.</p><p>3. <strong>Against dogmatic metaphysics:</strong> earlier systems began from fixed first principles; dialectic lets each concept generate the next from its own inner tension (immanent critique).</p><p>4. <strong>For history and culture:</strong> the age of the French Revolution needed a philosophy that could grasp change, conflict and progress.</p><p>5. <strong>For unity:</strong> Hegel sought to overcome the splits of subject and object, finite and infinite, freedom and necessity that Kant had left open.</p><h3>Hegel on World History against Kant (2024)</h3><p>For Hegel, reason governs the world, and history is the progress of Spirit to self-conscious freedom:</p><blockquote>\n<p><em>The History of the world is none other than the progress of the consciousness of Freedom; a progress whose development according to the necessity of its nature, it is our business to investigate.</em><sup><a href=\"#fn5\" id=\"fr5\">5</a></sup></p>\n</blockquote><ul>\n<li><strong>Stages of freedom:</strong> in the Oriental world only one (the despot) is free; in the Greek and Roman world some are free; in the Germanic (Christian, modern European) world all are known to be free.</li>\n<li><strong>The cunning of reason:</strong> reason uses the passions of individuals to achieve its ends; <strong>world-historical individuals</strong> (Alexander, Caesar, Napoleon) serve Spirit unawares.</li>\n<li><strong>The state</strong> is the actual form of freedom, the “march of God in the world”.</li>\n<li><strong>Philosophy comes late:</strong> the owl of Minerva flies only at dusk; philosophy understands an age when it has already matured.</li>\n</ul><p><strong>Kant (Idea for a Universal History with a Cosmopolitan Purpose, 1784):</strong></p><p>1. History may be read as if nature had a hidden plan to develop human capacities; this is a <strong>regulative idea</strong> that guides our study, not knowledge of a fact.</p><p>2. The engine is <strong>unsocial sociability</strong>: rivalry drives progress.</p><p>3. The goal is a just civil constitution and a cosmopolitan federation of states (later, Perpetual Peace, 1795).</p><p>4. Moral worth remains with the individual will; history cannot justify itself.</p><p><strong>Contrast:</strong> Kant offers a hopeful hypothesis for practical reason; Hegel claims actual knowledge that history is rational. Kant places the goal in a future ideal; Hegel sees it realized in the modern state. Kant keeps morality above history; Hegel puts the individual under the judgment of world history. Critics such as Kierkegaard (the lost individual), Marx (material conditions, not Spirit) and Popper (historicism and the closed society) attacked the Hegelian view.</p><p><strong>Marx and the dialectic:</strong> Marx kept the dialectical method but rejected its idealist content; he said that with Hegel the dialectic stood on its head and had to be turned right side up (dialectical materialism, Section VI). The <strong>logical positivists</strong> later rejected Hegelian metaphysics as meaningless (2023 Q5; Section XII).</p><p><strong>Evaluation of the dialectical method:</strong></p><ul>\n<li><strong>Merits:</strong> it grasps change, conflict and development; it unites history and logic; it influenced Marx, the historical sciences and critical theory.</li>\n<li><strong>Weaknesses:</strong> it is obscure and hard to test; its confusion of contradiction with opposition offends formal logic; its triads can be forced on any material; its view of the state can justify authority.</li>\n</ul><div class=\"sumbox\"><p><strong>The Dialectical Method</strong></p>\n<p>- Before Hegel: Zeno, Socrates, Plato (highest science), Kant (antinomies), Fichte (thesis, antithesis, synthesis).</p>\n<p>- Hegel (1770–1831): Phenomenology (1807), Science of Logic, Encyclopaedia, Philosophy of Right (1820), Philosophy of History; absolute idealism; Geist; self-consciousness central to German Idealism (2025 MCQ).</p>\n<p>- Dialectic (2017; 2025; extract, §81): Understanding, negatively rational, speculative; Aufhebung (cancel, preserve, lift up); Being, Nothing, Becoming; master and slave; family, civil society, state; the true is the whole.</p>\n<p>- Why new (2025): against formal logic, Kant, dogmatic metaphysics; for history and unity.</p>\n<p>- History (2024; extract, Sibree): consciousness of freedom; one, some, all; cunning of reason; world-historical individuals; owl of Minerva; Kant (1784): regulative idea, unsocial sociability, cosmopolitan goal; contrast.</p>\n<p>- Marx turned it right side up; positivists rejected it; merits and weaknesses.</p>\n<p><strong>Remember:</strong> <em>Aufhebung cancels, preserves and lifts up at once.</em></p></div><h3>3. The Fallibilist Method: Karl Popper</h3><p><strong>Popper.</strong> Sir Karl Popper (1902–1994), born in Vienna, taught in New Zealand and at the London School of Economics. His works include <strong>The Logic of Scientific Discovery</strong> (German 1934, English 1959), <strong>The Open Society and Its Enemies</strong> (1945), <strong>The Poverty of Historicism</strong> (1957) and <strong>Conjectures and Refutations</strong> (1963). The term <strong>fallibilism</strong> comes from C. S. Peirce: the view that no belief is ever beyond possible error. Popper called his philosophy <strong>critical rationalism</strong>.</p><h3>The Problems Popper Addressed</h3><p>1. <strong>The problem of induction (Hume):</strong> no number of observed instances can prove a universal law; induction cannot be justified without circularity. Popper accepted Hume's argument and concluded that science does not rest on induction at all.</p><p>2. <strong>The problem of demarcation:</strong> what separates science from pseudo-science? The Vienna Circle answered with <strong>verifiability</strong>; Popper replied that universal laws can never be verified, yet theories such as astrology and some versions of Marxism and psychoanalysis can find confirmations everywhere.</p><h3>Falsifiability and the Method of Conjectures and Refutations (2018; 2019)</h3><ul>\n<li><strong>Asymmetry:</strong> no number of white swans verifies “all swans are white”, but one black swan refutes it. A valid deduction (modus tollens) runs from a false prediction to a false theory.</li>\n<li><strong>Criterion of demarcation:</strong> a theory is scientific if it is <strong>falsifiable</strong>, if it forbids certain observations and so can clash with experience. Falsifiability is a criterion of science, not of sense.</li>\n<li><strong>Conjectures (2024 MCQ):</strong> theories are bold, well-informed guesses, free creations of the mind, not conclusions drawn from observation.</li>\n<li><strong>Refutations:</strong> scientists should try hard to refute their theories, by tests of the predictions most likely to fail.</li>\n<li><strong>Corroboration:</strong> a theory that survives severe tests is corroborated, not proved; it remains open to future refutation.</li>\n<li><strong>The schema of growth:</strong> problem (P1) → tentative theory (TT) → error elimination (EE) → new problem (P2).</li>\n<li><strong>Bold theories:</strong> the more a theory forbids, the more it says and the more testable it is; high content and low probability go together.</li>\n<li><strong>Truth and verisimilitude:</strong> truth is the regulative aim; theories can come closer to the truth (verisimilitude) without certainty.</li>\n<li><strong>Example:</strong> Einstein predicted that the sun would deflect starlight, a risky prediction tested in the eclipse of 1919; had it failed, the theory would have been refuted. By contrast, Freud and Adler could explain any behaviour, which Popper saw as a weakness, not a strength.</li>\n<li><strong>Ad hoc rescues:</strong> to save a refuted theory by an untestable auxiliary assumption is to make it unscientific.</li>\n</ul><h3>Merits and Demerits (2019)</h3><p><strong>Merits:</strong></p><p>1. A clear answer to the problem of induction and the problem of demarcation.</p><p>2. An ethic of criticism: no authority, no final certainty; learn from mistakes.</p><p>3. It explains scientific progress as the replacement of theories by better ones.</p><p>4. It extends to society: the <strong>open society</strong> allows criticism and reform; <strong>piecemeal social engineering</strong> is preferable to utopian planning; historicism (Plato, Hegel, Marx) supports closed societies.</p><p><strong>Demerits:</strong></p><p>1. <strong>Duhem–Quine holism:</strong> a theory is tested with auxiliary hypotheses, so a failed prediction does not show which part is false.</p><p>2. <strong>Kuhn:</strong> in normal science, scientists do not drop a paradigm at the first anomaly; revolutions follow crises, not single refutations.</p><p>3. <strong>Lakatos:</strong> science advances by research programmes with a protected hard core; naive falsification would have killed Newton (the orbit of Uranus, resolved by the discovery of Neptune).</p><p>4. <strong>Feyerabend:</strong> no single method governs science (“anything goes”).</p><p>5. <strong>Probabilistic and existential statements</strong> (“there is a cure for cancer”) are not falsifiable in a strict sense, yet are scientific.</p><p>6. <strong>Corroboration and induction:</strong> critics say that to rely on a well-corroborated theory for the future is an inductive step in disguise.</p><p>7. <strong>Basic statements</strong> that refute theories are themselves accepted by decision, so falsification is never conclusive.</p><p><strong>The open society (2026 MCQ):</strong> the term was coined by Henri Bergson in The Two Sources of Morality and Religion (1932); Popper made it famous in 1945.</p><div class=\"sumbox\"><p><strong>The Fallibilist Method: Popper</strong></p>\n<p>- Popper (1902–1994): Logic of Scientific Discovery (1934/1959), Open Society (1945), Poverty of Historicism (1957), Conjectures and Refutations (1963); fallibilism (term from Peirce); critical rationalism.</p>\n<p>- Problems: induction (Hume); demarcation (against verifiability of the Vienna Circle).</p>\n<p>- Method (2018; 2019): asymmetry and modus tollens; falsifiability; conjectures as well-informed guesses (2024 MCQ); refutations; corroboration; P1 → TT → EE → P2; bold theories; verisimilitude; Einstein 1919 against Freud and Adler; no ad hoc rescues.</p>\n<p>- Merits: answers induction and demarcation, ethic of criticism, progress, open society and piecemeal engineering.</p>\n<p>- Demerits: Duhem–Quine, Kuhn, Lakatos (Uranus and Neptune), Feyerabend, probabilistic and existential statements, hidden induction, basic statements by decision.</p>\n<p>- Open society: term from Bergson (1932), made famous by Popper (2026 MCQ).</p>\n<p><strong>Remember:</strong> <em>for Popper a theory is scientific if it can be shown false.</em></p></div><h3>Past CSS Questions on Deductive, Dialectical and Fallibilist Methods</h3><table>\n\n<thead>\n<tr>\n<th><strong>Year</strong></th>\n<th><strong>Questions</strong></th>\n</tr>\n<tr>\n<th>2016</th>\n<th>Differentiate between the deductive and inductive methods</th>\n</tr>\n<tr>\n<th>2017</th>\n<th>What is dialectics? Explain the dialectical method of Hegel</th>\n</tr>\n<tr>\n<th>2018</th>\n<th>Popper's fallibilism; strengths and weaknesses of the deductive method</th>\n</tr>\n<tr>\n<th>2019</th>\n<th>Popper's logical method of science, its merits and demerits</th>\n</tr>\n<tr>\n<th>2020</th>\n<th>The place of doubt in the Cartesian method</th>\n</tr>\n<tr>\n<th>2021</th>\n<th>The deductive method (short note)</th>\n</tr>\n<tr>\n<th>2023</th>\n<th>Hegel and the anti-metaphysical movement (logical positivism)</th>\n</tr>\n<tr>\n<th>2024</th>\n<th>Weaknesses of the cogito and its influence; Hegel on world history as Spirit, against Kant; MCQ on Popper and conjectures</th>\n</tr>\n<tr>\n<th>2025</th>\n<th>Hegel's dialectic and why he needed a new method; MCQs on the four causes and German Idealism</th>\n</tr>\n<tr>\n<th>2026</th>\n<th>MCQs on mind–body dualism and the open society</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Model Answer Outlines</h3><p><strong>Question 1:</strong> Differentiate between the deductive and inductive methods. (CSS 2016)</p><p>1. <strong>Introduction (2 marks):</strong> logic and inference.</p><p>2. <strong>Deduction (5 marks):</strong> Aristotle, syllogism (extract), validity.</p><p>3. <strong>Induction (5 marks):</strong> Bacon, Mill, probability.</p><p>4. <strong>Comparison (6 marks):</strong> table.</p><p>5. <strong>Conclusion (2 marks):</strong> hypothetico-deductive unity.</p><p><strong>Question 2:</strong> Discuss the strengths and weaknesses of the deductive method. (CSS 2018)</p><p>1. <strong>Introduction (2 marks):</strong> definition and history.</p><p>2. <strong>Structure (4 marks):</strong> syllogism, rules.</p><p>3. <strong>Strengths (6 marks).</strong></p><p>4. <strong>Weaknesses (6 marks):</strong> Mill on petitio principii, Bacon, Hegel.</p><p>5. <strong>Conclusion (2 marks).</strong></p><p><strong>Question 3:</strong> Explain the place of doubt in the Cartesian method. (CSS 2020)</p><p>1. <strong>Introduction (2 marks):</strong> Descartes and the search for certainty.</p><p>2. <strong>Four rules (4 marks):</strong> extract.</p><p>3. <strong>Features and waves of doubt (6 marks).</strong></p><p>4. <strong>Cogito and the return to the world (6 marks):</strong> extract.</p><p>5. <strong>Evaluation (2 marks).</strong></p><p><strong>Question 4:</strong> Discuss the weaknesses of the cogito and its influence. (CSS 2024)</p><p>1. <strong>Introduction (2 marks):</strong> doubt and cogito.</p><p>2. <strong>Weaknesses (10 marks):</strong> seven points.</p><p>3. <strong>Influence (6 marks).</strong></p><p>4. <strong>Conclusion (2 marks).</strong></p><p><strong>Question 5:</strong> What is dialectics? Explain Hegel's dialectical method and why he needed it. (CSS 2017; 2025)</p><p>1. <strong>Introduction (2 marks):</strong> Zeno to Fichte.</p><p>2. <strong>Three moments and Aufhebung (6 marks):</strong> extract.</p><p>3. <strong>Examples (4 marks):</strong> Being, Nothing, Becoming; master and slave.</p><p>4. <strong>Why a new method (6 marks).</strong></p><p>5. <strong>Evaluation (2 marks).</strong></p><p><strong>Question 6:</strong> Hegel sees world history as the progress of Spirit; compare with Kant. (CSS 2024)</p><p>1. <strong>Introduction (2 marks).</strong></p><p>2. <strong>Hegel (8 marks):</strong> extract; stages; cunning of reason; state; owl of Minerva.</p><p>3. <strong>Kant (5 marks):</strong> 1784 essay.</p><p>4. <strong>Contrast and critique (5 marks):</strong> Kierkegaard, Marx, Popper.</p><p><strong>Question 7:</strong> Explain Popper's fallibilism and assess its merits and demerits. (CSS 2018; 2019)</p><p>1. <strong>Introduction (2 marks):</strong> Popper and Peirce.</p><p>2. <strong>Problems of induction and demarcation (4 marks).</strong></p><p>3. <strong>Method (6 marks):</strong> falsifiability, conjectures and refutations, Einstein.</p><p>4. <strong>Merits (3 marks).</strong></p><p>5. <strong>Demerits (5 marks):</strong> Duhem–Quine, Kuhn, Lakatos, Feyerabend.</p><h2 id=\"sources\">Sources and notes</h2><ol class=\"fns\"><li id=\"fn1\"><em>Aristotle, Prior Analytics, Book I, Part 1, trans. A. J. Jenkinson, in The Works of Aristotle, ed. W. D. Ross (Oxford: Clarendon Press, 1928), as printed in The Internet Classics Archive (Massachusetts Institute of Technology).</em> <a href=\"#fr1\" aria-label=\"Back\">↩</a></li><li id=\"fn2\"><em>René Descartes, Discourse on Method (1637), Part II, trans. John Veitch, as transcribed in Project Gutenberg eBook 59; the source italicizes *last*.</em> <a href=\"#fr2\" aria-label=\"Back\">↩</a></li><li id=\"fn3\"><em>Descartes, Discourse on Method, Part IV, trans. Veitch, Project Gutenberg eBook 59.</em> <a href=\"#fr3\" aria-label=\"Back\">↩</a></li><li id=\"fn4\"><em>G. W. F. Hegel, Encyclopaedia of the Philosophical Sciences, Part One: The Logic, Note to §81, trans. William Wallace, as transcribed by the Marxists Internet Archive.</em> <a href=\"#fr4\" aria-label=\"Back\">↩</a></li><li id=\"fn5\"><em>G. W. F. Hegel, The Philosophy of History, Introduction, trans. J. Sibree, as printed by McMaster University (History of Economic Thought archive).</em> <a href=\"#fr5\" aria-label=\"Back\">↩</a></li></ol>",
+"qs": [
+{
+"q": "There are ____________ causes operative in the Universe according to Aristotle.",
+"o": [
+"One",
+"Four",
+"Thirteen",
+"None of these"
+],
+"a": 1,
+"ex": "Aristotle names four causes: material, formal, efficient and final. The final cause, the purpose, makes his philosophy teleological.",
+"src": "Past paper: CSS 2025"
+},
+{
+"q": "“Self Consciousness” is the fundamental concept of:",
+"o": [
+"Dialectical Materialism",
+"Empiricism",
+"German Idealism",
+"None of these"
+],
+"a": 2,
+"ex": "From Kant and Fichte to Hegel, German Idealism takes the self-conscious subject as its central principle. Hegel describes history as Spirit that comes to know itself.",
+"src": "Past paper: CSS 2025"
+},
+{
+"q": "According to Karl Popper, 'Conjectures' are:",
+"o": [
+"Facts based on well-grounded observation",
+"Well-calculated laws",
+"Well-informed guesses",
+"Both (A) & (B)"
+],
+"a": 2,
+"ex": "For Popper, theories are bold guesses, free creations of the mind, later tested by attempts at refutation. His book Conjectures and Refutations appeared in 1963.",
+"src": "Past paper: CSS 2024"
+},
+{
+"q": "Mind-body dualism is the theory of:",
+"o": [
+"Kant",
+"Descartes",
+"Hobbes",
+"None of these"
+],
+"a": 1,
+"ex": "Descartes held that mind (thought) and body (extension) are two distinct substances. He placed their interaction in the pineal gland.",
+"src": "Past paper: CSS 2026"
+},
+{
+"q": "The term open society is coined by:",
+"o": [
+"Popper",
+"Bergson",
+"Gadamer",
+"None of these"
+],
+"a": 1,
+"ex": "Bergson introduced the open society in The Two Sources of Morality and Religion (1932). Popper made the term famous in The Open Society and Its Enemies (1945).",
+"src": "Past paper: CSS 2026"
+},
+{
+"q": "Deductive logic was introduced by:",
+"o": [
+"Pythagoras",
+"Plato",
+"Aristotle",
+"None of these"
+],
+"a": 2,
+"ex": "Aristotle founded formal deductive logic with the theory of the syllogism in the Prior Analytics. His logical works were later grouped as the Organon.",
+"src": "Past paper: CSS 2010"
+},
+{
+"q": "If in categorical syllogism the middle term is not distributed, it commits the fallacy of:",
+"o": [
+"Existential fallacy",
+"Undistributed Middle",
+"Illicit major",
+"None of these"
+],
+"a": 1,
+"ex": "The middle term must be distributed at least once, or the premises fail to link the extremes. Example: all dogs are animals; all cats are animals; so all cats are dogs.",
+"src": "Past paper: CSS 2010"
+},
+{
+"q": "Dialectical method was introduced in modern philosophy by:",
+"o": [
+"Kant",
+"Descartes",
+"Hegel",
+"None of these"
+],
+"a": 2,
+"ex": "Hegel made dialectic the method of his whole system of logic, nature and Spirit. Marx later turned the Hegelian dialectic into dialectical materialism.",
+"src": "Past paper: CSS 2010"
+},
+{
+"q": "In a valid deductive argument with true premises, the conclusion is:",
+"o": [
+"Always new",
+"Necessarily true",
+"Probable",
+"Possibly false"
+],
+"a": 1,
+"ex": "Validity guarantees that true premises cannot yield a false conclusion. A valid argument with true premises is called sound."
+},
+{
+"q": "The term that appears in both premises but not in the conclusion is the:",
+"o": [
+"Minor term",
+"Predicate term",
+"Major term",
+"Middle term"
+],
+"a": 3,
+"ex": "The middle term links the major and minor terms. In “All men are mortal; Socrates is a man”, the middle term is man."
+},
+{
+"q": "“No S is P” is which type of categorical proposition?",
+"o": [
+"E",
+"I",
+"A",
+"O"
+],
+"a": 0,
+"ex": "E is the universal negative. A is universal affirmative, I particular affirmative, O particular negative."
+},
+{
+"q": "The valid mood AAA in the first figure is called:",
+"o": [
+"Celarent",
+"Ferio",
+"Barbara",
+"Darii"
+],
+"a": 2,
+"ex": "Barbara has three universal affirmative propositions. Celarent is EAE, Darii AII and Ferio EIO."
+},
+{
+"q": "An argument with a valid form and true premises is:",
+"o": [
+"Cogent",
+"Strong",
+"Sound",
+"Inductive"
+],
+"a": 2,
+"ex": "Soundness requires both validity and true premises. Cogent and strong are terms for good inductive arguments."
+},
+{
+"q": "Which law of thought states that A cannot be both B and not-B in the same respect?",
+"o": [
+"Excluded middle",
+"Non-contradiction",
+"Sufficient reason",
+"Identity"
+],
+"a": 1,
+"ex": "The law of non-contradiction is the basic principle of Aristotelian logic. The law of excluded middle states that either A or not-A."
+},
+{
+"q": "The collection of the logical works of Aristotle is called:",
+"o": [
+"Organon",
+"Novum Organum",
+"Summa",
+"Analytica Nova"
+],
+"a": 0,
+"ex": "Organon means instrument; it includes the Categories, Prior and Posterior Analytics and Topics. Bacon titled his own work Novum Organum (New Organon) against it."
+},
+{
+"q": "Who argued that every syllogism commits petitio principii?",
+"o": [
+"J. S. Mill",
+"Leibniz",
+"Kant",
+"Descartes"
+],
+"a": 0,
+"ex": "Mill held that the general premise already assumes the conclusion, so the real inference runs from particulars to particulars. He made this criticism in A System of Logic (1843)."
+},
+{
+"q": "Which of these is the purpose of a statue in the theory of four causes?",
+"o": [
+"Material cause",
+"Efficient cause",
+"Formal cause",
+"Final cause"
+],
+"a": 3,
+"ex": "The final cause is the end or purpose for which an object exists. The bronze is the material cause and the sculptor the efficient cause."
+},
+{
+"q": "Descartes is called the father of:",
+"o": [
+"Existentialism",
+"Pragmatism",
+"Modern philosophy",
+"Empiricism"
+],
+"a": 2,
+"ex": "He turned philosophy toward the self and the problem of knowledge. He also founded analytic (coordinate) geometry."
+},
+{
+"q": "The first rule of the Cartesian method is to accept as true only what is:",
+"o": [
+"Observed",
+"Traditional",
+"Useful",
+"Clear and distinct"
+],
+"a": 3,
+"ex": "Descartes would accept only what was presented to his mind so clearly and distinctly as to exclude all doubt. The other rules are analysis, synthesis and enumeration."
+},
+{
+"q": "Discourse on Method was published in:",
+"o": [
+"1641",
+"1651",
+"1620",
+"1637"
+],
+"a": 3,
+"ex": "It appeared in 1637 with three essays: the Geometry, the Meteors and the Dioptrics. The Meditations followed in 1641."
+},
+{
+"q": "Which argument of Descartes makes even mathematics doubtful?",
+"o": [
+"The illusion of the senses",
+"The evil demon",
+"The wax argument",
+"The dream argument"
+],
+"a": 1,
+"ex": "A powerful deceiver might make him err when he adds two and three. The dream argument puts the physical world in doubt."
+},
+{
+"q": "The method of doubt in Descartes is best described as:",
+"o": [
+"Religious",
+"Methodical and provisional",
+"Empirical",
+"Sceptical and final"
+],
+"a": 1,
+"ex": "Doubt is a tool to reach a certainty beyond doubt, not a conclusion. It is also universal and hyperbolic."
+},
+{
+"q": "Which critic called the Cartesian mind “the ghost in the machine”?",
+"o": [
+"Gilbert Ryle",
+"Hume",
+"Arnauld",
+"Gassendi"
+],
+"a": 0,
+"ex": "Ryle used the phrase in The Concept of Mind (1949). Arnauld raised the objection of the Cartesian circle."
+},
+{
+"q": "The Cartesian circle refers to the charge that Descartes:",
+"o": [
+"Begins and ends with doubt",
+"Proves God by clear ideas and then uses God to guarantee clear ideas",
+"Confuses deduction with induction",
+"Proves the self by the body"
+],
+"a": 1,
+"ex": "Arnauld raised the objection in the Fourth Objections to the Meditations. Descartes replied that present clear intuitions need no divine guarantee."
+},
+{
+"q": "The formula thesis, antithesis, synthesis is usually credited to:",
+"o": [
+"Fichte",
+"Kant",
+"Marx",
+"Schelling"
+],
+"a": 0,
+"ex": "The triad is usually credited to Fichte; Hegel seldom used these terms. Hegel spoke instead of abstract, dialectical and speculative moments."
+},
+{
+"q": "The Hegelian term for a process that cancels, preserves and lifts up is:",
+"o": [
+"Aufhebung",
+"Verstand",
+"Dasein",
+"Weltgeist"
+],
+"a": 0,
+"ex": "Aufhebung is usually translated as sublation. In it no truth of the lower stage is simply lost."
+},
+{
+"q": "The first triad of the Logic of Hegel is:",
+"o": [
+"Art, religion, philosophy",
+"Family, civil society, state",
+"Being, Nothing, Becoming",
+"Thesis, antithesis, synthesis"
+],
+"a": 2,
+"ex": "Pure Being is empty and passes into Nothing; their truth is Becoming. Family, civil society, state is the triad of ethical life in the Philosophy of Right."
+},
+{
+"q": "“The true is the whole” is a principle of:",
+"o": [
+"Descartes",
+"Popper",
+"Aristotle",
+"Hegel"
+],
+"a": 3,
+"ex": "For Hegel truth is the complete system, not an isolated statement. The phrase comes from the preface to the Phenomenology of Spirit (1807)."
+},
+{
+"q": "For Hegel the History of the world is the progress of the consciousness of:",
+"o": [
+"God",
+"Reason",
+"Nature",
+"Freedom"
+],
+"a": 3,
+"ex": "In the Sibree translation: the progress of the consciousness of Freedom. One, some and all are free in the Oriental, Greek and Roman, and Germanic worlds."
+},
+{
+"q": "The image of the owl of Minerva that flies at dusk shows that, for Hegel, philosophy:",
+"o": [
+"Changes the world",
+"Rests on revelation",
+"Understands an age only when it has matured",
+"Predicts the future"
+],
+"a": 2,
+"ex": "Philosophy comes late and grasps an age in thought after the fact. The image appears in the preface to the Philosophy of Right (1820)."
+},
+{
+"q": "In the dialectic of master and slave, true independence is reached by the:",
+"o": [
+"Slave",
+"State",
+"Philosopher",
+"Master"
+],
+"a": 0,
+"ex": "Through labour and fear the slave shapes the world and reaches self-consciousness. The master depends on the recognition of the slave."
+},
+{
+"q": "Kant called the driver of progress in history:",
+"o": [
+"Class struggle",
+"Will to power",
+"Unsocial sociability",
+"Cunning of reason"
+],
+"a": 2,
+"ex": "In the essay of 1784, rivalry among humans drives the development of their capacities. The cunning of reason is a Hegelian idea."
+},
+{
+"q": "The term fallibilism was coined by:",
+"o": [
+"James",
+"Peirce",
+"Hume",
+"Popper"
+],
+"a": 1,
+"ex": "Peirce held that no belief is ever beyond possible error. Popper called his own version critical rationalism."
+},
+{
+"q": "The Logic of Scientific Discovery first appeared in German in:",
+"o": [
+"1922",
+"1963",
+"1945",
+"1934"
+],
+"a": 3,
+"ex": "Logik der Forschung appeared in 1934; the English version followed in 1959. The Open Society and Its Enemies appeared in 1945."
+},
+{
+"q": "In the view of Popper, the criterion of a scientific theory is:",
+"o": [
+"Verifiability",
+"Falsifiability",
+"Usefulness",
+"Simplicity"
+],
+"a": 1,
+"ex": "A theory is scientific if it forbids some observations and so can clash with experience. Verifiability was the criterion of the Vienna Circle."
+},
+{
+"q": "Popper cited which test as a model of a risky prediction?",
+"o": [
+"The fall of an apple",
+"The Michelson experiment",
+"The eclipse of 1919",
+"The discovery of Neptune"
+],
+"a": 2,
+"ex": "Einstein predicted that the sun would deflect starlight; failure would have refuted the theory. Popper contrasted it with Freud and Adler, whose theories fitted any behaviour."
+},
+{
+"q": "The objection that a hypothesis is never tested alone but with auxiliary assumptions is called the:",
+"o": [
+"Duhem–Quine thesis",
+"Is–ought gap",
+"Gettier problem",
+"Problem of evil"
+],
+"a": 0,
+"ex": "A failed prediction does not show which part of the system is false. It is a major objection to naive falsification."
+},
+{
+"q": "Who held that science advances through research programmes with a protected hard core?",
+"o": [
+"Feyerabend",
+"Kuhn",
+"Lakatos",
+"Carnap"
+],
+"a": 2,
+"ex": "Lakatos refined falsification so that a programme is judged by its progress over time. Kuhn spoke of paradigms and Feyerabend of epistemological anarchism."
+},
+{
+"q": "Popper preferred which approach to social reform?",
+"o": [
+"Revolution",
+"Historicism",
+"Utopian blueprints",
+"Piecemeal social engineering"
+],
+"a": 3,
+"ex": "He favoured small, testable reforms open to correction. He attacked historicism in Plato, Hegel and Marx."
+},
+{
+"q": "Which logical form does Popper use to move from a false prediction to a false theory?",
+"o": [
+"Induction by enumeration",
+"Modus ponens",
+"Modus tollens",
+"Affirmation of the consequent"
+],
+"a": 2,
+"ex": "If T then P; not P; so not T. Affirmation of the consequent, the move from success to truth, is invalid."
+}
+]
+},
+{
+"num": "III",
+"name": "Epistemology I: Rationalism",
+"notes": "<nav class=\"toc\"><b>In this chapter</b><ol><li><a href=\"#plato-descartes-spinoza-and-leibniz\">Plato, Descartes, Spinoza and Leibniz</a></li><li><a href=\"#1-rationalism-definition-and-main-theses\">1. Rationalism: Definition and Main Theses</a></li><li><a href=\"#5-leibniz\">5. Leibniz</a></li></ol></nav><h2 id=\"plato-descartes-spinoza-and-leibniz\">Plato, Descartes, Spinoza and Leibniz</h2><h3>Introduction</h3><p>Epistemology, the theory of knowledge, asks what knowledge is, where it comes from and how far it reaches. The CSS syllabus divides it into four schools: rationalism, empiricism, transcendentalism and intuitionism. This section covers <strong>rationalism</strong>, the view that reason, not the senses, is the chief source of knowledge. Its classical representatives are <strong>Plato</strong> in the ancient world and the three great continental rationalists of the seventeenth century: <strong>Descartes</strong>, <strong>Spinoza</strong> and <strong>Leibniz</strong>.</p><p>CSS questions: define rationalism (2019); Spinoza's three kinds of knowledge (2017); Leibniz's monadology (2023); Plato's metaphysics and the sensible world as a copy of the Ideas (2025); Plato's political views (2019); the Idea of the Good (2019); MCQs on Spinoza (2025), Leibniz (2025; 2026) and Plato (2026).</p><p>The texts used here are in the public domain: Plato in the translation of Benjamin Jowett, Spinoza in the translation of R. H. M. Elwes (1883) and Leibniz in the translation of Robert Latta (1898).</p><h3>Central Points</h3><ul>\n<li><strong>Rationalism (2019):</strong> definition, theses, distinctions (a priori and a posteriori, necessary and contingent).</li>\n<li><strong>Plato:</strong> knowledge and opinion, the divided line, the cave (extract), recollection, the Forms and the sensible copy (2025), the Good (2019), politics (2019; 2026 MCQ).</li>\n<li><strong>Descartes:</strong> innate ideas, the wax, the ontological argument.</li>\n<li><strong>Spinoza:</strong> one substance (extract; 2025 MCQ), God or Nature, three kinds of knowledge (extracts; 2017).</li>\n<li><strong>Leibniz:</strong> monads (extracts; 2023; 2025 and 2026 MCQs), two principles, pre-established harmony, best possible world, veined marble.</li>\n<li><strong>Comparison and critique</strong> of rationalism.</li>\n</ul><h2 id=\"1-rationalism-definition-and-main-theses\">1. Rationalism: Definition and Main Theses</h2><p><strong>Rationalism</strong> (Latin ratio, reason) is the epistemological view that reason is the primary source and test of knowledge, and that some knowledge is independent of sense experience. Its opposite is <strong>empiricism</strong>, which derives all knowledge from experience (Section IV).</p><h3>Main Theses</h3><p>1. <strong>Primacy of reason:</strong> reason, not perception, gives certain knowledge; the senses give only opinion or confused ideas.</p><p>2. <strong>Innate ideas:</strong> the mind is born with certain ideas or principles (God, self, substance, the axioms of logic and mathematics).</p><p>3. <strong>A priori knowledge:</strong> some truths are known independently of experience.</p><p>4. <strong>Necessary and universal truths:</strong> knowledge proper is necessary and universal, like the truths of mathematics, which experience alone cannot supply.</p><p>5. <strong>Deductive method:</strong> philosophy should proceed like geometry, from self-evident axioms to demonstrated conclusions (Descartes; Spinoza, Ethics “in geometrical order”).</p><p>6. <strong>Metaphysical systems:</strong> reason can know the ultimate nature of reality, beyond the reach of the senses (substance, God, the soul).</p><h3>Key Distinctions</h3><table>\n\n<thead>\n<tr>\n<th><strong>Distinction</strong></th>\n<th><strong>Explanation</strong></th>\n</tr>\n<tr>\n<th>A priori and a posteriori</th>\n<th>Known independently of experience (2 + 2 = 4) against known through experience (water boils at 100°C)</th>\n</tr>\n<tr>\n<th>Necessary and contingent</th>\n<th>True in every possible case (a triangle has three sides) against true but could have been otherwise (Lahore is in Pakistan)</th>\n</tr>\n<tr>\n<th>Truths of reason and truths of fact (Leibniz)</th>\n<th>Necessary truths whose opposite is a contradiction against contingent truths that rest on the principle of sufficient reason</th>\n</tr>\n<tr>\n<th>Relations of ideas and matters of fact (Hume)</th>\n<th>The empiricist version of the same distinction (Section IV)</th>\n</tr>\n<tr>\n<th>Analytic and synthetic (Kant)</th>\n<th>The predicate is contained in the subject against the predicate adds to it; Kant asks whether synthetic a priori knowledge is possible (Section V)</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Rationalism and Empiricism</h3><table>\n\n<thead>\n<tr>\n<th><strong>Point</strong></th>\n<th><strong>Rationalism</strong></th>\n<th><strong>Empiricism</strong></th>\n</tr>\n<tr>\n<th>Source of knowledge</th>\n<th>Reason</th>\n<th>Sense experience</th>\n</tr>\n<tr>\n<th>Ideas</th>\n<th>Some are innate</th>\n<th>None innate; the mind is a blank tablet (Locke)</th>\n</tr>\n<tr>\n<th>Model</th>\n<th>Mathematics</th>\n<th>Natural science</th>\n</tr>\n<tr>\n<th>Method</th>\n<th>Deduction</th>\n<th>Induction and observation</th>\n</tr>\n<tr>\n<th>Certainty</th>\n<th>Necessary truths possible about reality</th>\n<th>Knowledge of fact is only probable</th>\n</tr>\n<tr>\n<th>Thinkers</th>\n<th>Plato, Descartes, Spinoza, Leibniz</th>\n<th>Locke, Berkeley, Hume</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>2. Plato's Theory of Knowledge</h3><p><strong>Plato.</strong> Plato (427–347 BC), pupil of Socrates, founded the <strong>Academy</strong> in Athens about 387 BC, the first institution of higher education in the West, where Aristotle studied for twenty years. He wrote dialogues, most with Socrates as the chief speaker: early (Apology, Euthyphro, Crito), middle (Meno, Phaedo, Symposium, Republic) and late (Theaetetus, Parmenides, Timaeus, Laws).</p><h3>What Knowledge Is Not: the Theaetetus</h3><p>The Theaetetus tests three definitions of knowledge:</p><p>1. <strong>Knowledge is perception:</strong> Plato links this with Protagoras (“man is the measure of all things”) and Heraclitus (all is flux); if each perception is true for its perceiver, no one can be wrong and there is no expert, which is absurd.</p><p>2. <strong>Knowledge is true belief:</strong> a jury persuaded by rhetoric may hold a true belief without knowledge.</p><p>3. <strong>Knowledge is true belief with an account (logos):</strong> the dialogue fails to find a satisfactory sense of account, but this definition became the classical analysis of knowledge as <strong>justified true belief</strong>.</p><h3>Knowledge and Opinion: the Divided Line</h3><p>In Republic V, Plato distinguishes <strong>knowledge</strong> (episteme), which is infallible and concerns what fully is, from <strong>opinion</strong> (doxa), which can err and concerns the changeable world of the senses. In Republic VI he divides reality and cognition into four levels:</p><table>\n\n<thead>\n<tr>\n<th><strong>State of mind</strong></th>\n<th><strong>Objects</strong></th>\n<th><strong>Realm</strong></th>\n</tr>\n<tr>\n<th>Imagination (eikasia)</th>\n<th>Shadows, reflections, images</th>\n<th>Visible: opinion (doxa)</th>\n</tr>\n<tr>\n<th>Belief (pistis)</th>\n<th>Physical objects, animals, artefacts</th>\n<th>Visible: opinion (doxa)</th>\n</tr>\n<tr>\n<th>Thought (dianoia)</th>\n<th>Mathematical objects, reached from assumptions with the aid of diagrams</th>\n<th>Intelligible: knowledge (episteme)</th>\n</tr>\n<tr>\n<th>Intelligence (noesis)</th>\n<th>The Forms, up to the Form of the Good, grasped by dialectic without images</th>\n<th>Intelligible: knowledge (episteme)</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>The Allegory of the Cave</h3><p>In Republic VII, Plato illustrates the ascent from opinion to knowledge:</p><blockquote>\n<p><em>And now, I said, let me show in a figure how far our nature is enlightened or unenlightened:—Behold! human beings living in a underground den, which has a mouth open towards the light and reaching all along the den; here they have been from their childhood, and have their legs and necks chained so that they cannot move, and can only see before them, being prevented by the chains from turning round their heads.</em><sup><a href=\"#fn1\" id=\"fr1\">1</a></sup></p>\n</blockquote><p>Behind the prisoners a fire burns; between fire and prisoners, men carry objects along a wall, and the prisoners see only the shadows on the wall in front of them. Plato concludes:</p><blockquote>\n<p><em>To them, I said, the truth would be literally nothing but the shadows of the images.</em><sup><a href=\"#fn2\" id=\"fr2\">2</a></sup></p>\n</blockquote><p><strong>Interpretation:</strong></p><p>1. The <strong>prisoners</strong> are ordinary people, who take appearances for reality.</p><p>2. The <strong>shadows</strong> stand for images and opinions; the <strong>objects</strong> carried along the wall for physical objects.</p><p>3. The <strong>release</strong> of one prisoner, painful at first, is education: the turn of the whole soul from the visible to the intelligible.</p><p>4. The <strong>world outside</strong> is the realm of Forms; the <strong>sun</strong> is the Form of the Good, source of both truth and being.</p><p>5. The <strong>return</strong> to the cave is the duty of the philosopher to rule; the prisoners may mock or even kill him (an echo of the death of Socrates).</p><h3>Recollection (Anamnesis)</h3><p>In the Meno and the Phaedo, Plato argues that the soul existed before birth and knew the Forms; all knowledge is recollection of what the soul already knows. The slave boy who works out a geometrical truth by questions alone shows that such knowledge was within him. We judge sensible objects equal or unequal, beautiful or ugly, by a standard (perfect Equality, Beauty itself) that no sensible object supplies: this is the root of the rationalist doctrine of innate ideas.</p><h3>The Theory of Forms and the Sensible World (2025)</h3><p><strong>Features of the Forms (Ideas):</strong></p><p>1. <strong>Eternal and changeless:</strong> they neither come into existence nor perish.</p><p>2. <strong>Perfect:</strong> each is the pure, complete instance of its quality (Beauty itself, Justice itself).</p><p>3. <strong>Universal:</strong> one Form for each class of objects that share a name.</p><p>4. <strong>Intelligible:</strong> known by reason, not perceived by the senses.</p><p>5. <strong>Independent:</strong> they exist in themselves, not in minds or in objects (the “two worlds” view).</p><p><strong>The sensible world as a copy:</strong> physical objects are imperfect, changeable copies of the Forms. They <strong>participate</strong> in the Forms (a beautiful face participates in Beauty) or <strong>imitate</strong> them. In the Timaeus a divine craftsman (Demiurge) shapes the world after the eternal model of the Forms. The sensible world is thus real but less real than the Forms: it is a world of change, not of true being. Art, which copies sensible objects, stands at a third remove from truth (Republic X).</p><p><strong>Purposes of the theory:</strong></p><ul>\n<li><strong>Epistemological:</strong> to explain how certain, universal knowledge is possible in a world of change.</li>\n<li><strong>Metaphysical:</strong> to explain why many objects share one quality.</li>\n<li><strong>Ethical and political:</strong> to provide absolute standards of justice and goodness.</li>\n</ul><p><strong>Aristotle's criticisms:</strong></p><p>1. <strong>Separation:</strong> the Forms, apart from objects, cannot explain them; universals exist in particulars.</p><p>2. <strong>The third man:</strong> if a man and the Form of Man share a likeness, a third Form is needed for that likeness, and so on to infinity (an argument Plato himself raised in the Parmenides).</p><p>3. <strong>No explanation of change:</strong> the Forms are static and do not cause motion or generation.</p><p>4. <strong>Empty metaphor:</strong> to say that objects participate in Forms is poetic language, not explanation.</p><h3>The Idea of the Good (2019)</h3><p>In the analogy of the sun (Republic VI), the Good is to the intelligible world as the sun is to the visible: the sun gives light, by which eyes see, and also growth and life; the Good gives truth to the Forms and the power of knowledge to the mind, and is the source of their being, though it is itself “beyond being” in dignity and power. As an ethical theory, the Good is the final object of all desire and the standard of every virtue; to know it is to act well (virtue is knowledge). Critics point out that Plato never defines the Good, and Aristotle objected that there is no single Good common to all goods, and that a separate Good would be useless for practical life.</p><h3>Plato's Political Views (2019; 2026 MCQ)</h3><ul>\n<li><strong>Politics under morality:</strong> the purpose of the state is justice and the virtue of its citizens, so politics must obey morality (2026 MCQ).</li>\n<li><strong>Three classes</strong>, matched to three parts of the soul: rulers or guardians (reason, wisdom), auxiliaries or soldiers (spirit, courage), and producers (appetite, moderation).</li>\n<li><strong>Justice</strong> is harmony: each class does its own work and does not meddle with the others.</li>\n<li><strong>Philosopher-kings:</strong> unless philosophers become kings, or kings philosophers, there will be no end to the troubles of states.</li>\n<li><strong>Communism of the guardians:</strong> no private property or private family for the class of rulers, so that they serve the whole.</li>\n<li><strong>Education:</strong> a long course of music, gymnastics, mathematics and dialectic selects the rulers; women can be guardians.</li>\n<li><strong>Decline of constitutions:</strong> aristocracy degenerates into timocracy, oligarchy, democracy and finally tyranny.</li>\n<li><strong>Laws:</strong> in his late work, Plato accepts the rule of law as the second-best state.</li>\n<li><strong>Criticism:</strong> Aristotle defended private property and the family; Popper attacked the Republic as a blueprint for a closed, totalitarian society.</li>\n</ul><div class=\"sumbox\"><p><strong>Rationalism and Plato</strong></p>\n<p>- Rationalism (2019): reason as primary source; innate ideas; a priori, necessary and universal truths; deduction; metaphysics; distinctions (a priori, necessary, truths of reason, analytic); against empiricism (table).</p>\n<p>- Plato (427–347 BC): Academy (387 BC); Theaetetus (perception, true belief, true belief with an account); knowledge against opinion; divided line (eikasia, pistis, dianoia, noesis).</p>\n<p>- Cave (extracts, Jowett): prisoners, shadows, release as education, the sun as the Good, return as duty to rule.</p>\n<p>- Recollection (Meno, Phaedo): root of innate ideas.</p>\n<p>- Forms (2025): eternal, perfect, universal, intelligible, independent; sensible copies by participation and imitation; Demiurge (Timaeus); third remove (art); Aristotle (separation, third man, change, metaphor).</p>\n<p>- Good (2019): analogy of the sun; source of truth and being; ethical aim; critique.</p>\n<p>- Politics (2019; 2026 MCQ): morality over politics; three classes; justice as harmony; philosopher-kings; communism of guardians; education; decline of constitutions; Laws; Aristotle and Popper.</p>\n<p><strong>Remember:</strong> <em>for Plato the sensible world is a changeable copy of the eternal Forms.</em></p></div><h3>3. Descartes as a Rationalist</h3><p>Section II treated the method and doubt of Descartes; here we note his rationalist theory of ideas.</p><p><strong>Three kinds of ideas (Third Meditation):</strong></p><p>1. <strong>Innate:</strong> born with the mind (God, self, thought, truth, the principles of mathematics).</p><p>2. <strong>Adventitious:</strong> which seem to come from outside through the senses (heat, the sound of a bell).</p><p>3. <strong>Factitious:</strong> made by the mind itself (mermaids, the hippogriff).</p><p><strong>The wax argument (Second Meditation):</strong> a piece of wax fresh from the honeycomb has a certain colour, shape, smell and hardness; brought near the fire, all these sensible qualities change, yet it is the same wax. What remains is a body extended, flexible and changeable, which can take more shapes than imagination can picture. So the wax is known not by the senses or the imagination but by an inspection of the mind alone. The lesson: even bodies are known by the intellect, and the mind is better known than the body.</p><p><strong>Clear and distinct ideas</strong> are the criterion of truth; mathematics is the model of knowledge; the essence of matter is extension, known by reason, not colour or taste, which are confused sensations.</p><p><strong>The ontological argument (Fifth Meditation):</strong> existence belongs to the essence of a supremely perfect entity as necessarily as three angles equal to two right angles belong to the essence of a triangle; so God exists. Kant later objected that existence is not a real predicate.</p><p><strong>Criticism:</strong> Locke denied innate ideas: children and idiots show no awareness of them, and universal assent, even if it existed, could be explained otherwise (Section IV).</p><h3>4. Spinoza</h3><p><strong>Life and works.</strong> Baruch (Benedict) de Spinoza (1632–1677), born in Amsterdam to a Portuguese Jewish family, was excommunicated by the Jewish community in 1656 for his views. He lived simply as a lens grinder, refused a professorship at Heidelberg to keep his freedom of thought, and died of a lung disease at 44. His works include the <strong>Theological-Political Treatise</strong> (1670), a pioneer of biblical criticism and freedom of thought, and the <strong>Ethics, Demonstrated in Geometrical Order</strong> (published 1677), set out like Euclid in definitions, axioms, propositions and proofs.</p><h3>Substance, God or Nature (2025 MCQ)</h3><p>Spinoza begins with a definition of substance:</p><blockquote>\n<p><em>By substance, I mean that which is in itself, and is conceived through itself: in other words, that of which a conception can be formed independently of any other conception.</em><sup><a href=\"#fn3\" id=\"fr3\">3</a></sup></p>\n</blockquote><p>From this definition he argues:</p><p>1. <strong>Only one substance exists:</strong> a substance cannot be produced by another, and two substances cannot share an attribute; an infinite substance with all attributes leaves room for no other. Reality is one (<strong>monism</strong>; 2025 MCQ).</p><p>2. <strong>God or Nature (Deus sive Natura):</strong> this one substance is God, who is identical with Nature. God is not a person who creates the world by will, but the immanent cause of all that exists (<strong>pantheism</strong>).</p><p>3. <strong>Attributes:</strong> the substance has infinite attributes, of which we know two: <strong>thought</strong> and <strong>extension</strong>.</p><p>4. <strong>Modes:</strong> individual objects, bodies and minds, are modifications (modes) of the one substance.</p><p>5. <strong>Natura naturans and natura naturata:</strong> nature as active cause (God as substance and attributes) and nature as effect (the system of modes).</p><p>6. <strong>Parallelism:</strong> mind and body are one and the same reality expressed under two attributes; “the order and connection of ideas is the same as the order and connection of things”. This dissolves the Cartesian problem of interaction.</p><p>7. <strong>Determinism:</strong> all events follow from the necessity of the divine nature; there is no free will and no purpose in nature. Final causes are human fictions.</p><h3>The Three Kinds of Knowledge (2017)</h3><p>In Part II of the Ethics, Spinoza distinguishes three kinds of knowledge:</p><p>1. <strong>Knowledge of the first kind: opinion or imagination.</strong> It comes from vague, random sense experience and from signs (hearsay, words). Its ideas are <strong>inadequate</strong>, partial and confused.</p><p>2. <strong>Knowledge of the second kind: reason.</strong> It rests on common notions (properties shared by all bodies, such as extension and motion) and adequate ideas of the properties of objects. It is general and demonstrative, like the laws of physics and the proofs of geometry.</p><p>3. <strong>Knowledge of the third kind: intuition.</strong> Spinoza defines it thus:</p><blockquote>\n<p><em>Besides these two kinds of knowledge, there is, as I will hereafter show, a third kind of knowledge, which we will call intuition. This kind of knowledge proceeds from an adequate idea of the absolute essence of certain attributes of God to the adequate knowledge of the essence of things.</em><sup><a href=\"#fn4\" id=\"fr4\">4</a></sup></p>\n</blockquote><p><strong>Spinoza's example:</strong> given the numbers 1, 2 and 3, find a fourth proportional. A merchant multiplies 2 by 3 and divides by 1 because a teacher told him so or because the rule worked before (first kind); a mathematician applies the proof in Euclid on proportionals (second kind); but anyone sees at a glance that the answer is 6, because 1 is to 2 as 3 is to 6 (third kind).</p><p><strong>Truth and error:</strong></p><blockquote>\n<p><em>PROP. XLI. Knowledge of the first kind is the only source of falsity, knowledge of the second and third kinds is necessarily true.</em><sup><a href=\"#fn5\" id=\"fr5\">5</a></sup></p>\n</blockquote><p><strong>Ethical significance:</strong></p><p>1. The mind passes from bondage to the passions (confused ideas) to freedom through adequate ideas.</p><p>2. Intuitive knowledge sees the world <strong>under the aspect of eternity</strong> (sub specie aeternitatis), as it follows from God.</p><p>3. It gives rise to the <strong>intellectual love of God</strong> (amor Dei intellectualis), the highest happiness and blessedness of the mind (Part V).</p><p>4. <strong>Freedom is the knowledge of necessity:</strong> a free man acts from reason, not from external causes.</p><p><strong>Evaluation:</strong> Spinoza gives a bold, consistent rationalism, and his naturalism anticipates modern science and secular ethics; but his geometrical method assumes its definitions, his denial of free will and of purpose troubles moral sense, and his God seemed to many contemporaries no God at all (he was called an atheist; Novalis called him a “God-intoxicated man”).</p><div class=\"sumbox\"><p><strong>Descartes and Spinoza</strong></p>\n<p>- Descartes: innate, adventitious and factitious ideas; wax argument (known by the mind alone); clear and distinct ideas; ontological argument (Kant: existence not a predicate); Locke against innate ideas.</p>\n<p>- Spinoza (1632–1677): excommunicated 1656; lens grinder; Theological-Political Treatise (1670); Ethics (1677) in geometrical order.</p>\n<p>- Substance (extract, Def. III): one substance (monism, 2025 MCQ); God or Nature; pantheism; thought and extension; modes; natura naturans and naturata; parallelism; determinism.</p>\n<p>- Three kinds (2017; extracts): imagination (inadequate), reason (common notions), intuition (from attributes of God to essences); example 1, 2, 3 → 6; Prop. XLI on falsity.</p>\n<p>- Ethics: from passions to freedom; sub specie aeternitatis; intellectual love of God; freedom as knowledge of necessity; evaluation.</p>\n<p><strong>Remember:</strong> <em>for Spinoza only knowledge of the first kind can be false.</em></p></div><h2 id=\"5-leibniz\">5. Leibniz</h2><h3>Life and Works</h3><p>Gottfried Wilhelm Leibniz (1646–1716), German philosopher, mathematician, lawyer and diplomat, invented the calculus independently of Newton, designed a machine for calculation and dreamed of a universal logical language. His philosophical works include the <strong>Discourse on Metaphysics</strong> (1686), the <strong>New Essays on Human Understanding</strong> (composed about 1704, a reply to Locke), the <strong>Theodicy</strong> (1710) and the <strong>Monadology</strong> (1714).</p><h3>The Monads (2023; 2025 and 2026 MCQs)</h3><p>The Monadology opens with a definition:</p><blockquote>\n<p><em>The Monad, of which we shall here speak, is nothing but a simple substance, which enters into compounds. By 'simple' is meant 'without parts.'</em><sup><a href=\"#fn6\" id=\"fr6\">6</a></sup></p>\n</blockquote><p><strong>Features of monads:</strong></p><p>1. <strong>Simple:</strong> without parts, extension or shape; they are the true atoms of nature, centres of force, not matter.</p><p>2. <strong>Indestructible:</strong> they can begin only by creation and end only by annihilation.</p><p>3. <strong>Windowless:</strong> no monad acts on another.</p><blockquote>\n<p><em>The Monads have no windows, through which anything could come in or go out.</em><sup><a href=\"#fn7\" id=\"fr7\">7</a></sup></p>\n</blockquote><p>4. <strong>Perception and appetition:</strong> each monad has perceptions (inner states that represent the whole universe from its point of view) and appetition (the tendency from one perception to the next). Each is a mirror of the universe, alive and active.</p><p>5. <strong>Unique:</strong> no two monads are exactly alike (<strong>identity of indiscernibles</strong>).</p><p>6. <strong>Hierarchy:</strong> bare monads (with unconscious perceptions), souls (with memory and sensation, in animals) and rational souls or spirits (with apperception, self-consciousness and knowledge of eternal truths), up to God, the supreme monad. Leibniz thus discovered unconscious perceptions (“petites perceptions”).</p><h3>Two Great Principles</h3><p>1. <strong>The principle of contradiction:</strong> we judge false what involves a contradiction and true what is opposed to the false. It governs <strong>truths of reason</strong>, which are necessary (the truths of mathematics and logic).</p><p>2. <strong>The principle of sufficient reason:</strong> no fact is real and no statement true unless there is a sufficient reason why it is so and not otherwise, though we usually cannot know these reasons. It governs <strong>truths of fact</strong>, which are contingent; the ultimate sufficient reason of the world is God.</p><h3>Pre-established Harmony (2025 MCQ)</h3><p>If monads do not act on one another, how do mind and body agree? Leibniz answers:</p><blockquote>\n<p><em>These principles have given me a way of explaining naturally the union or rather the mutual agreement [conformité] of the soul and the organic body. The soul follows its own laws, and the body likewise follows its own laws; and they agree with each other in virtue of the pre-established harmony between all substances, since they are all representations of one and the same universe.</em><sup><a href=\"#fn8\" id=\"fr8\">8</a></sup></p>\n</blockquote><p>Leibniz compared mind and body to two clocks, set by a perfect craftsman to keep exact time without any connection between them. The harmony was established by God at creation; it differs from Cartesian interaction and from the occasionalism of Malebranche, where God intervenes at each moment.</p><h3>The Best of All Possible Worlds</h3><p>God, who is supremely good, wise and powerful, chose among infinite possible worlds the best one, the world with the greatest variety and the greatest order. Evil exists because a world without it would be less good overall (the <strong>Theodicy</strong>, 1710). Voltaire mocked this optimism in Candide (1759) through Dr Pangloss.</p><h3>Innate Ideas: the Veined Marble</h3><p>Against Locke's blank tablet, Leibniz argued in the New Essays that the mind is like a block of marble with veins that mark out the shape of a statue: the ideas and truths are innate as inclinations, dispositions and virtualities, which experience draws out. He accepted the empiricist maxim “nothing is in the intellect that was not first in the senses” with the famous addition: “except the intellect itself”.</p><h3>Evaluation of the Monadology (2023)</h3><ul>\n<li><strong>Merits:</strong> a dynamic view of substance as force that anticipates modern physics; the discovery of unconscious perceptions; a powerful principle of sufficient reason; a reconciliation of mechanism with purpose.</li>\n<li><strong>Criticisms:</strong> windowless monads make real interaction and the reality of space and bodies hard to understand; pre-established harmony seems to destroy freedom; the best possible world is hard to reconcile with the extent of evil (Voltaire); Russell held that the system rests on the logic of subject and predicate.</li>\n</ul><h3>Comparison of the Three Rationalists</h3><table>\n\n<thead>\n<tr>\n<th><strong>Point</strong></th>\n<th><strong>Descartes</strong></th>\n<th><strong>Spinoza</strong></th>\n<th><strong>Leibniz</strong></th>\n</tr>\n<tr>\n<th>Number of substances</th>\n<th>Three kinds: God, mind, matter (dualism)</th>\n<th>One: God or Nature (monism)</th>\n<th>Infinitely many monads (pluralism)</th>\n</tr>\n<tr>\n<th>Mind and body</th>\n<th>Interaction via the pineal gland</th>\n<th>Parallelism: two attributes of one substance</th>\n<th>Pre-established harmony</th>\n</tr>\n<tr>\n<th>God</th>\n<th>Transcendent creator, guarantor of truth</th>\n<th>Immanent: identical with Nature</th>\n<th>Supreme monad; chooses the best world</th>\n</tr>\n<tr>\n<th>Freedom</th>\n<th>Free will</th>\n<th>Determinism; freedom as knowledge of necessity</th>\n<th>Contingent but determined; spontaneity</th>\n</tr>\n<tr>\n<th>Knowledge</th>\n<th>Clear and distinct ideas; innate ideas</th>\n<th>Three kinds; intuition highest</th>\n<th>Truths of reason and of fact; veined marble</th>\n</tr>\n<tr>\n<th>Key work</th>\n<th>Meditations (1641)</th>\n<th>Ethics (1677)</th>\n<th>Monadology (1714)</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Criticism of Rationalism</h3><p>1. <strong>Empiricist objection:</strong> there are no innate ideas; all ideas come from experience (Locke); reason alone cannot prove matters of fact (Hume).</p><p>2. <strong>Rival systems:</strong> rationalists reached opposite conclusions (one substance, two, infinitely many) by pure reason, which suggests reason alone cannot settle metaphysics.</p><p>3. <strong>Kant:</strong> concepts without intuitions are empty; reason that goes beyond experience falls into antinomies; the rationalists confused thought with knowledge of reality.</p><p>4. <strong>Science:</strong> modern science grew from experiment, not deduction from axioms.</p><p>5. <strong>Permanent contribution:</strong> the importance of mathematics and logic, a priori knowledge, and the active role of the mind in knowledge, which Kant combined with empiricism.</p><div class=\"sumbox\"><p><strong>Leibniz and the Rationalists Compared</strong></p>\n<p>- Leibniz (1646–1716): calculus; Discourse (1686), New Essays (about 1704), Theodicy (1710), Monadology (1714).</p>\n<p>- Monads (2023; 2025 and 2026 MCQs; extracts §1, §7): simple, indestructible, windowless; perception and appetition; mirrors of the universe; identity of indiscernibles; hierarchy to God; petites perceptions.</p>\n<p>- Principles: contradiction (truths of reason); sufficient reason (truths of fact).</p>\n<p>- Pre-established harmony (extract §78; 2025 MCQ): two clocks; against interaction and occasionalism.</p>\n<p>- Best of all possible worlds (Theodicy; Voltaire, Candide); veined marble; “except the intellect itself”.</p>\n<p>- Evaluation: force, unconscious perceptions, sufficient reason; windowless problem, freedom, evil, Russell.</p>\n<p>- Comparison table: dualism, monism, pluralism; interaction, parallelism, harmony.</p>\n<p>- Criticism: Locke, Hume, rival systems, Kant, science; permanent contribution.</p>\n<p><strong>Remember:</strong> <em>Descartes is a dualist, Spinoza a monist and Leibniz a pluralist.</em></p></div><h3>Past CSS Questions on Rationalism</h3><table>\n\n<thead>\n<tr>\n<th><strong>Year</strong></th>\n<th><strong>Questions</strong></th>\n</tr>\n<tr>\n<th>2017</th>\n<th>Spinoza's three kinds of knowledge (short note)</th>\n</tr>\n<tr>\n<th>2019</th>\n<th>Define rationalism (with idealism, realism, empiricism, pragmatism, utilitarianism); Idea of the Good as ethical theory; Plato's political views (short note)</th>\n</tr>\n<tr>\n<th>2023</th>\n<th>Leibniz's monadology</th>\n</tr>\n<tr>\n<th>2025</th>\n<th>Plato's metaphysics: the sensible world as a copy of the Ideas; MCQs on Spinoza and monism, Leibniz and pre-established harmony</th>\n</tr>\n<tr>\n<th>2026</th>\n<th>MCQs on Leibniz and monads, Plato and politics under morality</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Model Answer Outlines</h3><p><strong>Question 1:</strong> Define rationalism and explain its main theses. (CSS 2019)</p><p>1. <strong>Definition (3 marks):</strong> ratio; opposite of empiricism.</p><p>2. <strong>Theses (8 marks):</strong> six points with thinkers.</p><p>3. <strong>Distinctions (4 marks):</strong> table.</p><p>4. <strong>Comparison and critique (5 marks).</strong></p><p><strong>Question 2:</strong> Explain Plato's metaphysics. How is the sensible world a copy of the Ideas? (CSS 2025)</p><p>1. <strong>Introduction (2 marks):</strong> Plato and the problem of change.</p><p>2. <strong>Features of the Forms (5 marks).</strong></p><p>3. <strong>Divided line and cave (5 marks):</strong> extracts.</p><p>4. <strong>Copy, participation, Demiurge (5 marks).</strong></p><p>5. <strong>Aristotle's criticisms (3 marks).</strong></p><p><strong>Question 3:</strong> Discuss the Idea of the Good as an ethical theory. (CSS 2019)</p><p>1. <strong>Introduction (2 marks):</strong> Republic VI and VII.</p><p>2. <strong>Analogy of the sun (6 marks).</strong></p><p>3. <strong>Good as aim of life and standard of virtue (6 marks).</strong></p><p>4. <strong>Criticisms (4 marks):</strong> Aristotle.</p><p>5. <strong>Conclusion (2 marks).</strong></p><p><strong>Question 4:</strong> Explain Spinoza's three kinds of knowledge. (CSS 2017)</p><p>1. <strong>Introduction (3 marks):</strong> Ethics; substance (extract).</p><p>2. <strong>Three kinds (10 marks):</strong> extracts; example 1, 2, 3 → 6.</p><p>3. <strong>Truth and error (3 marks):</strong> Prop. XLI.</p><p>4. <strong>Ethical significance (4 marks).</strong></p><p><strong>Question 5:</strong> Critically explain Leibniz's monadology. (CSS 2023)</p><p>1. <strong>Introduction (2 marks):</strong> Leibniz and the problem of substance.</p><p>2. <strong>Monads (8 marks):</strong> extracts; features; hierarchy.</p><p>3. <strong>Principles and pre-established harmony (5 marks):</strong> extract.</p><p>4. <strong>Evaluation (5 marks).</strong></p><h2 id=\"sources\">Sources and notes</h2><ol class=\"fns\"><li id=\"fn1\"><em>Plato, Republic, Book VII, trans. Benjamin Jowett, as transcribed at Boston University (Wesley Wildman); the source sets the dash with a space before it.</em> <a href=\"#fr1\" aria-label=\"Back\">↩</a></li><li id=\"fn2\"><em>Plato, Republic, Book VII, trans. Jowett, as above.</em> <a href=\"#fr2\" aria-label=\"Back\">↩</a></li><li id=\"fn3\"><em>Benedict de Spinoza, Ethics (1677), Part I, Definition III, trans. R. H. M. Elwes (1883), as transcribed in Project Gutenberg eBook 3800.</em> <a href=\"#fr3\" aria-label=\"Back\">↩</a></li><li id=\"fn4\"><em>Spinoza, Ethics, Part II, Proposition XL, Note II, trans. Elwes, Project Gutenberg eBook 3800.</em> <a href=\"#fr4\" aria-label=\"Back\">↩</a></li><li id=\"fn5\"><em>Spinoza, Ethics, Part II, Proposition XLI, trans. Elwes, Project Gutenberg eBook 3800.</em> <a href=\"#fr5\" aria-label=\"Back\">↩</a></li><li id=\"fn6\"><em>G. W. Leibniz, The Monadology (1714), §1, trans. Robert Latta (Oxford: Clarendon Press, 1898), as reprinted by the University of Cincinnati.</em> <a href=\"#fr6\" aria-label=\"Back\">↩</a></li><li id=\"fn7\"><em>Leibniz, Monadology, §7, trans. Latta, as above.</em> <a href=\"#fr7\" aria-label=\"Back\">↩</a></li><li id=\"fn8\"><em>Leibniz, Monadology, §78, trans. Latta, as reprinted by the University of Cincinnati.</em> <a href=\"#fr8\" aria-label=\"Back\">↩</a></li></ol>",
+"qs": [
+{
+"q": "_____________believed in the singularity of Reality.",
+"o": [
+"Spinoza",
+"Berkeley",
+"Leibniz",
+"None of these"
+],
+"a": 0,
+"ex": "Spinoza held that only one substance exists, God or Nature, with infinite attributes. Leibniz, by contrast, held that reality consists of infinitely many monads.",
+"src": "Past paper: CSS 2025"
+},
+{
+"q": "Monads, as per Leibniz possess:",
+"o": [
+"Atomic structure",
+"Amorphous shape",
+"Pre-established harmony",
+"None of these"
+],
+"a": 2,
+"ex": "Monads do not act on one another; God set their perceptions in harmony at creation. Leibniz compared mind and body to two clocks that keep exact time without connection.",
+"src": "Past paper: CSS 2025"
+},
+{
+"q": "_______ is best known for his theory of monads.",
+"o": [
+"Spinoza",
+"Leibniz",
+"Hume",
+"None of these"
+],
+"a": 1,
+"ex": "Leibniz set out the theory in the Monadology (1714). A monad is a simple substance without parts.",
+"src": "Past paper: CSS 2026"
+},
+{
+"q": "According to ______ politics has to be obedient to morality.",
+"o": [
+"Russel",
+"Plato",
+"Aristotle",
+"None of these"
+],
+"a": 1,
+"ex": "For Plato the purpose of the state is justice and virtue, so politics must obey morality. Machiavelli is the classic thinker who separated politics from morality.",
+"src": "Past paper: CSS 2026"
+},
+{
+"q": "Rationalism holds that the primary source of knowledge is:",
+"o": [
+"Authority",
+"Reason",
+"Revelation",
+"Sense experience"
+],
+"a": 1,
+"ex": "Rationalists hold that reason gives necessary and universal truths beyond the reach of the senses. Empiricism derives all knowledge from experience."
+},
+{
+"q": "Knowledge independent of experience is called:",
+"o": [
+"Inductive",
+"A posteriori",
+"Empirical",
+"A priori"
+],
+"a": 3,
+"ex": "A priori knowledge, such as 2 + 2 = 4, does not depend on experience for its justification. A posteriori knowledge rests on experience."
+},
+{
+"q": "Which of these is a continental rationalist?",
+"o": [
+"Berkeley",
+"Locke",
+"Hume",
+"Leibniz"
+],
+"a": 3,
+"ex": "Descartes, Spinoza and Leibniz are the three continental rationalists. Locke, Berkeley and Hume are the British empiricists."
+},
+{
+"q": "Plato founded the Academy in Athens in about:",
+"o": [
+"387 BC",
+"335 BC",
+"427 BC",
+"399 BC"
+],
+"a": 0,
+"ex": "The Academy lasted until AD 529. Aristotle founded the Lyceum in 335 BC."
+},
+{
+"q": "In the Theaetetus, which definition of knowledge became the classical analysis?",
+"o": [
+"True belief with an account",
+"Perception",
+"Recollection",
+"True belief"
+],
+"a": 0,
+"ex": "It is the ancestor of the analysis of knowledge as justified true belief. The dialogue itself ends without a final definition."
+},
+{
+"q": "In the divided line, the highest state of mind is:",
+"o": [
+"Pistis",
+"Eikasia",
+"Noesis",
+"Dianoia"
+],
+"a": 2,
+"ex": "Noesis (intelligence) grasps the Forms by dialectic, up to the Form of the Good. Eikasia (imagination) is the lowest level, concerned with shadows."
+},
+{
+"q": "For Plato, mathematical objects belong to the level of:",
+"o": [
+"Thought (dianoia)",
+"Intelligence (noesis)",
+"Imagination",
+"Belief"
+],
+"a": 0,
+"ex": "Dianoia reasons from assumptions with the aid of diagrams. It is the lower part of the intelligible realm."
+},
+{
+"q": "In the Allegory of the Cave, the sun stands for:",
+"o": [
+"The physical world",
+"The soul",
+"The philosopher-king",
+"The Form of the Good"
+],
+"a": 3,
+"ex": "The Good gives truth to the Forms and power of knowledge to the mind. The allegory opens Book VII of the Republic."
+},
+{
+"q": "In the cave, the prisoners take for reality:",
+"o": [
+"The fire",
+"Forms",
+"The sun",
+"Shadows"
+],
+"a": 3,
+"ex": "In the Jowett translation, the truth for them would be only the shadows of the images. The release of one prisoner stands for education."
+},
+{
+"q": "The Platonic doctrine that all knowledge is the recovery of what the soul knew before birth is called:",
+"o": [
+"Mimesis",
+"Catharsis",
+"Elenchus",
+"Anamnesis"
+],
+"a": 3,
+"ex": "Anamnesis (recollection) is argued in the Meno and the Phaedo. It is the root of the rationalist doctrine of innate ideas."
+},
+{
+"q": "Which Platonic dialogue describes a Demiurge who shapes the world after the Forms?",
+"o": [
+"Symposium",
+"Crito",
+"Timaeus",
+"Gorgias"
+],
+"a": 2,
+"ex": "In the Timaeus a divine craftsman copies the eternal model of the Forms. The sensible world is thus a copy of the intelligible."
+},
+{
+"q": "For Plato, art stands at what remove from truth?",
+"o": [
+"First",
+"Second",
+"Third",
+"Fourth"
+],
+"a": 2,
+"ex": "Art copies sensible objects, which are themselves copies of the Forms (Republic X). For this reason Plato would banish imitative poets from the ideal state."
+},
+{
+"q": "The “third man” argument is an objection to:",
+"o": [
+"Spinoza's monism",
+"Leibniz's monads",
+"The theory of Forms",
+"Cartesian doubt"
+],
+"a": 2,
+"ex": "If a man and the Form of Man share a likeness, a further Form is needed, and so on without end. Plato raised it himself in the Parmenides; Aristotle pressed it."
+},
+{
+"q": "In Plato's ideal state, justice consists in:",
+"o": [
+"Equality of property for all",
+"Each class at its own proper work",
+"Obedience to the strongest",
+"Rule of the majority"
+],
+"a": 1,
+"ex": "Justice is harmony among the three classes, as among the three parts of the soul. Thrasymachus defended the view that justice is the interest of the stronger."
+},
+{
+"q": "The guardians in Plato's Republic correspond to which part of the soul?",
+"o": [
+"Reason",
+"Appetite",
+"Desire",
+"Spirit"
+],
+"a": 0,
+"ex": "The rulers embody reason and wisdom; the auxiliaries spirit; the producers appetite. Plato held that philosophers should rule."
+},
+{
+"q": "Who attacked Plato's Republic as a blueprint for a closed society?",
+"o": [
+"Aristotle",
+"Karl Popper",
+"Hegel",
+"Leibniz"
+],
+"a": 1,
+"ex": "Popper made this charge in The Open Society and Its Enemies (1945). Aristotle criticized the communism of property and family."
+},
+{
+"q": "In the Third Meditation, ideas made up by the mind, such as a mermaid, are called:",
+"o": [
+"Innate",
+"Adventitious",
+"Factitious",
+"Clear and distinct"
+],
+"a": 2,
+"ex": "Factitious ideas are constructed by the imagination. Adventitious ideas seem to come from outside through the senses."
+},
+{
+"q": "The wax argument of Descartes shows that bodies are known by:",
+"o": [
+"The imagination",
+"Memory",
+"The intellect alone",
+"The senses"
+],
+"a": 2,
+"ex": "All sensible qualities of the wax change, yet it is the same wax, grasped by the mind alone. It appears in the Second Meditation."
+},
+{
+"q": "Who objected that existence is not a real predicate?",
+"o": [
+"Kant",
+"Hume",
+"Locke",
+"Spinoza"
+],
+"a": 0,
+"ex": "Kant made this objection to the ontological argument in the Critique of Pure Reason. Descartes stated his version of the argument in the Fifth Meditation."
+},
+{
+"q": "Spinoza earned his bread as a:",
+"o": [
+"Diplomat",
+"Lens grinder",
+"Physician",
+"Professor at Heidelberg"
+],
+"a": 1,
+"ex": "He refused a chair at Heidelberg to keep his freedom of thought. He was excommunicated by the Jewish community of Amsterdam in 1656."
+},
+{
+"q": "Spinoza's Ethics is set out in the order of:",
+"o": [
+"Aphorisms",
+"Geometry",
+"Dialogue",
+"History"
+],
+"a": 1,
+"ex": "Its full title is Ethics, Demonstrated in Geometrical Order (published 1677). It proceeds by definitions, axioms, propositions and proofs."
+},
+{
+"q": "The phrase Deus sive Natura means:",
+"o": [
+"God against Nature",
+"God above Nature",
+"God or Nature",
+"God through Nature"
+],
+"a": 2,
+"ex": "For Spinoza, God and Nature are one and the same substance. This view is called pantheism."
+},
+{
+"q": "Which two attributes of substance does the human mind know, for Spinoza?",
+"o": [
+"Will and intellect",
+"Space and time",
+"Thought and extension",
+"Matter and form"
+],
+"a": 2,
+"ex": "The substance has infinite attributes, of which we know only two. Mind and body are the same reality under these two attributes."
+},
+{
+"q": "For Spinoza, individual bodies and minds are:",
+"o": [
+"Modes",
+"Attributes",
+"Monads",
+"Substances"
+],
+"a": 0,
+"ex": "Modes are modifications of the one substance. Natura naturata is nature as the system of modes."
+},
+{
+"q": "Spinoza's solution to the mind–body problem is called:",
+"o": [
+"Interactionism",
+"Pre-established harmony",
+"Occasionalism",
+"Parallelism"
+],
+"a": 3,
+"ex": "The order and connection of ideas is the same as the order and connection of things. Occasionalism is the view of Malebranche."
+},
+{
+"q": "The highest of Spinoza's three kinds of knowledge is:",
+"o": [
+"Reason",
+"Opinion",
+"Imagination",
+"Intuition"
+],
+"a": 3,
+"ex": "Intuition proceeds from an adequate idea of attributes of God to adequate knowledge of essences. It gives rise to the intellectual love of God."
+},
+{
+"q": "For Spinoza, the only source of falsity is knowledge of the:",
+"o": [
+"Second kind",
+"Third kind",
+"Divine kind",
+"First kind"
+],
+"a": 3,
+"ex": "Ethics II, Prop. XLI: knowledge of the second and third kinds is necessarily true. The first kind rests on vague experience and hearsay."
+},
+{
+"q": "Sub specie aeternitatis means:",
+"o": [
+"In the light of reason",
+"For the sake of God",
+"Beyond the senses",
+"Under the aspect of eternity"
+],
+"a": 3,
+"ex": "Intuitive knowledge sees the world as it follows necessarily from God. Spinoza defines freedom as knowledge of necessity."
+},
+{
+"q": "Leibniz invented the calculus independently of:",
+"o": [
+"Kepler",
+"Descartes",
+"Newton",
+"Galileo"
+],
+"a": 2,
+"ex": "A long priority dispute followed between their supporters. Leibniz also designed a machine for calculation."
+},
+{
+"q": "“The Monads have no windows” means that monads:",
+"o": [
+"Lack perception",
+"Are material",
+"Are destroyed by God",
+"Do not act on one another"
+],
+"a": 3,
+"ex": "No substance or accident can come into a monad from outside; its changes come from within. This is Monadology, section 7, in the Latta translation."
+},
+{
+"q": "The two internal activities of every monad, for Leibniz, are:",
+"o": [
+"Thought and extension",
+"Matter and form",
+"Perception and appetition",
+"Will and intellect"
+],
+"a": 2,
+"ex": "Perception represents the universe; appetition is the tendency from one perception to the next. Each monad is a mirror of the universe."
+},
+{
+"q": "The principle that no two substances are exactly alike is the:",
+"o": [
+"Law of excluded middle",
+"Principle of plenitude",
+"Principle of sufficient reason",
+"Identity of indiscernibles"
+],
+"a": 3,
+"ex": "If two substances shared all properties they would be one, so no two monads are alike. It is a principle of Leibniz."
+},
+{
+"q": "Truths of fact, for Leibniz, rest on the principle of:",
+"o": [
+"Contradiction",
+"Sufficient reason",
+"Identity",
+"Plenitude"
+],
+"a": 1,
+"ex": "No fact is real without a sufficient reason why it is so and not otherwise. Truths of reason rest on the principle of contradiction."
+},
+{
+"q": "Which work of Voltaire satirized Leibniz's best of all possible worlds?",
+"o": [
+"Micromegas",
+"Candide",
+"Letters on England",
+"Zadig"
+],
+"a": 1,
+"ex": "In Candide (1759), Dr Pangloss repeats that all is for the best. Leibniz set out his optimism in the Theodicy (1710)."
+},
+{
+"q": "Leibniz compared the innate structure of the mind to:",
+"o": [
+"A dark room",
+"A mirror",
+"Veined marble",
+"A blank tablet"
+],
+"a": 2,
+"ex": "Ideas are innate as dispositions, as veins in marble mark out a statue. Locke had compared the mind to a blank tablet."
+},
+{
+"q": "Which pair matches thinker and number of substances correctly?",
+"o": [
+"Descartes: one",
+"Leibniz: infinitely many",
+"Leibniz: two",
+"Spinoza: infinitely many"
+],
+"a": 1,
+"ex": "Leibniz is a pluralist: reality is an infinity of monads. Spinoza is a monist and Descartes a dualist."
+}
+]
+},
+{
+"num": "IV",
+"name": "Epistemology II: Empiricism",
+"notes": "<nav class=\"toc\"><b>In this chapter</b><ol><li><a href=\"#locke-berkeley-and-hume\">Locke, Berkeley and Hume</a></li><li><a href=\"#1-empiricism-definition-and-main-theses\">1. Empiricism: Definition and Main Theses</a></li><li><a href=\"#4-david-hume\">4. David Hume</a></li></ol></nav><h2 id=\"locke-berkeley-and-hume\">Locke, Berkeley and Hume</h2><h3>Introduction</h3><p><strong>Empiricism</strong> holds that all knowledge comes from experience. Against the rationalists of the continent, three British philosophers developed it in turn: <strong>John Locke</strong> rejected innate ideas and traced all ideas to sensation and reflection; <strong>George Berkeley</strong> carried the principle further and denied matter itself; <strong>David Hume</strong> followed it to its sceptical end and showed that experience cannot justify causation, induction or the self. Kant later said that Hume woke him from his dogmatic slumber.</p><p>CSS questions: define empiricism (2019; 2021); Locke's simple and complex ideas (2021); Hume's scepticism about cause and self (2017); Hume's scepticism (2019); Hume's theory of knowledge and scepticism (2025); MCQs on Hume (2025) and Berkeley (2026). The representative realism of Locke and the idealism of Berkeley are treated in full in Section VI (Ontology).</p><p>The texts used here are in the public domain: Locke's Essay Concerning Human Understanding (1690), Hume's Treatise of Human Nature (1739–1740) and his Enquiry Concerning Human Understanding (1748; edition of 1777).</p><h3>Central Points</h3><ul>\n<li><strong>Empiricism (2019; 2021):</strong> definition, theses, history, forms.</li>\n<li><strong>Locke:</strong> against innate ideas; white paper (extract); sensation and reflection; simple and complex ideas (2021); substance; degrees of knowledge.</li>\n<li><strong>Berkeley:</strong> abstract ideas, vision, esse est percipi (2026 MCQ); details in Section VI.</li>\n<li><strong>Hume:</strong> impressions and ideas; association; the fork (extract); causation and induction (extract); custom (extract); the self (extracts; 2017); scepticism (extract; 2019; 2025); religion (2025 MCQ).</li>\n<li><strong>Comparison and critique</strong> of empiricism.</li>\n</ul><h2 id=\"1-empiricism-definition-and-main-theses\">1. Empiricism: Definition and Main Theses</h2><p><strong>Empiricism</strong> (Greek empeiria, experience) is the epistemological view that sense experience is the source and test of all knowledge of the world. The mind has no innate ideas; reason only arranges, compares and combines the materials that experience supplies.</p><h3>Main Theses</h3><p>1. <strong>Origin of ideas (concept empiricism):</strong> every idea or concept is derived from experience, either from the senses or from inner reflection.</p><p>2. <strong>No innate ideas:</strong> the mind at birth is a blank tablet (tabula rasa) or “white paper”.</p><p>3. <strong>Knowledge of fact is a posteriori:</strong> all knowledge of what exists rests on observation; it is probable, not necessary.</p><p>4. <strong>A priori truths are empty:</strong> the truths of logic and mathematics are certain only because they concern relations of ideas and say no fact about the world (Hume; later the logical positivists).</p><p>5. <strong>Inductive method:</strong> knowledge grows by observation, experiment and generalization (Bacon).</p><p>6. <strong>Limits of knowledge:</strong> we cannot know what lies beyond possible experience, so metaphysics about substance, the soul or God is doubtful or meaningless.</p><h3>History</h3><ul>\n<li><strong>Ancient and medieval roots:</strong> Aristotle held that “nothing is in the intellect that was not first in the senses”; the Epicureans and Stoics traced knowledge to sense impressions; William of Ockham stressed knowledge of particulars.</li>\n<li><strong>Early modern:</strong> Francis Bacon (inductive method), Thomas Hobbes (all thought from sense).</li>\n<li><strong>Classical British empiricism:</strong> Locke (1690), Berkeley (1710), Hume (1739–1748).</li>\n<li><strong>Later forms:</strong> J. S. Mill (even mathematics is inductive); the logical empiricism of the Vienna Circle and A. J. Ayer (Section XII); W. V. O. Quine (naturalized epistemology).</li>\n</ul><h3>2. John Locke</h3><p><strong>Life and aims.</strong> John Locke (1632–1704), English philosopher and physician, was secretary to the Earl of Shaftesbury, lived in exile in Holland and returned after the Glorious Revolution of 1688. His works include <strong>An Essay Concerning Human Understanding</strong> (1690), the <strong>Two Treatises of Government</strong> (1690; Section VIII) and <strong>A Letter Concerning Toleration</strong> (1689). In the Essay he set out to examine the origin, certainty and extent of human knowledge, and called himself an “under-labourer” who clears away rubbish from the path of knowledge.</p><h3>Against Innate Ideas (Book I)</h3><p>1. <strong>No universal assent:</strong> even principles such as “whatever is, is” and “it is impossible for the same thing to be and not to be” are unknown to children, idiots and much of mankind.</p><p>2. <strong>Universal assent would not prove innateness:</strong> if all agreed, the agreement could be explained in other ways.</p><p>3. <strong>The reply that innate ideas are known when reason is used fails:</strong> then all truths reason can discover would be innate.</p><p>4. <strong>Practical principles vary:</strong> moral rules differ widely among nations, which shows that they are not stamped on the mind.</p><p>5. <strong>Ideas such as God are not universal:</strong> whole nations have lacked the idea of God.</p><h3>The Mind as White Paper</h3><blockquote>\n<p><em>Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas:—How comes it to be furnished? Whence comes it by that vast store which the busy and boundless fancy of man has painted on it with an almost endless variety? Whence has it all the MATERIALS of reason and knowledge? To this I answer, in one word, from EXPERIENCE. In that all our knowledge is founded; and from that it ultimately derives itself.</em><sup><a href=\"#fn1\" id=\"fr1\">1</a></sup></p>\n</blockquote><p><strong>Two sources of ideas:</strong></p><p>1. <strong>Sensation:</strong> the senses, affected by external objects, convey ideas of yellow, white, heat, cold, soft, hard, bitter, sweet.</p><p>2. <strong>Reflection:</strong> the perception of the operations of our own mind: thought, doubt, belief, reason, knowledge, will.</p><p>An idea, for Locke, is “whatsoever is the object of the understanding when a man thinks”.</p><h3>Simple and Complex Ideas (2021)</h3><p><strong>Simple ideas</strong> are the atoms of knowledge. They are uncompounded, each containing “one uniform appearance”; the mind receives them passively and cannot invent or destroy them. A man who never saw scarlet cannot form its idea. Locke divides them into four kinds:</p><table>\n\n<thead>\n<tr>\n<th><strong>Kind</strong></th>\n<th><strong>Examples</strong></th>\n</tr>\n<tr>\n<th>From one sense only</th>\n<th>Colours (sight), sounds (the ear), tastes, smells, heat and solidity (touch)</th>\n</tr>\n<tr>\n<th>From more than one sense</th>\n<th>Space or extension, figure, rest and motion (sight and touch)</th>\n</tr>\n<tr>\n<th>From reflection only</th>\n<th>Perception (thought) and volition (will), with their modes: memory, judgment, reason</th>\n</tr>\n<tr>\n<th>From sensation and reflection</th>\n<th>Pleasure and pain, existence, unity, power, succession</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>Complex ideas</strong> are made by the mind, which is active here, through three operations:</p><p>1. <strong>Combination:</strong> several simple ideas joined into one (beauty, gratitude, a man, an army).</p><p>2. <strong>Comparison:</strong> two ideas set side by side without union, which gives ideas of relations.</p><p>3. <strong>Abstraction:</strong> ideas separated from all others that accompany them in real existence, which gives general ideas.</p><p><strong>Three classes of complex ideas:</strong></p><p>1. <strong>Modes:</strong> complex ideas that do not exist by themselves but depend on substances. <strong>Simple modes</strong> repeat one simple idea (a dozen, a score, a mile); <strong>mixed modes</strong> combine different kinds (beauty, theft, obligation, drunkenness).</p><p>2. <strong>Substances:</strong> combinations of simple ideas taken to represent distinct objects that exist by themselves (a man, a sheep, gold, lead), with the confused idea of a support in which the qualities inhere.</p><p>3. <strong>Relations:</strong> ideas that arise from comparison (cause and effect, identity and diversity, father and son, larger and smaller).</p><p><strong>Significance:</strong> all ideas, however lofty (infinity, God), are built from simple ideas of sensation and reflection; Locke thus traces the whole content of the mind to experience.</p><p><strong>Criticisms:</strong> some ideas, such as substance, cause and the self, cannot be traced to experience in this way (as Berkeley and Hume showed); the theory pictures the mind as a passive receiver and ignores its active structure (Kant); simple ideas in isolation are abstractions, since experience comes in organized wholes (Gestalt psychology, William James).</p><h3>Primary and Secondary Qualities and Substance</h3><ul>\n<li><strong>Primary qualities</strong> (solidity, extension, figure, motion, number) are in the objects themselves; our ideas of them resemble them.</li>\n<li><strong>Secondary qualities</strong> (colours, sounds, tastes, smells) are powers in objects to produce sensations in us; our ideas of them resemble no quality in the objects.</li>\n<li><strong>Substance</strong> is the unknown support of qualities, “something, I know not what”. Locke admits that our idea of it is obscure (see Section VI on representative realism).</li>\n</ul><h3>Knowledge and Its Degrees (Book IV)</h3><p>Knowledge is “the perception of the agreement or disagreement of two ideas”. It has three degrees:</p><p>1. <strong>Intuitive:</strong> immediate and the most certain (white is not black; I exist).</p><p>2. <strong>Demonstrative:</strong> through a chain of intuitions, as in mathematics and the proof of God.</p><p>3. <strong>Sensitive:</strong> knowledge of the existence of particular external objects, less certain but enough for practical life.</p><p>Beyond knowledge lies <strong>probability</strong>, or judgment, on which most of life depends. Locke also attacked “enthusiasm”, the claim to private revelation without evidence; faith must be regulated by reason.</p><div class=\"sumbox\"><p><strong>Empiricism and Locke</strong></p>\n<p>- Empiricism (2019; 2021): all knowledge from experience; no innate ideas; tabula rasa; fact a posteriori; a priori truths empty; induction; limits of knowledge; history from Aristotle to Quine.</p>\n<p>- Locke (1632–1704): Essay (1690); under-labourer; Book I against innate ideas (no universal assent, children and idiots, varied morals).</p>\n<p>- White paper (extract): experience; sensation and reflection.</p>\n<p>- Simple ideas (2021): passive; four kinds (one sense, several senses, reflection, both).</p>\n<p>- Complex ideas: combination, comparison, abstraction; modes (simple, mixed), substances, relations; criticisms (Berkeley, Hume, Kant, Gestalt).</p>\n<p>- Primary and secondary qualities; substance “something, I know not what”.</p>\n<p>- Knowledge: agreement or disagreement of ideas; intuitive, demonstrative, sensitive; probability; against enthusiasm.</p>\n<p><strong>Remember:</strong> <em>for Locke simple ideas are received passively, complex ideas are made actively.</em></p></div><h3>3. George Berkeley</h3><p>George Berkeley (1685–1753), Irish philosopher and later Bishop of Cloyne, carried empiricism further than Locke. His works include <strong>An Essay towards a New Theory of Vision</strong> (1709), <strong>A Treatise Concerning the Principles of Human Knowledge</strong> (1710) and <strong>Three Dialogues between Hylas and Philonous</strong> (1713).</p><p>1. <strong>Against abstract general ideas:</strong> Locke held that the mind can form a general idea of a triangle that is neither oblique nor rectangle, equilateral nor scalene. Berkeley replied that no such idea is possible; we have only particular ideas, which stand for others of the same sort; abstraction is the source of philosophical error.</p><p>2. <strong>The theory of vision:</strong> distance is not seen directly; we learn it by the association of visual signs with ideas of touch and movement.</p><p>3. <strong>No distinction of primary and secondary qualities:</strong> extension, figure and motion vary with the perceiver just as colour and heat do, and cannot be conceived apart from them; so if secondary qualities are in the mind, primary qualities are too.</p><p>4. <strong>Esse est percipi (2026 MCQ):</strong> for sensible objects, to be is to be perceived; for minds, to be is to perceive. Material substance, which would exist unperceived, is a meaningless notion.</p><p>5. <strong>God:</strong> ideas that I do not cause, and which have order and constancy, must come from an infinite mind, which perceives all objects continuously.</p><p>Berkeley thus became an <strong>immaterialist</strong> or <strong>subjective idealist</strong>. Section VI examines his idealism and his critique of Locke's representative realism.</p><h2 id=\"4-david-hume\">4. David Hume</h2><h3>Life and Works</h3><p>David Hume (1711–1776), Scottish philosopher, historian and essayist, was refused professorships at Edinburgh and Glasgow because of his reputation for scepticism and irreligion. His <strong>Treatise of Human Nature</strong> (1739–1740), he said, “fell dead-born from the press”; he recast its first part as the <strong>Enquiry Concerning Human Understanding</strong> (1748) and its moral part as the <strong>Enquiry Concerning the Principles of Morals</strong> (1751). His <strong>Dialogues Concerning Natural Religion</strong> (published 1779, after his death) criticize the argument from design (2025 MCQ). He also wrote a celebrated <strong>History of England</strong>.</p><h3>Impressions and Ideas</h3><p>All perceptions of the mind are of two kinds:</p><p>1. <strong>Impressions:</strong> the lively, forceful perceptions of sensation and inner sentiment (when we see, hear, love, hate, desire).</p><p>2. <strong>Ideas:</strong> the fainter copies of impressions in memory and imagination.</p><p><strong>The copy principle:</strong> every simple idea is copied from a simple impression. The mind can combine, transpose, augment or diminish ideas (a golden mountain, a virtuous horse), but cannot create a simple idea without its impression. A man born blind has no idea of colour. Hume admitted one exception, the <strong>missing shade of blue</strong>: a man who has seen every shade but one might supply it by imagination.</p><p><strong>The test of significance:</strong> when we suspect that a philosophical term has no sense, we need only ask from what impression the supposed idea is derived. If none can be found, the term is empty. This test destroys the ideas of material substance, spiritual substance and necessary connection as usually understood.</p><h3>Association of Ideas</h3><p>Ideas are not joined at random; the imagination connects them by three principles: <strong>resemblance</strong> (a portrait leads us to its original), <strong>contiguity</strong> in time or place (a mention of one apartment leads to talk of others), and <strong>cause and effect</strong> (a wound leads to the thought of pain). Hume called association a kind of attraction in the mental world, like gravity in the natural.</p><h3>Hume's Fork</h3><blockquote>\n<p><em>All the objects of human reason or enquiry may naturally be divided into two kinds, to wit, Relations of Ideas, and Matters of Fact.</em><sup><a href=\"#fn2\" id=\"fr2\">2</a></sup></p>\n</blockquote><table>\n\n<thead>\n<tr>\n<th><strong>Point</strong></th>\n<th><strong>Relations of ideas</strong></th>\n<th><strong>Matters of fact</strong></th>\n</tr>\n<tr>\n<th>Examples</th>\n<th>Geometry, algebra, arithmetic: three times five is half of thirty</th>\n<th>The sun will rise tomorrow; fire burns</th>\n</tr>\n<tr>\n<th>Known by</th>\n<th>Mere operation of thought, without dependence on what exists</th>\n<th>Experience, through cause and effect</th>\n</tr>\n<tr>\n<th>Contrary</th>\n<th>Implies a contradiction, so is inconceivable</th>\n<th>Is always possible and conceivable: the sun may not rise</th>\n</tr>\n<tr>\n<th>Certainty</th>\n<th>Demonstrative and certain</th>\n<th>Probable only</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Causation (2017; 2025)</h3><p>All inference about matters of fact beyond present perception and memory rests on cause and effect. But where does the idea of cause come from?</p><p>1. <strong>Not a priori:</strong> Adam, with all his rational powers, could not infer from the transparency of water that it would drown him, nor from the light of fire that it would burn. The effect is a different event from the cause and cannot be discovered in it by reason.</p><p>2. <strong>What experience shows:</strong> when one billiard ball strikes another, we observe <strong>contiguity</strong> (they touch), <strong>priority</strong> (the cause comes first) and, after many cases, <strong>constant conjunction</strong> (the same sequence always follows).</p><p>3. <strong>No necessary connection is observed:</strong> we see one event follow another, never a power or force that binds them.</p><p>4. <strong>The source of the idea of necessity:</strong> after repeated experience, the mind passes by habit from the impression of one event to the idea of its usual companion. The sense of this transition is the impression from which the idea of necessary connection is copied. Necessity is in the mind, not in the objects.</p><p>5. <strong>Definitions:</strong> Hume defines a cause as an object followed by another, “where all the objects similar to the first are followed by objects similar to the second”; or as an object followed by another whose appearance always conveys the thought to that other.</p><h3>The Problem of Induction</h3><p>From the past we infer the future: bread has nourished us, so it will nourish us tomorrow. Such inference assumes that <strong>the future will resemble the past</strong> (the uniformity of nature). This assumption is not a relation of ideas, since its denial involves no contradiction; nor can it be proved from experience without a circle, since every argument from experience already presupposes it. So inductive inference has no rational justification.</p><p><strong>Hume's answer:</strong> we infer by <strong>custom</strong> or habit, not by reason:</p><blockquote>\n<p><em>Custom, then, is the great guide of human life.</em><sup><a href=\"#fn3\" id=\"fr3\">3</a></sup></p>\n</blockquote><p>Custom makes experience useful to us and makes us expect for the future a train of events like those of the past. Belief is a lively idea associated with a present impression, a sentiment, not a conclusion of reason.</p><h3>The Self (2017)</h3><p>Philosophers suppose that we are always intimately conscious of a simple, identical self. Hume searched for the impression from which such an idea could come:</p><blockquote>\n<p><em>For my part, when I enter most intimately into what I call myself, I always stumble on some particular perception or other, of heat or cold, light or shade, love or hatred, pain or pleasure. I never can catch myself at any time without a perception, and never can observe any thing but the perception.</em><sup><a href=\"#fn4\" id=\"fr4\">4</a></sup></p>\n</blockquote><p>He concludes that the mind is:</p><blockquote>\n<p><em>...nothing but a bundle or collection of different perceptions, which succeed each other with an inconceivable rapidity, and are in a perpetual flux and movement.</em><sup><a href=\"#fn5\" id=\"fr5\">5</a></sup></p>\n</blockquote><p><strong>The bundle theory:</strong> the mind is like a theatre, where perceptions pass and repass, though we have no notion of the place or stage. The identity we ascribe to the self is fictitious, produced by the resemblance and causal links among perceptions, as we ascribe identity to a ship whose parts are slowly replaced or a church rebuilt in a new style. In the Appendix to the Treatise, Hume confessed that he could not explain what unites the perceptions into one mind.</p><h3>The External World</h3><p>We cannot prove that bodies exist independently of perception: reason cannot show it, and the senses give only perceptions. Our belief in continued, distinct bodies comes from the imagination, which is struck by the <strong>constancy</strong> and <strong>coherence</strong> of certain impressions. Philosophers who distinguish perceptions from objects (Locke) invent a “double existence” that has no basis in experience. Nature, however, does not let us doubt the existence of bodies in practice.</p><h3>Hume's Scepticism (2019; 2025)</h3><p><strong>Kinds of scepticism:</strong></p><p>1. <strong>Antecedent scepticism</strong> (Cartesian doubt before inquiry) is impossible to follow and incurable if achieved.</p><p>2. <strong>Excessive (Pyrrhonian) scepticism</strong> doubts all; it cannot survive contact with life, for nature is too strong for principle. Hume himself, after his doubts, dined, played backgammon and conversed with friends, and found his speculations cold and ridiculous.</p><p>3. <strong>Mitigated (academic) scepticism</strong>, which Hume recommends, keeps a modest caution in all judgments and confines inquiry to subjects within the narrow reach of the human mind: common life, mathematics and experimental science.</p><p><strong>The rule for books:</strong> the Enquiry ends with a famous test:</p><blockquote>\n<p><em>If we take in our hand any volume; of divinity or school metaphysics, for instance; let us ask, Does it contain any abstract reasoning concerning quantity or number? No. Does it contain any experimental reasoning concerning matter of fact and existence? No. Commit it then to the flames: for it can contain nothing but sophistry and illusion.</em><sup><a href=\"#fn6\" id=\"fr6\">6</a></sup></p>\n</blockquote><p><strong>Religion:</strong> the essay <strong>Of Miracles</strong> argues that no testimony can establish a miracle, since a miracle is a violation of the laws of nature, which uniform experience supports, and testimony is always more likely to be false. The <strong>Dialogues</strong> argue that the argument from design proves at most a cause of the world with some remote resemblance to human intelligence, not the infinite, perfect God of religion. In ethics, Hume argued that reason is the slave of the passions and that no “ought” follows from an “is” (Section VII).</p><h3>Evaluation and Influence</h3><p><strong>Merits:</strong></p><p>1. Hume is the most consistent of the empiricists; he showed the limits of reason in matters of fact.</p><p>2. His analysis of causation and induction set the central problems of modern philosophy of science.</p><p>3. His bundle theory anticipated modern views of the self in psychology and Buddhism.</p><p>4. He woke Kant from his dogmatic slumber, inspired the logical positivists and influenced Russell, Ayer and Popper.</p><p><strong>Criticisms:</strong></p><p>1. <strong>Self-refutation:</strong> the copy principle and the fork are themselves neither relations of ideas nor matters of fact.</p><p>2. <strong>Kant:</strong> causation is an a priori category of the understanding, a condition of experience, not a habit derived from it.</p><p>3. <strong>Thomas Reid:</strong> common sense beliefs in the self, the external world and causation are first principles that need no proof; Hume reached absurdity from the false theory of ideas.</p><p>4. <strong>The self:</strong> to say “I” find only perceptions presupposes the “I” who looks; a bundle cannot perceive itself as a bundle.</p><p>5. <strong>Induction:</strong> Popper accepted Hume's argument but replaced induction with falsification; others defend induction as rational in practice (Strawson).</p><h3>Comparison of the Three Empiricists</h3><table>\n\n<thead>\n<tr>\n<th><strong>Point</strong></th>\n<th><strong>Locke</strong></th>\n<th><strong>Berkeley</strong></th>\n<th><strong>Hume</strong></th>\n</tr>\n<tr>\n<th>Basic units</th>\n<th>Ideas from sensation and reflection</th>\n<th>Ideas; minds (spirits)</th>\n<th>Impressions and ideas</th>\n</tr>\n<tr>\n<th>Material substance</th>\n<th>Exists: unknown support of qualities</th>\n<th>Denied: esse est percipi</th>\n<th>Unknowable; belief from imagination</th>\n</tr>\n<tr>\n<th>Spiritual substance</th>\n<th>Exists</th>\n<th>Exists: minds and God</th>\n<th>Denied: bundle of perceptions</th>\n</tr>\n<tr>\n<th>God</th>\n<th>Proved by demonstration</th>\n<th>Cause of ideas; perceives all</th>\n<th>Not provable; design argument weak</th>\n</tr>\n<tr>\n<th>Causation</th>\n<th>Real power in objects</th>\n<th>Only spirits are causes</th>\n<th>Constant conjunction plus habit</th>\n</tr>\n<tr>\n<th>Result</th>\n<th>Representative realism</th>\n<th>Subjective idealism</th>\n<th>Scepticism</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Criticism of Empiricism</h3><p>1. <strong>Necessary truths:</strong> experience shows what is, not what must be; empiricism cannot explain the necessity of mathematics and logic (Leibniz, Kant).</p><p>2. <strong>Active mind:</strong> the mind organizes experience by its own forms and categories (Kant); observation is theory-laden (Popper, Kuhn).</p><p>3. <strong>Scepticism:</strong> consistent empiricism leads to Hume's doubts about causation, the self and the external world, which suggests that its premises are too narrow.</p><p>4. <strong>The myth of the given:</strong> pure, uninterpreted sense data do not exist (Sellars).</p><p>5. <strong>Permanent contribution:</strong> the demand for evidence, the experimental spirit, and the critique of empty metaphysics.</p><div class=\"sumbox\"><p><strong>Berkeley and Hume</strong></p>\n<p>- Berkeley (1685–1753): Vision (1709), Principles (1710), Dialogues (1713); against abstract ideas; vision by association; no primary and secondary split; esse est percipi (2026 MCQ); God; immaterialism (Section VI).</p>\n<p>- Hume (1711–1776): Treatise (1739–1740, “dead-born”), Enquiry (1748), Morals (1751), Dialogues (1779; 2025 MCQ).</p>\n<p>- Impressions and ideas; copy principle; missing shade of blue; test of significance; association (resemblance, contiguity, cause and effect).</p>\n<p>- Fork (extract): relations of ideas and matters of fact (table).</p>\n<p>- Causation (2017; 2025): not a priori (Adam); contiguity, priority, constant conjunction; no necessary connection observed; necessity from habit; two definitions.</p>\n<p>- Induction: uniformity of nature unprovable; custom (extract); belief as sentiment.</p>\n<p>- Self (2017; extracts): only perceptions; bundle; theatre; fictitious identity; Appendix.</p>\n<p>- External world: constancy and coherence; double existence.</p>\n<p>- Scepticism (2019; 2025): antecedent, Pyrrhonian, mitigated; flames (extract); miracles; Dialogues; is and ought.</p>\n<p>- Evaluation: merits; Kant, Reid, self-refutation, the self, Popper; comparison table; criticism of empiricism.</p>\n<p><strong>Remember:</strong> <em>for Hume, necessity lies in the mind, which passes by habit from cause to effect.</em></p></div><h3>Past CSS Questions on Empiricism</h3><table>\n\n<thead>\n<tr>\n<th><strong>Year</strong></th>\n<th><strong>Questions</strong></th>\n</tr>\n<tr>\n<th>2017</th>\n<th>Hume's scepticism with regard to cause and self</th>\n</tr>\n<tr>\n<th>2019</th>\n<th>Define empiricism (with other terms); Hume's scepticism (short note)</th>\n</tr>\n<tr>\n<th>2021</th>\n<th>Locke's simple and complex ideas; empiricism (short note)</th>\n</tr>\n<tr>\n<th>2025</th>\n<th>Hume's theory of knowledge and his scepticism; MCQ on the Dialogues Concerning Natural Religion</th>\n</tr>\n<tr>\n<th>2026</th>\n<th>MCQ on \"to be is to be perceived\"</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><h3>Model Answer Outlines</h3><p><strong>Question 1:</strong> Define empiricism and explain its main theses. (CSS 2019; 2021)</p><p>1. <strong>Definition (3 marks):</strong> empeiria; against rationalism.</p><p>2. <strong>Theses (8 marks):</strong> six points.</p><p>3. <strong>The three empiricists (6 marks):</strong> comparison table.</p><p>4. <strong>Criticism (3 marks).</strong></p><p><strong>Question 2:</strong> Explain Locke's theory of simple and complex ideas. (CSS 2021)</p><p>1. <strong>Introduction (3 marks):</strong> against innate ideas; white paper (extract).</p><p>2. <strong>Sensation and reflection (3 marks).</strong></p><p>3. <strong>Simple ideas (5 marks):</strong> four kinds (table).</p><p>4. <strong>Complex ideas (6 marks):</strong> three operations; modes, substances, relations.</p><p>5. <strong>Criticism (3 marks).</strong></p><p><strong>Question 3:</strong> Explain Hume's scepticism with regard to cause and self. (CSS 2017)</p><p>1. <strong>Introduction (2 marks):</strong> impressions, ideas, copy principle.</p><p>2. <strong>Cause (8 marks):</strong> not a priori; constant conjunction; habit; definitions.</p><p>3. <strong>Self (7 marks):</strong> extracts; bundle; fictitious identity.</p><p>4. <strong>Evaluation (3 marks):</strong> Kant, Reid.</p><p><strong>Question 4:</strong> Explain Hume's theory of knowledge and assess his scepticism. (CSS 2025; 2019)</p><p>1. <strong>Introduction (2 marks).</strong></p><p>2. <strong>Impressions, ideas and association (4 marks).</strong></p><p>3. <strong>The fork (4 marks):</strong> extract and table.</p><p>4. <strong>Causation and induction (5 marks):</strong> custom (extract).</p><p>5. <strong>Kinds of scepticism and the flames (5 marks):</strong> extract; evaluation.</p><p><strong>Question 5:</strong> Write a short note on empiricism. (CSS 2021)</p><p>1. <strong>Definition and history (3 marks).</strong></p><p>2. <strong>Locke, Berkeley, Hume in brief (4 marks).</strong></p><p>3. <strong>Strengths and limits (3 marks).</strong></p><h2 id=\"sources\">Sources and notes</h2><ol class=\"fns\"><li id=\"fn1\"><em>John Locke, An Essay Concerning Human Understanding (1690), Book II, Chapter I, §2, as transcribed in Classic Readings in Philosophy (Lumen Learning); the capitals are those of the source.</em> <a href=\"#fr1\" aria-label=\"Back\">↩</a></li><li id=\"fn2\"><em>David Hume, An Enquiry Concerning Human Understanding (1748), Section IV, Part I, as transcribed in Project Gutenberg eBook 9662 (from the edition of 1777, ed. L. A. Selby-Bigge).</em> <a href=\"#fr2\" aria-label=\"Back\">↩</a></li><li id=\"fn3\"><em>Hume, Enquiry, Section V, Part I, Project Gutenberg eBook 9662.</em> <a href=\"#fr3\" aria-label=\"Back\">↩</a></li><li id=\"fn4\"><em>David Hume, A Treatise of Human Nature (1739), Book I, Part IV, Section VI, “Of Personal Identity”, as transcribed at Claremont McKenna College.</em> <a href=\"#fr4\" aria-label=\"Back\">↩</a></li><li id=\"fn5\"><em>Hume, Treatise, Book I, Part IV, Section VI, as above.</em> <a href=\"#fr5\" aria-label=\"Back\">↩</a></li><li id=\"fn6\"><em>Hume, Enquiry, Section XII, Part III, Project Gutenberg eBook 9662.</em> <a href=\"#fr6\" aria-label=\"Back\">↩</a></li></ol>",
+"qs": [
+{
+"q": "“Dialogue Concerning Natural Religion” is a well-known work of:",
+"o": [
+"A.J Ayer",
+"Camus",
+"Hume",
+"None of these"
+],
+"a": 2,
+"ex": "Hume wrote the Dialogues Concerning Natural Religion, published in 1779 after his death. The Dialogues criticize the argument from design.",
+"src": "Past paper: CSS 2025"
+},
+{
+"q": "To be is to be perceived is a famous dictum of:",
+"o": [
+"Berkley",
+"Kant",
+"Locke",
+"None of these"
+],
+"a": 0,
+"ex": "Berkeley held that for sensible objects esse est percipi: to be is to be perceived. For minds, to be is to perceive.",
+"src": "Past paper: CSS 2026"
+},
+{
+"q": "Empiricism holds that the source of all knowledge of the world is:",
+"o": [
+"Experience",
+"Reason",
+"Revelation",
+"Intuition"
+],
+"a": 0,
+"ex": "Empiricists trace all ideas and all knowledge of fact to sense experience and reflection. Its opposite is rationalism."
+},
+{
+"q": "The phrase tabula rasa means:",
+"o": [
+"First principle",
+"Clear idea",
+"Blank tablet",
+"Innate idea"
+],
+"a": 2,
+"ex": "The mind at birth is a blank tablet on which experience writes. Locke spoke of the mind as “white paper”."
+},
+{
+"q": "The three classical British empiricists are:",
+"o": [
+"Locke, Berkeley, Hume",
+"Kant, Fichte, Hegel",
+"Hobbes, Bacon, Mill",
+"Descartes, Spinoza, Leibniz"
+],
+"a": 0,
+"ex": "They developed empiricism from 1690 to 1748. Descartes, Spinoza and Leibniz are the continental rationalists."
+},
+{
+"q": "An Essay Concerning Human Understanding was published in:",
+"o": [
+"1710",
+"1748",
+"1651",
+"1690"
+],
+"a": 3,
+"ex": "Locke published the Essay and the Two Treatises of Government in 1690. Berkeley published the Principles in 1710."
+},
+{
+"q": "Book I of Locke's Essay argues against:",
+"o": [
+"Free will",
+"Innate ideas",
+"Miracles",
+"Material substance"
+],
+"a": 1,
+"ex": "Locke denies that any principle wins universal assent or is stamped on the mind at birth. He cites children and idiots, who know no such principles."
+},
+{
+"q": "For Locke, the two sources of all ideas are:",
+"o": [
+"Memory and imagination",
+"Sensation and reflection",
+"Impressions and ideas",
+"Reason and intuition"
+],
+"a": 1,
+"ex": "Sensation gives ideas of external objects; reflection gives ideas of the operations of the mind. Impressions and ideas are the terms of Hume."
+},
+{
+"q": "For Locke, the mind is passive in the reception of:",
+"o": [
+"Complex ideas",
+"Simple ideas",
+"Mixed modes",
+"Abstract ideas"
+],
+"a": 1,
+"ex": "The mind cannot invent or destroy a simple idea; it receives it from experience. It is active when it forms complex ideas."
+},
+{
+"q": "Which of these is a simple idea from more than one sense, for Locke?",
+"o": [
+"Colour",
+"Pleasure",
+"Sound",
+"Extension"
+],
+"a": 3,
+"ex": "Extension, figure, rest and motion come from both sight and touch. Colour comes from sight alone."
+},
+{
+"q": "For Locke, beauty, theft and obligation are examples of:",
+"o": [
+"Simple modes",
+"Relations",
+"Substances",
+"Mixed modes"
+],
+"a": 3,
+"ex": "Mixed modes combine simple ideas of different kinds. Simple modes repeat one simple idea, such as a dozen."
+},
+{
+"q": "Which three operations does the mind use to form complex ideas, for Locke?",
+"o": [
+"Thesis, antithesis, synthesis",
+"Combination, comparison, abstraction",
+"Perception, memory, will",
+"Analysis, synthesis, enumeration"
+],
+"a": 1,
+"ex": "Combination gives complex ideas, comparison gives relations, abstraction gives general ideas. Analysis, synthesis and enumeration are rules of Descartes."
+},
+{
+"q": "Locke called substance:",
+"o": [
+"A mode of God",
+"Something, I know not what",
+"A bundle of perceptions",
+"An idea of reflection"
+],
+"a": 1,
+"ex": "Substance is the unknown support in which qualities inhere. Hume replaced the self as substance with a bundle of perceptions."
+},
+{
+"q": "For Locke, which of these is a secondary quality?",
+"o": [
+"Colour",
+"Solidity",
+"Figure",
+"Motion"
+],
+"a": 0,
+"ex": "Secondary qualities are powers in objects to produce sensations such as colour, sound and taste. Primary qualities are solidity, extension, figure, motion and number."
+},
+{
+"q": "Locke defines knowledge as the perception of:",
+"o": [
+"Impressions",
+"Clear and distinct ideas",
+"Forms",
+"The agreement or disagreement of two ideas"
+],
+"a": 3,
+"ex": "This definition opens Book IV of the Essay. Its three degrees are intuitive, demonstrative and sensitive."
+},
+{
+"q": "For Locke, the knowledge that I exist is:",
+"o": [
+"Sensitive",
+"Probable",
+"Intuitive",
+"Demonstrative"
+],
+"a": 2,
+"ex": "Intuitive knowledge is immediate and the most certain degree. Knowledge of the existence of God is demonstrative."
+},
+{
+"q": "Locke called the claim to private revelation without evidence:",
+"o": [
+"Scepticism",
+"Superstition",
+"Dogmatism",
+"Enthusiasm"
+],
+"a": 3,
+"ex": "He argued that faith must be regulated by reason. He discussed it in Book IV of the Essay."
+},
+{
+"q": "Berkeley was Bishop of:",
+"o": [
+"Dublin",
+"Durham",
+"Oxford",
+"Cloyne"
+],
+"a": 3,
+"ex": "Berkeley became Bishop of Cloyne in Ireland in 1734. He was born in Ireland in 1685."
+},
+{
+"q": "Berkeley rejected the Lockean doctrine of:",
+"o": [
+"Simple ideas",
+"Ideas of reflection",
+"Abstract general ideas",
+"Knowledge by intuition"
+],
+"a": 2,
+"ex": "We have only particular ideas, which stand for others of the same sort. He attacked it in the Introduction to the Principles (1710)."
+},
+{
+"q": "Berkeley argued that primary qualities are, like secondary qualities:",
+"o": [
+"Innate",
+"In the objects",
+"In the mind",
+"Unknowable"
+],
+"a": 2,
+"ex": "Extension and figure vary with the perceiver and cannot be conceived apart from colour. So matter as unperceived substance has no place in his system."
+},
+{
+"q": "Berkeley's Essay towards a New Theory of Vision appeared in:",
+"o": [
+"1713",
+"1739",
+"1690",
+"1709"
+],
+"a": 3,
+"ex": "It argued that distance is not seen directly but learned by association. The Three Dialogues followed in 1713."
+},
+{
+"q": "Hume said that his Treatise of Human Nature:",
+"o": [
+"Was an instant success",
+"Was burned by the church",
+"Fell dead-born from the press",
+"Was written in Latin"
+],
+"a": 2,
+"ex": "Its poor reception led him to recast Book I as the Enquiry (1748). The Treatise appeared in 1739–1740."
+},
+{
+"q": "For Hume, the lively perceptions of sense and passion are called:",
+"o": [
+"Ideas",
+"Notions",
+"Forms",
+"Impressions"
+],
+"a": 3,
+"ex": "Ideas are the fainter copies of impressions. Every simple idea is copied from a simple impression."
+},
+{
+"q": "The exception Hume admitted to the copy principle is:",
+"o": [
+"The golden mountain",
+"The missing shade of blue",
+"The idea of self",
+"The idea of God"
+],
+"a": 1,
+"ex": "A man who had seen all shades but one might supply it by imagination. The golden mountain is a complex idea made from simple ones."
+},
+{
+"q": "Which is NOT one of Hume's principles of association?",
+"o": [
+"Contradiction",
+"Cause and effect",
+"Contiguity",
+"Resemblance"
+],
+"a": 0,
+"ex": "The three principles are resemblance, contiguity and cause and effect. Contradiction is the test that separates relations of ideas from matters of fact."
+},
+{
+"q": "Hume's division of all objects of enquiry into relations of ideas and matters of fact is called:",
+"o": [
+"Hume's fork",
+"Hume's law",
+"The bundle theory",
+"The copy principle"
+],
+"a": 0,
+"ex": "Relations of ideas are certain; matters of fact are probable. Hume's law usually refers to the gap between is and ought."
+},
+{
+"q": "For Hume, the denial of a matter of fact:",
+"o": [
+"Is a contradiction",
+"Is meaningless",
+"Is always conceivable",
+"Is self-evident"
+],
+"a": 2,
+"ex": "The sun may not rise tomorrow; this involves no contradiction. The denial of a relation of ideas implies a contradiction."
+},
+{
+"q": "Which of these does Hume say we never observe in causation?",
+"o": [
+"Priority",
+"Constant conjunction",
+"Necessary connection",
+"Contiguity"
+],
+"a": 2,
+"ex": "We see one event follow another, never a power that binds them. The idea of necessity comes from the habit of the mind."
+},
+{
+"q": "For Hume, the idea of necessary connection arises from:",
+"o": [
+"Habit or custom of the mind",
+"An impression of power in objects",
+"Innate ideas",
+"Reason"
+],
+"a": 0,
+"ex": "After repeated experience the mind passes by habit from one event to its usual companion. Necessity is in the mind, not in the objects."
+},
+{
+"q": "Hume said that the great guide of human life is:",
+"o": [
+"Custom",
+"Conscience",
+"Reason",
+"Revelation"
+],
+"a": 0,
+"ex": "In the Enquiry: custom, then, is the great guide of human life. Belief is a lively idea, a sentiment, not a conclusion of reason."
+},
+{
+"q": "The problem of induction arises because the uniformity of nature:",
+"o": [
+"Is innate",
+"Cannot be proved without circularity",
+"Is self-contradictory",
+"Is a relation of ideas"
+],
+"a": 1,
+"ex": "It is not a relation of ideas, and any proof from experience assumes it. Popper later replaced induction with falsification."
+},
+{
+"q": "Hume described the self as:",
+"o": [
+"A mode of God",
+"A thinking substance",
+"A bundle of perceptions",
+"A monad"
+],
+"a": 2,
+"ex": "He found no impression of a self, only a bundle of perceptions in perpetual flux. Descartes held that the self is a thinking substance."
+},
+{
+"q": "Hume compared the mind to:",
+"o": [
+"A theatre",
+"A mirror",
+"A blank tablet",
+"A wax tablet"
+],
+"a": 0,
+"ex": "Perceptions pass and repass on it, though we have no notion of the stage. Locke compared the mind to white paper."
+},
+{
+"q": "Hume traced belief in the continued existence of bodies to the:",
+"o": [
+"Imagination, struck by constancy and coherence",
+"Divine guarantee",
+"Reason",
+"Senses alone"
+],
+"a": 0,
+"ex": "Neither reason nor the senses can prove that bodies exist unperceived. He rejected the “double existence” of perceptions and objects."
+},
+{
+"q": "The scepticism that Hume recommends is:",
+"o": [
+"Mitigated or academic",
+"Pyrrhonian",
+"Cartesian",
+"Antecedent"
+],
+"a": 0,
+"ex": "It keeps caution and limits inquiry to common life, mathematics and experimental science. Pyrrhonian scepticism cannot survive the demands of life."
+},
+{
+"q": "A book with neither abstract argument about quantity nor experimental argument about fact should, for Hume, be:",
+"o": [
+"Committed to the flames",
+"Kept for history",
+"Translated",
+"Read with care"
+],
+"a": 0,
+"ex": "In the words of Hume, it can contain nothing but sophistry and illusion. This rule ends the Enquiry."
+},
+{
+"q": "Hume argued that no testimony can establish a:",
+"o": [
+"Miracle",
+"Mathematical truth",
+"Law of nature",
+"Historical event"
+],
+"a": 0,
+"ex": "A miracle violates laws of nature that uniform experience supports. The essay Of Miracles is Section X of the Enquiry."
+},
+{
+"q": "Who said that Hume woke him from his dogmatic slumber?",
+"o": [
+"Russell",
+"Mill",
+"Kant",
+"Reid"
+],
+"a": 2,
+"ex": "Kant made the remark in the Prolegomena (1783). He answered Hume with a priori categories such as causality."
+},
+{
+"q": "The Scottish philosopher who answered Hume with the philosophy of common sense was:",
+"o": [
+"Francis Hutcheson",
+"Adam Smith",
+"Thomas Reid",
+"John Stuart Mill"
+],
+"a": 2,
+"ex": "Reid held that belief in the self, the external world and causation are first principles. Adam Smith was a close friend of Hume."
+},
+{
+"q": "Which pair is correct for the view of causation?",
+"o": [
+"Hume: real power in objects",
+"Locke: constant conjunction",
+"Berkeley: only spirits are causes",
+"Berkeley: matter causes ideas"
+],
+"a": 2,
+"ex": "For Berkeley only minds act; ideas are passive. For Hume, causation is constant conjunction plus habit."
+}
+]
+},
+{
+"num": "V",
+"name": "Epistemology III: Kant and Bergson",
+"notes": "",
+"qs": []
+},
+{
+"num": "VI",
+"name": "Ontology: Idealism, Representative Realism and Materialism",
+"notes": "",
+"qs": []
+},
+{
+"num": "VII",
+"name": "Ethics I: Morality, Relativism, Religion and Egoism",
+"notes": "",
+"qs": []
+},
+{
+"num": "VIII",
+"name": "Ethics II: Virtue, Duty, Utility and Social Contract",
+"notes": "",
+"qs": []
+},
+{
+"num": "IX",
+"name": "Muslim Thinkers I: Al-Farabi, Ibn Sina and Al-Ghazali",
+"notes": "",
+"qs": []
+},
+{
+"num": "X",
+"name": "Muslim Thinkers II: Ibn Rushd, Ibn Khaldun, Shah Waliullah and Iqbal",
+"notes": "",
+"qs": []
+},
+{
+"num": "XI",
+"name": "Contemporary I: Existentialism and Pragmatism",
+"notes": "",
+"qs": []
+},
+{
+"num": "XII",
+"name": "Contemporary II: Neo-pragmatism and Postmodernism",
+"notes": "",
+"qs": []
+}
+]
+}
