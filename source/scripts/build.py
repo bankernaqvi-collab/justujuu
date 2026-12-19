@@ -2990,7 +2990,7 @@ write('ask.html', page('ask.html', 'Ask Justujuu: Questions and Answers on CSS, 
 <div id="askmsg"></div>
 <div id="mine"></div>
 </div></section>
-<section class="band soft"><div class="wrap" style="max-width:820px"><h2>Questions and answers</h2>
+<section class="band soft" id="qaall"><div class="wrap" style="max-width:820px"><h2>Questions and answers</h2>
 <div class="qachips" id="qachips"><button type="button" data-cat="" aria-pressed="true">All</button>{''.join(f'<button type="button" data-cat="{k}" aria-pressed="false">{v}</button>' for k, v in _QA_CATS)}</div>
 <div id="allqa"><p class="note">Loading…</p></div>
 </div></section>
@@ -4917,7 +4917,10 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <p class="note">PPSC's notice of 4 December: Phase I is a 100-MCQ General Knowledge paper; only those who pass it sit Phase II, the other ten papers.</p>
 <div class="btns"><a class="btn red" href="pms-gk.html">5-week plan to 10 January</a><a class="btn ghost onDark" href="exams/ppsc-pms-general-knowledge.html">Take a GK mock</a><a class="btn ghost onDark" href="pms.html">All PMS papers ›</a></div></div></section>
 <section class="band hero"><div class="wrap">
-<div><p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p>
+<div><div class="askhero" role="region" aria-label="Ask Justujuu"><span class="ic" aria-hidden="true">🙋</span>
+<div class="t"><b>Ask Justujuu: get your exam questions answered</b><span>Ask about any exam, your preparation or your career. The Justujuu team reads every question and answers it on the site.</span><span class="ur" lang="ur" dir="rtl">{ASK_UR}</span></div>
+<div class="b"><a class="btn red" href="ask.html">Ask a question</a><a class="btn ghost" href="ask.html#qaall">Read answers</a></div></div>
+<p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p>
 <h1>Choose your exam</h1>
 <p class="lead">MCQs, notes, past papers and mock tests, sorted by exam. Every test ends with a topic-wise analysis. No fees, ever.</p>
 <div class="xdoors">{DOORS}</div></div>

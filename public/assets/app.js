@@ -616,7 +616,14 @@ if (sm) {
   const pageKey = p => (p || '/').replace(/\.html$/, '').replace(/\/index$/, '/') || '/';
   const ms = t => !t ? 0 : t.toMillis ? t.toMillis() : +t;
   const when = t => { const m = ms(t); return m ? fmtDate(m) : ''; };
-  const rich = s => esc(s || '').replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)])/g, '<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\n/g, '<br>');
+  /* Answers: links with or without https:// (justujuu.org/pms-gk, www.…) become links (the site's own open in the same tab),
+     **bold** becomes bold, line breaks are kept. */
+  const rich = s => esc(s || '')
+    .replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>')
+    .replace(/(\bhttps?:\/\/[^\s<]*[^\s<.,;:!?)]|\bwww\.[^\s<]*[^\s<.,;:!?)]|\bjustujuu\.org(?:\/[^\s<]*[^\s<.,;:!?)])?)/gi, m => {
+      const href = /^https?:/i.test(m) ? m : 'https://' + m, own = /^(https?:\/\/)?(www\.)?justujuu\.org/i.test(m);
+      return `<a href="${href}"${own ? '' : ' target="_blank" rel="noopener"'}>${m}</a>`; })
+    .replace(/\n/g, '<br>');
   const F = () => fb && fb.fs;
   const fsReady = () => new Promise(res => Store.onAuth(() => res(Store.mode === 'firebase' && !!fb)));
   const card = (x, opts = {}) => `<article class="qa" id="qa-${esc(x.id)}">

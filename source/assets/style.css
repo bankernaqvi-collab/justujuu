@@ -785,3 +785,13 @@ body.standalone .fbfloat{bottom:12px}
   .pfoot{display:block;margin-top:14pt;padding-top:6pt;border-top:1px solid #999;font-size:9pt;color:#444!important}
   @page{margin:16mm 14mm}
 }
+
+/* Ask Justujuu on the home banner (owner, 19 Dec 2026: make it conspicuous) */
+.askhero{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#fff3c4;color:#141a3e;border:2px solid #f0c94a;border-radius:16px;padding:14px 16px;margin:4px 0 22px;box-shadow:0 4px 14px rgba(240,201,74,.35)}
+.askhero .ic{font-size:40px;line-height:1;flex:none}
+.askhero .t{flex:1 1 260px;display:flex;flex-direction:column;gap:3px}
+.askhero .t b{font-size:18px;line-height:1.25}
+.askhero .t span{font-size:14.5px;line-height:1.4}
+.askhero .t .ur{font-family:var(--urdu, 'Noto Nastaliq Urdu', serif);font-size:15px;line-height:1.9}
+.askhero .b{display:flex;gap:8px;flex-wrap:wrap}
+.askhero .b .btn.ghost{color:#141a3e;border-color:#141a3e}
