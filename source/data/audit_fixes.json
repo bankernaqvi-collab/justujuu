@@ -1411,6 +1411,19 @@
    ],
    "a": 3,
    "ex": "The Left Bank Outfall Drain drains saline water from Sindh (Nawabshah, Sanghar, Mirpurkhas and Badin) to the sea. It has had problems with breaches during floods."
+  },
+  {
+   "match": "The Ganges Water Treaty between India and Bangladesh, signed in 1996 for thirty years, is due to expire in:",
+   "q": "The Ganges Water Treaty between India and Bangladesh, signed in 1996 for thirty years, expired without renewal in:",
+   "o": [
+    "September 2030",
+    "December 2016",
+    "January 2036",
+    "December 2026"
+   ],
+   "a": 3,
+   "ex": "The treaty, which shares the dry-season flow of the Ganges at the Farakka Barrage, lapsed on 12 December 2026 with no extension or new deal. It had no automatic renewal; Bangladesh wants a new agreement quickly, and India says talks should go through the Joint Rivers Commission.",
+   "ref": "India TV News, 14 December 2026; Al Jazeera, 8 December 2026 (checked 20 December 2026)"
   }
  ],
  "drop": [
@@ -1852,6 +1865,146 @@
    "a": 2,
    "ex": "The Gurdaspur, Batala and Pathankot tehsils went to India; the fourth, Shakargarh, west of the Ravi, came to Pakistan (it is now in Narowal district). The award was announced on 17 August 1947, after independence.",
    "ref": "Radcliffe Boundary Award, 17 August 1947"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "At its meeting of 14 December 2026, the State Bank of Pakistan's Monetary Policy Committee kept the policy rate at:",
+   "o": [
+    "11.5%",
+    "12%",
+    "12.5%",
+    "11%"
+   ],
+   "a": 1,
+   "ex": "The decision was unanimous; the rate has stood at 12% since 27 October 2026. Headline inflation was 9.7% in November 2026, and the SBP expects it to come down to its 5–7% target range by the end of FY27.",
+   "ref": "SBP Monetary Policy Statement, 14 December 2026; Daily Times, 15 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "In the largest prisoner exchange of the Russia–Ukraine war, completed on 15–16 December 2026, how many people did each side receive?",
+   "o": [
+    "502",
+    "1,000",
+    "1,002",
+    "1,702"
+   ],
+   "a": 2,
+   "ex": "500 people a side were exchanged on 15 December and 502 more in Belarus on 16 December. The deal came out of US-mediated talks in Abu Dhabi in November; the previous record was 1,000 a side in May 2025.",
+   "ref": "Meduza, 16 December 2026; Anadolu Agency, 16 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "The short holiday truces that Russia and Ukraine agreed through US mediation in December 2026 cover the New Year and:",
+   "o": [
+    "Orthodox Christmas",
+    "Nowruz",
+    "Orthodox Easter",
+    "Ukraine's Independence Day"
+   ],
+   "a": 0,
+   "ex": "President Trump announced them after separate calls with Vladimir Putin and Volodymyr Zelenskyy: the first truce runs from 31 December to 2 January and the second from 6 to 8 January, around Orthodox Christmas on 7 January.",
+   "ref": "Al Jazeera, 12 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Cyclone Kaani, which made landfall on 11 December 2026 as the first cyclone to strike the country since 1878, hit:",
+   "o": [
+    "Sri Lanka",
+    "Maldives",
+    "Oman",
+    "Bangladesh"
+   ],
+   "a": 1,
+   "ex": "President Mohamed Muizzu declared a national disaster on 10 December, and about 5,000 people were moved from 30 islands before the storm. PM Shehbaz Sharif told Muizzu that Pakistan was sending a planeload of relief goods and would give more if needed.",
+   "ref": "Khaleej Times, 11 December 2026; Dawn, 18 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "With the UN Security Council deadlocked in December 2026, the two leading candidates to succeed António Guterres were Rebeca Grynspan of Costa Rica and Lana Nusseibeh of:",
+   "o": [
+    "Jordan",
+    "Qatar",
+    "the United Arab Emirates",
+    "Saudi Arabia"
+   ],
+   "a": 2,
+   "ex": "The eleventh straw poll, on 16 December 2026, again gave no candidate enough votes without a permanent member's veto. Guterres's term ends on 31 December 2026, and Council members began planning a caretaker arrangement, which would be a first for the UN. Pakistan has voted for Nusseibeh.",
+   "ref": "Security Council Report, 16 December 2026; Dawn, 18 December 2026; Middle East Eye, 19 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "The meeting of special envoys on Afghanistan held in Tehran on 14 December 2026, which the Taliban government did not attend, brought together Pakistan, Iran, Russia and:",
+   "o": [
+    "China",
+    "India",
+    "Turkey",
+    "Uzbekistan"
+   ],
+   "a": 0,
+   "ex": "Pakistan's special representative, Ambassador Mohammad Sadiq, asked for verifiable action against the TTP and BLA. The four agreed to meet more often, but the Foreign Office said the meeting produced no breakthrough.",
+   "ref": "Geo News, 15 December 2026; Dawn, 18 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "The militant attack of 15 December 2026 on the Coastal Highway at Pasni, in which ten civilians and a soldier were killed, took place in which district of Balochistan?",
+   "o": [
+    "Kech",
+    "Gwadar",
+    "Lasbela",
+    "Awaran"
+   ],
+   "a": 1,
+   "ex": "ISPR said six attackers, including a woman, were killed and four security personnel, among them an officer, were injured; it blamed groups it calls Fitna al-Hindustan. The Baloch Liberation Front said its fighters had targeted the Navy and Coast Guards headquarters at Pasni.",
+   "ref": "Geo News (ISPR statement), 15 December 2026; Al Jazeera, 16 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "The sixth round of the China–Pakistan Dialogue on Maritime Cooperation, held on 17 December 2026, took place in:",
+   "o": [
+    "Beijing",
+    "Islamabad",
+    "Gwadar",
+    "Shanghai"
+   ],
+   "a": 1,
+   "ex": "China's side was led by Hou Yanqi, Director General for Boundary and Ocean Affairs, and Pakistan's by Additional Secretary (Asia Pacific) Dr Mohammad Faisal. They covered maritime security, ports, oil and gas, fisheries and disaster reduction, and agreed to hold the seventh round in China in 2027.",
+   "ref": "Radio Pakistan, 17 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Who won a third term as President of The Gambia in the election of 5 December 2026?",
+   "o": [
+    "Ousainou Darboe",
+    "Adama Barrow",
+    "Yahya Jammeh",
+    "Macky Sall"
+   ],
+   "a": 1,
+   "ex": "Barrow took about 39% of the vote against about 34% for Ousainou Darboe of the United Democratic Party. He first came to power in 2017 after defeating the long-time ruler Yahya Jammeh.",
+   "ref": "Al Jazeera, 6 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Who became Israel's Foreign Minister in Gadi Eisenkot's government, sworn in on 10 December 2026?",
+   "o": [
+    "Benny Gantz",
+    "Yair Lapid",
+    "Naftali Bennett",
+    "Gideon Sa'ar"
+   ],
+   "a": 1,
+   "ex": "Lapid, who was briefly prime minister in 2022, has promised to mend ties with Western countries and called the suffering in Gaza a human tragedy, but he rules out a Palestinian state in the coming years.",
+   "ref": "CGTN, 14 December 2026; Khaleej Times, December 2026 (checked 20 December 2026)"
   }
  ]
 }

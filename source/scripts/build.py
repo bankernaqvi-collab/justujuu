@@ -2012,7 +2012,7 @@ for ex in EXAMS:
         def _fresh(lst):
             out = []
             for q in lst:
-                k = (q[0], q[1][q[2]])   # same stem with a different answer ("Which sentence is correct?") is a different question
+                k = (' '.join(q[0].lower().split()), str(q[1][q[2]]).strip().lower())   # same stem with a different answer ("Which sentence is correct?") is a different question; case and spacing ignored
                 if k not in used: used.add(k); out.append(q)
             return out
         vary = _vary if ex['slug'].startswith('hec-hat') else (lambda x: x)
@@ -4885,7 +4885,7 @@ WORLD = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'world.json'), en
 def wdate(d):
     import datetime as _dt
     x = _dt.date.fromisoformat(d); return f'{x.day} {x.strftime("%B %Y")}'
-W_ICON = {'Middle East': '🕌', 'Europe': '🌍', 'Pakistan': '🇵🇰', 'Environment': '🌱'}
+W_ICON = {'World': '🌐', 'Middle East': '🕌', 'Europe': '🌍', 'Pakistan': '🇵🇰', 'Environment': '🌱'}
 def w_card(it, root=''):
     return f'<a class="card wcard" href="{root}world/{it["slug"]}.html"><span class="wcat">{e(it["cat"])} · {wdate(it["date"])}</span><h3>{e(it["title"])}</h3><p>{e(it["summary"].split(". ")[0].rstrip("."))}.</p></a>'
 w_secs = ''.join(f'<section class="band{" soft" if k % 2 else ""}" id="{slugify(c)}"><div class="wrap"><h2>{W_ICON.get(c, "")} {e(c)}</h2><div class="grid">{"".join(w_card(it) for it in WORLD["items"] if it["cat"] == c)}</div></div></section>'
