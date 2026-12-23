@@ -1911,6 +1911,43 @@ EXAMS += [
   'note': 'The advertisement says only "questions relating to audit, accounts and finance"; the split across topics is our practice guide.'},
 ]
 assert sum(a[1] for x in EXAMS[-3:] for a in x['areas']) == 300
+# ---------- Punjab Counter Narcotics Force (CNF) vacancies (owner's screenshots of punjabcnf.gop.pk, 23 Dec 2026) ----------
+# Officer posts: 100 MCQs / 90 minutes, general part 25% + field part 75%. We cover the general part and four of the six laws
+# for Assistant Director (Legal); the two narcotics laws and the IT/AI field part are 'soon'.
+CNF_SRC = 'Punjab Counter Narcotics Force (CNF), Excise, Taxation and Narcotics Control Department, Government of the Punjab: vacancy announcements on punjabcnf.gop.pk (December 2026).'
+CNF_X = '<p><a class="btn ghost" href="../punjab-cnf-jobs-2027.html">All Punjab CNF posts and how to apply</a></p>'
+_ETHN = 'Ethics for Non-Muslim Candidates'
+EXAMS += [
+ {'slug': 'punjab-cnf-general-part-2027', 'short': 'Punjab CNF: general part', 'org': 'Punjab CNF',
+  'title': 'Punjab CNF Jobs 2027: General Part Practice (Deputy Director, Assistant Director Legal, Sub-Inspector)', 'badge': 'Applications open', 'closing': '03 January 2027',
+  'intro': 'The Punjab Counter Narcotics Force tests its Deputy Director (IT/AI), Assistant Director (Legal) and Sub-Inspector (IT/AI) candidates with 100 MCQs in 90 minutes. A quarter of the paper is general: General Knowledge, Pakistan Studies, Current Affairs, Islamic Studies, Ethics, English, Urdu, Everyday Science and Basic Mathematics. This practice gives you that general part: 25 MCQs at the pace of the real test.',
+  'facts': [('Posts', 'Deputy Director (IT/AI) 1, Assistant Director (Legal) 2, Sub-Inspector (IT/AI) 16'), ('Written test', '100 MCQs, 100 marks, 90 minutes: general part 25%, questions on the qualification 75%'),
+            ('General part', 'General Knowledge, Pakistan Studies, Current Affairs, Islamic Studies, Ethics, English, Urdu, Everyday Science, Basic Mathematics (Assistant Director Legal also Basic Computer Studies)'),
+            ('Last date to apply', '03 January 2027 (applications by post or by hand, CNF headquarters, Lahore)')],
+  'source': CNF_SRC, 'extra': CNF_X, 'full': 25, 'mins': 23,
+  'areas': [('General Knowledge', 4, _JPO_A['General Knowledge'], ['general-knowledge', 'sports', 'awards']),
+            ('Pakistan Studies', 3, _JPO_A['Pakistan Studies'], ['pakistan-affairs']),
+            ('Current Affairs', 4, _JPO_A['Current Affairs'], ['current-affairs']),
+            ('Islamic Studies', 3, _JPO_A['Islamic Studies'], ['islamic-studies']),
+            ('Ethics', 2, [(_ETHN, t) for t in ('Meaning, Definition and Scope of Ethics', 'Relation of Ethics with Religion, Law, Society and Science', 'Moral Theories', 'Moral Ethics and Society')], ['ethics']),
+            ('English', 3, _JPO_A['English'], ['english-vocabulary', 'english-grammar']),
+            ('Urdu', 2, _JPO_A['Urdu'], ['urdu']),
+            ('Everyday Science', 2, _JPO_A['Everyday Science'], ['everyday-science']),
+            ('Basic Mathematics', 2, _JPO_A['Basic Mathematics'], ['maths', 'arithmetic'])],
+  'note': 'The advertisement gives 25% to the general part but no marks for each subject, so the split above is our estimate. Assistant Director (Legal) candidates also get Basic Computer Studies in this part: practise it in Computer Science and IT.'},
+ {'slug': 'punjab-cnf-assistant-director-legal-2027', 'short': 'Punjab CNF Assistant Director (Legal): laws', 'org': 'Punjab CNF',
+  'title': 'Punjab CNF Assistant Director (Legal) 2027: Law Practice Test', 'badge': 'Applications open', 'closing': '03 January 2027',
+  'intro': 'Three quarters of the Assistant Director (Legal) test are on six laws: the Constitution of Pakistan 1973, the Punjab Control of Narcotic Substances Act 2025, the Control of Narcotic Substances Act 1997, the Qanun-e-Shahadat Order 1984, the Pakistan Penal Code and the Code of Criminal Procedure 1898. This practice covers four of them, 50 MCQs at the pace of the real test. Practice on the two narcotics laws will be developed soon.',
+  'facts': [('Posts', 'Assistant Director (Legal): 2 (open merit 1, minority 1)'), ('Written test', '100 MCQs, 100 marks, 90 minutes: general part 25%, laws 75%'),
+            ('Laws in the test', 'Constitution of Pakistan 1973; Punjab Control of Narcotic Substances Act 2025; Control of Narcotic Substances Act 1997; Qanun-e-Shahadat Order 1984; Pakistan Penal Code; Code of Criminal Procedure 1898'),
+            ('Last date to apply', '03 January 2027 (applications by post or by hand, CNF headquarters, Lahore)')],
+  'source': CNF_SRC, 'extra': '<p><a class="btn ghost" href="punjab-cnf-general-part-2027.html">General part practice (25 MCQs)</a> <a class="btn ghost" href="../punjab-cnf-jobs-2027.html">All Punjab CNF posts and how to apply</a></p>', 'full': 50, 'mins': 45,
+  'areas': [('Constitution of Pakistan, 1973', 14, [('Supreme Court Jobs', 'Constitution of Pakistan, 1973 (after the 26th and 27th Amendments)'), ('LAW-GAT', 'Constitution of Pakistan, 1973'), ('Constitutional Law', 'Constitution of Pakistan and Its Fundamental Principles')], ['constitution']),
+            ('Qanun-e-Shahadat Order, 1984', 12, [('Supreme Court Jobs', 'Qanun-e-Shahadat Order, 1984'), ('LAW-GAT', 'Law of Evidence: Qanun-e-Shahadat Order, 1984')], ['law-evidence']),
+            ('Pakistan Penal Code, 1860', 12, [('Supreme Court Jobs', 'Pakistan Penal Code, 1860'), ('LAW-GAT', 'Pakistan Penal Code, 1860')], ['law-ppc']),
+            ('Code of Criminal Procedure, 1898', 12, [('Supreme Court Jobs', 'Code of Criminal Procedure, 1898'), ('LAW-GAT', 'Code of Criminal Procedure, 1898')], ['law-crpc'])],
+  'note': 'The split between the four laws is our estimate; the advertisement gives none. The Control of Narcotic Substances Act 1997 and the Punjab Control of Narcotic Substances Act 2025 are not in this practice yet.'},
+]
 POOL = 300   # questions kept per mock section
 def _vary(lst, cap=2, limit=2500):
     """Fewer look-alikes in a mock pool (HAT, after a student's comment, 16 Dec 2026): at most `cap` questions from one family of
@@ -2077,6 +2114,9 @@ UPCOMING = [
  {'org': 'PPSC', 'title': 'PPSC Advertisement 14/2026: 266 posts', 'sub': 'Junior Clerks (Rawalpindi, Multan, Murree), Probation Officers, Accounts and Audit Officers, Assistants, Civil Defence Officers and more · mock tests ready', 'new': True,
   'phases': [('2027-01-01', 'Last date to apply: Friday 1 January 2027 (online on ppsc.gop.pk)'), ('2027-06-30', 'PPSC tests: schedules on ppsc.gop.pk')],
   'links': [('ppsc-jobs-advt-14-2026.html', 'All posts and how to apply'), ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock'), ('exams/ppsc-assistant-general-ability-2027.html', 'General Ability mock'), ('exams/ppsc-accounts-officer-2027.html', 'Accounts Officer mock')]},
+ {'org': 'Punjab CNF', 'title': 'Punjab Counter Narcotics Force: 54 posts', 'sub': 'Sub-Inspector (IT/AI), Assistant Director (Legal), Deputy Director (IT/AI), Lady Constable, Junior Computer Operator, Driver, Cook and more · practice tests ready', 'new': True,
+  'phases': [('2027-01-03', 'Last date to apply: 2 January 2027 (support staff) and 3 January 2027 (officer posts), by post or by hand at CNF headquarters, Lahore'), ('2027-04-30', 'Tests and interviews in Lahore: schedule on punjabcnf.gop.pk')],
+  'links': [('punjab-cnf-jobs-2027.html', 'All posts and how to apply'), ('exams/punjab-cnf-general-part-2027.html', 'General part practice'), ('exams/punjab-cnf-assistant-director-legal-2027.html', 'AD Legal law practice')]},
  {'org': 'BPSC', 'title': 'BPSC Advertisement 10/2026: 102 posts', 'sub': 'Head Nurse, Special Education Teacher, Speech Therapist, Pharmacist, Social Welfare Officer and more · preparation coming soon', 'new': True,
   'phases': [('2027-01-12', 'Last date to apply: Tuesday 12 January 2027 (online on bpsc.gob.pk)'), ('2027-06-30', 'BPSC tests: roll number slips on bpsc.gob.pk; preparation on Justujuu coming soon')],
   'links': [('bpsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
@@ -4478,6 +4518,91 @@ pp14_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb
 {wa_band()}{yt_band()}"""
 write('ppsc-jobs-advt-14-2026.html', page('ppsc-jobs-advt-14-2026.html', f'PPSC Jobs Advertisement 14/2026: {PP14_TOTAL} Posts, Last Date 1 January 2027 | Justujuu',
       f'PPSC Advertisement No. 14/2026: {PP14_TOTAL} posts including Junior Clerk (Rawalpindi, Multan, Murree), Probation Officer, Accounts and Audit Officer, Assistant, Stenographer and Civil Defence Officer; qualification, age, seats, test syllabus and mock tests. Last date 1 January 2027.', pp14_body, 'exams'))
+
+# ---------- Punjab CNF vacancies (owner's screenshots, 23 Dec 2026): 3 officer posts (English advertisement, last date 3 Jan 2027)
+# and 6 support posts (Urdu advertisement, last date 2 Jan 2027); 54 posts. Ages from the advertisements: (min, max, relaxation for men, for women).
+# (post, pay per month, posts, seats, gender, (min, max, +men, +women), qualification, test, prep)
+CNF_POSTS = [
+ ('Deputy Director (IT/AI)', '338,712', 1, [('Open merit', 1)], 'Men and women', (30, 45, 5, 8),
+  'Sixteen years of education in Computer Science, IT or Software Engineering (preferably in an AI-related field), at least second division, from an HEC-recognised university; three years in network administration or database management at a reputed institute; one to two years in network protocols, architecture and security; one to two years in AI, image processing, object detection, image segmentation, cyber security frameworks and threat mitigation',
+  'Written test: 100 MCQs in 90 minutes (general part 25%, IT/AI questions 75%), then a practical test, then interview', 'it'),
+ ('Assistant Director (Legal)', '273,132', 2, [('Open merit', 1), ('Minority', 1)], 'Men and women', (30, 40, 5, 8),
+  'LLB, at least second division, from an HEC-recognised university, with five years of practice as an advocate of the High Court; or three years of High Court practice with a postgraduate law degree. Two years with government agencies or law firms preferred',
+  'Written test: 100 MCQs in 90 minutes (general part with basic computer studies 25%, six laws 75%), then interview', 'legal'),
+ ('Sub-Inspector (IT/AI)', '185,820', 16, [('Open merit', 13), ('Minority', 2), ('Disabled', 1)], 'Men and women', (24, 30, 5, 8),
+  'Sixteen years of education in IT or Computer Science, at least second division, from an HEC-recognised university, with at least one year in IT projects (network administration or database management) at a reputed institute; or one year in network protocols, architecture and security; or one year in AI, image processing, object detection, image segmentation, cyber security frameworks and threat mitigation',
+  'Written test: 100 MCQs in 90 minutes (general part 25%, IT/AI questions 75%), then a practical test, then interview', 'it'),
+ ('Junior Computer Operator', '158,142', 2, [('All seats', 2)], 'Men and women', (18, 30, 5, 8),
+  'Intermediate with Computer Science (second division) from a recognised board; or Intermediate with at least a three-month computer diploma from TEVTA or a recognised institute. English typing speed 30 words a minute',
+  'Written test, computer typing speed test and interview', 'jco'),
+ ('Lady Constable', '113,810', 11, [('All seats', 11)], 'Women only', (18, 25, 5, None),
+  'Matric (second division) or equivalent from a recognised board. Height at least 5 feet 2 inches (5 feet 4 inches or more preferred). Race: 1.6 km in 10 minutes',
+  'Physical measurement, race, written test and interview', 'soon'),
+ ('Driver', '100,580', 6, [('All seats', 6)], 'Men only', (25, 40, 5, None),
+  'Matric from a recognised board; a valid LTV licence; at least five years of driving experience', 'Driving test and interview (no written test)', 'none'),
+ ('Naib Qasid', '74,804', 1, [('All seats', 1)], 'Men only', (18, 25, 5, None), 'Able to read and write', 'Interview only', 'none'),
+ ('Sanitary Worker', '74,804', 6, [('All seats', 6)], 'Men only', (18, 45, 5, None), 'Able to read and write', 'Interview only', 'none'),
+ ('Cook (Bawarchi)', '74,804', 9, [('All seats', 9)], 'Men only', (25, 40, 5, None),
+  'At least a three-month cook or chef course from TEVTA or a recognised institute, and at least five years as a cook or chef in a hotel or restaurant', 'Interview only', 'none'),
+]
+for _p in CNF_POSTS: assert sum(n for _, n in _p[3]) == _p[2], _p[0]
+CNF_TOTAL = sum(p[2] for p in CNF_POSTS)
+assert CNF_TOTAL == 54 and len(CNF_POSTS) == 9, CNF_TOTAL
+def _cnf_prep(k):
+    if k == 'legal':
+        return ('<a class="prepok" href="exams/punjab-cnf-general-part-2027.html">✓ General part practice</a> <a class="prepok" href="exams/punjab-cnf-assistant-director-legal-2027.html">✓ Law practice (four laws)</a> '
+                '<span class="prepsoon">Narcotics laws: will be developed soon</span>')
+    if k == 'it':
+        return '<a class="prepok" href="exams/punjab-cnf-general-part-2027.html">✓ General part practice</a> <span class="prepsoon">IT/AI questions: will be developed soon</span>'
+    if k == 'jco':
+        return '<a class="prepok" href="typing-test.html">✓ Typing speed test</a> <span class="prepsoon">Written test: will be developed soon</span>'
+    if k == 'none':
+        return '<span class="note">No written test</span>'
+    return '<span class="prepsoon">Preparation: will be developed soon</span>'
+def _cnf_age(a):
+    lo, hi, m, w = a
+    return f'{lo} to {hi} years (up to {hi + m} for men and {hi + w} for women with relaxation)' if w else f'{lo} to {hi} years (up to {hi + m} with {m} years of relaxation)'
+_cnf_rows = [[f'<b>{e(t)}</b>', f'Rs {pay}', str(c), e(g), _cnf_prep(k)] for t, pay, c, q, g, a, ql, ts, k in CNF_POSTS]
+_cnf_det = ''.join(
+    f'<details id="post-{slugify(t)}"><summary><b>{e(t)}</b> · {c} post{"s" if c > 1 else ""} · Rs {pay} a month</summary><ul>'
+    f'<li><b>Seats:</b> {e(", ".join(f"{l} {x}" for l, x in q))}</li><li><b>Who can apply:</b> {e(g)}, Punjab domicile</li>'
+    f'<li><b>Qualification:</b> {e(ql)}</li><li><b>Age:</b> {_cnf_age(a)}</li><li><b>Test:</b> {e(ts)}</li>'
+    f'<li><b>Last date:</b> {"3 January 2027" if i < 3 else "2 January 2027"}</li><li><b>Prepare on Justujuu:</b> {_cnf_prep(k)}</li></ul></details>'
+    for i, (t, pay, c, q, g, a, ql, ts, k) in enumerate(CNF_POSTS))
+cnf_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › Punjab Counter Narcotics Force</p>
+<h1>Punjab CNF Jobs 2027: {CNF_TOTAL} Posts in the Counter Narcotics Force (Last Date 2 and 3 January 2027)</h1><p>The Punjab Counter Narcotics Force (Excise, Taxation and Narcotics Control Department) has advertised {CNF_TOTAL} posts on contract for three years (extendable), on a lump-sum monthly package: Sub-Inspectors and a Deputy Director for IT and AI, Assistant Directors (Legal), Lady Constables, Junior Computer Operators, Drivers, Cooks, Sanitary Workers and a Naib Qasid. Applications go by post or by hand to the CNF headquarters in Lahore: by <b>3 January 2027</b> for the three officer posts and by <b>2 January 2027</b> for the others.</p>
+<div class="btns"><a class="btn red" href="http://punjabcnf.gop.pk" target="_blank" rel="noopener">Advertisement on punjabcnf.gop.pk</a><a class="btn ghost" href="#prep">Prepare for your test</a><a class="btn ghost" href="#posts">All posts</a></div></div></section>
+<section class="band" id="prep"><div class="wrap" style="max-width:1000px"><h2>Prepare for your test</h2>
+<div class="prepgrid">
+<a class="prepcard" href="exams/punjab-cnf-general-part-2027.html"><b>General part practice</b><span>Deputy Director, Assistant Director (Legal) and Sub-Inspector: the general quarter of the paper, 25 MCQs</span><em>Start the practice ›</em></a>
+<a class="prepcard" href="exams/punjab-cnf-assistant-director-legal-2027.html"><b>Assistant Director (Legal): law practice</b><span>Constitution, Qanun-e-Shahadat, PPC and CrPC: 50 MCQs</span><em>Start the practice ›</em></a>
+<a class="prepcard" href="typing-test.html"><b>Typing speed test</b><span>Junior Computer Operators need 30 words a minute in English</span><em>Test your speed ›</em></a>
+</div>
+<div class="soonbox" style="margin-top:18px"><b>📢 Will be developed soon on Justujuu</b><p>The IT and AI questions for Deputy Director and Sub-Inspector, the two narcotics laws for Assistant Director (Legal), and the written tests for Junior Computer Operator and Lady Constable. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
+<h2 id="posts" style="margin-top:26px">Posts at a glance</h2>
+{tbl(["Post", "Pay a month (lump sum)", "Posts", "Who can apply", "Prepare on Justujuu"], _cnf_rows + [["<b>Total</b>", "", f"<b>{CNF_TOTAL}</b>", "", ""]])}
+<p class="note">All posts: Punjab domicile, posting anywhere in Punjab.</p>
+<h2 style="margin-top:26px">Post by post: qualification, seats, age and test</h2><p class="note">Tap a post to see the details.</p>
+{_cnf_det}
+<h2 style="margin-top:26px">The written test for the officer posts</h2>
+<p>Deputy Director (IT/AI), Assistant Director (Legal) and Sub-Inspector (IT/AI) sit an MCQ test of 100 marks in 90 minutes:</p><ul>
+<li><b>General part (25%):</b> General Knowledge, Pakistan Studies, Current Affairs, Islamic Studies, Ethics, English, Urdu, Everyday Science and Basic Mathematics. Assistant Director (Legal) also gets Basic Computer Studies.</li>
+<li><b>IT/AI posts (75%):</b> network administration and database management; network protocols, architecture and security; artificial intelligence, image processing, object detection and image segmentation; cyber security frameworks and threat mitigation. Short-listed candidates also take a practical test before the interview.</li>
+<li><b>Assistant Director (Legal) (75%):</b> the Constitution of Pakistan 1973; the Punjab Control of Narcotic Substances Act 2025; the Control of Narcotic Substances Act 1997; the Qanun-e-Shahadat Order 1984; the Pakistan Penal Code; the Code of Criminal Procedure 1898.</li></ul>
+<h2 style="margin-top:26px">How to apply and main conditions</h2><ul>
+<li>Send the complete application by post or by hand, in office hours, to <b>Headquarters, Punjab Counter Narcotics Force, 204-A Upper Mall Scheme, Scotch Corner, Lahore</b>: by 3 January 2027 for the officer posts and by 2 January 2027 for the other posts. Late or incomplete applications are not considered. The Urdu advertisement carries an application form.</li>
+<li>Attach two recent photographs and copies of your educational certificates, CNIC, domicile and experience certificates.</li>
+<li>Government and semi-government employees apply through proper channel, with a No Objection Certificate from their department before the closing date.</li>
+<li>All tests and interviews are in Lahore. No TA/DA is paid. No further relaxation in age, education, height or any other criterion.</li>
+<li>Short-listed candidates give an affidavit that they are not named or wanted in any criminal case or FIR; a false affidavit means disqualification and legal action.</li>
+<li>A claimed equivalent qualification needs an equivalence certificate from the HEC or another competent body. Bring original documents to the interview.</li>
+<li>Lady Constables: the medical test includes height and weight; training starts soon after selection, so expecting candidates are not eligible. Successful candidates of the support posts give a medical fitness certificate from Services Hospital, Lahore.</li>
+<li>All posts are filled under the Government of the Punjab Contract Appointment Policy 2004. The department may change or cancel the process at any stage.</li></ul>
+<p class="notice">From the Punjab Counter Narcotics Force vacancy announcements on <a href="http://punjabcnf.gop.pk" target="_blank" rel="noopener">punjabcnf.gop.pk</a> (December 2026; phone 042-99205072). Test and interview schedules will be posted there. Always confirm on the department’s website before you apply.</p>
+</div></section>
+{wa_band()}{yt_band()}"""
+write('punjab-cnf-jobs-2027.html', page('punjab-cnf-jobs-2027.html', f'Punjab CNF Jobs 2027: {CNF_TOTAL} Posts, Sub-Inspector IT/AI, AD Legal, Lady Constable | Justujuu',
+      f'Punjab Counter Narcotics Force jobs: {CNF_TOTAL} posts including Sub-Inspector (IT/AI), Assistant Director (Legal), Deputy Director (IT/AI), Lady Constable, Junior Computer Operator, Driver and Cook; pay, qualification, age, test syllabus and free practice tests. Last date 2 and 3 January 2027.', cnf_body, 'exams'))
 
 # ---------- BPSC Consolidated Advertisement 10/2026 dated 8 Dec 2026 (owner's PDF, 11 Dec 2026): 16 serials, 102 posts ----------
 # (serial, department, post, BPS, seats, allocation [(label, n)], extra detail, (min, max age), qualification in short, test)
