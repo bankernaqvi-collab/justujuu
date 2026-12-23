@@ -134,6 +134,83 @@ def clean_tree(box):
     return n
 
 
+
+# Citations the notes themselves flagged as doubtful ("as commonly cited", "check before quoting", "not in a verified
+# table"), QA of 23 Dec 2026. CITE_OK: confirmed by search (e.g. PLD 1984 SC 289 Siddique Khan v Abdul Shakur Khan; PLD 2006 SC 432
+# Niaz v Abdul Sattar; PLD 2023 SC 265 FIA v Syed Hamid Ali Shah; 1994 SCMR 798 State v Asif Ali Zardari; AIR 1962 SC 779 B.K. Mondal) or well-known landmarks; the author's hedge is removed. CITE_UNCONFIRMED: the hedge is replaced by
+# "(citation not confirmed)" at the first mention in a page. Move a citation to CITE_OK once it has been checked.
+CITE_OK = ['1991 SCMR 2063', 'AIR 1970 SC 1955', 'AIR 1962 SC 779', 'PLD 1986 SC 360', 'PLD 2007 SC 302', 'PLD 1984 SC 289', 'PLD 1967 SC 97', 'PLD 2004 SC 219', 'PLD 1997 Lah 301', 'PLD 2000 FSC 1', 'PLD 1994 SC 693', 'PLD 2006 SC 432', 'PLD 2021 SC 488', 'AIR 1961 SC 1698', 'AIR 2005 SC 3820', 'PLD 2019 SC 64', 'PLD 2016 SC 17', 'PLD 1989 SC 633', 'AIR 1965 SC 942', 'PLD 2020 SC 61', 'PLD 1997 Lahore 301', 'PLD 2016 SC 581', 'PLD 2005 Lahore 470', 'PLD 2018 SC 595', 'PLD 2007 SC 539', 'PLD 2023 SC 265', '1994 SCMR 798', 'AIR 1940 PC 176', 'PLD 2019 SC 527', 'AIR 1978 SC 1675', 'PLD 2010 SC 661', 'PLD 2016 SC 769', '2016 SCMR 1931', 'PLD 2024 SC 1152']
+CITE_UNCONFIRMED = ['PLD 1963 SC 163', '1997 SCMR 1508', '2017 SCMR 2022', 'PLD 1991 SC 546', 'AIR 1942 Bom 302', 'PLD 2019 Sindh 363', 'PLD 1990 SC 1', 'AIR 1964 SC 1563', 'AIR 1975 SC 1674', '1993 SCMR 1718', '2024 SCMR 1596', 'PLD 2022 Lahore 559', '2024 SCMR 985', 'PLD 1956 FC 43', '2012 SCMR 1137', '2024 SCMR 775', '2019 SCMR 2004', '2024 SCMR 1408', '2006 SCMR 276', '1993 SCMR 187', '1997 SCMR 304', '2003 SCMR 862', '1987 MLD 1536', 'PLD 2003 SC 704', 'PLD 1981 SC 246', 'PLD 2007 SC 31', 'PLD 2014 SC 241', '2016 SCMR 2057', 'PLD 1999 SC 1063', 'AIR 1957 SC 637', '2025 SCMR 1679', 'PLD 1989 SC 347', 'PLD 2009 SC 427', 'PLD 2001 SC 607', '2022 SCMR 1950', '2024 PCr.LJ 937', 'PLD 2022 SC 253', 'PLD 2024 SC 838', '2000 SCMR 122', 'PLD 2024 SC 273', 'PLD 2013 SC 401', '2018 SCMR 71', '2015 SCMR 1002', '2021 SCMR 363', '2024 SCMR 1437', '2020 SCMR 1422', '1995 SCMR 1345', '2018 SCMR 1328', '2018 SCMR 1444', 'PLD 2010 SC 691', '2021 SCMR 468', '2010 SCMR 1925', '2018 YLR 329', 'PLD 2011 SC 799', '2025 SCMR 1099', 'PLD 2002 SC 687', 'PLD 1969 SC 89', 'PLD 1985 SC 62', 'PLD 2011 SC 554']
+HEDGE = re.compile(r",?\s*as commonly (?:cited|quoted)(?: in the textbooks)?(?:;\s*check (?:the report|it|them) before quoting)?"
+                   r"|\s*\((?:principle and phrase )?as (?:commonly )?cited[^()]{0,30}?\)"
+                   r"|,\s*as cited(?=[).;,])"
+                   r"|;?\s*check (?:the report|the citations?|it|them|the reported judgment|this decision)(?: before (?:quoting|relying on it|stating[^.;]{0,40}))(?: them)?"
+                   r"|,?\s*(?:but )?(?:that case |it )?is not in a verified (?:case-law )?table"
+                   r"|,?\s*not in a verified (?:case-law )?table"
+                   r"|\s*\(\u201ccheck the citations\u201d\)|,\s*which itself marks the holding \u201ccheck before quoting\u201d"
+                   r"|,\s*but mark the citation \u201ccheck\u201d: treat it as unverified", re.I)
+
+GRID_MARK = re.compile(r'\s*\|?\s*(?:</strong>)?\s*<br/>\s*[=+]{6,}\s*<br/>\s*')
+def _cell_parts(x):
+    x = re.sub(r'</?strong>', '', x).strip()
+    return re.sub(r'^<p>|</p>$', '', x.strip()).strip()
+def fix_grid(html, stats):
+    """A few tables in the notes kept a markdown grid line (=====+) in their first row, so the header and the first
+    data row were run together in one or two cells. Rebuild a proper header row and first row from them."""
+    def one(m):
+        t = m.group(0)
+        if not re.search(r'[=]{6,}\+', t): return t
+        fr = re.search(r'<tr>(.*?)</tr>', t, re.S)
+        cells = re.findall(r'<t[dh]>(.*?)</t[dh]>', fr.group(1), re.S)
+        heads, data = [], []
+        for c in cells:
+            if re.search(r'[=]{6,}\+', c):
+                before, after = GRID_MARK.split(c, 1) if GRID_MARK.search(c) else (c, '')
+                heads += [_cell_parts(h) for h in re.sub(r'</?strong>', '', before).split('|') if _cell_parts(h)]
+                parts = [_cell_parts(d) for d in re.sub(r'</?strong>', '', after).split(' | ' if ' | ' in after else '|')]
+                while parts and not re.sub(r'<[^>]+>|\s|\|', '', parts[-1]): parts.pop()
+                data += [p.rstrip(' |') for p in parts]
+            else:
+                h = re.search(r'<h1>(.*?)</h1>', c, re.S)
+                if h:
+                    heads.append(_cell_parts(h.group(1))); data.append(_cell_parts(re.sub(r'<h1>.*?</h1>', '', c, flags=re.S)))
+                else:
+                    data.append(_cell_parts(c))
+        if not heads or len(heads) != len(data):
+            stats['grid_skip'] += 1; return t
+        n = len(heads)
+        rows = []
+        for r in re.findall(r'<tr>(.*?)</tr>', t[fr.end():], re.S):
+            cs = re.findall(r'<t[dh]>.*?</t[dh]>', r, re.S)
+            if not cs: continue
+            while len(cs) > n and re.fullmatch(r'<td>\s*</td>', cs[-1]): cs.pop()
+            rows.append('<tr>' + ''.join(cs) + '</tr>')
+        stats['grid_fixed'] += 1
+        return ('<table><thead><tr>' + ''.join('<th>%s</th>' % h for h in heads) + '</tr></thead><tbody><tr>'
+                + ''.join('<td>%s</td>' % d for d in data) + '</tr>' + ''.join(rows) + '</tbody></table>')
+    html = re.sub(r'<table>.*?</table>', one, html, flags=re.S)
+    # one-row grid tables had been turned into summary boxes: make them tables again
+    html = re.sub(r'<div class="sumbox">((?:(?!</div>).)*?[=]{6,}\+.*?)</div>',
+                  lambda m: one(re.match(r'.*', '<table><tbody><tr><td>' + m.group(1) + '</td></tr></tbody></table>', re.S)), html, flags=re.S)
+    # stray markdown bold: **text** -> <strong>; a short paragraph opened with a lone ** -> bold paragraph
+    html = re.sub(r'\*\*([^*<>]{1,200}?)\*\*', r'<strong>\1</strong>', html)
+    html = re.sub(r'<p>\*\*([^*<]{1,120})</p>', r'<p><strong>\1</strong></p>', html)
+    stats['stray_bold_left'] += html.count('**')
+    html = re.sub(r'<p>#{2,4} ([^<]{1,160})</p>', r'<h3>\1</h3>', html)
+    html = re.sub(r'<br/>\s*#{2,4} ([^<]{1,160})</p>', r'</p><h3>\1</h3>', html)
+    html = re.sub(r'\\([*\[\]_#|])', r'\1', html)
+    return html.replace('**', '')
+
+def cite_hedges(html):
+    """Remove the author's citation hedges; tag each unconfirmed flagged citation once per page."""
+    h = HEDGE.sub('', html)
+    for c in CITE_UNCONFIRMED:
+        pat = re.escape(c).replace('\\ ', r'\s+')
+        m = re.search(pat + r'(?!\s*\(citation not confirmed\)|; citation not confirmed)', h)
+        if m: h = h[:m.end()] + ('; citation not confirmed' if h[m.end():m.end()+1] == ')' else ' (citation not confirmed)') + h[m.end():]
+    return h
+
+
 # ---------------------------------------------------------------- 3. one page of notes
 def render(els, shift, fns, stats):
     box = BeautifulSoup('<div></div>', 'html.parser').div
@@ -193,7 +270,8 @@ def render(els, shift, fns, stats):
     if out_notes:
         s += '<h2 id="sources">Sources and notes</h2><ol class="fns">' + ''.join(out_notes) + '</ol>'
     stats['refs_left'] += len(BAD.findall(re.sub(r'<[^>]+>', ' ', s)))
-    return s
+    s2 = cite_hedges(fix_grid(s, stats)); stats['cite_hedges'] += s != s2
+    return s2
 
 
 def segs(els, tag):
