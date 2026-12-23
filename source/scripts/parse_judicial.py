@@ -80,11 +80,21 @@ SUBS = [
     (re.compile(r';\s*(?:see\s+|and\s+|cf\.\s+)?(?:also\s+)?(?:the\s+)?(?:companion\s+|deep\s+)?(?:notes?\s+)?' + REF + r'(?:’s|\'s)?(?:,?\s+(?:section|part)\s+[\w.]+)?(?=\s*[.;]|\s*$)', re.I), ''),
     (re.compile(r',?\s*(?:per|see|following|adapting|expanding|abridged from)\s+' + REF + r'(?:’s|\'s)?(?:\s+(?:model|pattern|outline|summary))?', re.I), ''),
 ]
+# Author's working notes left in the text (QA, 23 Dec 2026): sentences about how the notes were written ("the table is my own",
+# "my inference", "not stated in the package", "from memory of the Indian Act") are dropped. Model judgments written in the first
+# person ("I have heard the arguments") are not touched.
+META = re.compile(r"\b(?:is|are) (?:my|our) own\b(?! knowledge)|^\W*My own\b|\bmy (?:own )?(?:inference|summary|reading|arrangement|additions?|statement|grouping|note|comment|correction|comparison)\b"
+                  r"|\bnot (?:text )?(?:stated )?(?:from|in) (?:the|either) (?:\w+ )?packages?\b|\bthe (?:\w+ )?packages? do(?:es)? not (?:discuss|say|state|give)\b"
+                  r"|\bI have not been able to\b|\bfrom memory of\b|\bthe sources give no authority\b", re.I)
 SENT = re.compile(r'(?<=[.!?…])(\s+|(?=<sup))(?=(?:<[^>]+>)*\s*[A-Z“"(‘\'0-9])')
 TAIL = re.compile(r'(?:\s|<sup>.*?</sup>|<a [^>]*class="footnote-ref"[^>]*>.*?</a>)*$', re.S)
 
 
 def clean_str(s, cell=False):
+    if not cell and META.search(re.sub(r'<[^>]+>', '', s)):
+        bits = re.split(r'(?<=[.!?])\s+(?=(?:<[^>]+>)*[A-Z“"(‘])', s)
+        s = ' '.join(b for b in bits if not META.search(re.sub(r'<[^>]+>', '', b)))
+        if not BAD.search(s): return re.sub(r'[ \t]{2,}', ' ', s).strip()
     if not BAD.search(s): return s
     for rx, rep in SUBS: s = rx.sub(rep, s)
     if BAD.search(s):
@@ -111,7 +121,7 @@ def clean_tree(box):
         if el.name == 'li' and el.find(['p', 'ul', 'ol', 'table']): continue
         if el.name in ('td', 'th') and el.find(['p', 'ul', 'ol']): continue
         s = el.decode_contents()
-        if not BAD.search(s): continue
+        if not BAD.search(s) and not META.search(re.sub(r'<[^>]+>', '', s)): continue
         cell = el.name in ('td', 'th') or el.find_parent(['td', 'th']) is not None
         t = clean_str(s, cell)
         n += 1
@@ -311,6 +321,18 @@ D_MAP = {  # earlier bank topics D01-D97 -> law number (names that match a law b
 }
 
 
+# Hand fixes to the MCQ bank (QA from 23 Dec 2026): source/data/judicial_fixes.json, a list of
+# {"q": stem as in bank.xlsx, "a": right answer as in bank.xlsx, then any of "w": [three new wrong options], "na": new right answer,
+#  "nq": new stem, "ex": new explanation, "drop": true}. Wrong options are rewritten mainly so that the right answer is not the
+# longest option (it was in 69% of the bank). The parser warns about any fix that matches nothing.
+_JF = os.path.join(os.path.dirname(OUT), 'judicial_fixes.json')
+JFIX = {}
+for _f in (json.load(open(_JF, encoding='utf-8')) if os.path.exists(_JF) else []):
+    assert (_f['q'], _f['a']) not in JFIX, _f['q']
+    JFIX[(_f['q'], _f['a'])] = _f
+JUSED = set()
+
+
 def mcqs(books, stats):
     wb = openpyxl.load_workbook(os.path.join(INP, 'bank.xlsx'), read_only=True)
     rows = list(wb['MCQ Bank'].iter_rows(values_only=True))[1:]
@@ -344,11 +366,32 @@ def mcqs(books, stats):
         seen.add(key)
         qq = {'q': q, 'o': o, 'a': a}
         if ex: qq['ex'] = clean_str(re.sub(r'\s+', ' ', str(ex)).strip())
+        fx = JFIX.get((q, o[a]))
+        if fx:
+            JUSED.add((q, o[a]))
+            if fx.get('drop'): stats['mcq_fix_drop'] += 1; continue
+            if fx.get('w'):
+                ws = list(fx['w']); assert len(ws) == 3 and fx.get('na', o[a]) not in ws, fx
+                qq['o'] = [o[a] if i == a else ws.pop(0) for i in range(4)]
+            if fx.get('na'): qq['o'][a] = fx['na']
+            if fx.get('nq'): qq['q'] = fx['nq']
+            if fx.get('ex'): qq['ex'] = fx['ex']
+            stats['mcq_fixed'] += 1
+        # an answer that alone ends in a bracketed legal reference, e.g. "(s.53)" or "(Art.129 QSO)", gives itself away:
+        # the reference moves to the start of the explanation
+        _o = qq['o']; _a = qq['a']
+        _m = re.search(r'\s*\(((?:s|ss|Art|Arts|O|r|rr|Order|Section|Article|Explanation|proviso)\b[^()]{0,40})\)\s*$', _o[_a])
+        if _m and not any('(' in x for i, x in enumerate(_o) if i != _a) and len(_o[_a][:_m.start()]) > 8:
+            _o[_a] = _o[_a][:_m.start()]
+            qq['ex'] = f"({_m.group(1)}) " + qq.get('ex', '')
+            stats['mcq_ref_moved'] += 1
         sub = re.sub(r'^[A-Za-z]+-[AB] · ', '', top) if m else top.split('· ', 1)[1]
         if re.match(r'.*Bare text', sub): sub = 'The text of the law'
         qq['sub'] = sub
         topics[n]['qs'].append(qq)
     stats['mcq'] = sum(len(t['qs']) for t in topics.values())
+    for k in JFIX:
+        if k not in JUSED: print('JUDICIAL FIX WARNING: matched nothing:', k[0][:90])
     rows = list(wb['Past and Practice Qs'].iter_rows(values_only=True))[1:]
     written, seen = [], set()
     for r in rows:
