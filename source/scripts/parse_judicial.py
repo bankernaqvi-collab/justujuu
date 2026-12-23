@@ -1,0 +1,420 @@
+"""Judicial and legal exams (owner, 23 Dec 2026: "add this to the judicial / legal corner, list the exams like Civil Judge
+Punjab, Civil Judge KP, then all the syllabus and the MCQ bank").
+
+Reads the owner's three files in source/inputs/judicial/ (git-ignored):
+  notes.docx   "Judicial Examinations: Complete Consolidated Notes" (13 parts, about 1.9 million words): six volumes of
+               topic notes (228 topics), 54 law-by-law exam packages (notes in chapters, past papers with model answers,
+               MCQs), and three mock examinations with model answers.
+  bank.xlsx    "All MCQs and Past Questions Bank": 4,867 MCQs (an earlier bank of 970 on topics D01-D97 + one bank per
+               law) and 620 past and practice written questions.
+  syllabi.docx "Judicial Service: Syllabi & Past Papers" (KP, Sindh, Balochistan, ICT, AJ&K, GB), with KPPSC's own scans
+               of the KP Civil Judge papers 2017-2026.
+Writes source/data/judicial.json (books, MCQ topics, written questions) and the KPPSC scans as one PDF per year in
+source/assets/files/judicial-papers/. The exam list and syllabi (our words) are in judicial_exams.py.
+
+The notes file is too large for pandoc in one go, so it is cut into its 13 parts first (cache in inputs/judicial/cache).
+Cleaning: the notes often point to the owner's working files (companion "deep notes" D01-D97, .docx/.xlsx files, a
+workbook) that students do not have; those references are removed (phrases, then whole sentences, then empty blocks and
+footnotes). The MCQ part of each law package is not used: the same questions come from bank.xlsx.
+"""
+import os, re, json, zipfile, subprocess, collections, html as H
+from bs4 import BeautifulSoup
+from lxml import etree
+import openpyxl
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+INP = os.path.join(ROOT, 'inputs', 'judicial')
+CACHE = os.path.join(INP, 'cache')
+OUT = os.path.join(ROOT, 'data', 'judicial.json')
+PDFDIR = os.path.join(ROOT, 'assets', 'files', 'judicial-papers')
+W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
+
+
+def slug(s, n=70):
+    s = re.sub(r'[^a-z0-9]+', '-', H.unescape(s).lower().replace('&', ' and ')).strip('-')
+    return s[:n].rstrip('-')
+
+
+# ---------------------------------------------------------------- 1. cut the notes into parts and convert them
+def parts():
+    os.makedirs(CACHE, exist_ok=True)
+    have = sorted(f for f in os.listdir(CACHE) if re.match(r'p\d\d\.html$', f))
+    if len(have) == 14:
+        return [os.path.join(CACHE, f) for f in have]
+    src = os.path.join(INP, 'notes.docx')
+    z = zipfile.ZipFile(src)
+    styles = etree.fromstring(z.read('word/styles.xml'))
+    sty = {s.get(W + 'styleId'): (s.find(W + 'name').get(W + 'val') if s.find(W + 'name') is not None else '') for s in styles.iter(W + 'style')}
+    tree = etree.fromstring(z.read('word/document.xml'))
+    body = tree.find(W + 'body')
+    kids = list(body)
+    sect = kids[-1] if kids[-1].tag == W + 'sectPr' else None
+    cuts = [i for i, k in enumerate(kids) if k.tag == W + 'p' and k.find(W + 'pPr/' + W + 'pStyle') is not None
+            and sty.get(k.find(W + 'pPr/' + W + 'pStyle').get(W + 'val')) == 'Heading 1']
+    bounds = cuts + [len(kids) - (1 if sect is not None else 0)]
+    names = z.namelist()
+    out = []
+    for n, (a, b) in enumerate(zip(bounds, bounds[1:])):
+        for k in list(body): body.remove(k)
+        for k in kids[a:b]: body.append(k)
+        if sect is not None: body.append(sect)
+        data = etree.tostring(tree, xml_declaration=True, encoding='UTF-8', standalone=True)
+        dp = os.path.join(CACHE, f'p{n:02d}.docx')
+        with zipfile.ZipFile(dp, 'w', zipfile.ZIP_DEFLATED) as zo:
+            for nm in names: zo.writestr(nm, data if nm == 'word/document.xml' else z.read(nm))
+        hp = dp[:-5] + '.html'
+        subprocess.run(['pandoc', dp, '-f', 'docx', '-t', 'html5', '--wrap=none', '-o', hp], check=True)
+        os.remove(dp)
+        out.append(hp)
+    return out
+
+
+# ---------------------------------------------------------------- 2. cleaning the references to the owner's files
+REF = r'D\d{2}'
+BAD = re.compile(r'\b' + REF + r'\b|deep note|deep folder|companion note|tabular companion|\.xlsx|\.docx|\bworkbook\b|sources folder|\bExcel\b|project’s sources', re.I)
+SUBS = [
+    # any bracket that names a D-note or a file
+    (re.compile(r'\s*\([^()]*?(?:\b' + REF + r'\b|deep note|companion note|\.xlsx|\.docx|workbook)[^()]*\)', re.I), ''),
+    # "as summarised in the companion note D18, section 3", "both as cited in D18"
+    (re.compile(r',?\s*(?:both\s+)?(?:as |which (?:is )?)?(?:summarised|quoted|cited|reproduced|stated|given|listed|set out|described)\s+(?:in|from|by)\s+(?:the\s+)?(?:companion\s+|deep\s+|tabular\s+)?(?:notes?\s+)?' + REF + r'(?:’s|\'s)?(?:\s+(?:deep|companion)\s+note)?(?:,?\s+(?:section|s\.|part|chapter|para)\s+[\w.()]+)?(?:,?\s+and\s+' + REF + r'(?:,?\s+section\s+[\w.]+)?)*', re.I), ''),
+    (re.compile(r';\s*(?:see\s+|and\s+|cf\.\s+)?(?:also\s+)?(?:the\s+)?(?:companion\s+|deep\s+)?(?:notes?\s+)?' + REF + r'(?:’s|\'s)?(?:,?\s+(?:section|part)\s+[\w.]+)?(?=\s*[.;]|\s*$)', re.I), ''),
+    (re.compile(r',?\s*(?:per|see|following|adapting|expanding|abridged from)\s+' + REF + r'(?:’s|\'s)?(?:\s+(?:model|pattern|outline|summary))?', re.I), ''),
+]
+SENT = re.compile(r'(?<=[.!?…])(\s+|(?=<sup))(?=(?:<[^>]+>)*\s*[A-Z“"(‘\'0-9])')
+TAIL = re.compile(r'(?:\s|<sup>.*?</sup>|<a [^>]*class="footnote-ref"[^>]*>.*?</a>)*$', re.S)
+
+
+def clean_str(s, cell=False):
+    if not BAD.search(s): return s
+    for rx, rep in SUBS: s = rx.sub(rep, s)
+    if BAD.search(s):
+        if cell:
+            s = re.sub(r'\b(?:in |per |see |the )?' + REF + r'(?:’s|\'s)?(?: (?:deep|companion) note)?\b:?', '', s)
+            s = re.sub(r'(?:the )?(?:companion|deep) notes?', '', s, flags=re.I)
+        else:
+            bits = re.split(r'(?<=[.!?])\s+(?=(?:<[^>]+>)*[A-Z“"(‘])', s)
+            s = ' '.join(b for b in bits if not BAD.search(re.sub(r'<[^>]+>', '', b)))
+    s = re.sub(r'\s+([,.;:])', r'\1', s)
+    s = re.sub(r'\(\s*\)|\[\s*\]', '', s)
+    s = re.sub(r'[ \t]{2,}', ' ', s).strip()
+    s = re.sub(r'^[,;:]\s*', '', s)
+    return s
+
+
+def words(soup_el):
+    return len(re.sub(r'\s+', ' ', soup_el.get_text(' ')).split())
+
+
+def clean_tree(box):
+    n = 0
+    for el in box.find_all(['p', 'td', 'th', 'li', 'dt', 'dd', 'figcaption', 'h3', 'h4', 'h5', 'h6']):
+        if el.name == 'li' and el.find(['p', 'ul', 'ol', 'table']): continue
+        if el.name in ('td', 'th') and el.find(['p', 'ul', 'ol']): continue
+        s = el.decode_contents()
+        if not BAD.search(s): continue
+        cell = el.name in ('td', 'th') or el.find_parent(['td', 'th']) is not None
+        t = clean_str(s, cell)
+        n += 1
+        if not re.sub(r'<[^>]+>|\s|[.,;:]', '', re.sub(r'<sup>.*?</sup>|<a [^>]*footnote-ref[^>]*>.*?</a>', '', t, flags=re.S)) and not cell:
+            el.decompose(); continue
+        el.clear()
+        el.append(BeautifulSoup(t, 'html.parser'))
+    for el in box.find_all(['li', 'ul', 'ol', 'blockquote']):
+        if not el.get_text(strip=True) and not el.find(['img', 'table']): el.decompose()
+    return n
+
+
+# ---------------------------------------------------------------- 3. one page of notes
+def render(els, shift, fns, stats):
+    box = BeautifulSoup('<div></div>', 'html.parser').div
+    for el in els: box.append(el)
+    for hr in box.find_all('hr'): hr.decompose()
+    stats['cleaned'] += clean_tree(box)
+    # stray markdown heading marks
+    for p in box.find_all('p'):
+        t = p.get_text()
+        m = re.match(r'\s*#{2,4}\s+(.*)', t)
+        if m:
+            p.name = f'h{max(2, 3 - shift + 1) if shift else 3}'; p.string = m.group(1).strip()
+    # one-cell tables are boxes
+    for tb in box.find_all('table'):
+        cells = tb.find_all(['td', 'th'])
+        if len(cells) == 1:
+            d = BeautifulSoup('<div class="sumbox"></div>', 'html.parser').div
+            for c in list(cells[0].contents): d.append(c)
+            tb.replace_with(d)
+    for tb in box.find_all('table'):
+        for cg in tb.find_all('colgroup'): cg.decompose()
+    for tag in box.find_all(True):
+        keep = ('class',) if tag.name == 'div' else ()
+        if tag.name == 'a': keep = ('href', 'class')
+        for a in list(tag.attrs):
+            if a not in keep: del tag[a]
+    for c in box.find_all(['td', 'th', 'li']):
+        ps = c.find_all('p', recursive=False)
+        if len(ps) == 1 and len([x for x in c.contents if str(x).strip()]) == 1: ps[0].unwrap()
+    # headings move up so the page title is h1
+    for lv in range(2, 7):
+        for hh in box.find_all(f'h{lv}'):
+            hh.name = f'h{max(2, min(6, lv - shift))}'
+    toc = []
+    for hh in box.find_all('h2'):
+        t = hh.get_text(' ', strip=True)
+        if not t: hh.decompose(); continue
+        a = slug(t, 60) or f's{len(toc)}'
+        while any(a == x for x, _ in toc): a += '-'
+        hh['id'] = a; toc.append((a, t))
+    # footnotes, numbered per page; empty ones (only a file reference) go
+    n, out_notes = 0, []
+    for a in box.find_all('a', class_='footnote-ref'):
+        fid = (a.get('href') or '').lstrip('#')
+        body = fns.get(fid, '')
+        if not re.sub(r'<[^>]+>|\s', '', body):
+            a.decompose(); stats['fn_dropped'] += 1; continue
+        n += 1
+        sup = BeautifulSoup(f'<sup><a href="#fn{n}" id="fr{n}">{n}</a></sup>', 'html.parser')
+        a.replace_with(sup)
+        out_notes.append(f'<li id="fn{n}">{re.sub(r"^<p>(.*)</p>$", r"\1", body, flags=re.S)} <a href="#fr{n}" aria-label="Back">↩</a></li>')
+    s = str(box)[5:-6]
+    s = re.sub(r'<p>\s*</p>', '', s)
+    s = re.sub(r'\s*\([^()<>]*?\b' + REF + r'\b[^()<>]*\)', '', s)   # a bracket split by tags above
+    if len(toc) > 3:
+        s = '<nav class="toc"><b>On this page</b><ol>' + ''.join(f'<li><a href="#{a}">{H.escape(t)}</a></li>' for a, t in toc) + '</ol></nav>' + s
+    if out_notes:
+        s += '<h2 id="sources">Sources and notes</h2><ol class="fns">' + ''.join(out_notes) + '</ol>'
+    stats['refs_left'] += len(BAD.findall(re.sub(r'<[^>]+>', ' ', s)))
+    return s
+
+
+def segs(els, tag):
+    """Split a flat list of elements at headings <tag>: returns (preface, [(heading, [elements])])."""
+    pre, out = [], []
+    for el in els:
+        if getattr(el, 'name', None) == tag:
+            out.append((el, [])); continue
+        if not getattr(el, 'name', None): continue
+        (out[-1][1] if out else pre).append(el)
+    return pre, out
+
+
+def nwords(els): return sum(words(e) for e in els)
+
+
+def load(hp):
+    soup = BeautifulSoup(open(hp, encoding='utf-8').read(), 'html.parser')
+    fns = {}
+    sec = soup.find(['section', 'aside'], class_='footnotes')
+    if sec:
+        for li in sec.find_all('li'):
+            for a in li.find_all('a', class_='footnote-back'): a.decompose()
+            b = BeautifulSoup('<div></div>', 'html.parser').div
+            for c in list(li.contents): b.append(c)
+            clean_tree(b)
+            fns[li.get('id')] = b.decode_contents().strip()
+        sec.decompose()
+    for hh in soup.find_all(['h2', 'h3', 'h4', 'h5']):   # the notes' own 'Footnotes' headings (the notes move to each page's foot)
+        if re.fullmatch(r'\s*(Footnotes|Notes)\s*', hh.get_text()): hh.decompose()
+    body = soup.body or soup
+    return [c for c in body.children if getattr(c, 'name', None)], fns
+
+
+def title_of(h): return re.sub(r'\s+', ' ', h.get_text(' ', strip=True))
+
+
+# ---------------------------------------------------------------- 4. books
+def build_books(stats):
+    files = parts()
+    books = []
+    used = set()
+    def uslug(b, s):
+        s = s or 'page'
+        k = s; i = 2
+        while (b, k) in used: k = f'{s}-{i}'; i += 1
+        used.add((b, k)); return k
+    for i, hp in enumerate(files):
+        if i == 0: continue
+        els, fns = load(hp)
+        h1 = next((e for e in els if e.name == 'h1'), None)
+        h1t = title_of(h1) if h1 else ''
+        els = [e for e in els if e is not h1]
+        if 1 <= i <= 6:   # topic notes
+            m = re.match(r'Part \d+\. Judicial Exam Topic Notes, Volume (\d): (.*)', h1t)
+            vol, name = m.group(1), m.group(2)
+            bslug = 'judicial-notes-' + slug(re.sub(r'\(.*?\)', '', name), 50)
+            b = {'slug': bslug, 'kind': 'topics', 'vol': int(vol), 'title': f'Judicial Exams: {name}', 'short': re.sub(r'\s*\(.*?\)', '', name),
+                 'intro': f'Topic notes for the Civil Judge, Additional District & Sessions Judge and other judicial and legal exams: {name}. Each topic starts from the basic idea, then gives the law, the case law and the views of the courts, and ends with exam preparation.', 'chapters': []}
+            _, ss = segs(els, 'h2')
+            for hh, body in ss:
+                t = title_of(hh)
+                sub = ''
+                if body and body[0].name == 'p' and '|' in body[0].get_text() and len(body[0].get_text()) < 260:
+                    sub = re.sub(r'\s+', ' ', body[0].get_text(' ', strip=True)); body = body[1:]
+                b['chapters'].append({'slug': uslug(bslug, slug(t)), 'title': t, 'sub': sub, 'html': render(body, 1, fns, stats)})
+            books.append(b)
+        elif 7 <= i <= 12:   # law-by-law packages
+            _, ss = segs(els, 'h2')
+            for hh, body in ss:
+                t = title_of(hh)
+                short = re.sub(r':\s*Complete Exam Package\s*$', '', t)
+                bslug = 'judicial-law-' + slug(short, 50)
+                b = {'slug': bslug, 'kind': 'law', 'title': t, 'short': short, 'chapters': [], 'past_words': 0,
+                     'intro': f'{short}: the whole law for the judicial and legal exams, chapter by chapter: the text of the sections most often examined, commentary, checked case law, the past-paper questions on each chapter and model answers.'}
+                pre, chs = segs(body, 'h3')
+                for ch, cb in chs:
+                    ct = title_of(ch)
+                    if re.match(r'PART I:', ct, re.I): continue
+                    if re.match(r'PART III', ct, re.I): continue   # MCQs: from bank.xlsx
+                    if re.match(r'PART II', ct, re.I):
+                        ipre, papers = segs(cb, 'h4')
+                        chunk, cw, first = [], 0, True
+                        def flush(chunk, first):
+                            names = [title_of(p) for p, _ in chunk]
+                            rng = names[0] if len(names) == 1 else f'{names[0]} to {names[-1]}'
+                            els2 = (ipre if first else [])
+                            for p, pb in chunk: els2 = els2 + [p] + pb
+                            b['chapters'].append({'slug': uslug(bslug, 'past-papers-' + slug(rng, 50)), 'title': f'Past papers with model answers: {rng}', 'sub': 'Questions from the collected papers, each with a model answer outline', 'html': render(els2, 2, fns, stats), 'past': True})
+                        for p, pb in papers:
+                            w = nwords(pb) + 5
+                            if chunk and cw + w > 9000:
+                                flush(chunk, first); first = False; chunk, cw = [], 0
+                            chunk.append((p, pb)); cw += w
+                            b['past_words'] += w
+                        if chunk: flush(chunk, first)
+                        continue
+                    if re.match(r'How to use this package', ct, re.I):
+                        ct = 'About this law: what the package covers and where the text comes from'
+                    b['chapters'].append({'slug': uslug(bslug, slug(re.sub(r'^Chapter (\d+)\.', r'chapter \1', ct))), 'title': ct, 'sub': '', 'html': render(cb, 2, fns, stats)})
+                books.append(b)
+        elif i == 13:   # mocks
+            b = {'slug': 'judicial-mock-examinations', 'kind': 'mock', 'title': 'Judicial Exams: Mock Papers with Model Answers', 'short': 'Mock papers with model answers',
+                 'intro': 'Full mock examinations for the KP and Sindh Civil Judge exams: the question papers first, then a model answer for every question, paper by paper. Sit a paper in three hours before you read its answers.', 'chapters': []}
+            _, ss = segs(els, 'h2')
+            for hh, body in ss:
+                t = title_of(hh)
+                if 'Question Papers' in t:
+                    b['chapters'].append({'slug': uslug(b['slug'], slug(t)), 'title': t, 'sub': 'All papers of the mock; time yourself, three hours a paper', 'html': render(body, 1, fns, stats)})
+                else:
+                    pre, ps = segs(body, 'h3')
+                    base = re.sub(r':\s*Model Answers', '', t)
+                    for k, (p, pb) in enumerate(ps):
+                        pt = title_of(p)
+                        b['chapters'].append({'slug': uslug(b['slug'], slug(f'{base} answers {pt}')), 'title': f'{base}, model answers: {pt}', 'sub': '', 'html': render((pre if k == 0 else []) + pb, 2, fns, stats)})
+            books.append(b)
+    return books
+
+
+# ---------------------------------------------------------------- 5. MCQs and written questions
+D_MAP = {  # earlier bank topics D01-D97 -> law number (names that match a law bank's topic are mapped automatically)
+    'D03': 3, 'D08': 13, 'D11': 2, 'D29': 3, 'D35': 1, 'D46': 6,
+    'D17': 54, 'D32': 0, 'D38': 18, 'D41': 5, 'D44': 11, 'D49': 46, 'D50': 25, 'D51': 20, 'D58': 54, 'D60': 19, 'D62': 9,
+    'D66': 2, 'D73': 54, 'D74': 54, 'D75': 54, 'D79': 48, 'D83': 13, 'D84': 8, 'D89': 1, 'D95': 23, 'D96': 3, 'D97': 54,
+}
+
+
+def mcqs(books, stats):
+    wb = openpyxl.load_workbook(os.path.join(INP, 'bank.xlsx'), read_only=True)
+    rows = list(wb['MCQ Bank'].iter_rows(values_only=True))[1:]
+    laws = [b for b in books if b['kind'] == 'law']
+    assert len(laws) == 54, len(laws)
+    name_to_law = collections.defaultdict(set)
+    for r in rows:
+        m = re.match(r'Law (\d+):', r[1])
+        if m: name_to_law[re.sub(r'^.*?· ', '', r[2])].add(int(m.group(1)))
+    topics = {n: {'n': n, 'name': laws[n - 1]['short'], 'book': laws[n - 1]['slug'], 'qs': []} for n in range(1, 55)}
+    topics[0] = {'n': 0, 'name': 'English, General Knowledge and Everyday Science for Judicial Exams', 'book': None, 'qs': []}
+    seen = set()
+    for r in rows:
+        src, top, q, A, B, C, D, ans, ex = r[1], r[2], r[3], r[4], r[5], r[6], r[7], r[8], r[9]
+        m = re.match(r'Law (\d+):', src)
+        if m: n = int(m.group(1))
+        else:
+            code = top.split(' ·')[0]
+            nm = top.split('· ', 1)[1]
+            n = D_MAP.get(code)
+            if n is None:
+                c = name_to_law.get(nm)
+                assert c and len(c) == 1, (code, nm, c)
+                n = next(iter(c))
+        o = [str(x).strip() for x in (A, B, C, D)]
+        a = 'ABCD'.index(ans.strip())
+        q = re.sub(r'\s+', ' ', str(q)).strip()
+        key = (q.lower(), o[a].lower())
+        if key in seen: stats['mcq_dup'] += 1; continue
+        if len({x.lower() for x in o}) < 4: stats['mcq_sameopt'] += 1; continue
+        seen.add(key)
+        qq = {'q': q, 'o': o, 'a': a}
+        if ex: qq['ex'] = clean_str(re.sub(r'\s+', ' ', str(ex)).strip())
+        sub = re.sub(r'^[A-Za-z]+-[AB] · ', '', top) if m else top.split('· ', 1)[1]
+        if re.match(r'.*Bare text', sub): sub = 'The text of the law'
+        qq['sub'] = sub
+        topics[n]['qs'].append(qq)
+    stats['mcq'] = sum(len(t['qs']) for t in topics.values())
+    rows = list(wb['Past and Practice Qs'].iter_rows(values_only=True))[1:]
+    written, seen = [], set()
+    for r in rows:
+        src, qn, paper, origin, q, chap = r[1], r[2], r[3], r[4], r[5], r[6]
+        m = re.match(r'Law (\d+):', src or '')
+        q = re.sub(r'\s+', ' ', str(q)).strip()
+        k = (paper, q.lower())
+        if k in seen: continue
+        seen.add(k)
+        written.append({'law': int(m.group(1)) if m else 0, 'paper': str(paper).strip(), 'origin': str(origin).strip(), 'q': q, 'chapters': str(chap or '').strip()})
+    return [topics[n] for n in list(range(1, 55)) + [0]], written
+
+
+# ---------------------------------------------------------------- 6. KPPSC scans of the KP Civil Judge papers
+def scans():
+    z = zipfile.ZipFile(os.path.join(INP, 'syllabi.docx'))
+    rels = etree.fromstring(z.read('word/_rels/document.xml.rels'))
+    rid = {r.get('Id'): r.get('Target') for r in rels}
+    doc = etree.fromstring(z.read('word/document.xml'))
+    year, out = None, collections.OrderedDict()
+    for p in doc.iter(W + 'p'):
+        t = ''.join(x.text or '' for x in p.iter(W + 't'))
+        m = re.match(r'Civil Judge past papers\s*\|\s*(\d{4})', t)
+        if m: year = m.group(1); out[year] = []; continue
+        if re.match(r'\d+ Sindh', t): year = None
+        if year:
+            for bl in p.iter('{http://schemas.openxmlformats.org/drawingml/2006/main}blip'):
+                r = bl.get('{http://schemas.openxmlformats.org/officeDocument/2006/relationships}embed')
+                out[year].append('word/' + rid[r])
+    import img2pdf
+    os.makedirs(PDFDIR, exist_ok=True)
+    res = {}
+    for y, imgs in out.items():
+        fn = f'kp-civil-judge-{y}.pdf'
+        path = os.path.join(PDFDIR, fn)
+        if not os.path.exists(path):
+            data = [z.read(i) for i in imgs]
+            with open(path, 'wb') as f:
+                f.write(img2pdf.convert(data, title=f'KPPSC Civil Judge / Judicial Magistrate examination {y}', author='Khyber Pakhtunkhwa Public Service Commission', creator='', producer=''))
+        res[y] = {'file': f'assets/files/judicial-papers/{fn}', 'pages': len(imgs), 'kb': os.path.getsize(path) // 1024}
+    return res
+
+
+def gap_practice():
+    """Section 7 of the syllabi file: practice prompts written for exams with no public past paper."""
+    z = zipfile.ZipFile(os.path.join(INP, 'syllabi.docx'))
+    doc = etree.fromstring(z.read('word/document.xml'))
+    on, cur, out = False, None, collections.OrderedDict()
+    for p in doc.iter(W + 'p'):
+        t = re.sub(r'\s+', ' ', ''.join(x.text or '' for x in p.iter(W + 't'))).strip()
+        if not t: continue
+        if re.match(r'7 Additional practice', t): on = True; continue
+        if not on: continue
+        if t.startswith('End of collection'): break
+        if ' | ' in t and len(t) < 90: cur = t; out[cur] = []; continue
+        if cur: out[cur].append(re.sub(r'^\d+\.\s*', '', t))
+    return out
+
+
+if __name__ == '__main__':
+    st = collections.Counter()
+    books = build_books(st)
+    topics, written = mcqs(books, st)
+    sc = scans()
+    gp = gap_practice()
+    json.dump({'books': books, 'topics': topics, 'written': written, 'kp_scans': sc, 'gap_practice': gp}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False)
+    print('books', len(books), 'chapters', sum(len(b['chapters']) for b in books), 'MCQs', st['mcq'], 'written', len(written), 'scans', {y: v['pages'] for y, v in sc.items()})
+    print(dict(st))
+    print('json MB', os.path.getsize(OUT) // 1048576)

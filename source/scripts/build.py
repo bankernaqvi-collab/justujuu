@@ -551,6 +551,55 @@ if ELA:
     for t in ELA['topics']:
         if t['notes']: NOTES[f"{ELA_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
 
+# ---------- Judicial and legal exams (owner, 23 Dec 2026; parse_judicial.py -> judicial.json, exam list in judicial_exams.py) ----------
+# One MCQ subject with a topic per law (54 laws + everyday science); each law's notes page lists the chapters of its exam
+# package (a book under notes/judicial-law-...) and the written questions asked on it. Six topic-note books, 54 law books and
+# the mock papers are books with section 'judicial'.
+_JUF = os.path.join(os.path.dirname(SRC_JSON), 'judicial.json')
+JUD = json.load(open(_JUF, encoding='utf-8')) if os.path.exists(_JUF) else None
+JUD_NAME = 'Judicial Exams'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import judicial_exams as JX
+_JORIG = {'Verbatim': 'From the official paper', 'Restated': 'Restated from a reported copy', 'Practice': 'Practice question', 'Reported paper (restated)': 'Restated from a reported copy'}
+def _jpaper(p):
+    """(exam slug, year) for a written-question paper label in bank.xlsx, or (None, None) for general practice."""
+    y = re.search(r'(19|20)\d\d', p); y = y.group(0) if y else ''
+    if re.match(r'(KP|Khyber Pakhtunkhwa) Civil Judge', p): return 'civil-judge-kp', y
+    if re.match(r'Sindh Civil Judge', p): return 'civil-judge-sindh', y
+    if re.match(r'Sindh (AD&SJ|Additional|20)', p): return 'adsj-sindh', y
+    if re.match(r'Balochistan (Civil Judge|CJ)', p): return 'civil-judge-balochistan', y
+    if re.match(r'Balochistan AD&SJ', p): return 'adsj-balochistan', y
+    if re.match(r'AJ&K Civil Judge', p): return 'civil-judge-ajk', y
+    return None, None
+if JUD:
+    _i = next((i for i, x in enumerate(data) if x['name'] == ELA_NAME), len(data) - 1)
+    _jbooks = {b['slug']: b for b in JUD['books']}
+    for b in JUD['books']:
+        b.update({'subject': JUD_NAME, 'section': 'judicial', 'lang': 'en', 'jud': True, 'path': f'notes/{b["slug"]}.html'})
+        for c in b['chapters']: c['path'] = f'notes/{b["slug"]}/{c["slug"]}.html'
+        BOOKS.append(b)
+    _JNOTE = ('Judicial exams MCQs: {law}. Written for the Civil Judge, Additional District & Sessions Judge, prosecutor and other legal exams '
+              'from the law itself (not past papers). Each answer has an explanation.')
+    _jt = []
+    for t in JUD['topics']:
+        if not t['qs']: continue
+        name = t['name'] if t['n'] else 'Everyday Science for Judicial Exams'
+        _jt.append({'name': name, 'qs': [{k: v for k, v in q.items() if k != 'sub'} for q in t['qs']], 'notice': _JNOTE.format(law=name), 'jlaw': t['n'], 'jbook': t['book']})
+        if t['book']:
+            b = _jbooks[t['book']]
+            ch = [c for c in b['chapters'] if not c.get('past')]; pp = [c for c in b['chapters'] if c.get('past')]
+            wq = [w for w in JUD['written'] if w['law'] == t['n']]
+            byp = collections.OrderedDict()
+            for w in sorted(wq, key=lambda w: (_jpaper(w['paper'])[0] is None, w['paper'])): byp.setdefault(w['paper'], []).append(w)
+            wh = ''.join(f'<details class="more"><summary><b>{e(pn)}</b> ({len(ws)})</summary><ol>' + ''.join(f'<li>{e(w["q"])} <span class="note">· {_JORIG.get(w["origin"], w["origin"])}{" · chapters: " + e(w["chapters"]) if w["chapters"] else ""}</span></li>' for w in ws) + '</ol></details>' for pn, ws in byp.items())
+            html_ = (f'<p>The complete notes on {e(name)} are in its exam package, chapter by chapter. Start with the chapters most often examined, then test yourself with the MCQs on this topic.</p>'
+                     f'<h2 id="chapters">Chapters</h2><ol>' + ''.join(f'<li><a href="../../{c["path"]}">{e(c["title"])}</a></li>' for c in ch) + '</ol>'
+                     + (f'<h2 id="past-papers">Past papers with model answers</h2><ul>' + ''.join(f'<li><a href="../../{c["path"]}">{e(c["title"])}</a></li>' for c in pp) + '</ul>' if pp else '')
+                     + (f'<h2 id="written">Written questions asked on this law</h2><p class="note">Questions from the collected judicial papers, grouped by paper. "From the official paper" means the words of the commission’s own question paper; "restated" questions come from reported copies and are not official.</p>{wh}' if wh else ''))
+            NOTES[f"{JUD_NAME}|{name}"] = {'title': f'{name}: notes, chapters and past questions', 'html': html_}
+    data.insert(_i + 1, {'name': JUD_NAME, 'jud': True, 'topics': _jt,
+                         'notes_intro': 'Notes for the judicial and legal exams: every law in the Civil Judge, AD&SJ and prosecutor syllabi, chapter by chapter, with past papers and model answers.'})
+
 # ---------- Urdu for PMS (owner's PPSC CCE Paper V notes + MCQs in Urdu, 11 Dec 2026; parse_pmsurdu.py -> pmsurdu.json) ----------
 # Nine topics named "English (اردو)" so page addresses stay readable; pages are right-to-left (sj['ur']). Placed after Urdu.
 _PUF = os.path.join(os.path.dirname(SRC_JSON), 'pmsurdu.json')
@@ -729,6 +778,7 @@ def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
     if sj.get('epc'): return (up + 'english-precis-composition.html', 'English Precis and Composition', 'english')
     if sj.get('eth'): return (up + 'pms-ethics.html', 'Ethics (PMS)', 'pms')
     if sj.get('ela'): return (up + 'elections-act-2017.html', 'Elections Act 2017', 'jobs')
+    if sj.get('jud'): return (up + 'judicial.html', 'Judicial and legal exams', 'law')
     if sj.get('pmsu'): return (up + 'pms-urdu.html', 'Urdu (PMS)', 'pms')
     if sj.get('pj'): return (up + 'punjabi-css.html', 'Punjabi (CSS)', 'css')
     if sj.get('ps'): return (up + 'pashto-css.html', 'Pashto (CSS)', 'css')
@@ -780,6 +830,7 @@ for sj in data:
         if sj.get('compulsory'): t['title'] = f"{sj['name']} MCQs: {t['name']}"
         if sj.get('gat'): t['title'] = t['name'] if t['name'].startswith('Past LAW-GAT') else f"LAW-GAT MCQs: {t['name']}"
         if sj.get('scp'): t['title'] = f"Supreme Court Jobs MCQs: {t['name']}"
+        if sj.get('jud'): t['title'] = f"Judicial Exams MCQs: {t['name']}"
         if sj.get('mart'): t['title'] = f"Mental Ability MCQs: {t['name']}"
 if os.path.exists(_NF):
     for _x in json.load(open(_NF, encoding='utf-8')):
@@ -933,6 +984,7 @@ def exam_cat(slug):
     """The corner an exam belongs to: (hub page, name, menu key)."""
     if slug.startswith('ppsc-pms'): return ('pms.html', 'PMS', 'pms')
     if slug.startswith('css-'): return ('css-corner.html', 'CSS', 'css')
+    if slug.startswith('judicial-'): return ('judicial.html', 'Judicial and legal exams', 'law')
     if slug.startswith(('hec-law-gat', 'hec-lat', 'supreme-court-')) or slug == 'punjab-cnf-assistant-director-legal-2027': return ('law.html', 'Law and Judiciary', 'law')
     if slug.startswith('hec-'): return ('hec-tests.html', 'HEC tests: HAT', 'jobs')
     return ('job-tests.html', 'Other exams and job tests', 'jobs')
@@ -940,7 +992,7 @@ def _cat_active(path):
     if path.startswith('exams/'): return exam_cat(path[6:-5])[2]
     if path in ('pms.html', 'pms-syllabus.html', 'pms-mental-ability.html', 'pms-mental-ability-guide.html', 'pms-urdu.html', 'pms-ethics.html', 'pms-international-affairs.html'): return 'pms'
     if path in ('css-corner.html', 'css.html', 'css-syllabus.html', 'css-written.html', 'css-past-papers.html', 'css-current-affairs.html', 'history-of-usa.html', 'islamic-studies-css.html', 'punjabi-css.html', 'pashto-css.html', 'environmental-science-css.html', 'physics-css.html', 'chemistry-css.html', 'economics-css.html', 'governance-css.html', 'public-administration-css.html', 'islamic-history-css.html', 'european-history-css.html', 'psychology-css.html', 'gender-studies-css.html', 'sociology-css.html', 'anthropology-css.html', 'philosophy-css.html', 'english-literature-css.html') or path.startswith('css-past-papers/'): return 'css'
-    if path in ('law.html', 'lat.html', 'law-gat.html', 'supreme-court.html', 'elections-act-2017.html') or path.startswith(('mcqs/law-gat', 'mcqs/constitutional-law', 'mcqs/elections-act', 'notes/constitutional-cases', 'mcqs/supreme-court')): return 'law'
+    if path in ('law.html', 'lat.html', 'law-gat.html', 'supreme-court.html', 'elections-act-2017.html', 'judicial.html') or path.startswith(('mcqs/law-gat', 'mcqs/constitutional-law', 'mcqs/elections-act', 'notes/constitutional-cases', 'mcqs/supreme-court', 'judicial/', 'mcqs/judicial-exams', 'notes/judicial-')): return 'law'
     if path in ('gk-current-affairs.html', 'international-events.html', 'pakistan-economy-statistics.html') or path.startswith(('world/', 'mcqs/current-affairs', 'mcqs/general', 'mcqs/geography', 'mcqs/international-organizations')): return 'gk'
     if path in ('job-tests.html', 'hec-tests.html', 'hat.html', 'typing-test.html', 'ajk-education-jobs-2026.html', 'exam-calendar.html') or re.match(r'(kppsc|spsc|bpsc|ppsc)-jobs-|ecp-|punjab-cnf', path): return 'jobs'
     return ''
@@ -1969,6 +2021,63 @@ EXAMS += [
             ('Code of Criminal Procedure, 1898', 12, [('Supreme Court Jobs', 'Code of Criminal Procedure, 1898'), ('LAW-GAT', 'Code of Criminal Procedure, 1898')], ['law-crpc'])],
   'note': 'The split between the four laws is our estimate; the advertisement gives none. The Control of Narcotic Substances Act 1997 and the Punjab Control of Narcotic Substances Act 2025 are not in this practice yet.'},
 ]
+# ---------- Judicial exams (owner, 23 Dec 2026): objective practice, weights from the official or reported test specifications ----------
+if JUD:
+    _JN = {t['jlaw']: t['name'] for x in data if x.get('jud') for t in x['topics']}
+    _jj = lambda *ns: [(JUD_NAME, _JN[n]) for n in ns if n in _JN]
+    _JLINK = lambda slug, txt: f'<p><a class="btn ghost" href="../judicial/{slug}.html">{txt}</a> <a class="btn ghost" href="../judicial.html">All judicial and legal exams</a></p>'
+    EXAMS += [
+     {'slug': 'judicial-sindh-civil-judge-preliminary', 'short': 'Sindh Civil Judge: preliminary test', 'org': 'High Court of Sindh',
+      'title': 'Sindh Civil Judge Preliminary Test: Mock (100 MCQs)', 'badge': 'Practice: next test date awaited', 'closing': '',
+      'intro': 'The first stage of the Sindh Civil Judge and Judicial Magistrate exam is an MCQ test: English 25%, General Knowledge 25%, the Constitution and core laws 20%, civil and criminal laws 15%, family laws 10% and special laws 5%. This mock follows those weights.',
+      'facts': [('Stage', 'Preliminary MCQ test; written papers and interview follow'), ('Weights', 'English 25, GK 25, Constitution and core laws 20, civil and criminal laws 15, family laws 10, special laws 5'), ('Syllabus', 'See the full syllabus and past questions on the Sindh Civil Judge page')],
+      'source': 'High Court of Sindh / SIBA test specification for the Civil Judge preliminary test (2025), restated in our words.', 'extra': _JLINK('civil-judge-sindh', 'Sindh Civil Judge: syllabus and past papers'),
+      'full': 100, 'mins': 100,
+      'areas': [('English', 25, _JPO_A['English'], ['english-vocabulary', 'english-grammar']),
+                ('General Knowledge', 25, _JPO_A['General Knowledge'] + _JPO_A['Current Affairs'] + _JPO_A['Pakistan Studies'], ['general-knowledge', 'current-affairs', 'pakistan-affairs']),
+                ('Constitution and core laws', 20, _jj(48, 1, 2, 3, 4), ['constitution', 'law-cpc', 'law-crpc', 'law-evidence', 'law-ppc']),
+                ('Civil and criminal laws', 15, _jj(5, 6, 22, 24, 23, 16), ['law-special']),
+                ('Family laws', 10, _jj(10, 9, 12), ['law-family']),
+                ('Special laws', 5, _jj(49, 32), [])],
+      'note': 'The weights are from the 2025 test specification; the number of questions and the time are our assumption (one MCQ per mark, one minute each).'},
+     {'slug': 'judicial-sindh-adsj-preliminary', 'short': 'Sindh AD&SJ: preliminary test', 'org': 'High Court of Sindh',
+      'title': 'Sindh Additional District & Sessions Judge Preliminary Test: Mock (100 MCQs)', 'badge': 'Practice: next test date awaited', 'closing': '',
+      'intro': 'The Sindh AD&SJ preliminary MCQ test gives English 25%, General Knowledge 25%, the Constitution and core laws 20%, civil and criminal laws 17%, family laws 9% and special laws 4%. This mock follows those weights.',
+      'facts': [('Stage', 'Preliminary MCQ test; written papers and interview follow'), ('Weights', 'English 25, GK 25, Constitution and core laws 20, civil and criminal laws 17, family and personal laws 9, special laws 4')],
+      'source': 'High Court of Sindh / SIBA test specification for the AD&SJ preliminary test (2026), restated in our words.', 'extra': _JLINK('adsj-sindh', 'Sindh AD&SJ: syllabus and past papers'),
+      'full': 100, 'mins': 100,
+      'areas': [('English', 25, _JPO_A['English'], ['english-vocabulary', 'english-grammar']),
+                ('General Knowledge', 25, _JPO_A['General Knowledge'] + _JPO_A['Current Affairs'] + _JPO_A['Pakistan Studies'], ['general-knowledge', 'current-affairs', 'pakistan-affairs']),
+                ('Constitution and core laws', 20, _jj(48, 1, 2, 3, 4), ['constitution', 'law-cpc', 'law-crpc', 'law-evidence', 'law-ppc']),
+                ('Civil and criminal laws', 17, _jj(5, 6, 22, 24, 16, 15, 29, 17), ['law-special']),
+                ('Family and personal laws', 9, _jj(10, 9, 12, 13), ['law-family']),
+                ('Special laws', 4, _jj(49, 50), [])],
+      'note': 'The weights are from the 2026 test specification; the number of questions and the time are our assumption.'},
+     {'slug': 'judicial-punjab-civil-judge-objective', 'short': 'Punjab Civil Judge: objective practice', 'org': 'Lahore High Court', 'practice': True,
+      'title': 'Punjab Civil Judge-cum-Magistrate: Objective Practice Test (100 MCQs)', 'badge': 'Practice: next exam date awaited', 'closing': '',
+      'intro': 'In the Lahore High Court exam a quarter of each law paper, English and Urdu is MCQs, and the General Knowledge paper is all MCQs. This practice test covers the objective part of all seven papers.',
+      'facts': [('Papers', 'Seven papers of 100 marks: Civil Law-I, Civil Law-II, Criminal Law, General Law, English, Urdu (with Islamiat), General Knowledge'), ('MCQs', '25% of Papers I to VI; all of Paper VII'), ('Pass', '40% in each paper, 45% overall; interview 300 marks')],
+      'source': 'Lahore High Court, press release of 22 April 2025 (revised syllabi), restated in our words.', 'extra': _JLINK('civil-judge-punjab', 'Punjab Civil Judge: syllabus and official past papers'),
+      'full': 100, 'mins': 100,
+      'areas': [('Civil Law-I (Contract, Guardians, Limitation, family laws)', 14, _jj(5, 12, 7, 9, 13), ['law-family']),
+                ('Civil Law-II (CPC, Arbitration, Specific Relief, Land Revenue)', 14, _jj(1, 20, 6, 22), ['law-cpc']),
+                ('Criminal Law (PPC, CrPC, Juvenile Justice)', 14, _jj(4, 2, 26), ['law-ppc', 'law-crpc']),
+                ('General Law (Qanun-e-Shahadat, Constitution, Civil Courts)', 14, _jj(3, 48, 18), ['law-evidence', 'constitution']),
+                ('English', 8, _JPO_A['English'], ['english-vocabulary', 'english-grammar']),
+                ('Urdu and Islamiat', 8, _JPO_A['Urdu'] + _JPO_A['Islamic Studies'], ['urdu', 'islamic-studies']),
+                ('General Knowledge (Pakistan, world, everyday science)', 28, _JPO_A['Pakistan Studies'] + _JPO_A['Current Affairs'] + _JPO_A['Everyday Science'], ['pakistan-affairs', 'current-affairs', 'everyday-science'])],
+      'note': 'The split of this practice test is our estimate from the share of MCQs in each paper; the real exam is mostly written. Write answers to the past questions on the Punjab page as well.'},
+     {'slug': 'judicial-punjab-adpp-objective', 'short': 'Punjab ADPP (prosecutor): objective practice', 'org': 'PPSC', 'practice': True,
+      'title': 'PPSC Assistant District Public Prosecutor: Objective Practice Test (75 MCQs)', 'badge': 'Practice: next advertisement awaited', 'closing': '',
+      'intro': 'The PPSC prosecutor exam has three criminal law papers, each with a 25-mark objective part: criminal procedure, substantive criminal law and evidence. This practice test covers those three objective parts.',
+      'facts': [('Papers', 'Criminal Law-I Procedure 150 (objective 25), Criminal Law-II Substantive 100 (objective 25), Criminal Law-III Evidence 100 (objective 25), English 50'), ('After the papers', 'Psychological assessment and interview')],
+      'source': 'PPSC syllabus for Assistant District Public Prosecutor (Case 8H2021), restated in our words.', 'extra': _JLINK('prosecutor-punjab', 'Punjab ADPP: syllabus and laws'),
+      'full': 75, 'mins': 75,
+      'areas': [('Criminal procedure', 25, _jj(2, 26), ['law-crpc']),
+                ('Substantive criminal law', 25, _jj(4, 24, 23, 28, 21), ['law-ppc']),
+                ('Evidence and medical jurisprudence', 25, _jj(3, 53), ['law-evidence'])],
+      'note': 'One MCQ per objective mark; the time is our assumption.'},
+    ]
 POOL = 300   # questions kept per mock section
 def _vary(lst, cap=2, limit=2500):
     """Fewer look-alikes in a mock pool (HAT, after a student's comment, 16 Dec 2026): at most `cap` questions from one family of
@@ -2232,7 +2341,7 @@ for s in data:
     sec = SEC(s, '../')
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="{sec[0]}">{sec[1]}</a> › {e(s["name"])}</p>
 <h1>{e(s["name"])}{": Notes and MCQs" if s.get("gat") or s.get("scp") or s.get("polsci") or s.get("ir") or s.get("usa") or s.get("env") or s.get("gov") or s.get("pad") or s.get("ihc") or s.get("euh") or s.get("psy") or s.get("gnd") or s.get("soc") or s.get("ant") or s.get("phl") or s.get("elt") or s.get("phy") or s.get("chm") or s.get("ecn") or s.get("pj") or s.get("ps") or s.get("islc") or s.get("ia") or s.get("paf") or s.get("pmsu") or s.get("eth") or s.get("ela") or s.get("epc") or s.get("ps2") or s.get("gsa") else "" if s.get("law") or s.get("lat") else " MCQs"}</h1><p>{"Notes and MCQs for the CSS General Science and Ability paper (General Knowledge Paper I, compulsory, 100 marks) on every topic of the FPSC syllabus: physical, biological, environmental and food science, information technology, and quantitative, logical and mental ability, with past questions and an explanation for every answer." if s.get("gsa") else "Notes and MCQs for the CSS Islamic Studies paper (compulsory, 100 marks) and PMS Paper VI on one combined syllabus: the introduction to Islam, the Seerah, the Pious Khilafat, human rights, civilization, Islam and the world, governance, the Islamic code of life and the sources of Islamic law, with past questions and an explanation for every answer." if s.get("islcp") else "Notes and MCQs for PMS Paper VIII, Pakistan Studies-II (society, culture, geography, climate change and disaster management), following the PPSC syllabus; also useful for CSS Pakistan Affairs. Every answer has an explanation." if s.get("ps2") else "Notes and MCQs for the CSS Political Science papers (optional Group I, 200 marks) and the PMS optional paper, following the FPSC syllabus: ten topics of Paper I and six of Paper II, with past CSS questions and an explanation for every answer." if s.get("polsci") else "Notes and MCQs for the CSS International Relations papers (optional Group I, 200 marks), following the FPSC syllabus: theory, power, security, political economy, peace and institutions in Paper I; the world wars, the Cold War and after, organisations, foreign policies, South Asia, weapons of mass destruction and today’s issues in Paper II. Past CSS questions are marked, and every answer has an explanation." if s.get("ir") else "Notes and MCQs for the CSS paper English (Precis and Composition), topic by topic as in the FPSC syllabus: precis, comprehension, synonyms and antonyms, tenses, articles, prepositions, conjunctions, punctuation, idioms, sentence correction, pairs and grouping of words, and translation from Urdu. Every answer has an explanation." if s.get("epc") else "Notes and MCQs for PMS Paper IX, International Affairs, in PPSC’s three parts: the global order, great powers, institutions, energy and technology; Pakistan’s foreign policy and relations; and national security. Every answer has an explanation." if s.get("ia") else "Notes and MCQs for the CSS Pakistan Affairs paper (General Knowledge Paper III, compulsory, 100 marks) on the topics of the FPSC syllabus: ideology and history, land and people, the economy, politics and the Constitution, security, foreign relations, Kashmir, Afghanistan and Palestine. Questions from past CSS papers are marked with their year, and every answer has an explanation." if s.get("paf") else "Notes and MCQs in Urdu for PMS Paper V, Urdu (compulsory): essay, precis and comprehension, tenses and verbs, particles and punctuation, nouns and spelling, sentence correction, antonyms and synonyms, idioms and proverbs, and translation from English. Every answer has an explanation." if s.get("pmsu") else "Notes and MCQs on Pakistan’s Elections Act 2017 for the Election Commission’s Assistant Election Commissioner test, where it carries 20 of the 100 marks: the ECP, delimitation, voter lists, nomination, polling, counting and results, the Senate and reserved seats, political parties, election expenses, disputes, offences, caretakers, local government elections and the amendments up to 2024. Every answer has an explanation." if s.get("ela") else "Notes and MCQs for PMS Paper VI, Ethics for non-Muslim candidates: the meaning and scope of ethics, its relation with religion, law, society and science, moral development, the theories of Mill, Green and Kant, ethics and society, and the moral teachings of Judaism, Christianity, Islam, Zoroastrianism, Hinduism, Buddhism and Sikhism. Every answer has an explanation." if s.get("eth") else (e(s["intro"]) + " " + e(s["tips"]) + " Every answer has an explanation. For PPSC’s PMS Paper II, the Mental Ability and Reasoning Test.") if s.get("mart") else "Practice MCQs in the format of HEC's Higher Education Aptitude Test (HAT), with answers. Practise topic by topic or take a timed test." if s.get("hat") else "Questions recalled from the 2026 HEC Law Admission Test sittings, by part of the test, as MCQs with answers. Not official HEC papers." if s.get("lat") else "Notes and practice MCQs for every post in the Supreme Court of Pakistan's 2026 recruitment through ETC: law for Judicial Assistants, office procedure for Lower Division Clerks, protocol, business communication and security for Protocol Assistants, and duties and safety for Caretakers." if s.get("scp") else "Unit-wise study notes and MCQs for the HEC Law Graduate Assessment Test, following the HEC syllabus, plus past LAW-GAT questions." if s.get("gat") else ("Chapter-wise study notes and MCQs for the CSS and PMS " + e(s["name"]) + " paper. Read a chapter, then test yourself.") if s.get("law") else ("MCQs with answers, topic by topic, for PPSC, PMS and CSS preparation.")}</p>
-{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name']) + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + ('<a class="btn light" href="../political-science.html">Exam guide</a><a class="btn light" href="../exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-political-science-paper-2.html">Paper II MCQ practice</a>' if s.get('polsci') else '') + ('<a class="btn light" href="../international-relations.html">Exam guide</a><a class="btn light" href="../exams/css-international-relations-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-international-relations-paper-2.html">Paper II MCQ practice</a>' if s.get('ir') else '') + ('<a class="btn light" href="../history-of-usa.html">Paper guide</a><a class="btn light" href="../exams/css-history-of-usa.html">CSS MCQ practice</a>' if s.get('usa') else '') + ('<a class="btn light" href="../islamic-studies-css.html">Paper guide</a><a class="btn light" href="../exams/css-islamic-studies.html">CSS MCQ practice</a>' if s.get('islc') else '') + ('<a class="btn light" href="../punjabi-css.html">Paper guide</a><a class="btn light" href="../exams/css-punjabi.html">CSS MCQ practice</a>' if s.get('pj') else '') + ('<a class="btn light" href="../pashto-css.html">Paper guide</a><a class="btn light" href="../exams/css-pashto.html">CSS MCQ practice</a>' if s.get('ps') else '') + ('<a class="btn light" href="../environmental-science-css.html">Paper guide</a><a class="btn light" href="../exams/css-environmental-science.html">CSS MCQ practice</a>' if s.get('env') else '') + ('<a class="btn light" href="../physics-css.html">Paper guide</a><a class="btn light" href="../exams/css-physics-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-physics-paper-2.html">Paper II MCQ practice</a>' if s.get('phy') else '') + ('<a class="btn light" href="../chemistry-css.html">Paper guide</a><a class="btn light" href="../exams/css-chemistry-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-chemistry-paper-2.html">Paper II MCQ practice</a>' if s.get('chm') else '') + ('<a class="btn light" href="../economics-css.html">Paper guide</a><a class="btn light" href="../exams/css-economics-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-economics-paper-2.html">Paper II MCQ practice</a>' if s.get('ecn') else '') + ('<a class="btn light" href="../governance-css.html">Paper guide</a><a class="btn light" href="../exams/css-governance-public-policies.html">CSS MCQ practice</a>' if s.get('gov') else '') + ('<a class="btn light" href="../public-administration-css.html">Paper guide</a><a class="btn light" href="../exams/css-public-administration.html">CSS MCQ practice</a>' if s.get('pad') else '') + ('<a class="btn light" href="../islamic-history-css.html">Paper guide</a><a class="btn light" href="../exams/css-islamic-history-culture.html">CSS MCQ practice</a>' if s.get('ihc') else '') + ('<a class="btn light" href="../european-history-css.html">Paper guide</a><a class="btn light" href="../exams/css-european-history.html">CSS MCQ practice</a>' if s.get('euh') else '') + ('<a class="btn light" href="../psychology-css.html">Paper guide</a><a class="btn light" href="../exams/css-psychology.html">CSS MCQ practice</a>' if s.get('psy') else '') + ('<a class="btn light" href="../gender-studies-css.html">Paper guide</a><a class="btn light" href="../exams/css-gender-studies.html">CSS MCQ practice</a>' if s.get('gnd') else '') + ('<a class="btn light" href="../sociology-css.html">Paper guide</a><a class="btn light" href="../exams/css-sociology.html">CSS MCQ practice</a>' if s.get('soc') else '') + ('<a class="btn light" href="../anthropology-css.html">Paper guide</a><a class="btn light" href="../exams/css-anthropology.html">CSS MCQ practice</a>' if s.get('ant') else '') + ('<a class="btn light" href="../philosophy-css.html">Paper guide</a><a class="btn light" href="../exams/css-philosophy.html">CSS MCQ practice</a>' if s.get('phl') else '') + ('<a class="btn light" href="../english-literature-css.html">Paper guide</a><a class="btn light" href="../exams/css-english-literature.html">CSS MCQ practice</a>' if s.get('elt') else '') + ('<a class="btn light" href="../english-precis-composition.html">Paper guide</a><a class="btn light" href="../exams/css-english-precis-composition.html">MCQ practice</a><a class="btn light" href="../english.html">CSS English module</a>' if s.get('epc') else '') + ('<a class="btn light" href="../pms-international-affairs.html">Paper guide</a><a class="btn light" href="../exams/ppsc-pms-international-affairs.html">Paper IX MCQ practice</a>' if s.get('ia') else '') + ('<a class="btn light" href="../pakistan-affairs.html">Paper guide</a><a class="btn light" href="../exams/css-pakistan-affairs.html">CSS MCQ practice</a>' if s.get('paf') else '') + ('<a class="btn light" href="../css-current-affairs.html">Paper guide</a><a class="btn light" href="../exams/css-current-affairs.html">CSS MCQ practice</a>' if s.get('csca') else '') + ('<a class="btn light" href="../pms-urdu.html">Paper guide</a><a class="btn light" href="../exams/ppsc-pms-urdu.html">Urdu MCQ practice</a>' if s.get('pmsu') else '') + ('<a class="btn light" href="../elections-act-2017.html">Guide and revision table</a><a class="btn light" href="../exams/ecp-assistant-election-commissioner.html">AEC mock test</a>' if s.get('ela') else '') + ('<a class="btn light" href="../pms-ethics.html">Paper guide</a><a class="btn light" href="../exams/ppsc-pms-ethics.html">Paper VI MCQ practice</a>' if s.get('eth') else '') + ('<a class="btn light" href="../exams/ppsc-pms-pakistan-studies-2.html">Paper VIII MCQ practice</a><a class="btn light" href="../pms-syllabus.html">PMS syllabus</a>' if s.get('ps2') else '') + ('<a class="btn light" href="../islamic-studies-css-pms.html">Guide</a><a class="btn light" href="../exams/css-islamic-studies.html">CSS MCQ practice</a><a class="btn light" href="../exams/ppsc-pms-islamic-studies.html">PMS Paper VI MCQ practice</a>' if s.get('islcp') else '') + ('<a class="btn light" href="../general-science-ability.html">Guide</a><a class="btn light" href="../exams/css-general-science-ability.html">MCQ practice</a>' if s.get('gsa') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
+{'<div class="btns">' + ('<a class="btn red" href="#testmount">Mixed test from all topics</a>' if mixed else '') + ''.join(f'<a class="btn light" href="../{b["path"]}">{e(b["short"])} notes</a>' for b in BOOKS if b['subject'] == s['name'] and not b.get('jud')) + ('<a class="btn light" href="../judicial.html">Judicial and legal exams: syllabi, notes and past papers</a>' if s.get('jud') else '') + (f'<a class="btn light" href="../pms-mental-ability-guide.html#{s["mkey"]}">Study guide</a><a class="btn light" href="../exams/ppsc-pms-mental-ability.html">Paper II mock test</a>' if s.get('mart') else '') + ('<a class="btn light" href="../political-science.html">Exam guide</a><a class="btn light" href="../exams/css-political-science-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-political-science-paper-2.html">Paper II MCQ practice</a>' if s.get('polsci') else '') + ('<a class="btn light" href="../international-relations.html">Exam guide</a><a class="btn light" href="../exams/css-international-relations-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-international-relations-paper-2.html">Paper II MCQ practice</a>' if s.get('ir') else '') + ('<a class="btn light" href="../history-of-usa.html">Paper guide</a><a class="btn light" href="../exams/css-history-of-usa.html">CSS MCQ practice</a>' if s.get('usa') else '') + ('<a class="btn light" href="../islamic-studies-css.html">Paper guide</a><a class="btn light" href="../exams/css-islamic-studies.html">CSS MCQ practice</a>' if s.get('islc') else '') + ('<a class="btn light" href="../punjabi-css.html">Paper guide</a><a class="btn light" href="../exams/css-punjabi.html">CSS MCQ practice</a>' if s.get('pj') else '') + ('<a class="btn light" href="../pashto-css.html">Paper guide</a><a class="btn light" href="../exams/css-pashto.html">CSS MCQ practice</a>' if s.get('ps') else '') + ('<a class="btn light" href="../environmental-science-css.html">Paper guide</a><a class="btn light" href="../exams/css-environmental-science.html">CSS MCQ practice</a>' if s.get('env') else '') + ('<a class="btn light" href="../physics-css.html">Paper guide</a><a class="btn light" href="../exams/css-physics-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-physics-paper-2.html">Paper II MCQ practice</a>' if s.get('phy') else '') + ('<a class="btn light" href="../chemistry-css.html">Paper guide</a><a class="btn light" href="../exams/css-chemistry-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-chemistry-paper-2.html">Paper II MCQ practice</a>' if s.get('chm') else '') + ('<a class="btn light" href="../economics-css.html">Paper guide</a><a class="btn light" href="../exams/css-economics-paper-1.html">Paper I MCQ practice</a><a class="btn light" href="../exams/css-economics-paper-2.html">Paper II MCQ practice</a>' if s.get('ecn') else '') + ('<a class="btn light" href="../governance-css.html">Paper guide</a><a class="btn light" href="../exams/css-governance-public-policies.html">CSS MCQ practice</a>' if s.get('gov') else '') + ('<a class="btn light" href="../public-administration-css.html">Paper guide</a><a class="btn light" href="../exams/css-public-administration.html">CSS MCQ practice</a>' if s.get('pad') else '') + ('<a class="btn light" href="../islamic-history-css.html">Paper guide</a><a class="btn light" href="../exams/css-islamic-history-culture.html">CSS MCQ practice</a>' if s.get('ihc') else '') + ('<a class="btn light" href="../european-history-css.html">Paper guide</a><a class="btn light" href="../exams/css-european-history.html">CSS MCQ practice</a>' if s.get('euh') else '') + ('<a class="btn light" href="../psychology-css.html">Paper guide</a><a class="btn light" href="../exams/css-psychology.html">CSS MCQ practice</a>' if s.get('psy') else '') + ('<a class="btn light" href="../gender-studies-css.html">Paper guide</a><a class="btn light" href="../exams/css-gender-studies.html">CSS MCQ practice</a>' if s.get('gnd') else '') + ('<a class="btn light" href="../sociology-css.html">Paper guide</a><a class="btn light" href="../exams/css-sociology.html">CSS MCQ practice</a>' if s.get('soc') else '') + ('<a class="btn light" href="../anthropology-css.html">Paper guide</a><a class="btn light" href="../exams/css-anthropology.html">CSS MCQ practice</a>' if s.get('ant') else '') + ('<a class="btn light" href="../philosophy-css.html">Paper guide</a><a class="btn light" href="../exams/css-philosophy.html">CSS MCQ practice</a>' if s.get('phl') else '') + ('<a class="btn light" href="../english-literature-css.html">Paper guide</a><a class="btn light" href="../exams/css-english-literature.html">CSS MCQ practice</a>' if s.get('elt') else '') + ('<a class="btn light" href="../english-precis-composition.html">Paper guide</a><a class="btn light" href="../exams/css-english-precis-composition.html">MCQ practice</a><a class="btn light" href="../english.html">CSS English module</a>' if s.get('epc') else '') + ('<a class="btn light" href="../pms-international-affairs.html">Paper guide</a><a class="btn light" href="../exams/ppsc-pms-international-affairs.html">Paper IX MCQ practice</a>' if s.get('ia') else '') + ('<a class="btn light" href="../pakistan-affairs.html">Paper guide</a><a class="btn light" href="../exams/css-pakistan-affairs.html">CSS MCQ practice</a>' if s.get('paf') else '') + ('<a class="btn light" href="../css-current-affairs.html">Paper guide</a><a class="btn light" href="../exams/css-current-affairs.html">CSS MCQ practice</a>' if s.get('csca') else '') + ('<a class="btn light" href="../pms-urdu.html">Paper guide</a><a class="btn light" href="../exams/ppsc-pms-urdu.html">Urdu MCQ practice</a>' if s.get('pmsu') else '') + ('<a class="btn light" href="../elections-act-2017.html">Guide and revision table</a><a class="btn light" href="../exams/ecp-assistant-election-commissioner.html">AEC mock test</a>' if s.get('ela') else '') + ('<a class="btn light" href="../pms-ethics.html">Paper guide</a><a class="btn light" href="../exams/ppsc-pms-ethics.html">Paper VI MCQ practice</a>' if s.get('eth') else '') + ('<a class="btn light" href="../exams/ppsc-pms-pakistan-studies-2.html">Paper VIII MCQ practice</a><a class="btn light" href="../pms-syllabus.html">PMS syllabus</a>' if s.get('ps2') else '') + ('<a class="btn light" href="../islamic-studies-css-pms.html">Guide</a><a class="btn light" href="../exams/css-islamic-studies.html">CSS MCQ practice</a><a class="btn light" href="../exams/ppsc-pms-islamic-studies.html">PMS Paper VI MCQ practice</a>' if s.get('islcp') else '') + ('<a class="btn light" href="../general-science-ability.html">Guide</a><a class="btn light" href="../exams/css-general-science-ability.html">MCQ practice</a>' if s.get('gsa') else '') + '</div>' if mixed or any(b['subject'] == s['name'] for b in BOOKS) else ''}</div></section>
 <section class="band"><div class="wrap"><h2>Topics</h2>{tl}</div></section>
 {f'<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/{s["slug"]}.json" data-title="{e(s["name"])}: mixed test" data-subject="{e(s["name"])}" data-path="mcqs/{s["slug"]}.html" data-ur="{1 if s["ur"] else 0}"></div></div></section>' if mixed else ''}
 {yt_band()}"""
@@ -2578,13 +2687,17 @@ LAW_MODULES = f'''{"".join(law_live(x) for x in live)}
 # ---------- notes books (case notes, Urdu PDF notes) ----------
 for b in BOOKS:
     ur = b['lang'] == 'ur'
-    sec = ('law.html', 'Law', 'law') if b['section'] == 'law' else ('notes.html', 'Study notes', 'notes')
+    sec = ('law.html', 'Law', 'law') if b['section'] == 'law' else ('judicial.html', 'Judicial exams', 'law') if b['section'] == 'judicial' else ('notes.html', 'Study notes', 'notes')
     pdf_btn = f'<a class="btn light" href="../{b["pdf"]}" target="_blank" rel="noopener">Download full PDF</a>' if b.get('pdf') else ''
+    if b.get('jud'):
+        _jt = next((t for x in data if x.get('jud') for t in x['topics'] if t.get('jbook') == b['slug']), None)
+        if _jt: pdf_btn = f'<a class="btn light" href="../{_jt["path"]}#testmount">Practise MCQs</a>' + (f'<a class="btn light" href="../{_jt["npath"]}#written">Past questions</a>' if any(w['law'] == _jt['jlaw'] for w in JUD['written']) else '')
+        pdf_btn += '<a class="btn light" href="../judicial.html">All judicial exams</a>'
     rows = ''.join(f'<div class="topic"><a class="t" href="{b["slug"]}/{c["slug"]}.html"{" lang=ur" if ur else ""}>{e(c["title"])}</a>' + (f'<span class="n">{e(c["sub"])}</span>' if c.get('sub') else '') + '</div>' for c in b['chapters'])
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../{sec[0]}">{sec[1]}</a></p>
 <h1{" lang=ur" if ur else ""}>{e(b["title"])}</h1><p>{e(b["intro"])}</p><div class="btns"><a class="btn red" href="{b["slug"]}/{b["chapters"][0]["slug"]}.html">Start reading</a>{pdf_btn}</div></div></section>
 <section class="band"><div class="wrap">{rows}</div></section>{yt_band()}"""
-    write(b['path'], page(b['path'], f'{b["short"]}: Study Notes for CSS and PMS | Justujuu', b['intro'], body, sec[2], urdu=ur))
+    write(b['path'], page(b['path'], (f'{b["short"]}: Notes for Civil Judge and Judicial Exams | Justujuu' if b.get('jud') else f'{b["short"]}: Study Notes for CSS and PMS | Justujuu'), b['intro'], body, sec[2], urdu=ur))
     for i, c in enumerate(b['chapters']):
         prv = b['chapters'][i - 1] if i else None
         nxt = b['chapters'][i + 1] if i + 1 < len(b['chapters']) else None
@@ -2602,6 +2715,9 @@ for b in BOOKS:
         desc = (c.get('sub') and f'Case notes: {c["title"]} ({c["sub"]}). Background, facts, questions, reasoning and significance for CSS and PMS Constitutional Law.') or f'{b["intro"]}'
         _yr = re.search(r'(1[89]\d\d|20\d\d)$', c['slug'])   # case notes: searchers type "<name> case" (Search Console, Dec 2026)
         _ct = (f'{c["title"]}' + (f' ({_yr.group(1)})' if _yr and _yr.group(1) not in c['title'] else '') + ': Case Summary, Facts and Judgment | Justujuu') if b['slug'] == 'constitutional-cases' else f'{c["title"]} | {b["short"]} | Justujuu'
+        if b.get('jud'):
+            desc = (f'{c["title"]}: {c["sub"]}. ' if c.get('sub') else f'{c["title"]}. ') + 'Free notes for the Civil Judge, AD&SJ and other judicial exams of Pakistan.'
+            _ct = (f'{c["title"]}: {b["short"]} Notes for Judicial Exams | Justujuu' if b['kind'] == 'law' else f'{c["title"]} | Judicial Exam Notes | Justujuu')
         write(c['path'], page(c['path'], _ct, desc, cbody, sec[2], urdu=ur))
 
 # ---------- study notes corner ----------
@@ -2610,8 +2726,9 @@ for sj in data:
     ns = [t for t in sj['topics'] if t['note']]
     if not ns: continue
     rows = ''.join(f'<div class="topic"><a class="t" href="{t["npath"]}">{e((("Chapter " + t["chapter"] + ": ") if t.get("chapter") else "") + t["note"]["title"])}</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}#testmount">Test</a></div>' for t in ns)
+    if sj.get('jud'): rows += '<div class="topic"><a class="t" href="judicial.html#notes">Topic notes, law-by-law packages and mock papers for judicial exams</a></div>'
     for b in BOOKS:
-        if b['subject'] == sj['name']:
+        if b['subject'] == sj['name'] and not b.get('jud'):
             rows += f'<div class="topic"><a class="t" href="{b["path"]}"{" lang=ur" if b["lang"] == "ur" else ""}>{e(b["title"])}</a><span class="n">{len(b["chapters"])} parts</span></div>'
     groups += f'<section class="band{" soft" if len(groups) % 2 else ""}" id="{sj["slug"]}"><div class="wrap"><h2>{e(sj["name"])}</h2>{rows}</div></section>'
 chips = ''.join(f'<a href="#{sj["slug"]}">{e(sj["name"])}</a>' for sj in data if any(t['note'] for t in sj['topics']))
@@ -5179,7 +5296,7 @@ DOORS = ''.join([
  xdoor('x-css', 'css-corner.html', '🎓', 'CSS', 'FPSC, every year: the six compulsory papers and the optional subjects.', phase_text(DOOR_PH['css'])),
  xdoor('x-pms', 'pms.html', '🏛️', 'PMS', 'PMS Punjab, paper by paper, and KP PMS. Other provinces will follow.', phase_text(DOOR_PH['pms'])),
  xdoor('x-job', 'job-tests.html', '💼', 'Other exams and job tests', 'PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, ETC and HAT.', f'<span class="xs" data-jobcount="{"|".join(_JOBCLOSE)}">{_jobs_line(_JOBN)}</span>'),
- xdoor('x-law', 'law.html', '⚖️', 'Law and Judiciary', 'LAW-GAT, LAT, court and legal jobs, and law subjects.', phase_text(DOOR_PH['law'])),
+ xdoor('x-law', 'law.html', '⚖️', 'Law and Judiciary', 'Civil Judge, AD&SJ and prosecutor exams, LAW-GAT, LAT and legal jobs.', phase_text(DOOR_PH['law'])),
  xdoor('x-eng', 'english.html', '✍️', 'English learning', 'From your first sentence to CSS Essay and Precis, with help in Urdu.', '<span class="xs">Start from zero, or take the diagnostic test</span>'),
  xdoor('x-gk', 'gk-current-affairs.html', '🌍', 'GK and Current Affairs', 'PMS GK, current affairs, world events and Pakistan’s economy.', f'<span class="xs">World events updated {wdate(WORLD["updated"])}</span>'),
 ])
@@ -5354,13 +5471,110 @@ hec_body = _corner_head('LAW-GAT, LAT and HAT', 'LAW-GAT, LAT and HAT',
 write('hec-tests.html', page('hec-tests.html', 'LAW-GAT, LAT and HAT Preparation: HEC Tests, Dates, MCQs and Mocks | Justujuu',
       'HEC tests on Justujuu: LAW-GAT for law graduates, LAT for LLB admission and HAT for MS/MPhil admission, with dates, notes, MCQs and mock tests.', hec_body, 'hec'))
 
+# ---------- Judicial and legal exams: hub judicial.html and one page per exam judicial/<slug>.html (owner, 23 Dec 2026) ----------
+JUD_EXAMS = []
+if JUD:
+    _jsub = next(x for x in data if x.get('jud'))
+    _JT = {t['jlaw']: t for t in _jsub['topics']}
+    _JB = {b['slug']: b for b in BOOKS if b.get('jud')}
+    _JX_BY = {x['slug']: x for x in EXAMS}
+    JUD_EXAMS = JX.EXAMS
+    def _jlaw_row(n, up):
+        t = _JT.get(n)
+        if not t: return ''
+        return (f'<div class="topic"><a class="t" href="{up}{t["npath"] or t["path"]}">{e(t["name"])}</a>'
+                + (f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{up}{_JB[t["jbook"]]["path"]}">Notes</a>' if t.get('jbook') in _JB else '')
+                + f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{up}{t["path"]}#testmount">MCQs</a></div>')
+    def _jwritten(slug):
+        out = collections.OrderedDict()
+        for w in JUD['written']:
+            sl, y = _jpaper(w['paper'])
+            if sl == slug: out.setdefault(y or 'Undated', []).append(w)
+        return collections.OrderedDict(sorted(out.items(), reverse=True))
+    _jcard = lambda x, up='': f'<a class="card" href="{up}judicial/{x["slug"]}.html"><span class="badge ok">{e(x["prov"])}</span><h3>{e(x["title"])}</h3><p>{e(x["body"])}</p></a>'
+    for x in JUD_EXAMS:
+        up = '../'
+        rows = [[e(p_), f'<b>{e(sb)}</b>', (f'{mk:,}' if isinstance(mk, int) else e(str(mk))), e(c_)] for p_, sb, mk, c_ in x['syl']]
+        heads = ['Paper', 'Subject', 'Marks' if any(isinstance(r[2], int) for r in x['syl']) else 'Weight', 'What it covers']
+        if not any(r[0] for r in x['syl']): rows = [r[1:] for r in rows]; heads = heads[1:]
+        if x['syl'] and not any(r[2] for r in x['syl']): rows = [[c for i, c in enumerate(r) if i != len(r) - 2] for r in rows]; heads = [h for i, h in enumerate(heads) if i != len(heads) - 2]
+        syl = (f'<h2>Syllabus</h2>{tbl(heads, rows)}' if rows else '')
+        if x.get('same_as'):
+            sa = next(y for y in JUD_EXAMS if y['slug'] == x['same_as'])
+            syl = f'<h2>Syllabus</h2><p>The same as the <a href="{sa["slug"]}.html">{e(sa["title"])}</a> examination.</p>'
+        rules = f'<p>{e(x["rules"])}</p>' if x['rules'] else ''
+        src = ''
+        if x.get('source'):
+            sn, su = x['source']
+            src = f'<p class="note">Source: ' + (f'<a href="{su}" target="_blank" rel="noopener">{e(sn)}</a>' if su else e(sn)) + '. Written in our own words; always check the current advertisement.</p>'
+        mock = ''
+        if x.get('mock') and x['mock'] in _JX_BY: mock = f'<a class="btn red" href="{up}exams/{x["mock"]}.html">{"Objective practice test" if _JX_BY[x["mock"]].get("practice") else "Mock test"}</a>'
+        btns = mock + (f'<a class="btn ghost" href="{x["site"]}" target="_blank" rel="noopener">Official website ↗</a>' if x.get('site') else '') + '<a class="btn ghost" href="#laws">Laws to study</a>'
+        laws = ''.join(_jlaw_row(n, up) for n in x['laws'])
+        miss = f'<p class="note">{e(x["missing"])}</p>' if x.get('missing') else ''
+        past = ''
+        if x.get('official_past'):
+            past += '<h3>Official question papers (Lahore High Court)</h3><div class="chips">' + ''.join(f'<a href="{u}" target="_blank" rel="noopener">{y} ↗</a>' for y, u in x['official_past']) + '</div><p class="note">These PDFs are on the High Court’s own website.</p>'
+        if x.get('scans') and JUD.get('kp_scans'):
+            past += '<h3>KPPSC question papers (scans)</h3><div class="chips">' + ''.join(f'<a href="{up}assets/files/judicial-papers/kp-civil-judge-{y}.pdf" target="_blank" rel="noopener">{y} (PDF)</a>' for y in sorted(JUD['kp_scans'], reverse=True)) + '</div><p class="note">Scans of the commission’s printed papers, as collected.</p>'
+        wq = _jwritten(x['slug'])
+        if wq:
+            past += '<h3>Past questions, law by law</h3><p class="note">Each question links to the law it is on. "From the official paper" means the commission’s own words; "restated" questions come from reported copies and are not official.</p>'
+            for y, ws in wq.items():
+                past += f'<details class="more"><summary><b>{e(y)}</b> ({len(ws)})</summary><ol>' + ''.join(
+                    f'<li>{e(w["q"])} <span class="note">· ' + (f'<a href="{up}{_JT[w["law"]]["npath"]}">{e(_JT[w["law"]]["name"])}</a> · ' if w['law'] in _JT and _JT[w['law']]['npath'] else '') + f'{_JORIG.get(w["origin"], w["origin"])}</span></li>' for w in ws) + '</ol></details>'
+        if x.get('practice') and JUD.get('gap_practice'):
+            for k, qs in JUD['gap_practice'].items():
+                if re.match(x['practice'], k):
+                    past += f'<h3>Practice questions written for this exam</h3><p class="note">No public question paper was found, so these questions follow the syllabus. They are practice, not past questions.</p><ol>' + ''.join(f'<li>{e(q)}</li>' for q in qs) + '</ol>'
+        if x.get('mock_book') and 'judicial-mock-examinations' in _JB:
+            mb = _JB['judicial-mock-examinations']; mc = [c for c in mb['chapters'] if c['title'].startswith(x['mock_book'])]
+            if mc: past += '<h3>Full mock papers with model answers</h3>' + ''.join(f'<div class="topic"><a class="t" href="{up}{c["path"]}">{e(c["title"])}</a></div>' for c in mc)
+        if past: past = f'<section class="band soft" id="past"><div class="wrap"><h2>Past papers and practice</h2>{past}</div></section>'
+        links = ''
+        if x.get('link'): links += f'<p><a class="btn" href="{up}{x["link"][0]}">{e(x["link"][1])}</a></p>'
+        if x.get('links'): links += '<div class="grid">' + ''.join(f'<a class="card" href="{up}{h}"><h3>{e(t)}</h3></a>' for h, t in x['links']) + '</div>'
+        others = ''.join(_jcard(y, up) for y in JUD_EXAMS if y['group'] == x['group'] and y['slug'] != x['slug'])
+        body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../law.html">Law and Judiciary</a> › <a href="../judicial.html">Judicial exams</a></p>
+<h1>{e(x["title"])}</h1><p>{e(x["intro"])}</p><p class="note">Conducted by: {e(x["body"])}</p><div class="btns">{btns}</div></div></section>
+<section class="band"><div class="wrap">{links}{syl}{rules}{src}</div></section>
+<section class="band" id="laws"><div class="wrap"><h2>Laws to study</h2><p class="note">Every law below has full notes chapter by chapter, past questions and MCQs. Most laws are common to several exams, so the same notes serve all of them.</p>{laws}{miss}</div></section>
+{past}
+<section class="band"><div class="wrap"><h2>Other exams of this kind</h2><div class="grid">{others}</div></div></section>{yt_band()}"""
+        path = f'judicial/{x["slug"]}.html'
+        write(path, page(path, f'{x["title"]}: Syllabus, Past Papers, Notes and MCQs | Justujuu',
+              f'{x["title"]}: syllabus in plain words, the laws to study with free notes, past questions and practice MCQs.', body, 'law'))
+    # ---- hub
+    _grp = ''.join(f'<section class="band{" soft" if i % 2 else ""}" id="{g}"><div class="wrap"><h2>{e(gn)}</h2><div class="grid">' + ''.join(_jcard(x) for x in JUD_EXAMS if x['group'] == g) + '</div></div></section>' for i, (g, gn) in enumerate(JX.GROUPS))
+    _civ = [x for x in JUD_EXAMS if x['group'] == 'civil']
+    _cnt = collections.Counter(n for x in _civ for n in set(x['laws']))
+    _ov_laws = [n for n, c in sorted(_cnt.items(), key=lambda kv: (-kv[1], kv[0])) if c >= 2 and n in _JT]
+    _short = {'Punjab': 'Punjab', 'Khyber Pakhtunkhwa': 'KP', 'Sindh': 'Sindh', 'Balochistan': 'Baloch.', 'Islamabad': 'ICT', 'Azad Jammu & Kashmir': 'AJ&K', 'Gilgit-Baltistan': 'GB'}
+    _ov = tbl(['Law'] + [_short[x['prov']] for x in _civ], [[f'<a href="{_JT[n]["npath"] or _JT[n]["path"]}">{e(_JT[n]["name"])}</a>'] + ['✓' if n in x['laws'] else '' for x in _civ] for n in _ov_laws], 'ovl')
+    _tb = [b for b in BOOKS if b.get('jud') and b['kind'] != 'law']
+    _notes = ''.join(f'<div class="topic"><a class="t" href="{b["path"]}">{e(b["title"])}</a><span class="n">{e(b["intro"][:150].rsplit(" ", 1)[0])}…</span></div>' for b in _tb)
+    _all = ''.join(_jlaw_row(t['jlaw'], '') for t in _jsub['topics'] if t['jlaw'])
+    _jmocks = [x for x in EXAMS if x['slug'].startswith('judicial-')]
+    hub = _corner_head('<a href="law.html">Law and Judiciary</a> › Judicial exams', 'Judicial and legal exams of Pakistan',
+        'Civil Judge and Judicial Magistrate, Additional District & Sessions Judge, public prosecutor and law officer exams in every province: the syllabus of each in plain words, full notes on every law, past questions and MCQs. The syllabi overlap a great deal, so one set of notes serves all of them.',
+        '<a class="btn red" href="#civil">Civil Judge</a><a class="btn ghost" href="#adsj">AD&amp;SJ</a><a class="btn ghost" href="#pros">Prosecutors</a><a class="btn ghost" href="#notes">Notes</a><a class="btn ghost" href="#laws">Every law</a>') + f"""
+{_grp}
+<section class="band" id="mocks"><div class="wrap"><h2>Mock and practice tests</h2><div class="grid">{''.join(exam_card(x) for x in _jmocks)}</div></div></section>
+<section class="band soft" id="notes"><div class="wrap"><h2>Notes for every judicial exam</h2><p class="note">Topic notes in six volumes, each topic from the basic idea to the law, the case law and exam preparation; then full mock papers with model answers.</p>{_notes}</div></section>
+<section class="band" id="overlap"><div class="wrap"><h2>Which laws each Civil Judge exam asks</h2><p class="note">A tick means the law is in that province’s syllabus. Laws asked in most provinces come first: start with them.</p><div style="overflow-x:auto">{_ov}</div></div></section>
+<section class="band soft" id="laws"><div class="wrap"><h2>Every law, one by one</h2><p class="note">Each law has a complete package: the text of the sections most often examined, commentary, case law, the past questions on each chapter, model answers and MCQs.</p>{_all}</div></section>
+<section class="band"><div class="wrap"><p class="note">The syllabi are written in our own words from the courts’ and commissions’ published syllabi and test specifications, with each source named on its page; check the current advertisement before you apply. Questions marked as restated or practice are not official. The notes were prepared for study; if you find a mistake, use “Report an error” on the page.</p></div></section>{yt_band()}"""
+    write('judicial.html', page('judicial.html', 'Civil Judge, AD&SJ and Prosecutor Exams: Syllabus, Notes, Past Papers and MCQs | Justujuu',
+          'Free preparation for the Civil Judge, Additional District & Sessions Judge, public prosecutor and law officer exams of Punjab, KP, Sindh, Balochistan, Islamabad, AJ&K and Gilgit-Baltistan.', hub, 'law'))
+
 # ---------- Law and Judiciary corner (owner's directions, 23 Dec 2026, item 2) ----------
 _LAWRE = re.compile(r'LAW-GAT|\bLAT\b|Supreme Court|Counter Narcotics|\bCNF\b|Legal|Prosecut|Judicial|Election Commission')
 _law_up = [u for u in UPCOMING if _LAWRE.search(u['title'] + ' ' + u.get('sub', ''))]
-_law_ex = [x for x in EXAMS if exam_cat(x['slug'])[2] == 'law' or x['slug'] == 'ecp-assistant-election-commissioner']
+_law_ex = [x for x in EXAMS if (exam_cat(x['slug'])[2] == 'law' and not x['slug'].startswith('judicial-')) or x['slug'] == 'ecp-assistant-election-commissioner']
 law_body = _corner_head('Law and Judiciary', 'Law and Judiciary',
     'LAW-GAT for enrolment with the Bar, LAT for LLB admission, tests for court and legal posts, and the law subjects of CSS and PMS: notes, MCQs with legal references and mock tests.',
-    '<a class="btn red" href="law-gat.html">LAW-GAT</a><a class="btn ghost" href="lat.html">LAT</a><a class="btn ghost" href="supreme-court.html">Supreme Court jobs</a><a class="btn ghost" href="#subjects">Law subjects</a>') + f"""
+    '<a class="btn red" href="judicial.html">Judicial exams</a><a class="btn ghost" href="law-gat.html">LAW-GAT</a><a class="btn ghost" href="lat.html">LAT</a><a class="btn ghost" href="supreme-court.html">Supreme Court jobs</a><a class="btn ghost" href="#subjects">Law subjects</a>') + f"""
+<section class="band soft" id="judicial"><div class="wrap"><span class="newtag">New</span><h2>Judicial and legal exams</h2><p class="note">Civil Judge, Additional District &amp; Sessions Judge, prosecutor and law officer exams in every province: syllabus, notes on every law, past papers and MCQs.</p><div class="grid">{''.join(f'<a class="card" href="judicial/{x["slug"]}.html"><span class="badge ok">{e(x["prov"])}</span><h3>{e(x["title"])}</h3></a>' for x in JUD_EXAMS if x['group'] in ('civil', 'pros'))}</div><div class="btns" style="margin-top:14px"><a class="btn red" href="judicial.html">All judicial exams, notes and laws</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Dates: law tests and legal jobs</h2><div class="jobgrid" data-upboard="law">{''.join(up_card(u) for u in _law_up)}</div>{DATE_NOTE}</div></section>
 <section class="band soft"><div class="wrap"><h2>Mock tests</h2><div class="grid">{''.join(exam_card(x) for x in _law_ex)}</div></div></section>
 <section class="band" id="subjects"><div class="wrap"><h2>Study by subject</h2><div class="grid">

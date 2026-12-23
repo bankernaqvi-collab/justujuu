@@ -826,3 +826,8 @@ body.standalone .fbfloat{bottom:12px}
 .ntools{margin-top:26px;padding-top:14px;border-top:1px solid var(--rule,#d9dde8)}
 .qa.desk.rep{border-left:4px solid #d23f5a}
 @media print{.ntools,.qtools{display:none!important}}
+/* Judicial exams: law-by-province table (23 Dec 2026) */
+table.ovl{font-size:.86rem;border-collapse:collapse;min-width:520px}
+table.ovl th,table.ovl td{padding:6px 8px;text-align:center;border-bottom:1px solid var(--line,#e3e6ee)}
+table.ovl td:first-child,table.ovl th:first-child{text-align:left;min-width:180px}
+table.ovl td:not(:first-child){color:var(--teal,#0f766e);font-weight:700}
