@@ -715,6 +715,282 @@
 "MO2"
 ],
 "new": true
+},
+{
+"slug": "f-nouns-plurals",
+"num": "",
+"title": "Nouns: naming words, one and many",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>A <b>noun</b> is a naming word. It names a person, a place, an animal or a thing.</p>\n<ul><li>Person: <i>teacher, girl, Ali, doctor</i></li><li>Place: <i>school, Lahore, market, home</i></li>\n<li>Animal: <i>cat, horse, bird</i></li><li>Thing: <i>book, pen, chair, phone</i></li></ul>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> اسم (Noun) کسی شخص، جگہ، جانور یا چیز کا نام ہوتا ہے۔ جیسے کتاب، اسکول، علی۔</div>\n<h3>One and many (singular and plural)</h3>\n<p>One thing is <b>singular</b>: <i>one book</i>. More than one is <b>plural</b>: <i>two books</i>. Most nouns add <b>-s</b>.</p>\n<table class=\"ftab\"><thead><tr><th>Rule</th><th>One</th><th>Many</th></tr></thead><tbody>\n<tr><td>Most words: add -s</td><td>book, pen, girl</td><td>books, pens, girls</td></tr>\n<tr><td>Ends in -s, -sh, -ch, -x: add -es</td><td>bus, dish, watch, box</td><td>buses, dishes, watches, boxes</td></tr>\n<tr><td>Consonant + y: change y to -ies</td><td>city, baby, lady</td><td>cities, babies, ladies</td></tr>\n<tr><td>Vowel + y: add -s</td><td>boy, day, key</td><td>boys, days, keys</td></tr>\n<tr><td>Ends in -f or -fe: often -ves</td><td>leaf, knife, wife</td><td>leaves, knives, wives</td></tr>\n<tr><td>Special words</td><td>man, woman, child, foot, tooth, mouse, person</td><td>men, women, children, feet, teeth, mice, people</td></tr>\n<tr><td>Same in both</td><td>sheep, fish, deer</td><td>sheep, fish, deer</td></tr></tbody></table>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> ایک چیز کے لیے واحد (singular) اور ایک سے زیادہ کے لیے جمع (plural)۔ عام طور پر آخر میں -s لگاتے ہیں: book سے books۔ کچھ الفاظ خاص ہیں: child سے children، man سے men۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>two childs</s> → <b>two children</b></li><li><s>many peoples</s> → <b>many people</b></li><li><s>three mans</s> → <b>three men</b></li><li><s>two box</s> → <b>two boxes</b></li></ul>\n<!--EX:FG1--><!--EX:FG2-->",
+"exercises": [
+"FG1",
+"FG2"
+],
+"new": true
+},
+{
+"slug": "f-pronouns",
+"num": "",
+"title": "Pronouns: I, you, he, she, it, we, they",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>A <b>pronoun</b> takes the place of a noun, so we do not repeat the noun again and again.</p>\n<p><i>Ali is my friend. <b>He</b> lives in Multan.</i> (He = Ali)</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> ضمیر (Pronoun) اسم کی جگہ آتا ہے تاکہ بار بار نام نہ دہرانا پڑے۔ جیسے: علی میرا دوست ہے۔ وہ (He) ملتان میں رہتا ہے۔</div>\n<table class=\"ftab\"><thead><tr><th>Doer (subject)</th><th>Receiver (object)</th><th>Owner (possessive)</th><th lang=\"ur\">اردو</th></tr></thead><tbody>\n<tr><td>I</td><td>me</td><td>my</td><td lang=\"ur\" dir=\"rtl\">میں / مجھے / میرا</td></tr>\n<tr><td>you</td><td>you</td><td>your</td><td lang=\"ur\" dir=\"rtl\">تم، آپ / تمہیں / تمہارا</td></tr>\n<tr><td>he</td><td>him</td><td>his</td><td lang=\"ur\" dir=\"rtl\">وہ (مرد) / اسے / اس کا</td></tr>\n<tr><td>she</td><td>her</td><td>her</td><td lang=\"ur\" dir=\"rtl\">وہ (عورت) / اسے / اس کا</td></tr>\n<tr><td>it</td><td>it</td><td>its</td><td lang=\"ur\" dir=\"rtl\">یہ، وہ (چیز یا جانور)</td></tr>\n<tr><td>we</td><td>us</td><td>our</td><td lang=\"ur\" dir=\"rtl\">ہم / ہمیں / ہمارا</td></tr>\n<tr><td>they</td><td>them</td><td>their</td><td lang=\"ur\" dir=\"rtl\">وہ سب / انہیں / ان کا</td></tr></tbody></table>\n<p>Use the <b>doer</b> form before the verb: <i><b>She</b> teaches.</i> Use the <b>receiver</b> form after the verb or after words like <i>to, with, for</i>: <i>The teacher helped <b>her</b>. Come with <b>me</b>.</i></p>\n<p>Use <b>it</b> for a thing or an animal: <i>This is my phone. <b>It</b> is new.</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> کام کرنے والا (I, he, she, we, they) فعل سے پہلے آتا ہے۔ جس پر کام ہو (me, him, her, us, them) فعل کے بعد آتا ہے۔ ملکیت کے لیے my, his, her, our, their۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>Me and Ali went home.</s> → <b>Ali and I went home.</b></li><li><s>Give it to I.</s> → <b>Give it to me.</b></li><li><s>She is my sister. He is a doctor.</s> → <b>She is my sister. She is a doctor.</b></li><li><s>This is she book.</s> → <b>This is her book.</b></li></ul>\n<!--EX:FG3--><!--EX:FG4-->",
+"exercises": [
+"FG3",
+"FG4"
+],
+"new": true
+},
+{
+"slug": "f-to-be",
+"num": "",
+"title": "Am, is, are: the most important verb",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>The verb <b>be</b> has three present forms: <b>am, is, are</b>. They tell us who or what someone is, or how they are.</p>\n<table class=\"ftab\"><thead><tr><th>Subject</th><th>be</th><th>Example</th><th lang=\"ur\">اردو</th></tr></thead><tbody>\n<tr><td>I</td><td>am</td><td>I am a student.</td><td lang=\"ur\" dir=\"rtl\">میں طالب علم ہوں۔</td></tr>\n<tr><td>he, she, it, one person or thing</td><td>is</td><td>She is a doctor. The tea is hot.</td><td lang=\"ur\" dir=\"rtl\">وہ ڈاکٹر ہے۔ چائے گرم ہے۔</td></tr>\n<tr><td>you, we, they, many people or things</td><td>are</td><td>We are ready. The boys are tired.</td><td lang=\"ur\" dir=\"rtl\">ہم تیار ہیں۔ لڑکے تھکے ہوئے ہیں۔</td></tr></tbody></table>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> am صرف I کے ساتھ آتا ہے۔ is ایک شخص یا ایک چیز (he, she, it) کے ساتھ۔ are تم، ہم، وہ سب اور جمع کے ساتھ۔ اردو کا \"ہے، ہیں، ہوں\"۔</div>\n<h3>Not (negative)</h3><p>Put <b>not</b> after am, is, are: <i>I am not late. He is not (isn’t) at home. They are not (aren’t) here.</i></p>\n<h3>Questions</h3><p>Put am, is, are <b>first</b>: <i><b>Are</b> you ready? <b>Is</b> she a teacher? <b>Am</b> I late?</i> Short answers: <i>Yes, I am. No, she isn’t.</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> منفی کے لیے not لگائیں: He is not here۔ سوال کے لیے is/are کو شروع میں لے آئیں: Is he here?</div>\n<table class=\"ftab\"><thead><tr><th>English</th><th lang=\"ur\">اردو</th></tr></thead><tbody><tr><td>I am from Pakistan.</td><td lang=\"ur\" dir=\"rtl\">میں پاکستان سے ہوں۔</td></tr><tr><td>My mother is at home.</td><td lang=\"ur\" dir=\"rtl\">میری والدہ گھر پر ہیں۔</td></tr><tr><td>They are not happy.</td><td lang=\"ur\" dir=\"rtl\">وہ خوش نہیں ہیں۔</td></tr><tr><td>Is the shop open?</td><td lang=\"ur\" dir=\"rtl\">کیا دکان کھلی ہے؟</td></tr></tbody></table>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>I is a student.</s> → <b>I am a student.</b></li><li><s>They is my friends.</s> → <b>They are my friends.</b></li><li><s>He not is here.</s> → <b>He is not here.</b></li><li><s>You are ready?</s> → <b>Are you ready?</b></li></ul>\n<!--EX:FG5--><!--EX:FG6-->",
+"exercises": [
+"FG5",
+"FG6"
+],
+"new": true
+},
+{
+"slug": "f-this-that-there",
+"num": "",
+"title": "This, that, these, those; there is, there are",
+"part": "Foundation",
+"kind": "notes",
+"html": "<h3>This, that, these, those</h3>\n<table class=\"ftab\"><thead><tr><th></th><th>Near me</th><th>Far from me</th></tr></thead><tbody>\n<tr><td>One thing</td><td><b>this</b> book</td><td><b>that</b> book</td></tr>\n<tr><td>Many things</td><td><b>these</b> books</td><td><b>those</b> books</td></tr></tbody></table>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> قریب کی ایک چیز کے لیے this (یہ)، دور کی ایک چیز کے لیے that (وہ)۔ قریب کی کئی چیزوں کے لیے these (یہ سب)، دور کی کئی چیزوں کے لیے those (وہ سب)۔</div>\n<p><i>This is my pen. That is your car. These are my children. Those houses are old.</i></p>\n<h3>There is, there are</h3>\n<p>Use <b>there is</b> to say that one thing exists in a place; use <b>there are</b> for many things.</p>\n<p><i><b>There is</b> a bank near my house. <b>There are</b> thirty students in the class. <b>Is there</b> a hospital here? <b>There aren’t</b> any chairs.</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> کسی جگہ کسی چیز کے ہونے کو بتانے کے لیے: There is (ایک چیز) اور There are (کئی چیزیں)۔ جیسے: میرے گھر کے پاس ایک بینک ہے = There is a bank near my house.</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>This are my books.</s> → <b>These are my books.</b></li><li><s>Those car is red.</s> → <b>That car is red.</b></li><li><s>There is many people.</s> → <b>There are many people.</b></li><li><s>It is a park near my house.</s> → <b>There is a park near my house.</b></li></ul>\n<!--EX:FG7--><!--EX:FG8-->",
+"exercises": [
+"FG7",
+"FG8"
+],
+"new": true
+},
+{
+"slug": "f-have-has",
+"num": "",
+"title": "Have and has: what we own",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>We use <b>have</b> and <b>has</b> to say what someone owns, or what they are.</p>\n<ul><li><b>I, you, we, they</b> + <b>have</b>: <i>I have a bicycle. They have two sons.</i></li>\n<li><b>he, she, it</b>, one person or thing + <b>has</b>: <i>She has a sister. The room has two windows.</i></li></ul>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> ملکیت بتانے کے لیے: I, you, we, they کے ساتھ have اور he, she, it کے ساتھ has۔ جیسے: اس کے پاس گاڑی ہے = He has a car۔</div>\n<h3>Negatives and questions</h3>\n<p>Use <b>do / does</b> with <b>have</b>: <i>I <b>don’t have</b> a car. She <b>doesn’t have</b> a laptop. <b>Do</b> you <b>have</b> a pen? <b>Does</b> he <b>have</b> a job?</i></p>\n<p class=\"note\">After <i>doesn’t</i> and <i>does</i>, always use <b>have</b>, never <i>has</i>: <i>She doesn’t <b>have</b>…</i>, <i>Does he <b>have</b>…?</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> منفی اور سوال میں do / does استعمال کریں اور اس کے بعد ہمیشہ have لکھیں، has نہیں۔ جیسے: Does she have a phone?</div>\n<table class=\"ftab\"><thead><tr><th>English</th><th lang=\"ur\">اردو</th></tr></thead><tbody><tr><td>We have a small house.</td><td lang=\"ur\" dir=\"rtl\">ہمارے پاس ایک چھوٹا گھر ہے۔</td></tr><tr><td>My father has a shop.</td><td lang=\"ur\" dir=\"rtl\">میرے والد کی ایک دکان ہے۔</td></tr><tr><td>I don’t have time.</td><td lang=\"ur\" dir=\"rtl\">میرے پاس وقت نہیں ہے۔</td></tr><tr><td>Do you have a ticket?</td><td lang=\"ur\" dir=\"rtl\">کیا آپ کے پاس ٹکٹ ہے؟</td></tr></tbody></table>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>She have a car.</s> → <b>She has a car.</b></li><li><s>Does he has a job?</s> → <b>Does he have a job?</b></li><li><s>I am having a brother.</s> → <b>I have a brother.</b></li><li><s>They has a farm.</s> → <b>They have a farm.</b></li></ul>\n<!--EX:FG9-->",
+"exercises": [
+"FG9"
+],
+"new": true
+},
+{
+"slug": "f-test-1",
+"num": "",
+"title": "Level 1 test: first words and sentences",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>This test checks everything in Level 1: nouns and plurals, pronouns, am/is/are, this/that/these/those, there is/are, and have/has. Try it without looking back at the lessons. Aim for 60% or more; if you score less, read the lessons again and try once more.</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> یہ ٹیسٹ لیول 1 کے تمام اسباق پر ہے۔ پہلے اسباق دیکھے بغیر حل کریں۔ کم از کم 60 فیصد نمبر لینے کی کوشش کریں۔</div>\n<!--EX:FT1-->",
+"exercises": [
+"FT1"
+],
+"new": true
+},
+{
+"slug": "f-word-order",
+"num": "",
+"title": "Word order: who does what",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>An English sentence usually goes in this order: <b>Subject + Verb + Object</b> (the doer, the action, the thing).</p>\n<p><i><b>Ali</b> (subject) <b>eats</b> (verb) <b>rice</b> (object).</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> اردو میں فعل آخر میں آتا ہے: علی چاول کھاتا ہے۔ انگریزی میں فعل درمیان میں آتا ہے: Ali eats rice۔ یعنی کرنے والا، پھر کام، پھر چیز۔</div>\n<table class=\"ftab\"><thead><tr><th>Subject</th><th>Verb</th><th>Object / rest</th><th>Place</th><th>Time</th></tr></thead><tbody>\n<tr><td>I</td><td>read</td><td>the newspaper</td><td>at home</td><td>every morning.</td></tr>\n<tr><td>My mother</td><td>cooks</td><td>dinner</td><td>in the kitchen</td><td>at seven.</td></tr>\n<tr><td>We</td><td>play</td><td>cricket</td><td>in the park</td><td>on Sundays.</td></tr></tbody></table>\n<p><b>Adjectives</b> (describing words) come <b>before</b> the noun: <i>a <b>red</b> car, a <b>big</b> house, <b>clever</b> students</i>. Adjectives never take -s: <i>two big houses</i> (not <s>bigs</s>).</p>\n<p>Place usually comes before time: <i>I go <b>to school</b> <b>at eight</b>.</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> صفت (adjective) اسم سے پہلے آتی ہے: a red car (لال گاڑی)۔ جگہ پہلے اور وقت بعد میں: I go to school at eight۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>Ali rice eats.</s> → <b>Ali eats rice.</b></li><li><s>I a car have.</s> → <b>I have a car.</b></li><li><s>a house big</s> → <b>a big house</b></li><li><s>I go at eight to school.</s> → <b>I go to school at eight.</b></li></ul>\n<!--EX:FG10--><!--EX:FG11-->",
+"exercises": [
+"FG10",
+"FG11"
+],
+"new": true
+},
+{
+"slug": "f-a-an-the",
+"num": "",
+"title": "A, an and the: the first steps",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p><b>A</b> and <b>an</b> mean <i>one</i>. We use them with one thing that we can count, when we talk about it for the first time.</p>\n<ul><li><b>a</b> before a consonant sound: <i>a book, a car, a university (yoo-sound), a one-rupee coin (wun-sound)</i></li>\n<li><b>an</b> before a vowel sound (a, e, i, o, u sounds): <i>an apple, an egg, an hour (the h is silent), an MBA</i></li></ul>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> a اور an کا مطلب ہے \"ایک\"۔ جس لفظ کی آواز a, e, i, o, u سے شروع ہو اس سے پہلے an، باقی سے پہلے a۔ آواز دیکھیں، حرف نہیں: an hour، a university۔</div>\n<p><b>The</b> means a particular thing that we both know: <i>I saw <b>a</b> dog. <b>The</b> dog was black.</i> (the dog = the dog I just told you about)</p>\n<p>Use <b>the</b> for things there is only one of: <i>the sun, the moon, the sky, the Prime Minister of Pakistan</i>.</p>\n<p>Do <b>not</b> use a/an with plurals or uncountable things: <i>books, water, milk, advice</i> (not <s>a waters</s>).</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> the کسی خاص چیز کے لیے ہے جو پہلے ذکر ہو چکی ہو یا جو ایک ہی ہو، جیسے the sun۔ جمع یا ناقابلِ شمار چیزوں (water, milk) کے ساتھ a/an نہیں آتا۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>a apple</s> → <b>an apple</b></li><li><s>an university</s> → <b>a university</b></li><li><s>a hour</s> → <b>an hour</b></li><li><s>I need a water.</s> → <b>I need water.</b></li><li><s>Sun rises in the east.</s> → <b>The sun rises in the east.</b></li></ul>\n<!--EX:FG12--><!--EX:FG13-->",
+"exercises": [
+"FG12",
+"FG13"
+],
+"new": true
+},
+{
+"slug": "f-questions-negatives",
+"num": "",
+"title": "Questions and \"not\" with do and does",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>For most verbs (not <i>be</i>), questions and negatives use the helping verbs <b>do</b> and <b>does</b>.</p>\n<table class=\"ftab\"><thead><tr><th></th><th>I, you, we, they</th><th>he, she, it</th></tr></thead><tbody>\n<tr><td>Positive</td><td>They <b>work</b>.</td><td>She <b>works</b>.</td></tr>\n<tr><td>Negative</td><td>They <b>do not (don’t) work</b>.</td><td>She <b>does not (doesn’t) work</b>.</td></tr>\n<tr><td>Question</td><td><b>Do</b> they <b>work</b>?</td><td><b>Does</b> she <b>work</b>?</td></tr></tbody></table>\n<p class=\"note\">After <i>does</i> or <i>doesn’t</i>, the verb has no -s: <i>Does she <b>work</b>?</i> (not <s>works</s>)</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> انگریزی میں سوال اور منفی بنانے کے لیے do / does مدد کرتے ہیں۔ he, she, it کے ساتھ does، باقی کے ساتھ do۔ does کے بعد فعل کے ساتھ s نہیں لگتا۔</div>\n<h3>Question words</h3>\n<table class=\"ftab\"><thead><tr><th>Word</th><th>Asks about</th><th>Example</th><th lang=\"ur\">اردو</th></tr></thead><tbody>\n<tr><td>What</td><td>a thing</td><td>What do you want?</td><td lang=\"ur\" dir=\"rtl\">کیا</td></tr>\n<tr><td>Where</td><td>a place</td><td>Where does he live?</td><td lang=\"ur\" dir=\"rtl\">کہاں</td></tr>\n<tr><td>When</td><td>a time</td><td>When do you get up?</td><td lang=\"ur\" dir=\"rtl\">کب</td></tr>\n<tr><td>Who</td><td>a person</td><td>Who is your teacher?</td><td lang=\"ur\" dir=\"rtl\">کون</td></tr>\n<tr><td>Why</td><td>a reason</td><td>Why are you sad?</td><td lang=\"ur\" dir=\"rtl\">کیوں</td></tr>\n<tr><td>How</td><td>the way</td><td>How do you go to work?</td><td lang=\"ur\" dir=\"rtl\">کیسے</td></tr>\n<tr><td>How much / How many</td><td>amount / number</td><td>How many brothers do you have?</td><td lang=\"ur\" dir=\"rtl\">کتنا / کتنے</td></tr></tbody></table>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>She don’t like tea.</s> → <b>She doesn’t like tea.</b></li><li><s>Does he works here?</s> → <b>Does he work here?</b></li><li><s>Where you live?</s> → <b>Where do you live?</b></li><li><s>He not go to school.</s> → <b>He doesn’t go to school.</b></li></ul>\n<!--EX:FG14--><!--EX:FG15-->",
+"exercises": [
+"FG14",
+"FG15"
+],
+"new": true
+},
+{
+"slug": "f-numbers-days-time",
+"num": "",
+"title": "Everyday words: numbers, days, months and time",
+"part": "Foundation",
+"kind": "notes",
+"html": "<h3>Numbers</h3>\n<p>1 one, 2 two, 3 three, 4 four, 5 five, 6 six, 7 seven, 8 eight, 9 nine, 10 ten, 11 eleven, 12 twelve, 13 thirteen, 14 fourteen, 15 fifteen, 20 twenty, 30 thirty, 40 forty, 50 fifty, 100 one hundred, 1,000 one thousand, 100,000 one lakh = one hundred thousand, 1,000,000 one million (ten lakh).</p>\n<p>Order: 1st first, 2nd second, 3rd third, 4th fourth, 5th fifth, 9th ninth, 12th twelfth, 20th twentieth.</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> گنتی (one, two) تعداد بتاتی ہے، اور first, second, third ترتیب بتاتے ہیں۔ خیال رکھیں: forty میں u نہیں ہوتا۔ ایک لاکھ = one hundred thousand، دس لاکھ = one million۔</div>\n<h3>Days and months</h3>\n<p>Days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Months: January, February, March, April, May, June, July, August, September, October, November, December. They always start with a <b>capital letter</b>.</p>\n<h3>Telling the time</h3>\n<ul><li>8:00 — eight o’clock</li><li>8:15 — quarter past eight</li><li>8:30 — half past eight</li><li>8:45 — quarter to nine</li><li>8:10 — ten past eight; 8:50 — ten to nine</li></ul>\n<h3>In, on, at with time</h3>\n<ul><li><b>at</b> + a clock time: <i>at 7 o’clock, at noon, at night</i></li><li><b>on</b> + a day or date: <i>on Monday, on 14 August</i></li><li><b>in</b> + month, year, season, part of the day: <i>in June, in 2027, in winter, in the morning</i></li></ul>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> وقت کے ساتھ: گھڑی کا وقت ہو تو at، دن یا تاریخ ہو تو on، اور مہینہ، سال یا موسم ہو تو in۔ جیسے at 7، on Monday، in June۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>fourty</s> → <b>forty</b></li><li><s>on the morning</s> → <b>in the morning</b></li><li><s>at Monday</s> → <b>on Monday</b></li><li><s>in 5 o’clock</s> → <b>at 5 o’clock</b></li><li><s>monday</s> → <b>Monday</b></li></ul>\n<!--EX:FV1--><!--EX:FV2-->",
+"exercises": [
+"FV1",
+"FV2"
+],
+"new": true
+},
+{
+"slug": "f-test-2",
+"num": "",
+"title": "Level 2 test: building sentences",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>This test checks Level 2: word order, a/an/the, questions and negatives with do/does, question words, numbers, days and time words. Aim for 60% or more.</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> یہ ٹیسٹ لیول 2 کے اسباق پر ہے۔ جملے کی ترتیب، a/an/the، do/does اور وقت کے الفاظ۔</div>\n<!--EX:FT2-->",
+"exercises": [
+"FT2"
+],
+"new": true
+},
+{
+"slug": "f-present-simple",
+"num": "",
+"title": "Present simple: habits and facts",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>Use the <b>present simple</b> for things that happen again and again (habits), and for facts that are always true.</p>\n<p><i>I <b>drink</b> tea every morning. She <b>works</b> in a bank. Water <b>boils</b> at 100°C. The sun <b>rises</b> in the east.</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> Present simple روزمرہ کی عادت اور ہمیشہ سچ رہنے والی بات کے لیے ہے۔ جیسے: میں روز چائے پیتا ہوں = I drink tea every day۔</div>\n<h3>The -s rule</h3>\n<p>With <b>he, she, it</b> (one person or thing), the verb takes <b>-s</b>. With I, you, we, they, it does not.</p>\n<table class=\"ftab\"><thead><tr><th>Rule</th><th>Verb</th><th>he / she / it</th></tr></thead><tbody>\n<tr><td>Most verbs: add -s</td><td>work, read, play</td><td>works, reads, plays</td></tr>\n<tr><td>Ends in -s, -sh, -ch, -x, -o: add -es</td><td>pass, wash, watch, fix, go, do</td><td>passes, washes, watches, fixes, goes, does</td></tr>\n<tr><td>Consonant + y: -ies</td><td>study, cry, fly</td><td>studies, cries, flies</td></tr>\n<tr><td>Special</td><td>have</td><td>has</td></tr></tbody></table>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> he, she, it یا ایک شخص کے ساتھ فعل پر s یا es لگتا ہے: She works۔ I, you, we, they کے ساتھ نہیں لگتا: They work۔</div>\n<h3>Time words used with it</h3><p><i>always, usually, often, sometimes, rarely, never, every day, every week, on Sundays, twice a week.</i> Words like <i>always, often, never</i> go <b>before</b> the main verb but <b>after</b> am/is/are: <i>She <b>always</b> comes on time. He is <b>never</b> late.</i></p>\n<table class=\"ftab\"><thead><tr><th>English</th><th lang=\"ur\">اردو</th></tr></thead><tbody><tr><td>My father reads the newspaper every day.</td><td lang=\"ur\" dir=\"rtl\">میرے والد ہر روز اخبار پڑھتے ہیں۔</td></tr><tr><td>We often visit our grandparents.</td><td lang=\"ur\" dir=\"rtl\">ہم اکثر اپنے دادا دادی سے ملنے جاتے ہیں۔</td></tr><tr><td>She doesn’t eat meat.</td><td lang=\"ur\" dir=\"rtl\">وہ گوشت نہیں کھاتی۔</td></tr><tr><td>Does he play hockey?</td><td lang=\"ur\" dir=\"rtl\">کیا وہ ہاکی کھیلتا ہے؟</td></tr></tbody></table>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>He go to school.</s> → <b>He goes to school.</b></li><li><s>She study hard.</s> → <b>She studies hard.</b></li><li><s>They plays cricket.</s> → <b>They play cricket.</b></li><li><s>I always am busy.</s> → <b>I am always busy.</b></li></ul>\n<!--EX:FG16--><!--EX:FG17-->",
+"exercises": [
+"FG16",
+"FG17"
+],
+"new": true
+},
+{
+"slug": "f-present-continuous",
+"num": "",
+"title": "Present continuous: happening now",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>Use the <b>present continuous</b> for something happening <b>now</b>, at this moment, or around now.</p>\n<p>Form: <b>am / is / are + verb-ing</b>. <i>I <b>am reading</b>. She <b>is cooking</b>. They <b>are playing</b>.</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> جو کام ابھی اس وقت ہو رہا ہو اس کے لیے am/is/are کے ساتھ فعل پر ing لگائیں۔ جیسے: وہ کھانا پکا رہی ہے = She is cooking۔ اردو کا \"رہا ہے، رہی ہے، رہے ہیں\"۔</div>\n<h3>Adding -ing</h3>\n<ul><li>Most verbs: <i>read → reading, go → going</i></li><li>Ends in silent -e: drop the e: <i>write → writing, come → coming</i></li>\n<li>Short verb, one vowel + one consonant: double the last letter: <i>sit → sitting, run → running, swim → swimming</i></li><li>-ie → -ying: <i>lie → lying, die → dying</i></li></ul>\n<h3>Present simple or present continuous?</h3>\n<table class=\"ftab\"><thead><tr><th>Present simple (habit, fact)</th><th>Present continuous (now)</th></tr></thead><tbody>\n<tr><td>He <b>drives</b> to work every day.</td><td>He <b>is driving</b> now; he can’t answer the phone.</td></tr>\n<tr><td>I <b>teach</b> English.</td><td>Look! It <b>is raining</b>.</td></tr></tbody></table>\n<p>Some verbs are not used in the -ing form for feelings and thoughts: <i>know, like, love, want, need, understand, believe, own</i>. Say <i>I <b>know</b> him</i>, not <s>I am knowing him</s>.</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> کچھ افعال جیسے know, like, want, need, understand عام طور پر ing کے ساتھ نہیں آتے۔ I know کہیں، I am knowing نہیں۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>I reading a book.</s> → <b>I am reading a book.</b></li><li><s>She is write a letter.</s> → <b>She is writing a letter.</b></li><li><s>He is siting.</s> → <b>He is sitting.</b></li><li><s>I am wanting tea.</s> → <b>I want tea.</b></li><li><s>Look! It rains.</s> → <b>Look! It is raining.</b></li></ul>\n<!--EX:FG18--><!--EX:FG19-->",
+"exercises": [
+"FG18",
+"FG19"
+],
+"new": true
+},
+{
+"slug": "f-imperatives-can",
+"num": "",
+"title": "Orders, requests and can",
+"part": "Foundation",
+"kind": "notes",
+"html": "<h3>Giving instructions (imperative)</h3>\n<p>To tell someone to do something, start with the verb: <i><b>Open</b> the door. <b>Sit</b> down. <b>Read</b> page ten.</i> To tell someone not to do something: <b>Don’t</b> + verb: <i><b>Don’t</b> run. <b>Don’t</b> be late.</i></p>\n<p>Add <b>please</b> to be polite: <i>Please close the window.</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> حکم یا ہدایت کے لیے جملہ فعل سے شروع ہوتا ہے: Sit down (بیٹھ جائیں)۔ منع کرنے کے لیے Don’t: Don’t run (مت دوڑیں)۔ ادب کے لیے please لگائیں۔</div>\n<h3>Can</h3>\n<p><b>Can</b> means ability (able to) or permission. After <i>can</i>, use the verb with no -s and no <i>to</i>.</p>\n<p><i>I <b>can swim</b>. She <b>can speak</b> three languages. He <b>can’t (cannot) drive</b>. <b>Can</b> I <b>sit</b> here? <b>Can</b> you <b>help</b> me?</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> can کا مطلب ہے \"سکتا ہے\" یعنی صلاحیت یا اجازت۔ can کے بعد فعل سادہ شکل میں آتا ہے، نہ s نہ to۔ جیسے: She can swim (وہ تیر سکتی ہے)۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>She can speaks English.</s> → <b>She can speak English.</b></li><li><s>I can to drive.</s> → <b>I can drive.</b></li><li><s>Not open the door.</s> → <b>Don’t open the door.</b></li><li><s>Can you to help me?</s> → <b>Can you help me?</b></li></ul>\n<!--EX:FG20-->",
+"exercises": [
+"FG20"
+],
+"new": true
+},
+{
+"slug": "f-read-present",
+"num": "",
+"title": "Reading 1: my day",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>Read the short passage. Then answer the questions. Look for the present simple verbs.</p>\n<div class=\"passage\"><p>My name is Hamid. I am twenty-two years old and I live in Gujranwala with my parents and two sisters. I work in an office in the city. Every day I get up at six o’clock. I offer prayers and then I have breakfast with my family. I usually eat paratha and drink tea. I go to work by bus. The bus takes forty minutes. My office opens at nine. I work on a computer all day. In the evening I study English for one hour, because I want to pass the CSS exam. My younger sister helps me with new words. On Sundays I don’t work. I play cricket with my friends.</p></div>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> یہ ایک سادہ عبارت ہے۔ اسے دھیان سے پڑھیں، پھر سوالات کے جواب دیں۔ مشکل لفظ: offer prayers = نماز پڑھنا، takes forty minutes = چالیس منٹ لگتے ہیں۔</div>\n<!--EX:FR1-->",
+"exercises": [
+"FR1"
+],
+"new": true
+},
+{
+"slug": "f-test-3",
+"num": "",
+"title": "Level 3 test: the present",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>This test checks Level 3: present simple, present continuous, instructions and <i>can</i>. Aim for 60% or more.</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> یہ ٹیسٹ لیول 3 پر ہے: present simple، present continuous، حکم اور can۔</div>\n<!--EX:FT3-->",
+"exercises": [
+"FT3"
+],
+"new": true
+},
+{
+"slug": "f-was-were",
+"num": "",
+"title": "Was and were: the past of am, is, are",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>The past of <b>am</b> and <b>is</b> is <b>was</b>. The past of <b>are</b> is <b>were</b>.</p>\n<table class=\"ftab\"><thead><tr><th>Now</th><th>Past</th><th>Example</th><th lang=\"ur\">اردو</th></tr></thead><tbody>\n<tr><td>I am</td><td>I was</td><td>I was at home yesterday.</td><td lang=\"ur\" dir=\"rtl\">میں کل گھر پر تھا۔</td></tr>\n<tr><td>he / she / it is</td><td>he / she / it was</td><td>She was ill last week.</td><td lang=\"ur\" dir=\"rtl\">وہ پچھلے ہفتے بیمار تھی۔</td></tr>\n<tr><td>you / we / they are</td><td>you / we / they were</td><td>They were in Murree in June.</td><td lang=\"ur\" dir=\"rtl\">وہ جون میں مری میں تھے۔</td></tr></tbody></table>\n<p>Negative: <i>was not (wasn’t), were not (weren’t)</i>. Question: <i><b>Was</b> he at school? <b>Were</b> you happy?</i></p>\n<p>Past time words: <i>yesterday, last night, last week, last year, two days ago, in 2020, then</i>.</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> ماضی میں am اور is کی جگہ was، اور are کی جگہ were آتا ہے۔ اردو کا \"تھا، تھی، تھے\"۔ ماضی کے الفاظ: yesterday (کل)، last week (پچھلے ہفتے)، ago (پہلے)۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>I were tired.</s> → <b>I was tired.</b></li><li><s>They was at the wedding.</s> → <b>They were at the wedding.</b></li><li><s>He is ill yesterday.</s> → <b>He was ill yesterday.</b></li><li><s>You was right.</s> → <b>You were right.</b></li></ul>\n<!--EX:FG21-->",
+"exercises": [
+"FG21"
+],
+"new": true
+},
+{
+"slug": "f-past-simple-regular",
+"num": "",
+"title": "Past simple: regular verbs (-ed)",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>Use the <b>past simple</b> for an action that started and finished in the past. Most verbs add <b>-ed</b>, and the same form is used for every person (I, you, he, she, we, they).</p>\n<p><i>I <b>worked</b> late yesterday. She <b>cooked</b> dinner. They <b>played</b> hockey last Sunday.</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> ماضی کے مکمل کام کے لیے زیادہ تر افعال پر ed لگتا ہے، اور یہ ہر شخص کے لیے ایک جیسا ہوتا ہے۔ جیسے: میں نے کل کام کیا = I worked yesterday۔</div>\n<table class=\"ftab\"><thead><tr><th>Rule</th><th>Verb</th><th>Past</th></tr></thead><tbody>\n<tr><td>Most verbs: add -ed</td><td>work, play, watch</td><td>worked, played, watched</td></tr>\n<tr><td>Ends in -e: add -d</td><td>live, like, arrive</td><td>lived, liked, arrived</td></tr>\n<tr><td>Consonant + y: -ied</td><td>study, carry, try</td><td>studied, carried, tried</td></tr>\n<tr><td>Short verb, one vowel + one consonant: double</td><td>stop, plan, drop</td><td>stopped, planned, dropped</td></tr></tbody></table>\n<h3>Negatives and questions: did</h3>\n<p>Use <b>did</b> for every person, and then the plain verb (no -ed): <i>I <b>didn’t work</b>. <b>Did</b> she <b>cook</b>? Where <b>did</b> you <b>live</b>?</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> منفی اور سوال کے لیے ہر شخص کے ساتھ did آتا ہے اور اس کے بعد فعل سادہ شکل میں، بغیر ed۔ جیسے: Did you watch the match? (کیا آپ نے میچ دیکھا؟)</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>I didn’t worked.</s> → <b>I didn’t work.</b></li><li><s>Did she called you?</s> → <b>Did she call you?</b></li><li><s>He studyed hard.</s> → <b>He studied hard.</b></li><li><s>The car stoped.</s> → <b>The car stopped.</b></li><li><s>I watch a film yesterday.</s> → <b>I watched a film yesterday.</b></li></ul>\n<!--EX:FG22--><!--EX:FG23-->",
+"exercises": [
+"FG22",
+"FG23"
+],
+"new": true
+},
+{
+"slug": "f-irregular-verbs",
+"num": "",
+"title": "Past simple: irregular verbs",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>Many common verbs do not take -ed. Their past form is different, and you must learn it. Learn ten a day.</p>\n<table class=\"ftab\"><thead><tr><th>Verb</th><th>Past</th><th>Verb</th><th>Past</th><th>Verb</th><th>Past</th></tr></thead><tbody>\n<tr><td>be</td><td>was / were</td><td>go</td><td>went</td><td>come</td><td>came</td></tr>\n<tr><td>have</td><td>had</td><td>do</td><td>did</td><td>make</td><td>made</td></tr>\n<tr><td>see</td><td>saw</td><td>get</td><td>got</td><td>give</td><td>gave</td></tr>\n<tr><td>take</td><td>took</td><td>eat</td><td>ate</td><td>drink</td><td>drank</td></tr>\n<tr><td>write</td><td>wrote</td><td>read</td><td>read (said “red”)</td><td>speak</td><td>spoke</td></tr>\n<tr><td>buy</td><td>bought</td><td>bring</td><td>brought</td><td>think</td><td>thought</td></tr>\n<tr><td>teach</td><td>taught</td><td>catch</td><td>caught</td><td>find</td><td>found</td></tr>\n<tr><td>know</td><td>knew</td><td>leave</td><td>left</td><td>meet</td><td>met</td></tr>\n<tr><td>sit</td><td>sat</td><td>stand</td><td>stood</td><td>run</td><td>ran</td></tr>\n<tr><td>tell</td><td>told</td><td>say</td><td>said</td><td>sell</td><td>sold</td></tr>\n<tr><td>put</td><td>put</td><td>cut</td><td>cut</td><td>pay</td><td>paid</td></tr>\n<tr><td>begin</td><td>began</td><td>forget</td><td>forgot</td><td>lose</td><td>lost</td></tr>\n<tr><td>sleep</td><td>slept</td><td>feel</td><td>felt</td><td>keep</td><td>kept</td></tr>\n<tr><td>win</td><td>won</td><td>break</td><td>broke</td><td>fall</td><td>fell</td></tr></tbody></table>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> یہ بے قاعدہ (irregular) افعال ہیں جن کے ماضی پر ed نہیں لگتا، انہیں یاد کرنا پڑتا ہے۔ روز دس فعل یاد کریں۔ یاد رکھیں: did کے بعد ہمیشہ سادہ شکل آتی ہے: Did you go? (کیا تم گئے؟)، Did you went? نہیں۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>I goed to school.</s> → <b>I went to school.</b></li><li><s>She buyed a dress.</s> → <b>She bought a dress.</b></li><li><s>Did you went?</s> → <b>Did you go?</b></li><li><s>He teached us.</s> → <b>He taught us.</b></li><li><s>I didn’t saw him.</s> → <b>I didn’t see him.</b></li></ul>\n<!--EX:FG24--><!--EX:FG25-->",
+"exercises": [
+"FG24",
+"FG25"
+],
+"new": true
+},
+{
+"slug": "f-past-continuous",
+"num": "",
+"title": "Past continuous: was doing, were doing",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>Use the <b>past continuous</b> for an action that was going on at a time in the past. Form: <b>was / were + verb-ing</b>.</p>\n<p><i>At nine last night I <b>was watching</b> TV. They <b>were sleeping</b> when the phone rang.</i></p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> ماضی میں کسی وقت جاری کام کے لیے was/were کے ساتھ ing لگائیں۔ اردو کا \"رہا تھا، رہے تھے\"۔ جیسے: میں ٹی وی دیکھ رہا تھا = I was watching TV۔</div>\n<h3>Past continuous + past simple</h3>\n<p>A longer action (past continuous) is interrupted by a short action (past simple): <i>I <b>was walking</b> home <b>when</b> it <b>started</b> to rain. <b>While</b> she <b>was cooking</b>, the lights <b>went</b> out.</i></p>\n<p><i>When</i> usually goes with the short action; <i>while</i> goes with the longer action.</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> لمبا جاری کام past continuous میں اور اچانک ہونے والا چھوٹا کام past simple میں۔ جیسے: میں گھر جا رہا تھا جب بارش شروع ہوئی۔</div>\n<h3>Common mistakes</h3><ul class=\"fmist\"><li><s>I was watch TV.</s> → <b>I was watching TV.</b></li><li><s>They was playing.</s> → <b>They were playing.</b></li><li><s>When I was reaching home, it rained.</s> → <b>When I reached home, it was raining.</b></li><li><s>While I walked, I was seeing a snake.</s> → <b>While I was walking, I saw a snake.</b></li></ul>\n<!--EX:FG26-->",
+"exercises": [
+"FG26"
+],
+"new": true
+},
+{
+"slug": "f-read-past",
+"num": "",
+"title": "Reading 2: a trip to Murree",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>Read the passage. It tells a story in the past. Then answer the questions.</p>\n<div class=\"passage\"><p>Last summer, my family went to Murree for three days. We left Lahore early in the morning and travelled by car. My father drove, and my mother made sandwiches for the journey. We reached Murree in the afternoon. It was cool and cloudy. On the first evening we walked on the Mall Road and ate hot corn. The next day we took the chair lift at Patriata. While we were going up, it started to rain, and my little brother was afraid. But the view was beautiful. On the last day we bought shawls for my grandmother. We came back home tired but very happy.</p></div>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> یہ ماضی کی ایک کہانی ہے۔ ماضی کے افعال پر غور کریں: went, left, drove, made, reached۔ مشکل لفظ: journey = سفر، view = منظر، afraid = ڈرا ہوا۔</div>\n<!--EX:FR2-->",
+"exercises": [
+"FR2"
+],
+"new": true
+},
+{
+"slug": "f-test-4",
+"num": "",
+"title": "Level 4 test: the past",
+"part": "Foundation",
+"kind": "notes",
+"html": "<p>This test checks Level 4: was/were, regular and irregular past simple, did in questions and negatives, and the past continuous. Aim for 60% or more.</p>\n<div class=\"urh\" lang=\"ur\" dir=\"rtl\"><b>اردو میں سمجھیں:</b> یہ ٹیسٹ لیول 4 پر ہے: was/were، ماضی کے باقاعدہ اور بے قاعدہ افعال، did اور past continuous۔</div>\n<!--EX:FT4-->",
+"exercises": [
+"FT4"
+],
+"new": true
 }
 ],
 "exercises": {
@@ -9245,6 +9521,4342 @@
 "model": "",
 "max": 0,
 "chapter": "model-outlines"
+},
+"FG1": {
+"id": "FG1",
+"title": "One or many?",
+"area": "Grammar",
+"ins": "<p>Choose the correct word for each sentence.</p>",
+"passage": "",
+"items": [
+"<p>I have two (book / books).</p>",
+"<p>She has one (pen / pens).</p>",
+"<p>There are three (child / children) in the room.</p>",
+"<p>He bought five (box / boxes).</p>",
+"<p>My father has many (friend / friends).</p>",
+"<p>This is a big (city / cities).</p>",
+"<p>Two (man / men) are standing outside.</p>",
+"<p>The (baby / babies) are sleeping.</p>",
+"<p>I brush my (tooth / teeth) every morning.</p>",
+"<p>A lot of (people / peoples) came to the meeting.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"books",
+"pen",
+"children",
+"boxes",
+"friends",
+"city",
+"men",
+"babies",
+"teeth",
+"people"
+],
+"accept": [
+[
+"books"
+],
+[
+"pen"
+],
+[
+"children"
+],
+[
+"boxes"
+],
+[
+"friends"
+],
+[
+"city"
+],
+[
+"men"
+],
+[
+"babies"
+],
+[
+"teeth"
+],
+[
+"people"
+]
+],
+"iopts": [
+[
+[
+"book",
+"books"
+]
+],
+[
+[
+"pen",
+"pens"
+]
+],
+[
+[
+"child",
+"children"
+]
+],
+[
+[
+"box",
+"boxes"
+]
+],
+[
+[
+"friend",
+"friends"
+]
+],
+[
+[
+"city",
+"cities"
+]
+],
+[
+[
+"man",
+"men"
+]
+],
+[
+[
+"baby",
+"babies"
+]
+],
+[
+[
+"tooth",
+"teeth"
+]
+],
+[
+[
+"people",
+"peoples"
+]
+]
+],
+"max": 10,
+"chapter": "f-nouns-plurals",
+"foundation": true
+},
+"FG2": {
+"id": "FG2",
+"title": "Write the plural",
+"area": "Grammar",
+"ins": "<p>Write the plural (many) form of the word in brackets.</p>",
+"passage": "",
+"items": [
+"<p>one bus, two ______ (bus)</p>",
+"<p>one lady, three ______ (lady)</p>",
+"<p>one boy, four ______ (boy)</p>",
+"<p>one leaf, many ______ (leaf)</p>",
+"<p>one woman, two ______ (woman)</p>",
+"<p>one watch, two ______ (watch)</p>",
+"<p>one foot, two ______ (foot)</p>",
+"<p>one day, seven ______ (day)</p>",
+"<p>one knife, six ______ (knife)</p>",
+"<p>one sheep, ten ______ (sheep)</p>"
+],
+"kind": "items",
+"mode": "fill",
+"answers": [
+"buses",
+"ladies",
+"boys",
+"leaves",
+"women",
+"watches",
+"feet",
+"days",
+"knives",
+"sheep"
+],
+"accept": [
+[
+"buses"
+],
+[
+"ladies"
+],
+[
+"boys"
+],
+[
+"leaves"
+],
+[
+"women"
+],
+[
+"watches"
+],
+[
+"feet"
+],
+[
+"days"
+],
+[
+"knives"
+],
+[
+"sheep"
+]
+],
+"max": 10,
+"chapter": "f-nouns-plurals",
+"foundation": true
+},
+"FG3": {
+"id": "FG3",
+"title": "Choose the right pronoun",
+"area": "Grammar",
+"ins": "<p>Choose the correct word.</p>",
+"passage": "",
+"items": [
+"<p>Ahmed is a student. (He / She) studies at the college.</p>",
+"<p>Sara is my cousin. (He / She) lives in Karachi.</p>",
+"<p>The door is open. Please close (it / him).</p>",
+"<p>My parents are kind. I love (they / them).</p>",
+"<p>(I / Me) am a teacher.</p>",
+"<p>Can you help (we / us)?</p>",
+"<p>This is Bilal and this is (his / he) bike.</p>",
+"<p>We have a cat. (Its / It) name is Billu.</p>",
+"<p>Ayesha and (I / me) went to the bank.</p>",
+"<p>The book is for (she / her).</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"He",
+"She",
+"it",
+"them",
+"I",
+"us",
+"his",
+"Its",
+"I",
+"her"
+],
+"accept": [
+[
+"He"
+],
+[
+"She"
+],
+[
+"it"
+],
+[
+"them"
+],
+[
+"I"
+],
+[
+"us"
+],
+[
+"his"
+],
+[
+"Its"
+],
+[
+"I"
+],
+[
+"her"
+]
+],
+"iopts": [
+[
+[
+"He",
+"She"
+]
+],
+[
+[
+"He",
+"She"
+]
+],
+[
+[
+"it",
+"him"
+]
+],
+[
+[
+"they",
+"them"
+]
+],
+[
+[
+"I",
+"Me"
+]
+],
+[
+[
+"we",
+"us"
+]
+],
+[
+[
+"his",
+"he"
+]
+],
+[
+[
+"Its",
+"It"
+]
+],
+[
+[
+"I",
+"me"
+]
+],
+[
+[
+"she",
+"her"
+]
+]
+],
+"max": 10,
+"chapter": "f-pronouns",
+"foundation": true
+},
+"FG4": {
+"id": "FG4",
+"title": "Fill in the pronoun",
+"area": "Grammar",
+"ins": "<p>Write one pronoun from the table to replace the words in brackets.</p>",
+"passage": "",
+"items": [
+"<p>______ is a good player. (Imran)</p>",
+"<p>______ are in the garden. (The children)</p>",
+"<p>I saw ______ at the market. (Zainab)</p>",
+"<p>______ is very hot today. (The weather)</p>",
+"<p>My brother and I play cricket. ______ play every evening.</p>",
+"<p>The teacher called ______. (my friends and me)</p>",
+"<p>This is ______ house. (belonging to me)</p>",
+"<p>Those are ______ shoes. (belonging to them)</p>",
+"<p>Please give the letter to ______. (Mr Khan)</p>",
+"<p>Is this ______ bag? (belonging to you)</p>"
+],
+"kind": "items",
+"mode": "fill",
+"answers": [
+"He",
+"They",
+"her",
+"It",
+"We",
+"us",
+"my",
+"their",
+"him",
+"your"
+],
+"accept": [
+[
+"He",
+"he"
+],
+[
+"They",
+"they"
+],
+[
+"her"
+],
+[
+"It",
+"it"
+],
+[
+"We",
+"we"
+],
+[
+"us"
+],
+[
+"my"
+],
+[
+"their"
+],
+[
+"him"
+],
+[
+"your"
+]
+],
+"max": 10,
+"chapter": "f-pronouns",
+"foundation": true
+},
+"FG5": {
+"id": "FG5",
+"title": "Am, is or are?",
+"area": "Grammar",
+"ins": "<p>Choose the correct form.</p>",
+"passage": "",
+"items": [
+"<p>I (am / is / are) hungry.</p>",
+"<p>The water (am / is / are) cold.</p>",
+"<p>We (am / is / are) friends.</p>",
+"<p>My brothers (am / is / are) in school.</p>",
+"<p>It (am / is / are) a nice day.</p>",
+"<p>You (am / is / are) very kind.</p>",
+"<p>Ali and Sana (am / is / are) cousins.</p>",
+"<p>The book (am / is / are) on the table.</p>",
+"<p>(Am / Is / Are) they at home?</p>",
+"<p>She (am not / is not / are not) a nurse.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"am",
+"is",
+"are",
+"are",
+"is",
+"are",
+"are",
+"is",
+"Are",
+"is not"
+],
+"accept": [
+[
+"am"
+],
+[
+"is"
+],
+[
+"are"
+],
+[
+"are"
+],
+[
+"is"
+],
+[
+"are"
+],
+[
+"are"
+],
+[
+"is"
+],
+[
+"Are"
+],
+[
+"is not"
+]
+],
+"iopts": [
+[
+[
+"am",
+"is",
+"are"
+]
+],
+[
+[
+"am",
+"is",
+"are"
+]
+],
+[
+[
+"am",
+"is",
+"are"
+]
+],
+[
+[
+"am",
+"is",
+"are"
+]
+],
+[
+[
+"am",
+"is",
+"are"
+]
+],
+[
+[
+"am",
+"is",
+"are"
+]
+],
+[
+[
+"am",
+"is",
+"are"
+]
+],
+[
+[
+"am",
+"is",
+"are"
+]
+],
+[
+[
+"Am",
+"Is",
+"Are"
+]
+],
+[
+[
+"am not",
+"is not",
+"are not"
+]
+]
+],
+"max": 10,
+"chapter": "f-to-be",
+"foundation": true
+},
+"FG6": {
+"id": "FG6",
+"title": "Fill in am, is or are",
+"area": "Grammar",
+"ins": "<p>Write am, is or are (add not where the sentence says so).</p>",
+"passage": "",
+"items": [
+"<p>My name ______ Hina.</p>",
+"<p>I ______ twenty years old.</p>",
+"<p>These apples ______ fresh.</p>",
+"<p>The bus ______ late today.</p>",
+"<p>______ you a student?</p>",
+"<p>Lahore ______ a big city.</p>",
+"<p>We ______ not tired.</p>",
+"<p>______ the doctor in his room?</p>",
+"<p>My shoes ______ new.</p>",
+"<p>I ______ not angry with you.</p>"
+],
+"kind": "items",
+"mode": "fill",
+"answers": [
+"is",
+"am",
+"are",
+"is",
+"Are",
+"is",
+"are",
+"Is",
+"are",
+"am"
+],
+"accept": [
+[
+"is"
+],
+[
+"am"
+],
+[
+"are"
+],
+[
+"is"
+],
+[
+"Are",
+"are"
+],
+[
+"is"
+],
+[
+"are"
+],
+[
+"Is",
+"is"
+],
+[
+"are"
+],
+[
+"am"
+]
+],
+"max": 10,
+"chapter": "f-to-be",
+"foundation": true
+},
+"FG7": {
+"id": "FG7",
+"title": "This, that, these or those?",
+"area": "Grammar",
+"ins": "<p>Choose the right word. Near means close to the speaker.</p>",
+"passage": "",
+"items": [
+"<p>(This / These) is my mobile phone. (near)</p>",
+"<p>(That / Those) mountains are very high. (far)</p>",
+"<p>(These / This) shoes are comfortable. (near)</p>",
+"<p>Look at (that / those) bird on the roof! (far)</p>",
+"<p>(This / These) are my sisters. (near)</p>",
+"<p>Is (this / these) your bag? (near)</p>",
+"<p>(That / Those) is our school. (far)</p>",
+"<p>(These / Those) trees in the distance are old. (far)</p>",
+"<p>I like (this / these) song. (near)</p>",
+"<p>Who are (that / those) men over there? (far)</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"This",
+"Those",
+"These",
+"that",
+"These",
+"this",
+"That",
+"Those",
+"this",
+"those"
+],
+"accept": [
+[
+"This"
+],
+[
+"Those"
+],
+[
+"These"
+],
+[
+"that"
+],
+[
+"These"
+],
+[
+"this"
+],
+[
+"That"
+],
+[
+"Those"
+],
+[
+"this"
+],
+[
+"those"
+]
+],
+"iopts": [
+[
+[
+"This",
+"These"
+]
+],
+[
+[
+"That",
+"Those"
+]
+],
+[
+[
+"These",
+"This"
+]
+],
+[
+[
+"that",
+"those"
+]
+],
+[
+[
+"This",
+"These"
+]
+],
+[
+[
+"this",
+"these"
+]
+],
+[
+[
+"That",
+"Those"
+]
+],
+[
+[
+"These",
+"Those"
+]
+],
+[
+[
+"this",
+"these"
+]
+],
+[
+[
+"that",
+"those"
+]
+]
+],
+"max": 10,
+"chapter": "f-this-that-there",
+"foundation": true
+},
+"FG8": {
+"id": "FG8",
+"title": "There is or there are?",
+"area": "Grammar",
+"ins": "<p>Choose the correct words.</p>",
+"passage": "",
+"items": [
+"<p>(There is / There are) a mosque in our street.</p>",
+"<p>(There is / There are) five rooms in the house.</p>",
+"<p>(There is / There are) some milk in the fridge.</p>",
+"<p>(There is / There are) many students in the library.</p>",
+"<p>(Is there / Are there) a bus to Islamabad?</p>",
+"<p>(Is there / Are there) any questions?</p>",
+"<p>(There is / There are) a problem with my phone.</p>",
+"<p>(There is / There are) no chairs in the room.</p>",
+"<p>(There is / There are) two banks near the market.</p>",
+"<p>(There is / There are) water on the floor.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"There is",
+"There are",
+"There is",
+"There are",
+"Is there",
+"Are there",
+"There is",
+"There are",
+"There are",
+"There is"
+],
+"accept": [
+[
+"There is"
+],
+[
+"There are"
+],
+[
+"There is"
+],
+[
+"There are"
+],
+[
+"Is there"
+],
+[
+"Are there"
+],
+[
+"There is"
+],
+[
+"There are"
+],
+[
+"There are"
+],
+[
+"There is"
+]
+],
+"iopts": [
+[
+[
+"There is",
+"There are"
+]
+],
+[
+[
+"There is",
+"There are"
+]
+],
+[
+[
+"There is",
+"There are"
+]
+],
+[
+[
+"There is",
+"There are"
+]
+],
+[
+[
+"Is there",
+"Are there"
+]
+],
+[
+[
+"Is there",
+"Are there"
+]
+],
+[
+[
+"There is",
+"There are"
+]
+],
+[
+[
+"There is",
+"There are"
+]
+],
+[
+[
+"There is",
+"There are"
+]
+],
+[
+[
+"There is",
+"There are"
+]
+]
+],
+"max": 10,
+"chapter": "f-this-that-there",
+"foundation": true
+},
+"FG9": {
+"id": "FG9",
+"title": "Have or has?",
+"area": "Grammar",
+"ins": "<p>Choose the correct word.</p>",
+"passage": "",
+"items": [
+"<p>I (have / has) a new phone.</p>",
+"<p>My sister (have / has) long hair.</p>",
+"<p>We (have / has) a test tomorrow.</p>",
+"<p>The car (have / has) four doors.</p>",
+"<p>They (have / has) three children.</p>",
+"<p>Ali (have / has) a fever.</p>",
+"<p>Does she (have / has) a laptop?</p>",
+"<p>He doesn’t (have / has) money.</p>",
+"<p>You (have / has) a nice smile.</p>",
+"<p>Our city (have / has) many parks.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"have",
+"has",
+"have",
+"has",
+"have",
+"has",
+"have",
+"have",
+"have",
+"has"
+],
+"accept": [
+[
+"have"
+],
+[
+"has"
+],
+[
+"have"
+],
+[
+"has"
+],
+[
+"have"
+],
+[
+"has"
+],
+[
+"have"
+],
+[
+"have"
+],
+[
+"have"
+],
+[
+"has"
+]
+],
+"iopts": [
+[
+[
+"have",
+"has"
+]
+],
+[
+[
+"have",
+"has"
+]
+],
+[
+[
+"have",
+"has"
+]
+],
+[
+[
+"have",
+"has"
+]
+],
+[
+[
+"have",
+"has"
+]
+],
+[
+[
+"have",
+"has"
+]
+],
+[
+[
+"have",
+"has"
+]
+],
+[
+[
+"have",
+"has"
+]
+],
+[
+[
+"have",
+"has"
+]
+],
+[
+[
+"have",
+"has"
+]
+]
+],
+"max": 10,
+"chapter": "f-have-has",
+"foundation": true
+},
+"FT1": {
+"id": "FT1",
+"title": "Level 1 test (20 questions)",
+"area": "Grammar",
+"ins": "<p>Choose the correct answer.</p>",
+"passage": "",
+"items": [
+"<p>Two ______ are playing in the park.: (a) childs (b) childrens (c) child (d) children</p>",
+"<p>I ______ a student.: (a) is (b) be (c) are (d) am</p>",
+"<p>The books ______ on the shelf.: (a) is (b) has (c) are (d) am</p>",
+"<p>Sara is my friend. ______ is very clever.: (a) She (b) It (c) They (d) He</p>",
+"<p>Please give the keys to ______.: (a) my (b) I (c) mine (d) me</p>",
+"<p>______ is my house over there. (far, one): (a) These (b) Those (c) This (d) That</p>",
+"<p>______ a school near the mosque.: (a) There are (b) They are (c) It is (d) There is</p>",
+"<p>My brother ______ a motorbike.: (a) has (b) are (c) is (d) have</p>",
+"<p>Does she ______ a car?: (a) having (b) has (c) is (d) have</p>",
+"<p>One box, two ______.: (a) boxies (b) boxs (c) box (d) boxes</p>",
+"<p>______ you ready?: (a) Is (b) Am (c) Be (d) Are</p>",
+"<p>He ______ not at home today.: (a) be (b) is (c) are (d) am</p>",
+"<p>These ______ my shoes.: (a) is (b) has (c) am (d) are</p>",
+"<p>We love our teacher. She helps ______.: (a) ours (b) us (c) we (d) our</p>",
+"<p>One city, many ______.: (a) citys (b) cities (c) cityes (d) city</p>",
+"<p>______ there any milk?: (a) Are (b) Is (c) Has (d) Am</p>",
+"<p>This is Ahmed and that is ______ bicycle.: (a) his (b) her (c) him (d) he</p>",
+"<p>They ______ two cows and a goat.: (a) is (b) has (c) having (d) have</p>",
+"<p>Many ______ came to the wedding.: (a) people (b) persons (c) peoplee (d) peoples</p>",
+"<p>______ are my books. (near, many): (a) That (b) This (c) These (d) Those</p>"
+],
+"kind": "items",
+"mode": "letter",
+"iopts": [
+[
+"childs",
+"childrens",
+"child",
+"children"
+],
+[
+"is",
+"be",
+"are",
+"am"
+],
+[
+"is",
+"has",
+"are",
+"am"
+],
+[
+"She",
+"It",
+"They",
+"He"
+],
+[
+"my",
+"I",
+"mine",
+"me"
+],
+[
+"These",
+"Those",
+"This",
+"That"
+],
+[
+"There are",
+"They are",
+"It is",
+"There is"
+],
+[
+"has",
+"are",
+"is",
+"have"
+],
+[
+"having",
+"has",
+"is",
+"have"
+],
+[
+"boxies",
+"boxs",
+"box",
+"boxes"
+],
+[
+"Is",
+"Am",
+"Be",
+"Are"
+],
+[
+"be",
+"is",
+"are",
+"am"
+],
+[
+"is",
+"has",
+"am",
+"are"
+],
+[
+"ours",
+"us",
+"we",
+"our"
+],
+[
+"citys",
+"cities",
+"cityes",
+"city"
+],
+[
+"Are",
+"Is",
+"Has",
+"Am"
+],
+[
+"his",
+"her",
+"him",
+"he"
+],
+[
+"is",
+"has",
+"having",
+"have"
+],
+[
+"people",
+"persons",
+"peoplee",
+"peoples"
+],
+[
+"That",
+"This",
+"These",
+"Those"
+]
+],
+"answers": [
+"d",
+"d",
+"c",
+"a",
+"d",
+"d",
+"d",
+"a",
+"d",
+"d",
+"d",
+"b",
+"d",
+"b",
+"b",
+"b",
+"a",
+"d",
+"a",
+"c"
+],
+"accept": [
+[
+"d"
+],
+[
+"d"
+],
+[
+"c"
+],
+[
+"a"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"a"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"b"
+],
+[
+"d"
+],
+[
+"b"
+],
+[
+"b"
+],
+[
+"b"
+],
+[
+"a"
+],
+[
+"d"
+],
+[
+"a"
+],
+[
+"c"
+]
+],
+"max": 20,
+"chapter": "f-test-1",
+"foundation": true
+},
+"FG10": {
+"id": "FG10",
+"title": "Choose the sentence in the right order",
+"area": "Grammar",
+"ins": "<p>Pick the correct English sentence.</p>",
+"passage": "",
+"items": [
+"<p>Meaning: میں چائے پیتا ہوں۔: (a) Drink I tea. (b) Tea I drink. (c) I drink tea. (d) I tea drink.</p>",
+"<p>Meaning: وہ اخبار پڑھتی ہے۔: (a) Reads she the newspaper. (b) She the newspaper reads. (c) The newspaper she reads. (d) She reads the newspaper.</p>",
+"<p>Meaning: ہمارے پاس ایک بڑا گھر ہے۔: (a) We a big house have. (b) We have a house big. (c) We have a big house. (d) A big house we have.</p>",
+"<p>Meaning: وہ ہر روز اسکول جاتے ہیں۔: (a) They go to school every day. (b) They to school go every day. (c) They go every day to school. (d) Every day they school go.</p>",
+"<p>Meaning: میرے بھائی کرکٹ کھیلتے ہیں۔: (a) My brothers play cricket. (b) Cricket my brothers play. (c) My brothers cricket play. (d) Play my brothers cricket.</p>",
+"<p>Meaning: یہ ایک اچھی کتاب ہے۔: (a) This a good book is. (b) This is a good book. (c) Good book this is. (d) This is a book good.</p>",
+"<p>Meaning: علی نے ایک خط لکھا۔: (a) Wrote Ali a letter. (b) Ali wrote a letter. (c) A letter Ali wrote. (d) Ali a letter wrote.</p>",
+"<p>Meaning: میں شام کو پارک میں چلتا ہوں۔: (a) I walk in the park in the evening. (b) I walk in the evening in the park. (c) In the park I in the evening walk. (d) I in the evening walk in the park.</p>",
+"<p>Meaning: وہ نئی گاڑیاں ہیں۔: (a) Those are cars new. (b) Those new are cars. (c) Those are new cars. (d) Those are news cars.</p>",
+"<p>Meaning: استاد طلبہ کی مدد کرتے ہیں۔: (a) Helps the teacher the students. (b) The teacher helps the students. (c) The students the teacher helps. (d) The teacher the students helps.</p>"
+],
+"kind": "items",
+"mode": "letter",
+"iopts": [
+[
+"Drink I tea.",
+"Tea I drink.",
+"I drink tea.",
+"I tea drink."
+],
+[
+"Reads she the newspaper.",
+"She the newspaper reads.",
+"The newspaper she reads.",
+"She reads the newspaper."
+],
+[
+"We a big house have.",
+"We have a house big.",
+"We have a big house.",
+"A big house we have."
+],
+[
+"They go to school every day.",
+"They to school go every day.",
+"They go every day to school.",
+"Every day they school go."
+],
+[
+"My brothers play cricket.",
+"Cricket my brothers play.",
+"My brothers cricket play.",
+"Play my brothers cricket."
+],
+[
+"This a good book is.",
+"This is a good book.",
+"Good book this is.",
+"This is a book good."
+],
+[
+"Wrote Ali a letter.",
+"Ali wrote a letter.",
+"A letter Ali wrote.",
+"Ali a letter wrote."
+],
+[
+"I walk in the park in the evening.",
+"I walk in the evening in the park.",
+"In the park I in the evening walk.",
+"I in the evening walk in the park."
+],
+[
+"Those are cars new.",
+"Those new are cars.",
+"Those are new cars.",
+"Those are news cars."
+],
+[
+"Helps the teacher the students.",
+"The teacher helps the students.",
+"The students the teacher helps.",
+"The teacher the students helps."
+]
+],
+"answers": [
+"c",
+"d",
+"c",
+"a",
+"a",
+"b",
+"b",
+"a",
+"c",
+"b"
+],
+"accept": [
+[
+"c"
+],
+[
+"d"
+],
+[
+"c"
+],
+[
+"a"
+],
+[
+"a"
+],
+[
+"b"
+],
+[
+"b"
+],
+[
+"a"
+],
+[
+"c"
+],
+[
+"b"
+]
+],
+"max": 10,
+"chapter": "f-word-order",
+"foundation": true
+},
+"FG11": {
+"id": "FG11",
+"title": "Where does the describing word go?",
+"area": "Grammar",
+"ins": "<p>Choose the correct phrase.</p>",
+"passage": "",
+"items": [
+"<p>I bought (a new phone / a phone new).</p>",
+"<p>She has (hair long / long hair).</p>",
+"<p>They live in (an old house / a house old).</p>",
+"<p>These are (bigs boxes / big boxes).</p>",
+"<p>He is (a man kind / a kind man).</p>",
+"<p>We need (cold water / water cold).</p>",
+"<p>Those are (beautiful flowers / beautifuls flowers).</p>",
+"<p>It was (a day hot / a hot day).</p>",
+"<p>She is (a student clever / a clever student).</p>",
+"<p>I met (two tall men / two talls men).</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"a new phone",
+"long hair",
+"an old house",
+"big boxes",
+"a kind man",
+"cold water",
+"beautiful flowers",
+"a hot day",
+"a clever student",
+"two tall men"
+],
+"accept": [
+[
+"a new phone"
+],
+[
+"long hair"
+],
+[
+"an old house"
+],
+[
+"big boxes"
+],
+[
+"a kind man"
+],
+[
+"cold water"
+],
+[
+"beautiful flowers"
+],
+[
+"a hot day"
+],
+[
+"a clever student"
+],
+[
+"two tall men"
+]
+],
+"iopts": [
+[
+[
+"a new phone",
+"a phone new"
+]
+],
+[
+[
+"hair long",
+"long hair"
+]
+],
+[
+[
+"an old house",
+"a house old"
+]
+],
+[
+[
+"bigs boxes",
+"big boxes"
+]
+],
+[
+[
+"a man kind",
+"a kind man"
+]
+],
+[
+[
+"cold water",
+"water cold"
+]
+],
+[
+[
+"beautiful flowers",
+"beautifuls flowers"
+]
+],
+[
+[
+"a day hot",
+"a hot day"
+]
+],
+[
+[
+"a student clever",
+"a clever student"
+]
+],
+[
+[
+"two tall men",
+"two talls men"
+]
+]
+],
+"max": 10,
+"chapter": "f-word-order",
+"foundation": true
+},
+"FG12": {
+"id": "FG12",
+"title": "A or an?",
+"area": "Grammar",
+"ins": "<p>Choose a or an. Listen to the first sound of the word.</p>",
+"passage": "",
+"items": [
+"<p>She is (a / an) doctor.</p>",
+"<p>I ate (a / an) orange.</p>",
+"<p>He waited for (a / an) hour.</p>",
+"<p>This is (a / an) easy question.</p>",
+"<p>My uncle teaches at (a / an) university.</p>",
+"<p>It is (a / an) old building.</p>",
+"<p>I have (a / an) umbrella.</p>",
+"<p>She wants (a / an) new dress.</p>",
+"<p>He is (a / an) honest man.</p>",
+"<p>We saw (a / an) elephant at the zoo.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"a",
+"an",
+"an",
+"an",
+"a",
+"an",
+"an",
+"a",
+"an",
+"an"
+],
+"accept": [
+[
+"a"
+],
+[
+"an"
+],
+[
+"an"
+],
+[
+"an"
+],
+[
+"a"
+],
+[
+"an"
+],
+[
+"an"
+],
+[
+"a"
+],
+[
+"an"
+],
+[
+"an"
+]
+],
+"iopts": [
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"a",
+"an"
+]
+]
+],
+"max": 10,
+"chapter": "f-a-an-the",
+"foundation": true
+},
+"FG13": {
+"id": "FG13",
+"title": "A, an, the, or nothing?",
+"area": "Grammar",
+"ins": "<p>Choose the correct word. \"—\" means no word is needed.</p>",
+"passage": "",
+"items": [
+"<p>(A / The) moon is bright tonight.</p>",
+"<p>I bought a pen. (A / The) pen is blue.</p>",
+"<p>She drinks (— / a) milk every day.</p>",
+"<p>He is (an / the) engineer.</p>",
+"<p>Close (a / the) door, please.</p>",
+"<p>(— / The) children like sweets.</p>",
+"<p>Islamabad is (a / the) capital of Pakistan.</p>",
+"<p>I need (a / —) advice.</p>",
+"<p>There is (a / an) bird on the tree.</p>",
+"<p>(A / The) sun is very hot in June.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"The",
+"The",
+"—",
+"an",
+"the",
+"—",
+"the",
+"—",
+"a",
+"The"
+],
+"accept": [
+[
+"The"
+],
+[
+"The"
+],
+[
+"—"
+],
+[
+"an"
+],
+[
+"the"
+],
+[
+"—"
+],
+[
+"the"
+],
+[
+"—"
+],
+[
+"a"
+],
+[
+"The"
+]
+],
+"iopts": [
+[
+[
+"A",
+"The"
+]
+],
+[
+[
+"A",
+"The"
+]
+],
+[
+[
+"—",
+"a"
+]
+],
+[
+[
+"an",
+"the"
+]
+],
+[
+[
+"a",
+"the"
+]
+],
+[
+[
+"—",
+"The"
+]
+],
+[
+[
+"a",
+"the"
+]
+],
+[
+[
+"a",
+"—"
+]
+],
+[
+[
+"a",
+"an"
+]
+],
+[
+[
+"A",
+"The"
+]
+]
+],
+"max": 10,
+"chapter": "f-a-an-the",
+"foundation": true
+},
+"FG14": {
+"id": "FG14",
+"title": "Do, does, don’t or doesn’t?",
+"area": "Grammar",
+"ins": "<p>Choose the correct word.</p>",
+"passage": "",
+"items": [
+"<p>(Do / Does) you speak English?</p>",
+"<p>(Do / Does) your father work in a bank?</p>",
+"<p>I (don’t / doesn’t) eat meat.</p>",
+"<p>She (don’t / doesn’t) watch TV.</p>",
+"<p>Where (do / does) they live?</p>",
+"<p>What (do / does) he want?</p>",
+"<p>We (don’t / doesn’t) have a car.</p>",
+"<p>(Do / Does) it rain a lot here?</p>",
+"<p>My sister (don’t / doesn’t) like cold weather.</p>",
+"<p>Why (do / does) you get up so early?</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"Do",
+"Does",
+"don’t",
+"doesn’t",
+"do",
+"does",
+"don’t",
+"Does",
+"doesn’t",
+"do"
+],
+"accept": [
+[
+"Do"
+],
+[
+"Does"
+],
+[
+"don’t"
+],
+[
+"doesn’t"
+],
+[
+"do"
+],
+[
+"does"
+],
+[
+"don’t"
+],
+[
+"Does"
+],
+[
+"doesn’t"
+],
+[
+"do"
+]
+],
+"iopts": [
+[
+[
+"Do",
+"Does"
+]
+],
+[
+[
+"Do",
+"Does"
+]
+],
+[
+[
+"don’t",
+"doesn’t"
+]
+],
+[
+[
+"don’t",
+"doesn’t"
+]
+],
+[
+[
+"do",
+"does"
+]
+],
+[
+[
+"do",
+"does"
+]
+],
+[
+[
+"don’t",
+"doesn’t"
+]
+],
+[
+[
+"Do",
+"Does"
+]
+],
+[
+[
+"don’t",
+"doesn’t"
+]
+],
+[
+[
+"do",
+"does"
+]
+]
+],
+"max": 10,
+"chapter": "f-questions-negatives",
+"foundation": true
+},
+"FG15": {
+"id": "FG15",
+"title": "Choose the question word",
+"area": "Grammar",
+"ins": "<p>Choose the right question word.</p>",
+"passage": "",
+"items": [
+"<p>(Where / When) do you live? In Faisalabad.</p>",
+"<p>(Who / What) is your name? My name is Asad.</p>",
+"<p>(When / Why) does the shop open? At nine.</p>",
+"<p>(Who / Where) is that man? He is my uncle.</p>",
+"<p>(How / Why) are you late? Because the bus was late.</p>",
+"<p>(How many / How much) sisters do you have? Two.</p>",
+"<p>(How much / How many) is this shirt? Two thousand rupees.</p>",
+"<p>(How / What) do you go to school? By bus.</p>",
+"<p>(What / Where) do you want for lunch? Rice.</p>",
+"<p>(When / Who) is your exam? Next Monday.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"Where",
+"What",
+"When",
+"Who",
+"Why",
+"How many",
+"How much",
+"How",
+"What",
+"When"
+],
+"accept": [
+[
+"Where"
+],
+[
+"What"
+],
+[
+"When"
+],
+[
+"Who"
+],
+[
+"Why"
+],
+[
+"How many"
+],
+[
+"How much"
+],
+[
+"How"
+],
+[
+"What"
+],
+[
+"When"
+]
+],
+"iopts": [
+[
+[
+"Where",
+"When"
+]
+],
+[
+[
+"Who",
+"What"
+]
+],
+[
+[
+"When",
+"Why"
+]
+],
+[
+[
+"Who",
+"Where"
+]
+],
+[
+[
+"How",
+"Why"
+]
+],
+[
+[
+"How many",
+"How much"
+]
+],
+[
+[
+"How much",
+"How many"
+]
+],
+[
+[
+"How",
+"What"
+]
+],
+[
+[
+"What",
+"Where"
+]
+],
+[
+[
+"When",
+"Who"
+]
+]
+],
+"max": 10,
+"chapter": "f-questions-negatives",
+"foundation": true
+},
+"FV1": {
+"id": "FV1",
+"title": "Numbers, days and months",
+"area": "Vocabulary",
+"ins": "<p>Choose the correct word.</p>",
+"passage": "",
+"items": [
+"<p>The day after Monday is (Tuesday / Thursday).</p>",
+"<p>The month after March is (April / August).</p>",
+"<p>40 is (fourty / forty).</p>",
+"<p>12th is (twelveth / twelfth).</p>",
+"<p>Pakistan’s Independence Day is in (August / October).</p>",
+"<p>The day before Sunday is (Saturday / Friday).</p>",
+"<p>3rd is (third / threeth).</p>",
+"<p>The first month of the year is (January / June).</p>",
+"<p>100,000 is one (lakh / million).</p>",
+"<p>9th is (nineth / ninth).</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"Tuesday",
+"April",
+"forty",
+"twelfth",
+"August",
+"Saturday",
+"third",
+"January",
+"lakh",
+"ninth"
+],
+"accept": [
+[
+"Tuesday"
+],
+[
+"April"
+],
+[
+"forty"
+],
+[
+"twelfth"
+],
+[
+"August"
+],
+[
+"Saturday"
+],
+[
+"third"
+],
+[
+"January"
+],
+[
+"lakh"
+],
+[
+"ninth"
+]
+],
+"iopts": [
+[
+[
+"Tuesday",
+"Thursday"
+]
+],
+[
+[
+"April",
+"August"
+]
+],
+[
+[
+"fourty",
+"forty"
+]
+],
+[
+[
+"twelveth",
+"twelfth"
+]
+],
+[
+[
+"August",
+"October"
+]
+],
+[
+[
+"Saturday",
+"Friday"
+]
+],
+[
+[
+"third",
+"threeth"
+]
+],
+[
+[
+"January",
+"June"
+]
+],
+[
+[
+"lakh",
+"million"
+]
+],
+[
+[
+"nineth",
+"ninth"
+]
+]
+],
+"max": 10,
+"chapter": "f-numbers-days-time",
+"foundation": true
+},
+"FV2": {
+"id": "FV2",
+"title": "In, on or at?",
+"area": "Vocabulary",
+"ins": "<p>Choose in, on or at.</p>",
+"passage": "",
+"items": [
+"<p>The class starts (at / on) nine o’clock.</p>",
+"<p>I was born (in / on) 2005.</p>",
+"<p>We meet (on / in) Fridays.</p>",
+"<p>It is very cold (in / at) December.</p>",
+"<p>She reads (in / on) the morning.</p>",
+"<p>The exam is (on / in) 10 January.</p>",
+"<p>I sleep (at / in) night.</p>",
+"<p>My birthday is (in / at) May.</p>",
+"<p>The shop closes (at / on) 10 pm.</p>",
+"<p>We travel (in / on) summer.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"at",
+"in",
+"on",
+"in",
+"in",
+"on",
+"at",
+"in",
+"at",
+"in"
+],
+"accept": [
+[
+"at"
+],
+[
+"in"
+],
+[
+"on"
+],
+[
+"in"
+],
+[
+"in"
+],
+[
+"on"
+],
+[
+"at"
+],
+[
+"in"
+],
+[
+"at"
+],
+[
+"in"
+]
+],
+"iopts": [
+[
+[
+"at",
+"on"
+]
+],
+[
+[
+"in",
+"on"
+]
+],
+[
+[
+"on",
+"in"
+]
+],
+[
+[
+"in",
+"at"
+]
+],
+[
+[
+"in",
+"on"
+]
+],
+[
+[
+"on",
+"in"
+]
+],
+[
+[
+"at",
+"in"
+]
+],
+[
+[
+"in",
+"at"
+]
+],
+[
+[
+"at",
+"on"
+]
+],
+[
+[
+"in",
+"on"
+]
+]
+],
+"max": 10,
+"chapter": "f-numbers-days-time",
+"foundation": true
+},
+"FT2": {
+"id": "FT2",
+"title": "Level 2 test (20 questions)",
+"area": "Grammar",
+"ins": "<p>Choose the correct answer.</p>",
+"passage": "",
+"items": [
+"<p>Which sentence is correct?: (a) Ahmed football plays. (b) Football Ahmed plays. (c) Plays Ahmed football. (d) Ahmed plays football.</p>",
+"<p>Which is correct?: (a) red a car (b) a reds car (c) a red car (d) a car red</p>",
+"<p>She is ______ engineer.: (a) a (b) an (c) the (d) —</p>",
+"<p>I waited for ______ hour.: (a) a (b) one an (c) the (d) an</p>",
+"<p>______ sun sets in the west.: (a) — (b) An (c) The (d) A</p>",
+"<p>______ you like mangoes?: (a) Does (b) Are (c) Do (d) Is</p>",
+"<p>He ______ like spicy food.: (a) not (b) doesn’t (c) don’t (d) isn’t</p>",
+"<p>Does she ______ English well?: (a) spoke (b) speaking (c) speak (d) speaks</p>",
+"<p>______ do you live? In Quetta.: (a) When (b) Why (c) Who (d) Where</p>",
+"<p>______ is your best friend? Hamza.: (a) How (b) Where (c) Who (d) What</p>",
+"<p>______ brothers do you have?: (a) How much (b) How long (c) How old (d) How many</p>",
+"<p>The meeting is ______ Monday.: (a) by (b) at (c) in (d) on</p>",
+"<p>We get up ______ six o’clock.: (a) on (b) in (c) by (d) at</p>",
+"<p>It rains a lot ______ July.: (a) to (b) at (c) on (d) in</p>",
+"<p>8:30 is ______.: (a) thirty eight (b) eight and half (c) half to eight (d) half past eight</p>",
+"<p>Which spelling is correct?: (a) fourty (b) fourthy (c) forthy (d) forty</p>",
+"<p>I drink ______ water every morning.: (a) a (b) the (c) an (d) — (no word)</p>",
+"<p>Which is correct?: (a) We go to school at eight. (b) At eight we school go. (c) We go at eight to school. (d) We to school go at eight.</p>",
+"<p>______ does the train leave? At 4 pm.: (a) Where (b) Who (c) When (d) What</p>",
+"<p>Which is correct?: (a) My father doesn’t works. (b) My father not works. (c) My father doesn’t work. (d) My father don’t work.</p>"
+],
+"kind": "items",
+"mode": "letter",
+"iopts": [
+[
+"Ahmed football plays.",
+"Football Ahmed plays.",
+"Plays Ahmed football.",
+"Ahmed plays football."
+],
+[
+"red a car",
+"a reds car",
+"a red car",
+"a car red"
+],
+[
+"a",
+"an",
+"the",
+"—"
+],
+[
+"a",
+"one an",
+"the",
+"an"
+],
+[
+"—",
+"An",
+"The",
+"A"
+],
+[
+"Does",
+"Are",
+"Do",
+"Is"
+],
+[
+"not",
+"doesn’t",
+"don’t",
+"isn’t"
+],
+[
+"spoke",
+"speaking",
+"speak",
+"speaks"
+],
+[
+"When",
+"Why",
+"Who",
+"Where"
+],
+[
+"How",
+"Where",
+"Who",
+"What"
+],
+[
+"How much",
+"How long",
+"How old",
+"How many"
+],
+[
+"by",
+"at",
+"in",
+"on"
+],
+[
+"on",
+"in",
+"by",
+"at"
+],
+[
+"to",
+"at",
+"on",
+"in"
+],
+[
+"thirty eight",
+"eight and half",
+"half to eight",
+"half past eight"
+],
+[
+"fourty",
+"fourthy",
+"forthy",
+"forty"
+],
+[
+"a",
+"the",
+"an",
+"— (no word)"
+],
+[
+"We go to school at eight.",
+"At eight we school go.",
+"We go at eight to school.",
+"We to school go at eight."
+],
+[
+"Where",
+"Who",
+"When",
+"What"
+],
+[
+"My father doesn’t works.",
+"My father not works.",
+"My father doesn’t work.",
+"My father don’t work."
+]
+],
+"answers": [
+"d",
+"c",
+"b",
+"d",
+"c",
+"c",
+"b",
+"c",
+"d",
+"c",
+"d",
+"d",
+"d",
+"d",
+"d",
+"d",
+"d",
+"a",
+"c",
+"c"
+],
+"accept": [
+[
+"d"
+],
+[
+"c"
+],
+[
+"b"
+],
+[
+"d"
+],
+[
+"c"
+],
+[
+"c"
+],
+[
+"b"
+],
+[
+"c"
+],
+[
+"d"
+],
+[
+"c"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"a"
+],
+[
+"c"
+],
+[
+"c"
+]
+],
+"max": 20,
+"chapter": "f-test-2",
+"foundation": true
+},
+"FG16": {
+"id": "FG16",
+"title": "Choose the right verb",
+"area": "Grammar",
+"ins": "<p>Choose the correct form of the verb.</p>",
+"passage": "",
+"items": [
+"<p>My mother (cook / cooks) very well.</p>",
+"<p>We (live / lives) in Sialkot.</p>",
+"<p>He (watch / watches) the news at nine.</p>",
+"<p>The children (go / goes) to school by van.</p>",
+"<p>She (study / studies) at the university.</p>",
+"<p>It (rain / rains) a lot in July.</p>",
+"<p>I (get / gets) up at six.</p>",
+"<p>My brother (fix / fixes) computers.</p>",
+"<p>Birds (fly / flies) south in winter.</p>",
+"<p>The shop (open / opens) at ten.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"cooks",
+"live",
+"watches",
+"go",
+"studies",
+"rains",
+"get",
+"fixes",
+"fly",
+"opens"
+],
+"accept": [
+[
+"cooks"
+],
+[
+"live"
+],
+[
+"watches"
+],
+[
+"go"
+],
+[
+"studies"
+],
+[
+"rains"
+],
+[
+"get"
+],
+[
+"fixes"
+],
+[
+"fly"
+],
+[
+"opens"
+]
+],
+"iopts": [
+[
+[
+"cook",
+"cooks"
+]
+],
+[
+[
+"live",
+"lives"
+]
+],
+[
+[
+"watch",
+"watches"
+]
+],
+[
+[
+"go",
+"goes"
+]
+],
+[
+[
+"study",
+"studies"
+]
+],
+[
+[
+"rain",
+"rains"
+]
+],
+[
+[
+"get",
+"gets"
+]
+],
+[
+[
+"fix",
+"fixes"
+]
+],
+[
+[
+"fly",
+"flies"
+]
+],
+[
+[
+"open",
+"opens"
+]
+]
+],
+"max": 10,
+"chapter": "f-present-simple",
+"foundation": true
+},
+"FG17": {
+"id": "FG17",
+"title": "Write the verb",
+"area": "Grammar",
+"ins": "<p>Write the verb in brackets in the present simple.</p>",
+"passage": "",
+"items": [
+"<p>Ali ______ English every evening. (learn)</p>",
+"<p>They ______ in a factory. (work)</p>",
+"<p>She ______ her homework after lunch. (do)</p>",
+"<p>My uncle ______ a shop in Rawalpindi. (have)</p>",
+"<p>The baby ______ at night. (cry)</p>",
+"<p>We ______ prayers five times a day. (offer)</p>",
+"<p>The train ______ at 7:30. (leave)</p>",
+"<p>He ______ his car every Sunday. (wash)</p>",
+"<p>You ______ very good English. (speak)</p>",
+"<p>My sister ______ to the gym twice a week. (go)</p>"
+],
+"kind": "items",
+"mode": "fill",
+"answers": [
+"learns",
+"work",
+"does",
+"has",
+"cries",
+"offer",
+"leaves",
+"washes",
+"speak",
+"goes"
+],
+"accept": [
+[
+"learns"
+],
+[
+"work"
+],
+[
+"does"
+],
+[
+"has"
+],
+[
+"cries"
+],
+[
+"offer"
+],
+[
+"leaves"
+],
+[
+"washes"
+],
+[
+"speak"
+],
+[
+"goes"
+]
+],
+"max": 10,
+"chapter": "f-present-simple",
+"foundation": true
+},
+"FG18": {
+"id": "FG18",
+"title": "Write the -ing form",
+"area": "Grammar",
+"ins": "<p>Write the verb with -ing.</p>",
+"passage": "",
+"items": [
+"<p>come → ______</p>",
+"<p>run → ______</p>",
+"<p>play → ______</p>",
+"<p>write → ______</p>",
+"<p>swim → ______</p>",
+"<p>study → ______</p>",
+"<p>lie → ______</p>",
+"<p>make → ______</p>",
+"<p>sit → ______</p>",
+"<p>watch → ______</p>"
+],
+"kind": "items",
+"mode": "fill",
+"answers": [
+"coming",
+"running",
+"playing",
+"writing",
+"swimming",
+"studying",
+"lying",
+"making",
+"sitting",
+"watching"
+],
+"accept": [
+[
+"coming"
+],
+[
+"running"
+],
+[
+"playing"
+],
+[
+"writing"
+],
+[
+"swimming"
+],
+[
+"studying"
+],
+[
+"lying"
+],
+[
+"making"
+],
+[
+"sitting"
+],
+[
+"watching"
+]
+],
+"max": 10,
+"chapter": "f-present-continuous",
+"foundation": true
+},
+"FG19": {
+"id": "FG19",
+"title": "Habit or now?",
+"area": "Grammar",
+"ins": "<p>Choose present simple (habit, fact) or present continuous (now).</p>",
+"passage": "",
+"items": [
+"<p>Look! The bus (comes / is coming).</p>",
+"<p>I (go / am going) to the mosque every Friday.</p>",
+"<p>Please be quiet. The baby (sleeps / is sleeping).</p>",
+"<p>Water (boils / is boiling) at 100°C.</p>",
+"<p>She (watches / is watching) TV right now.</p>",
+"<p>My father usually (drinks / is drinking) green tea.</p>",
+"<p>I (know / am knowing) the answer.</p>",
+"<p>Where are you? I (wait / am waiting) at the gate.</p>",
+"<p>They (play / are playing) cricket every Sunday.</p>",
+"<p>Listen! Someone (knocks / is knocking) at the door.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"is coming",
+"go",
+"is sleeping",
+"boils",
+"is watching",
+"drinks",
+"know",
+"am waiting",
+"play",
+"is knocking"
+],
+"accept": [
+[
+"is coming"
+],
+[
+"go"
+],
+[
+"is sleeping"
+],
+[
+"boils"
+],
+[
+"is watching"
+],
+[
+"drinks"
+],
+[
+"know"
+],
+[
+"am waiting"
+],
+[
+"play"
+],
+[
+"is knocking"
+]
+],
+"iopts": [
+[
+[
+"comes",
+"is coming"
+]
+],
+[
+[
+"go",
+"am going"
+]
+],
+[
+[
+"sleeps",
+"is sleeping"
+]
+],
+[
+[
+"boils",
+"is boiling"
+]
+],
+[
+[
+"watches",
+"is watching"
+]
+],
+[
+[
+"drinks",
+"is drinking"
+]
+],
+[
+[
+"know",
+"am knowing"
+]
+],
+[
+[
+"wait",
+"am waiting"
+]
+],
+[
+[
+"play",
+"are playing"
+]
+],
+[
+[
+"knocks",
+"is knocking"
+]
+]
+],
+"max": 10,
+"chapter": "f-present-continuous",
+"foundation": true
+},
+"FG20": {
+"id": "FG20",
+"title": "Instructions and can",
+"area": "Grammar",
+"ins": "<p>Choose the correct words.</p>",
+"passage": "",
+"items": [
+"<p>(Open / Opens) your books, please.</p>",
+"<p>(Don’t / Not) talk in the library.</p>",
+"<p>She can (speak / speaks) Punjabi.</p>",
+"<p>I (can’t / don’t can) swim.</p>",
+"<p>(Can I / I can) use your phone?</p>",
+"<p>He can (to cook / cook) biryani.</p>",
+"<p>(Be / Is) careful on the road.</p>",
+"<p>(Don’t / Doesn’t) forget your ID card.</p>",
+"<p>Can you (help / helping) me, please?</p>",
+"<p>My grandfather can’t (walks / walk) fast.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"Open",
+"Don’t",
+"speak",
+"can’t",
+"Can I",
+"cook",
+"Be",
+"Don’t",
+"help",
+"walk"
+],
+"accept": [
+[
+"Open"
+],
+[
+"Don’t"
+],
+[
+"speak"
+],
+[
+"can’t"
+],
+[
+"Can I"
+],
+[
+"cook"
+],
+[
+"Be"
+],
+[
+"Don’t"
+],
+[
+"help"
+],
+[
+"walk"
+]
+],
+"iopts": [
+[
+[
+"Open",
+"Opens"
+]
+],
+[
+[
+"Don’t",
+"Not"
+]
+],
+[
+[
+"speak",
+"speaks"
+]
+],
+[
+[
+"can’t",
+"don’t can"
+]
+],
+[
+[
+"Can I",
+"I can"
+]
+],
+[
+[
+"to cook",
+"cook"
+]
+],
+[
+[
+"Be",
+"Is"
+]
+],
+[
+[
+"Don’t",
+"Doesn’t"
+]
+],
+[
+[
+"help",
+"helping"
+]
+],
+[
+[
+"walks",
+"walk"
+]
+]
+],
+"max": 10,
+"chapter": "f-imperatives-can",
+"foundation": true
+},
+"FR1": {
+"id": "FR1",
+"title": "Questions on the passage",
+"area": "Comprehension",
+"ins": "<p>Choose the correct answer from the passage.</p>",
+"passage": "",
+"items": [
+"<p>Where does Hamid live?: (a) In Multan (b) In Sialkot (c) In Gujranwala (d) In Lahore</p>",
+"<p>What time does he get up?: (a) At five (b) At seven (c) At six (d) At nine</p>",
+"<p>How does he go to work?: (a) By train (b) By car (c) By bus (d) On foot</p>",
+"<p>How long does the bus take?: (a) Twenty minutes (b) One hour (c) Forty minutes (d) Thirty minutes</p>",
+"<p>Why does he study English?: (a) To travel abroad (b) For his job (c) To pass the CSS exam (d) For his sister</p>",
+"<p>Who helps him with new words?: (a) His teacher (b) His friend (c) His younger sister (d) His father</p>",
+"<p>What does he do on Sundays?: (a) He plays cricket (b) He works (c) He visits Lahore (d) He studies all day</p>",
+"<p>Which sentence from the passage is a habit?: (a) I am twenty-two years old. (b) My name is Hamid. (c) I usually eat paratha. (d) I live with my parents.</p>"
+],
+"kind": "items",
+"mode": "letter",
+"iopts": [
+[
+"In Multan",
+"In Sialkot",
+"In Gujranwala",
+"In Lahore"
+],
+[
+"At five",
+"At seven",
+"At six",
+"At nine"
+],
+[
+"By train",
+"By car",
+"By bus",
+"On foot"
+],
+[
+"Twenty minutes",
+"One hour",
+"Forty minutes",
+"Thirty minutes"
+],
+[
+"To travel abroad",
+"For his job",
+"To pass the CSS exam",
+"For his sister"
+],
+[
+"His teacher",
+"His friend",
+"His younger sister",
+"His father"
+],
+[
+"He plays cricket",
+"He works",
+"He visits Lahore",
+"He studies all day"
+],
+[
+"I am twenty-two years old.",
+"My name is Hamid.",
+"I usually eat paratha.",
+"I live with my parents."
+]
+],
+"answers": [
+"c",
+"c",
+"c",
+"c",
+"c",
+"c",
+"a",
+"c"
+],
+"accept": [
+[
+"c"
+],
+[
+"c"
+],
+[
+"c"
+],
+[
+"c"
+],
+[
+"c"
+],
+[
+"c"
+],
+[
+"a"
+],
+[
+"c"
+]
+],
+"max": 8,
+"chapter": "f-read-present",
+"foundation": true
+},
+"FT3": {
+"id": "FT3",
+"title": "Level 3 test (20 questions)",
+"area": "Grammar",
+"ins": "<p>Choose the correct answer.</p>",
+"passage": "",
+"items": [
+"<p>My brother ______ in Dubai.: (a) works (b) work (c) is work (d) working</p>",
+"<p>She ______ English at a college.: (a) teaches (b) teaching (c) teachs (d) teach</p>",
+"<p>They ______ to the market on Saturdays.: (a) go (b) goes (c) going (d) is going</p>",
+"<p>Look! The children ______ in the rain.: (a) are playing (b) is playing (c) play (d) plays</p>",
+"<p>I ______ the answer now.: (a) knowing (b) know (c) knows (d) am knowing</p>",
+"<p>He ______ coffee; he prefers tea.: (a) not drink (b) doesn’t drink (c) isn’t drink (d) don’t drink</p>",
+"<p>______ she ______ in a hospital?: (a) Is / work (b) Does / works (c) Does / work (d) Do / work</p>",
+"<p>Please be quiet. I ______.: (a) am studying (b) is studying (c) study (d) studies</p>",
+"<p>The -ing form of \"run\" is ______.: (a) runnig (b) runeing (c) running (d) runing</p>",
+"<p>The -ing form of \"make\" is ______.: (a) making (b) maked (c) makking (d) makeing</p>",
+"<p>Which sentence is correct?: (a) Always she is late. (b) She is late always is. (c) She always is late. (d) She is always late.</p>",
+"<p>Which sentence is correct?: (a) He can speaks Urdu. (b) He cans speak Urdu. (c) He can to speak Urdu. (d) He can speak Urdu.</p>",
+"<p>______ smoke in the hospital.: (a) Don’t (b) Doesn’t (c) Not (d) No</p>",
+"<p>The earth ______ around the sun.: (a) go (b) going (c) goes (d) is going</p>",
+"<p>What ______ you doing?: (a) do (b) is (c) does (d) are</p>",
+"<p>My mother ______ dinner at the moment.: (a) cook (b) are cooking (c) cooks (d) is cooking</p>",
+"<p>She ______ her teeth twice a day.: (a) brushing (b) brush (c) brushes (d) brushs</p>",
+"<p>The baby ______ when he is hungry.: (a) cry (b) is crying always (c) crys (d) cries</p>",
+"<p>______ you help me with this bag?: (a) Does (b) Are (c) Can (d) Is</p>",
+"<p>Which sentence is about now?: (a) I often drink tea. (b) I drink tea every day. (c) I am drinking tea. (d) I never drink tea.</p>"
+],
+"kind": "items",
+"mode": "letter",
+"iopts": [
+[
+"works",
+"work",
+"is work",
+"working"
+],
+[
+"teaches",
+"teaching",
+"teachs",
+"teach"
+],
+[
+"go",
+"goes",
+"going",
+"is going"
+],
+[
+"are playing",
+"is playing",
+"play",
+"plays"
+],
+[
+"knowing",
+"know",
+"knows",
+"am knowing"
+],
+[
+"not drink",
+"doesn’t drink",
+"isn’t drink",
+"don’t drink"
+],
+[
+"Is / work",
+"Does / works",
+"Does / work",
+"Do / work"
+],
+[
+"am studying",
+"is studying",
+"study",
+"studies"
+],
+[
+"runnig",
+"runeing",
+"running",
+"runing"
+],
+[
+"making",
+"maked",
+"makking",
+"makeing"
+],
+[
+"Always she is late.",
+"She is late always is.",
+"She always is late.",
+"She is always late."
+],
+[
+"He can speaks Urdu.",
+"He cans speak Urdu.",
+"He can to speak Urdu.",
+"He can speak Urdu."
+],
+[
+"Don’t",
+"Doesn’t",
+"Not",
+"No"
+],
+[
+"go",
+"going",
+"goes",
+"is going"
+],
+[
+"do",
+"is",
+"does",
+"are"
+],
+[
+"cook",
+"are cooking",
+"cooks",
+"is cooking"
+],
+[
+"brushing",
+"brush",
+"brushes",
+"brushs"
+],
+[
+"cry",
+"is crying always",
+"crys",
+"cries"
+],
+[
+"Does",
+"Are",
+"Can",
+"Is"
+],
+[
+"I often drink tea.",
+"I drink tea every day.",
+"I am drinking tea.",
+"I never drink tea."
+]
+],
+"answers": [
+"a",
+"a",
+"a",
+"a",
+"b",
+"b",
+"c",
+"a",
+"c",
+"a",
+"d",
+"d",
+"a",
+"c",
+"d",
+"d",
+"c",
+"d",
+"c",
+"c"
+],
+"accept": [
+[
+"a"
+],
+[
+"a"
+],
+[
+"a"
+],
+[
+"a"
+],
+[
+"b"
+],
+[
+"b"
+],
+[
+"c"
+],
+[
+"a"
+],
+[
+"c"
+],
+[
+"a"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"a"
+],
+[
+"c"
+],
+[
+"d"
+],
+[
+"d"
+],
+[
+"c"
+],
+[
+"d"
+],
+[
+"c"
+],
+[
+"c"
+]
+],
+"max": 20,
+"chapter": "f-test-3",
+"foundation": true
+},
+"FG21": {
+"id": "FG21",
+"title": "Was or were?",
+"area": "Grammar",
+"ins": "<p>Choose was or were.</p>",
+"passage": "",
+"items": [
+"<p>I (was / were) in Karachi last month.</p>",
+"<p>The shops (was / were) closed on Eid.</p>",
+"<p>It (was / were) very hot yesterday.</p>",
+"<p>We (was / were) late for the class.</p>",
+"<p>My grandfather (was / were) a teacher.</p>",
+"<p>(Was / Were) you at home last night?</p>",
+"<p>The questions (was / were) easy.</p>",
+"<p>She (wasn’t / weren’t) at the meeting.</p>",
+"<p>Ali and Usman (was / were) in the same class.</p>",
+"<p>(Was / Were) the exam difficult?</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"was",
+"were",
+"was",
+"were",
+"was",
+"Were",
+"were",
+"wasn’t",
+"were",
+"Was"
+],
+"accept": [
+[
+"was"
+],
+[
+"were"
+],
+[
+"was"
+],
+[
+"were"
+],
+[
+"was"
+],
+[
+"Were"
+],
+[
+"were"
+],
+[
+"wasn’t"
+],
+[
+"were"
+],
+[
+"Was"
+]
+],
+"iopts": [
+[
+[
+"was",
+"were"
+]
+],
+[
+[
+"was",
+"were"
+]
+],
+[
+[
+"was",
+"were"
+]
+],
+[
+[
+"was",
+"were"
+]
+],
+[
+[
+"was",
+"were"
+]
+],
+[
+[
+"Was",
+"Were"
+]
+],
+[
+[
+"was",
+"were"
+]
+],
+[
+[
+"wasn’t",
+"weren’t"
+]
+],
+[
+[
+"was",
+"were"
+]
+],
+[
+[
+"Was",
+"Were"
+]
+]
+],
+"max": 10,
+"chapter": "f-was-were",
+"foundation": true
+},
+"FG22": {
+"id": "FG22",
+"title": "Write the past form",
+"area": "Grammar",
+"ins": "<p>Write the past simple of the verb in brackets.</p>",
+"passage": "",
+"items": [
+"<p>We ______ to the radio last night. (listen)</p>",
+"<p>She ______ in Peshawar as a child. (live)</p>",
+"<p>He ______ for the exam all night. (study)</p>",
+"<p>The bus ______ near the hospital. (stop)</p>",
+"<p>I ______ my friend on Eid. (visit)</p>",
+"<p>They ______ the match on TV. (watch)</p>",
+"<p>The train ______ late. (arrive)</p>",
+"<p>My father ______ the heavy box. (carry)</p>",
+"<p>We ______ our trip carefully. (plan)</p>",
+"<p>She ______ the door. (open)</p>"
+],
+"kind": "items",
+"mode": "fill",
+"answers": [
+"listened",
+"lived",
+"studied",
+"stopped",
+"visited",
+"watched",
+"arrived",
+"carried",
+"planned",
+"opened"
+],
+"accept": [
+[
+"listened"
+],
+[
+"lived"
+],
+[
+"studied"
+],
+[
+"stopped"
+],
+[
+"visited"
+],
+[
+"watched"
+],
+[
+"arrived"
+],
+[
+"carried"
+],
+[
+"planned"
+],
+[
+"opened"
+]
+],
+"max": 10,
+"chapter": "f-past-simple-regular",
+"foundation": true
+},
+"FG23": {
+"id": "FG23",
+"title": "Questions and negatives with did",
+"area": "Grammar",
+"ins": "<p>Choose the correct words.</p>",
+"passage": "",
+"items": [
+"<p>I didn’t (call / called) him.</p>",
+"<p>(Did / Do) you see the news last night?</p>",
+"<p>Did she (finish / finished) her work?</p>",
+"<p>We (didn’t / don’t) go out yesterday.</p>",
+"<p>Where did they (stay / stayed) in Lahore?</p>",
+"<p>He (didn’t / wasn’t) like the food.</p>",
+"<p>Did it (rain / rained) last night?</p>",
+"<p>What did you (cook / cooked) for dinner?</p>",
+"<p>She didn’t (answer / answered) the phone.</p>",
+"<p>(Did / Was) your brother pass the test?</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"call",
+"Did",
+"finish",
+"didn’t",
+"stay",
+"didn’t",
+"rain",
+"cook",
+"answer",
+"Did"
+],
+"accept": [
+[
+"call"
+],
+[
+"Did"
+],
+[
+"finish"
+],
+[
+"didn’t"
+],
+[
+"stay"
+],
+[
+"didn’t"
+],
+[
+"rain"
+],
+[
+"cook"
+],
+[
+"answer"
+],
+[
+"Did"
+]
+],
+"iopts": [
+[
+[
+"call",
+"called"
+]
+],
+[
+[
+"Did",
+"Do"
+]
+],
+[
+[
+"finish",
+"finished"
+]
+],
+[
+[
+"didn’t",
+"don’t"
+]
+],
+[
+[
+"stay",
+"stayed"
+]
+],
+[
+[
+"didn’t",
+"wasn’t"
+]
+],
+[
+[
+"rain",
+"rained"
+]
+],
+[
+[
+"cook",
+"cooked"
+]
+],
+[
+[
+"answer",
+"answered"
+]
+],
+[
+[
+"Did",
+"Was"
+]
+]
+],
+"max": 10,
+"chapter": "f-past-simple-regular",
+"foundation": true
+},
+"FG24": {
+"id": "FG24",
+"title": "Irregular past forms 1",
+"area": "Grammar",
+"ins": "<p>Write the past simple.</p>",
+"passage": "",
+"items": [
+"<p>go → ______</p>",
+"<p>eat → ______</p>",
+"<p>buy → ______</p>",
+"<p>write → ______</p>",
+"<p>see → ______</p>",
+"<p>take → ______</p>",
+"<p>think → ______</p>",
+"<p>come → ______</p>",
+"<p>give → ______</p>",
+"<p>teach → ______</p>"
+],
+"kind": "items",
+"mode": "fill",
+"answers": [
+"went",
+"ate",
+"bought",
+"wrote",
+"saw",
+"took",
+"thought",
+"came",
+"gave",
+"taught"
+],
+"accept": [
+[
+"went"
+],
+[
+"ate"
+],
+[
+"bought"
+],
+[
+"wrote"
+],
+[
+"saw"
+],
+[
+"took"
+],
+[
+"thought"
+],
+[
+"came"
+],
+[
+"gave"
+],
+[
+"taught"
+]
+],
+"max": 10,
+"chapter": "f-irregular-verbs",
+"foundation": true
+},
+"FG25": {
+"id": "FG25",
+"title": "Irregular past forms in sentences",
+"area": "Grammar",
+"ins": "<p>Write the past simple of the verb in brackets.</p>",
+"passage": "",
+"items": [
+"<p>I ______ my old teacher at the bank yesterday. (meet)</p>",
+"<p>She ______ her purse on the bus. (lose)</p>",
+"<p>We ______ the electricity bill last week. (pay)</p>",
+"<p>He ______ me a funny story. (tell)</p>",
+"<p>The children ______ well last night. (sleep)</p>",
+"<p>Pakistan ______ the match by ten runs. (win)</p>",
+"<p>My father ______ the house in 2015. (sell)</p>",
+"<p>The class ______ at eight. (begin)</p>",
+"<p>I ______ my phone in my bag. (find)</p>",
+"<p>She ______ home at seven. (leave)</p>"
+],
+"kind": "items",
+"mode": "fill",
+"answers": [
+"met",
+"lost",
+"paid",
+"told",
+"slept",
+"won",
+"sold",
+"began",
+"found",
+"left"
+],
+"accept": [
+[
+"met"
+],
+[
+"lost"
+],
+[
+"paid"
+],
+[
+"told"
+],
+[
+"slept"
+],
+[
+"won"
+],
+[
+"sold"
+],
+[
+"began"
+],
+[
+"found"
+],
+[
+"left"
+]
+],
+"max": 10,
+"chapter": "f-irregular-verbs",
+"foundation": true
+},
+"FG26": {
+"id": "FG26",
+"title": "Past simple or past continuous?",
+"area": "Grammar",
+"ins": "<p>Choose the correct form.</p>",
+"passage": "",
+"items": [
+"<p>At eight last night we (had / were having) dinner.</p>",
+"<p>I (was reading / read) when the guests arrived.</p>",
+"<p>She (fell / was falling) while she was running.</p>",
+"<p>What (did you do / were you doing) at ten yesterday?</p>",
+"<p>The phone rang while I (slept / was sleeping).</p>",
+"<p>They (were waiting / waited) for the bus when it started to rain.</p>",
+"<p>He (broke / was breaking) his arm last year.</p>",
+"<p>While we (were walking / walked) in the park, we saw a snake.</p>",
+"<p>I (saw / was seeing) an accident yesterday.</p>",
+"<p>The children (were playing / played) outside when the storm came.</p>"
+],
+"kind": "items",
+"mode": "pick",
+"answers": [
+"were having",
+"was reading",
+"fell",
+"were you doing",
+"was sleeping",
+"were waiting",
+"broke",
+"were walking",
+"saw",
+"were playing"
+],
+"accept": [
+[
+"were having"
+],
+[
+"was reading"
+],
+[
+"fell"
+],
+[
+"were you doing"
+],
+[
+"was sleeping"
+],
+[
+"were waiting"
+],
+[
+"broke"
+],
+[
+"were walking"
+],
+[
+"saw"
+],
+[
+"were playing"
+]
+],
+"iopts": [
+[
+[
+"had",
+"were having"
+]
+],
+[
+[
+"was reading",
+"read"
+]
+],
+[
+[
+"fell",
+"was falling"
+]
+],
+[
+[
+"did you do",
+"were you doing"
+]
+],
+[
+[
+"slept",
+"was sleeping"
+]
+],
+[
+[
+"were waiting",
+"waited"
+]
+],
+[
+[
+"broke",
+"was breaking"
+]
+],
+[
+[
+"were walking",
+"walked"
+]
+],
+[
+[
+"saw",
+"was seeing"
+]
+],
+[
+[
+"were playing",
+"played"
+]
+]
+],
+"max": 10,
+"chapter": "f-past-continuous",
+"foundation": true
+},
+"FR2": {
+"id": "FR2",
+"title": "Questions on the passage",
+"area": "Comprehension",
+"ins": "<p>Choose the correct answer from the passage.</p>",
+"passage": "",
+"items": [
+"<p>How long did the family stay in Murree?: (a) Three days (b) One day (c) One week (d) Two days</p>",
+"<p>How did they travel?: (a) By bus (b) By train (c) By car (d) By air</p>",
+"<p>Who made sandwiches?: (a) The writer (b) The grandmother (c) The father (d) The mother</p>",
+"<p>What was the weather like when they reached?: (a) Hot and sunny (b) Cool and cloudy (c) Snowy (d) Very windy</p>",
+"<p>What happened while they were going up in the chair lift?: (a) It started to rain (b) It snowed (c) They saw a bear (d) The lift stopped</p>",
+"<p>What did they buy for the grandmother?: (a) Shoes (b) Corn (c) Sweets (d) Shawls</p>",
+"<p>Which word in the passage is the past of \"drive\"?: (a) drove (b) driven (c) drived (d) driving</p>",
+"<p>\"were going up\" is in which tense?: (a) Present continuous (b) Past continuous (c) Present simple (d) Past simple</p>"
+],
+"kind": "items",
+"mode": "letter",
+"iopts": [
+[
+"Three days",
+"One day",
+"One week",
+"Two days"
+],
+[
+"By bus",
+"By train",
+"By car",
+"By air"
+],
+[
+"The writer",
+"The grandmother",
+"The father",
+"The mother"
+],
+[
+"Hot and sunny",
+"Cool and cloudy",
+"Snowy",
+"Very windy"
+],
+[
+"It started to rain",
+"It snowed",
+"They saw a bear",
+"The lift stopped"
+],
+[
+"Shoes",
+"Corn",
+"Sweets",
+"Shawls"
+],
+[
+"drove",
+"driven",
+"drived",
+"driving"
+],
+[
+"Present continuous",
+"Past continuous",
+"Present simple",
+"Past simple"
+]
+],
+"answers": [
+"a",
+"c",
+"d",
+"b",
+"a",
+"d",
+"a",
+"b"
+],
+"accept": [
+[
+"a"
+],
+[
+"c"
+],
+[
+"d"
+],
+[
+"b"
+],
+[
+"a"
+],
+[
+"d"
+],
+[
+"a"
+],
+[
+"b"
+]
+],
+"max": 8,
+"chapter": "f-read-past",
+"foundation": true
+},
+"FT4": {
+"id": "FT4",
+"title": "Level 4 test (20 questions)",
+"area": "Grammar",
+"ins": "<p>Choose the correct answer.</p>",
+"passage": "",
+"items": [
+"<p>I ______ ill yesterday.: (a) is (b) was (c) am (d) were</p>",
+"<p>They ______ at the airport at five.: (a) were (b) is (c) was (d) be</p>",
+"<p>She ______ to Islamabad last week.: (a) went (b) go (c) gone (d) goes</p>",
+"<p>We ______ a new car in 2024.: (a) buy (b) brought (c) buyed (d) bought</p>",
+"<p>Did you ______ the letter?: (a) written (b) write (c) wrote (d) writes</p>",
+"<p>He didn’t ______ the question.: (a) understands (b) understanding (c) understand (d) understood</p>",
+"<p>The past of \"study\" is ______.: (a) studyed (b) studdied (c) studed (d) studied</p>",
+"<p>The past of \"stop\" is ______.: (a) stopping (b) stopped (c) stoped (d) stopt</p>",
+"<p>The past of \"teach\" is ______.: (a) teached (b) taught (c) thought (d) tought</p>",
+"<p>I ______ TV when the lights went out.: (a) am watching (b) watch (c) watched (d) was watching</p>",
+"<p>While she was cooking, she ______ her hand.: (a) burns (b) burnt (c) burn (d) was burning</p>",
+"<p>______ your father at home last night?: (a) Were (b) Is (c) Did (d) Was</p>",
+"<p>Where ______ you go on Sunday?: (a) did (b) were (c) was (d) do</p>",
+"<p>Which sentence is correct?: (a) I seen him yesterday. (b) I saw him yesterday. (c) I did saw him yesterday. (d) I see him yesterday.</p>",
+"<p>Which sentence is correct?: (a) They be very tired. (b) They were very tired. (c) They was very tired. (d) They is very tired.</p>",
+"<p>She ______ her keys, so she couldn’t open the door.: (a) loosed (b) lose (c) losed (d) lost</p>",
+"<p>At ten last night we ______.: (a) sleep (b) was sleeping (c) were sleeping (d) slept</p>",
+"<p>He ______ me a gift on my birthday.: (a) gave (b) given (c) gived (d) give</p>",
+"<p>The children ______ football when it started to rain.: (a) played (b) play (c) was playing (d) were playing</p>",
+"<p>Which word tells past time?: (a) tomorrow (b) now (c) yesterday (d) next week</p>"
+],
+"kind": "items",
+"mode": "letter",
+"iopts": [
+[
+"is",
+"was",
+"am",
+"were"
+],
+[
+"were",
+"is",
+"was",
+"be"
+],
+[
+"went",
+"go",
+"gone",
+"goes"
+],
+[
+"buy",
+"brought",
+"buyed",
+"bought"
+],
+[
+"written",
+"write",
+"wrote",
+"writes"
+],
+[
+"understands",
+"understanding",
+"understand",
+"understood"
+],
+[
+"studyed",
+"studdied",
+"studed",
+"studied"
+],
+[
+"stopping",
+"stopped",
+"stoped",
+"stopt"
+],
+[
+"teached",
+"taught",
+"thought",
+"tought"
+],
+[
+"am watching",
+"watch",
+"watched",
+"was watching"
+],
+[
+"burns",
+"burnt",
+"burn",
+"was burning"
+],
+[
+"Were",
+"Is",
+"Did",
+"Was"
+],
+[
+"did",
+"were",
+"was",
+"do"
+],
+[
+"I seen him yesterday.",
+"I saw him yesterday.",
+"I did saw him yesterday.",
+"I see him yesterday."
+],
+[
+"They be very tired.",
+"They were very tired.",
+"They was very tired.",
+"They is very tired."
+],
+[
+"loosed",
+"lose",
+"losed",
+"lost"
+],
+[
+"sleep",
+"was sleeping",
+"were sleeping",
+"slept"
+],
+[
+"gave",
+"given",
+"gived",
+"give"
+],
+[
+"played",
+"play",
+"was playing",
+"were playing"
+],
+[
+"tomorrow",
+"now",
+"yesterday",
+"next week"
+]
+],
+"answers": [
+"b",
+"a",
+"a",
+"d",
+"b",
+"c",
+"d",
+"b",
+"b",
+"d",
+"b",
+"d",
+"a",
+"b",
+"b",
+"d",
+"c",
+"a",
+"d",
+"c"
+],
+"accept": [
+[
+"b"
+],
+[
+"a"
+],
+[
+"a"
+],
+[
+"d"
+],
+[
+"b"
+],
+[
+"c"
+],
+[
+"d"
+],
+[
+"b"
+],
+[
+"b"
+],
+[
+"d"
+],
+[
+"b"
+],
+[
+"d"
+],
+[
+"a"
+],
+[
+"b"
+],
+[
+"b"
+],
+[
+"d"
+],
+[
+"c"
+],
+[
+"a"
+],
+[
+"d"
+],
+[
+"c"
+]
+],
+"max": 20,
+"chapter": "f-test-4",
+"foundation": true
 }
 },
 "rubric": [
@@ -9290,5 +13902,53 @@
 "Organisation and coherence": "style-and-exam-technique",
 "Language accuracy": "sentence-correction",
 "Conclusion": "writing-the-essay"
-}
+},
+"foundation_levels": [
+[
+"First words and sentences",
+"Naming words, I/you/he/she, am/is/are, this and that, there is/are, have/has.",
+[
+"f-nouns-plurals",
+"f-pronouns",
+"f-to-be",
+"f-this-that-there",
+"f-have-has",
+"f-test-1"
+]
+],
+[
+"Building sentences",
+"Word order, a/an/the, do/does questions and negatives, question words, numbers, days and time.",
+[
+"f-word-order",
+"f-a-an-the",
+"f-questions-negatives",
+"f-numbers-days-time",
+"f-test-2"
+]
+],
+[
+"The present",
+"Present simple, present continuous, instructions and can, and a first reading passage.",
+[
+"f-present-simple",
+"f-present-continuous",
+"f-imperatives-can",
+"f-read-present",
+"f-test-3"
+]
+],
+[
+"The past",
+"Was/were, regular and irregular past, did questions, past continuous and a story to read.",
+[
+"f-was-were",
+"f-past-simple-regular",
+"f-irregular-verbs",
+"f-past-continuous",
+"f-read-past",
+"f-test-4"
+]
+]
+]
 }

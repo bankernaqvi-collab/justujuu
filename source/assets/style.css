@@ -798,3 +798,14 @@ body.standalone .fbfloat{bottom:12px}
 .askform .chkline{display:flex;gap:8px;align-items:flex-start;font-weight:600;margin:4px 0 12px;line-height:1.4}
 .askform .chkline input{width:20px;height:20px;flex:none;margin-top:2px}
 .askform .chkline small{font-weight:400;color:var(--muted,#556)}
+/* ===== Foundation English (23 Dec 2026): Urdu help boxes, example tables, mistakes, reading passages ===== */
+.urh{background:#fff8e1;border-right:4px solid #e0a800;border-radius:8px;padding:10px 14px;margin:14px 0;font-size:17px;color:#3b2f00}
+.urh b{font-weight:700}
+.ftab{width:100%;border-collapse:collapse;margin:12px 0}.ftab th,.ftab td{border:1px solid var(--line,#d9dde8);padding:7px 10px;text-align:left;vertical-align:top}
+.ftab th{background:var(--soft,#f3f5fa)}.ftab td[lang=ur],.ftab th[lang=ur]{text-align:right;font-size:16px}
+.fmist{list-style:none;padding:0}.fmist li{padding:4px 0}.fmist s{color:#b3261e}.fmist b{color:#1b6e3a}
+.eng .passage{background:var(--soft,#f3f5fa);border-left:4px solid var(--teal,#0f7c7c);border-radius:8px;padding:12px 16px;margin:14px 0;line-height:1.75}
+.corner.cfound{outline:2px solid #e0a800;background:linear-gradient(180deg,#fffaf0,transparent 60%)}
+@media (prefers-color-scheme:dark){.urh{background:#3a3110;color:#fdf1c7}.corner.cfound{background:none}}
+@media print{.urh{background:#fff;border:1px solid #999}}
+@media (max-width:520px){.ftab{font-size:14px}.ftab th,.ftab td{padding:5px 6px}.ftab td[lang=ur]{font-size:15px}}

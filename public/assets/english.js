@@ -70,6 +70,9 @@ function nextIn(ix, ci) {        // first lesson not yet studied, in an open lev
   }
   return {slug: cor.levels[cor.levels.length - 1].chapters.slice(-1)[0], li: cor.levels.length - 1};
 }
+const showOrder = ix => ix.show || ix.corners.map((_, i) => i);
+// a student who never opened the Foundation corner is not reminded about it
+const cornerStarted = (ix, ci) => ix.corners[ci].id !== 'foundation' || (!!P && ix.corners[ci].levels.some(lv => lv.chapters.some(s => P.read[s] || Object.values(ix.exercises).some(x => x.chapter === s && (P.ex[x.id] || []).length))));
 function cornerLevel(ix, ci) { let li = 0; const n = ix.corners[ci].levels.length; while (li + 1 < n && levelOpen(ix, ci, li + 1)) li++; return li; }
 const dayNo = ts => Math.floor((ts + 5 * 3600e3) / 864e5);            // Pakistan date
 const EPOCH = Date.UTC(2026, 11, 1);
@@ -650,7 +653,8 @@ function DiagTest(mount) {
         return `<tr><td data-l="Part">${esc(s.title)}</td><td class="num" data-l="Score">${n}/${m}</td><td data-l="Level"><span class="mini"><i style="width:${q}%"></i></span> <b>${q}%</b> <span class="tag ${cl}">${lv}</span></td><td data-l="Study">${s.help.map(([sl, t]) => `<a href="${chURL(sl)}">${esc(t)}</a>`).join(', ')}</td></tr>`; }).join('')}</tbody></table>
       <div class="eng-plan"><p class="label">What to do next</p>
       ${weak.length ? `<p>Give extra time to <b>${weak.map(s => esc(s.title)).join('</b>, <b>')}</b>. Start with ${weak.map(s => `<a href="${chURL(s.help[0][0])}">${esc(s.help[0][1])}</a>`).join(', ')}.</p>` : '<p>No part is below 60%. Keep going level by level and begin timed practice early.</p>'}
-      <p>Work in both corners side by side: the <a href="${chURL('precis-corner')}">Precis &amp; Composition corner</a> for grammar, vocabulary, comprehension and precis, and the <a href="${chURL('essay-corner')}">Essay corner</a> for writing. Lessons open level by level. Take this test again in four to six weeks to see how far you have come.</p></div>
+      ${p < 50 ? `<p><b>New to English, or finding the basics hard?</b> Start with the <a href="${chURL('foundation-corner')}">Foundation English corner</a>: it begins with the first words and sentences, with help in Urdu, and builds up step by step.</p>` : ''}
+      <p>Work in both paper corners side by side: the <a href="${chURL('precis-corner')}">Precis &amp; Composition corner</a> for grammar, vocabulary, comprehension and precis, and the <a href="${chURL('essay-corner')}">Essay corner</a> for writing. Lessons open level by level. Take this test again in four to six weeks to see how far you have come.</p></div>
       <h2>Your writing sample</h2><div class="wsamp"></div>
       <div class="dsave">${saveRow('Save my result')}</div>
       <details class="more"><summary><b>Review the questions you missed (${wrong.length})</b></summary><div class="mist">${wrong.map(w => `<div class="mi"><small>Question ${w.n} · ${esc(w.s.title)}</small><div>${esc(w.q.q)}</div><div class="bad">Yours: ${w.a >= 0 ? esc(w.q.o[w.a]) : '(not answered)'}</div><div class="good">Correct: ${esc(w.q.o[w.q.a])}</div><div class="note">${esc(w.q.why)}</div></div>`).join('') || '<p>None. Excellent!</p>'}</div></details>
@@ -819,7 +823,7 @@ function analyse(ix) {
     Object.entries(dg.sc || {}).forEach(([a, [n, m]]) => { const r = areas.find(x => x.a === a); if (pct(n, m) < 60 && (!r || r.tried < 2) && DIAG_HELP[a]) weak.push({lvl: 2, html: `Your diagnostic test showed <b>${esc(a)}</b> at ${pct(n, m)}%. Start with <a href="${chURL(DIAG_HELP[a][0])}">${esc(DIAG_HELP[a][1])}</a>.`}); });
   } else weak.push({lvl: 1, html: `Take the <a href="${chURL('diagnostic')}">diagnostic test</a> (about 30 minutes) to see where you stand.`});
   weak.sort((a, b) => b.lvl - a.lvl);
-  ix.corners.forEach((c, ci) => { const li = cornerLevel(ix, ci), inf = levelInfo(ix, ci, li); if (!inf.done && li + 1 < c.levels.length) weak.push({lvl: 1, html: `<b>${esc(c.title)}</b>: you are on Level ${li + 1}, ${esc(inf.title)}. Lessons studied ${inf.studied}/${inf.chs.length}${inf.need ? `, exercises tried ${Math.min(inf.tried, inf.need)}/${inf.need} (average ${inf.avg}%, need ${ix.rule.avg}%)` : ''} to open Level ${li + 2}. <a href="${ROOT}${c.path}#${c.id}-l${li + 1}">Go there</a>.`}); });
+  ix.corners.forEach((c, ci) => { const li = cornerLevel(ix, ci), inf = levelInfo(ix, ci, li); if (cornerStarted(ix, ci) && !inf.done && li + 1 < c.levels.length) weak.push({lvl: 1, html: `<b>${esc(c.title)}</b>: you are on Level ${li + 1}, ${esc(inf.title)}. Lessons studied ${inf.studied}/${inf.chs.length}${inf.need ? `, exercises tried ${Math.min(inf.tried, inf.need)}/${inf.need} (average ${inf.avg}%, need ${ix.rule.avg}%)` : ''} to open Level ${li + 2}. <a href="${ROOT}${c.path}#${c.id}-l${li + 1}">Go there</a>.`}); });
   return {scored, st, areas, weak, chap, open};
 }
 const week = () => P.start ? Math.min(10, Math.floor((Date.now() - P.start) / 6048e5) + 1) : 1;
@@ -884,7 +888,7 @@ if ($('#engsum') || cornerPage) waitAuth().then(async u => {
     const l2 = $('#englogin2'); if (l2) l2.onclick = e => { e.preventDefault(); goLogin(); };
   }
   const sum = $('#engsum'); if (!sum) return;
-  if (!u) { sum.innerHTML = `<div class="eng-cta"><h2>Register free and start</h2><p>Make a free account and the module opens into two corners, Essay and Precis &amp; Composition. The site saves your scores, words and mistakes, points out your weak areas, and opens each level as you are ready.</p><div class="btns"><a class="btn red" href="${ROOT}login.html" id="engreg">Sign up or log in</a></div>${await todayW()}</div>`; $('#engreg').onclick = e => { e.preventDefault(); goLogin(); }; return; }
+  if (!u) { sum.innerHTML = `<div class="eng-cta"><h2>Register free and start</h2><p>Make a free account and the module opens into three corners: Foundation English for beginners (with Urdu help), Essay, and Precis &amp; Composition. The site saves your scores, words and mistakes, points out your weak areas, and opens each level as you are ready.</p><div class="btns"><a class="btn red" href="${ROOT}login.html" id="engreg">Sign up or log in</a></div>${await todayW()}</div>`; $('#engreg').onclick = e => { e.preventDefault(); goLogin(); }; return; }
   if (P.start && startBtn) startBtn.textContent = 'Continue where I left off';
   const tried = r.scored.filter(x => r.st[x.id].n).length, studied = Object.keys(P.read).length;
   sum.innerHTML = `${previewNote()}<div class="eng-cta"><h2>Welcome back, ${esc(u.name)}</h2>
@@ -917,7 +921,7 @@ if (prog) waitAuth().then(async u => {
       <div class="stat"><b>${Object.keys(P.words || {}).length}</b><span>Words learnt · ${streak()}-day streak</span></div>
       <div class="stat"><b>${lastEssay === null ? '–' : lastEssay}</b><span>Latest essay /100</span></div><div class="stat"><b>${bestMock === null ? '–' : bestMock}</b><span>Best mock paper /100</span></div></div>
       ${planBox()}
-      <h2 style="margin-top:28px">Your two corners</h2><div class="corners">${ix.corners.map((c, ci) => `<div class="corner"><h3>${esc(c.title)}</h3><ol class="clevels">${c.levels.map((lv, li) => { const o = levelOpen(ix, ci, li), inf = levelInfo(ix, ci, li); return `<li class="${!o ? 'lk' : inf.done ? 'ok' : 'now'}">${esc(lv.title)} <small class="note">${!o ? 'locked' : inf.done ? 'done' : `studied ${inf.studied}/${inf.chs.length}${inf.need ? `, exercises ${Math.min(inf.tried, inf.need)}/${inf.need}, avg ${inf.avg}%` : ''}`}</small></li>`; }).join('')}</ol><div class="btns"><a class="btn" href="${ROOT}${c.path}">Open the corner</a></div></div>`).join('')}</div>
+      <h2 style="margin-top:28px">Your corners</h2><div class="corners">${showOrder(ix).map(ci => [ix.corners[ci], ci]).map(([c, ci]) => `<div class="corner"><h3>${esc(c.title)}</h3><ol class="clevels">${c.levels.map((lv, li) => { const o = levelOpen(ix, ci, li), inf = levelInfo(ix, ci, li); return `<li class="${!o ? 'lk' : inf.done ? 'ok' : 'now'}">${esc(lv.title)} <small class="note">${!o ? 'locked' : inf.done ? 'done' : `studied ${inf.studied}/${inf.chs.length}${inf.need ? `, exercises ${Math.min(inf.tried, inf.need)}/${inf.need}, avg ${inf.avg}%` : ''}`}</small></li>`; }).join('')}</ol><div class="btns"><a class="btn" href="${ROOT}${c.path}">Open the corner</a></div></div>`).join('')}</div>
       <h2 style="margin-top:28px" id="diagnostic">Diagnostic test</h2>
       ${(P.diag || []).length ? (() => { const f = P.diag[0], l = P.diag[P.diag.length - 1], two = P.diag.length > 1;
         return `<table class="stack an"><thead><tr><th>Part</th>${two ? `<th class="num">First (${fmtDate(f.ts)})</th>` : ''}<th>Latest (${fmtDate(l.ts)})</th>${two ? '<th class="num">Change</th>' : ''}</tr></thead><tbody>${Object.entries(l.sc).map(([a, [n, m]]) => { const q = pct(n, m), [lv, cl] = lvlOf(q), o = f.sc[a];
