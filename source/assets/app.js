@@ -564,7 +564,16 @@ if (am) {
   });
 }
 
-window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly};
+/* Error reports (owner's directions, 23 Dec 2026, item 9): saved in Firestore reports/ so the team sees them on the answer desk.
+   revise.js also sends a copy to the Netlify form "report", so a report is never lost if Firebase is not reachable. */
+async function fileReport(r) {
+  for (let i = 0; i < 25 && !fb && !fbFailed && mode === 'firebase'; i++) await new Promise(ok => setTimeout(ok, 200));
+  if (!fb) throw new Error('no-firebase');
+  const s = fb.fs, cut = (x, n) => String(x || '').slice(0, n);
+  await s.addDoc(s.collection(fb.db, 'reports'), {kind: r.kind === 'notes' ? 'notes' : 'mcq', q: cut(r.q, 1500), opts: cut(r.opts, 1500), ans: cut(r.ans, 500),
+    page: cut(r.page, 300), ptitle: cut(r.ptitle, 200), topic: cut(r.topic, 200), problem: cut(r.problem, 1500), name: cut(r.name, 60), at: s.serverTimestamp(), status: 'open'});
+}
+window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly, fileReport};
 
 /* ---------- Search all MCQs ---------- */
 const sm = $('#searchmount');
@@ -752,7 +761,11 @@ if (sm) {
         <div class="btns">${kind === 'new' ? '<button class="btn red" data-do="publish">Approve and publish</button><button class="btn ghost" data-do="decline">Decline</button>'
           : kind === 'pub' ? `<button class="btn red" data-do="save">Save answer</button><a class="btn ghost" href="${ROOT}ask.html#qa-${esc(x.id)}" target="_blank">View on site</a><button class="btn ghost" data-do="unpublish">Remove from site</button>`
           : '<button class="btn ghost" data-do="restore">Move back to New</button>'}</div><p class="dmsg"></p></form>`;
-    let N = [], W = [], A = [], D = [];
+    let N = [], W = [], A = [], D = [], REP = [], REPERR = '';
+    const repItem = x => `<div class="qa desk rep" data-rep="${esc(x.id)}"><p class="qa-meta">${x.kind === 'notes' ? 'Study notes' : 'MCQ'} · ${esc(x.name || 'A student')} · ${when(x.at)}${x.page ? ` · <a href="${esc(x.page)}" target="_blank">${esc(x.ptitle || x.page)}</a>` : ''}${x.topic ? ` · ${esc(x.topic)}` : ''}</p>
+        ${x.q ? `<p><b>${esc(x.q)}</b></p>` : ''}${x.opts ? `<p class="note">${esc(x.opts)}</p>` : ''}${x.ans ? `<p class="note">Answer given on the site: ${esc(x.ans)}</p>` : ''}
+        <p class="qa-ctx" dir="auto">⚑ ${esc(x.problem)}</p>
+        <div class="btns"><button class="btn red" type="button" data-repdo="resolved">Mark resolved</button><button class="btn ghost" type="button" data-repdo="dismissed">Not a mistake</button></div><p class="dmsg"></p></div>`;
     async function load() {
       dm.innerHTML = '<p class="note">Loading…</p>';
       try {
@@ -761,13 +774,17 @@ if (sm) {
         D = qs.filter(x => x.status === 'declined').sort((a, b) => ms(b.at) - ms(a.at)).slice(0, 30);
         const pub = await published([s.orderBy('pubAt', 'desc'), s.limit(300)]);
         W = pub.filter(x => !x.a).sort((a, b) => ms(a.pubAt) - ms(b.pubAt)); A = pub.filter(x => x.a);
+        try { REP = (await s.getDocs(s.query(s.collection(fb.db, 'reports'), s.where('status', '==', 'open')))).docs.map(d => ({id: d.id, ...d.data()})).sort((a, b) => ms(a.at) - ms(b.at)); REPERR = ''; }
+        catch (e) { REP = []; REPERR = e.code || e.message; }
       } catch (e) { dm.innerHTML = `<p class="notice">Could not load: ${esc(e.code || e.message)}. Check that the new database rules are published in Firebase.</p>`; return; }
       dm.innerHTML = `<p>Signed in as <b>${esc(staffName)}</b>. Answers show “${esc(staffName)}” under them.</p>
-        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a></nav>
+        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a><a href="#d-rep">⚑ Reported errors (${REP.length})</a></nav>
         <h2 id="d-new">New questions</h2>${N.map(x => edit(x, 'new')).join('') || '<p class="note">No new questions.</p>'}
         <h2 id="d-wait">Published, waiting for an answer</h2>${W.map(x => edit(x, 'pub')).join('') || '<p class="note">None.</p>'}
         <h2 id="d-ans">Answered</h2>${A.map(x => edit(x, 'pub')).join('') || '<p class="note">None yet.</p>'}
-        <h2 id="d-dec">Declined (last 30)</h2>${D.map(x => edit(x, 'dec')).join('') || '<p class="note">None.</p>'}`;
+        <h2 id="d-dec">Declined (last 30)</h2>${D.map(x => edit(x, 'dec')).join('') || '<p class="note">None.</p>'}
+        <h2 id="d-rep">⚑ Reported errors, oldest first</h2><p class="note">Mistakes students reported on MCQs and study notes. Check each against a source, correct the question or note in the site's data (the developer rebuilds the site), then mark it resolved. Copies also arrive in Netlify → Forms → report.</p>
+        ${REPERR ? `<p class="notice">Could not load the reports (${esc(REPERR)}). Publish the new database rules in Firebase (they include a "reports" section).</p>` : REP.map(repItem).join('') || '<p class="note">No open reports.</p>'}`;
     }
     /* Tell the student by email that the answer is ready (Netlify function /api/answer-email; it sends only if the
        student asked for it, once per question, and only when the owner has switched email on in Netlify). */
@@ -781,6 +798,12 @@ if (sm) {
           off: ' (Answer emails are not switched on yet in Netlify.)'}[j.reason] || (r.ok ? '' : ' (The email could not be sent just now.)');
       } catch (e) { return ' (The email could not be sent just now.)'; }
     }
+    dm.addEventListener('click', async ev => {
+      const rb = ev.target.closest('button[data-repdo]'); if (!rb) return;
+      const box = rb.closest('[data-rep]'), msg = $('.dmsg', box); rb.disabled = true; msg.textContent = 'Saving…';
+      try { await s.updateDoc(s.doc(fb.db, 'reports', box.dataset.rep), {status: rb.dataset.repdo, by: staffName, doneAt: s.serverTimestamp()}); box.remove(); REP = REP.filter(x => x.id !== box.dataset.rep); }
+      catch (e) { rb.disabled = false; msg.textContent = 'Could not save: ' + (e.code || e.message); }
+    });
     dm.addEventListener('click', async ev => {
       const b = ev.target.closest('button[data-do]'); if (!b) return;
       ev.preventDefault();

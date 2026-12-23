@@ -81,23 +81,29 @@
     if (!p) { p = document.createElement('p'); p.className = 'qt-note'; d.appendChild(p); }
     p.innerHTML = html;
   }
-  function report(d, q) {
+  function report(d, q, kind) {
     if ($('form', d)) { $('form', d).remove(); return; }
+    const notes = kind === 'notes';
     const f = document.createElement('form');
     f.className = 'qt-form';
-    f.innerHTML = `<label>What is wrong with this question?<textarea name="problem" rows="3" required placeholder="For example: the answer should be B, because… (a source helps us check)"></textarea></label>
+    f.innerHTML = `<label>${notes ? 'What is wrong in these notes? Copy the sentence and say what should change.' : 'What is wrong with this question?'}<textarea name="problem" rows="3" required placeholder="${notes ? 'For example: the notes say 57.5%, but the share was 56% in 2010–11… (a source helps us check)' : 'For example: the answer should be B, because… (a source helps us check)'}"></textarea></label>
       <label>Your name (optional)<input name="name" autocomplete="name"></label>
       <div class="btns"><button class="btn red" type="submit">Send report</button><button class="btn ghost" type="button" data-x>Cancel</button></div>`;
     f.addEventListener('click', ev => { if (ev.target.closest('[data-x]')) f.remove(); });
     f.addEventListener('submit', async ev => {
       ev.preventDefault();
-      const body = new URLSearchParams({'form-name': 'report', question: q.q, options: q.o.map((o, i) => L[i] + ') ' + o).join(' | '),
-        answer: L[q.a] + ') ' + q.o[q.a], page: location.href, topic: q.t || '', problem: f.problem.value, name: f.name.value});
+      const opts = notes ? '' : q.o.map((o, i) => L[i] + ') ' + o).join(' | '), ans = notes ? '' : L[q.a] + ') ' + q.o[q.a];
+      const body = new URLSearchParams({'form-name': 'report', question: q.q, options: opts,
+        answer: ans, page: location.href, topic: q.t || '', problem: f.problem.value, name: f.name.value});
       const btn = $('button[type=submit]', f); btn.disabled = true; btn.textContent = 'Sending…';
       try {
-        const r = await fetch('/', {method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body});
-        if (!r.ok) throw new Error(r.status);
-        f.remove(); note(d, 'Thank you. Your report has reached the Justujuu team; we check every report against a source and correct the question.');
+        // two copies: the team's answer desk (Firestore) and Netlify Forms; the report counts as sent if either one arrives
+        const a = window.JJ && window.JJ.fileReport ? window.JJ.fileReport({kind: notes ? 'notes' : 'mcq', q: q.q, opts, ans, page: location.pathname,
+          ptitle: document.title.split('|')[0].trim(), topic: q.t || '', problem: f.problem.value, name: f.name.value}) : Promise.reject();
+        const b = fetch('/', {method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body}).then(r => { if (!r.ok) throw new Error(r.status); });
+        const got = await Promise.allSettled([a, b]);
+        if (!got.some(x => x.status === 'fulfilled')) throw new Error('not sent');
+        f.remove(); note(d, `Thank you. Your report has reached the Justujuu team; we check every report against a source and correct the ${notes ? 'notes' : 'question'}.`);
       } catch (e) {
         btn.disabled = false; btn.textContent = 'Send report';
         note(d, `Could not send just now. Please try again, or write to us on the <a href="${ROOT}feedback.html">Feedback page</a>.`);
@@ -288,4 +294,13 @@
 
   badge();
   reminder();
+
+  /* ---------- "Report an error" under every study note (owner's directions, 23 Dec 2026, item 9) ---------- */
+  $$('article.notes').forEach(art => {
+    const d = document.createElement('div'); d.className = 'qtools ntools';
+    d.innerHTML = '<button type="button" class="qt-rep">⚑ Report an error in these notes</button>';
+    const h1 = $('h1'), q = {q: 'Study notes: ' + (h1 ? h1.textContent.trim() : document.title.split('|')[0].trim()), o: [], a: -1, t: ''};
+    d.addEventListener('click', ev => { if (ev.target.closest('.qt-rep')) { ev.preventDefault(); report(d, q, 'notes'); } });
+    art.appendChild(d);
+  });
 })();

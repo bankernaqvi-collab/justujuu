@@ -786,6 +786,22 @@ if os.path.exists(_NF):
         _n = NOTES.get(_x['key'])
         if _n and _x['find'] in _n['html']: _n['html'] = _n['html'].replace(_x['find'], _x['replace'])
         else: print('WARNING: notes_fixes matched nothing:', _x['key'], '|', _x['find'][:60])
+# Seventh NFC Award (owner's directions, 23 Dec 2026, item 10): the provincial share was 56% in FY 2010-11 and 57.5% from
+# FY 2011-12. Wherever a note gives 57.5 with no year near it, the year is added, so no note reads as if 57.5% applied from the start.
+_NFC_RE = re.compile(r'(?<![\d.])57\.5\s?(percent|per cent|%)(?!\s*(?:from|in|after|\(56|,?\s*after))')
+_nfc_n = 0
+for _n in NOTES.values():
+    _h = _n['html']
+    if '57.5' not in _h or not re.search(r'NFC|Finance Commission', _h): continue
+    def _nfc(m):
+        global _nfc_n
+        ctx = _h[max(0, m.start() - 500):m.end() + 250]
+        if not re.search(r'NFC|Finance Commission|divisible', ctx) or re.search(r'(?<![\d.])56\s?(percent|per cent|%)|2010.{0,3}11|2011.{0,3}12', ctx): return m.group(0)
+        _nfc_n += 1
+        u = m.group(1)
+        return f'{m.group(0)} from 2011–12 (56{"%" if u == "%" else " " + u} in the first year, 2010–11)'
+    _n['html'] = _NFC_RE.sub(_nfc, _h)
+print('NFC notes: years added in', _nfc_n, 'places')
 NOTE_COUNT = sum(1 for s in data for t in s['topics'] if t['note'])
 # ---------- MCQ quality pass (Dec 2026, owner's assessment: no obvious wrong options) ----------
 # 1) quality_fixes.json: better wrong options written by Justujuu for questions whose wrong options were
@@ -917,14 +933,16 @@ def exam_cat(slug):
     """The corner an exam belongs to: (hub page, name, menu key)."""
     if slug.startswith('ppsc-pms'): return ('pms.html', 'PMS', 'pms')
     if slug.startswith('css-'): return ('css-corner.html', 'CSS', 'css')
-    if slug.startswith('hec-'): return ('hec-tests.html', 'LAW-GAT, LAT and HAT', 'gat')
-    return ('job-tests.html', 'Job tests', 'jobs')
+    if slug.startswith(('hec-law-gat', 'hec-lat', 'supreme-court-')) or slug == 'punjab-cnf-assistant-director-legal-2027': return ('law.html', 'Law and Judiciary', 'law')
+    if slug.startswith('hec-'): return ('hec-tests.html', 'HEC tests: HAT', 'jobs')
+    return ('job-tests.html', 'Other exams and job tests', 'jobs')
 def _cat_active(path):
     if path.startswith('exams/'): return exam_cat(path[6:-5])[2]
     if path in ('pms.html', 'pms-syllabus.html', 'pms-mental-ability.html', 'pms-mental-ability-guide.html', 'pms-urdu.html', 'pms-ethics.html', 'pms-international-affairs.html'): return 'pms'
     if path in ('css-corner.html', 'css.html', 'css-syllabus.html', 'css-written.html', 'css-past-papers.html', 'css-current-affairs.html', 'history-of-usa.html', 'islamic-studies-css.html', 'punjabi-css.html', 'pashto-css.html', 'environmental-science-css.html', 'physics-css.html', 'chemistry-css.html', 'economics-css.html', 'governance-css.html', 'public-administration-css.html', 'islamic-history-css.html', 'european-history-css.html', 'psychology-css.html', 'gender-studies-css.html', 'sociology-css.html', 'anthropology-css.html', 'philosophy-css.html', 'english-literature-css.html') or path.startswith('css-past-papers/'): return 'css'
-    if path in ('hec-tests.html', 'hat.html', 'lat.html', 'law-gat.html'): return 'gat'
-    if path in ('job-tests.html', 'supreme-court.html', 'typing-test.html', 'ajk-education-jobs-2026.html', 'elections-act-2017.html') or re.match(r'(kppsc|spsc|bpsc)-jobs-|ecp-', path): return 'jobs'
+    if path in ('law.html', 'lat.html', 'law-gat.html', 'supreme-court.html', 'elections-act-2017.html') or path.startswith(('mcqs/law-gat', 'mcqs/constitutional-law', 'mcqs/elections-act', 'notes/constitutional-cases', 'mcqs/supreme-court')): return 'law'
+    if path in ('gk-current-affairs.html', 'international-events.html', 'pakistan-economy-statistics.html') or path.startswith(('world/', 'mcqs/current-affairs', 'mcqs/general', 'mcqs/geography', 'mcqs/international-organizations')): return 'gk'
+    if path in ('job-tests.html', 'hec-tests.html', 'hat.html', 'typing-test.html', 'ajk-education-jobs-2026.html', 'exam-calendar.html') or re.match(r'(kppsc|spsc|bpsc|ppsc)-jobs-|ecp-|punjab-cnf', path): return 'jobs'
     return ''
 # Code version tag (13 Dec 2026): a phone with an old saved app.js or firebase-config.js ran in preview mode after the Firebase
 # switch. Every page now carries the Firebase settings inline and links the code as file?v=<hash>, so a new build is always fresh.
@@ -947,14 +965,16 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
         return f'<a href="{href}"{cur}{tgt}>{label}</a>'
     ca = _cat_active(path)
     if ca and active not in ('pmsgk', 'english', 'home'): active = ca
-    main = [nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'pms.html', 'PMS', 'pms'), nav(root + 'css-corner.html', 'CSS', 'css'),
-            nav(root + 'english.html', 'CSS English', 'english'), nav(root + 'job-tests.html', 'Job tests', 'jobs'), nav(root + 'hec-tests.html', 'LAW-GAT · LAT', 'gat'),
-            nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'feedback.html', 'Feedback', 'feedback'), nav(root + 'ask.html', '🙋 Ask a question', 'ask')]
-    navs = ''.join(main)   # the strip: exam corners first; everything else is under "More"
-    navs_all = ''.join(main[:7] + [nav(root + 'hat.html', 'HAT', 'hat'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[7],
-                       nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), nav(root + ECS_PAGE, '📊 Economy in numbers', 'notes'), main[8]]
-                       + [nav(root + 'law.html', 'Law', 'law'), nav(root + 'skills.html', 'Practise by skill', 'skills'), nav(root + 'revision.html', 'My revision', 'rev'),
-                          nav(root + 'search.html', 'Search', 'search'), nav(root + 'app.html', 'Get the app', 'app'), main[10], main[9], nav(YT, 'YouTube', 'yt', True)])
+    # menu (owner's directions, 23 Dec 2026): the six main categories in the strip, then MCQs, Ask and Feedback; the rest under "More"
+    main = [nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'css-corner.html', 'CSS', 'css'), nav(root + 'pms.html', 'PMS', 'pms'),
+            nav(root + 'job-tests.html', 'Other exams and jobs', 'jobs'), nav(root + 'law.html', 'Law and Judiciary', 'law'), nav(root + 'english.html', 'English', 'english'),
+            nav(root + 'gk-current-affairs.html', 'GK and Current Affairs', 'gk'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'ask.html', '🙋 Ask a question', 'ask'), nav(root + 'feedback.html', 'Feedback', 'feedback')]
+    navs = ''.join(main)
+    navs_all = ''.join(main[:8] + [nav(root + 'exam-calendar.html', '📅 Exam calendar', 'cal'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[8],
+                       nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), nav(root + ECS_PAGE, '📊 Economy in numbers', 'notes'),
+                       nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'hec-tests.html', 'HEC tests: LAW-GAT, LAT, HAT', 'hec'),
+                       nav(root + 'skills.html', 'Practise by skill', 'skills'), nav(root + 'revision.html', 'My revision', 'rev'),
+                       nav(root + 'search.html', 'Search', 'search'), nav(root + 'app.html', 'Get the app', 'app'), main[9], main[10], nav(YT, 'YouTube', 'yt', True)])
     appbar = '' if path == 'app.html' else (f'<div class="appbar" role="region" aria-label="Justujuu app"><div class="wrap">'
               f'<img src="{root}assets/icons/icon-192.png" alt="" width="40" height="40">'
               f'<p><b>📲 Get the free Justujuu app</b><span>All MCQs, notes and mocks on your phone · practise without internet</span></p>'
@@ -963,7 +983,8 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
     # Ask Justujuu (owner, 16 Dec 2026): a banner under the header on every page (✕ hides it for 3 days), and at the foot of content pages
     # the questions students asked from that page + an "Ask" link (filled in by app.js from Firestore qa/).
     no_ask = path in ('ask.html', 'answer-desk.html', 'login.html', 'account.html', '404.html', 'offline.html') or path.startswith('start')
-    askbar = '' if no_ask else (f'<div class="askbar" role="region" aria-label="Ask Justujuu"><div class="wrap"><i aria-hidden="true">🙋</i>'
+    # owner's directions, 23 Dec 2026 (item 1): this bar repeated the menu tab, the home-page box and the box at the foot of each page, so it is off.
+    askbar = '' if True else (f'<div class="askbar" role="region" aria-label="Ask Justujuu"><div class="wrap"><i aria-hidden="true">🙋</i>'
               f'<p><b>New: Ask Justujuu</b><span>Ask any question about competitive exams, your preparation or your career. The Justujuu team answers.</span><span lang="ur">{ASK_UR}</span></p>'
               f'<a class="abtn" href="{root}ask.html">Ask a question</a><button type="button" class="ax" data-askbar-close aria-label="Hide">✕</button></div></div>\n')
     qa_block = '' if (no_ask or path in ('index.html', 'privacy.html', 'about.html', 'feedback.html', 'app.html', 'search.html', 'revision.html')) else (
@@ -2155,7 +2176,11 @@ UPCOMING = [
   'links': [('exams/kppsc-asi-traffic-warden-2027.html', 'ASI mock and syllabus'), ('mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html', 'Khyber Pakhtunkhwa GK'), ('mcqs/computer-science-and-information-technology.html', 'Computer MCQs')]},
  {'org': 'KPPSC', 'title': 'KP PMS written examination', 'sub': 'PMS Officer BPS-17',
   'phases': [('2026-12-30', 'Compulsory papers from 30 December 2026'), ('2027-01-16', 'Exam in progress: optional papers until 16 January 2027')],
-  'links': [('mcqs.html', 'Practise MCQs'), ('notes.html', 'Study notes')]},
+  # owner's directions, 23 Dec 2026 (item 4): this card led only to the general MCQs page. KP PMS has the six CSS-style compulsory
+  # papers (Essay, Precis and Composition, Everyday Science, Current Affairs, Pakistan Affairs, Islamiat), so it links to each.
+  'links': [('english/essay-corner.html', 'English Essay'), ('english/precis-corner.html', 'Precis and Composition'), ('general-science-ability.html', 'Everyday Science'),
+            ('css-current-affairs.html', 'Current Affairs'), ('pakistan-affairs.html', 'Pakistan Affairs'), ('islamic-studies-css.html', 'Islamiat'),
+            ('mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html', 'KP: places, people and facts')]},
  {'org': 'PPSC', 'title': 'Junior Patrol Officer (BS-11)', 'sub': '187 posts · Punjab Ring Road Authority',
   'phases': [('2026-12-07', 'Last date to apply: 7 December 2026'), ('2027-06-30', 'Written test: date to be announced')],
   'links': [('exams/ppsc-junior-patrol-officer-2026.html', 'JPO mock test')]},
@@ -2544,14 +2569,11 @@ live = [x for x in data if x.get('law')]
 def law_live(sj):
     rows = ''.join(f'<div class="topic"><a class="t" href="{t["npath"] or t["path"]}">Chapter {t["chapter"]}: {e(t["name"])}</a>' + (f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["npath"]}">Notes</a>' if t["npath"] else '') + f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}">MCQs</a><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["path"]}#testmount">Test</a></div>' for t in sj['topics'])
     return f'<section class="band"><div class="wrap"><span class="badge ok">Now live</span><h2>{e(sj["name"])}</h2><p class="note">Six chapters of notes with examples, and MCQs for each chapter. Start with the notes, then test yourself.</p>{rows}<div class="btns" style="margin-top:16px"><a class="btn red" href="mcqs/{sj["slug"]}.html#testmount">Mixed test from all chapters</a></div></div></section>'
-write('law.html', page('law.html', 'Law for CSS and PMS: Free Modules | Justujuu', 'Free law modules for the CSS and PMS law papers: Constitutional Law notes and MCQs now live; Criminal, International, Muslim and Mercantile Law coming soon.',
-  f'''<section class="band pagehead"><div class="wrap"><h1>Law for CSS and PMS</h1><p>Free study modules for the law papers of CSS and PMS: notes, MCQs and tests for each subject, with lectures on our YouTube channel. All free, law included.</p>
-<div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe to hear when new modules go live</a><a class="btn ghost" href="css.html">CSS at a glance</a></div></div></section>
-{"".join(law_live(x) for x in live)}
+# The law modules (owner's material) go on the Law and Judiciary corner, written with the other corners below.
+LAW_MODULES = f'''{"".join(law_live(x) for x in live)}
 {"".join(f'<section class="band soft"><div class="wrap"><span class="badge ok">Now live</span><h2>{e(b["title"])}</h2><p class="note">{e(b["intro"])}</p>' + "".join(f'<div class="topic"><a class="t" href="{c["path"]}">{e(c["title"])}</a><span class="n">{e(c["sub"])}</span></div>' for c in b["chapters"]) + '</div></section>' for b in BOOKS if b["section"] == "law")}
 <section class="band soft"><div class="wrap"><h2>Coming soon</h2><p class="note">These modules are being prepared and will be added one by one.</p><div class="grid">{lawcards}</div></div></section>
-<section class="band gatband"><div class="wrap"><h2>Law graduates: LAW-GAT preparation</h2><p class="note">Notes on the full HEC LAW-GAT syllabus, practice MCQs with legal references, past LAW-GAT questions and a 100-question mock test.</p><div class="btns"><a class="btn red" href="law-gat.html">Open LAW-GAT</a><a class="btn ghost" href="lat.html">LAT: Law Admission Test</a></div></div></section>
-{yt_band()}''', 'law'))
+'''
 
 # ---------- notes books (case notes, Urdu PDF notes) ----------
 for b in BOOKS:
@@ -5144,6 +5166,7 @@ def phase_text(ph, cls='xs'):
 DOOR_PH = {
  'pms': [('2027-01-10', 'GK paper (Phase I): Sunday 10 January 2027 (tentative)'), ('2027-12-31', 'Phase II papers: dates to be announced by PPSC')],
  'css': [('2027-01-27', 'CSS 2027 written exam from 27 January (tentative)'), ('2027-02-20', 'CSS 2027 written exam in progress'), ('2027-12-31', "CSS 2028: watch for FPSC's notice")],
+ 'law': [('2026-12-20', 'LAW-GAT test: Sunday 20 December 2026'), ('2026-12-31', 'LAW-GAT result: 31 December 2026'), ('2027-01-31', 'LAT: apply by 28 December; test Sunday 31 January 2027 (tentative)'), ('2027-06-30', 'Next LAW-GAT and LAT: dates in ETC’s Test Calendar 2027')],
  'hec': [('2026-12-20', 'LAW-GAT test: Sunday 20 December 2026'), ('2026-12-31', 'LAW-GAT and HAT results: 31 December 2026'), ('2027-01-31', 'LAT: apply by 28 December; test Sunday 31 January 2027 (tentative)'), ('2027-06-30', 'Next tests: dates in ETC’s Test Calendar 2027')],
 }
 _JOBCLOSE = [u['phases'][0][0] for u in UPC['jobs'] if u['phases'][0][1].startswith('Last date')]
@@ -5151,12 +5174,14 @@ _JOBN = sum(1 for u in UPC['jobs'] if _applying(u))
 def _jobs_line(n): return f'{n} job{"s" if n != 1 else ""} open for applications' if n else 'Prepare for upcoming job tests'
 def xdoor(cls, href, ic, name, line, stat):
     return f'<a class="xdoor {cls}" href="{href}"><span class="ic" aria-hidden="true">{ic}</span><b>{name}</b><span class="xl">{line}</span>{stat}</a>'
+# The six main categories (owner's directions, 23 Dec 2026, item 2), in this order.
 DOORS = ''.join([
- xdoor('x-pms', 'pms.html', '🏛️', 'PMS', 'PMS Punjab, paper by paper. Other provinces will follow.', phase_text(DOOR_PH['pms'])),
- xdoor('x-css', 'css-corner.html', '🎓', 'CSS', 'FPSC, every year: the six compulsory papers and optional subjects.', phase_text(DOOR_PH['css'])),
- xdoor('x-eng', 'english.html', '✍️', 'CSS English', 'Essay and Precis, level by level, with your own progress report.', '<span class="xs">Start with the diagnostic test</span>'),
- xdoor('x-job', 'job-tests.html', '💼', 'Job tests', 'PPSC, FPSC, KPPSC, SPSC, BPSC, NTS and other recruitment tests.', f'<span class="xs" data-jobcount="{"|".join(_JOBCLOSE)}">{_jobs_line(_JOBN)}</span>'),
- xdoor('x-law', 'hec-tests.html', '⚖️', 'LAW-GAT and LAT', 'HEC law tests, plus HAT for MS/MPhil admission.', phase_text(DOOR_PH['hec'])),
+ xdoor('x-css', 'css-corner.html', '🎓', 'CSS', 'FPSC, every year: the six compulsory papers and the optional subjects.', phase_text(DOOR_PH['css'])),
+ xdoor('x-pms', 'pms.html', '🏛️', 'PMS', 'PMS Punjab, paper by paper, and KP PMS. Other provinces will follow.', phase_text(DOOR_PH['pms'])),
+ xdoor('x-job', 'job-tests.html', '💼', 'Other exams and job tests', 'PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, ETC and HAT.', f'<span class="xs" data-jobcount="{"|".join(_JOBCLOSE)}">{_jobs_line(_JOBN)}</span>'),
+ xdoor('x-law', 'law.html', '⚖️', 'Law and Judiciary', 'LAW-GAT, LAT, court and legal jobs, and law subjects.', phase_text(DOOR_PH['law'])),
+ xdoor('x-eng', 'english.html', '✍️', 'English learning', 'From your first sentence to CSS Essay and Precis, with help in Urdu.', '<span class="xs">Start from zero, or take the diagnostic test</span>'),
+ xdoor('x-gk', 'gk-current-affairs.html', '🌍', 'GK and Current Affairs', 'PMS GK, current affairs, world events and Pakistan’s economy.', f'<span class="xs">World events updated {wdate(WORLD["updated"])}</span>'),
 ])
 def mini_card(u):
     pin = ' data-pin="1"' if u.get('pin') else ''
@@ -5167,7 +5192,7 @@ def _kd_key(u):
     i, m = _cur_phase(u)
     return u['phases'][i][0] if not re.search(r'announced|progress', m, re.I) else '9999'
 _KD = sorted((u for u in UPCOMING if _cur_phase(u)[0] is not None), key=_kd_key)
-KEYDATES = (f'<div class="board keydates" data-upboard="home" data-limit="6"><div class="board-head"><h2>Key dates</h2><a href="exams.html">All exams ›</a></div>'
+KEYDATES = (f'<div class="board keydates" data-upboard="home" data-limit="5"><div class="board-head"><h2>Key dates</h2><a href="exam-calendar.html">Full exam calendar ›</a></div>'
             + ''.join(mini_card(u) for u in _KD) + '<p class="board-note">Nearest first. Dates from official announcements: always confirm on the commission\'s website.</p></div>')
 DATE_NOTE = '<p class="note" style="margin-top:14px">Dates are taken from official announcements. Always confirm them, and apply, on the commission\'s own website.</p>'
 
@@ -5178,18 +5203,18 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <p class="note">PPSC's notice of 4 December: Phase I is a 100-MCQ General Knowledge paper; only those who pass it sit Phase II, the other ten papers.</p>
 <div class="btns"><a class="btn red" href="pms-gk.html">5-week plan to 10 January</a><a class="btn ghost onDark" href="exams/ppsc-pms-general-knowledge.html">Take a GK mock</a><a class="btn ghost onDark" href="pms.html">All PMS papers ›</a></div></div></section>
 <section class="band hero"><div class="wrap">
-<div><div class="askhero" role="region" aria-label="Ask Justujuu"><span class="ic" aria-hidden="true">🙋</span>
-<div class="t"><b>Ask Justujuu: get your exam questions answered</b><span>Ask about any exam, your preparation or your career. The Justujuu team reads every question and answers it on the site.</span><span class="ur" lang="ur" dir="rtl">{ASK_UR}</span></div>
-<div class="b"><a class="btn red" href="ask.html">Ask a question</a><a class="btn ghost" href="ask.html#qaall">Read answers</a></div></div>
-<p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p>
-<h1>Choose your exam</h1>
+<div><h1>Choose your exam</h1>
 <p class="lead">MCQs, notes, past papers and mock tests, sorted by exam. Every test ends with a topic-wise analysis. No fees, ever.</p>
-<div class="xdoors">{DOORS}</div></div>
+<div class="xdoors">{DOORS}</div>
+<div class="askhero slim" role="region" aria-label="Ask Justujuu"><span class="ic" aria-hidden="true">🙋</span>
+<div class="t"><b>Ask Justujuu</b><span>Ask about any exam, your preparation or your career. The team answers on the site.</span><span class="ur" lang="ur" dir="rtl">{ASK_UR}</span></div>
+<div class="b"><a class="btn red" href="ask.html">Ask a question</a><a class="btn ghost" href="ask.html#qaall">Read answers</a></div></div>
+<p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p></div>
 {KEYDATES}
 </div></section>
 <section class="band soft" id="start"><div class="wrap"><h2>Practise every day</h2>
 <div class="doors">
-<a class="door red" href="revision.html#daily"><span class="ic">🔥</span><b>Daily challenge</b><span>10 PMS GK questions, the same for everyone today. Keep your streak going.</span></a>
+<a class="door red" href="revision.html#daily"><span class="ic">🔥</span><b>Daily challenge</b><span>10 PMS GK questions, the same for everyone today.</span><span class="xs streak" data-streak hidden>🔥 <b></b>-day streak</span></a>
 <a class="door" href="revision.html#due"><span class="ic">📌</span><b>My revision</b><span>Questions you got wrong come back after 1, 3, 7 and 14 days, with your saved questions.</span></a>
 <a class="door" href="mcqs.html"><span class="ic">✍️</span><b>Practise MCQs</b><span>Subject by subject and topic by topic. Tap an answer to check it.</span></a>
 <a class="door" href="exams.html"><span class="ic">⏱️</span><b>Take a mock test</b><span>Every mock test and MCQ practice, sorted by exam.</span></a>
@@ -5199,12 +5224,11 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <a class="tile t-eng" href="notes.html"><b>Study notes</b><span>Short notes for every topic</span></a>
 <a class="tile t-econ" href="pakistan-economy-statistics.html"><b>📊 Economy in numbers <span class="new">NEW</span></b><span>Pakistan’s key figures, 2025-26</span></a>
 <a class="tile t-past" href="past-papers.html"><b>Past papers</b><span>PMS GK 2005–2026 and CSS papers</span></a>
-<a class="tile t-world" href="international-events.html"><b>International Events</b><span>World news for your exam, in plain words</span></a>
 <a class="tile t-sc" href="skills.html"><b>Practise by skill</b><span>One skill, such as analogies, across all subjects</span></a>
-<a class="tile t-law" href="law.html"><b>Law</b><span>Constitutional Law and the leading cases</span></a>
+<a class="tile t-world" href="exam-calendar.html"><b>📅 Exam calendar</b><span>Every last date and test date</span></a>
 <a class="tile t-app" href="app.html"><b>📲 Get the Justujuu app</b><span>Install on your phone · practise offline</span></a>
 </div>
-<h3 style="margin:26px 0 10px">Subjects</h3><div class="chips">{_chips}</div></div></section>
+<details class="more" style="margin-top:22px"><summary><b>All subjects</b></summary><div class="chips" style="margin-top:12px">{_chips}</div></details></div></section>
 {wa_band()}
 {yt_band()}"""
 write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
@@ -5300,9 +5324,9 @@ write('css-corner.html', page('css-corner.html', 'CSS Preparation Corner: CSS 20
 # ---------- Job tests: two corners by date ----------
 _open = sorted([u for u in UPC['jobs'] if _applying(u)], key=lambda u: u['phases'][0][0])
 _prep = [u for u in UPC['jobs'] if not _applying(u) and _cur_phase(u)[0] is not None]
-jobs_body = _corner_head('Job tests', 'Job tests',
-    'Government jobs from PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, ETC and other testing bodies. Each job sits in one of two corners and moves by itself when its last date passes.',
-    '<a class="btn red" href="#open">Applications open</a><a class="btn ghost" href="#closed">Prepare for the test</a><a class="btn ghost" href="typing-test.html">Typing speed test</a>') + f"""
+jobs_body = _corner_head('Other exams and job tests', 'Other exams and job tests',
+    'Government jobs from PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, ETC and other testing bodies, and HAT for MS/MPhil admission. Each job sits in one of two corners and moves by itself when its last date passes.',
+    '<a class="btn red" href="#open">Applications open</a><a class="btn ghost" href="#closed">Prepare for the test</a><a class="btn ghost" href="exam-calendar.html">Exam calendar</a><a class="btn ghost" href="hat.html">HAT</a><a class="btn ghost" href="typing-test.html">Typing speed test</a>') + f"""
 <div data-upboard="jobs">
 <section class="band" id="open"><div class="wrap"><h2><span class="dot dgreen"></span>Applications open: apply now</h2>
 <p class="note">Nearest last date first. Apply on the commission's website before the last date; each card links to the posts and to preparation on Justujuu.</p>
@@ -5326,21 +5350,89 @@ hec_body = _corner_head('LAW-GAT, LAT and HAT', 'LAW-GAT, LAT and HAT',
 {_pcard('Leading constitutional cases', 'Case summaries: facts, judgment and why each matters.', [_a('notes/constitutional-cases.html', 'Case notes'), _a('mcqs/law-gat.html', 'LAW-GAT units')])}
 </div></div></section>
 {yt_band()}"""
+
 write('hec-tests.html', page('hec-tests.html', 'LAW-GAT, LAT and HAT Preparation: HEC Tests, Dates, MCQs and Mocks | Justujuu',
-      'HEC tests on Justujuu: LAW-GAT for law graduates, LAT for LLB admission and HAT for MS/MPhil admission, with dates, notes, MCQs and mock tests.', hec_body, 'gat'))
+      'HEC tests on Justujuu: LAW-GAT for law graduates, LAT for LLB admission and HAT for MS/MPhil admission, with dates, notes, MCQs and mock tests.', hec_body, 'hec'))
+
+# ---------- Law and Judiciary corner (owner's directions, 23 Dec 2026, item 2) ----------
+_LAWRE = re.compile(r'LAW-GAT|\bLAT\b|Supreme Court|Counter Narcotics|\bCNF\b|Legal|Prosecut|Judicial|Election Commission')
+_law_up = [u for u in UPCOMING if _LAWRE.search(u['title'] + ' ' + u.get('sub', ''))]
+_law_ex = [x for x in EXAMS if exam_cat(x['slug'])[2] == 'law' or x['slug'] == 'ecp-assistant-election-commissioner']
+law_body = _corner_head('Law and Judiciary', 'Law and Judiciary',
+    'LAW-GAT for enrolment with the Bar, LAT for LLB admission, tests for court and legal posts, and the law subjects of CSS and PMS: notes, MCQs with legal references and mock tests.',
+    '<a class="btn red" href="law-gat.html">LAW-GAT</a><a class="btn ghost" href="lat.html">LAT</a><a class="btn ghost" href="supreme-court.html">Supreme Court jobs</a><a class="btn ghost" href="#subjects">Law subjects</a>') + f"""
+<section class="band"><div class="wrap"><h2>Dates: law tests and legal jobs</h2><div class="jobgrid" data-upboard="law">{''.join(up_card(u) for u in _law_up)}</div>{DATE_NOTE}</div></section>
+<section class="band soft"><div class="wrap"><h2>Mock tests</h2><div class="grid">{''.join(exam_card(x) for x in _law_ex)}</div></div></section>
+<section class="band" id="subjects"><div class="wrap"><h2>Study by subject</h2><div class="grid">
+{_pcard('LAW-GAT syllabus units', 'Constitution, CrPC, CPC, PPC, Qanun-e-Shahadat, contract, ethics and more, each answer with its legal reference.', [_a('mcqs/law-gat.html', 'All units'), _a('law-gat.html', 'LAW-GAT guide'), _a('mcqs/law-gat/past-law-gat-questions-2018-2026.html', 'Past questions')])}
+{_pcard('Leading constitutional cases', 'Case summaries: facts, judgment and why each case matters.', [_a('notes/constitutional-cases.html', 'Case notes')])}
+{_pcard('Elections Act 2017', 'Notes and MCQs for the ECP Assistant Election Commissioner test, checked against the Act.', [_a('elections-act-2017.html', 'Notes and MCQs'), _a('past-papers/ecp-aec-2025.html', 'ECP AEC 2025 paper')])}
+{_pcard('Court and legal jobs', 'Preparation for Supreme Court posts and other legal posts.', [_a('supreme-court.html', 'Supreme Court posts'), _a('punjab-cnf-jobs-2027.html', 'Punjab CNF (Assistant Director Legal)')])}
+</div></div></section>
+{LAW_MODULES}
+{yt_band()}"""
+write('law.html', page('law.html', 'Law and Judiciary: LAW-GAT, LAT, Court Jobs and Law Subjects | Justujuu',
+      'Free preparation for LAW-GAT, LAT, Supreme Court and other legal job tests, and the law subjects of CSS and PMS: notes, MCQs with legal references and mock tests.', law_body, 'law'))
+
+# ---------- GK and Current Affairs corner (owner's directions, 23 Dec 2026, item 2) ----------
+_SJ = {x['name']: x for x in data}
+_gk_names = ['General', 'Geography', 'Pakistan Studies', 'Pre-Partition History', 'Islamic Studies', 'Everyday Science', 'Physical Sciences', 'Biological Sciences',
+             'Environment Studies', 'Computer Science and IT', 'International Organizations', 'Basic Mathematics']
+_gk_chips = ''.join(f'<a href="mcqs/{_SJ[n]["slug"]}.html">{e(n)}</a>' for n in _gk_names if n in _SJ)
+_ca = _SJ.get('Current Affairs')
+_ca_rows = ''.join(f'<div class="topic"><a class="t" href="{t["path"]}">{e(t["name"])}</a>' + (f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{t["npath"]}">Notes</a>' if t.get('npath') else '') + '</div>' for t in (_ca['topics'] if _ca else []))
+gk_body = _corner_head('GK and Current Affairs', 'General Knowledge and Current Affairs',
+    'For the PMS General Knowledge paper, the CSS GK papers and the GK part of every job test: current affairs topics, world events explained, Pakistan’s economy in numbers and general knowledge by subject.',
+    '<a class="btn red" href="pms-gk.html">PMS GK plan</a><a class="btn ghost" href="exams/ppsc-pms-general-knowledge.html">PMS GK mock</a><a class="btn ghost" href="international-events.html">World events</a><a class="btn ghost" href="revision.html#daily">Daily challenge</a>',
+    f'World events last updated {wdate(WORLD["updated"])}') + f"""
+<section class="band"><div class="wrap"><h2>Start here</h2><div class="grid">
+{_pcard('PMS General Knowledge', 'Paper I of PMS Punjab: 100 MCQs in 90 minutes. A five-week plan, mock tests and every past paper since 2005.', [_a('pms-gk.html', '5-week plan'), _a('exams/ppsc-pms-general-knowledge.html', 'Mock test'), _a('past-papers.html#pms', 'Past papers')])}
+{_pcard('CSS Current Affairs', 'The FPSC syllabus head by head: Pakistan’s domestic affairs, external affairs and global issues.', [_a('css-current-affairs.html', 'Notes and MCQs'), _a('exams/css-current-affairs.html', 'MCQ practice')])}
+{_pcard('International Events', 'The big world stories in plain words, with what each one means for Pakistan.', [_a('international-events.html', 'All events')])}
+{_pcard('Pakistan’s economy in numbers', 'Growth, inflation, trade, debt and poverty for 2025-26, with official sources.', [_a(ECS_PAGE, 'Key figures')])}
+</div></div></section>
+<section class="band soft"><div class="wrap"><h2>Current affairs topics</h2><p class="note">Each topic has MCQs with explanations; most also have short notes.</p>{_ca_rows}</div></section>
+<section class="band"><div class="wrap"><h2>General knowledge by subject</h2><div class="chips">{_gk_chips}</div>
+<h3 style="margin-top:22px">Practise by skill</h3><div class="chips"><a href="skills/current-affairs.html">Current affairs</a><a href="skills/pakistan-affairs.html">Pakistan affairs</a><a href="skills/books-authors.html">Books and authors</a><a href="skills/world-history.html">World history</a><a href="skills.html">All skills</a></div></div></section>
+{wa_band()}{yt_band()}"""
+write('gk-current-affairs.html', page('gk-current-affairs.html', 'General Knowledge and Current Affairs for PMS, CSS and Job Tests | Justujuu',
+      'Free GK and current affairs preparation: PMS GK plan and mocks, CSS Current Affairs, world events explained, Pakistan’s economy in numbers and GK MCQs by subject.', gk_body, 'gk'))
+
+# ---------- Exam calendar (owner's directions, 23 Dec 2026, item 3): every dated stage of every exam on one page ----------
+_TBA = re.compile(r'announced|awaited|will inform|in progress|to be fixed|watch for', re.I)
+_cal = []
+for u in UPCOMING:
+    for d, m in u['phases']:
+        if d < _dt.date.today().isoformat(): continue
+        _cal.append((d if not _TBA.search(m) else '9999', d, u, m))
+_cal.sort(key=lambda r: (r[0], r[2]['title']))
+_CATN = {'pms': ('PMS', 'pms.html'), 'css': ('CSS', 'css-corner.html'), 'hec': ('HEC tests', 'hec-tests.html'), 'jobs': ('Other exams and jobs', 'job-tests.html')}
+_cal_rows = ''.join(
+    f'<tr data-date="{d}"{" data-tba" if k == "9999" else ""}><td data-l="Date">{"To be announced" if k == "9999" else e(wdate(d))}<br><small class="left" data-left="{"" if k == "9999" else d}"></small></td>'
+    f'<td data-l="Exam"><a href="{u["links"][0][0]}">{e(u["title"])}</a><br><small class="note">{e(u["org"])} · <a href="{_CATN[u["cat"]][1]}">{_CATN[u["cat"]][0]}</a></small></td><td data-l="What happens">{e(m)}</td></tr>'
+    for k, d, u, m in _cal)
+cal_body = _corner_head('Exam calendar', 'Exam calendar',
+    'Every last date to apply, test date and result date on Justujuu, nearest first. Stages with no fixed date yet are listed at the end. A row disappears by itself when its date has passed.',
+    '<a class="btn red" href="job-tests.html#open">Jobs open for applications</a><a class="btn ghost" href="exams.html">All mock tests</a>') + f"""
+<section class="band"><div class="wrap"><div class="scroll"><table class="stack calt"><thead><tr><th>Date</th><th>Exam</th><th>What happens</th></tr></thead><tbody>{_cal_rows}</tbody></table></div>{DATE_NOTE}</div></section>
+<script>(function(){{var t=new Date(Date.now()+5*36e5).toISOString().slice(0,10);document.querySelectorAll('.calt tr[data-date]').forEach(function(r){{var d=r.dataset.date;if(!r.hasAttribute('data-tba')&&d<t){{r.remove();return}}var s=r.querySelector('[data-left]');if(s&&s.dataset.left){{var n=Math.round((Date.parse(d)-Date.parse(t))/864e5);s.textContent=n===0?'Today':n===1?'Tomorrow':n+' days left';}}}});}})();</script>
+{wa_band()}"""
+write('exam-calendar.html', page('exam-calendar.html', 'Exam Calendar 2026-27: Last Dates, Test Dates and Results (PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, HEC) | Justujuu',
+      'All upcoming exam dates in one place: last dates to apply, test dates and result dates for PMS, CSS, PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, LAW-GAT, LAT and HAT.', cal_body, 'cal'))
+
 
 # ---------- All exams and mock tests, by corner ----------
 def _xsec(cid, title, hub, hubname, cards, soft):
     return f'<section class="band{" soft" if soft else ""}" id="{cid}"><div class="wrap"><div class="board-head"><h2>{title}</h2><a href="{hub}">{hubname} ›</a></div><div class="grid">{cards}</div></div></section>'
-_bycat = {k: [x for x in EXAMS if exam_cat(x['slug'])[2] == k] for k in ('pms', 'css', 'jobs', 'gat')}
+_bycat = {k: [x for x in EXAMS if exam_cat(x['slug'])[2] == k] for k in ('pms', 'css', 'jobs', 'law')}
 _soon = ''.join(f'<a class="card" href="{u["links"][0][0]}"><span class="badge">Preparation coming soon</span><h3>{e(u["title"])}</h3><p>{e(_cur_phase(u)[1] or "")}</p></a>' for u in UPC['jobs'] if not any(h.startswith('exams/') for h, _ in u['links']) and _cur_phase(u)[0] is not None)
 _eng_card = '<a class="card" href="english.html"><span class="badge ok">CSS English corner</span><h3>CSS English: Essay and Precis</h3><p>Lessons, marked exercises, mock papers and a progress report.</p></a>'
 exams_body = ('<section class="band pagehead"><div class="wrap"><h1>All exams and mock tests</h1><p>Every mock test and MCQ practice on Justujuu, sorted into the same corners as the menu. Each test ends with a topic-wise analysis.</p>'
-  '<div class="btns"><a class="btn red" href="#c-pms">PMS</a><a class="btn ghost" href="#c-css">CSS</a><a class="btn ghost" href="#c-jobs">Job tests</a><a class="btn ghost" href="#c-gat">LAW-GAT, LAT and HAT</a><a class="btn ghost" href="#guides">Exam guides</a></div></div></section>'
+  '<div class="btns"><a class="btn red" href="#c-pms">PMS</a><a class="btn ghost" href="#c-css">CSS</a><a class="btn ghost" href="#c-jobs">Other exams and job tests</a><a class="btn ghost" href="#c-law">Law and Judiciary</a><a class="btn ghost" href="#guides">Exam guides</a></div></div></section>'
   + _xsec('c-pms', 'PMS', 'pms.html', 'PMS corner', ''.join(exam_card(x) for x in _bycat['pms']), False)
   + _xsec('c-css', 'CSS', 'css-corner.html', 'CSS corner', _eng_card + ''.join(exam_card(x) for x in _bycat['css']), True)
-  + _xsec('c-jobs', 'Job tests', 'job-tests.html', 'Applications open and closed', ''.join(exam_card(x) for x in _bycat['jobs']) + _soon, False)
-  + _xsec('c-gat', 'LAW-GAT, LAT and HAT', 'hec-tests.html', 'HEC tests corner', ''.join(exam_card(x) for x in _bycat['gat']), True)
+  + _xsec('c-jobs', 'Other exams and job tests', 'job-tests.html', 'Applications open and closed', ''.join(exam_card(x) for x in _bycat['jobs']) + _soon, False)
+  + _xsec('c-law', 'Law and Judiciary', 'law.html', 'Law and Judiciary corner', ''.join(exam_card(x) for x in _bycat['law']), True)
   + '<section class="band" id="guides"><div class="wrap"><h2>Exam guides</h2><div class="btns">' + ''.join(f'<a class="btn ghost" href="#{k}">{n.split(":")[0]}</a>' for k, n, _, _ in ex) + '</div></div></section>' + exb)
 write('exams.html', page('exams.html', 'All Exams and Mock Tests: PMS, CSS, Job Tests, LAW-GAT and LAT | Justujuu', 'Every mock test and MCQ practice on Justujuu, sorted by exam: PMS, CSS, job tests, LAW-GAT, LAT and HAT, with short guides to each exam.', exams_body, 'exams'))
 
@@ -5550,6 +5642,23 @@ service cloud.firestore {
     match /qa/{id} {
       allow read: if true;
       allow write: if isStaff();
+    }
+    // reports/{id}: "Report a mistake" on an MCQ or a study note (owner's directions, 23 Dec 2026, item 9). Anyone may send one
+    // (no sign-in needed), only in this shape; only the team can read them and mark them resolved on the answer desk.
+    match /reports/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['kind', 'q', 'opts', 'ans', 'page', 'ptitle', 'topic', 'problem', 'name', 'at', 'status'])
+        && request.resource.data.kind in ['mcq', 'notes']
+        && request.resource.data.status == 'open'
+        && request.resource.data.at == request.time
+        && request.resource.data.problem is string && request.resource.data.problem.size() >= 3 && request.resource.data.problem.size() <= 1500
+        && request.resource.data.q is string && request.resource.data.q.size() <= 1500
+        && request.resource.data.opts is string && request.resource.data.opts.size() <= 1500
+        && request.resource.data.ans is string && request.resource.data.ans.size() <= 500
+        && request.resource.data.page is string && request.resource.data.page.size() <= 300
+        && request.resource.data.ptitle is string && request.resource.data.ptitle.size() <= 200
+        && request.resource.data.topic is string && request.resource.data.topic.size() <= 200
+        && request.resource.data.name is string && request.resource.data.name.size() <= 60;
+      allow read, update, delete: if isStaff();
     }
   }
 }

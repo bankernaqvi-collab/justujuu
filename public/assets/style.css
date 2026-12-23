@@ -813,3 +813,16 @@ body.standalone .fbfloat{bottom:12px}
 .revbox{background:var(--soft,#f3f5fa);border:1px solid var(--rule,#d9dde8);border-radius:12px;padding:16px 18px;margin:24px 0}
 .revbox h2{margin-top:0}.engrem{background:#fff4d6}
 @media (prefers-color-scheme:dark){.engrem{background:#3a3110}}
+/* Six main categories (owner's directions, 23 Dec 2026) */
+@media(min-width:520px){.xdoors .x-pms{grid-column:auto}}
+@media(min-width:1100px){.hero .xdoors{grid-template-columns:1fr 1fr 1fr}}
+.x-gk{background:#2f6b3a}
+.door .streak{display:inline-block;margin-top:8px;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;font-weight:700}
+.calt td small.left{color:var(--red,#d23f5a);font-weight:700}
+.askhero.slim{margin:18px 0 0;padding:12px 16px;gap:10px 14px}
+.askhero.slim .ic{font-size:26px}.askhero.slim .t b{font-size:17px}.askhero.slim .t span{font-size:14px}
+.askhero.slim .btn{min-height:40px;padding:6px 14px;font-size:14.5px}
+@media(max-width:620px){.askhero.slim .t span:not(.ur){display:none}}
+.ntools{margin-top:26px;padding-top:14px;border-top:1px solid var(--rule,#d9dde8)}
+.qa.desk.rep{border-left:4px solid #d23f5a}
+@media print{.ntools,.qtools{display:none!important}}
