@@ -974,3 +974,30 @@ document.addEventListener('click', async ev => {
     setTimeout(() => window.print(), 50);
   });
 })();
+
+/* ---------- English performance-review reminder (Stage 3, 23 Dec 2026) ----------
+   english.js saves a small summary (jj_engrev_<uid>: start, last review, last activity, redo due times) in this browser.
+   This bar shows it on every page of the site and the app, at most once a day (✕ hides it until tomorrow), with no
+   database read. It stays quiet for students who never used the English module, and after 60 days without practice. */
+(() => {
+const {Store, LS, ROOT} = window.JJ || {}; if (!Store) return;
+Store.onAuth(u => {
+  if (!u || document.getElementById('engprog') || document.getElementById('engsum')) return;
+  const c = LS.get('jj_engrev_' + u.uid, null); if (!c || !c.start) return;
+  const now = Date.now(), D = 864e5, t = new Date(now + 5 * 3600e3).toISOString().slice(0, 10);
+  if (LS.get('jj_engrem_hide', '') === t) return;
+  const redo = (c.redo || []).filter(x => x <= now).length, idle = Math.floor((now - (c.act || c.start)) / D), due = now - (c.rev || c.start) >= 7 * D;
+  if (idle > 60 || (!redo && !due && idle < 3)) return;
+  const main = document.querySelector('main'); if (!main) return;
+  const parts = [];
+  if (idle >= 3) parts.push(`You have not practised English for <b>${idle} days</b>.`);
+  if (due) parts.push('Your <b>weekly English review</b> is ready.');
+  if (redo) parts.push(`<b>${redo}</b> English exercise${redo > 1 ? 's are' : ' is'} due for a redo.`);
+  const bar = document.createElement('div');
+  bar.className = 'revbar engrem';
+  bar.innerHTML = `<div class="wrap"><span>📊 ${parts.join(' ')}</span><a class="btn red" href="${ROOT}english/my-progress.html#review">See my review</a><button type="button" aria-label="Hide until tomorrow">✕</button></div>`;
+  bar.querySelector('button').addEventListener('click', () => { LS.set('jj_engrem_hide', t); bar.remove(); });
+  main.prepend(bar);
+  try { if (window.gtag) gtag('event', 'eng_reminder_shown', {kind: idle >= 3 ? 'idle' : due ? 'review' : 'redo'}); } catch (e) {}
+});
+})();

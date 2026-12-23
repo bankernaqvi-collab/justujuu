@@ -27,7 +27,7 @@ let P = null;
 const blank = () => ({v: 1, start: 0, read: {}, ex: {}, done: {}, essays: [], precis: [], mocks: [], errs: [], words: {}, wsent: {}, wq: [], diag: [], ai: []});
 async function getP() {
   if (!Store.user) return null;
-  if (!P) { P = Object.assign(blank(), (await Store.engLoad()) || {}); }
+  if (!P) { P = Object.assign(blank(), (await Store.engLoad()) || {}); cacheRev(); }
   return P;
 }
 async function putP() { await Store.engSave(P); }
@@ -100,9 +100,10 @@ async function record(rec) {
   if (rec.wq) { P.wq.push(Object.assign({ts: now}, rec.wq)); P.wq = P.wq.slice(-60); }
   if (rec.diag) { P.diag = (P.diag || []).concat([Object.assign({ts: now}, rec.diag)]).slice(-10); }
   if (rec.ai) { P.ai = (P.ai || []).concat([Object.assign({ts: now}, rec.ai)]).slice(-40); }
+  if (rec.review) { P.review = now; P.reviews = (P.reviews || []).concat([Object.assign({ts: now}, rec.review)]).slice(-26); }
   if (!P.start) P.start = now;
   try { await putP(); } catch (e) { alert('Could not save: ' + friendly(e)); return false; }
-  refreshBar();
+  cacheRev(); refreshBar();
   return true;
 }
 Store.onAuth(async u => {
@@ -777,6 +778,66 @@ $$('form.fbform').forEach(f => f.addEventListener('submit', async ev => {
 let IDX = null, WRD = null;
 const loadWords = () => WRD || (WRD = fetch(ROOT + 'data/english-words.json').then(r => r.json()));
 const loadIdx = () => IDX || (IDX = fetch(ROOT + 'data/english-index.json').then(r => r.json()));
+/* ---------- weekly performance review and reminders (Stage 3, 23 Dec 2026) ----------
+   A redo falls due 1 day after a score below 60% and 7 days after a score of 60-79%; the weekly review falls due 7 days
+   after the last one (or after the start). app.js shows the reminder on every page from the small summary saved here in
+   this browser (jj_engrev_<uid>), so the reminder costs no extra database read. */
+const DAY = 864e5;
+function acts() {      // every saved activity time
+  const t = [];
+  Object.values(P.ex).forEach(a => a.forEach(x => t.push(x.ts)));
+  [P.read, P.words, P.done].forEach(o => Object.values(o || {}).forEach(v => t.push(v)));
+  [P.essays, P.precis, P.mocks, P.diag].forEach(a => (a || []).forEach(x => t.push(x.ts)));
+  return t.filter(Boolean);
+}
+function redoList() {
+  return Object.entries(P.ex).map(([id, a]) => {
+    const l = a[a.length - 1]; if (!l || !l.m) return null;
+    const p = pct(l.s, l.m); if (p >= 80) return null;
+    return {id, last: p, best: exStat(id).best, ts: l.ts, due: l.ts + (p < 60 ? 1 : 7) * DAY};
+  }).filter(Boolean).sort((a, b) => a.last - b.last);
+}
+function cacheRev() {
+  if (!P || !Store.user || !P.start) return;
+  const t = acts();
+  LS.set('jj_engrev_' + Store.user.uid, {start: P.start, rev: P.review || 0, act: t.length ? Math.max(...t) : P.start, redo: redoList().map(r => r.due).sort((a, b) => a - b).slice(0, 80)});
+}
+const reviewDue = () => !!P && !!P.start && Date.now() - (P.review || P.start) >= 7 * DAY;
+function weekStats(from, to) {
+  const at = []; Object.values(P.ex).forEach(a => a.forEach(x => { if (x.ts >= from && x.ts < to && x.m) at.push(pct(x.s, x.m)); }));
+  const inW = o => Object.values(o || {}).filter(v => v >= from && v < to).length;
+  const days = new Set(acts().filter(v => v >= from && v < to).map(dayNo)).size;
+  return {n: at.length, avg: at.length ? Math.round(at.reduce((a, b) => a + b, 0) / at.length) : null, read: inW(P.read), words: inW(P.words), days};
+}
+function reviewHTML(ix, r, short) {
+  const now = Date.now(), from = Math.max(P.review || 0, now - 7 * DAY), cur = weekStats(now - 7 * DAY, now), prev = weekStats(now - 14 * DAY, now - 7 * DAY);
+  const ex = id => ix.exercises[id], chap = c => (ix.chapters.find(x => x.slug === c) || {}).title || '';
+  const redo = redoList().filter(x => ex(x.id)), dueNow = redo.filter(x => x.due <= now);
+  const tests = Object.values(ix.exercises).filter(x => /^FT\d/.test(x.id) && r.st[x.id] && r.st[x.id].n && r.st[x.id].best < 60);
+  const weakA = r.areas.filter(a => a.tried >= 2 && a.avg !== null).sort((a, b) => a.avg - b.avg).slice(0, 2).filter(a => a.avg < 75);
+  const t = acts(), last = t.length ? Math.max(...t) : 0, idle = last ? Math.floor((now - last) / DAY) : 0;
+  const arrow = (a, b) => a === null || b === null ? '' : a > b ? ` <span class="tag good">▲ ${a - b}</span>` : a < b ? ` <span class="tag bad">▼ ${b - a}</span>` : ' <span class="tag">=</span>';
+  const due = reviewDue();
+  if (short) {
+    if (!due && !dueNow.length && idle < 3) return '';
+    return `<div class="eng-plan revnote"><p class="label">📊 Performance review</p><p>${idle >= 3 ? `You have not practised for <b>${idle} days</b>. A short session today keeps your progress alive. ` : ''}${due ? 'Your <b>weekly review</b> is ready. ' : ''}${dueNow.length ? `<b>${dueNow.length}</b> exercise${dueNow.length > 1 ? 's are' : ' is'} due for a redo.` : ''}</p><div class="btns"><a class="btn red" href="${ROOT}english/my-progress.html#review">Open my review</a></div></div>`;
+  }
+  const row = (lbl, a, b, unit = '') => `<tr><td data-l="">${lbl}</td><td class="num" data-l="This week">${a === null ? '–' : a + unit}${arrow(a, b)}</td><td class="num" data-l="Week before">${b === null ? '–' : b + unit}</td></tr>`;
+  const hist = (P.reviews || []).slice(-8);
+  return `<section class="revbox" id="review"><h2>📊 My weekly performance review</h2>
+    <p class="note">${due ? '<span class="tag bad">Due now</span> ' : ''}${P.review ? `Last review: ${fmtDate(P.review)}.` : 'Your first review.'} Look at it once a week: what went well, what to redo, and what to do next.</p>
+    ${idle >= 3 ? `<p class="notice">You have not practised for <b>${idle} days</b>. Even 20 minutes today will help: redo one exercise below and learn <a href="${chURL('vocabulary-builder')}">today's word</a>.</p>` : ''}
+    <table class="stack an"><thead><tr><th>Last 7 days</th><th class="num">This week</th><th class="num">Week before</th></tr></thead><tbody>
+    ${row('Days you practised', cur.days, prev.days)}${row('Exercise attempts', cur.n, prev.n)}${row('Average score', cur.avg, prev.avg, '%')}${row('Lessons studied', cur.read, prev.read)}${row('Words learnt', cur.words, prev.words)}</tbody></table>
+    <p>${cur.n === 0 ? 'No exercises this week. Set a small daily target: one lesson and one exercise.' : cur.avg !== null && prev.avg !== null && cur.avg > prev.avg ? 'Your scores went up this week. Well done: keep the same routine.' : cur.avg !== null && prev.avg !== null && cur.avg < prev.avg ? 'Your scores dropped a little. Slow down, re-read the rule before each exercise, and redo the ones below.' : 'Keep a steady routine: a little every day is better than a lot once a week.'}</p>
+    <h3>Redo these ${dueNow.length ? `(${dueNow.length} due now)` : ''}</h3>
+    ${redo.length ? `<ul class="weak">${redo.slice(0, 8).map(x => `<li>${x.due <= now ? '<span class="tag bad">Due</span>' : `<span class="tag">From ${fmtDate(x.due)}</span>`} <a href="${chURL(ex(x.id).chapter)}#ex-${x.id}">${esc(x.id)} ${esc(ex(x.id).title)}</a> <span class="note">last ${x.last}% · ${esc(chap(ex(x.id).chapter))}</span></li>`).join('')}</ul><p class="note">An exercise below 60% comes back after a day; one at 60–79% comes back after a week. Score 80% or more and it leaves this list.</p>` : '<p>Nothing to redo. Every exercise you tried is at 80% or more.</p>'}
+    ${tests.length ? `<h3>Level tests to take again</h3><ul class="weak">${tests.map(x => `<li><a href="${chURL(x.chapter)}#ex-${x.id}">${esc(x.title)}</a> <span class="note">best ${r.st[x.id].best}% · need 60%</span></li>`).join('')}</ul>` : ''}
+    ${weakA.length ? `<h3>Your weakest areas</h3><p>${weakA.map(a => `<b>${esc(a.a)}</b> (average best ${a.avg}%)`).join(' and ')}. Give these the first 20 minutes of each study day, and start with the redo list above.</p>` : ''}
+    ${hist.length ? `<details class="more"><summary><b>My past reviews</b></summary><table class="stack"><thead><tr><th>Review</th><th class="num">Attempts that week</th><th class="num">Average</th><th class="num">Days practised</th></tr></thead><tbody>${hist.slice().reverse().map(h => `<tr><td data-l="Review">${fmtDate(h.ts)}</td><td class="num" data-l="Attempts">${h.n}</td><td class="num" data-l="Average">${h.avg === null ? '–' : h.avg + '%'}</td><td class="num" data-l="Days">${h.days}</td></tr>`).join('')}</tbody></table></details>` : ''}
+    <div class="btns"><button type="button" class="btn red" data-act="revdone">${due ? 'I have read my review' : 'Save this review'}</button></div>
+    <p class="note">The next review falls due 7 days after you save this one. You will see a reminder on the site and in the app.</p></section>`;
+}
 function analyse(ix) {
   const exs = Object.values(ix.exercises), scored = exs.filter(x => x.kind !== 'practice');
   const st = Object.fromEntries(scored.map(x => [x.id, exStat(x.id)]));
@@ -896,7 +957,7 @@ if ($('#engsum') || cornerPage) waitAuth().then(async u => {
     ${await todayW()}
     ${(P.diag || []).length ? (() => { const dg = P.diag[P.diag.length - 1]; return `<p class="note">Diagnostic test: <b>${dg.total}/${dg.max}</b> on ${fmtDate(dg.ts)}. <a href="${chURL('diagnostic')}">Take it again</a> after four to six weeks to measure your progress.</p>`; })()
       : `<div class="eng-plan"><p class="label">Step 1</p><p><b>Take the diagnostic test</b> (about 30 minutes) to see where you stand in grammar, vocabulary, comprehension, precis and essay skills.</p><div class="btns"><a class="btn red" href="${chURL('diagnostic')}">Take the test</a></div></div>`}
-    ${planBox()}${r.weak.length ? `<h3>Work on these next</h3><ul class="weak">${r.weak.slice(0, 3).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul>` : ''}
+    ${planBox()}${reviewHTML(ix, r, true)}${r.weak.length ? `<h3>Work on these next</h3><ul class="weak">${r.weak.slice(0, 3).map(w => `<li>${lvlTag(w.lvl)} ${w.html}</li>`).join('')}</ul>` : ''}
     <div class="btns"><a class="btn red" href="${ROOT}english/my-progress.html">Full progress report</a></div></div>`;
 });
 
@@ -921,6 +982,7 @@ if (prog) waitAuth().then(async u => {
       <div class="stat"><b>${Object.keys(P.words || {}).length}</b><span>Words learnt · ${streak()}-day streak</span></div>
       <div class="stat"><b>${lastEssay === null ? '–' : lastEssay}</b><span>Latest essay /100</span></div><div class="stat"><b>${bestMock === null ? '–' : bestMock}</b><span>Best mock paper /100</span></div></div>
       ${planBox()}
+      ${reviewHTML(ix, r)}
       <h2 style="margin-top:28px">Your corners</h2><div class="corners">${showOrder(ix).map(ci => [ix.corners[ci], ci]).map(([c, ci]) => `<div class="corner"><h3>${esc(c.title)}</h3><ol class="clevels">${c.levels.map((lv, li) => { const o = levelOpen(ix, ci, li), inf = levelInfo(ix, ci, li); return `<li class="${!o ? 'lk' : inf.done ? 'ok' : 'now'}">${esc(lv.title)} <small class="note">${!o ? 'locked' : inf.done ? 'done' : `studied ${inf.studied}/${inf.chs.length}${inf.need ? `, exercises ${Math.min(inf.tried, inf.need)}/${inf.need}, avg ${inf.avg}%` : ''}`}</small></li>`; }).join('')}</ol><div class="btns"><a class="btn" href="${ROOT}${c.path}">Open the corner</a></div></div>`).join('')}</div>
       <h2 style="margin-top:28px" id="diagnostic">Diagnostic test</h2>
       ${(P.diag || []).length ? (() => { const f = P.diag[0], l = P.diag[P.diag.length - 1], two = P.diag.length > 1;
@@ -949,8 +1011,11 @@ if (prog) waitAuth().then(async u => {
       <details class="more" style="margin-top:28px"><summary><h2 style="display:inline">All exercises</h2></summary>
       <table class="stack an"><thead><tr><th>Exercise</th><th class="num">Attempts</th><th class="num">Last</th><th class="num">Best</th><th>Status</th></tr></thead><tbody>${exRows}</tbody></table></details>
       <div class="btns" style="margin-top:28px"><a class="btn" href="${ROOT}english.html">All chapters</a><a class="btn ghost" href="${ROOT}account.html">My MCQ results</a></div>`;
+    const rb = $('[data-act=revdone]', prog);
+    if (rb) rb.onclick = async () => { rb.disabled = true; const w = weekStats(Date.now() - 7 * DAY, Date.now()); if (await record({review: {n: w.n, avg: w.avg, days: w.days}})) { toast('Review saved. The next one is due in 7 days.'); draw(); location.hash = 'review'; } else rb.disabled = false; };
     $$('[data-fix]', prog).forEach(b => b.onclick = async () => { b.disabled = true; P.errs[+b.dataset.fix].fixed = true; try { await putP(); draw(); } catch (e) { alert(friendly(e)); b.disabled = false; } });
   };
   draw();
+  if (location.hash === '#review') { const rv = $('#review'); if (rv) rv.scrollIntoView(); }
 });
 }

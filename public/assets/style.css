@@ -809,3 +809,7 @@ body.standalone .fbfloat{bottom:12px}
 @media (prefers-color-scheme:dark){.urh{background:#3a3110;color:#fdf1c7}.corner.cfound{background:none}}
 @media print{.urh{background:#fff;border:1px solid #999}}
 @media (max-width:520px){.ftab{font-size:14px}.ftab th,.ftab td{padding:5px 6px}.ftab td[lang=ur]{font-size:15px}}
+/* English performance review (Stage 3) */
+.revbox{background:var(--soft,#f3f5fa);border:1px solid var(--rule,#d9dde8);border-radius:12px;padding:16px 18px;margin:24px 0}
+.revbox h2{margin-top:0}.engrem{background:#fff4d6}
+@media (prefers-color-scheme:dark){.engrem{background:#3a3110}}
