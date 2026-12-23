@@ -1,9 +1,9 @@
 """Foundation English: from zero (Justujuu, owner's request of 23 Dec 2026: a student with no English should become an
 expert by this site alone). Lessons in very simple English with an Urdu help box (class "urh"), examples in English and
 Urdu, common mistakes, and auto-marked exercises; every level ends with a level test. Exercise ids: FG grammar, FV
-vocabulary, FR reading, FW writing, FT level tests (areas in english_kit.AREA). Written fresh for Justujuu.
-Levels 1-4 written 23 Dec 2026; levels 5-8 follow."""
-from english_kit import fill, pick, mcq, chapter
+vocabulary, FR reading, FW writing, FC correction, FT level tests (areas in english_kit.AREA). Written fresh for Justujuu.
+Levels 1-4 written 23 Dec 2026 (Stage 1); levels 5-8 and the final test the same day (Stage 2)."""
+from english_kit import fill, pick, mcq, chapter, group, practice, write
 
 CHAPTERS = []
 LEVELS = []   # (title, description, [chapter slugs])
@@ -30,6 +30,9 @@ def add(slug, title, html, exercises):
     CHAPTERS.append(chapter(slug, title, html, exercises))
     for x in CHAPTERS[-1]['exercises']:
         x['foundation'] = True
+        if x['kind'] == 'group':   # never show a pair side by side
+            import random
+            random.Random(x['id']).shuffle(x['words'])
     return slug
 
 
@@ -661,3 +664,523 @@ L.append(add('f-test-4', 'Level 4 test: the past', f"""
     ]),
 ]))
 LEVELS.append(('The past', 'Was/were, regular and irregular past, did questions, past continuous and a story to read.', L))
+
+# =============================================================== LEVEL 5: The future and modal verbs
+L = []
+L.append(add('f-future', 'The future: will, going to, and plans', f"""
+<h3>Will</h3>
+<p>Use <b>will + verb</b> for a quick decision made now, a promise, an offer, or a prediction (what we think will happen). The verb after <i>will</i> has no -s and no <i>to</i>.</p>
+<p><i>The phone is ringing. I <b>will answer</b> it. I <b>will help</b> you, I promise. I think Pakistan <b>will win</b>. It <b>will</b> be cold tomorrow.</i></p>
+<p>Negative: <b>will not = won’t</b>: <i>I won’t be late.</i> Question: <i><b>Will</b> you come to the wedding?</i></p>
+{ur('will مستقبل کے لیے ہے: فوری فیصلہ، وعدہ، پیشکش یا اندازہ۔ اردو کا "گا، گی، گے"۔ جیسے: میں تمہاری مدد کروں گا = I will help you۔ will کے بعد فعل سادہ شکل میں آتا ہے۔')}
+<h3>Be going to</h3>
+<p>Use <b>am / is / are going to + verb</b> for a plan you have already made, or when you can see that something is about to happen.</p>
+<p><i>I <b>am going to</b> apply for the CSS exam next year. Look at those black clouds. It <b>is going to</b> rain.</i></p>
+<h3>Present continuous for fixed arrangements</h3>
+<p>For a fixed plan with a time, we often use the present continuous: <i>I <b>am meeting</b> the doctor at five tomorrow. We <b>are flying</b> to Karachi on Monday.</i></p>
+{ur('پہلے سے بنائے ہوئے ارادے کے لیے going to (میں اگلے سال CSS کا امتحان دینے والا ہوں)۔ طے شدہ پروگرام کے لیے present continuous (میں کل پانچ بجے ڈاکٹر سے مل رہا ہوں)۔')}
+<p>Future time words: <i>tomorrow, next week, next year, soon, in two days, tonight, later</i>.</p>
+{mistakes([('I will to go.', 'I will go.'), ('She will goes.', 'She will go.'), ('I going to study.', 'I am going to study.'), ('Will you to come?', 'Will you come?'), ('I will call you when I will reach.', 'I will call you when I reach.')])}
+<p class="note">After <i>when, before, after, until, if</i> about the future, use the present simple: <i>I will call you <b>when I reach</b> home</i>, not <s>when I will reach</s>.</p>
+<!--EX:FG27--><!--EX:FG28-->
+""", [
+    pick('FG27', 'Will or going to?', 'Choose the better form.', [
+        ('I’m thirsty. — I (will / am going to) get you some water.', 'will'), ('We have bought the tickets. We (will / are going to) visit Hunza in June.', 'are going to'),
+        ('Look at the sky! It (will / is going to) rain.', 'is going to'), ('I think the exam (will / is going to) be easy.', 'will'),
+        ('Don’t worry, I (won’t / am not going to) tell anyone. I promise.', 'won’t'), ('She has saved money. She (will / is going to) buy a laptop.', 'is going to'),
+        ('The bag is heavy. — Wait, I (will / am going to) carry it for you.', 'will'), ('Maybe it (will / is going to) snow in Murree this week, I am not sure.', 'will'),
+        ('He is going to (study / studies) medicine.', 'study'), ('Will they (come / comes) to the party?', 'come'),
+    ]),
+    pick('FG28', 'Future forms in sentences', 'Choose the correct words.', [
+        ('I will phone you when I (get / will get) home.', 'get'), ('If it (rains / will rain), we will stay inside.', 'rains'),
+        ('We (are meeting / meet) the manager at 10 tomorrow.', 'are meeting'), ('She (will be / will is) twenty next month.', 'will be'),
+        ('I (won’t / don’t will) forget your help.', 'won’t'), ('(Are you going to / Do you going to) apply for the job?', 'Are you going to'),
+        ('The shop will open after the workers (finish / will finish) the repairs.', 'finish'), ('They (are going / going) to sell their car.', 'are going'),
+        ('I promise I (will be / am being) on time.', 'will be'), ('Wait here until I (come / will come) back.', 'come'),
+    ]),
+]))
+
+L.append(add('f-modals', 'Modal verbs: must, should, may, might, could, have to', f"""
+<p><b>Modal verbs</b> are helping verbs that add a meaning such as duty, advice or possibility. After a modal, use the plain verb: no -s, no -ed, no <i>to</i>.</p>
+<table class="ftab"><thead><tr><th>Modal</th><th>Meaning</th><th>Example</th><th lang="ur">اردو</th></tr></thead><tbody>
+<tr><td>must</td><td>strong duty, a rule</td><td>You must wear a seat belt.</td><td lang="ur" dir="rtl">لازمی ہے / ضرور</td></tr>
+<tr><td>mustn’t</td><td>it is not allowed</td><td>You mustn’t smoke here.</td><td lang="ur" dir="rtl">ہرگز نہیں، منع ہے</td></tr>
+<tr><td>have to / has to</td><td>it is necessary (often a rule from outside)</td><td>She has to wear a uniform.</td><td lang="ur" dir="rtl">کرنا پڑتا ہے</td></tr>
+<tr><td>don’t have to</td><td>it is not necessary</td><td>You don’t have to come on Sunday.</td><td lang="ur" dir="rtl">ضرورت نہیں</td></tr>
+<tr><td>should</td><td>advice, the right thing</td><td>You should see a doctor.</td><td lang="ur" dir="rtl">چاہیے</td></tr>
+<tr><td>may / might</td><td>maybe, possibility</td><td>It may rain. He might be late.</td><td lang="ur" dir="rtl">شاید</td></tr>
+<tr><td>may</td><td>polite permission</td><td>May I come in?</td><td lang="ur" dir="rtl">کیا میں … سکتا ہوں؟</td></tr>
+<tr><td>could</td><td>past ability; polite request</td><td>I could swim at five. Could you open the window?</td><td lang="ur" dir="rtl">سکتا تھا / کیا آپ … سکتے ہیں؟</td></tr>
+<tr><td>would</td><td>polite offer or request</td><td>Would you like some tea?</td><td lang="ur" dir="rtl">کیا آپ … پسند کریں گے؟</td></tr></tbody></table>
+{ur('Modal افعال کسی بات میں فرض، مشورہ، اجازت یا امکان کا مطلب شامل کرتے ہیں۔ ان کے بعد فعل ہمیشہ سادہ شکل میں آتا ہے۔ خاص فرق یاد رکھیں: mustn’t کا مطلب ہے "منع ہے"، جبکہ don’t have to کا مطلب ہے "ضروری نہیں"۔')}
+{mistakes([('You must to go.', 'You must go.'), ('She should studies.', 'She should study.'), ('He can drives.', 'He can drive.'), ('You mustn’t come tomorrow; it is a holiday.', 'You don’t have to come tomorrow; it is a holiday.'), ('May you help me?', 'Could you help me?')])}
+<!--EX:FG29--><!--EX:FG30-->
+""", [
+    pick('FG29', 'Choose the right modal', 'Choose the modal that fits the meaning.', [
+        ('You have a high fever. You (should / might) see a doctor.', 'should'), ('Students (must / might) not use phones in the exam hall. It is a rule.', 'must'),
+        ('Take an umbrella. It (might / must) rain.', 'might'), ('(May / Must) I use your pen?', 'May'),
+        ('Tomorrow is a holiday, so we (don’t have to / mustn’t) go to the office.', 'don’t have to'), ('(Could / Should) you lower your voice, please?', 'Could'),
+        ('When I was young, I (could / can) run very fast.', 'could'), ('(Would / Will) you like some biryani?', 'Would'),
+        ('This is a hospital. You (mustn’t / don’t have to) make noise.', 'mustn’t'), ('My father (has to / have to) leave home at six for work.', 'has to'),
+    ]),
+    pick('FG30', 'The verb after a modal', 'Choose the correct form.', [
+        ('She should (eat / eats) more fruit.', 'eat'), ('We must (to finish / finish) this today.', 'finish'), ('He might (come / came) later.', 'come'),
+        ('You don’t have to (pay / paid) for this.', 'pay'), ('Could you (helping / help) me?', 'help'), ('They may (be / are) at home now.', 'be'),
+        ('He has to (work / works) on Saturday.', 'work'), ('You should not (drive / driving) fast.', 'drive'), ('I can (speak / speaking) a little Pashto.', 'speak'),
+        ('Would you (open / to open) the door, please?', 'open'),
+    ]),
+]))
+
+L.append(add('f-read-future', 'Reading 3: plans for the future', f"""
+<p>Read the passage about a student’s plans. Look for <i>will, going to</i> and the modal verbs. Then answer the questions.</p>
+<div class="passage"><p>Ayesha is a final-year student at a college in Bahawalpur. Next year she is going to apply for the CSS exam. She knows that the exam is difficult, so she has made a plan. Every day she is going to read one English newspaper and write one paragraph. On Saturdays she will take a practice test. Her teacher says she should start with grammar, because good grammar makes every paper easier. Ayesha says, “I might fail the first time, but I will not give up.” Her parents support her. Her father says she does not have to worry about money for books; he will buy them. Before the exam she must also learn current affairs, so she is going to make notes every evening.</p></div>
+{ur('مشکل لفظ: apply = درخواست دینا، give up = ہمت ہارنا، support = ساتھ دینا، current affairs = حالاتِ حاضرہ۔')}
+<!--EX:FR3-->
+""", [
+    mcq('FR3', 'Questions on the passage', 'Choose the correct answer from the passage.', [
+        ('Where does Ayesha study?', ['In Multan', 'In Bahawalpur', 'In Lahore', 'In Quetta'], 1),
+        ('What is she going to do next year?', ['Get married', 'Apply for the CSS exam', 'Start a job', 'Go abroad'], 1),
+        ('What will she do on Saturdays?', ['Visit her teacher', 'Take a practice test', 'Read novels', 'Rest'], 1),
+        ('According to her teacher, what should she start with?', ['Current affairs', 'Essays', 'Grammar', 'Mathematics'], 2),
+        ('What does Ayesha say she will not do?', ['Fail', 'Give up', 'Study', 'Read newspapers'], 1),
+        ('Who will buy her books?', ['Her teacher', 'Her mother', 'Her father', 'The college'], 2),
+        ('"She does not have to worry" means:', ['She must worry', 'It is not necessary for her to worry', 'She is not allowed to worry', 'She will worry'], 1),
+        ('Which word in the passage shows possibility?', ['must', 'might', 'should', 'will'], 1),
+    ]),
+]))
+
+L.append(add('f-test-5', 'Level 5 test: the future and modals', f"""
+<p>This test checks Level 5: will, going to, the present continuous for plans, and the modal verbs. Aim for 60% or more.</p>
+{ur('یہ ٹیسٹ لیول 5 پر ہے: مستقبل کے صیغے اور modal افعال۔')}
+<!--EX:FT5-->
+""", [
+    mcq('FT5', 'Level 5 test (20 questions)', 'Choose the correct answer.', [
+        ('I think it ______ hot tomorrow.', ['will be', 'will is', 'is going be', 'be'], 0),
+        ('She ______ study law next year. She has decided.', ['is going to', 'going to', 'will to', 'goes to'], 0),
+        ('The phone is ringing. I ______ it.', ['answer', 'will answer', 'am going answer', 'answered'], 1),
+        ('I will call you when I ______ home.', ['will reach', 'reach', 'reached', 'reaching'], 1),
+        ('______ you come to my wedding?', ['Do', 'Will', 'Are', 'Does'], 1),
+        ('We ______ the dentist at four tomorrow; it is fixed.', ['meet', 'are meeting', 'met', 'will meeting'], 1),
+        ('You ______ wear a helmet on a motorbike. It is the law.', ['must', 'might', 'could', 'would'], 0),
+        ('You look tired. You ______ rest.', ['should', 'mustn’t', 'don’t have to', 'might not'], 0),
+        ('It ______ rain later, but I am not sure.', ['must', 'might', 'has to', 'should'], 1),
+        ('______ I sit here?', ['Must', 'May', 'Should', 'Will'], 1),
+        ('Tomorrow is Sunday. You ______ go to school.', ['mustn’t', 'don’t have to', 'can’t', 'shouldn’t'], 1),
+        ('You ______ park here. The sign says No Parking.', ['mustn’t', 'don’t have to', 'might', 'could'], 0),
+        ('She should ______ harder.', ['works', 'work', 'to work', 'worked'], 1),
+        ('He has to ______ early.', ['leaves', 'left', 'leave', 'leaving'], 2),
+        ('When I was a child, I ______ climb trees.', ['can', 'could', 'may', 'must'], 1),
+        ('______ you like a cup of tea?', ['Will', 'Would', 'Do', 'Are'], 1),
+        ('Look at that car! It ______ hit the wall.', ['is going to', 'will to', 'goes', 'going'], 0),
+        ('My sister ______ get up at five every day for her job.', ['have to', 'has to', 'must to', 'should to'], 1),
+        ('I ______ tell your secret. I promise.', ['won’t', 'don’t', 'am not', 'not will'], 0),
+        ('Which sentence is correct?', ['He might comes late.', 'He might come late.', 'He might to come late.', 'He mights come late.'], 1),
+    ]),
+]))
+LEVELS.append(('The future and modal verbs', 'Will and going to, plans, and must, should, may, might, could, have to.', L))
+
+# =============================================================== LEVEL 6: Present perfect and describing
+L = []
+L.append(add('f-present-perfect', 'Present perfect: have done, has done', f"""
+<p>The <b>present perfect</b> joins the past to now. Form: <b>have / has + past participle</b> (the third form of the verb).</p>
+<p><i>I <b>have finished</b> my work. She <b>has gone</b> to Lahore. We <b>have lived</b> here for ten years.</i></p>
+{ur('Present perfect ماضی کو حال سے جوڑتا ہے: کام ہو چکا ہے اور اس کا اثر اب بھی ہے۔ have/has کے ساتھ فعل کی تیسری شکل۔ اردو کا "چکا ہے، چکی ہے"۔ جیسے: میں نے اپنا کام ختم کر لیا ہے = I have finished my work۔')}
+<h3>When to use it</h3>
+<ul><li>Experience in your life, with no time given: <i>I <b>have visited</b> Gilgit. <b>Have</b> you ever <b>eaten</b> sushi? I <b>have never seen</b> snow.</i></li>
+<li>A past action with a result now: <i>I <b>have lost</b> my keys</i> (I cannot open the door now).</li>
+<li>Something that started in the past and is still true, with <b>since</b> and <b>for</b>: <i>She <b>has worked</b> here <b>since</b> 2020. They <b>have been</b> friends <b>for</b> five years.</i></li>
+<li>With <b>just, already, yet</b>: <i>He has <b>just</b> left. I have <b>already</b> paid. Have you finished <b>yet</b>? I haven’t eaten <b>yet</b>.</i></li></ul>
+<p><b>Since</b> + a point in time (since Monday, since 2020, since morning). <b>For</b> + a length of time (for two hours, for three years, for a long time).</p>
+{ur('since کے ساتھ وقت کا آغاز (since 2020 یعنی 2020 سے)۔ for کے ساتھ وقت کا دورانیہ (for five years یعنی پانچ سال سے)۔')}
+<h3>Third forms to learn</h3>
+<table class="ftab"><thead><tr><th>Verb</th><th>Past</th><th>Third form</th><th>Verb</th><th>Past</th><th>Third form</th></tr></thead><tbody>
+<tr><td>go</td><td>went</td><td>gone</td><td>see</td><td>saw</td><td>seen</td></tr>
+<tr><td>do</td><td>did</td><td>done</td><td>eat</td><td>ate</td><td>eaten</td></tr>
+<tr><td>write</td><td>wrote</td><td>written</td><td>take</td><td>took</td><td>taken</td></tr>
+<tr><td>give</td><td>gave</td><td>given</td><td>speak</td><td>spoke</td><td>spoken</td></tr>
+<tr><td>be</td><td>was / were</td><td>been</td><td>break</td><td>broke</td><td>broken</td></tr>
+<tr><td>know</td><td>knew</td><td>known</td><td>begin</td><td>began</td><td>begun</td></tr>
+<tr><td>buy</td><td>bought</td><td>bought</td><td>make</td><td>made</td><td>made</td></tr>
+<tr><td>come</td><td>came</td><td>come</td><td>forget</td><td>forgot</td><td>forgotten</td></tr>
+<tr><td>work (regular)</td><td>worked</td><td>worked</td><td>live (regular)</td><td>lived</td><td>lived</td></tr></tbody></table>
+{mistakes([('I have went there.', 'I have gone there.'), ('She has wrote a letter.', 'She has written a letter.'), ('I live here since 2015.', 'I have lived here since 2015.'), ('I have seen him yesterday.', 'I saw him yesterday.'), ('He has finished his work for two hours.', 'He finished his work two hours ago.')])}
+<!--EX:FG31--><!--EX:FG32--><!--EX:FG33-->
+""", [
+    fill('FG31', 'Third forms', 'Write the third form (past participle) of each verb.', [
+        ('go → ______', 'gone', []), ('write → ______', 'written', []), ('see → ______', 'seen', []), ('eat → ______', 'eaten', []),
+        ('take → ______', 'taken', []), ('speak → ______', 'spoken', []), ('break → ______', 'broken', []), ('forget → ______', 'forgotten', []),
+        ('do → ______', 'done', []), ('be → ______', 'been', []),
+    ]),
+    pick('FG32', 'Since or for?', 'Choose since (a starting point) or for (a length of time).', [
+        ('I have known him (since / for) 2018.', 'since'), ('She has been ill (since / for) three days.', 'for'), ('We have waited (since / for) two hours.', 'for'),
+        ('He has worked here (since / for) January.', 'since'), ('They have lived in Quetta (since / for) a long time.', 'for'), ('I haven’t eaten (since / for) morning.', 'since'),
+        ('It has rained (since / for) Monday.', 'since'), ('My uncle has been a teacher (since / for) twenty years.', 'for'), ('I have studied English (since / for) I was ten.', 'since'),
+        ('The shop has been closed (since / for) a week.', 'for'),
+    ]),
+    pick('FG33', 'Present perfect or past simple?', 'Choose the correct form. A finished past time (yesterday, in 2020, ago) needs the past simple.', [
+        ('I (have seen / saw) that film last night.', 'saw'), ('I (have seen / saw) that film three times in my life.', 'have seen'),
+        ('She (has lost / lost) her phone. She can’t call you now.', 'has lost'), ('We (have visited / visited) Lahore in 2022.', 'visited'),
+        ('(Have you ever been / Did you ever be) to Karachi?', 'Have you ever been'), ('He (has left / left) the office two hours ago.', 'left'),
+        ('I (have just finished / just finished yesterday) my homework.', 'have just finished'), ('They (have lived / lived) here since 2010.', 'have lived'),
+        ('When (have you arrived / did you arrive)?', 'did you arrive'), ('I haven’t paid the bill (yet / already).', 'yet'),
+    ]),
+]))
+
+L.append(add('f-comparatives', 'Comparing: bigger, the biggest, more beautiful', f"""
+<p>To compare two things, use the <b>comparative</b> + <b>than</b>. To say something is the top of a group, use <b>the</b> + <b>superlative</b>.</p>
+<table class="ftab"><thead><tr><th>Rule</th><th>Adjective</th><th>Comparative</th><th>Superlative</th></tr></thead><tbody>
+<tr><td>Short words: -er, -est</td><td>tall, old, cheap</td><td>taller, older, cheaper</td><td>the tallest, the oldest, the cheapest</td></tr>
+<tr><td>Ends in -e: -r, -st</td><td>large, nice</td><td>larger, nicer</td><td>the largest, the nicest</td></tr>
+<tr><td>One vowel + one consonant: double</td><td>big, hot, thin</td><td>bigger, hotter, thinner</td><td>the biggest, the hottest, the thinnest</td></tr>
+<tr><td>Ends in consonant + y: -ier, -iest</td><td>easy, happy, busy</td><td>easier, happier, busier</td><td>the easiest, the happiest, the busiest</td></tr>
+<tr><td>Long words: more, most</td><td>beautiful, important, expensive</td><td>more beautiful, more important</td><td>the most beautiful, the most important</td></tr>
+<tr><td>Special</td><td>good, bad, far</td><td>better, worse, farther / further</td><td>the best, the worst, the farthest</td></tr></tbody></table>
+<p><i>K2 is <b>higher than</b> Nanga Parbat. Karachi is <b>the largest</b> city in Pakistan. This book is <b>more useful than</b> that one.</i></p>
+<p><b>as … as</b> means equal: <i>Ali is <b>as tall as</b> his father. This test is <b>not as hard as</b> the last one.</i></p>
+{ur('دو چیزوں کا موازنہ: لفظ پر er لگا کر than (سے زیادہ)۔ سب سے زیادہ کے لیے the اور est۔ لمبے الفاظ کے ساتھ more اور most۔ good کا better اور best، bad کا worse اور worst۔ برابری کے لیے as … as۔')}
+{mistakes([('more taller', 'taller'), ('He is taller from me.', 'He is taller than me.'), ('the most best', 'the best'), ('gooder', 'better'), ('Karachi is largest city.', 'Karachi is the largest city.')])}
+<!--EX:FG34--><!--EX:FG35-->
+""", [
+    fill('FG34', 'Write the comparative', 'Write the comparative form of the word in brackets (one or two words).', [
+        ('A bus is ______ than a car. (big)', 'bigger', []), ('July is ______ than March in Lahore. (hot)', 'hotter', []),
+        ('This question is ______ than that one. (easy)', 'easier', []), ('Gold is ______ than silver. (expensive)', 'more expensive', []),
+        ('My health is ______ now. (good)', 'better', []), ('The traffic is ______ today than yesterday. (bad)', 'worse', []),
+        ('Your bag is ______ than mine. (heavy)', 'heavier', []), ('Islamabad is ______ than Karachi. (quiet)', 'quieter', ['more quiet']),
+        ('English is ______ for your career than you think. (important)', 'more important', []), ('He is ______ than his brother. (young)', 'younger', []),
+    ]),
+    pick('FG35', 'Comparative or superlative?', 'Choose the correct form.', [
+        ('K2 is the (higher / highest) mountain in Pakistan.', 'highest'), ('My house is (smaller / smallest) than yours.', 'smaller'),
+        ('This is the (better / best) day of my life.', 'best'), ('Ahmed is (more / most) careful than Bilal.', 'more'),
+        ('Who is the (more / most) famous poet of Urdu?', 'most'), ('Today is (colder / coldest) than yesterday.', 'colder'),
+        ('She is as (clever / cleverer) as her sister.', 'clever'), ('That was the (worse / worst) film I have ever seen.', 'worst'),
+        ('A plane is (faster / fastest) than a train.', 'faster'), ('The Indus is the (longer / longest) river in Pakistan.', 'longest'),
+    ]),
+]))
+
+L.append(add('f-adverbs', 'Adverbs: how we do things', f"""
+<p>An <b>adjective</b> describes a noun (a <i>careful</i> driver). An <b>adverb</b> describes a verb: how someone does something (he drives <i>carefully</i>).</p>
+<p>Most adverbs are adjective + <b>-ly</b>: <i>slow → slowly, quick → quickly, careful → carefully, easy → easily, happy → happily</i>.</p>
+<p>Special adverbs: <i>good → <b>well</b>, fast → <b>fast</b>, hard → <b>hard</b>, late → <b>late</b>, early → <b>early</b></i>. (<i>Hardly</i> means "almost not", a different word.)</p>
+{ur('صفت (adjective) اسم کی خوبی بتاتی ہے: a careful driver (محتاط ڈرائیور)۔ متعلق فعل (adverb) کام کا طریقہ بتاتا ہے: he drives carefully (وہ احتیاط سے گاڑی چلاتا ہے)۔ زیادہ تر adverb میں ly لگتا ہے۔ good کا adverb ہے well۔')}
+<p>The adverb usually comes after the verb, or after the object: <i>She speaks English <b>well</b>. He finished the work <b>quickly</b>.</i></p>
+<p>After <i>be, look, feel, seem, taste, smell</i>, use an adjective: <i>You look <b>tired</b>. The food tastes <b>good</b>. I feel <b>happy</b>.</i></p>
+{mistakes([('He speaks English very good.', 'He speaks English very well.'), ('She drives careful.', 'She drives carefully.'), ('He works hardly.', 'He works hard.'), ('I feel badly.', 'I feel bad.'), ('He speaks well English.', 'He speaks English well.')])}
+<!--EX:FG36-->
+""", [
+    pick('FG36', 'Adjective or adverb?', 'Choose the correct word.', [
+        ('He is a (slow / slowly) walker.', 'slow'), ('He walks (slow / slowly).', 'slowly'), ('She sings (beautiful / beautifully).', 'beautifully'),
+        ('You speak Urdu very (good / well).', 'well'), ('The soup tastes (good / well).', 'good'), ('Please drive (careful / carefully).', 'carefully'),
+        ('He works very (hard / hardly).', 'hard'), ('The students answered (correct / correctly).', 'correctly'), ('You look (happy / happily) today.', 'happy'),
+        ('The train arrived (late / lately).', 'late'),
+    ]),
+]))
+
+L.append(add('f-test-6', 'Level 6 test: present perfect and describing', f"""
+<p>This test checks Level 6: the present perfect, since and for, present perfect or past simple, comparatives and superlatives, and adverbs. Aim for 60% or more.</p>
+{ur('یہ ٹیسٹ لیول 6 پر ہے: present perfect، since/for، موازنہ اور adverbs۔')}
+<!--EX:FT6-->
+""", [
+    mcq('FT6', 'Level 6 test (20 questions)', 'Choose the correct answer.', [
+        ('I ______ my homework. Can I go out now?', ['have finished', 'finish', 'has finished', 'finishing'], 0),
+        ('She ______ to Dubai. She is not here now.', ['has gone', 'have gone', 'has went', 'gone'], 0),
+        ('We have lived here ______ 2019.', ['for', 'since', 'from', 'ago'], 1),
+        ('He has been ill ______ a week.', ['since', 'for', 'ago', 'from'], 1),
+        ('I ______ him yesterday.', ['have seen', 'saw', 'has seen', 'seen'], 1),
+        ('______ you ever ______ to Swat?', ['Did / be', 'Have / been', 'Have / went', 'Are / been'], 1),
+        ('I haven’t finished ______.', ['already', 'yet', 'just', 'since'], 1),
+        ('The third form of "write" is ______.', ['wrote', 'written', 'writed', 'writing'], 1),
+        ('The third form of "break" is ______.', ['broke', 'breaked', 'broken', 'braken'], 2),
+        ('Lahore is ______ than Sialkot.', ['big', 'bigger', 'biggest', 'more big'], 1),
+        ('This is the ______ building in the city.', ['tall', 'taller', 'tallest', 'most tall'], 2),
+        ('Her English is ______ than mine.', ['gooder', 'better', 'best', 'more good'], 1),
+        ('This is the ______ important lesson.', ['more', 'most', 'much', 'very'], 1),
+        ('Ali is as tall ______ his brother.', ['than', 'as', 'like', 'so'], 1),
+        ('He is taller ______ me.', ['from', 'then', 'than', 'that'], 2),
+        ('She speaks English very ______.', ['good', 'well', 'better', 'goodly'], 1),
+        ('Please walk ______; the floor is wet.', ['careful', 'carefully', 'care', 'more careful'], 1),
+        ('The food smells ______.', ['nicely', 'nice', 'nicer than', 'well'], 1),
+        ('He has worked here ______ ten years.', ['since', 'for', 'ago', 'during'], 1),
+        ('Which sentence is correct?', ['I have bought a car last month.', 'I bought a car last month.', 'I have buy a car last month.', 'I buyed a car last month.'], 1),
+    ]),
+]))
+LEVELS.append(('Present perfect and describing', 'Have done, since and for, comparing things, and adverbs.', L))
+
+# =============================================================== LEVEL 7: Everyday English
+L = []
+L.append(add('f-countable', 'Countable and uncountable: some, any, much, many', f"""
+<p><b>Countable</b> nouns can be counted: <i>one book, two books; an egg, six eggs</i>. <b>Uncountable</b> nouns cannot be counted one by one and have no plural: <i>water, milk, rice, sugar, money, information, advice, news, furniture, luggage, homework, traffic</i>.</p>
+{ur('جو چیزیں گنی جا سکیں وہ countable ہیں (کتاب، انڈا)۔ جو گنی نہ جا سکیں وہ uncountable ہیں (پانی، چاول، معلومات، مشورہ)۔ uncountable کی جمع نہیں بنتی: advices اور informations غلط ہیں۔')}
+<table class="ftab"><thead><tr><th>Word</th><th>Countable (books)</th><th>Uncountable (water)</th></tr></thead><tbody>
+<tr><td>a / an</td><td>a book</td><td>✗ (say: a glass of water, a piece of advice)</td></tr>
+<tr><td>some (positive)</td><td>some books</td><td>some water</td></tr>
+<tr><td>any (questions and negatives)</td><td>Are there any books? There aren’t any books.</td><td>Is there any water? There isn’t any water.</td></tr>
+<tr><td>many / much (how many? how much?)</td><td>many books, How many books?</td><td>much water, How much water?</td></tr>
+<tr><td>a few / a little (a small amount)</td><td>a few books</td><td>a little water</td></tr>
+<tr><td>a lot of (a large amount)</td><td>a lot of books</td><td>a lot of water</td></tr></tbody></table>
+<p class="note">Use <i>some</i> in a question when you offer or ask for something: <i>Would you like <b>some</b> tea? Can I have <b>some</b> water?</i></p>
+{ur('countable کے ساتھ many اور a few، uncountable کے ساتھ much اور a little۔ مثبت جملے میں some، سوال اور منفی میں any۔ a lot of دونوں کے ساتھ آتا ہے۔')}
+{mistakes([('many informations', 'a lot of information'), ('an advice', 'a piece of advice'), ('How much students?', 'How many students?'), ('I don’t have some money.', 'I don’t have any money.'), ('The news are good.', 'The news is good.')])}
+<!--EX:FG37--><!--EX:FG38-->
+""", [
+    pick('FG37', 'Much or many? A few or a little?', 'Choose the correct word.', [
+        ('How (much / many) sugar do you want?', 'much'), ('How (much / many) children are in the class?', 'many'), ('There isn’t (much / many) time.', 'much'),
+        ('I have (a few / a little) friends in Karachi.', 'a few'), ('Add (a few / a little) salt.', 'a little'), ('She doesn’t have (much / many) money.', 'much'),
+        ('There were (much / many) people at the jalsa.', 'many'), ('We need (a few / a little) chairs.', 'a few'), ('He gave me (a few / a little) advice.', 'a little'),
+        ('How (much / many) bags do you have?', 'many'),
+    ]),
+    pick('FG38', 'Some or any? Countable or not?', 'Choose the correct words.', [
+        ('There is (some / any) milk in the jug.', 'some'), ('Are there (some / any) letters for me?', 'any'), ('I don’t have (some / any) questions.', 'any'),
+        ('Would you like (some / any) tea?', 'some'), ('She gave me some useful (information / informations).', 'information'), ('He bought new (furniture / furnitures).', 'furniture'),
+        ('Can I give you (an advice / some advice)?', 'some advice'), ('The news (is / are) on at nine.', 'is'), ('I have a lot of (homework / homeworks) today.', 'homework'),
+        ('There aren’t (some / any) eggs in the fridge.', 'any'),
+    ]),
+]))
+
+L.append(add('f-prepositions-place', 'Where things are: in, on, at, under, between', f"""
+<table class="ftab"><thead><tr><th>Word</th><th>Meaning</th><th>Example</th><th lang="ur">اردو</th></tr></thead><tbody>
+<tr><td>in</td><td>inside</td><td>The pen is in the bag. She lives in Peshawar.</td><td lang="ur" dir="rtl">میں، اندر</td></tr>
+<tr><td>on</td><td>touching a surface</td><td>The book is on the table. The picture is on the wall.</td><td lang="ur" dir="rtl">پر، اوپر</td></tr>
+<tr><td>at</td><td>a point or a place where something happens</td><td>He is at the door. I am at work / at school / at home.</td><td lang="ur" dir="rtl">پر (کسی مقام پر)</td></tr>
+<tr><td>under</td><td>below</td><td>The cat is under the bed.</td><td lang="ur" dir="rtl">نیچے</td></tr>
+<tr><td>next to / beside</td><td>at the side</td><td>The bank is next to the post office.</td><td lang="ur" dir="rtl">ساتھ، برابر میں</td></tr>
+<tr><td>between</td><td>in the middle of two</td><td>The mosque is between the school and the park.</td><td lang="ur" dir="rtl">درمیان</td></tr>
+<tr><td>in front of / behind</td><td>before / at the back of</td><td>The car is in front of the house. The garden is behind it.</td><td lang="ur" dir="rtl">سامنے / پیچھے</td></tr>
+<tr><td>opposite</td><td>facing, across from</td><td>The hospital is opposite the bus stop.</td><td lang="ur" dir="rtl">آمنے سامنے</td></tr>
+<tr><td>to / into / from</td><td>movement</td><td>I go to the office. She came into the room. He is from Swat.</td><td lang="ur" dir="rtl">کی طرف / کے اندر / سے</td></tr></tbody></table>
+{ur('جگہ بتانے کے لیے: in (اندر)، on (سطح پر)، at (کسی مقام پر)۔ حرکت کے لیے to (کی طرف)، into (کے اندر)، from (سے)۔ خیال رکھیں: go home کہتے ہیں، go to home نہیں۔')}
+<p>Common fixed phrases: <i>at home, at work, at school, at the bus stop, in bed, in hospital, on the bus, on the train, in a car, on the floor, on page 10, in the picture</i>. Note: <i>go <b>home</b></i> (no <i>to</i>).</p>
+{mistakes([('He is in the bus.', 'He is on the bus.'), ('I am going to home.', 'I am going home.'), ('She lives at Lahore.', 'She lives in Lahore.'), ('The cat is under of the table.', 'The cat is under the table.'), ('between the school with the park', 'between the school and the park')])}
+<!--EX:FG39-->
+""", [
+    pick('FG39', 'Choose the right place word', 'Choose the correct preposition.', [
+        ('The keys are (in / on) my pocket.', 'in'), ('Put the plates (on / in) the table.', 'on'), ('Someone is (at / in) the door.', 'at'),
+        ('She sat (between / among) her two brothers.', 'between'), ('I live (in / at) Rawalpindi.', 'in'), ('He is sitting (on / in) the bus.', 'on'),
+        ('The shoes are (under / on) the bed, on the floor.', 'under'), ('She walked (into / at) the classroom.', 'into'), ('Let’s go (home / to home).', 'home'),
+        ('My father is (at / on) work now.', 'at'),
+    ]),
+]))
+
+L.append(add('f-everyday-words', 'Everyday words: family, home, work and opposites', f"""
+<h3>Family</h3>
+<p><i>father, mother, parents, son, daughter, brother, sister, husband, wife, grandfather, grandmother, uncle, aunt, cousin, nephew (brother’s or sister’s son), niece (brother’s or sister’s daughter), father-in-law, mother-in-law</i>.</p>
+{ur('English میں چچا، ماموں، خالو، پھوپھا سب کے لیے uncle، اور چچی، ممانی، خالہ، پھوپھی سب کے لیے aunt استعمال ہوتا ہے۔ بھتیجا یا بھانجا nephew، بھتیجی یا بھانجی niece۔ کزن کے لیے cousin۔')}
+<h3>At home and at work</h3>
+<p>Home: <i>kitchen, bedroom, bathroom, roof, stairs, cupboard, fridge, fan, bed, pillow, blanket, gas bill</i>. Work: <i>office, manager, colleague (a person you work with), salary, meeting, leave (time off), file, form, signature, deadline, interview, appointment</i>.</p>
+<h3>Opposites to learn</h3>
+<table class="ftab"><thead><tr><th>Word</th><th>Opposite</th><th>Word</th><th>Opposite</th></tr></thead><tbody>
+<tr><td>big</td><td>small</td><td>old</td><td>new / young</td></tr><tr><td>hot</td><td>cold</td><td>rich</td><td>poor</td></tr>
+<tr><td>easy</td><td>difficult</td><td>early</td><td>late</td></tr><tr><td>cheap</td><td>expensive</td><td>clean</td><td>dirty</td></tr>
+<tr><td>open</td><td>closed</td><td>full</td><td>empty</td></tr><tr><td>strong</td><td>weak</td><td>safe</td><td>dangerous</td></tr>
+<tr><td>right</td><td>wrong</td><td>buy</td><td>sell</td></tr><tr><td>remember</td><td>forget</td><td>arrive</td><td>leave</td></tr>
+<tr><td>win</td><td>lose</td><td>borrow</td><td>lend</td></tr></tbody></table>
+{ur('Opposite کا مطلب ہے متضاد لفظ۔ روز پانچ جوڑے یاد کریں اور ہر لفظ سے ایک جملہ بنائیں۔')}
+<!--EX:FV3--><!--EX:FV4--><!--EX:FV5-->
+""", [
+    pick('FV3', 'Family and work words', 'Choose the correct word.', [
+        ('My father’s brother is my (uncle / cousin).', 'uncle'), ('My uncle’s son is my (nephew / cousin).', 'cousin'),
+        ('My sister’s daughter is my (niece / nephew).', 'niece'), ('My mother’s mother is my (grandmother / aunt).', 'grandmother'),
+        ('My wife’s father is my (father-in-law / grandfather).', 'father-in-law'), ('A person you work with is a (colleague / customer).', 'colleague'),
+        ('The money you get every month for your job is your (salary / bill).', 'salary'), ('The last date to finish a task is the (deadline / meeting).', 'deadline'),
+        ('Time off from work is called (leave / salary).', 'leave'), ('We keep food cold in the (fridge / cupboard).', 'fridge'),
+    ]),
+    group('FV4', 'Match the opposites', ['cheap', 'expensive', 'full', 'empty', 'borrow', 'lend', 'remember', 'forget', 'safe', 'dangerous',
+                                          'arrive', 'leave', 'strong', 'weak', 'early', 'late', 'win', 'lose', 'clean', 'dirty'],
+          [['cheap', 'expensive'], ['full', 'empty'], ['borrow', 'lend'], ['remember', 'forget'], ['safe', 'dangerous'],
+           ['arrive', 'leave'], ['strong', 'weak'], ['early', 'late'], ['win', 'lose'], ['clean', 'dirty']], sim=False),
+    fill('FV5', 'Write the opposite', 'Write the opposite of the word in brackets.', [
+        ('This road is not safe; it is ______. (safe)', 'dangerous', []), ('The shop is not open; it is ______. (open)', 'closed', ['shut']),
+        ('The question was not easy; it was ______. (easy)', 'difficult', ['hard']), ('He did not buy his car; he ______ it. (bought)', 'sold', []),
+        ('The glass is not full; it is ______. (full)', 'empty', []), ('She is not poor; she is ______. (poor)', 'rich', ['wealthy']),
+        ('Your answer is not right; it is ______. (right)', 'wrong', ['incorrect']), ('The water is not hot; it is ______. (hot)', 'cold', []),
+        ('They did not lose the match; they ______ it. (lost)', 'won', []), ('I did not forget your name; I ______ it. (forgot)', 'remembered', []),
+    ]),
+]))
+
+L.append(add('f-read-office', 'Reading 4: a day at the office', f"""
+<p>Read the passage. It uses many tenses you have learnt. Then answer the questions.</p>
+<div class="passage"><p>Saima has worked as an assistant in a district office for two years. Yesterday was a busy day. When she reached the office at nine, there were a lot of files on her desk. Her manager had a meeting at eleven, so he asked her to prepare a short report first. She finished it in an hour and gave it to him before the meeting. In the afternoon, many people came to the office with their forms. Some of them did not have any copies of their ID cards, so Saima helped them to make copies at the shop opposite the office. At five o’clock she felt tired but happy. Tomorrow she is going to train two new colleagues, and she will teach them how to keep files in order. Her manager says she is the most careful worker in the office.</p></div>
+{ur('مشکل لفظ: district office = ضلعی دفتر، prepare a report = رپورٹ تیار کرنا، copies = نقول، train = تربیت دینا، in order = ترتیب سے۔')}
+<!--EX:FR4-->
+""", [
+    mcq('FR4', 'Questions on the passage', 'Choose the correct answer from the passage.', [
+        ('How long has Saima worked in the office?', ['One year', 'Two years', 'Five years', 'Since yesterday'], 1),
+        ('What did her manager ask her to do first?', ['Make copies', 'Prepare a short report', 'Train colleagues', 'Call people'], 1),
+        ('How long did the report take?', ['Two hours', 'Half an hour', 'An hour', 'All day'], 2),
+        ('Why did Saima help some people?', ['They lost their forms', 'They had no copies of their ID cards', 'They were late', 'They were ill'], 1),
+        ('Where is the copy shop?', ['Next to her house', 'Opposite the office', 'Behind the bank', 'In the office'], 1),
+        ('What is she going to do tomorrow?', ['Take leave', 'Train two new colleagues', 'Meet the manager', 'Write a report'], 1),
+        ('"the most careful worker" is an example of:', ['a comparative', 'a superlative', 'an adverb', 'a plural'], 1),
+        ('Which sentence is in the present perfect?', ['Yesterday was a busy day.', 'Saima has worked as an assistant for two years.', 'She will teach them.', 'She felt tired.'], 1),
+    ]),
+]))
+
+L.append(add('f-test-7', 'Level 7 test: everyday English', f"""
+<p>This test checks Level 7: countable and uncountable nouns, some/any/much/many, place words, and everyday vocabulary. Aim for 60% or more.</p>
+{ur('یہ ٹیسٹ لیول 7 پر ہے: some/any، much/many، جگہ کے الفاظ اور روزمرہ ذخیرۂ الفاظ۔')}
+<!--EX:FT7-->
+""", [
+    mcq('FT7', 'Level 7 test (20 questions)', 'Choose the correct answer.', [
+        ('How ______ money do you have?', ['many', 'much', 'few', 'a few'], 1),
+        ('How ______ brothers does she have?', ['much', 'many', 'little', 'a little'], 1),
+        ('There isn’t ______ bread left.', ['some', 'any', 'many', 'a few'], 1),
+        ('Would you like ______ water?', ['any', 'some', 'many', 'few'], 1),
+        ('She gave me some good ______.', ['advices', 'advice', 'an advice', 'advise'], 1),
+        ('I need ______ information about the test.', ['an', 'many', 'some', 'a few'], 2),
+        ('The news ______ very sad.', ['are', 'is', 'were', 'have'], 1),
+        ('We have ______ eggs, enough for breakfast.', ['a little', 'a few', 'much', 'any'], 1),
+        ('The pen is ______ the drawer.', ['on', 'in', 'at', 'between'], 1),
+        ('He is waiting ______ the bus stop.', ['in', 'on', 'at', 'into'], 2),
+        ('She is sitting ______ the train.', ['on', 'at', 'in at', 'under'], 0),
+        ('Let’s go ______. It is late.', ['to home', 'home', 'at home', 'in home'], 1),
+        ('The school is ______ the mosque and the park.', ['among', 'between', 'opposite to', 'in'], 1),
+        ('My father’s sister is my ______.', ['niece', 'aunt', 'cousin', 'nephew'], 1),
+        ('My brother’s son is my ______.', ['cousin', 'nephew', 'niece', 'uncle'], 1),
+        ('A person you work with is a ______.', ['colleague', 'neighbour', 'customer', 'relative'], 0),
+        ('The opposite of "borrow" is ______.', ['lend', 'give back', 'take', 'buy'], 0),
+        ('The opposite of "expensive" is ______.', ['costly', 'cheap', 'rich', 'poor'], 1),
+        ('The opposite of "arrive" is ______.', ['reach', 'come', 'leave', 'stay'], 2),
+        ('Which is correct?', ['many furnitures', 'a lot of furniture', 'a furniture', 'much furnitures'], 1),
+    ]),
+]))
+LEVELS.append(('Everyday English', 'Some and any, much and many, where things are, everyday words, opposites and an office story.', L))
+
+# =============================================================== LEVEL 8: Writing, and the final test
+L = []
+L.append(add('f-capitals-punctuation', 'Capital letters, full stops and commas', f"""
+<h3>Capital letters</h3>
+<p>Use a capital letter for: the first word of a sentence; the word <b>I</b>; names of people and places (<i>Ali, Lahore, Pakistan, the Indus</i>); days and months (<i>Monday, March</i>); nationalities and languages (<i>Pakistani, Urdu, English</i>); names of organisations (<i>the Supreme Court, the Federal Public Service Commission</i>); and the main words of a title.</p>
+{ur('بڑا حرف (capital letter) جملے کے پہلے لفظ، I، لوگوں اور جگہوں کے ناموں، دنوں، مہینوں، زبانوں اور اداروں کے ناموں کے لیے لکھا جاتا ہے۔ موسموں (summer, winter) کے لیے نہیں۔')}
+<p>Not for seasons: <i>summer, winter</i> (small letters).</p>
+<h3>End marks</h3>
+<p>A statement ends with a <b>full stop (.)</b>; a question ends with a <b>question mark (?)</b>; strong feeling can end with an <b>exclamation mark (!)</b>: <i>What a beautiful day!</i></p>
+<h3>Commas and apostrophes</h3>
+<ul><li>Comma in a list: <i>I bought rice, sugar, tea and milk.</i></li><li>Comma after an opening phrase: <i>In the morning, I go for a walk.</i></li>
+<li>Apostrophe for owning: <i>Ali’s book, the teacher’s chair, the students’ results</i> (many students).</li><li>Apostrophe for short forms: <i>don’t = do not, it’s = it is, I’m = I am</i>. Note: <i>its</i> (without apostrophe) means "belonging to it": <i>The dog wagged its tail.</i></li></ul>
+{ur('بیان کے آخر میں full stop اور سوال کے آخر میں question mark۔ فہرست میں comma۔ ملکیت کے لیے apostrophe: Ali’s book (علی کی کتاب)۔ it’s کا مطلب it is، اور its کا مطلب "اس کا"۔')}
+{mistakes([('i live in lahore.', 'I live in Lahore.'), ('Where do you live.', 'Where do you live?'), ('Alis book', 'Ali’s book'), ('The cat licked it’s paw.', 'The cat licked its paw.'), ('I was born in Summer.', 'I was born in summer.')])}
+<!--EX:FG40--><!--EX:FC1-->
+""", [
+    mcq('FG40', 'Choose the correctly written sentence', 'Pick the sentence with correct capitals and punctuation.', [
+        ('Sentence 1', ['my brother lives in karachi.', 'My brother lives in Karachi.', 'My Brother lives in karachi.', 'my Brother Lives in Karachi.'], 1),
+        ('Sentence 2', ['Do you speak urdu.', 'do you speak Urdu?', 'Do you speak Urdu?', 'Do you Speak urdu?'], 2),
+        ('Sentence 3', ['I bought apples bananas and grapes.', 'I bought apples, bananas and grapes.', 'I, bought apples bananas, and grapes.', 'I bought, apples, bananas, and, grapes.'], 1),
+        ('Sentence 4', ['The exam is on monday, 10 january.', 'The exam is on Monday, 10 January.', 'the exam is on Monday, 10 january.', 'The Exam Is On Monday, 10 January.'], 1),
+        ('Sentence 5', ['This is Sanas phone.', 'This is Sana’s phone.', 'This is Sanas’ phone.', 'This is sana’s phone.'], 1),
+        ('Sentence 6', ['Its raining again.', 'It’s raining again.', 'Its’ raining again.', 'It raining again.'], 1),
+        ('Sentence 7', ['The company changed its name.', 'The company changed it’s name.', 'The company changed its’ name.', 'the company changed its name.'], 0),
+        ('Sentence 8', ['In winter we visit Murree.', 'In Winter we visit murree.', 'in winter we visit Murree.', 'In winter We visit Murree.'], 0),
+    ]),
+    write('FC1', 'Correct the sentence', 'Write each sentence again with correct capital letters and punctuation.', [
+        ('ali and i live in multan', 'Ali and I live in Multan.', ['Ali and I live in Multan.']),
+        ('where is the bank', 'Where is the bank?', ['Where is the bank?']),
+        ('she speaks english punjabi and urdu', 'She speaks English, Punjabi and Urdu.', ['She speaks English, Punjabi and Urdu.', 'She speaks English, Punjabi, and Urdu.']),
+        ('my fathers name is aslam', 'My father’s name is Aslam.', ['My father’s name is Aslam.', "My father's name is Aslam."]),
+        ('we will meet on friday', 'We will meet on Friday.', ['We will meet on Friday.']),
+    ], strict=True),
+]))
+
+L.append(add('f-joining-sentences', 'Joining sentences: and, but, or, so, because', f"""
+<p>Short sentences are correct, but joining them makes your English smoother. These <b>joining words</b> (conjunctions) link two ideas:</p>
+<table class="ftab"><thead><tr><th>Word</th><th>Use</th><th>Example</th><th lang="ur">اردو</th></tr></thead><tbody>
+<tr><td>and</td><td>adds</td><td>I bought a pen and a notebook.</td><td lang="ur" dir="rtl">اور</td></tr>
+<tr><td>but</td><td>shows a contrast</td><td>The test was hard, but I passed.</td><td lang="ur" dir="rtl">لیکن</td></tr>
+<tr><td>or</td><td>gives a choice</td><td>Do you want tea or coffee?</td><td lang="ur" dir="rtl">یا</td></tr>
+<tr><td>so</td><td>gives a result</td><td>It was raining, so we stayed home.</td><td lang="ur" dir="rtl">اس لیے</td></tr>
+<tr><td>because</td><td>gives a reason</td><td>We stayed home because it was raining.</td><td lang="ur" dir="rtl">کیونکہ</td></tr>
+<tr><td>when</td><td>time</td><td>Call me when you reach.</td><td lang="ur" dir="rtl">جب</td></tr>
+<tr><td>although</td><td>a surprise contrast</td><td>Although he was ill, he came to work.</td><td lang="ur" dir="rtl">اگرچہ</td></tr>
+<tr><td>if</td><td>a condition</td><td>If you study daily, you will improve.</td><td lang="ur" dir="rtl">اگر</td></tr></tbody></table>
+{ur('دو چھوٹے جملوں کو جوڑنے کے لیے and (اور)، but (لیکن)، or (یا)، so (اس لیے)، because (کیونکہ)۔ ایک اہم غلطی سے بچیں: although کے ساتھ but نہیں لگاتے، اور because کے ساتھ so نہیں لگاتے۔')}
+{mistakes([('Although he is poor but he is honest.', 'Although he is poor, he is honest.'), ('Because I was ill so I stayed home.', 'Because I was ill, I stayed home.'), ('I like tea, I like coffee.', 'I like tea, and I like coffee.')])}
+<!--EX:FG42--><!--EX:FW1-->
+""", [
+    pick('FG42', 'Choose the joining word', 'Choose the word that makes sense.', [
+        ('I was hungry, (so / but) I ate a sandwich.', 'so'), ('She is rich, (but / so) she is not happy.', 'but'), ('Would you like rice (or / and) roti?', 'or'),
+        ('He was late (because / so) the bus broke down.', 'because'), ('(Although / Because) it was cold, he did not wear a jacket.', 'Although'),
+        ('I will help you (if / but) you ask me.', 'if'), ('We visited Lahore (and / or) Islamabad last year.', 'and'), ('Tell me (when / because) the guests arrive.', 'when'),
+        ('The road was closed, (so / because) we took another way.', 'so'), ('She passed (because / although) she worked hard.', 'because'),
+    ]),
+    write('FW1', 'Join the two sentences', 'Join each pair into one sentence using the word in brackets. Compare with the model answer and mark yourself.', [
+        ('It was hot. We switched on the fan. (so)', 'It was hot, so we switched on the fan.', ['It was hot, so we switched on the fan.']),
+        ('I called him. He did not answer. (but)', 'I called him, but he did not answer.', ['I called him, but he did not answer.', 'I called him but he did not answer.']),
+        ('She stayed at home. She was ill. (because)', 'She stayed at home because she was ill.', ['She stayed at home because she was ill.']),
+        ('He is old. He walks every day. (although)', 'Although he is old, he walks every day.', ['Although he is old, he walks every day.', 'He walks every day although he is old.', 'He walks every day, although he is old.']),
+        ('You work hard. You will succeed. (if)', 'If you work hard, you will succeed.', ['If you work hard, you will succeed.', 'You will succeed if you work hard.']),
+    ]),
+]))
+
+L.append(add('f-simple-paragraph', 'Writing a simple paragraph', f"""
+<p>A <b>paragraph</b> is a group of sentences about one idea. A good short paragraph has three parts:</p>
+<ol><li><b>Topic sentence</b>: the main idea. <i>My village is a peaceful place.</i></li>
+<li><b>Supporting sentences</b> (3 to 5): reasons, examples or details. <i>It has green fields and a small river. People know each other and help in hard times. There is no noise of traffic at night.</i></li>
+<li><b>Concluding sentence</b>: closes the idea. <i>That is why I love to go back to my village.</i></li></ol>
+{ur('پیراگراف ایک خیال کے بارے میں چند جملوں کا مجموعہ ہے۔ پہلا جملہ اصل خیال بتاتا ہے (topic sentence)، درمیانی جملے وجوہات اور مثالیں دیتے ہیں، اور آخری جملہ بات ختم کرتا ہے۔ چھوٹے اور صاف جملے لکھیں، اور joining words استعمال کریں۔')}
+<h3>A model paragraph: Why I want to learn English</h3>
+<div class="passage"><p>I want to learn English because it opens many doors. First, most competitive exams in Pakistan, such as CSS and PMS, are in English. Second, good English helps in job interviews and in the office, where letters and reports are written in English. Third, English lets me read books, newspapers and websites from all over the world. Although learning a new language takes time, I practise a little every day. I am sure that with hard work I will speak and write English well.</p></div>
+<p>Look at the joining words: <i>because, first, second, third, such as, where, although</i>.</p>
+<h3>Checklist before you finish</h3>
+<ul><li>Does every sentence talk about the same idea?</li><li>Does each sentence start with a capital letter and end with a full stop?</li><li>Does each sentence have a subject and a verb?</li><li>Did you check he/she + verb-s, and the past forms?</li></ul>
+<!--EX:FW2--><!--EX:FW3-->
+""", [
+    mcq('FW2', 'Build the paragraph', 'Answer each question about paragraph writing.', [
+        ('Which is the best topic sentence for a paragraph about your city?', ['It has many parks.', 'Faisalabad is a busy and hard-working city.', 'There is a clock tower.', 'People are nice.'], 1),
+        ('Which sentence does NOT belong in a paragraph about healthy food?', ['Fruit gives us vitamins.', 'Too much sugar is bad for the teeth.', 'My cousin lives in Dubai.', 'Vegetables keep the body strong.'], 2),
+        ('Which is a good concluding sentence for a paragraph about reading?', ['I read books.', 'In short, reading every day makes the mind sharper.', 'Books are made of paper.', 'First, I like stories.'], 1),
+        ('A supporting sentence gives:', ['the title', 'a reason, example or detail', 'only the name of the writer', 'a question for the reader'], 1),
+        ('Which word is best to add a second reason?', ['Second,', 'Because of', 'Although', 'But'], 0),
+        ('How many main ideas should one paragraph have?', ['One', 'Two', 'Three', 'As many as possible'], 0),
+    ]),
+    practice('FW3', 'Write your own paragraphs', 'Write a paragraph of 6 to 8 sentences on each topic: a topic sentence, supporting sentences and a concluding sentence. Then check it against the checklist above.', items=[
+        'My favourite season', 'A person I respect', 'Why I want to pass the CSS or PMS exam', 'My daily routine', 'The importance of trees',
+    ]),
+]))
+
+L.append(add('f-final-test', 'Foundation final test: are you ready for the CSS corners?', f"""
+<p>This is the final test of Foundation English. It covers all eight levels: words and sentences, tenses, modals, the present perfect, comparing, everyday English and writing. Take it without looking back at the lessons. If you score <b>70% or more</b>, you are ready to move into the <a href="precis-corner.html">Precis &amp; Composition corner</a> and the <a href="essay-corner.html">Essay corner</a>. If you score less, go back to the levels where you made mistakes and try again in a few days.</p>
+{ur('یہ Foundation English کا آخری ٹیسٹ ہے اور تمام آٹھ لیولز پر ہے۔ اگر 70 فیصد یا زیادہ نمبر آئیں تو آپ CSS کے دونوں کارنرز (Precis & Composition اور Essay) شروع کر سکتے ہیں۔ کم نمبر آئیں تو جن لیولز میں غلطیاں ہوئیں انہیں دوبارہ پڑھیں۔')}
+<!--EX:FT8-->
+""", [
+    mcq('FT8', 'Foundation final test (40 questions)', 'Choose the correct answer.', [
+        ('Three ______ were waiting outside.', ['womans', 'women', 'womens', 'woman'], 1),
+        ('This is my sister. ______ name is Hira.', ['His', 'Her', 'She', 'Hers'], 1),
+        ('They ______ my best friends.', ['is', 'am', 'are', 'be'], 2),
+        ('______ many shops in this street.', ['There is', 'There are', 'It is', 'They are'], 1),
+        ('My uncle ______ a big farm.', ['have', 'has', 'is having', 'haves'], 1),
+        ('She is ______ honest woman.', ['a', 'an', 'the', '—'], 1),
+        ('______ your brother live in Lahore?', ['Do', 'Does', 'Is', 'Are'], 1),
+        ('The meeting is ______ 10 o’clock ______ Monday.', ['on / at', 'at / on', 'in / on', 'at / in'], 1),
+        ('He usually ______ to work by bus.', ['go', 'goes', 'going', 'is go'], 1),
+        ('Quiet, please. The baby ______.', ['sleeps', 'is sleeping', 'sleep', 'slept'], 1),
+        ('I ______ the answer.', ['am knowing', 'know', 'knows', 'knowing'], 1),
+        ('They ______ in Gwadar last year.', ['are', 'was', 'were', 'have been'], 2),
+        ('She ______ a new phone last week.', ['buy', 'buyed', 'bought', 'has bought'], 2),
+        ('Did you ______ the news?', ['heard', 'hear', 'hears', 'hearing'], 1),
+        ('I ______ dinner when the guests arrived.', ['cooked', 'was cooking', 'am cooking', 'cook'], 1),
+        ('I think Pakistan ______ the match.', ['will win', 'will wins', 'wins will', 'win will'], 0),
+        ('We ______ visit our grandparents next week. It is planned.', ['are going to', 'going to', 'will to', 'go to'], 0),
+        ('I will tell him when he ______.', ['will come', 'comes', 'came', 'coming'], 1),
+        ('You ______ smoke in the hospital.', ['mustn’t', 'don’t have to', 'might', 'should'], 0),
+        ('You have a cough. You ______ drink warm water.', ['should', 'mustn’t', 'can’t', 'won’t'], 0),
+        ('Tomorrow is a holiday. We ______ go to the office.', ['don’t have to', 'mustn’t', 'can’t to', 'shouldn’t to'], 0),
+        ('I ______ my keys. I can’t open the door.', ['lose', 'have lost', 'losing', 'has lost'], 1),
+        ('She has worked here ______ 2021.', ['for', 'since', 'ago', 'from'], 1),
+        ('I ______ him two days ago.', ['have met', 'met', 'meet', 'has met'], 1),
+        ('This road is ______ than that one.', ['wide', 'wider', 'widest', 'more wide'], 1),
+        ('It is the ______ day of the year.', ['hotter', 'hottest', 'most hot', 'hot'], 1),
+        ('He speaks English very ______.', ['good', 'well', 'nicely good', 'best'], 1),
+        ('How ______ sugar do you need?', ['many', 'much', 'few', 'a few'], 1),
+        ('I don’t have ______ money with me.', ['some', 'any', 'many', 'a few'], 1),
+        ('She gave me some useful ______.', ['informations', 'information', 'an information', 'informing'], 1),
+        ('The cat is sleeping ______ the bed.', ['under', 'between', 'among', 'into'], 0),
+        ('He is ______ the train to Karachi.', ['in at', 'on', 'at', 'under'], 1),
+        ('My father’s brother is my ______.', ['cousin', 'uncle', 'nephew', 'father-in-law'], 1),
+        ('The opposite of "remember" is ______.', ['remind', 'forget', 'think', 'know'], 1),
+        ('Which sentence is written correctly?', ['i am from quetta.', 'I am from Quetta.', 'I am from quetta.', 'i am from Quetta'], 1),
+        ('Which is correct?', ['The dog wagged it’s tail.', 'The dog wagged its tail.', 'The dog wagged its’ tail.', 'The dog wagged it tail.'], 1),
+        ('It was raining, ______ we stayed at home.', ['because', 'so', 'although', 'or'], 1),
+        ('______ he was tired, he finished the work.', ['Because', 'So', 'Although', 'But'], 2),
+        ('Which is correct?', ['Although he is poor but he is honest.', 'Although he is poor, he is honest.', 'He is poor although but honest.', 'Although poor but honest he is.'], 1),
+        ('A paragraph should have ______.', ['one main idea', 'many unrelated ideas', 'no topic sentence', 'only one sentence'], 0),
+    ]),
+]))
+LEVELS.append(('Writing, and the final test', 'Capitals and punctuation, joining sentences, a simple paragraph, and the final test into the CSS corners.', L))

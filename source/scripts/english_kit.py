@@ -1,7 +1,7 @@
 """Helpers for writing CSS English lessons and exercises in plain Python (used by english_extra_*.py)."""
 import re, html as H
 
-AREA = {'FG': 'Grammar', 'FT': 'Grammar', 'FV': 'Vocabulary', 'FR': 'Comprehension', 'FW': 'Essay', 'PS': 'Grammar', 'SS': 'Grammar', 'SV': 'Grammar', 'PA': 'Grammar', 'CE': 'Correction', 'WB': 'Vocabulary', 'SA': 'Vocabulary',
+AREA = {'FG': 'Grammar', 'FT': 'Grammar', 'FV': 'Vocabulary', 'FR': 'Comprehension', 'FW': 'Essay', 'FC': 'Correction', 'PS': 'Grammar', 'SS': 'Grammar', 'SV': 'Grammar', 'PA': 'Grammar', 'CE': 'Correction', 'WB': 'Vocabulary', 'SA': 'Vocabulary',
         'WS': 'Essay', 'BP': 'Essay', 'CT': 'Essay', 'TH': 'Essay', 'MO': 'Essay'}
 def _area(i): return AREA[re.match(r'[A-Z]+', i).group(0)]
 def _p(t): return t if t.lstrip().startswith('<') else f'<p>{t}</p>'
