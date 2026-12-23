@@ -580,6 +580,9 @@ if JUD:
         BOOKS.append(b)
     _JNOTE = ('Judicial exams MCQs: {law}. Written for the Civil Judge, Additional District & Sessions Judge, prosecutor and other legal exams '
               'from the law itself (not past papers). Each answer has an explanation.')
+    _JCF = os.path.join(os.path.dirname(SRC_JSON), 'judicial_cases.json')
+    _JCASES = {k: v for k, v in (json.load(open(_JCF, encoding='utf-8')).items() if os.path.exists(_JCF) else []) if not k.startswith('_')}
+    _JCASES_USED = set()
     _jt = []
     for t in JUD['topics']:
         if not t['qs']: continue
@@ -596,7 +599,14 @@ if JUD:
                      f'<h2 id="chapters">Chapters</h2><ol>' + ''.join(f'<li><a href="../../{c["path"]}">{e(c["title"])}</a></li>' for c in ch) + '</ol>'
                      + (f'<h2 id="past-papers">Past papers with model answers</h2><ul>' + ''.join(f'<li><a href="../../{c["path"]}">{e(c["title"])}</a></li>' for c in pp) + '</ul>' if pp else '')
                      + (f'<h2 id="written">Written questions asked on this law</h2><p class="note">Questions from the collected judicial papers, grouped by paper. "From the official paper" means the words of the commission’s own question paper; "restated" questions come from reported copies and are not official.</p>{wh}' if wh else ''))
+            _lc = _JCASES.get(name)
+            if _lc:
+                _JCASES_USED.add(name)
+                html_ = html_.replace('<h2 id="chapters">', '<h2 id="leading-cases">Leading cases</h2><p class="note">Each citation was checked by Justujuu on 23 December 2026 against the judgment, a later court judgment that quotes it, or a news report, or is a long-established leading case. What each case decided is given in our own words; quote the judgment itself in an exam answer only if you are sure of the wording.</p><div class="tblwrap"><table class="stack"><thead><tr><th>Case</th><th>Citation and court</th><th>What it decided</th></tr></thead><tbody>'
+                    + ''.join(f'<tr><td data-l="Case"><em>{e(c["case"])}</em></td><td data-l="Citation and court">{e(c["cite"])}<br><span class="note">{e(c["court"])}</span></td><td data-l="What it decided">{e(c["point"])}</td></tr>' for c in _lc)
+                    + '</tbody></table></div><h2 id="chapters">', 1)
             NOTES[f"{JUD_NAME}|{name}"] = {'title': f'{name}: notes, chapters and past questions', 'html': html_}
+    for _k in set(_JCASES) - _JCASES_USED: print('WARNING: judicial_cases.json key matches no law topic:', _k)
     data.insert(_i + 1, {'name': JUD_NAME, 'jud': True, 'topics': _jt,
                          'notes_intro': 'Notes for the judicial and legal exams: every law in the Civil Judge, AD&SJ and prosecutor syllabi, chapter by chapter, with past papers and model answers.'})
 
@@ -2691,7 +2701,7 @@ for b in BOOKS:
     pdf_btn = f'<a class="btn light" href="../{b["pdf"]}" target="_blank" rel="noopener">Download full PDF</a>' if b.get('pdf') else ''
     if b.get('jud'):
         _jt = next((t for x in data if x.get('jud') for t in x['topics'] if t.get('jbook') == b['slug']), None)
-        if _jt: pdf_btn = f'<a class="btn light" href="../{_jt["path"]}#testmount">Practise MCQs</a>' + (f'<a class="btn light" href="../{_jt["npath"]}#written">Past questions</a>' if any(w['law'] == _jt['jlaw'] for w in JUD['written']) else '')
+        if _jt: pdf_btn = f'<a class="btn light" href="../{_jt["path"]}#testmount">Practise MCQs</a>' + (f'<a class="btn light" href="../{_jt["npath"]}#leading-cases">Leading cases</a>' if _jt['name'] in _JCASES else '') + (f'<a class="btn light" href="../{_jt["npath"]}#written">Past questions</a>' if any(w['law'] == _jt['jlaw'] for w in JUD['written']) else '')
         pdf_btn += '<a class="btn light" href="../judicial.html">All judicial exams</a>'
     rows = ''.join(f'<div class="topic"><a class="t" href="{b["slug"]}/{c["slug"]}.html"{" lang=ur" if ur else ""}>{e(c["title"])}</a>' + (f'<span class="n">{e(c["sub"])}</span>' if c.get('sub') else '') + '</div>' for c in b['chapters'])
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../{sec[0]}">{sec[1]}</a></p>
