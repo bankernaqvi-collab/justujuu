@@ -175,6 +175,8 @@ READY = {
  'english-literature': [H('english-literature-css.html', 'Notes, MCQs and guide'), H('exams/css-english-literature.html', 'MCQ practice (20 MCQs)')],
  'philosophy': [H('philosophy-css.html', 'Notes, MCQs and guide'), H('exams/css-philosophy.html', 'MCQ practice (20 MCQs)')],
  'law': [H('law-css.html', 'Notes, MCQs and guide'), H('exams/css-law.html', 'MCQ practice (20 MCQs)')],
+ 'business-administration': [H('business-administration-css.html', 'Notes, MCQs and guide'), H('exams/css-business-administration.html', 'MCQ practice (20 MCQs)')],
+ 'geography': [H('geography-css.html', 'Notes, MCQs and guide'), H('exams/css-geography.html', 'MCQ practice (20 MCQs)')],
  'mercantile-law': [H('mercantile-law-css.html', 'Notes, MCQs and guide'), H('exams/css-mercantile-law.html', 'MCQ practice (20 MCQs)')],
  'muslim-law-and-jurisprudence': [H('muslim-law-css.html', 'Notes, MCQs and guide'), H('exams/css-muslim-law.html', 'MCQ practice (20 MCQs)')],
  'anthropology': [H('anthropology-css.html', 'Notes, MCQs and guide'), H('exams/css-anthropology.html', 'MCQ practice (20 MCQs)')],

@@ -1,0 +1,287 @@
+[
+{
+"q": "Efficiency in management means:",
+"a": "The use of minimal resources to produce output",
+"w": "The pursuit of growth in market share"
+},
+{
+"q": "The author of The Principles of Scientific Management (1911) was:",
+"a": "Frederick Winslow Taylor",
+"w": "Chester Barnard"
+},
+{
+"q": "The view of an organisation as a system that takes inputs from the environment, transforms them and returns outputs is:",
+"a": "Open systems theory",
+"w": "Contingency theory"
+},
+{
+"q": "In the pyramid of Carroll, the top layer of social responsibility is:",
+"a": "Discretionary (philanthropic) responsibility",
+"w": "Ethical responsibility"
+},
+{
+"q": "The learning organisation was popularised by:",
+"a": "Peter Senge",
+"w": "Peter Drucker"
+},
+{
+"q": "The state-owned electricity distribution companies of Pakistan, such as LESCO and IESCO, are known as:",
+"a": "DISCOs",
+"w": "RLNGs"
+},
+{
+"q": "The condition in which goals and problems are unclear and alternatives hard to define is:",
+"a": "Ambiguity",
+"w": "Uncertainty"
+},
+{
+"q": "The tendency to continue investment in a failing course because of past investment is:",
+"a": "Escalation of commitment",
+"w": "Confirmation bias"
+},
+{
+"q": "A group technique with silent generation of ideas, a round-robin, discussion and a private vote is the:",
+"a": "Nominal group technique",
+"w": "Brainstorming"
+},
+{
+"q": "In the BCG matrix, a business with high market share in a low-growth market is a:",
+"a": "Cash cow",
+"w": "Dog"
+},
+{
+"q": "The balanced scorecard of Kaplan and Norton has financial, customer, internal process and:",
+"a": "Learning and growth perspectives",
+"w": "Environmental perspectives"
+},
+{
+"q": "The number of employees who report to one supervisor is the:",
+"a": "Span of management",
+"w": "Unity of command"
+},
+{
+"q": "The extent of written rules, procedures and job descriptions in an organisation is its:",
+"a": "Formalisation",
+"w": "Departmentalisation"
+},
+{
+"q": "In the model of Lewin, the stage in which people are made aware of the need for change is:",
+"a": "Unfreezing",
+"w": "Adaptation"
+},
+{
+"q": "A person who sees the need for change and promotes it with energy is an:",
+"a": "Idea champion",
+"w": "Change agent of last resort"
+},
+{
+"q": "The theory of the formal right of a manager accepted by subordinates was proposed by:",
+"a": "Chester Barnard",
+"w": "Henri Fayol"
+},
+{
+"q": "In the theory of Greiner, organisations grow through phases separated by:",
+"a": "Crises",
+"w": "Plateaus"
+},
+{
+"q": "The Ohio State studies found two dimensions of leader behaviour: consideration and:",
+"a": "Initiating structure",
+"w": "Employee orientation"
+},
+{
+"q": "The need that frustration-regression applies to appears in the theory of:",
+"a": "Alderfer (ERG)",
+"w": "McClelland"
+},
+{
+"q": "In expectancy theory, motivation equals expectancy times instrumentality times:",
+"a": "Valence",
+"w": "Equity of reward"
+},
+{
+"q": "In the job characteristics model, the degree to which a job has a substantial impact on others is:",
+"a": "Task significance",
+"w": "Skill variety"
+},
+{
+"q": "The structured questionnaire of 194 items used in job analysis is the:",
+"a": "Position Analysis Questionnaire",
+"w": "Job Diagnostic Survey"
+},
+{
+"q": "Honest information about both the good and bad sides of a job, given to applicants, is a:",
+"a": "Realistic job preview",
+"w": "Job offer letter"
+},
+{
+"q": "A series of exercises over two or three days to assess candidates for managerial jobs is an:",
+"a": "Assessment centre",
+"w": "Panel interview"
+},
+{
+"q": "The model that explains HPWS through ability, motivation and opportunity is the:",
+"a": "AMO model",
+"w": "ABC model"
+},
+{
+"q": "The resource-based view holds that lasting advantage comes from resources that are valuable, rare, hard to imitate and:",
+"a": "Organised to capture value",
+"w": "Freely available to all firms"
+},
+{
+"q": "A rating scale anchored with specific examples of good and poor behaviour is:",
+"a": "BARS",
+"w": "Graphic rating scale"
+},
+{
+"q": "A major challenge of upward appraisal in a high power-distance culture is:",
+"a": "Reluctance of subordinates to criticise bosses",
+"w": "Too much praise from subordinates"
+},
+{
+"q": "A plan that shares cost savings from productivity gains with employees is:",
+"a": "Gainsharing",
+"w": "Profit sharing"
+},
+{
+"q": "Fairness of the procedures used to make decisions is:",
+"a": "Procedural justice",
+"w": "Retributive justice"
+},
+{
+"q": "Under section 33 of the IRA 2012, an employer must decide a grievance brought by a worker himself within:",
+"a": "Fifteen days",
+"w": "Forty-five days"
+},
+{
+"q": "A neutral third party who decides a dispute with a binding award acts in:",
+"a": "Arbitration",
+"w": "Negotiation"
+},
+{
+"q": "Under the DuPont system ROE equals net profit margin times total asset turnover times:",
+"a": "The equity multiplier",
+"w": "The quick ratio"
+},
+{
+"q": "The ratio of EBIT to interest is the:",
+"a": "Times interest earned ratio",
+"w": "Debt-equity ratio"
+},
+{
+"q": "The regulator of companies and capital markets in Pakistan is the:",
+"a": "SECP",
+"w": "OGRA"
+},
+{
+"q": "PKR 100,000 is invested for 5 years at 12 percent compounded annually. Its future value is about:",
+"a": "PKR 176,234",
+"w": "PKR 181,000"
+},
+{
+"q": "An annuity whose payments occur at the start of each period is:",
+"a": "An annuity due",
+"w": "A deferred annuity"
+},
+{
+"q": "The present value interest factor of an annuity at 12 percent for 10 years is about:",
+"a": "5.6502",
+"w": "6.1446"
+},
+{
+"q": "A dividend of PKR 10 next year grows at 5 percent a year; the required return is 12 percent. The value of the share is about:",
+"a": "PKR 142.86",
+"w": "PKR 150.00"
+},
+{
+"q": "By the rule of 72, money that earns 8 percent a year doubles in about:",
+"a": "9 years",
+"w": "8 years"
+},
+{
+"q": "In an amortised loan, over time the interest part of each equal payment:",
+"a": "Falls",
+"w": "Rises in step with the principal"
+},
+{
+"q": "The relation (1 + nominal rate) = (1 + real rate) x (1 + inflation) is due to:",
+"a": "Irving Fisher",
+"w": "Franco Modigliani"
+},
+{
+"q": "Islamic finance prohibits riba, but it accepts that invested capital has:",
+"a": "An opportunity cost reflected in expected profit rates",
+"w": "A guaranteed return fixed in advance"
+},
+{
+"q": "With a risk-free rate of 7 percent, a market return of 10 percent and a beta of 1.5, the CAPM required return is:",
+"a": "11.5 percent",
+"w": "12 percent"
+},
+{
+"q": "A bond of PKR 1,000 par with a 10 percent annual coupon for 5 years, at a market yield of 12 percent, is worth about:",
+"a": "PKR 927.9",
+"w": "PKR 948.5"
+},
+{
+"q": "The after-tax cost of debt with a yield of 9 percent and a tax rate of 29 percent is about:",
+"a": "6.39 percent",
+"w": "5.81 percent"
+},
+{
+"q": "The view that investors value certain dividends more than uncertain capital gains is the:",
+"a": "Bird-in-the-hand theory",
+"w": "Signalling theory"
+},
+{
+"q": "Costs already incurred that cannot be recovered, such as a past feasibility study, are:",
+"a": "Sunk costs, to be ignored",
+"w": "Incremental costs, to be included"
+},
+{
+"q": "In the 2025 replacement problem, the old grinder had a book value of zero and sold for 30,000 dollars at a tax rate of 30 percent. Its after-tax proceeds were:",
+"a": "21,000 dollars",
+"w": "24,000 dollars"
+},
+{
+"q": "The measure that compounds inflows at a reinvestment rate to a terminal value and sets it against the PV of outflows is:",
+"a": "MIRR",
+"w": "NPV"
+},
+{
+"q": "The condition in which a firm has more acceptable projects than funds is:",
+"a": "Capital rationing",
+"w": "Capital budgeting"
+},
+{
+"q": "In the 2024 credit policy problem, extra sales of 3,000 units at a price of 10 and a variable cost of 6 dollars gave an additional contribution of:",
+"a": "12,000 dollars",
+"w": "10,000 dollars"
+},
+{
+"q": "Productivity is defined as:",
+"a": "Outputs divided by inputs",
+"w": "Inputs minus outputs"
+},
+{
+"q": "The characteristics that win orders over competitors, as opposed to those needed to be considered at all, are:",
+"a": "Order winners",
+"w": "Order qualifiers only"
+},
+{
+"q": "Rapid, low-cost production that caters to unique customer desires is:",
+"a": "Mass customisation",
+"w": "Craft production"
+},
+{
+"q": "Six Sigma aims at no more than about:",
+"a": "3.4 defects per million opportunities",
+"w": "1 defect per million opportunities"
+},
+{
+"q": "In the house of quality, the customer requirements with their importance ratings form the:",
+"a": "Left wall of the house",
+"w": "Right wall of the house"
+}
+]
