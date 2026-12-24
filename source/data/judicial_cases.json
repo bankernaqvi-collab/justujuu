@@ -1,66 +1,299 @@
 {
   "_note": "Leading cases added by Justujuu to the judicial law pages (23 Dec 2026). Every citation was checked by search against the judgment, a court's own later judgment quoting it, or a news report of it (field 'chk'). Holdings are in our own words. Key = judicial topic name as in judicial.json.",
   "Code of Civil Procedure, 1908": [
-    {"case": "Siddique Khan v. Abdul Shakur Khan", "cite": "PLD 1984 SC 289", "court": "Supreme Court", "point": "Courts take a lenient view of deficient court fee. A plaint is not rejected for it until the court has worked out the fee payable and given the plaintiff time to pay; that time can be extended (s.149 and O.VII r.11(c)).", "chk": "Lahore and Peshawar High Court judgments applying it"},
-    {"case": "Sardar Ahmed Yar Jang v. Sardar Noor Ahmed Khan", "cite": "PLD 1994 SC 688", "court": "Supreme Court (five judges)", "point": "An order that leaves the plaintiff to calculate the deficit himself is not a direction to pay a definite sum within a fixed time, so failing to obey it is no ground to reject the plaint under O.VII r.11(c).", "chk": "PCPS Punjab copy of the reported judgment"},
-    {"case": "Fawad Ishaq v. Mst. Mehreen Mansoor", "cite": "Civil Petitions 154 and 155 of 2019, decided 7 Feb 2020", "court": "Supreme Court", "point": "Leaving out a necessary party (O.I) was fatal: no relief could be granted that would affect the interest of a person who was not before the court.", "chk": "Supreme Court of Pakistan website (judgment)"}
+    {
+      "case": "Siddique Khan v. Abdul Shakur Khan",
+      "cite": "PLD 1984 SC 289",
+      "court": "Supreme Court",
+      "point": "Courts take a lenient view of deficient court fee. A plaint is not rejected for it until the court has worked out the fee payable and given the plaintiff time to pay; that time can be extended (s.149 and O.VII r.11(c)).",
+      "chk": "Lahore and Peshawar High Court judgments applying it"
+    },
+    {
+      "case": "Sardar Ahmed Yar Jang v. Sardar Noor Ahmed Khan",
+      "cite": "PLD 1994 SC 688",
+      "court": "Supreme Court (five judges)",
+      "point": "An order that leaves the plaintiff to calculate the deficit himself is not a direction to pay a definite sum within a fixed time, so failing to obey it is no ground to reject the plaint under O.VII r.11(c).",
+      "chk": "PCPS Punjab copy of the reported judgment"
+    },
+    {
+      "case": "Fawad Ishaq v. Mst. Mehreen Mansoor",
+      "cite": "Civil Petitions 154 and 155 of 2019, decided 7 Feb 2020",
+      "court": "Supreme Court",
+      "point": "Leaving out a necessary party (O.I) was fatal: no relief could be granted that would affect the interest of a person who was not before the court.",
+      "chk": "Supreme Court of Pakistan website (judgment)"
+    }
   ],
   "Code of Criminal Procedure, 1898": [
-    {"case": "Muhammad Bashir v. SHO Okara Cantt.", "cite": "PLD 2007 SC 539", "court": "Supreme Court", "point": "When information discloses a cognizable offence, the officer in charge must record the FIR under s.154. He cannot first hold an inquiry into whether the information is true.", "chk": "PCPS Punjab copy; Sindh High Court judgments applying it"},
-    {"case": "Mst. Sughran Bibi v. The State", "cite": "PLD 2018 SC 595", "court": "Supreme Court (larger bench)", "point": "There is one FIR for one occurrence. Any other version of the same incident is recorded by the investigating officer under s.161, not as a second FIR. Naming a person in an FIR does not by itself require his arrest.", "chk": "Sindh High Court judgments quoting para 27; Business Recorder and APP reports"},
-    {"case": "Younas Abbas v. Additional Sessions Judge, Chakwal", "cite": "PLD 2016 SC 581", "court": "Supreme Court (larger bench)", "point": "The ex-officio Justice of Peace acting under s.22-A(6) performs quasi-judicial functions, not administrative ones: he must examine the record, hear the parties and give reasons.", "chk": "Dawn report, 29 Mar 2016; Sindh High Court judgments quoting para 11"},
-    {"case": "Tariq Bashir v. The State", "cite": "PLD 1995 SC 34", "court": "Supreme Court", "point": "For non-bailable offences outside the prohibitory clause of s.497(1), bail is the rule and refusal the exception. It is refused only for strong reasons, such as a real risk that the accused will abscond, tamper with evidence or repeat the offence. Repeated in Muhammad Tanveer v. The State, PLD 2017 SC 733.", "chk": "Sindh High Court judgments applying it"}
+    {
+      "case": "Muhammad Bashir v. SHO Okara Cantt.",
+      "cite": "PLD 2007 SC 539",
+      "court": "Supreme Court",
+      "point": "When information discloses a cognizable offence, the officer in charge must record the FIR under s.154. He cannot first hold an inquiry into whether the information is true.",
+      "chk": "PCPS Punjab copy; Sindh High Court judgments applying it"
+    },
+    {
+      "case": "Mst. Sughran Bibi v. The State",
+      "cite": "PLD 2018 SC 595",
+      "court": "Supreme Court (larger bench)",
+      "point": "There is one FIR for one occurrence. Any other version of the same incident is recorded by the investigating officer under s.161, not as a second FIR. Naming a person in an FIR does not by itself require his arrest.",
+      "chk": "Sindh High Court judgments quoting para 27; Business Recorder and APP reports"
+    },
+    {
+      "case": "Younas Abbas v. Additional Sessions Judge, Chakwal",
+      "cite": "PLD 2016 SC 581",
+      "court": "Supreme Court (larger bench)",
+      "point": "The ex-officio Justice of Peace acting under s.22-A(6) performs quasi-judicial functions, not administrative ones: he must examine the record, hear the parties and give reasons.",
+      "chk": "Dawn report, 29 Mar 2016; Sindh High Court judgments quoting para 11"
+    },
+    {
+      "case": "Tariq Bashir v. The State",
+      "cite": "PLD 1995 SC 34",
+      "court": "Supreme Court",
+      "point": "For non-bailable offences outside the prohibitory clause of s.497(1), bail is the rule and refusal the exception. It is refused only for strong reasons, such as a real risk that the accused will abscond, tamper with evidence or repeat the offence. Repeated in Muhammad Tanveer v. The State, PLD 2017 SC 733.",
+      "chk": "Sindh High Court judgments applying it"
+    }
   ],
   "Pakistan Penal Code, 1860": [
-    {"case": "Federation of Pakistan v. Gul Hassan Khan", "cite": "PLD 1989 SC 633", "court": "Supreme Court, Shariat Appellate Bench", "point": "The old PPC provisions on murder and hurt were held against the injunctions of Islam. This led to the Qisas and Diyat law (Ordinances from 1990, made an Act in 1997).", "chk": "Supreme Court judgment 1998 SCMR 1729 referring to it"},
-    {"case": "Salman Akram Raja v. Government of Punjab", "cite": "2013 SCMR 203", "court": "Supreme Court", "point": "Rape under s.376 cannot be compounded. The Court gave guidelines for rape cases: DNA samples to be taken and kept, trials in camera, protection for victims and witnesses.", "chk": "ADB law library copy of the judgment"},
-    {"case": "Malik Muhammad Mumtaz Qadri v. The State", "cite": "PLD 2016 SC 17", "court": "Supreme Court", "point": "The death sentence for the murder of Governor Salman Taseer was upheld. A private person may not punish anyone for alleged blasphemy; only the courts can try that charge.", "chk": "LUMS law journal case note; pakcaselaw listing"},
-    {"case": "Mst. Asia Bibi v. The State", "cite": "PLD 2019 SC 64", "court": "Supreme Court", "point": "Acquittal in a s.295-C case: the prosecution evidence was contradictory, and the accused gets the benefit of every reasonable doubt, which courts must apply with special care where a false accusation is easy to make.", "chk": "Reported citation in law reports listings"}
+    {
+      "case": "Federation of Pakistan v. Gul Hassan Khan",
+      "cite": "PLD 1989 SC 633",
+      "court": "Supreme Court, Shariat Appellate Bench",
+      "point": "The old PPC provisions on murder and hurt were held against the injunctions of Islam. This led to the Qisas and Diyat law (Ordinances from 1990, made an Act in 1997).",
+      "chk": "Supreme Court judgment 1998 SCMR 1729 referring to it"
+    },
+    {
+      "case": "Salman Akram Raja v. Government of Punjab",
+      "cite": "2013 SCMR 203",
+      "court": "Supreme Court",
+      "point": "Rape under s.376 cannot be compounded. The Court gave guidelines for rape cases: DNA samples to be taken and kept, trials in camera, protection for victims and witnesses.",
+      "chk": "ADB law library copy of the judgment"
+    },
+    {
+      "case": "Malik Muhammad Mumtaz Qadri v. The State",
+      "cite": "PLD 2016 SC 17",
+      "court": "Supreme Court",
+      "point": "The death sentence for the murder of Governor Salman Taseer was upheld. A private person may not punish anyone for alleged blasphemy; only the courts can try that charge.",
+      "chk": "LUMS law journal case note; pakcaselaw listing"
+    },
+    {
+      "case": "Mst. Asia Bibi v. The State",
+      "cite": "PLD 2019 SC 64",
+      "court": "Supreme Court",
+      "point": "Acquittal in a s.295-C case: the prosecution evidence was contradictory, and the accused gets the benefit of every reasonable doubt, which courts must apply with special care where a false accusation is easy to make.",
+      "chk": "Reported citation in law reports listings"
+    }
   ],
   "Anti-Rape (Investigation and Trial) Act, 2021": [
-    {"case": "Salman Akram Raja v. Government of Punjab", "cite": "2013 SCMR 203", "court": "Supreme Court", "point": "The guidelines that came before the 2021 Act: DNA testing and preservation of samples in rape cases, in-camera trials, screens so the victim need not face the accused, and no compromise in rape cases.", "chk": "ADB law library copy of the judgment"}
+    {
+      "case": "Salman Akram Raja v. Government of Punjab",
+      "cite": "2013 SCMR 203",
+      "court": "Supreme Court",
+      "point": "The guidelines that came before the 2021 Act: DNA testing and preservation of samples in rape cases, in-camera trials, screens so the victim need not face the accused, and no compromise in rape cases.",
+      "chk": "ADB law library copy of the judgment"
+    }
   ],
   "Qanun-e-Shahadat Order, 1984": [
-    {"case": "Notice to Police Constable Khizar Hayat", "cite": "PLD 2019 SC 527", "court": "Supreme Court", "point": "The rule falsus in uno, falsus in omnibus is now part of criminal law in Pakistan: a witness found to have lied on a material point should not be believed on the rest. Trial courts must act against false witnesses for perjury.", "chk": "ADB law library copy; Dawn report, 5 Mar 2019"},
-    {"case": "Salman Akram Raja v. Government of Punjab", "cite": "2013 SCMR 203", "court": "Supreme Court", "point": "DNA evidence must be collected and preserved in rape cases; later judgments also read it as holding that a free woman cannot be forced to give a DNA sample.", "chk": "ADB law library copy; Business Recorder report of a later judgment"}
+    {
+      "case": "Notice to Police Constable Khizar Hayat",
+      "cite": "PLD 2019 SC 527",
+      "court": "Supreme Court",
+      "point": "The rule falsus in uno, falsus in omnibus is now part of criminal law in Pakistan: a witness found to have lied on a material point should not be believed on the rest. Trial courts must act against false witnesses for perjury.",
+      "chk": "ADB law library copy; Dawn report, 5 Mar 2019"
+    },
+    {
+      "case": "Salman Akram Raja v. Government of Punjab",
+      "cite": "2013 SCMR 203",
+      "court": "Supreme Court",
+      "point": "DNA evidence must be collected and preserved in rape cases; later judgments also read it as holding that a free woman cannot be forced to give a DNA sample.",
+      "chk": "ADB law library copy; Business Recorder report of a later judgment"
+    }
   ],
   "Constitution of Pakistan, 1973 (Fundamental Rights and the Judiciary)": [
-    {"case": "Benazir Bhutto v. Federation of Pakistan", "cite": "PLD 1988 SC 416", "court": "Supreme Court", "point": "Art. 184(3) was read widely: in public-interest cases the strict rule of locus standi can be relaxed, and the procedural limits of Art. 199 are not carried over.", "chk": "Copy of the reported judgment (nasirlawsite)"},
-    {"case": "Shehla Zia v. WAPDA", "cite": "PLD 1994 SC 693", "court": "Supreme Court", "point": "The right to life in Art. 9 includes the right to a healthy environment; the Court took a precautionary approach to a grid station built near homes.", "chk": "Widely reported landmark (Art. 9)"},
-    {"case": "Al-Jehad Trust v. Federation of Pakistan", "cite": "PLD 1996 SC 324", "court": "Supreme Court", "point": "The Judges case: the Chief Justice's views on appointments of judges carry great weight, and the senior-most judge of a High Court has a legitimate expectation to be its Chief Justice.", "chk": "Widely reported landmark (judicial appointments)"}
+    {
+      "case": "Benazir Bhutto v. Federation of Pakistan",
+      "cite": "PLD 1988 SC 416",
+      "court": "Supreme Court",
+      "point": "Art. 184(3) was read widely: in public-interest cases the strict rule of locus standi can be relaxed, and the procedural limits of Art. 199 are not carried over.",
+      "chk": "Copy of the reported judgment (nasirlawsite)"
+    },
+    {
+      "case": "Shehla Zia v. WAPDA",
+      "cite": "PLD 1994 SC 693",
+      "court": "Supreme Court",
+      "point": "The right to life in Art. 9 includes the right to a healthy environment; the Court took a precautionary approach to a grid station built near homes.",
+      "chk": "Widely reported landmark (Art. 9)"
+    },
+    {
+      "case": "Al-Jehad Trust v. Federation of Pakistan",
+      "cite": "PLD 1996 SC 324",
+      "court": "Supreme Court",
+      "point": "The Judges case: the Chief Justice's views on appointments of judges carry great weight, and the senior-most judge of a High Court has a legitimate expectation to be its Chief Justice.",
+      "chk": "Widely reported landmark (judicial appointments)"
+    }
   ],
   "Contract Act, 1872": [
-    {"case": "Mohori Bibee v. Dharmodas Ghose", "cite": "(1903) 30 Cal 539 (PC)", "court": "Privy Council", "point": "An agreement with a minor is void from the start, so the minor cannot be made to repay money lent to him under it.", "chk": "Standard leading case (ss.10–11)"},
-    {"case": "Satyabrata Ghose v. Mugneeram Bangur", "cite": "AIR 1954 SC 44", "court": "Supreme Court of India", "point": "Under s.56 'impossible' means impracticable or useless for the parties' object, not only physically impossible; the doctrine of frustration rests on s.56 itself.", "chk": "Standard leading case (s.56)"},
-    {"case": "Fateh Chand v. Balkishan Das", "cite": "AIR 1963 SC 1405", "court": "Supreme Court of India", "point": "Under s.74 the injured party gets only reasonable compensation up to the sum named, whether the clause is called a penalty or liquidated damages.", "chk": "Standard leading case (s.74)"},
-    {"case": "Maula Bux v. Union of India", "cite": "AIR 1970 SC 1955", "court": "Supreme Court of India", "point": "Forfeiting a security deposit is subject to s.74: more than reasonable compensation cannot be kept.", "chk": "Standard leading case (s.74)"},
-    {"case": "State of West Bengal v. B.K. Mondal and Sons", "cite": "AIR 1962 SC 779", "court": "Supreme Court of India", "point": "Under s.70 a person who lawfully does something for another, not meaning to do it free, can claim compensation if the other accepts the benefit, even where no valid contract exists.", "chk": "Case summaries giving the citation (AIR 1962 SC 779)"},
-    {"case": "Hadley v. Baxendale", "cite": "(1854) 9 Exch 341", "court": "Court of Exchequer (England)", "point": "Damages cover loss arising naturally from the breach, or loss both parties had in mind when contracting; s.73 states the same rule.", "chk": "Standard leading case (s.73)"}
+    {
+      "case": "Mohori Bibee v. Dharmodas Ghose",
+      "cite": "(1903) 30 Cal 539 (PC)",
+      "court": "Privy Council",
+      "point": "An agreement with a minor is void from the start, so the minor cannot be made to repay money lent to him under it.",
+      "chk": "Standard leading case (ss.10–11)"
+    },
+    {
+      "case": "Satyabrata Ghose v. Mugneeram Bangur",
+      "cite": "AIR 1954 SC 44",
+      "court": "Supreme Court of India",
+      "point": "Under s.56 'impossible' means impracticable or useless for the parties' object, not only physically impossible; the doctrine of frustration rests on s.56 itself.",
+      "chk": "Standard leading case (s.56)"
+    },
+    {
+      "case": "Fateh Chand v. Balkishan Das",
+      "cite": "AIR 1963 SC 1405",
+      "court": "Supreme Court of India",
+      "point": "Under s.74 the injured party gets only reasonable compensation up to the sum named, whether the clause is called a penalty or liquidated damages.",
+      "chk": "Standard leading case (s.74)"
+    },
+    {
+      "case": "Maula Bux v. Union of India",
+      "cite": "AIR 1970 SC 1955",
+      "court": "Supreme Court of India",
+      "point": "Forfeiting a security deposit is subject to s.74: more than reasonable compensation cannot be kept.",
+      "chk": "Standard leading case (s.74)"
+    },
+    {
+      "case": "State of West Bengal v. B.K. Mondal and Sons",
+      "cite": "AIR 1962 SC 779",
+      "court": "Supreme Court of India",
+      "point": "Under s.70 a person who lawfully does something for another, not meaning to do it free, can claim compensation if the other accepts the benefit, even where no valid contract exists.",
+      "chk": "Case summaries giving the citation (AIR 1962 SC 779)"
+    },
+    {
+      "case": "Hadley v. Baxendale",
+      "cite": "(1854) 9 Exch 341",
+      "court": "Court of Exchequer (England)",
+      "point": "Damages cover loss arising naturally from the breach, or loss both parties had in mind when contracting; s.73 states the same rule.",
+      "chk": "Standard leading case (s.73)"
+    }
   ],
   "Specific Relief Act, 1877": [
-    {"case": "Hamood Mehmood v. Mst. Shabana Ishaque", "cite": "2017 SCMR 2022", "court": "Supreme Court", "point": "A party seeking specific performance of a sale agreement must deposit the balance price in court when the court directs; failure can be fatal to the suit.", "chk": "Sindh High Court judgments quoting para 3"}
+    {
+      "case": "Hamood Mehmood v. Mst. Shabana Ishaque",
+      "cite": "2017 SCMR 2022",
+      "court": "Supreme Court",
+      "point": "A party seeking specific performance of a sale agreement must deposit the balance price in court when the court directs; failure can be fatal to the suit.",
+      "chk": "Sindh High Court judgments quoting para 3"
+    }
   ],
   "The Illegal Dispossession Act, 2005": [
-    {"case": "Bashir Ahmed v. Additional Sessions Judge, Faisalabad", "cite": "PLD 2010 SC 661", "court": "Supreme Court", "point": "The earlier, narrow view: the Act was aimed at land grabbers and qabza groups. Later decisions held that this reasoning is no longer good law.", "chk": "Sindh High Court judgment discussing it"},
-    {"case": "Mst. Gulshan Bibi v. Muhammad Sadiq", "cite": "PLD 2016 SC 769", "court": "Supreme Court (larger bench)", "point": "The Act is not confined to land grabbers: it applies to anyone who illegally dispossesses an owner or lawful occupier, and the complainant need not prove the accused's antecedents.", "chk": "Sindh High Court LRC Fortnightly, Oct 2025"},
-    {"case": "Shaikh Muhammad Naseem v. Mst. Farida Gul", "cite": "2016 SCMR 1931", "court": "Supreme Court", "point": "Read with Gulshan Bibi: the Act applies broadly, but the complainant must still show an entry made with criminal intent to dispossess or occupy.", "chk": "Sindh High Court LRC Fortnightly, Oct 2025"},
-    {"case": "Niaz Ahmed v. Aijaz Ahmed", "cite": "PLD 2024 SC 1152", "court": "Supreme Court", "point": "Repeats that the Act reaches any unlawful dispossession, but proof of force and of the intent to dispossess is required.", "chk": "Sindh High Court LRC Fortnightly, Oct 2025"}
+    {
+      "case": "Bashir Ahmed v. Additional Sessions Judge, Faisalabad",
+      "cite": "PLD 2010 SC 661",
+      "court": "Supreme Court",
+      "point": "The earlier, narrow view: the Act was aimed at land grabbers and qabza groups. Later decisions held that this reasoning is no longer good law.",
+      "chk": "Sindh High Court judgment discussing it"
+    },
+    {
+      "case": "Mst. Gulshan Bibi v. Muhammad Sadiq",
+      "cite": "PLD 2016 SC 769",
+      "court": "Supreme Court (larger bench)",
+      "point": "The Act is not confined to land grabbers: it applies to anyone who illegally dispossesses an owner or lawful occupier, and the complainant need not prove the accused's antecedents.",
+      "chk": "Sindh High Court LRC Fortnightly, Oct 2025"
+    },
+    {
+      "case": "Shaikh Muhammad Naseem v. Mst. Farida Gul",
+      "cite": "2016 SCMR 1931",
+      "court": "Supreme Court",
+      "point": "Read with Gulshan Bibi: the Act applies broadly, but the complainant must still show an entry made with criminal intent to dispossess or occupy.",
+      "chk": "Sindh High Court LRC Fortnightly, Oct 2025"
+    },
+    {
+      "case": "Niaz Ahmed v. Aijaz Ahmed",
+      "cite": "PLD 2024 SC 1152",
+      "court": "Supreme Court",
+      "point": "Repeats that the Act reaches any unlawful dispossession, but proof of force and of the intent to dispossess is required.",
+      "chk": "Sindh High Court LRC Fortnightly, Oct 2025"
+    }
   ],
   "Limitation Act, 1908": [
-    {"case": "Maqbool Ahmad v. Hakoomat-e-Pakistan", "cite": "1991 SCMR 2063", "court": "Supreme Court, Shariat Appellate Bench", "point": "s.28 (loss of title by adverse possession) was held against Islam and ceased to have effect from 31 August 1991. The ruling is prospective: it does not revive rights already extinguished.", "chk": "Sindh High Court judgments; Federal Shariat Court judgment of 2021"}
+    {
+      "case": "Maqbool Ahmad v. Hakoomat-e-Pakistan",
+      "cite": "1991 SCMR 2063",
+      "court": "Supreme Court, Shariat Appellate Bench",
+      "point": "s.28 (loss of title by adverse possession) was held against Islam and ceased to have effect from 31 August 1991. The ruling is prospective: it does not revive rights already extinguished.",
+      "chk": "Sindh High Court judgments; Federal Shariat Court judgment of 2021"
+    }
   ],
   "Court Fees Act, 1870 and Suits Valuation Act, 1887": [
-    {"case": "Siddique Khan v. Abdul Shakur Khan", "cite": "PLD 1984 SC 289", "court": "Supreme Court", "point": "Court-fee law is a fiscal measure, not a trap for litigants: the court fixes the deficit and allows time (extendable) before rejecting a plaint.", "chk": "Lahore and Peshawar High Court judgments applying it"}
+    {
+      "case": "Siddique Khan v. Abdul Shakur Khan",
+      "cite": "PLD 1984 SC 289",
+      "court": "Supreme Court",
+      "point": "Court-fee law is a fiscal measure, not a trap for litigants: the court fixes the deficit and allows time (extendable) before rejecting a plaint.",
+      "chk": "Lahore and Peshawar High Court judgments applying it"
+    }
   ],
   "Muslim Family Laws": [
-    {"case": "Khurshid Bibi v. Baboo Muhammad Amin", "cite": "PLD 1967 SC 97", "court": "Supreme Court", "point": "A wife can get khula through the court if she satisfies it that the spouses cannot live together within the limits set by Allah, usually on returning what she received.", "chk": "Standard leading case (khula)"},
-    {"case": "Hafiz Abdul Waheed v. Mrs. Asma Jehangir (Saima Waheed case)", "cite": "PLD 2004 SC 219", "court": "Supreme Court", "point": "The nikah of an adult Muslim woman made with her free consent is valid without her wali's consent.", "chk": "Standard leading case (wali)"},
-    {"case": "Allah Rakha v. Federation of Pakistan", "cite": "PLD 2000 FSC 1", "court": "Federal Shariat Court", "point": "s.4 MFLO (share of orphaned grandchildren) and some other provisions were held against Islam. Appeals are pending before the Shariat Appellate Bench, so under the proviso to Art. 203D(2) the decision is stayed and s.4 remains in force.", "chk": "Sindh High Court judgments; Express Tribune report of a Supreme Court judgment"}
+    {
+      "case": "Khurshid Bibi v. Baboo Muhammad Amin",
+      "cite": "PLD 1967 SC 97",
+      "court": "Supreme Court",
+      "point": "A wife can get khula through the court if she satisfies it that the spouses cannot live together within the limits set by Allah, usually on returning what she received.",
+      "chk": "Standard leading case (khula)"
+    },
+    {
+      "case": "Hafiz Abdul Waheed v. Mrs. Asma Jehangir (Saima Waheed case)",
+      "cite": "PLD 2004 SC 219",
+      "court": "Supreme Court",
+      "point": "The nikah of an adult Muslim woman made with her free consent is valid without her wali's consent.",
+      "chk": "Standard leading case (wali)"
+    },
+    {
+      "case": "Allah Rakha v. Federation of Pakistan",
+      "cite": "PLD 2000 FSC 1",
+      "court": "Federal Shariat Court",
+      "point": "s.4 MFLO (share of orphaned grandchildren) and some other provisions were held against Islam. Appeals are pending before the Shariat Appellate Bench, so under the proviso to Art. 203D(2) the decision is stayed and s.4 remains in force.",
+      "chk": "Sindh High Court judgments; Express Tribune report of a Supreme Court judgment"
+    }
   ],
   "Guardians and Wards Act, 1890": [
-    {"case": "Raja Muhammad Owais v. Mst. Nazia Jabeen", "cite": "2022 SCMR 2123", "court": "Supreme Court", "point": "A mother's second marriage does not by itself take away her custody of the child; the welfare of the minor decides.", "chk": "Federal Judicial Academy list of gender-rights judgments"}
+    {
+      "case": "Raja Muhammad Owais v. Mst. Nazia Jabeen",
+      "cite": "2022 SCMR 2123",
+      "court": "Supreme Court",
+      "point": "A mother's second marriage does not by itself take away her custody of the child; the welfare of the minor decides.",
+      "chk": "Federal Judicial Academy list of gender-rights judgments"
+    }
   ],
   "The Anti-terrorism Act, 1997": [
-    {"case": "Ghulam Hussain v. The State", "cite": "PLD 2020 SC 61", "court": "Supreme Court (larger bench)", "point": "An act is terrorism under s.6 only if it is done with the design or purpose the section names (to coerce the government, or to create fear in the public, or a religious, sectarian or ethnic cause); a crime that happens to cause fear, done from personal enmity, is not terrorism.", "chk": "Standard leading case (s.6 ATA)"}
+    {
+      "case": "Ghulam Hussain v. The State",
+      "cite": "PLD 2020 SC 61",
+      "court": "Supreme Court (larger bench)",
+      "point": "An act is terrorism under s.6 only if it is done with the design or purpose the section names (to coerce the government, or to create fear in the public, or a religious, sectarian or ethnic cause); a crime that happens to cause fear, done from personal enmity, is not terrorism.",
+      "chk": "Standard leading case (s.6 ATA)"
+    }
+  ],
+  "Police Order, 2002": [
+    {
+      "case": "Karamat Ali v. Federation of Pakistan",
+      "cite": "PLD 2018 Sindh 8",
+      "court": "Sindh High Court (DB); Supreme Court dismissed the appeals, 22 Mar 2018",
+      "point": "Autonomy of command and independence of operations are essential to policing. The IGP's three-year tenure must be respected, and postings and transfers in the force are for the IGP under transparent rules, not for the provincial government at will.",
+      "chk": "Dawn reports of 8 Sep 2017 and 23 Mar 2018; later Sindh High Court orders citing PLD 2018 Sindh 8"
+    },
+    {
+      "case": "Muhammad Jibran Nasir v. Federation of Pakistan",
+      "cite": "C.P. No. D-6382 of 2019 (with D-864 of 2020 and D-53 of 2021), decided July 2023",
+      "court": "Sindh High Court (DB)",
+      "point": "Tested the Sindh text of 2019: the proviso to s.15(1), which let the Chief Minister choose senior officers, was struck down, and 'approval' of the Chief Minister in ss.15(3) and 21 is to be read as 'consultation'.",
+      "chk": "Sindh High Court judgment; Dawn and Express Tribune reports, 28 Jul 2023"
+    },
+    {
+      "case": "Anita Turab v. Federation of Pakistan",
+      "cite": "PLD 2013 SC 195",
+      "court": "Supreme Court",
+      "point": "A tenure fixed by law may be cut short only for compelling reasons, recorded in writing and open to judicial review; applied to police chiefs in Karamat Ali.",
+      "chk": "Sindh High Court order in Karamat Ali quoting it"
+    }
   ]
 }

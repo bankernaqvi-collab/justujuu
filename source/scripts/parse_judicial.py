@@ -73,6 +73,9 @@ def parts():
 REF = r'D\d{2}'
 BAD = re.compile(r'\b' + REF + r'\b|deep note|deep folder|companion note|tabular companion|\.xlsx|\.docx|\bworkbook\b|sources folder|\bExcel\b|project’s sources', re.I)
 SUBS = [
+    # the later rent-law package points to topic notes of its own series
+    (re.compile(r'\(see Topic 110\)'), '(see the Sindh rent law, Law 47)'),
+    (re.compile(r'Topic 110 of this series'), 'the Sindh rent law notes (Law 47)'),
     # any bracket that names a D-note or a file
     (re.compile(r'\s*\([^()]*?(?:\b' + REF + r'\b|deep note|companion note|\.xlsx|\.docx|workbook)[^()]*\)', re.I), ''),
     # "as summarised in the companion note D18, section 3", "both as cited in D18"
@@ -271,6 +274,7 @@ def render(els, shift, fns, stats):
         s += '<h2 id="sources">Sources and notes</h2><ol class="fns">' + ''.join(out_notes) + '</ol>'
     stats['refs_left'] += len(BAD.findall(re.sub(r'<[^>]+>', ' ', s)))
     s2 = cite_hedges(fix_grid(s, stats)); stats['cite_hedges'] += s != s2
+    s2 = re.sub(r'\(see Topic 110\)', '(see the Sindh rent law, Law 47)', s2).replace('Topic 110 of this series', 'the Sindh rent law notes (Law 47)')
     return s2
 
 
@@ -391,6 +395,97 @@ def build_books(stats):
     return books
 
 
+
+# ---------------------------------------------------------------- 4b. law packages sent later (inputs/judicial/extra/*.docx)
+# Same layout as the packages in notes.docx but one level up: Heading 1 = the law ("…: Complete Exam Package", its first line
+# says "Law NN of the law-by-law series"), Heading 2 = About / Part I / chapters / Part II model answers / Part III MCQs.
+# Unlike notes.docx these files carry their MCQs in Part III (numbered questions, options as a lettered list, an answer key
+# table after each set), so the MCQs are read from the file. First file: Police Order 2002 (Law 55) and Punjab Rented
+# Premises Act 2009 (Law 56), owner, 24 Dec 2026.
+EXTRA = os.path.join(INP, 'extra')
+def extra_packages(stats):
+    books, topics = [], []
+    if not os.path.isdir(EXTRA): return books, topics
+    for fn in sorted(f for f in os.listdir(EXTRA) if f.endswith('.docx')):
+        src = os.path.join(EXTRA, fn)
+        hp = os.path.join(CACHE, 'extra-' + fn[:-5] + '.html')
+        if not os.path.exists(hp) or os.path.getmtime(hp) < os.path.getmtime(src):
+            subprocess.run(['pandoc', src, '-f', 'docx', '-t', 'html5', '--wrap=none', '-o', hp], check=True)
+        els, fns = load(hp)
+        pre, pk = segs(els, 'h1')
+        for h1, body in pk:
+            t = title_of(h1)
+            if not re.search(r'Complete Exam Package', t): continue
+            short = re.sub(r':\s*Complete Exam Package\s*$', '', t)
+            lead = body[0].get_text(' ', strip=True) if body and body[0].name == 'p' else ''
+            m = re.match(r'Law (\d+) of the law-by-law series', lead)
+            assert m, (fn, t, lead[:80])
+            n = int(m.group(1))
+            bslug = 'judicial-law-' + slug(short, 50)
+            b = {'slug': bslug, 'kind': 'law', 'title': t, 'short': short, 'chapters': [], 'past_words': 0,
+                 'intro': f'{short}: the whole law for the judicial and legal exams, chapter by chapter: the text of the sections most often examined, commentary, checked case law, practice questions and model answers.'}
+            used = set()
+            def uslug(x):
+                k, i = x or 'page', 2
+                while k in used: k = f'{x}-{i}'; i += 1
+                used.add(k); return k
+            tp = {'n': n, 'name': short, 'book': bslug, 'qs': []}
+            _, chs = segs(body, 'h2')
+            for ch, cb in chs:
+                ct = title_of(ch)
+                if re.match(r'PART I:', ct, re.I): continue
+                if re.match(r'PART III', ct, re.I):
+                    tp['qs'] = extra_mcqs(cb, short, stats); continue
+                if re.match(r'PART II', ct, re.I):
+                    b['chapters'].append({'slug': uslug('practice-questions-with-model-answers'), 'title': 'Practice questions with model answers',
+                                          'sub': 'Exam-style questions on every chapter, each with a model answer outline', 'html': render(cb, 2, fns, stats)})
+                    continue
+                if re.match(r'How to use this package', ct, re.I):
+                    ct = 'About this law: what the package covers and where the text comes from'
+                b['chapters'].append({'slug': uslug(slug(re.sub(r'^Chapter (\d+)\.', r'chapter \1', ct))), 'title': ct, 'sub': '', 'html': render(cb, 1, fns, stats)})
+            assert tp['qs'], (fn, short)
+            books.append(b); topics.append(tp)
+    return books, topics
+
+
+def extra_mcqs(els, law, stats):
+    out, sub, cur, keys = [], '', None, {}
+    for el in els:
+        if el.name == 'h3': sub = title_of(el); continue
+        if el.name == 'p':
+            tx = el.get_text(' ', strip=True)
+            m = re.match(r'(\d+)\.\s+(.*)', tx, re.S)
+            if m and el.find('strong') is not None and el.find('strong').get_text(strip=True) == m.group(1) + '.':
+                cur = {'k': int(m.group(1)), 'q': re.sub(r'\s+', ' ', m.group(2)).strip(), 'sub': sub}
+                continue
+        if el.name == 'ol' and cur is not None and 'q' in cur and 'o' not in cur:
+            cur['o'] = [re.sub(r'\s+', ' ', li.get_text(' ', strip=True)) for li in el.find_all('li', recursive=False)]
+            out.append(cur); cur = None; continue
+        if el.name == 'table':
+            for tr in el.find_all('tr'):
+                td = [c.get_text(' ', strip=True) for c in tr.find_all('td')]
+                if len(td) == 3 and td[0].isdigit():
+                    mm = re.fullmatch(r'\(([a-d])\)', td[1]); assert mm, td
+                    keys[int(td[0])] = ('abcd'.index(mm.group(1)), td[2])
+    res = []
+    for x in out:
+        assert len(x['o']) == 4 and x['k'] in keys, (law, x['k'])
+        a, ex = keys.pop(x['k'])
+        q = {'q': x['q'], 'o': x['o'], 'a': a, 'sub': x['sub']}
+        if ex: q['ex'] = clean_str(ex)
+        fx = JFIX_X.get((q['q'], q['o'][a]))
+        if fx:
+            JUSED_X.add((q['q'], q['o'][a]))
+            ws = list(fx['w']); assert len(ws) == 3 and fx.get('na', q['o'][a]) not in ws, fx
+            q['o'] = [q['o'][a] if i == a else ws.pop(0) for i in range(4)]
+            if fx.get('na'): q['o'][a] = fx['na']
+            if fx.get('ex'): q['ex'] = fx['ex']
+            stats['mcq_extra_fixed'] += 1
+        res.append(q)
+    assert not keys, (law, sorted(keys))
+    stats['mcq_extra'] += len(res)
+    return res
+
 # ---------------------------------------------------------------- 5. MCQs and written questions
 D_MAP = {  # earlier bank topics D01-D97 -> law number (names that match a law bank's topic are mapped automatically)
     'D03': 3, 'D08': 13, 'D11': 2, 'D29': 3, 'D35': 1, 'D46': 6,
@@ -409,6 +504,10 @@ for _f in (json.load(open(_JF, encoding='utf-8')) if os.path.exists(_JF) else []
     assert (_f['q'], _f['a']) not in JFIX, _f['q']
     JFIX[(_f['q'], _f['a'])] = _f
 JUSED = set()
+# fixes for the MCQs of the later packages (inputs/judicial/extra), same format, keyed by stem + answer as in the file
+_JFX = os.path.join(os.path.dirname(OUT), 'judicial_fixes_extra.json')
+JFIX_X = {(f['q'], f['a']): f for f in (json.load(open(_JFX, encoding='utf-8')) if os.path.exists(_JFX) else [])}
+JUSED_X = set()
 
 
 def mcqs(books, stats):
@@ -533,6 +632,14 @@ if __name__ == '__main__':
     st = collections.Counter()
     books = build_books(st)
     topics, written = mcqs(books, st)
+    xb, xt = extra_packages(st)
+    have = {t['n'] for t in topics}
+    for t in xt: assert t['n'] not in have, t['n']
+    books += xb
+    topics = topics[:-1] + sorted(xt, key=lambda t: t['n']) + topics[-1:]
+    st['mcq'] += st['mcq_extra']
+    for k in JFIX_X:
+        if k not in JUSED_X: print('JUDICIAL FIX WARNING (extra): matched nothing:', k[0][:90])
     sc = scans()
     gp = gap_practice()
     json.dump({'books': books, 'topics': topics, 'written': written, 'kp_scans': sc, 'gap_practice': gp}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False)

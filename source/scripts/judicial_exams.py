@@ -20,7 +20,8 @@ papers: how the written questions in bank.xlsx are labelled (regex on the Paper 
 # 36 ICT Corporal Punishment, 37 ICT Child Marriage, 38 Succession, 39 Partnership, 40 Court Fees and Suits Valuation,
 # 41 General Clauses, 42 Stamp, 43 Trusts, 44 Partition, 45 Defamation, 46 Torts, 47 Sindh Rented Premises, 48 Constitution,
 # 49 Sindh Domestic Violence and Consumer Protection, 50 Sindh Anti-Encroachment, 51 Pre-emption KP and Sindh, 52 KP Rent,
-# 53 Medical Jurisprudence, 54 Islamic Jurisprudence.
+# 53 Medical Jurisprudence, 54 Islamic Jurisprudence, 55 Police Order 2002, 56 Punjab Rented Premises Act 2009
+# (55 and 56 from inputs/judicial/extra, 24 Dec 2026).
 
 EXAMS = [
  # ------------------------------------------------------------------ Civil Judge / Judicial Magistrate
@@ -37,8 +38,8 @@ EXAMS = [
           ('', 'Interview', 300, 'At least 150 to qualify.')],
   'rules': 'Papers I to VI are 25% MCQs and 75% written; Paper VII is all MCQs. To pass the written examination you need 40% in each paper and 45% overall. A psychological and aptitude test (no marks) follows for those who pass; its report goes to the interview committee. Total 1,000 marks.',
   'source': ('Lahore High Court, press release of 22 April 2025 (revised syllabi)', 'https://www.lhc.gov.pk/system/files/Syllabus_Press_Release_2025.pdf'),
-  'laws': [5, 12, 7, 9, 13, 1, 20, 6, 22, 4, 2, 26, 53, 3, 48, 18],
-  'missing': 'Punjab Rented Premises Act 2009 and Police Order 2002 have no package on Justujuu yet; the Police Rules are covered in Medical Jurisprudence.',
+  'laws': [5, 12, 7, 9, 13, 56, 1, 20, 6, 22, 4, 2, 26, 55, 53, 3, 48, 18],
+  'missing': 'The Police Rules 1934 are covered in Medical Jurisprudence.',
   'official_past': [('2023', 'https://www.lhc.gov.pk/system/files/CJM_QP_2023_24_compressed.pdf'), ('2022', 'https://www.lhc.gov.pk/system/files/CJM_Question_papers_2022.pdf'),
                     ('2020', 'https://www.lhc.gov.pk/system/files/CJ-Papers-2020-r.pdf'), ('2019', 'https://www.lhc.gov.pk/system/files/CJ-Papers-2019-r.pdf'), ('2017', 'https://www.lhc.gov.pk/system/files/CJ-Papers-2017.pdf')],
   'papers': None, 'mock': 'judicial-punjab-civil-judge-objective'},
@@ -136,7 +137,7 @@ EXAMS = [
           ('VII', 'General Knowledge', 100, 'As for Civil Judge: all MCQs.'), ('', 'Interview', 300, 'At least 150 to qualify.')],
   'rules': 'Papers I to VI are 25% MCQs and 75% written; Paper VII is all MCQs. Pass: 40% in each paper and 45% overall; then a psychological and aptitude test and the interview. Total 1,000 marks.',
   'source': ('Lahore High Court, press release of 22 April 2025 (revised syllabi)', 'https://www.lhc.gov.pk/system/files/Syllabus_Press_Release_2025.pdf'),
-  'laws': [4, 28, 31, 16, 23, 24, 2, 26, 53, 5, 12, 7, 9, 13, 14, 6, 45, 1, 20, 3, 48, 18, 22],
+  'laws': [4, 28, 31, 16, 23, 24, 2, 26, 55, 53, 5, 12, 7, 9, 13, 14, 56, 6, 45, 1, 20, 3, 48, 18, 22],
   'official_past': [('2023', 'https://www.lhc.gov.pk/system/files/ADSJ_QP_2023-24_compressed.pdf'), ('2022', 'https://www.lhc.gov.pk/system/files/AD%26SJ_Question_papers_2022.pdf'),
                     ('2020', 'https://www.lhc.gov.pk/system/files/AD%26SJ_2020.pdf'), ('2019', 'https://www.lhc.gov.pk/system/files/AD%26SJ_2019-r.pdf'), ('2018', 'https://www.lhc.gov.pk/system/files/AD%26SJ_2018.pdf')],
   'papers': None},
@@ -200,7 +201,7 @@ EXAMS = [
           ('IV', 'English', 50, 'Essay, comprehension and précis.')],
   'rules': 'Laws named in the syllabus include the CrPC, PPC, Anti-Terrorism Act, Control of Narcotic Substances Act, Qanun-e-Shahadat Order, PECA 2016, the Punjab Hadd prohibition order, the Constitution, the Punjab Criminal Prosecution Service Act 2006, probation laws, medical jurisprudence, the juvenile law and the Police Order and Rules. Check PPSC’s advertisement for the passing marks.',
   'source': ('PPSC syllabus for Assistant District Public Prosecutor (Case 8H2021)', 'https://ppsc.gop.pk/(S(0uaweviso50qmdohmfoquqby))/Syllabus/8H2021.pdf'),
-  'laws': [2, 4, 3, 24, 23, 28, 21, 26, 48, 53], 'papers': None, 'mock': 'judicial-punjab-adpp-objective'},
+  'laws': [2, 4, 3, 24, 23, 28, 21, 26, 55, 48, 53], 'papers': None, 'mock': 'judicial-punjab-adpp-objective'},
  {'slug': 'prosecutor-balochistan', 'group': 'pros', 'prov': 'Balochistan', 'title': 'Assistant District Public Prosecutor, Balochistan', 'body': 'Balochistan Public Service Commission',
   'site': 'https://bpsc.gob.pk', 'link': ('bpsc-jobs-advt-10-2026.html', 'BPSC Advertisement 10/2026'),
   'intro': 'BPSC’s Advertisement 10/2026 includes ADPP posts with a written test of English (40) and Criminal Law (60).',

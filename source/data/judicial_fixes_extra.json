@@ -1,0 +1,371 @@
+[
+ {
+  "q": "Article 1(3) of the Police Order postponed its commencement in:",
+  "a": "the Islamabad Capital Territory, until local governments assumed office there",
+  "w": [
+   "Gilgit-Baltistan, until its Council adopted the Order by resolution",
+   "the cantonments, until the Ministry of Defence issued a notification",
+   "Sindh, until the Provincial Assembly approved the Order by resolution"
+  ],
+  "na": "the Islamabad Capital Territory, until local governments took office there",
+  "ex": "Art.1(3) (as on the Pakistan Code): the Order came into force at once, except in the Islamabad Capital Territory, where it was to take effect when local governments took office there."
+ },
+ {
+  "q": "Article 4(3) makes it the duty of a police officer to:",
+  "a": "lay information before a competent court and apply for summons, warrant or other process against a suspect",
+  "w": [
+   "record the confession of an accused before sending him to court",
+   "frame the charge against an accused before the trial begins",
+   "conduct the prosecution of every case before the trial court"
+  ],
+  "na": "lay information before a court and apply for process against a suspect",
+  "ex": "Art.4(3): the police lay information before a competent court and ask for summons, a warrant or other process. Confessions are recorded only by a Magistrate (s.164 CrPC), the court frames the charge, and prosecution belongs to the prosecution service."
+ },
+ {
+  "q": "Administration of the police in a general police area vests in:",
+  "a": "the Provincial Police Officer, Capital City Police Officer or City Police Officer",
+  "w": [
+   "the Chief Secretary, acting through the Home Department",
+   "the Home Minister, on the advice of the Home Secretary",
+   "the Provincial Public Safety and Police Complaints Commission"
+  ],
+  "na": "the police command: the PPO, the CCPO or the CPO",
+  "ex": "Art.10(1): administration vests in the police command (Provincial, Capital City or City Police Officer); superintendence, a separate thing, vests in the Government (Art.9)."
+ },
+ {
+  "q": "Under the federal text, the Provincial Police Officer is posted out of a panel of three recommended by:",
+  "a": "the National Public Safety Commission",
+  "w": [
+   "the Provincial Public Safety Commission",
+   "the Federal Public Service Commission",
+   "the Provincial Selection Board"
+  ],
+  "ex": "Art.11(1) of the federal text: the Provincial Government posts the PPO out of a panel of three officers recommended by the National Public Safety Commission from a list provided by the Federal Government. Punjab removed the Commission’s role by an amendment in 2017, because it had never been set up."
+ },
+ {
+  "q": "The Provincial Police Officer has administrative and financial powers as:",
+  "a": "ex-officio Secretary to the Provincial Government",
+  "w": [
+   "ex-officio Commissioner of the provincial capital",
+   "ex-officio Additional Chief Secretary (Home)",
+   "ex-officio Secretary to the Federal Government"
+  ],
+  "ex": "Art.11(5) (Sindh s.11(2)): the PPO exercises the administrative and financial powers of an ex-officio Secretary to the Provincial Government, so the police budget does not pass through the Home Department for every decision."
+ },
+ {
+  "q": "The appeals against Karamat Ali were:",
+  "a": "dismissed by the Supreme Court on 22.03.2018",
+  "w": [
+   "allowed by the Supreme Court in March 2018",
+   "withdrawn by the Sindh Government in 2018",
+   "sent back to the High Court for a fresh decision"
+  ],
+  "na": "dismissed by the Supreme Court in March 2018",
+  "ex": "The Supreme Court dismissed the Sindh Government's appeals on 22 March 2018, leaving the SHC judgment of September 2017 (PLD 2018 Sindh 8) on police autonomy in place (as recited in Jibran Nasir, paras 4 and 17)."
+ },
+ {
+  "q": "Under the Anita Turab rule, a tenure fixed by law can be varied only for:",
+  "a": "compelling reasons, recorded in writing and judicially reviewable",
+  "w": [
+   "administrative reasons stated in the transfer notification",
+   "reasons approved by the Chief Minister in the public interest",
+   "reasons later explained to the officer in a show-cause notice"
+  ],
+  "ex": "Anita Turab v. Federation (PLD 2013 SC 195), para 22(ii), applied in Karamat Ali: a fixed tenure may be cut short only for compelling reasons, recorded in writing and open to judicial review."
+ },
+ {
+  "q": "Under Article 18(5), the District Police Officer:",
+  "a": "shall not interfere with the process of investigation",
+  "w": [
+   "must approve every challan before it goes to court",
+   "decides which officer investigates each case",
+   "directs the investigating officer on each case"
+  ],
+  "ex": "Art.18(5): the DPO is responsible for the efficiency of investigation in the district but shall not interfere with the process of investigation itself; investigation is separate from watch and ward (Art.18)."
+ },
+ {
+  "q": "A second change of investigation under Article 18(6) requires the approval of:",
+  "a": "the Provincial Police Officer (or Capital City Police Officer)",
+  "w": [
+   "the District Public Safety Commission",
+   "the Sessions Judge acting as Justice of Peace",
+   "the Head of the District Investigation Branch"
+  ],
+  "na": "the Provincial Police Officer (or CCPO)",
+  "ex": "Art.18(6): investigation is changed only on the recommendation of a board (an officer not below SSP and two SPs), with the final order by the head of investigation; a second change needs the approval of the PPO or CCPO (in Sindh, s.18(4), the IGP)."
+ },
+ {
+  "q": "Under Article 44(g), where an SHO has unjustifiably refused to register an FIR, the District Public Safety Commission may:",
+  "a": "direct the DPO in writing to inquire and cause the FIR to be registered under s.154 of the Code",
+  "w": [
+   "direct the Sessions Judge to register the FIR under s.22-A",
+   "order departmental punishment of the SHO itself",
+   "register the FIR itself and send it to the Magistrate"
+  ],
+  "na": "direct the DPO in writing to inquire and have the FIR registered",
+  "ex": "Art.44(g): the Commission does not register the FIR or punish anyone itself; it directs the DPO in writing to inquire and cause the FIR to be registered under s.154 CrPC. A Justice of Peace has a similar power under s.22-A(6) CrPC."
+ },
+ {
+  "q": "Under Article 125, a police officer may search a person or vehicle in a street when he:",
+  "a": "on reasonable grounds suspects it carries an article unlawfully obtained or to be used in an offence",
+  "w": [
+   "receives information from any person, without more",
+   "holds a search warrant issued by the Magistrate",
+   "has written permission from the Head of District Police"
+  ],
+  "na": "suspects on reasonable grounds that it carries stolen goods or articles for an offence",
+  "ex": "Art.125: the power arises on reasonable suspicion that the person or vehicle carries an article unlawfully obtained or meant for an offence; no warrant or prior permission is needed, but mere information without grounds is not enough."
+ },
+ {
+  "q": "Under Article 128, compensation for loss, death or grievous hurt caused by an unlawful assembly is determined by:",
+  "a": "the trial court, payable by members of the unlawful assembly",
+  "w": [
+   "the Deputy Commissioner, payable by the Government",
+   "the Public Safety Commission, payable by the police",
+   "the Head of District Police, payable from police funds"
+  ],
+  "ex": "Art.128: the court that tries the offence fixes the compensation, and the members of the unlawful assembly pay it."
+ },
+ {
+  "q": "A person whose complaint against the police is held frivolous or vexatious by the Police Complaints Authority may be punished under Article 152 with:",
+  "a": "imprisonment for six months, or fine up to Rs.50,000, or both",
+  "w": [
+   "fine up to Rs.10,000 only, with no imprisonment",
+   "imprisonment up to three years, or fine, or both",
+   "imprisonment up to one month or fine up to Rs.5,000"
+  ],
+  "na": "imprisonment for six months, fine up to Rs.50,000, or both",
+  "ex": "Art.152: a complaint held frivolous or vexatious on inquiry by the Police Complaints Authority is punishable, on conviction, with imprisonment for six months, fine up to Rs.50,000, or both; the offence is cognizable (Art.153)."
+ },
+ {
+  "q": "A suit or prosecution for an act done by a police officer under colour of duty must be instituted within:",
+  "a": "six months of the act complained of",
+  "w": [
+   "three years of the act complained of",
+   "ninety days of the act complained of",
+   "one year of the act complained of"
+  ],
+  "ex": "Art.172: suits and prosecutions for acts done under colour of duty must be brought within six months of the act; Art.173 adds the requirement of notice before a suit."
+ },
+ {
+  "q": "Before suing a police officer for a wrong under Article 172, the plaintiff must give notice of:",
+  "a": "two months, as prescribed in s.80 CPC",
+  "w": [
+   "one month, under s.173 of the CrPC",
+   "fifteen days, under the Limitation Act",
+   "seven days, under the Police Rules 1934"
+  ],
+  "na": "two months, as under s.80 CPC",
+  "ex": "Art.173(1): a suit may be filed only after notice of the kind and length prescribed by s.80 CPC, that is, two months' written notice stating the cause of action."
+ },
+ {
+  "q": "Under s.2(h), “rent” includes:",
+  "a": "arrears of rent and a utility bill",
+  "w": [
+   "advance rent and the security deposit",
+   "pagri paid at the start of the tenancy",
+   "the landlord’s income tax on the rent"
+  ],
+  "ex": "s.2(h): rent includes arrears of rent and a utility bill that the tenant is bound to pay under the agreement; a security deposit or pagri is not rent."
+ },
+ {
+  "q": "The Government may exempt premises from the Act under s.3 by:",
+  "a": "notification in the official Gazette, for reasons recorded in writing",
+  "w": [
+   "an order of the Rent Registrar, with notice to both parties",
+   "a resolution of the Provincial Assembly, without reasons",
+   "an order of the Lahore High Court on an application"
+  ],
+  "na": "Gazette notification, for reasons recorded in writing",
+  "ex": "s.3: the Government may exempt any premises or class of premises by notification in the official Gazette, giving reasons in writing."
+ },
+ {
+  "q": "Entry of a tenancy with the Rent Registrar:",
+  "a": "does not absolve the parties of the duty to register under the registration law",
+  "w": [
+   "replaces registration under the Registration Act, 1908",
+   "exempts the tenancy agreement from stamp duty",
+   "is required only for commercial premises"
+  ],
+  "na": "leaves the duty to register under the registration law intact",
+  "ex": "s.5(4): entering the tenancy with the Rent Registrar does not free the parties from registration under the registration law where it applies."
+ },
+ {
+  "q": "If the mode of payment is not stated, rent is paid:",
+  "a": "by money order or deposit in the landlord’s bank account",
+  "w": [
+   "in cash against a signed receipt from the landlord",
+   "into the Rent Tribunal, which passes it to the landlord",
+   "to the Rent Registrar, who keeps a record of it"
+  ],
+  "na": "by money order or into the landlord’s bank account",
+  "ex": "s.7(3): where the agreement is silent on the mode of payment, rent is paid by money order or by deposit in the landlord’s bank account, so there is proof of payment."
+ },
+ {
+  "q": "Existing tenancies had to be brought in conformity with the Act within:",
+  "a": "two years of its commencement",
+  "w": [
+   "one year of its commencement",
+   "five years of its commencement",
+   "six months of its commencement"
+  ],
+  "ex": "s.8: tenancies existing when the Act came into force (2009) had to be put into a written agreement entered with the Rent Registrar within two years."
+ },
+ {
+  "q": "An agreement to sell made between landlord and tenant after the tenancy agreement:",
+  "a": "does not affect the relationship of landlord and tenant unless the tenancy is revoked by a written agreement entered before the Rent Registrar",
+  "w": [
+   "ends the tenancy as soon as part of the price is paid",
+   "makes the tenant an owner, so no rent is then payable",
+   "suspends the rent until the sale deed is registered"
+  ],
+  "na": "leaves the tenancy intact unless revoked in writing before the Rent Registrar",
+  "ex": "s.10: a later agreement, such as an agreement to sell, does not end the landlord-tenant relationship; that needs a written agreement revoking the tenancy entered before the Rent Registrar. The tenant must keep paying rent."
+ },
+ {
+  "q": "After a transfer of ownership, the tenant is not in default if he pays the new landlord within:",
+  "a": "thirty days from when the Registrar’s notice should normally have reached him",
+  "w": [
+   "seven days from the date of the sale deed",
+   "ninety days from the date of the mutation",
+   "six months from the date of the transfer"
+  ],
+  "na": "thirty days from when the Registrar’s notice should have reached him",
+  "ex": "s.30(2): the Rent Registrar notifies the tenant of the transfer at the new landlord’s expense; paying the new landlord within thirty days of when that notice would normally arrive is not a default."
+ },
+ {
+  "q": "If a landlord fails to keep the premises habitable, the Rent Tribunal may:",
+  "a": "allow the tenant to repair at his expense and defray the allowed cost from the rent",
+  "w": [
+   "order the landlord to pay a fine to the Government",
+   "reduce the rent for the rest of the tenancy period",
+   "end the tenancy and order a refund of the advance"
+  ],
+  "na": "let the tenant repair and recover the allowed cost from the rent",
+  "ex": "s.12(4)(c): if the landlord fails in his duty to keep the premises habitable, the Tribunal may allow the tenant to carry out the repairs and recover the allowed cost from the rent."
+ },
+ {
+  "q": "Before seeking an order or eviction for breach of a tenant’s obligation under s.13, the landlord may give:",
+  "a": "written notice specifying the act or omission and the remedy within a specified time",
+  "w": [
+   "oral notice to the tenant in the presence of witnesses",
+   "notice through the police station of the area",
+   "notice by publication in a local newspaper"
+  ],
+  "na": "written notice naming the breach and the remedy, with a time limit",
+  "ex": "s.13(2): the landlord may serve written notice that names the act or omission and the remedy to be taken within a stated time; this sets up the later application."
+ },
+ {
+  "q": "A ground for eviction under the Punjab Act with no counterpart in the 1959 Ordinance or the Sindh law is:",
+  "a": "expiry of the period of tenancy",
+  "w": [
+   "subletting without the landlord’s consent",
+   "default in payment of rent",
+   "use for a purpose other than agreed"
+  ],
+  "ex": "s.15(a): expiry of the tenancy period is a ground of its own under the 2009 Act. The 1959 Ordinance and the Sindh law protect the tenant beyond the term, so the landlord must prove another ground, such as default or personal need."
+ },
+ {
+  "q": "Default as a ground for eviction arises if the tenant fails to pay or tender rent within:",
+  "a": "thirty days after the period stipulated in s.7",
+  "w": [
+   "fifteen days after the period stipulated in s.7",
+   "sixty days after the period stipulated in s.7",
+   "the period stipulated in s.7 itself"
+  ],
+  "ex": "s.15(b): default arises only if rent is not paid or tendered within thirty days after the due date under s.7 (the agreed date, or the 10th of the following month)."
+ },
+ {
+  "q": "Under s.16(3), the Lahore High Court may empower to act as Rent Tribunal:",
+  "a": "a civil judge or a judicial magistrate",
+  "w": [
+   "an Assistant Commissioner or a Tehsildar",
+   "the Rent Registrar of the area",
+   "a retired Additional District Judge"
+  ],
+  "ex": "s.16(3): the Lahore High Court may empower civil judges and judicial magistrates to act as Rent Tribunals, so the Act is part of their ordinary work."
+ },
+ {
+  "q": "If the landlord refuses to accept rent, the tenant may:",
+  "a": "apply to the Rent Tribunal to deposit the rent",
+  "w": [
+   "deposit it with the Rent Registrar",
+   "keep it until the landlord asks again",
+   "pay it to the local union council"
+  ],
+  "ex": "s.20(1): where the landlord refuses rent, the tenant applies to the Rent Tribunal to deposit it there; a deposit so made is a valid payment."
+ },
+ {
+  "q": "Notice under s.21(1) is issued through:",
+  "a": "process server, registered post AD and courier service",
+  "w": [
+   "the police station, by beat constable",
+   "the Rent Registrar, by ordinary post",
+   "publication in two daily newspapers"
+  ],
+  "na": "process server, registered post AD and courier",
+  "ex": "s.21(1): notice in the Schedule form goes out at the same time through a process server, registered post acknowledgement due and courier, for appearance within ten days."
+ },
+ {
+  "q": "An application to set aside an ex parte order must be made within ten days of:",
+  "a": "the date of knowledge, together with an application for leave to contest",
+  "w": [
+   "the date of the order, together with a written statement",
+   "the date of the order, with no other application",
+   "the date of service, together with an appeal"
+  ],
+  "na": "the date of knowledge, with an application for leave to contest",
+  "ex": "s.21(4): ten days run from knowledge of the ex parte order, and the application must be joined with one for leave to contest; without it the application does not comply with s.21(4)."
+ },
+ {
+  "q": "An application dismissed for the applicant’s absence may be restored on an application made within:",
+  "a": "thirty days of the dismissal",
+  "w": [
+   "ten days of the dismissal",
+   "ninety days of the dismissal",
+   "one year of the dismissal"
+  ],
+  "ex": "s.21(8): restoration of an application dismissed for the applicant’s absence may be sought within thirty days of the dismissal order; contrast the ten days allowed to a respondent to set aside an ex parte order (s.21(4))."
+ },
+ {
+  "q": "Leave to contest shall not be granted unless the application discloses:",
+  "a": "sufficient grounds for production of oral evidence",
+  "w": [
+   "a prima facie case of title to the premises",
+   "proof that all arrears of rent have been paid",
+   "written consent of the landlord to the defence"
+  ],
+  "ex": "s.22(4): leave is granted only if the application discloses grounds that justify recording oral evidence; otherwise the Tribunal passes the final order at once (s.22(6))."
+ },
+ {
+  "q": "The Rent Tribunal must decide the application for leave to contest within:",
+  "a": "fifteen days of its filing",
+  "w": [
+   "thirty days of its filing",
+   "four months of its filing",
+   "ten days of its filing"
+  ],
+  "ex": "s.22(5): the application for leave, itself filed within ten days of first appearance (s.22(2)), is decided within fifteen days of filing."
+ },
+ {
+  "q": "The Rent Tribunal shall pass a final order not later than:",
+  "a": "four months from the filing of the application",
+  "w": [
+   "two months from the filing of the application",
+   "six months from the filing of the application",
+   "one year from the filing of the application"
+  ],
+  "ex": "s.27(1): final order within four months of filing; after that the Tribunal must hear the case from day to day (s.27(2))."
+ },
+ {
+  "q": "Save as expressly provided, which laws do not apply to proceedings before the Rent Tribunal?",
+  "a": "the Qanun-e-Shahadat Order and the Code of Civil Procedure",
+  "w": [
+   "the PPC and the CrPC",
+   "the Constitution and the PPC",
+   "the General Clauses Act and the PPC"
+  ],
+  "na": "the QSO and the CPC",
+  "ex": "s.34: save as the Act expressly provides, neither the Code of Civil Procedure nor the Qanun-e-Shahadat Order applies before the Rent Tribunal, which keeps the procedure summary."
+ }
+]
