@@ -559,7 +559,9 @@ if (am) {
       <table class="stack"><thead><tr><th>Date</th><th>Test</th><th class="num">Score</th><th class="num">%</th><th class="num">Time</th></tr></thead>
       <tbody>${rs.map(r => `<tr><td data-l="Date">${fmtDate(r.ts)}</td><td data-l="Test"><a href="${esc(r.url ? (/^\//.test(r.url) ? r.url : ROOT + r.url) : '#')}">${esc(r.title)}</a></td><td class="num" data-l="Score">${r.net != null ? r.net : r.correct}/${r.total}</td><td class="num" data-l="Percent">${r.pct}%</td><td class="num" data-l="Time">${fmtTime(r.secs)}</td></tr>`).join('')}</tbody></table>`
       : `<p>You haven't taken a test yet. Pick a topic and tap <b>Take a test</b>.</p><div class="btns"><a class="btn red" href="${ROOT}mcqs.html">Browse MCQs</a></div>`}
+      <div class="alertbox" data-alertbox="judicial"><h3>📩 Exam alerts</h3><p>Get an email when a judicial exam (Civil Judge, AD&amp;SJ, prosecutor) is announced.</p><div class="btns" data-alertui></div><p class="note" data-alertmsg></p></div>
       <div class="btns" style="margin-top:28px"><button class="btn ghost" type="button" id="logout">Log out</button></div>`;
+    drawAlerts(am);
     $('#logout').onclick = async () => { await Store.signOut(); location.href = ROOT + 'index.html'; };
   });
 }
@@ -573,7 +575,7 @@ async function fileReport(r) {
   await s.addDoc(s.collection(fb.db, 'reports'), {kind: r.kind === 'notes' ? 'notes' : 'mcq', q: cut(r.q, 1500), opts: cut(r.opts, 1500), ans: cut(r.ans, 500),
     page: cut(r.page, 300), ptitle: cut(r.ptitle, 200), topic: cut(r.topic, 200), problem: cut(r.problem, 1500), name: cut(r.name, 60), at: s.serverTimestamp(), status: 'open'});
 }
-window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly, fileReport};
+window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly, fileReport, drawAlerts: r => drawAlerts(r)};
 
 /* ---------- Search all MCQs ---------- */
 const sm = $('#searchmount');
@@ -761,7 +763,28 @@ if (sm) {
         <div class="btns">${kind === 'new' ? '<button class="btn red" data-do="publish">Approve and publish</button><button class="btn ghost" data-do="decline">Decline</button>'
           : kind === 'pub' ? `<button class="btn red" data-do="save">Save answer</button><a class="btn ghost" href="${ROOT}ask.html#qa-${esc(x.id)}" target="_blank">View on site</a><button class="btn ghost" data-do="unpublish">Remove from site</button>`
           : '<button class="btn ghost" data-do="restore">Move back to New</button>'}</div><p class="dmsg"></p></form>`;
-    let N = [], W = [], A = [], D = [], REP = [], REPERR = '';
+    let N = [], W = [], A = [], D = [], REP = [], REPERR = '', SUBS = null, SENDS = [], ALERR = '';
+    /* Exam alerts: how many students asked for the judicial alert, the form to send one, and earlier sends (a send that hit
+       the daily email limit can be continued the next day with "Send next batch"). */
+    const sendItem = x => `<div class="qa desk" data-send="${esc(x.id)}"><p class="qa-meta">${when(x.at)} · ${esc(x.by || '')} · sent to ${x.sent || 0}${x.left ? ` · <b>${x.left} still to send</b>` : ''}</p><p><b>${esc(x.subject)}</b></p>
+        ${x.left ? '<div class="btns"><button class="btn red" type="button" data-sendmore>Send next batch</button></div>' : ''}<p class="dmsg"></p></div>`;
+    const alertForm = () => `<form class="qa desk" id="alertform"><p>Students who asked for an email when a judicial exam is announced: <b>${SUBS == null ? '…' : SUBS}</b></p>
+        <label>Subject<input name="subject" maxlength="120" required value="Judicial exam announced: "></label>
+        <label>Message (post, province, last date, where to apply)<textarea name="body" rows="5" required placeholder="For example: The Lahore High Court has advertised posts of Civil Judge-cum-Magistrate. Last date: … Apply at lhc.gov.pk/jobs."></textarea></label>
+        <label>Link on Justujuu (optional)<input name="link" maxlength="200" placeholder="justujuu.org/judicial/civil-judge-punjab"></label>
+        <input type="hidden" name="topic" value="judicial">
+        <div class="btns"><button class="btn red" type="submit">Send to all of them</button></div><p class="dmsg"></p>
+        <p class="note">One email per student. The free email plan sends about 300 emails a day (answer emails included), so a long list goes out in batches: press “Send next batch” below the next day.</p></form>`;
+    async function sendAlert(id, msg) {
+      try {
+        const tok = await fb.au.currentUser.getIdToken();
+        const r = await fetch('/api/exam-alert', {method: 'POST', headers: {'content-type': 'application/json', authorization: 'Bearer ' + tok}, body: JSON.stringify({id})});
+        const j = await r.json().catch(() => ({}));
+        if (j.reason === 'off') msg.textContent = 'Emails are not switched on yet in Netlify (BREVO_API_KEY and MAIL_FROM).';
+        else if (r.ok) msg.textContent = `Sent to ${j.sent || 0}.` + (j.left ? ` ${j.left} still to send: press “Send next batch” tomorrow.` : ' All done.');
+        else msg.textContent = 'Could not send: ' + (j.error || r.status);
+      } catch (e) { msg.textContent = 'Could not send just now: ' + (e.message || e); }
+    }
     const repItem = x => `<div class="qa desk rep" data-rep="${esc(x.id)}"><p class="qa-meta">${x.kind === 'notes' ? 'Study notes' : 'MCQ'} · ${esc(x.name || 'A student')} · ${when(x.at)}${x.page ? ` · <a href="${esc(x.page)}" target="_blank">${esc(x.ptitle || x.page)}</a>` : ''}${x.topic ? ` · ${esc(x.topic)}` : ''}</p>
         ${x.q ? `<p><b>${esc(x.q)}</b></p>` : ''}${x.opts ? `<p class="note">${esc(x.opts)}</p>` : ''}${x.ans ? `<p class="note">Answer given on the site: ${esc(x.ans)}</p>` : ''}
         <p class="qa-ctx" dir="auto">⚑ ${esc(x.problem)}</p>
@@ -776,15 +799,23 @@ if (sm) {
         W = pub.filter(x => !x.a).sort((a, b) => ms(a.pubAt) - ms(b.pubAt)); A = pub.filter(x => x.a);
         try { REP = (await s.getDocs(s.query(s.collection(fb.db, 'reports'), s.where('status', '==', 'open')))).docs.map(d => ({id: d.id, ...d.data()})).sort((a, b) => ms(a.at) - ms(b.at)); REPERR = ''; }
         catch (e) { REP = []; REPERR = e.code || e.message; }
+        try {
+          const aq = s.query(s.collection(fb.db, 'alerts'), s.where('topics', 'array-contains', 'judicial'));
+          SUBS = s.getCountFromServer ? (await s.getCountFromServer(aq)).data().count : (await s.getDocs(aq)).size;
+          SENDS = (await s.getDocs(s.query(s.collection(fb.db, 'alertsends'), s.orderBy('at', 'desc'), s.limit(10)))).docs.map(d => ({id: d.id, ...d.data()}));
+          ALERR = '';
+        } catch (e) { SUBS = null; SENDS = []; ALERR = e.code || e.message; }
       } catch (e) { dm.innerHTML = `<p class="notice">Could not load: ${esc(e.code || e.message)}. Check that the new database rules are published in Firebase.</p>`; return; }
       dm.innerHTML = `<p>Signed in as <b>${esc(staffName)}</b>. Answers show “${esc(staffName)}” under them.</p>
-        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a><a href="#d-rep">⚑ Reported errors (${REP.length})</a></nav>
+        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a><a href="#d-rep">⚑ Reported errors (${REP.length})</a><a href="#d-alerts">📣 Exam alerts</a></nav>
         <h2 id="d-new">New questions</h2>${N.map(x => edit(x, 'new')).join('') || '<p class="note">No new questions.</p>'}
         <h2 id="d-wait">Published, waiting for an answer</h2>${W.map(x => edit(x, 'pub')).join('') || '<p class="note">None.</p>'}
         <h2 id="d-ans">Answered</h2>${A.map(x => edit(x, 'pub')).join('') || '<p class="note">None yet.</p>'}
         <h2 id="d-dec">Declined (last 30)</h2>${D.map(x => edit(x, 'dec')).join('') || '<p class="note">None.</p>'}
         <h2 id="d-rep">⚑ Reported errors, oldest first</h2><p class="note">Mistakes students reported on MCQs and study notes. Check each against a source, correct the question or note in the site's data (the developer rebuilds the site), then mark it resolved. Copies also arrive in Netlify → Forms → report.</p>
-        ${REPERR ? `<p class="notice">Could not load the reports (${esc(REPERR)}). Publish the new database rules in Firebase (they include a "reports" section).</p>` : REP.map(repItem).join('') || '<p class="note">No open reports.</p>'}`;
+        ${REPERR ? `<p class="notice">Could not load the reports (${esc(REPERR)}). Publish the new database rules in Firebase (they include a "reports" section).</p>` : REP.map(repItem).join('') || '<p class="note">No open reports.</p>'}
+        <h2 id="d-alerts">📣 Exam alerts</h2><p class="note">When a judicial exam is announced, write a short message here and send it to every student who asked for an email.</p>
+        ${ALERR ? `<p class="notice">Could not load the alert list (${esc(ALERR)}). Publish the new database rules in Firebase (they include "alerts" and "alertsends").</p>` : alertForm() + (SENDS.length ? '<h3>Sent before</h3>' + SENDS.map(sendItem).join('') : '')}`;
     }
     /* Tell the student by email that the answer is ready (Netlify function /api/answer-email; it sends only if the
        student asked for it, once per question, and only when the owner has switched email on in Netlify). */
@@ -798,6 +829,24 @@ if (sm) {
           off: ' (Answer emails are not switched on yet in Netlify.)'}[j.reason] || (r.ok ? '' : ' (The email could not be sent just now.)');
       } catch (e) { return ' (The email could not be sent just now.)'; }
     }
+    dm.addEventListener('submit', async ev => {
+      const f = ev.target.closest('#alertform'); if (!f) return;
+      ev.preventDefault();
+      const msg = $('.dmsg', f), btn = $('button[type=submit]', f), subject = f.subject.value.trim(), body = f.body.value.trim(), link = f.link.value.trim();
+      if (subject.length < 5 || body.length < 10) { msg.textContent = 'Please write a subject and a message.'; return; }
+      if (!confirm(`Send this email to ${SUBS == null ? 'all subscribed' : SUBS} students?`)) return;
+      btn.disabled = true; msg.textContent = 'Sending…';
+      try {
+        const ref = await s.addDoc(s.collection(fb.db, 'alertsends'), {topic: f.topic.value, subject: subject.slice(0, 120), body: body.slice(0, 3000), link: link.slice(0, 200), by: staffName, at: s.serverTimestamp(), done: [], sent: 0, left: 0});
+        await sendAlert(ref.id, msg);
+        setTimeout(load, 4000);
+      } catch (e) { btn.disabled = false; msg.textContent = 'Could not save: ' + (e.code || e.message); }
+    });
+    dm.addEventListener('click', async ev => {
+      const b = ev.target.closest('button[data-sendmore]'); if (!b) return;
+      const box = b.closest('[data-send]'); b.disabled = true; const msg = $('.dmsg', box); msg.textContent = 'Sending…';
+      await sendAlert(box.dataset.send, msg); setTimeout(load, 4000);
+    });
     dm.addEventListener('click', async ev => {
       const rb = ev.target.closest('button[data-repdo]'); if (!rb) return;
       const box = rb.closest('[data-rep]'), msg = $('.dmsg', box); rb.disabled = true; msg.textContent = 'Saving…';
@@ -835,6 +884,56 @@ if (sm) {
     load();
   })();
 }
+
+/* ---------- Exam alerts (owner, 24 Dec 2026): a registered student asks for an email when an exam is announced.
+   Firestore alerts/{uid} = {email (their sign-in address, checked by the rules), name, topics: ['judicial', ...], at}.
+   Boxes: [data-alertbox="judicial"] on judicial.html, every judicial/<slug>.html and My results. "Register free" remembers
+   the wish (jj_alert_want) so the alert is turned on as soon as the student comes back signed in.
+   The team sends the email from answer-desk.html (#d-alerts) through /api/exam-alert (Brevo). ---------- */
+const ALERT_TOPICS = {judicial: 'judicial exams (Civil Judge, AD&SJ and prosecutors)'};
+async function drawAlerts(root) {
+  const boxes = $$('[data-alertbox]', root || document); if (!boxes.length) return;
+  await new Promise(res => Store.onAuth(() => res()));
+  for (let i = 0; i < 25 && !fb && !fbFailed && mode === 'firebase'; i++) await new Promise(ok => setTimeout(ok, 200));
+  const u = Store.user, s = fb && fb.fs;
+  const draw = (box, html, msg) => { const ui = $('[data-alertui]', box); if (ui) ui.innerHTML = html; const m = $('[data-alertmsg]', box); if (m) m.innerHTML = msg || ''; };
+  if (!s) { boxes.forEach(b => draw(b, `<a class="btn red" href="${ROOT}login.html">Register free</a>`, previewNote() ? 'Alerts need a connection to Justujuu accounts. Please reload the page.' : '')); return; }
+  if (!u) {
+    boxes.forEach(b => {
+      draw(b, `<button class="btn red" type="button" data-alertgo>Register free and get alerts</button><button class="btn ghost" type="button" data-alertgo>Log in</button>`, 'After you register or log in, you come back here and the alert is turned on for you.');
+      $$('[data-alertgo]', b).forEach(x => x.onclick = () => { LS.set('jj_alert_want', b.dataset.alertbox); goLogin(); });
+    });
+    return;
+  }
+  const ref = s.doc(fb.db, 'alerts', u.uid);
+  let cur = null;
+  try { const d = await s.getDoc(ref); cur = d.exists() ? d.data() : null; } catch (e) { cur = null; }
+  const set = async (topic, on) => {
+    const topics = new Set((cur && cur.topics) || []); on ? topics.add(topic) : topics.delete(topic);
+    if (!topics.size) { await s.deleteDoc(ref); cur = null; }
+    else { cur = {email: u.email || '', name: (u.name || '').slice(0, 60), topics: [...topics], at: s.serverTimestamp()}; await s.setDoc(ref, cur); }
+  };
+  const want = LS.get('jj_alert_want', '');
+  if (want && ALERT_TOPICS[want] && u.email && !((cur && cur.topics) || []).includes(want)) {
+    try { await set(want, true); try { gtag('event', 'exam_alert_on', {topic: want}); } catch (e) {} } catch (e) { console.warn('alert', e); }
+  }
+  if (want) LS.set('jj_alert_want', '');
+  const paint = () => boxes.forEach(b => {
+    const t = b.dataset.alertbox, on = ((cur && cur.topics) || []).includes(t);
+    if (!u.email) { draw(b, '', 'Your account has no email address, so alerts cannot be sent to it.'); return; }
+    draw(b, on ? `<span class="on">✓ Alerts are on</span><button class="btn ghost" type="button" data-alertset="0">Stop alerts</button>`
+               : `<button class="btn red" type="button" data-alertset="1">Email me when a judicial exam is announced</button>`,
+      on ? `We will email <b>${esc(u.email)}</b> when ${esc(ALERT_TOPICS[t] || 'an exam')} are announced.` : `Signed in as ${esc(u.email)}.`);
+    const btn = $('[data-alertset]', b);
+    if (btn) btn.onclick = async () => {
+      btn.disabled = true;
+      try { await set(t, btn.dataset.alertset === '1'); if (btn.dataset.alertset === '1') { try { gtag('event', 'exam_alert_on', {topic: t}); } catch (e) {} } paint(); }
+      catch (e) { btn.disabled = false; const m = $('[data-alertmsg]', b); if (m) m.textContent = /permission/i.test(e.code || e.message || '') ? 'Alerts are being set up. Please try again later.' : 'Could not save just now. Please check your connection and try again.'; }
+    };
+  });
+  paint();
+}
+drawAlerts();
 }
 
 // days-left countdowns (PMS GK etc.)

@@ -40,7 +40,7 @@ W = {
 807: {'w': ["Women who observe purdah", "Persons above the age of sixty years", "Government servants on duty"], 'na': 'The infirm, prisoners and the exempt'},
 808: {'w': ["Makes the registration void from the start", "Makes the transaction voidable by either party", "Is an offence punishable under s.82"], 'na': "Does not by itself invalidate registration"},
 809: {'w': ["Of the title of the vendor", "Of the adequacy of the price", "Of the payment of income tax"], 'na': "Of any agent's or assign's right to appear"},
-810: {'w': ["The date on which it is registered", "The date on which mutation is sanctioned", "The date on which it is presented"], 'na': "When it would operate without registration"},
+# dropped 24 Dec 2026 (repeat of another question on s.47): 810: {'w': ["The date on which it is registered", "The date on which mutation is sanctioned", "The date on which it is presented"], 'na': "When it would operate without registration"},
 811: {'w': ["Was made by a Muslim under his personal law", "Was made in the presence of two witnesses", "Was made earlier in time than the document"], 'na': "Came with possession and is a valid transfer"},
 812: {'w': ["Is void against any registered mortgage of the property", "Must be registered within four months to have effect", "Is not recognised at all under the law in Pakistan"], 'na': "Prevails over a later registered mortgage deed"},
 813: {'w': ["Is void for all purposes and cannot be looked at", "Operates once three years have passed from execution", "Operates against third parties only, not the parties"], 'na': "Creates or affects no right in immovable property"},

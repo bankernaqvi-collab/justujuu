@@ -7750,16 +7750,6 @@
 "ex": "Section 34(3) of the Registration Act 1908 requires the registering officer to enquire whether the document was executed by the persons by whom it purports to have been executed, to satisfy himself of their identity, and, where a person appears as representative, assign or agent, of his right so to appear."
 },
 {
-"q": "A registered document operates from:",
-"a": "The time it would have operated if no registration were required (normally its execution)",
-"w": [
-"The date on which it is registered",
-"The date on which mutation is sanctioned",
-"The date on which it is presented"
-],
-"na": "When it would operate without registration"
-},
-{
 "q": "A registered document prevails over an oral agreement relating to the same property unless the oral agreement:",
 "a": "Was accompanied or followed by delivery of possession and constitutes a valid transfer under any law",
 "w": [

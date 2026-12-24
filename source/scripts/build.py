@@ -5502,6 +5502,13 @@ if JUD:
             if sl == slug: out.setdefault(y or 'Undated', []).append(w)
         return collections.OrderedDict(sorted(out.items(), reverse=True))
     _jcard = lambda x, up='': f'<a class="card" href="{up}judicial/{x["slug"]}.html"><span class="badge ok">{e(x["prov"])}</span><h3>{e(x["title"])}</h3><p>{e(x["body"])}</p></a>'
+    _kv = lambda rows: '<table class="kv"><tbody>' + ''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td></tr>' for a, b in rows) + '</tbody></table>'
+    # Exam alerts (owner, 24 Dec 2026): registered students ask for an email when a judicial exam is announced (app.js "Exam alerts",
+    # Firestore alerts/{uid}; the team sends from answer-desk.html through netlify/functions/exam-alert.mjs).
+    def _jalert(up):
+        return (f'<div class="alertbox" id="alerts" data-alertbox="judicial"><h3>📩 Register and get an email when the exam is announced</h3>'
+                '<p>Register on Justujuu (free) and turn on <b>judicial exam alerts</b>. Once a Civil Judge, AD&amp;SJ or prosecutor exam is announced, you will receive an email with the post, the last date and a link to prepare. Your progress in tests is saved in your account too.</p>'
+                f'<div class="btns" data-alertui><a class="btn red" href="{up}login.html">Register free</a><a class="btn ghost" href="{up}login.html">Log in</a></div><p class="note" data-alertmsg></p></div>')
     for x in JUD_EXAMS:
         up = '../'
         rows = [[e(p_), f'<b>{e(sb)}</b>', (f'{mk:,}' if isinstance(mk, int) else e(str(mk))), e(c_)] for p_, sb, mk, c_ in x['syl']]
@@ -5517,9 +5524,10 @@ if JUD:
         if x.get('source'):
             sn, su = x['source']
             src = f'<p class="note">Source: ' + (f'<a href="{su}" target="_blank" rel="noopener">{e(sn)}</a>' if su else e(sn)) + '. Written in our own words; always check the current advertisement.</p>'
+        esrc = ('<p class="note">Eligibility checked on 24 December 2026 against: ' + '; '.join((f'<a href="{u}" target="_blank" rel="noopener">{e(n)}</a>' if u else e(n)) for n, u in x['esrc']) + '. Conditions change from one advertisement to the next: always read the current advertisement before you apply.</p>') if x.get('esrc') else '<p class="note">Always read the current advertisement before you apply.</p>'
         mock = ''
         if x.get('mock') and x['mock'] in _JX_BY: mock = f'<a class="btn red" href="{up}exams/{x["mock"]}.html">{"Objective practice test" if _JX_BY[x["mock"]].get("practice") else "Mock test"}</a>'
-        btns = mock + (f'<a class="btn ghost" href="{x["site"]}" target="_blank" rel="noopener">Official website ↗</a>' if x.get('site') else '') + '<a class="btn ghost" href="#laws">Laws to study</a>'
+        btns = mock + (f'<a class="btn ghost" href="{x["site"]}" target="_blank" rel="noopener">Official website ↗</a>' if x.get('site') else '') + '<a class="btn ghost" href="#eligibility">Eligibility</a><a class="btn ghost" href="#laws">Laws to study</a>'
         laws = ''.join(_jlaw_row(n, up) for n in x['laws'])
         miss = f'<p class="note">{e(x["missing"])}</p>' if x.get('missing') else ''
         past = ''
@@ -5547,7 +5555,10 @@ if JUD:
         others = ''.join(_jcard(y, up) for y in JUD_EXAMS if y['group'] == x['group'] and y['slug'] != x['slug'])
         body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../law.html">Law and Judiciary</a> › <a href="../judicial.html">Judicial exams</a></p>
 <h1>{e(x["title"])}</h1><p>{e(x["intro"])}</p><p class="note">Conducted by: {e(x["body"])}</p><div class="btns">{btns}</div></div></section>
-<section class="band"><div class="wrap">{links}{syl}{rules}{src}</div></section>
+<section class="band" id="overview"><div class="wrap"><h2>Exam overview</h2>{_kv(x.get('glance', []))}
+<h2 id="eligibility">Who can apply (eligibility)</h2>{_kv(x.get('elig', []))}{esrc}
+{_jalert(up)}</div></section>
+<section class="band soft"><div class="wrap">{links}{syl}{rules}{src}</div></section>
 <section class="band" id="laws"><div class="wrap"><h2>Laws to study</h2><p class="note">Every law below has full notes chapter by chapter, past questions and MCQs. Most laws are common to several exams, so the same notes serve all of them.</p>{laws}{miss}</div></section>
 {past}
 <section class="band"><div class="wrap"><h2>Other exams of this kind</h2><div class="grid">{others}</div></div></section>{yt_band()}"""
@@ -5567,7 +5578,8 @@ if JUD:
     _jmocks = [x for x in EXAMS if x['slug'].startswith('judicial-')]
     hub = _corner_head('<a href="law.html">Law and Judiciary</a> › Judicial exams', 'Judicial and legal exams of Pakistan',
         'Civil Judge and Judicial Magistrate, Additional District & Sessions Judge, public prosecutor and law officer exams in every province: the syllabus of each in plain words, full notes on every law, past questions and MCQs. The syllabi overlap a great deal, so one set of notes serves all of them.',
-        '<a class="btn red" href="#civil">Civil Judge</a><a class="btn ghost" href="#adsj">AD&amp;SJ</a><a class="btn ghost" href="#pros">Prosecutors</a><a class="btn ghost" href="#notes">Notes</a><a class="btn ghost" href="#laws">Every law</a>') + f"""
+        '<a class="btn red" href="#civil">Civil Judge</a><a class="btn ghost" href="#adsj">AD&amp;SJ</a><a class="btn ghost" href="#pros">Prosecutors</a><a class="btn ghost" href="#notes">Notes</a><a class="btn ghost" href="#laws">Every law</a><a class="btn ghost" href="#alerts">📩 Exam alerts</a>') + f"""
+<section class="band"><div class="wrap"><p>Open your exam below: each page starts with an <b>exam overview</b> and <b>who can apply</b>, then the syllabus, the laws to study, past papers and tests.</p>{_jalert('')}</div></section>
 {_grp}
 <section class="band" id="mocks"><div class="wrap"><h2>Mock and practice tests</h2><div class="grid">{''.join(exam_card(x) for x in _jmocks)}</div></div></section>
 <section class="band soft" id="notes"><div class="wrap"><h2>Notes for every judicial exam</h2><p class="note">Topic notes in six volumes, each topic from the basic idea to the law, the case law and exam preparation; then full mock papers with model answers.</p>{_notes}</div></section>
@@ -5883,6 +5895,24 @@ service cloud.firestore {
         && request.resource.data.topic is string && request.resource.data.topic.size() <= 200
         && request.resource.data.name is string && request.resource.data.name.size() <= 60;
       allow read, update, delete: if isStaff();
+    }
+    // ---------- Exam alerts (owner, 24 Dec 2026) ----------
+    // alerts/{uid}: a registered student asks for an email when an exam is announced. Only their own sign-in address can be
+    // stored; the student and the team can read it; the student can change or delete it.
+    match /alerts/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isStaff());
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['email', 'name', 'topics', 'at'])
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.name is string && request.resource.data.name.size() <= 60
+        && request.resource.data.topics is list && request.resource.data.topics.size() >= 1 && request.resource.data.topics.size() <= 5
+        && request.resource.data.topics.hasOnly(['judicial', 'pms', 'css', 'jobs', 'hec'])
+        && request.resource.data.at == request.time;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+    // alertsends/{id}: each alert the team sends (subject, message, who has been emailed so far). Team only.
+    match /alertsends/{id} {
+      allow read, write: if isStaff();
     }
   }
 }

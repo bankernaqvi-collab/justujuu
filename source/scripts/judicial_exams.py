@@ -218,3 +218,136 @@ EXAMS = [
 ]
 
 GROUPS = [('civil', 'Civil Judge / Judicial Magistrate'), ('adsj', 'Additional District & Sessions Judge'), ('pros', 'Public prosecutors'), ('officer', 'Law officers and other legal posts')]
+
+# ------------------------------------------------------------------ overview and eligibility (owner, 24 Dec 2026: "for every exam write its
+# eligibility criteria and first give an exam overview"). Checked by web search on 24 Dec 2026 against the latest advertisement that could be
+# found for each post (named in 'esrc'); where only a news report or a job-listing copy of the advertisement was found, the page says
+# "as reported". Eligibility changes from one advertisement to the next, so every page tells students to check the current one.
+# glance: (label, text) rows for "Exam at a glance"; elig: (label, text) rows for "Who can apply"; esrc: list of (name, url or None).
+INFO = {
+ 'civil-judge-punjab': {
+  'glance': [('Post and scale', 'Civil Judge-cum-Magistrate (BS-17), Punjab District Judiciary'), ('Recruited by', 'Lahore High Court (Examination Wing); apply online at lhc.gov.pk/jobs'),
+             ('Stages', 'Seven written papers (1,000 marks with the interview), a psychological and aptitude test, then a 300-mark interview'),
+             ('Latest round', 'Advertisement 01/2026/CJM of 15 March 2026: applications closed on 4 April 2026 and the written papers were held from 14 to 22 May 2026 (as reported). The next advertisement is awaited.')],
+  'elig': [('Qualification', 'A law degree that entitles you to practise as an advocate.'), ('Practice', 'At least two years of active practice as an advocate after enrolment.'),
+           ('Age', '22 to 35 years on the closing date. The 2022 advertisement also allowed six months of relaxation in the upper limit; check each new advertisement.'),
+           ('Domicile', 'Punjab. Some seats are reserved for minorities and for persons with disabilities.'), ('Fee', 'Rs 5,000 in the 2026 round (as reported).')],
+  'esrc': [('Lahore High Court advertisements of 2022 and 2026 (2026 as reported) and the Punjab Judicial Service Rules 1994', 'https://www.lhc.gov.pk/jobs')]},
+ 'civil-judge-kp': {
+  'glance': [('Post and scale', 'Civil Judge-cum-Judicial Magistrate / Alaqa Qazi (BPS-18), Peshawar High Court'), ('Recruited by', 'Khyber Pakhtunkhwa Public Service Commission (KPPSC), online at kppsc.gov.pk'),
+             ('Stages', 'Eight written papers of three hours each, a psychological assessment, then the viva voce'),
+             ('Latest round', 'KPPSC Advertisement 03/2026 (last date 20 February 2026). The written result of October 2026 was very hard: only 3 of 1,024 candidates passed, for 105 posts (as reported). Earlier rounds: Advertisements 03/2023 and 05/2024.')],
+  'elig': [('Qualification', 'A law degree that entitles you to practise law, or Barrister (England or Ireland), or Member of the Faculty of Advocates of Scotland.'),
+           ('Practice', 'At least two years of practice in the High Court or the courts below it, after enrolment as an advocate, with a certificate countersigned by the Sessions Judge. This condition was added to the KP Judicial Service Rules in 2015 and upheld by the Peshawar High Court.'),
+           ('Age', '23 to 32 years on the closing date (Advertisement 05/2024). Up to two years of Bar practice is not counted towards the upper limit; other relaxations follow the KP age relaxation rules, and only one relaxation applies.'),
+           ('Domicile', 'Khyber Pakhtunkhwa, including the merged districts. Separate seats for women, minorities and persons with disabilities.')],
+  'esrc': [('KPPSC advertisements 07/2015, 05/2024 and 03/2026; Peshawar High Court rulings on the two-year rule (2016, 2024)', 'https://www.kppsc.gov.pk')]},
+ 'civil-judge-sindh': {
+  'glance': [('Post and scale', 'Civil Judge & Judicial Magistrate (BPS-18), Sindh'), ('Recruited by', 'High Court of Sindh; the preliminary test is run through SIBA'),
+             ('Stages', 'Preliminary MCQ test (50% to pass), a second written test (50% to pass), then the interview'),
+             ('Latest round', 'Advertisement of 20 March 2025 for 58 posts (applications to 21 April 2025); the first MCQ test was held on 19 October 2025.')],
+  'elig': [('Qualification', 'A law degree that entitles you to practise law, with at least two years of active practice; or Barrister (England or Ireland) or Member of the Faculty of Advocates of Scotland. The Sindh High Court upheld the two-year rule in April 2025.'),
+           ('Also eligible', 'Staff of the Supreme Court, the High Court of Sindh or the courts below it; certain Law Department posts (Legal Assistant, Section Officer), Assistant Attorneys and Solicitors, full-time prosecutors, and civil servants with at least three years of service.'),
+           ('Age', '21 to 32 years on the last date for applications. The upper limit is 35 for civil servants with three years of service; up to three years of Bar practice is not counted towards the upper limit.'),
+           ('Domicile', 'Sindh, with permanent residence in Sindh. Men and women both apply.')],
+  'esrc': [('High Court of Sindh, advertisement of 20 March 2025', 'https://sindhhighcourt.gov.pk/jobs/judges_posts/CJJM-Advertisment-1.pdf')]},
+ 'civil-judge-balochistan': {
+  'glance': [('Post and scale', 'Civil Judge-cum-Judicial Magistrate (BPS-18), Balochistan'), ('Recruited by', 'High Court of Balochistan (Examination Cell, Quetta)'),
+             ('Stages', 'Six written papers of three hours each, then the interview'),
+             ('Latest round', 'Applications were invited in February 2024 (closing date extended in March 2024). In October 2026 the High Court posted the papers and syllabus for Civil Judge on its website.')],
+  'elig': [('Qualification', 'A law degree.'), ('Practice', 'At least two years as an advocate, with a certificate from the Bar Council; or a Law Officer in a regular post of BPS-17 or above with two years of experience.'),
+           ('Age', '23 to 35 years (2021 round).'), ('Domicile', 'A local or domicile certificate of Balochistan.')],
+  'esrc': [('High Court of Balochistan, list of eligible candidates for Civil Judge (2021) and notices of 2024 and 2026', 'https://bhc.gov.pk')]},
+ 'civil-judge-islamabad': {
+  'glance': [('Post', 'Civil Judge (and Family Court woman Civil Judge), Islamabad district judiciary'), ('Recruited by', 'Islamabad High Court, online at mis.ihc.gov.pk'),
+             ('Stages', 'Written papers under the Islamabad Judicial Service Rules 2011, then the viva voce'),
+             ('Latest round', 'Advertisement of July 2026 (last date 31 July 2026), as reported.')],
+  'elig': [('Qualification', 'A law degree.'), ('Practice', 'At least two years of legal practice.'), ('Age', 'Up to 35 years.'),
+           ('Domicile', 'Half the seats for Islamabad domicile, half open to candidates from all of Pakistan (2026 round, as reported).')],
+  'esrc': [('Islamabad High Court advertisement of July 2026, as reported', None)]},
+ 'civil-judge-ajk': {
+  'glance': [('Post and scale', 'Civil Judge / Magistrate First Class (BPS-17), Azad Jammu & Kashmir'), ('Recruited by', 'Regular posts: AJ&K Public Service Commission, on the High Court’s requisition. Ad hoc posts: AJ&K High Court'),
+             ('Stages', 'Written papers (syllabus by the AJ&K High Court), then the interview'),
+             ('Latest round', 'The PSC advertised in May 2025; the High Court invited applications for three ad hoc posts in October 2026 (last date 2 November 2026).')],
+  'elig': [('Qualification', 'A law graduate from a recognised university.'), ('Practice', 'Five years of legal practice for the ad hoc posts of October 2026 (as reported). Check the PSC advertisement for regular posts.'),
+           ('Age', 'Set in each notice; relaxation under the AJ&K Civil Servants (Relaxation of Age Limit) Act 1997.'), ('Domicile', 'State Subject of Azad Jammu & Kashmir.')],
+  'esrc': [('AJ&K High Court notice of October 2026, as reported; Dawn report of 27 December 2025 on the PSC round of May 2025', None)]},
+ 'civil-judge-gb': {
+  'glance': [('Post and scale', 'Civil Judge-cum-Judicial Magistrate (BS-18), Gilgit-Baltistan'), ('Recruited by', 'Federal Public Service Commission (FPSC), for the Gilgit-Baltistan judiciary'),
+             ('Stages', 'Written papers, then the viva voce'), ('Latest round', 'Competitive Examination 2021: three posts (two merit, one minority); written test on 5 and 6 December 2021.')],
+  'elig': [('Qualification', 'A law degree from a recognised institution.'), ('Practice', 'At least two years of active practice.'),
+           ('Age', '22 to 35 years, with no relaxation in the upper limit (2021 round, as reported).'), ('Domicile', 'Gilgit-Baltistan.')],
+  'esrc': [('FPSC Competitive Examination 2021 (Gilgit-Baltistan), as reported', 'https://www.fpsc.gov.pk')]},
+ 'adsj-punjab': {
+  'glance': [('Post and scale', 'Additional District & Sessions Judge (BS-20), by direct recruitment from the Bar'), ('Recruited by', 'Lahore High Court (Examination Wing)'),
+             ('Stages', 'Seven written papers, a psychological and aptitude test, then a 300-mark interview'),
+             ('How the post is filled', 'AD&SJ posts are filled partly by promotion of Senior Civil Judges and partly by direct recruitment from the Bar through this examination.')],
+  'elig': [('Qualification', 'A law degree, or Barrister / Member of the Faculty of Advocates of Scotland.'),
+           ('Practice', 'A practising advocate of the Lahore High Court and the courts below it with at least ten years of practice, counted from the date you became a registered member of a Bar Association.'),
+           ('Age', '35 to 45 years (advertisement of 2018; the same limits were reported for later rounds).'), ('Domicile', 'Punjab.'),
+           ('Not eligible', 'Serving civil judges do not use this route: they reach AD&SJ by promotion.')],
+  'esrc': [('Lahore High Court Advertisement 01/2018 and later rounds as reported', 'https://www.lhc.gov.pk/jobs')]},
+ 'adsj-kp': {
+  'glance': [('Post and scale', 'Additional District & Sessions Judge (BPS-20), direct recruitment'), ('Recruited by', 'Peshawar High Court'),
+             ('Stages', 'Screening test, three written papers, then the interview'),
+             ('How the post is filled', 'Under the KP Judicial Service Rules 2001, not more than one third of AD&SJ posts go to direct recruitment from the Bar, public prosecutors and government pleaders; the rest by promotion.')],
+  'elig': [('Qualification', 'A law degree.'), ('Practice', 'At least eight years as an advocate (2015 round, as reported).'), ('Age', 'At least 35 years (2015 round, as reported).'),
+           ('Domicile', 'Khyber Pakhtunkhwa.'), ('Note', 'In 2016 the Peshawar High Court struck down an extra condition of five decided cases a year for five years.')],
+  'esrc': [('Petitions on the 2015 AD&SJ round reported in Dawn and The Express Tribune; The News, 2016', None)]},
+ 'adsj-sindh': {
+  'glance': [('Post and scale', 'Additional District & Sessions Judge (BPS-20), initial recruitment'), ('Recruited by', 'High Court of Sindh; preliminary test through SIBA'),
+             ('Stages', 'Preliminary MCQ test (60% to go on), a second written test of two papers (laws; judgment writing, essay and situation analysis; 60% overall), then the interview'),
+             ('Latest round', 'Advertisement of 12 September 2025.')],
+  'elig': [('Qualification', 'A law degree, or Barrister (England or Ireland) or Member of the Faculty of Advocates of Scotland.'),
+           ('Practice', 'A practising advocate of the High Court and the courts below it with at least six years of practice, or six years in a judicial office with a clean record.'),
+           ('Age', 'The 2025 advertisement gave no age limit; the 2022 advertisement asked for 30 to 40 years.'), ('Domicile', 'Sindh, with permanent residence in Sindh.')],
+  'esrc': [('High Court of Sindh, advertisements of 2022 and 12 September 2025', 'https://www.sindhhighcourt.gov.pk/jobs/2025/ADJ/Advertisement%20for%20the%20post%20of%20ADJ-2025.pdf')]},
+ 'adsj-balochistan': {
+  'glance': [('Post and scale', 'Additional District & Sessions Judge (BPS-20)'), ('Recruited by', 'High Court of Balochistan; apply online at jobs.bhc.gov.pk'),
+             ('Stages', 'Written papers, then the interview'),
+             ('Latest round', '15 posts in 2026 (10 for advocates, 5 for judicial officers and law officers); last date 15 October 2026. The papers and syllabus were posted in October 2026.')],
+  'elig': [('Qualification', 'A law degree from a university recognised by the HEC.'),
+           ('Experience', 'At least seven years of practice as an advocate; or at least ten years in a judicial office or as a Law Officer in BPS-18 or above.'),
+           ('Age', '30 to 45 years.'), ('Domicile', 'A local or domicile certificate of Balochistan. Men and women both apply.')],
+  'esrc': [('High Court of Balochistan advertisement of 2026, as reported', 'https://bhc.gov.pk')]},
+ 'adsj-islamabad': {
+  'glance': [('Post and scale', 'Additional District & Sessions Judge (BPS-20), Islamabad'), ('Recruited by', 'Islamabad High Court'),
+             ('Stages', 'The same competitive examination as Civil Judge, then the viva voce'),
+             ('Seats', 'In the 2012 advertisement half the seats were for Islamabad and the rest were shared by the provinces (12% each) and the former FATA (2%).')],
+  'elig': [('Eligibility', 'No recent AD&SJ advertisement of the Islamabad High Court was found. Read the practice, age and domicile conditions in the advertisement when it comes.')],
+  'esrc': [('Islamabad High Court advertisement of June 2012', None)]},
+ 'adsj-ajk': {
+  'glance': [('Post', 'Additional District & Sessions Judge, Azad Jammu & Kashmir'), ('Recruited by', 'AJ&K High Court'),
+             ('Stages', 'Written examination (held in 2022), then the interview')],
+  'elig': [('Eligibility', 'The latest AD&SJ advertisement could not be reached. Read the practice, age and State Subject conditions in the High Court’s notice when it comes.')],
+  'esrc': []},
+ 'adsj-gb': {
+  'glance': [('Post and scale', 'Additional District & Sessions Judge (BS-20), Gilgit-Baltistan'), ('Recruited by', 'FPSC, for the Gilgit-Baltistan judiciary'),
+             ('Stages', 'Written paper (100) and viva voce (100), in the 2012 round')],
+  'elig': [('Qualification', 'At least a bachelor’s degree in law.'), ('Experience', 'Ten years of service as a Civil Judge, or ten years’ standing as an advocate.'),
+           ('Domicile', 'Gilgit-Baltistan.'), ('Note', 'These are the conditions of the 2012 round; check the next FPSC advertisement.')],
+  'esrc': [('FPSC Competitive Examination 2012 (Gilgit-Baltistan judiciary), as reported', None)]},
+ 'prosecutor-punjab': {
+  'glance': [('Post and scale', 'Assistant District Public Prosecutor (BS-17), Public Prosecution Department, Punjab'), ('Recruited by', 'Punjab Public Service Commission (PPSC)'),
+             ('Stages', 'Four written papers (400 marks: 40% in each and 50% overall), then a psychological assessment and viva voce (100 marks; 50% needed). Top candidates are called in the ratio 1:5.'),
+             ('Latest round', 'Case 14-RA/2025: 85 posts (73 open merit, 8 special persons, 4 minorities), on a three-year contract extendable by two years; applications closed 21 November 2025 and the date sheet came on 10 February 2026.')],
+  'elig': [('Qualification', 'LLB.'), ('Practice', 'Two years of practice as an advocate after the degree, with a certificate countersigned by the District & Sessions Judge and a valid Bar membership.'),
+           ('Age', '25 to 35 years on 1 January 2025, with five years of relaxation for men (up to 40) and eight years for women (up to 43).'), ('Domicile', 'All Punjab; posting anywhere in Punjab.')],
+  'esrc': [('PPSC advertisement, Case 14-RA/2025 (as reported) and PPSC notices of February 2026', 'https://www.ppsc.gop.pk')]},
+ 'prosecutor-balochistan': {
+  'glance': [('Post and scale', 'Assistant District Public Prosecutor (BPS-17), Balochistan'), ('Recruited by', 'Balochistan Public Service Commission (BPSC)'),
+             ('Stages', 'Written test (English 40, Criminal Law 60), then the interview'), ('Latest round', 'BPSC Advertisement 10/2026: last date 12 January 2027.')],
+  'elig': [('Qualification', 'Bachelor’s degree in law, at least second division.'), ('Age', '18 to 28 years, with relaxations under the rules (see the advertisement).'),
+           ('Domicile', 'Balochistan; the 2026 post is on the disabled quota.')],
+  'esrc': [('BPSC Advertisement 10/2026 (see our advertisement page)', None)]},
+ 'law-officers': {
+  'glance': [('Posts', 'Assistant District Attorney, Law Officer, Legal Adviser, Assistant Director (Legal), Deputy District Public Prosecutor and similar posts'),
+             ('Recruited by', 'The public service commissions (PPSC, FPSC, KPPSC, SPSC, BPSC) and some departments directly'),
+             ('Stages', 'Usually a written test or MCQ test on general ability and the core laws, then the interview')],
+  'elig': [('Qualification', 'LLB; some posts prefer or require LLM.'),
+           ('Practice', 'Each advertisement sets its own. For example, in PPSC’s 2025 round the Assistant District Public Prosecutor needed two years of practice and the Deputy District Public Prosecutor seven years (five with an LLM or PhD in law, or five years as a public prosecutor).'),
+           ('Age and domicile', 'Set in each advertisement.')],
+  'esrc': [('PPSC advertisements of 2025, as reported', None)]},
+}
+for _x in EXAMS:
+    _x.update(INFO.get(_x['slug'], {}))

@@ -76,6 +76,8 @@ SUBS = [
     # the later rent-law package points to topic notes of its own series
     (re.compile(r'\(see Topic 110\)'), '(see the Sindh rent law, Law 47)'),
     (re.compile(r'Topic 110 of this series'), 'the Sindh rent law notes (Law 47)'),
+    # second QA, 24 Dec 2026: an author's note on how a quotation was written
+    (re.compile(r'; its exact wording is stated here from memory and was not checked against an official source\.'), '; check its exact wording in an official text before quoting it.'),
     # any bracket that names a D-note or a file
     (re.compile(r'\s*\([^()]*?(?:\b' + REF + r'\b|deep note|companion note|\.xlsx|\.docx|workbook)[^()]*\)', re.I), ''),
     # "as summarised in the companion note D18, section 3", "both as cited in D18"
@@ -274,7 +276,7 @@ def render(els, shift, fns, stats):
         s += '<h2 id="sources">Sources and notes</h2><ol class="fns">' + ''.join(out_notes) + '</ol>'
     stats['refs_left'] += len(BAD.findall(re.sub(r'<[^>]+>', ' ', s)))
     s2 = cite_hedges(fix_grid(s, stats)); stats['cite_hedges'] += s != s2
-    s2 = re.sub(r'\(see Topic 110\)', '(see the Sindh rent law, Law 47)', s2).replace('Topic 110 of this series', 'the Sindh rent law notes (Law 47)')
+    s2 = re.sub(r'\(see Topic 110\)', '(see the Sindh rent law, Law 47)', s2).replace('Topic 110 of this series', 'the Sindh rent law notes (Law 47)').replace('; its exact wording is stated here from memory and was not checked against an official source.', '; check its exact wording in an official text before quoting it.')
     return s2
 
 
@@ -538,9 +540,9 @@ def mcqs(books, stats):
         a = 'ABCD'.index(ans.strip())
         q = re.sub(r'\s+', ' ', str(q)).strip()
         key = (q.lower(), o[a].lower())
-        if key in seen: stats['mcq_dup'] += 1; continue
+        if key in seen or (n, q.lower()) in seen: stats['mcq_dup'] += 1; continue   # second QA (24 Dec 2026): same stem in one law = a repeat
         if len({x.lower() for x in o}) < 4: stats['mcq_sameopt'] += 1; continue
-        seen.add(key)
+        seen.add(key); seen.add((n, q.lower()))
         qq = {'q': q, 'o': o, 'a': a}
         if ex: qq['ex'] = clean_str(re.sub(r'\s+', ' ', str(ex)).strip())
         fx = JFIX.get((q, o[a]))

@@ -831,3 +831,13 @@ table.ovl{font-size:.86rem;border-collapse:collapse;min-width:520px}
 table.ovl th,table.ovl td{padding:6px 8px;text-align:center;border-bottom:1px solid var(--line,#e3e6ee)}
 table.ovl td:first-child,table.ovl th:first-child{text-align:left;min-width:180px}
 table.ovl td:not(:first-child){color:var(--teal,#0f766e);font-weight:700}
+
+/* Judicial exam pages (24 Dec 2026): overview and eligibility tables, exam-alert box */
+table.kv{width:100%;border-collapse:collapse;margin:8px 0 18px}
+table.kv th,table.kv td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line,#dde2ee)}
+table.kv th{width:28%;min-width:120px;font-weight:700;color:var(--ink,#141a3e);background:var(--soft,#f4f6fb)}
+@media(max-width:600px){table.kv th,table.kv td{display:block;width:auto;border:0}table.kv th{padding-bottom:2px;background:none}table.kv tr{display:block;border-bottom:1px solid var(--line,#dde2ee);padding:4px 0}}
+.alertbox{margin:20px 0;padding:16px 18px;border-radius:14px;border:2px solid var(--teal,#0f766e);background:var(--soft,#f4f6fb)}
+.alertbox h3{margin:0 0 6px}
+.alertbox .btns{margin-top:10px}
+.alertbox .on{color:var(--ok,#1b7a3a);font-weight:700}
