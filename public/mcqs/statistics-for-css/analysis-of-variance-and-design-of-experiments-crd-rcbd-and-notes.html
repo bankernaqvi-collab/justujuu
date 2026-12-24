@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analysis of Variance and Design of Experiments: CRD, RCBD and Latin Square: CSS Statistics Notes | Justujuu</title>
+<meta name="description" content="CSS Statistics notes on Analysis of Variance and Design of Experiments: CRD, RCBD and Latin Square: formulas, worked numerical solutions, tables, Pakistani official data, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/statistics-for-css/analysis-of-variance-and-design-of-experiments-crd-rcbd-and-notes">
+<meta property="og:title" content="Analysis of Variance and Design of Experiments: CRD, RCBD and Latin Square: CSS Statistics Notes | Justujuu">
+<meta property="og:description" content="CSS Statistics notes on Analysis of Variance and Design of Experiments: CRD, RCBD and Latin Square: formulas, worked numerical solutions, tables, Pakistani official data, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/statistics-for-css/analysis-of-variance-and-design-of-experiments-crd-rcbd-and-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../statistics-for-css.html">Statistics for CSS</a></p>
+<h1>Analysis of Variance and Design of Experiments: CRD, RCBD and Latin Square: Study Notes</h1><p>Notes for the CSS Statistics paper on every section of the FPSC syllabus: data and their presentation, averages, dispersion, probability, random variables, probability distributions, regression and correlation, non-parametric methods, sampling, estimation, tests of hypotheses, analysis of variance and design of experiments, vital statistics and the official statistics of Pakistan, with formulas, worked numerical solutions, tables, Pakistani official data, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="analysis-of-variance-and-design-of-experiments-crd-rcbd-and.html#testmount">Test yourself</a><a class="btn ghost" href="analysis-of-variance-and-design-of-experiments-crd-rcbd-and.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="the-idea-and-assumptions-of-anova-basic-principles-of-experi">The Idea and Assumptions of ANOVA; Basic Principles of Experimental Design: Randomisation, Replication and Local Control; Experimental Error; the Completely Randomised Design: Layout, Model, Analysis, Merits; One-Way ANOVA; the Sense of a Significant F; the Randomised Complete Block Design: Layout, Model, Analysis; the Least Significant Difference; Lost Observations; Relative Efficiency; the Latin Square Design; Two-Way Classification with Interaction</h2><h3>Introduction</h3><p>The design of experiments is the work of R. A. Fisher at the Rothamsted Experimental Station in England in the 1920s, published in Statistical Methods for Research Workers (1925) and The Design of Experiments (1935). It gave agriculture, medicine and industry a method to compare treatments fairly and to measure the error of the comparison. The syllabus covers one-way and two-way ANOVA, the principles of design, the CRD, the RCBD and LSD multiple comparisons.</p><p>This is the single most reliable question of the paper. The RCBD analysis appeared in 2022 (Q.7(a), an incomplete table), 2024 (Q.8(b), with a comparison against the CRD), 2025 (Q.8(b)) and 2026 (Q.8(b)), the last two with the very same data. The 2025 paper also asked for the randomisation of a CRD with three varieties and eighteen plots and the sense of a significant F (Q.8(a)); the 2024 paper for the RCBD layout (Q.8(a)); the 2023 paper for the CRD, its model, analysis, merits and demerits, and the standard error of a treatment mean (Q.7); the 2022 paper for the relative efficiency of a Latin square (Q.7(b)). MCQs: experimental error is due to extraneous factors (2025), the degrees of freedom of interaction in a 3 × 4 layout (2026), local control, missing observations in a CRD and the dimensions of a Latin square (2023 topics).<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li><strong>ANOVA</strong> splits the total variation into parts due to identifiable sources and to error, and compares their mean squares by F.</li>
+<li><strong>Assumptions:</strong> additive effects, independent errors, normality, equal error variances.</li>
+<li><strong>Principles of design:</strong> <strong>randomisation</strong> (validity, freedom from bias), <strong>replication</strong> (estimate of error, precision), <strong>local control</strong> (blocking to reduce error).</li>
+<li><strong>Experimental error</strong> is the variation among plots treated alike, due to <strong>extraneous factors</strong> (soil, treatment of plots, measurement) beyond control (MCQ of 2025, B).</li>
+<li><strong>CRD:</strong> treatments allotted wholly at random; y<sub>ij</sub> = μ + τ<sub>i</sub> + ε<sub>ij</sub>; error df N − t; unequal replication and missing observations cause no difficulty (2023 topic).</li>
+<li><strong>RCBD:</strong> each block contains every treatment once, randomised within blocks; y<sub>ij</sub> = μ + τ<sub>i</sub> + β<sub>j</sub> + ε<sub>ij</sub>; error df (t − 1)(r − 1).</li>
+<li><strong>Latin square:</strong> t treatments in a t × t square, each once in every row and column (rows = columns = treatments, a 2023 topic); error df (t − 1)(t − 2).</li>
+<li><strong>LSD</strong> = t<sub>α/2, error df</sub> √(2MSE/r); two means differ if their difference exceeds the LSD.</li>
+<li><strong>Interaction df</strong> in an a × b factorial = (a − 1)(b − 1); for 3 × 4, <strong>6</strong> (MCQ of 2026, B).</li>
+<li><strong>The 2025 and 2026 RCBD:</strong> F for varieties = 6.52 &gt; F<sub>0.05</sub>(3, 9) = 3.86, significant.</li>
+</ul><h3>1. The Idea of the Analysis of Variance</h3><p>When k means are compared, repeated t tests inflate the chance of a false difference (with 6 pairs at 5 per cent each, the chance of at least one false significance approaches 26 per cent). Fisher instead compared two estimates of the error variance: one from the variation <strong>within</strong> treatments (unaffected by treatment differences) and one from the variation <strong>between</strong> treatment means (inflated if the treatments differ). Under H<sub>0</sub>: all treatment means equal, their ratio F follows the F distribution.</p><p><strong>Assumptions.</strong> (i) The effects are additive; (ii) the errors are independent (secured by randomisation); (iii) the errors are normally distributed; (iv) the error variance is the same for all treatments (homogeneity, checked by the Bartlett or Levene test). Transformations (square root for counts, arcsine for percentages, logarithm for multiplicative effects) restore the assumptions when they fail.</p><h3>2. Basic Principles of Experimental Design</h3><p><strong>Terms.</strong> A <strong>treatment</strong> is a condition whose effect is compared (variety, fertiliser dose, drug); an <strong>experimental unit</strong> (plot) receives one treatment; the <strong>response</strong> is measured on it; <strong>experimental error</strong> is the variation among units that received the same treatment.</p><p><strong>(i) Replication</strong> is the repetition of each treatment on several units. It (a) provides an estimate of experimental error, without which no test is possible; (b) improves precision, since the standard error of a treatment mean is σ/√r; and (c) broadens the base of the conclusions.</p><p><strong>(ii) Randomisation</strong> is the allotment of treatments to units by a chance mechanism. It (a) eliminates systematic bias of the experimenter, (b) makes the errors independent, and (c) makes the tests of significance valid. Fisher held that randomisation is what entitles the experimenter to a valid estimate of error.</p><p><strong>(iii) Local control</strong> is the grouping of homogeneous units into blocks (or rows and columns) so that the variation among blocks is removed from the error (a 2023 MCQ topic). It increases efficiency. Randomisation is then done within each block.</p><p><strong>Experimental error and its sources (MCQ of 2025).</strong> Experimental error is due to <strong>extraneous factors</strong>, that is, uncontrolled variation in the units and conditions: soil fertility, moisture, seed, pests, treatment of plots, measurement. It is not due to mistakes of the experimenter (those are blunders, to be avoided) nor to differences among treatment effects (those are what the experiment studies). Error is reduced by replication, local control, uniform technique, the right size and shape of plots, and the use of covariates.</p><h3>3. The Completely Randomised Design (CRD)</h3><p><strong>Layout and randomisation (2025 Q.8(a)).</strong> With three varieties (A, B, C) and 18 plots, each variety gets 6 plots. Number the plots 1 to 18. From a table of random numbers (or by a lottery of 18 slips) choose 6 distinct numbers between 01 and 18: those plots get A; from the remaining 12 choose 6 more for B; the last 6 get C. Example: random numbers 07, 14, 02, 11, 18, 05 give A to plots 2, 5, 7, 11, 14 and 18; then 09, 01, 16, 12, 04, 10 give B to plots 1, 4, 9, 10, 12 and 16; C goes to plots 3, 6, 8, 13, 15 and 17. Every one of the 18!/(6!6!6!) = 17,153,136 possible allotments had the same chance.</p><p><strong>Model.</strong> y<sub>ij</sub> = μ + τ<sub>i</sub> + ε<sub>ij</sub>, i = 1, ..., t; j = 1, ..., r<sub>i</sub>; with Στ<sub>i</sub> = 0 and ε<sub>ij</sub> independent N(0, σ²).</p><p><strong>Analysis (one-way ANOVA).</strong> G = grand total, N = Σr<sub>i</sub>, CF = G²/N.</p><p>SST = ΣΣy<sub>ij</sub>² − CF; SS(Treatments) = Σ(T<sub>i</sub>²/r<sub>i</sub>) − CF; SSE = SST − SS(Treatments)</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Source</strong></th>
+<th><strong>df</strong></th>
+<th><strong>SS</strong></th>
+<th><strong>MS</strong></th>
+<th><strong>F</strong></th>
+</tr>
+<tr>
+<th>Treatments</th>
+<th>t − 1</th>
+<th>SS(Tr)</th>
+<th>MSTr = SS(Tr)/(t − 1)</th>
+<th>MSTr/MSE</th>
+</tr>
+<tr>
+<th>Error</th>
+<th>N − t</th>
+<th>SSE</th>
+<th>MSE = SSE/(N − t)</th>
+<th></th>
+</tr>
+<tr>
+<th>Total</th>
+<th>N − 1</th>
+<th>SST</th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Standard errors (SCE 2023 Q.7(b)).</strong> The standard error of a treatment mean is √(MSE/r); of the difference of two means √(2MSE/r); the coefficient of variation of the experiment is 100√MSE/ȳ per cent.</p><p><strong>Worked example.</strong> Three methods of teaching, five students each: I: 12, 15, 11, 14, 13 (total 65); II: 18, 16, 17, 20, 15 (86); III: 10, 9, 12, 8, 11 (50). G = 201, CF = 201²/15 = 2,693.4, Σy² = 2,859.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Source</strong></th>
+<th><strong>df</strong></th>
+<th><strong>SS</strong></th>
+<th><strong>MS</strong></th>
+<th><strong>F</strong></th>
+</tr>
+<tr>
+<th>Methods</th>
+<th>2</th>
+<th>(65² + 86² + 50²)/5 − 2,693.4 = 130.8</th>
+<th>65.40</th>
+<th>22.55</th>
+</tr>
+<tr>
+<th>Error</th>
+<th>12</th>
+<th>34.8</th>
+<th>2.90</th>
+<th></th>
+</tr>
+<tr>
+<th>Total</th>
+<th>14</th>
+<th>165.6</th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>F = 22.55 &gt; F<sub>0.05</sub>(2, 12) = 3.89: the methods differ. SE of a mean = √(2.90/5) = 0.762; LSD = 2.179 × √(2 × 2.90/5) = 2.35. Means 13.0, 17.2 and 10.0: all three pairs differ by more than 2.35, so method II is best and method III worst. (Kruskal–Wallis on the same data, Section VIII, agrees.)</p><p><strong>What a significant F indicates (2025 Q.8(a)).</strong> A significant F means that the variation among treatment means is larger than can reasonably be explained by experimental error at the chosen level: at least one treatment mean differs from the others. It does <strong>not</strong> say which means differ, nor that all differ; a follow-up comparison (LSD, Duncan, Tukey) is needed. Nor does it measure the size or the practical importance of the differences. A non-significant F means that the data do not show differences, not that the treatments are equal.</p><p><strong>Merits of the CRD.</strong> Simplest layout and analysis; any number of treatments and replicates, unequal replication allowed; maximum error degrees of freedom; a lost observation simply reduces the replication of that treatment and needs no estimation (2023 topic). <strong>Demerits.</strong> All variation among units goes into error, so it is efficient only when the units are homogeneous (laboratory, greenhouse, animals of the same age); in the field it is usually less precise than the RCBD.</p><h3>4. The Randomised Complete Block Design (RCBD)</h3><p><strong>Layout (2024 Q.8(a)).</strong> The experimental area is divided into r <strong>blocks</strong> of homogeneous units, each with as many plots as there are treatments; blocks run across the gradient of fertility (perpendicular to it) so that plots within a block are alike. Each treatment appears once in every block, in an order randomised independently within each block. Example with four varieties in four blocks:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Block (across the gradient)</strong></th>
+<th><strong>Plot 1</strong></th>
+<th><strong>Plot 2</strong></th>
+<th><strong>Plot 3</strong></th>
+<th><strong>Plot 4</strong></th>
+</tr>
+<tr>
+<th>I</th>
+<th>B</th>
+<th>A</th>
+<th>C</th>
+<th>D</th>
+</tr>
+<tr>
+<th>II</th>
+<th>A</th>
+<th>D</th>
+<th>B</th>
+<th>C</th>
+</tr>
+<tr>
+<th>III</th>
+<th>D</th>
+<th>C</th>
+<th>A</th>
+<th>B</th>
+</tr>
+<tr>
+<th>IV</th>
+<th>C</th>
+<th>B</th>
+<th>D</th>
+<th>A</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Model.</strong> y<sub>ij</sub> = μ + τ<sub>i</sub> + β<sub>j</sub> + ε<sub>ij</sub>, with treatment effects τ<sub>i</sub>, block effects β<sub>j</sub>, Στ = Σβ = 0, errors independent N(0, σ²), and no block × treatment interaction.</p><p><strong>Analysis.</strong> With t treatments and r blocks, N = tr:</p><p>SST = Σy² − CF; SSB = ΣB<sub>j</sub>²/t − CF; SS(Tr) = ΣT<sub>i</sub>²/r − CF; SSE = SST − SSB − SS(Tr)</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Source</strong></th>
+<th><strong>df</strong></th>
+<th><strong>SS</strong></th>
+<th><strong>MS</strong></th>
+<th><strong>F</strong></th>
+</tr>
+<tr>
+<th>Blocks</th>
+<th>r − 1</th>
+<th>SSB</th>
+<th>MSB</th>
+<th>MSB/MSE</th>
+</tr>
+<tr>
+<th>Treatments</th>
+<th>t − 1</th>
+<th>SS(Tr)</th>
+<th>MSTr</th>
+<th>MSTr/MSE</th>
+</tr>
+<tr>
+<th>Error</th>
+<th>(r − 1)(t − 1)</th>
+<th>SSE</th>
+<th>MSE</th>
+<th></th>
+</tr>
+<tr>
+<th>Total</th>
+<th>rt − 1</th>
+<th>SST</th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Merits.</strong> More precise than the CRD when blocks are effective, because block variation is removed from error; flexible (any number of treatments and blocks); simple analysis; the commonest field design. <strong>Demerits.</strong> Not suitable for many treatments (blocks become large and heterogeneous); a missing value complicates the analysis; it removes variation in one direction only.</p><h3>5. The RCBD of 2025 and 2026 (Full Solution)</h3><p><strong>2026 Q.8(b) and 2025 Q.8(b): four wheat varieties in an RCBD with four replicates; yield in kg per plot. Test H<sub>0</sub>: no difference among the variety means at α = 0.05.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Block</strong></th>
+<th><strong>V1</strong></th>
+<th><strong>V2</strong></th>
+<th><strong>V3</strong></th>
+<th><strong>V4</strong></th>
+<th><strong>Block Total B<sub>j</sub></strong></th>
+</tr>
+<tr>
+<th>I</th>
+<th>2</th>
+<th>5</th>
+<th>4</th>
+<th>1</th>
+<th>12</th>
+</tr>
+<tr>
+<th>II</th>
+<th>2</th>
+<th>3</th>
+<th>3</th>
+<th>1</th>
+<th>9</th>
+</tr>
+<tr>
+<th>III</th>
+<th>4</th>
+<th>6</th>
+<th>6</th>
+<th>2</th>
+<th>18</th>
+</tr>
+<tr>
+<th>IV</th>
+<th>1</th>
+<th>4</th>
+<th>2</th>
+<th>3</th>
+<th>10</th>
+</tr>
+<tr>
+<th>Variety total T<sub>i</sub></th>
+<th>9</th>
+<th>18</th>
+<th>15</th>
+<th>7</th>
+<th>G = 49</th>
+</tr>
+<tr>
+<th>Mean</th>
+<th>2.25</th>
+<th>4.50</th>
+<th>3.75</th>
+<th>1.75</th>
+<th>3.0625</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Step 1: CF = 49²/16 = 2,401/16 = 150.0625.</p><p>Step 2: Σy² = 191; SST = 191 − 150.0625 = 40.9375.</p><p>Step 3: SSB = (12² + 9² + 18² + 10²)/4 − CF = 649/4 − 150.0625 = 162.25 − 150.0625 = 12.1875.</p><p>Step 4: SSV = (9² + 18² + 15² + 7²)/4 − CF = 679/4 − 150.0625 = 169.75 − 150.0625 = 19.6875.</p><p>Step 5: SSE = 40.9375 − 12.1875 − 19.6875 = 9.0625.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Source</strong></th>
+<th><strong>df</strong></th>
+<th><strong>SS</strong></th>
+<th><strong>MS</strong></th>
+<th><strong>F</strong></th>
+<th><strong>F<sub>0.05</sub></strong></th>
+</tr>
+<tr>
+<th>Blocks</th>
+<th>3</th>
+<th>12.1875</th>
+<th>4.0625</th>
+<th>4.03</th>
+<th>3.86</th>
+</tr>
+<tr>
+<th>Varieties</th>
+<th>3</th>
+<th>19.6875</th>
+<th>6.5625</th>
+<th>6.52</th>
+<th>3.86</th>
+</tr>
+<tr>
+<th>Error</th>
+<th>9</th>
+<th>9.0625</th>
+<th>1.0069</th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th>Total</th>
+<th>15</th>
+<th>40.9375</th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Conclusion.</strong> F for varieties = 6.52 &gt; F<sub>0.05</sub>(3, 9) = 3.86 (p = 0.012): <strong>reject H<sub>0</sub></strong>; the varieties differ in mean yield. Blocking was also effective (F = 4.03 &gt; 3.86, p = 0.045).</p><p><strong>LSD comparison.</strong> LSD<sub>0.05</sub> = t<sub>0.025, 9</sub>√(2MSE/r) = 2.262 × √(2 × 1.0069/4) = 2.262 × 0.7095 = <strong>1.61</strong> kg. Ordered means: V2 4.50, V3 3.75, V1 2.25, V4 1.75.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Pair</strong></th>
+<th><strong>Difference</strong></th>
+<th><strong>Significant at 5 per cent?</strong></th>
+</tr>
+<tr>
+<th>V2 − V4</th>
+<th>2.75</th>
+<th>Yes</th>
+</tr>
+<tr>
+<th>V2 − V1</th>
+<th>2.25</th>
+<th>Yes</th>
+</tr>
+<tr>
+<th>V3 − V4</th>
+<th>2.00</th>
+<th>Yes</th>
+</tr>
+<tr>
+<th>V3 − V1</th>
+<th>1.50</th>
+<th>No (below 1.61)</th>
+</tr>
+<tr>
+<th>V2 − V3</th>
+<th>0.75</th>
+<th>No</th>
+</tr>
+<tr>
+<th>V1 − V4</th>
+<th>0.50</th>
+<th>No</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Summary by the underline method: V2 and V3 form the high group; V1 and V4 the low group; V3 and V1 do not differ significantly. V2 is the variety to recommend, with V3 as an equal alternative. CV = 100 × √1.0069/3.0625 = 32.8 per cent, which is high (small plots, small yields). The Friedman test on the same data (Section VIII) also rejects H<sub>0</sub>.</p><h3>6. The RCBD of 2024 and the Comparison with a CRD</h3><p><strong>2024 Q.8(b): four blocks, four wheat varieties A, B, C, D.</strong> Block I: B 27, A 17, C 15, D 25; II: A 28, D 22, B 26, C 16; III: D 14, C 11, A 22, B 25; IV: C 18, B 18, D 19, A 17 (the printed “H 18” in block IV is read as B, the only variety missing from that block).</p><p>Variety totals: A 84, B 96, C 60, D 80 (means 21, 24, 15, 20); block totals 84, 92, 72, 72; G = 320; CF = 6,400; Σy² = 6,792.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Source</strong></th>
+<th><strong>df</strong></th>
+<th><strong>SS</strong></th>
+<th><strong>MS</strong></th>
+<th><strong>F</strong></th>
+<th><strong>F<sub>0.05</sub></strong></th>
+</tr>
+<tr>
+<th>Blocks</th>
+<th>3</th>
+<th>72</th>
+<th>24.00</th>
+<th>1.42</th>
+<th>3.86</th>
+</tr>
+<tr>
+<th>Varieties</th>
+<th>3</th>
+<th>168</th>
+<th>56.00</th>
+<th>3.32</th>
+<th>3.86</th>
+</tr>
+<tr>
+<th>Error</th>
+<th>9</th>
+<th>152</th>
+<th>16.89</th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th>Total</th>
+<th>15</th>
+<th>392</th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">(i) <strong>RCBD:</strong> F for varieties = 3.32 &lt; 3.86: not significant at 5 per cent (p ≈ 0.07); blocks are not significant either (1.42).</p><p>(ii) <strong>Without blocking (CRD):</strong> the block SS and df join the error: SSE = 152 + 72 = 224 with 12 df, MSE = 18.67; F = 56/18.67 = 3.00 &lt; F<sub>0.05</sub>(3, 12) = 3.49: still not significant. Here blocking reduced the error mean square only from 18.67 to 16.89, so the gain was small.</p><p><strong>Relative efficiency of the RCBD to the CRD:</strong> RE = [(r − 1)MSB + r(t − 1)MSE]/[(rt − 1)MSE] = [3 × 24 + 12 × 16.89]/(15 × 16.89) = 274.67/253.33 = <strong>1.08</strong>: the RCBD was 8 per cent more efficient, so a CRD would need about 8 per cent more replication to match it.</p><h3>7. The Incomplete Table of 2022 (Q.7(a))</h3><p>Given an RCBD ANOVA with blocks (df 8, SS 2.1074), treatments (df 3, SS 2.1006) and error (df 24, SS 2.6249): there are r = 9 blocks and t = 4 treatments; total df 35, total SS 6.8329. MS: blocks 0.2634, treatments 0.7002, error 0.10937. F: blocks 2.41 &gt; F<sub>0.05</sub>(8, 24) = 2.36 (just significant); treatments 6.40 &gt; F<sub>0.05</sub>(3, 24) = 3.01 (significant). SE of a treatment mean = √(0.10937/9) = 0.110; SE of a difference = √(2 × 0.10937/9) = 0.156; LSD<sub>0.05</sub> = 2.064 × 0.156 = <strong>0.322</strong>. Any two of the four treatment means that differ by more than 0.322 are significantly different (the printed means were not available).</p><h3>8. Lost Observations</h3><p>In a <strong>CRD</strong> a lost plot needs no special treatment: the analysis proceeds with unequal replication (the topic of a 2023 MCQ). In an <strong>RCBD</strong> a missing value y is estimated by the formula of Yates (1933), which minimises the error SS:</p><p>y = (rB + tT − G)/[(r − 1)(t − 1)],</p><p>where B and T are the totals of the block and treatment with the missing plot, and G is the grand total of the observed values. One df is subtracted from the error and the total, and the treatment SS is corrected for a small upward bias.</p><h3>9. The Latin Square Design (LSD)</h3><p><strong>Layout.</strong> t treatments in a t × t square, each of which appears exactly once in each row and each column; thus the number of rows = number of columns = number of treatments (the topic of a 2023 MCQ). Rows and columns control two sources of variation (two gradients of fertility; days and operators; litters and weights). A 4 × 4 example:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Row</strong></th>
+<th><strong>Column 1</strong></th>
+<th><strong>Column 2</strong></th>
+<th><strong>Column 3</strong></th>
+<th><strong>Column 4</strong></th>
+</tr>
+<tr>
+<th>1</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+</tr>
+<tr>
+<th>2</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>A</th>
+</tr>
+<tr>
+<th>3</th>
+<th>C</th>
+<th>D</th>
+<th>A</th>
+<th>B</th>
+</tr>
+<tr>
+<th>4</th>
+<th>D</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Randomisation: choose a standard square at random and permute rows, columns and treatment letters at random.</p><p><strong>Model and ANOVA.</strong> y<sub>ijk</sub> = μ + ρ<sub>i</sub> + γ<sub>j</sub> + τ<sub>k</sub> + ε<sub>ijk</sub>.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Source</strong></th>
+<th><strong>df</strong></th>
+<th><strong>SS</strong></th>
+</tr>
+<tr>
+<th>Rows</th>
+<th>t − 1</th>
+<th>ΣR²/t − CF</th>
+</tr>
+<tr>
+<th>Columns</th>
+<th>t − 1</th>
+<th>ΣC²/t − CF</th>
+</tr>
+<tr>
+<th>Treatments</th>
+<th>t − 1</th>
+<th>ΣT²/t − CF</th>
+</tr>
+<tr>
+<th>Error</th>
+<th>(t − 1)(t − 2)</th>
+<th>by subtraction</th>
+</tr>
+<tr>
+<th>Total</th>
+<th>t² − 1</th>
+<th>Σy² − CF</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Merits:</strong> controls two sources of variation; more efficient than the RCBD when both exist. <strong>Demerits:</strong> the number of replicates must equal the number of treatments; few error df for small squares (2 df for a 3 × 3 square); squares larger than 8 × 8 are unwieldy; interactions are assumed absent.</p><p><strong>Relative efficiency of an LSD to an RCBD with rows as blocks (2022 Q.7(b)).</strong> <strong>Relative efficiency</strong> is the ratio of the error variances per unit of two designs (adjusted for degrees of freedom), and shows how many replicates of the less efficient design equal one of the more efficient. If the Latin square had been laid out as an RCBD with rows as blocks, the column variation would have joined the error. The estimated error mean square of that RCBD is</p><p>E<sub>RCB</sub> = [MS<sub>columns</sub> + (t − 1)MSE]/t, so RE = E<sub>RCB</sub>/MSE = [MS<sub>columns</sub> + (t − 1)MSE]/(t MSE).</p><p>(With columns as blocks, MS<sub>rows</sub> replaces MS<sub>columns</sub>.) RE &gt; 1 shows that the extra control of columns was worth while; a correction factor for the different error df, [(f<sub>1</sub> + 1)(f<sub>2</sub> + 3)]/[(f<sub>2</sub> + 1)(f<sub>1</sub> + 3)], may be applied.</p><h3>10. Two-Way Classification with Interaction and Factorial Experiments</h3><p>With two factors A (a levels) and B (b levels) and n replicates per cell, the model y<sub>ijk</sub> = μ + α<sub>i</sub> + β<sub>j</sub> + (αβ)<sub>ij</sub> + ε<sub>ijk</sub> gives:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Source</strong></th>
+<th><strong>df</strong></th>
+</tr>
+<tr>
+<th>A</th>
+<th>a − 1</th>
+</tr>
+<tr>
+<th>B</th>
+<th>b − 1</th>
+</tr>
+<tr>
+<th>Interaction A × B</th>
+<th>(a − 1)(b − 1)</th>
+</tr>
+<tr>
+<th>Error</th>
+<th>ab(n − 1)</th>
+</tr>
+<tr>
+<th>Total</th>
+<th>abn − 1</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>For a 3 × 4 layout the interaction has (3 − 1)(4 − 1) = <strong>6</strong> df (MCQ of 2026, B). <strong>Interaction</strong> implies that the effect of one factor depends on the level of the other (a fertiliser helps one variety more than another); it is tested against error and, if significant, the main effects must be interpreted with care. Factorial experiments (2² and 2³ designs) study several factors at once, estimate interactions and use every observation for every main effect.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- ANOVA idea and four assumptions; why not many t tests.</p>
+<p>- Principles: replication, randomisation, local control (2023 topic); experimental error from extraneous factors (MCQ of 2025).</p>
+<p>- CRD: randomisation of 3 varieties on 18 plots (2025 Q.8(a)); model, table, SE √(MSE/r) (SCE 2023 Q.7); a significant F and what it does not mean; merits; missing values need no estimate (2023 topic).</p>
+<p>- RCBD: layout (2024 Q.8(a)), model, table; 2025 and 2026 Q.8(b): F = 6.52 significant, LSD 1.61, V2 and V3 best.</p>
+<p>- 2024 Q.8(b): F = 3.32 not significant; CRD F = 3.00; RE 1.08.</p>
+<p>- 2022 Q.7(a): table completed; LSD 0.322.</p>
+<p>- Yates missing-plot formula.</p>
+<p>- Latin square: rows = columns = treatments (2023 topic); error df (t − 1)(t − 2); RE of LSD to RCBD (2022 Q.7(b)).</p>
+<p>- Two-way ANOVA with interaction; 3 × 4 interaction df 6 (MCQ of 2026).</p>
+<p><strong>Remember:</strong> <em>for every ANOVA, write CF, SST, the component SS, the table with df, MS, F and the table F, then compare means by LSD and state the best treatment.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2026 Q.8(b) and 2025 Q.8(b):</strong> 5. <strong>2025 Q.8(a):</strong> 3. <strong>2024 Q.8:</strong> 4 and 6. <strong>SCE 2023 Q.7:</strong> 3 (the calf data of part (b) were not available; the SE is √(MSE/5) with five calves per feed). <strong>2022 Q.7:</strong> 7 and 9.</p><p><strong>MCQs of this section:</strong> experimental error due to extraneous factors (2025, B); interaction df for 3 × 4 is 6 (2026, B).</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The sense of “H 18” in 2024 Q.8(b) as variety B.</li>
+<li>The dates of Fisher (1925, 1935), Rothamsted and Yates (1933) are from standard histories.</li>
+<li>The correction factor for error df in relative efficiency is the Cochran and Cox form, stated from memory.</li>
+<li>The random numbers in the CRD layout are illustrative.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>R. G. D. Steel and J. H. Torrie, Principles and Procedures of Statistics: A Biometrical Approach, 2nd edition (McGraw-Hill, 1980), chapters 7 to 9; D. C. Montgomery, Design and Analysis of Experiments, 8th edition (Wiley, 2013), chapters 3 and 4; W. G. Cochran and G. M. Cox, Experimental Designs, 2nd edition (Wiley, 1957); Chaudhry and Kamal, Introduction to Statistical Theory, Part II, chapter 9.</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="analysis-of-variance-and-design-of-experiments-crd-rcbd-and.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="tests-of-hypotheses-means-proportions-chi-square-and-f-notes.html">‹ Tests of Hypotheses: Means, Proportions,…</a><a class="btn" href="population-analysis-and-vital-statistics-notes.html">Population Analysis and Vital Statistics ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fstatistics-for-css%2Fanalysis-of-variance-and-design-of-experiments-crd-rcbd-and-notes.html&amp;t=Analysis+of+Variance+and+Design+of+Experiments%3A+CRD%2C+RCBD+and+Latin+Square%3A+CSS+Statistics+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

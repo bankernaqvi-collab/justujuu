@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compiler Construction: Lexical Analysis, Parsing, Semantic Analysis, Intermediate Code, Code Generation and Optimization: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Compiler Construction: Lexical Analysis, Parsing, Semantic Analysis, Intermediate Code, Code Generation and Optimization: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/compiler-construction-lexical-analysis-parsing-semantic-notes">
+<meta property="og:title" content="Compiler Construction: Lexical Analysis, Parsing, Semantic Analysis, Intermediate Code, Code Generation and Optimization: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Compiler Construction: Lexical Analysis, Parsing, Semantic Analysis, Intermediate Code, Code Generation and Optimization: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/compiler-construction-lexical-analysis-parsing-semantic-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Compiler Construction: Lexical Analysis, Parsing, Semantic Analysis, Intermediate Code, Code Generation and Optimization: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="compiler-construction-lexical-analysis-parsing-semantic.html#testmount">Test yourself</a><a class="btn ghost" href="compiler-construction-lexical-analysis-parsing-semantic.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="language-processors-compilers-and-interpreters-cross-one-pas">Language Processors; Compilers and Interpreters; Cross, One-Pass and Multipass Compilers; the Phases of a Compiler; the Symbol Table; Lexical Analysis: Tokens, Lexemes and Patterns; Regular Expressions and Practical Patterns (Dates, URLs, IP and E-mail Addresses); Finite Automata: NFA, DFA, Subset Construction, Minimisation; DFA for (a or b)*abb and for Strings that Begin with baa; Lexical Errors; Syntax Analysis: Grammars, Derivations, Parse Trees, Ambiguity; Top-Down Parsing and LL(1); Bottom-Up Parsing and LR; Semantic Analysis; Intermediate Code; Code Generation, Register Allocation and Instruction Scheduling; Code Optimization</h2><h3>Introduction</h3><p>Compiler construction ends Section B of Paper I and supplies a full question each year: in 2024, regular expressions for a date, a URL, an IP address and an e-mail address; in 2025, a regular expression and DFA for strings that begin with “baa”, instruction scheduling and parse trees; in 2026, a DFA for (a or b)<em>abb, lexemes, tokens and patterns, register allocation with two registers, and the lexical analysis of an erroneous statement. MCQs test the phase that recognises tokens, the role of the parser, the phase that builds the AST, LL(1) grammars, top-down and bottom-up parsing, regular expressions for tokens, register allocation, cross compilers, errors a compiler can check and statements that produce no code. This section follows Aho, Lam, Sethi and Ullman (the “Dragon Book”).</em><sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li>A <strong>compiler</strong> translates a whole source program into a target program (usually machine code) before execution; an <strong>interpreter</strong> executes source statement by statement; hybrids compile to bytecode for a virtual machine (Java, C#, Python).</li>
+<li>A <strong>cross compiler</strong> runs on one machine and produces code for another (MCQ of 2024); one-pass compilers read the source once, multipass compilers several times.</li>
+<li><strong>Phases:</strong> lexical analysis → syntax analysis → semantic analysis → intermediate code generation → code optimisation → code generation, with the <strong>symbol table</strong> and error handler used by all.</li>
+<li><strong>Lexical analysis</strong> (scanner) groups characters into <strong>tokens</strong> (MCQ of 2026); it is specified by <strong>regular expressions</strong> (MCQ of 2026) and implemented by <strong>finite automata</strong>.</li>
+<li><strong>Token</strong> (category, such as ID or NUM), <strong>pattern</strong> (rule that describes the lexemes of the token), <strong>lexeme</strong> (actual character sequence, such as count).</li>
+<li><strong>Syntax analysis</strong> (parser) checks the token stream against a <strong>context-free grammar</strong>, finds <strong>syntax errors</strong> (MCQ of 2025) and builds a parse tree or <strong>abstract syntax tree</strong> (MCQ of 2025: syntax analysis).</li>
+<li><strong>Top-down</strong> parsers start from the start symbol and derive the input (MCQ of 2026); <strong>LL(1)</strong> grammars allow <strong>predictive parsing</strong> without backtracking, with low complexity (MCQ of 2026); <strong>bottom-up</strong> (LR) parsers reduce the input to the start symbol and handle a larger class of grammars.</li>
+<li><strong>Semantic analysis:</strong> type checking, scope resolution, declarations; declarations usually generate no executable code.</li>
+<li><strong>Code generation:</strong> instruction selection, <strong>register allocation</strong> (minimises memory accesses, MCQ of 2025), <strong>instruction scheduling</strong> (reorders instructions to avoid pipeline stalls).</li>
+<li><strong>Optimisation:</strong> constant folding and propagation, common subexpression elimination, dead code elimination, loop optimisation (code motion, strength reduction, unrolling), <strong>peephole</strong> optimisation.</li>
+</ul><h3>1. Language Processors</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Processor</strong></th>
+<th><strong>Function</strong></th>
+</tr>
+<tr>
+<th>Preprocessor</th>
+<th>Expands macros, includes files, conditional compilation (#include, #define)</th>
+</tr>
+<tr>
+<th>Compiler</th>
+<th>Translates high-level source to assembly or machine code; reports errors for the whole program</th>
+</tr>
+<tr>
+<th>Assembler</th>
+<th>Translates assembly to relocatable machine code (object files)</th>
+</tr>
+<tr>
+<th>Linker</th>
+<th>Combines object files and libraries; resolves external references</th>
+</tr>
+<tr>
+<th>Loader</th>
+<th>Places the executable in memory and starts it</th>
+</tr>
+<tr>
+<th>Interpreter</th>
+<th>Executes source directly, statement by statement (early BASIC, shell scripts, Python reference implementation after bytecode compilation)</th>
+</tr>
+<tr>
+<th>Just-in-time (JIT) compiler</th>
+<th>Compiles bytecode to machine code at run time (Java HotSpot, .NET CLR, V8 for JavaScript)</th>
+</tr>
+<tr>
+<th>Cross compiler</th>
+<th>Runs on one platform and generates code for another (compile on x86 for an ARM microcontroller) (MCQ of 2024, C)</th>
+</tr>
+<tr>
+<th>Decompiler and disassembler</th>
+<th>Reverse translation for analysis</th>
+</tr>
+<tr>
+<th>Source-to-source translator (transpiler)</th>
+<th>One high-level language to another (TypeScript to JavaScript)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Compiler and interpreter compared.</strong> A compiler analyses the whole program first, produces a faster executable and reports all syntax errors at once, but each change needs recompilation; an interpreter starts quickly, gives immediate feedback and portability, but runs slower and finds errors only when a statement executes. <strong>One-pass</strong> compilers (early Pascal) are fast and need declarations before use; <strong>multipass</strong> compilers allow more analysis and optimisation and machine independence of the front end.</p><p><strong>Errors a compiler can check:</strong> lexical (illegal characters), <strong>syntax</strong> (an omitted semicolon, unbalanced parentheses) (MCQ of 2024, A), and static semantic errors (type mismatch, undeclared variables). It cannot generally detect <strong>logical errors</strong> (a wrong formula) or “content” errors, and many run-time errors (division by zero with input data) appear only at execution. <strong>Statements that often produce no executable code</strong> are <strong>declarations</strong> (int x;) and type definitions, compile-time directives, and code removed by the optimiser; since the MCQ of 2024 offered assignment, “structural” and input/output statements, the key is <strong>None of these</strong> (D, doubtful).</p><p><strong>Front end and back end.</strong> The <strong>front end</strong> (lexical, syntax, semantic analysis and intermediate code) depends on the source language; the <strong>back end</strong> (optimisation and code generation) depends on the target machine. With a common intermediate representation, m languages and n machines need m + n components instead of m × n (the LLVM and GCC design).</p><h3>2. Phases of a Compiler</h3><p>For the statement position = initial + rate * 60:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Phase</strong></th>
+<th><strong>Output</strong></th>
+</tr>
+<tr>
+<th>Lexical analysis</th>
+<th>Tokens: (id, 1) (=) (id, 2) (+) (id, 3) (*) (number, 60); identifiers entered in the symbol table</th>
+</tr>
+<tr>
+<th>Syntax analysis</th>
+<th>Parse tree or AST: = at the root with children id1 and +; + has children id2 and *; * has children id3 and 60</th>
+</tr>
+<tr>
+<th>Semantic analysis</th>
+<th>Type check; if rate is a float, insert the conversion inttofloat(60)</th>
+</tr>
+<tr>
+<th>Intermediate code</th>
+<th>t1 = inttofloat(60); t2 = id3 * t1; t3 = id2 + t2; id1 = t3</th>
+</tr>
+<tr>
+<th>Optimisation</th>
+<th>t1 = id3 * 60.0; id1 = id2 + t1 (constant folded, temporaries removed)</th>
+</tr>
+<tr>
+<th>Code generation</th>
+<th>LDF R2, id3; MULF R2, R2, #60.0; LDF R1, id2; ADDF R1, R1, R2; STF id1, R1</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>The <strong>symbol table</strong> records each identifier with its attributes (type, scope, size, address, parameters) and is used by every phase; it is often a hash table with scope chains. The <strong>error handler</strong> reports errors with line numbers and recovers to find more errors (panic mode, phrase level, error productions).</p><h3>3. Lexical Analysis: Tokens, Lexemes and Patterns (2026, Q.7(b))</h3><p class="inl">The <strong>lexical analyser</strong> (scanner) reads the source character by character, removes white space and comments, groups characters into lexemes, produces tokens for the parser, enters identifiers into the symbol table, and reports lexical errors. It is the phase that recognises tokens (MCQ of 2026, B).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Term</strong></th>
+<th><strong>Definition</strong></th>
+<th><strong>Examples</strong></th>
+</tr>
+<tr>
+<th>Token</th>
+<th>A pair of a token name (category) and an optional attribute value; the unit the parser works with</th>
+<th>ID, NUM, IF, RELOP, ASSIGN, SEMICOLON</th>
+</tr>
+<tr>
+<th>Pattern</th>
+<th>A rule, usually a regular expression, that describes the set of lexemes of a token</th>
+<th>ID: letter (letter or digit)*; NUM: digit+; RELOP: &lt; or &lt;= or == or != or &gt; or &gt;=</th>
+</tr>
+<tr>
+<th>Lexeme</th>
+<th>A sequence of characters in the source that matches the pattern of a token</th>
+<th>count, total2 (ID); 450 (NUM); &lt;= (RELOP); if (IF)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Example: in the statement if (count &lt;= 450) total = total + count;, the lexeme “count” matches the pattern of ID and gives the token (ID, pointer to the symbol table entry of count); “&lt;=” gives (RELOP, LE); “450” gives (NUM, 450). Keywords (if, while) are usually matched by the ID pattern and then looked up in a reserved word table. <strong>Rules:</strong> <strong>longest match</strong> (maximal munch: “&lt;=” is one token, not “&lt;” then “=”; “count2” is one ID) and <strong>rule priority</strong> (when lengths tie, the earlier rule wins, so “if” is a keyword, not an ID). Tools: <strong>Lex</strong> (1975) and <strong>Flex</strong> generate scanners from regular expressions.</p><h3>4. Regular Expressions</h3><p>A <strong>regular expression</strong> over an alphabet Σ is built from: ε (empty string), a symbol a, <strong>union</strong> (r or s, written r|s), <strong>concatenation</strong> (rs) and <strong>Kleene star</strong> (r*, zero or more); with r+ (one or more), r? (zero or one) and character classes [a-z]. Regular expressions define <strong>regular languages</strong>, exactly those recognised by finite automata (the theorem of Kleene). They cannot describe nested structures such as balanced parentheses (which need context-free grammars).</p><p><strong>Practical regular expressions (2024, Q.8).</strong> In the common POSIX and Perl notation, with ^ and $ for the start and end of the string:</p><div class="sumbox"><p>(I) Date dd/mm/yyyy:</p>
+<p>^(0[1-9]|[12][0-9]|3[01])/(0[1-9]|1[0-2])/[0-9]{4}$</p>
+<p>day 01-31, month 01-12, four-digit year; matches 24/12/2026; rejects 32/01/2020 and 12/13/2020</p>
+<p>(II) URL (http or https, domain, optional port, path, query and fragment):</p>
+<p>^https?://([A-Za-z0-9-]+\.)+[A-Za-z]{2,}(:[0-9]{1,5})?(/[^\s?#]*)?(\?[^\s#]*)?(#\S*)?$</p>
+<p>matches https://www.fpsc.gov.pk/page?id=5#top and http://example.com:8080/a/b</p>
+<p>(III) IPv4 address (each octet 0-255, no leading zeros):</p>
+<p>^((25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])\.){3}(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])$</p>
+<p>matches 192.168.1.1 and 255.255.255.255; rejects 256.1.1.1 and 1.2.3</p>
+<p>(IV) E-mail address (practical form):</p>
+<p>^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$</p>
+<p>matches ali.khan@uet.edu.pk; rejects ali@ and a@b</p></div><p><em>Notes:</em> the date pattern does not check that February has at most 29 days (that needs program logic); the e-mail pattern is a practical subset of RFC 5322, which is too complex for a short expression; \. matches a literal dot; [0-9]{4} means exactly four digits.</p><h3>5. Finite Automata</h3><p>A <strong>deterministic finite automaton</strong> (DFA) is a five-tuple (Q, Σ, δ, q₀, F): states, alphabet, transition function δ: Q × Σ → Q (exactly one move per symbol), start state and accepting states. A <strong>nondeterministic finite automaton</strong> (NFA) may have several moves on a symbol and ε-moves. NFAs and DFAs recognise the same languages. <strong>the Thompson construction</strong> converts a regular expression into an NFA; the <strong>subset construction</strong> converts an NFA into a DFA (each DFA state is a set of NFA states; in the worst case 2<sup>n</sup> states); <strong>minimisation</strong> (Hopcroft, table filling) merges equivalent states. Scanners run the DFA with the longest-match rule.</p><p><strong>DFA for (a or b)*abb (2026, Q.7(a)).</strong> The language is all strings over {a, b} that end in abb. The minimal DFA has four states, each of which records the longest suffix that is a prefix of abb:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>State</strong></th>
+<th><strong>On a</strong></th>
+<th><strong>On b</strong></th>
+<th><strong>Sense</strong></th>
+</tr>
+<tr>
+<th>A (start: no progress)</th>
+<th>B</th>
+<th>A</th>
+<th>Last symbols do not begin abb</th>
+</tr>
+<tr>
+<th>B (seen a)</th>
+<th>B</th>
+<th>C</th>
+<th>Suffix a</th>
+</tr>
+<tr>
+<th>C (seen ab)</th>
+<th>B</th>
+<th>D</th>
+<th>Suffix ab</th>
+</tr>
+<tr>
+<th>D (accept: seen abb)</th>
+<th>B</th>
+<th>A</th>
+<th>Suffix abb: accept</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Trace for babb: A –b→ A –a→ B –b→ C –b→ D, accepted. For abba: … D –a→ B, rejected. The subset construction from the Thompson NFA of the expression gives five DFA states, which minimise to these four (the Dragon Book example).</p><p><strong>Regular expression and DFA for strings that begin with “baa” (2025, Q.8(a)).</strong> Over Σ = {a, b}, the language is L = { w : w begins with baa }. <strong>Regular expression:</strong> baa(a|b)*. <strong>DFA:</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>State</strong></th>
+<th><strong>On a</strong></th>
+<th><strong>On b</strong></th>
+<th><strong>Role</strong></th>
+</tr>
+<tr>
+<th>q0 (start)</th>
+<th>qd</th>
+<th>q1</th>
+<th>Expect b</th>
+</tr>
+<tr>
+<th>q1</th>
+<th>q2</th>
+<th>qd</th>
+<th>Have b; expect a</th>
+</tr>
+<tr>
+<th>q2</th>
+<th>q3</th>
+<th>qd</th>
+<th>Have ba; expect a</th>
+</tr>
+<tr>
+<th>q3 (accept)</th>
+<th>q3</th>
+<th>q3</th>
+<th>Have baa; any continuation accepted</th>
+</tr>
+<tr>
+<th>qd (dead)</th>
+<th>qd</th>
+<th>qd</th>
+<th>Prefix is not baa; reject forever</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>baa, baab and baaaba are accepted; ba, abaa and bab are rejected.</p><h3>6. Lexical Errors and the Analysis of “9var = x + 12abc;” (2026, Q.8(a))</h3><p><strong>Lexical errors:</strong> illegal characters (@ or # where not allowed), malformed numbers (1.2.3), identifiers that begin with a digit, unterminated strings or comments, identifiers longer than a limit. <strong>Recovery:</strong> panic mode (delete characters until a valid token begins), insert or replace a character, transpose two characters.</p><p><strong>Step-by-step analysis.</strong> Assume C-like rules: ID = letter (letter or digit or _)*, NUM = digit+, operators = and +, delimiter ;, and white space ignored.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Position</strong></th>
+<th><strong>Characters Read</strong></th>
+<th><strong>Action</strong></th>
+<th><strong>Token or Error</strong></th>
+</tr>
+<tr>
+<th>1</th>
+<th>9</th>
+<th>A digit starts a NUM; read more</th>
+<th>NUM lexeme so far "9"</th>
+</tr>
+<tr>
+<th>2</th>
+<th>v</th>
+<th>A letter directly after digits: no valid pattern (NUM cannot contain letters; ID cannot start with a digit)</th>
+<th>Lexical error: malformed identifier or number "9var"; recover by panic mode to the next delimiter (space), skip "9var"</th>
+</tr>
+<tr>
+<th>3</th>
+<th>(space)</th>
+<th>White space</th>
+<th>Ignored</th>
+</tr>
+<tr>
+<th>4</th>
+<th>=</th>
+<th>Matches the assignment operator (not ==, since the next character is a space)</th>
+<th>ASSIGN</th>
+</tr>
+<tr>
+<th>5</th>
+<th>x</th>
+<th>Letter; next is a space, so the lexeme ends</th>
+<th>(ID, x); x entered in the symbol table</th>
+</tr>
+<tr>
+<th>6</th>
+<th>+</th>
+<th>Operator</th>
+<th>PLUS</th>
+</tr>
+<tr>
+<th>7</th>
+<th>12abc</th>
+<th>Digits followed by letters, as at step 2</th>
+<th>Lexical error: malformed token "12abc"</th>
+</tr>
+<tr>
+<th>8</th>
+<th>;</th>
+<th>Delimiter</th>
+<th>SEMICOLON</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Output:</strong> errors at “9var” and “12abc”; valid tokens ASSIGN, (ID, x), PLUS, SEMICOLON. <strong>Note:</strong> some scanners apply maximal munch without the “letter after digits” check, and so produce NUM(9) ID(var) and NUM(12) ID(abc); then the lexical phase reports no error, and the <strong>parser</strong> reports a syntax error (two operands without an operator). Either way, the statement is rejected; the rule used is that an identifier must begin with a letter or underscore and a numeric literal must be followed by a delimiter or operator.</p><h3>7. Syntax Analysis: Grammars, Derivations and Parse Trees</h3><p class="inl">A <strong>context-free grammar</strong> (CFG) G = (V, T, P, S): variables (non-terminals), terminals (tokens), productions A → α, and a start symbol. Example grammar for arithmetic expressions:</p><div class="sumbox"><p>E -&gt; E + T | T</p>
+<p>T -&gt; T * F | F</p>
+<p>F -&gt; ( E ) | id</p></div><p>A <strong>derivation</strong> replaces non-terminals by production bodies step by step: <strong>leftmost</strong> (always the leftmost non-terminal) or <strong>rightmost</strong>. For id + id * id: E ⇒ E + T ⇒ T + T ⇒ F + T ⇒ id + T ⇒ id + T * F ⇒ id + F * F ⇒ id + id * F ⇒ id + id * id (leftmost).</p><p><strong>Parse trees and membership (2025, Q.8(c)).</strong> A <strong>parse tree</strong> is a tree whose root is the start symbol, interior nodes are non-terminals, children of a node are the symbols of a production body, and leaves (read left to right, the <strong>yield</strong>) are terminals. A string belongs to the language L(G) <strong>if and only if</strong> there is a parse tree with root S whose yield is the string. The parser checks membership by an attempt to build such a tree, top-down (from S toward the leaves) or bottom-up (from the leaves toward S); if no tree can be built, the string is not in the language and the parser reports a syntax error. Example: for id + id * id with the grammar above, the tree has E at the root with children E, +, T; the left E derives T, F, id; the right T has children T, *, F, deriving id and id. The tree shows that * binds tighter than +, since * lies deeper. For id + * id, no tree exists, so the string is rejected. An <strong>abstract syntax tree</strong> (AST) keeps only the essential structure (operators as interior nodes, operands as leaves) and is produced in syntax analysis (MCQ of 2025, A).</p><p><strong>Ambiguity.</strong> A grammar is ambiguous if a string has two parse trees (E → E + E | E * E | id gives two trees for id + id * id). Remedies: rewrite with precedence levels (as above), associativity rules, or disambiguating rules in parser generators (the dangling-else problem is resolved by matching else with the nearest if).</p><p>The <strong>parser</strong> finds <strong>syntax errors</strong> (MCQ of 2025, B), not logical or run-time errors.</p><h3>8. Top-Down Parsing and LL(1)</h3><p><strong>Top-down parsers</strong> begin at the start symbol and try to derive the input by leftmost derivation (MCQ of 2026, C). <strong>Recursive descent</strong> uses one procedure per non-terminal; it may backtrack. A <strong>predictive parser</strong> chooses the production by a lookahead of one token, with no backtracking; this works for <strong>LL(1)</strong> grammars (Left-to-right scan, Leftmost derivation, 1 token of lookahead). The advantage of LL(1) grammars is <strong>predictive parsing with lower complexity</strong>: linear time, simple table-driven or hand-written parsers, good error messages (MCQ of 2026, B).</p><p><strong>Requirements:</strong> no left recursion (A → Aα must be rewritten as A → βA′, A′ → αA′ | ε) and left factoring (A → αβ₁ | αβ₂ becomes A → αA′, A′ → β₁ | β₂). The expression grammar becomes:</p><div class="sumbox"><p>E -&gt; T E'</p>
+<p>E' -&gt; + T E' | ε</p>
+<p>T -&gt; F T'</p>
+<p>T' -&gt; * F T' | ε</p>
+<p>F -&gt; ( E ) | id</p></div><p><strong>FIRST and FOLLOW:</strong> FIRST(E) = FIRST(T) = FIRST(F) = { (, id }; FIRST(E′) = { +, ε }; FIRST(T′) = { *, ε }; FOLLOW(E) = FOLLOW(E′) = { ), $ }; FOLLOW(T) = FOLLOW(T′) = { +, ), $ }; FOLLOW(F) = { +, *, ), $ }. The LL(1) table entry M[A, a] holds A → α if a ∈ FIRST(α), or if ε ∈ FIRST(α) and a ∈ FOLLOW(A). A grammar is LL(1) if no entry has two productions.</p><h3>9. Bottom-Up Parsing and LR</h3><p><strong>Bottom-up parsers</strong> begin with the input tokens and <strong>reduce</strong> them to the start symbol and trace a rightmost derivation in reverse. <strong>Shift-reduce parsing</strong> uses a stack: <strong>shift</strong> the next token, <strong>reduce</strong> a <strong>handle</strong> (the right side of a production at the top of the stack) to its left side, <strong>accept</strong>, or report <strong>error</strong>. Conflicts: shift-reduce and reduce-reduce.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>LR Parser</strong></th>
+<th><strong>Features</strong></th>
+</tr>
+<tr>
+<th>LR(0)</th>
+<th>Items without lookahead; few grammars</th>
+</tr>
+<tr>
+<th>SLR(1)</th>
+<th>Uses FOLLOW sets to decide reductions</th>
+</tr>
+<tr>
+<th>LALR(1)</th>
+<th>Merges LR(1) states with the same core; tables as small as SLR; used by Yacc and Bison</th>
+</tr>
+<tr>
+<th>Canonical LR(1)</th>
+<th>Most powerful of the family; large tables</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">LR parsers handle all LL(1) grammars and many more (left recursion is fine), and detect errors as early as possible; hence bottom-up parsers handle a larger class of grammars, though the MCQ of 2026 keys the statement that top-down parsing starts from the start symbol (C), which is the essential difference (doubtful, since B is also true). <strong>Operator precedence</strong> parsing is a simple bottom-up method for expressions.</p><h3>10. Semantic Analysis</h3><p>Checks sense beyond syntax: <strong>type checking</strong> (operands compatible, function arguments match), <strong>scope resolution</strong> (each use refers to a declaration), declaration before use, no duplicate declarations, return types, array bounds where static, access control. Uses <strong>syntax-directed definitions</strong> and <strong>attribute grammars</strong>: synthesized attributes (computed from children: the type of an expression) and inherited attributes (passed from parent or siblings: the declared type in a declaration list). Produces an annotated AST and inserts conversions (coercions).</p><h3>11. Intermediate Code</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Form</strong></th>
+<th><strong>Description and Example for a = b * −c + b * −c</strong></th>
+</tr>
+<tr>
+<th>Syntax tree or DAG</th>
+<th>DAG shares the common subexpression b * −c</th>
+</tr>
+<tr>
+<th>Postfix notation</th>
+<th>a b c uminus * b c uminus * + assign</th>
+</tr>
+<tr>
+<th>Three-address code</th>
+<th>t1 = minus c; t2 = b * t1; t3 = minus c; t4 = b * t3; t5 = t2 + t4; a = t5</th>
+</tr>
+<tr>
+<th>Quadruples</th>
+<th>(op, arg1, arg2, result) records: (minus, c, , t1), (*, b, t1, t2), …</th>
+</tr>
+<tr>
+<th>Triples</th>
+<th>(op, arg1, arg2) with results referred to by position</th>
+</tr>
+<tr>
+<th>Static single assignment (SSA)</th>
+<th>Each variable assigned once; φ-functions at join points; used by LLVM and GCC</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>12. Code Generation, Register Allocation and Instruction Scheduling</h3><p><strong>Tasks of the code generator:</strong> instruction selection (choose machine instructions for each IR operation, by tree pattern matching), <strong>register allocation and assignment</strong>, <strong>instruction ordering (scheduling)</strong>, and memory layout (activation records, addressing).</p><p><strong>Register allocation.</strong> Registers are the fastest storage, so keeping values in registers <strong>minimises the number of memory accesses</strong> (MCQ of 2025, B). Steps: compute <strong>liveness</strong> (a variable is live at a point if its value may be used later); build an <strong>interference graph</strong> (variables that are live at the same time interfere); <strong>colour</strong> the graph with k colours for k registers (Chaitin, 1981); if colouring fails, <strong>spill</strong> a variable to memory (store and reload). Linear-scan allocation is used in JIT compilers for speed.</p><p><strong>Allocation with two registers for t1 = a + b; t2 = t1 + c; t3 = t2 + d (2026, Q.7(c)).</strong> <em>Liveness:</em> t1 is live only until it is used in t2, and t2 only until t3; a, b, c, d are each needed once. At any point at most two values are needed at the same time (the running sum and the next operand), so two registers suffice and no spill occurs:</p><div class="sumbox"><p>LOAD R1, a ; R1 = a</p>
+<p>LOAD R2, b ; R2 = b</p>
+<p>ADD R1, R1, R2 ; R1 = t1 = a + b (b is dead; R2 free)</p>
+<p>LOAD R2, c ; reuse R2</p>
+<p>ADD R1, R1, R2 ; R1 = t2 = t1 + c (t1 is dead; same register keeps the sum)</p>
+<p>LOAD R2, d</p>
+<p>ADD R1, R1, R2 ; R1 = t3 = t2 + d</p>
+<p>STORE t3, R1 ; only if t3 is needed in memory later</p></div><p><em>Explanation:</em> the interference graph has edges a–b, t1–c and t2–d only, which needs two colours; temporaries t1, t2 and t3 share R1 because their live ranges do not overlap; R2 holds each operand in turn. On a machine with memory operands (ADD R1, b), one register would suffice. A poor allocation (a new register for each temporary) would need four registers and force spills to memory.</p><p><strong>Instruction scheduling (2025, Q.8(b)).</strong> Instruction scheduling reorders instructions, without change of program behaviour, to make the best use of the processor pipeline and functional units: it hides latencies (a load result used by the next instruction would stall the pipeline; an independent instruction is moved between them), avoids data and structural hazards (Section VIII), fills branch delay slots, and exposes instruction-level parallelism to superscalar and VLIW processors. <strong>Constraints:</strong> data dependences (read after write, write after read, write after write) and control dependences must be respected. <strong>Methods:</strong> <strong>list scheduling</strong> on the dependence DAG of a basic block (pick ready instructions by priority, such as the longest path to the end); trace and superblock scheduling across blocks; <strong>software pipelining</strong> for loops (overlap iterations). <strong>Interaction with register allocation:</strong> scheduling before allocation increases parallelism but may raise register pressure; after allocation, false dependences may limit the freedom to reorder, so compilers often schedule twice.</p><p><em>Example:</em> LOAD R1, a; ADD R2, R1, R3 (stalls one cycle until R1 is ready); LOAD R4, b; becomes LOAD R1, a; LOAD R4, b; ADD R2, R1, R3, which removes the stall.</p><h3>13. Code Optimisation</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Technique</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+<tr>
+<th>Constant folding</th>
+<th>x = 3 * 4 becomes x = 12 at compile time</th>
+</tr>
+<tr>
+<th>Constant propagation</th>
+<th>after x = 12, y = x + 1 becomes y = 13</th>
+</tr>
+<tr>
+<th>Copy propagation</th>
+<th>after y = x, uses of y become x</th>
+</tr>
+<tr>
+<th>Common subexpression elimination</th>
+<th>t = b * c computed once for a = b * c + d and e = b * c − f</th>
+</tr>
+<tr>
+<th>Dead code elimination</th>
+<th>remove code whose results are never used or that cannot be reached (if (false) …)</th>
+</tr>
+<tr>
+<th>Loop-invariant code motion</th>
+<th>move x = y + z out of a loop when y and z do not change in it</th>
+</tr>
+<tr>
+<th>Strength reduction</th>
+<th>replace i * 4 in a loop with an addition of 4 per iteration; x * 2 with x &lt;&lt; 1</th>
+</tr>
+<tr>
+<th>Induction variable elimination</th>
+<th>remove a counter whose value is derived from another</th>
+</tr>
+<tr>
+<th>Loop unrolling</th>
+<th>repeat the body to reduce branch overhead</th>
+</tr>
+<tr>
+<th>Function inlining</th>
+<th>replace a call by the body of the function</th>
+</tr>
+<tr>
+<th>Peephole optimisation</th>
+<th>examine a small window of target code: remove redundant loads and stores (STORE R1, a; LOAD R1, a), eliminate jumps to jumps, use machine idioms (INC for +1), algebraic simplification (x + 0, x * 1)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Problems of optimisation:</strong> correctness must be preserved (aliasing through pointers limits optimisation); compile time grows; debugging optimised code is harder; some optimisations conflict (inlining raises code size and register pressure); optimisation depends on the target machine; many problems (optimal register allocation, scheduling) are NP-hard, so heuristics are used.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Language processors; compiler against interpreter; JIT; cross compiler (MCQ of 2024); one-pass and multipass.</p>
+<p>- Errors a compiler can check: syntax (MCQ of 2024); declarations produce no code (MCQ of 2024, doubtful).</p>
+<p>- Phases with the position = initial + rate * 60 example; symbol table; front end and back end.</p>
+<p>- Tokens, patterns, lexemes (2026 Q.7(b)); lexical analysis recognises tokens (MCQ of 2026); regular expressions specify tokens (MCQ of 2026); longest match.</p>
+<p>- Regular expressions for date, URL, IP, e-mail (2024 Q.8).</p>
+<p>- NFA, DFA, subset construction; DFA for (a or b)*abb (2026 Q.7(a)); regex and DFA for strings that begin with baa (2025 Q.8(a)).</p>
+<p>- Lexical analysis of “9var = x + 12abc;” (2026 Q.8(a)).</p>
+<p>- CFG, derivations, parse trees and membership (2025 Q.8(c)); AST in syntax analysis (MCQ of 2025); parser finds syntax errors (MCQ of 2025); ambiguity.</p>
+<p>- Top-down starts from the start symbol (MCQ of 2026); LL(1) predictive parsing (MCQ of 2026); FIRST and FOLLOW.</p>
+<p>- Bottom-up LR family; semantic analysis; intermediate code forms.</p>
+<p>- Register allocation minimises memory access (MCQ of 2025); two-register allocation (2026 Q.7(c)); instruction scheduling (2025 Q.8(b)).</p>
+<p>- Optimisations, peephole among them; problems of optimisation.</p>
+<p><strong>Remember:</strong> <em>draw automata as transition tables or diagrams with a start arrow and double-circled accepting states, and trace one accepted and one rejected string.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>Regular expressions for date, URL, IP and e-mail</strong> (2024 P-I, Q.8): part 4.</li>
+<li><strong>Regex and DFA for strings that begin with baa; instruction scheduling; parse trees</strong> (2025 P-I, Q.8): parts 5, 12 and 7.</li>
+<li><strong>DFA for (a or b)<em>abb; lexeme, token, pattern; register allocation</em></strong> (2026 P-I, Q.7): parts 5, 3 and 12.</li>
+<li><strong>Lexical analysis of an erroneous statement</strong> (2026 P-I, Q.8(a)): part 6.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The dates of Lex, Chaitin allocation and the theorem of Kleene.</li>
+<li>The keys of the MCQs on statements with no code (2024) and on top-down and bottom-up parsers (2026), which are doubtful.</li>
+<li>The regular expressions and both DFAs were tested by program on sample strings before inclusion; the phase example follows the Dragon Book pattern from memory.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>A. V. Aho, M. S. Lam, R. Sethi and J. D. Ullman, Compilers: Principles, Techniques, and Tools, 2nd edition (Pearson Addison-Wesley, 2007).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="compiler-construction-lexical-analysis-parsing-semantic.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="software-engineering-process-models-agile-requirements-notes.html">‹ Software Engineering: Process Models, Ag…</a><a class="btn" href="computer-organization-and-architecture-performance-notes.html">Computer Organization and Architecture: … ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fcompiler-construction-lexical-analysis-parsing-semantic-notes.html&amp;t=Compiler+Construction%3A+Lexical+Analysis%2C+Parsing%2C+Semantic+Analysis%2C+Intermediate+Code%2C+Code+Generation+and+Optimization%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

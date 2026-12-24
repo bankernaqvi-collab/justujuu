@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Paper; Introduction to Computing: History, Hardware, Software, Number Systems, Computer Security, Ethics and the Law: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on The Paper; Introduction to Computing: History, Hardware, Software, Number Systems, Computer Security, Ethics and the Law: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/the-paper-introduction-to-computing-history-hardware-notes">
+<meta property="og:title" content="The Paper; Introduction to Computing: History, Hardware, Software, Number Systems, Computer Security, Ethics and the Law: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on The Paper; Introduction to Computing: History, Hardware, Software, Number Systems, Computer Security, Ethics and the Law: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/the-paper-introduction-to-computing-history-hardware-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>The Paper; Introduction to Computing: History, Hardware, Software, Number Systems, Computer Security, Ethics and the Law: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="the-paper-introduction-to-computing-history-hardware.html#testmount">Test yourself</a><a class="btn ghost" href="the-paper-introduction-to-computing-history-hardware.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="the-two-papers-and-recent-trends-history-of-computing-from-t">The Two Papers and Recent Trends; History of Computing from the Abacus to Generative AI; Hardware: Processor, Memory, Storage, Ports and Displays; Software: System, Application, Open Source and Licences; Number Systems, Codes, Two's Complement, Floating Point and Bit Manipulation; Boolean Algebra and Logic Gates; Computer Security: the CIA Triad, Design Principles and Malware; Phishing and Social Engineering; Computer Ethics and Intellectual Property; Cyber Law in Pakistan (ETO 2002, PECA 2016 and the 2025 Amendment); the Computing Disciplines; IT in Pakistan; Generative AI; Questions of 2024, 2025 and 2026</h2><h3>The Two Papers</h3><p>Computer Science is an optional subject of <strong>200 marks</strong> in Group I, set as <strong>Paper I</strong> and <strong>Paper II</strong> of 100 marks each and three hours each. Each paper opens with <strong>20 MCQs</strong> (20 marks, 30 minutes, OMR sheet, no negative marks). Part II carries <strong>80 marks</strong>: four questions of 20 marks, two from each section. Until 2015 the subject was a single paper; the two-paper scheme dates from the revised syllabus of 2016.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Paper</strong></th>
+<th><strong>Section</strong></th>
+<th><strong>Syllabus Headings (and Sections of These Notes)</strong></th>
+</tr>
+<tr>
+<th>Paper I</th>
+<th>A (50 marks)</th>
+<th>Introduction to Computing (I); Programming Fundamentals (II); Object-Oriented Paradigm (III)</th>
+</tr>
+<tr>
+<th>Paper I</th>
+<th>B (50 marks)</th>
+<th>Algorithms and Data Structures (IV, V); Software Engineering (VI); Compiler Construction (VII)</th>
+</tr>
+<tr>
+<th>Paper II</th>
+<th>A (50 marks)</th>
+<th>Computer Organization and Architecture (VIII); Communications and Networks (IX); Operating Systems (X)</th>
+</tr>
+<tr>
+<th>Paper II</th>
+<th>B (50 marks)</th>
+<th>Database Systems (XI); Digital Image Processing (XII); Web Engineering and Technologies (XIII)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Recent Part II questions.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Year</strong></th>
+<th><strong>Paper</strong></th>
+<th><strong>Main Themes</strong></th>
+</tr>
+<tr>
+<th>2024</th>
+<th>I</th>
+<th>IT in Pakistan; virus, trojan and worm; LaTeX; programs (grades, rectangle, temperature, days in month); BFS with distances; Java Double methods; overriding and overloading; final classes; choice of sorting algorithms; recursive binary search; deletion in a doubly linked list; project management; test design; QA, QC and testing; regular expressions for dates, URLs, IP and e-mail addresses</th>
+</tr>
+<tr>
+<th>2024</th>
+<th>II</th>
+<th>RAM and ROM chip organisation; DRAM refresh; RAID; router queues; IP source routing; connection-oriented and connectionless service; I/O channels; buffering; scheduling of I/O-bound jobs; class B networks; ILP; SQL search conditions; ACID; transitive dependency; image transmission time; bit planes; SEO; cost estimation; jQuery</th>
+</tr>
+<tr>
+<th>2025</th>
+<th>I</th>
+<th>Generative AI; storage devices; two's complement; shallow and deep copy; const and static; pure virtual functions; C++ programs (series, matrices, complex numbers); stream operators; composition; self-balancing BSTs; Fibonacci; quicksort; planning phases; verification and validation; SPI; DFA; instruction scheduling; parse trees</th>
+</tr>
+<tr>
+<th>2025</th>
+<th>II</th>
+<th>Pipelines; cache; RISC and CISC; DNS, HTTP and web caching; CPI and MIPS; memory hierarchy; producer and consumer; two-level paging; SQL joins and subqueries; keys and indexes; redundancy in images; histogram equalisation; web requirements; encryption; three-tier architecture</th>
+</tr>
+<tr>
+<th>2026</th>
+<th>I</th>
+<th>Cloud file sharing; phishing; hardware selection; bit manipulation; arrays; pointers; abstract classes; inheritance or composition; overriding; binary search; complexity; postfix evaluation; maintenance; use cases; Agile; DFA for (a or b)*abb; lexemes and tokens; register allocation; lexical errors; requirements in conflict; data structure choice</th>
+</tr>
+<tr>
+<th>2026</th>
+<th>II</th>
+<th>CISC and RISC with hardwired and microprogrammed control; ILP, superscalar and multicore; TCP congestion and UDP; multilevel feedback queues; dependencies and normal forms in OLTP; morphology; edge detectors</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Trends.</strong> Paper I has moved from definitions to short programs, design choices and scenario questions; Paper II has moved to numerical problems (pipelines, caches, CPI, paging, image sizes) and, in 2026, to analytical essays without sub-parts. MCQs in 2026 were short scenarios. Every candidate should be able to write correct C++ and SQL, trace algorithms by hand, and work numerical problems step by step.</p><h3>Central Points</h3><ul>
+<li><strong>History:</strong> abacus; Napier (1617); Pascal (1642); Leibniz (1673); Jacquard loom (1804); <strong>Babbage</strong> Difference Engine (1822) and <strong>Analytical Engine</strong> (1837); <strong>Ada Lovelace</strong> notes (1843); <strong>Boole</strong> (1854); Hollerith (1890 census); <strong>Turing</strong> (1936); Zuse Z3 (1941); Colossus (1943); <strong>ENIAC</strong> (1946); <strong>von Neumann</strong> report on EDVAC (1945); transistor (1947); IC (1958); microprocessor Intel 4004 (1971); IBM PC (1981); World Wide Web (1989 to 1991); smartphones (2007); cloud, big data and AI; generative AI (2022 onward).</li>
+<li><strong>Generations:</strong> vacuum tubes, transistors, integrated circuits, microprocessors (VLSI), AI and parallel systems.</li>
+<li><strong>Hardware:</strong> CPU (ALU, control unit, registers), memory (RAM, ROM, cache), storage (HDD, <strong>SSD</strong>, optical, flash), I/O, motherboard and buses, <strong>PSU</strong> (powers all components), ports (<strong>USB</strong> for printers, scanners and cameras), displays (<strong>OLED</strong> gives the widest viewing angles and accurate colour).</li>
+<li><strong>Software:</strong> system software (OS such as <strong>Windows</strong>, utilities, drivers, translators) and application software; open source and proprietary; licences (GPL, MIT, Apache).</li>
+<li><strong>Number systems:</strong> binary, octal, decimal, hexadecimal; <strong>two's complement</strong> for signed integers; IEEE 754 floating point; BCD, excess-3, ASCII, Unicode (UTF-8); bit manipulation with AND, OR, XOR, NOT and shifts.</li>
+<li><strong>Security:</strong> confidentiality, integrity, availability; Saltzer and Schroeder principles (<strong>least privilege</strong>, <strong>complete mediation</strong>, open design, separation of privilege, psychological acceptability and others); malware (virus, <strong>worm</strong>, <strong>trojan</strong> (does not self-replicate), rootkit, ransomware, spyware); <strong>Creeper</strong> (1971) and <strong>Reaper</strong> (1972), the first antivirus; <strong>phishing</strong>.</li>
+<li><strong>Ethics and IPR:</strong> ACM Code of Ethics (2018); <strong>plagiarism</strong>; privacy; copyright, patents, trademarks, trade secrets; IPO Pakistan (2005).</li>
+<li><strong>Law in Pakistan:</strong> <strong>Electronic Transactions Ordinance 2002</strong> (legal recognition of electronic documents and signatures); <strong>Prevention of Electronic Crimes Act 2016</strong> (PECA), amended in <strong>2025</strong> (section 26A on false information; Social Media Protection and Regulatory Authority; National Cyber Crime Investigation Agency).</li>
+<li><strong>Disciplines:</strong> computer science, computer engineering, software engineering, information technology, information systems, cybersecurity, data science, bioinformatics (ACM and IEEE Computing Curricula 2020).</li>
+</ul><h3>1. History of Computing</h3><p><strong>Early aids.</strong> The abacus (Mesopotamia and China); Napier's bones and logarithms (1617); Oughtred's slide rule (about 1622); <strong>Pascal's</strong> adding machine, the Pascaline (1642); <strong>Leibniz's</strong> stepped reckoner (1673), which could multiply, and his work on binary arithmetic; <strong>Jacquard's</strong> loom (1804), controlled by punched cards.</p><p><strong>Charles Babbage and Ada Lovelace.</strong> Babbage (1791 to 1871) designed the <strong>Difference Engine</strong> (1822), to tabulate polynomials by the method of differences, and the <strong>Analytical Engine</strong> (from 1837), a general-purpose machine with a “store” (memory), a “mill” (processor), input by punched cards, conditional branches and loops: the logical design of a modern computer. Neither was completed in his lifetime. The Italian engineer L. F. Menabrea published a paper on the engine (1842), which <strong>Augusta Ada, Countess of Lovelace</strong>, translated with long notes (1843). Note G contains an algorithm to compute Bernoulli numbers, often called the first computer program. Her notes explain the role of the punched cards:</p><blockquote>
+<p><em>The distinctive characteristic of the Analytical Engine, and that which has rendered it possible to endow mechanism with such extensive faculties as bid fair to make this engine the executive right-hand of abstract algebra, is the introduction into it of the principle which Jacquard devised for regulating, by means of punched cards, the most complicated patterns in the fabrication of brocaded stuffs. It is in this that the distinction between the two engines lies. Nothing of the sort exists in the Difference Engine. We may say most aptly that the Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves.</em><sup><a href="#fn1" id="fr1">1</a></sup></p>
+</blockquote><p>and its limits, a passage Alan Turing later discussed as “Lady Lovelace's objection” to machine intelligence:</p><blockquote>
+<p><em>The Analytical Engine has no pretensions whatever to originate any thing. It can do whatever we know how to order it to perform. It can follow analysis; but it has no power of anticipating any analytical relations or truths. Its province is to assist us in making available what we are already acquainted with. This it is calculated to effect primarily and chiefly of course, through its executive faculties; but it is likely to exert an indirect and reciprocal influence on science itself in another manner. For, in so distributing and combining the truths and the formulæ of analysis, that they may become most easily and rapidly amenable to the mechanical combinations of the engine, the relations and the nature of many subjects in that science are necessarily thrown into new lights, and more profoundly investigated.</em><sup><a href="#fn2" id="fr2">2</a></sup></p>
+</blockquote><p>Babbage himself recorded the first statement of what programmers call “garbage in, garbage out”:</p><blockquote>
+<p><em>On two occasions I have been asked,—“Pray, Mr. Babbage, if you put into the machine wrong figures, will the right answers come out?” In one case a member of the Upper, and in the other a member of the Lower, House put this question. I am not able rightly to apprehend the kind of confusion of ideas that could provoke such a question. I did, however, explain the following property, which might in some measure approach towards an answer to it.</em><sup><a href="#fn3" id="fr3">3</a></sup></p>
+</blockquote><p><strong>George Boole</strong> (1815 to 1864) gave logic an algebraic form in <em>An Investigation of the Laws of Thought</em> (1854); in 1937 Claude Shannon showed that Boolean algebra describes switching circuits, the basis of digital logic (part 5).<sup><a href="#fn4" id="fr4">4</a></sup></p><p><strong>Tabulators and theory.</strong> <strong>Herman Hollerith</strong> built punched-card tabulators for the United States census of 1890; his company became <strong>IBM</strong> (1924). <strong>Alan Turing</strong> (1936) defined the <strong>Turing machine</strong> and computability, and showed that some problems (the halting problem) cannot be solved by any algorithm; Alonzo Church reached the same result with the lambda calculus.<sup><a href="#fn5" id="fr5">5</a></sup></p><p><strong>The first computers.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Machine</strong></th>
+<th><strong>Year and Place</strong></th>
+<th><strong>Significance</strong></th>
+</tr>
+<tr>
+<th>Z3</th>
+<th>1941, Berlin (Konrad Zuse)</th>
+<th>First working programmable, fully automatic digital computer (electromechanical, binary, floating point)</th>
+</tr>
+<tr>
+<th>Atanasoff-Berry Computer</th>
+<th>1942, Iowa State</th>
+<th>Electronic, binary, not programmable</th>
+</tr>
+<tr>
+<th>Colossus</th>
+<th>1943 to 1944, Bletchley Park (Tommy Flowers)</th>
+<th>Electronic, used to break German Lorenz ciphers; secret until the 1970s</th>
+</tr>
+<tr>
+<th>Harvard Mark I</th>
+<th>1944 (Howard Aiken, IBM)</th>
+<th>Electromechanical; separate storage of instructions and data gave the name Harvard architecture</th>
+</tr>
+<tr>
+<th>ENIAC</th>
+<th>1946, University of Pennsylvania (Eckert and Mauchly)</th>
+<th>First general-purpose electronic digital computer; 17,468 vacuum tubes; programmed by plugboards</th>
+</tr>
+<tr>
+<th>EDVAC report</th>
+<th>1945 (John von Neumann)</th>
+<th>Stored-program concept: instructions and data in the same memory (von Neumann architecture)</th>
+</tr>
+<tr>
+<th>Manchester Baby and EDSAC</th>
+<th>1948 and 1949, Manchester and Cambridge</th>
+<th>First stored-program computers to run</th>
+</tr>
+<tr>
+<th>UNIVAC I</th>
+<th>1951</th>
+<th>First commercial computer in the United States; predicted the 1952 election</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Generations.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Generation</strong></th>
+<th><strong>Period</strong></th>
+<th><strong>Technology and Examples</strong></th>
+</tr>
+<tr>
+<th>First</th>
+<th>1940s to 1950s</th>
+<th>Vacuum tubes; machine language; ENIAC, UNIVAC; magnetic drums</th>
+</tr>
+<tr>
+<th>Second</th>
+<th>1956 to 1963</th>
+<th>Transistors (invented 1947 at Bell Labs); assembly and early high-level languages (FORTRAN 1957, COBOL 1959); magnetic cores</th>
+</tr>
+<tr>
+<th>Third</th>
+<th>1964 to 1971</th>
+<th>Integrated circuits (Kilby and Noyce, 1958 to 1959); operating systems, time sharing; IBM System/360 (1964)</th>
+</tr>
+<tr>
+<th>Fourth</th>
+<th>1971 to present</th>
+<th>Microprocessors (Intel 4004, 1971); VLSI; personal computers (Apple II 1977, IBM PC 1981); GUIs; networks and the Internet</th>
+</tr>
+<tr>
+<th>Fifth</th>
+<th>1980s to present</th>
+<th>Parallel processing, AI, natural language, quantum research; smartphones, cloud, deep learning</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Milestones of the network age:</strong> ARPANET (1969); TCP/IP adopted on ARPANET (1 January 1983); the <strong>World Wide Web</strong> proposed by Tim Berners-Lee at CERN (1989) and opened to the public (1991); Google (1998); Wikipedia (2001); Facebook (2004); the iPhone (2007); Bitcoin (2009); AlexNet and the deep learning revolution (2012); the transformer architecture (2017); <strong>ChatGPT</strong> (November 2022) and the spread of generative AI.</p><p><strong>Computing history and modern architecture.</strong> The history shows a continuous influence on both hardware (stored program, memory hierarchy, Harvard caches) and software (languages, operating systems), so “both” is the answer to the MCQ of 2026.</p><h3>2. Hardware</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Component</strong></th>
+<th><strong>Function and Key Facts</strong></th>
+</tr>
+<tr>
+<th>CPU (processor)</th>
+<th>Executes instructions; ALU (arithmetic and logic), control unit (fetch, decode, execute), registers (PC, IR, MAR, MDR, accumulator, general registers); clock rate in GHz; cores and threads; cache levels L1, L2, L3</th>
+</tr>
+<tr>
+<th>Main memory (RAM)</th>
+<th>Volatile, random access; DRAM (capacitors, needs refresh, dense, cheap) and SRAM (flip-flops, fast, used for cache); DDR4 and DDR5 modules</th>
+</tr>
+<tr>
+<th>ROM and firmware</th>
+<th>Non-volatile; PROM, EPROM, EEPROM, flash; holds BIOS or UEFI firmware for boot (POST, boot loader)</th>
+</tr>
+<tr>
+<th>Secondary storage</th>
+<th>HDD (magnetic platters, seek time plus rotational latency, cheap per GB); SSD (flash memory, no moving parts, fastest access, more costly per GB); optical (CD 700 MB, DVD 4.7 GB, Blu-ray 25 GB); USB flash drives and memory cards; magnetic tape for archives</th>
+</tr>
+<tr>
+<th>Motherboard and buses</th>
+<th>Connects CPU, memory and devices; chipset; system bus (address, data, control); PCIe expansion slots; M.2 slots for NVMe SSDs</th>
+</tr>
+<tr>
+<th>Power supply unit (PSU)</th>
+<th>Converts AC mains to regulated DC (12 V, 5 V, 3.3 V) for all components (MCQ of 2024, A); rated in watts and efficiency (80 Plus)</th>
+</tr>
+<tr>
+<th>Input devices</th>
+<th>Keyboard, mouse, scanner, microphone, camera, touch screen, biometric readers</th>
+</tr>
+<tr>
+<th>Output devices</th>
+<th>Monitor, printer (laser, inkjet, dot matrix, 3D), speakers, projector</th>
+</tr>
+<tr>
+<th>Ports and connectors</th>
+<th>USB (printers, scanners, cameras and most peripherals, MCQ of 2024, A; USB-C), HDMI and DisplayPort (digital video and audio), VGA (analogue video), Ethernet RJ-45, audio jacks, Thunderbolt</th>
+</tr>
+<tr>
+<th>Graphics processing unit (GPU)</th>
+<th>Massively parallel processor for graphics and, now, AI training</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Displays.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Technology</strong></th>
+<th><strong>How It Works</strong></th>
+<th><strong>Features</strong></th>
+</tr>
+<tr>
+<th>CRT</th>
+<th>Electron beam excites phosphor on glass</th>
+<th>Heavy, high power, good viewing angles, obsolete</th>
+</tr>
+<tr>
+<th>LCD (TN, VA, IPS) with LED backlight</th>
+<th>Liquid crystals modulate light from a backlight</th>
+<th>Thin, cheap; IPS gives good angles and colour; TN is fast but narrow</th>
+</tr>
+<tr>
+<th>OLED</th>
+<th>Each pixel is an organic diode that emits its own light</th>
+<th>True blacks, infinite contrast, the widest viewing angles and accurate colour (MCQ of 2024, B); risk of burn-in</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Comparison of storage devices (2025, Q.2(b)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Device</strong></th>
+<th><strong>Speed (sequential, typical)</strong></th>
+<th><strong>Capacity (typical)</strong></th>
+<th><strong>Access Time</strong></th>
+<th><strong>Cost per GB</strong></th>
+</tr>
+<tr>
+<th>Registers and cache (SRAM)</th>
+<th>Fastest</th>
+<th>Bytes to MB</th>
+<th>Under 1 to 10 ns</th>
+<th>Highest</th>
+</tr>
+<tr>
+<th>Main memory (DRAM)</th>
+<th>Tens of GB per second</th>
+<th>8 to 64 GB in PCs</th>
+<th>About 50 to 100 ns</th>
+<th>High</th>
+</tr>
+<tr>
+<th>NVMe SSD</th>
+<th>3 to 7 GB per second</th>
+<th>0.5 to 4 TB</th>
+<th>About 0.02 to 0.1 ms</th>
+<th>Moderate</th>
+</tr>
+<tr>
+<th>SATA SSD</th>
+<th>About 0.5 GB per second</th>
+<th>0.25 to 4 TB</th>
+<th>About 0.1 ms</th>
+<th>Moderate</th>
+</tr>
+<tr>
+<th>HDD</th>
+<th>0.1 to 0.25 GB per second</th>
+<th>1 to 20 TB</th>
+<th>5 to 10 ms (seek and rotation)</th>
+<th>Low</th>
+</tr>
+<tr>
+<th>Optical disc</th>
+<th>Under 0.05 GB per second</th>
+<th>0.7 to 100 GB</th>
+<th>About 100 ms</th>
+<th>Very low per disc</th>
+</tr>
+<tr>
+<th>Magnetic tape</th>
+<th>Fast sequential, slow random</th>
+<th>Several TB per cartridge</th>
+<th>Seconds to minutes</th>
+<th>Lowest</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>The pattern is the <strong>memory hierarchy</strong>: speed and cost per byte fall as capacity rises (Section VIII). For the fastest data access (MCQ of 2026), an <strong>SSD</strong> is the answer (the paper printed “SDD”).</p><p><strong>Choice of hardware for an office (2026, Q.2(c)).</strong> Explain to staff: the processor (cores, clock, generation; an Intel Core i5 or AMD Ryzen 5 class for office work), RAM (16 GB for multitask work), storage (SSD of at least 512 GB for speed, with backup), display (IPS, Full HD or better, eye comfort), network (Gigabit Ethernet, Wi-Fi 6), ports (USB-C, HDMI), power (UPS for outages), operating system and licences, security (TPM chip, encryption), warranty and energy use; match the specification to the tasks (office, design, programming, data).</p><h3>3. Software</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Type</strong></th>
+<th><strong>Examples</strong></th>
+<th><strong>Role</strong></th>
+</tr>
+<tr>
+<th>Operating system</th>
+<th>Windows, Linux, macOS, Android, iOS</th>
+<th>Manages hardware and resources; platform for applications (Windows is system software, MCQ of 2024, A)</th>
+</tr>
+<tr>
+<th>Utilities</th>
+<th>Antivirus, backup, disk cleanup, compression</th>
+<th>Maintain and protect the system</th>
+</tr>
+<tr>
+<th>Device drivers</th>
+<th>Printer and graphics drivers</th>
+<th>Let the OS control hardware</th>
+</tr>
+<tr>
+<th>Language translators</th>
+<th>Compilers, interpreters, assemblers</th>
+<th>Convert source code to machine code (Section VII)</th>
+</tr>
+<tr>
+<th>Application software</th>
+<th>Office suites, browsers (Google Chrome), Photoshop, ERP, games</th>
+<th>Serve user tasks</th>
+</tr>
+<tr>
+<th>Firmware</th>
+<th>BIOS, UEFI, router firmware</th>
+<th>Software in ROM or flash on hardware</th>
+</tr>
+<tr>
+<th>Middleware</th>
+<th>Database drivers, message queues, web servers</th>
+<th>Connect applications and services</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Licences.</strong> <strong>Proprietary</strong> software keeps source code closed (Windows, Microsoft Office). <strong>Free and open-source software</strong> (FOSS) gives users the freedom to run, study, change and share it (Richard Stallman, the GNU Project 1983, Free Software Foundation 1985; the Open Source Initiative 1998). Licences: <strong>GPL</strong> (copyleft: derivative works must remain GPL; Linux kernel), <strong>LGPL</strong>, <strong>MIT</strong> and <strong>BSD</strong> (permissive), <strong>Apache 2.0</strong> (permissive with patent grant). Use of open-source components with known vulnerabilities risks <strong>security breaches and compliance problems</strong> (MCQ of 2026, A), which is why organisations keep a software bill of materials and patch dependencies.</p><p><strong>Document processors (2024, Q.2(c)).</strong> <strong>LaTeX</strong> (Leslie Lamport, 1984, on Donald Knuth's TeX, 1978) is a markup system: the author writes plain text with commands and compiles it to PDF. <em>Pros:</em> excellent typesetting of mathematics; automatic numbers for sections and figures, cross-references, bibliographies (BibTeX); consistent styles; plain text suits version control; free; the standard for scientific journals and theses. <em>Cons:</em> steep learning curve; not WYSIWYG; errors can be cryptic; tables and figure placement can be awkward; collaboration with non-users is harder (though Overleaf helps). <strong>Word processors</strong> (Microsoft Word, Google Docs) are WYSIWYG, easy, with track changes and real-time collaboration, but weaker in equations and long-document consistency. <strong>Markdown</strong> is simple for web and notes but limited in layout.</p><h3>4. Number Systems and Codes</h3><p><strong>Positional systems.</strong> A number in base b: d(n)…d(1)d(0) = Σ d(i) × b<sup>i</sup>. Binary (base 2), octal (base 8), decimal (base 10), hexadecimal (base 16, digits 0 to 9 and A to F).</p><p><strong>Conversions.</strong> Decimal to binary: repeated division by 2, with the remainders read upward. 156 ÷ 2 gives remainders 0, 0, 1, 1, 1, 0, 0, 1, so 156 = 10011100₂. Binary to hexadecimal: group four bits from the right: 1001 1100 = 9C₁₆. Binary to octal: group three bits: 10 011 100 = 234₈. Fractions: repeated multiplication by 2 (0.625 = 0.101₂).</p><p><strong>Signed integers.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Representation</strong></th>
+<th><strong>Rule (8 bits)</strong></th>
+<th><strong>Example −5 and Remarks</strong></th>
+</tr>
+<tr>
+<th>Sign and magnitude</th>
+<th>Leftmost bit is the sign; the other bits give the magnitude</th>
+<th>10000101; two zeros (+0 and −0); awkward arithmetic</th>
+</tr>
+<tr>
+<th>One's complement</th>
+<th>Invert all bits of the positive number</th>
+<th>11111010; two zeros; end-around carry</th>
+</tr>
+<tr>
+<th>Two's complement</th>
+<th>Invert all bits and add 1</th>
+<th>11111011; one zero; range −128 to +127; addition and subtraction use the same circuit</th>
+</tr>
+<tr>
+<th>Excess-K (biased)</th>
+<th>Add a bias K (127 for IEEE single exponents)</th>
+<th>−5 + 127 = 122 = 01111010</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Two's complement (2025, Q.2(c)).</strong> In an n-bit two's complement system, the leftmost bit has weight −2^(n−1) and the others their usual positive weights, so 11111011 = −128 + 64 + 32 + 16 + 8 + 2 + 1 = −5. To negate a number, invert the bits and add 1 (or copy bits from the right up to the first 1 (inclusive), then invert the rest). <strong>Subtraction</strong> becomes addition: 7 − 5 = 7 + (−5): 00000111 + 11111011 = 1 00000010; the carry out is discarded, which leaves 00000010 = 2. <strong>Overflow</strong> occurs when two numbers of the same sign give a result of the opposite sign (for example 100 + 50 in 8 bits gives 10010110 = −106), detected when the carry into the sign bit differs from the carry out. <strong>Uses:</strong> integer arithmetic in all modern processors (int in C and Java), simple ALU design, a single zero, sign extension (copy the sign bit to widen a number).</p><p><strong>Floating point (IEEE 754).</strong> Single precision: 1 sign bit, 8 exponent bits (bias 127), 23 fraction bits; value = (−1)<sup>s</sup> × 1.f × 2^(e − 127). Example: −6.5 = −110.1₂ = −1.101 × 2²: s = 1, e = 129 = 10000001, f = 10100…0, so the word is C0D00000₁₆. Double precision uses 1, 11 and 52 bits (bias 1023). Special values: zero, infinity, NaN, denormals. Round-off errors: 0.1 has no exact binary form, so 0.1 + 0.2 ≠ 0.3 exactly.</p><p><strong>Codes.</strong> <strong>BCD</strong> (each decimal digit in 4 bits: 59 = 0101 1001); <strong>excess-3</strong> (BCD plus 3, self-complementing); <strong>Gray code</strong> (successive values differ in one bit; used in encoders); <strong>ASCII</strong> (7 bits, 128 characters; 'A' = 65, 'a' = 97, '0' = 48); <strong>Unicode</strong> (over 149,000 characters) with <strong>UTF-8</strong> (1 to 4 bytes, ASCII-compatible), UTF-16; parity bits and Hamming codes for error detection and correction. For transmission and storage in networks, plain <strong>binary</strong> is the most efficient encoding (MCQ of 2024, B).</p><p><strong>Bit manipulation (2026, Q.3(a)).</strong> Bit manipulation means the direct use of bitwise operators on the binary representation of data: AND (&amp;), OR (|), XOR (^), NOT (~), left shift (&lt;&lt;) and right shift (&gt;&gt;). <strong>Why:</strong> speed (single machine instructions), compact storage (flags, bit sets, bitmaps), low-level work (device registers, network headers, graphics), cryptography and hashing, and some algorithms (subsets, parity). <strong>Examples:</strong></p><ul>
+<li>Test whether x is odd: (x &amp; 1) == 1.</li>
+<li>Set, clear and toggle bit k: x = x OR (1 &lt;&lt; k), written with the compound OR operator; x &amp;= ~(1 &lt;&lt; k); x ^= (1 &lt;&lt; k).</li>
+<li>Multiply or divide by 2<sup>k</sup>: x &lt;&lt; k and x &gt;&gt; k (for non-negative x).</li>
+<li>Test for a power of two: x &gt; 0 &amp;&amp; (x &amp; (x − 1)) == 0.</li>
+<li>Swap without a temporary: a ^= b; b ^= a; a ^= b.</li>
+<li>Count set bits (Kernighan): while (x) { x &amp;= x − 1; count++; }.</li>
+<li>File permission flags in Unix: r = 4, w = 2, x = 1, so chmod 755 gives rwxr-xr-x.</li>
+</ul><h3>5. Boolean Algebra and Logic Gates</h3><p>Boole set out the aim of his treatise in these words:</p><blockquote>
+<p><em>The design of the following treatise is to investigate the fundamental laws of those operations of the mind by which reasoning is performed; to give expression to them in the symbolical language of a Calculus, and upon this foundation to establish the science of Logic and construct its method; to make that method itself the basis of a general method for the application of the mathematical doctrine of Probabilities; and, finally, to collect from the various elements of truth brought to view in the course of these inquiries some probable intimations concerning the nature and constitution of the human mind.</em><sup><a href="#fn6" id="fr6">6</a></sup></p>
+</blockquote><p><strong>Laws:</strong> identity (A + 0 = A, A · 1 = A); null (A + 1 = 1, A · 0 = 0); idempotent (A + A = A); complement (A + A′ = 1, A · A′ = 0); commutative, associative, distributive (A + B·C = (A + B)(A + C)); absorption (A + A·B = A); <strong>De Morgan</strong> ((A·B)′ = A′ + B′; (A + B)′ = A′·B′).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Gate</strong></th>
+<th><strong>Expression</strong></th>
+<th><strong>Output 1 When</strong></th>
+</tr>
+<tr>
+<th>AND</th>
+<th>A · B</th>
+<th>Both inputs are 1</th>
+</tr>
+<tr>
+<th>OR</th>
+<th>A + B</th>
+<th>At least one input is 1</th>
+</tr>
+<tr>
+<th>NOT</th>
+<th>A′</th>
+<th>Input is 0</th>
+</tr>
+<tr>
+<th>NAND</th>
+<th>(A · B)′</th>
+<th>Not both 1 (universal gate)</th>
+</tr>
+<tr>
+<th>NOR</th>
+<th>(A + B)′</th>
+<th>Both 0 (universal gate)</th>
+</tr>
+<tr>
+<th>XOR</th>
+<th>A ⊕ B = A′B + AB′</th>
+<th>Inputs differ (sum bit of a half adder)</th>
+</tr>
+<tr>
+<th>XNOR</th>
+<th>(A ⊕ B)′</th>
+<th>Inputs are equal</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Circuits.</strong> A <strong>half adder</strong> gives sum = A ⊕ B and carry = A · B; a <strong>full adder</strong> adds three bits (sum = A ⊕ B ⊕ Cin; carry = AB + Cin(A ⊕ B)); a ripple-carry adder chains full adders. Multiplexers, decoders, flip-flops (SR, D, JK, T) and registers build the processor (Section VIII). <strong>Karnaugh maps</strong> simplify expressions: F = Σm(0, 1, 2, 3, 6, 7) on three variables A, B, C simplifies to F = A′ + B.</p><h3>6. Computer Security</h3><p><strong>The CIA triad.</strong> <strong>Confidentiality</strong> (only authorised access: encryption, access control); <strong>integrity</strong> (data not altered without authority: hashes, digital signatures); <strong>availability</strong> (systems work when needed: redundancy, backups, DDoS defence). Added concepts: authentication, authorisation, accountability (audit), non-repudiation.</p><p><strong>Design principles of Saltzer and Schroeder (1975).</strong><sup><a href="#fn7" id="fr7">7</a></sup></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Principle</strong></th>
+<th><strong>Explanation and Example</strong></th>
+</tr>
+<tr>
+<th>Economy of mechanism</th>
+<th>Keep the design small and simple so it can be checked</th>
+</tr>
+<tr>
+<th>Fail-safe defaults</th>
+<th>Base access on permission rather than exclusion; deny by default</th>
+</tr>
+<tr>
+<th>Complete mediation</th>
+<th>Check every access to every object for authority, not only the first; banking sites that ask for re-login after a timeout apply it (MCQ of 2024, C)</th>
+</tr>
+<tr>
+<th>Open design</th>
+<th>Security should not depend on secrecy of the design (Kerckhoffs principle); keys stay secret</th>
+</tr>
+<tr>
+<th>Separation of privilege</th>
+<th>Require two keys or conditions (two-factor authentication, two-person rule)</th>
+</tr>
+<tr>
+<th>Least privilege</th>
+<th>Give each user and program only the rights its task needs; an administrator who withholds root access unless the job needs it applies it (MCQ of 2024, A)</th>
+</tr>
+<tr>
+<th>Least common mechanism</th>
+<th>Minimise mechanisms shared among users</th>
+</tr>
+<tr>
+<th>Psychological acceptability</th>
+<th>Security must be easy to use, or users bypass it</th>
+</tr>
+<tr>
+<th>Work factor</th>
+<th>Make attacks cost more than the gain</th>
+</tr>
+<tr>
+<th>Compromise recording</th>
+<th>Record breaches reliably (logs, audit trails) even if they cannot be prevented</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Malware (2024, Q.2(b)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Type</strong></th>
+<th><strong>How It Works</strong></th>
+<th><strong>Self-Replication and Examples</strong></th>
+</tr>
+<tr>
+<th>Virus</th>
+<th>Attaches to a host program or document and runs when the host runs; needs user action to spread</th>
+<th>Yes, through infected files; macro viruses; CIH (1998)</th>
+</tr>
+<tr>
+<th>Worm</th>
+<th>Standalone program that spreads by itself across networks through vulnerabilities</th>
+<th>Yes, without a host or user action; Morris worm (1988), WannaCry (2017)</th>
+</tr>
+<tr>
+<th>Trojan horse</th>
+<th>Disguised as useful software; opens a backdoor, steals data (passwords, banking details) or installs other malware</th>
+<th>No: it does not replicate or infect other files (MCQ of 2024, B); remote access trojans; Zeus banking trojan</th>
+</tr>
+<tr>
+<th>Rootkit</th>
+<th>Hides itself and other malware deep in the OS or firmware with high privileges</th>
+<th>No; detected by integrity checks and boot-time scans</th>
+</tr>
+<tr>
+<th>Ransomware</th>
+<th>Encrypts files and demands payment</th>
+<th>Some spread as worms (WannaCry)</th>
+</tr>
+<tr>
+<th>Spyware and keyloggers</th>
+<th>Record activity and keystrokes</th>
+<th>Usually no</th>
+</tr>
+<tr>
+<th>Adware</th>
+<th>Shows unwanted ads</th>
+<th>No</th>
+</tr>
+<tr>
+<th>Botnet</th>
+<th>Network of infected machines under remote command for DDoS and spam</th>
+<th>Spread by worms or trojans</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>The first program that copied itself across a network, <strong>Creeper</strong> (1971, on ARPANET), printed “I'm the creeper, catch me if you can”; <strong>Reaper</strong> (1972) was written to find and delete it, the first antivirus program (MCQ of 2024, B). The main purpose of a trojan is to give attackers unauthorised access, often to steal passwords and banking details (MCQ of 2025, A, doubtful because trojans also delete and corrupt data).</p><p><strong>Defences:</strong> updated OS and software (patches); antivirus and endpoint detection; firewalls; least privilege; backups (3-2-1 rule); user awareness; e-mail filtering; application allow-lists; network segmentation; multi-factor authentication.</p><p><strong>Phishing and social engineering (2026, Q.2(b)).</strong> An e-mail that asks for banking details is likely <strong>phishing</strong>: a fraudulent message that impersonates a trusted body to steal credentials, money or install malware. <strong>Risks:</strong> loss of money, identity theft, account takeover, malware, data breach of the organisation. <strong>Signs:</strong> urgency or threats; mismatched sender address or links (hover to see the real URL); misspelt words; requests for PINs, passwords or OTPs (banks never ask for these by e-mail); unexpected attachments. <strong>Response:</strong> do not click links or open attachments; do not reply; verify through the official number or website; report to the IT team, the bank and the <strong>FIA Cyber Crime Wing</strong> (now the National Cyber Crime Investigation Agency); delete; if details were shared, change passwords, block cards, enable two-factor authentication. Variants: <strong>spear phishing</strong> (targeted), <strong>whaling</strong> (executives), <strong>smishing</strong> (SMS), <strong>vishing</strong> (voice), <strong>pharming</strong> (DNS poisoning).</p><h3>7. Computer Ethics and Intellectual Property</h3><p><strong>Ethics.</strong> The <strong>ACM Code of Ethics and Professional Conduct (2018)</strong> asks computing professionals to contribute to society and human well-being, avoid harm, be honest and trustworthy, be fair and not discriminate, respect the work required to produce new ideas and creative works, respect privacy, and honour confidentiality. Issues: <strong>plagiarism</strong> and the copy of code (a major ethical concern for programmers, MCQ of 2026, B); privacy and surveillance; algorithmic bias; job displacement; the digital divide; misinformation; security responsibility; environmental cost of computing; accessibility.</p><p><strong>Intellectual property.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Right</strong></th>
+<th><strong>Protects</strong></th>
+<th><strong>Pakistani Law and Term</strong></th>
+</tr>
+<tr>
+<th>Copyright</th>
+<th>Original works: software code, documentation, books, music</th>
+<th>Copyright Ordinance 1962 (amended 2000, with software as literary work); life of author plus 50 years</th>
+</tr>
+<tr>
+<th>Patent</th>
+<th>Inventions that are new, inventive and industrially applicable</th>
+<th>Patents Ordinance 2000; 20 years; computer programs as such are not patentable in Pakistan</th>
+</tr>
+<tr>
+<th>Trademark</th>
+<th>Brand names, logos</th>
+<th>Trade Marks Ordinance 2001; renewable every 10 years</th>
+</tr>
+<tr>
+<th>Industrial design</th>
+<th>Appearance of products</th>
+<th>Registered Designs Ordinance 2000</th>
+</tr>
+<tr>
+<th>Trade secret</th>
+<th>Confidential business information (source code, algorithms)</th>
+<th>Contract and confidentiality law</th>
+</tr>
+<tr>
+<th>Layout designs of integrated circuits</th>
+<th>Chip layouts</th>
+<th>Registered Layout-Designs of Integrated Circuits Ordinance 2000</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">The <strong>Intellectual Property Organization of Pakistan</strong> (IPO-Pakistan, 2005; under the IPO Act 2012) administers these rights. Software licences (part 3) and open-source licences rest on copyright.</p><h3>8. Cyber Law in Pakistan</h3><p><strong>The Electronic Transactions Ordinance 2002 (ETO).</strong> The ETO gives legal effect to electronic documents, records and signatures and created the Electronic Certification Accreditation Council. Its basic provisions read:</p><blockquote>
+<p><em>3. Legal recognition of electronic forms. —No document, record, information, communication or transaction shall be denied legal recognition, admissibility, effect, validity, proof or enforceability on the ground that it is in electronic form and has not been attested by any witness.</em></p>
+<p><em>4. Requirement for writing:—The requirement under any law for any document, record, information, communication or transaction to be in written form shall be deemed satisfied where the document, record, information communication or transaction is in electronic form, if the same is accessible so as to be usable for subsequent reference.</em><sup><a href="#fn8" id="fr8">8</a></sup></p>
+<p><em>7. Legal recognition of electronic signatures:—The requirement under any law for affixation of signatures shall be deemed satisfied where electronic signatures or advanced electronic signature are applied.</em><sup><a href="#fn9" id="fr9">9</a></sup></p>
+</blockquote><p><strong>The Prevention of Electronic Crimes Act 2016 (PECA).</strong> PECA defines cyber offences and procedures. Main offences: unauthorised access to an information system or data (section 3); unauthorised copy or transmission of data (section 4); interference with an information system or data (section 5); offences against critical infrastructure (sections 6 to 8); glorification of offences and cyber terrorism (sections 9 and 10); electronic forgery and fraud (sections 13 and 14); the supply of devices for offences (section 15); unauthorised use of identity information (section 16); unauthorised issue of SIM cards (section 17); offences against the dignity and modesty of a natural person (sections 20 and 21); child pornography (section 22); malicious code (section 23); cyber stalking (section 24); spamming (section 25); spoofing (section 26). The <strong>FIA</strong> was the investigation agency, with special courts. The <strong>PECA (Amendment) Act 2025</strong> (assented in January 2025) added <strong>section 26A</strong>, which punishes the intentional dissemination of false or fake information likely to cause fear, panic, disorder or unrest, with up to three years of imprisonment, a fine of up to two million rupees, or both; created the <strong>Social Media Protection and Regulatory Authority</strong> (SMPRA) with powers to register platforms and block or remove content, <strong>Social Media Protection Tribunals</strong>, and the <strong>National Cyber Crime Investigation Agency</strong> (NCCIA), which replaced the FIA Cyber Crime Wing. Journalists and rights groups criticised the amendment as a threat to free speech.<sup><a href="#fn10" id="fr10">10</a></sup></p><p><strong>Other laws and bodies:</strong> the Pakistan Telecommunication (Re-organization) Act 1996 and the <strong>PTA</strong>; the <strong>Digital Nation Pakistan Act 2025</strong>; the draft Personal Data Protection Bill; the National Cyber Security Policy (2021); the <strong>Pakistan Software Export Board</strong> (PSEB, 1995); the National Information Technology Board (NITB).</p><h3>9. The Computing Disciplines</h3><p class="inl">The ACM and IEEE Computer Society publish curriculum guidelines (Computing Curricula 2005 and <strong>CC2020</strong>, with CS2023 for computer science):</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Discipline</strong></th>
+<th><strong>Focus</strong></th>
+</tr>
+<tr>
+<th>Computer science (CS)</th>
+<th>Theory, algorithms, programming, systems; the widest range from foundations to AI</th>
+</tr>
+<tr>
+<th>Computer engineering (CE)</th>
+<th>Hardware and software design of computer systems: digital logic, embedded systems, architecture</th>
+</tr>
+<tr>
+<th>Software engineering (SE)</th>
+<th>Systematic development and maintenance of large, reliable software: processes, requirements, design, testing, quality</th>
+</tr>
+<tr>
+<th>Information technology (IT)</th>
+<th>Selection, deployment, integration and administration of computing infrastructure for organisations: networks, systems, support</th>
+</tr>
+<tr>
+<th>Information systems (IS)</th>
+<th>Use of information technology to meet business goals: systems analysis, databases, management</th>
+</tr>
+<tr>
+<th>Cybersecurity</th>
+<th>Protection of systems, networks and data</th>
+</tr>
+<tr>
+<th>Data science</th>
+<th>Extraction of knowledge from data: statistics, machine learning, big data</th>
+</tr>
+<tr>
+<th>Bioinformatics</th>
+<th>Application of computing to biological data: sequence analysis, genomics, protein structure</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>In Pakistan, the <strong>Higher Education Commission</strong> and the <strong>National Computing Education Accreditation Council</strong> (NCEAC) accredit computing degrees on these models.</p><h3>10. IT in Pakistan (2024, Q.2(a))</h3><p><strong>The question.</strong> Discuss how information technology may develop in Pakistan and how it may affect daily life.</p><p><strong>Model answer in outline.</strong> (1) <em>Present position:</em> IT and IT-enabled services exports of about 3.2 billion dollars in FY2023-24, with growth each year; one of the largest freelancer communities in the world; about 190 million cellular and over 140 million broadband subscribers (PTA, 2024); software parks (Arfa Software Technology Park, Lahore, 2009; NASTP); PSEB, Ignite, NITB; Digital Pakistan Policy (2018); E-Pakistan pillar of Uraan Pakistan (2024). (2) <em>Development paths:</em> broadband and 5G rollout; cloud and data centres; e-government (NADRA, FBR IRIS, e-Khidmat, Pak Identity); fintech (Raast instant payments, 2021; mobile wallets JazzCash and Easypaisa); e-commerce; education technology; health (telemedicine, Sehat Kahani); agriculture (precision farming); AI policy (National AI Policy 2025); start-ups and venture capital; semiconductor design. (3) <em>Effects on daily life:</em> digital payments, online shopping and ride-hailing; remote and freelance work; online learning; e-government services from home; health advice by phone; social media and news; smart cities and safe city systems (Lahore, Islamabad). (4) <em>Challenges:</em> the digital divide (rural areas, women; mobile internet use gender gap), costly devices and data, power outages, internet shutdowns and slowdowns, cybercrime, weak data protection law, skills gap, brain drain, taxation of IT. (5) <em>Recommendations:</em> universal broadband, digital literacy, data protection law, stable IT policy, incentives for exports, research and STEM education. (6) <em>Conclusion:</em> IT can transform the economy and daily life if access and trust are secured.</p><h3>11. Generative AI (2025, Q.2(a))</h3><p><strong>Definition.</strong> Generative AI produces new content (text, images, audio, code, video) by learning patterns from large datasets; examples are large language models (LLMs) based on the <strong>transformer</strong> (2017), such as ChatGPT, Claude and Gemini; image models (diffusion models such as DALL-E and Stable Diffusion); code assistants (GitHub Copilot).</p><p><strong>Benefits with examples:</strong> productivity (drafts, summaries, translation); education (personal tutors); health (medical notes, drug discovery: AlphaFold for protein structures); software development (code generation and testing); accessibility (speech to text, text to speech); creativity (design, music); customer service; research (literature review, data analysis); Urdu and regional language tools.</p><p><strong>Challenges:</strong> misinformation and <strong>deepfakes</strong> (election manipulation); “hallucinations” (confident but false output); bias from training data; privacy and data protection; copyright disputes over training data; plagiarism and academic integrity; job displacement; security (phishing at scale, malware generation); concentration of power in a few firms; energy use; accountability. <strong>Governance:</strong> EU AI Act (2024); UNESCO Recommendation on the Ethics of AI (2021); Pakistan National AI Policy (2025); watermarks and content provenance; human oversight.</p><h3>12. Cloud File Sharing (2026, Q.2(a))</h3><p>When e-mail limits attachments (often 20 to 25 MB), the team should use <strong>cloud storage and file sharing</strong> (Google Drive, OneDrive, Dropbox, SharePoint) or a secure file transfer service. <strong>How it solves the problem:</strong> files are uploaded once to a server and shared by a link or by permission; recipients download or edit in the browser; size limits are much larger; version history and real-time collaboration avoid duplicate copies; access can be restricted (view, comment, edit), protected by passwords and expiry dates, and revoked; encryption in transit (TLS) and at rest protects data; synchronisation keeps copies current across devices. Alternatives: an organisation file server or NAS with VPN access; SFTP; peer-to-peer tools. Cautions: classify sensitive data; follow policy and data protection law; enable multi-factor authentication.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Two papers of 100 marks; 20 MCQs each; four questions of 20 marks, two from each section.</p>
+<p>- History: Pascal, Leibniz, Jacquard, Babbage, Lovelace (extracts), Boole, Hollerith, Turing, Z3, Colossus, ENIAC, von Neumann, generations, the Web, generative AI.</p>
+<p>- Hardware: CPU, RAM and ROM, storage comparison, PSU (MCQ of 2024), USB (MCQ of 2024), OLED (MCQ of 2024), SSD fastest (MCQ of 2026).</p>
+<p>- Software: system (Windows, MCQ of 2024) and application; licences; open-source risks (MCQ of 2026); LaTeX.</p>
+<p>- Number systems: conversions, two's complement, IEEE 754, codes, binary most efficient (MCQ of 2024), bit manipulation.</p>
+<p>- Boolean algebra (Boole extract), gates, adders, K-maps.</p>
+<p>- Security: CIA, Saltzer and Schroeder (least privilege and complete mediation, MCQs of 2024), malware table (trojan, MCQ of 2024), Creeper and Reaper (MCQ of 2024), phishing.</p>
+<p>- Ethics (plagiarism, MCQ of 2026) and IPR in Pakistan.</p>
+<p>- Law: ETO 2002 (ss. 3, 4, 7), PECA 2016 and the 2025 amendment.</p>
+<p>- Disciplines (CC2020); IT in Pakistan; generative AI; cloud sharing.</p>
+<p><strong>Remember:</strong> <em>in essay questions on IT, AI or security, give Pakistani data and laws as well as general principles.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>IT in Pakistan</strong> (2024 P-I, Q.2(a)): part 10.</li>
+<li><strong>Virus, trojan and worm</strong> (2024 P-I, Q.2(b)): part 6.</li>
+<li><strong>LaTeX against other document processors</strong> (2024 P-I, Q.2(c)): part 3.</li>
+<li><strong>Generative AI</strong> (2025 P-I, Q.2(a)): part 11.</li>
+<li><strong>Storage devices</strong> (2025 P-I, Q.2(b)): part 2.</li>
+<li><strong>Two's complement</strong> (2025 P-I, Q.2(c)): part 4.</li>
+<li><strong>Cloud file sharing; phishing; hardware selection</strong> (2026 P-I, Q.2): parts 12, 6 and 2.</li>
+<li><strong>Bit manipulation</strong> (2026 P-I, Q.3(a)): part 4.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The dates and details in the history tables (Z3, ABC, Colossus, Mark I, ENIAC tube count, EDSAC, UNIVAC) and the generation boundaries.</li>
+<li>The typical speeds, capacities, access times and relative costs in the storage table.</li>
+<li>The Saltzer and Schroeder principles are paraphrased; the Creeper message is from secondary accounts.</li>
+<li>The PECA section numbers of 2016 and the Pakistani IP ordinances and their terms.</li>
+<li>The IT export, subscriber and freelancer figures, the National AI Policy date, and the Digital Nation Pakistan Act.</li>
+<li>The publisher details of the Lovelace and Boole extracts were taken from the Gutenberg title pages.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>A. A. Lovelace, Notes by the Translator, Note A, in L. F. Menabrea, Sketch of the Analytical Engine Invented by Charles Babbage, Esq., translated by A. A. L. (London: Richard and John E. Taylor, 1843; from Scientific Memoirs, vol. III); public-domain text, Project Gutenberg eBook #75107.</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>A. A. Lovelace, Notes by the Translator, Note G, in Menabrea, Sketch of the Analytical Engine (1843); public-domain text, Project Gutenberg eBook #75107.</em> <a href="#fr2" aria-label="Back">↩</a></li><li id="fn3"><em>Charles Babbage, Passages from the Life of a Philosopher (London: Longman, Green, Longman, Roberts and Green, 1864), Chapter V; public-domain text, Project Gutenberg eBook #57532.</em> <a href="#fr3" aria-label="Back">↩</a></li><li id="fn4"><em>C. E. Shannon, “A Symbolic Analysis of Relay and Switching Circuits”, Transactions of the AIEE, vol. 57 (1938), from his master thesis of 1937.</em> <a href="#fr4" aria-label="Back">↩</a></li><li id="fn5"><em>A. M. Turing, “On Computable Numbers, with an Application to the Entscheidungsproblem”, Proceedings of the London Mathematical Society, series 2, vol. 42 (1936 to 1937).</em> <a href="#fr5" aria-label="Back">↩</a></li><li id="fn6"><em>George Boole, An Investigation of the Laws of Thought (London: Walton and Maberly, 1854), Chapter I; public-domain text, Project Gutenberg eBook #15114.</em> <a href="#fr6" aria-label="Back">↩</a></li><li id="fn7"><em>J. H. Saltzer and M. D. Schroeder, “The Protection of Information in Computer Systems”, Proceedings of the IEEE, vol. 63, no. 9 (1975).</em> <a href="#fr7" aria-label="Back">↩</a></li><li id="fn8"><em>Electronic Transactions Ordinance, 2002 (LI of 2002), sections 3 and 4; text of the Pakistan Code (Ministry of Law and Justice).</em> <a href="#fr8" aria-label="Back">↩</a></li><li id="fn9"><em>Electronic Transactions Ordinance, 2002, section 7; text of the Pakistan Code (Ministry of Law and Justice).</em> <a href="#fr9" aria-label="Back">↩</a></li><li id="fn10"><em>Dawn, “Zardari okays changes to Peca amid outcry”, 30 January 2025; The News, “Amended Peca bill proposes three-year jail, Rs2m fine over fake news”, January 2025; Amnesty International statement, January 2025.</em> <a href="#fr10" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="the-paper-introduction-to-computing-history-hardware.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><span></span><a class="btn" href="programming-fundamentals-in-c-and-c-notes.html">Programming Fundamentals in C and C++ ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fthe-paper-introduction-to-computing-history-hardware-notes.html&amp;t=The+Paper%3B+Introduction+to+Computing%3A+History%2C+Hardware%2C+Software%2C+Number+Systems%2C+Computer+Security%2C+Ethics+and+the+Law%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

@@ -1,0 +1,292 @@
+[
+ {
+  "q": "Which of these is a continuous variable?",
+  "a": "Height of students",
+  "w": "Number of rooms in a house"
+ },
+ {
+  "q": "Which graph is drawn with adjacent rectangles whose areas are proportional to class frequencies?",
+  "a": "Histogram",
+  "w": "Pie chart"
+ },
+ {
+  "q": "A questionnaire is filled in by the:",
+  "a": "Informant himself",
+  "w": "Data entry operator"
+ },
+ {
+  "q": "The average speed of a car that goes at 60 km/h and returns at 40 km/h over the same distance is:",
+  "a": "48 km/h",
+  "w": "52 km/h"
+ },
+ {
+  "q": "The average that is not affected by extreme values is the:",
+  "a": "Median",
+  "w": "Harmonic mean"
+ },
+ {
+  "q": "In a positively skewed distribution:",
+  "a": "Mean > median > mode",
+  "w": "Mode > mean > median"
+ },
+ {
+  "q": "If every value is multiplied by 3, the variance is multiplied by:",
+  "a": "9",
+  "w": "6"
+ },
+ {
+  "q": "The first moment about the mean is always:",
+  "a": "Zero",
+  "w": "The mean itself"
+ },
+ {
+  "q": "Bowley coefficient of skewness lies between:",
+  "a": "−1 and +1",
+  "w": "0 and 3"
+ },
+ {
+  "q": "Sheppard correction for the variance of grouped data is:",
+  "a": "σ² − h²/12",
+  "w": "σ² − h²/24"
+ },
+ {
+  "q": "If P(A) > 0, P(B) > 0 and A, B are mutually exclusive, then A and B are:",
+  "a": "Dependent",
+  "w": "Equally likely"
+ },
+ {
+  "q": "A and B are independent if:",
+  "a": "P(A ∩ B) = P(A)P(B)",
+  "w": "P(A) = P(B)"
+ },
+ {
+  "q": "Laplace showed that the probability of at least one head in two throws of a coin is:",
+  "a": "3/4",
+  "w": "1/4"
+ },
+ {
+  "q": "Two balls go from an urn of 10 white and 3 black into an urn of 2 white and 5 black; then one is drawn. P(white) is:",
+  "a": "46/117",
+  "w": "50/117"
+ },
+ {
+  "q": "A function f(x) = kx² on 0 ≤ x ≤ 3 is a density if k equals:",
+  "a": "1/9",
+  "w": "1/6"
+ },
+ {
+  "q": "If X and Y are independent, then:",
+  "a": "E(XY) = E(X)E(Y)",
+  "w": "Var(X − Y) = Var(X) − Var(Y)"
+ },
+ {
+  "q": "The moment-generating function of X is defined as:",
+  "a": "E(etX)",
+  "w": "E(tX)"
+ },
+ {
+  "q": "Laplace called the sum of the products of each benefit by its probability:",
+  "a": "Mathematical hope (expectation)",
+  "w": "Probable error"
+ },
+ {
+  "q": "In which distribution are the mean and variance equal?",
+  "a": "Poisson",
+  "w": "Geometric"
+ },
+ {
+  "q": "The MGF of the binomial distribution is:",
+  "a": "(q + pet)n",
+  "w": "q + pet"
+ },
+ {
+  "q": "The points of inflexion of the normal curve are at:",
+  "a": "μ ± σ",
+  "w": "μ ± 3σ"
+ },
+ {
+  "q": "If ln X ~ N(1, 4), P(1 < X < 2) is about:",
+  "a": "0.1305",
+  "w": "0.30"
+ },
+ {
+  "q": "The variance of the continuous uniform distribution on [a, b] is:",
+  "a": "(b − a)²/12",
+  "w": "(b − a)²/6"
+ },
+ {
+  "q": "The residuals of a least-squares line with an intercept sum to:",
+  "a": "Zero",
+  "w": "The mean of y"
+ },
+ {
+  "q": "Change of origin and scale (positive) leaves r:",
+  "a": "Unchanged",
+  "w": "Reversed in sign"
+ },
+ {
+  "q": "The multiple correlation coefficient R1·23 lies between:",
+  "a": "0 and 1",
+  "w": "0 and 2"
+ },
+ {
+  "q": "Correlation between ice-cream sales and drownings, both caused by summer heat, is:",
+  "a": "Spurious",
+  "w": "Perfect"
+ },
+ {
+  "q": "The non-parametric counterpart of one-way ANOVA is the:",
+  "a": "Kruskal–Wallis test",
+  "w": "Mann–Whitney U test"
+ },
+ {
+  "q": "The Wilcoxon signed-rank test is more powerful than the sign test because it uses:",
+  "a": "Magnitudes as well as signs",
+  "w": "Medians of the two samples"
+ },
+ {
+  "q": "Tied observations in rank tests are given:",
+  "a": "The average of the ranks they occupy",
+  "w": "The highest rank"
+ },
+ {
+  "q": "Spearman rank correlation is a measure of association for:",
+  "a": "Ranked data",
+  "w": "Ratio data only"
+ },
+ {
+  "q": "The finite population correction factor is:",
+  "a": "(N − n)/(N − 1)",
+  "w": "(N + n)/(N − 1)"
+ },
+ {
+  "q": "Selection of every kth unit after a random start is:",
+  "a": "Systematic sampling",
+  "w": "Snowball sampling"
+ },
+ {
+  "q": "Neyman allocation in stratified sampling makes nh proportional to:",
+  "a": "NhSh",
+  "w": "Nh/Sh"
+ },
+ {
+  "q": "A complete enumeration of all units of the population is a:",
+  "a": "Census",
+  "w": "Panel survey"
+ },
+ {
+  "q": "s² = Σ(x − x̄)²/(n − 1) is used instead of divisor n because it is:",
+  "a": "Unbiased",
+  "w": "Always smaller than the variance"
+ },
+ {
+  "q": "A statistic that contains all the information in the sample about θ is:",
+  "a": "Sufficient",
+  "w": "Efficient"
+ },
+ {
+  "q": "The 99 per cent interval for the difference of 62/100 and 69/150 is about:",
+  "a": "(−0.003, 0.323)",
+  "w": "(−0.05, 0.25)"
+ },
+ {
+  "q": "A 95 per cent confidence interval means that:",
+  "a": "95 per cent of such intervals cover the parameter",
+  "w": "The sample mean is certain to lie in it"
+ },
+ {
+  "q": "The method of moments equates:",
+  "a": "Sample moments to population moments",
+  "w": "Sample medians to population means"
+ },
+ {
+  "q": "For a fixed sample size, a smaller α leads to:",
+  "a": "A larger β",
+  "w": "β equal to α"
+ },
+ {
+  "q": "Means 32.42 (n = 200, s = 6.08) and 33.72 (n = 100, s = 6.75): the z for an increase is about:",
+  "a": "1.62",
+  "w": "3.40"
+ },
+ {
+  "q": "The degrees of freedom for chi-square in a 3 × 4 contingency table are:",
+  "a": "6",
+  "w": "10"
+ },
+ {
+  "q": "Yule coefficient of association Q for a 2 × 2 table is:",
+  "a": "(ad − bc)/(ad + bc)",
+  "w": "(ad − bc)/(a + b + c + d)"
+ },
+ {
+  "q": "The principle that provides an estimate of experimental error is:",
+  "a": "Replication",
+  "w": "Confounding"
+ },
+ {
+  "q": "The error degrees of freedom in an RCBD with t treatments and r blocks are:",
+  "a": "(t − 1)(r − 1)",
+  "w": "t + r − 1"
+ },
+ {
+  "q": "The least significant difference between two treatment means is:",
+  "a": "tα/2, error df √(2MSE/r)",
+  "w": "MSE × r"
+ },
+ {
+  "q": "The relative efficiency of an RCBD to a CRD measures:",
+  "a": "The gain in precision from blocking",
+  "w": "The cost of the experiment"
+ },
+ {
+  "q": "Interaction between two factors means that:",
+  "a": "The effect of one factor depends on the level of the other",
+  "w": "Neither factor has any effect"
+ },
+ {
+  "q": "The crude birth rate is the number of births per 1,000 of the:",
+  "a": "Mid-year population",
+  "w": "Children under five"
+ },
+ {
+  "q": "In the direct method of standardisation, one applies:",
+  "a": "The age-specific rates of the study population to a standard population",
+  "w": "The life table of the study population"
+ },
+ {
+  "q": "Laplace computed the mean duration of life as:",
+  "a": "Σlx/l0 − 1/2",
+  "w": "l0/Σlx"
+ },
+ {
+  "q": "The sex ratio is defined as:",
+  "a": "Males per 100 females",
+  "w": "Adults per 100 children"
+ },
+ {
+  "q": "One use of the life table is the calculation of:",
+  "a": "Insurance premiums",
+  "w": "Wholesale prices"
+ },
+ {
+  "q": "Under section 28 of the 2011 Act, answers given for statistics are:",
+  "a": "Confidential",
+  "w": "Available to the tax authorities"
+ },
+ {
+  "q": "The GDP deflator is:",
+  "a": "(Nominal GDP/real GDP) × 100",
+  "w": "Nominal GDP × real GDP"
+ },
+ {
+  "q": "The Marshall–Edgeworth index uses as weights:",
+  "a": "q0 + q1",
+  "w": "q1 only"
+ },
+ {
+  "q": "The weekly price index of essential items published by the PBS is the:",
+  "a": "SPI",
+  "w": "CPI"
+ }
+]

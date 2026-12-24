@@ -1,4 +1,92 @@
 {
+"Accountancy and Auditing for CSS|Auditing I: Nature, Objectives and Principles; Assertions, Evidence, Materiality, Audit Risk and CAATs": [
+"1707f7ca6108f87b",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Auditing II: Internal Control, Internal Audit, Planning, Vouching and Verification, Working Papers, Fraud, Going Concern and Corporate Governance": [
+"8626c8368e523026",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Auditing III: the Auditor under the Companies Act 2017, Ethics and Independence, Audit Reports and Opinions, Kinds of Audit and Public Sector Audit": [
+"4cad4bf9f2d199ad",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Budgeting, Standard Costing and Variance Analysis": [
+"686a4151216741cc",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Business Studies: Nature and Scope of Business, Forms of Business Organisation, Business Combinations, the Business Cycle and Information Technology": [
+"9b37ef0b28deabc9",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Business Taxation I: the Tax Structure of Pakistan, Basic Concepts of the Income Tax Ordinance 2001, Residence, Salary and Property Income": [
+"a8705cd8a2ff1521",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Business Taxation II: Business Income, Capital Gains, Other Sources, Tax Credits, Withholding and Final Taxes; Sales Tax": [
+"acb24e616c801075",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Cost Accounting I: Nature and Scope, Cost Concepts and Classification, Materials and Inventory Control": [
+"3f4366345b8c642a",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Cost Accounting II: Labour and Factory Overheads": [
+"18193cc4b80bbfc4",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Finance: Financial Management, Financial Markets and Institutions of Pakistan, Time Value of Money, Cost of Capital and Capital Budgeting": [
+"1f26612e5e2405c0",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Financial Statement Analysis: Horizontal, Vertical and Ratio Analysis; Technical and Industry Analysis": [
+"55676d28fb306d9a",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Financial Statements under IAS 1, IAS 7 and the Companies Act 2017": [
+"59378b2f885710a2",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Job Order, Batch and Process Costing": [
+"0512fee3ed9cf84f",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Joint Stock Companies and Banking Companies: Share Capital, Reserves, Debentures and Earnings per Share": [
+"a84b70ca65c2459c",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Marginal Costing, Cost-Volume-Profit Analysis and Relevant Costs for Decisions": [
+"bbddac9961ec3cad",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Non-Current Assets: IAS 16, Depreciation, Revaluation and Disposal; Intangibles, Investment Property, Government Grants and Provisions": [
+"da5c590f30743883",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Not-for-Profit and Public Sector Accounting": [
+"95acfb5967e6e7a5",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Selected Standards and Group Accounts: IAS 10, IAS 37, IFRS 5, IFRS 9, IFRS 15, IAS 28, IFRS 3 and IFRS 10": [
+"fcf0ce4ed82c1104",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|Sole Proprietorships and Partnerships": [
+"f189578dc98fe433",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|The Accounting Cycle I: Transactions, Double Entry, Journal, Ledger, Trial Balance, Errors and Suspense Accounts, Bank Reconciliation": [
+"8612d96bc79bf976",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|The Accounting Cycle II: Adjusting Entries, the Work Sheet, Closing and Reversing Entries": [
+"827292c2ccb2a09a",
+"2026-12-24"
+],
+"Accountancy and Auditing for CSS|The Paper; the Conceptual Framework: Principles, Concepts, Conventions and Qualitative Characteristics; Users of Accounting Information": [
+"435b54f877d629fd",
+"2026-12-24"
+],
 "Accounting, Auditing and Public Finance|Auditing": [
 "052ac9ab58b8a970",
 "2026-12-24"
@@ -541,6 +629,58 @@
 ],
 "Computer Science and Information Technology|Telecommunication: Telephone, Mobile, Satellite, GPS and Fibre Optics": [
 "7f2dcbda1d778614",
+"2026-12-24"
+],
+"Computer Science for CSS|Algorithms: Analysis, Recursion, Sorting, Searching, Design Paradigms, Graph Algorithms, Heuristic Search, Genetic Algorithms and Encryption (DES, RSA)": [
+"5111163eade59287",
+"2026-12-24"
+],
+"Computer Science for CSS|Compiler Construction: Lexical Analysis, Parsing, Semantic Analysis, Intermediate Code, Code Generation and Optimization": [
+"401d1e225c4b4a9c",
+"2026-12-24"
+],
+"Computer Science for CSS|Computer Communications and Networks: Layers, Physical and Data Link, IP and Routing, TCP and UDP, Application Protocols and Security": [
+"8b9c271b81322c4a",
+"2026-12-24"
+],
+"Computer Science for CSS|Computer Organization and Architecture: Performance, Instruction Sets, RISC and CISC, Pipelining, Memory Hierarchy, I/O and Parallelism": [
+"484b09d919458abb",
+"2026-12-24"
+],
+"Computer Science for CSS|Data Structures: Arrays, Stacks, Queues, Linked Lists, Trees, Heaps, Hash Tables and Graphs": [
+"b84b26b6e16f8927",
+"2026-12-24"
+],
+"Computer Science for CSS|Database Systems: Models, ER Design, Relational Algebra, SQL, Normalization, Transactions, Concurrency, Recovery and Indexing": [
+"956febf890dbe97f",
+"2026-12-24"
+],
+"Computer Science for CSS|Digital Image Processing: Fundamentals, Enhancement, Frequency Domain, Restoration, Colour, Morphology, Segmentation, Features and Compression": [
+"c4f2fca5ab85d14a",
+"2026-12-24"
+],
+"Computer Science for CSS|Operating Systems: Processes, Threads, Scheduling, Synchronization, Deadlocks, Memory Management, Virtual Memory, File Systems and Protection": [
+"48bbdcc4295ff3f6",
+"2026-12-24"
+],
+"Computer Science for CSS|Programming Fundamentals in C and C++": [
+"a9fe4e077e8bb1b8",
+"2026-12-24"
+],
+"Computer Science for CSS|Software Engineering: Process Models, Agile, Requirements, Design and UML, Testing, Quality, Maintenance and Project Management": [
+"eb04bb3c56b80266",
+"2026-12-24"
+],
+"Computer Science for CSS|The Object-Oriented Paradigm: Classes, Inheritance, Polymorphism, Templates, the STL, Files and Exceptions": [
+"d3154b337db5676d",
+"2026-12-24"
+],
+"Computer Science for CSS|The Paper; Introduction to Computing: History, Hardware, Software, Number Systems, Computer Security, Ethics and the Law": [
+"8257bdbed6cd0a61",
+"2026-12-24"
+],
+"Computer Science for CSS|Web Engineering and Technologies: Architecture, HTTP, HTML, CSS, JavaScript and the DOM, XML and JSON, PHP, Web Security, SEO and Modern Practice": [
+"a9fef72b539c2f7b",
 "2026-12-24"
 ],
 "Constitutional Law|Constitution of Pakistan and Its Fundamental Principles": [
@@ -3159,6 +3299,62 @@
 "a006a2ecd30edf11",
 "2026-12-24"
 ],
+"Statistics for CSS|Analysis of Variance and Design of Experiments: CRD, RCBD and Latin Square": [
+"350e43e40ead4c39",
+"2026-12-24"
+],
+"Statistics for CSS|Dispersion, Moments, Skewness and Kurtosis": [
+"bbe05862289cd2bf",
+"2026-12-24"
+],
+"Statistics for CSS|Measures of Central Tendency and Location": [
+"2e13909d7a868fe6",
+"2026-12-24"
+],
+"Statistics for CSS|Non-Parametric Methods": [
+"18d6595596c478c5",
+"2026-12-24"
+],
+"Statistics for CSS|Official Statistics in Pakistan, National Income and Index Numbers": [
+"7a6cd34f0b724c97",
+"2026-12-24"
+],
+"Statistics for CSS|Population Analysis and Vital Statistics": [
+"18bcbc8783a40f54",
+"2026-12-24"
+],
+"Statistics for CSS|Probability Distributions: Binomial, Poisson, Hypergeometric, Normal and Others": [
+"1a3a36bf39869d19",
+"2026-12-24"
+],
+"Statistics for CSS|Probability: Concepts, Laws, Conditional Probability, Independence and Bayes Theorem": [
+"00d21e3b4cf89b91",
+"2026-12-24"
+],
+"Statistics for CSS|Random Variables, Mathematical Expectation and Generating Functions": [
+"8d58c8f267a5acdb",
+"2026-12-24"
+],
+"Statistics for CSS|Regression and Correlation: Simple, Multiple and Partial": [
+"aeeb48becd31b223",
+"2026-12-24"
+],
+"Statistics for CSS|Sampling and Sampling Distributions": [
+"0816297c1d0930d7",
+"2026-12-24"
+],
+"Statistics for CSS|Statistical Estimation": [
+"34365949799de43d",
+"2026-12-24"
+],
+"Statistics for CSS|Tests of Hypotheses: Means, Proportions, Chi-Square and F": [
+"77c42ba6514c2ec6",
+"2026-12-24"
+],
+"Statistics for CSS|The Paper; Nature and Scope of Statistics; Data, Classification and Presentation": [
+"bbd0f132b77c8a1c",
+"2026-12-24"
+],
 "Supreme Court Jobs|Analytical Reasoning": [
 "bf83cea9bbf2ba93",
 "2026-12-24"
@@ -3249,6 +3445,54 @@
 ],
 "Supreme Court Jobs|Supreme Court Rules, 2025": [
 "82e4772866a554ba",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Historical Perspective I: Planned Towns of Mesopotamia, the Nile Valley, Greece, Rome and Medieval and Renaissance Europe": [
+"dd4e1b4abb7ef2b7",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Historical Perspective II: the Indus Valley Civilization (Mohenjodaro, Harappa, Kot Diji, Mehrgarh) and Gandhara": [
+"fc925c49e991699a",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Housing, Community and Economic Development": [
+"8f2ce42cb863a1a3",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Managing Urbanization I: Land Use Classification, Zoning, Building and Development Control, Planning Law and Encroachments": [
+"ec1dda8c77299bff",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Managing Urbanization II: Transport Planning, Traffic Engineering and Intelligent Transport Systems": [
+"b19b7d9a76c1546d",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Modern Planning Thought and Theory: the Industrial City, the Garden City, the City Beautiful, Modernism, Planning Theories and Land Use Theories": [
+"06123045e5955fe1",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Planning History of Pakistan: Five-Year Plans, Regional Plans, Master Plans, Institutions and Rural Development Programmes": [
+"d893216c27542536",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Public Policy and Urban Design Management: Urban Economics, Policy Analysis, Urban Politics and Urban Design": [
+"5aecaf60c6517462",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Sustainability and Environmental Policy: SDGs, Climate Change, Disaster Risk, Resilient Cities and Natural Resources": [
+"b86c8eb9e4a969b5",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|The Paper; Definition, Goals and Objectives of Town Planning; Planning as a Multidisciplinary and Transdisciplinary Field; Relation with Other Professions": [
+"c9827c3bd2f7b891",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Urban Information Systems: GIS, Remote Sensing, Surveys, SPSS, Smart Cities and the Planning Process": [
+"b6bf805cd0145337",
+"2026-12-24"
+],
+"Town Planning and Urban Management for CSS|Urban and Rural Settlements, the Settlement Hierarchy and Urbanization in Pakistan": [
+"99cd994f0ebf10e1",
 "2026-12-24"
 ],
 "Urdu for PMS|Antonyms, Synonyms and Grouping of Words (متضاد و مترادف الفاظ اور الفاظ کی درجہ بندی)": [

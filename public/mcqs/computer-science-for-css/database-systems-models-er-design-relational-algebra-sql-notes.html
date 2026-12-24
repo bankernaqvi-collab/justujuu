@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Database Systems: Models, ER Design, Relational Algebra, SQL, Normalization, Transactions, Concurrency, Recovery and Indexing: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Database Systems: Models, ER Design, Relational Algebra, SQL, Normalization, Transactions, Concurrency, Recovery and Indexing: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/database-systems-models-er-design-relational-algebra-sql-notes">
+<meta property="og:title" content="Database Systems: Models, ER Design, Relational Algebra, SQL, Normalization, Transactions, Concurrency, Recovery and Indexing: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Database Systems: Models, ER Design, Relational Algebra, SQL, Normalization, Transactions, Concurrency, Recovery and Indexing: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/database-systems-models-er-design-relational-algebra-sql-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Database Systems: Models, ER Design, Relational Algebra, SQL, Normalization, Transactions, Concurrency, Recovery and Indexing: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="database-systems-models-er-design-relational-algebra-sql.html#testmount">Test yourself</a><a class="btn ghost" href="database-systems-models-er-design-relational-algebra-sql.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="databases-and-the-dbms-functions-and-components-of-a-dbms-th">Databases and the DBMS; Functions and Components of a DBMS; the Three-Schema Architecture and Data Independence; Data Models; the Entity-Relationship Model and Specialisation; the Relational Model, Keys and Integrity; Relational Algebra; SQL: DDL, DML, DCL and TCL; Search Conditions (Comparison, BETWEEN, IN, LIKE); Joins and Outer Joins; Subqueries; Aggregates, Views and Indexes; Functional Dependencies and Normal Forms (1NF to 5NF); Transitive and Multivalued Dependencies; Normalization in OLTP Systems; Transactions and ACID; Concurrency Control; Recovery; Indexing and Query Processing; Security, NoSQL and Data Warehousing</h2><h3>Introduction</h3><p>Databases open Section B of Paper II. In 2024 the paper asked for SELECT search conditions (compound comparison, BETWEEN, IN and LIKE with their negations), the ACID properties and transitive dependency; in 2025, queries on employee names and hire dates, outer joins with Venn diagrams, single-row and multi-row subqueries, and the roles of primary keys, foreign keys and indexes; in 2026, anomalies from functional and multivalued dependency violations and whether higher normal forms always help large OLTP databases. MCQs test DBMS components and functions, DDL, the child entity, BCNF, rows as relationships among values, normal forms based on functional dependency and rollback on failure. This section follows Elmasri and Navathe and Silberschatz, Korth and Sudarshan; SQL examples were tested.<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li>A <strong>database</strong> is an organised collection of related data; a <strong>DBMS</strong> is the software that defines, constructs, manipulates, shares and protects it (Oracle, SQL Server, MySQL, PostgreSQL, SQLite).</li>
+<li><strong>DBMS functions:</strong> data storage and retrieval, catalogue, transactions, concurrency control, <strong>recovery services</strong>, authorisation, <strong>support for data communication</strong>, integrity, utilities; “funnelling” is not a DBMS function (MCQ of 2026).</li>
+<li><strong>Components:</strong> the <strong>system catalogue</strong> (data dictionary) is a fundamental component (MCQ of 2026, doubtful), query processor, storage manager, transaction manager; users and application requests interact with it, while <strong>HTML</strong> is not part of a DBMS (MCQ of 2026).</li>
+<li><strong>Three-schema architecture:</strong> external (views), conceptual (logical), internal (physical); logical and physical <strong>data independence</strong>.</li>
+<li><strong>ER model:</strong> entities, attributes, relationships, cardinality; <strong>specialisation</strong>: a <strong>child entity</strong> (subclass) inherits from a parent entity (MCQ of 2024).</li>
+<li><strong>Relational model:</strong> relations (tables), tuples (<strong>rows</strong>, each of which represents a relationship among a set of values, MCQ of 2025), attributes, domains; keys: super, candidate, <strong>primary</strong>, alternate, <strong>foreign</strong>.</li>
+<li><strong>SQL:</strong> <strong>DDL</strong> (CREATE, ALTER, DROP) defines and manages the database structure (MCQs of 2024 and 2026), DML (SELECT, INSERT, UPDATE, DELETE), DCL (GRANT, REVOKE), TCL (COMMIT, ROLLBACK, SAVEPOINT).</li>
+<li><strong>Normal forms:</strong> 1NF (atomic values), <strong>2NF, 3NF and BCNF</strong> (based on functional dependencies; MCQ of 2025, keyed 3NF), 4NF (multivalued dependencies), 5NF (join dependencies); <strong>BCNF</strong>: every determinant is a candidate key (MCQ of 2024).</li>
+<li><strong>Transitive dependency:</strong> A → B and B → C with B not a key, so A → C transitively; removed in 3NF.</li>
+<li><strong>ACID:</strong> atomicity, consistency, isolation, durability; an uncommitted transaction interrupted by a shutdown is <strong>rolled back</strong> automatically at restart (MCQ of 2025).</li>
+<li><strong>Concurrency:</strong> locks (two-phase locking), timestamps, MVCC, isolation levels; <strong>recovery:</strong> logs, write-ahead logging, checkpoints.</li>
+<li><strong>Indexes:</strong> B+ trees and hashes speed up searches at the cost of storage and slower writes.</li>
+</ul><h3>1. Databases and the DBMS</h3><p><strong>File processing problems</strong> that DBMSs solve: data redundancy and inconsistency; difficulty of access (each new query needs a program); data isolation in many formats; integrity constraints buried in code; atomicity of updates; concurrent access anomalies; security.</p><p><strong>Functions of a DBMS (the list of services of Codd, extended):</strong> data storage, retrieval and update; a user-accessible <strong>catalogue</strong>; transaction support; concurrency control; <strong>recovery services</strong>; authorisation; <strong>support for data communication</strong> (remote access over networks); integrity services; data independence; utility services (import, export, backup, monitoring). A word such as “funnelling” is not a recognised DBMS function (MCQ of 2026, C).</p><p><strong>Components and environment.</strong> Hardware, software (DBMS, OS, network software, applications), <strong>data</strong>, <strong>procedures</strong> and <strong>people</strong> (DBA, designers, programmers, <strong>end users</strong>). Internally: the <strong>query processor</strong> (DDL interpreter, DML compiler, query optimiser, evaluation engine); the <strong>storage manager</strong> (authorisation and integrity manager, <strong>transaction manager</strong>, file manager, <strong>buffer manager</strong>); and data structures (data files, <strong>system catalogue or data dictionary</strong> holding metadata, indexes, statistics). Application requests and end users are involved with a DBMS; <strong>HTML</strong> is a web markup language and not part of a DBMS (MCQ of 2026, A). Among “system catalogue”, “metadata” and “Information Resource Dictionary System”, the system catalogue is the DBMS component that stores metadata, so it is keyed as the fundamental component (MCQ of 2026, A, doubtful because metadata is what the catalogue holds).</p><h3>2. The Three-Schema Architecture and Data Independence</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Level</strong></th>
+<th><strong>Describes</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+<tr>
+<th>External (view) level</th>
+<th>Parts of the database relevant to particular users</th>
+<th>A clerk sees name and phone of customers, not credit limits</th>
+</tr>
+<tr>
+<th>Conceptual (logical) level</th>
+<th>The whole database: entities, attributes, relationships, constraints, independent of storage</th>
+<th>Tables CUSTOMER, ACCOUNT with keys</th>
+</tr>
+<tr>
+<th>Internal (physical) level</th>
+<th>Storage structures: files, records, indexes, access paths</th>
+<th>B+ tree on CustomerID; data compressed on disk</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Logical data independence:</strong> the conceptual schema can change (add an attribute or table) without change to external views or programs. <strong>Physical data independence:</strong> the internal schema can change (new index, new file organisation) without change to the conceptual schema. <strong>Schema</strong> (structure, stable) and <strong>instance</strong> (data at a moment, changes often).</p><h3>3. Data Models</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Model</strong></th>
+<th><strong>Features</strong></th>
+</tr>
+<tr>
+<th>Hierarchical</th>
+<th>Tree of parent-child records (IBM IMS, 1966); fast for fixed paths; rigid</th>
+</tr>
+<tr>
+<th>Network</th>
+<th>Graph of records and sets (CODASYL, 1971); many-to-many; complex navigation</th>
+</tr>
+<tr>
+<th>Relational (Codd, 1970)</th>
+<th>Tables with keys; declarative queries; the dominant model</th>
+</tr>
+<tr>
+<th>Object-oriented and object-relational</th>
+<th>Objects, classes, inheritance; complex types (PostgreSQL extensions)</th>
+</tr>
+<tr>
+<th>NoSQL</th>
+<th>Key-value (Redis, DynamoDB), document (MongoDB), column-family (Cassandra, HBase), graph (Neo4j); horizontal scaling; flexible schemas; eventual consistency (BASE)</th>
+</tr>
+<tr>
+<th>NewSQL</th>
+<th>Relational and ACID with horizontal scale (Google Spanner, CockroachDB)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>4. The Entity-Relationship Model</h3><p><strong>Entities</strong> (things: STUDENT, COURSE) with <strong>attributes</strong>: simple or composite (Name = First + Last), single-valued or <strong>multivalued</strong> (phone numbers, double ellipse), stored or <strong>derived</strong> (age from date of birth, dashed ellipse), and <strong>key</strong> attributes (underlined). <strong>Relationships</strong> (ENROLS) with <strong>cardinality</strong> (1:1, 1:N, M:N) and <strong>participation</strong> (total, double line; partial). <strong>Weak entities</strong> (DEPENDENT of an EMPLOYEE) have no key of their own and depend on an owner through an identifying relationship (double rectangle). <strong>Enhanced ER:</strong> <strong>specialisation</strong> and generalisation (superclass EMPLOYEE with subclasses ENGINEER, MANAGER), disjoint or overlapping, total or partial; a <strong>child entity</strong> (subclass) <strong>inherits</strong> the attributes and relationships of its parent entity (MCQ of 2024, B). <strong>Mapping to tables:</strong> each strong entity becomes a table; 1:N relationships add a foreign key on the N side; M:N relationships become a separate table with both keys; multivalued attributes become separate tables.</p><h3>5. The Relational Model, Keys and Integrity</h3><p>A <strong>relation</strong> is a set of <strong>tuples</strong> over <strong>attributes</strong>, each with a <strong>domain</strong>.<sup><a href="#fn2" id="fr2">2</a></sup> A <strong>row</strong> (tuple) represents a relationship among a set of values (MCQ of 2025, C); a column is an attribute. Relations have no duplicate tuples and no order of rows.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Key</strong></th>
+<th><strong>Definition</strong></th>
+</tr>
+<tr>
+<th>Super key</th>
+<th>Any set of attributes that uniquely identifies a tuple</th>
+</tr>
+<tr>
+<th>Candidate key</th>
+<th>A minimal super key (no proper subset is a super key)</th>
+</tr>
+<tr>
+<th>Primary key</th>
+<th>The candidate key chosen to identify tuples; unique and not null</th>
+</tr>
+<tr>
+<th>Alternate key</th>
+<th>A candidate key not chosen as primary</th>
+</tr>
+<tr>
+<th>Foreign key</th>
+<th>An attribute (or set) in one table that refers to the primary key of another (or the same) table</th>
+</tr>
+<tr>
+<th>Composite key</th>
+<th>A key of two or more attributes</th>
+</tr>
+<tr>
+<th>Surrogate key</th>
+<th>An artificial key (auto-increment ID)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Integrity constraints:</strong> <strong>domain</strong> constraints (types, CHECK); <strong>entity integrity</strong> (primary key not null); <strong>referential integrity</strong> (each foreign key value matches a primary key value or is null; ON DELETE CASCADE, SET NULL, RESTRICT); key (UNIQUE) constraints.</p><p><strong>Roles of primary keys, foreign keys and indexes (2025, Q.6(b)).</strong> A <strong>primary key</strong> uniquely identifies each row, prevents duplicates and nulls in that column, gives each row a stable identity for updates and deletes, and is the target of foreign keys; most DBMSs create a unique index on it automatically. A <strong>foreign key</strong> links a child table to a parent table, enforces referential integrity (no order may refer to a customer who does not exist; actions on delete or update of the parent), and documents relationships for joins. An <strong>index</strong> is a separate data structure (usually a B+ tree, sometimes a hash) on one or more columns that lets the DBMS find rows without a full table scan: it speeds up WHERE filters, joins, ORDER BY and uniqueness checks, but takes storage and slows INSERT, UPDATE and DELETE (each index must be maintained). <strong>Clustered</strong> indexes determine the physical order of rows (one per table); <strong>non-clustered</strong> indexes point to rows; <strong>covering</strong> indexes contain all columns a query needs.</p><h3>6. Relational Algebra</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Operation</strong></th>
+<th><strong>Symbol</strong></th>
+<th><strong>Result</strong></th>
+</tr>
+<tr>
+<th>Selection</th>
+<th>σ<sub>condition</sub>(R)</th>
+<th>Rows that satisfy the condition</th>
+</tr>
+<tr>
+<th>Projection</th>
+<th>π<sub>attributes</sub>(R)</th>
+<th>Chosen columns (duplicates removed)</th>
+</tr>
+<tr>
+<th>Union, intersection, difference</th>
+<th>R ∪ S, R ∩ S, R − S</th>
+<th>Set operations on compatible relations</th>
+</tr>
+<tr>
+<th>Cartesian product</th>
+<th>R × S</th>
+<th>All combinations of rows</th>
+</tr>
+<tr>
+<th>Join</th>
+<th>R ⋈<sub>condition</sub> S</th>
+<th>Product followed by selection; natural join on common attributes</th>
+</tr>
+<tr>
+<th>Division</th>
+<th>R ÷ S</th>
+<th>Values in R related to all values in S ("students who took all courses")</th>
+</tr>
+<tr>
+<th>Rename</th>
+<th>ρ</th>
+<th>Rename relation or attributes</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Example: names of employees in department 10 who earn over 50,000: π<sub>name</sub>(σ<sub>dept = 10 ∧ salary &gt; 50000</sub>(EMPLOYEE)). Relational calculus (tuple and domain) is the declarative counterpart; SQL is based on both.</p><h3>7. SQL</h3><p>The examples use two tables:</p><div class="sumbox"><p>CREATE TABLE departments (</p>
+<p>dept_id INT PRIMARY KEY,</p>
+<p>dept_name VARCHAR(30) NOT NULL UNIQUE</p>
+<p>);</p>
+<p>CREATE TABLE employees (</p>
+<p>emp_id INT PRIMARY KEY,</p>
+<p>first_name VARCHAR(20),</p>
+<p>last_name VARCHAR(25) NOT NULL,</p>
+<p>job_id VARCHAR(10),</p>
+<p>hire_date DATE,</p>
+<p>salary DECIMAL(10,2) CHECK (salary &gt; 0),</p>
+<p>dept_id INT REFERENCES departments(dept_id) -- foreign key</p>
+<p>);</p>
+<p>CREATE INDEX idx_emp_lastname ON employees(last_name); -- speeds up searches by name</p></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Sublanguage</strong></th>
+<th><strong>Statements</strong></th>
+<th><strong>Purpose</strong></th>
+</tr>
+<tr>
+<th>DDL (data definition)</th>
+<th>CREATE, ALTER, DROP, TRUNCATE, RENAME</th>
+<th>Define and manage the structure of the database: tables, views, indexes, constraints (MCQ of 2024, B); it describes how data is structured in the database (MCQ of 2026, A)</th>
+</tr>
+<tr>
+<th>DML (data manipulation)</th>
+<th>SELECT, INSERT, UPDATE, DELETE, MERGE</th>
+<th>Query and change data</th>
+</tr>
+<tr>
+<th>DCL (data control)</th>
+<th>GRANT, REVOKE</th>
+<th>Permissions</th>
+</tr>
+<tr>
+<th>TCL (transaction control)</th>
+<th>COMMIT, ROLLBACK, SAVEPOINT</th>
+<th>Transactions</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>SELECT search conditions (2024, Q.6(a)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Condition</strong></th>
+<th><strong>Sense</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+<tr>
+<th>Compound comparison</th>
+<th>Combine comparisons with AND, OR, NOT and parentheses</th>
+<th>WHERE salary &gt; 50000 AND (dept_id = 10 OR dept_id = 20)</th>
+</tr>
+<tr>
+<th>BETWEEN and NOT BETWEEN</th>
+<th>Range test, inclusive at both ends</th>
+<th>WHERE salary BETWEEN 40000 AND 60000; WHERE hire_date NOT BETWEEN '2020-01-01' AND '2022-12-31'</th>
+</tr>
+<tr>
+<th>IN and NOT IN</th>
+<th>Membership in a list (or subquery result)</th>
+<th>WHERE job_id IN ('IT_PROG', 'SA_REP'); WHERE dept_id NOT IN (30, 40)</th>
+</tr>
+<tr>
+<th>LIKE and NOT LIKE</th>
+<th>Pattern match on strings: % any sequence, _ one character</th>
+<th>WHERE last_name LIKE 'Kh%' (begins with Kh); WHERE first_name LIKE '_a%' (second letter a); WHERE email NOT LIKE '%@gmail.com'</th>
+</tr>
+<tr>
+<th>IS NULL and IS NOT NULL</th>
+<th>Test for absent values (= NULL never works)</th>
+<th>WHERE dept_id IS NULL</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><em>Notes:</em> NOT IN with a list that contains NULL returns no rows (because x &lt;&gt; NULL is unknown); BETWEEN is equivalent to x &gt;= a AND x &lt;= b; ESCAPE lets LIKE match literal % or _.</p><p><strong>Queries on employee names and hire dates (2025, Q.6(a)).</strong></p><div class="sumbox"><p>-- (i) last names and hire dates of employees hired in 2022, newest first</p>
+<p>SELECT last_name, hire_date</p>
+<p>FROM employees</p>
+<p>WHERE hire_date BETWEEN '2022-01-01' AND '2022-12-31'</p>
+<p>ORDER BY hire_date DESC;</p>
+<p>-- (ii) employees whose last name starts with 'A' or 'M', with years of service</p>
+<p>SELECT first_name || ' ' || last_name AS full_name,</p>
+<p>hire_date,</p>
+<p>CAST((julianday('now') - julianday(hire_date)) / 365.25 AS INT) AS years</p>
+<p>FROM employees</p>
+<p>WHERE last_name LIKE 'A%' OR last_name LIKE 'M%';</p>
+<p>-- In Oracle: CONCAT, MONTHS_BETWEEN(SYSDATE, hire_date)/12 and TO_CHAR(hire_date, 'DD-MON-YYYY')</p>
+<p>-- (iii) employees hired after their manager-level colleague 'Khan', with job and date</p>
+<p>SELECT last_name, job_id, hire_date</p>
+<p>FROM employees</p>
+<p>WHERE hire_date &gt; (SELECT hire_date FROM employees WHERE last_name = 'Khan');</p></div><p><strong>Joins.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Join</strong></th>
+<th><strong>Result</strong></th>
+<th><strong>Venn Diagram (tables A and B)</strong></th>
+</tr>
+<tr>
+<th>INNER JOIN</th>
+<th>Rows with matches in both tables</th>
+<th>Intersection of the two circles only</th>
+</tr>
+<tr>
+<th>LEFT OUTER JOIN</th>
+<th>All rows of the left table, with matches from the right or NULLs</th>
+<th>The whole left circle (with the overlap)</th>
+</tr>
+<tr>
+<th>RIGHT OUTER JOIN</th>
+<th>All rows of the right table, with matches from the left or NULLs</th>
+<th>The whole right circle</th>
+</tr>
+<tr>
+<th>FULL OUTER JOIN</th>
+<th>All rows of both, matched where possible, NULLs elsewhere</th>
+<th>Both circles entirely</th>
+</tr>
+<tr>
+<th>LEFT JOIN … WHERE B.key IS NULL</th>
+<th>Rows of A with no match in B (anti-join)</th>
+<th>Left circle minus the overlap</th>
+</tr>
+<tr>
+<th>CROSS JOIN</th>
+<th>Cartesian product</th>
+<th>Every pair (not a Venn region)</th>
+</tr>
+<tr>
+<th>SELF JOIN</th>
+<th>A table joined with itself (employee and manager)</th>
+<th>Not applicable</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><div class="sumbox"><p>-- every department with its employees, including departments that have none</p>
+<p>SELECT d.dept_name, e.last_name</p>
+<p>FROM departments d LEFT OUTER JOIN employees e ON e.dept_id = d.dept_id;</p>
+<p>-- every employee and department, including employees without a department and empty departments</p>
+<p>SELECT e.last_name, d.dept_name</p>
+<p>FROM employees e FULL OUTER JOIN departments d ON e.dept_id = d.dept_id;</p></div><p><strong>Comparison of outer joins (2025, Q.6(a)).</strong> Draw two overlapping circles: the overlap is the inner join; the left outer join shades the entire left circle; the right outer join the entire right circle; the full outer join both circles. Use a left join to keep all rows of a main table (all departments, even empty ones); use a full join to reconcile two lists (find unmatched rows on either side). MySQL lacks FULL OUTER JOIN and emulates it with a UNION of left and right joins.</p><p><strong>Subqueries (2025, Q.6(b)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Type</strong></th>
+<th><strong>Returns and Operators</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+<tr>
+<th>Single-row subquery</th>
+<th>One row, one column; used with =, &lt;&gt;, &lt;, &gt;, &lt;=, &gt;=</th>
+<th>SELECT last_name FROM employees WHERE salary &gt; (SELECT AVG(salary) FROM employees);</th>
+</tr>
+<tr>
+<th>Multi-row subquery</th>
+<th>Several rows; used with IN, NOT IN, ANY (SOME), ALL, EXISTS</th>
+<th>SELECT last_name FROM employees WHERE dept_id IN (SELECT dept_id FROM departments WHERE dept_name LIKE 'S%');</th>
+</tr>
+<tr>
+<th>Correlated subquery</th>
+<th>Refers to the outer query and runs once per outer row</th>
+<th>SELECT e.last_name FROM employees e WHERE salary &gt; (SELECT AVG(salary) FROM employees WHERE dept_id = e.dept_id);</th>
+</tr>
+<tr>
+<th>Scalar subquery in SELECT</th>
+<th>One value per row</th>
+<th>SELECT last_name, (SELECT dept_name FROM departments d WHERE d.dept_id = e.dept_id) FROM employees e;</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>A single-row operator (=) with a subquery that returns several rows causes an error (“more than one row returned”); &gt; ALL (…) means greater than the maximum, &gt; ANY (…) greater than the minimum.</p><p><strong>Aggregates, grouping and views.</strong> Functions COUNT, SUM, AVG, MIN, MAX; GROUP BY forms groups; HAVING filters groups (WHERE filters rows before grouping):</p><div class="sumbox"><p>SELECT dept_id, COUNT(*) AS staff, AVG(salary) AS avg_pay</p>
+<p>FROM employees</p>
+<p>GROUP BY dept_id</p>
+<p>HAVING COUNT(*) &gt;= 3</p>
+<p>ORDER BY avg_pay DESC;</p>
+<p>CREATE VIEW it_staff AS SELECT emp_id, last_name, salary FROM employees WHERE job_id = 'IT_PROG';</p>
+<p>GRANT SELECT ON it_staff TO clerk; -- DCL: security through views</p></div><h3>8. Functional Dependencies and Normalization</h3><p>A <strong>functional dependency</strong> X → Y holds if any two tuples that agree on X agree on Y (EmpID → Name). <strong>Armstrong axioms:</strong> reflexivity, augmentation, transitivity (sound and complete); derived rules: union, decomposition, pseudo-transitivity. <strong>Closure</strong> X⁺ finds all attributes determined by X; used to find candidate keys.</p><p><strong>Anomalies</strong> in unnormalised tables: <strong>insertion</strong> (cannot record a new department until it has an employee), <strong>update</strong> (a department name stored in many rows must be changed everywhere), <strong>deletion</strong> (removal of the last employee loses the department).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Normal Form</strong></th>
+<th><strong>Rule</strong></th>
+<th><strong>Removes</strong></th>
+</tr>
+<tr>
+<th>1NF</th>
+<th>All attribute values atomic; no repeated groups</th>
+<th>Multivalued cells (several phone numbers in one field)</th>
+</tr>
+<tr>
+<th>2NF</th>
+<th>1NF and no partial dependency of a non-key attribute on part of a composite key</th>
+<th>Partial dependencies: in ENROLMENT(StudentID, CourseID, StudentName, Grade), StudentName depends on StudentID only</th>
+</tr>
+<tr>
+<th>3NF</th>
+<th>2NF and no transitive dependency of a non-key attribute on the key</th>
+<th>Transitive dependencies (part 9)</th>
+</tr>
+<tr>
+<th>BCNF</th>
+<th>For every non-trivial FD X → Y, X is a super key: every determinant is a candidate key (MCQ of 2024, C)</th>
+<th>Anomalies from determinants that are not keys</th>
+</tr>
+<tr>
+<th>4NF</th>
+<th>BCNF and no non-trivial multivalued dependency X ↠ Y unless X is a super key</th>
+<th>Independent multivalued facts in one table</th>
+</tr>
+<tr>
+<th>5NF (PJNF)</th>
+<th>No join dependency not implied by keys</th>
+<th>Redundancy that appears only when three or more tables are joined</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Normal forms based on functional dependency (MCQ of 2025).</strong> 2NF, 3NF and BCNF are defined by functional dependencies; 1NF concerns atomic values and 4NF multivalued dependencies. The key given is 3NF (C), the most familiar FD-based form; 2NF is equally FD-based, so the question is doubtful.</p><h3>9. Transitive Dependency (2024, Q.6(c))</h3><p>A <strong>transitive dependency</strong> exists when a non-key attribute depends on another non-key attribute, which depends on the key: A → B and B → C, where A is the key and B is not a candidate key, so C depends on A only through B. <strong>Example:</strong> EMPLOYEE(EmpID, Name, DeptID, DeptName, DeptLocation) with EmpID → DeptID and DeptID → DeptName, DeptLocation. DeptName depends on EmpID transitively. Problems: the department name and location repeat for every employee (update anomaly), a department without employees cannot be recorded (insertion anomaly), removal of the last employee of a department deletes the department data (deletion anomaly). <strong>Solution (3NF decomposition):</strong> EMPLOYEE(EmpID, Name, DeptID) and DEPARTMENT(DeptID, DeptName, DeptLocation), with DeptID as a foreign key; the decomposition is lossless (the common attribute is a key of DEPARTMENT) and preserves dependencies.</p><h3>10. Anomalies from FD and MVD Violations and Normal Forms in OLTP (2026, Q.6)</h3><p><strong>Structural anomalies from functional dependency violations.</strong> When a table contains an FD whose determinant is not a key (partial dependencies violate 2NF, transitive ones 3NF, non-key determinants BCNF), the same fact is stored in many rows. Example: TEACHES(Student, Course, Instructor) where each instructor teaches one course (Instructor → Course) but the key is (Student, Course): it is in 3NF but not BCNF; the fact “Dr Ahmad teaches Databases” repeats for every student (update anomaly), cannot be stored until a student enrols (insertion anomaly), and disappears when the last student leaves (deletion anomaly). Decomposition into (Instructor, Course) and (Student, Instructor) reaches BCNF (though it does not preserve the FD (Student, Course) → Instructor).</p><p><strong>Multivalued dependency violations.</strong> X ↠ Y means the set of Y values for an X is independent of other attributes. Example: EMP_SKILL_LANG(Emp, Skill, Language), where the skills and languages of an employee are independent: every skill must be paired with every language, so an employee with 3 skills and 2 languages needs 6 rows; one more language needs 3 new rows (insertion anomaly), and inconsistent partial updates create false facts. The table is in BCNF (the only key is all three attributes) but violates 4NF; decompose into (Emp, Skill) and (Emp, Language).</p><p><strong>Do higher normal forms always benefit large-scale OLTP databases?</strong> <em>Benefits:</em> OLTP systems (banking, ticketing, e-commerce orders) perform many short concurrent updates; normalisation to <strong>3NF or BCNF</strong> keeps each fact in one place, so updates are small and fast, locks touch fewer rows, integrity is easier to enforce, and storage is smaller. <em>Limits:</em> (1) higher forms mean more tables and more <strong>joins</strong> for reads, which can slow frequent queries (order with customer, product and address details); (2) BCNF decomposition may lose <strong>dependency preservation</strong>, so some constraints must be enforced with triggers or application code; (3) 4NF and 5NF problems are rare in practice, and further decomposition adds complexity with little gain; (4) at very large scale (sharded or distributed databases), joins across nodes are costly, so designers keep some <strong>controlled denormalisation</strong> (redundant columns, materialised views, caching) for performance; (5) NoSQL OLTP stores often embed related data on purpose. <em>Conclusion:</em> 3NF or BCNF is the right default for OLTP because it protects integrity under heavy updates; higher forms should be applied where real multivalued or join dependencies exist; denormalisation should be a deliberate, measured choice for read-heavy paths. OLAP data warehouses, by contrast, deliberately use denormalised star and snowflake schemas.</p><h3>11. Transactions and ACID (2024, Q.6(b))</h3><p class="inl">A <strong>transaction</strong> is a logical unit of work that must be executed completely or not at all (a transfer of Rs 5,000 from account A to B: read A, A = A − 5000, write A, read B, B = B + 5000, write B).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Property</strong></th>
+<th><strong>Sense</strong></th>
+<th><strong>Ensured By</strong></th>
+</tr>
+<tr>
+<th>Atomicity</th>
+<th>All operations of a transaction happen, or none do; a failure midway undoes partial work</th>
+<th>Recovery manager with undo logs (rollback)</th>
+</tr>
+<tr>
+<th>Consistency</th>
+<th>A transaction moves the database from one valid state to another (A + B unchanged; constraints hold)</th>
+<th>Integrity constraints and correct programs</th>
+</tr>
+<tr>
+<th>Isolation</th>
+<th>Concurrent transactions do not interfere; the result equals some serial order</th>
+<th>Concurrency control (locks, MVCC)</th>
+</tr>
+<tr>
+<th>Durability</th>
+<th>Once committed, changes survive crashes</th>
+<th>Write-ahead log, flushes to stable storage, redo at restart</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>States:</strong> active, partially committed, committed, failed, aborted. If the system shuts down while a transaction is active and <strong>before COMMIT</strong>, the DBMS <strong>rolls back</strong> its changes during recovery at restart (MCQ of 2025, C); committed transactions are redone. Flashback (Oracle) is a manual feature to view or restore past data.</p><h3>12. Concurrency Control</h3><p><strong>Problems without control:</strong> <strong>lost update</strong> (two transactions read the same value and both write, one overwrites the other), <strong>dirty read</strong> (a read of uncommitted data later rolled back), <strong>unrepeatable read</strong> (a value changes between two reads), <strong>phantom</strong> (new rows appear in a repeated range query). <strong>Serializability:</strong> a concurrent schedule is correct if it is equivalent to a serial one (conflict serializability tested by the absence of a cycle in the precedence graph).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Method</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+<tr>
+<th>Two-phase locking (2PL)</th>
+<th>Shared (read) and exclusive (write) locks; a growing phase then a shrinking phase; guarantees conflict serializability; strict 2PL holds exclusive locks until commit (avoids cascading aborts); deadlocks possible (detected by wait-for graphs, or prevented by wait-die and wound-wait)</th>
+</tr>
+<tr>
+<th>Timestamp ordering</th>
+<th>Each transaction gets a timestamp; operations that would violate timestamp order cause rollback</th>
+</tr>
+<tr>
+<th>Optimistic (validation)</th>
+<th>Transactions run without locks and are validated at commit</th>
+</tr>
+<tr>
+<th>Multiversion concurrency control (MVCC)</th>
+<th>Readers see a snapshot; writers create new versions (PostgreSQL, Oracle, MySQL InnoDB)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>SQL isolation levels:</strong> READ UNCOMMITTED (dirty reads possible), READ COMMITTED (no dirty reads), REPEATABLE READ (no unrepeatable reads), SERIALIZABLE (no phantoms).</p><h3>13. Recovery</h3><p><strong>Failures:</strong> transaction errors, system crashes (memory lost), media failures (disk lost). <strong>Log-based recovery:</strong> the log records (transaction, data item, old value, new value), BEGIN, COMMIT, ABORT; <strong>write-ahead logging</strong> (WAL): log records reach stable storage before the data pages they describe. <strong>Undo</strong> uncommitted transactions; <strong>redo</strong> committed ones whose pages may not have been written. <strong>Checkpoints</strong> limit how far back recovery must look. <strong>ARIES</strong> (IBM, 1992) is the standard algorithm (analysis, redo, undo). <strong>Shadow paging</strong> keeps old pages until commit. <strong>Backups</strong> (full, incremental) with archived logs handle media failure; replication and RAID add availability.</p><h3>14. Indexing and Query Processing</h3><p><strong>File organisations:</strong> heap (unordered), sorted, hashed, clustered. <strong>Indexes:</strong> primary (on the ordering key), clustering, secondary; dense (entry for every record) and sparse (entry per block); multilevel; <strong>B+ trees</strong> (balanced, high fan-out, leaves linked for range queries; O(log<sub>fanout</sub> n) disk reads); <strong>hash indexes</strong> (equality only); <strong>bitmap indexes</strong> (low-cardinality columns in warehouses).</p><p><strong>Query processing:</strong> parse and translate SQL into relational algebra; <strong>optimise</strong> (equivalence rules such as the push of selections and projections down; join order; choice of algorithms: nested loop, index nested loop, sort-merge, hash join; cost estimates from catalogue statistics); evaluate the plan. EXPLAIN shows the chosen plan.</p><h3>15. Security, NoSQL and Data Warehousing</h3><p><strong>Security:</strong> authentication; authorisation with GRANT and REVOKE and role-based access control; views to hide columns; encryption at rest and in transit; auditing; <strong>SQL injection</strong> (an attacker inserts SQL through input: ' OR '1'='1) prevented by <strong>parameterised queries</strong> (prepared statements), input validation, least privilege and stored procedures; inference control in statistical databases.</p><p><strong>NoSQL and CAP.</strong> The <strong>CAP theorem</strong> (Brewer, 2000)<sup><a href="#fn3" id="fr3">3</a></sup>: a distributed store cannot guarantee consistency, availability and partition tolerance at once; under partitions it chooses consistency (CP: HBase) or availability (AP: Cassandra, DynamoDB). BASE: basically available, soft state, eventual consistency.</p><p><strong>OLTP and OLAP.</strong> OLTP systems handle many short transactions on current data (normalised); <strong>data warehouses</strong> (Inmon, Kimball) store integrated historical data for analysis, loaded by <strong>ETL</strong>, in <strong>star schemas</strong> (fact table with dimension tables) and snowflake schemas; <strong>OLAP</strong> operations: roll-up, drill-down, slice, dice, pivot; <strong>data mining</strong> finds patterns (association rules, classification, clustering).</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- File processing problems; DBMS functions (funnelling is not one, MCQ of 2026); components; system catalogue (MCQ of 2026, doubtful); HTML not part of a DBMS (MCQ of 2026).</p>
+<p>- Three-schema architecture; data independence; data models.</p>
+<p>- ER and EER; child entity inherits from its parent (MCQ of 2024); mapping to tables.</p>
+<p>- Relational model; a row is a relationship among values (MCQ of 2025); keys; integrity; roles of keys and indexes (2025 Q.6(b)).</p>
+<p>- Relational algebra.</p>
+<p>- SQL sublanguages; DDL defines and manages structure (MCQs of 2024 and 2026).</p>
+<p>- Search conditions (2024 Q.6(a)); queries on names and hire dates (2025 Q.6(a)); joins and Venn diagrams (2025 Q.6(a)); subqueries (2025 Q.6(b)); GROUP BY, HAVING, views.</p>
+<p>- FDs, anomalies, 1NF to 5NF; BCNF (MCQ of 2024); FD-based forms (MCQ of 2025, doubtful); transitive dependency (2024 Q.6(c)); FD and MVD anomalies, normal forms in OLTP (2026 Q.6).</p>
+<p>- ACID (2024 Q.6(b)); rollback after shutdown before commit (MCQ of 2025).</p>
+<p>- Concurrency problems, 2PL, timestamps, MVCC, isolation levels; recovery with WAL, ARIES.</p>
+<p>- B+ tree and hash indexes; query optimisation; security and SQL injection; CAP; OLTP and OLAP.</p>
+<p><strong>Remember:</strong> <em>write SQL in capitals for keywords, test each query mentally on a small sample table, and state what it returns.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>Search conditions; ACID; transitive dependency</strong> (2024 P-II, Q.6): parts 7, 11 and 9.</li>
+<li><strong>Queries on names and hire dates; outer joins; subqueries; keys and indexes</strong> (2025 P-II, Q.6): parts 7 and 5.</li>
+<li><strong>FD and MVD anomalies; normal forms in OLTP</strong> (2026 P-II, Q.6): part 10.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The exact queries of 2025 Q.6(a) were not available; the examples show the standard forms.</li>
+<li>The keys of the MCQs on the fundamental DBMS component (2026) and on FD-based normal forms (2025), which are doubtful.</li>
+<li>The dates of IMS, CODASYL, Codd, ARIES and the CAP theorem.</li>
+<li>The SQL examples were run on SQLite before inclusion; Oracle syntax for dates differs and is noted.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>R. Elmasri and S. B. Navathe, Fundamentals of Database Systems, 7th edition (Pearson, 2016); A. Silberschatz, H. F. Korth and S. Sudarshan, Database System Concepts, 7th edition (McGraw-Hill, 2020).</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>E. F. Codd, “A Relational Model of Data for Large Shared Data Banks”, Communications of the ACM, vol. 13, no. 6 (1970).</em> <a href="#fr2" aria-label="Back">↩</a></li><li id="fn3"><em>E. Brewer, keynote “Towards Robust Distributed Systems”, ACM Symposium on Principles of Distributed Computing (2000); proved by S. Gilbert and N. Lynch (2002).</em> <a href="#fr3" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="database-systems-models-er-design-relational-algebra-sql.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="operating-systems-processes-threads-scheduling-notes.html">‹ Operating Systems: Processes, Threads, S…</a><a class="btn" href="digital-image-processing-fundamentals-enhancement-frequency-notes.html">Digital Image Processing: Fundamentals, … ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fdatabase-systems-models-er-design-relational-algebra-sql-notes.html&amp;t=Database+Systems%3A+Models%2C+ER+Design%2C+Relational+Algebra%2C+SQL%2C+Normalization%2C+Transactions%2C+Concurrency%2C+Recovery+and+Indexing%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

@@ -53,7 +53,7 @@ for rel in sorted(x for x in files if x.endswith('.html')):
     for c, txt in re.findall(r'data-close="([0-9-]+)"[^>]*>([^<]*)<', h):
         if c < today and 'Applications open' in txt: W(f'"Applications open" shown after the last date ({c}) on {rel}')
     base = os.path.dirname(rel)
-    for href in re.findall(r'(?:href|src)="([^"#?]+)', h):
+    for href in re.findall(r'<[a-zA-Z][^<>]*?\s(?:href|src)="([^"#?]+)', h):   # real tags only, not escaped code samples (&lt;a href=...)
         if href.startswith(('http:', 'https:', 'mailto:', 'tel:', 'data:', 'javascript:', '//', 'whatsapp:')) or href.startswith('/api/'): continue
         if '{' in href or '$' in href or "'" in href or '+' in href: continue
         p = os.path.normpath(href.lstrip('/') if href.startswith('/') else os.path.join(base, href)).replace(os.sep, '/')

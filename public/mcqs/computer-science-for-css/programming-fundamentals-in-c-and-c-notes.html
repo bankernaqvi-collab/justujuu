@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programming Fundamentals in C and C++: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Programming Fundamentals in C and C++: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/programming-fundamentals-in-c-and-c-notes">
+<meta property="og:title" content="Programming Fundamentals in C and C++: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Programming Fundamentals in C and C++: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/programming-fundamentals-in-c-and-c-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Programming Fundamentals in C and C++: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="programming-fundamentals-in-c-and-c.html#testmount">Test yourself</a><a class="btn ghost" href="programming-fundamentals-in-c-and-c.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="programs-and-translation-structure-of-a-c-program-data-types">Programs and Translation; Structure of a C++ Program; Data Types, Variables and Constants; Operators and Precedence; Input and Output; Control Structures; Functions, Parameter Passing and Recursion; Scope and Storage Classes (static, extern); const and static; Arrays and Matrices; Strings; Pointers, References and Dynamic Memory; Structures, Unions and Enumerations; Files; Pseudocode and Flowcharts; Solved Programs from the Papers of 2024, 2025 and 2026</h2><h3>Introduction</h3><p>Section A of Paper I asks for short programs every year: in 2024, a grade converter, a rectangle, a temperature converter, the days in a month and pseudocode for an expression; in 2025, the sum of an arithmetic series, the product of two 2×2 matrices and complex numbers with a structure; in 2026, bit manipulation, arrays and the reversal of an array with pointers. MCQs test the modes of parameter transfer, structures and unions, recursion, the static keyword, out-of-bounds array access and pointers and references. This section covers the language features in C and C++ and gives correct, tested solutions to every program question. Object-oriented features follow in Section III.</p><h3>Central Points</h3><ul>
+<li>A <strong>program</strong> is a sequence of instructions; <strong>source code</strong> is translated by a <strong>compiler</strong> (whole program to machine code: C, C++), an <strong>interpreter</strong> (statement by statement: Python, JavaScript) or both (Java compiles to bytecode for the JVM).</li>
+<li><strong>C</strong> (Dennis Ritchie, Bell Labs, 1972) is procedural and close to hardware; <strong>C++</strong> (Bjarne Stroustrup, 1979 to 1985) adds classes, templates and the STL; standards C++11, 14, 17, 20, 23.<sup><a href="#fn1" id="fr1">1</a></sup></li>
+<li><strong>Data types:</strong> int (usually 4 bytes), char (1), bool, float (4), double (8), long long (8); signed and unsigned; sizeof gives sizes.</li>
+<li><strong>Control:</strong> if, if-else, switch; while, do-while, for, range-based for; break, continue, return.</li>
+<li><strong>Functions:</strong> declaration (prototype) and definition; <strong>pass by value</strong> (copy), <strong>by reference</strong> (&amp;, the function can change the caller variable, MCQ of 2026) and <strong>by pointer</strong>; default arguments; overloading; inline.</li>
+<li><strong>Recursion:</strong> a function calls itself; the <strong>base case</strong> stops the recursion (MCQ of 2026).</li>
+<li><strong>static:</strong> a local static keeps its value between calls; a global static has internal linkage; a static class member is shared by all objects. <strong>const</strong> makes a value read-only.</li>
+<li><strong>Arrays:</strong> fixed-size, contiguous, same type, indexed from 0; access outside the bounds is <strong>undefined behaviour</strong> (often a garbage value, MCQ of 2024).</li>
+<li><strong>Pointers:</strong> hold addresses; <em>dereferences, &amp; takes the address; pointer arithmetic; new and delete for dynamic memory; references are aliases.</em></li>
+<li><strong>Structures</strong> group members of different types, each with its own storage (MCQ of 2026); <strong>unions</strong> share one storage area among members.</li>
+<li><strong>Good practice:</strong> meaningful names, comments, input validation, no magic numbers, modular functions, test cases.</li>
+</ul><h3>1. Programs and Translation</h3><p><strong>Steps:</strong> edit source (.cpp) → <strong>preprocessor</strong> (#include, #define, conditional compilation) → <strong>compiler</strong> (to assembly and object code) → <strong>assembler</strong> → <strong>linker</strong> (joins object files and libraries into an executable) → <strong>loader</strong> (places it in memory to run). Errors: <strong>syntax errors</strong> (found by the compiler, MCQ of 2024: the compiler can check syntax errors), <strong>linker errors</strong> (undefined references), <strong>run-time errors</strong> (division by zero, invalid memory access), <strong>logical errors</strong> (wrong results; found by testing).</p><p><strong>Paradigms:</strong> procedural (C, Pascal), object-oriented (C++, Java, Smalltalk), functional (Haskell, Lisp), logic (Prolog), scripting (Python, JavaScript), and multi-paradigm.</p><h3>2. Structure of a C++ Program</h3><div class="sumbox"><p>#include &lt;iostream&gt; // preprocessor directive: header for cin and cout</p>
+<p>using namespace std; // use names from the std namespace</p>
+<p>int main() { // execution starts in main</p>
+<p>int a, b; // declarations</p>
+<p>cout &lt;&lt; "Enter two integers: ";</p>
+<p>cin &gt;&gt; a &gt;&gt; b; // input</p>
+<p>cout &lt;&lt; "Sum = " &lt;&lt; a + b &lt;&lt; endl; // output</p>
+<p>return 0; // 0 tells the OS that the program ended normally</p>
+<p>}</p></div><p>In C the same program uses #include &lt;stdio.h&gt;, printf and scanf: printf(“Sum = %d\n”, a + b);</p><h3>3. Data Types, Variables and Constants</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Type</strong></th>
+<th><strong>Typical Size</strong></th>
+<th><strong>Range or Remarks</strong></th>
+</tr>
+<tr>
+<th>char</th>
+<th>1 byte</th>
+<th>−128 to 127 (signed) or 0 to 255 (unsigned); holds ASCII codes</th>
+</tr>
+<tr>
+<th>bool</th>
+<th>1 byte</th>
+<th>true or false (C++; C99 has _Bool and stdbool.h)</th>
+</tr>
+<tr>
+<th>short</th>
+<th>2 bytes</th>
+<th>−32,768 to 32,767</th>
+</tr>
+<tr>
+<th>int</th>
+<th>4 bytes</th>
+<th>−2,147,483,648 to 2,147,483,647</th>
+</tr>
+<tr>
+<th>long long</th>
+<th>8 bytes</th>
+<th>about ±9.2 × 10<sup>18</sup></th>
+</tr>
+<tr>
+<th>float</th>
+<th>4 bytes</th>
+<th>about 7 significant digits (IEEE 754 single)</th>
+</tr>
+<tr>
+<th>double</th>
+<th>8 bytes</th>
+<th>about 15 significant digits (IEEE 754 double)</th>
+</tr>
+<tr>
+<th>void</th>
+<th>none</th>
+<th>no value; generic pointers (void*)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Variables</strong> have a name, type, value and address. <strong>Constants:</strong> literal constants (42, 3.14, 'A', “text”); const variables (const double PI = 3.14159;); #define macros (no type check); constexpr (C++11, evaluated at compile time); enumerations. <strong>Type conversion:</strong> implicit (int to double in mixed expressions) and explicit casts (static_cast&lt;double&gt;(x)); integer division truncates (7 / 2 = 3).</p><h3>4. Operators and Precedence</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Group</strong></th>
+<th><strong>Operators (highest precedence first in the table)</strong></th>
+</tr>
+<tr>
+<th>Postfix and unary</th>
+<th>x++ x-- ! ~ unary minus, prefix ++ --, * (dereference), &amp; (address), sizeof, casts</th>
+</tr>
+<tr>
+<th>Multiplicative</th>
+<th>* / % (remainder)</th>
+</tr>
+<tr>
+<th>Additive</th>
+<th>+ −</th>
+</tr>
+<tr>
+<th>Shift</th>
+<th>&lt;&lt; &gt;&gt;</th>
+</tr>
+<tr>
+<th>Relational</th>
+<th>&lt; &lt;= &gt; &gt;=</th>
+</tr>
+<tr>
+<th>Equality</th>
+<th>== !=</th>
+</tr>
+<tr>
+<th>Bitwise</th>
+<th>&amp; then ^ then the bitwise OR operator</th>
+</tr>
+<tr>
+<th>Logical</th>
+<th>&amp;&amp; then the logical OR operator (short-circuit)</th>
+</tr>
+<tr>
+<th>Conditional</th>
+<th>condition ? a : b</th>
+</tr>
+<tr>
+<th>Assignment</th>
+<th>= += −= *= /= %= &lt;&lt;= &gt;&gt;= &amp;= ^=</th>
+</tr>
+<tr>
+<th>Comma</th>
+<th>,</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Notes:</strong> the prefix form ++x increments before use; the postfix form x++ uses the old value then increments. Logical operators short-circuit: in (p != nullptr &amp;&amp; p-&gt;x &gt; 0), the second test runs only if p is not null. Assignment (=) and equality (==) are different; if (x = 5) is a common bug.</p><h3>5. Control Structures</h3><div class="sumbox"><p>// selection</p>
+<p>if (marks &gt;= 50) cout &lt;&lt; "Pass"; else cout &lt;&lt; "Fail";</p>
+<p>switch (choice) { // integral or enum expression</p>
+<p>case 1: cout &lt;&lt; "One"; break;</p>
+<p>case 2: cout &lt;&lt; "Two"; break;</p>
+<p>default: cout &lt;&lt; "Other";</p>
+<p>}</p>
+<p>// repetition</p>
+<p>for (int i = 1; i &lt;= 10; i++) sum += i; // counter-controlled</p>
+<p>while (n != 0) { digits++; n /= 10; } // pre-test loop</p>
+<p>do { cin &gt;&gt; x; } while (x &lt; 0); // post-test loop: runs at least once</p>
+<p>for (int v : arr) cout &lt;&lt; v &lt;&lt; ' '; // range-based for (C++11)</p></div><p><strong>Structured programming</strong> (Böhm and Jacopini, 1966): any algorithm can be written with sequence, selection and repetition alone, without goto.</p><h3>6. Functions, Parameter Passing and Recursion</h3><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>void byValue(int x) { x = 100; } // works on a copy</p>
+<p>void byReference(int &amp;x) { x = 100; } // works on the caller variable</p>
+<p>void byPointer(int *x) { *x = 100; } // works through the address</p>
+<p>int main() {</p>
+<p>int a = 1, b = 1, c = 1;</p>
+<p>byValue(a); byReference(b); byPointer(&amp;c);</p>
+<p>cout &lt;&lt; a &lt;&lt; ' ' &lt;&lt; b &lt;&lt; ' ' &lt;&lt; c; // prints 1 100 100</p>
+<p>}</p></div><p>To let a function <strong>modify the input variable</strong>, pass it <strong>by reference</strong> (MCQ of 2026, B); a pointer parameter also works, but the clean C++ answer is the reference. Use <strong>const references</strong> (const string &amp;s) to pass large objects without copying and without permission to change them.</p><p><strong>Recursion.</strong> A recursive function has a <strong>base case</strong> that stops the recursion and a <strong>recursive case</strong> that moves toward it (MCQ of 2026, A). Without a base case, the calls continue until the call stack overflows.</p><div class="sumbox"><p>long long factorial(int n) {</p>
+<p>if (n &lt;= 1) return 1; // base case</p>
+<p>return n * factorial(n - 1); // recursive case</p>
+<p>}</p></div><p class="inl">Each call adds an activation record (parameters, locals, return address) to the <strong>call stack</strong>. Recursion suits problems with self-similar structure (trees, divide and conquer, backtracking); iteration is usually faster and uses less memory. Tail recursion can be optimised into a loop.</p><h3>7. Scope, Storage Classes, const and static</h3><p><strong>Scope:</strong> block (local), function, file (global), namespace, class. <strong>Lifetime:</strong> automatic (locals, on the stack), static (whole run), dynamic (heap, until delete).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Specifier</strong></th>
+<th><strong>Effect</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+<tr>
+<th>auto (C) or default local</th>
+<th>Automatic storage; created at block entry, destroyed at exit; in C++11 auto deduces the type instead</th>
+<th>auto x = 3.5; (x is double)</th>
+</tr>
+<tr>
+<th>register</th>
+<th>Hint to keep in a register (deprecated in C++, removed in C++17)</th>
+<th>register int i;</th>
+</tr>
+<tr>
+<th>static (local variable)</th>
+<th>Keeps its value between calls; initialised once</th>
+<th>counter of calls</th>
+</tr>
+<tr>
+<th>static (global or function)</th>
+<th>Internal linkage: visible only in its file</th>
+<th>static int helper();</th>
+</tr>
+<tr>
+<th>static (class member)</th>
+<th>One copy shared by all objects; static member functions have no this pointer</th>
+<th>static int count;</th>
+</tr>
+<tr>
+<th>extern</th>
+<th>Declares a variable defined in another file</th>
+<th>extern int total;</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>const and static compared (2025, Q.3(b)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>const</strong></th>
+<th><strong>static</strong></th>
+</tr>
+<tr>
+<th>Purpose</th>
+<th>Makes a value read-only after initialisation</th>
+<th>Controls lifetime, linkage or sharing</th>
+</tr>
+<tr>
+<th>On a local variable</th>
+<th>Value cannot change in that scope</th>
+<th>Variable keeps its value between calls</th>
+</tr>
+<tr>
+<th>On a global</th>
+<th>Internal linkage by default in C++; cannot change</th>
+<th>Internal linkage (file scope)</th>
+</tr>
+<tr>
+<th>In a class</th>
+<th>const data member must be set in the constructor initialiser list; const member function promises not to modify the object (void show() const;)</th>
+<th>Shared by all objects; defined once outside the class; static functions use only static members</th>
+</tr>
+<tr>
+<th>With pointers</th>
+<th>const int *p (pointee read-only); int * const p (pointer fixed)</th>
+<th>Not applicable</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>class Account {</p>
+<p>const int id; // fixed for each object</p>
+<p>static int created; // shared by all objects</p>
+<p>public:</p>
+<p>Account(int i) : id(i) { created++; }</p>
+<p>int getId() const { return id; } // const member function</p>
+<p>static int count() { return created; } // static member function</p>
+<p>};</p>
+<p>int Account::created = 0; // definition of the static member</p>
+<p>int visits() { static int n = 0; return ++n; } // static local keeps its value</p>
+<p>int main() {</p>
+<p>Account a(1), b(2);</p>
+<p>cout &lt;&lt; Account::count() &lt;&lt; endl; // 2</p>
+<p>visits(); visits(); cout &lt;&lt; visits() &lt;&lt; endl; // 3</p>
+<p>}</p></div><p><strong>The static keyword in C (MCQ of 2025).</strong> In C, static int x = 5; (a declaration with an initialiser) and static int f(void); (a prototype with internal linkage) are valid; static static int y; is invalid because a storage class may appear only once, so that option is the false statement (key doubtful because the printed options were partly unclear).</p><h3>8. Arrays and Matrices</h3><p>An <strong>array</strong> is a fixed-size collection of elements of the same type stored in <strong>contiguous</strong> memory and accessed by index from 0 to n − 1. int a[5] = {10, 20, 30, 40, 50}; then a[0] is 10 and a[4] is 50. The name a converts to a pointer to a[0], and a[i] means *(a + i).</p><p><strong>Out-of-bounds access.</strong> C and C++ do not check bounds: a read of a[5] in a five-element array is <strong>undefined behaviour</strong>; it usually prints a <strong>garbage value</strong> from the memory beyond the array (MCQ of 2024, A), and writing there may corrupt data or crash the program. std::vector::at() and std::array::at() check bounds and throw out_of_range.</p><p><strong>Advantages and limitations (2026, Q.3(b)).</strong> <em>Advantage:</em> O(1) random access by index, cache-friendly contiguous storage, simple to use, and searching a sorted array by binary search takes O(log n). <em>Limitation:</em> fixed size (in static arrays), and insertion or deletion in the middle needs a shift of later elements (O(n)); all elements must be of one type. Dynamic arrays (std::vector) grow automatically at amortised O(1) per push_back.</p><p><strong>Two-dimensional arrays</strong> are stored in <strong>row-major</strong> order in C and C++ (column-major in Fortran and MATLAB). Address of a[i][j] in an array of R rows and C columns = base + (i × C + j) × size of element.</p><h3>9. Strings</h3><p><strong>C strings</strong> are char arrays terminated by the null character '\0': char name[20] = “Ali”; functions in &lt;cstring&gt; (strlen, strcpy, strcat, strcmp) do not check sizes, which can cause buffer overflows (strncpy and snprintf are safer). <strong>C++ std::string</strong> manages memory automatically: s.length(), s + t, s.substr(pos, len), s.find(“x”), getline(cin, s) for a whole line; comparison with ==.</p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>#include &lt;string&gt;</p>
+<p>#include &lt;algorithm&gt;</p>
+<p>using namespace std;</p>
+<p>int main() {</p>
+<p>string s = "Pakistan";</p>
+<p>reverse(s.begin(), s.end()); // natsikaP</p>
+<p>cout &lt;&lt; s &lt;&lt; " has " &lt;&lt; s.size() &lt;&lt; " characters\n";</p>
+<p>int vowels = count_if(s.begin(), s.end(), [](char c) {</p>
+<p>c = tolower(c); return c=='a'||c=='e'||c=='i'||c=='o'||c=='u'; });</p>
+<p>cout &lt;&lt; "Vowels: " &lt;&lt; vowels &lt;&lt; endl; // 3</p>
+<p>}</p></div><h3>10. Pointers, References and Dynamic Memory</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Concept</strong></th>
+<th><strong>Explanation and Syntax</strong></th>
+</tr>
+<tr>
+<th>Pointer declaration</th>
+<th>int *p; holds the address of an int</th>
+</tr>
+<tr>
+<th>Address-of and dereference</th>
+<th>p = &amp;x; *p = 5; sets x to 5</th>
+</tr>
+<tr>
+<th>Null pointer</th>
+<th>p = nullptr; (C++11) or NULL; check before use</th>
+</tr>
+<tr>
+<th>Pointer arithmetic</th>
+<th>p + 1 points to the next element (advances by sizeof the type); p2 − p1 gives the number of elements between</th>
+</tr>
+<tr>
+<th>Pointer to pointer</th>
+<th>int **pp = &amp;p;</th>
+</tr>
+<tr>
+<th>Pointers and arrays</th>
+<th>a[i] equals *(a + i); arrays decay to pointers when passed to functions</th>
+</tr>
+<tr>
+<th>Dynamic memory (C++)</th>
+<th>int *arr = new int[n]; … delete[] arr;</th>
+</tr>
+<tr>
+<th>Dynamic memory (C)</th>
+<th>malloc, calloc, realloc and free from &lt;stdlib.h&gt;</th>
+</tr>
+<tr>
+<th>Memory leak</th>
+<th>Allocated memory never freed; avoided by RAII and smart pointers (unique_ptr, shared_ptr)</th>
+</tr>
+<tr>
+<th>Dangling pointer</th>
+<th>Points to memory already freed or out of scope; set to nullptr after delete</th>
+</tr>
+<tr>
+<th>Reference</th>
+<th>int &amp;r = x; an alias that must be initialised and cannot be reseated</th>
+</tr>
+<tr>
+<th>Function pointer</th>
+<th>int (*fp)(int, int) = add; used for callbacks</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Pointers and references compared.</strong> A pointer is a separate variable that holds an address, can be null, can be changed to point elsewhere, and needs * to reach the value; a reference is another name for a variable that already exists, cannot be null, cannot be reseated and uses normal syntax.</p><p><strong>A traced example (style of the MCQ of 2025).</strong></p><div class="sumbox"><p>int x = 10;</p>
+<p>int *p = &amp;x;</p>
+<p>int &amp;r = x;</p>
+<p>*p = 40; // x is 40</p>
+<p>r = 60; // x is 60, since r is another name for x</p>
+<p>cout &lt;&lt; x; // prints 60</p></div><p class="inl">The MCQ of 2025 set a similar program with options 40, 60, error and none; if the last assignment is through the reference, the output is <strong>60</strong> (key doubtful because the printed code was not available).</p><h3>11. Structures, Unions and Enumerations</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Feature</strong></th>
+<th><strong>Structure (struct)</strong></th>
+<th><strong>Union (union)</strong></th>
+</tr>
+<tr>
+<th>Members</th>
+<th>Each member has its own storage</th>
+<th>All members share the same storage</th>
+</tr>
+<tr>
+<th>Size</th>
+<th>At least the sum of member sizes (plus padding)</th>
+<th>Size of the largest member</th>
+</tr>
+<tr>
+<th>Use</th>
+<th>Group related data of different types: a student record (MCQ of 2026, A)</th>
+<th>Save memory when only one member is used at a time; type punning; variant records</th>
+</tr>
+<tr>
+<th>Access</th>
+<th>All members valid at once</th>
+<th>Only the member last written is valid</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><div class="sumbox"><p>struct Student { int roll; char grade; double gpa; }; // groups different data types</p>
+<p>union Value { int i; float f; char c; }; // members overlap in memory</p>
+<p>enum class Colour { Red, Green, Blue }; // scoped enumeration (C++11)</p>
+<p>Student s = {101, 'A', 3.75};</p>
+<p>cout &lt;&lt; s.roll &lt;&lt; ' ' &lt;&lt; s.grade &lt;&lt; ' ' &lt;&lt; s.gpa;</p></div><p>In C++, a struct can have member functions, constructors and access specifiers like a class; the only difference is that struct members and base classes are public by default and class members private.</p><h3>12. Files</h3><p>C++ file streams in &lt;fstream&gt;: ofstream (write), ifstream (read), fstream (both); modes ios::in, ios::out, ios::app (append), ios::binary.</p><div class="sumbox"><p>#include &lt;fstream&gt;</p>
+<p>#include &lt;iostream&gt;</p>
+<p>#include &lt;string&gt;</p>
+<p>using namespace std;</p>
+<p>int main() {</p>
+<p>ofstream out("marks.txt");</p>
+<p>out &lt;&lt; "Ali 78\nSara 91\n";</p>
+<p>out.close();</p>
+<p>ifstream in("marks.txt");</p>
+<p>string name; int m;</p>
+<p>while (in &gt;&gt; name &gt;&gt; m) cout &lt;&lt; name &lt;&lt; ": " &lt;&lt; m &lt;&lt; endl;</p>
+<p>}</p></div><p>C uses FILE *fp = fopen(“marks.txt”, “r”); fscanf, fprintf, fgets, fclose. Always check that a file opened (if (!in) …).</p><h3>13. Pseudocode and Flowcharts</h3><p><strong>Pseudocode</strong> states an algorithm in structured English, independent of language; <strong>flowcharts</strong> use standard symbols: oval (start or end), parallelogram (input or output), rectangle (process), diamond (decision), arrows (flow), circle (connector).</p><p><strong>Pseudocode for an expression (2024, Q.3(b)).</strong> For an expression such as y = (a + b) × (c − d) ÷ e:</p><div class="sumbox"><p>BEGIN</p>
+<p>INPUT a, b, c, d, e</p>
+<p>IF e = 0 THEN</p>
+<p>OUTPUT "Division by zero"</p>
+<p>ELSE</p>
+<p>sum &lt;- a + b</p>
+<p>diff &lt;- c - d</p>
+<p>y &lt;- sum * diff / e</p>
+<p>OUTPUT y</p>
+<p>END IF</p>
+<p>END</p></div><h3>14. Solved Programs from the Papers</h3><p><strong>Letter grade to numeric value (2024, Q.3(a)).</strong></p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>#include &lt;cctype&gt;</p>
+<p>using namespace std;</p>
+<p>int main() {</p>
+<p>char g;</p>
+<p>cout &lt;&lt; "Enter grade (A-F): ";</p>
+<p>cin &gt;&gt; g;</p>
+<p>g = toupper(g);</p>
+<p>double value;</p>
+<p>switch (g) {</p>
+<p>case 'A': value = 4.0; break;</p>
+<p>case 'B': value = 3.0; break;</p>
+<p>case 'C': value = 2.0; break;</p>
+<p>case 'D': value = 1.0; break;</p>
+<p>case 'F': value = 0.0; break;</p>
+<p>default: cout &lt;&lt; "Invalid grade\n"; return 1;</p>
+<p>}</p>
+<p>cout &lt;&lt; "Numeric value: " &lt;&lt; value &lt;&lt; endl;</p>
+<p>return 0;</p>
+<p>}</p></div><p><strong>Area and perimeter of a rectangle (2024, Q.4(a)).</strong></p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>int main() {</p>
+<p>double length, width;</p>
+<p>cout &lt;&lt; "Enter length and width: ";</p>
+<p>cin &gt;&gt; length &gt;&gt; width;</p>
+<p>if (length &lt;= 0 || width &lt;= 0) { cout &lt;&lt; "Dimensions must be positive\n"; return 1; }</p>
+<p>cout &lt;&lt; "Area = " &lt;&lt; length * width &lt;&lt; endl;</p>
+<p>cout &lt;&lt; "Perimeter = " &lt;&lt; 2 * (length + width) &lt;&lt; endl;</p>
+<p>return 0;</p>
+<p>}</p></div><p><strong>Celsius to Fahrenheit (2024, Q.4(b)).</strong> F = C × 9 ÷ 5 + 32 (so 100 °C = 212 °F and −40 °C = −40 °F).</p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>double toFahrenheit(double c) { return c * 9.0 / 5.0 + 32.0; } // 9.0 avoids integer division</p>
+<p>int main() {</p>
+<p>double c;</p>
+<p>cout &lt;&lt; "Temperature in Celsius: ";</p>
+<p>cin &gt;&gt; c;</p>
+<p>cout &lt;&lt; c &lt;&lt; " C = " &lt;&lt; toFahrenheit(c) &lt;&lt; " F" &lt;&lt; endl;</p>
+<p>}</p></div><p><strong>Days in a month for a given year (2024, Q.4(c)).</strong> A year is a leap year if it is divisible by 4 and not by 100, or divisible by 400 (2000 and 2024 are leap years; 1900 is not).</p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>bool isLeap(int y) { return (y % 4 == 0 &amp;&amp; y % 100 != 0) || (y % 400 == 0); }</p>
+<p>int daysInMonth(int m, int y) {</p>
+<p>switch (m) {</p>
+<p>case 2: return isLeap(y) ? 29 : 28;</p>
+<p>case 4: case 6: case 9: case 11: return 30;</p>
+<p>case 1: case 3: case 5: case 7: case 8: case 10: case 12: return 31;</p>
+<p>default: return -1; // invalid month</p>
+<p>}</p>
+<p>}</p>
+<p>int main() {</p>
+<p>int m, y;</p>
+<p>cout &lt;&lt; "Enter month (1-12) and year: ";</p>
+<p>cin &gt;&gt; m &gt;&gt; y;</p>
+<p>int d = daysInMonth(m, y);</p>
+<p>if (d == -1) cout &lt;&lt; "Invalid month\n"; else cout &lt;&lt; "Days: " &lt;&lt; d &lt;&lt; endl;</p>
+<p>}</p></div><p><strong>Sum of an arithmetic series (2025, Q.4(a)).</strong> For first term a, common difference d and n terms, S(n) = n ÷ 2 × [2a + (n − 1)d]; the program shows both the loop and the formula, which check each other.</p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>int main() {</p>
+<p>double a, d; int n;</p>
+<p>cout &lt;&lt; "First term, common difference, number of terms: ";</p>
+<p>cin &gt;&gt; a &gt;&gt; d &gt;&gt; n;</p>
+<p>double sumLoop = 0, term = a;</p>
+<p>for (int i = 1; i &lt;= n; i++) { sumLoop += term; term += d; }</p>
+<p>double sumFormula = n / 2.0 * (2 * a + (n - 1) * d);</p>
+<p>cout &lt;&lt; "Sum (loop) = " &lt;&lt; sumLoop &lt;&lt; "\nSum (formula) = " &lt;&lt; sumFormula &lt;&lt; endl;</p>
+<p>}</p></div><p>Example: a = 2, d = 3, n = 5 gives 2 + 5 + 8 + 11 + 14 = 40, and 5 ÷ 2 × (4 + 12) = 40.</p><p><strong>Multiplication of two 2×2 matrices (2025, Q.4(b)).</strong> C[i][j] = Σ over k of A[i][k] × B[k][j].</p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>int main() {</p>
+<p>int A[2][2], B[2][2], C[2][2] = {0};</p>
+<p>cout &lt;&lt; "Enter matrix A (4 numbers): ";</p>
+<p>for (int i = 0; i &lt; 2; i++) for (int j = 0; j &lt; 2; j++) cin &gt;&gt; A[i][j];</p>
+<p>cout &lt;&lt; "Enter matrix B (4 numbers): ";</p>
+<p>for (int i = 0; i &lt; 2; i++) for (int j = 0; j &lt; 2; j++) cin &gt;&gt; B[i][j];</p>
+<p>for (int i = 0; i &lt; 2; i++)</p>
+<p>for (int j = 0; j &lt; 2; j++)</p>
+<p>for (int k = 0; k &lt; 2; k++)</p>
+<p>C[i][j] += A[i][k] * B[k][j];</p>
+<p>cout &lt;&lt; "Product:\n";</p>
+<p>for (int i = 0; i &lt; 2; i++) { for (int j = 0; j &lt; 2; j++) cout &lt;&lt; C[i][j] &lt;&lt; '\t'; cout &lt;&lt; '\n'; }</p>
+<p>}</p></div><p>Check: A = [1 2; 3 4], B = [5 6; 7 8] gives C = [19 22; 43 50].</p><p><strong>Complex numbers with a structure (2025, Q.4(c)).</strong></p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>struct Complex { double re, im; };</p>
+<p>Complex add(Complex a, Complex b) { return { a.re + b.re, a.im + b.im }; }</p>
+<p>void display(Complex c) {</p>
+<p>if (c.im &gt;= 0) cout &lt;&lt; c.re &lt;&lt; " + " &lt;&lt; c.im &lt;&lt; "i\n";</p>
+<p>else cout &lt;&lt; c.re &lt;&lt; " - " &lt;&lt; -c.im &lt;&lt; "i\n";</p>
+<p>}</p>
+<p>int main() {</p>
+<p>Complex x, y;</p>
+<p>cout &lt;&lt; "Enter real and imaginary parts of first number: "; cin &gt;&gt; x.re &gt;&gt; x.im;</p>
+<p>cout &lt;&lt; "Enter real and imaginary parts of second number: "; cin &gt;&gt; y.re &gt;&gt; y.im;</p>
+<p>cout &lt;&lt; "Sum = "; display(add(x, y)); // (3 + 2i) + (1 - 5i) = 4 - 3i</p>
+<p>}</p></div><p><strong>Reverse an array with pointers (2026, Q.3(c)).</strong> Pseudocode: set a pointer left to the first element and right to the last; while left &lt; right, swap the values they point to, move left forward and right back.</p><div class="sumbox"><p>PROCEDURE ReverseArray(A, n)</p>
+<p>left &lt;- address of A[0]</p>
+<p>right &lt;- address of A[n - 1]</p>
+<p>WHILE left &lt; right DO</p>
+<p>temp &lt;- value at left</p>
+<p>value at left &lt;- value at right</p>
+<p>value at right &lt;- temp</p>
+<p>left &lt;- left + 1</p>
+<p>right &lt;- right - 1</p>
+<p>END WHILE</p>
+<p>END PROCEDURE</p>
+<p>// C++ version</p>
+<p>void reverseArray(int *a, int n) {</p>
+<p>int *left = a, *right = a + n - 1;</p>
+<p>while (left &lt; right) {</p>
+<p>int t = *left; *left = *right; *right = t;</p>
+<p>++left; --right;</p>
+<p>}</p>
+<p>}</p></div><p>Time O(n) (n ÷ 2 swaps), extra space O(1). Example: {1, 2, 3, 4, 5} becomes {5, 4, 3, 2, 1}.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Translation: preprocessor, compiler, assembler, linker, loader; syntax errors found by the compiler (MCQ of 2024).</p>
+<p>- Types and sizes; constants; conversions; integer division.</p>
+<p>- Operators and precedence; prefix and postfix; short-circuit logic.</p>
+<p>- Control: if, switch, while, do-while, for; structured programming.</p>
+<p>- Pass by value, reference (to modify the caller, MCQ of 2026) and pointer.</p>
+<p>- Recursion with a base case (MCQ of 2026); call stack.</p>
+<p>- Storage classes; const and static compared (2025 Q.3(b)); static static is invalid (MCQ of 2025).</p>
+<p>- Arrays: contiguous, 0-based, out-of-bounds gives garbage (MCQ of 2024); advantages and limits (2026 Q.3(b)); row-major order.</p>
+<p>- Strings: C strings and std::string.</p>
+<p>- Pointers and references; dynamic memory; leaks and dangling pointers; output 60 in the pointer and reference trace (MCQ of 2025, doubtful).</p>
+<p>- Structures group different types (MCQ of 2026); unions share storage.</p>
+<p>- Files with fstream; pseudocode and flowcharts.</p>
+<p>- Programs: grades, rectangle, temperature, days in month, AP sum, matrix product, complex numbers, array reversal.</p>
+<p><strong>Remember:</strong> <em>in program questions, write complete code with headers, input checks and a sample run; examiners give marks for correctness and clarity.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>Grade program; pseudocode for an expression</strong> (2024 P-I, Q.3(a), (b)): parts 13 and 14.</li>
+<li><strong>Rectangle; Celsius to Fahrenheit; days in a month</strong> (2024 P-I, Q.4): part 14.</li>
+<li><strong>const and static</strong> (2025 P-I, Q.3(b)): part 7.</li>
+<li><strong>Arithmetic series; matrix product; complex numbers</strong> (2025 P-I, Q.4): part 14.</li>
+<li><strong>Arrays; reverse an array with pointers</strong> (2026 P-I, Q.3(b), (c)): parts 8 and 14.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The type sizes, which depend on the platform (the values given are typical of 64-bit systems).</li>
+<li>The keys of the MCQs on static in C and on the pointer and reference output (2025), whose printed code was not available.</li>
+<li>The dates of C and C++ and of the Böhm and Jacopini theorem.</li>
+<li>The programs were written for these notes and checked by hand trace; compile them before use in practice.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>Bjarne Stroustrup, The C++ Programming Language, 4th edition (Addison-Wesley, 2013); Brian W. Kernighan and Dennis M. Ritchie, The C Programming Language, 2nd edition (Prentice Hall, 1988).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="programming-fundamentals-in-c-and-c.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="the-paper-introduction-to-computing-history-hardware-notes.html">‹ The Paper; Introduction to Computing: Hi…</a><a class="btn" href="the-object-oriented-paradigm-classes-inheritance-notes.html">The Object-Oriented Paradigm: Classes, I… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fprogramming-fundamentals-in-c-and-c-notes.html&amp;t=Programming+Fundamentals+in+C+and+C%2B%2B%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

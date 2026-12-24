@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Engineering and Technologies: Architecture, HTTP, HTML, CSS, JavaScript and the DOM, XML and JSON, PHP, Web Security, SEO and Modern Practice: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Web Engineering and Technologies: Architecture, HTTP, HTML, CSS, JavaScript and the DOM, XML and JSON, PHP, Web Security, SEO and Modern Practice: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/web-engineering-and-technologies-architecture-http-html-css-notes">
+<meta property="og:title" content="Web Engineering and Technologies: Architecture, HTTP, HTML, CSS, JavaScript and the DOM, XML and JSON, PHP, Web Security, SEO and Modern Practice: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Web Engineering and Technologies: Architecture, HTTP, HTML, CSS, JavaScript and the DOM, XML and JSON, PHP, Web Security, SEO and Modern Practice: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/web-engineering-and-technologies-architecture-http-html-css-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Web Engineering and Technologies: Architecture, HTTP, HTML, CSS, JavaScript and the DOM, XML and JSON, PHP, Web Security, SEO and Modern Practice: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="web-engineering-and-technologies-architecture-http-html-css.html#testmount">Test yourself</a><a class="btn ghost" href="web-engineering-and-technologies-architecture-http-html-css.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="web-engineering-and-its-process-requirements-for-websites-we">Web Engineering and its Process; Requirements for Websites; Web Architecture: Client-Server, Three-Tier, MVC, REST; HTML5; CSS: Selectors, Box Model, Layout, Responsive Design and List Styles; JavaScript and the DOM; jQuery and AJAX; XML and JSON; Server-Side Programming with PHP (echo and print, eval, Sessions, Databases); Client-Side Storage; Web Security and Encryption of Content; Search Engine Optimisation; Cost Estimation of Web Applications; Web Testing; Modern Web: SPAs, Micro-Frontends, WebAssembly, PWAs and Accessibility</h2><h3>Introduction</h3><p>Web engineering closes Section B of Paper II. In 2024 the paper asked how SEO improves traffic (with code examples), the pricing factors in the estimation of application development cost, and jQuery code to slide elements up and down; in 2025, requirements engineering in web engineering with functional and non-functional requirements for a website, mechanisms for the encryption of website content, and three-tier architecture. MCQs test PHP echo and print, PHP eval, the DOM, the CSS property for list labels, the Web SQL error code, micro-frontends, WebAssembly and HTTP/3. This section covers the technologies with tested code and the engineering practice around them.</p><h3>Central Points</h3><ul>
+<li><strong>Web engineering</strong> applies systematic, disciplined and measurable approaches to the development, deployment and maintenance of web applications (Murugesan and Ginige, 2001); web apps differ by fast change, many users, content focus, security exposure and continuous evolution.</li>
+<li><strong>Architecture:</strong> client (browser) and server communicate by HTTP; <strong>three-tier</strong> design separates presentation, business logic (application server) and data (database server); <strong>MVC</strong> separates model, view and controller; <strong>REST</strong> APIs expose resources by URLs and HTTP methods.</li>
+<li><strong>HTML5</strong> gives structure and semantics; <strong>CSS</strong> gives presentation (box model, flexbox, grid, media queries); <strong>list-style-type</strong> sets the marker of list items (MCQ of 2025); <strong>JavaScript</strong> gives behaviour.</li>
+<li>The <strong>DOM</strong> is a platform- and language-neutral convention to represent and interact with objects in HTML and XML documents (MCQ of 2025).</li>
+<li><strong>jQuery</strong> simplifies DOM work: slideUp(), slideDown(), slideToggle().</li>
+<li><strong>PHP:</strong> echo and print both output text, but echo can take several arguments and returns nothing while print takes one argument and returns 1, so both statements “they are the same” and “echo takes a single parameter” are false (MCQ of 2024, “None of these”); <strong>eval()</strong> executes a string as PHP code (MCQ of 2024).</li>
+<li><strong>Security:</strong> OWASP Top 10 (broken access control, injection, XSS, CSRF); <strong>TLS</strong> encrypts content in transit; AES at rest; password hashing (bcrypt, Argon2).</li>
+<li><strong>SEO:</strong> semantic HTML, titles and meta descriptions, headings, alt text, structured data, sitemaps, robots.txt, speed, mobile-friendliness, HTTPS, quality content and backlinks.</li>
+<li><strong>Micro-frontends</strong> give stronger isolation and autonomous deployment pipelines for teams (MCQ of 2026); <strong>WebAssembly</strong> enables near-native execution speed in browsers (MCQ of 2026); <strong>HTTP/3</strong> runs over QUIC (Section IX).</li>
+</ul><h3>1. Web Engineering and its Process</h3><p><strong>Characteristics of web applications:</strong> network-intensive; concurrent use by many users; unpredictable load; high availability needs; content-driven; continuous evolution (frequent releases); immediacy (short time to market); security exposure; aesthetics and usability matter; diverse users and devices.</p><p><strong>Process:</strong> communication (business goals, users), planning (estimates, schedule, risks), modelling (analysis of content, interaction, function, navigation, configuration; design of architecture, interface, navigation, content), construction (coding, content, testing), deployment and evaluation, all in short iterations (Agile and DevOps, Section VI).</p><h3>2. Requirements Engineering in Web Engineering (2025, Q.8(a))</h3><p>Requirements engineering for websites follows the general process (Section VI): <strong>elicitation</strong> (stakeholder interviews, user surveys, analysis of competitor sites, analytics of the old site, personas and user stories, workshops), <strong>analysis</strong> (content, interaction, functional, navigation and configuration models; prioritisation), <strong>specification</strong> (a web SRS, wireframes, site maps, user stories with acceptance criteria), <strong>validation</strong> (prototypes and clickable mock-ups, usability tests, reviews) and <strong>management</strong> (change control, since web requirements change often). Web-specific points: diverse unknown users, content strategy, multi-device use, search visibility, legal requirements (privacy, accessibility), analytics.</p><p><strong>Example: an online bookstore.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Type</strong></th>
+<th><strong>Requirements</strong></th>
+</tr>
+<tr>
+<th>Functional</th>
+<th>Users can register and log in (with password reset by e-mail); search books by title, author, ISBN and category; view book details with reviews; add to cart and check out; pay by card, bank transfer or wallet (JazzCash, Easypaisa); track orders; administrators manage the catalogue, stock, prices and orders; e-mail and SMS notifications</th>
+</tr>
+<tr>
+<th>Non-functional: performance</th>
+<th>Pages load in under 2 seconds on 4G for 95 per cent of requests; support 5,000 concurrent users</th>
+</tr>
+<tr>
+<th>Non-functional: security</th>
+<th>HTTPS everywhere; passwords hashed with bcrypt; PCI DSS compliance for card data; protection against OWASP Top 10 attacks; session timeout</th>
+</tr>
+<tr>
+<th>Non-functional: usability and accessibility</th>
+<th>Responsive design for mobile and desktop; WCAG 2.1 AA; checkout in at most four steps; Urdu and English interfaces</th>
+</tr>
+<tr>
+<th>Non-functional: reliability and availability</th>
+<th>99.9 per cent uptime; daily backups; recovery within 4 hours</th>
+</tr>
+<tr>
+<th>Non-functional: scalability and maintainability</th>
+<th>Horizontal scaling of web servers; modular code; documented APIs</th>
+</tr>
+<tr>
+<th>Non-functional: compatibility and SEO</th>
+<th>Works on current Chrome, Firefox, Safari and Edge; search-friendly URLs and metadata</th>
+</tr>
+<tr>
+<th>Non-functional: legal</th>
+<th>Privacy policy; consent for cookies; consumer protection rules</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>3. Web Architecture</h3><p><strong>The basic interaction:</strong> the user enters a URL (scheme://host:port/path?query#fragment); the browser resolves the host by DNS, opens a TCP (or QUIC) connection, negotiates TLS, sends an HTTP request; the web server (Apache, Nginx, IIS) returns static files or passes the request to an application (PHP, Node.js, Python, Java, .NET), which may query a database; the browser parses HTML, builds the DOM, applies CSS (CSSOM), runs JavaScript and renders the page.</p><p><strong>Three-tier web application architecture (2025, Q.8(c)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Tier</strong></th>
+<th><strong>Role</strong></th>
+<th><strong>Technologies</strong></th>
+</tr>
+<tr>
+<th>Presentation tier (client)</th>
+<th>User interface in the browser or mobile app: displays data, collects input, client-side validation</th>
+<th>HTML, CSS, JavaScript, React, Angular, Vue; mobile apps</th>
+</tr>
+<tr>
+<th>Application (logic) tier</th>
+<th>Business rules, processing, authentication and authorisation, workflow; exposes APIs; talks to the data tier</th>
+<th>Web and application servers: PHP (Laravel), Node.js (Express), Java (Spring), Python (Django), ASP.NET</th>
+</tr>
+<tr>
+<th>Data tier</th>
+<th>Stores and retrieves data; integrity, transactions, backups</th>
+<th>Relational DBMS (MySQL, PostgreSQL, SQL Server, Oracle), NoSQL stores, file and object storage</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><em>Flow:</em> a customer clicks “Buy”; the presentation tier sends an HTTPS request; the logic tier checks the session, validates stock and computes the total, then issues SQL to the data tier inside a transaction; the result returns as JSON or HTML for display. <em>Advantages:</em> separation of concerns (teams can work in parallel; each tier changes independently); <strong>scalability</strong> (add web servers behind a load balancer, add database replicas); <strong>security</strong> (the database sits in a private network reachable only from the logic tier); reuse (the same logic tier serves web and mobile clients); easier maintenance. <em>Disadvantages:</em> more complexity, network latency between tiers, more infrastructure to manage. <em>Variants:</em> two-tier client-server (client talks directly to the database), n-tier (caching, message queues, microservices), serverless functions.</p><p><strong>MVC (model-view-controller):</strong> the <strong>model</strong> holds data and business rules, the <strong>view</strong> renders the interface, the <strong>controller</strong> handles input and coordinates; used by Laravel, Django (MTV), Ruby on Rails, ASP.NET MVC, Spring MVC.</p><p><strong>REST</strong> (representational state transfer, Fielding, 2000)<sup><a href="#fn1" id="fr1">1</a></sup>: resources identified by URLs (/api/books/42), manipulated by HTTP methods (GET read, POST create, PUT or PATCH update, DELETE remove), stateless requests, representations in JSON, cacheable responses. <strong>GraphQL</strong> lets clients request exactly the fields they need; <strong>WebSockets</strong> give full-duplex real-time communication (chat, live scores).</p><h3>4. HTML5</h3><div class="sumbox"><p>&lt;!DOCTYPE html&gt;</p>
+<p>&lt;html lang="en"&gt;</p>
+<p>&lt;head&gt;</p>
+<p>&lt;meta charset="UTF-8"&gt;</p>
+<p>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</p>
+<p>&lt;title&gt;Pak Books - Online Bookstore&lt;/title&gt;</p>
+<p>&lt;link rel="stylesheet" href="style.css"&gt;</p>
+<p>&lt;/head&gt;</p>
+<p>&lt;body&gt;</p>
+<p>&lt;header&gt;&lt;h1&gt;Pak Books&lt;/h1&gt;</p>
+<p>&lt;nav&gt;&lt;a href="/"&gt;Home&lt;/a&gt; &lt;a href="/books"&gt;Books&lt;/a&gt; &lt;a href="/contact"&gt;Contact&lt;/a&gt;&lt;/nav&gt;</p>
+<p>&lt;/header&gt;</p>
+<p>&lt;main&gt;</p>
+<p>&lt;article&gt;</p>
+<p>&lt;h2&gt;New Arrivals&lt;/h2&gt;</p>
+<p>&lt;img src="aag.jpg" alt="Cover of Aag ka Darya by Qurratulain Hyder" width="200"&gt;</p>
+<p>&lt;ul class="books"&gt;&lt;li&gt;Aag ka Darya&lt;/li&gt;&lt;li&gt;Udaas Naslain&lt;/li&gt;&lt;/ul&gt;</p>
+<p>&lt;/article&gt;</p>
+<p>&lt;form action="/search" method="get"&gt;</p>
+<p>&lt;label for="q"&gt;Search&lt;/label&gt;</p>
+<p>&lt;input type="search" id="q" name="q" required placeholder="Title or author"&gt;</p>
+<p>&lt;button type="submit"&gt;Go&lt;/button&gt;</p>
+<p>&lt;/form&gt;</p>
+<p>&lt;/main&gt;</p>
+<p>&lt;footer&gt;&amp;copy; 2026 Pak Books&lt;/footer&gt;</p>
+<p>&lt;script src="app.js"&gt;&lt;/script&gt;</p>
+<p>&lt;/body&gt;</p>
+<p>&lt;/html&gt;</p></div><p><strong>HTML5 features:</strong> semantic elements (header, nav, main, article, section, aside, footer, figure); form input types (email, date, number, range, search) and validation attributes (required, pattern, min, max); audio and video without plugins; canvas and SVG graphics; local storage, IndexedDB; geolocation; web workers.</p><h3>5. CSS</h3><p><strong>Selectors:</strong> element (p), class (.books), id (#q), descendant (nav a), child (ul &gt; li), attribute (input[type=“email”]), pseudo-classes (a:hover, li:nth-child(odd)), pseudo-elements (p::first-line). <strong>Cascade and specificity:</strong> inline &gt; id &gt; class &gt; element; later rules win among equals; !important overrides. <strong>Box model:</strong> content, padding, border, margin (box-sizing: border-box includes padding and border in the width).</p><p><strong>Layout:</strong> normal flow, position (static, relative, absolute, fixed, sticky), <strong>flexbox</strong> (one-dimensional: display: flex; justify-content; align-items), <strong>grid</strong> (two-dimensional: grid-template-columns: repeat(3, 1fr)). <strong>Responsive design:</strong> fluid grids, flexible images (max-width: 100%), <strong>media queries</strong>, mobile-first design.</p><div class="sumbox"><p>.books { list-style-type: square; } /* marker of list items: disc, circle, square, decimal, lower-roman, none */</p>
+<p>ol.steps { list-style-type: decimal; }</p>
+<p>.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }</p>
+<p>@media (max-width: 600px) { nav a { display: block; } }</p></div><p class="inl">The property that defines the labels (markers) of list items is <strong>list-style-type</strong> (MCQ of 2025, D); list-style is the shorthand that also sets list-style-position and list-style-image.</p><h3>6. JavaScript and the DOM</h3><p>JavaScript (Brendan Eich, Netscape, 1995; standardised as ECMAScript; ES6 in 2015) is a dynamic, prototype-based language with first-class functions, run in browsers and on servers (Node.js, 2009). Features: let and const, arrow functions, classes, modules, promises and async/await, destructuring, template literals.</p><p><strong>The Document Object Model (DOM)</strong> is a W3C standard: a <strong>platform- and language-neutral interface that represents an HTML or XML document as a tree of objects</strong> (nodes for elements, attributes and text) and lets programs read and change the structure, content and style dynamically. It is “a convention for representing and interacting with objects in HTML documents” (MCQ of 2025, C); it is an API in a general sense but language-independent, not an ASP.NET hierarchy.</p><div class="sumbox"><p>// select, change and react to elements</p>
+<p>const list = document.querySelector('.books');</p>
+<p>const item = document.createElement('li');</p>
+<p>item.textContent = 'Raja Gidh';</p>
+<p>list.appendChild(item);</p>
+<p>document.getElementById('q').addEventListener('input', e =&gt; {</p>
+<p>console.log('Searching for', e.target.value);</p>
+<p>});</p>
+<p>// fetch data from a REST API (AJAX) and render it</p>
+<p>async function loadBooks() {</p>
+<p>const res = await fetch('/api/books');</p>
+<p>if (!res.ok) throw new Error('HTTP ' + res.status);</p>
+<p>const books = await res.json();</p>
+<p>list.innerHTML = books.map(b =&gt; `&lt;li&gt;${b.title}&lt;/li&gt;`).join(''); // escape data in real code (XSS)</p>
+<p>}</p></div><p><strong>Events</strong> bubble from the target up the tree; <strong>event delegation</strong> attaches one handler to a parent. <strong>AJAX</strong> (asynchronous JavaScript and XML; now usually JSON with fetch) updates parts of a page without a full reload.</p><h3>7. jQuery: Slide Effects (2024, Q.8(c))</h3><p>jQuery (John Resig, 2006) is a JavaScript library that simplifies DOM selection, events, effects and AJAX with a concise syntax $(selector).action().</p><div class="sumbox"><p>&lt;!DOCTYPE html&gt;</p>
+<p>&lt;html&gt;</p>
+<p>&lt;head&gt;</p>
+<p>&lt;style&gt;</p>
+<p>#panel { padding: 20px; background: #e8f4ff; border: 1px solid #369; display: none; }</p>
+<p>button { margin: 4px; padding: 6px 14px; }</p>
+<p>&lt;/style&gt;</p>
+<p>&lt;script src="https://code.jquery.com/jquery-3.7.1.min.js"&gt;&lt;/script&gt;</p>
+<p>&lt;/head&gt;</p>
+<p>&lt;body&gt;</p>
+<p>&lt;button id="down"&gt;Slide Down&lt;/button&gt;</p>
+<p>&lt;button id="up"&gt;Slide Up&lt;/button&gt;</p>
+<p>&lt;button id="toggle"&gt;Toggle&lt;/button&gt;</p>
+<p>&lt;div id="panel"&gt;Admissions are open for the Spring 2027 semester.&lt;/div&gt;</p>
+<p>&lt;script&gt;</p>
+<p>$(document).ready(function () {</p>
+<p>$("#down").click(function () { $("#panel").slideDown("slow"); }); // reveal with a sliding motion</p>
+<p>$("#up").click(function () { $("#panel").slideUp(400); }); // hide in 400 ms</p>
+<p>$("#toggle").click(function () {</p>
+<p>$("#panel").slideToggle(600, function () { // callback after the effect</p>
+<p>console.log("Panel is now " + ($(this).is(":visible") ? "shown" : "hidden"));</p>
+<p>});</p>
+<p>});</p>
+<p>});</p>
+<p>&lt;/script&gt;</p>
+<p>&lt;/body&gt;</p>
+<p>&lt;/html&gt;</p></div><p><em>Explanation:</em> the panel starts hidden (display: none); slideDown() animates its height from 0 to full and shows it; slideUp() animates the height to 0 and then hides it; slideToggle() alternates; the first argument is the duration (“slow” = 600 ms, “fast” = 200 ms, or milliseconds) and an optional callback runs when the animation ends. The same effect today can be done with CSS transitions on max-height or the Web Animations API.</p><h3>8. XML and JSON</h3><p><strong>XML</strong> (eXtensible Markup Language, W3C 1998) describes structured data with user-defined tags; well-formed (one root, properly nested and closed tags, quoted attributes) and valid (conforms to a <strong>DTD</strong> or <strong>XML Schema</strong> (XSD)). Related: <strong>XPath</strong> (select nodes), <strong>XSLT</strong> (transform XML), namespaces, SOAP web services, RSS, SVG, XHTML. <strong>JSON</strong> (JavaScript Object Notation) is lighter and dominant in web APIs: objects {“title”: “Basti”, “price”: 950}, arrays, strings, numbers, booleans, null.</p><h3>9. Server-Side Programming with PHP</h3><p>PHP (Rasmus Lerdorf, 1994; PHP 8 from 2020) runs on the server and generates HTML; it powers WordPress, Laravel and much of the web.</p><div class="sumbox"><p>&lt;?php</p>
+<p>// echo and print</p>
+<p>echo "Hello", " ", "World\n"; // echo can output several comma-separated values; returns nothing</p>
+<p>$r = print "Hello\n"; // print outputs one value and returns 1</p>
+<p>echo $r; // 1</p>
+<p>// eval executes a string as PHP code (dangerous with user input)</p>
+<p>$code = '$x = 5 * 4;';</p>
+<p>eval($code);</p>
+<p>echo $x; // 20</p>
+<p>// sessions and a safe database query with PDO prepared statements</p>
+<p>session_start();</p>
+<p>$pdo = new PDO('mysql:host=localhost;dbname=shop;charset=utf8mb4', 'appuser', 'secret',</p>
+<p>[PDO::ATTR_ERRMODE =&gt; PDO::ERRMODE_EXCEPTION]);</p>
+<p>$stmt = $pdo-&gt;prepare('SELECT title, price FROM books WHERE author = :author');</p>
+<p>$stmt-&gt;execute([':author' =&gt; $_GET['author'] ?? '']); // input bound, not concatenated: no SQL injection</p>
+<p>foreach ($stmt as $row) {</p>
+<p>echo htmlspecialchars($row['title']), ' - Rs ', $row['price'], "&lt;br&gt;"; // escape output: no XSS</p>
+<p>}</p>
+<p>$_SESSION['last_search'] = $_GET['author'] ?? '';</p>
+<p>?&gt;</p></div><p><strong>echo and print (MCQ of 2024).</strong> Both are language constructs that output strings; <strong>echo</strong> has no return value and accepts several comma-separated arguments (slightly faster); <strong>print</strong> returns 1 (so it can be used in expressions) and accepts only one argument. Hence “echo and print are the same” is false and “echo takes a single parameter” is false; the answer is <strong>None of these</strong> (D).</p><p><strong>Dynamic code execution (MCQ of 2024).</strong> <strong>eval()</strong> evaluates a string as PHP code, so it is the function for dynamic code execution (A); the Reflection API inspects classes and calls methods dynamically but does not execute arbitrary code strings. Because eval with user input allows code injection, it should be avoided.</p><p><strong>Superglobals:</strong> $_GET, $_POST, $_REQUEST, $_SESSION, $_COOKIE, $_SERVER, $_FILES. <strong>State:</strong> HTTP is stateless; <strong>cookies</strong> store small data in the browser (set with setcookie; flags HttpOnly, Secure, SameSite); <strong>sessions</strong> keep data on the server keyed by a session ID cookie.</p><h3>10. Client-Side Storage and Web SQL</h3><p>Browser storage options: <strong>cookies</strong> (about 4 KB, sent with every request); <strong>localStorage</strong> (persistent key-value strings, about 5 to 10 MB per origin) and <strong>sessionStorage</strong> (per tab); <strong>IndexedDB</strong> (transactional object store for large structured data); the Cache API (service workers). <strong>Web SQL Database</strong> (an SQLite-based API in Chrome and Safari, abandoned by the W3C in 2010 and removed from Chrome in 2024) used transactions with callbacks; its SQLError codes included UNKNOWN_ERR (0), DATABASE_ERR (1), VERSION_ERR (2), TOO_LARGE_ERR (3), QUOTA_ERR (4), SYNTAX_ERR (5), CONSTRAINT_ERR (6) and TIMEOUT_ERR (7). The specification raises an error when an SQLTransactionCallback fails (throws or does not execute properly); the MCQ of 2025 is keyed <strong>UNKNOWN_ERR</strong> (B), although some implementations report other codes (doubtful).</p><h3>11. Web Security and Encryption of Content (2025, Q.8(b))</h3><p><strong>OWASP Top 10 (2021):</strong><sup><a href="#fn2" id="fr2">2</a></sup> broken access control; cryptographic failures; injection (SQL, command, LDAP); insecure design; security misconfiguration; vulnerable and outdated components; identification and authentication failures; software and data integrity failures; security logging and monitoring failures; server-side request forgery (SSRF). Also <strong>cross-site scripting</strong> (XSS: injected scripts run in the browsers of victims; prevented by the escape of output and a Content Security Policy) and <strong>cross-site request forgery</strong> (CSRF: a forged request from another site uses the session of the victim; prevented by anti-CSRF tokens and SameSite cookies).</p><p><strong>Mechanisms to encrypt website content.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Mechanism</strong></th>
+<th><strong>Purpose</strong></th>
+</tr>
+<tr>
+<th>TLS (HTTPS)</th>
+<th>Encrypts all data in transit between browser and server; authenticates the server with an X.509 certificate from a certificate authority (Let's Encrypt offers free certificates); HSTS forces HTTPS</th>
+</tr>
+<tr>
+<th>Encryption at rest</th>
+<th>AES-256 for databases (transparent data encryption), disks and backups; keys kept in a key management service or hardware security module</th>
+</tr>
+<tr>
+<th>Application-level field encryption</th>
+<th>Encrypt sensitive fields (CNIC, card numbers) before storage</th>
+</tr>
+<tr>
+<th>Password hashing</th>
+<th>One-way hashing with salt and a slow function (bcrypt, scrypt, Argon2); never reversible encryption</th>
+</tr>
+<tr>
+<th>End-to-end encryption</th>
+<th>Content encrypted on the client so the server cannot read it (messaging apps; client-side encryption of files)</th>
+</tr>
+<tr>
+<th>Signed and encrypted tokens</th>
+<th>JWT signed (JWS) for integrity and optionally encrypted (JWE); signed cookies</th>
+</tr>
+<tr>
+<th>Subresource Integrity and code signing</th>
+<th>Ensure scripts from CDNs have not been altered</th>
+</tr>
+<tr>
+<th>Digital rights management</th>
+<th>Encrypted media streams (Encrypted Media Extensions)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>TLS in detail.</strong> (1) The client sends ClientHello with supported versions, cipher suites and a key share; (2) the server replies with ServerHello, its certificate and its key share (TLS 1.3 completes the handshake in one round trip); (3) the client verifies the certificate chain to a trusted root CA and the server name; (4) both derive symmetric session keys by <strong>ephemeral Diffie-Hellman</strong> (forward secrecy); (5) application data is encrypted with an authenticated cipher (AES-GCM or ChaCha20-Poly1305), which gives confidentiality and integrity; (6) asymmetric cryptography (RSA or ECDSA signatures) authenticates the server. This hybrid design combines the security of public key methods for key exchange with the speed of symmetric ciphers for bulk data (Section IV).</p><h3>12. Search Engine Optimisation (2024, Q.8(a))</h3><p><strong>SEO</strong> improves the visibility of a site in organic (unpaid) search results, which brings more and better-targeted traffic. Search engines <strong>crawl</strong> pages, <strong>index</strong> their content, and <strong>rank</strong> them by relevance and quality signals.</p><p><strong>Reasons SEO raises traffic:</strong> most users click results on the first page; higher rank brings more clicks; relevant keywords attract users with intent; rich results (stars, prices, FAQs) raise click-through; fast, mobile-friendly pages lower bounce rates; organic traffic is free and durable.</p><p><strong>Techniques with code:</strong></p><div class="sumbox"><p>&lt;!-- 1. Descriptive, unique title and meta description --&gt;</p>
+<p>&lt;title&gt;Buy Urdu Novels Online in Pakistan | Pak Books&lt;/title&gt;</p>
+<p>&lt;meta name="description" content="Order Urdu and English novels with fast delivery across Pakistan. Cash on delivery available."&gt;</p>
+<p>&lt;!-- 2. Mobile-friendly viewport and canonical URL to avoid duplicate content --&gt;</p>
+<p>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</p>
+<p>&lt;link rel="canonical" href="https://www.pakbooks.pk/urdu-novels"&gt;</p>
+<p>&lt;!-- 3. Semantic headings and keyword-rich, readable URLs --&gt;</p>
+<p>&lt;h1&gt;Urdu Novels&lt;/h1&gt; &lt;!-- one h1 per page --&gt;</p>
+<p>&lt;a href="/urdu-novels/aag-ka-darya"&gt;Aag ka Darya&lt;/a&gt;</p>
+<p>&lt;!-- 4. Alternative text for images (also needed for accessibility) --&gt;</p>
+<p>&lt;img src="/img/aag-ka-darya.webp" alt="Aag ka Darya novel cover" loading="lazy" width="300" height="450"&gt;</p>
+<p>&lt;!-- 5. Structured data (JSON-LD, schema.org) for rich results --&gt;</p>
+<p>&lt;script type="application/ld+json"&gt;</p>
+<p>{ "@context": "https://schema.org", "@type": "Book",</p>
+<p>"name": "Aag ka Darya", "author": { "@type": "Person", "name": "Qurratulain Hyder" },</p>
+<p>"offers": { "@type": "Offer", "price": "1200", "priceCurrency": "PKR" } }</p>
+<p>&lt;/script&gt;</p>
+<p>&lt;!-- 6. Open Graph tags for social sharing --&gt;</p>
+<p>&lt;meta property="og:title" content="Aag ka Darya - Pak Books"&gt;</p>
+<p>&lt;meta property="og:image" content="https://www.pakbooks.pk/img/aag-ka-darya.webp"&gt;</p></div><div class="sumbox"><p># robots.txt: tell crawlers what not to crawl and where the sitemap is</p>
+<p>User-agent: *</p>
+<p>Disallow: /cart/</p>
+<p>Sitemap: https://www.pakbooks.pk/sitemap.xml</p>
+<p>&lt;!-- sitemap.xml: list pages for crawlers --&gt;</p>
+<p>&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;</p>
+<p>&lt;url&gt;&lt;loc&gt;https://www.pakbooks.pk/urdu-novels&lt;/loc&gt;&lt;lastmod&gt;2026-12-01&lt;/lastmod&gt;&lt;/url&gt;</p>
+<p>&lt;/urlset&gt;</p></div><p><strong>Other factors:</strong> page speed and Core Web Vitals (Largest Contentful Paint, Interaction to Next Paint, Cumulative Layout Shift), achieved by compressed images (WebP), minified CSS and JavaScript, caching and CDNs; HTTPS (a ranking signal); quality original content that answers user queries; internal links; backlinks from reputable sites; local SEO (Google Business Profile); avoidance of black-hat tricks (keyword stuffing, hidden text, link farms) that bring penalties. Tools: Google Search Console, analytics.</p><h3>13. Cost Estimation of Web Applications (2024, Q.8(b))</h3><p><strong>Pricing factors.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Factor</strong></th>
+<th><strong>Effect on Cost</strong></th>
+</tr>
+<tr>
+<th>Scope and features</th>
+<th>Number and complexity of features (user accounts, payments, search, admin panels, reports, integrations); custom against template-based</th>
+</tr>
+<tr>
+<th>Design</th>
+<th>Custom UI and UX design, branding, animations, number of unique page templates</th>
+</tr>
+<tr>
+<th>Platform and technology</th>
+<th>Web only or with mobile apps; frameworks; licences for commercial software</th>
+</tr>
+<tr>
+<th>Integrations</th>
+<th>Payment gateways, ERP, CRM, SMS, maps, third-party APIs</th>
+</tr>
+<tr>
+<th>Content</th>
+<th>Copy, translation (Urdu and English), photography, data migration from old systems</th>
+</tr>
+<tr>
+<th>Team and location</th>
+<th>Rates of developers (local or foreign; freelance or agency); seniority; team size</th>
+</tr>
+<tr>
+<th>Non-functional demands</th>
+<th>Performance, scalability, security (audits, penetration testing), compliance (PCI DSS), accessibility</th>
+</tr>
+<tr>
+<th>Infrastructure</th>
+<th>Hosting, cloud servers, CDN, domain, SSL, backups, monitoring</th>
+</tr>
+<tr>
+<th>Timeline</th>
+<th>Short deadlines need larger teams or overtime and cost more</th>
+</tr>
+<tr>
+<th>Testing and quality assurance</th>
+<th>Automated tests, device and browser testing, user testing</th>
+</tr>
+<tr>
+<th>Maintenance and support</th>
+<th>Bug fixes, updates, hosting renewal; often 15 to 20 per cent of initial cost per year</th>
+</tr>
+<tr>
+<th>Project management and risk</th>
+<th>Communication overhead, contingency for uncertain requirements</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Methods:</strong> expert judgement and analogy with past projects; work breakdown structure with bottom-up estimates; function points or <strong>web objects</strong> (Reifer); COCOMO II; Agile story points and velocity; three-point (PERT) estimates; pricing models: fixed price, time and materials, dedicated team, subscription (SaaS).</p><h3>14. Web Testing</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Test Type</strong></th>
+<th><strong>Content and Tools</strong></th>
+</tr>
+<tr>
+<th>Unit and integration</th>
+<th>Functions and components (Jest, PHPUnit, pytest)</th>
+</tr>
+<tr>
+<th>Functional and end-to-end</th>
+<th>User flows in real browsers (Selenium, Playwright, Cypress)</th>
+</tr>
+<tr>
+<th>Compatibility</th>
+<th>Browsers, devices, screen sizes, operating systems (BrowserStack)</th>
+</tr>
+<tr>
+<th>Performance, load and stress</th>
+<th>Response times under expected and peak load (JMeter, k6, Lighthouse)</th>
+</tr>
+<tr>
+<th>Security</th>
+<th>Vulnerability scanning and penetration testing (OWASP ZAP, Burp Suite)</th>
+</tr>
+<tr>
+<th>Usability and accessibility</th>
+<th>User tests; WCAG checks (axe, WAVE); screen readers</th>
+</tr>
+<tr>
+<th>Content and links</th>
+<th>Broken links, typographical errors, images</th>
+</tr>
+<tr>
+<th>Regression and continuous testing</th>
+<th>Automated suites in CI pipelines</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>15. The Modern Web</h3><p><strong>Single-page applications</strong> (SPAs) load one page and update it with JavaScript frameworks (<strong>React</strong>, Meta 2013; <strong>Angular</strong>, Google; <strong>Vue</strong>); server-side rendering and static site generation (Next.js, Nuxt) improve SEO and speed. <strong>Progressive web apps</strong> (PWAs) add service workers for offline use, installation and push notifications.</p><p><strong>Micro-frontends</strong> extend microservices to the frontend: the UI is split into fragments owned by separate teams, each built, tested and <strong>deployed independently</strong>; the main benefit is <strong>stronger isolation and autonomous deployment pipelines</strong> (MCQ of 2026, C), not tighter coupling; costs include duplicated dependencies, consistency of design and integration complexity (module federation, Web Components, iframes).</p><p><strong>WebAssembly</strong> (Wasm, W3C standard 2019) is a compact binary instruction format that browsers run in a sandbox at <strong>near-native speed</strong> (MCQ of 2026, B); C, C++, Rust and Go compile to it; uses: games, video and image tools, CAD, scientific computing, codecs, running legacy libraries in the browser; it works alongside JavaScript (which still handles the DOM) and also runs outside browsers (WASI, edge computing).</p><p><strong>Other trends:</strong> <strong>HTTP/3</strong> over QUIC (Section IX); <strong>serverless</strong> functions and edge computing; <strong>Jamstack</strong>; <strong>WebGPU</strong>; web accessibility (<strong>WCAG 2.2</strong>: perceivable, operable, understandable, robust); privacy changes (third-party cookies phased out by browsers); AI features in web applications.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Web engineering: characteristics and process.</p>
+<p>- Web requirements with functional and non-functional examples (2025 Q.8(a)).</p>
+<p>- Architecture: request flow; three-tier (2025 Q.8(c)); MVC; REST, GraphQL, WebSockets.</p>
+<p>- HTML5; CSS selectors, box model, flexbox, grid, media queries; list-style-type (MCQ of 2025).</p>
+<p>- JavaScript; the DOM as a convention to represent and interact with document objects (MCQ of 2025); AJAX with fetch.</p>
+<p>- jQuery slideUp, slideDown and slideToggle code (2024 Q.8(c)).</p>
+<p>- XML and JSON.</p>
+<p>- PHP: echo and print differ, so “None of these” (MCQ of 2024); eval for dynamic code (MCQ of 2024); sessions; PDO prepared statements.</p>
+<p>- Client storage; Web SQL UNKNOWN_ERR (MCQ of 2025, doubtful).</p>
+<p>- OWASP Top 10, XSS, CSRF; encryption mechanisms and TLS (2025 Q.8(b)).</p>
+<p>- SEO with code (2024 Q.8(a)); cost estimation factors (2024 Q.8(b)); web testing.</p>
+<p>- SPAs, PWAs; micro-frontends (MCQ of 2026); WebAssembly (MCQ of 2026); accessibility.</p>
+<p><strong>Remember:</strong> <em>in web questions, a short, correct code example with a sentence on each part earns more than long prose.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>SEO with code; cost estimation factors; jQuery slide effects</strong> (2024 P-II, Q.8): parts 12, 13 and 7.</li>
+<li><strong>Web requirements; encryption of content; three-tier architecture</strong> (2025 P-II, Q.8): parts 2, 11 and 3.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The Web SQL error code for a failed transaction callback (MCQ of 2025), which is doubtful.</li>
+<li>The OWASP Top 10 list is the 2021 edition as recalled; a 2025 edition may differ.</li>
+<li>The dates of JavaScript, jQuery, PHP, React, WebAssembly and the removal of Web SQL from Chrome.</li>
+<li>The PHP and jQuery code was written to standard syntax but not run; the HTML and CSS were checked for well-formedness.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>R. T. Fielding, Architectural Styles and the Design of Network-based Software Architectures, doctoral dissertation, University of California, Irvine (2000).</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>OWASP Foundation, OWASP Top 10: 2021, owasp.org.</em> <a href="#fr2" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="web-engineering-and-technologies-architecture-http-html-css.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="digital-image-processing-fundamentals-enhancement-frequency-notes.html">‹ Digital Image Processing: Fundamentals, …</a><a class="btn" href="../computer-science-for-css.html">All Computer Science for CSS topics ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fweb-engineering-and-technologies-architecture-http-html-css-notes.html&amp;t=Web+Engineering+and+Technologies%3A+Architecture%2C+HTTP%2C+HTML%2C+CSS%2C+JavaScript+and+the+DOM%2C+XML+and+JSON%2C+PHP%2C+Web+Security%2C+SEO+and+Modern+Practice%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

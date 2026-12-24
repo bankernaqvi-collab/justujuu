@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Organization and Architecture: Performance, Instruction Sets, RISC and CISC, Pipelining, Memory Hierarchy, I/O and Parallelism: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Computer Organization and Architecture: Performance, Instruction Sets, RISC and CISC, Pipelining, Memory Hierarchy, I/O and Parallelism: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/computer-organization-and-architecture-performance-notes">
+<meta property="og:title" content="Computer Organization and Architecture: Performance, Instruction Sets, RISC and CISC, Pipelining, Memory Hierarchy, I/O and Parallelism: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Computer Organization and Architecture: Performance, Instruction Sets, RISC and CISC, Pipelining, Memory Hierarchy, I/O and Parallelism: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/computer-organization-and-architecture-performance-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Computer Organization and Architecture: Performance, Instruction Sets, RISC and CISC, Pipelining, Memory Hierarchy, I/O and Parallelism: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="computer-organization-and-architecture-performance.html#testmount">Test yourself</a><a class="btn ghost" href="computer-organization-and-architecture-performance.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="organisation-and-architecture-von-neumann-and-harvard-design">Organisation and Architecture; von Neumann and Harvard Designs; the CPU and the Instruction Cycle; User and System Modes; Performance: Clock, CPI, MIPS, FLOPS, Speedup and the Law of Amdahl; Instruction Set Architecture and Addressing Modes; RISC and CISC; Hardwired and Microprogrammed Control; Pipelining and Hazards; Pipeline Timing; Instruction-Level Parallelism, Superscalar and Multicore Processors; Memory Hierarchy and Access Methods; RAM, ROM and DRAM Refresh; Cache Memory; RAID; Input and Output: Programmed, Interrupt, DMA and Channels; Buffering; Parallel Processing and the Flynn Taxonomy</h2><h3>Introduction</h3><p>Computer architecture opens Section A of Paper II. In 2024 it asked why RAM chips are organised one bit per chip while ROMs have several bits per chip, the share of DRAM time spent on refresh, parallel and independent access in RAID, the aggregate rate of selector and multiplexor channels, why buffering gains at most a factor of two, and instruction-level against machine parallelism. In 2025: the time of one instruction in a five-stage pipeline, cache miss time and line size, RISC and CISC addressing modes, a pipeline diagram, CPI, MIPS and execution time, and memory access methods. In 2026: CISC and RISC with hardwired and microprogrammed control, and ILP, superscalar and multicore design. MCQs test the Harvard architecture, system mode, RISC function calls, the stack, data hazards, speedup, clock rate, pipelines, supercomputer metrics and IRQ conflicts. This section follows Stallings and Patterson and Hennessy.<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li><strong>Architecture</strong> is what the programmer sees (instruction set, data types, addressing); <strong>organisation</strong> is how it is built (control signals, memory technology).</li>
+<li><strong>von Neumann:</strong> one memory for instructions and data (stored program); the <strong>von Neumann bottleneck</strong>. <strong>Harvard:</strong> separate instruction and data memories and buses (MCQ of 2024); modern CPUs use split L1 caches (modified Harvard).</li>
+<li><strong>System (kernel) mode:</strong> the CPU is running operating system code with full privileges (MCQ of 2024); user mode restricts instructions.</li>
+<li><strong>Performance:</strong> CPU time = instruction count × CPI × clock cycle time; clock rate = 1 ÷ cycle time (0.25 ns gives <strong>4 GHz</strong>, MCQ of 2025); A is faster than B by time(B) ÷ time(A) (15 ÷ 10 = <strong>1.5</strong>, MCQ of 2025); MIPS; supercomputers are rated in <strong>FLOPS</strong> (teraflops, petaflops, exaflops) (MCQ of 2025).</li>
+<li><strong>RISC:</strong> few simple fixed-length instructions, load-store, many registers, pipelined, hardwired control; <strong>CISC:</strong> many complex variable-length instructions, many addressing modes, microprogrammed control.</li>
+<li>On a <strong>RISC function call</strong>, the return address register (link register) and frame pointer are set, and the stack pointer is adjusted: “both” (MCQ of 2024).</li>
+<li><strong>Stack:</strong> a set of read/write memory locations reserved for temporary storage during execution (MCQ of 2025).</li>
+<li><strong>Pipelining</strong> overlaps instruction stages to run several instructions at the same time (MCQ of 2026); <strong>hazards:</strong> structural, <strong>data</strong> (the pipeline changes the order of read and write access to operands, MCQ of 2025), control.</li>
+<li><strong>ILP</strong> (a property of the program: independent instructions) against <strong>machine parallelism</strong> (a property of the processor: issue width, functional units).</li>
+<li><strong>Memory hierarchy:</strong> registers, cache, main memory, SSD, disk, tape: faster and costlier per bit at the top.</li>
+<li><strong>Access methods:</strong> sequential (tape), direct (disk), random (RAM), associative (cache tags).</li>
+<li><strong>I/O:</strong> programmed, interrupt-driven, <strong>DMA</strong>, I/O channels (selector and multiplexor); IRQ conflicts are more likely than I/O address conflicts because there are <strong>far more I/O addresses than IRQ lines</strong> (MCQ of 2026).</li>
+</ul><h3>1. Organisation, Architecture and Basic Designs</h3><p><strong>The von Neumann model</strong> (EDVAC report, 1945): a CPU (ALU, control unit, registers), a single memory holding both programs and data, I/O, and a bus. Its limit, the <strong>von Neumann bottleneck</strong>, is that instructions and data share one path to memory. <strong>The Harvard architecture</strong> (Harvard Mark I) uses separate memories and buses for instructions and data, so an instruction and a data word can be fetched at once; it is used in DSPs and microcontrollers (AVR, PIC), and in modern processors as split L1 instruction and data caches over a unified main memory (MCQ of 2024, B).</p><p><strong>Registers.</strong> Program counter (PC, address of the next instruction); instruction register (IR); memory address register (MAR); memory buffer or data register (MBR, MDR); accumulator and general-purpose registers; stack pointer (SP); status register or flags (zero, carry, sign, overflow, interrupt enable).</p><p><strong>The instruction cycle.</strong> <strong>Fetch</strong> (MAR ← PC; MBR ← memory; IR ← MBR; PC ← PC + 1), <strong>decode</strong>, <strong>operand fetch</strong> (with indirect addressing if needed), <strong>execute</strong>, <strong>write back</strong>, and <strong>interrupt check</strong> (if an interrupt awaits service, save the PC and state and jump to the handler).</p><p><strong>Modes.</strong> In <strong>kernel (system) mode</strong> the CPU runs operating system code and may execute privileged instructions (I/O, change of memory maps, interrupt control); the computer is in system mode when the CPU is running OS code (MCQ of 2024, A). In <strong>user mode</strong> such instructions cause a trap. A <strong>system call</strong> or interrupt switches to kernel mode.</p><p><strong>The stack.</strong> A stack is an area of read/write memory reserved for temporary storage during program execution (return addresses, parameters, local variables, saved registers), managed LIFO through the stack pointer (MCQ of 2025, C); it is not a single 8-bit or 16-bit register.</p><h3>2. Performance</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Measure</strong></th>
+<th><strong>Formula and Remarks</strong></th>
+</tr>
+<tr>
+<th>Clock rate</th>
+<th>f = 1 ÷ cycle time; 0.25 ns gives 1 ÷ (0.25 × 10<sup>−9</sup>) = 4 × 10<sup>9</sup> Hz = 4 GHz (MCQ of 2025, C)</th>
+</tr>
+<tr>
+<th>CPU time</th>
+<th>T = IC × CPI × cycle time = IC × CPI ÷ f</th>
+</tr>
+<tr>
+<th>CPI</th>
+<th>Average clock cycles per instruction = Σ (CPI of class i × fraction of class i)</th>
+</tr>
+<tr>
+<th>MIPS</th>
+<th>IC ÷ (T × 10<sup>6</sup>) = f ÷ (CPI × 10<sup>6</sup>); can mislead across different instruction sets</th>
+</tr>
+<tr>
+<th>FLOPS</th>
+<th>Floating-point operations per second; supercomputers rated in teraflops (10<sup>12</sup>), petaflops (10<sup>15</sup>) and exaflops (10<sup>18</sup>); Frontier (2022) was the first exascale system (MCQ of 2025: teraflops)</th>
+</tr>
+<tr>
+<th>Relative performance</th>
+<th>Performance = 1 ÷ time; A is n times faster than B when n = time(B) ÷ time(A); 15 ÷ 10 = 1.5 (MCQ of 2025, D)</th>
+</tr>
+<tr>
+<th>Speedup</th>
+<th>Old time ÷ new time</th>
+</tr>
+<tr>
+<th>Amdahl law</th>
+<th>Speedup = 1 ÷ [(1 − p) + p ÷ s], where p is the fraction enhanced and s its speedup</th>
+</tr>
+<tr>
+<th>Benchmarks</th>
+<th>SPEC CPU (geometric mean of ratios), LINPACK (TOP500 list)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>CPI, MIPS and execution time (2025, Q.4(a)).</strong> <em>Example:</em> a benchmark of 2 million instructions on a 400 MHz processor has the mix: arithmetic and logic 50 per cent at CPI 1; loads and stores 30 per cent at CPI 2; branches 15 per cent at CPI 3; floating point 5 per cent at CPI 5.</p><p>CPI = 0.50 × 1 + 0.30 × 2 + 0.15 × 3 + 0.05 × 5 = 0.50 + 0.60 + 0.45 + 0.25 = 1.80</p><p>MIPS = f ÷ (CPI × 10<sup>6</sup>) = 400 × 10<sup>6</sup> ÷ (1.80 × 10<sup>6</sup>) ≈ 222</p><p>T = IC × CPI ÷ f = 2 × 10<sup>6</sup> × 1.80 ÷ (400 × 10<sup>6</sup>) = 9 ms</p><p><strong>Amdahl law example:</strong> if 80 per cent of a program can run on 8 cores, the speedup is 1 ÷ (0.2 + 0.8 ÷ 8) = 1 ÷ 0.3 ≈ 3.33; even with infinite cores it cannot exceed 1 ÷ 0.2 = 5.</p><h3>3. Instruction Set Architecture and Addressing Modes</h3><p><strong>Instruction formats:</strong> zero-address (stack machines), one-address (accumulator), two-address, three-address (ADD R1, R2, R3); fixed length (RISC: 32 bits) or variable length (x86: 1 to 15 bytes). <strong>Instruction types:</strong> data transfer, arithmetic and logic, control (branch, call, return), I/O, system.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Addressing Mode</strong></th>
+<th><strong>Effective Address and Example</strong></th>
+</tr>
+<tr>
+<th>Immediate</th>
+<th>Operand in the instruction: ADD R1, #5</th>
+</tr>
+<tr>
+<th>Register</th>
+<th>Operand in a register: ADD R1, R2</th>
+</tr>
+<tr>
+<th>Direct (absolute)</th>
+<th>EA = address field: LOAD R1, 1000</th>
+</tr>
+<tr>
+<th>Indirect</th>
+<th>EA = memory[address field]: pointer stored in memory</th>
+</tr>
+<tr>
+<th>Register indirect</th>
+<th>EA = contents of a register: LOAD R1, (R2)</th>
+</tr>
+<tr>
+<th>Displacement (base plus offset)</th>
+<th>EA = register + constant: LOAD R1, 8(R2) (array elements, structure fields, locals on the stack)</th>
+</tr>
+<tr>
+<th>Indexed</th>
+<th>EA = base + index register (× scale on x86)</th>
+</tr>
+<tr>
+<th>Relative (PC-relative)</th>
+<th>EA = PC + offset: branches, position-independent code</th>
+</tr>
+<tr>
+<th>Auto-increment and auto-decrement</th>
+<th>Register used then incremented or decremented: stack and array walks</th>
+</tr>
+<tr>
+<th>Stack</th>
+<th>Operand implicit at the top of the stack: PUSH, POP</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>4. RISC and CISC (2025, Q.2(c); 2026, Q.2)</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>RISC (Reduced Instruction Set Computer)</strong></th>
+<th><strong>CISC (Complex Instruction Set Computer)</strong></th>
+</tr>
+<tr>
+<th>Instruction set</th>
+<th>Small set of simple instructions</th>
+<th>Large set, some very complex (string moves, polynomial evaluation)</th>
+</tr>
+<tr>
+<th>Instruction length</th>
+<th>Fixed (32 bits), simple formats</th>
+<th>Variable (1 to 15 bytes on x86)</th>
+</tr>
+<tr>
+<th>Execution</th>
+<th>Most instructions in one cycle with pipelining</th>
+<th>Many cycles for complex instructions</th>
+</tr>
+<tr>
+<th>Memory access</th>
+<th>Load-store architecture: only LOAD and STORE touch memory</th>
+<th>Arithmetic may take memory operands</th>
+</tr>
+<tr>
+<th>Addressing modes</th>
+<th>Few (register, immediate, displacement, PC-relative)</th>
+<th>Many (VAX had over 20; x86 has base, index, scale and displacement)</th>
+</tr>
+<tr>
+<th>Registers</th>
+<th>Many general-purpose (32 or more); register windows in SPARC</th>
+<th>Fewer (8 in early x86)</th>
+</tr>
+<tr>
+<th>Control unit</th>
+<th>Hardwired, fast</th>
+<th>Microprogrammed, flexible</th>
+</tr>
+<tr>
+<th>Code size</th>
+<th>Larger programs</th>
+<th>Compact code</th>
+</tr>
+<tr>
+<th>Compiler role</th>
+<th>Heavy: optimisers in compilers schedule and allocate registers</th>
+<th>Lighter: complex instructions match high-level operations</th>
+</tr>
+<tr>
+<th>Examples</th>
+<th>MIPS, SPARC, ARM, RISC-V, PowerPC</th>
+<th>x86 (Intel, AMD), VAX, IBM System/360, Motorola 68000</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Representation and execution of instructions.</strong> A RISC instruction such as ADD R3, R1, R2 has fixed fields (opcode, three register numbers, function code) decoded directly by logic; LOAD R1, 8(R2) uses displacement addressing. A CISC instruction such as ADD [EBX + ESI*4 + 16], EAX reads memory, adds and writes memory in one instruction; it is decoded into several micro-operations. Modern x86 processors translate CISC instructions into RISC-like <strong>micro-ops</strong> internally and pipeline them, so the line between the two has blurred; ARM dominates phones and is now in laptops and servers (Apple M-series, AWS Graviton) for its energy efficiency.</p><p><strong>Function calls in RISC.</strong> A call instruction (JAL in MIPS, BL in ARM) stores the return address in the <strong>link (return address) register</strong>; the callee adjusts the <strong>stack pointer</strong> to allocate its frame and may set the <strong>frame pointer</strong>; so both the frame pointer with the return address register and the stack pointer are updated (MCQ of 2024, C).</p><h3>5. Hardwired and Microprogrammed Control</h3><p class="inl">The <strong>control unit</strong> generates the control signals that move data among registers, ALU and memory in each step of the instruction cycle; the organisation of the instruction cycle (fetch, decode, execute, interrupt; and the micro-operations of each) determines what signals are needed and when.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>Hardwired Control</strong></th>
+<th><strong>Microprogrammed Control (Wilkes, 1951)</strong></th>
+</tr>
+<tr>
+<th>Implementation</th>
+<th>Combinational logic and a state machine (sequence counter, decoder, gates) produce signals directly</th>
+<th>Control signals stored as microinstructions in a control memory (ROM); a microprogram sequencer steps through them</th>
+</tr>
+<tr>
+<th>Speed</th>
+<th>Fast (no memory fetch of microinstructions)</th>
+<th>Slower (each microinstruction fetched from control memory)</th>
+</tr>
+<tr>
+<th>Flexibility</th>
+<th>Hard to change; redesign of circuits for new instructions</th>
+<th>Easy to modify or extend; firmware updates (microcode patches for security flaws such as Spectre)</th>
+</tr>
+<tr>
+<th>Complexity</th>
+<th>Complex to design for large instruction sets</th>
+<th>Systematic; suits complex instruction sets</th>
+</tr>
+<tr>
+<th>Cost</th>
+<th>Lower for simple ISAs</th>
+<th>More chip area for control memory</th>
+</tr>
+<tr>
+<th>Used in</th>
+<th>RISC processors</th>
+<th>CISC processors (x86 uses microcode for complex instructions)</th>
+</tr>
+<tr>
+<th>Microinstruction formats</th>
+<th>Not applicable</th>
+<th>Horizontal (one bit per signal, wide, fast, parallel) and vertical (encoded fields, narrow, needs decoding)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Evaluation (2026, Q.2).</strong> The organisation of the instruction cycle shapes control unit design: a RISC cycle with uniform, fixed-length instructions and few addressing modes has few distinct micro-operation sequences, so hardwired control can generate them in one cycle per stage, which supports deep pipelines; a CISC cycle with variable-length instructions and many modes needs many multi-step sequences (operand fetch with indirect addressing, loops for string instructions), which a microprogram expresses more easily. Modern CISC processors use hardwired decoders for common simple instructions and microcode only for rare complex ones: a hybrid that gains speed and flexibility.</p><h3>6. Pipelining</h3><p>A <strong>pipeline</strong> divides instruction execution into stages so that several instructions are in progress at once, each in a different stage, like an assembly line; its purpose is to <strong>execute multiple instructions simultaneously</strong> and raise throughput (MCQ of 2026, B), not to raise the clock speed by itself or to reduce the instruction count.</p><p><strong>The classic five-stage pipeline (MIPS):</strong> IF (instruction fetch), ID (decode and register read), EX (execute or address calculation), MEM (memory access), WB (write back).</p><p><strong>Pipeline diagram</strong> (each row an instruction, each column a clock cycle):</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Instruction</strong></th>
+<th><strong>C1</strong></th>
+<th><strong>C2</strong></th>
+<th><strong>C3</strong></th>
+<th><strong>C4</strong></th>
+<th><strong>C5</strong></th>
+<th><strong>C6</strong></th>
+<th><strong>C7</strong></th>
+<th><strong>C8</strong></th>
+</tr>
+<tr>
+<th>I1</th>
+<th>IF</th>
+<th>ID</th>
+<th>EX</th>
+<th>MEM</th>
+<th>WB</th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th>I2</th>
+<th></th>
+<th>IF</th>
+<th>ID</th>
+<th>EX</th>
+<th>MEM</th>
+<th>WB</th>
+<th></th>
+<th></th>
+</tr>
+<tr>
+<th>I3</th>
+<th></th>
+<th></th>
+<th>IF</th>
+<th>ID</th>
+<th>EX</th>
+<th>MEM</th>
+<th>WB</th>
+<th></th>
+</tr>
+<tr>
+<th>I4</th>
+<th></th>
+<th></th>
+<th></th>
+<th>IF</th>
+<th>ID</th>
+<th>EX</th>
+<th>MEM</th>
+<th>WB</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Timing.</strong> For k stages with cycle time τ and n instructions: pipelined time = (k + n − 1) × τ; non-pipelined time = n × k × τ (if each stage takes τ); speedup = nk ÷ (k + n − 1), which approaches k as n grows.</p><p><strong>Minimum time for one instruction in a five-stage pipeline (2025, Q.2(a)).</strong> <em>Example:</em> stage delays IF 200 ps, ID 150 ps, EX 250 ps, MEM 300 ps, WB 200 ps; pipeline register delay 20 ps.</p><ul>
+<li><strong>Non-pipelined:</strong> one instruction takes 200 + 150 + 250 + 300 + 200 = 1,100 ps.</li>
+<li><strong>Pipelined:</strong> the clock must fit the slowest stage plus the register: τ = 300 + 20 = 320 ps; the <strong>latency</strong> of one instruction is 5 × 320 = 1,600 ps (longer than unpipelined), but a new instruction completes every 320 ps once the pipeline is full.</li>
+<li><strong>1,000 instructions:</strong> (5 + 999) × 320 ps = 321,280 ps ≈ 321 ns against 1,100 ns unpipelined: speedup ≈ 3.4 (below 5 because stages are unbalanced and registers add delay).</li>
+</ul><p><strong>Hazards.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Hazard</strong></th>
+<th><strong>Cause</strong></th>
+<th><strong>Remedies</strong></th>
+</tr>
+<tr>
+<th>Structural</th>
+<th>Two instructions need the same hardware in the same cycle (one memory port for instruction fetch and data access)</th>
+<th>Duplicate resources (split I and D caches), stall</th>
+</tr>
+<tr>
+<th>Data</th>
+<th>An instruction depends on the result of an earlier one still in the pipeline; the pipeline changes the order of read and write access to operands relative to sequential execution (MCQ of 2025, B); types RAW (true dependence), WAR and WAW (false dependences)</th>
+<th>Forwarding (bypassing) of results from EX or MEM; stalls (bubbles), especially load-use; compiler scheduling; register renaming for WAR and WAW</th>
+</tr>
+<tr>
+<th>Control</th>
+<th>Branches change the PC; the next instruction is unknown until the branch resolves</th>
+<th>Stall; branch prediction (static, dynamic with 2-bit counters and branch target buffers); delayed branches; speculative execution</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Example of a data hazard: ADD R1, R2, R3 followed by SUB R4, R1, R5: SUB needs R1 in its EX stage, but ADD writes it in WB two cycles later; forwarding sends the ALU output of ADD directly to SUB. A LOAD followed by a use still needs one stall cycle even with forwarding.</p><p><strong>Instruction-level parallelism and machine parallelism (2024, Q.5(c)).</strong> <strong>Instruction-level parallelism</strong> (ILP) exists when instructions in a sequence are independent and can be overlapped or executed in parallel; it is a property of the <strong>program</strong> (code with few dependences has high ILP: a = b + c; d = e + f can run together, while a = b + c; d = a + f cannot). <strong>Machine parallelism</strong> is the ability of the <strong>processor</strong> to exploit ILP: the number of instructions it can fetch, decode and execute at once (issue width), the number of pipelines and functional units, and the mechanisms to find independent instructions (out-of-order execution, register renaming, instruction window size). High performance needs both: a wide machine gains nothing on code with low ILP, and code with high ILP cannot run faster on a narrow machine.</p><h3>7. Superscalar, VLIW and Multicore Processors (2026, Q.3)</h3><p><strong>Superscalar</strong> processors issue several instructions per cycle from a sequential stream to multiple pipelines, and find independent instructions in hardware with <strong>dynamic scheduling</strong> (out-of-order execution, Tomasulo algorithm), <strong>register renaming</strong> (removes WAR and WAW hazards), a <strong>reorder buffer</strong> (commits results in program order for precise exceptions) and <strong>speculation</strong> with branch prediction. <strong>VLIW</strong> processors (Intel Itanium) rely on the compiler to bundle independent operations. <strong>Simultaneous multithreading</strong> (Intel Hyper-Threading) lets one core issue instructions from two threads to fill idle units. <strong>Multicore</strong> processors place several cores on one chip, each with private L1 and L2 caches and a shared L3, kept consistent by <strong>cache coherence</strong> protocols (MESI); they exploit <strong>thread-level parallelism</strong>.</p><p><strong>Combined effect.</strong> ILP techniques (pipelining, superscalar issue, out-of-order execution) raise the instructions per cycle of a single thread, but returns diminish because programs have limited ILP, branch mispredictions flush deep pipelines, and the power cost of complex logic grows (the end of Dennard scaling about 2005 ended easy clock rises: the “power wall”). Multicore design therefore turned to thread-level parallelism, which needs parallel software (Amdahl law limits gains). On <strong>pipeline design</strong>, deeper pipelines raise the clock but increase hazard penalties; superscalar designs need multiple fetch, decode and write ports and complex forwarding networks. On <strong>control hazard mitigation</strong>, wide and deep machines depend on accurate branch prediction (tournament and TAGE predictors, over 95 per cent accuracy), branch target buffers, return address stacks and speculative execution with recovery; speculation brought security flaws (Spectre and Meltdown, 2018). On <strong>throughput</strong>, the combination multiplies: cores × IPC per core × clock rate, subject to memory bandwidth (the memory wall) and the parallel fraction of software. GPUs carry the idea further with thousands of simple cores in SIMT fashion for data-parallel work.</p><h3>8. Memory Hierarchy and Access Methods (2025, Q.4(b))</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Access Method</strong></th>
+<th><strong>Description</strong></th>
+<th><strong>Examples</strong></th>
+</tr>
+<tr>
+<th>Sequential</th>
+<th>Data read in a fixed linear order; access time depends on position</th>
+<th>Magnetic tape</th>
+</tr>
+<tr>
+<th>Direct</th>
+<th>Each block has a unique address based on physical location; access by a jump to the vicinity then a sequential search</th>
+<th>Magnetic disks (seek to a track, then wait for rotation)</th>
+</tr>
+<tr>
+<th>Random</th>
+<th>Each addressable location has its own wired-in mechanism; access time is constant and independent of history</th>
+<th>Main memory (DRAM, SRAM), ROM</th>
+</tr>
+<tr>
+<th>Associative</th>
+<th>A word is retrieved by its contents rather than its address; all locations compared in parallel</th>
+<th>Cache tag lookup, TLB, content-addressable memory in network routers</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>The relation of access time, cost and capacity.</strong> For any technology: <strong>faster access time means greater cost per bit</strong>; <strong>greater capacity means smaller cost per bit</strong>; <strong>greater capacity means slower access time</strong>. The dilemma is solved by a <strong>hierarchy</strong>: going down (registers → cache → main memory → SSD → disk → tape), cost per bit falls, capacity rises, access time rises and access frequency by the processor falls. It works because of <strong>locality of reference</strong>: <strong>temporal</strong> (recently used items will be used again soon: loop variables) and <strong>spatial</strong> (items near recently used ones will be used soon: array elements, sequential code). Average access time for two levels with hit ratio H: T = H × T₁ + (1 − H) × (T₁ + T₂).</p><h3>9. RAM, ROM and DRAM Refresh</h3><p><strong>Semiconductor memory.</strong> <strong>SRAM</strong> (static: flip-flops of 6 transistors; fast; no refresh; used for caches); <strong>DRAM</strong> (dynamic: one transistor and one capacitor per bit; dense and cheap; the charge leaks, so each row must be <strong>refreshed</strong> every few milliseconds; main memory); <strong>ROM</strong> (mask-programmed), <strong>PROM</strong> (programmable once), <strong>EPROM</strong> (erased by ultraviolet light), <strong>EEPROM</strong> (electrically erasable byte by byte) and <strong>flash</strong> (erased in blocks; SSDs and USB drives).</p><p><strong>Why RAMs are often organised one bit per chip while ROMs have several bits per chip (2024, Q.2(a)).</strong> (1) RAM modules are built from many chips in parallel: with one-bit-wide chips (n × 1), a word of w bits is formed from w chips, each of which supplies one bit, which makes error correction easy (a chip failure affects one bit of each word, which an ECC code can correct) and lets designers build memories of any width from one chip type. (2) DRAM density and pin count: a deep, narrow organisation (for example 4M × 1) needs fewer data pins and keeps the square cell array efficient; address pins are also multiplexed (row and column strobes). (3) ROMs are often small and used alone (firmware, look-up tables, character generators), so a single chip must deliver a whole byte or word (for example 32K × 8); there is no need to combine chips, and refresh and ECC are not concerns since contents are fixed. (Modern DRAM chips are commonly ×4, ×8 or ×16, but the reasoning remains: RAM is designed for modular arrays, ROM for self-contained use.)</p><p><strong>Share of DRAM time spent on refresh (2024, Q.2(b)).</strong> <em>Method:</em> refresh overhead = (number of rows × time per row refresh) ÷ refresh period. <em>Example:</em> a DRAM with 4,096 rows must refresh every row within 64 ms; each row refresh takes one memory cycle of 60 ns.</p><p>Time for all refreshes = 4,096 × 60 ns = 245.76 μs per 64 ms</p><p>Fraction = 245.76 μs ÷ 64,000 μs = 0.00384 = 0.384 per cent</p><p>With an older chip (128 rows, refresh every 2 ms, cycle 500 ns): 128 × 0.5 μs = 64 μs per 2,000 μs = 3.2 per cent. The memory is unavailable to the processor for that fraction of time. Refresh can be <strong>burst</strong> (all rows together) or <strong>distributed</strong> (one row at regular intervals, about 7.8 μs apart in the first example), which avoids long stalls.</p><h3>10. Cache Memory</h3><p>A <strong>cache</strong> is a small, fast SRAM between the processor and main memory that holds copies of recently used <strong>blocks (lines)</strong>.</p><p><strong>Mapping functions.</strong> <strong>Direct mapped:</strong> each memory block maps to one line (line = block number mod number of lines); simple and fast; conflict misses. <strong>Fully associative:</strong> a block may go in any line; tags compared in parallel; costly. <strong>k-way set associative:</strong> the cache is divided into sets of k lines; a block maps to one set and may occupy any line in it (common: 4-way to 16-way). Address fields: tag | set (or line) index | block offset.</p><p><strong>Replacement:</strong> LRU, FIFO, random, LFU. <strong>Write policies:</strong> <strong>write-through</strong> (update memory on every write; simple; uses write buffers) and <strong>write-back</strong> (update memory only when a dirty line is evicted; less traffic); write-allocate or no-write-allocate on a miss.</p><p><strong>Performance.</strong></p><p>Average memory access time (AMAT) = hit time + miss rate × miss penalty</p><p><strong>Misses (three Cs):</strong> compulsory (first access), capacity (cache too small), conflict (blocks compete for the same set).</p><p><strong>Cache miss time and line size (2025, Q.2(b)).</strong> <em>Example:</em> a cache has hit time 1 cycle; main memory needs 10 cycles for the first word and 1 cycle for each further word (burst). (i) With 4-word lines, the <strong>miss penalty</strong> = 10 + 3 × 1 = 13 cycles; with a miss rate of 5 per cent, AMAT = 1 + 0.05 × 13 = 1.65 cycles. (ii) With 8-word lines, the penalty = 10 + 7 = 17 cycles; suppose spatial locality lowers the miss rate to 4 per cent: AMAT = 1 + 0.04 × 17 = 1.68 cycles, slightly <strong>worse</strong>. <strong>Whether a larger line reduces average access time</strong> depends on the balance: larger lines exploit spatial locality and lower compulsory misses (the miss rate falls at first), but each miss costs more (more words to transfer) and fewer lines fit in the same cache, which raises conflict and capacity misses and may bring in unused data (pollution). Hence the miss rate falls and then rises as line size grows, and AMAT has a minimum at a moderate line size (typically 32 to 128 bytes). Early restart and critical-word-first reduce the penalty.</p><p><strong>Multilevel caches:</strong> L1 (split I and D, 32 to 64 KB, about 1 ns), L2 (256 KB to 2 MB), L3 (shared, several MB to tens of MB). AMAT = hit time(L1) + miss rate(L1) × [hit time(L2) + miss rate(L2) × miss penalty(L2)].</p><h3>11. RAID</h3><p><strong>RAID</strong> (redundant array of independent disks; Patterson, Gibson and Katz, 1988) spreads data over several disks for speed, reliability or both.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Level</strong></th>
+<th><strong>Organisation</strong></th>
+<th><strong>Features</strong></th>
+</tr>
+<tr>
+<th>RAID 0</th>
+<th>Striping, no redundancy</th>
+<th>Highest performance; no fault tolerance</th>
+</tr>
+<tr>
+<th>RAID 1</th>
+<th>Mirroring</th>
+<th>Reads faster; survives a disk failure; 50 per cent capacity</th>
+</tr>
+<tr>
+<th>RAID 2</th>
+<th>Bit-level striping with Hamming code</th>
+<th>Obsolete</th>
+</tr>
+<tr>
+<th>RAID 3</th>
+<th>Byte-level striping with a dedicated parity disk; spindles synchronised</th>
+<th>Parallel access: high transfer rate for large sequential I/O</th>
+</tr>
+<tr>
+<th>RAID 4</th>
+<th>Block-level striping with a dedicated parity disk</th>
+<th>Independent access; parity disk is a write bottleneck</th>
+</tr>
+<tr>
+<th>RAID 5</th>
+<th>Block-level striping with distributed parity</th>
+<th>Independent access; good read performance; survives one failure; common</th>
+</tr>
+<tr>
+<th>RAID 6</th>
+<th>Two independent parity blocks distributed</th>
+<th>Survives two failures</th>
+</tr>
+<tr>
+<th>RAID 10 (1+0)</th>
+<th>Mirrored pairs striped</th>
+<th>Fast and fault-tolerant; 50 per cent capacity</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Parallel access and independent access (2024, Q.2(c)).</strong> In <strong>parallel access</strong> arrays (RAID 2 and 3), all member disks take part in every I/O request; the disks are synchronised so that heads are at the same position, and each disk transfers a small strip (a bit or byte) of every block, so a single large request is served at the combined transfer rate of all disks. This suits applications with large sequential transfers (video production, scientific data) but the array can serve only one request at a time. In <strong>independent access</strong> arrays (RAID 4, 5 and 6), each disk operates independently and strips are large (blocks), so separate requests can be served in parallel by different disks; this suits high request rates of small, random I/O (transaction processing, databases, file servers). RAID 4 and 5 suffer the <strong>small-write penalty</strong>: each write requires reads of old data and old parity and writing new data and new parity (four I/Os).</p><h3>12. Input and Output</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Technique</strong></th>
+<th><strong>How It Works</strong></th>
+<th><strong>Remarks</strong></th>
+</tr>
+<tr>
+<th>Programmed I/O</th>
+<th>The CPU issues a command and polls the device status until it is ready</th>
+<th>Simple; wastes CPU time in a busy loop</th>
+</tr>
+<tr>
+<th>Interrupt-driven I/O</th>
+<th>The CPU continues other work; the device raises an interrupt when ready; the CPU transfers data in the handler</th>
+<th>CPU still moves every word</th>
+</tr>
+<tr>
+<th>Direct memory access (DMA)</th>
+<th>A DMA controller transfers a whole block between device and memory, and interrupts the CPU only at the end; cycle stealing on the bus</th>
+<th>Efficient for disks and networks</th>
+</tr>
+<tr>
+<th>I/O channels and processors</th>
+<th>Special processors execute I/O programs (channel programs) from memory</th>
+<th>Mainframes; offload the CPU fully</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Interrupts and IRQs.</strong> Devices signal the processor on interrupt request (IRQ) lines; in the classic PC, two 8259 controllers gave only 16 IRQ lines (several reserved), while the I/O address space had 65,536 port addresses. Two devices are therefore much more likely to clash on an IRQ than on an I/O address range, because there are far more I/O addresses than IRQs (MCQ of 2026, C). Plug and Play, PCI interrupt sharing, APIC and message-signalled interrupts (MSI) have largely solved the problem.</p><p><strong>Selector and multiplexor channels (2024, Q.4(a)).</strong> A <strong>selector channel</strong> serves one high-speed device at a time (it selects one device and transfers a block before it selects another), so its maximum rate is that of its fastest device. A <strong>multiplexor channel</strong> interleaves many low-speed devices (byte multiplexor) or blocks from several high-speed devices (block multiplexor), so its maximum rate is the sum of the rates of its devices. <em>Example (Stallings):</em> a system has two selector channels and one multiplexor channel; each selector channel supports two disks (800 KB/s each) and two tape units (200 KB/s each); the multiplexor channel serves two line printers (6.6 KB/s), two card readers (1.2 KB/s) and ten terminals (1 KB/s).</p><p>Selector channels: 2 × 800 KB/s = 1,600 KB/s (each channel can run only its fastest device at one time)</p><p>Multiplexor channel: 2 × 6.6 + 2 × 1.2 + 10 × 1 = 25.6 KB/s</p><p>Maximum aggregate I/O rate = 1,600 + 25.6 = 1,625.6 KB/s</p><p><strong>Why buffering reduces running time by at most a factor of two (2024, Q.4(b)).</strong> Let a job alternate computation and I/O, with total computation time C and total I/O time I. Without buffering, the CPU waits for each I/O, so the running time is T₁ = C + I. With (ideal) buffering, I/O for the next block overlaps computation on the current one, so the running time is at best T₂ = max(C, I) (it cannot be less than either component). The improvement is</p><p>T₁ ÷ T₂ = (C + I) ÷ max(C, I) ≤ 2 max(C, I) ÷ max(C, I) = 2</p><p>with equality only when C = I. If the job is CPU-bound (C much larger than I) or I/O-bound, the gain is close to 1. Hence buffering can at most halve the running time; further gains need faster devices or processors.</p><h3>13. Parallel Processing and the Flynn Taxonomy</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Class (Flynn, 1966)</strong></th>
+<th><strong>Sense</strong></th>
+<th><strong>Examples</strong></th>
+</tr>
+<tr>
+<th>SISD</th>
+<th>Single instruction stream, single data stream</th>
+<th>Classic uniprocessor</th>
+</tr>
+<tr>
+<th>SIMD</th>
+<th>One instruction on many data elements</th>
+<th>Vector processors, SSE and AVX extensions, GPUs (SIMT)</th>
+</tr>
+<tr>
+<th>MISD</th>
+<th>Multiple instructions on one data stream</th>
+<th>Rare: fault-tolerant flight computers</th>
+</tr>
+<tr>
+<th>MIMD</th>
+<th>Multiple processors with own instructions and data</th>
+<th>Multicore CPUs, clusters, supercomputers</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Shared-memory multiprocessors</strong> (SMP, UMA and NUMA) need cache coherence; <strong>distributed-memory</strong> systems (clusters) communicate by messages (MPI). <strong>Parallel processing with a pipeline (2025, Q.2(c)):</strong> pipelining is a form of temporal parallelism, in which different stages of successive instructions run at the same time (the diagram in part 6); spatial parallelism uses multiple units at once (superscalar pipelines, multicore). Example of throughput with two pipelines of five stages: up to two instructions complete per cycle (IPC 2) when independent instructions are available.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Architecture and organisation; von Neumann and Harvard (MCQ of 2024); registers; instruction cycle; system mode (MCQ of 2024); stack as reserved memory (MCQ of 2025).</p>
+<p>- Performance: 0.25 ns gives 4 GHz (MCQ of 2025); A faster by 1.5 (MCQ of 2025); FLOPS for supercomputers (MCQ of 2025); CPI, MIPS, time example (2025 Q.4(a)); Amdahl.</p>
+<p>- Addressing modes; RISC and CISC (2025 Q.2(c); 2026 Q.2); RISC calls update link register, FP and SP (MCQ of 2024).</p>
+<p>- Hardwired and microprogrammed control (2026 Q.2).</p>
+<p>- Pipelining runs several instructions at once (MCQ of 2026); diagram; timing example (2025 Q.2(a)); hazards; data hazard definition (MCQ of 2025).</p>
+<p>- ILP and machine parallelism (2024 Q.5(c)); superscalar, VLIW, SMT, multicore and their combined effect (2026 Q.3).</p>
+<p>- Access methods and the cost, capacity and time relation (2025 Q.4(b)); locality.</p>
+<p>- RAM and ROM chip organisation (2024 Q.2(a)); DRAM refresh share (2024 Q.2(b)).</p>
+<p>- Cache mapping, policies, AMAT; line size trade-off (2025 Q.2(b)).</p>
+<p>- RAID levels; parallel and independent access (2024 Q.2(c)).</p>
+<p>- I/O techniques; IRQ conflicts (MCQ of 2026); selector and multiplexor channels (2024 Q.4(a)); buffering bound of two (2024 Q.4(b)).</p>
+<p>- Flynn taxonomy; parallel processing.</p>
+<p><strong>Remember:</strong> <em>in numerical questions write the formula first, substitute with units, and state the result with a sentence of interpretation.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>RAM and ROM organisation; DRAM refresh; RAID access</strong> (2024 P-II, Q.2): parts 9 and 11.</li>
+<li><strong>Selector and multiplexor channels; buffering</strong> (2024 P-II, Q.4): part 12.</li>
+<li><strong>ILP and machine parallelism</strong> (2024 P-II, Q.5(c)): part 6.</li>
+<li><strong>Pipeline time; cache and line size; RISC and CISC; pipeline diagram</strong> (2025 P-II, Q.2): parts 6, 10, 4 and 13.</li>
+<li><strong>CPI, MIPS and time; access methods and hierarchy</strong> (2025 P-II, Q.4): parts 2 and 8.</li>
+<li><strong>CISC, RISC and control units</strong> (2026 P-II, Q.2): parts 4 and 5.</li>
+<li><strong>ILP, superscalar and multicore</strong> (2026 P-II, Q.3): part 7.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The original numbers of the 2024 and 2025 numerical questions were not available; the examples use representative values (the channel example follows the Stallings textbook problem from memory).</li>
+<li>The date of Frontier and the classification of supercomputer metrics; the dates of RAID, Wilkes microprogramming and Flynn.</li>
+<li>The cache, pipeline and DRAM figures are illustrative; the arithmetic was checked.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>William Stallings, Computer Organization and Architecture, 11th edition (Pearson, 2019); D. A. Patterson and J. L. Hennessy, Computer Organization and Design, RISC-V edition (Morgan Kaufmann, 2017).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="computer-organization-and-architecture-performance.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="compiler-construction-lexical-analysis-parsing-semantic-notes.html">‹ Compiler Construction: Lexical Analysis,…</a><a class="btn" href="computer-communications-and-networks-layers-physical-and-notes.html">Computer Communications and Networks: La… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fcomputer-organization-and-architecture-performance-notes.html&amp;t=Computer+Organization+and+Architecture%3A+Performance%2C+Instruction+Sets%2C+RISC+and+CISC%2C+Pipelining%2C+Memory+Hierarchy%2C+I%2FO+and+Parallelism%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

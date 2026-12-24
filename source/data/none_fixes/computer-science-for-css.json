@@ -1,0 +1,237 @@
+[
+ {
+  "q": "The stored-program concept was set out in 1945 in a report by:",
+  "a": "John von Neumann",
+  "w": "Charles Babbage"
+ },
+ {
+  "q": "Decimal 156 in hexadecimal is:",
+  "a": "9C",
+  "w": "B4"
+ },
+ {
+  "q": "The 2025 amendment to PECA 2016 added section 26A, which punishes:",
+  "a": "Dissemination of false or fake information",
+  "w": "Online gambling"
+ },
+ {
+  "q": "The do-while loop differs from the while loop because it:",
+  "a": "Runs its body at least once",
+  "w": "Must have a counter variable"
+ },
+ {
+  "q": "A C string must end with:",
+  "a": "The null character '\\0'",
+  "w": "A semicolon"
+ },
+ {
+  "q": "A reference in C++:",
+  "a": "Must be initialised and cannot be reseated",
+  "w": "Can be reassigned to another object"
+ },
+ {
+  "q": "The expression x++ in an assignment y = x++; gives y:",
+  "a": "The old value of x",
+  "w": "The new value plus one"
+ },
+ {
+  "q": "The sum of an arithmetic series of n terms with first term a and difference d is:",
+  "a": "n ÷ 2 × [2a + (n − 1)d]",
+  "w": "n × (a + d)"
+ },
+ {
+  "q": "When an object owns heap memory, the copy constructor should perform a:",
+  "a": "Deep copy",
+  "w": "Type conversion"
+ },
+ {
+  "q": "A base class with virtual functions should have a:",
+  "a": "Virtual destructor",
+  "w": "Inline constructor"
+ },
+ {
+  "q": "Which SOLID principle says a subclass must be usable wherever its base class is expected?",
+  "a": "Liskov substitution",
+  "w": "Open-closed principle"
+ },
+ {
+  "q": "The worst-case time of quicksort is:",
+  "a": "O(n²)",
+  "w": "O(log n)"
+ },
+ {
+  "q": "By the master theorem, T(n) = 2T(n/2) + n solves to:",
+  "a": "Θ(n log n)",
+  "w": "Θ(log n)"
+ },
+ {
+  "q": "The algorithm that allows negative edge weights and detects negative cycles is:",
+  "a": "Bellman-Ford",
+  "w": "Kruskal"
+ },
+ {
+  "q": "In the RSA example with p = 61 and q = 53, φ(n) is:",
+  "a": "3120",
+  "w": "3180"
+ },
+ {
+  "q": "The value of the postfix expression 6 2 3 + − 3 8 2 / + × is:",
+  "a": "7",
+  "w": "13"
+ },
+ {
+  "q": "In an AVL tree, the heights of the two subtrees of every node differ by at most:",
+  "a": "1",
+  "w": "3"
+ },
+ {
+  "q": "Building a binary heap from n elements takes:",
+  "a": "O(n)",
+  "w": "O(n²)"
+ },
+ {
+  "q": "The phase of project management that produces the project charter is:",
+  "a": "Initiation",
+  "w": "Execution"
+ },
+ {
+  "q": "Testing values at the edges of input ranges is:",
+  "a": "Boundary value analysis",
+  "w": "Mutation testing"
+ },
+ {
+  "q": "A use case diagram shows:",
+  "a": "Actors and the functions they use",
+  "w": "The physical deployment of nodes"
+ },
+ {
+  "q": "In PERT, the expected time with estimates 2, 4 and 12 days is:",
+  "a": "5 days",
+  "w": "7 days"
+ },
+ {
+  "q": "The longest-match rule means that “<=” is read as:",
+  "a": "One token",
+  "w": "Three tokens"
+ },
+ {
+  "q": "Which language cannot be described by a regular expression?",
+  "a": "Balanced parentheses",
+  "w": "Strings of the form a*b*"
+ },
+ {
+  "q": "The replacement of x = 3 * 4 by x = 12 at compile time is:",
+  "a": "Constant folding",
+  "w": "Loop unrolling"
+ },
+ {
+  "q": "By Amdahl's law, if 80 per cent of a program runs on 8 cores, the speedup is about:",
+  "a": "3.33",
+  "w": "2.5"
+ },
+ {
+  "q": "Forwarding (bypassing) is used to reduce:",
+  "a": "Data hazards",
+  "w": "Page faults"
+ },
+ {
+  "q": "Which RAID level uses block striping with distributed parity?",
+  "a": "RAID 5",
+  "w": "RAID 10"
+ },
+ {
+  "q": "The transmission delay of a packet of L bits on a link of R bits per second is:",
+  "a": "L ÷ R",
+  "w": "L × R"
+ },
+ {
+  "q": "The subnet mask of a /26 network is:",
+  "a": "255.255.255.192",
+  "w": "255.255.255.240"
+ },
+ {
+  "q": "The interior routing protocol based on link state and Dijkstra is:",
+  "a": "OSPF",
+  "w": "EIGRP"
+ },
+ {
+  "q": "The DNS record that names the mail server of a domain is:",
+  "a": "MX",
+  "w": "AAAA"
+ },
+ {
+  "q": "Wi-Fi uses which medium access method?",
+  "a": "CSMA/CA",
+  "w": "Polling"
+ },
+ {
+  "q": "The scheduling algorithm that gives the minimum average waiting time when burst times are known is:",
+  "a": "SJF",
+  "w": "Longest job first"
+ },
+ {
+  "q": "The four necessary conditions for deadlock include mutual exclusion, hold and wait, no preemption and:",
+  "a": "Circular wait",
+  "w": "Thrashing"
+ },
+ {
+  "q": "A 32-bit address with 4 KB pages and a 10 + 10 + 12 split gives each second-level page table:",
+  "a": "1,024 entries",
+  "w": "512 entries"
+ },
+ {
+  "q": "Thrashing occurs when:",
+  "a": "Processes spend most time on page faults",
+  "w": "The cache is flushed at every context switch"
+ },
+ {
+  "q": "A minimal super key is a:",
+  "a": "Candidate key",
+  "w": "Partial key"
+ },
+ {
+  "q": "A subquery that returns several rows must be compared with:",
+  "a": "IN, ANY, ALL or EXISTS",
+  "w": "LIKE only"
+ },
+ {
+  "q": "Strict two-phase locking holds exclusive locks until:",
+  "a": "Commit or abort",
+  "w": "The first write"
+ },
+ {
+  "q": "The transmission time of a 1024 × 1024, 256-level image at 56K baud with start and stop bits is about:",
+  "a": "3.1 minutes",
+  "w": "1 minute"
+ },
+ {
+  "q": "In histogram equalization, sk equals (L − 1) multiplied by the:",
+  "a": "Cumulative distribution of rk",
+  "w": "Square of rk"
+ },
+ {
+  "q": "JPEG compression applies which transform to 8 × 8 blocks?",
+  "a": "Discrete cosine transform",
+  "w": "Laplace transform"
+ },
+ {
+  "q": "In REST, the HTTP method used to create a resource is usually:",
+  "a": "POST",
+  "w": "HEAD"
+ },
+ {
+  "q": "The jQuery method that hides an element with a slide motion is:",
+  "a": "slideUp()",
+  "w": "show()"
+ },
+ {
+  "q": "Passwords should be stored as:",
+  "a": "Salted hashes with a slow function such as bcrypt",
+  "w": "Base64-encoded text"
+ },
+ {
+  "q": "The HTML attribute that supplies text for images, important for SEO and accessibility, is:",
+  "a": "alt",
+  "w": "href"
+ }
+]

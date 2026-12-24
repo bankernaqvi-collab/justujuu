@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Object-Oriented Paradigm: Classes, Inheritance, Polymorphism, Templates, the STL, Files and Exceptions: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on The Object-Oriented Paradigm: Classes, Inheritance, Polymorphism, Templates, the STL, Files and Exceptions: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/the-object-oriented-paradigm-classes-inheritance-notes">
+<meta property="og:title" content="The Object-Oriented Paradigm: Classes, Inheritance, Polymorphism, Templates, the STL, Files and Exceptions: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on The Object-Oriented Paradigm: Classes, Inheritance, Polymorphism, Templates, the STL, Files and Exceptions: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/the-object-oriented-paradigm-classes-inheritance-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>The Object-Oriented Paradigm: Classes, Inheritance, Polymorphism, Templates, the STL, Files and Exceptions: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="the-object-oriented-paradigm-classes-inheritance.html#testmount">Test yourself</a><a class="btn ghost" href="the-object-oriented-paradigm-classes-inheritance.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="procedural-and-object-oriented-programming-classes-and-objec">Procedural and Object-Oriented Programming; Classes and Objects; Encapsulation and Access Control; Constructors, Destructors and the this Pointer; Shallow and Deep Copy; Static and const Members; Inheritance and its Forms; Polymorphism: Overloading and Overriding; Virtual Functions and the vtable; Abstract Classes and Pure Virtual Functions; final; Operator Overloading and Stream Operators; Friend Functions; Composition, Aggregation and Inheritance; Templates and the STL; Exceptions; OOP in Java; SOLID Principles; Solved Questions of 2024, 2025 and 2026</h2><h3>Introduction</h3><p>Object orientation is the heaviest topic in Section A of Paper I: in 2024, Java Double methods, overriding and overloading, and how to prevent extension and overriding; in 2025, shallow and deep copy, pure virtual functions, stream operators for custom objects and a Book, Author and Publisher design with composition; in 2026, abstract classes, inheritance against composition for a book library and overriding with Account and Current Account. MCQs ask about the first purely object-oriented language, inheritance in Java and C++, polymorphism, virtual functions, templates, the STL, the stream insertion operator, friend functions and private members. This section explains the concepts with C++ code (and Java where asked) and gives tested answers.</p><h3>Central Points</h3><ul>
+<li><strong>OOP</strong> organises a program around <strong>objects</strong> that combine data (attributes) and behaviour (methods); a <strong>class</strong> is the blueprint, an object an instance.</li>
+<li><strong>Four pillars:</strong> <strong>encapsulation</strong> (bundle data and methods; hide data behind an interface), <strong>abstraction</strong> (show essentials, hide details), <strong>inheritance</strong> (a derived class reuses and extends a base class), <strong>polymorphism</strong> (one interface, many implementations).</li>
+<li><strong>Smalltalk</strong> (Alan Kay and others, Xerox PARC, 1972 to 1980) was the first purely object-oriented language (MCQ of 2024); Simula 67 introduced classes; C++, Java, C#, Python and Kotlin followed.</li>
+<li><strong>Access:</strong> private members are reachable outside the class only through public methods (MCQ of 2026); protected members also in derived classes; public everywhere.</li>
+<li><strong>Constructors</strong> initialise objects (default, parameterised, copy, move); <strong>destructors</strong> release resources; <strong>RAII</strong> ties resources to object lifetime.</li>
+<li><strong>Shallow copy</strong> copies pointer values (two objects share memory); <strong>deep copy</strong> duplicates the pointed-to data; classes that own resources need the <strong>rule of three</strong> (copy constructor, copy assignment, destructor).</li>
+<li><strong>Overloading</strong> (same name, different parameters, in one class or scope; compile-time) differs from <strong>overriding</strong> (same signature redefined in a derived class; run-time with virtual) (MCQ of 2026).</li>
+<li><strong>Virtual functions</strong> enable run-time polymorphism (MCQ of 2026); a <strong>pure virtual function</strong> (= 0) makes a class <strong>abstract</strong>, which cannot be instantiated.</li>
+<li><strong>final</strong> (C++11, Java) prevents further overriding or inheritance; Java also uses final for constants.</li>
+<li><strong>Operator overloading:</strong> &lt;&lt; is overloaded for stream insertion (MCQ of 2026) and &gt;&gt; for extraction, usually as friend functions; <strong>friend functions</strong> exist in C++, not in Java, C# or Python (MCQ of 2025: “None of these”).</li>
+<li><strong>Templates</strong> let functions and classes work with different data types (MCQ of 2026); the <strong>STL</strong> provides containers, iterators and algorithms (MCQ of 2026).</li>
+<li><strong>Composition</strong> (“has-a”, strong ownership) is often preferred to inheritance (“is-a”).</li>
+<li><strong>Java</strong> has single inheritance of classes (multiple inheritance only through interfaces), so it lacks one of the four common forms in class inheritance (MCQ of 2024, doubtful).</li>
+</ul><h3>1. Procedural and Object-Oriented Programming</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>Procedural (C)</strong></th>
+<th><strong>Object-Oriented (C++, Java)</strong></th>
+</tr>
+<tr>
+<th>Unit of program</th>
+<th>Functions</th>
+<th>Classes and objects</th>
+</tr>
+<tr>
+<th>Data</th>
+<th>Often global, passed between functions</th>
+<th>Encapsulated in objects with methods</th>
+</tr>
+<tr>
+<th>Approach</th>
+<th>Top-down decomposition</th>
+<th>Bottom-up from objects of the problem domain</th>
+</tr>
+<tr>
+<th>Reuse</th>
+<th>Function libraries</th>
+<th>Inheritance, composition, templates</th>
+</tr>
+<tr>
+<th>Security of data</th>
+<th>Little concealment</th>
+<th>Access control (private, protected, public)</th>
+</tr>
+<tr>
+<th>Suited to</th>
+<th>Small programs, systems code</th>
+<th>Large systems that change over time; GUIs; simulations</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Object-based and object-oriented.</strong> A language with objects, encapsulation and some polymorphism but no class inheritance is <strong>object-based</strong>: Ada 83 offered packages, private types and overloading (ad hoc polymorphism) but no classes, so it is the answer to the MCQ of 2024 on polymorphism without classes (doubtful; Ada 95 added tagged types).</p><h3>2. Classes, Objects and Encapsulation</h3><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>#include &lt;string&gt;</p>
+<p>using namespace std;</p>
+<p>class BankAccount {</p>
+<p>private: // hidden data</p>
+<p>string owner;</p>
+<p>double balance;</p>
+<p>public: // interface</p>
+<p>BankAccount(string o, double b = 0) : owner(o), balance(b) {} // constructor</p>
+<p>void deposit(double amt) { if (amt &gt; 0) balance += amt; }</p>
+<p>bool withdraw(double amt) {</p>
+<p>if (amt &lt;= 0 || amt &gt; balance) return false;</p>
+<p>balance -= amt; return true;</p>
+<p>}</p>
+<p>double getBalance() const { return balance; } // accessor</p>
+<p>};</p>
+<p>int main() {</p>
+<p>BankAccount acc("Ayesha", 5000);</p>
+<p>acc.deposit(1500);</p>
+<p>acc.withdraw(2000);</p>
+<p>cout &lt;&lt; acc.getBalance(); // 4500</p>
+<p>// acc.balance = 1e9; // error: balance is private</p>
+<p>}</p></div><p><strong>Access specifiers.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Specifier</strong></th>
+<th><strong>Accessible From</strong></th>
+<th><strong>Remarks</strong></th>
+</tr>
+<tr>
+<th>private</th>
+<th>Members and friends of the class only</th>
+<th>Default in a class; outside code reaches private data only through public member functions (MCQ of 2026, A)</th>
+</tr>
+<tr>
+<th>protected</th>
+<th>The class, its friends and derived classes</th>
+<th>Used for data that subclasses need (balance in the Account example of 2026)</th>
+</tr>
+<tr>
+<th>public</th>
+<th>Anywhere</th>
+<th>The interface of the class</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">Encapsulation protects <strong>invariants</strong> (a balance can never go negative through withdraw), allows the internal representation to change without harm to client code, and eases debugging.</p><h3>3. Constructors, Destructors and this</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Kind</strong></th>
+<th><strong>Purpose and Syntax</strong></th>
+</tr>
+<tr>
+<th>Default constructor</th>
+<th>No arguments; Point() : x(0), y(0) {}</th>
+</tr>
+<tr>
+<th>Parameterised constructor</th>
+<th>Point(int a, int b) : x(a), y(b) {}</th>
+</tr>
+<tr>
+<th>Copy constructor</th>
+<th>Point(const Point &amp;p); called when an object is initialised from another, passed or returned by value</th>
+</tr>
+<tr>
+<th>Move constructor (C++11)</th>
+<th>Point(Point &amp;&amp;p) noexcept; transfers resources from a temporary</th>
+</tr>
+<tr>
+<th>Initialiser list</th>
+<th>Initialises members before the body runs; required for const and reference members</th>
+</tr>
+<tr>
+<th>Destructor</th>
+<th>~Point(); called automatically when the object goes out of scope or is deleted; frees resources</th>
+</tr>
+<tr>
+<th>this pointer</th>
+<th>Points to the current object; used to resolve name clashes (this-&gt;x = x) and to return *this for chaining</th>
+</tr>
+<tr>
+<th>explicit</th>
+<th>Prevents implicit conversions by single-argument constructors</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>4. Shallow Copy and Deep Copy (2025, Q.3(a))</h3><p>A <strong>shallow copy</strong> copies each member as it is; if a member is a pointer, both objects point to the same block of memory. The compiler-generated copy constructor and assignment operator do this. Problems: a change through one object appears in the other; when both destructors run, the memory is freed twice (<strong>double free</strong>), and one object may be left with a <strong>dangling pointer</strong>. A <strong>deep copy</strong> allocates new memory and copies the pointed-to data, so each object owns its own resources.</p><div class="sumbox"><p>#include &lt;cstring&gt;</p>
+<p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>class Name {</p>
+<p>char *data;</p>
+<p>public:</p>
+<p>Name(const char *s) { data = new char[strlen(s) + 1]; strcpy(data, s); }</p>
+<p>Name(const Name &amp;other) { // deep copy constructor</p>
+<p>data = new char[strlen(other.data) + 1];</p>
+<p>strcpy(data, other.data);</p>
+<p>}</p>
+<p>Name&amp; operator=(const Name &amp;other) { // deep copy assignment</p>
+<p>if (this != &amp;other) {</p>
+<p>char *fresh = new char[strlen(other.data) + 1];</p>
+<p>strcpy(fresh, other.data);</p>
+<p>delete[] data;</p>
+<p>data = fresh;</p>
+<p>}</p>
+<p>return *this;</p>
+<p>}</p>
+<p>~Name() { delete[] data; }</p>
+<p>void set(char c) { data[0] = c; }</p>
+<p>void print() const { cout &lt;&lt; data &lt;&lt; endl; }</p>
+<p>};</p>
+<p>int main() {</p>
+<p>Name a("Ali");</p>
+<p>Name b = a; // deep copy: b has its own buffer</p>
+<p>b.set('B');</p>
+<p>a.print(); // Ali (unchanged; with a shallow copy it would print Bli)</p>
+<p>b.print(); // Bli</p>
+<p>}</p></div><p><strong>When to use each.</strong> Use <strong>deep copy</strong> when the object owns resources (heap memory, file handles) and copies must be independent (strings, matrices, linked lists). A <strong>shallow copy</strong> is acceptable when members are plain values, or when sharing is intended and managed (std::shared_ptr reference counts, copy-on-write, or read-only shared data). The <strong>rule of three</strong> (C++98) says that a class that needs a custom destructor, copy constructor or copy assignment usually needs all three; the <strong>rule of five</strong> (C++11) adds the move operations; the <strong>rule of zero</strong> recommends standard containers and smart pointers so that the defaults are correct.</p><h3>5. Static and const Members</h3><p>A <strong>static data member</strong> is shared by all objects (a counter of objects); a <strong>static member function</strong> has no this pointer and can use only static members; it is called as ClassName::function(). A <strong>const member function</strong> promises not to modify the object and can be called on const objects. These were compared in Section II, part 7.</p><h3>6. Inheritance</h3><p><strong>Inheritance</strong> lets a <strong>derived</strong> (child, sub) class acquire the members of a <strong>base</strong> (parent, super) class and add or redefine behaviour: the “is-a” relation (a SavingsAccount is an Account).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Form</strong></th>
+<th><strong>Structure</strong></th>
+<th><strong>Support</strong></th>
+</tr>
+<tr>
+<th>Single</th>
+<th>One base, one derived (A → B)</th>
+<th>C++, Java, C#, Python</th>
+</tr>
+<tr>
+<th>Multilevel</th>
+<th>A → B → C</th>
+<th>All</th>
+</tr>
+<tr>
+<th>Hierarchical</th>
+<th>One base, several derived (A → B, A → C)</th>
+<th>All</th>
+</tr>
+<tr>
+<th>Multiple</th>
+<th>One derived from several bases (A, B → C)</th>
+<th>C++ and Python with classes; Java and C# only through interfaces</th>
+</tr>
+<tr>
+<th>Hybrid</th>
+<th>Combination, such as the diamond (A → B, A → C, B and C → D)</th>
+<th>C++ (virtual base classes avoid duplicate A); Python (method resolution order)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Java (and C#) do not allow multiple inheritance of classes, to avoid the diamond problem, so Java is the language among the options that cannot express all forms through classes (MCQ of 2024, B, doubtful because interfaces cover multiple inheritance of type).</p><p><strong>Modes of inheritance in C++.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Base Member</strong></th>
+<th><strong>public Inheritance</strong></th>
+<th><strong>protected Inheritance</strong></th>
+<th><strong>private Inheritance</strong></th>
+</tr>
+<tr>
+<th>public</th>
+<th>public</th>
+<th>protected</th>
+<th>private</th>
+</tr>
+<tr>
+<th>protected</th>
+<th>protected</th>
+<th>protected</th>
+<th>private</th>
+</tr>
+<tr>
+<th>private</th>
+<th>not accessible</th>
+<th>not accessible</th>
+<th>not accessible</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">Constructors run from base to derived; destructors from derived to base. A base class with virtual functions should have a <strong>virtual destructor</strong>, so that delete through a base pointer calls the derived destructor.</p><h3>7. Polymorphism: Overloading and Overriding</h3><p><strong>Polymorphism</strong> (“many forms”) lets one interface serve different types. A class that must allow different implementations of the same method uses <strong>polymorphism</strong> (MCQ of 2026, B).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>Overloading</strong></th>
+<th><strong>Overriding</strong></th>
+</tr>
+<tr>
+<th>Definition</th>
+<th>Several functions with the same name but different parameter lists (number, types or order)</th>
+<th>A derived class gives a new implementation of a base class method with the same signature</th>
+</tr>
+<tr>
+<th>Scope</th>
+<th>Within one class or scope (no inheritance needed)</th>
+<th>Across base and derived classes (needs inheritance) (MCQ of 2026, C)</th>
+</tr>
+<tr>
+<th>Binding</th>
+<th>Compile time (static, early binding)</th>
+<th>Run time (dynamic, late binding) through virtual functions in C++; all non-static, non-final methods in Java</th>
+</tr>
+<tr>
+<th>Return type</th>
+<th>May differ, but cannot alone distinguish overloads</th>
+<th>Same (or covariant)</th>
+</tr>
+<tr>
+<th>Example</th>
+<th>area(int r) and area(int l, int w)</th>
+<th>Shape::draw() redefined in Circle::draw()</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Overriding and overloading in code (2024, Q.5(b)).</strong></p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>class Shape {</p>
+<p>public:</p>
+<p>virtual double area() const { return 0; } // to be overridden</p>
+<p>virtual ~Shape() {}</p>
+<p>};</p>
+<p>class Rectangle : public Shape {</p>
+<p>double l, w;</p>
+<p>public:</p>
+<p>Rectangle(double a, double b) : l(a), w(b) {}</p>
+<p>double area() const override { return l * w; } // overriding</p>
+<p>};</p>
+<p>class Circle : public Shape {</p>
+<p>double r;</p>
+<p>public:</p>
+<p>Circle(double x) : r(x) {}</p>
+<p>double area() const override { return 3.14159 * r * r; }</p>
+<p>};</p>
+<p>int add(int a, int b) { return a + b; } // overloading</p>
+<p>double add(double a, double b) { return a + b; }</p>
+<p>int add(int a, int b, int c) { return a + b + c; }</p>
+<p>int main() {</p>
+<p>Shape *shapes[] = { new Rectangle(2, 3), new Circle(1) };</p>
+<p>for (Shape *s : shapes) { cout &lt;&lt; s-&gt;area() &lt;&lt; endl; delete s; } // 6, then 3.14159</p>
+<p>cout &lt;&lt; add(1, 2) &lt;&lt; ' ' &lt;&lt; add(1.5, 2.5) &lt;&lt; ' ' &lt;&lt; add(1, 2, 3); // 3 4 6</p>
+<p>}</p></div><h3>8. Virtual Functions and the vtable</h3><p>A <strong>virtual function</strong> is declared with the keyword virtual in the base class; a call through a base pointer or reference runs the version of the actual object at run time. The purpose of virtual functions in inheritance is to <strong>enable polymorphism</strong> (MCQ of 2026, C). <strong>Implementation:</strong> each class with virtual functions has a <strong>virtual table</strong> (vtable) of function addresses; each object holds a hidden <strong>vptr</strong> to its class table; a virtual call reads the vptr, indexes the table and jumps: a small cost in time and memory. Without virtual, the call is bound at compile time by the static type of the pointer (static binding), which is why a Shape pointer would call Shape::area().</p><h3>9. Abstract Classes and Pure Virtual Functions</h3><p>A <strong>pure virtual function</strong> has no implementation in the base class: virtual double area() const = 0;. A class with at least one pure virtual function is an <strong>abstract class</strong>; it cannot be instantiated, but pointers and references to it can be used, and every concrete derived class must override all pure virtual functions.</p><p><strong>Pure virtual and virtual compared (2025, Q.3(c)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>Virtual Function</strong></th>
+<th><strong>Pure Virtual Function</strong></th>
+</tr>
+<tr>
+<th>Declaration</th>
+<th>virtual void f();</th>
+<th>virtual void f() = 0;</th>
+</tr>
+<tr>
+<th>Body in base</th>
+<th>Has a default implementation</th>
+<th>No implementation needed (a body may be given outside, but the class stays abstract)</th>
+</tr>
+<tr>
+<th>Derived class</th>
+<th>May override</th>
+<th>Must override, or it too is abstract</th>
+</tr>
+<tr>
+<th>Effect on class</th>
+<th>Class can be instantiated</th>
+<th>Class becomes abstract</th>
+</tr>
+<tr>
+<th>Use</th>
+<th>Optional customisation with a sensible default</th>
+<th>Defines an interface that all subclasses must implement</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><div class="sumbox"><p>class Employee { // abstract class</p>
+<p>protected:</p>
+<p>string name;</p>
+<p>public:</p>
+<p>Employee(string n) : name(n) {}</p>
+<p>virtual double salary() const = 0; // pure virtual: each type computes pay differently</p>
+<p>virtual void show() const { cout &lt;&lt; name &lt;&lt; ": " &lt;&lt; salary() &lt;&lt; endl; } // virtual with default</p>
+<p>virtual ~Employee() {}</p>
+<p>};</p>
+<p>class Permanent : public Employee {</p>
+<p>double basic;</p>
+<p>public:</p>
+<p>Permanent(string n, double b) : Employee(n), basic(b) {}</p>
+<p>double salary() const override { return basic * 1.4; } // basic plus allowances</p>
+<p>};</p>
+<p>class Contract : public Employee {</p>
+<p>int hours; double rate;</p>
+<p>public:</p>
+<p>Contract(string n, int h, double r) : Employee(n), hours(h), rate(r) {}</p>
+<p>double salary() const override { return hours * rate; }</p>
+<p>};</p>
+<p>// Employee e("X"); // error: cannot instantiate an abstract class</p></div><p><strong>Why an abstract class cannot be instantiated, even with complete methods (2026, Q.4(a)).</strong> An abstract class represents an incomplete concept: (1) at least one pure virtual function has no defined behaviour for that class, so an object would have an empty slot in its vtable, and a call could not be resolved; (2) the compiler therefore forbids objects of the class, to guarantee that every object used through the interface has all functions implemented; (3) other complete methods can still be inherited and used by concrete subclasses (the template method pattern), and the abstract class can have constructors that derived constructors call; (4) in Java, a class declared abstract cannot be instantiated even if it has no abstract methods, because the designer has declared that it is meant only as a base. The purpose is design: to force a contract on subclasses and prevent objects of a general concept such as “Shape” or “Employee” that has no sense by itself.</p><h3>10. How to Prevent Extension and Overriding (2024, Q.5(c))</h3><p>In <strong>Java</strong>, declare the class <strong>final</strong> to stop inheritance (public final class Money { … }, as java.lang.String is final), and declare a method <strong>final</strong> to stop overriding (public final double rate() { … }). A class with only private constructors also cannot be extended from outside. Java 17 added <strong>sealed</strong> classes that permit only listed subclasses. In <strong>C++11</strong>, use the specifier final: class Money final { … }; and virtual double rate() final;. In C#, sealed. Reasons: security and immutability (String), preservation of invariants, design clarity, and some performance (calls to final methods can be bound statically).</p><div class="sumbox"><p>// Java</p>
+<p>public final class Rupee { // no class may extend Rupee</p>
+<p>private final long paisa; // final field: a constant once set</p>
+<p>public Rupee(long p) { paisa = p; }</p>
+<p>}</p>
+<p>class Account {</p>
+<p>public final double interestRate() { return 0.05; } // cannot be overridden</p>
+<p>}</p></div><h3>11. Operator Overloading and Stream Operators</h3><p><strong>Operator overloading</strong> gives operators meanings for user-defined types (a + b for complex numbers or matrices). Rules: at least one operand must be a user type; precedence and arity cannot change; the operators ::, ., .*, ?: and sizeof cannot be overloaded. Member form: Complex operator+(const Complex &amp;o) const; non-member (often friend) form for symmetric operators and streams.</p><p><strong>Stream insertion and extraction for custom objects (2025, Q.5(a)).</strong> The insertion operator &lt;&lt; (MCQ of 2026, A) and extraction operator &gt;&gt; are overloaded as non-member functions, because the left operand is a stream (ostream or istream), not the custom object; they are declared friends when they need private members, and they return the stream by reference so that calls can be chained (cout &lt;&lt; a &lt;&lt; b).</p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>#include &lt;string&gt;</p>
+<p>using namespace std;</p>
+<p>class Student {</p>
+<p>string name; int roll; double gpa;</p>
+<p>public:</p>
+<p>Student() : roll(0), gpa(0) {}</p>
+<p>friend ostream&amp; operator&lt;&lt;(ostream &amp;out, const Student &amp;s);</p>
+<p>friend istream&amp; operator&gt;&gt;(istream &amp;in, Student &amp;s);</p>
+<p>};</p>
+<p>ostream&amp; operator&lt;&lt;(ostream &amp;out, const Student &amp;s) {</p>
+<p>out &lt;&lt; "Roll " &lt;&lt; s.roll &lt;&lt; ": " &lt;&lt; s.name &lt;&lt; " (GPA " &lt;&lt; s.gpa &lt;&lt; ")";</p>
+<p>return out; // allows chaining</p>
+<p>}</p>
+<p>istream&amp; operator&gt;&gt;(istream &amp;in, Student &amp;s) {</p>
+<p>in &gt;&gt; s.roll &gt;&gt; s.name &gt;&gt; s.gpa;</p>
+<p>if (s.gpa &lt; 0 || s.gpa &gt; 4) in.setstate(ios::failbit); // simple validation</p>
+<p>return in;</p>
+<p>}</p>
+<p>int main() {</p>
+<p>Student s;</p>
+<p>cout &lt;&lt; "Enter roll, name and GPA: ";</p>
+<p>if (cin &gt;&gt; s) cout &lt;&lt; s &lt;&lt; endl; // e.g. Roll 7: Hamza (GPA 3.6)</p>
+<p>else cout &lt;&lt; "Invalid input\n";</p>
+<p>}</p></div><h3>12. Friend Functions and Classes</h3><p>A <strong>friend</strong> function or class is granted access to the private and protected members of a class: friend void audit(const Account &amp;a);. Friendship is granted, not taken; it is not inherited and not transitive. Uses: operator overloads for streams, functions that need two classes (matrix times vector), tightly coupled helper classes. Friend functions are a feature of <strong>C++</strong>; Python, Java and C# have no friend keyword (Java uses package access and C# the internal modifier), so the answer to the MCQ of 2025 is “None of these”.</p><h3>13. Composition, Aggregation and Inheritance</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Relation</strong></th>
+<th><strong>Sense</strong></th>
+<th><strong>Example and Lifetime</strong></th>
+</tr>
+<tr>
+<th>Inheritance (is-a)</th>
+<th>Derived class is a kind of base class</th>
+<th>SavingsAccount is an Account</th>
+</tr>
+<tr>
+<th>Composition (has-a, strong)</th>
+<th>Whole owns its parts; parts are created and destroyed with the whole</th>
+<th>A Book has Chapters; a Car has an Engine object member</th>
+</tr>
+<tr>
+<th>Aggregation (has-a, weak)</th>
+<th>Whole refers to parts that can exist independently</th>
+<th>A Library has Books; a Department has Professors (pointers or references)</th>
+</tr>
+<tr>
+<th>Association</th>
+<th>Objects use or know each other</th>
+<th>A Student enrols in a Course</th>
+</tr>
+<tr>
+<th>Dependency</th>
+<th>Temporary use, such as a parameter</th>
+<th>A Printer prints a Document</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Book library: inheritance or composition? (2026, Q.4(b)).</strong> Use <strong>composition</strong> (and aggregation) for the library and its books: a Library <em>has</em> Books, and a Book <em>has</em> an Author and a Publisher; none of these is a kind of the other, so inheritance would be a design error (“a Library is a Book” is false). Use inheritance only where a true “is-a” relation exists, for example EBook, PrintedBook and AudioBook derived from an abstract Book with a common interface (price, display). The principle “favour composition over inheritance” (Gang of Four, 1994)<sup><a href="#fn1" id="fr1">1</a></sup> holds because composition gives looser coupling, flexibility at run time, easier testing, and avoids deep, fragile hierarchies.</p><p><strong>Book Management System with Book, Author and Publisher (2025, Q.5(b)).</strong></p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>#include &lt;string&gt;</p>
+<p>#include &lt;vector&gt;</p>
+<p>using namespace std;</p>
+<p>class Author {</p>
+<p>string name, country;</p>
+<p>public:</p>
+<p>Author(string n, string c) : name(n), country(c) {}</p>
+<p>string getName() const { return name; }</p>
+<p>};</p>
+<p>class Publisher {</p>
+<p>string name, city;</p>
+<p>public:</p>
+<p>Publisher(string n, string c) : name(n), city(c) {}</p>
+<p>string getName() const { return name; }</p>
+<p>};</p>
+<p>class Book {</p>
+<p>string title, isbn;</p>
+<p>double price;</p>
+<p>Author author; // composition: the Book contains its Author record</p>
+<p>Publisher publisher; // composition: the Book contains its Publisher record</p>
+<p>public:</p>
+<p>Book(string t, string i, double p, Author a, Publisher pub)</p>
+<p>: title(t), isbn(i), price(p), author(a), publisher(pub) {}</p>
+<p>string getIsbn() const { return isbn; }</p>
+<p>string getTitle() const { return title; }</p>
+<p>void display() const {</p>
+<p>cout &lt;&lt; title &lt;&lt; " by " &lt;&lt; author.getName() &lt;&lt; ", " &lt;&lt; publisher.getName()</p>
+<p>&lt;&lt; ", ISBN " &lt;&lt; isbn &lt;&lt; ", Rs " &lt;&lt; price &lt;&lt; endl;</p>
+<p>}</p>
+<p>};</p>
+<p>class Library {</p>
+<p>vector&lt;Book&gt; books; // the library owns copies of its books</p>
+<p>public:</p>
+<p>void addBook(const Book &amp;b) { books.push_back(b); }</p>
+<p>bool removeBook(const string &amp;isbn) {</p>
+<p>for (auto it = books.begin(); it != books.end(); ++it)</p>
+<p>if (it-&gt;getIsbn() == isbn) { books.erase(it); return true; }</p>
+<p>return false;</p>
+<p>}</p>
+<p>void listAll() const { for (const auto &amp;b : books) b.display(); }</p>
+<p>};</p>
+<p>int main() {</p>
+<p>Library lib;</p>
+<p>lib.addBook(Book("Aag ka Darya", "978-1", 1200, Author("Qurratulain Hyder", "Pakistan"),</p>
+<p>Publisher("Sang-e-Meel", "Lahore")));</p>
+<p>lib.addBook(Book("The C++ Programming Language", "978-2", 9500,</p>
+<p>Author("Bjarne Stroustrup", "Denmark"), Publisher("Addison-Wesley", "Boston")));</p>
+<p>lib.listAll();</p>
+<p>lib.removeBook("978-1");</p>
+<p>lib.listAll();</p>
+<p>}</p></div><p><em>Explanation:</em> Book is composed of an Author and a Publisher object (strong ownership: they are copied into the book). If authors and publishers are shared by many books and must exist independently, use aggregation instead: store pointers or shared_ptr to Author and Publisher objects kept in separate lists. Library aggregates books in a vector; methods give encapsulated operations (add, remove, list). Extensions: search by author, issue and return with dates, inheritance for EBook and PrintedBook.</p><h3>14. Method Overriding with Account and Current Account (2026, Q.4(c))</h3><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>#include &lt;string&gt;</p>
+<p>using namespace std;</p>
+<p>class Account {</p>
+<p>protected:</p>
+<p>string number;</p>
+<p>double balance; // protected: visible to derived classes</p>
+<p>public:</p>
+<p>Account(string n, double b) : number(n), balance(b) {}</p>
+<p>virtual bool withdraw(double amt) { // base rule: no overdraft</p>
+<p>if (amt &gt; 0 &amp;&amp; amt &lt;= balance) { balance -= amt; return true; }</p>
+<p>return false;</p>
+<p>}</p>
+<p>virtual void show() const { cout &lt;&lt; number &lt;&lt; " balance " &lt;&lt; balance &lt;&lt; endl; }</p>
+<p>virtual ~Account() {}</p>
+<p>};</p>
+<p>class CurrentAccount : public Account {</p>
+<p>double overdraftLimit;</p>
+<p>public:</p>
+<p>CurrentAccount(string n, double b, double limit) : Account(n, b), overdraftLimit(limit) {}</p>
+<p>bool withdraw(double amt) override { // overriding: allows an overdraft</p>
+<p>if (amt &gt; 0 &amp;&amp; amt &lt;= balance + overdraftLimit) { balance -= amt; return true; }</p>
+<p>return false;</p>
+<p>}</p>
+<p>void show() const override {</p>
+<p>cout &lt;&lt; number &lt;&lt; " (current) balance " &lt;&lt; balance &lt;&lt; ", overdraft limit " &lt;&lt; overdraftLimit &lt;&lt; endl;</p>
+<p>}</p>
+<p>};</p>
+<p>int main() {</p>
+<p>Account *a = new Account("SAV-01", 10000);</p>
+<p>Account *c = new CurrentAccount("CUR-01", 10000, 5000);</p>
+<p>cout &lt;&lt; a-&gt;withdraw(12000) &lt;&lt; ' ' &lt;&lt; c-&gt;withdraw(12000) &lt;&lt; endl; // 0 1</p>
+<p>a-&gt;show(); // SAV-01 balance 10000</p>
+<p>c-&gt;show(); // CUR-01 (current) balance -2000, overdraft limit 5000</p>
+<p>delete a; delete c;</p>
+<p>}</p></div><p>The call c-&gt;withdraw(12000) runs CurrentAccount::withdraw because withdraw is virtual and the object is a CurrentAccount; balance is protected, so the derived class can use it while outside code cannot.</p><h3>15. Templates and the STL</h3><p><strong>Templates</strong> allow generic code: a function or class written once for any type that supports the operations used (MCQ of 2026, A).</p><div class="sumbox"><p>template &lt;typename T&gt;</p>
+<p>T maxOf(T a, T b) { return (a &gt; b) ? a : b; } // function template</p>
+<p>template &lt;typename T&gt;</p>
+<p>class Stack { // class template</p>
+<p>vector&lt;T&gt; items;</p>
+<p>public:</p>
+<p>void push(const T &amp;x) { items.push_back(x); }</p>
+<p>T pop() { T x = items.back(); items.pop_back(); return x; }</p>
+<p>bool empty() const { return items.empty(); }</p>
+<p>};</p>
+<p>// maxOf(3, 7) is 7; maxOf(2.5, 1.5) is 2.5; Stack&lt;string&gt; s;</p></div><p><strong>The Standard Template Library</strong> provides predefined <strong>containers and algorithms</strong> (MCQ of 2026, C), linked by <strong>iterators</strong>:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Component</strong></th>
+<th><strong>Examples</strong></th>
+</tr>
+<tr>
+<th>Sequence containers</th>
+<th>vector (dynamic array), deque, list (doubly linked), forward_list, array</th>
+</tr>
+<tr>
+<th>Associative containers</th>
+<th>set, multiset, map, multimap (balanced trees, ordered, O(log n))</th>
+</tr>
+<tr>
+<th>Unordered containers</th>
+<th>unordered_set, unordered_map (hash tables, average O(1))</th>
+</tr>
+<tr>
+<th>Adapters</th>
+<th>stack, queue, priority_queue (heap)</th>
+</tr>
+<tr>
+<th>Iterators</th>
+<th>input, output, forward, bidirectional, random access</th>
+</tr>
+<tr>
+<th>Algorithms</th>
+<th>sort, stable_sort, binary_search, find, count, reverse, accumulate, transform, min_element</th>
+</tr>
+<tr>
+<th>Function objects and lambdas</th>
+<th>greater&lt;int&gt;(), [](int a, int b){ return a &gt; b; }</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>16. Exceptions</h3><p>C++ uses try, throw and catch to separate the treatment of errors from normal logic; exceptions propagate up the call stack until caught; standard exceptions derive from std::exception (runtime_error, out_of_range, invalid_argument, bad_alloc). Destructors of local objects run during unwinding, which makes RAII safe.</p><div class="sumbox"><p>double safeDivide(double a, double b) {</p>
+<p>if (b == 0) throw invalid_argument("division by zero");</p>
+<p>return a / b;</p>
+<p>}</p>
+<p>try { cout &lt;&lt; safeDivide(10, 0); }</p>
+<p>catch (const invalid_argument &amp;e) { cout &lt;&lt; "Error: " &lt;&lt; e.what() &lt;&lt; endl; }</p></div><h3>17. OOP in Java and the Double Class (2024, Q.5(a))</h3><p>Java is class-based with single inheritance of classes, interfaces for multiple inheritance of type, automatic garbage collection, no pointers or operator overloading (except + for strings), and all methods virtual by default. <strong>Wrapper classes</strong> box primitives: Integer, Double, Character, Boolean. Useful <strong>Double</strong> methods and facts for output questions:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Expression</strong></th>
+<th><strong>Result and Reason</strong></th>
+</tr>
+<tr>
+<th>Double.parseDouble("3.5")</th>
+<th>3.5 (a primitive double)</th>
+</tr>
+<tr>
+<th>Double.valueOf("3.5")</th>
+<th>a Double object holding 3.5</th>
+</tr>
+<tr>
+<th>Double.toString(2.0) and "" + 2.0</th>
+<th>"2.0" (doubles print with a decimal point)</th>
+</tr>
+<tr>
+<th>Double.compare(1.5, 2.5)</th>
+<th>−1 (negative when first is smaller; 0 if equal; positive if larger)</th>
+</tr>
+<tr>
+<th>Double.compare(0.0, −0.0)</th>
+<th>1, although 0.0 == −0.0 is true</th>
+</tr>
+<tr>
+<th>Double.isNaN(0.0 / 0.0)</th>
+<th>true; NaN == NaN is false, but Double.valueOf(Double.NaN).equals(Double.NaN) is true</th>
+</tr>
+<tr>
+<th>1.0 / 0</th>
+<th>Infinity (no exception for floating point); Double.isInfinite(1.0 / 0) is true</th>
+</tr>
+<tr>
+<th>Double.valueOf(7.9).intValue()</th>
+<th>7 (truncation)</th>
+</tr>
+<tr>
+<th>Math.round(2.5) and Math.round(−2.5)</th>
+<th>3 and −2 (rounds half up)</th>
+</tr>
+<tr>
+<th>Double.MAX_VALUE and Double.MIN_VALUE</th>
+<th>about 1.8 × 10<sup>308</sup> and 4.9 × 10<sup>−324</sup> (the smallest positive value, not the most negative)</th>
+</tr>
+<tr>
+<th>0.1 + 0.2</th>
+<th>0.30000000000000004</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>18. SOLID Principles and UML Class Diagrams</h3><p><strong>SOLID</strong> (Robert C. Martin): <strong>S</strong>ingle responsibility (one reason to change); <strong>O</strong>pen-closed (open for extension, closed for modification); <strong>L</strong>iskov substitution (a subclass must be usable wherever its base is expected); <strong>I</strong>nterface segregation (small, specific interfaces); <strong>D</strong>ependency inversion (depend on abstractions, not concretions). <strong>UML class diagrams</strong> show classes as boxes (name, attributes, operations) with visibility (+ public, − private, # protected) and relations: inheritance (hollow triangle), composition (filled diamond), aggregation (hollow diamond), association (line), dependency (dashed arrow).</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- OOP: objects, classes; encapsulation, abstraction, inheritance, polymorphism; Smalltalk first pure OO language (MCQ of 2024); Ada as object-based (MCQ of 2024, doubtful).</p>
+<p>- Private members reachable outside only through public methods (MCQ of 2026).</p>
+<p>- Constructors, destructors, this; shallow and deep copy (2025 Q.3(a)); rule of three, five and zero.</p>
+<p>- Inheritance forms; Java has no multiple inheritance of classes (MCQ of 2024, doubtful); access modes; virtual destructors.</p>
+<p>- Polymorphism (MCQ of 2026); overloading within a class and overriding across classes (MCQ of 2026); code (2024 Q.5(b)).</p>
+<p>- Virtual functions enable polymorphism (MCQ of 2026); vtable.</p>
+<p>- Pure virtual and abstract classes (2025 Q.3(c); 2026 Q.4(a)).</p>
+<p>- final in Java and C++ (2024 Q.5(c)).</p>
+<p>- &lt;&lt; for stream insertion (MCQ of 2026); stream operators for custom objects (2025 Q.5(a)); friend functions only in C++ (MCQ of 2025).</p>
+<p>- Composition against inheritance (2026 Q.4(b)); Book, Author, Publisher (2025 Q.5(b)); Account and CurrentAccount (2026 Q.4(c)).</p>
+<p>- Templates for different types (MCQ of 2026); STL containers and algorithms (MCQ of 2026); exceptions.</p>
+<p>- Java Double methods (2024 Q.5(a)); SOLID; UML.</p>
+<p><strong>Remember:</strong> <em>when asked to “explain with code”, give a short class hierarchy, a main function and the expected output.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>Java Double methods</strong> (2024 P-I, Q.5(a)): part 17.</li>
+<li><strong>Overriding and overloading</strong> (2024 P-I, Q.5(b)): part 7.</li>
+<li><strong>How to prevent extension and overriding</strong> (2024 P-I, Q.5(c)): part 10.</li>
+<li><strong>Shallow and deep copy; pure virtual functions</strong> (2025 P-I, Q.3(a), (c)): parts 4 and 9.</li>
+<li><strong>Stream operators; Book Management System</strong> (2025 P-I, Q.5): parts 11 and 13.</li>
+<li><strong>Abstract classes; inheritance or composition; Account overriding</strong> (2026 P-I, Q.4): parts 9, 13 and 14.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The dates of Simula, Smalltalk and C++ and the classification of Ada 83 as object-based.</li>
+<li>The keys of the MCQs on Java inheritance and polymorphism without classes (2024), which are doubtful.</li>
+<li>The exact program of 2024 Q.5(a) was not available; the Double facts are general.</li>
+<li>The C++ code was compiled and run before inclusion; the Java snippets were not compiled.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>E. Gamma, R. Helm, R. Johnson and J. Vlissides, Design Patterns: Elements of Reusable Object-Oriented Software (Addison-Wesley, 1994).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="the-object-oriented-paradigm-classes-inheritance.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="programming-fundamentals-in-c-and-c-notes.html">‹ Programming Fundamentals in C and C++</a><a class="btn" href="algorithms-analysis-recursion-sorting-searching-design-notes.html">Algorithms: Analysis, Recursion, Sorting… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fthe-object-oriented-paradigm-classes-inheritance-notes.html&amp;t=The+Object-Oriented+Paradigm%3A+Classes%2C+Inheritance%2C+Polymorphism%2C+Templates%2C+the+STL%2C+Files+and+Exceptions%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

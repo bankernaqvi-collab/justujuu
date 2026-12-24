@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Communications and Networks: Layers, Physical and Data Link, IP and Routing, TCP and UDP, Application Protocols and Security: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Computer Communications and Networks: Layers, Physical and Data Link, IP and Routing, TCP and UDP, Application Protocols and Security: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/computer-communications-and-networks-layers-physical-and-notes">
+<meta property="og:title" content="Computer Communications and Networks: Layers, Physical and Data Link, IP and Routing, TCP and UDP, Application Protocols and Security: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Computer Communications and Networks: Layers, Physical and Data Link, IP and Routing, TCP and UDP, Application Protocols and Security: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/computer-communications-and-networks-layers-physical-and-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Computer Communications and Networks: Layers, Physical and Data Link, IP and Routing, TCP and UDP, Application Protocols and Security: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="computer-communications-and-networks-layers-physical-and.html#testmount">Test yourself</a><a class="btn ghost" href="computer-communications-and-networks-layers-physical-and.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="networks-types-topologies-and-architectures-client-server-an">Networks: Types, Topologies and Architectures (Client-Server and Peer-to-Peer); the OSI and TCP/IP Models; the Internet: Edge, Core and ISP Hierarchy; Switching; Delays: Processing, Queuing, Transmission, Propagation; Queuing in Routers; the Physical Layer: Media, Encoding and Multiplexing; the Data Link Layer: Framing, Error Detection, MAC, Ethernet and Switches; the Network Layer: IPv4, Classes, Subnetting, CIDR, NAT, Fragmentation and Options, IPv6, ICMP, ARP and DHCP; Routing: Distance Vector, Link State, BGP; the Transport Layer: UDP and TCP, Connection-Oriented and Connectionless Service, TCP Congestion Control; the Application Layer: DNS, HTTP, Conditional GET, Web Caching, E-mail, HTTP/2 and HTTP/3; Network Security; Wireless and Mobile Networks</h2><h3>Introduction</h3><p>Networks form one of three headings of Section A of Paper II. In 2024 the paper asked about queuing and service time across ten routers, whether the strict source routing option is copied into every IP fragment, applications of connection-oriented and connectionless service, and the number of class B networks with a 20-bit network part. In 2025: DNS and mail records, the structure of the Internet, queuing delay, why HTTP, FTP, SMTP and POP3 use TCP, the conditional GET, and the delay with a web cache. In 2026: TCP congestion control against the limits of UDP and why transport design affects network stability. MCQs test ICMP, multiplexing for digital signals, DHCP, peer-to-peer networks, HTTP/3 and the estimation of traffic. This section follows Kurose and Ross and Tanenbaum.<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li><strong>Network types:</strong> PAN, LAN, MAN, WAN; topologies bus, star, ring, mesh, tree, hybrid.</li>
+<li><strong>Architectures:</strong> client-server (dedicated servers) and <strong>peer-to-peer</strong>, in which each computer can act as client, server or both (MCQ of 2026).</li>
+<li><strong>OSI</strong> (7 layers: physical, data link, network, transport, session, presentation, application) and <strong>TCP/IP</strong> (link, internet, transport, application).</li>
+<li><strong>Delays:</strong> processing, <strong>queuing</strong>, transmission (L ÷ R) and propagation (d ÷ s); queuing delay grows sharply as traffic intensity La ÷ R approaches 1.</li>
+<li><strong>Multiplexing:</strong> FDM (analogue frequency bands), <strong>TDM</strong> (time slots; used for digital signals, MCQ of 2025), WDM (light wavelengths in fibre), CDMA.</li>
+<li><strong>IPv4:</strong> 32-bit addresses; classes A, B, C (class B: prefix 10, 14-bit network, 16-bit host); <strong>CIDR</strong> and subnet masks; private ranges and <strong>NAT</strong>; <strong>IPv6</strong> 128 bits.</li>
+<li><strong>ICMP</strong> carries <strong>error and diagnostic</strong> messages (ping, traceroute) (MCQ of 2025); <strong>DHCP</strong> gives clients an <strong>IP address</strong> (with mask, gateway and DNS server) (MCQ of 2025); <strong>ARP</strong> maps IP to MAC addresses.</li>
+<li><strong>Routing:</strong> distance vector (Bellman-Ford, RIP), link state (Dijkstra, OSPF), path vector (BGP between autonomous systems).</li>
+<li><strong>TCP:</strong> connection-oriented, reliable, ordered byte stream with flow and congestion control (slow start, congestion avoidance, fast retransmit, fast recovery); <strong>UDP:</strong> connectionless, unreliable, no congestion control.</li>
+<li><strong>HTTP/3</strong> runs over <strong>QUIC</strong> (on UDP) and avoids TCP <strong>head-of-line blocking</strong> (MCQ of 2026).</li>
+<li><strong>DNS</strong> records: A, AAAA, CNAME, <strong>MX</strong> (mail exchanger), NS, PTR, TXT.</li>
+<li>Exact <strong>traffic estimation</strong> is neither impossible nor solvable by simple linear equations or AI alone; it uses measurement and statistical models (“None of these”, MCQ of 2024).</li>
+</ul><h3>1. Network Types, Topologies and Architectures</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Topology</strong></th>
+<th><strong>Structure</strong></th>
+<th><strong>Advantages and Disadvantages</strong></th>
+</tr>
+<tr>
+<th>Bus</th>
+<th>All nodes on one cable</th>
+<th>Cheap; a cable fault stops the network; collisions</th>
+</tr>
+<tr>
+<th>Star</th>
+<th>All nodes linked to a central switch</th>
+<th>Easy to manage; a node fault is isolated; the switch is a single point of failure; the standard for Ethernet LANs</th>
+</tr>
+<tr>
+<th>Ring</th>
+<th>Each node linked to two neighbours in a loop</th>
+<th>Predictable access (token); a break can stop the ring unless dual</th>
+</tr>
+<tr>
+<th>Mesh</th>
+<th>Nodes linked to many or all others</th>
+<th>Highly reliable, many paths; costly (n(n − 1) ÷ 2 links for full mesh); used in the Internet core and wireless mesh</th>
+</tr>
+<tr>
+<th>Tree and hybrid</th>
+<th>Hierarchies of stars</th>
+<th>Scalable campus networks</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>Client-Server</strong></th>
+<th><strong>Peer-to-Peer (P2P)</strong></th>
+</tr>
+<tr>
+<th>Roles</th>
+<th>Dedicated servers provide services; clients request</th>
+<th>Every computer can act as a client, a server or both at once (MCQ of 2026, B)</th>
+</tr>
+<tr>
+<th>Control</th>
+<th>Centralised administration and security</th>
+<th>Decentralised</th>
+</tr>
+<tr>
+<th>Scalability</th>
+<th>Servers can become bottlenecks; scale by adding servers</th>
+<th>Capacity grows with peers (BitTorrent)</th>
+</tr>
+<tr>
+<th>Reliability</th>
+<th>Server failure stops the service</th>
+<th>No single point of failure</th>
+</tr>
+<tr>
+<th>Examples</th>
+<th>Web, e-mail, databases, banking</th>
+<th>BitTorrent, blockchain, early Skype, small home networks</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>2. The OSI and TCP/IP Models</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>OSI Layer</strong></th>
+<th><strong>Function</strong></th>
+<th><strong>Protocols and Devices</strong></th>
+</tr>
+<tr>
+<th>7 Application</th>
+<th>Network services for applications</th>
+<th>HTTP, FTP, SMTP, DNS, SSH</th>
+</tr>
+<tr>
+<th>6 Presentation</th>
+<th>Data representation, encryption, compression</th>
+<th>TLS (partly), JPEG, ASCII</th>
+</tr>
+<tr>
+<th>5 Session</th>
+<th>Dialogue control, synchronisation</th>
+<th>RPC, NetBIOS</th>
+</tr>
+<tr>
+<th>4 Transport</th>
+<th>End-to-end delivery, segmentation, reliability, flow and congestion control, ports</th>
+<th>TCP, UDP, QUIC</th>
+</tr>
+<tr>
+<th>3 Network</th>
+<th>Logical addressing and routing between networks</th>
+<th>IP, ICMP, OSPF, BGP; routers</th>
+</tr>
+<tr>
+<th>2 Data link</th>
+<th>Framing, physical addressing (MAC), error detection, medium access</th>
+<th>Ethernet, Wi-Fi (802.11), PPP; switches, bridges</th>
+</tr>
+<tr>
+<th>1 Physical</th>
+<th>Transmission of raw bits over a medium; signals, connectors</th>
+<th>Cables, fibre, radio; hubs, repeaters</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>The <strong>TCP/IP model</strong> (the Internet stack) merges session and presentation into the application layer and physical and data link into the link layer. <strong>Encapsulation:</strong> application data → segment (transport header) → datagram (IP header) → frame (link header and trailer) → bits.</p><h3>3. The Internet: Edge, Core and ISP Hierarchy (2025, Q.3(a))</h3><p>The <strong>network edge</strong> consists of end systems (hosts: PCs, phones, servers, IoT devices) and <strong>access networks</strong> (DSL, cable, fibre to the home, Ethernet, Wi-Fi, 4G and 5G cellular). The <strong>network core</strong> is a mesh of interconnected routers that forward packets. The Internet is a <strong>network of networks</strong>: <strong>access ISPs</strong> (local providers such as PTCL, Nayatel, mobile operators) connect to <strong>regional ISPs</strong>, which connect to <strong>tier-1 ISPs</strong> (global backbones that reach every network without payment for transit), with <strong>IXPs</strong> (Internet exchange points, where networks peer; Pakistan has IXPs in Islamabad, Lahore and Karachi) and <strong>content provider networks</strong> (Google, Meta, Netflix, with private networks and data centres close to users). Customer-provider links carry paid transit; peering links are usually settlement-free. Pakistan connects internationally through submarine cables that land in Karachi (SEA-ME-WE 4 and 5, AAE-1, PEACE, 2Africa).</p><h3>4. Switching and Delays</h3><p><strong>Circuit switching</strong> reserves a dedicated path for a call (traditional telephone): guaranteed rate, wasted capacity when idle. <strong>Packet switching</strong> sends data in packets that share links (store-and-forward): efficient for bursty traffic, but packets can queue and be lost.</p><p><strong>Four sources of delay at each node:</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Delay</strong></th>
+<th><strong>Formula and Remarks</strong></th>
+</tr>
+<tr>
+<th>Processing (d<sub>proc</sub>)</th>
+<th>Examine header, check errors, choose output link: microseconds</th>
+</tr>
+<tr>
+<th>Queuing (d<sub>queue</sub>)</th>
+<th>Wait in the output buffer; depends on congestion; zero to milliseconds or more</th>
+</tr>
+<tr>
+<th>Transmission (d<sub>trans</sub>)</th>
+<th>L ÷ R: time to push all bits of a packet of L bits onto a link of rate R bits per second</th>
+</tr>
+<tr>
+<th>Propagation (d<sub>prop</sub>)</th>
+<th>d ÷ s: distance ÷ propagation speed (about 2 × 10<sup>8</sup> m/s in fibre or copper)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Total nodal delay = d<sub>proc</sub> + d<sub>queue</sub> + d<sub>trans</sub> + d<sub>prop</sub>. <strong>Traffic intensity</strong> = La ÷ R, where a is the average packet arrival rate: if it exceeds 1, the queue grows without limit; near 1, queuing delay becomes very large.</p><p><strong>Queuing delay example (2025, Q.3(a)).</strong> If N packets of L bits arrive at the same time at an empty link of rate R, the first waits 0, the second L ÷ R, the nth (n − 1)L ÷ R; the average queuing delay is (N − 1)L ÷ 2R. For N = 10, L = 1,500 bytes = 12,000 bits, R = 100 Mbps: L ÷ R = 0.12 ms, so the average queuing delay is 9 × 0.12 ÷ 2 = 0.54 ms.</p><p><strong>Queuing and service time across ten routers (2024, Q.3(a)).</strong> A router can be modelled as an <strong>M/M/1 queue</strong>: packets arrive at rate λ and the CPU serves them at rate μ; the average time a packet spends in the router (waiting plus service) is T = 1 ÷ (μ − λ), and the utilisation ρ = λ ÷ μ. <em>Example:</em> each router can process μ = 1,000 packets per second. At an offered load of λ = 500 packets per second (ρ = 50 per cent), T = 1 ÷ 500 s = 2 ms per router, of which the service time is 1 ÷ μ = 1 ms and queuing 1 ms; across 10 routers the delay is 20 ms. At λ = 900 (ρ = 90 per cent), T = 1 ÷ 100 = 10 ms per router and 100 ms across 10 routers: queuing now makes up 9 ms of each 10 ms. The lesson: delay rises steeply as load approaches capacity, which is why networks are provisioned with spare capacity and why congestion control matters.</p><h3>5. The Physical Layer</h3><p><strong>Media:</strong> twisted pair (Cat 5e and Cat 6, up to 1 to 10 Gbps over 100 m), coaxial cable, <strong>optical fibre</strong> (multimode and single-mode; very high bandwidth, immune to electromagnetic noise, long distances), and wireless (radio, microwave, satellite, infrared). <strong>Bandwidth and capacity:</strong> Nyquist limit C = 2B log₂ M for a noiseless channel with M signal levels; <strong>Shannon</strong> capacity C = B log₂(1 + S/N) for a noisy channel (a 3,000 Hz line with S/N = 1,000 (30 dB) carries at most about 30 kbps). <strong>Baud</strong> is the rate of signal changes (symbols per second); bit rate = baud × bits per symbol. <strong>Encoding:</strong> NRZ, Manchester (Ethernet 10 Mbps), 4B/5B, 8B/10B; modulation ASK, FSK, PSK, QAM.</p><p><strong>Multiplexing:</strong> <strong>FDM</strong> divides bandwidth into frequency bands (radio, cable TV; analogue); <strong>TDM</strong> gives each source a time slot in turn and is the method for digital signals (T1 and E1 lines, SONET) (MCQ of 2025, B); <strong>WDM</strong> multiplexes light wavelengths in fibre (an optical form of FDM); <strong>CDMA</strong> spreads signals with codes (3G).</p><h3>6. The Data Link Layer</h3><p><strong>Functions:</strong> framing, physical (MAC) addressing, error detection and correction, flow control, medium access control. <strong>Error detection:</strong> parity bits; checksums; <strong>cyclic redundancy check</strong> (CRC: the frame is divided by a generator polynomial and the remainder appended; detects all burst errors shorter than the CRC length). <strong>Error correction:</strong> Hamming codes, forward error correction. <strong>Reliable delivery protocols:</strong> stop-and-wait, go-back-N, selective repeat (also used at the transport layer).</p><p><strong>Medium access control:</strong> <strong>ALOHA</strong> (pure 18.4 per cent, slotted 36.8 per cent maximum efficiency); <strong>CSMA/CD</strong> (classic Ethernet: listen before transmit, detect collisions, back off by binary exponential backoff); <strong>CSMA/CA</strong> (Wi-Fi: avoid collisions with random backoff and optional RTS/CTS, since radios cannot detect collisions while they transmit); token passing.</p><p><strong>Ethernet</strong> (IEEE 802.3): frames with 48-bit MAC addresses, minimum 64 bytes, MTU 1,500 bytes; speeds 10 Mbps to 400 Gbps. <strong>Switches</strong> learn MAC addresses and forward frames only to the right port (each port a separate collision domain); <strong>hubs</strong> repeat to all ports; <strong>VLANs</strong> divide a switch into logical LANs; the <strong>spanning tree protocol</strong> prevents loops.</p><h3>7. The Network Layer: IPv4</h3><p><strong>IPv4 addresses</strong> are 32 bits, written in dotted decimal (192.168.10.5). An address has a <strong>network</strong> part and a <strong>host</strong> part.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Class</strong></th>
+<th><strong>First Bits</strong></th>
+<th><strong>Network Bits (free)</strong></th>
+<th><strong>Hosts per Network</strong></th>
+<th><strong>Range of First Octet</strong></th>
+</tr>
+<tr>
+<th>A</th>
+<th>0</th>
+<th>8 (7)</th>
+<th>2<sup>24</sup> − 2 = 16,777,214</th>
+<th>1 to 126</th>
+</tr>
+<tr>
+<th>B</th>
+<th>10</th>
+<th>16 (14)</th>
+<th>2<sup>16</sup> − 2 = 65,534</th>
+<th>128 to 191</th>
+</tr>
+<tr>
+<th>C</th>
+<th>110</th>
+<th>24 (21)</th>
+<th>2<sup>8</sup> − 2 = 254</th>
+<th>192 to 223</th>
+</tr>
+<tr>
+<th>D (multicast)</th>
+<th>1110</th>
+<th>not applicable</th>
+<th>not applicable</th>
+<th>224 to 239</th>
+</tr>
+<tr>
+<th>E (reserved)</th>
+<th>1111</th>
+<th>not applicable</th>
+<th>not applicable</th>
+<th>240 to 255</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Class B with a 20-bit network part (2024, Q.5(b)).</strong> In standard class B, the first two bits are fixed (10), so 16 − 2 = 14 bits identify the network: 2<sup>14</sup> = 16,384 networks, each with 2<sup>16</sup> − 2 = 65,534 hosts. If 20 bits were used for the network part, 20 − 2 = 18 bits would identify networks: <strong>2<sup>18</sup> = 262,144 class B networks</strong>, each with 32 − 20 = 12 host bits, so 2<sup>12</sup> − 2 = 4,094 hosts per network. (This is the idea behind subnetting and CIDR: a longer prefix gives more networks with fewer hosts each.)</p><p><strong>Subnetting and CIDR.</strong> A <strong>subnet mask</strong> marks the network bits (255.255.255.0 = /24). <strong>CIDR</strong> (classless inter-domain routing, 1993) writes prefixes as a.b.c.d/x and aggregates routes. <em>Example:</em> 192.168.10.0/24 divided into four subnets: borrow 2 bits, mask /26 (255.255.255.192); subnets .0, .64, .128 and .192, each with 62 usable hosts (network and broadcast addresses excluded). <strong>Private addresses</strong> (RFC 1918): 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16; <strong>NAT</strong> maps many private addresses to one public address with port numbers. Special addresses: 127.0.0.1 (loopback), 0.0.0.0, 255.255.255.255 (broadcast).</p><p><strong>The IPv4 header</strong> (20 bytes plus options): version, header length, type of service (DSCP), total length, identification, flags (DF, MF), fragment offset, time to live (TTL), protocol (6 TCP, 17 UDP, 1 ICMP), header checksum, source and destination addresses, options.</p><p><strong>Fragmentation and options.</strong> When a datagram is larger than the MTU of the next link, a router (IPv4) splits it into <strong>fragments</strong>, each with the same identification, the MF flag (except the last) and an offset in units of 8 bytes; reassembly occurs only at the destination. Each IP option has a <strong>copied flag</strong> (the first bit of the option type): if set, the option is copied into every fragment; if clear, only into the first fragment. <strong>Strict source routing</strong> (and loose source routing) have the copied flag <strong>set</strong>, so the option must appear in <strong>every fragment</strong> (2024, Q.3(b)), because each fragment travels independently through the network and must follow the specified route; the record route and timestamp options, by contrast, are copied only into the first fragment. IPv6 removed fragmentation by routers (only the source fragments, after path MTU discovery) and replaced options by extension headers.</p><p><strong>IPv6:</strong> 128-bit addresses (2001:db8::1), simplified fixed 40-byte header, no checksum, flow label, autoconfiguration (SLAAC), built-in support for IPsec, no broadcast (multicast and anycast instead). Transition by dual stack, tunnelling and translation.</p><p><strong>Support protocols.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Protocol</strong></th>
+<th><strong>Role</strong></th>
+</tr>
+<tr>
+<th>ICMP</th>
+<th>Reports errors and provides diagnostics: destination unreachable, time exceeded (used by traceroute), echo request and reply (ping), redirect (MCQ of 2025, A); it is not an addressing, forwarding or routing protocol</th>
+</tr>
+<tr>
+<th>ARP</th>
+<th>Finds the MAC address for an IP address on the local network by broadcast</th>
+</tr>
+<tr>
+<th>DHCP</th>
+<th>Automatically gives a client an IP address with subnet mask, default gateway, DNS server and lease time (DORA: discover, offer, request, acknowledge) (MCQ of 2025, A); MAC addresses are built into the network card, and URLs are resolved by DNS</th>
+</tr>
+<tr>
+<th>NAT</th>
+<th>Translates private to public addresses</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>8. Routing</h3><p><strong>Forwarding</strong> moves a packet from an input to an output port by the forwarding table (longest prefix match); <strong>routing</strong> computes the tables.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Approach</strong></th>
+<th><strong>Method</strong></th>
+<th><strong>Protocols and Properties</strong></th>
+</tr>
+<tr>
+<th>Distance vector</th>
+<th>Each router keeps distances to all destinations and exchanges them with neighbours; Bellman-Ford updates D(x, y) = min over v of [c(x, v) + D(v, y)]</th>
+<th>RIP (hop count, maximum 15); simple; slow convergence; count-to-infinity problem (split horizon, poisoned reverse)</th>
+</tr>
+<tr>
+<th>Link state</th>
+<th>Each router floods its link costs to all; each computes shortest paths by Dijkstra</th>
+<th>OSPF, IS-IS; fast convergence; more memory and computation</th>
+</tr>
+<tr>
+<th>Path vector</th>
+<th>Routes between autonomous systems carry the full AS path; policy-based</th>
+<th>BGP: the inter-domain routing protocol of the Internet</th>
+</tr>
+<tr>
+<th>Hierarchical routing</th>
+<th>Autonomous systems with intra-domain (OSPF) and inter-domain (BGP) routing</th>
+<th>Scalability</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Software-defined networking</strong> (SDN) separates the control plane (a central controller) from the data plane (switches), as in OpenFlow.</p><h3>9. The Transport Layer</h3><p><strong>Ports</strong> (16 bits) identify processes: well-known ports 0 to 1023 (HTTP 80, HTTPS 443, SMTP 25, DNS 53, FTP 20 and 21, SSH 22, POP3 110, IMAP 143); a <strong>socket</strong> is identified by (IP address, port).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>TCP</strong></th>
+<th><strong>UDP</strong></th>
+</tr>
+<tr>
+<th>Connection</th>
+<th>Connection-oriented (three-way handshake: SYN, SYN-ACK, ACK; four-way close)</th>
+<th>Connectionless</th>
+</tr>
+<tr>
+<th>Reliability</th>
+<th>Reliable: sequence numbers, acknowledgements, retransmission, checksums</th>
+<th>Unreliable: no acknowledgements or retransmission (checksum optional in IPv4)</th>
+</tr>
+<tr>
+<th>Ordering</th>
+<th>In-order byte stream</th>
+<th>Datagrams may arrive out of order or be lost</th>
+</tr>
+<tr>
+<th>Flow control</th>
+<th>Yes (receiver window)</th>
+<th>No</th>
+</tr>
+<tr>
+<th>Congestion control</th>
+<th>Yes</th>
+<th>No</th>
+</tr>
+<tr>
+<th>Header</th>
+<th>20 to 60 bytes</th>
+<th>8 bytes</th>
+</tr>
+<tr>
+<th>Speed and overhead</th>
+<th>Higher latency and overhead</th>
+<th>Low latency, low overhead</th>
+</tr>
+<tr>
+<th>Uses</th>
+<th>Web, e-mail, file transfer, remote login, databases</th>
+<th>DNS queries, VoIP, video streaming and conferencing, online games, DHCP, SNMP, QUIC</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Applications of connection-oriented and connectionless service (2024, Q.3(c)).</strong> <em>Connection-oriented:</em> (1) <strong>file transfer and e-mail</strong> (FTP, SMTP), where every byte must arrive correctly and in order; (2) <strong>online banking and web transactions</strong> (HTTPS), which need reliability and a secured session. <em>Connectionless:</em> (1) <strong>voice and video calls</strong> (VoIP, Zoom, WhatsApp calls), where a late packet is useless and small losses are tolerable, so retransmission delay is worse than loss; (2) <strong>DNS lookups</strong> (a single short request and reply, where connection set-up would double the delay; the client simply retries on loss). Other connectionless uses: online games, live streaming, IoT sensor readings, DHCP.</p><p><strong>Why HTTP, FTP, SMTP and POP3 run over TCP (2025, Q.3(a)).</strong> All four transfer data that must be complete and correct (web pages, files, e-mail messages): a lost or reordered byte would corrupt the content. TCP provides reliable, in-order delivery, flow control and congestion control, so the application protocols can be simple text-based command-response protocols without their own retransmission logic; their exchanges are also long enough that the connection set-up cost is acceptable. (HTTP/3 now uses QUIC over UDP, which re-implements reliability in user space.)</p><p><strong>TCP reliability.</strong> Sequence numbers count bytes; cumulative ACKs; retransmission on timeout (timeout from estimated RTT: EstimatedRTT = 0.875 × EstimatedRTT + 0.125 × SampleRTT; timeout = EstimatedRTT + 4 × DevRTT) or on three duplicate ACKs (fast retransmit); <strong>flow control</strong> with the receive window rwnd so the sender does not overflow the receiver buffer.</p><h3>10. TCP Congestion Control and UDP (2026, Q.4)</h3><p><strong>Congestion</strong> occurs when too many sources send too fast for the network: queues grow, packets are lost, retransmissions add load, and throughput can collapse (the <strong>congestion collapse</strong> of the Internet in 1986). TCP limits its rate of transmission with a <strong>congestion window</strong> (cwnd): the sender may have at most min(cwnd, rwnd) unacknowledged bytes.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Mechanism</strong></th>
+<th><strong>Operation</strong></th>
+</tr>
+<tr>
+<th>Slow start</th>
+<th>cwnd starts at 1 MSS (now often 10 MSS) and doubles every RTT (+1 MSS per ACK) until a threshold (ssthresh) or a loss</th>
+</tr>
+<tr>
+<th>Congestion avoidance</th>
+<th>Above ssthresh, cwnd grows linearly by about 1 MSS per RTT: additive increase</th>
+</tr>
+<tr>
+<th>Loss by timeout</th>
+<th>ssthresh = cwnd ÷ 2; cwnd = 1 MSS; slow start again (Tahoe and Reno)</th>
+</tr>
+<tr>
+<th>Loss by three duplicate ACKs</th>
+<th>Fast retransmit of the lost segment; fast recovery: ssthresh = cwnd ÷ 2 and cwnd = ssthresh (+3 MSS), then congestion avoidance: multiplicative decrease (Reno)</th>
+</tr>
+<tr>
+<th>AIMD</th>
+<th>Additive increase, multiplicative decrease gives the sawtooth pattern and converges to fair sharing among flows</th>
+</tr>
+<tr>
+<th>TCP CUBIC</th>
+<th>Window grows as a cubic function of time since the last loss; default in Linux and Windows; suits fast long-distance links</th>
+</tr>
+<tr>
+<th>TCP BBR (Google, 2016)</th>
+<th>Model-based: estimates bottleneck bandwidth and RTT, paces transmission; does not treat every loss as congestion</th>
+</tr>
+<tr>
+<th>ECN</th>
+<th>Routers mark packets instead of a drop; senders reduce the window</th>
+</tr>
+<tr>
+<th>Active queue management</th>
+<th>RED, CoDel drop or mark early to keep queues short (against bufferbloat)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>UDP under similar conditions.</strong> UDP has no congestion control, no flow control, no retransmission and no ordering: under congestion a UDP sender keeps on at its own rate, so its packets are dropped at full queues; it does not back off, so it can take an unfair share of bandwidth from TCP flows (which do back off) and, in the extreme, contribute to congestion collapse; applications must handle loss themselves (forward error correction, adaptive bit rate, application-level rate control, as in RTP with RTCP feedback, or QUIC, which adds TCP-like congestion control on top of UDP).</p><p><strong>Why transport-layer design affects network stability.</strong> The transport layer is where end hosts decide how fast to send; since routers in the Internet core keep little per-flow state, <strong>end-to-end congestion control</strong> in TCP is the main mechanism that keeps the network stable. AIMD makes flows converge to an efficient and fair operating point; without it, positive feedback (loss → retransmission → more load → more loss) causes collapse. Poorly designed or aggressive transports (unresponsive UDP floods, too many parallel TCP connections) harm other users; large buffers with loss-based control cause bufferbloat and high latency. Hence designs such as TCP-friendly rate control for multimedia, QUIC congestion control, ECN, and active queue management are essential to network stability.</p><h3>11. The Application Layer</h3><p><strong>DNS</strong> (Domain Name System) maps names to addresses through a distributed hierarchy: root servers, top-level domain servers (.com, .pk; PKNIC manages .pk), authoritative servers, and local resolvers that cache answers (with TTL); queries are recursive (client to resolver) and iterative (resolver to servers); usually over UDP port 53 (TCP for large responses and zone transfers).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>DNS Record</strong></th>
+<th><strong>Content</strong></th>
+</tr>
+<tr>
+<th>A and AAAA</th>
+<th>Name to IPv4 or IPv6 address</th>
+</tr>
+<tr>
+<th>CNAME</th>
+<th>Alias name to canonical name (www.example.pk to example.pk)</th>
+</tr>
+<tr>
+<th>MX</th>
+<th>Mail exchanger for a domain, with priority: where to deliver e-mail</th>
+</tr>
+<tr>
+<th>NS</th>
+<th>Authoritative name server for a zone</th>
+</tr>
+<tr>
+<th>PTR</th>
+<th>Reverse lookup: address to name</th>
+</tr>
+<tr>
+<th>TXT</th>
+<th>Text: SPF, DKIM and DMARC records for e-mail security, domain verification</th>
+</tr>
+<tr>
+<th>SOA</th>
+<th>Start of authority: zone parameters</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><em>Example (2025, Q.3(a)):</em> to send mail to user@nust.edu.pk, the mail server of the sender queries DNS for the MX record of nust.edu.pk, obtains the name of the mail server (for example mail.nust.edu.pk) and then its A record, and opens an SMTP connection to it on port 25.</p><p><strong>HTTP.</strong> A request-response protocol over TCP (port 80; HTTPS on 443 with TLS). Methods: GET, POST, PUT, DELETE, HEAD, PATCH, OPTIONS. Status codes: 1xx information, 2xx success (200 OK, 201 Created), 3xx redirection (301, 302, <strong>304 Not Modified</strong>), 4xx client error (400, 401, 403, 404), 5xx server error (500, 503). HTTP is <strong>stateless</strong>; cookies and sessions keep state. <strong>Non-persistent</strong> (HTTP/1.0: one object per connection, 2 RTT per object) and <strong>persistent</strong> connections (HTTP/1.1, with pipelining).</p><p><strong>Conditional GET and regular GET (2025, Q.3(b)).</strong> A <strong>regular GET</strong> asks the server for an object and always receives the full object (200 OK with the body). A <strong>conditional GET</strong> includes a header such as <strong>If-Modified-Since:</strong> (with the date of the cached copy) or <strong>If-None-Match:</strong> (with an ETag); the server returns <strong>304 Not Modified</strong> with no body if the object has not changed, or 200 OK with the new object if it has. Caches and browsers use it to validate stored copies: it saves bandwidth and server load and shortens response time, while it guarantees freshness.</p><p><strong>Web caching delay (2025, Q.3(b)).</strong> <em>Example (Kurose and Ross):</em> an institutional network connects to the Internet through an access link of R = 15 Mbps; objects average L = 850,000 bits; browsers request β = 16 objects per second; the Internet delay from the access router to origin servers and back is 3 s; the access-link delay is modelled as Δ ÷ (1 − βΔ), where Δ = L ÷ R.</p><p>Δ = 850,000 ÷ 15,000,000 = 0.0567 s; βΔ = 16 × 0.0567 = 0.907</p><p>Access delay = 0.0567 ÷ (1 − 0.907) ≈ 0.61 s; total response time ≈ 3 + 0.61 = 3.61 s</p><p>With a cache hit rate of 40 per cent: only 60 per cent of requests use the link, so βΔ = 9.6 × 0.0567 = 0.544; access delay = 0.0567 ÷ 0.456 ≈ 0.12 s</p><p>Average response time ≈ 0.6 × (3 + 0.12) + 0.4 × (about 0.01 s from the LAN cache) ≈ 1.88 s</p><p>The cache roughly halves the response time and the load on the access link, at far lower cost than a faster link.</p><p><strong>E-mail.</strong> <strong>SMTP</strong> (port 25; 587 for submission) pushes mail from client to server and between servers; <strong>POP3</strong> (port 110) downloads and usually deletes mail from the server; <strong>IMAP</strong> (port 143) keeps mail on the server with folders and synchronisation; webmail uses HTTP. <strong>MIME</strong> carries attachments and non-ASCII text.</p><p><strong>FTP</strong> uses two TCP connections (control on port 21, data on port 20 or a negotiated port); SFTP and FTPS add security.</p><p><strong>HTTP/2 and HTTP/3.</strong> <strong>HTTP/2</strong> (2015) adds binary framing, multiplexing of many streams over one TCP connection, header compression (HPACK) and server push; but one lost TCP segment stalls all streams (TCP head-of-line blocking). <strong>HTTP/3</strong> (2022) runs over <strong>QUIC</strong>, a transport built on UDP with integrated TLS 1.3: independent streams avoid head-of-line blocking, connection set-up takes 1 RTT (0 RTT on resumption), and connections survive changes of IP address (Wi-Fi to cellular) (MCQ of 2026, C).</p><h3>12. Network Security</h3><p><strong>Threats:</strong> eavesdropping, spoofing (IP, ARP, DNS), man-in-the-middle, <strong>denial of service</strong> (DoS) and distributed DoS (botnets), malware, phishing, session hijacking. <strong>Defences:</strong> <strong>firewalls</strong> (packet filters, stateful inspection, application gateways, next-generation firewalls); <strong>intrusion detection and prevention systems</strong> (signature and anomaly based); <strong>VPNs</strong> (IPsec, SSL VPN) for encrypted tunnels; <strong>TLS</strong> (certificates, public key infrastructure, the HTTPS padlock); <strong>WPA3</strong> for Wi-Fi; network segmentation and DMZs; strong authentication; zero-trust architecture; DNSSEC; monitoring and logs.</p><h3>13. Wireless and Mobile Networks</h3><p><strong>Wi-Fi</strong> (IEEE 802.11): 802.11n (Wi-Fi 4), ac (Wi-Fi 5), ax (Wi-Fi 6 and 6E), be (Wi-Fi 7); access points, SSIDs, CSMA/CA. <strong>Bluetooth</strong> (personal area), <strong>Zigbee</strong> and <strong>LoRaWAN</strong> (IoT). <strong>Cellular:</strong> 2G (GSM, digital voice and SMS), 3G (data), <strong>4G LTE</strong> (all-IP), <strong>5G</strong> (enhanced mobile broadband, ultra-reliable low-latency, massive machine-type communication; Pakistan auctioned 5G spectrum in 2025 and 2026 under PTA plans). <strong>Satellite</strong> internet (LEO constellations such as Starlink).</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Topologies; client-server and P2P, in which each computer can be client and server (MCQ of 2026).</p>
+<p>- OSI and TCP/IP; encapsulation; Internet edge, core, ISP tiers, IXPs (2025 Q.3(a)).</p>
+<p>- Delays; queuing delay example (2025 Q.3(a)); M/M/1 routers (2024 Q.3(a)).</p>
+<p>- Physical layer: media, Shannon; TDM for digital signals (MCQ of 2025).</p>
+<p>- Data link: CRC, CSMA/CD, CSMA/CA, Ethernet, switches.</p>
+<p>- IPv4 classes; class B with 20-bit network gives 262,144 networks (2024 Q.5(b)); CIDR; NAT; IPv6.</p>
+<p>- Fragmentation; strict source routing copied into every fragment (2024 Q.3(b)).</p>
+<p>- ICMP for errors and diagnostics (MCQ of 2025); DHCP gives an IP address (MCQ of 2025); ARP.</p>
+<p>- Routing: RIP, OSPF, BGP.</p>
+<p>- TCP and UDP; applications of each service (2024 Q.3(c)); why HTTP, FTP, SMTP, POP3 use TCP (2025 Q.3(a)).</p>
+<p>- TCP congestion control, UDP limits and stability (2026 Q.4).</p>
+<p>- DNS records (MX); conditional GET; web caching delay (2025 Q.3(b)); e-mail protocols; HTTP/3 over QUIC (MCQ of 2026).</p>
+<p>- Network security; wireless and cellular; traffic estimation is “None of these” (MCQ of 2024).</p>
+<p><strong>Remember:</strong> <em>for network numericals, convert all units (bits and bytes, ms and s, Mbps) before substitution.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>Router queues; strict source routing; connection-oriented and connectionless applications</strong> (2024 P-II, Q.3): parts 4, 7 and 9.</li>
+<li><strong>Class B networks with 20 bits</strong> (2024 P-II, Q.5(b)): part 7.</li>
+<li><strong>DNS and mail; Internet structure; queuing delay; TCP for HTTP and others; conditional GET; caching</strong> (2025 P-II, Q.3): parts 3, 4, 9 and 11.</li>
+<li><strong>TCP congestion control and UDP</strong> (2026 P-II, Q.4): part 10.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The original numbers of the 2024 router question were not available; the M/M/1 example uses representative values. The caching example follows the Kurose and Ross textbook problem from memory.</li>
+<li>The list of submarine cables and IXPs in Pakistan and the 5G auction dates.</li>
+<li>The dates of CIDR, HTTP/2, HTTP/3, BBR and the 1986 congestion collapse.</li>
+<li>The key of the MCQ on traffic estimation (2024), which is doubtful.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>J. F. Kurose and K. W. Ross, Computer Networking: A Top-Down Approach, 8th edition (Pearson, 2021); A. S. Tanenbaum, N. Feamster and D. Wetherall, Computer Networks, 6th edition (Pearson, 2021).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="computer-communications-and-networks-layers-physical-and.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="computer-organization-and-architecture-performance-notes.html">‹ Computer Organization and Architecture: …</a><a class="btn" href="operating-systems-processes-threads-scheduling-notes.html">Operating Systems: Processes, Threads, S… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fcomputer-communications-and-networks-layers-physical-and-notes.html&amp;t=Computer+Communications+and+Networks%3A+Layers%2C+Physical+and+Data+Link%2C+IP+and+Routing%2C+TCP+and+UDP%2C+Application+Protocols+and+Security%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

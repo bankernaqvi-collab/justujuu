@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software Engineering: Process Models, Agile, Requirements, Design and UML, Testing, Quality, Maintenance and Project Management: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Software Engineering: Process Models, Agile, Requirements, Design and UML, Testing, Quality, Maintenance and Project Management: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/software-engineering-process-models-agile-requirements-notes">
+<meta property="og:title" content="Software Engineering: Process Models, Agile, Requirements, Design and UML, Testing, Quality, Maintenance and Project Management: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Software Engineering: Process Models, Agile, Requirements, Design and UML, Testing, Quality, Maintenance and Project Management: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/software-engineering-process-models-agile-requirements-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Software Engineering: Process Models, Agile, Requirements, Design and UML, Testing, Quality, Maintenance and Project Management: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="software-engineering-process-models-agile-requirements.html#testmount">Test yourself</a><a class="btn ghost" href="software-engineering-process-models-agile-requirements.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="software-engineering-and-the-software-crisis-the-sdlc-proces">Software Engineering and the Software Crisis; the SDLC; Process Models (Waterfall, V-Model, Incremental, Prototyping, Spiral, RUP); Agile (Manifesto, Scrum, XP, Kanban) and DevOps; Project Management: Phases, Planning, Estimation (COCOMO, Function Points), Scheduling and Risk; Requirements Engineering; Requirements in Conflict; UML and Use Case Diagrams; Software Design: Modularity, Cohesion, Coupling, Architecture and Patterns; Testing: Levels, Types and Test Design Techniques; Verification and Validation; Quality Assurance, Quality Control and Testing; Maintenance and Refactoring; CMMI and Software Process Improvement; Configuration Management</h2><h3>Introduction</h3><p>Software engineering is set every year in Section B of Paper I: in 2024, the phases of project management, test design techniques, and the difference between quality assurance, quality control and testing; in 2025, the planning phases of software development, verification and validation, and the software process improvement framework; in 2026, why maintenance is the most expensive phase, the purpose of use case diagrams, why Agile needs frequent customer interaction, and how to resolve requirements in conflict. MCQs test Agile and Waterfall, CMMI, acceptance testing, refactoring and Agile responses to schedule slips. This section follows the standard texts (Sommerville, Pressman) with examples.</p><h3>Central Points</h3><ul>
+<li><strong>Software engineering</strong> is “the application of a systematic, disciplined, quantifiable approach to the development, operation and maintenance of software” (IEEE Std 610.12); the term was popularised at the NATO conferences of 1968 and 1969 on the “software crisis”.<sup><a href="#fn1" id="fr1">1</a></sup></li>
+<li><strong>SDLC:</strong> feasibility, requirements, design, implementation, testing, deployment, maintenance.</li>
+<li><strong>Models:</strong> <strong>Waterfall</strong> (sequential, not Agile, MCQ of 2024); V-model (test level for each phase); incremental; prototyping; <strong>Spiral</strong> (Boehm, 1986, risk-driven); RUP; <strong>Agile</strong> (iterative cycles and continuous development, MCQ of 2025); DevOps.</li>
+<li><strong>Agile Manifesto (2001):</strong> individuals and interactions, working software, customer collaboration, response to change; Scrum, XP, Kanban; the focus is <strong>iterative development with customer feedback</strong> (MCQ of 2026); a schedule slip is met by <strong>a review of scope and priorities with the team</strong> (MCQ of 2026), not by more people or overtime (the law of Brooks).</li>
+<li><strong>Project management phases:</strong> initiation, planning, execution, monitoring and control, closure.</li>
+<li><strong>Requirements:</strong> functional and non-functional; elicitation, analysis, specification (SRS), validation, management.</li>
+<li><strong>UML use case diagrams</strong> show actors and system functions from the user view.</li>
+<li><strong>Testing:</strong> unit, integration, system, <strong>acceptance</strong> (confirms customer requirements, MCQ of 2025); black-box (equivalence partitioning, boundary values, decision tables, state transitions) and white-box (statement, branch, path coverage).</li>
+<li><strong>Verification</strong> (“are we building the product right?”) and <strong>validation</strong> (“are we building the right product?”) (Boehm).</li>
+<li><strong>QA</strong> prevents defects through process; <strong>QC</strong> detects defects in products; <strong>testing</strong> is one QC activity.</li>
+<li><strong>Maintenance</strong> (corrective, adaptive, perfective, preventive) costs most over the life of software (often 60 to 80 per cent); <strong>refactoring</strong> improves internal code quality without change of behaviour (MCQ of 2025).</li>
+<li><strong>CMMI</strong> aims to improve the <strong>maturity of software processes</strong> (MCQ of 2025): levels Initial, Managed, Defined, Quantitatively Managed, Optimising.</li>
+</ul><h3>1. Software Engineering and the SDLC</h3><p><strong>Characteristics of software:</strong> intangible; developed, not manufactured; does not wear out but deteriorates with changes; complex; often custom-built. <strong>Software crisis</strong> (1960s and later): projects late, over budget, unreliable, hard to maintain (examples: OS/360; later the Therac-25 radiation overdoses of 1985 to 1987 and the Ariane 5 explosion of 1996, caused by a 64-bit to 16-bit conversion overflow). Fred Brooks, <em>The Mythical Man-Month</em> (1975), stated <strong>Brooks law</strong>:<sup><a href="#fn2" id="fr2">2</a></sup> “adding manpower to a late software project makes it later”.</p><p><strong>SDLC phases:</strong> (1) feasibility study (technical, economic, operational, legal, schedule); (2) requirements analysis; (3) design (architecture, detailed design, database, interface); (4) implementation (coding); (5) testing; (6) deployment; (7) maintenance.</p><h3>2. Process Models</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Model</strong></th>
+<th><strong>Description</strong></th>
+<th><strong>Strengths and Weaknesses</strong></th>
+</tr>
+<tr>
+<th>Waterfall (Royce, 1970)</th>
+<th>Phases in strict sequence; each ends with documents and sign-off</th>
+<th>Simple, good documentation, suits stable requirements; late feedback, costly change; not an Agile method (MCQ of 2024, B)</th>
+</tr>
+<tr>
+<th>V-model</th>
+<th>Waterfall with a test level paired with each development phase (requirements to acceptance test; design to integration test; module design to unit test)</th>
+<th>Early test planning; still rigid</th>
+</tr>
+<tr>
+<th>Incremental</th>
+<th>System built and delivered in increments, each adding function</th>
+<th>Early partial delivery, lower risk; needs good architecture</th>
+</tr>
+<tr>
+<th>Prototyping</th>
+<th>Quick model to clarify requirements (throwaway or evolutionary)</th>
+<th>Improves user involvement; risk that a poor-quality prototype turns into the product</th>
+</tr>
+<tr>
+<th>Spiral (Boehm, 1986)</th>
+<th>Iterative loops of planning, risk analysis, engineering and evaluation</th>
+<th>Risk-driven, suits large risky projects; complex, needs risk expertise</th>
+</tr>
+<tr>
+<th>RAD</th>
+<th>Rapid application development with tools and user workshops</th>
+<th>Fast; needs skilled teams and modular systems</th>
+</tr>
+<tr>
+<th>Rational Unified Process (RUP)</th>
+<th>Iterative, use-case-driven, phases of inception, elaboration, construction, transition</th>
+<th>Comprehensive; heavyweight</th>
+</tr>
+<tr>
+<th>Agile methods</th>
+<th>Short iterations that deliver working software with close customer collaboration</th>
+<th>Flexible, fast feedback; less documentation, needs committed customers (part 3)</th>
+</tr>
+<tr>
+<th>DevOps</th>
+<th>Development and operations merged; continuous integration, delivery and deployment; automation and monitoring</th>
+<th>Fast, reliable releases; cultural change required</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>The model based on <strong>iterative cycles and continuous development</strong> is <strong>Agile</strong> (MCQ of 2025, A); Spiral is iterative but risk-driven, and the V-model is sequential.</p><h3>3. Agile Development</h3><p><strong>The Agile Manifesto (2001)</strong> values<sup><a href="#fn3" id="fr3">3</a></sup> individuals and interactions over processes and tools; working software over comprehensive documentation; customer collaboration over contract negotiation; and response to change over adherence to a plan. Twelve principles include early and continuous delivery, welcome of new requirements, even late, frequent delivery (weeks), daily cooperation of business people and developers, face-to-face conversation, working software as the measure of progress, sustainable pace, technical excellence, simplicity, self-organised teams, and regular reflection.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Method</strong></th>
+<th><strong>Practices</strong></th>
+<th><strong>Roles and Artefacts</strong></th>
+</tr>
+<tr>
+<th>Scrum</th>
+<th>Sprints of 1 to 4 weeks; sprint planning, daily stand-up (15 minutes), sprint review, retrospective</th>
+<th>Product owner, Scrum master, developers; product backlog, sprint backlog, increment; burndown chart</th>
+</tr>
+<tr>
+<th>Extreme Programming (XP, Kent Beck)</th>
+<th>Pair programming, test-driven development, continuous integration, small releases, refactoring, collective ownership, on-site customer</th>
+<th>User stories; 40-hour week</th>
+</tr>
+<tr>
+<th>Kanban</th>
+<th>Visual board (To do, In progress, Done); limits on work in progress; continuous flow</th>
+<th>Lead time and cycle time metrics</th>
+</tr>
+<tr>
+<th>Lean</th>
+<th>Eliminate waste, deliver fast, defer decisions</th>
+<th>Value stream mapping</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Scrum, Kanban and XP are Agile; <strong>Waterfall</strong> is not (MCQ of 2024). The leader of an Agile team on a mobile app focuses on <strong>iterative development with customer feedback</strong> (MCQ of 2026, D), not detailed upfront planning or strict adherence to initial requirements. When an Agile project falls behind, the team <strong>reviews scope and priorities</strong> with the product owner and moves lower-priority items to later sprints (MCQ of 2026, D); more developers late in a project slow it (the law of Brooks), and longer hours break the Agile principle of a sustainable pace.</p><p><strong>Why Agile projects need frequent customer interaction (2026, Q.6(c)).</strong> (1) Requirements are expected to evolve; only the customer (product owner) can say which features matter most, so the backlog is reprioritised each sprint. (2) Short feedback loops: the customer sees working software at each sprint review and corrects misunderstandings early, when changes are cheap, instead of at final acceptance. (3) Minimal documentation: conversation replaces long specifications, so the customer must be available to clarify user stories and acceptance criteria. (4) Value delivery: frequent releases let the customer use and evaluate features and decide on the next ones. (5) Shared ownership and trust reduce the risk of building the wrong product (validation). (6) Risks surface early (market shifts, regulatory changes). Without customer involvement, Agile loses its main advantage and may deliver software that is fast but wrong. Mechanisms: product owner role, sprint reviews, demos, user acceptance tests, on-site customer (XP).</p><h3>4. Project Management</h3><p><strong>Phases of project management (2024, Q.7(a)).</strong> In the PMBOK Guide of the Project Management Institute:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Phase</strong></th>
+<th><strong>Activities</strong></th>
+<th><strong>Outputs</strong></th>
+</tr>
+<tr>
+<th>Initiation</th>
+<th>Define the business case, objectives and feasibility; identify stakeholders; appoint the project manager</th>
+<th>Project charter; stakeholder register</th>
+</tr>
+<tr>
+<th>Planning</th>
+<th>Define scope and work breakdown structure (WBS); estimate effort and cost; schedule; plan quality, risk, communication, procurement and resources</th>
+<th>Project management plan; schedule (Gantt chart); budget; risk register</th>
+</tr>
+<tr>
+<th>Execution</th>
+<th>Build the product; manage the team; communicate; carry out quality assurance; procure resources</th>
+<th>Deliverables; status reports</th>
+</tr>
+<tr>
+<th>Monitoring and control</th>
+<th>Track progress against baselines (earned value), control changes, manage risks and quality, report</th>
+<th>Change requests; performance reports; updated plans</th>
+</tr>
+<tr>
+<th>Closure</th>
+<th>Hand over deliverables; obtain acceptance; release resources; record lessons learned; archive documents</th>
+<th>Final report; lessons learned; closed contracts</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Planning phases of software development (2025, Q.7(a)).</strong> (1) <strong>Define objectives and scope</strong> (problem statement, goals, boundaries; deliverables). (2) <strong>Feasibility analysis</strong> (technical, economic with cost-benefit, operational, schedule, legal). (3) <strong>Requirements planning</strong> (stakeholders, elicitation methods, prioritisation). (4) <strong>Estimation</strong> (size by LOC or function points, effort and cost by COCOMO or expert judgement, team size). (5) <strong>Scheduling</strong> (WBS, task dependencies, Gantt chart, critical path, milestones, sprint or release plan in Agile). (6) <strong>Resource planning</strong> (people, skills, hardware, tools, budget). (7) <strong>Risk planning</strong> (identify, analyse, plan responses, monitor). (8) <strong>Quality planning</strong> (standards, reviews, test strategy, metrics). (9) <strong>Communication and configuration plans</strong> (reports, meetings, version control, change control). The output is a software project plan baselined for control.</p><p><strong>Estimation.</strong></p><ul>
+<li><strong>Lines of code (LOC):</strong> simple but language-dependent and available only late.</li>
+<li><strong>Function points (Albrecht, 1979):</strong> count external inputs, outputs, inquiries, internal logical files and external interface files, weight them by complexity, and adjust by 14 general system characteristics: FP = UFP × (0.65 + 0.01 × ΣF).</li>
+<li><strong>COCOMO (Boehm, 1981):</strong> basic effort E = a × (KLOC)<sup>b</sup> person-months and duration D = c × E<sup>d</sup>; for an organic project a = 2.4, b = 1.05, c = 2.5, d = 0.38. Example: 32 KLOC gives E = 2.4 × 32<sup>1.05</sup> ≈ 91 person-months and D = 2.5 × 91<sup>0.38</sup> ≈ 13.9 months, about 6.5 people. COCOMO II (2000) adds scale factors and cost drivers.</li>
+<li><strong>Agile:</strong> story points, planning poker, velocity.</li>
+</ul><p><strong>Scheduling:</strong> Gantt charts; network diagrams; <strong>critical path method (CPM)</strong> (the longest path determines the shortest project duration; activities on it have zero slack); <strong>PERT</strong> with three time estimates: expected time = (optimistic + 4 × most likely + pessimistic) ÷ 6.</p><p><strong>Risk management:</strong> identify (technical, schedule, cost, people, external), analyse (probability and impact), plan responses (avoid, transfer, mitigate, accept), monitor. <strong>Earned value:</strong> planned value (PV), earned value (EV), actual cost (AC); schedule variance SV = EV − PV; cost variance CV = EV − AC; SPI = EV ÷ PV; CPI = EV ÷ AC.</p><h3>5. Requirements Engineering</h3><p><strong>Types.</strong> <strong>Functional requirements</strong> state what the system must do (the system shall let a customer reset a password by e-mail). <strong>Non-functional requirements</strong> state qualities and constraints: performance (response within 2 seconds for 95 per cent of requests), security, usability, reliability (availability 99.9 per cent), scalability, portability, maintainability, legal compliance. <strong>Domain requirements</strong> come from the application area.</p><p><strong>Process.</strong> (1) <strong>Elicitation:</strong> interviews, questionnaires, workshops (JAD), observation (ethnography), document analysis, prototypes, user stories. (2) <strong>Analysis and negotiation:</strong> classify, prioritise (MoSCoW: must, should, could, will not have this time), resolve conflicts, model (use cases, data flow diagrams, ER diagrams). (3) <strong>Specification:</strong> the Software Requirements Specification (SRS, IEEE 830 and ISO/IEC/IEEE 29148): complete, consistent, unambiguous, verifiable, traceable, modifiable. (4) <strong>Validation:</strong> reviews, prototypes, test case generation, checklists. (5) <strong>Management:</strong> change control, traceability matrix, versioning.</p><p><strong>Resolution of requirements in conflict (2026, Q.8(b)).</strong> The client wants “very strong security” and also “fast login without multiple checks”.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Step</strong></th>
+<th><strong>Technique and Application</strong></th>
+</tr>
+<tr>
+<th>Clarify and quantify</th>
+<th>Turn vague words into measurable requirements: "login within 2 seconds"; "resist credential stuffing; meet OWASP ASVS level 2"; identify the assets and threats</th>
+</tr>
+<tr>
+<th>Identify stakeholders and priorities</th>
+<th>Business owner, security officer, users, regulators (for a bank, State Bank rules on authentication); MoSCoW prioritisation</th>
+</tr>
+<tr>
+<th>Negotiate trade-offs</th>
+<th>Joint workshop; present options with costs and risks; a decision matrix or the analytic hierarchy process</th>
+</tr>
+<tr>
+<th>Design solutions that satisfy both</th>
+<th>Risk-based (adaptive) authentication: one quick step for low-risk logins (known device, usual location) and a second factor only for risky ones; passwordless login with passkeys (FIDO2) or biometrics, which is both fast and strong; remember-device tokens; single sign-on; rate limits and anomaly detection in the background, invisible to users</th>
+</tr>
+<tr>
+<th>Prototype and test</th>
+<th>Build a prototype of the login flow; measure time; run usability tests and a security review</th>
+</tr>
+<tr>
+<th>Document and agree</th>
+<th>Record the agreed requirement, rationale and acceptance criteria in the SRS; obtain sign-off; trace to tests</th>
+</tr>
+<tr>
+<th>Manage change</th>
+<th>Use change control if either side later revises its needs</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Impact on the SDLC if requirements are mishandled:</strong> wrong or vague requirements are the largest single cause of project failure; errors found late cost many times more to fix (a defect fixed in maintenance may cost 100 times as much as one fixed in requirements, by the estimate of Boehm); rework and schedule slips; scope creep; security breaches if security is traded away; poor usability and user rejection; disputes with the client; higher maintenance costs.</p><h3>6. UML and Use Case Diagrams</h3><p>The <strong>Unified Modeling Language</strong> (UML 2.5, Object Management Group; from Booch, Rumbaugh and Jacobson) has <strong>structural diagrams</strong> (class, object, component, deployment, package) and <strong>behavioural diagrams</strong> (use case, activity, state machine, sequence, communication, timing).</p><p><strong>Purpose of use case diagrams (2026, Q.6(b)).</strong> A use case diagram shows the <strong>functional requirements</strong> of a system from the point of view of its users: <strong>actors</strong> (stick figures: people or external systems such as a payment gateway), <strong>use cases</strong> (ovals: goals such as “Place order”, “Pay bill”), the <strong>system boundary</strong> (a box), and relations: association (actor to use case), <strong>include</strong> (a use case always uses another: “Checkout” includes “Make payment”), <strong>extend</strong> (optional behaviour: “Apply coupon” extends “Checkout”) and generalisation. <strong>Purposes:</strong> capture and communicate requirements with non-technical stakeholders; define scope (what is inside and outside the system); identify actors and their goals; serve as the basis for use case descriptions (preconditions, main flow, alternatives, postconditions), for test cases (acceptance tests), for estimation (use case points), and for design (sequence diagrams per use case). Example: an ATM system with actors Customer and Bank Server and use cases Withdraw cash, Check balance, Transfer funds (each with an include link to Authenticate) and Print receipt (an extension of Withdraw cash).</p><h3>7. Software Design</h3><p><strong>Principles:</strong> <strong>abstraction</strong>; <strong>modularity</strong>; <strong>information hiding</strong> (Parnas, 1972); <strong>high cohesion</strong> (each module does one well-defined job; functional cohesion is best, coincidental worst); <strong>low coupling</strong> (minimal dependencies; data coupling is best, content coupling worst); separation of concerns; design for change.</p><p><strong>Architectural styles:</strong> layered (presentation, business, data); client-server; three-tier (Section XIII); model-view-controller (MVC); microservices; event-driven; pipe and filter; repository; service-oriented architecture.</p><p><strong>Design patterns</strong> (Gamma, Helm, Johnson and Vlissides, 1994): creational (Singleton, Factory Method, Abstract Factory, Builder, Prototype); structural (Adapter, Decorator, Facade, Composite, Proxy); behavioural (Observer, Strategy, Command, Iterator, Template Method, State).</p><h3>8. Testing</h3><p><strong>Testing</strong> executes a program to find defects; it can show the presence of bugs, never their absence (Dijkstra).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Level</strong></th>
+<th><strong>Focus</strong></th>
+<th><strong>Performed By</strong></th>
+</tr>
+<tr>
+<th>Unit testing</th>
+<th>Individual functions and classes</th>
+<th>Developers (with frameworks: JUnit, Google Test, pytest)</th>
+</tr>
+<tr>
+<th>Integration testing</th>
+<th>Interfaces among units (top-down with stubs, bottom-up with drivers, big bang)</th>
+<th>Developers or testers</th>
+</tr>
+<tr>
+<th>System testing</th>
+<th>Whole system against the SRS: functional and non-functional (performance, load, stress, security, usability, recovery, compatibility)</th>
+<th>Independent test team</th>
+</tr>
+<tr>
+<th>Acceptance testing</th>
+<th>Confirms the software meets customer requirements and is ready for use (MCQ of 2025, B): alpha (at the developer site), beta (at user sites), user acceptance testing (UAT)</th>
+<th>Customers and users</th>
+</tr>
+<tr>
+<th>Regression testing</th>
+<th>Re-run of tests after changes to ensure nothing broke</th>
+<th>Automated suites</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Test design techniques and when to use them (2024, Q.7(b)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Technique</strong></th>
+<th><strong>How</strong></th>
+<th><strong>When to Use</strong></th>
+</tr>
+<tr>
+<th>Equivalence partitioning (black-box)</th>
+<th>Divide inputs into classes that the program should treat alike; test one value from each (valid and invalid)</th>
+<th>Large input ranges; for an age field 18 to 60: test 10, 35, 70</th>
+</tr>
+<tr>
+<th>Boundary value analysis (black-box)</th>
+<th>Test at and just beyond the edges of partitions</th>
+<th>Wherever ranges exist (most defects occur at boundaries): 17, 18, 19, 59, 60, 61</th>
+</tr>
+<tr>
+<th>Decision table testing (black-box)</th>
+<th>Tabulate combinations of conditions and the expected actions</th>
+<th>Business rules with several conditions (loan approval by income, credit score and age)</th>
+</tr>
+<tr>
+<th>State transition testing (black-box)</th>
+<th>Test events that move the system between states</th>
+<th>Systems with modes: ATM, login lockout after three failures, order status</th>
+</tr>
+<tr>
+<th>Use case and scenario testing</th>
+<th>Derive tests from use case flows</th>
+<th>Acceptance and system testing</th>
+</tr>
+<tr>
+<th>Statement and branch coverage (white-box)</th>
+<th>Ensure each statement and each branch outcome runs at least once</th>
+<th>Unit testing of critical code</th>
+</tr>
+<tr>
+<th>Basis path testing (white-box)</th>
+<th>Test independent paths; number = cyclomatic complexity V(G) = E − N + 2 (or decisions + 1)</th>
+<th>Complex control flow</th>
+</tr>
+<tr>
+<th>Condition and MC/DC coverage (white-box)</th>
+<th>Each condition independently affects the outcome</th>
+<th>Safety-critical software (avionics DO-178C)</th>
+</tr>
+<tr>
+<th>Error guessing and exploratory testing (experience-based)</th>
+<th>Testers use experience and intuition to find defects</th>
+<th>Time pressure; new features; complement to formal methods</th>
+</tr>
+<tr>
+<th>Pairwise (combinatorial) testing</th>
+<th>Cover all pairs of parameter values with few tests</th>
+<th>Many configuration options</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Example of cyclomatic complexity.</strong> A function with two if statements and one while loop has V(G) = 3 + 1 = 4 independent paths, so at least four test cases are needed for basis path coverage.</p><h3>9. Verification and Validation (2025, Q.7(b))</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>Verification</strong></th>
+<th><strong>Validation</strong></th>
+</tr>
+<tr>
+<th>Question (Boehm)</th>
+<th>Are we building the product right?</th>
+<th>Are we building the right product?</th>
+</tr>
+<tr>
+<th>Checks</th>
+<th>Conformance to specifications and standards at each phase</th>
+<th>Fitness for the user needs in the real environment</th>
+</tr>
+<tr>
+<th>Timing</th>
+<th>Throughout development (each phase output)</th>
+<th>Usually at the end of iterations and before release</th>
+</tr>
+<tr>
+<th>Methods</th>
+<th>Static: reviews, walkthroughs, inspections (Fagan), static analysis, model checkers, desk checks</th>
+<th>Dynamic: testing of the running system, especially system and acceptance testing, beta tests, user trials, prototypes</th>
+</tr>
+<tr>
+<th>Involves</th>
+<th>Developers, QA, peers</th>
+<th>Customers, users, testers</th>
+</tr>
+<tr>
+<th>Example</th>
+<th>Inspection finds that the design document omits the password-reset requirement in the SRS</th>
+<th>Users reject a correct system because the workflow does not fit how a branch office works</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>When to use:</strong> verification at every phase boundary (requirement reviews, design reviews, code inspections, unit tests) to catch defects early and cheaply; validation with users at sprint reviews, prototypes and acceptance tests to confirm value. Both are needed: a verified system can still be the wrong system, and a valid concept can be built badly.</p><h3>10. Quality Assurance, Quality Control and Testing (2024, Q.7(c))</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>Quality Assurance (QA)</strong></th>
+<th><strong>Quality Control (QC)</strong></th>
+<th><strong>Testing</strong></th>
+</tr>
+<tr>
+<th>Focus</th>
+<th>Process: prevent defects</th>
+<th>Product: identify defects</th>
+<th>Execution of software to find defects</th>
+</tr>
+<tr>
+<th>Nature</th>
+<th>Proactive, organisation-wide</th>
+<th>Reactive, product-specific</th>
+<th>A subset of QC</th>
+</tr>
+<tr>
+<th>Activities</th>
+<th>Standards, process definition, audits, training, reviews of process, metrics, CMMI and ISO 9001</th>
+<th>Inspections, reviews of work products, testing, defect tracking</th>
+<th>Unit, integration, system, acceptance tests</th>
+</tr>
+<tr>
+<th>Responsibility</th>
+<th>Whole team, QA group</th>
+<th>QC or testing team</th>
+<th>Testers and developers</th>
+</tr>
+<tr>
+<th>Example (online banking app)</th>
+<th>Define a coding standard and require code review for every change</th>
+<th>Inspect the funds transfer module against its specification</th>
+<th>Run test cases for transfers above the daily limit</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Software quality models:</strong> McCall (1977); ISO/IEC 9126 replaced by <strong>ISO/IEC 25010</strong> (2011): functional suitability, performance efficiency, compatibility, usability, reliability, security, maintainability, portability.</p><h3>11. Maintenance and Refactoring</h3><p><strong>Types of maintenance (Lientz and Swanson):</strong> <strong>corrective</strong> (fix defects, about 20 per cent), <strong>adaptive</strong> (adjust to new environments: OS, hardware, laws, about 25 per cent), <strong>perfective</strong> (new features and better performance, about 50 per cent), <strong>preventive</strong> (restructure to ease future maintenance).</p><p><strong>Why maintenance is the most expensive phase (2026, Q.6(a)).</strong> Maintenance typically consumes <strong>60 to 80 per cent</strong> of lifetime software cost because: (1) software lives for years or decades, while development lasts months; (2) requirements keep moving with business, laws (tax rules), technology and user expectations, so most “maintenance” is enhancement; (3) understanding old code takes time, especially when documentation is poor and original developers have left; (4) changes cause side effects (ripple effects), so each change needs analysis and regression testing; (5) code quality decays with patches (“software entropy”; the Lehman laws on continual change and on complexity that grows with each change); (6) legacy technologies and dependencies need adaptation (security patches, library upgrades); (7) a defect found after release costs much more to fix than one found early. <strong>Reduction:</strong> good design (modularity, low coupling), documentation, automated tests, coding standards, refactoring, continuous integration, and early defect removal.</p><p><strong>Refactoring</strong> means the change of the internal structure of a program to improve readability, simplicity and maintainability <strong>without</strong> change of its external behaviour (Martin Fowler, 1999); it improves code quality (MCQ of 2025, B) and is not a change of functionality or a search for bugs. Examples: extract method, rename variable, remove duplication, replace conditional with polymorphism. <strong>Reengineering</strong> and <strong>reverse engineering</strong> apply to legacy systems.</p><h3>12. CMMI and Software Process Improvement</h3><p><strong>CMMI</strong> (Capability Maturity Model Integration, Software Engineering Institute, Carnegie Mellon University; from the CMM of 1991) aims to improve the <strong>maturity of software processes</strong> (MCQ of 2025, A), on the premise that the quality of a product depends on the quality of the process that makes it.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Maturity Level</strong></th>
+<th><strong>Characteristics</strong></th>
+</tr>
+<tr>
+<th>1 Initial</th>
+<th>Processes unpredictable, ad hoc; success depends on heroes</th>
+</tr>
+<tr>
+<th>2 Managed</th>
+<th>Project management basics: requirements management, planning, monitoring, configuration management, measurement</th>
+</tr>
+<tr>
+<th>3 Defined</th>
+<th>Organisation-wide standard processes, tailored per project; training; verification and validation</th>
+</tr>
+<tr>
+<th>4 Quantitatively Managed</th>
+<th>Processes measured and controlled statistically</th>
+</tr>
+<tr>
+<th>5 Optimising</th>
+<th>Continuous improvement through innovation and causal analysis</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>The software process improvement (SPI) framework (2025, Q.7(c)).</strong> SPI is a systematic effort to assess and improve the processes an organisation uses to develop software, in order to raise quality, cut cost and time, and increase predictability.</p><ul>
+<li><strong>Key elements:</strong> a process model as reference (CMMI, ISO/IEC 33001 SPICE, ISO 9001); assessment methods (SCAMPI appraisals); measurement (defect density, productivity, schedule variance); improvement planning; change management and training; management commitment; feedback.</li>
+<li><strong>Steps (the IDEAL model of the SEI):</strong> <strong>Initiating</strong> (set the context, sponsorship and infrastructure); <strong>Diagnosing</strong> (assess the current state against the model; identify gaps); <strong>Establishing</strong> (set priorities, develop an action plan); <strong>Acting</strong> (pilot and deploy new processes, train); <strong>Learning</strong> (analyse results, record lessons, propose further action). The cycle repeats; <strong>PDCA</strong> (plan, do, check, act; Deming) and the <strong>DMAIC</strong> cycle of Six Sigma are similar.</li>
+<li><strong>Models:</strong> CMMI (staged or continuous representation); ISO/IEC 15504 and 33001 (SPICE); ISO 9001 with ISO/IEC 90003 for software; TickIT; Six Sigma; Lean; for small firms, the Personal and Team Software Process (PSP, TSP) and Agile retrospectives.</li>
+<li><strong>When to apply:</strong> when projects are repeatedly late or defective; before bids for contracts that require a maturity level; after mergers or growth; for regulatory compliance; when moving to new methods (Agile adoption); as continuous improvement in mature firms.</li>
+</ul><h3>13. Configuration Management</h3><p><strong>Software configuration management</strong> (SCM) identifies configuration items (code, documents, tests), controls changes (change requests, change control board), records status, and audits. Tools: <strong>version control</strong> systems (Git, distributed, Linus Torvalds 2005; Subversion, centralised), branches and merges, pull requests and code review; build automation (Make, Maven, Gradle); continuous integration (Jenkins, GitHub Actions); semantic versioning (major.minor.patch).</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Definition (IEEE); software crisis; the law of Brooks; SDLC phases.</p>
+<p>- Models table; Waterfall is not Agile (MCQ of 2024); Agile is iterative and continuous (MCQ of 2025).</p>
+<p>- Agile Manifesto; Scrum, XP, Kanban; iterative development with feedback (MCQ of 2026); review scope when late (MCQ of 2026); customer interaction (2026 Q.6(c)).</p>
+<p>- Project management phases (2024 Q.7(a)); planning phases (2025 Q.7(a)); COCOMO, function points, CPM, PERT, earned value, risk.</p>
+<p>- Requirements: types, process, SRS; requirements in conflict and SDLC impact (2026 Q.8(b)).</p>
+<p>- UML; use case diagrams (2026 Q.6(b)).</p>
+<p>- Design: cohesion, coupling, architecture, patterns.</p>
+<p>- Testing levels; acceptance testing (MCQ of 2025); test design techniques (2024 Q.7(b)); cyclomatic complexity.</p>
+<p>- Verification and validation (2025 Q.7(b)); QA, QC and testing (2024 Q.7(c)); ISO 25010.</p>
+<p>- Maintenance types and cost (2026 Q.6(a)); refactoring (MCQ of 2025).</p>
+<p>- CMMI (MCQ of 2025); SPI framework and IDEAL (2025 Q.7(c)); SCM and Git.</p>
+<p><strong>Remember:</strong> <em>software engineering answers score well with tables of comparison and a short worked example from a real system.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>Project management phases; test design techniques; QA, QC and testing</strong> (2024 P-I, Q.7): parts 4, 8 and 10.</li>
+<li><strong>Planning phases; verification and validation; SPI framework</strong> (2025 P-I, Q.7): parts 4, 9 and 12.</li>
+<li><strong>Maintenance cost; use case diagrams; Agile customer interaction</strong> (2026 P-I, Q.6): parts 11, 6 and 3.</li>
+<li><strong>Requirements in conflict</strong> (2026 P-I, Q.8(b)): part 5.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The maintenance cost shares and the Lientz and Swanson percentages, which vary by study.</li>
+<li>The COCOMO constants and the worked figures, the function point formula, and the cost-of-defect ratio of Boehm.</li>
+<li>The dates of Royce, Boehm, the Agile Manifesto, CMM and CMMI, the Gang of Four book and Fowler's Refactoring.</li>
+<li>The IEEE definition is quoted from memory in the standard form of words and should be checked.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>Ian Sommerville, Software Engineering, 10th edition (Pearson, 2016); R. S. Pressman and B. R. Maxim, Software Engineering: A Practitioner's Approach, 9th edition (McGraw-Hill, 2020).</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>F. P. Brooks, The Mythical Man-Month: Essays on Software Engineering (Addison-Wesley, 1975; anniversary edition 1995).</em> <a href="#fr2" aria-label="Back">↩</a></li><li id="fn3"><em>Manifesto for Agile Software Development, agilemanifesto.org (2001), paraphrased.</em> <a href="#fr3" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="software-engineering-process-models-agile-requirements.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="data-structures-arrays-stacks-queues-linked-lists-trees-notes.html">‹ Data Structures: Arrays, Stacks, Queues,…</a><a class="btn" href="compiler-construction-lexical-analysis-parsing-semantic-notes.html">Compiler Construction: Lexical Analysis,… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fsoftware-engineering-process-models-agile-requirements-notes.html&amp;t=Software+Engineering%3A+Process+Models%2C+Agile%2C+Requirements%2C+Design+and+UML%2C+Testing%2C+Quality%2C+Maintenance+and+Project+Management%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

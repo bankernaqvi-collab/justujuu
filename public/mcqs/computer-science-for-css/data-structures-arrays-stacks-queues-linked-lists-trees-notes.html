@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Structures: Arrays, Stacks, Queues, Linked Lists, Trees, Heaps, Hash Tables and Graphs: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Data Structures: Arrays, Stacks, Queues, Linked Lists, Trees, Heaps, Hash Tables and Graphs: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/data-structures-arrays-stacks-queues-linked-lists-trees-notes">
+<meta property="og:title" content="Data Structures: Arrays, Stacks, Queues, Linked Lists, Trees, Heaps, Hash Tables and Graphs: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Data Structures: Arrays, Stacks, Queues, Linked Lists, Trees, Heaps, Hash Tables and Graphs: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/data-structures-arrays-stacks-queues-linked-lists-trees-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Data Structures: Arrays, Stacks, Queues, Linked Lists, Trees, Heaps, Hash Tables and Graphs: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="data-structures-arrays-stacks-queues-linked-lists-trees.html#testmount">Test yourself</a><a class="btn ghost" href="data-structures-arrays-stacks-queues-linked-lists-trees.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="abstract-data-types-arrays-and-contiguous-storage-stacks-ope">Abstract Data Types; Arrays and Contiguous Storage; Stacks: Operations, Overflow and Underflow, Applications; Infix, Prefix and Postfix; Postfix Evaluation; Queues, Circular Queues, Deques and Priority Queues; Linked Lists: Singly, Doubly and Circular; Deletion in Doubly Linked Lists; Trees: Terms, Binary Trees, Full and Complete Trees, Traversals; Binary Search Trees; Self-Balancing Trees (AVL, Red-Black); B-Trees; Heaps; Hash Tables and Collision Resolution; Graph Representations; Choice of Data Structure</h2><h3>Introduction</h3><p>Data structures appear in every Paper I: in 2024, deletion of a cell from a doubly linked list; in 2025, self-balancing binary search trees; in 2026, evaluation of a postfix expression with a stack and the choice of a data structure for millions of product IDs. MCQs test stack overflow and underflow, linked lists and their insertion time, binary tree facts, the degree of a leaf, deletion of the head of a doubly circular list, hash collision methods and the effect of contiguous storage. This section covers each structure with operations, costs and code.</p><h3>Central Points</h3><ul>
+<li>An <strong>abstract data type</strong> (ADT) defines operations and behaviour; a <strong>data structure</strong> implements it.</li>
+<li><strong>Arrays:</strong> contiguous, O(1) index access; contiguous storage means <strong>less computation when searching</strong> (direct address arithmetic, binary search, cache locality; MCQ of 2024).</li>
+<li><strong>Stack (LIFO):</strong> push, pop, peek in O(1); a push onto a full stack is <strong>overflow</strong> (MCQ of 2024: an 11th element in a stack of 10); a pop from an empty stack is <strong>underflow</strong> (MCQ of 2025).</li>
+<li><strong>Postfix evaluation</strong> with a stack: push operands; on an operator, pop two, apply, push the result.</li>
+<li><strong>Queue (FIFO):</strong> enqueue at rear, dequeue at front; circular queues reuse space; deques allow both ends; <strong>priority queues</strong> (heaps) serve the highest priority first.</li>
+<li><strong>Linked list:</strong> a linear collection of nodes linked by pointers (MCQ of 2024); insertion at the head is <strong>O(1)</strong> (MCQ of 2024); search O(n).</li>
+<li><strong>Trees:</strong> root, parent, child, leaf (degree <strong>0</strong>, MCQ of 2025), height, depth; binary tree with at most two children; every <strong>full</strong> binary tree is not necessarily complete and every complete tree is not necessarily full (“None of these”, MCQ of 2024).</li>
+<li><strong>Traversals:</strong> preorder (root, left, right), inorder (left, root, right: sorted order in a BST), postorder (left, right, root), level order (BFS).</li>
+<li><strong>BST:</strong> O(log n) average search, insert and delete, O(n) worst when skewed; <strong>AVL</strong> and <strong>red-black</strong> trees keep O(log n) guaranteed.</li>
+<li><strong>Hash tables:</strong> O(1) average; collisions resolved by <strong>chaining</strong> (MCQ of 2026) or open addressing (linear and quadratic probing, double hashing).</li>
+<li><strong>Graphs:</strong> adjacency matrix (O(V²) space) or adjacency list (O(V + E)).</li>
+</ul><h3>1. Abstract Data Types and Costs</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Structure</strong></th>
+<th><strong>Access by Position</strong></th>
+<th><strong>Search</strong></th>
+<th><strong>Insert</strong></th>
+<th><strong>Delete</strong></th>
+</tr>
+<tr>
+<th>Array (unsorted)</th>
+<th>O(1)</th>
+<th>O(n)</th>
+<th>O(1) at end; O(n) in middle</th>
+<th>O(n)</th>
+</tr>
+<tr>
+<th>Sorted array</th>
+<th>O(1)</th>
+<th>O(log n)</th>
+<th>O(n)</th>
+<th>O(n)</th>
+</tr>
+<tr>
+<th>Singly linked list</th>
+<th>O(n)</th>
+<th>O(n)</th>
+<th>O(1) at head (or after a known node)</th>
+<th>O(1) at head; O(n) to find</th>
+</tr>
+<tr>
+<th>Doubly linked list</th>
+<th>O(n)</th>
+<th>O(n)</th>
+<th>O(1) given the node</th>
+<th>O(1) given the node</th>
+</tr>
+<tr>
+<th>Stack and queue</th>
+<th>top or front only</th>
+<th>O(n)</th>
+<th>O(1)</th>
+<th>O(1)</th>
+</tr>
+<tr>
+<th>Binary search tree</th>
+<th>not applicable</th>
+<th>O(log n) average, O(n) worst</th>
+<th>same</th>
+<th>same</th>
+</tr>
+<tr>
+<th>AVL or red-black tree</th>
+<th>not applicable</th>
+<th>O(log n)</th>
+<th>O(log n)</th>
+<th>O(log n)</th>
+</tr>
+<tr>
+<th>Binary heap</th>
+<th>top only</th>
+<th>O(n)</th>
+<th>O(log n)</th>
+<th>O(log n) for the top</th>
+</tr>
+<tr>
+<th>Hash table</th>
+<th>not applicable</th>
+<th>O(1) average, O(n) worst</th>
+<th>O(1) average</th>
+<th>O(1) average</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>2. Stacks</h3><p class="inl">A <strong>stack</strong> is a last-in, first-out (LIFO) list: push adds to the top, pop removes from the top, peek reads the top. It can be built on an array (with a top index) or a linked list.</p><div class="sumbox"><p>const int MAX = 10;</p>
+<p>int stackArr[MAX], top = -1;</p>
+<p>bool push(int x) {</p>
+<p>if (top == MAX - 1) { cout &lt;&lt; "Stack overflow\n"; return false; } // full</p>
+<p>stackArr[++top] = x; return true;</p>
+<p>}</p>
+<p>bool pop(int &amp;x) {</p>
+<p>if (top == -1) { cout &lt;&lt; "Stack underflow\n"; return false; } // empty</p>
+<p>x = stackArr[top--]; return true;</p>
+<p>}</p></div><p>An attempt to push an eleventh element onto a stack of size 10 is <strong>overflow</strong> (MCQ of 2024, C); an attempt to delete from an empty stack is <strong>underflow</strong> (MCQ of 2025, C). <strong>Applications:</strong> function calls and recursion (the call stack); expression evaluation and conversion; balanced parentheses; undo in editors; back button in browsers; DFS; backtracking; syntax parsing in compilers.</p><h3>3. Infix, Prefix and Postfix</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Notation</strong></th>
+<th><strong>Operator Position</strong></th>
+<th><strong>Example for (A + B) × C</strong></th>
+</tr>
+<tr>
+<th>Infix</th>
+<th>Between operands; needs precedence and parentheses</th>
+<th>(A + B) × C</th>
+</tr>
+<tr>
+<th>Prefix (Polish, Łukasiewicz 1924)</th>
+<th>Before operands</th>
+<th>× + A B C</th>
+</tr>
+<tr>
+<th>Postfix (reverse Polish)</th>
+<th>After operands; no parentheses needed</th>
+<th>A B + C ×</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Infix to postfix (shunting-yard, Dijkstra).</strong> Scan left to right: output operands; push “(”; on “)”, pop to output until “(”; on an operator, pop operators of higher or equal precedence (for left-associative operators) to output, then push it; at the end pop all. Example: A + B × C − D ÷ E gives A B C × + D E ÷ −.</p><p><strong>Evaluation of a postfix expression with a stack (2026, Q.5(c)).</strong></p><div class="sumbox"><p>ALGORITHM EvaluatePostfix(expression)</p>
+<p>create an empty stack S</p>
+<p>FOR each token t in expression (left to right) DO</p>
+<p>IF t is an operand THEN</p>
+<p>push t onto S</p>
+<p>ELSE // t is an operator</p>
+<p>IF S has fewer than 2 items THEN report error</p>
+<p>b &lt;- pop S // right operand (popped first)</p>
+<p>a &lt;- pop S // left operand</p>
+<p>push (a t b) onto S // apply operator</p>
+<p>END IF</p>
+<p>END FOR</p>
+<p>IF S has exactly one item THEN RETURN pop S</p>
+<p>ELSE report error (malformed expression)</p>
+<p>END ALGORITHM</p></div><p><strong>Example:</strong> the postfix form 6 2 3 + − 3 8 2 / + × 2 ^ 3 + of the infix expression ((6 − (2 + 3)) × (3 + 8 ÷ 2))<sup>2</sup> + 3:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Token</strong></th>
+<th><strong>Action</strong></th>
+<th><strong>Stack (bottom to top)</strong></th>
+</tr>
+<tr>
+<th>6</th>
+<th>push</th>
+<th>6</th>
+</tr>
+<tr>
+<th>2</th>
+<th>push</th>
+<th>6 2</th>
+</tr>
+<tr>
+<th>3</th>
+<th>push</th>
+<th>6 2 3</th>
+</tr>
+<tr>
+<th>+</th>
+<th>2 + 3 = 5</th>
+<th>6 5</th>
+</tr>
+<tr>
+<th>−</th>
+<th>6 − 5 = 1</th>
+<th>1</th>
+</tr>
+<tr>
+<th>3</th>
+<th>push</th>
+<th>1 3</th>
+</tr>
+<tr>
+<th>8</th>
+<th>push</th>
+<th>1 3 8</th>
+</tr>
+<tr>
+<th>2</th>
+<th>push</th>
+<th>1 3 8 2</th>
+</tr>
+<tr>
+<th>/</th>
+<th>8 ÷ 2 = 4</th>
+<th>1 3 4</th>
+</tr>
+<tr>
+<th>+</th>
+<th>3 + 4 = 7</th>
+<th>1 7</th>
+</tr>
+<tr>
+<th>×</th>
+<th>1 × 7 = 7</th>
+<th>7</th>
+</tr>
+<tr>
+<th>2</th>
+<th>push</th>
+<th>7 2</th>
+</tr>
+<tr>
+<th>^</th>
+<th>7<sup>2</sup> = 49</th>
+<th>49</th>
+</tr>
+<tr>
+<th>3</th>
+<th>push</th>
+<th>49 3</th>
+</tr>
+<tr>
+<th>+</th>
+<th>49 + 3 = 52</th>
+<th>52</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">Result: <strong>52</strong>. Time O(n), space O(n). The order of the pops matters for − and ÷: the first value popped is the right operand.</p><div class="sumbox"><p>#include &lt;stack&gt;</p>
+<p>#include &lt;sstream&gt;</p>
+<p>#include &lt;string&gt;</p>
+<p>#include &lt;cmath&gt;</p>
+<p>#include &lt;stdexcept&gt;</p>
+<p>double evalPostfix(const std::string &amp;expr) {</p>
+<p>std::stack&lt;double&gt; s; std::istringstream in(expr); std::string t;</p>
+<p>while (in &gt;&gt; t) {</p>
+<p>if (t == "+" || t == "-" || t == "*" || t == "/" || t == "^") {</p>
+<p>if (s.size() &lt; 2) throw std::runtime_error("malformed expression");</p>
+<p>double b = s.top(); s.pop(); double a = s.top(); s.pop();</p>
+<p>if (t == "+") s.push(a + b); else if (t == "-") s.push(a - b);</p>
+<p>else if (t == "*") s.push(a * b); else if (t == "/") s.push(a / b);</p>
+<p>else s.push(std::pow(a, b));</p>
+<p>} else s.push(std::stod(t));</p>
+<p>}</p>
+<p>if (s.size() != 1) throw std::runtime_error("malformed expression");</p>
+<p>return s.top();</p>
+<p>}</p>
+<p>// evalPostfix("6 2 3 + - 3 8 2 / + * 2 ^ 3 +") returns 52</p></div><h3>4. Queues</h3><p>A <strong>queue</strong> is first-in, first-out (FIFO): enqueue at the rear, dequeue at the front. In a simple array queue the front moves right and space is wasted; a <strong>circular queue</strong> wraps indices with rear = (rear + 1) % size; it is full when (rear + 1) % size == front (one slot kept empty) and empty when front == rear. A <strong>deque</strong> allows insertion and deletion at both ends. A <strong>priority queue</strong> removes the element with the highest (or lowest) priority first, usually built on a binary heap (O(log n) insert and remove). <strong>Applications:</strong> CPU and printer scheduling, buffering (keyboard, network packets), BFS, simulations, Huffman coding and Dijkstra (priority queues).</p><h3>5. Linked Lists</h3><p class="inl">A <strong>linked list</strong> is a linear collection of data elements, called nodes, each linked to the next by means of a pointer (MCQ of 2024, A). Unlike arrays, nodes need not be contiguous, size changes at run time, and insertion or deletion needs only pointer changes, but access by position takes O(n) and each node uses extra memory for pointers.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Type</strong></th>
+<th><strong>Structure</strong></th>
+</tr>
+<tr>
+<th>Singly linked</th>
+<th>Each node has data and next; last next is NULL</th>
+</tr>
+<tr>
+<th>Doubly linked</th>
+<th>Each node has prev and next; traversal in both directions; O(1) deletion given the node</th>
+</tr>
+<tr>
+<th>Circular singly linked</th>
+<th>Last node points back to the first</th>
+</tr>
+<tr>
+<th>Doubly circular</th>
+<th>Doubly linked; last next points to head and head prev points to last</th>
+</tr>
+<tr>
+<th>Header (sentinel) list</th>
+<th>A dummy node simplifies boundary cases</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">Insertion of an element at the head of a linked list takes <strong>O(1)</strong> (MCQ of 2024, A); adding at the tail is O(1) if a tail pointer is kept, otherwise O(n).</p><p><strong>Deletion of a given cell from a doubly linked list (2024, Q.6(c)).</strong></p><div class="sumbox"><p>struct Node { int data; Node *prev, *next; };</p>
+<p>// delete node p from a doubly linked list whose first node is head</p>
+<p>void deleteNode(Node *&amp;head, Node *p) {</p>
+<p>if (head == nullptr || p == nullptr) return;</p>
+<p>if (p-&gt;prev != nullptr) p-&gt;prev-&gt;next = p-&gt;next; // bypass p going forward</p>
+<p>else head = p-&gt;next; // p was the first node</p>
+<p>if (p-&gt;next != nullptr) p-&gt;next-&gt;prev = p-&gt;prev; // bypass p going backward</p>
+<p>delete p; // free memory</p>
+<p>}</p></div><p><em>Diagram.</em> Before: … ⇄ [A] ⇄ [P] ⇄ [B] ⇄ …. Steps: (1) A.next ← B; (2) B.prev ← A; (3) free P. After: … ⇄ [A] ⇄ [B] ⇄ …. Cases: P is the head (head ← B and B.prev ← NULL); P is the tail (A.next ← NULL); P is the only node (head ← NULL). Time O(1) given the pointer to P (O(n) if the node must first be found by value).</p><p><strong>Deletion of the head of a doubly circular list (MCQ of 2025).</strong> With head H, last node L = H.prev and new head N = H.next: set L.next ← N, N.prev ← L, free H, head ← N (if H was the only node, head ← NULL). The MCQ printed three statements of pointer changes; the correct set is the one that links the last node and the second node to each other (key doubtful because the statements were not available in full).</p><h3>6. Trees</h3><p><strong>Terms.</strong> A <strong>tree</strong> is a connected acyclic graph with a designated <strong>root</strong>; each node except the root has one <strong>parent</strong>. <strong>Child</strong>, <strong>sibling</strong>, <strong>ancestor</strong>, <strong>descendant</strong>; a <strong>leaf</strong> (external node) has no children, so its <strong>degree is 0</strong> (MCQ of 2025, A); internal nodes have children; the <strong>degree</strong> of a node is the number of its children; the <strong>depth</strong> of a node is its distance from the root; the <strong>height</strong> of a tree is the largest depth; a <strong>level</strong> contains nodes of equal depth.</p><p><strong>Binary trees.</strong> Each node has at most two children (left and right).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Kind</strong></th>
+<th><strong>Definition</strong></th>
+</tr>
+<tr>
+<th>Full (proper, strictly binary)</th>
+<th>Every node has 0 or 2 children</th>
+</tr>
+<tr>
+<th>Complete</th>
+<th>All levels full except possibly the last, which is filled from the left (heaps are complete)</th>
+</tr>
+<tr>
+<th>Perfect</th>
+<th>All internal nodes have 2 children and all leaves are at the same level (2<sup>h+1</sup> − 1 nodes)</th>
+</tr>
+<tr>
+<th>Balanced</th>
+<th>Heights of left and right subtrees of every node differ by at most a small amount (AVL: 1)</th>
+</tr>
+<tr>
+<th>Degenerate (skewed)</th>
+<th>Each node has one child; behaves like a linked list</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>A full tree need not be complete (leaves may be scattered on the left and right), and a complete tree need not be full (the last internal node may have one left child); neither “every full tree is complete” nor “every complete tree is full” holds, and a binary tree has no “two states”, so the answer to the MCQ of 2024 is <strong>None of these</strong> (D). <strong>Properties:</strong> at most 2<sup>i</sup> nodes at level i; at most 2<sup>h+1</sup> − 1 nodes in a tree of height h; a tree with n nodes has n − 1 edges; in a full binary tree, leaves = internal nodes + 1; minimum height of a binary tree with n nodes is ⌊log₂ n⌋.</p><p><strong>Traversals.</strong> For the tree with root 8, left child 3 (children 1 and 6) and right child 10 (right child 14): preorder 8 3 1 6 10 14; inorder 1 3 6 8 10 14; postorder 1 6 3 14 10 8; level order 8 3 10 1 6 14.</p><h3>7. Binary Search Trees</h3><p class="inl">In a <strong>binary search tree</strong> (BST), for every node, keys in the left subtree are smaller and keys in the right subtree larger; inorder traversal lists keys in sorted order.</p><div class="sumbox"><p>struct TNode { int key; TNode *left = nullptr, *right = nullptr; TNode(int k) : key(k) {} };</p>
+<p>TNode* insert(TNode *root, int k) {</p>
+<p>if (!root) return new TNode(k);</p>
+<p>if (k &lt; root-&gt;key) root-&gt;left = insert(root-&gt;left, k);</p>
+<p>else if (k &gt; root-&gt;key) root-&gt;right = insert(root-&gt;right, k);</p>
+<p>return root; // duplicates ignored</p>
+<p>}</p>
+<p>bool search(TNode *root, int k) {</p>
+<p>while (root) { if (k == root-&gt;key) return true; root = (k &lt; root-&gt;key) ? root-&gt;left : root-&gt;right; }</p>
+<p>return false;</p>
+<p>}</p></div><p><strong>Deletion:</strong> a leaf is removed; a node with one child is replaced by the child; a node with two children takes the key of its <strong>inorder successor</strong> (smallest in the right subtree), which is then deleted. <strong>Cost:</strong> O(h): O(log n) when balanced, but O(n) when keys arrive in sorted order and the tree degenerates into a list.</p><h3>8. Self-Balancing Binary Search Trees (2025, Q.6(a))</h3><p class="inl">A <strong>self-balancing BST</strong> restructures itself after insertions and deletions so that its height stays O(log n), which guarantees O(log n) search, insert and delete in the worst case.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Tree</strong></th>
+<th><strong>Balance Rule</strong></th>
+<th><strong>Remarks</strong></th>
+</tr>
+<tr>
+<th>AVL tree (Adelson-Velsky and Landis, 1962)</th>
+<th>For every node, the heights of the left and right subtrees differ by at most 1 (balance factor −1, 0 or +1); restored by rotations</th>
+<th>Height at most about 1.44 log₂ n; fastest lookups; more rotations on update</th>
+</tr>
+<tr>
+<th>Red-black tree (Bayer 1972; Guibas and Sedgewick 1978)</th>
+<th>Nodes red or black; root black; no red node has a red child; every path from a node to its leaves has the same number of black nodes</th>
+<th>Height at most 2 log₂(n + 1); fewer rotations; used in std::map, Java TreeMap, the Linux scheduler</th>
+</tr>
+<tr>
+<th>Splay tree</th>
+<th>Recently accessed nodes move to the root</th>
+<th>Amortised O(log n); good for skewed access</th>
+</tr>
+<tr>
+<th>Treap, scapegoat, 2-3 and B-trees</th>
+<th>Other schemes</th>
+<th>B-trees for disks (part 9)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Rotations in AVL trees.</strong><sup><a href="#fn1" id="fr1">1</a></sup> After an insertion, walk up and find the first unbalanced node z: <strong>LL case</strong> (insert into left subtree of left child): single right rotation; <strong>RR case</strong>: single left rotation; <strong>LR case</strong>: left rotation at the child, then right rotation at z; <strong>RL case</strong>: right rotation at the child, then left rotation at z. Example: insert 30, 20, 10 into an empty AVL tree: after 10, node 30 has balance +2 (LL case); a right rotation makes 20 the root with children 10 and 30.</p><p><strong>When preferred over plain BSTs:</strong> when data may arrive sorted or nearly sorted (time series, sequential IDs) which would make a plain BST skewed; when worst-case guarantees matter (real-time systems, databases, operating system schedulers, symbol tables); when the structure must keep keys ordered for range queries and in-order traversal (which hash tables cannot do); when many lookups follow insertions (AVL) or many updates occur (red-black). A plain BST may suffice for small or random data where its simplicity wins.</p><h3>9. B-Trees</h3><p>A <strong>B-tree</strong> of order m is a balanced multiway search tree: every node holds up to m − 1 keys and up to m children; all leaves are at the same depth; nodes (except the root) are at least half full. Because each node fits a disk block, a tree of height 3 or 4 can index billions of records with few disk reads. <strong>B+ trees</strong> keep all records in leaves linked in sequence, ideal for range scans; they are the standard index of databases (Section XI) and file systems (NTFS, ext4 directories).</p><h3>10. Heaps</h3><p>A <strong>binary heap</strong> is a complete binary tree stored in an array, with the heap property: in a <strong>max-heap</strong> every parent ≥ its children (min-heap: ≤). For the node at index i (0-based), children are at 2i + 1 and 2i + 2 and the parent at ⌊(i − 1)/2⌋. <strong>Insert:</strong> add at the end and sift up: O(log n). <strong>Extract max:</strong> move the last element to the root and sift down: O(log n). <strong>Build heap</strong> from n elements: O(n). Uses: priority queues, heap sort, Dijkstra, Prim, Huffman, median maintenance, k largest elements.</p><h3>11. Hash Tables</h3><p>A <strong>hash table</strong> stores key-value pairs in an array of buckets; a <strong>hash function</strong> h(k) maps a key to an index. Good hash functions are fast and spread keys uniformly: division method h(k) = k mod m (m prime), multiplication method, universal hashing; strings by polynomial rolling hashes.</p><p><strong>Collisions</strong> (two keys with the same index) are resolved by:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Method</strong></th>
+<th><strong>How It Works</strong></th>
+<th><strong>Remarks</strong></th>
+</tr>
+<tr>
+<th>Separate chaining</th>
+<th>Each bucket holds a linked list (or tree) of entries with that hash (MCQ of 2026, C)</th>
+<th>Simple; load factor may exceed 1; Java HashMap converts long chains to trees</th>
+</tr>
+<tr>
+<th>Linear probing</th>
+<th>Try h(k), h(k) + 1, h(k) + 2, … modulo m</th>
+<th>Cache-friendly; primary clustering</th>
+</tr>
+<tr>
+<th>Quadratic probing</th>
+<th>Try h(k) + 1², h(k) + 2², …</th>
+<th>Reduces primary clustering; secondary clustering</th>
+</tr>
+<tr>
+<th>Double hashing</th>
+<th>Try h₁(k) + i × h₂(k)</th>
+<th>Best spread among open addressing schemes</th>
+</tr>
+<tr>
+<th>Cuckoo and Robin Hood hashing</th>
+<th>Move stored keys to make room</th>
+<th>Guaranteed O(1) lookup (cuckoo)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Linear search and binary search are search methods, not collision resolution techniques. <strong>Load factor</strong> α = n ÷ m; average search cost is O(1 + α) with chaining; tables are resized (rehashed, often doubled) when α exceeds about 0.75. <strong>Uses:</strong> dictionaries (unordered_map, Python dict), database hash indexes and joins, caches, symbol tables in compilers, de-duplication, password storage (with cryptographic hashes and salt).</p><p><strong>Example (linear probing, m = 10, h(k) = k mod 10):</strong> insert 23, 43, 13, 27: 23 → 3; 43 → 3 occupied → 4; 13 → 3, 4 occupied → 5; 27 → 7.</p><h3>12. Graph Representations</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Representation</strong></th>
+<th><strong>Space</strong></th>
+<th><strong>Best For</strong></th>
+</tr>
+<tr>
+<th>Adjacency matrix (V × V, entry 1 or weight)</th>
+<th>O(V²)</th>
+<th>Dense graphs; O(1) edge test</th>
+</tr>
+<tr>
+<th>Adjacency list (list of neighbours for each vertex)</th>
+<th>O(V + E)</th>
+<th>Sparse graphs (road and social networks); fast traversal</th>
+</tr>
+<tr>
+<th>Edge list</th>
+<th>O(E)</th>
+<th>Kruskal; simple storage</th>
+</tr>
+<tr>
+<th>Incidence matrix (V × E)</th>
+<th>O(VE)</th>
+<th>Theory; hypergraphs</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Graph terms: directed and undirected; weighted; degree (in-degree and out-degree); path, cycle; connected component; DAG; tree as a connected acyclic graph with V − 1 edges.</p><h3>13. Choice of Data Structure for Millions of Product IDs (2026, Q.8(c))</h3><p><strong>The scenario.</strong> Millions of product IDs; frequent search, insert and delete operations; choose among a binary search tree, an AVL tree, a hash table or an array, with reasons of time and memory.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Structure</strong></th>
+<th><strong>Search</strong></th>
+<th><strong>Insert or Delete</strong></th>
+<th><strong>Assessment</strong></th>
+</tr>
+<tr>
+<th>Unsorted array</th>
+<th>O(n)</th>
+<th>O(1) insert at end; O(n) delete</th>
+<th>Too slow for frequent search over millions</th>
+</tr>
+<tr>
+<th>Sorted array</th>
+<th>O(log n)</th>
+<th>O(n) (shifts of millions of elements)</th>
+<th>Good for static data; poor for frequent updates</th>
+</tr>
+<tr>
+<th>Plain BST</th>
+<th>O(log n) average, O(n) worst</th>
+<th>same</th>
+<th>Risk of degeneration if IDs arrive in sorted order (common for IDs)</th>
+</tr>
+<tr>
+<th>AVL tree</th>
+<th>O(log n) guaranteed (about 20 to 30 comparisons for 10<sup>6</sup> to 10<sup>9</sup> keys)</th>
+<th>O(log n) with rotations</th>
+<th>Ordered; supports range queries; two pointers and a balance field per node (memory overhead)</th>
+</tr>
+<tr>
+<th>Hash table</th>
+<th>O(1) average</th>
+<th>O(1) average</th>
+<th>Fastest for exact search, insert and delete; needs a good hash function and periodic resize; no order</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Recommendation.</strong> A <strong>hash table</strong> (unordered_map or unordered_set) is the best choice when the operations are exact lookups, insertions and deletions by ID: average O(1) for each, and memory of about n entries plus spare buckets (load factor ≤ 0.75). If the application also needs <strong>ordered</strong> operations (list products in ID order, range queries such as IDs from 50,000 to 60,000, nearest ID), choose a <strong>balanced tree</strong> (AVL or red-black, as std::map) with guaranteed O(log n). A plain BST is unsafe because sequential IDs make it skewed (O(n)), and an array costs O(n) per insert or delete. For data on disk (databases), a <strong>B+ tree</strong> index is the practical choice.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- ADTs and the cost table; contiguous storage reduces search work (MCQ of 2024).</p>
+<p>- Stack: overflow on a full stack (MCQ of 2024), underflow on an empty stack (MCQ of 2025); applications.</p>
+<p>- Infix, prefix, postfix; shunting-yard; postfix evaluation algorithm and trace (2026 Q.5(c)).</p>
+<p>- Queues, circular queues, deques, priority queues.</p>
+<p>- Linked lists defined (MCQ of 2024); O(1) insertion at the head (MCQ of 2024); deletion in a doubly linked list (2024 Q.6(c)); head of a doubly circular list (MCQ of 2025, doubtful).</p>
+<p>- Trees: leaf degree 0 (MCQ of 2025); full, complete, perfect; “None of these” (MCQ of 2024); traversals.</p>
+<p>- BST operations; AVL and red-black (2025 Q.6(a)); rotations; B and B+ trees; heaps.</p>
+<p>- Hash tables; chaining (MCQ of 2026); probing; load factor.</p>
+<p>- Graph representations.</p>
+<p>- Product IDs: hash table, or a balanced tree for ordered queries (2026 Q.8(c)).</p>
+<p><strong>Remember:</strong> <em>for every data structure answer, state the operations and their time and memory costs, and draw a small diagram.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>Deletion of a cell from a doubly linked list</strong> (2024 P-I, Q.6(c)): part 5.</li>
+<li><strong>Self-balancing BSTs</strong> (2025 P-I, Q.6(a)): part 8.</li>
+<li><strong>Postfix evaluation with a stack</strong> (2026 P-I, Q.5(c)): part 3.</li>
+<li><strong>Data structure for millions of product IDs</strong> (2026 P-I, Q.8(c)): part 13.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The bounds on AVL and red-black tree heights and the dates of AVL, red-black and splay trees.</li>
+<li>The key of the MCQ on deletion of the head of a doubly circular list (2025), whose printed statements were not available.</li>
+<li>The postfix trace and the C++ code were checked by program; the linear probing example by hand.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>G. M. Adelson-Velsky and E. M. Landis, “An Algorithm for the Organization of Information”, Soviet Mathematics Doklady, vol. 3 (1962).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="data-structures-arrays-stacks-queues-linked-lists-trees.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="algorithms-analysis-recursion-sorting-searching-design-notes.html">‹ Algorithms: Analysis, Recursion, Sorting…</a><a class="btn" href="software-engineering-process-models-agile-requirements-notes.html">Software Engineering: Process Models, Ag… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fdata-structures-arrays-stacks-queues-linked-lists-trees-notes.html&amp;t=Data+Structures%3A+Arrays%2C+Stacks%2C+Queues%2C+Linked+Lists%2C+Trees%2C+Heaps%2C+Hash+Tables+and+Graphs%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

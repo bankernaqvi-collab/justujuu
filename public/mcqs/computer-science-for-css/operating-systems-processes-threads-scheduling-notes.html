@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operating Systems: Processes, Threads, Scheduling, Synchronization, Deadlocks, Memory Management, Virtual Memory, File Systems and Protection: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Operating Systems: Processes, Threads, Scheduling, Synchronization, Deadlocks, Memory Management, Virtual Memory, File Systems and Protection: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/operating-systems-processes-threads-scheduling-notes">
+<meta property="og:title" content="Operating Systems: Processes, Threads, Scheduling, Synchronization, Deadlocks, Memory Management, Virtual Memory, File Systems and Protection: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Operating Systems: Processes, Threads, Scheduling, Synchronization, Deadlocks, Memory Management, Virtual Memory, File Systems and Protection: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/operating-systems-processes-threads-scheduling-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Operating Systems: Processes, Threads, Scheduling, Synchronization, Deadlocks, Memory Management, Virtual Memory, File Systems and Protection: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="operating-systems-processes-threads-scheduling.html#testmount">Test yourself</a><a class="btn ghost" href="operating-systems-processes-threads-scheduling.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="functions-and-types-of-operating-systems-kernel-designs-and-">Functions and Types of Operating Systems; Kernel Designs and System Calls; Time Sharing and Time Slicing; Processes, the PCB and Process States; Threads; Schedulers and the Dispatcher; CPU Scheduling Algorithms with Worked Examples; Multilevel Feedback Queues; Priority for I/O-Bound Processes without Starvation; Synchronization: Race Conditions, Critical Sections, Mutexes, Semaphores and Monitors; the Producer-Consumer Problem; Deadlocks and the Banker Algorithm; Memory Management: Partitions, Paging, TLB, Segmentation; Two-Level Paging; Virtual Memory and Page Replacement (FIFO, OPT, LRU); Thrashing; File Systems, Allocation and Protection; Disk Scheduling</h2><h3>Introduction</h3><p>Operating systems complete Section A of Paper II. In 2024 the paper asked why a short-term scheduler that favours programs with little recent CPU use favours I/O-bound programs without starvation of CPU-bound ones; in 2025, race conditions in the producer-consumer problem with synchronisation code, and two-level paging (page size, virtual and physical address spaces, page table format); in 2026, multilevel feedback queues and their effect on utilisation and starvation. MCQs test time slicing and time sharing, the system mode, the dispatcher, semaphores, synchronisation levels, LRU page faults, the memory manager, file protection, and the role of OS algorithms. This section follows Silberschatz, Galvin and Gagne, Stallings and Tanenbaum.<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li>An <strong>operating system</strong> manages hardware and provides services: process, memory, file, device and security management, and a user interface.</li>
+<li><strong>Kernel designs:</strong> monolithic (Linux), microkernel (QNX, Minix), hybrid (Windows NT, macOS XNU); <strong>dual mode</strong> with system calls.</li>
+<li><strong>Time sharing</strong> lets many users share a computer interactively; <strong>time slicing</strong> (quantum-based preemption) is the technique used to implement it: one is part of the other, so they are not comparable (MCQ of 2024).</li>
+<li><strong>Process states:</strong> new, ready, running, waiting (blocked), terminated; the <strong>PCB</strong> holds the context.</li>
+<li><strong>Schedulers:</strong> long-term (admission), medium-term (swapping), short-term (CPU); the <strong>dispatcher</strong> gives the CPU to the process selected by the short-term scheduler (MCQ of 2025).</li>
+<li><strong>Algorithms:</strong> FCFS, SJF, SRTF, priority (with aging), round robin, multilevel queue, <strong>multilevel feedback queue</strong>.</li>
+<li><strong>Synchronisation</strong> can be provided at both hardware (test-and-set, compare-and-swap, interrupt disable) and software levels (Peterson, semaphores, monitors) (MCQ of 2025).</li>
+<li><strong>Semaphores:</strong> wait (P) and signal (V); in the Silberschatz implementation a <strong>magnitude of a negative value is the number of processes waiting</strong> (MCQ of 2025).</li>
+<li><strong>Deadlock</strong> needs mutual exclusion, hold and wait, no preemption and circular wait; handled by prevention, avoidance (Banker algorithm), detection and recovery.</li>
+<li><strong>Paging</strong> splits memory into fixed frames; <strong>two-level paging</strong> pages the page table; <strong>TLB</strong> caches translations.</li>
+<li><strong>Page replacement</strong> for the reference string 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1 with 3 frames: FIFO 15, OPT 9, <strong>LRU 12</strong> faults (MCQ of 2025).</li>
+<li>The <strong>memory manager</strong> decides what happens when main memory is full (MCQ of 2026); <strong>access control</strong> protects files (MCQ of 2026).</li>
+</ul><h3>1. Functions and Types of Operating Systems</h3><p><strong>Functions:</strong> process management (creation, scheduling, synchronisation, communication); memory management (allocation, protection, virtual memory); file management; device and I/O management (drivers, buffering, spooling); security and protection; networking; user interface (CLI, GUI); accounting.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Type</strong></th>
+<th><strong>Features</strong></th>
+</tr>
+<tr>
+<th>Batch</th>
+<th>Jobs grouped and run without interaction (early mainframes)</th>
+</tr>
+<tr>
+<th>Multiprogrammed</th>
+<th>Several jobs in memory; the CPU switches when one waits for I/O; raises utilisation</th>
+</tr>
+<tr>
+<th>Time-sharing (multitasking)</th>
+<th>Rapid switches among users or tasks by time slices give interactive response (CTSS 1961, Multics, Unix)</th>
+</tr>
+<tr>
+<th>Real-time</th>
+<th>Deadlines guaranteed: hard (aircraft control) or soft (video); RTOS such as VxWorks, FreeRTOS</th>
+</tr>
+<tr>
+<th>Distributed</th>
+<th>Many networked machines appear as one system</th>
+</tr>
+<tr>
+<th>Network OS</th>
+<th>Shared files and printers over a network (Windows Server)</th>
+</tr>
+<tr>
+<th>Mobile</th>
+<th>Android (Linux kernel), iOS</th>
+</tr>
+<tr>
+<th>Embedded</th>
+<th>Small, dedicated systems</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Kernel designs.</strong> A <strong>monolithic kernel</strong> runs all services (file systems, drivers, networking) in kernel space: fast, but a bug can crash the whole system; Linux adds loadable modules. A <strong>microkernel</strong> keeps only basic functions (IPC, scheduling, low-level memory) in the kernel and runs services as user processes: reliable and secure, but slower because of message passing. <strong>Hybrid</strong> kernels mix both. <strong>System calls</strong> (open, read, write, fork, exec, wait, exit in Unix) are the interface through which programs request OS services; they switch the CPU into <strong>kernel mode</strong> (Section VIII).</p><p><strong>Time sharing and time slicing (MCQ of 2024).</strong> Time sharing is the goal of interactive multi-user (or multitask) use of one computer; time slicing is the mechanism: the scheduler gives each process a quantum of CPU time and preempts it when the quantum expires. Since time slicing is one part of how time sharing is achieved, the two cannot be ranked against each other (C).</p><p><strong>What OS algorithms are used for scheduling resources (MCQ of 2024).</strong> Operating systems schedule resources with classical algorithms (FCFS, round robin, priority, multilevel feedback queues, Banker algorithm, page replacement), not with state space search, machine learning or Bayesian learning as such, so “None of these” (D) is the key (doubtful, since research uses machine learning for scheduling). Likewise, an OS cannot be built without knowledge of low-level machine details (interrupts, registers, MMU), some code must be in assembly (boot, context switch, interrupt entry), and an OS is still needed for online services; so the true statement among those offered is “None of these” (MCQ of 2024).</p><h3>2. Processes and Threads</h3><p>A <strong>process</strong> is a program in execution, with its own address space (code, data, heap, stack), resources and a <strong>process control block</strong> (PCB: process ID, state, program counter, registers, scheduling information, memory maps, open files, accounting).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Transition</strong></th>
+<th><strong>Cause</strong></th>
+</tr>
+<tr>
+<th>New → Ready</th>
+<th>Admitted by the long-term scheduler</th>
+</tr>
+<tr>
+<th>Ready → Running</th>
+<th>Selected by the short-term scheduler and dispatched</th>
+</tr>
+<tr>
+<th>Running → Ready</th>
+<th>Preempted: quantum expired or a higher-priority process arrived</th>
+</tr>
+<tr>
+<th>Running → Waiting</th>
+<th>Requests I/O or waits for an event</th>
+</tr>
+<tr>
+<th>Waiting → Ready</th>
+<th>I/O completed or event occurred</th>
+</tr>
+<tr>
+<th>Running → Terminated</th>
+<th>Exit or killed</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Context switch:</strong> save the state of the running process in its PCB and load the state of the next; pure overhead (microseconds). <strong>Process creation</strong> in Unix: fork() creates a copy of the parent (fork returns 0 in the child and the child PID in the parent), exec() loads a new program, wait() collects the exit status; orphans are adopted by init; zombies remain until the parent waits.</p><p><strong>Threads</strong> are units of execution within a process that share its code, data and files but have their own stack, registers and program counter. <strong>Benefits:</strong> responsiveness, resource sharing, cheaper creation and switching than processes, use of multiple cores. <strong>Models:</strong> user-level threads (fast, but a blocking call blocks all), kernel-level threads, and mappings many-to-one, one-to-one (Linux, Windows), many-to-many. Libraries: POSIX Pthreads, Java threads, C++ std::thread.</p><p><strong>Interprocess communication:</strong> shared memory (fast; needs synchronisation) and message passing (pipes, message queues, sockets, signals, RPC).</p><h3>3. Schedulers and the Dispatcher</h3><p>The <strong>long-term scheduler</strong> chooses which jobs enter memory (degree of multiprogramming); the <strong>medium-term scheduler</strong> swaps processes out and in; the <strong>short-term scheduler</strong> (CPU scheduler) chooses which ready process runs next, many times per second. The <strong>dispatcher</strong> is the module that <strong>gives control of the CPU to the process selected by the short-term scheduler</strong>: it switches context, switches to user mode and jumps to the right location in the program (MCQ of 2025, A). <strong>Dispatch latency</strong> is the time it takes.</p><p><strong>Criteria:</strong> CPU utilisation and throughput (maximise); turnaround time (completion − arrival), waiting time (turnaround − burst) and response time (first run − arrival) (minimise); fairness.</p><h3>4. CPU Scheduling Algorithms</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Algorithm</strong></th>
+<th><strong>Rule</strong></th>
+<th><strong>Properties</strong></th>
+</tr>
+<tr>
+<th>First-come, first-served (FCFS)</th>
+<th>Run in arrival order; non-preemptive</th>
+<th>Simple; convoy effect (short jobs wait behind long ones)</th>
+</tr>
+<tr>
+<th>Shortest job first (SJF)</th>
+<th>Run the job with the shortest next burst; non-preemptive</th>
+<th>Optimal average waiting time; needs burst prediction (exponential average); starvation of long jobs</th>
+</tr>
+<tr>
+<th>Shortest remaining time first (SRTF)</th>
+<th>Preemptive SJF</th>
+<th>Better average; more switches</th>
+</tr>
+<tr>
+<th>Priority</th>
+<th>Run the highest priority (preemptive or not)</th>
+<th>Starvation; cured by aging (raise priority with waiting time)</th>
+</tr>
+<tr>
+<th>Round robin (RR)</th>
+<th>Each process runs for a quantum q, then goes to the back of the ready queue</th>
+<th>Good response for time sharing; large q tends to FCFS; small q raises switch overhead</th>
+</tr>
+<tr>
+<th>Multilevel queue</th>
+<th>Separate queues (system, interactive, batch) with fixed priorities among them</th>
+<th>Processes do not move between queues; starvation of low queues</th>
+</tr>
+<tr>
+<th>Multilevel feedback queue (MLFQ)</th>
+<th>Processes move between queues by their behaviour</th>
+<th>Adaptive; approximates SJF without prior knowledge (part 5)</th>
+</tr>
+<tr>
+<th>Lottery and fair-share</th>
+<th>Tickets or shares proportional to entitlement</th>
+<th>Proportional fairness</th>
+</tr>
+<tr>
+<th>Completely Fair Scheduler (Linux 2007 to 2023; EEVDF from 2023)</th>
+<th>Run the task with the least virtual runtime (red-black tree)</th>
+<th>Fair share among tasks</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Worked example.</strong> Processes (arrival, burst): P1 (0, 8), P2 (1, 4), P3 (2, 9), P4 (3, 5).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Algorithm</strong></th>
+<th><strong>Gantt Chart (start–end)</strong></th>
+<th><strong>Average Waiting Time</strong></th>
+</tr>
+<tr>
+<th>FCFS</th>
+<th>P1 0–8, P2 8–12, P3 12–21, P4 21–26</th>
+<th>(0 + 7 + 10 + 18) ÷ 4 = 8.75</th>
+</tr>
+<tr>
+<th>SJF (non-preemptive)</th>
+<th>P1 0–8, P2 8–12, P4 12–17, P3 17–26</th>
+<th>(0 + 7 + 15 + 9) ÷ 4 = 7.75</th>
+</tr>
+<tr>
+<th>SRTF</th>
+<th>P1 0–1, P2 1–5, P4 5–10, P1 10–17, P3 17–26</th>
+<th>(9 + 0 + 15 + 2) ÷ 4 = 6.5</th>
+</tr>
+<tr>
+<th>Round robin (q = 4)</th>
+<th>P1 0–4, P2 4–8, P3 8–12, P4 12–16, P1 16–20, P3 20–24, P4 24–25, P3 25–26</th>
+<th>(12 + 3 + 15 + 17) ÷ 4 = 11.75</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>5. Multilevel Feedback Queues (2026, Q.5)</h3><p><strong>Design</strong> (Corbató, CTSS, 1962; set out clearly by Arpaci-Dusseau): several ready queues of lower and lower priority, often with longer quanta at lower levels (8 ms, 16 ms, then FCFS).</p><ul>
+<li><strong>Rule 1:</strong> if priority(A) &gt; priority(B), A runs.</li>
+<li><strong>Rule 2:</strong> if priorities are equal, A and B run in round robin.</li>
+<li><strong>Rule 3:</strong> a new process enters the highest-priority queue.</li>
+<li><strong>Rule 4:</strong> once a process uses up its time allotment at a level (whether in one burst or several), its priority is lowered by one level.</li>
+<li><strong>Rule 5 (priority boost):</strong> after a period S, all processes move to the top queue.</li>
+</ul><p><strong>How priorities change over time.</strong> A process that uses its whole quantum is assumed to be CPU-bound and sinks to lower queues; a process that blocks for I/O before its quantum ends stays high (interactive and I/O-bound jobs keep high priority and get quick response); short jobs finish in the top queues, so MLFQ approximates SJF without prior knowledge of burst lengths; long jobs drift to the bottom and run with long quanta when nothing else is ready. The boost and <strong>aging</strong> (raise the priority of processes that wait long) let a process whose behaviour changes (a batch job that turns interactive) regain priority.</p><p><strong>Effect on CPU utilisation.</strong> I/O-bound processes run briefly at high priority and issue their next I/O quickly, so devices stay busy while CPU-bound processes use the CPU in the meantime: overlap of CPU and I/O raises utilisation and throughput. Long quanta at low levels cut context-switch overhead for CPU-bound jobs.</p><p><strong>Effect on starvation.</strong> Without Rule 5, a steady stream of interactive jobs could monopolise the top queues and <strong>starve</strong> CPU-bound jobs at the bottom; the priority boost (or aging) prevents this. A second weakness, <strong>gaming</strong> (a process issues a trivial I/O just before its quantum expires to stay high), is prevented by Rule 4, which counts the total time used at a level.</p><p><strong>Comparison with simpler algorithms.</strong> FCFS has no starvation but poor response (convoy effect); SJF and SRTF minimise average waiting time but need burst estimates and starve long jobs; static priority starves low-priority jobs; round robin is fair but treats interactive and batch jobs alike and has high overhead with small quanta. MLFQ combines good response for interactive jobs, good turnaround for short jobs and reasonable throughput for long jobs, at the cost of complexity and many parameters to tune (number of queues, quanta, boost period). Variants are used in Unix (BSD), Solaris, Windows (dynamic priorities with boosts) and macOS.</p><h3>6. Priority for I/O-Bound Processes without Permanent Starvation (2024, Q.5(a))</h3><p><strong>The policy.</strong> The short-term scheduler gives priority to programs that have used little processor time recently (for example, priority computed from recent CPU usage that decays over time, as in traditional Unix: priority = base + recent CPU ÷ 2, with recent CPU halved every second).</p><p><strong>Why it favours I/O-bound programs.</strong> I/O-bound programs use the CPU only in short bursts before they block for I/O, so their recent CPU usage stays low and their priority high; when their I/O completes, they are chosen quickly, use the CPU briefly and issue the next I/O. This keeps devices busy and gives interactive users fast response.</p><p><strong>Why processor-bound programs are not permanently denied CPU time.</strong> (1) When I/O-bound programs block (which they do often), the CPU would be idle unless a CPU-bound program runs, so CPU-bound programs receive all the time that I/O-bound programs do not use. (2) Recent usage <strong>decays</strong> with time: a CPU-bound program that waits does not use the CPU, so its recent-usage figure falls and its priority rises until it is selected (an aging effect). (3) If the I/O-bound programs became CPU-heavy, their usage would rise and their priority fall. Thus the policy corrects itself: no program is starved indefinitely, though CPU-bound programs see longer waits.</p><h3>7. Synchronisation</h3><p><strong>Race condition:</strong> the outcome depends on the timing of concurrent accesses to shared data. Example: two threads run count++ (load, add, store); if both load 5 before either stores, both store 6 and one increment is lost.</p><p><strong>The critical section problem.</strong> A solution must ensure <strong>mutual exclusion</strong> (one process at a time in its critical section), <strong>progress</strong> (a process outside its critical section cannot block others), and <strong>bounded waiting</strong> (no indefinite postponement).</p><p><strong>Software solutions:</strong> Peterson's algorithm for two processes (flag[] and turn); Lamport's bakery algorithm for n processes. <strong>Hardware support:</strong> interrupt disable (uniprocessors only), atomic <strong>test-and-set</strong> and <strong>compare-and-swap</strong> instructions, memory barriers. So synchronisation can be done at both the hardware and software levels (MCQ of 2025, C).</p><p><strong>Mutex locks:</strong> acquire() and release(); spinlocks busy-wait (useful for short waits on multiprocessors).</p><p><strong>Semaphores</strong> (Dijkstra, 1965): an integer S accessed only through atomic <strong>wait(S)</strong> (P: decrement; if the result is negative, block the caller in the semaphore queue) and <strong>signal(S)</strong> (V: increment; if the result is ≤ 0, wake one waiting process). <strong>Binary semaphores</strong> (0 or 1) act like mutexes; <strong>counting semaphores</strong> manage n identical resources. In this implementation, when S is <strong>negative, its magnitude equals the number of processes waiting</strong> on it (MCQ of 2025, A).</p><p><strong>Monitors</strong> (Hoare, Brinch Hansen) are language constructs with implicit mutual exclusion and <strong>condition variables</strong> (wait and signal): Java synchronized methods with wait() and notify(); C++ std::mutex with std::condition_variable.</p><p><strong>Classic problems:</strong> bounded buffer (producer-consumer), readers-writers, dining philosophers, sleeping barber.</p><h3>8. The Producer-Consumer Problem (2025, Q.5(a))</h3><p><strong>Race condition.</strong> A producer adds items to a shared bounded buffer of size N and a consumer removes them; both update a shared count (count++ and count−−) and the buffer indexes. Without synchronisation, interleaved execution of the machine instructions of count++ and count−− can leave count wrong (for example 4 or 6 instead of 5), the producer may overwrite a full buffer, or the consumer may read an empty slot. A <strong>race is therefore possible</strong> whenever both threads access the shared variables without mutual exclusion.</p><p><strong>Synchronisation code with semaphores:</strong></p><div class="sumbox"><p>#define N 10</p>
+<p>item buffer[N];</p>
+<p>int in = 0, out = 0;</p>
+<p>semaphore mutex = 1; // mutual exclusion on the buffer</p>
+<p>semaphore empty = N; // number of empty slots</p>
+<p>semaphore full = 0; // number of full slots</p>
+<p>void producer() {</p>
+<p>while (true) {</p>
+<p>item x = produce_item();</p>
+<p>wait(empty); // block if no empty slot</p>
+<p>wait(mutex); // enter critical section</p>
+<p>buffer[in] = x; in = (in + 1) % N;</p>
+<p>signal(mutex); // leave critical section</p>
+<p>signal(full); // one more full slot</p>
+<p>}</p>
+<p>}</p>
+<p>void consumer() {</p>
+<p>while (true) {</p>
+<p>wait(full); // block if buffer empty</p>
+<p>wait(mutex);</p>
+<p>item x = buffer[out]; out = (out + 1) % N;</p>
+<p>signal(mutex);</p>
+<p>signal(empty); // one more empty slot</p>
+<p>consume_item(x);</p>
+<p>}</p>
+<p>}</p></div><p class="inl">The order of wait(empty) and wait(mutex) matters: if a producer took the mutex first and then blocked on a full buffer, the consumer could never enter to free a slot: <strong>deadlock</strong>.</p><p><strong>Maximum parallelism.</strong> With this solution only <strong>one</strong> thread at a time can be inside the critical section that updates the buffer (mutex = 1), but up to N producers can pass wait(empty) when the buffer is empty, and up to N consumers can pass wait(full) when it is full; production and consumption of items (outside the critical section) can proceed in parallel for any number of threads. With separate locks for the in and out ends (one producer lock and one consumer lock), one producer and one consumer can work on the buffer at the same time.</p><p><strong>C++ version with a monitor style:</strong></p><div class="sumbox"><p>#include &lt;mutex&gt;</p>
+<p>#include &lt;condition_variable&gt;</p>
+<p>#include &lt;queue&gt;</p>
+<p>std::queue&lt;int&gt; q; const size_t N = 10;</p>
+<p>std::mutex m; std::condition_variable notFull, notEmpty;</p>
+<p>void produce(int x) {</p>
+<p>std::unique_lock&lt;std::mutex&gt; lk(m);</p>
+<p>notFull.wait(lk, [] { return q.size() &lt; N; });</p>
+<p>q.push(x);</p>
+<p>notEmpty.notify_one();</p>
+<p>}</p>
+<p>int consume() {</p>
+<p>std::unique_lock&lt;std::mutex&gt; lk(m);</p>
+<p>notEmpty.wait(lk, [] { return !q.empty(); });</p>
+<p>int x = q.front(); q.pop();</p>
+<p>notFull.notify_one();</p>
+<p>return x;</p>
+<p>}</p></div><h3>9. Deadlocks</h3><p><strong>Necessary conditions (Coffman, 1971):</strong> mutual exclusion; hold and wait; no preemption; circular wait. <strong>Resource allocation graphs:</strong> a cycle means deadlock if each resource has a single instance.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Strategy</strong></th>
+<th><strong>Method</strong></th>
+</tr>
+<tr>
+<th>Prevention</th>
+<th>Deny one condition: request all resources at once (no hold and wait); allow preemption; impose a total order on resource types (no circular wait)</th>
+</tr>
+<tr>
+<th>Avoidance</th>
+<th>Grant a request only if the system stays in a safe state: the Banker algorithm (Dijkstra)</th>
+</tr>
+<tr>
+<th>Detection and recovery</th>
+<th>Allow deadlocks, detect cycles (wait-for graph) periodically, recover by abort or preemption of processes</th>
+</tr>
+<tr>
+<th>Ignorance (ostrich algorithm)</th>
+<th>Assume deadlocks are rare and reboot if needed (most desktop OSs)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Banker algorithm example.</strong> Five processes and resources A, B, C with totals (10, 5, 7); allocation P0 (0,1,0), P1 (2,0,0), P2 (3,0,2), P3 (2,1,1), P4 (0,0,2); maximum P0 (7,5,3), P1 (3,2,2), P2 (9,0,2), P3 (2,2,2), P4 (4,3,3). Available = (3, 3, 2). Need = max − allocation: P0 (7,4,3), P1 (1,2,2), P2 (6,0,0), P3 (0,1,1), P4 (4,3,1). A safe sequence: P1 (need ≤ available; then available 5,3,2), P3 (7,4,3), P4 (7,4,5), P2 (10,4,7), P0 (10,5,7): the state is <strong>safe</strong>.</p><h3>10. Memory Management</h3><p><strong>Address binding:</strong> compile time, load time or execution time (with an MMU that maps <strong>logical</strong> to <strong>physical</strong> addresses). <strong>Contiguous allocation</strong> with base and limit registers; <strong>fixed partitions</strong> (internal fragmentation) and <strong>variable partitions</strong> with first fit, best fit, worst fit (external fragmentation, solved by compaction).</p><p><strong>Paging.</strong> Physical memory is divided into fixed-size <strong>frames</strong> and logical memory into <strong>pages</strong> of the same size; a <strong>page table</strong> maps page numbers to frame numbers. A logical address = (page number p, offset d); for a page size of 2<sup>n</sup> and a logical address space of 2<sup>m</sup>, the low n bits are the offset and the high m − n bits the page number. No external fragmentation; internal fragmentation averages half a page per process. <strong>Page table entry</strong> fields: frame number, valid/invalid bit, protection bits (read, write, execute), dirty (modified) bit, referenced bit, caching bits.</p><p><strong>TLB.</strong> The <strong>translation lookaside buffer</strong> is a small associative cache of recent page-to-frame translations. Effective access time = h × (TLB time + memory time) + (1 − h) × (TLB time + 2 × memory time). With h = 0.9, TLB 10 ns, memory 100 ns: EAT = 0.9 × 110 + 0.1 × 210 = 120 ns.</p><p><strong>Segmentation</strong> divides a program into logical segments (code, data, stack) of different sizes with a segment table (base, limit); it suits the programmer view but causes external fragmentation; Intel x86 combined segmentation with paging.</p><h3>11. Two-Level Paging (2025, Q.5(b))</h3><p>A 32-bit logical address space with 4 KB pages has 2<sup>20</sup> pages; a single-level page table with 4-byte entries would need 4 MB per process, mostly unused. <strong>Two-level paging</strong> pages the page table itself: an outer page table (page directory) points to second-level page tables, which are allocated only for regions in use.</p><p><em>Example:</em> 32-bit virtual addresses, page size 4 KB, page table entries of 4 bytes.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Part</strong></th>
+<th><strong>Result and Reason</strong></th>
+</tr>
+<tr>
+<th>Page size</th>
+<th>4 KB = 2<sup>12</sup> bytes, so the offset is 12 bits</th>
+</tr>
+<tr>
+<th>Split of the virtual address</th>
+<th>10 bits outer index (p₁) + 10 bits inner index (p₂) + 12 bits offset (d); each second-level table has 2<sup>10</sup> entries × 4 bytes = 4 KB, which fits exactly in one page</th>
+</tr>
+<tr>
+<th>Maximum virtual address space</th>
+<th>2<sup>32</sup> bytes = 4 GB per process (2<sup>10</sup> × 2<sup>10</sup> pages × 4 KB)</th>
+</tr>
+<tr>
+<th>Maximum physical address space</th>
+<th>With a 20-bit frame number in each 32-bit entry (the other 12 bits used for valid, dirty, referenced and protection flags), 2<sup>20</sup> frames × 4 KB = 2<sup>32</sup> bytes = 4 GB; with a wider frame field (PAE on x86 uses 64-bit entries and 24 to 36-bit frame numbers) more physical memory is reachable</th>
+</tr>
+<tr>
+<th>Page table entry format</th>
+<th>Frame number (20 bits) and flag bits: present (valid), read/write, user/supervisor, accessed (referenced), dirty, caching control</th>
+</tr>
+<tr>
+<th>Address resolution</th>
+<th>(1) The page table base register (CR3 on x86) gives the address of the outer table; (2) entry p₁ gives the frame of the second-level table; (3) entry p₂ in that table gives the frame number f; (4) the physical address is f × 4,096 + d. A TLB caches (p₁, p₂) → f to avoid two extra memory reads.</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><em>Translation example:</em> virtual address 0x00403A5C: p₁ = 0x001 (the top 10 bits), p₂ = 0x003, d = 0xA5C. If the outer entry 1 points to a table whose entry 3 holds frame 0x2F1B4, the physical address is 0x2F1B4A5C. 64-bit systems use four or five levels (x86-64: 9 + 9 + 9 + 9 + 12 bits for 48-bit addresses) or inverted and hashed page tables.</p><h3>12. Virtual Memory and Page Replacement</h3><p><strong>Virtual memory</strong> lets a process run with only part of it in memory; pages are loaded on demand (<strong>demand paging</strong>). A reference to a page not in memory causes a <strong>page fault</strong>: the OS finds a free frame (or selects a victim with the replacement algorithm, writing it back if dirty), reads the page from disk, updates the page table and restarts the instruction. The <strong>memory manager</strong> is the part of the OS that decides what to do when main memory is full (MCQ of 2026, B).</p><p><strong>Page replacement for the reference string 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1 with three frames.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Algorithm</strong></th>
+<th><strong>Rule</strong></th>
+<th><strong>Page Faults</strong></th>
+</tr>
+<tr>
+<th>FIFO</th>
+<th>Replace the page loaded earliest</th>
+<th>15</th>
+</tr>
+<tr>
+<th>Optimal (OPT, Belady)</th>
+<th>Replace the page not used for the longest time in the future (needs future knowledge; benchmark only)</th>
+<th>9</th>
+</tr>
+<tr>
+<th>LRU</th>
+<th>Replace the page least recently used</th>
+<th>12 (MCQ of 2025, D)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>LRU trace</strong> (frames after each fault): 7; 7 0; 7 0 1; 2 0 1 (replace 7); hit 0; 2 0 3 (replace 1); hit 0; 4 0 3 (replace 2); 4 0 2 (replace 3); 4 3 2 (replace 0); 0 3 2 (replace 4); hit 3; hit 2; 1 3 2 (replace 0); hit 2; 1 0 2 (replace 3); hit 1; 1 0 7 (replace 2); hit 0; hit 1. Faults: 3 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 12.</p><p><strong>Belady's anomaly:</strong> FIFO can give more faults with more frames (reference string 1 2 3 4 1 2 5 1 2 3 4 5: 9 faults with 3 frames, 10 with 4); stack algorithms (LRU, OPT) never do. <strong>Approximations of LRU:</strong> reference bits, the second-chance (clock) algorithm, enhanced clock with dirty bits.</p><p><strong>Thrashing:</strong> when processes have too few frames, they fault continuously and the CPU spends its time on paging; utilisation collapses. Remedies: the <strong>working set model</strong> (Denning: allocate frames for the pages used in a recent window), page-fault frequency control, reduce the degree of multiprogramming.</p><h3>13. File Systems and Protection</h3><p><strong>Files</strong> have attributes (name, type, size, location, protection, timestamps) and operations (create, open, read, write, seek, close, delete). <strong>Access methods:</strong> sequential, direct (random), indexed. <strong>Directories:</strong> single-level, two-level, tree, acyclic graph (links), general graph.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Allocation Method</strong></th>
+<th><strong>How It Works</strong></th>
+<th><strong>Merits and Defects</strong></th>
+</tr>
+<tr>
+<th>Contiguous</th>
+<th>Each file in consecutive blocks (start, length)</th>
+<th>Fast sequential and direct access; external fragmentation; hard to grow</th>
+</tr>
+<tr>
+<th>Linked</th>
+<th>Each block points to the next; FAT keeps the links in a table (MS-DOS, USB drives)</th>
+<th>No external fragmentation; slow direct access; pointer overhead</th>
+</tr>
+<tr>
+<th>Indexed</th>
+<th>An index block lists all blocks of the file; Unix inodes with direct, single, double and triple indirect pointers; ext4 uses extents</th>
+<th>Fast direct access; index overhead</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Free-space management:</strong> bit vectors, linked lists, grouping, counting. <strong>Journaling</strong> file systems (NTFS, ext4) log changes for crash recovery; copy-on-write file systems (ZFS, Btrfs, APFS) add snapshots.</p><p><strong>Protection.</strong> The OS protects files by <strong>access control</strong> (MCQ of 2026, A): access control lists (per-file lists of users and rights), capability lists (per-user lists of objects and rights), Unix permission bits (owner, group, others × read, write, execute: chmod 640), passwords, and encryption. Deletion or hiding of a file is not protection. <strong>Security</strong> adds authentication (passwords, biometrics, multi-factor), authorisation, auditing and defence against malware.</p><h3>14. Disk Scheduling</h3><p>For the request queue 98, 183, 37, 122, 14, 124, 65, 67 with the head at 53 (cylinders 0 to 199):</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Algorithm</strong></th>
+<th><strong>Order of Service</strong></th>
+<th><strong>Total Head Movement</strong></th>
+</tr>
+<tr>
+<th>FCFS</th>
+<th>53, 98, 183, 37, 122, 14, 124, 65, 67</th>
+<th>640 cylinders</th>
+</tr>
+<tr>
+<th>SSTF (shortest seek first)</th>
+<th>53, 65, 67, 37, 14, 98, 122, 124, 183</th>
+<th>236 cylinders</th>
+</tr>
+<tr>
+<th>SCAN (elevator, toward 0 first)</th>
+<th>53, 37, 14, 0, 65, 67, 98, 122, 124, 183</th>
+<th>236 cylinders</th>
+</tr>
+<tr>
+<th>C-SCAN (toward 199, jump to 0)</th>
+<th>53, 65, 67, 98, 122, 124, 183, 199, 0, 14, 37</th>
+<th>382 cylinders (with the return jump counted)</th>
+</tr>
+<tr>
+<th>LOOK and C-LOOK</th>
+<th>Like SCAN and C-SCAN but turn at the last request</th>
+<th>less than SCAN</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>SSDs have no seek time, so simple FIFO or deadline schedulers suffice.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Functions and types; kernels; system calls; time slicing is part of time sharing (MCQ of 2024); OS algorithms and true statements (MCQs of 2024, “None of these”).</p>
+<p>- Processes, PCB, states, context switch, fork and exec; threads; IPC.</p>
+<p>- Schedulers; the dispatcher gives the CPU to the selected process (MCQ of 2025); criteria.</p>
+<p>- Algorithms table and worked Gantt example (FCFS 8.75, SJF 7.75, SRTF 6.5, RR 11.75).</p>
+<p>- MLFQ rules, priority changes, utilisation and starvation (2026 Q.5).</p>
+<p>- Priority for low recent CPU use helps I/O-bound jobs without permanent starvation (2024 Q.5(a)).</p>
+<p>- Race conditions; critical section; hardware and software synchronisation (MCQ of 2025); semaphores, negative value counts waiters (MCQ of 2025); monitors.</p>
+<p>- Producer-consumer: race, semaphore code, order of waits, parallelism (2025 Q.5(a)).</p>
+<p>- Deadlock conditions and remedies; Banker algorithm example.</p>
+<p>- Paging, TLB, segmentation; two-level paging (2025 Q.5(b)).</p>
+<p>- Virtual memory; FIFO 15, OPT 9, LRU 12 faults (MCQ of 2025); Belady; thrashing; memory manager (MCQ of 2026).</p>
+<p>- File allocation; journaling; access control protects files (MCQ of 2026); disk scheduling.</p>
+<p><strong>Remember:</strong> <em>draw Gantt charts and frame tables neatly; most OS numericals are marked step by step.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>Scheduler that favours low recent CPU use</strong> (2024 P-II, Q.5(a)): part 6.</li>
+<li><strong>Producer-consumer race conditions; two-level paging</strong> (2025 P-II, Q.5): parts 8 and 11.</li>
+<li><strong>Multilevel feedback queues</strong> (2026 P-II, Q.5): part 5.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The original numbers of the 2025 paging question were not available; the example uses common values.</li>
+<li>The dates of CTSS, Dijkstra semaphores, Coffman conditions, the Linux CFS and EEVDF.</li>
+<li>The keys of the MCQs on OS algorithms and true statements (2024), which are doubtful.</li>
+<li>The scheduling, page replacement and disk scheduling figures were computed by program before inclusion.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>A. Silberschatz, P. B. Galvin and G. Gagne, Operating System Concepts, 10th edition (Wiley, 2018); R. H. Arpaci-Dusseau and A. C. Arpaci-Dusseau, Operating Systems: Three Easy Pieces (2018), chapter 8 on the multilevel feedback queue.</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="operating-systems-processes-threads-scheduling.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="computer-communications-and-networks-layers-physical-and-notes.html">‹ Computer Communications and Networks: La…</a><a class="btn" href="database-systems-models-er-design-relational-algebra-sql-notes.html">Database Systems: Models, ER Design, Rel… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Foperating-systems-processes-threads-scheduling-notes.html&amp;t=Operating+Systems%3A+Processes%2C+Threads%2C+Scheduling%2C+Synchronization%2C+Deadlocks%2C+Memory+Management%2C+Virtual+Memory%2C+File+Systems+and+Protection%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

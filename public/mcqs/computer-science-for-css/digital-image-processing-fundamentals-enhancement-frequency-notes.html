@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Image Processing: Fundamentals, Enhancement, Frequency Domain, Restoration, Colour, Morphology, Segmentation, Features and Compression: CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Digital Image Processing: Fundamentals, Enhancement, Frequency Domain, Restoration, Colour, Morphology, Segmentation, Features and Compression: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/digital-image-processing-fundamentals-enhancement-frequency-notes">
+<meta property="og:title" content="Digital Image Processing: Fundamentals, Enhancement, Frequency Domain, Restoration, Colour, Morphology, Segmentation, Features and Compression: CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Digital Image Processing: Fundamentals, Enhancement, Frequency Domain, Restoration, Colour, Morphology, Segmentation, Features and Compression: code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/digital-image-processing-fundamentals-enhancement-frequency-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Digital Image Processing: Fundamentals, Enhancement, Frequency Domain, Restoration, Colour, Morphology, Segmentation, Features and Compression: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="digital-image-processing-fundamentals-enhancement-frequency.html#testmount">Test yourself</a><a class="btn ghost" href="digital-image-processing-fundamentals-enhancement-frequency.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="digital-images-and-their-uses-image-formation-sampling-and-q">Digital Images and their Uses; Image Formation, Sampling and Quantization; Resolution, Grey Levels and Dynamic Range; Image Size and Transmission Time; Bit-Plane Slicing; Geometric Transformations (Translation, Scaling, Rotation); Intensity Transformations; Histogram Processing: Equalization and Matching; Spatial Filtering: Smoothing and Sharpening; the Frequency Domain and the Fourier Transform; Restoration and the Wiener Filter; Colour Models and Colour Processing; Morphological Image Processing; Segmentation and Edge Detection (Sobel, LoG, Canny); Features (SIFT); Image Compression and Redundancy; OCR and Applications</h2><h3>Introduction</h3><p>Digital image processing is the most technical topic of Section B of Paper II and has been set every year since 2016. In 2024 the paper asked for the time to transmit a 1024 × 1024 image with 256 levels at 56K and 750K baud and the effect on the histogram of setting the lower-order or higher-order bit planes to zero; in 2025, coding, spatial and temporal redundancy, translation and scaling with the bits needed for a 256 × 256 image with 32 grey levels, and histogram equalization; in 2026, the mathematics and uses of dilation, erosion, opening and closing, and edge detectors under noise, texture and illumination. MCQs test dynamic range, saturation, SIFT, OCR, the Wiener filter, blurring, quantization, histogram matching, equalization of colour channels, the Fourier shift property, opening and the LoG operator. This section follows Gonzalez and Woods.<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li>A <strong>digital image</strong> f(x, y) is a two-dimensional array of <strong>pixels</strong>; each value is an intensity (grey level) or a colour vector.</li>
+<li><strong>Sampling</strong> digitizes the coordinates (spatial resolution); <strong>quantization</strong> digitizes the amplitude values (intensity resolution) (MCQ of 2025).</li>
+<li><strong>Storage:</strong> b = M × N × k bits for an M × N image with 2<sup>k</sup> grey levels; a 256 × 256 image with 32 levels (k = 5) needs <strong>327,680 bits</strong> (40,960 bytes).</li>
+<li><strong>Dynamic range:</strong> the range of grey levels (or the ratio of maximum to minimum measurable intensity) an image or system can represent (MCQ of 2024, keyed “range of grey-scale values”).</li>
+<li><strong>Histogram equalization</strong> spreads intensities to approach a uniform histogram with the transformation s = (L − 1) × CDF(r); <strong>histogram matching</strong> (specification) produces an image with a <strong>specified histogram</strong> (MCQ of 2025).</li>
+<li><strong>Smoothing</strong> (averaging, Gaussian, median) blurs and reduces noise; blurring is used to remove small details before object extraction, a <strong>gross representation</strong> of objects (MCQ of 2025); <strong>sharpening</strong> uses derivatives (Laplacian, gradient, unsharp masking).</li>
+<li><strong>Fourier transform:</strong> a spatial <strong>shift</strong> changes only the <strong>phase</strong> of the transform (phase modulation), not its magnitude (MCQ of 2026).</li>
+<li>The <strong>Wiener filter</strong> minimises the <strong>mean square (quadratic) error</strong> between the restored and true images (MCQ of 2024).</li>
+<li><strong>Colour:</strong> RGB, CMY(K), HSI; <strong>saturation</strong> measures how much a pure colour is diluted by white light (MCQ of 2024); separate equalization of the R, G and B channels causes <strong>colour distortion</strong> (MCQ of 2026).</li>
+<li><strong>Morphology:</strong> dilation, erosion, <strong>opening</strong> (erosion then dilation: removes thin protrusions and small objects, MCQ of 2026), closing (fills narrow gaps and small holes).</li>
+<li><strong>Edge detection:</strong> Sobel (gradient), <strong>Laplacian of Gaussian</strong> (smoothing plus second derivative, zero crossings, MCQ of 2026), <strong>Canny</strong> (optimal: smoothing, gradient, non-maximum suppression, hysteresis).</li>
+<li><strong>SIFT</strong> identifies and describes local features invariant to scale and rotation (MCQ of 2024).</li>
+<li><strong>Redundancy</strong> in images: coding, spatial (interpixel), temporal (in video), psychovisual (irrelevant information).</li>
+</ul><h3>1. Digital Images and Applications</h3><p><strong>Image processing</strong> spans low-level processes (noise reduction, contrast enhancement, sharpening: image in, image out), mid-level (segmentation, description, classification of objects) and high-level (understanding scenes: computer vision). <strong>Applications:</strong> medical imaging (X-ray, CT, MRI, ultrasound), remote sensing (SUPARCO satellite images, crop monitoring, flood mapping), industrial inspection, document processing and OCR (NADRA forms, bank cheques), biometrics (fingerprints, face recognition, iris), traffic (number plate recognition in Safe City projects), astronomy, microscopy, entertainment and photography (filters, HDR), autonomous vehicles.</p><p><strong>The electromagnetic spectrum</strong> supplies images from gamma rays (nuclear medicine), X-rays, ultraviolet, visible and infrared (remote sensing, thermal), microwaves (radar) to radio (MRI); also ultrasound and electron beams.</p><h3>2. Image Formation, Sampling and Quantization</h3><p>A sensor produces a continuous image f(x, y) = i(x, y) × r(x, y) (illumination times reflectance). To digitize it: <strong>sampling</strong> takes values at a grid of M × N points (it digitizes the <strong>coordinates</strong>); <strong>quantization</strong> maps each sample amplitude to one of L = 2<sup>k</sup> discrete levels (it digitizes the <strong>amplitude</strong> values) (MCQ of 2025, B). <strong>Spatial resolution</strong> (pixels per unit distance, dots per inch) limits detail; too few samples cause <strong>aliasing</strong> (jagged edges, moiré patterns) and checkerboard effects. <strong>Intensity resolution</strong> (number of levels) limits smoothness; too few levels cause <strong>false contouring</strong> (visible bands in smooth regions), usually noticeable below about 16 to 32 levels.</p><p><strong>Neighbours and connectivity:</strong> 4-neighbours (up, down, left, right), 8-neighbours (with diagonals); 4-, 8- and m-adjacency; distance measures Euclidean, city-block (D₄) and chessboard (D₈).</p><h3>3. Image Size, Dynamic Range and Transmission Time</h3><p><strong>Bits to store an image:</strong> b = M × N × k.</p><p><strong>Bits for a 256 × 256 image with 32 grey levels (2025, Q.7(b)).</strong> 32 = 2<sup>5</sup>, so k = 5 bits per pixel:</p><p>b = 256 × 256 × 5 = 327,680 bits = 40,960 bytes = 40 KB</p><p><strong>Transmission time of a 1024 × 1024 image with 256 levels (2024, Q.7(a)).</strong> 256 = 2<sup>8</sup>, so each pixel takes 8 bits. In the classic Gonzalez and Woods problem, transmission is asynchronous: each 8-bit pixel is sent in a packet with a start bit and a stop bit, so 10 bits per pixel, and the modem sends one bit per baud.</p><p>Total bits = 1024 × 1024 × 10 = 10,485,760 bits</p><p>At 56K baud: 10,485,760 ÷ 56,000 ≈ 187.2 s ≈ 3.1 minutes</p><p>At 750K baud: 10,485,760 ÷ 750,000 ≈ 14.0 s</p><p>(Without start and stop bits, 8,388,608 bits would take about 149.8 s and 11.2 s.)</p><p><strong>Dynamic range.</strong> The dynamic range of an imaging system is the ratio of the maximum measurable intensity (saturation) to the minimum detectable level (set by noise); in an image it is the span between the darkest and brightest levels. The MCQ of 2024 keys “the range of grey-scale values” (C); “maximum and minimum image values” (B) describes the same idea, so the key is doubtful. <strong>Contrast</strong> is the difference between the highest and lowest intensities in an image.</p><h3>4. Bit-Plane Slicing and the Histogram (2024, Q.7(b), (c))</h3><p class="inl">An 8-bit image can be split into 8 <strong>bit planes</strong>: plane 7 (the most significant bit, MSB) holds the highest-order bit of each pixel and carries most of the visual information; plane 0 (the least significant bit, LSB) looks like noise. Applications: compression, watermarking and steganography (hide data in LSBs), analysis of the importance of each bit.</p><p><strong>Effect of setting the lower-order bit planes to zero.</strong> If planes 0 to j − 1 are set to zero, every pixel value r becomes r − (r mod 2<sup>j</sup>): values are rounded down to multiples of 2<sup>j</sup>. The histogram therefore keeps its overall shape and spread, but the counts of each group of 2<sup>j</sup> adjacent levels collapse onto one level: the histogram becomes <strong>sparse</strong>, with spikes at multiples of 2<sup>j</sup> (0, 2<sup>j</sup>, 2 × 2<sup>j</sup>, …) separated by gaps, and it shifts slightly toward darker values (by up to 2<sup>j</sup> − 1). Example: with the four lowest planes zeroed, only 16 levels remain (0, 16, 32, …, 240): the image looks almost the same but shows false contouring in smooth areas.</p><p><strong>Effect of setting the higher-order bit planes to zero.</strong> If planes j to 7 are set to zero, every value becomes r mod 2<sup>j</sup>: only values from 0 to 2<sup>j</sup> − 1 remain. The histogram is <strong>compressed into the low (dark) end</strong> of the scale, and segments of the original histogram are folded on top of one another (for example, if only the MSB is zeroed, levels 128 to 255 map onto 0 to 127, so the upper half of the histogram is added onto the lower half). The image becomes darker and loses most of its large-scale structure, which lives in the high-order planes; the result looks like a noisy, low-contrast texture.</p><h3>5. Geometric Transformations (2025, Q.7(b))</h3><p>Geometric transformations move pixels; in <strong>homogeneous coordinates</strong> each is a 3 × 3 matrix applied to [x, y, 1]ᵀ, and new pixel values are found by <strong>interpolation</strong> (nearest neighbour, bilinear, bicubic), usually by <strong>inverse mapping</strong> (for each output pixel, find its source position).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Transformation</strong></th>
+<th><strong>Equations</strong></th>
+<th><strong>Matrix (rows separated by semicolons)</strong></th>
+</tr>
+<tr>
+<th>Translation by (t<sub>x</sub>, t<sub>y</sub>)</th>
+<th>x′ = x + t<sub>x</sub>; y′ = y + t<sub>y</sub></th>
+<th>[1 0 t<sub>x</sub>; 0 1 t<sub>y</sub>; 0 0 1]</th>
+</tr>
+<tr>
+<th>Scaling by (s<sub>x</sub>, s<sub>y</sub>)</th>
+<th>x′ = s<sub>x</sub> x; y′ = s<sub>y</sub> y</th>
+<th>[s<sub>x</sub> 0 0; 0 s<sub>y</sub> 0; 0 0 1]</th>
+</tr>
+<tr>
+<th>Rotation by θ</th>
+<th>x′ = x cos θ − y sin θ; y′ = x sin θ + y cos θ</th>
+<th>[cos θ −sin θ 0; sin θ cos θ 0; 0 0 1]</th>
+</tr>
+<tr>
+<th>Shear (horizontal)</th>
+<th>x′ = x + s<sub>h</sub> y; y′ = y</th>
+<th>[1 s<sub>h</sub> 0; 0 1 0; 0 0 1]</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><em>Example:</em> translate the pixel (10, 20) by (5, −3): (15, 17). Scale the same pixel by 2 in both directions: (20, 40); a 256 × 256 image scaled by 2 becomes 512 × 512, and the new pixels between originals are filled by interpolation (bilinear avoids the blockiness of nearest neighbour). Transformations compose by matrix multiplication (scale about a point = translate to the origin, scale, translate back).</p><h3>6. Intensity Transformations</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Transformation</strong></th>
+<th><strong>Formula</strong></th>
+<th><strong>Use</strong></th>
+</tr>
+<tr>
+<th>Negative</th>
+<th>s = L − 1 − r</th>
+<th>Enhance white detail in dark regions (mammograms)</th>
+</tr>
+<tr>
+<th>Log</th>
+<th>s = c log(1 + r)</th>
+<th>Expand dark values, compress bright ones (Fourier spectra)</th>
+</tr>
+<tr>
+<th>Power-law (gamma)</th>
+<th>s = c r<sup>γ</sup></th>
+<th>Gamma correction for displays; γ &lt; 1 brightens, γ &gt; 1 darkens</th>
+</tr>
+<tr>
+<th>Contrast stretching</th>
+<th>Piecewise linear</th>
+<th>Expand a narrow range to the full range</th>
+</tr>
+<tr>
+<th>Thresholding</th>
+<th>s = L − 1 if r &gt; T, else 0</th>
+<th>Binary images</th>
+</tr>
+<tr>
+<th>Intensity-level slicing</th>
+<th>Highlight a range of levels</th>
+<th>Highlight features (blood vessels)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>7. Histogram Processing</h3><p>The <strong>histogram</strong> h(r<sub>k</sub>) = n<sub>k</sub> counts pixels with level r<sub>k</sub>; normalised p(r<sub>k</sub>) = n<sub>k</sub> ÷ MN. Dark images have histograms bunched at the low end, bright images at the high end, low-contrast images in a narrow band, high-contrast images spread across the range.</p><p><strong>Histogram equalization (2025, Q.7(c)).</strong> <em>Purpose:</em> improve contrast automatically by a spread of intensities so that the output histogram is approximately uniform. <em>Process:</em> (1) compute the histogram and the probabilities p(r<sub>j</sub>); (2) compute the cumulative distribution; (3) map each level by</p><p>s<sub>k</sub> = (L − 1) × Σ<sub>j = 0</sub><sup>k</sup> p(r<sub>j</sub>), rounded to the nearest integer</p><p>(4) replace every pixel of level r<sub>k</sub> by s<sub>k</sub>. <em>Worked example (Gonzalez and Woods):</em> a 64 × 64 image (MN = 4,096) with L = 8 levels:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>r<sub>k</sub></strong></th>
+<th><strong>n<sub>k</sub></strong></th>
+<th><strong>p(r<sub>k</sub>)</strong></th>
+<th><strong>7 × CDF</strong></th>
+<th><strong>s<sub>k</sub></strong></th>
+</tr>
+<tr>
+<th>0</th>
+<th>790</th>
+<th>0.19</th>
+<th>1.35</th>
+<th>1</th>
+</tr>
+<tr>
+<th>1</th>
+<th>1,023</th>
+<th>0.25</th>
+<th>3.10</th>
+<th>3</th>
+</tr>
+<tr>
+<th>2</th>
+<th>850</th>
+<th>0.21</th>
+<th>4.55</th>
+<th>5</th>
+</tr>
+<tr>
+<th>3</th>
+<th>656</th>
+<th>0.16</th>
+<th>5.67</th>
+<th>6</th>
+</tr>
+<tr>
+<th>4</th>
+<th>329</th>
+<th>0.08</th>
+<th>6.23</th>
+<th>6</th>
+</tr>
+<tr>
+<th>5</th>
+<th>245</th>
+<th>0.06</th>
+<th>6.65</th>
+<th>7</th>
+</tr>
+<tr>
+<th>6</th>
+<th>122</th>
+<th>0.03</th>
+<th>6.86</th>
+<th>7</th>
+</tr>
+<tr>
+<th>7</th>
+<th>81</th>
+<th>0.02</th>
+<th>7.00</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>The output levels 1, 3, 5, 6 and 7 hold 790, 1,023, 850, 985 and 448 pixels: spread over the range though not perfectly flat (discrete levels cannot be split). <em>Uses:</em> medical X-rays, satellite images, underexposed photographs, preprocessing for recognition. <em>Limits:</em> may amplify noise and give unnatural looks; <strong>adaptive histogram equalization</strong> (CLAHE) works on local tiles with a clip limit. <strong>Histogram matching</strong> (specification) maps the image so that its histogram follows a specified shape rather than a flat one (MCQ of 2025, C).</p><h3>8. Spatial Filtering</h3><p>A filter (mask, kernel) slides over the image; each output pixel is a function of its neighbourhood: <strong>correlation</strong> (Σ w(s, t) f(x + s, y + t)) or <strong>convolution</strong> (with the kernel rotated by 180°).</p><p><strong>Smoothing (low-pass) filters:</strong> box (averaging) filter (each weight 1/9 for 3 × 3); weighted average and <strong>Gaussian</strong> filters; <strong>median</strong> filter (non-linear: replaces each pixel by the median of its neighbours; removes salt-and-pepper noise while it preserves edges). <strong>Blurring</strong> is used to reduce noise and to remove small details before the extraction of large objects, which gives a <strong>gross representation</strong> of the objects of interest (MCQ of 2025, B).</p><p><strong>Sharpening (high-pass) filters:</strong> the <strong>Laplacian</strong> ∇²f = ∂²f/∂x² + ∂²f/∂y², with masks [0 1 0; 1 −4 1; 0 1 0] or [1 1 1; 1 −8 1; 1 1 1]; sharpened image g = f − c∇²f; <strong>unsharp masking</strong> and <strong>high-boost</strong> filtering (subtract a blurred copy and add the difference back); first-derivative <strong>gradient</strong> operators (part 12).</p><h3>9. The Frequency Domain</h3><p class="inl">The <strong>two-dimensional discrete Fourier transform</strong> of an M × N image:</p><p>F(u, v) = Σ<sub>x = 0</sub><sup>M − 1</sup> Σ<sub>y = 0</sub><sup>N − 1</sup> f(x, y) e<sup>−j2π(ux/M + vy/N)</sup></p><p>computed by the <strong>FFT</strong> in O(MN log MN). Low frequencies represent slow variations (overall shading), high frequencies edges and noise. <strong>Properties:</strong> separability; periodicity; conjugate symmetry; <strong>translation (shift)</strong>: f(x − x₀, y − y₀) ⇔ F(u, v) e<sup>−j2π(ux₀/M + vy₀/N)</sup>, so a spatial shift multiplies the transform by a linear phase term: the <strong>magnitude spectrum is unchanged and only the phase changes</strong> (phase modulation) (MCQ of 2026, A); rotation of the image rotates the spectrum by the same angle; the <strong>convolution theorem</strong>: convolution in space equals multiplication in frequency.</p><p><strong>Filtering:</strong> g = IDFT[H(u, v) F(u, v)]. Low-pass filters (<strong>ideal</strong>, which causes ringing; <strong>Butterworth</strong>; <strong>Gaussian</strong>, no ringing) smooth; high-pass filters sharpen; band-reject and notch filters remove periodic noise (scan lines, interference).</p><h3>10. Restoration and the Wiener Filter</h3><p><strong>Degradation model:</strong> g(x, y) = h(x, y) ∗ f(x, y) + η(x, y), or G = HF + N in frequency. <strong>Noise models:</strong> Gaussian, Rayleigh, Erlang, exponential, uniform, impulse (salt-and-pepper). <strong>Spatial filters for noise:</strong> arithmetic, geometric, harmonic and contraharmonic means; median, max, min, midpoint; adaptive filters. <strong>Inverse filtering</strong> F̂ = G ÷ H amplifies noise where H is small. The <strong>Wiener filter</strong> (minimum mean square error filter):</p><p>F̂(u, v) = [H*(u, v) ÷ (|H(u, v)|² + S_η(u, v) ÷ S_f(u, v))] G(u, v)</p><p>It finds the estimate f̂ that <strong>minimises the mean square (quadratic) error</strong> E{(f − f̂)²} (MCQ of 2024, B); it is a statistical (stochastic) filter, not a deterministic algorithm, and uses no cross-entropy. When the noise-to-signal ratio is unknown, a constant K replaces it. <strong>Constrained least squares</strong> filtering and blind deconvolution are alternatives.</p><h3>11. Colour Models and Colour Processing</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Model</strong></th>
+<th><strong>Components</strong></th>
+<th><strong>Use</strong></th>
+</tr>
+<tr>
+<th>RGB</th>
+<th>Red, green, blue (additive)</th>
+<th>Displays, cameras</th>
+</tr>
+<tr>
+<th>CMY and CMYK</th>
+<th>Cyan, magenta, yellow (subtractive), plus black</th>
+<th>Printing</th>
+</tr>
+<tr>
+<th>HSI (and HSV)</th>
+<th>Hue (dominant wavelength, the colour itself), saturation (purity: the degree to which a pure colour is diluted by white light, MCQ of 2024, B), intensity or value (brightness)</th>
+<th>Human description of colour; processing intensity separately from colour</th>
+</tr>
+<tr>
+<th>YCbCr and YUV</th>
+<th>Luminance and two chrominance components</th>
+<th>Video and JPEG compression (chroma subsampling)</th>
+</tr>
+<tr>
+<th>L*a*b*</th>
+<th>Perceptually uniform</th>
+<th>Colour management, colour difference</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Pseudocolour</strong> assigns colours to grey levels (thermal images). <strong>Full-colour processing</strong> can treat each RGB channel separately or the colour vector as a whole. <strong>Histogram equalization of each RGB channel independently</strong> changes the ratios among the channels and so the hues, which causes <strong>colour distortion</strong> from channel imbalance (MCQ of 2026, C); the correct method is to convert to HSI (or YCbCr), equalize only the intensity (luminance) component and convert back, which preserves hue and saturation.</p><h3>12. Morphological Image Processing (2026, Q.7)</h3><p><strong>Mathematical foundations.</strong> Morphology treats a binary image as a set A of foreground pixel coordinates in Z² and probes it with a small set B, the <strong>structuring element</strong> (a 3 × 3 square, a disk, a line), using set operations: translation (B)_z = { b + z : b ∈ B }, reflection B̂ = { −b : b ∈ B }, complement and difference.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Operation</strong></th>
+<th><strong>Definition</strong></th>
+<th><strong>Effect</strong></th>
+</tr>
+<tr>
+<th>Dilation</th>
+<th>A ⊕ B = { z : (B̂)_z ∩ A ≠ ∅ }: all positions where the reflected element touches A</th>
+<th>Grows objects; fills small holes and gaps; joins broken parts</th>
+</tr>
+<tr>
+<th>Erosion</th>
+<th>A ⊖ B = { z : (B)_z ⊆ A }: all positions where the element fits entirely inside A</th>
+<th>Shrinks objects; removes small objects and thin connections</th>
+</tr>
+<tr>
+<th>Opening</th>
+<th>A ∘ B = (A ⊖ B) ⊕ B: erosion followed by dilation; the union of all translates of B that fit in A</th>
+<th>Smooths contours, breaks narrow isthmuses, removes thin protrusions and small objects (MCQ of 2026, B), while large shapes keep their size</th>
+</tr>
+<tr>
+<th>Closing</th>
+<th>A • B = (A ⊕ B) ⊖ B: dilation followed by erosion</th>
+<th>Fuses narrow breaks, fills small holes and narrow gaps in contours (closing, not opening, fills gaps)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Properties:</strong> dilation is commutative and associative; erosion and dilation are <strong>duals</strong> with respect to complement and reflection: (A ⊖ B)ᶜ = Aᶜ ⊕ B̂; opening and closing are duals; both are <strong>idempotent</strong> (opening applied twice equals opening applied once); A ∘ B ⊆ A ⊆ A • B. <strong>Derived operations:</strong> boundary extraction β(A) = A − (A ⊖ B); hole filling; connected component extraction; hit-or-miss transform for shape detection; thinning, thickening and skeletons; morphological gradient (dilation − erosion); <strong>top-hat</strong> (A − A ∘ B, to correct uneven illumination) and black-hat. <strong>Grey-scale morphology</strong> uses max (dilation) and min (erosion) over the neighbourhood.</p><p><strong>Evaluation in document analysis.</strong> Preprocessing of scanned pages for OCR: <strong>opening</strong> removes speckle noise and small dots; <strong>closing</strong> repairs broken strokes of characters and joins fragments; dilation with a horizontal structuring element merges characters into words and lines for layout analysis (text line and block detection); top-hat corrects uneven background from poor scanning; thinning gives skeletons for character recognition; hit-or-miss detects specific symbols. <em>Limits:</em> the size and shape of the structuring element must match the font size; excessive closing merges adjacent characters, excessive opening erases thin strokes (dots of i, Urdu diacritics, which are small and close to letters).</p><p><strong>Evaluation in medical image preprocessing.</strong> Removal of small noise and artefacts by opening; filling holes in segmented organs and lesions by closing; separation of cells in contact (erosion, distance transform with watershed); extraction of boundaries of tumours and vessels; top-hat to enhance small bright structures (microcalcifications in mammograms, vessels in retinal images) against an uneven background; skull stripping in brain MRI. <em>Strengths:</em> simple, fast, shape-based, interpretable. <em>Weaknesses:</em> sensitive to the choice of structuring element and to noise; may distort fine anatomical detail; usually combined with filtering, thresholding and learning methods.</p><h3>13. Segmentation and Edge Detection</h3><p><strong>Segmentation</strong> divides an image into regions or objects, based on <strong>discontinuity</strong> (points, lines, edges) or <strong>similarity</strong> (thresholding, region growing, splitting and merging, clustering, watershed).</p><p><strong>Derivatives.</strong> First derivatives (gradient) give thick edges and respond to ramps; second derivatives (Laplacian) give double responses, zero crossings at edges and strong sensitivity to noise.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Detector</strong></th>
+<th><strong>Method</strong></th>
+<th><strong>Behaviour</strong></th>
+</tr>
+<tr>
+<th>Roberts, Prewitt</th>
+<th>2 × 2 and 3 × 3 gradient masks</th>
+<th>Simple; noise-sensitive (Roberts most)</th>
+</tr>
+<tr>
+<th>Sobel</th>
+<th>3 × 3 masks Gx = [−1 0 1; −2 0 2; −1 0 1] and Gy (its transpose), magnitude √(Gx² + Gy²), direction atan(Gy ÷ Gx)</th>
+<th>Built-in smoothing by the 1-2-1 weights; fast; thick edges; moderate noise robustness; fixed threshold struggles with uneven illumination</th>
+</tr>
+<tr>
+<th>Laplacian</th>
+<th>Second derivative mask</th>
+<th>Isotropic; very sensitive to noise; double edges; no direction</th>
+</tr>
+<tr>
+<th>Laplacian of Gaussian (LoG, Marr-Hildreth)</th>
+<th>Smooth with a Gaussian of scale σ, then apply the Laplacian; edges at zero crossings</th>
+<th>Localizes edges by a combination of smoothing and second-order derivatives (MCQ of 2026, C); scale chosen by σ; closed contours; may give spurious edges and round corners; approximated by difference of Gaussians</th>
+</tr>
+<tr>
+<th>Canny (1986)</th>
+<th>(1) Gaussian smoothing; (2) gradient magnitude and direction (Sobel); (3) non-maximum suppression to thin edges to one pixel; (4) double thresholding and hysteresis to keep strong edges and weak edges connected to them</th>
+<th>Designed for good detection, good localization and a single response; best overall accuracy; parameters σ and two thresholds; more computation</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Response to noise, texture and illumination (2026, Q.8).</strong> <em>Noise:</em> derivatives amplify high-frequency noise; the small built-in smoothing of Sobel helps only a little; the plain Laplacian is worst; LoG and Canny control noise with Gaussian smoothing (larger σ suppresses more noise but blurs fine edges and shifts corners); the hysteresis of Canny rejects isolated noisy responses. <em>Texture:</em> fine textures (fabric, grass, trabecular bone) produce many small gradients that detectors mark as edges; LoG at a coarse scale and Canny with higher thresholds suppress texture edges, but no linear detector separates texture boundaries from object boundaries well; texture-based segmentation (filter banks, local binary patterns) or learned detectors are needed. <em>Illumination variation:</em> gradual shading creates weak gradients that fixed thresholds may treat as edges or that hide real edges in dark regions; gradient-based detectors respond to absolute contrast, so shadows produce false edges; remedies are illumination normalisation (homomorphic filtering, top-hat, local contrast normalisation) and adaptive or hysteresis thresholds (Canny copes best).</p><p><strong>Boundary localization accuracy.</strong><sup><a href="#fn2" id="fr2">2</a></sup> Sobel gives thick edges two or three pixels wide unless thinned, and its fixed thresholds break edges; LoG locates edges at zero crossings with sub-pixel accuracy in principle, but smoothing displaces edges at corners and junctions and creates false zero crossings in noisy regions; Canny gives thin, connected edges at the gradient maximum with the best localization in most benchmarks, at higher cost. <strong>Order of merit:</strong> for accurate boundaries in noisy images, Canny; for fast, simple tasks with good lighting, Sobel; for scale-space analysis and closed contours, LoG.</p><p><strong>Other segmentation methods.</strong> <strong>Hough transform</strong> finds lines (ρ = x cos θ + y sin θ) and circles from edge points by voting. <strong>Thresholding:</strong> global (the Otsu method maximises between-class variance), adaptive (local thresholds for uneven lighting). <strong>Region growing</strong> from seeds by similarity; <strong>split and merge</strong> with quadtrees; <strong>watershed</strong> on the gradient (with markers to avoid over-segmentation); <strong>clustering</strong> (k-means); active contours (snakes); and deep learning (U-Net for medical segmentation).</p><h3>14. Features and Recognition</h3><p><strong>SIFT</strong> (scale-invariant feature transform, David Lowe, 1999 and 2004)<sup><a href="#fn3" id="fr3">3</a></sup> <strong>identifies and describes local features</strong> (keypoints) that are invariant to scale and rotation and robust to illumination change: (1) scale-space extrema of the difference of Gaussians; (2) keypoint localization (reject low contrast and edge responses); (3) orientation assignment from gradient histograms; (4) a 128-dimensional descriptor from gradient orientations in a 16 × 16 neighbourhood (MCQ of 2024, C). Uses: image matching and stitching (panoramas), object recognition, 3D reconstruction. Related: SURF, ORB (free and fast), HOG (pedestrian detection), Harris corners.</p><p><strong>Optical character recognition</strong> can be done with deterministic algorithms (template matching, feature extraction with classifiers, neural networks after training); non-deterministic algorithms are not required (MCQ of 2024, B). The pipeline: scanning, binarization (thresholding), noise removal (morphology), skew correction, segmentation into lines, words and characters, feature extraction, classification, and post-processing with dictionaries. Urdu Nastaliq OCR is hard because of the diagonal baseline, ligatures and overlapping characters; recent systems use deep learning (CNN with LSTM and CTC).</p><h3>15. Image Compression</h3><p><strong>Redundancy in images (2025, Q.7(a)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Redundancy</strong></th>
+<th><strong>Sense</strong></th>
+<th><strong>Removed By</strong></th>
+</tr>
+<tr>
+<th>Coding redundancy</th>
+<th>Codes use more bits than needed when some levels are much more frequent than others (8 bits for every pixel regardless of probability)</th>
+<th>Variable-length coding: Huffman, arithmetic coding</th>
+</tr>
+<tr>
+<th>Spatial (interpixel) redundancy</th>
+<th>Adjacent pixels are correlated, so each pixel is largely predictable from its neighbours (smooth regions, runs of equal values)</th>
+<th>Run-length coding, predictive (differential) coding, transform coding (DCT, wavelets), LZW</th>
+</tr>
+<tr>
+<th>Temporal redundancy</th>
+<th>Successive video frames are very similar</th>
+<th>Motion estimation and compensation, inter-frame coding (P and B frames in MPEG and H.264)</th>
+</tr>
+<tr>
+<th>Psychovisual (irrelevant information)</th>
+<th>Details the human eye cannot perceive (fine colour detail, high frequencies)</th>
+<th>Quantization in lossy coding: chroma subsampling, coarse quantization of DCT coefficients in JPEG</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Measures:</strong> compression ratio C = b ÷ b′ (original bits ÷ compressed bits); relative redundancy R = 1 − 1/C; entropy H = −Σ p log₂ p (minimum average bits per pixel for lossless coding of independent symbols); fidelity by RMS error and PSNR.</p><p><strong>Lossless methods:</strong> Huffman, arithmetic, LZW (GIF, TIFF), run-length (fax), predictive coding; PNG (DEFLATE). <strong>Lossy methods:</strong> <strong>JPEG</strong>: convert to YCbCr and subsample chroma, divide into 8 × 8 blocks, apply the <strong>DCT</strong>, quantize coefficients with a quantization table (the main loss), zigzag scan, run-length and Huffman code; ratios of 10:1 to 20:1 with little visible loss; <strong>JPEG 2000</strong> uses wavelets; video codecs MPEG-2, H.264/AVC, H.265/HEVC, AV1 add motion compensation.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Levels of processing and applications; electromagnetic spectrum.</p>
+<p>- Sampling digitizes coordinates, quantization amplitude (MCQ of 2025); aliasing and false contouring.</p>
+<p>- b = M × N × k; 256 × 256 with 32 levels needs 327,680 bits (2025 Q.7(b)); transmission at 56K and 750K baud: about 187 s and 14 s (2024 Q.7(a)); dynamic range (MCQ of 2024, doubtful).</p>
+<p>- Bit planes: low planes set to zero make a sparse histogram; high planes set to zero compress it into the dark end (2024 Q.7(b), (c)).</p>
+<p>- Translation and scaling matrices (2025 Q.7(b)).</p>
+<p>- Intensity transformations; histogram equalization with worked example (2025 Q.7(c)); histogram matching (MCQ of 2025).</p>
+<p>- Smoothing and blurring for gross representation (MCQ of 2025); median; Laplacian sharpening.</p>
+<p>- DFT; a shift changes only phase (MCQ of 2026); frequency filters.</p>
+<p>- Restoration; Wiener filter minimises mean square error (MCQ of 2024).</p>
+<p>- Colour models; saturation (MCQ of 2024); per-channel equalization distorts colour (MCQ of 2026).</p>
+<p>- Morphology: definitions, duality, opening removes thin protrusions (MCQ of 2026); uses in documents and medicine (2026 Q.7).</p>
+<p>- Edge detectors; LoG (MCQ of 2026); Sobel, LoG and Canny under noise, texture and illumination (2026 Q.8); Hough; Otsu; watershed.</p>
+<p>- SIFT (MCQ of 2024); OCR with deterministic algorithms (MCQ of 2024).</p>
+<p>- Redundancy types (2025 Q.7(a)); compression measures; JPEG.</p>
+<p><strong>Remember:</strong> <em>in image numericals state bits per pixel first, and in morphology answers give the set definitions and a small 0-1 matrix example.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>Transmission time; bit planes and histograms</strong> (2024 P-II, Q.7): parts 3 and 4.</li>
+<li><strong>Redundancy; translation, scaling and image size; histogram equalization</strong> (2025 P-II, Q.7): parts 15, 5, 3 and 7.</li>
+<li><strong>Morphology: foundations and uses</strong> (2026 P-II, Q.7): part 12.</li>
+<li><strong>Edge detection under noise, texture and illumination</strong> (2026 P-II, Q.8): part 13.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The assumption of start and stop bits in the transmission problem follows the Gonzalez and Woods textbook problem from memory.</li>
+<li>The key of the MCQ on dynamic range (2024), which is doubtful.</li>
+<li>The dates of Canny, SIFT and the JPEG ratios.</li>
+<li>The histogram equalization table was recomputed by program; the rounded values of 7 × CDF give the same s<sub>k</sub> as the textbook.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>R. C. Gonzalez and R. E. Woods, Digital Image Processing, 4th edition (Pearson, 2018).</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>J. Canny, “A Computational Approach to Edge Detection”, IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 8, no. 6 (1986); D. Marr and E. Hildreth, “Theory of Edge Detection”, Proceedings of the Royal Society of London B, vol. 207 (1980).</em> <a href="#fr2" aria-label="Back">↩</a></li><li id="fn3"><em>D. G. Lowe, “Distinctive Image Features from Scale-Invariant Keypoints”, International Journal of Computer Vision, vol. 60, no. 2 (2004).</em> <a href="#fr3" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="digital-image-processing-fundamentals-enhancement-frequency.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="database-systems-models-er-design-relational-algebra-sql-notes.html">‹ Database Systems: Models, ER Design, Rel…</a><a class="btn" href="web-engineering-and-technologies-architecture-http-html-css-notes.html">Web Engineering and Technologies: Archit… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Fdigital-image-processing-fundamentals-enhancement-frequency-notes.html&amp;t=Digital+Image+Processing%3A+Fundamentals%2C+Enhancement%2C+Frequency+Domain%2C+Restoration%2C+Colour%2C+Morphology%2C+Segmentation%2C+Features+and+Compression%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

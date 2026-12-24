@@ -73,7 +73,7 @@
   "accept": [
    "53.7"
   ],
-  "re": "(?:highest|record)[^.]{0,50}temperature[^.]{0,80}?\\b(5[0-9](?:\\.[0-9])?)\\s?°?\\s?C",
+  "re": "(?:highest|\\brecord\\b)[^.]{0,50}temperature[^.]{0,80}?\\b(5[0-9](?:\\.[0-9])?)\\s?°?\\s?C",
   "source": "PMD/WMO: Turbat, 28 May 2017"
  },
  {

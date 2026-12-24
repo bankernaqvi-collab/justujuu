@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algorithms: Analysis, Recursion, Sorting, Searching, Design Paradigms, Graph Algorithms, Heuristic Search, Genetic Algorithms and Encryption (DES, RSA): CSS Computer Science Notes | Justujuu</title>
+<meta name="description" content="CSS Computer Science notes on Algorithms: Analysis, Recursion, Sorting, Searching, Design Paradigms, Graph Algorithms, Heuristic Search, Genetic Algorithms and Encryption (DES, RSA): code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/computer-science-for-css/algorithms-analysis-recursion-sorting-searching-design-notes">
+<meta property="og:title" content="Algorithms: Analysis, Recursion, Sorting, Searching, Design Paradigms, Graph Algorithms, Heuristic Search, Genetic Algorithms and Encryption (DES, RSA): CSS Computer Science Notes | Justujuu">
+<meta property="og:description" content="CSS Computer Science notes on Algorithms: Analysis, Recursion, Sorting, Searching, Design Paradigms, Graph Algorithms, Heuristic Search, Genetic Algorithms and Encryption (DES, RSA): code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/computer-science-for-css/algorithms-analysis-recursion-sorting-searching-design-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
+<h1>Algorithms: Analysis, Recursion, Sorting, Searching, Design Paradigms, Graph Algorithms, Heuristic Search, Genetic Algorithms and Encryption (DES, RSA): Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
+<div class="btns"><a class="btn red" href="algorithms-analysis-recursion-sorting-searching-design.html#testmount">Test yourself</a><a class="btn ghost" href="algorithms-analysis-recursion-sorting-searching-design.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 24 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="algorithms-and-their-properties-time-and-space-complexity-as">Algorithms and their Properties; Time and Space Complexity; Asymptotic Notation (O, Ω, Θ, o); Recurrences and the Master Theorem; Recursion and the Fibonacci Example; Searching: Linear, Binary (Recursive and Iterative), Interpolation, Hashing; Sorting: Bubble, Selection, Insertion, Merge, Quick, Heap, Counting, Radix; Choice of Sorting Algorithm; Divide and Conquer, Greedy, Dynamic Programming, Backtracking; Huffman Coding; Graph Algorithms: BFS, DFS, Dijkstra, Bellman-Ford, Floyd-Warshall, Prim, Kruskal, Topological Sort; Heuristic Search and A*; Genetic Algorithms; Encryption: DES, AES and RSA; P and NP</h2><h3>Introduction</h3><p>Section B of Paper I asks for algorithm design and analysis every year: in 2024, the choice of sorting algorithms for ten data sets, recursive and iterative binary search, and a BFS that reports distances; in 2025, the time complexity of recursive Fibonacci and a quicksort trace of ten parcel weights; in 2026, why binary search fails on unsorted lists, time against space complexity, and the choice of a data structure for millions of product IDs. MCQs test asymptotic notation, hash search time, greedy algorithms, Huffman coding, the efficiency of shortest-path search, the size of DES round keys and symmetric keys. This section covers the theory with worked traces; data structures follow in Section V.</p><h3>Central Points</h3><ul>
+<li>An <strong>algorithm</strong> is a finite, well-defined sequence of steps that solves a problem; properties: input, output, definiteness, finiteness, effectiveness (Knuth).</li>
+<li><strong>Efficiency</strong> is judged by <strong>time and space complexity</strong> (MCQ of 2026), not code length or programmer experience.</li>
+<li><strong>Notation:</strong> O (upper bound), Ω (lower bound), Θ (tight bound), <strong>o (strict upper bound)</strong> and ω (strict lower bound); the MCQ of 2025 on a strict upper bound is “None of these” if little-o is meant.</li>
+<li><strong>Common orders:</strong> O(1) &lt; O(log n) &lt; O(n) &lt; O(n log n) &lt; O(n²) &lt; O(n³) &lt; O(2<sup>n</sup>) &lt; O(n!).</li>
+<li><strong>Master theorem</strong> solves T(n) = aT(n/b) + f(n).<sup><a href="#fn1" id="fr1">1</a></sup></li>
+<li><strong>Recursive Fibonacci</strong> takes O(φ<sup>n</sup>) ≈ O(1.618<sup>n</sup>), bounded by O(2<sup>n</sup>); memoisation or iteration gives O(n).</li>
+<li><strong>Search:</strong> linear O(n); <strong>binary O(log n), only on sorted data</strong>; hash table <strong>O(1) average</strong> (MCQ of 2025).</li>
+<li><strong>Sorting:</strong> bubble, selection, insertion O(n²); merge O(n log n) stable; quick O(n log n) average, O(n²) worst; heap O(n log n) in place; counting and radix O(n + k) for small integer keys; lower bound Ω(n log n) for comparison sorts.</li>
+<li><strong>Paradigms:</strong> divide and conquer, <strong>greedy</strong> (locally optimal choice at each step, MCQ of 2025), dynamic programming, backtracking, branch and bound, randomised.</li>
+<li><strong>Huffman coding</strong> uses a <strong>priority queue</strong> (min-heap) (MCQ of 2025).</li>
+<li><strong>Graphs:</strong> BFS (shortest paths in unweighted graphs), DFS, Dijkstra O((V + E) log V), Bellman-Ford O(VE), Floyd-Warshall O(V³), Prim and Kruskal for minimum spanning trees, topological sort; <strong>A*</strong> with good heuristics is very efficient for spatial shortest paths (MCQ of 2024).</li>
+<li><strong>Encryption:</strong> symmetric (one <strong>shared key</strong>, MCQ of 2026): DES (56-bit key, 16 rounds, <strong>48-bit round keys</strong>, MCQ of 2026), AES; asymmetric: <strong>RSA</strong> (public and private keys, based on factoring).</li>
+</ul><h3>1. Algorithms and their Analysis</h3><p><strong>Why analyse?</strong> To predict resource use as input grows, compare algorithms independent of machine and language, and find bottlenecks. <strong>Time complexity</strong> counts basic operations as a function of input size n; <strong>space complexity</strong> counts extra memory (auxiliary space) beyond the input.</p><p><strong>Time and space complexity compared (2026, Q.5(b)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>Time Complexity</strong></th>
+<th><strong>Space Complexity</strong></th>
+</tr>
+<tr>
+<th>Measures</th>
+<th>Number of basic steps as n grows</th>
+<th>Amount of extra memory as n grows</th>
+</tr>
+<tr>
+<th>Example O(1)</th>
+<th>Access a[i]</th>
+<th>Swap two variables</th>
+</tr>
+<tr>
+<th>Example O(n)</th>
+<th>Linear search; sum of an array</th>
+<th>Copy of an array; recursion depth n (factorial)</th>
+</tr>
+<tr>
+<th>Example O(log n)</th>
+<th>Binary search</th>
+<th>Recursive binary search stack</th>
+</tr>
+<tr>
+<th>Example O(n log n)</th>
+<th>Merge sort, heap sort</th>
+<th>Merge sort needs O(n) extra; heap sort O(1)</th>
+</tr>
+<tr>
+<th>Example O(n²)</th>
+<th>Bubble sort; all pairs</th>
+<th>An n × n adjacency matrix</th>
+</tr>
+<tr>
+<th>Trade-off</th>
+<th>Memoisation, hash tables and lookup tables buy time with space</th>
+<th>In-place algorithms save space but may cost time</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Cases.</strong> <strong>Best case</strong> (minimum steps, linear search finds the key first: O(1)); <strong>worst case</strong> (maximum, key absent: O(n)); <strong>average case</strong> (expected over inputs: about n/2 comparisons, still O(n)); <strong>amortised</strong> (average per operation over a sequence: vector push_back is O(1) amortised).</p><h3>2. Asymptotic Notation</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Notation</strong></th>
+<th><strong>Definition (for n ≥ n₀ and some constant c &gt; 0)</strong></th>
+<th><strong>Sense</strong></th>
+</tr>
+<tr>
+<th>f(n) = O(g(n))</th>
+<th>0 ≤ f(n) ≤ c·g(n)</th>
+<th>g is an asymptotic upper bound (may be tight or loose)</th>
+</tr>
+<tr>
+<th>f(n) = Ω(g(n))</th>
+<th>f(n) ≥ c·g(n) ≥ 0</th>
+<th>g is an asymptotic lower bound</th>
+</tr>
+<tr>
+<th>f(n) = Θ(g(n))</th>
+<th>c₁·g(n) ≤ f(n) ≤ c₂·g(n)</th>
+<th>g is a tight bound (both O and Ω)</th>
+</tr>
+<tr>
+<th>f(n) = o(g(n))</th>
+<th>for every c &gt; 0, f(n) &lt; c·g(n) eventually; f/g → 0</th>
+<th>Strict upper bound (not tight)</th>
+</tr>
+<tr>
+<th>f(n) = ω(g(n))</th>
+<th>for every c &gt; 0, f(n) &gt; c·g(n) eventually; f/g → ∞</th>
+<th>Strict lower bound</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Example:</strong> 3n² + 5n + 2 = Θ(n²): take c₁ = 3, c₂ = 4 and n₀ = 6 (since 5n + 2 ≤ n² for n ≥ 6). It is O(n³) (loose) and o(n³), but not o(n²). The MCQ of 2025 asked for the notation that gives a <strong>strict</strong> upper bound; the precise answer is little-o, which was not among the options (Omega, Big O, Theta), so “None of these” (D); many candidates choose Big O, which is an upper bound but not strict (doubtful key).</p><p><strong>Growth for n = 1,000:</strong> log₂ n ≈ 10; n log n ≈ 10,000; n² = 10<sup>6</sup>; n³ = 10<sup>9</sup>; 2<sup>n</sup> ≈ 10<sup>301</sup>.</p><h3>3. Recurrences and the Master Theorem</h3><p>Recursive algorithms give recurrences: merge sort T(n) = 2T(n/2) + n; binary search T(n) = T(n/2) + 1. Methods: substitution, recursion tree, and the <strong>master theorem</strong> for T(n) = aT(n/b) + f(n), a ≥ 1, b &gt; 1, with c <em>= log_b a:</em></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Case</strong></th>
+<th><strong>Condition</strong></th>
+<th><strong>Result and Example</strong></th>
+</tr>
+<tr>
+<th>1</th>
+<th>f(n) = O(n<sup>c* − ε</sup>)</th>
+<th>T(n) = Θ(n<sup>c*</sup>); T(n) = 8T(n/2) + n² gives Θ(n³)</th>
+</tr>
+<tr>
+<th>2</th>
+<th>f(n) = Θ(n<sup>c*</sup> log<sup>k</sup> n)</th>
+<th>T(n) = Θ(n<sup>c*</sup> log<sup>k+1</sup> n); merge sort 2T(n/2) + n gives Θ(n log n); binary search T(n/2) + 1 gives Θ(log n)</th>
+</tr>
+<tr>
+<th>3</th>
+<th>f(n) = Ω(n<sup>c* + ε</sup>) and regularity</th>
+<th>T(n) = Θ(f(n)); T(n) = 2T(n/2) + n² gives Θ(n²)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>4. Recursive Fibonacci (2025, Q.6(b))</h3><div class="sumbox"><p>FUNCTION Fib(n)</p>
+<p>IF n &lt;= 1 THEN RETURN n // base cases: Fib(0) = 0, Fib(1) = 1</p>
+<p>RETURN Fib(n - 1) + Fib(n - 2)</p>
+<p>END FUNCTION</p></div><p><strong>Time complexity.</strong> The recurrence is T(n) = T(n − 1) + T(n − 2) + c, with T(0) = T(1) = c. The number of calls grows like the Fibonacci numbers themselves: T(n) = Θ(φ<sup>n</sup>), where φ = (1 + √5)/2 ≈ 1.618 is the golden ratio, so the algorithm is <strong>exponential</strong>. A simple bound: since T(n − 1) ≥ T(n − 2), T(n) ≤ 2T(n − 1) + c, so T(n) = O(2<sup>n</sup>); and T(n) ≥ 2T(n − 2), so T(n) = Ω(2<sup>n/2</sup>). The recursion tree for Fib(5) has 15 calls, with Fib(3) computed twice and Fib(2) three times: repeated work. <strong>Space</strong> is O(n), the depth of the recursion. <strong>Improvement:</strong> memoisation (store results in an array: O(n) time and space), bottom-up iteration with two variables (O(n) time, O(1) space), or matrix exponentiation (O(log n)).</p><div class="sumbox"><p>long long fibIter(int n) { // O(n) time, O(1) space</p>
+<p>long long a = 0, b = 1;</p>
+<p>for (int i = 0; i &lt; n; i++) { long long t = a + b; a = b; b = t; }</p>
+<p>return a;</p>
+<p>}</p></div><h3>5. Searching</h3><p><strong>Linear search:</strong> check each element in turn: O(n); works on any list.</p><p><strong>Binary search:</strong> on a <strong>sorted</strong> array, compare the key with the middle element and discard half each time: O(log n) comparisons (at most 20 for a million elements).</p><p><strong>Why binary search fails on an unsorted list (2026, Q.5(a)).</strong> Binary search relies on order: when the key is smaller than the middle element, it assumes that every element to the right is larger and discards that half. In an unsorted list this assumption is false, so the key may lie in the half that is discarded and the search gives wrong answers. Example: in {9, 2, 7, 4, 1}, a search for 9 compares with 7, concludes that 9 must be to the right, and misses the 9 at index 0. Remedies: sort first (O(n log n), worth it only for many searches), use linear search (O(n)), or build a hash table (O(1) average).</p><p><strong>Recursive and iterative binary search (2024, Q.6(b)).</strong></p><div class="sumbox"><p>int binarySearchRec(const int a[], int lo, int hi, int key) {</p>
+<p>if (lo &gt; hi) return -1; // base case: not found</p>
+<p>int mid = lo + (hi - lo) / 2; // avoids overflow of (lo + hi)</p>
+<p>if (a[mid] == key) return mid;</p>
+<p>if (key &lt; a[mid]) return binarySearchRec(a, lo, mid - 1, key);</p>
+<p>return binarySearchRec(a, mid + 1, hi, key);</p>
+<p>}</p>
+<p>int binarySearchIter(const int a[], int n, int key) {</p>
+<p>int lo = 0, hi = n - 1;</p>
+<p>while (lo &lt;= hi) {</p>
+<p>int mid = lo + (hi - lo) / 2;</p>
+<p>if (a[mid] == key) return mid;</p>
+<p>if (key &lt; a[mid]) hi = mid - 1; else lo = mid + 1;</p>
+<p>}</p>
+<p>return -1;</p>
+<p>}</p></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Point</strong></th>
+<th><strong>Recursive</strong></th>
+<th><strong>Iterative</strong></th>
+</tr>
+<tr>
+<th>Time</th>
+<th>O(log n)</th>
+<th>O(log n)</th>
+</tr>
+<tr>
+<th>Extra space</th>
+<th>O(log n) for the call stack</th>
+<th>O(1)</th>
+</tr>
+<tr>
+<th>Speed in practice</th>
+<th>Slightly slower (call overhead)</th>
+<th>Faster</th>
+</tr>
+<tr>
+<th>Clarity</th>
+<th>Mirrors the divide-and-conquer definition</th>
+<th>Slightly longer but simple</th>
+</tr>
+<tr>
+<th>Risk</th>
+<th>Stack overflow only for huge depth (unlikely here)</th>
+<th>None</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Interpolation search:</strong> guesses the position by value (pos = lo + (key − a[lo]) × (hi − lo) ÷ (a[hi] − a[lo])): O(log log n) on uniformly distributed keys, O(n) worst. <strong>Hashing:</strong> a hash table finds a key in <strong>O(1) average</strong> time (MCQ of 2025, A) and O(n) in the worst case when all keys collide (Section V). Among a sorted array, a linked list and a binary search tree, the fastest way to search for a key is the sorted array with binary search or a balanced BST (both O(log n)); since a hash table is faster still, the MCQ of 2025 key is doubtful (the printed options suggest “None of these” if a hash table is intended).</p><h3>6. Sorting</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Algorithm</strong></th>
+<th><strong>Best</strong></th>
+<th><strong>Average</strong></th>
+<th><strong>Worst</strong></th>
+<th><strong>Extra Space</strong></th>
+<th><strong>Stable</strong></th>
+</tr>
+<tr>
+<th>Bubble sort</th>
+<th>O(n) with early exit</th>
+<th>O(n²)</th>
+<th>O(n²)</th>
+<th>O(1)</th>
+<th>Yes</th>
+</tr>
+<tr>
+<th>Selection sort</th>
+<th>O(n²)</th>
+<th>O(n²)</th>
+<th>O(n²)</th>
+<th>O(1)</th>
+<th>No</th>
+</tr>
+<tr>
+<th>Insertion sort</th>
+<th>O(n)</th>
+<th>O(n²)</th>
+<th>O(n²)</th>
+<th>O(1)</th>
+<th>Yes</th>
+</tr>
+<tr>
+<th>Merge sort</th>
+<th>O(n log n)</th>
+<th>O(n log n)</th>
+<th>O(n log n)</th>
+<th>O(n)</th>
+<th>Yes</th>
+</tr>
+<tr>
+<th>Quicksort</th>
+<th>O(n log n)</th>
+<th>O(n log n)</th>
+<th>O(n²)</th>
+<th>O(log n) stack</th>
+<th>No</th>
+</tr>
+<tr>
+<th>Heap sort</th>
+<th>O(n log n)</th>
+<th>O(n log n)</th>
+<th>O(n log n)</th>
+<th>O(1)</th>
+<th>No</th>
+</tr>
+<tr>
+<th>Counting sort</th>
+<th>O(n + k)</th>
+<th>O(n + k)</th>
+<th>O(n + k)</th>
+<th>O(k)</th>
+<th>Yes</th>
+</tr>
+<tr>
+<th>Radix sort (d digits)</th>
+<th>O(d(n + k))</th>
+<th>O(d(n + k))</th>
+<th>O(d(n + k))</th>
+<th>O(n + k)</th>
+<th>Yes</th>
+</tr>
+<tr>
+<th>Shell sort</th>
+<th>O(n log n)</th>
+<th>about O(n<sup>1.3</sup>)</th>
+<th>O(n²) for simple gaps</th>
+<th>O(1)</th>
+<th>No</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Ideas.</strong> <em>Bubble:</em> repeatedly swap adjacent elements out of order; the largest “bubbles” to the end. <em>Selection:</em> find the minimum and put it at the front. <em>Insertion:</em> insert each element into its place in the sorted prefix; excellent for small or nearly sorted data. <em>Merge:</em> split in halves, sort each recursively, merge. <em>Quick:</em> choose a pivot, partition into smaller and larger, sort each part. <em>Heap:</em> build a max-heap, swap the root to the end, repair. <em>Counting and radix:</em> count key occurrences; sort digit by digit (not comparison-based). Any <strong>comparison sort</strong> needs Ω(n log n) comparisons in the worst case, since a decision tree must distinguish n! orders and log₂(n!) ≈ n log₂ n.</p><p><strong>Quicksort of ten parcel weights (2025, Q.6(c)).</strong> Take the weights (kg) 42, 17, 93, 8, 56, 31, 74, 25, 60, 12. <strong>Pivot choice:</strong> the <strong>median of three</strong> (first, middle and last elements), which avoids the O(n²) worst case on sorted or reversed input and costs only two or three comparisons; the median is moved to the end and the Lomuto partition is used: elements ≤ pivot go left.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Call (range)</strong></th>
+<th><strong>Median of Three</strong></th>
+<th><strong>Pivot</strong></th>
+<th><strong>Array after Partition (pivot in place)</strong></th>
+</tr>
+<tr>
+<th>[0..9]</th>
+<th>42, 56, 12</th>
+<th>42</th>
+<th>12 17 8 31 25 42 74 56 60 93</th>
+</tr>
+<tr>
+<th>[0..4]</th>
+<th>12, 8, 25</th>
+<th>12</th>
+<th>8 12 25 31 17 42 74 56 60 93</th>
+</tr>
+<tr>
+<th>[2..4]</th>
+<th>25, 31, 17</th>
+<th>25</th>
+<th>8 12 17 25 31 42 74 56 60 93</th>
+</tr>
+<tr>
+<th>[6..9]</th>
+<th>74, 56, 93</th>
+<th>74</th>
+<th>8 12 17 25 31 42 56 60 74 93</th>
+</tr>
+<tr>
+<th>[6..7]</th>
+<th>56, 56, 60</th>
+<th>56</th>
+<th>8 12 17 25 31 42 56 60 74 93</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Sorted result: 8, 12, 17, 25, 31, 42, 56, 60, 74, 93. The recursion tree (graphical form) has 42 at the root, 12 and 74 as children, 25 under 12 and 56 under 74; single elements (8, 17, 31, 60, 93) are leaves that need no work. The tree has depth 3, close to log₂ 10 ≈ 3.3, which shows the balanced splits the median-of-three pivot gives.</p><p><strong>Choice of sorting algorithm by data set (2024, Q.6(a)).</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Data Set</strong></th>
+<th><strong>Suitable</strong></th>
+<th><strong>Unsuitable and Why</strong></th>
+</tr>
+<tr>
+<th>Small list (under 20 items)</th>
+<th>Insertion sort (low overhead)</th>
+<th>Merge sort (overhead of recursion and copies)</th>
+</tr>
+<tr>
+<th>Nearly sorted list</th>
+<th>Insertion sort, Timsort (O(n) near best)</th>
+<th>Quicksort with first-element pivot (O(n²))</th>
+</tr>
+<tr>
+<th>Reverse-sorted list</th>
+<th>Merge sort, heap sort, quicksort with median-of-three</th>
+<th>Insertion and bubble sort (O(n²)); naive quicksort</th>
+</tr>
+<tr>
+<th>Very large data on disk (external)</th>
+<th>External merge sort (sequential passes)</th>
+<th>Quicksort and heap sort (random access)</th>
+</tr>
+<tr>
+<th>Linked list</th>
+<th>Merge sort (no random access needed)</th>
+<th>Quicksort, heap sort (need indexing)</th>
+</tr>
+<tr>
+<th>Records where order of equal keys matters (stable)</th>
+<th>Merge sort, insertion sort, counting or radix sort</th>
+<th>Quicksort, heap sort, selection sort (unstable)</th>
+</tr>
+<tr>
+<th>Small integer keys in a narrow range (marks 0 to 100)</th>
+<th>Counting sort O(n + k)</th>
+<th>Comparison sorts (Ω(n log n))</th>
+</tr>
+<tr>
+<th>Fixed-length keys (CNIC numbers, phone numbers)</th>
+<th>Radix sort</th>
+<th>Bubble sort</th>
+</tr>
+<tr>
+<th>Memory very limited</th>
+<th>Heap sort (O(1) extra, O(n log n) guaranteed)</th>
+<th>Merge sort (O(n) extra)</th>
+</tr>
+<tr>
+<th>Real-time systems that need guaranteed time</th>
+<th>Heap sort or merge sort</th>
+<th>Quicksort (worst case O(n²))</th>
+</tr>
+<tr>
+<th>General in-memory arrays</th>
+<th>Quicksort (introsort in std::sort) for speed</th>
+<th>Bubble and selection sort</th>
+</tr>
+<tr>
+<th>Data with many duplicate keys</th>
+<th>Three-way quicksort</th>
+<th>Plain two-way quicksort</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>7. Algorithm Design Paradigms</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Paradigm</strong></th>
+<th><strong>Idea</strong></th>
+<th><strong>Examples</strong></th>
+</tr>
+<tr>
+<th>Brute force</th>
+<th>Try all possibilities</th>
+<th>Linear search; naive string matching; travelling salesman by permutations</th>
+</tr>
+<tr>
+<th>Divide and conquer</th>
+<th>Split into subproblems, solve recursively, combine</th>
+<th>Merge sort, quicksort, binary search, Strassen matrix multiplication, closest pair</th>
+</tr>
+<tr>
+<th>Greedy</th>
+<th>Make the locally optimal choice at each step and never reconsider (MCQ of 2025, C)</th>
+<th>Huffman coding, Dijkstra, Prim, Kruskal, activity selection, fractional knapsack, coin change for standard coins</th>
+</tr>
+<tr>
+<th>Dynamic programming</th>
+<th>Solve overlapping subproblems once and store results (optimal substructure)</th>
+<th>Fibonacci with memo, 0/1 knapsack, longest common subsequence, edit distance, matrix chain, Floyd-Warshall, Bellman-Ford</th>
+</tr>
+<tr>
+<th>Backtracking</th>
+<th>Build solutions step by step and abandon partial ones that fail</th>
+<th>N-queens, Sudoku, subset sum, graph colouring</th>
+</tr>
+<tr>
+<th>Branch and bound</th>
+<th>Backtracking with bounds to prune</th>
+<th>0/1 knapsack, travelling salesman</th>
+</tr>
+<tr>
+<th>Randomised</th>
+<th>Use random choices</th>
+<th>Randomised quicksort, Monte Carlo methods, Miller-Rabin primality</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">A greedy algorithm is optimal only when the problem has the <strong>greedy choice property</strong> and optimal substructure; for coins of 1, 3 and 4, greedy change for 6 gives 4 + 1 + 1 (three coins) instead of 3 + 3 (two), while DP finds the optimum.</p><p><strong>Huffman coding.</strong> Build an optimal prefix code: put each symbol in a <strong>priority queue</strong> (min-heap) keyed by frequency (MCQ of 2025, A); repeatedly remove the two least frequent nodes and insert a new node with their summed frequency; the result is a binary tree in which left edges are 0 and right edges 1. Time O(n log n). Example: frequencies a 45, b 13, c 12, d 16, e 9, f 5 give codes a = 0, c = 100, b = 101, f = 1100, e = 1101, d = 111 (average 2.24 bits against 3 for fixed length).</p><h3>8. Graph Algorithms</h3><p><strong>Breadth-first search (BFS)</strong> explores a graph level by level with a <strong>queue</strong>; in an unweighted graph it finds shortest paths in edges. <strong>Depth-first search (DFS)</strong> goes deep with a <strong>stack</strong> (or recursion); used for cycle detection, topological sort, connected and strongly connected components. Both take O(V + E) with adjacency lists.</p><p><strong>BFS that reports distances (2024, Q.3(c)).</strong></p><div class="sumbox"><p>#include &lt;vector&gt;</p>
+<p>#include &lt;queue&gt;</p>
+<p>using namespace std;</p>
+<p>// returns dist[v] = number of edges from start to v, or -1 if v is unreachable</p>
+<p>vector&lt;int&gt; bfsDistances(const vector&lt;vector&lt;int&gt;&gt; &amp;adj, int start) {</p>
+<p>vector&lt;int&gt; dist(adj.size(), -1);</p>
+<p>queue&lt;int&gt; q;</p>
+<p>dist[start] = 0;</p>
+<p>q.push(start);</p>
+<p>while (!q.empty()) {</p>
+<p>int u = q.front(); q.pop();</p>
+<p>for (int v : adj[u])</p>
+<p>if (dist[v] == -1) { // first visit is by a shortest path</p>
+<p>dist[v] = dist[u] + 1;</p>
+<p>q.push(v);</p>
+<p>}</p>
+<p>}</p>
+<p>return dist;</p>
+<p>}</p></div><p>The change from path-reporting BFS: instead of a parent array that records predecessors, the algorithm stores dist[v] = dist[u] + 1 when v is first discovered; the distance array also serves as the “visited” mark. For edges 0–1, 0–2, 1–3, 2–3, 3–4 and start 0, distances are 0, 1, 1, 2, 3.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Algorithm</strong></th>
+<th><strong>Problem and Method</strong></th>
+<th><strong>Complexity and Remarks</strong></th>
+</tr>
+<tr>
+<th>Dijkstra</th>
+<th>Single-source shortest paths, non-negative weights; greedy with a priority queue</th>
+<th>O((V + E) log V) with a binary heap; fails with negative edges</th>
+</tr>
+<tr>
+<th>Bellman-Ford</th>
+<th>Single-source, negative weights allowed; relax all edges V − 1 times</th>
+<th>O(VE); detects negative cycles; used in distance-vector routing (RIP)</th>
+</tr>
+<tr>
+<th>Floyd-Warshall</th>
+<th>All-pairs shortest paths by dynamic programming</th>
+<th>O(V³)</th>
+</tr>
+<tr>
+<th>A* search</th>
+<th>Shortest path to a goal by f(n) = g(n) + h(n) with an admissible heuristic h</th>
+<th>With a good heuristic (straight-line distance on maps) it expands far fewer nodes than Dijkstra; optimal if h never overestimates (MCQ of 2024, B)</th>
+</tr>
+<tr>
+<th>Prim</th>
+<th>Minimum spanning tree grown as one tree from a vertex</th>
+<th>O(E log V) with a heap</th>
+</tr>
+<tr>
+<th>Kruskal</th>
+<th>Minimum spanning tree by adding the cheapest edges that do not form cycles (union-find)</th>
+<th>O(E log E)</th>
+</tr>
+<tr>
+<th>Topological sort</th>
+<th>Linear order of a directed acyclic graph (prerequisites)</th>
+<th>O(V + E) by DFS or Kahn's queue method</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Dijkstra trace.</strong> Graph: A–B 4, A–C 2, C–B 1, B–D 5, C–D 8, D–E 3. From A: dist A 0; visit A: C = 2, B = 4; visit C (2): B = min(4, 3) = 3, D = 10; visit B (3): D = min(10, 8) = 8; visit D (8): E = 11. Shortest distances: A 0, C 2, B 3, D 8, E 11.</p><h3>9. Heuristic Search and Genetic Algorithms</h3><p><strong>Heuristic (guided) search</strong> uses domain knowledge to estimate closeness to a goal. <strong>Best-first (greedy) search</strong> expands the node with the lowest h(n): fast but not optimal. <strong>A*</strong> expands the lowest f(n) = g(n) + h(n): complete and optimal when h is <strong>admissible</strong> (never overestimates) and consistent. <strong>Hill climbing</strong> moves to the best neighbour: may stick at local maxima; remedies are random restarts and <strong>simulated annealing</strong>. Heuristics for the 8-puzzle: number of misplaced tiles; Manhattan distance.</p><p><strong>Genetic algorithms</strong> (John Holland, 1975) mimic natural selection: (1) encode candidate solutions as chromosomes (bit strings); (2) create a random population; (3) evaluate a <strong>fitness function</strong>; (4) <strong>select</strong> parents by fitness (roulette wheel, tournament); (5) <strong>crossover</strong> (exchange segments); (6) <strong>mutation</strong> (flip bits at low probability) to keep diversity; (7) repeat for generations until good enough. Uses: scheduling and timetables, design optimisation, feature selection, route planning. Limits: no guarantee of optimum, choice of parameters, cost of fitness evaluation.</p><h3>10. Encryption Algorithms</h3><p><strong>Terms.</strong> Plaintext, ciphertext, key, encryption and decryption; <strong>symmetric</strong> (one <strong>shared secret key</strong> used by sender and receiver, MCQ of 2026, A) and <strong>asymmetric</strong> (public key to encrypt or verify; private key to decrypt or sign); <strong>hash functions</strong> (SHA-256) for integrity; <strong>digital signatures</strong> for authenticity and non-repudiation.</p><p><strong>DES (Data Encryption Standard, 1977).</strong> A symmetric <strong>block cipher</strong> on 64-bit blocks with a <strong>56-bit key</strong> (64 bits with 8 parity bits); an initial permutation, <strong>16 rounds</strong> of a <strong>Feistel</strong> structure, and a final permutation. Each round expands the 32-bit right half to 48 bits, XORs it with a <strong>48-bit round key</strong> (MCQ of 2026, C) derived from the key schedule, passes the result through eight S-boxes (6 bits in, 4 out) and a P-box, and XORs it into the left half; halves then swap. Decryption uses the same structure with round keys in reverse order. DES was broken by brute force in 1998 (the EFF “Deep Crack” machine, 56 hours); <strong>Triple DES</strong> (encrypt-decrypt-encrypt with two or three keys) extended its life; <strong>AES</strong> (Rijndael, 2001) replaced it: 128-bit blocks, keys of 128, 192 or 256 bits, 10, 12 or 14 rounds of substitution and permutation (SubBytes, ShiftRows, MixColumns, AddRoundKey).</p><p><strong>RSA (Rivest, Shamir and Adleman, 1977).</strong><sup><a href="#fn2" id="fr2">2</a></sup> Security rests on the difficulty of factoring the product of two large primes.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Step</strong></th>
+<th><strong>Worked Example</strong></th>
+</tr>
+<tr>
+<th>1 Choose primes p and q</th>
+<th>p = 61, q = 53</th>
+</tr>
+<tr>
+<th>2 Compute n = p × q</th>
+<th>n = 3233</th>
+</tr>
+<tr>
+<th>3 Compute φ(n) = (p − 1)(q − 1)</th>
+<th>φ = 60 × 52 = 3120</th>
+</tr>
+<tr>
+<th>4 Choose e coprime with φ, 1 &lt; e &lt; φ</th>
+<th>e = 17</th>
+</tr>
+<tr>
+<th>5 Compute d with d × e ≡ 1 (mod φ)</th>
+<th>d = 2753 (since 17 × 2753 = 46,801 = 15 × 3120 + 1)</th>
+</tr>
+<tr>
+<th>6 Public key (e, n); private key (d, n)</th>
+<th>(17, 3233) and (2753, 3233)</th>
+</tr>
+<tr>
+<th>Encrypt c = m<sup>e</sup> mod n</th>
+<th>m = 65: c = 65<sup>17</sup> mod 3233 = 2790</th>
+</tr>
+<tr>
+<th>Decrypt m = c<sup>d</sup> mod n</th>
+<th>2790<sup>2753</sup> mod 3233 = 65</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Real keys use n of 2,048 bits or more. RSA is slow, so in practice it (or Diffie-Hellman) exchanges a symmetric session key, and AES encrypts the data (hybrid encryption, as in TLS).</p><h3>11. P, NP and Intractability</h3><p><strong>P:</strong> problems solvable in polynomial time (sorting, shortest paths). <strong>NP:</strong> problems whose solutions can be verified in polynomial time (Boolean satisfiability, travelling salesman decision version, subset sum). <strong>NP-complete:</strong> the hardest problems in NP, to which every NP problem reduces (Cook-Levin theorem, 1971: SAT); <strong>NP-hard:</strong> at least as hard, not necessarily in NP (halting problem, TSP optimisation). Whether P = NP is the most famous open problem in computer science. For NP-hard problems, use approximation algorithms, heuristics and genetic algorithms. <strong>Undecidable</strong> problems (halting problem, Turing 1936) have no algorithm at all.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Algorithm properties; time and space complexity (MCQ of 2026; 2026 Q.5(b)); best, worst, average, amortised.</p>
+<p>- O, Ω, Θ, o, ω; strict upper bound is little-o (MCQ of 2025, doubtful); master theorem.</p>
+<p>- Recursive Fibonacci Θ(φ<sup>n</sup>), O(2<sup>n</sup>); iterative O(n) (2025 Q.6(b)).</p>
+<p>- Binary search O(log n) only on sorted data (2026 Q.5(a)); recursive and iterative (2024 Q.6(b)); hash search O(1) average (MCQ of 2025).</p>
+<p>- Sorting table; comparison lower bound; quicksort trace with median of three (2025 Q.6(c)); choice by data set (2024 Q.6(a)).</p>
+<p>- Paradigms; greedy (MCQ of 2025); Huffman with a priority queue (MCQ of 2025).</p>
+<p>- BFS distances (2024 Q.3(c)); DFS; Dijkstra trace; Bellman-Ford; Floyd; Prim; Kruskal; A* (MCQ of 2024).</p>
+<p>- Heuristic search; genetic algorithms.</p>
+<p>- Symmetric shared key (MCQ of 2026); DES with 48-bit round keys (MCQ of 2026); AES; RSA worked example.</p>
+<p>- P, NP, NP-complete, undecidable.</p>
+<p><strong>Remember:</strong> <em>show every trace as a table of states, and always state time and space complexity with a reason.</em></p></div><h3>Past Questions and Model Answers</h3><ul>
+<li><strong>BFS with distances</strong> (2024 P-I, Q.3(c)): part 8.</li>
+<li><strong>Choice of sorting algorithm; recursive binary search</strong> (2024 P-I, Q.6(a), (b)): parts 6 and 5.</li>
+<li><strong>Recursive Fibonacci; quicksort of parcel weights</strong> (2025 P-I, Q.6(b), (c)): parts 4 and 6.</li>
+<li><strong>Binary search on unsorted lists; time and space complexity</strong> (2026 P-I, Q.5(a), (b)): parts 5 and 1.</li>
+<li><strong>Postfix evaluation; data structure for product IDs</strong> (2026 P-I, Q.5(c), Q.8(c)): Section V.</li>
+</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The Huffman code table (codes may differ when ties are broken differently, but lengths are standard).</li>
+<li>The keys of the MCQs on strict upper bound, fastest search (2025) and shortest-path complexity (2024), which are doubtful.</li>
+<li>The DES break details (EFF 1998) and the dates of DES, AES, RSA and genetic algorithms.</li>
+<li>The quicksort trace and the Dijkstra and RSA examples were computed by program before inclusion.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>T. H. Cormen, C. E. Leiserson, R. L. Rivest and C. Stein, Introduction to Algorithms, 4th edition (MIT Press, 2022), chapters 2 to 4 on analysis and recurrences.</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>R. L. Rivest, A. Shamir and L. Adleman, “A Method for Obtaining Digital Signatures and Public-Key Cryptosystems”, Communications of the ACM, vol. 21, no. 2 (1978).</em> <a href="#fr2" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="algorithms-analysis-recursion-sorting-searching-design.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="the-object-oriented-paradigm-classes-inheritance-notes.html">‹ The Object-Oriented Paradigm: Classes, I…</a><a class="btn" href="data-structures-arrays-stacks-queues-linked-lists-trees-notes.html">Data Structures: Arrays, Stacks, Queues,… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fcomputer-science-for-css%2Falgorithms-analysis-recursion-sorting-searching-design-notes.html&amp;t=Algorithms%3A+Analysis%2C+Recursion%2C+Sorting%2C+Searching%2C+Design+Paradigms%2C+Graph+Algorithms%2C+Heuristic+Search%2C+Genetic+Algorithms+and+Encryption+%28DES%2C+RSA%29%3A+CSS+Computer+Science+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>
