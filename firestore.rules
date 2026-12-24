@@ -80,5 +80,23 @@ service cloud.firestore {
         && request.resource.data.name is string && request.resource.data.name.size() <= 60;
       allow read, update, delete: if isStaff();
     }
+    // ---------- Exam alerts (owner, 24 Dec 2026) ----------
+    // alerts/{uid}: a registered student asks for an email when an exam is announced. Only their own sign-in address can be
+    // stored; the student and the team can read it; the student can change or delete it.
+    match /alerts/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isStaff());
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['email', 'name', 'topics', 'at'])
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.name is string && request.resource.data.name.size() <= 60
+        && request.resource.data.topics is list && request.resource.data.topics.size() >= 1 && request.resource.data.topics.size() <= 5
+        && request.resource.data.topics.hasOnly(['judicial', 'pms', 'css', 'jobs', 'hec'])
+        && request.resource.data.at == request.time;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+    // alertsends/{id}: each alert the team sends (subject, message, who has been emailed so far). Team only.
+    match /alertsends/{id} {
+      allow read, write: if isStaff();
+    }
   }
 }
