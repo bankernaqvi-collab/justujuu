@@ -1,0 +1,96 @@
+"""Quality gate, run by build.sh after every build (owner, 24 Dec 2026, item 14).
+Stops the build (exit 1) on: an answer that is not one of its options, two identical options, a link inside the site that
+leads nowhere, a sitemap entry with no page, the name of another preparation website, a mock-test section with too few
+questions or a repeated question. Warns on: questions without an explanation, exact repeats within a subject, figures that
+disagree with the central list of key facts (source/data/facts.json), duplicate page titles, "Applications open" after the
+last date, long paragraphs repeated within a notes page. The full report goes to qa-report.txt (not published)."""
+import json, re, os, sys, glob, collections, html, datetime
+OUT = sys.argv[1] if len(sys.argv) > 1 else '.'
+PUB = os.path.join(OUT, 'public'); DATA = os.path.join(PUB, 'data')
+hard, warn, rep = [], [], []
+def H(msg): hard.append(msg)
+def W(msg): warn.append(msg)
+norm = lambda s: re.sub(r'\s+', ' ', str(s).strip().lower()).rstrip('.')
+# ---- questions
+subs = [f for f in glob.glob(DATA + '/*.json') if not re.search(r'/(exam-|skill-|english|search-|syllabus|daily)', f)]
+seen = collections.Counter(); noex = collections.Counter(); texts = []
+for f in subs:
+    d = json.load(open(f, encoding='utf-8'))
+    for t in d.get('topics', []):
+        for i, q in enumerate(t['qs']):
+            where = f"{d['name']} | {t['name']} | Q{i+1}"
+            o, a = q[1], q[2]
+            if not (isinstance(a, int) and 0 <= a < len(o)): H(f'answer not among the options: {where}')
+            if len(set(map(str.strip, o))) < len(o): H(f'two identical options: {where}: {o}')
+            if (len(q) < 5 or not q[4]) and d['slug'] != 'past-papers': noex[d['name']] += 1   # past-paper explanations are on the pages
+            seen[(d['name'], norm(q[0]), norm(o[a]) if 0 <= a < len(o) else '')] += 1
+            texts.append((where, q[0] + ' ' + (o[a] if 0 <= a < len(o) else '') + ' ' + (q[4] if len(q) > 4 else '')))
+for s, n in noex.items(): W(f'{n} question(s) without an explanation in {s}')
+dups = [k for k, v in seen.items() if v > 1]
+if dups: W(f'{len(dups)} question(s) repeated within their subject, e.g. {dups[0][0]}: {dups[0][1][:70]}')
+# ---- mocks
+for f in glob.glob(DATA + '/exam-*.json'):
+    d = json.load(open(f, encoding='utf-8')); used = set()
+    for a in d['areas']:
+        qs = a.get('qs', [])
+        if len(qs) < a.get('n', 0): H(f"mock section too small: {os.path.basename(f)} | {a.get('name')} has {len(qs)} of {a['n']}")
+        for q in qs:
+            k = (q[0], q[1][q[2]] if 0 <= q[2] < len(q[1]) else '')
+            if k in used: H(f'question repeated in a mock: {os.path.basename(f)} | {q[0][:60]}')
+            used.add(k)
+# ---- pages: links, titles, banned names, expired badges, repeated paragraphs
+files = set()
+for r, _, fs in os.walk(PUB):
+    for fn in fs: files.add(os.path.relpath(os.path.join(r, fn), PUB).replace(os.sep, '/'))
+titles = collections.defaultdict(list); broken = collections.Counter(); BANNED = re.compile(r'cssprep|csshub|css ?forum|ilmkidunya|pakmcqs|testpoint', re.I)
+today = datetime.date.today().isoformat()
+notes_texts = []
+for rel in sorted(x for x in files if x.endswith('.html')):
+    h = open(os.path.join(PUB, rel), encoding='utf-8').read()
+    m = re.search(r'<title>(.*?)</title>', h, re.S)
+    if m and 'noindex' not in h: titles[html.unescape(m.group(1))].append(rel)
+    if BANNED.search(re.sub(r'<script.*?</script>', '', h, flags=re.S)): H(f'name of another preparation website on {rel}: {BANNED.search(h).group(0)}')
+    for c, txt in re.findall(r'data-close="([0-9-]+)"[^>]*>([^<]*)<', h):
+        if c < today and 'Applications open' in txt: W(f'"Applications open" shown after the last date ({c}) on {rel}')
+    base = os.path.dirname(rel)
+    for href in re.findall(r'(?:href|src)="([^"#?]+)', h):
+        if href.startswith(('http:', 'https:', 'mailto:', 'tel:', 'data:', 'javascript:', '//', 'whatsapp:')) or href.startswith('/api/'): continue
+        if '{' in href or '$' in href or "'" in href or '+' in href: continue
+        p = os.path.normpath(href.lstrip('/') if href.startswith('/') else os.path.join(base, href)).replace(os.sep, '/')
+        if p in files or p + '.html' in files or p + '/index.html' in files or p == '.' : continue
+        broken[(rel, href)] += 1
+    am = re.search(r'<article class="notes[^>]*>(.*?)</article>', h, re.S)
+    if am:
+        seenp = set()
+        for para in re.findall(r'<p\b[^>]*>(.*?)</p>', am.group(1), re.S):
+            k = re.sub(r'\W+', ' ', re.sub(r'<[^>]+>', '', para)).strip().lower()
+            if len(k) >= 200:
+                if k in seenp: rep.append(f'repeated paragraph on {rel}: {k[:90]}')
+                seenp.add(k)
+        notes_texts.append((rel, re.sub(r'<[^>]+>', ' ', am.group(1))))
+for (rel, href), n in list(broken.items())[:200]: H(f'broken link on {rel}: {href}')
+if len(broken) > 200: H(f'... and {len(broken) - 200} more broken links')
+for t, ps in titles.items():
+    if len(ps) > 1: W(f'{len(ps)} pages share the title "{t[:80]}": {", ".join(ps[:3])}')
+# ---- sitemap
+sm = open(os.path.join(PUB, 'sitemap.xml'), encoding='utf-8').read()
+for u in re.findall(r'<loc>https://justujuu\.org/?([^<]*)</loc>', sm):
+    if u and u + '.html' not in files and u not in files: H(f'sitemap lists a missing page: /{u}')
+# ---- central facts
+facts = json.load(open(os.path.join(OUT, 'source', 'data', 'facts.json'), encoding='utf-8'))
+conf = collections.Counter()
+for fct in facts:
+    rx = re.compile(fct['re'])
+    acc = {a.replace(',', '') for a in fct['accept']}
+    for where, t in texts + notes_texts:
+        for m in rx.finditer(t):
+            v = next((g for g in m.groups() if g), '').replace(',', '').rstrip('.')
+            if v and v not in acc:
+                conf[fct['id']] += 1
+                if conf[fct['id']] <= 5: W(f"fact '{fct['what']}' reads {v} (central list: {fct['accept'][0]}) in {where[:90]}: …{t[max(0, m.start()-40):m.end()+20].strip()[:160]}…")
+# ---- report
+lines = [f'Justujuu quality check, {datetime.datetime.now():%d %B %Y %H:%M}', f'Stops: {len(hard)}', *hard, '', f'Warnings: {len(warn)}', *warn, '', f'Repeated paragraphs in notes: {len(rep)}', *rep]
+open(os.path.join(OUT, 'qa-report.txt'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+print(f'quality check: {len(hard)} stop(s), {len(warn)} warning(s), {len(rep)} repeated note paragraph(s); details in qa-report.txt')
+for x in hard[:15]: print('  STOP:', x)
+sys.exit(1 if hard else 0)

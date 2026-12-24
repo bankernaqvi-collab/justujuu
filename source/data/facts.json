@@ -1,0 +1,128 @@
+[
+ {
+  "id": "census2023-pop",
+  "what": "Population of Pakistan, Census 2023",
+  "accept": [
+   "241.49",
+   "241.5",
+   "241"
+  ],
+  "re": "(?:[Cc]ensus[^.]{0,30}2023|2023[^.]{0,12}[Cc]ensus)[^.()]{0,50}?\\b(2[0-9]{2}(?:\\.[0-9]{1,2})?)\\s?(?:million|m\\b)",
+  "source": "PBS, 7th Population and Housing Census 2023"
+ },
+ {
+  "id": "saturn-moons",
+  "what": "Confirmed moons of Saturn",
+  "accept": [
+   "293",
+   "274",
+   "274 (before March 2026)"
+  ],
+  "re": "Saturn[^.]{0,80}?\\b([0-9]{2,3})\\s+(?:confirmed\\s+)?moons",
+  "source": "NASA, August 2026: 293",
+  "fix": [
+   [
+    "Saturn had close to 300 confirmed moons by 2026.",
+    "Saturn had 293 confirmed moons by August 2026 (NASA)."
+   ],
+   [
+    "Saturn least dense and close to 300 moons",
+    "Saturn least dense, with 293 confirmed moons (NASA, August 2026)"
+   ]
+  ]
+ },
+ {
+  "id": "un-members",
+  "what": "Member states of the United Nations",
+  "accept": [
+   "193"
+  ],
+  "re": "\\b([0-9]{3})\\s+member states of the (?:UN|United Nations)\\b|(?:UN|United Nations) (?:has|now has) ([0-9]{3}) member",
+  "source": "UN"
+ },
+ {
+  "id": "na-seats",
+  "what": "Total seats in the National Assembly",
+  "accept": [
+   "336"
+  ],
+  "re": "(?:National Assembly of Pakistan|Pakistan's National Assembly|Pakistan’s National Assembly)[^.]{0,40}?(?:total of|has|consists of|comprises):?\\s+([0-9]{3})\\s+(?:seats|members)",
+  "source": "Constitution, Art. 51 (after the 25th Amendment)"
+ },
+ {
+  "id": "senate-seats",
+  "what": "Total seats in the Senate",
+  "accept": [
+   "96"
+  ],
+  "re": "(?:Senate of Pakistan|Pakistan's Senate|Pakistan’s Senate)[^.]{0,40}?(?:total of|has|consists of|comprises):?\\s+([0-9]{2,3})\\s+(?:seats|members)",
+  "source": "Constitution, Art. 59 (after the 25th Amendment)"
+ },
+ {
+  "id": "articles-1973",
+  "what": "Articles in the Constitution of 1973",
+  "accept": [
+   "280"
+  ],
+  "re": "(?:Constitution of 1973|1973 Constitution)[^.]{0,40}?(?:has|contains|consists of|comprises)\\s+([0-9]{3})\\s+[Aa]rticles",
+  "source": "Constitution of Pakistan"
+ },
+ {
+  "id": "turbat-record",
+  "what": "Highest temperature recorded in Pakistan",
+  "accept": [
+   "53.7"
+  ],
+  "re": "(?:highest|record)[^.]{0,50}temperature[^.]{0,80}?\\b(5[0-9](?:\\.[0-9])?)\\s?°?\\s?C",
+  "source": "PMD/WMO: Turbat, 28 May 2017"
+ },
+ {
+  "id": "k2-height",
+  "what": "Height of K2",
+  "accept": [
+   "8,611",
+   "8611"
+  ],
+  "re": "K2\\b[^.,;()]{0,25}?\\b(8,?[0-9]{3})\\s?(?:m\\b|metres|meters)",
+  "source": "Survey of Pakistan"
+ },
+ {
+  "id": "oic-members",
+  "what": "Member states of the OIC",
+  "accept": [
+   "57"
+  ],
+  "re": "(?:OIC|Organisation of Islamic Cooperation|Organization of Islamic Cooperation)[^.]{0,40}?\\b([0-9]{2})\\s+(?:member states|members|member countries)",
+  "source": "OIC"
+ },
+ {
+  "id": "nato-members",
+  "what": "Members of NATO",
+  "accept": [
+   "32"
+  ],
+  "re": "NATO[^.]{0,30}?\\b(?:has|of)\\s+([0-9]{2})\\s+(?:member|members|allies)",
+  "source": "NATO (Sweden joined 7 March 2024)"
+ },
+ {
+  "id": "fy27-interest",
+  "what": "Interest payments in the federal budget 2026-27",
+  "accept": [
+   "8,054",
+   "8054",
+   "8.054",
+   "8.05"
+  ],
+  "re": "(?:2026[-–]27|FY27|FY 2026[-–]27)[^.]{0,80}?interest[^.]{0,40}?Rs\\.?\\s?([0-9][0-9.,]*)\\s?(?:bn|billion|tr|trillion)|interest[^.]{0,40}?Rs\\.?\\s?([0-9][0-9.,]*)\\s?(?:bn|billion|tr|trillion)[^.]{0,40}?(?:2026[-–]27|FY27)",
+  "source": "Budget in Brief 2026-27"
+ },
+ {
+  "id": "wef-gender-2026",
+  "what": "Pakistan in the WEF Global Gender Gap Report 2026",
+  "accept": [
+   "143"
+  ],
+  "re": "Gender Gap[^.]{0,60}?2026[^.]{0,60}?\\b(1[0-9]{2})(?:st|nd|rd|th)",
+  "source": "WEF Global Gender Gap Report 2026"
+ }
+]

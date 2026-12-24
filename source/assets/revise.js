@@ -21,6 +21,7 @@
   const plus = (s, n) => { const d = new Date(s + 'T12:00:00'); d.setDate(d.getDate() + n); return iso(d); };
   const hash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return 'q' + (h >>> 0).toString(36); };
   const keyOf = q => hash(q.q + '|' + q.o[q.a]);
+  const qidOf = q => 'JJ-' + keyOf(q).slice(1).toUpperCase().padStart(7, '0');   // the question's ID, as app.js qid()
 
   const Rev = {
     all() { return LS.get('jj_rev', {}); },
@@ -59,7 +60,8 @@
     const d = document.createElement('div');
     d.className = 'qtools';
     const on = Saved.has(q);
-    d.innerHTML = `<button type="button" class="qt-save" aria-pressed="${on}">${on ? '★ Saved' : '☆ Save'}</button><button type="button" class="qt-rep">⚑ Report a mistake</button><a class="qt-ask" href="${askHref(q)}">❓ Ask about this</a>`;
+    const id = 'JJ-' + keyOf(q).slice(1).toUpperCase().padStart(7, '0');
+    d.innerHTML = `<span class="qt-id" title="Question ID: quote it when you report a mistake">ID ${id}</span><button type="button" class="qt-save" aria-pressed="${on}">${on ? '★ Saved' : '☆ Save'}</button><button type="button" class="qt-rep">⚑ Report a mistake</button><a class="qt-ask" href="${askHref(q)}">❓ Ask about this</a>`;
     d.addEventListener('click', ev => {
       const b = ev.target.closest('button'); if (!b) return;
       ev.stopPropagation();
@@ -94,12 +96,12 @@
       ev.preventDefault();
       const opts = notes ? '' : q.o.map((o, i) => L[i] + ') ' + o).join(' | '), ans = notes ? '' : L[q.a] + ') ' + q.o[q.a];
       const body = new URLSearchParams({'form-name': 'report', question: q.q, options: opts,
-        answer: ans, page: location.href, topic: q.t || '', problem: f.problem.value, name: f.name.value});
+        answer: ans, page: location.href, topic: (notes ? '' : 'ID ' + qidOf(q) + ' · ') + (q.t || ''), problem: f.problem.value, name: f.name.value});
       const btn = $('button[type=submit]', f); btn.disabled = true; btn.textContent = 'Sending…';
       try {
         // two copies: the team's answer desk (Firestore) and Netlify Forms; the report counts as sent if either one arrives
         const a = window.JJ && window.JJ.fileReport ? window.JJ.fileReport({kind: notes ? 'notes' : 'mcq', q: q.q, opts, ans, page: location.pathname,
-          ptitle: document.title.split('|')[0].trim(), topic: q.t || '', problem: f.problem.value, name: f.name.value}) : Promise.reject();
+          ptitle: document.title.split('|')[0].trim(), topic: ((notes ? '' : 'ID ' + qidOf(q) + ' · ') + (q.t || '')).slice(0, 200), problem: f.problem.value, name: f.name.value}) : Promise.reject();
         const b = fetch('/', {method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body}).then(r => { if (!r.ok) throw new Error(r.status); });
         const got = await Promise.allSettled([a, b]);
         if (!got.some(x => x.status === 'fulfilled')) throw new Error('not sent');

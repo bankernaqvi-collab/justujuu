@@ -309,6 +309,21 @@ function focusNote(rows, what) {
 }
 const topicLinks = x => [x.tu ? `<a href="${esc(ROOT + x.tu)}">Practise</a>` : '', x.nu ? `<a href="${esc(ROOT + x.nu)}">Notes</a>` : ''].filter(Boolean).join(' · ') || '–';
 
+/* ---------- Question IDs (owner, 24 Dec 2026, item 7): JJ- + a hash of the question and its correct answer, the same in
+   every test, page, search result and report (revise.js uses the same hash for the revision lists). ---------- */
+function qid(q, a) { const s = q + '|' + a; let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return 'JJ-' + (h >>> 0).toString(36).toUpperCase().padStart(7, '0'); }
+/* Options are shuffled in every test (item 3), so no answer position can be learnt. "None of these", "All of the above",
+   "Both …" and the like stay last; a question is left as it is if an option or its explanation names a letter (A–D),
+   if it has a diagram, or in Urdu, Punjabi and Pashto papers. */
+const FIXED_OPT = /^(none of (these|the above|them)|all of (these|the above)|all the above|both\b|neither\b|cannot be determined|data (is )?(inadequate|insufficient)|not given)/i;
+const NAMES_LETTER = /\((?:[A-D]|[ivx]+)\)|\b(option|options|choice|choices|statement)s?\s*\(?[A-D]\b|\b[A-D] (and|or|&) [A-D]\b|\b[A-D]\)/;
+function mixOpts(q, ur) {
+  if (ur || q.img || q.o.length < 3 || q.o.some(o => NAMES_LETTER.test(o)) || NAMES_LETTER.test(q.ex || '')) return q;
+  const idx = q.o.map((_, i) => i), keep = idx.filter(i => FIXED_OPT.test(String(q.o[i]).trim()));
+  const order = shuffle(idx.filter(i => !keep.includes(i))).concat(keep);
+  return {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
+}
+
 /* ---------- Test engine ---------- */
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
@@ -364,7 +379,7 @@ function Test(mount, pool, meta) {
   }
 
   function start(list) {
-    qs = list; ans = new Array(qs.length).fill(-1); idx = 0; t0 = Date.now(); confirming = false;
+    qs = list.map(q => mixOpts(q, meta.ur)); ans = new Array(qs.length).fill(-1); idx = 0; t0 = Date.now(); confirming = false;
     limit = opts.t ? opts.t * qs.length : 0;
     practice && practice.classList.add('hide');
     addEventListener('beforeunload', guard);
@@ -541,6 +556,46 @@ if (lm) {
 }
 
 /* ---------- My results ---------- */
+let confirmDelete = false;
+async function deleteAccount() {
+  if (Store.mode !== 'firebase' || !fb) { const u = Store.user; ['jj_res_', 'jj_eng_'].forEach(k => localStorage.removeItem(k + u.uid)); await Store.signOut(); return; }
+  const s = fb.fs, uid = fb.au.currentUser.uid;
+  for (;;) {   // results in batches
+    const snap = await s.getDocs(s.query(s.collection(fb.db, 'users', uid, 'results'), s.limit(200)));
+    if (snap.empty) break;
+    await Promise.all(snap.docs.map(d => s.deleteDoc(d.ref)));
+  }
+  await s.deleteDoc(s.doc(fb.db, 'users', uid, 'english', 'progress')).catch(() => {});
+  await s.deleteDoc(s.doc(fb.db, 'alerts', uid)).catch(() => {});
+  await s.deleteDoc(s.doc(fb.db, 'users', uid)).catch(() => {});
+  await fb.auth.deleteUser(fb.au.currentUser);
+}
+/* Dashboard (owner, 24 Dec 2026, item 11): syllabus completion by subject (topics tested, from data/syllabus.json),
+   weak areas, revision targets for today and this week, and progress over time. */
+async function dashboard(box, rs) {
+  if (!box) return;
+  const day = 864e5, now = Date.now(), wk = rs.filter(r => now - r.ts < 7 * day), pw = rs.filter(r => now - r.ts >= 7 * day && now - r.ts < 14 * day);
+  const avg = a => a.length ? Math.round(a.reduce((x, r) => x + r.pct, 0) / a.length) : null;
+  const rev = LS.get('jj_rev', {}), today = new Date().toISOString().slice(0, 10), due = Object.values(rev).filter(x => x.due && x.due <= today).length;
+  const tp = new Map();
+  rs.forEach(r => (r.topics || []).forEach(x => { const e = tp.get(x.t) || {name: x.t, c: 0, a: 0, u: x.u, s: x.s}; e.c += x.c; e.a += x.a == null ? x.n : x.a; tp.set(x.t, e); }));
+  const weak = [...tp.values()].filter(x => x.a >= MINJ && x.c / x.a < 0.6).sort((a, b) => a.c / a.a - b.c / b.a).slice(0, 6);
+  const last = rs.slice(0, 20).reverse();
+  const trend = last.length >= 2 ? `<div class="spark" aria-label="Your last ${last.length} test scores, oldest first">${last.map(r => `<i style="height:${Math.max(4, r.pct)}%" title="${esc(fmtDate(r.ts))}: ${r.pct}%"></i>`).join('')}</div>` : '';
+  const a1 = avg(rs.slice(0, 10)), a0 = avg(rs.slice(10, 20));
+  let html = `<div class="dash"><div class="dcard"><h3>📅 This week</h3><p><b>${wk.length}</b> test${wk.length === 1 ? '' : 's'}${avg(wk) != null ? `, average <b>${avg(wk)}%</b>` : ''}${pw.length ? ` <span class="note">(last week: ${pw.length} test${pw.length === 1 ? '' : 's'}${avg(pw) != null ? ', ' + avg(pw) + '%' : ''})</span>` : ''}</p>
+      <p class="note">Target: at least 5 tests a week, one of them a full mock.</p></div>
+    <div class="dcard"><h3>🔁 Revise today</h3><p>${due ? `<b>${due}</b> question${due === 1 ? '' : 's'} from your mistakes ${due === 1 ? 'is' : 'are'} due.` : 'No mistakes are due today.'}</p><div class="btns"><a class="btn" href="${ROOT}revision.html">My revision</a></div></div>
+    <div class="dcard"><h3>📈 Progress</h3>${a1 != null ? `<p>Last ${Math.min(10, rs.length)} tests: <b>${a1}%</b>${a0 != null ? ` (the 10 before: ${a0}% ${a1 > a0 ? '▲' : a1 < a0 ? '▼' : ''})` : ''}</p>` : '<p>Take a test to start tracking.</p>'}${trend}</div></div>`;
+  html += weak.length ? `<h3 style="margin-top:24px">Weak areas to work on</h3><p class="note">Topics where you answered at least ${MINJ} questions and scored under 60%, weakest first.</p><ul class="weak">${weak.map(x => `<li><b>${esc(x.name)}</b> · ${Math.round(x.c / x.a * 100)}% ${x.u ? `<a href="${esc(ROOT + x.u)}">Practise</a>` : ''}${x.s ? ` · <a href="${esc(ROOT + x.s)}">Notes</a>` : ''}</li>`).join('')}</ul>` : '';
+  box.innerHTML = html;
+  try {
+    const syl = await (await fetch(ROOT + 'data/syllabus.json')).json(), done = new Set();
+    rs.forEach(r => (r.topics || []).forEach(x => { if (x.u) done.add(String(x.u).replace(/^\/+/, '').replace(/#.*/, '')); }));
+    const rows = syl.map(([name, slug, paths]) => ({name, slug, n: paths.length, d: paths.filter(p => done.has(p)).length})).filter(x => x.d).sort((a, b) => b.d / b.n - a.d / a.n);
+    if (rows.length) box.insertAdjacentHTML('beforeend', `<h3 style="margin-top:24px">Syllabus completion</h3><p class="note">Topics you have taken at least one test on, in each subject you have started.</p><div class="bars">${rows.map(x => { const p = Math.round(x.d / x.n * 100); return `<div class="bar"><span><a href="${ROOT}mcqs/${esc(x.slug)}.html">${esc(x.name)}</a></span><span class="tr"><i style="width:${p}%"></i></span><b>${x.d}/${x.n}</b></div>`; }).join('')}</div>`);
+  } catch (e) {}
+}
 const am = $('#accountmount');
 if (am) {
   Store.onAuth(async u => {
@@ -555,6 +610,7 @@ if (am) {
     am.innerHTML = `${previewNote()}<h2>Assalam-o-Alaikum, ${esc(u.name)}</h2><p class="note">${esc(u.email || '')}</p>
       <div class="stats"><div class="stat"><b>${n}</b><span>Tests taken</span></div><div class="stat"><b>${qs.toLocaleString()}</b><span>MCQs attempted</span></div>
       <div class="stat"><b>${qs ? Math.round(cor / qs * 100) : 0}%</b><span>Overall accuracy</span></div><div class="stat"><b>${best}%</b><span>Best score</span></div></div>
+      <div id="dash"></div>
       ${n ? `<h3 style="margin-top:24px">Accuracy by subject</h3><div class="bars">${Object.entries(bySub).filter(([, b]) => b.t).sort((a, b) => b[1].t - a[1].t).map(([s, b]) => { const p = Math.round(b.c / b.t * 100); return `<div class="bar"><span>${esc(s)}</span><span class="tr"><i style="width:${p}%"></i></span><b>${p}%</b></div>`; }).join('')}</div>
       ${(() => {
         const tp = new Map();
@@ -567,8 +623,26 @@ if (am) {
       <tbody>${rs.map(r => `<tr><td data-l="Date">${fmtDate(r.ts)}</td><td data-l="Test"><a href="${esc(r.url ? (/^\//.test(r.url) ? r.url : ROOT + r.url) : '#')}">${esc(r.title)}</a></td><td class="num" data-l="Score">${r.net != null ? r.net : r.correct}/${r.total}</td><td class="num" data-l="Percent">${r.pct}%</td><td class="num" data-l="Time">${fmtTime(r.secs)}</td></tr>`).join('')}</tbody></table>`
       : `<p>You haven't taken a test yet. Pick a topic and tap <b>Take a test</b>.</p><div class="btns"><a class="btn red" href="${ROOT}mcqs.html">Browse MCQs</a></div>`}
       <div class="alertbox" data-alertbox="judicial"><h3>📩 Exam alerts</h3><p>Get an email when a judicial exam (Civil Judge, AD&amp;SJ, prosecutor) is announced.</p><div class="btns" data-alertui></div><p class="note" data-alertmsg></p></div>
+      <h3 style="margin-top:28px">Your data</h3><p class="note">Download everything saved in your account, or delete your account and all its results and progress for good. Questions you asked on Ask Justujuu stay on the site under the first name you gave.</p>
+      <div class="btns"><button class="btn ghost" type="button" id="mydata">⬇ Download my data</button><button class="btn ghost" type="button" id="delacc">Delete my account</button></div><p class="note" id="datamsg"></p>
       <div class="btns" style="margin-top:28px"><button class="btn ghost" type="button" id="logout">Log out</button></div>`;
     drawAlerts(am);
+    dashboard($('#dash', am), rs);
+    $('#mydata').onclick = async () => {
+      const m = $('#datamsg'); m.textContent = 'Preparing…';
+      try {
+        const eng = await Store.engLoad().catch(() => null);
+        const blob = new Blob([JSON.stringify({account: {name: u.name, email: u.email}, results: rs, english: eng, revision: LS.get('jj_rev', {}), saved: LS.get('jj_saved', {}), exported: new Date().toISOString()}, null, 1)], {type: 'application/json'});
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'justujuu-my-data.json'; a.click(); m.textContent = 'Downloaded.';
+      } catch (e) { m.textContent = 'Could not prepare the file: ' + friendly(e); }
+    };
+    $('#delacc').onclick = async () => {
+      const m = $('#datamsg');
+      if (!confirmDelete) { confirmDelete = true; m.innerHTML = '<b>This deletes your account, every saved result and your English progress. It cannot be undone.</b> Tap “Delete my account” again to confirm.'; return; }
+      m.textContent = 'Deleting…';
+      try { await deleteAccount(); m.textContent = 'Your account and data are deleted.'; setTimeout(() => { location.href = ROOT + 'index.html'; }, 1500); }
+      catch (e) { m.textContent = e && e.code === 'auth/requires-recent-login' ? 'For your safety, please log out, log in again and then delete the account.' : 'Could not delete: ' + friendly(e); }
+    };
     $('#logout').onclick = async () => { await Store.signOut(); location.href = ROOT + 'index.html'; };
   });
 }
@@ -582,47 +656,152 @@ async function fileReport(r) {
   await s.addDoc(s.collection(fb.db, 'reports'), {kind: r.kind === 'notes' ? 'notes' : 'mcq', q: cut(r.q, 1500), opts: cut(r.opts, 1500), ans: cut(r.ans, 500),
     page: cut(r.page, 300), ptitle: cut(r.ptitle, 200), topic: cut(r.topic, 200), problem: cut(r.problem, 1500), name: cut(r.name, 60), at: s.serverTimestamp(), status: 'open'});
 }
-window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly, fileReport, drawAlerts: r => drawAlerts(r), ga};
+window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly, fileReport, drawAlerts: r => drawAlerts(r), ga, qid};
 
-/* ---------- Search all MCQs ---------- */
+/* ---------- Universal search (owner, 24 Dec 2026, item 4): MCQs, notes and lessons, past papers, mock tests, lectures and pages.
+   Indexes: data/search-mcq.json (every MCQ) and data/search-pages.json (every page, CSS paper PDF and lecture), made by build.py.
+   Words in any order; "quotes" for an exact phrase; "Exact words" for whole words only; a question ID (JJ-…) finds that question;
+   a misspelt word is corrected from the site's own vocabulary ("Showing results for …"). Filters: kind and subject. ---------- */
 const sm = $('#searchmount');
 if (sm) {
-  const subs = JSON.parse(sm.dataset.subjects);
-  let all = null;
-  const inp = $('#sq'), out = $('#sres');
-  const load = () => all || (all = Promise.all(subs.map(s => fetch(ROOT + 'data/' + s + '.json').then(r => r.json()))).then(ds => ds.flatMap(d => d.topics.flatMap(t => t.qs.map(([q, o, a], i) => ({q, o, a, i, t: t.name, s: d.name, u: ROOT + (t.url || 'mcqs/' + d.slug + '/' + t.slug + '.html') + '#q' + (i + 1)}))))));
+  const inp = $('#sq'), out = $('#sres'), form = $('#sform');
+  const KINDS = [['', 'Everything'], ['m', 'MCQs'], ['n', 'Notes and lessons'], ['p', 'Past papers'], ['e', 'Mock tests'], ['t', 'Topic pages'], ['l', 'Lectures'], ['g', 'Other pages']];
+  const KN = {n: 'Notes', p: 'Past paper', e: 'Mock test', t: 'Topic', l: 'Lecture', g: 'Page'};
+  const st = {k: '', s: '', x: false};
+  const P0 = new URLSearchParams(location.search);
+  if (P0.get('q')) inp.value = P0.get('q');
+  if (P0.get('k')) st.k = P0.get('k');
+  sm.insertAdjacentHTML('afterbegin', `<div class="sfilt"><div class="choice" role="group" aria-label="What to search">${KINDS.map(([k, t]) => `<button type="button" data-sk="${k}" aria-pressed="${k === st.k}">${t}</button>`).join('')}</div>
+    <label>Subject <select id="ssub"><option value="">All subjects</option></select></label>
+    <label class="sx"><input type="checkbox" id="sexact"> Exact words only</label></div>
+    <p class="note">Tip: put words in "quotes" to find an exact phrase; type a question ID such as JJ-1A2B3C4 to find that question.</p>`);
+  fetch(ROOT + 'data/syllabus.json').then(r => r.json()).then(d => { $('#ssub').insertAdjacentHTML('beforeend', d.map(([n]) => `<option>${esc(n)}</option>`).join('')); }).catch(() => {});
+  let M = null, PG = null, VOC = null;
+  const loadM = () => M || (M = fetch(ROOT + 'data/search-mcq.json').then(r => r.json()).then(d => {
+    const cnt = {}; return d.q.map(([ti, q, o, a]) => { const t = d.t[ti], n = cnt[ti] = (cnt[ti] || 0) + 1; return {q, o, a, s: d.s[t[0]], t: t[1], u: ROOT + t[2] + '#q' + n}; });
+  }).catch(e => { M = null; throw e; }));
+  const loadP = () => PG || (PG = fetch(ROOT + 'data/search-pages.json').then(r => r.json()).then(d => d.map(([k, title, u, s, h, b]) => ({k, title, u: /^https?:/.test(u) ? u : ROOT + u, s, h, b}))).catch(e => { PG = null; throw e; }));
   const rx = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  // Short terms (UN, EU, AI, IT, GDP) match whole words only, so "UN" does not find "under".
-  const finder = w => new RegExp(w.length <= 3 ? '(^|[^A-Za-z0-9])(' + rx(w) + ')(?![A-Za-z0-9])' : '()(' + rx(w) + ')', w.length <= 3 && w === w.toUpperCase() ? 'g' : 'gi');
-  const hl = (s, re) => { let out = '', last = 0, m; re.lastIndex = 0; while ((m = re.exec(s))) { const at = m.index + m[1].length; out += esc(s.slice(last, at)) + '<mark>' + esc(m[2]) + '</mark>'; last = at + m[2].length; if (!m[0].length) re.lastIndex++; } return out + esc(s.slice(last)); };
+  const STOP = new Set(['the', 'of', 'in', 'a', 'an', 'and', 'is', 'to', 'for', 'on', 'at', 'by', 'was', 'what', 'which', 'who', 'mcqs', 'mcq']);
+  const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  function terms(raw) {
+    const ph = raw.match(/^"(.+)"$/);
+    if (ph) return {list: [ph[1].trim()], phrase: true};
+    let ws = raw.split(/\s+/).filter(Boolean);
+    const keep = ws.filter(w => !STOP.has(w.toLowerCase()));
+    return {list: keep.length ? keep : ws, phrase: false};
+  }
+  // short words (UN, EU, GDP) and "Exact words" match whole words only
+  const finder = (w, exact) => new RegExp((exact || w.length <= 3 ? '(^|[^\\p{L}\\p{N}])(' : '()(') + rx(fold(w)) + ')' + (exact || w.length <= 3 ? '(?![\\p{L}\\p{N}])' : ''), w.length <= 3 && w === w.toUpperCase() && !exact ? 'gu' : 'giu');
+  const hl = (s, res) => {
+    const marks = [];
+    res.forEach(re => { const r = new RegExp(re.source, re.flags); let m; while ((m = r.exec(s))) { const at = m.index + m[1].length; if (m[2].length) marks.push([at, at + m[2].length]); else r.lastIndex++; } });
+    if (!marks.length) return esc(s);
+    marks.sort((a, b) => a[0] - b[0]); let o = '', last = 0;
+    marks.forEach(([a, b]) => { if (a < last) return; o += esc(s.slice(last, a)) + '<mark>' + esc(s.slice(a, b)) + '</mark>'; last = b; });
+    return o + esc(s.slice(last));
+  };
+  const qidOf = x => window.JJ.qid(x.q, x.o[x.a]);
+  function vocab(ms, ps) {
+    if (VOC) return VOC;
+    VOC = new Map();
+    const add = s => { (fold(s).toLowerCase().match(/[a-z]{4,}/g) || []).forEach(w => VOC.set(w, (VOC.get(w) || 0) + 1)); };
+    ms.forEach(x => { add(x.q); add(x.o[x.a]); }); ps.forEach(p => { add(p.title); add(p.h); });
+    return VOC;
+  }
+  function dist(a, b, max) {   // Damerau-Levenshtein, stops early past max
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    let p2 = null, p = Array.from({length: b.length + 1}, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const c = [i]; let lo = i;
+      for (let j = 1; j <= b.length; j++) {
+        let v = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (p2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+        c.push(v); lo = Math.min(lo, v);
+      }
+      if (lo > max) return max + 1;
+      p2 = p; p = c;
+    }
+    return p[b.length];
+  }
+  function correct(words, voc) {
+    let changed = false;
+    const fixed = words.map(w => {
+      const lw = fold(w).toLowerCase();
+      if (lw.length < 4 || !/^[a-z]+$/.test(lw) || voc.has(lw)) return w;
+      const max = lw.length >= 7 ? 2 : 1; let best = null, bf = 0, bd = 9;
+      for (const [v, f] of voc) { if (v[0] !== lw[0] && v[1] !== lw[1]) continue; const d = dist(lw, v, max); if (d <= max && (d < bd || (d === bd && f > bf))) { best = v; bf = f; bd = d; } }
+      if (best) { changed = true; return best; }
+      return w;
+    });
+    return changed ? fixed.join(' ') : '';
+  }
   const PAGE = 40;
-  let timer, hits = [], shown = 0, re = null;
-  const card = x => `<div class="hit"><small>${esc(x.s)} · ${esc(x.t)}</small><div class="qn" style="margin:4px 0"><span dir="auto">${hl(x.q, re)}</span></div>
-      <div dir="auto" class="note">${x.o.map((o, i) => `${L[i]}) ${hl(o, re)}`).join(' &nbsp; ')}</div><div dir="auto" class="k" style="color:var(--ok);font-weight:600">Answer: ${L[x.a]}) ${esc(x.o[x.a])}</div><a href="${esc(x.u)}">Practise this topic</a></div>`;
-  const more = () => {
+  let hits = [], pages = [], shown = 0, res = [], seq = 0, gaT = null, lastGA = '';
+  const mcqCard = x => `<div class="hit"><small>${esc(x.s)} · ${esc(x.t)} · <span class="qt-id">ID ${qidOf(x)}</span></small><div class="qn" style="margin:4px 0"><span dir="auto">${hl(x.q, res)}</span></div>
+      <div dir="auto" class="note">${x.o.map((o, i) => `${L[i]}) ${hl(o, res)}`).join(' &nbsp; ')}</div><div dir="auto" class="k" style="color:var(--ok);font-weight:600">Answer: ${L[x.a]}) ${esc(x.o[x.a])}</div><a href="${esc(x.u)}">Open this question in its topic</a></div>`;
+  const pageCard = p => `<a class="hit phit" href="${esc(p.u)}"${/^https?:/.test(p.u) || /\.pdf$/.test(p.u) ? ' target="_blank" rel="noopener"' : ''}><small><span class="kchip k-${p.k}">${KN[p.k]}</span>${p.s ? ' ' + esc(p.s) : ''}</small><b dir="auto">${hl(p.title, res)}</b>${p.h ? `<span class="note" dir="auto">${hl(p.h.slice(0, 180), res)}</span>` : ''}</a>`;
+  function more() {
     const box = $('#shits', out); if (!box) return;
-    box.insertAdjacentHTML('beforeend', hits.slice(shown, shown + PAGE).map(card).join('')); shown = Math.min(hits.length, shown + PAGE);
-    const b = $('#smore', out); if (b) { b.hidden = shown >= hits.length; b.textContent = `Show more (${hits.length - shown} left)`; }
-    const c = $('#scount', out); if (c) c.textContent = `Showing ${shown} of ${hits.length}.`;
-  };
-  const run = async () => {
-    const w = inp.value.trim();
-    if (w.length < 2) { out.innerHTML = '<p class="note">Type at least 2 letters, for example "UN", "IMF", "Indus" or "vitamin".</p>'; return; }
+    box.insertAdjacentHTML('beforeend', hits.slice(shown, shown + PAGE).map(mcqCard).join('')); shown = Math.min(hits.length, shown + PAGE);
+    const b = $('#smore', out); if (b) { b.hidden = shown >= hits.length; b.textContent = `Show more MCQs (${hits.length - shown} left)`; }
+  }
+  function sendGA(w, n) {
+    clearTimeout(gaT);
+    gaT = setTimeout(() => { if (w === lastGA) return; lastGA = w; ga('search', {search_term: w.slice(0, 100), results: n, kind: st.k || 'all'}); if (!n) ga('search_no_results', {search_term: w.slice(0, 100), kind: st.k || 'all'}); }, 1500);
+  }
+  async function run(forced) {
+    const raw = (forced || inp.value).trim(), my = ++seq;
+    try { history.replaceState(null, '', raw ? '?q=' + encodeURIComponent(raw) + (st.k ? '&k=' + st.k : '') : location.pathname); } catch (e) {}
+    if (raw.length < 2) { out.innerHTML = '<p class="note">Type at least 2 letters, for example "UN", "IMF", "Indus", "precis" or "Article 25".</p>'; return; }
     out.innerHTML = '<p class="note">Searching…</p>';
-    let d; try { d = await load(); } catch (e) { all = null; out.innerHTML = '<p class="notice">Could not load the questions. Please check your connection.</p>'; return; }
-    re = finder(w);
-    const has = t => { re.lastIndex = 0; return re.test(t); };
-    // Rank: in the question and the answer, then the question, then the answer, then only in a wrong option.
-    hits = [];
-    d.forEach((x, n) => { const inQ = has(x.q), inA = has(x.o[x.a]), inO = !inQ && !inA && x.o.some(has); if (inQ || inA || inO) hits.push({x, n, r: inQ && inA ? 0 : inQ ? 1 : inA ? 2 : 3}); });
-    hits.sort((p, q) => p.r - q.r || p.n - q.n); hits = hits.map(h => h.x); shown = 0;
-    out.innerHTML = `<p class="note">${hits.length} MCQ${hits.length === 1 ? '' : 's'} found. <span id="scount"></span> Matches in the question or the correct answer come first.</p><div id="shits"></div>
-      <p style="margin-top:14px"><button type="button" class="btn" id="smore" hidden>Show more</button></p>`;
-    if (!hits.length) { $('#scount', out).textContent = ''; return; }
-    more(); $('#smore', out).addEventListener('click', more);
-  };
-  inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 250); });
-  $('#sform').addEventListener('submit', e => { e.preventDefault(); run(); });
+    let ms, ps;
+    try { [ms, ps] = await Promise.all([st.k && st.k !== 'm' ? Promise.resolve([]) : loadM(), st.k === 'm' ? Promise.resolve([]) : loadP()]); }
+    catch (e) { out.innerHTML = '<p class="notice">Could not load the search index. Please check your connection and try again.</p>'; return; }
+    if (my !== seq) return;
+    const idm = raw.replace(/\s/g, '').match(/^JJ-?([0-9A-Z]{4,8})$/i);
+    if (idm) {
+      const want = 'JJ-' + idm[1].toUpperCase().padStart(7, '0'), all = await loadM();
+      hits = all.filter(x => qidOf(x) === want); pages = []; res = [];
+    } else {
+      const T = terms(raw), exact = st.x || T.phrase;
+      res = T.list.map(w => finder(w, exact));
+      const has = (t, re) => { re.lastIndex = 0; return re.test(fold(t)); };
+      const all = (t) => res.every(re => has(t, re));
+      hits = [];
+      if (!st.k || st.k === 'm') ms.forEach((x, n) => {
+        if (st.s && x.s !== st.s) return;
+        const text = x.q + ' \n ' + x.o.join(' \n ');
+        if (!all(text)) return;
+        const inQ = all(x.q), inA = res.some(re => has(x.o[x.a], re));
+        hits.push({x, n, r: inQ && inA ? 0 : inQ ? 1 : inA ? 2 : 3});
+      });
+      hits.sort((p, q) => p.r - q.r || p.n - q.n); hits = hits.map(h => h.x);
+      pages = (st.k === 'm' ? [] : ps.filter(p => (!st.k || p.k === st.k) && (!st.s || p.s === st.s) && all(p.title + ' ' + p.s + ' ' + p.h + ' ' + p.b)))
+        .map(p => ({p, r: all(p.title) ? 0 : all(p.h) ? 1 : 2})).sort((a, b) => a.r - b.r).map(x => x.p);
+      if (!hits.length && !pages.length && !forced && !T.phrase) {
+        const fix = correct(T.list, vocab(await loadM().catch(() => []), await loadP().catch(() => [])));
+        if (fix && my === seq) {
+          await run(fix);
+          const n = $('#sfixnote', out); if (n) n.innerHTML = `Showing results for <b>${esc(fix)}</b>. No results for “${esc(raw)}”.`;
+          sendGA(raw, 0); return;
+        }
+      }
+    }
+    shown = 0;
+    const n = hits.length + pages.length;
+    const pageBox = pages.length ? `<h3>Notes, papers, tests and pages <small>(${pages.length})</small></h3><div class="phits">${pages.slice(0, 12).map(pageCard).join('')}</div>${pages.length > 12 ? `<details><summary>Show ${pages.length - 12} more pages</summary><div class="phits">${pages.slice(12, 200).map(pageCard).join('')}</div></details>` : ''}` : '';
+    out.innerHTML = `<p class="note" id="sfixnote"></p>${n ? '' : `<p class="notice">Nothing found for “${esc(raw)}”${st.s ? ' in ' + esc(st.s) : ''}. Try fewer or shorter words${st.k || st.s ? ', or search everything' : ''}.</p>`}${pageBox}
+      ${hits.length ? `<h3>MCQs <small>(${hits.length})</small></h3><p class="note">Matches in the question or the correct answer come first.</p><div id="shits"></div><p style="margin-top:14px"><button type="button" class="btn" id="smore" hidden>Show more</button></p>` : ''}`;
+    if (hits.length) { more(); $('#smore', out).addEventListener('click', more); }
+    if (!forced) sendGA(raw, n);
+  }
+  let timer;
+  inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => run(), 300); });
+  form.addEventListener('submit', e => { e.preventDefault(); run(); });
+  sm.addEventListener('click', e => { const b = e.target.closest('[data-sk]'); if (!b) return; st.k = b.dataset.sk; $$('[data-sk]', sm).forEach(x => x.setAttribute('aria-pressed', x === b)); run(); });
+  $('#ssub').addEventListener('change', e => { st.s = e.target.value; run(); });
+  $('#sexact').addEventListener('change', e => { st.x = e.target.checked; run(); });
   run();
 }
 
@@ -814,7 +993,7 @@ if (sm) {
         } catch (e) { SUBS = null; SENDS = []; ALERR = e.code || e.message; }
       } catch (e) { dm.innerHTML = `<p class="notice">Could not load: ${esc(e.code || e.message)}. Check that the new database rules are published in Firebase.</p>`; return; }
       dm.innerHTML = `<p>Signed in as <b>${esc(staffName)}</b>. Answers show “${esc(staffName)}” under them.</p>
-        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a><a href="#d-rep">⚑ Reported errors (${REP.length})</a><a href="#d-alerts">📣 Exam alerts</a></nav>
+        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a><a href="#d-rep">⚑ Reported errors (${REP.length})</a><a href="#d-alerts">📣 Exam alerts</a><a href="#d-backup">💾 Backup</a></nav>
         <h2 id="d-new">New questions</h2>${N.map(x => edit(x, 'new')).join('') || '<p class="note">No new questions.</p>'}
         <h2 id="d-wait">Published, waiting for an answer</h2>${W.map(x => edit(x, 'pub')).join('') || '<p class="note">None.</p>'}
         <h2 id="d-ans">Answered</h2>${A.map(x => edit(x, 'pub')).join('') || '<p class="note">None yet.</p>'}
@@ -822,7 +1001,9 @@ if (sm) {
         <h2 id="d-rep">⚑ Reported errors, oldest first</h2><p class="note">Mistakes students reported on MCQs and study notes. Check each against a source, correct the question or note in the site's data (the developer rebuilds the site), then mark it resolved. Copies also arrive in Netlify → Forms → report.</p>
         ${REPERR ? `<p class="notice">Could not load the reports (${esc(REPERR)}). Publish the new database rules in Firebase (they include a "reports" section).</p>` : REP.map(repItem).join('') || '<p class="note">No open reports.</p>'}
         <h2 id="d-alerts">📣 Exam alerts</h2><p class="note">When a judicial exam is announced, write a short message here and send it to every student who asked for an email.</p>
-        ${ALERR ? `<p class="notice">Could not load the alert list (${esc(ALERR)}). Publish the new database rules in Firebase (they include "alerts" and "alertsends").</p>` : alertForm() + (SENDS.length ? '<h3>Sent before</h3>' + SENDS.map(sendItem).join('') : '')}`;
+        ${ALERR ? `<p class="notice">Could not load the alert list (${esc(ALERR)}). Publish the new database rules in Firebase (they include "alerts" and "alertsends").</p>` : alertForm() + (SENDS.length ? '<h3>Sent before</h3>' + SENDS.map(sendItem).join('') : '')}
+        <h2 id="d-backup">💾 Backup</h2><p class="note">Download a copy of the questions, answers, reports, alert list and team list (a JSON file). Keep it somewhere safe; do this once a week. Students' own results stay in their accounts (each student can download or delete them on My results).</p>
+        <div class="btns"><button type="button" class="btn" data-backup>Download a backup</button></div><p class="note" data-backupmsg></p>`;
     }
     /* Tell the student by email that the answer is ready (Netlify function /api/answer-email; it sends only if the
        student asked for it, once per question, and only when the owner has switched email on in Netlify). */
@@ -848,6 +1029,19 @@ if (sm) {
         await sendAlert(ref.id, msg);
         setTimeout(load, 4000);
       } catch (e) { btn.disabled = false; msg.textContent = 'Could not save: ' + (e.code || e.message); }
+    });
+    dm.addEventListener('click', async ev => {
+      if (!ev.target.closest('[data-backup]')) return;
+      const m = $('[data-backupmsg]', dm), s2 = fb.fs, out = {at: new Date().toISOString()};
+      const plain = v => v && typeof v.toMillis === 'function' ? new Date(v.toMillis()).toISOString() : Array.isArray(v) ? v.map(plain) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, plain(x)])) : v;
+      m.textContent = 'Reading the database…';
+      for (const c of ['questions', 'qa', 'reports', 'alerts', 'alertsends', 'staff']) {
+        try { out[c] = (await s2.getDocs(s2.collection(fb.db, c))).docs.map(d => ({id: d.id, ...plain(d.data())})); }
+        catch (e) { out[c] = 'not readable: ' + (e.code || e.message); }
+      }
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], {type: 'application/json'}));
+      a.download = 'justujuu-backup-' + out.at.slice(0, 10) + '.json'; a.click();
+      m.textContent = 'Backup downloaded: ' + Object.entries(out).filter(([k]) => k !== 'at').map(([k, v]) => k + ' ' + (Array.isArray(v) ? v.length : '–')).join(', ') + '.';
     });
     dm.addEventListener('click', async ev => {
       const b = ev.target.closest('button[data-sendmore]'); if (!b) return;
@@ -1146,4 +1340,33 @@ Store.onAuth(u => {
   main.prepend(bar);
   try { if (window.gtag) gtag('event', 'eng_reminder_shown', {kind: idle >= 3 ? 'idle' : due ? 'review' : 'redo'}); } catch (e) {}
 });
+})();
+
+// Job-advertisement pages (owner, 24 Dec 2026, item 5): the closing bar counts the days left and turns into
+// "Applications closed" by itself after the last date, even before the site is rebuilt.
+(function () {
+  const n = new Date(); n.setHours(0, 0, 0, 0);
+  document.querySelectorAll('[data-closebar]').forEach(bar => {
+    const d = Math.round((new Date(bar.dataset.closebar + 'T00:00:00') - n) / 864e5), root = document.body.dataset.root || '';
+    if (d < 0) { bar.classList.add('closed'); bar.querySelector('.wrap').innerHTML = `<b>Applications closed on ${bar.dataset.closetext}.</b> This page stays up so that you can prepare for the test; it is updated when the commission announces the test. <a href="${root}job-tests.html">Jobs open now</a>`; return; }
+    const s = bar.querySelector('[data-dleft]'); if (s) s.textContent = d === 0 ? 'Today is the last day.' : `${d} day${d === 1 ? '' : 's'} left.`;
+  });
+})();
+
+// Lectures on topic pages (item 10): the YouTube player loads only when the student taps the picture.
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('.vidbox'); if (!b) return;
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.dataset.vid) + '?autoplay=1&rel=0';
+  f.title = b.getAttribute('aria-label') || 'Lecture'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.className = 'vidframe';
+  b.replaceWith(f);
+  if (window.JJ) window.JJ.ga('lecture_play', {video_id: b.dataset.vid});
+});
+
+// Notes read to the end (item 15): a learning signal for Analytics, once per page view.
+(function () {
+  const art = document.querySelector('article.notes'); if (!art || !window.IntersectionObserver) return;
+  const end = document.createElement('span'); end.setAttribute('aria-hidden', 'true'); art.appendChild(end);
+  const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); if (window.JJ) window.JJ.ga('notes_read_end', {page_title: document.title.split('|')[0].trim().slice(0, 100)}); } });
+  io.observe(end);
 })();

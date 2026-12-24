@@ -1079,6 +1079,8 @@ import hashlib as _hl
 _ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
 _FC_SRC = os.path.join(SRC, 'firebase-config.js')
 _FC_INLINE = re.sub(r'/\*.*?\*/', '', open(_FC_SRC).read(), flags=re.S).strip() if os.path.exists(_FC_SRC) else ''
+JOB_CLOSE = {}   # job-advertisement page -> last date (ISO), filled from UPCOMING
+_DESC_SEEN = {}   # SEO (24 Dec 2026): no two pages share a description
 def page(path, title, desc, body, active='', urdu=False, head_extra='', og='assets/og.png'):
     depth = path.count('/')
     root = '/' if path == '404.html' else '../' * depth
@@ -1092,19 +1094,39 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
         cur = ' aria-current="page"' if key == active else ''
         tgt = ' target="_blank" rel="noopener"' if ext else ''
         return f'<a href="{href}"{cur}{tgt}>{label}</a>'
+    # SEO (owner, 24 Dec 2026, item 12): a description already used by another page gets this page's own title in front,
+    # and only the page's first <h1> stays a main heading (notes converted from Word sometimes carry their own).
+    if desc in _DESC_SEEN and _DESC_SEEN[desc] != path:
+        desc = (title.split('|')[0].strip() + ': ' + desc)[:300]
+    _DESC_SEEN.setdefault(desc, path)
+    _h1 = body.find('<h1')
+    if _h1 >= 0 and body.find('<h1', _h1 + 3) >= 0:
+        _end = body.find('</h1>', _h1) + 5
+        body = body[:_end] + re.sub(r'<(/?)h1\b', r'<\1h2', body[_end:])
+    jc = JOB_CLOSE.get(path)
+    closebar = ''
+    if jc:
+        _jd = _dt.date.fromisoformat(jc); _jf = f'{_jd.day} {_jd:%B %Y}'
+        if _jd < _dt.date.today():
+            title = re.sub(r'Last Date [^|]+', 'Applications Closed ', title).replace('  ', ' ')
+            closebar = (f'<div class="closebar closed"><div class="wrap"><b>Applications closed on {_jf}.</b> This page stays up so that you can prepare for the test; '
+                        f'it is updated when the commission announces the test. <a href="{root}job-tests.html">Jobs open now</a></div></div>\n')
+        else:
+            closebar = (f'<div class="closebar" data-closebar="{jc}" data-closetext="{_jf}"><div class="wrap"><b>Last date to apply: {_jf}.</b> '
+                        f'<span data-dleft="{jc}"></span> <a href="{root}job-tests.html">All jobs open now</a></div></div>\n')
     ca = _cat_active(path)
     if ca and active not in ('pmsgk', 'english', 'home'): active = ca
     # menu (owner's directions, 23 Dec 2026): the six main categories in the strip, then MCQs, Ask and Feedback; the rest under "More"
     main = [nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'css-corner.html', 'CSS', 'css'), nav(root + 'pms.html', 'PMS', 'pms'),
             nav(root + 'job-tests.html', 'Other exams and jobs', 'jobs'), nav(root + 'law.html', 'Law and Judiciary', 'law'), nav(root + 'english.html', 'English', 'english'),
             nav(root + 'gk-current-affairs.html', 'GK and Current Affairs', 'gk'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'ask.html', '🙋 Ask a question', 'ask'), nav(root + 'feedback.html', 'Feedback', 'feedback')]
-    navs = ''.join(main)
+    navs = ''.join(main[:8])   # owner, 24 Dec 2026 (simplify the menu): Home, PMS GK and the six categories; MCQs, Ask and Feedback are under More
     navs_all = ''.join(main[:8] + [nav(root + 'exam-calendar.html', '📅 Exam calendar', 'cal'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[8],
                        nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), nav(root + ECS_PAGE, '📊 Economy in numbers', 'notes'),
                        nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'hec-tests.html', 'HEC tests: LAW-GAT, LAT, HAT', 'hec'),
                        nav(root + 'skills.html', 'Practise by skill', 'skills'), nav(root + 'revision.html', 'My revision', 'rev'),
                        nav(root + 'search.html', 'Search', 'search'), nav(root + 'app.html', 'Get the app', 'app'), main[9], main[10], nav(YT, 'YouTube', 'yt', True)])
-    appbar = '' if path == 'app.html' else (f'<div class="appbar" role="region" aria-label="Justujuu app"><div class="wrap">'
+    appbar = '' if path != 'index.html' else (f'<div class="appbar" role="region" aria-label="Justujuu app"><div class="wrap">'
               f'<img src="{root}assets/icons/icon-192.png" alt="" width="40" height="40">'
               f'<p><b>📲 Get the free Justujuu app</b><span>All MCQs, notes and mocks on your phone · practise without internet</span></p>'
               f'<button type="button" class="abtn" data-install hidden>Install now</button><a class="abtn" href="{root}app.html" data-install-alt>Get the app</a>'
@@ -1156,18 +1178,19 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 {head_extra}
 </head>
 <body data-root="{root}">
+<a class="skip" href="#main">Skip to main content</a>
 {appbar}<header class="top"><div class="wrap">
 <button type="button" class="appback" onclick="history.length>1?history.back():location.href='{root}start.html'" aria-label="Back">‹</button><a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
 <nav class="nav" aria-label="Main">{navs}</nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel">{navs_all}</div></details><a class="revlink srchlink" href="{root}search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
 </div></header>
-{askbar}<main>
-{body}
+{askbar}<main id="main">
+{closebar}{body}
 {qa_block}
 </main>
 <footer class="band"><div class="wrap">
 <div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="{YT_SUB}" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="{WA}" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
 <div><h3>Subjects</h3>{foot_subj}<a href="{root}mcqs.html"><b>All subjects ›</b></a></div>
-<div><h3>Exams</h3><a href="{root}pms.html">PMS</a><a href="{root}pms-gk.html">PMS GK 5-week plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}css-corner.html">CSS</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}english.html">CSS English</a><a href="{root}job-tests.html">Job tests</a><a href="{root}hec-tests.html">LAW-GAT, LAT and HAT</a><a href="{root}exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}app.html">Get the app</a><a href="{root}ask.html">Ask a question</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
+<div><h3>Exams</h3><a href="{root}pms.html">PMS</a><a href="{root}pms-gk.html">PMS GK 5-week plan</a><a href="{root}pms-syllabus.html">PMS syllabus</a><a href="{root}css-corner.html">CSS</a><a href="{root}css-written.html">CSS 2027 written exam plan</a><a href="{root}css.html">CSS at a glance</a><a href="{root}css-syllabus.html">CSS syllabus</a><a href="{root}css-past-papers.html">CSS past papers</a><a href="{root}english.html">CSS English</a><a href="{root}job-tests.html">Job tests</a><a href="{root}hec-tests.html">LAW-GAT, LAT and HAT</a><a href="{root}exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="{root}mcqs.html">All MCQs</a><a href="{root}past-papers.html">Past papers</a><a href="{root}notes.html">Study notes</a><a href="{root}skills.html">Practise by skill</a><a href="{root}international-events.html">International Events</a><a href="{root}search.html">Search MCQs</a><a href="{root}law.html">Law for CSS and PMS</a><a href="{root}app.html">Get the app</a><a href="{root}ask.html">Ask a question</a><a href="{root}feedback.html">Feedback</a><a href="{root}account.html">My results</a><a href="{root}editorial-policy.html">How we check content</a><a href="{root}about.html">About and contact</a><a href="{root}privacy.html">Privacy policy</a></div>
 </div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© {YEAR} Justujuu. All rights reserved.</p></div></footer>
 <nav class="tabbar" aria-label="App"><a href="{root}start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="{root}mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="{root}exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="{root}revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="{root}search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
 <script>{_FC_INLINE}</script>
@@ -1193,6 +1216,35 @@ def yt_band(compact=False):
 def jsonblob(o):
     return json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
+# Final pass before the data files (owner, 24 Dec 2026, items 2 and 17):
+# 1. facts.json "fix" lists: one place to bring a fact's wording into line everywhere it appears (questions, explanations, notes).
+_FACTS = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'facts.json'), encoding='utf-8'))
+_ffix = collections.Counter()
+def _factfix(x):
+    if not isinstance(x, str): return x
+    for f in _FACTS:
+        for a, b in f.get('fix', []):
+            if a in x: x = x.replace(a, b); _ffix[f['id']] += 1
+    return x
+for _n in NOTES.values(): _n['html'] = _factfix(_n['html'])
+_dd = 0
+for _s in data:
+    _seen = set()
+    for _t in _s['topics']:
+        for _q in _t['qs']:
+            for _k in ('q', 'ex'):
+                if _k in _q: _q[_k] = _factfix(_q[_k])
+            _q['o'] = [_factfix(o) for o in _q['o']]
+        # 2. an exact repeat (same question and answer) inside one subject is left out, whatever fix made it identical
+        _keep = []
+        for _q in _t['qs']:
+            _key = (re.sub(r'\s+', ' ', _q['q'].strip().lower()), str(_q['o'][_q['a']]).strip().lower())
+            if _key in _seen: _dd += 1; continue
+            _seen.add(_key); _keep.append(_q)
+        _t['qs'] = _keep
+print('final pass: facts brought into line', sum(_ffix.values()), '· exact repeats left out', _dd)
+# topic names shared by two subjects get the subject in the page title (SEO: no duplicate titles)
+_TTL_DUP = collections.Counter(t['title'] for _s in data for t in _s['topics'] if t.get('title'))
 # ---------- data files ----------
 for sj in data:
     d = {'name': sj['name'], 'slug': sj['slug'], 'topics': [{'name': t['name'], 'slug': t['slug'], 'notes': bool(t['note']), 'qs': [[q['q'], q['o'], q['a']] + ([q.get('img', ''), q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else [q['img']] if q.get('img') else []) for q in t['qs']]} for t in sj['topics']]}
@@ -1212,6 +1264,54 @@ def lvchip(q):
     return f'<span class="lv lv{lv}" title="Estimated level">{LVNAME[lv]}</span>' if lv else ''
 def lvattr(q):
     return f' data-lv="{q["lv"]}"' if q.get('lv') else ''
+# ---------- Sources and review line on every topic and notes page (owner, 24 Dec 2026, item 8) ----------
+# "Last updated" is the day the page's questions or notes last changed: source/data/content_dates.json keeps a fingerprint of
+# each topic and the day it changed (updated by every build; commit it with the rest). REVIEWED records the day a subject's
+# answer keys and dated facts were last checked against sources (the dates logged in CLAUDE.md); subjects not listed say nothing.
+REVIEWED = {
+ 'Political Science': '10 December 2026', 'International Relations': '11 December 2026', 'English Precis and Composition': '11 December 2026',
+ 'Ethics for Non-Muslim Candidates': '11 December 2026', 'International Affairs for PMS': '11 December 2026', 'Pakistan Studies II': '10 December 2026',
+ 'Islamic Studies for CSS and PMS': '10 December 2026', 'Islamic Studies for CSS': '14 December 2026', 'General Science and Ability for CSS': '10 December 2026',
+ 'Pakistan Affairs': '12 December 2026', 'CSS Current Affairs': '13 December 2026', 'History of USA': '13 December 2026',
+ 'Environmental Science for CSS': '15 December 2026', 'Physics for CSS': '15 December 2026', 'Chemistry for CSS': '15 December 2026',
+ 'Economics for CSS': '17 December 2026', 'Governance and Public Policies for CSS': '17 December 2026', 'Public Administration for CSS': '17 December 2026',
+ 'Islamic History and Culture for CSS': '17 December 2026', 'European History for CSS': '17 December 2026', 'Psychology for CSS': '17 December 2026',
+ 'Gender Studies for CSS': '17 December 2026', 'Sociology for CSS': '18 December 2026', 'Anthropology for CSS': '18 December 2026',
+ 'Philosophy for CSS': '19 December 2026', 'English Literature for CSS': '19 December 2026', 'Law for CSS': '24 December 2026',
+ 'Mercantile Law for CSS': '24 December 2026', 'Muslim Law and Jurisprudence for CSS': '24 December 2026', 'Pre-Partition History': '9 December 2026',
+ 'Elections Act 2017': '13 December 2026', 'Punjabi for CSS': '14 December 2026', 'Pashto for CSS': '15 December 2026', 'Urdu for PMS': '11 December 2026',
+ 'LAT Past Questions': '13 December 2026',
+}
+_CD_FILE = os.path.join(os.path.dirname(SRC_JSON), 'content_dates.json')
+CONTENT_DATES = json.load(open(_CD_FILE, encoding='utf-8')) if os.path.exists(_CD_FILE) else {}
+_CD_NEW = {}
+def _fmt_day(iso): d = _dt.date.fromisoformat(iso); return f'{d.day} {d:%B %Y}'
+def content_date(s, t):
+    key = s['name'] + '|' + t['name']
+    if key in _CD_NEW: return _CD_NEW[key][1]
+    fp = _hl.md5(json.dumps([[q['q'], q['o'], q['a'], q.get('ex', ''), q.get('ref', '')] for q in t['qs']], ensure_ascii=False).encode()
+                 + ((t.get('note') or {}).get('html', '')).encode()).hexdigest()[:16]
+    old = CONTENT_DATES.get(key)
+    day = old[1] if old and old[0] == fp else _dt.date.today().isoformat()
+    _CD_NEW[key] = [fp, day]
+    return day
+def review_line(s, t, up):
+    chk = REVIEWED.get(s['name'])
+    bits = [f'Last updated {_fmt_day(content_date(s, t))}']
+    if chk: bits.append(f'answer keys and dated facts checked against sources on {chk}')
+    if any(q.get('ref') for q in t['qs']): bits.append('references are given under the answers')
+    return (f'<p class="revline">{e("; ".join(bits))}. <a href="{up}editorial-policy.html">How we check content</a> · '
+            f'Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p>')
+# ---------- YouTube lectures by topic (owner, 24 Dec 2026, item 10) ----------
+# source/data/videos.json: [{"id": "<YouTube video id>", "title": "...", "topics": ["Subject|Topic", "Subject"]}]. A video tagged with a
+# topic shows on that topic's practice and notes pages; one tagged with a whole subject shows on every topic page of it (after topic videos).
+_VF = os.path.join(os.path.dirname(SRC_JSON), 'videos.json')
+VIDEOS = json.load(open(_VF, encoding='utf-8')) if os.path.exists(_VF) else []
+def lecture_band(s, t):
+    vs = [v for v in VIDEOS if s['name'] + '|' + t['name'] in v.get('topics', [])] + [v for v in VIDEOS if s['name'] in v.get('topics', [])]
+    if not vs: return ''
+    cards = ''.join(f'<button type="button" class="vidbox" data-vid="{e(v["id"])}" aria-label="Play: {e(v["title"])}"><img src="https://i.ytimg.com/vi/{e(v["id"])}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true">▶</span><b>{e(v["title"])}</b></button>' for v in vs[:3])
+    return f'<section class="band soft"><div class="wrap"><h2>Watch the lecture</h2><p class="note">From the Justujuu YouTube channel. The video loads only when you tap it.</p><div class="vids">{cards}</div></div></section>\n'
 def badge_text(ex):
     """The badge as it should read on the day the site is built, so the page is right even before the browser script runs."""
     if ex.get('badge') == 'Applications open' and ex.get('closing'):
@@ -2387,6 +2487,16 @@ UPCOMING = [
   'phases': [('2026-12-07', 'Last date to apply: 7 December 2026'), ('2027-06-30', 'Written test: date to be announced')],
   'links': [('exams/ppsc-junior-computer-operator-ctd-2026.html', 'JCO mock test')]},
 ]
+# Expired announcements (owner, 24 Dec 2026, item 5): a card whose every stage is over is left out of the build; between builds
+# app.js hides it on the day. Each card's own pages (not mocks) get its last date, so they show a closing bar (page()).
+_TODAY = _dt.date.today().isoformat()
+_gone = [u['title'] for u in UPCOMING if u.get('phases') and u['phases'][-1][0] < _TODAY]
+UPCOMING = [u for u in UPCOMING if not (u.get('phases') and u['phases'][-1][0] < _TODAY)]
+if _gone: print('expired announcements left out:', '; '.join(_gone))
+for _u in UPCOMING + [dict(phases=[('2026-12-17', 'Last date')], links=[('kppsc-jobs-advt-10-2026.html', '')])]:
+    if _u.get('phases') and _u['phases'][0][1].startswith('Last date'):
+        for _h, _ in _u.get('links', []):
+            if _h.endswith('.html') and '/' not in _h and _h not in ('job-tests.html', 'exams.html'): JOB_CLOSE.setdefault(_h, _u['phases'][0][0])
 def _cur_phase(u):
     """(index, message) of the stage that is current on the day of the build, or (None, None) once every stage is over."""
     today = _dt.date.today().isoformat()
@@ -2461,14 +2571,15 @@ for s in data:
         body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="{sec2[0]}">{sec2[1]}</a> › <a href="../{s["slug"]}.html">{e(s["name"])}</a></p>
 <h1>{e(title)}</h1><p>{"HAT-style practice MCQs with answers. Tap an option" if s.get("hat") else "Questions recalled from the 2026 HEC LAT sittings, as MCQs with answers. Tap an option" if s.get("lat") else "Practice MCQs with answers for the Supreme Court of Pakistan jobs 2026 test. Tap an option" if s.get("scp") else "LAW-GAT MCQs with answers and legal references, following the HEC syllabus. Tap an option" if s.get("gat") else "MCQs with answers for PPSC, PMS, CSS and FPSC. Tap an option"} to check your answer, or take a timed test and get a topic-wise analysis.</p>
 <div class="btns"><a class="btn red" href="#testmount">Take a test</a><a class="btn ghost" href="#practice">Practise MCQs</a>{notes_btn(t, '', 'btn light')}</div></div></section>
-<section class="band soft"><div class="wrap"><div id="testmount" data-title="{e(title)}" data-subject="{e(s["name"])}" data-topic="{e(t["name"])}" data-path="{t["path"]}" data-notes="{t["npath"]}" data-ur="{1 if s["ur"] else 0}"></div></div></section>
+{lecture_band(s, t)}<section class="band soft"><div class="wrap"><div id="testmount" data-title="{e(title)}" data-subject="{e(s["name"])}" data-topic="{e(t["name"])}" data-path="{t["path"]}" data-notes="{t["npath"]}" data-ur="{1 if s["ur"] else 0}"></div></div></section>
 <section class="band" id="practice"><div class="wrap">{f'<p class="notice">{e(t["notice"])}</p>' if t.get("notice") else ""}
 <h2>Practice</h2>
+{review_line(s, t, '../../')}
 <div class="tools"><span class="score" id="pscore" aria-live="polite"></span><span class="btns"><button type="button" class="btn ghost" id="revealAll" aria-pressed="false" style="min-height:40px;padding:6px 14px">Show all answers</button><button type="button" class="btn ghost" id="resetPractice" style="min-height:40px;padding:6px 14px">Reset</button></span></div>
 <div id="qlist"{ur}>{"".join(items)}</div>
 <div style="margin-top:26px">{pn}</div></div></section>
 {yt_band()}"""
-        write(t['path'], page(t['path'], f'{title} with Answers | Justujuu', f'Free {title} with answers for the Supreme Court of Pakistan jobs 2026 test. Practise free online or take a timed test on Justujuu.' if s.get('scp') else f'Free {title} with answers for PPSC, PMS and CSS. Practise free online or take a timed test on Justujuu.', body, SEC(s, '')[2], urdu=s['ur']))
+        write(t['path'], page(t['path'], f'{title}{" (" + s["name"].replace(" for CSS and PMS", "").replace(" for CSS", " CSS") + ")" if _TTL_DUP[title] > 1 else ""} with Answers | Justujuu', f'Free {title} with answers for the Supreme Court of Pakistan jobs 2026 test. Practise free online or take a timed test on Justujuu.' if s.get('scp') else f'Free {title} with answers for PPSC, PMS and CSS. Practise free online or take a timed test on Justujuu.', body, SEC(s, '')[2], urdu=s['ur']))
 
         if t['note']:
             nh = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', t['note']['html'], flags=re.S)
@@ -2482,8 +2593,9 @@ for s in data:
             nbody = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../{s["slug"]}.html">{e(s["name"])}</a></p>
 <h1>{e(heading)}: Study Notes</h1><p>{e(s["notes_intro"]) if s.get("notes_intro") else ("Chapter " + t["chapter"] + " of the CSS and PMS " + e(s["name"]) + " notes: the main principles, each explained with a simple example. Read them, then test yourself.") if t.get("chapter") else ("Key facts, dates and names for the " + e(s["name"]) + " part of the PMS General Knowledge syllabus. Read them, then test yourself.")}</p>
 <div class="btns"><a class="btn red" href="{t["slug"]}.html#testmount">Test yourself</a><a class="btn ghost" href="{t["slug"]}.html#practice">Practise MCQs</a></div></div></section>
-<section class="band"><div class="wrap"><article class="notes prose"{ur}>{nh}</article>
+<section class="band"><div class="wrap">{review_line(s, t, '../../')}<article class="notes prose"{ur}>{nh}</article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="{t["slug"]}.html#testmount">Test yourself on this topic</a></div>{nav}</div></section>
+{lecture_band(s, t)}
 {yt_band()}"""
             if _econ_topic(s['name'], t['name']): nbody = _with_econ(nbody, '../../')
             if s.get('gat'):
@@ -2576,7 +2688,7 @@ for ex in EXAMS:
 <div class="btns"><a class="btn red" href="#testmount">Start the {MW}</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap prose" style="max-width:1000px"><h2>Key facts</h2><div class="facts">{facts}</div>{ex["extra"]}
 <p class="note">Source: {e(ex.get("source", "PPSC Advertisement No. 13/2026, published 22 November 2026."))} Always confirm details and apply on the official website, {e(ex.get("site", "ppsc.gop.pk"))}.</p></div></section>""" if ex['closing'] else f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../{exam_cat(ex["slug"])[0]}">{exam_cat(ex["slug"])[1]}</a> › {e(ex["short"])}</p>
-<span class="badge ok">{e(ex["badge"])}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}</p>
+<span class="badge ok"{close_attr(ex)}>{e(badge_text(ex))}</span><h1>{e(ex["title"])}</h1><p>{e(ex["intro"])}</p>
 <div class="btns"><a class="btn red" href="#testmount">Start the {MW}</a><a class="btn ghost" href="#syllabus">Syllabus and topics</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">{facts}</div></div></section>"""
     body += f"""<section class="band soft"><div class="wrap"><div id="testmount" data-src="../data/exam-{ex["slug"]}.json" data-title="{e(ex["short"])}: {MW}" data-subject="{e(ex["short"])} {"MCQ practice" if ex.get("practice") else "mock"}" data-path="exams/{ex["slug"]}.html" data-ur="{1 if ex.get("ur") else 0}" data-practice="{1 if ex.get("practice") else 0}"></div></div></section>
@@ -5323,7 +5435,43 @@ write('about.html', page('about.html', 'About Justujuu', 'About Justujuu, the fr
   f'''<section class="band pagehead"><div class="wrap"><h1>About Justujuu</h1><p><span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif">جستجو</span> means "the search" or "the quest". It is the companion website of the Justujuu YouTube channel.</p></div></section>
 <section class="band"><div class="wrap prose"><h2>Our mission: a completely free educational and professional resource</h2><p>Good preparation should not depend on money. Every MCQ, study note, mock test and video on Justujuu and our YouTube channel is free, and always will be.</p><h2>What we do</h2><p>Justujuu gives students preparing for CSS, PMS, PPSC, FPSC and other competitive exams a free place to practise. Every MCQ has its answer, every topic can be taken as a timed test, and students with a free account can save their results and track their progress.</p>
 <h2>What's coming</h2><p>We will keep adding more MCQs, exam guides, job and scholarship updates, e-magazines and e-books.</p>
-<h2>Contact</h2><p>For questions, suggestions or to report a wrong answer, message us through our YouTube channel.</p><a class="btn red" href="{YT}" target="_blank" rel="noopener">Justujuu on YouTube</a></div></section>''', 'about'))
+<h2>How we check content</h2><p>Our sources, checks, corrections policy and use of AI are set out on <a href="editorial-policy.html">How we check content</a>.</p><h2>Contact</h2><p>For questions or suggestions, use the <a href="feedback.html">Feedback page</a> or message us through our YouTube channel. To report a wrong answer, use “Report a mistake” under the question.</p><a class="btn red" href="{YT}" target="_blank" rel="noopener">Justujuu on YouTube</a></div></section>''', 'about'))
+# ---------- Editorial policy, corrections, contributors and use of AI (owner, 24 Dec 2026, item 16) ----------
+write('editorial-policy.html', page('editorial-policy.html', 'How We Check Content: Editorial Policy, Corrections and Use of AI | Justujuu',
+  'Who prepares Justujuu notes and MCQs, the sources we use, how answers are checked, how to report a mistake, and how AI tools are used.',
+  f'''<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="about.html">About</a> › How we check content</p>
+<h1>How we check content</h1><p>Our editorial policy, how we correct mistakes, who prepares the material and how we use AI tools. Justujuu is free, independent and not connected with FPSC, PPSC or any other commission.</p>
+<nav class="chips" aria-label="On this page"><a href="#who">Who prepares it</a><a href="#sources">Sources</a><a href="#checks">How it is checked</a><a href="#dates">Dates on pages</a><a href="#corrections">Corrections</a><a href="#ai">Use of AI</a><a href="#independence">Independence</a></nav></div></section>
+<section class="band"><div class="wrap prose" style="max-width:900px">
+<h2 id="who">Who prepares the material</h2>
+<p>The Justujuu team prepares everything on the site, led by the founder of the <a href="{YT}" target="_blank" rel="noopener">JUSTUJU جستجو YouTube channel</a>. Most notes and question banks begin as study material that the founder prepares or selects for each paper; the team then checks it, explains it and arranges it by the official syllabus.</p>
+<p><b>Contributors.</b> Teachers, officers and subject specialists are welcome to send material or to review a subject. Write to us through the <a href="feedback.html">Feedback page</a>. When we use someone's material we credit them, with their permission, on the subject's page.</p>
+<h2 id="sources">Sources we rely on</h2>
+<ul><li>The official syllabus, scheme and past papers of FPSC, PPSC and the other commissions, linked from each paper's page.</li>
+<li>The text of the law itself: the Constitution of Pakistan, the codes and acts, and reported judgments for case law.</li>
+<li>Official figures: the Pakistan Economic Survey, the Pakistan Bureau of Statistics (Census 2023, labour force and household surveys), the State Bank of Pakistan, the Finance Division and the budget documents.</li>
+<li>International bodies (the United Nations and its agencies, the IMF, the World Bank, WEF and similar) for their own reports and rankings.</li>
+<li>Established news organisations for recent events, preferring two reports that agree.</li></ul>
+<p>Where a question or a note rests on a particular source, the source is given under the answer as “Reference”, or at the end of the notes.</p>
+<h2 id="checks">How material is checked before it goes live</h2>
+<ul><li><b>Answer keys.</b> Every key is checked against its option text and against a source. Where a widely shared key is wrong, our answer follows the law or the official figure and the explanation says why.</li>
+<li><b>Dated facts.</b> Figures, office holders and events that change are checked against current sources on the day they are added, and again in a weekly review of current affairs.</li>
+<li><b>Automatic checks on every update.</b> Before the site is published, a script stops or flags: a question repeated within a subject, two options that are the same, an answer that is not among the options, a question without an explanation, a link that leads nowhere, a figure that disagrees with the central list of key facts, the name of another preparation website, and closing dates that have passed.</li>
+<li><b>Fair options.</b> We remove answer patterns that let a student guess without knowing: the right answer is spread evenly across A to D, “None of these” is right in about a quarter of the questions that offer it, and options are shuffled in every test. We keep rewriting questions whose right answer stands out by its length.</li>
+<li><b>Past papers.</b> Past-paper questions are typed again from public or recalled copies. They are not official keys; each carries its paper and year.</li></ul>
+<h2 id="dates">What the dates on a page mean</h2>
+<p>Each topic and notes page shows <b>Last updated</b>: the day its questions or notes last changed. Where a subject's answer keys and dated facts were checked against sources in a full review, the page also shows the date of that check.</p>
+<h2 id="corrections">Corrections policy</h2>
+<p>Every question has a short ID (for example JJ-1A2B3C4) and a <b>Report a mistake</b> button; every notes page has <b>Report an error in these notes</b>. Reports reach the team directly. We check each one against a source; if the report is right we correct the question or note everywhere it appears, and the page's “Last updated” date changes. If the report is not right, the question stays as it is. You can also write to us on the <a href="feedback.html">Feedback page</a>.</p>
+<h2 id="ai">How we use AI</h2>
+<p>We use AI tools (Anthropic's Claude) to help a small team keep a large site accurate. They help us:</p>
+<ul><li>write explanations for answers and additional practice questions on the official syllabus;</li>
+<li>check answer keys and look up current figures in the sources listed above;</li>
+<li>convert and format study notes, and find repeated, ambiguous or lopsided questions.</li></ul>
+<p>The founder decides what is published, and facts that can change are checked against current sources, not taken from an AI's memory. The <a href="english/essay-examiner.html">Essay examiner</a> gives feedback written by AI and says so on the page. AI tools can make mistakes, as people can; please report anything that looks wrong.</p>
+<h2 id="independence">Independence</h2>
+<p>Justujuu is not part of, and does not speak for, FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, ETC/HEC or any court or government office. Exam dates and rules on this site are taken from their notices, which you should always confirm on the commission's own website. Everything here is free.</p>
+</div></section>''', 'about'))
 write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Justujuu handles your account and test data.',
   f'''<section class="band pagehead"><div class="wrap"><h1>Privacy policy</h1><p>Last updated: December {YEAR}</p></div></section>
 <section class="band"><div class="wrap prose">
@@ -5901,7 +6049,7 @@ write('offline.html', page('offline.html', 'You are offline | Justujuu', 'This p
 <script>(async()=>{const box=document.getElementById('offlist');try{const c=await caches.open('jj-run');const seen=new Set();const items=(await c.keys()).map(r=>new URL(r.url)).filter(u=>u.origin===location.origin&&/(\\.html|\\/)$/.test(u.pathname)&&!/offline|login|account/.test(u.pathname)&&!seen.has(u.pathname)&&seen.add(u.pathname)).map(u=>{const n=decodeURIComponent(u.pathname.split('/').filter(Boolean).pop()||'home').replace('.html','').replace(/-/g,' ');return '<a href="'+u.pathname+'">'+n.charAt(0).toUpperCase()+n.slice(1)+'</a>'});box.innerHTML=items.length?items.join(''):'<p class="note">Nothing saved yet.</p>'}catch(e){box.innerHTML='<p class="note">Saved pages are not available in this browser.</p>'}})();</script>''', 'home'))
 
 def _pack_mb():   # size of the PMS GK offline pack, shown on its button
-    h = open(os.path.join(PUB, 'pms-gk.html'), encoding='utf-8').read(); main = h.split('<main>')[1].split('</main>')[0]
+    h = open(os.path.join(PUB, 'pms-gk.html'), encoding='utf-8').read(); main = h.split('<main id="main">')[1].split('</main>')[0]
     tot = len(h.encode())
     for l in set(re.findall(r'href="([^"#?]+)"', main)):
         f = os.path.normpath(os.path.join(PUB, l))
@@ -5915,6 +6063,61 @@ _gk = os.path.join(PUB, 'pms-gk.html'); _gkh = open(_gk, encoding='utf-8').read(
 open(os.path.join(PUB, 'sw.js'), 'w', encoding='utf-8').write(open(os.path.join(SRC, 'sw.template.js'), encoding='utf-8').read()
      .replace('__VERSION__', _now.strftime('%Y%m%d%H%M%S')).replace('__PRECACHE__', json.dumps(PRECACHE)))
 
+# ---------- Universal search index (owner, 24 Dec 2026, item 4) ----------
+# data/search-mcq.json: every MCQ (stem, options, answer) by subject and topic, without explanations, so search loads once and fast.
+# data/search-pages.json: every page (notes, lessons, past papers, mock tests, topic pages, guides) with its title, headings and
+# opening text, every CSS past paper PDF, and the lectures in videos.json. app.js searches both; IDs are made in the browser.
+_SI = {'s': [], 't': [], 'q': []}
+for _f in [sj['slug'] for sj in data] + (['past-papers'] if os.path.exists(os.path.join(PUB, 'data', 'past-papers.json')) else []):
+    _d = json.load(open(os.path.join(PUB, 'data', _f + '.json'), encoding='utf-8'))
+    _si = len(_SI['s']); _SI['s'].append(_d['name'])
+    for _t in _d['topics']:
+        _ti = len(_SI['t']); _SI['t'].append([_si, _t['name'], _t.get('url') or f"mcqs/{_d['slug']}/{_t['slug']}.html"])
+        for _q in _t['qs']: _SI['q'].append([_ti, _q[0], _q[1], _q[2]])
+open(os.path.join(PUB, 'data', 'search-mcq.json'), 'w', encoding='utf-8').write(json.dumps(_SI, ensure_ascii=False, separators=(',', ':')))
+_SKIP = re.compile(r'^(start|offline|404|login|account|answer-desk|search)\b|^skills/')
+_slug2name = {sj['slug']: sj['name'] for sj in data}
+_pages = []
+def _txt(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
+for _root, _dirs, _files in os.walk(PUB):
+    for _fn in _files:
+        if not _fn.endswith('.html'): continue
+        _rel = os.path.relpath(os.path.join(_root, _fn), PUB).replace(os.sep, '/')
+        if _SKIP.search(_rel): continue
+        _h = open(os.path.join(_root, _fn), encoding='utf-8').read()
+        if 'name="robots" content="noindex' in _h: continue
+        _m = re.search(r'<main[^>]*>(.*)</main>', _h, re.S)
+        if not _m: continue
+        _main = re.sub(r'<(script|style|nav|form|button)\b.*?</\1>', ' ', _m.group(1), flags=re.S)
+        _main = re.sub(r'<section class="band soft"><div class="wrap yt">.*?</section>|<section class="band qablock".*?</section>|<p class="(crumb|revline)">.*?</p>', ' ', _main, flags=re.S)
+        _t = re.search(r'<title>(.*?)</title>', _h, re.S)
+        _title = html.unescape(_t.group(1)).split(' | ')[0].strip() if _t else _rel
+        _heads = ' · '.join(dict.fromkeys(_txt(x) for x in re.findall(r'<h[23][^>]*>(.*?)</h[23]>', _main, re.S)))[:400]
+        _body = _txt(re.sub(r'<h1.*?</h1>', ' ', _main, count=1, flags=re.S))[:420]
+        if _rel.startswith(('mcqs/', 'notes/')) and (_rel.endswith('-notes.html') or _rel.startswith('notes/')): _k = 'n'
+        elif _rel.startswith('english/'): _k = 'n'
+        elif _rel.startswith(('past-papers', 'css-past-papers')): _k = 'p'
+        elif _rel.startswith('exams/'): _k = 'e'
+        elif _rel.startswith('mcqs/') and _rel.count('/') == 2: _k = 't'
+        else: _k = 'g'
+        _sub = _slug2name.get(_rel.split('/')[1], '') if _rel.startswith('mcqs/') and _rel.count('/') >= 1 else ''
+        _pages.append([_k, _title, _rel, _sub, _heads, _body])
+_CP = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'css_papers.json'), encoding='utf-8'))
+for _g in _CP['groups']:
+    for _sbj in _g['subjects']:
+        for _y, _v in sorted(_sbj['years'].items(), reverse=True):
+            _pages.append(['p', f"CSS {_sbj['name']} {_y} paper (FPSC, PDF)", f"assets/files/css-papers/{_v['file']}", '', _g['name'], f"FPSC's CSS question paper of {_y} for {_sbj['name']}."])
+for _v in VIDEOS:
+    _pages.append(['l', _v['title'], 'https://www.youtube.com/watch?v=' + _v['id'], '', ', '.join(_v.get('topics', [])), 'Lecture on the Justujuu YouTube channel.'])
+open(os.path.join(PUB, 'data', 'search-pages.json'), 'w', encoding='utf-8').write(json.dumps(_pages, ensure_ascii=False, separators=(',', ':')))
+print('search index:', len(_SI['q']), 'MCQs,', len(_pages), 'pages and papers')
+# ---------- syllabus map for the student dashboard (owner, 24 Dec 2026, item 11) ----------
+json.dump([[sj['name'], sj['slug'], [t['path'] for t in sj['topics']]] for sj in data if sj['topics']],
+          open(os.path.join(PUB, 'data', 'syllabus.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# ---------- content dates (review line) ----------
+if _CD_NEW != CONTENT_DATES:
+    json.dump(dict(sorted(_CD_NEW.items())), open(_CD_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    print('content dates: changed topics', sum(1 for k, v in _CD_NEW.items() if CONTENT_DATES.get(k) != v))
 open(os.path.join(PUB, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /login\nSitemap: {DOMAIN}/sitemap.xml\n')
 open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     ''.join(f'<url><loc>{u}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for u in urls) + '</urlset>\n')
