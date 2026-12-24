@@ -232,6 +232,7 @@
           const g = +b.dataset.i, ok = g === x.a;
           $$('.opt', box)[x.a].classList.add('right'); if (!ok) b.classList.add('wrong');
           if (ok) right++;
+          try { if (typeof gtag === 'function') gtag('event', 'mcq_attempt', {mode: kind === 'daily' ? 'daily_challenge' : 'revision', correct: ok ? 1 : 0, value: 1}); } catch (e) {}
           if (kind === 'rev') Rev.result(x.k, ok); else if (!ok) Rev.miss(x);
           const af = $('.after', box); af.hidden = false;
           af.innerHTML = `<p class="${ok ? 'c' : 'w'}"><b>${ok ? 'Right.' : 'Not quite.'}</b> Answer: ${L[x.a]}) ${esc(x.o[x.a])}</p>${x.ex ? `<p class="note">Explanation: ${esc(x.ex)}</p>` : ''}${x.ref ? `<p class="note">Reference: ${esc(x.ref)}</p>` : ''}

@@ -1065,7 +1065,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 <meta name="description" content="{e(desc)}">
 <meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-STEM4RDFJD');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());(function(){{var a=false,d=false;try{{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}}catch(e){{}}gtag('set','user_properties',{{app_mode:a?'installed_app':'browser'}});var c={{app_mode:a?'installed_app':'browser'}};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);}})();</script>
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">

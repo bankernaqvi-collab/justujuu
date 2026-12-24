@@ -14,6 +14,9 @@ const SS = {
 };
 const L = 'ABCD';
 const fmtTime = s => { s = Math.max(0, Math.round(s)); const m = Math.floor(s / 60); return m + ':' + String(s % 60).padStart(2, '0'); };
+/* Google Analytics events (owner, 24 Dec 2026: measure real student activity). Never throws, never waits.
+   mcq_attempt (value = questions answered), test_start, test_complete, notes_view, past_paper_view, past_paper_open, pwa_install, app_open. */
+const ga = (ev, p) => { try { if (typeof gtag === 'function') gtag('event', ev, p || {}); } catch (e) {} };
 const fmtDate = ts => { try { return new Date(ts).toLocaleDateString(undefined, {day:'numeric', month:'short', year:'numeric'}); } catch (e) { return ''; } };
 
 /* ---------- Accounts and results (Firebase, or this-browser preview mode) ---------- */
@@ -239,6 +242,7 @@ if (list) {
     $$('.opt', m)[a].classList.add('right');
     if (i === a) c++; else { b.classList.add('wrong'); w++; }
     upd();
+    ga('mcq_attempt', {mode: 'practice', correct: i === a ? 1 : 0, value: 1});
   });
   const rv = $('#revealAll');
   rv && rv.addEventListener('click', () => {
@@ -366,6 +370,7 @@ function Test(mount, pool, meta) {
     addEventListener('beforeunload', guard);
     tick = setInterval(timer, 1000);
     show(); mount.scrollIntoView({block: 'start'});
+    ga('test_start', {test_type: ex ? (meta.practice ? 'mcq_practice' : 'mock') : 'topic_test', test_name: String(meta.title || '').slice(0, 100), questions: qs.length});
   }
   function stop() { clearInterval(tick); tick = null; removeEventListener('beforeunload', guard); }
   function timer() {
@@ -442,6 +447,8 @@ function Test(mount, pool, meta) {
       </div>`;
     mount.scrollIntoView({block: 'start'});
     document.dispatchEvent(new CustomEvent('jj:testdone', {detail: {qs, ans, mount, title: meta.title}}));
+    ga('test_complete', {test_type: ex ? (meta.practice ? 'mcq_practice' : 'mock') : 'topic_test', test_name: String(meta.title || '').slice(0, 100), questions: qs.length, answered: qs.length - skipped, score_pct: pct, time_up: timeUp ? 1 : 0});
+    if (qs.length - skipped) ga('mcq_attempt', {mode: 'test', value: qs.length - skipped});
     const sm = $('#saveMsg', mount);
     if (Store.user) {
       try { await Store.save(r); sm.textContent = 'Saved to My results.'; sm.innerHTML += ` <a href="${ROOT}account.html">See all results</a>`; }
@@ -575,7 +582,7 @@ async function fileReport(r) {
   await s.addDoc(s.collection(fb.db, 'reports'), {kind: r.kind === 'notes' ? 'notes' : 'mcq', q: cut(r.q, 1500), opts: cut(r.opts, 1500), ans: cut(r.ans, 500),
     page: cut(r.page, 300), ptitle: cut(r.ptitle, 200), topic: cut(r.topic, 200), problem: cut(r.problem, 1500), name: cut(r.name, 60), at: s.serverTimestamp(), status: 'open'});
 }
-window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly, fileReport, drawAlerts: r => drawAlerts(r)};
+window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly, fileReport, drawAlerts: r => drawAlerts(r), ga};
 
 /* ---------- Search all MCQs ---------- */
 const sm = $('#searchmount');
@@ -934,6 +941,22 @@ async function drawAlerts(root) {
   paint();
 }
 drawAlerts();
+
+/* Page-type events: notes read, past papers seen, the installed app opened (once per session), PDF papers opened. */
+{
+  const path = location.pathname, h1 = (($('h1') || {}).textContent || '').trim().slice(0, 100);
+  if ($('article.notes')) ga('notes_view', {notes_title: h1});
+  if (/\/(css-)?past-papers(\/|\.html|$)/.test(path) || /^\/judicial\//.test(path) && $('#past')) ga('past_paper_view', {paper_page: h1});
+  try {
+    const app = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+    if (app && !sessionStorage.getItem('jj_app_open')) { sessionStorage.setItem('jj_app_open', '1'); ga('app_open', {}); }
+  } catch (e) {}
+  document.addEventListener('click', ev => {
+    const a = ev.target.closest('a[href$=".pdf"]'); if (!a) return;
+    const f = a.getAttribute('href');
+    if (/css-papers|judicial-papers|past-paper|CJ|QP|Papers|AD/i.test(f)) ga('past_paper_open', {file: f.split('/').pop().slice(0, 100)});
+  });
+}
 }
 
 // days-left countdowns (PMS GK etc.)
@@ -992,6 +1015,7 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
     document.documentElement.classList.add('noaskbar');
     try { localStorage.setItem('jj_askbar_x', Date.now() + 3 * 864e5); } catch (e) {}
   });
+  addEventListener('appinstalled', () => { ga('pwa_install', {where: location.pathname}); });
   addEventListener('appinstalled', () => { btns().forEach(x => { x.hidden = true; }); note('✓ Installed. Find Justujuu with your other apps.'); });
 
   // "Save for offline": saves this page and every page linked in the chosen area (with the test data they load).
