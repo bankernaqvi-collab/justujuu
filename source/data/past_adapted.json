@@ -1,0 +1,23 @@
+{
+ "_note": "Past-paper MCQs whose FPSC wording or options were changed here (defective originals: no right option, two right options, or a stem that needed the paper beside it). late_fixes labels them \"Adapted from …\" instead of \"Past paper\". Add an entry whenever a parser QFIX changes q/o of a question with src \"Past paper: …\".",
+ "stems": [
+  "Fixed costs are $200,000, variable cost $20 a unit and price $50. Break-even units are:",
+  "In C++, a function must change the variable passed to it without using pointer syntax. The parameter should be passed:",
+  "Which language cannot express all four common forms of inheritance through classes?",
+  "Which normal form removes transitive dependencies of non-key attributes on the key?",
+  "Boundaries at which earthquakes are only shallow (under about 20 km), with no intermediate or deep ones, are:",
+  "The leading causes of death in the world in the WHO estimates for 2019 are:",
+  "Who was the writer of “Spanish Islam”?",
+  "Evidence recorded without oath is:",
+  "Hearsay evidence is:",
+  "The term “Khabar Wahid” is used for a hadith:",
+  "In the view of the Mutazila, the Will of Allah can be traced:",
+  "In the classical Hanafi view, A fires at his enemy with intent to kill, but the shot kills another person by accident. A is liable for:",
+  "Two coaxial coils, P and Q, carry equal currents in the same direction and are pushed toward each other. The currents:",
+  "The Bohr model of the atom is based on:",
+  "On the four scales of measurement, data from a five-point Likert scale are:",
+  "The sample mean is called a:",
+  "The probability that the 5th success occurs on a given trial follows the:",
+  "Why is countercurrent exchange in fish gills so efficient?"
+ ]
+}

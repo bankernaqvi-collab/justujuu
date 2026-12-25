@@ -132,9 +132,22 @@ for _f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), '..', 'data',
     for _x in json.load(open(_f, encoding='utf-8')): NONE_FIX[(_x['q'], _x['a'])] = _x['w']
 NONE_USED = set()
 
+PAST_SRC = re.compile(r'^Past paper', re.I)
+ADAPTED = set(json.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'past_adapted.json'), encoding='utf-8'))['stems'])
+ADAPTED_USED = set()
+
+def past_label(q):
+    """Review of 25 Dec 2026: a past-paper question whose FPSC wording or options we had to change is labelled
+    'Adapted from past paper', so no changed question is shown as the paper's own."""
+    if q['q'] in ADAPTED and PAST_SRC.match(q.get('src') or ''):
+        q['src'] = 'Adapted from p' + q['src'][1:]; ADAPTED_USED.add(q['q'])
+        q['ex'] = (q.get('ex') or '').rstrip() + ' (Adapted: the wording or options differ from the printed paper so that the question has one clear answer.)'; STAT['past-paper questions labelled adapted'] += 1
+
 def none_fix(q):
     o = [str(x) for x in q['o']]
     k = (q['q'], o[q['a']])
+    if k in NONE_FIX and PAST_SRC.match(q.get('src') or ''):   # review of 25 Dec 2026: past papers keep FPSC's options
+        NONE_USED.add(k); STAT['"None of these": past-paper question left as set'] += 1; return
     if k not in NONE_FIX or o[-1].lower() != 'none of these' or q['a'] == len(o) - 1: return
     w = NONE_FIX[k]; NONE_USED.add(k)
     ans = o[q['a']]
@@ -156,6 +169,7 @@ def spread(qs):
     used = collections.Counter()
     for q in qs:
         if not isinstance(q, dict) or q.get('img') or len(q['o']) < 2: continue
+        if PAST_SRC.match(q.get('src') or ''): continue          # past papers keep FPSC's order (review, 25 Dec 2026)
         if RTL.search(q['q'] + ''.join(map(str, q['o']))) or LETTER_EX.search(q.get('ex', '')) or LETTER_Q.search(q['q']): continue
         o = list(map(str, q['o'])); n = len(o)
         k = n
@@ -247,8 +261,10 @@ def run(data):
                     q['o'] = [_HF['relabel'].get(str(x), x) for x in q['o']]
                 if (s['name'], t['name']) in FRAC_TOPICS: frac_fix(q)
                 none_fix(q)
+                past_label(q)
             spread(qs)
             t['qs'] = qs
     for k in set(HAND) - HAND_USED: print('LATE WARNING: hand fix matched nothing:', k[0][:70], '|', k[1])
+    for k in ADAPTED - ADAPTED_USED: print('LATE WARNING: adapted past-paper stem matched nothing:', k[:80])
     for k in set(NONE_FIX) - NONE_USED: print('LATE WARNING: "None of these" fix matched nothing:', k[0][:70], '|', k[1])
     return STAT

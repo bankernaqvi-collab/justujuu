@@ -19,16 +19,24 @@
   const iso = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
   const today = () => iso(new Date());
   const plus = (s, n) => { const d = new Date(s + 'T12:00:00'); d.setDate(d.getDate() + n); return iso(d); };
-  const hash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return 'q' + (h >>> 0).toString(36); };
+  // Question ID (review of 25 Dec 2026): djb2 (7 base-36 characters, the old ID) + 20 bits of FNV-1a (4 more), so two
+  // different questions no longer share an ID. Same as app.js qid(). Old revision lists are re-keyed once (migrate()).
+  const hash = s => { let h = 5381, f = 0x811c9dc5; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); h = ((h << 5) + h + c) | 0; f = Math.imul(f ^ c, 0x01000193); }
+    return 'q' + (h >>> 0).toString(36).padStart(7, '0') + ((f >>> 0) & 0xfffff).toString(36).padStart(4, '0'); };
   const keyOf = q => hash(q.q + '|' + q.o[q.a]);
-  const qidOf = q => 'JJ-' + keyOf(q).slice(1).toUpperCase().padStart(7, '0');   // the question's ID, as app.js qid()
+  const qidOf = q => 'JJ-' + keyOf(q).slice(1).toUpperCase();   // the question's ID, as app.js qid()
+  (function migrate() {
+    if (LS.get('jj_keys', 0) >= 2) return;
+    ['jj_rev', 'jj_saved'].forEach(name => { const o = LS.get(name, {}), n = {}; Object.values(o).forEach(x => { if (x && x.q && x.o) n[keyOf(x)] = x; }); LS.set(name, n); });
+    LS.set('jj_keys', 2);
+  })();
 
   const Rev = {
     all() { return LS.get('jj_rev', {}); },
     put(o) { LS.set('jj_rev', o); badge(); },
     miss(q) {                                       // answered wrongly: back to box 0, due tomorrow
       const o = this.all(), k = keyOf(q), old = o[k] || {};
-      o[k] = {q: q.q, o: q.o, a: q.a, ex: q.ex || '', ref: q.ref || '', t: q.t || '', u: q.u || '', box: 0, due: plus(today(), 1), n: (old.n || 0) + 1, ts: Date.now()};
+      o[k] = {q: q.q, o: q.o, a: q.a, ex: q.ex || '', ref: q.ref || '', t: q.t || '', u: q.u || '', img: q.img || '', box: 0, due: plus(today(), 1), n: (old.n || 0) + 1, ts: Date.now()};
       this.put(o);
     },
     result(k, right) {                              // answered in revision
@@ -44,7 +52,7 @@
     has(q) { return !!this.all()[keyOf(q)]; },
     toggle(q) {
       const o = this.all(), k = keyOf(q);
-      if (o[k]) delete o[k]; else o[k] = {q: q.q, o: q.o, a: q.a, ex: q.ex || '', ref: q.ref || '', t: q.t || '', u: q.u || '', ts: Date.now()};
+      if (o[k]) delete o[k]; else o[k] = {q: q.q, o: q.o, a: q.a, ex: q.ex || '', ref: q.ref || '', t: q.t || '', u: q.u || '', img: q.img || '', ts: Date.now()};
       LS.set('jj_saved', o); return !!o[k];
     }
   };
@@ -60,7 +68,7 @@
     const d = document.createElement('div');
     d.className = 'qtools';
     const on = Saved.has(q);
-    const id = 'JJ-' + keyOf(q).slice(1).toUpperCase().padStart(7, '0');
+    const id = qidOf(q);
     d.innerHTML = `<span class="qt-id" title="Question ID: quote it when you report a mistake">ID ${id}</span><button type="button" class="qt-save" aria-pressed="${on}">${on ? '★ Saved' : '☆ Save'}</button><button type="button" class="qt-rep">⚑ Report a mistake</button><a class="qt-ask" href="${askHref(q)}">❓ Ask about this</a>`;
     d.addEventListener('click', ev => {
       const b = ev.target.closest('button'); if (!b) return;
@@ -121,7 +129,7 @@
     const tm = $('#testmount'), D = tm ? tm.dataset : {};
     const qOf = m => ({q: $('.qn span[dir]', m).textContent, o: $$('.opt span[dir]', m).map(x => x.textContent), a: +m.dataset.a,
       ex: m.dataset.ex || '', ref: m.dataset.ref || '', t: m.dataset.t || D.topic || D.subject || document.title.split('|')[0].trim(),
-      u: location.pathname + '#' + m.id});
+      u: location.pathname + '#' + m.id, img: ($('img.qimg', m) || {}).src || ''});
     $$('.mcq', list).forEach(m => m.appendChild(tools(qOf(m))));
     list.addEventListener('click', e => {           // runs after the practice handler has marked the answer
       const b = e.target.closest('.opt'); if (!b) return;
@@ -153,7 +161,7 @@
     const rows = $$('.rv', mount);
     let n = 0;
     qs.forEach((x, i) => {
-      const q = {q: x.q, o: x.o, a: x.a, ex: x.ex || '', ref: x.ref || '', t: x.t || '', u: x.tu || ''};
+      const q = {q: x.q, o: x.o, a: x.a, ex: x.ex || '', ref: x.ref || '', t: x.t || '', u: x.tu || '', img: x.img || ''};
       if (ans[i] >= 0 && ans[i] !== x.a) { Rev.miss(q); n++; }
       if (rows[i]) rows[i].appendChild(tools(q));
     });
@@ -215,7 +223,7 @@
     function savedList() {
       const sv = Object.entries(Saved.all()).sort((a, b) => b[1].ts - a[1].ts);
       mount.innerHTML = `<div class="btns"><button class="btn ghost" data-go="home">‹ Back</button></div><h2>Saved questions</h2>` +
-        sv.map(([k, x]) => `<div class="rv"><div class="qn"><span dir="auto">${esc(x.q)}</span></div><div dir="auto"><span class="k">${L[x.a]}) ${esc(x.o[x.a])}</span></div>
+        sv.map(([k, x]) => `<div class="rv"><div class="qn"><span dir="auto">${esc(x.q)}</span></div>${x.img ? `<img class="qimg" src="${esc(x.img)}" alt="Diagram for this question" loading="lazy">` : ''}${x.upd ? `<p class="note">${esc(x.upd)}</p>` : ''}<div dir="auto"><span class="k">${L[x.a]}) ${esc(x.o[x.a])}</span></div>
           ${x.ex ? `<div class="note">Explanation: ${esc(x.ex)}</div>` : ''}<p class="src">${x.u ? `<a href="${esc(x.u)}">${esc(x.t || 'Open topic')}</a> · ` : ''}<button type="button" class="linkbtn" data-del="${k}">Remove</button></p></div>`).join('');
     }
     function quiz(items, kind) {
@@ -224,7 +232,8 @@
         if (i >= items.length) return end();
         const x = items[i];
         mount.innerHTML = `<div class="panel revq"><p class="label">${kind === 'daily' ? 'Daily challenge' : kind === 'saved' ? 'Saved questions' : 'Revision'} · question ${i + 1} of ${items.length}</p>
-          <div class="qn"><span dir="auto">${esc(x.q)}</span></div>
+          <div class="qn"><span dir="auto">${esc(x.q)}</span></div>${x.img ? `<img class="qimg" src="${esc(x.img)}" alt="Diagram for this question">` : ''}
+          ${x.upd ? `<p class="note">${esc(x.upd)}</p>` : ''}
           <div class="opts">${x.o.map((o, j) => `<button type="button" class="opt" data-i="${j}"><span class="bub">${L[j]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
           <div class="after" hidden></div></div>`;
         const box = $('.revq', mount);
@@ -293,6 +302,39 @@
       window.scrollTo({top: mount.getBoundingClientRect().top + scrollY - 90});
     });
     home();
+    refresh().then(n => { if (n && $('.revgrid', mount)) home(); });
+  }
+
+  /* Saved and mistake copies are refreshed from the current question bank once a day (review of 25 Dec 2026), so a
+     question corrected after it was saved shows its corrected options, answer and explanation, with a note. */
+  async function refresh() {
+    if (LS.get('jj_refreshed', '') === today()) return 0;
+    const lists = {jj_rev: Rev.all(), jj_saved: Saved.all()}, slugs = new Set();
+    const sub = x => ((x.u || '').match(/mcqs\/([a-z0-9-]+)\//) || [])[1];
+    Object.values(lists).forEach(o => Object.values(o).forEach(x => { const s = sub(x); s && slugs.add(s); }));
+    if (!slugs.size) { LS.set('jj_refreshed', today()); return 0; }
+    const bank = {};
+    for (const s of [...slugs].slice(0, 12)) {
+      try { const d = await (await fetch(ROOT + 'data/' + s + '.json')).json(); const m = bank[s] = new Map(); d.topics.forEach(t => t.qs.forEach(r => m.set(r[0], r))); } catch (e) { return 0; }
+    }
+    let changed = 0;
+    Object.entries(lists).forEach(([name, o]) => {
+      const n = {};
+      Object.entries(o).forEach(([k, x]) => {
+        const m = bank[sub(x)], r = m && m.get(x.q);
+        if (m && !r) { if (!x.upd) { x.upd = 'This question has been reworded or removed since you saved it; see the topic page for the current version.'; changed++; } n[k] = x; return; }
+        if (r) {
+          const same = JSON.stringify(r[1]) === JSON.stringify(x.o) && r[2] === x.a || r[1][r[2]] === x.o[x.a] && r[1].length === x.o.length && r[1].every(v => x.o.includes(v));
+          if (!same) { x.o = r[1]; x.a = r[2]; x.upd = 'This question was corrected after you saved it: the options and answer shown are the current ones.'; changed++; }
+          if (r[4] !== undefined && (r[4] || '') !== (x.ex || '')) { x.ex = r[4] || ''; x.ref = r[5] || ''; changed++; }
+          if (r[3] && !x.img) x.img = ROOT + 'assets/img/maths/' + r[3];
+        }
+        n[keyOf(x)] = x;
+      });
+      LS.set(name, n);
+    });
+    LS.set('jj_refreshed', today()); badge();
+    return changed;
   }
 
   badge();

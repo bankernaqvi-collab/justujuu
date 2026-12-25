@@ -28,6 +28,24 @@ for f in subs:
 for s, n in noex.items(): W(f'{n} question(s) without an explanation in {s}')
 dups = [k for k, v in seen.items() if v > 1]
 if dups: W(f'{len(dups)} question(s) repeated within their subject, e.g. {dups[0][0]}: {dups[0][1][:70]}')
+# ---- question IDs (review of 25 Dec 2026): two different questions must never share an ID (same hash as app.js qid)
+def _qid(q, a):
+    b = (q + '|' + a).encode('utf-16-le'); h, f = 5381, 0x811c9dc5
+    for i in range(0, len(b), 2):
+        c = b[i] | (b[i + 1] << 8); h = (h * 33 + c) & 0xffffffff; f = ((f ^ c) * 0x01000193) & 0xffffffff
+    def b36(n, w):
+        d = ''
+        while n: n, r = divmod(n, 36); d = '0123456789abcdefghijklmnopqrstuvwxyz'[r] + d
+        return d.rjust(w, '0')
+    return 'JJ-' + (b36(h, 7) + b36(f & 0xfffff, 4)).upper()
+_ids = {}
+for f in subs:
+    d = json.load(open(f, encoding='utf-8'))
+    for t in d.get('topics', []):
+        for q in t['qs']:
+            if not (0 <= q[2] < len(q[1])): continue
+            k = (q[0], str(q[1][q[2]])); i = _qid(*k)
+            if _ids.setdefault(i, k) != k: H(f'two questions share the ID {i}: {k[0][:50]} / {_ids[i][0][:50]}')
 # ---- mocks
 for f in glob.glob(DATA + '/exam-*.json'):
     d = json.load(open(f, encoding='utf-8')); used = set()

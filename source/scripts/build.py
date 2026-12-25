@@ -1093,6 +1093,7 @@ _ART = ['2A', '10A', '19A', '25A', '63A', '140A', '175A', '203C', '270A']
 QSTAT = collections.Counter()
 def _qfix(q):
     o, a = q['o'], q['a']
+    if re.match(r'Past paper', q.get('src') or ''): return    # review of 25 Dec 2026: past papers keep FPSC's options
     if not isinstance(o, list) or not (0 <= a < len(o)): return
     ans = o[a]
     w = QFIX.get((q['q'], ans))
@@ -1190,7 +1191,7 @@ for _ps in PAST:
     if not _labs: print(f'WARNING: past-paper subject without labels: {_ps["name"]}'); continue
     _slug = slugify(_ps['name'])
     _t = {'name': f'Past PPSC papers: {_ps["name"]}', 'slug': 'past-' + _slug, 'path': f'past-papers/{_slug}.html', 'npath': '', 'note': None, 'labels': _labs,
-          'qs': [dict({'q': f'{q["q"]} [{q["src"]}]', 'o': q['o'], 'a': q['a']}, **{k: q[k] for k in ('ex', 'ref', 'lv') if q.get(k)})
+          'qs': [dict({'q': f'{q["q"]} [{q["src"]}]', 'o': q['o'], 'a': q['a'], 'pastp': 1}, **{k: q[k] for k in ('ex', 'ref', 'lv') if q.get(k)})
                  for q in _ps['qs']]}
     TOPIC[(PAST_SUBJ, _ps['name'])] = ({'name': PAST_SUBJ}, _t)
     for l in _labs: LBL[l].append((PAST_SUBJ, _ps['name']))
@@ -1395,10 +1396,17 @@ for _s in data:
         _t['qs'] = _keep
 print('final pass: facts brought into line', sum(_ffix.values()), '· exact repeats left out', _dd)
 # topic names shared by two subjects get the subject in the page title (SEO: no duplicate titles)
+# Review of 25 Dec 2026: a past-paper question keeps the paper's own option order in every test (flag 1 at the
+# end of its row; app.js mixOpts leaves it alone). Topic rows: [q, o, a, img, ex, ref, 1]; mock rows: index 7.
+_isp = lambda q: 1 if q.get('pastp') or re.match(r'Past paper', q.get('src') or '') else 0
+def _qrow(q):
+    r = [q['q'], q['o'], q['a']]
+    if _isp(q): return r + [q.get('img', ''), q.get('ex', ''), q.get('ref', ''), 1]
+    return r + ([q.get('img', ''), q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else [q['img']] if q.get('img') else [])
 _TTL_DUP = collections.Counter(t['title'] for _s in data for t in _s['topics'] if t.get('title'))
 # ---------- data files ----------
 for sj in data:
-    d = {'name': sj['name'], 'slug': sj['slug'], 'topics': [{'name': t['name'], 'slug': t['slug'], 'notes': bool(t['note']), 'qs': [[q['q'], q['o'], q['a']] + ([q.get('img', ''), q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else [q['img']] if q.get('img') else []) for q in t['qs']]} for t in sj['topics']]}
+    d = {'name': sj['name'], 'slug': sj['slug'], 'topics': [{'name': t['name'], 'slug': t['slug'], 'notes': bool(t['note']), 'qs': [_qrow(q) for q in t['qs']]} for t in sj['topics']]}
     open(os.path.join(PUB, 'data', sj['slug'] + '.json'), 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
 
 # ---------- exams announced (syllabus covered on this site) ----------
@@ -2052,11 +2060,11 @@ if GAT:
     assert len(gtopics) == len(GW) and sum(GW) == 100
     EXAMS.append(
      {'slug': 'hec-law-gat', 'short': 'LAW-GAT (HEC)', 'org': 'HEC',
-      'title': 'HEC LAW-GAT: Law Graduate Assessment Test', 'badge': 'Next test 20 December 2026', 'closing': '',
+      'title': 'HEC LAW-GAT: Law Graduate Assessment Test', 'badge': 'Next test date awaited (last test 20 Dec 2026)', 'closing': '',
       'intro': 'Passing the LAW-GAT is required before a law graduate can seek enrolment with the Bar as an advocate. The Education Testing Council (ETC) of HEC holds it four times a year. This mock follows the HEC syllabus: 100 MCQs spread across the six subjects exactly as HEC distributes them.',
       'facts': [('Conducted by', 'Education Testing Council (ETC), Higher Education Commission'), ('Who sits it', 'Holders of an LLB or equivalent degree recognised by HEC/PBC'),
                 ('Test', '100 MCQs on the HEC LAW-GAT syllabus'), ('Qualifying score', '50 out of 100; scores valid for two years'),
-                ('Next test', 'Sunday 20 December 2026 (registration closed 29 November; roll number slips 11 December; result 31 December)'), ('Frequency', 'Four tests a year')],
+                ('Last test', 'Sunday 20 December 2026 (result 31 December)'), ('Next test', 'Date awaited: see ETC’s Test Calendar 2027 on etc.hec.gov.pk'), ('Frequency', 'Four tests a year')],
       'source': 'HEC LAW-GAT syllabus and ETC Test Calendar 2026 (revised 25 August 2026).',
       'extra': '<h3>HEC syllabus distribution</h3><div class="scroll"><table><thead><tr><th>Subject</th><th class="num">MCQs</th></tr></thead><tbody><tr><td>Constitution: leading cases 5, Constitution of Pakistan 1973 10, international law 5</td><td>20</td></tr><tr><td>Jurisprudence: English 5, Islamic 5</td><td>10</td></tr><tr><td>Civil Procedure Code</td><td>20</td></tr><tr><td>Criminal law: PPC 10, CrPC 10</td><td>20</td></tr><tr><td>Law of Evidence (Qanun-e-Shahadat Order, 1984)</td><td>20</td></tr><tr><td>Professional Ethics (Chapter XII, PLP &amp; BC Rules 1976)</td><td>10</td></tr></tbody></table></div><div class="btns"><a class="btn" href="../law-gat.html">LAW-GAT notes and MCQs</a><a class="btn ghost" href="../mcqs/law-gat/past-law-gat-questions-2018-2026.html">Past LAW-GAT questions</a></div>',
       'full': 100, 'mins': 100,
@@ -2514,7 +2522,7 @@ def _interleave(keys, tidx, tlist, borrow=False):
     for k in keys:
         sj, t = TOPIC[k]
         if k not in tidx: tidx[k] = len(tlist); tlist.append([t['name'], t['path'], t['npath']])
-        qs = [[q['q'], q['o'], q['a'], tidx[k], q.get('ex', ''), q.get('ref', ''), q.get('lv') or 1] for q in t['qs'] if not q.get('img') and not (borrow and q.get('local'))]
+        qs = [[q['q'], q['o'], q['a'], tidx[k], q.get('ex', ''), q.get('ref', ''), q.get('lv') or 1] + ([1] if _isp(q) else []) for q in t['qs'] if not q.get('img') and not (borrow and q.get('local'))]
         rnd.shuffle(qs); lists.append(qs)
     out = []
     for row in itertools.zip_longest(*lists):
@@ -2639,7 +2647,7 @@ UPCOMING = [
   'phases': [('2026-12-13', 'Test on Sunday 13 December 2026 (registration closed; roll number slips from 4 December)'), ('2026-12-31', 'Result expected on 31 December 2026'), ('2027-03-31', 'Next HAT: 2027 dates to be announced by ETC (HAT is held about every quarter)')],
   'links': [('hat.html', 'HAT preparation'), ('exams/hec-hat-1.html', 'HAT-I mock'), ('exams/hec-hat-3.html', 'HAT-III mock')]},
  {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
-  'phases': [('2026-12-28', 'Last date to apply: Monday 28 December 2026 (24:00), online on etc.hec.gov.pk · result of the 15 November LAT due 24 December'), ('2027-01-31', 'LAT on Sunday 31 January 2027 (tentative); roll number slips on etc.hec.gov.pk'), ('2027-04-30', 'Next LAT: dates in ETC’s Test Calendar 2027 on etc.hec.gov.pk')],
+  'phases': [('2026-12-28', 'Last date to apply: Monday 28 December 2026 (24:00), online on etc.hec.gov.pk · results of the 15 November LAT: on etc.hec.gov.pk'), ('2027-01-31', 'LAT on Sunday 31 January 2027 (tentative); roll number slips on etc.hec.gov.pk'), ('2027-04-30', 'Next LAT: dates in ETC’s Test Calendar 2027 on etc.hec.gov.pk')],
   'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
  {'org': 'PPSC', 'title': 'PPSC Advertisement 14/2026: 266 posts', 'sub': 'Junior Clerks (Rawalpindi, Multan, Murree), Probation Officers, Accounts and Audit Officers, Assistants, Civil Defence Officers and more · mock tests ready', 'new': True,
   'phases': [('2027-01-01', 'Last date to apply: Friday 1 January 2027 (online on ppsc.gop.pk)'), ('2027-06-30', 'PPSC tests: schedules on ppsc.gop.pk')],
@@ -2927,7 +2935,7 @@ for l, (lname, ldesc) in BL.LABELS.items():
         sj, t = TOPIC[(sn, tn)]
         qs = [q for q in t['qs'] if not q.get('img') and not q.get('local')]; srnd.shuffle(qs)
         tps.append({'name': t['name'], 'slug': t['slug'], 'url': t['path'], 'notes': bool(t['note']),
-                    'qs': [[q['q'], q['o'], q['a']] + (['', q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in qs[:80]]})
+                    'qs': [_qrow(q) for q in qs[:80]]})
     open(os.path.join(PUB, 'data', f'skill-{l}.json'), 'w', encoding='utf-8').write(json.dumps({'name': lname, 'slug': 'skill-' + l, 'topics': tps}, ensure_ascii=False, separators=(',', ':')))
     used = ''.join(f'<a href="../exams/{x["slug"]}.html">{e(x["short"])}</a>' for x in SKILL_EX[l])
     ur = l == 'urdu'
@@ -3062,7 +3070,7 @@ if PAST:
     pareas = []
     for sj in PAST:
         n = max(3, round(100 * len(sj['qs']) / tot))
-        pareas.append({'name': sj['name'], 'id': sj['slug'], 'n': n, 'qs': [[q['q'], q['o'], q['a'], PAST.index(sj)] + ([q.get('ex', ''), q.get('ref', '')] if q.get('ex') or q.get('ref') else []) for q in sj['qs']]})
+        pareas.append({'name': sj['name'], 'id': sj['slug'], 'n': n, 'qs': [[q['q'], q['o'], q['a'], PAST.index(sj), q.get('ex', ''), q.get('ref', ''), q.get('lv') or 1, 1] for q in sj['qs']]})
     diff = 100 - sum(a['n'] for a in pareas); max(pareas, key=lambda a: a['n'])['n'] += diff
     open(os.path.join(PUB, 'data', 'exam-past-papers.json'), 'w', encoding='utf-8').write(json.dumps({'name': 'Past papers mock', 'full': 100, 'mins': 100, 'areas': pareas, 'topics': [[f'Past papers: {sj["name"]}', sj['path'], ''] for sj in PAST]}, ensure_ascii=False, separators=(',', ':')))
     # search data
@@ -3505,7 +3513,7 @@ if HAT:
 <h1>HAT: HEC Higher Education Aptitude Test</h1><p>Free preparation for the HAT that HEC's Education Testing Council holds for admission to MS/MPhil programmes and for HEC scholarships: practice MCQs for verbal, analytical and quantitative reasoning, with a full 100-question mock for each of the five HAT categories.</p>
 <div class="btns"><a class="btn red" href="#categories">Choose your category</a><a class="btn ghost" href="#practice">Practise by section</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">
-<div class="fact"><span>Next test</span><b>Sunday 13 December 2026</b></div><div class="fact"><span>Roll number slips</span><b>From 4 December 2026</b></div>
+<div class="fact"><span>Last test</span><b>Sunday 13 December 2026</b></div><div class="fact"><span>Next test</span><b>2027 dates awaited from ETC</b></div>
 <div class="fact"><span>Result</span><b>31 December 2026 (expected)</b></div><div class="fact"><span>Test</span><b>100 MCQs, 120 minutes</b></div>
 <div class="fact"><span>Qualifying score</span><b>50 out of 100</b></div><div class="fact"><span>Score valid for</span><b>Two years</b></div></div>
 <p class="note">The last test was on 13 December 2026 (result due 31 December). ETC holds the HAT about every quarter; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for the 2027 dates.</p></div></section>
@@ -3576,7 +3584,7 @@ if LAT:
 <section class="band"><div class="wrap"><div class="facts">
 <div class="fact"><span>Eligibility</span><b>12 years of education, any discipline</b></div><div class="fact"><span>Part I</span><b>75 MCQs, 100 minutes</b></div>
 <div class="fact"><span>Part II</span><b>Essay 15 + personal statement 10, 40 minutes</b></div><div class="fact"><span>Pass mark</span><b>50 out of 100</b></div>
-<div class="fact"><span>Last test</span><b>15 November 2026; result expected 24 December</b></div><div class="fact"><span>Next test</span><b>Sunday 31 January 2027 (tentative)</b></div><div class="fact"><span>Apply by</span><b>Monday 28 December 2026, online on etc.hec.gov.pk</b></div></div>
+<div class="fact"><span>Last test</span><b>15 November 2026; results on etc.hec.gov.pk</b></div><div class="fact"><span>Next test</span><b>Sunday 31 January 2027 (tentative)</b></div><div class="fact"><span>Apply by</span><b>Monday 28 December 2026, online on etc.hec.gov.pk</b></div></div>
 <p class="note">Test pattern from HEC's Content Weightages for the LAT. ETC holds the LAT several times a year; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for registration and dates.</p></div></section>
 <section class="band soft"><div class="wrap"><h2>Part I: 75 MCQs, part by part</h2>
 <table class="stack"><thead><tr><th>Part</th><th class="num">MCQs</th><th>Practise</th></tr></thead><tbody>{prow}</tbody></table>
@@ -3626,7 +3634,7 @@ if GAT:
 <p>Free, complete preparation for HEC's LAW-GAT, which law graduates must pass before seeking enrolment with the Bar as advocates: study notes for every unit of the HEC syllabus, practice MCQs with legal references, past LAW-GAT questions, and a full 100-question mock test with a syllabus-wise analysis.</p>
 <div class="btns"><a class="btn red" href="exams/hec-law-gat.html">Take the full mock test</a><a class="btn ghost" href="{past_t["path"]}">Past LAW-GAT questions</a><a class="btn ghost" href="{cases_t["npath"]}">Start with the leading cases</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">
-<div class="fact"><span>Next test</span><b>Sunday 20 December 2026</b></div><div class="fact"><span>Roll number slips</span><b>11 December 2026</b></div>
+<div class="fact"><span>Last test</span><b>Sunday 20 December 2026</b></div><div class="fact"><span>Next test</span><b>Date awaited (ETC Test Calendar 2027)</b></div>
 <div class="fact"><span>Result</span><b>31 December 2026</b></div><div class="fact"><span>Test</span><b>100 MCQs, HEC syllabus</b></div>
 <div class="fact"><span>Qualifying score</span><b>50 out of 100</b></div><div class="fact"><span>Score valid for</span><b>Two years</b></div></div>
 <p class="note">Dates from the ETC Test Calendar 2026 (revised 25 August 2026). Registration for this test closed on 29 November 2026. HEC holds the LAW-GAT four times a year; check <a href="https://www.hec.gov.pk/" target="_blank" rel="noopener">hec.gov.pk</a> for the next announcement.</p></div></section>
@@ -5686,7 +5694,7 @@ write('editorial-policy.html', page('editorial-policy.html', 'How We Check Conte
 <h2 id="dates">What the dates on a page mean</h2>
 <p>Each topic and notes page shows <b>Last updated</b>: the day its questions or notes last changed. Where a subject's answer keys and dated facts were checked against sources in a full review, the page also shows the date of that check.</p>
 <h2 id="corrections">Corrections policy</h2>
-<p>Every question has a short ID (for example JJ-1A2B3C4) and a <b>Report a mistake</b> button; every notes page has <b>Report an error in these notes</b>. Reports reach the team directly. We check each one against a source; if the report is right we correct the question or note everywhere it appears, and the page's “Last updated” date changes. If the report is not right, the question stays as it is. You can also write to us on the <a href="feedback.html">Feedback page</a>.</p>
+<p>Every question has a short ID (for example JJ-1A2B3C4D5E6) and a <b>Report a mistake</b> button; every notes page has <b>Report an error in these notes</b>. Reports reach the team directly. We check each one against a source; if the report is right we correct the question or note everywhere it appears, and the page's “Last updated” date changes. If the report is not right, the question stays as it is. You can also write to us on the <a href="feedback.html">Feedback page</a>.</p>
 <h2 id="ai">How we use AI</h2>
 <p>We use AI tools (Anthropic's Claude) to help a small team keep a large site accurate. They help us:</p>
 <ul><li>write explanations for answers and additional practice questions on the official syllabus;</li>

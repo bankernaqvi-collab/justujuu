@@ -311,14 +311,16 @@ const topicLinks = x => [x.tu ? `<a href="${esc(ROOT + x.tu)}">Practise</a>` : '
 
 /* ---------- Question IDs (owner, 24 Dec 2026, item 7): JJ- + a hash of the question and its correct answer, the same in
    every test, page, search result and report (revise.js uses the same hash for the revision lists). ---------- */
-function qid(q, a) { const s = q + '|' + a; let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return 'JJ-' + (h >>> 0).toString(36).toUpperCase().padStart(7, '0'); }
+// Review of 25 Dec 2026: djb2 (the old 7-character ID) + 20 bits of FNV-1a, so two different questions never share an ID.
+function qid(q, a) { const s = q + '|' + a; let h = 5381, f = 0x811c9dc5; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); h = ((h << 5) + h + c) | 0; f = Math.imul(f ^ c, 0x01000193); }
+  return 'JJ-' + ((h >>> 0).toString(36).padStart(7, '0') + ((f >>> 0) & 0xfffff).toString(36).padStart(4, '0')).toUpperCase(); }
 /* Options are shuffled in every test (item 3), so no answer position can be learnt. "None of these", "All of the above",
    "Both …" and the like stay last; a question is left as it is if an option or its explanation names a letter (A–D),
    if it has a diagram, or in Urdu, Punjabi and Pashto papers. */
 const FIXED_OPT = /^(none of (these|the above|them)|all of (these|the above)|all the above|both\b|neither\b|cannot be determined|data (is )?(inadequate|insufficient)|not given)/i;
 const NAMES_LETTER = /\((?:[A-D]|[ivx]+)\)|\b(option|options|choice|choices|statement)s?\s*\(?[A-D]\b|\b[A-D] (and|or|&) [A-D]\b|\b[A-D]\)/;
 function mixOpts(q, ur) {
-  if (ur || q.img || q.o.length < 3 || q.o.some(o => NAMES_LETTER.test(o)) || NAMES_LETTER.test(q.ex || '')) return q;
+  if (ur || q.keep || q.img || q.o.length < 3 || q.o.some(o => NAMES_LETTER.test(o)) || NAMES_LETTER.test(q.ex || '')) return q;
   const idx = q.o.map((_, i) => i), keep = idx.filter(i => FIXED_OPT.test(String(q.o[i]).trim()));
   const order = shuffle(idx.filter(i => !keep.includes(i))).concat(keep);
   return {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
@@ -332,7 +334,8 @@ function Test(mount, pool, meta) {
   let opts = ex ? {n: meta.full, t: meta.pace, l: 0} : {n: Math.min(25, pool.length), t: 0, l: 0}, qs = [], ans = [], idx = 0, t0 = 0, limit = 0, tick = null, confirming = false, last = null;
   const practice = $('#practice');
   const guard = e => { e.preventDefault(); e.returnValue = ''; };
-  const counts = ex ? [10, 25, 50].filter(n => n < meta.full).concat([meta.full]) : [10, 25, 50, 100].filter(n => n < pool.length).concat([pool.length]);
+  // Review of 25 Dec 2026: a shorter test must still touch every section, so it is never shorter than the number of sections.
+  const counts = ex ? [...new Set([10, 25, 50].map(n => Math.max(n, ex.length)))].filter(n => n < meta.full).concat([meta.full]) : [10, 25, 50, 100].filter(n => n < pool.length).concat([pool.length]);
   const timers = ex ? [[0, 'No timer'], [meta.pace, `Exam timing (${meta.mins} min for ${meta.full})`]] : [[0, 'No timer'], [60, '1 min per question'], [36, '36 sec per question']];
   let authHooked = false;
   /* Level: 0 mixed, 1 beginner (basic questions first), 2 advanced (harder questions first) */
@@ -346,12 +349,14 @@ function Test(mount, pool, meta) {
   }
   function pick(n) {
     if (!ex) return shuffle(byLv(pool).slice(0, n));
-    const tot = ex.reduce((s, a) => s + a.n, 0);
-    let rem = n, out = [];
-    ex.forEach((a, i) => {
-      const k = i === ex.length - 1 ? rem : Math.min(rem, Math.round(n * a.n / tot));
-      rem -= k; out = out.concat(byLv(pool.filter(q => q.g === a.name)).slice(0, k));
-    });
+    // Largest-remainder split of n over the sections in their official weights, with at least one question per section.
+    const tot = ex.reduce((s, a) => s + a.n, 0), quota = ex.map(a => n * a.n / tot);
+    const k = quota.map(x => Math.max(1, Math.floor(x)));
+    let sum = k.reduce((s, x) => s + x, 0);
+    while (sum > n) { let j = -1; k.forEach((x, i) => { if (x > 1 && (j < 0 || x - quota[i] > k[j] - quota[j])) j = i; }); if (j < 0) break; k[j]--; sum--; }
+    while (sum < n) { let j = 0; k.forEach((x, i) => { if (quota[i] - x > quota[j] - k[j]) j = i; }); k[j]++; sum++; }
+    let out = [];
+    ex.forEach((a, i) => { out = out.concat(byLv(pool.filter(q => q.g === a.name)).slice(0, k[i])); });
     return shuffle(out);
   }
 
@@ -449,7 +454,7 @@ function Test(mount, pool, meta) {
       <div class="big">${netR}/${qs.length}</div>
       <p style="font-size:20px;font-weight:600;margin-top:6px">${pct}% · ${pct >= 80 ? 'Excellent work.' : pct >= 60 ? 'Good, keep practising.' : pct >= 40 ? 'Fair. Review the answers below.' : 'Keep going. Practice makes it stick.'}</p>
       <div class="stats"><div class="stat"><b style="color:var(--ok)">${correct}</b><span>Correct</span></div><div class="stat"><b style="color:var(--omr)">${wrong}</b><span>Wrong</span></div><div class="stat"><b>${skipped}</b><span>Skipped</span></div><div class="stat"><b>${fmtTime(secs)}</b><span>Time taken</span></div></div>
-      ${meta.neg ? `<p class="negline">Exam-style score with negative marking: ${correct} correct − ${wrong} wrong × ${meta.neg} = <b>${netR}/${qs.length} (${pct}%)</b>. Skipped questions lose nothing. Without negative marking: ${correct}/${qs.length} (${raw}%).</p>` : ''}
+      ${meta.neg ? `<p class="negline">Exam-style score with negative marking: ${correct} correct − ${wrong} wrong × ${meta.neg} = ${correct - wrong * meta.neg < 0 ? `${Math.round((correct - wrong * meta.neg) * 100) / 100}, counted as <b>0/${qs.length} (0%)</b>` : `<b>${netR}/${qs.length} (${pct}%)</b>`}. Skipped questions lose nothing. Without negative marking: ${correct}/${qs.length} (${raw}%).</p>` : ''}
       ${meta.pass ? `<p class="negline">Qualifying mark ${meta.pass}%: <b class="${pct >= meta.pass ? 'c' : 'w'}">${pct >= meta.pass ? 'passed' : 'not yet'}</b>.</p>` : ''}
       <p class="note" id="saveMsg">Saving…</p>
       <div class="btns"><button type="button" class="btn red" data-r="again">New test</button>
@@ -457,7 +462,7 @@ function Test(mount, pool, meta) {
       <button type="button" class="btn ghost" data-r="setup">Change settings</button></div>
       ${analysis}
       <h3 style="margin-top:26px">Review answers</h3>
-      ${qs.map((q, i) => { const g = ans[i]; return `<div class="rv"><div class="qn"><span class="no">${i + 1}.</span><span dir="auto">${esc(q.q)}</span></div>
+      ${qs.map((q, i) => { const g = ans[i]; return `<div class="rv"><div class="qn"><span class="no">${i + 1}.</span><span dir="auto">${esc(q.q)}</span></div>${q.img ? `<img class="qimg" src="${esc(q.img)}" alt="Diagram for this question" loading="lazy">` : ''}
         <div dir="auto">${g < 0 ? `<span class="y">Not answered</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>` : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}${q.ex ? `<div class="note">Explanation: ${esc(q.ex)}</div>` : ''}${q.ref ? `<div class="note">Reference: ${esc(q.ref)}</div>` : ''}</div></div>`; }).join('')}
       </div>`;
     mount.scrollIntoView({block: 'start'});
@@ -493,9 +498,9 @@ if (tm) {
     fetch(D.src).then(r => r.json()).then(d => {
       if (d.areas) {  // exam mock: questions grouped by syllabus area
         Object.assign(meta, {areas: d.areas.map(a => ({name: a.name, n: a.n})), full: d.full, mins: d.mins, pace: Math.round(d.mins * 60 / d.full), neg: d.neg || 0, pass: d.pass || 0});
-        Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti, ex, ref, lv]) => { const t = d.topics[ti]; return {q, o, a: a2, ex: ex || '', ref: ref || '', lv: lv || 1, g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
+        Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti, ex, ref, lv, keep]) => { const t = d.topics[ti]; return {q, o, a: a2, ex: ex || '', ref: ref || '', lv: lv || 1, keep: keep || 0, g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
       } else {
-        Test(tm, d.topics.flatMap(t => { const tu = t.url || ('mcqs/' + d.slug + '/' + t.slug + '.html'); return t.qs.map(([q, o, a, img, ex, ref]) => ({q, o, a, img: img ? ROOT + 'assets/img/maths/' + img : '', ex: ex || '', ref: ref || '', t: t.name, tu, nu: t.notes ? tu.replace(/\.html$/, '-notes.html') : ''})); }), meta);
+        Test(tm, d.topics.flatMap(t => { const tu = t.url || ('mcqs/' + d.slug + '/' + t.slug + '.html'); return t.qs.map(([q, o, a, img, ex, ref, keep]) => ({q, o, a, img: img ? ROOT + 'assets/img/maths/' + img : '', ex: ex || '', ref: ref || '', keep: keep || 0, t: t.name, tu, nu: t.notes ? tu.replace(/\.html$/, '-notes.html') : ''})); }), meta);
       }
     }).catch(fail);
   } else {
@@ -674,7 +679,7 @@ if (sm) {
   sm.insertAdjacentHTML('afterbegin', `<div class="sfilt"><div class="choice" role="group" aria-label="What to search">${KINDS.map(([k, t]) => `<button type="button" data-sk="${k}" aria-pressed="${k === st.k}">${t}</button>`).join('')}</div>
     <label>Subject <select id="ssub"><option value="">All subjects</option></select></label>
     <label class="sx"><input type="checkbox" id="sexact"> Exact words only</label></div>
-    <p class="note">Tip: put words in "quotes" to find an exact phrase; type a question ID such as JJ-1A2B3C4 to find that question.</p>`);
+    <p class="note">Tip: put words in "quotes" to find an exact phrase; type a question ID such as JJ-1A2B3C4D5E6 to find that question.</p>`);
   fetch(ROOT + 'data/syllabus.json').then(r => r.json()).then(d => { $('#ssub').insertAdjacentHTML('beforeend', d.map(([n]) => `<option>${esc(n)}</option>`).join('')); }).catch(() => {});
   let M = null, PG = null, VOC = null;
   const loadM = () => M || (M = fetch(ROOT + 'data/search-mcq.json').then(r => r.json()).then(d => {
@@ -759,10 +764,10 @@ if (sm) {
     try { [ms, ps] = await Promise.all([st.k && st.k !== 'm' ? Promise.resolve([]) : loadM(), st.k === 'm' ? Promise.resolve([]) : loadP()]); }
     catch (e) { out.innerHTML = '<p class="notice">Could not load the search index. Please check your connection and try again.</p>'; return; }
     if (my !== seq) return;
-    const idm = raw.replace(/\s/g, '').match(/^JJ-?([0-9A-Z]{4,8})$/i);
-    if (idm) {
-      const want = 'JJ-' + idm[1].toUpperCase().padStart(7, '0'), all = await loadM();
-      hits = all.filter(x => qidOf(x) === want); pages = []; res = [];
+    const idm = raw.replace(/\s/g, '').match(/^JJ-?([0-9A-Z]{4,11})$/i);
+    if (idm) {   // a full ID (11 characters) or an older 7-character one, which is the first part of the new ID
+      const id = idm[1].toUpperCase(), want = 'JJ-' + (id.length > 8 ? id : id.padStart(7, '0')), all = await loadM();
+      hits = all.filter(x => id.length > 8 ? qidOf(x) === want : qidOf(x).slice(0, 10) === want); pages = []; res = [];
     } else {
       const T = terms(raw), exact = st.x || T.phrase;
       res = T.list.map(w => finder(w, exact));
@@ -1231,7 +1236,7 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
     const ch = new MessageChannel();
     ch.port1.onmessage = m => {
       const d = m.data; say(d.end ? (d.failed ? `Saved, except ${d.failed} item(s); tap again on a better connection.` : '✓ Saved on this phone. It now works without internet.') : `Saving… ${Math.round(100 * d.done / d.total)}%`);
-      if (d.end) { b.disabled = false; try { localStorage.setItem('jj_offline_' + location.pathname, Date.now()); } catch (e) {} }
+      if (d.end) { b.disabled = false; try { if (d.failed) localStorage.removeItem('jj_offline_' + location.pathname); else localStorage.setItem('jj_offline_' + location.pathname, Date.now()); } catch (e) {} }   // "saved" only when nothing failed
     };
     reg.active.postMessage({ type: 'save', urls: [...new Set(urls)] }, [ch.port2]);
   });

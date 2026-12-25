@@ -46,7 +46,10 @@ GRAMMAR = [
 ]
 
 
+PASTQ = re.compile(r'^(Adapted from p|P)ast paper')   # review of 25 Dec 2026: past-paper questions keep FPSC's wording
+
 def grammar(q):
+    if PASTQ.match(q.get('src') or ''): return
     for rx, rep in GRAMMAR:
         new = rx.sub(rep, q['q'])
         if new != q['q']:
@@ -250,6 +253,7 @@ POLISH_EXACT = {
 
 
 def polish(q, topic):
+    if PASTQ.match(q.get('src') or ''): return
     s = q['q']
     if s in POLISH_EXACT:
         q['q'] = POLISH_EXACT[s]; STAT['grammar: template polished'] += 1; return

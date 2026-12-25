@@ -1,8 +1,8 @@
 /* Justujuu service worker: offline practice. Written by build.py from source/assets/sw.template.js; do not edit public/sw.js by hand. */
-const VERSION = '20261225100925';
+const VERSION = '20261225102116';
 const PRE = 'jj-pre-' + VERSION;          // app shell, replaced on every build
 const RUN = 'jj-run';                      // pages and data the student opened or saved; kept across builds
-const PRECACHE = ["/", "/index.html", "/start.html", "/start-exams.html", "/start-more.html", "/pms-gk.html", "/pms.html", "/css-corner.html", "/job-tests.html", "/hec-tests.html", "/revision.html", "/offline.html", "/app.html", "/assets/style.css", "/assets/app.js", "/assets/revise.js", "/assets/firebase-config.js", "/assets/favicon.svg", "/assets/icons/icon-192.png", "/manifest.webmanifest", "/data/daily/2026-12.json", "/data/daily/2027-01.json"];
+const PRECACHE = ["/", "/index.html", "/start.html", "/start-exams.html", "/start-more.html", "/pms-gk.html", "/pms.html", "/css-corner.html", "/job-tests.html", "/hec-tests.html", "/revision.html", "/offline.html", "/app.html", "/assets/style.css", "/assets/app.js", "/assets/revise.js", "/assets/firebase-config.js", "/assets/favicon.svg", "/assets/icons/icon-192.png", "/manifest.webmanifest", "/data/daily/2027-01.json", "/data/daily/2026-12.json"];
 const MAX_RUN = 900;                       // keeps the phone's storage in check
 
 self.addEventListener('install', ev => {
@@ -78,26 +78,34 @@ self.addEventListener('fetch', ev => {
   if (/^fonts\.(googleapis|gstatic)\.com$/.test(url.hostname)) return ev.respondWith(asset(req));
 });
 
-// "Save for offline": the page sends a list of addresses; each page and the test data it loads (data-src) are saved.
+// "Save for offline": the page sends a list of addresses; each page is saved with everything it needs offline: the
+// test data it loads (data-src), its scripts and styles (with their ?v= version) and its pictures, such as the diagrams of
+// maths questions (review of 25 Dec 2026: diagrams and versioned scripts had been left out). Each fetch is tried twice.
 self.addEventListener('message', ev => {
   const msg = ev.data || {}; const port = ev.ports && ev.ports[0];
   if (msg.type !== 'save' || !port) return;
   ev.waitUntil((async () => {
     const c = await caches.open(RUN); let done = 0, failed = 0;
+    const got = new Set();
+    const keep = async u => {
+      if (got.has(u)) return true;
+      for (let i = 0; i < 2; i++) {
+        try { const r = await fetch(u, { cache: 'no-cache' }); if (r.ok) { await c.put(u, r.clone()); got.add(u); return r; } } catch (e) {}
+      }
+      return null;
+    };
     const urls = [...new Set(msg.urls)];
     for (const u of urls) {
-      try {
-        const res = await fetch(u, { cache: 'no-cache' });
-        if (!res.ok) throw new Error(res.status);
-        const copy = res.clone(); await c.put(u, res);
-        if ((copy.headers.get('content-type') || '').includes('html')) {
-          const html = await copy.text();
-          for (const m of html.matchAll(/data-src="([^"]+)"/g)) {
-            const d = new URL(m[1], u).href;
-            try { const r = await fetch(d, { cache: 'no-cache' }); if (r.ok) await c.put(d, r); else failed++; } catch (e) { failed++; }
-          }
+      const res = await keep(u);
+      if (!res) failed++;
+      else if (res !== true && (res.headers.get('content-type') || '').includes('html')) {
+        const html = await res.text(), deps = new Set();
+        for (const m of html.matchAll(/(?:data-src|src)="([^"]+)"|<link[^>]+href="([^"]+\.css[^"]*)"/g)) {
+          const d = new URL(m[1] || m[2], u);
+          if (d.origin === self.location.origin) deps.add(d.href);
         }
-      } catch (e) { failed++; }
+        for (const d of deps) if (!(await keep(d))) failed++;
+      }
       done++; port.postMessage({ done, total: urls.length, failed });
     }
     port.postMessage({ done, total: urls.length, failed, end: true });
