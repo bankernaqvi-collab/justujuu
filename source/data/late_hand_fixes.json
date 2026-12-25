@@ -1581,6 +1581,102 @@
    "q": "Provinces' share of the divisible pool under the 7th NFC Award (from 2011-12):",
    "a": "57.5%",
    "ex": "The provinces get 57.5% of the divisible pool from 2011–12, after 56% in the first year, 2010–11."
+  },
+  {
+   "q": "Pakistan's GDP growth in FY2025-26, per the Economic Survey, was:",
+   "a": "3.7%",
+   "ex": "The Pakistan Economic Survey 2025-26 (11 June 2026) gave provisional GDP growth of 3.7%. The National Accounts Committee later revised it to 3.65% (19 October 2026); the answer here is 3.7% because the question asks for the Survey's figure."
+  },
+  {
+   "q": "Pakistan's per capita income in FY2025-26 was:",
+   "a": "$1,901",
+   "nq": "In the revised national accounts of October 2026, Pakistan's per capita income in FY2025-26 was:",
+   "o": [
+    "$1,680",
+    "$2,010",
+    "$1,896",
+    "$1,753"
+   ],
+   "ans": "$1,896",
+   "ex": "US$1,896 (Rs531,897), as approved by the National Accounts Committee on 19 October 2026 and rounded to the nearest dollar. The provisional May 2026 figure used in the June 2026 Economic Survey was US$1,901; FY2024-25 was revised to US$1,753.",
+   "ref": "Pakistan Bureau of Statistics, National Accounts Committee (118th meeting), 19 October 2026; Finance Division, Monthly Economic Update, October 2026"
+  },
+  {
+   "q": "The size of Pakistan's economy in FY2025-26 was:",
+   "a": "$452 billion",
+   "nq": "In the revised national accounts of October 2026, the size of Pakistan's economy in FY2025-26 was:",
+   "o": [
+    "$375 billion",
+    "$498 billion",
+    "$411 billion",
+    "$450.4 billion"
+   ],
+   "ans": "$450.4 billion",
+   "ex": "US$450.4 billion (Rs126.36 trillion, given by PBS rounded as Rs126.4 trillion), approved by the National Accounts Committee on 19 October 2026. The provisional May 2026 estimate in the Economic Survey was US$452.1 billion (Rs126.9 trillion); FY2024-25 was US$408.7 billion.",
+   "ref": "Pakistan Bureau of Statistics, National Accounts Committee (118th meeting), 19 October 2026; Finance Division, Monthly Economic Update, October 2026"
+  },
+  {
+   "q": "Pakistan's GDP growth in FY2025-26 was:",
+   "a": "3.7%",
+   "o": [
+    "3.65%",
+    "4.2%",
+    "2.7%",
+    "3.2%"
+   ],
+   "ans": "3.65%",
+   "ex": "3.65%, the updated estimate approved by the National Accounts Committee on 19 October 2026 (two decimal places). The provisional estimate of May 2026, reported in the June 2026 Economic Survey and at budget time, was 3.70%. FY2024-25 growth was revised to 3.11%.",
+   "ref": "Pakistan Bureau of Statistics, National Accounts Committee (118th meeting), 19 October 2026; Finance Division, Monthly Economic Update, October 2026"
+  },
+  {
+   "q": "The GDP growth of Pakistan in FY2025-26 was:",
+   "a": "3.7 percent",
+   "o": [
+    "3.65 percent",
+    "4.2 percent",
+    "5.1 percent",
+    "2.5 percent"
+   ],
+   "ans": "3.65 percent",
+   "ex": "3.65 percent in the revised national accounts (National Accounts Committee, 19 October 2026); the provisional figure in the June 2026 Economic Survey was 3.7 percent. It was the highest in four years, against a target of 4.2 percent. FY2024-25 growth was revised to 3.11 percent; the target for FY2026-27 is 4 percent.",
+   "ref": "Pakistan Bureau of Statistics, National Accounts Committee (118th meeting), 19 October 2026; Finance Division, Monthly Economic Update, October 2026"
+  },
+  {
+   "q": "The per capita income of Pakistan in FY2025-26 was:",
+   "a": "$1,901",
+   "o": [
+    "$1,753",
+    "$2,140",
+    "$1,896",
+    "$1,568"
+   ],
+   "ans": "$1,896",
+   "ex": "US$1,896 in the revised national accounts (National Accounts Committee, 19 October 2026), up from US$1,753 (revised) in FY2024-25. The economy was Rs126.36 trillion, or US$450.4 billion, the largest in Pakistan's history. The June 2026 Economic Survey had the provisional figures of US$1,901 and US$452.1 billion (Rs126.9 trillion).",
+   "ref": "Pakistan Bureau of Statistics, National Accounts Committee (118th meeting), 19 October 2026; Finance Division, Monthly Economic Update, October 2026"
+  },
+  {
+   "q": "The largest sector of the economy of Pakistan by share of GDP is:",
+   "a": "Services",
+   "ex": "Services make up about 58 percent of GDP (58.32 percent at constant basic prices) and grew 3.81 percent in FY2025-26 in the revised national accounts of October 2026 (the June 2026 Economic Survey had 4.09 percent). Agriculture holds about 23 percent of GDP but employs about 37 percent of workers.",
+   "ref": "Pakistan Bureau of Statistics, National Accounts Committee (118th meeting), 19 October 2026; Finance Division, Monthly Economic Update, October 2026"
+  },
+  {
+   "q": "In FY2025-26 the economy of Pakistan grew by about:",
+   "a": "3.7 percent",
+   "ex": "The Economic Survey 2025-26 (June 2026) put growth at 3.7 percent, the highest in four years. The revised national accounts (National Accounts Committee, 19 October 2026) give 3.65 percent, which also rounds to 3.7. Growth in FY2024-25 was 3.11 percent (revised).",
+   "ref": "Pakistan Bureau of Statistics, National Accounts Committee (118th meeting), 19 October 2026; Finance Division, Monthly Economic Update, October 2026"
+  },
+  {
+   "q": "The original jurisdiction of the Supreme Court of Pakistan is provided in Article:",
+   "a": "184",
+   "nq": "Before the 27th Amendment (2025), the original jurisdiction of the Supreme Court of Pakistan was provided in Article:",
+   "ex": "Article 184, including 184(3) on matters of public importance involving fundamental rights, the basis of suo motu cases. The 27th Amendment (13 November 2025) omitted Article 184 and Article 186 (advisory jurisdiction); those powers now rest with the Federal Constitutional Court (Articles 175E and 175H). Article 185, appellate jurisdiction, stays with the Supreme Court."
+  },
+  {
+   "q": "The Supreme Court may transfer a case from one High Court to another under:",
+   "a": "Art.186-A of the Constitution",
+   "nq": "Until the 27th Amendment (2025) omitted it, the Supreme Court's power to transfer a case from one High Court to another was in:",
+   "ex": "Article 186-A let the Supreme Court transfer a case, appeal or proceeding pending before one High Court to another. The 27th Amendment (13 November 2025) omitted it, and the current text prints Article 186-A as omitted."
   }
  ],
  "relabel_topics": "Pakistan Current Affairs 2026: ",

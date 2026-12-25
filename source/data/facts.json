@@ -124,5 +124,311 @@
   ],
   "re": "Gender Gap[^.]{0,60}?2026[^.]{0,60}?\\b(1[0-9]{2})(?:st|nd|rd|th)",
   "source": "WEF Global Gender Gap Report 2026"
+ },
+ {
+  "id": "econ-fy26-revised",
+  "what": "FY2025-26 national accounts (per capita income in US$)",
+  "accept": [
+   "1,896",
+   "1896",
+   "1,901"
+  ],
+  "re": "(?:[Pp]er capita income|income per (?:head|person))[^.;]{0,60}?(?:US)?\\$ ?(1,[89][0-9]{2})",
+  "source": "PBS, National Accounts Committee (118th meeting), 19 October 2026: growth 3.65% (provisional 3.70%), US$450.4 billion (Rs126.36 trillion), per capita US$1,896; services 3.81%, agriculture 3.50%, industry 3.34%, LSM 5.01%. Survey figures (June 2026: 3.7%, $452.1bn, $1,901, services 4.09%) are kept only where the Survey is named.",
+  "fix": [
+   [
+    "and the economy grew by 3.7 percent in FY2025-26, the fastest pace in four years.",
+    "and the economy grew by 3.65 percent in FY2025-26 (revised national accounts, 19 October 2026; the June 2026 Economic Survey gave 3.7 percent), the fastest pace in four years."
+   ],
+   [
+    "<li><strong>Growth:</strong> 3.7 percent in FY2025-26; the State Bank",
+    "<li><strong>Growth:</strong> 3.65 percent in FY2025-26 (revised, October 2026); the State Bank"
+   ],
+   [
+    "GDP about $452 billion; income per head about $1,901.",
+    "GDP US$450.4 billion (Rs126.36 trillion); income per head US$1,896 (revised national accounts, 19 October 2026)."
+   ],
+   [
+    "<th>3.7 percent (FY2025-26)</th>",
+    "<th>3.65 percent (FY2025-26, revised October 2026)</th>"
+   ],
+   [
+    "default fear over; growth 3.7 percent;",
+    "default fear over; growth 3.65 percent;"
+   ],
+   [
+    "<th>Real GDP growth</th>\n<th>3.7 percent</th>\n<th>Highest in four years; target 4.2 percent; FY2024-25 about 3.2 percent</th>",
+    "<th>Real GDP growth</th>\n<th>3.65 percent</th>\n<th>Highest in four years; target 4.2 percent; FY2024-25 3.11 percent (revised). The June 2026 Economic Survey gave 3.7 percent</th>"
+   ],
+   [
+    "<th>Size of economy</th>\n<th>Rs126.9 trillion ($452.1 billion)</th>\n<th>Largest in the history of Pakistan</th>",
+    "<th>Size of economy</th>\n<th>Rs126.36 trillion (US$450.4 billion)</th>\n<th>Largest in the history of Pakistan; the Survey gave Rs126.9 trillion ($452.1 billion)</th>"
+   ],
+   [
+    "<th>Per capita income</th>\n<th>$1,901</th>\n<th>Up from $1,751</th>",
+    "<th>Per capita income</th>\n<th>US$1,896</th>\n<th>Up from US$1,753 (revised); the Survey gave $1,901</th>"
+   ],
+   [
+    "<th>About 23 percent</th>\n<th>2.89 percent</th>",
+    "<th>About 23 percent</th>\n<th>3.50 percent (Survey: 2.89)</th>"
+   ],
+   [
+    "<th>About 19 percent</th>\n<th>3.51 percent</th>\n<th>LSM 6.1 percent (16 of 22 sub-sectors grew); construction 5.7 percent</th>",
+    "<th>About 19 percent</th>\n<th>3.34 percent (Survey: 3.51)</th>\n<th>LSM 5.01 percent for the full year (the Survey's earlier, part-year figure was higher); construction 5.7 percent (Survey)</th>"
+   ],
+   [
+    "<th>About 58 percent</th>\n<th>4.09 percent</th>",
+    "<th>About 58 percent</th>\n<th>3.81 percent (Survey: 4.09)</th>"
+   ],
+   [
+    "- Growth 3.7 percent (fastest in four years); Rs126.9 trillion, $452.1 billion; $1,901 per head;",
+    "- Growth 3.65 percent (fastest in four years); Rs126.36 trillion, US$450.4 billion; US$1,896 per head (revised, October 2026);"
+   ],
+   [
+    "- Agriculture 2.89, industry 3.51 (LSM 6.1, construction 5.7), services 4.09 percent;",
+    "- Agriculture 3.50, industry 3.34 (LSM 5.01), services 3.81 percent (revised, October 2026);"
+   ],
+   [
+    "<em>three, four, six: growth 3.7, services 4.1, LSM 6.1.</em>",
+    "<em>growth 3.65, services 3.81, LSM 5.01 (revised, October 2026).</em>"
+   ],
+   [
+    "industry grew 3.51 percent; LSM grew 6.1 percent, its best in four years,",
+    "industry grew 3.34 percent and LSM 5.01 percent in the revised national accounts (October 2026; the Survey's earlier figures were 3.51 and 6.1 percent), LSM's best in four years,"
+   ],
+   [
+    "<li><strong>FY2025-26:</strong> growth of 4.09 percent, a four-year high.</li>",
+    "<li><strong>FY2025-26:</strong> growth of 3.81 percent in the revised national accounts (October 2026); the June 2026 Survey had 4.09 percent.</li>"
+   ],
+   [
+    "- Industry: 3.51 percent; LSM 6.1 (16 of 22);",
+    "- Industry: 3.34 percent; LSM 5.01 (revised, October 2026);"
+   ],
+   [
+    "- Services: about 58 percent; 4.09 percent;",
+    "- Services: about 58 percent; 3.81 percent (revised);"
+   ],
+   [
+    "3. Gains: IMF programme on track, reserves, growth of 3.7 percent,",
+    "3. Gains: IMF programme on track, reserves, growth of 3.65 percent,"
+   ],
+   [
+    "per capita income <strong>$1,901</strong>.<sup>",
+    "per capita income <strong>$1,901</strong>; the revised national accounts (PBS, 19 October 2026) give 3.65 percent, Rs126.36 trillion (US$450.4 billion) and US$1,896.<sup>"
+   ],
+   [
+    "<th>3.7 percent (target 4.2)</th>\n<th>Economic Survey 2025-26</th>",
+    "<th>3.7 percent (target 4.2)</th>\n<th>Economic Survey 2025-26 (revised to 3.65 percent, 19 October 2026)</th>"
+   ],
+   [
+    "<th>Rs126.9 trillion ($452.1 billion)</th>\n<th>Economic Survey 2025-26</th>",
+    "<th>Rs126.9 trillion ($452.1 billion)</th>\n<th>Economic Survey 2025-26 (revised: Rs126.36 trillion, US$450.4 billion)</th>"
+   ],
+   [
+    "<th>$1,901 (from $1,751)</th>\n<th>Economic Survey 2025-26</th>",
+    "<th>$1,901 (from $1,751)</th>\n<th>Economic Survey 2025-26 (revised: US$1,896, from US$1,753)</th>"
+   ],
+   [
+    "<th>2.89 percent</th>\n<th>Economic Survey 2025-26</th>",
+    "<th>2.89 percent</th>\n<th>Economic Survey 2025-26 (revised: 3.50 percent)</th>"
+   ],
+   [
+    "- Economy (2025-26): growth 3.7 percent; $452.1 billion; per capita $1,901;",
+    "- Economy (2025-26, revised October 2026): growth 3.65 percent; US$450.4 billion; per capita US$1,896;"
+   ],
+   [
+    "<li><strong>Growth in 2025-26:</strong> 2.89 percent, despite the floods of 2025, after 1.53 percent in 2024-25.</li>",
+    "<li><strong>Growth in 2025-26:</strong> 3.50 percent in the revised national accounts (October 2026; the Survey had 2.89 percent), despite the floods of 2025, after 1.32 percent (revised) in 2024-25.</li>"
+   ],
+   [
+    "and grew 2.89 percent in 2025-26 despite floods.",
+    "and grew 3.50 percent in 2025-26 despite floods (revised, October 2026; Survey 2.89)."
+   ],
+   [
+    "about <strong>Rs126.9 trillion</strong>, or <strong>$452.1 billion</strong>",
+    "<strong>Rs126.36 trillion</strong>, or <strong>US$450.4 billion</strong> (revised national accounts, 19 October 2026)"
+   ],
+   [
+    "per capita income about <strong>$1,901</strong>",
+    "per capita income <strong>US$1,896</strong>"
+   ],
+   [
+    "<strong>3.7 percent</strong> in FY2025-26 against a target of 4.2 percent",
+    "<strong>3.65 percent</strong> in FY2025-26 (revised, October 2026; 3.7 in the Survey) against a target of 4.2 percent"
+   ],
+   [
+    "<th>GDP growth FY2025-26</th>\n<th>3.7 percent</th>",
+    "<th>GDP growth FY2025-26</th>\n<th>3.65 percent (revised)</th>"
+   ],
+   [
+    "<th>$452.1 billion (Rs126.9 trillion)</th>\n<th>Per capita income about $1,901</th>",
+    "<th>US$450.4 billion (Rs126.36 trillion)</th>\n<th>Per capita income US$1,896 (revised, October 2026)</th>"
+   ],
+   [
+    "- FY2025-26: growth 3.7 percent; $452.1 billion; per capita $1,901;",
+    "- FY2025-26: growth 3.65 percent; US$450.4 billion; per capita US$1,896;"
+   ],
+   [
+    "latest figures (growth 3.7 percent,",
+    "latest figures (growth 3.65 percent,"
+   ],
+   [
+    "<li><strong>FY2025-26 (Survey):</strong> growth 3.7 percent (target 4.2); size $452.1 billion (Rs126.9 trillion); per capita income $1,901; poverty 28.9 percent.</li>",
+    "<li><strong>FY2025-26 (Survey, June 2026):</strong> growth 3.7 percent (target 4.2); size $452.1 billion (Rs126.9 trillion); per capita income $1,901; poverty 28.9 percent. The revised national accounts (PBS, 19 October 2026) give growth of 3.65 percent, US$450.4 billion (Rs126.36 trillion) and US$1,896 per head.</li>"
+   ],
+   [
+    "<li><strong>Sectors:</strong> agriculture 2.89 percent, industry 3.51 percent (LSM 6.1 percent), services 4.09 percent.</li>",
+    "<li><strong>Sectors:</strong> agriculture 3.50 percent, industry 3.34 percent (LSM 5.01 percent), services 3.81 percent in the revised national accounts (October 2026); the Survey had 2.89, 3.51 and 4.09 percent.</li>"
+   ],
+   [
+    "<p>- FY2025-26: 3.7 percent; $452.1 billion; $1,901; poverty 28.9 percent.</p>",
+    "<p>- FY2025-26 (revised): 3.65 percent; US$450.4 billion; US$1,896; poverty 28.9 percent.</p>"
+   ],
+   [
+    "GDP of Rs 126.9 trillion in FY2026.",
+    "GDP of Rs 126.36 trillion in FY2026 (revised, October 2026)."
+   ],
+   [
+    "per capita income of about <strong>$1,901</strong> in FY2026",
+    "per capita income of about <strong>US$1,896</strong> in FY2026"
+   ],
+   [
+    "Pakistan lower-middle income ($1,901, FY2026).",
+    "Pakistan lower-middle income ($1,896, FY2026)."
+   ],
+   [
+    "close to the actual 3.7 percent growth.",
+    "close to the actual 3.65 percent growth."
+   ],
+   [
+    "per capita income $1,901; HDI",
+    "per capita income $1,896; HDI"
+   ],
+   [
+    "<th>GDP growth</th>\n<th>3.7 percent</th>\n<th>Economic Survey, FY2026</th>",
+    "<th>GDP growth</th>\n<th>3.65 percent</th>\n<th>Revised national accounts, PBS, 19 October 2026 (Economic Survey, June 2026: 3.7)</th>"
+   ],
+   [
+    "<th>Per capita income</th>\n<th>$1,901</th>\n<th>Economic Survey, FY2026</th>",
+    "<th>Per capita income</th>\n<th>US$1,896</th>\n<th>Revised national accounts, PBS, 19 October 2026 (Survey: $1,901)</th>"
+   ],
+   [
+    "- Pakistan: $1,901; literacy",
+    "- Pakistan: $1,896; literacy"
+   ],
+   [
+    "livestock 14.6 percent of GDP; growth 2.89 percent.",
+    "livestock 14.6 percent of GDP; growth 3.50 percent (revised, October 2026; Survey 2.89)."
+   ],
+   [
+    "It grew <strong>2.89 percent</strong> in FY2026, despite the floods of 2025, against 1.53 percent the year before and a target of 4.5 percent.",
+    "It grew <strong>3.50 percent</strong> in FY2026 in the revised national accounts (October 2026; the Economic Survey had 2.89 percent), despite the floods of 2025, against 1.32 percent (revised) the year before and a target of 4.5 percent."
+   ],
+   [
+    "growth 2.89 percent (target 4.5)",
+    "growth 3.50 percent (revised; Survey 2.89; target 4.5)"
+   ],
+   [
+    "against FY2026 growth of 3.7 percent",
+    "against FY2026 growth of 3.65 percent"
+   ],
+   [
+    "Per capita income was about $1,901 in FY2026.",
+    "Per capita income was about $1,896 in FY2026 (revised national accounts, PBS, 19 October 2026; $1,901 in the June 2026 Economic Survey)."
+   ],
+   [
+    "FY2026 growth was 3.7 percent.",
+    "FY2026 growth was 3.65 percent in the revised national accounts (PBS, 19 October 2026); the provisional estimate had been 3.7 percent."
+   ],
+   [
+    "up from 3.7% in FY2025-26.",
+    "up from 3.7% estimated for FY2025-26 at budget time (revised to 3.65% by the National Accounts Committee on 19 October 2026)."
+   ],
+   [
+    "the economy reached a record $452.1 billion in 2025 to 2026, with growth of 3.7 percent,",
+    "the economy reached a record US$450.4 billion in 2025 to 2026, with growth of 3.65 percent (revised national accounts, PBS, 19 October 2026),"
+   ],
+   [
+    "<th>$452.1 billion (2025 to 2026)</th>",
+    "<th>US$450.4 billion (2025 to 2026, revised October 2026)</th>"
+   ],
+   [
+    "<th>3.7 percent (2025 to 2026)</th>",
+    "<th>3.65 percent (2025 to 2026, revised October 2026)</th>"
+   ],
+   [
+    "<th>$1,901 (2025 to 2026)</th>\n<th>Up from $1,751 a year earlier</th>",
+    "<th>US$1,896 (2025 to 2026, revised October 2026)</th>\n<th>Up from US$1,753 a year earlier</th>"
+   ],
+   [
+    "Pakistan has a record $452.1 billion economy with 3.7 percent growth (2025 to 2026)",
+    "Pakistan has a record US$450.4 billion economy with 3.65 percent growth (2025 to 2026)"
+   ],
+   [
+    "<em>Morgenthau elements, $452.1 billion, $1,901 per capita,",
+    "<em>Morgenthau elements, $450.4 billion, $1,896 per capita,"
+   ]
+  ]
+ },
+ {
+  "id": "fcc-27th-amendment",
+  "what": "Supreme Court jurisdiction after the 27th Amendment (no value check; wording fixes only)",
+  "accept": [],
+  "re": "(?!x)x",
+  "source": "Constitution as amended by the 27th Amendment, 13 November 2025 (National Assembly text): Articles 184, 186 and 186A omitted; Article 17(2) reference to the Federal Constitutional Court.",
+  "fix": [
+   [
+    "<td>Art.186-A, Constitution</td>\n<td></td>\n<td>Supreme Court</td>\n<td>Transfer of a case from one High Court to another.</td>",
+    "<td>Art.186-A, Constitution (omitted by the 27th Amendment, 2025)</td>\n<td></td>\n<td>Supreme Court (until November 2025)</td>\n<td>Transfer of a case from one High Court to another. The 27th Amendment omitted Art.186-A.</td>"
+   ],
+   [
+    "transfer between High Courts (Art.186-A)</td>",
+    "transfer between High Courts under Art.186-A until the 27th Amendment (2025) omitted it</td>"
+   ],
+   [
+    "<td>Transfer between High Courts</td>\n<td>Supreme Court</td>\n<td>Constitution Art.186-A</td>",
+    "<td>Transfer between High Courts</td>\n<td>Supreme Court (until November 2025)</td>\n<td>Constitution Art.186-A, omitted by the 27th Amendment (2025)</td>"
+   ],
+   [
+    "The Supreme Court may transfer cases between High Courts under Art.186-A.",
+    "The Supreme Court could transfer cases between High Courts under Art.186-A until the 27th Amendment (2025) omitted it."
+   ],
+   [
+    "Art.186-A (Supreme Court).</li>",
+    "Art.186-A (Supreme Court; omitted by the 27th Amendment, 2025).</li>"
+   ],
+   [
+    "<td><strong>Constitution Art.186-A</strong></td>\n<td>The <strong>Supreme Court</strong> may transfer",
+    "<td><strong>Constitution Art.186-A</strong> (omitted by the 27th Amendment, 2025)</td>\n<td>Until November 2025, the <strong>Supreme Court</strong> could transfer"
+   ],
+   [
+    "<td><strong>Transfer between High Courts</strong></td>\n<td><strong>Supreme Court</strong></td>\n<td>Constitution <strong>Art.186-A</strong></td>",
+    "<td><strong>Transfer between High Courts</strong></td>\n<td><strong>Supreme Court</strong> (until November 2025)</td>\n<td>Constitution <strong>Art.186-A</strong>, omitted by the 27th Amendment (2025)</td>"
+   ],
+   [
+    "the <strong>Supreme Court</strong> may transfer between High Courts under <strong>Art.186-A</strong>.",
+    "the <strong>Supreme Court</strong> could transfer between High Courts under <strong>Art.186-A</strong> until the 27th Amendment (2025) omitted it."
+   ],
+   [
+    "advisory jurisdiction (Article 186); its decisions bind lower courts (Article 189).",
+    "appellate jurisdiction (Article 185, now subject to Article 175F); its decisions bind lower courts (Article 189). The 27th Amendment (2025) omitted its original and advisory jurisdiction (old Articles 184 and 186), which now rest with the Federal Constitutional Court."
+   ],
+   [
+    "Article 184(3) gives the original jurisdiction of the Supreme Court.",
+    "Article 184(3) gave the Supreme Court its original jurisdiction until the 27th Amendment (2025) omitted Article 184."
+   ],
+   [
+    "Article 184(3) gives the apex court original jurisdiction on rights.",
+    "Article 184(3) gave the Supreme Court original jurisdiction on fundamental rights until the 27th Amendment (2025) omitted it; that power now rests, in narrower form, with the Federal Constitutional Court (Article 175E)."
+   ],
+   [
+    "Article 175 creates the courts and Article 184 deals with original jurisdiction.",
+    "Article 175 creates the courts; Article 184 (original jurisdiction of the Supreme Court) was omitted by the 27th Amendment in 2025."
+   ],
+   [
+    "a party that works against the sovereignty or integrity of Pakistan, with reference to the Supreme Court.",
+    "a party that works against the sovereignty or integrity of Pakistan; since the 27th Amendment (2025) the reference goes to the Federal Constitutional Court."
+   ]
+  ]
  }
 ]

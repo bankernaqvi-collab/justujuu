@@ -1376,9 +1376,13 @@ def _factfix(x):
     if not isinstance(x, str): return x
     for f in _FACTS:
         for a, b in f.get('fix', []):
-            if a in x: x = x.replace(a, b); _ffix[f['id']] += 1
+            if a in x: x = x.replace(a, b); _ffix[f['id']] += 1; _fused.add(a)
     return x
+_fused = set()
 for _n in NOTES.values(): _n['html'] = _factfix(_n['html'])
+for _b in BOOKS:                       # notes-only books and judicial packages too (content audit, 25 Dec 2026)
+    for _c in _b.get('chapters', []):
+        if isinstance(_c.get('html'), str): _c['html'] = _factfix(_c['html'])
 _dd = 0
 for _s in data:
     _seen = set()
@@ -1395,6 +1399,9 @@ for _s in data:
             _seen.add(_key); _keep.append(_q)
         _t['qs'] = _keep
 print('final pass: facts brought into line', sum(_ffix.values()), '· exact repeats left out', _dd)
+for _f in _FACTS:
+    for _a, _b2 in _f.get('fix', []):
+        if _a not in _fused: print('FACTS WARNING: fix matched nothing:', _f['id'], '|', _a[:80].replace('\n', ' '))
 # topic names shared by two subjects get the subject in the page title (SEO: no duplicate titles)
 # Review of 25 Dec 2026: a past-paper question keeps the paper's own option order in every test (flag 1 at the
 # end of its row; app.js mixOpts leaves it alone). Topic rows: [q, o, a, img, ex, ref, 1]; mock rows: index 7.

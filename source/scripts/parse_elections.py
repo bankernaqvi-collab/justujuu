@@ -87,6 +87,22 @@ FIX = [
  ('<td>within 400 yards</td>\n<td>s. 182</td>', '<td>within 400 metres</td>\n<td>s. 177</td>'),
  ('<td>within 180 days</td>\n<td>s. 148</td>', '<td>within 180 days</td>\n<td>s. 148(5)</td>'),
  ('<td>within 120 days of term end</td>\n<td>s. 219</td>', '<td>within 120 days of term end</td>\n<td>s. 219(4)</td>'),
+ # Owner's content audit, 25 Dec 2026 (checked against Article 219(a), s. 36, s. 133(1) as amended in 2023, Article 224(4) and
+ # Article 17(2) as amended by the 27th Amendment, 13 November 2025)
+ ('and revises them every year.</p></li>',
+  'and revises them <strong>periodically</strong> to keep them up to date (Article 219(a)); the ECP decides when (s. 36).</p></li>'),
+ ('<p><strong>Revision.</strong> The list is revised <strong>every year</strong> (Article 219):</p>',
+  '<p><strong>Revision.</strong> The list is revised <strong>periodically, at intervals the ECP decides</strong> (Article 219(a) and s. 36); there is no fixed yearly cycle. A roll that has not been revised stays valid. A revision works like this:</p>'),
+ ("<td>The Federal Government can declare a party <strong>foreign-aided</strong> or working against Pakistan's sovereignty, and must refer the matter to the <strong>Supreme Court</strong> within 15 days</td>",
+  "<td>The Federal Government can declare a party <strong>foreign-aided</strong>, working against Pakistan's sovereignty or integrity, or involved in terrorism, and must refer the matter within <strong>15 days</strong>; if the court upholds the declaration, the party stands dissolved. The text of s. 212 names the Supreme Court, but since the 27th Amendment (November 2025) <strong>Article 17(2)</strong> of the Constitution sends such a reference to the <strong>Federal Constitutional Court</strong>, whose decision is final. Where the two differ, the Constitution prevails.</td>"),
+ ('<td>Foreign-aided party reference to SC</td>\n<td>within 15 days</td>\n<td>s. 212</td>',
+  '<td>Reference on a party declared against sovereignty</td>\n<td>within 15 days, to the Federal Constitutional Court</td>\n<td>Art. 17(2) (27th Amdt); s. 212</td>'),
+ ("<li><p>All election spending goes through the candidate's <strong>exclusive bank account</strong> opened for the election.</p></li>",
+  "<li><p>All election spending goes through one bank account (s. 133): before the scrutiny date the candidate either <strong>opens an exclusive account</strong> with a scheduled bank or <strong>dedicates an existing account</strong> to election expenses (the second option was added in 2023), and keeps a register of receipts and spending.</p></li>"),
+ ('<li><p>If a seat later becomes vacant, a <strong>bye-election</strong> is held within <strong>60 days</strong> (Article 224(4)).</p></li>',
+  '<li><p>If a <strong>general seat</strong> later falls vacant otherwise than by dissolution, and at least <strong>120 days</strong> before the assembly\'s term is due to end, a <strong>bye-election</strong> is held within <strong>60 days</strong> of the vacancy (Article 224(4)). A vacant reserved seat is filled from the party list instead (Article 224(6)).</p></li>'),
+ ('<td>Bye-election</td>\n<td>within 60 days</td>\n<td>Art. 224(4)</td>',
+  '<td>Bye-election (general seat, vacancy 120+ days before term ends)</td>\n<td>within 60 days</td>\n<td>Art. 224(4)</td>'),
 ]
 
 # MCQ corrections by question number: replace any of q / o (list of 4) / a (index) / ex
@@ -109,6 +125,16 @@ QFIX = {
       'ex': 'Under the 2017 Act both candidates are returned for half of the assembly\'s term each, and the RO draws lots to decide who serves first. Under the old law (ROPA 1976) the winner of a draw of lots was simply treated as having one extra vote.'},
  83: {'ex': 'National results have nothing to do with one constituency. The other three are grounds for declaring the returned candidate\'s election void under s. 156.'},
  98: {'ex': 'The Elections (Amendment) Act 2023 (gazetted 26 June 2023) amended s. 57(1). The same Act also capped disqualification at 5 years.'},
+ # Owner's content audit, 25 Dec 2026
+ 24: {'o': ['Every 5 years', 'Only before a general election', 'Every 2 years', 'Periodically, as determined by the ECP'], 'a': 3,
+      'ex': 'Article 219(a) charges the ECP with "revising such rolls periodically to keep them up-to-date", and s. 36 of the Act says the Registration Officer revises each roll periodically, at the interval the Commission sets. Neither fixes a yearly cycle (the ECP ran a periodic revision in 2021, for example). In a revision, draft lists are displayed, claims and objections are decided, and the final list is published.'},
+ 71: {'q': 'Under Article 17(2) of the Constitution, as amended by the 27th Amendment (2025), a Federal Government declaration that a political party is operating against the sovereignty or integrity of Pakistan must be referred within 15 days to:',
+      'o': ['The Election Commission of Pakistan', 'The Supreme Court', 'The Federal Constitutional Court', 'Parliament in a joint sitting'], 'a': 2,
+      'ex': 'Since the 27th Amendment (13 November 2025), Article 17(2) names the Federal Constitutional Court, and its decision on the reference is final. Section 212 of the Elections Act 2017, which also covers foreign-aided parties and parties involved in terrorism, still names the Supreme Court in its text; where the two differ, the Constitution prevails. If the declaration is upheld, the party stands dissolved (s. 212(3)).'},
+ 74: {'o': ['Cash only', "The party's account", "The ECP's treasury account", 'An exclusive bank account, or an existing account dedicated to election expenses'], 'a': 3,
+      'ex': 'Section 133(1), as amended in 2023: before the date fixed for scrutiny of nomination papers, a candidate opens an exclusive account with a scheduled bank or dedicates an existing account to election expenses, and keeps a register of receipts and spending. Every payment goes through that one account, so the ECP can check the spending limit.'},
+ 100: {'q': 'Under Article 224(4), when a general seat in an assembly falls vacant otherwise than by dissolution, and at least 120 days before the assembly\'s term is due to expire, the bye-election must be held within:',
+      'ex': '60 days from the vacancy (Article 224(4)). The rule covers general seats only: a vacant seat reserved for women or non-Muslims is filled from the party list (Article 224(6)). It also does not apply when the vacancy arises in the last 120 days of the term, or when the assembly is dissolved (a general election follows instead).'},
 }
 
 SOURCES_NOTE = ('<p>Section numbers, figures and time limits were checked in December 2026 against the text of the Elections Act 2017 as amended up to 2024, '

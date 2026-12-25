@@ -205,6 +205,7 @@ def hand_fix(q):
         q['o'] = list(e['o']); q['a'] = e['o'].index(e['ans'])
     if 'nq' in e: q['q'] = e['nq']
     if 'ex' in e: q['ex'] = e['ex']
+    if 'ref' in e: q['ref'] = e['ref']
     STAT['hand fixes: audit of 18 Dec'] += 1
 
 # Mathematics: where the right answer is the only fraction among whole numbers, give the wrong options the same
