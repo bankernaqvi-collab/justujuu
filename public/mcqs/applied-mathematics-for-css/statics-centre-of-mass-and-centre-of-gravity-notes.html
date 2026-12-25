@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statics: Centre of Mass and Centre of Gravity: CSS Applied Mathematics Notes | Justujuu</title>
+<meta name="description" content="CSS Applied Mathematics notes on Statics: Centre of Mass and Centre of Gravity: worked examples, formulas and theorems, past CSS questions with solutions and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/applied-mathematics-for-css/statics-centre-of-mass-and-centre-of-gravity-notes">
+<meta property="og:title" content="Statics: Centre of Mass and Centre of Gravity: CSS Applied Mathematics Notes | Justujuu">
+<meta property="og:description" content="CSS Applied Mathematics notes on Statics: Centre of Mass and Centre of Gravity: worked examples, formulas and theorems, past CSS questions with solutions and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/applied-mathematics-for-css/statics-centre-of-mass-and-centre-of-gravity-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../applied-mathematics-for-css.html">Applied Mathematics for CSS</a></p>
+<h1>Statics: Centre of Mass and Centre of Gravity: Study Notes</h1><p>Notes for the CSS Applied Mathematics paper on every section of the FPSC syllabus: vector algebra and calculus, line, surface and volume integrals, statics, dynamics and central orbits, ordinary differential equations and series solutions, Fourier series, partial differential equations and boundary value problems, and numerical methods, with worked examples, formulas and theorems, past CSS questions with solutions.</p>
+<div class="btns"><a class="btn red" href="statics-centre-of-mass-and-centre-of-gravity.html#testmount">Test yourself</a><a class="btn ghost" href="statics-centre-of-mass-and-centre-of-gravity.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 25 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="centre-of-mass-of-particles-rods-arcs-laminas-solids-and-sur">Centre of Mass of Particles; Rods, Arcs, Laminas, Solids and Surfaces; Variable Density; Standard Results; the Theorems of Pappus; Composite Bodies; Stability of Equilibrium</h2><h3>Introduction</h3><p>The weight of a body is the sum of the weights of its particles, a system of parallel forces; its resultant acts through a fixed point of the body, the <strong>centre of gravity</strong>. In a uniform field this point is the <strong>centre of mass</strong>, defined purely by the distribution of mass. The papers ask for it by integration: a semicircular lamina whose density varies as the square of the distance from the centre (2022 Q.2(b)); the surface formed when an arc of a parabola turns about its axis (2025 Q.4(b)); and the surface formed when a cardioid turns about its initial line (2024 Q.8(b)).<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li><strong>Particles:</strong> <strong>r̄</strong> = Σm<sub>i</sub><strong>r</strong><sub>i</sub>/Σm<sub>i</sub>; x̄ = Σm<sub>i</sub>x<sub>i</sub>/M, and so on.</li>
+<li><strong>Continuous body:</strong> x̄ = ∫x dm/∫dm, with dm = ρ ds (wire), ρ dA (lamina), ρ dV (solid).</li>
+<li><strong>Symmetry:</strong> the centre of mass lies on every axis or plane of symmetry of the body and its density.</li>
+<li><strong>Standard results:</strong> semicircular arc 2a/π from the centre; semicircular lamina 4a/(3π); circular arc of angle 2α: (a sin α)/α; sector: 2a sin α/(3α); solid hemisphere 3a/8; hemispherical shell a/2; solid cone h/4 from the base; conical shell h/3 from the base; triangle at the centroid.</li>
+<li><strong>Surface of revolution</strong> about the x-axis: S = ∫2πy ds; x̄ = ∫x·2πy ds / S. In polar form ds = √(r² + r′²) dθ.</li>
+<li><strong>Pappus:</strong> volume = area × 2πȳ; surface area = arc length × 2πȳ.</li>
+<li><strong>Composite bodies:</strong> combine by moments; a removed part counts as a negative mass.</li>
+<li><strong>Paper answers:</strong> 2022 Q.2(b): 8a/(5π); 2025 Q.4(b): x̄ = 2a(5 + 3√2)/35 ≈ 0.528a; 2024 Q.8(b): x̄ = 50a/63, surface 32πa²/5.</li>
+</ul><h3>1. Definitions</h3><p>For particles of masses m<sub>1</sub>, m<sub>2</sub>, … at points <strong>r</strong><sub>1</sub>, <strong>r</strong><sub>2</sub>, …, the <strong>centre of mass</strong> is the point</p><p><strong>r̄</strong> = Σ m<sub>i</sub><strong>r</strong><sub>i</sub> / Σ m<sub>i</sub>.</p><p>If the particles are in a uniform gravitational field, their weights m<sub>i</sub>g are parallel forces, and by Section IV their resultant Mg passes through <strong>r̄</strong> whatever the orientation of the body: this is why the centre of mass is also the <strong>centre of gravity</strong>. For a continuous body,</p><p>x̄ = ∫x dm / ∫dm, ȳ = ∫y dm / ∫dm, z̄ = ∫z dm / ∫dm.</p><p>Archimedes, who founded this part of mechanics, recorded the properties of centres of gravity that he used as working rules. In the treatise known as The Method, rediscovered in 1906 in a palimpsest at Constantinople, he wrote to Eratosthenes:</p><blockquote>
+<p><em>Since I see, however, as I have previously said, that you are a capable scholar and a prominent teacher of philosophy, and also that you understand how to value a mathematical method of investigation when the opportunity is offered, I have thought it well to analyze and lay down for you in this same book a peculiar method by means of which it will be possible for you to derive instruction as to how certain mathematical questions may be investigated by means of mechanics. And I am convinced that this is equally profitable in demonstrating a proposition itself; for much that was made evident to me through the medium of mechanics was later proved by means of geometry because the treatment by the former method had not yet been established by way of a demonstration. For of course it is easier to establish a proof if one has in this way previously obtained a conception of the questions, than for him to seek it without such a preliminary notion.</em><sup><a href="#fn2" id="fr2">2</a></sup></p>
+</blockquote><p>and he set out the rules that his “mechanical method” rests upon:</p><blockquote>
+<p><em>1. If one magnitude is taken away from another magnitude and the same point is the center of gravity both of the whole and of the part removed, then the same point is the center of gravity of the remaining portion.</em></p>
+<p><em>2. If one magnitude is taken away from another magnitude and the center of gravity of the whole and of the part removed is not the same point, the center of gravity of the remaining portion may be found by prolonging the straight line which connects the centers of gravity of the whole and of the part removed, and setting off upon it another straight line which bears the same ratio to the straight line between the aforesaid centers of gravity, as the weight of the magnitude which has been taken away bears to the weight of the one remaining [De plan. aequil. I, 8].</em></p>
+<p><em>3. If the centers of gravity of any number of magnitudes lie upon the same straight line, then will the center of gravity of all the magnitudes combined lie also upon the same straight line [Cf. ibid. I, 5].</em></p>
+<p><em>4. The center of gravity of a straight line is the center of that line [Cf. ibid. I, 4].</em></p>
+<p><em>5. The center of gravity of a triangle is the point in which the straight lines drawn from the angles of a triangle to the centers of the opposite sides intersect [Ibid. I, 14].</em></p>
+<p><em>6. The center of gravity of a parallelogram is the point where its diagonals meet [Ibid. I, 10].</em></p>
+<p><em>7. The center of gravity [of a circle] is the center [of that circle].</em></p>
+<p><em>8. The center of gravity of a cylinder [is the center of its axis].</em></p>
+<p><em>9. The center of gravity of a prism is the center of its axis.</em></p>
+<p><em>10. The center of gravity of a cone so divides its axis that the section at the vertex is three times as great as the remainder.</em><sup><a href="#fn3" id="fr3">3</a></sup></p>
+</blockquote><p>Rule 2 is the method of negative mass for a removed part; rule 10 says that the centre of gravity of a solid cone is one quarter of the way up the axis from the base.</p><h3>2. Rods, Arcs and Laminas</h3><p><strong>Uniform rod</strong> of length l: at its midpoint. <strong>Rod of variable density</strong> ρ = kx on 0 ≤ x ≤ l: x̄ = ∫kx² dx/∫kx dx = 2l/3.</p><p><strong>Circular arc</strong> of radius a and angle 2α, symmetric about the x-axis: with ds = a dθ, x̄ = ∫<sub>−α</sub><sup>α</sup> a cos θ · a dθ / (2aα) = (a sin α)/α. For a semicircle (α = π/2): x̄ = 2a/π.</p><p><strong>Lamina</strong> of density ρ(x, y) over a region R: x̄ = ∬xρ dA/∬ρ dA. For a uniform lamina under y = f(x), a ≤ x ≤ b: x̄ = ∫xy dx/∫y dx and ȳ = ∫½y² dx/∫y dx.</p><p><strong>Circular sector</strong> of angle 2α: x̄ = 2a sin α/(3α). For a semicircular lamina (α = π/2): 4a/(3π).</p><p><strong>Parabolic segment.</strong> For the region under y² = 4ax from x = 0 to x = h, by symmetry ȳ = 0, and x̄ = ∫x·2√(ax) dx/∫2√(ax) dx = (2h<sup>5/2</sup>/5)/(2h<sup>3/2</sup>/3) = 3h/5.</p><p><strong>Example (2022 Q.2(b)).</strong> Find the centre of mass of a semicircular lamina of radius a whose density varies as the square of the distance from the centre. Take the diameter along the x-axis and ρ = kr². By symmetry x̄ = 0. In polar coordinates dA = r dr dθ, 0 ≤ r ≤ a, 0 ≤ θ ≤ π:</p><p>M = ∫<sub>0</sub><sup>π</sup>∫<sub>0</sub><sup>a</sup> kr² · r dr dθ = kπa⁴/4; M ȳ = ∫<sub>0</sub><sup>π</sup>∫<sub>0</sub><sup>a</sup> kr² · r sin θ · r dr dθ = k(a⁵/5)(2) = 2ka⁵/5.</p><p><strong>ȳ = (2a⁵/5)/(πa⁴/4) = 8a/(5π)</strong> ≈ 0.509a from the centre, on the axis of symmetry.</p><p>(For a uniform lamina the answer would be 4a/(3π) ≈ 0.424a; the extra mass near the rim moves the centre outward.)</p><h3>3. Solids and Surfaces of Revolution</h3><p><strong>Solid of revolution</strong> about the x-axis, uniform, under y = f(x): dm = ρπy² dx, so x̄ = ∫xy² dx/∫y² dx.</p><p><strong>Solid hemisphere</strong> x² + y² + z² ≤ a², z ≥ 0: slices dV = π(a² − z²) dz give z̄ = ∫z(a² − z²) dz/∫(a² − z²) dz = (a⁴/4)/(2a³/3) = 3a/8.</p><p><strong>Solid cone</strong> of height h (vertex at the origin, axis along x): radius y = (r/h)x, so x̄ = ∫x³ dx/∫x² dx = 3h/4 from the vertex, that is h/4 from the base (rule 10 of Archimedes).</p><p><strong>Surface of revolution.</strong> If an arc y = f(x), a ≤ x ≤ b, turns about the x-axis, the area element is 2πy ds with ds = √(1 + y′²) dx, and for a uniform surface</p><p>S = ∫2πy ds, x̄ = ∫x · 2πy ds / S.</p><p>For a curve in polar form r = r(θ) turned about the initial line, y = r sin θ, x = r cos θ and ds = √(r² + (dr/dθ)²) dθ.</p><p><strong>Hemispherical shell:</strong> for x² + y² = a², 2πy ds = 2πa dx, so x̄ = ∫<sub>0</sub><sup>a</sup> x dx / a = a/2 (the zone areas are equal for equal heights, a theorem of Archimedes).</p><p><strong>Example (2025 Q.4(b)).</strong> Find the centre of mass of the surface formed when the arc of the parabola y² = 4ax from the vertex to the end of the latus rectum turns about the x-axis. Here y = 2√(ax), 0 ≤ x ≤ a, y′ = √(a/x), so ds = √((x + a)/x) dx and</p><p>2πy ds = 2π · 2√(ax) · √((x + a)/x) dx = 4π√a √(x + a) dx.</p><p>S = 4π√a ∫<sub>0</sub><sup>a</sup> √(x + a) dx = (8π/3)√a [(2a)<sup>3/2</sup> − a<sup>3/2</sup>] = (8πa²/3)(2√2 − 1).</p><p>For the moment put u = x + a:</p><p>∫<sub>0</sub><sup>a</sup> x√(x + a) dx = ∫<sub>a</sub><sup>2a</sup> (u − a)√u du = [2u<sup>5/2</sup>/5 − 2au<sup>3/2</sup>/3]<sub>a</sub><sup>2a</sup> = 4(√2 + 1)a<sup>5/2</sup>/15.</p><p>So M<sub>x</sub> = 4π√a · 4(√2 + 1)a<sup>5/2</sup>/15 = 16π(√2 + 1)a³/15, and</p><p><strong>x̄ = M<sub>x</sub>/S = 2(√2 + 1)a/(5(2√2 − 1)) = 2(5 + 3√2)a/35 ≈ 0.528a</strong>, ȳ = 0.</p><p>(Rationalise with (√2 + 1)/(2√2 − 1) = (√2 + 1)(2√2 + 1)/7 = (5 + 3√2)/7.)</p><p><strong>Example (2024 Q.8(b)).</strong> Find the centre of mass of the surface formed when the cardioid r = a(1 + cos θ) turns about its initial line. The upper half (0 ≤ θ ≤ π) generates the whole surface. Here r′ = −a sin θ, so r² + r′² = 2a²(1 + cos θ) = 4a² cos²(θ/2), and ds = 2a cos(θ/2) dθ. Put t = θ/2 (0 ≤ t ≤ π/2, dθ = 2 dt): y = r sin θ = 4a sin t cos³t, ds = 4a cos t dt, x = r cos θ = 2a cos²t (2 cos²t − 1).</p><p>S = ∫2πy ds = 32πa² ∫<sub>0</sub><sup>π/2</sup> sin t cos⁴t dt = 32πa²/5.</p><p>M<sub>x</sub> = 32πa² ∫<sub>0</sub><sup>π/2</sup> sin t cos⁴t · 2a cos²t (2 cos²t − 1) dt = 64πa³ ∫<sub>0</sub><sup>π/2</sup> (2 cos⁸t − cos⁶t) sin t dt = 64πa³(2/9 − 1/7) = 320πa³/63.</p><p><strong>x̄ = (320πa³/63)/(32πa²/5) = 50a/63</strong> from the pole (the cusp), on the initial line; surface area 32πa²/5.</p><h3>4. The Theorems of Pappus</h3><p><strong>Theorem 1.</strong> If a plane region of area A turns about an axis in its plane that does not cut it, the volume generated is V = A × 2πȳ, where ȳ is the distance of the centroid of the region from the axis.</p><p><strong>Theorem 2.</strong> If a plane arc of length L turns about such an axis, the area of the surface generated is S = L × 2πȳ, ȳ the distance of the centroid of the arc.</p><p><em>Proof of 1.</em> V = ∬<sub>R</sub> 2πy dA = 2π(∬ y dA) = 2πȳA. Theorem 2 is proved in the same way with ds.</p><p><strong>Examples.</strong> A torus (circle of radius b, centre at distance c &gt; b from the axis): V = πb² · 2πc = 2π²b²c; S = 2πb · 2πc = 4π²bc. Conversely, the volume of a sphere (4πa³/3) and the area of a semicircle (πa²/2) give the centroid of a semicircular lamina: 4πa³/3 = (πa²/2)(2πȳ), so ȳ = 4a/(3π). The surface area of a sphere (4πa²) and the length of a semicircle (πa) give ȳ = 2a/π for the arc.</p><h3>5. Composite Bodies and Standard Results</h3><p>For a body made of parts with masses M<sub>i</sub> and centres <strong>r̄</strong><sub>i</sub>, the centre is ΣM<sub>i</sub><strong>r̄</strong><sub>i</sub>/ΣM<sub>i</sub>; a hole is a part with negative mass (rule 2 of Archimedes).</p><p><strong>Example.</strong> From a uniform circular disc of radius 2a, a disc of radius a that touches the rim internally is removed. The removed disc has a quarter of the mass, with centre at distance a from O. The remainder has centre at distance x̄ on the other side: 4m · 0 = 3m · (−x̄) + m · a, so x̄ = a/3 from O, away from the hole.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Body (uniform)</strong></th>
+<th><strong>Position of centre of mass</strong></th>
+<th><strong>Method</strong></th>
+</tr>
+<tr>
+<th>Semicircular arc, radius a</th>
+<th>2a/π from the centre</th>
+<th>arc integral or Pappus</th>
+</tr>
+<tr>
+<th>Circular arc, angle 2α</th>
+<th>(a sin α)/α from the centre</th>
+<th>arc integral</th>
+</tr>
+<tr>
+<th>Semicircular lamina</th>
+<th>4a/(3π) from the centre</th>
+<th>polar integral or Pappus</th>
+</tr>
+<tr>
+<th>Sector, angle 2α</th>
+<th>2a sin α/(3α) from the centre</th>
+<th>polar integral</th>
+</tr>
+<tr>
+<th>Quadrant lamina</th>
+<th>(4a/(3π), 4a/(3π))</th>
+<th>symmetry and the semicircle</th>
+</tr>
+<tr>
+<th>Triangle</th>
+<th>intersection of medians, 1/3 of each median from the side</th>
+<th>Archimedes rule 5</th>
+</tr>
+<tr>
+<th>Solid hemisphere</th>
+<th>3a/8 from the centre</th>
+<th>slices</th>
+</tr>
+<tr>
+<th>Hemispherical shell</th>
+<th>a/2 from the centre</th>
+<th>equal zones</th>
+</tr>
+<tr>
+<th>Solid cone, height h</th>
+<th>h/4 above the base</th>
+<th>slices; Archimedes rule 10</th>
+</tr>
+<tr>
+<th>Conical shell (curved surface)</th>
+<th>h/3 above the base</th>
+<th>strips</th>
+</tr>
+<tr>
+<th>Paraboloid of revolution, height h</th>
+<th>2h/3 from the vertex</th>
+<th>slices</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>6. Stability of Equilibrium</h3><p>A body that rests on a support is in equilibrium if the vertical through its centre of gravity passes through the base of support. The kind of equilibrium depends on what happens to the centre of gravity after a small displacement. Kater and Lardner described it with an elliptical board and an egg:</p><blockquote>
+<p><em>(161.) The two states of equilibrium which have been just noticed, are called stable and instable equilibrium. The character of the former is, that any disturbance of the state produces oscillation about it; but any disturbance of the latter state produces a total overthrow, and finally causes oscillation around the state of stable equilibrium.</em></p>
+<p><em>Let A B, fig. 45., be an elliptical board resting on its edge on an horizontal plane. In the position here represented, the extremity P of the lesser axis being the point of support, the board is in stable equilibrium; for any motion on either side must cause the centre of gravity C to ascend in the directions C O, and oscillation will ensue. If, however, it rest upon the smaller end, as in fig. 46., the position would still be a state of equilibrium, because the centre of gravity is directly above the point of support; but it would be instable equilibrium, because the slightest displacement of the centre of gravity would cause it to descend.</em></p>
+<p><em>Thus an egg or a lemon may be balanced on the end, but the least disturbance will overthrow it. On the contrary, it will easily rest on the side, and any disturbance will produce oscillation.</em></p>
+<p><em>(162.) When the circumstances under which the body is placed allow the centre of gravity to move only in an horizontal line, the body is in a state which may be called neutral equilibrium. The slightest force will move the centre of gravity, but will neither produce oscillation nor overthrow the body, as in the last two cases.</em><sup><a href="#fn4" id="fr4">4</a></sup></p>
+</blockquote><p>In modern terms: the equilibrium is <strong>stable</strong> if the potential energy (the height of the centre of gravity) has a minimum, <strong>unstable</strong> if it has a maximum, and <strong>neutral</strong> if it is constant. <em>Example:</em> a body with a hemispherical base of radius a, at rest on a horizontal plane, is in stable equilibrium iff its centre of gravity lies below the centre of the hemisphere, that is at height less than a above the point of contact.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p class="inl">- Centre of mass Σm<strong>r</strong>/Σm; centre of gravity in a uniform field; Archimedes: rules 1 to 10 of The Method.</p>
+<p>- Arcs (a sin α)/α, semicircle 2a/π; laminas, sector 2a sin α/(3α), semicircle 4a/(3π); parabolic segment 3h/5.</p>
+<p>- 2022 Q.2(b): density kr² on a semicircle: M = kπa⁴/4, ȳ = 8a/(5π).</p>
+<p>- Solids: hemisphere 3a/8, cone h/4 from the base; surfaces: shell a/2.</p>
+<p>- 2025 Q.4(b): S = (8πa²/3)(2√2 − 1), x̄ = 2(5 + 3√2)a/35 ≈ 0.528a.</p>
+<p>- 2024 Q.8(b): ds = 2a cos(θ/2) dθ; S = 32πa²/5; x̄ = 50a/63.</p>
+<p>- Pappus: V = 2πȳA; S = 2πȳL; torus; centroids from known volumes and areas.</p>
+<p>- Composite bodies and holes; stable, unstable and neutral equilibrium (Kater).</p>
+<p><strong>Remember:</strong> <em>for a surface of revolution the weight is 2πy ds, not πy² dx; the second gives the solid.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2022 Q.2(b):</strong> 2. <strong>2025 Q.4(b):</strong> 3. <strong>2024 Q.8(b):</strong> 3.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The parabola of 2025 Q.4(b) is taken as y² = 4ax, the form most likely meant; the printed equation was garbled in the copy used.</li>
+<li>The statement that The Method was rediscovered in 1906 at Constantinople follows the introduction by the translator as we recall it, not a check of the full text.</li>
+<li>The results for the conical shell and the paraboloid in the table are standard; they were derived by the slice and strip methods but not checked against a printed table.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>Q. K. Ghori, Introduction to Mechanics (Lahore), chapter on the centre of mass; S. L. Loney, The Elements of Statics and Dynamics, Part I (Cambridge), chapter on the centre of gravity; Khalid Latif, An Intermediate Course in Theoretical Mechanics (Lahore).</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>Archimedes, The Method, letter to Eratosthenes, in Geometrical Solutions Derived from Mechanics, translated from the Greek text of J. L. Heiberg by Lydia G. Robinson (Chicago: Open Court, 1909); public-domain text, Project Gutenberg eBook #7825 (transcribed from its TeX source).</em> <a href="#fr2" aria-label="Back">↩</a></li><li id="fn3"><em>Archimedes, The Method, Heiberg and Robinson translation (1909), the preliminary propositions 1 to 10; the bracketed references are to the treatise On Plane Equilibriums (De plan. aequil.) and were added by the editor; public-domain text, Project Gutenberg eBook #7825 (transcribed from its TeX source).</em> <a href="#fr3" aria-label="Back">↩</a></li><li id="fn4"><em>Kater and Lardner, A Treatise on Mechanics (1830), chapter IX, paragraphs 161 and 162; figs. 45 and 46 show the elliptical board; public-domain text, Project Gutenberg eBook #66078.</em> <a href="#fr4" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="statics-centre-of-mass-and-centre-of-gravity.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="statics-forces-moments-couples-and-equilibrium-notes.html">‹ Statics: Forces, Moments, Couples and Eq…</a><a class="btn" href="dynamics-laws-of-motion-rectilinear-motion-simple-harmonic-notes.html">Dynamics: Laws of Motion, Rectilinear Mo… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fapplied-mathematics-for-css%2Fstatics-centre-of-mass-and-centre-of-gravity-notes.html&amp;t=Statics%3A+Centre+of+Mass+and+Centre+of+Gravity%3A+CSS+Applied+Mathematics+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Numerical Methods I: Solution of Nonlinear Equations: CSS Applied Mathematics Notes | Justujuu</title>
+<meta name="description" content="CSS Applied Mathematics notes on Numerical Methods I: Solution of Nonlinear Equations: worked examples, formulas and theorems, past CSS questions with solutions and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/applied-mathematics-for-css/numerical-methods-i-solution-of-nonlinear-equations-notes">
+<meta property="og:title" content="Numerical Methods I: Solution of Nonlinear Equations: CSS Applied Mathematics Notes | Justujuu">
+<meta property="og:description" content="CSS Applied Mathematics notes on Numerical Methods I: Solution of Nonlinear Equations: worked examples, formulas and theorems, past CSS questions with solutions and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/applied-mathematics-for-css/numerical-methods-i-solution-of-nonlinear-equations-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../applied-mathematics-for-css.html">Applied Mathematics for CSS</a></p>
+<h1>Numerical Methods I: Solution of Nonlinear Equations: Study Notes</h1><p>Notes for the CSS Applied Mathematics paper on every section of the FPSC syllabus: vector algebra and calculus, line, surface and volume integrals, statics, dynamics and central orbits, ordinary differential equations and series solutions, Fourier series, partial differential equations and boundary value problems, and numerical methods, with worked examples, formulas and theorems, past CSS questions with solutions.</p>
+<div class="btns"><a class="btn red" href="numerical-methods-i-solution-of-nonlinear-equations.html#testmount">Test yourself</a><a class="btn ghost" href="numerical-methods-i-solution-of-nonlinear-equations.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 25 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="errors-and-round-off-the-bisection-method-fixed-point-iterat">Errors and Round-off; the Bisection Method; Fixed-Point Iteration and Its Convergence; the Newton–Raphson Method and Newton Iteration for Square Roots; the Secant Method and Regula Falsi; Order of Convergence; Choice of Method</h2><h3>Introduction</h3><p>Numerical methods carry 30 per cent of the syllabus, the largest share, and the solution of f(x) = 0 is their first topic. The papers have set every method the syllabus names: bisection to a tolerance of 10⁻⁴ (2022 Q.7(a)); fixed-point iteration (2022 Q.8(b)); the secant method (CSS 2023 Q.7(a)); the Newton–Raphson method in 2024, 2025 and 2026, with Newton iteration for √N (2026 Q.8). These questions are the safest marks of the paper, provided every iteration is shown in a table.<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li><strong>Errors:</strong> absolute error ∣p − p<em>∣; relative error ∣p − p</em>∣/∣p∣; k significant digits if the relative error is below 5 × 10<sup>−k</sup>. Three-digit rounding (2025 Q.6(b)) means each result is rounded before it is used again.</li>
+<li><strong>Bisection:</strong> halve [a, b] keeping a sign change; error ≤ (b − a)/2ⁿ after n steps; n ≥ log₂((b − a)/ε).</li>
+<li><strong>Fixed point:</strong> p<sub>n</sub> = g(p<sub>n−1</sub>); converges if ∣g′(x)∣ ≤ k &lt; 1 near the root; error about kⁿ.</li>
+<li><strong>Newton–Raphson:</strong> p<sub>n</sub> = p<sub>n−1</sub> − f(p<sub>n−1</sub>)/f′(p<sub>n−1</sub>); quadratic convergence near a simple root.</li>
+<li><strong>Square root:</strong> x<sub>n+1</sub> = ½(x<sub>n</sub> + N/x<sub>n</sub>).</li>
+<li><strong>Secant:</strong> p<sub>n</sub> = p<sub>n−1</sub> − f(p<sub>n−1</sub>)(p<sub>n−1</sub> − p<sub>n−2</sub>)/(f(p<sub>n−1</sub>) − f(p<sub>n−2</sub>)); order about 1.618.</li>
+<li><strong>Regula falsi:</strong> the secant formula with a bracket kept; always converges, often slowly.</li>
+<li><strong>Order of convergence α:</strong> ∣e<sub>n+1</sub>∣ ≈ λ∣e<sub>n</sub>∣<sup>α</sup>. Bisection and fixed point: linear (α = 1); secant 1.618; Newton 2.</li>
+<li><strong>Paper answers:</strong> 2022 Q.7(a): p<sub>14</sub> = 1.36517 (root 1.36523); 2022 Q.8(b): p<sub>6</sub> = 1.94332 (root 1.94712); CSS 2023 Q.7(a): 2.883237; 2025 Q.6(a): 0.7390851; 2026 Q.8(a): √14 = 3.7416574; 2026 Q.8(b): 0.9643339; 2024 Q.5(b): −0.6924250.</li>
+</ul><h3>1. Errors and Round-off</h3><p>If p <em>approximates p, the</em> <strong>absolute error</strong> is ∣p − p<em>∣ and the</em> <strong>relative error</strong> ∣p − p<em>∣/∣p∣. Errors arise from rounding (finite digits), from truncation (a series or iteration stopped early) and from the data. In</em> <strong>k-digit rounding arithmetic</strong> each number is rounded to k significant digits after every operation; subtraction of nearly equal numbers then loses accuracy (cancellation), which is why stable formulas are preferred, for example x = −2c/(b + √(b² − 4ac)) for the small root of a quadratic with b &gt; 0.</p><p><strong>Stop rules.</strong> An iteration is stopped when ∣p<sub>n</sub> − p<sub>n−1</sub>∣ &lt; ε, or ∣p<sub>n</sub> − p<sub>n−1</sub>∣/∣p<sub>n</sub>∣ &lt; ε, or ∣f(p<sub>n</sub>)∣ &lt; ε, or after a maximum number of steps. “Accurate to within 10⁻⁴” or “correct to four decimal places” is met when successive values agree to that tolerance.</p><h3>2. The Bisection Method</h3><p><strong>Method.</strong> If f is continuous on [a, b] and f(a)f(b) &lt; 0, the intermediate value theorem gives a root in (a, b). Take p = (a + b)/2; if f(a)f(p) &lt; 0 the root is in [a, p], otherwise in [p, b]; repeat.</p><p><strong>Theorem.</strong> After n steps, ∣p<sub>n</sub> − p∣ ≤ (b − a)/2ⁿ. So the number of steps needed for an accuracy ε is the least n with 2ⁿ ≥ (b − a)/ε.</p><p><strong>Example (2022 Q.7(a)).</strong> Use bisection to find a root of x³ + 4x² − 10 = 0 in [1, 2] accurate to within 10⁻⁴. Since f(1) = −5 and f(2) = 14, a root lies in [1, 2]. The number of steps is n ≥ log₂(10⁴) ≈ 13.3, so 14 steps suffice.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>n</strong></th>
+<th><strong>a<sub>n</sub></strong></th>
+<th><strong>b<sub>n</sub></strong></th>
+<th><strong>p<sub>n</sub></strong></th>
+<th><strong>f(p<sub>n</sub>)</strong></th>
+</tr>
+<tr>
+<th>1</th>
+<th>1.000000000</th>
+<th>2.000000000</th>
+<th>1.500000000</th>
+<th>+2.375000</th>
+</tr>
+<tr>
+<th>2</th>
+<th>1.000000000</th>
+<th>1.500000000</th>
+<th>1.250000000</th>
+<th>−1.796875</th>
+</tr>
+<tr>
+<th>3</th>
+<th>1.250000000</th>
+<th>1.500000000</th>
+<th>1.375000000</th>
+<th>+0.162109</th>
+</tr>
+<tr>
+<th>4</th>
+<th>1.250000000</th>
+<th>1.375000000</th>
+<th>1.312500000</th>
+<th>−0.848389</th>
+</tr>
+<tr>
+<th>5</th>
+<th>1.312500000</th>
+<th>1.375000000</th>
+<th>1.343750000</th>
+<th>−0.350983</th>
+</tr>
+<tr>
+<th>6</th>
+<th>1.343750000</th>
+<th>1.375000000</th>
+<th>1.359375000</th>
+<th>−0.096409</th>
+</tr>
+<tr>
+<th>7</th>
+<th>1.359375000</th>
+<th>1.375000000</th>
+<th>1.367187500</th>
+<th>+0.032356</th>
+</tr>
+<tr>
+<th>8</th>
+<th>1.359375000</th>
+<th>1.367187500</th>
+<th>1.363281250</th>
+<th>−0.032150</th>
+</tr>
+<tr>
+<th>9</th>
+<th>1.363281250</th>
+<th>1.367187500</th>
+<th>1.365234375</th>
+<th>+0.000072</th>
+</tr>
+<tr>
+<th>10</th>
+<th>1.363281250</th>
+<th>1.365234375</th>
+<th>1.364257812</th>
+<th>−0.016047</th>
+</tr>
+<tr>
+<th>11</th>
+<th>1.364257812</th>
+<th>1.365234375</th>
+<th>1.364746094</th>
+<th>−0.007989</th>
+</tr>
+<tr>
+<th>12</th>
+<th>1.364746094</th>
+<th>1.365234375</th>
+<th>1.364990234</th>
+<th>−0.003959</th>
+</tr>
+<tr>
+<th>13</th>
+<th>1.364990234</th>
+<th>1.365234375</th>
+<th>1.365112305</th>
+<th>−0.001944</th>
+</tr>
+<tr>
+<th>14</th>
+<th>1.365112305</th>
+<th>1.365234375</th>
+<th>1.365173340</th>
+<th>−0.000936</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>So <strong>p ≈ 1.36517</strong> with ∣p − p<sub>14</sub>∣ ≤ 2<sup>−14</sup> ≈ 6.1 × 10⁻⁵ (the true root is 1.3652300). Note that p<sub>9</sub> happened to be closer than later values: bisection does not improve the estimate at every step, only the bound.</p><h3>3. Fixed-Point Iteration</h3><p>A <strong>fixed point</strong> of g is a number p with g(p) = p. The equation f(x) = 0 is rewritten as x = g(x), and the iteration p<sub>n</sub> = g(p<sub>n−1</sub>) is run from an initial value p<sub>0</sub>.</p><p><strong>Theorem (fixed point).</strong> If g is continuous on [a, b], g maps [a, b] into itself, and ∣g′(x)∣ ≤ k &lt; 1 on (a, b), then g has exactly one fixed point p in [a, b], the iteration converges to it from any p<sub>0</sub> in [a, b], and ∣p<sub>n</sub> − p∣ ≤ kⁿ max(p<sub>0</sub> − a, b − p<sub>0</sub>) and ∣p<sub>n</sub> − p∣ ≤ kⁿ∣p<sub>1</sub> − p<sub>0</sub>∣/(1 − k).</p><p><em>Proof of convergence.</em> By the mean value theorem, ∣p<sub>n</sub> − p∣ = ∣g(p<sub>n−1</sub>) − g(p)∣ = ∣g′(ξ)∣∣p<sub>n−1</sub> − p∣ ≤ k∣p<sub>n−1</sub> − p∣, so ∣p<sub>n</sub> − p∣ ≤ kⁿ∣p<sub>0</sub> − p∣ → 0.</p><p>The choice of g matters: for x³ + 4x² − 10 = 0, g(x) = x − x³ − 4x² + 10 diverges, while g(x) = ½(10 − x³)<sup>1/2</sup> converges slowly and g(x) = (10/(4 + x))<sup>1/2</sup> converges fast.</p><p><strong>Example (2022 Q.8(b)).</strong> Find a solution of x⁴ − 3x² − 3 = 0 on [1, 2] accurate to within 10⁻², with p<sub>0</sub> = 1, by fixed-point iteration. Rewrite as x⁴ = 3x² + 3, so x = g(x) = (3x² + 3)<sup>1/4</sup>. On [1, 2], g maps into [1.565, 1.968] and g′(x) = (3x/2)(3x² + 3)<sup>−3/4</sup> lies between about 0.39 and 0.41, so the iteration converges.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>n</strong></th>
+<th><strong>p<sub>n</sub></strong></th>
+<th><strong>∣p<sub>n</sub> − p<sub>n−1</sub>∣</strong></th>
+</tr>
+<tr>
+<th>0</th>
+<th>1.000000</th>
+<th>—</th>
+</tr>
+<tr>
+<th>1</th>
+<th>1.565085</th>
+<th>0.565085</th>
+</tr>
+<tr>
+<th>2</th>
+<th>1.793573</th>
+<th>0.228488</th>
+</tr>
+<tr>
+<th>3</th>
+<th>1.885944</th>
+<th>0.092371</th>
+</tr>
+<tr>
+<th>4</th>
+<th>1.922848</th>
+<th>0.036904</th>
+</tr>
+<tr>
+<th>5</th>
+<th>1.937508</th>
+<th>0.014660</th>
+</tr>
+<tr>
+<th>6</th>
+<th>1.943317</th>
+<th>0.005809</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>The difference first falls below 10⁻² at n = 6: <strong>p ≈ 1.94332</strong>. (The exact root is √((3 + √21)/2) = 1.9471230. With k ≈ 0.4, the true error 0.0038 is a little less than the last difference, as the bound kⁿ∣p<sub>1</sub> − p<sub>0</sub>∣/(1 − k) leads one to expect.)</p><h3>4. The Newton–Raphson Method</h3><p><strong>Derivation.</strong> Near p<sub>0</sub>, replace f by its tangent: f(x) ≈ f(p<sub>0</sub>) + f′(p<sub>0</sub>)(x − p<sub>0</sub>). Its zero is p<sub>1</sub> = p<sub>0</sub> − f(p<sub>0</sub>)/f′(p<sub>0</sub>). Repeat:</p><p>p<sub>n</sub> = p<sub>n−1</sub> − f(p<sub>n−1</sub>)/f′(p<sub>n−1</sub>).</p><p><strong>Theorem.</strong> If f ∈ C² near a simple root p (f′(p) ≠ 0), the method converges for p<sub>0</sub> close enough to p, and quadratically: e<sub>n+1</sub> ≈ [f″(p)/(2f′(p))]e<sub>n</sub>². (By Taylor theorem, 0 = f(p) = f(p<sub>n</sub>) + f′(p<sub>n</sub>)(p − p<sub>n</sub>) + ½f″(ξ)(p − p<sub>n</sub>)², so p − p<sub>n+1</sub> = −f″(ξ)(p − p<sub>n</sub>)²/(2f′(p<sub>n</sub>)).) The number of correct digits roughly doubles at each step. At a multiple root the convergence is only linear; far from the root, or where f′ is small, the method may wander.</p><p><strong>Example (2025 Q.6(a)).</strong> Use Newton–Raphson to find the root of x − cos x = 0 in [0, π/2] to within 10⁻⁴. Here f′(x) = 1 + sin x; take p<sub>0</sub> = π/4.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>n</strong></th>
+<th><strong>p<sub>n</sub></strong></th>
+<th><strong>f(p<sub>n</sub>)</strong></th>
+</tr>
+<tr>
+<th>0</th>
+<th>0.7853981634</th>
+<th>+7.829 × 10⁻²</th>
+</tr>
+<tr>
+<th>1</th>
+<th>0.7395361335</th>
+<th>+7.549 × 10⁻⁴</th>
+</tr>
+<tr>
+<th>2</th>
+<th>0.7390851781</th>
+<th>+7.513 × 10⁻⁸</th>
+</tr>
+<tr>
+<th>3</th>
+<th>0.7390851332</th>
+<th>+7.8 × 10⁻¹⁶</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>∣p<sub>3</sub> − p<sub>2</sub>∣ ≈ 4.5 × 10⁻⁸, so <strong>x = 0.7391</strong> (to four decimal places; 0.7390851332 in full). Compare: fixed-point iteration x = cos x needs about 25 steps for the same accuracy. (The paper calls the method by a misspelt name; the Newton–Raphson method is meant.)</p><p><strong>Newton iteration for square roots (2026 Q.8(a)).</strong> For N &gt; 0 apply Newton to f(x) = x² − N: f′ = 2x, so</p><p>x<sub>n+1</sub> = x<sub>n</sub> − (x<sub>n</sub>² − N)/(2x<sub>n</sub>) = ½(x<sub>n</sub> + N/x<sub>n</sub>),</p><p>the ancient Babylonian (Heron) rule: average the guess and N divided by the guess. Since x<sub>n+1</sub> − √N = (x<sub>n</sub> − √N)²/(2x<sub>n</sub>), every iterate after the first is ≥ √N and the error is squared each time. For √14 with x<sub>0</sub> = 4:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>n</strong></th>
+<th><strong>x<sub>n</sub></strong></th>
+<th><strong>x<sub>n</sub>² − 14</strong></th>
+</tr>
+<tr>
+<th>0</th>
+<th>4.0000000000</th>
+<th>+2.0</th>
+</tr>
+<tr>
+<th>1</th>
+<th>3.7500000000</th>
+<th>+6.25 × 10⁻²</th>
+</tr>
+<tr>
+<th>2</th>
+<th>3.7416666667</th>
+<th>+6.94 × 10⁻⁵</th>
+</tr>
+<tr>
+<th>3</th>
+<th>3.7416573868</th>
+<th>+8.6 × 10⁻¹¹</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">So <strong>√14 = 3.7416574</strong> (3.7416573868 to ten places).</p><p><strong>Example (2026 Q.8(b)).</strong> For f(x) = x − 0.8 − 0.2 sin x on [0, π/2], give four Newton iterations. f′(x) = 1 − 0.2 cos x; with p<sub>0</sub> = π/4:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>n</strong></th>
+<th><strong>p<sub>n</sub></strong></th>
+<th><strong>f(p<sub>n</sub>)</strong></th>
+</tr>
+<tr>
+<th>0</th>
+<th>0.7853981634</th>
+<th>−1.560 × 10⁻¹</th>
+</tr>
+<tr>
+<th>1</th>
+<th>0.9671208209</th>
+<th>+2.470 × 10⁻³</th>
+</tr>
+<tr>
+<th>2</th>
+<th>0.9643346085</th>
+<th>+6.39 × 10⁻⁷</th>
+</tr>
+<tr>
+<th>3</th>
+<th>0.9643338877</th>
+<th>+4.3 × 10⁻¹⁴</th>
+</tr>
+<tr>
+<th>4</th>
+<th>0.9643338877</th>
+<th>≈ 0</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Root 0.9643339.</strong> (This is Kepler equation E − e sin E = M for the eccentric anomaly, with e = 0.2 and M = 0.8.)</p><p><strong>Example (2024 Q.5(b)).</strong> Find the real root of 4x + cos x + 2 = 0 (as transcribed) by Newton–Raphson to four decimal places. f′ = 4 − sin x &gt; 0, so there is exactly one real root; f(−0.5) &gt; 0 and f(−1) &lt; 0. With p<sub>0</sub> = −0.5: p<sub>1</sub> = −0.6959141, p<sub>2</sub> = −0.6924260, p<sub>3</sub> = −0.6924250. <strong>x = −0.6924</strong>.</p><h3>5. The Secant Method and Regula Falsi</h3><p>Replace f′(p<sub>n−1</sub>) in Newton method by the slope of the chord through the last two points:</p><p>p<sub>n</sub> = p<sub>n−1</sub> − f(p<sub>n−1</sub>)(p<sub>n−1</sub> − p<sub>n−2</sub>)/(f(p<sub>n−1</sub>) − f(p<sub>n−2</sub>)).</p><p>It needs no derivative and one new function value per step; its order is (1 + √5)/2 ≈ 1.618.</p><p><strong>Example (CSS 2023 Q.7(a)).</strong> Find the real root of 2x − 3 sin x − 5 = 0 to four decimal places by the secant method. f(2) = −3.7279 and f(3) = +0.5766, so take p<sub>0</sub> = 2, p<sub>1</sub> = 3.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>n</strong></th>
+<th><strong>p<sub>n</sub></strong></th>
+<th><strong>f(p<sub>n</sub>)</strong></th>
+</tr>
+<tr>
+<th>0</th>
+<th>2.000000</th>
+<th>−3.727892</th>
+</tr>
+<tr>
+<th>1</th>
+<th>3.000000</th>
+<th>+0.576640</th>
+</tr>
+<tr>
+<th>2</th>
+<th>2.866039</th>
+<th>−8.42 × 10⁻²</th>
+</tr>
+<tr>
+<th>3</th>
+<th>2.883101</th>
+<th>−6.68 × 10⁻⁴</th>
+</tr>
+<tr>
+<th>4</th>
+<th>2.883237</th>
+<th>+9.2 × 10⁻⁷</th>
+</tr>
+<tr>
+<th>5</th>
+<th>2.883237</th>
+<th>−9.8 × 10⁻¹²</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>x = 2.8832</strong> (2.883237). (For x &lt; 1, f(x) &lt; 2x − 2 &lt; 0; for x &gt; 4, f(x) ≥ 2x − 8 &gt; 0; and on [1, 4], f′ = 2 − 3 cos x &gt; 0. So this is the only real root.)</p><p><strong>Regula falsi (false position)</strong> uses the same chord formula but keeps a bracket [a, b] with f(a)f(b) &lt; 0, so it always converges; but one end often stays fixed and the convergence is then only linear. For x³ + 4x² − 10 on [1, 2] it gives 1.263158, 1.338828, 1.358546, 1.363547, 1.364807, …, slower than the secant method.</p><h3>6. Order of Convergence and Choice of Method</h3><p>A sequence p<sub>n</sub> → p converges with <strong>order α</strong> and asymptotic constant λ if lim ∣p<sub>n+1</sub> − p∣/∣p<sub>n</sub> − p∣<sup>α</sup> = λ.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Method</strong></th>
+<th><strong>Order</strong></th>
+<th><strong>Needs</strong></th>
+<th><strong>Remarks</strong></th>
+</tr>
+<tr>
+<th>Bisection</th>
+<th>1 (error halves)</th>
+<th>sign change</th>
+<th>always converges; slow but sure</th>
+</tr>
+<tr>
+<th>Fixed point</th>
+<th>1 (if g′(p) ≠ 0)</th>
+<th>a good g</th>
+<th>needs ∣g′∣ &lt; 1; order 2 if g′(p) = 0</th>
+</tr>
+<tr>
+<th>Regula falsi</th>
+<th>1</th>
+<th>sign change</th>
+<th>always converges; one end may stick</th>
+</tr>
+<tr>
+<th>Secant</th>
+<th>1.618</th>
+<th>two initial values</th>
+<th>no derivative; may fail if f(p<sub>n</sub>) = f(p<sub>n−1</sub>)</th>
+</tr>
+<tr>
+<th>Newton–Raphson</th>
+<th>2</th>
+<th>f′</th>
+<th>fastest near a simple root; linear at a multiple root</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Newton method is itself a fixed-point iteration with g(x) = x − f(x)/f′(x), and g′(p) = f(p)f″(p)/f′(p)² = 0 at a simple root, which is why it is of order 2. For a root of multiplicity m, the modified iteration p<sub>n</sub> = p<sub>n−1</sub> − mf(p<sub>n−1</sub>)/f′(p<sub>n−1</sub>) restores order 2. In practice: bracket the root with a table of signs, refine by bisection or regula falsi if f is awkward, and finish with Newton or secant steps.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Absolute and relative error; k-digit rounding; stop rules.</p>
+<p>- Bisection: n ≥ log₂((b − a)/ε); 2022 Q.7(a): 14 steps, p<sub>14</sub> = 1.365173 (root 1.365230).</p>
+<p>- Fixed point: ∣g′∣ ≤ k &lt; 1; 2022 Q.8(b): g = (3x² + 3)<sup>1/4</sup>, p<sub>6</sub> = 1.94332 (root 1.94712).</p>
+<p>- Newton: quadratic; 2025 Q.6(a): 0.7390851; 2026 Q.8(b): 0.9643339; 2024 Q.5(b): −0.6924250.</p>
+<p>- √N: x<sub>n+1</sub> = ½(x<sub>n</sub> + N/x<sub>n</sub>); 2026 Q.8(a): 4, 3.75, 3.7416667, 3.7416574.</p>
+<p>- Secant (order 1.618); CSS 2023 Q.7(a): 2.866039, 2.883101, 2.883237. Regula falsi.</p>
+<p>- Orders: bisection, fixed point, false position 1; secant 1.618; Newton 2.</p>
+<p><strong>Remember:</strong> <em>write the formula, the initial values and the stop rule before the table; examiners mark the method as much as the number.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2022 Q.7(a):</strong> 2. <strong>2022 Q.8(b):</strong> 3. <strong>2025 Q.6(a):</strong> 4. <strong>2026 Q.8(a), (b):</strong> 4. <strong>2024 Q.5(b):</strong> 4. <strong>CSS 2023 Q.7(a):</strong> 5.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The equation of 2024 Q.5(b) is read as 4x + cos x + 2 = 0 from a garbled copy; the method does not depend on the exact form.</li>
+<li>The initial values (π/4 for the Newton examples, 2 and 3 for the secant method) are our own choices; other reasonable values give the same roots.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>R. L. Burden and J. D. Faires, Numerical Analysis, 9th edition (Brooks/Cole, 2011), chapter 2; Mohammad Iqbal, An Introduction to Numerical Analysis (Lahore); F. Ahmad and M. A. Rana, Elements of Numerical Analysis (Lahore); E. Kreyszig, Advanced Engineering Mathematics, 10th edition (Wiley, 2011), section 19.2.</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="numerical-methods-i-solution-of-nonlinear-equations.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="boundary-value-problems-the-wave-heat-and-laplace-equations-notes.html">‹ Boundary Value Problems: the Wave, Heat …</a><a class="btn" href="numerical-methods-ii-linear-systems-interpolation-numerical-notes.html">Numerical Methods II: Linear Systems, In… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fapplied-mathematics-for-css%2Fnumerical-methods-i-solution-of-nonlinear-equations-notes.html&amp;t=Numerical+Methods+I%3A+Solution+of+Nonlinear+Equations%3A+CSS+Applied+Mathematics+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

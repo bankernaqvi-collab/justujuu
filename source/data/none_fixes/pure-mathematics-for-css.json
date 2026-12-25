@@ -1,0 +1,307 @@
+[
+ {
+  "q": "In any group, (ab)⁻¹ equals:",
+  "a": "b⁻¹a⁻¹",
+  "w": "ba"
+ },
+ {
+  "q": "A non-empty subset H of G is a subgroup if and only if, for all a, b ∈ H:",
+  "a": "ab⁻¹ ∈ H",
+  "w": "a² ∈ H only"
+ },
+ {
+  "q": "A group of prime order is always:",
+  "a": "Cyclic",
+  "w": "Simple and non-cyclic"
+ },
+ {
+  "q": "If H and K are finite subgroups, ∣HK∣ equals:",
+  "a": "∣H∣∣K∣/∣H ∩ K∣",
+  "w": "∣H∣∣K∣ + ∣H ∩ K∣"
+ },
+ {
+  "q": "By Fermat little theorem, 3⁶ mod 7 is:",
+  "a": "1",
+  "w": "2"
+ },
+ {
+  "q": "Which of these groups is not cyclic?",
+  "a": "U(8)",
+  "w": "Z₅"
+ },
+ {
+  "q": "If G/Z(G) is cyclic, then G is:",
+  "a": "Abelian",
+  "w": "Non-abelian"
+ },
+ {
+  "q": "Inn(G) is isomorphic to:",
+  "a": "G/Z(G)",
+  "w": "G′"
+ },
+ {
+  "q": "G/N is abelian if and only if:",
+  "a": "G′ ⊆ N",
+  "w": "N ⊆ G′"
+ },
+ {
+  "q": "A commutative ring with unity and no zero divisors is:",
+  "a": "An integral domain",
+  "w": "A division ring always"
+ },
+ {
+  "q": "The characteristic of an integral domain is:",
+  "a": "0 or a prime",
+  "w": "Always odd"
+ },
+ {
+  "q": "Every maximal ideal of a commutative ring with unity is:",
+  "a": "Prime",
+  "w": "Minimal"
+ },
+ {
+  "q": "The number of elements in a finite field is always:",
+  "a": "A prime power",
+  "w": "A perfect square"
+ },
+ {
+  "q": "The ring of 2 × 2 real matrices is:",
+  "a": "Non-commutative with zero divisors",
+  "w": "Commutative without zero divisors"
+ },
+ {
+  "q": "Which subset of R² is a subspace?",
+  "a": "{(x, y): y = 3x}",
+  "w": "{(x, y): xy = 0}"
+ },
+ {
+  "q": "In R³, any four vectors are:",
+  "a": "Linearly dependent",
+  "w": "Orthogonal"
+ },
+ {
+  "q": "Every linearly independent set in a finite-dimensional space:",
+  "a": "Can be extended to a basis",
+  "w": "Has at most two vectors"
+ },
+ {
+  "q": "The set {1, x, x²} in the space P₂ of polynomials of degree at most 2 is:",
+  "a": "A basis",
+  "w": "A basis of P₃"
+ },
+ {
+  "q": "The complex numbers C, as a vector space over R, have dimension:",
+  "a": "2",
+  "w": "3"
+ },
+ {
+  "q": "A square matrix has an inverse if and only if:",
+  "a": "Its determinant is non-zero",
+  "w": "All its entries are non-zero"
+ },
+ {
+  "q": "The determinant of [[α, 1, 1], [1, α, 1], [1, 1, α]] is:",
+  "a": "(α − 1)²(α + 2)",
+  "w": "(α − 1)(α + 2)²"
+ },
+ {
+  "q": "The eigenvalues of a triangular matrix are:",
+  "a": "Its diagonal entries",
+  "w": "Its column sums"
+ },
+ {
+  "q": "The matrix of T(x, y) = (2x + y, x − y) relative to the standard basis is:",
+  "a": "[[2, 1], [1, −1]]",
+  "w": "[[2, 1], [1, 1]]"
+ },
+ {
+  "q": "An orthogonal matrix has determinant:",
+  "a": "±1",
+  "w": "±2"
+ },
+ {
+  "q": "Every bounded monotone sequence of real numbers:",
+  "a": "Converges",
+  "w": "Is constant"
+ },
+ {
+  "q": "The Bolzano–Weierstrass theorem states that every bounded sequence:",
+  "a": "Has a convergent subsequence",
+  "w": "Is a Cauchy sequence"
+ },
+ {
+  "q": "The function f(x) = ∣x∣ at x = 0 is:",
+  "a": "Continuous but not differentiable",
+  "w": "Continuous and differentiable"
+ },
+ {
+  "q": "limx→0 sin x / x equals:",
+  "a": "1",
+  "w": "1/2"
+ },
+ {
+  "q": "The Lagrange mean value theorem states that for some c in (a, b):",
+  "a": "f′(c) = (f(b) − f(a))/(b − a)",
+  "w": "f′(c) = f(b) + f(a)"
+ },
+ {
+  "q": "The Maclaurin series of ln(1 + x) is valid for:",
+  "a": "−1 < x ≤ 1",
+  "w": "−1 ≤ x ≤ 1"
+ },
+ {
+  "q": "A function with f′(c) = 0 and f″(c) > 0 has at c:",
+  "a": "A local minimum",
+  "w": "A saddle point"
+ },
+ {
+  "q": "If f′(x) > 0 on an interval, then f is:",
+  "a": "Strictly increasing there",
+  "w": "Bounded"
+ },
+ {
+  "q": "Rolle theorem fails for f(x) = ∣x∣ on [−1, 1] because:",
+  "a": "f is not differentiable at 0",
+  "w": "f has no maximum on [−1, 1]"
+ },
+ {
+  "q": "∫ sec x dx equals:",
+  "a": "ln∣sec x + tan x∣ + C",
+  "w": "ln∣sec x − tan x∣ + C"
+ },
+ {
+  "q": "The property ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx gives ∫₀^(π/2) sin x/(sin x + cos x) dx =",
+  "a": "π/4",
+  "w": "π/3"
+ },
+ {
+  "q": "The Beta function satisfies B(m, n) =",
+  "a": "Γ(m)Γ(n)/Γ(m + n)",
+  "w": "Γ(m)Γ(n)Γ(m + n)"
+ },
+ {
+  "q": "∫₀^(π/2) sin⁴x dx equals:",
+  "a": "3π/16",
+  "w": "π/8"
+ },
+ {
+  "q": "The limit of xy/(x² + y²) as (x, y) → (0, 0):",
+  "a": "Does not exist",
+  "w": "Is 1"
+ },
+ {
+  "q": "At a critical point with D = fxxfyy − fxy² < 0, f has:",
+  "a": "A saddle point",
+  "w": "A point where f is not defined"
+ },
+ {
+  "q": "The total differential of z = f(x, y) is:",
+  "a": "dz = fx dx + fy dy",
+  "w": "dz = fx dy + fy dx"
+ },
+ {
+  "q": "For the parabola y² = 4ax, the focus and directrix are:",
+  "a": "(a, 0) and x = −a",
+  "w": "(2a, 0) and x = −2a"
+ },
+ {
+  "q": "The eccentricity of a rectangular hyperbola is:",
+  "a": "√2",
+  "w": "√3"
+ },
+ {
+  "q": "The asymptotes of x²/a² − y²/b² = 1 are:",
+  "a": "y = ±(b/a)x",
+  "w": "y = ±(a²/b)x"
+ },
+ {
+  "q": "In curve tracing, a curve is symmetric about the x-axis if its equation:",
+  "a": "Is unchanged when y is replaced by −y",
+  "w": "Is unchanged when x is replaced by −x"
+ },
+ {
+  "q": "Direction cosines l, m, n of any line satisfy:",
+  "a": "l² + m² + n² = 1",
+  "w": "l² + m² + n² = 0"
+ },
+ {
+  "q": "Two planes are perpendicular when their normals (a₁, b₁, c₁) and (a₂, b₂, c₂) satisfy:",
+  "a": "a₁a₂ + b₁b₂ + c₁c₂ = 0",
+  "w": "a₁a₂ + b₁b₂ + c₁c₂ = 1"
+ },
+ {
+  "q": "The surface z = x²/a² − y²/b² is:",
+  "a": "A hyperbolic paraboloid",
+  "w": "A hyperboloid of one sheet"
+ },
+ {
+  "q": "A plane with intercepts a, b, c on the axes has the equation:",
+  "a": "x/a + y/b + z/c = 1",
+  "w": "x/a + y/b + z/c = 0"
+ },
+ {
+  "q": "The surface x²/a² + y²/b² + z²/c² = 1 is:",
+  "a": "An ellipsoid",
+  "w": "A hyperboloid of two sheets"
+ },
+ {
+  "q": "The principal argument of −1 − i is:",
+  "a": "−3π/4",
+  "w": "−π/4"
+ },
+ {
+  "q": "e^iπ equals:",
+  "a": "−1",
+  "w": "−i"
+ },
+ {
+  "q": "The real and imaginary parts of an analytic function (with continuous second partials) are:",
+  "a": "Harmonic",
+  "w": "Periodic"
+ },
+ {
+  "q": "The function sin z on the complex plane is:",
+  "a": "Unbounded",
+  "w": "Bounded by e"
+ },
+ {
+  "q": "The Cauchy–Goursat theorem states that if f is analytic inside and on a simple closed contour C, then:",
+  "a": "∮C f dz = 0",
+  "w": "∮C f dz = 2π"
+ },
+ {
+  "q": "The singularity of sin z / z at z = 0 is:",
+  "a": "Removable",
+  "w": "A pole of order 2"
+ },
+ {
+  "q": "At a simple pole z = a of f = p/q, with p(a) ≠ 0, q(a) = 0, q′(a) ≠ 0, the residue is:",
+  "a": "p(a)/q′(a)",
+  "w": "p(a)q′(a)"
+ },
+ {
+  "q": "The Fourier series of an odd function on (−π, π) contains:",
+  "a": "Only sine terms",
+  "w": "Both sines and cosines"
+ },
+ {
+  "q": "For a function of period 2L, the terms of the Fourier series are:",
+  "a": "cos(nπx/L) and sin(nπx/L)",
+  "w": "cos(2nπx/L) and sin(2nπx/L)"
+ },
+ {
+  "q": "The Gibbs phenomenon refers to:",
+  "a": "An overshoot of the partial sums near a jump",
+  "w": "Convergence of every Fourier series"
+ },
+ {
+  "q": "The Fourier transform of a convolution f ∗ g equals:",
+  "a": "The product of the transforms",
+  "w": "The quotient of the transforms"
+ },
+ {
+  "q": "∫−π^π sin mx sin nx dx for distinct positive integers m, n equals:",
+  "a": "0",
+  "w": "1"
+ }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "q": "Which heading carries the largest weight in the Applied Mathematics syllabus?",
+  "a": "Numerical methods (30%)",
+  "w": "Ordinary differential equations (20%)"
+ },
+ {
+  "q": "The scalar product of two non-zero vectors is zero if and only if they are:",
+  "a": "Perpendicular",
+  "w": "Coplanar"
+ },
+ {
+  "q": "The moment of a force F that acts at a point with position vector r, about the origin, is:",
+  "a": "r × F",
+  "w": "∣r∣∣F∣"
+ },
+ {
+  "q": "The vector triple product a × (b × c) equals:",
+  "a": "(a·c)b − (a·b)c",
+  "w": "(a·b)c + (a·c)b"
+ },
+ {
+  "q": "The moment of F = 2i + j − k at the point (1, 2, 3) about the origin is:",
+  "a": "−5i + 7j − 3k",
+  "w": "−5i − 7j + 3k"
+ },
+ {
+  "q": "The directional derivative of φ in the direction of the unit vector â is:",
+  "a": "∇φ·â",
+  "w": "∇²φ"
+ },
+ {
+  "q": "curl grad φ equals:",
+  "a": "0",
+  "w": "2∇φ"
+ },
+ {
+  "q": "∇²(1/r) for r ≠ 0 equals:",
+  "a": "0",
+  "w": "2/r³"
+ },
+ {
+  "q": "In cylindrical coordinates the Laplacian of u contains the term:",
+  "a": "uᵨ/ρ",
+  "w": "uᵨᵨ/ρ"
+ },
+ {
+  "q": "Green theorem states that ∮(P dx + Q dy) equals:",
+  "a": "∬(∂Q/∂x − ∂P/∂y) dx dy",
+  "w": "∬(∂Q/∂y − ∂P/∂x) dx dy"
+ },
+ {
+  "q": "Stokes theorem states that ∮C F·dr equals:",
+  "a": "∬S(∇ × F)·n dS",
+  "w": "∬S(∇·F) dS"
+ },
+ {
+  "q": "For F = (2x − y)i − yz²j − y²zk over the upper unit hemisphere, both sides of Stokes theorem equal:",
+  "a": "π",
+  "w": "π/2"
+ },
+ {
+  "q": "Green identities and the divergence theorem are used to prove:",
+  "a": "Uniqueness of solutions of Laplace equation",
+  "w": "Newton law of gravitation"
+ },
+ {
+  "q": "Two equal forces P at angle α have resultant:",
+  "a": "2P cos(α/2)",
+  "w": "P cos(α/2)"
+ },
+ {
+  "q": "The moment of a force F = (X, Y) at the point (x, y) about the origin is:",
+  "a": "xY − yX",
+  "w": "XY − xy"
+ },
+ {
+  "q": "A coplanar system with resultant R = (X, Y) ≠ 0 and moment G about O reduces to a single force along:",
+  "a": "xY − yX = G",
+  "w": "xX − yY = G"
+ },
+ {
+  "q": "A uniform ladder on a smooth wall and rough floor (coefficient μ) is about to slip when its angle θ with the floor satisfies:",
+  "a": "tan θ = 1/(2μ)",
+  "w": "tan θ = μ/2"
+ },
+ {
+  "q": "The centre of mass of a uniform solid hemisphere of radius a is at distance from the base:",
+  "a": "3a/8",
+  "w": "3a/5"
+ },
+ {
+  "q": "The theorem of Pappus gives the volume of a solid of revolution as:",
+  "a": "Area × distance travelled by the centroid",
+  "w": "Area × the length of the axis"
+ },
+ {
+  "q": "For a uniform lamina under y = f(x), ȳ equals:",
+  "a": "∫½y² dx / ∫y dx",
+  "w": "∫y dx / ∫½y² dx"
+ },
+ {
+  "q": "A body whose centre of gravity can move only along a horizontal line is in:",
+  "a": "Neutral equilibrium",
+  "w": "Limiting equilibrium"
+ },
+ {
+  "q": "In the Principia, “motion” in Lex II means what we now call:",
+  "a": "Momentum",
+  "w": "Force"
+ },
+ {
+  "q": "A particle falls from rest against resistance mkv. Its terminal velocity is:",
+  "a": "g/k",
+  "w": "g/(2k)"
+ },
+ {
+  "q": "In SHM with amplitude A, the speed at distance x from the centre is:",
+  "a": "ω√(A² − x²)",
+  "w": "ω√(A² + x²)"
+ },
+ {
+  "q": "A projectile with speed u at elevation α has horizontal range on level ground:",
+  "a": "u² sin 2α/g",
+  "w": "u² cos 2α/g"
+ },
+ {
+  "q": "The radial component of acceleration in polar coordinates is:",
+  "a": "r̈ − rθ̇²",
+  "w": "r̈ + rθ̇²"
+ },
+ {
+  "q": "With u = 1/r, the differential equation of a central orbit is:",
+  "a": "d²u/dθ² + u = F/(h²u²)",
+  "w": "d²u/dθ² + u = F/(hu)"
+ },
+ {
+  "q": "The escape speed from the surface of the earth (radius R) is:",
+  "a": "√(2gR)",
+  "w": "√(gR/2)"
+ },
+ {
+  "q": "M dx + N dy = 0 is exact if:",
+  "a": "∂M/∂y = ∂N/∂x",
+  "w": "∂M/∂y = −∂N/∂x"
+ },
+ {
+  "q": "A homogeneous equation dy/dx = F(y/x) becomes separable with:",
+  "a": "y = vx",
+  "w": "y = v/x"
+ },
+ {
+  "q": "The orthogonal trajectories of the circles x² + y² = c² are:",
+  "a": "Lines through the origin",
+  "w": "Ellipses x²/a² + y²/b² = 1"
+ },
+ {
+  "q": "In variation of parameters for y″ + Py′ + Qy = f, u₁′ equals:",
+  "a": "−y₂f/W",
+  "w": "−y₁f/W"
+ },
+ {
+  "q": "Pure resonance in ẍ + ω²x = F₀ cos γt occurs when:",
+  "a": "γ = ω",
+  "w": "γ = ω/2"
+ },
+ {
+  "q": "x = 0 is a regular singular point of y″ + Py′ + Qy = 0 if:",
+  "a": "xP and x²Q are analytic at 0",
+  "w": "P and Q are bounded at 0"
+ },
+ {
+  "q": "J₀(0) equals:",
+  "a": "1",
+  "w": "−1"
+ },
+ {
+  "q": "Rodrigues formula gives Pₙ(x) as:",
+  "a": "(1/(2ⁿn!)) dⁿ/dxⁿ(x² − 1)ⁿ",
+  "w": "(1/n!) dⁿ/dxⁿ(x² − 1)ⁿ"
+ },
+ {
+  "q": "At a jump discontinuity, the Fourier series of a piecewise smooth function converges to:",
+  "a": "The average of the one-sided limits",
+  "w": "The right limit"
+ },
+ {
+  "q": "Σₙ₌₁^(∞) 1/n² equals:",
+  "a": "π²/6",
+  "w": "π²/4"
+ },
+ {
+  "q": "For a function of period 2L, the Fourier terms are:",
+  "a": "cos(nπx/L), sin(nπx/L)",
+  "w": "cos(nx/L), sin(nx/L)"
+ },
+ {
+  "q": "Elimination of the arbitrary function f from z = f(x² + y²) gives:",
+  "a": "yp − xq = 0",
+  "w": "xp − yq = 0"
+ },
+ {
+  "q": "The Tricomi equation yu_xx + u_yy = 0 is elliptic where:",
+  "a": "y > 0",
+  "w": "x > 0"
+ },
+ {
+  "q": "The general solution F(u, v) = 0 of a Lagrange equation contains:",
+  "a": "An arbitrary function",
+  "w": "Exactly one arbitrary constant"
+ },
+ {
+  "q": "The d'Alembert solution of u_tt = c²u_xx with u(x, 0) = f, u_t(x, 0) = 0 is:",
+  "a": "½[f(x + ct) + f(x − ct)]",
+  "w": "½[f(x + ct) − f(x − ct)]"
+ },
+ {
+  "q": "A rod with insulated ends tends, as t → ∞, to:",
+  "a": "The mean of its initial temperature",
+  "w": "Twice the mean of its initial temperature"
+ },
+ {
+  "q": "Fixed-point iteration pₙ = g(pₙ₋₁) converges near a fixed point if:",
+  "a": "∣g′(x)∣ ≤ k < 1 there",
+  "w": "∣g′(x)∣ > 1 there"
+ },
+ {
+  "q": "Newton method converges only linearly when the root is:",
+  "a": "Multiple",
+  "w": "Irrational"
+ },
+ {
+  "q": "Which method is always convergent but slowest?",
+  "a": "Bisection",
+  "w": "Fixed-point iteration"
+ },
+ {
+  "q": "Gauss–Seidel differs from Jacobi in that it:",
+  "a": "Uses each new value as soon as it is found",
+  "w": "Uses the transpose of the matrix"
+ },
+ {
+  "q": "The derivative from Newton forward formula at x₀ is (1/h) times:",
+  "a": "Δ − Δ²/2 + Δ³/3 − …",
+  "w": "Δ + Δ²/2 + Δ³/3 + …"
+ },
+ {
+  "q": "The two-point Gaussian rule on [−1, 1] uses the nodes:",
+  "a": "±1/√3",
+  "w": "±1/√2"
+ },
+ {
+  "q": "The modified Euler (Heun) method uses:",
+  "a": "The average of the slopes at the start and at the predicted end of the step",
+  "w": "The slope at the midpoint only"
+ },
+ {
+  "q": "Euler method on y′ = λy (λ < 0) is stable only if:",
+  "a": "h ≤ 2/∣λ∣",
+  "w": "h ≤ 1/(2∣λ∣)"
+ }
+]

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Paper; Groups, Subgroups and Lagrange Theorem: CSS Pure Mathematics Notes | Justujuu</title>
+<meta name="description" content="CSS Pure Mathematics notes on The Paper; Groups, Subgroups and Lagrange Theorem: definitions, theorems with proofs in outline, worked examples and past CSS questions with solutions and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/pure-mathematics-for-css/the-paper-groups-subgroups-and-lagrange-theorem-notes">
+<meta property="og:title" content="The Paper; Groups, Subgroups and Lagrange Theorem: CSS Pure Mathematics Notes | Justujuu">
+<meta property="og:description" content="CSS Pure Mathematics notes on The Paper; Groups, Subgroups and Lagrange Theorem: definitions, theorems with proofs in outline, worked examples and past CSS questions with solutions and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/pure-mathematics-for-css/the-paper-groups-subgroups-and-lagrange-theorem-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../pure-mathematics-for-css.html">Pure Mathematics for CSS</a></p>
+<h1>The Paper; Groups, Subgroups and Lagrange Theorem: Study Notes</h1><p>Notes for the CSS Pure Mathematics paper on every section of the FPSC syllabus: groups, subgroups, normal subgroups and homomorphisms, rings and fields, vector spaces, matrices and linear transformations (Section A), real numbers, limits, differentiation, integration, functions of several variables and plane and solid analytic geometry (Section B), complex numbers, analytic functions and complex integration (Section C), and Fourier series, with definitions, theorems with proofs in outline, worked examples and past CSS questions with solutions.</p>
+<div class="btns"><a class="btn red" href="the-paper-groups-subgroups-and-lagrange-theorem.html#testmount">Test yourself</a><a class="btn ghost" href="the-paper-groups-subgroups-and-lagrange-theorem.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 25 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="the-paper-and-how-to-answer-it-binary-operations-semigroups-">The Paper and How to Answer It; Binary Operations; Semigroups, Monoids and Groups; Examples of Groups; Elementary Properties; Order of an Element; Subgroups and Subgroup Tests; Centre, Centraliser and Normaliser; Cosets; Lagrange Theorem and Its Corollaries; Products of Subgroups; Permutation Groups</h2><h3>Introduction</h3><p>Pure Mathematics is a Group II optional subject of 100 marks, set as a single paper of three hours. Unlike most optional papers it has <strong>no MCQ part</strong>: the candidate attempts five questions out of eight, two from Section A (Q.1 to Q.3: modern algebra and linear algebra), two from Section B (Q.4 to Q.6: calculus and analytic geometry) and one from Section C (Q.7 and Q.8: complex variables). Every question carries 20 marks, almost always in two parts of 10. The instruction printed on the papers of 2022 to 2026 reads: “Attempt FIVE questions in all by selecting TWO Questions each from SECTION-A&amp;B and ONE Question from SECTION-C. ALL questions carry EQUAL marks.”<sup><a href="#fn1" id="fr1">1</a></sup> A scientific calculator is allowed.</p><p>The syllabus gives Section A 40 marks, Section B 40 and Section C 20, and the papers follow that balance exactly. This first section covers the foundation of Section A: groups, subgroups and Lagrange theorem. Every paper since 2022 has opened with a group question: the group (Q⁺, ∗) with a ∗ b = ab/2 (2025 Q.1(a)), Lagrange theorem with the subgroups of a cyclic group of order 24 and the subgroups of GL(2, R) (2026 Q.1), the centre of S<sub>3</sub> (2023 Q.1(a)), the product NH of a normal subgroup and a subgroup (2024 Q.1(a)), and the index formula (H : H ∩ K) = (G : H) (SCE 2023 Q.1(b)).<sup><a href="#fn2" id="fr2">2</a></sup></p><h3>Central Points</h3><ul>
+<li>A <strong>group</strong> is a set G with a binary operation that is <strong>associative</strong>, has an <strong>identity</strong> e and gives every element an <strong>inverse</strong>; if also ab = ba for all a, b, the group is <strong>abelian</strong>.</li>
+<li>Identity and inverses are <strong>unique</strong>; <strong>cancellation laws</strong> hold; (ab)<sup>−1</sup> = b<sup>−1</sup>a<sup>−1</sup>.</li>
+<li>The <strong>order</strong> of a in G is the least positive n with a<sup>n</sup> = e (or infinite).</li>
+<li><strong>One-step subgroup test:</strong> a non-empty subset H is a subgroup if ab<sup>−1</sup> ∈ H whenever a, b ∈ H. For a finite non-empty H, closure alone suffices.</li>
+<li><strong>Centre</strong> Z(G) = {z : zg = gz for all g}; Z(S<sub>3</sub>) = {e}.</li>
+<li><strong>Lagrange theorem:</strong> in a finite group, the order of every subgroup divides the order of the group; |G| = (G : H)|H|.</li>
+<li><strong>Corollaries:</strong> the order of an element divides |G|; a<sup>|G|</sup> = e; a group of prime order is cyclic and has no subgroups other than {e} and itself; Fermat and Euler theorems.</li>
+<li>The converse of Lagrange fails: A<sub>4</sub> (order 12) has no subgroup of order 6.</li>
+<li><strong>Product of subgroups:</strong> HK is a subgroup if and only if HK = KH; it is so whenever H or K is normal; |HK| = |H||K|/|H ∩ K|.</li>
+</ul><h3>1. The Paper and How to Answer It</h3><p>The table shows where the questions of the last five papers fall in these notes.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Topic (Section of These Notes)</strong></th>
+<th><strong>2022</strong></th>
+<th><strong>CSS 2023</strong></th>
+<th><strong>SCE 2023</strong></th>
+<th><strong>2024</strong></th>
+<th><strong>2025</strong></th>
+<th><strong>2026</strong></th>
+</tr>
+<tr>
+<th>Groups, subgroups, Lagrange (I)</th>
+<th>..</th>
+<th>1(a), 2(a)</th>
+<th>1(b)</th>
+<th>1(a)</th>
+<th>1(a)</th>
+<th>1(a), 1(b)</th>
+</tr>
+<tr>
+<th>Cyclic, normal, quotient groups; homomorphisms (II)</th>
+<th>1(a), 1(b)</th>
+<th>..</th>
+<th>1(a), 2(a)</th>
+<th>1(b)</th>
+<th>1(b), 2(a)</th>
+<th>2(a)</th>
+</tr>
+<tr>
+<th>Rings and fields (III)</th>
+<th>2(a)</th>
+<th>..</th>
+<th>..</th>
+<th>2(a)</th>
+<th>..</th>
+<th>..</th>
+</tr>
+<tr>
+<th>Vector spaces, bases, dimension (IV)</th>
+<th>2(b)</th>
+<th>2(b)</th>
+<th>3(b)</th>
+<th>3(a)</th>
+<th>2(b), 3(a)</th>
+<th>3(b)</th>
+</tr>
+<tr>
+<th>Matrices, linear maps, systems (V)</th>
+<th>3(a), 3(b)</th>
+<th>1(b), 3(a), 3(b)</th>
+<th>2(b), 3(a)</th>
+<th>2(b), 3(b)</th>
+<th>3(b)</th>
+<th>2(b), 3(a)</th>
+</tr>
+<tr>
+<th>Limits, continuity (VI)</th>
+<th>4(a)</th>
+<th>4(a)</th>
+<th>4(a)</th>
+<th>4(a)</th>
+<th>4(a), 4(b)</th>
+<th>6(a)</th>
+</tr>
+<tr>
+<th>Mean value theorems, Taylor (VII)</th>
+<th>..</th>
+<th>4(b)</th>
+<th>..</th>
+<th>4(b)</th>
+<th>5(a)</th>
+<th>5(b)</th>
+</tr>
+<tr>
+<th>Integration, Beta and Gamma (VIII)</th>
+<th>4(b), 6(a)</th>
+<th>..</th>
+<th>5(a), 5(b)</th>
+<th>6(a)</th>
+<th>..</th>
+<th>6(b)</th>
+</tr>
+<tr>
+<th>Several variables (IX)</th>
+<th>5(a), 5(b)</th>
+<th>5(a), 5(b), 6(a)</th>
+<th>4(b)</th>
+<th>5(a), 5(b)</th>
+<th>5(b), 6(a)</th>
+<th>..</th>
+</tr>
+<tr>
+<th>Conics and polar curves (X)</th>
+<th>6(b)</th>
+<th>6(b)</th>
+<th>6(b)</th>
+<th>6(b)</th>
+<th>6(b)</th>
+<th>..</th>
+</tr>
+<tr>
+<th>Three-dimensional geometry (XI)</th>
+<th>..</th>
+<th>..</th>
+<th>6(a)</th>
+<th>..</th>
+<th>..</th>
+<th>4(a), 4(b), 5(a)</th>
+</tr>
+<tr>
+<th>Complex numbers, analytic functions (XII)</th>
+<th>7(a)</th>
+<th>7(a)</th>
+<th>7(b)</th>
+<th>7(a), 8(b)</th>
+<th>7(a)</th>
+<th>7(a)</th>
+</tr>
+<tr>
+<th>Complex integration, series, residues (XIII)</th>
+<th>7(b), 8(a)</th>
+<th>7(b), 8(a), 8(b)</th>
+<th>7(a), 8(a), 8(b)</th>
+<th>7(b), 8(a)</th>
+<th>7(b), 8(a), 8(b)</th>
+<th>8(a), 8(b)</th>
+</tr>
+<tr>
+<th>Fourier series; Green theorem (XIV)</th>
+<th>8(b)</th>
+<th>..</th>
+<th>..</th>
+<th>..</th>
+<th>..</th>
+<th>7(b)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>Four lessons follow. First, Section C is short and predictable: residues, Cauchy integral formula, harmonic functions and De Moivre theorem appear every year, so the one compulsory choice there is easy to prepare. Second, in Section A a group question and a linear-algebra question are certain. Third, Section B always has a limit, an extremum problem and an integral or conic. Fourth, the papers contain misprints (2024 Q.6(a), 2026 Q.4(b) and 2026 Q.8(b) are examples, treated in their sections); a candidate who finds that a printed question is impossible should say so clearly, state the most likely intended version, and solve it.</p><p><strong>Method of answer.</strong> (1) State the definitions or the theorem used. (2) Set out the working in clear steps, one idea per line. (3) In proofs, write what is given and what is to be shown, and end with the conclusion. (4) In numerical parts, verify the answer where possible (substitute a solution back; check a determinant). (5) Box or underline the final result.</p><h3>2. Binary Operations and Algebraic Structures</h3><p>A <strong>binary operation</strong> ∗ on a non-empty set S is a map S × S → S; that is, a ∗ b is defined and lies in S for all a, b ∈ S (<strong>closure</strong>). It is <strong>associative</strong> if (a ∗ b) ∗ c = a ∗ (b ∗ c) and <strong>commutative</strong> if a ∗ b = b ∗ a.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Structure</strong></th>
+<th><strong>Requirements</strong></th>
+</tr>
+<tr>
+<th>Groupoid (magma)</th>
+<th>A set with a binary operation (closure)</th>
+</tr>
+<tr>
+<th>Semigroup</th>
+<th>Associative groupoid (positive integers under addition)</th>
+</tr>
+<tr>
+<th>Monoid</th>
+<th>Semigroup with identity (non-negative integers under addition; n × n matrices under multiplication)</th>
+</tr>
+<tr>
+<th>Group</th>
+<th>Monoid in which every element has an inverse</th>
+</tr>
+<tr>
+<th>Abelian group</th>
+<th>Commutative group</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><h3>3. Groups: Definition and History</h3><p><strong>Definition.</strong> A group (G, ∗) is a non-empty set G with a binary operation ∗ such that: (G1) a ∗ (b ∗ c) = (a ∗ b) ∗ c for all a, b, c ∈ G; (G2) there is e ∈ G with e ∗ a = a ∗ e = a for all a; (G3) for each a ∈ G there is a<sup>−1</sup> ∈ G with a ∗ a<sup>−1</sup> = a<sup>−1</sup> ∗ a = e. The number of elements |G| is the <strong>order</strong> of G.</p><p>William Burnside, whose Theory of Groups of Finite Order (1897) was the first great English treatise on the subject, defined a group as a set of operations on objects; his three conditions are distinctness, closure with associativity, and inverses (the identity appears as the operation that “produces no change”):</p><blockquote>
+<p><em>Let A, B, C, … represent a set of operations, which can be performed on the same object or set of objects. Suppose this set of operations has the following characteristics.</em></p>
+<p><em>(α) The operations of the set are all distinct, so that no two of them produce the same change in every possible application.</em></p>
+<p><em>(β) The result of performing successively any number of operations of the set, say A, B, …, K, is another definite operation of the set, which depends only on the component operations and the sequence in which they are carried out, and not on the way in which they may be regarded as associated. Thus A followed by B and B followed by C are operations of the set, say D and E; and D followed by C is the same operation as A followed by E.</em></p>
+<p><em>(γ) A being any operation of the set, there is always another operation A<sub>-1</sub> belonging to the set, such that A followed by A<sub>-1</sub> produces no change in any object.</em></p>
+<p><em>The operation A<sub>-1</sub> is called the inverse of A.</em></p>
+<p><em>The set of operations is then said to form a Group.</em><sup><a href="#fn3" id="fr3">3</a></sup></p>
+</blockquote><p>He also gave a short history of the subject in his preface, which names the founders that every candidate should know:</p><blockquote>
+<p><em>The theory of groups of finite order may be said to date from the time of Cauchy. To him are due the first attempts at classification with a view to forming a theory from a number of isolated facts. Galois introduced into the theory the exceedingly important idea of a self-conjugate sub-group, and the corresponding division of groups into simple and composite. Moreover, by shewing that to every equation of finite degree there corresponds a group of finite order on which all the properties of the equation depend, Galois indicated how far reaching the applications of the theory might be, and thereby contributed greatly, if indirectly, to its subsequent developement.</em><sup><a href="#fn4" id="fr4">4</a></sup></p>
+</blockquote><p>The “self-conjugate sub-group” of Galois is the normal subgroup of Section II.</p><p><strong>Standard examples.</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Group</strong></th>
+<th><strong>Operation</strong></th>
+<th><strong>Order and Remarks</strong></th>
+</tr>
+<tr>
+<th>Z, Q, R, C</th>
+<th>Addition</th>
+<th>Infinite, abelian</th>
+</tr>
+<tr>
+<th>Q<sup>∗</sup>, R<sup>∗</sup>, C<sup>∗</sup> (non-zero numbers); Q⁺, R⁺</th>
+<th>Multiplication</th>
+<th>Infinite, abelian</th>
+</tr>
+<tr>
+<th>Z<sub>n</sub> = {0, 1, …, n − 1}</th>
+<th>Addition mod n</th>
+<th>Order n, cyclic, abelian</th>
+</tr>
+<tr>
+<th>U(n) = {k : 1 ≤ k &lt; n, gcd(k, n) = 1}</th>
+<th>Multiplication mod n</th>
+<th>Order φ(n), abelian; U(8) is not cyclic</th>
+</tr>
+<tr>
+<th>{1, −1, i, −i}</th>
+<th>Multiplication</th>
+<th>Order 4, cyclic</th>
+</tr>
+<tr>
+<th>S<sub>n</sub> (all permutations of n symbols)</th>
+<th>Composition</th>
+<th>Order n!, non-abelian for n ≥ 3</th>
+</tr>
+<tr>
+<th>D<sub>n</sub> (symmetries of a regular n-gon)</th>
+<th>Composition</th>
+<th>Order 2n, non-abelian for n ≥ 3</th>
+</tr>
+<tr>
+<th>GL(n, R) (invertible n × n matrices)</th>
+<th>Matrix multiplication</th>
+<th>Infinite, non-abelian for n ≥ 2</th>
+</tr>
+<tr>
+<th>Quaternion group Q<sub>8</sub> = {±1, ±i, ±j, ±k}</th>
+<th>i² = j² = k² = ijk = −1</th>
+<th>Order 8, non-abelian</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Non-examples.</strong> (Z, −) is not associative; (Z, ×) has no inverses for 2; (N, +) has no inverses; the set of all 2 × 2 real matrices under multiplication is not a group (singular matrices have no inverse).</p><p><strong>2025 Q.1(a): show that the positive rationals Q⁺ form a group under a ∗ b = ab/2.</strong></p><p>1. <em>Closure:</em> if a, b &gt; 0 are rational, so is ab/2 &gt; 0.</p><p>2. <em>Associativity:</em> (a ∗ b) ∗ c = (ab/2)c/2 = abc/4 and a ∗ (b ∗ c) = a(bc/2)/2 = abc/4.</p><p>3. <em>Identity:</em> we need e with a ∗ e = ae/2 = a for all a, so <strong>e = 2</strong>; and 2 ∗ a = a as well.</p><p>4. <em>Inverse:</em> for a ∈ Q⁺ we need a′ with aa′/2 = 2, so <strong>a′ = 4/a</strong>, which lies in Q⁺.</p><p>5. <em>Commutativity:</em> ab/2 = ba/2, so (Q⁺, ∗) is an <strong>abelian group</strong>.</p><p>(The map x ↦ x/2 is an isomorphism from (Q⁺, ∗) to (Q⁺, ·), since (ab/2)/2 = (a/2)(b/2); this explains why the structure is a group.)</p><h3>4. Elementary Properties of Groups</h3><p><strong>Theorem 1.</strong> In a group: (i) the identity is unique; (ii) each element has a unique inverse; (iii) <strong>cancellation</strong>: ab = ac implies b = c, and ba = ca implies b = c; (iv) (a<sup>−1</sup>)<sup>−1</sup> = a and <strong>(ab)<sup>−1</sup> = b<sup>−1</sup>a<sup>−1</sup></strong>; (v) the equations ax = b and ya = b have unique solutions x = a<sup>−1</sup>b, y = ba<sup>−1</sup>.</p><p><em>Proof.</em> (i) If e and e′ are identities, e = ee′ = e′. (ii) If b and c are inverses of a, b = be = b(ac) = (ba)c = ec = c. (iii) Multiply ab = ac on the left by a<sup>−1</sup>. (iv) (ab)(b<sup>−1</sup>a<sup>−1</sup>) = a(bb<sup>−1</sup>)a<sup>−1</sup> = aa<sup>−1</sup> = e, so b<sup>−1</sup>a<sup>−1</sup> is the inverse of ab. (v) Substitute and use (iii) for uniqueness.</p><p><strong>Consequences.</strong> Each row and each column of a group table (Cayley table) contains every element exactly once (a Latin square). A group in which a² = e for every a is abelian: ab = (ab)<sup>−1</sup> = b<sup>−1</sup>a<sup>−1</sup> = ba.</p><p><strong>Powers.</strong> a<sup>0</sup> = e, a<sup>n</sup> = a·a<sup>n−1</sup>, a<sup>−n</sup> = (a<sup>−1</sup>)<sup>n</sup>; then a<sup>m</sup>a<sup>n</sup> = a<sup>m+n</sup> and (a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup>; (ab)<sup>n</sup> = a<sup>n</sup>b<sup>n</sup> for all n if G is abelian.</p><h3>5. The Order of an Element</h3><p>The <strong>order</strong> o(a) is the least positive integer n with a<sup>n</sup> = e; if none exists, a has infinite order. In Z<sub>12</sub>, o(8) = 3 since 8 + 8 + 8 = 24 ≡ 0; in U(10) = {1, 3, 7, 9}, o(3) = 4 since 3, 9, 7, 1.</p><p><strong>Theorem 2.</strong> If o(a) = n, then a<sup>m</sup> = e if and only if n divides m; o(a<sup>k</sup>) = n/gcd(n, k); o(a) = o(a<sup>−1</sup>) = o(gag<sup>−1</sup>); and o(ab) = o(ba).</p><h3>6. Subgroups</h3><p>A subset H of G is a <strong>subgroup</strong> (H ≤ G) if H is itself a group under the operation of G. Every group has the <strong>trivial</strong> subgroup {e} and the <strong>improper</strong> subgroup G; others are <strong>proper non-trivial</strong>.</p><p><strong>Theorem 3 (subgroup tests).</strong> Let H be a non-empty subset of G.</p><p>1. <strong>Two-step test:</strong> H ≤ G if and only if ab ∈ H and a<sup>−1</sup> ∈ H for all a, b ∈ H.</p><p>2. <strong>One-step test:</strong> H ≤ G if and only if ab<sup>−1</sup> ∈ H for all a, b ∈ H.</p><p class="inl">3. <strong>Finite test:</strong> if H is finite, H ≤ G if and only if H is closed under the operation.</p><p><em>Proof of the one-step test.</em> Take a ∈ H; then e = aa<sup>−1</sup> ∈ H; then a<sup>−1</sup> = ea<sup>−1</sup> ∈ H; and for a, b ∈ H, ab = a(b<sup>−1</sup>)<sup>−1</sup> ∈ H. Associativity is inherited. <em>Proof of the finite test.</em> For a ∈ H the powers a, a², … lie in H and cannot all differ, so a<sup>i</sup> = a<sup>j</sup> with i &gt; j, so that a<sup>i−j</sup> = e; then a<sup>−1</sup> = a<sup>i−j−1</sup> ∈ H.</p><p><strong>Theorem 4.</strong> The intersection of any family of subgroups is a subgroup. The union of two subgroups is a subgroup only if one contains the other.</p><p><strong>2026 Q.1(b): (i) G is abelian and H consists of e and the elements of order 2; show that H ≤ G. (ii) G = GL(2, R); H is the set of invertible upper triangular matrices [[a, b], [0, d]] with ad ≠ 0, and K the set of matrices [[1, b], [0, 1]]; show that H ≤ G and K ≤ H.</strong></p><p>(i) H = {x ∈ G : x² = e} (this set is e together with the elements of order 2). It is non-empty (e ∈ H). If x, y ∈ H then, since G is abelian, (xy<sup>−1</sup>)² = x²(y<sup>−1</sup>)² = x²(y²)<sup>−1</sup> = e·e = e, so xy<sup>−1</sup> ∈ H. By the one-step test, H ≤ G. (The result fails in non-abelian groups: in S<sub>3</sub> the elements of order 2 are (12), (13), (23), and (12)(13) = (132) has order 3.)</p><p>(ii) H is non-empty (I ∈ H) and H ⊆ G because det = ad ≠ 0. For A = [[a, b], [0, d]] and B = [[p, q], [0, s]] in H, B<sup>−1</sup> = (1/ps)[[s, −q], [0, p]], and</p><p>AB<sup>−1</sup> = (1/ps)[[as, −aq + bp], [0, dp]] = [[a/p, (bp − aq)/(ps)], [0, d/s]],</p><p>which is upper triangular with determinant (a/p)(d/s) = ad/(ps) ≠ 0, so AB<sup>−1</sup> ∈ H and <strong>H ≤ G</strong>. For K: I ∈ K; if A = [[1, b], [0, 1]] and B = [[1, c], [0, 1]], then B<sup>−1</sup> = [[1, −c], [0, 1]] and AB<sup>−1</sup> = [[1, b − c], [0, 1]] ∈ K, so K ≤ G; since every element of K is upper triangular with ad = 1 ≠ 0, K ⊆ H and hence <strong>K ≤ H</strong>. (K is in fact normal in H: it is the kernel of the homomorphism [[a, b], [0, d]] ↦ (a, d) onto R<sup>∗</sup> × R<sup>∗</sup>.)</p><h3>7. Centre, Centraliser and Normaliser</h3><ul>
+<li><strong>Centre:</strong> Z(G) = {z ∈ G : zg = gz for all g ∈ G}; it is a (normal) subgroup, and G is abelian if and only if Z(G) = G.</li>
+<li><strong>Centraliser of a:</strong> C(a) = {g : ga = ag}, a subgroup that contains a and Z(G); Z(G) = ∩C(a).</li>
+<li><strong>Normaliser of a subset S:</strong> N(S) = {g : gSg<sup>−1</sup> = S}.</li>
+</ul><p><strong>CSS 2023 Q.1(a): find the centre of S<sub>3</sub>.</strong> S<sub>3</sub> = {e, (12), (13), (23), (123), (132)}. Test each non-identity element: (12)(13) = (132) but (13)(12) = (123), so (12) and (13) are not central; similarly (23) fails with (12); (123)(12) = (13) but (12)(123) = (23), so (123) is not central, and neither is its inverse (132). Hence <strong>Z(S<sub>3</sub>) = {e}</strong>. (More generally Z(S<sub>n</sub>) = {e} for n ≥ 3; Z(GL(n, R)) consists of the non-zero scalar matrices; Z(Q<sub>8</sub>) = {1, −1}.)</p><h3>8. Cosets</h3><p>For H ≤ G and a ∈ G, the <strong>left coset</strong> is aH = {ah : h ∈ H} and the <strong>right coset</strong> Ha = {ha : h ∈ H}.</p><p><strong>Theorem 5 (properties of cosets).</strong> (i) a ∈ aH; (ii) aH = H if and only if a ∈ H; (iii) aH = bH if and only if a<sup>−1</sup>b ∈ H; (iv) two left cosets are either equal or disjoint; (v) |aH| = |H| (the map h ↦ ah is a bijection); (vi) aH = Ha if and only if aHa<sup>−1</sup> = H.</p><p>Thus the left cosets <strong>partition</strong> G into blocks of equal size. The number of distinct left cosets is the <strong>index</strong> (G : H); it equals the number of right cosets, since aH ↦ Ha<sup>−1</sup> is a bijection.</p><p><strong>Example.</strong> In Z<sub>12</sub> with H = {0, 4, 8}, the cosets are H, 1 + H = {1, 5, 9}, 2 + H = {2, 6, 10}, 3 + H = {3, 7, 11}; (Z<sub>12</sub> : H) = 4 = 12/3. In S<sub>3</sub> with H = {e, (12)}, the left cosets are H, (13)H = {(13), (123)}, (23)H = {(23), (132)}, while the right cosets are H, H(13) = {(13), (132)}, H(23) = {(23), (123)}: left and right cosets differ, so H is not normal.</p><h3>9. Lagrange Theorem and Its Corollaries (2026 Q.1(a))</h3><p><strong>Theorem 6 (Lagrange, 1771 in the setting of permutations of roots; general form by Cauchy and Jordan).</strong> If G is a finite group and H ≤ G, then |H| divides |G|, and |G| = (G : H)·|H|.</p><p><em>Proof.</em> The left cosets of H partition G (Theorem 5(iv)); each has exactly |H| elements (Theorem 5(v)); if there are r of them, |G| = r|H|. Hence |H| divides |G| and r = (G : H) = |G|/|H|.</p><p><strong>Corollary 1.</strong> The order of every element divides |G|: o(a) = |⟨a⟩|, the order of the cyclic subgroup it generates.</p><p><strong>Corollary 2.</strong> a<sup>|G|</sup> = e for every a ∈ G.</p><p><strong>Corollary 3.</strong> <strong>A group of prime order p is cyclic</strong> and has <strong>no non-trivial proper subgroups</strong>. <em>Proof.</em> The order of a subgroup H divides p, so |H| = 1 or p, that is H = {e} or H = G. Take a ≠ e; then the order of ⟨a⟩ divides p and exceeds 1, so ⟨a⟩ = G.</p><p><strong>Corollary 4 (Fermat little theorem).</strong> If p is prime and p does not divide a, then a<sup>p−1</sup> ≡ 1 (mod p): apply Corollary 2 to U(p) of order p − 1. <strong>Euler theorem:</strong> a<sup>φ(n)</sup> ≡ 1 (mod n) when gcd(a, n) = 1.</p><p><strong>Corollary 5.</strong> Every group of order 4 is abelian (Z<sub>4</sub> or the Klein group Z<sub>2</sub> × Z<sub>2</sub>); every group of order less than 6 is abelian.</p><p><strong>The converse is false.</strong> A<sub>4</sub>, of order 12, has no subgroup of order 6. <em>Reason:</em> A<sub>4</sub> has eight 3-cycles; a subgroup of order 6 would have index 2 and so be normal, and would contain all squares of elements of A<sub>4</sub>; every 3-cycle is the square of a 3-cycle (σ = σ⁴ = (σ²)²), so the subgroup would contain eight 3-cycles, more than its 6 elements. For cyclic groups and for p-groups, however, the converse holds (Section II; Sylow theorems).</p><p><strong>The subgroups of the cyclic group of order 24 (2026 Q.1(a)).</strong> In a cyclic group of order n, there is exactly one subgroup of each order d that divides n, namely ⟨a<sup>n/d</sup>⟩ (Section II, Theorem 1). For Z<sub>24</sub>, the divisors of 24 are 1, 2, 3, 4, 6, 8, 12, 24, so there are <strong>eight subgroups</strong>:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Order d</strong></th>
+<th><strong>Generator</strong></th>
+<th><strong>Elements of the subgroup of Z<sub>24</sub></strong></th>
+</tr>
+<tr>
+<th>1</th>
+<th>⟨0⟩</th>
+<th>{0}</th>
+</tr>
+<tr>
+<th>2</th>
+<th>⟨12⟩</th>
+<th>{0, 12}</th>
+</tr>
+<tr>
+<th>3</th>
+<th>⟨8⟩</th>
+<th>{0, 8, 16}</th>
+</tr>
+<tr>
+<th>4</th>
+<th>⟨6⟩</th>
+<th>{0, 6, 12, 18}</th>
+</tr>
+<tr>
+<th>6</th>
+<th>⟨4⟩</th>
+<th>{0, 4, 8, 12, 16, 20}</th>
+</tr>
+<tr>
+<th>8</th>
+<th>⟨3⟩</th>
+<th>{0, 3, 6, …, 21}</th>
+</tr>
+<tr>
+<th>12</th>
+<th>⟨2⟩</th>
+<th>{0, 2, 4, …, 22}</th>
+</tr>
+<tr>
+<th>24</th>
+<th>⟨1⟩</th>
+<th>Z<sub>24</sub></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>In multiplicative notation, for G = ⟨a⟩ with o(a) = 24 the subgroups are ⟨a<sup>24</sup>⟩ = {e}, ⟨a<sup>12</sup>⟩, ⟨a<sup>8</sup>⟩, ⟨a<sup>6</sup>⟩, ⟨a<sup>4</sup>⟩, ⟨a<sup>3</sup>⟩, ⟨a<sup>2</sup>⟩ and G. Each order agrees with Lagrange theorem, since each d divides 24.</p><h3>10. Products of Subgroups</h3><p>For subgroups H, K of G, HK = {hk : h ∈ H, k ∈ K}.</p><p><strong>Theorem 7.</strong> HK is a subgroup if and only if HK = KH. In particular, if H or K is normal in G (or if G is abelian), HK is a subgroup.</p><p><em>Proof (2024 Q.1(a): N normal and H a subgroup imply NH ≤ G).</em> NH is non-empty (e = ee ∈ NH). Let x = n<sub>1</sub>h<sub>1</sub> and y = n<sub>2</sub>h<sub>2</sub> be in NH. Then</p><p>Put h = h<sub>1</sub>h<sub>2</sub><sup>−1</sup> ∈ H. Then</p><p>xy<sup>−1</sup> = n<sub>1</sub>h<sub>1</sub>h<sub>2</sub><sup>−1</sup>n<sub>2</sub><sup>−1</sup> = n<sub>1</sub>hn<sub>2</sub><sup>−1</sup> = n<sub>1</sub>(hn<sub>2</sub><sup>−1</sup>h<sup>−1</sup>)h.</p><p>Since N is normal, hn<sub>2</sub><sup>−1</sup>h<sup>−1</sup> ∈ N, so n<sub>1</sub>(hn<sub>2</sub><sup>−1</sup>h<sup>−1</sup>) ∈ N and xy<sup>−1</sup> = [n<sub>1</sub>(hn<sub>2</sub><sup>−1</sup>h<sup>−1</sup>)]h ∈ NH. By the one-step test, <strong>NH ≤ G</strong>. (Also NH = HN, since hn = (hnh<sup>−1</sup>)h ∈ NH.)</p><p><strong>Theorem 8 (product formula).</strong> For finite subgroups, |HK| = |H||K|/|H ∩ K|. <em>Proof.</em> The map H × K → HK, (h, k) ↦ hk is onto, and hk = h′k′ exactly when h′ = ht and k′ = t<sup>−1</sup>k for some t ∈ H ∩ K; so each element of HK arises from |H ∩ K| pairs.</p><p><strong>SCE 2023 Q.1(b): H and K have finite index in G; show that (H : H ∩ K) = (G : K) if and only if G = HK.</strong> (The printed paper writes (G : H) on the right; with H on both sides the statement fails, so the intended index is (G : K).)</p><p><em>Proof.</em> Map the left cosets of H ∩ K in H to the left cosets of K in G by f(h(H ∩ K)) = hK. It is well defined and one-to-one: h(H ∩ K) = h′(H ∩ K) ⟺ h<sup>−1</sup>h′ ∈ H ∩ K ⟺ h<sup>−1</sup>h′ ∈ K (since h<sup>−1</sup>h′ ∈ H always) ⟺ hK = h′K. So (H : H ∩ K) ≤ (G : K), with equality if and only if f is onto, that is, every coset gK equals hK for some h ∈ H, that is, every g ∈ G lies in HK. Hence (H : H ∩ K) = (G : K) ⟺ G = HK; and since G = G<sup>−1</sup> = (HK)<sup>−1</sup> = KH, also G = KH.</p><h3>11. Permutation Groups</h3><p>A <strong>permutation</strong> of a set A is a bijection A → A; S<sub>n</sub> is the group of all permutations of {1, …, n}, of order n!.</p><ul>
+<li><strong>Cycle notation:</strong> (1 3 5) sends 1 → 3 → 5 → 1. Every permutation is a product of disjoint cycles, which commute; its order is the lcm of the cycle lengths: (1 2)(3 4 5) has order 6.</li>
+<li>Every permutation is a product of <strong>transpositions</strong> (2-cycles): (a<sub>1</sub> a<sub>2</sub> … a<sub>k</sub>) = (a<sub>1</sub> a<sub>k</sub>)(a<sub>1</sub> a<sub>k−1</sub>)…(a<sub>1</sub> a<sub>2</sub>); the parity (even or odd number of transpositions) is well defined.</li>
+<li>The even permutations form the <strong>alternating group</strong> A<sub>n</sub> of order n!/2, a normal subgroup of index 2.</li>
+<li><strong>Cayley theorem:</strong> every group is isomorphic to a group of permutations (Section II).</li>
+</ul><p><strong>Cayley table of S<sub>3</sub></strong> (with ρ = (123), ρ² = (132), and the reflections τ<sub>1</sub> = (23), τ<sub>2</sub> = (13), τ<sub>3</sub> = (12); entry = row ∘ column, the column applied first):</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>∘</strong></th>
+<th><strong>e</strong></th>
+<th><strong>ρ</strong></th>
+<th><strong>ρ²</strong></th>
+<th><strong>τ<sub>1</sub></strong></th>
+<th><strong>τ<sub>2</sub></strong></th>
+<th><strong>τ<sub>3</sub></strong></th>
+</tr>
+<tr>
+<th>e</th>
+<th>e</th>
+<th>ρ</th>
+<th>ρ²</th>
+<th>τ<sub>1</sub></th>
+<th>τ<sub>2</sub></th>
+<th>τ<sub>3</sub></th>
+</tr>
+<tr>
+<th>ρ</th>
+<th>ρ</th>
+<th>ρ²</th>
+<th>e</th>
+<th>τ<sub>3</sub></th>
+<th>τ<sub>1</sub></th>
+<th>τ<sub>2</sub></th>
+</tr>
+<tr>
+<th>ρ²</th>
+<th>ρ²</th>
+<th>e</th>
+<th>ρ</th>
+<th>τ<sub>2</sub></th>
+<th>τ<sub>3</sub></th>
+<th>τ<sub>1</sub></th>
+</tr>
+<tr>
+<th>τ<sub>1</sub></th>
+<th>τ<sub>1</sub></th>
+<th>τ<sub>2</sub></th>
+<th>τ<sub>3</sub></th>
+<th>e</th>
+<th>ρ</th>
+<th>ρ²</th>
+</tr>
+<tr>
+<th>τ<sub>2</sub></th>
+<th>τ<sub>2</sub></th>
+<th>τ<sub>3</sub></th>
+<th>τ<sub>1</sub></th>
+<th>ρ²</th>
+<th>e</th>
+<th>ρ</th>
+</tr>
+<tr>
+<th>τ<sub>3</sub></th>
+<th>τ<sub>3</sub></th>
+<th>τ<sub>1</sub></th>
+<th>τ<sub>2</sub></th>
+<th>ρ</th>
+<th>ρ²</th>
+<th>e</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>The subgroups of S<sub>3</sub> are {e}, {e, τ<sub>1</sub>}, {e, τ<sub>2</sub>}, {e, τ<sub>3</sub>}, A<sub>3</sub> = {e, ρ, ρ²} and S<sub>3</sub>: orders 1, 2, 3 and 6, all divisors of 6.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- The paper: no MCQs; five of eight questions (two from A, two from B, one from C), 20 marks each; Section A 40, B 40, C 20.</p>
+<p>- Group axioms; abelian groups; Burnside definition and history; standard examples and non-examples.</p>
+<p>- 2025 Q.1(a): (Q⁺, ∗) with a ∗ b = ab/2 is an abelian group with identity 2 and inverse 4/a.</p>
+<p>- Unique identity and inverses, cancellation, (ab)<sup>−1</sup> = b<sup>−1</sup>a<sup>−1</sup>; order of an element.</p>
+<p>- Subgroup tests (one-step, two-step, finite); 2026 Q.1(b): elements with x² = e in an abelian group; upper triangular and unipotent matrices.</p>
+<p>- Centre, centraliser, normaliser; Z(S<sub>3</sub>) = {e} (CSS 2023 Q.1(a)).</p>
+<p>- Cosets partition G; Lagrange theorem and five corollaries; prime order implies cyclic (2026 Q.1(a)); A<sub>4</sub> has no subgroup of order 6.</p>
+<p>- Subgroups of Z<sub>24</sub>: one for each of the eight divisors (2026 Q.1(a)).</p>
+<p>- HK ≤ G when one factor is normal (2024 Q.1(a)); |HK| = |H||K|/|H ∩ K|; (H : H ∩ K) = (G : K) ⟺ G = HK (SCE 2023 Q.1(b)).</p>
+<p>- Permutations, cycles, parity, A<sub>n</sub>; Cayley table of S<sub>3</sub>.</p>
+<p><strong>Remember:</strong> <em>in every subgroup proof, show that the set is non-empty first, then apply the one-step test ab<sup>−1</sup> ∈ H.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2026 Q.1(a): state and prove Lagrange theorem; find all subgroups of a cyclic group of order 24; show that a group of prime order has no non-trivial subgroups.</strong> Theorem 6 with its proof; the table of 9; Corollary 3.</p><p><strong>2026 Q.1(b):</strong> see 6. <strong>2025 Q.1(a):</strong> see 3. <strong>2024 Q.1(a):</strong> see 10. <strong>CSS 2023 Q.1(a):</strong> see 7. <strong>SCE 2023 Q.1(b):</strong> see 10.</p><p><strong>CSS 2023 Q.2(a): for any group G, show that G ≅ {e} × G ≅ G × {e}.</strong> The map f: G → {e} × G, f(g) = (e, g), is one-to-one (f(g) = f(h) gives g = h), onto (every (e, g) is an image) and a homomorphism: f(gh) = (e, gh) = (e·e, gh) = (e, g)(e, h) = f(g)f(h). Similarly g ↦ (g, e). Hence both isomorphisms hold.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The dates attached to Lagrange (1771) and to the later general form of his theorem are from standard histories.</li>
+<li>The SCE 2023 Q.1(b) statement is reconstructed from a copy in which symbols were lost; the version proved here is the standard correct form.</li>
+<li>The allocation of the 2022 and 2023 questions in the table of 1 rests on copies whose mathematical symbols were partly garbled.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>FPSC, CSS Competitive Examination 2022, Pure Mathematics, note (i); the same instruction appears on the 2023, 2024, 2025 and 2026 papers. Before 2016 the subject had two papers of 100 marks each.</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>The standard texts are I. N. Herstein, Topics in Algebra, 2nd edition (Wiley, 1975), chapter 2; J. B. Fraleigh, A First Course in Abstract Algebra, 7th edition (Pearson, 2003), sections 1 to 10; J. A. Gallian, Contemporary Abstract Algebra, 9th edition (Cengage, 2017), chapters 2 to 7; and the Pakistani texts of A. Majeed (Theory of Groups) and S. M. Yusuf, all on the FPSC list or in common use.</em> <a href="#fr2" aria-label="Back">↩</a></li><li id="fn3"><em>William Burnside, Theory of Groups of Finite Order (Cambridge: Cambridge University Press, 1897), chapter I, § 9; Burnside writes A_{−1} for the inverse; public-domain text, Project Gutenberg eBook #40395 (transcribed from its TeX source).</em> <a href="#fr3" aria-label="Back">↩</a></li><li id="fn4"><em>Burnside, Theory of Groups of Finite Order (1897), preface; “shewing” and “developement” are the spellings of the original; public-domain text, Project Gutenberg eBook #40395 (transcribed from its TeX source).</em> <a href="#fr4" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="the-paper-groups-subgroups-and-lagrange-theorem.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><span></span><a class="btn" href="cyclic-normal-and-quotient-groups-homomorphisms-and-notes.html">Cyclic, Normal and Quotient Groups; Homo… ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fpure-mathematics-for-css%2Fthe-paper-groups-subgroups-and-lagrange-theorem-notes.html&amp;t=The+Paper%3B+Groups%2C+Subgroups+and+Lagrange+Theorem%3A+CSS+Pure+Mathematics+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>

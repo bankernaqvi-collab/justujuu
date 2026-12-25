@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Numerical Methods III: Numerical Solution of Ordinary Differential Equations: CSS Applied Mathematics Notes | Justujuu</title>
+<meta name="description" content="CSS Applied Mathematics notes on Numerical Methods III: Numerical Solution of Ordinary Differential Equations: worked examples, formulas and theorems, past CSS questions with solutions and practice MCQs.">
+<meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());(function(){var a=false,d=false;try{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}catch(e){}gtag('set','user_properties',{app_mode:a?'installed_app':'browser'});var c={app_mode:a?'installed_app':'browser'};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);})();</script>
+<link rel="canonical" href="https://justujuu.org/mcqs/applied-mathematics-for-css/numerical-methods-iii-numerical-solution-of-ordinary-notes">
+<meta property="og:title" content="Numerical Methods III: Numerical Solution of Ordinary Differential Equations: CSS Applied Mathematics Notes | Justujuu">
+<meta property="og:description" content="CSS Applied Mathematics notes on Numerical Methods III: Numerical Solution of Ordinary Differential Equations: worked examples, formulas and theorems, past CSS questions with solutions and practice MCQs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://justujuu.org/mcqs/applied-mathematics-for-css/numerical-methods-iii-numerical-solution-of-ordinary-notes">
+<meta property="og:site_name" content="Justujuu">
+<meta property="og:image" content="https://justujuu.org/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a3e">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<script>try{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}catch(e){}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Justujuu">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
+<link rel="stylesheet" href="../../assets/style.css?v=f81516df">
+
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><div class="wrap">
+<button type="button" class="appback" onclick="history.length>1?history.back():location.href='../../start.html'" aria-label="Back">‹</button><a class="brand" href="../../index.html" aria-label="Justujuu home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="10.5" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="14" cy="14" r="5.2" fill="#d23f5a"/><path d="M21.8 21.8 30 30" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg><span>Justujuu</span><small lang="ur">جستجو</small></a>
+<nav class="nav" aria-label="Main"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a></nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel"><a href="../../index.html">Home</a><a href="../../pms-gk.html">PMS GK</a><a href="../../css-corner.html" aria-current="page">CSS</a><a href="../../pms.html">PMS</a><a href="../../job-tests.html">Other exams and jobs</a><a href="../../law.html">Law and Judiciary</a><a href="../../english.html">English</a><a href="../../gk-current-affairs.html">GK and Current Affairs</a><a href="../../exam-calendar.html">📅 Exam calendar</a><a href="../../exams.html">All exams and mocks</a><a href="../../mcqs.html">MCQs</a><a href="../../past-papers.html">Past Papers</a><a href="../../notes.html">Notes</a><a href="../../pakistan-economy-statistics.html">📊 Economy in numbers</a><a href="../../international-events.html">International Events</a><a href="../../hec-tests.html">HEC tests: LAW-GAT, LAT, HAT</a><a href="../../skills.html">Practise by skill</a><a href="../../revision.html">My revision</a><a href="../../search.html">Search</a><a href="../../app.html">Get the app</a><a href="../../ask.html">🙋 Ask a question</a><a href="../../feedback.html">Feedback</a><a href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">YouTube</a></div></details><a class="revlink srchlink" href="../../search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="../../revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="../../login.html">Log in</a>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../applied-mathematics-for-css.html">Applied Mathematics for CSS</a></p>
+<h1>Numerical Methods III: Numerical Solution of Ordinary Differential Equations: Study Notes</h1><p>Notes for the CSS Applied Mathematics paper on every section of the FPSC syllabus: vector algebra and calculus, line, surface and volume integrals, statics, dynamics and central orbits, ordinary differential equations and series solutions, Fourier series, partial differential equations and boundary value problems, and numerical methods, with worked examples, formulas and theorems, past CSS questions with solutions.</p>
+<div class="btns"><a class="btn red" href="numerical-methods-iii-numerical-solution-of-ordinary.html#testmount">Test yourself</a><a class="btn ghost" href="numerical-methods-iii-numerical-solution-of-ordinary.html#practice">Practise MCQs</a></div></div></section>
+<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 25 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="initial-value-problems-the-euler-method-and-its-error-the-mo">Initial Value Problems; the Euler Method and Its Error; the Modified (Improved) Euler Method; Runge–Kutta Methods of Order Two and Four; Systems and Higher-Order Equations; Local and Global Error, Order and Stability; Advice for the Examination</h2><h3>Introduction</h3><p>Most differential equations met in practice have no closed-form solution, and their initial value problems are solved step by step. The syllabus names the Euler and modified Euler methods and the Runge–Kutta methods, and the papers set one of them almost every year: the Euler method with h = 0.25 (2025 Q.7(a)); the modified Euler method with comparison against the exact solution (2022 Q.8(a), 2024 Q.5(a), 2026 Q.7(a)); a Runge–Kutta method of order two (CSS 2023 Q.2(a)); and the fourth-order Runge–Kutta method for a second-order equation, the Van der Pol oscillator (2024 Q.6(b)).<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<li><strong>Problem:</strong> y′ = f(t, y), y(t<sub>0</sub>) = y<sub>0</sub>; mesh t<sub>i</sub> = t<sub>0</sub> + ih; w<sub>i</sub> ≈ y(t<sub>i</sub>).</li>
+<li><strong>Euler:</strong> w<sub>i+1</sub> = w<sub>i</sub> + hf(t<sub>i</sub>, w<sub>i</sub>); local error O(h²), global error O(h) (order 1).</li>
+<li><strong>Modified (improved) Euler, Heun:</strong> predictor w̃ = w<sub>i</sub> + hf(t<sub>i</sub>, w<sub>i</sub>); corrector w<sub>i+1</sub> = w<sub>i</sub> + (h/2)[f(t<sub>i</sub>, w<sub>i</sub>) + f(t<sub>i+1</sub>, w̃)]; order 2.</li>
+<li><strong>Midpoint method (RK2):</strong> w<sub>i+1</sub> = w<sub>i</sub> + hf(t<sub>i</sub> + h/2, w<sub>i</sub> + (h/2)f(t<sub>i</sub>, w<sub>i</sub>)); order 2.</li>
+<li><strong>RK4:</strong> k<sub>1</sub> = hf(t<sub>i</sub>, w<sub>i</sub>), k<sub>2</sub> = hf(t<sub>i</sub> + h/2, w<sub>i</sub> + k<sub>1</sub>/2), k<sub>3</sub> = hf(t<sub>i</sub> + h/2, w<sub>i</sub> + k<sub>2</sub>/2), k<sub>4</sub> = hf(t<sub>i</sub> + h, w<sub>i</sub> + k<sub>3</sub>); w<sub>i+1</sub> = w<sub>i</sub> + (k<sub>1</sub> + 2k<sub>2</sub> + 2k<sub>3</sub> + k<sub>4</sub>)/6; order 4.</li>
+<li><strong>Higher order:</strong> y″ = g(t, y, y′) becomes the system y′ = v, v′ = g(t, y, v); apply the method to both components together.</li>
+<li><strong>Paper answers:</strong> 2025 Q.7(a): 2.75, 3.55, 4.391667, 5.269048 (exact 5.386294 at t = 2); 2026 Q.7(a): 1.375, 2.515625, 3.775391, 4.916260 (exact 5.305472); 2024 Q.5(a): 1.24, 1.5768, 2.031696; 2022 Q.8(a): y(1) ≈ 1.009638 (exact 1.002246); CSS 2023 Q.2(a): y(1.2) ≈ 1.2636; 2024 Q.6(b): y(0.2) ≈ 0.980065.</li>
+</ul><h3>1. Initial Value Problems and the Euler Method</h3><p>Under the Lipschitz condition ∣f(t, y<sub>1</sub>) − f(t, y<sub>2</sub>)∣ ≤ L∣y<sub>1</sub> − y<sub>2</sub>∣ the problem y′ = f(t, y), y(t<sub>0</sub>) = y<sub>0</sub> has a unique solution (Section VIII), and it is <strong>well-posed</strong>: small changes in the data change the solution little. Numerical methods compute approximations w<sub>i</sub> at the mesh points t<sub>i</sub> = t<sub>0</sub> + ih.</p><p><strong>Euler method.</strong> Taylor theorem gives y(t<sub>i+1</sub>) = y(t<sub>i</sub>) + hy′(t<sub>i</sub>) + (h²/2)y″(ξ). Drop the last term:</p><p>w<sub>i+1</sub> = w<sub>i</sub> + hf(t<sub>i</sub>, w<sub>i</sub>).</p><p>Geometrically, follow the tangent line for one step. The <strong>local truncation error</strong> (the error of one step started from the exact value) is (h²/2)y″(ξ) = O(h²); over (b − a)/h steps these accumulate to a <strong>global error</strong> O(h), with the bound ∣y(t<sub>i</sub>) − w<sub>i</sub>∣ ≤ (hM/(2L))[e<sup>L(t_{i</sup>−t<sub>0</sub>)} − 1], M = max∣y″∣. A step of h/2 roughly halves the error.</p><p><strong>Example (2025 Q.7(a)).</strong> Use the Euler method with h = 0.25 for y′ = 1 + y/t, 1 ≤ t ≤ 2, y(1) = 2. (The exact solution is y = t ln t + 2t.)</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>t<sub>i+1</sub></strong></th>
+<th><strong>f(t<sub>i</sub>, w<sub>i</sub>)</strong></th>
+<th><strong>w<sub>i+1</sub></strong></th>
+<th><strong>exact y</strong></th>
+<th><strong>error</strong></th>
+</tr>
+<tr>
+<th>1.25</th>
+<th>3.000000</th>
+<th>2.750000</th>
+<th>2.778929</th>
+<th>0.028929</th>
+</tr>
+<tr>
+<th>1.50</th>
+<th>3.200000</th>
+<th>3.550000</th>
+<th>3.608198</th>
+<th>0.058198</th>
+</tr>
+<tr>
+<th>1.75</th>
+<th>3.366667</th>
+<th>4.391667</th>
+<th>4.479328</th>
+<th>0.087661</th>
+</tr>
+<tr>
+<th>2.00</th>
+<th>3.509524</th>
+<th>5.269048</th>
+<th>5.386294</th>
+<th>0.117247</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>(Each step: w<sub>i+1</sub> = w<sub>i</sub> + 0.25(1 + w<sub>i</sub>/t<sub>i</sub>); for example w<sub>1</sub> = 2 + 0.25(1 + 2/1) = 2.75. The error grows roughly in proportion to t − 1, as the O(h) global bound suggests. This is Exercise 5.2 of Burden and Faires.)</p><h3>2. The Modified Euler Method</h3><p>Use the average of the slopes at the two ends of the step, the second slope found from an Euler predictor:</p><p>w̃<sub>i+1</sub> = w<sub>i</sub> + hf(t<sub>i</sub>, w<sub>i</sub>) (predictor), w<sub>i+1</sub> = w<sub>i</sub> + (h/2)[f(t<sub>i</sub>, w<sub>i</sub>) + f(t<sub>i+1</sub>, w̃<sub>i+1</sub>)] (corrector).</p><p>This is the trapezoidal rule of Section XV applied to y(t<sub>i+1</sub>) = y(t<sub>i</sub>) + ∫f dt. Its local error is O(h³) and its global error O(h²): a step of h/2 divides the error by about 4. (Some texts call this the improved Euler method or Heun method, and give the name “modified Euler” to the midpoint method of Section 3; the method above is the one called “modified Euler” by Burden and Faires, whose exercises the papers follow.)</p><p><strong>Example (2026 Q.7(a)).</strong> Solve y′ = y − t² + 1, 0 ≤ t ≤ 2, y(0) = 0.5, with h = 0.5 by the modified Euler method and compare with the exact solution y = (t + 1)² − 0.5eᵗ.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>t<sub>i+1</sub></strong></th>
+<th><strong>k<sub>1</sub> = f(t<sub>i</sub>, w<sub>i</sub>)</strong></th>
+<th><strong>w̃<sub>i+1</sub></strong></th>
+<th><strong>k<sub>2</sub> = f(t<sub>i+1</sub>, w̃)</strong></th>
+<th><strong>w<sub>i+1</sub></strong></th>
+<th><strong>exact</strong></th>
+<th><strong>error</strong></th>
+</tr>
+<tr>
+<th>0.5</th>
+<th>1.500000</th>
+<th>1.250000</th>
+<th>2.000000</th>
+<th>1.375000</th>
+<th>1.425639</th>
+<th>0.0506</th>
+</tr>
+<tr>
+<th>1.0</th>
+<th>2.125000</th>
+<th>2.437500</th>
+<th>2.437500</th>
+<th>2.515625</th>
+<th>2.640859</th>
+<th>0.1252</th>
+</tr>
+<tr>
+<th>1.5</th>
+<th>2.515625</th>
+<th>3.773438</th>
+<th>2.523438</th>
+<th>3.775391</th>
+<th>4.009155</th>
+<th>0.2338</th>
+</tr>
+<tr>
+<th>2.0</th>
+<th>2.525391</th>
+<th>5.038086</th>
+<th>2.038086</th>
+<th>4.916260</th>
+<th>5.305472</th>
+<th>0.3892</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>(w<sub>i+1</sub> = w<sub>i</sub> + 0.25(k<sub>1</sub> + k<sub>2</sub>). The step h = 0.5 is coarse, so the errors are sizeable; with h = 0.2, as in the textbook example, the value at t = 2 is 5.233055 and the error falls to about 0.07, and RK4 with h = 0.5 gives 5.301605, an error of 0.004.)</p><p><strong>Example (2024 Q.5(a)).</strong> dy/dt = t + y, y(0) = 1, 0 ≤ t ≤ 0.6, h = 0.2, by the modified Euler method. (Exact: y = 2eᵗ − t − 1.)</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>t<sub>i+1</sub></strong></th>
+<th><strong>k<sub>1</sub></strong></th>
+<th><strong>w̃</strong></th>
+<th><strong>k<sub>2</sub></strong></th>
+<th><strong>w<sub>i+1</sub></strong></th>
+<th><strong>exact</strong></th>
+</tr>
+<tr>
+<th>0.2</th>
+<th>1.000000</th>
+<th>1.200000</th>
+<th>1.400000</th>
+<th>1.240000</th>
+<th>1.242806</th>
+</tr>
+<tr>
+<th>0.4</th>
+<th>1.440000</th>
+<th>1.528000</th>
+<th>1.928000</th>
+<th>1.576800</th>
+<th>1.583649</th>
+</tr>
+<tr>
+<th>0.6</th>
+<th>1.976800</th>
+<th>1.972160</th>
+<th>2.572160</th>
+<th>2.031696</th>
+<th>2.044238</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Example (2022 Q.8(a)).</strong> y′ = −5y + 5t² + 2t, 0 ≤ t ≤ 1, y(0) = 1/3, h = 0.1, by the modified Euler method. (Exact: y = t² + e<sup>−5t</sup>/3.)</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>t</strong></th>
+<th><strong>k<sub>1</sub></strong></th>
+<th><strong>w̃</strong></th>
+<th><strong>k<sub>2</sub></strong></th>
+<th><strong>w</strong></th>
+<th><strong>exact</strong></th>
+<th><strong>error</strong></th>
+</tr>
+<tr>
+<th>0.1</th>
+<th>−1.666667</th>
+<th>0.166667</th>
+<th>−0.583333</th>
+<th>0.220833</th>
+<th>0.212177</th>
+<th>0.0087</th>
+</tr>
+<tr>
+<th>0.2</th>
+<th>−0.854167</th>
+<th>0.135417</th>
+<th>−0.077083</th>
+<th>0.174271</th>
+<th>0.162626</th>
+<th>0.0116</th>
+</tr>
+<tr>
+<th>0.3</th>
+<th>−0.271354</th>
+<th>0.147135</th>
+<th>0.314323</th>
+<th>0.176419</th>
+<th>0.164377</th>
+<th>0.0120</th>
+</tr>
+<tr>
+<th>0.4</th>
+<th>0.167904</th>
+<th>0.193210</th>
+<th>0.633952</th>
+<th>0.216512</th>
+<th>0.205112</th>
+<th>0.0114</th>
+</tr>
+<tr>
+<th>0.5</th>
+<th>0.517440</th>
+<th>0.268256</th>
+<th>0.908720</th>
+<th>0.287820</th>
+<th>0.277362</th>
+<th>0.0105</th>
+</tr>
+<tr>
+<th>0.6</th>
+<th>0.810900</th>
+<th>0.368910</th>
+<th>1.155450</th>
+<th>0.386138</th>
+<th>0.376596</th>
+<th>0.0095</th>
+</tr>
+<tr>
+<th>0.7</th>
+<th>1.069312</th>
+<th>0.493069</th>
+<th>1.384656</th>
+<th>0.508836</th>
+<th>0.500066</th>
+<th>0.0088</th>
+</tr>
+<tr>
+<th>0.8</th>
+<th>1.305820</th>
+<th>0.639418</th>
+<th>1.602910</th>
+<th>0.654272</th>
+<th>0.646105</th>
+<th>0.0082</th>
+</tr>
+<tr>
+<th>0.9</th>
+<th>1.528638</th>
+<th>0.807136</th>
+<th>1.814319</th>
+<th>0.821420</th>
+<th>0.813703</th>
+<th>0.0077</th>
+</tr>
+<tr>
+<th>1.0</th>
+<th>1.742899</th>
+<th>0.995710</th>
+<th>2.021449</th>
+<th>1.009638</th>
+<th>1.002246</th>
+<th>0.0074</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">The equation is mildly <strong>stiff</strong>: the term −5y decays fast, and the error stays near 0.01 because h = 0.1 is inside the stability limit (for this method on y′ = λy, stability needs ∣1 + hλ + (hλ)²/2∣ ≤ 1, that is h ≤ 0.4 for λ = −5).</p><h3>3. Runge–Kutta Methods</h3><p>Runge–Kutta methods match the Taylor series of the solution to a given order without derivatives of f, by evaluations of f at points inside the step.</p><p><strong>Order two.</strong> The general form w<sub>i+1</sub> = w<sub>i</sub> + h[a<sub>1</sub>f(t<sub>i</sub>, w<sub>i</sub>) + a<sub>2</sub>f(t<sub>i</sub> + αh, w<sub>i</sub> + βhf(t<sub>i</sub>, w<sub>i</sub>))] matches the Taylor series to h² when a<sub>1</sub> + a<sub>2</sub> = 1 and a<sub>2</sub>α = a<sub>2</sub>β = 1/2. The choice a<sub>1</sub> = a<sub>2</sub> = 1/2, α = β = 1 is the modified Euler method; a<sub>1</sub> = 0, a<sub>2</sub> = 1, α = β = 1/2 is the <strong>midpoint method</strong>; a<sub>1</sub> = 1/4, a<sub>2</sub> = 3/4, α = β = 2/3 is the form that Burden and Faires call the <strong>Heun method</strong>.</p><p><strong>Example (CSS 2023 Q.2(a)).</strong> Use a Runge–Kutta method of order two with h = 0.1 for dy/dx = (3x + y)/(x + 2y), y(1) = 1, to find y(1.2).</p><p><em>With the modified Euler form</em> (k<sub>1</sub> = hf(x<sub>i</sub>, y<sub>i</sub>), k<sub>2</sub> = hf(x<sub>i</sub> + h, y<sub>i</sub> + k<sub>1</sub>), y<sub>i+1</sub> = y<sub>i</sub> + (k<sub>1</sub> + k<sub>2</sub>)/2):</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>x<sub>i+1</sub></strong></th>
+<th><strong>f(x<sub>i</sub>, y<sub>i</sub>)</strong></th>
+<th><strong>f(x<sub>i</sub> + h, y<sub>i</sub> + k<sub>1</sub>)</strong></th>
+<th><strong>y<sub>i+1</sub></strong></th>
+</tr>
+<tr>
+<th>1.1</th>
+<th>1.333333</th>
+<th>1.316832</th>
+<th>1.132508</th>
+</tr>
+<tr>
+<th>1.2</th>
+<th>1.317232</th>
+<th>1.304621</th>
+<th>1.263601</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><em>With the midpoint form:</em> y(1.1) ≈ 1.132461, y(1.2) ≈ 1.263523. Either answer, <strong>y(1.2) ≈ 1.2636</strong> (to four decimals 1.2636 and 1.2635), is acceptable if the formula is stated; a very fine RK4 computation gives 1.2635726.</p><p><strong>The classical fourth-order method (RK4).</strong></p><p>k<sub>1</sub> = hf(t<sub>i</sub>, w<sub>i</sub>), k<sub>2</sub> = hf(t<sub>i</sub> + h/2, w<sub>i</sub> + k<sub>1</sub>/2), k<sub>3</sub> = hf(t<sub>i</sub> + h/2, w<sub>i</sub> + k<sub>2</sub>/2), k<sub>4</sub> = hf(t<sub>i</sub> + h, w<sub>i</sub> + k<sub>3</sub>);</p><p>w<sub>i+1</sub> = w<sub>i</sub> + (k<sub>1</sub> + 2k<sub>2</sub> + 2k<sub>3</sub> + k<sub>4</sub>)/6.</p><p>Its local error is O(h⁵) and its global error O(h⁴): a step of h/2 divides the error by about 16. It needs four evaluations of f per step, and for the same work it is far more accurate than lower-order methods. (When f depends on t only, RK4 is Simpson rule.)</p><h3>4. Systems and Higher-Order Equations</h3><p>A second-order equation y″ = g(t, y, y′) with y(t<sub>0</sub>) = α, y′(t<sub>0</sub>) = β becomes the first-order system</p><p>y′ = v, v′ = g(t, y, v), y(t<sub>0</sub>) = α, v(t<sub>0</sub>) = β,</p><p>and any method is applied to the vector (y, v), with the slopes computed in pairs.</p><p><strong>Example (2024 Q.6(b)).</strong> Use RK4 to find y(0.2) for y″ − 0.1(1 − y²)y′ + y = 0, y(0) = 1, y′(0) = 0 (the Van der Pol equation). With v = y′: y′ = v, v′ = 0.1(1 − y²)v − y. Take h = 0.2 (one step; the paper does not give h). The table lists the slopes, that is each k divided by h:</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Stage</strong></th>
+<th><strong>slope for y (= v)</strong></th>
+<th><strong>slope for v (= 0.1(1 − y²)v − y)</strong></th>
+</tr>
+<tr>
+<th>1: at (1, 0)</th>
+<th>0</th>
+<th>−1</th>
+</tr>
+<tr>
+<th>2: at (1 + 0.1·0, 0 + 0.1(−1)) = (1, −0.1)</th>
+<th>−0.1</th>
+<th>−1</th>
+</tr>
+<tr>
+<th>3: at (1 + 0.1(−0.1), 0 + 0.1(−1)) = (0.99, −0.1)</th>
+<th>−0.1</th>
+<th>−0.990199</th>
+</tr>
+<tr>
+<th>4: at (1 + 0.2(−0.1), 0 + 0.2(−0.990199)) = (0.98, −0.198040)</th>
+<th>−0.198040</th>
+<th>−0.980784</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p class="inl">y(0.2) ≈ 1 + (0.2/6)[0 + 2(−0.1) + 2(−0.1) − 0.198040] = <strong>0.980065</strong>;</p><p class="inl">y′(0.2) ≈ 0 + (0.2/6)[−1 + 2(−1) + 2(−0.990199) − 0.980784] = <strong>−0.198706</strong>.</p><p>(Two steps of h = 0.1 give 0.980065 and −0.198709: the one-step value is already accurate to six figures. For y near 1 the term 0.1(1 − y²)y′ is small and y ≈ cos t; indeed cos 0.2 = 0.980067.)</p><h3>5. Error, Order and Stability</h3><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Method</strong></th>
+<th><strong>Order</strong></th>
+<th><strong>f evaluations per step</strong></th>
+<th><strong>Local error</strong></th>
+<th><strong>Remarks</strong></th>
+</tr>
+<tr>
+<th>Euler</th>
+<th>1</th>
+<th>1</th>
+<th>O(h²)</th>
+<th>simple; needs a small h</th>
+</tr>
+<tr>
+<th>Modified Euler (Heun)</th>
+<th>2</th>
+<th>2</th>
+<th>O(h³)</th>
+<th>predictor–corrector; trapezoidal rule</th>
+</tr>
+<tr>
+<th>Midpoint (RK2)</th>
+<th>2</th>
+<th>2</th>
+<th>O(h³)</th>
+<th>one midpoint slope</th>
+</tr>
+<tr>
+<th>RK4</th>
+<th>4</th>
+<th>4</th>
+<th>O(h⁵)</th>
+<th>the standard choice</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Estimate of the error</strong> by a step of half the size (Richardson): if a method of order p gives w<sub>h</sub> and w<sub>h/2</sub>, then y − w<sub>h/2</sub> ≈ (w<sub>h/2</sub> − w<sub>h</sub>)/(2<sup>p</sup> − 1). <strong>Stability:</strong> on the test equation y′ = λy (λ &lt; 0), Euler gives w<sub>i+1</sub> = (1 + hλ)w<sub>i</sub>, which stays bounded only if ∣1 + hλ∣ ≤ 1, that is h ≤ 2/∣λ∣; RK4 allows about h ≤ 2.78/∣λ∣. Stiff equations (with components that decay fast) need implicit methods. <strong>Multistep methods</strong> (Adams–Bashforth, Adams–Moulton, Milne) reuse earlier values and need initial values from a one-step method such as RK4.</p><h3>6. Advice for the Examination</h3><p>1. Write the method as a formula, with h, the mesh and the initial value, before any number.</p><p>2. Set out a table with one row per step and columns for every intermediate slope (k<sub>1</sub>, k<sub>2</sub>, …); keep six decimals (or the rounding the question asks for) and round only the final answer.</p><p>3. If the question asks for a comparison, compute the exact solution at each mesh point (most textbook problems have one) and add an error column.</p><p>4. State the order of the method and remark on the size of the error; examiners reward the remark that a step of h/2 would divide the error by 2, 4 or 16.</p><div class="sumbox"><p><strong>Summary</strong></p>
+<p>- Euler w<sub>i+1</sub> = w<sub>i</sub> + hf; global O(h); 2025 Q.7(a): 2.75, 3.55, 4.391667, 5.269048 against t ln t + 2t.</p>
+<p>- Modified Euler (Heun): predictor and corrector, order 2; 2026 Q.7(a): 1.375, 2.515625, 3.775391, 4.916260 against (t + 1)² − 0.5eᵗ.</p>
+<p>- 2024 Q.5(a): 1.24, 1.5768, 2.031696 (exact 1.242806, 1.583649, 2.044238).</p>
+<p>- 2022 Q.8(a): y(1) ≈ 1.009638 against 1.002246; stability limit h ≤ 0.4.</p>
+<p>- RK2 family; CSS 2023 Q.2(a): 1.132508, 1.263601 (Heun) or 1.132461, 1.263523 (midpoint).</p>
+<p>- RK4 formulas; systems y′ = v, v′ = g; 2024 Q.6(b): y(0.2) ≈ 0.980065, y′(0.2) ≈ −0.198706.</p>
+<p>- Orders 1, 2, 2, 4; Richardson estimate; stability h ≤ 2/∣λ∣ for Euler; multistep methods.</p>
+<p><strong>Remember:</strong> <em>the “modified Euler” of the papers follows Burden and Faires; name the formula you use so that the marker can follow either convention.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2025 Q.7(a):</strong> 1. <strong>2026 Q.7(a):</strong> 2. <strong>2024 Q.5(a):</strong> 2. <strong>2022 Q.8(a):</strong> 2. <strong>CSS 2023 Q.2(a):</strong> 3. <strong>2024 Q.6(b):</strong> 4.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<li>The step size of 2024 Q.6(b) is not given in the copy used; h = 0.2 (one step) is assumed, and h = 0.1 is shown to agree.</li>
+<li>The exercise numbers of Burden and Faires cited here are from the editions known to us and may differ in others.</li>
+<li>The stability constant 2.78 for RK4 is the standard figure quoted from memory.</li>
+</ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>R. L. Burden and J. D. Faires, Numerical Analysis, 9th edition (Brooks/Cole, 2011), chapter 5; E. Kreyszig, Advanced Engineering Mathematics, 10th edition (Wiley, 2011), sections 21.1 to 21.3; Mohammad Iqbal, An Introduction to Numerical Analysis (Lahore); F. Ahmad and M. A. Rana, Elements of Numerical Analysis (Lahore).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
+<div class="btns" style="margin:28px 0"><a class="btn red" href="numerical-methods-iii-numerical-solution-of-ordinary.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="numerical-methods-ii-linear-systems-interpolation-numerical-notes.html">‹ Numerical Methods II: Linear Systems, In…</a><a class="btn" href="../applied-mathematics-for-css.html">All Applied Mathematics for CSS topics ›</a></div></div></section>
+
+<section class="band soft"><div class="wrap yt">
+<div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
+<p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
+<div class="btns"><a class="btn red" href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="https://www.youtube.com/@justuju601" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp channel</a></div></div>
+<button type="button" class="ytbox" data-list="UU6ErSgx8nAHRRazR9GWM8ww" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+</div></section>
+<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div><div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p><a class="btn" href="../../ask.html?from=%2Fmcqs%2Fapplied-mathematics-for-css%2Fnumerical-methods-iii-numerical-solution-of-ordinary-notes.html&amp;t=Numerical+Methods+III%3A+Numerical+Solution+of+Ordinary+Differential+Equations%3A+CSS+Applied+Mathematics+Notes">Ask a question</a></div></div></section>
+</main>
+<footer class="band"><div class="wrap">
+<div><h3>Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h3><p class="motto-f">A completely free educational and professional resource<br><span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p><p>MCQs, study notes and mock tests for PPSC, PMS, CSS and other competitive exams in Pakistan. No fees, ever.</p><a href="https://www.youtube.com/@justuju601?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><br><a href="https://whatsapp.com/channel/0029VbBijRe7DAX7LRaiPl3O" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+<div><h3>Subjects</h3><a href="../../mcqs/current-affairs.html">Current Affairs</a><a href="../../mcqs/css-current-affairs.html">CSS Current Affairs</a><a href="../../mcqs/international-organizations.html">International Organizations</a><a href="../../mcqs/pakistan-studies.html">Pakistan Studies</a><a href="../../mcqs/pre-partition-history.html">Pre-Partition History</a><a href="../../mcqs/pakistan-studies-ii.html">Pakistan Studies II</a><a href="../../mcqs/pakistan-affairs.html">Pakistan Affairs</a><a href="../../mcqs/pakistan-economy-and-development.html">Pakistan Economy and Development</a><a href="../../mcqs.html"><b>All subjects ›</b></a></div>
+<div><h3>Exams</h3><a href="../../pms.html">PMS</a><a href="../../pms-gk.html">PMS GK 5-week plan</a><a href="../../pms-syllabus.html">PMS syllabus</a><a href="../../css-corner.html">CSS</a><a href="../../css-written.html">CSS 2027 written exam plan</a><a href="../../css.html">CSS at a glance</a><a href="../../css-syllabus.html">CSS syllabus</a><a href="../../css-past-papers.html">CSS past papers</a><a href="../../english.html">CSS English</a><a href="../../job-tests.html">Job tests</a><a href="../../hec-tests.html">LAW-GAT, LAT and HAT</a><a href="../../exams.html">All exams and mock tests</a></div><div><h3>Site</h3><a href="../../mcqs.html">All MCQs</a><a href="../../past-papers.html">Past papers</a><a href="../../notes.html">Study notes</a><a href="../../skills.html">Practise by skill</a><a href="../../international-events.html">International Events</a><a href="../../search.html">Search MCQs</a><a href="../../law.html">Law for CSS and PMS</a><a href="../../app.html">Get the app</a><a href="../../ask.html">Ask a question</a><a href="../../feedback.html">Feedback</a><a href="../../account.html">My results</a><a href="../../editorial-policy.html">How we check content</a><a href="../../about.html">About and contact</a><a href="../../privacy.html">Privacy policy</a></div>
+</div><div class="wrap"><p style="margin:18px 0 0;font-size:14px">© 2026 Justujuu. All rights reserved.</p></div></footer>
+<nav class="tabbar" aria-label="App"><a href="../../start.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>Home</a><a href="../../mcqs.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/><path d="M9 8h6M9 12h4"/></svg></i>MCQs</a><a href="../../exams.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></i>Mocks</a><a href="../../revision.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></i>Revise</a><a href="../../search.html"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></i>Search</a></nav>
+<script>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD3aHjBUbsnxNAmELYPAc-tcIQp-U8RFw0",
+  authDomain: "justujuu-df48f.firebaseapp.com",
+  projectId: "justujuu-df48f",
+  storageBucket: "justujuu-df48f.firebasestorage.app",
+  messagingSenderId: "961319731223",
+  appId: "1:961319731223:web:e2efcf755152976e3b5c52"
+};</script>
+<script src="../../assets/app.js?v=f81516df"></script>
+<script src="../../assets/revise.js?v=f81516df"></script>
+<a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
+</body>
+</html>
