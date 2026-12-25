@@ -2333,6 +2333,57 @@ EXAMS += [
   'note': 'The advertisement says only "questions relating to audit, accounts and finance"; the split across topics is our practice guide.'},
 ]
 assert sum(a[1] for x in EXAMS[-3:] for a in x['areas']) == 300
+# ---------- AJK Elementary and Secondary Education, NTS screening test (owner's syllabus PDF, 25 Dec 2026) ----------
+# Department's "Syllabus for the Screening Test (NTS)": 100 marks per post, weights per head; NTS gives no number of questions or time:
+# one MCQ per mark and one minute per MCQ (our assumption); pass 50% (advertisement). Heads with no material on the site yet
+# (pedagogy, computer-lab and science-lab management, e-portals) are left out of the Computer and Lab Assistant practice and shown as "soon".
+AJK_SRC = 'Department of Elementary and Secondary Education, AJK: Syllabus for the Screening Test (NTS) for Stenographer, Junior Clerk, Computer Assistant and Lab Assistant (December 2026), and its advertisement of 92 posts.'
+AJK_X = '<p><a class="btn ghost" href="../ajk-education-jobs-2026.html">All AJK Education posts, seats and syllabus</a> <a class="btn ghost" href="../typing-test.html">Typing speed test</a></p>'
+SCJ = 'Supreme Court Jobs'
+_KASH = [(CA, 'Relations with India, including the Kashmir Dispute'), ('CSS Current Affairs', 'Kashmir Issue'), ('Pakistan Affairs', 'The Kashmir Issue')]
+_AJK = {
+ 'eng': every('English') + [('English Precis and Composition', 'Reading Comprehension'), ('English Precis and Composition', 'Sentence Correction')],
+ 'urdu': every('Urdu'),
+ 'reason': [(SCJ, 'Analytical Reasoning')] + [('Basic Mathematics', t) for t in ('Arithmetic, Algebra, Geometry, Averages, Ratios, Percentages, Sets, Equations, Areas, Matrices and Sequences', 'Percentages', 'Averages and Age Problems', 'Number System, HCF and LCM', 'Fractions, Decimals and Simplification')]
+           + [('Logical and Analytical Reasoning', t) for t in ('Number series', 'Coding and decoding', 'Directions and spatial relations', 'Ranking and ordering')],
+ 'draft': [(SCJ, 'Office Procedure: Filing, Noting and Correspondence'), (SCJ, 'Protocol and Business Communication')],
+ 'office': [(CS, 'Data Processing; MS Word, MS Excel and MS PowerPoint'), (SCJ, 'MS Office, Internet and Email'), (CS, 'Basic Computer Studies')],
+ 'records': [(SCJ, 'Record Keeping and Inventory Management'), (SCJ, 'Management, Ethics, Negotiation and Public Relations')],
+ 'pak': every('Pakistan Studies') + _KASH,
+ 'it': [(CS, 'Computer Hardware and Software Fundamentals'), (CS, 'Communication Technology: Networking, Email and Social Media'), (CS, 'Computer Abbreviations, Shortcuts and Units')],
+ 'gk': every('General') + [(CA, 'Mixed Current Affairs')] + [(CA, t) for t in GK26_TOPICS.get(CA, [])],
+ 'bio': [(BS, t) for t in ('Fundamentals of Living Organisms: Cell Structure and the Nucleus', 'Bio-molecules: Proteins, Lipids, Carbohydrates, Enzymes and Nucleic Acids', 'Plant and Animal Life', 'The Human Body: Parts, Organs and Their Functions', 'Fundamentals of Genetics and Biotechnology')],
+ 'phy': [(PS, 'Energy Sources: Fossil Fuels, Renewables and Sustainable Use'), ('General', 'Units of Measurement and Measuring Instruments'), ('Everyday Science', 'Everyday Science')],
+ 'chem': [(PS, 'Basics of Physics and Chemistry: Atomic Structure, Bonding, Radiation, Laws and Principles'), (PS, 'Materials, Chemicals and Their Properties')],
+ 'maths': [('Basic Mathematics', t) for t in ('Algebra', 'Geometry', 'Equations', 'Ratio', 'Proportion', 'Basic Statistics')],
+}
+_AJL = {'eng': ['english', 'english-grammar', 'reading-comprehension'], 'urdu': ['urdu'], 'reason': ['arithmetic', 'logical-reasoning'], 'draft': ['office-procedure', 'protocol'],
+        'office': ['ms-office', 'computer-basics'], 'records': ['office-procedure'], 'pak': ['pakistan-affairs'], 'it': ['computer-basics', 'networking'], 'gk': ['general-knowledge', 'current-affairs'],
+        'bio': ['biological-sciences'], 'phy': ['physical-sciences'], 'chem': ['physical-sciences'], 'maths': ['algebra', 'geometry', 'maths']}
+_AJN = {'eng': 'English: grammar, comprehension and verbal reasoning', 'urdu': 'Urdu: grammar, comprehension and verbal reasoning', 'reason': 'Analytical reasoning and basic arithmetic',
+        'draft': 'Official drafting, noting and correspondence', 'office': 'Basic computer knowledge: MS Word, Excel, PowerPoint', 'records': 'Record keeping, file management and office procedures',
+        'pak': 'Pakistan Studies and Kashmir Studies', 'it': 'Basic IT hardware, networks and internet', 'gk': 'General knowledge and current affairs',
+        'bio': 'Core science: Biology', 'phy': 'Core science: Physics', 'chem': 'Core science: Chemistry', 'maths': 'Core science: Mathematics'}
+def _ajka(spec): return [(_AJN[k], n, _AJK[k], _AJL[k]) for k, n in spec]
+AJK_POSTS = [   # slug, post, scale, spec (covered heads), soon (head, %), skill test
+ ('ajk-ese-stenographer-2026', 'Stenographer', 'B-14', [('eng', 10), ('urdu', 10), ('reason', 10), ('draft', 10), ('office', 25), ('records', 15), ('pak', 10), ('it', 5), ('gk', 5)], [], 'typing 40 words a minute in English and Urdu'),
+ ('ajk-ese-junior-clerk-2026', 'Junior Clerk', 'B-11', [('eng', 10), ('urdu', 10), ('reason', 10), ('draft', 20), ('office', 15), ('records', 20), ('pak', 10), ('gk', 5)], [], 'typing 25 words a minute in English and Urdu'),
+ ('ajk-ese-computer-assistant-2026', 'Computer Assistant', 'B-07', [('eng', 5), ('urdu', 5), ('reason', 10), ('office', 20), ('it', 15), ('pak', 10), ('gk', 5)],
+  [('Pedagogy, teaching skills and classroom management', 15), ('Computer lab management, digital record keeping and educational e-portals', 15)], ''),
+ ('ajk-ese-lab-assistant-2026', 'Laboratory Assistant', 'B-07', [('eng', 5), ('urdu', 5), ('reason', 10), ('bio', 10), ('phy', 10), ('chem', 10), ('maths', 10), ('office', 5), ('pak', 5), ('gk', 5)],
+  [('Pedagogy, practical demonstration and classroom/lab assistance', 10), ('Lab management, safety, apparatus handling and stock records', 15)], ''),
+]
+for _sl, _post, _bs, _spec, _soon, _skill in AJK_POSTS:
+    _n = sum(n for _, n in _spec); assert _n + sum(n for _, n in _soon) == 100, _post
+    _soontxt = (' The heads ' + ' and '.join(f'{h.lower()} ({n} marks)' for h, n in _soon) + ' have no material on Justujuu yet and will be developed soon, so this practice has the other ' + str(_n) + ' marks.') if _soon else ' Every head of the syllabus is covered on this site.'
+    EXAMS.append({'slug': _sl, 'short': f'AJK {_post} (NTS)', 'org': 'NTS', 'pass': 50,
+      'title': f'AJK Education {_post} ({_bs}) 2026: NTS Screening Test Practice', 'badge': 'NTS test: date to be announced', 'closing': '',
+      'intro': f'The Department of Elementary and Secondary Education, AJK, has published the syllabus of the NTS screening test for {_post} ({_bs}): 100 marks, with the weight of each head shown below; at least 50% is needed to pass.' + _soontxt,
+      'facts': [('Post', f'{_post} ({_bs}), Elementary and Secondary Education Department, AJK'), ('Screening test', '100 marks by NTS; pass mark 50%'),
+                ('This practice', f'{_n} MCQs in {_n} minutes (NTS gives no number of questions or time; we assume one MCQ per mark and one minute each)')]
+               + ([('Skill test', f'Qualifying, by the Department, for short-listed candidates only: {_skill}')] if _skill else []),
+      'source': AJK_SRC, 'extra': AJK_X, 'full': _n, 'mins': _n, 'areas': _ajka(_spec),
+      'note': 'The weights are from the Department’s syllabus. InPage (part of “basic computer knowledge”) has no questions on the site yet.' + (' Still to come: ' + '; '.join(f'{h} ({n}%)' for h, n in _soon) + '.' if _soon else '')})
 # ---------- Punjab Counter Narcotics Force (CNF) vacancies (owner's screenshots of punjabcnf.gop.pk, 23 Dec 2026) ----------
 # Officer posts: 100 MCQs / 90 minutes, general part 25% + field part 75%. We cover the general part and four of the six laws
 # for Assistant Director (Legal); the two narcotics laws and the IT/AI field part are 'soon'.
@@ -2608,9 +2659,10 @@ UPCOMING = [
  {'org': 'KPPSC', 'title': 'KPPSC Advertisement 10/2026: 176 posts', 'sub': 'Sub Accountant, Forest and Wildlife Officers, Veterinary Officers, Assistant District Attorney and more · preparation coming soon', 'new': True,
   'phases': [('2026-12-17', 'Last date to apply: 17 December 2026, 5:00 pm (online on kppsc.gov.pk)')],   # closed: off the boards from 18 Dec 2026 (owner)
   'links': [('kppsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
- {'org': 'AJK (NTS)', 'title': 'AJK Education Department: 92 posts', 'sub': 'Stenographer, Junior Clerk, Lab Assistant, Computer Assistant · preparation coming soon', 'new': True,
-  'phases': [('2026-12-25', 'Last date to apply: 25 December 2026 (online on nts.org.pk)'), ('2027-06-30', 'NTS screening test: preparation on Justujuu coming soon')],
-  'links': [('ajk-education-jobs-2026.html', 'Posts, seats and how to apply'), ('typing-test.html', 'Typing speed test')]},
+ {'org': 'AJK (NTS)', 'title': 'AJK Education Department: 92 posts', 'sub': 'Stenographer, Junior Clerk, Lab Assistant, Computer Assistant · NTS syllabus out, practice tests ready', 'new': True,
+  'phases': [('2026-12-25', 'Last date to apply: 25 December 2026 (online on nts.org.pk)'), ('2027-06-30', 'NTS screening test (100 marks, pass 50%): date to be announced on nts.org.pk')],
+  'links': [('ajk-education-jobs-2026.html', 'Posts, syllabus and how to apply'), ('exams/ajk-ese-stenographer-2026.html', 'Stenographer practice'), ('exams/ajk-ese-junior-clerk-2026.html', 'Junior Clerk practice'),
+            ('exams/ajk-ese-computer-assistant-2026.html', 'Computer Assistant practice'), ('exams/ajk-ese-lab-assistant-2026.html', 'Lab Assistant practice'), ('typing-test.html', 'Typing speed test')]},
  {'org': 'PSCA (NTS)', 'title': 'Police Communication Officer, Punjab Safe Cities Authority', 'sub': '294 posts · PKR 85,000 a month · apply on nts.org.pk',
   'phases': [('2026-12-15', 'Last date to apply: 15 December 2026 (pay the Rs 1,150 fee within 15 days of the advertisement)'), ('2027-06-30', 'Computer-based test by NTS: date to be announced; roll number slips a week before')],
   'links': [('exams/psca-police-communication-officer-2026.html', 'PCO mock test'), ('typing-test.html', 'Typing speed test'), ('english/essay-examiner.html', 'Essay examiner')]},
@@ -4733,7 +4785,7 @@ PRACT = {'English Essay': '<a href="english/essay-corner.html">Essay corner</a>'
 def paper_row(n, f):
     return [f'<a href="{U}{f}" target="_blank" rel="noopener">{e(n)}</a>', PRACT.get(n, '')]
 # ---------- AJK Elementary and Secondary Education jobs through NTS (owner's advertisement, 11 Dec 2026) ----------
-# Syllabus not announced yet (the advertisement says it will be on www.ese.gok.pk). Preparation to be added when it is.
+# Syllabus: the Department's NTS screening-test syllabus (owner, 25 Dec 2026), AJK_POSTS above; practice tests for the four posts.
 AJK_ROWS = [  # district: steno m/f, junior clerk m/f, lab assistant (girls' wing), computer assistant m/f (constituencies summed)
  ('Muzaffarabad', 0, 0, 1, 0, 0, 0, 0), ('Jhelum Valley', 0, 0, 1, 0, 0, 0, 0), ('Neelum', 0, 1, 2, 1, 0, 0, 0),
  ('Bagh', 0, 0, 0, 2, 1, 0, 1), ('Haveli', 1, 0, 1, 1, 0, 0, 0), ('Poonch', 1, 1, 6, 5, 0, 0, 0), ('Sudhnoti', 0, 0, 7, 1, 0, 0, 1),
@@ -4744,7 +4796,11 @@ _z = lambda v: str(v) if v else '–'
 ajk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › AJK Education Department jobs</p>
 <h1>AJK Elementary and Secondary Education Jobs 2026 (NTS)</h1><p>The Department of Elementary and Secondary Education, Azad Government of the State of Jammu and Kashmir, has advertised 92 posts in its schools and offices: Stenographer, Junior Clerk, Laboratory Assistant and Computer Assistant. Applications are online through NTS until <b>25 December 2026</b>.</p>
 <div class="btns"><a class="btn red" href="https://www.nts.org.pk" target="_blank" rel="noopener">Apply on nts.org.pk</a><a class="btn ghost" href="#posts">Posts and seats</a><a class="btn ghost" href="typing-test.html">Typing speed test</a></div></div></section>
-<section class="band"><div class="wrap" style="max-width:1000px"><div class="soonbox"><b>📢 Test preparation: coming soon on Justujuu</b><p>MCQs, notes and a mock test for the NTS screening test will be uploaded here shortly. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
+<section class="band"><div class="wrap" style="max-width:1000px"><h2 id="syllabus">NTS screening test: syllabus and practice tests</h2>
+<p>The Department has published the syllabus of the screening test: 100 marks for each post, at least 50% to pass. Stenographers and Junior Clerks who are short-listed then take a qualifying typing test in English and Urdu.</p>
+<div class="btns">{''.join(f'<a class="btn red" href="exams/{p[0]}.html">{p[1]} practice test</a>' for p in AJK_POSTS)}</div>
+{''.join(f'<h3 style="margin-top:20px">{p[1]} ({p[2]})</h3>' + tbl(["Syllabus head", "Weight", "Practice on Justujuu"], [[_AJN[k], f"{n}%", "✓ in the practice test"] for k, n in p[3]] + [[h, f"{n}%", "<span class=\"prepsoon\">Will be developed soon</span>"] for h, n in p[4]] + ([["Skill test (qualifying, short-listed candidates only)", p[5], '<a href="typing-test.html">Typing speed test</a>']] if p[5] else [])) for p in AJK_POSTS)}
+<p class="note">Headings are shortened from the Department's syllabus. English and Urdu are 10 marks each for Stenographer and Junior Clerk and 5 each for the two B-07 posts; Pakistan and Kashmir Studies are 5 + 5 (3 + 2 for Lab Assistant). InPage questions will be added later. NTS gives no number of questions or time, so the practice tests use one MCQ per mark and one minute each.</p>
 <h2 id="posts" style="margin-top:26px">Posts, scale and qualification</h2>
 {tbl(["Post", "Scale", "Seats", "Who can apply", "Qualification"], [
  ["Stenographer", "B-14", "7 (male wing 4, female wing 3)", "Men and women", "Graduation with a 6-month diploma in MS Office (Word, Excel, PowerPoint); typing 40 words a minute in English and Urdu"],
@@ -4770,8 +4826,8 @@ ajk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <p class="notice">From the Department's advertisement (Section Officer (Admin), ESE Department, AJK; NTS helpline 051-8444441). Always confirm on <a href="https://www.nts.org.pk" target="_blank" rel="noopener">nts.org.pk</a> and <a href="https://www.ese.gok.pk" target="_blank" rel="noopener">ese.gok.pk</a> before you apply.</p>
 </div></section>
 {wa_band()}{yt_band()}"""
-write('ajk-education-jobs-2026.html', page('ajk-education-jobs-2026.html', 'AJK Education Department Jobs 2026 through NTS: 92 Posts, Last Date 25 December | Justujuu',
-      'AJK Elementary and Secondary Education Department jobs 2026 through NTS: Stenographer, Junior Clerk, Laboratory Assistant and Computer Assistant; seats by district, qualification, how to apply and last date 25 December 2026.', ajk_body, 'exams'))
+write('ajk-education-jobs-2026.html', page('ajk-education-jobs-2026.html', 'AJK Education Department Jobs 2026 through NTS: 92 Posts, Syllabus and Practice Tests | Justujuu',
+      'AJK Elementary and Secondary Education Department jobs 2026 through NTS: Stenographer, Junior Clerk, Laboratory Assistant and Computer Assistant; NTS screening test syllabus, practice tests, seats by district and how to apply.', ajk_body, 'exams'))
 
 # ---------- KPPSC Advertisement 10/2026 (owner's copy of the advertisement, 11 Dec 2026): 25 serials, 176 posts ----------
 # (serial, post, BPS, department, seats, quotas, (min, max age), gender, qualification in short, allocation)
