@@ -877,3 +877,13 @@ ul.weak{padding-left:20px}ul.weak li{margin:4px 0}
 .skip{position:absolute;left:-9999px;top:0;z-index:999;background:#141a3e;color:#fff;padding:10px 16px;border-radius:0 0 8px 0}
 .skip:focus{left:0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* Audit J31 (25 Dec 2026): the host's badge sits at the bottom right and covered the Feedback button; it now sits at the bottom left. */
+.fbfloat{right:auto;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+/* Audit J33 (25 Dec 2026): text links inside the dark page head and the status pills on the coloured home doors reach 4.5:1. */
+.pagehead p a:not(.btn),.pagehead .note a:not(.btn){color:#fff;text-decoration:underline;text-underline-offset:2px}
+.xdoor .xs{background:rgba(0,0,0,.28)}
+@media print{.pagehead p a{color:#000!important}}
+.scroll{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.calt a{display:inline-block;min-height:24px;padding:3px 0}
+.tbar .autoadv{font-size:13px;font-weight:400;display:flex;align-items:center;gap:6px;margin:0 8px}.tbar .autoadv input{width:18px;height:18px;margin:0}
+.panel .qn:focus{outline:2px solid var(--teal,#1f7a74);outline-offset:4px;border-radius:6px}

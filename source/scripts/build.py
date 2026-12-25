@@ -1255,10 +1255,32 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
     if _h1 >= 0 and body.find('<h1', _h1 + 3) >= 0:
         _end = body.find('</h1>', _h1) + 5
         body = body[:_end] + re.sub(r'<(/?)h1\b', r'<\1h2', body[_end:])
+    # audit J36/J37: blank and repeated element IDs, contents links that point to "#", and broken in-page links in notes
+    if ' id="' in body:
+        _n = [0]; _blank = []
+        def _bid(m):
+            _n[0] += 1; i = f'sec-{_n[0]}'; _blank.append(i); return f' id="{i}"'
+        body = re.sub(r' id=""', _bid, body)
+        if _blank:
+            def _toc(m):
+                it = iter(_blank)
+                return re.sub(r'href="#"', lambda _m: f'href="#{next(it, "")}"', m.group(0))
+            body = re.sub(r'<nav class="toc".*?</nav>', _toc, body, count=1, flags=re.S)
+        _seen = collections.Counter()
+        def _did(m):
+            v = m.group(1); _seen[v] += 1
+            return m.group(0) if _seen[v] == 1 else f' id="{v}-{_seen[v]}"'
+        body = re.sub(r' id="([^"]+)"', _did, body)
+        if path.startswith('notes/') or path.endswith('-notes.html'):
+            _ids = set(re.findall(r' id="([^"]+)"', body)) | {'main', 'top', 'qablock', 'review', 'leading-cases'}
+            body = re.sub(r'<a href="#([^"]+)">(.*?)</a>', lambda m: m.group(0) if m.group(1) in _ids else m.group(2), body)
+    # audit J32: every table that is not a stacked (phone-friendly) table scrolls inside its own box, so it never widens the page
+    if '<table' in body:
+        body = re.sub(r'(?<!<div class="scroll">)(<table\b(?![^>]*class="[^"]*\bstack)[^>]*>.*?</table>)', r'<div class="scroll">\1</div>', body, flags=re.S)
     jc = JOB_CLOSE.get(path)
     closebar = ''
     if jc:
-        _jd = _dt.date.fromisoformat(jc); _jf = f'{_jd.day} {_jd:%B %Y}'
+        _jd = _dt.date.fromisoformat(jc[:10]); _jf = f'{_jd.day} {_jd:%B %Y}' + (', ' + _dt.datetime.strptime(jc[11:16], '%H:%M').strftime('%I:%M %p').lstrip('0').lower().replace(':00 ', ' ') if 'T' in jc else '')
         if _jd < _dt.date.today():
             title = re.sub(r'Last Date [^|]+', 'Applications Closed ', title).replace('  ', ' ')
             closebar = (f'<div class="closebar closed"><div class="wrap"><b>Applications closed on {_jf}.</b> This page stays up so that you can prepare for the test; '
@@ -1306,7 +1328,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 <meta name="description" content="{e(desc)}">
 <meta name="google-site-verification" content="O2vsJPGBA8Wym576s4DJzFSBt_ttSa5kUs8Y2j0ErUU">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-STEM4RDFJD"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());(function(){{var a=false,d=false;try{{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}}catch(e){{}}gtag('set','user_properties',{{app_mode:a?'installed_app':'browser'}});var c={{app_mode:a?'installed_app':'browser'}};if(d)c.debug_mode=true;gtag('config','G-STEM4RDFJD',c);}})();</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());(function(){{var a=false,d=false;try{{a=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;d=/[?&]gadebug=1/.test(location.search)||sessionStorage.getItem('jj_gadebug')==='1';if(d)sessionStorage.setItem('jj_gadebug','1');}}catch(e){{}}gtag('set','user_properties',{{app_mode:a?'installed_app':'browser'}});var c={{app_mode:a?'installed_app':'browser'}};if(d)c.debug_mode=true;if(location.search&&/[?&]q=/.test(location.search))c.page_location=location.origin+location.pathname;gtag('config','G-STEM4RDFJD',c);}})();</script>
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -1329,11 +1351,11 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 <link rel="stylesheet" href="{root}assets/style.css?v={_ASSET_V}">
 {head_extra}
 </head>
-<body data-root="{root}">
+<body data-root="{root}"{" data-nolect=\"1\"" if not VIDEOS else ""}>
 <a class="skip" href="#main">Skip to main content</a>
 {appbar}<header class="top"><div class="wrap">
 <button type="button" class="appback" onclick="history.length>1?history.back():location.href='{root}start.html'" aria-label="Back">‹</button><a class="brand" href="{root}index.html" aria-label="Justujuu home">{LOGO}<span>Justujuu</span><small lang="ur">جستجو</small></a>
-<nav class="nav" aria-label="Main">{navs}</nav><details class="navmore"><summary aria-label="All sections">More ▾</summary><div class="navpanel">{navs_all}</div></details><a class="revlink srchlink" href="{root}search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
+<nav class="nav" aria-label="Main">{navs}</nav><details class="navmore"><summary aria-label="More: all sections">More ▾</summary><div class="navpanel">{navs_all}</div></details><a class="revlink srchlink" href="{root}search.html" title="Search all MCQs" aria-label="Search">🔍<span>Search</span></a><a class="revlink" href="{root}revision.html" title="My revision: daily challenge, saved questions and mistakes">📌<span>Revise</span><b id="revCount" hidden></b></a><a class="cta" id="authLink" href="{root}login.html">Log in</a>
 </div></header>
 {askbar}<main id="main">
 {closebar}{body}
@@ -1362,7 +1384,7 @@ def yt_band(compact=False):
 <div><h2>Watch lectures on Justujuu <span lang="ur" style="font-family:'Noto Nastaliq Urdu',serif;font-weight:400">جستجو</span></h2>
 <p>Free lectures on YouTube, free practice here. Our aim is simple: <b>a completely free educational and professional resource</b>. Watch the explanation, then practise the MCQs on this site.</p>
 <div class="btns"><a class="btn red" href="{YT_SUB}" target="_blank" rel="noopener">Subscribe</a><a class="btn ghost" href="{YT}" target="_blank" rel="noopener">Open channel</a><a class="btn wabtn" href="{WA}" target="_blank" rel="noopener">{WA_SVG} WhatsApp channel</a></div></div>
-<button type="button" class="ytbox" data-list="{YT_LIST}" aria-label="Play the latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
+<button type="button" class="ytbox" data-list="{YT_LIST}" aria-label="Play latest videos from Justujuu"><span><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>Play latest videos</span></button>
 </div></section>'''
 
 def jsonblob(o):
@@ -1451,7 +1473,7 @@ REVIEWED = {
 _CD_FILE = os.path.join(os.path.dirname(SRC_JSON), 'content_dates.json')
 CONTENT_DATES = json.load(open(_CD_FILE, encoding='utf-8')) if os.path.exists(_CD_FILE) else {}
 _CD_NEW = {}
-def _fmt_day(iso): d = _dt.date.fromisoformat(iso); return f'{d.day} {d:%B %Y}'
+def _fmt_day(iso): d = _dt.date.fromisoformat(iso[:10]); return f'{d.day} {d:%B %Y}'
 def content_date(s, t):
     key = s['name'] + '|' + t['name']
     if key in _CD_NEW: return _CD_NEW[key][1]
@@ -1465,7 +1487,8 @@ def review_line(s, t, up):
     chk = REVIEWED.get(s['name'])
     bits = [f'Last updated {_fmt_day(content_date(s, t))}']
     if chk: bits.append(f'answer keys and dated facts checked against sources on {chk}')
-    if any(q.get('ref') for q in t['qs']): bits.append('references are given under the answers')
+    _nr = sum(1 for q in t['qs'] if q.get('ref'))   # audit J14: say exactly how many answers carry a separate reference
+    if _nr: bits.append('a separate source reference is given under every answer' if _nr == len(t['qs']) else 'a separate source reference is given under some answers only (mostly dated facts and legal rules); other explanations may name their source in the text')
     return (f'<p class="revline">{e("; ".join(bits))}. <a href="{up}editorial-policy.html">How we check content</a> · '
             f'Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p>')
 # ---------- YouTube lectures by topic (owner, 24 Dec 2026, item 10) ----------
@@ -2654,19 +2677,19 @@ UPCOMING = [
   'phases': [('2026-12-13', 'Test on Sunday 13 December 2026 (registration closed; roll number slips from 4 December)'), ('2026-12-31', 'Result expected on 31 December 2026'), ('2027-03-31', 'Next HAT: 2027 dates to be announced by ETC (HAT is held about every quarter)')],
   'links': [('hat.html', 'HAT preparation'), ('exams/hec-hat-1.html', 'HAT-I mock'), ('exams/hec-hat-3.html', 'HAT-III mock')]},
  {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
-  'phases': [('2026-12-28', 'Last date to apply: Monday 28 December 2026 (24:00), online on etc.hec.gov.pk · results of the 15 November LAT: on etc.hec.gov.pk'), ('2027-01-31', 'LAT on Sunday 31 January 2027 (tentative); roll number slips on etc.hec.gov.pk'), ('2027-04-30', 'Next LAT: dates in ETC’s Test Calendar 2027 on etc.hec.gov.pk')],
+  'phases': [('2026-12-28', 'Last date to apply: Monday 28 December 2026 (24:00), online on etc.hec.gov.pk · result of the 15 November LAT was announced on 7 December (etc.hec.gov.pk)'), ('2027-01-31', 'LAT on Sunday 31 January 2027 (tentative); roll number slips on etc.hec.gov.pk'), ('2027-04-30', 'Next LAT: dates in ETC’s Test Calendar 2027 on etc.hec.gov.pk')],
   'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
  {'org': 'PPSC', 'title': 'PPSC Advertisement 14/2026: 266 posts', 'sub': 'Junior Clerks (Rawalpindi, Multan, Murree), Probation Officers, Accounts and Audit Officers, Assistants, Civil Defence Officers and more · mock tests ready', 'new': True,
   'phases': [('2027-01-01', 'Last date to apply: Friday 1 January 2027 (online on ppsc.gop.pk)'), ('2027-06-30', 'PPSC tests: schedules on ppsc.gop.pk')],
   'links': [('ppsc-jobs-advt-14-2026.html', 'All posts and how to apply'), ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock'), ('exams/ppsc-assistant-general-ability-2027.html', 'General Ability mock'), ('exams/ppsc-accounts-officer-2027.html', 'Accounts Officer mock')]},
  {'org': 'Punjab CNF', 'title': 'Punjab Counter Narcotics Force: 54 posts', 'sub': 'Sub-Inspector (IT/AI), Assistant Director (Legal), Deputy Director (IT/AI), Lady Constable, Junior Computer Operator, Driver, Cook and more · practice tests ready', 'new': True,
-  'phases': [('2027-01-03', 'Last date to apply: 2 January 2027 (support staff) and 3 January 2027 (officer posts), by post or by hand at CNF headquarters, Lahore'), ('2027-04-30', 'Tests and interviews in Lahore: schedule on punjabcnf.gop.pk')],
+  'phases': [('2027-01-02', 'Last date to apply: 2 January 2027 for support staff (officer posts until 3 January), by post or by hand at CNF headquarters, Lahore'), ('2027-01-03', 'Last date to apply: 3 January 2027 for officer posts (support staff closed on 2 January)'), ('2027-04-30', 'Tests and interviews in Lahore: schedule on punjabcnf.gop.pk')],
   'links': [('punjab-cnf-jobs-2027.html', 'All posts and how to apply'), ('exams/punjab-cnf-general-part-2027.html', 'General part practice'), ('exams/punjab-cnf-assistant-director-legal-2027.html', 'AD Legal law practice')]},
  {'org': 'BPSC', 'title': 'BPSC Advertisement 10/2026: 102 posts', 'sub': 'Head Nurse, Special Education Teacher, Speech Therapist, Pharmacist, Social Welfare Officer and more · preparation coming soon', 'new': True,
   'phases': [('2027-01-12', 'Last date to apply: Tuesday 12 January 2027 (online on bpsc.gob.pk)'), ('2027-06-30', 'BPSC tests: roll number slips on bpsc.gob.pk; preparation on Justujuu coming soon')],
   'links': [('bpsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
  {'org': 'SPSC', 'title': 'SPSC Advertisement 09/2026: 62 posts', 'sub': 'Law Officers, Planning Officers, Assistants, Clinical Psychologists and more · preparation coming soon', 'new': True,
-  'phases': [('2026-12-28', 'Last date to apply: 28 December 2026, 5:00 pm (online on spsc.gov.pk)'), ('2027-06-30', 'SPSC tests: schedule on spsc.gov.pk; preparation on Justujuu coming soon')],
+  'phases': [('2026-12-28T17:00', 'Last date to apply: 28 December 2026, 5:00 pm (online on spsc.gov.pk)'), ('2027-06-30', 'SPSC tests: schedule on spsc.gov.pk; preparation on Justujuu coming soon')],
   'links': [('spsc-jobs-advt-09-2026.html', 'All posts and how to apply')]},
  {'org': 'ECP', 'title': 'Assistant Election Commissioner (BS-17): 14 posts', 'sub': 'Election Commission of Pakistan · MCQ test (Elections Act 2017 20 marks) + English essay · age 18 to 30', 'new': True,
   'phases': [('2026-12-31', 'Last date to apply: 31 December 2026 (online on jobs.ecp.gov.pk)'), ('2027-06-30', 'Test and interview: the ECP will call short-listed candidates')],
@@ -2722,7 +2745,7 @@ if _gone: print('expired announcements left out:', '; '.join(_gone))
 for _u in UPCOMING + [dict(phases=[('2026-12-17', 'Last date')], links=[('kppsc-jobs-advt-10-2026.html', '')])]:
     if _u.get('phases') and _u['phases'][0][1].startswith('Last date'):
         for _h, _ in _u.get('links', []):
-            if _h.endswith('.html') and '/' not in _h and _h not in ('job-tests.html', 'exams.html'): JOB_CLOSE.setdefault(_h, _u['phases'][0][0])
+            if _h.endswith('.html') and '/' not in _h and _h not in ('job-tests.html', 'exams.html'): JOB_CLOSE.setdefault(_h, [d for d, m in _u['phases'] if m.startswith('Last date')][-1])
 def _cur_phase(u):
     """(index, message) of the stage that is current on the day of the build, or (None, None) once every stage is over."""
     today = _dt.date.today().isoformat()
@@ -2731,7 +2754,7 @@ def _cur_phase(u):
     return None, None
 def _applying(u):
     i, m = _cur_phase(u)
-    return i == 0 and m.startswith('Last date')
+    return bool(m) and m.startswith('Last date')
 def up_card(u):
     ph = '|'.join(f'{d}~{m}' for d, m in u['phases'])
     first = _cur_phase(u)[1] or u['phases'][-1][1]   # the stage on the day of the build; app.js keeps it current
@@ -2938,9 +2961,17 @@ for l, (lname, ldesc) in BL.LABELS.items():
     for sn, tn in keys: bysub.setdefault(sn, []).append(TOPIC[(sn, tn)][1])
     groups = ''.join(f'<div class="area"><h3>{e(sn)}</h3><div class="chips">' + ''.join(f'<a href="../{t["path"]}">{e(t["name"])}</a>' + (f'<a class="n" href="../{t["npath"]}">Notes</a>' if t['npath'] else '') for t in ts) + '</div></div>' for sn, ts in bysub.items())
     tps = []
+    _sk_seen = set()   # audit J29: the same question and answer from two subjects appears once in a skill test
     for sn, tn in keys:
         sj, t = TOPIC[(sn, tn)]
         qs = [q for q in t['qs'] if not q.get('img') and not q.get('local')]; srnd.shuffle(qs)
+        _qq = []
+        for q in qs:
+            _k = (re.sub(r'\s+', ' ', re.sub(r' \[[^\]]*\]$', '', q['q'])).strip().lower(), str(q['o'][q['a']]).strip().lower())
+            if _k in _sk_seen: continue
+            _sk_seen.add(_k); _qq.append(q)
+        qs = _qq
+        if not qs: continue
         tps.append({'name': t['name'], 'slug': t['slug'], 'url': t['path'], 'notes': bool(t['note']),
                     'qs': [_qrow(q) for q in qs[:80]]})
     open(os.path.join(PUB, 'data', f'skill-{l}.json'), 'w', encoding='utf-8').write(json.dumps({'name': lname, 'slug': 'skill-' + l, 'topics': tps}, ensure_ascii=False, separators=(',', ':')))
@@ -3553,6 +3584,13 @@ if LAT:
                    f'<a href="#lat-{slugify(a)}"><b>Recalled 2026 questions</b></a>{"".join(lchip(k) for k in more)}</div></td></tr>' for n, m, a, more, tip in LPARTS)
     topics_reported = ', '.join(LAT.get('essay_topics') or [])
     LAREA = {'Islamic Studies': 'Islamiat'}
+    # audit J18: the recalled questions here carry the same explanation as their copy in the LAT Past Questions topics
+    _lat_ex = {}
+    for _sj in data:
+        if _sj['name'] == 'LAT Past Questions':
+            for _t in _sj['topics']:
+                for _q in _t['qs']:
+                    if _q.get('ex'): _lat_ex[(_q['q'], str(_q['o'][_q['a']]))] = _q['ex']; _lat_ex.setdefault(('', str(_q['o'][_q['a']]), _q['q'][:30]), _q['ex'])
     qhtml, qn = '', 0
     for a in LAT['areas']:
         ur = ' lang="ur" dir="rtl"' if a['area'] == 'Urdu' else ''
@@ -3560,8 +3598,9 @@ if LAT:
         for q in a['qs']:
             qn += 1
             opts = ''.join(f'<button type="button" class="opt{" key" if j == q["a"] else ""}" data-i="{j}"><span class="bub">{"ABCD"[j]}</span><span dir="auto">{e(o)}</span></button>' for j, o in enumerate(q['o']))
-            qhtml += (f'<article class="mcq" id="q{qn}" data-a="{q["a"]}"{ur}><div class="qn"><span class="no">{qn}.</span><span dir="auto">{e(q["q"])}</span></div><p class="src">{e(q["src"])}</p>'
-                      f'<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}</p></article>')
+            _x = q.get('ex') or _lat_ex.get((q['q'], str(q['o'][q['a']]))) or _lat_ex.get(('', str(q['o'][q['a']]), q['q'][:30]), '')
+            qhtml += (f'<article class="mcq" id="q{qn}" data-a="{q["a"]}"{ur}{f" data-ex={chr(34)}{e(_x)}{chr(34)}" if _x else ""}><div class="qn"><span class="no">{qn}.</span><span dir="auto">{e(q["q"])}</span></div><p class="src">{e(q["src"])}</p>'
+                      f'<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{f"<span class={chr(34)}exw{chr(34)}>Explanation: {e(_x)}</span>" if _x else ""}</p></article>')
     qjump = ''.join(f'<a href="#lat-{slugify(a["area"])}">{e(LAREA.get(a["area"], a["area"]))}</a>' for a in LAT['areas'])
     # more practice for each part, drawn from the site's question bank (fixed selection, so the page stays the same between builds)
     BANKSEL = [('English', [(('English', 'Vocabulary: Synonyms and Antonyms'), 15), (('English', 'English Grammar'), 15), (('English', 'Grammar, Usage, Vocabulary, Idioms and Analogies'), 10)]),
@@ -3581,7 +3620,7 @@ if LAT:
                 bn += 1
                 opts = ''.join(f'<button type="button" class="opt{" key" if j == q["a"] else ""}" data-i="{j}"><span class="bub">{"ABCD"[j]}</span><span dir="auto">{e(o)}</span></button>' for j, o in enumerate(q['o']))
                 exw = f'<span class="exw">Explanation: {e(q["ex"])}</span>' if q.get('ex') else ''
-                bhtml += (f'<article class="mcq" id="b{bn}" data-a="{q["a"]}"{ur}><div class="qn"><span class="no">{bn}.</span><span dir="auto">{e(q["q"])}</span></div>'
+                bhtml += (f'<article class="mcq" id="b{bn}" data-a="{q["a"]}"{ur}{f" data-ex={chr(34)}{e(q[chr(101)+chr(120)])}{chr(34)}" if q.get("ex") else ""}><div class="qn"><span class="no">{bn}.</span><span dir="auto">{e(q["q"])}</span></div>'
                           f'<div class="opts">{opts}</div><p class="ans" dir="auto">Answer: {"ABCD"[q["a"]]}) {e(q["o"][q["a"]])}{exw}</p></article>')
         bhtml += '<p class="more">More ' + e(part) + ' practice: ' + ', '.join(f'<a href="{TOPIC[k][1]["path"]}">{e(TOPIC[k][1]["name"])}</a>' for k, n in picks) + '</p>'
     bjump = ''.join(f'<a href="#bank-{slugify(p_)}">{e(p_)}</a>' for p_, _ in BANKSEL)
@@ -3591,7 +3630,7 @@ if LAT:
 <section class="band"><div class="wrap"><div class="facts">
 <div class="fact"><span>Eligibility</span><b>12 years of education, any discipline</b></div><div class="fact"><span>Part I</span><b>75 MCQs, 100 minutes</b></div>
 <div class="fact"><span>Part II</span><b>Essay 15 + personal statement 10, 40 minutes</b></div><div class="fact"><span>Pass mark</span><b>50 out of 100</b></div>
-<div class="fact"><span>Last test</span><b>15 November 2026; results on etc.hec.gov.pk</b></div><div class="fact"><span>Next test</span><b>Sunday 31 January 2027 (tentative)</b></div><div class="fact"><span>Apply by</span><b>Monday 28 December 2026, online on etc.hec.gov.pk</b></div></div>
+<div class="fact"><span>Last test</span><b>15 November 2026; result announced 7 December 2026 (etc.hec.gov.pk)</b></div><div class="fact"><span>Next test</span><b>Sunday 31 January 2027 (tentative)</b></div><div class="fact"><span>Apply by</span><b>Monday 28 December 2026, online on etc.hec.gov.pk</b></div></div>
 <p class="note">Test pattern from HEC's Content Weightages for the LAT. ETC holds the LAT several times a year; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for registration and dates.</p></div></section>
 <section class="band soft"><div class="wrap"><h2>Part I: 75 MCQs, part by part</h2>
 <table class="stack"><thead><tr><th>Part</th><th class="num">MCQs</th><th>Practise</th></tr></thead><tbody>{prow}</tbody></table>
@@ -3694,12 +3733,15 @@ write('feedback.html', page('feedback.html', 'Feedback | Justujuu', 'Tell Justuj
 <form name="feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="fbform" action="feedback.html">
 <input type="hidden" name="form-name" value="feedback"><input type="hidden" name="page" value="site">
 <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+<label>What is this about?<select name="kind" id="fbkind"><option value="feedback">Feedback about the site</option><option value="privacy">Privacy or account request (private, never published)</option></select></label>
 <label>Your name (optional)<input type="text" name="name" maxlength="60" autocomplete="name"></label>
 <label>Which part of the site?<select name="section"><option value="">Choose</option><option>MCQs and tests</option><option>Past papers</option><option>Study notes</option><option>CSS English</option><option>Law and LAW-GAT</option><option>Exams and announcements</option><option>Something else</option></select></label>
 <label>How useful is Justujuu for you?<select name="rating"><option value="">Choose</option><option>5: Excellent</option><option>4: Good</option><option>3: Fair</option><option>2: Needs work</option><option>1: Poor</option></select></label>
 <label>Your feedback<textarea name="message" rows="5" maxlength="2000" required></textarea></label>
-<label class="chk"><input type="checkbox" name="may_publish" value="yes"> You may show my feedback on the site (after approval)</label>
+<label class="chk" id="fbpub"><input type="checkbox" name="may_publish" value="yes"> You may show my feedback on the site (after approval)</label>
+<p class="note" id="fbpriv" hidden>Privacy and account requests are read only by the site owner and are never published. To delete your account yourself, log in and use <b>Delete my account</b> on <a href="account.html">My results</a>.</p>
 <div class="btns"><button type="submit" class="btn red">Send feedback</button></div><p class="fbmsg note" role="status"></p></form></div></section>
+<script>(function(){{var k=document.getElementById('fbkind');if(!k)return;var f=k.form,p=document.getElementById('fbpub'),n=document.getElementById('fbpriv');function u(){{var pr=k.value==='privacy';p.hidden=pr;n.hidden=!pr;if(pr)f.may_publish.checked=false;}}k.addEventListener('change',u);if(location.hash==='#private'){{k.value='privacy';u();}}}})();</script>
 <script>document.querySelectorAll('form.fbform').forEach(f=>f.addEventListener('submit',async ev=>{{ev.preventDefault();const m=f.querySelector('.fbmsg'),b=f.querySelector('button[type=submit]');if(!f.message.value.trim()){{m.textContent='Please write your feedback first.';return}}b.disabled=true;m.textContent='Sending…';try{{const r=await fetch('/',{{method:'POST',headers:{{'Content-Type':'application/x-www-form-urlencoded'}},body:new URLSearchParams(new FormData(f)).toString()}});if(!r.ok)throw 0;f.reset();m.textContent='Thank you! Your feedback has been sent. If you allowed it, it may appear here after approval.'}}catch(e){{m.textContent='Sorry, your feedback could not be sent just now. Please try again later.'}}b.disabled=false}}));</script>
 <section class="band" id="report-help"><div class="wrap" style="max-width:820px"><h2>Found a mistake in a question?</h2><p>Every question on Justujuu has a <b>⚑ Report a mistake</b> button under it. Tap it, say what is wrong (a source helps), and send. We check each report against a source and correct the question.</p></div></section>
 <form name="report" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="question"><input name="options"><input name="answer"><input name="page"><input name="topic"><textarea name="problem"></textarea><input name="name"><input name="bot-field"></form>
@@ -3719,13 +3761,18 @@ def tbl(head, rows, cls='stack'):
     lab = [e(re.sub(r'<[^>]+>', '', h)) for h in head]   # mobile: each cell shows its column name (.stack td::before)
     tr = ''.join('<tr>' + ''.join(f'<td data-l="{lab[i] if i < len(lab) else ""}">{c}</td>' for i, c in enumerate(r)) + '</tr>' for r in rows)
     return f'<table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table>'
-CSS_BASIC = [('Conducting authority', 'FPSC'), ('Qualification', 'Bachelor degree (Second Division)'), ('Age', '21–30 years'), ('Age relaxation', '2 years for specified categories'),
-             ('Maximum attempts', '3'), ('Cut-off date', '31 December of preceding year'), ('Nationality', 'Pakistani'), ('Appointment', 'BS-17')]
+CSS_BASIC = [('Conducting authority', 'FPSC'), ('Qualification', 'Bachelor degree, second division or grade C (exceptions below)'), ('Age', '21–30 years'), ('Age relaxation', '2 years for specified categories'),
+             ('Maximum attempts', '3'), ('Cut-off date', '31 December of preceding year'), ('Nationality', 'Pakistani, or nationality from Jammu and Kashmir'), ('Appointment', 'BS-17')]
 css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › At a glance</p>
 <h1>CSS Examination: At a Glance</h1><p>Everything about the Central Superior Services exam on one page: eligibility, stages, papers, passing marks, groups and merit.</p>
 <div class="btns"><a class="btn red" href="css-written.html">Written exam 2027: 7-week plan</a><a class="btn ghost" href="css-syllabus.html">Full CSS syllabus</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
 <div class="chips" style="margin-top:14px"><a href="#basic">Requirements</a><a href="#stages">Stages</a><a href="#mpt">MPT</a><a href="#written">Written exam</a><a href="#passing">Passing marks</a><a href="#groups">Groups</a><a href="#facts">Other facts</a></div></div></section>
-<section class="band" id="basic"><div class="wrap prose" style="max-width:1000px"><h2>1. Basic requirements</h2><div class="facts">{"".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in CSS_BASIC)}</div></div></section>
+<section class="band" id="basic"><div class="wrap prose" style="max-width:1000px"><h2>1. Basic requirements</h2><div class="facts">{"".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in CSS_BASIC)}</div>
+<div class="sumbox" style="margin-top:14px"><p><b>Exceptions in the rules (FPSC CSS Competitive Examination Rules 2019, Rules 8 to 10):</b></p><ul>
+<li><b>Degree:</b> a third division or grade D bachelor's degree is accepted if you hold a higher division or grade in a master's degree (Rule 8(3)). A foreign degree needs an HEC equivalence certificate (Rule 8(1)). If your degree is not yet issued by the cut-off date, a certificate from your university that you passed by that date is accepted, and the degree must be produced before the final result (Rule 8(2)).</li>
+<li><b>Nationality:</b> a citizen of Pakistan, or a person who derives nationality from the State of Jammu and Kashmir (Rule 9(1)), with a certificate from the Kashmir Affairs side as Rule 10(2) requires. A candidate married to a foreign national needs the Federal Government's prior permission (Rule 9(2)).</li>
+<li><b>Domicile:</b> a domicile certificate is required; candidates from Azad Kashmir must send their domicile and permanent residence certificates with the application, not later (Rule 10).</li></ul>
+<p class="note">Read the rules themselves before you apply: <a href="https://fpsc.gov.pk/assets/media/2024-08-23-11-18-12-Final_Approved_Rules_CE-2019_and_onwards.pdf" target="_blank" rel="noopener">CSS Competitive Examination Rules 2019 (FPSC, PDF)</a>.</p></div></div></section>
 <section class="band soft" id="stages"><div class="wrap prose"><h2>2. Examination stages</h2>
 <ol class="steps"><li>MPT (screening test)</li><li>Written examination</li><li>Medical examination</li><li>Psychological assessment</li><li>Viva voce (interview)</li><li>Allocation</li></ol></div></section>
 <section class="band" id="mpt"><div class="wrap prose"><h2>3. MPT (screening test)</h2>
@@ -5504,11 +5551,17 @@ gk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb">
 <div class="btns"><a class="btn red" href="exams/ppsc-pms-general-knowledge.html">Take a full GK mock</a><a class="btn ghost" href="#plan">See the 5-week plan</a><a class="btn ghost" href="pms-syllabus.html#gk">GK syllabus</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Why prepare PMS GK on Justujuu</h2><div class="gkwhy light">
 <div><b>Built on PPSC's outline</b><span>Every section (a) to (k) of the GK syllabus, topic by topic, in PPSC's order.</span></div>
-<div><b>Notes first, then MCQs</b><span>Short study notes for each topic, followed by practice MCQs with answers.</span></div>
+<div><b>Notes first, then MCQs</b><span>Study notes or a quick-revision sheet for most topics, followed by practice MCQs with answers.</span></div>
 <div><b>Up to date</b><span>Pakistan's 2026 current affairs, checked against news reports, and world issues explained in plain words.</span></div>
 <div><b>Real PMS papers</b><span>GK questions from PMS papers 2005 to 2026, to see how PPSC asks.</span></div>
 <div><b>Exam-style mocks</b><span>100 MCQs like the real paper, with a section-wise analysis that shows where to revise.</span></div>
 <div><b>Completely free</b><span>No fees, no sign-up needed to practise; works on your phone.</span></div></div></div></section>
+<section class="band" id="late"><div class="wrap"><div class="sumbox"><p><b>Starting late? A plan from today</b> (<span data-countdown="2027-01-10">a few days left</span>)</p><ol>
+<li><b>Today:</b> take one full <a href="exams/ppsc-pms-general-knowledge.html">GK mock</a> (100 MCQs, 90 minutes) and read its section-by-section analysis.</li>
+<li><b>Every day after that:</b> revise your two weakest sections from the analysis (notes first, then a 25-question topic test), and do the <a href="revision.html#daily">daily challenge</a> and your due mistakes.</li>
+<li><b>Every fourth day:</b> another full mock under time, to see whether the weak sections have moved.</li>
+<li><b>Current affairs and Pakistan Studies</b> carry the most marks (sections (a) and (h)): give them a little time every day, whatever the analysis says.</li>
+<li><b>Last two days:</b> only your mistakes list and the quick-revision sheets; no new topics. Check PPSC's notice for the final date and your roll number slip.</li></ol></div></div></section>
 <section class="band soft" id="plan"><div class="wrap"><h2>Your 5-week plan to 10 January</h2><p class="note">Every day: read the notes for one or two topics (about an hour), then do their MCQs, then a 25-question topic test. Every Sunday: one full 100-MCQ GK mock.</p>{gk_rows}</div></section>
 <section class="band soft" id="offline"><div class="wrap"><h2>Practise without internet</h2><p>Save this page, the GK mock and every topic linked above on your phone (about {{PACKMB}} MB). Then practise on the bus or when the signal drops. Saved pages refresh themselves the next time you are online.</p>
 <div class="btns"><button type="button" class="btn red" data-offline-pack="main">Save PMS GK for offline</button><a class="btn ghost" href="app.html">Install the Justujuu app</a></div><p class="note" data-offline-status></p></div></section>
@@ -5609,6 +5662,11 @@ csw_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <p class="wupd"><span data-countdown="2027-01-27">Coming soon</span> · FPSC schedule for CE-2027</p>
 <div class="btns"><a class="btn red" href="#plan">See the 7-week plan</a><a class="btn ghost" href="english.html">CSS English module</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
 <div class="chips" style="margin-top:14px"><a href="#plan">7-week plan</a><a href="#papers">Paper by paper</a><a href="#optional">Optional subjects</a><a href="#day">Exam days</a></div></div></section>
+<section class="band" id="late"><div class="wrap"><div class="sumbox"><p><b>Starting late? A plan from today</b> (<span data-countdown="2027-01-27">a few days left</span>)</p><ol>
+<li><b>Today:</b> take the <a href="english/diagnostic.html">English diagnostic</a> and one 20-MCQ practice for each compulsory paper (<a href="exams/css-general-science-ability.html">GSA</a>, <a href="exams/css-current-affairs.html">Current Affairs</a>, <a href="exams/css-pakistan-affairs.html">Pakistan Affairs</a>, <a href="exams/css-islamic-studies.html">Islamic Studies</a>) to see where you stand.</li>
+<li><b>Every day:</b> one essay outline or precis (English papers carry the 40% hurdles), one weak compulsory topic and one optional-subject section.</li>
+<li><b>Every fourth day:</b> write one full answer under time for each paper you sit first in the date sheet.</li>
+<li><b>Last three days:</b> your mistakes list, the quick-revision sheets and the outlines you have already written; no new topics. Follow FPSC's date sheet and admission certificate.</li></ol></div></div></section>
 <section class="band"><div class="wrap"><h2>The written exam in brief</h2><div class="facts">
 <div class="fact"><span>Starts</span><b>Wed 27 January 2027 (tentative)</b></div><div class="fact"><span>Who sits</span><b>MPT passers who applied</b></div>
 <div class="fact"><span>Total marks</span><b>1,200</b></div><div class="fact"><span>Compulsory</span><b>6 papers, 600 marks</b></div>
@@ -5634,7 +5692,7 @@ write('css-written.html', page('css-written.html', 'CSS 2027 Written Exam (tenta
 WORLD = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'world.json'), encoding='utf-8'))
 def wdate(d):
     import datetime as _dt
-    x = _dt.date.fromisoformat(d); return f'{x.day} {x.strftime("%B %Y")}'
+    x = _dt.date.fromisoformat(d[:10]); return f'{x.day} {x.strftime("%B %Y")}'
 W_ICON = {'World': '🌐', 'Middle East': '🕌', 'Europe': '🌍', 'Pakistan': '🇵🇰', 'Environment': '🌱'}
 def w_card(it, root=''):
     return f'<a class="card wcard" href="{root}world/{it["slug"]}.html"><span class="wcat">{e(it["cat"])} · {wdate(it["date"])}</span><h3>{e(it["title"])}</h3><p>{e(it["summary"].split(". ")[0].rstrip("."))}.</p></a>'
@@ -5722,7 +5780,9 @@ write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Jus
 <h2>Essay examiner</h2><p>When the Essay examiner is switched on and you ask for feedback, the text you submit (your essay, outline, precis or answer) is sent through our server to an artificial-intelligence service run by Anthropic, which writes the feedback. Our server passes the text on and does not keep a copy. Anthropic processes it under its own privacy terms and may keep it for a limited period for safety checks. The marks and feedback are then saved with your progress, in your browser or in your account. Do not put your name, roll number, phone number or other personal details in an essay.</p>
 <h2>Saved in your browser</h2><p>Saved questions, your mistakes list, the daily challenge streak and, until you make an account, your results are kept only in your own browser. Clearing your browser data removes them.</p>
 <h2>Cookies and advertising</h2><p>The site uses your browser's storage to keep you logged in. If we show advertisements in the future, ad providers such as Google may use cookies to show relevant ads, and this policy will be updated.</p>
-<h2>Deleting your data and other requests</h2><p>To delete your account, results or essay feedback, or to ask what we hold about you, write to us through the <a href="feedback.html">Feedback page</a>. Messages sent there go privately to the site owner and are not published. Give the email address of your account so that we can find it. You can also reach us through our <a href="{YT}" target="_blank" rel="noopener">YouTube channel</a>.</p></div></section>''', 'about'))
+<h2>Reports of mistakes</h2><p>When you use “Report a mistake” or “Report an error in these notes”, the question or page, the problem you describe and the name you give (if any) are sent to two places at once, so that a report is not lost: our Firebase database and Netlify Forms (our web host). Both copies carry the same question ID. The team reads them to correct the site; reports are not published, and we delete them from both places once they are dealt with or after twelve months, whichever comes first. Do not put personal details in a report.</p>
+<h2>Searching the site</h2><p>Your search words stay in your browser and in the page address. Visitor statistics receive only the kind of search (one word, several words or a question ID) and the number of results, never the words you typed.</p>
+<h2>Deleting your data and other requests</h2><p>To delete your account and everything saved in it, log in and use <b>Delete my account</b> on <a href="account.html">My results</a>. To ask what we hold about you or for any other privacy request, use the <a href="feedback.html#private">Feedback page</a> and choose <b>Privacy or account request</b>: those messages go privately to the site owner and are never published, whatever else the form offers. Give the email address of your account so that we can find it. You can also reach us through our <a href="{YT}" target="_blank" rel="noopener">YouTube channel</a>.</p></div></section>''', 'about'))
 write('404.html', page('404.html', 'Page not found | Justujuu', 'Page not found.',
   '<section class="band pagehead"><div class="wrap"><h1>Page not found</h1><p>This page does not exist. Try the MCQs list or search.</p><div class="btns"><a class="btn red" href="/mcqs">All MCQs</a><a class="btn ghost" href="/search">Search</a></div></div></section>'))
 
@@ -5790,7 +5850,7 @@ DOOR_PH = {
  'law': [('2026-12-20', 'LAW-GAT test: Sunday 20 December 2026'), ('2026-12-31', 'LAW-GAT result: 31 December 2026'), ('2027-01-31', 'LAT: apply by 28 December; test Sunday 31 January 2027 (tentative)'), ('2027-06-30', 'Next LAW-GAT and LAT: dates in ETC’s Test Calendar 2027')],
  'hec': [('2026-12-20', 'LAW-GAT test: Sunday 20 December 2026'), ('2026-12-31', 'LAW-GAT and HAT results: 31 December 2026'), ('2027-01-31', 'LAT: apply by 28 December; test Sunday 31 January 2027 (tentative)'), ('2027-06-30', 'Next tests: dates in ETC’s Test Calendar 2027')],
 }
-_JOBCLOSE = [u['phases'][0][0] for u in UPC['jobs'] if u['phases'][0][1].startswith('Last date')]
+_JOBCLOSE = [[d for d, m in u['phases'] if m.startswith('Last date')][-1] for u in UPC['jobs'] if u['phases'][0][1].startswith('Last date')]
 _JOBN = sum(1 for u in UPC['jobs'] if _applying(u))
 def _jobs_line(n): return f'{n} job{"s" if n != 1 else ""} open for applications' if n else 'Prepare for upcoming job tests'
 def xdoor(cls, href, ic, name, line, stat):
@@ -5842,7 +5902,7 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 </div></div></section>
 <section class="band"><div class="wrap"><h2>More ways to study</h2>
 <div class="tiles">
-<a class="tile t-eng" href="notes.html"><b>Study notes</b><span>Short notes for every topic</span></a>
+<a class="tile t-eng" href="notes.html"><b>Study notes</b><span>Notes for most topics, by subject</span></a>
 <a class="tile t-econ" href="pakistan-economy-statistics.html"><b>📊 Economy in numbers <span class="new">NEW</span></b><span>Pakistan’s key figures, 2025-26</span></a>
 <a class="tile t-past" href="past-papers.html"><b>Past papers</b><span>PMS GK 2005–2026 and CSS papers</span></a>
 <a class="tile t-sc" href="skills.html"><b>Practise by skill</b><span>One skill, such as analogies, across all subjects</span></a>
@@ -5959,6 +6019,16 @@ jobs_body = _corner_head('Other exams and job tests', 'Other exams and job tests
 </div>
 <section class="band"><div class="wrap"><h2>Looking for something else?</h2><div class="xdoors">{DOORS.replace(DOORS[DOORS.index("<a class=\"xdoor x-job"):DOORS.index("<a class=\"xdoor x-law")], "")}</div></div></section>
 {wa_band()}"""
+# audit J50: advertisements whose last date has passed stay reachable from the jobs area, in a dated list
+_arch = sorted(((d, h) for h, d in JOB_CLOSE.items() if d[:10] < _dt.date.today().isoformat() and os.path.exists(os.path.join(PUB, h))), reverse=True)
+def _arch_title(h):
+    try: t = re.search(r'<title>(.*?)</title>', open(os.path.join(PUB, h), encoding='utf-8').read()).group(1)
+    except Exception: t = h
+    return html.unescape(t.split(' | ')[0])
+if _arch:
+    jobs_body = jobs_body.replace('<section class="band" id="ytband"', '<section class="band" id="ytband"', 1)
+    jobs_body += ('<section class="band soft" id="archive"><div class="wrap"><h2>Earlier advertisements (applications closed)</h2><p class="note">These pages stay up so that you can prepare for the tests; each shows its own closing date.</p><ul>'
+                  + ''.join(f'<li><a href="{h}">{e(_arch_title(h))}</a> · last date was {_fmt_day(d)}</li>' for d, h in _arch) + '</ul></div></section>')
 write('job-tests.html', page('job-tests.html', 'Job Tests 2026: Applications Open and Test Preparation (PPSC, FPSC, KPPSC, SPSC, BPSC, NTS) | Justujuu',
       'Government job tests in Pakistan: jobs with applications open now, and jobs whose last date has passed with mock tests and notes to prepare for the test.', jobs_body, 'jobs'))
 
@@ -6147,7 +6217,7 @@ cal_body = _corner_head('Exam calendar', 'Exam calendar',
     'Every last date to apply, test date and result date on Justujuu, nearest first. Stages with no fixed date yet are listed at the end. A row disappears by itself when its date has passed.',
     '<a class="btn red" href="job-tests.html#open">Jobs open for applications</a><a class="btn ghost" href="exams.html">All mock tests</a>') + f"""
 <section class="band"><div class="wrap"><div class="scroll"><table class="stack calt"><thead><tr><th>Date</th><th>Exam</th><th>What happens</th></tr></thead><tbody>{_cal_rows}</tbody></table></div>{DATE_NOTE}</div></section>
-<script>(function(){{var t=new Date(Date.now()+5*36e5).toISOString().slice(0,10);document.querySelectorAll('.calt tr[data-date]').forEach(function(r){{var d=r.dataset.date;if(!r.hasAttribute('data-tba')&&d<t){{r.remove();return}}var s=r.querySelector('[data-left]');if(s&&s.dataset.left){{var n=Math.round((Date.parse(d)-Date.parse(t))/864e5);s.textContent=n===0?'Today':n===1?'Tomorrow':n+' days left';}}}});}})();</script>
+<script>(function(){{var now=Date.now(),t=new Date(now+5*36e5).toISOString().slice(0,10);document.querySelectorAll('.calt tr[data-date]').forEach(function(r){{var d=r.dataset.date,end=d.length>10?Date.parse(d+':00+05:00'):Date.parse(d+'T23:59:59+05:00');if(!r.hasAttribute('data-tba')&&end<now){{r.remove();return}}var s=r.querySelector('[data-left]');if(s&&s.dataset.left){{var n=Math.round((Date.parse(d.slice(0,10))-Date.parse(t))/864e5);s.textContent=n===0?(d.length>10?'Today, until '+d.slice(11):'Today'):n===1?'Tomorrow':n+' days left';}}}});}})();</script>
 {wa_band()}"""
 write('exam-calendar.html', page('exam-calendar.html', 'Exam Calendar 2026-27: Last Dates, Test Dates and Results (PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, HEC) | Justujuu',
       'All upcoming exam dates in one place: last dates to apply, test dates and result dates for PMS, CSS, PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, LAW-GAT, LAT and HAT.', cal_body, 'cal'))
@@ -6281,11 +6351,14 @@ write('app.html', page('app.html', 'PMS GK in your pocket: the free Justujuu app
 <details><summary>Is it only for PMS GK?</summary><p>No. Everything on Justujuu is in the app: CSS, CSS English, LAW-GAT, LAT, HAT, Supreme Court jobs, past papers and more. PMS GK is simply at the front while that paper is coming up.</p></details>
 </div></section>
 ''' + yt_band(True), 'home', urdu=True, og='assets/promo/app-share.jpg'))
-write('offline.html', page('offline.html', 'You are offline | Justujuu', 'This page is not saved on your phone yet.',
+_offline_html = page('offline.html', 'You are offline | Justujuu', 'This page is not saved on your phone yet.',
   '''<section class="band pagehead"><div class="wrap"><h1>You are offline</h1><p>This page has not been saved on your phone yet. Open it once when you have internet and it will work offline after that.</p>
 <div class="btns"><a class="btn red" href="/pms-gk.html">PMS GK page</a><a class="btn ghost" href="/revision.html">My revision</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Saved on this phone</h2><div class="offlist" id="offlist"><p class="note">Checking…</p></div></div></section>
-<script>(async()=>{const box=document.getElementById('offlist');try{const c=await caches.open('jj-run');const seen=new Set();const items=(await c.keys()).map(r=>new URL(r.url)).filter(u=>u.origin===location.origin&&/(\\.html|\\/)$/.test(u.pathname)&&!/offline|login|account/.test(u.pathname)&&!seen.has(u.pathname)&&seen.add(u.pathname)).map(u=>{const n=decodeURIComponent(u.pathname.split('/').filter(Boolean).pop()||'home').replace('.html','').replace(/-/g,' ');return '<a href="'+u.pathname+'">'+n.charAt(0).toUpperCase()+n.slice(1)+'</a>'});box.innerHTML=items.length?items.join(''):'<p class="note">Nothing saved yet.</p>'}catch(e){box.innerHTML='<p class="note">Saved pages are not available in this browser.</p>'}})();</script>''', 'home'))
+<script>(async()=>{const box=document.getElementById('offlist');try{const c=await caches.open('jj-run');const seen=new Set();const items=(await c.keys()).map(r=>new URL(r.url)).filter(u=>u.origin===location.origin&&(/(\\.html|\\/)$/.test(u.pathname)||!/\\.[a-z0-9]+$/i.test(u.pathname))&&!/offline|login|account/.test(u.pathname)&&!seen.has(u.pathname)&&seen.add(u.pathname)).map(u=>{const n=decodeURIComponent(u.pathname.split('/').filter(Boolean).pop()||'home').replace('.html','').replace(/-/g,' ');return '<a href="'+u.pathname+'">'+n.charAt(0).toUpperCase()+n.slice(1)+'</a>'});box.innerHTML=items.length?items.join(''):'<p class="note">Nothing saved yet.</p>'}catch(e){box.innerHTML='<p class="note">Saved pages are not available in this browser.</p>'}})();</script>''', 'home')
+# The worker serves this page for any address that is not saved, also two folders deep (/exams/…): <base href="/"> keeps its styles,
+# scripts and links working there (audit J24).
+write('offline.html', _offline_html.replace('<head>', '<head><base href="/">', 1))
 
 def _pack_mb():   # size of the PMS GK offline pack, shown on its button
     h = open(os.path.join(PUB, 'pms-gk.html'), encoding='utf-8').read(); main = h.split('<main id="main">')[1].split('</main>')[0]
@@ -6314,7 +6387,7 @@ for _f in [sj['slug'] for sj in data] + (['past-papers'] if os.path.exists(os.pa
         _ti = len(_SI['t']); _SI['t'].append([_si, _t['name'], _t.get('url') or f"mcqs/{_d['slug']}/{_t['slug']}.html"])
         for _q in _t['qs']: _SI['q'].append([_ti, _q[0], _q[1], _q[2]])
 open(os.path.join(PUB, 'data', 'search-mcq.json'), 'w', encoding='utf-8').write(json.dumps(_SI, ensure_ascii=False, separators=(',', ':')))
-_SKIP = re.compile(r'^(start|offline|404|login|account|answer-desk|search)\b|^skills/')
+_SKIP = re.compile(r'^(start|offline|404|login|account|answer-desk|search)\b')
 _slug2name = {sj['slug']: sj['name'] for sj in data}
 _pages = []
 def _txt(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
@@ -6337,6 +6410,7 @@ for _root, _dirs, _files in os.walk(PUB):
         elif _rel.startswith('english/'): _k = 'n'
         elif _rel.startswith(('past-papers', 'css-past-papers')): _k = 'p'
         elif _rel.startswith('exams/'): _k = 'e'
+        elif _rel.startswith('skills/'): _k = 's'   # audit J42: the cross-subject skill pages are a result type of their own
         elif _rel.startswith('mcqs/') and _rel.count('/') == 2: _k = 't'
         else: _k = 'g'
         _sub = _slug2name.get(_rel.split('/')[1], '') if _rel.startswith('mcqs/') and _rel.count('/') >= 1 else ''
@@ -6358,8 +6432,26 @@ if _CD_NEW != CONTENT_DATES:
     json.dump(dict(sorted(_CD_NEW.items())), open(_CD_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print('content dates: changed topics', sum(1 for k, v in _CD_NEW.items() if CONTENT_DATES.get(k) != v))
 open(os.path.join(PUB, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /login\nSitemap: {DOMAIN}/sitemap.xml\n')
+# audit J47: each page's last-modified date changes only when its own content changes (a fingerprint of <main>, without the
+# asset versions, dates and review lines that every build rewrites), kept in source/data/page_dates.json (commit it).
+_PD_FILE = os.path.join(os.path.dirname(SRC_JSON), 'page_dates.json')
+_PD = json.load(open(_PD_FILE, encoding='utf-8')) if os.path.exists(_PD_FILE) else {}
+_PD_NEW, _today = {}, _dt.date.today().isoformat()
+def _page_day(u):
+    rel = u[len(DOMAIN) + 1:] or 'index'
+    f = os.path.join(PUB, rel + ('' if rel.endswith('.html') else '.html'))
+    try: h = open(f, encoding='utf-8').read()
+    except Exception: return _today
+    m = re.search(r'<main[^>]*>(.*)</main>', h, re.S); h = m.group(1) if m else h
+    h = re.sub(r'<p class="revline">.*?</p>|\?v=[0-9a-f]+|data-(countdown|days|close|closebar|phases|date)="[^"]*"', '', h, flags=re.S)
+    fp = _hl.md5(h.encode()).hexdigest()[:16]
+    old = _PD.get(rel)
+    day = old[1] if old and old[0] == fp else _today
+    _PD_NEW[rel] = [fp, day]
+    return day
 open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    ''.join(f'<url><loc>{u}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+    ''.join(f'<url><loc>{u}</loc><lastmod>{_page_day(u)}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+if _PD_NEW != _PD: json.dump(dict(sorted(_PD_NEW.items())), open(_PD_FILE, 'w', encoding='utf-8'), indent=0)
 
 # ---------- Firebase project files ----------
 json.dump({"hosting": {"public": "public", "cleanUrls": True, "trailingSlash": False, "ignore": ["firebase.json", "**/.*"],

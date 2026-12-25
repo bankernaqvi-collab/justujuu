@@ -173,16 +173,18 @@ const goLogin = () => { SS.set('jj_return', location.href); location.href = ROOT
 /* ---------- Dated exam cards: pick the current stage, count the days, hide finished exams ----------
    [data-upboard] holds cards (.up[data-phases]); "jobs" also sorts each job into Applications open / Prepare for the test.
    [data-phase-text] shows the current stage of its own data-phases; [data-jobcount] counts jobs still open for applications. */
+// A stage date is "YYYY-MM-DD" (the whole day, Pakistan time) or "YYYY-MM-DDTHH:MM" (that time, Pakistan time), e.g. SPSC's 5 pm closing.
+var endT = d => Date.parse(d.length > 10 ? d + ':00+05:00' : d + 'T23:59:59+05:00');
 {
   const now = Date.now();
   const phaseOf = el => {
-    const ps = el.dataset.phases.split('|').map(x => { const [d, m] = x.split('~'); return {t: new Date(d + 'T23:59:59').getTime(), m}; });
+    const ps = el.dataset.phases.split('|').map(x => { const [d, m] = x.split('~'); return {t: endT(d), d, m}; });
     const i = ps.findIndex(p => p.t >= now);
     return i < 0 ? null : Object.assign({i}, ps[i]);
   };
   $$('[data-phase-text]').forEach(el => { const p = phaseOf(el); if (p) el.textContent = p.m; });
   $$('[data-jobcount]').forEach(el => {
-    const n = el.dataset.jobcount.split('|').filter(d => d && new Date(d + 'T23:59:59').getTime() >= now).length;
+    const n = el.dataset.jobcount.split('|').filter(d => d && endT(d) >= now).length;
     el.textContent = n ? `${n} job${n === 1 ? '' : 's'} open for applications` : 'Prepare for upcoming job tests';
   });
   $$('[data-upboard]').forEach(board => {
@@ -191,12 +193,12 @@ const goLogin = () => { SS.set('jj_return', location.href); location.href = ROOT
       const cur = phaseOf(c);
       if (!cur) { c.remove(); return; }
       $('.up-when', c).textContent = cur.m;
-      const apply = cur.i === 0 && /^Last date/i.test(cur.m);
+      const apply = /^Last date/i.test(cur.m);
       const open = !/announced|progress/i.test(cur.m);
       const days = Math.floor((cur.t - now) / 864e5);
       const left = $('.left', c);
       if (left && open && days <= 120) {
-        left.textContent = days <= 0 ? (apply ? 'Last day to apply' : 'Today') : days === 1 ? (apply ? '1 day left to apply' : '1 day left') : `${days} days ${apply ? 'left to apply' : /starts|from/i.test(cur.m) ? 'to go' : 'left'}`;
+        left.textContent = days <= 0 ? (apply ? (cur.d.length > 10 ? 'Last day: until ' + cur.d.slice(11) : 'Last day to apply') : 'Today') : days === 1 ? (apply ? '1 day left to apply' : '1 day left') : `${days} days ${apply ? 'left to apply' : /starts|from/i.test(cur.m) ? 'to go' : 'left'}`;
         left.hidden = false;
       }
       // the home Key dates box is strictly by date (owner, 18 Dec 2026); other boards keep the pinned card first
@@ -252,7 +254,10 @@ if (list) {
   });
   const rs = $('#resetPractice');
   rs && rs.addEventListener('click', () => {
-    $$('.mcq', list).forEach(m => { m.classList.remove('done'); $$('.opt', m).forEach(o => o.classList.remove('right', 'wrong')); });
+    // audit J28: reset everything together: marks, the per-question "already logged" flag, the reveal state and its button
+    $$('.mcq', list).forEach(m => { m.classList.remove('done'); delete m.dataset.logged; $$('.opt', m).forEach(o => o.classList.remove('right', 'wrong')); });
+    list.classList.remove('reveal');
+    if (rv) { rv.textContent = 'Show all answers'; rv.setAttribute('aria-pressed', 'false'); }
     c = w = 0; upd();
   });
   upd();
@@ -373,6 +378,10 @@ function Test(mount, pool, meta) {
       <div class="choice" role="group" aria-labelledby="lbt" data-k="t">${timers.map(([v, l]) => `<button type="button" data-v="${v}" aria-pressed="${v === opts.t}">${l}</button>`).join('')}</div>
       <div class="btns"><button class="btn red" type="button" id="tStart">Start test</button></div>
       <p class="note" id="tLogin" style="margin-top:12px"></p></div>`;
+    const sv = loadRun();
+    if (sv) mount.insertAdjacentHTML('afterbegin', `<div class="warn" id="tResume"><b>You have an unfinished test here</b> (${sv.ans.filter(x => x >= 0).length} of ${sv.qs.length} answered${sv.limit ? ', ' + fmtTime(sv.limit - (Date.now() - sv.t0) / 1000) + ' left' : ''}).
+      <div class="btns" style="margin-top:10px"><button type="button" class="btn red" id="tRes">Resume it</button><button type="button" class="btn ghost" id="tDis">Discard it</button></div></div>`);
+    if (sv) { $('#tRes', mount).onclick = () => resume(sv); $('#tDis', mount).onclick = () => { clearRun(); $('#tResume', mount).remove(); }; }
     $$('.choice', mount).forEach(g => g.addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
       opts[g.dataset.k] = +b.dataset.v;
@@ -383,13 +392,32 @@ function Test(mount, pool, meta) {
     if (!authHooked) { authHooked = true; Store.onAuth(hook); } else hook(Store.user);
   }
 
+  // audit J30: an unfinished test is kept in this browser (order, answers, position, timer) so it can be resumed after leaving the page
+  const RUNKEY = 'jj_run_' + location.pathname;
+  function saveRun() { try { if (tick) localStorage.setItem(RUNKEY, JSON.stringify({qs, ans, idx, t0, limit, l: opts.l, ts: Date.now()})); } catch (e) {} }
+  function clearRun() { try { localStorage.removeItem(RUNKEY); } catch (e) {} }
+  function loadRun() {
+    try {
+      const s = JSON.parse(localStorage.getItem(RUNKEY) || 'null');
+      if (!s || !Array.isArray(s.qs) || !s.qs.length) return null;
+      if ((s.limit && Date.now() - s.t0 > s.limit * 1000) || Date.now() - s.ts > 3 * 864e5) { clearRun(); return null; }   // timed out, or older than three days
+      return s;
+    } catch (e) { return null; }
+  }
+  function resume(s) {
+    qs = s.qs; ans = s.ans; idx = s.idx || 0; t0 = s.t0; limit = s.limit || 0; opts.l = s.l || 0; confirming = false;
+    practice && practice.classList.add('hide');
+    addEventListener('beforeunload', guard);
+    tick = setInterval(() => { timer(); }, 1000);
+    show('q'); mount.scrollIntoView({block: 'start'});
+  }
   function start(list) {
     qs = list.map(q => mixOpts(q, meta.ur)); ans = new Array(qs.length).fill(-1); idx = 0; t0 = Date.now(); confirming = false;
     limit = opts.t ? opts.t * qs.length : 0;
     practice && practice.classList.add('hide');
     addEventListener('beforeunload', guard);
     tick = setInterval(timer, 1000);
-    show(); mount.scrollIntoView({block: 'start'});
+    show(); saveRun(); mount.scrollIntoView({block: 'start'});
     ga('test_start', {test_type: ex ? (meta.practice ? 'mcq_practice' : 'mock') : 'topic_test', test_name: String(meta.title || '').slice(0, 100), questions: qs.length});
   }
   function stop() { clearInterval(tick); tick = null; removeEventListener('beforeunload', guard); }
@@ -399,15 +427,18 @@ function Test(mount, pool, meta) {
     if (limit) { el.textContent = fmtTime(limit - used) + ' left'; if (used >= limit) finish(true); }
     else el.textContent = fmtTime(used);
   }
-  function show() {
+  // audit J34: the student chooses whether a test moves on by itself after an answer; keyboard focus follows the question
+  let auto = true; try { auto = localStorage.getItem('jj_autoadv') !== '0'; } catch (e) {}
+  function show(focus) {
+    saveRun();
     const q = qs[idx], done = ans.filter(a => a >= 0).length;
     mount.innerHTML = `<div class="panel" ${meta.ur ? 'lang="ur"' : ''}>
-      <div class="tbar"><span>Question ${idx + 1} of ${qs.length}</span><span class="timer" aria-live="off"></span></div>
+      <div class="tbar"><span role="status">Question ${idx + 1} of ${qs.length}</span><label class="autoadv"><input type="checkbox" data-auto ${auto ? 'checked' : ''}> Next question after I answer</label><span class="timer" aria-live="off"></span></div>
       <div class="prog"><i style="width:${(done / qs.length) * 100}%"></i></div>
       ${meta.mixed && (q.g || q.t) ? `<p class="note">${esc(q.g || q.t)}</p>` : ''}
-      <div class="qn"><span class="no">${idx + 1}.</span><span dir="auto">${esc(q.q)}</span></div>
+      <div class="qn" tabindex="-1"><span class="no">${idx + 1}.</span><span dir="auto">${esc(q.q)}</span></div>
       ${q.img ? `<img class="qimg" src="${esc(q.img)}" alt="Diagram for this question">` : ''}
-      <div class="opts">${q.o.map((o, i) => `<button type="button" class="opt ${ans[idx] === i ? 'sel' : ''}" data-i="${i}"><span class="bub">${L[i]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
+      <div class="opts">${q.o.map((o, i) => `<button type="button" class="opt ${ans[idx] === i ? 'sel' : ''}" aria-pressed="${ans[idx] === i}" data-i="${i}"><span class="bub">${L[i]}</span><span dir="auto">${esc(o)}</span></button>`).join('')}</div>
       <div class="navrow"><button type="button" class="btn ghost" data-act="prev" ${idx ? '' : 'disabled'}>Previous</button>
       <button type="button" class="btn" data-act="next" ${idx < qs.length - 1 ? '' : 'disabled'}>Next</button></div>
       <div class="navrow" style="align-items:center"><span class="note">${done} of ${qs.length} answered</span><button type="button" class="btn red" data-act="submit">Submit test</button></div>
@@ -416,25 +447,28 @@ function Test(mount, pool, meta) {
       <details style="margin-top:16px"><summary>Jump to a question</summary>
       <div class="palette">${qs.map((_, i) => `<button type="button" data-go="${i}" class="${ans[i] >= 0 ? 'a' : ''} ${i === idx ? 'cur' : ''}" aria-label="Question ${i + 1}">${i + 1}</button>`).join('')}</div></details></div>`;
     timer();
+    if (focus === 'q') { const h = $('.qn', mount); h && h.focus({preventScroll: true}); }
+    else if (focus === 'sel') { const s = $('.opt.sel', mount); s && s.focus({preventScroll: true}); }
   }
+  mount.addEventListener('change', e => { if (e.target.matches('[data-auto]')) { auto = e.target.checked; try { localStorage.setItem('jj_autoadv', auto ? '1' : '0'); } catch (x) {} } });
   mount.addEventListener('click', e => {
     if (!tick) return;
     const o = e.target.closest('.opt'), b = e.target.closest('[data-act],[data-go]');
-    if (o) { ans[idx] = +o.dataset.i; show(); if (idx < qs.length - 1) setTimeout(() => { if (tick && idx < qs.length - 1 && ans[idx] >= 0) { idx++; show(); } }, 350); return; }
+    if (o) { ans[idx] = +o.dataset.i; show('sel'); if (auto && idx < qs.length - 1) setTimeout(() => { if (tick && idx < qs.length - 1 && ans[idx] >= 0) { idx++; show('q'); } }, 350); return; }
     if (!b) return;
-    if (b.dataset.go) { idx = +b.dataset.go; confirming = false; show(); return; }
+    if (b.dataset.go) { idx = +b.dataset.go; confirming = false; show('q'); return; }
     const act = b.dataset.act;
     if (act === 'prev' && idx) idx--;
     if (act === 'next' && idx < qs.length - 1) idx++;
     if (act === 'submit') { if (ans.includes(-1)) confirming = true; else return finish(); }
     if (act === 'yes') return finish();
     if (act === 'no') confirming = false;
-    show();
+    show(act === 'prev' || act === 'next' ? 'q' : '');
   });
 
   async function finish(timeUp) {
     const secs = Math.round((Date.now() - t0) / 1000);
-    stop();
+    stop(); clearRun();
     const correct = qs.filter((q, i) => ans[i] === q.a).length, skipped = ans.filter(a => a < 0).length, wrong = qs.length - correct - skipped;
     const raw = Math.round((correct / qs.length) * 100);
     // With negative marking the exam-style score is the headline; the raw count is shown under it.
@@ -670,17 +704,24 @@ window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, fri
 const sm = $('#searchmount');
 if (sm) {
   const inp = $('#sq'), out = $('#sres'), form = $('#sform');
-  const KINDS = [['', 'Everything'], ['m', 'MCQs'], ['n', 'Notes and lessons'], ['p', 'Past papers'], ['e', 'Mock tests'], ['t', 'Topic pages'], ['l', 'Lectures'], ['g', 'Other pages']];
-  const KN = {n: 'Notes', p: 'Past paper', e: 'Mock test', t: 'Topic', l: 'Lecture', g: 'Page'};
+  const KINDS = [['', 'Everything'], ['m', 'MCQs'], ['n', 'Notes and lessons'], ['p', 'Past papers'], ['e', 'Mock tests'], ['t', 'Topic pages'], ['s', 'Practise by skill'], ['l', 'Lectures'], ['g', 'Other pages']].filter(([k]) => k !== 'l' || !document.body.dataset.nolect);   // audit J41: no Lectures filter until lectures are indexed
+  const KN = {n: 'Notes', p: 'Past paper', e: 'Mock test', t: 'Topic', s: 'Skill practice', l: 'Lecture', g: 'Page'};
   const st = {k: '', s: '', x: false};
   const P0 = new URLSearchParams(location.search);
   if (P0.get('q')) inp.value = P0.get('q');
   if (P0.get('k')) st.k = P0.get('k');
+  if (P0.get('x') === '1') st.x = true;
+  const SLUG = {}, NAME = {};   // audit J43: the subject travels in the address as a stable slug
   sm.insertAdjacentHTML('afterbegin', `<div class="sfilt"><div class="choice" role="group" aria-label="What to search">${KINDS.map(([k, t]) => `<button type="button" data-sk="${k}" aria-pressed="${k === st.k}">${t}</button>`).join('')}</div>
     <label>Subject <select id="ssub"><option value="">All subjects</option></select></label>
-    <label class="sx"><input type="checkbox" id="sexact"> Exact words only</label></div>
+    <label class="sx"><input type="checkbox" id="sexact"${st.x ? ' checked' : ''}> Exact words only</label></div>
     <p class="note">Tip: put words in "quotes" to find an exact phrase; type a question ID such as JJ-1A2B3C4D5E6 to find that question.</p>`);
-  fetch(ROOT + 'data/syllabus.json').then(r => r.json()).then(d => { $('#ssub').insertAdjacentHTML('beforeend', d.map(([n]) => `<option>${esc(n)}</option>`).join('')); }).catch(() => {});
+  fetch(ROOT + 'data/syllabus.json').then(r => r.json()).then(d => {
+    d.forEach(([n, sl]) => { SLUG[n] = sl; NAME[sl] = n; });
+    $('#ssub').insertAdjacentHTML('beforeend', d.map(([n]) => `<option>${esc(n)}</option>`).join(''));
+    const want = NAME[P0.get('s') || ''];
+    if (want) { $('#ssub').value = want; st.s = want; if (inp.value.trim() && typeof run === 'function') run(); }
+  }).catch(() => {});
   let M = null, PG = null, VOC = null;
   const loadM = () => M || (M = fetch(ROOT + 'data/search-mcq.json').then(r => r.json()).then(d => {
     const cnt = {}; return d.q.map(([ti, q, o, a]) => { const t = d.t[ti], n = cnt[ti] = (cnt[ti] || 0) + 1; return {q, o, a, s: d.s[t[0]], t: t[1], u: ROOT + t[2] + '#q' + n}; });
@@ -753,11 +794,13 @@ if (sm) {
   }
   function sendGA(w, n) {
     clearTimeout(gaT);
-    gaT = setTimeout(() => { if (w === lastGA) return; lastGA = w; ga('search', {search_term: w.slice(0, 100), results: n, kind: st.k || 'all'}); if (!n) ga('search_no_results', {search_term: w.slice(0, 100), kind: st.k || 'all'}); }, 1500);
+    gaT = setTimeout(() => { if (w === lastGA) return; lastGA = w; const id = /^JJ-?[0-9A-Z]{4,11}$/i.test(w.replace(/\s/g, '')), wc = w.trim().split(/\s+/).length;   // audit J52: no typed text goes to analytics, only its shape
+      const sh = {query_kind: id ? 'question_id' : wc > 3 ? 'long' : wc > 1 ? 'words' : 'word', words: Math.min(wc, 20), results: n, kind: st.k || 'all'};
+      ga('search', sh); if (!n) ga('search_no_results', sh); }, 1500);
   }
   async function run(forced) {
     const raw = (forced || inp.value).trim(), my = ++seq;
-    try { history.replaceState(null, '', raw ? '?q=' + encodeURIComponent(raw) + (st.k ? '&k=' + st.k : '') : location.pathname); } catch (e) {}
+    try { history.replaceState(null, '', raw ? '?q=' + encodeURIComponent(raw) + (st.k ? '&k=' + st.k : '') + (st.s && SLUG[st.s] ? '&s=' + SLUG[st.s] : '') + (st.x ? '&x=1' : '') : location.pathname); } catch (e) {}
     if (raw.length < 2) { out.innerHTML = '<p class="note">Type at least 2 letters, for example "UN", "IMF", "Indus", "precis" or "Article 25".</p>'; return; }
     out.innerHTML = '<p class="note">Searching…</p>';
     let ms, ps;
@@ -1161,7 +1204,7 @@ drawAlerts();
 // days-left countdowns (PMS GK etc.)
 document.querySelectorAll('[data-countdown]').forEach(el => {
   const d = (() => { const t = new Date(el.dataset.countdown + 'T00:00:00'), n = new Date(); n.setHours(0, 0, 0, 0); return Math.round((t - n) / 864e5); })();   // calendar days, the same count as the key-dates board
-  el.textContent = d > 1 ? d + ' days left' : d === 1 ? 'tomorrow' : d === 0 ? 'today' : 'paper held';
+  el.textContent = d > 1 ? d + ' days left' : d === 1 ? 'tomorrow' : d === 0 ? 'today' : 'date passed: check the official notice';
 });
 
 // Exam badges: "Applications open" turns into "Applications closed" after the last date (data-close="YYYY-MM-DD").
@@ -1230,7 +1273,7 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
     const urls = [location.href.split('#')[0].split('?')[0]];
     area.querySelectorAll('a[href]').forEach(a => {
       const u = new URL(a.getAttribute('href'), location.href);
-      if (u.origin === location.origin && /\.html$/.test(u.pathname) && !/login|account|feedback/.test(u.pathname)) urls.push(u.origin + u.pathname);
+      if (u.origin === location.origin && (/\.html$/.test(u.pathname) || !/\.[a-z0-9]+$/i.test(u.pathname)) && !/login|account|feedback|answer-desk/.test(u.pathname)) urls.push(u.origin + u.pathname);   // the host may serve links without .html (audit J21)
     });
     b.disabled = true; say('Saving… 0%');
     const ch = new MessageChannel();
@@ -1268,7 +1311,7 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
   document.querySelectorAll('[data-days]').forEach(el => {
     const d = (() => { const t = new Date(el.dataset.days + 'T00:00:00'), n = new Date(); n.setHours(0, 0, 0, 0); return Math.round((t - n) / 864e5); })();   // calendar days, the same count as the key-dates board
     const box = el.closest('.adays');
-    if (d > 0) el.textContent = d; else if (box) box.innerHTML = '<span style="font-size:22px;font-weight:700;padding:8px 0">' + (d === 0 ? 'The GK paper is today. Best of luck!' : 'Keep practising for Phase II') + '</span>';
+    if (d > 0) el.textContent = d; else if (box) box.innerHTML = '<span style="font-size:22px;font-weight:700;padding:8px 0">' + (d === 0 ? 'The GK paper is today. Best of luck!' : 'The tentative date has passed: check PPSC for the paper and the result') + '</span>';
   });
   try {
     const s = JSON.parse(localStorage.getItem('jj_daily') || '{}'), chip = document.querySelector('[data-streak]');
@@ -1352,9 +1395,9 @@ Store.onAuth(u => {
 (function () {
   const n = new Date(); n.setHours(0, 0, 0, 0);
   document.querySelectorAll('[data-closebar]').forEach(bar => {
-    const d = Math.round((new Date(bar.dataset.closebar + 'T00:00:00') - n) / 864e5), root = document.body.dataset.root || '';
-    if (d < 0) { bar.classList.add('closed'); bar.querySelector('.wrap').innerHTML = `<b>Applications closed on ${bar.dataset.closetext}.</b> This page stays up so that you can prepare for the test; it is updated when the commission announces the test. <a href="${root}job-tests.html">Jobs open now</a>`; return; }
-    const s = bar.querySelector('[data-dleft]'); if (s) s.textContent = d === 0 ? 'Today is the last day.' : `${d} day${d === 1 ? '' : 's'} left.`;
+    const d = Math.round((new Date(bar.dataset.closebar.slice(0, 10) + 'T00:00:00') - n) / 864e5), root = document.body.dataset.root || '';
+    if (endT(bar.dataset.closebar) < Date.now()) { bar.classList.add('closed'); bar.querySelector('.wrap').innerHTML = `<b>Applications closed on ${bar.dataset.closetext}.</b> This page stays up so that you can prepare for the test; it is updated when the commission announces the test. <a href="${root}job-tests.html">Jobs open now</a>`; return; }
+    const s = bar.querySelector('[data-dleft]'); if (s) s.textContent = d === 0 ? (bar.dataset.closebar.length > 10 ? `Today is the last day (until ${bar.dataset.closebar.slice(11)}, Pakistan time).` : 'Today is the last day.') : `${d} day${d === 1 ? '' : 's'} left.`;
   });
 })();
 
