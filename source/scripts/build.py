@@ -968,6 +968,8 @@ if HAT:
             names = [t['name'] if len(chunks) == 1 else f"{t['name']} ({k + 1})" for k in range(len(chunks))]
             HAT_PARTS[(c['name'], t['name'])] = names
             tps += [{'name': n, 'qs': ch, 'notice': HAT_NOTE} for n, ch in zip(names, chunks)]
+        if c['name'] == 'Quantitative Reasoning':   # questions recalled from the 13 Dec 2026 paper (past_hat.py, our wording, answers worked again)
+            import past_hat; tps.insert(0, past_hat.topic())
         data.append({'name': sname, 'hat': True, 'topics': tps})
 # ---------- PMS Paper II: Mental Ability and Reasoning Test (owner's banks, parse_mart.py -> mart.json) ----------
 MART = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'mart.json'), encoding='utf-8')) if os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'mart.json')) else None
@@ -3546,6 +3548,7 @@ if HAT:
         sj = next(x for x in data if x.get('hat') and x['name'] == HAT_SUBJ[c['name']])
         chips = ''.join(f'<a href="{t["path"]}">{e(t["name"])}</a>' for t in sj['topics'])
         sec_html += f'<h3>{e(c["name"])}</h3><div class="chips">{chips}</div>'
+    _hat_past_path = next((t['path'] for x in data if x.get('hat') for t in x['topics'] if t['name'].startswith('Past HAT')), '#practice')
     cat_rows = ''.join(f'<tr><td data-l="Category"><b>{e(nm)}</b></td><td data-l="Disciplines">{e(disc)}</td><td class="num" data-l="Verbal">{v}%</td><td class="num" data-l="Analytical">{a}%</td><td class="num" data-l="Quantitative">{q}%</td><td data-l="Mock"><a class="btn red" style="min-height:38px;padding:6px 14px" href="exams/hec-{slug}.html#testmount">{e(nm)} mock</a></td></tr>' for slug, nm, disc, v, a, q in HAT_CATS)
     body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="hec-tests.html">LAW-GAT, LAT and HAT</a> › HAT</p>
 <h1>HAT: HEC Higher Education Aptitude Test</h1><p>Free preparation for the HAT that HEC's Education Testing Council holds for admission to MS/MPhil programmes and for HEC scholarships: practice MCQs for verbal, analytical and quantitative reasoning, with a full 100-question mock for each of the five HAT categories.</p>
@@ -3557,6 +3560,7 @@ if HAT:
 <p class="note">The last test was on 13 December 2026 (result due 31 December). ETC holds the HAT about every quarter; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for the 2027 dates.</p></div></section>
 <section class="band soft" id="categories"><div class="wrap"><h2>The five HAT categories</h2><p class="note">Choose the category that matches your 16-year degree and the university's requirement. Once chosen at registration, it cannot be changed.</p>
 <table class="stack"><thead><tr><th>Category</th><th>Disciplines</th><th class="num">Verbal</th><th class="num">Analytical</th><th class="num">Quantitative</th><th>Mock test</th></tr></thead><tbody>{cat_rows}</tbody></table></div></section>
+<section class="band" id="dec2026"><div class="wrap"><h2>Questions from the 13 December 2026 HAT</h2><p class="note">Quantitative questions recalled from the last paper, with worked answers in our words. Not an official HEC/ETC key.</p><div class="btns"><a class="btn red" href="{_hat_past_path}">Attempt the 13 December 2026 questions</a></div></div></section>
 <section class="band" id="practice"><div class="wrap"><h2>Practise by section</h2><p class="note">{e(HAT_NOTE)}</p>{sec_html}</div></section>
 <section class="band soft"><div class="wrap prose" style="max-width:900px"><h2>How to prepare</h2><ul>
 <li><b>Pace:</b> 100 questions in 120 minutes is about 72 seconds a question. Skip anything that takes too long and come back to it.</li>

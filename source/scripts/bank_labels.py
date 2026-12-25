@@ -312,6 +312,7 @@ RULES = [
  ('HAT Analytical Reasoning', None, ['logical-reasoning']),
  ('HAT Analytical Reasoning', r'Ordering', ['ordering-puzzles']),
  ('HAT Analytical Reasoning', r'Critical', ['critical-reasoning']),
+ ('HAT Quantitative Reasoning', r'^Past HAT', ['geometry', 'probability-statistics', 'algebra']),
  ('HAT Quantitative Reasoning', r'Arithmetic', ['arithmetic']),
  ('HAT Quantitative Reasoning', r'Algebra|Complex', ['algebra']),
  ('HAT Quantitative Reasoning', r'Sequences', ['sequences']),
