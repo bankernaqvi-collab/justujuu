@@ -5,7 +5,7 @@
 Writes source/data/polsci.json: {subject, guide (HTML), topics: [{name, paper, notes, qs: [{q, o, a, ex, src?}]}]}.
 Run: python3 -I source/scripts/parse_polsci.py
 """
-import os, re, json, subprocess, html
+import os, re, sys, json, subprocess, html
 import docx
 from bs4 import BeautifulSoup
 
@@ -174,7 +174,19 @@ def notes():
         else: per[ti] = render(els, ti)
     return guide, per
 
+def notes_only(out, guide_too=True):
+    """--notes-only: the owner sent new notes but not the MCQ file; keep the questions already in the data file."""
+    d = json.load(open(out, encoding='utf-8'))
+    guide, nt = notes()
+    old = [len(t['notes']) for t in d['topics']]
+    for i, t in enumerate(d['topics']):
+        if nt.get(i): t['notes'] = nt[i]
+    if guide_too and guide: d['guide'] = guide
+    json.dump(d, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    print(os.path.basename(out), 'notes updated:', ', '.join(f"{a // 1000}k→{len(t['notes']) // 1000}k" for a, t in zip(old, d['topics'])))
+
 def main():
+    if '--notes-only' in sys.argv: return notes_only(OUT)
     qs, (guide, nt) = mcqs(), notes()
     topics = []
     for i, (h, name, paper) in enumerate(TOPICS):

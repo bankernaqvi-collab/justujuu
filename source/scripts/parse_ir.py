@@ -44,6 +44,7 @@ P.QFIX = QFIX
 P.NOTE_FIX = NOTE_FIX
 
 def main():
+    if '--notes-only' in sys.argv: return P.notes_only(OUT, guide_too=False)
     qs = P.mcqs()
     _, nt = P.notes()
     topics = []
