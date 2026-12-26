@@ -887,3 +887,68 @@ ul.weak{padding-left:20px}ul.weak li{margin:4px 0}
 .calt a{display:inline-block;min-height:24px;padding:3px 0}
 .tbar .autoadv{font-size:13px;font-weight:400;display:flex;align-items:center;gap:6px;margin:0 8px}.tbar .autoadv input{width:18px;height:18px;margin:0}
 .panel .qn:focus{outline:2px solid var(--teal,#1f7a74);outline-offset:4px;border-radius:6px}
+
+/* ===== Light theme (owner, 26 Dec 2026: "the theme colour is very dark and heavy; make it light") =====
+   Always light, also on phones set to dark mode; white header, pale blue page heads, light footer and bands.
+   Dark navy stays only for text, selected buttons and small accents. */
+:root,:root[data-theme]{color-scheme:light}
+html,body{background:#fff}
+.top{background:#fff;color:var(--ink);border-bottom:2px solid #f0c3cd;box-shadow:0 1px 8px rgba(20,26,62,.06)}
+.brand{color:#141a3e}.top .brand svg [stroke="#fff"]{stroke:#141a3e}
+.nav a{color:#2f3a6e}
+.nav a:hover,.nav a[aria-current]{background:#eef1fb;color:#141a3e}
+.nav a[href$="css-corner.html"]{color:#fff}
+.revlink{color:#141a3e}.revlink:hover{background:#eef1fb}
+.navmore summary{color:#141a3e;border-color:#c9cff0}
+.navmore[open] summary,.navmore summary:hover{background:#eef1fb}
+.navpanel{background:#fff;border-color:var(--line);box-shadow:0 14px 34px rgba(20,26,62,.16)}
+.navpanel a{color:#141a3e}.navpanel a:hover,.navpanel a[aria-current]{background:#eef1fb}
+.pagehead{background:linear-gradient(180deg,#edf2ff,#f7f9ff);color:var(--ink);border-bottom:1px solid #e1e6f6}
+.pagehead h1,.pagehead h2{color:#141a3e}
+.pagehead p,.pagehead .note{color:#434b77}
+.crumb{color:#6a7199}.crumb a{color:var(--blue)}
+.pagehead p a:not(.btn),.pagehead .note a:not(.btn){color:var(--blue)}
+.pagehead .chips a{color:#141a3e;background:#fff;border-color:#d3d9ef}.pagehead .chips a:hover{border-color:var(--blue)}
+.pagehead .btn.ghost,.pagehead .btn.ghost.onDark{color:#141a3e;border-color:#b9c1e2}
+.pagehead .btn.light{border:1.5px solid #c9cff0}
+footer{background:#f4f6fc;color:#4a5280;border-top:1px solid var(--line)}
+footer a,footer h3{color:#1f2a5c}footer a:hover{color:var(--blue)}
+.pmsband{background:linear-gradient(135deg,#eef2ff,#fdf0f3);color:var(--ink);border-bottom:1px solid #e1e6f6}
+.pmsband h2{color:#141a3e}.pmsband .note{color:#434b77}
+.cssband{background:linear-gradient(135deg,#e9f7f2,#eef3ff);color:var(--ink)}
+.cssband h2{color:#0b4f42}.cssband .note{color:#2f5148}.cssband .btn.ghost{color:#0b4f42;border-color:#0b4f42}
+.gatband{background:#e8f5f4;color:var(--ink)}
+.gatband h2{color:#0f3d3e}.gatband .note{color:#2c5556}.gatband .btn.ghost{color:#0f3d3e;border-color:#0f3d3e}
+.aphero{color:var(--ink);background:radial-gradient(70% 60% at 90% 10%,rgba(210,49,90,.12),transparent 60%),radial-gradient(60% 50% at 0 80%,rgba(42,107,255,.12),transparent 60%),#f5f7ff}
+.aphero .crumb,.aphero .note{color:#4a5280}.aphero .crumb a{color:var(--blue)}.aphero .btn.ghost{color:#141a3e;border-color:#b9c1e2}
+.tile{background:#3b4a8f}.t-all{background:#2f3d80}
+@media(display-mode:standalone){
+ .appback{background:#eef1fb;color:#141a3e}
+ header.top .cta{background:#eef1fb;border-color:#d3d9ef;color:#141a3e}
+ .tabbar{background:rgba(255,255,255,.95);border-color:#dfe3f3;box-shadow:0 8px 26px rgba(20,26,62,.14)}
+ .tabbar a{color:#5a638f}
+}
+.motto-f{color:#141a3e}
+.nav a[href$="css-corner.html"]:hover,.nav a[href$="css-corner.html"][aria-current]{background:var(--teal2);color:#fff}
+.bub{color:#a8404f;border-color:#d98393}
+.btn.wa{background:#17804a;border-color:#17804a}
+/* light doors and tiles: pale card, coloured edge and title, dark text */
+.pmsband .btn.ghost{color:#141a3e;border-color:#b9c1e2}
+.xdoor,.tile{--c:#3343a8;--p:#eef1fb;background:var(--p)!important;color:#1f2650!important;border:1px solid color-mix(in srgb,var(--c) 22%,#fff);border-left:5px solid var(--c);box-shadow:0 4px 14px rgba(20,26,62,.06)}
+.xdoor b,.tile b{color:var(--c)}
+.xdoor .xl,.tile>span{color:#3d4570;opacity:1}
+.xdoor .xs{background:#fff!important;color:#1f2650;border:1px solid color-mix(in srgb,var(--c) 30%,#fff)}
+.tile:hover{filter:none;border-color:var(--c)}
+.x-css,.t-css{--c:#0b6b5f;--p:#eaf6f3}
+.x-pms{--c:#8a5a00;--p:#fff6dc}
+.x-job,.t-kp{--c:#1f4e79;--p:#ebf2fa}
+.x-law,.t-law{--c:#8c2f46;--p:#fbeef1}
+.x-eng,.t-eng{--c:#3343a8;--p:#eef0fb}
+.x-gk{--c:#2f6b3a;--p:#edf6ee}
+.t-econ,.t-app{--c:#0b6b5f;--p:#eaf6f3}
+.t-past,.t-sp{--c:#5e3a8c;--p:#f3eefa}
+.t-world{--c:#1d5f8a;--p:#ebf3f9}
+.t-sc,.t-all{--c:#3b4a78;--p:#eff1f7}
+.t-hat,.t-bp{--c:#a3461f;--p:#fcf0ea}
+.t-ajk{--c:#17683f;--p:#ecf6f0}
+.xdoor .xs{border-radius:10px}

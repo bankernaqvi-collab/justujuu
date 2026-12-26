@@ -1341,7 +1341,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#141a3e">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <script>try{{if(matchMedia('(display-mode: standalone)').matches||navigator.standalone||+localStorage.getItem('jj_appbar_x')>Date.now())document.documentElement.classList.add('noappbar');if(+localStorage.getItem('jj_askbar_x')>Date.now())document.documentElement.classList.add('noaskbar')}}catch(e){{}}</script>
 <link rel="manifest" href="{root}manifest.webmanifest">
@@ -5824,7 +5824,7 @@ open(os.path.join(PUB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(jso
   'id': '/', 'name': 'Justujuu: PMS, CSS and PPSC MCQs', 'short_name': 'Justujuu',
   'description': 'Free MCQs, notes and mock tests for PMS, CSS, PPSC and other exams in Pakistan. Works offline.',
   'start_url': '/' + APP_START + '?source=app', 'scope': '/', 'display': 'standalone', 'orientation': 'portrait',
-  'background_color': '#141a3e', 'theme_color': '#141a3e', 'lang': 'en', 'dir': 'ltr', 'categories': ['education'],
+  'background_color': '#ffffff', 'theme_color': '#ffffff', 'lang': 'en', 'dir': 'ltr', 'categories': ['education'],
   'icons': [{'src': '/assets/icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
             {'src': '/assets/icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png'},
             {'src': '/assets/icons/maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}],
