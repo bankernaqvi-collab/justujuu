@@ -2092,12 +2092,12 @@ if GAT:
     assert len(gtopics) == len(GW) and sum(GW) == 100
     EXAMS.append(
      {'slug': 'hec-law-gat', 'short': 'LAW-GAT (HEC)', 'org': 'HEC',
-      'title': 'HEC LAW-GAT: Law Graduate Assessment Test', 'badge': 'Next test date awaited (last test 20 Dec 2026)', 'closing': '',
+      'title': 'HEC LAW-GAT: Law Graduate Assessment Test', 'badge': 'Next test: Sun 28 Mar 2027 (apply by 1 Mar)', 'closing': '',
       'intro': 'Passing the LAW-GAT is required before a law graduate can seek enrolment with the Bar as an advocate. The Education Testing Council (ETC) of HEC holds it four times a year. This mock follows the HEC syllabus: 100 MCQs spread across the six subjects exactly as HEC distributes them.',
       'facts': [('Conducted by', 'Education Testing Council (ETC), Higher Education Commission'), ('Who sits it', 'Holders of an LLB or equivalent degree recognised by HEC/PBC'),
                 ('Test', '100 MCQs on the HEC LAW-GAT syllabus'), ('Qualifying score', '50 out of 100; scores valid for two years'),
-                ('Last test', 'Sunday 20 December 2026 (result 31 December)'), ('Next test', 'Date awaited: see ETC’s Test Calendar 2027 on etc.hec.gov.pk'), ('Frequency', 'Four tests a year')],
-      'source': 'HEC LAW-GAT syllabus and ETC Test Calendar 2026 (revised 25 August 2026).',
+                ('Last test', 'Sunday 20 December 2026 (result 31 December)'), ('Next test', 'Sunday 28 March 2027 (tentative): announced 14 February, apply by Monday 1 March 2027'), ('2027 tests', '28 March, 11 July, 12 September and 21 November (tentative)')],
+      'source': 'HEC LAW-GAT syllabus and ETC Test Calendar January–December 2027.',
       'extra': '<h3>HEC syllabus distribution</h3><div class="scroll"><table><thead><tr><th>Subject</th><th class="num">MCQs</th></tr></thead><tbody><tr><td>Constitution: leading cases 5, Constitution of Pakistan 1973 10, international law 5</td><td>20</td></tr><tr><td>Jurisprudence: English 5, Islamic 5</td><td>10</td></tr><tr><td>Civil Procedure Code</td><td>20</td></tr><tr><td>Criminal law: PPC 10, CrPC 10</td><td>20</td></tr><tr><td>Law of Evidence (Qanun-e-Shahadat Order, 1984)</td><td>20</td></tr><tr><td>Professional Ethics (Chapter XII, PLP &amp; BC Rules 1976)</td><td>10</td></tr></tbody></table></div><div class="btns"><a class="btn" href="../law-gat.html">LAW-GAT notes and MCQs</a><a class="btn ghost" href="../mcqs/law-gat/past-law-gat-questions-2018-2026.html">Past LAW-GAT questions</a></div>',
       'full': 100, 'mins': 100,
       'areas': [(t, GW[i], [(GAT_NAME, t)]) for i, t in enumerate(gtopics)],
@@ -2216,10 +2216,10 @@ if HAT:
         for sec, tl, tot in (('Verbal Reasoning', V_T, v), ('Analytical Reasoning', A_T, a), ('Quantitative Reasoning', Q_T, q)):
             for (tname, _), n in zip(tl, split(tot, [w for _, w in tl])):
                 areas.append((f"{sec.split()[0]}: {tname}", n, hk(sec, tname)))
-        EXAMS.append({'slug': f'hec-{slug}', 'short': f'HEC {nm}', 'org': 'HEC (ETC)', 'title': f'HEC {nm} Mock Test (Higher Education Aptitude Test)', 'badge': 'Next test date awaited', 'closing': '', 'site': 'etc.hec.gov.pk',
+        EXAMS.append({'slug': f'hec-{slug}', 'short': f'HEC {nm}', 'org': 'HEC (ETC)', 'title': f'HEC {nm} Mock Test (Higher Education Aptitude Test)', 'badge': 'Applications open', 'closing': '15 January 2027', 'site': 'etc.hec.gov.pk',
           'intro': f'{nm} is the HAT category for {disc}. The test has 100 MCQs in 120 minutes: English/verbal reasoning {v}%, analytical reasoning {a}% and quantitative reasoning {q}%. This mock follows the same split.',
-          'facts': [('Category', f'{nm}: {disc}'), ('Test', '100 MCQs, 120 minutes'), ('Split', f'Verbal {v}% · Analytical {a}% · Quantitative {q}%'), ('Qualifying score', '50 out of 100, valid for two years'), ('Next test', 'ETC holds HAT about every three months; the last test was on 13 December 2026 (result due 31 December). Dates for 2027 are awaited: check etc.hec.gov.pk.')],
-          'source': 'HEC/ETC HAT advertisement (category weights); test schedule from the ETC Test Calendar 2026.',
+          'facts': [('Category', f'{nm}: {disc}'), ('Test', '100 MCQs, 120 minutes'), ('Split', f'Verbal {v}% · Analytical {a}% · Quantitative {q}%'), ('Qualifying score', '50 out of 100, valid for two years'), ('Next test', 'Sunday 7 February 2027 (tentative): apply online on etc.hec.gov.pk by Friday 15 January 2027'), ('2027 tests', '7 February, 11 April, 25 July, 17 October and 12 December (tentative)')],
+          'source': 'HEC/ETC HAT advertisement (category weights); test schedule from the ETC Test Calendar January–December 2027.',
           'extra': '<p class="note">All five HAT categories, practice by section and how to choose your category: <a href="../hat.html">HAT preparation page</a>. The questions are original practice questions, not official past papers.</p>',
           'full': 100, 'mins': 120, 'areas': areas, 'note': 'Practice mock in the official proportions; the split inside each section is our guide.'})
 
@@ -2232,7 +2232,7 @@ if LAT:
       'facts': [('Eligibility', '12 years of education (intermediate or equivalent) in any discipline'), ('Part I', '75 MCQs in 100 minutes'),
                 ('Part II', 'Essay, one of three topics, in English or Urdu (15 marks), and a personal statement in English or Urdu (10 marks), in 40 minutes'),
                 ('Pass mark', '50 out of 100'), ('Held', 'Several times a year by ETC, HEC; the 2026 sittings were in January, April, June, September and November'),
-                ('Next test', 'Sunday 31 January 2027 (tentative); apply online on etc.hec.gov.pk by Monday 28 December 2026, 24:00')],
+                ('Next test', 'Sunday 31 January 2027 (tentative); apply online on etc.hec.gov.pk by Monday 28 December 2026, 24:00'), ('2027 tests', '31 January, 25 April, 27 June, 29 August, 31 October and 26 December (tentative)')],
       'source': 'HEC Content Weightages for the Law Admission Test (LAT); questions recalled from the 2026 sittings.',
       'extra': '<p class="note">Study by part, see the recalled 2026 questions and prepare for the essay and personal statement on the <a href="../lat.html">LAT preparation page</a>.</p>',
       'full': 75, 'mins': 100,
@@ -2674,13 +2674,45 @@ def exam_card(ex, root=''):
 
 # Each phase: (show until this date, message). The browser shows the first phase not yet past,
 # counts the days left, and hides the card once every phase is over.
+# ETC Test Calendar January–December 2027 (owner's screenshot of ETC's table, 27 Dec 2026; LAT 1 matches ETC's advertisement:
+# announced 13 Dec, apply by 28 Dec, test 31 Jan). Rows: (announced, last date to apply (24:00), roll number slips, test (tentative), result).
+ETC2027 = {
+ 'LAT': [('2026-12-13', '2026-12-28', '2027-01-18', '2027-01-31', '2027-03-01'), ('2027-03-07', '2027-03-22', '2027-04-16', '2027-04-25', '2027-05-21'),
+         ('2027-05-09', '2027-05-26', '2027-06-18', '2027-06-27', '2027-07-22'), ('2027-07-11', '2027-07-28', '2027-08-20', '2027-08-29', '2027-09-24'),
+         ('2027-09-12', '2027-09-29', '2027-10-22', '2027-10-31', '2027-11-24'), ('2027-11-14', '2027-11-29', '2027-12-13', '2027-12-26', '2028-01-24')],
+ 'LAW-GAT': [('2027-02-14', '2027-03-01', '2027-03-22', '2027-03-28', '2027-04-15'), ('2027-05-30', '2027-06-16', '2027-07-05', '2027-07-11', '2027-07-28'),
+             ('2027-08-01', '2027-08-16', '2027-09-02', '2027-09-12', '2027-09-29'), ('2027-10-10', '2027-10-25', '2027-11-12', '2027-11-21', '2027-12-08')],
+ 'USAT': [('2026-12-27', '2027-01-15', '2027-01-29', '2027-02-07', '2027-02-22'), ('2027-02-28', '2027-03-15', '2027-04-02', '2027-04-11', '2027-05-10'),
+          ('2027-06-13', '2027-06-28', '2027-07-16', '2027-07-25', '2027-08-23'), ('2027-09-05', '2027-09-20', '2027-10-08', '2027-10-17', '2027-11-16')],
+ 'HAT': [('2026-12-27', '2027-01-15', '2027-01-29', '2027-02-07', '2027-02-22'), ('2027-02-28', '2027-03-15', '2027-04-02', '2027-04-11', '2027-04-28'),
+         ('2027-06-13', '2027-06-28', '2027-07-16', '2027-07-25', '2027-08-11'), ('2027-09-05', '2027-09-20', '2027-10-08', '2027-10-17', '2027-11-03'),
+         ('2027-10-31', '2027-11-15', '2027-12-03', '2027-12-12', '2027-12-29')]}
+ETC_NAMES = {'LAT': 'Law Admission Test (LAT), for LLB admission', 'LAW-GAT': 'Law Graduate Assessment Test (LAW-GAT), for enrolment as an advocate',
+             'USAT': 'Undergraduate Studies Admission Test (USAT), for admissions and scholarships', 'HAT': 'Higher Education Aptitude Test (HAT MS/MPhil and HAAT PhD)'}
+def _etcd(d):
+    import datetime as _d
+    x = _d.date.fromisoformat(d); return f"{x.strftime('%a')} {x.day} {x.strftime('%b %Y')}"
+def _etc_phases(test, first=0, extra_first=()):
+    """Card phases from the calendar: for each sitting, announcement, last date, test and result (the browser shows the current one)."""
+    ph = list(extra_first)
+    for i, (an, ld, rs, td, rd) in enumerate(ETC2027[test][first:]):
+        n = test
+        if not ph or ph[-1][0] < an: ph.append((an, f'Next {n}: ETC announces it on {_etcd(an)}; apply online on etc.hec.gov.pk by {_etcd(ld)} (24:00)'))
+        ph.append((ld, f'Last date to apply: {_etcd(ld)} (24:00), online on etc.hec.gov.pk, for the {n} of {_etcd(td)}'))
+        ph.append((td, f'{n} on {_etcd(td)} (tentative); roll number slips from {_etcd(rs)}'))
+        ph.append((rd, f'Result of the {_etcd(td)} {n}: {_etcd(rd)} (tentative)'))
+    return ph
+ETC_NOTE = 'Dates from ETC’s Test Calendar January–December 2027; ETC says they may be revised, so check etc.hec.gov.pk and hec.gov.pk.'
 UPCOMING = [
- {'org': 'HEC (ETC)', 'title': 'HAT: Higher Education Aptitude Test', 'sub': 'For MS/MPhil admission and HEC scholarships · 100 MCQs, 120 minutes',
-  'phases': [('2026-12-13', 'Test on Sunday 13 December 2026 (registration closed; roll number slips from 4 December)'), ('2026-12-31', 'Result expected on 31 December 2026'), ('2027-03-31', 'Next HAT: 2027 dates to be announced by ETC (HAT is held about every quarter)')],
+ {'org': 'HEC (ETC)', 'title': 'HAT: Higher Education Aptitude Test', 'sub': 'For MS/MPhil and PhD admission and HEC scholarships · 100 MCQs, 120 minutes · five tests in 2027',
+  'phases': _etc_phases('HAT', extra_first=[('2026-12-31', 'Result of the 13 December 2026 HAT: 31 December 2026 · next HAT announced 27 December')]),
   'links': [('hat.html', 'HAT preparation'), ('exams/hec-hat-1.html', 'HAT-I mock'), ('exams/hec-hat-3.html', 'HAT-III mock')]},
- {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement',
-  'phases': [('2026-12-28', 'Last date to apply: Monday 28 December 2026 (24:00), online on etc.hec.gov.pk · result of the 15 November LAT was announced on 7 December (etc.hec.gov.pk)'), ('2027-01-31', 'LAT on Sunday 31 January 2027 (tentative); roll number slips on etc.hec.gov.pk'), ('2027-04-30', 'Next LAT: dates in ETC’s Test Calendar 2027 on etc.hec.gov.pk')],
+ {'org': 'HEC (ETC)', 'title': 'Law Admission Test (LAT)', 'sub': 'For LLB admission · 75 MCQs + essay and personal statement · six tests in 2027',
+  'phases': _etc_phases('LAT'),
   'links': [('lat.html', 'LAT preparation'), ('exams/hec-lat.html', 'LAT mock test'), ('mcqs/lat-past-questions.html', 'Recalled 2026 questions')]},
+ {'org': 'HEC (ETC)', 'title': 'USAT: Undergraduate Studies Admission Test', 'sub': 'For undergraduate admissions and scholarships · six categories by your intermediate stream · four tests in 2027',
+  'phases': _etc_phases('USAT'),
+  'links': [('hec-tests.html#etc2027', 'ETC test calendar 2027'), ('skills.html', 'Practise English, maths and reasoning')]},
  {'org': 'PPSC', 'title': 'PPSC Advertisement 14/2026: 266 posts', 'sub': 'Junior Clerks (Rawalpindi, Multan, Murree), Probation Officers, Accounts and Audit Officers, Assistants, Civil Defence Officers and more · mock tests ready', 'new': True,
   'phases': [('2027-01-01', 'Last date to apply: Friday 1 January 2027 (online on ppsc.gop.pk)'), ('2027-06-30', 'PPSC tests: schedules on ppsc.gop.pk')],
   'links': [('ppsc-jobs-advt-14-2026.html', 'All posts and how to apply'), ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock'), ('exams/ppsc-assistant-general-ability-2027.html', 'General Ability mock'), ('exams/ppsc-accounts-officer-2027.html', 'Accounts Officer mock')]},
@@ -2712,8 +2744,8 @@ UPCOMING = [
  {'org': 'Supreme Court', 'title': 'Supreme Court of Pakistan: 32 posts through ETC', 'sub': 'Judicial Assistant, Protocol Assistant, Junior Protocol Assistant, Caretaker, LDC',
   'phases': [('2026-12-10', 'Last date to apply: 10 December 2026'), ('2027-06-30', 'Test: ETC will inform shortlisted candidates')],
   'links': [('supreme-court.html', 'Preparation for every post'), ('exams/supreme-court-judicial-assistant-2026.html', 'Judicial Assistant mock'), ('exams/supreme-court-ldc-2026.html', 'LDC mock'), ('exams/supreme-court-protocol-2026.html', 'Protocol mock'), ('exams/supreme-court-junior-protocol-2026.html', 'Junior Protocol mock'), ('exams/supreme-court-caretaker-2026.html', 'Caretaker mock')]},
- {'org': 'HEC', 'title': 'LAW-GAT (Law Graduate Assessment Test)', 'sub': 'For law graduates seeking enrolment with the Bar',
-  'phases': [('2026-12-11', 'Roll number slips: 11 December 2026'), ('2026-12-20', 'Test: Sunday 20 December 2026'), ('2026-12-31', 'Result: 31 December 2026')],
+ {'org': 'HEC', 'title': 'LAW-GAT (Law Graduate Assessment Test)', 'sub': 'For law graduates seeking enrolment with the Bar · four tests in 2027',
+  'phases': _etc_phases('LAW-GAT', extra_first=[('2026-12-31', 'Result of the 20 December 2026 test: 31 December 2026')]),
   'links': [('exams/hec-law-gat.html', 'LAW-GAT mock test'), ('law-gat.html', 'Notes and MCQs'), ('mcqs/law-gat/past-law-gat-questions-2018-2026.html', 'Past questions')]},
  {'org': 'FPSC', 'title': 'Senior Auditor (BS-16), Balochistan quota', 'sub': '160 posts · Advertisement 4-B/2026',
   'phases': [('2026-12-14', 'Last date to apply: 14 December 2026'), ('2027-06-30', 'Test: date to be announced by FPSC')],
@@ -3554,10 +3586,10 @@ if HAT:
 <h1>HAT: HEC Higher Education Aptitude Test</h1><p>Free preparation for the HAT that HEC's Education Testing Council holds for admission to MS/MPhil programmes and for HEC scholarships: practice MCQs for verbal, analytical and quantitative reasoning, with a full 100-question mock for each of the five HAT categories.</p>
 <div class="btns"><a class="btn red" href="#categories">Choose your category</a><a class="btn ghost" href="#practice">Practise by section</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">
-<div class="fact"><span>Last test</span><b>Sunday 13 December 2026</b></div><div class="fact"><span>Next test</span><b>2027 dates awaited from ETC</b></div>
-<div class="fact"><span>Result</span><b>31 December 2026 (expected)</b></div><div class="fact"><span>Test</span><b>100 MCQs, 120 minutes</b></div>
+<div class="fact"><span>Last test</span><b>Sunday 13 December 2026</b></div><div class="fact"><span>Next test</span><b>Sunday 7 February 2027 (apply by 15 January)</b></div>
+<div class="fact"><span>Last result</span><b>31 December 2026 (expected)</b></div><div class="fact"><span>Test</span><b>100 MCQs, 120 minutes</b></div>
 <div class="fact"><span>Qualifying score</span><b>50 out of 100</b></div><div class="fact"><span>Score valid for</span><b>Two years</b></div></div>
-<p class="note">The last test was on 13 December 2026 (result due 31 December). ETC holds the HAT about every quarter; check <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a> for the 2027 dates.</p></div></section>
+<p class="note">HAT tests in 2027 (tentative): 7 February, 11 April, 25 July, 17 October and 12 December. The last test was on 13 December 2026 (result due 31 December). Registration is online on <a href="https://etc.hec.gov.pk/" target="_blank" rel="noopener">etc.hec.gov.pk</a>; <a href="hec-tests.html#etc2027">full ETC calendar 2027</a>.</p></div></section>
 <section class="band soft" id="categories"><div class="wrap"><h2>The five HAT categories</h2><p class="note">Choose the category that matches your 16-year degree and the university's requirement. Once chosen at registration, it cannot be changed.</p>
 <table class="stack"><thead><tr><th>Category</th><th>Disciplines</th><th class="num">Verbal</th><th class="num">Analytical</th><th class="num">Quantitative</th><th>Mock test</th></tr></thead><tbody>{cat_rows}</tbody></table></div></section>
 <section class="band" id="dec2026"><div class="wrap"><h2>Questions from the 13 December 2026 HAT</h2><p class="note">Quantitative questions recalled from the last paper, with worked answers in our words. Not an official HEC/ETC key.</p><div class="btns"><a class="btn red" href="{_hat_past_path}">Attempt the 13 December 2026 questions</a></div></div></section>
@@ -3570,7 +3602,7 @@ if HAT:
 <li>Take one full mock a week in your category and read the topic-wise analysis at the end.</li></ul></div></section>
 {yt_band()}"""
     write('hat.html', page('hat.html', 'HAT Preparation: HEC Higher Education Aptitude Test MCQs and Mock Tests | Justujuu',
-          'Free HEC HAT preparation: verbal, analytical and quantitative reasoning practice MCQs and a 100-question mock for each HAT category (HAT-I, II, III, IV and General). Next test dates for 2027 awaited from ETC.', body, 'exams'))
+          'Free HEC HAT preparation: verbal, analytical and quantitative reasoning practice MCQs and a 100-question mock for each HAT category (HAT-I, II, III, IV and General). Next HAT: Sunday 7 February 2027 (apply by 15 January).', body, 'exams'))
 
 # ---------- LAT hub ----------
 if LAT:
@@ -3684,10 +3716,10 @@ if GAT:
 <p>Free, complete preparation for HEC's LAW-GAT, which law graduates must pass before seeking enrolment with the Bar as advocates: study notes for every unit of the HEC syllabus, practice MCQs with legal references, past LAW-GAT questions, and a full 100-question mock test with a syllabus-wise analysis.</p>
 <div class="btns"><a class="btn red" href="exams/hec-law-gat.html">Take the full mock test</a><a class="btn ghost" href="{past_t["path"]}">Past LAW-GAT questions</a><a class="btn ghost" href="{cases_t["npath"]}">Start with the leading cases</a></div></div></section>
 <section class="band"><div class="wrap"><div class="facts">
-<div class="fact"><span>Last test</span><b>Sunday 20 December 2026</b></div><div class="fact"><span>Next test</span><b>Date awaited (ETC Test Calendar 2027)</b></div>
-<div class="fact"><span>Result</span><b>31 December 2026</b></div><div class="fact"><span>Test</span><b>100 MCQs, HEC syllabus</b></div>
+<div class="fact"><span>Last test</span><b>Sunday 20 December 2026</b></div><div class="fact"><span>Next test</span><b>Sunday 28 March 2027 (apply by 1 March)</b></div>
+<div class="fact"><span>Last result</span><b>31 December 2026</b></div><div class="fact"><span>Test</span><b>100 MCQs, HEC syllabus</b></div>
 <div class="fact"><span>Qualifying score</span><b>50 out of 100</b></div><div class="fact"><span>Score valid for</span><b>Two years</b></div></div>
-<p class="note">Dates from the ETC Test Calendar 2026 (revised 25 August 2026). Registration for this test closed on 29 November 2026. HEC holds the LAW-GAT four times a year; check <a href="https://www.hec.gov.pk/" target="_blank" rel="noopener">hec.gov.pk</a> for the next announcement.</p></div></section>
+<p class="note">LAW-GAT tests in 2027 (tentative, ETC Test Calendar 2027): 28 March (apply by 1 March), 11 July, 12 September and 21 November. The last test was on 20 December 2026 (result 31 December). <a href="hec-tests.html#etc2027">Full ETC calendar 2027</a>; check <a href="https://www.hec.gov.pk/" target="_blank" rel="noopener">hec.gov.pk</a> for each announcement.</p></div></section>
 {''.join(f'<section class="band{" soft" if i % 2 == 0 else ""}"><div class="wrap"><h2>{e(g)}</h2>{"".join(grow(t) for t in ts)}</div></section>' for i, (g, ts) in enumerate(GROUPS))}
 <section class="band"><div class="wrap"><h2>The eight prescribed constitutional cases</h2><p class="note">The HEC syllabus prescribes eight landmark cases. Six are covered in full in the Leading Constitutional Cases notes on this site; the other two are summarised in the LAW-GAT case notes.</p><ol class="caselist">{case_links}</ol>
 <div class="btns"><a class="btn" href="{cases_t["path"]}">Leading cases MCQs</a><a class="btn ghost" href="notes/constitutional-cases.html">All 18 leading cases</a></div></div></section>
@@ -5851,8 +5883,8 @@ def phase_text(ph, cls='xs'):
 DOOR_PH = {
  'pms': [('2027-01-10', 'GK paper (Phase I): Sunday 10 January 2027 (tentative)'), ('2027-12-31', 'Phase II papers: dates to be announced by PPSC')],
  'css': [('2027-01-27', 'CSS 2027 written exam from 27 January (tentative)'), ('2027-02-20', 'CSS 2027 written exam in progress'), ('2027-12-31', "CSS 2028: watch for FPSC's notice")],
- 'law': [('2026-12-20', 'LAW-GAT test: Sunday 20 December 2026'), ('2026-12-31', 'LAW-GAT result: 31 December 2026'), ('2027-01-31', 'LAT: apply by 28 December; test Sunday 31 January 2027 (tentative)'), ('2027-06-30', 'Next LAW-GAT and LAT: dates in ETC’s Test Calendar 2027')],
- 'hec': [('2026-12-20', 'LAW-GAT test: Sunday 20 December 2026'), ('2026-12-31', 'LAW-GAT and HAT results: 31 December 2026'), ('2027-01-31', 'LAT: apply by 28 December; test Sunday 31 January 2027 (tentative)'), ('2027-06-30', 'Next tests: dates in ETC’s Test Calendar 2027')],
+ 'law': [('2026-12-28', 'LAT: apply by 28 December; test Sunday 31 January 2027 (tentative)'), ('2027-01-31', 'LAT on Sunday 31 January 2027 (tentative)'), ('2027-03-01', 'LAW-GAT: apply by 1 March; test Sunday 28 March 2027 (tentative)'), ('2027-03-28', 'LAW-GAT on Sunday 28 March 2027 (tentative)'), ('2027-12-31', 'LAW-GAT and LAT 2027: dates in the ETC calendar')],
+ 'hec': [('2026-12-28', 'LAT: apply by 28 December; test 31 January 2027 (tentative)'), ('2027-01-15', 'HAT: apply by 15 January; test 7 February 2027 (tentative)'), ('2027-02-07', 'HAT on Sunday 7 February 2027 (tentative)'), ('2027-03-01', 'LAW-GAT: apply by 1 March; test 28 March 2027 (tentative)'), ('2027-12-31', 'LAT, LAW-GAT and HAT 2027: dates in the ETC calendar')],
 }
 _JOBCLOSE = [[d for d, m in u['phases'] if m.startswith('Last date')][-1] for u in UPC['jobs'] if u['phases'][0][1].startswith('Last date')]
 _JOBN = sum(1 for u in UPC['jobs'] if _applying(u))
@@ -6041,6 +6073,9 @@ hec_body = _corner_head('LAW-GAT, LAT and HAT', 'LAW-GAT, LAT and HAT',
     "Three tests held by the Higher Education Commission through its Education Testing Council (ETC): LAW-GAT for law graduates before enrolment with the Bar, LAT for admission to LLB, and HAT for MS/MPhil admission and HEC scholarships.",
     '<a class="btn red" href="law-gat.html">LAW-GAT</a><a class="btn ghost" href="lat.html">LAT</a><a class="btn ghost" href="hat.html">HAT</a>') + f"""
 <section class="band"><div class="wrap"><h2>Dates and preparation</h2><div class="jobgrid" data-upboard="hec">{''.join(up_card(u) for u in sorted(UPC['hec'], key=lambda u: ('LAW-GAT' not in u['title'], 'LAT' not in u['title'])))}</div>{DATE_NOTE}</div></section>
+<section class="band" id="etc2027"><div class="wrap"><h2>ETC Test Calendar 2027</h2><p class="note">{e(ETC_NOTE)} Registration closes at 24:00 on the last date. Test dates are tentative.</p>
+{''.join(f'<h3>{e(ETC_NAMES[k])}</h3><table class="stack"><thead><tr><th>Test</th><th>Announced</th><th>Last date to apply</th><th>Roll number slips</th><th>Test date</th><th>Result</th></tr></thead><tbody>' + ''.join(f'<tr data-end="{r[4]}"><td data-l="Test">{i+1}</td>' + ''.join(f'<td data-l="{l}">{_etcd(d)}</td>' for l, d in zip(('Announced', 'Last date to apply', 'Roll number slips', 'Test date', 'Result'), r)) + '</tr>' for i, r in enumerate(ETC2027[k])) + '</tbody></table>' for k in ('LAT', 'LAW-GAT', 'HAT', 'USAT'))}
+</div></section>
 <section class="band soft"><div class="wrap"><h2>Law material shared by LAW-GAT and LAT</h2><div class="grid">
 {_pcard('Constitutional Law', 'Six chapters with notes and MCQs.', [_a('law.html', 'Law module'), _a('mcqs/constitutional-law.html', 'MCQs')])}
 {_pcard('Leading constitutional cases', 'Case summaries: facts, judgment and why each matters.', [_a('notes/constitutional-cases.html', 'Case notes'), _a('mcqs/law-gat.html', 'LAW-GAT units')])}
