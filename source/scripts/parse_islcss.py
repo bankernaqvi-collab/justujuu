@@ -30,7 +30,7 @@ P.GUIDE = ('About These MCQs',)
 QFIX = {       # question text -> fields to change (after fact-checking)
  'The Federal Shariat Court of Pakistan was set up in:': {'other': 'The Council of Islamic Ideology began as the Advisory Council of Islamic Ideology under the Constitution of 1962 and continues under Article 228 of the 1973 Constitution.'},
 }
-NOTE_FIX = {}   # exact substring in notes HTML -> replacement
+NOTE_FIX = {'135th of 180 countries in 2024': '135th of 180 countries in 2024 and 136th of 182 in 2025'}   # CPI 2025, checked 27 Dec 2026   # exact substring in notes HTML -> replacement
 P.QFIX = QFIX
 P.NOTE_FIX = NOTE_FIX
 # questions about the CSS paper itself: never borrowed by other exams

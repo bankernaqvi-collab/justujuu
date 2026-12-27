@@ -32,7 +32,8 @@ EX_ADD = {
     'In the Global Gender Gap Report 2025, Pakistan ranked:': ' In the 2026 edition Pakistan rose to 143rd of 145, with parity of 59.5 per cent.',
 }
 DROP = set()
-NOTE_FIX = {}
+NOTE_FIX = {   # checked 27 Dec 2026: WEF Global Gender Gap ranks of Pakistan
+ 'around 142nd of 146 countries in 2023 and 2024': '142nd of 146 countries in 2023, 145th of 146 in 2024, last of 148 in 2025 and 143rd of 145 in 2026'}
 P.QFIX = QFIX
 P.NOTE_FIX = NOTE_FIX
 # questions about the CSS paper itself: never borrowed by other exams

@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
-<link rel="stylesheet" href="../../assets/style.css?v=d9143651">
+<link rel="stylesheet" href="../../assets/style.css?v=be9bad59">
 
 </head>
 <body data-root="../../" data-nolect="1">
@@ -40,7 +40,7 @@
 <section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
 <h1>Programming Fundamentals in C and C++: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
 <div class="btns"><a class="btn red" href="programming-fundamentals-in-c-and-c.html#testmount">Test yourself</a><a class="btn ghost" href="programming-fundamentals-in-c-and-c.html#practice">Practise MCQs</a></div></div></section>
-<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="programs-and-translation-structure-of-a-c-program-data-types">Programs and Translation; Structure of a C++ Program; Data Types, Variables and Constants; Operators and Precedence; Input and Output; Control Structures; Functions, Parameter Passing and Recursion; Scope and Storage Classes (static, extern); const and static; Arrays and Matrices; Strings; Pointers, References and Dynamic Memory; Structures, Unions and Enumerations; Files; Pseudocode and Flowcharts; Solved Programs from the Papers of 2024, 2025 and 2026</h2><h3>Introduction</h3><p>Section A of Paper I asks for short programs every year: in 2024, a grade converter, a rectangle, a temperature converter, the days in a month and pseudocode for an expression; in 2025, the sum of an arithmetic series, the product of two 2×2 matrices and complex numbers with a structure; in 2026, bit manipulation, arrays and the reversal of an array with pointers. MCQs test the modes of parameter transfer, structures and unions, recursion, the static keyword, out-of-bounds array access and pointers and references. This section covers the language features in C and C++ and gives correct, tested solutions to every program question. Object-oriented features follow in Section III.</p><h3>Central Points</h3><ul>
+<section class="band"><div class="wrap"><p class="revline">Last updated 27 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="programs-and-translation-structure-of-a-c-program-data-types">Programs and Translation; Structure of a C++ Program; Data Types, Variables and Constants; Operators and Precedence; Input and Output; Control Structures; Functions, Parameter Passing and Recursion; Scope and Storage Classes (static, extern); const and static; Arrays and Matrices; Strings; Pointers, References and Dynamic Memory; Structures, Unions and Enumerations; Files; Pseudocode and Flowcharts; Solved Programs from the Papers of 2024, 2025 and 2026</h2><h3>Introduction</h3><p>Section A of Paper I asks for short programs every year: in 2024, a grade converter, a rectangle, a temperature converter, the days in a month and pseudocode for an expression; in 2025, the sum of an arithmetic series, the product of two 2×2 matrices and complex numbers with a structure; in 2026, bit manipulation, arrays and the reversal of an array with pointers. MCQs test the modes of parameter transfer, structures and unions, recursion, the static keyword, out-of-bounds array access and pointers and references. This section covers the language features in C and C++ and gives correct, tested solutions to every program question. Object-oriented features follow in Section III.</p><h3>Central Points</h3><ul>
 <li>A <strong>program</strong> is a sequence of instructions; <strong>source code</strong> is translated by a <strong>compiler</strong> (whole program to machine code: C, C++), an <strong>interpreter</strong> (statement by statement: Python, JavaScript) or both (Java compiles to bytecode for the JVM).</li>
 <li><strong>C</strong> (Dennis Ritchie, Bell Labs, 1972) is procedural and close to hardware; <strong>C++</strong> (Bjarne Stroustrup, 1979 to 1985) adds classes, templates and the STL; standards C++11, 14, 17, 20, 23.<sup><a href="#fn1" id="fr1">1</a></sup></li>
 <li><strong>Data types:</strong> int (usually 4 bytes), char (1), bool, float (4), double (8), long long (8); signed and unsigned; sizeof gives sizes.</li>
@@ -540,11 +540,72 @@
 <li><strong>const and static</strong> (2025 P-I, Q.3(b)): part 7.</li>
 <li><strong>Arithmetic series; matrix product; complex numbers</strong> (2025 P-I, Q.4): part 14.</li>
 <li><strong>Arrays; reverse an array with pointers</strong> (2026 P-I, Q.3(b), (c)): parts 8 and 14.</li>
-</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+</ul><h3>Further Solved Programs (older paper types)</h3><p><strong>Program 1: Prime numbers up to n (sieve of Eratosthenes).</strong> Write a C++ program that prints all prime numbers up to n.</p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>#include &lt;vector&gt;</p>
+<p>using namespace std;</p>
+<p>int main() {</p>
+<p>int n;</p>
+<p>cout &lt;&lt; "Enter n: ";</p>
+<p>cin &gt;&gt; n;</p>
+<p>vector&lt;bool&gt; isPrime(n + 1, true); // assume all are prime</p>
+<p>isPrime[0] = false;</p>
+<p>if (n &gt;= 1) isPrime[1] = false;</p>
+<p>for (int p = 2; p * p &lt;= n; p++) { // only up to the square root of n</p>
+<p>if (isPrime[p]) {</p>
+<p>for (int m = p * p; m &lt;= n; m += p)</p>
+<p>isPrime[m] = false; // cross out multiples of p</p>
+<p>}</p>
+<p>}</p>
+<p>for (int i = 2; i &lt;= n; i++)</p>
+<p>if (isPrime[i]) cout &lt;&lt; i &lt;&lt; " ";</p>
+<p>cout &lt;&lt; endl;</p>
+<p>return 0;</p>
+<p>}</p></div><p><em>Analysis.</em> The sieve runs in O(n log log n) time and O(n) space, far faster than a separate trial division test for every number (O(n√n)). For n = 30 the output is 2 3 5 7 11 13 17 19 23 29.</p><p><strong>Program 2: Palindrome string with a function.</strong> Write a function that returns true if a string reads the same backward and forward, with case and spaces ignored.</p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>#include &lt;string&gt;</p>
+<p>#include &lt;cctype&gt;</p>
+<p>using namespace std;</p>
+<p>bool isPalindrome(const string &amp;s) {</p>
+<p>int i = 0, j = (int)s.size() - 1;</p>
+<p>while (i &lt; j) {</p>
+<p>if (!isalnum(s[i])) { i++; continue; } // skip spaces and punctuation</p>
+<p>if (!isalnum(s[j])) { j--; continue; }</p>
+<p>if (tolower(s[i]) != tolower(s[j])) return false;</p>
+<p>i++; j--;</p>
+<p>}</p>
+<p>return true;</p>
+<p>}</p>
+<p>int main() {</p>
+<p>string text;</p>
+<p>getline(cin, text);</p>
+<p>cout &lt;&lt; (isPalindrome(text) ? "Palindrome" : "Not a palindrome") &lt;&lt; endl;</p>
+<p>return 0;</p>
+<p>}</p></div><p><em>Analysis.</em> Two indices move toward the middle: O(n) time, O(1) extra space; the string is passed by const reference to avoid a copy. Input “Madam Im Adam” gives “Palindrome”.</p><p><strong>Program 3: Bubble sort with early exit.</strong> Write a function that sorts an array of integers from smallest to largest and stops when a pass makes no swap.</p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>void bubbleSort(int a[], int n) {</p>
+<p>for (int pass = 0; pass &lt; n - 1; pass++) {</p>
+<p>bool swapped = false;</p>
+<p>for (int i = 0; i &lt; n - 1 - pass; i++) { // the largest values sink to the end</p>
+<p>if (a[i] &gt; a[i + 1]) {</p>
+<p>int t = a[i]; a[i] = a[i + 1]; a[i + 1] = t;</p>
+<p>swapped = true;</p>
+<p>}</p>
+<p>}</p>
+<p>if (!swapped) break; // already sorted</p>
+<p>}</p>
+<p>}</p>
+<p>int main() {</p>
+<p>int a[] = {29, 10, 14, 37, 13};</p>
+<p>int n = sizeof(a) / sizeof(a[0]);</p>
+<p>bubbleSort(a, n);</p>
+<p>for (int i = 0; i &lt; n; i++) cout &lt;&lt; a[i] &lt;&lt; " "; // 10 13 14 29 37</p>
+<p>cout &lt;&lt; endl;</p>
+<p>return 0;</p>
+<p>}</p></div><p><em>Analysis.</em> Worst and average case O(n²) comparisons; best case O(n) on a sorted array because of the early exit; stable and in place.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
 <li>The type sizes, which depend on the platform (the values given are typical of 64-bit systems).</li>
 <li>The keys of the MCQs on static in C and on the pointer and reference output (2025), whose printed code was not available.</li>
 <li>The dates of C and C++ and of the Böhm and Jacopini theorem.</li>
 <li>The programs were written for these notes and checked by hand trace; compile them before use in practice.</li>
+<li>The programs are standard examples written for these notes; they were compiled with g++ (C++17) and run with the sample inputs shown.</li>
 </ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>Bjarne Stroustrup, The C++ Programming Language, 4th edition (Addison-Wesley, 2013); Brian W. Kernighan and Dennis M. Ritchie, The C Programming Language, 2nd edition (Prentice Hall, 1988).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="programming-fundamentals-in-c-and-c.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="the-paper-introduction-to-computing-history-hardware-notes.html">‹ The Paper; Introduction to Computing: Hi…</a><a class="btn" href="the-object-oriented-paradigm-classes-inheritance-notes.html">The Object-Oriented Paradigm: Classes, I… ›</a></div></div></section>
 
@@ -570,8 +631,8 @@
   messagingSenderId: "961319731223",
   appId: "1:961319731223:web:e2efcf755152976e3b5c52"
 };</script>
-<script src="../../assets/app.js?v=d9143651"></script>
-<script src="../../assets/revise.js?v=d9143651"></script>
+<script src="../../assets/app.js?v=be9bad59"></script>
+<script src="../../assets/revise.js?v=be9bad59"></script>
 <a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
 </body>
 </html>

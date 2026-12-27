@@ -43,7 +43,8 @@ QFIX = {
     'The largest single item of current expenditure in the budget of Pakistan is:':
         {'why': 'Markup of Rs8,054 billion is over 40 percent of the 2026-27 outlay. Defence is about Rs3 trillion.', 'other': ''},
 }
-NOTE_FIX = {'Rs8,045 billion': 'Rs8,054 billion', 'Rs160.5 billion': 'Rs161 billion'}
+NOTE_FIX = {'Rs8,045 billion': 'Rs8,054 billion', 'Rs160.5 billion': 'Rs161 billion',
+            '<strong>135th of 180</strong> countries in its Corruption Perceptions Index for 2024': '<strong>136th of 182</strong> countries in its Corruption Perceptions Index for 2025 (score 28; 135th of 180 in 2024)'}
 P.QFIX = QFIX
 P.NOTE_FIX = NOTE_FIX
 # questions about the CSS paper itself: never borrowed by other exams

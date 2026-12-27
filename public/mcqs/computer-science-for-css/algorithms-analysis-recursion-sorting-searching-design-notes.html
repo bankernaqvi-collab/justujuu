@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
-<link rel="stylesheet" href="../../assets/style.css?v=d9143651">
+<link rel="stylesheet" href="../../assets/style.css?v=be9bad59">
 
 </head>
 <body data-root="../../" data-nolect="1">
@@ -40,7 +40,7 @@
 <section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
 <h1>Algorithms: Analysis, Recursion, Sorting, Searching, Design Paradigms, Graph Algorithms, Heuristic Search, Genetic Algorithms and Encryption (DES, RSA): Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
 <div class="btns"><a class="btn red" href="algorithms-analysis-recursion-sorting-searching-design.html#testmount">Test yourself</a><a class="btn ghost" href="algorithms-analysis-recursion-sorting-searching-design.html#practice">Practise MCQs</a></div></div></section>
-<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="algorithms-and-their-properties-time-and-space-complexity-as">Algorithms and their Properties; Time and Space Complexity; Asymptotic Notation (O, Ω, Θ, o); Recurrences and the Master Theorem; Recursion and the Fibonacci Example; Searching: Linear, Binary (Recursive and Iterative), Interpolation, Hashing; Sorting: Bubble, Selection, Insertion, Merge, Quick, Heap, Counting, Radix; Choice of Sorting Algorithm; Divide and Conquer, Greedy, Dynamic Programming, Backtracking; Huffman Coding; Graph Algorithms: BFS, DFS, Dijkstra, Bellman-Ford, Floyd-Warshall, Prim, Kruskal, Topological Sort; Heuristic Search and A*; Genetic Algorithms; Encryption: DES, AES and RSA; P and NP</h2><h3>Introduction</h3><p>Section B of Paper I asks for algorithm design and analysis every year: in 2024, the choice of sorting algorithms for ten data sets, recursive and iterative binary search, and a BFS that reports distances; in 2025, the time complexity of recursive Fibonacci and a quicksort trace of ten parcel weights; in 2026, why binary search fails on unsorted lists, time against space complexity, and the choice of a data structure for millions of product IDs. MCQs test asymptotic notation, hash search time, greedy algorithms, Huffman coding, the efficiency of shortest-path search, the size of DES round keys and symmetric keys. This section covers the theory with worked traces; data structures follow in Section V.</p><h3>Central Points</h3><ul>
+<section class="band"><div class="wrap"><p class="revline">Last updated 27 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="algorithms-and-their-properties-time-and-space-complexity-as">Algorithms and their Properties; Time and Space Complexity; Asymptotic Notation (O, Ω, Θ, o); Recurrences and the Master Theorem; Recursion and the Fibonacci Example; Searching: Linear, Binary (Recursive and Iterative), Interpolation, Hashing; Sorting: Bubble, Selection, Insertion, Merge, Quick, Heap, Counting, Radix; Choice of Sorting Algorithm; Divide and Conquer, Greedy, Dynamic Programming, Backtracking; Huffman Coding; Graph Algorithms: BFS, DFS, Dijkstra, Bellman-Ford, Floyd-Warshall, Prim, Kruskal, Topological Sort; Heuristic Search and A*; Genetic Algorithms; Encryption: DES, AES and RSA; P and NP</h2><h3>Introduction</h3><p>Section B of Paper I asks for algorithm design and analysis every year: in 2024, the choice of sorting algorithms for ten data sets, recursive and iterative binary search, and a BFS that reports distances; in 2025, the time complexity of recursive Fibonacci and a quicksort trace of ten parcel weights; in 2026, why binary search fails on unsorted lists, time against space complexity, and the choice of a data structure for millions of product IDs. MCQs test asymptotic notation, hash search time, greedy algorithms, Huffman coding, the efficiency of shortest-path search, the size of DES round keys and symmetric keys. This section covers the theory with worked traces; data structures follow in Section V.</p><h3>Central Points</h3><ul>
 <li>An <strong>algorithm</strong> is a finite, well-defined sequence of steps that solves a problem; properties: input, output, definiteness, finiteness, effectiveness (Knuth).</li>
 <li><strong>Efficiency</strong> is judged by <strong>time and space complexity</strong> (MCQ of 2026), not code length or programmer experience.</li>
 <li><strong>Notation:</strong> O (upper bound), Ω (lower bound), Θ (tight bound), <strong>o (strict upper bound)</strong> and ω (strict lower bound); the MCQ of 2025 on a strict upper bound is “None of these” if little-o is meant.</li>
@@ -587,11 +587,180 @@
 <li><strong>Recursive Fibonacci; quicksort of parcel weights</strong> (2025 P-I, Q.6(b), (c)): parts 4 and 6.</li>
 <li><strong>Binary search on unsorted lists; time and space complexity</strong> (2026 P-I, Q.5(a), (b)): parts 5 and 1.</li>
 <li><strong>Postfix evaluation; data structure for product IDs</strong> (2026 P-I, Q.5(c), Q.8(c)): Section V.</li>
-</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+</ul><h3>Further Solved Problems</h3><p><strong>Problem 1: Dijkstra's algorithm.</strong> Find the shortest paths from A in the directed graph with edges A→B 4, A→C 2, B→C 5, B→D 10, C→E 3, E→D 4, E→F 6, D→F 11.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Step (vertex settled)</strong></th>
+<th><strong>A</strong></th>
+<th><strong>B</strong></th>
+<th><strong>C</strong></th>
+<th><strong>D</strong></th>
+<th><strong>E</strong></th>
+<th><strong>F</strong></th>
+</tr>
+<tr>
+<th>Start</th>
+<th>0</th>
+<th>∞</th>
+<th>∞</th>
+<th>∞</th>
+<th>∞</th>
+<th>∞</th>
+</tr>
+<tr>
+<th>A (0)</th>
+<th>0</th>
+<th>4</th>
+<th>2</th>
+<th>∞</th>
+<th>∞</th>
+<th>∞</th>
+</tr>
+<tr>
+<th>C (2)</th>
+<th>0</th>
+<th>4</th>
+<th>2</th>
+<th>∞</th>
+<th>5</th>
+<th>∞</th>
+</tr>
+<tr>
+<th>B (4)</th>
+<th>0</th>
+<th>4</th>
+<th>2</th>
+<th>14</th>
+<th>5</th>
+<th>∞</th>
+</tr>
+<tr>
+<th>E (5)</th>
+<th>0</th>
+<th>4</th>
+<th>2</th>
+<th>9</th>
+<th>5</th>
+<th>11</th>
+</tr>
+<tr>
+<th>D (9)</th>
+<th>0</th>
+<th>4</th>
+<th>2</th>
+<th>9</th>
+<th>5</th>
+<th>11</th>
+</tr>
+<tr>
+<th>F (11)</th>
+<th>0</th>
+<th>4</th>
+<th>2</th>
+<th>9</th>
+<th>5</th>
+<th>11</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><em>Result.</em> Distances: B 4 (A→B), C 2 (A→C), E 5 (A→C→E), D 9 (A→C→E→D), F 11 (A→C→E→F). The algorithm settles the closest unsettled vertex at each step and relaxes the edges that leave it; with a binary heap it runs in O((V + E) log V); it fails with negative edge weights (use Bellman-Ford).</p><p><strong>Problem 2: Huffman coding.</strong> Characters and frequencies: a 45, b 13, c 12, d 16, e 9, f 5 (total 100).</p><p><em>Merges (always the two smallest).</em> 5 (f) + 9 (e) = 14; 12 (c) + 13 (b) = 25; 14 + 16 (d) = 30; 25 + 30 = 55; 45 (a) + 55 = 100.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Character</strong></th>
+<th><strong>Frequency</strong></th>
+<th><strong>Code</strong></th>
+<th><strong>Bits</strong></th>
+</tr>
+<tr>
+<th>a</th>
+<th>45</th>
+<th>0</th>
+<th>1</th>
+</tr>
+<tr>
+<th>b</th>
+<th>13</th>
+<th>101</th>
+<th>3</th>
+</tr>
+<tr>
+<th>c</th>
+<th>12</th>
+<th>100</th>
+<th>3</th>
+</tr>
+<tr>
+<th>d</th>
+<th>16</th>
+<th>111</th>
+<th>3</th>
+</tr>
+<tr>
+<th>e</th>
+<th>9</th>
+<th>1101</th>
+<th>4</th>
+</tr>
+<tr>
+<th>f</th>
+<th>5</th>
+<th>1100</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><em>Total bits</em> = 45 x 1 + 13 x 3 + 12 x 3 + 16 x 3 + 9 x 4 + 5 x 4 = <strong>224 bits</strong>, against 300 bits for a fixed 3-bit code (about 25 per cent fewer bits). Huffman codes are prefix-free (no code is a prefix of another), so decoding is unambiguous; the greedy choice of the two least frequent nodes gives an optimal prefix code. (Codes may differ in 0/1 labels with different tie-breaks, but the total length is the same.)</p><p><strong>Problem 3: The master theorem.</strong> For T(n) = aT(n/b) + f(n), compare f(n) with n^(log_b a).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Recurrence</strong></th>
+<th><strong>n^(log_b a)</strong></th>
+<th><strong>Case</strong></th>
+<th><strong>Solution</strong></th>
+</tr>
+<tr>
+<th>T(n) = 2T(n/2) + n (merge sort)</th>
+<th>n</th>
+<th>f(n) = Θ(n^(log_b a)): case 2</th>
+<th>Θ(n log n)</th>
+</tr>
+<tr>
+<th>T(n) = 8T(n/2) + n^2</th>
+<th>n^3</th>
+<th>f(n) polynomially smaller: case 1</th>
+<th>Θ(n^3)</th>
+</tr>
+<tr>
+<th>T(n) = T(n/2) + 1 (binary search)</th>
+<th>n^0 = 1</th>
+<th>case 2</th>
+<th>Θ(log n)</th>
+</tr>
+<tr>
+<th>T(n) = 3T(n/4) + n log n</th>
+<th>n^0.793</th>
+<th>f(n) polynomially larger, regularity holds: case 3</th>
+<th>Θ(n log n)</th>
+</tr>
+<tr>
+<th>T(n) = 7T(n/2) + n^2 (Strassen)</th>
+<th>n^2.807</th>
+<th>case 1</th>
+<th>Θ(n^2.807)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
 <li>The Huffman code table (codes may differ when ties are broken differently, but lengths are standard).</li>
 <li>The keys of the MCQs on strict upper bound, fastest search (2025) and shortest-path complexity (2024), which are doubtful.</li>
 <li>The DES break details (EFF 1998) and the dates of DES, AES, RSA and genetic algorithms.</li>
 <li>The quicksort trace and the Dijkstra and RSA examples were computed by program before inclusion.</li>
+<li>The Dijkstra, Huffman and master theorem problems are constructed examples, checked by a short program.</li>
 </ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>T. H. Cormen, C. E. Leiserson, R. L. Rivest and C. Stein, Introduction to Algorithms, 4th edition (MIT Press, 2022), chapters 2 to 4 on analysis and recurrences.</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>R. L. Rivest, A. Shamir and L. Adleman, “A Method for Obtaining Digital Signatures and Public-Key Cryptosystems”, Communications of the ACM, vol. 21, no. 2 (1978).</em> <a href="#fr2" aria-label="Back">↩</a></li></ol></article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="algorithms-analysis-recursion-sorting-searching-design.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="the-object-oriented-paradigm-classes-inheritance-notes.html">‹ The Object-Oriented Paradigm: Classes, I…</a><a class="btn" href="data-structures-arrays-stacks-queues-linked-lists-trees-notes.html">Data Structures: Arrays, Stacks, Queues,… ›</a></div></div></section>
 
@@ -617,8 +786,8 @@
   messagingSenderId: "961319731223",
   appId: "1:961319731223:web:e2efcf755152976e3b5c52"
 };</script>
-<script src="../../assets/app.js?v=d9143651"></script>
-<script src="../../assets/revise.js?v=d9143651"></script>
+<script src="../../assets/app.js?v=be9bad59"></script>
+<script src="../../assets/revise.js?v=be9bad59"></script>
 <a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
 </body>
 </html>

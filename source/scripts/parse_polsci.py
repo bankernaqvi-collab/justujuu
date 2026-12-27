@@ -164,7 +164,7 @@ def notes():
         if tidx is not None:
             for a_, b_ in NOTE_FIX.items():
                 out = out.replace(a_, b_)
-        return out
+        return tidy_author(out)
     guide = None; per = {}
     for h1, els in parts.items():
         ti = topic_of(h1)
@@ -173,6 +173,20 @@ def notes():
             else: raise SystemExit('unmatched chapter: ' + h1)
         else: per[ti] = render(els, ti)
     return guide, per
+
+# The writer's own working notes in the owner's later editions (Dec 2026): "Not checked against a source (model answers): ...",
+# "from memory", "checked against my memory of ...". Students see a plain line telling them what to check instead.
+_GENERIC = re.compile(r'<p>(?:<strong>)?Not checked against a source[^<]*?(?:</strong>)?[^<]*?(?:standard reference knowledge|line by line)[^<]*</p>')
+_NOTHING = re.compile(r'<p>(?:<strong>)?Not checked against a source(?: \(model answers?\))?:(?:</strong>)?\s*nothing;[^<]*</p>')
+TIDY = [(r'(?:<strong>)?Not checked against a source(?: \(model answers?\))?:(?:</strong>)?', 'Check these points in a standard textbook or the official source before you quote them:'),
+        (r' \(checked against my memory of the 1841 text, not against a printed copy\)', ''),
+        (r'is quoted from memory in the standard form of words', 'is given in its standard form of words'),
+        (r'(follows [^.;<]{0,80}?) from memory', r'\1'), (r' (?:quoted|recalled) from memory(?:, not checked figures)?', '')]
+def tidy_author(h):
+    h = _GENERIC.sub('<p class="note">Before the exam, check the key dates, figures and references in these model answers against a standard textbook or the official source.</p>', h)
+    h = _NOTHING.sub('', h)
+    for a, b in TIDY: h = re.sub(a, b, h)
+    return h
 
 def notes_only(out, guide_too=True):
     """--notes-only: the owner sent new notes but not the MCQ file; keep the questions already in the data file."""

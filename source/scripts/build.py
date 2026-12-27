@@ -322,13 +322,24 @@ PHL = json.load(open(_PHF, encoding='utf-8')) if os.path.exists(_PHF) else None
 PHL_NAME = PHL['subject'] if PHL else None
 PHL_NOTE = ('CSS Philosophy (optional Group VI), syllabus section {n}. Questions marked “Past paper” are from FPSC’s CSS papers, typed again '
             '(not an official FPSC key).')
+PHL_BOOK = None
 if PHL:
     _i = next((i for i, x in enumerate(data) if x['name'] == ANT_NAME), len(data) - 1)
     data.insert(_i + 1, {'name': PHL_NAME, 'phl': True,
                          'topics': [{'name': t['name'], 'qs': t['qs'], 'notice': PHL_NOTE.format(n=t['num'])} for t in PHL['topics'] if t['qs']],
-                         'notes_intro': 'Notes for the CSS Philosophy paper, section by section on the FPSC syllabus: the nature of philosophy and its methods, theories of knowledge, ontology, ethics, Muslim thinkers and contemporary movements, with public-domain extracts, summary boxes, past questions and model outlines. Sections are added as they are ready.'})
+                         'notes_intro': 'Notes for the CSS Philosophy paper, section by section on the FPSC syllabus: the nature of philosophy and its methods, theories of knowledge, ontology, ethics, Muslim thinkers and contemporary movements, with public-domain extracts, summary boxes, past questions and model outlines.'})
     for t in PHL['topics']:
         if t['qs'] and t['notes']: NOTES[f"{PHL_NAME}|{t['name']}"] = {'title': t['name'], 'html': t['notes']}
+    _phl_rest = [t for t in PHL['topics'] if not t['qs'] and t['notes']]   # full notes came 27 Dec 2026; MCQs for V-XII to follow
+    if _phl_rest:
+        _sl = lambda x: re.sub(r'[^a-z0-9]+', '-', x.lower()).strip('-')[:60].strip('-')
+        PHL_BOOK = {'slug': 'css-philosophy-notes', 'title': 'Philosophy for CSS: Notes on the Sections Whose MCQs Are Coming',
+                    'short': 'Philosophy (more notes)', 'subject': PHL_NAME, 'section': 'notes', 'lang': 'en',
+                    'intro': 'CSS Philosophy notes for the syllabus sections whose MCQs are coming soon.',
+                    'chapters': [{'slug': _sl(t['name']), 'title': t['name'], 'sub': f'Syllabus section {t["num"]}', 'html': t['notes']} for t in _phl_rest]}
+        PHL_BOOK['path'] = f'notes/{PHL_BOOK["slug"]}.html'
+        for c in PHL_BOOK['chapters']: c['path'] = f'notes/{PHL_BOOK["slug"]}/{c["slug"]}.html'
+        BOOKS.append(PHL_BOOK)
 
 # ---------- English Literature for CSS (owner's CSS notes + MCQs, 19 Dec 2026; parse_englit.py -> englit.json) ----------
 # CSS optional Group V (one paper, 100 marks): twelve sections following the FPSC syllabus author by author.
@@ -536,7 +547,33 @@ for _c in CSL_CFG:
     _f = os.path.join(os.path.dirname(SRC_JSON), _c['file'] + '.json')
     if not os.path.exists(_f): continue
     _c['data'] = json.load(open(_f, encoding='utf-8')); _c['name'] = _c['data']['subject']; CSL.append(_c)
-CSL_HUBS = tuple(c['hub'] for c in CSL)
+# CSS optional subjects that have notes but no MCQs yet (owner, 27 Dec 2026; parse_notesonly.py -> notes_<key>.json). Each gets a hub
+# with its sections, a notes page per section (RTL with a Naskh font for Arabic and Sindhi) and links from the CSS pages. When the
+# MCQ file comes, give the subject its own parser and a CSL_CFG entry, and remove it here (the addresses then change: add redirects).
+CSN_CFG = [
+ dict(key='indopak', fslug='history-of-pakistan-and-india', hub='history-pakistan-india-css.html', short='History of Pakistan and India', group='IV',
+      card='One paper: Muslim rule and heritage, British rule, reforms and the Muslim struggle, the Pakistan Movement, and Pakistan since 1947: military rule, 1971, democracy and foreign policy.',
+      desc='Muslim rule in India from 712 to 1857, British rule and the reforms, the Muslim struggle and the Pakistan Movement, and the history of Pakistan from 1947: early challenges, military rule, the separation of East Pakistan, the working of democracy and foreign policy to 1999'),
+ dict(key='journalism', fslug='journalism-and-mass-communication', hub='journalism-mass-communication-css.html', short='Journalism and Mass Communication', group='VII',
+      card='One paper: communication models and theories, international communication, media and society, the press and electronic media in Pakistan, development communication, PR, media laws and ethics.',
+      desc='communication and its models, normative, effects and audience theories, global communication, media and society, the press and electronic and digital media in Pakistan, development support communication, public relations, media laws and media ethics'),
+ dict(key='arabic', fslug='arabic', hub='arabic-css.html', short='Arabic', group='VII', lang='ar',
+      card='One paper, in Arabic: literature from the pre-Islamic age to modern times, criticism, Arabic in the subcontinent, the prescribed poems, grammar, morphology and rhetoric.',
+      desc='the Arabic language and its sciences, literature from the pre-Islamic age and the Mu‘allaqat through the Umayyad, Abbasid and Andalusian ages to modern poetry, drama and fiction, criticism and oratory, Arabic in the subcontinent, the prescribed poems, grammar, morphology, rhetoric and prosody'),
+ dict(key='sindhi', fslug='sindhi', hub='sindhi-css.html', short='Sindhi', group='VII', lang='sd',
+      card='One paper, in Sindhi: the language and its dialects, folk literature, the periods of literature, classical and modern poets, Shah Abdul Latif, prose, fiction, criticism and translation.',
+      desc='the antiquity, origin and dialects of Sindhi, folk literature, the periods of Sindhi literature, the classical poets and Shah Abdul Latif Bhittai, genres of poetry, modern poets and resistance literature, prose writers, the novel, short story, drama and travelogue, criticism and translation'),
+]
+CSN = []
+for _c in CSN_CFG:
+    _f = os.path.join(os.path.dirname(SRC_JSON), f'notes_{_c["key"]}.json')
+    if not os.path.exists(_f): continue
+    _c['data'] = json.load(open(_f, encoding='utf-8')); _c['name'] = _c['data']['subject']; _c.setdefault('lang', 'en')
+    _c['dir'] = 'notes/' + _c['hub'].replace('.html', '')
+    for _t in _c['data']['topics']: _t['path'] = f"{_c['dir']}/{re.sub(r'[^a-z0-9]+', '-', _t['name'].lower()).strip('-')[:60].strip('-')}.html"
+    CSN.append(_c)
+CSN_BY = {c['fslug']: c for c in CSN}
+CSL_HUBS = tuple(c['hub'] for c in CSL) + tuple(c['hub'] for c in CSN)
 def _cslk(hub, label):   # a subject name in the scheme tables, linked when its hub exists
     return f'<a href="{hub}">{label}</a>' if hub in CSL_HUBS else label
 for _c in CSL:   # the MCQ practices of each subject: one, or one per paper ('papers'); weights 'w' run over all sections, 20 per practice
@@ -3831,7 +3868,7 @@ css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <h3>Compulsory subjects (600 marks)</h3>
 {tbl(["Subject", "Marks"], [['<a href="english.html">English Essay</a>', "100"], ['<a href="english.html">English Precis and Composition</a>', "100"], ['<a href="general-science-ability.html">General Science and Ability</a>' if GSA else "General Science and Ability", "100"], ['<a href="css-current-affairs.html">Current Affairs</a>' if CSCA else "Current Affairs", "100"], ['<a href="pakistan-affairs.html">Pakistan Affairs</a>' if PAF else 'Pakistan Affairs', "100"], ["Islamic Studies / Comparative Study of Major Religions", "100"]])}
 <h3 style="margin-top:24px">Optional subjects (600 marks)</h3>
-{tbl(["Group", "Subjects", "Marks allowed"], [["I", _cslk("accountancy-auditing-css.html", "Accountancy") + ", " + ('<a href="economics-css.html">Economics</a>' if ECN else "Economics") + ", " + _cslk("computer-science-css.html", "Computer Science") + ", " + ('<a href="political-science.html">Political Science</a>' if POLSCI else "Political Science") + ", " + ('<a href="international-relations.html">International Relations</a>' if IR else "International Relations"), "200"], ["II", ('<a href="physics-css.html">Physics</a>' if PHY else "Physics") + ", " + ('<a href="chemistry-css.html">Chemistry</a>' if CHM else "Chemistry") + ", " + _cslk("applied-mathematics-css.html", "Applied Mathematics") + ", " + _cslk("pure-mathematics-css.html", "Pure Mathematics") + ", " + _cslk("statistics-css.html", "Statistics") + ", " + _cslk("geology-css.html", "Geology") + "", "200"], ["III", ('<a href="business-administration-css.html">Business Administration</a>, ' if "business-administration-css.html" in CSL_HUBS else "Business Administration, ") + ('<a href="public-administration-css.html">Public Administration</a>' if PAD else "Public Administration") + ", " + ('<a href="governance-css.html">Governance and Public Policies</a>' if GOV else "Governance and Public Policies") + ", " + _cslk("town-planning-css.html", "Town Planning") + "", "100"], ["IV", "Pakistan and India History, " + ('<a href="islamic-history-css.html">Islamic History</a>' if IHC else "Islamic History") + ", British History, " + ('<a href="european-history-css.html">European History</a>' if EUH else "European History") + ", " + ('<a href="history-of-usa.html">USA History</a>' if USA else "USA History"), "100"], ["V", ('<a href="gender-studies-css.html">Gender Studies</a>' if GND else "Gender Studies") + ", " + ('<a href="environmental-science-css.html">Environmental Sciences</a>' if ENV else "Environmental Sciences") + ", " + _cslk("agriculture-forestry-css.html", "Agriculture and Forestry") + ", " + _cslk("botany-css.html", "Botany") + ", " + _cslk("zoology-css.html", "Zoology") + ", " + ('<a href="english-literature-css.html">English Literature</a>' if ELT else "English Literature") + ", Urdu Literature", "100"], ["VI", '<a href="law.html">Law, Constitutional Law</a>, International Law, Muslim Law, Mercantile Law, ' + _cslk('criminology-css.html', 'Criminology') + ', ' + ('<a href="philosophy-css.html">Philosophy</a>' if PHL else 'Philosophy'), "100"], ["VII", "Journalism, " + ('<a href="psychology-css.html">Psychology</a>' if PSY else "Psychology") + (', <a href="geography-css.html">Geography</a>, ' if "geography-css.html" in CSL_HUBS else ", Geography, ") + ('<a href="sociology-css.html">Sociology</a>' if SOC else "Sociology") + ", " + ('<a href="anthropology-css.html">Anthropology</a>' if ANT else "Anthropology") + ", " + ('<a href="punjabi-css.html">Punjabi</a>' if PJ else "Punjabi") + ", Sindhi, " + ('<a href="pashto-css.html">Pashto</a>' if PSH else "Pashto") + ", Balochi, Persian, Arabic", "100"]])}
+{tbl(["Group", "Subjects", "Marks allowed"], [["I", _cslk("accountancy-auditing-css.html", "Accountancy") + ", " + ('<a href="economics-css.html">Economics</a>' if ECN else "Economics") + ", " + _cslk("computer-science-css.html", "Computer Science") + ", " + ('<a href="political-science.html">Political Science</a>' if POLSCI else "Political Science") + ", " + ('<a href="international-relations.html">International Relations</a>' if IR else "International Relations"), "200"], ["II", ('<a href="physics-css.html">Physics</a>' if PHY else "Physics") + ", " + ('<a href="chemistry-css.html">Chemistry</a>' if CHM else "Chemistry") + ", " + _cslk("applied-mathematics-css.html", "Applied Mathematics") + ", " + _cslk("pure-mathematics-css.html", "Pure Mathematics") + ", " + _cslk("statistics-css.html", "Statistics") + ", " + _cslk("geology-css.html", "Geology") + "", "200"], ["III", ('<a href="business-administration-css.html">Business Administration</a>, ' if "business-administration-css.html" in CSL_HUBS else "Business Administration, ") + ('<a href="public-administration-css.html">Public Administration</a>' if PAD else "Public Administration") + ", " + ('<a href="governance-css.html">Governance and Public Policies</a>' if GOV else "Governance and Public Policies") + ", " + _cslk("town-planning-css.html", "Town Planning") + "", "100"], ["IV", _cslk("history-pakistan-india-css.html", "Pakistan and India History") + ", " + ('<a href="islamic-history-css.html">Islamic History</a>' if IHC else "Islamic History") + ", British History, " + ('<a href="european-history-css.html">European History</a>' if EUH else "European History") + ", " + ('<a href="history-of-usa.html">USA History</a>' if USA else "USA History"), "100"], ["V", ('<a href="gender-studies-css.html">Gender Studies</a>' if GND else "Gender Studies") + ", " + ('<a href="environmental-science-css.html">Environmental Sciences</a>' if ENV else "Environmental Sciences") + ", " + _cslk("agriculture-forestry-css.html", "Agriculture and Forestry") + ", " + _cslk("botany-css.html", "Botany") + ", " + _cslk("zoology-css.html", "Zoology") + ", " + ('<a href="english-literature-css.html">English Literature</a>' if ELT else "English Literature") + ", Urdu Literature", "100"], ["VI", '<a href="law.html">Law, Constitutional Law</a>, International Law, Muslim Law, Mercantile Law, ' + _cslk('criminology-css.html', 'Criminology') + ', ' + ('<a href="philosophy-css.html">Philosophy</a>' if PHL else 'Philosophy'), "100"], ["VII", _cslk("journalism-mass-communication-css.html", "Journalism") + ", " + ('<a href="psychology-css.html">Psychology</a>' if PSY else "Psychology") + (', <a href="geography-css.html">Geography</a>, ' if "geography-css.html" in CSL_HUBS else ", Geography, ") + ('<a href="sociology-css.html">Sociology</a>' if SOC else "Sociology") + ", " + ('<a href="anthropology-css.html">Anthropology</a>' if ANT else "Anthropology") + ", " + ('<a href="punjabi-css.html">Punjabi</a>' if PJ else "Punjabi") + ", " + _cslk("sindhi-css.html", "Sindhi") + ", " + ('<a href="pashto-css.html">Pashto</a>' if PSH else "Pashto") + ", Balochi, Persian, " + _cslk("arabic-css.html", "Arabic"), "100"]])}
 <p class="note" style="margin-top:12px">Select optional subjects worth 600 marks according to group restrictions.</p></div></section>
 <section class="band" id="passing"><div class="wrap prose"><h2>5. Passing marks</h2>
 {tbl(["Component", "Passing marks"], [["Essay", "40%"], ["English Precis", "40%"], ["Islamic Studies", "40%"], ["General Knowledge (three papers combined)", "120/300"], ["Each optional subject", "33%"], ["Written aggregate", "600/1,200"], ["Interview", "100/300"]])}</div></section>
@@ -3915,10 +3952,10 @@ CSS_COMP = [
 CSS_OPT = [["I", _cslk("accountancy-auditing-css.html", "Accountancy and Auditing") + ", " + ('<a href="economics-css.html">Economics</a>' if ECN else "Economics") + ", " + _cslk("computer-science-css.html", "Computer Science") + ", " + ('<a href="political-science.html">Political Science</a>' if POLSCI else "Political Science") + ", " + ('<a href="international-relations.html">International Relations</a>' if IR else "International Relations"), "200"],
            ["II", ('<a href="physics-css.html">Physics</a>' if PHY else "Physics") + ", " + ('<a href="chemistry-css.html">Chemistry</a>' if CHM else "Chemistry") + " (200 each); " + _cslk("applied-mathematics-css.html", "Applied Mathematics") + ", " + _cslk("pure-mathematics-css.html", "Pure Mathematics") + ", " + _cslk("statistics-css.html", "Statistics") + ", " + _cslk("geology-css.html", "Geology") + " (100 each)", "200"],
            ["III", ('<a href="business-administration-css.html">Business Administration</a>, ' if "business-administration-css.html" in CSL_HUBS else "Business Administration, ") + ('<a href="public-administration-css.html">Public Administration</a>' if PAD else "Public Administration") + ", " + ('<a href="governance-css.html">Governance and Public Policies</a>' if GOV else "Governance and Public Policies") + ", " + _cslk("town-planning-css.html", "Town Planning and Urban Management"), "100"],
-           ["IV", "History of Pakistan and India, " + ('<a href="islamic-history-css.html">Islamic History and Culture</a>' if IHC else "Islamic History and Culture") + ", British History, " + ('<a href="european-history-css.html">European History</a>' if EUH else "European History") + ", " + ('<a href="history-of-usa.html">History of the USA</a>' if USA else "History of the USA"), "100"],
+           ["IV", _cslk("history-pakistan-india-css.html", "History of Pakistan and India") + ", " + ('<a href="islamic-history-css.html">Islamic History and Culture</a>' if IHC else "Islamic History and Culture") + ", British History, " + ('<a href="european-history-css.html">European History</a>' if EUH else "European History") + ", " + ('<a href="history-of-usa.html">History of the USA</a>' if USA else "History of the USA"), "100"],
            ["V", ('<a href="gender-studies-css.html">Gender Studies</a>' if GND else "Gender Studies") + ", " + ('<a href="environmental-science-css.html">Environmental Sciences</a>' if ENV else "Environmental Sciences") + ", " + _cslk("agriculture-forestry-css.html", "Agriculture and Forestry") + ", " + _cslk("botany-css.html", "Botany") + ", " + _cslk("zoology-css.html", "Zoology") + ", " + ('<a href="english-literature-css.html">English Literature</a>' if ELT else "English Literature") + ", Urdu Literature", "100"],
            ["VI", ('<a href="law-css.html">Law</a>' if 'law-css.html' in CSL_HUBS else 'Law') + ', <a href="law.html">Constitutional Law</a>, International Law, ' + ('<a href="muslim-law-css.html">Muslim Law and Jurisprudence</a>' if 'muslim-law-css.html' in CSL_HUBS else 'Muslim Law and Jurisprudence') + ', ' + ('<a href="mercantile-law-css.html">Mercantile Law</a>' if 'mercantile-law-css.html' in CSL_HUBS else 'Mercantile Law') + ', ' + _cslk('criminology-css.html', 'Criminology') + ', ' + ('<a href="philosophy-css.html">Philosophy</a>' if PHL else 'Philosophy'), "100"],
-           ["VII", "Journalism and Mass Communication, " + ('<a href="psychology-css.html">Psychology</a>' if PSY else "Psychology") + (', <a href="geography-css.html">Geography</a>, ' if "geography-css.html" in CSL_HUBS else ", Geography, ") + ('<a href="sociology-css.html">Sociology</a>' if SOC else "Sociology") + ", " + ('<a href="anthropology-css.html">Anthropology</a>' if ANT else "Anthropology") + ", " + ('<a href="punjabi-css.html">Punjabi</a>' if PJ else "Punjabi") + ", Sindhi, " + ('<a href="pashto-css.html">Pashto</a>' if PSH else "Pashto") + ", Balochi, Persian, Arabic", "100"]]
+           ["VII", _cslk("journalism-mass-communication-css.html", "Journalism and Mass Communication") + ", " + ('<a href="psychology-css.html">Psychology</a>' if PSY else "Psychology") + (', <a href="geography-css.html">Geography</a>, ' if "geography-css.html" in CSL_HUBS else ", Geography, ") + ('<a href="sociology-css.html">Sociology</a>' if SOC else "Sociology") + ", " + ('<a href="anthropology-css.html">Anthropology</a>' if ANT else "Anthropology") + ", " + ('<a href="punjabi-css.html">Punjabi</a>' if PJ else "Punjabi") + ", " + _cslk("sindhi-css.html", "Sindhi") + ", " + ('<a href="pashto-css.html">Pashto</a>' if PSH else "Pashto") + ", Balochi, Persian, " + _cslk("arabic-css.html", "Arabic"), "100"]]
 # FPSC's Pakistan Affairs syllabus, all 28 topics (CE-2016 syllabus, as in css-syllabus/pakistan-affairs.pdf; owner sent it, 11 Dec 2026),
 # each with the Justujuu topics that cover it. Keys are (subject, topic); a missing key is skipped with a warning.
 _PP, _P2, _EC, _IA, _CA, _CL, _IR, _PS = 'Pre-Partition History', 'Pakistan Studies II', 'Pakistan Economy and Development', 'International Affairs for PMS', 'Current Affairs', 'Constitutional Law', 'International Relations', 'Pakistan Studies'
@@ -4038,13 +4075,14 @@ def _opt_det(x):
     if sl not in CO.OPT: print('WARNING: no outline in css_optional.py for', sl); return ''
     mk, lines, rel = CO.OPT[sl]
     ready = CO.READY.get(sl)
-    tag = ' <span class="readytag">✓ Notes and MCQs on Justujuu</span>' if ready else ''
+    tag = ' <span class="readytag">✓ Notes and MCQs on Justujuu</span>' if ready else (' <span class="readytag">✓ Notes on Justujuu</span>' if sl in CSN_BY else '')
     rl = ' · '.join(y for y in (_co_link(i) for i in rel) if y)
     pp = f' · <a href="css-past-papers/{sl}.html">Past papers</a>' if sl in _PP_SLUGS else ''
-    return (f'<details class="optd" id="opt-{sl}"{" open" if ready else ""}><summary>{e(nm)} <span class="mk">{e(mk.split()[0])} marks{" · two papers" if "two" in mk else ""}</span>{tag}</summary>'
+    return (f'<details class="optd" id="opt-{sl}"{" open" if ready or sl in CSN_BY else ""}><summary>{e(nm)} <span class="mk">{e(mk.split()[0])} marks{" · two papers" if "two" in mk else ""}</span>{tag}</summary>'
             + ('<ul>' + ''.join(f'<li>{l}</li>' for l in lines) + '</ul>')
             + f'<p class="pract"><b>Official syllabus:</b> <a href="{syl(sl)}" target="_blank" rel="noopener">FPSC syllabus with recommended books (PDF)</a>{pp}</p>'
             + (f'<p class="pract"><b>Prepare on Justujuu:</b> {" · ".join(_co_link(i) for i in ready)}</p>' if ready else '')
+            + (f'<p class="pract"><b>Notes on Justujuu:</b> <a href="{CSN_BY[sl]["hub"]}">Notes on every section of the syllabus</a> (MCQs coming soon)</p>' if sl in CSN_BY and not ready else '')
             + (f'<p class="pract"><b>{"Also useful" if ready else "Related practice on Justujuu"}:</b> {rl}</p>' if rl else '')
             + '</details>')
 opt_syl = ''.join(f'<h3>{e(g["name"].replace("Optional ", ""))}</h3>' + ''.join(_opt_det(x) for x in g['subjects'])
@@ -4052,6 +4090,7 @@ opt_syl = ''.join(f'<h3>{e(g["name"].replace("Optional ", ""))}</h3>' + ''.join(
 _rnames = {x['slug']: x['name'] for g in (_cpp['groups'] if _cpp else []) for x in g['subjects']}
 OPT_READY = ('<div class="readybox"><h3>Optional subjects ready on Justujuu</h3><p>Full notes and MCQs, with MCQ practice for each paper:</p><ul>'
              + ''.join(f'<li><a href="#opt-{sl}"><b>{e(_rnames.get(sl, sl))}</b></a>: ' + ' · '.join(_co_link(i) for i in its) + '</li>' for sl, its in CO.READY.items())
+             + ''.join(f'<li><a href="#opt-{c["fslug"]}"><b>{e(_rnames.get(c["fslug"], c["short"]))}</b></a>: <a href="{c["hub"]}">Notes</a> (MCQs coming soon)</li>' for c in CSN)
              + '</ul><p class="note">More optional subjects will be added. For the rest, each outline below links the FPSC syllabus, past papers and any related practice on the site.</p></div>')
 css_syl = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Syllabus</p>
 <h1>CSS Syllabus: All Compulsory and Optional Papers</h1><p>The full CSS written-exam syllabus set by FPSC, explained in plain words for all six compulsory papers and every optional subject, with links to practise each paper on this site.</p>
@@ -4291,14 +4330,16 @@ if PHL:   # Philosophy hub: twelve sections in five groups (those still to come 
         for n in rng:
             t = PHL['topics'][n]
             if (PHL_NAME, t['name']) not in TOPIC:
-                out += f'<div class="topic"><span class="t">{e(t["num"])}. {e(t["name"])}</span><span class="muted" style="font-size:.9rem">Coming soon</span></div>'
+                c = next((c for c in PHL_BOOK['chapters'] if c['title'] == t['name']), None) if PHL_BOOK else None
+                out += (f'<div class="topic"><a class="t" href="{c["path"]}">{e(t["num"])}. {e(t["name"])}</a><span class="n">Notes · MCQs coming soon</span></div>' if c else
+                        f'<div class="topic"><span class="t">{e(t["num"])}. {e(t["name"])}</span><span class="muted" style="font-size:.9rem">Coming soon</span></div>')
                 continue
             _s, _t = TOPIC[(PHL_NAME, t['name'])]
             nb = f'<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["npath"]}">Notes</a>' if _t['note'] else ''
             out += f'<div class="topic"><a class="t" href="{_t["path"]}">{e(t["num"])}. {e(t["name"])}</a>{nb}<a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_t["path"]}#testmount">Test</a></div>'
         return out
     phl_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Philosophy</p>
-<h1>Philosophy for CSS: Notes, MCQs and Guide</h1><p>Philosophy is a 100-mark optional subject in Group VI of the CSS examination. Here are notes that follow the FPSC syllabus thinker by thinker, with arguments, key terms, criticisms, public-domain extracts, summary boxes and model outlines, MCQs with an explanation for every answer (past CSS questions marked with their year) and a 20-MCQ practice. The first sections are ready; the rest are being added.</p>
+<h1>Philosophy for CSS: Notes, MCQs and Guide</h1><p>Philosophy is a 100-mark optional subject in Group VI of the CSS examination. Here are notes that follow the FPSC syllabus thinker by thinker, with arguments, key terms, criticisms, public-domain extracts, summary boxes and model outlines, MCQs with an explanation for every answer (past CSS questions marked with their year) and a 20-MCQ practice. Notes cover all twelve sections; MCQs are ready for the first sections and the rest are coming.</p>
 <div class="btns"><a class="btn red" href="exams/css-philosophy.html">CSS MCQ practice (20 MCQs)</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="css-past-papers/philosophy.html">CSS past papers</a><a class="btn ghost" href="{syl('philosophy')}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div></div></section>
 <section class="band"><div class="wrap"><h2>What philosophy is, and its methods</h2>{_phl_rows(range(0, 2))}<h2>Theories of knowledge</h2>{_phl_rows(range(2, 5))}<h2>Ontology and ethics</h2>{_phl_rows(range(5, 8))}</div></section>
 <section class="band soft"><div class="wrap"><h2>Muslim thinkers</h2>{_phl_rows(range(8, 10))}<h2>Contemporary movements</h2>{_phl_rows(range(10, 12))}
@@ -4312,6 +4353,41 @@ if PHL:   # Philosophy hub: twelve sections in five groups (those still to come 
 {yt_band()}"""
     write('philosophy-css.html', page('philosophy-css.html', 'Philosophy for CSS: Notes, MCQs and Guide (FPSC Syllabus) | Justujuu',
           'Free CSS Philosophy preparation: notes on the FPSC syllabus thinker by thinker, MCQs with explanations including past CSS questions, and a 20-MCQ practice.', phl_body, 'css'))
+# ---------- CSS optional subjects with notes only (CSN, owner 27 Dec 2026): hub + one notes page per section ----------
+_NASKH = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap">'
+for _c in CSN:
+    _L = _c['lang']; _rtl = _L != 'en'
+    _la = f' lang="{_L}" dir="rtl"' if _rtl else ''
+    _tps = [t for t in _c['data']['topics'] if t['notes']]
+    _rows = ''.join(f'<div class="topic"><a class="t" href="{t["path"]}">{e(t["num"])}. {e(t["name"])}'
+                    + (f' <span{_la}>{e(t["nat"])}</span>' if _rtl and t.get('nat') else '') + '</a><span class="n">Notes · MCQs coming soon</span></div>' for t in _tps)
+    _what = {'ar': 'The notes are in Arabic, as the paper is answered in Arabic.', 'sd': 'The notes are in Sindhi, as the paper is answered in Sindhi.'}.get(_L, '')
+    _hb = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › {e(_c["short"])}</p>
+<h1>{e(_c["short"])} for CSS: Notes on the FPSC Syllabus</h1><p>{e(_c["short"])} is a 100-mark optional subject in Group {_c["group"]} of the CSS examination. Here are notes on every section of the FPSC syllabus: {e(_c["desc"])}, with tables, summary boxes, past CSS questions and model answers. {_what}</p>
+<div class="btns"><a class="btn red" href="{_tps[0]["path"]}">Start reading</a><a class="btn ghost" href="css-past-papers/{_c["fslug"]}.html">CSS past papers</a><a class="btn ghost" href="{syl(_c["fslug"])}" target="_blank" rel="noopener">Official syllabus (FPSC, PDF)</a></div></div></section>
+<section class="band"><div class="wrap"><h2>Sections of the syllabus</h2>{_rows}
+<p class="note" style="margin-top:16px">MCQs and a 20-MCQ practice for this subject are coming soon. The paper has 20 MCQs (30 minutes) and 80 marks of written answers.</p></div></section>
+<section class="band soft"><div class="wrap prose"><h2>How to use these notes</h2><ul><li>Read one section a day; each ends with a summary box, the past CSS questions on it and model answers.</li>
+<li>Check the <a href="css-past-papers/{_c["fslug"]}.html">past papers</a> to see how FPSC words its questions, and the <a href="css-syllabus.html#opt-{_c["fslug"]}">syllabus outline</a> for what to cover.</li>
+<li>Before the exam, check key dates, figures and quotations in a standard textbook.</li></ul></div></section>
+{yt_band()}"""
+    write(_c['hub'], page(_c['hub'], f'{_c["short"]} for CSS: Notes on Every Section of the FPSC Syllabus | Justujuu',
+          f'Free CSS {_c["short"]} notes on every section of the FPSC syllabus, with past CSS questions and model answers.', _hb, 'css'))
+    for i, t in enumerate(_tps):
+        prv = _tps[i - 1] if i else None
+        nxt = _tps[i + 1] if i + 1 < len(_tps) else None
+        _up = '../../'
+        nav = ('<div class="navrow" style="max-width:820px">' + (f'<a class="btn ghost" href="{_up}{prv["path"]}">‹ {e(prv["num"])}. {e(prv["name"][:40])}</a>' if prv else '<span></span>')
+               + (f'<a class="btn" href="{_up}{nxt["path"]}">{e(nxt["num"])}. {e(nxt["name"][:40])} ›</a>' if nxt else f'<a class="btn" href="{_up}{_c["hub"]}">All sections ›</a>') + '</div>')
+        _h = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', t['notes'], flags=re.S)
+        _h = re.sub(r'<p>(?=[^<]*\S[^<]*<strong>[^<]*</strong>[^<]*</p>)', '<p class="inl">', _h)
+        _sub = f'<p{_la} class="urline">{e(t["nat"])}</p>' if _rtl and t.get('nat') else ''
+        cb = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="{_up}index.html">Home</a> › <a href="{_up}css-corner.html">CSS</a> › <a href="{_up}{_c["hub"]}">{e(_c["short"])}</a></p>
+<h1>{e(t["num"])}. {e(t["name"])}</h1>{_sub}<p>CSS {e(_c["short"])} (optional Group {_c["group"]}), syllabus section {e(t["num"])}. MCQs for this section are coming soon.</p></div></section>
+<section class="band"><div class="wrap"><article class="notes prose"{_la}>{_h}</article><div style="margin-top:28px">{nav}</div></div></section>{yt_band()}"""
+        write(t['path'], page(t['path'], f'{t["name"]}: CSS {_c["short"]} Notes | Justujuu',
+              f'CSS {_c["short"]} notes, section {t["num"]}: {t["name"]}. Past CSS questions and model answers on the FPSC syllabus.', cb, 'css',
+              head_extra=_NASKH if _rtl else ''))
 if ANT:   # Anthropology hub: twelve sections in three groups, guide, MCQ practice
     def _ant_rows(rng):
         out = ''
@@ -4539,7 +4615,7 @@ if IA:   # PMS International Affairs hub: all thirty syllabus topics by part; MC
         ['C: National security', 'The concept of national security; the external environment and defence doctrine; the armed forces and civil–military relations; extremism and terrorism, the National Action Plan, Paigham-e-Pakistan and NACTA; economic, energy, water, food, climate and health security; nuclear deterrence; hybrid and information warfare; AI and cyber security']])
     ia_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms.html">PMS</a> › International Affairs</p>
 <h1>PMS International Affairs (Paper IX): Notes, MCQs and Guide</h1><p>International Affairs is Paper IX of PPSC’s Combined Competitive Examination: 100 marks, with 25 marks of MCQs and 75 of written answers. Here are notes on every topic of PPSC’s syllabus in its three parts, MCQs with an explanation for every answer, and MCQ practice for the objective part.</p>
-<div class="btns"><a class="btn red" href="exams/ppsc-pms-international-affairs.html">Paper IX MCQ practice (25 MCQs)</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="assets/files/pms-syllabus/paper-9-international-affairs.pdf" target="_blank" rel="noopener">PPSC syllabus (PDF)</a><a class="btn ghost" href="international-events.html">International Events</a></div></div></section>
+<div class="btns"><a class="btn red" href="exams/ppsc-pms-international-affairs.html">Paper IX MCQ practice (25 MCQs)</a><a class="btn ghost" href="#guide">Paper guide</a><a class="btn ghost" href="assets/files/pms-syllabus/paper-9-international-affairs.pdf" target="_blank" rel="noopener">PPSC syllabus (PDF)</a><a class="btn ghost" href="international-events.html">International Events</a>{'<a class="btn ghost" href="pms-international-affairs-model-answers.html">Likely questions and model answers</a>' if IA.get('exam') else ''}</div></div></section>
 <section class="band"><div class="wrap"><h2>Part A: International affairs</h2>{_ia_rows('A')}</div></section>
 <section class="band soft"><div class="wrap"><h2>Part B: Foreign policy of Pakistan</h2>{_ia_rows('B')}</div></section>
 <section class="band"><div class="wrap"><h2>Part C: National security</h2>{_ia_rows('C')}
@@ -4550,6 +4626,15 @@ if IA:   # PMS International Affairs hub: all thirty syllabus topics by part; MC
 {yt_band()}"""
     write('pms-international-affairs.html', page('pms-international-affairs.html', 'PMS International Affairs (Paper IX): Notes, MCQs and Guide | Justujuu',
           'Free PPSC PMS International Affairs (Paper IX) preparation: notes on every syllabus topic in its three parts, MCQs with explanations and a 25-MCQ practice test.', ia_body, 'exams'))
+    if IA.get('exam'):   # second edition of the notes (27 Dec 2026): likely questions and full model answers for all three parts
+        _ex = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', IA['exam'], flags=re.S)
+        _ex = re.sub(r'<p>(?=[^<]*\S[^<]*<strong>[^<]*</strong>[^<]*</p>)', '<p class="inl">', _ex)
+        _eb = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms.html">PMS</a> › <a href="pms-international-affairs.html">International Affairs</a> › Model answers</p>
+<h1>PMS International Affairs: Likely Questions and Model Answers</h1><p>Likely written questions on all three parts of PPSC’s Paper IX, an outline answer, and full model answers built around Pakistan’s interests, with current facts. Read the topic notes first, then practise writing answers of your own.</p>
+<div class="btns"><a class="btn red" href="pms-international-affairs.html">All topics and notes</a><a class="btn ghost" href="exams/ppsc-pms-international-affairs.html">Paper IX MCQ practice (25 MCQs)</a></div></div></section>
+<section class="band"><div class="wrap"><article class="notes prose">{_ex}</article></div></section>{yt_band()}"""
+        write('pms-international-affairs-model-answers.html', page('pms-international-affairs-model-answers.html', 'PMS International Affairs (Paper IX): Likely Questions and Model Answers | Justujuu',
+              'Likely written questions and full model answers for PPSC PMS International Affairs (Paper IX): global order, the foreign policy of Pakistan and national security.', _eb, 'exams'))
 if ENV:   # Environmental Science hub: eight topics in three groups, guide, MCQ practice
     def _env_rows(nums):
         out = ''
@@ -5413,7 +5498,10 @@ PP_EXTRA = {   # where to prepare each optional subject on Justujuu (compulsory 
  'Law': '<a href="law-css.html">Law notes and MCQs</a>' if 'law-css.html' in CSL_HUBS else '<a href="law.html">Law notes</a>',
  'Mercantile Law': '<a href="mercantile-law-css.html">Mercantile Law notes and MCQs</a>' if 'mercantile-law-css.html' in CSL_HUBS else '',
  'Muslim Law and Jurisprudence': '<a href="muslim-law-css.html">Muslim Law and Jurisprudence notes and MCQs</a>' if 'muslim-law-css.html' in CSL_HUBS else '',
- 'History of Pakistan and India': sjl('Pre-Partition History', 'Pre-partition history notes and MCQs'),
+ 'History of Pakistan and India': ('<a href="history-pakistan-india-css.html">History of Pakistan and India notes</a> · ' if 'history-pakistan-india-css.html' in CSL_HUBS else '') + sjl('Pre-Partition History', 'Pre-partition history notes and MCQs'),
+ 'Journalism and Mass Communication': '<a href="journalism-mass-communication-css.html">Journalism and Mass Communication notes</a>' if 'journalism-mass-communication-css.html' in CSL_HUBS else '',
+ 'Arabic': '<a href="arabic-css.html">Arabic notes</a>' if 'arabic-css.html' in CSL_HUBS else '',
+ 'Sindhi': '<a href="sindhi-css.html">Sindhi notes</a>' if 'sindhi-css.html' in CSL_HUBS else '',
  'European History': '<a href="european-history-css.html">European History notes and MCQs</a>' if EUH else '',
  'Islamic History and Culture': '<a href="islamic-history-css.html">Islamic History and Culture notes and MCQs</a>' if IHC else sjl('Islamic Studies', 'Islamic history MCQs'),
  'Geography': ('<a href="geography-css.html">Geography notes and MCQs (CSS)</a> · ' if 'geography-css.html' in CSL_HUBS else '') + sjl('Geography', 'Geography MCQs'),
@@ -5500,8 +5588,8 @@ PMS_GK = [('a', 'Current Affairs', 'Pakistan\'s economic, social and political i
           ('i', 'English', 'Grammar, parts of speech, punctuation, voice, idioms, synonyms, antonyms and sentence construction.', ['English']),
           ('j', 'Urdu', 'Correct usage, grammar, idioms and proverbs.', ['Urdu']),
           ('k', 'Islamic Studies', 'The Quran, Hadith, the Seerah, the Khulafa-e-Rashideen, the pillars of Islam, basic beliefs and Islamic history (general knowledge for non-Muslim candidates).', ['Islamic Studies'])]
-PMS_OPT = [_cslk('agriculture-forestry-css.html', 'Agriculture'), 'Arabic', _cslk('botany-css.html', 'Botany'), '<a href="business-administration-css.html">Business Administration</a>' if 'business-administration-css.html' in CSL_HUBS else 'Business Administration', 'Chemistry', 'Commerce', _cslk('computer-science-css.html', 'Computer Science'), 'Economics', 'Education', 'Engineering (Food, Dairy and Agricultural Engineering Management, or Engineering Fundamentals and Management)',
-           '<a href="english-literature-css.html">English Literature</a>' if ELT else 'English Literature', '<a href="geography-css.html">Geography</a>' if 'geography-css.html' in CSL_HUBS else 'Geography', _cslk('geology-css.html', 'Geology'), 'History', '<a href="law-css.html">Law</a>' if 'law-css.html' in CSL_HUBS else '<a href="law.html">Law</a>', 'Mass Communication', 'Mathematics', 'Persian', '<a href="philosophy-css.html">Philosophy</a>' if PHL else 'Philosophy', 'Physics', '<a href="political-science.html">Political Science</a>' if POLSCI else 'Political Science', '<a href="psychology-css.html">Psychology</a>' if PSY else 'Psychology',
+PMS_OPT = [_cslk('agriculture-forestry-css.html', 'Agriculture'), _cslk('arabic-css.html', 'Arabic'), _cslk('botany-css.html', 'Botany'), '<a href="business-administration-css.html">Business Administration</a>' if 'business-administration-css.html' in CSL_HUBS else 'Business Administration', 'Chemistry', 'Commerce', _cslk('computer-science-css.html', 'Computer Science'), 'Economics', 'Education', 'Engineering (Food, Dairy and Agricultural Engineering Management, or Engineering Fundamentals and Management)',
+           '<a href="english-literature-css.html">English Literature</a>' if ELT else 'English Literature', '<a href="geography-css.html">Geography</a>' if 'geography-css.html' in CSL_HUBS else 'Geography', _cslk('geology-css.html', 'Geology'), 'History', '<a href="law-css.html">Law</a>' if 'law-css.html' in CSL_HUBS else '<a href="law.html">Law</a>', _cslk('journalism-mass-communication-css.html', 'Mass Communication'), 'Mathematics', 'Persian', '<a href="philosophy-css.html">Philosophy</a>' if PHL else 'Philosophy', 'Physics', '<a href="political-science.html">Political Science</a>' if POLSCI else 'Political Science', '<a href="psychology-css.html">Psychology</a>' if PSY else 'Psychology',
            '<a href="public-administration-css.html">Public Administration</a>' if PAD else 'Public Administration', 'Punjabi', 'Social Work', '<a href="sociology-css.html">Sociology</a>' if SOC else 'Sociology', _cslk('statistics-css.html', 'Statistics'), 'Urdu', 'Veterinary Science', _cslk('zoology-css.html', 'Zoology')]
 # PPSC's official syllabus of each compulsory paper (owner's PPSC files, 11 Dec 2026; PDFs in assets/files/pms-syllabus/, metadata cleared).
 # Items follow PPSC's headings, shortened; each paper ends with where to prepare it on Justujuu.
@@ -6028,8 +6116,9 @@ if PHY: _oc.append(_pcard('Physics <span class="mk">Group II · 200</span>', 'Tw
 if ENV: _oc.append(_pcard('Environmental Science <span class="mk">Group V · 100</span>', 'One paper: environmental thought, sustainable development, pollution, climate change, law and governance, global treaties and EIA.', [_a('environmental-science-css.html', 'Notes and MCQs'), _a('exams/css-environmental-science.html', 'MCQ practice'), _a('css-syllabus.html#opt-environmental-sciences', 'Syllabus')]))
 if GND: _oc.append(_pcard('Gender Studies <span class="mk">Group V · 100</span>', 'One paper: the field and its debates, the social construction of gender, feminist theories and movements, gender and development, women in Pakistan, governance, gender-based violence and the case studies.', [_a('gender-studies-css.html', 'Notes and MCQs'), _a('exams/css-gender-studies.html', 'MCQ practice')]))
 if ELT: _oc.append(_pcard('English Literature <span class="mk">Group V · 100</span>', 'One paper: the prescribed essays and short stories, poetry, drama and novels, author by author, and literary theory and criticism.', [_a('english-literature-css.html', 'Notes and MCQs'), _a('exams/css-english-literature.html', 'MCQ practice')]))
+for _c in CSN: _oc.append(_pcard(f'{_c["short"]} <span class="mk">Group {_c["group"]} · 100</span>', _c['card'] + ' MCQs coming soon.', [_a(_c['hub'], 'Notes'), _a(f'css-syllabus.html#opt-{_c["fslug"]}', 'Syllabus'), _a(f'css-past-papers/{_c["fslug"]}.html', 'Past papers')]))
 for _c in CSL: _oc.append(_pcard(f'{_c["short"]} <span class="mk">Group {_c.get("group", "VI")} · {_c["marks"]}</span>', _c['card'], [_a(_c['hub'], 'Notes and MCQs')] + [_a(f'exams/{x["slug"]}.html', (x['label'] + ' MCQs') if x['label'] else 'MCQ practice') for x in _c['xs']] + [_a(f'css-syllabus.html#opt-{_c["fslug"]}', 'Syllabus')]))
-if PHL: _oc.append(_pcard('Philosophy <span class="mk">Group VI · 100</span>', 'One paper: the nature and methods of philosophy, theories of knowledge, ontology, ethics, Muslim thinkers and contemporary movements. Sections are being added one by one.', [_a('philosophy-css.html', 'Notes and MCQs'), _a('exams/css-philosophy.html', 'MCQ practice')]))
+if PHL: _oc.append(_pcard('Philosophy <span class="mk">Group VI · 100</span>', 'One paper: the nature and methods of philosophy, theories of knowledge, ontology, ethics, Muslim thinkers and contemporary movements. Notes on every section; more MCQs coming.', [_a('philosophy-css.html', 'Notes and MCQs'), _a('exams/css-philosophy.html', 'MCQ practice')]))
 if ANT: _oc.append(_pcard('Anthropology <span class="mk">Group VII · 100</span>', 'One paper: the discipline and its branches, culture, family, marriage and kinship, economic, political and religious organization, human problems, urban anthropology, socio-cultural change, ethnicity and race, theories and research methods.', [_a('anthropology-css.html', 'Notes and MCQs'), _a('exams/css-anthropology.html', 'MCQ practice')]))
 if SOC: _oc.append(_pcard('Sociology <span class="mk">Group VII · 100</span>', 'One paper: the individual, culture and society, interaction and stratification, social control and deviance, social change, collective behaviour, rural and urban community, institutions, social problems in Pakistan, sociological theory and research methods.', [_a('sociology-css.html', 'Notes and MCQs'), _a('exams/css-sociology.html', 'MCQ practice')]))
 if PSY: _oc.append(_pcard('Psychology <span class="mk">Group VII · 100</span>', 'One paper: the brain and behaviour, perception, learning and memory, motivation, assessment, personality, intelligence, and social, developmental, clinical, organizational, health and forensic psychology.', [_a('psychology-css.html', 'Notes and MCQs'), _a('exams/css-psychology.html', 'MCQ practice')]))

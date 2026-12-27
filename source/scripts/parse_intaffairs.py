@@ -77,6 +77,7 @@ NOTE_FIX = {    # exact substring in notes HTML -> replacement
  'circular debt over two trillion rupees': 'circular debt about Rs1.7 trillion',
  'over 120 million people are forcibly displaced': 'about 118 million people are forcibly displaced (UNHCR, end of 2025)',
  'displacement (over 120 million)': 'displacement (about 118 million)',
+ 'New START due to expire in 2026': 'the expiry of New START in February 2026',   # expired 5 Feb 2026
 }
 P.QFIX, P.NOTE_FIX = QFIX, NOTE_FIX
 # checked by hand, 11 Dec 2026: question text (start) -> topic number, where the automatic placement was wrong
@@ -107,7 +108,24 @@ def place(qs, cand, notes):
     S = [[score(q, i) for i in cand] for q in qs]
     return [cand[max(range(len(cand)), key=lambda j: row[j])] for row in S], S
 
+EXAM_H2 = '<h2 id="likely-exam-questions-international-affairs">'
+def split_exam(d):
+    """The second edition (27 Dec 2026) ends topic 30 with likely questions and full model answers for all three parts:
+    they go to d['exam'] (their own page) and out of topic 30 and its contents list."""
+    t = d['topics'][-1]; i = t['notes'].find(EXAM_H2)
+    if i < 0: return
+    d['exam'] = t['notes'][i:]; t['notes'] = t['notes'][:i]
+    t['notes'] = re.sub(r'<li><a href="#(likely-exam-questions|full-model-answers)-international-affairs">.*?</li>', '', t['notes'])
+
+def notes_only():
+    P.TOPICS = [(n, n, p) for _, n, p in TOPICS]
+    P.topic_of = lambda h: (int(re.match(r'Part [ABC], Topic (\d+)\.', h.strip()).group(1)) - 1) if re.match(r'Part [ABC], Topic (\d+)\.', h.strip()) else None
+    P.notes_only(OUT, guide_too=False)
+    d = json.load(open(OUT, encoding='utf-8')); split_exam(d)
+    json.dump(d, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+
 def main():
+    if '--notes-only' in sys.argv: return notes_only()
     # MCQs: headings are parts ("Part A. International Affairs")
     P.TOPICS = [(k, v, k) for k, v in PARTS.items()]
     P.topic_of = lambda h: next((i for i, k in enumerate(PARTS) if h.strip().startswith(f'Part {k}.')), None)
@@ -155,7 +173,8 @@ def main():
             if q['src']: it['src'] = P.src_label(q['src'])
             items.append(it)
         topics.append({'name': name, 'part': part, 'notes': nt.get(i, ''), 'qs': items})
-    json.dump({'subject': SUBJECT, 'parts': PARTS, 'topics': topics}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    d = {'subject': SUBJECT, 'parts': PARTS, 'topics': topics}; split_exam(d)
+    json.dump(d, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print('intaffairs:', sum(len(t['qs']) for t in topics), 'questions;', ' '.join(f"{i+1}:{len(t['qs'])}/{len(t['notes'])//1000}k" for i, t in enumerate(topics)))
 
 if __name__ == '__main__':

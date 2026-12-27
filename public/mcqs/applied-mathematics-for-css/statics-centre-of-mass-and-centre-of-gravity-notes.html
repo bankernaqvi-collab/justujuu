@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
-<link rel="stylesheet" href="../../assets/style.css?v=d9143651">
+<link rel="stylesheet" href="../../assets/style.css?v=be9bad59">
 
 </head>
 <body data-root="../../" data-nolect="1">
@@ -40,7 +40,7 @@
 <section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../applied-mathematics-for-css.html">Applied Mathematics for CSS</a></p>
 <h1>Statics: Centre of Mass and Centre of Gravity: Study Notes</h1><p>Notes for the CSS Applied Mathematics paper on every section of the FPSC syllabus: vector algebra and calculus, line, surface and volume integrals, statics, dynamics and central orbits, ordinary differential equations and series solutions, Fourier series, partial differential equations and boundary value problems, and numerical methods, with worked examples, formulas and theorems, past CSS questions with solutions.</p>
 <div class="btns"><a class="btn red" href="statics-centre-of-mass-and-centre-of-gravity.html#testmount">Test yourself</a><a class="btn ghost" href="statics-centre-of-mass-and-centre-of-gravity.html#practice">Practise MCQs</a></div></div></section>
-<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 25 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="centre-of-mass-of-particles-rods-arcs-laminas-solids-and-sur">Centre of Mass of Particles; Rods, Arcs, Laminas, Solids and Surfaces; Variable Density; Standard Results; the Theorems of Pappus; Composite Bodies; Stability of Equilibrium</h2><h3>Introduction</h3><p>The weight of a body is the sum of the weights of its particles, a system of parallel forces; its resultant acts through a fixed point of the body, the <strong>centre of gravity</strong>. In a uniform field this point is the <strong>centre of mass</strong>, defined purely by the distribution of mass. The papers ask for it by integration: a semicircular lamina whose density varies as the square of the distance from the centre (2022 Q.2(b)); the surface formed when an arc of a parabola turns about its axis (2025 Q.4(b)); and the surface formed when a cardioid turns about its initial line (2024 Q.8(b)).<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<section class="band"><div class="wrap"><p class="revline">Last updated 27 December 2026; answer keys and dated facts checked against sources on 25 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="centre-of-mass-of-particles-rods-arcs-laminas-solids-and-sur">Centre of Mass of Particles; Rods, Arcs, Laminas, Solids and Surfaces; Variable Density; Standard Results; the Theorems of Pappus; Composite Bodies; Stability of Equilibrium</h2><h3>Introduction</h3><p>The weight of a body is the sum of the weights of its particles, a system of parallel forces; its resultant acts through a fixed point of the body, the <strong>centre of gravity</strong>. In a uniform field this point is the <strong>centre of mass</strong>, defined purely by the distribution of mass. The papers ask for it by integration: a semicircular lamina whose density varies as the square of the distance from the centre (2022 Q.2(b)); the surface formed when an arc of a parabola turns about its axis (2025 Q.4(b)); and the surface formed when a cardioid turns about its initial line (2024 Q.8(b)).<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
 <li><strong>Particles:</strong> <strong>r̄</strong> = Σm<sub>i</sub><strong>r</strong><sub>i</sub>/Σm<sub>i</sub>; x̄ = Σm<sub>i</sub>x<sub>i</sub>/M, and so on.</li>
 <li><strong>Continuous body:</strong> x̄ = ∫x dm/∫dm, with dm = ρ ds (wire), ρ dA (lamina), ρ dV (solid).</li>
 <li><strong>Symmetry:</strong> the centre of mass lies on every axis or plane of symmetry of the body and its density.</li>
@@ -142,10 +142,41 @@
 <p>- 2024 Q.8(b): ds = 2a cos(θ/2) dθ; S = 32πa²/5; x̄ = 50a/63.</p>
 <p>- Pappus: V = 2πȳA; S = 2πȳL; torus; centroids from known volumes and areas.</p>
 <p>- Composite bodies and holes; stable, unstable and neutral equilibrium (Kater).</p>
-<p><strong>Remember:</strong> <em>for a surface of revolution the weight is 2πy ds, not πy² dx; the second gives the solid.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2022 Q.2(b):</strong> 2. <strong>2025 Q.4(b):</strong> 3. <strong>2024 Q.8(b):</strong> 3.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<p><strong>Remember:</strong> <em>for a surface of revolution the weight is 2πy ds, not πy² dx; the second gives the solid.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2022 Q.2(b):</strong> 2. <strong>2025 Q.4(b):</strong> 3. <strong>2024 Q.8(b):</strong> 3.</p><h3>Further Solved Problem</h3><p><strong>Problem: Centre of mass of a composite lamina.</strong> From a uniform square plate of side 4 cm, a square of side 2 cm is cut away at one corner. Find the centre of mass of the remainder, with the origin at that corner and the axes along the sides.</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Part</strong></th>
+<th><strong>Area</strong></th>
+<th><strong>x̄</strong></th>
+<th><strong>ȳ</strong></th>
+</tr>
+<tr>
+<th>Full square</th>
+<th>16</th>
+<th>2</th>
+<th>2</th>
+</tr>
+<tr>
+<th>Removed square</th>
+<th>−4</th>
+<th>1</th>
+<th>1</th>
+</tr>
+<tr>
+<th>Remainder</th>
+<th>12</th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>x̄ = (16 × 2 − 4 × 1)/12 = 28/12 = 7/3 ≈ 2.33 cm; ȳ = 7/3 ≈ 2.33 cm</p><p>The centre of mass moves away from the cut corner along the diagonal. Standard results to remember: a semicircular lamina at 4r/(3π) from the diameter; a solid hemisphere at 3r/8; a solid cone at h/4 from the base.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
 <li>The parabola of 2025 Q.4(b) is taken as y² = 4ax, the form most likely meant; the printed equation was garbled in the copy used.</li>
 <li>The statement that The Method was rediscovered in 1906 at Constantinople follows the introduction by the translator as we recall it, not a check of the full text.</li>
 <li>The results for the conical shell and the paraboloid in the table are standard; they were derived by the slice and strip methods but not checked against a printed table.</li>
+<li>The further solved problems are standard exercises; the results were checked with NumPy and SymPy.</li>
 </ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>Q. K. Ghori, Introduction to Mechanics (Lahore), chapter on the centre of mass; S. L. Loney, The Elements of Statics and Dynamics, Part I (Cambridge), chapter on the centre of gravity; Khalid Latif, An Intermediate Course in Theoretical Mechanics (Lahore).</em> <a href="#fr1" aria-label="Back">↩</a></li><li id="fn2"><em>Archimedes, The Method, letter to Eratosthenes, in Geometrical Solutions Derived from Mechanics, translated from the Greek text of J. L. Heiberg by Lydia G. Robinson (Chicago: Open Court, 1909); public-domain text, Project Gutenberg eBook #7825 (transcribed from its TeX source).</em> <a href="#fr2" aria-label="Back">↩</a></li><li id="fn3"><em>Archimedes, The Method, Heiberg and Robinson translation (1909), the preliminary propositions 1 to 10; the bracketed references are to the treatise On Plane Equilibriums (De plan. aequil.) and were added by the editor; public-domain text, Project Gutenberg eBook #7825 (transcribed from its TeX source).</em> <a href="#fr3" aria-label="Back">↩</a></li><li id="fn4"><em>Kater and Lardner, A Treatise on Mechanics (1830), chapter IX, paragraphs 161 and 162; figs. 45 and 46 show the elliptical board; public-domain text, Project Gutenberg eBook #66078.</em> <a href="#fr4" aria-label="Back">↩</a></li></ol></article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="statics-centre-of-mass-and-centre-of-gravity.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="statics-forces-moments-couples-and-equilibrium-notes.html">‹ Statics: Forces, Moments, Couples and Eq…</a><a class="btn" href="dynamics-laws-of-motion-rectilinear-motion-simple-harmonic-notes.html">Dynamics: Laws of Motion, Rectilinear Mo… ›</a></div></div></section>
 
@@ -171,8 +202,8 @@
   messagingSenderId: "961319731223",
   appId: "1:961319731223:web:e2efcf755152976e3b5c52"
 };</script>
-<script src="../../assets/app.js?v=d9143651"></script>
-<script src="../../assets/revise.js?v=d9143651"></script>
+<script src="../../assets/app.js?v=be9bad59"></script>
+<script src="../../assets/revise.js?v=be9bad59"></script>
 <a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
 </body>
 </html>

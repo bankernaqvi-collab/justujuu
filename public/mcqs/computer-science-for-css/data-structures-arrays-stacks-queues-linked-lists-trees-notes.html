@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
-<link rel="stylesheet" href="../../assets/style.css?v=d9143651">
+<link rel="stylesheet" href="../../assets/style.css?v=be9bad59">
 
 </head>
 <body data-root="../../" data-nolect="1">
@@ -40,7 +40,7 @@
 <section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../computer-science-for-css.html">Computer Science for CSS</a></p>
 <h1>Data Structures: Arrays, Stacks, Queues, Linked Lists, Trees, Heaps, Hash Tables and Graphs: Study Notes</h1><p>Notes for the CSS Computer Science papers on every section of the FPSC syllabus: introduction to computing, programming in C and C++, object-oriented programming, algorithms, data structures, software engineering and compiler construction (Paper I), and computer architecture, networks, operating systems, databases, digital image processing and web engineering (Paper II), with code examples, worked numericals (number systems, scheduling, paging, subnetting), diagrams explained in words, past CSS questions with model answers.</p>
 <div class="btns"><a class="btn red" href="data-structures-arrays-stacks-queues-linked-lists-trees.html#testmount">Test yourself</a><a class="btn ghost" href="data-structures-arrays-stacks-queues-linked-lists-trees.html#practice">Practise MCQs</a></div></div></section>
-<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="abstract-data-types-arrays-and-contiguous-storage-stacks-ope">Abstract Data Types; Arrays and Contiguous Storage; Stacks: Operations, Overflow and Underflow, Applications; Infix, Prefix and Postfix; Postfix Evaluation; Queues, Circular Queues, Deques and Priority Queues; Linked Lists: Singly, Doubly and Circular; Deletion in Doubly Linked Lists; Trees: Terms, Binary Trees, Full and Complete Trees, Traversals; Binary Search Trees; Self-Balancing Trees (AVL, Red-Black); B-Trees; Heaps; Hash Tables and Collision Resolution; Graph Representations; Choice of Data Structure</h2><h3>Introduction</h3><p>Data structures appear in every Paper I: in 2024, deletion of a cell from a doubly linked list; in 2025, self-balancing binary search trees; in 2026, evaluation of a postfix expression with a stack and the choice of a data structure for millions of product IDs. MCQs test stack overflow and underflow, linked lists and their insertion time, binary tree facts, the degree of a leaf, deletion of the head of a doubly circular list, hash collision methods and the effect of contiguous storage. This section covers each structure with operations, costs and code.</p><h3>Central Points</h3><ul>
+<section class="band"><div class="wrap"><p class="revline">Last updated 27 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="abstract-data-types-arrays-and-contiguous-storage-stacks-ope">Abstract Data Types; Arrays and Contiguous Storage; Stacks: Operations, Overflow and Underflow, Applications; Infix, Prefix and Postfix; Postfix Evaluation; Queues, Circular Queues, Deques and Priority Queues; Linked Lists: Singly, Doubly and Circular; Deletion in Doubly Linked Lists; Trees: Terms, Binary Trees, Full and Complete Trees, Traversals; Binary Search Trees; Self-Balancing Trees (AVL, Red-Black); B-Trees; Heaps; Hash Tables and Collision Resolution; Graph Representations; Choice of Data Structure</h2><h3>Introduction</h3><p>Data structures appear in every Paper I: in 2024, deletion of a cell from a doubly linked list; in 2025, self-balancing binary search trees; in 2026, evaluation of a postfix expression with a stack and the choice of a data structure for millions of product IDs. MCQs test stack overflow and underflow, linked lists and their insertion time, binary tree facts, the degree of a leaf, deletion of the head of a doubly circular list, hash collision methods and the effect of contiguous storage. This section covers each structure with operations, costs and code.</p><h3>Central Points</h3><ul>
 <li>An <strong>abstract data type</strong> (ADT) defines operations and behaviour; a <strong>data structure</strong> implements it.</li>
 <li><strong>Arrays:</strong> contiguous, O(1) index access; contiguous storage means <strong>less computation when searching</strong> (direct address arithmetic, binary search, cache locality; MCQ of 2024).</li>
 <li><strong>Stack (LIFO):</strong> push, pop, peek in O(1); a push onto a full stack is <strong>overflow</strong> (MCQ of 2024: an 11th element in a stack of 10); a pop from an empty stack is <strong>underflow</strong> (MCQ of 2025).</li>
@@ -516,10 +516,79 @@
 <li><strong>Self-balancing BSTs</strong> (2025 P-I, Q.6(a)): part 8.</li>
 <li><strong>Postfix evaluation with a stack</strong> (2026 P-I, Q.5(c)): part 3.</li>
 <li><strong>Data structure for millions of product IDs</strong> (2026 P-I, Q.8(c)): part 13.</li>
-</ul><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+</ul><h3>Further Solved Programs (older paper types)</h3><p><strong>Program 1: Singly linked list with insertion at the end, deletion of a value and display.</strong></p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>using namespace std;</p>
+<p>struct Node {</p>
+<p>int data;</p>
+<p>Node *next;</p>
+<p>Node(int d) : data(d), next(nullptr) {}</p>
+<p>};</p>
+<p>class LinkedList {</p>
+<p>Node *head = nullptr;</p>
+<p>public:</p>
+<p>void append(int d) { // O(n); O(1) if a tail pointer is kept</p>
+<p>Node *n = new Node(d);</p>
+<p>if (!head) { head = n; return; }</p>
+<p>Node *p = head;</p>
+<p>while (p-&gt;next) p = p-&gt;next;</p>
+<p>p-&gt;next = n;</p>
+<p>}</p>
+<p>bool remove(int d) { // delete the first node that holds d</p>
+<p>Node *p = head, *prev = nullptr;</p>
+<p>while (p &amp;&amp; p-&gt;data != d) { prev = p; p = p-&gt;next; }</p>
+<p>if (!p) return false; // not found</p>
+<p>if (prev) prev-&gt;next = p-&gt;next; else head = p-&gt;next;</p>
+<p>delete p; // free the memory</p>
+<p>return true;</p>
+<p>}</p>
+<p>void display() const {</p>
+<p>for (Node *p = head; p; p = p-&gt;next) cout &lt;&lt; p-&gt;data &lt;&lt; " -&gt; ";</p>
+<p>cout &lt;&lt; "NULL" &lt;&lt; endl;</p>
+<p>}</p>
+<p>~LinkedList() { // destructor releases all nodes</p>
+<p>while (head) { Node *t = head; head = head-&gt;next; delete t; }</p>
+<p>}</p>
+<p>};</p>
+<p>int main() {</p>
+<p>LinkedList L;</p>
+<p>L.append(10); L.append(20); L.append(30);</p>
+<p>L.display(); // 10 -&gt; 20 -&gt; 30 -&gt; NULL</p>
+<p>L.remove(20);</p>
+<p>L.display(); // 10 -&gt; 30 -&gt; NULL</p>
+<p>return 0;</p>
+<p>}</p></div><p><em>Points.</em> Linked lists allow O(1) insertion and deletion once the position is known, without shifts as in arrays, but they lack random access (O(n) search) and use extra memory for pointers. The destructor prevents memory leaks.</p><p><strong>Program 2: Stack with an array, and its use to check balanced brackets.</strong></p><div class="sumbox"><p>#include &lt;iostream&gt;</p>
+<p>#include &lt;string&gt;</p>
+<p>using namespace std;</p>
+<p>class Stack {</p>
+<p>static const int MAX = 100;</p>
+<p>char a[MAX];</p>
+<p>int top = -1;</p>
+<p>public:</p>
+<p>bool push(char c) { if (top == MAX - 1) return false; a[++top] = c; return true; }</p>
+<p>bool pop(char &amp;c) { if (top == -1) return false; c = a[top--]; return true; }</p>
+<p>bool empty() const { return top == -1; }</p>
+<p>};</p>
+<p>bool balanced(const string &amp;s) {</p>
+<p>Stack st;</p>
+<p>for (char ch : s) {</p>
+<p>if (ch == '(' || ch == '[' || ch == '{') st.push(ch);</p>
+<p>else if (ch == ')' || ch == ']' || ch == '}') {</p>
+<p>char t;</p>
+<p>if (!st.pop(t)) return false; // a closer with no opener</p>
+<p>if ((ch == ')' &amp;&amp; t != '(') || (ch == ']' &amp;&amp; t != '[') || (ch == '}' &amp;&amp; t != '{'))</p>
+<p>return false; // wrong pair</p>
+<p>}</p>
+<p>}</p>
+<p>return st.empty(); // no unmatched openers left</p>
+<p>}</p>
+<p>int main() {</p>
+<p>cout &lt;&lt; balanced("{[()()]}") &lt;&lt; " " &lt;&lt; balanced("([)]") &lt;&lt; endl; // 1 0</p>
+<p>return 0;</p>
+<p>}</p></div><p><em>Points.</em> Push and pop are O(1); the stack follows LIFO order; the same idea is used for expression evaluation, function calls (the call stack) and undo operations; overflow and underflow must be checked.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
 <li>The bounds on AVL and red-black tree heights and the dates of AVL, red-black and splay trees.</li>
 <li>The key of the MCQ on deletion of the head of a doubly circular list (2025), whose printed statements were not available.</li>
 <li>The postfix trace and the C++ code were checked by program; the linear probing example by hand.</li>
+<li>The programs are standard examples written for these notes.</li>
 </ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>G. M. Adelson-Velsky and E. M. Landis, “An Algorithm for the Organization of Information”, Soviet Mathematics Doklady, vol. 3 (1962).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="data-structures-arrays-stacks-queues-linked-lists-trees.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="algorithms-analysis-recursion-sorting-searching-design-notes.html">‹ Algorithms: Analysis, Recursion, Sorting…</a><a class="btn" href="software-engineering-process-models-agile-requirements-notes.html">Software Engineering: Process Models, Ag… ›</a></div></div></section>
 
@@ -545,8 +614,8 @@
   messagingSenderId: "961319731223",
   appId: "1:961319731223:web:e2efcf755152976e3b5c52"
 };</script>
-<script src="../../assets/app.js?v=d9143651"></script>
-<script src="../../assets/revise.js?v=d9143651"></script>
+<script src="../../assets/app.js?v=be9bad59"></script>
+<script src="../../assets/revise.js?v=be9bad59"></script>
 <a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
 </body>
 </html>

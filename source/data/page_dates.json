@@ -27,6 +27,10 @@
 "f9cb941d25296f87",
 "2026-12-25"
 ],
+"arabic-css": [
+"ffe78fe811a7e44c",
+"2026-12-27"
+],
 "ask": [
 "35f65377065bdab7",
 "2026-12-25"
@@ -56,11 +60,11 @@
 "2026-12-27"
 ],
 "css": [
-"56c81b91481165f4",
+"fb26c341da31f7b8",
 "2026-12-27"
 ],
 "css-corner": [
-"b8346540fed767a9",
+"58a6e9780489c09f",
 "2026-12-27"
 ],
 "css-current-affairs": [
@@ -68,7 +72,7 @@
 "2026-12-25"
 ],
 "css-past-papers": [
-"9f5e6fbedfe114cf",
+"4a5d7a116da97458",
 "2026-12-27"
 ],
 "css-past-papers/accountancy-and-auditing": [
@@ -88,8 +92,8 @@
 "2026-12-25"
 ],
 "css-past-papers/arabic": [
-"8bfb5a863b1ee6af",
-"2026-12-25"
+"3b2051c969747156",
+"2026-12-27"
 ],
 "css-past-papers/balochi": [
 "7a453d7a3a808f5c",
@@ -176,8 +180,8 @@
 "2026-12-25"
 ],
 "css-past-papers/history-of-pakistan-and-india": [
-"8136ff3d86377f3b",
-"2026-12-25"
+"e617575146153e5f",
+"2026-12-27"
 ],
 "css-past-papers/history-of-usa": [
 "ed6a5245db46905d",
@@ -200,8 +204,8 @@
 "2026-12-25"
 ],
 "css-past-papers/journalism-and-mass-communication": [
-"7d71f9502cd2bcdf",
-"2026-12-25"
+"8231338147f5dc19",
+"2026-12-27"
 ],
 "css-past-papers/law": [
 "4783f264baafa134",
@@ -256,8 +260,8 @@
 "2026-12-25"
 ],
 "css-past-papers/sindhi": [
-"efff2112a0b3f1e2",
-"2026-12-25"
+"ae01574fbf720c4d",
+"2026-12-27"
 ],
 "css-past-papers/sociology": [
 "2b2e0f59ba763a0d",
@@ -280,7 +284,7 @@
 "2026-12-25"
 ],
 "css-syllabus": [
-"6628b3db101baf63",
+"f864207efaa02f70",
 "2026-12-27"
 ],
 "css-written": [
@@ -1087,6 +1091,10 @@
 "937f024e7229810b",
 "2026-12-25"
 ],
+"history-pakistan-india-css": [
+"eeed32a6d4cbc45e",
+"2026-12-27"
+],
 "index": [
 "2b607c11fb0ee825",
 "2026-12-27"
@@ -1113,6 +1121,10 @@
 ],
 "job-tests": [
 "4d0f220c58ae1f2c",
+"2026-12-27"
+],
+"journalism-mass-communication-css": [
+"0a889ff224aafef4",
 "2026-12-27"
 ],
 "judicial": [
@@ -1604,96 +1616,96 @@
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/anthropological-theories-and-thinkers-notes": [
-"8262a06e3c49e5b6",
-"2026-12-25"
+"1c7a7e19b0e27c70",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/anthropology-definition-development-subfields-and-trends": [
 "2d28b1490cc43e8f",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/anthropology-definition-development-subfields-and-trends-notes": [
-"2aa46f3ad60dab09",
-"2026-12-25"
+"7880356cae3e8e40",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/contemporary-human-problems": [
 "eaf2e105bec00705",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/contemporary-human-problems-notes": [
-"fe28d9f5ee040824",
-"2026-12-25"
+"b76233e33d7a36da",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/culture": [
 "af1f8c5d2a75aecd",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/culture-notes": [
-"82f584629236d54c",
-"2026-12-25"
+"327d3fc55e8970b8",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/economic-organization": [
 "31af491854aca1a3",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/economic-organization-notes": [
-"ea1a0dc84a4b992e",
-"2026-12-25"
+"a55f6919350f683a",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/ethnicity-race-and-stratification": [
 "58c224963aa99006",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/ethnicity-race-and-stratification-notes": [
-"b0529bbc00cf41f8",
-"2026-12-25"
+"9bf43ce47d67d1ba",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/family-marriage-kinship-and-social-organization": [
 "fb0b61d5e87520de",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/family-marriage-kinship-and-social-organization-notes": [
-"8ca3a8e47a3edc36",
-"2026-12-25"
+"23f6337cf157c759",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/political-organization": [
 "d616002b304eeeb2",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/political-organization-notes": [
-"3c3d09b78c4ef03b",
-"2026-12-25"
+"86ec6ab71d6b477b",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/religion-and-magic": [
 "b4ae878661d3e890",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/religion-and-magic-notes": [
-"22adbe25d799ca16",
-"2026-12-25"
+"465218ae44fec2c3",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/research-methods-in-anthropology": [
 "7c411f100cbc547d",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/research-methods-in-anthropology-notes": [
-"90ad8e615fd3829f",
-"2026-12-25"
+"1c9a2dbdddd0dec0",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/socio-cultural-change": [
 "343f71833cb7cb05",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/socio-cultural-change-notes": [
-"527d51b1c50c63ad",
-"2026-12-25"
+"8842a96d18631c24",
+"2026-12-27"
 ],
 "mcqs/anthropology-for-css/urban-anthropology": [
 "b77e0b6556fad4f4",
 "2026-12-25"
 ],
 "mcqs/anthropology-for-css/urban-anthropology-notes": [
-"1fc68b48686dc68b",
-"2026-12-25"
+"3955d191cebcf60d",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css": [
 "870871778918a84e",
@@ -1704,128 +1716,128 @@
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/boundary-value-problems-the-wave-heat-and-laplace-equations-notes": [
-"095d48c439ddf89d",
-"2026-12-25"
+"a0d23bdc50992f8c",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/dynamics-components-of-velocity-and-acceleration-central": [
 "70afafae49780250",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/dynamics-components-of-velocity-and-acceleration-central-notes": [
-"6d94925262428866",
-"2026-12-25"
+"fb0aa773c77e4210",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/dynamics-laws-of-motion-rectilinear-motion-simple-harmonic": [
 "93b0c592034eff23",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/dynamics-laws-of-motion-rectilinear-motion-simple-harmonic-notes": [
-"32955951971f1a4c",
-"2026-12-25"
+"3960f0b56445bbb5",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/first-order-ordinary-differential-equations-and-their": [
 "23d4ffac49a5ee82",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/first-order-ordinary-differential-equations-and-their-notes": [
-"ec04c34a8ebf82bf",
-"2026-12-25"
+"01a590f8f1ebd2b1",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/fourier-series": [
 "4f201737c379c51d",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/fourier-series-notes": [
-"e73d4a4f454742f5",
-"2026-12-25"
+"4131b115b1357474",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/higher-order-linear-differential-equations": [
 "ae9ed92335e9e347",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/higher-order-linear-differential-equations-notes": [
-"d47f277e321ecd83",
-"2026-12-25"
+"754f9eec0ec7f8e4",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/line-surface-and-volume-integrals-the-theorems-of-green": [
 "902905582ac6f07c",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/line-surface-and-volume-integrals-the-theorems-of-green-notes": [
-"0d1517d3566182e8",
-"2026-12-25"
+"bdb38cfe480f9eda",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/numerical-methods-i-solution-of-nonlinear-equations": [
 "d3e21c25303a982e",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/numerical-methods-i-solution-of-nonlinear-equations-notes": [
-"4c81800761cbce14",
-"2026-12-25"
+"0f142c9fc1b6c5f7",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/numerical-methods-ii-linear-systems-interpolation-numerical": [
 "b815e2f7f0877b27",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/numerical-methods-ii-linear-systems-interpolation-numerical-notes": [
-"6929c6d232ec519c",
-"2026-12-25"
+"4d50054c9665264b",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/numerical-methods-iii-numerical-solution-of-ordinary": [
 "cd7c1378c04e374b",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/numerical-methods-iii-numerical-solution-of-ordinary-notes": [
-"f7d1e90640192ca0",
-"2026-12-25"
+"14401d4fcdc909d9",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/partial-differential-equations-of-the-first-and-second-order": [
 "0c34a5d8b0f8b016",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/partial-differential-equations-of-the-first-and-second-order-notes": [
-"552c57e7ff88ab16",
-"2026-12-25"
+"224dc93e1f71bc2f",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/series-solutions-the-bessel-and-legendre-equations": [
 "eb42bd177459f78f",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/series-solutions-the-bessel-and-legendre-equations-notes": [
-"a4a05bc2debd4c58",
-"2026-12-25"
+"9678e9a4d6bf05bf",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/statics-centre-of-mass-and-centre-of-gravity": [
 "0710b236ec27d1cd",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/statics-centre-of-mass-and-centre-of-gravity-notes": [
-"6c65dc63149a8283",
-"2026-12-25"
+"69724cb7db7cdad3",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/statics-forces-moments-couples-and-equilibrium": [
 "8f32b343fa8bc6aa",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/statics-forces-moments-couples-and-equilibrium-notes": [
-"4b8e4ac455205ece",
-"2026-12-25"
+"6688c3b3384dbb83",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/the-paper-and-vector-algebra": [
 "0374a126bb6c6998",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/the-paper-and-vector-algebra-notes": [
-"862cd8af13dd42da",
-"2026-12-25"
+"dc42363af04bf536",
+"2026-12-27"
 ],
 "mcqs/applied-mathematics-for-css/vector-differential-calculus": [
 "13d114002ad2e132",
 "2026-12-25"
 ],
 "mcqs/applied-mathematics-for-css/vector-differential-calculus-notes": [
-"69a70f63d222a387",
-"2026-12-25"
+"a979b686ab62beba",
+"2026-12-27"
 ],
 "mcqs/basic-mathematics": [
 "87d4796a18900710",
@@ -2280,160 +2292,160 @@
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/acids-and-bases-notes": [
-"40871bc1adfb5501",
-"2026-12-25"
+"0576f12dab2f3d0d",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/aliphatic-nucleophilic-substitution-and-elimination": [
 "678d2a6ab8d05425",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/aliphatic-nucleophilic-substitution-and-elimination-notes": [
-"1149f9c013ab7231",
-"2026-12-25"
+"7730c7ecc7cfd745",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/aromatic-compounds": [
 "f9e34daf2020e9a9",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/aromatic-compounds-notes": [
-"27f10bc4b8553f42",
-"2026-12-25"
+"7d79f311edb72725",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/atomic-structure-and-quantum-chemistry": [
 "1eadf959dae9ff45",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/atomic-structure-and-quantum-chemistry-notes": [
-"a068f7ab93fc7f6b",
-"2026-12-25"
+"6dcc66d4f15c8d9c",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/basic-concepts-of-organic-chemistry": [
 "c209af9945515c24",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/basic-concepts-of-organic-chemistry-notes": [
-"b42abfc4df346d00",
-"2026-12-25"
+"7434e2e1d7eb50d9",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/basic-inorganic-chemistry": [
 "a181c21735c10f1c",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/basic-inorganic-chemistry-notes": [
-"9d1e74bf27f1c6b0",
-"2026-12-25"
+"0e514d89bb776c75",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/biomolecules": [
 "008cfac7d7c3f6b8",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/biomolecules-notes": [
-"75ffbc73a0d8bf64",
-"2026-12-25"
+"519eda63a684813c",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/chemical-industries": [
 "76e271fd4b20ce34",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/chemical-industries-notes": [
-"4cced3a08bcffce8",
-"2026-12-25"
+"65cbaaef1d9659f3",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/chemical-kinetics": [
 "853c32ccb17543dd",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/chemical-kinetics-notes": [
-"a241eed7cd532341",
-"2026-12-25"
+"a472f1140fba413a",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/chemistry-of-d-and-f-block-elements": [
 "546a7cf8f138876a",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/chemistry-of-d-and-f-block-elements-notes": [
-"471ec97a70d33a4a",
-"2026-12-25"
+"a41670ab4cbe9107",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/electrochemistry": [
 "135874215604bfad",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/electrochemistry-notes": [
-"d465b5dbded5471c",
-"2026-12-25"
+"c7f1adaadad30a4a",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/functional-groups": [
 "0e6da5150f151482",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/functional-groups-notes": [
-"16fc5b5fa2d22566",
-"2026-12-25"
+"414c4c5163edb706",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/fundamentals-of-chemometrics": [
 "d8e9213676d53b93",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/fundamentals-of-chemometrics-notes": [
-"750f977fc9924fb4",
-"2026-12-25"
+"0617988f9585bffa",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/metabolism": [
 "e49908955ffdfde6",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/metabolism-notes": [
-"a103e0e591950b62",
-"2026-12-25"
+"6852d5a16b98b1ce",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/organic-spectroscopy": [
 "ad3612e8ec087f86",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/organic-spectroscopy-notes": [
-"2486f84b6d6ddd5f",
-"2026-12-25"
+"97e6518c066baf69",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/saturated-and-unsaturated-hydrocarbons": [
 "d43f8865d60b909f",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/saturated-and-unsaturated-hydrocarbons-notes": [
-"6379ba3d021a7578",
-"2026-12-25"
+"147dc90f092be28b",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/separation-methods": [
 "c88730224c0fe2d1",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/separation-methods-notes": [
-"f15d3af359ea228c",
-"2026-12-25"
+"a463b55a58c480d5",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/stereochemistry": [
 "2849c9fd4f086fad",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/stereochemistry-notes": [
-"136c6b1a10a8f644",
-"2026-12-25"
+"49be04eda2508e15",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/surface-chemistry-and-catalysis": [
 "1e0cffe5e430005e",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/surface-chemistry-and-catalysis-notes": [
-"a1ba072c82d4740b",
-"2026-12-25"
+"fc7c9ad6700f1119",
+"2026-12-27"
 ],
 "mcqs/chemistry-for-css/thermodynamics": [
 "caa8b98d18472cdb",
 "2026-12-25"
 ],
 "mcqs/chemistry-for-css/thermodynamics-notes": [
-"641e5fb4213a9e14",
-"2026-12-25"
+"07d2f86c7b4e81b4",
+"2026-12-27"
 ],
 "mcqs/computer-science-and-information-technology": [
 "d800faa25928e502",
@@ -2520,80 +2532,80 @@
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/algorithms-analysis-recursion-sorting-searching-design-notes": [
-"3285139330ffea63",
-"2026-12-25"
+"6450be44daf6b756",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/compiler-construction-lexical-analysis-parsing-semantic": [
 "99a45aa29a7e3e94",
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/compiler-construction-lexical-analysis-parsing-semantic-notes": [
-"a572a3faba584651",
-"2026-12-25"
+"d99b514506ead0e6",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/computer-communications-and-networks-layers-physical-and": [
 "6ad75cbc4eb7a9dd",
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/computer-communications-and-networks-layers-physical-and-notes": [
-"22d1cd69637bb45f",
-"2026-12-25"
+"38f87b4e1e0a3d86",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/computer-organization-and-architecture-performance": [
 "707423f1c47e222f",
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/computer-organization-and-architecture-performance-notes": [
-"9b07af2f7f3c2860",
-"2026-12-25"
+"3520e2b6e63c5cb5",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/data-structures-arrays-stacks-queues-linked-lists-trees": [
 "614882a23a741c7b",
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/data-structures-arrays-stacks-queues-linked-lists-trees-notes": [
-"b06e578516fa57a3",
-"2026-12-25"
+"882108a5984a08cb",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/database-systems-models-er-design-relational-algebra-sql": [
 "643a474e0e905981",
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/database-systems-models-er-design-relational-algebra-sql-notes": [
-"e6824943ba7bd66b",
-"2026-12-25"
+"c893af0c8d07c79c",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/digital-image-processing-fundamentals-enhancement-frequency": [
 "276d2fdcabd4e40f",
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/digital-image-processing-fundamentals-enhancement-frequency-notes": [
-"5a356906d3d66569",
-"2026-12-25"
+"d5e920cfb3fe8e94",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/operating-systems-processes-threads-scheduling": [
 "d6f861db9bb09007",
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/operating-systems-processes-threads-scheduling-notes": [
-"781e5a696e030a2f",
-"2026-12-25"
+"180eebf507652dab",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/programming-fundamentals-in-c-and-c": [
 "2eb540d14fedd762",
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/programming-fundamentals-in-c-and-c-notes": [
-"22ad555f3fc2fa09",
-"2026-12-25"
+"23a6a1e7a0a412a2",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/software-engineering-process-models-agile-requirements": [
 "b2fdc1f0a9b71e19",
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/software-engineering-process-models-agile-requirements-notes": [
-"e29b264c04e4db85",
-"2026-12-25"
+"c4bb814119799fb2",
+"2026-12-27"
 ],
 "mcqs/computer-science-for-css/the-object-oriented-paradigm-classes-inheritance": [
 "432d2c3cb8fbeaf8",
@@ -2616,8 +2628,8 @@
 "2026-12-25"
 ],
 "mcqs/computer-science-for-css/web-engineering-and-technologies-architecture-http-html-css-notes": [
-"2c385929a7a7dbe7",
-"2026-12-25"
+"1091ab1bf8fcbeed",
+"2026-12-27"
 ],
 "mcqs/constitutional-law": [
 "cf7b7655758b21da",
@@ -3428,96 +3440,96 @@
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/drama-i-shakespeare-notes": [
-"e910bb9569e1c43b",
-"2026-12-25"
+"203ab44de1b8e25e",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/drama-ii-congreve-and-shaw": [
 "5684cca2bee8a1be",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/drama-ii-congreve-and-shaw-notes": [
-"17859a8974ec9bed",
-"2026-12-25"
+"7f9a8c861bd56f1c",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/drama-iii-pinter-beckett-and-o-neill": [
 "3fb3f16680198bf3",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/drama-iii-pinter-beckett-and-o-neill-notes": [
-"55c43a5c16d2f141",
-"2026-12-25"
+"ebc7f0f88d002dd1",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/essays-russell-orwell-and-emerson": [
 "79f7efddaa5641a4",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/essays-russell-orwell-and-emerson-notes": [
-"39f105ad306bda93",
-"2026-12-25"
+"a54f45f2531ab612",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/literary-theory-i-structuralism-marxism-and-deconstruction": [
 "3ca1e93dc4d604fc",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/literary-theory-i-structuralism-marxism-and-deconstruction-notes": [
-"2de0253326a94727",
-"2026-12-25"
+"7c03dd709021ad56",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/literary-theory-ii-psychoanalytic-feminist-and-postcolonial": [
 "0d4c0181c347d792",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/literary-theory-ii-psychoanalytic-feminist-and-postcolonial-notes": [
-"c96ac7e2bdf1051e",
-"2026-12-25"
+"ff1adb071f8908ec",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/novels-i-hardy-lawrence-and-orwell": [
 "7d54dc8551e6c8e7",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/novels-i-hardy-lawrence-and-orwell-notes": [
-"8b96ab768397d1c8",
-"2026-12-25"
+"c642d43b324d7239",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/novels-ii-joyce-murdoch-and-hawthorne-or-faulkner": [
 "8d25125a1382ade3",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/novels-ii-joyce-murdoch-and-hawthorne-or-faulkner-notes": [
-"d68874ccfddf7b5b",
-"2026-12-25"
+"ee2cffe7abdd7d59",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/poetry-i-wordsworth-and-keats": [
 "094e56294736f617",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/poetry-i-wordsworth-and-keats-notes": [
-"32d69de59856fb31",
-"2026-12-25"
+"1e07804ebf7f0c04",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/poetry-ii-tennyson-and-yeats": [
 "29030c11cfcda301",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/poetry-ii-tennyson-and-yeats-notes": [
-"a29b8d83db964616",
-"2026-12-25"
+"08082679088fbd33",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/poetry-iii-eliot-larkin-and-whitman-or-stevens": [
 "6bc30cd147a8e376",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/poetry-iii-eliot-larkin-and-whitman-or-stevens-notes": [
-"f6c8d0cefa6ff98c",
-"2026-12-25"
+"791f7c0c2e5ef78b",
+"2026-12-27"
 ],
 "mcqs/english-literature-for-css/short-stories-maugham-chesterton-and-o-henry": [
 "f37c0d49a83a3c31",
 "2026-12-25"
 ],
 "mcqs/english-literature-for-css/short-stories-maugham-chesterton-and-o-henry-notes": [
-"3694882c271f4db1",
-"2026-12-25"
+"a303f246a164a822",
+"2026-12-27"
 ],
 "mcqs/english-precis-and-composition": [
 "d681dadb7093948a",
@@ -3872,104 +3884,104 @@
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/cold-war-europe-1955-1991-notes": [
-"202ec2830db5d2ce",
-"2026-12-25"
+"f9fa966be7600bd1",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/dictatorships-in-europe": [
 "26e348a5e91e9a76",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/dictatorships-in-europe-notes": [
-"30106e1715961393",
-"2026-12-25"
+"549adb0b64af2ee9",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/europe-1991-2012": [
 "4154bf9d55518015",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/europe-1991-2012-notes": [
-"2664e9b610eca1b8",
-"2026-12-25"
+"70b0373f60128225",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/forces-of-continuity-and-change-in-europe-1815-1848": [
 "52098bc1dc52c328",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/forces-of-continuity-and-change-in-europe-1815-1848-notes": [
-"99c1e17de172c7ab",
-"2026-12-25"
+"17a493caf48e3262",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/origins-of-the-first-world-war-1890-1914": [
 "55a9b3ebb0941357",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/origins-of-the-first-world-war-1890-1914-notes": [
-"18301e1d1cecca3b",
-"2026-12-25"
+"6f6b60a289fd2a38",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/post-war-europe": [
 "7ebc16871c1de097",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/post-war-europe-notes": [
-"96ad7df96bc5738b",
-"2026-12-25"
+"2eb6557b80fd13ab",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/the-concert-of-europe-1815-1830": [
 "3a284047b932744e",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/the-concert-of-europe-1815-1830-notes": [
-"d42c2bc13d272793",
-"2026-12-25"
+"57d8789d2f90962d",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/the-eastern-question-1804-1856": [
 "c91e90a3dd2bae91",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/the-eastern-question-1804-1856-notes": [
-"16599062e628b89d",
-"2026-12-25"
+"c048b0d81548617c",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/the-first-world-war-and-its-aftermath": [
 "26b0d6bfce29ef55",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/the-first-world-war-and-its-aftermath-notes": [
-"9946fd3bcc52ace7",
-"2026-12-25"
+"38d1faea29eb6434",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/the-french-revolution-and-napoleonic-era-1789-1815": [
 "800ca843fca0cc5a",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/the-french-revolution-and-napoleonic-era-1789-1815-notes": [
-"844756a3bee10f0d",
-"2026-12-25"
+"181c43aa668f096b",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/the-second-world-war-and-its-effects": [
 "e8f8a2f203eff058",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/the-second-world-war-and-its-effects-notes": [
-"4afa6c1a65397b4b",
-"2026-12-25"
+"6974e3d7fdc00a49",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/unification-of-germany": [
 "9bd9e50bc249d91a",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/unification-of-germany-notes": [
-"4babda220a1c25df",
-"2026-12-25"
+"ff3108b19141650c",
+"2026-12-27"
 ],
 "mcqs/european-history-for-css/unification-of-italy": [
 "52b1e1e849968999",
 "2026-12-25"
 ],
 "mcqs/european-history-for-css/unification-of-italy-notes": [
-"3c3ef535b9865b43",
-"2026-12-25"
+"859566071211c479",
+"2026-12-27"
 ],
 "mcqs/everyday-science": [
 "0f8a296360927c99",
@@ -4116,176 +4128,176 @@
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/atmospheric-pollution-notes": [
-"5c2f8a9f91600318",
-"2026-12-25"
+"9b5f143b96479e11",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/atomic-structure-chemical-bonds-and-electromagnetic": [
 "c8efe633045aac84",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/atomic-structure-chemical-bonds-and-electromagnetic-notes": [
-"79f5dc37294dc93a",
-"2026-12-25"
+"763411cfa244d7cc",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/biofuels": [
 "70e9719e1d301104",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/biofuels-notes": [
-"0742fd78a35703f7",
-"2026-12-25"
+"63205097785c916b",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/biomolecules": [
 "fe46b6ea159c777c",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/biomolecules-notes": [
-"bc861104bb433c32",
-"2026-12-25"
+"b7907c1aba6dfd73",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/common-diseases-and-epidemics": [
 "7b6f94bd377b5286",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/common-diseases-and-epidemics-notes": [
-"efdf6087a1c9834a",
-"2026-12-25"
+"f8a95f01164e7cd3",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/computers-networks-software-and-artificial-intelligence": [
 "3215ab4f019c6c43",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/computers-networks-software-and-artificial-intelligence-notes": [
-"2af5711a2db26737",
-"2026-12-25"
+"2f727bfae648c005",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/constituents-and-structure-of-the-universe": [
 "7650f106bdf1bdde",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/constituents-and-structure-of-the-universe-notes": [
-"46c453c380866004",
-"2026-12-25"
+"1093de5979fefd9e",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/energy-resources": [
 "ae287a09ff705b45",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/energy-resources-notes": [
-"f395cbb90d418754",
-"2026-12-25"
+"78f2cab7239ce454",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/food-science": [
 "4ebff808c5c90882",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/food-science-notes": [
-"b4f8a86a1f98da55",
-"2026-12-25"
+"1994dffb7469b599",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/four-spheres-of-the-environment": [
 "578b97536d143969",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/four-spheres-of-the-environment-notes": [
-"363c4c7516af594c",
-"2026-12-25"
+"0019775280907b63",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/human-physiology": [
 "d73337a8a477e7d0",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/human-physiology-notes": [
-"912e346a9a00f9ae",
-"2026-12-25"
+"1970ae4519df2669",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/land-pollution-remote-sensing-and-gis-and-population": [
 "759d34c5f2e5773b",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/land-pollution-remote-sensing-and-gis-and-population-notes": [
-"5b2afa20e198bcce",
-"2026-12-25"
+"6e4776372b40c06c",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/logical-and-analytical-reasoning": [
 "fbf8e4c13532aeba",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/logical-and-analytical-reasoning-notes": [
-"ec636323f0a918e6",
-"2026-12-25"
+"ff83851e7b4fc9db",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/mental-abilities": [
 "a1b3b5fff7821e75",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/mental-abilities-notes": [
-"0f9857d97b16f989",
-"2026-12-25"
+"f976e33dfc620a00",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/modern-materials-and-chemicals": [
 "4ecbf000adb3fb9b",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/modern-materials-and-chemicals-notes": [
-"07fbd47c7ebf4112",
-"2026-12-25"
+"f2397b8ece860647",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/natural-hazards-disasters-and-their-management": [
 "ca10da5576b08dfd",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/natural-hazards-disasters-and-their-management-notes": [
-"689427fc34402937",
-"2026-12-25"
+"8e945c6be7a309d9",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/plant-and-animal-kingdoms": [
 "2be14819ff74ae11",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/plant-and-animal-kingdoms-notes": [
-"2cdb27ca03bf624f",
-"2026-12-25"
+"f02a2c260b689207",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/processes-of-nature-and-weather": [
 "ec8a9868d81f2fb9",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/processes-of-nature-and-weather-notes": [
-"a0899969e73ca6f4",
-"2026-12-25"
+"d276d25ad162ca10",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/quantitative-ability-and-reasoning": [
 "1632143c6bbbdd35",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/quantitative-ability-and-reasoning-notes": [
-"e382591e39ae604f",
-"2026-12-25"
+"c04af5cefbcdcc7a",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/telecommunications": [
 "fb4bed30e8d030d9",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/telecommunications-notes": [
-"6d09537013f66d27",
-"2026-12-25"
+"3635b1e7d9d6f6d3",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/the-cell": [
 "43c8d8bea93a23a3",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/the-cell-notes": [
-"bff1283f4b1bd91a",
-"2026-12-25"
+"5adcb204babee061",
+"2026-12-27"
 ],
 "mcqs/general-science-and-ability-for-css/water-pollution": [
 "47cbe1a18db4fd6c",
 "2026-12-25"
 ],
 "mcqs/general-science-and-ability-for-css/water-pollution-notes": [
-"3b3bcd32c2aaf5f0",
-"2026-12-25"
+"dd09cd2345323c86",
+"2026-12-27"
 ],
 "mcqs/general/books-and-authors": [
 "fb3b5015f6924aaf",
@@ -4844,88 +4856,88 @@
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/accountability-notes": [
-"6be44e9ad6209f22",
-"2026-12-25"
+"1d27d14e8c3a4452",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/basic-concepts-of-governance": [
 "3024dff1558b595f",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/basic-concepts-of-governance-notes": [
-"e3f3307344d6f0bc",
-"2026-12-25"
+"3202232a1ca5674c",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/bureaucracy": [
 "bae0b9f89b18cb90",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/bureaucracy-notes": [
-"b808cd172ad561a1",
-"2026-12-25"
+"bf0edddbdc18d6ca",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/federalism-devolution-and-decentralization": [
 "2992365f8df6091d",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/federalism-devolution-and-decentralization-notes": [
-"73e18a314c2594a8",
-"2026-12-25"
+"a15bdb09884b0739",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/good-governance-in-islam": [
 "0fc8e2b6e8bda8b4",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/good-governance-in-islam-notes": [
-"9cb1ba5d832ff00f",
-"2026-12-25"
+"9f91ba44ee9f3338",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/governance-indicators": [
 "58482eb26e66e6fe",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/governance-indicators-notes": [
-"a93cb6a6168edb37",
-"2026-12-25"
+"8aae3b9e84f7a909",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/governance-theories": [
 "f010a589ba8c3fed",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/governance-theories-notes": [
-"065f16ad75506e51",
-"2026-12-25"
+"e0cd7352bd6aeca9",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/multi-level-governance-in-pakistan": [
 "85301d62e765714e",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/multi-level-governance-in-pakistan-notes": [
-"1b409a4200dd4668",
-"2026-12-25"
+"417ef1ce4ebc20f7",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/public-policy-and-planning-institutions": [
 "68f98d5bd0cf5f05",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/public-policy-and-planning-institutions-notes": [
-"a1af23021b4307a3",
-"2026-12-25"
+"b85c33029b666753",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/public-policy-formulation-and-implementation": [
 "7d821975c6fb0ce3",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/public-policy-formulation-and-implementation-notes": [
-"75a58f9c348e8586",
-"2026-12-25"
+"9cc43b413d4801ba",
+"2026-12-27"
 ],
 "mcqs/governance-and-public-policies-for-css/role-of-citizens-in-governance": [
 "9e95f52c44afee6d",
 "2026-12-25"
 ],
 "mcqs/governance-and-public-policies-for-css/role-of-citizens-in-governance-notes": [
-"236eec4866ddf257",
-"2026-12-25"
+"db6ac17d213ab049",
+"2026-12-27"
 ],
 "mcqs/hat-analytical-reasoning": [
 "8f479bbd79fa6036",
@@ -5004,168 +5016,168 @@
 "2026-12-25"
 ],
 "mcqs/history-of-usa/american-role-in-the-cold-war-and-emergence-as-the-sole-notes": [
-"27edc0db6fea3f89",
-"2026-12-25"
+"4e203fbb9902935c",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/american-role-in-the-un-and-international-organizations": [
 "f845480c65ad65f4",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/american-role-in-the-un-and-international-organizations-notes": [
-"9dc5b58b28f3a3f5",
-"2026-12-25"
+"d0e2094fbc8f4ce3",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/civil-war-between-the-north-and-the-south-1850-to-1869": [
 "e9f973c14f94b19c",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/civil-war-between-the-north-and-the-south-1850-to-1869-notes": [
-"6be78bea2fe927ec",
-"2026-12-25"
+"d42934c134c10877",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/constitution-of-the-usa-salient-features": [
 "ec8b477413c6ed58",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/constitution-of-the-usa-salient-features-notes": [
-"12793267f18168a4",
-"2026-12-25"
+"3991933ab388dc7c",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/expansion-of-usa-from-13-to-50-states-1820-to-1949": [
 "56cf179a24516d87",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/expansion-of-usa-from-13-to-50-states-1820-to-1949-notes": [
-"27ef3e870d549805",
-"2026-12-25"
+"8548559a183a489e",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/global-perceptions-of-the-usa": [
 "946ca0ce76003d2b",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/global-perceptions-of-the-usa-notes": [
-"a0f17d1f88aff2f4",
-"2026-12-25"
+"9c772e8656db8e03",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/industrialization-and-emergence-as-a-world-power-1870-to": [
 "0107df0db61a9f5a",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/industrialization-and-emergence-as-a-world-power-1870-to-notes": [
-"8f8c498d93dbf8b7",
-"2026-12-25"
+"c1acc6144390b0de",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/international-concerns-of-the-usa-an-overview": [
 "7d9587d08ea0a826",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/international-concerns-of-the-usa-an-overview-notes": [
-"99ffccd650ab32f4",
-"2026-12-25"
+"30188b3e3e3af8fc",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/introduction-from-ancient-times-to-1606": [
 "cabf5f382ca53fd5",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/introduction-from-ancient-times-to-1606-notes": [
-"eb343645e7a57809",
-"2026-12-25"
+"45b915afdbded884",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/post-1945-world-and-the-emergence-of-the-usa-and-ussr-as": [
 "8aedf63a3866cba2",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/post-1945-world-and-the-emergence-of-the-usa-and-ussr-as-notes": [
-"7e22fb203a9e5965",
-"2026-12-25"
+"f84bfa60e8dec183",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/role-of-the-usa-in-the-two-world-wars-1914-to-1918-and-1939": [
 "935630e1c3b4da1e",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/role-of-the-usa-in-the-two-world-wars-1914-to-1918-and-1939-notes": [
-"89c01bd513ae0221",
-"2026-12-25"
+"6b549aa9c5ae80d1",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/separation-of-powers-checks-and-balances": [
 "eb1c0ae26ebe6fde",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/separation-of-powers-checks-and-balances-notes": [
-"ce2b48eedd2bd552",
-"2026-12-25"
+"c36b6ff5e998ccb8",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/the-civil-rights-movement": [
 "78bb871be987c709",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/the-civil-rights-movement-notes": [
-"924302b5bbac1185",
-"2026-12-25"
+"a6b63452eef0deef",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/the-great-depression-and-the-new-deal": [
 "f8372cf83a22899d",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/the-great-depression-and-the-new-deal-notes": [
-"d194696adacb7d90",
-"2026-12-25"
+"a4246e393ca2cbf5",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/the-progressive-era-theodore-roosevelt-and-woodrow-wilson": [
 "05e3b68fa923c53f",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/the-progressive-era-theodore-roosevelt-and-woodrow-wilson-notes": [
-"6791042c745c6b25",
-"2026-12-25"
+"075818210ed10eda",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/the-role-of-the-usa-in-international-conflicts": [
 "dff9dbeef6402cb4",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/the-role-of-the-usa-in-international-conflicts-notes": [
-"999a5ee73a558dba",
-"2026-12-25"
+"cde64772a972e322",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/the-us-congress-role-and-functions": [
 "d045f3aab76e1e76",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/the-us-congress-role-and-functions-notes": [
-"7eb2e6a72d613d8b",
-"2026-12-25"
+"d18b67cf1f711aa2",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/the-us-presidential-election": [
 "43e30a93ef76102a",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/the-us-presidential-election-notes": [
-"feef8d4fd826fd16",
-"2026-12-25"
+"0741430bfcc054f3",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/the-war-on-terror-the-role-of-pakistan-and-the-usa-2001-to": [
 "bde57dd204c9e412",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/the-war-on-terror-the-role-of-pakistan-and-the-usa-2001-to-notes": [
-"5d9d34c4ee2fe00f",
-"2026-12-25"
+"9c530bc7700a30a0",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/usa-as-a-british-colony-1606-to-1783": [
 "9f0a7a8f68cf7d13",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/usa-as-a-british-colony-1606-to-1783-notes": [
-"c2ec5f140c80f38f",
-"2026-12-25"
+"57586783af77c194",
+"2026-12-27"
 ],
 "mcqs/history-of-usa/usa-as-an-independent-country-1783-to-1819": [
 "af2cc5e3bbc8b96d",
 "2026-12-25"
 ],
 "mcqs/history-of-usa/usa-as-an-independent-country-1783-to-1819-notes": [
-"bc97f0e66354904d",
-"2026-12-25"
+"773bea4d6ccac53e",
+"2026-12-27"
 ],
 "mcqs/international-affairs-for-pms": [
 "a683cdce3aa2b13a",
@@ -5264,8 +5276,8 @@
 "2026-12-25"
 ],
 "mcqs/international-affairs-for-pms/future-and-non-traditional-security-challenges-notes": [
-"d562d8865e8f7d21",
-"2026-12-25"
+"94d451230ac96ccb",
+"2026-12-27"
 ],
 "mcqs/international-affairs-for-pms/future-prospects-and-emerging-challenges-for-the-foreign": [
 "4f7db17194e3c0fe",
@@ -5652,96 +5664,96 @@
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/institutional-development-in-early-islam-622-660-notes": [
-"18f588cd8218a9ca",
-"2026-12-25"
+"7b997232e4549b19",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/islam-and-modernity-in-the-contemporary-world": [
 "8deb2ccd8a3de212",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/islam-and-modernity-in-the-contemporary-world-notes": [
-"6296fed13dd8676a",
-"2026-12-25"
+"c57100f73688ed41",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/political-system-under-the-prophet-pbuh-and-the-pious": [
 "ba2289771f6625e7",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/political-system-under-the-prophet-pbuh-and-the-pious-notes": [
-"c260eec3c223568c",
-"2026-12-25"
+"ecce925f3843a432",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/pre-islamic-near-east": [
 "ad33035308c293d9",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/pre-islamic-near-east-notes": [
-"77a93f09e4da4b01",
-"2026-12-25"
+"6854cc6fe018e80a",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/spain-under-muslim-rule-711-1492": [
 "0e19cc51d746496b",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/spain-under-muslim-rule-711-1492-notes": [
-"e8a0d0cf85766354",
-"2026-12-25"
+"25975ef87538263b",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/sufism-as-an-institution": [
 "7966a53e5fef07e6",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/sufism-as-an-institution-notes": [
-"ffa49a6479f98092",
-"2026-12-25"
+"9cdead7ebfe0f587",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-abbasids-of-baghdad-749-1258": [
 "120f2131eef878ca",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-abbasids-of-baghdad-749-1258-notes": [
-"a9013c870761206b",
-"2026-12-25"
+"bb960d27f349d58d",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-crusades-1092-1228": [
 "1b305837782bf407",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-crusades-1092-1228-notes": [
-"29992bf41394b4c7",
-"2026-12-25"
+"ee43adecfd803dad",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-ottoman-empire-1299-1923": [
 "9ad88d7e7d48136d",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-ottoman-empire-1299-1923-notes": [
-"4689813a186503a1",
-"2026-12-25"
+"b25c658742e00826",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-pious-caliphate-632-660": [
 "6ad503613dd3b9db",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-pious-caliphate-632-660-notes": [
-"5c699ea51955fd44",
-"2026-12-25"
+"737120bb4a6ca148",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-prophetic-age-570-632": [
 "20e054e3add4bd63",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-prophetic-age-570-632-notes": [
-"71ebe2d4065bfebe",
-"2026-12-25"
+"b47701cc074d2fd0",
+"2026-12-27"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-umayyads-in-power-660-749": [
 "2a780b67b4b1bf3f",
 "2026-12-25"
 ],
 "mcqs/islamic-history-and-culture-for-css/the-umayyads-in-power-660-749-notes": [
-"2de3c69fa849fce7",
-"2026-12-25"
+"4b6a6604a7f473c1",
+"2026-12-27"
 ],
 "mcqs/islamic-studies": [
 "ddbbc0d44a44f3f0",
@@ -5832,56 +5844,56 @@
 "2026-12-25"
 ],
 "mcqs/islamic-studies-for-css/human-rights-and-status-of-women-in-islam-notes": [
-"a4b68dd84783afc3",
-"2026-12-25"
+"0df88da57e81044d",
+"2026-12-27"
 ],
 "mcqs/islamic-studies-for-css/introduction-to-islam": [
 "a3d429c983d157a5",
 "2026-12-25"
 ],
 "mcqs/islamic-studies-for-css/introduction-to-islam-notes": [
-"efe514372f48921a",
-"2026-12-25"
+"6a1d4e3a8bfda92c",
+"2026-12-27"
 ],
 "mcqs/islamic-studies-for-css/islam-and-the-world": [
 "d8c2cb5216565833",
 "2026-12-25"
 ],
 "mcqs/islamic-studies-for-css/islam-and-the-world-notes": [
-"c050d6b195ea8e88",
-"2026-12-25"
+"392e3f2ad4eb38c5",
+"2026-12-27"
 ],
 "mcqs/islamic-studies-for-css/islamic-civilization-and-culture": [
 "2ca9ad9cfa17885d",
 "2026-12-25"
 ],
 "mcqs/islamic-studies-for-css/islamic-civilization-and-culture-notes": [
-"57c0d403edace9b6",
-"2026-12-25"
+"da18cd7687bc2398",
+"2026-12-27"
 ],
 "mcqs/islamic-studies-for-css/islamic-code-of-life": [
 "23a9846b1da37297",
 "2026-12-25"
 ],
 "mcqs/islamic-studies-for-css/islamic-code-of-life-notes": [
-"7cbf4faf7d4cd76c",
-"2026-12-25"
+"31414e3200e8ea14",
+"2026-12-27"
 ],
 "mcqs/islamic-studies-for-css/public-administration-and-governance-in-islam": [
 "04bb0f8392252809",
 "2026-12-25"
 ],
 "mcqs/islamic-studies-for-css/public-administration-and-governance-in-islam-notes": [
-"b8d6c4ed346c325c",
-"2026-12-25"
+"fbff5aa3b59e7244",
+"2026-12-27"
 ],
 "mcqs/islamic-studies-for-css/study-of-sirah-of-the-prophet-pbuh-as-role-model": [
 "ea6eada392436fdf",
 "2026-12-25"
 ],
 "mcqs/islamic-studies-for-css/study-of-sirah-of-the-prophet-pbuh-as-role-model-notes": [
-"75009c50efb34c71",
-"2026-12-25"
+"f6d52e3d767615c9",
+"2026-12-27"
 ],
 "mcqs/islamic-studies/islamic-history-ghazwat-caliphates-and-conquests": [
 "16b8c8d6166740a7",
@@ -7208,80 +7220,80 @@
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/climate-change-notes": [
-"258e187202810b21",
-"2026-12-25"
+"ec001395fab7c1c3",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies-ii/disaster-risk-management-in-pakistan": [
 "1f76f160c207f5e4",
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/disaster-risk-management-in-pakistan-notes": [
-"49911d9415117d93",
-"2026-12-25"
+"53d9a393683706fc",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies-ii/economic-and-commercial-geography-of-pakistan": [
 "3789d870882966ec",
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/economic-and-commercial-geography-of-pakistan-notes": [
-"fc497664530fb268",
-"2026-12-25"
+"7f9a951ad55d4616",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies-ii/human-geography-of-pakistan": [
 "8fce734278ae5bd9",
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/human-geography-of-pakistan-notes": [
-"987e959b8ee021ff",
-"2026-12-25"
+"0b2d7d734af281a1",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies-ii/modernization-and-its-impact-on-society": [
 "65dfab3123d2fcfb",
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/modernization-and-its-impact-on-society-notes": [
-"1488817099d4e679",
-"2026-12-25"
+"81d2891a4dce320b",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies-ii/national-identity": [
 "ed54adfea69dec72",
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/national-identity-notes": [
-"49f9257a98dffe7c",
-"2026-12-25"
+"640ea019ecac4131",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies-ii/pakistani-culture": [
 "e70acbcdd25beced",
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/pakistani-culture-notes": [
-"45025e44d70bfe30",
-"2026-12-25"
+"a05b915f6b1ab979",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies-ii/pakistani-society": [
 "115f5675c37cc86f",
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/pakistani-society-notes": [
-"6f1bda23238d4cf7",
-"2026-12-25"
+"5086baa387d70f2c",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies-ii/physical-geography-of-pakistan": [
 "138d4000f0336eae",
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/physical-geography-of-pakistan-notes": [
-"5ae2f50951dbbcb4",
-"2026-12-25"
+"234a37ade63dde67",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies-ii/social-problems-of-pakistan": [
 "37be43c0d88024d0",
 "2026-12-25"
 ],
 "mcqs/pakistan-studies-ii/social-problems-of-pakistan-notes": [
-"5e6a1d50716ce2e2",
-"2026-12-25"
+"7a0081944e462ab3",
+"2026-12-27"
 ],
 "mcqs/pakistan-studies/allama-muhammad-iqbal": [
 "b74fb0acb4fc94bd",
@@ -7432,40 +7444,40 @@
 "2026-12-25"
 ],
 "mcqs/philosophy-for-css": [
-"d56c4b9470682608",
-"2026-12-25"
+"b8391d2ceaa15d14",
+"2026-12-27"
 ],
 "mcqs/philosophy-for-css/deductive-dialectical-and-fallibilist-methods": [
 "a25b5c8218397ff5",
 "2026-12-25"
 ],
 "mcqs/philosophy-for-css/deductive-dialectical-and-fallibilist-methods-notes": [
-"092f05f7276d7c5f",
-"2026-12-25"
+"0c0b1e317e228260",
+"2026-12-27"
 ],
 "mcqs/philosophy-for-css/epistemology-i-rationalism": [
 "73d9888e566ce623",
 "2026-12-25"
 ],
 "mcqs/philosophy-for-css/epistemology-i-rationalism-notes": [
-"52f9328c72304b71",
-"2026-12-25"
+"209b857e76e30866",
+"2026-12-27"
 ],
 "mcqs/philosophy-for-css/epistemology-ii-empiricism": [
 "48ecbf7e6ccdca3a",
 "2026-12-25"
 ],
 "mcqs/philosophy-for-css/epistemology-ii-empiricism-notes": [
-"4235de417a2d2d17",
-"2026-12-25"
+"512c179bbb571004",
+"2026-12-27"
 ],
 "mcqs/philosophy-for-css/introduction-socratic-and-inductive-methods": [
 "805d7ed47cf741d2",
 "2026-12-25"
 ],
 "mcqs/philosophy-for-css/introduction-socratic-and-inductive-methods-notes": [
-"4e082f2f7dca4c7b",
-"2026-12-25"
+"1715023b10d12c03",
+"2026-12-27"
 ],
 "mcqs/physical-sciences": [
 "67bbdbff0e550ab3",
@@ -7960,47 +7972,47 @@
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/administrative-law-notes": [
-"0aafcc0091fdacc6",
-"2026-12-25"
+"d61b9a09abe9767c",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/budgeting-and-financial-management": [
 "ae5df403450ba0cb",
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/budgeting-and-financial-management-notes": [
-"71d07909cbab021f",
-"2026-12-25"
+"f6cdce4c13df02d3",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/classical-and-contemporary-theories-and-concepts": [
 "c9edde5ac8e8ecd5",
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/classical-and-contemporary-theories-and-concepts-notes": [
-"51cc6fd2a1696497",
-"2026-12-25"
+"0430013a159b1d90",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/governance-and-administrative-reforms": [
 "f12f06aa575d23d5",
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/governance-and-administrative-reforms-notes": [
-"f3066bbe2b677ce2",
-"2026-12-25"
+"9f4873c75ee6d95a",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/managing-human-resources": [
 "816a8c6d9ecb9156",
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/managing-human-resources-notes": [
-"7c58f30441fdd71d",
-"2026-12-25"
+"aad29f739861866d",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/organization-of-provincial-and-local-government": [
 "d0df5bfa791a463c",
 "2026-12-27"
 ],
 "mcqs/public-administration-for-css/organization-of-provincial-and-local-government-notes": [
-"c7240288d061c501",
+"78f64140d5ae61ea",
 "2026-12-27"
 ],
 "mcqs/public-administration-for-css/public-administration-accountability-and-control": [
@@ -8008,48 +8020,48 @@
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/public-administration-accountability-and-control-notes": [
-"71e02a391e1edae6",
-"2026-12-25"
+"1bc285d179593527",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/public-administration-and-development": [
 "3c57cdd91f8152e5",
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/public-administration-and-development-notes": [
-"d9da4c776b3fb42c",
-"2026-12-25"
+"07e85b3df7f97df7",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/public-administration-concepts-approaches-and-context": [
 "d32d6b6067634163",
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/public-administration-concepts-approaches-and-context-notes": [
-"6d68f4516464dc9c",
-"2026-12-25"
+"0aeab501865a27dd",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/public-management-skills": [
 "b00d9e92f9e3edac",
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/public-management-skills-notes": [
-"8f044a00ce34e51f",
-"2026-12-25"
+"3d411347fbe54fd0",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/public-policy-planning-implementation-and-evaluation": [
 "7b8ff90c0eaed726",
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/public-policy-planning-implementation-and-evaluation-notes": [
-"305851fa69f702a6",
-"2026-12-25"
+"84a82c6aa1c54a8b",
+"2026-12-27"
 ],
 "mcqs/public-administration-for-css/the-civil-service-of-pakistan": [
 "435f9e09582c7392",
 "2026-12-25"
 ],
 "mcqs/public-administration-for-css/the-civil-service-of-pakistan-notes": [
-"299c0e018796ff20",
-"2026-12-25"
+"46240ce34ffb99d6",
+"2026-12-27"
 ],
 "mcqs/punjabi-for-css": [
 "453d552c414790f4",
@@ -8324,96 +8336,96 @@
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/community-rural-and-urban-notes": [
-"a480a5998017e56f",
-"2026-12-25"
+"a9f9e74536823831",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/culture-and-socialization": [
 "02ba5ccb206eeef5",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/culture-and-socialization-notes": [
-"4305ecf6f8ebe151",
-"2026-12-25"
+"5358d39f5ee19aea",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/methods-of-sociological-research": [
 "2eeda4c04b4c24b4",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/methods-of-sociological-research-notes": [
-"0ab265e6bb64f31a",
-"2026-12-25"
+"6c68a6f4029bc6c9",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/public-opinion-and-collective-behaviour": [
 "83b565945f1dd582",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/public-opinion-and-collective-behaviour-notes": [
-"b430c08c73bd43aa",
-"2026-12-25"
+"c9a0f5b15f042887",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/social-and-cultural-change-and-social-policy": [
 "99935b5c377678c5",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/social-and-cultural-change-and-social-policy-notes": [
-"5e0382547d9e901e",
-"2026-12-25"
+"bbd6b2f60653e79a",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/social-control-deviance-anomie-and-alienation": [
 "824898ee399990ee",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/social-control-deviance-anomie-and-alienation-notes": [
-"91be2f9d6b64a6c5",
-"2026-12-25"
+"d95d567842920088",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/social-institutions": [
 "1b1d92d7600a335f",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/social-institutions-notes": [
-"680d4fb565371612",
-"2026-12-25"
+"9f1a558cf14beffe",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/social-interaction-and-stratification": [
 "855dec4f66a0042a",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/social-interaction-and-stratification-notes": [
-"c4b01e9a6c26f44e",
-"2026-12-25"
+"b278472e85c38c2a",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/social-problems-in-pakistan": [
 "96aab63a170ada02",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/social-problems-in-pakistan-notes": [
-"1924814f1c2da4e0",
-"2026-12-25"
+"5478decd5299d02d",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/society-social-evolution-and-the-individual": [
 "7e507694cabbe661",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/society-social-evolution-and-the-individual-notes": [
-"d3f7861825e05c93",
-"2026-12-25"
+"c5ea2126f15ec9d6",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/sociological-theory-and-thinkers": [
 "78d494f04664f872",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/sociological-theory-and-thinkers-notes": [
-"09c7ccabf2890ae7",
-"2026-12-25"
+"aa6805ff7bd15f31",
+"2026-12-27"
 ],
 "mcqs/sociology-for-css/sociology-and-the-individual": [
 "409031f7905e45db",
 "2026-12-25"
 ],
 "mcqs/sociology-for-css/sociology-and-the-individual-notes": [
-"30643823b28dc89e",
-"2026-12-25"
+"212f7450a1c94631",
+"2026-12-27"
 ],
 "mcqs/statistics-for-css": [
 "70b94456b518ad70",
@@ -9060,7 +9072,67 @@
 "2026-12-25"
 ],
 "notes": [
-"35b8c12c029892a8",
+"ae0e8a415199a28e",
+"2026-12-27"
+],
+"notes/arabic-css/andalusian-literature-ibn-zaydun-and-the-muwashshahat": [
+"21d68aa2a797c14f",
+"2026-12-27"
+],
+"notes/arabic-css/arabic-literature-in-the-subcontinent": [
+"0f0f7fa6ed4128d2",
+"2026-12-27"
+],
+"notes/arabic-css/early-islam-the-quran-hadith-and-islamic-poetry": [
+"063f33932746cc62",
+"2026-12-27"
+],
+"notes/arabic-css/grammar-nahw-the-sentence-the-noun-and-i-rab": [
+"788d5df630612f29",
+"2026-12-27"
+],
+"notes/arabic-css/introduction-the-arabic-language-its-sciences-and-the-source": [
+"62b427b45e2aefef",
+"2026-12-27"
+],
+"notes/arabic-css/literary-criticism-and-oratory-to-the-fourth-century-ah": [
+"660b6c5e2e1ea06c",
+"2026-12-27"
+],
+"notes/arabic-css/modern-arabic-literature-poetry-drama-the-novel-and-the-shor": [
+"b35bce10f1284347",
+"2026-12-27"
+],
+"notes/arabic-css/morphology-sarf-derivation-simple-and-augmented-verbs-intran": [
+"f8dd8363609d422e",
+"2026-12-27"
+],
+"notes/arabic-css/rhetoric-balagha-prosody-arud-and-how-to-answer": [
+"0deb441b5f02771e",
+"2026-12-27"
+],
+"notes/arabic-css/the-abbasid-age-poetry-and-poets": [
+"0389a920e18ac759",
+"2026-12-27"
+],
+"notes/arabic-css/the-abbasid-age-prose-its-styles-and-books": [
+"726e5fd4c78e4cac",
+"2026-12-27"
+],
+"notes/arabic-css/the-mu-allaqat-and-their-poets": [
+"5ad1412e119f593c",
+"2026-12-27"
+],
+"notes/arabic-css/the-pre-islamic-age-poetry-fairs-themes-and-religious-life": [
+"c2d372891d5c6b13",
+"2026-12-27"
+],
+"notes/arabic-css/the-prescribed-poems-explanation-and-analysis": [
+"7cf5d4aa7ee42732",
+"2026-12-27"
+],
+"notes/arabic-css/the-umayyad-age-naqa-id-ghazal-and-oratory": [
+"0e4762d4d724cd9e",
 "2026-12-27"
 ],
 "notes/constitutional-cases": [
@@ -9158,6 +9230,130 @@
 "notes/css-pakistan-affairs-notes/recent-constitutional-and-legal-debates-amendments-legislati": [
 "208fa308f223971a",
 "2026-12-25"
+],
+"notes/css-philosophy-notes": [
+"2dbecc42ac6760be",
+"2026-12-27"
+],
+"notes/css-philosophy-notes/contemporary-i-existentialism-and-pragmatism": [
+"45863d41982a1e3a",
+"2026-12-27"
+],
+"notes/css-philosophy-notes/contemporary-ii-neo-pragmatism-and-postmodernism": [
+"bd985de3ebcf2e2d",
+"2026-12-27"
+],
+"notes/css-philosophy-notes/epistemology-iii-kant-and-bergson": [
+"e6368fd35762b71c",
+"2026-12-27"
+],
+"notes/css-philosophy-notes/ethics-i-morality-relativism-religion-and-egoism": [
+"9a69a15bdae5ae8b",
+"2026-12-27"
+],
+"notes/css-philosophy-notes/ethics-ii-virtue-duty-utility-and-social-contract": [
+"182a8287ac343494",
+"2026-12-27"
+],
+"notes/css-philosophy-notes/muslim-thinkers-i-al-farabi-ibn-sina-and-al-ghazali": [
+"cd77b65e65a2c203",
+"2026-12-27"
+],
+"notes/css-philosophy-notes/muslim-thinkers-ii-ibn-rushd-ibn-khaldun-shah-waliullah-and": [
+"e2c3b7c1c3817fe2",
+"2026-12-27"
+],
+"notes/css-philosophy-notes/ontology-idealism-representative-realism-and-materialism": [
+"f5dc96418798659d",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/british-rule-in-india-1857-to-1947": [
+"15590d8dc8da10bf",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/constitutional-and-political-reforms-1858-to-1947": [
+"5a554f1bb912d414",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/foreign-policy-of-pakistan-1947-to-1999": [
+"ae81200a39042773",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/history-of-pakistan-1947-to-date-early-challenges": [
+"75c0676af46893d4",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/military-in-politics": [
+"6d9f56aec6d4e382",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/muslim-rule-and-heritage-in-india-712-to-1857": [
+"99eb6fae38d872ed",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/muslim-struggle-for-independence": [
+"ca0004f820f3afd6",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/separation-of-east-pakistan-causes-and-effects": [
+"d37bebcbf95fe2a8",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/the-pakistan-movement": [
+"76fe35650f015d65",
+"2026-12-27"
+],
+"notes/history-pakistan-india-css/working-of-democracy-in-pakistan": [
+"9b62cd509d9b9ca3",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/development-support-communication": [
+"0979014675133225",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/global-and-international-communication": [
+"571dfff130e245eb",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/introduction-to-communication": [
+"04fda383da5cfa28",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/mass-media-in-pakistan-i-the-press": [
+"3dd6ecdac65b83a3",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/mass-media-in-pakistan-ii-electronic-and-digital-media": [
+"404759e347666d6f",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/media-and-society": [
+"dc950dbc17f74f66",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/media-ethics-and-self-regulation": [
+"c0e7598a715376a1",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/media-laws-in-pakistan": [
+"183f71711f83eb1d",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/models-of-communication": [
+"afa1df3eb7bb6160",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/public-relations": [
+"bd674f13893b970c",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/theories-i-eras-of-theory-and-normative-theories-of-the-pres": [
+"a28c00b35b21bcb9",
+"2026-12-27"
+],
+"notes/journalism-mass-communication-css/theories-ii-media-effects-and-audience-theories": [
+"493dbc72816967ef",
+"2026-12-27"
 ],
 "notes/judicial-law-anti-money-laundering-act-2010": [
 "deda2167b4133c7f",
@@ -12415,6 +12611,50 @@
 "2a0acc9e8c7b16da",
 "2026-12-25"
 ],
+"notes/sindhi-css/classical-and-modern-genres-of-poetry": [
+"d2a0cdcf791896c9",
+"2026-12-27"
+],
+"notes/sindhi-css/classical-poets-from-qazi-qadan-to-sami": [
+"7c7eecfac203946f",
+"2026-12-27"
+],
+"notes/sindhi-css/criticism-translation-and-how-to-answer": [
+"1f9ef592df0d2c13",
+"2026-12-27"
+],
+"notes/sindhi-css/dialects-and-linguistic-geography-of-sindhi": [
+"0b83f3f9ccccaf37",
+"2026-12-27"
+],
+"notes/sindhi-css/modern-poets-and-resistance-literature": [
+"c148ededc7ee52e7",
+"2026-12-27"
+],
+"notes/sindhi-css/periods-of-sindhi-literature": [
+"525fec15f9bc0117",
+"2026-12-27"
+],
+"notes/sindhi-css/shah-abdul-latif-bhittai": [
+"5a487fd96de6d8e0",
+"2026-12-27"
+],
+"notes/sindhi-css/sindhi-folk-literature": [
+"64e8c63c2ccec1ab",
+"2026-12-27"
+],
+"notes/sindhi-css/sindhi-prose-and-prose-writers": [
+"74272eeba0bfae6c",
+"2026-12-27"
+],
+"notes/sindhi-css/the-antiquity-and-origin-of-sindhi-and-the-paper": [
+"35fe7ed77ea354b8",
+"2026-12-27"
+],
+"notes/sindhi-css/the-novel-short-story-drama-and-travelogue": [
+"45d1df96eef75241",
+"2026-12-27"
+],
 "notes/urdu-zaban-o-adab": [
 "0f60084d49dcb4ab",
 "2026-12-25"
@@ -12604,8 +12844,8 @@
 "2026-12-25"
 ],
 "philosophy-css": [
-"a3418d7d253d165e",
-"2026-12-25"
+"2113338a908b9a2d",
+"2026-12-27"
 ],
 "physics-css": [
 "6643c34d4367bd7f",
@@ -12624,8 +12864,12 @@
 "2026-12-25"
 ],
 "pms-international-affairs": [
-"e36ac95fb40bf48d",
-"2026-12-25"
+"19a392f2071b32fc",
+"2026-12-27"
+],
+"pms-international-affairs-model-answers": [
+"4892b47eed3e9bef",
+"2026-12-27"
 ],
 "pms-mental-ability": [
 "493deddb2e7fd21b",
@@ -12636,8 +12880,8 @@
 "2026-12-25"
 ],
 "pms-syllabus": [
-"a1b93da0f130140a",
-"2026-12-25"
+"b68b5e4f7d401cd0",
+"2026-12-27"
 ],
 "pms-urdu": [
 "7c4860fc87ca0b55",
@@ -12681,6 +12925,10 @@
 ],
 "search": [
 "fe00774ea77b4f32",
+"2026-12-27"
+],
+"sindhi-css": [
+"6c1d6da13c74e0cc",
 "2026-12-27"
 ],
 "skills": [
