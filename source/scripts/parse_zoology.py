@@ -28,7 +28,7 @@ QFIX = {
     'Photochemical smog, such as that of Lahore in winter, contains mainly:': {'q': 'Photochemical smog contains mainly:', 'other': '',
         'why': 'Ozone and PAN form when nitrogen oxides and hydrocarbons from vehicles and industry react in sunlight. Lahore\'s winter smog also carries a heavy load of fine particles (PM₂.₅) from vehicles, industry and crop-residue fires trapped under temperature inversions, and these are the main threat to health. The classic London smog of 1952 was mainly sulphur dioxide and soot.'},
 }
-NOTE_FIX = {}
+NOTE_FIX = {'The IUCN Red List (2024-2025) assesses over 160,000 species, of which more than 45,000 are threatened.': 'The IUCN Red List assesses well over 160,000 species; more than 50,000 were listed as threatened in its update of December 2026.'}   # checked 27 Dec 2026
 PREP_FIX = [
 ]
 EX_ADD = {}

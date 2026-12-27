@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
-<link rel="stylesheet" href="../../assets/style.css?v=be9bad59">
+<link rel="stylesheet" href="../../assets/style.css?v=e9465c8c">
 
 </head>
 <body data-root="../../" data-nolect="1">
@@ -40,7 +40,7 @@
 <section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../statistics-for-css.html">Statistics for CSS</a></p>
 <h1>Random Variables, Mathematical Expectation and Generating Functions: Study Notes</h1><p>Notes for the CSS Statistics paper on every section of the FPSC syllabus: data and their presentation, averages, dispersion, probability, random variables, probability distributions, regression and correlation, non-parametric methods, sampling, estimation, tests of hypotheses, analysis of variance and design of experiments, vital statistics and the official statistics of Pakistan, with formulas, worked numerical solutions, tables, Pakistani official data, past CSS questions with model answers.</p>
 <div class="btns"><a class="btn red" href="random-variables-mathematical-expectation-and-generating.html#testmount">Test yourself</a><a class="btn ghost" href="random-variables-mathematical-expectation-and-generating.html#practice">Practise MCQs</a></div></div></section>
-<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="random-variables-discrete-and-continuous-variables-probabili">Random Variables; Discrete and Continuous Variables; Probability Mass and Density Functions; the Distribution Function; Mathematical Expectation and Its Laws; Variance and Its Laws; Joint, Marginal and Conditional Distributions; Covariance and Correlation of Random Variables; Chebyshev and Markov Inequalities; Moment-Generating Functions, Cumulants and Characteristic Functions</h2><h3>Introduction</h3><p>A random variable turns the outcomes of an experiment into numbers, and its distribution is the population model of the rest of the paper. The syllabus places random variables, expectations and discrete and continuous distributions under basic probability. The paper tests them through derivations (the mean, variance and moment generating function of the binomial in 2025 Q.4(a); the mean and variance of the normal in 2025 Q.3(b); the skewness of a density in 2025 Q.3(a)) and through MCQs: the mean of an exponential variable from its distribution function (2026: 2), the constant K that makes a function a distribution function (2026), and the inequality that bounds probabilities by the mean and standard deviation alone (2026: Chebyshev).<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<section class="band"><div class="wrap"><p class="revline">Last updated 27 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="random-variables-discrete-and-continuous-variables-probabili">Random Variables; Discrete and Continuous Variables; Probability Mass and Density Functions; the Distribution Function; Mathematical Expectation and Its Laws; Variance and Its Laws; Joint, Marginal and Conditional Distributions; Covariance and Correlation of Random Variables; Chebyshev and Markov Inequalities; Moment-Generating Functions, Cumulants and Characteristic Functions</h2><h3>Introduction</h3><p>A random variable turns the outcomes of an experiment into numbers, and its distribution is the population model of the rest of the paper. The syllabus places random variables, expectations and discrete and continuous distributions under basic probability. The paper tests them through derivations (the mean, variance and moment generating function of the binomial in 2025 Q.4(a); the mean and variance of the normal in 2025 Q.3(b); the skewness of a density in 2025 Q.3(a)) and through MCQs: the mean of an exponential variable from its distribution function (2026: 2), the constant K that makes a function a distribution function (2026), and the inequality that bounds probabilities by the mean and standard deviation alone (2026: Chebyshev).<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
 <li>A <strong>random variable</strong> X is a real-valued function on the sample space.</li>
 <li><strong>Discrete:</strong> probability mass function p(x) = P(X = x), with p(x) ≥ 0 and Σp(x) = 1. <strong>Continuous:</strong> density f(x) ≥ 0 with ∫f(x)dx = 1 and P(a &lt; X &lt; b) = ∫<sub>a</sub><sup>b</sup> f(x)dx; P(X = a) = 0.</li>
 <li><strong>Distribution function</strong> F(x) = P(X ≤ x): monotone (it never falls), right-continuous, F(−∞) = 0, F(∞) = 1; f(x) = F′(x) for continuous X.</li>
@@ -111,10 +111,53 @@
 <p>- Joint, marginal and conditional distributions; covariance; ρ = 0 does not imply independence.</p>
 <p>- Markov and Chebyshev inequalities; 1 − 1/k² (MCQ of 2026); weak law of large numbers.</p>
 <p>- MGF: moments by derivatives, uniqueness, product rule for sums; cumulants; characteristic function.</p>
-<p><strong>Remember:</strong> <em>for any constant in a density, write ∫f = 1 first; for any mean of a sum, expectations add without conditions; for variances they add only without covariance.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2025 Q.4(a) and Q.3(b)</strong> (binomial mean, variance and MGF; normal mean and variance) are derived in Section VI, where the distributions are treated.</p><p><strong>MCQs of this section:</strong> mean of the exponential with F(x) = 1 − e<sup>−x/2</sup> is 2 (2026, A); Chebyshev inequality gives bounds from the mean and SD (2026, C); the constant K in a distribution function (2026, key not fixed because the printed function was garbled in the copy used).</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<p><strong>Remember:</strong> <em>for any constant in a density, write ∫f = 1 first; for any mean of a sum, expectations add without conditions; for variances they add only without covariance.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2025 Q.4(a) and Q.3(b)</strong> (binomial mean, variance and MGF; normal mean and variance) are derived in Section VI, where the distributions are treated.</p><p><strong>MCQs of this section:</strong> mean of the exponential with F(x) = 1 − e<sup>−x/2</sup> is 2 (2026, A); Chebyshev inequality gives bounds from the mean and SD (2026, C); the constant K in a distribution function (2026, key not fixed because the printed function was garbled in the copy used).</p><h3>Further Solved Problem</h3><p><strong>Problem: Expectation and variance of a discrete random variable.</strong> X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4, 0.2. Find E(X), Var(X), E(2X + 3) and Var(2X + 3).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>x</strong></th>
+<th><strong>p(x)</strong></th>
+<th><strong>x p(x)</strong></th>
+<th><strong>x² p(x)</strong></th>
+</tr>
+<tr>
+<th>0</th>
+<th>0.1</th>
+<th>0</th>
+<th>0</th>
+</tr>
+<tr>
+<th>1</th>
+<th>0.3</th>
+<th>0.3</th>
+<th>0.3</th>
+</tr>
+<tr>
+<th>2</th>
+<th>0.4</th>
+<th>0.8</th>
+<th>1.6</th>
+</tr>
+<tr>
+<th>3</th>
+<th>0.2</th>
+<th>0.6</th>
+<th>1.8</th>
+</tr>
+<tr>
+<th>Total</th>
+<th>1.0</th>
+<th>1.7</th>
+<th>3.7</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p>E(X) = Σx p(x) = 1.7; E(X²) = 3.7; Var(X) = E(X²) − [E(X)]² = 3.7 − 2.89 = 0.81; SD = 0.9</p><p>E(2X + 3) = 2E(X) + 3 = 6.4; Var(2X + 3) = 2² Var(X) = 3.24</p><p><em>Rules used.</em> E(aX + b) = aE(X) + b; Var(aX + b) = a² Var(X) (a constant shift does not change the spread).</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
 <li>The exact form of the distribution function in the 2026 MCQ on K; the example given illustrates the method only.</li>
-<li>The year 1867 for Chebyshev and the attribution to Bienaymé are from memory.</li>
+<li>The year 1867 for Chebyshev and the attribution to Bienaymé should be checked.</li>
 <li>The joint distribution, the dice game and the shop sales are illustrative figures written for these notes.</li>
+<li>The figures in the further solved problems are constructed examples; the results were checked with SciPy.</li>
 </ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>Chaudhry and Kamal, Introduction to Statistical Theory, Part I, chapter 8; Walpole and others, chapters 3 and 4; Freund, Mathematical Statistics with Applications, chapters 3 and 4; H. J. Larson, Introduction to Probability Theory and Statistical Inference, 3rd edition (Wiley, 1982), chapters 3 and 4.</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="random-variables-mathematical-expectation-and-generating.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="probability-concepts-laws-conditional-probability-notes.html">‹ Probability: Concepts, Laws, Conditional…</a><a class="btn" href="probability-distributions-binomial-poisson-hypergeometric-notes.html">Probability Distributions: Binomial, Poi… ›</a></div></div></section>
 
@@ -140,8 +183,8 @@
   messagingSenderId: "961319731223",
   appId: "1:961319731223:web:e2efcf755152976e3b5c52"
 };</script>
-<script src="../../assets/app.js?v=be9bad59"></script>
-<script src="../../assets/revise.js?v=be9bad59"></script>
+<script src="../../assets/app.js?v=e9465c8c"></script>
+<script src="../../assets/revise.js?v=e9465c8c"></script>
 <a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
 </body>
 </html>

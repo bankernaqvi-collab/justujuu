@@ -51,6 +51,7 @@ DROP = {'In December 2026 Russia and Ukraine agreed on holiday ceasefires and a 
 NOTE_FIX = {   # exact substring in notes HTML -> replacement
  'PPP won ten general seats, PML-N six': 'PPP largest (nine general seats in the first official results), PML-N six',
  'PPP largest with ten general seats; PML-N six': 'PPP largest (nine general seats in the first official results); PML-N six',
+ '(ten general seats against six for the PML-N)': '(nine general seats in the first official results against six for the PML-N)',
  'PML-N 25 general seats, PPP 12; with reserved seats PML-N holds 31 of 53 seats': 'PML-N 25 general seats, PPP 12; with six of the eight reserved seats the PML-N formed the government',
  'Interest about 42 percent of the outlay': 'Interest about 43 percent of the outlay',
  'About 42 percent of the budget': 'About 43 percent of the budget',

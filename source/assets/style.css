@@ -956,3 +956,4 @@ footer a,footer h3{color:#1f2a5c}footer a:hover{color:var(--blue)}
 .notes[lang=ar],.notes[lang=sd],[lang=ar].urline,[lang=sd].urline,span[lang=ar],span[lang=sd]{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",serif}
 .notes[lang=ar],.notes[lang=sd]{line-height:2;font-size:1.1rem}
 .notes[lang=ar] h2,.notes[lang=ar] h3,.notes[lang=sd] h2,.notes[lang=sd] h3{font-family:"Noto Naskh Arabic",serif}
+.notes[lang=bal],[lang=bal].urline,span[lang=bal]{font-family:"Noto Nastaliq Urdu",serif;line-height:2.2}

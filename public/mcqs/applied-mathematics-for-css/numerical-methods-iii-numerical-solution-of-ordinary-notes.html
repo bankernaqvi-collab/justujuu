@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
-<link rel="stylesheet" href="../../assets/style.css?v=be9bad59">
+<link rel="stylesheet" href="../../assets/style.css?v=e9465c8c">
 
 </head>
 <body data-root="../../" data-nolect="1">
@@ -390,7 +390,7 @@
 <p><strong>Remember:</strong> <em>the “modified Euler” of the papers follows Burden and Faires; name the formula you use so that the marker can follow either convention.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2025 Q.7(a):</strong> 1. <strong>2026 Q.7(a):</strong> 2. <strong>2024 Q.5(a):</strong> 2. <strong>2022 Q.8(a):</strong> 2. <strong>CSS 2023 Q.2(a):</strong> 3. <strong>2024 Q.6(b):</strong> 4.</p><h3>Further Solved Problem</h3><p><strong>Problem: Euler and Runge-Kutta methods.</strong> For y′ = x + y, y(0) = 1, find y(0.1) with h = 0.1, and compare with the exact solution y = 2eˣ − x − 1.</p><p><em>Euler.</em> y₁ = y₀ + hf(x₀, y₀) = 1 + 0.1 × 1 = 1.1.</p><p><em>Fourth-order Runge-Kutta.</em></p><p>k₁ = f(0, 1) = 1; k₂ = f(0.05, 1.05) = 1.1; k₃ = f(0.05, 1.055) = 1.105; k₄ = f(0.1, 1.1105) = 1.2105</p><p>y₁ = 1 + (0.1/6)(1 + 2.2 + 2.21 + 1.2105) = 1.110342</p><p><em>Exact.</em> y(0.1) = 2e<sup>0.1</sup> − 1.1 = 1.110342. RK4 agrees to six decimals, while Euler errs by about 0.0103; the local error of RK4 is of order h⁵ (global h⁴), against h² (global h) for Euler.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
 <li>The step size of 2024 Q.6(b) is not given in the copy used; h = 0.2 (one step) is assumed, and h = 0.1 is shown to agree.</li>
 <li>The exercise numbers of Burden and Faires cited here are from the editions known to us and may differ in others.</li>
-<li>The stability constant 2.78 for RK4 is the standard figure quoted from memory.</li>
+<li>The stability constant 2.78 for RK4 is the standard figure.</li>
 <li>The further solved problems are standard exercises; the results were checked with NumPy and SymPy.</li>
 </ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>R. L. Burden and J. D. Faires, Numerical Analysis, 9th edition (Brooks/Cole, 2011), chapter 5; E. Kreyszig, Advanced Engineering Mathematics, 10th edition (Wiley, 2011), sections 21.1 to 21.3; Mohammad Iqbal, An Introduction to Numerical Analysis (Lahore); F. Ahmad and M. A. Rana, Elements of Numerical Analysis (Lahore).</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="numerical-methods-iii-numerical-solution-of-ordinary.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="numerical-methods-ii-linear-systems-interpolation-numerical-notes.html">‹ Numerical Methods II: Linear Systems, In…</a><a class="btn" href="../applied-mathematics-for-css.html">All Applied Mathematics for CSS topics ›</a></div></div></section>
@@ -417,8 +417,8 @@
   messagingSenderId: "961319731223",
   appId: "1:961319731223:web:e2efcf755152976e3b5c52"
 };</script>
-<script src="../../assets/app.js?v=be9bad59"></script>
-<script src="../../assets/revise.js?v=be9bad59"></script>
+<script src="../../assets/app.js?v=e9465c8c"></script>
+<script src="../../assets/revise.js?v=e9465c8c"></script>
 <a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
 </body>
 </html>

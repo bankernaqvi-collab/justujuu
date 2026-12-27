@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
-<link rel="stylesheet" href="../../assets/style.css?v=be9bad59">
+<link rel="stylesheet" href="../../assets/style.css?v=e9465c8c">
 
 </head>
 <body data-root="../../" data-nolect="1">
@@ -40,7 +40,7 @@
 <section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../../index.html">Home</a> › <a href="../../notes.html">Study notes</a> › <a href="../statistics-for-css.html">Statistics for CSS</a></p>
 <h1>Analysis of Variance and Design of Experiments: CRD, RCBD and Latin Square: Study Notes</h1><p>Notes for the CSS Statistics paper on every section of the FPSC syllabus: data and their presentation, averages, dispersion, probability, random variables, probability distributions, regression and correlation, non-parametric methods, sampling, estimation, tests of hypotheses, analysis of variance and design of experiments, vital statistics and the official statistics of Pakistan, with formulas, worked numerical solutions, tables, Pakistani official data, past CSS questions with model answers.</p>
 <div class="btns"><a class="btn red" href="analysis-of-variance-and-design-of-experiments-crd-rcbd-and.html#testmount">Test yourself</a><a class="btn ghost" href="analysis-of-variance-and-design-of-experiments-crd-rcbd-and.html#practice">Practise MCQs</a></div></div></section>
-<section class="band"><div class="wrap"><p class="revline">Last updated 25 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="the-idea-and-assumptions-of-anova-basic-principles-of-experi">The Idea and Assumptions of ANOVA; Basic Principles of Experimental Design: Randomisation, Replication and Local Control; Experimental Error; the Completely Randomised Design: Layout, Model, Analysis, Merits; One-Way ANOVA; the Sense of a Significant F; the Randomised Complete Block Design: Layout, Model, Analysis; the Least Significant Difference; Lost Observations; Relative Efficiency; the Latin Square Design; Two-Way Classification with Interaction</h2><h3>Introduction</h3><p>The design of experiments is the work of R. A. Fisher at the Rothamsted Experimental Station in England in the 1920s, published in Statistical Methods for Research Workers (1925) and The Design of Experiments (1935). It gave agriculture, medicine and industry a method to compare treatments fairly and to measure the error of the comparison. The syllabus covers one-way and two-way ANOVA, the principles of design, the CRD, the RCBD and LSD multiple comparisons.</p><p>This is the single most reliable question of the paper. The RCBD analysis appeared in 2022 (Q.7(a), an incomplete table), 2024 (Q.8(b), with a comparison against the CRD), 2025 (Q.8(b)) and 2026 (Q.8(b)), the last two with the very same data. The 2025 paper also asked for the randomisation of a CRD with three varieties and eighteen plots and the sense of a significant F (Q.8(a)); the 2024 paper for the RCBD layout (Q.8(a)); the 2023 paper for the CRD, its model, analysis, merits and demerits, and the standard error of a treatment mean (Q.7); the 2022 paper for the relative efficiency of a Latin square (Q.7(b)). MCQs: experimental error is due to extraneous factors (2025), the degrees of freedom of interaction in a 3 × 4 layout (2026), local control, missing observations in a CRD and the dimensions of a Latin square (2023 topics).<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
+<section class="band"><div class="wrap"><p class="revline">Last updated 27 December 2026; answer keys and dated facts checked against sources on 24 December 2026. <a href="../../editorial-policy.html">How we check content</a> · Spotted a mistake? Use “Report a mistake” under the question; every question has its own ID.</p><article class="notes prose"><h2 id="the-idea-and-assumptions-of-anova-basic-principles-of-experi">The Idea and Assumptions of ANOVA; Basic Principles of Experimental Design: Randomisation, Replication and Local Control; Experimental Error; the Completely Randomised Design: Layout, Model, Analysis, Merits; One-Way ANOVA; the Sense of a Significant F; the Randomised Complete Block Design: Layout, Model, Analysis; the Least Significant Difference; Lost Observations; Relative Efficiency; the Latin Square Design; Two-Way Classification with Interaction</h2><h3>Introduction</h3><p>The design of experiments is the work of R. A. Fisher at the Rothamsted Experimental Station in England in the 1920s, published in Statistical Methods for Research Workers (1925) and The Design of Experiments (1935). It gave agriculture, medicine and industry a method to compare treatments fairly and to measure the error of the comparison. The syllabus covers one-way and two-way ANOVA, the principles of design, the CRD, the RCBD and LSD multiple comparisons.</p><p>This is the single most reliable question of the paper. The RCBD analysis appeared in 2022 (Q.7(a), an incomplete table), 2024 (Q.8(b), with a comparison against the CRD), 2025 (Q.8(b)) and 2026 (Q.8(b)), the last two with the very same data. The 2025 paper also asked for the randomisation of a CRD with three varieties and eighteen plots and the sense of a significant F (Q.8(a)); the 2024 paper for the RCBD layout (Q.8(a)); the 2023 paper for the CRD, its model, analysis, merits and demerits, and the standard error of a treatment mean (Q.7); the 2022 paper for the relative efficiency of a Latin square (Q.7(b)). MCQs: experimental error is due to extraneous factors (2025), the degrees of freedom of interaction in a 3 × 4 layout (2026), local control, missing observations in a CRD and the dimensions of a Latin square (2023 topics).<sup><a href="#fn1" id="fr1">1</a></sup></p><h3>Central Points</h3><ul>
 <li><strong>ANOVA</strong> splits the total variation into parts due to identifiable sources and to error, and compares their mean squares by F.</li>
 <li><strong>Assumptions:</strong> additive effects, independent errors, normality, equal error variances.</li>
 <li><strong>Principles of design:</strong> <strong>randomisation</strong> (validity, freedom from bias), <strong>replication</strong> (estimate of error, precision), <strong>local control</strong> (blocking to reduce error).</li>
@@ -513,11 +513,46 @@
 <p>- Yates missing-plot formula.</p>
 <p>- Latin square: rows = columns = treatments (2023 topic); error df (t − 1)(t − 2); RE of LSD to RCBD (2022 Q.7(b)).</p>
 <p>- Two-way ANOVA with interaction; 3 × 4 interaction df 6 (MCQ of 2026).</p>
-<p><strong>Remember:</strong> <em>for every ANOVA, write CF, SST, the component SS, the table with df, MS, F and the table F, then compare means by LSD and state the best treatment.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2026 Q.8(b) and 2025 Q.8(b):</strong> 5. <strong>2025 Q.8(a):</strong> 3. <strong>2024 Q.8:</strong> 4 and 6. <strong>SCE 2023 Q.7:</strong> 3 (the calf data of part (b) were not available; the SE is √(MSE/5) with five calves per feed). <strong>2022 Q.7:</strong> 7 and 9.</p><p><strong>MCQs of this section:</strong> experimental error due to extraneous factors (2025, B); interaction df for 3 × 4 is 6 (2026, B).</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
+<p><strong>Remember:</strong> <em>for every ANOVA, write CF, SST, the component SS, the table with df, MS, F and the table F, then compare means by LSD and state the best treatment.</em></p></div><h3>Past Questions and Model Answers</h3><p><strong>2026 Q.8(b) and 2025 Q.8(b):</strong> 5. <strong>2025 Q.8(a):</strong> 3. <strong>2024 Q.8:</strong> 4 and 6. <strong>SCE 2023 Q.7:</strong> 3 (the calf data of part (b) were not available; the SE is √(MSE/5) with five calves per feed). <strong>2022 Q.7:</strong> 7 and 9.</p><p><strong>MCQs of this section:</strong> experimental error due to extraneous factors (2025, B); interaction df for 3 × 4 is 6 (2026, B).</p><h3>Further Solved Problem</h3><p><strong>Problem: One-way ANOVA (CRD).</strong> Yields (kg per plot) with three fertilisers, four plots each: A: 20, 22, 24, 22; B: 25, 27, 26, 26; C: 18, 20, 19, 19. Test at 5% whether the fertilisers differ.</p><p><em>Means.</em> A 22; B 26; C 19; grand mean 268 / 12 = 22.333.</p><p>SS between = 4[(22 − 22.333)² + (26 − 22.333)² + (19 − 22.333)²] = 4 × 24.667 = 98.667</p><p>SS within = A: 4 + 0 + 4 + 0 = 8; B: 1 + 1 + 0 + 0 = 2; C: 1 + 1 + 0 + 0 = 2; total 12</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th><strong>Source</strong></th>
+<th><strong>SS</strong></th>
+<th><strong>df</strong></th>
+<th><strong>MS</strong></th>
+<th><strong>F</strong></th>
+</tr>
+<tr>
+<th>Between fertilisers</th>
+<th>98.667</th>
+<th>2</th>
+<th>49.333</th>
+<th>37.0</th>
+</tr>
+<tr>
+<th>Within (error)</th>
+<th>12.000</th>
+<th>9</th>
+<th>1.333</th>
+<th></th>
+</tr>
+<tr>
+<th>Total</th>
+<th>110.667</th>
+<th>11</th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div><p><em>Decision.</em> The critical F(2, 9) at 5% is 4.26; F = 37.0 is far larger (p &lt; 0.001), so the fertilisers differ significantly. A post-hoc test (LSD or Tukey) would show which pairs differ: B gives the highest yield.</p><p><strong>Check these points in the bare text or the report before you quote them:</strong></p><ul>
 <li>The sense of “H 18” in 2024 Q.8(b) as variety B.</li>
 <li>The dates of Fisher (1925, 1935), Rothamsted and Yates (1933) are from standard histories.</li>
-<li>The correction factor for error df in relative efficiency is the Cochran and Cox form, stated from memory.</li>
+<li>The correction factor for error df in relative efficiency is the Cochran and Cox form.</li>
 <li>The random numbers in the CRD layout are illustrative.</li>
+<li>The figures in the further solved problems are constructed examples; the results were checked with SciPy.</li>
 </ul><h2 id="sources">Sources and notes</h2><ol class="fns"><li id="fn1"><em>R. G. D. Steel and J. H. Torrie, Principles and Procedures of Statistics: A Biometrical Approach, 2nd edition (McGraw-Hill, 1980), chapters 7 to 9; D. C. Montgomery, Design and Analysis of Experiments, 8th edition (Wiley, 2013), chapters 3 and 4; W. G. Cochran and G. M. Cox, Experimental Designs, 2nd edition (Wiley, 1957); Chaudhry and Kamal, Introduction to Statistical Theory, Part II, chapter 9.</em> <a href="#fr1" aria-label="Back">↩</a></li></ol></article>
 <div class="btns" style="margin:28px 0"><a class="btn red" href="analysis-of-variance-and-design-of-experiments-crd-rcbd-and.html#testmount">Test yourself on this topic</a></div><div class="navrow" style="max-width:780px"><a class="btn ghost" href="tests-of-hypotheses-means-proportions-chi-square-and-f-notes.html">‹ Tests of Hypotheses: Means, Proportions,…</a><a class="btn" href="population-analysis-and-vital-statistics-notes.html">Population Analysis and Vital Statistics ›</a></div></div></section>
 
@@ -543,8 +578,8 @@
   messagingSenderId: "961319731223",
   appId: "1:961319731223:web:e2efcf755152976e3b5c52"
 };</script>
-<script src="../../assets/app.js?v=be9bad59"></script>
-<script src="../../assets/revise.js?v=be9bad59"></script>
+<script src="../../assets/app.js?v=e9465c8c"></script>
+<script src="../../assets/revise.js?v=e9465c8c"></script>
 <a class="fbfloat" href="../../feedback.html">💬 Feedback</a>
 </body>
 </html>

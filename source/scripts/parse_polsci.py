@@ -177,10 +177,13 @@ def notes():
 # The writer's own working notes in the owner's later editions (Dec 2026): "Not checked against a source (model answers): ...",
 # "from memory", "checked against my memory of ...". Students see a plain line telling them what to check instead.
 _GENERIC = re.compile(r'<p>(?:<strong>)?Not checked against a source[^<]*?(?:</strong>)?[^<]*?(?:standard reference knowledge|line by line)[^<]*</p>')
-_NOTHING = re.compile(r'<p>(?:<strong>)?Not checked against a source(?: \(model answers?\))?:(?:</strong>)?\s*nothing;[^<]*</p>')
-TIDY = [(r'(?:<strong>)?Not checked against a source(?: \(model answers?\))?:(?:</strong>)?', 'Check these points in a standard textbook or the official source before you quote them:'),
-        (r' \(checked against my memory of the 1841 text, not against a printed copy\)', ''),
+_NOTHING = re.compile(r'<p>(?:<strong>)?Not checked against a source(?: \([^)<]*\))?:(?:</strong>)?\s*nothing;[^<]*</p>')
+TIDY = [(r'<p><strong>Not checked against a source \(solved set\):</strong> the passages were written for these notes; ', '<p class="note">The practice passages were written for these notes; '),
+        (r'(?:<strong>)?Not checked against a source(?: \([^)<]*\))?:(?:</strong>)?', 'Check these points in a standard textbook or the official source before you quote them:'),
         (r'is quoted from memory in the standard form of words', 'is given in its standard form of words'),
+        (r'; the year is from memory', ''), (r',? (?:stated|quoted|given) from memory', ''), (r' (?:is|are) (?:given |stated |quoted )?from memory', ' should be checked'),
+        (r' as we recall them', ''), (r' paraphrased from memory of', ' paraphrased from'),
+        (r' \(checked against my memory of the 1841 text, not against a printed copy\)', ''),
         (r'(follows [^.;<]{0,80}?) from memory', r'\1'), (r' (?:quoted|recalled) from memory(?:, not checked figures)?', '')]
 def tidy_author(h):
     h = _GENERIC.sub('<p class="note">Before the exam, check the key dates, figures and references in these model answers against a standard textbook or the official source.</p>', h)

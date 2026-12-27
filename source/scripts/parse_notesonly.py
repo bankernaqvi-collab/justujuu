@@ -30,6 +30,21 @@ SUBJ = {
     'Theories II: Media Effects and Audience Theories', 'Global and International Communication', 'Media and Society',
     'Mass Media in Pakistan I: The Press', 'Mass Media in Pakistan II: Electronic and Digital Media', 'Development Support Communication',
     'Public Relations', 'Media Laws in Pakistan', 'Media Ethics and Self-regulation'], None),
+ 'intlaw': ('International Law for CSS', 'en', [
+    'Nature, Origin and Basis of International Law', 'Sources; International Law and Municipal Law', 'Subjects, Statehood and Recognition', 'The Law of Treaties',
+    'State Territory and the Law of the Sea', 'State Jurisdiction, Immunities and Extradition', 'State Responsibility and State Succession',
+    'The State, the Individual and the Economic Interest', 'Diplomatic and Consular Relations', 'Settlement of Disputes and International Institutions',
+    'The Use of Force', 'International Humanitarian Law, War and Neutrality'], None),
+ 'britain': ('British History for CSS', 'en', [
+    'The Glorious Revolution (1688)', 'The Hanoverian Era (1714–1790)', 'The Union of England and Scotland', 'The Union of England and Ireland',
+    'The Old Colonial System', 'The French Revolution and the Napoleonic Wars', 'The Industrial and Agricultural Revolution', 'Robert Peel and the Return of the Tories',
+    'The Victorian Era (1837–1901)', 'The Edwardian Era (1901–1910)', 'Britain, World War I and Its Aftermath', 'Britain, World War II and Its Aftermath',
+    'Great Britain and the Cold War', 'Thatcherism to Cameron (1979–2012)'], None),
+ 'balochi': ('Balochi for CSS', 'bal', [
+    'The Paper, the Origin of Balochi and Its Dialects', 'Balochi Writing, Script and Grammar', 'Folk Literature and Baloch Customs',
+    'Classical Poetry: the Age of the Rinds and Lasharis', 'Balochi Romantic Epics', 'The Mullah Age, the Kalat Age and the Early Twentieth Century',
+    'Modern Balochi Poetry', 'Prose: the Novel, Short Story, Satire and Drama', 'Research, Institutions, Translation and How to Answer'],
+    ('فہرست', 'حوالہ')),
  'indopak': ('History of Pakistan and India for CSS', 'en', [
     'Muslim Rule and Heritage in India (712 to 1857)', 'British Rule in India (1857 to 1947)', 'Constitutional and Political Reforms (1858 to 1947)',
     'Muslim Struggle for Independence', 'The Pakistan Movement', 'History of Pakistan (1947 to Date): Early Challenges',
@@ -48,6 +63,7 @@ NOTE_FIX = {   # key -> {exact substring in notes HTML: replacement}, after chec
 # The writer's list of points not checked against a source (end of each chapter, with the name of another website in places):
 # students get one line telling them what to check instead.
 UNCHECKED = {'ar': ('أمور لم يُتحقق منها من مصدر', 'قبل الامتحان راجع التواريخ والأبيات والأقوال المقتبسة في كتاب معتمد من كتب تاريخ الأدب.'),
+             'bal': ('ہما گپ کہ گوں منبعءَ چارگ نہ بوتگ اَنت', 'امتحانءَ پیسر تاریخ، شعر ءُ حوالہاں گوں معتبریں کتابے ءَ بچار.'),
              'sd': ('جن ڳالهين جي ڪنهن ماخذ سان تصديق نه ڪئي وئي', 'امتحان کان اڳ تاريخون، شعر ۽ حوالا ڪنهن معتبر ڪتاب مان ڀيٽي ڏسو.')}
 def unchecked(h, lang):
     if lang not in UNCHECKED: return h

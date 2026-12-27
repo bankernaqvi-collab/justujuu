@@ -127,6 +127,19 @@ NOTE_FIX = {   # exact substring in notes HTML -> replacement (all occurrences; 
     'and LSM <strong>6.5 percent</strong> in FY2026': 'and LSM about <strong>5 percent</strong> in FY2026 (5.01 percent in the revised full-year data; 6.5 percent in July–March)',
     '<strong>LSM grew 6.5 percent</strong>': '<strong>LSM grew about 5 percent</strong> (5.01 percent in the revised full-year data; 6.5 percent in July–March)',
     'FY2026: LSM +6.5 percent;': 'FY2026: LSM about +5 percent (+6.5 in July–March);',
+    # third edition (27 Dec 2026): the same figures in its own words, and the fiscal deficit put in the wrong year
+    'large-scale manufacturing growth 6.1%': 'large-scale manufacturing growth about 5% (5.01% in the revised full-year data)',
+    '<strong>LSM grew 6.1%</strong> in FY26 (July to March, Survey 2025-26)': '<strong>LSM grew about 5%</strong> in FY26 (5.01% in the revised full-year data)',
+    'LSM 6.1% in July to March FY26': 'LSM about 5% in FY26 (revised)',
+    '(debt-to-GDP 68.5% in 2025-26 by the Survey)': '(public debt about 68.3% of GDP in 2025-26)',
+    '(68.5% in 2025-26 by the Economic Survey)': '(68.3% in 2025-26)',
+    '<strong>current account ended FY26 with a deficit of $139 million</strong> after': '<strong>current account ended FY26 with a deficit of $391 million</strong> (revised; first reported at $139 million) after',
+    'FDI fell to about $1.6bn.': 'Net FDI fell 34% to about $1.64bn (SBP).',
+    '(3.18% in 2024-25, revised; −0.2% in 2022-23)': '(−0.2% in 2022-23; the revised national accounts of 19 October 2026 give 3.65% for 2025-26 and 3.11% for 2024-25, Rs126.36 trillion, US$450.4 billion and US$1,896 per head)',
+    'GDP growth 3.7% in FY26 (provisional)': 'GDP growth 3.65% in FY26 (revised, October 2026)',
+    '(the fiscal deficit fell to about 2.6% of GDP in 2024-25 and was reported at about 0.7% of GDP in the period covered by the Survey 2025-26; the budget 2026-27 targets 3.6%)':
+        '(the fiscal deficit fell from about 5.4% of GDP in 2024-25 to about 2.6% in 2025-26, with a primary surplus of about 2.9%; the budget 2026-27 targets 3.6%)',
+    'The deficit figure of about 0.7% of GDP reported with the Survey 2025-26 appears to cover part of the year; check the final figure.': 'The fiscal deficit of 2025-26 is the Finance Ministry’s full-year figure (August 2026).',
 }
 TEXTFIX = {}   # broken sub/superscript runs: substring -> replacement in stems, options and explanations
 EXFIX = {}   # slips in explanations: substring -> replacement
@@ -134,12 +147,84 @@ P.QFIX = QFIX
 P.NOTE_FIX = NOTE_FIX
 LOCAL = re.compile(r'\b(CSS|FPSC|syllabus|the paper|examiner)\b', re.I)
 
+# Third edition of the notes (owner, 27 Dec 2026): 18 chapters "I. ..." to "XVIII. ..." instead of the 16 FPSC headings. econ3() maps
+# them onto the 16 topics before the notes are split, so the questions and page addresses stay as they are: several chapters join one
+# topic (micro I-V, macro VI-VII), and chapters XV, XVII and XVIII are divided by their numbered sections among the Paper II headings.
+_E3 = {  # topic heading (as topic_of reads it) -> list of (chapter numeral, sections or None for the whole chapter)
+ 'Paper I, I. Microeconomics': [('I', None), ('II', None), ('III', None), ('IV', None), ('V', None)],
+ 'Paper I, II. Macroeconomics': [('VI', None), ('VII', None)],
+ 'Paper I, III. Money and Banking': [('VIII', None)], 'Paper I, IV. Public Finance': [('IX', None)],
+ 'Paper I, V. International Trade': [('X', None)], 'Paper I, VI. Economic Development': [('XI', None)],
+ 'Paper II, I. Definition and Measurement of Development': [('XII', None)], 'Paper II, II. Planning Experience of Pakistan': [('XIII', None)],
+ 'Paper II, III. Agricultural Development in Pakistan': [('XIV', None)],
+ 'Paper II, IV. Industrial Development in Pakistan': [('XV', ['head', 'Introduction', 'Central Points', '1', '2', '3', '4', '6', '7', '9', '10', '11', 'Past'])],
+ 'Paper II, V. Role of Foreign Trade and Aid in Economic Development': [('XVI', None)],
+ 'Paper II, VI. Privatization, Denationalization and Deregulation': [('XV', ['5', '8'])],
+ 'Paper II, VII. Interest-Free Banking in Pakistan': [('XVII', ['5', '9', '10'])],
+ 'Paper II, VIII. Energy Policy of Pakistan': [('XVIII', ['1', '2', '3', '4', '11', '12'])],
+ 'Paper II, IX. Social Sector Development in Pakistan': [('XVIII', ['5', '13'])],
+ 'Paper II, X. Major Issues in the Economy of Pakistan': [('XVIII', ['head', 'Introduction', 'Central Points', '6', '7', '8', '9', '10', '14', '15', 'Past']),
+                                                          ('XVII', ['head', 'Introduction', 'Central Points', '1', '2', '3', '4', '6', '7', '8', '11', 'Past'])],
+}
+def econ3(h):
+    if re.search(r'<h1[^>]*>Paper I, I\.', h): return h          # the second edition already uses the FPSC headings
+    first = h.find('<h1'); pre, body = h[:first], h[first:]
+    chaps = {}
+    for m in re.finditer(r'<h1[^>]*>(.*?)</h1>(.*?)(?=<h1|\Z)', body, re.S):
+        title = re.sub(r'<[^>]+>', '', m.group(1)).strip(); num = title.split('.')[0]
+        secs = [('head', '')]
+        for part in re.split(r'(?=<h3)', m.group(2)):
+            hm = re.match(r'<h3[^>]*>(.*?)</h3>', part, re.S)
+            if not hm: secs[0] = ('head', secs[0][1] + part); continue
+            t = re.sub(r'<[^>]+>', '', hm.group(1)).strip()
+            key = t.split('.')[0] if re.match(r'\d+\.', t) else ('Past' if t.startswith('Past') else t)
+            secs.append((key, part))
+        chaps[num] = (re.sub(r'^[IVX]+\.\s*', '', title), secs)
+    used = set(); out = pre
+    for head, parts in _E3.items():
+        out += f'<h1>{head}</h1>'
+        many = len(parts) > 1
+        for num, want in parts:
+            title, secs = chaps[num]
+            for k, html_ in secs:
+                if want is not None and k not in want: continue
+                if k == 'head' and many: html_ = re.sub(r'<h2[^>]*>.*?</h2>', f'<h2>{title}</h2>', html_, count=1, flags=re.S)
+                elif k == 'head' and want is None: pass
+                out += html_; used.add((num, k))
+            if want is not None and 'head' not in want and not many:
+                out = out.replace(f'<h1>{head}</h1>', f'<h1>{head}</h1><p class="note">From the chapter “{title}”.</p>', 1)
+    left = [(n, k) for n, (_, secs) in chaps.items() for k, _ in secs if (n, k) not in used and k != 'head']
+    if left: print('WARNING: econ3: sections not placed:', left)
+    return h if not chaps else out
+P.PREP_HTML = econ3
+
+# Four Paper II headings are shorter in the third edition than in the second: their second-edition notes (kept in
+# data/economics_ed2_keep.json) come first, and the third edition's sections follow under their own heading.
+KEEP2 = os.path.join(HERE, '..', 'data', 'economics_ed2_keep.json')
+def keep2(nt):
+    if not os.path.exists(KEEP2): return nt
+    k = json.load(open(KEEP2, encoding='utf-8'))
+    for i, (_, _, name) in enumerate(TOPICS):
+        if name in k and nt.get(i):
+            new = re.sub(r'^<nav class="toc">.*?</nav>', '', nt[i], flags=re.S).replace('<p class="note">From the chapter', '<p class="note">These sections come from the chapter')
+            new = re.sub(r'<h2 id="sources">Sources and notes</h2><ol class="fns">.*$', '', new, flags=re.S)   # footnote numbers would clash
+            new = re.sub(r'<sup><a href="#fn\d+" id="fr\d+">\d+</a></sup>', '', new)
+            nt[i] = k[name] + '<h2 id="more-third-edition">More on this heading (third edition of the notes)</h2>' + new
+    return nt
+def notes_only():
+    d = json.load(open(OUT, encoding='utf-8')); _, nt = P.notes(); nt = keep2(nt)
+    for i, t in enumerate(d['topics']):
+        if nt.get(i): t['notes'] = nt[i]
+    json.dump(d, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    print('economics notes:', ', '.join(f"{len(t['notes']) // 1000}k" for t in d['topics']))
+
 def main():
+    if '--notes-only' in sys.argv: return notes_only()
     tmp = os.path.join(tempfile.mkdtemp(), 'mcqs.docx')
     run(os.path.join(P.INP, 'mcqs.docx'), tmp)
     P.MCQ_FILE = tmp
     qs = P.mcqs()
-    guide, nt = P.notes()
+    guide, nt = P.notes(); nt = keep2(nt)
     alln = ''.join(nt.values())
     for k, v in NOTE_FIX.items():
         if v not in alln: print('WARNING: NOTE_FIX not applied:', k[:70])
