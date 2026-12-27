@@ -33,5 +33,15 @@
   "key": "International Affairs for PMS|Geopolitical and Geostrategic Dynamics of South Asia",
   "find": "Ganges Water Treaty (1996, for thirty years, due to expire in December 2026)",
   "replace": "Ganges Water Treaty (1996, for thirty years; it expired on 12 December 2026 without renewal, and talks on a new deal continue)"
+ },
+ {
+  "key": "Public Administration for CSS|Organization of Provincial and Local Government",
+  "find": "Islamabad polls scheduled for 20 December 2026",
+  "replace": "Islamabad polls scheduled for 20 December 2026 were suspended by the Islamabad High Court on 13 November 2026 over delimitation"
+ },
+ {
+  "key": "Public Administration for CSS|Organization of Provincial and Local Government",
+  "find": "the ECP scheduled polls under the 2015 Act for <strong>20 December 2026</strong>.",
+  "replace": "the ECP scheduled polls under the 2015 Act for <strong>20 December 2026</strong>, but the Islamabad High Court suspended the schedule on 13 November 2026 on petitions against the delimitation, so they were not held on that date."
  }
 ]

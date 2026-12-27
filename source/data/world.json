@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "cats": [
   "World",
   "Middle East",
@@ -12,9 +12,13 @@
    "slug": "iran-war-strait-of-hormuz",
    "cat": "Middle East",
    "title": "The Iran war and the Strait of Hormuz",
-   "date": "2026-12-18",
+   "date": "2026-12-25",
    "summary": "Nine months after the United States and Israel attacked Iran, the war has turned into a long stand-off at sea. Iran keeps the Strait of Hormuz, the route for about a fifth of the world's oil, largely closed and attacks ships that defy it, while the US enforces a naval blockade of Iranian ports and is tightening sanctions to cut off Iran's oil income. Each side wants the other to move first, so talks through mediators have stalled. Pakistan, which brokered the first ceasefire and hosted US–Iran talks, remains a key go-between with Qatar.",
    "news": [
+    [
+     "24–25 Dec 2026",
+     "President Trump said the United States 'controls' Iran's oil and the Strait of Hormuz and warned Iran's leaders. Iran's forces claimed to have downed US drones and said many ships had struck mines near the strait; US officials rejected the mine claims. A tanker was hit by a projectile off Oman, with two Indian sailors missing, and another off Al Jubail in Saudi Arabia, and Kuwait intercepted drones it said came from Iraq."
+    ],
     [
      "17–18 Dec 2026",
      "At least six tankers were hit in and near the Strait of Hormuz in two days, including ships off Fujairah in the UAE, as the Revolutionary Guards announced a 'new phase' of controlling traffic in the strait. Iran said the ships had hit mines or entered zones it had closed while using 'unauthorised' routes. US Central Command rejected the mine explanation and said its forces had turned back 170 ships since the blockade resumed in July. Two tankers were also hit by drones near Iraq's Basra oil terminal, and Baghdad called it an attack on its sovereignty."
@@ -30,10 +34,6 @@
     [
      "8 Dec 2026",
      "Iran's Revolutionary Guards said two tankers using an 'unauthorised' southern route through the strait hit naval mines and caught fire. Iranian forces had attacked a Qatari LNG tanker in the Gulf the night before, and the US announced new sanctions on dozens of Iran-linked people, companies and ships."
-    ],
-    [
-     "7 Dec 2026",
-     "The US military said it disabled a tanker in the Gulf of Oman for trying to break the blockade; since July US forces have turned back 166 ships and disabled seven. Iran says it can reopen the strait within two days if the US accepts its demands, including lifting the blockade and freeing frozen assets. Qatar and Pakistan keep up shuttle diplomacy."
     ]
    ],
    "background": [
@@ -53,6 +53,14 @@
     "IAEA: the UN nuclear watchdog"
    ],
    "sources": [
+    [
+     "Gulf News live updates, 24–26 Dec 2026",
+     "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    ],
+    [
+     "Times of Israel live blog, 25 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-25-2026/"
+    ],
     [
      "Euronews, 18 Dec 2026",
      "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
@@ -103,9 +111,17 @@
    "slug": "houthis-red-sea-yemen",
    "cat": "Middle East",
    "title": "The Houthis, the Red Sea and the war in Yemen",
-   "date": "2026-12-16",
+   "date": "2026-12-25",
    "summary": "Yemen's Iran-backed Houthis joined the Iran war in March 2026 and have since turned their guns mainly on Saudi Arabia. After seizing Yemen's whole Red Sea coast and the islands at the Bab al-Mandab strait in September, they blockade Saudi shipping and strike Saudi airports, refineries and pipelines. A Saudi-backed counter-offensive has pushed back in places, and the UN warns that Yemen is sliding into a wider war.",
    "news": [
+    [
+     "25 Dec 2026",
+     "An air strike hit a vessel unloading fuel at Ras Isa, the Houthis' main fuel port on the Red Sea; Houthi TV blamed Saudi Arabia and reported 2 dead and 10 wounded, while the coalition said it avoids civilians. Saudi air defences stopped a Houthi drone aimed at Riyadh."
+    ],
+    [
+     "24–25 Dec 2026",
+     "Heavy fighting around Taiz: the Houthis claimed the summit of Jabal Sabr and government forces said they pushed back an offensive. More than 4,000 families fled in a single day, about 65,000 families in all, and the UN warned that about 900,000 people face severe water shortages."
+    ],
     [
      "16 Dec 2026",
      "An oil tanker sank about 33 nautical miles north-east of Djibouti in the Gulf of Aden, near the Bab al-Mandab strait, after being hit by an unknown projectile. Nineteen of its 23 crew were rescued by a passing yacht and four were missing. No group claimed it, but analysts said it fitted the Houthis' pattern of targets."
@@ -117,14 +133,6 @@
     [
      "5–6 Dec 2026",
      "A skyscraper in Riyadh was hit in an attack claimed by the Houthis. A day earlier a Houthi missile struck a pier at Farasan port in south-western Saudi Arabia; the coalition said it stopped a drone heading for the Riyadh region and an attack on a power plant on Farasan Island."
-    ],
-    [
-     "3 Dec 2026",
-     "A Houthi missile damaged the Taawanyah Tower in Riyadh and the Arab League condemned the attack. Pakistan's Defence Minister Khawaja Asif said Pakistan would 'soon' join Saudi Arabia in responding to the Houthis, calling it both a treaty and a religious obligation; a Pakistani army contingent had left for the kingdom days earlier."
-    ],
-    [
-     "2 Dec 2026",
-     "The UN envoy for Yemen, Hans Grundberg, told the Security Council the country is in a dangerous downward spiral, with heavy fighting around Taiz and in Lahj. Saudi Arabia asked the Council to list the Houthis as a terrorist group."
     ]
    ],
    "background": [
@@ -141,6 +149,10 @@
     "Hans Grundberg: UN Special Envoy for Yemen"
    ],
    "sources": [
+    [
+     "Al Jazeera, 25 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+    ],
     [
      "Al Jazeera, 16 Dec 2026",
      "https://aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
@@ -183,9 +195,13 @@
    "slug": "gaza-ceasefire",
    "cat": "Middle East",
    "title": "Gaza: a fragile ceasefire",
-   "date": "2026-12-14",
+   "date": "2026-12-23",
    "summary": "The US-brokered ceasefire of October 2025 still formally holds, but Israeli strikes continue and reconstruction has not begun. More than a million Palestinians face a second winter in tents. An international stabilisation force is only now preparing to deploy, and Israel has a new prime minister, Gadi Eisenkot, who says he will carry out the peace plan but rejects a Palestinian state.",
    "news": [
+    [
+     "23 Dec 2026",
+     "Israeli strikes across central and southern Gaza killed at least five people, including a health ministry engineer. Gaza's health ministry says at least 1,817 Palestinians have been killed since the October 2025 ceasefire. The Board of Peace said Hamas must be disarmed 'one way or another'; Hamas called that a breach of the ceasefire, and Israel has given it three months to disarm."
+    ],
     [
      "14 Dec 2026",
      "Israel's new Foreign Minister, Yair Lapid, called the suffering in Gaza a 'human tragedy', promised to carry out the US peace plan (Hamas disarmament, a phased Israeli withdrawal and reconstruction) and to act against settler violence in the West Bank, but ruled out a Palestinian state in the coming years. Prime Minister Eisenkot gave no timetable and asked the EU to drop planned sanctions on Israel. Gaza hospitals said Israeli fire killed six Palestinians, including a child, the same day."
@@ -201,10 +217,6 @@
     [
      "6 Dec 2026",
      "Israel said an overnight strike in Gaza City killed Nafez Sabih, the latest head of Hamas's military wing; Gaza's health ministry said six people died."
-    ],
-    [
-     "4 Dec 2026",
-     "Board of Peace head Nickolay Mladenov told AP the International Stabilisation Force should enter Gaza within 30 to 60 days and that training of a vetted Palestinian police force in Egypt would start very soon. Israel approved an initial 'pilot' deployment on 29 November."
     ]
    ],
    "background": [
@@ -220,6 +232,10 @@
     "UNRWA: UN agency for Palestinian refugees"
    ],
    "sources": [
+    [
+     "Al Jazeera, 23 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza"
+    ],
     [
      "CGTN, 14 Dec 2026",
      "https://news.cgtn.com/news/2026-12-14/Gaza-ceasefire-under-strain-as-Israeli-government-signals-policy-shift-1SRiMi1Zj0c/p.html"
@@ -266,9 +282,13 @@
    "slug": "russia-ukraine-war",
    "cat": "Europe",
    "title": "The Russia–Ukraine war and the peace talks",
-   "date": "2026-12-16",
+   "date": "2026-12-26",
    "summary": "Russia's full-scale invasion of Ukraine is close to its fifth year. US-led talks restarted in Abu Dhabi in November after a pause caused by the Iran war; they have produced the largest prisoner exchange of the war and two short holiday truces, but no wider ceasefire. The Kremlin says no new round of talks is planned before 2027, and the US Secretary of State has told NATO allies that Russia is not serious about peace.",
    "news": [
+    [
+     "24–26 Dec 2026",
+     "A Christmas truce declared by Russia's defence ministry ran along the whole front line from 24 to 26 December; Putin said both sides broadly observed it, though some drone strikes were still reported. Further truces are due for the New Year (31 December–2 January) and Orthodox Christmas (6–8 January), and European leaders are pressing for a permanent ceasefire."
+    ],
     [
      "15–16 Dec 2026",
      "Russia and Ukraine carried out the largest prisoner exchange of the war: 500 people a side on 15 December and 502 more in Belarus on 16 December, 1,002 each in all (the earlier record was 1,000 each in May 2025). The swap was agreed at US-mediated talks in Abu Dhabi in November; Ukraine says about 700 more a side may be exchanged before the end of the year."
@@ -284,10 +304,6 @@
     [
      "7 Dec 2026",
      "The Kremlin said no new round of US–Russia–Ukraine talks has been agreed before the New Year, pushing the process past Washington's January target. Russian strikes on energy sites, gas fields and railways killed at least four people overnight."
-    ],
-    [
-     "4 Dec 2026",
-     "Security advisers from France, Germany, Italy, Poland, the UK, NATO, the EU and Ukraine, joined by US envoys Steve Witkoff and Jared Kushner, said they were aligned and ready for peace talks."
     ]
    ],
    "background": [
@@ -304,6 +320,14 @@
     "Security guarantees; ceasefire; annexation"
    ],
    "sources": [
+    [
+     "Prensa Latina, 24 Dec 2026",
+     "https://www.plenglish.com/news/2026/12/24/a-ceasefire-between-russia-and-ukraine-is-in-effect/"
+    ],
+    [
+     "Washington Times, 24 Dec 2026",
+     "https://www.washingtontimes.com/news/2026/dec/24/russia-ukraine-christmas-ceasefire-begins-europe-pushes-permanent/"
+    ],
     [
      "Meduza, 16 Dec 2026",
      "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war"
@@ -440,9 +464,17 @@
    "slug": "pakistan-afghanistan-conflict",
    "cat": "Pakistan",
    "title": "Pakistan–Afghanistan conflict and terrorism",
-   "date": "2026-12-18",
+   "date": "2026-12-24",
    "summary": "Pakistan blames a surge of terrorist attacks on the Tehreek-e-Taliban Pakistan (TTP) operating from Afghan soil, a charge the Afghan Taliban deny. The dispute became open fighting in February 2026, when Pakistan struck targets inside Afghanistan and declared 'open war'. Ceasefires and mediation by Qatar, Turkey, Saudi Arabia and China have not ended it, and attacks in Khyber Pakhtunkhwa continue.",
    "news": [
+    [
+     "24 Dec 2026",
+     "A suicide bomber struck funeral prayers in Qambar Khel, Bara tehsil, Khyber district, killing between 19 and 22 people (officials differ) and wounding about 30. Police blamed the banned TTP, and Information Minister Attaullah Tarar said early information pointed to Afghan soil."
+    ],
+    [
+     "23 Dec 2026",
+     "Prime Minister Shehbaz Sharif, with Field Marshal Asim Munir, visited the National Defence University in Islamabad and called for close coordination of 'all elements of national power' against terrorism."
+    ],
     [
      "18 Dec 2026",
      "At its weekly briefing the Foreign Office asked the world to move from 'concern to concrete action' against terrorism from Afghan soil, citing the UN monitoring report on the TTP. It called a statement by Taliban leader Hibatullah Akhundzada that armed jihad was over 'a step in the right direction', but said action on the ground was what counted."
@@ -454,14 +486,6 @@
     [
      "11 Dec 2026",
      "Pakistan's envoy told the UN Security Council that Pakistan reserves the right to defend itself against terrorism coming from Afghanistan. A federal minister told the Senate that the border crossings with Afghanistan will stay closed until security improves."
-    ],
-    [
-     "8–9 Dec 2026",
-     "The Afghan Taliban said they struck back with drones at targets in Noshki, Balochistan; local officials said two drones were brought down and no one was hurt. Kabul warned of a stronger response to further Pakistani strikes but also called for dialogue."
-    ],
-    [
-     "8 Dec 2026",
-     "Pakistan struck a site in Afghanistan's Nimroz province overnight. Kabul said three of its border personnel were killed; Information Minister Attaullah Tarar said more than three dozen 'terrorists' linked to the Reko Diq attack died. The army also said 11 TTP militants and four soldiers were killed in clashes along the border in Kurram."
     ]
    ],
    "background": [
@@ -478,6 +502,14 @@
     "ISKP: Islamic State Khorasan Province"
    ],
    "sources": [
+    [
+     "Dawn, 24 Dec 2026",
+     "https://www.dawn.com/news/2053455"
+    ],
+    [
+     "Dawn, 23 Dec 2026",
+     "https://www.dawn.com/news/2053272/pm-shehbaz-calls-for-seamless-synergy-among-all-elements-of-national-power-to-combat-terrorism"
+    ],
     [
      "Dawn, 18 Dec 2026",
      "https://www.dawn.com/news/2052167/fo-calls-on-world-to-move-from-concern-to-concrete-action-against-afghan-terror-threat"
@@ -528,9 +560,17 @@
    "slug": "pakistan-india-indus-waters",
    "cat": "Pakistan",
    "title": "Pakistan–India tensions and the Indus Waters Treaty",
-   "date": "2026-12-08",
+   "date": "2026-12-23",
    "summary": "Relations remain frozen since the Pahalgam attack and the four-day conflict of May 2025. India still says the Indus Waters Treaty is 'in abeyance', even though a Court of Arbitration in The Hague ruled in August 2026 that India cannot suspend it on its own. The rivalry now reaches culture too: Pakistan has asked Netflix to block Indian content after India objected to Pakistani shows.",
    "news": [
+    [
+     "22–23 Dec 2026",
+     "Pakistan's Commissioner for Indus Waters, Syed Mehar Ali Shah, asked India to resume full implementation of the treaty, citing the Court of Arbitration's binding award of 31 August 2026, and urged the UN and other countries to support it. The Foreign Office also rejected Indian delimitation changes applied to Indian-administered Jammu and Kashmir."
+    ],
+    [
+     "17–20 Dec 2026",
+     "India's Border Security Force shot dead a Pakistani farmer near Kasur on 17 December; Pakistan summoned India's deputy high commissioner, saying the man was unarmed and had not crossed the border. On 20 December India summoned a Pakistani diplomat over what it called infiltration and smuggling."
+    ],
     [
      "6–8 Dec 2026",
      "Pakistani ministers linked India to the Reko Diq attack in Balochistan, citing an intercepted call and the airing of attack footage on Indian channels. India rejected the allegations as baseless."
@@ -542,10 +582,6 @@
     [
      "November 2026",
      "India's parliamentary foreign affairs committee said it will review India–Pakistan relations in 2026–27; India says normal ties need an end to cross-border terrorism, which Pakistan denies supporting."
-    ],
-    [
-     "31 Aug 2026",
-     "The Court of Arbitration under the Indus Waters Treaty ruled the treaty remains in force and rejected India's 'abeyance'; India rejected the court's jurisdiction."
     ]
    ],
    "background": [
@@ -562,6 +598,14 @@
     "Operation Bunyan-um-Marsoos (May 2025)"
    ],
    "sources": [
+    [
+     "The Nation, 23 Dec 2026",
+     "https://www.nation.com.pk/23-Dec-2026/pakistan-asks-india-resume-iwt-s-full-implementation"
+    ],
+    [
+     "Al Jazeera, 20 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
+    ],
     [
      "ANI, 8 Dec 2026",
      "https://www.aninews.in/news/world/asia/india-reiterates-rejection-of-pakistans-baseless-allegations-over-reko-diq-attack-advises-islamabad-to-address-internal-failures20261208225419/"
@@ -592,9 +636,13 @@
    "slug": "pakistan-russia-sco",
    "cat": "Pakistan",
    "title": "Pakistan and Russia: PM Shehbaz Sharif in Moscow",
-   "date": "2026-12-01",
+   "date": "2026-12-22",
    "summary": "Prime Minister Shehbaz Sharif met President Putin in Moscow on 1 December 2026. Their joint statement put counter-terrorism first, recognised Pakistan's sacrifices and called for Afghan soil not to be used against neighbours. Russia also backed Pakistan's year as chair of the Shanghai Cooperation Organisation, and the two sides aim to raise trade sharply by 2030.",
    "news": [
+    [
+     "22 Dec 2026",
+     "Russia's ambassador, Albert Khorev, said the Prime Minister's visit (30 November–3 December) produced 16 documents, including three intergovernmental agreements, and an Economic Cooperation Programme to 2030. The two sides are working on reviving Pakistan Steel Mills with Russian help, a joint insulin plant and a pilot freight train through Iran on the North–South Transport Corridor."
+    ],
     [
      "1 Dec 2026",
      "The joint statement condemned the Crocus City Hall attack in Moscow and the Jaffar Express hijacking in Pakistan and said terrorism from Afghanistan is a regional problem."
@@ -622,6 +670,10 @@
    ],
    "sources": [
     [
+     "Express Tribune, 22 Dec 2026",
+     "https://tribune.com.pk/story/2646877/russia-pakistan-lay-groundwork-for-breakthrough-in-ties-says-envoy"
+    ],
+    [
      "Pakistan Today, 2 Dec 2026",
      "https://www.pakistantoday.com.pk/2026/12/02/pakistan-russia-target-dollar5b-trade-by-2030-vow-joint-action-against-terrorism"
     ],
@@ -639,9 +691,13 @@
    "slug": "pakistan-imf-review",
    "cat": "Pakistan",
    "title": "Pakistan's economy: IMF board review on 11 December",
-   "date": "2026-12-15",
+   "date": "2026-12-25",
    "summary": "On 11 December 2026 the IMF Executive Board approved Pakistan's latest reviews, releasing about 1.2 billion dollars: about 1 billion under the Extended Fund Facility and about 210 million under the climate-related Resilience and Sustainability Facility. Total payments under the two programmes now come to about 5.7 billion dollars. The Fund praised Pakistan for coping with the shock of the Middle East war but asked for a wider tax base, action on energy-sector circular debt and a flexible exchange rate.",
    "news": [
+    [
+     "25 Dec 2026",
+     "With the IMF money in, the State Bank's reserves rose by 703 million dollars to 22.55 billion dollars in the week to 18 December, and total liquid reserves to 27.63 billion dollars. The IMF says payments under the two programmes now total about 6 billion dollars; both are due to end by September 2027."
+    ],
     [
      "15 Dec 2026",
      "The State Bank received the money: SDR 913.8 million (about 1.2 billion dollars), SDR 760 million under the EFF and SDR 153.8 million under the RSF. It will show in the reserves for the week ending 18 December; the SBP expects its own reserves to reach about 23 billion dollars by the end of December."
@@ -657,10 +713,6 @@
     [
      "4 Dec 2026",
      "Muhammad Aurangzeb met the IMF's First Deputy Managing Director, Dan Katz, in Washington to brief him on reforms; the Fund urged policies that can withstand shocks."
-    ],
-    [
-     "7 Oct 2026",
-     "Pakistan and an IMF mission reached a staff-level agreement on these reviews."
     ]
    ],
    "background": [
@@ -676,6 +728,14 @@
     "Staff-level agreement (SLA)"
    ],
    "sources": [
+    [
+     "Express Tribune, 25 Dec 2026",
+     "https://tribune.com.pk/story/2647289/imf-inflows-lift-reserves-to-276b"
+    ],
+    [
+     "Dawn, 16 Dec 2026",
+     "https://www.dawn.com/news/2051644"
+    ],
     [
      "Business Recorder, 16 Dec 2026",
      "https://www.brecorder.com/news/40454012"
@@ -832,9 +892,17 @@
    "slug": "un-secretary-general-selection-2026",
    "cat": "World",
    "title": "Choosing the next UN Secretary-General",
-   "date": "2026-12-19",
-   "summary": "António Guterres's second term as UN Secretary-General ends on 31 December 2026, and the Security Council has still not agreed on a successor. After eleven straw polls the race is stuck between Rebeca Grynspan of Costa Rica and Lana Nusseibeh of the United Arab Emirates, each opposed by at least one permanent member. Council members are now planning a caretaker for the first months of 2027, something that has never happened before.",
+   "date": "2026-12-23",
+   "summary": "António Guterres's second term as UN Secretary-General ends on 31 December 2026, and the Security Council has still not agreed on a successor: after months of straw polls each remaining candidate, including the front-runners Rebeca Grynspan of Costa Rica and Lana Nusseibeh of the United Arab Emirates, is opposed by at least one permanent member. So the Council and the General Assembly have appointed a caretaker, Catherine Pollard of Guyana, to run the UN for January and February 2027 while the search continues.",
    "news": [
+    [
+     "23 Dec 2026",
+     "The General Assembly appointed Catherine Pollard of Guyana as caretaker Secretary-General from 1 January to 28 February 2027. She is the first woman to lead the UN. The Assembly President, Khalilur Rahman, called it the first interim appointment of its kind since 1961, when U Thant took over as acting Secretary-General after Dag Hammarskjöld's death."
+    ],
+    [
+     "21 Dec 2026",
+     "The Security Council agreed without a vote, in a private meeting, to recommend Pollard as caretaker. Under its text she cannot be a candidate for the full five-year term, and the search for Guterres's successor goes on."
+    ],
     [
      "19 Dec 2026",
      "Diplomats said the Council would pick a caretaker to run the UN from 1 January, first for two months, if no candidate is agreed; Catherine Pollard of Guyana, the Under-Secretary-General for management, was reported to be under discussion. Members were to consult their capitals and meet again after the weekend."
@@ -846,10 +914,6 @@
     [
      "16 Dec 2026",
      "The eleventh straw poll ended without a consensus candidate. Seven candidates took part, including Rafael Grossi of Argentina (head of the IAEA) and Feridun Sinirlioğlu of Türkiye."
-    ],
-    [
-     "1 Dec 2026",
-     "Ecuador's María Fernanda Espinosa withdrew after the tenth straw poll."
     ]
    ],
    "background": [
@@ -866,6 +930,14 @@
     "Caretaker (interim) Secretary-General"
    ],
    "sources": [
+    [
+     "UN News, 23 Dec 2026",
+     "https://news.un.org/en/story/2026/12/1169065"
+    ],
+    [
+     "Al Jazeera, 22 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+    ],
     [
      "Middle East Eye, 19 Dec 2026",
      "https://www.middleeasteye.net/news/curtains-effectively-drawn-nusseibehs-un-bid-now-members-plan-caretaker"

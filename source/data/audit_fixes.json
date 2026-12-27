@@ -1424,6 +1424,11 @@
    "a": 3,
    "ex": "The treaty, which shares the dry-season flow of the Ganges at the Farakka Barrage, lapsed on 12 December 2026 with no extension or new deal. It had no automatic renewal; Bangladesh wants a new agreement quickly, and India says talks should go through the Joint Rivers Commission.",
    "ref": "India TV News, 14 December 2026; Al Jazeera, 8 December 2026 (checked 20 December 2026)"
+  },
+  {
+   "match": "Local councils in Islamabad last had an elected term that ended in:",
+   "ex": "The term ended on 14 February 2021. The ECP then scheduled new polls under the 2015 Act for 20 December 2026, but on 13 November 2026 the Islamabad High Court suspended that schedule on petitions challenging the delimitation of constituencies, so the polls were not held on that date.",
+   "ref": "Express Tribune, 13 November 2026; Dawn, 26 November 2026 (checked 27 December 2026)"
   }
  ],
  "drop": [
@@ -1905,8 +1910,8 @@
     "Ukraine's Independence Day"
    ],
    "a": 0,
-   "ex": "President Trump announced them after separate calls with Vladimir Putin and Volodymyr Zelenskyy: the first truce runs from 31 December to 2 January and the second from 6 to 8 January, around Orthodox Christmas on 7 January.",
-   "ref": "Al Jazeera, 12 December 2026 (checked 20 December 2026)"
+   "ex": "Two truces were announced by President Trump after separate calls with Vladimir Putin and Volodymyr Zelenskyy: 31 December to 2 January and 6 to 8 January, around Orthodox Christmas on 7 January. Russia's defence ministry also declared a truce for Western (Catholic) Christmas, from 24 to 26 December, which Putin said both sides broadly observed.",
+   "ref": "Al Jazeera, 12 December 2026; Prensa Latina, 24 December 2026 (checked 27 December 2026)"
   },
   {
    "subject": "Current Affairs",
@@ -2005,6 +2010,146 @@
    "a": 1,
    "ex": "Lapid, who was briefly prime minister in 2022, has promised to mend ties with Western countries and called the suffering in Gaza a human tragedy, but he rules out a Palestinian state in the coming years.",
    "ref": "CGTN, 14 December 2026; Khaleej Times, December 2026 (checked 20 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "On 23 December 2026 the UN General Assembly appointed whom as caretaker Secretary-General for January and February 2027, because the Security Council had not agreed on Antonio Guterres's successor?",
+   "o": [
+    "Rebeca Grynspan",
+    "Amina Mohammed",
+    "Catherine Pollard",
+    "Lana Nusseibeh"
+   ],
+   "a": 2,
+   "ex": "Catherine Pollard, the UN's Under-Secretary-General for Management Strategy, Policy and Compliance, holds the post from 1 January to 28 February 2027 after Guterres's second term ended on 31 December 2026. The Security Council recommended her on 21 December; under its text she cannot be considered for the full five-year post. She is the first woman to lead the UN, and the Assembly President called it the first such interim appointment since 1961.",
+   "ref": "UN News, 23 December 2026; Al Jazeera, 22 December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Catherine Pollard, appointed in December 2026 as the UN's caretaker Secretary-General for January and February 2027 and the first woman to lead the organisation, is a national of:",
+   "o": [
+    "Guyana",
+    "Costa Rica",
+    "Jamaica",
+    "Ghana"
+   ],
+   "a": 0,
+   "ex": "Pollard is from Guyana and has worked at the UN since 1989. The two front-runners for the full post in 2026 were Rebeca Grynspan of Costa Rica and Carolyn Rodrigues-Birkett, also of Guyana; the Council's veto-holding members could not agree on any candidate.",
+   "ref": "UN News, 23 December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "To mark the 150th birth anniversary of Quaid-i-Azam Muhammad Ali Jinnah on 25 December 2026, the government issued a commemorative coin with a face value of:",
+   "o": [
+    "Rs100",
+    "Rs150",
+    "Rs75",
+    "Rs500"
+   ],
+   "a": 1,
+   "ex": "Jinnah was born on 25 December 1876, so 2026 marked 150 years. The cupro-nickel coin shows his portrait with the years 1876 and 2026 on one side and the Minar-e-Pakistan on the other; it went on sale at SBP Banking Services Corporation offices from 28 December 2026. Pakistan Post also issued a set of commemorative stamps.",
+   "ref": "The Nation, 25 December 2026; Business Recorder, December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "The suicide bombing of 24 December 2026 that killed more than twenty people at funeral prayers in the Qambar Khel area of Bara tehsil took place in which district of north-western Pakistan?",
+   "o": [
+    "Bajaur",
+    "Kurram",
+    "North Waziristan",
+    "Khyber"
+   ],
+   "a": 3,
+   "ex": "Bara is a tehsil of Khyber district, next to Peshawar. Officials gave tolls of 19 to 22 dead and about 30 injured; police blamed the banned TTP, and the federal information minister said early information linked the attack to Afghan soil.",
+   "ref": "Dawn, 24 December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "In December 2026 Pakistan summoned India's deputy high commissioner after India's Border Security Force shot dead a Pakistani farmer near the border in which district?",
+   "o": [
+    "Kasur",
+    "Sialkot",
+    "Narowal",
+    "Bahawalnagar"
+   ],
+   "a": 0,
+   "ex": "The shooting near Kasur, in Punjab, took place on 17 December 2026. Pakistan said the man was unarmed and had not crossed the border; India replied on 20 December by summoning a Pakistani diplomat in New Delhi and complaining of infiltration and smuggling.",
+   "ref": "Al Jazeera, 20 December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "In December 2026 Pakistan's women cricketers won their first-ever ODI series in the West Indies. What was the result of the three-match series?",
+   "o": [
+    "3–0",
+    "2–0",
+    "2–1",
+    "1–1"
+   ],
+   "a": 2,
+   "ex": "Pakistan won the deciding match at Windsor Park, Roseau, Dominica, by 46 runs: they defended 210 and bowled West Indies out for 163, with off-spinner Umm-e-Hani taking 4 for 21. West Indies had earlier won the T20I series.",
+   "ref": "Geo News, 21 December 2026; Dawn, 21 December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Which country signed a deal in December 2026 to buy 20 Chinese J-10CE multirole fighter jets, the type that Pakistan's air force also flies?",
+   "o": [
+    "Sri Lanka",
+    "Bangladesh",
+    "Nepal",
+    "Myanmar"
+   ],
+   "a": 1,
+   "ex": "Bangladesh's military announced the signed deal on 24 December 2026; local media put its value at about US$2.3 billion. Pakistan received its first J-10CE fighters from China in 2022.",
+   "ref": "24 News HD, 24 December 2026; Asia Times, December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Houthi media blamed Saudi Arabia for an air strike on 25 December 2026 that hit a vessel unloading fuel at which Yemeni port?",
+   "o": [
+    "Aden",
+    "Mukalla",
+    "Ras Isa",
+    "Mocha"
+   ],
+   "a": 2,
+   "ex": "Ras Isa, on the Red Sea north of Hodeidah, is the main fuel port held by the Houthis. Al Masirah TV reported 2 killed and 10 wounded; the Saudi-led coalition said it takes care to avoid civilians. Fighting around Taiz also intensified that week.",
+   "ref": "Al Jazeera, 25 December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "Which country won the men's title at the World Team Squash Championships held in South Korea in December 2026, its fifth in a row?",
+   "o": [
+    "Egypt",
+    "England",
+    "France",
+    "Malaysia"
+   ],
+   "a": 0,
+   "ex": "Egypt beat France 2–0 in the final (reported on 19 December 2026) and also kept the women's title. Pakistan, once the leading power in team squash, finished ninth after three straight wins in the placing matches.",
+   "ref": "Ahram Online, 19 December 2026; BOL News, 19 December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Current Affairs",
+   "topic": "Evolving Situation in Pakistan and the World, and Important Events (2025–26)",
+   "q": "After the IMF disbursement of about US$1.2 billion in mid-December 2026, the foreign exchange reserves held by the State Bank of Pakistan itself (week ended 18 December) stood at about:",
+   "o": [
+    "US$16.2 billion",
+    "US$11.4 billion",
+    "US$22.6 billion",
+    "US$31.0 billion"
+   ],
+   "a": 2,
+   "ex": "SBP reserves rose by US$703 million to US$22.55 billion; with US$5.08 billion held by commercial banks, the country's total liquid reserves were US$27.63 billion. The IMF tranche (about US$1bn under the EFF and US$205m under the RSF) arrived on 15–16 December after the Board's reviews of 11 December.",
+   "ref": "Express Tribune, 25 December 2026; Dawn, 16 December 2026 (checked 27 December 2026)"
   }
  ]
 }
