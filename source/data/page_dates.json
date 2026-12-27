@@ -51,21 +51,25 @@
 "feba7cade4aa8831",
 "2026-12-25"
 ],
+"criminology-css": [
+"1b62d62091b94158",
+"2026-12-27"
+],
 "css": [
-"2473fa8271910051",
-"2026-12-25"
+"56c81b91481165f4",
+"2026-12-27"
 ],
 "css-corner": [
-"fe05f6e85f07e5d7",
-"2026-12-25"
+"b8346540fed767a9",
+"2026-12-27"
 ],
 "css-current-affairs": [
 "2ed4594b7e6a9bba",
 "2026-12-25"
 ],
 "css-past-papers": [
-"660e59bec4d95b51",
-"2026-12-25"
+"9f5e6fbedfe114cf",
+"2026-12-27"
 ],
 "css-past-papers/accountancy-and-auditing": [
 "559055ebcd0abc03",
@@ -120,8 +124,8 @@
 "2026-12-25"
 ],
 "css-past-papers/criminology": [
-"623fad42dba898d9",
-"2026-12-25"
+"82634df084ff0b3c",
+"2026-12-27"
 ],
 "css-past-papers/current-affairs": [
 "18090aeb5c03542c",
@@ -276,12 +280,12 @@
 "2026-12-25"
 ],
 "css-syllabus": [
-"16ccce0cf2d29b15",
-"2026-12-25"
+"6628b3db101baf63",
+"2026-12-27"
 ],
 "css-written": [
-"3d55ee177d3576af",
-"2026-12-25"
+"37ea7316a8c3e37d",
+"2026-12-27"
 ],
 "economics-css": [
 "a56de77258b0b602",
@@ -688,7 +692,7 @@
 "2026-12-27"
 ],
 "exams": [
-"6083d0f128323411",
+"001cd75196ad870d",
 "2026-12-27"
 ],
 "exams/ajk-ese-computer-assistant-2026": [
@@ -750,6 +754,10 @@
 "exams/css-computer-science-paper-2": [
 "2d73ad53eb53eeb1",
 "2026-12-25"
+],
+"exams/css-criminology": [
+"9fe9ad8bc0b2ac93",
+"2026-12-27"
 ],
 "exams/css-current-affairs": [
 "fa050ed067f54277",
@@ -840,8 +848,8 @@
 "2026-12-25"
 ],
 "exams/css-philosophy": [
-"6f7ccdca44df036e",
-"2026-12-25"
+"5d90205eeaed8826",
+"2026-12-27"
 ],
 "exams/css-physics-paper-1": [
 "83d7c2359811b944",
@@ -1080,7 +1088,7 @@
 "2026-12-25"
 ],
 "index": [
-"120de84b3f7d9ad7",
+"f5dee3748358126a",
 "2026-12-27"
 ],
 "international-events": [
@@ -1188,7 +1196,7 @@
 "2026-12-27"
 ],
 "law": [
-"38ba486de97980a3",
+"e8548a4107cce3aa",
 "2026-12-27"
 ],
 "law-css": [
@@ -1200,8 +1208,8 @@
 "2026-12-27"
 ],
 "mcqs": [
-"7756018d32c524e9",
-"2026-12-25"
+"95406cee8a19d153",
+"2026-12-27"
 ],
 "mcqs/accountancy-and-auditing-for-css": [
 "e8e41e21521a09fe",
@@ -2662,6 +2670,114 @@
 "mcqs/constitutional-law/recent-constitutional-debates-notes": [
 "176c7c186bbff910",
 "2026-12-25"
+],
+"mcqs/criminology-for-css": [
+"bfb15415fd80cea0",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/classical-biological-and-psychological-theories": [
+"c6bcf1f6e157ee23",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/classical-biological-and-psychological-theories-notes": [
+"25b3f84c1ad13a10",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/crime-and-criminals": [
+"9f84c8f5628722f2",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/crime-and-criminals-notes": [
+"b64332507863d617",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/criminal-investigation-and-forensic-science": [
+"b4aae59f7bff44e1",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/criminal-investigation-and-forensic-science-notes": [
+"6e444f75d821b780",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/international-policing-and-monitoring-bodies": [
+"90899dab039614ed",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/international-policing-and-monitoring-bodies-notes": [
+"11689e65876ad74d",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/interviews-interrogation-and-legal-limits-on-investigators": [
+"395ba1e44bd7b18f",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/interviews-interrogation-and-legal-limits-on-investigators-notes": [
+"1a990e933c456a1b",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/juvenile-delinquency": [
+"65047fe8944e0952",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/juvenile-delinquency-notes": [
+"b451b0e02cebf431",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/paper-structure-and-understanding-criminology": [
+"aa71e34a0226ab60",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/paper-structure-and-understanding-criminology-notes": [
+"b5e4e5bf58c67f7c",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/policing-prevention-financial-crime-and-the-federal-agencies": [
+"14f6c58c302a100f",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/policing-prevention-financial-crime-and-the-federal-agencies-notes": [
+"92f5cf2e00a3cbbb",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/punitive-and-reformative-treatment": [
+"b8b22d5a8cc9b4f7",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/punitive-and-reformative-treatment-notes": [
+"eed04de8ca783034",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/sociological-theories-and-the-islamic-perspective": [
+"8e9b9c259ba6fb26",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/sociological-theories-and-the-islamic-perspective-notes": [
+"17562f66ac3c5329",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/terrorism-radicalisation-cybercrime-and-the-media": [
+"fb23e14abd7a0837",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/terrorism-radicalisation-cybercrime-and-the-media-notes": [
+"d968ad34585de0fa",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/the-criminal-justice-system": [
+"5d60b82dbc21ef15",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/the-criminal-justice-system-notes": [
+"27bfb291cb84075f",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/the-juvenile-justice-system": [
+"d84f6b45a2c4239c",
+"2026-12-27"
+],
+"mcqs/criminology-for-css/the-juvenile-justice-system-notes": [
+"7162d837ceb33803",
+"2026-12-27"
 ],
 "mcqs/css-current-affairs": [
 "3c2677bcd75754cc",
@@ -8944,8 +9060,8 @@
 "2026-12-25"
 ],
 "notes": [
-"302756a3b81344ef",
-"2026-12-25"
+"35b8c12c029892a8",
+"2026-12-27"
 ],
 "notes/constitutional-cases": [
 "1d47f699049136a3",
@@ -12564,12 +12680,12 @@
 "2026-12-25"
 ],
 "search": [
-"a919aab5d9230f22",
-"2026-12-25"
+"fe00774ea77b4f32",
+"2026-12-27"
 ],
 "skills": [
-"f6d596c3a125d39b",
-"2026-12-25"
+"25510e84bb20fb1d",
+"2026-12-27"
 ],
 "skills/accountancy-css": [
 "b934107906290e3a",
@@ -12654,6 +12770,10 @@
 "skills/constitutional-cases": [
 "d82416962c94b34f",
 "2026-12-25"
+],
+"skills/criminology": [
+"10b44630d4912748",
+"2026-12-27"
 ],
 "skills/critical-reasoning": [
 "57217d5a03c019b5",

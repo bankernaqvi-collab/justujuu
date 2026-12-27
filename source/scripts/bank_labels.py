@@ -48,6 +48,7 @@ LABELS = {
  'environment': ('Environment', 'Climate change, pollution, conventions and sustainability'),
  'chemistry': ('Chemistry (CSS level)', 'Physical, analytical, inorganic and organic chemistry, biochemistry and chemical industries'),
  'botany': ('Botany (CSS level)', 'Plant diversity from algae to gymnosperms, anatomy, embryology, taxonomy, physiology, ecology, cytology, genetics, evolution and molecular biology'),
+ 'criminology': ('Criminology (CSS level)', 'Theories of crime, juvenile justice, the criminal justice system, punishment, investigation and forensics, policing, terrorism, cybercrime and financial crime'),
  'zoology': ('Zoology (CSS level)', 'Animal diversity from protozoa to mammals, the cell, enzymes, genetics, evolution, ecology and animal form and function'),
  'geology': ('Geology (CSS level)', 'Physical geology, stratigraphy, palaeontology, mineralogy, structural geology, plate tectonics, petrology, geophysics, petroleum and economic geology of Pakistan'),
  'agriculture-css': ('Agriculture and forestry (CSS level)', 'Agriculture in Pakistan, soils, water, field crops, breeding, horticulture, pests, livestock, farming systems, forests, rangelands and wildlife'),
@@ -221,6 +222,7 @@ RULES = [
  ('Physics for CSS', None, ['physics']),
  ('Botany for CSS', None, ['botany']),
  ('Zoology for CSS', None, ['zoology']),
+ ('Criminology for CSS', None, ['criminology']),
  ('Geology for CSS', None, ['geology']),
  ('Agriculture and Forestry for CSS', None, ['agriculture-css']),
  ('Pure Mathematics for CSS', None, ['mathematics-css']),
@@ -375,7 +377,7 @@ GROUPS = [
  ('Mathematics', ['maths', 'arithmetic', 'algebra', 'sequences', 'geometry', 'probability-statistics']),
  ('Reasoning and decision-making', ['logical-reasoning', 'ordering-puzzles', 'critical-reasoning', 'decision-making', 'administrative-judgement']),
  ('English, Urdu, regional languages and literature', ['english', 'english-vocabulary', 'analogies', 'english-grammar', 'reading-comprehension', 'english-literature', 'urdu', 'punjabi', 'pashto']),
- ('Law', ['constitution', 'elections-law', 'constitutional-cases', 'law-jurisprudence', 'law-islamic', 'law-ppc', 'law-crpc', 'law-cpc', 'law-evidence', 'law-international', 'law-family', 'law-special', 'law-other']),
+ ('Law', ['constitution', 'elections-law', 'constitutional-cases', 'law-jurisprudence', 'law-islamic', 'law-ppc', 'law-crpc', 'law-cpc', 'law-evidence', 'law-international', 'law-family', 'law-special', 'law-other', 'criminology']),
  ('Accounts and office work', ['accounting', 'auditing', 'public-finance', 'office-procedure', 'protocol', 'security-administration', 'caretaker']),
 ]
 

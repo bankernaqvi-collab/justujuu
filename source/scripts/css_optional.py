@@ -187,6 +187,7 @@ READY = {
  'geology': [H('geology-css.html', 'Notes, MCQs and guide'), H('exams/css-geology.html', 'MCQ practice (20 MCQs)')],
  'pure-mathematics': [H('pure-mathematics-css.html', 'Notes, MCQs and guide'), H('exams/css-pure-mathematics.html', 'Concept MCQs (the paper has no MCQ part)')],
  'zoology': [H('zoology-css.html', 'Notes, MCQs and guide'), H('exams/css-zoology.html', 'MCQ practice (20 MCQs)')],
+ 'criminology': [H('criminology-css.html', 'Notes, MCQs and guide'), H('exams/css-criminology.html', 'MCQ practice (20 MCQs)')],
  'mercantile-law': [H('mercantile-law-css.html', 'Notes, MCQs and guide'), H('exams/css-mercantile-law.html', 'MCQ practice (20 MCQs)')],
  'muslim-law-and-jurisprudence': [H('muslim-law-css.html', 'Notes, MCQs and guide'), H('exams/css-muslim-law.html', 'MCQ practice (20 MCQs)')],
  'anthropology': [H('anthropology-css.html', 'Notes, MCQs and guide'), H('exams/css-anthropology.html', 'MCQ practice (20 MCQs)')],
