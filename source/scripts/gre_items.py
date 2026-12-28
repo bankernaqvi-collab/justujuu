@@ -289,3 +289,85 @@ def near_dups(a_items, b_items, th=0.8):
             j = len(gx & gy) / len(gx | gy)
             if j >= th: out.append((x, y, round(j, 2)))
     return out
+
+
+# ---- duplicate detection (GRE technical directions, 29 Dec 2026, item 6) ----
+NUM_RE = re.compile(r'\d+(?:[.,]\d+)*')
+_SUP = str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉', '01234567890123456789')
+STOP = set('a an the of to in on at by for from with and or is are was were be been do does did have has had there their '
+           'it its this that these those what which how many much who whom whose when where why than then as if so'.split())
+
+
+def _n(t):
+    t = re.sub(r'[⁰¹²³⁴⁵⁶⁷⁸⁹]+', lambda m: '^' + m.group(0).translate(_SUP), t)
+    t = re.sub(r'[₀₁₂₃₄₅₆₇₈₉]+', lambda m: '_' + m.group(0).translate(_SUP), t)
+    return re.sub(r'\s+', ' ', t.lower()).strip()
+
+
+def _parts(it):
+    o = [] if (it.get('o') or [None])[0] == QC_OPTS[0] else (it.get('o') or [])
+    s = re.sub(r'<[^>]+>', '', re.sub(r'^Compare the two quantities\.\s*', '', it.get('s', '')))
+    return [_n(s), _n(it.get('qa', '')), _n(it.get('qb', '')), _n(' ¦ '.join(o))]
+
+
+def _text(it): return ' ¦ '.join(_parts(it))
+
+
+def skeleton(it):
+    """the question (without its options) with every number replaced by #: questions sharing it form one template family"""
+    p = _parts(it)
+    return NUM_RE.sub('#', ' ¦ '.join(p[:3]))
+
+
+def _words(t): return set(re.findall(r'[a-z]+', t))
+
+
+def dup_pairs(items, th=0.75, others=None):
+    """(x, y, j, why) for every pair that is the same question. Two rules:
+    (1) wording at least th alike (character 3-grams, numbers included) with the same numbers (perhaps in another order)
+        and no difference in words other than small function words;
+    (2) quantitative comparison with the same given, one quantity the same and the other differing only in a number.
+    Template families (same wording, different numbers or a different word such as ASSESS/SUCCESS) are not duplicates;
+    practice sets take at most one question per family instead. With others, x comes from items and y from others;
+    otherwise pairs inside items. Compares only within a measure and grams of similar size, so it is fast."""
+    import bisect
+
+    def prep(it):
+        parts = _parts(it); t = ' ¦ '.join(parts)
+        return {'it': it, 't': t, 'g': {t[i:i + 3] for i in range(len(t) - 2)}, 'n': sorted(NUM_RE.findall(t)),
+                'w': _words(t), 'm': it.get('m', ''), 'qc': it.get('t') == 'qc', 'p': parts}
+    A = [prep(x) for x in items]
+    B = A if others is None else [prep(y) for y in others]
+    out = []
+    # rule 2: the same given (not empty), one quantity the same and the other differing only in its numbers
+    sk = lambda t: NUM_RE.sub('#', t)
+    idx = {}
+    for b in B:
+        if b['qc'] and b['p'][0].strip(): idx.setdefault(b['p'][0], []).append(b)
+    for a in A:
+        if not a['qc'] or not a['p'][0].strip(): continue
+        for b in idx.get(a['p'][0], []):
+            if b is a or (others is None and id(b['it']) <= id(a['it'])): continue
+            (a1, a2), (b1, b2) = a['p'][1:3], b['p'][1:3]
+            if (a1 == b1 and sk(a2) == sk(b2)) or (a2 == b2 and sk(a1) == sk(b1)):
+                out.append((a['it'], b['it'], 1.0, 'same wording and numbers' if (a1, a2) == (b1, b2) else 'same comparison with one number changed'))
+    Bs = sorted([b for b in B if len(b['g']) >= 12], key=lambda b: len(b['g']))
+    sizes = [len(b['g']) for b in Bs]
+    for a in A:
+        ga = a['g']
+        if len(ga) < 12: continue
+        lo, hi = bisect.bisect_left(sizes, len(ga) * th), bisect.bisect_right(sizes, len(ga) / th)
+        for b in Bs[lo:hi]:
+            if b is a or b['m'] != a['m'] or (others is None and id(b['it']) <= id(a['it'])): continue
+            if a['qc'] and b['qc'] and a['p'][0].strip() and a['p'][0] == b['p'][0] and a['p'][1:3] == b['p'][1:3]: continue  # rule 2 has it
+            gb = b['g']; inter = len(ga & gb); j = inter / (len(ga) + len(gb) - inter)
+            if j < th or a['n'] != b['n'] or (a['w'] ^ b['w']) - STOP: continue
+            out.append((a['it'], b['it'], round(j, 2), 'same wording and numbers' if a['t'] == b['t'] else 'same question in other words' if NUM_RE.findall(a['t']) == NUM_RE.findall(b['t']) else 'same numbers in another order'))
+    return out
+
+
+def families(items):
+    """template family key for each item id (only for families of two or more)"""
+    k = {}
+    for it in items: k.setdefault((it.get('m'), skeleton(it)), []).append(it)
+    return {it['id']: hashlib.md5(repr(key).encode()).hexdigest()[:6] for key, v in k.items() if len(v) > 1 for it in v}

@@ -7,12 +7,24 @@
    #greprogress  performance report: by chapter, format, difficulty, time per question, history, weak areas, recommendations;
    [data-gk]     study-plan and checklist boxes on any GRE page.
    Progress lives in this browser (jj_gre_p) and, for signed-in students, in Firebase users/{uid}/gre/progress.
-   Practice marks only: no GRE score is predicted. */
+   Practice marks only: no GRE score is predicted.
+   Technical directions of 29 Dec 2026: every result counts right, wrong and skipped separately; a skipped question is never
+   a mistake or a weakness and its time is left out of averages; progress is merged (not overwritten) between tabs, the
+   browser copy and the account copy; an unfinished mock follows the student to another device at each section and when
+   the page is hidden; Unicode superscripts and subscripts are drawn as <sup>/<sub> so every phone shows them alike. */
 (() => {
 'use strict';
-const J = window.JJ || {};
+// app.js loads after this file and sets window.JJ (Store, ga, fileReport): read it when needed, not at load time.
+// (Before 29 Dec 2026 this read window.JJ at load, found nothing, and so the account copy was never used.)
+const J = new Proxy({}, {get: (t, k) => (window.JJ || {})[k]});
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-const rich = s => esc(s).replace(/&lt;(\/?)b&gt;/g, '<$1b>').replace(/_{4,}/g, '<span class="gblank" aria-label="blank">&nbsp;</span>');
+// math(): an escaped string with Unicode superscripts/subscripts (x², 2ˣ⁺³, aᵐ, a₁, aₙ) drawn as <sup>/<sub>: some phone fonts lack
+// ⁴, ˣ or ᵐ, or draw them at another size than ², so formulas looked uneven; NFKC gives the plain character for each
+const SUPR = /[\u00B2\u00B3\u00B9\u02B0-\u02B8\u02E0-\u02E4\u1D2C-\u1D61\u1D9B-\u1DBF\u2070-\u207F]+/g, SUBR = /[\u2080-\u209C\u1D62-\u1D6A]+/g;
+const plain = m => m.normalize('NFKC').replace(/-/g, '−');
+const math = h => h.replace(SUPR, m => '<sup>' + plain(m) + '</sup>').replace(SUBR, m => '<sub>' + plain(m) + '</sub>');
+const mesc = s => math(esc(s));
+const rich = s => math(esc(s)).replace(/&lt;(\/?)b&gt;/g, '<$1b>').replace(/_{4,}/g, '<span class="gblank" aria-label="blank">&nbsp;</span>');
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const ls = {get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage full or blocked */ } },
@@ -24,9 +36,9 @@ const L = 'ABCDEFGHI', ROM = ['i', 'ii', 'iii'];
 const DAY = 864e5;
 const fmtT = ms => { const s = Math.max(0, Math.round(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 const pct = (c, n) => n ? Math.round(100 * c / n) : 0;
-const CAT = {tc: 'Text completion', se: 'Sentence equivalence', rc: 'Reading comprehension', arg: 'Arguments (critical reasoning)',
+const CAT = {tc: 'Text completion', se: 'Sentence equivalence', rc: 'Reading comprehension', arg: 'Critical reasoning (arguments)',
   arith: 'Arithmetic', alg: 'Algebra', geo: 'Geometry', data: 'Data analysis'};
-const CHAP = {tc: 'text-completion-sentence-equivalence', se: 'text-completion-sentence-equivalence', rc: 'reading-comprehension', arg: 'reading-comprehension',
+const CHAP = {tc: 'text-completion-sentence-equivalence', se: 'text-completion-sentence-equivalence', rc: 'reading-comprehension', arg: 'critical-reasoning',
   arith: 'arithmetic', alg: 'algebra', geo: 'geometry', data: 'data-analysis'};
 const SETOF = {tc: 'tc1', se: 'se', rc: 'rc', arg: 'arg', arith: 'mixQ', alg: 'mixQ', geo: 'mixQ', data: 'data'};
 const TYPE = {mc: 'One answer', qc: 'Quantitative comparison', ma: 'Select one or more', se: 'Sentence equivalence', tc: 'Text completion (2–3 blanks)', ne: 'Numeric entry', sip: 'Select in passage'};
@@ -35,24 +47,53 @@ const LV = {1: 'Easier', 2: 'Medium', 3: 'Harder'};
 
 /* ---------------- progress (browser + Firebase) ---------------- */
 const PK = 'jj_gre_p';
-const blank = () => ({v: 1, sims: [], prac: [], att: {}, miss: {}, essays: {}, plan: {}, ts: 0});
+// att[id] = [last result 1/0, time, average seconds over attempts, attempts, right, area, level, measure, times skipped]
+// miss[id] = {ts, due, k} or {ts, done: 1} (a tombstone, so a learnt mistake does not come back from another copy)
+// run = {ts, S} the unfinished mock, shared between devices; {ts, none: 1} when there is none
+const blank = () => ({v: 2, sims: [], prac: [], att: {}, miss: {}, essays: {}, plan: {}, run: null, ts: 0});
 let P = Object.assign(blank(), ls.get(PK, {}));
-let pushT = null, onSync = [];
+if ((P.v || 1) < 2) { if (Object.keys(P.att).length || P.sims.length) P.legacy = 1; P.v = 2; }
+let pushT = null, onSync = [], lastPull = 0;
+const live = () => Object.entries(P.miss).filter(([, v]) => !v.done);
+const redraw = () => onSync.forEach(f => { try { f(); } catch (e) { /* keep the others */ } });
 function trim() {
   P.sims = P.sims.slice(-40); P.prac = P.prac.slice(-150);
   const ids = Object.keys(P.att);
   if (ids.length > 2500) ids.sort((a, b) => P.att[a][1] - P.att[b][1]).slice(0, ids.length - 2500).forEach(k => delete P.att[k]);
   Object.keys(P.essays).forEach(k => { if (String(P.essays[k].txt || '').length > 12000) P.essays[k].txt = P.essays[k].txt.slice(0, 12000); });
+  const old = Date.now() - 90 * DAY;
+  Object.keys(P.miss).forEach(k => { if (P.miss[k].done && P.miss[k].ts < old) delete P.miss[k]; });
+  // the account copy is one Firebase document (1 MB at most): keep the newest 40 essays' text if it grows large
+  if (JSON.stringify(P).length > 800000) Object.entries(P.essays).sort((x, y) => y[1].ts - x[1].ts).slice(40).forEach(([, e]) => { e.txt = ''; });
 }
 function save() {
+  const cur = ls.get(PK, null);
+  if (cur && cur.ts && cur.ts !== P.ts) P = merge(cur, P);   // another tab saved meanwhile: merge, never overwrite
   P.ts = Date.now(); trim(); ls.set(PK, P);
   clearTimeout(pushT); pushT = setTimeout(push, 1500);
 }
-async function push() { const S = J.Store; if (!S || !S.user || !S.greSave) return; try { await S.greSave(JSON.parse(JSON.stringify(P))); } catch (e) { /* rules not published yet or offline */ } }
+// account copy: read, merge, write (so a second device's newer work is kept, not overwritten)
+async function push() {
+  const S = J.Store; if (!S || !S.user || !S.greSave) return;
+  try {
+    const r = S.greLoad ? await S.greLoad() : null; lastPull = Date.now();
+    if (r) { const before = JSON.stringify(P); P = merge(P, r); if (JSON.stringify(P) !== before) { ls.set(PK, P); redraw(); } }
+    await S.greSave(JSON.parse(JSON.stringify(P)));
+  } catch (e) { /* rules not published yet or offline: the browser copy is kept and sent next time */ }
+}
+async function pull() {
+  const S = J.Store; if (!S || !S.user || !S.greLoad || Date.now() - lastPull < 60000) return;
+  lastPull = Date.now();
+  try { const r = await S.greLoad(); if (r) { const before = JSON.stringify(P); P = merge(P, r); if (JSON.stringify(P) !== before) { ls.set(PK, P); redraw(); } } } catch (e) { /* offline */ }
+}
+window.addEventListener('storage', ev => { if (ev.key === PK && ev.newValue) { try { P = merge(P, JSON.parse(ev.newValue)); redraw(); } catch (e) { /* ignore */ } } });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') pull(); });
 function merge(a, b) {
   const o = blank();
   const byTs = (x, y) => { const m = new Map(); [...(x || []), ...(y || [])].forEach(r => m.set(r.ts, r)); return [...m.values()].sort((p, q) => p.ts - q.ts); };
   o.sims = byTs(a.sims, b.sims); o.prac = byTs(a.prac, b.prac);
+  o.run = [a.run, b.run].filter(Boolean).sort((x, y) => (y.ts || 0) - (x.ts || 0))[0] || null;
+  if (a.legacy || b.legacy) o.legacy = 1;
   for (const k of ['att', 'miss', 'essays', 'plan']) {
     o[k] = Object.assign({}, a[k] || {});
     for (const [id, v] of Object.entries(b[k] || {})) {
@@ -63,20 +104,30 @@ function merge(a, b) {
   o.ts = Math.max(a.ts || 0, b.ts || 0);
   return o;
 }
-(function hook() {
-  const S = J.Store; if (!S || !S.onAuth) return;
+(function hook(n) {
+  const S = J.Store; if (!S || !S.onAuth) { if ((n || 0) < 100) setTimeout(() => hook((n || 0) + 1), 100); return; }
   S.onAuth(async u => {
+    redraw();   // texts that depend on being logged in
     if (!u || !S.greLoad) return;
-    try { const r = await S.greLoad(); if (r) { P = merge(P, r); ls.set(PK, P); onSync.forEach(f => f()); } await S.greSave(JSON.parse(JSON.stringify(P))); } catch (e) { /* ignore */ }
+    try { const r = await S.greLoad(); lastPull = Date.now(); if (r) { P = merge(P, r); ls.set(PK, P); redraw(); } await S.greSave(JSON.parse(JSON.stringify(P))); } catch (e) { /* ignore */ }
   });
 })();
-function record(it, ok, secs) {
-  const a = P.att[it.id] || [0, 0, 0, 0, 0, it.cat, it.lv || 2, it.m];
-  P.att[it.id] = [ok ? 1 : 0, Date.now(), Math.round((a[2] * a[3] + (secs || 0)) / (a[3] + 1)), a[3] + 1, a[4] + (ok ? 1 : 0), it.cat, it.lv || 2, it.m];
+// r: 1 right, 0 wrong (answered, or partly answered, and not right), -1 skipped (nothing entered)
+const outcome = (it, a) => status(it, a) === 'no' ? -1 : isRight(it, a) ? 1 : 0;
+function record(it, r, secs) {
+  const a = P.att[it.id] || [-1, 0, 0, 0, 0, it.cat, it.lv || 2, it.m, 0];
+  const sk = a[8] || 0;
+  if (r < 0) { P.att[it.id] = [a[0], Date.now(), a[2], a[3], a[4], it.cat, it.lv || 2, it.m, sk + 1]; return; }   // not a mistake, no time
+  P.att[it.id] = [r, Date.now(), Math.round((a[2] * a[3] + (secs || 0)) / (a[3] + 1)), a[3] + 1, a[4] + r, it.cat, it.lv || 2, it.m, sk];
   const m = P.miss[it.id];
-  if (!ok) P.miss[it.id] = {ts: Date.now(), due: Date.now() + DAY, k: 0};
-  else if (m) { if (m.k >= 1) delete P.miss[it.id]; else P.miss[it.id] = {ts: Date.now(), due: Date.now() + 3 * DAY, k: m.k + 1}; }
+  if (!r) P.miss[it.id] = {ts: Date.now(), due: Date.now() + DAY, k: 0};
+  else if (m && !m.done) { P.miss[it.id] = m.k >= 1 ? {ts: Date.now(), done: 1} : {ts: Date.now(), due: Date.now() + 3 * DAY, k: m.k + 1}; }
 }
+// rows by area/format/level: [right, questions, seconds on attempted, attempted, skipped]
+const addRow = (o, k, r, t) => { const x = o[k] = o[k] || [0, 0, 0, 0, 0]; x[0] += r === 1 ? 1 : 0; x[1]++; if (r >= 0) { x[2] += t; x[3]++; } else x[4]++; };
+const acc = v => (v[3] != null ? v[3] : v[1]) ? pct(v[0], v[3] != null ? v[3] : v[1]) + '%' : '–';
+const each = v => { const n = v[3] != null ? v[3] : v[1]; return n ? Math.round(v[2] / n) + ' s' : '–'; };
+const wrongOf = v => (v[3] != null ? v[3] : v[1]) - v[0];
 
 /* ---------------- data ---------------- */
 const cache = {};
@@ -134,14 +185,14 @@ function qHTML(it, a, ro) {
     h += (it.s ? `<p class="gstem">${rich(it.s)}</p>` : '') + `<div class="gqc"><div><b>Quantity A</b><span>${rich(it.qa)}</span></div><div><b>Quantity B</b><span>${rich(it.qb)}</span></div></div>`;
   } else if (it.t === 'tc') {
     let k = 0;
-    h += `<p class="gstem">${esc(it.s).replace(/\(?(i{1,3})\)?\s*_{4,}|_{4,}/g, () => `<span class="gblank n">(${ROM[k++]})</span>`)}</p>`;
-    h += `<div class="gcols">${it.b.map((col, bi) => `<div class="gcol"><div class="gch">Blank (${ROM[bi]})</div>${col.map((o, oi) => `<button type="button" class="gcell${a && a[bi] === oi ? ' on' : ''}${ro && it.a[bi] === oi ? ' ok' : ''}" data-b="${bi}" data-o="${oi}"${dis}>${esc(o)}</button>`).join('')}</div>`).join('')}</div>`;
+    h += `<p class="gstem">${mesc(it.s).replace(/\(?(i{1,3})\)?\s*_{4,}|_{4,}/g, () => `<span class="gblank n">(${ROM[k++]})</span>`)}</p>`;
+    h += `<div class="gcols">${it.b.map((col, bi) => `<div class="gcol"><div class="gch">Blank (${ROM[bi]})</div>${col.map((o, oi) => `<button type="button" class="gcell${a && a[bi] === oi ? ' on' : ''}${ro && it.a[bi] === oi ? ' ok' : ''}" data-b="${bi}" data-o="${oi}"${dis}>${mesc(o)}</button>`).join('')}</div>`).join('')}</div>`;
   } else if (it.t !== 'sip') {
     h += `<p class="gstem">${rich(it.s)}</p>`;
   } else h += `<p class="gstem">${rich(it.s)}</p>`;
   if (['mc', 'qc', 'ma', 'se'].includes(it.t)) {
     const box = it.t === 'ma' || it.t === 'se';
-    h += `<div class="gopts${box ? ' box' : ''}">${it.o.map((o, i) => `<button type="button" class="gopt${sel(i) ? ' on' : ''}${ro && it.a.includes(i) ? ' ok' : ''}${ro && sel(i) && !it.a.includes(i) ? ' no' : ''}" data-o="${i}" aria-pressed="${sel(i)}"${dis}><span class="gmk">${box ? (sel(i) ? '☑' : '☐') : (sel(i) ? '●' : '○')}</span><span>${it.t === 'qc' ? L[i] + '. ' : ''}${esc(o)}</span></button>`).join('')}</div>`;
+    h += `<div class="gopts${box ? ' box' : ''}">${it.o.map((o, i) => `<button type="button" class="gopt${sel(i) ? ' on' : ''}${ro && it.a.includes(i) ? ' ok' : ''}${ro && sel(i) && !it.a.includes(i) ? ' no' : ''}" data-o="${i}" aria-pressed="${sel(i)}"${dis}><span class="gmk">${box ? (sel(i) ? '☑' : '☐') : (sel(i) ? '●' : '○')}</span><span>${it.t === 'qc' ? L[i] + '. ' : ''}${mesc(o)}</span></button>`).join('')}</div>`;
   }
   if (it.t === 'ne') {
     const fr = String(it.a).includes('/');
@@ -252,10 +303,10 @@ function reportForm(host, it) {
   });
 }
 function reviewItem(it, a, extra) {
-  const ok = isRight(it, a);
-  return `<div class="grev ${ok ? 'right' : 'wrong'}" data-id="${esc(it.id)}"><div class="grevh"><b>${ok ? '✓ Right' : status(it, a) === 'no' ? '— Not answered' : '✗ Wrong'}</b> · ${esc(typeOf(it))} · ${esc(CAT[it.cat] || '')} · ${LV[it.lv || 2]}${extra || ''} <span class="gid">${esc(it.id)}</span></div>
+  const r = outcome(it, a);
+  return `<div class="grev ${r === 1 ? 'right' : r === 0 ? 'wrong' : 'skip'}" data-id="${esc(it.id)}"><div class="grevh"><b>${r === 1 ? '✓ Right' : r < 0 ? '— Skipped (not counted as a mistake)' : '✗ Wrong'}</b> · ${esc(typeOf(it))} · ${esc(CAT[it.cat] || '')} · ${LV[it.lv || 2]}${extra || ''} <span class="gid">${esc(it.id)}</span></div>
     <div class="gro" data-ro="1">${qHTML(it, a, true)}</div>
-    <p><b>Your answer:</b> ${esc(ansText(it, a))}<br><b>Right answer:</b> ${esc(rightText(it))}</p>
+    <p><b>Your answer:</b> ${mesc(ansText(it, a))}<br><b>Right answer:</b> ${mesc(rightText(it))}</p>
     <p class="gex"><b>Explanation:</b> ${rich(it.ex || '')}</p><p class="gsrc">${esc(it.src)} · <button type="button" class="linkbtn" data-rep="${esc(it.id)}">⚑ Report a mistake</button></p></div>`;
 }
 function wireReports(box, find) { box.addEventListener('click', ev => { const b = ev.target.closest('[data-rep]'); if (b) reportForm(b.closest('.grev'), find(b.dataset.rep)); }); }
@@ -275,17 +326,36 @@ async function simulator(mount) {
   let D;
   try { D = await load('gre-sim.json'); } catch (e) { mount.innerHTML = '<p class="notice">The simulator could not load. Check your connection and reload the page.</p>'; return; }
   const mocks = D.mocks;
-  let S = ls.get(SK, null), tick = null, qT = 0;
+  let S = ls.get(SK, null), tick = null, qT = 0, here = true;
+  const TAB = Math.random().toString(36).slice(2);
   const mock = () => mocks.find(m => m.n === S.mock);
   const secItems = s => s.key === 'AW' ? [] : mock().sec[s.key][s.var];
-  const persist = () => ls.set(SK, S);
+  const persist = () => { if (!S || !here) return; S.tab = TAB; S.at = Date.now(); ls.set(SK, S); };
+  // the unfinished test also goes into the progress record (and so to the account) at each section and when the page is hidden
+  const share = () => { if (!S || !here) return; persist(); P.run = S.stage === 'done' ? {ts: Date.now(), none: 1} : {ts: S.at, S: JSON.parse(JSON.stringify(S))}; save(); };
+  const unshare = () => { P.run = {ts: Date.now(), none: 1}; save(); };
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && S && tick) share(); });
+  window.addEventListener('pagehide', () => { if (S && tick) persist(); });
+  // the same test opened in a second tab: the clock stops here, so two clocks never run at once
+  window.addEventListener('storage', ev => {
+    if (ev.key !== SK || !S || !here) return;
+    let o = null; try { o = JSON.parse(ev.newValue || 'null'); } catch (e) { return; }
+    if (!o || o.tab === TAB || o.ts !== S.ts || !tick) return;
+    stop(); here = false;
+    mount.innerHTML = `<div class="panel"><p class="notice"><b>This test is now open in another tab or window.</b> Its clock has stopped here so that two clocks never run at once. Carry on in the other tab, or move the test back to this one.</p><div class="btns"><button class="btn red" data-here>Continue here</button></div></div>`;
+    $('[data-here]', mount).onclick = () => { S = ls.get(SK, S); here = true; persist(); resume(); };
+  });
+  const resume = () => (S.stage === 'review' ? review() : S.stage === 'run' ? run() : S.stage === 'essay' ? (S.secs[S.si].started ? essay() : secIntro()) : secIntro());
   const started = n => P.sims.filter(r => r.mock === n).length;
   const nextMock = () => [1, 2, 3, 5, 6, 7, 8, 9, 10, 4].find(n => mocks.some(m => m.n === n) && !P.sims.some(r => r.mock === n)) || 1;
   function intro() {
     stop();
     const q = new URLSearchParams(location.search), pre = +q.get('mock') || 0;
+    // an unfinished test saved on another device (or later than this browser's copy) is offered for resuming here
+    const far = P.run && P.run.S && P.run.S.stage !== 'done' && mocks.some(m => m.n === P.run.S.mock) ? P.run.S : null;
+    if (far && (!S || S.stage === 'done' || (far.ts !== S.ts ? far.at > (S.at || 0) : far.at > (S.at || 0) + 5000))) { S = far; S.fromFar = 1; }
     mount.innerHTML = `<div class="panel gsimintro">
-      ${S && S.stage !== 'done' ? `<div class="notice"><b>You have an unfinished test:</b> ${esc(mocks.find(m => m.n === S.mock).title)}, ${esc(S.secs[S.si] ? (S.secs[S.si].key === 'AW' ? NAME.AW : NAME[S.secs[S.si].key[0]] + ', section ' + S.secs[S.si].key[1]) : '')}, ${fmtT(S.secs[S.si] ? S.secs[S.si].left : 0)} left in that section.<div class="btns"><button class="btn red" data-resume>Resume the test</button><button class="btn ghost" data-discard>Discard it</button></div></div>` : ''}
+      ${S && S.stage !== 'done' ? `<div class="notice"><b>You have an unfinished test${S.fromFar ? ' (saved from another device or tab)' : ''}:</b> ${esc(mocks.find(m => m.n === S.mock).title)}, ${esc(S.secs[S.si] ? (S.secs[S.si].key === 'AW' ? NAME.AW : NAME[S.secs[S.si].key[0]] + ', section ' + S.secs[S.si].key[1]) : '')}, ${fmtT(S.secs[S.si] ? S.secs[S.si].left : 0)} left in that section.<div class="btns"><button class="btn red" data-resume>Resume the test</button><button class="btn ghost" data-discard>Discard it</button></div></div>` : ''}
       <h2>Choose a mock test</h2>
       <div class="gmocks">${mocks.map(m => `<label class="gmock"><input type="radio" name="mock" value="${m.n}"${(pre ? pre === m.n : m.n === nextMock()) ? ' checked' : ''}><b>${esc(m.title)}</b><span>${started(m.n) ? `taken ${started(m.n)}×` : 'not taken yet'}</span></label>`).join('')}</div>
       <label class="gchk"><input type="checkbox" data-aw checked> Begin with the essay (30 minutes), as on test day</label>
@@ -306,9 +376,10 @@ async function simulator(mount) {
         secs: [...(aw ? [{key: 'AW', mins: 30}] : []), ...m.order.map(k => ({key: k, mins: m.sec[k].mins}))].map(s => Object.assign(s, {var: 'std', ans: [], mark: [], time: [], left: s.mins * 60000, done: false, idx: 0})), essay: ''};
       persist(); ga('gre_sim_start', {mock: n}); secIntro();
     };
-    const r = $('[data-resume]', mount); if (r) r.onclick = () => (S.stage === 'review' ? review() : S.stage === 'run' ? run() : secIntro());
-    const d = $('[data-discard]', mount); if (d) d.onclick = () => { S = null; ls.del(SK); intro(); };
+    const r = $('[data-resume]', mount); if (r) r.onclick = () => { delete S.fromFar; persist(); resume(); };
+    const d = $('[data-discard]', mount); if (d) d.onclick = () => { S = null; ls.del(SK); unshare(); intro(); };
   }
+  onSync.push(() => { if (here && $('.gsimintro', mount) && !tick) intro(); });
   function stop() { clearInterval(tick); tick = null; calc(false); }
   function route(sec) {
     if (sec.key === 'AW' || sec.key[1] !== '2') return 'std';
@@ -321,7 +392,7 @@ async function simulator(mount) {
     stop();
     const s = S.secs[S.si];
     if (!s.started) s.var = route(s);
-    S.stage = 'secintro'; persist();
+    S.stage = 'secintro'; share();
     const n = s.key === 'AW' ? 1 : secItems(s).length;
     mount.innerHTML = `<div class="panel gsecintro"><p class="kicker">Section ${S.si + 1} of ${S.secs.length}</p><h2>${s.key === 'AW' ? NAME.AW : NAME[s.key[0]]}</h2>
       <p>${s.key === 'AW' ? 'One “Analyze an Issue” task.' : n + ' questions.'} Time: <b>${s.mins} minutes</b>${s.started ? ` (${fmtT(s.left)} left)` : ''}. The clock starts when you press Begin.</p>
@@ -427,21 +498,25 @@ async function simulator(mount) {
     else finish();
   }
   function finish() {
-    const m = mock(), res = {ts: S.ts || Date.now(), end: Date.now(), mock: m.n, title: m.title, V: [0, 0], Q: [0, 0], route: {}, cat: {}, type: {}, lv: {}, time: {V: [0, 0], Q: [0, 0]}, words: (S.essay.match(/\S+/g) || []).length};
+    // V, Q = [right, questions]; Vx, Qx = [right, wrong, skipped]; time = seconds over attempted questions only
+    const m = mock(), res = {ts: S.ts || Date.now(), end: Date.now(), mock: m.n, title: m.title, V: [0, 0], Q: [0, 0], Vx: [0, 0, 0], Qx: [0, 0, 0], route: {}, cat: {}, type: {}, lv: {}, time: {V: [0, 0], Q: [0, 0]}, words: (S.essay.match(/\S+/g) || []).length};
     for (const s of S.secs) {
       if (s.key === 'AW') continue;
       const its = secItems(s), mm = s.key[0];
       if (s.key[1] === '2') res.route[mm] = s.var;
+      const sec = [0, 0, 0];
       its.forEach((it, i) => {
-        const ok = isRight(it, s.ans[i]), t = s.time[i] || 0;
-        res[mm][0] += ok ? 1 : 0; res[mm][1]++;
-        for (const [k, v] of [['cat', it.cat], ['type', typeOf(it)], ['lv', it.lv || 2]]) { const r = res[k][v] = res[k][v] || [0, 0, 0]; r[0] += ok ? 1 : 0; r[1]++; r[2] += t; }
-        res.time[mm][0] += t; res.time[mm][1]++;
-        record(it, ok, t);
+        const r = outcome(it, s.ans[i]), t = s.time[i] || 0;
+        res[mm][0] += r === 1 ? 1 : 0; res[mm][1]++;
+        const slot = r === 1 ? 0 : r === 0 ? 1 : 2; res[mm + 'x'][slot]++; sec[slot]++;
+        addRow(res.cat, it.cat, r, t); addRow(res.type, typeOf(it), r, t); addRow(res.lv, it.lv || 2, r, t);
+        if (r >= 0) { res.time[mm][0] += t; res.time[mm][1]++; }
+        record(it, r, t);
       });
-      res['s' + s.key] = [its.filter((it, i) => isRight(it, s.ans[i])).length, its.length];
+      res['s' + s.key] = [sec[0], its.length, sec[0] + sec[1]];
     }
     P.sims.push(res);
+    P.run = {ts: Date.now(), none: 1};
     if (S.essay && res.words) P.essays['mock' + m.n + '-' + S.ts] = {ts: Date.now(), prompt: m.prompt.join(' '), txt: S.essay, words: res.words, from: m.title};
     save();
     S.stage = 'done'; S.res = res; persist();
@@ -452,29 +527,35 @@ async function simulator(mount) {
     stop();
     const m = mock(), r = S.res, secs = S.secs.filter(s => s.key !== 'AW');
     const all = secs.flatMap(s => secItems(s).map((it, i) => ({it, a: s.ans[i], t: s.time[i] || 0, mk: s.mark[i], sec: s})));
-    const rows = (o, f) => Object.entries(o).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]).map(([k, v]) => `<tr><td>${esc(f ? f(k) : k)}</td><td>${v[0]} of ${v[1]}</td><td>${pct(v[0], v[1])}%</td><td>${Math.round(v[2] / v[1])} s</td></tr>`).join('');
-    const weak = Object.entries(r.cat).filter(([, v]) => v[1] >= 2 && v[0] / v[1] < 0.6).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]);
+    const ar = v => v[3] ? v[0] / v[3] : 2;   // accuracy on attempted questions; nothing attempted sorts last
+    const rows = (o, f) => Object.entries(o).sort((a, b) => ar(a[1]) - ar(b[1])).map(([k, v]) => `<tr><td>${esc(f ? f(k) : k)}</td><td>${v[0]}</td><td>${wrongOf(v)}</td><td>${v[4] || 0}</td><td>${acc(v)}</td><td>${each(v)}</td></tr>`).join('');
+    const head = n => `<thead><tr><th>${n}</th><th>Right</th><th>Wrong</th><th>Skipped</th><th>Accuracy</th><th>Time each</th></tr></thead>`;
+    const weak = Object.entries(r.cat).filter(([, v]) => v[3] >= 2 && v[0] / v[3] < 0.6).sort((a, b) => ar(a[1]) - ar(b[1]));
+    const skippedIn = Object.entries(r.cat).filter(([, v]) => v[4]).map(([k, v]) => `${esc(CAT[k])} ${v[4]}`);
+    const line = x => `${x[0]} right · ${x[1]} wrong · ${x[2]} skipped`;
     mount.innerHTML = `<div class="panel gres"><h2>${esc(m.title)}: your result</h2>
-      <div class="gsum"><div><span>Verbal</span><b>${r.V[0]} / ${r.V[1]}</b><small>first section ${r.sV1 ? r.sV1[0] + '/' + r.sV1[1] : '–'} · second section ${r.route.V === 'hard' ? 'harder' : 'standard'} version</small></div>
-      <div><span>Quantitative</span><b>${r.Q[0]} / ${r.Q[1]}</b><small>first section ${r.sQ1 ? r.sQ1[0] + '/' + r.sQ1[1] : '–'} · second section ${r.route.Q === 'hard' ? 'harder' : 'standard'} version</small></div>
+      <div class="gsum"><div><span>Verbal</span><b>${r.V[0]} / ${r.V[1]}</b><small>${line(r.Vx)}</small><small>first section ${r.sV1 ? r.sV1[0] + '/' + r.sV1[1] : '–'} · second section ${r.route.V === 'hard' ? 'harder' : 'standard'} version</small></div>
+      <div><span>Quantitative</span><b>${r.Q[0]} / ${r.Q[1]}</b><small>${line(r.Qx)}</small><small>first section ${r.sQ1 ? r.sQ1[0] + '/' + r.sQ1[1] : '–'} · second section ${r.route.Q === 'hard' ? 'harder' : 'standard'} version</small></div>
       <div><span>Essay</span><b>${r.words} words</b><small>${r.words ? 'score it below' : 'not written'}</small></div></div>
       <p class="note">These are practice marks (right answers), not GRE scores. On the real test ETS converts both measures to 130–170 and gives credit for reaching the harder second section; only ETS’s POWERPREP tests give an official estimate. Use these marks to compare your own attempts and to find weak areas.</p>
-      <p>Average time per question: Verbal ${r.time.V[1] ? Math.round(r.time.V[0] / r.time.V[1]) : 0} s (test pace about 90 s), Quantitative ${r.time.Q[1] ? Math.round(r.time.Q[0] / r.time.Q[1]) : 0} s (test pace about 105 s).</p>
-      ${weak.length ? `<h3>Work on these next</h3><ul>${weak.map(([k, v]) => `<li><b>${esc(CAT[k])}</b>: ${v[0]} of ${v[1]}. <a href="${ROOT}gre/${CHAP[k]}.html">Read the chapter</a> · <a href="${ROOT}gre/practice.html?set=${SETOF[k]}">Practise this format</a></li>`).join('')}</ul>` : '<p>No area fell below 60% in this test.</p>'}
-      <h3>By area</h3><div class="scroll"><table class="gtab"><thead><tr><th>Area</th><th>Right</th><th>%</th><th>Time each</th></tr></thead><tbody>${rows(r.cat, k => CAT[k])}</tbody></table></div>
-      <h3>By question format</h3><div class="scroll"><table class="gtab"><thead><tr><th>Format</th><th>Right</th><th>%</th><th>Time each</th></tr></thead><tbody>${rows(r.type)}</tbody></table></div>
-      <h3>By difficulty</h3><div class="scroll"><table class="gtab"><thead><tr><th>Level</th><th>Right</th><th>%</th><th>Time each</th></tr></thead><tbody>${rows(r.lv, k => LV[k])}</tbody></table></div>
+      <p>Average time per question you answered: Verbal ${r.time.V[1] ? Math.round(r.time.V[0] / r.time.V[1]) + ' s' : '–'} (test pace about 90 s), Quantitative ${r.time.Q[1] ? Math.round(r.time.Q[0] / r.time.Q[1]) + ' s' : '–'} (test pace about 105 s). Skipped questions are left out of these averages.</p>
+      ${skippedIn.length ? `<p class="note"><b>Skipped:</b> ${skippedIn.join(', ')}. Skipped questions are not counted as mistakes or weak areas, and they do not go to My mistakes. On the real test a blank earns nothing and a wrong answer costs nothing, so when time is short, guess.</p>` : ''}
+      ${weak.length ? `<h3>Work on these next</h3><ul>${weak.map(([k, v]) => `<li><b>${esc(CAT[k])}</b>: ${v[0]} right of the ${v[3]} you answered. <a href="${ROOT}gre/${CHAP[k]}.html">Read the chapter</a> · <a href="${ROOT}gre/practice.html?set=${SETOF[k]}">Practise this format</a></li>`).join('')}</ul>` : '<p>No area fell below 60% of the questions you answered.</p>'}
+      <p class="note">Accuracy and time are worked out on the questions you answered.</p><h3>By area</h3><div class="scroll"><table class="gtab">${head('Area')}<tbody>${rows(r.cat, k => CAT[k])}</tbody></table></div>
+      <h3>By question format</h3><div class="scroll"><table class="gtab">${head('Format')}<tbody>${rows(r.type)}</tbody></table></div>
+      <h3>By difficulty</h3><div class="scroll"><table class="gtab">${head('Level')}<tbody>${rows(r.lv, k => LV[k])}</tbody></table></div>
       ${r.words ? `<h3>Your essay</h3><details class="gessayout"><summary>Show your essay and an outline to compare</summary><div class="gessaytxt">${esc(S.essay).replace(/\n/g, '<br>')}</div><h4>An outline to compare</h4><ul>${m.outline.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>
         <p>Score it against the six-level descriptions in the <a href="${ROOT}gre/writing.html#rubric">Analytical Writing studio</a>, where you can also write more essays with a timer.</p>` : ''}
       <h3>Every question with its answer</h3>${secs.map(s => `<h4>${NAME[s.key[0]]}, section ${s.key[1]}${s.key[1] === '2' ? (s.var === 'hard' ? ' (harder version)' : ' (standard version)') : ''}</h4>` + secItems(s).map((it, i) => reviewItem(it, s.ans[i], ` · ${Math.round(s.time[i] || 0)} s${s.mark[i] ? ' · marked' : ''}`)).join('')).join('')}
       <div class="btns"><a class="btn red" href="${ROOT}gre/my-progress.html">See all my GRE progress</a><button class="btn ghost" data-again>Take another mock</button></div></div>`;
     wireReports(mount, id => all.find(x => x.it.id === id).it);
-    $('[data-again]', mount).onclick = () => { S = null; ls.del(SK); intro(); mount.scrollIntoView({block: 'start'}); };
+    $('[data-again]', mount).onclick = () => { S = null; ls.del(SK); unshare(); intro(); mount.scrollIntoView({block: 'start'}); };
     mount.scrollIntoView({block: 'start'});
   }
   if (S && S.stage === 'done') { S = null; ls.del(SK); }
   intro();
   if (S && new URLSearchParams(location.search).get('resume')) $('[data-resume]', mount) && $('[data-resume]', mount).click();
+  window.__greSim = {state: () => S, setLeft: ms => { if (S && S.secs[S.si]) { stop(); S.secs[S.si].left = ms; persist(); resume(); } }};   // for automated tests
 }
 
 /* ================================================================ FORMAT PRACTICE */
@@ -483,7 +564,7 @@ const SETS = [
   ['tcn', 'Text completion: two and three blanks', it => it.t === 'tc'],
   ['se', 'Sentence equivalence', it => it.t === 'se'],
   ['rc', 'Reading comprehension', it => it.cat === 'rc'],
-  ['arg', 'Arguments (critical reasoning)', it => it.cat === 'arg'],
+  ['arg', 'Critical reasoning (arguments)', it => it.cat === 'arg'],
   ['qc', 'Quantitative comparison', it => it.t === 'qc'],
   ['ps', 'Problem solving: one answer', it => it.m === 'Q' && it.t === 'mc'],
   ['psm', 'Problem solving: select one or more', it => it.m === 'Q' && it.t === 'ma'],
@@ -497,19 +578,19 @@ async function practice(mount) {
   try { D = await load('gre-formats.json'); } catch (e) { mount.innerHTML = '<p class="notice">Practice questions could not load. Check your connection and reload.</p>'; return; }
   const pool = D.items;
   let extra = [];
-  const missDue = () => Object.entries(P.miss).filter(([, v]) => v.due <= Date.now()).map(([k]) => k);
+  const missDue = () => live().filter(([, v]) => v.due <= Date.now()).map(([k]) => k);
   const q = new URLSearchParams(location.search);
-  let opt = {set: q.get('set') || 'mixQ', n: 10, lv: 0, mode: 'learn'};
+  let opt = {set: SETS.some(x => x[0] === q.get('set')) || q.get('set') === 'miss' ? q.get('set') : 'mixQ', n: 10, lv: [1, 3].includes(+q.get('lv')) ? +q.get('lv') : 0, mode: 'learn'};
   async function withMock() { if (extra.length) return; try { const s = await load('gre-sim.json'); extra = s.mocks.flatMap(m => Object.values(m.sec).flatMap(x => [...x.std, ...(x.hard || [])])); } catch (e) { /* offline */ } }
   async function setup() {
-    if (Object.keys(P.miss).length) await withMock();
+    if (live().length) await withMock();
     const due = missDue().length, cnt = f => pool.filter(f).length;
     mount.innerHTML = `<div class="panel"><h2>Practise by question format</h2>
       <div class="label">Question format</div><div class="choice gsets">${SETS.map(([k, n, f]) => `<button type="button" data-set="${k}" aria-pressed="${opt.set === k}">${esc(n)}${cnt(f) ? '' : ' (soon)'}</button>`).join('')}<button type="button" data-set="miss" aria-pressed="${opt.set === 'miss'}">My mistakes${due ? ` (${due} due)` : ''}</button></div>
       <div class="label">Number of questions</div><div class="choice" data-k="n">${[5, 10, 20].map(n => `<button type="button" data-v="${n}" aria-pressed="${opt.n === n}">${n}</button>`).join('')}</div>
       <div class="label">Level</div><div class="choice" data-k="lv">${[[0, 'Mixed'], [1, 'Easier first'], [3, 'Harder first']].map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${opt.lv === v}">${t}</button>`).join('')}</div>
       <div class="label">Mode</div><div class="choice" data-k="mode">${[['learn', 'Learn: check each answer'], ['timed', 'Timed at test pace, answers at the end']].map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${opt.mode === v}">${t}</button>`).join('')}</div>
-      <p class="note">These questions come from the practice banks only; the ten mock tests in the simulator use separate questions. Wrong answers go to <b>My mistakes</b> and come back after one day, then after three.</p>
+      <p class="note">These questions come from the practice banks only; the ten mock tests in the simulator use separate questions. Wrong answers go to <b>My mistakes</b> and come back after one day, then after three. A question you skip is not counted as a mistake. One set takes at most one question of each kind of sum, so the same calculation does not come twice with other numbers.</p>
       <div class="btns"><button class="btn red" data-go>Start</button></div></div>`;
     mount.onclick = ev => {
       const b = ev.target.closest('[data-set]'); if (b) { opt.set = b.dataset.set; $$('[data-set]', mount).forEach(x => x.setAttribute('aria-pressed', x === b)); return; }
@@ -519,17 +600,21 @@ async function practice(mount) {
   }
   function pick() {
     let src;
-    if (opt.set === 'miss') { const ids = new Set(missDue().length ? missDue() : Object.keys(P.miss)); src = [...pool, ...extra].filter(it => ids.has(it.id)); }
+    if (opt.set === 'miss') { const ids = new Set(missDue().length ? missDue() : live().map(([k]) => k)); src = [...pool, ...extra].filter(it => ids.has(it.id)); }
     else src = pool.filter(SETS.find(s => s[0] === opt.set)[2]);
     // keep reading passages together: shuffle groups
     const groups = new Map();
     src.forEach(it => { const k = it.psg ? 'p:' + it.psg.slice(0, 80) : it.id; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(it); });
     let gs = [...groups.values()].sort(() => Math.random() - 0.5);
     if (opt.lv) gs.sort((a, b) => opt.lv === 1 ? (a[0].lv || 2) - (b[0].lv || 2) : (b[0].lv || 2) - (a[0].lv || 2));
-    const unseen = g => g.every(it => !P.att[it.id]);
+    const unseen = g => g.every(it => !P.att[it.id] || !P.att[it.id][3]);   // only skipped before counts as unseen
     gs.sort((a, b) => unseen(b) - unseen(a));
-    const out = [];
-    for (const g of gs) { if (out.length >= opt.n) break; out.push(...g); }
+    const out = [], fams = new Set();
+    for (const g of gs) {
+      if (out.length >= opt.n) break;
+      if (g.length === 1 && g[0].fam) { if (fams.has(g[0].fam)) continue; fams.add(g[0].fam); }
+      out.push(...g);
+    }
     return out;
   }
   function go() {
@@ -556,11 +641,17 @@ async function practice(mount) {
     };
     const done = up => {
       clearInterval(tick); calc(false);
-      let c = 0; const byCat = {};
-      qs.forEach((it, j) => { const ok = isRight(it, ans[j]); c += ok; record(it, ok, tm[j] || 0); const r = byCat[it.cat] = byCat[it.cat] || [0, 0]; r[0] += ok; r[1]++; });
-      P.prac.push({ts: Date.now(), set: opt.set, n: qs.length, c, cat: byCat, time: Math.round(tm.reduce((s, x) => s + (x || 0), 0)), V: qs.filter(x => x.m === 'V').length, Q: qs.filter(x => x.m === 'Q').length});
+      let c = 0, w = 0, sk = 0, ts = 0; const byCat = {};
+      qs.forEach((it, j) => {
+        const r = outcome(it, ans[j]), t = tm[j] || 0; record(it, r, t);
+        if (r === 1) c++; else if (r === 0) w++; else sk++;
+        if (r >= 0) { ts += t; const x = byCat[it.cat] = byCat[it.cat] || [0, 0]; x[0] += r; x[1]++; }   // [right, attempted]
+      });
+      const nA = c + w;
+      P.prac.push({ts: Date.now(), set: opt.set, n: qs.length, c, w, s: sk, cat: byCat, time: Math.round(ts), V: qs.filter(x => x.m === 'V').length, Q: qs.filter(x => x.m === 'Q').length});
       save(); ga('gre_practice_complete', {set: opt.set, n: qs.length, score_pct: pct(c, qs.length)});
-      mount.innerHTML = `<div class="panel gres"><h2>${c} of ${qs.length} right (${pct(c, qs.length)}%)</h2>${up ? '<p class="notice">Time ran out.</p>' : ''}
+      mount.innerHTML = `<div class="panel gres"><h2>${c} of ${qs.length} right</h2><div class="gsum gsum3"><div><span>Right</span><b>${c}</b></div><div><span>Wrong</span><b>${w}</b></div><div><span>Skipped</span><b>${sk}</b></div></div>
+        <p>${nA ? `Accuracy on the ${nA} question${nA > 1 ? 's' : ''} you answered: <b>${pct(c, nA)}%</b>. Average time: ${Math.round(ts / nA)} s a question.` : 'You did not answer any question in this set.'}${sk ? ' Skipped questions are not counted as mistakes and are left out of the accuracy and the time.' : ''}</p>${up ? '<p class="notice">Time ran out.</p>' : ''}
         <div class="btns"><button class="btn red" data-again>Practise again</button><a class="btn ghost" href="${ROOT}gre/my-progress.html">My GRE progress</a></div>
         ${qs.map((it, j) => reviewItem(it, ans[j], ` · ${Math.round(tm[j] || 0)} s`)).join('')}</div>`;
       wireReports(mount, id => qs.find(x => x.id === id));
@@ -644,15 +735,18 @@ function progress(mount) {
   const draw = () => {
     const diag = ls.get('jj_gre_diag', null);
     const att = Object.values(P.att);
-    const agg = f => { const o = {}; att.forEach(a => { const k = f(a); if (k == null) return; const r = o[k] = o[k] || [0, 0, 0, 0]; r[0] += a[4]; r[1] += a[3]; r[2] += a[2] * a[3]; r[3]++; }); return o; };
+    // rows: [right, questions, seconds on attempted, attempted, skipped] (the same shape as a mock's rows)
+    const agg = f => { const o = {}; att.forEach(a => { const k = f(a); if (k == null) return; const r = o[k] = o[k] || [0, 0, 0, 0, 0]; r[0] += a[4]; r[1] += a[3] + (a[8] || 0); r[2] += a[2] * a[3]; r[3] += a[3]; r[4] += a[8] || 0; }); return o; };
     const byCat = agg(a => a[5]), byLv = agg(a => a[6]), byM = agg(a => a[7]);
-    const total = att.reduce((s, a) => s + a[3], 0);
+    const total = att.reduce((s, a) => s + a[3], 0), right = att.reduce((s, a) => s + a[4], 0), skipped = att.reduce((s, a) => s + (a[8] || 0), 0);
     const sims = P.sims, prac = P.prac;
-    const due = Object.values(P.miss).filter(v => v.due <= Date.now()).length;
-    const tbl = (o, f, link) => Object.entries(o).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]).map(([k, v]) => `<tr><td>${link ? `<a href="${ROOT}gre/${CHAP[k]}.html">${esc(f(k))}</a>` : esc(f(k))}</td><td>${v[0]} of ${v[1]}</td><td><span class="gbarm"><i style="width:${pct(v[0], v[1])}%"></i></span> ${pct(v[0], v[1])}%</td><td>${v[1] ? Math.round(v[2] / v[1]) : 0} s</td></tr>`).join('');
-    const weak = Object.entries(byCat).filter(([, v]) => v[1] >= 5 && v[0] / v[1] < 0.6).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]);
-    const strong = Object.entries(byCat).filter(([, v]) => v[1] >= 5 && v[0] / v[1] >= 0.8);
-    const meas = m => { const s = sims.map(r => [r.ts, pct(r[m][0], r[m][1])]); return s; };
+    const due = live().filter(([, v]) => v.due <= Date.now()).length, nmiss = live().length;
+    const ar = v => v[3] ? v[0] / v[3] : 2;
+    const tbl = (o, f, link) => Object.entries(o).sort((a, b) => ar(a[1]) - ar(b[1])).map(([k, v]) => `<tr><td>${link ? `<a href="${ROOT}gre/${CHAP[k]}.html">${esc(f(k))}</a>` : esc(f(k))}</td><td>${v[0]}</td><td>${v[3] - v[0]}</td><td>${v[4]}</td><td>${v[3] ? `<span class="gbarm"><i style="width:${pct(v[0], v[3])}%"></i></span> ` : ''}${acc(v)}</td><td>${each(v)}</td></tr>`).join('');
+    const head = n => `<thead><tr><th>${n}</th><th>Right</th><th>Wrong</th><th>Skipped</th><th>Accuracy</th><th>Time each</th></tr></thead>`;
+    const weak = Object.entries(byCat).filter(([, v]) => v[3] >= 5 && v[0] / v[3] < 0.6).sort((a, b) => ar(a[1]) - ar(b[1]));
+    const strong = Object.entries(byCat).filter(([, v]) => v[3] >= 5 && v[0] / v[3] >= 0.8);
+    const meas = m => sims.map(r => [r.ts, pct(r[m][0], r[m][1])]);
     const chart = () => {
       if (sims.length < 1) return '<p class="note">Take a mock test in the simulator to start your history graph.</p>';
       const W = 640, H = 180, n = sims.length, x = i => n === 1 ? W / 2 : 30 + i * (W - 60) / (n - 1), y = v => H - 20 - v * (H - 40) / 100;
@@ -662,21 +756,23 @@ function progress(mount) {
     const recs = [];
     if (!diag) recs.push(`Take the <a href="${ROOT}gre/diagnostic.html">free diagnostic test</a> to find your starting level.`);
     weak.slice(0, 3).forEach(([k]) => recs.push(`<b>${esc(CAT[k])}</b> is below 60%: read <a href="${ROOT}gre/${CHAP[k]}.html">the chapter</a>, then do a <a href="${ROOT}gre/practice.html?set=${SETOF[k]}">practice set</a>.`));
+    if (skipped && skipped > total / 4) recs.push(`You skipped ${skipped} questions. A blank earns nothing on the GRE and a wrong answer costs nothing: practise <a href="${ROOT}gre/practice.html?set=mixV">timed sets</a> and always enter a guess.`);
     if (due) recs.push(`${due} of your mistakes ${due > 1 ? 'are' : 'is'} due for a second try: <a href="${ROOT}gre/practice.html?set=miss">redo them</a>.`);
     const untaken = [1, 2, 3, 5, 6, 7, 8, 9, 10, 4].filter(n => !sims.some(r => r.mock === n));
     if (untaken.length) recs.push(`Next full test: <a href="${ROOT}gre/simulator.html?mock=${untaken[0]}">Mock test ${untaken[0]}</a> in the simulator.`);
     if (!Object.keys(P.essays).length) recs.push(`Write one timed essay in the <a href="${ROOT}gre/writing.html">writing studio</a>.`);
     const tV = byM.V, tQ = byM.Q;
-    mount.innerHTML = `<div class="gstats"><div><b>${diag ? diag.pct + '%' : '–'}</b><span>diagnostic${diag ? ' (' + new Date(diag.ts).toLocaleDateString() + ')' : ''}</span></div><div><b>${sims.length}</b><span>mock tests</span></div><div><b>${total}</b><span>questions answered</span></div><div><b>${Object.keys(P.essays).length}</b><span>essays</span></div><div><b>${Object.keys(P.miss).length}</b><span>mistakes to redo</span></div></div>
-      <p class="note">${J.Store && J.Store.user ? 'Your progress is saved with your account and appears on any device where you log in.' : 'Your progress is saved in this browser. <a href="' + ROOT + 'login.html">Log in</a> to keep it with your account on every device.'} These are practice marks; no GRE score is predicted.</p>
+    const xl = (x, r) => x ? `<br><small>${x[1]} wrong · ${x[2]} skipped</small>` : '';
+    mount.innerHTML = `<div class="gstats"><div><b>${diag ? diag.pct + '%' : '–'}</b><span>diagnostic${diag ? ' (' + new Date(diag.ts).toLocaleDateString() + ')' : ''}</span></div><div><b>${sims.length}</b><span>mock tests</span></div><div><b>${total}</b><span>questions answered</span></div><div><b>${right}</b><span>right</span></div><div><b>${total - right}</b><span>wrong</span></div><div><b>${skipped}</b><span>skipped</span></div><div><b>${total ? pct(right, total) + '%' : '–'}</b><span>accuracy</span></div><div><b>${Object.keys(P.essays).length}</b><span>essays</span></div><div><b>${nmiss}</b><span>mistakes to redo</span></div></div>
+      <p class="note">${J.Store && J.Store.user ? 'Your progress is saved with your account and appears on any device where you log in; it is merged, so work done in two tabs or on two devices is kept.' : 'Your progress is saved in this browser. <a href="' + ROOT + 'login.html">Log in</a> to keep it with your account on every device.'} These are practice marks; no GRE score is predicted. Accuracy and time are worked out on the questions you answered; skipped questions are counted on their own and never as mistakes or weak areas.${P.legacy ? ' Results saved before 29 December 2026 counted unanswered questions as wrong, so older figures may show a few more wrong answers than you gave.' : ''}</p>
       <section><h2>What to do next</h2>${recs.length ? `<ul>${recs.map(r => `<li>${r}</li>`).join('')}</ul>` : '<p>You are on track. Keep a mix of timed mocks and format practice.</p>'}</section>
-      <section><h2>Mock tests over time</h2>${chart()}${sims.length ? `<div class="scroll"><table class="gtab"><thead><tr><th>Date</th><th>Mock</th><th>Verbal</th><th>Quant</th><th>Second sections</th><th>Essay</th></tr></thead><tbody>${sims.slice().reverse().map(r => `<tr><td>${new Date(r.ts).toLocaleDateString()}</td><td>${esc(r.title)}</td><td>${r.V[0]}/${r.V[1]}</td><td>${r.Q[0]}/${r.Q[1]}</td><td>V ${r.route.V === 'hard' ? 'harder' : 'standard'}, Q ${r.route.Q === 'hard' ? 'harder' : 'standard'}</td><td>${r.words || 0} words</td></tr>`).join('')}</tbody></table></div>` : ''}</section>
-      ${total ? `<section><h2>Verbal and Quantitative</h2><div class="scroll"><table class="gtab"><thead><tr><th>Measure</th><th>Right</th><th>%</th><th>Time each</th></tr></thead><tbody>${tbl(byM, k => k === 'V' ? 'Verbal Reasoning' : 'Quantitative Reasoning')}</tbody></table></div>
-        <p class="note">Test pace: about ${90} seconds a Verbal question and ${105} a Quantitative one. ${tV && tV[1] && tV[2] / tV[1] > 100 ? 'Your Verbal pace is slow: practise timed sets. ' : ''}${tQ && tQ[1] && tQ[2] / tQ[1] > 120 ? 'Your Quantitative pace is slow: practise timed sets.' : ''}</p></section>
-      <section><h2>By chapter and area</h2><div class="scroll"><table class="gtab"><thead><tr><th>Area (chapter)</th><th>Right</th><th>%</th><th>Time each</th></tr></thead><tbody>${tbl(byCat, k => CAT[k] || k, true)}</tbody></table></div>
+      <section><h2>Mock tests over time</h2>${chart()}${sims.length ? `<div class="scroll"><table class="gtab"><thead><tr><th>Date</th><th>Mock</th><th>Verbal</th><th>Quant</th><th>Second sections</th><th>Essay</th></tr></thead><tbody>${sims.slice().reverse().map(r => `<tr><td>${new Date(r.ts).toLocaleDateString()}</td><td>${esc(r.title)}</td><td>${r.V[0]}/${r.V[1]}${xl(r.Vx)}</td><td>${r.Q[0]}/${r.Q[1]}${xl(r.Qx)}</td><td>V ${r.route.V === 'hard' ? 'harder' : 'standard'}, Q ${r.route.Q === 'hard' ? 'harder' : 'standard'}</td><td>${r.words || 0} words</td></tr>`).join('')}</tbody></table></div>` : ''}</section>
+      ${total ? `<section><h2>Verbal and Quantitative</h2><div class="scroll"><table class="gtab">${head('Measure')}<tbody>${tbl(byM, k => k === 'V' ? 'Verbal Reasoning' : 'Quantitative Reasoning')}</tbody></table></div>
+        <p class="note">Test pace: about ${90} seconds a Verbal question and ${105} a Quantitative one. ${tV && tV[3] && tV[2] / tV[3] > 100 ? 'Your Verbal pace is slow: practise timed sets. ' : ''}${tQ && tQ[3] && tQ[2] / tQ[3] > 120 ? 'Your Quantitative pace is slow: practise timed sets.' : ''}</p></section>
+      <section><h2>By chapter and area</h2><div class="scroll"><table class="gtab">${head('Area (chapter)')}<tbody>${tbl(byCat, k => CAT[k] || k, true)}</tbody></table></div>
         ${weak.length ? `<p><b>Weak:</b> ${weak.map(([k]) => esc(CAT[k])).join(', ')}.</p>` : ''}${strong.length ? `<p><b>Strong:</b> ${strong.map(([k]) => esc(CAT[k])).join(', ')}.</p>` : ''}</section>
-      <section><h2>By difficulty</h2><div class="scroll"><table class="gtab"><thead><tr><th>Level</th><th>Right</th><th>%</th><th>Time each</th></tr></thead><tbody>${tbl(byLv, k => LV[k])}</tbody></table></div></section>` : '<p>Answer some questions in the simulator or the format practice and your analysis appears here.</p>'}
-      ${prac.length ? `<section><h2>Recent practice sets</h2><div class="scroll"><table class="gtab"><thead><tr><th>Date</th><th>Set</th><th>Right</th><th>Time</th></tr></thead><tbody>${prac.slice(-15).reverse().map(r => `<tr><td>${new Date(r.ts).toLocaleDateString()}</td><td>${esc((SETS.find(s => s[0] === r.set) || [0, 'My mistakes'])[1])}</td><td>${r.c} of ${r.n}</td><td>${Math.round(r.time / 60)} min</td></tr>`).join('')}</tbody></table></div></section>` : ''}`;
+      <section><h2>By difficulty</h2><div class="scroll"><table class="gtab">${head('Level')}<tbody>${tbl(byLv, k => LV[k])}</tbody></table></div></section>` : '<p>Answer some questions in the simulator or the format practice and your analysis appears here.</p>'}
+      ${prac.length ? `<section><h2>Recent practice sets</h2><div class="scroll"><table class="gtab"><thead><tr><th>Date</th><th>Set</th><th>Right</th><th>Wrong</th><th>Skipped</th><th>Time</th></tr></thead><tbody>${prac.slice(-15).reverse().map(r => `<tr><td>${new Date(r.ts).toLocaleDateString()}</td><td>${esc((SETS.find(s => s[0] === r.set) || [0, 'My mistakes'])[1])}</td><td>${r.c} of ${r.n}</td><td>${r.w != null ? r.w : r.n - r.c}</td><td>${r.s != null ? r.s : '–'}</td><td>${Math.round(r.time / 60)} min</td></tr>`).join('')}</tbody></table></div></section>` : ''}`;
   };
   draw(); onSync.push(draw);
 }
@@ -697,5 +793,5 @@ const m2 = $('#grepractice'); if (m2) practice(m2);
 const m3 = $('#grewrite'); if (m3) writing(m3);
 const m4 = $('#greprogress'); if (m4) progress(m4);
 plans();
-window.JJGRE = {P: () => P, isRight, numVal, calcEval};
+window.JJGRE = {P: () => P, save, isRight, numVal, calcEval, outcome, merge, math};
 })();

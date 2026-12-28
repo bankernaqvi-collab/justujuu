@@ -64,7 +64,7 @@
 {
 "slug": "study-plan",
 "title": "Study Plan and Final Review",
-"html": "<h2 id=\"plans\">Study plans: 4, 8 or 12 weeks</h2><div class=\"gplan\"><p>Choose the plan that fits the time you have. Tick each task as you finish it: your ticks are saved on this device and, if you are logged in, with your account. Every plan includes every chapter, every practice set, the four mock tests in the simulator and ETS’s two free POWERPREP tests.</p><div class=\"choice\" role=\"group\" aria-label=\"Plan length\"><button type=\"button\" data-plantab=\"4\" aria-pressed=\"false\">4 weeks</button><button type=\"button\" data-plantab=\"8\" aria-pressed=\"true\">8 weeks</button><button type=\"button\" data-plantab=\"12\" aria-pressed=\"false\">12 weeks</button></div><div data-plan=\"4\" hidden><h3>Four weeks, about 2 hours a day</h3><p class=\"note\">For students with a month and a good base. Six days a week; on day six, a timed mixed set instead of new material. <span data-gkcount=\"p4-\"></span></p><div class=\"gweek\"><h4>Week 1</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p4-w1-0\"> <span><a href=\"diagnostic.html\">Diagnostic test</a>, then note your weak areas on <a href=\"my-progress.html\">My GRE progress</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-1\"> <span><a href=\"test-overview.html\">Test overview</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-2\"> <span><a href=\"how-to-apply.html\">How to apply</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-3\"> <span><a href=\"foundations.html\">Foundations</a> self-test (study the chapter if you score below 22)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-4\"> <span><a href=\"arithmetic.html\">Arithmetic</a> and <a href=\"algebra.html\">Algebra</a>, with <a href=\"practice-bank.html\">practice bank</a> questions 1–30</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-5\"> <span><a href=\"reading-comprehension.html\">Reading comprehension</a> and <a href=\"vocabulary.html\">Vocabulary</a>; Words A–F in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-6\"> <span><a href=\"practice.html?set=qc\">Quantitative comparison set</a> and <a href=\"practice.html?set=rc\">reading comprehension set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-7\"> <span><b>ETS POWERPREP Test 1</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time.</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-8\"> <span><a href=\"analytical-writing.html\">Analytical Writing</a> chapter</span></label></li></ul></div><div class=\"gweek\"><h4>Week 2</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p4-w2-0\"> <span><a href=\"geometry.html\">Geometry</a> and <a href=\"data-analysis.html\">Data analysis</a>, with practice bank 31–60</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-1\"> <span><a href=\"quantitative-question-types.html\">Quantitative question types and traps</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-2\"> <span><a href=\"word-problems.html\">Word problems and data sets</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-3\"> <span><a href=\"text-completion-sentence-equivalence.html\">Text completion and sentence equivalence</a>, with practice bank 61–86</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-4\"> <span><a href=\"practice.html?set=tc1\">One-blank</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-5\"> <span><a href=\"practice.html?set=tcn\">two- and three-blank</a> and <a href=\"practice.html?set=se\">sentence equivalence</a> sets; Words G–R in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-6\"> <span><a href=\"model-essays.html\">Model essays</a> 1–3; One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-7\"> <span><b>Mock test 1</b> in the <a href=\"simulator.html?mock=1\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 3</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p4-w3-0\"> <span><a href=\"reading-practice.html\">Reading practice</a> (all passages) and practice bank 87–100; <a href=\"practice.html?set=arg\">arguments set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-1\"> <span><a href=\"practice.html?set=ps\">Problem solving</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-2\"> <span><a href=\"practice.html?set=psm\">select-one-or-more</a>, <a href=\"practice.html?set=ne\">numeric entry</a> and <a href=\"practice.html?set=data\">data analysis</a> sets</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-3\"> <span><a href=\"drills.html\">Drills</a> sets 1–6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-4\"> <span><a href=\"practice-questions.html\">Practice questions</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-5\"> <span>Words S–Z in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-6\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-7\"> <span><b>Mock test 2</b> in the <a href=\"simulator.html?mock=2\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-8\"> <span><b>Mock test 3</b> in the <a href=\"simulator.html?mock=3\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 4</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p4-w4-0\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a>; weak areas only, from My GRE progress</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-1\"> <span><a href=\"planner-and-formulas.html\">Formula sheet</a>: recite it without looking</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-2\"> <span><a href=\"model-essays.html\">Model essays</a> 4–6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-3\"> <span><b>Mock test 4 (hard)</b> in the <a href=\"simulator.html?mock=4\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-4\"> <span><b>ETS POWERPREP Test 2</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time., 5–7 days before your test</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-5\"> <span>The final-week checklist on the <a href=\"planner-and-formulas.html\">planner page</a></span></label></li></ul></div></div><div data-plan=\"8\"><h3>Eight weeks, about 90 minutes a day</h3><p class=\"note\">The standard plan. Six days a week; on day six, a timed mixed set. <span data-gkcount=\"p8-\"></span></p><div class=\"gweek\"><h4>Week 1</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w1-0\"> <span><a href=\"diagnostic.html\">Diagnostic test</a>, then note your weak areas on <a href=\"my-progress.html\">My GRE progress</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-1\"> <span><a href=\"test-overview.html\">Test overview</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-2\"> <span><a href=\"how-to-apply.html\">How to apply</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-3\"> <span><a href=\"foundations.html\">Foundations</a> self-test, and the chapter if you score below 22</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-4\"> <span>Arithmetic 2.1–2.6 in <a href=\"arithmetic.html\">Arithmetic</a>; <a href=\"practice-bank.html\">practice bank</a> 1–8</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-5\"> <span><a href=\"reading-comprehension.html\">Reading comprehension</a> 7.1–7.4; Words A–C in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-6\"> <span><b>ETS POWERPREP Test 1</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time.</span></label></li></ul></div><div class=\"gweek\"><h4>Week 2</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w2-0\"> <span>Arithmetic 2.7 to the end; practice bank 9–15; <a href=\"drills.html\">Drills</a> set 1</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w2-1\"> <span>Reading comprehension 7.5 to the end; <a href=\"reading-practice.html\">Reading practice</a> 1–8</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w2-2\"> <span><a href=\"vocabulary.html\">Vocabulary</a> chapter; Words D–F in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w2-3\"> <span><a href=\"analytical-writing.html\">Analytical Writing</a>; read <a href=\"model-essays.html\">Model essay</a> 1 and outline two prompts</span></label></li></ul></div><div class=\"gweek\"><h4>Week 3</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w3-0\"> <span><a href=\"algebra.html\">Algebra</a> 3.1–3.8; practice bank 16–24</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-1\"> <span><a href=\"text-completion-sentence-equivalence.html\">Text completion and sentence equivalence</a> 8.1–8.4; <a href=\"practice.html?set=tc1\">one-blank set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-2\"> <span>Words G–M in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-3\"> <span><a href=\"word-problems.html\">Word problems</a> 16–41</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-4\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li></ul></div><div class=\"gweek\"><h4>Week 4</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w4-0\"> <span>Algebra 3.9 to the end; practice bank 25–30; <a href=\"practice.html?set=qc\">Quantitative comparison set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-1\"> <span>Text completion 8.5 to the end; practice bank 61–74; <a href=\"practice.html?set=tcn\">two- and three-blank set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-2\"> <span><a href=\"drills.html\">Drills</a> sets 2 and 4</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-3\"> <span><a href=\"practice.html?set=se\">Sentence equivalence set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-4\"> <span><b>Mock test 1</b> in the <a href=\"simulator.html?mock=1\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 5</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w5-0\"> <span><a href=\"geometry.html\">Geometry</a>; practice bank 31–45</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-1\"> <span><a href=\"quantitative-question-types.html\">Quantitative question types and traps</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-2\"> <span>Practice bank 75–86; Words N–R in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-3\"> <span><a href=\"practice.html?set=rc\">Reading comprehension set</a> and <a href=\"practice.html?set=arg\">arguments set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-4\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 6</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w6-0\"> <span><a href=\"data-analysis.html\">Data analysis</a> 5.1–5.8; practice bank 46–60; <a href=\"practice.html?set=data\">data analysis set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-1\"> <span>Word problems 1–15 and 42–50; <a href=\"practice.html?set=ne\">numeric entry set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-2\"> <span><a href=\"reading-practice.html\">Reading practice</a> 9–16; practice bank 87–100</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-3\"> <span><a href=\"drills.html\">Drills</a> sets 5 and 6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-4\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-5\"> <span><b>Mock test 2</b> in the <a href=\"simulator.html?mock=2\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 7</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w7-0\"> <span>Data analysis 5.9 to the end; <a href=\"drills.html\">Drills</a> set 3; <a href=\"practice.html?set=ps\">problem solving</a> and <a href=\"practice.html?set=psm\">select-one-or-more</a> sets</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-1\"> <span><a href=\"practice-questions.html\">Practice questions</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-2\"> <span>Reading practice 17–24; Words S–Z in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-3\"> <span><a href=\"model-essays.html\">Model essays</a> 4–6; an essay with a new instruction</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-4\"> <span><b>Mock test 3</b> in the <a href=\"simulator.html?mock=3\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 8</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w8-0\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a>; weak areas only</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w8-1\"> <span><a href=\"planner-and-formulas.html\">Formula sheet</a> from memory</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w8-2\"> <span><b>Mock test 4 (hard)</b> in the <a href=\"simulator.html?mock=4\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w8-3\"> <span><b>ETS POWERPREP Test 2</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time., 5–7 days before your test</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w8-4\"> <span>The final-week checklist on the <a href=\"planner-and-formulas.html\">planner page</a></span></label></li></ul></div></div><div data-plan=\"12\" hidden><h3>Twelve weeks, about an hour a day</h3><p class=\"note\">For students starting from the basics, or with little time each day. Six days a week. <span data-gkcount=\"p12-\"></span></p><div class=\"gweek\"><h4>Week 1</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w1-0\"> <span><a href=\"diagnostic.html\">Diagnostic test</a>, then note your weak areas on <a href=\"my-progress.html\">My GRE progress</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w1-1\"> <span><a href=\"test-overview.html\">Test overview</a> and <a href=\"how-to-apply.html\">How to apply</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w1-2\"> <span><a href=\"foundations.html\">Foundations</a>: maths part</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w1-3\"> <span>Words A–C in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li></ul></div><div class=\"gweek\"><h4>Week 2</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w2-0\"> <span><a href=\"foundations.html\">Foundations</a>: English part, and the self-test</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w2-1\"> <span><a href=\"vocabulary.html\">Vocabulary</a> chapter; Words D–F in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w2-2\"> <span><b>ETS POWERPREP Test 1</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time.</span></label></li></ul></div><div class=\"gweek\"><h4>Week 3</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w3-0\"> <span><a href=\"arithmetic.html\">Arithmetic</a> 2.1–2.6; <a href=\"practice-bank.html\">practice bank</a> 1–8</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w3-1\"> <span><a href=\"reading-comprehension.html\">Reading comprehension</a> 7.1–7.4</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w3-2\"> <span><a href=\"drills.html\">Drills</a> set 1</span></label></li></ul></div><div class=\"gweek\"><h4>Week 4</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w4-0\"> <span>Arithmetic 2.7 to the end; practice bank 9–15</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w4-1\"> <span>Reading comprehension 7.5 to the end; <a href=\"reading-practice.html\">Reading practice</a> 1–8</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w4-2\"> <span>Words G–M in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li></ul></div><div class=\"gweek\"><h4>Week 5</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w5-0\"> <span><a href=\"algebra.html\">Algebra</a> 3.1–3.8; practice bank 16–24</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w5-1\"> <span><a href=\"text-completion-sentence-equivalence.html\">Text completion and sentence equivalence</a> 8.1–8.4; <a href=\"practice.html?set=tc1\">one-blank set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w5-2\"> <span><a href=\"analytical-writing.html\">Analytical Writing</a>; <a href=\"model-essays.html\">Model essay</a> 1</span></label></li></ul></div><div class=\"gweek\"><h4>Week 6</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w6-0\"> <span>Algebra 3.9 to the end; practice bank 25–30; <a href=\"practice.html?set=qc\">Quantitative comparison set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w6-1\"> <span>Text completion 8.5 to the end; practice bank 61–74; <a href=\"practice.html?set=tcn\">two- and three-blank set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w6-2\"> <span><a href=\"word-problems.html\">Word problems</a> 16–41</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w6-3\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li></ul></div><div class=\"gweek\"><h4>Week 7</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w7-0\"> <span><a href=\"geometry.html\">Geometry</a>; practice bank 31–45</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w7-1\"> <span><a href=\"practice.html?set=se\">Sentence equivalence set</a>; practice bank 75–86</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w7-2\"> <span><a href=\"drills.html\">Drills</a> sets 2 and 4</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w7-3\"> <span><b>Mock test 1</b> in the <a href=\"simulator.html?mock=1\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 8</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w8-0\"> <span><a href=\"quantitative-question-types.html\">Quantitative question types and traps</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w8-1\"> <span><a href=\"practice.html?set=rc\">Reading comprehension set</a> and <a href=\"practice.html?set=arg\">arguments set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w8-2\"> <span>Words N–R in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w8-3\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 9</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w9-0\"> <span><a href=\"data-analysis.html\">Data analysis</a> 5.1–5.8; practice bank 46–60; <a href=\"practice.html?set=data\">data analysis set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-1\"> <span>Word problems 1–15 and 42–50; <a href=\"practice.html?set=ne\">numeric entry set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-2\"> <span><a href=\"reading-practice.html\">Reading practice</a> 9–16; practice bank 87–100</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-3\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-4\"> <span><b>Mock test 2</b> in the <a href=\"simulator.html?mock=2\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 10</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w10-0\"> <span>Data analysis 5.9 to the end; <a href=\"drills.html\">Drills</a> sets 3, 5 and 6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w10-1\"> <span><a href=\"practice.html?set=ps\">Problem solving</a> and <a href=\"practice.html?set=psm\">select-one-or-more</a> sets</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w10-2\"> <span>Words S–Z in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w10-3\"> <span><a href=\"practice-questions.html\">Practice questions</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 11</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w11-0\"> <span>Reading practice 17–24; <a href=\"model-essays.html\">Model essays</a> 2–6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w11-1\"> <span>An essay with a new instruction</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w11-2\"> <span><b>Mock test 3</b> in the <a href=\"simulator.html?mock=3\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w11-3\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 12</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w12-0\"> <span>Weak areas only, from My GRE progress</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-1\"> <span><a href=\"planner-and-formulas.html\">Formula sheet</a> from memory</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-2\"> <span><b>Mock test 4 (hard)</b> in the <a href=\"simulator.html?mock=4\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-3\"> <span><b>ETS POWERPREP Test 2</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time., 5–7 days before your test</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-4\"> <span>The final-week checklist on the <a href=\"planner-and-formulas.html\">planner page</a></span></label></li></ul></div></div></div>ur weeks at about 90 minutes a day, six days a week, covers these notes once and leaves time for official tests.</p>\n<table>\n<thead>\n<tr>\n<th>Week</th>\n<th>Quantitative</th>\n<th>Verbal</th>\n<th>Writing and tests</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Sections 2 and 6</td>\n<td>Section 7; 60–75 new words</td>\n<td>Free POWERPREP Test 1 (untimed, unscored); outline 2 prompts</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Sections 3 and 4</td>\n<td>Section 8; 60–75 new words</td>\n<td>One timed essay</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Section 5</td>\n<td>Mixed timed sets: 12 questions in 18 min</td>\n<td>Two timed essays with different instructions</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Weak topics only</td>\n<td>Weak types; review all words</td>\n<td>Free POWERPREP Test 2 (timed, scored); one final essay</td>\n</tr>\n</tbody>\n</table>\n<p><strong>After each practice set</strong>, write down every miss with its cause: concept, misreading, careless slip or time. Redo it two days later without looking at the solution.</p>\n<h2 id=\"final-checklist\">Final checklist</h2>\n<ul class=\"task-list\">\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-1\">I can recall every formula in sections 2–5 without looking.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-2\">I test 0, negatives and fractions in Quantitative Comparison.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-3\">I use the right base for each percentage.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-4\">I predict a word before reading the Verbal choices.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-5\">I can point to the line that supports each reading answer.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-6\">I can outline an Issue essay in 4 minutes.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-7\">I have taken one full timed test.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-8\">I answer every question, even if I have to guess.</label></p></li>\n</ul>\n<h2 id=\"official-practice\">Official practice</h2>\n<ul>\n<li><p><a href=\"https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html\" target=\"_blank\" rel=\"noopener\">POWERPREP Online</a>: two free tests. Test 1 is untimed and unscored; Test 2 is timed and scored</p></li>\n<li><p><a href=\"https://globalhighered.ets.org/gre-math-review\" target=\"_blank\" rel=\"noopener\">ETS Math Review</a>: all four maths areas</p></li>\n<li><p><a href=\"https://www.ets.org/gre/test-takers/general-test/prepare/content/verbal-reasoning.html\" target=\"_blank\" rel=\"noopener\">ETS Verbal Reasoning samples</a></p></li>\n<li><p><a href=\"https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing.html\" target=\"_blank\" rel=\"noopener\">ETS Analytical Writing samples</a></p></li>\n</ul>\n<p>The topic list and these links come from your GRE Complete Study Guide. The explanations, examples and practice questions were written for these notes.</p>\n<p>Eight-week plan, formula sheet and trackers: <a href=\"planner-and-formulas.html\">Planner and formulas</a></p><h2 id=\"powerprep\">About ETS’s POWERPREP tests</h2><p>ETS offers two free POWERPREP Online practice tests, and further paid POWERPREP PLUS tests, in your ETS account. They use real GRE questions and the real test software, so they give the best estimate of your score. Take them timed: if you take POWERPREP Test 1 under its untimed option, ETS shows no Verbal or Quantitative score. Each test is a fair estimate only the first time you take it, so do not use one up early and then repeat it. The Justujuu mock tests in the simulator give practice marks, not estimated scores. Source: <a href=\"https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html\" rel=\"noopener\" target=\"_blank\">ETS, POWERPREP</a> (checked 28 December 2026).</p>"
+"html": "<h2 id=\"plans\">Study plans: 4, 8 or 12 weeks</h2><div class=\"gplan\"><p>Choose the plan that fits the time you have. Tick each task as you finish it: your ticks are saved on this device and, if you are logged in, with your account. Every plan includes every chapter, every question bank, every practice set, the ten mock tests in the simulator and ETS’s two free POWERPREP tests.</p><div class=\"choice\" role=\"group\" aria-label=\"Plan length\"><button type=\"button\" data-plantab=\"4\" aria-pressed=\"false\">4 weeks</button><button type=\"button\" data-plantab=\"8\" aria-pressed=\"true\">8 weeks</button><button type=\"button\" data-plantab=\"12\" aria-pressed=\"false\">12 weeks</button></div><div data-plan=\"4\" hidden><h3>Four weeks, about 2 hours a day</h3><p class=\"note\">For students with a month and a good base. Six days a week; on day six, a timed mixed set instead of new material. <span data-gkcount=\"p4-\"></span></p><div class=\"gweek\"><h4>Week 1</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p4-w1-0\"> <span><a href=\"diagnostic.html\">Diagnostic test</a>, then note your weak areas on <a href=\"my-progress.html\">My GRE progress</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-1\"> <span><a href=\"test-overview.html\">Test overview</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-2\"> <span><a href=\"how-to-apply.html\">How to apply</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-3\"> <span><a href=\"foundations.html\">Foundations</a> self-test (study the chapter if you score below 22)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-4\"> <span><a href=\"arithmetic.html\">Arithmetic</a> and <a href=\"algebra.html\">Algebra</a>, with <a href=\"practice-bank.html\">practice bank</a> questions 1–30</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-5\"> <span><a href=\"reading-comprehension.html\">Reading comprehension</a> and <a href=\"vocabulary.html\">Vocabulary</a>; Words A–F in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-6\"> <span><a href=\"practice.html?set=qc\">Quantitative comparison set</a> and <a href=\"practice.html?set=rc\">reading comprehension set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-7\"> <span><b>ETS POWERPREP Test 1</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time.</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-8\"> <span><a href=\"analytical-writing.html\">Analytical Writing</a> chapter</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w1-9\"> <span>Verbal banks <a href=\"verbal-bank-1.html\">1</a>, <a href=\"verbal-bank-2.html\">2</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 2</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p4-w2-0\"> <span><a href=\"geometry.html\">Geometry</a> and <a href=\"data-analysis.html\">Data analysis</a>, with practice bank 31–60</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-1\"> <span><a href=\"quantitative-question-types.html\">Quantitative question types and traps</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-2\"> <span><a href=\"word-problems.html\">Word problems and data sets</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-3\"> <span><a href=\"text-completion-sentence-equivalence.html\">Text completion and sentence equivalence</a>, with practice bank 61–86</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-4\"> <span><a href=\"practice.html?set=tc1\">One-blank</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-5\"> <span><a href=\"practice.html?set=tcn\">two- and three-blank</a> and <a href=\"practice.html?set=se\">sentence equivalence</a> sets; Words G–R in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-6\"> <span><a href=\"model-essays.html\">Model essays</a> 1–3; One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-7\"> <span><b>Mock test 1</b> in the <a href=\"simulator.html?mock=1\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-8\"> <span>Data and maths banks <a href=\"data-and-maths-1.html\">1</a>, <a href=\"maths-bank-2.html\">2</a>, <a href=\"data-and-maths-3.html\">3</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-9\"> <span>Verbal banks <a href=\"verbal-bank-3.html\">3</a>, <a href=\"verbal-bank-4.html\">4</a>, <a href=\"verbal-bank-5.html\">5</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w2-10\"> <span><a href=\"critical-reasoning.html\">Critical reasoning and arguments</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 3</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p4-w3-0\"> <span><a href=\"reading-practice.html\">Reading practice</a> (all passages) and practice bank 87–100; <a href=\"practice.html?set=arg\">arguments set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-1\"> <span><a href=\"practice.html?set=ps\">Problem solving</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-2\"> <span><a href=\"practice.html?set=psm\">select-one-or-more</a>, <a href=\"practice.html?set=ne\">numeric entry</a> and <a href=\"practice.html?set=data\">data analysis</a> sets</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-3\"> <span><a href=\"drills.html\">Drills</a> sets 1–6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-4\"> <span><a href=\"practice-questions.html\">Practice questions</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-5\"> <span>Words S–Z in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-6\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-7\"> <span><b>Mock test 2</b> in the <a href=\"simulator.html?mock=2\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-8\"> <span><b>Mock test 3</b> in the <a href=\"simulator.html?mock=3\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-9\"> <span>Data and maths banks <a href=\"data-and-maths-4.html\">4</a>, <a href=\"data-and-maths-5.html\">5</a>, <a href=\"data-and-maths-6.html\">6</a>, <a href=\"data-and-maths-7.html\">7</a>, <a href=\"data-and-maths-8.html\">8</a>, <a href=\"data-and-maths-9.html\">9</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-10\"> <span>Verbal banks <a href=\"verbal-bank-6.html\">6</a>, <a href=\"verbal-bank-7.html\">7</a>, <a href=\"verbal-bank-8.html\">8</a>, <a href=\"verbal-bank-9.html\">9</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w3-11\"> <span><a href=\"hard-maths.html\">Hard maths</a> (for a high Quantitative target)</span></label></li></ul></div><div class=\"gweek\"><h4>Week 4</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p4-w4-0\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a>; weak areas only, from My GRE progress</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-1\"> <span><a href=\"planner-and-formulas.html\">Formula sheet</a>: recite it without looking</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-2\"> <span><a href=\"model-essays.html\">Model essays</a> 4–6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-3\"> <span><b>Mock test 4 (hard)</b> in the <a href=\"simulator.html?mock=4\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-4\"> <span><b>ETS POWERPREP Test 2</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time., 5–7 days before your test</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-5\"> <span>The final-week checklist on the <a href=\"planner-and-formulas.html\">planner page</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p4-w4-6\"> <span>If you have time: <a href=\"simulator.html?mock=5\">Mock test 5</a>, <a href=\"simulator.html?mock=6\">Mock test 6</a>, <a href=\"simulator.html?mock=7\">Mock test 7</a>, <a href=\"simulator.html?mock=8\">Mock test 8</a>, <a href=\"simulator.html?mock=9\">Mock test 9</a>, <a href=\"simulator.html?mock=10\">Mock test 10</a> in the simulator</span></label></li></ul></div></div><div data-plan=\"8\"><h3>Eight weeks, about 90 minutes a day</h3><p class=\"note\">The standard plan. Six days a week; on day six, a timed mixed set. <span data-gkcount=\"p8-\"></span></p><div class=\"gweek\"><h4>Week 1</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w1-0\"> <span><a href=\"diagnostic.html\">Diagnostic test</a>, then note your weak areas on <a href=\"my-progress.html\">My GRE progress</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-1\"> <span><a href=\"test-overview.html\">Test overview</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-2\"> <span><a href=\"how-to-apply.html\">How to apply</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-3\"> <span><a href=\"foundations.html\">Foundations</a> self-test, and the chapter if you score below 22</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-4\"> <span>Arithmetic 2.1–2.6 in <a href=\"arithmetic.html\">Arithmetic</a>; <a href=\"practice-bank.html\">practice bank</a> 1–8</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-5\"> <span><a href=\"reading-comprehension.html\">Reading comprehension</a> 7.1–7.4; Words A–C in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w1-6\"> <span><b>ETS POWERPREP Test 1</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time.</span></label></li></ul></div><div class=\"gweek\"><h4>Week 2</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w2-0\"> <span>Arithmetic 2.7 to the end; practice bank 9–15; <a href=\"drills.html\">Drills</a> set 1</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w2-1\"> <span>Reading comprehension 7.5 to the end; <a href=\"reading-practice.html\">Reading practice</a> 1–8</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w2-2\"> <span><a href=\"vocabulary.html\">Vocabulary</a> chapter; Words D–F in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w2-3\"> <span><a href=\"analytical-writing.html\">Analytical Writing</a>; read <a href=\"model-essays.html\">Model essay</a> 1 and outline two prompts</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w2-4\"> <span>Verbal banks <a href=\"verbal-bank-1.html\">1</a>, <a href=\"verbal-bank-2.html\">2</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 3</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w3-0\"> <span><a href=\"algebra.html\">Algebra</a> 3.1–3.8; practice bank 16–24</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-1\"> <span><a href=\"text-completion-sentence-equivalence.html\">Text completion and sentence equivalence</a> 8.1–8.4; <a href=\"practice.html?set=tc1\">one-blank set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-2\"> <span>Words G–M in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-3\"> <span><a href=\"word-problems.html\">Word problems</a> 16–41</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-4\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-5\"> <span>Data and maths banks <a href=\"data-and-maths-1.html\">1</a>, <a href=\"maths-bank-2.html\">2</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w3-6\"> <span>Verbal banks <a href=\"verbal-bank-3.html\">3</a>, <a href=\"verbal-bank-4.html\">4</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 4</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w4-0\"> <span>Algebra 3.9 to the end; practice bank 25–30; <a href=\"practice.html?set=qc\">Quantitative comparison set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-1\"> <span>Text completion 8.5 to the end; practice bank 61–74; <a href=\"practice.html?set=tcn\">two- and three-blank set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-2\"> <span><a href=\"drills.html\">Drills</a> sets 2 and 4</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-3\"> <span><a href=\"practice.html?set=se\">Sentence equivalence set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-4\"> <span><b>Mock test 1</b> in the <a href=\"simulator.html?mock=1\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-5\"> <span><a href=\"critical-reasoning.html\">Critical reasoning and arguments</a>, questions 1–30</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w4-6\"> <span>Data and maths banks <a href=\"data-and-maths-3.html\">3</a>, <a href=\"data-and-maths-4.html\">4</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 5</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w5-0\"> <span><a href=\"geometry.html\">Geometry</a>; practice bank 31–45</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-1\"> <span><a href=\"quantitative-question-types.html\">Quantitative question types and traps</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-2\"> <span>Practice bank 75–86; Words N–R in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-3\"> <span><a href=\"practice.html?set=rc\">Reading comprehension set</a> and <a href=\"practice.html?set=arg\">arguments set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-4\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-5\"> <span>Verbal banks <a href=\"verbal-bank-5.html\">5</a>, <a href=\"verbal-bank-6.html\">6</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-6\"> <span>Data and maths banks <a href=\"data-and-maths-5.html\">5</a>, <a href=\"data-and-maths-6.html\">6</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w5-7\"> <span><b>Mock test 5</b> in the <a href=\"simulator.html?mock=5\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 6</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w6-0\"> <span><a href=\"data-analysis.html\">Data analysis</a> 5.1–5.8; practice bank 46–60; <a href=\"practice.html?set=data\">data analysis set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-1\"> <span>Word problems 1–15 and 42–50; <a href=\"practice.html?set=ne\">numeric entry set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-2\"> <span><a href=\"reading-practice.html\">Reading practice</a> 9–16; practice bank 87–100</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-3\"> <span><a href=\"drills.html\">Drills</a> sets 5 and 6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-4\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-5\"> <span><b>Mock test 2</b> in the <a href=\"simulator.html?mock=2\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-6\"> <span><a href=\"critical-reasoning.html\">Critical reasoning and arguments</a>, questions 31 to the end</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-7\"> <span>Data and maths banks <a href=\"data-and-maths-7.html\">7</a>, <a href=\"data-and-maths-8.html\">8</a>, <a href=\"data-and-maths-9.html\">9</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w6-8\"> <span><b>Mock test 6</b> in the <a href=\"simulator.html?mock=6\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 7</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w7-0\"> <span>Data analysis 5.9 to the end; <a href=\"drills.html\">Drills</a> set 3; <a href=\"practice.html?set=ps\">problem solving</a> and <a href=\"practice.html?set=psm\">select-one-or-more</a> sets</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-1\"> <span><a href=\"practice-questions.html\">Practice questions</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-2\"> <span>Reading practice 17–24; Words S–Z in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-3\"> <span><a href=\"model-essays.html\">Model essays</a> 4–6; an essay with a new instruction</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-4\"> <span><b>Mock test 3</b> in the <a href=\"simulator.html?mock=3\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-5\"> <span>Verbal banks <a href=\"verbal-bank-7.html\">7</a>, <a href=\"verbal-bank-8.html\">8</a>, <a href=\"verbal-bank-9.html\">9</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-6\"> <span><a href=\"hard-maths.html\">Hard maths</a> (for a high Quantitative target)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-7\"> <span><b>Mock test 7</b> in the <a href=\"simulator.html?mock=7\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w7-8\"> <span><b>Mock test 8</b> in the <a href=\"simulator.html?mock=8\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 8</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p8-w8-0\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a>; weak areas only</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w8-1\"> <span><a href=\"planner-and-formulas.html\">Formula sheet</a> from memory</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w8-2\"> <span><b>Mock test 4 (hard)</b> in the <a href=\"simulator.html?mock=4\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w8-3\"> <span><b>ETS POWERPREP Test 2</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time., 5–7 days before your test</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w8-4\"> <span>The final-week checklist on the <a href=\"planner-and-formulas.html\">planner page</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p8-w8-5\"> <span>If you have time: <a href=\"simulator.html?mock=9\">Mock test 9</a>, <a href=\"simulator.html?mock=10\">Mock test 10</a> in the simulator</span></label></li></ul></div></div><div data-plan=\"12\" hidden><h3>Twelve weeks, about an hour a day</h3><p class=\"note\">For students starting from the basics, or with little time each day. Six days a week. <span data-gkcount=\"p12-\"></span></p><div class=\"gweek\"><h4>Week 1</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w1-0\"> <span><a href=\"diagnostic.html\">Diagnostic test</a>, then note your weak areas on <a href=\"my-progress.html\">My GRE progress</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w1-1\"> <span><a href=\"test-overview.html\">Test overview</a> and <a href=\"how-to-apply.html\">How to apply</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w1-2\"> <span><a href=\"foundations.html\">Foundations</a>: maths part</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w1-3\"> <span>Words A–C in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li></ul></div><div class=\"gweek\"><h4>Week 2</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w2-0\"> <span><a href=\"foundations.html\">Foundations</a>: English part, and the self-test</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w2-1\"> <span><a href=\"vocabulary.html\">Vocabulary</a> chapter; Words D–F in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w2-2\"> <span><b>ETS POWERPREP Test 1</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time.</span></label></li></ul></div><div class=\"gweek\"><h4>Week 3</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w3-0\"> <span><a href=\"arithmetic.html\">Arithmetic</a> 2.1–2.6; <a href=\"practice-bank.html\">practice bank</a> 1–8</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w3-1\"> <span><a href=\"reading-comprehension.html\">Reading comprehension</a> 7.1–7.4</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w3-2\"> <span><a href=\"drills.html\">Drills</a> set 1</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w3-3\"> <span>Verbal banks <a href=\"verbal-bank-1.html\">1</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 4</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w4-0\"> <span>Arithmetic 2.7 to the end; practice bank 9–15</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w4-1\"> <span>Reading comprehension 7.5 to the end; <a href=\"reading-practice.html\">Reading practice</a> 1–8</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w4-2\"> <span>Words G–M in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w4-3\"> <span>Verbal banks <a href=\"verbal-bank-2.html\">2</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w4-4\"> <span>Data and maths banks <a href=\"data-and-maths-1.html\">1</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 5</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w5-0\"> <span><a href=\"algebra.html\">Algebra</a> 3.1–3.8; practice bank 16–24</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w5-1\"> <span><a href=\"text-completion-sentence-equivalence.html\">Text completion and sentence equivalence</a> 8.1–8.4; <a href=\"practice.html?set=tc1\">one-blank set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w5-2\"> <span><a href=\"analytical-writing.html\">Analytical Writing</a>; <a href=\"model-essays.html\">Model essay</a> 1</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w5-3\"> <span>Verbal banks <a href=\"verbal-bank-3.html\">3</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w5-4\"> <span>Data and maths banks <a href=\"maths-bank-2.html\">2</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 6</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w6-0\"> <span>Algebra 3.9 to the end; practice bank 25–30; <a href=\"practice.html?set=qc\">Quantitative comparison set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w6-1\"> <span>Text completion 8.5 to the end; practice bank 61–74; <a href=\"practice.html?set=tcn\">two- and three-blank set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w6-2\"> <span><a href=\"word-problems.html\">Word problems</a> 16–41</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w6-3\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w6-4\"> <span>Verbal banks <a href=\"verbal-bank-4.html\">4</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w6-5\"> <span>Data and maths banks <a href=\"data-and-maths-3.html\">3</a>, <a href=\"data-and-maths-4.html\">4</a></span></label></li></ul></div><div class=\"gweek\"><h4>Week 7</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w7-0\"> <span><a href=\"geometry.html\">Geometry</a>; practice bank 31–45</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w7-1\"> <span><a href=\"practice.html?set=se\">Sentence equivalence set</a>; practice bank 75–86</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w7-2\"> <span><a href=\"drills.html\">Drills</a> sets 2 and 4</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w7-3\"> <span><b>Mock test 1</b> in the <a href=\"simulator.html?mock=1\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w7-4\"> <span>Verbal banks <a href=\"verbal-bank-5.html\">5</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w7-5\"> <span><a href=\"critical-reasoning.html\">Critical reasoning and arguments</a>, questions 1–30</span></label></li></ul></div><div class=\"gweek\"><h4>Week 8</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w8-0\"> <span><a href=\"quantitative-question-types.html\">Quantitative question types and traps</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w8-1\"> <span><a href=\"practice.html?set=rc\">Reading comprehension set</a> and <a href=\"practice.html?set=arg\">arguments set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w8-2\"> <span>Words N–R in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w8-3\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w8-4\"> <span>Verbal banks <a href=\"verbal-bank-6.html\">6</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w8-5\"> <span>Data and maths banks <a href=\"data-and-maths-5.html\">5</a>, <a href=\"data-and-maths-6.html\">6</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w8-6\"> <span><b>Mock test 5</b> in the <a href=\"simulator.html?mock=5\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 9</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w9-0\"> <span><a href=\"data-analysis.html\">Data analysis</a> 5.1–5.8; practice bank 46–60; <a href=\"practice.html?set=data\">data analysis set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-1\"> <span>Word problems 1–15 and 42–50; <a href=\"practice.html?set=ne\">numeric entry set</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-2\"> <span><a href=\"reading-practice.html\">Reading practice</a> 9–16; practice bank 87–100</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-3\"> <span>One timed essay in the <a href=\"writing.html\">writing studio</a>; score it against the six levels</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-4\"> <span><b>Mock test 2</b> in the <a href=\"simulator.html?mock=2\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-5\"> <span>Verbal banks <a href=\"verbal-bank-7.html\">7</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-6\"> <span>Data and maths banks <a href=\"data-and-maths-7.html\">7</a>, <a href=\"data-and-maths-8.html\">8</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-7\"> <span><a href=\"critical-reasoning.html\">Critical reasoning and arguments</a>, questions 31 to the end</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w9-8\"> <span><b>Mock test 6</b> in the <a href=\"simulator.html?mock=6\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 10</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w10-0\"> <span>Data analysis 5.9 to the end; <a href=\"drills.html\">Drills</a> sets 3, 5 and 6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w10-1\"> <span><a href=\"practice.html?set=ps\">Problem solving</a> and <a href=\"practice.html?set=psm\">select-one-or-more</a> sets</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w10-2\"> <span>Words S–Z in the <a href=\"vocabulary-bank.html\">vocabulary bank</a> (and their <a href=\"../mcqs/gre-practice.html\">meaning tests</a>)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w10-3\"> <span><a href=\"practice-questions.html\">Practice questions</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w10-4\"> <span>Verbal banks <a href=\"verbal-bank-8.html\">8</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w10-5\"> <span>Data and maths banks <a href=\"data-and-maths-9.html\">9</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w10-6\"> <span><b>Mock test 7</b> in the <a href=\"simulator.html?mock=7\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 11</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w11-0\"> <span>Reading practice 17–24; <a href=\"model-essays.html\">Model essays</a> 2–6</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w11-1\"> <span>An essay with a new instruction</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w11-2\"> <span><b>Mock test 3</b> in the <a href=\"simulator.html?mock=3\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w11-3\"> <span>Redo <a href=\"practice.html?set=miss\">My mistakes</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w11-4\"> <span>Verbal banks <a href=\"verbal-bank-9.html\">9</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w11-5\"> <span><a href=\"hard-maths.html\">Hard maths</a> (for a high Quantitative target)</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w11-6\"> <span><b>Mock test 8</b> in the <a href=\"simulator.html?mock=8\">simulator</a>, all five sections at once</span></label></li></ul></div><div class=\"gweek\"><h4>Week 12</h4><ul class=\"gtasks\"><li><label><input type=\"checkbox\" data-gk=\"p12-w12-0\"> <span>Weak areas only, from My GRE progress</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-1\"> <span><a href=\"planner-and-formulas.html\">Formula sheet</a> from memory</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-2\"> <span><b>Mock test 4 (hard)</b> in the <a href=\"simulator.html?mock=4\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-3\"> <span><b>ETS POWERPREP Test 2</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time., 5–7 days before your test</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-4\"> <span>The final-week checklist on the <a href=\"planner-and-formulas.html\">planner page</a></span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-5\"> <span><b>Mock test 9</b> in the <a href=\"simulator.html?mock=9\">simulator</a>, all five sections at once</span></label></li><li><label><input type=\"checkbox\" data-gk=\"p12-w12-6\"> <span><b>Mock test 10</b> in the <a href=\"simulator.html?mock=10\">simulator</a>, all five sections at once</span></label></li></ul></div></div></div>ur weeks at about 90 minutes a day, six days a week, covers these notes once and leaves time for official tests.</p>\n<table>\n<thead>\n<tr>\n<th>Week</th>\n<th>Quantitative</th>\n<th>Verbal</th>\n<th>Writing and tests</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Sections 2 and 6</td>\n<td>Section 7; 60–75 new words</td>\n<td>Free POWERPREP Test 1 (untimed, unscored); outline 2 prompts</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Sections 3 and 4</td>\n<td>Section 8; 60–75 new words</td>\n<td>One timed essay</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Section 5</td>\n<td>Mixed timed sets: 12 questions in 18 min</td>\n<td>Two timed essays with different instructions</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Weak topics only</td>\n<td>Weak types; review all words</td>\n<td>Free POWERPREP Test 2 (timed, scored); one final essay</td>\n</tr>\n</tbody>\n</table>\n<p><strong>After each practice set</strong>, write down every miss with its cause: concept, misreading, careless slip or time. Redo it two days later without looking at the solution.</p>\n<h2 id=\"final-checklist\">Final checklist</h2>\n<ul class=\"task-list\">\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-1\">I can recall every formula in sections 2–5 without looking.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-2\">I test 0, negatives and fractions in Quantitative Comparison.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-3\">I use the right base for each percentage.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-4\">I predict a word before reading the Verbal choices.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-5\">I can point to the line that supports each reading answer.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-6\">I can outline an Issue essay in 4 minutes.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-7\">I have taken one full timed test.</label></p></li>\n<li><p><label><input type=\"checkbox\" data-gk=\"chk-8\">I answer every question, even if I have to guess.</label></p></li>\n</ul>\n<h2 id=\"official-practice\">Official practice</h2>\n<ul>\n<li><p><a href=\"https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html\" target=\"_blank\" rel=\"noopener\">POWERPREP Online</a>: two free tests. Test 1 is untimed and unscored; Test 2 is timed and scored</p></li>\n<li><p><a href=\"https://globalhighered.ets.org/gre-math-review\" target=\"_blank\" rel=\"noopener\">ETS Math Review</a>: all four maths areas</p></li>\n<li><p><a href=\"https://www.ets.org/gre/test-takers/general-test/prepare/content/verbal-reasoning.html\" target=\"_blank\" rel=\"noopener\">ETS Verbal Reasoning samples</a></p></li>\n<li><p><a href=\"https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing.html\" target=\"_blank\" rel=\"noopener\">ETS Analytical Writing samples</a></p></li>\n</ul>\n<p>The topic list and these links come from your GRE Complete Study Guide. The explanations, examples and practice questions were written for these notes.</p>\n<p>Eight-week plan, formula sheet and trackers: <a href=\"planner-and-formulas.html\">Planner and formulas</a></p><h2 id=\"powerprep\">About ETS’s POWERPREP tests</h2><p>ETS offers two free POWERPREP Online practice tests, and further paid POWERPREP PLUS tests, in your ETS account. They use real GRE questions and the real test software, so they give the best estimate of your score. Take them timed: if you take POWERPREP Test 1 under its untimed option, ETS shows no Verbal or Quantitative score. Each test is a fair estimate only the first time you take it, so do not use one up early and then repeat it. The Justujuu mock tests in the simulator give practice marks, not estimated scores. Source: <a href=\"https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html\" rel=\"noopener\" target=\"_blank\">ETS, POWERPREP</a> (checked 28 December 2026).</p>"
 },
 {
 "slug": "foundations",
@@ -7562,34 +7562,6 @@
 },
 {
 "kind": "ps",
-"q": "A car drives from town X to town Y at 45 km/h and returns along the same road at 30 km/h. What is its average speed for the whole trip, in km/h?",
-"o": [
-"35",
-"36",
-"37",
-"75/2",
-"38"
-],
-"a": 1,
-"ex": "Let the distance be d. Time = d/45 + d/30. Average speed = 2d ÷ (d/45 + d/30) = 2 × 45 × 30/(45 + 30) = 36. It is less than 75/2, the average of the two speeds, because the car spends longer at the slower speed.",
-"src": "Justujuu practice, computed (avg speed 5)"
-},
-{
-"kind": "ps",
-"q": "A car drives from town X to town Y at 90 km/h and returns along the same road at 45 km/h. What is its average speed for the whole trip, in km/h?",
-"o": [
-"59",
-"60",
-"61",
-"62",
-"135/2"
-],
-"a": 1,
-"ex": "Let the distance be d. Time = d/90 + d/45. Average speed = 2d ÷ (d/90 + d/45) = 2 × 90 × 45/(90 + 45) = 60. It is less than 135/2, the average of the two speeds, because the car spends longer at the slower speed.",
-"src": "Justujuu practice, computed (avg speed 6)"
-},
-{
-"kind": "ps",
 "q": "A car drives from town X to town Y at 60 km/h and returns along the same road at 30 km/h. What is its average speed for the whole trip, in km/h?",
 "o": [
 "39",
@@ -8063,34 +8035,6 @@
 "ex": "(x + y)² = x² + 2xy + y², so x² + y² = 17² − 2 × 72 = 289 − 144 = 145. Compare with 144.",
 "fixo": 1,
 "src": "Justujuu practice, computed (qc sum sq 2)"
-},
-{
-"kind": "qc",
-"q": "Compare the two quantities. Given x + y = 17 and xy = 72.\nQuantity A: x² + y²\nQuantity B: 145",
-"o": [
-"Quantity A is greater.",
-"Quantity B is greater.",
-"The two quantities are equal.",
-"The relationship cannot be determined from the information given."
-],
-"a": 2,
-"ex": "(x + y)² = x² + 2xy + y², so x² + y² = 17² − 2 × 72 = 289 − 144 = 145. Compare with 145.",
-"fixo": 1,
-"src": "Justujuu practice, computed (qc sum sq 3)"
-},
-{
-"kind": "qc",
-"q": "Compare the two quantities. Given x + y = 10 and xy = 21.\nQuantity A: x² + y²\nQuantity B: 57",
-"o": [
-"Quantity A is greater.",
-"Quantity B is greater.",
-"The two quantities are equal.",
-"The relationship cannot be determined from the information given."
-],
-"a": 0,
-"ex": "(x + y)² = x² + 2xy + y², so x² + y² = 10² − 2 × 21 = 100 − 42 = 58. Compare with 57.",
-"fixo": 1,
-"src": "Justujuu practice, computed (qc sum sq 4)"
 },
 {
 "kind": "qc",
@@ -34689,7 +34633,8 @@
 "ex": "Factorise: 360 = 2³ × 3² × 5¹. Add 1 to each exponent: 4, 3, 2. Multiply: 4 × 3 × 2 = 24.",
 "src": "Practice bank, question 1",
 "lv": 2,
-"id": "G5E85D3C82"
+"id": "G5E85D3C82",
+"fam": "b2409b"
 },
 {
 "t": "ne",
@@ -34711,7 +34656,8 @@
 "ex": "Units digits of powers of 7 repeat: 7, 9, 3, 1. The cycle has length 4, and 50 = 4 × 12 + 2. Take the 2nd in the cycle: 9.",
 "src": "Practice bank, question 3",
 "lv": 2,
-"id": "G8AFF7ED73"
+"id": "G8AFF7ED73",
+"fam": "7faa87"
 },
 {
 "t": "ne",
@@ -34768,7 +34714,8 @@
 "ex": ": 14. Make b the same in both ratios. a : b = 9 : 12 and b : c = 12 : 14. So a : c = 9 : 14.",
 "src": "Practice bank, question 8",
 "lv": 2,
-"id": "G8185C8D65"
+"id": "G8185C8D65",
+"fam": "5a06cd"
 },
 {
 "t": "ne",
@@ -34922,7 +34869,8 @@
 "ex": "Work from the inside. g(2) = 4 − 3 = 1. Then f(1) = 2 + 1 = 3.",
 "src": "Practice bank, question 21",
 "lv": 2,
-"id": "GAC342CCA1"
+"id": "GAC342CCA1",
+"fam": "d75a64"
 },
 {
 "t": "ne",
@@ -34965,7 +34913,8 @@
 "ex": "x² + y² = (x + y)² − 2xy = 100 − 42 = 58.",
 "src": "Practice bank, question 24",
 "lv": 2,
-"id": "G3E28076FB"
+"id": "G3E28076FB",
+"fam": "352c06"
 },
 {
 "t": "qc",
@@ -35921,7 +35870,8 @@
 "ex": "One explanation, then Yet and another.",
 "src": "Practice bank, question 87",
 "lv": 2,
-"id": "G5A93B04D7"
+"id": "G5A93B04D7",
+"fam": "4a840c"
 },
 {
 "t": "ma",
@@ -36719,7 +36669,8 @@
 "ex": "“Warning” is questioned, then “a more modest explanation” is offered.",
 "src": "Reading practice, question 1",
 "lv": 2,
-"id": "G3C4CFF9F7"
+"id": "G3C4CFF9F7",
+"fam": "4a840c"
 },
 {
 "t": "mc",
@@ -37225,7 +37176,8 @@
 "ex": "0.09 against 0.027.",
 "src": "Drills, question 21",
 "lv": 2,
-"id": "GB7085EFF0"
+"id": "GB7085EFF0",
+"fam": "6d43ca"
 },
 {
 "t": "qc",
@@ -37288,7 +37240,8 @@
 "ex": "36/84 against 35/84.",
 "src": "Drills, question 24",
 "lv": 2,
-"id": "GBE6632035"
+"id": "GBE6632035",
+"fam": "d7a798"
 },
 {
 "t": "qc",
@@ -37498,7 +37451,8 @@
 "ex": "4²⁰ = 2⁴⁰.",
 "src": "Drills, question 34",
 "lv": 2,
-"id": "G803CE6C5A"
+"id": "G803CE6C5A",
+"fam": "6d43ca"
 },
 {
 "t": "qc",
@@ -38566,7 +38520,8 @@
 "ex": "Only 300,000 lies in the 10% band. 10% of that is 30,000. Taking 10% of the whole income gives 80,000.",
 "src": "Data and maths bank 1, question 11",
 "lv": 1,
-"id": "GF3904B20B"
+"id": "GF3904B20B",
+"fam": "ab4140"
 },
 {
 "t": "mc",
@@ -38587,7 +38542,8 @@
 "ex": "The second band is full: 10% of 500,000 = 50,000. The third holds 500,000: 20% is 100,000. The total is 150,000.",
 "src": "Data and maths bank 1, question 12",
 "lv": 2,
-"id": "G669E4832E"
+"id": "G669E4832E",
+"fam": "ab4140"
 },
 {
 "t": "mc",
@@ -44781,7 +44737,8 @@
 "ex": "12 of 80 is 15%. If 60 fish are 15% of the lake, there are 60/0.15 = 400.",
 "src": "Data and maths 9, question 26",
 "lv": 2,
-"id": "GD682CE2EC"
+"id": "GD682CE2EC",
+"fam": "e97b16"
 },
 {
 "t": "ne",
@@ -44793,7 +44750,8 @@
 "ex": "8 of 100 is 8%, and 50/0.08 = 625.",
 "src": "Data and maths 9, question 27",
 "lv": 2,
-"id": "GCD0A9FA3A"
+"id": "GCD0A9FA3A",
+"fam": "e97b16"
 },
 {
 "t": "mc",
@@ -47852,7 +47810,8 @@
 "ex": "“A more careful statement is needed” begins the limit. “This does not make the placebo unimportant” begins the second part.",
 "src": "Verbal bank 1, question 91",
 "lv": 2,
-"id": "GCE04391D7"
+"id": "GCE04391D7",
+"fam": "4a840c"
 },
 {
 "t": "mc",
@@ -49496,7 +49455,8 @@
 "ex": "“That is nearly right. But …” introduces a limit on the common summary.",
 "src": "Verbal bank 2, question 63",
 "lv": 2,
-"id": "GFFDB9F8AB"
+"id": "GFFDB9F8AB",
+"fam": "ad1329"
 },
 {
 "t": "mc",
@@ -49684,7 +49644,8 @@
 "ex": "The “law” is questioned, and the last sentence offers a better question: “for whom, and when”.",
 "src": "Verbal bank 2, question 72",
 "lv": 2,
-"id": "G2EF03955F"
+"id": "G2EF03955F",
+"fam": "4a840c"
 },
 {
 "t": "mc",
@@ -50957,7 +50918,8 @@
 "ex": "“Have misread them” introduces the correction. The author accepts the results and limits what follows from them.",
 "src": "Verbal bank 3, question 53",
 "lv": 2,
-"id": "GA4E1A14E5"
+"id": "GA4E1A14E5",
+"fam": "ad1329"
 },
 {
 "t": "mc",
@@ -52516,7 +52478,8 @@
 "ex": "“Ecologists have grown more cautious” begins a series of complications. The author does not deny that the wolves had an effect.",
 "src": "Verbal bank 4, question 64",
 "lv": 2,
-"id": "G9488B145A"
+"id": "G9488B145A",
+"fam": "4a840c"
 },
 {
 "t": "mc",
@@ -54110,7 +54073,8 @@
 "ex": "The first paragraph states the old belief. The second explains that learning from one species protects both. Birds are said to learn to avoid monarchs, so the second statement is contradicted.",
 "src": "Verbal bank 5, question 63",
 "lv": 2,
-"id": "G944BE0990"
+"id": "G944BE0990",
+"fam": "13fd32"
 },
 {
 "t": "mc",
@@ -54282,7 +54246,8 @@
 "ex": "The first is stated in the comparison with English. The second follows from the trials in which the shades fell on opposite sides of the line between the words. The passage speaks of speed and says nothing about errors.",
 "src": "Verbal bank 5, question 71",
 "lv": 2,
-"id": "G89A560D08"
+"id": "G89A560D08",
+"fam": "d5d5f5"
 },
 {
 "t": "mc",
@@ -55747,7 +55712,8 @@
 "ex": "The passage does not say who received the money.",
 "src": "Verbal bank 6, question 71",
 "lv": 2,
-"id": "G13B4310B3"
+"id": "G13B4310B3",
+"fam": "d5d5f5"
 },
 {
 "t": "mc",
@@ -57236,7 +57202,8 @@
 "ex": "Both are in the second paragraph. The passage gives no reason to think that dim light itself helped.",
 "src": "Verbal bank 7, question 71",
 "lv": 2,
-"id": "G183AF050E"
+"id": "G183AF050E",
+"fam": "13fd32"
 },
 {
 "t": "mc",
@@ -60267,7 +60234,8 @@
 "ex": "The third is contradicted: experts who speak with greater confidence often do worse.",
 "src": "Verbal bank 9, question 66",
 "lv": 2,
-"id": "G48EE16435"
+"id": "G48EE16435",
+"fam": "d5d5f5"
 },
 {
 "t": "mc",
@@ -60620,7 +60588,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (percent of 1)",
-"id": "GA30C313B9"
+"id": "GA30C313B9",
+"fam": "ac16f7"
 },
 {
 "t": "ne",
@@ -60631,7 +60600,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (percent of 2)",
-"id": "GE03CCC7B6"
+"id": "GE03CCC7B6",
+"fam": "ac16f7"
 },
 {
 "t": "ne",
@@ -60642,7 +60612,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (percent of 3)",
-"id": "G5FFFED627"
+"id": "G5FFFED627",
+"fam": "ac16f7"
 },
 {
 "t": "ne",
@@ -60653,7 +60624,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (percent of 4)",
-"id": "G07AEA2C37"
+"id": "G07AEA2C37",
+"fam": "ac16f7"
 },
 {
 "t": "ne",
@@ -60664,7 +60636,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (percent of 5)",
-"id": "G3BDF113CC"
+"id": "G3BDF113CC",
+"fam": "ac16f7"
 },
 {
 "t": "ne",
@@ -60675,7 +60648,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (percent of 6)",
-"id": "GAB8D0AF63"
+"id": "GAB8D0AF63",
+"fam": "ac16f7"
 },
 {
 "t": "ne",
@@ -60686,7 +60660,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (percent of 7)",
-"id": "GC43F3AECB"
+"id": "GC43F3AECB",
+"fam": "ac16f7"
 },
 {
 "t": "mc",
@@ -60706,7 +60681,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (successive 1)",
-"id": "GAF5017534"
+"id": "GAF5017534",
+"fam": "dbf4b0"
 },
 {
 "t": "mc",
@@ -60726,7 +60702,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (successive 2)",
-"id": "G459DF790E"
+"id": "G459DF790E",
+"fam": "f7ac94"
 },
 {
 "t": "mc",
@@ -60746,7 +60723,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (successive 3)",
-"id": "G214FBE63B"
+"id": "G214FBE63B",
+"fam": "f7ac94"
 },
 {
 "t": "mc",
@@ -60766,7 +60744,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (successive 4)",
-"id": "GF1BCDDF05"
+"id": "GF1BCDDF05",
+"fam": "f7ac94"
 },
 {
 "t": "mc",
@@ -60786,7 +60765,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (successive 5)",
-"id": "GEBA1442AA"
+"id": "GEBA1442AA",
+"fam": "dbf4b0"
 },
 {
 "t": "mc",
@@ -60806,7 +60786,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (successive 6)",
-"id": "G9146C53C3"
+"id": "G9146C53C3",
+"fam": "dbf4b0"
 },
 {
 "t": "mc",
@@ -60826,7 +60807,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (successive 7)",
-"id": "G0E26D7A08"
+"id": "G0E26D7A08",
+"fam": "f7ac94"
 },
 {
 "t": "mc",
@@ -60846,7 +60828,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (successive 8)",
-"id": "GD80368244"
+"id": "GD80368244",
+"fam": "dbf4b0"
 },
 {
 "t": "mc",
@@ -60866,7 +60849,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (reverse percent 1)",
-"id": "GD9278C651"
+"id": "GD9278C651",
+"fam": "40da06"
 },
 {
 "t": "mc",
@@ -60886,7 +60870,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (reverse percent 2)",
-"id": "GA67FFDBDB"
+"id": "GA67FFDBDB",
+"fam": "40da06"
 },
 {
 "t": "mc",
@@ -60906,7 +60891,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (reverse percent 3)",
-"id": "G2D0C96576"
+"id": "G2D0C96576",
+"fam": "40da06"
 },
 {
 "t": "mc",
@@ -60926,7 +60912,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (reverse percent 4)",
-"id": "GF9679FA5F"
+"id": "GF9679FA5F",
+"fam": "40da06"
 },
 {
 "t": "mc",
@@ -60946,7 +60933,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (reverse percent 5)",
-"id": "G046826140"
+"id": "G046826140",
+"fam": "40da06"
 },
 {
 "t": "mc",
@@ -60966,7 +60954,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (reverse percent 6)",
-"id": "G16B8C026C"
+"id": "G16B8C026C",
+"fam": "40da06"
 },
 {
 "t": "mc",
@@ -60986,7 +60975,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (reverse percent 7)",
-"id": "G97A3B452D"
+"id": "G97A3B452D",
+"fam": "40da06"
 },
 {
 "t": "mc",
@@ -61006,7 +60996,8 @@
 "lv": 2,
 "ex": "Make b the same in both ratios. Multiply the first by 4 and the second by 5: a : b = 28 : 20 and b : c = 20 : 35. So a : c = 28 : 35 = 4 : 5.",
 "src": "Justujuu practice, computed (ratio chain 1)",
-"id": "G9712C255A"
+"id": "G9712C255A",
+"fam": "5a06cd"
 },
 {
 "t": "mc",
@@ -61026,7 +61017,8 @@
 "lv": 2,
 "ex": "Make b the same in both ratios. Multiply the first by 3 and the second by 5: a : b = 12 : 15 and b : c = 15 : 10. So a : c = 12 : 10 = 6 : 5.",
 "src": "Justujuu practice, computed (ratio chain 2)",
-"id": "G819A1EA06"
+"id": "G819A1EA06",
+"fam": "5a06cd"
 },
 {
 "t": "mc",
@@ -61046,7 +61038,8 @@
 "lv": 2,
 "ex": "Make b the same in both ratios. Multiply the first by 6 and the second by 4: a : b = 18 : 24 and b : c = 24 : 28. So a : c = 18 : 28 = 9 : 14.",
 "src": "Justujuu practice, computed (ratio chain 3)",
-"id": "G9411CC4A9"
+"id": "G9411CC4A9",
+"fam": "5a06cd"
 },
 {
 "t": "mc",
@@ -61066,7 +61059,8 @@
 "lv": 2,
 "ex": "Make b the same in both ratios. Multiply the first by 2 and the second by 3: a : b = 8 : 6 and b : c = 6 : 9. So a : c = 8 : 9 = 8 : 9.",
 "src": "Justujuu practice, computed (ratio chain 4)",
-"id": "G261C27299"
+"id": "G261C27299",
+"fam": "5a06cd"
 },
 {
 "t": "mc",
@@ -61086,7 +61080,8 @@
 "lv": 2,
 "ex": "Make b the same in both ratios. Multiply the first by 5 and the second by 4: a : b = 15 : 20 and b : c = 20 : 16. So a : c = 15 : 16 = 15 : 16.",
 "src": "Justujuu practice, computed (ratio chain 5)",
-"id": "G8CAEB6BE5"
+"id": "G8CAEB6BE5",
+"fam": "5a06cd"
 },
 {
 "t": "mc",
@@ -61106,7 +61101,8 @@
 "lv": 2,
 "ex": "Make b the same in both ratios. Multiply the first by 5 and the second by 7: a : b = 25 : 35 and b : c = 35 : 49. So a : c = 25 : 49 = 25 : 49.",
 "src": "Justujuu practice, computed (ratio chain 6)",
-"id": "G919DD9EFC"
+"id": "G919DD9EFC",
+"fam": "5a06cd"
 },
 {
 "t": "mc",
@@ -61126,7 +61122,8 @@
 "lv": 2,
 "ex": "Make b the same in both ratios. Multiply the first by 7 and the second by 5: a : b = 42 : 35 and b : c = 35 : 20. So a : c = 42 : 20 = 21 : 10.",
 "src": "Justujuu practice, computed (ratio chain 7)",
-"id": "G5DD3B322E"
+"id": "G5DD3B322E",
+"fam": "5a06cd"
 },
 {
 "t": "ne",
@@ -61137,7 +61134,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (work together 1)",
-"id": "G9711EB93D"
+"id": "G9711EB93D",
+"fam": "4e2df5"
 },
 {
 "t": "ne",
@@ -61148,7 +61146,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (work together 2)",
-"id": "G90D950B52"
+"id": "G90D950B52",
+"fam": "4e2df5"
 },
 {
 "t": "ne",
@@ -61159,7 +61158,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (work together 3)",
-"id": "GB0E17705E"
+"id": "GB0E17705E",
+"fam": "4e2df5"
 },
 {
 "t": "ne",
@@ -61170,7 +61170,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (work together 4)",
-"id": "G86B32E800"
+"id": "G86B32E800",
+"fam": "4e2df5"
 },
 {
 "t": "ne",
@@ -61181,7 +61182,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (work together 5)",
-"id": "G12104A514"
+"id": "G12104A514",
+"fam": "4e2df5"
 },
 {
 "t": "ne",
@@ -61192,7 +61194,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (work together 6)",
-"id": "G6016A7ED3"
+"id": "G6016A7ED3",
+"fam": "4e2df5"
 },
 {
 "t": "ne",
@@ -61203,7 +61206,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (work together 7)",
-"id": "G9458FBA96"
+"id": "G9458FBA96",
+"fam": "4e2df5"
 },
 {
 "t": "ne",
@@ -61214,7 +61218,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (work together 8)",
-"id": "GB63DB91B0"
+"id": "GB63DB91B0",
+"fam": "4e2df5"
 },
 {
 "t": "mc",
@@ -61234,7 +61239,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (avg speed 1)",
-"id": "G3E8F1D683"
+"id": "G3E8F1D683",
+"fam": "2eb775"
 },
 {
 "t": "mc",
@@ -61254,7 +61260,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (avg speed 2)",
-"id": "G503E1B476"
+"id": "G503E1B476",
+"fam": "2eb775"
 },
 {
 "t": "mc",
@@ -61274,7 +61281,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (avg speed 3)",
-"id": "GB5585CBE4"
+"id": "GB5585CBE4",
+"fam": "2eb775"
 },
 {
 "t": "mc",
@@ -61294,47 +61302,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (avg speed 4)",
-"id": "G5BFE7FA4F"
-},
-{
-"t": "mc",
-"m": "Q",
-"s": "A car drives from town X to town Y at 45 km/h and returns along the same road at 30 km/h. What is its average speed for the whole trip, in km/h?",
-"o": [
-"35",
-"36",
-"37",
-"75/2",
-"38"
-],
-"a": [
-1
-],
-"ex": "Let the distance be d. Time = d/45 + d/30. Average speed = 2d ÷ (d/45 + d/30) = 2 × 45 × 30/(45 + 30) = 36. It is less than 75/2, the average of the two speeds, because the car spends longer at the slower speed.",
-"cat": "arith",
-"lv": 2,
-"src": "Justujuu practice, computed (avg speed 5)",
-"id": "GA590B7913"
-},
-{
-"t": "mc",
-"m": "Q",
-"s": "A car drives from town X to town Y at 90 km/h and returns along the same road at 45 km/h. What is its average speed for the whole trip, in km/h?",
-"o": [
-"59",
-"60",
-"61",
-"62",
-"135/2"
-],
-"a": [
-1
-],
-"ex": "Let the distance be d. Time = d/90 + d/45. Average speed = 2d ÷ (d/90 + d/45) = 2 × 90 × 45/(90 + 45) = 60. It is less than 135/2, the average of the two speeds, because the car spends longer at the slower speed.",
-"cat": "arith",
-"lv": 2,
-"src": "Justujuu practice, computed (avg speed 6)",
-"id": "GA8032BB6F"
+"id": "G5BFE7FA4F",
+"fam": "2eb775"
 },
 {
 "t": "mc",
@@ -61354,7 +61323,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (avg speed 7)",
-"id": "G1391BF248"
+"id": "G1391BF248",
+"fam": "2eb775"
 },
 {
 "t": "ne",
@@ -61365,7 +61335,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (remainder mult 1)",
-"id": "GE5D733B32"
+"id": "GE5D733B32",
+"fam": "052627"
 },
 {
 "t": "ne",
@@ -61376,7 +61347,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (remainder mult 2)",
-"id": "G9D6B11962"
+"id": "G9D6B11962",
+"fam": "052627"
 },
 {
 "t": "ne",
@@ -61387,7 +61359,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (remainder mult 3)",
-"id": "GE462D9CB2"
+"id": "GE462D9CB2",
+"fam": "052627"
 },
 {
 "t": "ne",
@@ -61398,7 +61371,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (remainder mult 4)",
-"id": "G0F5C23D7A"
+"id": "G0F5C23D7A",
+"fam": "052627"
 },
 {
 "t": "ne",
@@ -61409,7 +61383,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (remainder mult 5)",
-"id": "G24561F166"
+"id": "G24561F166",
+"fam": "052627"
 },
 {
 "t": "ne",
@@ -61420,7 +61395,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (remainder mult 6)",
-"id": "G56033A748"
+"id": "G56033A748",
+"fam": "052627"
 },
 {
 "t": "ne",
@@ -61431,7 +61407,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (remainder mult 7)",
-"id": "G9BD6277D0"
+"id": "G9BD6277D0",
+"fam": "052627"
 },
 {
 "t": "ne",
@@ -61442,7 +61419,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (units digit 1)",
-"id": "G63D8CF087"
+"id": "G63D8CF087",
+"fam": "7faa87"
 },
 {
 "t": "ne",
@@ -61453,7 +61431,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (units digit 2)",
-"id": "G8562BC6F6"
+"id": "G8562BC6F6",
+"fam": "7faa87"
 },
 {
 "t": "ne",
@@ -61464,7 +61443,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (units digit 3)",
-"id": "GC0B7953C9"
+"id": "GC0B7953C9",
+"fam": "7faa87"
 },
 {
 "t": "ne",
@@ -61475,7 +61455,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (units digit 4)",
-"id": "G0EF29C476"
+"id": "G0EF29C476",
+"fam": "7faa87"
 },
 {
 "t": "ne",
@@ -61486,7 +61467,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (units digit 5)",
-"id": "GFD1733D2D"
+"id": "GFD1733D2D",
+"fam": "7faa87"
 },
 {
 "t": "ne",
@@ -61497,7 +61479,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (units digit 6)",
-"id": "GADF356ABE"
+"id": "GADF356ABE",
+"fam": "7faa87"
 },
 {
 "t": "ne",
@@ -61508,7 +61491,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (units digit 7)",
-"id": "G154EC2539"
+"id": "G154EC2539",
+"fam": "7faa87"
 },
 {
 "t": "ne",
@@ -61519,7 +61503,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (inc exc 1)",
-"id": "G676929A77"
+"id": "G676929A77",
+"fam": "2a180a"
 },
 {
 "t": "ne",
@@ -61530,7 +61515,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (inc exc 2)",
-"id": "G0B9D51E95"
+"id": "G0B9D51E95",
+"fam": "2a180a"
 },
 {
 "t": "ne",
@@ -61541,7 +61527,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (inc exc 3)",
-"id": "GE38243CEC"
+"id": "GE38243CEC",
+"fam": "2a180a"
 },
 {
 "t": "ne",
@@ -61552,7 +61539,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (inc exc 4)",
-"id": "G63C4B36BA"
+"id": "G63C4B36BA",
+"fam": "2a180a"
 },
 {
 "t": "ne",
@@ -61563,7 +61551,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (inc exc 5)",
-"id": "G30BB5CE13"
+"id": "G30BB5CE13",
+"fam": "2a180a"
 },
 {
 "t": "ne",
@@ -61574,7 +61563,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (inc exc 6)",
-"id": "G2C7C2D0FD"
+"id": "G2C7C2D0FD",
+"fam": "2a180a"
 },
 {
 "t": "ne",
@@ -61585,7 +61575,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (inc exc 7)",
-"id": "G138C619C8"
+"id": "G138C619C8",
+"fam": "2a180a"
 },
 {
 "t": "ne",
@@ -61596,7 +61587,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (num factors 1)",
-"id": "G6835B8105"
+"id": "G6835B8105",
+"fam": "b2409b"
 },
 {
 "t": "ne",
@@ -61607,7 +61599,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (num factors 2)",
-"id": "G36838E079"
+"id": "G36838E079",
+"fam": "b2409b"
 },
 {
 "t": "ne",
@@ -61618,7 +61611,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (num factors 3)",
-"id": "GD22CA8052"
+"id": "GD22CA8052",
+"fam": "b2409b"
 },
 {
 "t": "ne",
@@ -61629,7 +61623,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (num factors 4)",
-"id": "GDD8D6EBC4"
+"id": "GDD8D6EBC4",
+"fam": "b2409b"
 },
 {
 "t": "ne",
@@ -61640,7 +61635,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (num factors 5)",
-"id": "G66379237C"
+"id": "G66379237C",
+"fam": "b2409b"
 },
 {
 "t": "ne",
@@ -61651,7 +61647,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (num factors 6)",
-"id": "G9C8355131"
+"id": "G9C8355131",
+"fam": "b2409b"
 },
 {
 "t": "ne",
@@ -61662,7 +61659,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (num factors 7)",
-"id": "G13F62D9E8"
+"id": "G13F62D9E8",
+"fam": "b2409b"
 },
 {
 "t": "ne",
@@ -61674,7 +61672,8 @@
 "lv": 2,
 "unit": "$",
 "src": "Justujuu practice, computed (interest diff 1)",
-"id": "G5ECCA75CE"
+"id": "G5ECCA75CE",
+"fam": "e4cb91"
 },
 {
 "t": "ne",
@@ -61686,7 +61685,8 @@
 "lv": 2,
 "unit": "$",
 "src": "Justujuu practice, computed (interest diff 2)",
-"id": "GDCA3FFCF1"
+"id": "GDCA3FFCF1",
+"fam": "e4cb91"
 },
 {
 "t": "ne",
@@ -61698,7 +61698,8 @@
 "lv": 2,
 "unit": "$",
 "src": "Justujuu practice, computed (interest diff 3)",
-"id": "G0EE51763C"
+"id": "G0EE51763C",
+"fam": "e4cb91"
 },
 {
 "t": "ne",
@@ -61710,7 +61711,8 @@
 "lv": 2,
 "unit": "$",
 "src": "Justujuu practice, computed (interest diff 4)",
-"id": "G0C5010411"
+"id": "G0C5010411",
+"fam": "e4cb91"
 },
 {
 "t": "ne",
@@ -61722,7 +61724,8 @@
 "lv": 2,
 "unit": "$",
 "src": "Justujuu practice, computed (interest diff 5)",
-"id": "GC0436CCDF"
+"id": "GC0436CCDF",
+"fam": "e4cb91"
 },
 {
 "t": "ne",
@@ -61734,7 +61737,8 @@
 "lv": 2,
 "unit": "$",
 "src": "Justujuu practice, computed (interest diff 6)",
-"id": "G32075D7B3"
+"id": "G32075D7B3",
+"fam": "e4cb91"
 },
 {
 "t": "ne",
@@ -61746,7 +61750,8 @@
 "lv": 2,
 "unit": "%",
 "src": "Justujuu practice, computed (mixture 1)",
-"id": "GC54B4E437"
+"id": "GC54B4E437",
+"fam": "848bad"
 },
 {
 "t": "ne",
@@ -61758,7 +61763,8 @@
 "lv": 2,
 "unit": "%",
 "src": "Justujuu practice, computed (mixture 2)",
-"id": "GA5E070E42"
+"id": "GA5E070E42",
+"fam": "848bad"
 },
 {
 "t": "ne",
@@ -61770,7 +61776,8 @@
 "lv": 2,
 "unit": "%",
 "src": "Justujuu practice, computed (mixture 3)",
-"id": "GC484F2C09"
+"id": "GC484F2C09",
+"fam": "848bad"
 },
 {
 "t": "ne",
@@ -61782,7 +61789,8 @@
 "lv": 2,
 "unit": "%",
 "src": "Justujuu practice, computed (mixture 4)",
-"id": "G6B88F5CD1"
+"id": "G6B88F5CD1",
+"fam": "848bad"
 },
 {
 "t": "ne",
@@ -61794,7 +61802,8 @@
 "lv": 2,
 "unit": "%",
 "src": "Justujuu practice, computed (mixture 5)",
-"id": "GE8D7BD9D9"
+"id": "GE8D7BD9D9",
+"fam": "848bad"
 },
 {
 "t": "ne",
@@ -61806,7 +61815,8 @@
 "lv": 2,
 "unit": "%",
 "src": "Justujuu practice, computed (mixture 6)",
-"id": "G14CCC723C"
+"id": "G14CCC723C",
+"fam": "848bad"
 },
 {
 "t": "ne",
@@ -61818,7 +61828,8 @@
 "lv": 2,
 "unit": "%",
 "src": "Justujuu practice, computed (mixture 7)",
-"id": "GFE3963E48"
+"id": "GFE3963E48",
+"fam": "848bad"
 },
 {
 "t": "qc",
@@ -61839,7 +61850,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (qc fractions 1)",
-"id": "GE4B8A4EE2"
+"id": "GE4B8A4EE2",
+"fam": "d7a798"
 },
 {
 "t": "qc",
@@ -61860,7 +61872,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (qc fractions 2)",
-"id": "G40BB3F846"
+"id": "G40BB3F846",
+"fam": "d7a798"
 },
 {
 "t": "qc",
@@ -61881,7 +61894,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (qc fractions 3)",
-"id": "GCD5B46D79"
+"id": "GCD5B46D79",
+"fam": "d7a798"
 },
 {
 "t": "qc",
@@ -61902,7 +61916,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (qc fractions 4)",
-"id": "G97BAE6A53"
+"id": "G97BAE6A53",
+"fam": "d7a798"
 },
 {
 "t": "qc",
@@ -61923,7 +61938,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (qc fractions 5)",
-"id": "G736628B47"
+"id": "G736628B47",
+"fam": "d7a798"
 },
 {
 "t": "qc",
@@ -61944,7 +61960,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (qc fractions 6)",
-"id": "G22F71A3B6"
+"id": "G22F71A3B6",
+"fam": "d7a798"
 },
 {
 "t": "qc",
@@ -61965,7 +61982,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (qc fractions 7)",
-"id": "G30AC8659C"
+"id": "G30AC8659C",
+"fam": "d7a798"
 },
 {
 "t": "qc",
@@ -61986,7 +62004,8 @@
 "cat": "arith",
 "lv": 1,
 "src": "Justujuu practice, computed (qc fractions 8)",
-"id": "G2B750194D"
+"id": "G2B750194D",
+"fam": "d7a798"
 },
 {
 "t": "ne",
@@ -61997,7 +62016,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (lcm lights 1)",
-"id": "G64274B800"
+"id": "G64274B800",
+"fam": "21c49d"
 },
 {
 "t": "ne",
@@ -62008,7 +62028,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (lcm lights 2)",
-"id": "GC941B5EA0"
+"id": "GC941B5EA0",
+"fam": "21c49d"
 },
 {
 "t": "ne",
@@ -62019,18 +62040,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (lcm lights 3)",
-"id": "GE2A074305"
-},
-{
-"t": "ne",
-"m": "Q",
-"s": "Two lights flash together at 9:00. One flashes every 10 seconds and the other every 20 seconds. After how many seconds do they next flash together?",
-"a": "20",
-"ex": "They flash together at common multiples of 10 and 20. The least common multiple: 10 = 2×5, 20 = 2×2×5, LCM = 20. (10 × 20 = 200 is a common multiple but not the least.)",
-"cat": "arith",
-"lv": 2,
-"src": "Justujuu practice, computed (lcm lights 4)",
-"id": "GDCE481A2B"
+"id": "GE2A074305",
+"fam": "21c49d"
 },
 {
 "t": "ne",
@@ -62041,7 +62052,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (lcm lights 5)",
-"id": "G82BC472B7"
+"id": "G82BC472B7",
+"fam": "21c49d"
 },
 {
 "t": "ne",
@@ -62052,7 +62064,8 @@
 "cat": "arith",
 "lv": 2,
 "src": "Justujuu practice, computed (lcm lights 6)",
-"id": "G5B8EDE1D8"
+"id": "G5B8EDE1D8",
+"fam": "21c49d"
 },
 {
 "t": "mc",
@@ -62072,7 +62085,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (lin system 1)",
-"id": "G6296A59F4"
+"id": "G6296A59F4",
+"fam": "6eaf27"
 },
 {
 "t": "mc",
@@ -62092,7 +62106,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (lin system 2)",
-"id": "G0AC569E5A"
+"id": "G0AC569E5A",
+"fam": "739cbf"
 },
 {
 "t": "mc",
@@ -62112,7 +62127,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (lin system 3)",
-"id": "G2E5777345"
+"id": "G2E5777345",
+"fam": "739cbf"
 },
 {
 "t": "mc",
@@ -62172,7 +62188,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (lin system 6)",
-"id": "G34E88067B"
+"id": "G34E88067B",
+"fam": "739cbf"
 },
 {
 "t": "mc",
@@ -62192,7 +62209,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (lin system 7)",
-"id": "G257BE6974"
+"id": "G257BE6974",
+"fam": "6eaf27"
 },
 {
 "t": "mc",
@@ -62232,7 +62250,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (roots 1)",
-"id": "G825BF4B1D"
+"id": "G825BF4B1D",
+"fam": "070868"
 },
 {
 "t": "mc",
@@ -62252,7 +62271,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (roots 2)",
-"id": "G125DB2638"
+"id": "G125DB2638",
+"fam": "9f8d2c"
 },
 {
 "t": "mc",
@@ -62312,7 +62332,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (roots 5)",
-"id": "G53B2A5F56"
+"id": "G53B2A5F56",
+"fam": "070868"
 },
 {
 "t": "mc",
@@ -62332,7 +62353,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (roots 6)",
-"id": "G024F097F2"
+"id": "G024F097F2",
+"fam": "9f8d2c"
 },
 {
 "t": "mc",
@@ -62383,7 +62405,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (expo 1)",
-"id": "GE90DFEBF1"
+"id": "GE90DFEBF1",
+"fam": "9446ca"
 },
 {
 "t": "ne",
@@ -62394,7 +62417,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (expo 2)",
-"id": "GBFCC4216A"
+"id": "GBFCC4216A",
+"fam": "9446ca"
 },
 {
 "t": "ne",
@@ -62405,7 +62429,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (expo 3)",
-"id": "GD22FB609B"
+"id": "GD22FB609B",
+"fam": "9446ca"
 },
 {
 "t": "ne",
@@ -62416,7 +62441,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (expo 4)",
-"id": "G3F60B2F41"
+"id": "G3F60B2F41",
+"fam": "9446ca"
 },
 {
 "t": "ne",
@@ -62427,7 +62453,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (expo 5)",
-"id": "G1CBA4128D"
+"id": "G1CBA4128D",
+"fam": "9446ca"
 },
 {
 "t": "ne",
@@ -62438,7 +62465,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (expo 6)",
-"id": "G2168AAE79"
+"id": "G2168AAE79",
+"fam": "9446ca"
 },
 {
 "t": "ne",
@@ -62449,7 +62477,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (expo 7)",
-"id": "GAB116887D"
+"id": "GAB116887D",
+"fam": "9446ca"
 },
 {
 "t": "ne",
@@ -62460,7 +62489,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (compose 1)",
-"id": "G790CD9611"
+"id": "G790CD9611",
+"fam": "d75a64"
 },
 {
 "t": "ne",
@@ -62471,7 +62501,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (compose 2)",
-"id": "G7A9DE1F94"
+"id": "G7A9DE1F94",
+"fam": "d75a64"
 },
 {
 "t": "ne",
@@ -62482,7 +62513,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (compose 3)",
-"id": "G52E8222D8"
+"id": "G52E8222D8",
+"fam": "d9db0b"
 },
 {
 "t": "ne",
@@ -62493,7 +62525,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (compose 4)",
-"id": "GA3F204117"
+"id": "GA3F204117",
+"fam": "d9db0b"
 },
 {
 "t": "ne",
@@ -62504,7 +62537,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (compose 5)",
-"id": "GAC8690870"
+"id": "GAC8690870",
+"fam": "eab354"
 },
 {
 "t": "ne",
@@ -62515,7 +62549,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (compose 6)",
-"id": "G91BC9EA6F"
+"id": "G91BC9EA6F",
+"fam": "d75a64"
 },
 {
 "t": "ne",
@@ -62526,7 +62561,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (compose 7)",
-"id": "G59A5CBF74"
+"id": "G59A5CBF74",
+"fam": "eab354"
 },
 {
 "t": "ne",
@@ -62537,7 +62573,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (arith seq 1)",
-"id": "G88389507D"
+"id": "G88389507D",
+"fam": "0bcf53"
 },
 {
 "t": "ne",
@@ -62570,7 +62607,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (arith seq 4)",
-"id": "G5390632BB"
+"id": "G5390632BB",
+"fam": "f0551e"
 },
 {
 "t": "ne",
@@ -62581,7 +62619,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (arith seq 5)",
-"id": "GB672FF50C"
+"id": "GB672FF50C",
+"fam": "0bcf53"
 },
 {
 "t": "ne",
@@ -62592,7 +62631,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (arith seq 6)",
-"id": "G0B2BEE80B"
+"id": "G0B2BEE80B",
+"fam": "f0551e"
 },
 {
 "t": "ne",
@@ -62603,7 +62643,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (arith seq 7)",
-"id": "GC2401518A"
+"id": "GC2401518A",
+"fam": "0bcf53"
 },
 {
 "t": "ne",
@@ -62614,7 +62655,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ineq count 1)",
-"id": "G0893B67F0"
+"id": "G0893B67F0",
+"fam": "5f4ecb"
 },
 {
 "t": "ne",
@@ -62625,7 +62667,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ineq count 2)",
-"id": "GEE6F94433"
+"id": "GEE6F94433",
+"fam": "8662d0"
 },
 {
 "t": "ne",
@@ -62636,7 +62679,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ineq count 3)",
-"id": "G97BC12E8C"
+"id": "G97BC12E8C",
+"fam": "5f4ecb"
 },
 {
 "t": "ne",
@@ -62647,7 +62691,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ineq count 4)",
-"id": "GC8CE395BC"
+"id": "GC8CE395BC",
+"fam": "5f4ecb"
 },
 {
 "t": "ne",
@@ -62658,7 +62703,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ineq count 5)",
-"id": "G1B4D96796"
+"id": "G1B4D96796",
+"fam": "5f4ecb"
 },
 {
 "t": "ne",
@@ -62669,7 +62715,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ineq count 6)",
-"id": "G7B30DE999"
+"id": "G7B30DE999",
+"fam": "8662d0"
 },
 {
 "t": "ne",
@@ -62680,7 +62727,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ineq count 7)",
-"id": "GDE65BEA7D"
+"id": "GDE65BEA7D",
+"fam": "8662d0"
 },
 {
 "t": "ne",
@@ -62691,7 +62739,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (abs eq 1)",
-"id": "G0A0076F3D"
+"id": "G0A0076F3D",
+"fam": "8b8d39"
 },
 {
 "t": "ne",
@@ -62702,7 +62751,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (abs eq 2)",
-"id": "GF12CCED71"
+"id": "GF12CCED71",
+"fam": "8b8d39"
 },
 {
 "t": "ne",
@@ -62713,7 +62763,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (abs eq 3)",
-"id": "G7BDD96749"
+"id": "G7BDD96749",
+"fam": "8b8d39"
 },
 {
 "t": "ne",
@@ -62724,7 +62775,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (abs eq 4)",
-"id": "G56B0843AD"
+"id": "G56B0843AD",
+"fam": "8b8d39"
 },
 {
 "t": "ne",
@@ -62735,7 +62787,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (abs eq 5)",
-"id": "GCE800ECE8"
+"id": "GCE800ECE8",
+"fam": "8b8d39"
 },
 {
 "t": "ne",
@@ -62746,7 +62799,8 @@
 "cat": "alg",
 "lv": 1,
 "src": "Justujuu practice, computed (abs eq 6)",
-"id": "GC9C9E042D"
+"id": "GC9C9E042D",
+"fam": "8b8d39"
 },
 {
 "t": "qc",
@@ -62872,7 +62926,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sum sq 1)",
-"id": "G02A1997FF"
+"id": "G02A1997FF",
+"fam": "352c06"
 },
 {
 "t": "qc",
@@ -62893,49 +62948,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sum sq 2)",
-"id": "GF3F921DC3"
-},
-{
-"t": "qc",
-"m": "Q",
-"s": "Given x + y = 17 and xy = 72.",
-"qa": "x² + y²",
-"qb": "145",
-"o": [
-"Quantity A is greater.",
-"Quantity B is greater.",
-"The two quantities are equal.",
-"The relationship cannot be determined from the information given."
-],
-"a": [
-2
-],
-"ex": "(x + y)² = x² + 2xy + y², so x² + y² = 17² − 2 × 72 = 289 − 144 = 145. Compare with 145.",
-"cat": "alg",
-"lv": 2,
-"src": "Justujuu practice, computed (qc sum sq 3)",
-"id": "G11FBDD290"
-},
-{
-"t": "qc",
-"m": "Q",
-"s": "Given x + y = 10 and xy = 21.",
-"qa": "x² + y²",
-"qb": "57",
-"o": [
-"Quantity A is greater.",
-"Quantity B is greater.",
-"The two quantities are equal.",
-"The relationship cannot be determined from the information given."
-],
-"a": [
-0
-],
-"ex": "(x + y)² = x² + 2xy + y², so x² + y² = 10² − 2 × 21 = 100 − 42 = 58. Compare with 57.",
-"cat": "alg",
-"lv": 2,
-"src": "Justujuu practice, computed (qc sum sq 4)",
-"id": "GB5690134F"
+"id": "GF3F921DC3",
+"fam": "352c06"
 },
 {
 "t": "qc",
@@ -62956,7 +62970,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sum sq 5)",
-"id": "G0C0780FA2"
+"id": "G0C0780FA2",
+"fam": "352c06"
 },
 {
 "t": "qc",
@@ -62977,7 +62992,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sum sq 6)",
-"id": "GC01629EBE"
+"id": "GC01629EBE",
+"fam": "352c06"
 },
 {
 "t": "qc",
@@ -62998,7 +63014,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sum sq 7)",
-"id": "GA2BD04DD7"
+"id": "GA2BD04DD7",
+"fam": "352c06"
 },
 {
 "t": "ma",
@@ -63021,7 +63038,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ma between roots 1)",
-"id": "GEAD9EDA1C"
+"id": "GEAD9EDA1C",
+"fam": "1c8d46"
 },
 {
 "t": "ma",
@@ -63134,7 +63152,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ma between roots 6)",
-"id": "GED04A3803"
+"id": "GED04A3803",
+"fam": "1c8d46"
 },
 {
 "t": "mc",
@@ -63154,7 +63173,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ages 1)",
-"id": "GA90C91E6D"
+"id": "GA90C91E6D",
+"fam": "a99000"
 },
 {
 "t": "mc",
@@ -63174,7 +63194,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ages 2)",
-"id": "GF30DB4C38"
+"id": "GF30DB4C38",
+"fam": "a99000"
 },
 {
 "t": "mc",
@@ -63194,7 +63215,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ages 3)",
-"id": "G069723D0F"
+"id": "G069723D0F",
+"fam": "a99000"
 },
 {
 "t": "mc",
@@ -63214,7 +63236,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ages 4)",
-"id": "G0789B330A"
+"id": "G0789B330A",
+"fam": "a99000"
 },
 {
 "t": "mc",
@@ -63234,7 +63257,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ages 5)",
-"id": "G9DBDC8245"
+"id": "G9DBDC8245",
+"fam": "a99000"
 },
 {
 "t": "mc",
@@ -63254,7 +63278,8 @@
 "cat": "alg",
 "lv": 2,
 "src": "Justujuu practice, computed (ages 6)",
-"id": "GCC6782E24"
+"id": "GCC6782E24",
+"fam": "a99000"
 },
 {
 "t": "ne",
@@ -63265,7 +63290,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (right area 1)",
-"id": "GFD9F518BB"
+"id": "GFD9F518BB",
+"fam": "3a0cd6"
 },
 {
 "t": "ne",
@@ -63276,7 +63302,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (right area 2)",
-"id": "GD781DBD59"
+"id": "GD781DBD59",
+"fam": "3a0cd6"
 },
 {
 "t": "ne",
@@ -63287,7 +63314,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (right area 3)",
-"id": "GFFCC31764"
+"id": "GFFCC31764",
+"fam": "3a0cd6"
 },
 {
 "t": "ne",
@@ -63298,7 +63326,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (right area 4)",
-"id": "G156E14EED"
+"id": "G156E14EED",
+"fam": "3a0cd6"
 },
 {
 "t": "ne",
@@ -63309,7 +63338,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (right area 5)",
-"id": "G3BA2463E0"
+"id": "G3BA2463E0",
+"fam": "3a0cd6"
 },
 {
 "t": "ne",
@@ -63320,7 +63350,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (right area 6)",
-"id": "G15216D1ED"
+"id": "G15216D1ED",
+"fam": "3a0cd6"
 },
 {
 "t": "ne",
@@ -63331,7 +63362,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (right area 7)",
-"id": "GF2DF359C6"
+"id": "GF2DF359C6",
+"fam": "3a0cd6"
 },
 {
 "t": "ne",
@@ -63342,7 +63374,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (right area 8)",
-"id": "G14F3DA2F6"
+"id": "G14F3DA2F6",
+"fam": "3a0cd6"
 },
 {
 "t": "mc",
@@ -63362,7 +63395,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (circ area 1)",
-"id": "G4C060D7A3"
+"id": "G4C060D7A3",
+"fam": "648bdb"
 },
 {
 "t": "mc",
@@ -63382,7 +63416,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (circ area 2)",
-"id": "G7532E258D"
+"id": "G7532E258D",
+"fam": "648bdb"
 },
 {
 "t": "mc",
@@ -63402,7 +63437,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (circ area 3)",
-"id": "G34AD287FA"
+"id": "G34AD287FA",
+"fam": "648bdb"
 },
 {
 "t": "mc",
@@ -63422,7 +63458,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (circ area 4)",
-"id": "G4A12F299B"
+"id": "G4A12F299B",
+"fam": "648bdb"
 },
 {
 "t": "mc",
@@ -63442,7 +63479,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (circ area 5)",
-"id": "G842F74DE4"
+"id": "G842F74DE4",
+"fam": "648bdb"
 },
 {
 "t": "mc",
@@ -63462,7 +63500,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (circ area 6)",
-"id": "G4AB5EF08D"
+"id": "G4AB5EF08D",
+"fam": "648bdb"
 },
 {
 "t": "mc",
@@ -63482,7 +63521,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (circ area 7)",
-"id": "G014E388DE"
+"id": "G014E388DE",
+"fam": "648bdb"
 },
 {
 "t": "mc",
@@ -63502,7 +63542,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (sector 1)",
-"id": "GB39ED62B9"
+"id": "GB39ED62B9",
+"fam": "1411ff"
 },
 {
 "t": "mc",
@@ -63522,7 +63563,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (sector 2)",
-"id": "GA6EA95F1B"
+"id": "GA6EA95F1B",
+"fam": "1411ff"
 },
 {
 "t": "mc",
@@ -63542,7 +63584,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (sector 3)",
-"id": "G06D43B60D"
+"id": "G06D43B60D",
+"fam": "1411ff"
 },
 {
 "t": "mc",
@@ -63562,7 +63605,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (sector 4)",
-"id": "G3DDDE982A"
+"id": "G3DDDE982A",
+"fam": "1411ff"
 },
 {
 "t": "mc",
@@ -63582,7 +63626,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (sector 5)",
-"id": "G8C8FC5379"
+"id": "G8C8FC5379",
+"fam": "1411ff"
 },
 {
 "t": "mc",
@@ -63602,7 +63647,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (sector 6)",
-"id": "G44EB57E51"
+"id": "G44EB57E51",
+"fam": "1411ff"
 },
 {
 "t": "mc",
@@ -63622,7 +63668,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (sector 7)",
-"id": "G0086C696C"
+"id": "G0086C696C",
+"fam": "1411ff"
 },
 {
 "t": "ne",
@@ -63633,7 +63680,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (reg poly 1)",
-"id": "GCC236DBB7"
+"id": "GCC236DBB7",
+"fam": "6bfae2"
 },
 {
 "t": "ne",
@@ -63644,7 +63692,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (reg poly 2)",
-"id": "G84CB0261D"
+"id": "G84CB0261D",
+"fam": "6bfae2"
 },
 {
 "t": "ne",
@@ -63655,7 +63704,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (reg poly 3)",
-"id": "G1219E8672"
+"id": "G1219E8672",
+"fam": "6bfae2"
 },
 {
 "t": "ne",
@@ -63666,7 +63716,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (reg poly 4)",
-"id": "GD2EFBDB33"
+"id": "GD2EFBDB33",
+"fam": "6bfae2"
 },
 {
 "t": "ne",
@@ -63677,7 +63728,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (reg poly 5)",
-"id": "G5B3E66180"
+"id": "G5B3E66180",
+"fam": "6bfae2"
 },
 {
 "t": "ne",
@@ -63688,7 +63740,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (reg poly 6)",
-"id": "G4DFD4740B"
+"id": "G4DFD4740B",
+"fam": "6bfae2"
 },
 {
 "t": "mc",
@@ -63708,7 +63761,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (perp line 1)",
-"id": "G2A726D0A0"
+"id": "G2A726D0A0",
+"fam": "7b7aa3"
 },
 {
 "t": "mc",
@@ -63748,7 +63802,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (perp line 3)",
-"id": "G19839CC0A"
+"id": "G19839CC0A",
+"fam": "9b1f95"
 },
 {
 "t": "mc",
@@ -63808,7 +63863,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (perp line 6)",
-"id": "G5349A350F"
+"id": "G5349A350F",
+"fam": "9b1f95"
 },
 {
 "t": "mc",
@@ -63828,7 +63884,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (perp line 7)",
-"id": "G5B3131924"
+"id": "G5B3131924",
+"fam": "7b7aa3"
 },
 {
 "t": "ne",
@@ -63839,7 +63896,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (distance 1)",
-"id": "G5924FA183"
+"id": "G5924FA183",
+"fam": "e1eef3"
 },
 {
 "t": "ne",
@@ -63872,7 +63930,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (distance 4)",
-"id": "G7E88B003E"
+"id": "G7E88B003E",
+"fam": "e1eef3"
 },
 {
 "t": "ne",
@@ -63914,7 +63973,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (cylinder 1)",
-"id": "GD431745C1"
+"id": "GD431745C1",
+"fam": "2c675a"
 },
 {
 "t": "mc",
@@ -63934,7 +63994,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (cylinder 2)",
-"id": "GC5AE64AEF"
+"id": "GC5AE64AEF",
+"fam": "2c675a"
 },
 {
 "t": "mc",
@@ -63954,7 +64015,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (cylinder 3)",
-"id": "GDFF6CD963"
+"id": "GDFF6CD963",
+"fam": "2c675a"
 },
 {
 "t": "mc",
@@ -63974,7 +64036,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (cylinder 4)",
-"id": "G1389B5421"
+"id": "G1389B5421",
+"fam": "2c675a"
 },
 {
 "t": "mc",
@@ -63994,7 +64057,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (cylinder 5)",
-"id": "G70DF16EA0"
+"id": "G70DF16EA0",
+"fam": "2c675a"
 },
 {
 "t": "mc",
@@ -64014,7 +64078,8 @@
 "cat": "geo",
 "lv": 1,
 "src": "Justujuu practice, computed (cylinder 6)",
-"id": "GC7D0F1A37"
+"id": "GC7D0F1A37",
+"fam": "2c675a"
 },
 {
 "t": "ma",
@@ -64037,7 +64102,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (ma third side 1)",
-"id": "GDFB86EA79"
+"id": "GDFB86EA79",
+"fam": "4637c3"
 },
 {
 "t": "ma",
@@ -64059,7 +64125,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (ma third side 2)",
-"id": "G51AB41B75"
+"id": "G51AB41B75",
+"fam": "4637c3"
 },
 {
 "t": "ma",
@@ -64082,7 +64149,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (ma third side 3)",
-"id": "G1C8FAC5CB"
+"id": "G1C8FAC5CB",
+"fam": "4637c3"
 },
 {
 "t": "ma",
@@ -64105,7 +64173,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (ma third side 4)",
-"id": "G99554A0F7"
+"id": "G99554A0F7",
+"fam": "4637c3"
 },
 {
 "t": "ma",
@@ -64128,7 +64197,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (ma third side 5)",
-"id": "G63BA26E95"
+"id": "G63BA26E95",
+"fam": "4637c3"
 },
 {
 "t": "ma",
@@ -64150,7 +64220,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (ma third side 6)",
-"id": "GC603738E4"
+"id": "GC603738E4",
+"fam": "4637c3"
 },
 {
 "t": "ne",
@@ -64161,7 +64232,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (similar 1)",
-"id": "G46D45113B"
+"id": "G46D45113B",
+"fam": "9cf25d"
 },
 {
 "t": "ne",
@@ -64172,7 +64244,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (similar 2)",
-"id": "G7FEA5EC7F"
+"id": "G7FEA5EC7F",
+"fam": "9cf25d"
 },
 {
 "t": "ne",
@@ -64183,7 +64256,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (similar 3)",
-"id": "GBA933ECCD"
+"id": "GBA933ECCD",
+"fam": "495c5d"
 },
 {
 "t": "ne",
@@ -64194,7 +64268,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (similar 4)",
-"id": "G82F5A3FC8"
+"id": "G82F5A3FC8",
+"fam": "9cf25d"
 },
 {
 "t": "ne",
@@ -64205,7 +64280,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (similar 5)",
-"id": "GC93589F3B"
+"id": "GC93589F3B",
+"fam": "9cf25d"
 },
 {
 "t": "ne",
@@ -64216,7 +64292,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (similar 6)",
-"id": "G584DA2428"
+"id": "G584DA2428",
+"fam": "495c5d"
 },
 {
 "t": "qc",
@@ -64237,7 +64314,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (qc square circle 1)",
-"id": "G3433C7455"
+"id": "G3433C7455",
+"fam": "cc72ab"
 },
 {
 "t": "qc",
@@ -64258,7 +64336,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (qc square circle 2)",
-"id": "G4E06632C3"
+"id": "G4E06632C3",
+"fam": "cc72ab"
 },
 {
 "t": "qc",
@@ -64279,7 +64358,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (qc square circle 3)",
-"id": "G9AA3521CB"
+"id": "G9AA3521CB",
+"fam": "cc72ab"
 },
 {
 "t": "qc",
@@ -64300,7 +64380,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (qc square circle 4)",
-"id": "G009CBFE72"
+"id": "G009CBFE72",
+"fam": "cc72ab"
 },
 {
 "t": "qc",
@@ -64342,7 +64423,8 @@
 "cat": "geo",
 "lv": 2,
 "src": "Justujuu practice, computed (qc square circle 6)",
-"id": "GC5489099C"
+"id": "GC5489099C",
+"fam": "cc72ab"
 },
 {
 "t": "ne",
@@ -64353,7 +64435,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (new mean 1)",
-"id": "G5530744AB"
+"id": "G5530744AB",
+"fam": "90f473"
 },
 {
 "t": "ne",
@@ -64364,7 +64447,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (new mean 2)",
-"id": "GB10D929DE"
+"id": "GB10D929DE",
+"fam": "90f473"
 },
 {
 "t": "ne",
@@ -64375,7 +64459,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (new mean 3)",
-"id": "GEF2E8B442"
+"id": "GEF2E8B442",
+"fam": "90f473"
 },
 {
 "t": "ne",
@@ -64386,7 +64471,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (new mean 4)",
-"id": "G81709F996"
+"id": "G81709F996",
+"fam": "90f473"
 },
 {
 "t": "ne",
@@ -64397,7 +64483,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (new mean 5)",
-"id": "G292AA81F5"
+"id": "G292AA81F5",
+"fam": "90f473"
 },
 {
 "t": "ne",
@@ -64408,7 +64495,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (new mean 6)",
-"id": "G42E4F0E61"
+"id": "G42E4F0E61",
+"fam": "90f473"
 },
 {
 "t": "ne",
@@ -64419,7 +64507,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (new mean 7)",
-"id": "GE4D9587B7"
+"id": "GE4D9587B7",
+"fam": "90f473"
 },
 {
 "t": "ne",
@@ -64430,7 +64519,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (median 1)",
-"id": "GD1AD40965"
+"id": "GD1AD40965",
+"fam": "1303d6"
 },
 {
 "t": "ne",
@@ -64441,7 +64531,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (median 2)",
-"id": "G9A0487DEB"
+"id": "G9A0487DEB",
+"fam": "a52cce"
 },
 {
 "t": "ne",
@@ -64452,7 +64543,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (median 3)",
-"id": "GDD5B0B4E4"
+"id": "GDD5B0B4E4",
+"fam": "a52cce"
 },
 {
 "t": "ne",
@@ -64463,7 +64555,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (median 4)",
-"id": "G2D3A50FBB"
+"id": "G2D3A50FBB",
+"fam": "a52cce"
 },
 {
 "t": "ne",
@@ -64474,7 +64567,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (median 5)",
-"id": "GD9AB5E133"
+"id": "GD9AB5E133",
+"fam": "1303d6"
 },
 {
 "t": "ne",
@@ -64485,7 +64579,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (median 6)",
-"id": "GA8A2F93E8"
+"id": "GA8A2F93E8",
+"fam": "a52cce"
 },
 {
 "t": "ne",
@@ -64496,7 +64591,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (median 7)",
-"id": "GFAD4E7625"
+"id": "GFAD4E7625",
+"fam": "1303d6"
 },
 {
 "t": "ne",
@@ -64507,7 +64603,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (committee 1)",
-"id": "GA5258247C"
+"id": "GA5258247C",
+"fam": "f20f18"
 },
 {
 "t": "ne",
@@ -64518,7 +64615,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (committee 2)",
-"id": "GFB1930152"
+"id": "GFB1930152",
+"fam": "f20f18"
 },
 {
 "t": "ne",
@@ -64529,7 +64627,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (committee 3)",
-"id": "G4E26B6856"
+"id": "G4E26B6856",
+"fam": "f20f18"
 },
 {
 "t": "ne",
@@ -64540,7 +64639,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (committee 4)",
-"id": "GE0332F576"
+"id": "GE0332F576",
+"fam": "f20f18"
 },
 {
 "t": "ne",
@@ -64551,7 +64651,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (committee 5)",
-"id": "G418D76A59"
+"id": "G418D76A59",
+"fam": "f20f18"
 },
 {
 "t": "ne",
@@ -64562,7 +64663,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (committee 6)",
-"id": "GDF751F369"
+"id": "GDF751F369",
+"fam": "f20f18"
 },
 {
 "t": "ne",
@@ -64573,7 +64675,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (committee 7)",
-"id": "G89D535491"
+"id": "G89D535491",
+"fam": "f20f18"
 },
 {
 "t": "ne",
@@ -64622,17 +64725,6 @@
 {
 "t": "ne",
 "m": "Q",
-"s": "How many different arrangements of the letters of BANANA are there?",
-"a": "60",
-"ex": "6 letters give 6! orders, but A 3 times, N 2 times: swapping identical letters gives the same word. Divide: 6! / (3! × 2!) = 720 / 12 = 60.",
-"cat": "data",
-"lv": 2,
-"src": "Justujuu practice, computed (word arr 5)",
-"id": "GC75195D2D"
-},
-{
-"t": "ne",
-"m": "Q",
 "s": "How many different arrangements of the letters of DOLLAR are there?",
 "a": "360",
 "ex": "6 letters give 6! orders, but L 2 times: swapping identical letters gives the same word. Divide: 6! / (2!) = 720 / 2 = 360.",
@@ -64650,7 +64742,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (dice sum 1)",
-"id": "GC88972B98"
+"id": "GC88972B98",
+"fam": "18edfa"
 },
 {
 "t": "ne",
@@ -64661,7 +64754,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (dice sum 2)",
-"id": "G8CF58D47F"
+"id": "G8CF58D47F",
+"fam": "18edfa"
 },
 {
 "t": "ne",
@@ -64672,7 +64766,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (dice sum 3)",
-"id": "G91A4C43A6"
+"id": "G91A4C43A6",
+"fam": "18edfa"
 },
 {
 "t": "ne",
@@ -64683,7 +64778,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (dice sum 4)",
-"id": "GC492B94B1"
+"id": "GC492B94B1",
+"fam": "18edfa"
 },
 {
 "t": "ne",
@@ -64694,7 +64790,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (dice sum 5)",
-"id": "G3D1177B6C"
+"id": "G3D1177B6C",
+"fam": "18edfa"
 },
 {
 "t": "ne",
@@ -64705,7 +64802,8 @@
 "cat": "data",
 "lv": 1,
 "src": "Justujuu practice, computed (dice sum 6)",
-"id": "G1C8F7793D"
+"id": "G1C8F7793D",
+"fam": "18edfa"
 },
 {
 "t": "ne",
@@ -64716,7 +64814,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (no replace 1)",
-"id": "G2B604A782"
+"id": "G2B604A782",
+"fam": "899948"
 },
 {
 "t": "ne",
@@ -64727,7 +64826,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (no replace 2)",
-"id": "GC12C95263"
+"id": "GC12C95263",
+"fam": "899948"
 },
 {
 "t": "ne",
@@ -64738,7 +64838,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (no replace 3)",
-"id": "G1626FF5DF"
+"id": "G1626FF5DF",
+"fam": "899948"
 },
 {
 "t": "ne",
@@ -64749,7 +64850,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (no replace 4)",
-"id": "G93F6BA265"
+"id": "G93F6BA265",
+"fam": "899948"
 },
 {
 "t": "ne",
@@ -64760,7 +64862,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (no replace 5)",
-"id": "G6AC282830"
+"id": "G6AC282830",
+"fam": "899948"
 },
 {
 "t": "ne",
@@ -64771,7 +64874,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (no replace 6)",
-"id": "G5F54ECDBC"
+"id": "G5F54ECDBC",
+"fam": "899948"
 },
 {
 "t": "ne",
@@ -64782,7 +64886,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (no replace 7)",
-"id": "GB0CD94E88"
+"id": "GB0CD94E88",
+"fam": "899948"
 },
 {
 "t": "ne",
@@ -64793,7 +64898,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (weighted 1)",
-"id": "GA6D861F92"
+"id": "GA6D861F92",
+"fam": "4049a5"
 },
 {
 "t": "ne",
@@ -64804,7 +64910,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (weighted 2)",
-"id": "G2617BB547"
+"id": "G2617BB547",
+"fam": "4049a5"
 },
 {
 "t": "ne",
@@ -64815,7 +64922,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (weighted 3)",
-"id": "G814EC5ACB"
+"id": "G814EC5ACB",
+"fam": "4049a5"
 },
 {
 "t": "ne",
@@ -64826,7 +64934,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (weighted 4)",
-"id": "G2AC0B62CA"
+"id": "G2AC0B62CA",
+"fam": "4049a5"
 },
 {
 "t": "ne",
@@ -64837,7 +64946,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (weighted 5)",
-"id": "G721F25726"
+"id": "G721F25726",
+"fam": "4049a5"
 },
 {
 "t": "ne",
@@ -64848,7 +64958,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (weighted 6)",
-"id": "GF63AF3EB1"
+"id": "GF63AF3EB1",
+"fam": "4049a5"
 },
 {
 "t": "qc",
@@ -64869,7 +64980,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sd 1)",
-"id": "GD660BE861"
+"id": "GD660BE861",
+"fam": "ca227e"
 },
 {
 "t": "qc",
@@ -64890,7 +65002,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sd 2)",
-"id": "G172952AD0"
+"id": "G172952AD0",
+"fam": "4882ef"
 },
 {
 "t": "qc",
@@ -64911,7 +65024,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sd 3)",
-"id": "G6EA1592A4"
+"id": "G6EA1592A4",
+"fam": "4882ef"
 },
 {
 "t": "qc",
@@ -64932,7 +65046,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sd 4)",
-"id": "G85D046051"
+"id": "G85D046051",
+"fam": "4882ef"
 },
 {
 "t": "qc",
@@ -64953,7 +65068,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sd 5)",
-"id": "GC36A546CF"
+"id": "GC36A546CF",
+"fam": "ca227e"
 },
 {
 "t": "qc",
@@ -64974,7 +65090,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (qc sd 6)",
-"id": "G4954ECABC"
+"id": "G4954ECABC",
+"fam": "4882ef"
 },
 {
 "t": "mc",
@@ -64994,7 +65111,8 @@
 "lv": 2,
 "ex": "500 is the mean, and 600 is 1 standard deviation above the mean. Using about 34% between the mean and 1 SD and 13.5% between 1 and 2 SD on each side, the share is about 34%.",
 "src": "Justujuu practice, computed (normal pct 1)",
-"id": "GBB7BBE696"
+"id": "GBB7BBE696",
+"fam": "844ba0"
 },
 {
 "t": "mc",
@@ -65014,7 +65132,8 @@
 "lv": 2,
 "ex": "70 is 2 standard deviations below the mean, and 130 is 2 standard deviations above the mean. Using about 34% between the mean and 1 SD and 13.5% between 1 and 2 SD on each side, the share is about 95%.",
 "src": "Justujuu practice, computed (normal pct 2)",
-"id": "G3BAAF8C15"
+"id": "G3BAAF8C15",
+"fam": "844ba0"
 },
 {
 "t": "mc",
@@ -65034,7 +65153,8 @@
 "lv": 2,
 "ex": "54 is 2 standard deviations below the mean, and 70 is the mean. Using about 34% between the mean and 1 SD and 13.5% between 1 and 2 SD on each side, the share is about 47.5%.",
 "src": "Justujuu practice, computed (normal pct 3)",
-"id": "GBE27C7C74"
+"id": "GBE27C7C74",
+"fam": "844ba0"
 },
 {
 "t": "mc",
@@ -65054,7 +65174,8 @@
 "lv": 2,
 "ex": "100 is the mean, and 115 is 1 standard deviation above the mean. Using about 34% between the mean and 1 SD and 13.5% between 1 and 2 SD on each side, the share is about 34%.",
 "src": "Justujuu practice, computed (normal pct 4)",
-"id": "GF564E1DDF"
+"id": "GF564E1DDF",
+"fam": "844ba0"
 },
 {
 "t": "mc",
@@ -65074,7 +65195,8 @@
 "lv": 2,
 "ex": "150 is 2 standard deviations below the mean, and 200 is the mean. Using about 34% between the mean and 1 SD and 13.5% between 1 and 2 SD on each side, the share is about 47.5%.",
 "src": "Justujuu practice, computed (normal pct 5)",
-"id": "G13C00A853"
+"id": "G13C00A853",
+"fam": "844ba0"
 },
 {
 "t": "mc",
@@ -65094,7 +65216,8 @@
 "lv": 2,
 "ex": "200 is the mean, and 225 is 1 standard deviation above the mean. Using about 34% between the mean and 1 SD and 13.5% between 1 and 2 SD on each side, the share is about 34%.",
 "src": "Justujuu practice, computed (normal pct 6)",
-"id": "GE9C21C11D"
+"id": "GE9C21C11D",
+"fam": "844ba0"
 },
 {
 "t": "ne",
@@ -65105,7 +65228,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (sets overlap 1)",
-"id": "G1FE4C096E"
+"id": "G1FE4C096E",
+"fam": "083d2e"
 },
 {
 "t": "ne",
@@ -65116,7 +65240,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (sets overlap 2)",
-"id": "G9D9091440"
+"id": "G9D9091440",
+"fam": "083d2e"
 },
 {
 "t": "ne",
@@ -65127,7 +65252,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (sets overlap 3)",
-"id": "GD684074A4"
+"id": "GD684074A4",
+"fam": "083d2e"
 },
 {
 "t": "ne",
@@ -65138,7 +65264,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (sets overlap 4)",
-"id": "G616FDF198"
+"id": "G616FDF198",
+"fam": "083d2e"
 },
 {
 "t": "ne",
@@ -65149,7 +65276,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (sets overlap 5)",
-"id": "GE27FEBF6A"
+"id": "GE27FEBF6A",
+"fam": "083d2e"
 },
 {
 "t": "ne",
@@ -65160,7 +65288,8 @@
 "cat": "data",
 "lv": 2,
 "src": "Justujuu practice, computed (sets overlap 6)",
-"id": "G9483D005E"
+"id": "G9483D005E",
+"fam": "083d2e"
 }
 ]
 }

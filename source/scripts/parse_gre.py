@@ -556,6 +556,21 @@ def main():
         drop.add(id(y.get('_q', y)))
         print(f'GRE: practice copy of a mock question left out ({j}): {(y.get("s") or "")[:70]}')
     qs = [q for q in qs if id(q) not in drop]; items = [it for it in items if id(it) not in drop]
+    # duplicates inside the practice banks (same question, numbers in another order, or the same comparison with one
+    # quantity changed): keep the owner's copy, else the first; template families stay but a set takes one of each
+    gone = set()
+    for x, y, j, why in GI.dup_pairs(items):
+        if id(x) in gone or id(y) in gone: continue
+        keep, lose = (y, x) if 'computed' in x['src'] and 'computed' not in y['src'] else (x, y)
+        gone.add(id(lose)); print(f'GRE: duplicate practice question left out ({why}): {lose["src"]} = {keep["src"]}')
+    lost = {it['src']: it['s'].strip()[:40] for it in items if id(it) in gone}
+    items = [it for it in items if id(it) not in gone]
+    qs = [q for q in qs if not (q.get('src') in lost and re.sub(r'^Compare the two quantities\.\s*', '', q['q'].split('\n\n')[-1]).startswith(lost[q['src']]))]
+    fam = GI.families(items)
+    for it in items:
+        if it['id'] in fam: it['fam'] = fam[it['id']]
+    for x, y, j, why in GI.dup_pairs(mock_all):
+        print(f'GRE WARNING: duplicate inside the mock tests ({why}): {x["src"]} / {y["src"]}')
     seen = {}
     for x, y, j in GI.near_dups(mock_all, mock_all, 0.75):
         a, b = x['src'].split(',')[0], y['src'].split(',')[0]

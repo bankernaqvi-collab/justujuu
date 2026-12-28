@@ -4459,7 +4459,7 @@ GRE_DIAG_AREAS = [   # key, section, name, picks (question sources; never mock-t
      [('gre/reading-comprehension.html', 'Reading comprehension'), ('gre/reading-practice.html', 'Reading practice'), ('T:Reading Comprehension and Arguments', 'Reading practice online')]),
     ('arg', 'Verbal', 'Critical reasoning (arguments)', ['Reading practice, question 21', 'Reading practice, question 23', 'Practice bank, question 94', 'Practice bank, question 99'],
      'For every argument, find the conclusion and the evidence, then the gap between them: a correlation taken as a cause, an unrepresentative sample, another explanation, a changed base number.',
-     [('gre/reading-comprehension.html#argument-analysis', 'Argument analysis'), ('gre/drills.html', 'Drills: spot the flaw'), ('T:Reading Comprehension and Arguments', 'Argument practice online')]),
+     [('gre/critical-reasoning.html', 'Critical reasoning and arguments'), ('gre/practice.html?set=arg', 'Critical reasoning practice'), ('T:Critical Reasoning: Arguments', 'Argument questions online'), ('gre/reading-comprehension.html#argument-analysis', 'Argument analysis')]),
     ('arith', 'Quantitative', 'Arithmetic', ['Justujuu practice, computed (reverse percent 2)', 'Practice bank, question 12', 'Justujuu practice, computed (successive 1)', 'Justujuu practice, computed (ratio chain 3)'],
      'Rework percentages, ratios, remainders and number properties from the arithmetic chapter, learn the formula sheet, and do mental-maths drills before reaching for the calculator.',
      [('gre/arithmetic.html', 'Arithmetic'), ('gre/planner-and-formulas.html', 'Formula sheet'), ('T:Problem Solving: One Answer', 'Problem-solving practice')]),
@@ -4519,32 +4519,36 @@ var $=function(s,r){{return (r||document).querySelector(s);}},esc=function(s){{r
 var KEY='jj_gre_diag',t0=0,tick=null;
 function band(p){{return p<.25?[135,143]:p<.45?[142,149]:p<.6?[148,154]:p<.75?[153,158]:p<.9?[157,163]:[162,168];}}
 function level(p){{return p<.4?'Beginner':p<.6?'Developing':p<.8?'Intermediate':'Advanced';}}
-function status(c){{return c>=3?['Strong','gdok']:c==2?['Developing','gdmid']:['Weak','gdlow'];}}
+function status(o){{if(o.a<2)return ['Not judged: too few answered','gdna'];var p=o.c/o.a;return p>=.75?['Strong','gdok']:p>=.5?['Developing','gdmid']:['Weak','gdlow'];}}
+function cell(o){{return o.c+' right of '+o.a+' answered'+(o.sk?' · '+o.sk+' skipped':'');}}
 function fmt(s){{s=Math.round(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}}
 function save(r){{try{{localStorage.setItem(KEY,JSON.stringify(r));}}catch(e){{}}}}
 function load(){{try{{return JSON.parse(localStorage.getItem(KEY)||'null');}}catch(e){{return null;}}}}
 function sel(id,vals,def,suf){{return '<select id="'+id+'">'+vals.map(function(v){{return '<option value="'+v+'"'+(v==def?' selected':'')+'>'+v+(suf||'')+'</option>';}}).join('')+'</select>';}}
 function report(r,fresh){{
   var A=D.areas,by={{}},sec={{Verbal:[0,0],Quantitative:[0,0]}};
-  A.forEach(function(a){{by[a.k]={{c:r.areas[a.k]||0,t:4}};sec[a.s][0]+=by[a.k].c;sec[a.s][1]+=4;}});
+  A.forEach(function(a){{by[a.k]={{c:r.areas[a.k]||0,t:4,a:4,sk:0}};sec[a.s][0]+=by[a.k].c;sec[a.s][1]+=4;}});
+  if(r.ans)D.q.forEach(function(q,i){{if(r.ans[i]<0&&by[q.k]){{by[q.k].a--;by[q.k].sk++;}}}});   // skipped: not a mistake, not a weakness
+  var skips=D.q.filter(function(q,i){{return r.ans&&r.ans[i]<0;}}).length;
   var pv=sec.Verbal[0]/sec.Verbal[1],pq=sec.Quantitative[0]/sec.Quantitative[1],bv=band(pv),bq=band(pq),all=(sec.Verbal[0]+sec.Quantitative[0])/(sec.Verbal[1]+sec.Quantitative[1]);
-  var order=A.slice().sort(function(x,y){{return by[x.k].c-by[y.k].c;}});
-  var weak=order.filter(function(a){{return by[a.k].c<=1;}}),strong=order.filter(function(a){{return by[a.k].c>=3;}});
+  var rate=function(a){{var o=by[a.k];return o.a<2?2:o.c/o.a;}};
+  var order=A.slice().sort(function(x,y){{return rate(x)-rate(y);}});
+  var weak=order.filter(function(a){{return status(by[a.k])[1]==='gdlow';}}),strong=order.filter(function(a){{return status(by[a.k])[1]==='gdok';}}),nj=order.filter(function(a){{return status(by[a.k])[1]==='gdna';}});
   var h='<h2>Your GRE diagnostic report</h2><p class="note">Taken '+new Date(r.ts).toLocaleDateString('en-GB',{{day:'numeric',month:'long',year:'numeric'}})+(r.secs?' · time taken '+fmt(r.secs):'')+'</p>';
   h+='<div class="gdsum"><div><b>Verbal</b><span class="gdbig">'+sec.Verbal[0]+'/'+sec.Verbal[1]+'</span>'+level(pv)+'</div><div><b>Quantitative</b><span class="gdbig">'+sec.Quantitative[0]+'/'+sec.Quantitative[1]+'</span>'+level(pq)+'</div></div>';
-  h+='<p class="note">These are practice marks from a short test, not GRE scores (ETS scores each section 130–170). Only ETS’s free POWERPREP tests give an official estimate of your score.</p>';
-  h+='<h3>Area by area</h3><table class="gdtab"><thead><tr><th>Area</th><th>Correct</th><th>Status</th></tr></thead><tbody>'+A.map(function(a){{var s=status(by[a.k].c);return '<tr><td>'+esc(a.s.charAt(0))+' · '+esc(a.n)+'</td><td>'+by[a.k].c+'/4</td><td><span class="gdst '+s[1]+'">'+s[0]+'</span></td></tr>';}}).join('')+'</tbody></table>';
-  h+='<p><b>Your strengths:</b> '+(strong.length?strong.map(function(a){{return esc(a.n);}}).join(', '):'none yet: every area needs work, so start with the foundations.')+'<br><b>Work on first:</b> '+(weak.length?weak.map(function(a){{return esc(a.n);}}).join(', '):'no area is weak; raise your developing areas and practise speed.')+'</p>';
+  h+='<p class="note">These are practice marks from a short test, not GRE scores (ETS scores each section 130–170). Only ETS’s free POWERPREP tests give an official estimate of your score.'+(skips?' You skipped '+skips+' question'+(skips>1?'s':'')+'. Skipped questions are shown on their own: an area is rated on the questions you answered, and a skip is never counted as a weakness.':'')+'</p>';
+  h+='<h3>Area by area</h3><table class="gdtab"><thead><tr><th>Area</th><th>Correct</th><th>Status</th></tr></thead><tbody>'+A.map(function(a){{var s=status(by[a.k]);return '<tr><td>'+esc(a.s.charAt(0))+' · '+esc(a.n)+'</td><td>'+cell(by[a.k])+'</td><td><span class="gdst '+s[1]+'">'+s[0]+'</span></td></tr>';}}).join('')+'</tbody></table>';
+  h+='<p><b>Your strengths:</b> '+(strong.length?strong.map(function(a){{return esc(a.n);}}).join(', '):'none yet: every area needs work, so start with the foundations.')+'<br><b>Work on first:</b> '+(weak.length?weak.map(function(a){{return esc(a.n);}}).join(', '):'no area is weak; raise your developing areas and practise speed.')+(nj.length?'<br><b>Not judged</b> (you skipped most of these): '+nj.map(function(a){{return esc(a.n);}}).join(', ')+'. Try them again before you plan.':'')+'</p>';
   h+='<h3>Your strategy, weakest area first</h3>';
   if(all<.4) h+='<p class="gdtip"><b>Start with the basics.</b> Your overall score suggests building foundations first: work through <a href="foundations.html">Foundations: maths and English from the beginning</a> and its self-test before the GRE topics.</p>';
-  order.forEach(function(a){{var s=status(by[a.k].c);h+='<div class="gdarea '+s[1]+'"><p><b>'+esc(a.n)+'</b> <span class="gdst '+s[1]+'">'+s[0]+' · '+by[a.k].c+'/4</span></p><p>'+esc(a.adv)+'</p><p class="gdlinks">'+a.l.map(function(l){{return '<a href="'+l[0]+'">'+esc(l[1])+'</a>';}}).join(' · ')+'</p></div>';}});
+  order.forEach(function(a){{var s=status(by[a.k]);h+='<div class="gdarea '+s[1]+'"><p><b>'+esc(a.n)+'</b> <span class="gdst '+s[1]+'">'+s[0]+' · '+cell(by[a.k])+'</span></p><p>'+esc(a.adv)+'</p><p class="gdlinks">'+a.l.map(function(l){{return '<a href="'+l[0]+'">'+esc(l[1])+'</a>';}}).join(' · ')+'</p></div>';}});
   h+='<div class="gdarea"><p><b>Analytical Writing</b> <span class="gdst gdmid">Not tested here</span></p><p>Write one timed Issue essay (30 minutes) this week and compare it with the model essays and their self-check list.</p><p class="gdlinks"><a href="analytical-writing.html">Analytical Writing</a> · <a href="model-essays.html">Model essays</a></p></div>';
   h+='<h3>How long will your preparation take?</h3><p>Choose your target scores and the time you can study each day.</p><div class="gdplan">'
     +'<label>Target Verbal '+sel('gdtv',[145,150,153,155,158,160,163,165,168,170],r.tv||Math.min(170,Math.max(150,bv[1]+3)))+'</label>'
     +'<label>Target Quantitative '+sel('gdtq',[145,150,153,155,158,160,163,165,168,170],r.tq||Math.min(170,Math.max(155,bq[1]+3)))+'</label>'
     +'<label>Study time a day '+sel('gdhd',[1,1.5,2,3,4,5],r.hd||2,' h')+'</label>'+'<label>Official Verbal score so far (POWERPREP or a real GRE) '+sel('gdov',['none',140,145,150,153,155,158,160,163,165],r.ov||'none')+'</label>'+'<label>Official Quantitative score so far '+sel('gdoq',['none',140,145,150,153,155,158,160,163,165],r.oq||'none')+'</label></div><div id="gdest"></div>';
   h+='<p class="note">This is a planning estimate by Justujuu’s rule of thumb, not an ETS figure: about 25 hours to learn the test and take the mock tests, about 7 hours for each score point you need to gain in a section, and 8 more hours for each weak area, studying six days a week. Without an official score it starts from a rough level taken from your diagnostic marks, which is not shown as a score; enter your POWERPREP scores once you have them for a better plan.</p>';
-  h+='<details class="gdrev"><summary>See the answers and explanations</summary>'+D.q.map(function(q){{var g=r.ans?r.ans[q.n-1]:-1,ok=g===q.a;return '<p><b>'+q.n+'.</b> '+(g<0?'<span class="gdst gdlow">Not answered</span>':ok?'<span class="gdst gdok">Right</span>':'<span class="gdst gdlow">Wrong</span>')+' Answer: '+'ABCDE'.charAt(q.a)+') '+esc(q.o)+(q.ex?'<br><span class="note">'+esc(q.ex)+'</span>':'')+'</p>';}}).join('')+'</details>';
+  h+='<details class="gdrev"><summary>See the answers and explanations</summary>'+D.q.map(function(q){{var g=r.ans?r.ans[q.n-1]:-1,ok=g===q.a;return '<p><b>'+q.n+'.</b> '+(g<0?'<span class="gdst gdna">Skipped</span>':ok?'<span class="gdst gdok">Right</span>':'<span class="gdst gdlow">Wrong</span>')+' Answer: '+'ABCDE'.charAt(q.a)+') '+esc(q.o)+(q.ex?'<br><span class="note">'+esc(q.ex)+'</span>':'')+'</p>';}}).join('')+'</details>';
   h+='<div class="btns"><a class="btn red" href="../gre.html">Go to the GRE course</a><a class="btn ghost" href="study-plan.html#plans">Study plans</a><a class="btn ghost" href="simulator.html">GRE simulator</a><a class="btn ghost" href="my-progress.html">My GRE progress</a><button class="btn ghost" type="button" id="gdagain">Take the diagnostic again</button></div>';
   var box=$('#gdreport');box.innerHTML=h;box.hidden=false;
   function est(){{
@@ -4591,23 +4595,36 @@ if GRE:
                'geometry': 'Problem Solving: One Answer', 'data-analysis': 'Problem Solving: One Answer', 'drills': 'Quantitative Comparison',
                'hard-maths': 'Hard Quantitative: One Answer', 'critical-reasoning': 'Critical Reasoning: Arguments', 'maths-bank-2': 'Problem Solving: One Answer',
                **{f'data-and-maths-{i}': 'Problem Solving: One Answer' for i in (1, 3, 4, 5, 6, 7, 8, 9)}, **{f'verbal-bank-{i}': 'Text Completion: One Blank' for i in range(1, 10)}}
+    # Unicode superscripts/subscripts (x², 2ˣ⁺³, a₁) as <sup>/<sub> in text, so every phone font shows them alike (GRE technical
+    # directions, 29 Dec 2026, item 8); only text between tags is changed
+    import unicodedata as _ud
+    _GSUPR = re.compile('[\u00B2\u00B3\u00B9\u02B0-\u02B8\u02E0-\u02E4\u1D2C-\u1D61\u1D9B-\u1DBF\u2070-\u207F]+')
+    _GSUBR = re.compile('[\u2080-\u209C\u1D62-\u1D6A]+')
+    def _gre_supsub(h):
+        pl = lambda x: _ud.normalize('NFKC', x.group(0)).replace('-', '−')
+        def txt(m):
+            t = _GSUPR.sub(lambda x: '<sup>' + pl(x) + '</sup>', m.group(0))
+            return _GSUBR.sub(lambda x: '<sub>' + pl(x) + '</sub>', t)
+        return re.sub(r'>[^<]+', txt, h)
     def _gtp(name, up=''):
         return up + TOPIC[(GRE_NAME, name)][1]['path'] if (GRE_NAME, name) in TOPIC else None
     _grows = ''
     for _gn, _gl in _GGRP:
         _grows += f'<h3>{e(_gn)}</h3>' + ''.join(f'<div class="topic"><a class="t" href="gre/{x}.html">{e(_GCH[x]["title"])}</a><span class="n">Notes</span></div>' for x in _gl)
     _gpr = ''.join(f'<div class="topic"><a class="t" href="{_gtp(n)}">{e(n)}</a><span class="n">{e(w)}</span><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_gtp(n)}#testmount">Test</a></div>' for n, w in GRE_TOPICS if _gtp(n))
-    GRE_LOG = [('29 December 2026', 'New editions of the notes and mock tests: six more full mock tests (5 to 10, each with a harder second Verbal and Quantitative section built from hard bank questions that appear nowhere else), and new question banks: hard maths, ten data and maths banks, critical reasoning and nine verbal banks, all online in every format and on their own pages; study plans now include every bank and all ten mocks.'),
+    GRE_LOG = [('29 December 2026', 'Technical review: results now count right, wrong and skipped separately; a skipped question is never a mistake or a weak area, and its time is left out of averages; progress is merged between tabs, the browser and your account (it had stayed in the browser only), and an unfinished mock can be resumed on another device; a Critical reasoning practice tool; an automatic duplicate check that stops publication if the same question appears twice; powers and subscripts drawn the same way on every phone.'),
+               ('29 December 2026', 'New editions of the notes and mock tests: six more full mock tests (5 to 10, each with a harder second Verbal and Quantitative section built from hard bank questions that appear nowhere else), and new question banks: hard maths, ten data and maths banks, critical reasoning and nine verbal banks, all online in every format and on their own pages; study plans now include every bank and all ten mocks.'),
                ('28 December 2026', 'GRE corner reviewed after an outside audit: mock tests separated from the practice banks (no question in both); a full simulator with section timers, adaptive second sections, Mark and Review and a calculator; every GRE format added (numeric entry, select all, sentence equivalence, two- and three-blank completion, select in passage); step-by-step solutions for every mock Quantitative question; computed Quantitative practice; a completed formula sheet; 4-, 8- and 12-week plans; a writing studio; a progress report; the diagnostic no longer shows a score band.'),
                ('28 December 2026', 'GRE section added from the owner’s notes and mock-test files; fees checked against ETS (US$249 from 1 August 2026).')]
     _ghub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › GRE</p>
-<h1>GRE Preparation: Notes, Practice Questions and Mock Tests</h1><p>The GRE General Test, run by ETS, is used by graduate, business and law schools abroad to compare applicants for master’s, MBA and PhD programmes. Here is a complete course for it, free: what the test is and how to book it from Pakistan, every Quantitative and Verbal topic explained with worked examples, Analytical Writing with a timed writing studio, a vocabulary bank, practice in every GRE question format, a full-length adaptive simulator with four mock tests, study plans and a progress report.</p>
+<h1>GRE Preparation: Notes, Practice Questions and Mock Tests</h1><p>The GRE General Test, run by ETS, is used by graduate, business and law schools abroad to compare applicants for master’s, MBA and PhD programmes. Here is a complete course for it, free: what the test is and how to book it from Pakistan, every Quantitative and Verbal topic explained with worked examples, Analytical Writing with a timed writing studio, a vocabulary bank, practice in every GRE question format, a full-length adaptive simulator with ten mock tests, study plans and a progress report.</p>
 <div class="btns"><a class="btn red" href="gre/diagnostic.html">New here? Take the diagnostic test</a><a class="btn ghost" href="gre/how-to-apply.html">What the GRE is and how to apply</a><a class="btn ghost" href="gre/simulator.html">GRE simulator</a><a class="btn ghost" href="gre/practice.html">Practice by format</a><a class="btn ghost" href="gre/writing.html">Writing studio</a><a class="btn ghost" href="gre/my-progress.html">My GRE progress</a><a class="btn ghost" href="gre-preparation-pakistan.html">GRE in Pakistan</a></div></div></section>
 <section class="band"><div class="wrap"><div class="gdhub"><h2>Start with the diagnostic test</h2><p>About 45 minutes of questions in the GRE’s formats, across eight Verbal and Quantitative areas. Your report shows where you are strong and weak, a strategy for each area, and how many weeks of preparation you need for your target score.</p><div id="gdhublast"></div><p><a class="btn red" href="gre/diagnostic.html">Take the diagnostic test</a></p></div></div></section>
 <script>(function(){{try{{var r=JSON.parse(localStorage.getItem('jj_gre_diag')||'null');if(!r||!r.areas)return;var v=0,q=0;['vocab','tc','rc','arg'].forEach(function(k){{v+=r.areas[k]||0;}});['arith','alg','geo','data'].forEach(function(k){{q+=r.areas[k]||0;}});document.getElementById('gdhublast').innerHTML='<p class="note">Your last diagnostic: Verbal '+v+'/16, Quantitative '+q+'/16'+(r.wk?', about '+r.wk+' weeks of preparation for your target':'')+'. <a href="gre/diagnostic.html">See your report</a></p>';}}catch(e){{}}}})();</script>
 <section class="band"><div class="wrap"><h2>Your GRE tools</h2><div class="gtools4">
-<a class="gtool" href="gre/simulator.html"><b>🖥 GRE simulator</b><span>Full test: essay, two Verbal and two Quant sections with their own timers, adaptive second sections, Mark and Review, calculator. Four mocks.</span></a>
+<a class="gtool" href="gre/simulator.html"><b>🖥 GRE simulator</b><span>Full test: essay, two Verbal and two Quant sections with their own timers, adaptive second sections, Mark and Review, calculator. Ten mocks.</span></a>
 <a class="gtool" href="gre/practice.html"><b>🎯 Practice by format</b><span>Text completion with 1–3 blanks, sentence equivalence, reading, arguments, comparison, numeric entry, select all, data.</span></a>
+<a class="gtool" href="gre/practice.html?set=arg"><b>🧩 Critical reasoning</b><span>Short arguments: strengthen, weaken, assumption, flaw, inference and the bold-face questions, with a reason for every answer.</span></a>
 <a class="gtool" href="gre/writing.html"><b>✍ Writing studio</b><span>Timed Issue essays with a word count and autosave, the six score levels and sample essays at three levels.</span></a>
 <a class="gtool" href="gre/my-progress.html"><b>📈 My GRE progress</b><span>Accuracy by chapter, format and difficulty, time per question, mock marks over time, mistakes to redo.</span></a>
 <a class="gtool" href="gre/study-plan.html#plans"><b>🗓 Study plans</b><span>4, 8 or 12 weeks, with every chapter, practice set and mock test, and boxes to tick.</span></a>
@@ -4636,9 +4653,12 @@ if GRE:
         nav = ('<div class="navrow" style="max-width:820px">' + (f'<a class="btn ghost" href="{prv["slug"]}.html">‹ {e(prv["title"][:44])}</a>' if prv else '<span></span>')
                + (f'<a class="btn" href="{nxt["slug"]}.html">{e(nxt["title"][:44])} ›</a>' if nxt else '<a class="btn" href="../gre.html">All chapters ›</a>') + '</div>')
         _h = re.sub(r'(<table>.*?</table>)', r'<div class="scroll">\1</div>', c['html'], flags=re.S)
+        _h = _gre_supsub(_h)
         _pt = _gtp(_GPRACT[slug], '../') if slug in _GPRACT else None
         _fset = {'arithmetic': 'mixQ', 'algebra': 'mixQ', 'geometry': 'mixQ', 'data-analysis': 'data', 'quantitative-question-types': 'qc', 'word-problems': 'ne', 'drills': 'qc',
-                 'reading-comprehension': 'rc', 'reading-practice': 'rc', 'text-completion-sentence-equivalence': 'tcn', 'practice-bank': 'mixQ', 'practice-questions': 'mixQ'}.get(slug)
+                 'reading-comprehension': 'rc', 'reading-practice': 'rc', 'text-completion-sentence-equivalence': 'tcn', 'practice-bank': 'mixQ', 'practice-questions': 'mixQ',
+                 'critical-reasoning': 'arg', 'hard-maths': 'mixQ&amp;lv=3', 'maths-bank-2': 'mixQ', **{f'data-and-maths-{i}': 'data' for i in range(1, 10)},
+                 **{f'verbal-bank-{i}': 'mixV' for i in range(1, 10)}}.get(slug)
         _plk = [x for x in [f'<a href="{_pt}">{e(_GPRACT[slug])}</a>' if _pt else '', f'<a href="practice.html?set={_fset}">practice by format</a>' if _fset else '',
                 '<a href="simulator.html">GRE simulator</a>' if (_pt or _fset) else '', '<a href="writing.html">writing studio</a>' if slug in ('analytical-writing', 'model-essays') else ''] if x]
         _pl = ('<p class="note" style="margin-top:22px">Practise online: ' + ' · '.join(_plk) + '</p>') if _plk else ''
@@ -6452,7 +6472,7 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <div><h1>Choose your exam</h1>
 <p class="lead">MCQs, notes, past papers and mock tests, sorted by exam. Every test ends with a topic-wise analysis. No fees, ever.</p>
 <div class="xdoors">{DOORS}</div>
-<div class="grehero" role="region" aria-label="GRE preparation"><span class="ic" aria-hidden="true">🌐</span><div class="t"><b>New: complete GRE preparation, free</b><span>A diagnostic test, every question format, a full adaptive simulator with four mock tests, a writing studio and study plans.</span></div><div class="b"><a class="btn red" href="gre/diagnostic.html">Free diagnostic</a><a class="btn ghost" href="gre.html">GRE course</a></div></div>
+<div class="grehero" role="region" aria-label="GRE preparation"><span class="ic" aria-hidden="true">🌐</span><div class="t"><b>New: complete GRE preparation, free</b><span>A diagnostic test, every question format, a full adaptive simulator with ten mock tests, a writing studio and study plans.</span></div><div class="b"><a class="btn red" href="gre/diagnostic.html">Free diagnostic</a><a class="btn ghost" href="gre.html">GRE course</a></div></div>
 <div class="askhero slim" role="region" aria-label="Ask Justujuu"><span class="ic" aria-hidden="true">🙋</span>
 <div class="t"><b>Ask Justujuu</b><span>Ask about any exam, your preparation or your career. The team answers on the site.</span><span class="ur" lang="ur" dir="rtl">{ASK_UR}</span></div>
 <div class="b"><a class="btn red" href="ask.html">Ask a question</a><a class="btn ghost" href="ask.html#qaall">Read answers</a></div></div>

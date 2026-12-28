@@ -103,7 +103,17 @@ if os.path.exists(_gs) and os.path.exists(_gp):
     for k in _bad: H(f'GRE mock question also in the practice banks: {k[:90]}')
     for i, n in _ids.items():
         if n > 1: H(f'GRE question ID used twice: {i}')
-    rep.append(f'GRE: {len(_mk)} mock questions in {len(_mocks)} mocks, {len(_prac)} practice questions, {len(_gre_mcq)} topic-page questions; {len(_bad)} mock questions found in practice')
+    # automated duplicate and near-duplicate check (GRE technical directions, 29 Dec 2026, item 6): the same question
+    # twice in the practice banks, inside or across the mocks, or between a mock and the banks stops the build
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import gre_items as _GI
+    _mall = [it for m in _mocks for sec in m['sec'].values() for var in ('std', 'hard') for it in sec.get(var, [])]
+    _nd = 0
+    for x, y, j, why in _GI.dup_pairs(_prac): H(f'GRE duplicate in the practice banks ({why}): {x["src"]} / {y["src"]}'); _nd += 1
+    for x, y, j, why in _GI.dup_pairs(_mall): H(f'GRE duplicate in the mock tests ({why}): {x["src"]} / {y["src"]}'); _nd += 1
+    for x, y, j, why in _GI.dup_pairs(_mall, others=_prac): H(f'GRE mock question also in practice ({why}): {x["src"]} / {y["src"]}'); _nd += 1
+    _fam = len({it['fam'] for it in _prac if it.get('fam')})
+    rep.append(f'GRE: {len(_mk)} mock questions in {len(_mocks)} mocks, {len(_prac)} practice questions, {len(_gre_mcq)} topic-page questions; {len(_bad)} mock questions found in practice; duplicate scan: {_nd} duplicates, {_fam} number-template families (one per practice set)')
 # ---- pages: links, titles, banned names, expired badges, repeated paragraphs
 files = set()
 for r, _, fs in os.walk(PUB):

@@ -977,8 +977,8 @@ footer a,footer h3{color:#1f2a5c}footer a:hover{color:var(--blue)}
 .gdsum b{display:block}.gdbig{display:block;font-size:30px;font-weight:800;line-height:1.2}
 .gdtab{width:100%;border-collapse:collapse;margin:8px 0}.gdtab td,.gdtab th{border-bottom:1px solid var(--line);padding:8px;text-align:left}
 .gdst{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
-.gdok{--g:#0b6e4f}.gdmid{--g:#a86b00}.gdlow{--g:#b8324c}
-.gdst.gdok,.gdst.gdmid,.gdst.gdlow{color:#fff;background:var(--g)}
+.gdok{--g:#0b6e4f}.gdmid{--g:#a86b00}.gdlow{--g:#b8324c}.gdna{--g:#5b6480}
+.gdst.gdok,.gdst.gdmid,.gdst.gdlow,.gdst.gdna{color:#fff;background:var(--g)}
 .gdarea{border-left:5px solid var(--g,#7d8bb0);padding:8px 14px;margin:12px 0;background:var(--soft);border-radius:0 10px 10px 0}
 .gdarea p{margin:.3em 0}.gdlinks a{font-weight:600}
 .gdplan{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0}.gdplan label{display:flex;flex-direction:column;font-weight:600;font-size:14px}
@@ -1039,7 +1039,7 @@ footer a,footer h3{color:#1f2a5c}footer a:hover{color:var(--blue)}
 .gsum>div{border:1px solid #cfd6e6;border-radius:12px;padding:12px;background:#f7f9fd;display:flex;flex-direction:column;gap:2px}.gsum span{font-size:13px;text-transform:uppercase;color:#4a5272}.gsum b{font-size:28px}.gsum small{font-size:13px;color:#4a5272}
 .gtab{border-collapse:collapse;width:100%;margin:6px 0 14px}.gtab th,.gtab td{border-bottom:1px solid #e1e5ef;padding:7px 8px;text-align:left;font-size:15px}
 .gbarm{display:inline-block;width:80px;height:8px;background:#e1e5ef;border-radius:4px;vertical-align:middle;margin-right:6px}.gbarm i{display:block;height:100%;background:#1f5fa8;border-radius:4px}
-.grev{border:1px solid #e1e5ef;border-left:5px solid #9aa6c4;border-radius:10px;margin:12px 0;padding:0 0 8px;background:#fff}.grev.right{border-left-color:#2e7d32}.grev.wrong{border-left-color:#b3261e}
+.grev{border:1px solid #e1e5ef;border-left:5px solid #9aa6c4;border-radius:10px;margin:12px 0;padding:0 0 8px;background:#fff}.grev.right{border-left-color:#2e7d32}.grev.wrong{border-left-color:#b3261e}.grev.skip{border-left-color:#c9a227}
 .grevh{padding:8px 12px;background:#f7f9fd;font-size:14px}.grev>p{padding:0 14px;margin:6px 0}.gro .gq{padding:10px 14px}
 .gid{float:right;color:#6a7392;font-size:12px}.gex{line-height:1.6}.gsrc{font-size:13px;color:#6a7392}
 .linkbtn{background:none;border:0;padding:0;color:#1f5fa8;text-decoration:underline;cursor:pointer;font:inherit}
@@ -1053,7 +1053,7 @@ footer a,footer h3{color:#1f2a5c}footer a:hover{color:var(--blue)}
 .gsets{display:flex;flex-wrap:wrap;gap:6px}
 .gprompts{display:grid;gap:8px}.gpr{text-align:left;font:inherit;padding:12px;border:1px solid #c7cfe0;border-radius:10px;background:#fff;cursor:pointer;display:flex;flex-direction:column;gap:4px}.gpr span{font-size:13px;color:#4a5272}
 .grub{margin:16px}.gsamp{border:1px solid #e1e5ef;border-radius:10px;padding:8px 14px;margin:8px 0}.gsamp summary{cursor:pointer}
-.gstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:0 0 14px}.gstats>div{border:1px solid #cfd6e6;border-radius:12px;padding:12px;background:#f7f9fd;display:flex;flex-direction:column}.gstats b{font-size:26px}.gstats span{font-size:13px;color:#4a5272}
+.gstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:0 0 14px}.gstats>div{border:1px solid #cfd6e6;border-radius:12px;padding:12px;background:#f7f9fd;display:flex;flex-direction:column}.gstats b{font-size:26px}.gstats span{font-size:13px;color:#4a5272}
 #greprogress section{margin:18px 0}.gchart{width:100%;max-width:680px;height:auto;background:#fff;border:1px solid #e1e5ef;border-radius:10px}.gleg{font-size:13px;color:#4a5272}
 .gplan .choice{margin:10px 0}.gweek{border:1px solid #e1e5ef;border-radius:10px;padding:8px 14px;margin:10px 0;background:#fff}.gweek h4{margin:6px 0}
 .gtasks{list-style:none;padding:0;margin:0}.gtasks li{margin:6px 0}.gtasks label,.task-list label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
@@ -1061,3 +1061,10 @@ footer a,footer h3{color:#1f2a5c}footer a:hover{color:var(--blue)}
 details.faq{border-bottom:1px solid #e1e5ef;padding:10px 0}details.faq summary{cursor:pointer;font-weight:600}
 @media print{.gcalc,.gtools,.gbar{display:none}}
 @media(max-width:600px){.gcalc{width:230px;right:8px;bottom:8px}.gcalk button{padding:6px 0;font-size:14px}.gcald [data-v]{font-size:18px}}
+
+/* GRE technical directions (29 Dec 2026): skipped shown apart; superscripts and subscripts drawn with sup/sub so every phone
+   shows them at one size without moving the line; wide content scrolls inside its box, never the page */
+.gsum3{grid-template-columns:repeat(3,1fr)}.gsum3 b{font-size:24px}
+.gsim sup,.gsim sub,.gres sup,.gres sub,.grev sup,.grev sub{font-size:.72em;line-height:0;position:relative}.gsim sup,.gres sup,.grev sup{top:-.45em;vertical-align:baseline}.gsim sub,.gres sub,.grev sub{bottom:-.2em;vertical-align:baseline}
+.gsim,.gres{overflow-wrap:anywhere}.gtbl table{border-collapse:collapse;min-width:max-content}.gtbl td,.gtbl th{border:1px solid #cfd6e6;padding:6px 10px;text-align:left;white-space:nowrap}
+.gqc span{overflow-wrap:anywhere}
