@@ -56,6 +56,54 @@ for f in glob.glob(DATA + '/exam-*.json'):
             k = (q[0], q[1][q[2]] if 0 <= q[2] < len(q[1]) else '')
             if k in used: H(f'question repeated in a mock: {os.path.basename(f)} | {q[0][:60]}')
             used.add(k)
+# ---- GRE simulator and format practice (GRE audit, 28 Dec 2026): mock questions never in the practice banks, no repeat across
+#      mocks, every answer valid in its format, the ETS section sizes
+def _gkey(it): return norm(re.sub(r'<[^>]+>', '', it.get('s', '')) + ' | ' + it.get('qa', '') + ' | ' + it.get('qb', '') + ' | ' + ' | '.join(o for o in (it.get('o') or []) if not o.startswith('Quantity ') and not o.startswith('The relationship') and not o.startswith('The two quantities')))
+def _gok(it, where):
+    t = it.get('t'); o = it.get('o') or []; a = it.get('a')
+    if t in ('mc', 'qc', 'sip') and not (isinstance(a, list) and len(a) == 1 and 0 <= a[0] < len(o)): H(f'GRE answer not among the options: {where}')
+    if t == 'ma' and not (a and all(0 <= x < len(o) for x in a)): H(f'GRE select-all answer invalid: {where}')
+    if t == 'se' and not (len(o) == 6 and len(a) == 2 and all(0 <= x < 6 for x in a)): H(f'GRE sentence equivalence needs six options and two answers: {where}')
+    if t == 'tc' and not (len(a) == len(it.get('b', [])) and all(0 <= x < len(b) for x, b in zip(a, it['b']))): H(f'GRE text completion answer invalid: {where}')
+    if t == 'ne':
+        try: float(eval(str(a).replace('−', '-'), {'__builtins__': {}}))
+        except Exception: H(f'GRE numeric answer not a number: {where}: {a}')
+    if o and len(set(map(norm, o))) < len(o): H(f'GRE two identical options: {where}')
+    if not it.get('ex'): W(f'GRE question without an explanation: {where}')
+_gs, _gp = os.path.join(DATA, 'gre-sim.json'), os.path.join(DATA, 'gre-formats.json')
+if os.path.exists(_gs) and os.path.exists(_gp):
+    _mocks = json.load(open(_gs, encoding='utf-8'))['mocks']; _prac = json.load(open(_gp, encoding='utf-8'))['items']
+    _mk, _ids = {}, collections.Counter()
+    for m in _mocks:
+        for k, sec in m['sec'].items():
+            for var in ('std', 'hard'):
+                if var not in sec: continue
+                want = 12 if k.endswith('1') else 15
+                if len(sec[var]) != want: H(f'GRE {m["title"]} section {k} ({var}) has {len(sec[var])} questions, not {want}')
+                for it in sec[var]:
+                    _gok(it, it['src']); _ids[it['id']] += 1
+                    kk = _gkey(it)
+                    if kk in _mk and _mk[kk] != m['n']: H(f'GRE question in two mocks: {it["src"]}')
+                    _mk.setdefault(kk, m['n'])
+            if k.endswith('2') and not ('std' in sec and 'hard' in sec): H(f'GRE {m["title"]} section {k} lacks its standard or harder version')
+    _pk = set()
+    for it in _prac:
+        _gok(it, it['src']); _ids[it['id']] += 1; _pk.add(_gkey(it))
+    for f in glob.glob(DATA + '/gre-practice*.json'): pass
+    _gre_mcq = []
+    for f in subs:
+        d = json.load(open(f, encoding='utf-8'))
+        if d.get('name') == 'GRE Practice':
+            for t in d.get('topics', []):
+                for q in t['qs']:
+                    stem = q[0].split('\n\n')[-1]
+                    m2 = re.match(r'^Compare the two quantities\.\s*(.*?)\nQuantity A: (.*)\nQuantity B: (.*)$', stem, re.S)
+                    _gre_mcq.append(_gkey({'s': m2.group(1), 'qa': m2.group(2), 'qb': m2.group(3)}) if m2 else _gkey({'s': stem, 'o': q[1]}))
+    _bad = [k for k in _mk if k in _pk or k in set(_gre_mcq)]
+    for k in _bad: H(f'GRE mock question also in the practice banks: {k[:90]}')
+    for i, n in _ids.items():
+        if n > 1: H(f'GRE question ID used twice: {i}')
+    rep.append(f'GRE: {len(_mk)} mock questions in {len(_mocks)} mocks, {len(_prac)} practice questions, {len(_gre_mcq)} topic-page questions; {len(_bad)} mock questions found in practice')
 # ---- pages: links, titles, banned names, expired badges, repeated paragraphs
 files = set()
 for r, _, fs in os.walk(PUB):

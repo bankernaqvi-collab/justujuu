@@ -13,6 +13,8 @@ other words in the bank, never one from the same word group (notes 9.1) or, wher
 Usage: python3 source/scripts/parse_gre.py   (needs pandoc; nltk + WordNet optional, for the synonym check)
 """
 import hashlib, json, os, re, shutil, subprocess, sys, html as H
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gre_items as GI
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SRC = os.path.join(ROOT, 'inputs', 'gre', 'notes.docx')
@@ -360,6 +362,53 @@ def vocab_qs(words, grp):
     return qs
 
 
+def build_mocks(mt):
+    """the four mocks for the simulator: essay prompt, sections V1/V2/Q1/Q2 in the file's order; V2 and Q2 have a standard
+    and a harder version (section-level adaptivity, gre_adaptive.py)"""
+    import gre_explain, gre_adaptive
+    gre_adaptive.check()
+    var = gre_adaptive.variants()
+    out = []
+    for n, p in GI.mock_parts(mt).items():
+        q = p['q']; secs = p['secs']; sec, order, seen = {}, [], {'V': 0, 'Q': 0}
+        for i, (num, m, mins, at) in enumerate(secs):
+            end = secs[i + 1][3] if i + 1 < len(secs) else len(q)
+            its = GI.items(q[at:end], p['a'], f'Mock test {n}', measure=m, lv=3 if n == 4 else 2)
+            for it in its:
+                k = f'M{n}#' + it['src'].split()[-1]
+                if k in gre_explain.EX: it['ex'] = gre_explain.EX[k]
+                elif it['m'] == 'Q': print('GRE WARNING: no step-by-step solution for', k)
+            seen[m] += 1; key = f'{m}{seen[m]}'; order.append(key)
+            if seen[m] == 1:
+                if len(its) != 12: print('GRE WARNING: first section not 12 questions', n, key, len(its))
+                sec[key] = {'m': m, 'mins': mins, 'std': its}
+            else:
+                v = var[n][m]
+                for j, it in enumerate(v):
+                    it['src'] = f'Mock test {n}, {"harder" if var[n]["kind"] == "harder" else "standard"} second {"Verbal" if m == "V" else "Quantitative"} section, question {j + 1}'
+                    it['id'] = GI.iid(GI.norm(it['s'] + it.get('qa', '') + it.get('psg', '')[:60]), it['a'])
+                    it['ex'] = it['ex'].strip()
+                sec[key] = {'m': m, 'mins': mins, 'std': its if var[n]['kind'] == 'harder' else v, 'hard': v if var[n]['kind'] == 'harder' else its}
+                if len(its) != 15: print('GRE WARNING: second section not 15 questions', n, key, len(its))
+        out.append({'n': n, 'title': MOCK_TITLES[n], 'prompt': p['prompt'], 'outline': p['outline'], 'order': order, 'sec': sec})
+    return out
+
+
+def practice_items(txt):
+    """every GRE format from the practice bank, reading practice, word problems and drills (format practice page)"""
+    def part(tab, nxt, head):
+        t = tab_text(txt, tab, nxt); c = t.index('\n' + head + '\n'); return t[:c], t[c:]
+    out = []
+    a, b = part('Practice bank', 'Word problems and data sets', 'Solutions: Quantitative'); out += GI.items(a, b, 'Practice bank')
+    a, b = part('Word problems and data sets', 'Reading practice', 'Solutions'); out += GI.items(a, b, 'Word problems', measure='Q')
+    a, b = part('Reading practice', 'Model essays', 'Answers'); out += GI.items(a, b, 'Reading practice', measure='V')
+    a, b = part('Drills', 'Planner and formulas', 'Answers')
+    for it in GI.items(a, b, 'Drills', warn=False):
+        if int(it['src'].split()[-1]) in range(41, 61): it['lv'] = 3
+        out.append(it)
+    return out
+
+
 def main():
     if not os.path.exists(SRC): sys.exit(f'missing {SRC}')
     tmp = '/tmp/gre_media'; shutil.rmtree(tmp, ignore_errors=True)
@@ -379,15 +428,33 @@ def main():
         at = chaps.index(next(c for c in chaps if c['slug'] == 'drills'))
         chaps[at:at] = mc
         mt = '\n' + pandoc('plain', None, MOCKS).replace('\r', '')
-        ai = mt.index('\nAnswers\n')
-        for n, head in ((1, 'Mock test 1'), (2, 'Mock test 2'), (3, 'Mock test 3'), (4, 'Mock test 4 (hard)')):
-            a = mt.index('\n' + head + '\n'); b = min([x for x in (mt.find('\nMock test ', a + 5), ai) if x > 0])
-            ka = mt.index(f'\nMock test {n}\n', ai); kb = mt.find('\nMock test ', ka + 5); kb = kb if kb > 0 else mt.index('\nScore record\n')
-            qs += from_text(mt[a:b], mt[ka:kb], f'Mock test {n}')
+        mocks = build_mocks(mt)
     else:
-        qs += from_tab(txt, 'Mock test', 'Mock test 2', ['Answers: Verbal'], 'Mock test 1')
-        qs += from_tab(txt, 'Mock test 2', 'Drills', ['Answers: Verbal'], 'Mock test 2')
+        sys.exit('GRE: the mock-test file inputs/gre/mocks.docx is needed (the simulator runs on it)')
     qs += from_tab(txt, 'Drills', 'Planner and formulas', ['Answers'], 'Drills')
+    # GRE audit (28 Dec 2026): mock questions are no longer in the practice banks; the simulator alone uses them
+    items = practice_items(txt)
+    import gre_quant_gen
+    gen = gre_quant_gen.variants(); gre_quant_gen.check(gen)
+    for it in gen: it['id'] = GI.iid(GI.norm(it['s'] + it.get('qa', '')), it['a'])
+    items += gen
+    for it in gen:   # single-answer computed questions also go to the MCQ topic pages
+        if it['t'] == 'qc':
+            qs.append({'kind': 'qc', 'q': ('Compare the two quantities. ' + it['s']).strip() + f"\nQuantity A: {it['qa']}\nQuantity B: {it['qb']}", 'o': QC_OPTS, 'a': it['a'][0], 'ex': it['ex'], 'fixo': 1, 'src': it['src']})
+        elif it['t'] == 'mc':
+            qs.append({'kind': 'ps', 'q': it['s'], 'o': it['o'], 'a': it['a'][0], 'ex': it['ex'], 'src': it['src']})
+    mock_all = [it for m in mocks for sec in m['sec'].values() for it in (sec['std'] + sec.get('hard', []) if isinstance(sec, dict) and 'std' in sec else sec)]
+    as_items = [{'s': q['q'].split('\n\n')[-1], 'o': q['o'], '_q': q} for q in qs]
+    drop = set()
+    for x, y, j in GI.near_dups(mock_all, items + as_items, 0.75):
+        drop.add(id(y.get('_q', y)))
+        print(f'GRE: practice copy of a mock question left out ({j}): {(y.get("s") or "")[:70]}')
+    qs = [q for q in qs if id(q) not in drop]; items = [it for it in items if id(it) not in drop]
+    seen = {}
+    for x, y, j in GI.near_dups(mock_all, mock_all, 0.75):
+        a, b = x['src'].split(',')[0], y['src'].split(',')[0]
+        if a < b and (x['src'], y['src']) not in seen:
+            seen[(x['src'], y['src'])] = 1; print(f'GRE WARNING: two mocks share a question ({j}): {x["src"]} / {y["src"]}')
     # the GRE notes' own worked questions (section 11) are on the Practice Questions page; tests use the banks above
     for a, _ in FIX:
         if a not in FIX_USED: print('GRE WARNING: fix matched nothing:', a[:60])
@@ -401,7 +468,10 @@ def main():
     kinds = {}
     for q in qs: kinds[q['kind']] = kinds.get(q['kind'], 0) + 1
     print('GRE:', len(chaps), 'chapters ·', len(words), 'words ·', 'questions by kind', kinds, '· meaning questions', len(vq))
-    json.dump({'start': start, 'chapters': chaps, 'qs': qs, 'vocab': vq}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    import gre_plan
+    gre_plan.revise_chapters(chaps)
+    print('GRE simulator:', len(mocks), 'mocks ·', len(mock_all), 'mock questions · format practice', len(items))
+    json.dump({'start': start, 'chapters': chaps, 'qs': qs, 'vocab': vq, 'mocks': mocks, 'items': items}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print('wrote', OUT)
 
 

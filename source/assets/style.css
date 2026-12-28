@@ -988,3 +988,76 @@ footer a,footer h3{color:#1f2a5c}footer a:hover{color:var(--blue)}
 .gdph li{margin:.4em 0}.gdrev{margin:14px 0}.gdrev summary{cursor:pointer;font-weight:700}
 .gdo input[type=radio]{width:20px;height:20px;min-height:0;flex:none;margin:3px 0 0;padding:0;box-shadow:none}
 .gdo{justify-content:flex-start;text-align:left}.gdo .bub{flex:none;position:static}.gdo span:last-child{flex:1}
+
+/* ---------- GRE engine (gre.js, 28 Dec 2026): simulator, practice by format, writing studio, progress, plans ---------- */
+.grehero{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;background:#e8f1fb;color:#141a3e;border:2px solid #7aa7d9;border-radius:16px;padding:12px 16px;margin:18px 0 0}
+.grehero .ic{font-size:26px;line-height:1;flex:none}.grehero .t{flex:1 1 260px;display:flex;flex-direction:column;gap:3px}.grehero .t b{font-size:17px}.grehero .t span{font-size:14px;line-height:1.4}
+.grehero .b{display:flex;gap:8px;flex-wrap:wrap}.grehero .b .btn.ghost{color:#141a3e;border-color:#141a3e}
+.gtools4{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.gtool{display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid #d6dcec;border-left:5px solid #1f5fa8;border-radius:12px;background:#fff;color:#141a3e;text-decoration:none}
+.gtool b{font-size:17px}.gtool span{font-size:14px;line-height:1.45;color:#3d4566}.gtool:hover{box-shadow:0 4px 14px rgba(20,26,62,.12)}
+.gwrap{max-width:1180px}
+.gmount .panel{max-width:900px}
+.gsim{border:1px solid #cfd6e6;border-radius:12px;background:#fff;overflow:hidden}
+.gbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:#1d2b55;color:#fff;padding:10px 14px;font-size:15px}
+.gbarr{display:flex;align-items:center;gap:8px}.gtime{font-variant-numeric:tabular-nums;font-weight:700;font-size:17px;min-width:56px;text-align:right}
+.gbar .gtb{background:transparent;color:#fff;border-color:#9fb0d8}
+.gwarn{margin:0;background:#fff3c4;padding:8px 14px;font-weight:600}
+.gtools{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:8px 12px;background:#eef2fa;border-bottom:1px solid #d6dcec}.gsp{flex:1}
+.gtb{font:inherit;font-size:14px;padding:7px 13px;border:1px solid #9aa6c4;border-radius:8px;background:#fff;color:#141a3e;cursor:pointer;min-height:38px}
+.gtb.red{background:#b3261e;border-color:#b3261e;color:#fff}.gtb.on{background:#ffe082;border-color:#c79a00}.gtb:disabled{opacity:.45;cursor:default}
+.gq{display:grid;gap:18px;padding:16px 16px 20px}.gq.two{grid-template-columns:1fr}
+@media(min-width:900px){.gq.two{grid-template-columns:1fr 1fr}.gq.two .gleft{max-height:70vh;overflow:auto;padding-right:10px;border-right:1px solid #e1e5ef}}
+.gpsg p,.gprompt p{margin:0 0 12px;line-height:1.65}
+.gsent{cursor:pointer;border-radius:4px;padding:1px 2px}.gsent:hover{background:#eef2fa}.gsent.on{background:#ffe082}.gsent.ok{outline:2px solid #2e7d32}
+.ginst{font-size:14px;color:#4a5272;margin:0 0 8px;font-style:italic}
+.gstem{font-size:17px;line-height:1.6;margin:0 0 14px}
+.gblank{display:inline-block;min-width:70px;border-bottom:2px solid #141a3e;margin:0 4px}.gblank.n{min-width:0;padding:0 4px;font-weight:700;border-bottom:0;color:#1f5fa8}
+.gqc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.gqc>div{border:1px solid #cfd6e6;border-radius:10px;padding:12px;text-align:center;background:#f7f9fd}
+.gqc b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:#4a5272;margin-bottom:6px}.gqc span{font-size:17px}
+.gopts{display:flex;flex-direction:column;gap:8px}
+.gopt{display:flex;gap:10px;align-items:flex-start;text-align:left;font:inherit;font-size:16px;line-height:1.45;padding:10px 12px;border:1px solid #c7cfe0;border-radius:10px;background:#fff;color:#141a3e;cursor:pointer;min-height:44px}
+.gopt:hover{border-color:#1f5fa8}.gopt.on{border-color:#1f5fa8;background:#e8f1fb}.gopt .gmk{flex:none;font-size:18px;line-height:1.2;color:#1f5fa8}
+.gopt.ok{border-color:#2e7d32;background:#e8f5e9}.gopt.no{border-color:#b3261e;background:#fdecea}.gopt:disabled{cursor:default;opacity:1}
+.gcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.gcol{display:flex;flex-direction:column;gap:6px}.gch{font-size:13px;font-weight:700;color:#4a5272;text-transform:uppercase}
+.gcell{font:inherit;font-size:16px;padding:10px;border:1px solid #c7cfe0;border-radius:8px;background:#fff;color:#141a3e;cursor:pointer;min-height:44px}
+.gcell.on{border-color:#1f5fa8;background:#e8f1fb;font-weight:600}.gcell.ok{outline:2px solid #2e7d32}
+.gne{display:flex;align-items:center;gap:6px}.gne input{font:inherit;font-size:18px;width:9em;padding:8px 10px;border:2px solid #9aa6c4;border-radius:8px;min-height:44px}
+.gne.fr{flex-direction:column;align-items:flex-start;gap:4px}.gne.fr input{width:6em}.gne.fr hr{width:7em;margin:0;border:0;border-top:2px solid #141a3e}
+.gtbl table{border-collapse:collapse;margin:8px 0}.gtbl th,.gtbl td{border:1px solid #cfd6e6;padding:6px 10px;text-align:center}
+.gnav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px 16px;border-top:1px solid #e1e5ef}
+.grevt{width:100%;border-collapse:collapse;margin:8px 0}.grevt th,.grevt td{border-bottom:1px solid #e1e5ef;padding:8px;text-align:left}.grevt tr[data-go]{cursor:pointer}.grevt tr[data-go]:hover{background:#eef2fa}
+.st-no{color:#b3261e;font-weight:600}.st-inc{color:#9a6700;font-weight:600}.st-ans{color:#2e7d32}
+.gsim>p,.gsim>div>p{padding:0 16px}
+.gessay{width:100%;min-height:340px;font:inherit;font-size:16px;line-height:1.6;padding:12px;border:1px solid #9aa6c4;border-radius:10px;resize:vertical;box-sizing:border-box}
+.gwc{font-size:14px;color:#4a5272;margin:6px 0 0}
+.gmocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:8px 0 14px}
+.gmock{display:flex;flex-direction:column;gap:2px;border:1px solid #c7cfe0;border-radius:10px;padding:10px 12px;cursor:pointer}.gmock input{margin:0 0 4px}.gmock span{font-size:13px;color:#4a5272}
+.gchk{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:15px}.gchk input{width:20px;height:20px;min-height:0;flex:none;margin:2px 0 0}
+.gsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:10px 0}
+.gsum>div{border:1px solid #cfd6e6;border-radius:12px;padding:12px;background:#f7f9fd;display:flex;flex-direction:column;gap:2px}.gsum span{font-size:13px;text-transform:uppercase;color:#4a5272}.gsum b{font-size:28px}.gsum small{font-size:13px;color:#4a5272}
+.gtab{border-collapse:collapse;width:100%;margin:6px 0 14px}.gtab th,.gtab td{border-bottom:1px solid #e1e5ef;padding:7px 8px;text-align:left;font-size:15px}
+.gbarm{display:inline-block;width:80px;height:8px;background:#e1e5ef;border-radius:4px;vertical-align:middle;margin-right:6px}.gbarm i{display:block;height:100%;background:#1f5fa8;border-radius:4px}
+.grev{border:1px solid #e1e5ef;border-left:5px solid #9aa6c4;border-radius:10px;margin:12px 0;padding:0 0 8px;background:#fff}.grev.right{border-left-color:#2e7d32}.grev.wrong{border-left-color:#b3261e}
+.grevh{padding:8px 12px;background:#f7f9fd;font-size:14px}.grev>p{padding:0 14px;margin:6px 0}.gro .gq{padding:10px 14px}
+.gid{float:right;color:#6a7392;font-size:12px}.gex{line-height:1.6}.gsrc{font-size:13px;color:#6a7392}
+.linkbtn{background:none;border:0;padding:0;color:#1f5fa8;text-decoration:underline;cursor:pointer;font:inherit}
+.gask{position:fixed;inset:0;background:rgba(20,26,62,.45);display:flex;align-items:center;justify-content:center;z-index:1000;padding:16px}
+.gaskb{background:#fff;border-radius:14px;max-width:460px;padding:18px 20px;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+.gcalc{position:fixed;right:16px;bottom:16px;width:260px;background:#f2f4f8;border:1px solid #9aa6c4;border-radius:12px;box-shadow:0 10px 30px rgba(20,26,62,.25);z-index:900;user-select:none}
+.gcalh{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;background:#1d2b55;color:#fff;border-radius:12px 12px 0 0;cursor:move;font-size:14px}.gcalh button{background:none;border:0;color:#fff;font-size:16px;cursor:pointer}
+.gcald{background:#fff;margin:8px;border:1px solid #c7cfe0;border-radius:6px;padding:6px 8px;text-align:right;font-variant-numeric:tabular-nums}.gcald [data-ex]{font-size:12px;color:#6a7392;min-height:15px}.gcald [data-v]{font-size:22px}
+.gcalk{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:0 8px}.gcalk button{font:inherit;font-size:15px;padding:8px 0;border:1px solid #c7cfe0;border-radius:6px;background:#fff;cursor:pointer}
+.gcalt{display:block;width:calc(100% - 16px);margin:6px 8px 8px;font:inherit;font-size:14px;padding:7px;border:1px solid #1f5fa8;border-radius:6px;background:#e8f1fb;cursor:pointer}
+.gsets{display:flex;flex-wrap:wrap;gap:6px}
+.gprompts{display:grid;gap:8px}.gpr{text-align:left;font:inherit;padding:12px;border:1px solid #c7cfe0;border-radius:10px;background:#fff;cursor:pointer;display:flex;flex-direction:column;gap:4px}.gpr span{font-size:13px;color:#4a5272}
+.grub{margin:16px}.gsamp{border:1px solid #e1e5ef;border-radius:10px;padding:8px 14px;margin:8px 0}.gsamp summary{cursor:pointer}
+.gstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:0 0 14px}.gstats>div{border:1px solid #cfd6e6;border-radius:12px;padding:12px;background:#f7f9fd;display:flex;flex-direction:column}.gstats b{font-size:26px}.gstats span{font-size:13px;color:#4a5272}
+#greprogress section{margin:18px 0}.gchart{width:100%;max-width:680px;height:auto;background:#fff;border:1px solid #e1e5ef;border-radius:10px}.gleg{font-size:13px;color:#4a5272}
+.gplan .choice{margin:10px 0}.gweek{border:1px solid #e1e5ef;border-radius:10px;padding:8px 14px;margin:10px 0;background:#fff}.gweek h4{margin:6px 0}
+.gtasks{list-style:none;padding:0;margin:0}.gtasks li{margin:6px 0}.gtasks label,.task-list label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.gtasks input,.task-list input{width:20px;height:20px;min-height:0;flex:none;margin:3px 0 0}
+details.faq{border-bottom:1px solid #e1e5ef;padding:10px 0}details.faq summary{cursor:pointer;font-weight:600}
+@media print{.gcalc,.gtools,.gbar{display:none}}
+@media(max-width:600px){.gcalc{width:230px;right:8px;bottom:8px}.gcalk button{padding:6px 0;font-size:14px}.gcald [data-v]{font-size:18px}}

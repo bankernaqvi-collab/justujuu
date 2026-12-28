@@ -13,6 +13,10 @@ service cloud.firestore {
       match /english/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
       }
+      // GRE corner: one progress document per student (simulator results, practice, essays, study plan).
+      match /gre/{doc} {
+        allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
+      }
       match /results/{rid} {
         allow read: if request.auth != null && request.auth.uid == uid;
         allow create: if request.auth != null && request.auth.uid == uid

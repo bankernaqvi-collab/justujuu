@@ -82,7 +82,9 @@ const Local = {
   async save(r) { const k = 'jj_res_' + user.uid, a = LS.get(k, []); a.unshift(r); LS.set(k, a.slice(0, 300)); },
   async results() { return LS.get('jj_res_' + user.uid, []); },
   async engLoad() { return LS.get('jj_eng_' + user.uid, null); },
-  async engSave(p) { LS.set('jj_eng_' + user.uid, p); }
+  async engSave(p) { LS.set('jj_eng_' + user.uid, p); },
+  async greLoad() { return LS.get('jj_gre_' + user.uid, null); },
+  async greSave(p) { LS.set('jj_gre_' + user.uid, p); }
 };
 
 const Fire = {
@@ -133,7 +135,9 @@ const Fire = {
     return (await fb.fs.getDocs(q)).docs.map(d => d.data());
   },
   async engLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'english', 'progress')); return d.exists() ? d.data() : null; },
-  async engSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'english', 'progress'), p); }
+  async engSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'english', 'progress'), p); },
+  async greLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress')); return d.exists() ? d.data() : null; },
+  async greSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress'), p); }
 };
 
 let S = mode === 'firebase' ? Fire : Local;
@@ -142,7 +146,7 @@ const Store = {
   get user() { return user; },
   get mode() { return mode; },
   signUp: (...a) => S.signUp(...a), signIn: (...a) => S.signIn(...a), google: () => S.google(),
-  reset: e => S.reset(e), signOut: () => S.signOut(), save: r => S.save(r), results: () => S.results(), engLoad: () => S.engLoad(), engSave: p => S.engSave(p)
+  reset: e => S.reset(e), signOut: () => S.signOut(), save: r => S.save(r), results: () => S.results(), engLoad: () => S.engLoad(), engSave: p => S.engSave(p), greLoad: () => S.greLoad(), greSave: p => S.greSave(p)
 };
 (async () => {
   if (mode === 'firebase') {
@@ -368,7 +372,7 @@ function Test(mount, pool, meta) {
   function setup() {
     stop(); practice && practice.classList.remove('hide');
     mount.innerHTML = `<div class="panel"><h2>${ex ? (meta.practice ? 'MCQ practice' : 'Mock test') : 'Take a test'}</h2>
-      <p class="note">${ex && meta.practice ? `This is MCQ practice, not a mock of the paper: the real paper is mostly written. Questions are drawn from every part of the syllabus; the full set is ${meta.full} MCQs in ${meta.mins} minutes.` : ex ? `Questions are drawn from every part of the syllabus. Section weights follow the official pattern where the examining body publishes one; otherwise they are our estimate for practice. The full mock is ${meta.full} MCQs in ${meta.mins} minutes.` : `Questions are picked at random${meta.mixed ? ' from all topics of this subject' : ' from this topic'}.`} At the end you get your score, a topic-wise analysis and every correct answer.</p>
+      <p class="note">${ex && meta.pnote ? esc(meta.pnote) : ex && meta.practice ? `This is MCQ practice, not a mock of the paper: the real paper is mostly written. Questions are drawn from every part of the syllabus; the full set is ${meta.full} MCQs in ${meta.mins} minutes.` : ex ? `Questions are drawn from every part of the syllabus. Section weights follow the official pattern where the examining body publishes one; otherwise they are our estimate for practice. The full mock is ${meta.full} MCQs in ${meta.mins} minutes.` : `Questions are picked at random${meta.mixed ? ' from all topics of this subject' : ' from this topic'}.`} At the end you get your score, a topic-wise analysis and every correct answer.</p>
       <div class="label" id="lbn">Number of questions</div>
       <div class="choice" role="group" aria-labelledby="lbn" data-k="n">${counts.map(n => `<button type="button" data-v="${n}" aria-pressed="${n === opts.n}">${ex && n === meta.full ? n + (meta.practice ? ' (full set)' : ' (full mock)') : n === pool.length && n > 100 ? 'All' : n}</button>`).join('')}</div>
       ${hasLv ? `<div class="label" id="lbl">Level</div>
@@ -413,7 +417,8 @@ function Test(mount, pool, meta) {
   }
   function start(list) {
     qs = list.map(q => mixOpts(q, meta.ur)); ans = new Array(qs.length).fill(-1); idx = 0; t0 = Date.now(); confirming = false;
-    limit = opts.t ? opts.t * qs.length : 0;
+    // exam timing: the official minutes for a full set (a rounded pace times the count gave e.g. 88:12 for 88 minutes), a matching share for a shorter set
+    limit = opts.t ? (ex && opts.t === meta.pace ? Math.round(meta.mins * 60 * qs.length / meta.full) : opts.t * qs.length) : 0;
     practice && practice.classList.add('hide');
     addEventListener('beforeunload', guard);
     tick = setInterval(timer, 1000);
@@ -525,7 +530,7 @@ function Test(mount, pool, meta) {
 const tm = $('#testmount');
 if (tm) {
   const D = tm.dataset;
-  const meta = {title: D.title, subject: D.subject, ur: D.ur === '1', mixed: !!D.src, path: D.path, practice: D.practice === '1'};
+  const meta = {title: D.title, subject: D.subject, ur: D.ur === '1', mixed: !!D.src, path: D.path, practice: D.practice === '1', pnote: D.pnote || ''};
   const fail = () => { tm.innerHTML = '<p class="notice">Could not load the questions. Please check your internet connection and refresh the page.</p>'; };
   if (D.src) {
     tm.innerHTML = '<p class="note">Loading questions…</p>';
@@ -597,7 +602,7 @@ if (lm) {
 /* ---------- My results ---------- */
 let confirmDelete = false;
 async function deleteAccount() {
-  if (Store.mode !== 'firebase' || !fb) { const u = Store.user; ['jj_res_', 'jj_eng_'].forEach(k => localStorage.removeItem(k + u.uid)); await Store.signOut(); return; }
+  if (Store.mode !== 'firebase' || !fb) { const u = Store.user; ['jj_res_', 'jj_eng_', 'jj_gre_'].forEach(k => localStorage.removeItem(k + u.uid)); localStorage.removeItem('jj_gre_p'); await Store.signOut(); return; }
   const s = fb.fs, uid = fb.au.currentUser.uid;
   for (;;) {   // results in batches
     const snap = await s.getDocs(s.query(s.collection(fb.db, 'users', uid, 'results'), s.limit(200)));
@@ -605,6 +610,7 @@ async function deleteAccount() {
     await Promise.all(snap.docs.map(d => s.deleteDoc(d.ref)));
   }
   await s.deleteDoc(s.doc(fb.db, 'users', uid, 'english', 'progress')).catch(() => {});
+  await s.deleteDoc(s.doc(fb.db, 'users', uid, 'gre', 'progress')).catch(() => {}); localStorage.removeItem('jj_gre_p');
   await s.deleteDoc(s.doc(fb.db, 'alerts', uid)).catch(() => {});
   await s.deleteDoc(s.doc(fb.db, 'users', uid)).catch(() => {});
   await fb.auth.deleteUser(fb.au.currentUser);
@@ -670,8 +676,8 @@ if (am) {
     $('#mydata').onclick = async () => {
       const m = $('#datamsg'); m.textContent = 'Preparing…';
       try {
-        const eng = await Store.engLoad().catch(() => null);
-        const blob = new Blob([JSON.stringify({account: {name: u.name, email: u.email}, results: rs, english: eng, revision: LS.get('jj_rev', {}), saved: LS.get('jj_saved', {}), exported: new Date().toISOString()}, null, 1)], {type: 'application/json'});
+        const eng = await Store.engLoad().catch(() => null), gre = await Store.greLoad().catch(() => null);
+        const blob = new Blob([JSON.stringify({account: {name: u.name, email: u.email}, results: rs, english: eng, gre: gre || LS.get('jj_gre_p', null), revision: LS.get('jj_rev', {}), saved: LS.get('jj_saved', {}), exported: new Date().toISOString()}, null, 1)], {type: 'application/json'});
         const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'justujuu-my-data.json'; a.click(); m.textContent = 'Downloaded.';
       } catch (e) { m.textContent = 'Could not prepare the file: ' + friendly(e); }
     };

@@ -332,3 +332,14 @@
   to = "/mcqs/international-affairs-for-pms/nuclear-deterrence-and-strategic-stability-notes"
   status = 301
 
+
+# GRE audit, 28 Dec 2026: the mixed GRE practice test was replaced by the GRE simulator
+[[redirects]]
+  from = "/exams/gre-practice-test"
+  to = "/gre/simulator"
+  status = 301
+
+[[redirects]]
+  from = "/exams/gre-practice-test.html"
+  to = "/gre/simulator"
+  status = 301

@@ -60,6 +60,19 @@ const RUBRICS = {
     name: 'an answer to an exercise in the CSS English Essay course', min: 5, maxChars: 9000, tokens: 1400,
     crit: null,   // built from the exercise's maximum mark
   },
+  // GRE corner, writing studio (28 Dec 2026): ETS's 0-6 holistic scale split into four parts that add to 6
+  gre: {
+    name: 'a response to the GRE General Test "Analyze an Issue" task (scored 0 to 6)', min: 80, maxChars: 12000, tokens: 1800,
+    examiner: 'You are an experienced, fair reader of practice responses to the GRE General Test "Analyze an Issue" task, scoring on the published ETS 0-6 scale. You mark practice essays on Justujuu, a free preparation website for students in Pakistan.',
+    bands: '1, 2, 3, 4, 5, 6',
+    crit: [
+      ['Position and the task instruction', 2, 'a clear, insightful position on the issue that answers the specific instruction given (agree or disagree, consider circumstances, address the other view, and so on)'],
+      ['Development and support', 2, 'reasons and well-chosen, specific examples that develop the position logically and persuasively'],
+      ['Organisation and focus', 1, 'stays focused, ideas connected with clear transitions, logical paragraphs'],
+      ['Language and conventions', 1, 'precise vocabulary, varied sentences, control of grammar, usage and mechanics (minor errors are acceptable)'],
+    ],
+    note: 'Most practice responses fall between 2.5 and 4.5 out of 6. Be realistic and say clearly that your score is an estimate for practice, not an ETS score. Thirty minutes allows about 350 to 550 words; do not reward length for its own sake.',
+  },
 };
 const BANDS = 'Below pass, Pass, Good, Very good, Excellent';
 
@@ -93,7 +106,7 @@ export default async (req) => {
   }
   const total = crit.reduce((s, c) => s + c[1], 0);
 
-  const system = `You are a strict but encouraging examiner for the CSS (Central Superior Services) English papers of Pakistan's Federal Public Service Commission. You mark students' practice writing on Justujuu, a free preparation website. Many students are not native English speakers: write your feedback in plain, simple English that a student can act on.
+  const system = `${R.examiner || "You are a strict but encouraging examiner for the CSS (Central Superior Services) English papers of Pakistan's Federal Public Service Commission. You mark students' practice writing on Justujuu, a free preparation website."} Many students are not native English speakers: write your feedback in plain, simple English that a student can act on.
 
 You will mark ${R.name}. Criteria (use these names exactly, in this order, with whole-number scores):
 ${crit.map(([n, m, d]) => `- ${n} (out of ${m}): ${d}`).join('\n')}
@@ -105,7 +118,7 @@ Judge facts with care: if a statistic, date or quotation looks wrong or invented
 
 Reply with ONE JSON object and nothing else (no markdown, no code fence), in this form:
 {"scores":[{"criterion":"<name>","score":<int>,"max":<int>,"comment":"<one specific sentence>"}],
-"band":"<one of: ${BANDS}>",
+"band":"<one of: ${R.bands || BANDS}>",
 "summary":"<2 or 3 sentences: the overall verdict>",
 "strengths":["<2 or 3 specific strengths>"],
 "improvements":["<3 to 5 specific, practical fixes; quote the student's words where it helps>"],
