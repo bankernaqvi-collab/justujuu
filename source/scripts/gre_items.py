@@ -57,16 +57,23 @@ def paras(t):
     return [p for p in re.split(r'\n\s*\n', t) if p.strip()]
 
 
+LV = {}
+
+
 def answer_key(apart):
-    """number -> (answer text, explanation)."""
-    k = {}
+    """number -> (answer text, explanation); levels (Easy/Medium/Hard) go to LV"""
+    k = {}; LV.clear()
     for p in paras(apart):
         m = re.match(r'^\s*(\d+)\.\s+(.*)$', p.strip(), re.S)
         if not m: continue
         n, body = int(m.group(1)), ' '.join(m.group(2).split())
-        lm = re.match(r'^([A-I](?:,\s*[A-I])*)\.\s*(.*)$', body)
+        lvm = re.search(r'^\S+(?:,\s*[A-I])*\s*\((Easy|Medium|Hard)\)\.?\s*', body)
+        lvl = {'Easy': 1, 'Medium': 2, 'Hard': 3}[lvm.group(1)] if lvm else None
+        if lvm: body = re.sub(r'\s*\((Easy|Medium|Hard)\)\.?', '.', body, count=1)
+        LV[n] = lvl
+        lm = re.match(r'^([A-I](?:,\s*[A-I])*)(?:\.\s*|\s+(?=\S))(.*)$', body)
         if lm: k[n] = ('L', re.findall('[A-I]', lm.group(1)), lm.group(2)); continue
-        vm = re.match(r'^(?:After |About )?(\$)?(−?[\d,]+(?:\.\d+)?(?:/\d+)?)(%| hours?| minutes?| days?| km/h| km| litres| cm²?| metres| seconds| years?)?\.\s*(.*)$', body)
+        vm = re.match(r'^(?:After |About )?(\$)?(−?[\d,]+(?:\.\d+)?(?:/\d+)?)(%| hours?| minutes?| days?| km/h| km| litres| cm²?| metres| seconds| years?)?(?:\.\s*|\s+(?=\S))(.*)$', body)
         if vm and not body.startswith('About '):
             unit = '$' if vm.group(1) else (vm.group(3) or '').strip()
             k[n] = ('V', vm.group(2).replace(',', '').replace('−', '-'), vm.group(4), unit); continue
@@ -234,7 +241,7 @@ def items(qpart, apart, src, measure=None, lv=2, warn=True):
         it['cat'] = cat
         it['ex'] = (k[2] if k[0] != 'T' else k[1]).strip()
         it['src'] = f'{src}, question {n}'
-        it['lv'] = lv
+        it['lv'] = LV.get(n) or lv
         it['id'] = iid(norm(s + it.get('qa', '') + it.get('psg', '')[:60]), it['a'])
         it.pop('ex_pre', None)
         out.append(it)
@@ -245,9 +252,13 @@ def mock_parts(mt):
     """the mock-test file's plain text -> {n: (questions text, answers text, essay prompt)}"""
     ai = mt.index('\nAnswers\n')
     res = {}
-    for n, head in ((1, 'Mock test 1'), (2, 'Mock test 2'), (3, 'Mock test 3'), (4, 'Mock test 4 (hard)')):
+    for n in range(1, 11):
+        head = f'Mock test {n}' + (' (hard)' if n == 4 else '')
+        if '\n' + head + '\n' not in mt[:ai]: continue
         a = mt.index('\n' + head + '\n'); b = min([x for x in (mt.find('\nMock test ', a + 5), ai) if x > 0])
-        ka = mt.index(f'\nMock test {n}\n', ai); kb = mt.find('\nMock test ', ka + 5); kb = kb if kb > 0 else mt.index('\nScore record\n')
+        ka = mt.index(f'\nMock test {n}\n', ai)
+        nx = re.search(r'\nMock test \d+\n', mt[ka + 5:])
+        kb = min([x for x in [ka + 5 + nx.start() if nx else -1] + [mt.find(e, ka + 5) for e in ('\nScore record\n', '\nLevels in each test\n', '\nAnswers: ')] if x > 0] or [len(mt)])
         q = mt[a:b]; ans = mt[ka:kb]
         w = re.search(r'Section 1: Writing \(30 minutes\)\n(.*?)\nSection 2', q, re.S)
         prompt = [' '.join(x.split()) for x in paras(w.group(1))] if w else []

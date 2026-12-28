@@ -280,19 +280,20 @@ async function simulator(mount) {
   const secItems = s => s.key === 'AW' ? [] : mock().sec[s.key][s.var];
   const persist = () => ls.set(SK, S);
   const started = n => P.sims.filter(r => r.mock === n).length;
+  const nextMock = () => [1, 2, 3, 5, 6, 7, 8, 9, 10, 4].find(n => mocks.some(m => m.n === n) && !P.sims.some(r => r.mock === n)) || 1;
   function intro() {
     stop();
     const q = new URLSearchParams(location.search), pre = +q.get('mock') || 0;
     mount.innerHTML = `<div class="panel gsimintro">
       ${S && S.stage !== 'done' ? `<div class="notice"><b>You have an unfinished test:</b> ${esc(mocks.find(m => m.n === S.mock).title)}, ${esc(S.secs[S.si] ? (S.secs[S.si].key === 'AW' ? NAME.AW : NAME[S.secs[S.si].key[0]] + ', section ' + S.secs[S.si].key[1]) : '')}, ${fmtT(S.secs[S.si] ? S.secs[S.si].left : 0)} left in that section.<div class="btns"><button class="btn red" data-resume>Resume the test</button><button class="btn ghost" data-discard>Discard it</button></div></div>` : ''}
       <h2>Choose a mock test</h2>
-      <div class="gmocks">${mocks.map(m => `<label class="gmock"><input type="radio" name="mock" value="${m.n}"${(pre ? pre === m.n : m.n === 1 + Math.min(3, P.sims.length % 4)) ? ' checked' : ''}><b>${esc(m.title)}</b><span>${started(m.n) ? `taken ${started(m.n)}×` : 'not taken yet'}</span></label>`).join('')}</div>
+      <div class="gmocks">${mocks.map(m => `<label class="gmock"><input type="radio" name="mock" value="${m.n}"${(pre ? pre === m.n : m.n === nextMock()) ? ' checked' : ''}><b>${esc(m.title)}</b><span>${started(m.n) ? `taken ${started(m.n)}×` : 'not taken yet'}</span></label>`).join('')}</div>
       <label class="gchk"><input type="checkbox" data-aw checked> Begin with the essay (30 minutes), as on test day</label>
       <label class="gchk"><input type="checkbox" data-showt checked> Show the timer</label>
       <h3>How it works</h3>
       <ul><li>Five sections, each with its own clock: the essay first, then two Verbal and two Quantitative sections. As on the real test, the order of Verbal and Quantitative varies from one mock to another.</li>
       <li>Verbal: 12 questions in 18 minutes, then 15 in 23. Quantitative: 12 in 21, then 15 in 26. When a section’s time runs out it is submitted by itself.</li>
-      <li><b>Adaptive:</b> the second section of each measure is harder if you answer ${ROUTE} or more of the first section’s 12 questions correctly, as on the real test.</li>
+      <li><b>Adaptive:</b> the second section of each measure is harder if you answer ${ROUTE} or more of the first section’s 12 questions correctly, as on the real test. Mock Test 4 is the hard one: take it last.</li>
       <li>Inside a section you can skip, go back, <b>Mark</b> questions and use <b>Review</b>. You cannot return to a finished section.</li>
       <li>An on-screen calculator opens in Quantitative sections. Every GRE answer format is here: one answer, select all, two of six, two- and three-blank completions, select in passage and numeric entry.</li>
       <li>If your phone or connection drops, open this page again: the test resumes where it stopped, with the time left.</li></ul>
@@ -508,7 +509,7 @@ async function practice(mount) {
       <div class="label">Number of questions</div><div class="choice" data-k="n">${[5, 10, 20].map(n => `<button type="button" data-v="${n}" aria-pressed="${opt.n === n}">${n}</button>`).join('')}</div>
       <div class="label">Level</div><div class="choice" data-k="lv">${[[0, 'Mixed'], [1, 'Easier first'], [3, 'Harder first']].map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${opt.lv === v}">${t}</button>`).join('')}</div>
       <div class="label">Mode</div><div class="choice" data-k="mode">${[['learn', 'Learn: check each answer'], ['timed', 'Timed at test pace, answers at the end']].map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${opt.mode === v}">${t}</button>`).join('')}</div>
-      <p class="note">These questions come from the practice banks only; the four mock tests in the simulator use separate questions. Wrong answers go to <b>My mistakes</b> and come back after one day, then after three.</p>
+      <p class="note">These questions come from the practice banks only; the ten mock tests in the simulator use separate questions. Wrong answers go to <b>My mistakes</b> and come back after one day, then after three.</p>
       <div class="btns"><button class="btn red" data-go>Start</button></div></div>`;
     mount.onclick = ev => {
       const b = ev.target.closest('[data-set]'); if (b) { opt.set = b.dataset.set; $$('[data-set]', mount).forEach(x => x.setAttribute('aria-pressed', x === b)); return; }
@@ -662,7 +663,7 @@ function progress(mount) {
     if (!diag) recs.push(`Take the <a href="${ROOT}gre/diagnostic.html">free diagnostic test</a> to find your starting level.`);
     weak.slice(0, 3).forEach(([k]) => recs.push(`<b>${esc(CAT[k])}</b> is below 60%: read <a href="${ROOT}gre/${CHAP[k]}.html">the chapter</a>, then do a <a href="${ROOT}gre/practice.html?set=${SETOF[k]}">practice set</a>.`));
     if (due) recs.push(`${due} of your mistakes ${due > 1 ? 'are' : 'is'} due for a second try: <a href="${ROOT}gre/practice.html?set=miss">redo them</a>.`);
-    const untaken = [1, 2, 3, 4].filter(n => !sims.some(r => r.mock === n));
+    const untaken = [1, 2, 3, 5, 6, 7, 8, 9, 10, 4].filter(n => !sims.some(r => r.mock === n));
     if (untaken.length) recs.push(`Next full test: <a href="${ROOT}gre/simulator.html?mock=${untaken[0]}">Mock test ${untaken[0]}</a> in the simulator.`);
     if (!Object.keys(P.essays).length) recs.push(`Write one timed essay in the <a href="${ROOT}gre/writing.html">writing studio</a>.`);
     const tV = byM.V, tQ = byM.Q;

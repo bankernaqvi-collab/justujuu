@@ -700,12 +700,12 @@
 "2026-12-25"
 ],
 "exam-calendar": [
-"34d0f92e6bcbc9ba",
-"2026-12-28"
+"dbbc81acbd1d6dbb",
+"2026-12-29"
 ],
 "exams": [
-"001cd75196ad870d",
-"2026-12-28"
+"edd9aeb7dda77b87",
+"2026-12-29"
 ],
 "exams/ajk-ese-computer-assistant-2026": [
 "2aead2b10ad6d064",
@@ -940,8 +940,8 @@
 "2026-12-27"
 ],
 "exams/hec-lat": [
-"9ffe839fc3249261",
-"2026-12-27"
+"ddbcbfce2043bbe9",
+"2026-12-29"
 ],
 "exams/hec-law-gat": [
 "3a8dfb2158f2123c",
@@ -1088,12 +1088,12 @@
 "2026-12-25"
 ],
 "gre": [
-"64aa621b5ad6b1de",
-"2026-12-28"
+"8e2833cbc011341f",
+"2026-12-29"
 ],
 "gre-preparation-pakistan": [
-"baecf2589376d0d6",
-"2026-12-28"
+"5d206f02a471a21a",
+"2026-12-29"
 ],
 "gre/algebra": [
 "26617d6aff14c75d",
@@ -1107,13 +1107,49 @@
 "cf98f06f9174de5b",
 "2026-12-28"
 ],
+"gre/critical-reasoning": [
+"3e86eddac245712a",
+"2026-12-29"
+],
 "gre/data-analysis": [
 "8e6519bd83615b63",
 "2026-12-28"
 ],
+"gre/data-and-maths-1": [
+"9c67ba70caf76df4",
+"2026-12-29"
+],
+"gre/data-and-maths-3": [
+"e8e18cbe2abbc2f6",
+"2026-12-29"
+],
+"gre/data-and-maths-4": [
+"27fec364ab596bf7",
+"2026-12-29"
+],
+"gre/data-and-maths-5": [
+"b4fe9fcd6b791e65",
+"2026-12-29"
+],
+"gre/data-and-maths-6": [
+"e1cddf1795c056b8",
+"2026-12-29"
+],
+"gre/data-and-maths-7": [
+"b1b481450ad60f86",
+"2026-12-29"
+],
+"gre/data-and-maths-8": [
+"d5cd8809168b1d18",
+"2026-12-29"
+],
+"gre/data-and-maths-9": [
+"9e0d3a980bdf3375",
+"2026-12-29"
+],
 "gre/diagnostic": [
-"a8b4a3cfa6fa2de3",
-"2026-12-28"
+"54f7d7be9f808fb2",
+"2026-12-29"
 ],
 "gre/drills": [
 "d3e8e485dd0b1bb5",
@@ -1127,13 +1163,25 @@
 "a5b35271f59bd343",
 "2026-12-28"
 ],
+"gre/hard-maths": [
+"f67afb5043aebe59",
+"2026-12-29"
+],
 "gre/how-to-apply": [
-"47ba6e1319b5f409",
-"2026-12-28"
+"a25f8beaa62189f5",
+"2026-12-29"
+],
+"gre/maths-bank-2": [
+"2a5bb0504540168f",
+"2026-12-29"
 ],
 "gre/mock-test-1": [
 "12f9fc93832b301c",
 "2026-12-28"
+],
+"gre/mock-test-10": [
+"216a3b9ccc61d6a8",
+"2026-12-29"
 ],
 "gre/mock-test-2": [
 "e1fb73c81415284b",
@@ -1144,32 +1192,52 @@
 "2026-12-28"
 ],
 "gre/mock-test-4": [
-"ed6cea5dd808a887",
-"2026-12-28"
+"6ea4e5596bb2cfc4",
+"2026-12-29"
+],
+"gre/mock-test-5": [
+"3b10c9f9bdeb7bb5",
+"2026-12-29"
+],
+"gre/mock-test-6": [
+"d85a3d231e4d092a",
+"2026-12-29"
+],
+"gre/mock-test-7": [
+"3f99c6f6891d16e0",
+"2026-12-29"
+],
+"gre/mock-test-8": [
+"ff1274a2bf3e8bf4",
+"2026-12-29"
+],
+"gre/mock-test-9": [
+"d514889fa4d69c11",
+"2026-12-29"
 ],
 "gre/model-essays": [
-"e3fa082ffe67473e",
-"2026-12-28"
+"003c1c4de85f5e7a",
+"2026-12-29"
 ],
 "gre/my-progress": [
 "39b57b05c49079f2",
 "2026-12-28"
 ],
 "gre/planner-and-formulas": [
-"ca02028756a27e35",
-"2026-12-28"
+"ac0e9003a91f8e50",
+"2026-12-29"
 ],
 "gre/practice": [
 "57d4e6a226599c79",
 "2026-12-28"
 ],
 "gre/practice-bank": [
-"910fd9ec94cfdf94",
-"2026-12-28"
+"de8f3a168a90204b",
+"2026-12-29"
 ],
 "gre/practice-questions": [
-"c34ade1e487490b7",
-"2026-12-28"
+"cfc2b7e73feac2d8",
+"2026-12-29"
 ],
 "gre/quantitative-question-types": [
 "3d66657c2e2c3d8f",
@@ -1184,12 +1252,12 @@
 "2026-12-28"
 ],
 "gre/simulator": [
-"0ccfd4cf1f373457",
-"2026-12-28"
+"b7916860b5c93456",
+"2026-12-29"
 ],
 "gre/study-plan": [
-"c5fb921f1d6acd63",
-"2026-12-28"
+"b55b4182e2dcd78d",
+"2026-12-29"
 ],
 "gre/test-overview": [
 "c7c840d9d8cd17b8",
@@ -1198,6 +1266,42 @@
 "gre/text-completion-sentence-equivalence": [
 "b5dfffa76b40baa3",
 "2026-12-28"
+],
+"gre/verbal-bank-1": [
+"f10ebb45053312f0",
+"2026-12-29"
+],
+"gre/verbal-bank-2": [
+"545a08441055dbcf",
+"2026-12-29"
+],
+"gre/verbal-bank-3": [
+"1ef72df6fe16742a",
+"2026-12-29"
+],
+"gre/verbal-bank-4": [
+"d9752e11ab6d4802",
+"2026-12-29"
+],
+"gre/verbal-bank-5": [
+"15340fb39a090202",
+"2026-12-29"
+],
+"gre/verbal-bank-6": [
+"9babc9b7c489ead1",
+"2026-12-29"
+],
+"gre/verbal-bank-7": [
+"78f2534e9667284b",
+"2026-12-29"
+],
+"gre/verbal-bank-8": [
+"77337a8552ecd256",
+"2026-12-29"
+],
+"gre/verbal-bank-9": [
+"6a753fa58130e7dd",
+"2026-12-29"
 ],
 "gre/vocabulary": [
 "0485ec6688624a63",
@@ -1220,8 +1324,8 @@
 "2026-12-27"
 ],
 "hec-tests": [
-"eb7934df54ee9442",
-"2026-12-28"
+"0437aee7fb979444",
+"2026-12-29"
 ],
 "history-of-usa": [
 "937f024e7229810b",
@@ -1232,8 +1336,8 @@
 "2026-12-27"
 ],
 "index": [
-"2ceca136ef1d1a08",
-"2026-12-28"
+"cacfc9f647e47d5b",
+"2026-12-29"
 ],
 "international-events": [
 "8d57d5f5a55e1059",
@@ -1260,8 +1364,8 @@
 "2026-12-25"
 ],
 "job-tests": [
-"970ff7be32e86c93",
-"2026-12-28"
+"a6d9237c7547d4f8",
+"2026-12-29"
 ],
 "journalism-mass-communication-css": [
 "0a889ff224aafef4",
@@ -1348,8 +1452,8 @@
 "2026-12-27"
 ],
 "law": [
-"a639a56f927f3d6b",
-"2026-12-27"
+"afaf9d3b46097d88",
+"2026-12-29"
 ],
 "law-css": [
 "b2782746cc8c85f6",
@@ -1360,8 +1464,8 @@
 "2026-12-27"
 ],
 "mcqs": [
-"1fd9d6af839d7876",
-"2026-12-28"
+"5a8b1fc2816081b1",
+"2026-12-29"
 ],
 "mcqs/accountancy-and-auditing-for-css": [
 "e8e41e21521a09fe",
@@ -5080,44 +5184,52 @@
 "2026-12-27"
 ],
 "mcqs/gre-practice": [
-"3200dd6df3fd8097",
-"2026-12-28"
+"a223782dcff64b4c",
+"2026-12-29"
+],
+"mcqs/gre-practice/critical-reasoning-arguments": [
+"0387a6bce6e9d319",
+"2026-12-29"
+],
+"mcqs/gre-practice/hard-quantitative-one-answer": [
+"6e3b24276a78ad9e",
+"2026-12-29"
 ],
 "mcqs/gre-practice/problem-solving-one-answer": [
-"56f251bdf3206cc6",
-"2026-12-28"
+"191affecbf3d3710",
+"2026-12-29"
 ],
 "mcqs/gre-practice/quantitative-comparison": [
-"b0d780ef461fd725",
-"2026-12-28"
+"fce92236d6c8c018",
+"2026-12-29"
 ],
 "mcqs/gre-practice/reading-comprehension-and-arguments": [
-"d17553dc7fc58ed4",
-"2026-12-28"
+"a10c4f499bea94b5",
+"2026-12-29"
 ],
 "mcqs/gre-practice/text-completion-one-blank": [
-"ecf69785f10d6ad2",
-"2026-12-28"
+"1d6240ec0027ce99",
+"2026-12-29"
 ],
 "mcqs/gre-practice/vocabulary-word-meanings-a-c": [
-"d1d1c6b447980d28",
-"2026-12-28"
+"0899b627a34870fa",
+"2026-12-29"
 ],
 "mcqs/gre-practice/vocabulary-word-meanings-d-f": [
-"f9b49f79c907bf7d",
-"2026-12-28"
+"b1cac28b45ce540b",
+"2026-12-29"
 ],
 "mcqs/gre-practice/vocabulary-word-meanings-g-m": [
-"2a8481b4db0e4d05",
-"2026-12-28"
+"8b8fcc09eeebc011",
+"2026-12-29"
 ],
 "mcqs/gre-practice/vocabulary-word-meanings-n-r": [
-"bf14f144715a4477",
-"2026-12-28"
+"09b591c09a272d2b",
+"2026-12-29"
 ],
 "mcqs/gre-practice/vocabulary-word-meanings-s-z": [
-"67e4dafe89dd295c",
-"2026-12-28"
+"daaac1ef0c4ff55d",
+"2026-12-29"
 ],
 "mcqs/hat-analytical-reasoning": [
 "8f479bbd79fa6036",
@@ -13500,8 +13612,8 @@
 "2026-12-25"
 ],
 "skills/gre": [
-"e73b024c1b04b982",
-"2026-12-28"
+"43e31ac26cb4d70f",
+"2026-12-29"
 ],
 "skills/information-security": [
 "8d8a047aa3138961",
@@ -13680,8 +13792,8 @@
 "2026-12-25"
 ],
 "spsc-jobs-advt-09-2026": [
-"726ff7571e39f70b",
-"2026-12-25"
+"b14be3e24a63b0af",
+"2026-12-29"
 ],
 "start": [
 "a0f1ee67e7e09b83",

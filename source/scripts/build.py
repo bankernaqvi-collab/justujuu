@@ -1047,7 +1047,7 @@ _GRE_F = os.path.join(os.path.dirname(SRC_JSON), 'gre.json')
 GRE = json.load(open(_GRE_F, encoding='utf-8')) if os.path.exists(_GRE_F) else None
 GRE_NAME = 'GRE Practice'
 GRE_NOTE = ('Original practice questions in the GRE format, from Justujuu’s GRE notes (practice bank, reading practice and drills) and questions computed by Justujuu, '
-            'each with an explanation. The four mock tests’ questions are kept apart for the GRE simulator. They are not ETS questions; for official practice use ETS’s free POWERPREP tests.')
+            'each with an explanation. The ten mock tests’ questions are kept apart for the GRE simulator. They are not ETS questions; for official practice use ETS’s free POWERPREP tests.')
 GRE_TOPICS = []   # (topic name, what it is)
 if GRE:
     _gq = lambda *k: [q for q in GRE['qs'] if q['kind'] in k]
@@ -1061,7 +1061,9 @@ if GRE:
     _gtp += [{'name': 'Text Completion: One Blank', 'qs': _gq('tc'), 'why': 'one-blank text completion, five choices'},
              {'name': 'Reading Comprehension and Arguments', 'qs': _gq('rc', 'arg'), 'why': 'passages and short arguments, one answer each'},
              {'name': 'Quantitative Comparison', 'qs': _gq('qc'), 'why': 'Quantity A against Quantity B, the four fixed answers'},
-             {'name': 'Problem Solving: One Answer', 'qs': _gq('ps'), 'why': 'arithmetic, algebra, geometry and data, five choices'}]
+             {'name': 'Problem Solving: One Answer', 'qs': _gq('ps'), 'why': 'arithmetic, algebra, geometry and data, five choices'},
+             {'name': 'Critical Reasoning: Arguments', 'qs': _gq('cr'), 'why': 'argument questions: assumptions, strengthen, weaken, evaluate, inferences and roles'},
+             {'name': 'Hard Quantitative: One Answer', 'qs': _gq('hq'), 'why': 'harder Quantitative questions for a high score, one answer each'}]
     for _t in _gtp:
         for q in _t['qs']: q.pop('kind', None); q.pop('w', None)
         GRE_TOPICS.append((_t['name'], _t['why']))
@@ -4554,7 +4556,7 @@ function report(r,fresh){{
     if(wk>26) t+='<p class="gdtip">That is more than six months. Consider studying more hours a day, or a lower target for your first attempt.</p>';
     t+='<ol class="gdph"><li><b>Weeks 1–'+p1+': fix your weak areas.</b> '+(weak.length?weak.map(function(a){{return esc(a.n);}}).join(', '):'your developing areas')+(all<.4?', after the Foundations chapter':'')+'. Learn the notes, then do the matching practice.</li>'
       +(p2?'<li><b>Weeks '+(p1+1)+'–'+(p1+p2)+': all areas.</b> Daily vocabulary, timed sets of mixed questions, one essay a week, and a mistake log you redo two days later.</li>':'')
-      +'<li><b>Last '+p3+' week'+(p3>1?'s':'')+': mock tests.</b> Take the four mock tests in the <a href="simulator.html">GRE simulator</a>, one or two a week, review every mistake, then ETS’s free POWERPREP Test 2 (timed) in the final week. Book your test date for after this stage; ETS online booking closes two days before the test.</li></ol>';
+      +'<li><b>Last '+p3+' week'+(p3>1?'s':'')+': mock tests.</b> Take the ten mock tests in the <a href="simulator.html">GRE simulator</a>, one or two a week, review every mistake, then ETS’s free POWERPREP Test 2 (timed) in the final week. Book your test date for after this stage; ETS online booking closes two days before the test.</li></ol>';
     $('#gdest').innerHTML=t;r.tv=tv;r.tq=tq;r.hd=hd;r.ov=ov;r.oq=oq;r.wk=wk;r.pct=Math.round(100*all);save(r);
   }}
   ['#gdtv','#gdtq','#gdhd','#gdov','#gdoq'].forEach(function(s){{$(s).addEventListener('change',est);}});est();
@@ -4578,20 +4580,25 @@ if GRE:
              ('Quantitative Reasoning', ['arithmetic', 'algebra', 'geometry', 'data-analysis', 'quantitative-question-types', 'word-problems']),
              ('Verbal Reasoning', ['reading-comprehension', 'text-completion-sentence-equivalence', 'vocabulary', 'vocabulary-bank', 'reading-practice']),
              ('Analytical Writing', ['analytical-writing', 'model-essays']),
-             ('Practice, mock tests and planning', ['practice-questions', 'practice-bank', 'drills', 'mock-test-1', 'mock-test-2', 'mock-test-3', 'mock-test-4', 'study-plan', 'planner-and-formulas'])]
+             ('Quantitative question banks', ['hard-maths', 'data-and-maths-1', 'maths-bank-2'] + [f'data-and-maths-{i}' for i in range(3, 10)]),
+             ('Verbal question banks', ['critical-reasoning'] + [f'verbal-bank-{i}' for i in range(1, 10)]),
+             ('Practice, mock tests and planning', ['practice-questions', 'practice-bank', 'drills'] + [f'mock-test-{i}' for i in range(1, 11)] + ['study-plan', 'planner-and-formulas'])]
     assert sorted(x for _, g in _GGRP for x in g) == sorted(_GCH), 'GRE chapter groups'
     _GORDER = [x for _, g in _GGRP for x in g]
     _GPRACT = {'vocabulary': 'Vocabulary: Word Meanings A–C', 'vocabulary-bank': 'Vocabulary: Word Meanings A–C', 'reading-comprehension': 'Reading Comprehension and Arguments',
                'reading-practice': 'Reading Comprehension and Arguments', 'text-completion-sentence-equivalence': 'Text Completion: One Blank',
                'quantitative-question-types': 'Quantitative Comparison', 'arithmetic': 'Problem Solving: One Answer', 'algebra': 'Problem Solving: One Answer',
-               'geometry': 'Problem Solving: One Answer', 'data-analysis': 'Problem Solving: One Answer', 'drills': 'Quantitative Comparison'}
+               'geometry': 'Problem Solving: One Answer', 'data-analysis': 'Problem Solving: One Answer', 'drills': 'Quantitative Comparison',
+               'hard-maths': 'Hard Quantitative: One Answer', 'critical-reasoning': 'Critical Reasoning: Arguments', 'maths-bank-2': 'Problem Solving: One Answer',
+               **{f'data-and-maths-{i}': 'Problem Solving: One Answer' for i in (1, 3, 4, 5, 6, 7, 8, 9)}, **{f'verbal-bank-{i}': 'Text Completion: One Blank' for i in range(1, 10)}}
     def _gtp(name, up=''):
         return up + TOPIC[(GRE_NAME, name)][1]['path'] if (GRE_NAME, name) in TOPIC else None
     _grows = ''
     for _gn, _gl in _GGRP:
         _grows += f'<h3>{e(_gn)}</h3>' + ''.join(f'<div class="topic"><a class="t" href="gre/{x}.html">{e(_GCH[x]["title"])}</a><span class="n">Notes</span></div>' for x in _gl)
     _gpr = ''.join(f'<div class="topic"><a class="t" href="{_gtp(n)}">{e(n)}</a><span class="n">{e(w)}</span><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_gtp(n)}#testmount">Test</a></div>' for n, w in GRE_TOPICS if _gtp(n))
-    GRE_LOG = [('28 December 2026', 'GRE corner reviewed after an outside audit: mock tests separated from the practice banks (no question in both); a full simulator with section timers, adaptive second sections, Mark and Review and a calculator; every GRE format added (numeric entry, select all, sentence equivalence, two- and three-blank completion, select in passage); step-by-step solutions for every mock Quantitative question; computed Quantitative practice; a completed formula sheet; 4-, 8- and 12-week plans; a writing studio; a progress report; the diagnostic no longer shows a score band.'),
+    GRE_LOG = [('29 December 2026', 'New editions of the notes and mock tests: six more full mock tests (5 to 10, each with a harder second Verbal and Quantitative section built from hard bank questions that appear nowhere else), and new question banks: hard maths, ten data and maths banks, critical reasoning and nine verbal banks, all online in every format and on their own pages; study plans now include every bank and all ten mocks.'),
+               ('28 December 2026', 'GRE corner reviewed after an outside audit: mock tests separated from the practice banks (no question in both); a full simulator with section timers, adaptive second sections, Mark and Review and a calculator; every GRE format added (numeric entry, select all, sentence equivalence, two- and three-blank completion, select in passage); step-by-step solutions for every mock Quantitative question; computed Quantitative practice; a completed formula sheet; 4-, 8- and 12-week plans; a writing studio; a progress report; the diagnostic no longer shows a score band.'),
                ('28 December 2026', 'GRE section added from the owner’s notes and mock-test files; fees checked against ETS (US$249 from 1 August 2026).')]
     _ghub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › GRE</p>
 <h1>GRE Preparation: Notes, Practice Questions and Mock Tests</h1><p>The GRE General Test, run by ETS, is used by graduate, business and law schools abroad to compare applicants for master’s, MBA and PhD programmes. Here is a complete course for it, free: what the test is and how to book it from Pakistan, every Quantitative and Verbal topic explained with worked examples, Analytical Writing with a timed writing studio, a vocabulary bank, practice in every GRE question format, a full-length adaptive simulator with four mock tests, study plans and a progress report.</p>
@@ -4611,7 +4618,7 @@ if GRE:
 <li>Read <a href="gre/how-to-apply.html">What the GRE is and how to apply</a> and the <a href="gre/test-overview.html">test overview</a>, then take ETS’s free POWERPREP Test 1 to see where you start.</li>
 <li>Choose a <a href="gre/study-plan.html#plans">study plan</a> of 4, 8 or 12 weeks and tick tasks off as you go.</li>
 <li>For each topic, read the notes, cover the worked examples and solve them yourself, then do the matching <a href="gre/practice.html">practice by format</a>. Wrong answers are saved and come back for a second try.</li>
-<li>Take the four mock tests in the <a href="gre/simulator.html">simulator</a>, one a week, leaving Mock Test 4 (hard) for last, and ETS’s free POWERPREP Test 2 (timed) in the final week. Write an essay a week in the <a href="gre/writing.html">writing studio</a>.</li>
+<li>Take the ten mock tests in the <a href="gre/simulator.html">simulator</a>, one or two a week, leaving Mock Test 4 (hard) for last, and ETS’s free POWERPREP Test 2 (timed) in the final week. Write an essay a week in the <a href="gre/writing.html">writing studio</a>.</li>
 <li>Check <a href="gre/my-progress.html">My GRE progress</a> each week and put more time into the areas it marks weak.</li></ol>
 <p class="note">Fees and rules in these notes were checked against ETS on 28 December 2026. ETS can change them, so confirm on ets.org before you pay. The practice questions, passages and essays were written for these notes; they are not ETS material.</p></div></section>
 <section class="band"><div class="wrap"><h2>Chapters</h2>{_grows}</div></section>
@@ -4621,7 +4628,7 @@ if GRE:
 <h3>Corrections and changes</h3><ul>{''.join(f'<li><b>{e(d)}:</b> {e(t)}</li>' for d, t in GRE_LOG)}</ul></div></section>
 {yt_band()}"""
     write('gre.html', page('gre.html', 'GRE Preparation: Free Notes, Practice Questions and Mock Tests | Justujuu',
-          'Free GRE preparation: how to apply from Pakistan, every Quantitative and Verbal topic, Analytical Writing, a vocabulary bank, practice questions and four mock tests.', _ghub, 'gre'))
+          'Free GRE preparation: how to apply from Pakistan, every Quantitative and Verbal topic, Analytical Writing, a vocabulary bank, practice questions and ten mock tests.', _ghub, 'gre'))
     for i, slug in enumerate(_GORDER):
         c = _GCH[slug]
         prv = _GCH[_GORDER[i - 1]] if i else None
@@ -4655,14 +4662,14 @@ if GRE:
     _gtl = ('<div class="btns"><a class="btn ghost" href="simulator.html">Simulator</a><a class="btn ghost" href="practice.html">Practice by format</a>'
             '<a class="btn ghost" href="writing.html">Writing studio</a><a class="btn ghost" href="my-progress.html">My GRE progress</a><a class="btn ghost" href="study-plan.html#plans">Study plans</a></div>')
     _gtool('simulator', 'GRE Simulator: Full-Length Adaptive Practice Test, Free | Justujuu', 'GRE Simulator: Full-Length Practice Test', 'Simulator',
-           'Take a full GRE in the real format: the 30-minute essay, two Verbal and two Quantitative sections with their own timers, a harder or standard second section depending on your first, Mark and Review, and an on-screen calculator. Four complete mock tests, free.',
+           'Take a full GRE in the real format: the 30-minute essay, two Verbal and two Quantitative sections with their own timers, a harder or standard second section depending on your first, Mark and Review, and an on-screen calculator. Ten complete mock tests, free.',
            '<div id="gresim" class="gmount"><p class="note">Loading the simulator…</p><noscript><p class="notice">The simulator needs JavaScript. The same mock tests are on paper: <a href="mock-test-1.html">Mock test 1</a>.</p></noscript></div>'
            '<section class="prose" style="margin-top:32px;max-width:900px"><h2>How close is it to the real GRE?</h2><ul>'
            '<li><b>The same:</b> the five sections and their times (essay 30 minutes; Verbal 12 questions in 18 minutes and 15 in 23; Quantitative 12 in 21 and 15 in 26), every question format, Mark and Review, moving freely inside a section but not back to a finished one, a calculator in Quantitative sections only, and automatic submission when time runs out.</li>'
            '<li><b>Adaptive like the GRE:</b> each mock has two versions of each second section. If you answer 7 or more of the first section’s 12 questions correctly, you get the harder one. ETS uses its own, more detailed rules, so this is an approximation.</li>'
            '<li><b>Different:</b> the result is a practice mark (right answers), not a 130–170 score; there is no unscored or research section; and the questions are original Justujuu questions, not ETS questions. For an official estimate, take ETS’s free POWERPREP tests in your ETS account.</li>'
            '<li><b>Independent of practice:</b> the mock tests’ questions do not appear in the practice pages, so your mock result is not inflated by questions you have seen.</li></ul>'
-           '<p>Prefer paper? The same four mocks are printable: <a href="mock-test-1.html">1</a>, <a href="mock-test-2.html">2</a>, <a href="mock-test-3.html">3</a>, <a href="mock-test-4.html">4 (hard)</a>.</p></section>',
+           '<p>Prefer paper? The same mocks are printable: ' + ', '.join(f'<a href="mock-test-{i}.html">{i}{" (hard)" if i == 4 else ""}</a>' for i in range(1, 11)) + '.</p></section>',
            'Free GRE simulator: full-length adaptive practice tests with section timers, Mark and Review, calculator, every question format and a detailed analysis.', _gtl)
     _gtool('practice', 'GRE Practice by Question Format: Text Completion, Sentence Equivalence, Numeric Entry and More | Justujuu', 'GRE Practice by Question Format', 'Practice by format',
            'Practise one GRE question format at a time: one-, two- and three-blank text completion, sentence equivalence (two of six), reading comprehension with select-all and select-in-passage, arguments, quantitative comparison, problem solving with one or more answers, numeric entry and data analysis. Check each answer as you go, or work at test pace.',
@@ -4738,9 +4745,9 @@ if GRE:
             ('What is in the test, and how long is it?', 'About 1 hour 58 minutes: one 30-minute essay, two Verbal Reasoning sections (12 questions in 18 minutes, then 15 in 23) and two Quantitative Reasoning sections (12 in 21, then 15 in 26). The second section of each measure is easier or harder depending on how you did in the first. Verbal and Quantitative are scored 130–170, the essay 0–6.'),
             ('How long are GRE scores valid, and how often can I retake it?', 'Scores can be sent for five years after the test date. You can take the test once every 21 days, up to five times in any 12-month period.'),
             ('How long should I prepare?', 'It depends on where you start and the score you want. Take the free diagnostic test on Justujuu: it shows your weak areas and gives a number of weeks for your target. Most students need 4 to 12 weeks.'),
-            ('Is the Justujuu GRE preparation really free?', 'Yes. The notes, practice in every format, the simulator with four full mock tests, the writing studio, the study plans and the progress report are free, with no registration needed (log in only if you want your progress kept on every device).')]
+            ('Is the Justujuu GRE preparation really free?', 'Yes. The notes, practice in every format, the simulator with ten full mock tests, the writing studio, the study plans and the progress report are free, with no registration needed (log in only if you want your progress kept on every device).')]
     _ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in _FAQ]}
-    _ld2 = {'@context': 'https://schema.org', '@type': 'Course', 'name': 'GRE preparation (free)', 'description': 'Free GRE General Test preparation: notes, practice in every question format, an adaptive simulator with four full mock tests, a writing studio and study plans.',
+    _ld2 = {'@context': 'https://schema.org', '@type': 'Course', 'name': 'GRE preparation (free)', 'description': 'Free GRE General Test preparation: notes, practice in every question format, an adaptive simulator with ten full mock tests, a writing studio and study plans.',
             'provider': {'@type': 'Organization', 'name': 'Justujuu', 'url': DOMAIN}, 'isAccessibleForFree': True, 'inLanguage': 'en', 'url': DOMAIN + '/gre'}
     _pkb = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="gre.html">GRE</a> › GRE in Pakistan</p>
 <h1>GRE Preparation in Pakistan: Fees, Test Centres and a Free Course</h1><p>Everything a student in Pakistan needs for the GRE General Test: what it costs, where and how to take it, what to bring, and a complete free course to prepare, from a diagnostic test to full-length mock tests.</p>
@@ -4757,7 +4764,7 @@ if GRE:
 <li><a href="gre/study-plan.html#plans">A study plan</a> of 4, 8 or 12 weeks, with boxes to tick.</li>
 <li>The notes: <a href="gre/arithmetic.html">arithmetic</a>, <a href="gre/algebra.html">algebra</a>, <a href="gre/geometry.html">geometry</a>, <a href="gre/data-analysis.html">data analysis</a>, <a href="gre/reading-comprehension.html">reading</a>, <a href="gre/text-completion-sentence-equivalence.html">text completion and sentence equivalence</a>, the <a href="gre/vocabulary-bank.html">vocabulary bank</a> and <a href="gre/analytical-writing.html">Analytical Writing</a>; start with <a href="gre/foundations.html">Foundations</a> if your basics are weak.</li>
 <li><a href="gre/practice.html">Practice by question format</a>, with an explanation for every answer.</li>
-<li>The <a href="gre/simulator.html">GRE simulator</a>: four full mock tests in the real format, timed and adaptive.</li>
+<li>The <a href="gre/simulator.html">GRE simulator</a>: ten full mock tests in the real format, timed and adaptive.</li>
 <li>The <a href="gre/writing.html">writing studio</a> for timed essays, and <a href="gre/my-progress.html">My GRE progress</a> to see what to work on next.</li>
 <li>ETS’s own free POWERPREP tests, taken timed, in your ETS account: the only official score estimate.</li></ol>
 <h2>Questions students ask</h2>{''.join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in _FAQ)}

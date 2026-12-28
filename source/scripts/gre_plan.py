@@ -13,7 +13,9 @@ import re
 
 CH = ['test-overview', 'how-to-apply', 'foundations', 'arithmetic', 'algebra', 'geometry', 'data-analysis', 'quantitative-question-types',
       'word-problems', 'reading-comprehension', 'text-completion-sentence-equivalence', 'vocabulary', 'vocabulary-bank', 'reading-practice',
-      'analytical-writing', 'model-essays', 'practice-questions', 'practice-bank', 'drills', 'planner-and-formulas']
+      'analytical-writing', 'model-essays', 'practice-questions', 'practice-bank', 'drills', 'planner-and-formulas',
+      'hard-maths', 'data-and-maths-1', 'maths-bank-2', 'critical-reasoning'] + [f'data-and-maths-{i}' for i in range(3, 10)] + [f'verbal-bank-{i}' for i in range(1, 10)]
+MOCKS = range(1, 11)
 SETS = ['tc1', 'tcn', 'se', 'rc', 'arg', 'qc', 'ps', 'psm', 'ne', 'data']
 PP = ('<b>ETS POWERPREP Test {n}</b>, timed (free in your ETS account). Take it timed: if you choose the untimed option of Test 1, '
       'ETS gives no Verbal or Quantitative score. Each test gives a fair estimate only the first time.')
@@ -35,6 +37,23 @@ DIAG = '<a href="diagnostic.html">Diagnostic test</a>, then note your weak areas
 ESSAY = 'One timed essay in the <a href="writing.html">writing studio</a>; score it against the six levels'
 MIST = 'Redo <a href="practice.html?set=miss">My mistakes</a>'
 W = lambda letters: f'Words {letters} in the {c("vocabulary-bank", "vocabulary bank")} (and their <a href="../mcqs/gre-practice.html">meaning tests</a>)'
+
+def _dm(i): return 'maths-bank-2' if i == 2 else f'data-and-maths-{i}'
+def DM(a, b): return 'Data and maths banks ' + ', '.join(f'<a href="{_dm(i)}.html">{i}</a>' for i in range(a, b + 1))
+def VB(a, b): return 'Verbal banks ' + ', '.join(f'<a href="verbal-bank-{i}.html">{i}</a>' for i in range(a, b + 1))
+CR = '<a href="critical-reasoning.html">Critical reasoning and arguments</a>'
+HM = '<a href="hard-maths.html">Hard maths</a> (for a high Quantitative target)'
+def MOCKS_OPT(ns): return 'If you have time: ' + ', '.join(f'<a href="simulator.html?mock={n}">Mock test {n}</a>' for n in ns) + ' in the simulator'
+# tasks added to the plans for the December 2026 edition of the notes (new banks and mock tests 5 to 10), by plan and week
+EXTRA = {
+ '4': {1: [VB(1, 2)], 2: [DM(1, 3), VB(3, 5), CR], 3: [DM(4, 9), VB(6, 9), HM], 4: [MOCKS_OPT(range(5, 11))]},
+ '8': {2: [VB(1, 2)], 3: [DM(1, 2), VB(3, 4)], 4: [CR + ', questions 1–30', DM(3, 4)], 5: [VB(5, 6), DM(5, 6), mock(5)],
+       6: [CR + ', questions 31 to the end', DM(7, 9), mock(6)], 7: [VB(7, 9), HM, mock(7), mock(8)], 8: [MOCKS_OPT([9, 10])]},
+ '12': {3: [VB(1, 1)], 4: [VB(2, 2), DM(1, 1)], 5: [VB(3, 3), DM(2, 2)], 6: [VB(4, 4), DM(3, 4)], 7: [VB(5, 5), CR + ', questions 1–30'],
+        8: [VB(6, 6), DM(5, 6), mock(5)], 9: [VB(7, 7), DM(7, 8), CR + ', questions 31 to the end', mock(6)], 10: [VB(8, 8), DM(9, 9), mock(7)],
+        11: [VB(9, 9), HM, mock(8)], 12: [mock(9), mock(10)]},
+}
+
 
 PLANS = {
  '4': ('Four weeks, about 2 hours a day', 'For students with a month and a good base. Six days a week; on day six, a timed mixed set instead of new material.', [
@@ -92,12 +111,16 @@ PLANS = {
 }
 
 
+for _k, _ext in EXTRA.items():
+    for _w, _ts in _ext.items(): PLANS[_k][2][_w - 1].extend(_ts)
+
+
 def check():
     for k, (_, _, weeks) in PLANS.items():
         text = ' '.join(t for w in weeks for t in w)
         for slug in CH:
             assert f'href="{slug}.html"' in text, (k, slug)
-        for n in (1, 2, 3, 4):
+        for n in MOCKS:
             assert f'simulator.html?mock={n}' in text, (k, n)
         for st in SETS:
             assert f'set={st}"' in text, (k, st)
@@ -115,7 +138,7 @@ def check():
 def plans_html():
     check()
     tabs = ''.join(f'<button type="button" data-plantab="{k}" aria-pressed="{str(k == "8").lower()}">{k} weeks</button>' for k in PLANS)
-    out = f'<div class="gplan"><p>Choose the plan that fits the time you have. Tick each task as you finish it: your ticks are saved on this device and, if you are logged in, with your account. Every plan includes every chapter, every practice set, the four mock tests in the simulator and ETS’s two free POWERPREP tests.</p><div class="choice" role="group" aria-label="Plan length">{tabs}</div>'
+    out = f'<div class="gplan"><p>Choose the plan that fits the time you have. Tick each task as you finish it: your ticks are saved on this device and, if you are logged in, with your account. Every plan includes every chapter, every question bank, every practice set, the ten mock tests in the simulator and ETS’s two free POWERPREP tests.</p><div class="choice" role="group" aria-label="Plan length">{tabs}</div>'
     for k, (title, note, weeks) in PLANS.items():
         out += f'<div data-plan="{k}"{"" if k == "8" else " hidden"}><h3>{title}</h3><p class="note">{note} <span data-gkcount="p{k}-"></span></p>'
         for i, w in enumerate(weeks, 1):

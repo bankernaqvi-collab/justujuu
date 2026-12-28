@@ -42,6 +42,26 @@ CHAP = [
     ('Practice bank', None, 'practice-bank', 'Practice Bank: Questions by Topic'),
     ('Word problems and data sets', None, 'word-problems', 'Word Problems and Data Sets'),
     ('Reading practice', None, 'reading-practice', 'Reading Practice'),
+    ('Hard maths', None, 'hard-maths', 'Hard Maths: Questions for a High Quantitative Score'),
+    ('Data and maths bank 1', None, 'data-and-maths-1', 'Data and Maths Bank 1'),
+    ('Maths bank 2', None, 'maths-bank-2', 'Maths Bank 2'),
+    ('Data and maths 3', None, 'data-and-maths-3', 'Data and Maths Bank 3'),
+    ('Data and maths 4', None, 'data-and-maths-4', 'Data and Maths Bank 4'),
+    ('Data and maths 5', None, 'data-and-maths-5', 'Data and Maths Bank 5'),
+    ('Data and maths 6', None, 'data-and-maths-6', 'Data and Maths Bank 6'),
+    ('Data and maths 7', None, 'data-and-maths-7', 'Data and Maths Bank 7'),
+    ('Data and maths 8', None, 'data-and-maths-8', 'Data and Maths Bank 8'),
+    ('Data and maths 9', None, 'data-and-maths-9', 'Data and Maths Bank 9'),
+    ('Critical reasoning and arguments', None, 'critical-reasoning', 'Critical Reasoning and Arguments'),
+    ('Verbal bank 1', None, 'verbal-bank-1', 'Verbal Bank 1'),
+    ('Verbal bank 2', None, 'verbal-bank-2', 'Verbal Bank 2'),
+    ('Verbal bank 3', None, 'verbal-bank-3', 'Verbal Bank 3'),
+    ('Verbal bank 4', None, 'verbal-bank-4', 'Verbal Bank 4'),
+    ('Verbal bank 5', None, 'verbal-bank-5', 'Verbal Bank 5'),
+    ('Verbal bank 6', None, 'verbal-bank-6', 'Verbal Bank 6'),
+    ('Verbal bank 7', None, 'verbal-bank-7', 'Verbal Bank 7'),
+    ('Verbal bank 8', None, 'verbal-bank-8', 'Verbal Bank 8'),
+    ('Verbal bank 9', None, 'verbal-bank-9', 'Verbal Bank 9'),
     ('Model essays', None, 'model-essays', 'Model Essays'),
     ('Mock test', None, 'mock-test-1', 'Mock Test 1'),
     ('Mock test 2', None, 'mock-test-2', 'Mock Test 2'),
@@ -49,7 +69,8 @@ CHAP = [
     ('Planner and formulas', None, 'planner-and-formulas', 'Planner, Formula Sheet and Trackers'),
 ]
 REF = {'1': 'foundations', '2': 'planner-and-formulas', '3': 'vocabulary-bank', '4': 'practice-bank', '5': 'word-problems',
-       '6': 'reading-practice', '7': 'model-essays', '8': 'mock-test-1', '9': 'mock-test-2', '10': 'drills'}
+       '6': 'reading-practice', '7': 'model-essays', '8': 'mock-test-1', '9': 'mock-test-2', '10': 'drills',
+       '11': 'mock-test-3', '12': 'mock-test-4', '13': 'critical-reasoning'}
 
 # wording for the site (the file was written as one document with tabs); third-party preparation sites are not named
 FIX = [
@@ -97,9 +118,20 @@ def split_h2(h):
 ANS_H2 = re.compile(r'^(Solutions|Answers)\b')
 
 
+COUNT_RE = [   # no question counts on the site (owner's rule), whatever the edition of the notes
+    (r'\bThese \d+ (original |graded |new )?(questions|problems)', r'These \1\2'),
+    (r'\b\d+ words to learn\b', 'Words to learn'), (r'\b\d+ questions by topic\b', 'Questions by topic'),
+    (r'\b\d+ applied problems and data sets\b', 'Applied problems and data sets'),
+    (r'\bSixty graded argument questions\b', 'Graded argument questions'),
+    (r'All ten mock tests, including tests 5 to 10, are in a separate document:.*?Verbal banks 1 to 9\.',
+     'All ten mock tests are in the <a href="simulator.html">GRE simulator</a>, and each also has its own page. For more practice once you know the basics, there are the <a href="hard-maths.html">hard maths</a>, the <a href="data-and-maths-1.html">data and maths banks</a> and the <a href="verbal-bank-1.html">verbal banks</a>.'),
+]
+
+
 def tidy(h, slug):
     for a, b in FIX:
         if a in h: h = h.replace(a, b); FIX_USED.add(a)
+    for a, b in COUNT_RE: h = re.sub(a, b, h, flags=re.S)
     h = re.sub(r'<a href="#_Ref0*(\d+)">', lambda m: f'<a href="{REF[m.group(1)]}.html">', h)
     h = re.sub(r'<img src="[^"]*?/(image\d+\.\w+)"\s*style="[^"]*"', r'<img src="../assets/img/gre/\1" loading="lazy"', h)
     h = re.sub(r'<col(group)?[^>]*>|</colgroup>', '', h)
@@ -142,20 +174,22 @@ def chapters(h):
     return out, tidy(start, 'start')
 
 
-MOCK_TITLES = {1: 'Mock Test 1', 2: 'Mock Test 2', 3: 'Mock Test 3', 4: 'Mock Test 4 (Hard)'}
+MOCK_TITLES = {n: f'Mock Test {n}' for n in range(1, 11)}; MOCK_TITLES[4] = 'Mock Test 4 (Hard)'
 
 
 def mock_chapters(h):
     """one page per mock: the test, then its answers and essay outline folded, then the score record"""
     tabs = tabs_html(h)
-    ans = {}
-    for name, body in split_h2(tabs['Answers'])[1:]:
-        m = re.match(r'Mock test (\d)', name)
-        if m: ans[int(m.group(1))] = re.sub(r'^<h2[^>]*>.*?</h2>', '', body, flags=re.S)
-        if name == 'Score record': record = body
+    ans, record = {}, ''
+    for tname, tbody in tabs.items():
+        if not tname.startswith('Answers'): continue
+        for name, body in split_h2(tbody)[1:]:
+            m = re.match(r'Mock test (\d+)', name)
+            if m: ans[int(m.group(1))] = re.sub(r'^<h2[^>]*>.*?</h2>', '', body, flags=re.S)
+            if name == 'Score record' and not record: record = body
     out = []
-    for n in (1, 2, 3, 4):
-        t = next(b for k, b in tabs.items() if re.match(rf'Mock test {n}\b', k))
+    for n in sorted(ans):
+        t = next(b for k, b in tabs.items() if re.match(rf'Mock test {n}\b', k) and not k.startswith('Answers'))
         a = ans[n]
         if 'Essay outline to compare' in a:      # the essay outline folds separately from the answer key
             i = a.index('<h3'); j = a.find('<h3', a.index('Essay outline to compare') - 60)
@@ -175,8 +209,17 @@ QC_OPTS = ['Quantity A is greater.', 'Quantity B is greater.', 'The two quantiti
 MULTI = re.compile(r'Choose two|Select all|Select in passage|\(i\)|bold (parts?|statements?|sentences?)\b|in bold', re.I)   # 'bold' parts are lost in plain text
 
 
-def tab_text(txt, name, nxt):
-    i = txt.index('\n' + name + '\n'); j = txt.index('\n' + nxt + '\n', i + 1) if nxt else len(txt)
+TAB_ORDER = []   # the notes file's part headings (h1) in order; set in main()
+
+
+def tab_text(txt, name, nxt=None):
+    """one part of the notes: from its heading to the next part's heading (the nxt argument is ignored when the part order is
+    known, so new parts added between old ones never leak into a slice)"""
+    i = txt.rindex('\n' + name + '\n') if name != 'GRE complete notes' else txt.index('\n' + name + '\n')
+    if TAB_ORDER and name in TAB_ORDER:
+        k = TAB_ORDER.index(name)
+        nxt = TAB_ORDER[k + 1] if k + 1 < len(TAB_ORDER) else None
+    j = txt.index('\n' + nxt + '\n', i + 1) if nxt else len(txt)
     return txt[i:j]
 
 
@@ -362,14 +405,68 @@ def vocab_qs(words, grp):
     return qs
 
 
-def build_mocks(mt):
+def bank_items(txt):
+    """the notes' question banks added in the December 2026 edition (hard maths, data and maths banks, critical reasoning, verbal
+    banks), in every GRE format; levels come from the answer keys (Easy/Medium/Hard), hard maths is all Hard"""
+    out = []
+    for tab in TAB_ORDER:
+        if not re.match(r'(Hard maths|Data and maths|Maths bank|Critical reasoning|Verbal bank)', tab): continue
+        t = tab_text(txt, tab)
+        hm = re.search(r'\n(Answers and working|Answers and explanations|Answers)\n', t)
+        if not hm: print('GRE WARNING: no answers in', tab); continue
+        m = 'V' if re.match(r'(Critical|Verbal)', tab) else 'Q'
+        its = GI.items(t[:hm.start()], t[hm.start():], tab, measure=m, lv=3 if tab == 'Hard maths' else 2)
+        if tab.startswith('Critical'):
+            for it in its: it['cat'] = 'arg'
+        qn = len(set(re.findall(r'\n\s*(\d+)\.\s', t[:hm.start()])))
+        if len(its) < qn: print(f'GRE: {tab}: {qn - len(its)} questions not read (format)')
+        out += its
+    return out
+
+
+def reserve(bank, mocks_n, avoid=()):
+    """harder second sections for the mocks that have no written variant: hard questions from the banks, taken out of practice
+    (each used once). Quant: 5 comparison, 6 one-answer, 2 select-all, 2 numeric entry. Verbal: 2 one-blank and 3 two-/three-
+    blank completions, 4 sentence equivalence, one reading passage with its questions, arguments to make 15."""
+    import hashlib
+    order = lambda it: hashlib.md5(it['id'].encode()).hexdigest()
+    near = {id(y) for x, y, j in GI.near_dups(list(avoid), bank, 0.5)}   # nothing close to a question already in a mock
+    pool = sorted([it for it in bank if not it.get('tbl') and id(it) not in near], key=order)
+    used, out = set(), {}
+    def take(f, k, lv=3):
+        got = [it for it in pool if id(it) not in used and f(it) and it['lv'] >= lv][:k]
+        if len(got) < k: got += [it for it in pool if id(it) not in used and f(it) and it not in got and it['lv'] == 2][:k - len(got)]
+        for it in got: used.add(id(it))
+        return got
+    groups = {}
+    for it in pool:
+        if it.get('psg') and it['cat'] == 'rc': groups.setdefault(it['psg'], []).append(it)
+    gl = sorted([g for g in groups.values() if 3 <= len(g) <= 4 and sum(x['lv'] == 3 for x in g) >= 2], key=lambda g: order(g[0]))
+    for n in mocks_n:
+        q = take(lambda x: x['t'] == 'qc', 5) + take(lambda x: x['t'] == 'mc' and x['m'] == 'Q' and not x.get('psg'), 6) + take(lambda x: x['t'] == 'ma' and x['m'] == 'Q', 2) + take(lambda x: x['t'] == 'ne', 2)
+        v = take(lambda x: x['t'] == 'mc' and x['cat'] == 'tc', 2) + take(lambda x: x['t'] == 'tc' and len(x['b']) == 2, 2) + take(lambda x: x['t'] == 'tc' and len(x['b']) == 3, 1) + take(lambda x: x['t'] == 'se', 4)
+        if len(q) < 15: q += take(lambda x: x['m'] == 'Q' and x['t'] in ('mc', 'qc', 'ne') and not x.get('psg'), 15 - len(q))
+        g = next((g for g in gl if not any(id(x) in used for x in g)), [])
+        for x in g: used.add(id(x))
+        v += g + take(lambda x: x['cat'] == 'arg', 15 - len(v) - len(g), lv=2)
+        if len(q) != 15 or len(v) != 15: print(f'GRE WARNING: reserve for mock {n}: {len(v)} verbal, {len(q)} quant')
+        out[n] = {'V': v, 'Q': q, 'kind': 'harder'}
+    bank[:] = [it for it in bank if id(it) not in used]
+    return out
+
+
+def build_mocks(mt, bank=None):
     """the four mocks for the simulator: essay prompt, sections V1/V2/Q1/Q2 in the file's order; V2 and Q2 have a standard
     and a harder version (section-level adaptivity, gre_adaptive.py)"""
     import gre_explain, gre_adaptive
     gre_adaptive.check()
     var = gre_adaptive.variants()
+    parts = GI.mock_parts(mt)
+    _own = [it for n, p in parts.items() for it in GI.items(p['q'], p['a'], f'Mock test {n}', lv=2, warn=False)]
+    _own += [it for n in var for m in 'VQ' for it in var[n][m]]
+    var.update(reserve(bank if bank is not None else [], [n for n in parts if n not in var], _own))
     out = []
-    for n, p in GI.mock_parts(mt).items():
+    for n, p in parts.items():
         q = p['q']; secs = p['secs']; sec, order, seen = {}, [], {'V': 0, 'Q': 0}
         for i, (num, m, mins, at) in enumerate(secs):
             end = secs[i + 1][3] if i + 1 < len(secs) else len(q)
@@ -377,7 +474,7 @@ def build_mocks(mt):
             for it in its:
                 k = f'M{n}#' + it['src'].split()[-1]
                 if k in gre_explain.EX: it['ex'] = gre_explain.EX[k]
-                elif it['m'] == 'Q': print('GRE WARNING: no step-by-step solution for', k)
+                elif it['m'] == 'Q' and n <= 4: print('GRE WARNING: no step-by-step solution for', k)
             seen[m] += 1; key = f'{m}{seen[m]}'; order.append(key)
             if seen[m] == 1:
                 if len(its) != 12: print('GRE WARNING: first section not 12 questions', n, key, len(its))
@@ -417,6 +514,7 @@ def main():
     for root, _, fs in os.walk(tmp):
         for f in fs: shutil.copy(os.path.join(root, f), os.path.join(IMG, f))
     chaps, start = chapters(h)
+    TAB_ORDER[:] = [re.sub(r'<[^>]+>', '', x).strip() for x in re.findall(r'<h1[^>]*>(.*?)</h1>', h, re.S)]
     txt = '\n' + pandoc('plain').replace('\r', '')
     qs = []
     qs += from_tab(txt, 'Practice bank', 'Word problems and data sets', ['Solutions: Quantitative'], 'Practice bank')
@@ -428,12 +526,20 @@ def main():
         at = chaps.index(next(c for c in chaps if c['slug'] == 'drills'))
         chaps[at:at] = mc
         mt = '\n' + pandoc('plain', None, MOCKS).replace('\r', '')
-        mocks = build_mocks(mt)
+        bank = bank_items(txt)
+        mocks = build_mocks(mt, bank)
     else:
         sys.exit('GRE: the mock-test file inputs/gre/mocks.docx is needed (the simulator runs on it)')
     qs += from_tab(txt, 'Drills', 'Planner and formulas', ['Answers'], 'Drills')
     # GRE audit (28 Dec 2026): mock questions are no longer in the practice banks; the simulator alone uses them
-    items = practice_items(txt)
+    items = practice_items(txt) + bank
+    for it in bank:   # one-answer questions of the new banks also go to the topic pages (reading passages stay in format practice)
+        if it.get('tbl') or it.get('psg') or it['t'] not in ('mc', 'qc'): continue
+        if it['t'] == 'qc':
+            qs.append({'kind': 'hq' if it['src'].startswith('Hard maths') else 'qc', 'q': ('Compare the two quantities. ' + it['s']).strip() + f"\nQuantity A: {it['qa']}\nQuantity B: {it['qb']}", 'o': QC_OPTS, 'a': it['a'][0], 'ex': it['ex'], 'fixo': 1, 'src': it['src']})
+        else:
+            kind = 'tc' if it['cat'] == 'tc' else 'cr' if it['cat'] == 'arg' else 'hq' if it['src'].startswith('Hard maths') else 'ps' if it['m'] == 'Q' else None
+            if kind: qs.append({'kind': kind, 'q': it['s'], 'o': it['o'], 'a': it['a'][0], 'ex': it['ex'], 'src': it['src']})
     import gre_quant_gen
     gen = gre_quant_gen.variants(); gre_quant_gen.check(gen)
     for it in gen: it['id'] = GI.iid(GI.norm(it['s'] + it.get('qa', '')), it['a'])
