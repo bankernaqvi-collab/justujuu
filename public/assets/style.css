@@ -953,7 +953,7 @@ footer a,footer h3{color:#1f2a5c}footer a:hover{color:var(--blue)}
 .t-ajk{--c:#17683f;--p:#ecf6f0}
 .xdoor .xs{border-radius:10px}
 /* Arabic and Sindhi notes (27 Dec 2026): Naskh script, right to left */
-.notes[lang=ar],.notes[lang=sd],[lang=ar].urline,[lang=sd].urline,span[lang=ar],span[lang=sd]{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",serif}
-.notes[lang=ar],.notes[lang=sd]{line-height:2;font-size:1.1rem}
+.notes[lang=ar],.notes[lang=sd],.notes[lang=fa],[lang=ar].urline,[lang=sd].urline,[lang=fa].urline,span[lang=ar],span[lang=sd],span[lang=fa]{font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",serif}
+.notes[lang=ar],.notes[lang=sd],.notes[lang=fa]{line-height:2;font-size:1.1rem}
 .notes[lang=ar] h2,.notes[lang=ar] h3,.notes[lang=sd] h2,.notes[lang=sd] h3{font-family:"Noto Naskh Arabic",serif}
 .notes[lang=bal],[lang=bal].urline,span[lang=bal]{font-family:"Noto Nastaliq Urdu",serif;line-height:2.2}

@@ -20,6 +20,15 @@ SUBJ = {
     'Arabic Literature in the Subcontinent', 'The Prescribed Poems: Explanation and Analysis', 'Grammar (Nahw): the Sentence, the Noun and I‘rab',
     'Morphology (Sarf): Derivation, Simple and Augmented Verbs, Intransitive and Transitive', 'Rhetoric (Balagha), Prosody (‘Arud) and How to Answer'],
     ('في هذا الفصل', 'المصادر والملاحظات')),
+ 'persian': ('Persian for CSS', 'fa', [
+    'The Languages of Pre-Islamic Iran and the Paper', 'The Rise of Dari Persian, Pure Persian and Loanwords',
+    'Persian Literature from the Tahirids to the Seljuqs', 'Persian Literature from the Mongols to the Constitutional Era',
+    'The Four Styles: Khurasani, Iraqi, Indian and the Return', 'The Constitutional Era and Modern Literature: New Poetry and Fiction',
+    'Persian in Iran, Afghanistan, Tajikistan and the Subcontinent', 'Grammar I: Noun, Pronoun, Adjective, Adverb, Particle and Interjection',
+    'Grammar II: the Verb and the Sentence', 'The Prescribed Prose Texts', 'The Prescribed Poetry I: Firdausi and Rumi',
+    'The Prescribed Poetry II: Amir Khusrau, Hafiz and Ghalib', 'Allama Iqbal and the Philosophy of Khudi',
+    'The Prescribed New Poetry: Nima, Shamlu, Forugh and Shafiei Kadkani', 'Composition, Translation and How to Answer'],
+    ('در این فصل', 'منابع و یادداشت‌ها')),
  'sindhi': ('Sindhi for CSS', 'sd', [
     'The Antiquity and Origin of Sindhi, and the Paper', 'Dialects and Linguistic Geography of Sindhi', 'Sindhi Folk Literature', 'Periods of Sindhi Literature',
     'Classical Poets: from Qazi Qadan to Sami', 'Shah Abdul Latif Bhittai', 'Classical and Modern Genres of Poetry', 'Modern Poets and Resistance Literature',
@@ -59,11 +68,13 @@ NOTE_FIX = {   # key -> {exact substring in notes HTML: replacement}, after chec
             '<p><span dir="rtl">2024 کان 2026 جا سنڌي</span> <span dir="ltr">MCQs cssprep\u200e</span> <span dir="rtl">تي موجود نه آهن، پر 2001 کان 2013 جا سوال ڏيکارين ٿا ته گهڻو ڪري هي پڇيو وڃي ٿو:</span></p>':
             '<p><span dir="rtl">پراڻن پرچن (2001 کان 2013) جا معروضي سوال ڏيکارين ٿا ته گهڻو ڪري هي پڇيو وڃي ٿو:</span></p>'},
  'arabic': {'؛ منقول من الذاكرة.</span>': '؛ يراجع في الديوان.</span>'},
+ 'persian': {'(متن این بخش در این یادداشت با منبع تطبیق داده نشده و نقل نشده است.)': '(متن این بخش اینجا نقل نشده است؛ آن را در شاهنامه بخوانید.)'},
 }
 # The writer's list of points not checked against a source (end of each chapter, with the name of another website in places):
 # students get one line telling them what to check instead.
 UNCHECKED = {'ar': ('أمور لم يُتحقق منها من مصدر', 'قبل الامتحان راجع التواريخ والأبيات والأقوال المقتبسة في كتاب معتمد من كتب تاريخ الأدب.'),
              'bal': ('ہما گپ کہ گوں منبعءَ چارگ نہ بوتگ اَنت', 'امتحانءَ پیسر تاریخ، شعر ءُ حوالہاں گوں معتبریں کتابے ءَ بچار.'),
+             'fa': ('مواردی که با منبع تطبیق داده نشده است', 'پیش از امتحان، تاریخ‌ها، ابیات و نقل‌قول‌ها را در یک کتاب معتبر بررسی کنید.'),
              'sd': ('جن ڳالهين جي ڪنهن ماخذ سان تصديق نه ڪئي وئي', 'امتحان کان اڳ تاريخون، شعر ۽ حوالا ڪنهن معتبر ڪتاب مان ڀيٽي ڏسو.')}
 def unchecked(h, lang):
     if lang not in UNCHECKED: return h

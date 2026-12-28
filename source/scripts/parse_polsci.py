@@ -42,7 +42,10 @@ QFIX = {
  # sources differ on India's 2026 HDI rank (130 or 127), so the India clause is left out
  'The rank of Pakistan in the UNDP Human Development Index of 2026 is:': {'other': '158 and 172 are distractors. Pakistan was 168th in the previous report, so the 2026 report moved it up two places and into the medium category.'},
 }
-NOTE_FIX = {}     # exact substring in a topic's notes HTML -> replacement
+NOTE_FIX = {
+    # fourth edition (27 Dec 2026): Article 140A was not changed in 2025; the notes quote its 18th Amendment text
+    '(the current text, with the 2025 changes, is extracted in the local government section)': '(its text is extracted in the local government section)',
+    'Article 140A changes of 2025 should be checked against the current text.': 'Check Article 140A against the current text of the Constitution.',}     # exact substring in a topic's notes HTML -> replacement
 
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
@@ -182,7 +185,7 @@ TIDY = [(r'<p><strong>Not checked against a source \(solved set\):</strong> the 
         (r'(?:<strong>)?Not checked against a source(?: \([^)<]*\))?:(?:</strong>)?', 'Check these points in a standard textbook or the official source before you quote them:'),
         (r'is quoted from memory in the standard form of words', 'is given in its standard form of words'),
         (r'; the year is from memory', ''), (r',? (?:stated|quoted|given) from memory', ''), (r' (?:is|are) (?:given |stated |quoted )?from memory', ' should be checked'),
-        (r' as we recall them', ''), (r' paraphrased from memory of', ' paraphrased from'),
+        (r' as we recall them', ''), (r',? stated (in broad terms|in outline) from memory', r' stated \1'), (r'\(from memory of the public-domain texts', '(paraphrased from the public-domain texts'), (r' paraphrased from memory of', ' paraphrased from'),
         (r' \(checked against my memory of the 1841 text, not against a printed copy\)', ''),
         (r'(follows [^.;<]{0,80}?) from memory', r'\1'), (r' (?:quoted|recalled) from memory(?:, not checked figures)?', '')]
 def tidy_author(h):
