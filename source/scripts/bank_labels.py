@@ -13,6 +13,7 @@ When a new subject or topic is added, add a RULES line; the build prints any top
 
 # label id: (name shown to students, one-line description)
 LABELS = {
+ 'gre': ('GRE', 'GRE General Test practice: vocabulary, text completion, reading, quantitative comparison and problem solving'),
  'current-affairs': ('Current affairs', 'Pakistan and world affairs, issues and events'),
  'current-affairs-2026': ('Current affairs 2026', 'This year’s events in Pakistan, checked against news reports'),
  'international-organizations': ('International organisations', 'The UN system, financial, regional and Islamic bodies and Pakistan’s place in them'),
@@ -105,6 +106,7 @@ LABELS = {
 
 MART_P = 'Problem-Solving and Decision-Making'
 RULES = [
+ ('GRE Practice', None, ['gre']),
  # subject, topic pattern (regular expression; None = every topic), labels
  ('Current Affairs', None, ['current-affairs']),
  ('Current Affairs', r'^Pakistan Current Affairs 2026', ['current-affairs-2026']),
@@ -377,6 +379,7 @@ GROUPS = [
  ('Mathematics', ['maths', 'arithmetic', 'algebra', 'sequences', 'geometry', 'probability-statistics']),
  ('Reasoning and decision-making', ['logical-reasoning', 'ordering-puzzles', 'critical-reasoning', 'decision-making', 'administrative-judgement']),
  ('English, Urdu, regional languages and literature', ['english', 'english-vocabulary', 'analogies', 'english-grammar', 'reading-comprehension', 'english-literature', 'urdu', 'punjabi', 'pashto']),
+ ('International tests', ['gre']),
  ('Law', ['constitution', 'elections-law', 'constitutional-cases', 'law-jurisprudence', 'law-islamic', 'law-ppc', 'law-crpc', 'law-cpc', 'law-evidence', 'law-international', 'law-family', 'law-special', 'law-other', 'criminology']),
  ('Accounts and office work', ['accounting', 'auditing', 'public-finance', 'office-procedure', 'protocol', 'security-administration', 'caretaker']),
 ]

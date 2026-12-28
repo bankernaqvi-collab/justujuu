@@ -12,7 +12,7 @@ const SS = {
   get(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
   set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
 };
-const L = 'ABCD';
+const L = 'ABCDE';
 const fmtTime = s => { s = Math.max(0, Math.round(s)); const m = Math.floor(s / 60); return m + ':' + String(s % 60).padStart(2, '0'); };
 /* Google Analytics events (owner, 24 Dec 2026: measure real student activity). Never throws, never waits.
    mcq_attempt (value = questions answered), test_start, test_complete, notes_view, past_paper_view, past_paper_open, pwa_install, app_open. */

@@ -169,7 +169,7 @@ def spread(qs):
     used = collections.Counter()
     for q in qs:
         if not isinstance(q, dict) or q.get('img') or len(q['o']) < 2: continue
-        if PAST_SRC.match(q.get('src') or ''): continue          # past papers keep FPSC's order (review, 25 Dec 2026)
+        if PAST_SRC.match(q.get('src') or '') or q.get('fixo'): continue          # past papers keep FPSC's order (review, 25 Dec 2026); GRE comparisons keep the four fixed answers
         if RTL.search(q['q'] + ''.join(map(str, q['o']))) or LETTER_EX.search(q.get('ex', '')) or LETTER_Q.search(q['q']): continue
         o = list(map(str, q['o'])); n = len(o)
         k = n
