@@ -17,6 +17,7 @@ import hashlib, json, os, re, shutil, subprocess, sys, html as H
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SRC = os.path.join(ROOT, 'inputs', 'gre', 'notes.docx')
 OUT = os.path.join(ROOT, 'data', 'gre.json')
+MOCKS = os.path.join(ROOT, 'inputs', 'gre', 'mocks.docx')   # owner's 'GRE mock tests' (28 Dec 2026): four full mocks; replaces the notes' two
 IMG = os.path.join(ROOT, 'assets', 'img', 'gre')
 
 # chapters: (H1 tab, H2 section or None for the whole tab, slug, title)
@@ -63,13 +64,14 @@ FIX = [
     ('These 50 problems cover', 'These problems cover'),
     ('Six passages with 24 questions cover the subject areas ETS uses.', 'Six passages cover the subject areas ETS uses.'),
     ('These 100 short exercises each train one skill.', 'These short exercises each train one skill.'),
+    ('Check your work in the Answers tab.', 'Check your work against the answers below.'),
     ('It has one essay and 54 original questions, and takes', 'Like the real test, it has one essay and 54 questions, and takes'),
 ]
 FIX_USED = set()
 
 
-def pandoc(fmt, media=None):
-    cmd = ['pandoc', SRC, '-t', fmt, '--wrap=none']
+def pandoc(fmt, media=None, src=None):
+    cmd = ['pandoc', src or SRC, '-t', fmt, '--wrap=none']
     if media: cmd += ['--extract-media', media]
     return subprocess.run(cmd, capture_output=True, text=True, check=True).stdout
 
@@ -138,11 +140,37 @@ def chapters(h):
     return out, tidy(start, 'start')
 
 
+MOCK_TITLES = {1: 'Mock Test 1', 2: 'Mock Test 2', 3: 'Mock Test 3', 4: 'Mock Test 4 (Hard)'}
+
+
+def mock_chapters(h):
+    """one page per mock: the test, then its answers and essay outline folded, then the score record"""
+    tabs = tabs_html(h)
+    ans = {}
+    for name, body in split_h2(tabs['Answers'])[1:]:
+        m = re.match(r'Mock test (\d)', name)
+        if m: ans[int(m.group(1))] = re.sub(r'^<h2[^>]*>.*?</h2>', '', body, flags=re.S)
+        if name == 'Score record': record = body
+    out = []
+    for n in (1, 2, 3, 4):
+        t = next(b for k, b in tabs.items() if re.match(rf'Mock test {n}\b', k))
+        a = ans[n]
+        if 'Essay outline to compare' in a:      # the essay outline folds separately from the answer key
+            i = a.index('<h3'); j = a.find('<h3', a.index('Essay outline to compare') - 60)
+            key_, essay = a[:j], a[j:]
+        else: key_, essay = a, ''
+        body = (t + f'<details class="greans"><summary>Answers: show</summary>{key_}</details>'
+                + (f'<details class="greans"><summary>Essay outline to compare: show</summary>{re.sub(r"^<h3[^>]*>.*?</h3>", "", essay, flags=re.S)}</details>' if essay else '')
+                + record.replace('<h2', '<h2', 1))
+        out.append({'slug': f'mock-test-{n}', 'title': MOCK_TITLES[n], 'html': h2_toc(tidy(body, f'mock-test-{n}'))})
+    return out
+
+
 # ---------------- questions ----------------
 OPT = re.compile(r'\s\(([A-F])\)\s')
 QC_OPTS = ['Quantity A is greater.', 'Quantity B is greater.', 'The two quantities are equal.',
            'The relationship cannot be determined from the information given.']
-MULTI = re.compile(r'Choose two|Select all|Select in passage|\(i\)', re.I)
+MULTI = re.compile(r'Choose two|Select all|Select in passage|\(i\)|bold (parts?|statements?|sentences?)\b|in bold', re.I)   # 'bold' parts are lost in plain text
 
 
 def tab_text(txt, name, nxt):
@@ -200,6 +228,11 @@ def from_tab(txt, tab, nxt, ans_heads, src, qc_ok=True):
     # questions part = text before the first answers heading; answers part = after
     cut = min((t.find('\n' + a + '\n') for a in ans_heads if '\n' + a + '\n' in t), default=-1)
     qpart, apart = (t[:cut], t[cut:]) if cut > 0 else (t, '')
+    return from_text(qpart, apart, src, qc_ok)
+
+
+def from_text(qpart, apart, src, qc_ok=True):
+    qpart = re.sub(r'Quantity ([AB]):', r'\1:', qpart)          # mock-test file: "Quantity A: … Quantity B: …" on their own lines
     k = key(apart)
     qs, passage, qc_sec, seen_nums, rng, prev = [], None, False, set(), None, None
     for kind, n, s in blocks(qpart):
@@ -231,7 +264,7 @@ def from_tab(txt, tab, nxt, ans_heads, src, qc_ok=True):
             pre, _, rest = body.partition('A: ')
             qa, _, qb = rest.partition(' B: ')
             pre = pre.strip()
-            if pre: pre = pre[0].upper() + pre[1:]
+            if re.match(r'(given|for|an?|the|two|three|in|if)\b', pre): pre = pre[0].upper() + pre[1:]   # not a variable such as x
             if pre and not pre.endswith('.'): pre += '.'
             qa = qa.strip().rstrip('.'); qb = qb.strip().rstrip('.')
             q = ('Compare the two quantities. ' + pre).strip() + f'\nQuantity A: {qa}\nQuantity B: {qb}'
@@ -335,16 +368,29 @@ def main():
     for root, _, fs in os.walk(tmp):
         for f in fs: shutil.copy(os.path.join(root, f), os.path.join(IMG, f))
     chaps, start = chapters(h)
-    for a, _ in FIX:
-        if a not in FIX_USED: print('GRE WARNING: fix matched nothing:', a[:60])
     txt = '\n' + pandoc('plain').replace('\r', '')
     qs = []
     qs += from_tab(txt, 'Practice bank', 'Word problems and data sets', ['Solutions: Quantitative'], 'Practice bank')
     qs += from_tab(txt, 'Reading practice', 'Model essays', ['Answers'], 'Reading practice')
-    qs += from_tab(txt, 'Mock test', 'Mock test 2', ['Answers: Verbal'], 'Mock test 1')
-    qs += from_tab(txt, 'Mock test 2', 'Drills', ['Answers: Verbal'], 'Mock test 2')
+    if os.path.exists(MOCKS):   # the mock-test file's four mocks (its Mock test 1 is the notes' own; Mock test 2 is a new edition)
+        mh = pandoc('html', None, MOCKS)
+        mc = mock_chapters(mh)
+        chaps = [c for c in chaps if not c['slug'].startswith('mock-test-')]
+        at = chaps.index(next(c for c in chaps if c['slug'] == 'drills'))
+        chaps[at:at] = mc
+        mt = '\n' + pandoc('plain', None, MOCKS).replace('\r', '')
+        ai = mt.index('\nAnswers\n')
+        for n, head in ((1, 'Mock test 1'), (2, 'Mock test 2'), (3, 'Mock test 3'), (4, 'Mock test 4 (hard)')):
+            a = mt.index('\n' + head + '\n'); b = min([x for x in (mt.find('\nMock test ', a + 5), ai) if x > 0])
+            ka = mt.index(f'\nMock test {n}\n', ai); kb = mt.find('\nMock test ', ka + 5); kb = kb if kb > 0 else mt.index('\nScore record\n')
+            qs += from_text(mt[a:b], mt[ka:kb], f'Mock test {n}')
+    else:
+        qs += from_tab(txt, 'Mock test', 'Mock test 2', ['Answers: Verbal'], 'Mock test 1')
+        qs += from_tab(txt, 'Mock test 2', 'Drills', ['Answers: Verbal'], 'Mock test 2')
     qs += from_tab(txt, 'Drills', 'Planner and formulas', ['Answers'], 'Drills')
     # the GRE notes' own worked questions (section 11) are on the Practice Questions page; tests use the banks above
+    for a, _ in FIX:
+        if a not in FIX_USED: print('GRE WARNING: fix matched nothing:', a[:60])
     words, grp = vocab(h)
     vq = vocab_qs(words, grp)
     bank = {w['w']: w for w in words}

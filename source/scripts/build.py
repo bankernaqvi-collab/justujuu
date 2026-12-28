@@ -1046,7 +1046,7 @@ if MART:
 _GRE_F = os.path.join(os.path.dirname(SRC_JSON), 'gre.json')
 GRE = json.load(open(_GRE_F, encoding='utf-8')) if os.path.exists(_GRE_F) else None
 GRE_NAME = 'GRE Practice'
-GRE_NOTE = ('Original practice questions in the GRE format, from Justujuu’s GRE notes (practice bank, reading practice, two mock tests and drills), '
+GRE_NOTE = ('Original practice questions in the GRE format, from Justujuu’s GRE notes (practice bank, reading practice, four mock tests and drills), '
             'each with an explanation. They are not ETS questions; for official practice use ETS’s free POWERPREP tests.')
 GRE_TOPICS = []   # (topic name, what it is)
 if GRE:
@@ -2745,7 +2745,7 @@ if GRE:   # GRE practice test: single-answer questions only (the real test also 
                 ('Scores', 'Verbal 130–170, Quantitative 130–170, Writing 0–6; nothing is deducted for a wrong answer'),
                 ('Fee', 'US$249 (ETS, from 1 August 2026; all countries except China)'), ('Dates', 'All year, at a test centre or at home; book in your ETS account')],
       'source': 'ETS: GRE General Test structure and fees (checked 28 December 2026). Confirm fees and rules on ets.org before you book.',
-      'extra': '<h3>Study notes</h3><p>Every GRE topic explained, a vocabulary bank, reading practice, model essays, two full mock tests on paper and an eight-week plan.</p><p><a class="btn" href="../gre.html">GRE preparation: notes and practice</a></p>',
+      'extra': '<h3>Study notes</h3><p>Every GRE topic explained, a vocabulary bank, reading practice, model essays, four full mock tests on paper and an eight-week plan.</p><p><a class="btn" href="../gre.html">GRE preparation: notes and practice</a></p>',
       'full': 54, 'mins': 88, 'areas': [('Verbal: text completion', 6, _gt('Text Completion: One Blank'), []),
                                          ('Verbal: reading and arguments', 14, _gt('Reading Comprehension and Arguments'), []),
                                          ('Verbal: vocabulary', 7, _gt(*_gvb), []),
@@ -4465,7 +4465,7 @@ if GRE:
              ('Quantitative Reasoning', ['arithmetic', 'algebra', 'geometry', 'data-analysis', 'quantitative-question-types', 'word-problems']),
              ('Verbal Reasoning', ['reading-comprehension', 'text-completion-sentence-equivalence', 'vocabulary', 'vocabulary-bank', 'reading-practice']),
              ('Analytical Writing', ['analytical-writing', 'model-essays']),
-             ('Practice, mock tests and planning', ['practice-questions', 'practice-bank', 'drills', 'mock-test-1', 'mock-test-2', 'study-plan', 'planner-and-formulas'])]
+             ('Practice, mock tests and planning', ['practice-questions', 'practice-bank', 'drills', 'mock-test-1', 'mock-test-2', 'mock-test-3', 'mock-test-4', 'study-plan', 'planner-and-formulas'])]
     assert sorted(x for _, g in _GGRP for x in g) == sorted(_GCH), 'GRE chapter groups'
     _GORDER = [x for _, g in _GGRP for x in g]
     _GPRACT = {'vocabulary': 'Vocabulary: Word Meanings A–C', 'vocabulary-bank': 'Vocabulary: Word Meanings A–C', 'reading-comprehension': 'Reading Comprehension and Arguments',
@@ -4479,21 +4479,21 @@ if GRE:
         _grows += f'<h3>{e(_gn)}</h3>' + ''.join(f'<div class="topic"><a class="t" href="gre/{x}.html">{e(_GCH[x]["title"])}</a><span class="n">Notes</span></div>' for x in _gl)
     _gpr = ''.join(f'<div class="topic"><a class="t" href="{_gtp(n)}">{e(n)}</a><span class="n">{e(w)}</span><a class="btn ghost" style="min-height:40px;padding:6px 14px" href="{_gtp(n)}#testmount">Test</a></div>' for n, w in GRE_TOPICS if _gtp(n))
     _ghub = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Other exams and job tests</a> › GRE</p>
-<h1>GRE Preparation: Notes, Practice Questions and Mock Tests</h1><p>The GRE General Test, run by ETS, is used by graduate, business and law schools abroad to compare applicants for master’s, MBA and PhD programmes. Here is a complete course for it, free: what the test is and how to book it from Pakistan, every Quantitative and Verbal topic explained with worked examples, Analytical Writing with model essays, a vocabulary bank, practice questions with solutions, two full mock tests and an eight-week plan.</p>
+<h1>GRE Preparation: Notes, Practice Questions and Mock Tests</h1><p>The GRE General Test, run by ETS, is used by graduate, business and law schools abroad to compare applicants for master’s, MBA and PhD programmes. Here is a complete course for it, free: what the test is and how to book it from Pakistan, every Quantitative and Verbal topic explained with worked examples, Analytical Writing with model essays, a vocabulary bank, practice questions with solutions, four full mock tests and an eight-week plan.</p>
 <div class="btns"><a class="btn red" href="gre/how-to-apply.html">Start here: what the GRE is and how to apply</a><a class="btn ghost" href="exams/gre-practice-test.html">GRE practice test</a><a class="btn ghost" href="gre/vocabulary-bank.html">Vocabulary bank</a><a class="btn ghost" href="gre/mock-test-1.html">Mock test 1</a></div></div></section>
 <section class="band soft"><div class="wrap prose" style="max-width:1000px"><h2>How to use this course</h2><ol>
 <li>Take the self-test at the end of <a href="gre/foundations.html">Foundations</a>. If you score below 22 out of 25, study that chapter first.</li>
 <li>Read <a href="gre/how-to-apply.html">What the GRE is and how to apply</a> and the <a href="gre/test-overview.html">test overview</a>, then take ETS’s free POWERPREP Test 1 to see where you start.</li>
 <li>Follow the weekly plan in <a href="gre/planner-and-formulas.html">Planner, formula sheet and trackers</a>.</li>
 <li>For each topic, read the notes, cover the worked examples and solve them yourself, then do the matching questions below. Log every mistake and redo it two days later.</li>
-<li>Take both <a href="gre/mock-test-1.html">mock tests</a> under timed conditions, and ETS’s free POWERPREP Test 2 in the final week.</li></ol>
+<li>Take the four <a href="gre/mock-test-1.html">mock tests</a> under timed conditions, one a week, leaving <a href="gre/mock-test-4.html">Mock Test 4 (hard)</a> for last, and ETS’s free POWERPREP Test 2 in the final week.</li></ol>
 <p class="note">Fees and rules in these notes were checked against ETS on 28 December 2026. ETS can change them, so confirm on ets.org before you pay. The practice questions, passages and essays were written for these notes; they are not ETS material.</p></div></section>
 <section class="band"><div class="wrap"><h2>Chapters</h2>{_grows}</div></section>
 <section class="band soft" id="practice"><div class="wrap"><h2>Practise online</h2><p>Questions with one answer from the practice bank, reading practice, mock tests and drills, and a meaning question for every word in the vocabulary bank, each with an explanation. Questions with two or more answers, numeric entry and the essays are on the chapter pages, with their answers.</p>{_gpr}
 <div class="btns" style="margin-top:18px"><a class="btn red" href="exams/gre-practice-test.html">GRE practice test (Verbal and Quantitative)</a><a class="btn ghost" href="mcqs/{slugify(GRE_NAME)}.html#testmount">Mixed test from all topics</a></div></div></section>
 {yt_band()}"""
     write('gre.html', page('gre.html', 'GRE Preparation: Free Notes, Practice Questions and Mock Tests | Justujuu',
-          'Free GRE preparation: how to apply from Pakistan, every Quantitative and Verbal topic, Analytical Writing, a vocabulary bank, practice questions and two mock tests.', _ghub, 'jobs'))
+          'Free GRE preparation: how to apply from Pakistan, every Quantitative and Verbal topic, Analytical Writing, a vocabulary bank, practice questions and four mock tests.', _ghub, 'jobs'))
     for i, slug in enumerate(_GORDER):
         c = _GCH[slug]
         prv = _GCH[_GORDER[i - 1]] if i else None
