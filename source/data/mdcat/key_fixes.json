@@ -59,6 +59,10 @@
   "88": [
    "B",
    "In CH₃Cl the three C–H bonds are sp³–s. The C–Cl bond is sp³–p. So there are 3, not 4."
+  ],
+  "36": [
+   "C",
+   "DNA has adenine, guanine, cytosine and thymine. Uracil takes the place of thymine in RNA, so uracil is the base that is not in DNA."
   ]
  },
  "punjab-2025": {
@@ -66,9 +70,13 @@
    "C",
    "The field at a point is directly proportional to the charges, so doubling both charges doubles it: 200 N/C."
   ],
-  "111": [
-   "-",
-   "Neither theory in the options explains sigma and pi bonds. Valence bond theory and molecular orbital theory do."
+  "59": [
+   "B",
+   "."
+  ],
+  "107": [
+   "B",
+   "."
   ]
  },
  "kp-2026": {
@@ -91,6 +99,10 @@
   "73": [
    "C",
    "Memory is a function of the cerebrum (with the hippocampus); the cerebellum controls balance and coordination."
+  ],
+  "159": [
+   "-",
+   "If A and B are vectors, A × A = 0 and the answer is A × B. If they are numbers, it is A² + A × B, which the key gives. The copy does not show whether they were printed as vectors."
   ]
  },
  "islamabad-2025": {
@@ -127,6 +139,34 @@
   "8": [
    "-",
    "Two of the options describe a rectifier correctly."
+  ],
+  "50": [
+   "-",
+   "A bond is non-polar only between like atoms. In all four molecules the bonds are polar; CO₂ and CCl₄ are non-polar only as whole molecules."
+  ],
+  "82": [
+   "-",
+   "\"The female lion is called a lioness\" and \"A female lion is called a lioness\" are both correct English."
+  ],
+  "119": [
+   "-",
+   "Leydig cells and interstitial cells are two names of the same cells, so two options are right."
+  ],
+  "53": [
+   "B",
+   "."
+  ],
+  "81": [
+   "D",
+   "."
+  ],
+  "89": [
+   "B",
+   "."
+  ],
+  "135": [
+   "A",
+   "."
   ]
  },
  "nums-2026": {
@@ -153,6 +193,14 @@
   "139": [
    "C",
    "\"By 2040\" needs the future perfect: will have taken over."
+  ],
+  "22": [
+   "C",
+   "."
+  ],
+  "98": [
+   "C",
+   "."
   ]
  },
  "punjab-2023": {
@@ -303,12 +351,102 @@
   "124": [
    "-",
    "A terminal alkyne with Lindlar’s catalyst gives a 1-alkene, which has no cis or trans form."
+  ],
+  "84": [
+   "-",
+   "The actual yield is what she got, 18 g, and 18 ÷ 28 × 100 = 64%. No option has this figure."
+  ],
+  "92": [
+   "-",
+   "Both E₁ and SN₁ form a carbocation in their slow first step, so two options are right."
+  ],
+  "128": [
+   "-",
+   "While charging, the current goes in at the positive terminal and flows against the e.m.f. The first and the third options both say this."
+  ],
+  "130": [
+   "-",
+   "The wavelengths are 2L, L and 2L/3, a ratio of 6 : 3 : 2. No option has it."
+  ],
+  "150": [
+   "-",
+   "The depletion region has no free charges, and it has fixed positive and negative ions. Two options are right."
   ]
  },
  "islamabad-2026": {
   "83": [
    "-",
    "All the pairs can form hydrogen bonds, so no option stands apart."
+  ]
+ },
+ "punjab-2026": {
+  "7": [
+   "A",
+   "."
+  ]
+ },
+ "sindh-2026": {
+  "165": [
+   "A",
+   "Take the place of the letter, subtract 1 and square it: F (6) → 25, G (7) → 36, H (8) → 49. D (4) should give 9, not 16."
+  ],
+  "26": [
+   "-",
+   "A carrier daughter has one normal and one affected X chromosome. The affected one can come from her mother or from her father, and a new mutation is possible too, so more than one option is right."
+  ],
+  "136": [
+   "-",
+   "By Lenz’s law the direction depends on the field and on the way the flux changes. It does not depend on the speed, the material or the number of turns, so three options are right."
+  ],
+  "151": [
+   "-",
+   "The induced current is ε/R. It changes with the rate of change of flux, the number of turns and the resistance, and the material decides the resistance. None of the four is independent of it. The question probably meant the induced e.m.f., which does not depend on the material."
+  ]
+ },
+ "kp-2015": {
+  "149": [
+   "D",
+   "The electric and magnetic forces must cancel: qE = qvB, so v = E/B, and the velocity must be at right angles to both fields."
+  ]
+ },
+ "punjab-2024": {
+  "11": [
+   "A",
+   "."
+  ],
+  "71": [
+   "C",
+   "."
+  ],
+  "2": [
+   "-",
+   "The complete, infectious particle is called a virion, and it is not among the options."
+  ],
+  "18": [
+   "-",
+   "Chloroplasts hold both pigments and enzymes, so two options are right."
+  ],
+  "110": [
+   "-",
+   "In our copy the first two options show the same product, nitrobenzene, so we cannot tell which one was meant."
+  ]
+ },
+ "kp-2024": {
+  "125": [
+   "C",
+   "."
+  ],
+  "40": [
+   "-",
+   "Micro-organisms carry out lactic acid fermentation and alcoholic fermentation, so two options are right."
+  ],
+  "45": [
+   "-",
+   "Monoamine oxidase breaks down adrenaline and serotonin, so two options are right."
+  ],
+  "132": [
+   "-",
+   "With f = 440 Hz the wavelength is 0.77 m, and a compression is half a wavelength (0.39 m) from the next rarefaction. No option has this value; 0.77 m is the whole wavelength."
   ]
  }
 }

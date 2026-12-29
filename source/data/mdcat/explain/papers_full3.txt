@@ -1,0 +1,148 @@
+ba25.3|R1|Darwin said that individuals with useful variations survive and breed more, so nature selects them. The last two options are Lamarck's ideas.
+ba25.4|R1|Mendel first got pure lines, then crossed tall with dwarf plants to make the F₁ hybrids, and only after that let the F₁ self-pollinate.
+ba25.8|R1|When we swallow, the soft palate rises and shuts the nasal passage. The epiglottis covers the opening of the larynx.
+ba25.9|C1|A vaccine made by biotechnology carries only chosen antigens of the parasite, so the body makes a response aimed at it.
+ba25.11|R1|The embryo sinks into the inner lining of the uterus, the endometrium, about a week after fertilization.
+ba25.12|C1|Nearly all oxygen in blood travels on haemoglobin, so the carrying capacity depends on how much oxygen haemoglobin can bind.
+ba25.13|C1|When the smooth muscle of the vessel wall relaxes, the vessel widens, resistance falls and blood pressure drops.
+ba25.18|C2|The dialysing fluid has the same salts and glucose as blood, so these do not leave. It has no urea, so urea diffuses out of the blood.
+ba25.19|R1|"Myo-" means muscle: the myocardium is the thick muscular middle layer of the heart wall.
+ba25.21|R1|Every species has its own fixed number: 46 in humans, 8 in Drosophila, 14 in the pea. It does not depend on size or tissue.
+ba25.25|C1|The withdrawal goes through the spinal cord without waiting for the brain, so it is a spinal reflex.
+ba25.27|C1|FSH is made in the anterior pituitary. The testes make sperms, testosterone and inhibin.
+ba25.29|R1|Collecting ducts empty into the renal pelvis, which narrows to become the ureter.
+ba25.31|R1|The cerebellum makes movements smooth and keeps the body balanced. Thought belongs to the cerebrum.
+ba25.33|R1|At rest the inside of the neuron is about 70 mV negative to the outside.
+ba25.36|C1|When the ventricles contract, their pressure rises above that of the atria and pushes the bicuspid and tricuspid valves shut.
+ba25.37|R1|RNA has uracil in place of thymine and ribose in place of deoxyribose. It is usually single-stranded and works mostly in the cytoplasm.
+ba25.42|R1|The spleen filters blood, removes worn-out red cells and holds white cells. Insulin and glucagon come from the pancreas.
+ba25.45|C2|A conjugated molecule joins two different kinds of molecules, as in a glycoprotein. A hydrocarbon has only carbon and hydrogen.
+ba25.46|R2|In animals with a central nervous system, a reflex is the simplest response, because it uses only a few neurons.
+ba25.48|R1|The substrate binds at the active site and is changed there into product.
+ba25.49|R1|Sugar + phosphate + nitrogenous base = nucleotide, the unit of DNA and RNA.
+ba25.50|C1|Each monoclonal antibody binds to one antigen, so it can show whether that antigen is present in a sample, as in a pregnancy test.
+ba25.51|R1|The anticodon of tRNA pairs with the codon of mRNA, so the right amino acid is brought.
+ba25.52|R1|The empty follicle becomes the corpus luteum, which makes progesterone. The corpus callosum joins the two halves of the brain.
+ba25.53|R1|Cartilage has no blood vessels, so food and oxygen reach its cells by diffusion through the matrix.
+ba25.55|C1|Chloroplasts are green, and a large central vacuole is typical of a mature plant cell.
+ba25.60|C1|Bile has no enzyme. Lipase comes mainly from the pancreas; bile salts only make its work easier.
+ba25.61|R1|Matching pieces are exchanged between non-sister chromatids of a homologous pair in prophase I.
+ba25.62|C1|The receptor detects the change; the sensory neuron carries the impulse from it to the spinal cord.
+ba25.63|R1|Myelin insulates the axon, so the impulse can form only at the gaps, the nodes of Ranvier, and jumps between them.
+ba25.65|C1|Kidneys remove urea, skin removes sweat, and lungs remove CO₂. The appendix removes no waste.
+ba25.69|R1|pH depends on the amount of H⁺ and OH⁻ ions, so a change in them changes the pH of the cell.
+ba25.74|C1|Actin slides inwards over myosin, so the sarcomere gets shorter, not longer.
+ba25.75|R1|T-tubules are inward folds of the sarcolemma which carry the action potential deep into the fibre.
+ba25.76|C1|pH changes the charges on the amino acids of the active site, that is, its ionization.
+ba25.78|R1|Lactose is glucose with galactose, sucrose is glucose with fructose, and maltose is two glucose units.
+ba25.99|R1|The pi electrons of the double bond attract electrophiles, and the bond opens to add them.
+ba25.101|R2|The azo group –N=N– absorbs visible light and gives colour. –NH₂, –OH and –SO₃H only deepen the colour: they are auxochromes.
+ba25.105|R1|Clemmensen reduction changes C=O into CH₂, so CH₃CHO becomes CH₃CH₃.
+ba25.107|C3|Fluorine pulls the bonding electrons away from nitrogen. The bond pairs repel each other less there, and the lone pair pushes them closer together.
+ba25.108|R1|A molecule of water is removed from neighbouring carbon atoms and a double bond forms: elimination.
+ba25.109|C2|HCl adds chloride ions, which push NaCl ⇌ Na⁺ + Cl⁻ to the left. This is the common ion effect, and salt comes out of solution.
+ba25.112|C2|Attractions pull molecules back and soften their hits on the walls. Without them the pressure is a little higher.
+ba25.119|C2|CO has one polar bond that nothing cancels. The other molecules are symmetrical, so their dipoles add to zero.
+ba25.121|C1|Ionic radius grows down the group as shells are added, so Li⁺ is the smallest.
+ba25.122|A2|The chain has five carbons counted from the –CHO group, with a ketone oxygen on carbon 3: 3-oxopentanal.
+ba25.123|C1|Burning of sulphur, S + O₂ → SO₂, gives out heat. Melting, evaporation and photosynthesis take in energy.
+ba25.126|C2|Units of k are (mol dm⁻³)¹⁻ⁿ s⁻¹, where n is the order: s⁻¹ for first order and dm³ mol⁻¹ s⁻¹ for second.
+ba25.127|C1|W = qΔV, and ΔV = 0 between points of equal potential.
+ba25.129|A3|In the Brackett series n₁ = 4. Longest: 5 → 4, λ = 400/9R. Shortest: ∞ → 4, λ = 16/R. The ratio is 25/9.
+ba25.132|C1|A × B = AB sin θ n̂: a magnitude with a unit vector that shows the direction.
+ba25.134|A2|I = V/X_C = V × 2πfC, so doubling C doubles the current.
+ba25.135|C2|By the equation of continuity the speed rises in the narrow part, and by Bernoulli's equation the pressure falls there.
+ba25.136|A1|0.02 × 3 = 0.01 × v, so v = 6 m/s.
+ba25.137|C1|The wall does not move, so the displacement and the work are zero.
+ba25.141|R1|A field exists where a charge placed at rest feels an electric force.
+ba25.142|C2|Released charges move the way the field pushes them. Their potential energy falls and turns into kinetic energy.
+ba25.147|A1|P = Fv cos θ and cos 90° = 0. The centripetal force is an example.
+ba25.149|R2|For two protons kq²/Gm² is about 1.2 × 10³⁶.
+ba25.151|C2|A·B is negative when the angle is more than 90°, so the second vector has a component along the negative x-axis.
+ba25.152|R1|ε = −N ΔΦ/Δt: the faster the flux changes, the larger the e.m.f.
+ba25.153|A2|Efficiency = R/(R + r). With R = r it is ½, or 50%. This is also the condition for maximum power output.
+ba25.155|R1|Coulomb's force divided by the test charge gives E = kq/r².
+ba25.159|C1|Blood speeds up in a narrow vessel, and by Bernoulli's principle its pressure falls there.
+ba25.160|C1|Gravity acts only downwards, so nothing changes the horizontal velocity.
+ba25.162|A1|F ∝ 1/r². With r/4 the force is 4² = 16 times larger.
+ba25.163|C1|She shows no fear or distress, so she stands firm under trouble. "Resilient" is the nearest choice.
+ba25.164|R2|After "rarely" at the start, the helping verb comes before the subject: rarely have I seen.
+ba25.165|R1|"Am going" becomes "was going" when the reporting verb is in the past.
+ba25.170|C2|"Even" stands before the word it stresses. "Even she" means that she was the last person we expected.
+ba25.173|A1|1000, 2000, 4000, 8000: the fourth week gives Rs 8,000.
+ba25.174|C2|A cat is chased by a dog, and a mouse is chased by a cat.
+ba25.179|C1|The pattern repeats after every four boxes. 12 ÷ 4 leaves nothing over, so box 12 is like box 4.
+ba26.1|R1|The influenza virus has an envelope with spikes round its capsid.
+ba26.13|R1|The nucleolus makes ribosomal RNA, so RNA is most concentrated there.
+ba26.15|R1|Haemophilia comes from a mutation in the gene of a clotting factor on the X chromosome.
+ba26.20|R1|Lamarck thought that the necks grew by stretching in each generation and that the gain was inherited.
+ba26.22|R1|Adenine + ribose = adenosine; with one phosphate it is adenosine monophosphate, AMP.
+ba26.23|A1|At 75 beats a minute one cycle takes 60 ÷ 75 = 0.8 s.
+ba26.24|R2|The active site has a binding site, which holds the substrate, and a catalytic site, which changes it.
+ba26.25|R1|The thalamus receives nearly all sensory messages except smell and passes them to the right part of the cerebrum.
+ba26.26|R1|The amino group is removed first (deamination). The carbon part then enters respiration, and the amino group becomes urea.
+ba26.29|R1|C-shaped rings of cartilage hold the trachea open when the air pressure inside falls.
+ba26.32|R1|HCl softens food, kills germs and changes pepsinogen into pepsin.
+ba26.38|A2|X^H X^H × X^h Y: every daughter gets X^h from the father and is a carrier; every son gets X^H from the mother and is normal.
+ba26.40|R2|Retroviruses can put their genetic material into human DNA, so a harmless form is used to carry the normal gene.
+ba26.41|R1|The bicuspid valve is on the left, between the atrium and the ventricle. It stops backflow into the atrium.
+ba26.44|R1|Aldosterone from the adrenal cortex increases the uptake of sodium. ADH increases the uptake of water.
+ba26.47|R1|The sarcomere, from one Z-line to the next, is the unit that contracts.
+ba26.50|R1|Liver cells make urea from ammonia and CO₂ in the ornithine cycle. The kidneys only remove it.
+ba26.51|R1|Hyaline cartilage is the most common type: nose, trachea, ends of ribs and joints.
+ba26.54|C1|In diastole the ventricles relax, and blood in the arteries would fall back; the semilunar valves close and stop it.
+ba26.55|R1|Every step in building a protein is catalysed by enzymes.
+ba26.58|C1|The baby gets ready-made antibodies (passive) by a natural way (milk).
+ba26.59|C1|An enzyme changes how fast the product forms, not what the product is or the final balance.
+ba26.60|R1|Sodium channels open and Na⁺ rushes in, so the inside becomes positive. K⁺ moves out in repolarization.
+ba26.61|C2|Removing urea is the kidney's main work, so nitrogenous waste builds up in the blood early.
+ba26.62|R2|Pus and burning on passing urine are typical of gonorrhoea. Syphilis begins with a painless sore.
+ba26.63|R1|The small intestine finishes digestion and absorbs the products through its villi.
+ba26.65|R1|Cardiac muscle beats by itself, without our will.
+ba26.66|R1|The pharynx, or throat, joins the nose and mouth to the larynx. The glottis is the opening of the larynx.
+ba26.67|C1|A reflex is a quick, unplanned response that protects the body in an emergency.
+ba26.71|C1|The ER, Golgi, vesicles, lysosomes and membranes work together as the endomembrane system.
+ba26.74|C2|Z-lines come closer because myosin pulls actin. If they do not, the two filaments are not interacting.
+ba26.76|R1|The cerebrum is the seat of thought, memory and intelligence.
+ba26.77|R2|Intestinal bacteria change bilirubin into urobilinogen and stercobilin, which colours the faeces brown.
+ba26.81|C1|A probe is a short strand that pairs only with its matching sequence.
+ba26.84|A3|In HCHO carbon is 0. With strong alkali one molecule is oxidized to HCOO⁻, where carbon is +2. (Another molecule is reduced to methanol, −2: Cannizzaro's reaction.)
+ba26.93|C1|Transition metals fill d orbitals, and empty (d⁰), half-filled (d⁵) and full (d¹⁰) sets are the most stable.
+ba26.96|R1|Collisions of ideal gas molecules are perfectly elastic, so no kinetic energy is lost.
+ba26.98|C2|A nucleophile has a lone pair or a negative charge to give. An alkyl group has no lone pair.
+ba26.101|C2|With peroxide HBr adds against Markovnikov's rule: bromine goes to the end carbon and gives n-propyl bromide.
+ba26.105|C3|Both enthalpies fall down the group. The lattice enthalpy falls faster, so dissolving becomes easier.
+ba26.106|C3|Phosphorus is 3s²3p³, with three single electrons in its outer p orbitals. All four have or lack a full inner 2p set, so the question is about the outer shell.
+ba26.107|C2|Alkyl groups push electrons to oxygen and make the O–H bond harder to break. So the order is primary > secondary > tertiary.
+ba26.111|A2|36 (krypton) + 5 + 2 = 43, which is technetium.
+ba26.112|C2|Each water molecule can form up to four hydrogen bonds, so much heat is needed to separate them.
+ba26.114|C1|A gas turns liquid because its molecules attract each other. An ideal gas has no such attraction.
+ba26.115|C1|More protons pull the electrons closer, so cations get smaller across a period.
+ba26.116|R1|The methyl group pushes electrons into the ring, mostly at ortho and para positions.
+ba26.118|C3|k equals the rate when the concentration of each reactant is 1 mol dm⁻³. Option C is the nearest, though it is not worded well.
+ba26.119|C3|In NF₃ the pull of the N–F bonds acts against the lone pair, so the total dipole is small (0.23 D).
+ba26.123|C1|Nitrogen has three bond pairs and one lone pair: four sp³ orbitals.
+ba26.124|A1|K_c = K_f/K_r, so K_f = 8 × 0.25 = 2.
+ba26.125|A1|Four C–H bonds and one C–C bond are sigma, and the second bond of C=C is pi.
+ba26.126|A3|The ethyl group is part of the longest chain, which has six carbons with methyl groups on 2 and 4.
+ba26.133|R1|Spectroscopy studies the wavelengths and strengths of radiation given out or taken in.
+ba26.136|R1|A counts protons and neutrons, and Z counts protons, so N = A − Z.
+ba26.137|C1|R² = A² + B² for perpendicular vectors, so A = √(R² − B²).
+ba26.138|R1|Heat flows from hot to cold until both have the same temperature, which is thermal equilibrium.
+ba26.139|A1|B = Φ/A = 1 ÷ ½ = 2 T.
+ba26.141|R1|A pentavalent atom such as phosphorus has one extra electron, so the carriers are negative: n-type.
+ba26.142|A2|t = πm/qB, so doubling B halves the time.
+ba26.143|A1|W = mgh = 2 × 10 × 1.5 = 30 J.
+ba26.147|C2|No field lines pass through a coil that is parallel to the field, so the flux stays zero and no e.m.f. appears.
+ba26.148|C2|At an antinode the amplitude x₀ is largest, and the maximum acceleration is ω²x₀.
+ba26.151|R1|The Balmer series ends at n = 2 and lies in the visible region.
+ba26.154|R1|Slope = Δd/Δt, which is velocity.
+ba26.156|C1|The mass that enters a pipe each second must leave it, so Av is constant for an incompressible fluid.
+ba26.161|R1|Faraday's law: ε = −N ΔΦ/Δt. A large flux that does not change gives no e.m.f.
+ba26.163|C2|After "suggest" we use "that" with "should" or the plain verb. B is also accepted in formal English; "suggest you to see" is wrong.
+ba26.168|C1|"Was caught" is past simple, so the active form is "caught".
+ba26.169|C2|"Dancing" describes the daffodils, so it works as an adjective: a present participle.
+ba26.171|R1|"To rock the boat" is an idiom: to upset a calm situation.
+ba26.177|C2|If every virus is living and some disease-causing agents are viruses, those agents are living. In logic we accept the statements as given.
+ba26.178|A2|Tahir > Parvez > Qasim > Sami > Rashid.
+ba26.179|C1|Isolating the sick and cleaning both slow the spread, so both steps follow.

@@ -1,7 +1,7 @@
 1¦A1¦The mass of 0.5 mol of CaCO₃ (molar mass 100 g mol⁻¹) is¦50 g¦100 g¦200 g¦5 g¦Mass = moles × molar mass = 0.5 × 100 = 50 g.
 1¦A2¦At STP, 5.6 dm³ of a gas weighs 8 g. Its molar mass is¦32 g mol⁻¹¦16 g mol⁻¹¦44 g mol⁻¹¦64 g mol⁻¹¦5.6 dm³ is 5.6 ÷ 22.4 = 0.25 mol. Molar mass = 8 ÷ 0.25 = 32 g mol⁻¹.
 1¦A3¦N₂ + 3H₂ → 2NH₃. From 28 g of N₂ and 3 g of H₂ the greatest mass of NH₃ is¦17 g¦34 g¦31 g¦51 g¦N₂ is 1 mol and H₂ 1.5 mol. Hydrogen is limiting: 1.5 × 2/3 = 1 mol of NH₃ = 17 g.
-2¦R1¦The quantum number that gives the shape of an orbital is the¦azimuthal quantum number¦principal quantum number¦magnetic quantum number¦spin quantum number¦l gives the shape (s, p, d, f), n the size and energy, m the direction in space.
+2¦C1¦An electron is in a 3d orbital. Its values of n and l are¦n = 3, l = 2¦n = 3, l = 3¦n = 3, l = 1¦n = 2, l = 3¦The number before the letter is n, and the letters s, p, d, f stand for l = 0, 1, 2, 3.
 2¦C2¦The electronic configuration of Cr (Z = 24) is¦[Ar]3d⁵4s¹¦[Ar]3d⁴4s²¦[Ar]3d⁶¦[Ar]3d³4s²4p¹¦A half-filled 3d subshell with a half-filled 4s is more stable than 3d⁴4s².
 2¦A2¦The ratio of the energy of a photon of wavelength 200 nm to that of a photon of 400 nm is¦2 : 1¦1 : 2¦4 : 1¦1 : 1¦E = hc/λ, so half the wavelength means twice the energy.
 3¦R1¦The gas law that gives volume against kelvin temperature at constant pressure is¦Charles's law¦Boyle's law¦Avogadro's law¦Dalton's law¦V/T is constant at fixed pressure and mass.

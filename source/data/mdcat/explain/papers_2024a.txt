@@ -1,0 +1,196 @@
+pu24.1|R1|The adenovirus is an icosahedron, a body with 20 faces, and its capsid has 252 capsomeres. The herpes virus has 162.
+pu24.3|R2|Measles and mumps are caused by paramyxoviruses. Poxviruses cause smallpox and picornaviruses polio.
+pu24.4|R2|The phage releases lysozyme, which makes a hole in the bacterial wall so that the DNA can go in.
+pu24.5|R1|HIV passes through infected blood and shared needles. Influenza and measles pass by droplets, and cholera by dirty water.
+pu24.6|R1|Rubisco adds CO₂ (1 C) to RuBP (5 C). The six-carbon product is unstable and splits at once into two molecules of 3-PGA.
+pu24.7|R2|C₅₅H₇₀O₆N₄Mg is chlorophyll b; chlorophyll a is C₅₅H₇₂O₅N₄Mg. The centre of the ring holds magnesium, not nitrogen.
+pu24.8|R1|Electrons go from plastoquinone to the cytochrome complex, then to plastocyanin and on to photosystem I. The one just before reduces the next.
+pu24.9|R1|This enzyme passes electrons from ferredoxin to NADP⁺ and makes NADPH.
+pu24.10|R1|Water is split by light. Its electrons fill the gap in photosystem II, and oxygen is set free.
+pu24.11|R1|Monosaccharides have the formula Cₙ(H₂O)ₙ, for example C₆H₁₂O₆ with n = 6. In option B the first n is missing.
+pu24.12|R1|Bone cells have about 20% water and brain cells about 85%.
+pu24.13|R1|An –OH of glycerol and the –COOH of a fatty acid lose water and form an ester bond.
+pu24.14|R1|Sugar units join and a molecule of water is lost at each join. This is condensation.
+pu24.15|R1|Water breaks the peptide bonds: hydrolysis. Condensation builds them.
+pu24.16|R1|The phosphate group is charged, so it mixes with water. The fatty acid tails keep away from water.
+pu24.17|R1|Glucose closes into a six-membered ring, glucopyranose. Ribose forms a five-membered ring, ribofuranose.
+pu24.19|R1|The Golgi complex changes and packs secretions. Digestion and autophagy are the work of lysosomes.
+pu24.20|R1|Chromatin takes up basic dyes strongly; its name comes from the Greek word for colour.
+pu24.21|R2|Glyoxysomes change stored fat into sugar while the seedling has no green leaves yet.
+pu24.22|R1|ADH and oxytocin are made in the hypothalamus and released by the posterior lobe. TSH, ACTH and FSH come from the anterior lobe.
+pu24.23|R2|Myelin lets the impulse jump from node to node, so it reaches 100–120 m/s.
+pu24.24|R1|They are groups of ribosomes on rough ER in the cell body of a neuron.
+pu24.25|R1|At rest the membrane lets K⁺ leak out far more easily than Na⁺ comes in.
+pu24.26|R1|Acetylcholine is the main transmitter outside the central nervous system. The other three act mostly inside it.
+pu24.27|R1|Sodium gates open and Na⁺ goes in, so the inside becomes positive. K⁺ going out brings the rest state back.
+pu24.28|R1|Skeletal muscles are controlled by the somatic nervous system. The autonomic system controls glands, heart and smooth muscle.
+pu24.29|R1|Taste buds react to chemicals dissolved in saliva.
+pu24.30|R1|A trout is a bony fish and has a backbone. Spider, earthworm and starfish are invertebrates.
+pu24.31|C1|With enough substrate, more enzyme means more active sites and a faster rate, so B is the wrong statement.
+pu24.32|C2|The active site can change its shape a little, so the enzyme can act on related substrates.
+pu24.33|R1|In Turner syndrome one sex chromosome is missing: 45, XO. XXY is Klinefelter's syndrome.
+pu24.34|R1|Genetic drift is change by chance, and it is strongest in small populations.
+pu24.35|R1|Both have little or no use in humans but are useful in other mammals.
+pu24.37|C1|When a breeder does the choosing it is artificial selection. In natural selection the surroundings do it.
+pu24.38|R1|p² + 2pq + q² = 1 gives the genotypes, and p + q = 1 the alleles.
+pu24.39|R1|Lamarck proposed it in 1809. Malthus wrote about the growth of population.
+pu24.40|R2|Spirochetes are thin, wavy, moving bacteria, much like flagella. Mitochondria may come from aerobic bacteria.
+pu24.41|R2|Insulin makes cells take in glucose and store it as glycogen and as fat.
+pu24.42|R1|In red cells CO₂ becomes bicarbonate with the help of carbonic anhydrase, and the bicarbonate travels in the plasma.
+pu24.43|R1|The lungs of an adult hold about 5–6 litres when full.
+pu24.44|R2|Pseudomonas uses oxygen, so it is an aerobic bacterium.
+pu24.45|C1|Autotrophs make their own food, mostly by photosynthesis. Saprotrophs and parasites depend on others.
+pu24.46|R1|Prokaryotes have no nucleus, mitochondria or other parts with membranes. They do have ribosomes.
+pu24.47|C2|A bacterium has one copy of its genome. It has two for a short time after the DNA is copied and before the cell divides.
+pu24.48|R1|A bacterial flagellum grows out of a basal body under the cell membrane.
+pu24.49|R1|An endospore has little water and almost no activity, and it survives heat, drying and poisons.
+pu24.50|R1|In the log phase the number doubles at regular times.
+pu24.51|R1|Mesosomes are inward folds of the cell membrane.
+pu24.52|R1|Seminiferous tubules are in the testes, where sperms are made.
+pu24.53|R1|Oxytocin from the posterior pituitary makes the uterus contract strongly.
+pu24.54|R1|Sertoli cells nourish the developing sperms and give them a fluid to live in.
+pu24.55|R1|The corpus luteum makes progesterone, which keeps the lining of the uterus ready.
+pu24.56|R1|Many follicles begin to grow in each cycle, and all but one usually break down: atresia.
+pu24.57|C1|Sperms ripen and are stored in the epididymis and pass through it to the vas deferens. They are made in the seminiferous tubules.
+pu24.58|R1|Spermatogonium → primary spermatocyte → secondary spermatocyte → spermatid → sperm.
+pu24.59|R1|The cranium has paired parietal and temporal bones. The frontal and occipital bones are single, and the vomer belongs to the face.
+pu24.60|R1|In rheumatoid arthritis the immune system attacks the joints. Rickets comes from lack of vitamin D.
+pu24.61|R1|Smooth muscle cells are spindle-shaped, with one nucleus and no stripes, and they work without our will.
+pu24.62|R1|Without enough oxygen muscles make lactic acid, and tiredness and pain follow.
+pu24.63|R1|Thick filaments are myosin. Thin filaments are actin with tropomyosin and troponin.
+pu24.64|R1|A sarcomere runs from one Z-line to the next.
+pu24.65|R1|The hindbrain is made of the medulla, pons and cerebellum.
+pu24.66|R1|The femur is the thigh bone, in the lower limb.
+pu24.67|R1|Osteoblasts build bone, osteoclasts dissolve it and osteocytes keep it alive.
+pu24.68|R2|Walther Fleming saw chromosomes in dividing cells of salamander larvae in 1882.
+pu24.69|C1|Moles = mass ÷ molar mass, and the molar mass of an element is fixed.
+pu24.70|R1|A mass spectrometer separates isotopes by mass and shows how much of each there is.
+pu24.71|C2|The relative atomic mass is the average over all isotopes, weighted by how common each one is.
+pu24.72|C2|Neon is a mixture of ²⁰Ne, ²¹Ne and ²²Ne, and 20.18 is only their average.
+pu24.73|R1|A p orbital is like a dumb-bell with two lobes and a node between them.
+pu24.74|R1|Carbon has six electrons: 2 + 2 + 2.
+pu24.75|R1|The kinetic theory takes the molecules of an ideal gas to have no attraction for each other.
+pu24.76|R1|Pressure × volume = moles × gas constant × temperature in kelvin.
+pu24.77|C1|Cold makes molecules slow, and pressure brings them close, so attraction and size begin to matter.
+pu24.78|C2|Water boils at 100 °C at 760 torr. For 110 °C the pressure must be higher, about 1075 torr.
+pu24.79|C1|Hydrogen bonds need H joined to N, O or F. Hydrocarbons have only C–H bonds.
+pu24.80|R1|At this temperature bubbles of vapour can form inside the liquid.
+pu24.81|R1|Crystals split along planes where the forces between layers are weakest.
+pu24.82|C1|Glucose forms regular crystals. Glass, plastic and rubber have no regular order.
+pu24.83|R1|Each carbon is joined to three others in flat layers of hexagons.
+pu24.84|R1|Le Chatelier's principle: a system at equilibrium shifts so as to reduce the change made to it.
+pu24.85|C1|Four moles become two, so high pressure helps; heat is given out, so low temperature helps; removing NH₃ pulls the reaction forward.
+pu24.86|C2|The cloud is BiOCl. More HCl pushes the reaction back to soluble BiCl₃.
+pu24.87|R1|Rate is change of concentration in unit time, in mol dm⁻³ s⁻¹.
+pu24.88|C1|The rate depends on the concentrations of the reactants, each with a power. In fact the powers must be found by experiment and need not be a and b.
+pu24.89|C1|Rate = k[A]⁰ = k, so the concentration has no effect.
+pu24.90|R1|k = Ae^(−Ea/RT), where R is the gas constant.
+pu24.91|R1|Heat is taken in, so the products hold more.
+pu24.92|C2|The steps are: atomize and ionize the metal, atomize the non-metal, make its ions, and form the crystal. The metal ion is never turned back into the metal.
+pu24.93|R1|This is the enthalpy of neutralization, about −57 kJ/mol for a strong acid and a strong base.
+pu24.94|A1|+1 + x + 4(−2) = 0, so x = +7.
+pu24.95|C2|Splitting into half-reactions belongs to the ion–electron method.
+pu24.96|C1|Electrolysis needs direct current, so that each electrode keeps its sign.
+pu24.97|C1|The nitrogen of NH₃ gives its lone pair to boron, which has an empty orbital.
+pu24.98|C1|Both bond pairs and lone pairs repel and decide the shape.
+pu24.99|C1|The radius falls across the period: Na > Mg > P > S.
+pu24.100|C1|Li⁺ is very small, so its charge is packed densely and it pulls electrons strongly.
+pu24.101|R1|Al₂O₃ is amphoteric: it reacts with acids and with bases.
+pu24.102|C2|For sulphates of the alkaline earth metals the hydration energy falls quickly down the group: MgSO₄ dissolves well and BaSO₄ hardly at all.
+pu24.103|R1|Graphite is a form of pure carbon. Steel, brass and bronze are mixtures of metals or of a metal and carbon.
+pu24.104|R1|A half-filled 3d set is more stable, so one 4s electron moves into 3d.
+pu24.105|R1|Most transition metal ions are coloured, because electrons jump between split d orbitals.
+pu24.106|C1|Only the position of the double bond differs.
+pu24.107|R1|Groups lie on the same side (cis) or on opposite sides (trans) of a bond that cannot turn.
+pu24.108|R1|Rings of carbon only are either like benzene (aromatic) or not (alicyclic).
+pu24.109|C1|The nitrogen of –NH₂ has a lone pair to give to the ring. The others pull electrons away.
+pu24.111|R1|AlCl₃ helps to form the acylium ion RCO⁺, which attacks the ring.
+pu24.112|C1|The C–F bond is the strongest and the C–I bond the weakest, so iodides react fastest.
+pu24.113|C2|In both reactions the halide must leave, so a good leaving group helps both. Heat and strong bases favour elimination.
+pu24.114|R1|In S_N2 the nucleophile comes in while the halide leaves, in one step.
+pu24.115|R1|Aldehydes and ketones share CₙH₂ₙO. Ethers are CₙH₂ₙ₊₂O and acids CₙH₂ₙO₂.
+pu24.116|R1|Cu²⁺ is reduced to red copper(I) oxide, and the aldehyde becomes an acid.
+pu24.117|R1|CN⁻ attacks the positive carbon of the C=O group first, and H⁺ then joins the oxygen.
+pu24.118|C1|The iodoform test needs CH₃CH(OH)–. Ethanol is the only primary alcohol that has it.
+pu24.119|R1|CH₃CH(OH)COOH is lactic acid, first found in sour milk.
+pu24.120|R1|Acid strength: carboxylic acid > phenol > water > ethanol.
+pu24.121|R1|Acid + alcohol ⇌ ester + water.
+pu24.122|R1|Folic acid is a B vitamin.
+pu24.123|R1|In an elastic collision both kinetic energy and momentum stay the same.
+pu24.124|R1|The velocity at any point of a curve is along the tangent there.
+pu24.125|C1|R = (v²/g) sin 2θ, and the largest value of a sine is 1, at θ = 45°.
+pu24.126|R1|A projectile moves evenly sideways and is pulled down by gravity.
+pu24.127|C1|Velocity × time gives distance.
+pu24.128|R1|The larger the mass, the harder it is to change the motion.
+pu24.129|A1|1000 W × 3600 s = 3.6 × 10⁶ J.
+pu24.130|C1|Work against friction depends on the path and is lost as heat.
+pu24.131|R1|Work = force (effort) × distance moved in its direction.
+pu24.132|R1|This is the definition of one joule.
+pu24.133|A1|P = Fh/t = 2.0 × 1.0 ÷ 4 = 0.5 W.
+pu24.134|C1|a = v²/r with v = rω gives rω².
+pu24.135|A1|ω = v/r = 250 ÷ 100 = 2.5 rad/s.
+pu24.136|A2|F = mv²/r. (2v)² gives 4 times and 4r divides by 4, so F does not change.
+pu24.137|A1|F = mv²/r = m × 900 ÷ 30 = 30m.
+pu24.138|C1|The amplitude is the largest displacement from the middle, 1 m here.
+pu24.139|C1|Neighbouring nodes are half a wavelength apart.
+pu24.140|R1|The part above the mean level is a crest and the part below a trough.
+pu24.141|C2|Two equal waves that travel in opposite directions are needed. With unequal amplitudes the nodes are not at rest.
+pu24.142|R2|As the source comes nearer, the waves are shorter and the frequency higher, so we divide by v − v_s.
+pu24.143|R1|Points one wavelength apart are in the same phase.
+pu24.144|R1|"Iso-thermal" means equal temperature all through.
+pu24.145|R1|In an adiabatic process no heat enters or leaves.
+pu24.146|R1|F = kq₁q₂/r².
+pu24.147|R1|Potential is the work done for each unit of positive charge, in volts.
+pu24.148|R1|One farad is one coulomb per volt.
+pu24.149|R1|The field lines between the plates are parallel and evenly spaced. They bend only near the edges.
+pu24.150|A1|V = W/q = 600 ÷ 2 = 300 V.
+pu24.151|C1|Electric forces act on charges. Gravity acts on masses.
+pu24.152|A1|I = Q/t = 90 ÷ 30 = 3 A.
+pu24.153|R1|V = IR at constant temperature.
+pu24.154|C1|Resistivity belongs to the material. The resistance becomes double.
+pu24.155|C1|Heat frees more electrons and holes, so a semiconductor conducts better.
+pu24.156|R1|P = VI, in watts.
+pu24.157|R1|B is the magnetic field and A the area. Electric flux is E·A.
+pu24.158|C1|The field is strongest where the lines are closest.
+pu24.159|C1|B = Φ/A, so the unit is Wb/m², the tesla.
+pu24.160|R1|Lenz's law gives the direction and Faraday's law the size of the induced e.m.f.
+pu24.161|C1|ε = NBAω sin ωt is at its peak when the sine is 1.
+pu24.162|R1|Both work because a changing flux induces an e.m.f.
+pu24.163|R1|No energy is lost in an ideal transformer, so V_pI_p = V_sI_s.
+pu24.164|R1|A diode lets current pass one way only.
+pu24.165|R1|A bridge rectifier uses four diodes, and two of them conduct in each half cycle.
+pu24.166|R1|The curve shows how the current changes with the voltage across the diode.
+pu24.167|R1|h = 6.63 × 10⁻³⁴ J s.
+pu24.168|A1|λ = h/mv = 6.63 × 10⁻³⁴ ÷ (10⁻³⁰ × 10⁶) = 6.6 × 10⁻¹⁰ m.
+pu24.169|C1|In the photoelectric effect light acts as particles, photons.
+pu24.170|R1|Lyman lines end at n = 1 and carry the most energy, in the ultraviolet.
+pu24.171|R1|It lifts the electron to a higher level. The ionization potential removes the electron.
+pu24.172|C1|X-rays have a much shorter wavelength than visible light.
+pu24.173|C1|λ is the share of nuclei that decay each second, so its unit is s⁻¹.
+pu24.174|C1|After each half-life half is left: ½ × ½ × … n times.
+pu24.175|C2|Somatic effects are seen in the person exposed. Changes in genes pass to the children and are genetic effects.
+pu24.176|R1|Fast particles hit stable nuclei and change them into unstable ones.
+pu24.177|R1|A surplus is what is left over beyond the need.
+pu24.178|R1|Ancestors are the people from whom a family comes.
+pu24.179|C1|To spill is to let a liquid run or spread out by accident.
+pu24.180|C2|"Has" needs "compromised" and "will" needs "compromise", so both forms must be written.
+pu24.181|C1|"Taste" as a state is not used in the continuous form, and "soup" is singular.
+pu24.182|C1|"For a long time" up to now needs the present perfect: have never known.
+pu24.183|R1|A comma stands before the quotation, which begins with a capital letter.
+pu24.184|R1|Pharaoh: the "a" comes before the "o".
+pu24.185|C3|A dash brings in a comment on the whole list. B, with the extra comma before "and", is also accepted in many books.
+pu24.186|C1|"In 1838" needs the past tense, and "all" needs the plural "plants".
+pu24.187|C2|"A few" means some. "Few" means almost none, which would not convince him.
+pu24.188|R1|To take after someone is to be like an older relative.
+pu24.189|C2|The name takes capitals, the extra clause has a comma, and "who" is the subject of "is".
+pu24.190|C1|The title is "Gulliver's Travels", the verb form is "written", and we write "by" before the author.
+pu24.191|C1|The quoted words are inside the marks and "said Socrates" is outside.
+pu24.192|C2|After "hear someone" we use the plain verb "speak". Names take capitals.
+pu24.193|C1|The sentence has a capital for the name and the country and right spelling throughout.
+pu24.194|C2|It is "good of you to propose". The other sentences have a wrong preposition or verb form.
+pu24.195|C1|Higher taxes come first and hurt small businesses, so I is the cause.
+pu24.196|C2|"Rich in wildlife" does not mean a rich country, and "most countries" does not mean all. The dolphin is named.
+pu24.197|A2|The first letter goes back two (J, H, F, D), the last also (Q, O, M, K), and the middle letter stays E.
+pu24.198|A2|Between 12 and 23 the smallest prime is 13, the largest multiple of 3 is 21, and the multiple of 11 is 22.
+pu24.199|A2|P = 0, Q = 9 and R = 5, so the sum is 14 by this count. The key takes P as 2, the smallest even number above zero: 2 + 9 + 5 = 16.
+pu24.200|C2|Some tools are useless, and everything useless is trash, so some tools are trash. We know nothing about whether those tools are hammers.

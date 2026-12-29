@@ -13,14 +13,14 @@ CHECKED = '29 December 2026'
 MIX = {'mdcat': [15, 70, 15], 'nums': [20, 60, 20]}   # official shares of easy, moderate and difficult questions
 W = {'Biology': 81, 'Chemistry': 45, 'Physics': 36, 'English': 9, 'Logical Reasoning': 9}
 BADGE = {'full': ('ok', 'Complete'), 'part': ('no', 'Incomplete'), 'unk': ('mid', 'Full size not known'), 'rec': ('no', 'Recalled by candidates'), 'official': ('ok', 'Official key'),
-         'printed': ('mid', 'Key printed with our copy'), 'worked': ('no', 'No official key'), 'read': ('ok', 'Answers read through')}
+         'printed': ('mid', 'Key printed with our copy'), 'worked': ('no', 'No official key'), 'read': ('ok', 'Answers read through'), 'expl': ('ok', 'Every answer explained')}
 
 
 def status(p, read):
     """What the badges of a past paper say: [codes], questions here, questions in the original (or None)."""
     here = sum(len(s['qs']) for s in p['secs']); exp = MM.expected(p)
     c = ['rec', 'part'] if p['slug'] in MM.RECALLED else ['unk'] if exp is None else ['full'] if here >= exp else ['part']
-    return c + [p['key']] + (['read'] if p['slug'] in read else []), here, exp
+    return c + [p['key']] + (['read'] if p['slug'] in read else []) + (['expl'] if p['slug'] in MM.EXPLAINED else []), here, exp
 
 
 def badges(p, read): return '<span class="pbs">' + ''.join(f'<i class="pb {BADGE[c][0]}">{BADGE[c][1]}</i>' for c in status(p, read)[0]) + '</span>'
@@ -60,6 +60,11 @@ def banks(G, L):
                     k = L['nk'](q['q'])
                     if q['a'] < 0 or not q.get('why') or q.get('nofig') or len(q['o']) != 4 or k in bank or k in seen or re.search(r'\[', q['q']): continue
                     seen.add(k); past[s['name']].append((q, f'Asked in the NUMS MDCAT {p["year"]}'))
+    pl = [(s, i, q) for s in past for i, (q, _) in enumerate(past[s])]          # two NUMS papers can ask the same thing: the mock keeps one
+    pk = {(x[2], x[3]) for x in MM.js('sample_picks.json')}
+    ref = [(q['q'], q['o'][q['a']]) for V in MM.diag(MD) for L2 in V.values() for _, q in L2] + [(q['q'], q['o'][q['a']]) for p in L['PAP'] for s in p['secs'] for q in s['qs'] if (p['slug'], q['n']) in pk]
+    rep = {pl[b - len(ref)][:2] for _, _, b in MM.repeats(ref + [(q['q'], q['o'][q['a']]) for _, _, q in pl], .5) if b >= len(ref)}
+    for s in past: past[s] = [x for i, x in enumerate(past[s]) if (s, i) not in rep]
     ar = []
     for s, n, us in (('Biology', 55, range(1, 7)), ('Chemistry', 40, [7]), ('Physics', 40, [8]), ('English', 15, [9])):
         qs = [row(q, own[u]) for u in us for q in nt[u]['qs']] + [row(q, get(s, q.get('u', 0)), r, 1) for q, r in past[s]]
@@ -91,7 +96,7 @@ ADM = [
  ('Khyber Pakhtunkhwa', 'kp', 'Khyber Medical University (KMU), Peshawar', [('https://cas.kmu.edu.pk', 'Public colleges (CAS)'), ('https://caspr.kmu.edu.pk', 'Private colleges (CASPR)')], [('2027-01-04', 'Third round of placement in private colleges begins (to 7 January)', 'list', 'n')],
   'Applications are closed: public colleges on 21 October, private colleges on 9 November, and the seats for former FATA and Balochistan on 4 December 2026. For private colleges the third round of placement on vacant seats is from 4 to 7 January 2027. For public colleges the third round was reported postponed, with a new date still to come: check the portal every day if you are on the list.'),
  ('Balochistan', 'balochistan', 'Bolan Medical College (BMC), Quetta, for all government medical colleges of the province', [('https://bmc.edu.pk', 'BMC'), ('https://www.bmcqta.com', 'Online form')], [],
-  '<b>Applications are open.</b> BMC published its admission notice on 23 December 2026 and its website links the online form. The notice is a picture that we could not read, so we do not give a last date. Open bmc.edu.pk today and note it. Last year the forms were open for about two weeks.'),
+  '<b>Applications are open.</b> BMC published its admission notice on 23 December 2026 and its website links the online form. The notice is a picture that we could not read. One listing website gives 27 December 2026 as the last date, but BMC’s own site still said “Admissions are open” on 29 December, and its prospectus gives no date. Do not wait: open bmc.edu.pk or ring the college today. Last year the forms were open for about two weeks.'),
  ('Islamabad (federal colleges)', 'islamabad', 'Shaheed Zulfiqar Ali Bhutto Medical University (SZABMU), Islamabad', [('https://admission.szabmu.edu.pk', 'Admission portal'), ('https://www.szabmu.edu.pk', 'Merit lists')], [],
   'Applications are closed: public colleges on 30 October, private MBBS on 27 November and private BDS on 15 December 2026. New merit lists were still coming on 28 December 2026, each with its own last date for the fee, so look at the site every day.'),
  ('Azad Jammu and Kashmir', 'ajk', 'Joint Admission Committee, Government of AJK', [('https://jac.ajk.gov.pk', 'Joint Admission Committee')], [],

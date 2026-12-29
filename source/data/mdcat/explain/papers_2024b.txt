@@ -1,0 +1,196 @@
+kp24.1|R1|Peptidoglycan is found only in the walls of bacteria. Plants have cellulose and fungi chitin.
+kp24.2|R1|The fibres join the kinetochore, a protein plate at the centromere.
+kp24.3|R1|The smooth part of the endoplasmic reticulum makes steroids and other lipids.
+kp24.4|R1|Lysosomes digest with hydrolytic enzymes, which break bonds by adding water.
+kp24.5|C2|The lipid bilayer lets small non-polar molecules pass and stops ions and large polar ones. Proteins then carry chosen substances.
+kp24.6|C1|Thoughts belong to the cerebral cortex. The autonomic system runs heart, glands and smooth muscle.
+kp24.7|R1|Motor neurons carry orders outwards from the centre to muscles and glands.
+kp24.8|R1|The transmitter opens sodium channels, Na⁺ enters and the inside becomes less negative.
+kp24.9|C1|A simple reflex goes through the spinal cord. The brain learns of it a moment later.
+kp24.10|R1|An enzyme leaves the reaction unchanged and works again and again.
+kp24.11|R2|Catalase works best near neutral pH, about 7–7.6.
+kp24.13|C2|A competitive inhibitor leaves the active site again when there is much substrate. It competes with the substrate, not with the enzyme.
+kp24.14|C2|The wings do the same work but have a different origin, so unlike animals became alike: convergent evolution.
+kp24.15|R1|Early embryos of all vertebrates have a tail and gill pouches, which points to a common ancestor.
+kp24.16|C1|Amylase digests starch and cannot harm the cells that make it. Enzymes for protein are released inactive.
+kp24.17|R1|Gastrin from the stomach wall starts the flow of gastric juice. Secretin acts on the pancreas.
+kp24.18|R2|Bradykinin widens the capillaries and makes them leak, so the place swells and hurts.
+kp24.19|C1|The baby receives ready-made antibodies. Vaccines and infection make the body produce its own.
+kp24.20|R1|"A-trichous" means without hair, that is, without flagella.
+kp24.21|C1|Salmonella typhi is a bacterium. The others are viruses, and antibiotics do not act on viruses.
+kp24.22|R2|Prostaglandins make the wall of the uterus contract and help sperms to move up.
+kp24.23|R2|Cowper's glands release an alkaline fluid before the semen, which cleans the urethra of acid.
+kp24.24|R1|After the egg leaves, the empty Graafian follicle becomes the corpus luteum.
+kp24.25|R1|Perimetrium is outside, myometrium is the muscle in the middle and endometrium lines the inside.
+kp24.26|R1|Gonorrhoea is caused by Neisseria gonorrhoeae, which passes by sexual contact.
+kp24.27|R1|Osteocytes are mature bone cells inside lacunae. Chondrocytes sit in the lacunae of cartilage.
+kp24.28|C2|Sarcoplasm is the cytoplasm of the muscle fibre and lies round the myofibrils.
+kp24.29|R1|Calcium pumps, which use ATP, take Ca²⁺ back into the sarcoplasmic reticulum.
+kp24.30|R1|Group O has no A or B antigen on its cells, so its serum holds both antibodies.
+kp24.31|C1|The exchange makes new combinations of alleles on the chromatids.
+kp24.32|R1|The genes you carry are the genotype. The colour that is seen is the phenotype.
+kp24.33|C2|These plants grow in soil poor in nitrogen and get nitrogen compounds from animals. Of the four choices only the nitrites contain nitrogen.
+kp24.34|C2|A father gives his X to every daughter, so all daughters of an affected father show a dominant X-linked trait.
+kp24.35|R1|Insects remove waste with Malpighian tubules, and earthworms with nephridia.
+kp24.36|R1|Sharks have a skeleton of cartilage: class Chondrichthyes.
+kp24.37|R1|Water flows through pores and canals of a sponge and brings food and oxygen.
+kp24.38|R1|The mantle is a fold of the body of molluscs which makes the shell. A mussel is a mollusc.
+kp24.39|C2|Fermentation makes ATP quickly but only 2 for each glucose. Aerobic respiration is slower and gives far more.
+kp24.41|R1|A chromosome is DNA wound round histone proteins.
+kp24.42|R1|Mitochondria have their own DNA and 70S ribosomes and make some of their proteins.
+kp24.43|R1|Cyclosis is the streaming of the cytoplasm, which moves the organelles.
+kp24.44|R1|The cerebellum joins signals from the inner ear, eyes and muscles.
+kp24.46|R1|Neurons of the brain and cord mostly have one axon and many dendrites.
+kp24.47|R1|With an enzyme less energy is needed to start the reaction. The equilibrium does not change.
+kp24.48|R1|Lamarck held that changes gained by use and disuse are inherited.
+kp24.49|C1|The small hind leg bones of a whale have no use now, but its ancestors walked on land.
+kp24.50|C2|Mucus cells make mucin. Chief cells make pepsinogen, parietal cells HCl and intrinsic factor, and G cells gastrin.
+kp24.51|R2|Cells infected by a virus release interferons, which wake up natural killer cells.
+kp24.52|C1|Plasmids are extra rings of DNA. The chromosome copies itself without them.
+kp24.53|R1|Bacillus and Clostridium, which form endospores, are Gram-positive.
+kp24.54|R1|Humulin is human insulin made by E. coli bacteria that carry the human gene.
+kp24.55|R1|The wall of the heart is cardiac muscle, which is striated.
+kp24.56|C1|A trait is a feature that can be seen or measured. The genotype is the set of genes behind it.
+kp24.57|C2|Salt lowers the water potential and makes the solution pull water more strongly, so its osmotic pressure rises.
+kp24.58|R1|A virus multiplies only inside a living cell.
+kp24.59|R1|The influenza virus has a lipid envelope. The other three are naked viruses.
+kp24.60|C1|Viruses have no metabolism, so there is no waste to excrete.
+kp24.61|R1|Reverse transcriptase, integrase and protease lie inside the capsid with the RNA.
+kp24.62|C2|Electron transport builds a proton gradient, and protons flowing back make ATP: oxidative phosphorylation.
+kp24.63|R1|Pancreatic juice is alkaline, and its lipase works best at about pH 8.
+kp24.64|R1|Cane sugar is sucrose, glucose joined to fructose.
+kp24.65|R1|Valine replaces glutamic acid at the sixth place of the beta chain.
+kp24.66|R1|Hair is made of keratin, a fibrous protein.
+kp24.67|R1|Waxes are esters of long-chain alcohols. Fats are esters of glycerol.
+kp24.68|R1|Steroids have four joined rings and no fatty acid.
+kp24.69|C1|BF₃ is flat and symmetrical, so its dipoles cancel. The others have lone pairs.
+kp24.70|R1|The three sp² orbitals lie in a plane, and the p orbital stands at right angles to it.
+kp24.71|R1|One atmosphere = 760 torr = 101 325 Pa.
+kp24.72|A1|ZnCO₃ → ZnO + CO₂: 10 mol gives 10 mol of CO₂ = 440 g.
+kp24.73|R1|It takes 40.7 kJ to turn one mole of water into vapour at its boiling point.
+kp24.74|R1|Lower pressure lowers the boiling point, so liquids that break up on strong heating can be distilled.
+kp24.75|R1|Copper has positive ions in a sea of free electrons.
+kp24.76|R1|Graphite conducts along its layers and hardly across them. This is anisotropy.
+kp24.77|C1|The forward reaction turns reactants into products, written from left to right.
+kp24.78|A1|16.5 ÷ 36.5 = 0.452 mol of HCl, and it gives the same moles of NaCl.
+kp24.79|C1|More reactant pushes the equilibrium to the right. Heat works against this exothermic reaction, and a catalyst only saves time.
+kp24.80|C2|Cold gives more ammonia but too slowly; about 450 °C is the compromise.
+kp24.81|C1|Kc = [PCl₃][Cl₂]/[PCl₅], so (mol/dm³)²/(mol/dm³) = mol/dm³.
+kp24.82|A1|Rate = k[A] = 0.0458 × 0.35 = 0.016 mol dm⁻³ s⁻¹.
+kp24.83|R1|The orders are written as the powers: [A]¹[B]².
+kp24.84|A2|18.5 ÷ 27 = 0.685 mol of Al gives 0.343 mol of Al₂O₃, and 0.343 × 102 = 34.9 g.
+kp24.85|A2|w = −PΔV = −2 × (20 − 15) = −10 atm dm³. The gas does the work, so the sign is minus.
+kp24.86|A3|ΔV = 0.018 − 0.020 = −0.002 dm³. PΔV = −0.002 × 101.33 = −0.2 J, so ΔE = 6025 + 0.2 = 6025.2 J.
+kp24.87|A1|20 × 4 + 10 × 4 + 9 × 9 = 80 + 40 + 81 = 201 kcal.
+kp24.88|R1|Hess's law: the total enthalpy change is the same by any route.
+kp24.89|A3|−405.8 = 98 + ½ × 192.5 + 414 − 334.7 + U, so U = −679.3 kJ/mol.
+kp24.90|C1|KI is a salt and splits fully into ions. The others are weak acids or a weak base.
+kp24.91|A1|4 ÷ 24 = 0.167 mol of Mg gives the same moles of MgO: 0.167 × 40 = 6.6 g.
+kp24.92|R1|It is taken as zero, and all other electrodes are measured against it.
+kp24.93|R2|Both have about 1.5 on Pauling's scale. This is the diagonal relationship.
+kp24.94|R1|Lithium gives Li₂O, sodium gives Na₂O₂, and potassium and rubidium give superoxides.
+kp24.95|R1|A thin, firm layer of Al₂O₃ keeps more oxygen out.
+kp24.96|R1|The d orbitals split in energy, and an electron takes in part of the light to jump between them.
+kp24.97|R1|K₄[Fe(CN)₆] keeps its complex ion in water. A double salt breaks up into all its ions.
+kp24.98|R1|Ketones have C=O, the carbonyl group, between two carbon atoms.
+kp24.99|R1|Its ring has five carbon atoms and one nitrogen atom.
+kp24.100|R2|There is no simple test for oxygen. Its amount is found by taking the others from 100%.
+kp24.101|C1|Each atom keeps one electron of the bond, so an alkyl radical and a hydrogen atom form.
+kp24.102|C2|Bromine goes to the carbon with fewer hydrogen atoms (Markovnikov), here the tertiary one.
+kp24.103|R1|Alcoholic KOH takes away HX and gives an alkene. Aqueous KOH gives an alcohol.
+kp24.104|R3|The tabulated pKb of n-propylamine is about 3.32, a little stronger as a base than ammonia (4.74).
+kp24.105|R1|A carbocation has a positive carbon with six outer electrons.
+kp24.106|C2|Among the C₃ and smaller alcohols the straight chain is the longest here and has the strongest attraction. Branching lowers the boiling point.
+kp24.107|R1|2ROH + 2Na → 2RONa + H₂.
+kp24.108|R1|A secondary alcohol gives a ketone, and a primary one an aldehyde and then an acid.
+kp24.109|C2|Methanal has no alkyl group to push electrons or to stand in the way of the nucleophile.
+kp24.110|R1|CH₃CN + 2H₂O with acid gives CH₃COOH and ammonia as its salt.
+kp24.111|R1|Haemoglobin has four chains joined together.
+kp24.112|R1|The inhibitor looks like the substrate and tries for the same active site.
+kp24.113|A1|60 ÷ 40 = 1.5 mol by exact working. The nearest option is 2, which rounds the figure.
+kp24.114|A3|24.8 ÷ 123.5 = 0.2 mol should give 0.2 × 79.5 ≈ 16.0 g of CuO. Yield = 13.9 ÷ 16.0 × 100 ≈ 86.9%.
+kp24.115|R1|Percentage yield compares what we get with what we could get.
+kp24.116|C1|At 100% the actual and theoretical yields are equal.
+kp24.117|C1|For n = 1 only l = 0 is possible, so there is no 1p.
+kp24.118|R1|Zeeman found it in a magnetic field. In an electric field it is the Stark effect.
+kp24.119|A2|36 + 2 + 2 = 40, zirconium.
+kp24.120|C1|Two bond pairs and two lone pairs make four.
+kp24.121|A1|40 + 12 + 3 × 16 = 100 g.
+kp24.122|R1|Three bond pairs and one lone pair give a pyramid. Water is bent and methane is tetrahedral.
+kp24.123|A1|One turn is 2π radians, so three turns are 6π.
+kp24.124|R1|The angle through which a line of the body turns is its angular displacement.
+kp24.125|C2|A centripetal force always points to the centre. The wall pushes people inwards, and they feel this as weight; the outward push is only a feeling in the turning ship.
+kp24.126|A2|F = mv²/r: half the mass and twice the radius give ½ ÷ 2 = ¼.
+kp24.127|C1|In phase means crest on crest, so the amplitudes add.
+kp24.128|R1|Only waves that vibrate across their direction can be limited to one plane.
+kp24.129|R1|In sound, for example, the particles move to and fro along the direction of the wave.
+kp24.130|R1|The displacements add at each point.
+kp24.131|C2|When pressure rises at the same temperature the density rises in the same ratio, so P/ρ and the speed do not change.
+kp24.133|R1|The waves in front of the car are squeezed together, so the pitch is higher.
+kp24.134|C1|Work is done on the gas and no heat leaves, so the internal energy and temperature rise.
+kp24.135|R1|"Isothermal" means at constant temperature.
+kp24.136|C1|The piston is fixed, so no work is done. An ideal gas has no potential energy between molecules.
+kp24.137|A1|F ∝ 1/r². Half the distance gives 4 times the force.
+kp24.138|A1|(1/2)² = 1/4.
+kp24.139|R1|Q = It: one ampere for one second.
+kp24.140|A1|kQ/d − kQ/d = 0.
+kp24.141|A1|C = ε₀A/d: 2 ÷ ½ = 4 times.
+kp24.142|C2|With the same charge on the plates, the dielectric had lowered the field. Without it the field grows again.
+kp24.143|C1|C = Aε/d, so a smaller d gives a larger C.
+kp24.144|R1|The resistance changes with the current, so the graph is not a straight line.
+kp24.145|R1|α = (R_t − R₀)/(R₀t).
+kp24.146|R1|Metals resist more when hot. Semiconductors have a negative coefficient.
+kp24.147|A2|R = V²/P. With the same V, the 100 W bulb has twice the resistance of the 200 W bulb.
+kp24.148|R1|The power is greatest when R = r.
+kp24.149|R1|1 eV = 1.6 × 10⁻¹⁹ J.
+kp24.150|C1|F = qvB sin 90° = qvB, its largest value.
+kp24.151|R1|F = q(v × B), at right angles to both.
+kp24.152|R1|Inside a long solenoid the lines are straight, even and along the axis.
+kp24.153|A1|ε = BLv = 0.6 × 1 × 20 = 12 V.
+kp24.154|C1|L depends on the turns, the area, the length and the core.
+kp24.155|R1|Lenz's law: the induced current opposes its cause.
+kp24.156|C1|If it helped the change, energy would come from nothing.
+kp24.157|R1|A changing current in one coil changes the flux in the other (mutual induction).
+kp24.158|R1|Only the few minority carriers flow, so the current is a few microamperes.
+kp24.159|R1|p = E/c = hf/c = h/λ.
+kp24.160|C2|λ = h/mv. The body gets faster, so its wavelength gets shorter.
+kp24.161|R1|Below the threshold a photon has less energy than the work function.
+kp24.162|A2|1/λ = R_H(1 − ¼) = ¾R_H, so λ = 4/(3R_H).
+kp24.163|C3|An ideal black body takes in and gives out radiation of every wavelength. The amount is in fact not the same at each wavelength, but the other choices fit less.
+kp24.164|R1|Nucleons are protons and neutrons together.
+kp24.165|R1|In N = N₀e^(−λt), λ is the decay constant.
+kp24.166|R1|The patient is given a small amount of an isotope that collects in the organ, and its gamma rays make the picture.
+kp24.167|C1|Friction points towards the centre and turns the car. On ice the car goes straight on.
+kp24.168|R1|Energy is in joules, force in newtons and velocity in m/s.
+kp24.169|R1|Inertia, measured by mass.
+kp24.170|C1|The crash is inelastic: energy goes into heat and bending. The momentum of car, tree and Earth together is conserved.
+kp24.171|R1|Gravity changes only the vertical part, so each part can be worked out alone.
+kp24.172|A3|The horizontal velocity stays 15 m/s, and v = gt = 10 × 2 = 20 m/s. (From 10 m the ball would land after about 1.4 s, so the height does not fit the question.)
+kp24.173|C1|W = Fd cos θ is largest for θ = 0° and zero for 90°.
+kp24.174|C1|The weight points down and the motion is level, so the work is zero.
+kp24.175|A1|10 × 5 = 50 J.
+kp24.176|C1|v = √(2GM/R) has the mass and radius of the Earth only.
+kp24.177|C1|A long past action is cut by a short one: were playing … started.
+kp24.178|C1|Past continuous with past simple: was talking … fell.
+kp24.179|R1|After "did not" comes the plain verb.
+kp24.180|C1|The climbing was finished before, so past perfect.
+kp24.181|R1|Comma, quotation marks, a capital letter and the question mark inside.
+kp24.182|R1|"Let's" is let us, and the house belongs to one Sarah.
+kp24.183|R1|We take a bus to a place.
+kp24.184|R1|We work on a project.
+kp24.185|C1|The list should be parallel: reading, writing and painting.
+kp24.186|C1|The words should run: quickly prepared and served a delicious meal.
+kp24.187|C2|Law belongs to civilization; its opposite, chaos, belongs to the wilderness.
+kp24.188|C1|An architect works from a blueprint and a programmer from an algorithm.
+kp24.189|C1|The passage names busy schedules and lack of motivation as what makes it hard.
+kp24.190|R1|Meticulous means very careful and exact.
+kp24.191|R1|A vendor sells. The other three buy.
+kp24.192|C1|A subtle change is small and hard to notice.
+kp24.193|C1|"Calmly" tells us that she was composed.
+kp24.194|R1|Elated means very happy.
+kp24.195|C1|The noise breaks her work, so it is the cause.
+kp24.196|A1|90% is Rs 450, so 100% is 450 ÷ 0.9 = Rs 500.
+kp24.197|A1|North and south cancel. 10 m east and 12 m west leave 2 m.
+kp24.198|A1|d > a > b, so b < d.
+kp24.199|A1|The steps are −1, −2, −3, so −4 comes next: 9 − 4 = 5.
+kp24.200|C3|I turns round "some carnivores are humans". II follows because omnivores are herbivores, and no herbivore is a carnivore.

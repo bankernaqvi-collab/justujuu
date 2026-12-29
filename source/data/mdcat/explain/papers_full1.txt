@@ -1,0 +1,128 @@
+pu25.1|R1|Lamarck thought that giraffes stretched their necks to reach high leaves and passed the longer neck to their young. This is his "use and disuse" idea; today we know such acquired changes are not inherited.
+pu25.6|C1|The plasma membrane surrounds every cell, plant or animal, and lets only some substances through. A cell wall is found in plants but not in animals, and it does not control entry.
+pu25.16|R1|In prophase I the homologous chromosomes pair up, and non-sister chromatids break and swap matching pieces at the chiasmata. This makes new combinations of genes.
+pu25.17|R1|The number of linkage groups equals the number of homologous pairs. Humans have 23 pairs, so 23 groups.
+pu25.18|R1|Nissl granules are groups of ribosomes on rough endoplasmic reticulum. They make the proteins that a neuron needs.
+pu25.21|C2|Lymph vessels normally carry extra tissue fluid back to the blood. When they are blocked, the fluid stays in the tissue and it swells: oedema.
+pu25.22|R2|The midbrain passes on sound signals and controls reflex movements of the eyes. The original paper itself prints "Cerebellum" twice, as B and as D.
+pu25.23|R1|A receptor picks up the stimulus, the central nervous system processes it, and an effector (muscle or gland) acts.
+pu25.27|C2|Because A pairs only with T and G only with C, each strand is a pattern for a new one. This is how DNA is copied without losing its message.
+pu25.28|C2|After replication a chromosome has two sister chromatids. Each chromatid is one complete double helix, and the two are identical.
+pu25.30|R1|The embryo implants in the wall of the uterus and grows there. The ovary makes the ovum, and fertilization takes place in the oviduct.
+pu25.36|C1|Each round of selfing halves the share of heterozygotes. After several generations nearly all plants are homozygous, that is, true breeding.
+pu25.37|R1|Dendrites are short branches that receive impulses and carry them to the cell body. The axon carries impulses away.
+pu25.41|R1|Haemoglobin is folded into a ball shape and carries oxygen. Keratin and collagen are fibrous proteins with a supporting job.
+pu25.42|R1|Osmoregulation keeps the balance of water and salts between the body and its surroundings. Removing metabolic waste is excretion.
+pu25.44|R1|Chromosomes are made of DNA wound on proteins, and DNA stores the genetic information.
+pu25.46|C2|Eight histone molecules make a core, and DNA winds round it. The bead that results is a nucleosome, so histone is what arranges the DNA.
+pu25.47|R1|The nucleolus makes rRNA and joins it with proteins to build the parts of ribosomes.
+pu25.48|C2|Blood slows down where the total cross-section is largest. One capillary is tiny, but all of them together have by far the largest area.
+pu25.51|R1|Fibrocartilage is tough and slightly springy. It joins the pubic bones and forms the discs between vertebrae.
+pu25.52|A2|Yy × yy gives half Yy (yellow) and half yy (green), a 1:1 ratio. Yy × Yy would give 3:1.
+pu25.54|R2|Ovulation comes near day 14, and the LH surge comes just before it. So the surge falls within days 11–14.
+pu25.57|R1|Oligosaccharides have two to ten sugar units, so the smallest one is a disaccharide with two.
+pu25.64|R1|Treponema pallidum, a spiral bacterium, causes syphilis. Gonorrhoea is caused by Neisseria gonorrhoeae.
+pu25.65|R1|Fluid that leaves the capillaries is tissue fluid. Once it enters the lymph vessels it is called lymph.
+pu25.67|R1|Smell depends on chemicals dissolved in the mucus of the nose, so olfactory receptors are chemoreceptors.
+pu25.69|R1|Nissl granules lie in the cell body and dendrites of nerve cells. Blood cells do not have them.
+pu25.70|R1|The cerebellum joins information from the ears, eyes and muscles to keep balance and posture. The medulla controls breathing and heartbeat.
+pu25.71|R1|"Arthr-" means joint and "-itis" means inflammation. A disc that slips out is a herniated disc, and pain along the leg is sciatica.
+pu25.73|R1|Motor neurons carry the impulse from the central nervous system to the muscle. Sensory (afferent) neurons carry it inwards.
+pu25.75|R1|For Lamarck, a part grows with use and shrinks with disuse during life, and the change is then passed on.
+pu25.76|R1|Fischer's lock and key model treats the active site as a rigid shape that fits only one substrate. The flexible site belongs to Koshland's induced fit model.
+pu25.77|R1|A peptide bond joins the carboxyl group of one amino acid to the amino group of the next, building the chain.
+pu25.78|C2|Retroviruses such as HIV carry reverse transcriptase, which copies their RNA into DNA. That DNA then joins the host's DNA.
+pu25.80|R2|Enterokinase from the duodenal wall changes trypsinogen into active trypsin. It activates another enzyme instead of digesting food.
+pu25.81|R2|The nose and the rings of the trachea have hyaline cartilage. The pinna and epiglottis have elastic cartilage, and discs have fibrocartilage.
+pu25.99|R1|The coinage metals are copper, silver and gold, all in group IB.
+pu25.102|A2|The charges must add up to zero: +6 + 2(−2) + 2(−1) = 0, so XY₂Z₂.
+pu25.104|A2|A product is formed, so its rate has a plus sign: +⅓ d[C]/dt. With a minus sign the expression is wrong.
+pu25.105|C2|The higher the standard reduction potential, the easier the reduction: Ag⁺ +0.80 V, Cu²⁺ +0.34 V, H⁺ 0.00 V.
+pu25.107|C3|The liquid with the lowest boiling point has the highest vapour pressure. Acetaldehyde boils at about 20 °C and isopentane at about 28 °C, so acetaldehyde is right. The key seems to look only at the weak forces in the non-polar molecule.
+pu25.109|C2|An acid and an alcohol join and a small molecule, water, is lost. This makes it a condensation reaction.
+pu25.110|R1|The azimuthal quantum number l gives the shape: l = 0 is a sphere (s) and l = 1 a dumb-bell (p). n gives the size and m the direction.
+pu25.112|R1|Planck's constant is 6.626 × 10⁻³⁴ J s. Option C has the wrong sign in the power.
+pu25.113|R1|The rate law, such as rate = k[A]ᵐ[B]ⁿ, links the rate with the concentrations. It is found by experiment.
+pu25.114|C2|PVC softens on heating and can be moulded again, so it is a thermoplastic. It is also made from one monomer, so "homopolymer" is true as well; the key takes the thermoplastic nature.
+pu25.116|C1|A basic buffer is a weak base with its salt of a strong acid: NH₄OH with NH₄Cl. H₂CO₃ with NaHCO₃ is an acidic buffer.
+pu25.118|C1|UV light or strong heat breaks the halogen molecule into free radicals, which start the chain reaction.
+pu25.119|C1|The six pi electrons of benzene are spread over the ring, which makes it unusually stable. So it is not highly reactive and prefers substitution to addition.
+pu25.121|A1|2H₂ + O₂ → 2H₂O: one mole of hydrogen gives one mole of water, and one mole of gas is 22.4 dm³ at STP.
+pu25.124|A2|Heat absorbed is +100 kJ and work done on the system is +40 kJ. ΔE = 100 + 40 = +140 kJ.
+pu25.125|A2|Fe is [Ar]3d⁶4s². Fe³⁺ loses two 4s electrons and one 3d electron, leaving 3d⁵: five unpaired electrons.
+pu25.126|A1|Theoretical yield = actual yield × 100 ÷ % yield = 20 × 100 ÷ 80 = 25 g.
+pu25.130|C1|At terminal velocity the drag equals the weight, so the net force is zero and the speed stays constant. The original paper itself prints "9.8 m/s²" twice, as A and as D.
+pu25.133|C2|Midway, the two equal fields point in opposite directions and cancel, so the field is zero there.
+pu25.142|C2|With the same turns ratio the secondary voltage also doubles. For the same load, the current then doubles by Ohm's law.
+pu25.144|R1|Half-life is the time in which half of the radioactive nuclei in a sample decay. It is fixed for each isotope.
+pu25.145|R1|Nearly all the energy of the Earth's surface comes from the Sun. Wind and the water cycle are driven by it.
+pu25.146|A1|180° = π radians, so 90° = π/2 radians.
+pu25.147|R1|Conductivity σ = 1/ρ. The reciprocal of resistance is conductance, and that of impedance is admittance.
+pu25.151|A1|For an infinite sheet E = σ/2ε₀, so E is directly proportional to σ and also rises by 25%.
+pu25.158|C1|By Lenz's law the induced current opposes the change that causes it, so it pushes against the approach.
+pu25.160|R1|Gamma rays have the highest frequency in the spectrum, so their photons carry the most energy and go deepest.
+pu25.165|C1|"Dinner" and "restaurant" are both spelt correctly in A. A "diner" is a small eating place or a person who eats.
+pu25.166|C1|In direct speech a comma comes before the quotation, and the question mark that belongs to the quoted words stays inside the marks.
+pu25.172|C2|All daffodils are plants and all plants are living, so all daffodils are living things. Flowers are not mentioned, and "some living things are real" need not include daffodils.
+pu25.176|A1|The number doubles each day: 8, 16, 32, 64.
+pu25.180|C2|Half the trees are 300, so the total is 600. The first statement gives the share and the second gives the number, so both are needed.
+pu26.7|R3|The Punjab Textbook Board's Biology gives messenger RNA as about 3–4% of all RNA in the cell, and the university's signed key for this paper is A.
+pu26.25|C2|Acetylcholine is the main transmitter outside the brain: motor neurons release it at the muscles. The others act mainly inside the brain.
+pu26.31|R1|The capsid is built of many small protein units called capsomeres. Their number is typical of each virus.
+pu26.35|R1|At rest the inside of a neuron is about 70 mV negative to the outside: −70 mV. It turns positive only during an action potential.
+pu26.43|R1|Linked genes lie on the same chromosome, so they tend to be inherited together. Two genes cannot share one locus; those would be alleles.
+pu26.44|R1|Prokaryotes have 70S ribosomes (50S + 30S), and eukaryotes have 80S in the cytoplasm (60S + 40S).
+pu26.46|C2|Linkage keeps parental combinations of genes together, so fewer new types appear. Crossing over and meiosis increase variation.
+pu26.50|C2|The impulse spreads down the T-tubules and opens calcium channels of the sarcoplasmic reticulum, where Ca²⁺ is stored.
+pu26.56|C2|The colon absorbs water and salts. Glucose, amino acids and fats are absorbed earlier, in the small intestine.
+pu26.58|R1|Lymph nodes filter lymph, and their white cells destroy germs. Lymph vessels also absorb fats, but not glucose.
+pu26.61|C2|The pulmonary semilunar valve lies between the right ventricle and the pulmonary artery and stops backflow into the ventricle. The tricuspid valve stops backflow into the right atrium.
+pu26.62|C2|Bile salts break large fat drops into small ones, so lipase can work faster. They also help to carry the fatty acids to the gut wall.
+pu26.66|A1|Rr × Rr gives 1 RR : 2 Rr : 1 rr. The first three are round, so 75% round and 25% wrinkled.
+pu26.67|C2|The outer nuclear membrane is joined to the endoplasmic reticulum, whose channels carry materials from near the nucleus to other parts of the cell.
+pu26.72|C2|Quaternary structure is the joining of two or more chains, held mainly by hydrophobic interactions, hydrogen and ionic bonds. Glycosidic bonds belong to carbohydrates.
+pu26.74|C2|At rest tropomyosin covers the binding sites on actin, so the myosin heads cannot attach. Calcium and troponin uncover them.
+pu26.75|A2|F₂ is 1 GG : 2 Gg : 1 gg. GG and gg are the homozygotes: 2 of 4, or 50%.
+pu26.79|R1|The hepatic portal vein carries food-rich blood from the intestine to the liver. The hepatic vein takes blood from the liver to the vena cava.
+pu26.80|R1|Homologous chromosomes, and the alleles on them, separate in anaphase I of meiosis.
+pu26.81|C3|Linked genes usually stay together, giving parental types. The few recombinants come from crossing over between the two genes.
+pu26.93|A2|V = nRT/P. Doubling n and T gives ×4, and halving P gives another ×2, so V becomes 8 times.
+pu26.95|A2|New rate = k(2A)(2B)² = 8k[A][B]².
+pu26.97|R1|An orbital is the region round the nucleus where the chance of finding an electron is greatest. At a node the chance is zero.
+pu26.98|C2|Water adds to ethyne to give an aldehyde, ethanal. Higher alkynes follow Markovnikov's rule and give ketones.
+pu26.104|A1|9.03 × 10²³ ÷ 6.02 × 10²³ = 1.5 mol; 1.5 × 22.4 = 33.6 dm³.
+pu26.105|A1|The order in A is zero, so A has no effect. The rate depends on [B] to the power one, so it doubles.
+pu26.106|A2|In NH₄⁺: N + 4(+1) = +1, so N = −3. In NO₃⁻: N + 3(−2) = −1, so N = +5.
+pu26.107|C1|A subshell has 2ℓ + 1 orbitals with two electrons each: 2(2ℓ + 1). For p, ℓ = 1 and the answer is 6.
+pu26.108|R1|Oxidation always takes place at the anode, in every kind of cell. In a galvanic cell the anode is negative.
+pu26.109|A1|+1 + x + 3(−2) = 0, so x = +5.
+pu26.111|C1|Crushing gives many small pieces with more surface in contact with water. The density of the solid does not change.
+pu26.113|R2|Hexamethylenediamine and adipic acid have six carbon atoms each. That is why the name has 6,6.
+pu26.117|R1|The particles of glass have no regular long-range order. Diamond, NaCl and KBr are crystals.
+pu26.118|R2|Acetylene adds HCl to give vinyl chloride, CH₂=CHCl, which polymerizes to PVC.
+pu26.121|A2|At constant T and P the volume is proportional to moles. Moles rise from 0.5 to 1.5, three times, so 2.0 × 3 = 6.0 L.
+pu26.123|A2|Fe²⁺ is 3d⁶: one of the five d orbitals holds a pair and four hold single electrons.
+pu26.124|A1|Z = 27 is cobalt, [Ar]3d⁷4s². The last electron enters a d orbital, so it is in the d-block.
+pu26.125|A2|In a full cycle ΔU = 0, so the net work done by the system equals the net heat: 1200 − 700 = 500 J.
+pu26.143|C1|A·B = AB cos 0° = AB. It is zero only when the vectors are perpendicular.
+pu26.145|C1|In an adiabatic process no heat enters, so the gas does work by using its own internal energy, and it cools.
+pu26.147|A1|Q = 0, so ΔU = −W = −10 J.
+pu26.148|C1|Area × speed = m² × m/s = m³/s, the volume that passes each second.
+pu26.149|C1|An ideal transformer has no loss, so V₁I₁ = V₂I₂. Voltage and current both change.
+pu26.150|R1|The heat supplied raises the internal energy and does work: ΔQ = ΔU + ΔW.
+pu26.151|C1|A moving bullet has kinetic energy ½mv². It does the work of piercing the target.
+pu26.153|C2|Where a compression meets a rarefaction the waves cancel. In a stationary wave such a place is a node.
+pu26.157|C1|R = v² sin 2θ / g is largest when sin 2θ = 1, that is θ = 45°.
+pu26.158|C2|Water vapour is lighter than the nitrogen and oxygen it replaces, so moist air is less dense. v = √(γP/ρ) is then larger.
+pu26.159|A1|V = kQ/(s/2) − kQ/(s/2) = 0. The field there is not zero, only the potential.
+pu26.161|R1|Diodes let current pass one way only, which changes AC into DC. This is rectification.
+pu26.162|A1|f = v/λ = 2 ÷ 0.25 = 8 Hz.
+pu26.165|C1|The captain stood at the main place at the table, the place of the person in charge.
+pu26.170|C1|"Everywhere" tells where the cat chased the rat, so it is an adverb of place.
+pu26.171|R2|"Contentious" means causing argument, so "disputed" is nearest.
+pu26.173|C1|Better safety rules remove the cause and last. The other steps punish people or stop learning without making the lab safe.
+pu26.174|A3|Multiply by 5 and add 5: 6 → 35, 2 → 15, 4 → 25. But 7 should give 40, not 45.
+pu26.175|A1|U→W, H→J and Q→S move two letters on. D→G moves three.
+pu26.179|A3|Blue is 4. Yellow is just above Black and Black is not at 1, so Black is 2 and Yellow 3. Red above Green then gives Green 1 and Red 5.
+pu25.59|R3|A cell has several times more RNA than DNA by mass, and about 80% of the RNA is ribosomal, then transfer, then messenger. So the order is rRNA → tRNA → mRNA → DNA. The key puts DNA first, which does not agree with the textbook table of cell composition.
+pu25.111|R3|Valence bond theory and molecular orbital theory explain sigma and pi bonds. Crystal field theory treats metal–ligand bonds as pure attraction of charges, so it is the exception in the official key. Strictly, VSEPR explains only the shapes of molecules, so C could also be argued.

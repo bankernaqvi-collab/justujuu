@@ -1,0 +1,255 @@
+si26.1|R1|The pituitary is an endocrine gland that hangs below the brain. The hypothalamus, hippocampus and corpus callosum are parts of the brain.
+si26.2|R1|A non-competitive inhibitor joins at another place, the allosteric site, and changes the enzyme's shape. Adding more substrate does not remove its effect.
+si26.3|R1|The hypothalamus is the main control centre of the autonomic system: it regulates temperature, hunger, thirst and heartbeat through it.
+si26.4|R1|The capsomeres of the tobacco mosaic virus wind in a helix round the RNA and make a long rod.
+si26.7|R1|Osteoclasts dissolve bone, osteoblasts build it, and osteocytes are mature bone cells.
+si26.9|R1|"Hepatic" means of the liver. The hepatic vein carries blood from the liver to the inferior vena cava.
+si26.11|C1|Food passes through the oesophagus, stomach and intestines. It never enters the liver, which only sends bile: it is an accessory organ.
+si26.13|R2|gag codes for core proteins, pol for enzymes such as reverse transcriptase and env for the envelope proteins. HIV has all three.
+si26.14|C1|Haemophilia is an inherited defect of blood clotting. The other three pass from person to person through sexual contact.
+si26.16|R1|Lamarck said organs in use grow stronger and unused ones shrink, and that these changes are inherited.
+si26.18|R1|The centrosome with its centrioles is found in animal cells and not in higher plants. Microtubules and mitochondria are in both.
+si26.20|R1|The hypothalamus works like a thermostat: it compares blood temperature with a set point and starts sweating or shivering.
+si26.28|R1|The diaphragm is a dome-shaped muscle between chest and abdomen. The pleura covers the lungs and the peritoneum lines the abdomen.
+si26.29|C2|"Lub" is the closing of the atrioventricular valves at ventricular systole. "Dub" is the closing of the semilunar valves as ventricular diastole begins.
+si26.30|R1|The inside of a resting neuron is about 70 mV negative compared with the outside.
+si26.31|R1|Cardiac muscle has striations like skeletal muscle but works without our will. Smooth muscle is involuntary and has no striations.
+si26.33|A2|AA has a chance of ¼ and BB a chance of ¼. Together: ¼ × ¼ = 1/16.
+si26.35|R1|DNA has A, G, C and T. Uracil is found in RNA in place of thymine.
+si26.40|R1|The distal tubules of many nephrons open into one collecting duct, which carries the urine on to the pelvis.
+si26.42|R1|Collecting ducts pass through the medulla and open at the tips of the pyramids into the renal pelvis, which leads to the ureter.
+si26.46|R1|Breathing is the movement of air in and out of the lungs: ventilation. Cellular respiration is the release of energy inside cells.
+si26.47|R1|The sensory neuron carries the impulse from the receptor to the spinal cord. The motor neuron carries it out to the effector.
+si26.48|C2|The host was a large anaerobic prokaryote. The aerobic bacterium it took in became the mitochondrion.
+si26.49|C2|Producing more young than can live is overproduction. The struggle for existence follows from it.
+si26.50|R1|Calcium binds to troponin, which then pulls tropomyosin away from the binding sites on actin.
+si26.54|C1|Proteins build structures (collagen, keratin) and do work (enzymes, antibodies, haemoglobin). Genetic information is stored in DNA.
+si26.57|C2|The gene is copied in the nucleus, the protein is made on the rough ER, finished and packed in the Golgi, and leaves in a secretory vesicle.
+si26.58|R1|Peristalsis is a wave of muscle contraction that pushes food along. It works even against gravity.
+si26.59|R1|The hepatic veins empty into the inferior vena cava, which takes the blood to the right atrium.
+si26.60|R1|Semilunar valves stand at the start of the aorta and the pulmonary artery. They close when the ventricles relax, so blood cannot fall back.
+si26.61|C2|Purkinje fibres carry the impulse quickly to all parts of the ventricles, so they contract together from the tip upwards.
+si26.63|R1|Alveoli have walls one cell thick, a moist surface and many capillaries, so gases diffuse quickly.
+si26.64|C1|The diaphragm flattens and the external intercostals lift the ribs. The chest becomes larger, its pressure falls and air flows in.
+si26.67|R1|Glucose, amino acids, water and useful salts go back from the filtrate to the blood. Adding wastes to the filtrate is secretion.
+si26.68|R1|Sensory neurons join receptors to the spinal cord. Relay neurons lie inside the cord.
+si26.70|R2|A healthy copy of the gene is put into the patient's cells, usually by a virus as vector, so that the missing protein can be made.
+si26.71|R1|Mendel's law of segregation: the two alleles of a gene separate, and each gamete gets only one.
+si26.74|R1|Prokaryotes are much older. Eukaryotic cells arose from them, partly by one cell living inside another.
+si26.75|R1|An enzyme gives the reaction a path with a lower activation energy, so more molecules react at body temperature.
+si26.77|R1|Veins carry blood at low pressure back to the heart, so their walls are thin. All except the pulmonary veins carry deoxygenated blood.
+si26.78|R1|Chromatin is about 40% DNA and 60% protein, mostly histones.
+si26.79|R2|The internal sphincter is involuntary and the external sphincter is under our will. Together they control the passage of urine.
+si26.80|R1|Humans have 12 pairs of ribs: 10 pairs are joined to the sternum directly or indirectly, and 2 pairs are floating.
+si26.81|R2|Damaged tissue makes prostaglandins, which widen vessels and cause pain and swelling. Aspirin works by stopping their production.
+si26.86|C2|Isoelectronic ions have the same number of electrons. As protons increase from left to right, the electrons are pulled closer, as in Na⁺ > Mg²⁺ > Al³⁺.
+si26.88|C2|Beryllium is a metal and is +2. Hydrogen joined to a metal is a hydride with −1.
+si26.89|C2|NH₃ is a pyramid with a lone pair, so its bond dipoles add up. CO₂ and CH₄ are symmetrical, and butane is non-polar.
+si26.92|R1|Acidified dichromate oxidizes –CHO to –COOH, and its orange colour turns green.
+si26.100|R1|Two carbon atoms give ethane, with one chloro group: chloroethane. "Ethyl chloride" is the common name.
+si26.101|A3|The ethyl branch belongs to the longest chain: CH₃–CH(CH₃)–CH₂–CH(CH₃)–CH₂–CH₃ has six carbons, with methyl groups on carbons 2 and 4. So it is 2,4-dimethylhexane.
+si26.102|C2|The –OH group gives its lone pair to the ring, mostly at ortho and para positions. –CN, –COOH and –CHO pull electrons and are meta directing.
+si26.104|C1|PVC forms when vinyl chloride molecules add to each other without losing anything. Nylon and polyester form by condensation.
+si26.105|C1|Bromine adds across the double bond between C-1 and C-2, giving 1,2-dibromobutane.
+si26.106|R1|Average kinetic energy = (3/2)kT, where T is in kelvin.
+si26.108|A2|Doubling A gives ×2 = 2¹, so first order. Doubling B gives ×4 = 2², so second order.
+si26.109|A2|New rate = k(3A)²(3B) = 27 k[A]²[B].
+si26.114|R1|In an anisotropic crystal a property such as conductivity has different values in different directions. Graphite is an example.
+si26.116|R1|A half-filled 3d set is extra stable, so one 4s electron moves to 3d: 3d⁵4s¹.
+si26.120|C1|The larger the difference in electronegativity, the more the shared electrons shift to one atom and the more ionic the bond.
+si26.123|R1|Reactivity of the halogens falls down the group: F₂ > Cl₂ > Br₂ > I₂.
+si26.126|R1|Alcohol + carboxylic acid ⇌ ester + water, with concentrated H₂SO₄ as catalyst.
+si26.127|C1|Slope = I/V, and by Ohm's law I/V = 1/R.
+si26.128|A2|Both ions carry the same charge, so e/m is inversely proportional to mass. The masses are 4 and 16, so the ratio is 16 : 4 = 4 : 1.
+si26.129|A1|E = hc/λ. Twice the wavelength means half the energy, so 1 : 2.
+si26.130|R1|θ = s/r. When the arc equals the radius, θ = 1 radian, about 57.3°.
+si26.133|R1|Along a streamline P + ½ρv² + ρgh is constant, so at the same height a lower pressure goes with a higher speed.
+si26.138|R1|Flux density is measured in tesla. It is the same as Wb/m², so D is an equal unit; the tesla is its SI name.
+si26.142|A1|The two parts are at right angles: √(5² + 5²) = 5√2 ≈ 7.07 km, and tan θ = 1, so 45° south of east.
+si26.143|C2|The slope of a displacement–time graph is velocity. If it rises steadily, the velocity rises at a constant rate: uniform acceleration.
+si26.147|C1|A travelling wave carries energy from place to place, while the particles only vibrate about their positions.
+si26.149|A1|f = v/λ = 40 ÷ 2 = 20 Hz.
+si26.150|A2|From W = IΔΦ, flux is work per ampere: J/A = N m/A = weber.
+si26.158|R1|Diodes change AC into DC: rectification. Modulation puts a signal on a carrier wave.
+si26.161|C2|With AC the plates charge and discharge again and again, so current keeps flowing in the circuit. With DC it stops once the plates are full.
+si26.165|A3|Take the place of the letter, subtract 1 and square it: F (6) → 25, G (7) → 36, H (8) → 49. D (4) should give 9, not 16.
+si26.166|A1|The differences are 5, 6, 7, so the next is 8: 21 + 8 = 29.
+si25.19|R1|Adhesion is the attraction of water to other polar surfaces. Cohesion is the attraction between water molecules themselves.
+si25.24|R2|The mRNA goes into our cells, and their ribosomes make the spike protein from it. The immune system then learns to recognize that protein.
+si25.26|R1|Calcium ions leave the sarcoplasmic reticulum, bind troponin and start contraction. Troponin and tropomyosin sit on the actin all the time.
+si25.27|R1|A reflex is quick because the impulse goes through the spinal cord or brain stem without waiting for a decision of the brain.
+si25.29|R1|DNA and RNA store genetic information and pass it on.
+si25.32|C1|Shivering is quick contraction of skeletal muscles that we do not control. The work of the muscles gives heat.
+si25.36|C1|DNA has adenine, guanine, cytosine and thymine. Uracil takes the place of thymine in RNA, so uracil is the base that is not in DNA.
+si25.38|C1|A non-competitive inhibitor joins at the allosteric site. The first two options describe a competitive inhibitor.
+si25.42|R1|"Glyco-" means sugar: glycoproteins are proteins with carbohydrate attached. Proteins with lipids are lipoproteins.
+si25.47|R3|Textbooks in Pakistan say that carbonic anhydrase in red cells helps haemoglobin to take up oxygen, and the key follows them. In fact the enzyme changes CO₂ and water into carbonic acid; oxygen joins haemoglobin without an enzyme.
+si25.48|R1|Transferases move a group from one compound to another. Kinases, which move phosphate, are an example.
+si25.49|R2|Morgan found in fruit flies that some genes are inherited together. His student Sturtevant made the first gene map from this.
+si25.52|R1|In humans B cells form and mature in the bone marrow. T cells form there too but mature in the thymus.
+si25.53|R1|HIV passes through infected blood, unprotected sex and from mother to child. It does not pass by touch or by sharing a room.
+si25.58|R1|A gram of fat gives about 9 kcal, more than twice the 4 kcal of carbohydrate or protein.
+si25.59|C1|There is no vaccine and no full cure for AIDS, so prevention is the best protection. Medicines only keep the virus down.
+si25.60|C2|Glucose is a small molecule and passes the filter. Blood cells and most plasma proteins are too large.
+si25.63|R1|A long chain of amino acids is a polypeptide, that is, protein.
+si25.64|C2|A monoclonal antibody binds to one antigen only. It can show whether the marker of a tumour is present in blood or tissue.
+si25.65|R1|The pharynx is shared by food and air. Voice is made in the larynx.
+si25.71|C1|The cellulose cell wall gives plant cells a firm shape. Animal cells have only the membrane outside.
+si25.72|R1|The elbow is a hinge joint, a synovial joint that moves in one plane.
+si25.74|C1|No nucleus means prokaryote, and a single cell means unicellular. A bacterium fits.
+si25.76|C1|When the ventricles contract, pressure pushes the bicuspid and tricuspid valves shut so that blood goes to the arteries.
+si25.77|A3|In the F₂ of a dihybrid cross RRYY is 1/16 and rryy is 1/16, so their ratio is 1 : 1. The ratio 9:3:3:1 is of phenotypes.
+si25.79|C1|Oligosaccharides have 2 to 10 sugar units. A polysaccharide has more than ten, so at least 11.
+si25.82|R1|Pepsin in the acid of the stomach starts the digestion of protein. Saliva has an enzyme for starch only.
+si25.83|C3|Standard temperature is 0 °C and standard pressure is 1 bar, which is 14.5 psi. In 1 atm the figure would be 14.7 psi, but only D has 0 °C.
+si25.89|A3|d = PM/RT. 1520 torr = 2 atm, so d = 2 × 32/RT = 64/RT. The options were printed without the stroke; "64RT" stands for 64/RT.
+si25.97|C1|Glycerol has three –OH groups, so it forms many hydrogen bonds and boils at 290 °C.
+si25.98|A2|The chain has seven carbons, and the methyl group is on the second one: 2-methylheptane.
+si25.100|C2|Water has two bond pairs and two lone pairs, and SnCl₂ two bond pairs and one lone pair. Both are bent.
+si25.102|C2|When phenol loses H⁺, the negative charge of the phenoxide ion spreads over the ring. This stable conjugate base makes phenol more acidic than ethanol.
+si25.107|C2|Chlorine pulls electrons and is a good leaving group, so the carbonyl carbon of an acid chloride is attacked most easily.
+si25.110|R2|This is the Bohr radius of hydrogen, 0.053 nm or 0.53 Å.
+si25.114|A2|Benzene has 6 C–C and 6 C–H sigma bonds, 12 in all, and 3 pi bonds: 12 : 3 = 4 : 1.
+si25.119|R1|Clemmensen reduction uses zinc amalgam with concentrated HCl. Hydrazine with KOH is the Wolff–Kishner reduction.
+si25.121|C2|Copper has a reduction potential of +0.34 V, above hydrogen's 0.00 V. So Cu²⁺ ions gain electrons, and H₂ is oxidized.
+si25.123|C2|Tin in SnCl₂ keeps a lone pair, which bends the molecule. The other three have no lone pair on the central atom.
+si25.124|C1|A high ionization energy means the atom holds its electrons firmly, and metals are atoms that lose electrons easily.
+si25.126|A2|N₂ + 3H₂ → 2NH₃. 51 g of NH₃ = 3 mol, which needs 4.5 mol of H₂ = 9 g.
+si25.133|C2|B is 4 times A, so the vectors are parallel, and the cross product of parallel vectors is zero.
+si25.139|C2|The path difference is 100 cm = 2λ, a whole number of wavelengths. The waves meet in step and the sound is loud.
+si25.142|R1|Power is the work done in unit time: FΔd/Δt.
+si25.143|C1|s = rθ. With the same angle, a smaller radius gives a shorter distance.
+si25.147|R1|Newton took the compressions as isothermal and got 280 m/s. Laplace showed they are adiabatic, which gives 333 m/s.
+si25.150|C1|A straight line has one slope everywhere, so the velocity is constant.
+si25.151|A1|a = (20 − 10)/3 = 3.33 m/s²; F = 150 × 3.33 = 500 N.
+si25.152|R1|A steady interference pattern needs sources with the same frequency and a constant phase difference: coherent sources.
+si25.154|A1|X_L = 2πfL, so doubling f doubles the reactance.
+si25.155|A1|In a medium the force is divided by the relative permittivity: 28 ÷ 2.8 = 10 N.
+si25.156|A1|Distance = πr and displacement = 2r, so the ratio is π : 2.
+si25.159|A3|The field of the +5 μC charge goes as 5/3² = 0.56 and that of the −3 μC charge as 3/4² = 0.19. The first is about three times stronger, and it points away from the positive charge.
+si25.163|R1|The right spelling is "pragmatic", which means practical.
+si25.164|C2|"Without any care" tells how he does his work, so it does the job of an adverb.
+si25.166|R1|A simile compares with "like" or "as". The others are metaphors.
+si25.168|C2|A yes/no question becomes "asked … whether", and "will" becomes "would".
+si25.174|A1|Each letter moves one place forward: G→H, U→V, N→O, E→F, D→E.
+si25.180|C1|T is the brother of Q's father, so T is Q's uncle.
+kp25.23|R1|HIV needs blood or body fluids to pass on. It does not pass through unbroken skin.
+kp25.25|R1|The substrate fits into the active site, where the reaction takes place.
+kp25.26|R1|Lamarck taught that changes gained during life are passed to the young. Darwin's theory rests on natural selection.
+kp25.28|R1|Glycoproteins stand in the plasma membrane with their sugar chains outside, where they help cells to recognize each other.
+kp25.30|C1|Much of the heat given to water goes into breaking hydrogen bonds, so its temperature rises slowly.
+kp25.32|R1|Sensory neurons carry impulses from receptors to the central nervous system.
+kp25.39|C1|A nerve impulse is a change of charge made by ions moving through the membrane, so it is electrochemical.
+kp25.40|R2|The reticular formation runs through the hindbrain and the midbrain. It keeps us awake and filters the messages that reach the forebrain.
+kp25.51|R1|The impulse goes in by the sensory neuron, across by the associative neuron and out by the motor neuron.
+kp25.55|R1|Treponema pallidum is a thin spiral bacterium, a spirochaete.
+kp25.57|R2|About 65% of bone is inorganic, mostly calcium phosphate, which makes it hard. The other 35% is organic, mostly collagen.
+kp25.59|R1|A sarcomere is the part of a myofibril between two Z-lines, and it shortens when the muscle contracts.
+kp25.61|C2|The A-band is as long as the myosin filaments, and actin overlaps with it at both ends. The H-zone has myosin only and the I-band actin only.
+kp25.62|R1|Calcium binds troponin, which moves tropomyosin and uncovers the binding sites on actin.
+kp25.64|C2|The allele for brown eyes is dominant over the one for blue, so one copy is enough to give brown eyes.
+kp25.68|C2|She has one normal X, so she is not ill. Half of her sons, on average, receive the affected X and show the disorder.
+kp25.69|R1|The genes for clotting factors VIII and IX lie on the X chromosome. The other three disorders are autosomal.
+kp25.70|A2|Sons are X^H Y or X^h Y, and daughters X^H X^H or X^H X^h. So half the sons are affected and half the daughters are carriers.
+kp25.71|R1|The pericardium protects the heart and keeps it from stretching too far. The pleura covers the lungs and the meninges the brain.
+kp25.76|R1|Helper T cells release chemical signals that start B cells and killer T cells working. HIV attacks these cells.
+kp25.86|R1|Only the Balmer series is visible. Lyman is ultraviolet, and Paschen, Brackett and Pfund are infrared.
+kp25.87|R2|No one can say when a given nucleus will decay (random), and nothing outside starts or changes it (spontaneous).
+kp25.88|C1|Displacement depends only on the first and the last position. Both boats end 5 km away at the same point.
+kp25.89|C2|At uniform velocity the displacement graph is a sloping straight line from the origin. The area under it is a triangle.
+kp25.91|R1|The feet move with the bus while the upper body stays at rest by inertia, so the person falls back.
+kp25.92|C1|Air resistance works against the motion all the time and lowers the horizontal speed, so the real range is shorter.
+kp25.95|R1|Instantaneous power is the limit of ΔW/Δt as Δt goes to zero. Average power uses the whole time.
+kp25.96|A1|Heat = mgh = 5 × 9.8 × 30 = 1470 J.
+kp25.99|C2|Curl the fingers of the right hand anticlockwise: the thumb points out of the page.
+kp25.101|C1|The weight acts down and the drag up, so the net force is F_G − F_D downwards. It becomes zero at terminal velocity.
+kp25.103|R1|A × v is constant, so a narrower pipe means a faster flow.
+kp25.108|A1|λ = v/f. If v doubles and f is the same, λ doubles (3 m to 6 m).
+kp25.111|C1|Molar specific heat is the heat for one mole for a rise of one kelvin: J mol⁻¹ K⁻¹.
+kp25.112|A1|C_P − C_V = R, so C_P = 3R/2 + R = 5R/2.
+kp25.113|R1|E = F/q₀, where q₀ is a small positive test charge. Its unit is N/C.
+kp25.117|C1|Φ = BA cos θ, and for parallel vectors θ = 0°. The flux is then at its largest, BA.
+kp25.119|R2|Carboxypeptidase cuts amino acids from the carboxyl end of the chain. Pepsin and elastase cut inside it.
+kp25.127|R1|In ice the hydrogen bonds hold the molecules in an open network, so the volume grows by about 9%. This is why ice floats.
+kp25.128|C1|In an exothermic reaction energy is given out, so the products lie lower than the reactants.
+kp25.130|C2|A higher internal energy cannot come with a fall in the kinetic energy of molecules and a rise in temperature; the last option contradicts itself.
+kp25.132|C2|A thin, firm layer of BeO covers the metal and keeps oxygen away from the rest, as with aluminium.
+kp25.134|R1|The rate depends on the concentration of the reactants. The rate constant stays the same at a given temperature.
+kp25.140|R1|Fluorine has the value 4.0 on Pauling's scale, the highest of all.
+kp25.143|C2|The CH₃ radical (and the CH₃⁺ ion) is flat with 120° angles, so carbon is sp². The others have a lone pair and a pyramid shape.
+kp25.144|R1|Every carbon atom of the benzene ring is sp², and the –OH is attached to one of them.
+kp25.145|C1|Boron has three bond pairs and no lone pair, so BF₃ is flat with angles of 120°.
+kp25.146|C1|Fluorine is the smallest halogen and the most electronegative, so H–F is the shortest and strongest bond (about 567 kJ/mol).
+kp25.147|R1|Chromium has a half-filled 3d set: 3d⁵4s¹. The paper prints this choice twice.
+kp25.148|A2|Copper goes from 0 to +2 and one sulphur from +6 to +4. The second H₂SO₄ gives the sulphate, so Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O.
+kp25.152|R2|One molecule of alcohol adds to the C=O group and gives a hemiacetal. A second molecule changes it into the acetal.
+kp25.155|A2|Fe is 3d⁶4s². It loses the two 4s electrons first and then one 3d electron: 3d⁵.
+kp25.156|A1|V = nRT/P. T and P both double, so the effects cancel.
+kp25.157|A2|Five carbons, with the triple bond at the end: CH₃CH₂CH₂C≡CH. Counting from the nearer end gives pent-1-yne.
+kp25.163|C1|"Jogging every morning" is what improves the mood, so it is the subject of "improves".
+kp25.164|R1|We use "at" with a clock time, "on" with a day and "in" with a month or year.
+kp25.165|C1|Passing is the result of studying hard, and "consequently" shows a result.
+kp25.168|R2|Revenge is called a kind of justice without "like" or "as", which is a metaphor. The line is by Francis Bacon.
+kp25.174|A2|Bilal's rank is 46 − 7 = 39. Between ranks 10 and 39 there are 39 − 10 − 1 = 28 students.
+kp25.176|C2|A moral argument is about right and wrong. The others are about profit and competition.
+kp26.8|R1|Pepsin works in the acid of the stomach, best at a pH of about 1.5–2.
+kp26.9|R2|A change of pH changes the charge on the amino acids of the active site, so the substrate no longer fits well.
+kp26.18|R2|A painless hard sore, the chancre, is the first sign of syphilis. The sores of genital herpes are painful blisters.
+kp26.21|C1|Striated, multinucleated and voluntary means skeletal muscle, which moves the body and holds its posture.
+kp26.22|R1|One T-tubule with the ends of the sarcoplasmic reticulum on both sides makes a triad. It passes the impulse on so that calcium is released.
+kp26.28|A1|Rr × rr gives half Rr (round) and half rr (wrinkled): 1 : 1.
+kp26.29|C2|AaBb gives four kinds of gametes in equal numbers only when the genes are not linked. The test cross then shows 1:1:1:1.
+kp26.31|R1|Red–green colour blindness is X-linked recessive. Vitamin D resistant rickets is X-linked dominant.
+kp26.33|R1|The genes for the clotting factors are on the X chromosome, and the faulty allele is recessive. So sons are affected more often.
+kp26.36|R1|The hepatic portal vein takes absorbed food to the liver first, where it is stored, changed or made safe.
+kp26.37|C1|Blood leaves the heart at high pressure, so arteries need thick, elastic, muscular walls.
+kp26.39|R1|B cells turn into plasma cells, which release antibodies. An antigen is the foreign substance that starts this.
+kp26.43|R1|About 70% of the CO₂ travels as bicarbonate, about 23% on haemoglobin and about 7% dissolved in plasma.
+kp26.46|R1|The tongue pushes the food back (oral), it passes the throat (pharyngeal) and goes down the food pipe (esophageal).
+kp26.48|R1|Glucose and amino acids go into the blood capillaries, and fats into the lacteal.
+kp26.49|R1|Peristalsis pushes the remains towards the rectum. The colon digests almost nothing; it absorbs water.
+kp26.60|R1|"Mono-clonal" means from one clone: identical cells make identical antibodies against one antigen.
+kp26.63|C1|HIV destroys helper T cells, so the body cannot fight even weak germs.
+kp26.64|R1|Pyruvate (three carbons) loses one CO₂ and becomes a two-carbon acetyl group, which joins coenzyme A.
+kp26.65|A2|Beta-oxidation cuts the chain into two-carbon pieces: 18 ÷ 2 = 9 acetyl-CoA.
+kp26.67|C1|Both kinds of nucleotide have phosphoric acid. The sugars differ, and thymine is in DNA only.
+kp26.69|R2|Life processes need water. When protoplasm has only about 10% left, most cells cannot survive.
+kp26.70|R1|Maltose is two glucose units joined by an α-1,4 bond.
+kp26.76|R1|Every cell must make protein, so every cell has ribosomes. Prokaryotes have no membrane-bound organelles.
+kp26.77|R1|Mitochondria have their own DNA and ribosomes and divide by themselves.
+kp26.78|C1|Smooth ER makes lipids and breaks down poisons and drugs. Protein is made on the rough ER.
+kp26.79|R1|The centromere holds sister chromatids together until anaphase, and the spindle fibres attach there.
+kp26.81|R1|A neuron has dendrites that receive, a cell body and an axon that sends. A ganglion is a group of cell bodies.
+kp26.97|C1|V = V₀ sin θ reaches +V₀ when θ = 90°. At 270° it is at its negative peak.
+kp26.99|R1|An atom in a fixed state keeps its energy. It gives out or takes in a quantum only when it changes state.
+kp26.100|R1|Excited atoms give out only certain frequencies, seen as bright lines on a dark background. Absorption gives dark lines.
+kp26.101|R1|Half-life does not change with the amount, temperature or pressure.
+kp26.105|A1|v = (20 − 40)/(15 − 10) = −4 m/s. The minus sign shows that it moves back.
+kp26.107|C1|H = v² sin²θ / 2g, so H is proportional to sin²θ.
+kp26.108|R1|No energy or outside force enters an isolated system, so its total energy and momentum stay the same.
+kp26.109|C1|W = Fd, and the wall does not move, so d = 0 and no work is done on it.
+kp26.111|C2|mgh takes g as constant, which is true only near the ground. At great heights we use −GMm/r.
+kp26.114|R1|The radian is the SI unit of angle. Rad/s is the unit of angular velocity.
+kp26.115|C1|At terminal velocity the air resistance equals the weight, so the net force is zero and there is no acceleration.
+kp26.116|C3|Air resistance falls as the speed falls. The diver slows down after the parachute opens, so the resistance gets smaller until it equals the weight again.
+kp26.117|A1|A₁v₁ = A₂v₂: 0.05 × 2 = A₂ × 4, so A₂ = 0.025 m².
+kp26.129|R1|The main chain of an alkene must contain the double bond, or the most double bonds, and then be as long as possible.
+kp26.134|R1|When positions are equal, the names go in alphabetical order: bromo before chloro.
+kp26.136|R1|Tertiary alcohols react with Lucas reagent at once, secondary in about five minutes and primary only on heating.
+kp26.140|R1|Lipoproteins carry lipids. Glycoproteins carry carbohydrates, nucleoproteins nucleic acids and chromoproteins pigments.
+kp26.145|C1|Percentage yield = actual ÷ theoretical × 100, which shows how well the reaction worked. The other options mix up the terms.
+kp26.148|R1|Z = 20: 18 electrons as in argon and two in 4s.
+kp26.149|R1|Average kinetic energy = (3/2)kT, with T in kelvin.
+kp26.150|A1|Boyle's law: P × V is constant, so doubling P halves V.
+kp26.151|A1|Charles's law: V is proportional to T in kelvin, so both double.
+kp26.155|R1|Hydrogen bonds form with small, strongly electronegative atoms: F, O and N.
+kp26.156|R1|Each Na⁺ has six Cl⁻ around it and each Cl⁻ six Na⁺. Opposite charges attract.
+kp26.157|C1|Ions must be free to move. In the solid they are fixed; on melting, or in water, they are free.
+kp26.158|R1|The six are three edges a, b, c and three angles α, β, γ.
+kp26.161|C2|Sodium acetate adds acetate ions, which push CH₃COOH ⇌ CH₃COO⁻ + H⁺ to the left. This is the common ion effect.
+kp26.169|C1|The passage names air pollution and fuel as the concern and says the cars produce no emissions.
+kp26.170|C1|"Singing" is the subject of "is" in B. In A it is the object, in C part of the verb and in D an adjective.
+kp26.175|C2|One case where growth stayed low does not prove that rights do not help, because growth depends on many other things as well.
+kp26.176|C1|Grapefruit > oranges > grapes in price, so grapefruit costs more than grapes.
+kp26.177|A1|4 × 3 × 2 × 1 = 24.
+kp26.178|A1|The differences are 2, 3, 4, 5, 6, 7, so the next is 8: 28 + 8 = 36.

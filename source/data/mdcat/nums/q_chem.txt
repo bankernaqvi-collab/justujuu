@@ -75,3 +75,11 @@
 6¦A2¦Ethanol and ethanoic acid can be told apart with¦sodium hydrogencarbonate solution¦sodium metal¦water¦blue ink¦The acid gives bubbles of CO₂. Sodium gives hydrogen with both of them.
 6¦A2¦Ethanal is changed into ethanol by¦NaBH₄¦acidified K₂Cr₂O₇¦Tollens' reagent¦concentrated H₂SO₄¦NaBH₄ is a reducing agent that adds hydrogen to the C=O group. The others here oxidise or dehydrate.
 6¦C2¦Glycine in a neutral solution exists mainly as¦a zwitterion¦a positive ion only¦a negative ion only¦an uncharged molecule¦The –COOH gives its proton to the –NH₂, so the molecule has both charges and no net charge.
+6¦A3¦A mixture has 8 g of helium and 32 g of oxygen at a total pressure of 3 atm. The partial pressure of helium is¦2 atm¦1 atm¦0.6 atm¦1.5 atm¦Helium is 2 mol and oxygen 1 mol, so helium has 2/3 of the 3 atm.
+6¦A3¦50 cm³ of 0.2 M H₂SO₄ is neutralized by 0.4 M NaOH. The volume of NaOH needed is¦50 cm³¦25 cm³¦100 cm³¦12.5 cm³¦The acid gives 0.01 × 2 = 0.02 mol of H⁺, and 0.02 ÷ 0.4 = 0.05 dm³.
+6¦A3¦A current of 9.65 A passes for 100 s through CuSO₄ solution. The copper set free is (Cu = 64)¦0.32 g¦0.64 g¦3.2 g¦0.16 g¦Q = 965 C = 0.01 mol of electrons. Copper needs two electrons, so 0.005 mol = 0.32 g.
+6¦A3¦The rate of A → B at [A] = 0.1, 0.2 and 0.4 M is 2, 8 and 32 units. The order of the reaction is¦second¦first¦zero¦third¦Twice the concentration gives four times the rate: 2² = 4.
+6¦A3¦For H₂ + I₂ ⇌ 2HI, Kc = 49. One mole of each gas is mixed in 1 dm³. The HI at equilibrium is about¦1.56 mol¦0.78 mol¦2.00 mol¦0.44 mol¦2x/(1 − x) = 7 gives x = 0.78, and HI = 2x = 1.56 mol.
+6¦C3¦Which change makes more SO₃ from 2SO₂ + O₂ ⇌ 2SO₃ (heat is given out)?¦Higher pressure and lower temperature¦Lower pressure and higher temperature¦Higher pressure and higher temperature¦Adding a catalyst only¦Three moles become two, so pressure helps, and an exothermic reaction is favoured by cold. A catalyst only saves time.
+6¦A3¦An organic compound C₄H₈ gives the same product with HBr with or without peroxide. It is¦but-2-ene¦but-1-ene¦2-methylpropene¦butane¦But-2-ene is symmetrical, so both ways of adding give 2-bromobutane.
+6¦C3¦Aniline, benzene, nitrobenzene and toluene are brominated. The fastest is¦aniline¦benzene¦nitrobenzene¦toluene¦–NH₂ gives its lone pair to the ring and makes it far richer in electrons than –CH₃ does.

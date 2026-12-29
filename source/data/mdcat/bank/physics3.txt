@@ -1,0 +1,56 @@
+1¦A3¦Two forces of equal size F have a resultant that is also F. The angle between them is¦120°¦60°¦90°¦180°¦F² = F² + F² + 2F² cos θ gives cos θ = −½, so θ = 120°.
+1¦A3¦If |A + B| = |A − B|, the angle between A and B is¦90°¦0°¦180°¦45°¦The two are equal only when A·B = 0, so the vectors are at right angles.
+1¦A2¦A uniform rod 4 m long and of weight 100 N rests on supports at its ends. A load of 60 N hangs 1 m from the left end. The force of the left support is¦95 N¦80 N¦65 N¦110 N¦Moments about the right end: R × 4 = 100 × 2 + 60 × 3 = 380, so R = 95 N.
+1¦C2¦A picture hangs by two strings. When the strings are made more nearly horizontal, the tension in them¦rises¦falls¦stays the same¦becomes zero¦2T sin θ = W. A smaller angle needs a larger T.
+1¦A3¦A = 2i + 3j and B = 3i − 2j. The angle between them is¦90°¦0°¦45°¦180°¦A·B = 6 − 6 = 0, so they are perpendicular.
+2¦A3¦A stone dropped from a tower covers 35 m in its last second (g = 10 m/s²). The height of the tower is¦80 m¦35 m¦45 m¦125 m¦In second n it covers 5(2n − 1) = 35, so n = 4. Then h = ½ × 10 × 4² = 80 m.
+2¦A3¦A ball is thrown at 20 m/s at 30° to the horizontal (g = 10 m/s²). Its time of flight is¦2 s¦1 s¦4 s¦3.5 s¦T = 2v sin θ/g = 2 × 20 × 0.5 ÷ 10 = 2 s.
+2¦A3¦A lift of 1000 kg moves up with an acceleration of 2 m/s² (g = 10 m/s²). The tension in the cable is¦12 000 N¦10 000 N¦8000 N¦2000 N¦T − mg = ma, so T = 1000 × (10 + 2) = 12 000 N.
+2¦C3¦A light and a heavy body have the same momentum. The one with more kinetic energy is¦the light one¦the heavy one¦both the same¦the one that is larger in size¦K.E. = p²/2m. With the same p, the smaller mass has more energy.
+2¦A2¦A 0.2 kg ball hits a wall at 15 m/s and comes back at 10 m/s in 0.05 s. The average force is¦100 N¦20 N¦60 N¦5 N¦Δp = 0.2 × (15 + 10) = 5 N s, and F = 5 ÷ 0.05 = 100 N.
+3¦A3¦A force stretches a spring by 2 cm and stores 4 J. When the stretch is 6 cm, the energy stored is¦36 J¦12 J¦8 J¦24 J¦Energy = ½kx², so three times the stretch gives nine times the energy.
+3¦A3¦A pump lifts 300 kg of water by 20 m in one minute (g = 10 m/s²). If its efficiency is 50%, the power it takes in is¦2000 W¦1000 W¦500 W¦6000 W¦Useful power = 300 × 10 × 20 ÷ 60 = 1000 W. At 50% the input is twice this.
+3¦C3¦A satellite moves in a circle round the Earth. In one full turn the work done on it by gravity is¦zero¦2πr times the weight¦equal to its kinetic energy¦negative¦The pull is always at right angles to the motion, so it does no work.
+3¦A2¦A car of 1000 kg moving at 20 m/s is stopped by a force of 5000 N. The distance it covers is¦40 m¦20 m¦80 m¦4 m¦½mv² = Fd: 200 000 = 5000 d, so d = 40 m.
+4¦A3¦A car goes round a flat bend of radius 40 m. The coefficient of friction is 0.4 (g = 10 m/s²). The highest safe speed is about¦12.6 m/s¦16 m/s¦4 m/s¦25 m/s¦v = √(μrg) = √(0.4 × 40 × 10) = √160 ≈ 12.6 m/s.
+4¦C3¦A solid sphere, a disc and a hoop of the same mass and radius roll down a slope from rest. The first to reach the bottom is¦the sphere¦the disc¦the hoop¦all together¦The sphere has the least moment of inertia (2/5 mr²), so less of its energy goes into turning.
+4¦A2¦A skater turning at 2 rev/s pulls in her arms and lowers her moment of inertia to half. She now turns at¦4 rev/s¦1 rev/s¦2 rev/s¦8 rev/s¦Iω is constant. Half the I means twice the ω.
+4¦A3¦A bucket of water is swung in a vertical circle of radius 0.9 m (g = 10 m/s²). The least speed at the top so that no water falls is¦3 m/s¦9 m/s¦0.9 m/s¦6 m/s¦At the top mg = mv²/r, so v = √(rg) = √9 = 3 m/s.
+5¦A3¦Water in a pipe goes from an area of 4 cm² at 2 m/s to an area of 1 cm² at the same height. The fall in pressure is (density 1000 kg/m³)¦30 000 Pa¦60 000 Pa¦15 000 Pa¦8000 Pa¦v₂ = 8 m/s. ΔP = ½ × 1000 × (64 − 4) = 30 000 Pa.
+5¦A3¦The terminal velocity of a small drop is v. Eight such drops join into one. Its terminal velocity is¦4v¦2v¦8v¦v¦Volume × 8 means radius × 2, and terminal velocity goes as r²: 2² = 4.
+5¦C2¦Two boats move side by side close to each other. They are drawn together, because the water between them¦moves faster and has less pressure¦moves slower and has less pressure¦is colder¦is deeper¦By Bernoulli's principle the fast water between the boats has a lower pressure than the water outside.
+6¦A3¦A mass on a spring moves with an amplitude A. At a displacement of A/2 its kinetic energy is what part of the total energy?¦3/4¦1/2¦1/4¦2/3¦P.E. = ½k(A/2)² is 1/4 of the total, so K.E. is 3/4.
+6¦A3¦A pendulum has a period of 2 s on the Earth. On a planet where g is one fourth, its period is¦4 s¦1 s¦8 s¦2 s¦T = 2π√(l/g). With g/4 the period is √4 = 2 times.
+6¦A3¦A string 1 m long, fixed at both ends, vibrates in three loops at 150 Hz. The speed of the waves is¦100 m/s¦50 m/s¦150 m/s¦450 m/s¦λ = 2L/3 = 0.667 m, and v = fλ = 150 × 0.667 = 100 m/s.
+6¦A3¦A train whistle of 640 Hz comes towards a listener at 20 m/s (speed of sound 340 m/s). He hears¦680 Hz¦604 Hz¦640 Hz¦660 Hz¦f′ = f v/(v − u) = 640 × 340/320 = 680 Hz.
+6¦A2¦Two tuning forks of 256 Hz and 260 Hz sound together. The beats heard in 5 s are¦20¦4¦5¦516¦The beat frequency is 260 − 256 = 4 a second, so 20 in 5 s.
+7¦A3¦A heat engine works between 500 K and 300 K. In each cycle it takes in 1000 J. The most work it can do is¦400 J¦600 J¦300 J¦1000 J¦Efficiency = 1 − 300/500 = 0.4, so the work is at most 400 J.
+7¦A3¦One mole of an ideal gas is heated by 10 K at constant pressure. The work it does is (R = 8.3 J/mol K)¦83 J¦0 J¦125 J¦208 J¦W = PΔV = RΔT = 8.3 × 10 = 83 J.
+7¦C3¦A gas expands freely into an empty space, with no heat going in or out. Its internal energy¦stays the same¦rises¦falls to zero¦doubles¦There is nothing to push, so W = 0, and Q = 0 as well. Hence ΔU = 0.
+8¦A3¦Charges of +4 µC and +1 µC are 30 cm apart. The field is zero at a point between them whose distance from the +4 µC charge is¦20 cm¦10 cm¦15 cm¦24 cm¦4/x² = 1/(30 − x)², so x = 2(30 − x) and x = 20 cm.
+8¦A2¦Three capacitors of 6 µF are joined in series and the set is put across 12 V. The charge on each is¦24 µC¦72 µC¦8 µC¦216 µC¦C = 6/3 = 2 µF, and Q = 2 × 12 = 24 µC. In series each has the same charge.
+8¦C3¦A charged capacitor is taken off the battery and its plates are pulled apart. The energy stored¦rises¦falls¦stays the same¦becomes zero¦Q is fixed and C falls, so Q²/2C rises. The extra energy is the work done in pulling the plates.
+8¦A3¦An electron is accelerated from rest through 500 V. Its kinetic energy is¦500 eV¦500 J¦1.6 × 10⁻¹⁹ J¦250 eV¦K.E. = eV = 500 eV, which is 8 × 10⁻¹⁷ J.
+9¦A3¦Two lamps of 100 W and 60 W, both made for 220 V, are joined in series to 220 V. The brighter one is¦the 60 W lamp¦the 100 W lamp¦both the same¦neither, for both stay dark¦R = V²/P, so the 60 W lamp has more resistance. In series the current is the same, and I²R is larger in it.
+9¦A3¦A cell of e.m.f. 1.5 V gives 0.5 A through a resistor of 2.5 Ω. Its internal resistance is¦0.5 Ω¦1 Ω¦3 Ω¦0.25 Ω¦Total R = 1.5 ÷ 0.5 = 3 Ω, so r = 3 − 2.5 = 0.5 Ω.
+9¦A2¦Resistors of 3 Ω, 6 Ω and 2 Ω are joined in parallel. The total resistance is¦1 Ω¦11 Ω¦3.7 Ω¦2 Ω¦1/R = 1/3 + 1/6 + 1/2 = 1.
+9¦A3¦A wire of resistance 12 Ω is bent into a circle. The resistance between the two ends of a diameter is¦3 Ω¦6 Ω¦12 Ω¦24 Ω¦Two halves of 6 Ω are in parallel: 6/2 = 3 Ω.
+10¦A3¦A proton and an alpha particle enter the same magnetic field at right angles with the same speed. The ratio of the radii of their paths (proton : alpha) is¦1 : 2¦2 : 1¦1 : 1¦1 : 4¦r = mv/qB. The alpha has 4 times the mass and 2 times the charge, so its radius is twice as large.
+10¦A2¦A wire 0.5 m long carries 4 A at 30° to a field of 0.2 T. The force on it is¦0.2 N¦0.4 N¦0.35 N¦0.8 N¦F = BIL sin θ = 0.2 × 4 × 0.5 × 0.5 = 0.2 N.
+10¦C3¦An electron moves straight through crossed electric and magnetic fields. When its speed is raised, it bends towards the side of the¦magnetic force¦electric force¦gravity¦neither, it goes straight¦qvB grows with speed and qE does not, so the magnetic force wins.
+11¦A3¦A rod 0.5 m long moves at 4 m/s at right angles to a field of 0.3 T, and its circuit has 2 Ω. The current is¦0.3 A¦0.6 A¦1.2 A¦0.15 A¦ε = BLv = 0.3 × 0.5 × 4 = 0.6 V, and I = 0.6 ÷ 2 = 0.3 A.
+11¦A3¦The current in a coil of 0.5 H falls from 4 A to zero in 0.1 s. The e.m.f. induced is¦20 V¦2 V¦0.2 V¦200 V¦ε = L ΔI/Δt = 0.5 × 4 ÷ 0.1 = 20 V.
+11¦C2¦A magnet falls through a copper ring. While it comes near and while it leaves, the ring¦always works against its motion¦always helps its motion¦helps, then opposes¦has no effect¦By Lenz's law the ring pushes it away as it comes and pulls it back as it goes.
+12¦A3¦An alternating voltage is V = 311 sin 314t. Its frequency and r.m.s. value are¦50 Hz, 220 V¦314 Hz, 311 V¦50 Hz, 311 V¦100 Hz, 220 V¦2πf = 314 gives f = 50 Hz, and 311/√2 = 220 V.
+12¦A3¦In a series circuit R = 30 Ω, X_L = 80 Ω and X_C = 40 Ω. The impedance is¦50 Ω¦150 Ω¦70 Ω¦30 Ω¦Z = √(30² + (80 − 40)²) = √2500 = 50 Ω.
+12¦C3¦At resonance a series RLC circuit has¦its largest current, in phase with the voltage¦its smallest current¦no resistance at all¦the current ahead by 90°¦X_L = X_C cancel each other, so only R is left and the current is at its largest.
+13¦C2¦A transistor works as an amplifier when its emitter–base and collector–base junctions are¦forward and reverse biased¦both forward biased¦both reverse biased¦reverse and forward biased¦The forward-biased emitter sends carriers, and the reverse-biased collector gathers them.
+13¦A2¦In a transistor the base current is 0.05 mA and the collector current 5 mA. The current gain β is¦100¦0.01¦250¦5.05¦β = I_C/I_B = 5 ÷ 0.05 = 100.
+13¦C2¦The output of a NAND gate is 0 only when¦both inputs are 1¦both inputs are 0¦one input is 1¦the inputs are different¦NAND is the opposite of AND, and AND gives 1 only when both inputs are 1.
+14¦A3¦Light of photon energy 5 eV falls on a metal whose work function is 3 eV. The stopping voltage is¦2 V¦8 V¦5 V¦3 V¦The largest kinetic energy is 5 − 3 = 2 eV, so 2 V stops the electrons.
+14¦C3¦In the photoelectric effect the light is made twice as strong at the same frequency. What changes?¦The number of electrons set free each second¦The largest energy of the electrons¦The work function¦The threshold frequency¦More photons free more electrons, but each photon still carries the same energy hf.
+15¦A3¦An electron of hydrogen falls from n = 3 to n = 2 (energies −1.51 eV and −3.40 eV). The photon carries¦1.89 eV¦4.91 eV¦3.40 eV¦1.51 eV¦E = −1.51 − (−3.40) = 1.89 eV. This is the red line of the Balmer series.
+15¦A2¦The number of different lines possible when many hydrogen atoms fall from n = 4 to the ground state is¦6¦3¦4¦10¦n(n − 1)/2 = 4 × 3/2 = 6.
+16¦A3¦A sample has 800 undecayed nuclei, and 100 after 15 days. The half-life is¦5 days¦3 days¦7.5 days¦1.9 days¦800 → 400 → 200 → 100 is three half-lives in 15 days.
+16¦A3¦²³⁸₉₂U changes by one alpha and two beta-minus decays. The nucleus left is¦²³⁴₉₂U¦²³⁴₉₀Th¦²³⁴₉₁Pa¦²³⁸₉₀Th¦Alpha: A − 4, Z − 2. Two beta: Z + 2. So A = 234 and Z = 92, an isotope of uranium.
+16¦A3¦In a nuclear reaction 0.002 u of mass disappears. The energy set free is about (1 u = 931 MeV)¦1.86 MeV¦0.93 MeV¦931 MeV¦18.6 MeV¦0.002 × 931 = 1.86 MeV.

@@ -1,1 +1,98 @@
-{"_": "Past questions that speak of a picture which our copy does not have. missing: cannot be answered without it, so it is shown but left out of the timed test. ok: read on 29 December 2026 and can be answered from the words alone. qa_check.py stops the build when a question speaks of a picture, describes none in [brackets] and is in neither list.", "missing": {"punjab-2016": [32, 69, 169], "punjab-2014": [3, 16, 23, 25, 26, 43, 63], "punjab-2013": [15, 27, 29], "punjab-2011": [15, 27, 30, 34, 64], "punjab-2017-retake": [47], "sindh-2018": [33, 87], "kp-2019": [179], "balochistan-2017": [85], "balochistan-2013": [71, 73], "balochistan-2009": [50, 51, 52, 53], "nums-2024": [9]}, "ok": {"punjab-2014": [6, 31, 42, 64, 93], "punjab-2013": [57, 190, 200], "punjab-2011": [6, 29], "sindh-2019": [122], "kp-2013": [168], "balochistan-2019": [62], "balochistan-2013": [11, 17, 98], "balochistan-2004": [42], "nums-2024": [42]}}
+{
+ "_": "Past questions that speak of a picture which our copy does not have. missing: cannot be answered without it, so it is shown but left out of the timed test. ok: read on 29 December 2026 and can be answered from the words alone. qa_check.py stops the build when a question speaks of a picture, describes none in [brackets] and is in neither list.",
+ "missing": {
+  "punjab-2016": [
+   32,
+   69,
+   169
+  ],
+  "punjab-2014": [
+   3,
+   16,
+   23,
+   25,
+   26,
+   43,
+   63
+  ],
+  "punjab-2013": [
+   15,
+   27,
+   29
+  ],
+  "punjab-2011": [
+   15,
+   27,
+   30,
+   34,
+   64
+  ],
+  "punjab-2017-retake": [
+   47
+  ],
+  "sindh-2018": [
+   33,
+   87
+  ],
+  "kp-2019": [
+   179
+  ],
+  "balochistan-2017": [
+   85
+  ],
+  "balochistan-2013": [
+   71,
+   73
+  ],
+  "balochistan-2009": [
+   50,
+   51,
+   52,
+   53
+  ],
+  "nums-2024": [
+   9
+  ],
+  "national-2020": [
+   44
+  ]
+ },
+ "ok": {
+  "punjab-2014": [
+   6,
+   31,
+   42,
+   64,
+   93
+  ],
+  "punjab-2013": [
+   57,
+   190,
+   200
+  ],
+  "punjab-2011": [
+   6,
+   29
+  ],
+  "sindh-2019": [
+   122
+  ],
+  "kp-2013": [
+   168
+  ],
+  "balochistan-2019": [
+   62
+  ],
+  "balochistan-2013": [
+   11,
+   17,
+   98
+  ],
+  "balochistan-2004": [
+   42
+  ],
+  "nums-2024": [
+   42
+  ]
+ }
+}

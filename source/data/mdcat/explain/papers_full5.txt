@@ -1,0 +1,58 @@
+nu25.6|C2|The decay constant λ is the chance that a nucleus decays in one second. A small λ means a long half-life and a more stable element.
+nu25.11|R2|The Punjab textbook's table gives copper 1.54 × 10⁻⁸ Ω m at 0 °C.
+nu25.14|C1|When the source comes nearer, the waves are squeezed and look bluer. A star moving away shows a red shift.
+nu25.19|A1|K.E. = ½mv², so 2v gives 4 times the energy.
+nu25.26|C2|Tangential acceleration is along the tangent, and the radius is at right angles to the tangent.
+nu25.39|R1|Absolute zero is 0 K = −273.15 °C.
+nu25.43|R2|For 2O₃ ⇌ 3O₂ at 25 °C the textbook gives Kc = 10⁵⁵. So ozone changes almost completely into oxygen.
+nu25.46|C2|Radioactive decay goes on by itself. Marble needs strong heat, paper must be lit, and N₂ and O₂ need a spark.
+nu25.47|R1|Burning methane gives about 890 kJ per mole. Dry ice takes in heat when it sublimes.
+nu25.53|R2|The Punjab textbook says that both aldehydes polymerize in dilute H₂SO₄, to metaformaldehyde and paraldehyde.
+nu25.81|C3|When the verb is left out in the second part, a comma takes its place: "Hamza, a watch". A semicolon joins the two parts.
+nu25.89|C2|Adjectives go number, opinion, age, origin: two beautiful, young, British girls.
+nu25.91|C1|The first word is a capital, the comma is inside the marks, and "said" and "and" are small because the sentence goes on.
+nu25.93|C1|"Stationary" means not moving; "stationery" means paper and pens.
+nu25.96|C2|The active site can change its shape a little, so the enzyme can work on related substrates.
+nu25.101|R1|Lipase works best in the alkaline small intestine and pepsin in the acid stomach.
+nu25.102|R2|Special creation rests on belief and inspiration, while evolution rests on observed change.
+nu25.107|C1|Only a mutation makes a new allele. Genetic drift usually reduces variation.
+nu25.109|C1|Lymph has no red cells and few large proteins. CO₂, glucose and water are in both.
+nu25.112|R1|Mast cells and basophils release histamine, which widens the vessels. Heparin stops clotting.
+nu25.114|R2|Collagen and elastic fibres support the thin wall of the alveoli.
+nu25.121|C1|The pituitary makes FSH and LH. Without them the egg does not ripen or leave the ovary.
+nu25.124|R1|The H-zone is the middle of the A-band, where actin does not reach, so it has only myosin.
+nu25.135|R3|K⁺ is about 30 times more concentrated inside and Na⁺ about 10 times more outside, the work of the sodium–potassium pump.
+nu25.137|R1|The Punjab textbook names the hypothalamus, amygdala and hippocampus as the limbic system, the seat of feeling and memory.
+nu25.143|R1|The octopus can solve puzzles and remember them, better than other invertebrates.
+nu25.144|C2|The jointed exoskeleton protects, stops drying and allows many kinds of limbs, so arthropods live almost everywhere.
+nu25.146|R2|The pores of a porcelain filter hold back bacteria (about 1000 nm) but let viruses pass.
+nu25.147|R1|The enzyme copies viral single-stranded RNA into DNA and then makes the second strand.
+nu26.9|R1|The electron transport chain pumps H⁺ from the matrix into the space between the membranes. The protons return through ATP synthase.
+nu26.14|R2|In the textbook table carbohydrates are 3% of a bacterial cell and 4% of a mammalian cell.
+nu26.18|R1|Glycerol with fatty acids gives acylglycerols, such as triglycerides, and water.
+nu26.20|C2|The main work of mitochondria is cellular respiration. Removing amino groups is described as work of the liver, so this pair does not match; the other three are textbook functions.
+nu26.22|C2|Proteins made on the rough ER pass through the smooth ER to the Golgi complex, which packs them for export.
+nu26.32|C2|The interneuron passes the impulse across a synapse to the dendrites of the motor neuron and on to its cell body.
+nu26.33|R1|The spiny anteater lays eggs like a reptile but has hair and feeds its young with milk.
+nu26.35|C2|Many medicines, such as sulphonamides, compete with the natural substrate for the active site.
+nu26.38|C1|Industrial waste gases and acids lower the pH of water, and enzymes of plants work badly in it.
+nu26.39|R1|All flowers are built from the same four parts, which points to one ancestor.
+nu26.40|C1|Mountains and seas, climate, and food or enemies can all stop a species from spreading.
+nu26.42|C1|The survivors have useful alleles and pass them on, so these alleles become more common.
+nu26.43|R2|From outside to inside: connective tissue, smooth muscle, elastic tissue and the endothelium.
+nu26.44|R1|The cells of the epidermis are packed closely, so germs and water do not pass easily.
+nu26.47|C2|Ca²⁺ joins troponin, tropomyosin moves aside, and the myosin head can attach to actin.
+nu26.50|R2|Nitrofurans are given to patients. Hydrogen peroxide is an antiseptic, and hypochlorite a disinfectant.
+nu26.53|C2|Bicarbonate is changed back to CO₂ in red cells; it leaves through the capillary wall into the alveoli.
+nu26.57|C2|Positive rays are ions of the gas in the tube. Their mass depends on the nuclei of that gas, so e/m changes from gas to gas.
+nu26.77|R2|Potassium has a density of 0.86 g/cm³ and floats. Rubidium (1.53) and caesium (1.87) sink.
+nu26.81|R1|An amide has –CO–NH₂: the –OH of the acid is replaced by –NH₂.
+nu26.85|C2|Polyethene of low density is made at about 400 °C and high pressure; only the first option has this temperature.
+nu26.91|R1|Benzene with two neighbouring –COOH groups is phthalic acid.
+nu26.95|C2|The four chains are held by salt bridges, hydrogen bonds and hydrophobic interactions. Peptide bonds act inside one chain.
+nu26.98|C3|By Newton's third law the ball and the Earth pull each other with equal force. The Earth has far more inertia, so it hardly moves, while the ball falls towards it.
+nu26.99|C1|No outside force acts, so momentum is conserved. Kinetic energy rises, because the chemical energy is released.
+nu26.100|C1|W = FS cos 180° = −FS. At 90° the work is zero.
+nu26.105|C2|tan θ = v²/rg, so a steep bank is needed for a high speed and a small radius.
+nu26.115|C1|Shaking does work on the tea. Its internal energy rises, and so do its temperature and the kinetic energy of its molecules.
+nu26.129|R1|A magnet and a coil move against each other when the ground shakes, and this induces an electric signal.

@@ -110,6 +110,7 @@ for n, L in _banks.items():
         if n != 'past papers' and _MM.FIGW.search(q[0]) and '[' not in q[0] and not (len(q) > 3 and isinstance(q[3], str) and q[3]): H('MDCAT question speaks of a picture that is not there: ' + where)
         if n in ('units', 'NUMS units') and len(q) > 3 and q[3] and not os.path.exists(os.path.join(PUB, 'assets/img/maths', q[3])): H('MDCAT picture file missing: ' + where)
 # (a past question that speaks of a picture must be in figs.json: mdcat_more.papers() stops the build)
+for m in _MM.paper_faults(_MM.papers(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'mdcat_papers.json'), encoding='utf-8')))): H('MDCAT past paper: ' + m)
 # separate banks: no question of one in another, not even reworded slightly
 _key = lambda q: _mq(q[0]) + '|' + _mq(q[1][q[2]])
 for x, y in (('PMDC mock', 'NUMS mock'), ('PMDC mock', 'diagnostic'), ('NUMS mock', 'diagnostic'), ('units', 'NUMS mock'), ('units', 'diagnostic'), ('sample papers', 'NUMS mock'), ('sample papers', 'diagnostic'), ('sample papers', 'PMDC mock'), ('past papers', 'diagnostic')):
@@ -130,6 +131,12 @@ for n in ('PMDC mock', 'NUMS mock', 'diagnostic'):
         for b, q2 in ix[an]:
             if len(g) > 20 and len(g & b) / len(g | b) >= .8: H(f'MDCAT near repeat inside {n}: {q[0][:80]} / {q2[0][:80]}')
         ix[an].append((g, q))
+# the same idea in other words, options in another order or not (audit of 29 Dec 2026, item 6): one question per idea across the mocks, the diagnostic and the sample papers
+_all = [(n, q) for n in ('diagnostic', 'sample papers', 'NUMS mock', 'PMDC mock') for _, _, q in _banks[n]]
+for sc, i, j in _MM.repeats([(q[0], q[1][q[2]]) for _, q in _all]):
+    a, b = _all[i], _all[j]
+    if a[0] == b[0] == 'sample papers': continue        # real past questions; qa above stops exact repeats
+    H(f'MDCAT same idea twice ({sc}): {a[0]} | {a[1][0][:80]} / {b[0]} | {b[1][0][:80]}')
 # the official mix must be possible in every section of a full mock
 for f in ('exam-mdcat-mock-test', 'exam-mdcat-nums-mock-test'):
     d = json.load(open(DATA + f'/{f}.json', encoding='utf-8')); cum = e0 = h0 = 0

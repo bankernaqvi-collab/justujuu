@@ -1,0 +1,132 @@
+is25.9|R1|Starch in plants and glycogen in animals are stores of glucose. Cellulose is the one that builds structure.
+is25.14|C1|Calcium must come out of the sarcoplasmic reticulum first. Only then are the binding sites uncovered and cross-bridges formed.
+is25.16|C2|Recombinants of linked genes are few, so many offspring must be counted to see them.
+is25.17|R1|The insertion moves when the muscle contracts. The origin is on the bone that stays still.
+is25.18|R1|All of them are made from cholesterol, so they are steroids.
+is25.22|R1|The thalamus collects sensory messages and sends each to the right area of the cerebrum.
+is25.25|C1|Water takes in or gives out much heat with little change of temperature: high heat capacity.
+is25.28|R2|HIV has single-stranded RNA, which reverse transcriptase uses as a template to make DNA.
+is25.29|A2|In the oxidative phase each of the two triose molecules gives 2 ATP, so 4 are made. Two were spent before, which leaves a net gain of 2.
+is25.31|R2|Urea leaves the lower collecting duct and adds to the salts of the inner medulla.
+is25.32|R2|Rising oestrogen lowers FSH, and this is followed by the release of LH, which causes ovulation.
+is25.33|R2|Antiseptics stop or kill germs on living tissue. Disinfectants are for lifeless things.
+is25.36|R1|Helper T cells release cytokines that make B and T cells divide.
+is25.37|C1|Parathyroid hormone moves calcium from bone to blood. Too much calcium can form kidney stones.
+is25.39|R1|The vasa recta run beside the long loops of Henle and help to keep the medulla salty.
+is25.43|R1|The Golgi apparatus sorts, changes and packs molecules into vesicles.
+is25.44|C1|After menopause the ovaries stop making eggs and nearly all of their oestrogen.
+is25.50|R2|The CFTR protein is a chloride channel. When it is faulty, salt and water do not move properly, and mucus becomes thick: cystic fibrosis.
+is25.53|C1|Helper T cells start both the antibody and the cell-mediated response, so a lack of them weakens specific immunity.
+is25.54|R1|T cells mature in the thymus, which also makes the hormone thymosin.
+is25.61|R1|Putting a normal gene into a patient's cells is gene therapy. DNA fingerprinting identifies people.
+is25.63|R1|"Arthro-" means joint: arthritis is inflammation of the joints.
+is25.66|R1|The substrate binds at the active site. Regulators bind at the allosteric site.
+is25.67|R1|Cellulose of plant cell walls is the raw material of paper, and we cannot digest it, so it is fibre in food.
+is25.68|C1|Smooth endoplasmic reticulum makes oils, phospholipids and steroids.
+is25.69|R1|Efferent, or motor, neurons carry the order from the centre to the muscle.
+is25.70|R1|Rods work in dim light, and cones give colour. The other three are skin receptors.
+is25.71|R1|The hard palate is the bony front part of the roof of the mouth. The soft palate behind it is muscular.
+is25.73|C1|Smells reach the nose as gas in the air and then dissolve in the mucus.
+is25.74|R1|Neurosecretory cells, as in the hypothalamus, are neurons that release hormones into the blood.
+is25.75|R2|August Weismann cut the tails of mice for many generations, yet the young were always born with tails.
+is25.78|R1|In Koshland's model the active site changes its shape a little to fit the substrate.
+is25.79|R2|Penicillin blocks the enzyme that links the bacterial cell wall. Sulphonamides block the making of folic acid.
+is25.81|R1|In ice each molecule is held at a distance by four hydrogen bonds, so there is empty space and lower density.
+is25.88|C2|The more s-character an orbital has, the shorter and stronger its bond: sp (50%) > sp² > sp³.
+is25.91|C2|The pi bond opens and the carbon forms four sigma bonds, so sp² becomes sp³.
+is25.94|A2|2(+1) + 4x + 13(−2) = 0 gives 4x = 24 and x = +6. Water adds nothing.
+is25.95|C2|Large molecules must hit at the right part, so orientation matters for them. At low pressure collisions are few, and their number matters more.
+is25.97|R1|CHCl₃ is methane with three chlorine atoms: trichloromethane.
+is25.98|C2|Only terminal alkynes, with H on the triple bond, give the red copper salt. 1-Butyne is terminal.
+is25.99|R1|Glass is amorphous: its particles have no regular pattern.
+is25.102|C3|Friedel–Crafts reaction first gives toluene. Then Cl₂ with FeCl₃ puts chlorine on the ring at the ortho position. In sunlight chlorine would enter the side chain.
+is25.104|C1|Products stand on top with their numbers as powers, so C has the number 2: A + B ⇌ 2C.
+is25.106|A3|Five ring bonds, two C=O and two C–H bonds give 9 sigma. Two C=O and one C=C give 3 pi.
+is25.108|C2|By Markovnikov's rule both chlorine atoms go to the middle carbon: 2,2-dichloropropane.
+is25.110|A2|In CH₃OH: x + 4 − 2 = 0, x = −2. In HCOOH: x + 2 − 4 = 0, x = +2.
+is25.111|C1|Heat is taken in, so the products have more enthalpy than the reactants.
+is25.112|C2|In Z the carbon with chlorine is joined to three other carbons. In W it is joined to two, and in X and Y to one.
+is25.114|C3|A lower pressure favours the side with more moles of gas. In 4Q ⇌ T + S the left side has more (4 against 2), so it moves backward.
+is25.116|C1|PV is constant at a fixed temperature, so P against V is a hyperbola. P against 1/V is a straight line.
+is25.118|R1|A strong base removes two molecules of HX and leaves a triple bond.
+is25.120|C2|K⁺ is larger than Li⁺ and carries less charge than Ca²⁺, so its lattice energy is lower. Glucose is not ionic.
+is25.124|R1|Order is the power of the concentration in the rate equation, found by experiment.
+is25.140|C2|With current on the y-axis, slope = I/V = 1/R. A steep line means a small resistance.
+is25.143|R1|If the velocity changes by unequal amounts in equal times, the acceleration is variable.
+is25.144|A1|V = IR = 2 × 10 = 20 V.
+is25.145|R1|A photon has energy hf but no rest mass and no charge, and it moves at the speed of light.
+is25.146|R1|In forward bias the barrier falls, and majority carriers cross the junction.
+is25.147|A1|Two loops in 2 m means each loop is 1 m, and a loop is the distance between two nodes.
+is25.152|A1|2 × 3 = (2 + 1)v, so v = 2 m/s.
+is25.155|A1|f = 20 ÷ 2 = 10 Hz, and λ = v/f = 5 ÷ 10 = 0.5 m.
+is25.156|C2|Ohm × farad = (V/A) × (C/V) = C/A = second. RC is the time constant.
+is25.158|R2|Small rotations add in any order, as vectors do. Large rotations do not. The unit is the radian.
+is25.164|C2|"What we make it" is a clause that cannot stand alone, so the sentence is complex.
+is25.167|C2|Here "approach" means the way people see and understand a situation, so "comprehend" is the nearest.
+is25.170|C2|The phrase is the subject of "gives", so it does the work of a noun.
+is25.172|C2|People can protect themselves only when they know of the danger, so telling them comes first. The other steps take more time.
+is25.174|A1|Double and add 1: 31 × 2 + 1 = 63.
+is25.175|C2|EORGNSU has the same seven letters as SURGEON, so the sum does not change.
+is25.177|A2|The first letters Z, W, T, Q go back three places each: N. The second letters X, U, R, O also go back three: L.
+is26.2|R1|Memories are stored in the cerebral cortex. The hippocampus helps to form them.
+is26.6|R1|Enzymes are globular proteins, and globular proteins dissolve in water. Fibrous proteins do not.
+is26.17|R1|Menopause is the end of the monthly cycles. Menarche is their beginning.
+is26.20|R1|T-tubules carry the impulse from the sarcolemma to the sarcoplasmic reticulum.
+is26.25|R1|Osteoclasts dissolve bone, and osteoblasts build it.
+is26.27|A1|RR gives only R and rr only r, so all offspring are Rr.
+is26.28|R1|In haemophilia a clotting factor is missing, so bleeding goes on for long.
+is26.29|C1|A father gives his Y chromosome only to his sons.
+is26.31|R1|Homologous chromosomes pair up in prophase I and exchange pieces.
+is26.32|C2|Each bivalent lines up independently of the others, so maternal and paternal chromosomes mix in many ways.
+is26.35|C1|The pulmonary artery carries deoxygenated blood to the lungs, so the word "all" makes C wrong.
+is26.36|R1|The bicuspid and tricuspid valves open to let blood from the atria into the ventricles.
+is26.38|R1|The bicuspid valve is on the left side and the tricuspid on the right.
+is26.40|R1|The variable region at the tips of the antibody fits the antigen.
+is26.41|R1|All antibodies of one class have the same amino acids in the constant region.
+is26.42|R1|At the first meeting the body needs days to make a few antibodies. Memory cells make the second response fast and strong.
+is26.45|R2|Intercostal muscles are striated and can be controlled, so they are skeletal muscles.
+is26.48|R1|HCl changes pepsinogen into pepsin, and pepsin then changes more of it.
+is26.51|R1|Chymotrypsin breaks proteins and polypeptides into smaller peptides.
+is26.58|R1|Aldosterone makes the kidney tubules take back Na⁺, and water follows.
+is26.59|R2|The glowing label shows under a fluorescence microscope where the antibody has bound.
+is26.62|R1|A bacteriophage such as T4 has a head and a tail, like a tadpole.
+is26.65|R1|Oxidation is loss of electrons or hydrogen, or gain of oxygen.
+is26.71|C2|Hydrogen bonds hold polar groups, and water pushes non-polar parts together. Both keep proteins and membranes in shape.
+is26.74|C1|Proteins, lipids and carbohydrates build the body, and nucleic acids carry its information.
+is26.75|R1|The –COOH end of one amino acid joins the –NH₂ end of the next, and water is lost.
+is26.77|R2|The 30 nm fibre forms loops, and this gives a fibre of about 300 nm before the full chromosome of metaphase.
+is26.80|C1|Secretions are finished and packed in the Golgi complex, so secretory cells have many.
+is26.94|A1|H–C≡C–H: two C–H bonds and one C–C bond are sigma, and two bonds are pi.
+is26.95|C1|In CH₃Cl the C–Cl dipole is not cancelled. The other molecules are symmetrical.
+is26.97|R1|2Na + 2H₂O → 2NaOH + H₂.
+is26.99|R2|Stereoisomers that are not mirror images are diastereomers. Mirror images are enantiomers.
+is26.100|R1|Light splits Cl₂ into two Cl radicals, and this is the initiation step. CH₃ radicals appear later.
+is26.107|C2|1-Butyne has H on the triple bond and gives a white precipitate with ammoniacal silver nitrate. 2-Butyne gives none.
+is26.110|C2|The nitro group pulls electrons and makes the phenoxide ion more stable. –CH₃ and –NH₂ push electrons and lower the acidity.
+is26.111|C2|A tertiary alcohol reacts at once. 2-Methyl-2-butanol is tertiary, 2-butanol secondary and 1-propanol primary.
+is26.113|C3|Alcohols are weak nucleophiles, so an acid must first make the carbonyl carbon more positive. HCN, NaHSO₃ and Grignard reagents are used with a base or no acid.
+is26.115|R1|CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.
+is26.118|R1|Δ over the arrow means that heat is supplied.
+is26.119|A1|M = 122 g/mol, so 244 g = 2 mol = 2 × 6.02 × 10²³ ≈ 1.2 × 10²⁴ molecules.
+is26.120|R1|The two spin states are equally likely.
+is26.123|A2|f = c × wave number = 3 × 10⁸ × 1.5 × 10¹⁰ = 4.5 × 10¹⁸ Hz.
+is26.124|A1|For n = 1, PV = RT, so PV/RT = 1.
+is26.125|A2|1 mol ÷ 22.4 dm³ = 0.045 mol dm⁻³, nearest to 0.04.
+is26.138|C1|At constant volume ΔV = 0, so W = PΔV = 0. All the heat raises the internal energy.
+is26.140|A2|10⁶ Ω × 10⁻¹² F = 10⁻⁶ s, a microsecond.
+is26.142|C1|ρ = RA/L, so the unit is Ω m²/m = Ω m.
+is26.143|C1|Resistivity depends on the material and temperature. Only the resistance changes with the diameter.
+is26.145|R1|Weight is a force and points to the centre of the Earth. Pressure, temperature and work are scalars.
+is26.147|C1|AB sin 0° = 0.
+is26.148|C1|The only acceleration is g, constant and downwards. At the top the horizontal velocity remains.
+is26.149|A1|a = (5 − 10)/5 = −1 m/s², so F = 5 × 1 = 5 N against the motion.
+is26.150|C1|The body tends to keep moving when the bus stops. This is inertia, Newton's first law.
+is26.152|C1|P = Fv cos 0° = Fv, which is positive.
+is26.153|C1|Φ = B·A is a dot product, and a dot product is a scalar.
+is26.155|R1|Lenz's law tells the direction: the induced current opposes the change that makes it.
+is26.159|C1|ΔE = hf, so ΔE/f = h, Planck's constant.
+is26.163|C1|The quotation starts with a capital letter, and the comma stands inside the marks before "said".
+is26.170|R1|"Reluctance" is being unwilling, close to "hesitation".
+is26.171|R1|The comparison uses "like", so it is a simile.
+is26.178|C1|A positive outlook makes people kinder to others, so mutual respect grows. The other options are negative.
+is26.180|A3|Eman's number must divide by 4 and by 5. If Khadijah has k, Eman has 5k, so k must divide by 4. The first such number above 40 is 44: 5 × 44 = 220.

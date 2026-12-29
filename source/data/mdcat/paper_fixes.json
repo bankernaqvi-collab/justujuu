@@ -58,5 +58,40 @@
    "q": "If 5 is subtracted from 30, what will be the square root of the remaining?"
   },
   "147": {}
+ },
+ "balochistan-2025": {
+  "149": {
+   "o": [
+    "10³⁶",
+    "10⁻³⁶",
+    "10⁻¹⁵",
+    "10¹²"
+   ]
+  }
+ },
+ "punjab-2014": {
+  "69": {
+   "o": [
+    "H₂SO₄(aq) + H₂O(l) ⇌ 2H⁺ + SO₄²⁻",
+    "H₂SO₄(aq) + H₂O(l) ⇌ H⁺(aq) + HSO₄⁻",
+    "H₂SO₄(aq) + H₂O(l) ⇌ 2H⁺ + SO₄²⁻",
+    "H₂SO₄(aq) + H₂O(l) ⇌ H₃O⁺ + SO₄²⁻"
+   ]
+  }
+ },
+ "kp-2015": {
+  "149": {
+   "o": [
+    "of magnitude B/E and parallel to B",
+    "of magnitude E/B and parallel to B",
+    "of magnitude B/E and perpendicular to both E and B",
+    "of magnitude E/B and perpendicular to both E and B"
+   ]
+  }
+ },
+ "national-2020": {
+  "44": {
+   "q": "IUPAC name of the compound (structure not shown in our copy) is:"
+  }
  }
 }

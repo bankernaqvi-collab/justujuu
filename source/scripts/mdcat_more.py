@@ -6,14 +6,14 @@ The parsers that made those two files need the owner's originals, so nothing her
   paper_fixes.json       typing slips in our copies of the papers; key_fixes.json: corrected answers ('-' = no single right answer)
   bank/*.txt             new Justujuu questions: unit¦type+level¦stem¦RIGHT¦wrong¦wrong¦wrong¦explanation  (right answer first; the build spreads it)
   nums/notes.txt, nums/q_*.txt    the subject 'MDCAT NUMS Extra' (what NUMS asks and PMDC does not; exclusive practice; Paper II)
-  extra/units.txt        per unit: x|wrong idea|right idea, s|problem|solution, t|title|head;head|cell;cell
+  extra/units.txt        per unit: x|wrong idea|right idea, s|problem|solution, t|title|head;head|cell;cell, f|diagram file|caption (mdcat_figs.py)
   extra/quick.txt        revision sheets for English and Logical Reasoning
   sample_picks.json      the six sample papers, fixed: [paper, subject, slug, number]
   diag/<subject>.txt     the diagnostic bank: three questions a unit, one for each version (A, B, C); used nowhere else on the site
   figs.json              past questions whose picture our copy lacks
   outcomes.txt           every PMDC and NUMS outcome with words that must appear in our notes (check in mdcat_pages.py)
 Type letters: R recall, C understanding of a concept, A application. Levels 1 easy, 2 moderate, 3 difficult."""
-import collections, glob, html as H, json, os, re
+import collections, glob, html as H, json, math, os, re
 
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'mdcat')
 AB = {'B': 'Biology', 'C': 'Chemistry', 'P': 'Physics', 'E': 'English', 'L': 'Logical Reasoning'}
@@ -70,6 +70,41 @@ def markup(t):
     return '\n'.join(out)
 
 
+# ---------- the same question in other words ----------
+# Two questions ask the same thing when their stems share most of their important words (rare words count more), the right answers
+# agree and the numbers are the same. The order of the options and small words do not matter. qa_check.py uses the same test.
+_SW = set('a an the of in on to is are was were be been by for with from and or as at it its this that these those which what who whom whose when where how why following one called known name correct statement given does do did has have had not can will would may into than then there their they them his her he she you your we our if true best most main mainly option choose select identify during between each other some any all only both also such per about same'.split())
+_GR = str.maketrans({'μ': 'µ'})
+
+
+def words(t):
+    out = []
+    for w in re.findall(r'[a-z0-9²³⁰-⁹₀-₉⁺⁻]+', re.sub(r'<[^>]+>', '', str(t).translate(_GR).lower())):
+        if w in _SW: continue
+        for x in ('ations', 'ation', 'ings', 'ing', 'ies', 'ied', 'ers', 'es', 'ed', 'ly', 's'):
+            if w.endswith(x) and len(w) - len(x) >= 4: w = w[:-len(x)]; break
+        out.append(w)
+    return frozenset(out)
+
+
+def repeats(Q, cut=.55):
+    """Q: [(stem, right answer), ...] -> [(score, earlier index, later index)] of questions that ask the same thing."""
+    T = [(words(q), words(a)) for q, a in Q]; df = collections.Counter(w for s, a in T for w in s | a); n = len(T) + 1
+    w = {k: math.log(n / v) ** 2 for k, v in df.items()}; size = lambda s: math.sqrt(sum(w[t] for t in s)) or 1
+    nums = [re.findall(r'\d+\.?\d*', q) for q, _ in Q]; ix = collections.defaultdict(list); R = []
+    for i, (s, a) in enumerate(T):
+        c = collections.Counter()
+        for t in s:
+            for j in ix[t]: c[j] += w[t]
+            ix[t].append(i)
+        if len(s) < 3: continue
+        for j, v in c.items():
+            if nums[i] != nums[j]: continue
+            b = T[j][1]; ca = sum(w[t] for t in a & b) / (size(a) * size(b))
+            if ca >= .6 and v / (size(s) * size(T[j][0])) >= .55 and ca * v / (size(s) * size(T[j][0])) >= cut: R.append((round(ca * v / (size(s) * size(T[j][0])), 2), j, i))
+    return sorted(R, reverse=True)
+
+
 # ---------- unit questions, notes and the NUMS subject ----------
 def units(MD):
     """Lay the audit's explanations, tags, new questions and note sections over MD (mdcat.json); return the NUMS subject."""
@@ -99,6 +134,7 @@ def units(MD):
         if sv: add += '<h3>Solved step by step</h3>' + ''.join(f'<p><strong>{inline(q)}</strong></p><p>{inline(a)}</p>' for _, q, a in sv)
         ms = [x[1:] for x in X if x[0] == 'x']
         if ms: add += '<h3>Common misconceptions</h3>' + table([['Many students think', 'In fact']] + ms)
+        add = ''.join(markup(f'!|{x[1]}|{x[2]}') for x in X if x[0] == 'f') + add
         u = U[k]; i = u['notes'].rfind('<h2>References</h2>'); assert i > 0, k
         u['notes'] = u['notes'][:i] + add + '\n' + u['notes'][i:]
     qk = dict((b.split('\n', 1)[0].strip(), b.split('\n', 1)[1]) for b in re.split(r'^#(?=\w)', rd('extra', 'quick.txt'), flags=re.M)[1:])
@@ -116,6 +152,20 @@ def units(MD):
         for l in rd('nums', f + '.txt').strip().split('\n'):
             n, q = bank_line(l, f); un[n - 1 + sh]['qs'].append(q)
     for q in un[9]['qs']: q['local'] = True
+    # one idea, one question: the diagnostic and the sample papers come first, then NUMS, then the units (audit of 29 Dec 2026, item 6)
+    first = [(q['q'], q['o'][q['a']]) for v in diag(MD) for L in v.values() for _, q in L]
+    pk = {(x[2], x[3]) for x in js('sample_picks.json')}
+    for p in json.load(open(os.path.join(D, '..', 'mdcat_papers.json'))):
+        first += [(q['q'], q['o'][q['a']]) for s in p['secs'] for q in s['qs'] if q['a'] >= 0 and ((p['slug'], q['n']) in pk or p['slug'] in ('nums-2025', 'nums-2026'))]
+    own = [(u, q) for u in un for q in u['qs']] + [(u, q) for s in MD for u in s['units'] for q in u['qs']]
+    away = {i for _, j, i in repeats(first + [(q['q'], q['o'][q['a']]) for _, q in own], .5) if i >= len(first)}
+    bad = {l.strip() for l in rd('drop.txt').split('\n') if l.strip()}; hit = set()
+    for i, (u, q) in enumerate(own):
+        if q['q'] in bad: hit.add(q['q']); away.add(i + len(first))
+    assert bad == hit, ('drop.txt: no such question', bad - hit)
+    gone = {id(own[i - len(first)][1]) for i in away}
+    for u in un + [u for s in MD for u in s['units']]: u['qs'] = [q for q in u['qs'] if id(q) not in gone]
+    print('mdcat: questions that asked the same thing as another, left out:', len(gone))
     return {'name': NUMS, 'quick': '', 'units': un}
 
 
@@ -151,8 +201,35 @@ _T = [(re.compile(r'(?<![\w-])' + re.escape(a) + r'(?!\w)', re.I), b) for a, b i
 
 
 NOTE = {
- 'punjab-2025': 'The paper had 180 questions. Question 112 cannot be read in our copy, so it is missing here: we do not make up a question. In questions 22 and 130 our copy prints one option twice, so you see it once.',
- 'sindh-2026': 'This paper is not complete, and it cannot be made complete honestly. The question paper was not given to candidates in 2026: they kept only a carbon copy of the answer sheet, and the university published answer keys without the questions. The questions here were remembered by candidates, so some of the 180 are missing, and those without an agreed answer are left out of the test.'}
+ 'punjab-2025': 'All 180 questions are here. In questions 22 and 130 the original paper itself prints one choice twice (“Cerebellum” and “9.8 m/s²”, each as two options), so there is no other fourth option to give, and you see the choice once.',
+ 'sindh-2026': 'This paper is not complete, and it cannot be made complete honestly. The question paper was not given to candidates in 2026: they kept only a carbon copy of the answer sheet, and the university published answer keys without the questions. The questions here were remembered by candidates, so some of the 180 are missing (nearly all of English and most of Logical Reasoning), and those without an agreed answer are left out of the test.'}
+
+
+# Papers whose every question carries an explanation: qa_check.py stops the build if one of them loses it. Add a paper here when its last explanation is written.
+EXPLAINED = ['punjab-2026', 'punjab-2025', 'sindh-2026', 'sindh-2025', 'kp-2026', 'kp-2025', 'balochistan-2026', 'balochistan-2025', 'islamabad-2026', 'islamabad-2025', 'nums-2026', 'nums-2025', 'punjab-2024', 'kp-2024']
+_JUNK = re.compile(r'not printed|illegible|glyph|not visible|x{5}|-{6}|Solvent Vapour|source scan', re.I)
+
+
+def paper_faults(PAP):
+    """What must never be published in a past paper (audit of 29 Dec 2026, items 2, 3, 4 and 12): a list of messages, empty when all is well."""
+    F = []
+    for p in PAP:
+        Q = [q for s in p['secs'] for q in s['qs']]; ns = [q['n'] for q in Q]; exp = expected(p); w = p['slug']
+        if exp and len(Q) > exp: F.append(f'{w}: {len(Q)} questions, but the real paper had {exp}')
+        if exp and w in EXPLAINED and w not in RECALLED and len(Q) < exp and w not in SHORT: F.append(f'{w}: only {len(Q)} of {exp} questions')
+        for q in Q:
+            t = f"{w} question {q['n']}"; o = [re.sub(r'\s+', ' ', x).strip() for x in q['o']]
+            if not -1 <= q['a'] < len(o): F.append(t + ': the answer is not one of the options')
+            if len(set(o)) < len(o): F.append(t + ': an option given twice')
+            if any(not x for x in o) or not q['q'].strip(): F.append(t + ': empty stem or option')
+            if _JUNK.search(' '.join([q['q'], *o])): F.append(t + ': text that is not part of the question')
+            if len(o) < 4 and not (q.get('dup') or q.get('hid') or q.get('few')): F.append(t + ': fewer than four options and no note that says why')
+            if q.get('p', q['a']) != q['a'] and len(q.get('why', '')) < 12: F.append(t + ': the answer differs from the key and no reason is given')
+            if w in EXPLAINED and len(q.get('why', '')) < 12: F.append(t + ': no explanation')
+    return F
+
+
+SHORT = {'kp-2024': 'question 12: only one of its options is printed in our copy'}      # papers in EXPLAINED that are known to be incomplete: {slug: why}
 
 
 def _typo(s):
@@ -166,10 +243,21 @@ def papers(PAP):
         for l in open(f, encoding='utf-8'):
             if not l.strip(): continue
             k, t, x = l.rstrip('\n').split('|', 2); y = k.split('.'); k = (f'{PROV[y[0][:2]]}-20{y[0][2:]}', int(y[1])); assert k not in EX, k; EX[k] = (t, x)
+    A = js('paper_add.json')
+    for p in PAP:
+        for sec, n, t, o, a, sub, nt in A.get(p['slug'], []):          # questions the parser had to leave out, put back by hand
+            s = next(x for x in p['secs'] if x['name'].lower() == sec.lower()); assert n not in [q['n'] for q in s['qs']], (p['slug'], n)
+            r = {'n': n, 'q': t, 'o': list(o), 'a': a}
+            if sub: r['s'] = sub
+            if nt: r[nt] = 1
+            s['qs'].insert(next((i for i, q in enumerate(s['qs']) if q['n'] > n), len(s['qs'])), r); st['put back'] += 1
+    assert set(A) - {'_note'} <= {p['slug'] for p in PAP}
     for p in PAP:
         for s in p['secs']:
             keep = []
             for q in s['qs']:
+                if p['slug'] == 'islamabad-2012': q['q'], *q['o'] = [re.sub(r'(?<=[a-z])0|0(?=[a-z])', 'o', x) for x in (q['q'], *q['o'])]   # the copy types 0 for the letter o
+                q['q'], *q['o'] = [re.sub(r'\s*-{6,}\s*', ' ______ ', x).strip() if re.search('[a-z]', x) else x for x in (q['q'], *q['o'])]
                 k = (p['slug'], q['n']); F = fx.get(p['slug'], {}).get(str(q['n']))
                 if F and 'q' in F: q['q'] = F['q']; st['text'] += 1
                 if F and 'o' in F: q['o'] = F['o']; st['options'] += 1
@@ -195,11 +283,13 @@ def papers(PAP):
                     q['a'] = keepi.index(q['a']) if q['a'] in keepi else -1
                     if q.get('p', -1) >= 0: q['p'] = keepi.index(q['p']) if q['p'] in keepi else -1
                     q['dup'] = 1; st['repeated options'] += 1
-                bl = [i for i, o in enumerate(q['o']) if not re.sub(r'[-\s_.]', '', o)]       # an option our copy left blank
+                bl = [i for i, o in enumerate(q['o']) if (not re.sub(r'[-\s_.]', '', o) or re.match(r'\[(?:not (?:printed|visible)|illegible)', o, re.I)) and k != ('islamabad-2024', 184)]       # an option our copy left blank
                 if bl and q['a'] not in bl:
                     keepi = [i for i in range(len(q['o'])) if i not in bl]; q['o'] = [q['o'][i] for i in keepi]
                     q['a'] = keepi.index(q['a']) if q['a'] >= 0 else -1
                     if q.get('p', -1) >= 0: q['p'] = keepi.index(q['p']) if q['p'] in keepi else -1
+                    q['hid'] = 1
+                if len(q['o']) == 3 and not q.get('dup') and not q.get('hid'): q['few'] = 1
                 if len(q['o']) < 2: st['unusable'] += 1; continue
                 keep.append(q)
             s['qs'] = keep

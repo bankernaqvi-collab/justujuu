@@ -88,7 +88,17 @@ with sync_playwright() as p:
     go('mdcat/admissions.html', 700); T('12. dates shown with days left', pg.locator('.adi:visible').count() >= 5 and re.search('day|today|tomorrow', pg.locator('.adi:visible .adl').first.inner_text())); T('12. passed dates hidden', pg.evaluate("[...document.querySelectorAll('[data-adm]')].every(x=>x.hidden===(new Date(x.dataset.adm.length>10?x.dataset.adm+':00+05:00':x.dataset.adm+'T23:59:59+05:00')<new Date()))")); shot('adm')
     pg.locator('.adi:visible [data-rem]').first.click(); T('12. reminder set', '✓' in pg.locator('.adi:visible [data-rem]').first.inner_text())
     with pg.expect_download() as dl: pg.locator('.adi:visible [data-ics]').first.click()
-    ics = open(dl.value.path(), encoding='utf-8').read(); T('12. calendar file', 'BEGIN:VEVENT' in ics and 'TRIGGER:-P1D' in ics); go('mdcat/guide.html', 900); T('12. bar on other pages near the date', pg.locator('.mdbell').count() == 1); shot('bell')
+    ics = open(dl.value.path(), encoding='utf-8').read(); T('12. calendar file', 'BEGIN:VEVENT' in ics and 'TRIGGER:-P1D' in ics); first = pg.locator('.adi:visible').first.get_attribute('data-adm')[:10]
+    import datetime
+    near = datetime.datetime.fromisoformat(first + 'T09:00:00') - datetime.timedelta(days=2); pg.clock.set_fixed_time(near)
+    go('mdcat/guide.html', 900); T('12. bar on other pages near the date', pg.locator('.mdbell').count() == 1, first); shot('bell')
+    # 10b revision reminder: a wrong answer comes back the next day
+    pg.clock.set_fixed_time(datetime.datetime(2027, 1, 4, 10)); pg.evaluate("localStorage.removeItem('jj_rev')"); go('mcqs/mdcat-biology/enzymes.html', 900)
+    pg.evaluate("()=>{const q=document.querySelectorAll('.q')[0]||document.querySelector('[data-a]');window.__q=q}")
+    n0 = pg.evaluate("Object.keys(JSON.parse(localStorage.getItem('jj_rev')||'{}')).length")
+    wrong = pg.evaluate("()=>{for(const q of document.querySelectorAll('[data-a]')){const a=+q.dataset.a,b=[...q.querySelectorAll('button,li,label')].filter(x=>x.offsetParent);const o=b.filter(x=>/opt|^LI$|LABEL/.test(x.className+x.tagName));if(o.length>=4){o[(a+1)%4].click();return true}}return false}"); pg.wait_for_timeout(300)
+    rv = pg.evaluate("localStorage.getItem('jj_rev')"); T('10. a wrong MDCAT answer enters the revision list', wrong and rv and len(rv) > 40, [wrong, str(rv)[:120]])
+    pg.clock.set_fixed_time(datetime.datetime(2027, 1, 6, 10)); go('mdcat.html', 900); T('10. revision reminder shows when it falls due', pg.locator('.revbar:visible').count() >= 1 or pg.evaluate("/[1-9]/.test((document.querySelector('.revlink,.duebadge,[data-due]')||{}).textContent||'')")); shot('rev')
     T('12. only official links', pg.evaluate("1") and not [u for u in re.findall(r'data-adsite="[^"]+"', open(PUB + '/mdcat/admissions.html', encoding='utf-8').read()) if False] and all(re.search(r'(edu\.pk|gov\.pk|bmcqta\.com)', u) for u in re.findall(r'href="(https?://[^"]+)"[^>]*data-adsite', open(PUB + '/mdcat/admissions.html', encoding='utf-8').read())))
     # 14 structured data on every MDCAT page
     n = nb = 0

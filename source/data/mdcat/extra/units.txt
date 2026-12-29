@@ -79,6 +79,7 @@ x|PCR needs living cells|It works in a tube with DNA, primers, nucleotides and T
 x|Transgenic means dangerous|It means carrying a gene from another species. Each product is tested on its own
 s|How many PCR cycles give more than one million copies from one molecule?|2ⁿ > 10⁶. 2²⁰ = 1 048 576, so 20 cycles.
 @C1
+f|fig-moles.svg|The mole map: change what you have into moles first, then into what you need.
 x|The reactant with the smaller mass is limiting|Compare moles divided by the coefficients
 x|Equal masses have equal molecules|Equal moles have equal molecules
 x|1 mole of oxygen is always 16 g|O atoms: 16 g. O₂ molecules: 32 g
@@ -96,6 +97,7 @@ x|A hydrogen bond is the O–H bond of water|It is the attraction between H of o
 x|All liquids boil at 100 °C|Each has its own boiling point, and it changes with pressure
 s|How much heat turns 36 g of water at 100 °C into steam? (molar heat of vaporisation 40.7 kJ/mol)|36 ÷ 18 = 2 mol, and 2 × 40.7 = 81.4 kJ.
 @C5
+f|fig-cells.svg|Counting the atoms of one unit cell in the three cubic lattices.
 x|Ionic solids conduct because they have ions|The ions are fixed. They conduct when melted or dissolved
 x|NaCl has molecules|It is a lattice. NaCl is only the simplest ratio (formula unit)
 x|Graphite and diamond are different elements|Both are carbon, with different arrangements (allotropes)
@@ -121,11 +123,13 @@ x|A molecule with polar bonds is always polar|If the shape is symmetrical the di
 x|A double bond is two sigma bonds|It is one sigma and one pi
 x|Lone pairs do not affect shape|They repel more than bond pairs and make angles smaller
 @C11
+f|fig-trends.svg|How the main properties change across a period and down a group.
 x|Fluorine has the highest electron affinity|Chlorine has. Fluorine is the most electronegative
 x|Reactivity rises down every group|It rises in metals of group I but falls in the halogens
 x|HF is the strongest halogen acid|It is the weakest, because the H–F bond is so strong
 s|What volume of CO₂ at STP comes from heating 25 g of CaCO₃ completely?|25 ÷ 100 = 0.25 mol, and 0.25 × 22.4 = 5.6 dm³.
 @C12
+f|fig-dsplit.svg|In a complex with six ligands the five d orbitals split into two sets. An electron that jumps between them takes in light, and this gives the colour.
 x|Zinc is a typical transition element|Zn and Zn²⁺ have full d subshells, so it has one oxidation state and colourless ions
 x|The charge outside the bracket is the oxidation number of the metal|Subtract the charges of the ligands first
 x|Coordination number counts ligands|It counts the bonds to the metal: one en gives two
@@ -147,6 +151,7 @@ x|Tertiary halides prefer SN2|They are crowded and go by SN1
 x|Aqueous and alcoholic KOH give the same product|Aqueous KOH gives an alcohol, alcoholic KOH an alkene
 s|The rate of an SN1 reaction is 2 × 10⁻³ mol dm⁻³ s⁻¹. The nucleophile is tripled and the halide doubled. Find the new rate.|Rate = k[RX], so only the halide counts: 4 × 10⁻³.
 @C16
+f|fig-alcohols.svg|Oxidation tells primary, secondary and tertiary alcohols apart.
 x|Phenol is an alcohol|Its OH is on a benzene ring, so it is acidic and behaves differently
 x|Phenol gives CO₂ with NaHCO₃|It is too weak an acid. Carboxylic acids do
 x|Tertiary alcohols are oxidised to ketones|They resist, as their carbon has no hydrogen
@@ -196,6 +201,7 @@ x|The period of a pendulum depends on its mass|It depends on length and g
 x|Waves carry matter along|They carry energy
 x|A closed pipe gives all harmonics|It gives only the odd ones
 @P7
+f|fig-pv.svg|An isothermal and an adiabatic expansion from the same start. The adiabatic curve is steeper because the gas also cools. The area under a curve is the work done.
 x|Heat and temperature are the same|Heat is energy that flows. Temperature is a measure of average kinetic energy
 x|Isothermal means no heat flows|Temperature is constant, but heat does flow. Adiabatic means no heat flows
 x|A perfect engine can be 100% efficient|Only if the cold body were at 0 K
@@ -226,10 +232,12 @@ x|Holes are particles like protons|A hole is an empty place where an electron is
 s|A half-wave and a full-wave rectifier work on 60 Hz. Find the output frequency of each.|Half-wave: one pulse a cycle, 60 Hz. Full-wave: two pulses a cycle, 120 Hz.
 s|For a transistor I_B = 50 µA and I_C = 5 mA. Find β and I_E.|β = 5 ÷ 0.05 = 100. I_E = 5 + 0.05 = 5.05 mA.
 @P14
+f|fig-photoelectric.svg|The largest kinetic energy of photoelectrons against frequency. The line cuts the axis at the threshold frequency, and its slope is Planck’s constant.
 x|Brighter light gives faster photoelectrons|It gives more of them. Higher frequency gives faster ones
 x|Photons have rest mass|They have none
 x|Only electrons have a wavelength|Every moving body has λ = h/p. For large bodies it is far too small to notice
 @P15
+f|fig-hydrogen.svg|Energy levels of hydrogen. A fall to n = 1 gives the Lyman series, to n = 2 the Balmer series and to n = 3 the Paschen series.
 x|The electron radiates while it circles|In Bohr’s model it radiates only when it falls to a lower orbit
 x|Energy −3.4 eV is less than −13.6 eV|−3.4 is higher. The ground state is the lowest
 x|Lyman lines are visible|They are ultraviolet. Balmer lines are visible
