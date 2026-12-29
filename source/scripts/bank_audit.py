@@ -357,6 +357,8 @@ DETAIL = re.compile(r'\b(how many votes|which round|lasted|scored|margin|per cen
 
 
 def level(q, subj):
+    if q.get('lv0'):                                          # level set by hand (MDCAT audit, 29 Dec 2026)
+        q['lv'] = q['lv0']; STAT[f'level {q["lv"]}'] += 1; return
     s = q['q']; o = [str(x) for x in q['o']]; a = o[q['a']]
     sc = BASE.get(subj, 1)
     if subj.startswith(('HAT', 'Mental')) or subj in ('Logical and Analytical Reasoning', 'Reading and Verbal Comprehension',

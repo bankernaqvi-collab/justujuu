@@ -44,6 +44,12 @@ with sync_playwright() as p:
     go('mcqs/mdcat-biology.html', 'subj'); go('mcqs/mdcat-physics/vectors-and-equilibrium-notes.html', 'notes'); pg.wait_for_timeout(500)
     pg.locator('.mdfig img').first.scroll_into_view_if_needed(); pg.wait_for_timeout(700); T('figure loads', pg.evaluate("document.querySelector('.mdfig img').naturalWidth") > 100)
     if SH: pg.screenshot(path=f'{SH}/fig.png')
+    # audit of 29 Dec 2026
+    go('mdcat/nums.html', 'nums'); go('mdcat/syllabus.html', 'syl'); go('mdcat/questions/english-prepositions.html', 'engq'); go('mdcat/questions/logical-reasoning-series-and-patterns.html'); go('mdcat/quick-revision-english.html', 'qeng'); go('mdcat/quick-revision-logical-reasoning.html')
+    take('mdcat/nums-paper-1.html', 'mdcat-nums-paper-1.json', 150); take('mdcat/nums-paper-2.html', 'mdcat-nums-paper-2.json', 50)
+    go('mcqs/mdcat-nums-extra/photosynthesis-notes.html', 'photo'); go('mcqs/mdcat-nums-extra/photosynthesis.html'); go('mcqs/mdcat-biology/enzymes.html', 'enz')
+    pg.click('[data-tyf=A]'); pg.click('[data-lvf="2"]'); T('kind and level filters work together', pg.evaluate("[...document.querySelectorAll('#qlist .mcq')].filter(m=>m.offsetParent).every(m=>m.dataset.ty==='A'&&m.dataset.lv==='2') && [...document.querySelectorAll('#qlist .mcq')].some(m=>m.offsetParent)"))
+    if SH: pg.locator('.lvbar').first.scroll_into_view_if_needed(); pg.screenshot(path=f'{SH}/filter.png')
     go('exams/mdcat-mock-test.html', 'mock'); pg.wait_for_selector('#tStart'); T('mock offers 180', '180 (full mock)' in pg.locator('#testmount').inner_text()); go('exams/mdcat-nums-mock-test.html'); go('index.html', 'home'); go('start-exams.html')
     T('no script errors ' + str(errs[:2]), not errs); b.close()
 print(ok, 'passed,', bad, 'failed'); sys.exit(bad > 0)

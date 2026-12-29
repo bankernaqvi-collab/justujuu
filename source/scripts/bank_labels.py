@@ -114,6 +114,7 @@ RULES = [
  ('MDCAT Physics', None, ['mdcat']),
  ('MDCAT English', None, ['mdcat']),
  ('MDCAT Logical Reasoning', None, ['mdcat']),
+ ('MDCAT NUMS Extra', None, ['mdcat']),
  # subject, topic pattern (regular expression; None = every topic), labels
  ('Current Affairs', None, ['current-affairs']),
  ('Current Affairs', r'^Pakistan Current Affairs 2026', ['current-affairs-2026']),

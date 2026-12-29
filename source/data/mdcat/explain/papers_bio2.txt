@@ -1,0 +1,159 @@
+pu25.12|R2|The pons takes part in the change between sleep and waking and also helps to control breathing. The cerebellum balances and the cerebrum thinks.
+pu25.13|R1|Central chemoreceptors in the medulla respond to CO₂ (through the H⁺ it forms) in the fluid round the brain. They then change the rate of breathing.
+pu25.14|R1|The associative (inter) neuron lies in the grey matter of the spinal cord and passes the message from the sensory to the motor neuron.
+pu25.24|R1|Neurotransmitters are stored in vesicles in the swollen ends of the axon and released into the synapse. Dendrites receive them.
+pu25.25|R1|The hippocampus changes short-term memories into long-term ones. A person with a damaged hippocampus remembers old events but cannot keep new ones.
+pu25.33|R1|The corpus callosum is a thick band of nerve fibres joining the two hemispheres. The corpus luteum is in the ovary; the similar name is the trap.
+pu26.4|C1|Hearing and balance depend on tiny hair cells that are bent by moving fluid. Bending is a mechanical stimulus, so they are mechanoreceptors.
+pu26.5|C1|Smell and taste detect chemicals, so their receptors are chemoreceptors.
+pu26.15|R2|A sensory neuron of a spinal nerve has one long dendron that brings the impulse from the receptor to its cell body in the dorsal root ganglion. Motor neurons have many dendrites.
+pu26.16|R1|Nissl’s granules are groups of ribosomes on rough ER. They lie in the cell body (and the bases of dendrites) and make proteins; the axon has none.
+pu26.17|R1|The cerebellum makes movements smooth and accurate and keeps posture. The relay station is the thalamus, memory belongs to the hippocampus, and the hypothalamus links nerves with hormones.
+pu26.23|C2|The hypothalamus, a part of the brain, senses a fall in temperature and sends nerve impulses to the skeletal muscles, which shiver. The nervous system therefore starts it.
+pu26.37|R1|Nodes of Ranvier are the bare gaps between Schwann cells. Schwann cells are the cells that make the myelin.
+pu26.47|C1|A message goes in and an order comes out: receptor → CNS by sensory neurons, then CNS → effector by motor neurons.
+pu26.49|R1|A ganglion is a group of neuron cell bodies outside the CNS, for example the dorsal root ganglion. A bundle of axons is a nerve.
+pu26.73|R1|The medulla has the centres for heartbeat, breathing and blood pressure. The hypothalamus controls temperature, hunger and hormones.
+si25.4|R1|Ions moving across the membrane make a chemical change, and the voltage changes with them. So the impulse is an electrochemical wave.
+si25.7|R1|The hippocampus helps to form and store long-term memory. Voluntary movement and speech belong to the cerebral cortex.
+si25.11|C2|A neuron receives at its dendrites, sends along its axon, and passes the message to the dendrites of the next neuron.
+si25.20|C2|ADH is made in the hypothalamus but stored in and released from the posterior pituitary. It makes the collecting ducts take back more water.
+si25.34|R1|Sensory (afferent) neurons carry impulses to the CNS; motor (efferent) neurons carry them away. Remember: Afferent = Arrive, Efferent = Exit.
+si25.43|C3|The hippocampus stores facts and events; the cerebellum helps to learn and remember skills, such as riding a bicycle. Memory is what the two share.
+si25.70|R2|In the cerebrum the outer cortex is grey matter (cell bodies) and the inner part is white matter (myelinated fibres). In the spinal cord it is the reverse.
+si25.80|C1|The knee jerk is automatic and happens before the brain is involved, so it is an involuntary (inborn) reflex.
+si26.17|R1|The corpus callosum, a band of about 200 million nerve fibres, joins the right and left hemispheres.
+si26.24|R2|The amygdala is a cluster of neurons that produces feelings of pleasure, punishment, fear and rage. The hippocampus deals with memory.
+si26.69|R1|Motor neurons carry orders from the CNS to an effector (muscle or gland). Sensory neurons bring messages in and relay neurons join the two.
+ba25.72|C1|Above the optimum the heat breaks the weak bonds that hold the enzyme’s shape. The active site is lost: the enzyme is denatured and the rate falls sharply.
+ba25.79|R1|A non-competitive inhibitor binds to another (allosteric) site and changes the shape of the active site. A competitive inhibitor sits in the active site itself.
+ba26.9|C1|Pepsin works best at about pH 2, the pH of the stomach, where its active site keeps the right shape. Most enzymes would be denatured there.
+ba26.14|C2|In the induced fit model the active site is flexible and changes shape as the substrate enters. A rigid, fixed site belongs to the lock and key model.
+ba26.48|R1|Fischer compared the enzyme with a lock and the substrate with the only key that fits it.
+is25.24|C2|Malonate competes with succinate for the active site, so adding much succinate does reverse the inhibition. The statement that it does not is the incorrect one.
+is26.7|C1|A marked rise destroys the folded (tertiary) structure, so the substrate no longer fits. Kinetic energy actually rises with temperature.
+is26.8|C2|The lock and key model, with a rigid site of one shape, explains why an enzyme accepts only its own substrate. Induced fit explains flexibility; the other two models are about membranes and muscles.
+is26.10|C3|An enzyme holds the reacting molecules side by side in the right position, which lowers the activation energy. It does not add energy, and it cannot shift the equilibrium.
+is26.11|R1|An enzyme is a catalyst: it comes out unchanged and is used again and again. It does lower the activation energy and does form an enzyme–substrate complex.
+kp25.35|R1|Binding away from the active site and lowering the rate is non-competitive inhibition. A cofactor helps the enzyme instead of slowing it.
+kp25.41|R1|Enzymes lower the activation energy, so more molecules can react at body temperature. They do not change pH.
+nu25.99|C3|Pepsinogen loses a small polypeptide and becomes pepsin, which then simply works; its speed is not adjusted by an allosteric signal, so it is classed as non-regulatory. An apoenzyme is an enzyme without its cofactor.
+nu25.100|C1|Reversible inhibitors are held by weak bonds, so they can leave again. Irreversible inhibitors form covalent bonds or destroy the enzyme.
+nu26.34|R2|Apoenzyme (inactive protein part) + cofactor = holoenzyme (active). So the enzyme that still needs its cofactor is the apoenzyme.
+pu25.26|C1|Extreme pH changes the charges on the amino acids and breaks ionic and hydrogen bonds, so the active site loses its shape (denaturation).
+pu25.56|C1|More substrate fills more active sites, so the rate rises. When every site is busy the enzyme is saturated and the curve becomes flat (Vmax).
+pu25.79|C1|“Reversible” means the inhibitor is held for a time by weak bonds and can be removed. An irreversible one binds permanently.
+pu26.19|C1|A competitive inhibitor and the substrate want the same active site. With plenty of substrate the inhibitor is crowded out.
+pu26.40|R1|HCl in the stomach gives a low pH, which changes inactive pepsinogen into pepsin. Making it inactive first protects the cells that produce it.
+pu26.71|A2|The plateau means that every active site is occupied, so more substrate cannot help. More enzyme gives more active sites and a faster reaction.
+si25.8|R1|A non-protein part bound tightly (covalently) is a prosthetic group, such as haem. A loosely bound organic one is a coenzyme, such as NAD⁺.
+si26.12|C1|A change of pH alters the charges in the active site, so its shape changes and the substrate fits badly or not at all.
+si26.36|R1|The substrate fits the active site, a small pocket in the enzyme. The allosteric site is where regulators and non-competitive inhibitors bind.
+si26.37|C1|Great heat breaks the weak bonds of the protein, so it unfolds and stops working. Cooling again does not bring it back.
+si26.45|C1|Up to the optimum, heat makes molecules move faster, so enzyme and substrate meet more often. The rate about doubles for every 10 °C.
+ba25.2|R1|Special creation says that living things were made by a supernatural power in their present form. Biogenesis says that life comes only from life.
+ba25.57|R1|Cuvier’s catastrophism explained the breaks in the fossil record by sudden disasters such as floods, after which new species appeared.
+ba26.79|C2|A few bacteria are resistant by chance mutation. The antibiotic kills the rest, and the resistant ones multiply: natural selection in action.
+is25.23|C1|Under Lamarck’s “use and disuse”, a used organ grows stronger and an unused one shrinks and in the end disappears.
+is26.12|R2|Darwin saw unity in life: all organisms are related through descent from common ancestors, like the branches of one tree.
+is26.13|C1|More young are born than can survive, so they compete for food, space and mates. This competition is the struggle for existence.
+is26.14|C2|In “descent with modification” one ancestor gives rise to many changed descendants, as a trunk gives branches. The branch points are common ancestors.
+is26.15|C2|Traits produced directly by the environment and then inherited are “acquired characters”: Lamarck’s idea. Darwin said the environment only selects among variations already there.
+kp25.46|C2|Lamarck said that changes gained in life are inherited. Weismann’s mice lost their tails, yet their young had tails, so body changes do not reach the gametes.
+kp26.12|R1|Lamarck thought giraffes stretched their necks to reach leaves and passed the longer neck to their young: inheritance of acquired characteristics.
+kp26.13|C1|The better-hidden white rabbits survive and breed more. Nature, not man, does the choosing, so it is natural selection.
+kp26.14|C1|In Lamarck’s theory anything gained, lost or changed in life is passed to the offspring. We now know that only changes in the genes of the gametes are inherited.
+nu25.103|R1|Use and disuse is Lamarck’s idea. Survival of the fittest and origin of species belong to Darwin’s theory.
+nu25.106|C2|A disaster leaves only a few survivors, who carry just part of the old alleles: the bottleneck effect. In the founder effect a few individuals move away and start a new population.
+pu25.61|C2|Darwin’s main point is that small useful variations pile up over many generations and slowly change the species. The first two options are Lamarck’s.
+pu26.22|C1|Better-adapted parents leave more young, so their genes become common. This is natural selection; genetic drift is a change by chance.
+pu26.70|C1|Overproduction (more offspring than can survive) is a step in Darwin’s theory. The other three ideas are Lamarck’s.
+si25.35|C2|Lamarck’s idea that acquired characters are inherited was rejected, but it was simple and attractive, and he was among the first to offer a full theory of evolution.
+si25.78|C1|Natural selection keeps individuals with useful traits, so these become common in the population. Drift is by chance, and gene flow is movement of genes between populations.
+ba25.44|R1|Sperms are made in the testis but become mature and are stored in the epididymis. The vas deferens carries them away.
+ba25.54|R1|Gonorrhoea is caused by the bacterium Neisseria gonorrhoeae. Treponema pallidum causes syphilis.
+ba26.11|R1|Syphilis, caused by Treponema pallidum, spreads by sexual contact. The other three are non-infectious diseases.
+ba26.18|R1|The testes hang in the scrotum outside the abdomen, where it is about 2 to 3 °C cooler, as sperm formation needs.
+is25.1|C2|Aldosterone, from the adrenal cortex, is a steroid made from cholesterol, a lipid. Insulin and FSH are proteins and oxytocin is a short peptide.
+is25.27|R1|In a 28-day cycle ovulation comes about day 14, just after the LH surge.
+is25.55|R1|The scrotum keeps the testes a little cooler than the body, which sperm production needs. It can draw them closer or let them hang lower.
+is26.16|R1|Menarche is the first menstruation, at puberty. Menopause is the end of the cycles, about age 45 to 55.
+is26.18|C2|High estrogen from the ripe follicle makes the pituitary release a burst of LH. This surge causes ovulation.
+is26.19|C2|After ovulation the corpus luteum gives progesterone, which falls if there is no pregnancy. In pregnancy the placenta takes over and the level keeps rising.
+kp25.52|R1|The sperm meets the egg in the upper part of the fallopian tube (oviduct). The embryo then travels to the uterus and implants there.
+kp25.54|R1|The testes are the gonads: they make sperms and testosterone. Seminal vesicles, prostate and bulbourethral glands are accessory glands that add fluid to semen.
+kp26.15|R1|After releasing the egg the follicle becomes the yellow corpus luteum, which gives progesterone and some estrogen.
+kp26.17|C2|Estrogen rebuilds and thickens the endometrium in the proliferative phase. Progesterone then makes it ready for the embryo.
+nu25.120|R1|The myometrium is the thick layer of smooth muscle that contracts at birth. “Myo” means muscle; the endometrium is the inner lining.
+pu25.2|R1|Sperms are formed in the walls of the seminiferous tubules of the testis. The epididymis only stores and matures them.
+pu25.32|C3|The textbook sequence is: rising estrogen inhibits FSH, and as FSH falls the pituitary releases LH. In modern physiology the high estrogen itself triggers the LH surge; that choice is not offered.
+pu26.14|R1|FSH does what its name says: it stimulates the follicle. LH causes ovulation and forms the corpus luteum.
+pu26.51|R1|The corpus luteum gives progesterone, which keeps the uterus lining ready. LH comes from the pituitary and testosterone from the testis.
+pu26.57|R1|Leydig (interstitial) cells lie between the tubules and make testosterone under the effect of LH. Sertoli cells feed the growing sperms.
+pu26.59|R1|The LH surge about day 13 to 14 bursts the ripe follicle and sets the egg free: ovulation.
+pu26.78|A2|Without the corpus luteum progesterone falls, the uterus lining breaks down and the embryo cannot stay implanted.
+si25.23|C1|After menstruation, estrogen makes the endometrium grow again and thicken (proliferative phase). It becomes secretory only after ovulation, under progesterone.
+si25.46|R1|The interstitial cells between the seminiferous tubules are the Leydig cells, which make testosterone.
+si25.56|C2|A son receives his only X from his mother’s egg; his father gives him the Y. So an X-linked gene can reach him only through the female gamete.
+si25.81|R1|Without fertilisation progesterone falls and the endometrium breaks down and is shed as the menstrual flow. The muscle layer stays.
+ba25.16|R2|Osteocytes are mature bone cells that live in the bone and look after its mineral content. Osteoblasts build bone and osteoclasts break it down.
+ba25.26|R1|A tendon joins muscle to bone; a ligament joins bone to bone. Tendons hardly stretch, so the pull reaches the bone.
+ba25.30|R1|T-tubules are inward folds of the sarcolemma. They carry the impulse deep into the fibre, so that all myofibrils contract together.
+ba25.32|R1|Osteoclasts dissolve bone (C for “chew”); osteoblasts build it (B for “build”); osteocytes maintain it.
+ba26.3|C2|In forced breathing out the inner intercostals pull the ribs down and in, making the chest smaller. In breathing in the external intercostals raise them.
+ba26.36|R1|Bone has osteoblasts (build), osteocytes (maintain) and osteoclasts (dissolve). Lymphocytes and neutrophils are blood cells and an oocyte is an egg cell.
+ba26.64|R1|Cardiac muscle fibres are cylindrical, branched and joined end to end by intercalated discs. Smooth fibres are spindle-shaped; skeletal ones are cylindrical but unbranched.
+ba26.78|C2|The synovial membrane makes synovial fluid, the oil of the joint. When it is inflamed the bones move with friction, and this hurts. Ligaments, not this membrane, hold the bones together.
+is25.3|R1|Skeletal muscle is voluntary, striped and has many nuclei per fibre. Smooth (visceral) and cardiac muscles are involuntary.
+is25.4|C1|Cartilage has no blood vessels; food reaches its cells by slow diffusion, so an injury heals slowly.
+is25.5|R1|Cardiac muscle is striped like skeletal muscle, but it works without our will.
+is25.38|R2|Fibrocartilage is tough and takes pressure: knee menisci and the discs between vertebrae. The trachea and nose have hyaline cartilage and the ear flap elastic cartilage.
+is26.22|C1|Osteoarthritis is wear of the cartilage, so it mostly attacks joints that carry weight: knees and hips. Gout likes the big toe.
+is26.23|C2|Thin filaments slide between the thick ones, so the I-band and H-zone get shorter and the Z-lines come closer. The A-band, the length of myosin, does not change.
+is26.26|C2|Cartilaginous joints join bones directly with cartilage and move only a little. A cavity with fluid is the mark of synovial joints.
+kp25.56|C1|Cartilage has no blood vessels, so “extensive blood supply” is false, and that is why it heals slowly. Its cells are chondrocytes and its fibre is type II collagen.
+kp25.58|R1|Osteoclasts dissolve old bone with acid and enzymes; osteoblasts then lay down new bone.
+kp25.63|R1|Skull sutures are held by short fibres and do not move: fibrous joints. Shoulder and elbow are synovial, and the discs form cartilaginous joints.
+kp26.19|R1|The last two pairs (11 and 12) are floating ribs with no link to the sternum. Ribs 1 to 7 are true ribs and 8 to 10 are false ribs.
+kp26.20|C1|A firm matrix without blood vessels, fed by diffusion and able to take pressure in joints, is cartilage. Bone has a rich blood supply.
+kp26.23|R2|The A-band is the length of the myosin filaments, which slide but do not shorten, so it stays the same. The I-band and H-zone shorten.
+kp26.24|R1|Vertebrae are joined by discs of fibrocartilage: slight movement and no cavity, so the joint is cartilaginous.
+kp26.25|R1|The shoulder turns in every direction because a round head moves in a cup: ball and socket. A hinge joint moves in one plane.
+kp26.26|C1|Arthritis damages cartilage and synovial membrane, so the bones rub and the joint is stiff and painful. Red cell formation and calcium deposit are not joint functions.
+nu25.110|C2|Flow depends first on the pressure made by the heart and on the width of the vessels. Muscle contraction only helps blood along in the veins, so it matters least.
+nu25.122|C3|One ATP is used for each cycle of the cross bridge. Its binding frees the myosin head from actin, and its splitting re-cocks the head; of the choices given, breaking the bridge is the role of ATP. After death there is no ATP, so muscles stay stiff (rigor mortis).
+nu25.123|R1|Cartilage has no blood vessels, so repair material reaches it only by slow diffusion.
+nu25.125|R1|Resorption means breaking bone down, the work of osteoclasts. Osteoblasts build and osteocytes maintain.
+nu25.133|C2|Muscle needs a large store of Ca²⁺, kept in the sarcoplasmic reticulum, which is smooth ER. It exports little protein, so it needs less rough ER.
+nu26.45|R1|Smooth muscle in the walls of gut, vessels and ducts pushes their contents along, for example by peristalsis.
+nu26.46|R1|A sarcomere is the part of a myofibril between two Z-lines and is the unit of contraction. Sarcoplasm is cytoplasm and sarcolemma the membrane.
+pu25.9|R1|We cannot control cardiac or smooth muscle by will. Only skeletal muscle is voluntary.
+pu25.34|R1|Both work without our will. Only cardiac muscle is branched and striped; smooth muscle is unbranched and unstriped.
+pu25.35|R1|A ball and socket joint (shoulder, hip) lets the bone rotate in all directions. A hinge moves in one plane and sutures do not move.
+pu25.38|R2|In a resting fibre tropomyosin lies over the sites on actin where myosin binds. Ca²⁺ binds troponin, which pulls tropomyosin aside.
+pu25.50|C2|The action potential runs down the T-tubules and opens the sarcoplasmic reticulum, which releases Ca²⁺. Cross bridges can form only after that.
+pu25.72|R2|The two pubic bones meet at the pubic symphysis, joined by fibrocartilage. It is a cartilaginous, slightly movable joint and loosens before birth.
+pu26.10|R1|Collagen makes bone tough, and calcium phosphate (hydroxyapatite) makes it hard.
+pu26.11|R1|The gut wall has smooth muscle, whose waves (peristalsis) push food along without our will.
+pu26.36|C1|In arthritis the joint is inflamed and its lubricating fluid and cartilage fail. Rickets is soft bone from lack of vitamin D; sciatica is a nerve pain.
+pu26.77|R1|Hyaline cartilage, the commonest kind, is at the ends of ribs, in the nose and in the rings of the trachea. The ear flap has elastic cartilage.
+si25.25|R1|“Chondro” means cartilage, so its cells are chondrocytes. Osteocytes are bone cells and thrombocytes are platelets.
+si25.31|R1|The sarcoplasmic reticulum wraps each myofibril, stores Ca²⁺ and releases it for contraction. T-tubules bring the signal.
+si25.45|R1|Osteoarthritis, caused by wear of the cartilage with age, is the commonest kind. Rheumatoid arthritis is an autoimmune disease and gout comes from uric acid crystals.
+si26.8|R1|Osteoblasts lay down new bone matrix. When buried in it they become osteocytes.
+si26.66|C1|When the diaphragm contracts it moves down and flattens, so the chest becomes deeper and air enters. Relaxing makes it a dome again.
+ba25.20|C1|Genes on one chromosome (linked) travel together, so they do not assort independently. Crossing over then separates some of them, which Morgan used to map genes.
+ba25.56|A3|The woman’s father was haemophiliac, so she must be a carrier: XᴴXʰ. With an XʰY husband every daughter gets Xʰ from him and has a 1 in 2 chance of Xʰ from her mother: 50%.
+ba25.81|R1|A plant that breeds true has two identical alleles (TT or tt), so it is homozygous. A hybrid (Tt) would give both types.
+ba26.2|C1|This is a test cross. The recessive parent gives only b, so the offspring show directly whether the brown fly is BB (all brown) or Bb (half black).
+ba26.39|A2|Mother XʰXʰ and father XʰY have no normal allele between them, so every child is haemophiliac.
+ba26.43|C1|Haemophilia A and B genes are on the X chromosome. A male has one X, so a single faulty gene shows; a female needs two.
+ba26.56|C2|The ratio 9:3:3:1 needs independent assortment. Linked genes are inherited together, so parental types become too many.
+is25.15|R1|Linked genes lie on one chromosome and usually go into the same gamete. The closer they are, the less often crossing over separates them.
+is25.34|A2|XᴴXʰ × XᴴY: sons are XᴴY or XʰY, one normal to one haemophiliac, so 50% of sons. (Of all the children it is 25%.)
+is25.40|R2|A Y-linked gene goes from father to every son in a straight line. X-linked recessive genes go “criss-cross”, from grandfather through daughter to grandson.
+is25.41|A2|XᶜXᶜ × XY: every son gets his X from his mother and is colour-blind; every daughter gets one normal X from her father and is a carrier.
+is26.30|A2|Round needs RR or Rr and yellow needs YY or Yy. 2 × 2 = 4 genotypes: RRYY, RRYy, RrYY and RrYy.
+is26.33|C2|The mother is normal, so the gene is recessive; only sons are affected, so it is on the X. That is sex-linked recessive, as in haemophilia.
+kp25.65|C1|Two pairs of traits that assort independently give (3:1) × (3:1) = 9:3:3:1. Linkage would spoil the ratio.
+kp25.66|R2|Homologous chromosomes pair (synapsis) and exchange parts in prophase I, at the pachytene stage. Metaphase I lines the pairs up.

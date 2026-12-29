@@ -1,0 +1,159 @@
+kp25.67|R1|Mendel’s second law needs genes on different chromosomes (or far apart). Linked genes are close together on one chromosome, so they pass into gametes as a group.
+kp26.27|A1|Gg × Gg gives 1 GG : 2 Gg : 1 gg. Only gg is homozygous recessive (yellow): 1 in 4, or 25%.
+kp26.30|C1|A son has one X, from his mother, so a single recessive allele shows. A daughter also gets her father’s normal X, so at most she is a carrier.
+kp26.32|R3|Hypophosphataemic (vitamin D resistant) rickets is X-linked dominant, so an affected father passes it to all his daughters. Haemophilia and colour blindness are X-linked recessive.
+nu25.128|C2|A dihybrid is crossed with the double recessive (test cross). Four types in equal numbers mean no linkage; many parental types and few recombinants mean linkage.
+nu26.55|R2|In epistasis a gene at one locus hides the effect of a gene at another locus. The gene that hides is epistatic and the one hidden is hypostatic.
+pu25.7|A2|XᶜXᶜ × XY: every son gets an Xᶜ from his mother and is colour-blind, so the chance of a normal son is 0%.
+pu25.43|C2|A haemophiliac girl is XʰXʰ, with one Xʰ from each parent. So the father must be haemophiliac (XʰY) and the mother at least a carrier. A haemophiliac mother is possible too, but far rarer.
+pu25.53|C1|RRYY × rryy gives only RrYy. Round and yellow are dominant, so every F1 seed is round and yellow. The recessive traits return in F2.
+pu26.32|C1|The father gives his X to every daughter and his Y to every son. So an X-linked gene can go only to his daughters.
+si25.28|R2|Crossing over takes place between non-sister chromatids of a homologous pair. Sister chromatids are identical, so exchange between them would make nothing new.
+si25.37|C2|A father gives his sons only the Y chromosome, so with a non-carrier mother no son can get haemophilia.
+si25.50|C1|Crossing over makes new mixtures of the parents’ genes in the gametes. Linkage does the opposite: it keeps old combinations together.
+si25.73|C2|If the plant were Rr, about one quarter of the seeds would be wrinkled. All round means that the parent was RR and so are its offspring: true breeding.
+si26.32|C1|A plant with the dominant trait may be TT or Tt. Crossing it with tt shows which: all dominant means TT, half and half means Tt.
+si26.39|R1|Both parents are heterozygous for two unlinked genes: 9 with both dominant traits, 3 + 3 with one, and 1 with none.
+si26.41|C3|For an X-linked dominant gene one copy is enough, and females have two X chromosomes and so two chances of getting it. For X-linked recessive disorders males are affected more.
+si26.72|C1|In Tt × Tt the two alleles separate into different gametes and meet at random: 1 TT : 2 Tt : 1 tt, that is 3 tall : 1 short.
+si26.73|C2|She has the faulty allele on one X, but the normal allele on her other X protects her. She is a healthy carrier.
+ba25.6|R2|The endocardium, the smooth inner lining of the heart, folds to form the valves. The myocardium is the muscle layer.
+ba25.68|R1|Lymph vessels carry lymph; the nodes along them filter it and hold lymphocytes that attack germs.
+ba26.19|R1|Systolic pressure (about 120 mm Hg) is the peak reached when the ventricles contract. Diastolic pressure (about 80) is measured while they relax.
+ba26.42|R1|The thoracic duct is the largest lymph vessel. It drains most of the body into the left subclavian vein, which is a blood vessel.
+is25.35|C2|When the ventricles contract, their pressure first passes that of the atria (AV valves shut) and then that of the arteries (semilunar valves open), so blood is driven out.
+is25.45|R1|A lacteal is the lymph capillary inside each villus. It takes up digested fat as chylomicrons.
+is25.47|C1|As the ventricles relax, their pressure falls below that of the aorta and pulmonary artery. Blood starts to flow back and shuts the semilunar valves (“dub”).
+is25.60|C1|Atria only push blood down into the ventricles next to them, so they need little muscle. Ventricles must send it to the lungs or the whole body.
+is26.34|R1|The right ventricle sends deoxygenated blood through the pulmonary artery to the lungs. The left ventricle supplies the body.
+is26.37|C1|Oxygenated blood comes from the lungs to the left atrium and passes the bicuspid (mitral) valve. The tricuspid and pulmonary valves carry deoxygenated blood.
+kp25.72|C1|In ventricular systole the pressure in the ventricles rises above that in the arteries and pushes the semilunar valves open.
+kp25.73|R1|The AV node holds the impulse for about 0.1 second, so the atria can empty before the ventricles contract. The valves conduct no impulse.
+kp25.74|R1|“Lub” is the closing of the tricuspid and bicuspid (AV) valves at the start of ventricular systole. “Dub” is the closing of the semilunar valves.
+kp25.75|C1|About 3 litres of fluid a day leak from the capillaries and are not taken back. Lymph vessels collect this fluid and return it to the blood; without them the tissues swell (oedema).
+kp26.34|R1|Pericardial fluid lies between the two layers of the pericardium and lets the beating heart slide smoothly. The coronary arteries feed the heart muscle.
+kp26.35|R1|In ventricular systole the right ventricle pumps to the lungs and the left to the body, at the same time.
+kp26.38|C1|Lymph is interstitial (tissue) fluid that has entered the lymph capillaries. It is like plasma but has much less protein.
+pu26.27|R1|The lacteal is the lymph capillary at the centre of a villus. Microvilli are the tiny folds of its surface cells and form the brush border.
+pu26.54|C1|Lymph nodes filter lymph, and lymphocytes multiply there during an infection; this is why the glands of the neck swell. The spleen filters blood, not lymph.
+pu26.55|C1|The left ventricle must push blood round the whole body, so its wall is about three times as thick as that of the right.
+pu26.65|R1|These tough fibrous cords tie the flaps of the AV valves to the papillary muscles, so that the valves do not turn inside out.
+si25.5|R1|Fluid inside lymph vessels is called lymph. Plasma is in the blood vessels and serum is plasma without its clotting proteins.
+si25.39|C1|When the ventricles contract, blood pushes the tricuspid and bicuspid valves shut, so it cannot return to the atria.
+si25.62|C1|Arteries carry blood at high pressure, so their walls are thick, muscular and elastic. Thin walls with valves describe veins.
+si25.67|R1|Diastole is relaxation and filling; systole is contraction and emptying.
+si26.10|R1|The second sound, “dub”, is the closing of the aortic and pulmonary semilunar valves when the ventricles relax. The AV valves make the “lub”.
+si26.15|R1|The left ventricle pumps oxygenated blood into the aorta. The right ventricle opens into the pulmonary artery.
+si26.22|R2|Four pulmonary veins bring oxygenated blood to the left atrium. They are the only veins of an adult with oxygenated blood; the venae cavae open into the right atrium.
+si26.23|R1|The myocardium is the thick middle layer of cardiac muscle, which contracts. The endocardium lines the chambers.
+ba25.22|R1|Humoral means “in the body fluids”. B cells make antibodies that travel in blood and lymph. T cells carry out cell-mediated immunity.
+ba26.30|C1|Ready-made antibodies are given (passive) by injection (artificial). It works at once, but gives no memory and soon fades.
+ba26.33|R1|T lymphocytes attack infected and foreign cells directly: cell-mediated immunity. B lymphocytes work through antibodies.
+is25.56|C1|T cells treat the new liver as foreign and attack it (graft rejection). Medicines that weaken them protect the graft but raise the risk of infection.
+is26.39|C1|Antigens are mostly proteins and sugar chains on the surface of cells. The immune system reads them to tell self from non-self.
+kp25.53|R2|The non-ciliated (secretory) cells give out a fluid that wets and feeds the ovum. The ciliated cells sweep it towards the uterus.
+kp25.77|C1|The third line is specific: lymphocytes recognise one exact pathogen and remember it. Skin is the first line; inflammation, complement and interferons are the second.
+kp26.40|C1|The weakened microbe makes B and T cells multiply, and some stay as memory cells. When the real microbe comes they answer fast and strongly.
+nu25.111|C1|B lymphocytes do not attack microbes themselves; they turn into plasma cells that release antibodies. Natural killer cells, macrophages and neutrophils act directly.
+nu26.36|C2|Neurotoxic venom, as in cobra and krait bites, blocks nerve signals to muscles, so breathing and then the heartbeat stop. Hemotoxic venom harms blood cells and clotting.
+pu25.39|C1|Antibodies (immunoglobulins) are proteins made against one antigen each. Mechanical barriers are the skin and mucous membranes.
+pu25.58|C1|Humoral: B cells and antibodies, against germs in body fluids. Cell-mediated: T cells, against infected cells, cancer cells and grafts. Both are specific.
+pu26.18|R1|Lymphocytes (B and T) recognise particular antigens. Neutrophils eat any germ, red cells carry oxygen and platelets help clotting.
+pu26.53|R1|B lymphocytes change into plasma cells, which make antibodies. Helper T cells only help them to start.
+pu26.68|C1|Memory cells left from the first meeting give a faster and larger second response. This ability is immunological memory, the basis of vaccination.
+si25.51|R1|Defence by antibodies in the body fluids is the humoral response. The cell-mediated response uses T cells instead.
+si26.25|C1|A monoclonal antibody recognises one antigen, usually a protein on the surface of the pathogen, and binds only there.
+si26.43|C1|Memory B cells remember the antigen, multiply at once and become plasma cells that pour out antibodies. T cells do not make antibodies.
+si26.44|R1|Plasma cells are active B cells full of rough ER; each can release about 2000 antibodies a second. Memory cells wait for the next infection.
+si26.62|R1|Memory T cells stay for years after the first infection and recognise the same pathogen quickly.
+ba25.14|C1|The chest becomes larger, so the pressure of the gas inside falls (Boyle’s law) below that of the outside air, and air flows in.
+ba25.34|C1|Haemoglobin carries O₂, some CO₂, and takes up H⁺ (buffer). Blood pressure is controlled by the heart, the vessels and hormones.
+ba26.12|R1|The two bronchi enter the lungs and branch there. The pharynx, larynx and trachea lie outside.
+ba26.31|R1|The relaxed diaphragm rises into a dome, which makes the chest smaller. Contracted, it is flat.
+is26.43|R1|Ventilation (breathing) is the movement of air in and out. Inspiration is only half of it, and cellular respiration is the release of energy in cells.
+is26.44|R1|A rich network of blood capillaries just under the mucous membrane gives its heat to the air passing over it.
+is26.46|C1|Lungs have no muscle of their own to breathe with. The diaphragm and the intercostal muscles change the size of the chest, and the lungs follow.
+is26.47|A3|Count the membranes: the alveolar cell (in and out) 2, the capillary wall cell (in and out) 2, and the red cell 1. Total 5.
+kp25.78|R2|IRV is the extra air you can breathe in after a normal breath in, about 3 litres. The extra air you can breathe out is the ERV, and what always stays is the residual volume.
+kp25.79|R2|Carbonic anhydrase in red cells speeds up CO₂ + H₂O → H₂CO₃, which splits into H⁺ and HCO₃⁻. Most CO₂ travels in this form.
+kp25.80|C1|The external intercostals pull the ribs up and outward and the sternum forward, so the chest widens. The diaphragm contracts at the same time.
+kp25.81|C1|Smoke breaks the walls of the alveoli (emphysema), so there is less surface for gas exchange. It also causes lung cancer.
+kp26.41|R1|Bronchioles have only smooth muscle in their walls, so they can become narrow in asthma. The larynx, trachea and bronchi have cartilage.
+kp26.42|C1|Mucus traps dust and germs, and cilia sweep it towards the throat. Gas exchange happens only in the alveoli.
+kp26.44|R1|In emphysema the walls between alveoli break down, leaving large, useless spaces. Chronic bronchitis affects the bronchi, asthma the bronchioles, and pneumonia fills alveoli with fluid.
+pu25.31|R1|The larynx, or voice box, has vocal cords that vibrate as air passes. Dust is trapped in the nose and gases are exchanged in the alveoli.
+pu26.13|C2|Chewing breaks food into small pieces, so enzymes have a larger surface to act on. Saliva does the softening and wetting.
+pu26.76|R1|Bronchioles have circular smooth muscle and no cartilage, so they can narrow or widen. The trachea has rings and the bronchi have plates of cartilage.
+si26.65|R2|The laryngopharynx, the lowest part of the pharynx, opens in front into the larynx (air) and behind into the oesophagus (food). The epiglottis is the flap that guards the larynx.
+ba25.1|R1|Villi are found only in the small intestine, where food is absorbed. The large intestine is smooth inside and mainly takes back water.
+ba26.45|R1|Oxyntic (parietal) cells give out HCl and intrinsic factor. Chief (zymogenic) cells give pepsinogen.
+ba26.46|C1|Blood from the gut passes first through the liver, whose enzymes make drugs and poisons harmless (detoxification).
+ba26.72|R1|The crop stores food in birds and insects. Humans have a stomach, caecum and rectum but no crop.
+is26.49|R1|Heartburn is called pyrosis: acid from the stomach enters the oesophagus when the cardiac sphincter is loose. Cirrhosis is a disease of the liver.
+is26.50|R1|Bile rich in cholesterol can form crystals that grow into gallstones in the gall bladder.
+is26.53|C1|Fasting lowers blood glucose. The brain senses this and the empty stomach contracts strongly: hunger pangs.
+is26.68|R1|Amylase cuts starch into maltose, two glucose units joined by an α-1,4 bond. Cellobiose comes from cellulose.
+kp25.1|R2|Intrinsic factor binds vitamin B₁₂ and lets the ileum absorb it. Without it, red cells are not made properly: pernicious anaemia.
+kp25.2|R2|Alpha cells give glucagon, beta cells insulin, delta cells somatostatin (which slows down both) and F cells pancreatic polypeptide.
+kp25.3|R1|In the duodenum bile and pancreatic juice mix with the food, and most digestion takes place. The gall bladder stores bile and the colon takes back water.
+kp25.4|C2|In the pharyngeal stage the larynx rises and the epiglottis covers it, so food cannot enter the windpipe. Breathing stops for that moment.
+kp26.45|R1|Insulin is made by the beta cells of the pancreas. The liver detoxifies, makes bile and stores vitamin A, iron and glycogen.
+kp26.47|R1|Acid chyme makes the duodenum release secretin, which tells the pancreas to send bicarbonate. Gastrin acts on the stomach.
+kp26.50|C1|Helicobacter pylori lives in the mucus of the stomach and damages the lining, so acid reaches the wall and makes an ulcer. Lack of intrinsic factor causes anaemia, not ulcers.
+nu25.115|R1|Enterokinase, from the intestinal wall, changes trypsinogen into trypsin. Trypsin then activates the other pancreatic enzymes.
+nu26.30|C2|Calcitonin lowers blood calcium: it reduces uptake from the gut, slows bone breakdown and lets the kidney lose more. Parathormone does the opposite.
+pu26.2|C1|The oesophagus only carries food by peristalsis; it makes no digestive enzyme. Mouth, stomach and small intestine all have enzymes.
+pu26.8|R1|The mucosa, the innermost layer, has the gastric glands. Outside it come the submucosa, the muscle layer and the serosa.
+pu26.39|R1|Parietal (oxyntic) cells make HCl, chief cells pepsinogen, mucous cells mucus and G-cells gastrin.
+pu26.63|R1|Pancreatic amylase digests starch. Lipase acts on fat, trypsin on protein, and enterokinase comes from the intestine.
+pu26.64|R1|Acid chyme entering the duodenum triggers secretin, which brings alkaline juice from the pancreas to neutralise the acid.
+si25.54|C3|The jejunum has the largest and most numerous villi, and most sugars, amino acids and fatty acids are absorbed there. The duodenum mainly digests; the ileum finishes the work and takes up vitamin B₁₂ and bile salts.
+si25.61|R1|The appendix is a finger-like tube at the closed end of the caecum, the first part of the large intestine.
+si26.5|R1|HCl changes pepsinogen into pepsin; pepsin then activates more pepsinogen.
+si26.19|C1|Food never passes through the liver. It is an accessory gland that sends bile into the duodenum.
+ba25.17|R1|Aldosterone, from the adrenal cortex, makes the distal tubule and collecting duct take back Na⁺. ADH takes back water.
+ba25.80|C1|Plenty of water keeps the urine dilute, so salts such as calcium oxalate stay dissolved and do not form crystals.
+ba26.35|R1|Ammonia is the most poisonous: 1 g of its nitrogen needs about 500 ml of water. Urea needs about 50 ml and uric acid about 1 ml.
+is25.19|R1|Reptiles, birds and insects excrete uric acid (uricotelic) and save water. Humans and adult frogs excrete urea and freshwater fish ammonia.
+is25.20|C1|Urea is less toxic than ammonia and needs about one tenth of the water, so it suits animals with a limited supply of water.
+is25.57|C2|The kidney takes calcium back from the filtrate and makes the active form of vitamin D (calcitriol), which increases calcium uptake in the gut.
+is26.54|C1|Blood pressure (hydrostatic pressure) in the glomerulus pushes fluid through its wall into Bowman’s capsule. The other steps mostly need ATP or osmosis.
+is26.55|C1|Too much parathormone pulls calcium out of bone into the blood and then into the urine, where it can form stones.
+is26.56|C1|In dehydration more ADH is released, the collecting ducts take back more water, and the urine is small in volume and concentrated.
+is26.57|C1|Body temperature is controlled by the hypothalamus with the skin and muscles. The kidney controls water, ions, pH and wastes.
+kp25.6|C2|The distal tubule pumps H⁺ out into the filtrate when the blood is too acidic and saves HCO₃⁻, so blood pH stays near 7.4.
+kp25.8|C1|Extra water dilutes the blood, so less ADH is released. The collecting ducts take back less water and much dilute urine is passed.
+kp25.9|C2|Glomerular capillaries filter the blood: water and small solutes pass into Bowman’s capsule as the glomerular filtrate. Reabsorption happens later, in the tubules.
+kp25.10|C1|To lose heat, skin vessels widen (vasodilation) and sweat evaporates. Shivering and narrow vessels are answers to cold.
+kp25.11|R1|Uric acid hardly dissolves, so it leaves as a paste with little water, as in birds. Ammonia is the most soluble.
+kp26.51|R1|Glomeruli and Bowman’s capsules lie in the cortex, which looks grainy. The medulla has loops of Henle and collecting ducts.
+kp26.52|C1|Glucose is always filtered, and then the proximal tubule takes back all of it. If it appears in urine, this reabsorption could not keep up, as in diabetes.
+kp26.53|R1|The ascending limb pumps out salt but does not let water follow. The descending limb is the opposite: water leaves and salt stays.
+kp26.54|C1|Dilute blood stops the release of ADH, the collecting ducts become nearly waterproof, and a large volume of dilute urine is formed.
+kp26.55|R1|The efferent arteriole leaves the glomerulus and breaks up into the peritubular capillaries round the tubule. The afferent arteriole brings blood in.
+kp26.56|R2|Kidneys have a large reserve, so a person can live with much damage. Below about 10 to 15% of normal function, dialysis or a transplant is needed.
+kp26.57|R1|The human liver changes toxic ammonia into urea, which is less toxic and leaves in the urine. Uric acid and creatinine leave in small amounts.
+pu25.60|C1|In hot weather the body cools by widening skin vessels and by sweating. If these fail, temperature rises: heat stroke.
+pu25.68|R1|Birds excrete uric acid as a white paste, which saves water and weight. Mammals and amphibians excrete urea.
+pu26.30|C1|Too much calcium in the blood (hypercalcaemia) means more calcium in the urine, where it forms calcium oxalate or phosphate stones, the commonest kinds.
+pu26.38|C1|High temperature breaks the bonds that hold the enzyme’s shape. Low temperature only slows it, and it recovers on warming.
+pu26.48|R1|Afferent = arrives at the glomerulus; Efferent = exits from it. The renal vein carries blood out of the whole kidney.
+pu26.52|C1|Water, salts, glucose and urea are small enough to pass. Plasma proteins and blood cells are too large and stay in the blood.
+si25.6|R1|Urea is the main nitrogenous waste in human urine. The liver makes it from ammonia and CO₂.
+si25.21|R2|Leafy vegetables such as spinach are rich in oxalate, which joins calcium to form calcium oxalate, the commonest kidney stone.
+si25.44|R1|In males the urethra carries both urine and semen, so it belongs to both systems. The ureter carries only urine and the vas deferens only sperms.
+si25.68|C1|ADH makes the collecting ducts take back water, so little urine is left and it is more concentrated than blood: hypertonic.
+si26.6|R2|Collecting ducts join and open at the tip of a renal pyramid, the renal papilla, which empties into a minor calyx.
+si26.34|C2|Narrowing the way out dams up the blood in the glomerulus, so its pressure and filtration rise. Narrowing the afferent arteriole would lower them.
+ba26.68|C1|Interferons are proteins that warn nearby cells and make them block the growth of viruses. They do not kill bacteria.
+is25.13|C1|A probe is a labelled single strand that pairs with a matching sequence, so it can show whether the DNA of a certain pathogen is present.
+is26.60|R1|Ligase joins the sugar–phosphate backbones of two DNA pieces: it is the “glue”. Restriction endonuclease is the “scissors”.
+is26.61|R1|A probe is a short, single, labelled strand that pairs with its complementary DNA and so marks its place.
+kp25.16|R1|Antibodies made by one clone of identical B cells are all alike and bind one site: monoclonal antibodies. They are made with hybridoma cells.
+kp25.17|C2|In gene therapy a vector, usually a harmless virus, carries the normal gene into the patient’s cells. The others in the list do not carry genes.
+kp26.58|C1|Probes come from DNA technology: they find the DNA of the bacterium directly, so there is no need to wait days for a culture to grow.
+kp26.59|C1|Viruses are naturally good at putting their genes into cells. With the harmful genes removed they are the commonest vectors in human gene therapy; plasmids are used mostly with bacteria.
+kp26.61|C1|Nanoparticles can carry a drug to the target cells and help in diagnosis. Biofertilisers supply nitrogen, and biochips are the miniature laboratories; the other pairs are swapped.
+pu26.33|R1|Reverse transcriptase makes complementary DNA on an RNA template. It was found in retroviruses and is used to make genes without introns.
+si25.22|R1|Bacteria carrying the human insulin gene have made insulin for diabetics since 1982. Erythropoietin is for anaemia.
+si25.75|C2|The gene for a surface antigen of the pathogen is cloned and its harmless protein is used as the vaccine, as for hepatitis B. The body then makes its own antibodies.

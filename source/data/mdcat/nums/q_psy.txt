@@ -1,0 +1,50 @@
+9¦R1¦Doctor is to hospital as teacher is to¦school¦book¦student¦lesson¦Each person is matched with the place of work.
+9¦R1¦Scalpel is to surgeon as brush is to¦painter¦colour¦wall¦picture¦A tool is matched with the person who uses it.
+9¦R1¦Which word does not belong with the others?¦Carrot¦Mango¦Apple¦Banana¦The other three are fruits. A carrot is a root.
+9¦R1¦Which word does not belong with the others?¦Rapid¦Calm¦Peaceful¦Quiet¦Rapid means fast. The others describe stillness.
+9¦R1¦Hot is to cold as brave is to¦cowardly¦strong¦soldier¦bold¦Hot and cold are opposites, and so are brave and cowardly.
+9¦R1¦Finger is to hand as petal is to¦flower¦leaf¦garden¦root¦A part is matched with the whole.
+9¦A1¦What comes next: 5, 10, 15, 20, …?¦25¦30¦24¦22¦Add 5 each time: 20 + 5 = 25.
+9¦A1¦What comes next: 64, 32, 16, 8, …?¦4¦2¦6¦0¦Each number is half of the one before.
+9¦A2¦What comes next: 1, 4, 9, 16, 25, …?¦36¦30¦35¦49¦These are squares: 1², 2², 3², 4², 5², 6².
+9¦A2¦What comes next: 7, 14, 12, 24, 22, …?¦44¦20¦42¦24¦Multiply by 2, then take away 2: 22 × 2 = 44.
+9¦A1¦What comes next: A, C, E, G, …?¦I¦H¦J¦K¦One letter is left out each time.
+9¦A2¦What comes next: Z, X, U, Q, …?¦L¦M¦N¦K¦The steps back are 2, 3, 4 and then 5: Q − 5 = L.
+9¦A1¦Five pens cost Rs 150. What do eight pens cost?¦Rs 240¦Rs 200¦Rs 250¦Rs 180¦One pen costs Rs 30, and 8 × 30 = 240.
+9¦A2¦A box holds 3 red and 2 blue balls. The chance of drawing a blue one is¦2/5¦2/3¦1/2¦3/5¦Two of the five balls are blue.
+9¦A2¦20% of a number is 40. The number is¦200¦80¦8¦400¦40 ÷ 0.20 = 200.
+9¦A2¦The average of 4, 8 and a third number is 9. The third number is¦15¦9¦12¦6¦The total must be 27, and 27 − 12 = 15.
+9¦A2¦A clock shows 3:00. The angle between its hands is¦90°¦60°¦120°¦45°¦Each hour is 30°, and 3 × 30 = 90°.
+9¦A2¦Sara is 4 years older than Hina. Their ages add up to 28. How old is Hina?¦12¦16¦14¦10¦28 − 4 = 24, and half of that is 12.
+9¦A2¦A bus covers 150 km in 2.5 hours. Its average speed is¦60 km/h¦75 km/h¦50 km/h¦375 km/h¦150 ÷ 2.5 = 60.
+9¦A2¦If 3 March is a Tuesday, 24 March is a¦Tuesday¦Wednesday¦Monday¦Friday¦The difference is 21 days, exactly three weeks.
+9¦A2¦Asad faces north, turns right, then right again. He now faces¦south¦east¦west¦north¦First right is east, second right is south.
+9¦A2¦Pointing to a man, Zara says, “He is my mother’s brother.” The man is Zara’s¦uncle¦cousin¦grandfather¦nephew¦A mother’s brother is a maternal uncle.
+9¦A2¦If PEN is written as QFO, INK is written as¦JOL¦JOK¦HMJ¦JNL¦Each letter moves one step forward: I→J, N→O, K→L.
+9¦A2¦In a code, 2 + 3 = 10 and 4 + 5 = 36. By the same rule 3 + 6 = ?¦27¦18¦9¦54¦The rule is (a + b) × a: 5 × 2 = 10, 9 × 4 = 36, 9 × 3 = 27.
+9¦C2¦All pilots are fit. Omar is not fit. Therefore¦Omar is not a pilot¦Omar is a pilot¦no fit person is a pilot¦all fit people are pilots¦A pilot must be fit, so a person who is not fit cannot be a pilot.
+9¦C2¦Some students play cricket. All who play cricket are active. Therefore¦some students are active¦all students are active¦no student is active¦all active people are students¦The students who play cricket are active. Nothing is known of the rest.
+9¦A2¦How many triangles are formed when both diagonals of a square are drawn?¦8¦4¦6¦2¦Four small ones and four large ones, each made of two small ones.
+9¦A1¦How many edges does a cube have?¦12¦6¦8¦10¦It has 6 faces, 8 corners and 12 edges.
+9¦A2¦A paper is folded in half twice and one hole is punched through it. How many holes are there when it is opened?¦4¦2¦1¦8¦Two folds make four layers, and each layer gets a hole.
+9¦A2¦Which number is wrong in the series 2, 4, 8, 15, 32?¦15¦8¦4¦32¦Each number should be double the one before, so 16 belongs there.
+9¦A2¦Four people shake hands with each other once. How many handshakes are there?¦6¦4¦8¦12¦4 × 3 ÷ 2 = 6, since each handshake is shared by two.
+9¦A2¦A tank is filled by a tap in 4 hours and emptied by a hole in 12 hours. With both open it fills in¦6 hours¦8 hours¦3 hours¦16 hours¦1/4 − 1/12 = 2/12 = 1/6 of the tank each hour.
+9¦A2¦The letters of LISTEN can be arranged to make¦SILENT¦LITTLE¦NESTLE¦LISTED¦Both words use E, I, L, N, S and T once.
+9¦A1¦Which is the greatest?¦0.7¦0.65¦0.07¦0.69¦Compare the tenths first, then the hundredths: 0.70 > 0.69 > 0.65 > 0.07.
+9¦C2¦You see a classmate copying from a phone in a test. The most responsible step is to¦tell the invigilator quietly¦copy from him¦shout at him across the hall¦take his phone by force¦It stops unfair conduct through the right person and does not disturb others.
+9¦C2¦You are given a duty that you do not know how to do. The best response is to¦ask for guidance and then do it¦do it wrongly and say nothing¦refuse at once¦leave it for someone else¦It shows both honesty and willingness to learn.
+9¦C2¦Your group disagrees about a plan and time is short. A good leader would¦hear each view briefly and then decide¦let the group quarrel¦decide without hearing anyone¦leave the group¦The team is heard, and the work still finishes in time.
+9¦C2¦A friend tells you that he feels hopeless and cannot sleep. The best response is to¦listen and help him reach someone he trusts or a doctor¦tell him to stop complaining¦laugh it off¦tell everyone in class¦He needs to be taken seriously and brought to real help, with respect for his privacy.
+9¦C2¦You made a mistake in a report that nobody has noticed. You should¦tell your senior and correct it¦wait until someone finds it¦blame a colleague¦destroy the report¦In medicine an open correction protects patients, and it builds trust.
+9¦C2¦An angry relative shouts at you in a hospital. The best first response is to¦stay calm, listen and explain¦shout back¦walk away without a word¦threaten him¦Fear often looks like anger. A calm answer usually lowers the tension.
+9¦C2¦Two tasks arrive together: a bleeding patient and an unfinished form. You should¦help the patient first¦finish the form first¦do neither until told¦ask a visitor to decide¦Danger to life comes before paperwork.
+9¦C2¦You fail in a task that you had prepared well for. The most useful reaction is to¦find what went wrong and try again¦give up the goal¦blame luck¦hide the result¦A setback becomes useful only when it changes the next attempt.
+9¦A2¦A is the father of B, and B is the sister of C. A is C’s¦father¦brother¦uncle¦son¦Brothers and sisters share the same father.
+9¦A2¦Water rises in a pond and doubles every day. The pond is full on day 10. It was half full on day¦9¦5¦8¦2¦It doubles in one day, so one day earlier it was half full.
+9¦R1¦Choose the word that means the same as RAPID.¦Quick¦Heavy¦Late¦Rough¦Rapid and quick both mean fast.
+9¦R1¦Choose the word opposite in meaning to EXPAND.¦Contract¦Stretch¦Grow¦Extend¦Contract (stress on the second part) means to become smaller.
+9¦A2¦Six years ago Bilal was half as old as he is now. His age now is¦12¦6¦18¦9¦x − 6 = x/2, so x = 12.
+9¦A2¦A shopkeeper buys an item for Rs 400 and sells it for Rs 500. His profit is¦25%¦20%¦100%¦80%¦100 ÷ 400 × 100 = 25%. Profit is counted on the cost price.
+9¦A2¦Which shape comes next: triangle, square, pentagon, …?¦Hexagon¦Circle¦Octagon¦Rectangle¦The number of sides grows by one: 3, 4, 5, 6.
+9¦A2¦Mirror image: a clock seen in a mirror shows 9:00. The real time is¦3:00¦9:00¦6:00¦12:00¦A mirror exchanges left and right, so 9 and 3 change places.

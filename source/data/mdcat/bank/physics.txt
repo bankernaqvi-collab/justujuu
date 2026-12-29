@@ -1,0 +1,97 @@
+1¦A2¦Two forces of 6 N and 8 N act at right angles. Their resultant is¦10 N¦14 N¦2 N¦48 N¦R = √(6² + 8²) = √100 = 10 N.
+1¦A2¦The resultant of two forces of 5 N and 12 N CANNOT be¦20 N¦7 N¦13 N¦17 N¦The resultant must lie between 12 − 5 = 7 N and 12 + 5 = 17 N.
+1¦A2¦The scalar product of A = 2i + 3j and B = 4i − 2j is¦2¦14¦8i − 6j¦−2¦A·B = 2 × 4 + 3 × (−2) = 8 − 6 = 2.
+1¦C1¦The cross product of two parallel vectors is¦zero¦maximum¦equal to their sum¦equal to 1¦|A × B| = AB sin θ and sin 0° = 0.
+1¦A2¦A 40 N weight hangs 0.5 m from the pivot of a light beam. What force 2 m from the pivot on the other side balances it?¦10 N¦160 N¦20 N¦40 N¦Equal torques: 40 × 0.5 = F × 2, so F = 10 N.
+1¦C2¦A body moving with constant velocity is¦in dynamic equilibrium¦not in equilibrium¦in static equilibrium¦accelerating¦Its acceleration is zero, so the net force is zero, although it moves.
+2¦A1¦A car speeds up from 10 m/s to 30 m/s in 5 s. Its acceleration is¦4 m/s²¦6 m/s²¦8 m/s²¦2 m/s²¦a = (30 − 10) ÷ 5 = 4 m/s².
+2¦A2¦A stone is dropped from rest. How far does it fall in 3 s? (g = 10 m/s²)¦45 m¦30 m¦90 m¦15 m¦s = ½gt² = ½ × 10 × 9 = 45 m.
+2¦C2¦The area under a velocity–time graph gives¦displacement¦acceleration¦force¦momentum¦Velocity × time = displacement. The slope gives acceleration.
+2¦A2¦A 2 kg toy gun at rest fires a 0.02 kg bullet at 300 m/s. The recoil speed is¦3 m/s¦30 m/s¦0.3 m/s¦6 m/s¦Momentum is conserved: 2v = 0.02 × 300 = 6, so v = 3 m/s.
+2¦A2¦A ball is thrown at 20 m/s at 30° to the ground. The time of flight is (g = 10 m/s²)¦2 s¦1 s¦4 s¦3.5 s¦T = 2v sin θ ÷ g = 2 × 20 × 0.5 ÷ 10 = 2 s.
+2¦C2¦At the top of its path a projectile has¦zero vertical velocity but acceleration g¦zero velocity and zero acceleration¦zero horizontal velocity¦maximum vertical velocity¦The horizontal velocity never changes, and gravity acts at every point.
+2¦A2¦A force of 50 N acts on a ball for 0.02 s. The change in its momentum is¦1 N s¦2500 N s¦0.4 N s¦10 N s¦Impulse = Ft = 50 × 0.02 = 1 N s.
+3¦A1¦A force of 20 N moves a box 5 m at 60° to the force. The work done is¦50 J¦100 J¦87 J¦10 J¦W = Fd cos θ = 20 × 5 × 0.5 = 50 J.
+3¦A2¦If the speed of a car is doubled, its kinetic energy becomes¦4 times¦2 times¦8 times¦half¦K = ½mv², so doubling v gives 2² = 4 times.
+3¦A2¦A pump lifts 300 kg of water through 10 m in 1 minute. Its power is (g = 10 m/s²)¦500 W¦30 000 W¦3000 W¦50 W¦P = mgh ÷ t = 300 × 10 × 10 ÷ 60 = 500 W.
+3¦A2¦A 2 kg body falls 5 m from rest. Its speed on reaching the ground is (g = 10 m/s²)¦10 m/s¦100 m/s¦50 m/s¦7 m/s¦mgh = ½mv², so v = √(2gh) = √100 = 10 m/s. The mass does not matter.
+4¦A1¦A wheel turns through 180°. In radians this is¦π¦2π¦π/2¦180π¦360° = 2π rad, so 180° = π rad.
+4¦A2¦A body moves in a circle of radius 2 m at 4 m/s. Its centripetal acceleration is¦8 m/s²¦2 m/s²¦32 m/s²¦16 m/s²¦a = v² ÷ r = 16 ÷ 2 = 8 m/s².
+4¦C2¦A spinning skater pulls in her arms and turns faster because¦her moment of inertia decreases¦her angular momentum increases¦an outside torque acts on her¦her mass decreases¦L = Iω stays constant with no outside torque, so a smaller I needs a larger ω.
+4¦A2¦A point on a wheel of radius 0.5 m has angular speed 10 rad/s. Its linear speed is¦5 m/s¦20 m/s¦10 m/s¦0.05 m/s¦v = rω = 0.5 × 10 = 5 m/s.
+4¦A2¦If the speed of a car on a curve is tripled, the centripetal force needed becomes¦9 times¦3 times¦6 times¦one third¦F = mv² ÷ r, so 3² = 9 times. This is why fast bends are dangerous.
+5¦A2¦Water flows at 2 m/s in a pipe of area 6 cm². Its speed where the area is 3 cm² is¦4 m/s¦1 m/s¦2 m/s¦12 m/s¦A₁v₁ = A₂v₂, so v₂ = 6 × 2 ÷ 3 = 4 m/s.
+5¦C1¦According to Bernoulli’s principle, where the speed of a fluid is high its pressure is¦low¦high¦zero¦unchanged¦Total energy along the flow is constant, so more kinetic energy means less pressure.
+5¦A2¦A tank has a small hole 5 m below the water surface. The water comes out at (g = 10 m/s²)¦10 m/s¦5 m/s¦50 m/s¦100 m/s¦Torricelli: v = √(2gh) = √(2 × 10 × 5) = 10 m/s.
+5¦C2¦A falling raindrop reaches terminal velocity when¦the drag and the upthrust balance its weight¦gravity becomes zero¦its mass becomes zero¦it stops moving¦The net force is then zero, so it falls on at constant speed.
+5¦A2¦If the radius of a small falling drop is doubled, its terminal velocity becomes¦4 times¦2 times¦8 times¦half¦v = 2r²(ρ − σ)g ÷ 9η, so v grows with r².
+6¦A1¦A wave has frequency 50 Hz and wavelength 4 m. Its speed is¦200 m/s¦12.5 m/s¦54 m/s¦0.08 m/s¦v = fλ = 50 × 4 = 200 m/s.
+6¦A2¦The length of a simple pendulum is made 4 times as long. Its period becomes¦2 times¦4 times¦half¦16 times¦T = 2π√(l/g), so √4 = 2.
+6¦C1¦In simple harmonic motion, acceleration is greatest at¦the extreme positions¦the mean position¦every point equally¦halfway only¦a = −ω²x, so it is greatest where the displacement is greatest. The speed there is zero.
+6¦A2¦The fundamental frequency of a stretched string is 200 Hz. Its third harmonic is¦600 Hz¦400 Hz¦66.7 Hz¦800 Hz¦fₙ = nf₁ = 3 × 200 = 600 Hz.
+6¦A3¦A pipe closed at one end gives a fundamental of 100 Hz. The next frequency it can give is¦300 Hz¦200 Hz¦150 Hz¦400 Hz¦A closed pipe gives only odd harmonics: 1, 3, 5 … times the fundamental.
+6¦C2¦Light from a star moving away from us shows¦a shift towards red¦a shift towards blue¦no change¦a greater speed of light¦The waves are stretched, so their wavelength is longer (Doppler effect).
+6¦A2¦Two tuning forks of 256 Hz and 260 Hz are sounded together. The number of beats per second is¦4¦516¦258¦2¦Beat frequency = 260 − 256 = 4 Hz.
+7¦A2¦A gas takes in 500 J of heat and does 200 J of work. Its internal energy changes by¦+300 J¦+700 J¦−300 J¦+200 J¦ΔU = Q − W = 500 − 200 = 300 J.
+7¦C1¦In an isothermal change of an ideal gas¦internal energy stays constant¦no heat is exchanged¦the volume stays constant¦no work is done¦Internal energy depends only on temperature, so all the heat taken in becomes work.
+7¦C2¦A gas expands suddenly and cools. The change is nearly¦adiabatic¦isothermal¦isochoric¦isobaric¦There is no time for heat to enter, so the work is done at the cost of internal energy.
+8¦A2¦The distance between two charges is doubled. The force between them becomes¦one quarter¦half¦double¦4 times¦F ∝ 1/r², so 1/2² = 1/4.
+8¦A1¦A capacitor of 5 µF is charged to 20 V. The charge stored is¦100 µC¦4 µC¦25 µC¦0.25 µC¦Q = CV = 5 × 20 = 100 µC.
+8¦A2¦Two capacitors of 3 µF and 6 µF are joined in series. Their combined capacitance is¦2 µF¦9 µF¦4.5 µF¦0.5 µF¦C = 3 × 6 ÷ (3 + 6) = 2 µF.
+8¦A2¦The energy stored in a 2 µF capacitor at 100 V is¦0.01 J¦0.1 J¦100 J¦0.0001 J¦½CV² = ½ × 2 × 10⁻⁶ × 10⁴ = 0.01 J.
+9¦A1¦A 12 V battery drives 3 A through a resistor. Its resistance is¦4 Ω¦36 Ω¦15 Ω¦0.25 Ω¦R = V ÷ I = 12 ÷ 3 = 4 Ω.
+9¦A2¦A 100 W lamp is used 10 hours a day. The units (kWh) used in 30 days are¦30¦1000¦3¦300¦0.1 kW × 300 h = 30 kWh.
+9¦A2¦A cell of e.m.f. 1.5 V and internal resistance 0.5 Ω drives a current through a 2.5 Ω resistor. The current is¦0.5 A¦0.6 A¦3 A¦0.75 A¦I = E ÷ (R + r) = 1.5 ÷ 3 = 0.5 A.
+9¦A2¦Resistors of 6 Ω and 3 Ω are joined in parallel. The total resistance is¦2 Ω¦9 Ω¦4.5 Ω¦0.5 Ω¦R = 6 × 3 ÷ (6 + 3) = 2 Ω. It is always less than the smaller one.
+10¦A2¦A wire 0.5 m long carries 4 A at right angles to a field of 0.2 T. The force on it is¦0.4 N¦4 N¦0.04 N¦1.6 N¦F = BIL = 0.2 × 4 × 0.5 = 0.4 N.
+10¦C1¦A charge moving parallel to a magnetic field feels¦no force¦maximum force¦a force along the field¦a force that stops it¦F = qvB sin θ and sin 0° = 0.
+10¦C2¦A charged particle enters a uniform magnetic field at right angles. Its¦direction changes but its speed does not¦speed changes but its direction does not¦speed and direction both change¦kinetic energy increases¦The force is always at 90° to the velocity, so it does no work and the path is a circle.
+10¦A2¦A magnetic field of 0.3 T passes at right angles through a loop of 0.02 m². The flux is¦0.006 Wb¦0.06 Wb¦15 Wb¦0.32 Wb¦Φ = BA = 0.3 × 0.02 = 0.006 Wb.
+10¦R1¦A galvanometer is changed into an ammeter by joining¦a small resistance in parallel¦a large resistance in series¦a small resistance in series¦a capacitor in parallel¦The shunt carries most of the current. A large series resistance makes a voltmeter.
+11¦A2¦The flux through a coil of 100 turns changes by 0.02 Wb in 0.1 s. The induced e.m.f. is¦20 V¦2 V¦0.2 V¦200 V¦E = NΔΦ ÷ Δt = 100 × 0.02 ÷ 0.1 = 20 V.
+11¦A2¦A transformer has 200 turns in the primary and 50 in the secondary. For 220 V input the output is¦55 V¦880 V¦44 V¦220 V¦Vs = Vp × Ns/Np = 220 × 50/200 = 55 V.
+11¦C2¦A transformer does not work on steady direct current because¦the magnetic flux does not change¦its coils have no resistance¦direct current has no voltage¦the iron core melts¦An e.m.f. is induced only by changing flux.
+11¦A2¦A 2 m rod moves at 5 m/s at right angles to a field of 0.4 T. The e.m.f. across it is¦4 V¦1 V¦0.4 V¦10 V¦E = vBL = 5 × 0.4 × 2 = 4 V.
+12¦A2¦The peak value of an alternating voltage is 311 V. Its r.m.s. value is about¦220 V¦440 V¦311 V¦155 V¦V(rms) = 0.707 × 311 ≈ 220 V, the usual home supply.
+12¦C1¦In a purely inductive circuit the current¦lags the voltage by 90°¦leads the voltage by 90°¦is in phase with the voltage¦is always zero¦The back e.m.f. delays the current. In a capacitor the current leads.
+12¦A2¦If the frequency of a supply is doubled, the reactance of a capacitor becomes¦half¦double¦4 times¦unchanged¦X = 1 ÷ (2πfC), so it falls as f rises. For an inductor X = 2πfL rises.
+12¦A3¦A series circuit has R = 30 Ω, inductive reactance 60 Ω and capacitive reactance 20 Ω. Its impedance is¦50 Ω¦110 Ω¦70 Ω¦40 Ω¦Z = √(R² + (X_L − X_C)²) = √(30² + 40²) = 50 Ω.
+12¦C2¦At resonance in a series RLC circuit¦impedance is least and current greatest¦impedance is greatest and current least¦current is zero¦the resistance is zero¦The two reactances are equal and cancel, so only R remains.
+13¦R1¦A p-type semiconductor is made by adding to silicon an element of group¦III¦V¦VI¦II¦Boron or indium has three outer electrons and leaves holes. Group V elements give n-type.
+13¦C1¦When a p–n junction is forward biased, its depletion region¦becomes narrower¦becomes wider¦stays the same¦disappears for ever¦The battery pushes charge carriers towards the junction, so current flows easily.
+13¦R1¦A device that changes a.c. into d.c. is a¦rectifier¦transformer¦amplifier¦oscillator¦Diodes let current pass in one direction only.
+13¦A2¦Both inputs of a NAND gate are 1. Its output is¦0¦1¦2¦undefined¦AND gives 1, and NOT turns it into 0. For all other inputs a NAND gate gives 1.
+14¦A2¦The energy of a photon of frequency 5 × 10¹⁴ Hz is (h = 6.63 × 10⁻³⁴ J s)¦3.3 × 10⁻¹⁹ J¦3.3 × 10⁻²⁰ J¦1.3 × 10⁻⁴⁸ J¦7.5 × 10⁻¹⁹ J¦E = hf = 6.63 × 10⁻³⁴ × 5 × 10¹⁴ = 3.3 × 10⁻¹⁹ J.
+14¦C2¦In the photoelectric effect, brighter light of the same colour gives¦more electrons per second¦electrons with more energy¦a higher work function¦a lower threshold frequency¦More photons knock out more electrons. The energy of each electron depends only on frequency.
+14¦A2¦Light of photon energy 5 eV falls on a metal of work function 2 eV. The maximum kinetic energy of the electrons is¦3 eV¦7 eV¦2.5 eV¦10 eV¦K(max) = hf − φ = 5 − 2 = 3 eV.
+14¦A2¦The momentum of a particle is doubled. Its de Broglie wavelength becomes¦half¦double¦4 times¦one quarter¦λ = h/p, so a larger momentum means a shorter wave.
+14¦C2¦Which colour of light has photons of the greatest energy?¦Violet¦Red¦Yellow¦Green¦E = hf, and violet has the highest frequency of visible light.
+15¦A2¦The energy of the electron in the second orbit of hydrogen is¦−3.4 eV¦−13.6 eV¦−6.8 eV¦−1.51 eV¦Eₙ = −13.6 ÷ n² = −13.6 ÷ 4 = −3.4 eV.
+15¦R1¦The Balmer series of hydrogen lies mostly in the¦visible region¦ultraviolet region¦infrared region¦X-ray region¦Electrons fall to n = 2. The Lyman series (to n = 1) is in the ultraviolet.
+15¦A2¦The radius of the first Bohr orbit is 0.053 nm. The radius of the third is¦0.477 nm¦0.159 nm¦0.106 nm¦0.018 nm¦rₙ = n²r₁ = 9 × 0.053 = 0.477 nm.
+15¦A2¦An electron falls from −1.51 eV to −3.4 eV. The energy of the photon given out is¦1.89 eV¦4.91 eV¦3.4 eV¦1.51 eV¦Difference = −1.51 − (−3.4) = 1.89 eV, the red line of hydrogen.
+15¦A3¦How many different spectral lines can appear when hydrogen atoms in the n = 4 state return to the ground state?¦6¦3¦4¦10¦n(n − 1) ÷ 2 = 4 × 3 ÷ 2 = 6: 4→3, 4→2, 4→1, 3→2, 3→1 and 2→1.
+16¦A2¦A sample of 80 g has a half-life of 5 days. After 15 days the mass left is¦10 g¦20 g¦40 g¦5 g¦Three half-lives: 80 → 40 → 20 → 10 g.
+16¦C1¦When a nucleus emits a beta (minus) particle, its atomic number¦increases by 1¦decreases by 1¦decreases by 2¦does not change¦A neutron changes into a proton and an electron. The mass number stays the same.
+16¦A2¦Uranium-238 (Z = 92) emits an alpha particle. The new nucleus has¦A = 234, Z = 90¦A = 236, Z = 91¦A = 234, Z = 92¦A = 238, Z = 93¦An alpha particle takes away 4 from the mass number and 2 from the atomic number.
+16¦C2¦Gamma rays are more useful than alpha rays to treat a deep tumour because they¦penetrate the body much further¦carry a positive charge¦ionise far more strongly¦have a large mass¦Alpha particles are stopped by the skin. Gamma rays pass through tissue and can be aimed from several sides.
+16¦R1¦Which particles are made of three quarks?¦Protons and neutrons¦Electrons and muons¦Photons¦Neutrinos¦The proton is uud and the neutron udd. Electrons and neutrinos are leptons and have no parts that we know of.
+16¦A2¦The mass defect of a nucleus is 0.1 u. Its binding energy is about (1 u = 931 MeV)¦93.1 MeV¦931 MeV¦9.31 MeV¦9310 MeV¦E = 0.1 × 931 = 93.1 MeV.
+2¦C1¦A car covers equal changes of velocity in equal times. Its acceleration is¦uniform¦variable¦zero¦negative¦Uniform acceleration means that velocity changes by the same amount every second, like a stone in free fall without air.
+2¦C2¦Passengers fall forward when a bus stops suddenly. This is explained by¦inertia (Newton’s first law)¦Newton’s third law¦the law of gravitation¦conservation of energy¦The feet stop with the bus while the upper body tends to go on moving.
+2¦C2¦A rocket rises because the gases pushed down push the rocket up. This is an example of Newton’s¦third law¦first law¦second law only¦law of gravitation¦Action and reaction are equal, opposite and act on two different bodies: gas and rocket.
+2¦A2¦Two balls approach each other at 4 m/s and 3 m/s and collide elastically. Their relative speed of separation is¦7 m/s¦1 m/s¦3.5 m/s¦0¦In an elastic collision the speed of approach (4 + 3) equals the speed of separation.
+3¦C1¦Work done against friction usually appears as¦heat¦potential energy¦light¦electrical energy¦Rub your hands together and they become warm. That energy is lost for useful work.
+4¦A1¦One radian is about¦57.3°¦60°¦90°¦180°¦360° ÷ 2π = 57.3°. It is the angle for which the arc equals the radius.
+5¦R1¦Flow in which each particle follows the same smooth path as the one before it is called¦laminar¦turbulent¦viscous¦random¦It is also called streamline or steady flow.
+5¦C2¦Smooth flow in a pipe turns turbulent when the¦speed goes above a critical value¦fluid is cooled¦pressure is zero¦pipe is made horizontal¦Eddies then form and resistance rises. Doctors hear them as murmurs in narrowed arteries.
+6¦C1¦In a transverse wave the particles move¦at right angles to the direction of the wave¦along the direction of the wave¦in the same direction as energy¦not at all¦Waves on a rope and light are transverse. Sound is longitudinal.
+6¦A2¦Two waves of amplitude 3 cm and 5 cm meet crest to crest. The displacement there is¦8 cm¦2 cm¦15 cm¦4 cm¦Superposition: displacements add. Crest on trough would give 2 cm.
+6¦C2¦A body moves steadily round a circle. The motion of its shadow on a diameter is¦simple harmonic¦uniform¦circular¦uniformly accelerated¦The shadow moves to and fro, fastest in the middle and at rest for a moment at the ends.
+7¦A2¦How much heat raises 2 mol of a gas by 10 K at constant volume, if Cv = 20.8 J mol⁻¹ K⁻¹?¦416 J¦208 J¦832 J¦41.6 J¦Q = nCvΔT = 2 × 20.8 × 10 = 416 J. Molar heat is for one mole, specific heat for one kilogram.
+7¦R1¦The mathematical form of the first law of thermodynamics is¦Q = ΔU + W¦PV = nRT¦Q = mcΔT¦W = Fd¦Heat supplied goes partly into internal energy and partly into work. It is conservation of energy.
+8¦C2¦Two charges are moved from air into water (relative permittivity about 80). The force between them becomes¦80 times smaller¦80 times larger¦zero¦unchanged¦F is divided by the relative permittivity of the medium. This is why salts dissolve in water.
+8¦R1¦Electric field lines start from¦positive charges and end on negative charges¦negative charges and end on positive charges¦magnets¦neutral bodies only¦They never cross. Where they are close together the field is strong.
+11¦R1¦Faraday’s law states that the induced e.m.f. is proportional to the¦rate of change of magnetic flux¦resistance of the coil¦area of the wire¦square of the current¦E = −NΔΦ/Δt. The minus sign expresses Lenz’s law.
+11¦C2¦Electric power is sent over long distances at high voltage because¦the current, and so the heat lost, is small¦the wires then have no resistance¦high voltage is safer¦the frequency becomes higher¦For the same power, more volts mean fewer amperes, and the loss is I²R. Step-down transformers lower it for homes.
+6¦C1¦Light from the Sun reaches us through empty space, but sound cannot, because sound¦needs a medium to travel¦is a transverse wave¦has a very high frequency¦carries no energy¦Sound is a mechanical wave made by moving particles. Light is electromagnetic and needs no medium.

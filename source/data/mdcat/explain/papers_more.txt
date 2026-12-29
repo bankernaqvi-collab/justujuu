@@ -1,0 +1,11 @@
+kp26.72|R1|Glycoproteins stand in the outer face of the plasma membrane, where they help cells to recognise each other and act as receptors.
+pu26.24|C2|Enterokinase from the wall of the duodenum changes trypsinogen into trypsin. Without it trypsinogen stays inactive, and so do the enzymes that trypsin switches on.
+si26.111|R1|A carboxylic acid and an alcohol join and lose water to give an ester: propanoic acid + ethanol → ethyl propanoate + H₂O. This is esterification.
+pu25.96|C1|Four electron pairs point to the corners of a tetrahedron. When one is a lone pair, the atoms form a trigonal pyramid, as in NH₃ (107°).
+kp26.133|C2|Water adds to ethyne and first gives vinyl alcohol, CH₂=CHOH. This is unstable and changes at once into ethanal (acetaldehyde).
+pu25.8|R1|Both have sarcomeres in rows, so both look striped. Cardiac muscle is involuntary and has intercalated discs, while skeletal muscle is voluntary and has many nuclei.
+pu26.45|R2|Peritubular capillaries surround the tubule. Glucose, amino acids, salts and water that the tubule takes back pass into their blood.
+si25.125|C2|Pent-1-ene ends in =CH₂, so one carbon of the double bond carries two equal groups. Cis–trans forms need two different groups on each carbon.
+kp25.83|C1|In a capacitor the current is greatest when the voltage is changing fastest, that is at zero voltage. The current therefore leads by 90°.
+pu26.101|R1|Acidified potassium dichromate is a strong oxidising agent. It takes a primary alcohol to the aldehyde and then to the carboxylic acid.
+kp25.90|A1|v = u + at = 0 + 3 × 5 = 15 m/s.

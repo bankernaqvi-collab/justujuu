@@ -467,6 +467,7 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 @media(max-width:380px){.brand small{display:none}}
 /* ---------- question levels (bank audit) ---------- */
 .qn .lv{flex:none;align-self:flex-start;height:auto;margin-top:5px;display:inline-block;margin-left:8px;font-size:11.5px;font-weight:600;line-height:1;padding:3px 7px;border-radius:99px;vertical-align:2px;white-space:nowrap}
+.lvt{background:#e6eefb;color:#24427a}
 .lv1{background:#e6f4ea;color:#1e6b38}.lv2{background:#fff4d6;color:#7a5600}.lv3{background:#fde4e8;color:#9b1c33}
 .lvbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 14px;font-size:14.5px}
 .lvbar>span{color:var(--mute);margin-right:2px}
@@ -1157,3 +1158,6 @@ details.faq{border-bottom:1px solid #e1e5ef;padding:10px 0}details.faq summary{c
 .cf-feed .btn,.cf-w .btn,#cfdesk .btn,.cf-dialog .btn{font-family:inherit;font-size:15.5px;font-weight:600}
 .cf-item>.qa-meta{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center;font-size:14px}.cf-pick,.cf-pick input{margin:0!important}
 @media(max-width:640px){.cf-feed .cf-filters,#cfdesk .cf-filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.cf-filters button{white-space:nowrap;flex:none}}
+/* MDCAT audit, 29 Dec 2026: kind and level of a past question */
+.mpk{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:99px;background:#e6eefb;color:#24427a;font-size:12px;font-weight:600;white-space:nowrap}
+.mcq[data-ty] .qn{flex-wrap:wrap}.mcq[data-ty] .qn>span[dir]{flex:1 1 calc(100% - 60px);min-width:0}.mcq[data-ty] .qn .lvt{margin-left:40px}
