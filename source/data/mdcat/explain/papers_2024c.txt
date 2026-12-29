@@ -1,0 +1,387 @@
+ba24.1|R1|The poliovirus mostly attacks children under five, which is why the drops are given at this age.
+ba24.2|R1|Viruses are grouped by shape (rod, sphere, tadpole), by DNA or RNA, and by whether they have an envelope.
+ba24.3|R1|Hepatitis is inflammation of the liver: jaundice, tiredness, pain in the belly. Loss of helper T cells belongs to AIDS.
+ba24.4|R1|Psilotum is a living psilopsid, with neither true roots nor true leaves. Lycopodium is a club moss, a lycopsid.
+ba24.5|R1|Many archaebacteria live in extreme places: boiling vents, salt lakes and the gut of cattle.
+ba24.6|C1|Three germ layers allow tissues, organs and systems, so cells are highly specialized. Two layers, mesoglea and radial symmetry fit the diploblasts.
+ba24.7|R1|Each of them is made of two sugar units.
+ba24.8|R2|Slime is a loose, soluble layer outside the wall. A capsule is thick and firmly bound.
+ba24.9|C2|The diploid sporophyte makes haploid spores by meiosis. These grow into gametophytes, which make gametes by mitosis.
+ba24.10|R1|In hemichordates, as in echinoderms and chordates, the first opening of the embryo becomes the anus: deuterostomes.
+ba24.11|C2|In flowering plants the visible sporophyte is root, stem and leaves. The capsule belongs to mosses, and the gametophyte is hidden inside the flower.
+ba24.12|R1|In Homo sapiens, Homo is the genus and sapiens the species.
+ba24.13|R1|Man chooses the parents with the wanted feature again and again, and a new breed results.
+ba24.14|R1|Ribose, C₅H₁₀O₅, has five carbon atoms.
+ba24.15|R1|Ultraviolet light or some chemicals can make a prophage leave the chromosome and start the lytic cycle. This is induction.
+ba24.16|C2|Sponges have no regular symmetry. They are multicellular as well, but so are all animals, so the lack of symmetry is what marks them.
+ba24.17|R1|Heterochromatin is tightly packed and takes dark stain; euchromatin is loose and active.
+ba24.18|R2|Blooms of dinoflagellates colour the sea according to their pigments. The best known is the red tide.
+ba24.19|R1|6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O, so new water is formed too.
+ba24.20|R1|A detachable inorganic cofactor, such as Mg²⁺, is an activator. A detachable organic one is a coenzyme.
+ba24.21|R1|Water takes heat from the leaf as it evaporates through the stomata.
+ba24.22|R1|Indole acetic acid (IAA) is the main natural auxin.
+ba24.23|R1|Water is about 70% of the weight of both bacterial and mammalian cells.
+ba24.24|R2|When mutations change the share of alleles in one direction again and again, we call it mutation pressure.
+ba24.25|R1|Receptors receive, neurons conduct and effectors act.
+ba24.26|R1|In a small population chance alone can raise or remove an allele.
+ba24.27|R1|Effectors carry out the response: muscles contract, and glands release a secretion.
+ba24.28|R1|The order is duodenum, jejunum, ileum, and the ileum opens into the large intestine.
+ba24.29|R1|In anorexia nervosa a person hardly eats for fear of gaining weight. In bulimia, overeating is followed by vomiting.
+ba24.30|R1|Plasmids are small extra rings of DNA. They may carry genes for resistance to antibiotics.
+ba24.31|C1|Water is oxidized and carbon dioxide is reduced, so it is a redox process.
+ba24.32|R2|Proterospongia is a colony of collared cells that stands near the origin of sponges. The others are typical single-celled protozoa.
+ba24.33|R1|Two homologous chromosomes pair up in meiosis. The pair is a bivalent, and its four chromatids give the name tetrad.
+ba24.34|C1|The nucleolus lies inside the nucleus.
+ba24.35|R1|Amoeba moves with pseudopodia, Euglena with a flagellum and Paramecium with cilia.
+ba24.36|R1|Insulin is a hormone. Names of enzymes often end in -ase, and pepsin is an old exception.
+ba24.37|R1|Capillary walls are one cell thick, so gases, food and wastes can pass.
+ba24.38|R1|The fungus holds water and shelters the alga, and the alga makes food by photosynthesis.
+ba24.39|R1|The DNA of a prokaryote lies free in the cytoplasm, with no nuclear membrane.
+ba24.40|R2|The fungus enters the outer root cells, and the cells swell and the hyphae branch finely inside.
+ba24.41|R1|Ribosomes are made of rRNA and protein.
+ba24.42|R1|A ligament joins bone to bone and is fibrous connective tissue. Hair and nails are dead outgrowths of skin.
+ba24.43|C1|In Mendel's dihybrid cross the two traits were inherited independently, so new combinations appeared.
+ba24.44|R2|Diploid eggs keep the full set of the mother's chromosomes and grow into females, as in aphids.
+ba24.45|C2|Haemoglobin itself is in red cells. Bile pigments such as bilirubin are formed only when it is broken down.
+ba24.46|R2|Cloned animals such as Dolly showed signs of early ageing.
+ba24.47|R1|At rest the outside is positive and the inside negative, so the membrane is polarized.
+ba24.48|R1|In haemophilia a clotting factor is missing, and a small wound goes on bleeding.
+ba24.50|A1|T pairs with A, A with U, G with C and C with G: AUCG.
+ba24.51|R1|DNA carries the hereditary message; protein is made from it.
+ba24.52|R2|The sciatic nerve runs to the leg. Pressure on it can weaken the movement of the foot at the ankle.
+ba24.53|R2|In closed reduction the bone is set by hand from outside, and in open reduction by an operation.
+ba24.54|R1|DNA is copied into mRNA (transcription), and protein is made from it (translation).
+ba24.55|R1|Lymph nodes and lymphocytes find and destroy germs.
+ba24.56|R1|The colon takes back water and salts. Storing faeces is mainly the work of the rectum.
+ba24.57|C1|With age the body stands stress, cold and disease less well.
+ba24.58|R1|All three are listed among the characteristics of enzymes in textbooks.
+ba24.59|C2|After anaphase come telophase, G₁ and S, and then G₂. That makes three, which is not among the numbers given.
+ba24.60|R2|A cold period makes some plants flower in spring, when the time is right for reproduction.
+ba24.61|R1|Plants are many-celled eukaryotes that make their own food.
+ba24.62|R1|Fungi have no chlorophyll. They absorb food from dead or living matter.
+ba24.63|C1|Food passes through the pharynx and the oesophagus. The lungs belong to the respiratory system.
+ba24.64|R2|Young seeds make auxins and cytokinins, which help the fruit to grow.
+ba24.65|C1|Extra repeats of nucleotides, copies of genes or whole chromosomes (as in Down's syndrome) can all cause disease.
+ba24.66|R1|Both are prokaryotes: E. coli is a bacterium and Nostoc a cyanobacterium.
+ba24.67|R1|"Micro" is small and "cephalus" the head.
+ba24.68|C2|Skin renews itself all the time. Large lost parts of nerve tissue or muscle are not replaced.
+ba24.69|A2|The longest chain has five carbons, and the third one holds both chlorine and a methyl group.
+ba24.70|R1|Only about one water molecule in 555 million is split into ions, so it conducts very weakly.
+ba24.71|R1|The limiting reactant is used up first and decides how much product forms.
+ba24.72|R1|Positive ions go to the cathode and negative ions to the anode. In wires electrons carry the current.
+ba24.73|R1|Alkanes are saturated: every carbon–carbon bond is single.
+ba24.74|R1|P₂O₅ takes one molecule of water out of two molecules of acid, which gives the anhydride.
+ba24.75|R1|Sodium reacts violently with cold water. Aluminium is protected by its oxide and copper does not react.
+ba24.76|A1|Free copper is 0, and in Cu(NO₃)₂ it is +2. It loses two electrons.
+ba24.77|R1|The principle tells the direction of the shift, not how long it takes.
+ba24.78|R1|One carbon gives "meth-" and an aldehyde ends in "-al": methanal.
+ba24.79|A1|2(+1) + x + 4(−2) = 0, so x = +6. In KMnO₄ it is +7.
+ba24.80|C1|[H⁺][OH⁻] = 10⁻¹⁴ at 25 °C, so pH + pOH = 14.
+ba24.81|A1|Take away 32 first, then multiply by 5/9: 212 °F gives 100 °C.
+ba24.82|C1|Blood in veins is moved by the squeeze of muscles, valves and the heart. The others depend on capillary action.
+ba24.83|R1|A nucleophile has a lone pair or a negative charge and attacks a positive centre.
+ba24.84|R1|Essential amino acids must come with food.
+ba24.85|R1|Steroids are built on four joined rings, three of six carbons and one of five.
+ba24.86|R1|An acid and a base form water and a salt, so the heat is that of neutralization.
+ba24.87|R1|1 pm = 10⁻¹² m. Atoms are about 100 pm across.
+ba24.88|R1|Sodium changes the alcohol into sodium alkoxide, which then reacts with an alkyl halide to give the ether.
+ba24.89|C1|The units of concentration cancel when both sides have the same number of moles.
+ba24.90|R1|All four outer electrons of each carbon are held in bonds, so none is free to carry current.
+ba24.91|R1|Solid, liquid, gas and plasma are states of matter. Ether is a compound.
+ba24.92|R1|Heat that enters the system is counted as positive.
+ba24.93|C2|Milk is mostly water and gives only about 0.6 kcal per gram. Glucose gives about 4, butter about 7 and ghee about 9.
+ba24.94|A1|5 × 4.184 = 20.92 J.
+ba24.95|R1|Unpaired electrons make a substance paramagnetic, so a magnet draws it in.
+ba24.96|R1|One atomic mass unit is one twelfth of the mass of a ¹²C atom.
+ba24.97|R1|Methane without one hydrogen is methyl, CH₃–.
+ba24.98|R1|Yellow chromate turns to orange dichromate: 2CrO₄²⁻ + 2H⁺ → Cr₂O₇²⁻ + H₂O.
+ba24.99|R1|Isotopes have the same protons and electrons but different numbers of neutrons.
+ba24.100|R1|Aromatic compounds are built on the ring of benzene, C₆H₆.
+ba24.101|R2|2NaNO₃ → 2NaNO₂ + O₂. Nitrates of heavier metals give the oxide, NO₂ and O₂.
+ba24.102|C1|The C–I bond is the weakest, so it breaks most easily.
+ba24.103|R1|At 95.5 °C, for example, rhombic sulphur changes into the monoclinic form.
+ba24.104|R1|A coat of zinc protects the iron even when it is scratched. A coat of tin makes tin plate.
+ba24.105|R1|Enthalpy is a form of energy, so its unit is the joule.
+ba24.106|C3|In sunlight three molecules of chlorine add to the ring and give C₆H₆Cl₆, hexachlorocyclohexane, also called benzene hexachloride. The option uses an inexact name for it.
+ba24.107|R1|Formaldehyde boils at −21 °C, so it is a gas at room temperature.
+ba24.108|R2|2RX + Ag₂O (dry) → ROR + 2AgX.
+ba24.109|C1|Unpaired electrons act like tiny magnets, so the compound is drawn to a magnet.
+ba24.110|R1|They are n, l, m and s: shell, shape, direction and spin.
+ba24.111|C1|Chemical reactions move or share outer electrons. The nucleus stays as it is.
+ba24.112|R1|Natural gas is mostly methane, often 85–95%.
+ba24.113|C3|Textbooks place the weak forces between gas molecules under the name of van der Waals. Strictly, the repulsion begins when electron clouds come very close.
+ba24.114|R1|A coenzyme is the organic non-protein helper. The protein part alone is the apoenzyme.
+ba24.115|C1|In C₆H₅OH the –OH is joined straight to the ring, so it is phenol. In C₆H₅CH₂OH it is on a side carbon.
+ba24.116|R1|Cathode rays are electrons. They are fast but always slower than light.
+ba24.117|R1|Rectified spirit is about 95% ethanol. Distillation cannot remove the last 5% of water.
+ba24.118|C1|More N₂O₄ is used up by moving forward, by Le Chatelier's principle.
+ba24.119|A1|Six C–H bonds and one C–C bond.
+ba24.120|R1|This was the vital force theory. Wöhler disproved it in 1828 by making urea from ammonium cyanate.
+ba24.121|R1|Balmer lines end at n = 2. Lyman is ultraviolet, Paschen and Pfund infrared.
+ba24.122|R1|"Homo" means same: one kind of monomer, as in polythene.
+ba24.123|A1|v = √(2gh) = √(2 × 10 × 1.25) = 5 m/s. The mass does not matter.
+ba24.124|C2|Steady interference needs equal frequencies, and in each pair they differ.
+ba24.125|A2|W = PΔV = 1 × 0.1 = 0.1 J, equal to the heat given, so ΔU = 0.
+ba24.126|R1|The basic operations are AND, OR and NOT.
+ba24.127|A1|F = mv²/r is proportional to m.
+ba24.128|R1|The field lines are circles around the wire. The right-hand rule gives their direction.
+ba24.129|C2|Lenz's law gives the direction in every case. Fleming's right-hand rule also works for a moving wire, but it is less general.
+ba24.130|C1|The change of momentum is the same. A longer time means a smaller force.
+ba24.131|R1|In a photodiode light frees electrons and holes, which give a voltage or current. An LED does the reverse.
+ba24.132|R1|It has two isothermal and two adiabatic steps.
+ba24.133|R1|Potential is the work for each unit of positive charge, brought from infinity.
+ba24.134|R1|The frequency must be above the threshold, so that a photon has enough energy.
+ba24.135|A2|After turning by 90° the wire is parallel to B, and F = BIL sin 0° = 0 whatever the current.
+ba24.136|R1|Tritium has one proton and two neutrons and decays with a half-life of about 12 years.
+ba24.137|R1|The work done to lift a weight mg through a height h is mgh.
+ba24.138|R1|Only transverse waves can be polarized.
+ba24.139|A1|After three half-lives 1/8 = 12.5% is left, so 87.5% has decayed.
+ba24.140|R1|A force can change the speed, the direction or both.
+ba24.141|A2|λ = h/√(2meV), so a smaller V gives a longer wavelength.
+ba24.142|R1|The pull of the Moon, and less of the Sun, raises the tides.
+ba24.143|C2|By Lenz's law an e.m.f. that opposes the battery appears when the current is rising.
+ba24.144|C1|Each of them changes the flux through the coil.
+ba24.145|R1|Free charges collide with the atoms of the conductor, and this slows them.
+ba24.146|R1|The coil of a meter turns, so electrical energy moves the pointer.
+ba24.147|R2|Before Einstein time was thought to run the same for everyone.
+ba24.148|C1|The internal energy stays the same, so the heat taken in equals the work done by the gas.
+ba24.149|R1|From crest to crest is λ, and from crest to the next trough half of it.
+ba24.152|R1|Mass number A = Z protons + N neutrons.
+ba24.153|A1|ε_s = M ΔI/Δt. A rate of 1 + ½ = 3/2 gives 3/2 of the e.m.f.
+ba24.154|R1|Heat flows by itself from the hotter to the colder body.
+ba24.155|R1|A rectifier uses diodes to change AC to DC.
+ba24.156|R1|r_n = n² × 0.053 nm for hydrogen.
+ba24.157|C1|A current needs a difference of potential, not of charge.
+ba24.158|R1|1 J = 1 N × 1 m.
+ba24.159|R1|In a compression the particles are crowded, so the pressure is high.
+ba24.160|A1|ε = −NΔΦ/Δt = −100 × 2 × 10⁻⁴ ÷ 0.02 = −1.0 V. The minus sign is Lenz's law.
+ba24.161|C2|No current flows, so nothing is lost inside the battery, and the whole e.m.f. stands across the open switch.
+ba24.162|R1|Uranium-235 splits when it takes in a slow neutron.
+ba24.163|C1|W = mg, so m = W/g.
+ba24.164|R1|Alpha rays ionize most and go least deep. Gamma rays are the opposite.
+ba24.165|A1|ω = v/r = 0.10 ÷ 0.10 = 1 rad/s, which is not listed.
+ba24.166|C1|Whether electrons come out depends on the frequency. The intensity only changes their number.
+ba24.167|A1|W = Fd cos 60° = 1 × 0.5 × 0.5 = 0.25 J.
+ba24.168|R2|Polar molecules turn in the field, and non-polar ones are stretched by it. Both lower the field.
+ba24.169|R1|The velocity is along the tangent, at 90° to the radius.
+ba24.170|R1|A frame of reference is the set of axes from which position and motion are measured.
+ba24.171|A1|In parallel each resistor has the full 50 V: 50 ÷ 10 = 5 A.
+ba24.172|R1|V = IR is a straight line only while R stays the same, so the temperature must be steady.
+ba24.173|C2|The current falls as e^(−t/RC). It gets very small after 5RC but reaches zero only after an endless time.
+ba24.174|C2|Midway the fields of two equal currents in the same direction are opposite, so the total flux through the loop is zero and stays zero.
+ba24.175|A1|eV = ½mv², so v = √(2eV/m).
+ba24.176|C1|Flux, work and energy are all scalars.
+ba24.177|C1|"Unless" already means "if not", and it takes the simple present here.
+ba24.178|R1|"About to" with the plain verb means very soon.
+ba24.179|C1|A general truth takes the simple present, and "earth" is singular.
+ba24.180|R1|We are good at something.
+ba24.181|R1|To reign is to rule as a king or queen.
+ba24.182|R1|Chaos is disorder, so its opposite is order.
+ba24.183|R1|A person who absconds runs away secretly, often from the law.
+ba24.184|C1|"Whose" shows that the car belongs to the man.
+ba24.185|C1|"Thereby" with an -ing form shows the result of what was said before.
+ba24.186|R1|After the preposition "on" we use the -ing form.
+ba24.187|C2|Genes are to be changed only when other ways of treating the disease do not work well.
+ba24.188|C1|The passage says that the infant puts much more into its smile: kicking, waving and babbling.
+ba24.189|C1|Hegemony is leadership or control over others.
+ba24.190|C1|"Developed" fits a system that people work out over time.
+ba24.191|R1|Names of rivers take "the".
+ba24.192|C1|They came blind or partly blind to receive new corneas.
+ba24.193|C1|A short past action (saw) falls inside a longer one (was playing).
+ba24.194|R1|In a first conditional the if-clause takes the simple present.
+ba24.195|C1|B is C's child, and A is B's brother, so A is C's son.
+ba24.196|C1|The teachers' complaint came first and led to the ban.
+ba24.197|A2|Q to P by boat and P to R by boat.
+ba24.198|A1|Laiba > Maria > Amna, so Amna is the slowest.
+ba24.199|C2|Buying in advance and fair price shops both keep the price down for the people.
+ba24.200|C2|Tea exports and local demand for coffee have nothing to do with each other, and each has its own cause.
+is24.1|R1|Lecithin is phosphatidylcholine, the common phospholipid of membranes.
+is24.2|R1|Homologues pair in zygotene and exchange pieces in pachytene; the chiasmata are seen in diplotene.
+is24.3|R1|Chromoplasts give petals and fruits their bright colours, which attract insects and animals.
+is24.4|R1|–OH of the carboxyl group and –H of the amino group leave as water, and a C–N bond forms: the peptide bond.
+is24.6|R2|Stanley obtained the tobacco mosaic virus as pure crystals in 1935. Ivanowski had shown in 1892 that it passes filters.
+is24.7|C1|The transmitter opens channels, and the membrane lets certain ions such as Na⁺ pass.
+is24.8|R1|Chondrocytes sit in lacunae of the cartilage. Osteocytes are bone cells.
+is24.9|C1|The chest gets larger, so the pressure in the lungs falls and air flows in.
+is24.10|R1|Tapeworms such as Taenia are flatworms with no body cavity.
+is24.12|R1|One X and no second sex chromosome: X0. In Drosophila the ratio of X to autosomes decides the sex, so X0 is a male.
+is24.13|R1|The three bones meet in a cup, the acetabulum, where the head of the femur fits.
+is24.14|R1|The amygdala is part of the limbic system and gives feelings of pleasure, fear and rage.
+is24.15|R1|Only about 2% of the energy of glucose is stored in the 2 ATP; most of it stays in lactic acid or alcohol.
+is24.16|R1|RuBP must be made again so that the cycle can take in more CO₂: regeneration.
+is24.17|R1|Pinocytosis is "cell drinking"; phagocytosis is "cell eating" of solids.
+is24.18|R2|Glycogen gives a red-brown colour with iodine, and starch a blue-black one.
+is24.19|R1|Kw = 10⁻¹⁴, and the two are equal, so each is 10⁻⁷.
+is24.20|R1|The knobs (F₁ particles) are ATP synthase, which makes ATP as protons flow back.
+is24.21|R1|In a 28-day cycle the egg leaves the ovary on about day 14.
+is24.22|R2|A membrane that comes from the endoplasmic reticulum wraps the worn-out part.
+is24.23|R1|A lysosomal enzyme is missing, so a lipid collects in brain cells.
+is24.24|R1|People of group AB have both antigens on their red cells. Antibodies against them would harm their own blood.
+is24.25|R1|Glycerol has three –OH groups, one for each fatty acid.
+is24.26|R1|Palaeontology is the study of fossils.
+is24.27|R1|Oxygen takes the electrons at the end, joins with H⁺ and becomes water.
+is24.28|R1|Dionaea is the Venus flytrap. Drosera is the sundew and Nepenthes the pitcher plant.
+is24.29|C1|In incomplete dominance the heterozygote has its own look, so each genotype can be seen: 1 : 2 : 1 for both in a cross of hybrids.
+is24.30|R1|A cofactor bound firmly by covalent bonds is a prosthetic group.
+is24.31|R1|Antiseptics are mild enough for living tissue. Disinfectants are for objects.
+is24.32|R1|The electrons come back to photosystem I, so no water has to be split.
+is24.33|R1|Air has about 0.03–0.04% carbon dioxide.
+is24.34|R1|The first meiotic division of the primary oocyte gives a secondary oocyte and the first polar body.
+is24.35|R1|Covalent bonds do not break easily, so the enzyme is blocked for good.
+is24.36|R1|FADH₂ gives its electrons to coenzyme Q, later than NADH does.
+is24.37|R2|The textbook gives one example for each kind: Pseudomonas aerobic, spirochete anaerobic, E. coli facultative and Campylobacter microaerophilic.
+is24.38|R2|Norepinephrine narrows the vessels of the body. Epinephrine acts more on the heart.
+is24.39|R1|It stands between the ileum and the colon. The pyloric sphincter is at the end of the stomach.
+is24.40|R1|Darwin used "descent with modification" for evolution from common ancestors.
+is24.41|R1|Histamine widens the vessels and makes them leak, so the nose runs and swells.
+is24.42|C2|The affected man gives his X to his daughter, who is a carrier. She may give it to her son, his grandson through the mother.
+is24.43|C2|In this step inorganic phosphate is added and NAD⁺ is reduced. The other three use or make ATP.
+is24.44|R2|Acanthurus nigrofuscus is a surgeonfish. The giant bacterium Epulopiscium lives in its gut.
+is24.45|R1|They are ribosomes on rough ER in the cell body and make proteins for the neuron.
+is24.46|R1|The two layers of the pleura hold a thin fluid that lets the lungs move smoothly.
+is24.48|R1|The fatty Casparian strip blocks the walls, so water must pass through the living cells.
+is24.49|R1|The adrenal glands release adrenaline and cortisol.
+is24.50|R1|Heterocysts are special cells of some cyanobacteria that fix nitrogen.
+is24.51|R2|Surfactant is a mixture of lipids and proteins that keeps the alveoli open. Premature babies have too little.
+is24.52|R1|When the heterozygote is stronger than both homozygotes, it is over-dominance.
+is24.53|R1|Sperms are formed in the walls of the seminiferous tubules. They ripen later in the epididymis.
+is24.54|R1|The energy of electrons passing down the chain makes ATP while oxygen is used: oxidative phosphorylation.
+is24.55|R1|Most gallstones form when bile holds too much cholesterol.
+is24.56|R1|The nuclear envelope has pores that let mRNA out and proteins in.
+is24.57|R1|The collar joins the head with the sheath. The end plate is at the other end.
+is24.60|R1|Koshland proposed the induced fit model in 1959. Fischer had proposed the lock and key.
+is24.61|R1|The tails turn inwards, away from water.
+is24.62|R1|The parotid glands lie below and in front of the ears, behind the jaws.
+is24.63|R1|Blood in veins flows at low pressure and without a pulse, so the walls can be thin.
+is24.64|R1|Lysozyme makes a hole in the wall for the DNA to enter.
+is24.65|C2|Myoglobin is a single chain, so it has only a tertiary structure.
+is24.66|C2|A natural infection makes the body produce its own antibodies: natural active immunity. (With HIV the antibodies do not clear the virus.)
+is24.67|R1|HIV enters helper T cells through their T4 (CD4) receptor.
+is24.68|C1|Actin slides in, so the Z-lines come nearer, the I-band gets shorter and the H-zone closes.
+is24.69|C2|Benzene gives out about 152 kJ/mol less heat on hydrogenation than an imaginary 1,3,5-cyclohexatriene would. This is its resonance energy.
+is24.70|A2|CO₂ adds one carbon: C₃H₇MgCl + CO₂, then H₂O/H⁺, gives C₃H₇COOH, butanoic acid.
+is24.71|R1|The series runs from scandium (21) to zinc (30).
+is24.72|A2|2 mol of H₂O has 6 mol of atoms: 6 × 6.02 × 10²³ = 3.61 × 10²⁴.
+is24.74|C1|A cup and a bucket of water at one temperature have the same vapour pressure.
+is24.75|R1|Each ion has six neighbours at the corners of an octahedron.
+is24.76|R1|Dalton's law: partial pressure = total pressure × mole fraction.
+is24.77|C1|With no change of volume there is no work, so ΔE = q_v.
+is24.78|C1|The line of volume against temperature meets zero volume at −273.15 °C, absolute zero.
+is24.80|R1|Acid + alcohol ⇌ ester + water.
+is24.81|C2|In F₂ all electrons in the molecular orbitals made from 2p are paired, so a magnet does not attract it.
+is24.82|C1|Atoms get larger down the group and lose electrons more easily.
+is24.83|R1|Rate is change of concentration in unit time: mol dm⁻³ s⁻¹.
+is24.84|A1|15 × 100 ÷ 60 = 25 g.
+is24.85|R1|Three carbon atoms with an acid group at each end.
+is24.86|A2|Counting from the triple-bond end gives 1 and 4, lower than 2 and 5 from the other end.
+is24.87|R1|K gives KO₂. Lithium gives the normal oxide and magnesium MgO.
+is24.89|C1|Seven outer electrons are found in group VIIA: chlorine, 3s²3p⁵.
+is24.90|C2|When the surroundings press the gas, ΔV is negative, so −PΔV is positive: the system gains energy.
+is24.91|R1|Concentrated HNO₃ puts in three nitro groups: 2,4,6-trinitrophenol, picric acid. Dilute acid gives the o- and p-nitrophenols.
+is24.92|A1|C₆H₆ has 72 g of carbon and 6 g of hydrogen: 12 : 1.
+is24.93|C3|As a metal vanadium loses electrons, so it reduces others. Its high oxide, V₂O₅, does the opposite.
+is24.94|R1|Reduction takes place at the cathode in every cell.
+is24.95|R1|AlCl₃ or FeCl₃ takes an electron pair and makes the strong electrophile.
+is24.96|C2|Down the group the outer s pair is held back (inert pair effect), so +4 becomes less stable and Pb prefers +2.
+is24.97|R1|Maleic acid is the cis form and fumaric acid the trans form.
+is24.98|C1|In S_N1 only the halide takes part in the slow step, so the order is one.
+is24.99|A1|[H⁺] = 10⁻⁴ mol/dm³, and HCl is fully ionized.
+is24.100|C2|A larger share of the acid ionizes, but the volume grows more, so the concentration of H⁺ falls.
+is24.102|R1|Closing a chain into a ring removes two hydrogen atoms: CₙH₂ₙ.
+is24.103|A2|50% → 75% → 87.5%: three half-lives, 3 × 30 = 90 minutes.
+is24.104|R1|HCHO takes up oxygen and becomes HCOOH, formic acid.
+is24.105|C1|Basic strength falls across the period and rises down the group. Among these the NaOH is the strongest and most soluble.
+is24.106|C1|CO₂ is a straight molecule, so its two dipoles cancel.
+is24.107|A1|ℓ = 2 is a d-subshell: five orbitals × 2 = 10.
+is24.108|R1|A weak acid with its salt of a strong base makes an acidic buffer.
+is24.109|A1|The central carbon carries four methyl groups; the longest chain has three carbons.
+is24.110|C2|Kp = Kc(RT)^Δn. When more moles of gas are formed, Δn is positive and Kp is larger.
+is24.111|C2|Alkyl groups push electrons to the carbonyl carbon and take up space, so ketones react slowest.
+is24.112|C1|RO⁻ has electron pairs to give, so it is a Lewis base.
+is24.113|R1|Hess's law of constant heat summation.
+is24.114|C1|They spread the negative charge of the phenoxide ion and make it more stable. Picric acid is an example.
+is24.115|C1|Water forms the most hydrogen bonds. H₂S has hardly any and NH₃ fewer.
+is24.116|R1|Solid CO₂, dry ice, has whole molecules held by weak forces.
+is24.117|A1|4Al + 3O₂ → 2Al₂O₃.
+is24.118|R1|LiAlH₄ takes an acid all the way to the primary alcohol.
+is24.119|R1|The –OH groups of neighbouring molecules join by hydrogen bonds.
+is24.120|A1|C₃H₈ + 5O₂ → 3CO₂ + 4H₂O, so 2 mol needs 10 mol.
+is24.121|C1|The charges are equal in size, but the proton is 1836 times heavier, so its e/m is smaller.
+is24.122|R1|No work is done at constant volume, so all the heat becomes internal energy.
+is24.123|C1|Slope = I/V = 1/R, the conductance.
+is24.124|R1|Newton took the temperature as constant and got 280 m/s. Laplace corrected it.
+is24.125|R1|On water the surface moves up and down while the wave goes forward. Sound and spring waves here are longitudinal.
+is24.126|R1|It is a p–n junction of silicon or germanium.
+is24.127|A2|F = C/V = C²/J = (A s)²/(N m).
+is24.128|R1|One becquerel is one decay a second.
+is24.129|A1|Q = It = 60 × 60 = 3600 C.
+is24.130|A1|f = v/2L = 48 ÷ 16 = 3 Hz.
+is24.131|C1|Φ = BA cos θ, and cos 90° = 0.
+is24.132|C1|K.E. = hf − φ. More intensity only gives more electrons.
+is24.133|R1|Curl the fingers of the right hand with the turning; the thumb shows the direction.
+is24.134|C2|In an isothermal expansion all the heat taken in becomes work, and the pressure falls more slowly than in an adiabatic one.
+is24.135|R1|a = Δv/Δt, the slope of the velocity–time graph.
+is24.136|R1|Something must turn the coil, and electricity comes out. A motor does the opposite.
+is24.137|R1|1 eV = 1.6 × 10⁻¹⁹ J.
+is24.138|A1|E = ½CV² = ½ × 20 × 25 = 250 J.
+is24.139|R1|The thyroid collects iodine, so the radiation of iodine-131 acts right there.
+is24.140|C1|ε = ΔΦ/Δt, so weber per second is the volt.
+is24.141|A2|K.E. = p²/2m. With the same p, energy is inversely proportional to mass: 4 : 1 gives 1 : 4.
+is24.142|R1|Falls to n = 1 release the most energy, in the ultraviolet.
+is24.143|R1|This is Newton's second law: F = Δp/Δt.
+is24.144|C1|The slope is the acceleration. If it changes, the acceleration is variable.
+is24.145|A1|1 hp = 746 W, so 1000 hp = 746 000 W.
+is24.146|A1|1000 W × 3600 s = 3.6 × 10⁶ J.
+is24.147|A1|p = √(2mK), and √4 = 2.
+is24.148|A1|V_s = 5 × 220 = 1100 V.
+is24.149|R1|This is the condition for maximum power transfer. The efficiency is then only 50%.
+is24.150|A1|W = Fd cos θ = 100 × 50 × 0.5 = 2500 J.
+is24.151|C1|The internal energy of an ideal gas depends only on temperature, and this does not change.
+is24.152|R2|Δλ = (h/m₀c)(1 − cos θ): only the angle matters.
+is24.153|R1|It points to the centre and has the size v²/r.
+is24.155|R1|Degrees and revolutions are other units; the steradian is for solid angles.
+is24.156|R1|v_t = v₀ + 0.61t.
+is24.157|A2|H is proportional to sin²θ, and sin² 30° = ¼.
+is24.158|R1|Germanium is a semiconductor: heat frees more carriers and lowers its resistance.
+is24.159|R1|In a stationary wave the energy stays between the nodes.
+is24.160|C1|ΔV = 0, so W = PΔV = 0.
+is24.161|C1|1 − cos θ is largest, 2, at 180°, when the photon bounces straight back.
+is24.162|R1|Balmer lines end at n = 2 and can be seen.
+is24.163|A1|1 ÷ 1.6 × 10⁻¹⁹ = 6.25 × 10¹⁸.
+is24.164|C2|1 Wb = 1 T m² = 1 N m/A = 1 J/A.
+is24.165|C1|F = kq₁q₂/ε_r r² has no temperature in it.
+is24.166|A1|T = 10 ÷ 1000 = 0.01 s.
+is24.167|R1|Momentum, mv, was called by Newton the quantity of motion.
+is24.168|C1|It is a ratio of two like quantities, so the units cancel.
+is24.169|A2|The flux changes from +20 to −20 mWb, by 40 mWb: 100 × 0.040 ÷ 0.002 = 2000 V.
+is24.170|C1|Work must be done against the opposing force, and this work becomes electrical energy.
+is24.171|R1|One ampere is one coulomb a second.
+is24.172|C1|A crest then falls on a trough: 180°, half a wavelength.
+is24.173|R1|E = V/d, so V/m; it is the same as N/C.
+is24.174|A1|12 ÷ 4 = 3 revolutions a second.
+is24.175|C1|B = F/IL, so T = N A⁻¹ m⁻¹.
+is24.176|R1|With equal masses the moving body stops, and the other goes on with its velocity.
+is24.177|C1|"Back to" shows the place to which one returns.
+is24.178|R1|"Plan" is followed by "to" and the verb.
+is24.179|R1|It has one subject and one verb.
+is24.180|R1|"For" goes with a length of time and "since" with a starting point.
+is24.181|C1|"Will you" becomes "if they would".
+is24.182|R1|dis-crim-in-a-tion, from "discriminate".
+is24.183|R1|A reckless person takes no care.
+is24.184|C2|Two complete sentences with close meaning can be joined by a semicolon.
+is24.185|R1|He is called a sheep without "like" or "as".
+is24.186|C1|The earlier action has the past perfect (had taken) and the later one the simple past.
+is24.187|R1|To alleviate is to make lighter; to aggravate is to make worse.
+is24.188|R1|An orthodox person keeps to old and accepted ways.
+is24.189|C1|"Did not open" becomes "was not opened".
+is24.190|C1|Stupendous means amazingly great, so it surprised them.
+is24.191|R1|"Although" brings in a fact that stands against the result: concession.
+is24.192|C2|"Had I known" is a third conditional and needs "would have" with the past participle.
+is24.193|C1|He speaks of heat and shade, so 97 is degrees Fahrenheit.
+is24.194|C2|The father raised five children, and the narrator is one of them, so four are left.
+is24.195|A2|Tanvir > Rehan > Madiha > Aiyza. Tanvir says no, so Rehan is next.
+is24.196|A3|Letters 1 and 3 go forward by two: E, G, I, K and F, H, J, L. Letters 2 and 4 are the pairs Z–A, B–Y, X–C, D–W.
+is24.197|C2|To deny "all are" it is enough that some are not.
+is24.198|A3|100 = 70 + 50 + 55 − 30 − 25 − x + 20, so x = 40.
+is24.199|C1|Offering a replacement settles the problem and keeps the customer.
+is24.200|C2|Bad sweets and a flood have no link, and each event has its own cause.

@@ -18,7 +18,7 @@ KEYNOTE = {
  'printed': 'The answers follow the key that came with our copy of the paper; we could not compare it with an official key.',
  'worked': 'We have no official key for this paper. The answers were worked out unofficially, so a few may be wrong.'}
 # papers whose answers were read through one by one by Justujuu on 29 December 2026 (also the source of the sample papers)
-READ = ['punjab-2026', 'punjab-2025', 'sindh-2026', 'sindh-2025', 'kp-2026', 'kp-2025', 'balochistan-2026', 'balochistan-2025', 'islamabad-2026', 'islamabad-2025', 'nums-2026', 'nums-2025', 'punjab-2024', 'kp-2024']
+READ = ['punjab-2026', 'punjab-2025', 'sindh-2026', 'sindh-2025', 'kp-2026', 'kp-2025', 'balochistan-2026', 'balochistan-2025', 'islamabad-2026', 'islamabad-2025', 'nums-2026', 'nums-2025', 'punjab-2024', 'kp-2024', 'balochistan-2024', 'islamabad-2024', 'sindh-2024-first', 'sindh-2024-retake', 'nums-2024', 'sindh-2023', 'punjab-2023']
 GROUPS = ['Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan', 'Islamabad, AJK and Gilgit-Baltistan', 'National test 2020', 'NUMS (Army medical colleges)']
 GID = {g: i for g, i in zip(GROUPS, ['punjab', 'sindh', 'kp', 'balochistan', 'islamabad', 'national', 'nums'])}
 GWHO = {'Punjab': 'University of Health Sciences (UHS), Lahore', 'Sindh': 'in 2026, Sukkur IBA (STS); earlier Dow, Jinnah Sindh and NTS', 'Khyber Pakhtunkhwa': 'Khyber Medical University (KMU), Peshawar; ETEA before 2024',
@@ -126,7 +126,7 @@ def build(G):
     for i, g in enumerate(GROUPS):
         ps = bygrp[g]; new = [p for p in ps if p['year'] >= 2022]; oldp = [p for p in ps if p['year'] < 2022]
         idx += band(f'<h2>{e(g)}</h2><p class="note">{e(GWHO[g][:1].upper() + GWHO[g][1:])}.</p>' + (f'<h3>Present syllabus: 2022 to 2026</h3>{MT.paper_table(new, READ, e)}' if new else '') + (f'<details{"" if new else " open"}><summary><b>{"Older papers" if new else "Paper"}</b></summary>{MT.paper_table(oldp, READ, e)}</details>' if oldp else '') + (f'<p><a class="btn ghost" href="{PROVP[g]}.html">{e(g)}: what is asked most</a></p>' if g in PROVP else ''), i % 2 == 0, GID[g])
-    idx += band('<h2>How reliable are the answers?</h2><p>Every paper’s page says where its answers come from: the official key, a key printed with the paper, or answers worked out without a key. We compared papers that share questions and read through the papers of 2025 and 2026, and those of Punjab and KP 2024, one by one; where a key is clearly wrong, the page gives our answer and the reason. Some copies lack a few questions, and the page says so.</p>'
+    idx += band('<h2>How reliable are the answers?</h2><p>Every paper’s page says where its answers come from: the official key, a key printed with the paper, or answers worked out without a key. We compared papers that share questions and read through the papers of 2025 and 2026, those of 2024, and Punjab’s and Sindh’s of 2023, one by one; where a key is clearly wrong, the page gives our answer and the reason. Some copies lack a few questions, and the page says so.</p>'
                 '<p>Not here: papers whose copies were too damaged to use, such as KP 2018, Sindh’s second test of 2023 and the older NUMS papers.</p>', False)
     write('mdcat/past-papers.html', page('mdcat/past-papers.html', 'MDCAT Past Papers with Answers: Punjab, Sindh, KP, Balochistan, Islamabad, NUMS | Justujuu',
           'Free MDCAT past papers up to 2026 for every province and NUMS, with answers, as timed online tests with a report by subject and unit.', idx + yt() + PBFJS, 'mdcat'))

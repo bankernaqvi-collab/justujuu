@@ -1,0 +1,385 @@
+si24f.1|R1|The hypothalamus sends its hormones through a small portal blood supply to the anterior pituitary.
+si24f.2|C1|In great cold the vessels of the skin close, so fingers and toes get too little blood and the tissue freezes.
+si24f.3|R1|Mechanoreceptors answer to touch, pressure, stretch and movement.
+si24f.5|R1|"Amphi" means both: flagella at both ends. Lophotrichous is one tuft at one end.
+si24f.6|C2|The heaviest parts settle first and at low speed: nuclei, then mitochondria, then ribosomes.
+si24f.7|R1|Inhibin lowers FSH when sperm production is high enough, a negative feedback.
+si24f.8|R1|These proteins hold the open strands apart until they are copied.
+si24f.9|C1|Oxygen is given off in photosynthesis. The others are used in it.
+si24f.10|R1|Prions are wrongly folded proteins with no nucleic acid. They cause mad cow disease.
+si24f.13|R2|Mg²⁺ keeps the two subunits together. With too little of it they separate.
+si24f.14|R1|In sickle cell haemoglobin the sixth amino acid of the beta chain is changed.
+si24f.15|R1|In gout uric acid crystals collect in the joints, often in the big toe.
+si24f.16|R2|Oncolytic viruses multiply in cancer cells, burst them and wake up the immune system.
+si24f.17|R1|Myoglobin stores oxygen in muscle; haemoglobin carries it in blood.
+si24f.18|R1|Gram-negative bacteria have a thin peptidoglycan layer and an outer membrane.
+si24f.19|R1|37 °C is the normal temperature of the human body.
+si24f.21|R1|"Oligo" means few. Books count 2 to 10 sugar units.
+si24f.22|R2|A spectrophotometer measures how much light a solution absorbs, so it can follow cell growth, pigments and DNA.
+si24f.23|R1|A viroid is a small ring of bare RNA that infects plants. Prions infect animals.
+si24f.24|R1|These enzymes break bonds by adding water.
+si24f.25|R1|Planaria, a flatworm, has two nerve cords joined by cross nerves.
+si24f.26|R1|Wilhelm Kühne used the word in 1877–78; it means "in yeast".
+si24f.27|R1|Prostaglandins are made from fatty acids in nearly all tissues and act close by.
+si24f.28|R1|p² and q² are the two homozygotes and 2pq the heterozygotes. Together they make 1.
+si24f.29|R1|Steward grew whole carrot plants from single root cells, which showed that plant cells are totipotent.
+si24f.30|R1|Lysine and arginine carry positive charge and hold the negative DNA.
+si24f.31|R1|Sperms are formed in the testes and ripen and wait in the epididymis.
+si24f.32|R1|"A" means none. In oligospermia there are few sperms.
+si24f.34|R1|The two chromatids stay joined at the centromere until anaphase.
+si24f.35|R1|Evaporation pulls the water column, and hydrogen bonds hold it together.
+si24f.36|R1|Aerenchyma is tissue with large air spaces, which helps water plants to float and breathe.
+si24f.37|R1|A pairs with T by two hydrogen bonds, and G with C by three.
+si24f.38|R1|Lysozyme breaks the bacterial wall and frees the new phages.
+si24f.40|R1|A child has 20 milk teeth and an adult 32 permanent teeth.
+si24f.41|R1|LH causes ovulation and then turns the empty follicle into the corpus luteum.
+si24f.42|R1|The hidden phage DNA is copied together with the chromosome of the bacterium.
+si24f.44|C1|When the threshold is reached, sodium channels open all at once: an action potential.
+si24f.45|R1|Crossing two different varieties gives a hybrid with features of both.
+si24f.46|R1|Sucrose is soluble and reacts little, so the phloem can carry it safely.
+si24f.47|R1|The energy of the electrons rises twice, at the two photosystems, and the drawing looks like a Z.
+si24f.48|R1|DNA is negative and moves to the positive end. Small pieces go further.
+si24f.49|R1|The general formula is Cₓ(H₂O)ᵧ, the same ratio as in water.
+si24f.50|R2|Carotenoids are made by plants. Man gets them with food and stores them, for example in the yellow spot of the eye.
+si24f.51|R1|Many genes add small effects, as in human height and the colour of wheat grains.
+si24f.52|R1|Cells are broken open and their parts separated in a centrifuge.
+si24f.53|R1|It is the most common cancer in young men, and most patients are cured if it is found early.
+si24f.54|C1|The bacterium of gas gangrene, Clostridium perfringens, cannot live in oxygen at high pressure.
+si24f.55|R2|Heart cells branch and are joined by intercalated discs, so they contract as one.
+si24f.56|R1|They bind at another place and change the shape so that the active site works better.
+si24f.57|R1|There are four haem groups, and each iron holds one O₂.
+si24f.58|R1|Nili-Ravi is the leading milk buffalo of Punjab.
+si24f.59|R1|All steroid hormones are made from cholesterol.
+si24f.60|R1|The spinal cord runs inside the backbone and is also the centre of many reflexes.
+si24f.61|R1|H. pylori lives in the stomach lining and can cause ulcers.
+si24f.62|R1|So much heat is needed because hydrogen bonds must be broken; sweating cools us for this reason.
+si24f.63|R2|Cartilage cells make its matrix. The young active ones are named chondroblasts.
+si24f.64|C1|Tautomers are isomers that change into each other by the shift of a hydrogen atom, such as keto and enol forms.
+si24f.65|R1|Hunger, thirst, sleep and body temperature are managed by the hypothalamus.
+si24f.66|R1|T-tubules carry the impulse from the surface deep into the fibre, where Ca²⁺ is released.
+si24f.67|R1|The substrate is held and changed at the active site.
+si24f.68|R1|Trit- is third: blue. Protanopia is for red and deuteranopia for green.
+si24f.69|R1|The word comes from Greek "chele", a claw: the ligand grips the metal at two or more points.
+si24f.70|C1|N has three bond pairs and one lone pair, which pushes the bonds down: a pyramid.
+si24f.71|R3|Formic acid is widely used as a preservative and antibacterial agent in animal feed. Propionic acid is added to feed too, but mainly against mould.
+si24f.72|R1|This is the smallest free charge; a proton has the same amount with a plus sign.
+si24f.73|A2|Two moles of gas on each side, so pressure favours neither.
+si24f.74|R1|Benzene is lighter than water and floats on it.
+si24f.75|R1|(p₀ − p)/p₀ = mole fraction of the solute.
+si24f.76|C1|This is Markownikoff's rule. The hydrogen goes to the carbon that has more hydrogen.
+si24f.77|R1|By the straight line V ∝ T the volume would be zero. Real gases become liquid before that.
+si24f.78|R1|Valence bond theory shows all electrons of O₂ paired. Molecular orbital theory shows two unpaired ones.
+si24f.79|R2|Glycerine is a negative catalyst (inhibitor). MnO₂ makes the change faster.
+si24f.80|R1|The iron of haemoglobin binds oxygen in the lungs and gives it up in the tissues.
+si24f.81|R1|It lies between the single bond (1.54 Å) and the double bond (1.34 Å).
+si24f.82|R1|So an orbital holds two electrons at most, and their spins are opposite.
+si24f.83|R1|Three carbons with –OH on the second one.
+si24f.84|C1|k = rate ÷ concentration = (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³) = s⁻¹.
+si24f.85|C1|Volume depends only on the present state. It is also extensive: it grows with the amount.
+si24f.86|C1|Total pressure = pressure of the gas + pressure of water vapour.
+si24f.87|R1|Dry ice is solid CO₂, made of separate molecules.
+si24f.88|R1|In weather science an area of low pressure is a depression; it brings clouds and rain.
+si24f.89|R1|Blood is slightly basic, 7.35 to 7.45, and buffers hold it there.
+si24f.90|R1|With HCl and ZnCl₂ tertiary alcohols turn cloudy at once, secondary after some minutes and primary only on heating.
+si24f.91|C1|Photosynthesis takes in the energy of light. The others give out heat.
+si24f.92|R1|It deals with amounts: moles, masses and volumes.
+si24f.93|R1|R₂C=O + 2[H] → R₂CHOH. Aldehydes give primary alcohols.
+si24f.94|R1|Active mass is the molar concentration, shown by square brackets.
+si24f.95|R1|Chadwick found it in 1932 by hitting beryllium with alpha particles.
+si24f.96|C2|In the strong base the product is sodium phenoxide. An acid then sets phenol free (Dow's process).
+si24f.97|C1|Methanol is weaker even than water. HCl, HNO₃ and H₂SO₄ are strong acids.
+si24f.98|R1|Gas was found at Sui in 1952 and reached the cities in 1955.
+si24f.99|R1|Wolff–Kishner reduction gives the same product with hydrazine and a strong base.
+si24f.100|R2|Zinc is needed for taste, appetite, growth and healing of wounds.
+si24f.101|C1|The halide breaks up alone in the slow step, so rate = k[RX].
+si24f.104|R1|Oxalate gives two electron pairs, one from each end.
+si24f.105|R1|2H₂ + O₂ → 2H₂O. The only product is water.
+si24f.106|R1|Sodium gives golden yellow, potassium violet and barium green.
+si24f.107|C1|Helium has only two electrons, held tightly, so its cloud can hardly be disturbed.
+si24f.108|R1|Metallic bonds in mercury are much stronger than hydrogen bonds in water.
+si24f.110|C1|Side reactions, incomplete change and losses in handling reduce it.
+si24f.111|R1|The name comes from Latin "formica", ant.
+si24f.112|R1|NH₄CNO → NH₂CONH₂, in 1828.
+si24f.113|R1|H₂SO₄ was once made by heating green vitriol, FeSO₄·7H₂O.
+si24f.114|R2|C₆₀ has 12 pentagons and 20 hexagons, like a football.
+si24f.115|R1|Alum has a regular lattice; glass, rubber, plastics and charcoal are amorphous.
+si24f.116|C1|N is sp³ with a lone pair, so the four pairs form a tetrahedron and the atoms a pyramid.
+si24f.119|C1|Two bond pairs and no lone pair keep as far apart as possible, as in BeCl₂.
+si24f.120|R1|Milk is an example: fat drops in water. Fog is liquid in gas.
+si24f.121|R1|Alkenes have double and alkynes triple bonds: unsaturated hydrocarbons.
+si24f.122|C1|NH₃ + H⁺ → NH₄⁺.
+si24f.123|C1|p = E/c = hν/c, or h/λ.
+si24f.124|R1|1 Ω = 1 V/A.
+si24f.125|R1|The particles already move along the line of travel, so there is no plane to choose.
+si24f.126|A1|E = mc² = 1 × (3 × 10⁸)² = 9 × 10¹⁶ J.
+si24f.127|A1|ρ = RA/L, so Ω m²/m = Ω m.
+si24f.128|R1|1 W = 1 J/s.
+si24f.129|C1|In series the e.m.f.s add up: 3E. In parallel the voltage stays E.
+si24f.130|R1|A changing current in one coil induces an e.m.f. in the other. It works with AC only.
+si24f.131|R1|F = Δp/Δt, Newton's second law.
+si24f.132|C1|Gravity acts only downwards, so nothing changes the horizontal velocity.
+si24f.134|R1|The part of the weight along the path, mg sin θ, brings the bob back.
+si24f.135|R1|V = IR while the temperature and other conditions stay the same.
+si24f.136|R1|It is the energy changed for each coulomb that passes between the points.
+si24f.137|R1|Balmer: n = 2. Lyman: 1, Paschen: 3, Brackett: 4, Pfund: 5.
+si24f.138|R1|The force is largest when the wire is at 90° to the field.
+si24f.139|R1|k = 8.314 ÷ 6.02 × 10²³ = 1.38 × 10⁻²³ J/K.
+si24f.140|R1|F = kq₁q₂/r².
+si24f.141|R1|T½ = ln 2/λ, and ln 2 = 0.693.
+si24f.142|R1|ΔV = ΔU/q, in joule per coulomb, the volt.
+si24f.143|C1|F = qvB sin θ is zero at 0° and 180° and largest at 90°.
+si24f.144|C1|Resistivity belongs to the material and changes with temperature. Shape and size change the resistance.
+si24f.145|R1|c = 1/√(μ₀ε₀) = 3 × 10⁸ m/s.
+si24f.146|A1|6 W × 120 s = 720 J.
+si24f.147|C1|ΔU = 0 in an isothermal change of an ideal gas, so Q = W.
+si24f.148|A1|1.6 × 10⁻¹⁹ ÷ 9.1 × 10⁻³¹ = 1.76 × 10¹¹ C/kg.
+si24f.149|C1|If every moment has the average value, the velocity never changes.
+si24f.150|R1|Sound and water waves need matter; light does not.
+si24f.151|R1|E = F/q; N/C is the same as V/m.
+si24f.152|A2|r = mv/qB. With the same momentum and the same size of charge the radii are equal, on opposite sides.
+si24f.153|R1|S = v₀t + ½gt² with v₀ = 0.
+si24f.154|C1|The total energy is ½kx₀², where x₀ is the amplitude.
+si24f.155|C1|Reverse bias widens the depletion region and almost no current flows.
+si24f.156|C1|W = Fd cos θ, and cos 0° = 1.
+si24f.157|C1|The direction of velocity changes all the time, so there is a centripetal force to the centre.
+si24f.158|R1|1 V = 1 J/C.
+si24f.159|R1|c = Q/(mΔT), with joule, kilogram and kelvin.
+si24f.160|R1|One turn is 2π radians, so T = 2π/ω.
+si24f.161|R1|φ is the least energy that frees an electron, and ν is here the threshold frequency.
+si24f.162|R1|I = Q/t, so 1 A = 1 C/s.
+si24f.163|R1|Fast electrons lose energy in the metal target, and part of it leaves as X-rays.
+si24f.164|R1|N turns of area A turn with speed ω in the field B; the largest value is NBAω.
+si24f.165|R1|Free electrons are the majority carriers in N-type, and holes the minority.
+si24f.166|A2|A deuteron has two nucleons: 2.3 ÷ 2 = 1.15, about 1.1 MeV.
+si24f.167|R1|Flux is field × area × cos θ, the angle between B and the area vector.
+si24f.168|A1|f = (1/2π)√(g/L), and √4 = 2, so the frequency is halved.
+si24f.169|C1|Charge must balance: +1 = 0 + 1, so x is a positron. A neutrino leaves too.
+si24f.170|A1|F_y = 10 sin 0° = 0.
+si24f.171|C1|A neutron becomes a proton and an electron, so Z goes up by one.
+si24f.172|R1|Relative permittivity is ε/ε₀ and has no unit. The symbols are damaged in our copy.
+si24f.173|R1|Momentum is in kg m/s or N s. The others are forces.
+si24f.174|R1|The e.m.f. is the rate of change of flux times the turns, and the minus sign is Lenz's law.
+si24f.175|R2|Activity is proportional to N, so N/N₀ is the same as A/A₀.
+si24f.176|C1|hν pays for φ first, and the rest is kinetic energy.
+si24f.178|C1|The passage says that the savings are in silver dollars in a sock. Only the daily money is in the pocket.
+si24f.179|C1|"Was" is missing in the first part.
+si24f.180|C1|His brother died of tuberculosis, and Keats developed the same disease.
+si24f.181|C1|An aeroplane takes off when it leaves the ground.
+si24f.182|R1|A ferry is a boat that carries people across water.
+si24f.183|R1|"Swiftly" means quickly.
+si24f.185|C2|Oblivion is the state of being forgotten or not noticing; "forgetful" is the nearest word here.
+si24f.186|C1|The equipment belongs to the teams, so the possessive "their" is needed.
+si24f.187|C1|"Climbed trees in Franklin Park, four miles out."
+si24f.188|C1|One comments on a situation, that is, gives an opinion on it.
+si24f.189|C1|The side is "right". "Write" only sounds the same.
+si24f.190|C1|A comma comes before the speech, a capital letter begins it, and the question mark stands inside the quotation marks.
+si24f.192|C2|The misspelt words and small letters are korea, june, strapt, pegg and plates. Only the first list has all the corrections.
+si24f.193|C1|"Would have helped" needs the past perfect in the if-clause.
+si24f.194|C1|He got over the wall to the other side.
+si24f.195|C1|A better fee can attract talent. Waiting for others would not solve the problem.
+si24f.197|A1|They are squares: 1², 2², 3², 4², 5².
+si24f.198|C1|New medicines came first and helped the patients.
+si24f.200|A2|First letters go V, W, X, Y, Z; second S, R, Q, P, O; third by three: A, D, G, J, M.
+si24r.2|R1|Ivanowski showed it in 1892 with the sap of diseased tobacco plants.
+si24r.3|R1|HIV is a retrovirus with two copies of single-stranded RNA. Rabies has RNA but no reverse transcriptase.
+si24r.4|R1|Viruses have no cells and no enzymes of their own for growth.
+si24r.5|R1|Two ATP are spent at the start and four are made, so the gain is two.
+si24r.6|R1|H₂O → 2H⁺ + 2e⁻ + ½O₂.
+si24r.7|R1|ATP → ADP + phosphate releases about 7.3 kcal per mole.
+si24r.8|R1|Erythrose has four carbon atoms.
+si24r.9|C2|Pyrogens make the hypothalamus produce prostaglandin, which sets the body temperature higher: fever.
+si24r.10|R1|Oxygen takes the electrons and H⁺ and becomes water.
+si24r.11|R1|Syphilis is caused by the bacterium Treponema pallidum.
+si24r.12|R1|Water pushes nonpolar parts together, so the lipid tails stay inside the membrane.
+si24r.13|R1|In sucrose carbon 1 of α-glucose is joined with carbon 2 of β-fructose.
+si24r.14|C2|When NADPH piles up, there is no NADP⁺ to take the electrons, so they return to photosystem I.
+si24r.15|R1|Acylglycerols are esters of glycerol; with three fatty acids they are triglycerides.
+si24r.16|R1|The cell plate becomes the middle lamella, made of pectates.
+si24r.17|C1|Channel and carrier proteins choose which ions and polar molecules pass.
+si24r.18|R1|Glycolate leaves the chloroplast and becomes glycine in the peroxisome.
+si24r.21|R1|Dendrites carry the impulse to the cell body and the axon away from it.
+si24r.22|R1|Calcium flows in and makes the vesicles release the transmitter.
+si24r.23|R1|RuBP takes up CO₂ and splits into two molecules of PGA.
+si24r.24|R1|It forms between two cysteines and holds the shape, as in insulin.
+si24r.25|R1|There are 31 pairs, 62 nerves.
+si24r.26|R1|The hippocampus turns new memories into lasting ones.
+si24r.28|R1|Nicotine fits the receptors of acetylcholine and excites them.
+si24r.29|R1|The liver fluke, Fasciola, grows in a snail and then in a sheep or man.
+si24r.30|R1|The cnidocytes shoot out threads with poison. Tentacles then bring the prey to the mouth.
+si24r.31|R2|Sea anemones and corals are polyps only and never form a medusa.
+si24r.32|R1|Leeches have suckers and neither setae nor parapodia.
+si24r.33|R1|The tapeworm Taenia lives in the human gut. Fasciola is chiefly a parasite of sheep, and Dugesia lives free.
+si24r.34|C1|Only a substrate of matching shape fits, as a key fits its lock.
+si24r.35|R1|About 97% is carried by haemoglobin.
+si24r.36|R2|Penicillin looks like the substrate and enters the active site of the enzyme that builds the bacterial wall.
+si24r.37|R1|In the knee jerk the sensory neuron meets the motor neuron directly, with one synapse.
+si24r.39|R1|Lamarck thought that used organs grow and that this is inherited.
+si24r.41|R1|The impulse starts at the SA node, waits a moment at the AV node and then runs down to the ventricles.
+si24r.42|R2|The hyoid lies in the neck under the tongue and touches no other bone.
+si24r.43|C1|T cells attack one particular antigen. The others act against every germ.
+si24r.44|C2|The lymphatic system returns fluid that has left the blood. Strictly this is lymph, not blood.
+si24r.45|R1|Neutrophils make up 60–70% of white cells and are the first to arrive.
+si24r.46|R1|The Venus flytrap closes its leaves over insects and gets nitrogen from them.
+si24r.47|R1|It makes water pass through the living endodermis cells.
+si24r.48|R1|The diaphragm is a sheet of muscle, and it also moves the air.
+si24r.69|A1|2.8 ÷ 28 = 0.1 mol. (The unit should be mole, not gram.)
+si24r.70|A2|9.8 g is 0.1 mol, and each H₂SO₄ gives two H⁺: 0.2 × 6.02 × 10²³ = 1.204 × 10²³.
+si24r.71|R1|100 + 273 = 373 K.
+si24r.73|R1|It gets longer when the pressure falls.
+si24r.74|R1|V ∝ T at constant pressure. Boyle's law keeps the temperature constant.
+si24r.75|R1|1 atm = 14.7 psi = 760 torr = 101 325 Pa.
+si24r.152|C1|F = qvB sin θ: it must move and must cross the field lines.
+si24r.153|C1|Φ = BA cos 90° = 0.
+si24r.155|A1|100 × 500/50 = 1000 V.
+si24r.156|A2|E = hc/λ = 6.63 × 10⁻³⁴ × 3 × 10⁸ ÷ 3 × 10⁻¹⁰ = 6.63 × 10⁻¹⁶ J.
+si24r.157|R1|It is stronger than the electric repulsion of the protons but reaches only about 10⁻¹⁵ m.
+si24r.158|C1|Each β⁻ changes a neutron into a proton, so A stays the same and Z rises by two.
+si24r.159|A1|80 days are four half-lives: 40 → 20 → 10 → 5 → 2.5 g.
+si24r.161|R1|Too much ultraviolet light from the sun damages the DNA of skin cells.
+si24r.162|R1|It is Einstein's second postulate of 1905.
+si24r.163|R1|Diodes let the current pass in one direction only.
+si24r.165|R1|Faraday gives the size of the e.m.f. and Lenz its direction.
+si24r.166|A1|R = v² sin 2θ/g = 900 × 1 ÷ 10 = 90 m.
+si24r.167|A1|f = 1 ÷ 0.5 = 2 Hz.
+si24r.168|R1|1 C = 1 A × 1 s.
+si24r.186|R1|We believe in something and ask for something.
+si24r.187|R1|A short adjective takes -er, and then "than", not "then".
+si24r.188|R1|To put out a fire is to extinguish it.
+si24r.189|C1|Two complete sentences need a semicolon, not a comma.
+si24r.190|R1|It comes from "grief": i before e, and no u after the v.
+si24r.191|R1|"Scientists" is plural and third person. "Theirselves" is not a word.
+si24r.192|R1|"Has been" + -ing with "for three hours".
+si24r.193|C1|"Economic" is about the economy; "economical" means not wasteful.
+si24r.195|A3|Z has khaki pants and Y may not have blue, so X has blue. X's shirt is then not blue, nor white, so it is pink.
+si24r.196|A1|In each step the first shape moves to the end.
+si24r.197|C3|Only some men are kings, so some kings are hardworking. Nothing is said about the other kings, and nothing says that all men are kings.
+si24r.198|A1|Z is faster than X, and X is faster than Y.
+si24r.199|C1|Clean water removes the cause, and education helps people to protect themselves.
+nu24.1|C2|Lipids and glycolipids give the membrane its flexibility and markers. Reactions are controlled by proteins, the enzymes.
+nu24.2|C2|A protein is made on rough ER, moves through smooth ER to the Golgi complex and leaves in vesicles.
+nu24.3|C1|The link uses the reducing groups of both sugars, so sucrose is non-reducing.
+nu24.4|C3|Sucrose has no free reducing group, so it does not react on its way. It does change the osmotic potential; the flow in phloem depends on this.
+nu24.6|C2|Tertiary structure makes round soluble proteins such as many hormones. Keratin, collagen and muscle fibres are long.
+nu24.7|C1|Hair keeps its shape by S–S bridges of keratin. They are broken, the hair is straightened, and an oxidizing agent forms them again.
+nu24.8|C1|Heavy metal ions bind to –SH groups and spoil the shape of enzymes.
+nu24.10|C1|The cytochrome complex pumps H⁺ into the thylakoid space as electrons pass.
+nu24.11|C2|DHAP changes to G3P and glucose 6-phosphate to fructose 6-phosphate, each with the same formula.
+nu24.12|C1|PEP carboxylase takes only CO₂ and has no oxygenase action, unlike Rubisco.
+nu24.13|R1|Fatty acids and many amino acids are cut down to acetyl-CoA, which enters the Krebs cycle.
+nu24.14|R1|The smallpox virus has DNA. The others are RNA viruses.
+nu24.16|C1|The capsule hides the bacterium from phagocytes, so the host does not see it easily.
+nu24.17|C3|Probiotics mainly take the place and food of harmful germs and help immunity. They are not given to kill them.
+nu24.18|R2|The names ending in -ogen are inactive forms. Erepsin is a mixture of ready peptidases.
+nu24.19|C1|The papillary muscles hold the tricuspid valve, which stands between right ventricle and right atrium.
+nu24.20|C1|The liver still makes bile, but it drips all the time and is not stored for a fatty meal.
+nu24.21|R1|The wax does not let water through.
+nu24.22|C2|Veins have valves and thin walls with a wide space. (The diameters printed are far too large for most veins.)
+nu24.23|C1|Oxygen is carried by red cells. Lymph returns fluid and proteins and carries defence cells.
+nu24.24|C1|Cells and large proteins cannot pass the capillary wall easily, but salts and glucose can.
+nu24.26|C1|People who have recovered have ready antibodies in their plasma. This is passive immunity.
+nu24.27|C1|The vaccine makes the baby's own body form antibodies.
+nu24.28|R1|Helper T cells release cytokines that make B cells divide.
+nu24.29|R1|Acetylcholine, for example, is split by acetylcholinesterase at once.
+nu24.30|R1|Na⁺ flows in and the membrane is depolarized.
+nu24.31|C2|The slow potassium gates stay open too long, and extra K⁺ leaves. This makes the inside too negative.
+nu24.32|R1|In electrical synapses ions pass straight through gap junctions.
+nu24.34|R1|The cerebellum controls balance and fine movement.
+nu24.35|R1|Thinking and reasoning belong to the cerebrum.
+nu24.37|R1|Too little thyroxine in an adult gives myxedema. In a child it is cretinism.
+nu24.38|C1|Little parathormone means little calcium in the blood, and the muscles go into spasm.
+nu24.39|C1|The Graafian follicle makes oestrogen. Progesterone comes from the corpus luteum.
+nu24.40|C1|When the body gets too hot, it acts to cool itself. The others are positive feedback.
+nu24.41|C1|At the tissues oxyhaemoglobin gives up its oxygen. It is formed in the lungs.
+nu24.42|C1|An interneuron receives from sensory neurons and passes the message to motor neurons or the brain.
+nu24.43|R1|Channel and pump proteins move ions. Flexibility comes from the lipids.
+nu24.45|R1|They are thicker than actin (7 nm) and thinner than microtubules (25 nm).
+nu24.46|R1|Chromosomes are nucleoproteins: DNA with histones.
+nu24.47|A1|Day 14 of the cycle falls on 23 or 24 July.
+nu24.48|C1|Meiosis I halves the number of chromosomes, and its products are a secondary oocyte and a polar body.
+nu24.49|A2|Purple ¾ × terminal ¼ = 3/16.
+nu24.50|A1|Sons take their X from the mother only, and half of hers carry the gene.
+nu24.52|R2|The gene is on an autosome, but testosterone makes one copy enough in men.
+nu24.54|C1|In a relaxed muscle the filaments overlap little, so the H-zone is wide.
+nu24.55|C1|Changes in the body during life do not change the genes in the gametes.
+nu24.56|A2|Ca is 0.05 mol and S 0.125 mol, so Ca is limiting: 0.05 × 72 = 3.6 g.
+nu24.57|A1|H₂: 1 mol. Na 0.087, N₂ 0.071 and CO₂ 0.045 mol.
+nu24.58|R1|s, p, d, f have l = 0, 1, 2, 3.
+nu24.59|A2|36 + 2 + 8 = 46, palladium. (Its real ground state is 4d¹⁰.)
+nu24.60|C1|l must be less than n, and m must lie between −l and +l.
+nu24.61|A1|T₂ = 283 ÷ 2 = 141.5 K, about 142 K.
+nu24.62|R1|The speed is proportional to √T and inversely to √M.
+nu24.63|C1|Hexane has the largest electron cloud, which is easiest to disturb.
+nu24.64|C3|Silicates such as glass soften over a range of temperature and have no sharp melting point.
+nu24.65|C1|Boiling starts when vapour pressure equals the outside pressure, so a lower pressure needs less heat.
+nu24.67|C1|With a ratio above 0.73 each ion has eight neighbours at the corners of a cube.
+nu24.68|A2|Ksp = s², so s = √(4 × 10⁻²⁸) = 2 × 10⁻¹⁴ mol/dm³.
+nu24.70|A2|pH = pKa + log [salt]/[acid], so the most salt gives the highest pH.
+nu24.71|C1|Powder has the largest surface.
+nu24.72|R2|The rate depends on the light and not on the concentrations, so textbooks give order zero.
+nu24.73|C2|The slow step must contain 2 NO and 1 H₂.
+nu24.74|A3|Subtract the equations: 51.8 + 10.5 = 62.3 kJ/mol. The states of iodine seem to be exchanged in print, because sublimation always takes in heat.
+nu24.77|C1|Zinc (−0.76 V) is reduced more easily than magnesium (−2.37 V), so it is the cathode.
+nu24.78|C1|Iron is more active: Fe + Cu²⁺ → Fe²⁺ + Cu.
+nu24.79|A1|176.7 − 99.4 = 77.3 pm.
+nu24.80|R1|Fluorine is so small that its electrons repel the new one, so chlorine has the highest value.
+nu24.81|R2|C–H is about 413 kJ/mol, C–O 358, C–C 347 and C–N 305.
+nu24.82|C3|In the diazonium ion, C₆H₅–N≡N⁺ Cl⁻, the nitrogen makes a triple bond and is sp.
+nu24.83|C1|Only acids drive CO₂ out of a carbonate: 2CH₃CH₂COOH + Na₂CO₃.
+nu24.85|R2|Ethanoic acid melts at 17 °C, butanoic at about −5, propanoic at −21 and pentanoic at −34 °C.
+nu24.87|C1|CH₃CH=CHCH₃ splits in the middle into two ethanal molecules.
+nu24.89|R1|Phenol and formaldehyde join by losing water and give a hard network.
+nu24.90|C3|A nucleophile takes the place of –OH, so the C–O bond breaks. This is easiest in tertiary, then secondary, then primary alcohols. The first two options give the same order, the opposite one.
+nu24.91|C1|It is a tertiary alcohol and turns cloudy at once.
+nu24.92|C1|The methyl group pushes electrons into the ring. Cl and NO₂ pull them out.
+nu24.93|C2|CH₃CH=C(CH₃)C₂H₅ has two different groups on each double-bonded carbon.
+nu24.95|C1|Be²⁺ is the smallest ion of the group and pulls hardest on the carbonate, so BeCO₃ breaks most easily.
+nu24.96|A1|cos 60° = 0.5.
+nu24.97|A1|64 × 10⁶ ÷ 8 = 8 × 10⁶ W.
+nu24.98|C1|½mv² = (mv)²/2m.
+nu24.99|C1|At the top the upward speed is zero, and the energy is stored as height.
+nu24.100|C1|The body is bound: work must be done to take it away.
+nu24.101|C1|The direction changes at every point.
+nu24.102|C1|The belt pulls backwards on the moving body and spreads the stop over a longer time.
+nu24.103|A1|8 − (−8) = 16 N s.
+nu24.104|A2|H/R = tan θ/4 = ½, so tan θ = 2 and θ = 63°.
+nu24.105|A1|θ = S/r = 180 ÷ 10 = 18 rad.
+nu24.106|A1|360° ÷ 60 = 6°.
+nu24.107|R1|The fingers curl with the turning, and the thumb gives the direction.
+nu24.108|A1|ω = v/r = 20 ÷ 10 = 2 rad/s.
+nu24.109|R1|By agreement anticlockwise is positive and clockwise negative.
+nu24.110|C1|Solids are denser, but their elasticity is greater by far more.
+nu24.111|A1|a = kx/m = 20 × 0.20 ÷ 10 = 0.4 m/s².
+nu24.112|A1|λ = v/f = 340 ÷ 20 = 17 m.
+nu24.113|C1|Water has εᵣ of about 80, so the pull between Na⁺ and Cl⁻ becomes 80 times weaker.
+nu24.114|C2|The charge comes nearer and nearer to the full value, 99% after five time constants, but in theory it needs endless time.
+nu24.116|C1|The two fields are opposite and cancel. Potentials are scalars of the same sign and add up.
+nu24.117|C1|The volume stays the same, so no work is done.
+nu24.118|R1|Remember CIVIL: in a capacitor (C) I comes before V.
+nu24.119|A1|W = qV = 1 × 5 = 5 J.
+nu24.121|A1|1/R = 1 + 1 + 1 = 3, so R = ⅓ Ω.
+nu24.123|R1|Heat frees more carriers in a semiconductor, so its resistance falls.
+nu24.124|C1|Energy = ½ε₀εᵣE²(Ad) is proportional to E².
+nu24.125|C1|R = v² sin 2θ/g is largest at θ = 45°.
+nu24.126|A1|2 × 180 ÷ 5 = 72°.
+nu24.127|A1|I_p = 22 × 1800 ÷ 220 = 180 A.
+nu24.128|C1|Electronic circuits need a low voltage, so the mains voltage is stepped down first.
+nu24.129|C3|Fluorine-18 (Z = 9) becomes oxygen-18 (Z = 8), so a positron (β⁺) comes out, together with a neutrino.
+nu24.130|C2|Rem = rad × RBE, and 1 rad = 0.01 Gy.
+nu24.131|R1|1 Gy = 1 J/kg = 100 rad.
+nu24.132|A3|200 rem ÷ 10 = 20 rad = 0.2 J/kg; × 60 kg = 12 J.
+nu24.133|C1|Somatic effects appear in the person's own body. Changes in genes and chromosomes pass to children: genetic effects.
+nu24.134|R3|Doses to people are given in millisievert. The world average is nearer 2.4 mSv a year; 1 mSv is the closest option.
+nu24.136|R1|"Ought to" shows duty or, as here, what is expected.
+nu24.137|C1|"Grew" joins the sky with "dark" and means became.
+nu24.138|C1|It has two objects: him and honour.
+nu24.139|C1|Two objects: the students and an assignment.
+nu24.140|R1|"Less" compares two things.
+nu24.141|C1|Trees can be counted, so "any" tells number.
+nu24.142|R1|"Very" stresses "thing": exactly that one.
+nu24.143|C2|"Such" points out the kind of hurry, so it is a demonstrative adjective.
+nu24.144|C2|The question asks for this tense: had been + -ing.
+nu24.145|R1|"Desire" and "acquire" state a general truth.
+nu24.147|R1|If + past, then would + verb: something unreal now.
+nu24.148|C1|If + past perfect, then could have + past participle.
+nu24.149|R1|"Had been walking" is the past perfect continuous.
+nu24.150|C1|"Acquire" has the same tense as "desire".

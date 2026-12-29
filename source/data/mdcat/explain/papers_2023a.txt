@@ -1,0 +1,361 @@
+pu23.16|R1|They had work in the ancestors and have little or none now, like the human appendix.
+pu23.18|R1|The aorta divides into two common iliac arteries; each goes on into the leg as the femoral artery.
+pu23.19|R1|The thoracic duct opens into the left subclavian vein, so lymph returns to the blood.
+pu23.20|R1|The gene has three alleles, Iᴬ, Iᴮ and i, though one person has only two of them.
+pu23.21|R1|The recessive feature is hidden in F₁ and comes back in one quarter of F₂.
+pu23.22|R1|A recessive partner hides nothing, so the offspring show the genotype of the unknown parent.
+pu23.23|C2|A new ATP must bind to the myosin head before it lets go of actin. Without ATP the muscle stays stiff, as after death.
+pu23.24|R1|"Sarco" means flesh: sarcolemma is the membrane and sarcoplasm the cytoplasm.
+pu23.25|C1|Heart muscle has stripes like skeletal muscle but works without our will. Smooth muscle has no stripes.
+pu23.26|R1|Cartilage is cells in a firm matrix, so it is connective tissue, like bone.
+pu23.27|R1|GnRH from the hypothalamus tells the pituitary to release FSH and LH.
+pu23.28|R1|At about 45–55 years ova stop ripening and menstruation ends.
+pu23.30|R1|Enteron is the single gut space of cnidarians such as Hydra, with one opening.
+pu23.31|R1|An earthworm is built of similar rings, with walls between them inside.
+pu23.32|R1|Protonephridia end in flame cells, which drive the fluid out.
+pu23.33|R1|Birds keep the right arch and mammals the left one.
+pu23.35|R1|Apoplast is the way through walls and spaces, symplast the way through cytoplasm.
+pu23.36|R1|A parasite takes food from a living host and harms it. A saprophyte lives on dead matter.
+pu23.37|R1|Parvoviruses have single-stranded DNA. The other three have double-stranded DNA.
+pu23.38|R2|It is the usual example: low phosphate causes rickets that vitamin D does not cure. Haemophilia and colour blindness are X-linked recessive.
+pu23.39|C1|Genes on one chromosome tend to travel together. Different pairs of chromosomes line up independently.
+pu23.40|R1|Alveoli have a wall of one thin layer of cells, without muscle.
+pu23.41|R1|Ventilation is breathing in and out; respiration is the release of energy in cells.
+pu23.42|R1|Gram-positive bacteria have one thick layer, and Gram-negative ones have two.
+pu23.43|R1|It is a curved, spiral bacterium of the stomach.
+pu23.44|R1|The stiff wall of peptidoglycan gives the shape and saves the cell from bursting.
+pu23.45|R2|The textbook gives Hyphomicrobium for this group. Diplococcus is round, and E. coli and Pseudomonas are rods.
+pu23.47|R1|Hyaluronidase from the acrosome opens a way between the cells around the ovum.
+pu23.48|R1|The embryo grows in the uterus, which gets many times larger.
+pu23.49|R1|Myometrium is the thick muscular wall; oxytocin makes it contract.
+pu23.50|R1|Viruses pass from host to host and cause infection, though they are not cells.
+pu23.51|R1|Interferons are proteins that warn neighbouring cells to resist the virus.
+pu23.52|R1|Reverse transcriptase makes double-stranded DNA, which joins the chromosome of the host as a provirus.
+pu23.53|R1|Yeast ferments sugar without oxygen, and the carbon dioxide makes the dough rise.
+pu23.54|R1|The energy of the electrons pumps H⁺, and the flow back makes ATP.
+pu23.55|A2|Glycolysis and the Krebs cycle make 2 + 2 ATP directly. 36 − 4 = 32 come from the chain. The figure 34 belongs to a total of 38.
+pu23.56|R1|A kinase moves a phosphate group; here it is hexokinase.
+pu23.57|R1|Water makes up about 70% of a cell.
+pu23.58|R1|Catabolism breaks down and releases energy; anabolism builds up and uses it.
+pu23.59|C1|Water keeps nonpolar tails together, and this holds the bilayer.
+pu23.60|C1|Oxidation of food makes heat, and the evaporation of sweat carries it away.
+pu23.61|C1|The molecules must leave each other. The O–H bonds inside them stay whole.
+pu23.62|C1|Starch is made of α-glucose and cellulose of β-glucose. Man can digest only starch.
+pu23.63|R1|"Furanose" is a ring of five corners and "pyranose" of six.
+pu23.64|R1|One thick layer of peptidoglycan.
+pu23.65|R1|Actin filaments slide and move the cytoplasm.
+pu23.66|R1|Sugars are added in the Golgi complex before the products are packed.
+pu23.67|R1|Mesosomes are folds of the bacterial membrane; books say that they help in respiration.
+pu23.68|C1|Peptidoglycan (murein) is chains of sugars linked by short peptides.
+pu23.69|A1|Mn is 3d⁵ 4s². It loses the two 4s electrons.
+pu23.70|C1|1-Pentyne has an acidic hydrogen at the triple bond and gives a white silver salt.
+pu23.71|C1|The tertiary carbocation is the most stable, so it forms fastest.
+pu23.72|A1|(CH₃)₂CH–CO–CH(CH₃)₂: five carbons in the chain, C=O at 3, methyls at 2 and 4.
+pu23.73|R1|Aldehydes reduce Ag⁺ to silver. Ketones do not.
+pu23.74|R1|They look like the substrate and sit in its place.
+pu23.75|R1|2,4,6-Trinitrophenol forms, a yellow solid.
+pu23.76|R2|In the order of filling 6d is followed by 7p.
+pu23.77|A1|2 + 2 + 6 + 2 + 6 = 18 electrons: argon.
+pu23.78|A2|Iron is 3d⁶ 4s²: one pair and four single electrons. C, Si and Ti have two single electrons.
+pu23.79|C1|Density goes with molar mass: Ne 20, N₂ 28, O₂ 32, F₂ 38.
+pu23.80|C1|Equal temperature means equal average translational kinetic energy.
+pu23.81|R1|At equilibrium both reactions go on at the same speed, so the concentrations stay the same.
+pu23.82|C1|The system replaces what was removed.
+pu23.83|R1|Rate at one moment is instantaneous; rate over an interval is average.
+pu23.84|C1|The slope is the rate. At the start the concentrations are highest.
+pu23.85|C1|Breaking bonds takes in heat and making bonds gives it out. The difference is the energy change.
+pu23.86|R1|Heat capacity is heat for each kelvin: J/K, the SI unit.
+pu23.87|C1|The two double-bonded carbons are alike, so only 2-bromobutane forms.
+pu23.88|C1|Alkanes are saturated and have no place for new atoms. Hydrogenation is one kind of addition.
+pu23.89|A2|P 56.4 ÷ 31 = 1.82 and O 43.6 ÷ 16 = 2.73: the ratio is 1 : 1.5, or 2 : 3.
+pu23.90|R1|Carbon-12 is taken as exactly 12 units.
+pu23.91|R1|The scale is one twelfth of an atom of ¹²C.
+pu23.92|C1|A half-filled d sub-shell is more stable, so one 4s electron moves to 3d.
+pu23.93|C1|Equal moles have equal numbers of molecules, whatever the gas.
+pu23.94|R1|Osmotic pressure is a property of solutions.
+pu23.95|R1|I₂ is nonpolar, so only London forces act between its molecules.
+pu23.96|C1|Mass has no direction.
+pu23.97|C1|Hot ions vibrate more, and the electrons hit them more often.
+pu23.98|C3|Fluorine is very small, and its crowded electrons repel the new one. The usual comparison is with chlorine, whose value is clearly higher; bromine's is nearly the same as fluorine's.
+pu23.100|R1|An alkyl group replaces a hydrogen atom of the ring.
+pu23.101|C1|Tertiary > secondary > primary. The options are written from the most to the least stable.
+pu23.102|C3|Ethoxide is a strong base, and with a secondary halide it mostly removes HBr: propene is the main product. The ether is a by-product.
+pu23.103|R1|Water adds to the triple bond, and the enol changes to acetone.
+pu23.104|R1|The acid is the main group (-oic acid), and the ketone becomes the prefix "oxo".
+pu23.105|C1|Only about 1% of acetic acid is ionized in dilute solution; sulphuric acid ionizes almost fully in its first step.
+pu23.106|R1|CH₃COOH + SOCl₂ → CH₃COCl + SO₂ + HCl.
+pu23.107|C2|Enzymes leave amino acids and some very short peptides, which the cells of the small intestine take in.
+pu23.108|R1|At 140 °C two molecules lose one water and form ether. At 170 °C ethene forms.
+pu23.109|C1|A primary alcohol becomes an aldehyde first and then an acid.
+pu23.110|R1|It tells the direction in which a disturbed equilibrium moves.
+pu23.111|R1|436 kJ are needed to break one mole of H–H bonds.
+pu23.112|C1|CH₂=CHOH and CH₃CHO change into each other by the shift of one hydrogen.
+pu23.113|R1|Every free element has oxidation number zero.
+pu23.114|R1|Bauxite is Al₂O₃·2H₂O.
+pu23.115|C1|Each period starts with an alkali metal, and atoms get smaller from left to right.
+pu23.116|C1|Three outer electrons, 2s² 2p¹: boron.
+pu23.117|C1|NaCl is the salt of a strong acid and a strong base.
+pu23.118|R1|BeO reacts with acids and with alkalis. The oxides of the other three are basic.
+pu23.119|A1|Fe is 3d⁶ 4s², and the 4s electrons leave first.
+pu23.120|R1|CH₃COOC₂H₅ has –COO– between two carbon groups.
+pu23.121|R1|Pyridine is benzene with one CH replaced by N.
+pu23.122|C2|A strong base such as alcoholic KOH takes two HX from a vicinal dihalide. The right word is dehydrohalogenation.
+pu23.123|R1|ρ is the resistance of a piece 1 m long and 1 m² thick.
+pu23.124|C1|R = ρL/A: a thick wire has a small resistance.
+pu23.125|A1|W = Q²/2C, so double charge gives four times the energy.
+pu23.126|R2|Charges stand in two very thin layers at the surface of the electrode, so the capacitance is huge.
+pu23.127|A1|V = W/q = 600 ÷ 2 = 300 J/C, that is 300 V.
+pu23.128|C1|F = qV/d. The speed is not in it.
+pu23.129|C2|The law needs the permittivity as a known value; it gives field, flux and charge.
+pu23.130|C1|A closed surface inside holds no charge, so E = 0.
+pu23.131|R1|F = kq₁q₂/r².
+pu23.132|A2|R = PV/nT has the unit J/(mol K), and a joule is M L² T⁻².
+pu23.133|A3|f′ = f c/(c + v) = 4.57 × 10¹⁴ × 3.0/3.14 = 4.37 × 10¹⁴ Hz. The minus signs of the powers are misprints.
+pu23.134|C2|v = √(γP/ρ), and it is proportional to √T. Loudness and pitch make no difference.
+pu23.135|C1|Each particle swings about its own place.
+pu23.136|R1|The frequency is set by the source. Speed and wavelength change.
+pu23.137|R1|The highest point is the crest.
+pu23.138|R1|Q = ΔU + W: energy is neither made nor lost.
+pu23.139|C2|ΔU = nC_vΔT, and C_v = C_p − R.
+pu23.140|C1|To measure resistance the meter must send its own current.
+pu23.141|C1|Resistivity belongs to the material. The resistance of each part is halved.
+pu23.142|A1|Φ = BA cos θ = 0.5 × 2 × 0.5 = 0.5 Wb, with 60° taken from the area vector.
+pu23.143|C1|F = BIL sin θ is largest at 90°.
+pu23.144|R1|Soft iron leads the flux from one coil to the other.
+pu23.145|C1|The photon gives part of its energy and momentum to the electron.
+pu23.146|R2|The first Paschen line has 1.87 × 10⁻⁶ m, in the infrared.
+pu23.147|C1|If displacements in equal times differ, the velocity is changing.
+pu23.148|R1|α = (R_t − R₀)/(R₀ t).
+pu23.149|A1|At R = r: P = E²r/(2r)² = E²/4r.
+pu23.150|A1|The two forces cancel when qE = qvB.
+pu23.151|C1|It opposes the change that makes it.
+pu23.152|C1|Weber per second is the volt.
+pu23.153|C2|In one kind of such trains moving magnets induce currents whose field pushes back, as Lenz's law says.
+pu23.154|R1|The e.m.f. follows a sine: ε = NωAB sin θ.
+pu23.155|R1|In the positive half the p-side is positive, so the diode conducts.
+pu23.156|R1|One photon gives its energy to one electron.
+pu23.157|C1|The scattered photon has less energy, and so a longer wavelength.
+pu23.158|R1|Its first lines are red, blue-green and violet.
+pu23.159|R1|Sievert = gray × quality factor (RBE).
+pu23.160|C1|A = A₀e^(−λt).
+pu23.161|R1|1 Gy = 1 J/kg and 1 rad = 0.01 J/kg.
+pu23.162|C1|The slope is the acceleration, and a straight line has one slope.
+pu23.163|C1|He moves together with the car.
+pu23.164|C1|On a bend the direction changes, so there is a force to the centre. The others have no acceleration.
+pu23.165|C1|The directions may differ, and momentum is a vector. The kinetic energies are equal.
+pu23.166|R1|In each small piece the force is nearly constant, and the small works are added.
+pu23.167|A2|K.E. = p²/2m, so with the same p the body with four times the energy has one quarter of the mass.
+pu23.168|A2|mgh + ½mv² = 0.25 × 9.8 × 1.8 + ½ × 0.25 × 1.21 = 4.41 + 0.15 = 4.6 J.
+pu23.169|A1|57.3°: 0.3 × 60 = 18 minutes.
+pu23.170|C1|The slope of this graph is the velocity.
+pu23.171|A2|Fd = ½mv²: F = ½ × 8 × 9 ÷ 0.12 = 300 N.
+pu23.172|R1|All points of a circle are equally far from the centre.
+pu23.173|C1|The velocity is along the tangent and the acceleration along the radius.
+pu23.174|A1|360° = 2π, so 1° = π/180.
+pu23.175|A1|f = 54 ÷ 60 = 0.9 Hz; v = 0.9 × 10 = 9 m/s.
+pu23.176|A1|T is proportional to √L, and √4 = 2.
+pu23.177|C1|"Weighed" with an amount needs no object like "himself".
+pu23.179|C1|The passive is needed: people found it. "It" takes "was".
+pu23.180|C1|"A shoal" is singular, and killing was done to it: has been killed.
+pu23.181|C1|"At last" and a spider suggest that the fly was caught.
+pu23.182|R1|By providence means by the care of God, so: luckily.
+pu23.183|C1|After "carves" a noun is needed. Arabesque is a pattern of leaves and lines.
+pu23.184|R1|"Methods" is plural, so "these".
+pu23.185|C1|"Just" tells of a finished action, and "we just had" is right in form.
+pu23.187|C1|These are two complete sentences.
+pu23.188|C1|"Where my parents live" is a clause of place and needs no comma or colon.
+pu23.191|C1|He "returned to the land of his birth", South Carolina, a southern state.
+pu23.192|C2|After "never before" the verb comes first: Never before have so many people been…
+pu23.194|C1|"Days and nights" is plural: are cold.
+pu23.195|C2|All children are silly, so some silly people are children. The rich silly people are big shots. Nothing joins children with the rich.
+pu23.196|A2|Between 23 and 31 the only prime is 29. The largest odd number is 29 and the smallest even one 24.
+pu23.197|A2|Going outwards, letters go one step back in each term: the middle S, R, Q, P, O and its neighbours follow.
+pu23.198|C1|It was an accident, so yelling and punishing teach nothing.
+pu23.199|C1|Education, jobs and help for addicts reduce the causes of crime.
+si23.1|R1|"Un-enveloped" means naked: only the protein coat covers the RNA.
+si23.2|R1|Most human cases come from the bite of a dog with rabies.
+si23.4|R1|Reverse transcriptase reads RNA and makes DNA.
+si23.5|R1|In yeast pyruvic acid gives ethyl alcohol and carbon dioxide.
+si23.6|C1|The cycle fills NADH and FADH₂, and the electron transport chain makes ATP from them.
+si23.7|C2|RuBP takes up carbon dioxide in the Calvin cycle; "Krebs" is a slip in the question. Krebs cycle gives carbon dioxide out.
+si23.8|R1|Two ATP against 36 to 38 for each glucose.
+si23.9|C2|The formula Cₓ(H₂O)ᵧ looks like carbon with water. The ratio is 2 : 1, not 2 : 2 as printed.
+si23.10|R1|Specific heat is the heat that warms 1 gram by 1 °C.
+si23.11|R1|Both have about 70% water.
+si23.12|R1|Both have three carbons: C₃H₆O₃.
+si23.13|R1|Bees' wax is an example. Such compounds repel water.
+si23.14|R1|Lysozyme is one chain folded into a ball.
+si23.15|R1|The body changes cholesterol into all its steroid hormones.
+si23.16|R1|Most ATP is made in the mitochondria.
+si23.17|C1|The fatty tails avoid water, and the heads face it on both sides.
+si23.18|R2|In Tay-Sachs disease a lipid fills the brain cells of the baby, and death usually comes by three or four years.
+si23.19|R1|Some molecules pass and others do not.
+si23.20|R1|It is made of calcium and magnesium pectates.
+si23.21|R1|Singer and Nicolson, 1972: proteins float in a fluid lipid layer.
+si23.22|R1|Lysosomes hold digestive enzymes.
+si23.23|R1|A nerve impulse at one point takes a few thousandths of a second.
+si23.24|R1|The hippocampus forms lasting memories.
+si23.26|R1|Calcium enters the end of the axon and makes the vesicles open.
+si23.27|R1|Dopamine works in the brain. Too little of it causes Parkinson's disease.
+si23.28|R1|The cerebrum is the largest part of the brain.
+si23.29|R1|The inward fold makes the gastrula with its germ layers.
+si23.30|R1|In Obelia polyps make medusae by budding, and medusae make polyps through gametes.
+si23.31|R1|Marjan is the red coral, Corallium.
+si23.32|R1|Cnidarians have a nerve net without a brain.
+si23.33|R2|Pepsin works best in strong acid, at about 1.4 to 2.
+si23.35|R1|Penicillin takes the place of the substrate in the active site.
+si23.36|C1|It binds at another place and changes the shape of the enzyme.
+si23.37|R1|It fills the enzyme without being changed into a product.
+si23.38|R1|Archaeopteryx had feathers like a bird and teeth and a long tail like a reptile.
+si23.39|C1|Teeth, tail bones and claws are features of reptiles.
+si23.40|C1|Man has bred dogs, cattle and wheat for wanted features.
+si23.41|R1|Linnaeus thought that species were created and do not change.
+si23.42|R1|About 5 litres a minute at rest: stroke volume × heart rate.
+si23.43|C1|It leaves the cells as pepsinogen, and HCl makes it active.
+si23.44|R1|Bog soil has little nitrogen, and insects supply it.
+si23.45|C1|Sundew has chlorophyll and also digests insects.
+si23.47|A1|Vital capacity is about 4 litres of the 5: 80%.
+si23.48|R1|It eats dead leaves and matter in the soil.
+si23.49|C1|H₂S gives its hydrogen, and sulphur is left.
+si23.50|R1|E. coli multiplies fast and takes up plasmids easily.
+si23.51|C1|Peptidoglycan is made of amino sugars and amino acids.
+si23.52|R1|A plasmid carries the wanted gene into the bacterium.
+si23.53|R1|Books say that DNA is attached to the mesosome when copying begins.
+si23.54|R1|They move down into the scrotum shortly before birth, because sperms need a lower temperature.
+si23.55|R1|The fringed funnel of the oviduct catches the ovum.
+si23.56|R1|The yellow body makes progesterone.
+si23.57|R1|Fertilization takes place in the upper part of the oviduct.
+si23.58|C1|Corpus luteum is the yellow body left in the ovary after ovulation. The printed key belongs to no such structure.
+si23.59|R1|The ribs glide a little on the vertebrae, which makes breathing possible.
+si23.60|R1|Synovial fluid oils the joint.
+si23.61|R1|Smooth muscle in the wall makes the vessel narrow or wide.
+si23.62|R1|In F₁ the dominant factor hides the recessive one.
+si23.63|C2|Yellow-wrinkled and green-round are new combinations. They show that the two pairs separated freely.
+si23.64|C1|Arthritis is the name for diseased, stiff joints. Spondylosis is limited to the backbone.
+si23.65|R1|A clotting factor is missing.
+si23.66|R1|Iᴬ, Iᴮ and i.
+si23.67|C1|Many genes with small effects give a smooth range, as in height.
+si23.68|A1|Iᴬi × Iᴬi gives 1 IᴬIᴬ, 2 Iᴬi and 1 ii: ¾ A and ¼ O.
+si23.69|C1|C₂H₅OH loses two hydrogen atoms over hot copper.
+si23.70|R1|At about 140 °C with excess alcohol ether forms, and at 170 °C ethene.
+si23.71|C1|It needs a CH₃CO– group on hydrogen or carbon, as in acetone.
+si23.72|R1|HCHO takes up one oxygen: HCOOH.
+si23.73|R1|(CH₃COO)₂Ca → CH₃COCH₃ + CaCO₃.
+si23.74|R1|In E1 the halide leaves first. In E2 everything happens at once.
+si23.75|C1|The carbon with bromine is joined to three other carbons.
+si23.76|A1|r = 0.53 n²: 4.77 ÷ 0.53 = 9, n = 3.
+si23.77|C1|An s orbital is a sphere, so m has only the value 0.
+si23.78|R1|A proton is 1836 times as heavy as an electron.
+si23.79|C1|All have ten electrons but 11, 12 and 13 protons.
+si23.80|R1|C₁₇H₃₅COOH has 18 carbon atoms.
+si23.81|C2|A strong oxidizer breaks the chain and gives ethanoic acid. The third carbon becomes formic acid or carbon dioxide.
+si23.82|A2|Valeric acid is pentanoic acid. Alpha is carbon 2 and beta carbon 3.
+si23.83|A1|C₂H₄ + 3O₂: 3 × 500 = 1500 dm³.
+si23.84|A1|Three outer electrons: group IIIA (gallium).
+si23.85|A1|Ca²⁺ needs two Cl⁻.
+si23.86|C1|CO₂ has no lone pair on carbon. SO₂ has one on sulphur, which bends it.
+si23.87|C1|Each carbon has two sigma bonds, so sp.
+si23.88|A1|Two moles of gas on each side, so Δn = 0.
+si23.89|C1|The reaction gives out heat, so cold favours ammonia.
+si23.90|R1|Both reactions go on at equal speed.
+si23.91|R1|An alkyl group enters the ring.
+si23.92|C2|The alkyl group sends NO₂ to ortho and para, and oxidation then changes the alkyl group to –COOH.
+si23.93|C1|The carbon with chlorine is joined to two carbons.
+si23.94|R1|The side chain becomes –COOH.
+si23.95|R1|Chloroform is CHCl₃: methane with three chlorine atoms.
+si23.96|R2|Benzene with air over hot V₂O₅ gives maleic anhydride.
+si23.97|A1|2 + x − 8 = 0, so x = +6.
+si23.98|R1|They give electrons more easily than hydrogen.
+si23.99|R1|Acyclic and cyclic compounds are the two first classes.
+si23.100|C1|C₅H₁₂ has a straight chain, one branch and two branches.
+si23.101|C1|Both are C₃H₆O; one is an aldehyde and the other a ketone.
+si23.102|C1|PV is constant, so the graph is a curve (hyperbola).
+si23.103|A2|V₂ = 1 × (1/2) × (323/298) = 0.542 dm³.
+si23.104|R1|It is 0 K, where the volume of an ideal gas would be zero.
+si23.105|A1|40/12 : 6.67/1 : 53.3/16 = 3.33 : 6.67 : 3.33 = 1 : 2 : 1.
+si23.106|A2|0.1 mol of CS₂ needs 0.3 mol of O₂, and 0.4 mol is present.
+si23.107|C1|Glass pulls water more strongly than water pulls itself.
+si23.108|R1|On mountains water boils below 100 °C.
+si23.109|C1|Heat spoils the shape of the enzyme for good. Cold only makes it slow.
+si23.110|R1|A secondary alcohol gives a ketone.
+si23.111|R1|It is an acidic amino acid with two –COOH groups.
+si23.112|C1|For first order k = rate/concentration = s⁻¹.
+si23.113|C1|The ions are free already, so no bond has to be broken.
+si23.114|C1|Atoms get larger down the group and lose electrons more easily: carbon is a non-metal and lead a metal.
+si23.115|R1|K, Rb and Cs form KO₂ and the like, with the ion O₂⁻.
+si23.116|C1|The first member is very small and has no d orbitals.
+si23.117|R1|Every carbon is bound to four others in one giant network.
+si23.118|R1|Weak forces hold the molecules, so such crystals are soft and melt easily.
+si23.120|R1|ΔH = ΔE + PΔV at constant pressure.
+si23.121|R1|Small atoms such as H, C and N fit into the holes.
+si23.122|R1|It has three nitrogen atoms with lone pairs.
+si23.123|R1|Falls to n = 1 give ultraviolet lines.
+si23.124|R1|Heat changes the resistance, so it must stay the same.
+si23.125|R1|"Steady" means constant in size and direction.
+si23.126|C1|The same current flows through the battery and the load.
+si23.127|C1|V = E − Ir. It equals the e.m.f. only when no current flows.
+si23.128|R1|Power is work done in unit time.
+si23.129|R1|p = h/λ, de Broglie's relation.
+si23.130|A1|f = c/λ = 3 × 10⁸ ÷ 3 × 10⁻⁷ = 10¹⁵ Hz.
+si23.131|R1|E = hf. Intensity tells the number of photons.
+si23.132|R1|A changing current in one coil induces an e.m.f. in the other.
+si23.133|A1|250 ÷ 500 = ½.
+si23.134|R1|B = Φ/A, in tesla.
+si23.135|R1|Φ = B · A = BA cos θ, a scalar.
+si23.136|C2|Flux is the total number of field lines through a surface. The strength of the field is the flux density, lines through unit area.
+si23.137|R1|E = −ΔV/Δr: the field points to the lower potential.
+si23.139|R1|F = kq₁q₂/r².
+si23.140|R1|It is the space in which another charge feels a force.
+si23.141|A1|1 V/m = 1 J/(C m) = 1 N/C.
+si23.142|A1|a = 10 ÷ 0.5 = 20 m/s².
+si23.143|R1|Newton's second law.
+si23.144|C1|Ions break molecules such as DNA.
+si23.145|C1|The speed stays the same, but the direction turns.
+si23.146|A1|180° ÷ π = 57.3°.
+si23.147|A1|6.28 ÷ 2 = 3.14 rad/s².
+si23.148|R1|v = rω, so ω = v/r.
+si23.149|C1|Both keep the temperature constant: PV = constant.
+si23.151|C1|Police radar finds the speed from the change in frequency of the returned wave.
+si23.152|C1|All waves can be added. Only transverse waves are polarized.
+si23.153|C1|No heat enters or leaves: Q = 0.
+si23.154|C1|Φ = q/ε₀ depends on the charge inside and the medium.
+si23.155|C1|A proton becomes a neutron, so A stays and Z falls by one.
+si23.156|C1|Potential energy changes into kinetic energy, and the sum stays.
+si23.157|R1|In one second f waves of length λ pass: v = fλ.
+si23.158|C1|Both fall with g. The heavier has more energy.
+si23.159|C1|The centripetal force is always at 90° to the motion.
+si23.160|A1|1000 W × 3600 s = 3.6 × 10⁶ J.
+si23.161|R1|From a node to the next antinode is λ/4.
+si23.162|A1|4 × 50 = 200 Hz.
+si23.163|C1|No horizontal force acts, so it stays 19.6 m/s.
+si23.164|C1|Gravity acts only downwards.
+si23.165|R1|Displacement is the distance from the middle at any moment.
+si23.166|C1|The volume does not change, so PΔV = 0.
+si23.167|C1|ε = NωAB sin θ grows with A, B, N and ω.
+si23.168|R1|It raises or lowers AC voltage; it does not work with DC.
+si23.169|R1|One diode passes one half of the wave. Full-wave needs two or four.
+si23.170|R1|Radon-222 has a half-life of 3.8 days.
+si23.171|A2|C = 6 × 12/18 = 4 μF; Q = 4 × 10⁻⁶ × 200 = 8 × 10⁻⁴ C, the same on both.
+si23.172|A2|The radius is said to stay the same, so only L doubles: 2R. (In a real stretch the wire gets thinner and R becomes 4R.)
+si23.173|A1|332 + 0.61 × 50 = 362 m/s.
+si23.174|A2|2F = 300 N, so 5F = 750 N; M = 750 ÷ 25 = 30 kg.
+si23.175|R1|The power stays nearly the same, so the current changes the other way.
+si23.176|A1|E₂ − E₁ = hc/λ, so λ = hc/(E₂ − E₁).
+si23.179|C1|The past perfect shows the earlier of two past actions. The others mix past and future.
+si23.180|C1|Subject, adverb of frequency, verb. "In the evening" would be fuller.
+si23.181|C1|It answers the question about the day.
+si23.182|C1|"His" stands in place of "the", right before the noun.
+si23.183|R1|A generous person gives; a selfish one keeps.
+si23.184|C1|The sun goes down behind the mountains, so it sets. A rising sun comes from behind them.
+si23.185|C1|The word is "solace", comfort in tiredness or sadness; "volace" is a misprint.
+si23.187|C1|"They're" is short for "they are".
+si23.189|R1|"Old" begins with a vowel sound.
+si23.190|C1|"Good at" and "in the kitchen" are both right.
+si23.192|C1|The passage uses it for stories that are told.
+si23.193|C1|The passage says it in these words.
+si23.194|C1|The first storyteller may have been a prehistoric mother or hunter.
+si23.195|C2|If Moosa is 10, Essa may be 4 (X = 8) or 6 (X = 12).
+si23.197|A1|Five below the first is rank 6. From the bottom: 50 − 6 + 1 = 45.
+si23.198|C1|Milk is white, and white is called red.
+si23.199|C1|Training helps the teachers whom the school has. To replace all of them is too much.
+si23.200|C1|Heavy rain stopped the match.

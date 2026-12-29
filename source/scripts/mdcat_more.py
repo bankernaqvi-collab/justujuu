@@ -206,7 +206,7 @@ NOTE = {
 
 
 # Papers whose every question carries an explanation: qa_check.py stops the build if one of them loses it. Add a paper here when its last explanation is written.
-EXPLAINED = ['punjab-2026', 'punjab-2025', 'sindh-2026', 'sindh-2025', 'kp-2026', 'kp-2025', 'balochistan-2026', 'balochistan-2025', 'islamabad-2026', 'islamabad-2025', 'nums-2026', 'nums-2025', 'punjab-2024', 'kp-2024']
+EXPLAINED = ['punjab-2026', 'punjab-2025', 'sindh-2026', 'sindh-2025', 'kp-2026', 'kp-2025', 'balochistan-2026', 'balochistan-2025', 'islamabad-2026', 'islamabad-2025', 'nums-2026', 'nums-2025', 'punjab-2024', 'kp-2024', 'balochistan-2024', 'islamabad-2024', 'sindh-2024-first', 'sindh-2024-retake', 'nums-2024', 'sindh-2023', 'punjab-2023']
 _JUNK = re.compile(r'not printed|illegible|glyph|not visible|x{5}|-{6}|Solvent Vapour|source scan', re.I)
 
 
@@ -229,7 +229,7 @@ def paper_faults(PAP):
     return F
 
 
-SHORT = {'kp-2024': 'question 12: only one of its options is printed in our copy'}      # papers in EXPLAINED that are known to be incomplete: {slug: why}
+SHORT = {'kp-2024': 'question 12: only one of its options is printed in our copy', 'punjab-2023': 'questions 1 to 15, 189 and 190 are missing in our copy', 'sindh-2024-first': 'question 184 is missing in our copy', 'sindh-2024-retake': 'our copy has only part of the paper'}      # papers in EXPLAINED that are known to be incomplete: {slug: why}
 
 
 def _typo(s):
@@ -242,7 +242,7 @@ def papers(PAP):
     for f in sorted(glob.glob(os.path.join(D, 'explain', 'papers_*.txt'))):
         for l in open(f, encoding='utf-8'):
             if not l.strip(): continue
-            k, t, x = l.rstrip('\n').split('|', 2); y = k.split('.'); k = (f'{PROV[y[0][:2]]}-20{y[0][2:]}', int(y[1])); assert k not in EX, k; EX[k] = (t, x)
+            k, t, x = l.rstrip('\n').split('|', 2); y = k.split('.'); k = (f'{PROV[y[0][:2]]}-20{y[0][2:4]}' + {'': '', 'f': '-first', 'r': '-retake'}[y[0][4:]], int(y[1])); assert k not in EX, k; EX[k] = (t, x)
     A = js('paper_add.json')
     for p in PAP:
         for sec, n, t, o, a, sub, nt in A.get(p['slug'], []):          # questions the parser had to leave out, put back by hand
