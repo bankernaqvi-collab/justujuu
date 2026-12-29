@@ -1,0 +1,195 @@
+si16.1|C1|Fibres and sclereids are the two kinds of sclerenchyma, dead cells with thick walls. Parenchyma cells are alive and have thin walls.
+si16.2|R1|Pairs 11 and 12 end freely in the muscles of the back. Pairs 8 to 10 are false ribs, joined to the breastbone only through the cartilage above.
+si16.3|R2|A deme is a local group that breeds mostly within itself. A biome is a large region with its own climate, plants and animals.
+si16.4|R1|Plants need only traces of iron, for example for making chlorophyll. Carbon, hydrogen and potassium are needed in large amounts.
+si16.5|C3|Companion cells load sucrose with the help of ATP, and this lowers the water potential of the sieve tubes. The sap rises by root pressure and, much more, by transpiration pull.
+si16.6|R1|The air goes from the trachea to the bronchus, then the respiratory bronchiole, the alveolar duct and the alveoli.
+si16.7|C1|FSH ripens the follicle, LH turns the empty follicle into the corpus luteum, progesterone prepares the endometrium, and oestrogen gives the female features.
+si16.8|C2|The DNA triplet CAG for valine is copied as GUC. GAA is the codon for glutamic acid, and GTC and GTT cannot be mRNA because they contain T.
+si16.9|A3|The mother is a carrier, so daughter 4 is a carrier with a chance of ½. A carrier's child is an affected son with a chance of ¼, and ½ × ¼ = 0.125.
+si16.10|R1|Savannah is grassland with scattered trees between forest and desert, as in East Africa.
+si16.11|R1|It speeds up CO₂ + H₂O ⇌ H₂CO₃, and most CO₂ travels in the plasma as hydrogencarbonate.
+si16.12|R2|It is the pressure that would just stop the water from entering. The more dissolved particles, the higher it is.
+si16.13|R1|They are the frontal, occipital, sphenoid and ethmoid bones and two parietals and two temporals. The face has 14 more.
+si16.14|R1|Tinea corporis is ringworm of the skin. Taeniasis comes from tapeworms and amoebiasis from a protozoan.
+si16.15|R1|Both have five carbon atoms. Ribose has an aldehyde group and ribulose a keto group.
+si16.16|C1|The body meets the germ in a natural way and makes its own antibodies. Colostrum and the placenta bring ready-made ones, which is passive.
+si16.17|C1|The left ventricle sends blood with oxygen into the aorta, and the right one sends blood without it to the lungs through the pulmonary artery.
+si16.18|C3|An impulse travels from the dendrites (Y) to the end of the axon (X). A motor fibre from the spinal cord to a gland or muscle of the skin fits this.
+si16.19|R1|Peroxisomes break down alcohol, mainly in the liver, and their catalase destroys the hydrogen peroxide that forms.
+si16.20|C2|Two groups are separate species when they cannot have fertile young together. Differences in beak or feathers alone do not prove it.
+si16.21|C3|Yeast without oxygen makes ethanol and CO₂, and obligate aerobes cannot live without oxygen. So lactate is not to be expected in either tube.
+si16.22|R2|The small flat bones of wrist and ankle slide over each other. The bodies of the vertebrae are joined by discs of cartilage.
+si16.23|R1|A receptor notices the change, the control centre compares it with the set value, and the effector corrects it.
+si16.24|C1|Mitosis gives equal cells for cloning and repair. Human gametes come from meiosis.
+si16.25|R1|Sporozoans have no organs of movement and spread by spores. Plasmodium causes malaria.
+si16.26|R1|A pistil (carpel) has a stigma, a style and an ovary. The stamen is the male part.
+si16.27|R1|In both the first opening of the embryo becomes the anus. Annelids and arthropods are protostomes.
+si16.28|C2|First the recombinant DNA is made, then put into the host, then copied as the host multiplies, and last the wanted bacteria are picked out: III → II → IV → I.
+si16.29|R2|Cyperus and Carex are sedges, and they grow where the pond has become marshy ground. Reeds stand in shallow water one stage earlier.
+si16.30|R2|The threads of Nostoc stay together in a ball of jelly, a colony that our textbook calls a coenobium.
+si16.31|A2|One mole of methanol vapour gives one mole of hydrogen, and equal moles of gases have equal volumes: 1 dm³. One copy of this paper marks 1.5 dm³, which is wrong.
+si16.35|R2|On Pauling's curve a difference of 1.7 in electronegativity means about 50% ionic character.
+si16.36|A3|0.12 mol of NO₂ comes from 0.06 mol of N₂O₄, so 0.04 mol is left. Kc = 0.12² ÷ 0.04 = 0.36.
+si16.37|R1|Cryolite, Na₃AlF₆, lets alumina melt at about 950 °C instead of 2050 °C.
+si16.38|R1|Its lines have wavelengths from 656 nm down to 365 nm, so most can be seen. It was found in 1885.
+si16.39|C2|Cu²⁺ is 3d⁹, and an electron can jump between its d orbitals. Ag⁺, Cu⁺ and Mg²⁺ have only full subshells.
+si16.40|C2|Only a tertiary C–H bond is oxidised by KMnO₄, and 2-methyl-2-propanol forms.
+si16.41|C1|The electronegativities of N, P, As and Sb are too close to hydrogen for ions to form. NH₃ and PH₃ are gases.
+si16.42|R1|Each of the two has six carbon atoms, hence the name 6,6. Phenol and formaldehyde give Bakelite.
+si16.43|R1|This carbon stands next to the COOH carbon and is called the α carbon.
+si16.44|R1|R–X + NH₃ → R–NH₂ + HX. With more halide, secondary and tertiary amines follow.
+si16.45|C1|The nucleophile must come in from behind, and a primary carbon is least crowded.
+si16.46|R1|Newlands placed the elements by rising atomic weight in 1864 and found that every eighth was alike (octaves). Dobereiner grouped them in threes.
+si16.47|R1|Phenol is a benzene ring with one hydrogen replaced by OH.
+si16.48|C2|The sentence reads: similar polar solvents, electrostatic, solvation, lattice energy. The table names the letters in the order of its headings: S, P, Q, R.
+si16.49|R1|An aldehyde takes up oxygen: propanal becomes propanoic acid with the same three carbon atoms.
+si16.50|C2|When a molecule has several groups, the carboxylic acid has the highest rank and gives the ending.
+si16.51|C2|The plus sign means that x grows with time, so x is a product. The printed key speaks of solubility, which has nothing to do with it.
+si16.52|A2|Kp = Kc(RT)^Δn, and only here does the number of gas moles grow (1 → 2).
+si16.53|C1|The C=O group pulls electrons from the ring. OH, OR and NHR give electrons and direct to ortho and para.
+si16.54|A2|T₁ = 246 K, and T₂ = 246 × 214/128 = 411 K = 138 °C.
+si16.55|R3|Riboflavin is vitamin B₂. Ribityl in the long name points to it.
+si16.56|R1|SO₃ dissolved in sulphuric acid gives H₂S₂O₇, called oleum.
+si16.57|R1|The larger n, the larger the orbital and its energy. l gives the shape, m the direction and s the spin.
+si16.58|C1|The π bond would have to break before one side could turn, so the cis and trans forms stay apart.
+si16.59|C1|The outer electron is farther from the nucleus and better shielded, so it leaves more easily.
+si16.60|R1|AlCl₃ takes a halide ion and leaves a carbocation, which attacks the ring.
+si16.61|C1|A·B = AB cos θ, and cos 90° = 0. With a null vector one of the factors is zero.
+si16.62|A1|h = ½gt² = ½ × 9.8 × 100 = 490 m.
+si16.63|A2|60 km/h = 16.7 m/s, and a = v²/r = 278 ÷ 100 = 2.78 m/s².
+si16.64|A1|W = mgh = 80 × 9.8 × 4 = 3136 J. The time matters only for the power.
+si16.65|A1|k = F/x = 6 ÷ 0.30 = 20 N/m.
+si16.66|R2|A sugar solution turns the plane of polarised light, and a polaroid darkens the blue sky in a photo. The key leaves out the third use.
+si16.67|A2|1/q = −1/30 − 1/60 = −1/20, so q = −20 cm, and 20/60 = 1/3.
+si16.68|A2|V = RT/P = 8.314 × 273 ÷ 101 325 = 0.0224 m³ = 22.4 litres.
+si16.69|A1|PE = mgh = 20 × 10 × 5 = 1000 J.
+si16.70|A2|1/C = 1/6 + 1/12 = 1/4, so C = 4 μF and Q = 4 × 180 = 720 μC. In series both have the same charge.
+si16.71|R1|Metre, kilogram and second gave the MKS system its name, and SI took them over.
+si16.72|C1|At constant pressure the gas or steam expands, so both heat and work are not zero. The words fit in the order isobaric, non-zero, isobarically.
+si16.73|C2|A stretched wire of twice the length has half the area, so R = ρL/A becomes four times as large. Strictly, the resistivity of the metal does not change. The options speak of the resistance.
+si16.74|R2|The upper sideband lies above the carrier: each signal frequency is added to it.
+si16.75|R1|One watt is one joule in one second. The watt-hour is a unit of energy.
+si16.76|R1|A tighter wire is faster and a heavier one slower.
+si16.77|R1|The large convex objective makes a real image, and the convex eyepiece magnifies it.
+si16.78|R1|This is Bragg's law. The ray from the deeper plane travels 2d sin θ farther.
+si16.79|C3|One ray gains an extra half wavelength on reflection, so bright means 2ηt = (m + ½)λ, or 4ηt = (2m + 1)λ.
+si16.80|R1|The minus sign means that the electron is bound. 13.6 eV is needed to free it.
+si16.81|R1|Only if the cold body were at 0 K would the efficiency be 100%.
+si16.82|A1|212 − 32 = 180. The Celsius scale has 100 parts in the same interval.
+si16.83|R1|An α particle has two charges and moves slowly. Its range in air is only a few centimetres.
+si16.84|C1|A neutron becomes a proton, so Z grows by one and A stays.
+si16.85|C1|The activity should be gone soon after the treatment or test, so that the patient gets no more dose than needed.
+si16.86|A1|In series they add up: 4 × 10 = 40 Ω.
+si16.87|A1|P = VI = 100 × 5 = 500 W.
+si16.88|C2|From F = qvB and F = BIL. An ampere is a coulomb in a second, so both units are the tesla.
+si16.89|R1|X-rays have no charge and no rest mass. The others are streams of particles.
+si16.90|R1|Lyman lines end at n = 1. Balmer is mainly visible, and Paschen and Brackett are infrared.
+si16.91|R1|"Will" is followed by the first form of the verb.
+si16.92|R1|"Forget" is followed by "to" and the verb.
+si16.93|C1|"The last bus" is singular, so "leaves".
+si16.94|C1|"Have" fits "some people", and "take up" means to begin a hobby.
+si16.95|R1|Dearth is a lack of something, and it only sounds similar.
+si16.96|R1|Modern and current are its opposites.
+si16.97|R1|Fortune can mean good luck or wealth.
+si16.98|R1|To initiate is to begin something.
+si16.99|C1|The passage says that he brings forward evidence and argues from it to his conclusions.
+si16.100|C1|The passage says this in so many words. Repeats and less important details may be left out.
+ba16.71|C1|Fibres and sclereids are the two kinds of sclerenchyma, dead cells with thick walls. Parenchyma cells are alive and have thin walls.
+ba16.72|R1|Pairs 11 and 12 end freely in the muscles of the back. Pairs 8 to 10 are false ribs, joined to the breastbone only through the cartilage above.
+ba16.73|R2|A deme is a local group that breeds mostly within itself. A biome is a large region with its own climate, plants and animals.
+ba16.74|R1|Plants need only traces of iron, for example for making chlorophyll. Carbon, hydrogen and potassium are needed in large amounts.
+ba16.78|C3|Companion cells load sucrose with the help of ATP, and this lowers the water potential of the sieve tubes. The sap rises by root pressure and, much more, by transpiration pull.
+ba16.79|R1|The air goes from the trachea to the bronchus, then the respiratory bronchiole, the alveolar duct and the alveoli.
+ba16.80|C1|FSH ripens the follicle, LH turns the empty follicle into the corpus luteum, progesterone prepares the endometrium, and oestrogen gives the female features.
+ba16.81|C2|The DNA triplet CAG for valine is copied as GUC. GAA is the codon for glutamic acid, and GTC and GTT cannot be mRNA because they contain T.
+ba16.82|A3|The mother is a carrier, so daughter 4 is a carrier with a chance of ½. A carrier's child is an affected son with a chance of ¼, and ½ × ¼ = 0.125.
+ba16.83|R1|Savannah is grassland with scattered trees between forest and desert, as in East Africa.
+ba16.84|R1|It speeds up CO₂ + H₂O ⇌ H₂CO₃, and most CO₂ travels in the plasma as hydrogencarbonate.
+ba16.85|R2|It is the pressure that would just stop the water from entering. The more dissolved particles, the higher it is.
+ba16.86|R1|They are the frontal, occipital, sphenoid and ethmoid bones and two parietals and two temporals. The face has 14 more.
+ba16.87|R1|Tinea corporis is ringworm of the skin. Taeniasis comes from tapeworms and amoebiasis from a protozoan.
+ba16.88|R1|Both have five carbon atoms. Ribose has an aldehyde group and ribulose a keto group.
+ba16.89|C1|The body meets the germ in a natural way and makes its own antibodies. Colostrum and the placenta bring ready-made ones, which is passive.
+ba16.90|C1|The left ventricle sends blood with oxygen into the aorta, and the right one sends blood without it to the lungs through the pulmonary artery.
+ba16.91|C3|An impulse travels from the dendrites (Y) to the end of the axon (X). A motor fibre from the spinal cord to a gland or muscle of the skin fits this.
+ba16.92|R1|Peroxisomes break down alcohol, mainly in the liver, and their catalase destroys the hydrogen peroxide that forms.
+ba16.93|C2|Two groups are separate species when they cannot have fertile young together. Differences in beak or feathers alone do not prove it.
+ba16.94|C3|Yeast without oxygen makes ethanol and CO₂, and obligate aerobes cannot live without oxygen. So lactate is not to be expected in either tube.
+ba16.95|R2|The small flat bones of wrist and ankle slide over each other. The bodies of the vertebrae are joined by discs of cartilage.
+ba16.96|R1|A receptor notices the change, the control centre compares it with the set value, and the effector corrects it.
+ba16.97|C1|Mitosis gives equal cells for cloning and repair. Human gametes come from meiosis.
+ba16.98|R1|Sporozoans have no organs of movement and spread by spores. Plasmodium causes malaria.
+ba16.99|R1|A pistil (carpel) has a stigma, a style and an ovary. The stamen is the male part.
+ba16.100|R1|In both the first opening of the embryo becomes the anus. Annelids and arthropods are protostomes.
+ba16.75|C2|First the recombinant DNA is made, then put into the host, then copied as the host multiplies, and last the wanted bacteria are picked out: III → II → IV → I.
+ba16.76|R2|Cyperus and Carex are sedges, and they grow where the pond has become marshy ground. Reeds stand in shallow water one stage earlier.
+ba16.77|R2|The threads of Nostoc stay together in a ball of jelly, a colony that our textbook calls a coenobium.
+ba16.41|A2|One mole of methanol vapour gives one mole of hydrogen, and equal moles of gases have equal volumes: 1 dm³. One copy of this paper marks 1.5 dm³, which is wrong.
+ba16.45|R2|On Pauling's curve a difference of 1.7 in electronegativity means about 50% ionic character.
+ba16.46|A3|0.12 mol of NO₂ comes from 0.06 mol of N₂O₄, so 0.04 mol is left. Kc = 0.12² ÷ 0.04 = 0.36.
+ba16.47|R1|Cryolite, Na₃AlF₆, lets alumina melt at about 950 °C instead of 2050 °C.
+ba16.48|R1|Its lines have wavelengths from 656 nm down to 365 nm, so most can be seen. It was found in 1885.
+ba16.49|C2|Cu²⁺ is 3d⁹, and an electron can jump between its d orbitals. Ag⁺, Cu⁺ and Mg²⁺ have only full subshells.
+ba16.50|C2|Only a tertiary C–H bond is oxidised by KMnO₄, and 2-methyl-2-propanol forms.
+ba16.51|C1|The electronegativities of N, P, As and Sb are too close to hydrogen for ions to form. NH₃ and PH₃ are gases.
+ba16.52|R1|Each of the two has six carbon atoms, hence the name 6,6. Phenol and formaldehyde give Bakelite.
+ba16.53|R1|This carbon stands next to the COOH carbon and is called the α carbon.
+ba16.54|R1|R–X + NH₃ → R–NH₂ + HX. With more halide, secondary and tertiary amines follow.
+ba16.55|C1|The nucleophile must come in from behind, and a primary carbon is least crowded.
+ba16.56|R1|Newlands placed the elements by rising atomic weight in 1864 and found that every eighth was alike (octaves). Dobereiner grouped them in threes.
+ba16.57|R1|Phenol is a benzene ring with one hydrogen replaced by OH.
+ba16.58|C2|The sentence reads: similar polar solvents, electrostatic, solvation, lattice energy. The table names the letters in the order of its headings: S, P, Q, R.
+ba16.59|R1|An aldehyde takes up oxygen: propanal becomes propanoic acid with the same three carbon atoms.
+ba16.60|C2|When a molecule has several groups, the carboxylic acid has the highest rank and gives the ending.
+ba16.61|C2|The plus sign means that x grows with time, so x is a product. The printed key speaks of solubility, which has nothing to do with it.
+ba16.62|A2|Kp = Kc(RT)^Δn, and only here does the number of gas moles grow (1 → 2).
+ba16.63|C1|The C=O group pulls electrons from the ring. OH, OR and NHR give electrons and direct to ortho and para.
+ba16.64|A2|T₁ = 246 K, and T₂ = 246 × 214/128 = 411 K = 138 °C.
+ba16.65|R3|Riboflavin is vitamin B₂. Ribityl in the long name points to it.
+ba16.66|R1|SO₃ dissolved in sulphuric acid gives H₂S₂O₇, called oleum.
+ba16.67|R1|The larger n, the larger the orbital and its energy. l gives the shape, m the direction and s the spin.
+ba16.68|C1|The π bond would have to break before one side could turn, so the cis and trans forms stay apart.
+ba16.69|C1|The outer electron is farther from the nucleus and better shielded, so it leaves more easily.
+ba16.70|R1|AlCl₃ takes a halide ion and leaves a carbocation, which attacks the ring.
+ba16.11|C1|A·B = AB cos θ, and cos 90° = 0. With a null vector one of the factors is zero.
+ba16.12|A1|h = ½gt² = ½ × 9.8 × 100 = 490 m.
+ba16.13|A2|60 km/h = 16.7 m/s, and a = v²/r = 278 ÷ 100 = 2.78 m/s².
+ba16.14|A1|W = mgh = 80 × 9.8 × 4 = 3136 J. The time matters only for the power.
+ba16.15|A1|k = F/x = 6 ÷ 0.30 = 20 N/m.
+ba16.16|R2|A sugar solution turns the plane of polarised light, and a polaroid darkens the blue sky in a photo. The key leaves out the third use.
+ba16.17|A2|1/q = −1/30 − 1/60 = −1/20, so q = −20 cm, and 20/60 = 1/3.
+ba16.18|A2|V = RT/P = 8.314 × 273 ÷ 101 325 = 0.0224 m³ = 22.4 litres.
+ba16.19|A1|PE = mgh = 20 × 10 × 5 = 1000 J.
+ba16.20|A2|1/C = 1/6 + 1/12 = 1/4, so C = 4 μF and Q = 4 × 180 = 720 μC. In series both have the same charge.
+ba16.21|R1|Metre, kilogram and second gave the MKS system its name, and SI took them over.
+ba16.22|C1|At constant pressure the gas or steam expands, so both heat and work are not zero. The words fit in the order isobaric, non-zero, isobarically.
+ba16.23|C2|A stretched wire of twice the length has half the area, so R = ρL/A becomes four times as large. Strictly, the resistivity of the metal does not change. The options speak of the resistance.
+ba16.24|R2|The upper sideband lies above the carrier: each signal frequency is added to it.
+ba16.25|R1|One watt is one joule in one second. The watt-hour is a unit of energy.
+ba16.26|R1|A tighter wire is faster and a heavier one slower.
+ba16.27|R1|The large convex objective makes a real image, and the convex eyepiece magnifies it.
+ba16.28|R1|This is Bragg's law. The ray from the deeper plane travels 2d sin θ farther.
+ba16.29|C3|One ray gains an extra half wavelength on reflection, so bright means 2ηt = (m + ½)λ, or 4ηt = (2m + 1)λ.
+ba16.30|R1|The minus sign means that the electron is bound. 13.6 eV is needed to free it.
+ba16.31|R1|Only if the cold body were at 0 K would the efficiency be 100%.
+ba16.32|A1|212 − 32 = 180. The Celsius scale has 100 parts in the same interval.
+ba16.33|R1|An α particle has two charges and moves slowly. Its range in air is only a few centimetres.
+ba16.34|C1|A neutron becomes a proton, so Z grows by one and A stays.
+ba16.35|C1|The activity should be gone soon after the treatment or test, so that the patient gets no more dose than needed.
+ba16.36|A1|In series they add up: 4 × 10 = 40 Ω.
+ba16.37|A1|P = VI = 100 × 5 = 500 W.
+ba16.38|C2|From F = qvB and F = BIL. An ampere is a coulomb in a second, so both units are the tesla.
+ba16.39|R1|X-rays have no charge and no rest mass. The others are streams of particles.
+ba16.40|R1|Lyman lines end at n = 1. Balmer is mainly visible, and Paschen and Brackett are infrared.
+ba16.1|R1|"Will" is followed by the first form of the verb.
+ba16.2|R1|"Forget" is followed by "to" and the verb.
+ba16.3|C1|"The last bus" is singular, so "leaves".
+ba16.4|C1|"Have" fits "some people", and "take up" means to begin a hobby.
+ba16.5|R1|Dearth is a lack of something, and it only sounds similar.
+ba16.6|R1|Modern and current are its opposites.
+ba16.7|R1|Fortune can mean good luck or wealth.
+ba16.8|R1|To initiate is to begin something.
+ba16.9|C1|The passage says that he brings forward evidence and argues from it to his conclusions.
+ba16.10|C1|The passage says this in so many words. Repeats and less important details may be left out.
+ba16.42|C1|Cathode rays are electrons, and all atoms hold the same electrons. So the ratio e/m is the same whatever gas is in the tube.

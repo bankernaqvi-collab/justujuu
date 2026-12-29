@@ -560,17 +560,25 @@
   ]
  },
  "sindh-2016": {
-  "32": [
-   "E",
-   "Cathode rays are electrons, the same whatever gas is in the tube."
-  ],
-  "33": [
+  "28": [
    "C",
-   "The outer electron is in n = 3 in sodium and n = 4 in potassium."
+   "."
   ],
-  "34": [
-   "E",
-   "The –OH group of ethanol forms hydrogen bonds; the ether cannot."
+  "31": [
+   "B",
+   "."
+  ],
+  "73": [
+   "D",
+   "."
+  ],
+  "21": [
+   "-",
+   "Yeast without oxygen makes ethanol and CO₂, and obligate aerobes cannot live without oxygen. So lactate is not to be expected in the keyed tubes, nor in the others."
+  ],
+  "51": [
+   "-",
+   "With a plus sign x must be a product whose concentration grows. The options call x a reactant, and the key speaks of solubility. So no option fits."
   ]
  },
  "sindh-2013": {
@@ -1961,6 +1969,124 @@
   "186": [
    "-",
    "The work function that this question needs is not printed in our copy."
+  ]
+ },
+ "balochistan-2016": {
+  "75": [
+   "C",
+   "."
+  ],
+  "23": [
+   "D",
+   "."
+  ],
+  "94": [
+   "-",
+   "Yeast without oxygen makes ethanol and CO₂, and obligate aerobes cannot live without oxygen. So lactate is not to be expected in the keyed tubes, nor in the others."
+  ],
+  "61": [
+   "-",
+   "With a plus sign x must be a product whose concentration grows. The options call x a reactant, and the key speaks of solubility. So no option fits."
+  ]
+ },
+ "punjab-2016": {
+  "10": [
+   "C",
+   "."
+  ],
+  "31": [
+   "C",
+   "."
+  ],
+  "36": [
+   "C",
+   "."
+  ],
+  "52": [
+   "A",
+   "."
+  ],
+  "54": [
+   "D",
+   "."
+  ],
+  "78": [
+   "C",
+   "."
+  ],
+  "103": [
+   "D",
+   "."
+  ],
+  "114": [
+   "A",
+   "."
+  ],
+  "137": [
+   "B",
+   "."
+  ],
+  "219": [
+   "D",
+   "."
+  ],
+  "5": [
+   "-",
+   "In γ decay the nucleus only loses energy. Its atomic number stays the same, so no other element forms, and the key (polonium) has no basis in the question."
+  ],
+  "53": [
+   "-",
+   "CO, H₂O and NH₃ are all real molecules, so words or a picture must be missing in our copy."
+  ],
+  "60": [
+   "-",
+   "Helium atoms have only London forces, but so have the non-polar molecules of solid chlorine. Two options are right; the key names helium."
+  ],
+  "80": [
+   "-",
+   "3d⁶4s² is iron. Nickel, the key, is 3d⁸4s², and iron is not among the options."
+  ]
+ },
+ "kp-2016": {
+  "47": [
+   "A",
+   "."
+  ],
+  "55": [
+   "A",
+   "."
+  ],
+  "85": [
+   "A",
+   "."
+  ],
+  "2": [
+   "-",
+   "Two people differ in about 0.1% of their nucleotides, one in a thousand. This is not among the options."
+  ],
+  "8": [
+   "-",
+   "Hydrated Cr²⁺ and Cu²⁺ are blue, but Co²⁺ is pink, Ti³⁺ violet, and Zn²⁺ and Ti⁴⁺ colourless. So no set is blue throughout."
+  ],
+  "35": [
+   "-",
+   "Words are missing in our copy, and the question cannot be understood."
+  ],
+  "60": [
+   "-",
+   "KCl is a strong electrolyte, but SrCl₂ is fully ionised in water as well. So two options are right; the key names KCl."
+  ],
+  "89": [
+   "-",
+   "The heart of an amphibian has two atria and one ventricle. None of the options says this."
+  ],
+  "98": [
+   "-",
+   "In a p⁴ atom one orbital holds a pair and two hold one electron each with parallel spins. Two of the drawings show this, so there is no single right answer."
+  ],
+  "99": [
+   "-",
+   "δ = 10 − τ and τ = 10 − δ are the same equation, so two options are right."
   ]
  }
 }

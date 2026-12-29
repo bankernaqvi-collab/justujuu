@@ -1,0 +1,215 @@
+pu16.1|C2|The broad hump comes from electrons that are braked, and the two sharp peaks are the Kα and Kβ lines of the target metal.
+pu16.2|R1|"Bremsstrahlung" is German for braking radiation. The electrons lose any part of their energy, so all wavelengths appear.
+pu16.3|R1|γ rays come from the nucleus and usually have more energy, so their wavelength is shorter.
+pu16.4|A1|β decay raises Z by one: thorium (90) becomes protactinium (91).
+pu16.5|C1|In γ decay the nucleus only loses energy. Its atomic number does not change, so no new element forms.
+pu16.7|R1|The thyroid collects iodine for its hormone, so the radiation acts just there.
+pu16.8|R1|A little sodium-24 in the blood can be followed from outside with a counter.
+pu16.9|R1|1 Gy = 1 J/kg = 100 rad. The sievert also counts how harmful the radiation is.
+pu16.10|A2|√(l/g) has the unit √(m ÷ m s⁻²) = s, which is a time. The roots and fraction lines were lost in our copy and are put back here.
+pu16.11|R1|Q = It, so 1 C = 1 A × 1 s.
+pu16.12|C1|The floor must push with m(g + a) to speed him up.
+pu16.13|C1|Torque = force × moment arm, so it doubles.
+pu16.14|R1|Its volume cannot be pressed together, so mass per volume stays the same.
+pu16.15|R1|25 cm is the least distance of distinct vision for a normal eye.
+pu16.16|A1|1 + 25/5 = 6.
+pu16.17|R1|Energy then goes over best, and the amplitude is largest.
+pu16.18|C1|Longer waves mean that the source moves away from us, and nearly all galaxies show this.
+pu16.19|R1|Below 20 Hz is infrasound and above 20 000 Hz ultrasound.
+pu16.20|C1|The circuit is set to the frequency of the station, and its current grows largest there.
+pu16.21|R1|It tells how hard it is to press a body together.
+pu16.22|R1|Copper can be drawn into wire because it stretches a long way before breaking.
+pu16.23|R1|k = 8.314 ÷ 6.02 × 10²³ = 1.38 × 10⁻²³ J K⁻¹.
+pu16.24|R1|It joins the laws of Boyle, Charles and Avogadro.
+pu16.25|C1|There is no time for heat to flow in, so the air cools as it expands.
+pu16.26|C1|The temperature and so U stay the same. All the heat becomes work.
+pu16.27|A2|1 − 350/700 = 0.5. Celsius values must first be changed to kelvin.
+pu16.28|R1|NAND is AND followed by NOT. (A + B)′ would be NOR.
+pu16.30|A2|C = ε₀A/d: the area is four times and the distance twice as large, so 4/2 = 2.
+pu16.31|A3|Between two opposite side faces R = ρL/(L × t) = 10⁻⁶ ÷ 10⁻⁶ = 1 Ω. The side length L cancels. Our copy had no key.
+pu16.32|A2|The picture is not in our copy. The key fits one 5 Ω resistor in series with three in parallel: 5 + 5/3 = 6.67 Ω.
+pu16.33|A2|F = BIL sin 45° = F/√2.
+pu16.34|A2|F = BIL, and 2 × 2 × 2 = 8.
+pu16.35|R1|F = BIL sin θ is largest for sin 90° = 1.
+pu16.36|C2|Calcium in the bones absorbs more X-rays than flesh does. Less reaches the film there, so it stays light. The key of our copy says less, which would make the bones dark.
+pu16.37|C1|The photon carries the difference of the two levels: hc/λ = Ei − E₀.
+pu16.38|R2|Helium only passes its energy on to neon, and neon gives the red light of 632.8 nm.
+pu16.39|R1|Tungsten has a high atomic number and does not melt until 3400 °C.
+pu16.40|R1|X-rays are light of very short wavelength. Electrons only produce them.
+pu16.41|R1|It is ½mv² divided by the volume, since ρ = m/V.
+pu16.42|R1|It is mgh divided by the volume.
+pu16.43|C1|For m = 0 the path difference is λ/2, the smallest one that gives darkness.
+pu16.44|C1|Then crest meets crest.
+pu16.45|R2|Proline is the only one of the twenty whose nitrogen is part of a ring.
+pu16.46|R1|COOH gives H⁺ to NH₂, which becomes NH₃⁺.
+pu16.47|R2|It has a second COOH group on a chain of two CH₂ groups. Aspartic acid has only one CH₂.
+pu16.48|R1|Its side chain is a single hydrogen atom.
+pu16.49|R1|Its units are joined by –CO–NH– groups, as in a protein.
+pu16.50|R1|Most have the formula Cₙ(H₂O)ₘ, for example C₆H₁₂O₆.
+pu16.51|R1|RNA has uracil where DNA has thymine.
+pu16.52|R2|Wood is about half cellulose. The rest is mostly lignin and other sugars. Cotton comes close to 100%.
+pu16.53|C1|All but the first are real molecules, so words or a picture must be missing in our copy.
+pu16.54|C2|The letters of the drawing that are left show –CO–…–CO–O–CH₂–CH₂–O–, an ester chain. PVA has no such chain, so the key of our copy does not fit.
+pu16.55|R1|Iodine slips into the coils of amylose, a part of starch, and looks deep blue.
+pu16.56|R1|100 Dobson units are a layer of ozone 1 mm thick at STP.
+pu16.57|R1|Bacteria break down waste without air and give off methane.
+pu16.58|C1|In a mass spectrometer the sample must be a gas before it can be turned into ions.
+pu16.59|A2|8 g of oxygen are 0.5 mol of O atoms, and each CO₂ has two.
+pu16.60|C2|Helium has only these forces, but the non-polar molecules of solid chlorine have only them too. So two options are right.
+pu16.61|R1|Current flows along the layers of graphite about a thousand times better than across them.
+pu16.62|A1|66 − 30 = 36.
+pu16.63|R1|For n = 3 this gives 18 electrons.
+pu16.64|A1|Ethene has four C–H bonds and one σ and one π bond between the carbons.
+pu16.65|R1|One mole of gaseous atoms is made from the element.
+pu16.66|R1|One mole of a compound is made from its elements in their normal states.
+pu16.67|C2|At this temperature neither ice nor water evaporates faster, so both can stay side by side.
+pu16.68|A1|0.5 × 40 = 20 g.
+pu16.69|C2|Hydrogen gives electrons more easily, so they flow through the wire from the hydrogen to the copper electrode. The conventional current goes the other way.
+pu16.70|C2|Each manganese atom takes up five electrons. Chloride is oxidised from −1 to 0.
+pu16.71|R1|Below about 7.0 or above 7.8 life is in danger.
+pu16.72|R2|It is the value in the tables. [Pb²⁺] is its root, about 1.3 × 10⁻⁴ M.
+pu16.73|C1|The power of [A] in the rate law is 2.
+pu16.74|A1|t½ = 0.693/k = 0.693 ÷ 0.693 = 1 min.
+pu16.75|C1|Two electrons from each atom make the metallic bond stronger.
+pu16.76|R2|The atom has 72 pm. An extra electron makes the cloud larger.
+pu16.77|R1|In the cold hypochlorite forms. In hot solution (70 °C) chlorate, NaClO₃, forms.
+pu16.78|R3|I₂ needs about 151 kJ/mol, F₂ 158, Br₂ 193 and Cl₂ 242. F₂ is unusually weak because its lone pairs repel, but iodine is still a little lower.
+pu16.79|C1|Half-filled 3d⁵ and full 3d¹⁰ subshells are more stable, so one 4s electron moves over.
+pu16.80|R1|3d⁶4s² is iron (26). Nickel is 3d⁸4s², and iron is not among the options.
+pu16.81|A2|28 of 80 is 35%. The fertiliser contains a little other matter, and our textbook gives 33 to 33.5%.
+pu16.82|R1|SO₃ + H₂O → H₂SO₄. SO₂ is the anhydride of sulphurous acid.
+pu16.83|C1|More oxygen pushes the reaction forward. Great heat would push it back.
+pu16.84|C1|Four molecules become two, so a higher pressure favours ammonia.
+pu16.85|C1|Methane is saturated and burns to CO₂ and water. Ethene and ethyne are unsaturated.
+pu16.87|C1|In 2-butene each carbon of the double bond has an H and a CH₃.
+pu16.88|C1|A primary halide with a strong base loses H and Br in one step.
+pu16.89|R2|C–F has 484, C–Cl 330–340 and C–I about 210–240 kJ/mol.
+pu16.91|R1|Iodoform, CHI₃, is a yellow solid with a hospital smell.
+pu16.92|C1|The OH group stands on a carbon that is joined to three other carbon atoms.
+pu16.93|C1|With bromine water phenol gives 2,4,6-tribromophenol, with three bromine atoms round the OH.
+pu16.94|R1|It is 2,4,6-trinitrophenol, a yellow acid that explodes when dry.
+pu16.95|C2|A hydrazone has C=N–NH–. Here the ring carries two NO₂ groups. The hydrazine has a free NH₂.
+pu16.96|R1|H–CHO has one carbon atom. Formaldehyde is its common name.
+pu16.97|R1|2,4-DNPH reacts with the C=O group itself. The other three need the H of an aldehyde.
+pu16.98|R1|It gives H⁺ and takes up the water that forms.
+pu16.99|R1|The OH of the acid is replaced by Cl.
+pu16.100|C1|The ester and water can react back. In the others a gas leaves or an ion forms.
+pu16.101|R1|It has a plus and a minus charge within one molecule (zwitterion).
+pu16.102|C1|COO⁻ takes up the H⁺ and becomes COOH.
+pu16.103|R2|To debunk an idea is to show that it is false.
+pu16.104|R2|To stipulate is to lay down as a condition.
+pu16.105|R3|To precipitate something is to make it happen suddenly.
+pu16.106|R2|To buckle is to bend and give way under a load.
+pu16.107|R1|The phrase is "dependent on".
+pu16.108|C1|"He" takes "was".
+pu16.109|C1|The noun is needed: "with the alternative of".
+pu16.110|C2|One reads "up" a subject: "to read up the treatment".
+pu16.111|C2|The subject is "the number", which is singular: "is rapidly increasing".
+pu16.112|C1|We stand "on" the ground, not by it.
+pu16.113|R1|A thing is fastened "to" another.
+pu16.114|C2|"One another" and "each other" are right, "each another" does not exist. Only the first sentence is good English, so the key of our copy is wrong.
+pu16.115|R2|"Go about doing" means to do something everywhere and often.
+pu16.116|C1|The adverb "quickly" goes with "moved", and one moves "out of" a door.
+pu16.117|C1|"Quite a large crowd" means a rather large one, and a crowd collects by itself.
+pu16.118|R1|Matches are played and seen "on" a ground.
+pu16.119|C2|"Had yet to be" is followed by the third form.
+pu16.120|C1|"Unimpaired" means not damaged. The textbook has the plural "worries".
+pu16.121|C1|"Hard for somebody to do" is the pattern. "Hard on" means strict with.
+pu16.122|C2|"A little" means some, and "besides" means in addition. "Beside" means next to.
+pu16.123|R2|A stalwart is a loyal and firm supporter.
+pu16.124|R2|Chivalry is brave and polite conduct, and a gallant man shows it.
+pu16.125|R3|Rakish means smart in a careless, dashing way.
+pu16.126|R1|A prodigious amount is a very large one.
+pu16.127|R2|To improvise and to concoct both mean to make from what is at hand.
+pu16.128|R3|A paradox seems to contradict itself. An anomaly is something that does not fit the rule.
+pu16.129|R3|A manifestation is a sign that shows something, as a token does.
+pu16.130|R3|To reconnoitre is to look over an area before moving in.
+pu16.131|R2|A sojourn is a stay for some time.
+pu16.132|R2|To muse is to think something over quietly.
+pu16.133|R1|A sudden electric storm in the brain can cause fits and strange feelings.
+pu16.134|R1|The cerebellum lies behind the brain stem and also makes movements smooth.
+pu16.135|R1|FSH and LH come from the anterior pituitary. The other three are plant hormones.
+pu16.136|C1|High oestrogen in mid-cycle brings the LH surge, and this sets the egg free.
+pu16.137|R1|Gonorrhoea passes from person to person by sexual contact. The key of our copy, the oro-faecal route, belongs to diseases such as typhoid.
+pu16.138|R1|Treponema pallidum has the shape of a corkscrew. Nostoc is a cyanobacterium.
+pu16.139|R1|HIV attacks the helper T cells.
+pu16.140|R1|The vertebral column protects the spinal cord.
+pu16.141|R1|The femur is the thigh bone, about a quarter of a person's height.
+pu16.142|R1|They turn in all directions. They are synovial joints as well, but "ball and socket" is the exact name.
+pu16.143|R1|The coccyx below it is made of four.
+pu16.144|R1|A sarcomere is the unit between two Z lines.
+pu16.145|R1|It comes from the alpha cells and makes the liver break down glycogen.
+pu16.146|R1|Without it diabetes mellitus develops.
+pu16.147|R1|The cortex gives the other three.
+pu16.148|R1|They raise the heart beat, the blood pressure and the blood sugar.
+pu16.149|R1|"Humor" is Latin for fluid. T cells give the cell-mediated response.
+pu16.150|R1|It works at once but lasts only for weeks, because the body makes no memory cells.
+pu16.151|C1|Time is short, so ready-made antibodies are injected.
+pu16.152|R1|They link sulphur atoms of cysteine.
+pu16.153|R1|The variable ends of both chains together form the place where the antigen fits.
+pu16.154|R1|The antenna collects light and hands the energy to the reaction centre.
+pu16.155|R1|Its reaction centre is P700, and that of photosystem II is P680.
+pu16.156|C2|The electrons return to photosystem I, so no NADPH and no oxygen form.
+pu16.157|C2|It splits at once into two molecules of 3-phosphoglycerate.
+pu16.158|R1|Chlorophyll b has –CHO at the same place.
+pu16.159|R1|It joins DNA from two sources. The option rDNA is the short form of the same name, but the key wants the full one.
+pu16.160|C1|The substance moves down its gradient, so no energy is spent. Active transport uses carriers and ATP.
+pu16.161|R1|The folds give more room for the enzymes of respiration.
+pu16.162|R1|Prokaryotes have 70S and eukaryotes 80S ribosomes in the cytoplasm.
+pu16.163|R1|Starch gives glucose, for example.
+pu16.164|R2|In α-glucose the OH on carbon 1 points down, away from the CH₂OH group. The drawings were damaged in our copy.
+pu16.165|R2|Keratin of hair is mostly α-helix. The other three are folded into a globular shape.
+pu16.166|R1|The alcohol of a wax has a long chain with one OH. Fats are made with glycerol.
+pu16.167|R1|One phosphate is joined to the sugars on both sides by ester bonds.
+pu16.168|R1|A metal ion that the enzyme needs is called an activator.
+pu16.169|C1|Such an inhibitor sits away from the active site, so substrate and inhibitor are both on the enzyme.
+pu16.170|R1|Koshland proposed it in 1958. In Fischer's lock and key the site is rigid.
+pu16.171|C2|Pepsin works in the acid of the stomach, best at about pH 2, and stops when it becomes neutral.
+pu16.172|R1|"Obligate" means that they have no choice: without a cell they cannot multiply.
+pu16.173|R1|A bacterial flagellum turns like a propeller. Pili help to attach.
+pu16.174|R2|Our textbook gives it this job. Many biologists now think that mesosomes arise when the cell is prepared for the microscope.
+pu16.175|R1|It causes thrush, often after antibiotics or when immunity is weak.
+pu16.176|R1|It is a flatworm. Ascaris belongs to Aschelminthes.
+pu16.177|R1|Ripe proglottids full of eggs break off and leave with the faeces.
+pu16.178|R1|It is a roundworm up to 30 cm long. The others are flatworms.
+pu16.179|C2|An animal that is fixed to one place meets food and danger from every side.
+pu16.180|R1|Planaria and the tapeworm have no cavity, and the earthworm has a true coelom.
+pu16.181|R1|Salivary amylase turns it into maltose. Proteins start in the stomach.
+pu16.182|R1|The cardiac sphincter lies at the upper end, towards the oesophagus.
+pu16.183|R1|They are also called oxyntic cells. Goblet cells give mucus.
+pu16.184|R1|They give pepsinogen, which acid turns into pepsin.
+pu16.185|R1|From inside to outside: mucosa, submucosa, muscularis, serosa.
+pu16.186|R1|A little fluid in it lets the heart beat without rubbing.
+pu16.187|R1|They tie the flaps of the valve to the papillary muscles, so that it does not turn inside out.
+pu16.188|R1|It is also called the mitral valve. The tricuspid is on the right side.
+pu16.189|R2|The compound with CO₂ is carbaminohaemoglobin. Carboxyhaemoglobin is formed with carbon monoxide at the iron.
+pu16.190|R1|They are inspiration and expiration.
+pu16.191|R1|Most of the useful substances are taken back there.
+pu16.192|C1|This is the bond that holds a single strand together.
+pu16.193|R1|It seals the backbone of the DNA. Helicase opens the double strand.
+pu16.194|C1|Producers are first, plant eaters second, and those who eat them third.
+pu16.195|R1|Plants only change its light into chemical energy.
+pu16.196|C1|They make the food on which all others live.
+pu16.197|R1|Pioneers are only the first species in it.
+pu16.198|R1|One chlorine atom from CFCs can destroy thousands of ozone molecules.
+pu16.199|C1|It shows directly how living things changed over time.
+pu16.200|R1|The arm of man and the wing of a bat are examples.
+pu16.201|R1|Sons of a carrier mother have a chance of one half to be affected.
+pu16.202|R1|The alleles are Iᴬ, Iᴮ and i.
+pu16.203|R1|A genome is the DNA of one individual.
+pu16.204|R1|Zoogeography studies where animals live.
+pu16.205|C1|Animal cells have ribosomes, mitochondria, microtubules and peroxisomes too.
+pu16.206|R1|It presses the cytoplasm to the wall and keeps the cell firm.
+pu16.207|R1|They form a double layer, and the proteins are set into it.
+pu16.208|R1|Its enzymes make poisons soluble, so that the kidney can remove them.
+pu16.209|R1|There are three copies of chromosome 21, so 47 chromosomes in all.
+pu16.210|C1|Chromosome 21 is an autosome. Turner's and Jacob's syndromes concern the sex chromosomes.
+pu16.211|R1|Such a girl has only one X chromosome (45, X).
+pu16.212|R1|It makes the kidney take back Na⁺. Renin and angiotensin only lead to its release.
+pu16.213|R1|It opens water channels in the walls of the collecting tubules.
+pu16.214|R1|The kidneys, lungs and skin take part in it.
+pu16.215|R1|It needs much water to be carried away, so only water animals can afford it.
+pu16.216|R1|It compares the temperature of the blood with the set point.
+pu16.217|R1|These cells give dopamine. Without it come trembling and stiffness.
+pu16.218|R1|Memory goes first. Deposits of protein are found in the brain.
+pu16.219|R1|The question means a disease in which a sudden discharge upsets sensory and motor areas. This is epilepsy; its words were printed in reverse order in our copy.

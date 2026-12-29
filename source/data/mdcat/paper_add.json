@@ -719,5 +719,80 @@
    "",
    ""
   ]
+ ],
+ "balochistan-2016": [
+  [
+   "Biology",
+   75,
+   "Which of the following options give the correct sequence (steps) in recombinant DNA technology? I. Selection of bacteria with desired gene. II. Insertion of rDNA into host cell, III. Preparation of recombinant DNA molecules. IV. Multiplication and production of numerous copies of host with rDNA in it.",
+   [
+    "I → II → III → IV",
+    "I → III → IV → II",
+    "III → II → IV → I",
+    "III → IV → II → I",
+    "IV → III → I → II"
+   ],
+   4,
+   "",
+   ""
+  ],
+  [
+   "Biology",
+   76,
+   "The continuous decrease in water table and favourable changes in substratum makes the pond suitable for plants, they have much branched rhizome system. The dense growth of plants increases the rate of transpiration, which ultimately exposes the marshy soil. The nutrients present in pond due to action of oxygen of air are now oxidized to nitrates and sulphates. The representative plant species of this stage are Cyperus and Carex. The animals of this stage are snails like Anodonta and Psidium. The above given lines tell about which of the following stage of hydrosera in a pond?",
+   [
+    "Climax stage",
+    "Woodland stage",
+    "Sedge meadow stage",
+    "Reed swamp stage",
+    "Submerged stage"
+   ],
+   2,
+   "",
+   ""
+  ],
+  [
+   "Biology",
+   77,
+   "Nostoc filaments are intermixed in gelatinous mass that form ball like structure called:",
+   [
+    "Chromoplasm",
+    "Sarcina",
+    "Kokkos",
+    "Coenobium"
+   ],
+   3,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   58,
+   "Four words are shown below: similar polar solvents, electrostatic, solvation, lattice energy Ionic compounds are soluble in water and ____P____ because of the strong ____Q____ attractions between the ions and polar molecules of solvent. The surrounding of the ions by the solvent molecules ____R____ releases the energy which is known as the energy of solvation. This energy usually overcomes the high ____S____ of the ionic compound. [Table - Lattice energy | Similar polar solvents | Electrostatic | Solvation: A S | Q | R | P; B P | Q | S | R; C S | P | Q | R; D R | S | P | Q; E P | Q | R | S]",
+   [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   2,
+   "",
+   ""
+  ],
+  [
+   "Physics",
+   22,
+   "Three words are shown below: non-zero, Isobaric, Isobarically These words can be used in the spaces P, Q and R to complete the sentences below. ____P____ Process is that process which takes place at constant pressure. In such a process the heat transferred and the work are both ____Q____ When water enters the boiler of a steam engine and is heated to its boiling point, vaporized and then the steam is superheated, all these processes take place ____R____. Such processes play an important role in mechanical engineering. [Table - Isobaric | Non-zero | Isobarically: A R | Q | P; B R | P | Q; C P | Q | R; D Q | R | P]",
+   [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   2,
+   "",
+   ""
+  ]
  ]
 }

@@ -1,0 +1,185 @@
+kp16.1|R2|Gymnosperms have tracheids and sieve cells only. The rare Gnetales are an exception.
+kp16.3|R1|They sit in small spaces called lacunae. Osteocytes are found in bone.
+kp16.4|R1|E = ½kx₀²: twice the amplitude means four times the energy.
+kp16.6|C1|By the second law it cannot turn all the heat into work.
+kp16.7|R1|"Species" is the same in singular and plural. "Specie" means coins.
+kp16.9|C2|More chlorine atoms near the COOH group pull more electrons away, so H⁺ leaves more easily.
+kp16.10|A2|λ = hc/eV = 1240 eV nm ÷ 50 000 eV = 0.025 nm, nearest to 0.02 nm.
+kp16.11|C2|Both have the same acceleration g downward, so the difference is zero.
+kp16.12|C1|Being born in Canada does not explain his Japanese, so a contrast is needed: "even though".
+kp16.13|C2|Breaking N≡N takes much energy and is hard, both of which are true. It is a step, not a product, so this statement does not fit.
+kp16.14|R2|Synthesis gas (CO + H₂) over iron or cobalt gives petrol and wax.
+kp16.15|R2|This is the textbook figure. Newer tables give about 700 mg for an adult.
+kp16.16|R1|Male and female flowers grow on different trees. Maize has both kinds on one plant.
+kp16.17|R1|It is about 11 cm long and has the size of a fist.
+kp16.18|A1|The pump moves 3 Na⁺ out for every 2 K⁺ in: 10 ÷ 2 × 3 = 15.
+kp16.19|R1|In the simple theory all motion ends at 0 K. Quantum theory leaves a small zero-point motion.
+kp16.20|R1|He used matter from cowpox. "Vacca" is Latin for cow.
+kp16.21|R2|Calotropis is an example. A uniparous cyme has one branch each time and a biparous one two.
+kp16.22|R1|The ovary becomes the fruit.
+kp16.23|A2|Δλ = (h/mc)(1 − cos θ) is largest for cos 180° = −1.
+kp16.24|C1|I = V/R, and R does not change.
+kp16.25|R1|Four hydrogen nuclei join to one helium nucleus and give out energy.
+kp16.26|R1|"To my mind" means in my opinion.
+kp16.27|R1|CO₂ turns lime water, Ca(OH)₂, milky with insoluble CaCO₃.
+kp16.28|A3|122.6 g is 0.5 mol of XeF₆ and needs only 0.25 mol of SiO₂, so XeF₆ runs out. 0.25 mol of SiF₄ is 26 g.
+kp16.30|R1|Groups such as O–H and C=O absorb there. Below 1500 cm⁻¹ lies the fingerprint region.
+kp16.31|R2|It was one of the first cloning vectors, with genes for resistance to ampicillin and tetracycline.
+kp16.32|R1|In Graves' disease tissue behind the eyes swells and pushes them forward.
+kp16.33|R2|About 70% goes as hydrogencarbonate and the rest with haemoglobin. The question means CO₂, not CO.
+kp16.34|C1|Two equal waves run in opposite directions, so no energy is carried along.
+kp16.36|C1|They react at once with water and air, so they are used directly in dry ether.
+kp16.37|C2|PCl₃ gives H₃PO₃ as the second product: 3RCOOH + PCl₃ → 3RCOCl + H₃PO₃. POCl₃ comes from PCl₅.
+kp16.38|R1|The fluid fills the space under the arachnoid and softens blows.
+kp16.39|R1|Kelps such as Laminaria are the largest algae.
+kp16.40|R2|In this brown alga both generations live on their own and look alike. In mosses the sporophyte stays on the gametophyte.
+kp16.41|R1|In a coil the current lags and in a capacitor it leads.
+kp16.44|C1|After "expected" in the past, "will" becomes "would".
+kp16.45|C2|In a period the oxides go from basic through amphoteric to acidic, as Na, Al, S.
+kp16.46|C1|Hydrogen takes an electron from sodium and becomes H⁻.
+kp16.47|C2|The π electrons of ethyne are held more tightly than those of ethene, so it reacts more slowly with electrophiles. Benzene is slowest. The key of our copy put ethyne first.
+kp16.48|R1|Grasses have such cells. In dicots they are shaped like kidneys.
+kp16.49|C2|First Rubisco takes O₂ in place of CO₂. Glycolate goes on to glycine, and two glycine give serine and CO₂.
+kp16.50|C1|More water is kept in the blood, and the small arteries narrow. Hence its other name vasopressin.
+kp16.51|C1|Brighter light brings more photons, and each frees one electron. The option was printed as "flight" in place of light.
+kp16.52|A2|One mole holds 4 + 7 = 11 oxygen atoms: 11 × 6.02 × 10²³ = 6.62 × 10²⁴. The option was misprinted in our copy.
+kp16.53|R1|Sponges have no true tissues. "Para" means beside.
+kp16.54|R1|Only the left ovary develops. This saves weight in flight.
+kp16.55|R2|The heterozygote has more of these pigments than either homozygote. This is over-dominance, so the key of our copy was wrong.
+kp16.56|C1|A string with n loops vibrates with n times the lowest frequency.
+kp16.57|R1|Length, width, height and time together form space-time.
+kp16.58|C1|Heat depends on I²R, whichever way the current flows. A coil or a capacitor treats the two differently.
+kp16.59|C2|The reporting verb is in the past, so "am" becomes "was", and the pronouns change to he and him.
+kp16.61|R1|They grow from the stem and not from a main root. Rhizoids belong to mosses.
+kp16.62|R1|Autumn leaves, carrots and tomatoes show these colours.
+kp16.63|R1|Ornithology is about birds and herpetology about reptiles and amphibians.
+kp16.64|C1|They pass through flesh but less through bone, which gives a shadow picture.
+kp16.65|C2|d sin θ = nλ: with a smaller d the colours are bent farther apart.
+kp16.66|R1|From ε = L ΔI/Δt it follows that L = V s/A.
+kp16.67|R2|To obliterate is to wipe out completely.
+kp16.69|R1|Its common name is acetophenone. The C=O stands between the ring and CH₃.
+kp16.70|C1|Cr²⁺ easily loses one more electron, because Cr³⁺ is more stable.
+kp16.71|C1|Each product is again a nucleophile and reacts with more halide.
+kp16.72|R1|It is one ring of double-stranded DNA, coiled up tightly, with a single copy of each gene.
+kp16.73|R1|They are the bats. The name means hand-wing.
+kp16.74|R1|The centre in the medulla also stops breathing for that moment.
+kp16.75|A2|I = 100/50 = 2 A, and V = 12/2 = 6 V.
+kp16.76|C1|It is −13.6 eV, because the electron is bound.
+kp16.77|R1|1 Bq is one decay in a second.
+kp16.78|R2|"Fiercely" fits only "rages". The other three mean moving slowly.
+kp16.79|C1|The present perfect "has forbidden" becomes "has been forbidden".
+kp16.80|R2|HBr and HI are stronger acids and better nucleophiles than HCl, so they need no help.
+kp16.81|C2|SnO is amphoteric and dissolves in strong base as the stannite ion, [Sn(OH)₄]²⁻. A molecule of water is missing on the left.
+kp16.82|C1|Sodium loses an electron and chlorine takes it.
+kp16.83|R2|This was the figure of the years before the test. With better treatment it is now below one million.
+kp16.84|R1|It is Physalia, a floating colony with stinging threads.
+kp16.85|C2|A thallose liverwort such as Marchantia is only a flat green body. Psilopsida lack roots and leaves but do have a stem, so the key of our copy does not fit.
+kp16.86|R1|Maxwell added this to Ampere's law. It explains electromagnetic waves.
+kp16.87|C1|The configuration ends in 3p⁵, so n = 3 and l = 1.
+kp16.88|A2|RT is larger than 1, so with a negative power Kp becomes smaller.
+kp16.90|R1|Calcitonin does the opposite and puts calcium into bone.
+kp16.91|R2|They were tobacco plants that could stand a weed-killer.
+kp16.92|C1|All the light goes in one direction, so a lens can bring it to a tiny spot.
+kp16.93|A1|E = ½QV = ½ × 10 × 40 = 200 J.
+kp16.95|R2|What is tangible can be touched. What is conceptual exists only as an idea.
+kp16.96|C1|The cause is interference of the light reflected at the two surfaces, and this is not listed.
+kp16.97|C1|In the past simple the passive is "were washed by".
+kp16.100|R2|It stays in soil and food chains for years. It is now used almost only against malaria mosquitoes.
+kp16.101|R1|Olfaction is smell, taction touch and nociception pain.
+kp16.102|C1|CN pulls electrons out of the ring. The other three give electrons and direct to ortho and para.
+kp16.104|C2|Hydrogen atoms are round, so any direction of the collision will do.
+kp16.105|R2|The secondary mycelium has two nuclei in each cell and grows into the mushroom.
+kp16.106|C2|The thin outer wall stretches while the thick inner one does not, so the cell bends and the pore opens.
+kp16.107|R1|Large amounts are eaten in a short time, followed by vomiting or laxatives.
+kp16.108|A2|f = X/2πL = 500 ÷ 6.28 = 80 Hz.
+kp16.109|R2|This is about the energy of heat motion at room temperature, so thermal neutrons are slow ones.
+kp16.110|C1|Ions and radicals form in the cell and break its DNA.
+kp16.111|C1|The present perfect passive needs "has been brought". Better English would be "by communication technology".
+kp16.112|C1|The larger the pKa, the weaker the acid, and −3 is the largest here.
+kp16.113|R2|This salt takes up water vapour strongly. KOH is used for the CO₂.
+kp16.114|R1|The deep blue ion has four ammonia molecules in a square and two of water.
+kp16.115|R1|Skin and mucous membranes keep germs out before any cell has to act.
+kp16.116|R1|Sugar moves through the phloem from the leaves to roots and fruit.
+kp16.117|R2|These are lichens. The textbook says that more than 40% of the Ascomycota live in them.
+kp16.118|A2|The sum lies between 25 − 20 = 5 and 25 + 20 = 45. Only 12 is in this range.
+kp16.119|C1|It conducts well along its layers and badly across them. The option was printed as "bond" in place of good.
+kp16.120|R1|Zinc is part of enzymes that cells need to divide.
+kp16.121|A2|One faraday is the charge of a mole of electrons: 30 230 ÷ 6.02 × 10²³ = 0.5 × 10⁻¹⁹ C.
+kp16.122|C1|They stop the making of prostaglandins, which had raised the set point in the hypothalamus.
+kp16.123|C1|Resistance falls when the fibre is thicker, as in a wire.
+kp16.124|R1|They live in hot springs or very salty water.
+kp16.125|C1|The key counts the figures of 500. Strictly, a counted number is exact and has no uncertainty at all.
+kp16.126|A2|T is proportional to √l, and √4 = 2.
+kp16.127|C1|It has an electric field because of its charge and a magnetic one because of its motion.
+kp16.128|A2|v₂ = 5.0 × (6.0/8.0)² = 2.8 m/s.
+kp16.129|R1|"Insist" is followed by "on".
+kp16.130|C3|H goes to the end carbon and OH to the next (Markownikoff). The enol changes at once into butanone.
+kp16.131|R1|It is the number of waves in one centimetre.
+kp16.132|R1|It deals with unburnt fuel, CO and the oxides of nitrogen together.
+kp16.133|R1|The integrator is the control centre, for example the hypothalamus.
+kp16.134|R2|Atropine from it widens the pupil. Taxus is the yew and Narcissus the daffodil.
+kp16.135|R1|It slows down FSH when enough sperms are made.
+kp16.136|C3|After the cut no force acts, so there is no torque about C and the angular momentum stays the same.
+kp16.137|C1|Energy is charge times voltage, and the proton has the same size of charge as the electron.
+kp16.138|A2|I = 0.70 + 2.0 × 0.40² = 1.02 kg m².
+kp16.139|C1|Without preparation the result will probably be poor.
+kp16.140|R1|1 yard = 0.914 m.
+kp16.141|C2|Then the floor must push with m(g + a), more than the weight.
+kp16.142|A3|θ = 10 × 2π = 62.8 rad, and ω = √(2 × 4.0 × 62.8) = 22 rad/s.
+kp16.143|R2|Anarchy is the lack of all order.
+kp16.144|C1|The gap between d orbitals of a complex is small, so visible light is enough. σ–σ* needs far ultraviolet.
+kp16.145|A2|3.8 × 10⁻³ g in 1000 g is 3.8 parts in a million.
+kp16.146|C2|With so little oxygen the carbon is left as soot.
+kp16.147|C1|Potassium is needed in large amounts, so it is the exception.
+kp16.148|R1|It is made in the tip of the shoot and moves down.
+kp16.149|R2|The Jurassic is a period within the Mesozoic, which is an era.
+kp16.150|C1|It uses infrared or radio waves, and both are electromagnetic.
+kp16.151|R1|A frown is the look of someone who is not pleased.
+kp16.152|R2|The wax gives the shape and the oil lets it glide. Colour is added.
+kp16.153|A2|MgCl₂ gives three particles for each formula unit, NaCl two, and urea and glucose one.
+kp16.154|C1|Only a field makes a difference between the two directions of spin.
+kp16.155|R2|The purple sulphur bacteria belong here. They set sulphur free in place of oxygen.
+kp16.156|R1|Insulin is a protein. The others are made from cholesterol.
+kp16.157|R1|The third one is UGA. The option was printed as UUA in our copy, which stands for leucine.
+kp16.158|R1|They have the highest frequency and energy.
+kp16.159|C1|Warmth frees more charge carriers, so the resistance falls.
+kp16.160|A2|The second excited state is n = 3: 13.6 ÷ 9 = 1.51 eV.
+kp16.161|C1|The medium is made first and then sterilised, so that no germs grow in it.
+kp16.162|R1|Fat and cholesterol settle in the wall. Arteriosclerosis is the general word for hardening.
+kp16.163|R1|Air molecules hit the particle from all sides by chance: Brownian motion.
+kp16.164|A1|Two turns are 2 × 2π = 4π = 12.6 rad = 720°.
+kp16.165|A2|There are 4 beats in a second, so 0.25 s from one to the next.
+kp16.166|R1|Its size or amount causes wonder.
+kp16.167|R2|Short sugar chains are joined to such proteins and work as labels.
+kp16.168|R1|The nitrile first becomes the amide and then the acid.
+kp16.169|A2|(N m⁻²) ÷ (kg m⁻³) = N m/kg = m² s⁻².
+kp16.170|R1|Phosphorus gives n-type and boron p-type material.
+kp16.171|A3|With one free end only odd quarters fit. The second pattern has L = 3λ/4, so λ = 4 × 30/3 = 40 cm.
+kp16.172|R1|One chooses "from" a number of things.
+kp16.173|A1|[H⁺] = 10⁻ᵖᴴ = 10⁻⁴ M.
+kp16.174|C2|The oxygen of the ether takes up H⁺ with its lone pair: (C₂H₅)₂OH⁺.
+kp16.175|A2|0.80 − (−1.66) = 2.46 V, nearest to 2.47 V.
+kp16.176|R1|Plaques of protein are found between the nerve cells.
+kp16.177|A1|cos θ = 1/(2 × 1) = 0.5, so 60°.
+kp16.178|C1|The force points to the centre, at right angles to the motion, so it does no work.
+kp16.179|R3|To dissemble is to hide the truth behind a false front.
+kp16.180|A2|Ethylenediamine has no charge and two Cl⁻ give −2, so with Co²⁺ the complex is neutral.
+kp16.181|C1|Lithium is the only alkali metal that also joins with nitrogen. The nitride is Li₃N, misprinted in the option.
+kp16.182|C1|Three electron pairs lie in a plane at about 120°, and the lone pair is not seen. SO₂ is an example.
+kp16.183|R1|B cells give antibodies and T cells attack infected cells.
+kp16.184|R2|The others lie next to the medulla and have long loops, which save water.
+kp16.185|R1|The inner side becomes xylem, which is wood.
+kp16.186|C1|a = F/m, so a constant force gives a constant acceleration.
+kp16.187|R2|The virus is carried by the whitefly Bemisia tabaci.
+kp16.188|R1|It is not found in either parent's body cells.
+kp16.189|A2|Δy = λL/d: L and d are halved together.
+kp16.190|C1|The coil stores energy in one quarter of the cycle and gives it back in the next.
+kp16.191|A2|P = I²R: 4.0 × 10⁻³ = I² × 10, so I = 0.02 A.
+kp16.192|R1|We turn "at" a point such as a crossroads.
+kp16.193|C2|Chromium is [Ar] 4s¹ 3d⁵, because a half-filled subshell is more stable.
+kp16.194|C1|Zinc is more reactive than copper, so it gives its electrons by itself.
+kp16.195|C2|KE = ½pv, so with the same momentum the faster body has more.
+kp16.196|A1|θ = s/r = 3000 ÷ 20 = 150 rad.
+kp16.197|C2|"Must" for the future becomes "would have to", and "tomorrow" becomes "the following day".
+kp16.198|C2|With 8 protons and 8 neutrons all spins are paired, so it gives no NMR signal.
+kp16.200|A2|[Ba²⁺] = √(10⁻¹⁰) = 10⁻⁵ M.
