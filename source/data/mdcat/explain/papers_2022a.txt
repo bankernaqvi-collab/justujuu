@@ -1,0 +1,352 @@
+pu22.1|R1|"Phage" comes from a word for eating. T2 and T4, which infect E. coli, are examples.
+pu22.3|R1|The six fibres hold the phage to the wall of the bacterium.
+pu22.4|R1|One copies RNA into DNA, one joins this DNA to the chromosome, and one cuts the new proteins.
+pu22.5|R1|C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.
+pu22.6|C1|It takes electrons (reduced) and passes them on (oxidized).
+pu22.7|C1|The energy of the electrons pumps H⁺, whose return makes ATP.
+pu22.8|R1|Chlorophyll-a is bluish green.
+pu22.9|C1|Amylase cuts starch into maltose, and maltase then makes glucose.
+pu22.10|R2|Bone cells have about 20% water, brain cells about 85%.
+pu22.11|R1|Several such chains together make the quaternary structure.
+pu22.12|R1|C₃H₇COOH; it gives old butter its smell.
+pu22.14|R1|Condensation gives out water, and hydrolysis takes it in.
+pu22.15|R1|Proteins are more than half of the dry weight of a cell.
+pu22.16|C2|Mycoplasma among bacteria and Thermoplasma among archaea have no wall. Plants, algae and fungi all have one.
+pu22.17|R1|Mesosomes are folds of the bacterial membrane; books connect them with the copying of DNA.
+pu22.18|C1|Mitochondria have two membranes, and ribosomes none.
+pu22.19|C1|It costs ATP, as in the Na⁺/K⁺ pump.
+pu22.20|R1|A primary lysosome joins with food or with an old organelle and becomes a secondary one.
+pu22.21|R1|Murein is another name for peptidoglycan.
+pu22.22|R1|They are 70S in prokaryotes and 80S in eukaryotes.
+pu22.23|R2|The long dendrite of a sensory neuron looks like an axon. Only the endings differ.
+pu22.24|R1|It works between nerves and skeletal muscles.
+pu22.25|R1|It comes from the posterior pituitary.
+pu22.26|R1|From the third month the placenta makes enough progesterone to keep the pregnancy.
+pu22.27|R1|The order from outside is dura, arachnoid, pia.
+pu22.28|R1|Birds, which need fine balance, have a large one.
+pu22.29|R1|Its tube feet move the starfish.
+pu22.30|R1|Ascaris is an example.
+pu22.31|R1|It is a small insect without wings that eats paper and starch.
+pu22.32|R1|Sponges have cells of several kinds but no true tissues.
+pu22.34|C1|Both want the same active site.
+pu22.35|C1|They bind elsewhere and need not look like the substrate.
+pu22.36|C1|It is an inorganic ion that makes the enzyme work.
+pu22.37|R1|The inside of cells is near pH 7. Pepsin, at about 2, works outside the cells.
+pu22.38|C1|Only changes in the genes of gametes are passed on.
+pu22.39|C1|Seas, rivers and mountains separate groups; the air does not.
+pu22.40|R1|The embryo was said to repeat the history of its group.
+pu22.41|C1|The islands lie about 900 km from Ecuador, and their animals came from there.
+pu22.42|R1|The liver keeps or changes the food before it goes to the body.
+pu22.43|C1|B lymphocytes become plasma cells and make them.
+pu22.44|R1|The thoracic duct joins the left subclavian vein.
+pu22.45|R1|These rings of muscle open and close the entrance of the capillaries.
+pu22.46|R1|It is the pressure needed to stop water from entering the solution.
+pu22.47|C1|Anaerobic respiration sets free very little energy. Lactic acid brings cramps, pain and tiredness.
+pu22.48|C1|It must also be thin, moist and large.
+pu22.50|R1|A thin peptidoglycan layer and an outer membrane.
+pu22.51|A1|Two cells in each of the three directions: 2 × 2 × 2 = 8.
+pu22.52|C2|Streptococcus pneumoniae is Gram-positive. Mycobacterium tuberculosis is counted with them, though it takes the stain badly.
+pu22.53|R1|They oxidize ammonia or nitrite for energy.
+pu22.54|R1|Each lobule holds one to four seminiferous tubules.
+pu22.55|R1|They lie between the tubules and answer to LH.
+pu22.56|R1|It reaches the uterus about a week after fertilization.
+pu22.57|C1|The sudden peak of LH causes the release of the egg.
+pu22.58|R1|The spirochete dies quickly outside the body.
+pu22.59|C1|Cartilage has no blood vessels, so it heals slowly.
+pu22.60|R1|It quickly makes ATP again from ADP. Creatinine is only a waste product.
+pu22.61|C1|Haemoglobin is in red blood cells. Muscle has myoglobin.
+pu22.62|R1|The elbow moves in one plane. Shoulder and hip are ball and socket joints.
+pu22.64|C1|The mother may form antibodies against the red cells of the baby.
+pu22.65|R1|A gene is a piece of DNA for one product.
+pu22.69|R1|Carbon-12 is taken as exactly 12.
+pu22.70|A2|74.2/23 = 3.2 and 25.8/16 = 1.6: the ratio is 2 : 1.
+pu22.71|A2|30 g is 0.5 mol, which gives 0.5 × 58 = 29 g of propanone; 75% of it is 21.75 g.
+pu22.72|R1|His wave equation gives the probability in every place.
+pu22.73|C1|The ion is H⁺, a single proton.
+pu22.76|A1|Partial pressure = share × total: 67.8/100 × 50 = 33.9 atm.
+pu22.77|C2|This is the gas constant R: the work that one mole does when it is warmed by 1 K at constant pressure. It equals 8.314 J.
+pu22.79|C1|The amount in moles has nothing to do with forces.
+pu22.80|C1|The pressure is the same over a little or much liquid.
+pu22.81|R1|Repeated in three directions it builds the crystal.
+pu22.82|C1|Diamond has single atoms at its lattice points, joined by covalent bonds.
+pu22.83|R1|NaCl becomes less soluble when HCl gas is passed in.
+pu22.84|C1|The product of the ion concentrations has passed the limit.
+pu22.86|A1|Add the powers in the rate equation: 1 for H₂ and 2 for NO₂ make 3.
+pu22.87|R1|An acid that speeds up the making of an ester is an example.
+pu22.88|C1|The sum of the steps equals the direct change.
+pu22.89|C1|Its value depends on the state only. The others are processes.
+pu22.90|C1|Electrons go from the oxidized to the reduced substance.
+pu22.91|A1|1 + 2x = 0, so x = −½.
+pu22.92|C1|Lithium has only two shells and the others three or four.
+pu22.93|C1|Cs⁺ is the largest and Be²⁺ the smallest ion; the small one pulls at the electrons of chlorine.
+pu22.94|R1|Mg → Mg²⁺ + 2e⁻.
+pu22.95|C1|Four pairs keep 109.5° apart, as in CH₄.
+pu22.96|C1|In AlCl₃ aluminium has only six electrons and takes a pair from a chlorine of the next molecule.
+pu22.97|C2|Carbon is a non-metal, Si and Ge are metalloids, and Sn and Pb metals: the clearest case.
+pu22.98|R1|Solubility falls down the group. CaSO₄ is slightly soluble.
+pu22.99|R3|Fe(CO)₅ is a trigonal bipyramid, and the gold and platinum complexes are flat squares.
+pu22.100|A2|Cr is 3d⁵ with five single electrons, Zn 3d¹⁰ with five pairs.
+pu22.101|C1|The carbon has two sigma bonds and a triple bond to N.
+pu22.102|R1|They are also called mercaptans or thiols.
+pu22.103|C2|1-Butene, 2-butene, 2-methylpropene, cyclobutane and methylcyclopropane. (With cis and trans 2-butene there are six.)
+pu22.105|R1|In fact the electrons are spread evenly over the ring.
+pu22.106|C1|Only the hydrogen on a triple-bonded carbon is slightly acidic.
+pu22.107|C1|One radical is used and another formed, so the chain goes on.
+pu22.108|A2|12 sigma bonds have 24 electrons and three pi bonds 6: 4 : 1.
+pu22.109|C1|It is the least stable, because no alkyl group helps it.
+pu22.110|R1|Freons were used in refrigerators until they were found to harm the ozone layer.
+pu22.111|C1|(CH₃)₃C–CH₂Cl: the carbon with chlorine is joined to only one other carbon.
+pu22.114|C2|Formaldehyde adds to the ring and gives a hydroxybenzyl alcohol. More of these join to Bakelite.
+pu22.115|A2|CHO is carbon 1, and the ketone on carbon 3 is named as oxo.
+pu22.117|R1|The aldehyde reduces Ag⁺ to a shining layer of silver.
+pu22.118|C1|Two chlorine atoms pull electrons and make the acid strongest.
+pu22.120|C1|Two –COOH groups form more hydrogen bonds.
+pu22.121|C1|Salivary amylase works at about pH 7 and stops in the acid.
+pu22.122|R2|Transferrin does the same for iron.
+pu22.123|C1|Its slope, the acceleration, is the same everywhere.
+pu22.125|C1|It moves evenly sideways and falls faster and faster.
+pu22.126|C2|The two forces act on different bodies, so they never balance each other.
+pu22.127|A2|mg − ¾mg = ma, so a = g/4 at least.
+pu22.128|C1|There is not enough time for the air resistance to grow as large as the weight.
+pu22.129|A1|Energy = power × time = 60 × 2 = 120 J.
+pu22.130|A1|½k(nx)² = n² × ½kx².
+pu22.131|A1|v = √(2 × 10 × 5) = 10 m/s.
+pu22.132|A2|Momentum = Pt, and K.E. = p²/2m.
+pu22.133|A1|One revolution is 2π radians, so 3π ÷ 2π = 3/2.
+pu22.134|A1|One turn is 2π radians: t = 2π ÷ 3.0 = 2.1 s.
+pu22.135|C2|At the top the weight alone can give the centripetal force: mg = mv²/r.
+pu22.136|C1|A larger swing carries more energy.
+pu22.137|A2|f′ = f v/(v − 0.5v) = 2f = 400 Hz.
+pu22.138|C1|A longer wave means that the source moves away.
+pu22.139|R1|Crest to crest, for example.
+pu22.140|C1|Without friction no energy is lost.
+pu22.141|C1|These make electromagnetic waves.
+pu22.142|A2|f is proportional to 1/√m, and √¼ = ½, so the frequency doubles.
+pu22.143|A2|f′ = f c/(c + v) = 4.57 × 10¹⁴ × 300/314 = 4.37 × 10¹⁴ Hz.
+pu22.144|R1|Heat engines are its best-known use.
+pu22.146|A2|V is proportional to kelvin: 573 ÷ 423 = 1.35 times.
+pu22.150|C1|Between two protons the electric force is about 10³⁶ times stronger.
+pu22.151|R1|k = 1/4πε, and its number depends on the units.
+pu22.152|C1|F = qE is constant, so a = qE/m is constant.
+pu22.153|A2|W = Q²/2C with the same C, so twice the charge gives four times the energy.
+pu22.154|C1|A closed switch has no resistance.
+pu22.155|A1|I = 3 ÷ 2 = 1.5 A.
+pu22.156|C1|R = ρL/A: length, area and resistivity decide it, not the mass.
+pu22.157|C1|They are used for circuits with steady currents.
+pu22.158|C1|Semiconductors behave so.
+pu22.160|C1|The magnetic force is always at 90° to the velocity.
+pu22.161|C1|Φ = BA cos θ has only the area in it.
+pu22.162|C1|Moving charges make the field. Single poles have never been found.
+pu22.164|C2|It is the volt: J/C = N m/(A s).
+pu22.166|C2|The flux through the hoop changes only when it is turned against the field. Moving along without turning changes nothing.
+pu22.167|C1|The iron core carries the changing flux from one coil to the other.
+pu22.168|C1|No electron has enough energy to leave its bond.
+pu22.169|A1|λ = h/mv, and the alpha particle is the heaviest.
+pu22.171|C1|Times e it gives the largest kinetic energy: eV₀ = K.E.
+pu22.172|R1|Lyman, Balmer, and Paschen with the later ones.
+pu22.173|R1|This is about 1/137 of the speed of light.
+pu22.175|C1|Z goes up by one and A stays the same.
+pu22.176|A1|0.693 ÷ (8.70 × 3600) = 2.2 × 10⁻⁵ per second.
+pu22.177|R1|A capricious person changes his mind without reason.
+pu22.178|C1|If they are neglected, they can kill.
+pu22.179|C2|To abandon is to give up; to extend is to carry on longer. It is the only option that does not mean ending.
+pu22.180|C1|The passive in the past: it was ploughed.
+pu22.181|C2|Here "need" is a modal verb, like "must", so it takes no -s.
+pu22.182|C1|"By 2030" looks back from a future time.
+pu22.183|R1|After "let" the verb has no "to".
+pu22.184|C1|No comma stands after the verb, and each city is followed by its country.
+pu22.185|R1|It ends in -suade, like dissuade.
+pu22.186|R1|"The" is used with musical instruments.
+pu22.187|C1|There are more than two candidates.
+pu22.189|C1|After "enjoy" comes -ing, and "laughed at" keeps its "at".
+pu22.190|C1|A play is boring, and people are bored.
+pu22.191|C1|A realistic price is one that is reasonable.
+pu22.193|R1|A prodigy has a gift far above others. A prodigal wastes money.
+pu22.194|C1|One person holds both posts, because "the" stands only once.
+pu22.195|C2|The number II shows that there was an Elizabeth I. She came to the throne after the war, in 1952.
+pu22.196|A2|First letters C, F, I, L; middle A; last B, E, H, K: each three steps on.
+pu22.197|C1|Drake has black jeans, a blue shirt and brown shoes.
+pu22.198|C2|The bags that are pouches are cases, so II is true. Other bags could still be purses.
+pu22.199|C1|Sleeping pills can harm and do not remove the noise.
+pu22.200|C1|Better training led to better results.
+si22.1|R1|There are at least five viruses, A to E.
+si22.2|R1|The correct spelling is Treponema pallidum, a spirochete.
+si22.3|R1|Such organs had a use in the ancestors.
+si22.4|C2|They use H₂S in place of water, and sulphur is what is left. H₂S is taken in, not given off.
+si22.5|R1|Some materials pass and others do not.
+si22.6|R1|Jellyfish may have even more.
+si22.7|C1|When the ventricles relax, the semilunar valves shut and make "dub".
+si22.8|R1|The two pairs of factors separate freely.
+si22.10|R1|They block acetylcholinesterase or other enzymes of nerves.
+si22.11|R1|Auxin from the tip keeps the side buds asleep.
+si22.12|R1|It covers the glottis when we swallow.
+si22.13|A1|Four are made and two used.
+si22.14|R1|They are flatworms, flukes and tapeworms.
+si22.15|R1|It is the grass family, with wheat and rice.
+si22.16|R1|In cross-section they form a hexagon.
+si22.17|R1|The link is α-1,4.
+si22.18|R1|Morgan found the first white-eyed male in 1910.
+si22.19|C1|The radiation breaks the bonds that hold the folded protein.
+si22.20|R2|The frog keeps the old air in its lungs while fresh air enters the mouth cavity.
+si22.21|R1|Three bases stand for one amino acid.
+si22.22|R1|Pyruvic acid is CH₃COCOOH; glucose with six carbons is split into two of them.
+si22.23|R1|Lignin comes in later, when the wall gets thick.
+si22.24|C1|Pyrenoids belong to its chloroplasts and store food. The others are found in animal-like cells too.
+si22.25|R1|These hormones control the anterior pituitary.
+si22.26|R1|The cortex is the folded outer layer of the cerebrum.
+si22.27|R1|It carries energy from respiration to all work of the cell.
+si22.28|R3|The textbook gives cotton for this kind of inflorescence.
+si22.29|R1|"Peri" means around.
+si22.30|C2|Enterokinase is in fact an enzyme, not a hormone.
+si22.31|C1|Lignin lets no water through, and the living part dies, as in xylem.
+si22.32|R1|It is bullet-shaped and attacks the nerves.
+si22.33|R1|Acquired immunodeficiency syndrome.
+si22.34|R1|Body temperature and blood sugar are kept steady in this way.
+si22.35|R2|Pieces are exchanged in pachytene. In diplotene the chiasmata can be seen.
+si22.36|R2|Coenzymes are small beside the large protein.
+si22.37|R1|Phosphate joins the sugar of one nucleotide with the next.
+si22.38|R1|Its leaves fold at a touch or shock.
+si22.39|R1|Pisum sativum is easy to grow and has clear contrasting features.
+si22.40|R1|Fats and oils give about 9 kcal per gram.
+si22.41|R1|The wings of insects and of birds.
+si22.43|R1|It once meant any poison that causes disease.
+si22.44|C1|The ventricles, with their thick walls, form the pointed lower end.
+si22.45|R2|Pili are thinner than flagella and help bacteria to stick.
+si22.46|R1|They store starch, protein or oil.
+si22.48|R1|It widens at birth.
+si22.49|R2|Such shells in the rock tell geologists where oil may lie.
+si22.50|R1|It means "great hole".
+si22.51|R1|Taking in liquid is pinocytosis.
+si22.52|R1|They make their own food.
+si22.53|C1|This is Koshland's induced fit.
+si22.54|R1|Such as tall and dwarf, round and wrinkled.
+si22.55|R1|They make most of the ATP.
+si22.57|R1|"Noci" comes from the Latin for harm.
+si22.58|A1|Tt × Tt gives three tall and one dwarf.
+si22.59|C1|Tame animals and crops differ much from their wild relatives.
+si22.60|R1|1,6 links make the branches of amylopectin.
+si22.61|R1|They are built from the lime skeletons of polyps.
+si22.62|R1|The substrate fits into it.
+si22.63|R1|The dark reaction takes place in the stroma.
+si22.64|R1|"Luteum" means yellow.
+si22.65|R1|It eats hundreds of kinds of crops.
+si22.66|R1|It joins CO₂ with RuBP.
+si22.67|C2|The joint gets hard and stiff. Spondylosis is the same kind of change in the backbone only.
+si22.68|R1|Each molecule carries four O₂, so one cell can carry about a billion.
+si22.69|C1|Cooling favours the direction that gives out heat, so more product forms.
+si22.70|R1|Honey has a high viscosity.
+si22.71|C1|It has a CH₃CO– group. Ketones give neither Fehling's nor the silver mirror test.
+si22.72|C1|The 2² shows that the electron falls to the second orbit.
+si22.73|C1|Without a change in volume no work is done.
+si22.74|C2|2H₂O → 2H₂ + O₂: the acid only helps the water to conduct. Chlorine forms only from strong HCl.
+si22.75|R1|It gives NO first and in the end nitric acid.
+si22.76|C1|Its two bond dipoles point in opposite directions.
+si22.77|R1|Different compounds with the same crystal form.
+si22.78|R1|Adipic acid and the diamine join and lose water. Each has six carbons.
+si22.79|C1|Each carbon has three sigma bonds and one pi bond. (The formula is H₂C=CH₂.)
+si22.80|R1|It explains pressure, diffusion and the gas laws.
+si22.81|R1|2R–X + 2Na → R–R + 2NaX.
+si22.82|C1|Both points belong to a dynamic equilibrium.
+si22.84|R2|In sunlight its rate depends on the light and not on the concentrations.
+si22.85|A1|Graham's law: the rate is proportional to 1/√M, and √(32/2) = 4.
+si22.87|R1|Its common name is oxalic acid.
+si22.88|C1|More particles can meet the other reactant. (CaCO₃ is meant.)
+si22.89|R1|2K₂MnO₄ + Cl₂ → 2KMnO₄ + 2KCl.
+si22.90|C1|Even weak oxidizers such as Tollens' reagent can do it.
+si22.91|C2|The alkyl group directs NO₂ to ortho and para, and is then oxidized to –COOH.
+si22.92|R1|Brine is electrolysed over a mercury cathode.
+si22.93|R1|It is a hard plastic that does not melt again.
+si22.94|R1|With dilute nitric acid –OH directs to ortho and para.
+si22.95|R1|The chromium is oxidized from +3 to +6.
+si22.96|R1|NaCl and HCl are examples.
+si22.98|C1|In 2-propanol a carbon stands on each side of the C–OH.
+si22.99|C1|The particles only shake about their fixed places.
+si22.101|A1|3 ÷ 12 = 0.25 mol, and 0.25 × 6.02 × 10²³ = 1.505 × 10²³.
+si22.103|R1|Wöhler made it in 1828 from ammonium cyanate.
+si22.104|C1|One more proton is added in the same shell, so the pull grows.
+si22.105|R1|It is used where a heat cannot be measured directly.
+si22.106|R1|Further oxidation gives the acid.
+si22.107|R1|RCH₂OH + HX → RCH₂X + H₂O.
+si22.108|C1|C₆H₅COCH₃ has its C=O on a benzene ring.
+si22.110|R1|C₅H₁₁COOH, first found in goat fat.
+si22.111|C1|They are electromagnetic waves without charge.
+si22.112|C1|If the ionic product is greater than Ksp, a solid forms.
+si22.113|R1|–COOH of one and –NH₂ of the next join as –CO–NH– and lose water.
+si22.114|A1|Hydrogen has 1 unit and carbon 12, so the ratio is 1 : 12.
+si22.115|R1|Straight chains are changed into branched ones and rings.
+si22.116|R1|Dry HCl gas helps the reaction.
+si22.117|R1|Molten NaCl is electrolysed.
+si22.118|C1|A sphere has the smallest surface for its volume.
+si22.119|R1|H₂ is added to the double bonds with nickel; this makes vegetable ghee.
+si22.120|C1|The –OH is on the side chain, not on the ring.
+si22.121|R1|It uses salt, ammonia and limestone.
+si22.122|A1|M is n = 3, so l = 0, 1 and 2.
+si22.123|C1|V = E − Ir: the current changes with the resistor.
+si22.124|A1|2 × 0.51 MeV, the rest energy of an electron and a positron.
+si22.125|R1|The e.m.f. is N times the rate of change of flux.
+si22.126|C1|The road cannot hold the cycle on its curve.
+si22.127|A1|v = gt = 9.8 × 5 = 49 m/s.
+si22.128|C2|The equations are damaged in our copy, but the second has an extra angle, a phase.
+si22.129|C1|The field points to where the potential falls.
+si22.130|C1|It has no charge, so no force acts.
+si22.131|C1|Ir is lost inside the battery.
+si22.133|C1|No horizontal force acts.
+si22.134|A2|1/λ = R(1 − ¼) = 3R/4 for the first line.
+si22.135|C1|C_p = C_v + R is always larger.
+si22.136|A1|½mv² with double m and double v: 2 × 2² = 8 times.
+si22.139|R1|This intensity is 10⁻¹² W/m².
+si22.142|R1|H = I²Rt, Joule's law.
+si22.143|A1|3.6 × 10⁶ = 36 × 10⁵ J.
+si22.144|R1|V = W/q, so one volt is one joule for each coulomb.
+si22.145|R1|ΔN/Δt = −λN: the more atoms are left, the more decay each second.
+si22.146|C1|Thin insulated sheets break the path of the eddy currents.
+si22.147|C1|It is zero at infinity and so negative near the earth.
+si22.148|A1|c = 1/√(μ₀ε₀).
+si22.149|C1|F = qvB sin θ, and for parallel motion sin 0° = 0.
+si22.150|A1|In parallel both have 20 V: 20 ÷ 10 = 2 A.
+si22.151|C1|Without acceleration the forces balance.
+si22.152|C1|Pitch follows the frequency, and this is fixed by the source.
+si22.153|C1|The heat loss is I²R.
+si22.154|C1|It is the same at every moment.
+si22.155|C1|All turn through the same angle in the same time. The outer ones move faster along their circle.
+si22.156|A1|1.6 × 10⁻¹⁹ × 20 = 32 × 10⁻¹⁹ J.
+si22.157|R1|Between a node and an antinode it is λ/4.
+si22.158|C1|Resistivity belongs to the material.
+si22.159|C2|A shorter spring is stiffer: each third needs three times the force for the same stretch.
+si22.160|A1|In series the e.m.f.s add up: 4 × 3 = 12 V.
+si22.161|R1|Newton's second law.
+si22.162|R1|a is proportional to −x: it always points to the middle.
+si22.163|A1|v = 2πr/T, so v²/r = 4π²r/T².
+si22.164|R1|The potential energy is −27.2 eV and the total −13.6 eV.
+si22.165|C1|Work must be done to induce a current.
+si22.166|C1|P = Fv cos 90° = 0.
+si22.168|A1|9 × 10⁹ × 1 × 1 ÷ 1².
+si22.170|C1|The outside voltage pushes carriers into the layer.
+si22.171|C2|Only the part of the velocity at 90° to the field, v sin θ, makes the circle.
+si22.172|R1|Heat for each kilogram and kelvin.
+si22.173|C1|Heat in minus work done.
+si22.174|A1|720 ÷ 4 = 180 N m.
+si22.175|R1|Ultrasonic is sound of too high a frequency for us.
+si22.176|A1|C = εᵣC₀, so a dielectric constant of 2 doubles it to 40 µF.
+si22.177|C1|"At" names the place of an event.
+si22.178|C1|"Soon" speaks of the future.
+si22.181|C1|Any tree and any mountain; both begin with a consonant.
+si22.182|C1|"For" goes with a length of time.
+si22.183|R1|Double m, double t, double e.
+si22.184|C1|The surprise belongs to everybody.
+si22.185|C1|It should be "when I go to the museum".
+si22.186|C1|"Now hope" needs the plural "scientists".
+si22.187|R1|This is the saying: an apple a day keeps the doctor away.
+si22.188|R1|We climb up a ladder.
+si22.189|C1|A present action for some time, until school begins.
+si22.190|C1|"Teacher" is singular.
+si22.191|C1|After "before" the -ing form follows.
+si22.192|C1|The passage says that nations try to find out how never to use these weapons.
+si22.193|C1|They threaten each other but draw back in time.
+si22.194|R1|It cannot be held down.
+si22.195|C1|P is the child of Q, and Q the son of R.
+si22.196|A2|Numbers rise by 3, 4, 5, 6: 25. The letters C, F, J, O, U do the same.
+si22.197|C1|The passage says this in its last sentence.
+si22.198|C1|A law helps only when it is carried out.
+si22.199|C2|One promises not to dominate only if one could.
+si22.200|C2|People travel before the first sign appears, so a check at boarding finds nothing. Only protection in advance helps.

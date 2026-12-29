@@ -206,8 +206,9 @@ NOTE = {
 
 
 # Papers whose every question carries an explanation: qa_check.py stops the build if one of them loses it. Add a paper here when its last explanation is written.
-EXPLAINED = ['punjab-2026', 'punjab-2025', 'sindh-2026', 'sindh-2025', 'kp-2026', 'kp-2025', 'balochistan-2026', 'balochistan-2025', 'islamabad-2026', 'islamabad-2025', 'nums-2026', 'nums-2025', 'punjab-2024', 'kp-2024', 'balochistan-2024', 'islamabad-2024', 'sindh-2024-first', 'sindh-2024-retake', 'nums-2024', 'sindh-2023', 'punjab-2023']
-_JUNK = re.compile(r'not printed|illegible|glyph|not visible|x{5}|-{6}|Solvent Vapour|source scan', re.I)
+EXPLAINED = ['punjab-2026', 'punjab-2025', 'sindh-2026', 'sindh-2025', 'kp-2026', 'kp-2025', 'balochistan-2026', 'balochistan-2025', 'islamabad-2026', 'islamabad-2025', 'nums-2026', 'nums-2025', 'punjab-2024', 'kp-2024', 'balochistan-2024', 'islamabad-2024', 'sindh-2024-first', 'sindh-2024-retake', 'nums-2024', 'sindh-2023', 'punjab-2023', 'kp-2023', 'kp-2023-retake', 'balochistan-2023', 'islamabad-2023', 'nums-2023', 'punjab-2022', 'sindh-2022', 'kp-2022', 'balochistan-2022', 'islamabad-2022', 'nums-2022']
+_AD = re.compile(r'\s*(?:Mechanics & Circular Motion Based on|FASTEST WAY|Based on 5-Year|ALSO PREPARING FOR|MDCAT Past Papers Book|See source PDF|\+?92 ?3\d\d ?\d{7}).*$', re.S)
+_JUNK = re.compile(r'not printed|illegible|glyph|not visible|x{5}|-{6}|Solvent Vapour|source scan|courier|for delivery|book name \(|5-Year Topic|combined resources|past papers book|\+?92 ?\d{3} ?\d{7}|\b0?3\d\d[ -]\d{7}\b|[a-z] \d{2,3}\. .{20,}A\) ', re.I)
 
 
 def paper_faults(PAP):
@@ -229,7 +230,7 @@ def paper_faults(PAP):
     return F
 
 
-SHORT = {'kp-2024': 'question 12: only one of its options is printed in our copy', 'punjab-2023': 'questions 1 to 15, 189 and 190 are missing in our copy', 'sindh-2024-first': 'question 184 is missing in our copy', 'sindh-2024-retake': 'our copy has only part of the paper'}      # papers in EXPLAINED that are known to be incomplete: {slug: why}
+SHORT = {'kp-2024': 'question 12: only one of its options is printed in our copy', 'punjab-2023': 'questions 1 to 15, 189 and 190 are missing in our copy', 'sindh-2024-first': 'question 184 is missing in our copy', 'sindh-2024-retake': 'our copy has only part of the paper', 'sindh-2022': 'questions 83, 137, 167 and 180 are missing in our copy', 'kp-2023': 'our copy ends at question 132', 'kp-2022': 'question 136 is missing in our copy', 'balochistan-2023': 'questions 48, 144, 166 to 176, 180 and 195 to 197 are missing in our copy', 'balochistan-2022': 'questions 177, 180 and 198 to 200 are missing in our copy', 'islamabad-2023': 'question 90 is missing in our copy', 'islamabad-2022': 'questions 123 and 191 are missing in our copy', 'nums-2023': 'questions 15, 40 and 105 are missing in our copy', 'nums-2022': 'questions 40, 80 and 149 are missing in our copy'}      # papers in EXPLAINED that are known to be incomplete: {slug: why}
 
 
 def _typo(s):
@@ -256,6 +257,7 @@ def papers(PAP):
         for s in p['secs']:
             keep = []
             for q in s['qs']:
+                q['o'] = [_AD.sub('', x).strip() for x in q['o']]          # adverts that a compiler printed between the questions
                 if p['slug'] == 'islamabad-2012': q['q'], *q['o'] = [re.sub(r'(?<=[a-z])0|0(?=[a-z])', 'o', x) for x in (q['q'], *q['o'])]   # the copy types 0 for the letter o
                 q['q'], *q['o'] = [re.sub(r'\s*-{6,}\s*', ' ______ ', x).strip() if re.search('[a-z]', x) else x for x in (q['q'], *q['o'])]
                 k = (p['slug'], q['n']); F = fx.get(p['slug'], {}).get(str(q['n']))

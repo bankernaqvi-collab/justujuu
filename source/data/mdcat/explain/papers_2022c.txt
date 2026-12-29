@@ -1,0 +1,342 @@
+ba22.1|R1|Amylase breaks the 1,4 links of starch and gives maltose.
+ba22.2|R1|One takes in water and the other gives it out.
+ba22.3|C1|Saturated means that there are no double bonds.
+ba22.4|R1|Its cells lie in a matrix.
+ba22.5|R1|It has its nucleic acid and its coat.
+ba22.6|C1|Water enters it, and no wall holds it together.
+ba22.7|C1|Hormones work slowly and for a long time, and nerves quickly and for a short time.
+ba22.8|R1|Such people have no anti-A or anti-B.
+ba22.9|R1|Carrier proteins in the membrane move glucose, for example.
+ba22.10|R1|They published it in 1972.
+ba22.11|R1|Their side chains are only H and CH₃.
+ba22.12|R2|Hirudo, the leech, is an annelid. The other three are molluscs, the soft-bodied animals.
+ba22.13|R1|Progesterone keeps the lining thick for about 14 days.
+ba22.15|C1|One ancestor explains why all use the same molecules.
+ba22.16|R1|Poliovirus and adenovirus are examples.
+ba22.17|R1|Two glucose units joined by an α-1,4 link.
+ba22.18|R3|These small glands lie at the back of the tongue.
+ba22.19|R1|It is a strong fibrous protein.
+ba22.20|R1|A, B, AB and O, from six genotypes.
+ba22.21|R1|The place gets red and warm.
+ba22.24|R1|So penicillin does not act on it.
+ba22.25|R1|TMV is a rod and a phage like a tadpole.
+ba22.26|R2|Below about 20 million fertility gets less.
+ba22.27|R1|He saw it in nerve cells.
+ba22.28|R1|The other three have RNA.
+ba22.30|C1|Pepsin works best at about pH 2.
+ba22.31|R1|It lives on dead matter; some kinds also infect weak patients.
+ba22.33|R1|It is a spirochete.
+ba22.34|R1|Skin colour and height are examples.
+ba22.35|R1|Seven pairs, and Mendel studied seven features.
+ba22.36|R1|It lies in front of the oesophagus.
+ba22.37|A2|Half of the sons and half of the daughters are affected. Earlier children do not change this.
+ba22.38|C1|Bacteria have no organelles with membranes.
+ba22.39|R1|It also gives some oestrogen.
+ba22.41|R1|"-algia" would mean pain.
+ba22.42|R1|It also stores blood and breaks down old red cells.
+ba22.43|R2|Active cells such as eggs have many thousands, others only a few.
+ba22.44|C2|BCG is given to prevent tuberculosis, not to cure it.
+ba22.45|C1|They give energy to the tail.
+ba22.46|C1|Milk teeth fall because new ones push them out.
+ba22.47|C1|It binds to iron and not in the place of the substrate.
+ba22.50|R1|Receptor, sensory, inter- and motor neuron, effector.
+ba22.51|C1|They come from fermentation. Glycogen and fat are stores.
+ba22.52|R1|About 70% travels in this way.
+ba22.53|R1|All living things come from common ancestors.
+ba22.54|R3|C₅₅H₇₂O₅N₄Mg.
+ba22.55|R1|Polyp and medusa follow each other.
+ba22.56|R1|They break down dead bodies and return the materials.
+ba22.57|R1|"Lyso" is splitting and "soma" body.
+ba22.58|R1|Myelin is fatty and looks white.
+ba22.59|R2|The rest of the chain holds these few in the right place.
+ba22.60|R1|The name means "for gestation".
+ba22.61|R1|Hands, feet and face grow in an adult.
+ba22.62|R1|They stand on the surface of red cells.
+ba22.63|C1|Its blood flows freely in a body space, the haemocoel.
+ba22.65|C1|The receiver has A and Rh, so nothing foreign comes in. (AB is possible too.)
+ba22.66|C1|The electrons lose energy at each step on their way to it.
+ba22.67|R1|They are bare nerve endings.
+ba22.68|R1|Blood vessels have smooth muscle.
+ba22.69|C1|Phenol is a weak acid and dissolves in NaOH as sodium phenoxide.
+ba22.71|A2|Number from the right: double bonds at 2 and 5.
+ba22.72|C1|Neon has single atoms, so a mole holds 6.02 × 10²³ atoms.
+ba22.73|C2|Its two chiral carbons carry the same groups, so one form has a mirror plane.
+ba22.74|C1|They have a single outer electron.
+ba22.75|R2|R₂CuLi + R′X → R–R′.
+ba22.77|C1|The lightest molecules leave quickest through the small holes.
+ba22.78|C1|Its 2s electron is held only weakly.
+ba22.79|R1|Electrons move only in certain orbits with fixed energy.
+ba22.80|R2|It takes away asparagine, which leukaemia cells cannot make.
+ba22.81|C1|Molarity is for solutions.
+ba22.82|R1|Its sulphur is poor in electrons.
+ba22.83|C1|A carbocation lacks electrons, so it is an electrophile.
+ba22.85|R1|A weak acid with its salt is an example.
+ba22.86|A1|Six electrons: 2 + 2 + 2.
+ba22.87|C2|The lone pair of oxygen moves into the ring (mesomeric effect) and makes it rich in electrons. Hydrogen bonds do not act on the ring.
+ba22.88|C2|Large phenyl groups block the way and give electrons to the carbon.
+ba22.89|R1|The inner d orbitals are being filled.
+ba22.90|R1|One amu is 1/12 of a ¹²C atom.
+ba22.91|R1|A free element has zero.
+ba22.92|R1|–NH₃⁺ and –COO⁻ stand in one molecule.
+ba22.93|C1|Li⁺ is small and holds OH⁻ tightly.
+ba22.94|C1|The bonded atoms are more stable.
+ba22.95|R2|Whale oil was strongly heated without air for lighting gas, and in 1825 Faraday found benzene in the liquid it left.
+ba22.96|A2|The longest chain has six carbons, with two methyl groups on carbon 2.
+ba22.97|R1|It decides the amount of product.
+ba22.98|C1|sp³ gives a tetrahedron, dsp² a square, d²sp³ an octahedron.
+ba22.99|C1|It burns with a bright white light, used in flares.
+ba22.100|R2|Al³⁺/Al has −1.66 V, and the others are lower still.
+ba22.101|C1|The products can react with each other again.
+ba22.102|R1|Such regions are called crystallites.
+ba22.104|C1|Only the aldehyde reduces silver ions.
+ba22.105|C1|It opens a way with a lower activation energy.
+ba22.107|C1|In rate = k[A][B] both brackets are then 1, so rate = k.
+ba22.108|R1|Calcium carbonate stays behind.
+ba22.109|R1|This is absolute zero.
+ba22.110|R1|Concentrated HCl with anhydrous ZnCl₂.
+ba22.111|R1|It cannot be measured directly.
+ba22.112|C1|Opposite spins act like two opposite magnets.
+ba22.113|C1|Warm molecules slip past each other easily.
+ba22.114|C1|The electron is on average further out.
+ba22.115|C1|It is a weak force between molecules.
+ba22.117|C1|Its long chains lie without order.
+ba22.118|R1|It is given for one mole of bonds.
+ba22.119|R1|This is its resonance energy.
+ba22.120|R1|Amino acids are joined by –CO–NH– links into long chains.
+ba22.122|C1|Energy is needed to take an electron away.
+ba22.123|C1|The peak e.m.f. is NωAB. The resistance only decides the current.
+ba22.124|C1|Its V–I graph is a straight line at a steady temperature.
+ba22.125|R1|Faraday's law: ε = −NΔΦ/Δt, so without change there is no e.m.f.
+ba22.127|C1|The fingers curl with the turning, and the thumb shows the direction of the vector.
+ba22.128|C1|Range and height are both less than in a vacuum.
+ba22.130|C1|One photon gives its energy to one electron.
+ba22.131|R1|It spreads the colours widely.
+ba22.132|C1|The falling magnet induces currents in the tube, which hold it back.
+ba22.134|C1|Solids are the most elastic.
+ba22.135|C1|Inside E = 0, so the potential does not change.
+ba22.136|A1|400 → 200 → 100 → 50: three half-lives in 150 minutes.
+ba22.137|R1|Nickel and cobalt are attracted too.
+ba22.138|A3|½k(A² − x²) = 2 × ½kx², so x = A/√3; the root sign is damaged in the option.
+ba22.139|C1|Opposite charges are pulled near, and like charges pushed away.
+ba22.141|C1|Without displacement there is no work.
+ba22.142|A1|One turn in 1 hour against one in 12.
+ba22.143|C1|F = ma, and m is positive.
+ba22.144|R1|Every action has its reaction.
+ba22.145|C1|Heat goes from hot to cold until both are equal.
+ba22.146|A3|Its period is 2 s. After 7 s it is at the other end, 2A away from where it started: 1 : 2.
+ba22.147|C1|Two photons are needed to conserve momentum.
+ba22.148|A1|140 000 ÷ 70 = 2000 W.
+ba22.149|R1|The ions move with difficulty through it.
+ba22.150|C1|A charge at rest has only an electric field.
+ba22.151|C1|More hits on the wall mean more pressure.
+ba22.152|R1|In one period the wave moves by v × T, which is one wavelength.
+ba22.153|C1|It has no charge and enters the nucleus easily.
+ba22.154|A1|t = √(2 × 80/10) = 4 s.
+ba22.155|C1|Φ = BA cos θ, and cos 90° = 0.
+ba22.156|C1|Otherwise the tooth would crack or the filling get loose.
+ba22.157|C1|A gamma ray is only energy, without mass number or charge.
+ba22.158|R1|It is a force like any other, so it is in newton.
+ba22.160|C1|It moves on a circle at a steady rate. The earth's path is an ellipse.
+ba22.161|A3|p goes from 10 to 12: 144/10 − 100/10 = 4.4 J.
+ba22.163|A1|E is proportional to 1/r².
+ba22.164|A1|Δλ is a wavelength.
+ba22.165|R1|It sits in the field between the plates.
+ba22.166|A1|F is proportional to 1/r²: 1 ÷ (½)² = 4 times.
+ba22.167|C1|There is no bend to make the way longer.
+ba22.168|C2|Water vapour (18) is lighter than air (29), and in a less dense gas sound is faster.
+ba22.169|C2|When the plane is parallel to the field, the sides cut the lines at 90° and the flux changes fastest.
+ba22.170|C1|Gamma rays come from the nucleus.
+ba22.171|A1|Kilowatt × hour is power × time, that is energy: 3.6 × 10⁶ J.
+ba22.172|R1|They are called dielectrics.
+ba22.173|C1|The energy stays between the nodes, and the medium only swings.
+ba22.174|A2|v = √(2 × 10 × 1.25) = 5 m/s.
+ba22.175|C1|The changing flux joins them.
+ba22.176|C1|The field is the same all over its curved surface.
+ba22.178|R1|Asylum is a safe place.
+ba22.179|R1|We are good at doing something.
+ba22.181|C1|"I" goes with "am".
+ba22.182|R1|Plaintive is sad and soft.
+ba22.183|C1|Both actions are finished in the past.
+ba22.184|C1|A long action (were shouting) and its result (kept).
+ba22.185|C1|"The poor" are many people, so the verb is plural.
+ba22.187|R1|It is a phrasal verb of three words.
+ba22.188|C1|"Bible" takes "says", and "a person" means anybody.
+ba22.189|C1|"Who" stands for "they": who are wrong.
+ba22.190|R1|She is a princess in a Greek tale and a galaxy.
+ba22.192|C1|The whole clause counts as one thing.
+ba22.193|R1|It takes in everything.
+ba22.194|R1|Out of fashion, no longer modern.
+ba22.195|C2|Some silly people are children, and the rich silly ones are big shots. Nothing joins children and riches.
+ba22.197|C1|After three attempts another warning has no sense.
+is22.1|R1|A chloroplast has about 50 or more grana.
+is22.2|R1|They save the ends from damage.
+is22.3|C1|It packs the products for export.
+is22.4|R1|It returns when the new nuclei form.
+is22.5|R1|It uses the flow of H⁺.
+is22.6|R1|It joins with the food vacuole.
+is22.7|C1|A thick axon has less resistance, and myelin lets the impulse jump.
+is22.8|R1|It has nine amino acids.
+is22.9|R1|The hippocampus does this.
+is22.10|C2|It is made in the hypothalamus and released from the posterior lobe.
+is22.11|R1|Acetylcholine is one.
+is22.12|C1|The word is used for the junction; the gap itself is the synaptic cleft.
+is22.13|R1|It lies just outside the spinal cord.
+is22.14|R1|They belong to the limbic system.
+is22.17|R1|Only a few amino acids form it.
+is22.18|C1|The juice in the small intestine is basic.
+is22.19|R1|For man it is 37 °C.
+is22.22|R1|They look like the substrate.
+is22.23|R1|His book of 1859 explains natural selection.
+is22.24|R1|They are about 3.5 billion years old.
+is22.25|R1|"Cholecyst" is the gall bladder and "kinin" a mover.
+is22.26|C1|Bile splits fat into drops only; lipase digests it.
+is22.27|R1|Pepsin with HCl cuts proteins into smaller chains there.
+is22.28|A1|At 75 beats a minute one beat takes 60 ÷ 75 = 0.8 s.
+is22.31|R1|It comes from the wall of the duodenum.
+is22.32|C1|Small drops give lipase more surface.
+is22.33|R1|The heart lies in it.
+is22.35|R1|They need a living cell.
+is22.36|C1|Influenza and measles spread through air and cholera through water.
+is22.37|R1|The Calvin cycle makes G3P.
+is22.38|C2|The light lifts an electron of chlorophyll, whose centre is a magnesium atom.
+is22.39|R1|Collagen forms strong threads in tendons, skin and bone. Haemoglobin and enzymes are globular.
+is22.40|C1|This is done by fat under the skin.
+is22.42|R1|Fats have most of these bonds.
+is22.43|C1|Much heat changes its temperature only a little.
+is22.44|C1|They belong to chromosomes and ribosomes.
+is22.45|R1|Fructose is the sweetest.
+is22.46|C1|If they burst, their enzymes digest the cell.
+is22.47|R1|Insects have it in their shell.
+is22.48|R3|It packs the transmitter into vesicles.
+is22.49|R1|They give more surface for ATP.
+is22.50|R2|It makes cyclic AMP from ATP.
+is22.51|R1|They are stores without a membrane or work of their own.
+is22.53|C1|Lungs belong to breathing.
+is22.55|R1|"Third party" is the virus.
+is22.56|C1|Antiseptics are chemicals.
+is22.57|C1|It makes memory cells.
+is22.59|R1|It is about 2 °C below the body.
+is22.60|R1|LH then causes ovulation.
+is22.61|R1|They lie between the tubules.
+is22.62|C1|A new ATP lets the myosin head go, and its splitting makes the head ready again.
+is22.63|C1|"-itis" is inflammation, and "osteoporosis" is weak bone.
+is22.64|R1|Nerves then fire too easily, and the muscles cramp.
+is22.65|R1|It gives it up in hard work.
+is22.66|R1|Synovial fluid fills the capsule.
+is22.67|C1|They lie on the same chromosome.
+is22.68|R1|Tall hides dwarf completely.
+is22.69|R1|Both are in joules.
+is22.71|A1|1° = π ÷ 180 = 0.01745 rad.
+is22.72|A1|400 turns of 2π in 60 s: 400 × 6.28 ÷ 60 = 41.9 rad/s.
+is22.73|C1|At the smallest speed the weight alone gives the centripetal force.
+is22.74|C1|mv²/r with v = rω gives mrω².
+is22.75|A1|2π in 24 hours is π/12.
+is22.76|R1|One full wave lies between them.
+is22.77|C1|Density rises with pressure in the same share.
+is22.78|R1|It is measured from the middle.
+is22.79|R1|Bats and hospitals use them.
+is22.80|R1|v = v₀ + 0.61t, so 10 °C more adds about 6 m/s.
+is22.81|R1|Regular pushes give regular waves.
+is22.82|C1|The gas then does no work.
+is22.83|C1|It needs a constant temperature.
+is22.84|C1|It depends on temperature only.
+is22.85|R1|It is used for sheets, lines and spheres of charge.
+is22.86|C1|C = εA/d has area, distance and medium in it, but not the thickness.
+is22.87|R1|V = W/q, and 1 V = 1 J/C. Watt is for power and eV for energy.
+is22.88|R1|The charge is brought from infinity.
+is22.89|A1|From R = ρL/A, ρ = RA/L has the unit Ω m²/m = Ω m.
+is22.90|A1|It is the charge of the electron times one volt.
+is22.91|C1|R = ρL/A: a wire twice as thick in area has half the resistance.
+is22.92|A1|Kilowatt × hour is power × time, that is energy.
+is22.93|C1|F = qvB sin θ is largest when sin 90° = 1.
+is22.94|C1|F = qvB sin θ, and sin 0° = 0, so there is no force.
+is22.95|C1|B = F/IL, so the unit is N/(A m).
+is22.96|C1|Momentum is conserved in every collision; kinetic energy only in elastic ones.
+is22.97|R1|Its area gives the distance.
+is22.98|A1|The two angles must add up to 90°: 60 + 30.
+is22.99|A1|In opposite directions the speeds add up: 70 + 60 = 130 km/h.
+is22.100|C1|They exchange their velocities.
+is22.101|A1|H = R gives tan θ = 4, and θ = 76°.
+is22.102|C1|Distance never gets less.
+is22.103|C1|Only the upward part has gone.
+is22.104|R1|One horsepower is 550 foot-pounds a second. Watt is the SI unit.
+is22.105|C1|cos 180° = −1, as for friction.
+is22.106|A1|N m is a joule, and a joule a second is a watt.
+is22.107|R1|In mgh = ½mv² + fh.
+is22.108|A2|½ × 800 × (900 − 400) = 200 000 J.
+is22.109|R1|First finger: field; thumb: motion.
+is22.111|R3|Transformers lose very little; large ones reach even more.
+is22.112|C1|The current is paid for by work.
+is22.113|R1|One diode is enough.
+is22.114|C1|It uses both halves: about 81% against 41%.
+is22.115|R1|It conducts in one direction only.
+is22.116|C1|Its photons are too weak for the film.
+is22.118|R1|Its lines end at n = 1.
+is22.120|R2|Iodine-131 is meant, used for the thyroid.
+is22.121|A1|22 920 ÷ 5730 = 4 half-lives.
+is22.122|C1|They hit the exposed person, not his children.
+is22.124|A1|In each group the first symbol goes to the end, so after four groups the first comes again.
+is22.127|C2|It only needs to be plugged in.
+is22.129|C1|Weak forces hold the I₂ molecules together.
+is22.131|C1|The equilibrium moves to replace it.
+is22.132|C1|Four moles of gas become two.
+is22.134|C1|A buffer holds the pH; it does not measure amounts.
+is22.135|C1|It breaks up at once.
+is22.136|C1|For zero order rate = k, so both are in mol dm⁻³ s⁻¹.
+is22.137|A1|Rate = k[A], so twice [A] gives twice the rate.
+is22.138|C1|Here w is the work done on the system.
+is22.139|R1|It is for 1 g of water and 1 °C.
+is22.140|R1|At constant pressure the heat equals ΔH, the change in enthalpy.
+is22.141|R1|1 M solution, 25 °C and 1 atm.
+is22.142|R1|As in Na, O₂ and S₈.
+is22.143|R1|Cells and electrolysis belong to it.
+is22.144|A1|Fluorine has 4.0 and hydrogen 2.1: the difference is 1.9, the largest here.
+is22.145|C1|The outer electron is further away and shielded.
+is22.146|C1|In ethane each carbon has four single bonds: sp³. Ethene would be sp².
+is22.147|R1|Free electrons hold its ions together.
+is22.148|R1|It is used in chips.
+is22.149|C1|The atoms get larger.
+is22.150|R1|Na₂O in little oxygen and Na₂O₂ in much.
+is22.152|C2|There the number of single d electrons is largest.
+is22.154|R1|Keto and enol forms.
+is22.155|C1|Each carbon has four single bonds at 109.5°.
+is22.156|A1|1 mol of N₂ gives 2 mol of NH₃, so 4 mol need 2.
+is22.157|A2|1 mol Al needs ¾ mol O₂: 0.75 × 32 = 24 g.
+is22.158|R1|This number is 6.02 × 10²³.
+is22.159|R1|It gives the shell.
+is22.160|R1|l = 0 is a sphere (s), 1 a dumbbell (p), and 2 the d shapes.
+is22.161|R1|One electron in each before pairing.
+is22.162|R1|With opposite spins.
+is22.163|C1|They lose no energy, so they never come to rest.
+is22.164|C1|The total kinetic energy stays the same.
+is22.165|R1|It is 0 K, absolute zero.
+is22.166|C2|Fluorine is the most electronegative, so H–F···H is the strongest. Water boils higher only because it forms more such bonds.
+is22.167|C1|It has the most hydrogen bonds.
+is22.168|C1|The largest molecule has the strongest London forces.
+is22.169|C1|Hydrogen bonds hold the molecules in an open network.
+is22.170|C1|The others have side chains that become –COOH.
+is22.172|C1|The H–I bond is the weakest.
+is22.173|C1|One H is replaced by a halogen.
+is22.174|R1|R–X + Mg → RMgX.
+is22.175|C1|They turn pink and brown in air.
+is22.176|R1|On a chain in one and on a ring in the other.
+is22.177|C1|Their ions are stable in this order.
+is22.178|R1|With conc. H₂SO₄ as catalyst.
+is22.180|R1|One molecule becomes an alcohol and another a salt of the acid.
+is22.181|C2|It is a hormone made from the amino acid tyrosine, not a full protein.
+is22.183|R1|A set of acts done in the same way each time.
+is22.184|R1|It is French for "new birth".
+is22.185|R1|It means useful for the moment.
+is22.186|R1|Guilty of something.
+is22.187|R1|It comes from "deficient": one f and -cien-.
+is22.188|R1|Havoc is great damage.
+is22.189|C1|To look at carefully.
+is22.190|C1|It shows strong feeling.
+is22.192|C1|"It" takes a singular verb.
+is22.193|C1|After "I" "shall" shows the future.
+is22.194|C1|As the name of a subject it is singular.
+is22.195|C1|"For the last three days", and "engineers" is plural.
+is22.196|R1|Papers that prove what one can do.
+is22.197|C1|Three short sentences with commas, and "rain" and "lightning" spelt right.
+is22.198|C2|"Tide" is spelt with i. (The old saying has "wait".)
+is22.200|C1|The others need "have been", "was" and "was".

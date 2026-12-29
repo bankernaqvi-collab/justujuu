@@ -1,0 +1,328 @@
+kp22.1|C1|A wide dish and warm air dry it faster.
+kp22.2|C1|CO₂ is the only gas, so pressure drives it back into CaCO₃.
+kp22.4|R3|Ludwig Rehn sewed a stab wound of the right ventricle in Frankfurt in 1896.
+kp22.5|C1|Lignin hardens walls. The membrane is made of lipid and protein.
+kp22.6|R1|Chlorophyll-b takes in more blue light, and so widens the useful range.
+kp22.7|A2|λ = 3 × 10⁸ ÷ 6 × 10¹² = 5 × 10⁻⁵ m, and 1 ÷ λ = 2 × 10⁴.
+kp22.8|A2|q = Er²/k = 2 × 0.36 ÷ 9 × 10⁹ = 8 × 10⁻¹¹ C.
+kp22.9|A3|Moments about Y: 12F = 4000 × 6 + 600 × 8 = 28 800, so F = 2400 N.
+kp22.10|A2|E = (Mg/A)(l/x) with A = πd²/4.
+kp22.11|A1|λ = 1500 ÷ 2500 = 0.6 m, and from high to low pressure is half of it.
+kp22.12|A2|0.75 mol of O₂ have reacted, and each gives 2 NO.
+kp22.13|C1|Manganese has its highest state, +7, and cannot lose more electrons.
+kp22.14|C1|Alkenes add, benzene is substituted and alkanes react through radicals.
+kp22.15|C1|The double bonds open and join. Small molecules leave in condensation polymers.
+kp22.16|C1|The usual form is "for the life of me".
+kp22.17|C1|The moss plant is haploid already, so its gametes come by mitosis.
+kp22.18|R1|Closed bundles have no cambium, so there is no secondary growth.
+kp22.19|R1|Loligo is a mollusc without an outer shell.
+kp22.20|C1|K.E. = hf − φ. More light gives more electrons, not faster ones.
+kp22.21|R1|T = 2π√(m/k), and ω = 2π/T.
+kp22.22|A2|V = J/C = kg m² s⁻² ÷ (A s).
+kp22.23|C1|The more two orbitals overlap, the stronger the bond.
+kp22.24|R1|Without this energy the bonds do not break.
+kp22.25|C1|The cis and trans forms have the same bonds in a different arrangement in space.
+kp22.26|C1|Most ordinary catalysts are metals or oxides, and enzymes are proteins.
+kp22.27|C1|Each is the sound that the thing makes in use.
+kp22.28|R1|Bayliss and Starling found it in 1902.
+kp22.29|R1|Infected cells make them at once to warn their neighbours. Antibodies come later.
+kp22.30|R3|Desert annuals finish their life in the few cool wet weeks and pass the hot time as seeds.
+kp22.32|A2|R = ρL/A: L is three times and A nine times larger, so R/3.
+kp22.33|C1|Protons and neutrons are hadrons, made of quarks.
+kp22.34|R2|A neutron becomes a proton, an electron and an antineutrino.
+kp22.35|C1|Aluminium has only six outer electrons, so it takes a pair: a Lewis acid and an electrophile.
+kp22.36|C2|Both –OH and –CH₃ push electrons into the ring, so other groups attack it most easily.
+kp22.37|C1|Both are colligative properties.
+kp22.39|C1|Skin, sweat and oil keep germs out. Interferon works inside, in the second line.
+kp22.40|C1|In cyclopropane the angle is 60° in place of 109.5°, so the ring opens easily.
+kp22.41|C1|Apathy is having no feeling for others.
+kp22.42|R2|The piriformis muscle of the hip presses the sciatic nerve.
+kp22.44|C1|A leech moves with its suckers.
+kp22.45|A1|2 × 3 + 2 = 8%: a square doubles the uncertainty.
+kp22.46|A2|x = 0.44 ± 0.03 m, and 0.03/0.44 is 7%.
+kp22.47|A1|1 ÷ 1.6 × 10⁻¹⁹.
+kp22.48|R1|The system is the part that we study. All the rest is surroundings.
+kp22.49|R1|Stress F/πr² divided by strain l/L.
+kp22.50|A2|Net flux outwards is 4 × 10³ − 8 × 10³, and q = ε₀Φ.
+kp22.51|A1|6.25% is 1/16, four half-lives.
+kp22.52|C1|Bromine is a weaker oxidizer than chlorine and cannot drive it out.
+kp22.53|C1|It is an amine, with NH₂ on a carbon that has no C=O.
+kp22.54|A1|CH₂O has 30, and 150 ÷ 30 = 5.
+kp22.55|R1|To enlarge on a point is to say more about it.
+kp22.56|C2|Figs ripen in the hot months. Cabbages and oranges are winter crops.
+kp22.57|R2|The rest is mostly carbon dioxide.
+kp22.58|C2|Na⁺ rushes in first; K⁺ then goes out and begins the repolarization.
+kp22.59|A3|r = √(2mV/q)/B. With q, V and B the same, m is proportional to r².
+kp22.60|A3|p = m₀v/√(1 − v²/c²) = ½m₀c ÷ √¾ = m₀c/√3, for a particle of rest mass m₀. (A real photon has none.)
+kp22.61|A3|R depends on (e₁e₂)²: (½ × ½)² = 1/16.
+kp22.62|R1|It takes in blue light and looks brown.
+kp22.63|C1|It has only one alkyl group, and acids are held back by the lone pair of their –OH.
+kp22.64|C1|It is a tertiary alcohol with no hydrogen on the C–OH.
+kp22.65|A1|10 × 75.24 × 10 = 7524 J.
+kp22.66|C1|It is a salt and fully ionized. The others are weak or hardly soluble.
+kp22.67|C1|Simple present in both voices.
+kp22.68|R1|The P wave stands for the atria and the T wave for the recovery of the ventricles.
+kp22.69|R1|It harms the unborn baby if the mother catches it early in pregnancy.
+kp22.70|C1|The heterozygote is stronger than both homozygotes.
+kp22.71|R1|Two wires hang side by side, and a screw measures the stretch.
+kp22.72|C2|For a positive charge v (north) × B (east) points down, so for an electron it is up.
+kp22.73|A1|3 ÷ 1 = 3 and 48 ÷ 16 = 3.
+kp22.74|C3|These lines need electrons in the K, L, M and at least one higher shell, so potassium is the first with all three.
+kp22.75|C2|SiO₂ is an acidic oxide and gives a silicate with a base. It does not react with HCl.
+kp22.76|R1|"Any" is used in negative sentences.
+kp22.77|R1|Yeast can live on it alone, though it also uses oxygen when there is some.
+kp22.78|R1|It is a morel, a sac fungus.
+kp22.79|R1|In Drosophila the Y is needed only for fertile sperms.
+kp22.80|A1|H = v²/2g = 225 ÷ 19.6 = 11 m.
+kp22.81|R3|They are UUA, UUG, CUU, CUC, CUA and CUG.
+kp22.82|R3|Tmesipteris is a relative of Psilotum.
+kp22.83|R2|In a carrot each ray ends in another small umbel.
+kp22.84|A1|I²R = 0.25 × 180 = 45 W.
+kp22.85|A1|3 × 10⁸ ÷ 6 × 10⁻⁷ = 5 × 10¹⁴ Hz.
+kp22.86|A1|Six nodes have five gaps of λ/2: 5λ/2 = 30, λ = 12 cm.
+kp22.87|C1|It loses only its two p electrons and forms Pb²⁺.
+kp22.88|C2|In CO₂ each O has one sigma bond and two lone pairs, in water two of each.
+kp22.89|A2|Each atom brings five orbitals (1s, 2s and three 2p), and 5 + 5 = 10.
+kp22.90|R1|"It" introduces a person.
+kp22.91|C1|A single word of address is best told with "called".
+kp22.92|R2|The ookinete forms in the stomach of the mosquito.
+kp22.93|R1|All later amino acids arrive at the A site.
+kp22.94|R1|Each is one cell that gives mucus to a surface.
+kp22.95|A1|I_rms = I₀/√2 = √2/√2 = 1 A.
+kp22.96|R1|Microwaves, visible light and X-rays stand in between.
+kp22.97|A1|h/λ = 6.63 × 10⁻³⁴ ÷ 10⁻¹².
+kp22.98|R1|When salt and acid are equal, pH = pKₐ.
+kp22.99|A1|pOH = 14 − 9 = 5.
+kp22.100|R1|Ticks have eight legs and are arachnids.
+kp22.101|C1|Small muscles lift the hairs to hold warm air.
+kp22.102|A1|360° is λ, so 90° is λ/4.
+kp22.103|A1|0.693 ÷ 2.4 × 10⁻⁸ = 2.9 × 10⁷ s.
+kp22.104|A3|Between Q and S two branches of 10 Ω are in parallel: 5 Ω. Every other pair gives less.
+kp22.105|C1|ΔT = K_b m, so m = 1 mol in 1 kg of solvent (molality).
+kp22.106|R1|The substrate is the molecule that is attacked. OH⁻ is the nucleophile.
+kp22.107|C1|Otherwise there is no balance point on the wire.
+kp22.108|C1|An ester gives an alcohol and the salt of its acid.
+kp22.109|C1|They are its acid chloride, anhydride and amide.
+kp22.110|C1|Iodide is oxidized from −1 to 0.
+kp22.111|R1|The idiom is "poke your nose into".
+kp22.112|C1|Blood in veins moves slowly, and the valves stop it from falling back.
+kp22.113|R2|The dorsal group works mainly for breathing in.
+kp22.114|C1|Wheat has six sets of chromosomes. Animals seldom live with extra sets.
+kp22.115|C1|RCN → RCONH₂ → RCOOH.
+kp22.116|C2|He emigrates from the old country, and is an immigrant for the new one.
+kp22.117|R1|Fe²⁺ holds the oxygen; chlorophyll has magnesium there.
+kp22.118|R1|It is a spirochete.
+kp22.119|R1|They come from one zygote that did not divide fully.
+kp22.120|C1|A constant velocity means no acceleration.
+kp22.121|A1|Impulse = force × time = change in momentum: N s = kg m s⁻¹.
+kp22.122|C1|Then they would cancel and turn nothing.
+kp22.123|C1|The extra chromosome is number 21, not a sex chromosome.
+kp22.124|R1|They lie in the Pacific and belong to Ecuador.
+kp22.125|R1|Wheat, rice, maize and sugar cane belong to it.
+kp22.126|C1|a = −ω²x. At this point the velocity is greatest.
+kp22.127|A1|5.0 − 0.5 × 0.2 = 4.9 V.
+kp22.128|A1|⅔ − ⅓ − ⅓ = 0.
+kp22.129|C1|Each is so regular that its bond dipoles cancel.
+kp22.130|C1|The C–I bond is the weakest.
+kp22.131|C2|It brings sulphur down from +6 to −2, and HBr only to +4.
+kp22.132|C1|"Exclaimed that", and "is" becomes "was".
+kp22.133|R1|EcoRI is a restriction enzyme that cuts DNA.
+kp22.134|A1|Each divides into two.
+kp22.135|A1|1 µm = 10³ nm, and (10³)³ = 10⁹.
+kp22.137|C1|N = m(g − a). The two forces between man and floor are always equal.
+kp22.138|A1|1 − 273/373 = 27%.
+kp22.139|A1|Graham's law: M is proportional to 1/rate², so 5² × 2 = 50.
+kp22.140|C1|Each water molecule forms up to four hydrogen bonds, HF only two.
+kp22.141|C1|It stands on top of the energy hill.
+kp22.142|R1|Puppies born together are a litter.
+kp22.143|R3|Tornaria belongs to Balanoglossus and bipinnaria to starfish. Their likeness links the two groups.
+kp22.144|R2|The drug taxol against cancer was first found in yews.
+kp22.145|R2|Euplectella is a deep-sea sponge with a skeleton of silica like glass.
+kp22.146|A2|It falls for 6.25 s: g = 2 × 170 ÷ 6.25² = 8.7 m/s².
+kp22.147|A1|−13.6 ÷ 4 = −3.4 eV.
+kp22.148|A2|P = mgv = 80 × 9.8 × 0.5 = 390 W.
+kp22.149|C1|Only here do the two double-bonded carbons hold different numbers of hydrogen.
+kp22.150|C1|Water forms with heat given out, and NO with heat taken in.
+kp22.152|C1|"Asked" with "was", in the order of a statement.
+kp22.153|R1|It lies in the neck and is often counted with the skull.
+kp22.154|C1|Testosterone plays no part here.
+kp22.155|C1|The juice of the pancreas brings bicarbonate.
+kp22.156|R1|Its red line has 656 nm.
+kp22.157|C1|In parallel the constants add up.
+kp22.158|R1|The time constant gives R.
+kp22.159|A2|½ × stress × strain = ½ × 2 × 10⁹ × 0.010 = 10⁷ J/m³.
+kp22.160|A3|The figure marks 70.0° between the two maxima, so θ = 35° and λ = d sin θ = 574 nm. The 60.0° in the text would give 500 nm.
+kp22.161|C1|Be²⁺ is the smallest, with the strongest field.
+kp22.162|A2|−13.6 ÷ 4 = −3.4 eV = −0.545 × 10⁻¹⁸ J; the option leaves out the minus sign.
+kp22.163|C1|Head-on overlap is sigma. Sideways overlap gives pi.
+kp22.164|C1|"Few" means hardly any.
+kp22.165|C2|BaSO₄ hardly dissolves. CaSO₄ is slightly soluble, and K₂SO₄ fully.
+kp22.166|C1|A command becomes "to" + verb, and "your" becomes "her".
+kp22.167|R3|Parmelia is a lichen, and Aster and banana are herbs.
+kp22.168|R1|Leghaemoglobin in root nodules keeps free oxygen away.
+kp22.169|R1|The overeating is followed by vomiting or strict diet.
+kp22.170|A2|m(2v) − 3m(v) = −mv, shared by 4m: v/4.
+kp22.171|A2|h = (290 ÷ 0.036) ÷ (930 × 9.8) = 0.88 m.
+kp22.172|C1|F = qvB, and the charges are equal in size. The electron bends far more, because it is lighter.
+kp22.173|C1|Ethylenediamine grips the metal with two nitrogen atoms.
+kp22.174|C1|Dense atoms with many electrons stop gamma rays best.
+kp22.175|R1|They are also equally spaced.
+kp22.176|C1|NaOH warms the water and NH₄Cl cools it.
+kp22.177|R1|Carbonates of alkali metals are soluble, except that of lithium, which is slightly so.
+kp22.178|A1|0.2 × 0.5 kg = 0.1 mol, and 0.1 × 40 = 4 g.
+kp22.179|C1|It is the way the animal moves: small quick steps.
+kp22.180|R3|Strictly they feel the pressure of the blood. This is the nearest option.
+kp22.182|C1|Bony fish of the sea are less salty than the water and lose water all the time.
+kp22.183|A2|ΔP/ρ has the unit m²/s², and its square root is m/s.
+kp22.184|A2|The sulphate leaves +2 on the complex; NO₂ and Cl take −1 each, so Pt is +4.
+kp22.185|C1|A full d sub-shell has no place for an electron to jump.
+kp22.186|A2|Δn = 1 − 1.5 = −½.
+kp22.187|C1|"Which" asks and stands before the noun "way".
+kp22.188|R2|It stiffens the backbone, often in young men.
+kp22.189|R1|Ornithology is about birds, herpetology about reptiles and amphibians.
+kp22.191|R1|They grow flat on the bare rock.
+kp22.192|C3|Sea fish send Mg²⁺ and Ca²⁺ out with their small amount of urine. The gills get rid of Na⁺ and Cl⁻.
+kp22.193|R1|It also controls breathing and heart beat.
+kp22.194|C1|Newton's third law.
+kp22.195|A2|λN is equal, and λ = 0.693/T, so N is proportional to T.
+kp22.196|R1|Conductance G = 1/R, measured in siemens.
+kp22.197|A2|33.5 ÷ 67 = 0.5 mol, and a mole takes 24 dm³ at room conditions.
+kp22.198|C1|They are one law, with density or with mass put in.
+kp22.200|R1|We follow an order to the letter: exactly.
+nu22.1|R1|It is λ, from crest to crest.
+nu22.2|A1|T is proportional to √m, and √16 = 4.
+nu22.3|C1|Pitch depends on frequency.
+nu22.4|R1|v = v₀ + 0.61t, with t in °C.
+nu22.5|R1|Q = ΔU + W: the heat given is found again as internal energy and work.
+nu22.6|R1|"Iso" is equal and "bar" pressure.
+nu22.7|R1|It is also ½QV and Q²/2C.
+nu22.8|R1|E = F/q, in newton per coulomb.
+nu22.9|R1|An inductor stores magnetic energy.
+nu22.10|R1|V = IR, with R constant while the temperature does not change.
+nu22.11|C1|Hot atoms vibrate more and stop the electrons more often.
+nu22.12|C3|Inside a wire B = μ₀Ir/2πR²; outside it falls as 1/r.
+nu22.13|C1|Φ = BA cos 0° = BA.
+nu22.14|C1|Work against the opposing force becomes electrical energy.
+nu22.19|R1|One joule absorbed by each kilogram.
+nu22.20|A1|32 → 16 → 8 → 4 → 2: four half-lives.
+nu22.21|R1|Gas molecules collide in this way.
+nu22.22|R1|a = Δv/Δt, in m/s².
+nu22.23|C1|sin 2θ is 1 at 45°.
+nu22.24|C1|They act on two bodies, so they cannot cancel.
+nu22.25|A1|100 − (−80) = 180 km/h.
+nu22.26|A1|Two angles that add up to 90° have the same range: 75 + 15 = 90.
+nu22.27|A1|tan θ = 4, so θ = 76°.
+nu22.28|C1|The pieces fly off so that their momenta add up to the momentum before.
+nu22.29|R1|It equals 550 foot-pounds a second.
+nu22.30|R1|W/t = Fd/t = Fv, which is power.
+nu22.31|A1|1000 W × 3600 s = 3.6 × 10⁶ J.
+nu22.32|R1|Its value at the surface is −GMm/R.
+nu22.34|A1|One horsepower is 746 W, so 2 × 746 = 1492 W.
+nu22.35|A1|π radians are 180°, so 1 rad = 180° ÷ 3.14 = 57.3°.
+nu22.36|R1|It is 7.9 km/s near the earth.
+nu22.37|A1|12 × 2π ÷ 4 = 18.8 rad/s.
+nu22.38|R1|It is v²/r in size.
+nu22.39|R2|In a ripple tank crests gather the light and give bright lines.
+nu22.41|C1|Amino acids are taken up in the small intestine.
+nu22.42|R1|Behind it air goes into the larynx and food into the oesophagus.
+nu22.43|R1|It beats about 72 times a minute.
+nu22.44|C1|Only this makes the body form memory cells.
+nu22.45|R1|About 40 weeks from the last menstruation.
+nu22.46|R1|This is the corpus luteum.
+nu22.47|C2|FSH and testosterone keep it going. Inhibin slows FSH when enough sperms are made.
+nu22.48|R1|It is the narrow lower end.
+nu22.49|R1|It covers bone ends and forms the rings of the trachea.
+nu22.50|R1|Fibres hold these bones fast.
+nu22.51|C1|Its length is that of the myosin filament, which does not change.
+nu22.52|R1|It lies in the middle of the cell.
+nu22.53|C1|Its red cells have neither A, B nor Rh antigen.
+nu22.54|C1|Changing and multiplying are features of life. The others are features of dead matter.
+nu22.55|R1|Horse and donkey are two species, for the mule is sterile.
+nu22.56|C2|Bacteria need no ATP to bring NADH into mitochondria, so they gain 38.
+nu22.57|C1|GP and RuBP belong to the Calvin cycle.
+nu22.58|C1|Its split gives electrons to photosystem II.
+nu22.59|C2|Carbon dioxide is reduced: it takes up hydrogen from NADPH.
+nu22.60|R1|Glucose is made from it later.
+nu22.61|C1|It packs the products for export.
+nu22.62|R1|It goes in prophase and returns in telophase.
+nu22.63|R1|It stands in the inner membrane.
+nu22.64|R1|De Duve found them in 1949.
+nu22.65|R1|Before division it coils up into chromosomes.
+nu22.66|C1|It makes rRNA and joins it with proteins into subunits.
+nu22.67|C1|Water and salts pass it freely. The membrane inside it chooses.
+nu22.68|C1|Sugar chains stand only on the outer side.
+nu22.69|R2|Channel proteins form them.
+nu22.70|C1|Unsaturated tails make it more fluid.
+nu22.71|R1|They also hold the two subunits together.
+nu22.72|R1|Taxis is a movement of the whole animal, tropism of a plant part.
+nu22.73|R1|The inside is negative by 0.07 volt.
+nu22.74|C2|Meissner's corpuscles lie near the surface and feel light touch. Pacinian corpuscles lie deep and feel pressure and vibration.
+nu22.75|R1|It is the central atom of the molecule.
+nu22.76|R1|They have smooth muscle in the wall.
+nu22.77|R1|They give pepsinogen; oxyntic cells give the acid.
+nu22.78|C1|It is a protein. Vitamin C is ascorbic acid.
+nu22.79|R1|"Hydro" is water and "lysis" breaking.
+nu22.81|C1|Sweat takes much heat with it.
+nu22.82|C1|They are found in chromosomes and ribosomes.
+nu22.83|R1|Its enzyme is sucrase.
+nu22.84|R1|They get shorter with each division.
+nu22.85|R1|It is about 20 nm wide.
+nu22.86|R1|It works like a thermostat.
+nu22.87|R1|It may be a metre long, as in the leg.
+nu22.88|R1|It comes from the adrenal cortex.
+nu22.89|R1|Acetylcholine and dopamine are examples.
+nu22.90|R2|It works best near pH 8 to 9, pepsin near 2.
+nu22.91|C1|Cold stops an enzyme but does not destroy it.
+nu22.92|C1|Malonate is a competitive inhibitor.
+nu22.93|C1|Bread is mostly starch.
+nu22.94|R1|His book came out in 1859.
+nu22.95|C1|Cytokines come from cells.
+nu22.96|C1|The semicolon joins two closely related sentences.
+nu22.97|C2|Without "they say" it reads "who is the best painter", so "who". The comma sets off the extra remark.
+nu22.98|C1|The subject is "description", singular.
+nu22.100|R1|"Ambi" means both and "dexter" the right hand: both work like a right hand.
+nu22.101|R1|A ghetto is a poor, crowded part of a city.
+nu22.102|C1|Stamps make a collection.
+nu22.103|C1|"Every one" is singular.
+nu22.104|C1|"Want" is a verb of state and has no -ing form here.
+nu22.106|C1|"Each" is singular.
+nu22.107|C1|"Together with" does not change the subject, and commas set it off.
+nu22.108|C1|Two subjects, he and his country, need "are".
+nu22.109|R1|Oxidation takes place at the anode.
+nu22.110|C1|Three sigma bonds at each carbon.
+nu22.111|C1|The others are regular, so their dipoles cancel.
+nu22.112|C1|The new electron is further from the nucleus.
+nu22.113|C1|Al³⁺ is small with a high charge, so it shares electrons with chlorine.
+nu22.114|C1|The outer electron is lost more easily.
+nu22.116|C1|The double bond does not turn.
+nu22.117|R1|Phenol vapour is passed over hot zinc dust.
+nu22.118|R1|It tells primary, secondary and tertiary ones apart.
+nu22.120|C1|It has no alpha hydrogen.
+nu22.121|R1|A ketone gives a red colour. The others are for aldehydes.
+nu22.122|C1|–COOH forms them with water.
+nu22.124|C1|More gas fills more space, unless it is cooled and pressed.
+nu22.125|R1|V/T is constant for a fixed amount of gas at constant pressure.
+nu22.126|C1|It has no hydrogen bonds between its molecules.
+nu22.127|R1|This is one calorie.
+nu22.128|C1|Bonds between molecules must be broken for boiling. Bonds inside one molecule do not hold it back.
+nu22.129|C1|Its positive end pulls anions and its negative end cations.
+nu22.130|C1|Every carbon is bound to four others.
+nu22.131|R1|It is a single layer of graphite.
+nu22.132|R1|Buffers such as bicarbonate hold it there.
+nu22.133|R1|The upper number, 23, is the mass number.
+nu22.134|R1|6.02 × 10²³ in each.
+nu22.135|R1|Then the percentages are divided by the atomic masses.
+nu22.136|A1|One mole has 32 g of oxygen.
+nu22.137|A1|One mole of CO₂ weighs 44 g and has 12 g of carbon: 12 ÷ 44 = 27.27%.
+nu22.138|A1|Three orbitals × 2.
+nu22.139|A1|4 + 2 = 6; the others have 3 or less.
+nu22.140|R1|9.1 × 10⁻³¹ kg against 1.67 × 10⁻²⁷ kg.
+nu22.141|R1|l = 0 is a sphere, l = 1 a dumbbell.
+nu22.142|R1|Each orbital gets one electron before any gets two.
+nu22.143|R1|As much dissolves as comes out.
+nu22.145|C1|More particles in the same space meet more often.
+nu22.146|C1|More energy comes out than goes in.
+nu22.147|R1|It warms one gram of water by 1 °C.
+nu22.148|R1|It is set at zero by agreement.
+nu22.150|R1|Mg(OH)₂ hardly dissolves, and Ba(OH)₂ well.
+nu22.152|A1|n + l is 4 + 2 = 6 for 4d, and 3 or less for the others.

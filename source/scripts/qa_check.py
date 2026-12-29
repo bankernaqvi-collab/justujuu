@@ -218,7 +218,7 @@ if os.path.exists(_gs) and os.path.exists(_gp):
 files = set()
 for r, _, fs in os.walk(PUB):
     for fn in fs: files.add(os.path.relpath(os.path.join(r, fn), PUB).replace(os.sep, '/'))
-titles = collections.defaultdict(list); broken = collections.Counter(); BANNED = re.compile(r'cssprep|csshub|css ?forum|ilmkidunya|pakmcqs|testpoint|dani ?medico|mdcat ?guide|perfect ?24 ?u|pak learning spot|mbbs\.com\.pk', re.I)
+titles = collections.defaultdict(list); broken = collections.Counter(); BANNED = re.compile(r'cssprep|csshub|css ?forum|ilmkidunya|pakmcqs|testpoint|dani ?medico|mdcat ?guide|perfect ?24 ?u|pak learning spot|mbbs\.com\.pk|5-Year Topic Overlap|MDCAT Past Papers Book', re.I)
 today = datetime.date.today().isoformat()
 notes_texts = []
 for rel in sorted(x for x in files if x.endswith('.html')):

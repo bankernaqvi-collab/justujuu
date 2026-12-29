@@ -1,21 +1,430 @@
-{"_note": "Questions left out by parse_mdcat_papers.py because the copy printed one option twice (or hid one), put back by hand on 29 Dec 2026 where the answer is still certain. [section, number, stem, options, right option index, subject for mixed papers, note]. punjab-2025 Q112: option C read from another copy of the original paper.",
-"punjab-2025": [["Chemistry", 112, "The value of Planck's constant is:", ["6.6262 × 10⁻³⁰ J s", "6.6262 × 10⁻³² J s", "6.6262 × 10⁺³⁴ J s", "6.6262 × 10⁻³⁴ J s"], 3, "", ""]],
-"punjab-2018": [["Chemistry", 90, "C₂H₅OH + CH₃COOH ⇌ CH₃COOC₂H₅ + H₂O. Which of the following catalysts is used in this reaction?", ["Conc. H₂SO₄", "Pumice stone", "Pt", "Ni"], 0, "", ""]],
-"punjab-2016": [["Chemistry", 82, "Which one of the following is anhydride of sulphuric acid?", ["Sulphur (II) oxide", "Iron pyrite", "Sulphur (VI) oxide"], 2, "", "dup"]],
-"punjab-2014": [["Chemistry", 68, "The percentage of carbon in different types of iron products is in the order of", ["Cast iron > Wrought iron > Steel", "Wrought iron > Steel > Cast iron", "Cast iron > Steel > Wrought iron"], 2, "", "dup"], ["Chemistry", 70, "Which one of the following is the correct chemical reaction for ammonia formation by Haber process?", ["2N(g) + 3H₂(g) ⇌ NH₃(g)", "2N(g) + 3H₂(g) ⇌ 2NH₃(g)", "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)"], 2, "", "dup"]],
-"punjab-2013": [["Physics", 18, "A gas sample contains three molecules having speeds 1 m s⁻¹, 2 m s⁻¹ and 3 m s⁻¹. What is the mean square speed (in m² s⁻²)?", ["14/3", "6", "2"], 0, "", "dup"]],
-"kp-2025": [["Chemistry", 147, "Identify the CORRECT electronic configuration for an element with atomic number 24?", ["1s²2s²2p⁶3s²3p⁶3d⁴", "1s²2s²2p⁶3s²3p⁶4s¹3d⁴", "1s²2s²2p⁶3s²3p⁶4s¹3d⁵"], 2, "", "dup"]],
-"kp-2017": [["Mixed", 91, "\"He is busy. Would you like to leave a message?\" said the assistant. (Choose the correct indirect speech.)", ["The assistant told that he is busy and asked me to leave a message.", "The assistant told that he is busy and ask me to leave a message.", "The assistant told that he was busy and asked me to leave a message."], 2, "English", "dup"]],
-"kp-2016": [["Mixed", 155, "The sulphur bacteria which obtain energy by oxidizing H₂S instead of water are called:", ["Alpha proteobacteria", "Beta proteobacteria", "Gamma proteobacteria"], 2, "Biology", "dup"]],
-"kp-2011": [["Mixed", 25, "A ball is thrown vertically upward with a velocity of 98 m/s. If it takes 10 seconds to reach the highest point then the acceleration of the ball is:", ["9.8 m/s²", "980 m/s²", "98 m/s²"], 0, "Physics", "dup"], ["Mixed", 101, "He _______ before the interview board.", ["was afraid to appear", "was afraid of appearing", "feared appearance"], 1, "English", "dup"]],
-"kp-2010": [["Mixed", 145, "Here are your shoes, I ____ them.", ["Just clean", "Just cleaned", "Have just cleaned"], 2, "English", "dup"]],
-"kp-2008": [["Mixed", 134, "The growth of the pollen tube through style to the ovary is a type of movement called:", ["geotropism", "chemotropism", "phototropism"], 1, "Biology", "dup"]],
-"kp-2007": [["Mixed", 122, "In a pond ecosystem the profundal zone is missing because:", ["Pond is shallow", "Water is turbid", "Producers are less", "Water is turbulent"], 0, "Biology", ""], ["Mixed", 181, "Which of the following is a cycloalkane?", ["C₆H₁₄", "C₆H₁₂", "C₆H₈"], 1, "Chemistry", "dup"]],
-"sindh-2022": [["English", 184, "To ______, Anne was on time for her math class:", ["everybody's surprise", "everybody surprise", "ever body surprise", "every-body surprise"], 0, "", "dup"]],
-"sindh-2019": [["Physics", 169, "The Bohr's postulate for stationary orbits of hydrogen atom is ____. Here m is mass of electron, v velocity, r orbital radius and h is Planck's constant.", ["mr = nhv/2π", "mvr = nh/2π", "mv = nhr/2π"], 1, "", "dup"], ["English", 184, "LEGEND (choose the word nearest in meaning):", ["History", "Outburst", "Place", "Story"], 3, "", ""]],
-"sindh-2011": [["Physics", 27, "A current of 4.4 amperes is flowing in a wire. How many electrons pass a given point in the wire in one second, if the charge on an electron is 1.6 × 10⁻¹⁹ coulomb?", ["1.5 × 10¹⁹ electrons", "2.75 × 10¹⁹ electrons", "3.25 × 10¹⁹ electrons"], 1, "", "dup"], ["Physics", 38, "The dimensions of acceleration are:", ["LT⁻¹", "LT⁻²", "L³", "L²"], 1, "", "dup"]],
-"sindh-2002": [["Physics", 80, "Value of 'G' is", ["6.667 × 10¹¹ N m²/kg", "6.667 × 10⁻¹¹ N m²/kg²", "6.667 × 10¹³ N m²/kg"], 1, "", "dup"]],
-"sindh-2000": [["CHEMISTRY", 32, "Moist ammonia gas may be dried by passing it through:", ["Calcium oxide", "Calcium chloride", "Calcium hydroxide", "Conc. sulphuric acid"], 0, "", ""], ["CHEMISTRY", 60, "Which one of the following compounds in a 1 mol/dm³ solution has the lowest pH value?", ["Ammonia", "Hydrochloric acid", "Ethanoic acid", "Sodium hydroxide"], 1, "", ""]],
-"national-2020": [["Biology", 153, "Lock and key model of enzyme action proposed by Emil Fischer suggested that", ["Enzymes are unbiased for the substrate", "Enzymes are restricted to one reaction type", "An enzyme can catalyze variety of reactions"], 1, "", "dup"]],
-"balochistan-2023": [["Chemistry", 101, "Which functional group is characteristic of ester?", ["R-CO-R", "R-CO-OR", "R-CO-OH"], 1, "", "hid"], ["English", 182, "The boys on the opposite made me __________ the bird.", ["kills", "kill", "killed"], 1, "", "hid"], ["English", 190, "The melody is __________ not energetic. The most appropriate word to be filled in is:", ["plaintive", "baffling", "blissful"], 0, "", "hid"]]
+{
+ "_note": "Questions left out by parse_mdcat_papers.py because the copy printed one option twice (or hid one), put back by hand on 29 Dec 2026 where the answer is still certain. [section, number, stem, options, right option index, subject for mixed papers, note]. punjab-2025 Q112: option C read from another copy of the original paper.",
+ "punjab-2025": [
+  [
+   "Chemistry",
+   112,
+   "The value of Planck's constant is:",
+   [
+    "6.6262 × 10⁻³⁰ J s",
+    "6.6262 × 10⁻³² J s",
+    "6.6262 × 10⁺³⁴ J s",
+    "6.6262 × 10⁻³⁴ J s"
+   ],
+   3,
+   "",
+   ""
+  ]
+ ],
+ "punjab-2018": [
+  [
+   "Chemistry",
+   90,
+   "C₂H₅OH + CH₃COOH ⇌ CH₃COOC₂H₅ + H₂O. Which of the following catalysts is used in this reaction?",
+   [
+    "Conc. H₂SO₄",
+    "Pumice stone",
+    "Pt",
+    "Ni"
+   ],
+   0,
+   "",
+   ""
+  ]
+ ],
+ "punjab-2016": [
+  [
+   "Chemistry",
+   82,
+   "Which one of the following is anhydride of sulphuric acid?",
+   [
+    "Sulphur (II) oxide",
+    "Iron pyrite",
+    "Sulphur (VI) oxide"
+   ],
+   2,
+   "",
+   "dup"
+  ]
+ ],
+ "punjab-2014": [
+  [
+   "Chemistry",
+   68,
+   "The percentage of carbon in different types of iron products is in the order of",
+   [
+    "Cast iron > Wrought iron > Steel",
+    "Wrought iron > Steel > Cast iron",
+    "Cast iron > Steel > Wrought iron"
+   ],
+   2,
+   "",
+   "dup"
+  ],
+  [
+   "Chemistry",
+   70,
+   "Which one of the following is the correct chemical reaction for ammonia formation by Haber process?",
+   [
+    "2N(g) + 3H₂(g) ⇌ NH₃(g)",
+    "2N(g) + 3H₂(g) ⇌ 2NH₃(g)",
+    "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)"
+   ],
+   2,
+   "",
+   "dup"
+  ]
+ ],
+ "punjab-2013": [
+  [
+   "Physics",
+   18,
+   "A gas sample contains three molecules having speeds 1 m s⁻¹, 2 m s⁻¹ and 3 m s⁻¹. What is the mean square speed (in m² s⁻²)?",
+   [
+    "14/3",
+    "6",
+    "2"
+   ],
+   0,
+   "",
+   "dup"
+  ],
+  [
+   "Physics",
+   13,
+   "Speed of sound through a gas is measured as 340 m/s at pressure P1 and temperature T1. What will be the speed of sound if pressure of gas is doubled but temperature is kept constant?",
+   [
+    "342 m/s",
+    "340 m/s",
+    "170 m/s",
+    "680 m/s"
+   ],
+   1,
+   "",
+   ""
+  ]
+ ],
+ "kp-2025": [
+  [
+   "Chemistry",
+   147,
+   "Identify the CORRECT electronic configuration for an element with atomic number 24?",
+   [
+    "1s²2s²2p⁶3s²3p⁶3d⁴",
+    "1s²2s²2p⁶3s²3p⁶4s¹3d⁴",
+    "1s²2s²2p⁶3s²3p⁶4s¹3d⁵"
+   ],
+   2,
+   "",
+   "dup"
+  ]
+ ],
+ "kp-2017": [
+  [
+   "Mixed",
+   91,
+   "\"He is busy. Would you like to leave a message?\" said the assistant. (Choose the correct indirect speech.)",
+   [
+    "The assistant told that he is busy and asked me to leave a message.",
+    "The assistant told that he is busy and ask me to leave a message.",
+    "The assistant told that he was busy and asked me to leave a message."
+   ],
+   2,
+   "English",
+   "dup"
+  ]
+ ],
+ "kp-2016": [
+  [
+   "Mixed",
+   155,
+   "The sulphur bacteria which obtain energy by oxidizing H₂S instead of water are called:",
+   [
+    "Alpha proteobacteria",
+    "Beta proteobacteria",
+    "Gamma proteobacteria"
+   ],
+   2,
+   "Biology",
+   "dup"
+  ]
+ ],
+ "kp-2011": [
+  [
+   "Mixed",
+   25,
+   "A ball is thrown vertically upward with a velocity of 98 m/s. If it takes 10 seconds to reach the highest point then the acceleration of the ball is:",
+   [
+    "9.8 m/s²",
+    "980 m/s²",
+    "98 m/s²"
+   ],
+   0,
+   "Physics",
+   "dup"
+  ],
+  [
+   "Mixed",
+   101,
+   "He _______ before the interview board.",
+   [
+    "was afraid to appear",
+    "was afraid of appearing",
+    "feared appearance"
+   ],
+   1,
+   "English",
+   "dup"
+  ]
+ ],
+ "kp-2010": [
+  [
+   "Mixed",
+   145,
+   "Here are your shoes, I ____ them.",
+   [
+    "Just clean",
+    "Just cleaned",
+    "Have just cleaned"
+   ],
+   2,
+   "English",
+   "dup"
+  ]
+ ],
+ "kp-2008": [
+  [
+   "Mixed",
+   134,
+   "The growth of the pollen tube through style to the ovary is a type of movement called:",
+   [
+    "geotropism",
+    "chemotropism",
+    "phototropism"
+   ],
+   1,
+   "Biology",
+   "dup"
+  ]
+ ],
+ "kp-2007": [
+  [
+   "Mixed",
+   122,
+   "In a pond ecosystem the profundal zone is missing because:",
+   [
+    "Pond is shallow",
+    "Water is turbid",
+    "Producers are less",
+    "Water is turbulent"
+   ],
+   0,
+   "Biology",
+   ""
+  ],
+  [
+   "Mixed",
+   181,
+   "Which of the following is a cycloalkane?",
+   [
+    "C₆H₁₄",
+    "C₆H₁₂",
+    "C₆H₈"
+   ],
+   1,
+   "Chemistry",
+   "dup"
+  ]
+ ],
+ "sindh-2022": [
+  [
+   "English",
+   184,
+   "To ______, Anne was on time for her math class:",
+   [
+    "everybody's surprise",
+    "everybody surprise",
+    "ever body surprise",
+    "every-body surprise"
+   ],
+   0,
+   "",
+   "dup"
+  ]
+ ],
+ "sindh-2019": [
+  [
+   "Physics",
+   169,
+   "The Bohr's postulate for stationary orbits of hydrogen atom is ____. Here m is mass of electron, v velocity, r orbital radius and h is Planck's constant.",
+   [
+    "mr = nhv/2π",
+    "mvr = nh/2π",
+    "mv = nhr/2π"
+   ],
+   1,
+   "",
+   "dup"
+  ],
+  [
+   "English",
+   184,
+   "LEGEND (choose the word nearest in meaning):",
+   [
+    "History",
+    "Outburst",
+    "Place",
+    "Story"
+   ],
+   3,
+   "",
+   ""
+  ]
+ ],
+ "sindh-2011": [
+  [
+   "Physics",
+   27,
+   "A current of 4.4 amperes is flowing in a wire. How many electrons pass a given point in the wire in one second, if the charge on an electron is 1.6 × 10⁻¹⁹ coulomb?",
+   [
+    "1.5 × 10¹⁹ electrons",
+    "2.75 × 10¹⁹ electrons",
+    "3.25 × 10¹⁹ electrons"
+   ],
+   1,
+   "",
+   "dup"
+  ],
+  [
+   "Physics",
+   38,
+   "The dimensions of acceleration are:",
+   [
+    "LT⁻¹",
+    "LT⁻²",
+    "L³",
+    "L²"
+   ],
+   1,
+   "",
+   "dup"
+  ]
+ ],
+ "sindh-2002": [
+  [
+   "Physics",
+   80,
+   "Value of 'G' is",
+   [
+    "6.667 × 10¹¹ N m²/kg",
+    "6.667 × 10⁻¹¹ N m²/kg²",
+    "6.667 × 10¹³ N m²/kg"
+   ],
+   1,
+   "",
+   "dup"
+  ]
+ ],
+ "sindh-2000": [
+  [
+   "CHEMISTRY",
+   32,
+   "Moist ammonia gas may be dried by passing it through:",
+   [
+    "Calcium oxide",
+    "Calcium chloride",
+    "Calcium hydroxide",
+    "Conc. sulphuric acid"
+   ],
+   0,
+   "",
+   ""
+  ],
+  [
+   "CHEMISTRY",
+   60,
+   "Which one of the following compounds in a 1 mol/dm³ solution has the lowest pH value?",
+   [
+    "Ammonia",
+    "Hydrochloric acid",
+    "Ethanoic acid",
+    "Sodium hydroxide"
+   ],
+   1,
+   "",
+   ""
+  ]
+ ],
+ "national-2020": [
+  [
+   "Biology",
+   153,
+   "Lock and key model of enzyme action proposed by Emil Fischer suggested that",
+   [
+    "Enzymes are unbiased for the substrate",
+    "Enzymes are restricted to one reaction type",
+    "An enzyme can catalyze variety of reactions"
+   ],
+   1,
+   "",
+   "dup"
+  ]
+ ],
+ "balochistan-2023": [
+  [
+   "Chemistry",
+   101,
+   "Which functional group is characteristic of ester?",
+   [
+    "R-CO-R",
+    "R-CO-OR",
+    "R-CO-OH"
+   ],
+   1,
+   "",
+   "hid"
+  ],
+  [
+   "English",
+   182,
+   "The boys on the opposite made me __________ the bird.",
+   [
+    "kills",
+    "kill",
+    "killed"
+   ],
+   1,
+   "",
+   "hid"
+  ],
+  [
+   "English",
+   190,
+   "The melody is __________ not energetic. The most appropriate word to be filled in is:",
+   [
+    "plaintive",
+    "baffling",
+    "blissful"
+   ],
+   0,
+   "",
+   "hid"
+  ]
+ ],
+ "kp-2022": [
+  [
+   "Mixed",
+   43,
+   "Which one of the following is not an exclusive trait of arthropoda?",
+   [
+    "Presence of wings",
+    "Jointed appendages",
+    "Haemocoel",
+    "Chitinous exoskeleton"
+   ],
+   0,
+   "Biology",
+   ""
+  ]
+ ]
 }

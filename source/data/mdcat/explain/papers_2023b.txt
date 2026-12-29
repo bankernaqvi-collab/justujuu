@@ -1,0 +1,317 @@
+kp23.1|A1|Five moles of H₂ need only 2.5 moles of O₂, so hydrogen is used up first.
+kp23.2|A1|2 mol KClO₃ give 3 mol O₂, so 12 give 18.
+kp23.3|A2|117 ÷ 58.5 = 2 mol, that is 1.204 × 10²⁴ formula units. The decimal point is missing in the option.
+kp23.4|A1|2l + 1 = 7, the seven f orbitals.
+kp23.5|C2|Balmer lines are visible, and the other three series infrared. Shorter waves lie nearer to the ultraviolet.
+kp23.6|C1|Positive rays are ions of the gas, and the hydrogen ion is the lightest.
+kp23.7|R1|It is 760 mm, that is 76 cm, of mercury.
+kp23.8|A1|PV is constant, so half the pressure gives double the volume.
+kp23.9|A1|3.2 ÷ 32 = 0.1 mol, and 0.1 × 22.4 = 2.24 dm³.
+kp23.10|R2|In the rhombohedral system all three angles are equal but not 90°.
+kp23.11|R2|CCl₄ boils at 77 °C, ethanol at 78, benzene at 80 and acetic acid at 118 °C.
+kp23.12|C2|Water gives its hydrogen to the lone pair of the nitrogen. The other pairs have no hydrogen on O or N.
+kp23.13|R1|Furan is a ring of four CH groups and one oxygen.
+kp23.14|R1|Colder is too slow, and hotter gives too little ammonia.
+kp23.15|C1|The solution can still dissolve more salt.
+kp23.16|C1|Kp = Kc(RT)^Δn, and (RT)⁰ = 1. The option prints Kn in place of Kc.
+kp23.17|R2|2NO + O₂ → 2NO₂ has the rate k[NO]²[O₂].
+kp23.18|C2|In an endothermic reaction the activation energy is at least as large as ΔH, so it is usually greater.
+kp23.19|R2|Specific heat is heat for each unit of mass and kelvin. In strict SI it is J kg⁻¹ K⁻¹; the first option is the only one of this form.
+kp23.20|C1|Solids and liquids hardly change their volume, so PΔV is nearly zero.
+kp23.21|C1|S goes from +4 to +6 and Mn from +7 to +2; the purple colour disappears.
+kp23.22|C1|Zn has −0.76 V and Cu +0.34 V, so copper ions are the ones reduced.
+kp23.23|R1|NH₃ is the example.
+kp23.24|R1|Fluorine is the smallest halogen, and its bond with hydrogen is short and very polar: 567 kJ/mol.
+kp23.25|R1|Single bond 1.54 Å, double 1.34 Å, triple 1.20 Å.
+kp23.26|R1|Lithium gives Li₂O. Sodium gives the peroxide and the others superoxides.
+kp23.27|C2|Be and Mg hold their electrons so tightly that a flame cannot excite them to visible light.
+kp23.28|A1|O₂⁻ has oxygen at −½, as in RbO₂.
+kp23.29|C1|Be²⁺ is very small and pulls the electrons of nitrogen to itself.
+kp23.30|A2|Ti³⁺ is 3d¹. Zn²⁺ and Cu⁺ are 3d¹⁰ and Fe³⁺ is 3d⁵.
+kp23.31|A2|Three sulphates have −6, so each of the two complex ions has +3, and the ligand is neutral.
+kp23.32|R1|Pyrrole has nitrogen in its ring.
+kp23.33|R1|At 140 °C ether forms, and at 170 °C ethene.
+kp23.34|R1|The weakened palladium stops at the alkene, a cis one.
+kp23.35|C1|The lone pair of nitrogen enters the ring and directs to ortho and para.
+kp23.36|R1|1,2 is catechol, 1,3 resorcinol and 1,4 hydroquinone.
+kp23.37|R1|It forms from an acid chloride and AlCl₃ in Friedel–Crafts acylation.
+kp23.38|C1|The sp carbon of ethyne holds the electrons close, so H⁺ can leave.
+kp23.39|C1|Bulky groups block the way to the carbon, so the base takes a hydrogen instead.
+kp23.40|C2|The leaving group shields its side for a moment, so attack from behind is a little more frequent.
+kp23.41|C1|Both begin with the slow loss of the halide and a carbocation.
+kp23.42|R1|It follows the (n + l) rule: 4p, 5s, 4d, 5p, 6s, 4f, 5d.
+kp23.43|R1|The –OH group makes the ring so active that three bromine atoms enter without a catalyst.
+kp23.44|C1|They are propane-1,2-diol and propane-1,3-diol.
+kp23.45|R1|C=O becomes CH₂. Wolff–Kishner does it with hydrazine and a base.
+kp23.46|R1|C=O + H₂N–OH → C=N–OH + water.
+kp23.47|C1|The aldehyde becomes an acid, and Cu²⁺ is reduced to red Cu₂O.
+kp23.48|C1|Pyridine is a base and takes up the acid.
+kp23.49|R1|Valeric acid is pentanoic acid, C₄H₉COOH.
+kp23.50|R1|HCOCl comes from methanoic acid.
+kp23.51|R2|It binds only after the substrate is in place.
+kp23.52|R1|Enterokinase from the duodenum changes trypsinogen into trypsin.
+kp23.53|R2|PbCrO₄ is monoclinic, ZnO hexagonal and K₂Cr₂O₇ triclinic.
+kp23.54|R1|–COOR is the ester group.
+kp23.55|C2|Some teachers are students and therefore girls, so II is true; all students are girls, so III is true. I cannot be known.
+kp23.56|A1|First letters K, L, M, N, O; pairs CD, EF, GH, IJ, KL.
+kp23.57|C1|Planning is needed for development. The second argument gives no proof that it is wasted.
+kp23.58|C2|A ban can halve the cases only if MTC causes at least half of them.
+kp23.59|C1|Knowing more about health makes people see the value of exercise.
+kp23.60|C3|Both steps serve the aim of getting more deposits: first tell the people, then look at the result.
+kp23.61|A1|a = F/m: A is five times heavier, so it gets one fifth of the acceleration.
+kp23.62|C1|Equal displacements in opposite directions add up to zero.
+kp23.63|A2|R/H = 4/tan θ = ¼, so tan θ = 16.
+kp23.64|A1|F = Δp/t = 100 ÷ 25 = 4 N.
+kp23.65|A1|H = v² sin²θ/2g is proportional to v².
+kp23.66|A1|t = √(2h/g) = √25 = 5 s.
+kp23.67|A1|W = 120 × 10 = 1200 J.
+kp23.68|A3|a = 200/8 = 25 m/s²; v = √(2 × 25 × 2) = 10 m/s; P = Fv = 2000 W.
+kp23.69|A1|½ × 3M × 9V² = 13.5 MV²; the next largest is 8 MV².
+kp23.70|A2|mgh − 60 = 160 − 60 = 100 J = ½ × 2 × v², so v = 10 m/s.
+kp23.71|A1|36 km/h = 10 m/s; ω = 10 ÷ 0.5 = 20 rad/s.
+kp23.72|A1|2π in 24 hours is π/12 an hour.
+kp23.73|A1|600 a minute is 10 turns a second: 10 × 2π = 20π.
+kp23.74|A1|2π in 60 s is π/30 rad/s.
+kp23.75|A1|f is proportional to √T, so four times the tension is needed.
+kp23.76|C1|Solids are far more elastic, so sound is quicker in them.
+kp23.77|A1|T = λ/v = 5 ÷ 25 = 0.2 s.
+kp23.78|R1|From node to node is λ/2, and to the antinode half of this.
+kp23.79|A1|Four loops are 4 × λ/2 = 150 cm, so λ = 75 cm.
+kp23.80|C1|√(E/ρ) is the speed of the wave, and v = fλ.
+kp23.81|C1|Pressure and density rise together, so P/ρ stays the same.
+kp23.82|R1|C_p − C_v = R, so C_p − R is C_v.
+kp23.83|A1|ΔU = 200 − 50 = 150 J.
+kp23.84|C1|The volume does not change.
+kp23.85|C1|By Newton's third law the two forces are equal, whatever the charges.
+kp23.86|A1|R = 1/G = 1 ÷ 0.5 = 2 Ω.
+kp23.87|R1|P = VI: volt times ampere is joule a second, the watt.
+kp23.88|C1|Resistivity depends on the material, not on the length.
+kp23.89|R1|One unit is 1 kWh: 1000 W for one hour.
+kp23.90|C1|R = ρL/A, and ρ is smaller in cold copper.
+kp23.91|A1|0.005 × 60 000 = 300 W.
+kp23.92|R1|Q = It, so ampere times second is the coulomb.
+kp23.93|C1|cos 0° = 1 and cos 180° = −1: the same size.
+kp23.94|C2|The ion is a proton. For v to the east and B to the north the right-hand rule gives a force upwards.
+kp23.95|C1|The force is always at 90° to the velocity and does no work.
+kp23.96|C1|The flux does not change, so no e.m.f. is induced.
+kp23.97|C1|The size of the e.m.f. depends on the rate, 15 Wb/s in both: 15 V. Only the direction differs.
+kp23.98|R1|ε = −ΔΦ/Δt: without a change of flux nothing is induced.
+kp23.99|R1|One diode passes one half of each cycle.
+kp23.100|A1|E = hf, so half the frequency gives half the energy.
+kp23.101|A1|E = hc/λ: half the wavelength means twice the energy.
+kp23.102|C1|More intense light brings more photons, and each frees one electron.
+kp23.103|A2|1/λ = R(1/3² − 0), so λ = 9/R.
+kp23.104|A2|Shortest 1/R, longest 4/(3R): the ratio is 3/4.
+kp23.105|A1|88 → 44 → 22 → 11 g.
+kp23.106|A1|90 years are three half-lives: 1/8 = 12.5%.
+kp23.107|A1|1/32 is five half-lives: 15 ÷ 5 = 3 min.
+kp23.108|C1|The potentials +kq/r and −kq/r cancel. The field there is not zero.
+kp23.109|A1|F′ = F/εᵣ = 10 ÷ 2 = 5 N.
+kp23.110|R1|I = ΔQ/Δt, the slope of charge against time.
+kp23.111|A2|(¼ × ¼) ÷ (½)² = 1/16 × 4 = ¼.
+kp23.112|A1|C = ε₀A/d: 2A/2d leaves it the same.
+kp23.113|A1|½ × 20 × 10⁻⁶ × 200² = 0.4 J.
+kp23.114|A1|With secondary to primary turns 20 : 1 the voltage is 20 × 120 = 2400 V.
+kp23.115|C1|Two particular shirts are meant, so both take "the".
+kp23.116|R1|We hanker for or after something, that is, want it strongly.
+kp23.117|C1|Each verb needs its own form: "have always been" and "still am".
+kp23.118|C1|With "as well as" the verb agrees with the first subject, the director.
+kp23.119|C1|He says so in the last sentence.
+kp23.120|R1|A novice is new to the work.
+kp23.121|R1|Loquacious means fond of talking.
+kp23.122|R1|An unreal present condition takes "would" and the plain verb.
+kp23.123|C1|The flowers are the direct object; "him" receives them.
+kp23.124|R1|"Spoke" is the past simple of speak.
+kp23.125|C1|It has a subject and a verb and stands alone.
+kp23.126|C1|"Who spoke English" is a dependent clause.
+kp23.127|C1|A colon brings in the list, and the names of makes take capitals.
+kp23.128|C1|Subject, verb, place, time.
+kp23.129|R1|"Either" goes with "or".
+kp23.130|C1|It should be "out of bed".
+kp23.132|C1|The passage says that such people are much more likely to try illegal drugs.
+kp23r.1|R1|Necrosis is death by injury. Apoptosis is the planned death of a cell.
+kp23r.2|R1|Steam at 121 °C under pressure kills even spores.
+kp23r.4|R1|ATP runs short, and lactic acid from anaerobic respiration collects.
+kp23r.5|C2|The affected mother has one changed X, and half of her sons and half of her daughters get it.
+kp23r.6|R1|The Calvin cycle in the chloroplast makes sugar.
+kp23r.7|R1|NAD is two nucleotides joined together. One of them contains nicotinamide, from vitamin B₃.
+kp23r.8|R1|The missing enzyme leaves its substrate to pile up, as lipid in Tay-Sachs disease.
+kp23r.9|R1|rRNA joins with proteins there and forms the subunits of ribosomes.
+kp23r.10|R1|The raised folds between them are gyri.
+kp23r.11|R1|Na⁺ carries positive charge inwards and makes the inside less negative.
+kp23r.12|C1|An apoenzyme becomes active only with its cofactor.
+kp23r.13|R1|These tiny vessels feed the thick walls of large ones.
+kp23r.14|C1|The baby may be Rh-positive, and the mother's anti-Rh antibodies attack its red cells.
+kp23r.15|C1|Ice is lighter than water and floats.
+kp23r.16|R1|T stands for thymus. B cells ripen in the bone marrow.
+kp23r.17|R1|Teichoic acids run through the thick wall of Gram-positive bacteria.
+kp23r.18|R1|Prolactin makes the milk, and oxytocin lets it out.
+kp23r.19|C1|In meiosis each pair of chromosomes lines up on its own.
+kp23r.20|R1|TMV is a rod, and a phage is like a tadpole.
+kp23r.21|R1|It cannot be hydrolysed into smaller sugars.
+kp23r.22|R1|Condensation gives out water, and hydrolysis uses it to break the bond.
+kp23r.23|R1|R means rough. The S type has a capsule and kills the mouse.
+kp23r.24|R1|The spinal nerves are 31 pairs.
+kp23r.25|C1|Nearly all enzymes are proteins. A few are RNA, never lipids.
+kp23r.26|R1|Lamarck, in 1809. Weismann later disproved it.
+kp23r.27|R1|They kill infected and cancer cells. Helper cells aid the B cells.
+kp23r.28|R1|"Mono" means one and "trichous" hair.
+kp23r.29|R1|Two copies of single-stranded RNA.
+kp23r.30|C1|The round head moves in a cup in all directions. Both are synovial too, but the fourth option names their special kind.
+kp23r.31|R1|Locus is Latin for place.
+kp23r.32|R2|They take in mostly violet, blue and green light, so they look yellow to red.
+kp23r.33|R1|Gland cells and food-taking cells of the endoderm line the gut.
+kp23r.34|C1|Viruses are not cells and have no cell membrane.
+kp23r.36|R1|It is made of units, the capsomeres.
+kp23r.38|R1|Glucose, with six carbons, is split into two of them.
+kp23r.39|R1|Lactose gives glucose and galactose.
+kp23r.40|R1|About 2260 J or 540 cal for one gram of water.
+kp23r.41|R1|A sex pilus joins the two cells. In transduction a virus carries the DNA.
+kp23r.42|R1|Channels and carriers choose what may pass.
+kp23r.43|C1|At rest the inside is about −70 mV against the outside.
+kp23r.44|R1|Without the hippocampus no new lasting memory is formed.
+kp23r.45|C1|Phosphatase removes phosphate by adding water.
+kp23r.46|R1|Neutrophils come from the bone marrow. Only T cells ripen in the thymus.
+kp23r.47|C1|Isolated groups go their own ways. A very large population and a stable environment keep things as they are.
+kp23r.49|R1|It lies near the opening of the superior vena cava.
+kp23r.50|R1|The trachea is in front, and the oesophagus behind it.
+kp23r.51|R2|Bradykinin causes pain and makes vessels leak in inflammation.
+kp23r.52|R1|Bacteria have no nucleus.
+kp23r.53|C1|One cell makes one spore, so the number does not grow. The spore is for survival.
+kp23r.54|R1|Testosterone comes from the interstitial cells of Leydig.
+kp23r.55|C1|The fall of oestrogen and progesterone is what starts the bleeding.
+kp23r.56|R1|Smooth hyaline cartilage lets the bones glide.
+kp23r.57|R1|Each thick filament is surrounded by six thin ones.
+kp23r.58|C1|Unlike anti-A and anti-B, they form only after contact with Rh-positive blood.
+kp23r.59|R1|About 80% of patients lack factor VIII.
+kp23r.60|R1|Sponges look like colonies of collared protists.
+kp23r.61|R1|They open into the gut and carry uric acid.
+kp23r.62|R1|Polyp and medusa follow each other in Obelia.
+kp23r.63|R1|A vaccine prepares memory cells. Antibiotics do not act on viruses.
+kp23r.64|R1|Adenine and guanine have two rings, cytosine, thymine and uracil one.
+kp23r.65|R1|FAD is an organic cofactor made from vitamin B₂; such cofactors are called coenzymes.
+kp23r.66|R1|The cerebellum makes movements smooth and keeps balance.
+kp23r.67|C2|When nearly all active sites are full, more substrate finds no free enzyme.
+kp23r.68|R1|The zygote divides and passes through blastula and gastrula.
+kp23r.69|C2|An aldehyde has no –OH for sodium and is oxidized to propanoic acid. Propanone is not oxidized so easily.
+kp23r.70|C1|A large Kc means more product than reactant at equilibrium.
+kp23r.71|A1|Both are 3d⁵: Fe loses three electrons from 3d⁶4s², Mn two from 3d⁵4s².
+kp23r.72|C1|Water has lone pairs to give. AlCl₃ and BF₃ lack electrons.
+kp23r.73|C1|Metallic character grows down the group.
+kp23r.74|R1|Balmer lines end at n = 2.
+kp23r.75|R1|X is a halogen on the carbonyl carbon.
+kp23r.76|C1|The carbon next to the end carries two methyl branches, as in neopentane.
+kp23r.79|C1|Alcoholic KOH takes away two HX.
+kp23r.80|R1|Mg + 2H₂O → Mg(OH)₂ + H₂.
+kp23r.81|R1|Diamond and graphite are allotropes. Polymorphism is the word for compounds.
+kp23r.82|A2|44.8 dm³ are 2 mol of CO₂, from 2 × 100 g. (48.8 seems to be a misprint.)
+kp23r.83|C1|Na⁺ has lost its outer shell, and 11 protons pull only 10 electrons.
+kp23r.84|A1|r = 0.529 × 3² = 4.761 Å.
+kp23r.85|R1|They pass through the canals of the cathode.
+kp23r.86|R1|l = 0 allows only m = 0.
+kp23r.87|R1|V/T is constant while the pressure stays the same.
+kp23r.90|R1|This is 1 calorie for one gram and one degree.
+kp23r.91|R1|1 Pa = 1 N/m². The others are older units.
+kp23r.92|R1|It decides how much product can form.
+kp23r.93|R1|This is Avogadro's number.
+kp23r.94|R1|All four hydrogens are replaced, one after the other.
+kp23r.95|C1|Bromine has larger molecules and stronger London forces.
+kp23r.96|C1|Alkyl groups push electrons to oxygen, so H⁺ leaves less easily.
+kp23r.97|C1|The C–I bond is the weakest and C–F the strongest.
+kp23r.98|R1|They join the C=O of one amino acid with the N–H of another.
+kp23r.100|R1|The aldehyde is oxidized, and Ag⁺ becomes silver.
+kp23r.101|C3|Both directions give the numbers 2, 3 and 4. Then the name that comes first in the alphabet, bromo, gets the lower number.
+kp23r.102|R1|It cannot go on to an acid without breaking the chain.
+kp23r.103|A2|O₂ has 32 units, and two CH₄ have 2 × 16 = 32.
+kp23r.104|C1|Tertiary alcohols turn cloudy at once, secondary after minutes, primary hardly.
+kp23r.106|R1|The -e of the alkane becomes -oic acid.
+kp23r.107|R1|Hydrazine with KOH in glycol at about 200 °C. Zn–Hg with HCl is the Clemmensen way.
+kp23r.108|R1|The triple bond of ethyne is 1.20 Å.
+kp23r.109|R1|Triclinic is the least regular system: a ≠ b ≠ c and α ≠ β ≠ γ.
+kp23r.110|A1|The powers are 1 + 1 = 2.
+kp23r.111|C1|Heat comes in, +q, and work goes out, −w.
+kp23r.112|R1|Man has no cellulase to break β-1,4 links.
+kp23r.113|C1|Two bond pairs and two lone pairs; the lone pairs press the angle to 104.5°.
+kp23r.114|C1|Benzene is stable because of 152 kJ/mol of resonance energy.
+kp23r.115|C1|The energy hill must be higher than the products, which lie ΔH above the start.
+kp23r.116|R1|Sodium is yellow, and potassium lilac.
+kp23r.117|R1|They are mirror images that turn polarized light in opposite ways.
+kp23r.118|C1|Ketone + RMgX, then water, gives R₃COH. Aldehydes give secondary alcohols.
+kp23r.119|R1|Bronze is copper with tin.
+kp23r.120|C1|Seven outer electrons make a halogen; 5s² 5p⁵ is iodine, whose core is krypton, not neon.
+kp23r.121|R1|For water it is 40.7 kJ/mol.
+kp23r.122|C2|Heat melts ice, and pressure helps because water takes less space than ice.
+kp23r.123|R1|F = kq₁q₂/r², found by Coulomb with a torsion balance.
+kp23r.124|C1|g is the same all the way, and the velocity changes.
+kp23r.125|A1|mgh = 10 × 9.8 × 5 = 490 J.
+kp23r.126|C2|The flux grows and falls in turn, and the induced current takes energy from the swing.
+kp23r.127|C1|His mass is fixed, so the speed of the lift decides ½mv².
+kp23r.129|R1|The electron beam moves over the surface, and the picture shows depth.
+kp23r.130|A1|v² = 20² + 2 × 2 × 100 = 800, so v = 28 m/s.
+kp23r.131|R1|They are joined by v = fλ.
+kp23r.132|R1|3 × 10⁸ m/s in free space.
+kp23r.133|R1|A vacancy in the K shell is filled from L.
+kp23r.134|A1|0.693 ÷ 1.28 × 10⁻⁵ = 54 000 s = 15 h (sodium-24).
+kp23r.135|A1|1/16 is four half-lives: 14 ÷ 4 = 7/2 min.
+kp23r.136|R1|In a shell the electron does not radiate.
+kp23r.137|C1|Here W is the work done by the system, so it is taken away.
+kp23r.138|R1|One turn = 360° = 2π rad.
+kp23r.139|R1|It is as large as the centripetal force.
+kp23r.141|R1|This is Newton's first law.
+kp23r.142|C1|Inertial frames move at constant velocity to each other, so they agree on acceleration.
+kp23r.143|R1|V = W/Q; one volt is one joule for each coulomb.
+kp23r.144|C1|A photon has no charge.
+kp23r.145|R1|E = mc² joins the two laws.
+kp23r.147|C1|The waves in front of the source are pressed together.
+kp23r.148|C1|Φ = BA cos θ, and cos 0° = 1.
+kp23r.149|C1|Speed uses distance, velocity uses displacement.
+kp23r.150|C1|Equal and opposite forces for the same time give equal and opposite changes of momentum.
+kp23r.151|R1|I = V/R: more voltage drives more current, and more resistance less.
+kp23r.152|R1|Generators work by this induction.
+kp23r.153|C1|It is negative because work must be done to bring the ship to infinity, where it is zero.
+kp23r.154|C1|Both feet are on one wire, so there is no difference of potential.
+kp23r.155|R1|C = ε₀εᵣA/d holds all three.
+kp23r.156|R1|The photon loses energy to an electron, so its wavelength grows.
+kp23r.157|C1|A coil that turns in a field gives a current that changes direction every half turn.
+kp23r.158|R1|It changes AC voltage up or down by the number of turns.
+kp23r.159|R1|Distance per unit time is speed.
+kp23r.161|R1|P = VI at every moment.
+kp23r.162|R1|It is measured in hertz.
+kp23r.163|R1|Smoothing comes afterwards, with a capacitor.
+kp23r.164|R1|It points along the radius to the centre.
+kp23r.165|C1|R = ρL/A, and ρ depends on material and temperature.
+kp23r.166|R1|1 F = 1 C/V. The henry is for inductance.
+kp23r.167|R1|1 V = 1 J/C, energy for each unit of charge.
+kp23r.168|R1|It is measured in J/K.
+kp23r.169|R1|Sound in air is an example.
+kp23r.170|A1|223.50 − 223.20 = 0.30 Hz.
+kp23r.171|R1|1 Wb = 1 T m²; the tesla is for the flux density.
+kp23r.172|C1|Cold air inside has less pressure, so the ball gets soft.
+kp23r.173|R1|Only a particle with no rest mass can move at the speed of light.
+kp23r.174|R1|Mass is the measure of inertia.
+kp23r.175|R1|Both are semiconductors: heat frees more carriers.
+kp23r.176|R1|Charge is in coulomb, current in ampere, resistance in ohm.
+kp23r.177|C1|One reads and then sleeps.
+kp23r.178|R1|"Look forward to" is a fixed phrase.
+kp23r.179|C1|"Had escaped" is the past perfect; "has" does not fit the plural "dogs".
+kp23r.180|C1|We tell somebody, without "to".
+kp23r.181|R1|"Would you like" is the polite offer.
+kp23r.182|R1|Promptly means without delay.
+kp23r.183|R1|"Police" takes a plural verb.
+kp23r.184|C1|Spoonfuls can be counted: how many.
+kp23r.185|R1|To spiff up is to make smart and tidy.
+kp23r.186|R1|Debris is broken pieces.
+kp23r.187|R1|Capital is the money put into a business.
+kp23r.188|R1|To bestow is to give as an honour.
+kp23r.189|C1|Two sentences need a joining word; "but" shows the contrast.
+kp23r.190|C1|Melting is the reason and eating quickly the result.
+kp23r.191|R1|Scissors has only a plural form.
+kp23r.192|C1|Verb, object, then place.
+kp23r.193|R1|"Caput" is Latin for head.
+kp23r.194|C1|Tickets are bought.
+kp23r.195|C1|The passage lists what he has done for cities and living standards.
+kp23r.196|C2|Every month has at least 28 days.
+kp23r.197|C1|Cats hunt mice, and lions hunt goats.
+kp23r.198|C1|Trained volunteers teach better, and more people learn to read.
+kp23r.199|A1|P stands between QR, QS, QT, QU, QV.
+kp23r.200|C1|People and companies both need help to change to other products.
