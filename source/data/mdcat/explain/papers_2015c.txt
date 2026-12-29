@@ -1,0 +1,188 @@
+kp15.1|R1|ADP is a carrier of energy that is made into ATP. NAD, NADP and FAD work with enzymes and carry hydrogen.
+kp15.2|R1|Carotenoids are the carotenes and xanthophylls. They absorb blue light, so they look yellow, orange, red or brown.
+kp15.3|R2|Two doses of the injected vaccine protect about 90% of children, and three doses nearly all.
+kp15.4|C2|NH₄Cl adds the common ion NH₄⁺, so less NH₄OH ionises. This pair makes a buffer.
+kp15.5|C2|O₂ has two single electrons in the π* orbitals. That is why liquid oxygen is drawn to a magnet.
+kp15.6|R1|A wax has one long alcohol with one OH group. Fats are esters of glycerol, which has three.
+kp15.7|A2|KE = ½mv², so the errors add as 5% + 2 × 6% = 17%.
+kp15.8|C2|Stress is force ÷ area, and the force on the wire is the weight. The others use mass.
+kp15.9|C2|A + B = A − B gives 2B = 0, so B is the zero vector.
+kp15.10|R1|To extol is to praise highly. To censure is to blame.
+kp15.12|R1|The electrons go from photosystem II to plastoquinone, then to the cytochrome complex and plastocyanin.
+kp15.13|R1|Flowers of dicots have their parts in fives, or in fours. Monocots have them in threes.
+kp15.14|R1|Plants need much phosphorus for nucleic acids and ATP. Zinc, iron and iodine are trace elements.
+kp15.15|C1|x is sodium with one outer electron and y fluorine with one place free. They form NaF, one to one.
+kp15.16|C2|HCO₃⁻ can lose H⁺ and become CO₃²⁻, or gain H⁺ and become H₂CO₃. The others have no hydrogen to give.
+kp15.17|C2|Reflection from a crystal in fixed directions is a wave effect. Davisson and Germer saw it with electrons in 1927.
+kp15.18|A2|(kg m/s)² ÷ kg = kg m²/s² = joule. Note that P²/2m is the kinetic energy.
+kp15.19|C2|Action and reaction last for the same time, so the two changes of momentum are equal and opposite.
+kp15.20|A1|To lie, lay, lain is to rest; its -ing form is lying. “Laying” needs an object.
+kp15.21|R1|Coelenterates have only two cell layers with jelly between them.
+kp15.22|C2|Earthworms and leeches carry both sexes in one body. The other groups mostly have separate sexes.
+kp15.23|R2|Sprayed gibberellin makes seedless grapes grow larger and hang more loosely.
+kp15.24|R1|Two to ten sugar units make an oligosaccharide, more than ten a polysaccharide.
+kp15.25|C2|In A = εcl the value of ε depends on the dissolved substance and on the wavelength.
+kp15.26|C1|E = −13.6/n² eV, so the levels crowd together towards the top.
+kp15.27|C1|At constant velocity the drag equals the weight of 800 N, and nothing is left over.
+kp15.28|C2|Both fall with the same g, so one has no acceleration as seen from the other.
+kp15.29|C2|A changing speed adds tangential and angular acceleration to the centripetal one.
+kp15.30|A2|A reported question has the normal word order, and the present perfect becomes the past perfect.
+kp15.31|R1|ATP and NADPH are made in the grana and used in the stroma for the Calvin cycle.
+kp15.32|R1|Parietal cells beside them give the HCl that turns pepsinogen into pepsin.
+kp15.33|R1|Haemoglobin carries about 97%; the other 3% is dissolved in the plasma.
+kp15.34|R1|Planck’s relation; with ν = c/λ it also reads E = hc/λ.
+kp15.35|C1|An acid and an alcohol give an ester and water. Here it is ethyl acetate.
+kp15.36|C1|Number from the end nearer the double bond: C=C at 1 and CH₃ on carbon 4.
+kp15.37|A1|K.E = ½mv² and v = P/m, so K.E = P²/2m.
+kp15.38|C1|It tells how hard a body is to turn: τ = Iα, just as F = ma.
+kp15.39|R2|Experiments find the two equal to better than one part in a million million.
+kp15.40|A1|The past of throw is threw. Thrown is the participle and needs has or was.
+kp15.41|A1|By the textbook count one NADH gives 3 ATP: 6 × 3 = 18.
+kp15.42|R2|Rhizobium fixes nitrogen in root nodules of legumes. E. coli belongs to the gamma group.
+kp15.43|C1|The bacteria get food and shelter and give vitamins such as K, so both gain.
+kp15.44|C2|Three chlorine atoms pull electrons away and leave the O–H bond weakest.
+kp15.45|C2|The carbons are sp³ and would like 109.5°, but a triangle forces 60°. The strain makes the ring reactive.
+kp15.46|C2|One carbon carries an –OH and an –OR group. It forms from an aldehyde and one alcohol molecule.
+kp15.47|A2|mg = mv²/R gives v = √(gR), about 7.9 km/s.
+kp15.48|R1|With no heat flowing, work is done at the cost of the internal energy, so the temperature can still change.
+kp15.49|C2|v = √(γP/ρ). Pressure and density rise together, so at one temperature the speed is the same.
+kp15.50|A1|“Will ruin” becomes “will be ruined”.
+kp15.51|R2|Their shells changed quickly with time, so the kinds found in a rock tell its age. Oil companies use them.
+kp15.52|R1|Pr absorbs 660 nm and turns into Pfr, which absorbs far-red light of 730 nm.
+kp15.53|R1|Their spores sit on a club-shaped basidium. Mushrooms belong here.
+kp15.54|C2|The basic amino group takes H⁺ from the acid and becomes –NH₃⁺, which dissolves. The other groups are acidic.
+kp15.55|A1|5 moles of water hold 10 moles of H atoms: 10 × 6.023 × 10²³.
+kp15.56|R1|The electron may stay only in orbits whose angular momentum is a whole number times h/2π.
+kp15.57|C1|Light reflected from the top and the bottom of the film meets and strengthens some colours, as on a soap bubble.
+kp15.58|C2|PV is constant only when the temperature is. In an adiabatic expansion the gas cools.
+kp15.59|C2|The temperature is constant, so ΔU = 0 and all the heat becomes work.
+kp15.60|R1|“Since” marks the starting point, last night. “For” goes with a length of time.
+kp15.61|R2|Trichonympha lives in the gut of the termite and digests the cellulose. It is a case of mutualism.
+kp15.63|R2|A cold treatment lets winter wheat be sown in spring and still flower.
+kp15.64|R2|In a strong magnet the spinning nuclei turn over when they absorb radio waves. MRI uses the same effect.
+kp15.65|R1|Zn–Hg and HCl turn C=O into CH₂. Wolff–Kishner does the same in a base, with hydrazine.
+kp15.66|A1|4 ÷ 40 = 0.1 mole in 0.25 dm³ = 0.4 M.
+kp15.67|C3|In a reversible one the entropy stays the same, in an irreversible one it grows. It never falls.
+kp15.68|C2|The voltage stays the same and the capacitance is halved. E = ½CV², so half the energy is left.
+kp15.69|R1|The minus sign shows that the field points towards falling potential. Our copy has only three options.
+kp15.70|R1|The two poles of the Earth are as far apart as possible, so it means completely different.
+kp15.71|C2|One phosphate joins carbon 3′ of a sugar to carbon 5′ of the next, and so links the nucleotides.
+kp15.72|R1|Polyuria is much urine and polyphagia great hunger. All three are signs of diabetes.
+kp15.73|R2|The blastocyst begins to sink into the wall about 6 to 7 days after fertilisation and finishes in the second week.
+kp15.74|C2|Tin has two bonds and one lone pair, so the molecule is bent.
+kp15.76|R1|Strontium gives crimson, calcium brick red, sodium yellow and potassium lilac.
+kp15.77|C2|1 V = 1 J/C, so J/(C m) = V/m, and that equals N/C.
+kp15.78|C2|A closed surface inside the shell holds no charge, so by Gauss’s law E = 0. Outside it acts like a point charge.
+kp15.79|C1|It is the energy stored in each cubic metre of the field.
+kp15.80|R1|Adversely means in a harmful way. The rich feel a rise in price less.
+kp15.81|C1|The female gametophyte is only an embryo sac of 7 cells, the male one a pollen grain. In mosses it is the main plant.
+kp15.82|R3|Textbooks give a range up to 26 weeks, about six months; most cases show within 6 to 7 weeks.
+kp15.83|R2|Bone is densest at about 30. Then more is lost than built, faster in women after menopause.
+kp15.84|C2|The large iodide ion holds its outer electrons loosely and gives them up most easily.
+kp15.85|C1|One 4s electron fills the 3d subshell, because a full one is more stable. Chromium does something similar.
+kp15.86|C3|BOD is the oxygen that microbes use to break down waste, so a high value shows many of them. The germs themselves are counted in cultures.
+kp15.87|C2|v = μE: a stronger field pushes the electrons faster. In ohmic conductors μ is constant.
+kp15.88|C1|A charge that returns to its starting point has gained no energy. Kirchhoff’s first rule rests on the conservation of charge.
+kp15.89|A1|Out: 5 + 2 = 7 A. In: 4 A. So 3 A more must flow in.
+kp15.90|A2|A wish becomes “prayed that”, and “may” becomes “might”.
+kp15.91|R2|At rest the brain receives about 750 ml of blood a minute, some 15% of the output of the heart. Our copy said pressure and mm; both are put right.
+kp15.92|R1|It uses oxygen and gives off CO₂ but makes no ATP. So it lowers the yield of C₃ plants.
+kp15.93|R1|Of every six PGAL molecules five go to remake RuBP, which can then take up new CO₂.
+kp15.94|R1|Sucrose is one glucose joined to one fructose. The enzyme is sucrase or invertase.
+kp15.95|C2|To find it one must know how much of each was taken. The equation alone does not tell.
+kp15.96|A2|V = nRT/P: 2 ÷ 4 = ½.
+kp15.97|A1|Four in parallel make 20 ÷ 4 = 5 Ω. I = 20 ÷ 5 = 4 A.
+kp15.98|C2|It moves straight against the field, at 180°, and sin 180° = 0.
+kp15.99|A2|Shunt = IgRg/(I − Ig) = 0.01 × 5 ÷ 0.19 = 0.26 Ω, near 0.25, in parallel.
+kp15.101|R1|It compares the blood’s temperature with 37 °C and starts sweating or shivering.
+kp15.102|R1|They are numbers V, VII, IX and X. Three pairs are only sensory and five only motor.
+kp15.103|R1|S units measure how fast a particle sinks, so they do not simply add up. Bacteria have 70S from 50S and 30S.
+kp15.105|R1|The products are an alcohol and the potassium salt of the acid. With fats this makes soap.
+kp15.106|C2|Heating favours the side that takes in heat, so here the salt comes out of solution.
+kp15.107|C1|The forces on the two wires are equal and opposite, even though the currents differ.
+kp15.108|C2|A magnetic field acts only on a moving charge. An electric field would act on it at rest too.
+kp15.109|C2|The part of the velocity along the field carries it forward while the other part turns it in a circle.
+kp15.110|A3|After “insist that” comes the plain form “he change”. The others break this pattern.
+kp15.111|R1|For E. coli it is about 20 minutes under good conditions.
+kp15.112|C1|The bacteria multiply fastest then and their number and poisons rise.
+kp15.113|C2|Endotoxins are part of the outer wall of Gram-negative bacteria and come free when the cells die and break up.
+kp15.114|A2|πV = nRT with n = mass/M; if C is the mass per volume, π = CRT/M.
+kp15.115|R2|It is mild and works with urine, and the colour from green to brick red shows how much sugar there is.
+kp15.116|C2|At 140 °C with much ethanol two molecules join to an ether. At 170 °C ethene forms.
+kp15.117|C2|The induced current opposes the motion. The work done against this force is the electrical energy.
+kp15.118|A1|60% of 20 W = 12 W.
+kp15.119|A2|L = μ₀n²Al with n = N/l, which gives μ₀N²A/l.
+kp15.121|R1|The kelps are the largest and can be 60 m long. The word should read protist.
+kp15.122|R2|Tertiary mycelium is organised tissue of the dikaryotic hyphae. The mushroom we see is a basidiocarp.
+kp15.123|R1|Plasmodium belongs to this group; all its members are parasites with an apical complex.
+kp15.126|C2|The C–I bond is the weakest and breaks first; C–F hardly breaks at all.
+kp15.127|A1|100π = 2πf, so f = 50 Hz.
+kp15.128|A2|L is proportional to N². With four times the turns it is 16 times as large. Our copy showed “μL” in place of 16L and no marked answer.
+kp15.129|C1|Each silicon atom shares four electron pairs with its neighbours.
+kp15.130|A1|Present simple passive: are not washed.
+kp15.131|R2|Heavy use can lead to a loss of touch with reality, above all in young people. Euphoria is the short first effect.
+kp15.132|C1|The thin outer wall stretches and the thick inner wall does not, so the swollen cells bend apart.
+kp15.134|C1|Ethylenediamine has two N atoms that each give a lone pair to the same metal ion. The formula was damaged in our copy and is put right.
+kp15.135|C1|NH₃ has a lone pair that takes up H⁺. BF₃ has none and accepts electrons instead.
+kp15.136|C1|A weak acid has a strong conjugate base. The other three are strong acids.
+kp15.137|C2|The domains do not turn back fully when the field is taken away, so the magnetism lags behind.
+kp15.138|A1|Shear stress F/A divided by the shear strain θ.
+kp15.139|R1|In p-type the holes are the majority. A few electrons are set free by heat.
+kp15.140|R2|A full bag strains at its seams. So the inns are too full.
+kp15.141|R2|It resembles the bipinnaria of starfish, which links hemichordates with echinoderms.
+kp15.142|R3|The green or antennal glands of crustaceans are changed nephridia. Malpighian tubules belong to insects.
+kp15.143|R1|Magnesium is part of chlorophyll and plants need much of it.
+kp15.144|C2|Methods such as NMR and mass spectrometry are quick and need little sample, but the machines are complex.
+kp15.145|C1|All the light passes through, so the sample absorbs none at that wavelength.
+kp15.146|A2|[OH⁻] = 10⁻³, so pOH = 3 and pH = 14 − 3 = 11.
+kp15.147|C2|Both currents still flow, but in opposite directions and equal, so the net current is zero.
+kp15.148|A1|β⁻ decay raises Z by 1 and leaves A the same. So the parent has Z = 47 and A = 111.
+kp15.150|A1|Beside means next to. Besides, with an s, means in addition to.
+kp15.151|R1|The sunken pores hold damp air and lose less water.
+kp15.152|C3|A salamander is an amphibian and takes its warmth from outside. Great white sharks warm their muscles, and flying insects warm up by shivering.
+kp15.153|C2|The chorion comes mainly from the trophoblast, the outer layer of the blastocyst.
+kp15.154|C2|A weak base with its salt makes a basic buffer. The first formula should be NH₄OH and is put right.
+kp15.155|C1|Wherever there is a π bond its electrons can jump to the π* level.
+kp15.156|C1|Alkenes with one double bond are CnH2n. C₅H₈ is an alkyne or diene, C₄H₁₀ an alkane.
+kp15.157|C1|Diffraction is a property of waves only. The photoelectric effect shows the particle side of light.
+kp15.158|A3|r = mv/(qB). With v and B fixed, one radius means one value of e/m.
+kp15.159|R3|It is the time shown by a clock that is present at both events. All other observers measure a longer time.
+kp15.160|A2|An exclamation is reported with “exclaimed that” and as a statement with “very”.
+kp15.161|R1|Cytokinins keep leaves green longer. Abscisic acid does the opposite. The option should read cytokinin.
+kp15.162|R1|Plants need them in large amounts, more than about 1000 mg in a kilogram of dry matter.
+kp15.163|R2|It has a small ring of RNA like a viroid, but needs the hepatitis B virus for its coat.
+kp15.164|R1|The cathode is lead dioxide, PbO₂; the anode is spongy lead. Both turn into PbSO₄ on discharge.
+kp15.165|A1|2(+1) + 2x = 0, so x = −1 for each carbon of the C₂²⁻ ion.
+kp15.166|C2|Nuclei with even numbers of both protons and neutrons have spin 0. ¹⁵N has 7 and 8.
+kp15.167|C1|p = h/λ, and X-rays have the shortest wavelength here.
+kp15.169|R1|The same energy was set free when the nucleus formed.
+kp15.170|A3|“Is” shows that fish is treated as an uncountable thing here, so “much” fits. With “are” it would be many.
+kp15.171|C1|All chordates are deuterostomes. Mytilus is a mollusc and Chaetopterus an annelid.
+kp15.172|R1|They are larger than mitochondria and can be seen with a light microscope.
+kp15.173|R1|It makes small and large spores, a first step towards the seed.
+kp15.174|R1|Cresol is methylphenol. It has three forms: ortho, meta and para.
+kp15.175|C1|A greater charge raises it, shielding lowers it, and full or half-full subshells raise it.
+kp15.176|A2|For n = 3 the largest l is 2, so m can be −2, −1, 0, +1 or +2: five values. The key said 3.
+kp15.177|C2|They have too many neutrons. So they throw some out and turn others into protons by β decay.
+kp15.178|R1|Four hydrogen nuclei join to one helium nucleus, and about 0.7% of the mass becomes energy.
+kp15.179|R1|A proton is uud and a neutron udd. Mesons are a quark and an antiquark.
+kp15.180|A2|“As far as I know” marks the limit of one’s knowledge. “As long as” speaks of time or a condition.
+kp15.181|R1|18.5 to 24.9 is normal and 30 or more is obesity.
+kp15.182|R3|At rest it is about 500 ml. In exercise the skin gets more so that the body can lose heat.
+kp15.183|R1|Adenine and thymine have two, so DNA rich in G and C melts at a higher temperature.
+kp15.184|C1|Chromium(VI) readily takes electrons and becomes Cr³⁺; the colour turns from orange to green.
+kp15.185|A2|Lead oxide is amphoteric. This is the only equation here with equal atoms and charges on both sides.
+kp15.186|A1|λ = c/f = 3 × 10⁸ ÷ 6 × 10¹⁴ = 5 × 10⁻⁷ m = 500 nm.
+kp15.187|A2|Volume per second = πr²v = 3.14 × (0.015)² × 7 = 4.9 × 10⁻³ m³/s.
+kp15.188|A1|A₁v₁ = A₂v₂, so v₁/v₂ = A₂/A₁.
+kp15.189|C1|The equation of continuity asks for more speed, and Bernoulli’s equation then gives less pressure.
+kp15.190|A2|The thing asked for becomes the subject: Will your bicycle be given?
+kp15.191|R3|It works in the small intestine, where the medium is nearly neutral.
+kp15.192|R2|From inside: plasma membrane, vitelline membrane (zona pellucida) and the follicle cells of the corona radiata.
+kp15.193|R2|In the normal code UGA is a stop signal. Mitochondria have a few such differences.
+kp15.194|R1|This is the Balmer series. Jumps to n = 1 give ultraviolet and to n = 3 infrared.
+kp15.195|A2|Cr³⁺ with one Cl⁻ inside leaves a charge of 2+, so two Cl⁻ ions stand outside.
+kp15.196|R1|Brass is copper with zinc.
+kp15.197|A1|v = √(2gh) = √(2 × 9.8 × 30) = 24 m/s, the speed of a body that falls 30 m.
+kp15.198|A1|K.E = mgh = 6 × 9.8 × 60 = 3528 J.
+kp15.199|A1|h = ½gt² = 0.5 × 9.8 × 0.25 = 1.2 m; 1.3 m is the nearest.

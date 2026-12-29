@@ -1,0 +1,84 @@
+is15.19|R3|A dissipated person wastes himself in drinking and pleasure, so he is degenerate.
+is15.20|R3|As a verb, to countenance is to allow or approve of. As a noun it is the face.
+is15.21|A3|γ = 1/√(1 − 0.95²) = 3.2, so the period is 3.0 × 3.2 = 9.6 s.
+is15.22|A2|m = m₀/√(1 − 0.8²) = m₀/0.6 = 1.67 m₀.
+is15.23|R1|Hertz noticed it in 1887 and Einstein explained it in 1905 with photons.
+is15.24|R1|These are Einstein’s two postulates of 1905. The theory covers only frames without acceleration.
+is15.25|A1|E = 1240 eV nm ÷ λ = 1240 ÷ 1240 = 1.0 eV.
+is15.26|R1|The electron has the same charge with a minus sign, but only 1/1836 of the mass.
+is15.27|R1|Isotopes have the same number of protons. Helium has two, so helium-3 and helium-4 fit.
+is15.28|R1|After two half-lives a quarter is left, after three an eighth.
+is15.29|C1|Part of the energy is lost as heat, so the light given out has a lower frequency. Fluorescent lamps turn ultraviolet into visible light.
+is15.30|R1|Neutrons set free in fission can split more nuclei, a chain reaction. Fusion joins light nuclei.
+is15.31|C2|Slow and fast name the neutrons that keep the reaction going. A thermal reactor is the same as a slow one, so the pair is slow and fast.
+is15.32|A2|K.E = 3/2 kT = 1.5 × 1.38 × 10⁻²³ × 300 = 6.21 × 10⁻²¹ J.
+is15.33|R1|One digit other than zero stands before the decimal point, as in 3.0 × 10⁸.
+is15.34|A1|F = ma = 1500 × (15 − 20) ÷ 3 = −2500 N = −2.5 kN. Our copy printed N in place of kN in the options.
+is15.35|C1|At low speed it follows Stokes’ law, F = 6πηrv.
+is15.36|R1|It shows best when the opening is about as wide as the wavelength.
+is15.37|A3|Third dark fringe: y = 2.5 λL/d. λ = 0.059 × 0.25 ÷ (2.5 × 100) = 5.9 × 10⁻⁵ cm = 590 nm.
+is15.38|R1|Magnifying power and angular magnification are two names for this ratio.
+is15.39|R1|Sound in air is one. In transverse waves, like light, the vibration is across the path.
+is15.40|A2|f₁ = v/2l = 340 ÷ 2 = 170 Hz. An open pipe has all the harmonics: 340 and 510 Hz.
+is15.41|C1|A crest meets a trough. For a path difference of whole wavelengths they strengthen each other.
+is15.42|A2|Area = π(6 × 10⁻³)² = 1.13 × 10⁻⁴ m². Stress = 10⁴ ÷ 1.13 × 10⁻⁴ = 88.5 MPa.
+is15.43|R1|All three belong to the kinetic theory. Real gases depart from it at high pressure and low temperature.
+is15.44|A2|η = 1 − 350/700 = 50%. Temperatures must be in kelvin.
+is15.45|R1|All natural processes are of this kind, for example friction and mixing. In them entropy grows.
+is15.46|C1|Each has only two states, which can be written as 0 and 1.
+is15.47|A1|I = V/R = 1.8 ÷ 5.0 = 0.36 A.
+is15.48|A2|α = (Rₜ − R₀)/(R₀t) = 10 ÷ (10 × 273) = 3.66 × 10⁻³ K⁻¹.
+is15.49|A2|Rs = IgRg/(I − Ig) = 0.002 × 50 ÷ 9.998 = 0.01 Ω.
+is15.50|A2|r = mv/eB = 9.1 × 10⁻³¹ × 2 × 10⁷ ÷ (1.6 × 10⁻¹⁹ × 1.2 × 10⁻³) = 9.4 × 10⁻² m.
+is15.51|C2|V is lithium and Y sodium. Down Group I the metallic bond gets weaker and the melting point falls.
+is15.52|C2|Li 1, Be 2, B 3, C 4 and then N 3, O 2, F 1, Ne 0: the usual number of bonds. The other properties only rise or stay the same.
+is15.53|R1|They form between the C=O of one amino acid and the N–H of the fourth one after it.
+is15.54|A3|The salt is MSO₄·7H₂O. The part without M weighs 96 + 126 = 222. M ÷ (M + 222) = 0.0987 gives M = 24.3, magnesium.
+is15.55|A3|Dry pressure = 800 − 21 = 779 mm. V = 100 × 779/760 × 273/296 = 94.5 c.c.
+is15.56|A2|Molality = (Y/M) ÷ 0.25 = 4Y/M. Times Kb this gives 4KbY/M.
+is15.57|A2|290 = 0.65 P + 0.35 × 210 (Raoult’s law), so P = 216.5 ÷ 0.65 = 333.1 mm for pure ethanol.
+is15.58|C3|The second reaction is the first one reversed and halved. So K₂ = 1/√K₁, and K₁ = 1/K₂².
+is15.60|C2|The lone pair of chlorine spreads into the C=C bond, and the sp² carbon holds the bond pair closer. So the C–Cl bond is short and strong.
+is15.61|A3|Carbon 3 carries H, CH₃, C₂H₅ and CH=CH₂, four different groups. After hydrogenation two of them are C₂H₅.
+is15.62|C2|Any two alcohol molecules can join, like with like or one of each. So three ethers form.
+is15.63|C3|Three –CN groups draw electrons strongly, so this phenol is acid enough to free CO₂ from NaHCO₃.
+is15.64|C2|The iodoform test needs a CH₃–CO group. Of these only acetone has it.
+is15.65|C2|Large alkyl groups crowd the C=O carbon and also give it electrons. The aldehyde has least of both.
+is15.66|R3|The silver salt loses CO₂, and the product has one carbon less than the acid.
+is15.67|C3|NaBH₄ is mild: it reduces aldehydes and ketones but not esters. LiAlH₄ reduces esters too.
+is15.68|R2|MgO melts at about 2850 °C, carries heat well and does not conduct electricity.
+is15.69|R1|Carbohydrates, lipids, proteins and nucleic acids.
+is15.70|R1|When a chain is folded into its working shape it is called a protein.
+is15.71|R1|The name means “hydrates of carbon”. Glucose is C₆(H₂O)₆.
+is15.72|R1|They dissolve in ether or chloroform but not in water, though their structures differ much.
+is15.73|C1|CO₂ and water make carbonic acid. The lower pH harms corals and shellfish.
+is15.74|A3|Useful power = 12 W. One photon has hc/λ = 1.33 × 10⁻¹⁹ J. 12 ÷ 1.33 × 10⁻¹⁹ = 9 × 10¹⁹ each second.
+is15.75|C3|N₂ loses a bonding electron (3 to 2.5). O₂ loses an antibonding one (2 to 2.5).
+is15.76|C2|The first electron is taken in with release of energy, but the second is pushed away by O⁻. In all, energy is absorbed.
+is15.77|C2|Half the amount gives half the heat, but it also has only half the water to warm.
+is15.79|C2|Single electrons: Cr³⁺ 3, Fe²⁺ 4, Cu²⁺ 1, Zn²⁺ 0.
+is15.80|A3|ΔS = nF × ΔE/ΔT = 2 × 96 500 × 0.02 ÷ 10 = 386 J K⁻¹.
+is15.81|A3|Rate = k[A₂][B] with k = 0.012. At 0.02 and 0.01 M, A₂ goes at 2.4 × 10⁻⁶, and AB forms twice as fast.
+is15.82|C3|SN2 wants a strong nucleophile and a group that leaves easily. CN⁻ and tosylate are just that; OH⁻ leaves badly.
+is15.83|C3|This is Hofmann elimination. The big –N(CH₃)₃⁺ group leads to the alkene with fewer groups on the double bond.
+is15.84|C2|Below its pI of 9.74 it is positive, so at pH 3 and 7. Above it, at pH 11, it is negative. Lysine is an example.
+is15.85|C1|They turn away from water into the inside, which helps the protein to fold.
+is15.86|C1|The picture is not in our copy. Starch is first digested in the mouth by salivary amylase.
+is15.87|C2|The picture is not in our copy. The gall bladder stores and thickens bile, which the liver makes.
+is15.88|C2|The picture is not in our copy. The key points to the part of the bowel that draws the water back from the food.
+is15.89|C2|Step 1 uses ATP. Step 2 gives four and step 5 many through the respiratory chain; lactate gives none.
+is15.90|C1|ADH from the posterior pituitary opens water channels in the collecting ducts, and the urine gets concentrated.
+is15.91|C2|Glucose is taken back by active transport. With less ATP part of it stays in the urine.
+is15.92|R1|All of it is normally taken back there, together with amino acids and most of the salt.
+is15.93|C3|A shared gene pool belongs to a population, not a community. Statements III and IV are part of the meaning of a community.
+is15.94|R1|A reflex needs no decision of the brain, so it is very quick.
+is15.95|R1|It makes up about 70 to 90% of a living cell.
+is15.96|R1|LH comes from the anterior pituitary. hCG of the placenta does a similar job.
+is15.97|C1|A transmitter such as acetylcholine crosses the gap and starts a new impulse in Y.
+is15.98|R2|The pancreas makes insulin and glucagon. The uterus counts through the hormones of its lining and placenta.
+is15.99|R1|FSH makes the follicle grow, and its cells give oestrogen, which in turn holds FSH back.
+is15.100|R1|Meiosis halves the number of chromosomes from 46 to 23.
+is15.101|R1|Under the microscope they show light and dark bands. Smooth muscle is in the walls of the organs.
+is15.102|C2|All three statements are true: tendons join the periosteum, and its inner cells form new bone.
+is15.103|R1|Parathormone raises the calcium in the blood and calcitonin lowers it.
+is15.104|C2|The thin filaments slide between the thick ones. The filaments themselves do not get shorter.

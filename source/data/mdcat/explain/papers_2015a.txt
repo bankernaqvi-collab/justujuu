@@ -1,0 +1,192 @@
+si15.1|A2|“If” with the present simple, then “will have”, is the normal first conditional. Nothing needs changing except the needless capital in “Watch”.
+si15.2|A1|The infinitive needs “to”: stopped to take up. “Too” means “also” or “more than enough”.
+si15.3|R1|Someone relieved is free of worry, so relaxed is nearest. Worried, anxious and alarmed are opposites.
+si15.4|R1|Brutal means savagely cruel. Kind and tender are its opposites.
+si15.5|R1|To convict is to find guilty; to acquit is to declare not guilty.
+si15.6|R1|Amused means pleased by something funny. Annoyed is the opposite; the other three are near in meaning.
+si15.7|C3|The passage says such changes did not surprise anyone, because wonders seemed to happen every day. The first option comes nearest to that: people took no special notice.
+si15.8|C3|The line speaks of a deep change into something new. The passage gives the seed that becomes a plant and other everyday changes as examples, so both A and B fit.
+si15.9|A1|“Every day” calls for the present simple, and a singular subject takes “delivers”.
+si15.10|R1|A container and its contents are joined by “of”: a cup of tea, a glass of water.
+si15.11|A2|Momentum before: 2 × 6 − 3 × 4 = 0. If the bigger ball moves back at 3 m/s it has 9 kg m/s, so the smaller one has 9 ÷ 2 = 4.5 m/s the other way.
+si15.12|A2|R = v² sin 2θ ÷ g = 900 × sin 60° ÷ 9.8 = 79.5 m, about 80 m.
+si15.13|A1|F = mv²/r = 1000 × 10² ÷ 10 = 1.0 × 10⁴ N. Friction from the road supplies it.
+si15.14|C2|In spin the axis passes through the body itself (the Earth’s day, a flywheel). In orbital motion the axis is outside it (planets, the camel).
+si15.15|A2|F = Gm₁m₂/r² = 6.673 × 10⁻¹¹ × 25 ÷ 0.33² = 1.5 × 10⁻⁸ N.
+si15.16|A2|P = mgh/t = 70 × 9.8 × 4.5 ÷ 4 = 772 W, that is 7.7 × 10² W.
+si15.17|A1|Work done = 5 N × 1 m = 5 J. The crate starts from rest, so without friction all of it becomes kinetic energy.
+si15.18|C1|W = Fd cos θ: cos 0° = +1, cos 180° = −1 and cos 90° = 0.
+si15.19|A2|90 km/h = 25 m/s. For a source moving away f′ = f × v/(v + u) = 1000 × 340 ÷ 365 = 931.5 Hz.
+si15.20|A2|l = gT²/4π² = 9.8 × 16 ÷ 39.5 = 3.97 m.
+si15.21|R1|Bragg’s law gives the angles at which X-rays reflected from layers of a crystal a distance d apart strengthen each other.
+si15.22|A3|Objective: 1/q = 1/10 − 1/10.5, so q = 210 mm. For an image at 250 mm the eyepiece needs its object 22.7 mm away. Together 232.7 mm.
+si15.23|A2|Work done by the gas = PΔV = 8000 × 0.10 × 0.04 = 32 J. ΔU = 42 − 32 = 10 J.
+si15.24|A1|Energy = qV = 2 × 1.6 × 10⁻¹⁹ × 3.0 = 9.6 × 10⁻¹⁹ J, the same as 6 eV.
+si15.25|R1|A Gaussian surface is an imagined closed surface. By Gauss’s law the flux through it is Q/ε₀.
+si15.26|A2|In series both hold the same charge, so the smaller capacitor takes more voltage: 180 × 12/18 = 120 V and 180 × 6/18 = 60 V.
+si15.27|A2|R = 1.5 ÷ 0.75 = 2 Ω. ρ = RA/L = 2 × 2.5 × 10⁻⁷ ÷ 5 = 1.0 × 10⁻⁷ Ω m. The minus signs of the powers were lost in our copy and are put back.
+si15.28|A2|I = 1.8 ÷ 5.0 = 0.36 A. The lost 0.4 V falls inside the battery: r = 0.4 ÷ 0.36 = 1.11 Ω.
+si15.29|A2|F = BIL sin θ = 0.30 × 10 × 0.20 × 0.642 = 0.39 N.
+si15.30|A1|L = emf ÷ (ΔI/Δt) = 400 ÷ (10 ÷ 0.5) = 20 H.
+si15.31|R2|The meter bridge and the post office box both work on the Wheatstone principle; an ohmmeter reads resistance directly.
+si15.32|A1|β = Ic/Ib = 10 × 10⁻³ ÷ 40 × 10⁻⁶ = 250. Our copy had no marked answer; this one is worked out.
+si15.33|A2|λ = h/mv = 6.63 × 10⁻³⁴ ÷ (5 × 10⁻⁶ × 8) = 1.66 × 10⁻²⁹ m, far too short ever to be noticed.
+si15.34|R1|Wilhelm Roentgen discovered them in 1895. He himself called them X-rays because their nature was unknown.
+si15.35|R1|The missing mass has become binding energy, E = Δmc².
+si15.36|R1|Gamma rays come from the nucleus. X-rays come from the electrons outside it.
+si15.37|R1|The triple point of water was fixed at 273.16 K, so one kelvin was 1/273.16 of it. Since 2019 the kelvin is defined through the Boltzmann constant.
+si15.38|A2|The angle between them is 30°: R = √(10² + 20² + 2 × 10 × 20 × cos 30°) = √846 = 29 N.
+si15.39|A3|“ka” should read g: a golf ball of 0.1 kg. v₁ = (0.1 − 8)/8.1 × 20 = −19.5 m/s and v₂ = 0.2/8.1 × 20 = 0.5 m/s. Our copy had no marked answer; this one is worked out.
+si15.40|A2|a = (m₁ − m₂)g/(m₁ + m₂) = 0.2 × 9.8 ÷ 9.8 = 0.2 m/s².
+si15.42|C2|The smaller the atom, the shorter and stronger its bond with carbon. D has the highest bond energy, 485 kJ/mol.
+si15.43|C2|The –COOH group has the highest priority in naming, so the name ends in -oic acid. The –OH, –Cl and ether parts become prefixes.
+si15.44|C3|NO₂ sends the next group to its meta position and Br to its para position. Here both point to the same carbon, number 5.
+si15.46|C2|HBr breaks the bond between oxygen and the alkyl group. The bond of oxygen with the ring has some double-bond character and stays, so phenol forms.
+si15.47|R2|Marsh gas is methane. Steam and methane over hot nickel give most of the world’s hydrogen.
+si15.48|C1|A hydrogen atom has one electron. Without it only the proton, H⁺, is left.
+si15.49|C1|Down Group I the metals become more electropositive, so the OH⁻ comes off more easily. Rb is the lowest of these four.
+si15.50|R2|Chlorine does not combine directly with oxygen; its oxides are made in other ways and break up easily. P, Na and S all burn in oxygen.
+si15.51|R2|All four are true. Because pure ethyne under pressure can explode, it is stored dissolved in acetone.
+si15.53|R1|NH₃ has no charge and gives a lone pair, so it is a neutral ligand. As a ligand its name is ammine.
+si15.54|C2|N₂ has a triple bond (sp), the nitrate ion is planar with three σ bonds (sp²), and NH₄⁺ is tetrahedral (sp³). The formulas were damaged in our copy and are put right here.
+si15.55|C2|BF₃ is planar, so its dipoles cancel: zero. In NH₃ the lone pair and the bond dipoles add up; in NF₃ they work against each other.
+si15.56|R1|Tetragonal: two sides equal, the third different, all angles 90°. In a cubic cell all three sides are equal.
+si15.57|C2|A water molecule has two H atoms and two lone pairs and can take part in four hydrogen bonds. HF has one H atom and averages two.
+si15.58|C2|The Lyman, Balmer and other series are separate. Within each the lines crowd together and fade towards the series limit.
+si15.59|C2|It depends on the conditions: ethene at about 170 °C, ether at 140 °C with excess alcohol, and ethyl sulphates in the cold or on distillation.
+si15.60|C2|Sulphates of Group II become less soluble going down, and SrSO₄ lies between CaSO₄ and BaSO₄. The carbonate is insoluble, and the nitrate gives the oxide on heating.
+si15.61|C2|A solid separates when the product of the ion concentrations passes its Ksp. Mg(OH)₂ has a much smaller Ksp than Ca(OH)₂, so it comes out first.
+si15.62|C2|The methyl group sends new groups to the ortho and para positions, so 2-bromotoluene and 4-bromotoluene form. Light, not a catalyst, would put Br on the CH₃ group.
+si15.63|A3|E = hc/λ = 6.626 × 10⁻³⁴ × 3 × 10⁸ ÷ 3664 × 10⁻¹⁰ = 5.4 × 10⁻¹⁹ J from n = 2. From n = 1 it takes four times as much: 21.7 × 10⁻¹⁹ J. Our copy had no marked answer; this one is worked out.
+si15.64|R1|N≡N is among the strongest bonds known, about 946 kJ/mol. That is why nitrogen reacts so little.
+si15.65|R2|Ksp of BaSO₄ is about 1 × 10⁻¹⁰, so a litre of water dissolves only some 10⁻⁵ mole.
+si15.66|A1|1.6 g is 0.1 mole of CH₄. Each molecule has 6 + 4 = 10 electrons, so there is 1 mole of electrons.
+si15.67|A1|Moles of CO₂ = 0.2 × 0.1 = 0.02. Volume at STP = 0.02 × 22.4 = 0.448 litre.
+si15.69|C2|n = 2 and l = 1 is the 2p subshell. By Hund’s rule its three electrons have the same spin, so all three count.
+si15.70|C2|Δx · Δp ≥ h/4π. If Δx is zero, Δp must be infinite.
+si15.71|C2|1 is the large vacuole (plant), 2 lysosomes (animal), 3 mitochondria, 4 ER and 5 chromosomes. The last three are in both.
+si15.72|A2|T in strand 2 pairs with A in strand 1, so A = 8. Strand 1 has 30 bases: G = 30 − 8 − 12 − 6 = 4.
+si15.73|C1|Decomposers break the proteins of dead plants and animals down to ammonium compounds. That is arrow B.
+si15.74|R1|The antheridium makes the sperms and the archegonium holds the egg.
+si15.75|R2|A savannah is warm all year and has a long dry season. Its trees often shed their leaves, and the frozen subsoil belongs to the tundra.
+si15.76|C1|Root hairs take up mineral ions from a weak solution into a stronger one, which needs energy. Water moves by osmosis and gases by diffusion.
+si15.77|C2|The picture is not in our copy. The wall of the ovary is diploid tissue of the parent and later becomes the pericarp; pollen nuclei, the egg and the polar nuclei are haploid.
+si15.78|C1|X is the triceps. When it contracts the elbow straightens, and its partner, the biceps (Y), relaxes.
+si15.79|C1|The diaphragm flattens and the ribs lift, so the chest gets bigger. The pressure inside falls and air flows in.
+si15.80|R1|The small intestine has three parts in this order: duodenum, jejunum, ileum. Then come the colon and the rectum.
+si15.81|R2|Datura belongs to the family Solanaceae and is a source of atropine-like drugs. Ginkgo is a gymnosperm and Agaricus a mushroom.
+si15.82|C2|Enzymes are made on ribosomes, not in the smooth ER, and many work free in the cytoplasm. So 3 and 4 are false.
+si15.83|C2|The picture is not in our copy. In the keyed row, 1 is the region for pleasure and pain, 2 the cerebellum and 3 the medulla.
+si15.84|R1|Glucose gives energy, starch and glycogen are stores, and cellulose supports cell walls.
+si15.85|C2|The left ventricle pumps into the aorta, and the pulmonary vein is the one vein with oxygenated blood. The hepatic artery goes to the liver, and the portal vein carries deoxygenated blood there.
+si15.86|R1|A CH₃ side chain on the central carbon makes it alanine. In glycine it would be H, in serine CH₂OH.
+si15.87|A2|Non-disjunction gives an ovum with XX. With a Y sperm the child is XXY, which is Klinefelter’s syndrome.
+si15.88|C2|A gamete is haploid: it gets one chromosome from each homologous pair, so two single chromosomes, one of each kind.
+si15.89|A2|The mRNA is UGU GAU CAC UAG GAU AAG CAC. The DNA strand is its complement: ACA CTA GTG ATC CTA TTC GTG.
+si15.90|C2|Acetylcholine crosses the gap and starts an action potential. This frees Ca²⁺, and actin and myosin then join as actomyosin.
+si15.91|C2|The picture is not in our copy. A healthy woman who carries the gene is XᴴXʰ; of the options only this one is a female carrier.
+si15.92|R2|Xylem has vessels, tracheids, fibres and parenchyma. Collenchyma is a living supporting tissue of young stems and leaves outside the xylem.
+si15.93|R3|Cassia family: flower zygomorphic, 5 sepals, 5 petals, 10 stamens and one carpel. The formula with A₍₉₎₊₁ belongs to the pea family.
+si15.94|C2|First too many young with steady numbers (IV), then the struggle (II), then the fittest pass on their variations (I), and in time a slow change (III).
+si15.95|C2|Ankle, wrist and elbow are synovial joints. So are the small joints between the arches of neighbouring vertebrae, though the discs between their bodies allow only slight movement.
+si15.96|R2|Cleavage goes on while the egg passes down the oviduct. When it is laid the embryo is a blastula, a disc of cells on the yolk.
+si15.97|R1|Sharks and rays have placoid scales, built like tiny teeth. Bony fishes have cycloid or ctenoid scales.
+si15.98|C2|Suicide sacs are lysosomes. All three organelles are bound by membranes, so the shared regions must say “membrane bound”.
+si15.99|C2|In passive immunity ready-made antibodies come from outside: through the placenta or as an antitoxin injection. Vaccines make the body form its own.
+si15.100|C2|Parasites live on living hosts (P): obligate ones fully (Q), facultative ones partly (R). Saprophytes live on dead matter (S).
+ba15.1|A2|“If” with the present simple, then “will have”, is the normal first conditional. Nothing needs changing except the needless capital in “Watch”.
+ba15.2|A1|The infinitive needs “to”: stopped to take up. “Too” means “also” or “more than enough”.
+ba15.3|R1|Someone relieved is free of worry, so relaxed is nearest. Worried, anxious and alarmed are opposites.
+ba15.4|R1|Brutal means savagely cruel. Kind and tender are its opposites.
+ba15.5|R1|To convict is to find guilty; to acquit is to declare not guilty.
+ba15.6|R1|Amused means pleased by something funny. Annoyed is the opposite; the other three are near in meaning.
+ba15.7|C3|The passage says such changes did not surprise anyone, because wonders seemed to happen every day. The first option comes nearest to that: people took no special notice.
+ba15.8|C3|The line speaks of a deep change into something new. The passage gives the seed that becomes a plant and other everyday changes as examples, so both A and B fit.
+ba15.9|A1|“Every day” calls for the present simple, and a singular subject takes “delivers”.
+ba15.10|R1|A container and its contents are joined by “of”: a cup of tea, a glass of water.
+ba15.11|A2|Momentum before: 2 × 6 − 3 × 4 = 0. If the bigger ball moves back at 3 m/s it has 9 kg m/s, so the smaller one has 9 ÷ 2 = 4.5 m/s the other way.
+ba15.12|A2|R = v² sin 2θ ÷ g = 900 × sin 60° ÷ 9.8 = 79.5 m, about 80 m.
+ba15.13|A1|F = mv²/r = 1000 × 10² ÷ 10 = 1.0 × 10⁴ N. Friction from the road supplies it.
+ba15.14|C2|In spin the axis passes through the body itself (the Earth’s day, a flywheel). In orbital motion the axis is outside it (planets, the camel).
+ba15.15|A2|F = Gm₁m₂/r² = 6.673 × 10⁻¹¹ × 25 ÷ 0.33² = 1.5 × 10⁻⁸ N.
+ba15.16|A2|P = mgh/t = 70 × 9.8 × 4.5 ÷ 4 = 772 W, that is 7.7 × 10² W.
+ba15.17|A1|Work done = 5 N × 1 m = 5 J. The crate starts from rest, so without friction all of it becomes kinetic energy.
+ba15.18|C1|W = Fd cos θ: cos 0° = +1, cos 180° = −1 and cos 90° = 0.
+ba15.19|A2|90 km/h = 25 m/s. For a source moving away f′ = f × v/(v + u) = 1000 × 340 ÷ 365 = 931.5 Hz.
+ba15.20|A2|l = gT²/4π² = 9.8 × 16 ÷ 39.5 = 3.97 m.
+ba15.21|R1|Bragg’s law gives the angles at which X-rays reflected from layers of a crystal a distance d apart strengthen each other.
+ba15.22|A3|Objective: 1/q = 1/10 − 1/10.5, so q = 210 mm. For an image at 250 mm the eyepiece needs its object 22.7 mm away. Together 232.7 mm.
+ba15.23|A2|Work done by the gas = PΔV = 8000 × 0.10 × 0.04 = 32 J. ΔU = 42 − 32 = 10 J.
+ba15.24|A1|Energy = qV = 2 × 1.6 × 10⁻¹⁹ × 3.0 = 9.6 × 10⁻¹⁹ J, the same as 6 eV.
+ba15.25|R1|A Gaussian surface is an imagined closed surface. By Gauss’s law the flux through it is Q/ε₀.
+ba15.26|A2|In series both hold the same charge, so the smaller capacitor takes more voltage: 180 × 12/18 = 120 V and 180 × 6/18 = 60 V.
+ba15.27|A2|R = 1.5 ÷ 0.75 = 2 Ω. ρ = RA/L = 2 × 2.5 × 10⁻⁷ ÷ 5 = 1.0 × 10⁻⁷ Ω m. The minus signs of the powers were lost in our copy and are put back.
+ba15.28|A2|I = 1.8 ÷ 5.0 = 0.36 A. The lost 0.4 V falls inside the battery: r = 0.4 ÷ 0.36 = 1.11 Ω.
+ba15.29|A2|F = BIL sin θ = 0.30 × 10 × 0.20 × 0.642 = 0.39 N.
+ba15.30|A1|L = emf ÷ (ΔI/Δt) = 400 ÷ (10 ÷ 0.5) = 20 H.
+ba15.31|R2|The meter bridge and the post office box both work on the Wheatstone principle; an ohmmeter reads resistance directly.
+ba15.32|A1|β = Ic/Ib = 10 × 10⁻³ ÷ 40 × 10⁻⁶ = 250. Our copy had no marked answer; this one is worked out.
+ba15.33|A2|λ = h/mv = 6.63 × 10⁻³⁴ ÷ (5 × 10⁻⁶ × 8) = 1.66 × 10⁻²⁹ m, far too short ever to be noticed.
+ba15.34|R1|Wilhelm Roentgen discovered them in 1895. He himself called them X-rays because their nature was unknown.
+ba15.35|R1|The missing mass has become binding energy, E = Δmc².
+ba15.36|R1|Gamma rays come from the nucleus. X-rays come from the electrons outside it.
+ba15.37|R1|The triple point of water was fixed at 273.16 K, so one kelvin was 1/273.16 of it. Since 2019 the kelvin is defined through the Boltzmann constant.
+ba15.38|A2|The angle between them is 30°: R = √(10² + 20² + 2 × 10 × 20 × cos 30°) = √846 = 29 N.
+ba15.39|A3|“ka” should read g: a golf ball of 0.1 kg. v₁ = (0.1 − 8)/8.1 × 20 = −19.5 m/s and v₂ = 0.2/8.1 × 20 = 0.5 m/s. Our copy had no marked answer; this one is worked out.
+ba15.40|A2|a = (m₁ − m₂)g/(m₁ + m₂) = 0.2 × 9.8 ÷ 9.8 = 0.2 m/s².
+ba15.42|C2|The smaller the atom, the shorter and stronger its bond with carbon. D has the highest bond energy, 485 kJ/mol.
+ba15.43|C2|The –COOH group has the highest priority in naming, so the name ends in -oic acid. The –OH, –Cl and ether parts become prefixes.
+ba15.44|C3|NO₂ sends the next group to its meta position and Br to its para position. Here both point to the same carbon, number 5.
+ba15.46|C2|HBr breaks the bond between oxygen and the alkyl group. The bond of oxygen with the ring has some double-bond character and stays, so phenol forms.
+ba15.47|R2|Marsh gas is methane. Steam and methane over hot nickel give most of the world’s hydrogen.
+ba15.48|C1|A hydrogen atom has one electron. Without it only the proton, H⁺, is left.
+ba15.49|C1|Down Group I the metals become more electropositive, so the OH⁻ comes off more easily. Rb is the lowest of these four.
+ba15.50|R2|Chlorine does not combine directly with oxygen; its oxides are made in other ways and break up easily. P, Na and S all burn in oxygen.
+ba15.51|R2|All four are true. Because pure ethyne under pressure can explode, it is stored dissolved in acetone.
+ba15.53|R1|NH₃ has no charge and gives a lone pair, so it is a neutral ligand. As a ligand its name is ammine.
+ba15.54|C2|N₂ has a triple bond (sp), the nitrate ion is planar with three σ bonds (sp²), and NH₄⁺ is tetrahedral (sp³). The formulas were damaged in our copy and are put right here.
+ba15.55|C2|BF₃ is planar, so its dipoles cancel: zero. In NH₃ the lone pair and the bond dipoles add up; in NF₃ they work against each other.
+ba15.56|R1|Tetragonal: two sides equal, the third different, all angles 90°. In a cubic cell all three sides are equal.
+ba15.57|C2|A water molecule has two H atoms and two lone pairs and can take part in four hydrogen bonds. HF has one H atom and averages two.
+ba15.58|C2|The Lyman, Balmer and other series are separate. Within each the lines crowd together and fade towards the series limit.
+ba15.59|C2|It depends on the conditions: ethene at about 170 °C, ether at 140 °C with excess alcohol, and ethyl sulphates in the cold or on distillation.
+ba15.60|C2|Sulphates of Group II become less soluble going down, and SrSO₄ lies between CaSO₄ and BaSO₄. The carbonate is insoluble, and the nitrate gives the oxide on heating.
+ba15.61|C2|A solid separates when the product of the ion concentrations passes its Ksp. Mg(OH)₂ has a much smaller Ksp than Ca(OH)₂, so it comes out first.
+ba15.62|C2|The methyl group sends new groups to the ortho and para positions, so 2-bromotoluene and 4-bromotoluene form. Light, not a catalyst, would put Br on the CH₃ group.
+ba15.63|A3|E = hc/λ = 6.626 × 10⁻³⁴ × 3 × 10⁸ ÷ 3664 × 10⁻¹⁰ = 5.4 × 10⁻¹⁹ J from n = 2. From n = 1 it takes four times as much: 21.7 × 10⁻¹⁹ J. Our copy had no marked answer; this one is worked out.
+ba15.64|R1|N≡N is among the strongest bonds known, about 946 kJ/mol. That is why nitrogen reacts so little.
+ba15.65|R2|Ksp of BaSO₄ is about 1 × 10⁻¹⁰, so a litre of water dissolves only some 10⁻⁵ mole.
+ba15.66|A1|1.6 g is 0.1 mole of CH₄. Each molecule has 6 + 4 = 10 electrons, so there is 1 mole of electrons.
+ba15.67|A1|Moles of CO₂ = 0.2 × 0.1 = 0.02. Volume at STP = 0.02 × 22.4 = 0.448 litre.
+ba15.69|C2|n = 2 and l = 1 is the 2p subshell. By Hund’s rule its three electrons have the same spin, so all three count.
+ba15.70|C2|Δx · Δp ≥ h/4π. If Δx is zero, Δp must be infinite.
+ba15.71|C2|1 is the large vacuole (plant), 2 lysosomes (animal), 3 mitochondria, 4 ER and 5 chromosomes. The last three are in both.
+ba15.72|A2|T in strand 2 pairs with A in strand 1, so A = 8. Strand 1 has 30 bases: G = 30 − 8 − 12 − 6 = 4.
+ba15.73|C1|Decomposers break the proteins of dead plants and animals down to ammonium compounds. That is arrow B.
+ba15.74|R1|The antheridium makes the sperms and the archegonium holds the egg.
+ba15.75|R2|A savannah is warm all year and has a long dry season. Its trees often shed their leaves, and the frozen subsoil belongs to the tundra.
+ba15.76|C1|Root hairs take up mineral ions from a weak solution into a stronger one, which needs energy. Water moves by osmosis and gases by diffusion.
+ba15.77|C2|The picture is not in our copy. The wall of the ovary is diploid tissue of the parent and later becomes the pericarp; pollen nuclei, the egg and the polar nuclei are haploid.
+ba15.78|C1|X is the triceps. When it contracts the elbow straightens, and its partner, the biceps (Y), relaxes.
+ba15.79|C1|The diaphragm flattens and the ribs lift, so the chest gets bigger. The pressure inside falls and air flows in.
+ba15.80|R1|The small intestine has three parts in this order: duodenum, jejunum, ileum. Then come the colon and the rectum.
+ba15.81|R2|Datura belongs to the family Solanaceae and is a source of atropine-like drugs. Ginkgo is a gymnosperm and Agaricus a mushroom.
+ba15.82|C2|Enzymes are made on ribosomes, not in the smooth ER, and many work free in the cytoplasm. So 3 and 4 are false.
+ba15.83|C2|The picture is not in our copy. In the keyed row, 1 is the region for pleasure and pain, 2 the cerebellum and 3 the medulla.
+ba15.84|R1|Glucose gives energy, starch and glycogen are stores, and cellulose supports cell walls.
+ba15.85|C2|The left ventricle pumps into the aorta, and the pulmonary vein is the one vein with oxygenated blood. The hepatic artery goes to the liver, and the portal vein carries deoxygenated blood there.
+ba15.86|R1|A CH₃ side chain on the central carbon makes it alanine. In glycine it would be H, in serine CH₂OH.
+ba15.87|A2|Non-disjunction gives an ovum with XX. With a Y sperm the child is XXY, which is Klinefelter’s syndrome.
+ba15.88|C2|A gamete is haploid: it gets one chromosome from each homologous pair, so two single chromosomes, one of each kind.
+ba15.89|A2|The mRNA is UGU GAU CAC UAG GAU AAG CAC. The DNA strand is its complement: ACA CTA GTG ATC CTA TTC GTG.
+ba15.90|C2|Acetylcholine crosses the gap and starts an action potential. This frees Ca²⁺, and actin and myosin then join as actomyosin.
+ba15.91|C2|The picture is not in our copy. A healthy woman who carries the gene is XᴴXʰ; of the options only this one is a female carrier.
+ba15.92|R2|Xylem has vessels, tracheids, fibres and parenchyma. Collenchyma is a living supporting tissue of young stems and leaves outside the xylem.
+ba15.93|R3|Cassia family: flower zygomorphic, 5 sepals, 5 petals, 10 stamens and one carpel. The formula with A₍₉₎₊₁ belongs to the pea family.
+ba15.94|C2|First too many young with steady numbers (IV), then the struggle (II), then the fittest pass on their variations (I), and in time a slow change (III).
+ba15.95|C2|Ankle, wrist and elbow are synovial joints. So are the small joints between the arches of neighbouring vertebrae, though the discs between their bodies allow only slight movement.
+ba15.96|R2|Cleavage goes on while the egg passes down the oviduct. When it is laid the embryo is a blastula, a disc of cells on the yolk.
+ba15.97|R1|Sharks and rays have placoid scales, built like tiny teeth. Bony fishes have cycloid or ctenoid scales.
+ba15.98|C2|Suicide sacs are lysosomes. All three organelles are bound by membranes, so the shared regions must say “membrane bound”.
+ba15.99|C2|In passive immunity ready-made antibodies come from outside: through the placenta or as an antitoxin injection. Vaccines make the body form its own.
+ba15.100|C2|Parasites live on living hosts (P): obligate ones fully (Q), facultative ones partly (R). Saprophytes live on dead matter (S).

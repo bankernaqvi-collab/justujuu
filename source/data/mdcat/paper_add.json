@@ -794,5 +794,36 @@
    "",
    ""
   ]
+ ],
+ "balochistan-2015": [
+  [
+   "Biology",
+   85,
+   "The table refers to blood vessels in the human body [Table — Vessels | From | To | Blood carried (Oxygenated/deoxygenated): Aorta | P | All organs except lungs | Oxygenated; Pulmonary vein | Lungs | Heart | Q; Hepatic artery | Aorta | R | Oxygenated; Hepatic portal vein | Alimentary canal | Liver | S] What are P, Q, R and S?",
+   [
+    "P: Left ventricle; Q: deoxygenated; R: kidney; S: deoxygenated",
+    "P: Left ventricle; Q: oxygenated; R: liver; S: deoxygenated",
+    "P: Right ventricle; Q: deoxygenated; R: kidney; S: oxygenated",
+    "P: Right ventricle; Q: oxygenated; R: liver; S: oxygenated"
+   ],
+   1,
+   "",
+   ""
+  ],
+  [
+   "Biology",
+   91,
+   "The diagram shows the inheritance of hemophilia in a family. What is the genotype of person 7? [Pedigree diagram with persons 1-11; Key to phenotype: open circle = Normal female, filled circle = Hemophilic female, open square = Normal male, filled square = Hemophilic male; Key to chromosomes type: X^H = Normal X chromosomes, X^h = X chromosomes carrying allele for Hemophilia, Y = normal, Y chromosomes]",
+   [
+    "XᴴXᴴ",
+    "XᴴY",
+    "XᴴXʰ",
+    "XʰYʰ",
+    "XʰY"
+   ],
+   2,
+   "",
+   ""
+  ]
  ]
 }

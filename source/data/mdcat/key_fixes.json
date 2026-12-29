@@ -787,6 +787,30 @@
   "149": [
    "D",
    "The electric and magnetic forces must cancel: qE = qvB, so v = E/B, and the velocity must be at right angles to both fields."
+  ],
+  "176": [
+   "C",
+   "."
+  ],
+  "128": [
+   "C",
+   "."
+  ],
+  "11": [
+   "-",
+   "Pigs are the chief hosts of Balantidium coli, but it is also found in rats and in monkeys. So two options are right."
+  ],
+  "124": [
+   "-",
+   "q = ΔE + W and ΔE = q − W are the same equation, so two options are right. The key names the second."
+  ],
+  "125": [
+   "-",
+   "As printed the powers add up to 3 + 2 = 5, and no option says fifth order. The known reaction of FeCl₃ with KI has the rate law k[FeCl₃][KI]² and is of third order."
+  ],
+  "133": [
+   "-",
+   "The critical day length differs from plant to plant; for the cocklebur, the usual example, it is about 15½ hours, and for other short-day plants less. The question does not name a plant."
   ]
  },
  "punjab-2024": {
@@ -2087,6 +2111,106 @@
   "99": [
    "-",
    "δ = 10 − τ and τ = 10 − δ are the same equation, so two options are right."
+  ]
+ },
+ "sindh-2015": {
+  "32": [
+   "C",
+   "."
+  ],
+  "39": [
+   "A",
+   "."
+  ],
+  "63": [
+   "A",
+   "."
+  ],
+  "41": [
+   "-",
+   "Ethane has only sp³ carbons, and so has tert-butyl alcohol, (CH₃)₃COH. Two options are right."
+  ],
+  "45": [
+   "-",
+   "Our two copies draw compound I differently (azulene in one, pentalene in the other), and compound III contains a benzene ring too. So the answer cannot be settled without the original picture."
+  ],
+  "52": [
+   "-",
+   "More nitrogen shifts the equilibrium to the right, and that means more NH₃. The first and the last option say the same thing; the key names the first."
+  ],
+  "68": [
+   "-",
+   "Surface tension arises because molecules at the surface are pulled inwards and have fewer neighbours. None of the options says this; the key speaks of fewer collisions."
+  ]
+ },
+ "balochistan-2015": {
+  "32": [
+   "C",
+   "."
+  ],
+  "39": [
+   "A",
+   "."
+  ],
+  "63": [
+   "A",
+   "."
+  ],
+  "41": [
+   "-",
+   "Ethane has only sp³ carbons, and so has tert-butyl alcohol, (CH₃)₃COH. Two options are right."
+  ],
+  "45": [
+   "-",
+   "Our two copies draw compound I differently (azulene in one, pentalene in the other), and compound III contains a benzene ring too. So the answer cannot be settled without the original picture."
+  ],
+  "52": [
+   "-",
+   "More nitrogen shifts the equilibrium to the right, and that means more NH₃. The first and the last option say the same thing; the key names the first."
+  ],
+  "68": [
+   "-",
+   "Surface tension arises because molecules at the surface are pulled inwards and have fewer neighbours. None of the options says this; the key speaks of fewer collisions."
+  ]
+ },
+ "punjab-2015": {
+  "4": [
+   "B",
+   "."
+  ],
+  "38": [
+   "D",
+   "."
+  ],
+  "122": [
+   "D",
+   "."
+  ],
+  "156": [
+   "A",
+   "."
+  ],
+  "101": [
+   "-",
+   "pKa − log([Acid]/[Base]) and pKa + log([Base]/[Acid]) are the same equation, so two options are right. The key names the first of them."
+  ],
+  "119": [
+   "-",
+   "The correct form is “He made me write the sum on the slip and sign my name in a book”. Every option has a mistake, also the keyed one, because “made” takes no “to”."
+  ],
+  "218": [
+   "-",
+   "Secretin, the key, starts the flow of pancreatic juice; it does not inhibit it. None of the hormones given holds pancreatic juice back."
+  ]
+ },
+ "islamabad-2015": {
+  "59": [
+   "-",
+   "With K = 0.0842, 2x/(1 − x) = 0.29, so x = 0.127, that is 12.7%. None of the options gives this."
+  ],
+  "78": [
+   "-",
+   "The ion looks violet, and purple is the same colour. So two options are right; the key names purple."
   ]
  }
 }

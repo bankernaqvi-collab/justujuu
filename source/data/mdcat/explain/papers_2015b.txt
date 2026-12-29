@@ -1,0 +1,214 @@
+pu15.1|R1|Light lifts the atoms to a higher level, from where they fall into the metastable level and collect there. The ruby laser is pumped with a flash lamp.
+pu15.2|R3|In an ordinary excited state atoms stay about 10⁻⁸ s. In the metastable state they stay about 10⁻³ s, which is why the inversion builds up there.
+pu15.3|A2|eV = ½mv² gives v = √(2eV/m).
+pu15.4|C3|hc/eV is only the shortest wavelength, reached when an electron loses all its energy at once. The tube gives this and every longer wavelength, so “not less than” is right. The key said “equal to”.
+pu15.5|C1|Beta decay turns a neutron into a proton and an electron inside the nucleus, and the electron leaves at once.
+pu15.6|A1|Each α particle takes away 2 from Z and 4 from A. Three take away 6 and 12.
+pu15.7|A1|β emission leaves the mass number unchanged; α emission lowers it by 4. So t = x − 4.
+pu15.8|A2|A = 232 − 6 × 4 = 208. Z = 90 − 6 × 2 + 4 × 1 = 82, which is lead.
+pu15.9|R1|Its γ-rays of 1.17 and 1.33 MeV are used against cancer and to sterilise instruments.
+pu15.10|C1|A × v stays the same, so at twice the speed the area is half.
+pu15.11|R1|At 25 cm a normal eye sees the finest detail without strain. The distance grows with age.
+pu15.12|R1|The fringes move apart when the wavelength or the distance to the screen grows, and also when the slits come closer.
+pu15.13|A2|λ = (slit separation × fringe spacing) ÷ D = 0.05 × 0.13 ÷ 200 = 3.25 × 10⁻⁵ cm = 3.25 × 10⁻⁷ m.
+pu15.14|C2|The final image of the microscope is placed at the near point, 25 cm, where the eye sees most detail. For a telescope it is at infinity.
+pu15.15|A1|v = ω√(x₀² − x²) is greatest at the mean position, x = 0, where it becomes ωx₀.
+pu15.16|A2|m = 20 ÷ 9.8 = 2.04 kg. T = m(g − a) = 2.04 × 9.7 = 19.8 N, a little less than the weight.
+pu15.17|R2|Sodium-24 in salt solution mixes with the plasma, and its dilution tells the volume. Iodine-131 is used for the thyroid.
+pu15.18|R1|The kelvin is the SI base unit. The degree Celsius is a derived unit of the same size.
+pu15.19|A1|Pressure = force ÷ area = MLT⁻² ÷ L² = ML⁻¹T⁻².
+pu15.20|R2|Light β-particles are easily knocked aside, so their tracks are thin and bent. α tracks are thick and straight.
+pu15.21|A1|Volume per second is Av; times the density it gives mass per second.
+pu15.22|A2|From F = 6πηrv: η = MLT⁻² ÷ (L × LT⁻¹) = ML⁻¹T⁻¹. Our copy has only three options.
+pu15.23|A2|T = 2π√(l/g). 6.28 s is 2π s, so l/g = 1 and l = 10 m.
+pu15.24|A2|KE = ½k(x₀² − x²) and total = ½kx₀². Their ratio is 1 − x²/x₀².
+pu15.25|C2|The observer meets more waves each second: f′ = f(v + v₀)/v. The wavelength itself does not change.
+pu15.26|C1|The work done against the forces between the atoms is stored as (elastic) potential energy.
+pu15.27|A2|Extension = FL/AE. Doubling both the length and the area leaves it the same, so the ratio is 1 : 1.
+pu15.28|C1|By Avogadro’s law equal volumes hold equal numbers of moles, so moles are in the ratio of the volumes, 2 : 3.
+pu15.29|A1|P = ⅓ρv² gives v(rms) = √(3P/ρ).
+pu15.30|R1|“Iso” means equal: isothermal is constant temperature, isobaric constant pressure, isochoric constant volume.
+pu15.31|A1|°C = K − 273.15 = 273 − 273.15 = −0.15.
+pu15.32|A2|T/273.16 = Q₁/Q₂, so T = 273.16 Q₁/Q₂. This is Kelvin’s scale based on a Carnot engine.
+pu15.35|A2|Each piece has R/3. Three of them in parallel give (R/3) ÷ 3 = R/9.
+pu15.36|C1|An OR gate gives 1 if at least one input is 1. Only 0, 0 gives 0.
+pu15.37|A2|θ is measured from the vertical, so the part of F at right angles to the bar is F cos θ. Moment = LF cos θ.
+pu15.38|A2|Each side is 4 Ω. Between two corners 4 Ω lies in parallel with 8 Ω: 32 ÷ 12 = 2.7 Ω. The key said 2.0 Ω.
+pu15.39|R1|One weber per square metre is one tesla.
+pu15.40|A1|F = BIL sin θ, so per unit length it is BI sin θ.
+pu15.41|C2|All the energy goes into one photon, so its frequency is greatest and its wavelength, c/f, least.
+pu15.42|A3|B = F/IL = MLT⁻² ÷ (A × L) = MT⁻²A⁻¹. The minus sign before the 2 of T was lost in our copy and is put back in all options.
+pu15.43|A2|λ = hc/eV = 1.99 × 10⁻²⁵ ÷ (1.6 × 10⁻¹⁹ × 20 000) = 6.2 × 10⁻¹¹ m. The current changes only the number of photons.
+pu15.44|C2|The smooth part comes from electrons being slowed, the sharp peaks from the atoms of the target.
+pu15.45|C1|A larger Ka means a stronger acid. Each chlorine draws electrons away and helps the H⁺ to leave.
+pu15.46|C2|Only an acid stronger than carbonic acid frees CO₂ from NaHCO₃. Of these only propanoic acid does.
+pu15.47|R1|LiAlH₄ reduces –COOH to –CH₂OH. K₂Cr₂O₇ does the opposite and oxidises.
+pu15.48|C2|The first unit has only H on its carbon (glycine), the second has CH₃ (alanine).
+pu15.49|R1|Lysine has a second –NH₂ group in its side chain. Glutamic acid has a second –COOH.
+pu15.50|R2|Glutamic acid has two –COOH groups with two CH₂ units between the second one and the α-carbon.
+pu15.51|C1|In a zwitterion the –COOH has given its H⁺ to the –NH₂: H₃N⁺ on one side, COO⁻ on the other.
+pu15.52|A1|0.1 ÷ 23 = 0.0043 = 4.3 × 10⁻³ mole.
+pu15.53|R1|Alanine has a CH₃ group on the α-carbon. The second option is glycine and the third serine.
+pu15.54|A2|(20 × 90.92 + 21 × 0.26 + 22 × 8.82) ÷ 100 = 20.18 amu.
+pu15.55|C1|Na⁺ (11 − 1) and F⁻ (9 + 1) both have 10 electrons. Cl⁻ and K⁺ have 18.
+pu15.56|A2|V = 60 × (1.05 ÷ 1.01) × (273 ÷ 333) = 51 cm³. Our copy said 600 °C, 60 dm³ and 10³; only 60 °C, 60 cm³ and 10⁵ fit the options, so the stem is put right.
+pu15.57|C1|Within one shell the energy rises with l: s, p, d, f.
+pu15.58|C1|At constant temperature P is proportional to 1/V, so this graph is a straight line through the origin. P against V is a curve.
+pu15.59|C1|Fluorine is the most electronegative element, so H–F is most polar and its hydrogen bond strongest.
+pu15.60|A1|100% → 50% → 25% is two half-lives: 2 × 24 = 48 minutes.
+pu15.61|A1|Rate = 6 × 10⁻⁴ ÷ 10 = 6 × 10⁻⁵ mol dm⁻³ s⁻¹.
+pu15.62|C2|All four have 10 electrons. Si has the most protons, 14, and pulls them in most.
+pu15.63|C2|Across a period the atoms get smaller because the nuclear charge grows. So Li is bigger than Be.
+pu15.64|C2|A halogen can push out only the ones below it in the group. Bromine is above iodine.
+pu15.65|R2|Helium dissolves little in blood, so the diver escapes the “bends” that nitrogen can cause.
+pu15.66|C2|The ion absorbs yellow-green light. The red and blue light that passes through together looks violet.
+pu15.67|C2|A full 5d subshell is more stable, so one 6s electron moves into it: 5d¹⁰ 6s¹. Copper and silver do the same.
+pu15.68|R1|Most of it becomes urea, ammonium nitrate and ammonium phosphate.
+pu15.69|A1|Urea is NH₂–CO–NH₂, that is N₂H₄CO. It holds about 46% nitrogen.
+pu15.70|C2|The reaction gives out heat, so a low temperature pushes it forward. Fewer gas molecules on the right mean that high pressure helps too.
+pu15.71|A1|NH₄NO₃ has mass 80 and holds 28 of nitrogen: 28 ÷ 80 = 35%.
+pu15.72|C1|Five carbons in the chain and one CH₃ on each of carbons 2, 3 and 4.
+pu15.73|C1|FeCl₃ pulls a chloride ion from Cl₂ and leaves Cl⁺, which attacks the ring.
+pu15.74|C2|The weaker the H–X bond, the faster it adds. H–I is the weakest.
+pu15.75|R1|All have flat rings with (4n + 2) π electrons: 6, 10 and 14.
+pu15.76|C1|Number from the carbon with Cl: propane chain, chlorine on 1 and methyl on 2. “Isobutyl chloride” is only its common name.
+pu15.77|R2|Joseph Lister used phenol (carbolic acid) in surgery in the 1860s.
+pu15.78|R2|Methanol, pyridine and acetone are poisonous or foul and make alcohol unfit to drink. Lactic acid is a harmless acid of milk.
+pu15.79|C2|The nucleophile comes from behind while Br⁻ leaves, so the molecule turns inside out like an umbrella in the wind.
+pu15.80|C2|Ethanol has the CH₃–CH(OH) group and gives yellow iodoform. Methanol has not. The Lucas test shows neither in the cold.
+pu15.81|R2|Quicklime takes the water and becomes Ca(OH)₂; the alcohol is then distilled off. CaCl₂ is no use, because it combines with ethanol.
+pu15.82|R1|Aldehydes reduce the silver ion of Tollens’ reagent to a shining mirror of silver.
+pu15.83|C2|Acetaldehyde keeps its CH₃ and H, C=O turns into C=N, and the ring carries NO₂ at positions 2 and 4.
+pu15.84|C2|Oxygen is more electronegative and the loose π electrons are pulled towards it more easily than the σ electrons.
+pu15.85|R1|The α-carbon is the one next to –COOH. Here that is number 2.
+pu15.86|R1|The substrate fits the active site. A cofactor is a helper of the enzyme.
+pu15.87|C2|Both parts have six carbons, so the product is nylon 6,6.
+pu15.88|R1|One molecule carries up to four O₂ from the lungs to the tissues.
+pu15.89|C1|Styrene is ethene with a benzene ring, C₆H₅–CH=CH₂. The others are polythene, Teflon and polypropene.
+pu15.90|R1|Uracil takes the place of thymine in RNA.
+pu15.91|C1|A co-polymer is made of two kinds of monomers, here a diamine and a dicarboxylic acid. The others have one.
+pu15.92|R2|SO₂ from coal and oil gives most of the acid; oxides of nitrogen come second. CO₂ is only a weak acid.
+pu15.93|R2|Plastics come from petroleum and give much heat, but they need special furnaces because of poisonous gases.
+pu15.94|C1|Each chlorine gives one electron to the shared pair; a dot and a cross show where each came from.
+pu15.95|C2|Atomisation makes one mole of gaseous atoms from the element. Bonds are broken, so heat is absorbed.
+pu15.96|A2|Graphite to diamond: −393.51 − (−395.41) = +1.90 kJ/mol. Diamond holds a little more energy.
+pu15.97|A2|10 ÷ 180 = 0.0555 mole in 0.1 dm³, so 0.55 mol dm⁻³.
+pu15.98|A2|Moles: 16/32 = 0.5, 92/46 = 2 and 36/18 = 2. Ethanol and water are equal.
+pu15.99|C2|Zinc has the higher oxidation potential, so it gives its electrons to Cu²⁺. The cell voltage is 0.76 + 0.34 = 1.10 V.
+pu15.100|C1|A metal pushes out one below it in the series. Iron is above copper; Cu is below Zn, and Mg is above both Zn and Cd.
+pu15.102|R1|The concentration of the solid does not change, so it is left out of the expression.
+pu15.103|R2|To elicit is to draw out an answer or a confession. The noun “illicit” sounds alike but means unlawful.
+pu15.104|R2|To inculcate is to fix ideas or values in the mind by steady repetition.
+pu15.105|R1|Amenities are useful things such as water, gas and electricity.
+pu15.106|R3|Addled means confused. Adjured means solemnly urged, and adhesive means sticky.
+pu15.107|A2|We glance at something: “a hurried glance at the contents”.
+pu15.108|A2|After watch, see and hear comes the infinitive without “to”: watch him make tea.
+pu15.109|A2|The phrase is “many a time”, singular, or “many times”.
+pu15.110|A2|“A good many” takes a plural noun: a good many times.
+pu15.111|A2|The idiom is “with good appetite”, in the singular.
+pu15.113|A1|“Over the last fifteen years” needs the present perfect, and tourism is singular: has burgeoned.
+pu15.114|A2|“Remains” is always plural, and interred means buried. Entered means went in.
+pu15.115|A1|We use “on” with a day: on the same day, on Friday.
+pu15.116|A2|To turn over the steaks is to cook their other side. Turn on is for a tap or a light.
+pu15.117|R3|The saying copies “Brevity is the soul of wit”. Sole, role and howl make no sense here.
+pu15.118|R3|The sentence echoes a poem by A. E. Housman, in which the cherry trees stand about the woodland path, that is, all around it. “Cheery” should read cherry.
+pu15.120|A2|In “look forward to” the word “to” is a preposition, so it takes the -ing form.
+pu15.121|A2|“One of” is followed by a plural noun, paradoxes. The subject, study, is singular and takes “indicates”.
+pu15.122|A3|“Escape” takes a direct object when we mean avoid: escaped assassination. The idiom is “at the hands of”. The key had “escaped from”.
+pu15.123|C3|Empathy is feeling with another person. The key takes sympathy as nearest; “understanding” is close too, but it can be without feeling.
+pu15.124|R1|Felicity is great happiness. It can also mean a well-chosen word.
+pu15.125|R1|Uncanny means strange in a way that is hard to explain.
+pu15.126|R1|Virulent, from the Latin for poison, means very harmful or bitterly hostile.
+pu15.127|R2|Rapt means so interested that one notices nothing else, as if under a spell.
+pu15.128|R1|Pedagogy comes from Greek words for leading a child. It is the art of teaching.
+pu15.129|R1|An indictment is a formal charge of a crime. The c is silent.
+pu15.130|R1|To mitigate is to make something less severe, so mitigation is alleviation.
+pu15.131|C3|A concerted effort is planned and done together, with great energy. Strenuous is the nearest of these words.
+pu15.132|R2|Arcane knowledge is known to only a few people, so it seems mysterious.
+pu15.133|R1|“Humoral” refers to body fluids. T-cells act in the cell-mediated response.
+pu15.134|R2|Tetanus poison acts too fast to wait for the body’s own antibodies, so ready-made antitoxin is given.
+pu15.135|R1|They were first found in the bursa of Fabricius, an organ of birds. In humans they mature in the bone marrow.
+pu15.136|R1|RuBP has five carbons. With CO₂ it makes six, and this splits at once into two molecules of glycerate-3-phosphate.
+pu15.137|C1|The phosphate goes to ADP and makes one ATP for each three-carbon molecule.
+pu15.138|R2|NAD becomes NADH in this last step of the cycle. FAD is used one stage earlier, for succinate.
+pu15.139|R1|Coenzyme Q collects electrons from both and passes them on to cytochrome b.
+pu15.140|R1|The folds, or cristae, of the inner membrane give room for many carriers.
+pu15.141|R2|The liposomes carry a healthy copy of the CFTR gene into the cells of the airways.
+pu15.142|R1|Reverse transcriptase copies mRNA into complementary DNA, which has no introns.
+pu15.143|R2|Cold CaCl₂ and a short burst of heat let the plasmids pass through the cell membrane.
+pu15.144|R1|A probe is a short single strand that pairs with the gene looked for, and its label shows the place.
+pu15.145|R1|The gene is injected with a very fine needle into the nucleus of the fertilised egg.
+pu15.146|R1|The ozone layer lies in the stratosphere, densest at about 20 to 25 km.
+pu15.147|C1|CO₂ and water vapour take in infrared radiation and send part of it back. This is the greenhouse effect.
+pu15.148|R1|With water they make sulphuric and nitric acid. CFCs harm the ozone layer.
+pu15.149|R1|Lichens make acids that break up the rock and begin the soil on which mosses grow.
+pu15.150|C1|Producers are level 1 and the animals that eat them level 2.
+pu15.151|C1|24 + 23 = 47 chromosomes. With a third chromosome 21 the child has Down’s syndrome; the other three involve sex chromosomes.
+pu15.152|R1|The cause is an extra X chromosome, 44 + XXY. Such men are usually sterile.
+pu15.153|R1|Singer and Nicolson proposed the model in 1972: proteins float in a double layer of phospholipids.
+pu15.154|R1|The nine triplets form a ring with nothing in the middle, the 9 + 0 pattern.
+pu15.155|R1|A girl with only one X chromosome, 45 in all. She is short and her ovaries do not develop.
+pu15.156|C2|Lipids are made on the smooth endoplasmic reticulum. The Golgi complex only changes and packs what the ER sends. The key said Golgi complex.
+pu15.157|C2|Ribose or deoxyribose is part of each of them. Cysteine, insulin and myosin are amino acids or proteins.
+pu15.158|C3|The key follows the textbook, which calls them glycoproteins. On red cells the same sugar chains are mostly carried by lipids.
+pu15.159|R1|Myosin has a long tail like a rod. Globular proteins such as enzymes are round.
+pu15.160|R1|Oleic acid has 18 carbons and one double bond. The others have none.
+pu15.161|R1|One turn is 34 Å long and the pairs are 3.4 Å apart: 10 pairs.
+pu15.162|R1|Lacteals take up digested fat as tiny droplets, so the lymph looks milky.
+pu15.163|R1|It has three flaps. The bicuspid valve is on the left side.
+pu15.164|R1|Papillary muscles pull on the cords, so the flaps cannot turn back into the atrium.
+pu15.165|A1|60 s ÷ 75 beats = 0.8 s: about 0.3 s systole and 0.5 s diastole of the ventricles.
+pu15.166|R1|The SA node, in the wall of the right atrium, is the pacemaker.
+pu15.167|R1|In red cells carbonic anhydrase turns CO₂ into bicarbonate. About 23% rides on haemoglobin.
+pu15.168|R1|“Juxta” means next to. Their long loops go deep into the medulla.
+pu15.169|C1|Their long loops make the medulla very salty, so that more water is drawn from the collecting ducts.
+pu15.170|R1|The two arms run side by side with flow in opposite directions, and salt builds up in the medulla.
+pu15.171|C1|The ascending arm lets salts out but keeps water in, so the filtrate becomes weaker.
+pu15.172|R1|Without ADH the collecting ducts stay closed to water. The urine has no sugar, unlike in diabetes mellitus.
+pu15.173|C2|Most is taken back in the proximal tubule; the collecting duct makes the fine adjustment under ADH and aldosterone.
+pu15.174|R1|Nerve cells of the brain are lost. Parkinson’s disease mainly affects movement.
+pu15.175|R1|Acetylcholine works, for example, where nerves meet skeletal muscles. Dopamine acts mostly in the brain.
+pu15.176|R1|“Saltare” is Latin for to jump. The impulse leaps from node to node and travels up to 120 m/s.
+pu15.177|C2|The curve begins to rise from −70 mV because Na⁺ ions rush in. The inside becomes positive.
+pu15.178|R1|Sperms pass from the rete testis through the vasa efferentia to the epididymis.
+pu15.179|R1|The sperms meet the egg in the first part of the oviduct, near the ovary. The embryo then travels to the uterus.
+pu15.180|R1|FSH makes the follicle grow, and the follicle makes oestrogen. LH leads to progesterone.
+pu15.181|R1|It is a spiral bacterium. Neisseria causes gonorrhoea and HIV causes AIDS.
+pu15.182|R1|After ovulation progesterone makes the glands of the endometrium secrete.
+pu15.183|A1|7 cervical + 12 thoracic = 19.
+pu15.184|R1|The sarcomere is the unit that shortens. The M-line lies in its middle.
+pu15.185|R1|T-tubules carry the impulse deep into the fibre to the sarcoplasmic reticulum.
+pu15.186|C2|Thin filaments slide in, so the I-band and H-zone shrink and the Z-lines come closer. The A-band keeps its length.
+pu15.187|C2|Lack of oxygen lets lactic acid gather, and the muscle can no longer contract well. Tetany comes from low calcium.
+pu15.188|R1|In children the same lack causes cretinism.
+pu15.189|R1|Glucagon raises blood glucose by breaking down glycogen in the liver. The β-cells make insulin.
+pu15.190|C2|The gene for clotting factor VIII is on the X chromosome. The two forms of rickets named here are X-linked dominant.
+pu15.191|R1|Several pairs of genes add up, so there are many shades between the extremes.
+pu15.192|R2|Its amino acids differ very little even between far-off species, which points to a common ancestor.
+pu15.193|A1|23 pairs in all; one of them is the sex chromosomes.
+pu15.194|R1|One gene has three alleles, Iᴬ, Iᴮ and i, in the population.
+pu15.195|C1|The folding in three dimensions gives the active site its shape. Heat destroys it.
+pu15.196|R1|Heating to about 72 °C for 15 seconds kills germs and hardly changes the taste.
+pu15.197|R1|Ribosomes read mRNA and join amino acids. “Organisms” was a slip for organelles.
+pu15.198|R1|Mitochondria, the nucleus and chloroplasts have two membranes. A lysosome has one, a ribosome none.
+pu15.199|A2|Two pairs are four centrioles, each with nine triplets: 4 × 9 = 36.
+pu15.200|R1|47 chromosomes in all. Turner’s syndrome is 44 + XO and Jacob’s is 44 + XYY.
+pu15.201|R1|Too much cortisol causes a round face, fat on the trunk and high blood sugar. Too little causes Addison’s disease.
+pu15.202|R1|Oxytocin makes the tiny muscles round the milk glands contract. Prolactin makes the milk.
+pu15.203|R1|Their cytoplasm has grains that take up stains. Monocytes and lymphocytes are agranulocytes.
+pu15.204|C2|T-cells attack the foreign cells. That is why patients take drugs that hold the immune system back.
+pu15.205|C2|Cofactor is the general word. A prosthetic group is only the kind that is tightly bound.
+pu15.206|R1|This fits the strong acid of the stomach. In the duodenum pepsin stops working.
+pu15.207|C2|Malonate looks like succinate and blocks the active site of succinate dehydrogenase.
+pu15.208|R1|Retroviruses carry reverse transcriptase and make DNA from their RNA.
+pu15.209|R1|They have chlorophyll a and give out oxygen, like plants.
+pu15.210|C2|Bacteria form endospores when conditions are bad, not good. Our copy said “favourable”; the stem is put right.
+pu15.211|R1|Its thick wall lets it wait for good conditions; then meiosis follows.
+pu15.212|R1|Flatworms are the simplest triploblastic animals. The other three are cnidarians with two layers.
+pu15.213|R1|The haemocoel is filled with blood that bathes the organs directly, an open circulation.
+pu15.214|R1|Obelia has feeding polyps, reproductive polyps and free-swimming medusae.
+pu15.215|R1|Ascaris lumbricoides can be 20 to 35 cm long. The other names are two earthworms and a leech.
+pu15.216|R1|Fasciola lives in the bile ducts of sheep and cattle and passes through a snail.
+pu15.217|R1|Parietal or oxyntic cells make HCl; chief cells make pepsinogen.
+pu15.219|R1|Enterokinase comes from the wall of the duodenum. Trypsin then activates more trypsinogen.
+pu15.220|C1|Bile salts break large fat drops into small ones, which gives lipase more surface. Bile itself has no enzyme.
