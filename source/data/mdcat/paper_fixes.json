@@ -69,16 +69,6 @@
    ]
   }
  },
- "punjab-2014": {
-  "69": {
-   "o": [
-    "H₂SO₄(aq) + H₂O(l) ⇌ 2H⁺ + SO₄²⁻",
-    "H₂SO₄(aq) + H₂O(l) ⇌ H⁺(aq) + HSO₄⁻",
-    "H₂SO₄(aq) + H₂O(l) ⇌ 2H⁺ + SO₄²⁻",
-    "H₂SO₄(aq) + H₂O(l) ⇌ H₃O⁺ + SO₄²⁻"
-   ]
-  }
- },
  "kp-2015": {
   "149": {
    "o": [
@@ -5850,6 +5840,1807 @@
   },
   "81": {
    "q": "For a gaseous reaction, A2 + 2B → 2AB, the following rate data obtained at 250K [Table] Rate of disappearance of A2, -d[A2]/dt (mole l⁻¹ s⁻¹): 1.2 x 10⁻⁵ at [A2] = 0.10, [B] = 0.01; 4.8 x 10⁻⁵ at [A2] = 0.10, [B] = 0.04; 2.4 x 10⁻⁵ at [A2] = 0.20, [B] = 0.01. Calculate the rate of formation of AB when [A2] = 0.02 M and [B] = 0.01 M at 250K."
+  }
+ },
+ "punjab-2014": {
+  "69": {
+   "o": [
+    "H₂SO₄(aq) + H₂O(l) ⇌ 2H⁺ + SO₄²⁻",
+    "H₂SO₄(aq) + H₂O(l) ⇌ H⁺(aq) + HSO₄⁻",
+    "H₂SO₄(aq) + H₂O(l) ⇌ 2H⁺ + SO₄²⁻",
+    "H₂SO₄(aq) + H₂O(l) ⇌ H₃O⁺ + SO₄²⁻"
+   ]
+  },
+  "1": {
+   "o": [
+    "kg m s⁻³ A⁻¹",
+    "kg s⁻² A⁻³",
+    "kg² m⁻² s⁻³ A",
+    "m s⁻¹ A⁻³"
+   ]
+  },
+  "4": {
+   "o": [
+    "Diffraction",
+    "Polarization",
+    "Interference",
+    "Surface tension"
+   ]
+  },
+  "6": {
+   "q": "What is the speed of an incompressible non-viscous liquid flowing out from ‘B’ contained in a container as shown in the figure? where AB = 5 m and g = 10 m/s²."
+  },
+  "7": {
+   "o": [
+    "P + ρv² = constant",
+    "2P + ρv² = constant",
+    "P + 2ρv² = constant",
+    "2P + 2ρv² = constant"
+   ]
+  },
+  "10": {
+   "q": "The distance between atoms is 0.30 nm. What will be the wavelength of X-rays at angle θ = 30° for 1st order diffraction?"
+  },
+  "11": {
+   "q": "A 100 kg man is standing in an elevator, which accidentally falls freely. What will be the weight of the person in the freely falling elevator (take g=10 m/s²)?"
+  },
+  "12": {
+   "o": [
+    "2π Hertz",
+    "π/2 Hertz",
+    "1/2π Hertz",
+    "π/4 Hertz"
+   ]
+  },
+  "13": {
+   "q": "A body performs simple harmonic motion with a period of 0.063 s and a maximum speed of 3.0 m s⁻¹. What are the values of the amplitude ‘x₀ (m)’ and angular frequency ‘ω (rad s⁻¹)’?",
+   "o": [
+    "x₀ = 0.03, ω = 100",
+    "x₀ = 0.19, ω = 16",
+    "x₀ = 5.3, ω = 16",
+    "x₀ = 3.3, ω = 100"
+   ]
+  },
+  "15": {
+   "q": "Potential energy of a mass spring system with respect to displacement during simple harmonic motion (SHM) is a U-shaped curve with its minimum at x = 0. [Figure: energy vs displacement graph] Which of the following represents the total energy of mass spring system during SHM?"
+  },
+  "17": {
+   "o": [
+    "N/a²",
+    "m/a³",
+    "Nm/a³",
+    "Na³/m"
+   ]
+  },
+  "18": {
+   "o": [
+    "n = N·N_A",
+    "n = N/N_A",
+    "n = N_A/N",
+    "n = N + N_A"
+   ]
+  },
+  "19": {
+   "q": "Which feature of the following graph represents Young’s Modulus? [Figure: straight-line graph with strain on the vertical axis and stress on the horizontal axis]",
+   "o": [
+    "Area under graph",
+    "Gradient of the graph",
+    "Reciprocal of the gradient",
+    "Product of gradient and area of the curve"
+   ]
+  },
+  "20": {
+   "o": [
+    "496.38 K",
+    "438.96 K",
+    "Zero",
+    "496.38 °F"
+   ]
+  },
+  "21": {
+   "q": "The relation between Celsius and Fahrenheit scales is C/100 = (F − 32)/180. At what temperature do both scales give the same reading?",
+   "o": [
+    "-100°",
+    "-40°",
+    "-180°",
+    "-273°"
+   ]
+  },
+  "22": {
+   "q": "A heat engine working according to second law of thermodynamics has 50% efficiency. What will be the temperature of its low temperature reservoir if high temperature reservoir is 327 °C?",
+   "o": [
+    "27 °C",
+    "127 °C",
+    "300 °C",
+    "600 °C"
+   ]
+  },
+  "23": {
+   "q": "Three NAND gates are connected as shown in the figure. Which of the following logic gates is formed in the connected circuit?"
+  },
+  "24": {
+   "q": "What is the output of the truth table for x = AB + AB̄? [Table: inputs A, B = 00, 01, 10, 11]"
+  },
+  "25": {
+   "q": "What is the reading of the ammeter as shown in the circuit diagram?"
+  },
+  "26": {
+   "q": "Three 6 Ω resistors are connected as shown in the diagram. What is the resistance between points ‘A’ and ‘B’?"
+  },
+  "27": {
+   "q": "The distance between the plates of a parallel plate capacitor is 2.0 mm and area of each plate is 2.0 m². The plates are in a vacuum. A potential difference of 1.0 x 10⁴ V is applied across the plates. Find the capacitance.",
+   "o": [
+    "4 x 10⁻³ F",
+    "3.54 x 10⁻⁹ F",
+    "8.85 x 10⁻⁹ F",
+    "9.0 x 10⁻⁹ F"
+   ]
+  },
+  "28": {
+   "o": [
+    "75 x 10⁷ T",
+    "60 x 10³ T",
+    "4π x 10⁻³ T",
+    "750π x 10³ T"
+   ]
+  },
+  "29": {
+   "q": "Due to current in a straight conductor the distance between magnetic field lines:"
+  },
+  "31": {
+   "q": "Stimulated emission of two photons ‘A’ and ‘B’ during LASER action is shown in the figure: [Figure: an excited atom falls from E₂ to E₁; photon A passes and photon B is given out with it] What is the relation of the wavelengths of the two photons?",
+   "o": [
+    "λA = λB",
+    "λA > λB",
+    "λA < λB",
+    "λA = 2λB"
+   ]
+  },
+  "32": {
+   "o": [
+    "Bones lie between the flesh",
+    "Bones are light in color",
+    "Bones contain material of low densities",
+    "Bones contain material of high densities"
+   ]
+  },
+  "33": {
+   "o": [
+    "Magnetic Resonance Imaging",
+    "Ultrasonography",
+    "Computerized Axial Tomography",
+    "Positron Emission Tomography"
+   ]
+  },
+  "36": {
+   "o": [
+    "2 x 10⁻¹⁹ J",
+    "1.6 x 10⁻¹⁹ J",
+    "3.2 x 10¹⁹ J",
+    "3.2 x 10⁻¹⁶ J"
+   ]
+  },
+  "39": {
+   "q": "A beta (β) particle is a fast-moving electron. During a β-decay how do the atomic number and mass number of a nucleus change?",
+   "o": [
+    "Atomic number remains the same; mass number increases by one",
+    "Atomic number increases by one; mass number decreases by two",
+    "Atomic number increases by one; mass number remains the same",
+    "Atomic number decreases by two; mass number decreases by four"
+   ]
+  },
+  "40": {
+   "q": "A Uranium isotope ²³²₉₂U undergoes one α-decay and one β-decay. What is the atomic number of the final product?"
+  },
+  "42": {
+   "q": "A radioactive isotope ‘W’ decays to ‘X’, which decays to ‘Y’, and ‘Y’ decays to ‘Z’ as represented below: W –β→ X –α→ Y –α→ Z. What is the change in the atomic number from ‘W’ to ‘Z’?",
+   "o": [
+    "Increases by 3",
+    "Decreases by 3",
+    "Increases by 5",
+    "Decreases by 5"
+   ]
+  },
+  "45": {
+   "q": "A polymer of empirical formula CH2 has molar mass of 28000 g mol⁻¹. Its molecular formula will be"
+  },
+  "46": {
+   "o": [
+    "6.02 x 10²⁴",
+    "6.02 x 10²³",
+    "3.01 x 10²⁴",
+    "3.01 x 10²³"
+   ]
+  },
+  "47": {
+   "o": [
+    "0 °C",
+    "4 °C",
+    "−4 °C",
+    "2 °C"
+   ]
+  },
+  "49": {
+   "q": "According to the number of protons, neutrons and electrons given in the table, which one of the following options is correct? [Table: protons, neutrons, electrons: As 33, 42, 30; Ga 31, 39, 28; Ca 20, 20, 20]",
+   "o": [
+    "As³⁺, Ga³⁺, Ca",
+    "As¹⁺, Ga²⁺, Ca",
+    "As³⁺, Ga³⁺, Ca²⁺",
+    "As¹⁺, Ga, Ca²⁺"
+   ]
+  },
+  "50": {
+   "q": "If the e/m value of electron is 1.7588 x 10¹¹ coulombs kg⁻¹, then what would be the mass of electron in grams (charge on electron is 1.6022 x 10⁻¹⁹ coulombs)?",
+   "o": [
+    "9.1095 x 10⁻³¹ g",
+    "91.095 x 10⁻³¹ g",
+    "9.1095 x 10⁻²⁸ g",
+    "0.919095 x 10⁻³³ g"
+   ]
+  },
+  "53": {
+   "q": "2H2 + O2 → 2H2O + 285.5 kJ mol⁻¹. What will be the enthalpy change in the above reaction?",
+   "o": [
+    "285.5 kJ/mol",
+    "Zero kJ/mol",
+    "-285.5 kJ/mol",
+    "1 kJ/mol"
+   ]
+  },
+  "54": {
+   "q": "Combustion of graphite to form CO2 can be done in two ways. Reactions are given as follows: C + O2 → CO2, ΔH = −393.7 kJ mol⁻¹; C + ½O2 → CO, ΔH = ?; CO + ½O2 → CO2, ΔH = −283 kJ mol⁻¹. What will be the enthalpy of formation of CO?",
+   "o": [
+    "-676 kJ mol⁻¹",
+    "-110 kJ mol⁻¹",
+    "110 kJ mol⁻¹",
+    "676 kJ mol⁻¹"
+   ]
+  },
+  "55": {
+   "q": "The value of equilibrium constant (Kc) for the reaction 2HF(g) ⇌ H2(g) + F2(g) is 10⁻¹³ at 2000 °C. Calculate the value of Kp for this reaction:",
+   "o": [
+    "2 x 10⁻¹³",
+    "10⁻¹³",
+    "186 x 10⁻¹³",
+    "3.48 x 10⁻⁹"
+   ]
+  },
+  "57": {
+   "q": "In SO₄²⁻ the oxidation number of Sulphur is"
+  },
+  "59": {
+   "q": "What will be the pH of a solution of NaOH with a concentration of 10⁻³ M?"
+  },
+  "61": {
+   "q": "For the reaction 2NO + O2 → 2NO2, the rate equation for the forward reaction is",
+   "o": [
+    "Rate = k [NO] [O2]",
+    "Rate = k [NO]²[O2]",
+    "Rate = k [NO2]²",
+    "Rate = k [NO2]"
+   ]
+  },
+  "62": {
+   "o": [
+    "β, cancer",
+    "α, cancer",
+    "α, kidney stone",
+    "β, kidney stone"
+   ]
+  },
+  "63": {
+   "q": "One mole of glucose was dissolved in 1 kg of water, ethanol, ether and benzene separately and the molal boiling point constant of each individual solution was found to be 0.52, 1.75, 2.16 and 2.70 °C kg mol⁻¹ respectively. Which of the following figures shows benzene as solvent in solution?"
+  },
+  "64": {
+   "o": [
+    "Decrease in atomic radius from ‘Si’ to ‘P’",
+    "Change in bonding and structure of two elements",
+    "Different densities of two elements",
+    "Increase in electron density from ‘Si’ to ‘P’"
+   ]
+  },
+  "65": {
+   "o": [
+    "Ne < N < C < B",
+    "B < N < C < Ne",
+    "B < C < N < Ne",
+    "Ne < B < C < N"
+   ]
+  },
+  "73": {
+   "q": "Which one of the following pairs of compounds is cis and trans isomers of each other?",
+   "o": [
+    "[Drawing: CH3–CH=CH–C2H5 twice, with CH3 and C2H5 once on the same side and once on opposite sides]",
+    "[Drawing: a butene and a propene]",
+    "[Drawing: CHCl=CHBr twice, with Cl and Br on the same side in both]",
+    "[Drawing: two molecules with different numbers of Br atoms]"
+   ]
+  },
+  "74": {
+   "o": [
+    "CH3–O–CH2–CH3",
+    "CH3–CO–CH2–CH3",
+    "CH3COCOOH",
+    "CH3–CH2CHO"
+   ]
+  },
+  "77": {
+   "o": [
+    "1-Bromo-1-chloro-2,2,2-trifluoroethane",
+    "2-Bromo-2-chloro-1,1,1-trifluoroethane",
+    "1,1,1-Trifluoro-2-bromo-2-chloroethane",
+    "2-Chloro-2-bromo-1,1,1-trifluoromethane"
+   ]
+  },
+  "78": {
+   "q": "If halogenoalkanes are mixed with an excess of ethanolic ammonia and heated under pressure, amines are formed. Which amine is formed in the following reaction? CH3CH2Br + NH3 → Amine",
+   "o": [
+    "CH3–CH2–NH–CH2–CH3",
+    "CH3–CH2–NH2",
+    "CH3–CH2–CH2–NH2",
+    "H2N–CH2–CH2–NH2"
+   ]
+  },
+  "82": {
+   "o": [
+    "[Drawing: benzene ring with three Br and no OH]",
+    "[Drawing: benzene ring with OH and Br at positions 2, 4 and 6]",
+    "[Drawing: benzene ring with OH and three Br at other positions]",
+    "[Drawing: benzene ring with OH and two Br]"
+   ]
+  },
+  "85": {
+   "o": [
+    "CH3–CH=N–NH–C6H4–NO2",
+    "(CH3)2C=N–NH–C6H4–NO2",
+    "CH3–CH=N–NH–C6H3(NO2)2",
+    "(CH3)2C=N–NH–C6H3(NO2)2"
+   ]
+  },
+  "86": {
+   "q": "For the reaction: ? + HCN –(base)→ CH3–C(OH)(CN)–C2H5. The missing compound is:"
+  },
+  "88": {
+   "q": "Organic compounds ‘X’ and ‘Y’ both can react with Na-Metal to evolve hydrogen gas. If ‘X’ and ‘Y’ react with each other form an organic compound ‘Z’ which gives fruity smell. What type of compound ‘X’, ‘Y’ and ‘Z’ are?",
+   "o": [
+    "X: Alcohol; Y: Ester; Z: Acetic acid",
+    "X: Alcohol; Y: Ester; Z: Mineral acid",
+    "X: Alcohol; Y: Acetic acid; Z: Ester",
+    "X: Alcohol; Y: Mineral acid; Z: Ester"
+   ]
+  },
+  "91": {
+   "o": [
+    "HOOC–CH(NH2)–CH2–CH2–COOH",
+    "HOOC–CH(NH2)–CH2–COOH",
+    "HOOC–CH2–NH2",
+    "HOOC–CH(NH2)–CH3"
+   ]
+  },
+  "93": {
+   "q": "The structure shown below represents: [Figure: a five-membered ring with two N atoms (NH and N), joined through CH2 to CH(NH2)–COOH]"
+  },
+  "97": {
+   "q": "Fats are a type of lipid called glycerides. They are esters of long chain carboxylic acids with:",
+   "o": [
+    "Propene-1,2,3-triol",
+    "Propane-1,2,3-triol",
+    "Propene-1,2,3-diol",
+    "Propane-1,2,3-diol"
+   ]
+  },
+  "101": {
+   "o": [
+    "CH2=CH2",
+    "CH2=CH–CH3",
+    "CH2=CH–Cl",
+    "CH2=CH–C6H5"
+   ]
+  },
+  "143": {
+   "q": "Non-disjunction of 21st pair of chromosomes in one of the gametes leads to 47 chromosomes in one individual. This condition is called"
+  },
+  "158": {
+   "o": [
+    "Landing → Tail contraction → Penetration → DNA injection",
+    "Penetration → Landing → Tail contraction → DNA injection",
+    "Tail contraction → Landing → DNA injection → Penetration",
+    "Landing → Penetration → Tail contraction → DNA injection"
+   ]
+  },
+  "187": {
+   "o": [
+    "Cervical",
+    "Thoracic",
+    "Lumbar",
+    "Sacrum"
+   ]
+  },
+  "196": {
+   "o": [
+    "Cell-mediated response",
+    "Humoral immune response",
+    "Active immunity",
+    "Passive immunity"
+   ]
+  },
+  "201": {
+   "o": [
+    "Glycolysis",
+    "Ribulose Bisphosphate",
+    "Glyceraldehyde 3-phosphate",
+    "NADH"
+   ]
+  },
+  "205": {
+   "q": "Pyruvate is changed into Acetyl CoA. At the same time:",
+   "o": [
+    "FAD⁺ → FADH",
+    "NAD⁺ → NADH",
+    "NADH → NAD⁺ + H⁺",
+    "FADH⁺ → FAD + H⁺"
+   ]
+  },
+  "208": {
+   "o": [
+    "Exonucleases",
+    "Endonucleases",
+    "Polymerases",
+    "Reverse transcriptases"
+   ]
+  },
+  "209": {
+   "o": [
+    "Heating → Cooling → Add primer → Copying of strand",
+    "Heating → Add primer → Cooling → Copying of strand",
+    "Add primer → Heating → Cooling → Copying of strand",
+    "Cooling → Add primer → Heating → Copying of strand"
+   ]
+  },
+  "214": {
+   "q": "How many food chains are present in the following food web? [Figure: food web with fox, grass, snake, dog, frog, beetle, spider, caterpillar, slug, wood-boring beetle, wood louse, leaves and wood bark]"
+  },
+  "216": {
+   "q": "When a gene suppresses the effects of a gene at another locus, this is known as"
+  }
+ },
+ "sindh-2014": {
+  "4": {
+   "q": "[Passage: What is life? A little scum of no importance on the surface of an unimportant globe circling round a second-rate star? An accidental conglomeration of atoms which have come together by an odd chance, the result of an exceedingly improbable happening? That is what some astronomers would have us think. Looking out into the depth of space, they have discovered a universe of unthinkable dimensions. A billion suns in our own galaxy, beyond it perhaps a billion galaxies, only revealed to us as tiny smudges on a photographic plate. No wonder they are impressed by the enormous disparity between the scaffolding and the result. Life seemed to be, as Jeans said, 'an utterly unimportant by-product' in 'a universe which was clearly not designed for life, and which, to all appearances, is either totally indifferent or definitely hostile to it'. It seemed 'incredible that the universe can have been designed primarily to produce life like our own; had it been so, surely we might have expected to find a better proportion between the magnitude of the mechanism and the amount of the product.] According to the author if the universe had been designed primarily to produce life like our own, then:",
+   "o": [
+    "there would have been a smaller proportion for us",
+    "there would have been a better proportion for us",
+    "there would have been more luxuries in the universe",
+    "there would have been many galaxies containing many creatures",
+    "there would have been many new stars and earths"
+   ]
+  },
+  "5": {
+   "q": "Complete the sentence by choosing the most appropriate option. The tree must ______ planted over fifty years ago.",
+   "o": [
+    "been",
+    "be been",
+    "would been",
+    "have been",
+    "have had"
+   ]
+  },
+  "6": {
+   "q": "Complete the sentence by choosing the most appropriate option. It is quite ______ for poor people to be happier than rich people."
+  },
+  "7": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: The office is so busy that two extra clerks have had to be taken on.",
+   "o": [
+    "The",
+    "busy",
+    "extra",
+    "have had",
+    "No error."
+   ]
+  },
+  "8": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: Mr. Ahmed is to old to work now; he depends upon his son.",
+   "o": [
+    "Mr.",
+    "to",
+    "work now",
+    "depends",
+    "No error."
+   ]
+  },
+  "11": {
+   "q": "A circuit in which there is a current of 5 amp is changed so that the current falls to zero in 0.1 s. If an average e.m.f. of 200 volts is induced, what is the self inductance of the circuit?"
+  },
+  "13": {
+   "q": "A galvanometer has a resistance of 20 ohms and a full scale deflection when a current of 0.001 ampere flows in it. What is the value of the series resistance to convert it into a voltmeter of range 10 volts?"
+  },
+  "14": {
+   "o": [
+    "¹¹₁₁Na",
+    "¹²₁₂Na",
+    "²³₁₁Na",
+    "²³₂₃Na",
+    "¹¹₁₂Na"
+   ]
+  },
+  "15": {
+   "o": [
+    "Wave lengths",
+    "Intensities of electromagnetic radiations emitted by atoms",
+    "Intensities of electromagnetic radiations absorbed by atoms",
+    "All of the above",
+    "Both B and C"
+   ]
+  },
+  "16": {
+   "q": "The detection and estimation of an element in a mixture is sometimes nearly impossible, if it is present in very minute traces or if its chemical properties are very similar to those of other elements in the mixture. An effective technique that has been developed for these purposes is known as:"
+  },
+  "17": {
+   "q": "How much energy is dissipated as heat in 20 s by a 100Ω resistor that carries a current of 0.5 A?",
+   "o": [
+    "50 J",
+    "100 J",
+    "250 J",
+    "500 J",
+    "1, 000 J"
+   ]
+  },
+  "20": {
+   "q": "Kelvin, the unit of thermodynamic temperature is ______ of the thermodynamic temperature of the triple point of water.",
+   "o": [
+    "1 / 100",
+    "1 / 212",
+    "1 / 273.16",
+    "1 / 32",
+    "1/ 98"
+   ]
+  },
+  "21": {
+   "q": "The scalar product (2i − j + 3k)·(3i + 2j − k) is:"
+  },
+  "22": {
+   "o": [
+    "20 meters downward",
+    "30 meters downward",
+    "40 meters upward",
+    "50 meters upward",
+    "60 meters upward"
+   ]
+  },
+  "24": {
+   "q": "A moon of mass 'm' orbits a planet of mass 100m. Let the strength of the gravitational force exerted by the planet on the moon be denoted by F₁, and let the strength of the gravitational force exerted by the moon on the planet be F₂. Which of the following is true?",
+   "o": [
+    "F₁ is ten times greater than F₂",
+    "F₁ is ten times smaller than F₂",
+    "F₂ is ten times greater than F₁",
+    "F₂ is ten times smaller than F₁",
+    "F₁ is equal to F₂"
+   ]
+  },
+  "26": {
+   "o": [
+    "0.5 s",
+    "1s",
+    "1.7 s",
+    "2 s",
+    "14 s"
+   ]
+  },
+  "27": {
+   "o": [
+    "Becomes double",
+    "Becomes one fourth",
+    "Becomes one third",
+    "Remains same",
+    "Becomes half."
+   ]
+  },
+  "28": {
+   "o": [
+    "Angular velocity ... linear velocity ... angular momentum ... linear momentum",
+    "Linear velocity ... linear momentum ... angular velocity ... angular momentum",
+    "Angular momentum ... angular velocity ... linear momentum ... linear velocity",
+    "Linear momentum ... angular velocity ... angular momentum ... linear velocity",
+    "Linear momentum ... angular momentum ... linear velocity ... angular velocity"
+   ]
+  },
+  "29": {
+   "o": [
+    "negative ... positive",
+    "positive ... negative",
+    "positive ... positive",
+    "negative ... negative",
+    "insufficient information"
+   ]
+  },
+  "31": {
+   "o": [
+    "1 m",
+    "2 m",
+    "3 m",
+    "4 m"
+   ]
+  },
+  "32": {
+   "q": "When a force acts at right angles to the displacement (θ = 90°) the work is zero i.e., the force does not produce work. Identify the example/s from the following when work is zero. I. it is considered \"hard work\" to hold a heavy stone stationary at stretched hand II. a person walks along a level surface while carrying a box III. when a body moves in circular path",
+   "o": [
+    "I only",
+    "II only",
+    "III only",
+    "II and III only",
+    "I, II, III"
+   ]
+  },
+  "33": {
+   "q": "A neutron travels a distance of 12 m in a time interval of 3.6 x 10⁻⁴ s. Assuming its speed was constant, its kinetic energy is: (take 1.7x 10⁻²⁷ kg as the mass of neutron)"
+  },
+  "35": {
+   "q": "A microscope has an objective of 10 mm focal length and eye piece of 25 mm focal length. What is the distance between the lenses, if the object is in sharp focus when it is 10.5 mm from the objective?",
+   "o": [
+    "115 mm",
+    "232.7 mm",
+    "417 mm",
+    "716 mm",
+    "617 mm"
+   ]
+  },
+  "36": {
+   "o": [
+    "I only",
+    "II only",
+    "III only",
+    "I and III only",
+    "I, II and III"
+   ]
+  },
+  "37": {
+   "q": "A steel rod has a length of 15 m at a temperature of 30°C. If the temperature is raised to 45°C, the increase in its length is: (α =1.1x10⁻⁵ K⁻¹)",
+   "o": [
+    "537.1x10⁻⁵ m",
+    "447.5x 10⁻⁵ m",
+    "327.5x 10⁻⁵ m",
+    "247.5x 10⁻⁵ m",
+    "127.5x 10⁻⁵ m"
+   ]
+  },
+  "38": {
+   "o": [
+    "1x10³ liters",
+    "3x10³ liters",
+    "5x10³ liters",
+    "7 x10³ liters",
+    "9 x10³ liters"
+   ]
+  },
+  "39": {
+   "q": "In the circuit shown below, 4 amperes is the current through R₁. The potential difference across R₁ in volts is: [Diagram: R₁ = 30Ω in parallel with R₂ = 60Ω, in series with R₃ = 70Ω; total voltage V_T]"
+  },
+  "40": {
+   "q": "Germanium and silicon are semiconductors having crystalline structures. Both these materials have ______ valence electrons in their outer most shells."
+  },
+  "42": {
+   "q": "In the reaction R–C≡C–R → ? the reagent used to convert alkyne into trans alkene is:",
+   "o": [
+    "Ni",
+    "Lindlar catalyst",
+    "B₂H₆ / CH₃COOH",
+    "Li / NH₃",
+    "C₆H₆"
+   ]
+  },
+  "43": {
+   "q": "Ethanol, when reacted with PCl₅ gave A, POCl₃ and HCl. A reacts with AgNO₂, to form B and AgCl. A and B are respectively:",
+   "o": [
+    "C₂H₅Cl and C₂H₅OC₂H₅.",
+    "C₂H₆ and C₂H₅OC₂H₅",
+    "C₂H₅Cl and C₂H₅NO₂",
+    "C₂H₆ and C₂H₅NO₂",
+    "C₂H₆ and C₂H₆NO"
+   ]
+  },
+  "44": {
+   "o": [
+    "They are formed from hydrogen and most electropositive element",
+    "They are used as reducing agents",
+    "They give H₂ from H₂O",
+    "They are ionic in nature",
+    "They are covalent in nature"
+   ]
+  },
+  "45": {
+   "o": [
+    "Na₂O",
+    "Na₂O₃",
+    "Na₂O₂",
+    "NaO₂"
+   ]
+  },
+  "46": {
+   "q": "H₂SO₄ has great affinity for water because:"
+  },
+  "47": {
+   "o": [
+    "Cu-Zn",
+    "Cu-Zn-Sn",
+    "TiH₁.₇₃",
+    "V₂O₅"
+   ]
+  },
+  "48": {
+   "q": "Monosaccharides contain ______ carbon atoms."
+  },
+  "49": {
+   "q": "Zinc reacts with dil. H₂SO₄ to give H₂. It also reacts with conc. H₂SO₄ to form SO₂. In these reactions",
+   "o": [
+    "Zn reduces H⁺ to H₂",
+    "Zn oxidizes H⁺ to H₂",
+    "Zn reduces SO₄²⁻ to SO₂",
+    "Zn oxidizes SO₄²⁻ to SO₂"
+   ]
+  },
+  "50": {
+   "q": "The reaction: Cl₂ +H₂O → HCl + HOCl is an example of:"
+  },
+  "51": {
+   "o": [
+    "4s orbital",
+    "Small energy difference between 3d and 4s orbital",
+    "Large energy difference between 3d and 4s orbital",
+    "Electrons of only 3d orbital take part in bond formation",
+    "Electrons of only 4s orbital take part in bond formation"
+   ]
+  },
+  "52": {
+   "o": [
+    "Pure solid",
+    "Super cooled liquid",
+    "Mixture of sodium and calcium",
+    "Crystalline form of Na₂CO₃",
+    "Alloy"
+   ]
+  },
+  "54": {
+   "q": "The catalyst used in the reaction CHCl₃ + ½O₂ → COCl₂ + HCl is ______ and its nature is ______.",
+   "o": [
+    "5% methyl alcohol ... Negative",
+    "2% Ethyl alcohol ... Negative",
+    "V₂O₅ ... Positive",
+    "Al₂O₃ ... Negative"
+   ]
+  },
+  "56": {
+   "q": "In the following reaction: 3Br₂ + 6CO₃²⁻ + 3H₂O → 5Br⁻ + BrO₃⁻ + 6HCO₃⁻",
+   "o": [
+    "bromine is reduced and water is oxidized",
+    "bromine is both reduced and oxidized",
+    "bromine is oxidized and carbonate is reduced",
+    "bromine is neither reduced nor oxidized"
+   ]
+  },
+  "57": {
+   "q": "The lower part of the \"Solvay tower\" has been cooled during the manufacture of soda ash because:",
+   "o": [
+    "this facilitates the production of soda ash",
+    "it decreases the solubility of Na₂CO₃.",
+    "this controls the flow of brine",
+    "it decreases the solubility of NaHCO₃."
+   ]
+  },
+  "58": {
+   "o": [
+    "Li",
+    "Mg",
+    "Sr",
+    "Be",
+    "Ba"
+   ]
+  },
+  "59": {
+   "q": "When the following reaction is balanced, what is the net ionic charge on the right side of the equation? …H⁺ + …MnO₄⁻ + …Fe²⁺ → …Mn²⁺ + …Fe³⁺ + …H₂O",
+   "o": [
+    "+5",
+    "+7",
+    "+10",
+    "+17",
+    "The net ionic charge on either side must be zero."
+   ]
+  },
+  "60": {
+   "q": "In which of the following gaseous equilibria is more yield of the product formed by decreasing pressure?",
+   "o": [
+    "N₂ + O₂ ⇌ 2NO",
+    "PCl₅ ⇌ PCl₃ + Cl₂",
+    "2NO₂ ⇌ N₂O₄",
+    "2NH₃ ⇌ N₂ + 3H₂"
+   ]
+  },
+  "62": {
+   "o": [
+    "Aufbau principle",
+    "Heisenberg's principle",
+    "Hund's rule",
+    "Planck's statement",
+    "None of the above"
+   ]
+  },
+  "63": {
+   "q": "The chemical analysis of a compound having molecular mass 188 gives C = 12.8%, H = 2.1% and Br = 85.1%. Its molecular formula is:",
+   "o": [
+    "CH₂Br",
+    "C₂H₄Br₂",
+    "C₂H₄Br",
+    "CH₂(Br)₂",
+    "C₂H₂(Br)₃"
+   ]
+  },
+  "64": {
+   "q": "The stability of ionic crystal depends principally on:"
+  },
+  "66": {
+   "q": "Which of the following statements is/are true with regard to the reaction 2SO₃(g) ⇌ 2SO₂(g) + O₂(g), in which the forward reaction is endothermic?",
+   "o": [
+    "The forward reaction is favoured at higher pressure and higher temperature",
+    "The forward reaction is favoured at lower pressure and higher temperature",
+    "At constant temperature, more SO₂, is formed at equilibrium if the total pressure is increased",
+    "At constant total pressure, more O₂, is formed at equilibrium if the temperature is increased",
+    "Both B&D"
+   ]
+  },
+  "68": {
+   "o": [
+    "Hess's law",
+    "Henry's law",
+    "Kirchhoff's law",
+    "Clapeyron equation",
+    "Boyle's law"
+   ]
+  },
+  "69": {
+   "q": "IUPAC name of the given compound is: [Diagram: CH₃—CH(CH₂OH)—CH₂—CH(CH₃)—CH₂—CH₃]",
+   "o": [
+    "1,4-Dimethyl hexanol",
+    "2,4-Diethyl hexanol",
+    "4,5-Dimethyl hexanol",
+    "4-Methyl-5-ethyl hexanol",
+    "2,4-Dimethyl hexanol"
+   ]
+  },
+  "70": {
+   "q": "X deactivates the ring and directs ortho and para. X is: [Diagram: benzene ring with substituent X]",
+   "o": [
+    "OH",
+    "Br",
+    "NH₃⁺",
+    "NO₂",
+    "NH₂"
+   ]
+  },
+  "71": {
+   "q": "The first cell to contain the diploid number of chromosomes is: [Diagram: fertilization and cleavage stages 1-12]"
+  },
+  "72": {
+   "q": "A female gamete containing the monoploid (haploid) number of chromosomes is: [Diagram: fertilization and cleavage stages 1-12]"
+  },
+  "75": {
+   "o": [
+    "Expected ratio red to white: 1:1; obtained ratio red to white: 2:1",
+    "Expected ratio red to white: 1:1; obtained ratio red to white: 3:1",
+    "Expected ratio red to white: 3:1; obtained ratio red to white: 2:1",
+    "Expected ratio red to white: 3:1; obtained ratio red to white: 3:1"
+   ]
+  },
+  "76": {
+   "q": "The following observations refer to evolution: I. Inherited variations which are 'favoured' in particular environment are passed on. II. There is a struggle for existence. III. In time, 'favoured' inherited variations may accumulate causing gradual changes in the organism. IV. Although populations tend to overproduce, they remain more or less constant in numbers from generation to generation. In what sequence should the statements be placed to support Darwin's theory of evolution?",
+   "o": [
+    "I, II, III, IV",
+    "II, I, III, IV",
+    "III, I, IV, II",
+    "IV, I, II, III",
+    "IV, II, I, III"
+   ]
+  },
+  "77": {
+   "q": "The diagram shows the ultra structure of a chloroplast as seen in section. What are the functions of P, Q and R? [Diagram: chloroplast section with labels P, Q, R]"
+  },
+  "78": {
+   "q": "Consider the following statements about biological communities: I. Their members share a common gene pool. II. The community remains stable even though some physical aspect of the environment may undergo change. III. It consists of all the populations living in a particular area. IV. A community interacts with non-living environment and both function together to form ecosystem. Which two of the above statements are true?"
+  },
+  "79": {
+   "q": "Four events in the transmission of nerve impulses across synapses are: I. depolarisation of the presynaptic membrane II. propagation of postsynaptic action potential III. reabsorption of the transmitter substance IV. release of transmitter substance into the synaptic cleft In which sequence do these events occur? FIRST → LAST",
+   "o": [
+    "I, III, II, IV",
+    "I, IV, II, III",
+    "IV, I, III, II",
+    "IV, III, I, II",
+    "II, I, IV, III"
+   ]
+  },
+  "86": {
+   "q": "The diagram shows how water is lost from a leaf: [Diagram: leaf with arrows labelled \"water vapour\"] By which process is the water lost?",
+   "o": [
+    "osmosis",
+    "photosynthesis",
+    "translocation",
+    "transpiration",
+    "transcription"
+   ]
+  },
+  "87": {
+   "o": [
+    "Gametophyte are photosynthetic and partially independent than sporophyte",
+    "Sporophytes are totally dependent on gametophytes",
+    "Gametophytes are totally dependent on sporophytes",
+    "Both gametophytes and sporophytes are totally dependent on each other",
+    "Both gametophytes and sporophytes are totally independent of each other"
+   ]
+  },
+  "88": {
+   "o": [
+    "A tail and an air bladder",
+    "Unpaired and paired fins",
+    "Streamlined body",
+    "Gills and strong sense of smell",
+    "All of the above"
+   ]
+  },
+  "89": {
+   "q": "The diagram represents the human respiratory system. [Diagram: thorax with labels X (lung), Y (ribs/intercostal muscles), Z (diaphragm)] Which structure(s) contain(s) muscles that contract when breathing in?"
+  },
+  "90": {
+   "o": [
+    "arachnids ... crustaceans ... insects ... myriapods",
+    "crustaceans ... myriapods ... insects ... arachnids",
+    "insects ... arachnids ... myriapods ... crustaceans",
+    "myriapods ... arachnids ... crustaceans ... insects",
+    "myriapods ... crustaceans ... arachnids ... insects"
+   ]
+  },
+  "91": {
+   "o": [
+    "cell membrane",
+    "cell wall",
+    "cytoplasm",
+    "vacuole",
+    "all of the above"
+   ]
+  },
+  "92": {
+   "o": [
+    "It disappears at the time of cell division",
+    "There is only one nucleolus in every cell",
+    "It plays important role in the synthesis of ribonucleic acid and ribosomes in prokaryotic cells",
+    "It helps in destroying worn out organelles",
+    "It captures energy for the cell"
+   ]
+  },
+  "97": {
+   "q": "Which of the following structure(s) is/are found in a generalized bacterial cell?"
+  }
+ },
+ "balochistan-2014": {
+  "1": {
+   "q": "Choose the lettered word or phrase that is most nearly opposite in meaning to the word in capital letters. DISTRESS:"
+  },
+  "2": {
+   "q": "Choose the lettered word or phrase that is most nearly opposite in meaning to the word in capital letters. SWIFT:"
+  },
+  "3": {
+   "q": "[Passage: What is life? A little scum of no importance on the surface of an unimportant globe circling round a second-rate star? An accidental conglomeration of atoms which have come together by an odd chance, the result of an exceedingly improbable happening? That is what some astronomers would have us think. Looking out into the depth of space, they have discovered a universe of unthinkable dimensions. A billion suns in our own galaxy, beyond it perhaps a billion galaxies, only revealed to us as tiny smudges on a photographic plate. No wonder they are impressed by the enormous disparity between the scaffolding and the result. Life seemed to be, as Jeans said, 'an utterly unimportant by-product' in 'a universe which was clearly not designed for life, and which, to all appearances, is either totally indifferent or definitely hostile to it'. It seemed 'incredible that the universe can have been designed primarily to produce life like our own; had it been so, surely we might have expected to find a better proportion between the magnitude of the mechanism and the amount of the product.] The title of the passage can be:"
+  },
+  "4": {
+   "q": "[Passage: What is life? A little scum of no importance on the surface of an unimportant globe circling round a second-rate star? An accidental conglomeration of atoms which have come together by an odd chance, the result of an exceedingly improbable happening? That is what some astronomers would have us think. Looking out into the depth of space, they have discovered a universe of unthinkable dimensions. A billion suns in our own galaxy, beyond it perhaps a billion galaxies, only revealed to us as tiny smudges on a photographic plate. No wonder they are impressed by the enormous disparity between the scaffolding and the result. Life seemed to be, as Jeans said, 'an utterly unimportant by-product' in 'a universe which was clearly not designed for life, and which, to all appearances, is either totally indifferent or definitely hostile to it'. It seemed 'incredible that the universe can have been designed primarily to produce life like our own; had it been so, surely we might have expected to find a better proportion between the magnitude of the mechanism and the amount of the product.] According to the author if the universe had been designed primarily to produce life like our own, then:",
+   "o": [
+    "there would have been a smaller proportion for us",
+    "there would have been a better proportion for us",
+    "there would have been more luxuries in the universe",
+    "there would have been many galaxies containing many creatures",
+    "there would have been many new stars and earths"
+   ]
+  },
+  "5": {
+   "q": "Complete the sentence by choosing the most appropriate option. The tree must ______ planted over fifty years ago."
+  },
+  "6": {
+   "q": "Complete the sentence by choosing the most appropriate option. It is quite ______ for poor people to be happier than rich people."
+  },
+  "7": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: The office is so busy that two extra clerks have had to be taken on."
+  },
+  "8": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: Mr. Ahmed is to old to work now; he depends upon his son."
+  },
+  "9": {
+   "q": "Choose the word most similar in meaning to the capitalized one. MEDITATIVE:"
+  },
+  "10": {
+   "q": "Choose the word most similar in meaning to the capitalized one. AMAZEMENT:"
+  },
+  "11": {
+   "q": "A circuit in which there is a current of 5 amp is changed so that the current falls to zero in 0.1 s. If an average e.m.f. of 200 volts is induced, what is the self inductance of the circuit?"
+  },
+  "14": {
+   "o": [
+    "¹¹₁₁Na",
+    "¹²₁₂Na",
+    "²³₁₁Na",
+    "²³₂₃Na",
+    "¹¹₁₂Na"
+   ]
+  },
+  "15": {
+   "q": "The atomic spectra deal with the measurement of:"
+  },
+  "16": {
+   "q": "The detection and estimation of an element in a mixture is sometimes nearly impossible, if it is present in very minute traces or if its chemical properties are very similar to those of other elements in the mixture. An effective technique that has been developed for these purposes is known as:"
+  },
+  "21": {
+   "q": "The scalar product (2i − j + 3k)·(3i + 2j − k) is:"
+  },
+  "24": {
+   "q": "A moon of mass 'm' orbits a planet of mass 100m. Let the strength of the gravitational force exerted by the planet on the moon be denoted by F₁, and let the strength of the gravitational force exerted by the moon on the planet be F₂. Which of the following is true?"
+  },
+  "28": {
+   "q": "A body having translatory motion possesses ______ and ______. In the same way, a body having rotatory motion possesses ______ and ______.",
+   "o": [
+    "Angular velocity ... linear velocity ... angular momentum ... linear momentum",
+    "Linear velocity ... linear momentum ... angular velocity ... angular momentum",
+    "Angular momentum ... angular velocity ... linear momentum ... linear velocity",
+    "Linear momentum ... angular velocity ... angular momentum ... linear velocity",
+    "Linear momentum ... angular momentum ... linear velocity ... angular velocity"
+   ]
+  },
+  "32": {
+   "q": "When a force acts at right angles to the displacement (θ = 90°) the work is zero i.e., the force does not produce work. Identify the example/s from the following when work is zero. I. it is considered \"hard work\" to hold a heavy stone stationary at stretched hand II. a person walks along a level surface while carrying a box III. when a body moves in circular path"
+  },
+  "33": {
+   "q": "A neutron travels a distance of 12 m in a time interval of 3.6 x 10⁻⁴ s. Assuming its speed was constant, its kinetic energy is: (take 1.7x 10⁻²⁷ kg as the mass of neutron)"
+  },
+  "35": {
+   "q": "A microscope has an objective of 10 mm focal length and eye piece of 25 mm focal length. What is the distance between the lenses, if the object is in sharp focus when it is 10.5 mm from the objective?"
+  },
+  "37": {
+   "q": "A steel rod has a length of 15 m at a temperature of 30°C. If the temperature is raised to 45°C, the increase in its length is: (α =1.1x10⁻⁵ K⁻¹)"
+  },
+  "42": {
+   "q": "In the reaction R–C≡C–R → ? the reagent used to convert alkyne into trans alkene is:",
+   "o": [
+    "Ni",
+    "Lindlar catalyst",
+    "B₂H₆ / CH₃COOH",
+    "Li / NH₃",
+    "C₆H₆"
+   ]
+  },
+  "43": {
+   "q": "Ethanol, when reacted with PCl₅ gave A, POCl₃ and HCl. A reacts with AgNO₂, to form B and AgCl. A and B are respectively:",
+   "o": [
+    "C₂H₅Cl and C₂H₅OC₂H₅.",
+    "C₂H₆ and C₂H₅OC₂H₅",
+    "C₂H₅Cl and C₂H₅NO₂",
+    "C₂H₆ and C₂H₅NO₂",
+    "C₂H₆ and C₂H₆NO"
+   ]
+  },
+  "44": {
+   "o": [
+    "They are formed from hydrogen and most electropositive element",
+    "They are used as reducing agents",
+    "They give H₂ from H₂O",
+    "They are ionic in nature",
+    "They are covalent in nature"
+   ]
+  },
+  "49": {
+   "q": "Zinc reacts with dil. H₂SO₄ to give H₂. It also reacts with conc. H₂SO₄ to form SO₂. In these reactions",
+   "o": [
+    "Zn reduces H⁺ to H₂",
+    "Zn oxidizes H⁺ to H₂",
+    "Zn reduces SO₄²⁻ to SO₂",
+    "Zn oxidizes SO₄²⁻ to SO₂"
+   ]
+  },
+  "51": {
+   "o": [
+    "4s orbital",
+    "Small energy difference between 3d and 4s orbital",
+    "Large energy difference between 3d and 4s orbital",
+    "Electrons of only 3d orbital take part in bond formation",
+    "Electrons of only 4s orbital take part in bond formation"
+   ]
+  },
+  "52": {
+   "o": [
+    "Pure solid",
+    "Super cooled liquid",
+    "Mixture of sodium and calcium",
+    "Crystalline form of Na₂CO₃",
+    "Alloy"
+   ]
+  },
+  "54": {
+   "q": "The catalyst used in the reaction CHCl₃ + ½O₂ → COCl₂ + HCl is ______ and its nature is ______.",
+   "o": [
+    "5% methyl alcohol ... Negative",
+    "2% Ethyl alcohol ... Negative",
+    "V₂O₅ ... Positive",
+    "Al₂O₃ ... Negative"
+   ]
+  },
+  "56": {
+   "q": "In the following reaction: 3Br₂ + 6CO₃²⁻ + 3H₂O → 5Br⁻ + BrO₃⁻ + 6HCO₃⁻",
+   "o": [
+    "bromine is reduced and water is oxidized",
+    "bromine is both reduced and oxidized",
+    "bromine is oxidized and carbonate is reduced",
+    "bromine is neither reduced nor oxidized"
+   ]
+  },
+  "57": {
+   "q": "The lower part of the \"Solvay tower\" has been cooled during the manufacture of soda ash because:",
+   "o": [
+    "this facilitates the production of soda ash",
+    "it decreases the solubility of Na₂CO₃.",
+    "this controls the flow of brine",
+    "it decreases the solubility of NaHCO₃."
+   ]
+  },
+  "58": {
+   "o": [
+    "Li",
+    "Mg",
+    "Sr",
+    "Be",
+    "Ba"
+   ]
+  },
+  "59": {
+   "q": "When the following reaction is balanced, what is the net ionic charge on the right side of the equation? …H⁺ + …MnO₄⁻ + …Fe²⁺ → …Mn²⁺ + …Fe³⁺ + …H₂O"
+  },
+  "60": {
+   "q": "In which of the following gaseous equilibria is more yield of the product formed by decreasing pressure?",
+   "o": [
+    "N₂ + O₂ ⇌ 2NO",
+    "PCl₅ ⇌ PCl₃ + Cl₂",
+    "2NO₂ ⇌ N₂O₄",
+    "2NH₃ ⇌ N₂ + 3H₂"
+   ]
+  },
+  "62": {
+   "o": [
+    "Aufbau principle",
+    "Heisenberg's principle",
+    "Hund's rule",
+    "Planck's statement",
+    "None of the above"
+   ]
+  },
+  "63": {
+   "q": "The chemical analysis of a compound having molecular mass 188 gives C = 12.8%, H = 2.1% and Br = 85.1%. Its molecular formula is:",
+   "o": [
+    "CH₂Br",
+    "C₂H₄Br₂",
+    "C₂H₄Br",
+    "CH₂(Br)₂",
+    "C₂H₂(Br)₃"
+   ]
+  },
+  "64": {
+   "q": "The stability of ionic crystal depends principally on:"
+  },
+  "66": {
+   "q": "Which of the following statements is/are true with regard to the reaction 2SO₃(g) ⇌ 2SO₂(g) + O₂(g), in which the forward reaction is endothermic?"
+  },
+  "67": {
+   "q": "The chemical reactions in which reactants require high amount of activation energy are generally:"
+  },
+  "68": {
+   "o": [
+    "Hess's law",
+    "Henry's law",
+    "Kirchhoff's law",
+    "Clapeyron equation",
+    "Boyle's law"
+   ]
+  },
+  "69": {
+   "o": [
+    "1,4-Dimethyl hexanol",
+    "2,4-Diethyl hexanol",
+    "4,5-Dimethyl hexanol",
+    "4-Methyl-5-ethyl hexanol",
+    "2,4-Dimethyl hexanol"
+   ]
+  },
+  "70": {
+   "q": "X deactivates the ring and directs ortho and para. X is: [Diagram: benzene ring with substituent X]"
+  },
+  "72": {
+   "q": "A female gamete containing the monoploid (haploid) number of chromosomes is: [Diagram: fertilization and cleavage stages 1-12]"
+  },
+  "76": {
+   "q": "The following observations refer to evolution: I. Inherited variations which are 'favoured' in particular environment are passed on. II. There is a struggle for existence. III. In time, 'favoured' inherited variations may accumulate causing gradual changes in the organism. IV. Although populations tend to overproduce, they remain more or less constant in numbers from generation to generation. In what sequence should the statements be placed to support Darwin's theory of evolution?"
+  },
+  "78": {
+   "q": "Consider the following statements about biological communities: I. Their members share a common gene pool. II. The community remains stable even though some physical aspect of the environment may undergo change. III. It consists of all the populations living in a particular area. IV. A community interacts with non-living environment and both function together to form ecosystem. Which two of the above statements are true?"
+  },
+  "88": {
+   "o": [
+    "A tail and an air bladder",
+    "Unpaired and paired fins",
+    "Streamlined body",
+    "Gills and strong sense of smell",
+    "All of the above"
+   ]
+  },
+  "97": {
+   "q": "Which of the following structure(s) is/are found in a generalized bacterial cell?"
+  }
+ },
+ "kp-2014": {
+  "3": {
+   "q": "The cross between two dissimilar individuals is called:",
+   "o": [
+    "Test cross",
+    "Interbreeding",
+    "Epistasis",
+    "Hybridization"
+   ]
+  },
+  "4": {
+   "q": "'CHUCKLE' means:"
+  },
+  "5": {
+   "q": "Cell wall of gram positive bacteria is composed of:"
+  },
+  "6": {
+   "q": "Shade loving plants are called:",
+   "o": [
+    "Halophytes",
+    "Mesophytes",
+    "Sciophytes",
+    "Xerophytes"
+   ]
+  },
+  "7": {
+   "q": "Which of the following is a Lewis acid?"
+  },
+  "8": {
+   "q": "Ethanol (CH3CH2OH) and dimethyl ether (CH3OCH3) are best considered as:",
+   "o": [
+    "Structural isomers",
+    "Stereo isomers",
+    "Enantiomers",
+    "Diastereomers"
+   ]
+  },
+  "10": {
+   "q": "Which derived unit below is equivalent to the SI unit for magnetic field strength, the tesla, T?"
+  },
+  "11": {
+   "q": "A certain radionuclide decays by emitting an α-particle. What is the difference between the atomic numbers of the parent and the daughter nuclides?"
+  },
+  "14": {
+   "o": [
+    "Hutton and Lyell",
+    "Lamarck",
+    "George Cuvier",
+    "Darwin"
+   ]
+  },
+  "16": {
+   "q": "\"Photo-phosphorylation\" is:"
+  },
+  "17": {
+   "q": "Light absorbing pigment in photosystem I is:"
+  },
+  "19": {
+   "q": "Which of the following compounds will react with methyl magnesium iodide followed by acid hydrolysis to give ethyl alcohol?"
+  },
+  "20": {
+   "o": [
+    "Conformational isomers",
+    "Metamers",
+    "Geometrical isomers",
+    "Enantiomers"
+   ]
+  },
+  "25": {
+   "q": "The hormone released by the posterior pituitary that stimulates the contraction of uterine and mammary gland muscles is called:",
+   "o": [
+    "Prolactin",
+    "LH",
+    "FSH",
+    "Oxytocin"
+   ]
+  },
+  "29": {
+   "o": [
+    "Unsaturated dicarboxylic acid",
+    "Long chain alkanoic acid",
+    "Aromatic carboxylic acid",
+    "Aromatic dicarboxylic acid"
+   ]
+  },
+  "32": {
+   "o": [
+    "Neutrinos",
+    "Protons",
+    "Neutrons",
+    "Mesons"
+   ]
+  },
+  "33": {
+   "q": "Which of the following physical phenomena cannot be described only by the wave theory of the electromagnetic radiation?",
+   "o": [
+    "Diffraction",
+    "Interference",
+    "Photoelectric effect",
+    "Polarization"
+   ]
+  },
+  "36": {
+   "o": [
+    "PKU",
+    "Alkaptonuria",
+    "Anuria",
+    "Diuria"
+   ]
+  },
+  "39": {
+   "o": [
+    "Electrophilic substitutions",
+    "Nucleophilic substitution",
+    "Electrophilic addition",
+    "Nucleophilic addition"
+   ]
+  },
+  "40": {
+   "o": [
+    "Propanone",
+    "Ethanol",
+    "Butanone",
+    "2-Propanol"
+   ]
+  },
+  "42": {
+   "q": "Which experimental technique reduces the systematic error of the quantity being investigated?",
+   "o": [
+    "adjusting an ammeter to remove its zero error before measuring a current",
+    "Measuring several internodal distance on a standing wave to find the mean internodal distance.",
+    "Measuring the diameter of a wire repeatedly and calculating the average.",
+    "Timing a large number of oscillations to find a period."
+   ]
+  },
+  "43": {
+   "q": "A basketball is thrown upward along a parabolic path. What is the ball's acceleration at its highest point?"
+  },
+  "47": {
+   "q": "You will be perfectly in charge ______ this group."
+  },
+  "51": {
+   "o": [
+    "polarized",
+    "Refracted",
+    "Reflected",
+    "Diffracted"
+   ]
+  },
+  "54": {
+   "q": "Which of the following plays a role in biorhythm?"
+  },
+  "58": {
+   "q": "Milk is pasteurized by heating for 15 seconds at the temperature of:"
+  },
+  "60": {
+   "q": "The compound used in borax bead test for the detection of basic radicals to form colored bead is:"
+  },
+  "63": {
+   "q": "Using monochromatic light, interference fringes are produced on a screen placed a distance D from a pair of slits of separation a. The separation of the fringes is x. Both a and D are now doubled. What is the new fringe separation?"
+  },
+  "64": {
+   "q": "Select the true statement about the amorphous solids:"
+  },
+  "65": {
+   "q": "Both NaNO3 and CaCO3 crystallize in Rhombohedral forms therefore they are:"
+  },
+  "66": {
+   "q": "Pure water freezes at 0 °C and boils at 100 °C at standard conditions. Calcium chloride was added to pure water. What do you expect about its freezing point and boiling point?"
+  },
+  "68": {
+   "q": "A spring obeying Hooke's law has an unstretched length of 50mm and a spring constant of 400 Nm⁻¹. What is the tension in the spring when its overall length is 70mm?"
+  },
+  "74": {
+   "q": "Which of the following animal is included in protostomes?"
+  },
+  "75": {
+   "q": "How many walking legs are present in arachnids?"
+  },
+  "77": {
+   "q": "Sea-fungi is related to:",
+   "o": [
+    "Zygomycota",
+    "Ascomycota",
+    "Basidiomycota",
+    "Deuteromycota"
+   ]
+  },
+  "78": {
+   "q": "Black bread mold is:"
+  },
+  "80": {
+   "q": "Equal volume of different gases under same condition of temperature and pressure contain the same number of particles. The above statement is of:",
+   "o": [
+    "Avogadro's law",
+    "Graham's Law",
+    "Dalton's law",
+    "Hund's rule"
+   ]
+  },
+  "86": {
+   "q": "Which of the following is included in deuterostomes?",
+   "o": [
+    "Brittle star",
+    "Scorpion",
+    "Chaetopterus",
+    "Unio"
+   ]
+  },
+  "87": {
+   "o": [
+    "The lecture was long, a bore and uninspired.",
+    "The lecture was long, a bore and uninspiring.",
+    "The lecture was long, boring and uninspiring.",
+    "The lecture was a long, a bore and an uninspiring."
+   ]
+  },
+  "89": {
+   "q": "The genome of most animals and higher plants is:"
+  },
+  "91": {
+   "q": "Hydrogen bonding does not exist in the molecule of:"
+  },
+  "93": {
+   "q": "'ACQUAINTANCE' means a person whom:",
+   "o": [
+    "One loves but whom one cannot marry.",
+    "One knows but who is not a close friend.",
+    "One can depend on for help in hour of need.",
+    "One can hire for attempting a question paper."
+   ]
+  },
+  "94": {
+   "o": [
+    "Embryo sac",
+    "Embryo",
+    "Seed",
+    "Male gametophyte"
+   ]
+  },
+  "95": {
+   "q": "All of the following plants possess hermaphrodite flowers except:",
+   "o": [
+    "Lathyrus odoratus",
+    "Solanum nigrum",
+    "Zea mays",
+    "Avena sativa"
+   ]
+  },
+  "96": {
+   "o": [
+    "(Actual yield / Theoretical yield) × 100",
+    "(Theoretical yield / Actual yield) × 100",
+    "(Actual yield / Theoretical yield) × 10⁶",
+    "(Actual yield / Theoretical yield) × 10³"
+   ]
+  },
+  "97": {
+   "q": "Vapour pressure of a liquid can be measured by the Barometric method and Manometric method:"
+  },
+  "98": {
+   "o": [
+    "Ionization energy depends upon the magnitude of nuclear charge.",
+    "Ionization energy depends upon the atomic radius",
+    "Ionization energy depends upon the shielding effect.",
+    "Ionization energy does not depend upon the penetration effect of the inner orbital."
+   ]
+  },
+  "99": {
+   "q": "Several resistors are connected in parallel, the resistance of their equivalent resistor will:"
+  },
+  "101": {
+   "q": "Kirchhoff's first law (KCL) is based upon the law of conservation of:"
+  },
+  "102": {
+   "o": [
+    "Red-Yellow-Green",
+    "Red-Orange-Blue",
+    "Orange-Blue-Green",
+    "Red-Orange-Yellow"
+   ]
+  },
+  "104": {
+   "q": "Select the incorrect statement:"
+  },
+  "105": {
+   "q": "Choose the correct statement:",
+   "o": [
+    "The most direct and accurate method for determining atomic masses uses mass spectroscopy.",
+    "The indirect but accurate method for determining molecular masses uses mass spectroscopy.",
+    "Collision between the electrons and the atoms produces negative ions by absorption of electrons by atoms or molecules.",
+    "The first application of the mass spectroscopy was the demonstration to detect various isotopes of Argon."
+   ]
+  },
+  "106": {
+   "q": "The partition coefficient of Iodine distribution between two immiscible liquids, water and carbon tetrachloride is given below: K = [I2 in water as I3-] / [I2 in CCl4] = 1.17×10⁻². Choose the correct Statement about the system:"
+  },
+  "107": {
+   "q": "During the experiment one measured the mass of Mosquito and found it 1.20×10⁻⁵ Kg. The number of significant figures in this case are:"
+  },
+  "108": {
+   "q": "The vectors A and B are such that |A + B| = |A − B|, then the angle between the two vectors is:"
+  },
+  "110": {
+   "o": [
+    "Zygote",
+    "Sporophyte",
+    "Gametophyte",
+    "Prothallus"
+   ]
+  },
+  "113": {
+   "q": "Change in concentration of a reactant is plotted against time and the slope dx/dt is determined. The value of dx/dt are plotted against (a − x)² a straight line is obtained. It may be concluded that the reaction is:",
+   "o": [
+    "First order",
+    "Second order",
+    "Third order",
+    "Zero order"
+   ]
+  },
+  "115": {
+   "q": "An object travels at constant speed around a circle of radius 1.0m in 1.0s. What is the magnitude of its acceleration?",
+   "o": [
+    "Zero",
+    "1.0 m s⁻²",
+    "2π m s⁻²",
+    "4π² m s⁻²"
+   ]
+  },
+  "120": {
+   "q": "The potential difference between a pair of similar parallel conducting plates is known. What additional information is needed in order to find the electric field strength between the plates?",
+   "o": [
+    "Separation of the plates.",
+    "Separation and area of the plates.",
+    "Permittivity of the medium separation of the plates.",
+    "Permittivity of the medium separation and area of the plates."
+   ]
+  },
+  "121": {
+   "o": [
+    "In-phase",
+    "current leads voltage by 90°",
+    "Voltage leads current by 90°",
+    "Current leads voltage by 180°"
+   ]
+  },
+  "122": {
+   "o": [
+    "Be fully charged in 1 second by a current of 1 ampere.",
+    "Store 1 coulomb of charge at potential difference of 1 volt.",
+    "Gain 1 joule of energy when 1 coulomb of charge is stored on it.",
+    "Discharge in 1 second when connected across a resistor of resistance 3 ohm."
+   ]
+  },
+  "124": {
+   "o": [
+    "Gastrin",
+    "Cholecystokinin",
+    "Secretin",
+    "Renin"
+   ]
+  },
+  "126": {
+   "q": "To decrease the water potential, the guard cells absorb:",
+   "o": [
+    "Sodium Ions",
+    "Magnesium ions",
+    "Potassium ions",
+    "Calcium ions"
+   ]
+  },
+  "127": {
+   "q": "The products of light dependent reactions are:"
+  },
+  "130": {
+   "o": [
+    "Ulva",
+    "Funaria",
+    "Marchantia",
+    "Polytrichum"
+   ]
+  },
+  "131": {
+   "q": "The van der waals equation of state for non-ideal gases differs from the ideal gas law in that it accounts for: I) The mass of each molecule of the gas. II) The volume of each molecule of the gas. III) The attractive forces between molecules of the gas."
+  },
+  "133": {
+   "q": "Rutherford's scattering experiment demonstrates:",
+   "o": [
+    "The existence of X-rays.",
+    "The existence of α-particles.",
+    "The mass to charge ratio of electron.",
+    "The nuclear model of the atom."
+   ]
+  },
+  "136": {
+   "q": "A projectile is launched at 45° to the horizontal with initial kinetic energy E. Assuming air resistance to be negligible, what will be the kinetic energy of the projectile when it reaches its highest point?"
+  },
+  "137": {
+   "q": "Coelenterates have hydrostatic skeleton except:"
+  },
+  "139": {
+   "q": "The particular array of chromosomes that an individual possesses is called its:"
+  },
+  "140": {
+   "o": [
+    "Praise a man out of place.",
+    "Tell a story at bed time.",
+    "Evaluate the quality of",
+    "Do shopping in a bazaar"
+   ]
+  },
+  "143": {
+   "o": [
+    "The ionic bonds are non directional in character.",
+    "The crystals of covalent compounds are made up of molecules.",
+    "The covalent bonds are rigid and non directional.",
+    "Ionic compounds have high melting point and boiling point?"
+   ]
+  },
+  "149": {
+   "q": "Which species has no net charge?"
+  },
+  "156": {
+   "o": [
+    "1-pentene",
+    "2-Pentene",
+    "2-Methylbutane",
+    "3-Methylbutane"
+   ]
+  },
+  "157": {
+   "q": "Which of the following compound will react most readily with bromine in CCl4?",
+   "o": [
+    "1-pentene",
+    "2-pentene",
+    "2-Methyl-1-butene",
+    "3-Methyl-1-butene"
+   ]
+  },
+  "158": {
+   "q": "The half life of 22 Na is 2.6 years. If X grams of this sodium isotope are initially present how much is left after 13 years?"
+  },
+  "159": {
+   "q": "Monochromatic light passes through two parallel slits in a screen and falls on a piece of film. The pattern produced is an example of:",
+   "o": [
+    "refraction and diffraction",
+    "Interference and reflection.",
+    "Interference and diffraction",
+    "Diffraction and polarization."
+   ]
+  },
+  "160": {
+   "q": "The senator is opposed ______ this new legislation."
+  },
+  "162": {
+   "q": "An acid is a substance which accepts:"
+  },
+  "164": {
+   "q": "A student connects a 6 volt battery and a 12 volt battery in series and then connects this combination across a 10 Ω resistor. What is the current in the resistor?"
+  },
+  "168": {
+   "o": [
+    "Speed",
+    "Energy",
+    "Frequency",
+    "wavelength"
+   ]
+  },
+  "169": {
+   "o": [
+    "Sea flipper",
+    "Octopus tentacle",
+    "Bird wing",
+    "Both A and C"
+   ]
+  },
+  "170": {
+   "q": "A specific nucleotide sequence on DNA molecule to which RNA polymerase attaches to initiate transcription of mRNA from a gene is called:",
+   "o": [
+    "Poly genes",
+    "Genome",
+    "Promoter",
+    "Pleiotropy"
+   ]
+  },
+  "172": {
+   "q": "All of the following belong to kingdom Protista except:"
+  },
+  "173": {
+   "q": "A special protein carrier in plasma membrane is:"
+  },
+  "176": {
+   "q": "Choose the compound in which hydrogen bonding is not possible:"
+  },
+  "180": {
+   "q": "The theory of new creation was proposed by:",
+   "o": [
+    "George Cuvier",
+    "James Hutton",
+    "Louis Agassiz",
+    "Wallace"
+   ]
+  },
+  "182": {
+   "o": [
+    "In the memory of little child",
+    "On the death of someone dear.",
+    "On the sighting of an old tutor",
+    "In the love of dear sweetheart."
+   ]
+  },
+  "185": {
+   "q": "Which of the following polymers contains nitrogen?",
+   "o": [
+    "PVC",
+    "Terylene",
+    "Nylon",
+    "Teflon"
+   ]
+  },
+  "189": {
+   "q": "The electric field between the plates of an isolated air-spaced parallel-plate capacitor is E. What is the field between the plates after immersing the capacitor in a liquid of relative permittivity 10?"
+  },
+  "200": {
+   "o": [
+    "Specific Temperature",
+    "Specific pH",
+    "Specific co-enzyme",
+    "All the above"
+   ]
+  },
+  "12": {
+   "o": [
+    "1.5 Ω",
+    "3.0 Ω",
+    "6.0 Ω",
+    "12.0 Ω"
+   ]
+  },
+  "118": {
+   "q": "Which of the following fish have 14 gill slits?"
+  },
+  "148": {
+   "q": "The first artificial radioactive substance was made by bombarding aluminium, ²⁷₁₃Al, with α-particles. This produced an unstable isotope of phosphorus, ³⁰₁₅P. What was the by-product of this reaction?"
+  },
+  "150": {
+   "q": "If the coding sequence on the DNA is AATTGCT, the sequence in the mRNA will be:",
+   "o": [
+    "AAUUCGT",
+    "UUAACGA",
+    "TTAACGA",
+    "UUTTCGT"
+   ]
+  },
+  "163": {
+   "q": "Carbon-14 is used in carbon dating. Which of the following species has both the same number of neutrons and the same number of electrons as an atom of C-14?",
+   "o": [
+    "¹⁴₇N⁺",
+    "¹⁶₈O²⁺",
+    "¹⁷₉F⁺",
+    "¹⁸₁₄Si"
+   ]
+  },
+  "191": {
+   "q": "Providing heat to the following reaction causes it to shift to the right: CO2(g) + 2H2O(g) ⇌ CH4(g) + 2O2(g). The reaction can therefore be described as:"
   }
  }
 }

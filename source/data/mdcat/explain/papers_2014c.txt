@@ -1,0 +1,192 @@
+kp14.1|A1|V = E − Ir = 6.20 − 20 × 0.01 = 6.00 V.
+kp14.2|C2|Nucleotides are joined one after another to a long chain. Replication makes only DNA and transcription only RNA.
+kp14.3|R1|A test cross is a special case: with a homozygous recessive partner.
+kp14.4|R1|To chuckle is to laugh quietly, almost to oneself.
+kp14.5|R1|The thick layer keeps the violet of the Gram stain.
+kp14.6|R1|“Skia” is Greek for shade. Xerophytes live in dry places and halophytes in salty ones.
+kp14.7|C1|Aluminium has only six electrons round it and takes a lone pair. NH₃ gives one.
+kp14.8|C1|Both are C₂H₆O, but the atoms are joined in another order.
+kp14.9|R1|It is the number of neighbouring carbon atoms that counts.
+kp14.10|A1|From F = BIL: B = N/(A m).
+kp14.11|R1|The daughter also has a mass number smaller by 4.
+kp14.12|A2|Twice the length and half the area: R = 3.0 × 4 = 12.0 Ω. The last option was misread as 32.0 in our copy.
+kp14.13|R1|The foreign piece is put in with restriction enzymes and ligase.
+kp14.14|R2|The theory says that slow forces of today also shaped the Earth in the past. Lyell’s book influenced Darwin.
+kp14.15|R2|It means making money greedily, without thinking of anything else.
+kp14.16|R1|Light drives electrons, electrons pump protons, and the protons drive ATP synthase.
+kp14.17|R1|The number is the wavelength in nm that it absorbs best. Photosystem II has P680.
+kp14.18|R1|Three molecules of C₂H₂ join to one ring, C₆H₆.
+kp14.19|C2|Formaldehyde gives a primary alcohol with one carbon more: CH₃CH₂OH. Acetaldehyde would give 2-propanol.
+kp14.20|C1|Both are C₄H₁₀O ethers with different alkyl groups at the oxygen.
+kp14.21|A1|Two halves of 2 Ω in parallel give 1 Ω.
+kp14.22|R1|This is the zeroth law, on which the thermometer rests.
+kp14.23|C1|A positive charge set free moves along the line, from high to low potential.
+kp14.24|R1|They feed the sperms and make inhibin.
+kp14.25|R1|It helps at birth and in breast feeding.
+kp14.26|R1|To be in the soup is to be in trouble. A predicament is a difficult situation.
+kp14.27|R1|Autecology studies one species alone.
+kp14.28|R1|In bacteria it is about 1000 a second. Eukaryotes make up for it with many starting points.
+kp14.29|R1|One –COOH group at the end of a chain, for example C₁₅H₃₁COOH.
+kp14.30|C1|Fat + NaOH → glycerol + soap. An ester is split, not formed.
+kp14.31|R1|With CHCl₃ and KOH they give isocyanides, which smell very bad.
+kp14.32|R1|Electrons and muons are leptons too. Protons and neutrons are baryons.
+kp14.33|C1|It needs photons: the energy of the electrons depends on the frequency, not on the brightness.
+kp14.34|A2|RC is a time, so F = s/Ω = Ω⁻¹ s.
+kp14.35|R1|Köhler’s chimpanzees put boxes together to reach a banana.
+kp14.37|A1|“Look forward to” takes the -ing form: to seeing you.
+kp14.38|A1|Acid + alcohol: the name starts with the alcohol part, methyl, and ends with the acid part, acetate.
+kp14.39|C2|The –OH group is replaced by Cl, OR or NH₂ after the attack on the C=O carbon.
+kp14.41|A2|g = GM/R² with M = (4/3)πR³ρ, so g grows with R at equal density: 2g.
+kp14.42|C2|A zero error shifts every reading by the same amount. Repeating and averaging lowers only random errors.
+kp14.43|C1|Gravity acts all the time. Only the vertical speed is zero there.
+kp14.44|R1|A diode does it, since it lets current through in one direction.
+kp14.45|R1|It has no capacitors between its stages, so steady signals pass as well.
+kp14.46|A1|4 g are left: 16 → 8 → 4 takes two half-lives, so each is 3 hours.
+kp14.47|A1|We are “in charge of” something.
+kp14.48|C2|Cl draws electrons through the sigma bond but gives a lone pair to the ring. The other three activate.
+kp14.49|C1|CH₃ gives electrons to the ring. COOH and NO₂ take them away.
+kp14.50|R1|Barium is paramagnetic, that is only weakly attracted.
+kp14.51|C1|Only transverse waves can be polarised, and sound is longitudinal.
+kp14.52|R1|It is clear when the obstacle or gap is as wide as the wavelength.
+kp14.53|A1|The resultant lies between 5.5 − 3.5 = 2.0 N and 9.0 N.
+kp14.54|R1|The pineal gland makes it in the dark, and it brings sleep.
+kp14.55|R1|The thalamus belongs there too. The telencephalon becomes the cerebrum.
+kp14.56|R1|From the Latin “arare”, to plough.
+kp14.57|R1|It is blue and takes in orange light. Phycoerythrin is red.
+kp14.58|R1|This quick method (72 °C, 15 s) kills germs; it was found by Pasteur for wine.
+kp14.59|C2|K⁺ is large with a small charge, so it hardly pulls the electrons of Cl⁻.
+kp14.60|R1|Heated on a wire it makes a glassy bead: copper gives blue-green, cobalt blue.
+kp14.61|R1|It dissolves so little that it does not hurt the stomach.
+kp14.62|C2|The e.m.f. is energy for each coulomb in the whole circuit, with the inside of the battery.
+kp14.63|A1|x = λD/a. If D and a both double, x stays the same.
+kp14.64|C1|Glass softens slowly, since its particles lie without order.
+kp14.65|R1|They have the same crystal form and the same ratio of atoms, 1 : 1 : 3.
+kp14.66|C1|Dissolved ions lower the vapour pressure. So salt on roads melts ice.
+kp14.67|C2|Ideal molecules do not attract each other, so only their kinetic energy counts.
+kp14.68|A1|F = kx = 400 × 0.020 = 8.0 N.
+kp14.69|A1|501.85 + 273.15 = 775.00 K.
+kp14.70|R1|About 70% travels as HCO₃⁻.
+kp14.71|C2|Blood passes the heart twice, but the single ventricle mixes it partly.
+kp14.72|A1|Clothing has no plural and takes no “a”. One says a piece of clothing.
+kp14.73|C2|Inside a uniform Earth the force grows with the distance from the centre and points to it.
+kp14.74|R2|The sea mouse, Aphrodite, is an annelid. The others are vertebrates or an echinoderm.
+kp14.75|R1|Four pairs. Insects have three pairs.
+kp14.76|R1|A precocious child develops very early. Obdurate means stubborn.
+kp14.77|R2|Most fungi of the sea belong to this group.
+kp14.78|R1|Its black dots are sporangia full of spores.
+kp14.79|C2|It is mainly used to separate and recognise substances, not to measure amounts.
+kp14.80|R1|One mole of any gas has 22.4 dm³ at STP.
+kp14.81|R1|K.E = 3/2 kT for one molecule.
+kp14.82|R1|Nodes lie half a wavelength apart; the antinodes swing most.
+kp14.83|R1|The work function is the energy that belongs to it: φ = hf₀.
+kp14.84|A2|Distance = 40 + 80 + 360 = 480 m in 10 s: 48 m/s.
+kp14.86|R1|Echinoderms and chordates are deuterostomes. The others are an arthropod, an annelid and a mollusc.
+kp14.87|A2|Three adjectives in a row must have the same form: long, boring and uninspiring.
+kp14.88|R1|Murein is another name for peptidoglycan: sugar chains joined by short peptides.
+kp14.89|R1|Only some viruses keep their genes in RNA.
+kp14.90|R1|Plasma is the commonest state of visible matter: the stars are made of it.
+kp14.91|C1|H₂ has no electronegative atom such as F, O or N.
+kp14.92|C1|Diuresis is a large flow of urine. ADH holds water back.
+kp14.93|R1|It is a person one knows slightly. The c is written but not heard.
+kp14.94|R1|Three divisions of the nucleus give the sac with eight nuclei.
+kp14.95|R1|Maize bears male tassels at the top and female cobs lower down.
+kp14.96|R1|It is below 100% because of side reactions and losses.
+kp14.97|R2|The manometer needs no liquid above the mercury and can be read exactly.
+kp14.98|C1|It does depend on it: s electrons come closer to the nucleus than p electrons and are held more firmly.
+kp14.99|C1|Each new branch is another path. The total is less than the smallest resistor.
+kp14.101|C1|What flows into a junction must flow out. The second law rests on energy.
+kp14.102|R1|They are carotenoids and hand their light energy on to chlorophyll.
+kp14.103|R1|Protons gather inside the thylakoid and flow out through ATP synthase.
+kp14.104|C2|It is easier to knock an electron out than to add one, so cations are more common.
+kp14.105|R2|The ions are bent in a magnetic field and parted by their m/e. Aston found the isotopes of neon first.
+kp14.106|C2|K is far below 1, so nearly all the iodine goes into CCl₄, which turns violet.
+kp14.107|R1|1, 2 and the final 0 all count. The power of ten does not.
+kp14.108|A2|The sides A + B and A − B are the diagonals of the parallelogram. They are equal only in a rectangle.
+kp14.109|A1|TT, Tt, Tt and tt: three of four are tall.
+kp14.112|A1|E = hf and f = c/λ. E is a particle property, λ a wave property.
+kp14.113|C2|Rate = k(a − x)², so the rate against (a − x)² is a straight line through the origin.
+kp14.114|R1|Both have nearly the same mass and stay in the nucleus.
+kp14.115|A1|v = 2πr/T = 2π m/s, and a = v²/r = 4π² m/s².
+kp14.116|A2|Mean power = I₀²R/2 = 25 × 10 ÷ 2 = 125 W.
+kp14.117|A2|15 g haemoglobin × 1.34 ml = 20 ml in 100 ml of blood when fully loaded. In arteries it is 97% loaded, which gives 19.4 ml. The key said 19.4.
+kp14.118|R2|A lamprey has seven openings on each side, 14 in all. Our copy said “14 pairs”; the stem is put right.
+kp14.119|R2|The crystals change colour with a small rise of temperature. Tumours are warmer, because they have more blood.
+kp14.120|A1|Between parallel plates E = V/d, so only the distance is missing. The area does not matter.
+kp14.121|R1|The current is greatest when the voltage changes fastest, a quarter of a cycle earlier.
+kp14.122|A1|C = Q/V: 1 F = 1 C/V. One farad is very large; common capacitors have μF.
+kp14.123|R1|It has no stomach. The branched intestine has a single opening.
+kp14.124|R1|Cholecystokinin comes from the duodenum when fat arrives. Secretin acts mostly on the pancreas.
+kp14.125|A2|The plural hours takes its apostrophe after the s.
+kp14.126|C2|K⁺ enters, the water potential falls, water follows and the stoma opens.
+kp14.127|R1|Both go into the Calvin cycle. Oxygen is set free as well.
+kp14.128|R1|To dissent is to hold a different opinion.
+kp14.129|C2|In club mosses the plant we see is the sporophyte. In mosses, liverworts and hornworts it is the gametophyte.
+kp14.130|R2|Funaria bears antheridia and archegonia on different branches of the same plant.
+kp14.131|C1|(P + an²/V²)(V − nb) = nRT: a stands for the attraction and b for the volume.
+kp14.132|R1|A refrigerator does it only with outside work.
+kp14.133|C1|Very few α-particles bounced back, so the positive charge and nearly all the mass sit in a tiny nucleus.
+kp14.134|R1|Twice the amplitude carries four times the energy.
+kp14.135|R1|It also holds in inelastic collisions; there only the kinetic energy is not kept.
+kp14.136|A2|At the top v cos 45° is left: K.E = E cos² 45° = 0.50 E.
+kp14.137|R1|Coral polyps build a hard outer skeleton of calcium carbonate.
+kp14.138|R1|They grow out from the front part of the gut. The heart is mesodermal and the brain ectodermal.
+kp14.139|R1|It is shown as a picture of the chromosomes in pairs by size.
+kp14.140|R1|To appraise is to judge the value of a thing. To apprise, with an i, is to inform.
+kp14.141|R1|Meiosis gives four nuclei, and one mitosis makes eight.
+kp14.142|R1|Water moulds have cellulose, while true fungi have chitin.
+kp14.143|C2|Covalent bonds point in fixed directions, because orbitals do. So molecules have shapes.
+kp14.144|C1|BeCl₂ is linear, 180°. BF₃ has 120°, CH₄ 109.5° and NH₃ 107.5°.
+kp14.145|R1|It makes ammonia. Fritz Haber is the scientist of both.
+kp14.146|C1|a = F/m, so steady force means steady acceleration.
+kp14.147|R1|Capacitors in radios are often marked in pF.
+kp14.148|A2|27 + 4 = 30 + 1 and 13 + 2 = 15 + 0: the particle has mass 1 and no charge. The Joliot-Curies did this in 1934.
+kp14.149|R1|It hardly reacts with matter at all.
+kp14.150|A2|A pairs with U, T with A, G with C and C with G. The code in our copy had a slip, AATTGCT is meant.
+kp14.151|C2|A gene is DNA, a chromosome is DNA with proteins and carries many genes.
+kp14.152|R1|Mortal means bound to die.
+kp14.153|R1|They take up the surplus energy and also oxygen in its harmful form.
+kp14.154|R1|In the S phase, before the chromosomes become visible.
+kp14.155|R1|It is called iso-octane. n-heptane has the number 0.
+kp14.156|C1|The OH stands on the middle carbon, so on both sides only 2-pentene can form.
+kp14.157|C2|Bromine attacks electron-rich double bonds. Two alkyl groups on C=C make it richer than one. The names should end in -ene.
+kp14.158|A1|13 ÷ 2.6 = 5 half-lives: (½)⁵ = 1/32.
+kp14.159|C1|Light spreads at each slit (diffraction), and the two beams overlap (interference).
+kp14.160|A1|Opposed is followed by to.
+kp14.161|R1|Each ion has six neighbours of the other kind.
+kp14.162|R1|This is the Lewis definition. A Brønsted acid gives a proton.
+kp14.163|A2|C-14 has 8 neutrons and 6 electrons. ¹⁶O²⁺ has 16 − 8 = 8 neutrons and 8 − 2 = 6 electrons. Our copy printed N for O.
+kp14.164|A1|(6 + 12) ÷ 10 = 1.8 A.
+kp14.165|R1|The secondary coil has more turns. The current falls, so the power is not increased.
+kp14.166|R1|Changing electric and magnetic fields carry each other forward.
+kp14.167|A1|We add one thing to another.
+kp14.168|R1|3 × 10⁸ m/s. They differ in frequency and wavelength.
+kp14.169|C2|All have the same bones in the same order. The arm of an octopus has none.
+kp14.170|R1|In bacteria it often holds the sequence TATAAT.
+kp14.171|R1|To break the ice is to say the first friendly words among strangers.
+kp14.172|R2|Deuteromycota are true fungi. The others are fungus-like protists; Protista is a kingdom, not a phylum.
+kp14.173|R1|Permeases bind a substance and carry it through the membrane.
+kp14.174|C1|H₂ adds to C=O: CH₃CHO + H₂ → CH₃CH₂OH.
+kp14.175|C1|Aldehydes reduce the blue Cu²⁺ to red Cu₂O.
+kp14.176|C2|Its H atoms are bound to carbon and not to F, O or N, so molecules cannot bond with each other.
+kp14.177|A1|v = gt = 9.8 × 5 = 49 m/s.
+kp14.178|C1|It works with fast neutrons, so they must not be slowed. Liquid sodium takes the heat away.
+kp14.179|A2|λ = h/mv = 6.63 × 10⁻³⁴ ÷ (0.02 × 300) = 1.1 × 10⁻³⁴ m.
+kp14.180|R3|Louis Agassiz thought that new species were created after each great catastrophe.
+kp14.181|R1|Osteoblasts build bone. Both work together all through life.
+kp14.182|R1|Gray wrote a famous one in a country churchyard.
+kp14.183|R2|The textbook gives about 4 °C as most effective, for some days to three months. The key said 3 °C.
+kp14.184|R1|Phytochrome measures the length of the night.
+kp14.185|C1|Nylon is a polyamide with –CO–NH– links. PVC has chlorine, Teflon fluorine, and Terylene is an ester.
+kp14.186|C2|Fluorine is the most electronegative element and cannot have the positive state that an oxyacid needs.
+kp14.188|A2|E₁ − E₂ = hf = hc/λ, so λ = hc/(E₁ − E₂).
+kp14.190|A1|We charge somebody with a crime.
+kp14.191|C1|Heat behaves like a reactant here. The equation was damaged in our copy and is put right.
+kp14.192|R2|Cars and power stations add most in towns; soil bacteria and fertilisers give N₂O.
+kp14.193|R1|Glucose is an aldehyde, fructose a ketone.
+kp14.194|A2|K.E = E cos² 60° = E/4.
+kp14.195|A1|ω = 4 rad/s, T = 2π/4 = π/2 s.
+kp14.196|A2|R = ρl/A: 10 times the length, 4 times the area, 10 ÷ 4 = 2.5.
+kp14.197|R1|“On second thoughts” means after thinking again. To opt for is to choose.
+kp14.198|R1|It is made of glucose and fructose.
+kp14.199|R1|Starch would give glucose, and a fat glycerol and fatty acids.
+kp14.200|R1|Each enzyme has its own best temperature and pH, and many need a coenzyme.

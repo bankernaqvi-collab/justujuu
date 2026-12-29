@@ -1,0 +1,180 @@
+si14.1|R1|Distress is great worry or pain, so happiness is its opposite.
+si14.2|R1|Swift means very fast. A swift is also a bird that hardly ever lands.
+si14.3|C2|The writer sets tiny, accidental life against the huge universe that does not seem made for it.
+si14.4|C2|The last lines say that we might then expect a better proportion between the size of the mechanism and the amount of the product.
+si14.5|A2|“Must have been” + third form speaks of something almost certain in the past, here in the passive.
+si14.6|A2|“It is possible for somebody to …” is the pattern. “Liable” would need a person as its subject. The words of the sentence were mixed up in our copies and are put in order.
+si14.7|A3|“To take on” clerks means to employ them, and “have had to be taken on” is a right passive. Nothing needs changing.
+si14.8|A1|It should be “too old to work”: too + adjective + to.
+si14.9|R1|To meditate is to think deeply. Heedless, which means careless, is near its opposite.
+si14.10|R1|Amazement is great surprise.
+si14.11|A1|L = emf × Δt/ΔI = 200 × 0.1 ÷ 5 = 4 H.
+si14.12|R1|One photon gives all its energy to one electron. Below a certain frequency no electron comes out, however bright the light.
+si14.13|A2|R = V/Ig − Rg = 10 ÷ 0.001 − 20 = 9980 Ω. A voltmeter needs a high resistance in series.
+si14.14|A1|The upper number is protons + neutrons, 11 + 12 = 23. The lower number is the protons.
+si14.15|R2|Wavelengths tell which element is present, and intensities, given out or taken in, tell how much of it.
+si14.16|R2|The sample is made radioactive with neutrons, and the energy of its γ-rays shows which elements it holds.
+si14.17|A1|E = I²Rt = 0.25 × 100 × 20 = 500 J.
+si14.18|C2|The push always acts outwards, so the speed keeps growing. The force falls with 1/r², and the acceleration falls with it.
+si14.19|A2|A = Cd/ε₀ = 10 × 10⁻⁹ × 0.885 × 10⁻³ ÷ 8.85 × 10⁻¹² = 1.0 m². The charge is not needed.
+si14.20|R1|The triple point of water was fixed at 273.16 K. Since 2019 the kelvin rests on the Boltzmann constant.
+si14.21|A1|2 × 3 + (−1) × 2 + 3 × (−1) = 6 − 2 − 3 = 1.
+si14.22|C1|Displacement looks only at start and end: from the edge to the base, 30 m down. The distance covered is 50 m.
+si14.23|A3|Height = ½ × 10 × 25 = 125 m. In 3 s it falls 45 m and 80 m are left: t = √(2 × 80/10) = 4 s.
+si14.24|C1|By Newton’s third law the two forces are equal and opposite. The moon only moves more because its mass is less.
+si14.25|C2|Gravity acts only downwards, so the horizontal speed stays the same, and at the top it is all the speed that is left.
+si14.26|A1|t = 2v sin θ/g = 2 × 10 × 0.5 ÷ 9.8 = 1 s.
+si14.27|A2|g = GM/R². With twice the radius it is a quarter.
+si14.28|C1|Linear velocity and momentum belong to motion along a line; the angular ones are their partners in rotation.
+si14.29|C1|W = Fd cos θ. Downwards the angle with the weight is 0°, upwards it is 180°.
+si14.30|A1|K.E = work = 5 N × 1 m = 5 J, if there is no friction.
+si14.31|A1|λ = v/f = 343 ÷ 343 = 1 m.
+si14.32|C2|With the stone there is no displacement. On the level path and in the circle the force is at right angles to the motion. So W = 0 each time.
+si14.33|A3|v = 12 ÷ 3.6 × 10⁻⁴ = 3.33 × 10⁴ m/s. K.E = ½mv² = 9.4 × 10⁻¹⁹ J, about 5.9 eV; 5.78 is nearest. The minus sign of 10⁻⁴ was lost in our copies.
+si14.35|A3|Objective: 1/q = 1/10 − 1/10.5 gives q = 210 mm. For an image at 250 mm the eyepiece needs 22.7 mm. The sum is 232.7 mm.
+si14.36|R1|The light of the blue sky, a calcite crystal and light reflected from water all show it.
+si14.37|A2|ΔL = αLΔT = 1.1 × 10⁻⁵ × 15 × 15 = 247.5 × 10⁻⁵ m, about 2.5 mm.
+si14.39|A1|V = IR = 4 × 30 = 120 V.
+si14.41|C3|The nucleophile always comes from the back, so only one stereoisomer forms, with turned configuration. Whether it turns light the other way cannot be told beforehand. The key said “opposite optical rotation”.
+si14.42|R3|Lithium or sodium in liquid ammonia gives the trans alkene. Nickel goes on to the alkane, and Lindlar’s catalyst and B₂H₆ give the cis form. The key said Ni.
+si14.43|A2|PCl₅ puts Cl in place of OH and gives C₂H₅Cl. AgNO₂ is mostly covalent and binds through nitrogen, so nitroethane forms.
+si14.44|C2|Saline hydrides such as NaH hold H⁻ ions. So “covalent” is the false statement.
+si14.45|R1|With plenty of oxygen sodium gives the peroxide. Potassium goes on to the superoxide KO₂.
+si14.46|C2|Hydrates such as H₂SO₄·H₂O form with much heat. So always pour the acid into water and not the other way.
+si14.48|R3|The book counts sugars with 3 to 10 carbon atoms. Those with 3 to 7 are common in living things.
+si14.50|C2|Chlorine starts at 0, goes down to −1 in HCl and up to +1 in HOCl.
+si14.51|C2|The 3d and 4s levels lie so close that electrons of both can take part in bonds. Our copies printed 3s for 3d.
+si14.52|R1|Its particles are not in a regular order, as in a liquid that has become too stiff to flow.
+si14.53|R2|Vitamin C is lost on cooking in air. Without it scurvy comes, with bleeding gums, slow healing and often anaemia.
+si14.54|R2|Phosgene, COCl₂, is a poison. A little ethanol slows its formation in stored chloroform.
+si14.55|R1|In the reaction of KMnO₄ with oxalic acid the Mn²⁺ ions that form speed it up.
+si14.56|C2|Br₂ is at 0. In Br⁻ it is at −1 and in BrO₃⁻ at +5, so it is a disproportionation.
+si14.57|C2|NaHCO₃ is only slightly soluble in cold brine and settles. It is later heated to give Na₂CO₃.
+si14.58|R2|Beryllium boils at about 2470 °C. Its small atoms with two bonding electrons hold together firmly.
+si14.59|A2|8H⁺ + MnO₄⁻ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. Right side: 2 + 15 = +17, and left side: 8 − 1 + 10 = +17.
+si14.61|C1|The energy only changes its form. What always grows is the entropy, and this is the second law.
+si14.62|C1|Electrons fill the three p orbitals singly before they pair.
+si14.63|A3|C : H : Br = 1.07 : 2.1 : 1.06 = 1 : 2 : 1, so CH₂Br with mass 94. Twice this is C₂H₄Br₂, 188. The option had lost its right number of H atoms.
+si14.64|C1|The more energy is set free when the ions come together, the harder it is to pull them apart.
+si14.65|C2|A pi bond needs unhybridised p orbitals that overlap sideways. Hybrid orbitals make sigma bonds.
+si14.66|C3|The number of gas molecules grows from 2 to 3, so low pressure helps, and heat is taken in, so high temperature helps. Our copies said “exothermic”, but the splitting of SO₃ is endothermic.
+si14.67|C1|Few molecules have enough energy to get over a high barrier.
+si14.68|C1|The total heat is the same by any route, so it can be added up from known steps.
+si14.69|C2|The chain with the OH group has six carbons: hexan-1-ol. CH₃ groups are on carbons 2 and 4.
+si14.70|C2|Bromine pulls electrons through the sigma bond but gives a lone pair to the ring, which favours ortho and para. OH and NH₂ activate the ring.
+si14.71|C2|The picture is not in our copies. The first cell with the diploid number is the zygote, formed when sperm and egg nuclei join.
+si14.72|C2|The picture is not in our copies. The female gamete is the ovum; meiosis has halved its chromosomes.
+si14.73|R2|The anticodon has three bases and pairs with the codon. The amino acid sits at the other end of the tRNA.
+si14.74|C2|The picture is not in our copies. In prophase the chromosomes lie scattered; in metaphase I pairs of homologous chromosomes stand at the equator.
+si14.75|A2|Rr × Rr gives 3 : 1. The count was 12 : 6 = 2 : 1; with only 18 plants chance makes such a difference.
+si14.76|C2|Too many young with steady numbers (IV), then the struggle (II), then the fittest hand on their variations (I), and in time slow change (III).
+si14.77|C2|The picture is not in our copies. The grana take in light, starch grains store carbohydrate and the stroma makes it.
+si14.78|C2|III and IV describe a community and an ecosystem. A shared gene pool belongs to one species.
+si14.79|C2|The impulse arrives (I), the transmitter is set free (IV), a new impulse starts (II) and the transmitter is taken back (III).
+si14.80|R3|The small joints between the arches of the vertebrae glide on each other. The discs between the bodies allow only slight movement.
+si14.81|R1|From outside: dura mater, arachnoid mater and pia mater. Their infection is meningitis.
+si14.86|R1|Most of the water vapour leaves through the stomata.
+si14.87|C2|The embryo sac and the pollen grain are very small, have no chlorophyll and feed on the sporophyte.
+si14.88|R1|The air bladder keeps the fish afloat without effort, and the smooth body lowers the drag.
+si14.89|C2|The intercostal muscles lift the ribs and the diaphragm flattens. The lungs (X) have no such muscles and only follow.
+si14.90|R1|Many pairs in myriapods, five or more pairs in most crustaceans, four in arachnids and three in insects.
+si14.91|C2|A living membrane lets in only chosen substances. In a dead cell it leaks.
+si14.92|R2|It vanishes in prophase and comes back in telophase. Prokaryotes have none, so the third statement is false.
+si14.93|A3|Cock ZᵃZᵃ × hen ZᴬW: every son gets Zᴬ from his mother and shows the dominant trait. Every daughter shows the recessive one.
+si14.94|C2|Pepsin comes from the stomach. The other four belong to pancreatic juice, whose flow secretin starts.
+si14.95|C2|Members of one species breed with each other and have fertile young. A mule, for example, is sterile.
+si14.96|C2|Producers take CO₂ straight from the air for photosynthesis. The others feel it later through their food.
+si14.97|R1|The cell wall is present in nearly all bacteria. Capsule, pili and flagella occur in many.
+si14.98|R1|Adrenaline raises heart rate, blood pressure and blood sugar within seconds.
+si14.99|C1|It works without our will. Thinking belongs to the cerebral cortex.
+si14.100|R3|The tundra runs as a broad treeless belt round the Arctic. Its growing season is short, about two months.
+ba14.1|R1|Distress is great worry or pain, so happiness is its opposite.
+ba14.2|R1|Swift means very fast. A swift is also a bird that hardly ever lands.
+ba14.3|C2|The writer sets tiny, accidental life against the huge universe that does not seem made for it.
+ba14.4|C2|The last lines say that we might then expect a better proportion between the size of the mechanism and the amount of the product.
+ba14.5|A2|“Must have been” + third form speaks of something almost certain in the past, here in the passive.
+ba14.6|A2|“It is possible for somebody to …” is the pattern. “Liable” would need a person as its subject. The words of the sentence were mixed up in our copies and are put in order.
+ba14.7|A3|“To take on” clerks means to employ them, and “have had to be taken on” is a right passive. Nothing needs changing.
+ba14.8|A1|It should be “too old to work”: too + adjective + to.
+ba14.9|R1|To meditate is to think deeply. Heedless, which means careless, is near its opposite.
+ba14.10|R1|Amazement is great surprise.
+ba14.11|A1|L = emf × Δt/ΔI = 200 × 0.1 ÷ 5 = 4 H.
+ba14.12|R1|One photon gives all its energy to one electron. Below a certain frequency no electron comes out, however bright the light.
+ba14.13|A2|R = V/Ig − Rg = 10 ÷ 0.001 − 20 = 9980 Ω. A voltmeter needs a high resistance in series.
+ba14.14|A1|The upper number is protons + neutrons, 11 + 12 = 23. The lower number is the protons.
+ba14.15|R2|Wavelengths tell which element is present, and intensities, given out or taken in, tell how much of it.
+ba14.16|R2|The sample is made radioactive with neutrons, and the energy of its γ-rays shows which elements it holds.
+ba14.17|A1|E = I²Rt = 0.25 × 100 × 20 = 500 J.
+ba14.18|C2|The push always acts outwards, so the speed keeps growing. The force falls with 1/r², and the acceleration falls with it.
+ba14.19|A2|A = Cd/ε₀ = 10 × 10⁻⁹ × 0.885 × 10⁻³ ÷ 8.85 × 10⁻¹² = 1.0 m². The charge is not needed.
+ba14.20|R1|The triple point of water was fixed at 273.16 K. Since 2019 the kelvin rests on the Boltzmann constant.
+ba14.21|A1|2 × 3 + (−1) × 2 + 3 × (−1) = 6 − 2 − 3 = 1.
+ba14.22|C1|Displacement looks only at start and end: from the edge to the base, 30 m down. The distance covered is 50 m.
+ba14.23|A3|Height = ½ × 10 × 25 = 125 m. In 3 s it falls 45 m and 80 m are left: t = √(2 × 80/10) = 4 s.
+ba14.24|C1|By Newton’s third law the two forces are equal and opposite. The moon only moves more because its mass is less.
+ba14.25|C2|Gravity acts only downwards, so the horizontal speed stays the same, and at the top it is all the speed that is left.
+ba14.26|A1|t = 2v sin θ/g = 2 × 10 × 0.5 ÷ 9.8 = 1 s.
+ba14.27|A2|g = GM/R². With twice the radius it is a quarter.
+ba14.28|C1|Linear velocity and momentum belong to motion along a line; the angular ones are their partners in rotation.
+ba14.29|C1|W = Fd cos θ. Downwards the angle with the weight is 0°, upwards it is 180°.
+ba14.30|A1|K.E = work = 5 N × 1 m = 5 J, if there is no friction.
+ba14.31|A1|λ = v/f = 343 ÷ 343 = 1 m.
+ba14.32|C2|With the stone there is no displacement. On the level path and in the circle the force is at right angles to the motion. So W = 0 each time.
+ba14.33|A3|v = 12 ÷ 3.6 × 10⁻⁴ = 3.33 × 10⁴ m/s. K.E = ½mv² = 9.4 × 10⁻¹⁹ J, about 5.9 eV; 5.78 is nearest. The minus sign of 10⁻⁴ was lost in our copies.
+ba14.35|A3|Objective: 1/q = 1/10 − 1/10.5 gives q = 210 mm. For an image at 250 mm the eyepiece needs 22.7 mm. The sum is 232.7 mm.
+ba14.36|R1|The light of the blue sky, a calcite crystal and light reflected from water all show it.
+ba14.37|A2|ΔL = αLΔT = 1.1 × 10⁻⁵ × 15 × 15 = 247.5 × 10⁻⁵ m, about 2.5 mm.
+ba14.39|A1|V = IR = 4 × 30 = 120 V.
+ba14.41|C3|The nucleophile always comes from the back, so only one stereoisomer forms, with turned configuration. Whether it turns light the other way cannot be told beforehand. The key said “opposite optical rotation”.
+ba14.42|R3|Lithium or sodium in liquid ammonia gives the trans alkene. Nickel goes on to the alkane, and Lindlar’s catalyst and B₂H₆ give the cis form. The key said Ni.
+ba14.43|A2|PCl₅ puts Cl in place of OH and gives C₂H₅Cl. AgNO₂ is mostly covalent and binds through nitrogen, so nitroethane forms.
+ba14.44|C2|Saline hydrides such as NaH hold H⁻ ions. So “covalent” is the false statement.
+ba14.45|R1|With plenty of oxygen sodium gives the peroxide. Potassium goes on to the superoxide KO₂.
+ba14.46|C2|Hydrates such as H₂SO₄·H₂O form with much heat. So always pour the acid into water and not the other way.
+ba14.48|R3|The book counts sugars with 3 to 10 carbon atoms. Those with 3 to 7 are common in living things.
+ba14.50|C2|Chlorine starts at 0, goes down to −1 in HCl and up to +1 in HOCl.
+ba14.51|C2|The 3d and 4s levels lie so close that electrons of both can take part in bonds. Our copies printed 3s for 3d.
+ba14.52|R1|Its particles are not in a regular order, as in a liquid that has become too stiff to flow.
+ba14.53|R2|Vitamin C is lost on cooking in air. Without it scurvy comes, with bleeding gums, slow healing and often anaemia.
+ba14.54|R2|Phosgene, COCl₂, is a poison. A little ethanol slows its formation in stored chloroform.
+ba14.55|R1|In the reaction of KMnO₄ with oxalic acid the Mn²⁺ ions that form speed it up.
+ba14.56|C2|Br₂ is at 0. In Br⁻ it is at −1 and in BrO₃⁻ at +5, so it is a disproportionation.
+ba14.57|C2|NaHCO₃ is only slightly soluble in cold brine and settles. It is later heated to give Na₂CO₃.
+ba14.58|R2|Beryllium boils at about 2470 °C. Its small atoms with two bonding electrons hold together firmly.
+ba14.59|A2|8H⁺ + MnO₄⁻ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. Right side: 2 + 15 = +17, and left side: 8 − 1 + 10 = +17.
+ba14.61|C1|The energy only changes its form. What always grows is the entropy, and this is the second law.
+ba14.62|C1|Electrons fill the three p orbitals singly before they pair.
+ba14.63|A3|C : H : Br = 1.07 : 2.1 : 1.06 = 1 : 2 : 1, so CH₂Br with mass 94. Twice this is C₂H₄Br₂, 188. The option had lost its right number of H atoms.
+ba14.64|C1|The more energy is set free when the ions come together, the harder it is to pull them apart.
+ba14.65|C2|A pi bond needs unhybridised p orbitals that overlap sideways. Hybrid orbitals make sigma bonds.
+ba14.66|C3|The number of gas molecules grows from 2 to 3, so low pressure helps, and heat is taken in, so high temperature helps. Our copies said “exothermic”, but the splitting of SO₃ is endothermic.
+ba14.67|C1|Few molecules have enough energy to get over a high barrier.
+ba14.68|C1|The total heat is the same by any route, so it can be added up from known steps.
+ba14.69|C2|The chain with the OH group has six carbons: hexan-1-ol. CH₃ groups are on carbons 2 and 4.
+ba14.70|C2|Bromine pulls electrons through the sigma bond but gives a lone pair to the ring, which favours ortho and para. OH and NH₂ activate the ring.
+ba14.71|C2|The picture is not in our copies. The first cell with the diploid number is the zygote, formed when sperm and egg nuclei join.
+ba14.72|C2|The picture is not in our copies. The female gamete is the ovum; meiosis has halved its chromosomes.
+ba14.73|R2|The anticodon has three bases and pairs with the codon. The amino acid sits at the other end of the tRNA.
+ba14.74|C2|The picture is not in our copies. In prophase the chromosomes lie scattered; in metaphase I pairs of homologous chromosomes stand at the equator.
+ba14.75|A2|Rr × Rr gives 3 : 1. The count was 12 : 6 = 2 : 1; with only 18 plants chance makes such a difference.
+ba14.76|C2|Too many young with steady numbers (IV), then the struggle (II), then the fittest hand on their variations (I), and in time slow change (III).
+ba14.77|C2|The picture is not in our copies. The grana take in light, starch grains store carbohydrate and the stroma makes it.
+ba14.78|C2|III and IV describe a community and an ecosystem. A shared gene pool belongs to one species.
+ba14.79|C2|The impulse arrives (I), the transmitter is set free (IV), a new impulse starts (II) and the transmitter is taken back (III).
+ba14.80|R3|The small joints between the arches of the vertebrae glide on each other. The discs between the bodies allow only slight movement.
+ba14.81|R1|From outside: dura mater, arachnoid mater and pia mater. Their infection is meningitis.
+ba14.86|R1|Most of the water vapour leaves through the stomata.
+ba14.87|C2|The embryo sac and the pollen grain are very small, have no chlorophyll and feed on the sporophyte.
+ba14.88|R1|The air bladder keeps the fish afloat without effort, and the smooth body lowers the drag.
+ba14.89|C2|The intercostal muscles lift the ribs and the diaphragm flattens. The lungs (X) have no such muscles and only follow.
+ba14.90|R1|Many pairs in myriapods, five or more pairs in most crustaceans, four in arachnids and three in insects.
+ba14.91|C2|A living membrane lets in only chosen substances. In a dead cell it leaks.
+ba14.92|R2|It vanishes in prophase and comes back in telophase. Prokaryotes have none, so the third statement is false.
+ba14.93|A3|Cock ZᵃZᵃ × hen ZᴬW: every son gets Zᴬ from his mother and shows the dominant trait. Every daughter shows the recessive one.
+ba14.94|C2|Pepsin comes from the stomach. The other four belong to pancreatic juice, whose flow secretin starts.
+ba14.95|C2|Members of one species breed with each other and have fertile young. A mule, for example, is sterile.
+ba14.96|C2|Producers take CO₂ straight from the air for photosynthesis. The others feel it later through their food.
+ba14.97|R1|The cell wall is present in nearly all bacteria. Capsule, pili and flagella occur in many.
+ba14.98|R1|Adrenaline raises heart rate, blood pressure and blood sugar within seconds.
+ba14.99|C1|It works without our will. Thinking belongs to the cerebral cortex.
+ba14.100|R3|The tundra runs as a broad treeless belt round the Arctic. Its growing season is short, about two months.

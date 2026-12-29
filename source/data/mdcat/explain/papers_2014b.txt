@@ -1,0 +1,214 @@
+pu14.1|A2|N/C = kg m s⁻² ÷ (A s) = kg m s⁻³ A⁻¹.
+pu14.2|R1|10⁻¹², 10⁻⁶, 10⁶, 10⁹. In the first option mega and kilo stand in the wrong order.
+pu14.3|A2|The picture is not in our copy. With 5 N at one end, 50 cm from the middle, 10 N must act at 25 cm on the other side: 75 cm mark.
+pu14.4|C1|Light reflected from the top and the bottom of the film meets. Each colour is strengthened at another thickness.
+pu14.5|C1|Stokes’ law, F = 6πηrv: drag grows in proportion to the speed.
+pu14.6|A1|Torricelli: v = √(2gh) = √(2 × 10 × 5) = 10 m/s.
+pu14.7|A2|P + ½ρv² = constant for equal height. Multiply by 2.
+pu14.8|R1|It is about 25 cm in a young adult and grows with age.
+pu14.9|A1|M = 20 × 11 = 220.
+pu14.10|A1|Bragg: λ = 2d sin θ = 2 × 0.30 × 0.5 = 0.30 nm.
+pu14.11|C1|Man and lift fall with the same g, so the floor does not push. His mass is still 100 kg.
+pu14.12|A2|T = 2π√(l/g) = 2π√(9.8/9.8) = 2π s. f = 1/T.
+pu14.13|A2|ω = 2π/0.063 = 100 rad/s, and x₀ = v/ω = 3.0 ÷ 100 = 0.03 m.
+pu14.14|C2|Water molecules in the food swing with the microwaves and take up their energy. This is how the textbook explains it.
+pu14.15|C1|Kinetic and potential energy change into each other, but their sum stays the same.
+pu14.16|C2|The picture is not in our copy. A ductile curve bends into a long plastic part, a brittle one ends early as a straight line, and a polymer stretches much under little stress.
+pu14.17|A1|Mass = N × m, volume = a³.
+pu14.18|A1|One mole holds N_A molecules, so n = N/N_A.
+pu14.19|C2|Young’s modulus is stress ÷ strain. Its gradient would give this if stress stood on the vertical axis; here the strain does, so we take the reciprocal.
+pu14.20|A2|T = 273.16 × 4870 ÷ 2680 = 496.38 K.
+pu14.21|A2|Put C = F = x: x/100 = (x − 32)/180, which gives x = −40.
+pu14.22|A2|0.5 = 1 − T₂/600, so T₂ = 300 K = 27 °C.
+pu14.23|C2|The picture is not in our copy. Two NAND gates turn A and B round, and the third joins them: NOT(Ā·B̄) = A + B, an OR gate.
+pu14.24|C2|AB + AB̄ = A(B + B̄) = A. So the output is the same as input A: 0, 0, 1, 1. The bar over the second B was lost in our copy.
+pu14.25|R3|The picture is not in our copy, so we could not check this answer. It is the one of the key.
+pu14.26|A1|The picture is not in our copy. The key fits three resistors in parallel: 6 ÷ 3 = 2 Ω.
+pu14.27|A2|C = ε₀A/d = 8.85 × 10⁻¹² × 2.0 ÷ 2.0 × 10⁻³ = 8.85 × 10⁻⁹ F. The voltage is not needed.
+pu14.28|A2|B = μ₀nI = 4π × 10⁻⁷ × (300/0.15) × 5 = 4π × 10⁻³ T.
+pu14.29|C1|The field falls with 1/r, so its circles are drawn farther apart.
+pu14.30|R2|Diseased tissue holds more water, and MRI sees the hydrogen nuclei of water. Bones show better in X-rays.
+pu14.31|C1|The new photon is a true copy: same energy, wavelength, phase and direction.
+pu14.32|C1|Calcium and phosphorus in bones have heavier atoms than the C, H and O of flesh.
+pu14.33|R1|A CAT scanner takes X-ray pictures from many sides, and a computer builds a section. The option should read “tomography”.
+pu14.34|C2|The smooth part comes from the slowing of electrons, the two sharp peaks (Kα and Kβ) from the target atoms.
+pu14.35|R1|E = hf, and γ-rays have the highest frequency of these.
+pu14.36|A1|E = eV = 1.6 × 10⁻¹⁹ × 2000 = 3.2 × 10⁻¹⁶ J.
+pu14.37|R1|A hologram stores the phase of the light as well as its brightness. Gabor invented it in 1947.
+pu14.38|R1|The thyroid collects iodine, so the β-rays of I-131 act just where they are needed.
+pu14.39|C1|A neutron becomes a proton: Z rises by one, and the sum of protons and neutrons stays.
+pu14.41|A1|Each α particle takes 2 from Z and 4 from A.
+pu14.42|A1|β gives +1 and the two α give −4: together −3.
+pu14.43|C2|The picture is not in our copy. γ-rays carry no charge, so an electric field does not bend them.
+pu14.44|A1|D = E/m = 100 ÷ 2 = 50 J/kg = 50 Gy.
+pu14.45|A1|CH₂ = 14, and 28000 ÷ 14 = 2000.
+pu14.46|A1|9 ÷ 18 = 0.5 mole = 3.01 × 10²³ molecules.
+pu14.47|R2|At 0 °C ice has 0.92 g/cm³ and water 1.00. In ice hydrogen bonds hold the molecules in an open network.
+pu14.48|C2|CO₂ molecules are bigger and attract each other more. Helium is nearest to the ideal.
+pu14.49|A2|Charge = protons − electrons: As 33 − 30 = +3, Ga 31 − 28 = +3, Ca 0.
+pu14.50|A3|m = 1.6022 × 10⁻¹⁹ ÷ 1.7588 × 10¹¹ = 9.1095 × 10⁻³¹ kg. In grams this is 9.1095 × 10⁻²⁸ g. The key forgot to change kg into g.
+pu14.51|C1|Each atom needs an octet: three lone pairs and one shared pair.
+pu14.52|R1|Head-on overlap gives a sigma bond. A pi bond lies above and below the line.
+pu14.53|C2|The burning of hydrogen gives out heat, so ΔH is negative. The figure stood as 205.5 in the options of our copy and is put right from the stem.
+pu14.54|A2|Hess: ΔH(CO) = −393.7 − (−283) = −110.7 kJ/mol.
+pu14.55|C2|Kp = Kc(RT)^Δn. Here Δn = 2 − 2 = 0, so they are equal.
+pu14.56|C2|The picture is not in our copy. A dissolved solid lowers the vapour pressure, so the line of pure water is the highest.
+pu14.57|A1|x + 4(−2) = −2, so x = +6.
+pu14.58|C2|A positive reduction potential means that the ions like to take electrons, so the metal gives them up unwillingly.
+pu14.59|A1|pOH = 3, so pH = 14 − 3 = 11.
+pu14.60|C1|The amount of light absorbed follows the concentration, so one can watch it without disturbing the mixture.
+pu14.61|R2|Experiment shows second order in NO and first in O₂, three in all.
+pu14.62|R1|Radon-222 comes from radium and gives out α-particles.
+pu14.63|C2|The picture is not in our copy. Benzene has the largest constant, 2.70, so its boiling point rises most.
+pu14.64|C2|Silicon is one giant covalent network, phosphorus is P₄ molecules held by weak forces.
+pu14.65|C2|Across the period the nuclear charge grows and the atoms shrink. The last element should read Ne.
+pu14.68|R1|About 2.5 to 4.5% in cast iron, 0.1 to 1.5% in steel and up to 0.25% in wrought iron.
+pu14.69|C1|In the first step only one H⁺ leaves, and HSO₄⁻ remains.
+pu14.70|C1|Nitrogen enters as N₂ molecules, and only this equation is balanced.
+pu14.71|R1|Clean rain has a pH of about 5.6, because it holds some CO₂.
+pu14.72|R1|H₂SO₄ + SO₃ → H₂S₂O₇. With water oleum gives acid of any strength.
+pu14.73|C2|In both drawings the same atoms are joined, and CH₃ and C₂H₅ stand once on the same side and once on opposite sides of C=C.
+pu14.74|C1|In a ketone the C=O stands between two carbon atoms. This is butanone.
+pu14.75|R1|The H atom goes to the carbon that already has more H atoms.
+pu14.76|R1|It lowers the freezing point of the water in the radiator.
+pu14.77|C2|Number so that the substituents get the lowest numbers: 1,1,1 for F. Then bromo comes before chloro in the alphabet.
+pu14.78|A1|C₂H₅Br + NH₃ → C₂H₅NH₂ + HBr. The excess of ammonia keeps most of it at the first stage.
+pu14.79|R1|With ZnCl₂ in HCl a tertiary alcohol turns cloudy at once, a secondary one in about 5 minutes, a primary one only on heating.
+pu14.80|C2|The test needs CH₃–CH(OH)–, and ethanol is the only primary alcohol with it.
+pu14.81|R1|Such esters are used in sweets and drinks. Amyl acetate smells of banana.
+pu14.82|C2|The drawings are damaged in our copy. OH is on carbon 1 and bromine on carbons 2, 4 and 6, that is ortho, ortho and para.
+pu14.83|C1|C₂H₅OH + PCl₅ → C₂H₅Cl + POCl₃ + HCl. The white fumes of HCl show an –OH group.
+pu14.84|C2|Distilled off at once, the aldehyde escapes further oxidation. Left in the flask it would become acetic acid.
+pu14.85|C2|Acetone gives (CH₃)₂C=N–, and the ring carries NO₂ at 2 and 4. The structures were damaged in our copy and are written as formulas.
+pu14.86|C2|The product has CH₃, C₂H₅, OH and CN on one carbon. Take HCN away and butanone is left.
+pu14.87|C2|Ethanoic acid with ammonia gives ammonium ethanoate, and on heating this loses water: CH₃CONH₂.
+pu14.88|C2|Alcohols and carboxylic acids both set H₂ free from sodium. Together they make an ester.
+pu14.89|R1|They must come with the food, for example lysine and valine.
+pu14.90|C1|Its side chain is joined to its own N atom in a ring of five.
+pu14.91|C1|HOOC–CH(NH₂)–CH₂–CH₂–COOH. With one CH₂ less it is aspartic acid.
+pu14.92|C2|H⁺ joins the COO⁻ end, and the –NH₃⁺ stays: a positive ion.
+pu14.93|C2|The ring with two N atoms is imidazole, which only histidine has.
+pu14.94|R1|It gives a deep purple colour with nearly all amino acids; proline gives yellow.
+pu14.95|C1|Its two monomers join with loss of water. The others form by addition to C=C.
+pu14.96|R1|Milk sugar is galactose + glucose. Fructose is a monosaccharide.
+pu14.97|R1|This is the full name of glycerol.
+pu14.98|R1|RNA has uracil in its place.
+pu14.99|R1|Collagen is a tough fibrous protein, also found in skin, bones and cartilage.
+pu14.100|R1|PAN forms in photochemical smog from hydrocarbons and oxides of nitrogen in sunlight.
+pu14.101|C1|Take the repeating unit and put the double bond back: styrene, CH₂=CH–C₆H₅.
+pu14.102|R1|CO holds on to haemoglobin over 200 times more firmly than oxygen.
+pu14.103|R1|We cast a vote. The past form is also cast.
+pu14.104|R2|To maneuver is to arrange things cleverly for one’s own ends.
+pu14.105|R2|To jig is to jump about with short, quick movements.
+pu14.106|R1|To delegate is to hand on work or power to somebody else.
+pu14.107|A1|After “happened to” comes the plain verb: to see.
+pu14.108|A1|The saying is “All is well that ends well”. “What” cannot follow a noun or “all”.
+pu14.109|A2|After “had” stands the third form: had swung.
+pu14.110|A2|We sit on somebody’s lap or knee.
+pu14.111|A2|For a ruler we use the ordinal number: the third Abdal Rahman, or Abdal Rahman III.
+pu14.113|R2|To think something over is to consider it with care.
+pu14.114|R1|“In a blaze of anger” means in sudden, strong anger.
+pu14.115|R1|To batter somebody into submission is to beat him until he gives in.
+pu14.116|A1|“An” stands before a vowel sound, and pride takes “was”.
+pu14.117|A2|“Which” refers to the laws, and the past tense fits “introduced”.
+pu14.118|A2|“Dared not” works like “could not” and takes the plain verb.
+pu14.119|A2|“Bread fight” is a noun like pillow fight. “Much” goes with cheering and singing.
+pu14.120|A2|“Dead” is the adjective and “by then” means at that time already.
+pu14.121|A2|The preposition is “with”. The singular “with good appetite” is even more usual.
+pu14.122|A1|Afraid takes “of” and then the -ing form.
+pu14.123|R1|Disdain is the feeling that somebody is not worth respect. It is stronger than dislike.
+pu14.124|R1|A sagacious person judges well.
+pu14.125|R1|To flaunt is to show proudly. To flout, a different word, is to break a rule openly.
+pu14.126|R1|An urbane man is polite and at ease in company. The word comes from the Latin for city.
+pu14.127|R1|It is used of a people living far from their homeland.
+pu14.128|R1|An impetuous person acts first and thinks later.
+pu14.129|R1|From the Latin for voice: crying out loudly.
+pu14.130|R1|It passes quickly. Permanent is the opposite.
+pu14.131|R1|Prowess is great skill, for example in sport or battle.
+pu14.132|R2|To bequeath is to leave something to somebody in a will.
+pu14.133|R1|Yeast in bread is an old example, bacteria that make insulin a new one.
+pu14.134|R1|Bt cotton is one: a gene from a bacterium protects it from insects.
+pu14.135|R2|Attenuated means weakened. The germs no longer cause the illness but the body still learns to know them.
+pu14.136|R2|It passes with blood, needles and other body fluids. Contaminated water spreads hepatitis A.
+pu14.137|R1|The two pairs move to opposite poles, and the fibres grow between them. Plant cells manage without.
+pu14.138|R1|It changes and packs proteins into vesicles that leave the cell.
+pu14.139|R1|S stands for synthesis. G₁ and G₂ are phases of growth.
+pu14.140|R1|Penicillin stops its building. Walls of fungi are of chitin and of plants of cellulose.
+pu14.142|C2|The centromeres split and the sister chromatids go to opposite poles, one of each to each side.
+pu14.143|R1|The person has three chromosomes 21.
+pu14.144|R1|Pinocytosis is “cell drinking” and phagocytosis “cell eating”. Both are kinds of endocytosis.
+pu14.145|R1|The electron carriers and ATP synthase sit in the folds of the inner membrane.
+pu14.146|R1|Most ATP comes from here; the cytoplasm adds a little by glycolysis.
+pu14.147|R1|Fats and, in need, proteins are used too.
+pu14.148|R1|It has three carbons. Glyceraldehyde is its partner with an aldehyde group.
+pu14.149|A1|Four bases in three places: 4³ = 64. Of these 61 stand for amino acids.
+pu14.150|R1|Waxes are esters of long acids with long alcohols and repel water.
+pu14.151|R1|The three stop codons are UAA, UAG and UGA.
+pu14.152|R2|The key follows the book: NAD comes from niacin, FAD from riboflavin and coenzyme A from pantothenic acid.
+pu14.153|C1|They fit the same active site and block it for a while. More substrate drives them out.
+pu14.154|R2|This is the value in the textbook table. The juice of the small intestine is alkaline.
+pu14.155|R1|Haem in catalase is one. A coenzyme comes and goes.
+pu14.156|R1|HIV holds on to the CD4 protein of these cells.
+pu14.157|R1|It binds to calcium of the growing teeth and stains them yellow-brown.
+pu14.158|C2|The tail fibres land on the wall, the sheath contracts, the core goes through and the DNA enters. The protein coat stays outside.
+pu14.159|R1|The fungus is Tinea pedis. It likes warm, damp skin between the toes.
+pu14.160|R1|It lives in the small intestine and spreads by eggs in dirty food and water.
+pu14.161|C2|Colonies such as Obelia have feeding polyps, reproductive polyps and medusae. This is given as a special feature of coelenterates. The key said Arthropoda.
+pu14.162|R2|The adult worm lives in the bile ducts of sheep. The snail is the intermediate host.
+pu14.163|R1|Planaria crawls in fresh water and catches small animals. The other three are parasites.
+pu14.164|R1|Wheat, rice and maize are grasses.
+pu14.165|R1|Vitamin K is needed for the clotting of blood.
+pu14.166|R1|They sit in the lining of gut and airways.
+pu14.167|R1|Mucous cells, parietal cells for HCl and chief cells for pepsinogen.
+pu14.168|R1|Oxyntic cells are the same as parietal cells.
+pu14.169|R1|Mast cells in the tissues make it too. It widens blood vessels.
+pu14.170|R2|Neutrophils make up about 60% and lymphocytes about 30%. The key said lymphocytes.
+pu14.171|R1|It is the only vein of an adult with oxygenated blood.
+pu14.173|C2|Their long loops go deep into the medulla and make it salty.
+pu14.174|R1|All the glucose and most of the water and salts go back here.
+pu14.175|R1|Salt gathers between the two arms with opposite flow.
+pu14.176|C2|It is made in the hypothalamus and stored and set free in the posterior lobe.
+pu14.177|R1|The liver makes it from ammonia. Birds and insects pass uric acid.
+pu14.178|R1|It has some 200 million fibres.
+pu14.179|R1|Alcohol disturbs it, so a drunken person sways.
+pu14.180|C1|In danger wide pupils let in more light. The other three belong to the parasympathetic system.
+pu14.181|R2|The textbook names aluminium as a possible factor; it has never been proved.
+pu14.182|R1|These cells, also called Leydig cells, lie between the seminiferous tubules.
+pu14.183|R2|Meiosis II stops there and ends only if a sperm enters.
+pu14.184|R1|It makes progesterone. “Corpus luteum” means yellow body.
+pu14.185|R1|FSH comes from the anterior pituitary.
+pu14.186|R1|It causes gonorrhoea, with pain and pus. Treponema causes syphilis.
+pu14.187|R1|Nearly all mammals have seven, even the giraffe.
+pu14.188|R1|Ligaments join bone to bone and tendons muscle to bone.
+pu14.189|R1|It covers the ends of bones and forms rings in the trachea.
+pu14.190|R1|It reaches from one Z-line to the next.
+pu14.191|R1|It hands its phosphate to ADP and gives new ATP for some seconds.
+pu14.192|R1|It is made from cholesterol and can pass through cell membranes.
+pu14.193|R2|All three act on ovary, testis or mammary gland. TSH and ACTH act on other glands.
+pu14.194|R1|Too much cortisol gives a round face and fat on the trunk. Too little gives Addison’s disease.
+pu14.195|R1|Thyroxine is T₄, tetraiodothyronine. T₃ has three. The key said 3.
+pu14.196|C2|T-cells work by direct contact with cells. The humoral response is the work of B-cells and antibodies. The key said humoral.
+pu14.197|R1|The tips of the Y differ from antibody to antibody. The constant part is the same in one class.
+pu14.198|C1|Ready-made antibodies work at once, but only for some weeks.
+pu14.199|R1|T-cells ripen in the thymus, which is large in children and shrinks later.
+pu14.200|R1|Two heavy and two light chains, joined by disulphide bridges.
+pu14.201|R1|It loses hydrogen to NAD⁺ and takes up phosphate.
+pu14.202|R1|One turn uses up one acetyl CoA; a glucose needs two turns.
+pu14.203|C1|It runs in the cytoplasm with or without oxygen and gives 2 ATP.
+pu14.204|R1|Active acetic acid is acetyl CoA. It then enters the Krebs cycle.
+pu14.205|C1|Pyruvate is oxidised, so NAD⁺ is reduced to NADH. One CO₂ leaves as well.
+pu14.206|R1|Two marker genes make it easy to find the bacteria that took the plasmid.
+pu14.207|R1|The chloride channel in their membrane is faulty, so the mucus of lungs and gut is thick.
+pu14.208|R1|They cut DNA at a fixed short sequence. EcoRI was among the first.
+pu14.209|C2|About 95 °C parts the strands, cooling to about 55 °C lets the primers bind, and at 72 °C Taq polymerase copies.
+pu14.210|R1|The first was made by Paul Berg in 1972.
+pu14.211|R1|A sere passes through several stages to the climax community.
+pu14.212|R2|The niche is the role of a species and the conditions in which it can live. The habitat is only its place.
+pu14.213|R1|T₁ are the producers.
+pu14.214|R3|The picture is not in our copy, so the count of the key could not be checked.
+pu14.215|R1|A small plant such as an orchid growing on a tree is an example.
+pu14.216|R2|One gene covers the effect of another at a different locus. The word “focus” should read locus.
+pu14.217|R1|It lies on the Y chromosome and starts the growth of testes.
+pu14.218|R1|The gene of sickle-cell anaemia is an example: it changes blood, kidneys and resistance to malaria.
+pu14.219|R1|The plural is loci. Alleles have the same locus.
+pu14.220|C1|In one codon A is replaced by T, and glutamic acid becomes valine.
