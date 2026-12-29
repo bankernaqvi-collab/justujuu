@@ -1,0 +1,189 @@
+kp11.2|C1|The surface is 4πr², and solid angle = area/r² = 4π steradian.
+kp11.3|C1|With one electron more and the same nuclear charge, the electrons push each other apart.
+kp11.4|R1|Smallpox is caused by the variola virus. The other three are bacterial diseases.
+kp11.5|C1|Each is a ratio of two like quantities, so it has no dimensions.
+kp11.6|C1|Metallic character grows down group V-A, and bismuth is at the bottom.
+kp11.7|R1|Mesoderm lines only the outer side of the cavity. In true coelomates it lines both sides.
+kp11.8|A1|F + F = 2F only if both act in the same direction, so the angle is 0°.
+kp11.9|R2|So much water is used that adding more gives no further heat.
+kp11.10|R2|Ross found the parasite in the stomach of a mosquito in 1897. Laveran had seen it in blood earlier.
+kp11.11|R1|To confirm is to say that a report is true. We assure or commit a person, not a fact.
+kp11.13|C2|Pb⁴⁺ is small and highly charged and pulls electrons strongly, so PbCl₄ is covalent. PbCl₂ is ionic.
+kp11.14|R1|Insects have one pair and spiders have none.
+kp11.15|C1|Vectors that form a closed triangle in order add up to zero.
+kp11.16|C2|The larger the negative ion, the more easily it is polarized, so ionic character falls from F⁻ to I⁻.
+kp11.17|R2|One sheep gave the nucleus, another the egg cell, and a third carried the lamb.
+kp11.18|C1|τ = Iα, as force = ma in straight-line motion.
+kp11.19|C2|The H–F bond is short and very strong, about 567 kJ/mol. Stability falls down a group.
+kp11.20|R1|They lie at the end of the abdomen, and the silk hardens in air.
+kp11.21|R1|To let out a house is to rent it to somebody.
+kp11.22|C1|A force through this point has no moment arm about it, so there is no torque.
+kp11.23|R2|Carnallite is KCl·MgCl₂·6H₂O, a double salt.
+kp11.25|A1|At the top v = 0, so a = 98/10 = 9.8 m/s², directed downwards.
+kp11.26|C1|A small ion with a high charge pulls the electron cloud of the anion towards itself, and electrons become shared.
+kp11.27|R1|The pectoral muscles pull the wings and are fixed to the keel of the breastbone.
+kp11.28|C2|The ball keeps the speed it had, while the train and the man go faster.
+kp11.29|R2|Beryllium is a hard, light metal; the others of its group are soft.
+kp11.30|R1|Steroid hormones are lipids. Enzymes, insulin and tendons are protein.
+kp11.31|R1|To have no patience to do something means that one cannot bear it.
+kp11.32|C1|The bomb keeps the forward velocity of the plane and lands ahead of the point below it.
+kp11.33|R2|2LiOH → Li₂O + H₂O. The small Li⁺ ion makes the oxide very stable.
+kp11.34|R2|Children breathe faster than adults, who take about 12 to 18 breaths in a minute.
+kp11.35|C1|The quantity of motion is momentum, mv. The more it is, the more force is needed to stop the body.
+kp11.36|R2|Magnesium oxide melts near 2850 °C, so it can stand the heat of a furnace.
+kp11.37|R1|Calcium and magnesium pectate act like cement between the cells.
+kp11.38|C1|P = work/time = F·d/t = F·v, a scalar in watts.
+kp11.39|C2|Gallium follows the ten 3d electrons, which screen the nucleus poorly, so it pulls electrons more than expected.
+kp11.40|R2|The cilia cannot sweep the mucus out, so smokers cough. Nicotine raises heart rate and blood pressure.
+kp11.41|R1|“Hair” on the head is uncountable and takes a singular verb.
+kp11.43|R1|Colemanite is a calcium borate, and diaspore and bauxite are ores of aluminium.
+kp11.44|R1|The Calvin cycle runs in the stroma with the enzyme Rubisco.
+kp11.45|A1|K.E. = ½mv², so (½)² = ¼ of the energy is left.
+kp11.46|C2|Aluminium always carries a thin coat of Al₂O₃. The alkali must first dissolve it before it can reach the metal.
+kp11.47|R1|It has three flaps and stops blood from going back to the atrium. The bicuspid valve is on the left.
+kp11.48|A1|One turn in 24 hours: 2π/24 = π/12 radian per hour.
+kp11.49|R1|Na₂CO₃ + SiO₂ → Na₂SiO₃ + CO₂. It dissolves in water, hence the name.
+kp11.50|R2|They dissolve in the cell sap and give red, purple and blue colours.
+kp11.51|R1|To let somebody down is to disappoint him when he needs you.
+kp11.52|C1|Falling with a = g, the pilot presses on the seat with m(g − a) = 0.
+kp11.53|R2|The strong Si–O chain and the methyl groups keep off water, heat and chemicals.
+kp11.54|R1|They change into plasma cells, which release the antibodies.
+kp11.55|C1|It takes 24 hours for one turn, the same as the earth, so it seems to stand still in the sky.
+kp11.56|R2|N₂O₅ is a colourless solid. N₂O and NO₂ are gases and N₂O₃ exists only in the cold.
+kp11.57|R1|The enzyme makes a hole in the bacterial wall, and the DNA goes in through it.
+kp11.58|C1|η = F/(6πrv), which gives MLT⁻²/(L × LT⁻¹) = ML⁻¹T⁻¹.
+kp11.59|R1|They look like metals but conduct poorly and have acidic and basic oxides.
+kp11.60|R1|Teeth cut and grind the food. The stomach only churns it.
+kp11.61|C2|“In the 1960s” is a finished time, so the past tense “were” is needed, not “have been”.
+kp11.62|A2|The hole is 1 m below the surface: v = √(2gh) = √(2 × 9.8 × 1) = 4.43 m/s.
+kp11.63|R2|CaOCl₂ + H₂SO₄ → CaSO₄ + H₂O + Cl₂. A good sample gives 35 to 38% chlorine.
+kp11.64|R1|It also carries reverse transcriptase, which makes DNA from this RNA.
+kp11.65|R1|The phase θ = ωt tells where the body is and which way it is going.
+kp11.66|R2|Mustard gas is ClCH₂CH₂–S–CH₂CH₂Cl, a poison that blisters the skin.
+kp11.67|R1|One food Calorie (kcal) is about 4.2 kJ. ATP is the form in which cells use the energy.
+kp11.69|R1|Hydrogen goes about as H₂. Noble gases have full shells and stay as single atoms.
+kp11.70|C1|The baby gets ready-made antibodies (IgA) and does not make them itself.
+kp11.71|R1|“For many years” needs the present perfect continuous. (Our copy has lost “for” after working.)
+kp11.72|C2|v = √(γP/ρ). When the pressure grows at constant temperature, the density grows in the same ratio.
+kp11.73|R3|In perxenates xenon is +8, with the ion XeO₆⁴⁻. So the right formula is Ba₂XeO₆; O₄ in the paper is a slip.
+kp11.74|C1|The dog has learnt where its food comes. The other three are done without learning.
+kp11.75|C1|fₙ = nv/2L, so for a given string a higher frequency gives more loops.
+kp11.76|R1|A full 3d subshell is more stable, so one electron moves from 4s to 3d.
+kp11.77|R1|It moves by pseudopodia, like Amoeba, and causes dysentery.
+kp11.78|C1|Speed and wavelength both become smaller in glass. The frequency is fixed by the source.
+kp11.79|C1|All seven electrons of 3d⁵ 4s² can be used, as in KMnO₄.
+kp11.80|R1|The place becomes red, hot and swollen as more blood and white cells come.
+kp11.81|R1|With “as well as” the verb agrees with the first subject, Tahira.
+kp11.82|R1|The reflected wave is turned upside down, which equals a path change of λ/2.
+kp11.83|C2|Fluorine is the strongest because its bond is weak and its small ion gives much hydration energy.
+kp11.84|R2|In fungi the nuclear membrane does not break and the spindle forms inside the nucleus.
+kp11.85|C1|Sound waves are about a metre long and bend round a corner. Light waves are far too short for that.
+kp11.86|R1|Ammonium cyanate is a salt. Wöhler heated it in 1828 and got urea.
+kp11.87|R1|An infected cell releases it, and the cells around make proteins that stop the virus.
+kp11.88|A2|f = 1/P: fₒ = 2 m and fₑ = 0.1 m. M = fₒ/fₑ = 20.
+kp11.89|A2|en and water are neutral and CN is −1: x − 1 = +2, so x = +3.
+kp11.90|R1|They make their spores on a basidium, as mushrooms do.
+kp11.91|R1|“Had better” takes the base form without “to”.
+kp11.92|C1|Density = mass/volume, and the mass has not changed.
+kp11.93|R1|Extra ammonia forms the deep blue ion [Cu(NH₃)₄]²⁺. Zinc gives a colourless solution.
+kp11.94|R1|These canals carry blood vessels and nerves to the bone cells.
+kp11.95|C1|There is no time for heat to go in or out, as when a tyre bursts.
+kp11.96|R2|This red precipitate is used to test for and weigh nickel.
+kp11.97|R1|Lycopodium and Selaginella belong here. Horsetails are sphenopsida.
+kp11.98|R1|Real processes always spread energy out, so disorder grows.
+kp11.99|C2|Cobalt is +3: one Cl is inside the complex and two Cl⁻ ions outside balance its 2+ charge.
+kp11.100|R1|Cortisol, aldosterone, oestrogen and testosterone are examples.
+kp11.103|R1|Davisson and Germer got a diffraction pattern of electrons from a nickel crystal.
+kp11.104|R1|Potato is Solanum tuberosum, of the same family.
+kp11.105|A1|E = V/d = 12/0.005 = 2400 V/m, which is the same as N/C.
+kp11.106|R3|Ammonia and CO₂ first form ammonium carbamate, fast and with heat given out. Its change to urea is slow and takes in heat.
+kp11.107|R1|Too much raises the use of energy, and the person becomes thin and restless.
+kp11.108|A2|(V/A) × (C/V) = C/A = second. RC is the time constant of a circuit.
+kp11.110|R1|The Calvin cycle in the stroma uses the ATP and NADPH made in the thylakoids.
+kp11.111|R2|An unreal condition does not change its tense in reported speech; only the pronouns change.
+kp11.112|C1|Resistivity belongs to the material. Only the resistance of each piece becomes half.
+kp11.113|R1|Lead harms the brain and nerves, above all in children.
+kp11.114|R1|Sperms ripen in the epididymis, go up the vas deferens and leave by the urethra.
+kp11.115|C2|α tells how fast the resistance changes with temperature, and it differs from metal to metal.
+kp11.116|C1|Five carbons in the chain and one methyl group make six; alkanes are CₙH₂ₙ₊₂.
+kp11.117|R1|Chlorophyll b has –CHO at this place.
+kp11.118|C1|It is the energy the battery gives to each coulomb of charge.
+kp11.119|R2|Reforming raises the octane number of petrol.
+kp11.120|R1|One parent cell gives two. After mitosis they have the same chromosomes as the parent.
+kp11.121|R1|“Ours” has no apostrophe, and “one of the” takes a plural noun.
+kp11.122|C1|Each wire lies in the field of the other, and the forces point towards each other.
+kp11.123|C2|Sodium turns the halogen into NaBr. AgBr is really pale cream, but no other compound here gives a precipitate.
+kp11.125|C1|From F = BIL, B is N/(A m). Flux = BA gives N m/A.
+kp11.126|C1|H–C≡C–H: two C–H and one C–C sigma bonds, and two pi bonds in the triple bond.
+kp11.127|R1|Insects save water by giving out solid uric acid.
+kp11.128|C1|r = mv/(qB). The electron has a far smaller mass, so its path is bent much more.
+kp11.129|C2|A stable form counts more in the mixture, so it is a weighted average.
+kp11.130|R1|Both are parts of the chlorophyll molecule, so leaves turn yellow without them.
+kp11.131|R1|An unscrupulous person does not care whether his ways are honest.
+kp11.132|C1|ε = BLv sin θ, so all three matter.
+kp11.133|C1|The pi electrons lie open above and below the bond and are easily attacked, for example by KMnO₄.
+kp11.134|R1|Circadian means about a day. Sleep is an example.
+kp11.135|A2|From ε = L ΔI/Δt, L = volt × second/ampere.
+kp11.136|C1|It has a lone pair and a negative charge. AlCl₃ and BF₃ are short of electrons.
+kp11.137|R2|Phosphorus is needed for ATP and nucleic acids; without it roots also stay small.
+kp11.138|R2|The current taken from the generator feels a force in the field that opposes the turning.
+kp11.139|C1|Three methyl groups push electrons towards the positive carbon and spread the charge.
+kp11.140|R1|The embryo did not divide completely, so they stay joined.
+kp11.141|R1|A cynic does not believe in the good motives of people, and a skeptic doubts.
+kp11.142|A1|X_L = 2πfL = 2 × 3.14 × 50 × 0.5 = 157 Ω.
+kp11.143|R1|Chlorides and sulphates are not removed by boiling. Bicarbonates cause temporary hardness.
+kp11.144|R1|They lie at the leaf edge and let out drops in the early morning (guttation).
+kp11.145|C2|X_C = 1/(2πfC) becomes very large at a low frequency and X_L very small.
+kp11.146|C1|Such a machine would give work without taking in energy. The first law says energy cannot be created.
+kp11.147|C1|It shows the chances. The real numbers in a small family may differ.
+kp11.148|R1|The amplitude (AM) or the frequency (FM) of the carrier is changed.
+kp11.149|A3|pKa = 6.37. 7.00 = 6.37 + log(ratio), so log(ratio) = 0.63 and the ratio is 4.3.
+kp11.151|R1|An amateur does something for love of it and not for pay.
+kp11.152|R1|It is the reciprocal of the bulk modulus.
+kp11.153|A3|Al₂S₃ has a molar mass of 150 with 54 g of Al. So Al = 2.0 × 54/150 = 0.72 g, which is 7.2% of 10 g.
+kp11.154|C1|A pairs with T and G with C, so TATGA pairs with ATACT.
+kp11.155|R1|Copper and lead stretch a lot first. Glass is brittle and breaks at once.
+kp11.156|C1|Their wavelength, about 10⁻¹⁰ m, is close to the distance between the atoms.
+kp11.157|C2|Phytohormone is the name of the whole class. The other three are members of it.
+kp11.158|R1|For iron it is about 770 °C; above it iron is paramagnetic.
+kp11.159|C1|Helium atoms are tiny and attract each other least.
+kp11.160|R1|Hybrid maize is an example; the young are often stronger than both parents.
+kp11.161|R1|A confidant is a person to whom secrets are told.
+kp11.162|R1|Forward bias lowers the barrier and reverse bias raises it.
+kp11.163|C2|H₂²⁻ has two bonding and two antibonding electrons, so its bond order is 0. The others have ½.
+kp11.164|R1|A panicle is a branched raceme.
+kp11.165|C1|The energy gap fixes the photon energy: gallium phosphide, for example, gives green or red.
+kp11.166|A1|2.24 dm³ is 0.1 mol of H₂, which gives 0.1 mol of water = 1.8 g.
+kp11.167|R1|Bacteria that make human insulin are an example.
+kp11.168|R1|NAND gives 0 only when both inputs are 1.
+kp11.169|A1|M₁V₁ = M₂V₂: M × 50 = 1.0 × 7.5, so M = 0.15.
+kp11.170|R1|It lies about 15 to 35 km up and takes in ultraviolet rays.
+kp11.171|C1|He asked for identification, so he had doubts about the person.
+kp11.172|A1|By Stefan’s law E ∝ T⁴, and 2⁴ = 16.
+kp11.173|C1|Its outer electrons are far from the nucleus, so it forms XeF₂, XeF₄ and others.
+kp11.174|R1|Such features become common by natural selection.
+kp11.175|A2|Δλ = (h/m₀c)(1 − cos θ), and cos 90° = 0 leaves just h/m₀c.
+kp11.176|C1|The atomic number falls from 92 to 90, so an alpha particle has left. Thorium-234 really comes from uranium-238.
+kp11.177|R1|CFCs were used to cool. In the upper air their chlorine destroys ozone.
+kp11.178|A3|ΔE = h/Δt = 6.63 × 10⁻³⁴/10⁻⁸ = 6.6 × 10⁻²⁶ J, which is about 4 × 10⁻⁷ eV.
+kp11.179|C2|H⁺ and OH⁻ both speed up the hydrolysis, and so does heat. In neutral water it is slowest.
+kp11.180|A2|AA × AB gives AA or AB. Every child gets an A gene from the mother, so none has group B.
+kp11.181|R1|To evade a question is to avoid answering it.
+kp11.182|A2|n(n − 1)/2 = 5 × 4/2 = 10 different lines.
+kp11.184|R2|High mountains have thin air, which stops less of the ultraviolet.
+kp11.185|C1|A higher voltage gives electrons and photons more energy. The number of photons is set mainly by the filament current.
+kp11.186|A1|f = c/λ = 3 × 10¹⁰ cm/s ÷ 3 × 10⁻³ cm = 1 × 10¹³ Hz.
+kp11.187|C1|Both have the same bones inside: humerus, radius and ulna. The wing of a mosquito has no bones.
+kp11.188|R1|It is needed before a laser can work. The light then makes these electrons fall together.
+kp11.189|C2|Ozonolysis cuts the molecule at the double bond, and the two pieces show where it was.
+kp11.191|R1|Nuptials is a formal word for a wedding, and it takes the noun place here.
+kp11.192|C1|An alpha particle is a helium nucleus: two protons and two neutrons.
+kp11.193|R1|For example SO₃ + H₂O → H₂SO₄. Metal oxides give bases.
+kp11.194|R1|The liver grows from the endoderm of the gut.
+kp11.195|R1|One curie is 3.7 × 10¹⁰ becquerel.
+kp11.196|R2|Sewage goes untreated into canals and rivers, with fertilizers and pesticides from the fields.
+kp11.197|R1|Adenine, guanine and cytosine are common; DNA has thymine and RNA uracil.
+kp11.198|R2|Uranium-238 needs neutrons above about 1 MeV. Uranium-235 splits with slow ones.
+kp11.199|C2|Iodine has 53 protons, which pull the 1s electrons very close.
+kp11.200|R1|A carrot cell in a culture can grow into a whole plant.
+kp11.183|C2|Fluorine pulls electrons more strongly than chlorine and so keeps the negative ion stable. Fluoroacetic acid has pKa 2.6, chloroacetic 2.9 and acetic 4.8.

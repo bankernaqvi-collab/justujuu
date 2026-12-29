@@ -1,0 +1,190 @@
+si10.1|R1|A disruption stops something from going on normally, so it is a trouble.
+si10.2|R1|An inevitable event cannot be avoided; it is certain to happen.
+si10.3|R1|To eradicate is to remove completely. To establish is to set up something that will last.
+si10.4|R1|An interruption breaks something off; continuity means that it goes on without a break.
+si10.5|R1|We MAKE UP a story, that is, invent it. To make out means to see or understand with difficulty.
+si10.6|R1|“Expect” is followed by “to” and the first form of the verb, and “go abroad” takes no preposition.
+si10.7|C1|The writer says that no great civilization has ever been cosmopolitan, so sameness stands in the way of one.
+si10.8|C1|He wants independence at home and respect for it elsewhere, in politics and also in culture.
+si10.9|R1|“Nearly everyone” is singular, so a singular possessive is used before the noun.
+si10.10|R1|Living things need, that is require, these things.
+si10.11|A2|Δr = 11i + 11j + 15k. W = F·Δr = 88 + 22 + 90 = 200 units.
+si10.12|A2|Friction gives a = μg = 2 m/s². S = v²/2a = 100/4 = 25 m.
+si10.13|A2|I = 40/(5 + 15) = 2 A, so V = IR = 2 × 15 = 30 V.
+si10.15|C2|The magnetic force gives the centripetal force: qvB = mv²/r, so mv = qBr.
+si10.16|A2|T = λ/v = 8/2 = 4 s. From +A to −A takes half a period, 2 s.
+si10.17|C1|Volume is length × length × length, and acceleration is length/time².
+si10.18|R1|A position vector, in contrast, is tied to the origin.
+si10.19|A2|B = μ₀I/2πr = 2 × 10⁻⁷ × 25/0.03 = 1.67 × 10⁻⁴ T.
+si10.20|C1|The object is at 2f, so the image is at 2f on the other side, inverted and of equal size.
+si10.21|A2|n = I/(Aev) = 6/(5 × 10⁻⁶ × 1.6 × 10⁻¹⁹ × 1.2 × 10⁻⁴) = 6.3 × 10²⁸ m⁻³.
+si10.23|C1|The internal energy of an ideal gas depends only on temperature, which stays the same here.
+si10.24|A2|a = 2/5 = 0.4 m/s², S = ½ × 0.4 × 100 = 20 m, and W = 2 × 20 = 40 J.
+si10.25|A2|1/q = 1/40 − 1/60 = 1/120, so q = +120 cm, and the plus sign means a real image.
+si10.26|A2|1/f = 1/60 − 1/20 = −1/30, so f = 30 cm in size and R = 2f = 60 cm.
+si10.27|A1||B| = √(36 + 144 + 16) = 14, and each component is divided by it.
+si10.28|A1|C = C₁C₂/(C₁ + C₂) = 8/6 = 4/3 μF.
+si10.29|A2|t = √(2h/g) = √(200/9.8) = 4.52 s, and x = 40 × 4.52 = 180.7 m.
+si10.30|A2|g ∝ M/R². So g = 9.8 × 0.012/0.27² = 1.61 m/s².
+si10.31|C1|No current flows, so nothing is lost inside the battery and the full e.m.f. appears.
+si10.32|A2|I = 6/(2.6 + 0.4) = 2 A, and V = E − Ir = 6 − 0.8 = 5.2 V.
+si10.33|C2|Both have the acceleration g and the same speed after 4 s. The mass is five times, so momentum and inertia are too.
+si10.34|A2|½ × 2 × t² = 10t gives t = 10 s, and the distance is 10 × 10 = 100 m.
+si10.35|C2|PV = NkT, and density = Nm/V = mP/kT.
+si10.36|C2|Equal masses exchange speeds in an elastic collision, so the bob starts with v and rises to v²/2g.
+si10.37|C3|The light only diverges and seems to come from f/2, a quarter of the radius. So statement 1 alone is true, and no option says this.
+si10.38|R1|For a gas it has two values, Cₚ and Cᵥ.
+si10.39|A2|Greatest range = v²/g = 25600/10 = 2560 m, at 45°. The height is then R/4 = 640 m.
+si10.40|A2|Time for the halves is S/2V₁ + S/2V₂, so the average is 2V₁V₂/(V₁ + V₂).
+si10.41|C1|Fermentation gives dilute ethanol, and fractional distillation makes it stronger.
+si10.42|R1|Nylon and polyester are made like this. In a few cases HCl or methanol leaves instead of water.
+si10.43|A1|C₃H₈ + 5O₂ → 3CO₂ + 4H₂O: one volume needs five, so 5 L needs 25 L.
+si10.44|C2|Four moles of gas become two, so high pressure helps. The catalyst only makes it come sooner.
+si10.45|R3|Outside this range the roots and useful microbes cannot live.
+si10.46|A1|FeCl₃ + 3NaOH → Fe(OH)₃ + 3NaCl: three moles in one litre make 3 M.
+si10.47|A2|Kc = [ester][water]/([acid][alcohol]) = (40 × 40)/(18 × 22) = 4.04.
+si10.48|R1|Rusting of iron is the best-known example.
+si10.49|R1|It is possible because the C–C bond is strong.
+si10.50|C1|HCl molecules are polar and attract each other much more than the others.
+si10.51|R1|They must have opposite spins, as Pauli’s principle says.
+si10.52|C1|Boron has only six electrons, so BF₃ takes a pair: it is an electrophile.
+si10.53|R2|Bauxite is heated with coke in nitrogen, and the silica goes off as silicon vapour. Baeyer’s method is for iron oxide as the impurity.
+si10.54|R1|2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂.
+si10.55|C1|It loses its outer electron more easily, as this lies farther from the nucleus.
+si10.56|R1|Iodine and dry ice are examples. They are soft and melt easily.
+si10.57|R1|Guldberg and Waage gave it in 1864.
+si10.58|R1|It is found by experiment; molecularity is the number of particles in one step.
+si10.59|R1|Zn + 2HCl → ZnCl₂ + 2[H], and the fresh hydrogen changes CH₃I to CH₄.
+si10.60|R1|Zymase changes glucose into ethanol and carbon dioxide.
+si10.61|R1|R–COOH is an acid, R–CO–R a ketone and R–OR an ether.
+si10.62|R1|Diamond and graphite are allotropes. For compounds the word is polymorphism.
+si10.64|C1|Two atomic orbitals always give two molecular orbitals, one lower and one higher in energy.
+si10.65|C1|It gives H⁺ to water, so it is a weak acid.
+si10.66|C1|A sphere has the least surface, and in the fine pores of paper the ink is pulled along.
+si10.67|A1|950/760 = 1.25 atm.
+si10.68|R1|For chlorine it is −349 kJ/mol. Electronegativity is about a shared pair.
+si10.69|R1|Parallel overlap gives a pi bond.
+si10.70|R1|The heat of a reaction is the same by any path, so it can be found from other reactions.
+si10.71|C2|A daughter gets one X from each parent, and the normal X of the mother is enough. The son gets only Y from the father.
+si10.72|C2|Ali is healthy, so his only X is normal. His daughter and her normal husband have no such gene to give.
+si10.73|C2|Their sons show the disease, so each carries it on one X.
+si10.74|R1|Waves of contraction push the food on. Antiperistalsis moves it backwards, as in vomiting.
+si10.75|R3|The textbook counts 13 reactions in three stages: fixing of CO₂, reduction, and making RuBP again.
+si10.77|R1|The –NH₂ group is removed as ammonia, which the liver then turns into urea.
+si10.78|C1|Blood poor in oxygen mixes with the rest through the hole in the heart wall, so the skin looks blue.
+si10.79|R1|It comes from the anterior lobe.
+si10.80|C1|With less food fewer predators live and breed.
+si10.81|C1|All F₁ plants (Tt) are tall, so tall hides short.
+si10.82|R1|The two terms are exchanged: intra means within one species, inter between species.
+si10.83|R1|Xylem forms on the inner side of the cambium and phloem on the outer.
+si10.84|R1|Singer and Nicolson gave this model in 1972.
+si10.85|R1|q is the frequency of the recessive allele, so qq is q². (The paper misprints the power.)
+si10.86|R1|They cannot make food and take it in from outside.
+si10.87|R1|The phosphate is on the fifth carbon.
+si10.88|R1|Linnaeus was born in 1707; he used two names for every species in 1753.
+si10.89|R1|It makes ulcers in the large intestine. Trypanosoma causes sleeping sickness.
+si10.90|R1|CO₂ joins RuBP, and ATP and NADPH turn the product into sugar.
+si10.91|R1|It holds on to the gut wall and sucks blood. Ascaris is the round worm and Enterobius the pin worm.
+si10.92|R1|It is the longest part of the small intestine and absorbs the digested food.
+si10.93|R1|Homo is the genus and sapiens the species.
+si10.94|R1|Chlorophyll a is blue-green, chlorophyll b yellow-green, and carotene orange.
+si10.95|R1|Carpals are in the wrist and phalanges in the fingers.
+si10.96|R1|These trees shed their leaves before winter.
+si10.97|R1|Micro means small and cephaly means head. The brain is small too.
+si10.98|C2|Nitrifying bacteria get energy by oxidizing ammonia. No light is needed; the word in the equation is a slip.
+si10.100|C1|Closed circulation, segments and a complete gut describe an earthworm. Arthropods have an exoskeleton.
+ba10.1|R1|A disruption stops something from going on normally, so it is a trouble.
+ba10.2|R1|An inevitable event cannot be avoided; it is certain to happen.
+ba10.3|R1|To eradicate is to remove completely. To establish is to set up something that will last.
+ba10.4|R1|An interruption breaks something off; continuity means that it goes on without a break.
+ba10.5|R1|We MAKE UP a story, that is, invent it. To make out means to see or understand with difficulty.
+ba10.6|R1|“Expect” is followed by “to” and the first form of the verb, and “go abroad” takes no preposition.
+ba10.7|C1|The writer says that no great civilization has ever been cosmopolitan, so sameness stands in the way of one.
+ba10.8|C1|He wants independence at home and respect for it elsewhere, in politics and also in culture.
+ba10.9|R1|“Nearly everyone” is singular, so a singular possessive is used before the noun.
+ba10.10|R1|Living things need, that is require, these things.
+ba10.11|A2|Δr = 11i + 11j + 15k. W = F·Δr = 88 + 22 + 90 = 200 units.
+ba10.12|A2|Friction gives a = μg = 2 m/s². S = v²/2a = 100/4 = 25 m.
+ba10.13|A2|I = 40/(5 + 15) = 2 A, so V = IR = 2 × 15 = 30 V.
+ba10.15|C2|The magnetic force gives the centripetal force: qvB = mv²/r, so mv = qBr.
+ba10.16|A2|T = λ/v = 8/2 = 4 s. From +A to −A takes half a period, 2 s.
+ba10.17|C1|Volume is length × length × length, and acceleration is length/time².
+ba10.18|R1|A position vector, in contrast, is tied to the origin.
+ba10.19|A2|B = μ₀I/2πr = 2 × 10⁻⁷ × 25/0.03 = 1.67 × 10⁻⁴ T.
+ba10.20|C1|The object is at 2f, so the image is at 2f on the other side, inverted and of equal size.
+ba10.21|A2|n = I/(Aev) = 6/(5 × 10⁻⁶ × 1.6 × 10⁻¹⁹ × 1.2 × 10⁻⁴) = 6.3 × 10²⁸ m⁻³.
+ba10.23|C1|The internal energy of an ideal gas depends only on temperature, which stays the same here.
+ba10.24|A2|a = 2/5 = 0.4 m/s², S = ½ × 0.4 × 100 = 20 m, and W = 2 × 20 = 40 J.
+ba10.25|A2|1/q = 1/40 − 1/60 = 1/120, so q = +120 cm, and the plus sign means a real image.
+ba10.26|A2|1/f = 1/60 − 1/20 = −1/30, so f = 30 cm in size and R = 2f = 60 cm.
+ba10.27|A1||B| = √(36 + 144 + 16) = 14, and each component is divided by it.
+ba10.28|A1|C = C₁C₂/(C₁ + C₂) = 8/6 = 4/3 μF.
+ba10.29|A2|t = √(2h/g) = √(200/9.8) = 4.52 s, and x = 40 × 4.52 = 180.7 m.
+ba10.30|A2|g ∝ M/R². So g = 9.8 × 0.012/0.27² = 1.61 m/s².
+ba10.31|C1|No current flows, so nothing is lost inside the battery and the full e.m.f. appears.
+ba10.32|A2|I = 6/(2.6 + 0.4) = 2 A, and V = E − Ir = 6 − 0.8 = 5.2 V.
+ba10.33|C2|Both have the acceleration g and the same speed after 4 s. The mass is five times, so momentum and inertia are too.
+ba10.34|A2|½ × 2 × t² = 10t gives t = 10 s, and the distance is 10 × 10 = 100 m.
+ba10.35|C2|PV = NkT, and density = Nm/V = mP/kT.
+ba10.36|C2|Equal masses exchange speeds in an elastic collision, so the bob starts with v and rises to v²/2g.
+ba10.37|C3|The light only diverges and seems to come from f/2, a quarter of the radius. So statement 1 alone is true, and no option says this.
+ba10.38|R1|For a gas it has two values, Cₚ and Cᵥ.
+ba10.39|A2|Greatest range = v²/g = 25600/10 = 2560 m, at 45°. The height is then R/4 = 640 m.
+ba10.40|A2|Time for the halves is S/2V₁ + S/2V₂, so the average is 2V₁V₂/(V₁ + V₂).
+ba10.41|C1|Fermentation gives dilute ethanol, and fractional distillation makes it stronger.
+ba10.42|R1|Nylon and polyester are made like this. In a few cases HCl or methanol leaves instead of water.
+ba10.43|A1|C₃H₈ + 5O₂ → 3CO₂ + 4H₂O: one volume needs five, so 5 L needs 25 L.
+ba10.44|C2|Four moles of gas become two, so high pressure helps. The catalyst only makes it come sooner.
+ba10.45|R3|Outside this range the roots and useful microbes cannot live.
+ba10.46|A1|FeCl₃ + 3NaOH → Fe(OH)₃ + 3NaCl: three moles in one litre make 3 M.
+ba10.47|A2|Kc = [ester][water]/([acid][alcohol]) = (40 × 40)/(18 × 22) = 4.04.
+ba10.48|R1|Rusting of iron is the best-known example.
+ba10.49|R1|It is possible because the C–C bond is strong.
+ba10.50|C1|HCl molecules are polar and attract each other much more than the others.
+ba10.51|R1|They must have opposite spins, as Pauli’s principle says.
+ba10.52|C1|Boron has only six electrons, so BF₃ takes a pair: it is an electrophile.
+ba10.53|R2|Bauxite is heated with coke in nitrogen, and the silica goes off as silicon vapour. Baeyer’s method is for iron oxide as the impurity.
+ba10.54|R1|2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂.
+ba10.55|C1|It loses its outer electron more easily, as this lies farther from the nucleus.
+ba10.56|R1|Iodine and dry ice are examples. They are soft and melt easily.
+ba10.57|R1|Guldberg and Waage gave it in 1864.
+ba10.58|R1|It is found by experiment; molecularity is the number of particles in one step.
+ba10.59|R1|Zn + 2HCl → ZnCl₂ + 2[H], and the fresh hydrogen changes CH₃I to CH₄.
+ba10.60|R1|Zymase changes glucose into ethanol and carbon dioxide.
+ba10.61|R1|R–COOH is an acid, R–CO–R a ketone and R–OR an ether.
+ba10.62|R1|Diamond and graphite are allotropes. For compounds the word is polymorphism.
+ba10.64|C1|Two atomic orbitals always give two molecular orbitals, one lower and one higher in energy.
+ba10.65|C1|It gives H⁺ to water, so it is a weak acid.
+ba10.66|C1|A sphere has the least surface, and in the fine pores of paper the ink is pulled along.
+ba10.67|A1|950/760 = 1.25 atm.
+ba10.68|R1|For chlorine it is −349 kJ/mol. Electronegativity is about a shared pair.
+ba10.69|R1|Parallel overlap gives a pi bond.
+ba10.70|R1|The heat of a reaction is the same by any path, so it can be found from other reactions.
+ba10.71|C2|A daughter gets one X from each parent, and the normal X of the mother is enough. The son gets only Y from the father.
+ba10.72|C2|Ali is healthy, so his only X is normal. His daughter and her normal husband have no such gene to give.
+ba10.73|C2|Their sons show the disease, so each carries it on one X.
+ba10.74|R1|Waves of contraction push the food on. Antiperistalsis moves it backwards, as in vomiting.
+ba10.75|R3|The textbook counts 13 reactions in three stages: fixing of CO₂, reduction, and making RuBP again.
+ba10.77|R1|The –NH₂ group is removed as ammonia, which the liver then turns into urea.
+ba10.78|C1|Blood poor in oxygen mixes with the rest through the hole in the heart wall, so the skin looks blue.
+ba10.79|R1|It comes from the anterior lobe.
+ba10.80|C1|With less food fewer predators live and breed.
+ba10.81|C1|All F₁ plants (Tt) are tall, so tall hides short.
+ba10.82|R1|The two terms are exchanged: intra means within one species, inter between species.
+ba10.83|R1|Xylem forms on the inner side of the cambium and phloem on the outer.
+ba10.84|R1|Singer and Nicolson gave this model in 1972.
+ba10.85|R1|q is the frequency of the recessive allele, so qq is q². (The paper misprints the power.)
+ba10.86|R1|They cannot make food and take it in from outside.
+ba10.87|R1|The phosphate is on the fifth carbon.
+ba10.88|R1|Linnaeus was born in 1707; he used two names for every species in 1753.
+ba10.89|R1|It makes ulcers in the large intestine. Trypanosoma causes sleeping sickness.
+ba10.90|R1|CO₂ joins RuBP, and ATP and NADPH turn the product into sugar.
+ba10.91|R1|It holds on to the gut wall and sucks blood. Ascaris is the round worm and Enterobius the pin worm.
+ba10.92|R1|It is the longest part of the small intestine and absorbs the digested food.
+ba10.93|R1|Homo is the genus and sapiens the species.
+ba10.94|R1|Chlorophyll a is blue-green, chlorophyll b yellow-green, and carotene orange.
+ba10.95|R1|Carpals are in the wrist and phalanges in the fingers.
+ba10.96|R1|These trees shed their leaves before winter.
+ba10.97|R1|Micro means small and cephaly means head. The brain is small too.
+ba10.98|C2|Nitrifying bacteria get energy by oxidizing ammonia. No light is needed; the word in the equation is a slip.
+ba10.100|C1|Closed circulation, segments and a complete gut describe an earthworm. Arthropods have an exoskeleton.

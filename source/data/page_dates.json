@@ -7132,7 +7132,7 @@
 "2026-12-29"
 ],
 "mcqs/mdcat-chemistry/electrochemistry": [
-"03c3ba656c06d705",
+"1438e88bd3da78ff",
 "2026-12-30"
 ],
 "mcqs/mdcat-chemistry/electrochemistry-notes": [
@@ -7316,8 +7316,8 @@
 "2026-12-29"
 ],
 "mcqs/mdcat-logical-reasoning/logical-deductions": [
-"3d9e42d8881f0320",
-"2026-12-29"
+"ee54144985323802",
+"2026-12-30"
 ],
 "mcqs/mdcat-logical-reasoning/logical-deductions-notes": [
 "2962d4491f3a70b0",
@@ -7348,12 +7348,12 @@
 "2026-12-30"
 ],
 "mcqs/mdcat-nums-extra/chemistry-practice-for-nums": [
-"380cf2bf187bb70b",
+"63050e4ad42f9d85",
 "2026-12-30"
 ],
 "mcqs/mdcat-nums-extra/english-practice-for-nums": [
-"63d097533d3fe143",
-"2026-12-29"
+"7f62fc0853d57f6b",
+"2026-12-30"
 ],
 "mcqs/mdcat-nums-extra/paper-ii-aptitude-and-situations": [
 "f3ed15b0d02f8ef5",
@@ -7372,7 +7372,7 @@
 "2026-12-29"
 ],
 "mcqs/mdcat-nums-extra/physics-practice-for-nums": [
-"ac1d31d270bc2db9",
+"f4fda28bc144b995",
 "2026-12-30"
 ],
 "mcqs/mdcat-nums-extra/plant-nutrition-water-and-transport": [
@@ -9988,7 +9988,7 @@
 "2026-12-29"
 ],
 "mdcat/balochistan-mdcat-past-papers": [
-"144c4290bb4f584b",
+"7c3a6855aae48fb2",
 "2026-12-30"
 ],
 "mdcat/diagnostic": [
@@ -10000,7 +10000,7 @@
 "2026-12-29"
 ],
 "mdcat/kp-etea-kmu-past-papers": [
-"9d2377f4e64a56aa",
+"a7386907da2f1258",
 "2026-12-30"
 ],
 "mdcat/nums": [
@@ -10044,11 +10044,11 @@
 "2026-12-29"
 ],
 "mdcat/papers/balochistan-2010": [
-"f9c50baf75624745",
-"2026-12-29"
+"231ab7e2e89b578b",
+"2026-12-30"
 ],
 "mdcat/papers/balochistan-2011": [
-"7216a0eb7d6fffbc",
+"266858a0064094ad",
 "2026-12-30"
 ],
 "mdcat/papers/balochistan-2012": [
@@ -10148,15 +10148,15 @@
 "2026-12-29"
 ],
 "mdcat/papers/kp-2009": [
-"e241de4cf2c38d5a",
+"34fb2cc502165797",
 "2026-12-30"
 ],
 "mdcat/papers/kp-2010": [
-"efa86e0d0bac3437",
+"89ba1566bc80af79",
 "2026-12-30"
 ],
 "mdcat/papers/kp-2011": [
-"bfb2dca6ec4a860f",
+"11a2a2759ce8bc6f",
 "2026-12-30"
 ],
 "mdcat/papers/kp-2012": [
@@ -10248,15 +10248,15 @@
 "2026-12-29"
 ],
 "mdcat/papers/punjab-2009": [
-"79be93e62748dc42",
-"2026-12-29"
+"430b7dbbc4be62bd",
+"2026-12-30"
 ],
 "mdcat/papers/punjab-2010": [
-"e162024f9c2486de",
-"2026-12-29"
+"4fd36a2d3e3cc0e0",
+"2026-12-30"
 ],
 "mdcat/papers/punjab-2011": [
-"bf2fcdcaa836d4c5",
+"1c1e4cb00b85d7cc",
 "2026-12-30"
 ],
 "mdcat/papers/punjab-2012": [
@@ -10360,11 +10360,11 @@
 "2026-12-29"
 ],
 "mdcat/papers/sindh-2010": [
-"f60a79ff1625a2b6",
-"2026-12-29"
+"7a0970c21bb3ce9e",
+"2026-12-30"
 ],
 "mdcat/papers/sindh-2011": [
-"e2b0c2cc6df1ba99",
+"0d19928b74b5ece1",
 "2026-12-30"
 ],
 "mdcat/papers/sindh-2012": [
@@ -10428,7 +10428,7 @@
 "2026-12-29"
 ],
 "mdcat/past-papers": [
-"47c65f3ab1269aa7",
+"8b4a5c5611e195c7",
 "2026-12-30"
 ],
 "mdcat/questions": [
@@ -10448,7 +10448,7 @@
 "2026-12-30"
 ],
 "mdcat/questions/biology-biotechnology-and-health-care": [
-"f0cc5c76875c51a5",
+"c8be5ff8177ee7a4",
 "2026-12-30"
 ],
 "mdcat/questions/biology-cell-structure-and-function": [
@@ -10468,8 +10468,8 @@
 "2026-12-29"
 ],
 "mdcat/questions/biology-enzymes": [
-"257744a4236e460c",
-"2026-12-29"
+"afb672f58aaf3c66",
+"2026-12-30"
 ],
 "mdcat/questions/biology-evolution": [
 "e8e88376c5791dfc",
@@ -10480,7 +10480,7 @@
 "2026-12-29"
 ],
 "mdcat/questions/biology-immunity-specific-defence": [
-"658e33856d30346d",
+"14628dc6b7d6c721",
 "2026-12-30"
 ],
 "mdcat/questions/biology-inheritance": [
@@ -10492,23 +10492,23 @@
 "2026-12-29"
 ],
 "mdcat/questions/biology-respiration-gas-exchange": [
-"fae8182909d17601",
+"2215b878aa5fdd93",
 "2026-12-30"
 ],
 "mdcat/questions/biology-support-and-movement": [
-"5ce9a274b0b6ad92",
-"2026-12-29"
+"18b96f52901a7a6e",
+"2026-12-30"
 ],
 "mdcat/questions/chemistry-alcohols-and-phenols": [
-"580ee57c6de8836c",
+"76381b26363c9a4e",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-aldehydes-and-ketones": [
-"d7d382be9514b002",
+"1d78d00adf45c4b3",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-alkyl-halides": [
-"561ac5b4152227c1",
+"2e817fc7f107f53e",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-atomic-structure": [
@@ -10516,7 +10516,7 @@
 "2026-12-29"
 ],
 "mdcat/questions/chemistry-carboxylic-acids": [
-"0ae07d08cbc2a864",
+"eb9c2d8f69bbb0eb",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-chemical-bonding": [
@@ -10528,15 +10528,15 @@
 "2026-12-29"
 ],
 "mdcat/questions/chemistry-electrochemistry": [
-"bf018a4e3da6f74f",
+"49857793d5af3273",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-fundamental-concepts-moles-and-yield": [
-"7e35bbf8dc7f2ba5",
+"ffc40b4834b09dd9",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-fundamental-principles-of-organic-chemistry": [
-"47238ae6e79f2c56",
+"77231c069f38eecc",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-gases": [
@@ -10548,19 +10548,19 @@
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-industrial-chemistry-adhesives-dyes-polymers": [
-"058c96e5d15c1221",
+"da33454425c60ab9",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-liquids": [
-"b0fb5a03165294c1",
+"4b7ad5281cd0b9d8",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-macromolecules-proteins-and-enzymes": [
-"034d5ffba32d2acf",
+"8f5a130794f50bd3",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-reaction-kinetics": [
-"c5b630ee3b512a47",
+"51553f4f6217e708",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-s-and-p-block-elements": [
@@ -10568,91 +10568,91 @@
 "2026-12-29"
 ],
 "mdcat/questions/chemistry-solids": [
-"73193a540f8881ce",
+"15fc3049401d4b86",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-thermochemistry": [
-"5eb61029f3274fa7",
+"75a334f4a4b1f2d1",
 "2026-12-30"
 ],
 "mdcat/questions/chemistry-transition-elements": [
-"efa47760d49d298a",
+"e1a6149b651a6b01",
 "2026-12-30"
 ],
 "mdcat/questions/english-active-and-passive-voice": [
-"d099236598023650",
+"fd1d9fd9818b528c",
 "2026-12-30"
 ],
 "mdcat/questions/english-antonyms": [
-"11712000ac31646b",
+"3a308308f8b1bbcb",
 "2026-12-30"
 ],
 "mdcat/questions/english-choosing-the-correct-sentence": [
-"bbdaad0c2ba04f8f",
+"fbe2dda554cdec89",
 "2026-12-30"
 ],
 "mdcat/questions/english-direct-and-indirect-speech": [
-"7614e5b2e9c9afe7",
+"c7dec27be56ed64e",
 "2026-12-30"
 ],
 "mdcat/questions/english-finding-the-error": [
-"0b5d294c856f9bc9",
+"3882b6ab0842526b",
 "2026-12-30"
 ],
 "mdcat/questions/english-idioms-and-phrases": [
-"6565fa318034a36c",
+"1102359fc72f9d44",
 "2026-12-30"
 ],
 "mdcat/questions/english-prepositions": [
-"ebb60335b1d22bcd",
+"3ee6a3d6d55f4d3d",
 "2026-12-30"
 ],
 "mdcat/questions/english-punctuation-and-spelling": [
-"0487293a6d8c2528",
+"cb0b00d7890c88f0",
 "2026-12-30"
 ],
 "mdcat/questions/english-synonyms-and-meanings": [
-"8761f41c089c44c7",
+"63aea5e5d6c133c9",
 "2026-12-30"
 ],
 "mdcat/questions/english-tenses-and-verb-forms": [
-"4d5b8b504226cfb8",
+"d002402bd4b15312",
 "2026-12-30"
 ],
 "mdcat/questions/english-words-in-a-sentence": [
-"996500fac8e9795e",
+"162302a106408192",
 "2026-12-30"
 ],
 "mdcat/questions/logical-reasoning-arithmetic-and-quantity": [
-"85933793d22650af",
+"a9104d05a689d161",
 "2026-12-30"
 ],
 "mdcat/questions/logical-reasoning-cause-and-effect": [
-"d03da793bcc95e11",
+"c2e7ecc5c7f9854b",
 "2026-12-30"
 ],
 "mdcat/questions/logical-reasoning-course-of-action": [
-"36b6c348554e2a87",
+"3b698ac9213e8dbf",
 "2026-12-30"
 ],
 "mdcat/questions/logical-reasoning-deductions": [
-"40e32493eb76c3b0",
+"efd17b8d87d3737f",
 "2026-12-30"
 ],
 "mdcat/questions/logical-reasoning-relations-order-and-seating": [
-"fe9d68cb16eb825d",
+"3f4cc813fecfd71b",
 "2026-12-30"
 ],
 "mdcat/questions/logical-reasoning-series-and-patterns": [
-"2e3c630b59ce1bd0",
+"9f2c09714ee22e46",
 "2026-12-30"
 ],
 "mdcat/questions/physics-alternating-current": [
-"2ce2e58c531032e0",
+"6d8bb49b335f8c14",
 "2026-12-30"
 ],
 "mdcat/questions/physics-atomic-spectra": [
-"a67903b02c9f6dca",
+"cc17e1b0ec83fb73",
 "2026-12-30"
 ],
 "mdcat/questions/physics-current-electricity": [
@@ -10660,11 +10660,11 @@
 "2026-12-29"
 ],
 "mdcat/questions/physics-dawn-of-modern-physics": [
-"763d046ae51f154a",
+"d7a04f13785a63fe",
 "2026-12-30"
 ],
 "mdcat/questions/physics-electromagnetic-induction": [
-"6631794a2d1e0cfa",
+"f2b62d4e98df7a93",
 "2026-12-30"
 ],
 "mdcat/questions/physics-electromagnetism": [
@@ -10672,7 +10672,7 @@
 "2026-12-29"
 ],
 "mdcat/questions/physics-electronics": [
-"ddd90b77c8672f22",
+"a6fb119874ae86d8",
 "2026-12-30"
 ],
 "mdcat/questions/physics-electrostatics": [
@@ -10680,7 +10680,7 @@
 "2026-12-29"
 ],
 "mdcat/questions/physics-fluid-dynamics": [
-"65d4005aa45d10e0",
+"6b3a436eac619909",
 "2026-12-30"
 ],
 "mdcat/questions/physics-force-and-motion": [
@@ -10700,7 +10700,7 @@
 "2026-12-29"
 ],
 "mdcat/questions/physics-vectors-and-equilibrium": [
-"ffffcbe2215d1e28",
+"6514ef0b6b54f9ce",
 "2026-12-30"
 ],
 "mdcat/questions/physics-waves-and-simple-harmonic-motion": [
@@ -10708,7 +10708,7 @@
 "2026-12-29"
 ],
 "mdcat/questions/physics-work-and-energy": [
-"96e94b6675b120e2",
+"57a6539feb61ac16",
 "2026-12-30"
 ],
 "mdcat/quick-revision-biology": [
@@ -10760,7 +10760,7 @@
 "2026-12-29"
 ],
 "mdcat/sindh-mdcat-past-papers": [
-"9cd02b957ab1100f",
+"116dc33cd60ca7f4",
 "2026-12-30"
 ],
 "mdcat/study-plan": [
@@ -10768,11 +10768,11 @@
 "2026-12-29"
 ],
 "mdcat/syllabus": [
-"f171d513d9112e62",
+"9fb0105ec0a5056e",
 "2026-12-30"
 ],
 "mdcat/uhs-punjab-past-papers": [
-"151b0038b8d60903",
+"8f7ce3992692f897",
 "2026-12-30"
 ],
 "mercantile-law-css": [

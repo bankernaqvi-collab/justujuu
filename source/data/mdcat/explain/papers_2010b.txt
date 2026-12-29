@@ -1,0 +1,210 @@
+pu10.1|R1|Tera is 10¹², giga 10⁹, mega 10⁶ and deca 10.
+pu10.2|R1|One coulomb is one ampere × one second. The ampere is the unit of current.
+pu10.4|R1|B = F/IL gives N A⁻¹ m⁻¹, called tesla, and one tesla is 10 000 gauss.
+pu10.5|R1|This is about 100 000 times longer than the 10⁻⁸ s of an ordinary excited state, and lasers depend on it.
+pu10.6|R2|Here α is the angle between the plane of the coil and the field, so cos α is used.
+pu10.7|R1|The grid is negative, and the more negative it is, the fewer electrons pass.
+pu10.9|C1|p = mv doubles, and ½mv² becomes 2² = 4 times.
+pu10.10|A1|E = Pt = 60 × 2 = 120 J.
+pu10.11|R1|A thin base lets nearly all carriers cross to the collector.
+pu10.12|C1|For the inverting amplifier G = −R₂/R₁, so only the outside resistors count.
+pu10.14|R1|λₘₐₓ × T = 2.9 × 10⁻³ m K, so a hotter body shines at a shorter wavelength.
+pu10.15|R1|Below it even very bright light frees no electrons.
+pu10.16|C1|The photon must have at least 1.02 MeV, the rest energy of an electron and a positron.
+pu10.17|A2|ΔE = ħ/Δt = 1.05 × 10⁻³⁴/10⁻⁸ = 1.05 × 10⁻²⁶ J.
+pu10.18|R2|v = 2πke²/h = 2.19 × 10⁶ m/s, less than one hundredth of the speed of light.
+pu10.19|R1|Strong laser beams heat a small pellet of deuterium and tritium to a very high temperature.
+pu10.20|R1|The number that decays grows with N and with time; the minus sign shows that N falls.
+pu10.21|C1|From ΔN = −λNΔt we get λ = −ΔN/(NΔt). It is the fraction that decays in unit time.
+pu10.22|R1|D = E/m, so its unit is J/kg.
+pu10.23|C1|Both sides must have the same dimensions. It cannot find pure numbers such as ½ or 2π.
+pu10.24|R1|This means ΣF = 0 and Στ = 0.
+pu10.25|C1|The moment arm is zero when the line of the force passes through the pivot.
+pu10.26|A1|Fx = 8 cos 30° = 4√3 N and Fy = 8 sin 30° = 4 N.
+pu10.27|C1|B − (−B) = 2B, so its size is twice that of B.
+pu10.28|C1|The vertical speed vᵢ sin θ is lost in vᵢ sin θ/g seconds, and the way down takes as long.
+pu10.29|R1|Free fall is an example: 9.8 m/s every second.
+pu10.30|C1|At the top the vertical velocity is zero, so 2(−g)H = 0 − vᵢ² sin²θ.
+pu10.31|A1|t = Δp/F = (60 − 36)/12 = 2 s.
+pu10.32|R1|The work done against friction depends on the path and turns into heat.
+pu10.33|R2|The moon has a small mass, so gas molecules escape and it has no atmosphere.
+pu10.34|R2|About 1.4 kW/m² arrives outside the atmosphere, and part of it is stopped by the air.
+pu10.35|C1|T = m(g + a), which is more than mg.
+pu10.36|R1|This holds for an axis through the centre, at right angles to the rod.
+pu10.37|A1|S = rθ = 1 × π = 3.14 m, as 180° = π radian.
+pu10.38|C1|A₁v₁ = A₂v₂. Bernoulli’s equation comes from conservation of energy.
+pu10.39|C1|This is used to measure blood pressure: flow starts again when the cuff falls to the systolic pressure.
+pu10.40|C1|In a quarter of the period it covers one amplitude.
+pu10.41|C1|The component mg cos θ lies along the string, and mg sin θ brings the bob back.
+pu10.42|C1|Crests fall on troughs, so equal waves cancel. This takes “out of phase” as 180°.
+pu10.43|A2|With 240 Hz it is 236 or 244, and with 252 Hz it is 244 or 260. Only 244 fits both.
+pu10.44|A1|A pipe closed at one end holds a quarter wave: λ = 4L = 4 × 25 = 100 cm.
+pu10.45|C2|The wave reflected from the glass plate has a phase change of 180°, so the centre is dark.
+pu10.46|R1|The two waves then meet crest on trough.
+pu10.47|R1|It tells how close two wavelengths can be and still be seen apart; it also equals N × m.
+pu10.48|R2|Infrared of about 1.3 μm is also absorbed least in glass, so it goes far.
+pu10.49|R1|It is Boltzmann’s constant times Avogadro’s number.
+pu10.50|A1|T₁ = 700 K and T₂ = 350 K, so 1 − 350/700 = 50%.
+pu10.51|R1|They are taken as free except during collisions, and their own volume is very small.
+pu10.52|C1|A slow change can be led back through the same states. The other three waste energy.
+pu10.53|C1|E = F/q for a positive test charge, so the two have the same direction.
+pu10.54|C1|E = ΔV/d, so ΔV = Ed.
+pu10.56|R1|Electrons really move the other way in a metal.
+pu10.57|C1|With V = IR all three forms of the power are equal: VI = I²R = V²/R.
+pu10.58|C1|Heat breaks bonds and frees more carriers, so the resistance falls.
+pu10.59|C2|The deflection for a given current is BAN/c, so a larger c/BAN makes the instrument less sensitive.
+pu10.60|R1|α is the angle between the wire and the field; along the field there is no force.
+pu10.61|R1|The standard hydrogen electrode is given the value 0.00 V.
+pu10.62|C1|Zinc is oxidized at one electrode and copper ions are reduced at the other.
+pu10.63|R1|C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Invertase splits sucrose.
+pu10.64|C1|As ions are used up or formed, the solution conducts less or more.
+pu10.65|R2|The bare proton is tiny and attracts water strongly, so the value is very high.
+pu10.66|R1|It grows across a period and falls down a group.
+pu10.67|R2|Li₂CO₃ → Li₂O + CO₂. The small Li⁺ ion holds the oxide ion strongly.
+pu10.68|R2|It is also needed for the middle lamella between the cells.
+pu10.69|R1|This is why barium chloride is used to test for sulphate.
+pu10.70|R2|From 2.3 g/cm³ for boron to 11.9 for thallium.
+pu10.71|R2|White lead, 2PbCO₃·Pb(OH)₂, is an amorphous white pigment.
+pu10.72|C1|The H–I bond is the longest and weakest, so H⁺ leaves most easily.
+pu10.73|R1|Radon is radioactive and gives out alpha particles.
+pu10.74|C1|Each lone spin acts as a tiny magnet, so a field pulls the substance.
+pu10.75|C1|sp³ gives a tetrahedral, dsp² a square planar and d²sp³ an octahedral complex.
+pu10.76|R1|Manganese goes from +7 down to +2 in acid.
+pu10.77|R1|The catalyst (SiO₂ with Al₂O₃) gives more branched and ring compounds.
+pu10.78|R1|The two unmixed p orbitals of each carbon then make two pi bonds.
+pu10.79|R2|2RCOONa + 2H₂O → R–R + 2CO₂ + 2NaOH + H₂. Two equal groups join, so the alkane is symmetrical.
+pu10.80|R2|C₂H₂ + HCN → CH₂=CH–CN, the monomer of acrylic fibres.
+pu10.81|R1|C₆H₅– is phenyl; C₆H₅CH₂– is benzyl.
+pu10.82|C1|Sulphuric acid helps nitric acid to form NO₂⁺, which attacks the ring.
+pu10.83|C1|The nucleophile comes from the side opposite to the halogen, so the molecule turns like an umbrella in the wind.
+pu10.84|C1|Water or alcohol would destroy the reagent at once.
+pu10.86|R2|C₂H₅OH + NH₃ → C₂H₅NH₂ + H₂O over hot thorium oxide.
+pu10.87|R2|Phenol is a weak acid, weaker than carbonic acid.
+pu10.88|C2|(HCOO)₂Ca + (CH₃COO)₂Ca → 2CH₃CHO + 2CaCO₃. Calcium acetate alone gives acetone.
+pu10.89|R1|R–CN + 2H₂O → R–COOH + NH₃, which stays as an ammonium salt in acid.
+pu10.90|R1|The red solid is Cu₂O, as Cu²⁺ is reduced by the aldehyde.
+pu10.91|C1|It has two amino groups and one carboxyl group.
+pu10.92|C1|Propanoic acid gives CO₂ with a carbonate. The other three are esters.
+pu10.93|R1|On hydrolysis they give only amino acids.
+pu10.94|R1|2NH₃ + CO₂ → NH₂COONH₄ → NH₂CONH₂ + H₂O.
+pu10.95|R3|It forms when gypsum reacts with tricalcium aluminate and so slows the setting of cement.
+pu10.96|R1|Al³⁺ gathers the fine clay particles into lumps that settle.
+pu10.97|R1|Hydrogen peroxide bleaches the pulp without chlorine.
+pu10.98|R1|It is the volume at 0 °C and one atmosphere.
+pu10.99|R1|The strength of each ion current shows how much of the isotope there is.
+pu10.100|C1|The mass is changed into moles, and one mole of gas is 22.414 dm³ at STP.
+pu10.101|R1|Benzoic acid, iodine and naphthalene change directly to vapour. Of ammonium salts it is the chloride that sublimes.
+pu10.102|C1|A pure substance gives one spot only.
+pu10.103|C1|With T and P fixed, V depends only on n, the number of moles.
+pu10.104|C1|v = √(3RT/M), so light gases are faster.
+pu10.105|R1|It is neutral as a whole, because positive and negative charges balance.
+pu10.106|C1|Its molecules are non-polar hydrocarbons.
+pu10.107|R1|The coordination number is 6 : 6.
+pu10.108|A2|e/m = 1.7588 × 10¹¹ C per kilogram, so it is 1.7588 × 10⁸ C per gram.
+pu10.109|A2|13.6 eV for one atom makes about 1313 kJ for one mole.
+pu10.110|R1|For l = 1 it has three values, so p orbitals lie along x, y and z.
+pu10.111|A1|It is the sum of the radii: 133 pm for K⁺ and 181 pm for Cl⁻.
+pu10.112|R1|The triple bond N≡N is hard to break, so nitrogen is little reactive.
+pu10.113|C1|The flat, symmetrical shape makes the three B–F dipoles cancel.
+pu10.114|C1|Water flowing downhill is an example: it goes by itself in one direction.
+pu10.115|R2|The plus sign means heat is taken in, so the solution becomes cold.
+pu10.116|C1|Two moles stand on each side, so the units cancel.
+pu10.117|A2|α = √(Ka/C) = √(1.8 × 10⁻⁵/0.1) = 0.013 = 1.3%.
+pu10.118|R3|It first falls as the temperature rises and then stays the same, unlike that of most salts.
+pu10.119|A1|5.65 × 10⁻³ g in 1000 g is 5.65 g in a million grams.
+pu10.120|R1|The outer electrons belong to the whole lattice.
+pu10.122|R1|“A storm in a teacup” is much excitement about a small matter.
+pu10.123|R1|To abstain from voting is to choose not to vote.
+pu10.125|R1|The verbs must have the same form: he stopped, TOOK his knife and cut.
+pu10.126|R1|After “one of the greatest” the noun is plural: paradoxes.
+pu10.128|R1|We speak of hazards TO something.
+pu10.129|R1|The way of doing something is shown by BY: preserved by canning, pickling or drying.
+pu10.130|R1|After “may” the first form is used: exceed.
+pu10.131|R1|“Different from” is the standard form, and “had been expected” goes with the past.
+pu10.132|C1|He had left the house first and remembered later, so the past perfect is used.
+pu10.133|R1|A yes/no question is reported with “if” or “whether” and the word order of a statement.
+pu10.134|C1|“Either” and “or” must stand before like parts: in war, in peace.
+pu10.135|C1|A general truth takes the present tense in both parts.
+pu10.136|R1|“Wasn’t no” is a double negative, and the present perfect does not fit after “said”.
+pu10.137|R1|To make out is to see with difficulty.
+pu10.139|R1|“Means” has this form in the singular too, and we say “means of”.
+pu10.140|R1|“Remains” of a dead body is plural and takes “were”.
+pu10.141|R1|Buffaloes wallow in mud and water.
+pu10.142|R1|Such a person can judge the value of works of art, or of food.
+pu10.143|R1|An eccentric person behaves in a strange way.
+pu10.144|R1|It has been worn smooth by water or weather.
+pu10.145|R1|It is used mostly in stories and poems for a quiet sleep.
+pu10.146|R1|It is the solid waste from the bowels.
+pu10.147|R1|A literary word from Latin and French for the face or its look.
+pu10.148|R1|It also means a well-chosen way of saying something.
+pu10.149|R1|The word comes from mesh, the holes of a net.
+pu10.150|R1|To captivate is to hold somebody’s whole attention by charm.
+pu10.151|R1|Spiders and scorpions have them. Crustaceans have gills and insects tracheae.
+pu10.152|C2|The bipinnaria larva is like the tornaria larva of the hemichordates, a sign of common descent.
+pu10.153|R1|It happens inside the cells and stores the energy in ATP. Cutaneous respiration is through the skin.
+pu10.154|R1|It gives the absorption spectrum. A photometer only measures how bright light is.
+pu10.155|R1|Yeast makes alcohol and CO₂, and muscles and some bacteria make lactic acid.
+pu10.156|R1|It splits starch into maltose, in the mouth and in the small intestine.
+pu10.157|R1|It lets the food into the caecum slowly and keeps it from coming back.
+pu10.158|R1|In bulimia the person eats a lot and then gets rid of it.
+pu10.159|R1|The gases are exchanged through its thin wall.
+pu10.160|C1|At a higher pH haemoglobin holds oxygen better. CO₂ and heat make it let go.
+pu10.161|C1|The ribs fall and the diaphragm rises, so the chest becomes smaller. Quiet breathing out needs no effort.
+pu10.162|R1|Sex hormones and those of the adrenal cortex are made from it.
+pu10.163|R1|Lymphocytes ripen in the lymph organs.
+pu10.164|R1|This pacemaker is in the wall of the right atrium.
+pu10.165|R1|Lymph has no pump of its own, and the valves let it go one way only.
+pu10.166|R1|It comes from the purine bases. Urea comes from amino acids.
+pu10.167|R1|Food from the gut comes here first and is stored, changed or passed on.
+pu10.168|R1|One of them can be controlled at will.
+pu10.169|R1|Osteocytes are the cells of bone, and osteoclasts dissolve bone.
+pu10.170|R2|It is common in old age, mostly in the neck.
+pu10.171|C1|The filaments slide over each other and keep their length. The A-band stays the same.
+pu10.172|C1|They only make reactions already there go faster or slower.
+pu10.173|R3|These are inborn kinds of behaviour. Development and differentiation in the other options are not behaviour.
+pu10.174|R1|The inside is about −70 mV against the outside, because the pump sends out more Na⁺ than it brings in K⁺.
+pu10.175|R1|They then grow into primary spermatocytes, which divide by meiosis.
+pu10.176|C1|FSH ripens the follicle, this makes oestrogen, LH causes ovulation, and the corpus luteum makes progesterone.
+pu10.177|R2|This is what the textbook says. Later studies did not find that XYY men are generally violent.
+pu10.178|R2|Conklin saw it in the egg of an ascidian; yellow cytoplasm gives muscle cells.
+pu10.179|R1|One base is changed, so valine stands in place of glutamic acid.
+pu10.180|R1|It also shows the size and shape of the chromosomes.
+pu10.181|R1|Bacteria have one origin of replication and eukaryotes many.
+pu10.182|R1|This end of tRNA always has the bases CCA.
+pu10.183|R1|Colchicine binds to it and stops cell division.
+pu10.184|C1|The homologous chromosomes are pulled apart to the poles.
+pu10.186|C1|A father gives his Y only to his sons. X-linked genes never go from father to son.
+pu10.187|R1|One gene hides the effect of another at a different place.
+pu10.188|R2|The gene for the enzyme tyrosinase is there; without it no melanin forms.
+pu10.189|R1|The enzyme copies mRNA into DNA, called cDNA.
+pu10.190|R1|This plasmid was one of the first made for gene cloning in E. coli.
+pu10.191|C1|There is no joining of gametes, and the young have the genes of one parent.
+pu10.192|R1|Different populations living together make a community.
+pu10.193|C1|It is a carrier of the respiratory chain, so all aerobic organisms need it.
+pu10.194|R1|The ozone layer is in the stratosphere.
+pu10.195|R1|Tapeworm is an example. Lice live outside and are ectoparasites.
+pu10.196|R1|Lichens and the bacteria in root nodules are examples of this mutual help.
+pu10.197|R1|Sewage and fertilizers bring nitrates and phosphates, and algae grow thickly.
+pu10.198|R1|Vitamin B₁ (thiamine) is missing, often where people eat only polished rice.
+pu10.199|R1|Steam from hot rocks can turn turbines.
+pu10.200|R1|The order is organism, population, community, ecosystem, biosphere.
+pu10.201|R1|Each atom gives one electron to the pair.
+pu10.202|R2|Craig Venter and Hamilton Smith’s group published it: about 1.8 million base pairs.
+pu10.203|R1|The protein part alone is the apoenzyme and does not work.
+pu10.204|C2|Weak bonds can break again. Irreversible inhibitors bind firmly or destroy the enzyme.
+pu10.205|R1|Penicillin stops its formation, so bacteria burst.
+pu10.206|R2|Peptidoglycan chains are cross-linked all round the cell like a net bag.
+pu10.207|R1|Its enzymes are in the matrix. Glycolysis is in the cytoplasm.
+pu10.208|R1|The nucleic acid is DNA or RNA, never both.
+pu10.209|R1|Its RNA is in eight pieces, so new types appear often.
+pu10.210|R1|Eight cocci stand together in a cube.
+pu10.211|C1|Food is getting short and wastes collect, so the number stays constant.
+pu10.212|R1|The tsetse fly carries it. American trypanosomiasis is called Chagas disease.
+pu10.213|R1|It is a naked mass of protoplasm with many nuclei.
+pu10.214|R1|Cyclosporin is used after transplants, ergotin for bleeding and griseofulvin for ringworm.
+pu10.215|R1|Animals do the same; plants store starch.
+pu10.216|R1|Together they return minerals from dead matter to the soil.
+pu10.217|R1|Mosses and liverworts are examples.
+pu10.218|C1|The ovule is closed in an ovary, which becomes the fruit. In gymnosperms the ovule is naked.
+pu10.219|R1|Shisham (Dalbergia sissoo) belongs to it.
+pu10.220|C1|Birds are also warm-blooded with four chambers in the heart, but only mammals have hair.

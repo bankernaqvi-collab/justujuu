@@ -1,0 +1,209 @@
+pu11.1|R1|Each term must have the same dimensions. The usual word is “homogeneous”; the paper prints homologous.
+pu11.2|A1|180° = π radian, so 1° = π/180 = 0.0175 radian.
+pu11.3|C1|At constant velocity the acceleration is zero, so the floor pushes with a force equal to mg.
+pu11.4|A1|By Stokes’ law F = 6πηrv, so F/v = 6πηr.
+pu11.5|C1|The net force is zero, so the acceleration is zero and the droplet keeps its terminal velocity.
+pu11.6|C2|The weight mg acts at a distance L sin θ from the point of support, so the torque is mgL sin θ.
+pu11.7|R2|Its density is about 1060 kg/m³ and that of water 1000 kg/m³, so the two are nearly equal.
+pu11.8|R2|Single-slit diffraction gives a wide bright centre, and the side maxima become weaker outwards.
+pu11.9|C1|Only coherent sources keep a constant phase difference, so the pattern stands still.
+pu11.10|R1|It is easy to see when the opening or obstacle is about as small as the wavelength.
+pu11.11|R1|The near point is about 25 cm for a normal adult eye and moves away with age.
+pu11.12|R1|From v = fλ we get λ = v/f.
+pu11.13|C2|The wavelength received is longer than in the laboratory. This red shift means the source is going away.
+pu11.14|A1|T = 2π√(m/k) = 2π√(1/4) = π seconds.
+pu11.15|C1|The curve starts from zero and crosses the time axis again at T/2 and T. At T/4 and 3T/4 it is at its extremes.
+pu11.18|C1|Square the speeds, take the mean, then the root. For this the number N of molecules is needed.
+pu11.19|C2|In elastic collisions no kinetic energy is lost, so the pressure and the temperature remain steady.
+pu11.20|R2|The voltage moves the spot up and down (Y), while the time base moves it steadily across (X).
+pu11.21|R1|The filament heats the cathode, the grid controls the brightness, and the anodes speed up and focus the electrons.
+pu11.22|C2|After a cycle the gas is back in its first state. Internal energy depends only on the state, so its change is zero.
+pu11.23|C2|In an adiabatic expansion the gas also cools, so its pressure falls faster and its curve is steeper.
+pu11.24|C1|At constant temperature PV is constant, which is a hyperbola on the P–V graph.
+pu11.25|A1|I = V/R. Twice the resistance at the same voltage gives half the current, 1 A.
+pu11.26|R2|Excited helium passes its energy to neon by collisions, and neon gives the 632.8 nm red light.
+pu11.27|A1|The resistors are in series, so they add: R + R + R = 3R.
+pu11.28|C1|The field at the centre is proportional to the number of turns, B ∝ NI.
+pu11.29|C1|Parallel currents in opposite directions repel and in the same direction attract.
+pu11.30|C2|The direction comes from F = I L × B (Fleming’s left-hand rule) and is at right angles to both the wire and the field.
+pu11.31|R1|It is about the distance between atoms in a crystal, so crystals diffract X-rays.
+pu11.32|R1|A hologram records the interference of laser light from the object with a reference beam.
+pu11.33|C2|A laser gives light of one wavelength with all waves in step. The population inversion is of atoms or electrons, not of photons.
+pu11.34|A2|R₁ and R₂ in parallel give R₁R₂/(R₁ + R₂). Adding R₃ in series gives (R₁R₂ + R₂R₃ + R₁R₃)/(R₁ + R₂).
+pu11.35|C2|An excited electron falls back by itself after about 10⁻⁸ s. In stimulated emission another photon makes it fall.
+pu11.37|C1|A fast electron knocks out an inner electron of the target. When an outer electron fills the gap, X-rays of fixed wavelength come out.
+pu11.38|R1|Gamma rays have no charge and rarely hit electrons. Alpha particles ionize the most.
+pu11.39|C1|T½ = 0.693/λ, so a large decay constant means a short half-life.
+pu11.40|C1|n → p + e⁻ + antineutrino. The electron leaves the nucleus as a beta particle.
+pu11.41|C1|ΔN/Δt = −λN, so the rate divided by N is λ.
+pu11.42|C1|The mass number falls by 4, from 226 to 222, so ⁴₂He is given out.
+pu11.43|R1|It is injected as a salt solution, and a detector follows its gamma rays along the blood vessels.
+pu11.44|C1|Dose = energy/mass, so for the same mass the energy must be doubled.
+pu11.45|R2|The ion current is proportional to the number of ions of each isotope.
+pu11.46|A1|One mole of chlorine atoms has 6.02 × 10²³ atoms, so two moles have twice as many. Two moles of Cl₂ would have four times.
+pu11.47|C1|Water molecules hold each other by hydrogen bonds. Petrol has only weak London forces.
+pu11.48|R1|A pairs with T by two and G with C by three hydrogen bonds.
+pu11.49|C1|Little energy is needed to remove an electron, as in sodium and potassium.
+pu11.50|C2|The rays are electrons, and electrons are the same in every gas. The e/m ratio was always equal.
+pu11.51|R1|Fluorine has the highest value, 4.0 on Pauling’s scale. Electron affinity is about a free atom.
+pu11.52|R1|A spinning electron is a small magnet, and in a pair the two cancel each other.
+pu11.54|C2|Breaking a substance into gaseous atoms takes in heat, so the surroundings lose heat.
+pu11.55|C1|It is moles of one component divided by the total moles of all components of the solution.
+pu11.56|C1|Molarity is moles of solute per dm³ of solution. The paper says water, and the dm³ is what decides.
+pu11.57|C2|Ions of the bridge keep both half cells neutral, so the current can go on.
+pu11.58|C1|When Fe²⁺ loses an electron it becomes Fe³⁺, so its oxidation number goes up.
+pu11.59|C1|The added Cl⁻ makes [Ag⁺][Cl⁻] larger than Ksp, so AgCl separates.
+pu11.60|C1|pKa = −log Ka, so a strong acid has a large Ka and a small pKa.
+pu11.61|C1|It gives another path with a lower energy barrier, so more collisions succeed.
+pu11.62|R1|Molecules with less energy than this only bounce off each other.
+pu11.63|C1|Each carbon in graphite uses three electrons for bonds, and the fourth moves freely along the layer.
+pu11.64|C2|Carbon forms a giant covalent network and has the highest melting point of the period.
+pu11.65|C1|The thin layer of oxide keeps air away from the metal below.
+pu11.66|C1|Each oxygen is shared by two silicon atoms, so there are 4 × ½ = 2 oxygen atoms for each silicon.
+pu11.67|R1|Fine powder has a large surface. This is how vegetable ghee is made, at about 200 °C.
+pu11.68|R2|A ligand that holds the metal at two or more points forms a ring, and this is hard to break.
+pu11.69|R1|2SO₂ + O₂ ⇌ 2SO₃ over V₂O₅ at about 450 °C.
+pu11.70|C2|Clean air has CO₂, which forms weak carbonic acid with a pH of about 5.6. Oxides of sulphur and nitrogen come from pollution and make acid rain.
+pu11.71|R1|Air is 78% nitrogen. The hydrogen comes from natural gas.
+pu11.73|R1|It gives its electron pair to an atom poor in electrons, as NH₃ and OH⁻ do.
+pu11.74|C1|The chain is the same and only the place of the chlorine atom changes.
+pu11.75|R2|This is Friedel–Crafts acylation: C₆H₆ + CH₃COCl → C₆H₅COCH₃ + HCl.
+pu11.76|R1|Concentrated HNO₃ and H₂SO₄ give the NO₂⁺ ion, which attacks the ring.
+pu11.77|C1|The base takes H from the β-carbon and the halide leaves. With aqueous alkali an alcohol forms by substitution.
+pu11.78|R1|It dissolves fats, oils and waxes. It is poisonous, so its use is now limited.
+pu11.79|C2|Only a primary alcohol gives an aldehyde: propan-1-ol gives propanal.
+pu11.80|C1|In propan-2-ol the carbon with –OH is joined to two other carbons.
+pu11.81|R1|Yeast makes zymase, which turns glucose into ethanol and CO₂.
+pu11.82|C2|The more stable the negative ion, the stronger the acid: RCOO⁻, then C₆H₅O⁻, OH⁻ and RO⁻.
+pu11.83|R1|The aldehyde reduces Ag⁺ to silver, which makes a mirror on the glass.
+pu11.84|C2|The CN⁻ ion attacks the carbon of the C=O group. Then the oxygen takes H⁺.
+pu11.85|C1|HCHO has the –CHO group with H on both sides. The others are an acid chloride, an amide and an ester.
+pu11.86|C2|PCl₅ puts Cl in place of the –OH of the acid: CH₃COOH + PCl₅ → CH₃COCl + POCl₃ + HCl.
+pu11.87|C2|The nitrile takes up water and gives the acid and NH₃, and the NH₃ joins HCl as NH₄Cl.
+pu11.88|C1|2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂.
+pu11.89|R1|It joins two amino acids in a protein. The same group in other compounds is called an amide.
+pu11.90|C1|In alanine the –NH₂ is on the carbon next to the –COOH group. In the others it is one carbon further.
+pu11.91|R2|Its side chain ends in –NH₂, so lysine is a basic amino acid.
+pu11.92|C1|The –COOH group has given its H⁺ to the –NH₂ group of the same molecule.
+pu11.93|R1|The acid and the diamine have six carbons each, which is why it is called nylon 6,6.
+pu11.94|R2|Shorter chains are called polypeptides. The mass limit usually given is 10 000.
+pu11.95|C2|Its second –COOH group, on the –CH₂ side chain, makes it acidic.
+pu11.96|R1|Both are C₆H₁₂O₆: glucose is an aldehyde and fructose a ketone.
+pu11.98|R1|Ethene is the monomer of polythene and an amino acid that of a protein.
+pu11.100|R1|Ethylene glycol and terephthalic acid join with loss of water.
+pu11.101|R2|It can form when chlorine is added to water that has organic matter in it.
+pu11.102|R2|PAN is part of photochemical smog and makes the eyes water and burn.
+pu11.104|R1|To rectify is to put right something that has gone wrong.
+pu11.105|R1|A satire laughs at people or events to show their faults.
+pu11.106|R1|“Pomp and ceremony” is a fixed phrase for a grand public show.
+pu11.107|R1|“Quite” means fairly or completely; “quiet” means without noise.
+pu11.108|R1|“Measure” is countable here, so it should be “coercive measures” or “a coercive measure”.
+pu11.109|R1|The subject “it” is singular, so the verb is “lacks”.
+pu11.111|R1|The correct word is “incurable”.
+pu11.112|R1|We put IN effort. To put up means to build, or to give somebody a bed for the night.
+pu11.113|R1|“To strengthen” shows the purpose. After for, in and by the -ing form would be needed.
+pu11.114|R1|“Trade” is singular and “in recent years” needs the present perfect: has assumed.
+pu11.115|R1|In the passive the thing that does the action comes after “by”.
+pu11.116|R1|After “will” the base form “have” is used.
+pu11.117|R1|After “does” the base form “possess” is used.
+pu11.118|R1|One has an affinity with (or for) something.
+pu11.119|R1|The phrase is “with arms akimbo”: hands on the hips and elbows out.
+pu11.120|R1|The subject is “mass”, which is singular, so the verb is “is”.
+pu11.121|R1|We suffer FROM a disease or condition.
+pu11.122|R1|Third conditional: if + had asked, then would have + third form.
+pu11.123|R1|To muse is to think quietly for some time.
+pu11.124|R2|A feckless person has no strength of purpose and gets nothing done.
+pu11.125|R1|A mosaic is a pattern made of small pieces of coloured stone or glass.
+pu11.126|R2|Something inscrutable cannot be read or understood; it is a riddle.
+pu11.127|R2|To juxtapose is to put two things side by side so that they can be compared.
+pu11.128|R1|To lacerate is to tear the skin or flesh.
+pu11.129|R2|Empathy is the ability to feel what another person feels. The word chosen is only the nearest of the four.
+pu11.130|R2|An evanescent thing soon fades away. Permanent is the opposite.
+pu11.131|R2|To sidle is to move sideways and quietly so as not to be noticed.
+pu11.132|R2|Dissonance is a lack of agreement between sounds or ideas.
+pu11.133|R1|Telophase undoes the work of prophase. After it the cytoplasm divides.
+pu11.134|R1|There is an extra chromosome 21, so the cells have 47 chromosomes.
+pu11.135|R1|Chiasmata are the points where chromatids of homologous chromosomes exchange pieces.
+pu11.136|C1|The new cells must be the same as the old ones, and mitosis gives such cells.
+pu11.137|C1|Changes in the genes that control division let the cell divide without limit.
+pu11.138|R1|A molecule of water is lost and the sugars are joined through oxygen.
+pu11.139|R1|C-1 of glucose joins C-2 of fructose, so sucrose has no free reducing group.
+pu11.140|R1|Glycine is the smallest amino acid. Alanine has CH₃.
+pu11.141|R1|The –COOH group makes them acids and is joined to a long hydrocarbon chain.
+pu11.142|R2|These small fat droplets carry the healthy gene into the cells of the airways, often as a spray.
+pu11.143|R2|The bone marrow then makes white cells with the gene for the missing enzyme.
+pu11.144|R1|Sunlight sets chlorine free from CFCs, and one chlorine atom destroys thousands of ozone molecules.
+pu11.145|R1|Habitat is the place where it lives; niche is its role there.
+pu11.146|R1|Algae grow thickly, die and rot, and the bacteria use up the oxygen, so fish die.
+pu11.147|R1|The fungus gives water and phosphate to the root and gets sugar from it.
+pu11.148|R1|Many food chains joined together make a food web.
+pu11.149|C1|This parent makes two kinds of gametes, X and Y. In humans it is the father.
+pu11.150|C1|A male has only one X, so a single faulty gene causes the disease. XᴴXʰ is a carrier.
+pu11.151|R1|It is seen mostly in males. Hypophosphatemic rickets is X-linked but dominant.
+pu11.152|R1|The gene has three alleles, Iᴬ, Iᴮ and i, but each person has two of them.
+pu11.153|R1|In epistasis one gene hides the effect of a gene at another place, as in the Bombay blood group.
+pu11.154|R1|With a phosphate added it becomes a nucleotide.
+pu11.155|R1|The substrate fits here, and only a few amino acids of the enzyme do the work.
+pu11.156|R1|A coenzyme is only loosely joined and comes off again.
+pu11.157|R1|RNA has uracil in place of thymine. Adenine is a purine.
+pu11.158|C1|The bonds of the substrate are strained at the active site, so less energy is needed to start.
+pu11.159|R1|It has eight pieces of RNA in an envelope. Herpes and smallpox viruses have DNA and polio has no envelope.
+pu11.160|R1|A plasmid is a small ring of DNA and can pass from one bacterium to another.
+pu11.161|R1|-cidal means killing. Microbistatic drugs only stop the growth.
+pu11.162|R1|Candida albicans also causes oral thrush, mostly when antibiotics kill the useful bacteria.
+pu11.163|R1|It is not lined completely by mesoderm.
+pu11.164|R2|The liver fluke lives in the bile ducts of sheep and cattle and sometimes of man.
+pu11.165|R1|It causes sleeping sickness in Africa.
+pu11.166|R1|The ectoderm also gives the skin. The gut lining comes from the endoderm and muscles from the mesoderm.
+pu11.167|R1|One sperm joins the egg; the other joins two polar nuclei and gives the 3n endosperm.
+pu11.168|C1|It is given out as pepsinogen, and HCl changes it to pepsin, so the gland cells are not digested.
+pu11.169|R1|Acid food in the duodenum causes its release. Pepsinogen is an enzyme precursor, and gastrin acts on the stomach.
+pu11.170|R1|These bacteria get food and shelter and give vitamin K to the body.
+pu11.171|R1|The soft palate moves up and closes the nose passage, and the epiglottis covers the windpipe.
+pu11.172|R1|It comes through the venae cavae and then goes to the lungs.
+pu11.173|R1|It joins the left subclavian vein, so lymph returns to the blood near the heart.
+pu11.174|R1|Albumin is the most common plasma protein. When it is low, water stays in the tissues and causes swelling.
+pu11.175|R1|Monocytes are the largest white cells and eat germs in the tissues.
+pu11.176|R1|Its two limbs run in opposite directions and make the medulla very salty.
+pu11.177|R1|ADH opens water channels in its wall, so less and more concentrated urine is formed.
+pu11.178|R1|Waste passes through the peritoneum into the fluid, which is then drained out.
+pu11.179|R1|Aldosterone acts on the last parts of the nephron; potassium is given out in exchange.
+pu11.180|R1|About two thirds of the filtrate, with all the glucose, returns to the blood here.
+pu11.181|C1|The sympathetic system prepares the body for fight or flight, so the heart beats faster and blood pressure rises.
+pu11.182|R1|Effectors are muscles and glands.
+pu11.183|R1|It responds mainly to CO₂ and H⁺ in the blood.
+pu11.184|R1|Cells that make dopamine die in the brain. L-dopa helps for some time.
+pu11.185|R1|They lie between the seminiferous tubules and act under LH.
+pu11.186|C1|When the corpus luteum breaks down, the hormone falls and the lining is shed.
+pu11.187|R1|They divide by mitosis and become primary oocytes before birth.
+pu11.188|R1|The MMR vaccine protects against both, and against rubella.
+pu11.189|C1|A clone has the same genes as its parent and as the others. In a genetically modified organism genes have been changed.
+pu11.190|R1|Hepatitis B and C pass through blood and used needles. Cholera comes through water and influenza through air.
+pu11.191|R1|It leaves no chemicals in the food. Ladybirds eating aphids are an example.
+pu11.192|R1|It packs and changes proteins and sends them out in vesicles.
+pu11.193|R1|Fungi have chitin and plants cellulose in their walls.
+pu11.194|R1|They give more surface for the respiratory chain.
+pu11.195|R2|Grana are the small granules seen in the matrix, which is the stroma. Each is a pile of thylakoids.
+pu11.196|C1|In interphase the cell grows, makes proteins and copies its DNA.
+pu11.197|R1|LH rises sharply near day 14 and the follicle bursts.
+pu11.199|R1|A fibre is one long cell with many nuclei. Myofibrils lie inside it.
+pu11.200|R1|It is the unit of contraction, about 2.5 μm long when at rest.
+pu11.201|R1|Troponin then moves tropomyosin away, and myosin can hold actin.
+pu11.202|R1|ATP is short and lactic acid collects, so the muscle cannot contract well.
+pu11.203|R1|It gives its oxygen only when the level is very low, as in hard exercise.
+pu11.204|R1|They make ADH and oxytocin and the hormones that control the pituitary gland.
+pu11.206|R1|Aldosterone and cortisol are missing, so the person is weak and has low blood pressure.
+pu11.207|R1|Both come from tyrosine. Insulin and ADH are longer chains, and oestrogen and testosterone are steroids.
+pu11.208|R1|T stands for thymus. B cells mature in the bone marrow.
+pu11.209|C1|Ready-made antibodies are given. Antigens are used for active immunity.
+pu11.210|R1|They cover the inner passages and stop germs from entering, and the mucus traps them.
+pu11.211|C1|The antibodies are ready to act, but they last only a few weeks.
+pu11.212|R1|T cells attack infected cells. In the humoral response B cells make antibodies.
+pu11.213|C1|It needs oxygen as the last electron acceptor, so only aerobic cells can do it.
+pu11.214|R1|One glucose gives two pyruvates, 2 ATP and 2 NADH in the cytoplasm.
+pu11.215|R2|The acetic (acetyl) group joins coenzyme A as acetyl-CoA, and one CO₂ is lost.
+pu11.216|C2|The electrons return to photosystem I. ATP is made, but no NADPH and no oxygen.
+pu11.217|R2|The path of electrons through both photosystems looks like a Z in the energy diagram.
+pu11.218|R1|Plasmids enter bacteria easily and are copied there with the new gene.
+pu11.219|R1|It cuts DNA at a fixed sequence of bases, for example EcoRI at GAATTC.
+pu11.220|R1|It comes from a bacterium of hot springs and is not destroyed at 94 °C, so it is used in PCR.

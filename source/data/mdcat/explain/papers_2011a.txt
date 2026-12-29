@@ -1,0 +1,192 @@
+si11.1|R1|After “will” the first form of the verb is used: How will they get across the river?
+si11.2|R1|The sentence is correct: the plural “children” takes “depend” and “their”, and we depend on somebody for something.
+si11.3|R1|An assertion is a firm statement that something is true. A denial says that it is not true.
+si11.4|R1|An obstinate person refuses to change his mind. A flexible person changes when there is a reason.
+si11.5|R1|Unambiguous means having only one possible meaning, so it is clear.
+si11.6|R1|Wrecked means badly destroyed, that is, ruined.
+si11.7|C1|Dry grass burns very fast, so the comparison tells us that the cry reached everybody in a short time.
+si11.8|C1|The passage says that few alarms are more terrifying than the cry “The dam has broken!”.
+si11.9|R1|To take a player off the field means to remove him from it.
+si11.10|R1|A colour is put on the outside of a box by painting it. Carving and chiselling change the shape.
+si11.11|A2|Distance in the nth second = a(2n − 1)/2. So 36 = a × 9/2 and a = 8 m/s².
+si11.12|C1|Momentum stays constant only when no outside force acts. An outside force changes it at the rate F = Δp/Δt.
+si11.13|R1|The range is u² sin 2θ/g. sin 2θ has its highest value, 1, when θ = 45°.
+si11.14|A2|The greatest range is u²/g = 36²/9.8 = 132 m, for a throw at 45°.
+si11.15|C1|In a spinning spacecraft the floor pushes the astronaut towards the centre. This push feels like weight.
+si11.16|A1|Power = mgh/t = 70 × 10 × 3/2 = 1050 W.
+si11.17|C1|Torque = force × moment arm, so it grows when both are larger.
+si11.19|C1|Friction turns part of the mechanical energy into heat. Without it the sum of kinetic and potential energy is constant.
+si11.20|A1|k = F/x = 5 N/0.20 m = 25 N/m. The mass is not needed.
+si11.21|C1|In destructive interference a crest meets a trough, and the two waves weaken or cancel each other.
+si11.22|C1|A near object makes a larger angle at the eye, so it looks bigger.
+si11.23|A2|ΔU = heat in − heat lost − work done = 2000 − 200 − 1200 = 600 J.
+si11.24|A2|T₁ = 423 K and T₂ = 323 K. Efficiency = 1 − 323/423 = 0.236 = 23.6%.
+si11.25|A2|E = V/d = 60/0.005 = 12 000 V/m. F = eE = 1.6 × 10⁻¹⁹ × 12 000 = 1.92 × 10⁻¹⁵ N.
+si11.26|C2|An earthed plate placed near a charged plate lowers its potential while the charge stays the same. So C = Q/V becomes larger.
+si11.27|A1|Charge in one second = 4.4 C. Number of electrons = 4.4/(1.6 × 10⁻¹⁹) = 2.75 × 10¹⁹.
+si11.28|A1|Heat = power × time = 1500 × (5 × 60) = 450 000 J = 45 × 10⁴ J.
+si11.29|C1|F = qvB sin θ, so charge, speed and field all matter, and also the angle between v and B.
+si11.31|R2|In all three a balanced bridge is used, P/Q = R/S, to find an unknown resistance.
+si11.32|C2|A sine wave is fixed by its amplitude, frequency and phase, so a signal can be carried by changing any of the three.
+si11.33|R1|Light falling on the reverse-biased junction makes electron–hole pairs, and the small reverse current grows.
+si11.34|R1|In vacuum c = 2.998 × 10⁸ m/s, usually taken as 3 × 10⁸ m/s.
+si11.35|R1|Ionizing radiation damages cells and DNA. A high dose causes sickness soon, and cancer or mutations may come later.
+si11.36|R1|The beam is narrow, intense and coherent, so it serves in all these fields.
+si11.37|C1|Z = 11 is sodium, and the mass number is 11 + 12 = 23.
+si11.38|R1|Acceleration = velocity/time = LT⁻¹/T = LT⁻².
+si11.39|R1|Force has a direction and is a vector. The other four need only a size.
+si11.40|A2|The angle between them is 90° − 30° = 60°. R₁R₂ sin 60° = 4 × 3 × √3/2 = 6√3.
+si11.41|R2|Their particles have no regular order, so properties such as hardness are the same in every direction.
+si11.42|R2|Electrolysis pointed to units of charge, the discharge tube gave electrons and positive rays, and Chadwick found the neutron in 1932.
+si11.43|R1|By Pauli’s principle two electrons in one orbital must have opposite spins.
+si11.44|C2|Cl₂ has two equal atoms. In CO₂, CCl₄ and C₆H₆ the bond dipoles cancel because the shape is symmetrical.
+si11.45|C1|The energy needed to break a bond equals the energy given out when it forms, and a high value means a strong bond.
+si11.46|A1|(+1) + x + 3(−2) = 0, so x = +5.
+si11.47|C1|The order is the sum of the powers in the rate law: 1 + 2 = 3.
+si11.48|R1|Period 1 has hydrogen and helium only, because the first shell holds two electrons.
+si11.49|C1|Rate = change of concentration/time, so its unit is mol dm⁻³ s⁻¹.
+si11.50|R1|These metals give electrons to hydrogen, as in 2Na + H₂ → 2NaH, which contains H⁻ ions.
+si11.51|R1|CaSO₄·2H₂O loses three quarters of its water and becomes CaSO₄·½H₂O.
+si11.52|R1|It gives H⁺, oxidizes metals such as copper when hot, takes water out of sugar, and puts –SO₃H on benzene.
+si11.53|C1|2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂. The dilute acid gives hydrogen; SO₂ comes only from the hot concentrated acid.
+si11.54|R1|Iron has 26 electrons: 18 as in argon, then 3d⁶ 4s².
+si11.56|C1|Six carbons in the chain with double bonds starting at C-1 and C-4, so hexa-1,4-diene.
+si11.57|R2|It comes from petroleum and coal tar, from three molecules of acetylene, and from phenol heated with zinc dust.
+si11.58|R1|In each of them an electrophile takes the place of a hydrogen atom on the ring.
+si11.59|C2|An alkoxide ion ⁻OR attacks an alkyl halide and gives an ether, R–O–R′ (Williamson synthesis).
+si11.60|R2|HCHO + RMgX, then acid, gives RCH₂OH. Other aldehydes give secondary and ketones tertiary alcohols.
+si11.61|R1|RCOOH + R′OH ⇌ RCOOR′ + H₂O, with a little concentrated H₂SO₄.
+si11.62|R1|HF attacks the silica of glass: SiO₂ + 4HF → SiF₄ + 2H₂O.
+si11.63|A1|100 g of CaCO₃ gives 44 g of CO₂, so 25 g gives 11 g.
+si11.64|A2|V₂ = V₁T₂/T₁ = 3.80 × 278/308 = 3.43 dm³.
+si11.65|C1|Extensive properties such as mass and volume depend on the amount of matter, so they become half.
+si11.66|R1|Thermochemistry is the study and measurement of the heat of reactions. Enthalpy is the quantity measured.
+si11.67|A2|A + B ⇌ 2C, so Kc = [C]²/([A][B]) = 36/16 = 2.25.
+si11.68|C2|There is more product than at equilibrium, so some of it changes back until the ratio falls to Kc.
+si11.69|C1|The carbonate ion takes H⁺ from water and leaves OH⁻. It is the salt of a strong base and a weak acid.
+si11.70|R3|Methanol is a light, colourless liquid of density about 0.8. The other uses are those of ethanol; methanol is poisonous and never put in drinks.
+si11.71|R1|Yeast ferments sugar, and the CO₂ makes the dough rise.
+si11.72|R1|Mosses have no xylem or phloem. Club mosses, ferns and horsetails are vascular plants.
+si11.73|R1|Platyhelminthes means flat worms, such as planaria, liver fluke and tapeworm. The others are round worms.
+si11.74|R1|This system of water-filled canals ends in tube feet, used for moving and feeding.
+si11.75|R1|Chlorophyll and the electron carriers lie in the thylakoid membranes. The dark reaction is in the stroma.
+si11.77|R1|Blood that collects in a tissue makes a swelling called a haematoma. Haemorrhage means the bleeding itself.
+si11.78|R1|In insects these tubules take uric acid out of the blood and pass it to the gut.
+si11.79|R1|Roots grow towards gravity (positive) and shoots away from it (negative geotropism).
+si11.80|R1|The person fears being fat and eats far too little. It needs a doctor’s care.
+si11.81|R2|Blood with haemoglobin carries about 70 times as much oxygen as plasma alone can dissolve.
+si11.82|R1|The skull bones meet at sutures, which allow no movement.
+si11.83|R3|During cleavage the parts of the egg cytoplasm, with their different materials, go into different cells.
+si11.84|R1|Heterochromatin is tightly packed and mostly inactive. Euchromatin is loose and its genes are used.
+si11.85|R2|Homogentisic acid collects in the urine and turns black in air. Haemophilia is a fault in the clotting of blood.
+si11.86|R2|The order in prophase I is leptotene, zygotene, pachytene, diplotene, diakinesis.
+si11.87|R1|Too little cortisol and aldosterone gives Addison’s disease; too much cortisol gives Cushing’s syndrome.
+si11.88|R1|Alzheimer’s disease is a loss of nerve cells in the brain in old age and is not an infection.
+si11.89|R1|These tiny floating algae make food by photosynthesis. Zooplankton eat them.
+si11.90|C2|Antibodies formed in the Rh-negative mother cross the placenta and break the red cells of an Rh-positive baby.
+si11.91|R2|By then there is enough fluid to take a sample safely, and the cells of the baby in it can be tested.
+si11.92|R1|Natural selection is the idea of Darwin.
+si11.93|A3|RrYy × rryy gives four classes, 25% each. The two new kinds, round green and wrinkled yellow, together make 50%.
+si11.94|R1|The same virus can return years later as shingles.
+si11.95|R1|They hold hydrolytic enzymes, which break down food particles and worn-out organelles.
+si11.96|R1|A virus has only a nucleic acid and a protein coat and multiplies only inside a living cell.
+si11.97|R1|A pilus joins two bacteria, and DNA passes from one to the other. Flagella are for movement.
+si11.98|R1|Trypanosoma moves with a flagellum. It causes sleeping sickness.
+si11.99|R1|The protein coat stays outside the bacterium and only the DNA goes in.
+si11.100|C1|Heat, pH and radiation can change the shape of the enzyme, and more substrate raises the rate up to a limit.
+ba11.1|R1|After “will” the first form of the verb is used: How will they get across the river?
+ba11.2|R1|The sentence is correct: the plural “children” takes “depend” and “their”, and we depend on somebody for something.
+ba11.3|R1|An assertion is a firm statement that something is true. A denial says that it is not true.
+ba11.4|R1|An obstinate person refuses to change his mind. A flexible person changes when there is a reason.
+ba11.5|R1|Unambiguous means having only one possible meaning, so it is clear.
+ba11.6|R1|Wrecked means badly destroyed, that is, ruined.
+ba11.7|C1|Dry grass burns very fast, so the comparison tells us that the cry reached everybody in a short time.
+ba11.8|C1|The passage says that few alarms are more terrifying than the cry “The dam has broken!”.
+ba11.9|R1|To take a player off the field means to remove him from it.
+ba11.10|R1|A colour is put on the outside of a box by painting it. Carving and chiselling change the shape.
+ba11.11|A2|Distance in the nth second = a(2n − 1)/2. So 36 = a × 9/2 and a = 8 m/s².
+ba11.12|C1|Momentum stays constant only when no outside force acts. An outside force changes it at the rate F = Δp/Δt.
+ba11.13|R1|The range is u² sin 2θ/g. sin 2θ has its highest value, 1, when θ = 45°.
+ba11.14|A2|The greatest range is u²/g = 36²/9.8 = 132 m, for a throw at 45°.
+ba11.15|C1|In a spinning spacecraft the floor pushes the astronaut towards the centre. This push feels like weight.
+ba11.16|A1|Power = mgh/t = 70 × 10 × 3/2 = 1050 W.
+ba11.17|C1|Torque = force × moment arm, so it grows when both are larger.
+ba11.19|C1|Friction turns part of the mechanical energy into heat. Without it the sum of kinetic and potential energy is constant.
+ba11.20|A1|k = F/x = 5 N/0.20 m = 25 N/m. The mass is not needed.
+ba11.21|C1|In destructive interference a crest meets a trough, and the two waves weaken or cancel each other.
+ba11.22|C1|A near object makes a larger angle at the eye, so it looks bigger.
+ba11.23|A2|ΔU = heat in − heat lost − work done = 2000 − 200 − 1200 = 600 J.
+ba11.24|A2|T₁ = 423 K and T₂ = 323 K. Efficiency = 1 − 323/423 = 0.236 = 23.6%.
+ba11.25|A2|E = V/d = 60/0.005 = 12 000 V/m. F = eE = 1.6 × 10⁻¹⁹ × 12 000 = 1.92 × 10⁻¹⁵ N.
+ba11.26|C2|An earthed plate placed near a charged plate lowers its potential while the charge stays the same. So C = Q/V becomes larger.
+ba11.27|A1|Charge in one second = 4.4 C. Number of electrons = 4.4/(1.6 × 10⁻¹⁹) = 2.75 × 10¹⁹.
+ba11.28|A1|Heat = power × time = 1500 × (5 × 60) = 450 000 J = 45 × 10⁴ J.
+ba11.29|C1|F = qvB sin θ, so charge, speed and field all matter, and also the angle between v and B.
+ba11.31|R2|In all three a balanced bridge is used, P/Q = R/S, to find an unknown resistance.
+ba11.32|C2|A sine wave is fixed by its amplitude, frequency and phase, so a signal can be carried by changing any of the three.
+ba11.33|R1|Light falling on the reverse-biased junction makes electron–hole pairs, and the small reverse current grows.
+ba11.34|R1|In vacuum c = 2.998 × 10⁸ m/s, usually taken as 3 × 10⁸ m/s.
+ba11.35|R1|Ionizing radiation damages cells and DNA. A high dose causes sickness soon, and cancer or mutations may come later.
+ba11.36|R1|The beam is narrow, intense and coherent, so it serves in all these fields.
+ba11.37|C1|Z = 11 is sodium, and the mass number is 11 + 12 = 23.
+ba11.38|R1|Acceleration = velocity/time = LT⁻¹/T = LT⁻².
+ba11.39|R1|Force has a direction and is a vector. The other four need only a size.
+ba11.40|A2|The angle between them is 90° − 30° = 60°. R₁R₂ sin 60° = 4 × 3 × √3/2 = 6√3.
+ba11.41|R2|Their particles have no regular order, so properties such as hardness are the same in every direction.
+ba11.42|R2|Electrolysis pointed to units of charge, the discharge tube gave electrons and positive rays, and Chadwick found the neutron in 1932.
+ba11.43|R1|By Pauli’s principle two electrons in one orbital must have opposite spins.
+ba11.44|C2|Cl₂ has two equal atoms. In CO₂, CCl₄ and C₆H₆ the bond dipoles cancel because the shape is symmetrical.
+ba11.45|C1|The energy needed to break a bond equals the energy given out when it forms, and a high value means a strong bond.
+ba11.46|A1|(+1) + x + 3(−2) = 0, so x = +5.
+ba11.47|C1|The order is the sum of the powers in the rate law: 1 + 2 = 3.
+ba11.48|R1|Period 1 has hydrogen and helium only, because the first shell holds two electrons.
+ba11.49|C1|Rate = change of concentration/time, so its unit is mol dm⁻³ s⁻¹.
+ba11.50|R1|These metals give electrons to hydrogen, as in 2Na + H₂ → 2NaH, which contains H⁻ ions.
+ba11.51|R1|CaSO₄·2H₂O loses three quarters of its water and becomes CaSO₄·½H₂O.
+ba11.52|R1|It gives H⁺, oxidizes metals such as copper when hot, takes water out of sugar, and puts –SO₃H on benzene.
+ba11.53|C1|2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂. The dilute acid gives hydrogen; SO₂ comes only from the hot concentrated acid.
+ba11.54|R1|Iron has 26 electrons: 18 as in argon, then 3d⁶ 4s².
+ba11.56|C1|Six carbons in the chain with double bonds starting at C-1 and C-4, so hexa-1,4-diene.
+ba11.57|R2|It comes from petroleum and coal tar, from three molecules of acetylene, and from phenol heated with zinc dust.
+ba11.58|R1|In each of them an electrophile takes the place of a hydrogen atom on the ring.
+ba11.59|C2|An alkoxide ion ⁻OR attacks an alkyl halide and gives an ether, R–O–R′ (Williamson synthesis).
+ba11.60|R2|HCHO + RMgX, then acid, gives RCH₂OH. Other aldehydes give secondary and ketones tertiary alcohols.
+ba11.61|R1|RCOOH + R′OH ⇌ RCOOR′ + H₂O, with a little concentrated H₂SO₄.
+ba11.62|R1|HF attacks the silica of glass: SiO₂ + 4HF → SiF₄ + 2H₂O.
+ba11.63|A1|100 g of CaCO₃ gives 44 g of CO₂, so 25 g gives 11 g.
+ba11.64|A2|V₂ = V₁T₂/T₁ = 3.80 × 278/308 = 3.43 dm³.
+ba11.65|C1|Extensive properties such as mass and volume depend on the amount of matter, so they become half.
+ba11.66|R1|Thermochemistry is the study and measurement of the heat of reactions. Enthalpy is the quantity measured.
+ba11.67|A2|A + B ⇌ 2C, so Kc = [C]²/([A][B]) = 36/16 = 2.25.
+ba11.68|C2|There is more product than at equilibrium, so some of it changes back until the ratio falls to Kc.
+ba11.69|C1|The carbonate ion takes H⁺ from water and leaves OH⁻. It is the salt of a strong base and a weak acid.
+ba11.70|R3|Methanol is a light, colourless liquid of density about 0.8. The other uses are those of ethanol; methanol is poisonous and never put in drinks.
+ba11.71|R1|Yeast ferments sugar, and the CO₂ makes the dough rise.
+ba11.72|R1|Mosses have no xylem or phloem. Club mosses, ferns and horsetails are vascular plants.
+ba11.73|R1|Platyhelminthes means flat worms, such as planaria, liver fluke and tapeworm. The others are round worms.
+ba11.74|R1|This system of water-filled canals ends in tube feet, used for moving and feeding.
+ba11.75|R1|Chlorophyll and the electron carriers lie in the thylakoid membranes. The dark reaction is in the stroma.
+ba11.77|R1|Blood that collects in a tissue makes a swelling called a haematoma. Haemorrhage means the bleeding itself.
+ba11.78|R1|In insects these tubules take uric acid out of the blood and pass it to the gut.
+ba11.79|R1|Roots grow towards gravity (positive) and shoots away from it (negative geotropism).
+ba11.80|R1|The person fears being fat and eats far too little. It needs a doctor’s care.
+ba11.81|R2|Blood with haemoglobin carries about 70 times as much oxygen as plasma alone can dissolve.
+ba11.82|R1|The skull bones meet at sutures, which allow no movement.
+ba11.83|R3|During cleavage the parts of the egg cytoplasm, with their different materials, go into different cells.
+ba11.84|R1|Heterochromatin is tightly packed and mostly inactive. Euchromatin is loose and its genes are used.
+ba11.85|R2|Homogentisic acid collects in the urine and turns black in air. Haemophilia is a fault in the clotting of blood.
+ba11.86|R2|The order in prophase I is leptotene, zygotene, pachytene, diplotene, diakinesis.
+ba11.87|R1|Too little cortisol and aldosterone gives Addison’s disease; too much cortisol gives Cushing’s syndrome.
+ba11.88|R1|Alzheimer’s disease is a loss of nerve cells in the brain in old age and is not an infection.
+ba11.89|R1|These tiny floating algae make food by photosynthesis. Zooplankton eat them.
+ba11.90|C2|Antibodies formed in the Rh-negative mother cross the placenta and break the red cells of an Rh-positive baby.
+ba11.91|R2|By then there is enough fluid to take a sample safely, and the cells of the baby in it can be tested.
+ba11.92|R1|Natural selection is the idea of Darwin.
+ba11.93|A3|RrYy × rryy gives four classes, 25% each. The two new kinds, round green and wrinkled yellow, together make 50%.
+ba11.94|R1|The same virus can return years later as shingles.
+ba11.95|R1|They hold hydrolytic enzymes, which break down food particles and worn-out organelles.
+ba11.96|R1|A virus has only a nucleic acid and a protein coat and multiplies only inside a living cell.
+ba11.97|R1|A pilus joins two bacteria, and DNA passes from one to the other. Flagella are for movement.
+ba11.98|R1|Trypanosoma moves with a flagellum. It causes sleeping sickness.
+ba11.99|R1|The protein coat stays outside the bacterium and only the DNA goes in.
+ba11.100|C1|Heat, pH and radiation can change the shape of the enzyme, and more substrate raises the rate up to a limit.

@@ -317,11 +317,12 @@
     "LT⁻¹",
     "LT⁻²",
     "L³",
-    "L²"
+    "L²",
+    "LT²"
    ],
    1,
    "",
-   "dup"
+   ""
   ]
  ],
  "sindh-2002": [
@@ -852,6 +853,51 @@
     "6.02 x 10²³"
    ],
    3,
+   "",
+   ""
+  ]
+ ],
+ "balochistan-2011": [
+  [
+   "Physics",
+   25,
+   "An electron is situated midway between two parallel plates 0.5 cm apart. One of the plates is maintained at a potential of 60 volts above the other. The force on the electron is (e = 1.6 x 10⁻¹⁹ C):",
+   [
+    "1.92 x 10⁻¹⁵ N",
+    "3.00 x 10⁻¹⁵ N",
+    "19.2 x 10⁻¹⁵ N",
+    "5.00 x 10⁻¹⁵ N"
+   ],
+   0,
+   "",
+   "dup"
+  ],
+  [
+   "Physics",
+   27,
+   "A current of 4.4 amperes is flowing in a wire. How many electrons pass a given point in the wire in one second, if the charge on an electron is 1.6 × 10⁻¹⁹ coulomb?",
+   [
+    "1.5 × 10¹⁹ electrons",
+    "2.75 × 10¹⁹ electrons",
+    "3.25 × 10¹⁹ electrons"
+   ],
+   1,
+   "",
+   "dup"
+  ]
+ ],
+ "punjab-2010": [
+  [
+   "Physics",
+   28,
+   "Time of projectile’s flight is:",
+   [
+    "vᵢ² sin²θ/g",
+    "2vᵢ sin θ/g",
+    "vᵢ² sin θ/g",
+    "(vᵢ²/g) sin 2θ"
+   ],
+   1,
    "",
    ""
   ]

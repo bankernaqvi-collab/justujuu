@@ -181,3 +181,40 @@
 6¦C3¦Benzaldehyde with concentrated NaOH gives an alcohol and a salt of an acid. Ethanal does not do this, because ethanal has¦α-hydrogen atoms¦no C=O group¦a benzene ring¦an OH group¦It is the Cannizzaro reaction. Ethanal undergoes the aldol reaction instead.
 6¦A3¦A solution contains glycine at a pH far above its isoelectric point. In an electric field glycine moves to the¦positive pole¦negative pole¦neither pole¦both poles equally¦At high pH it is NH₂–CH₂–COO⁻, a negative ion.
 6¦C2¦Soap does not foam well in hard water because¦calcium and magnesium ions form a solid with it¦the water has too much oxygen¦soap is an acid¦hard water is too cold¦The scum is calcium stearate. Detergents do not form it.
+6¦A2¦The number of atoms in 0.5 mol of ammonia, NH₃, is (N = Avogadro’s number)¦2N¦0.5N¦4N¦1.5N¦Each molecule has four atoms, so 0.5 × 4 = 2 moles of atoms.
+6¦A2¦Two moles of hydrogen react with two moles of oxygen. The moles of water formed are¦2¦4¦1¦3¦2H₂ + O₂ → 2H₂O. The hydrogen is used up first, and one mole of oxygen is left.
+6¦A2¦Which sample has the largest number of molecules?¦2 g of H₂¦16 g of O₂¦14 g of N₂¦22 g of CO₂¦It is one mole; each of the others is half a mole.
+6¦A2¦The mass of sodium chloride (58.5 g/mol) in 100 cm³ of a 1 M solution is¦5.85 g¦58.5 g¦0.585 g¦11.7 g¦100 cm³ has 0.1 mole, which is 5.85 g.
+6¦A2¦The ion ²⁷Al³⁺ (Z = 13) has¦10 electrons and 14 neutrons¦13 electrons and 14 neutrons¦16 electrons and 13 neutrons¦10 electrons and 13 neutrons¦It has lost three of its 13 electrons, and 27 − 13 = 14 neutrons.
+6¦C2¦The spectrum of an atom has separate lines and not a continuous band, because its electrons¦can have only certain energies¦move in every possible orbit¦are heavier than protons¦have no charge¦Each line comes from a jump between two fixed levels.
+6¦A2¦The highest number of electrons that a d subshell can hold is¦10¦6¦14¦2¦It has five orbitals with two electrons in each.
+6¦C2¦In the discharge tube cathode rays bend towards the positive plate. This shows that they¦carry a negative charge¦have no mass¦are a kind of light¦travel in curves without a field¦Opposite charges attract. Thomson then measured the ratio e/m.
+6¦A2¦Equal masses of hydrogen and oxygen are put in two equal flasks at the same temperature. The pressure of hydrogen is¦16 times that of oxygen¦equal to that of oxygen¦8 times that of oxygen¦one-sixteenth that of oxygen¦Equal masses contain 16 times as many moles of H₂ (2 g/mol) as of O₂ (32 g/mol).
+6¦A2¦Air with a total pressure of 760 torr contains 21% oxygen by volume. The partial pressure of oxygen is about¦160 torr¦21 torr¦600 torr¦760 torr¦0.21 × 760 = 160 torr.
+6¦C2¦Butane is a gas and hexane a liquid at room temperature because the molecules of hexane¦are larger and have stronger London forces¦form hydrogen bonds¦are ions¦have a double bond¦More electrons and a larger surface give stronger attraction.
+6¦C2¦Diamond has a very high melting point because its atoms are held by¦covalent bonds in three directions¦weak forces between layers¦ionic bonds¦hydrogen bonds¦A huge number of strong bonds must break before it can melt.
+6¦A2¦For CaCO₃(s) ⇌ CaO(s) + CO₂(g) the expression for Kp is¦p(CO₂)¦p(CO₂)·p(CaO)/p(CaCO₃)¦1/p(CO₂)¦p(CaCO₃)/p(CO₂)¦Solids have a constant concentration and are left out.
+6¦C2¦N₂O₄ (colourless) ⇌ 2NO₂ (brown) takes in heat. When the tube is put in ice, its colour becomes¦paler¦darker¦blue¦the same after a flash of brown¦Cooling favours the side that gives out heat, here the formation of N₂O₄.
+6¦A2¦The Ka of an acid is 10⁻⁵. Its pKa is¦5¦−5¦10⁵¦9¦pKa = −log Ka = 5.
+6¦A2¦The pH of a 0.01 M solution of KOH is¦12¦2¦10¦14¦pOH = 2, so pH = 14 − 2 = 12.
+6¦C2¦The conjugate base of H₂PO₄⁻ is¦HPO₄²⁻¦H₃PO₄¦PO₄³⁻¦OH⁻¦A conjugate base has one H⁺ less than the acid.
+6¦A2¦The rate of a reaction does not change when [B] is doubled, but doubles when [A] is doubled. The rate equation is¦rate = k[A]¦rate = k[A][B]¦rate = k[A]²¦rate = k[B]¦The order is one in A and zero in B.
+6¦C2¦An enzyme loses its power as a catalyst when it is boiled, because heat¦destroys the shape of its active site¦makes the substrate larger¦uses up the enzyme as fuel¦raises the activation energy to infinity¦Weak bonds that hold the folded protein break.
+6¦A2¦The heats of formation are CO₂ −394, H₂O −286 and CH₄ −75 kJ/mol. The heat of combustion of methane is¦−891 kJ/mol¦−605 kJ/mol¦−755 kJ/mol¦+891 kJ/mol¦−394 + 2(−286) − (−75) = −891 kJ/mol.
+6¦A2¦In which compound does sulfur have the oxidation number +4?¦Na₂SO₃¦H₂SO₄¦H₂S¦SO₃¦2(+1) + x + 3(−2) = 0, so x = +4.
+6¦A2¦Zn²⁺/Zn is −0.76 V and Ag⁺/Ag is +0.80 V. The emf of the cell made from them is¦1.56 V¦0.04 V¦2.36 V¦0.80 V¦E = E(cathode) − E(anode) = 0.80 − (−0.76) = 1.56 V.
+6¦C2¦When an aqueous solution of copper(II) sulfate is electrolysed with copper electrodes, the anode¦becomes lighter as copper dissolves¦becomes heavier as copper settles¦gives off chlorine¦does not change its mass¦Cu → Cu²⁺ + 2e⁻ at the anode, and the same amount settles on the cathode. Copper is purified like this.
+6¦C2¦From sodium to chlorine across the third period the atoms become smaller because¦the nuclear charge grows in the same shell¦a new shell is added each time¦electrons are lost one by one¦neutrons push the electrons in¦The added electrons screen each other badly, so all are pulled closer.
+6¦A2¦Chlorine gas is passed into cold dilute sodium hydroxide. The products are NaCl, water and¦NaOCl¦NaClO₃¦HClO₄¦Na₂O₂¦Chlorine is both oxidised and reduced. With hot concentrated alkali NaClO₃ forms.
+6¦C2¦A test tube with a solid is heated and gives a gas that turns lime water milky. The solid may be¦zinc carbonate¦potassium nitrate¦ammonium chloride¦sodium chloride¦Carbonates of most metals give CO₂ on heating.
+6¦A2¦In [Cu(NH₃)₄]SO₄ the coordination number of copper is¦4¦2¦6¦5¦Four ammonia molecules are bound to the copper ion.
+6¦C2¦Transition metals are good catalysts mostly because they¦have variable oxidation states¦are very light¦have full outer shells¦never form complexes¦They can take and give electrons and also hold gases on their surface.
+6¦C2¦But-2-ene shows cis–trans isomerism and but-1-ene does not, because in but-1-ene¦one doubly bonded carbon has two H atoms¦there is no double bond¦the chain turns freely about the double bond¦there are four different groups¦Each carbon of the double bond must carry two different groups.
+6¦A2¦Ethene is passed through cold dilute KMnO₄. The product is¦ethane-1,2-diol¦ethanal¦ethanol¦ethane¦Two –OH groups are added, and the purple colour goes away (Baeyer’s test).
+6¦A2¦Benzene is shaken with fuming sulfuric acid. The product is¦benzenesulfonic acid¦phenol¦nitrobenzene¦cyclohexane¦This is sulfonation: a hydrogen atom is replaced by –SO₃H.
+6¦A2¦Bromoethane is changed into ethene with¦alcoholic KOH and heat¦aqueous KOH in the cold¦dilute HCl¦bromine water¦The alcoholic alkali takes away HBr, which is an elimination.
+6¦C2¦The Lucas reagent turns cloudy at once with an alcohol. The alcohol is¦tertiary¦primary¦secondary¦methanol¦It forms a stable carbocation, and the alkyl chloride that separates is not soluble.
+6¦A2¦Ethanamide is heated with dilute acid. It gives¦ethanoic acid¦ethanol¦ethanal¦ethane¦The amide takes up water and gives the acid and an ammonium salt.
+6¦A3¦A gas mixture has 2 mol of H₂ and 3 mol of He at 10 atm. One mole of H₂ is taken out at the same volume and temperature. The pressure becomes¦8 atm¦5 atm¦9 atm¦6 atm¦Pressure goes with the total moles: 10 × 4/5 = 8 atm.
+6¦A3¦100 cm³ of 0.2 M HCl is mixed with 100 cm³ of 0.1 M NaOH. The [H⁺] in the mixture is¦0.05 M¦0.1 M¦0.01 M¦0.15 M¦0.02 − 0.01 = 0.01 mol of acid is left in 0.2 dm³.
+6¦A3¦The Ksp of CaF₂ is 4 × 10⁻¹¹ (the units left out). Its solubility in water in mol dm⁻³ is about¦2.2 × 10⁻⁴¦6.3 × 10⁻⁶¦4 × 10⁻¹¹¦1 × 10⁻²¦Ksp = s(2s)² = 4s³, so s³ = 10⁻¹¹ and s = 2.2 × 10⁻⁴.
