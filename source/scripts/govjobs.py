@@ -1,0 +1,399 @@
+"""Government jobs board (owner, 29 Dec 2026: "Henceforth I will upload the government jobs announced by various departments and
+their basic details. Create a job section.").
+
+One BATCH per file the owner sends (his research reports, e.g. "Pakistan Government Jobs 29 Dec 2026.docx", kept git-ignored in
+source/inputs/govjobs/). Each job is written here in our own words from that file. Rules:
+- only official links (gov.pk / gob.pk / gop.pk / edu.pk / org.pk testing services, NJP, the commission's portal); never the
+  third-party job or preparation sites the reports cite;
+- `confirm: True` for items the report itself marks as not confirmed or taken from secondary listings (shown apart, excluded
+  from no total, with a "check the official notice" label);
+- `onsite` = the job already has a page on our preparation side (PPSC, BPSC, ECP ...): the board says so and links it;
+- `prep` = Justujuu practice that fits the written test, where one fits;
+- `close` = last date, ISO, with a Pakistan time if the notice gives one ('2027-01-04T14:00'). A job leaves the board 30 days
+  after it closes (build.py) and moves to "Recently closed" in the browser on the day it closes.
+Each table is (heading, [column names], rows); a row is a list of cells in that order.
+"""
+
+BATCHES = [{'date': '2026-12-29', 'jobs': [
+
+ dict(id='pakistan-digital-authority-member', title='Member, Pakistan Digital Authority', org='Ministry of IT and Telecommunication',
+      region='Federal', close='2026-12-30', seats=1,
+      summary='One five-year appointment at market-based pay. Upper age 62 at appointment.',
+      tables=[('Eligibility', ['Requirement', 'Detail'], [
+          ['Education', 'Bachelor’s in computing, IT, engineering, data science, economics, public policy or a related field; a higher degree is preferred.'],
+          ['Experience', 'Ten years in digital transformation, technology policy, governance or related work.']])],
+      how='Send one PDF by email to pda.recruitment@moitt.gov.pk, naming the post (Member). It must hold your CV, attested degrees and certificates, a photograph, your CNIC and a statement of up to 1,000 words on your experience, vision, suitability and contribution. No hard copy is needed. Government and semi-government employees apply through their employer with an NOC and must resign their present post if selected.',
+      test='Shortlisted applicants only are contacted.',
+      links=[('Ministry jobs page', 'https://moitt.gov.pk/Jobs'), ('NJP listing', 'https://www.njp.gov.pk/index.php/jobs/10809')]),
+
+ dict(id='pakistan-railways-it-advisor', title='IT Advisor (MP-I), Ministry of Railways', org='Ministry of Railways',
+      region='Federal', close='2026-12-31', seats=1,
+      summary='Contract post in Islamabad, with travel. Upper age 62.',
+      tables=[('Eligibility', ['Requirement', 'Detail'], [
+          ['Education', 'Computer engineering, IT or computer science.'],
+          ['Experience', 'PhD and 7 years (3 in major IT infrastructure), or a master’s (including MBA IT) and 9 years (5 in infrastructure). Experience of large organisations and the public sector is required.']])],
+      how='Apply on the National Jobs Portal (NJP).',
+      links=[('NJP listing', 'https://njp.gov.pk/jobs/10823'), ('Railways careers', 'https://pakrail.gov.pk/Career.aspx?pno=1')]),
+
+ dict(id='pakistan-railways-senior-manager-contracts', title='Senior Manager Contracts (MP-III), Ministry of Railways', org='Ministry of Railways',
+      region='Federal', close='2027-01-04', seats=1,
+      summary='Contract post, posting anywhere in Pakistan (Lahore preferred), with travel. Upper age 62.',
+      tables=[('Eligibility', ['Requirement', 'Detail'], [
+          ['Education', 'A relevant PhD or master’s: supply chain, business (marketing or finance), or commercial, contract or corporate law (LLM included).'],
+          ['Experience', 'PhD and 3 years, or master’s and 5 years, in land or real-estate contracts.']])],
+      how='Apply on the National Jobs Portal (NJP).',
+      links=[('NJP listing', 'https://www.njp.gov.pk/jobs/10843'), ('Railways careers', 'https://pakrail.gov.pk/Career.aspx?pno=1')]),
+
+ dict(id='punjab-planning-development-board', title='Project posts, Punjab Planning and Development Board', org='Planning and Development Board, Punjab',
+      region='Punjab', close='2026-12-31', seats=4,
+      summary='Three kinds of project post. Punjab domicile; the age limits already include relaxation. Shortlisted candidates take a test or interview and bring their originals.',
+      tables=[('Posts', ['Post', 'Seats', 'Age', 'Education and experience'], [
+          ['Accounts and Finance Associate (PPS-7)', '1', '30–45', 'Master’s in finance, accounting or business administration (banking and finance); 5 years in budgeting, planning and reporting, including international audit.'],
+          ['Data Processing Assistant (PPS-5)', '1', '25–40', 'Second-division BS (Hons) or master’s in computer science, IT or computer systems engineering; 2 years.'],
+          ['Receptionist (PPS-5)', '2', '25–35', 'Graduate with 3 years of relevant experience.']])],
+      how='Apply online on the Punjab Jobs Portal.',
+      prep=[('typing-test.html', 'Typing speed test'), ('exams/ppsc-assistant-general-ability-2027.html', 'General ability mock')],
+      links=[('Board advertisement (PDF)', 'https://pnd.punjab.gov.pk/system/files/P%26D%20Jobs%20Advertisment.pdf'), ('Punjab Jobs Portal', 'https://jobs.punjab.gov.pk/')]),
+
+ dict(id='ministry-of-planning-contract-posts', title='33 contract posts, Ministry of Planning, Development and Special Initiatives', org='Ministry of Planning, Development and Special Initiatives',
+      region='Federal', close='2027-01-01', seats=33,
+      summary='Leadership posts for Uraan Pakistan and the sector teams, and research, analysis and support staff. Apply for each post separately on the National Jobs Portal.',
+      tables=[('Uraan Pakistan and sector leadership (one seat each)', ['Post', 'Grade', 'Degree fields'], [
+          ['Uraan Coordinator', 'PPS-10', 'Business administration, economics or data science'],
+          ['Sector Lead, Exports, Enterprise and Employment', 'PPS-10', 'Commerce, business or economics'],
+          ['Sector Lead, E-Pakistan and AI', 'PPS-10', 'Computer science, IT, AI, software engineering or data science'],
+          ['Sector Lead, Environment and Climate Change', 'PPS-10', 'Environmental science, climate or agriculture'],
+          ['Sector Lead, Energy and Infrastructure', 'PPS-10', 'Mechanical, civil or electrical power engineering'],
+          ['Sector Lead, Equity and Empowerment', 'PPS-10', 'Sociology, gender studies or law'],
+          ['Sector Lead, Macroeconomics', 'PPS-10', 'Economics or data science'],
+          ['Head, Strategic Foresight Unit', 'PPS-10', 'Economics or data science'],
+          ['Champion of Reforms', 'PPS-9/10', 'Business, public administration, economics or statistics (7 years’ experience)']]),
+              ('Research, analysis and support', ['Post', 'Seats', 'Upper age', 'Education and experience'], [
+          ['Research Associate (PPS-7/8)', '14', '45', 'Business administration, economics or a related degree; 3 years.'],
+          ['Data Analyst / Data Visualizer (PPS-8)', '1', '45', 'Computing, data science, statistics or economics; 3 years.'],
+          ['Office Assistant (PPS-5/6)', '4', '40', 'Intermediate; 1 year, with typing and record-keeping skills.'],
+          ['Driver / Dispatch Rider (PPS-2)', '1', '55', 'Matric, driving licence, knowledge of traffic rules; 3 years.'],
+          ['Office Boy (PPS-1)', '4', '55', 'Middle or equivalent; 2 years.']])],
+      notes='The PPS-10 posts need ten years of experience and have an upper age of 55. The degree fields are examples: check the exact programme and level in each NJP record. No test scheme or fee was confirmed.',
+      how='Sign in to the National Jobs Portal and apply for each post separately.',
+      prep=[('typing-test.html', 'Typing speed test (Office Assistant)')],
+      links=[('National Jobs Portal', 'https://www.njp.gov.pk/'), ('Uraan Coordinator (NJP)', 'https://www.njp.gov.pk/jobs/10824'), ('Research Associate (NJP)', 'https://www.njp.gov.pk/jobs/10833')]),
+
+ dict(id='ppsc-advertisement-14-2026', title='PPSC Advertisement 14/2026: 266 contract posts', org='Punjab Public Service Commission',
+      region='Punjab', close='2027-01-01', seats=266,
+      summary='Fourteen cases: Deputy Director Statistics, Assistant Director Agriculture, accounts and audit officers, Stenographers, Assistants, Junior Clerks, Probation/Parole Officers, Civil Defence Officers, GIS Programmer and Network Administrator.',
+      onsite=('ppsc-jobs-advt-14-2026.html', 'Full details, post by post, with practice for the tests'),
+      prep=[('exams/ppsc-assistant-general-ability-2027.html', 'General ability mock (Assistant, Civil Defence Officer)'), ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock'),
+            ('exams/ppsc-accounts-officer-2027.html', 'Accounts and audit officer mock'), ('typing-test.html', 'Typing speed test')],
+      how='Apply on the PPSC portal with the case number followed by /2026.',
+      test='Written MCQ papers of 100 marks in 90 minutes; skill tests for stenographers and clerks.',
+      links=[('PPSC portal', 'https://www.ppsc.gop.pk/')]),
+
+ dict(id='pakistan-software-export-board', title='Six kinds of post, Pakistan Software Export Board', org='Pakistan Software Export Board (PSEB)',
+      region='Federal', close='2027-01-02', seats=12,
+      summary='Internal audit, training and chip-design posts; the engineering posts are at NED Karachi, UET Lahore and NUST Islamabad.',
+      tables=[('Posts', ['Post', 'Seats', 'Age', 'Education and experience'], [
+          ['Manager Internal Audit', '1', 'up to 55', 'CA, CPA, ACMA or ACCA member and 5 years after qualifying; or a 16-year business, finance, accounting or commerce degree and 8 years (finalists: bachelor’s and 8 years after the intermediate professional exam, including articleship).'],
+          ['Manager Training and Placements (PPS-8)', '1', '30–50', 'BS or MS in electrical, computer or related engineering; over 3 years.'],
+          ['Support Staff (PPS-4)', '1', '25–40', 'FA or equivalent; 4 years in support work.'],
+          ['Design Support Engineer (PPS-7)', '3', '25–35', 'BS or MS in electrical, computer or related engineering; over 1 year. One each at NED, UET Lahore and NUST.'],
+          ['Assistant Manager Training, Digital IC Design and Verification (PPS-7)', '5', '25–35', 'Same as above; digital circuit design and verification. Two at NED, two at UET Lahore, one at NUST.'],
+          ['Assistant Manager Training, Analog and Mixed-Signal IC Design (PPS-7)', '1', '25–35', 'Same as above; analog and mixed-signal design. At NUST.']])],
+      notes='PEC registration is desirable for the engineering posts. No syllabus, test or fee was confirmed.',
+      how='Open the NJP record, sign in and apply online.',
+      links=[('National Jobs Portal', 'https://www.njp.gov.pk/'), ('Manager Internal Audit (NJP)', 'https://njp.gov.pk/jobs/10816')]),
+
+ dict(id='ignite-assistant-manager-internal-audit', title='Assistant Manager Internal Audit (Grade III), Ignite', org='Ignite, National Technology Fund',
+      region='Federal', close='2027-01-07', seats=1,
+      summary='One contract post. Upper age 35.',
+      tables=[('Eligibility', ['Requirement', 'Detail'], [
+          ['Education', 'BCom, BBA, BS Accounting and Finance, ACCA or ICMA. ACCA/ICMA finalists and CA Intermediate candidates need the degree the notice names alongside.'],
+          ['Experience', 'Three to five years of relevant work; CIA or another audit qualification preferred.']])],
+      how='Apply online through the job record on the National Jobs Portal.',
+      links=[('NJP listing', 'https://www.njp.gov.pk/jobs/10844')]),
+
+ dict(id='uet-peshawar-berc-project', title='21 project posts, Buildings Energy Research Centre, UET Peshawar', org='University of Engineering and Technology Peshawar',
+      region='Khyber Pakhtunkhwa', close='2027-01-04T14:00', seats=21,
+      summary='Sustainable buildings project: contracts of up to 24 months, depending on performance and funding.',
+      tables=[('Posts', ['Post', 'Seats', 'Education and experience'], [
+          ['Project Manager', '1', 'Bachelor’s in mechanical, civil or environmental engineering; 7 years managing development projects.'],
+          ['Procurement and Finance Lead', '1', 'Bachelor’s in finance, accounting, commerce, economics or business; 4 years.'],
+          ['Project Coordinator', '1', 'MS in mechanical or civil engineering; 12 years.'],
+          ['Account Assistant', '1', 'Bachelor’s in finance, business, commerce or economics; 2 years.'],
+          ['Communication Officer', '1', 'Bachelor’s in public relations, journalism, development studies or business; experience as the notice states.'],
+          ['HR Manager', '1', 'Bachelor’s in HR, business or economics; 5 years in HR.'],
+          ['Research Analyst', '1', 'MS Engineering; 7 years, including climate or energy projects.'],
+          ['Research Assistant', '4', 'Bachelor’s in engineering or architecture; 1 year.'],
+          ['IT Professional', '3', 'Bachelor’s in computer science, IT or software engineering; 3 years.'],
+          ['Trainee', '2', 'Bachelor’s in engineering or architecture; fresh graduates eligible.'],
+          ['Graphics Designer', '1', 'Bachelor’s in design, fine arts, visual communication or multimedia; 2 years.'],
+          ['Research Associate', '2', 'Bachelor’s in engineering; 2 years in research or technical work.'],
+          ['Attendant', '2', 'Matric.']])],
+      how='Send a cover letter, CV, CNIC, recent photograph and attested degrees and experience letters by email to berc@uetpeshawar.edu.pk or by post to BERC, UET Peshawar, to arrive by 2 pm on 4 January.',
+      test='Interviews at BERC: 6 January for the first three posts, 7 January for the rest.',
+      links=[('University advertisement (PDF)', 'https://www.uetpeshawar.edu.pk/wp-content/uploads/2026/12/BAUWENDE-II-Vacancies-Advertisement-1.pdf')]),
+
+ dict(id='punjab-health-planning-finance-direct', title='Planning and finance posts (online), Punjab Health and Population Department', org='Health and Population Department, Punjab',
+      region='Punjab', close='2027-01-05T23:59', seats=6,
+      summary='Six senior posts applied for directly on the department’s portal. Punjab domicile.',
+      tables=[('Posts', ['Post', 'Seats', 'Age', 'Education and experience'], [
+          ['Director, Planning and Implementation', '1', '34–48', '16 years in civil engineering, project management or business, or MBBS/PharmD; registration and 12 years.'],
+          ['Deputy Director, Works', '1', '27–42', 'Civil engineering, PEC registration; 5 years of public-sector building or health infrastructure work.'],
+          ['Deputy Director, Services', '1', '27–42', 'Engineering, project management or MBA; 5 years in public-sector health planning, quality or monitoring (PEC for engineers).'],
+          ['Chief Financial Officer', '1', '34–48', 'CA, CMA, ACCA or equivalent with membership; 12 years in accounts, finance and budgeting.'],
+          ['Deputy Director, Corporate Finance', '2', '29–42', 'Accountancy membership and 7 years, or a finance and accounts master’s and 12 years; both with 2 public-sector years.']])],
+      how='Apply on the Health Department portal by 11:59 pm on 5 January; no postal applications. Bring originals and attested copies to the interview, and an NOC if you are a public servant.',
+      links=[('Health Department jobs portal', 'https://jobs.pshealthpunjab.gov.pk/'), ('Planning notice (PDF)', 'https://jobs.pshealthpunjab.gov.pk/Uploads/2026/December/23/8a1d4383-fae8-42f8-8987-a72911b2981e.pdf'),
+             ('Finance notice (PDF)', 'https://jobs.pshealthpunjab.gov.pk/Uploads/2026/December/23/2d517c52-3135-4ee4-bf29-1759db3def80.pdf')]),
+
+ dict(id='punjab-health-planning-wing-nts', title='Planning Wing posts through NTS, Punjab Health and Population Department', org='Health and Population Department, Punjab (through NTS)',
+      region='Punjab', close='2027-01-05', seats=11,
+      summary='Seven kinds of post, all needing 16 years of relevant education. NTS test; 50% to qualify.',
+      tables=[('Posts', ['Post', 'Seats', 'Age', 'Field and experience'], [
+          ['Assistant Director, Projects', '2', '25–40', 'Engineering, project management, public health or business; 3 years.'],
+          ['Assistant Director, Civil', '4', '25–40', 'Civil engineering with PEC registration; 3 years.'],
+          ['Assistant Director, Architect', '1', '25–40', 'Architecture with PCATP registration; 3 years.'],
+          ['Assistant Director, Electrical', '1', '25–40', 'Electrical engineering with PEC registration; 3 years.'],
+          ['Research Associate', '1', '24–38', 'Statistics, economics, public or business administration, or data science; 2 years.'],
+          ['Data Analyst, SMDP', '1', '25–40', 'Computing, statistics, analytics or MIS; 3 years in data or monitoring systems.'],
+          ['IT Analyst, SAP', '1', '25–40', 'Computing, software, IT or statistics; 3 years of SAP, PIFRA, ERP or enterprise systems.']])],
+      how='Apply online on NTS, pay the fee through 1Bill, then courier the form, deposit slip, CNIC copy and two photographs to the address on the form so that NTS receives them by 5 January.',
+      links=[('NTS projects', 'https://www.nts.org.pk/new/projectsnew.php'), ('Department notice (PDF)', 'https://pshealthpunjab.gov.pk/Upload/Jobs/shmnpkmj.ulw20261228.pdf')]),
+
+ dict(id='punjab-cdc-disease-control-programmes', title='361 contract posts, Punjab Centre for Disease Control and Prevention', org='Directorate of Centre for Disease Control and Prevention, Punjab (through NTS)',
+      region='Punjab', close='2027-01-05', seats=361,
+      summary='Eight programmes: epidemics, hepatitis, immunisation, TB, surveillance and data, AIDS control, public health laboratories and physical rehabilitation centres. Punjab domicile. NTS test, 50% to qualify, then interview.',
+      tables=[('Seats by programme', ['Programme', 'Posts', 'Seats'], [
+          ['Epidemics Prevention and Control', '1 public health specialist, 2 research associates', '3'],
+          ['Hepatitis and Infectious Control', '1 public health specialist, 2 research associates', '3'],
+          ['Expanded Programme on Immunization', '1 public health specialist, 2 research associates', '3'],
+          ['Tuberculosis Control', '1 public health specialist, 2 research associates', '3'],
+          ['Surveillance and Data Sciences', '3 public health data analysts, 2 research associates', '5'],
+          ['Punjab AIDS Control', '1 specialist, 2 research associates, 46 each of medical officer, psychologist / VCT counsellor and computer operator', '141'],
+          ['Public Health Laboratories', 'Laboratory posts and 11 research associates (table below)', '118'],
+          ['Physical Rehabilitation Centres', 'Management, clinical, nursing and technical posts (table below)', '85']]),
+              ('Eligibility: first six programmes', ['Post', 'Age', 'Requirement'], [
+          ['Public Health Specialist', '28–40', 'MBBS, PMDC registration and DPH, MPH or MSPH; 5 years, 2 of them in administration or project management.'],
+          ['Research Associate', '24–40', '16 years in statistics, computer science, economics or management; 2 years.'],
+          ['Public Health Data Analyst', '28–40', '16 years in data science, biostatistics or statistics; 5 years.'],
+          ['Medical Officer', '25–40', 'PMDC-registered MBBS; 3 years in infectious disease or HIV care.'],
+          ['Psychologist / VCT Counsellor', '25–40', 'Master’s in clinical or counselling psychology, sociology or behavioural science; 3 years of counselling.'],
+          ['Computer Operator', '22–35', 'Second-division BA or BSc; BA holders also need a four-month accredited computer course.']]),
+              ('Public Health Laboratories', ['Post', 'Seats', 'Age', 'Requirement'], [
+          ['Senior Lab Technologist', '2', '30–45', '16 years in medical laboratory technology (MLT); 4 years in molecular or microbiology diagnostics.'],
+          ['Microbiologist', '2', '30–45', '16 years in microbiology or MLT; 3 years.'],
+          ['Molecular Biologist', '1', '30–45', '16 years in molecular biology or MLT; 3 years.'],
+          ['Research Scientist', '1', '30–45', '16 years in virology, genetics, molecular biology or MLT; 3 years.'],
+          ['Biosafety Officer', '2', '30–45', '16 years in MLT; 2 years in biosafety, infection control or laboratory quality.'],
+          ['Medical Laboratory Technologist', '66', '25–35', '16 years in MLT; 1 year in diagnostics.'],
+          ['Medical Laboratory Technician', '33', '25–35', 'Intermediate and an MLT diploma or certificate; 1 year.'],
+          ['Research Associate', '11', '24–40', 'As above.']]),
+              ('Physical Rehabilitation Centres', ['Post', 'Seats', 'Age', 'Requirement'], [
+          ['Manager Admin and HR', '1', '30–45', '16 years in business, HR, management or physiotherapy; 7 years.'],
+          ['Senior Prosthetist and Orthotist', '6', '26–40', 'Physiotherapy or prosthetics and orthotics degree; 4 years, including spinal injury work.'],
+          ['Prosthetist and Orthotist', '12', '24–34', '16 years in the discipline; 2 clinical years.'],
+          ['Physiotherapist', '12', '24–34', '16 years in physiotherapy; 2 clinical years.'],
+          ['Speech Therapist', '6', '24–34', 'Speech therapy or pathology degree, or special education with a postgraduate speech diploma; 2 years.'],
+          ['Clinical Psychologist', '6', '24–34', 'Clinical psychology degree, or MA Psychology with clinical training; 2 years.'],
+          ['Nutritionist', '6', '24–34', 'Nutrition or dietetics degree; 2 years.'],
+          ['P&O Technician', '18', '23–33', 'Two-year prosthetics or orthotics diploma; 1 year.'],
+          ['Staff Nurse', '18', '23–33', 'BSc Nursing or the nursing and midwifery diploma, PNC registration; 1 year.']])],
+      how='Apply online on NTS, pay through 1Bill and courier the form, deposit slip, CNIC copy and two photographs so that NTS receives them by 5 January.',
+      test='NTS announces the written or skill test. 50% qualifies; the department may set a higher shortlisting mark. Interview after shortlisting. The topics were not published.',
+      prep=[('typing-test.html', 'Typing speed test (Computer Operator)'), ('mcqs/computer-science-and-information-technology.html', 'Computer MCQs')],
+      links=[('NTS projects', 'https://www.nts.org.pk/new/projectsnew.php'), ('CDC advertisement (PDF)', 'https://pshealthpunjab.gov.pk/Upload/Jobs/wzijurp2.j3i20261228.pdf')]),
+
+ dict(id='islamabad-district-health-office', title='90 regular posts, District Health Office Islamabad', org='District Health Office, Islamabad Capital Territory',
+      region='Islamabad', close='2027-01-06', seats=90,
+      summary='Mostly Lady Health Workers (77 posts), plus office, field and support posts. Apply for each post on the National Jobs Portal.',
+      tables=[('Posts', ['Post (BPS)', 'Seats', 'Age', 'Domicile', 'Qualification'], [
+          ['Assistant (15)', '3', '18–33', 'ICT, Punjab, Sindh Urban', 'Graduation.'],
+          ['Statistical Assistant (15)', '1', '18–30', 'ICT', 'Second-class bachelor’s; statistics, economics, maths, commerce, sociology or social work preferred.'],
+          ['Steno Typist (14)', '1', '18–30', 'Sindh Urban', 'Intermediate, computer literacy, English shorthand 80 and typing 40 wpm.'],
+          ['Lower Division Clerk (11)', '2', '18–30', 'ICT, Sindh Urban', 'Matric, typing 30 wpm, a three-week NITB basic IT course including MS Office.'],
+          ['Lady Health Worker (5)', '77', '18–30', 'ICT', 'Matric; women living permanently in the recruitment locality.'],
+          ['Fog Machine Operator (5)', '3', '18–30', 'ICT', 'Matric and 2 years operating fog machines.'],
+          ['Driver (4)', '1', '18–35', 'ICT', 'Primary, valid LTV or HTV licence, knowledge of traffic rules.'],
+          ['Aya / Female Helper (1)', '2', '18–37', 'ICT', 'Primary and 2 years; women only.']])],
+      notes='The upper ages are those NJP shows; check any relaxation in the rules. No test syllabus or schedule was published.',
+      how='Open each post on the National Jobs Portal and apply online.',
+      prep=[('typing-test.html', 'Typing speed test (Steno Typist, Clerk)'), ('exams/ppsc-assistant-general-ability-2027.html', 'General ability mock (Assistant)')],
+      links=[('National Jobs Portal', 'https://www.njp.gov.pk/'), ('Assistant (NJP)', 'https://www.njp.gov.pk/index.php/jobs/10852')]),
+
+ dict(id='national-tb-programme', title='Finance and Admin Officer, Treatment Coordinator, National TB Programme', org='National TB Control Programme',
+      region='Federal', close='2027-01-06', seats=2,
+      summary='Two posts, upper age 50 each.',
+      tables=[('Posts', ['Post', 'Requirement'], [
+          ['Finance and Admin Officer', '16 years in finance, business, commerce, economics or accounting; 5 years in a large organisation. Public health and donor experience preferred.'],
+          ['Treatment Coordinator', 'MBBS with MPH or equivalent; 3 full-time years in clinical work, training or patient management. HIV or preventive health experience preferred.']])],
+      how='Apply on the NTP careers portal and upload your CNIC, CV, degrees, experience letters and a recent photograph. Government employees apply through their department. Shortlisted applicants are interviewed.',
+      links=[('NTP careers portal', 'https://careers.ntp.gov.pk/JobWizard/Careers')]),
+
+ dict(id='punjab-walled-city-authority', title='Seven posts, Punjab Walled Cities and Heritage Areas Authority', org='Punjab Walled Cities and Heritage Areas Authority (through NTS)',
+      region='Punjab', close='2027-01-08', seats=7,
+      summary='NTS written test, then interview. Punjab domicile. Upper age relaxation: 5 years for men, 8 for women.',
+      tables=[('Posts', ['Post', 'BPS', 'Seats', 'Base age', 'Requirement'], [
+          ['Assistant Director, Architect', '17', '2', '21–28', 'Bachelor’s in architecture.'],
+          ['Assistant Director, Engineer', '17', '2', '21–28', 'BSc Civil Engineering.'],
+          ['Computer Operator', '12', '3', '18–25', 'Intermediate with MS Office or ICS, and typing at 40 wpm.']])],
+      fee='Rs 750 NTS test fee, by the prescribed challan.',
+      how='Apply through NTS. Courier the form, payment proof, CNIC copy, two photographs, attested education records, Punjab domicile and experience letters to NTS, Plot 96, Street 4, H-8/1, Islamabad, with the post name at the top right of the envelope.',
+      prep=[('typing-test.html', 'Typing speed test (Computer Operator)'), ('mcqs/computer-science-and-information-technology.html', 'Computer MCQs')],
+      links=[('NTS projects', 'https://www.nts.org.pk/new/projectsnew.php'), ('NTS advertisement (PDF)', 'https://portal.nts.org.pk/uploads/projects/1797596408_Advertisement.pdf')]),
+
+ dict(id='punjab-ppp-authority', title='67 contract posts, Punjab Public Private Partnership Authority', org='Punjab Public Private Partnership Authority, Finance Department',
+      region='Punjab', close='2027-01-08', seats=67,
+      summary='Senior and specialist posts in HR, audit, finance, law, engineering and sectors, and six associates. Most need 16 years of education. Shortlisted candidates take a test or interview.',
+      tables=[('Posts', ['Serial and post', 'Seats', 'Background', 'Years of experience'], [
+          ['1 Chief Human Resource Officer', '1', 'Business or public administration or HR management, with HR specialisation', '15'],
+          ['2 Chief Internal Auditor', '1', 'Finance or accounting degree, or CA, ACCA, ACMA, CIMA, CPA or CIA', '15'],
+          ['3–4 General Managers (infrastructure; social sector)', '2', 'Relevant engineering, management or social development degree', '12'],
+          ['5–12 Sector specialists (one each: internal audit, fund management, urban development, transport, social sector, energy, production, IT)', '8', 'Degree matching the sector', '8'],
+          ['13–17 Specialists (one each: contracts, project finance, risk, environmental assessment, capital markets)', '5', 'Relevant degree', '8'],
+          ['18 Transactions Advisory', '2', 'Finance, accounting or a professional qualification', '8'],
+          ['19 Project Finance', '13', 'Finance or another field in the notice', '8'],
+          ['20 Legal / Contract Specialist', '12', 'Law or a legal qualification', '8'],
+          ['21 Technical Specialist', '11', 'Engineering, planning, environment, health or social sector', '8'],
+          ['22–23 Business Development Specialist; Delivery Lead', '2', 'Business or management', '8'],
+          ['24–25 Managers (legal; digital marketing)', '2', 'Law or marketing', '7'],
+          ['26 Legal Officer', '1', 'Law or a legal qualification', '4'],
+          ['27–32 Associates (audit, legal, MIS, infrastructure, social sector, M&E)', '6', 'Relevant degree', '2'],
+          ['33 Videographer / Photographer', '1', 'Fine arts, film, media, photography or visual design', '3']])],
+      how='Both steps are compulsory: apply on the Punjab Jobs Portal, and send a hard copy of the online application with your CV, CNIC, certificates, experience letters, attested degrees from matric onwards and transcripts to the Authority at Imperium Tower, 12th and 13th floors, 1-H TEVTA Road, Gulberg II, Lahore (042-99263463), by the last date. Government applicants apply through proper channel with an NOC.',
+      links=[('Official advertisement (PDF)', 'https://p4a.punjab.gov.pk/system/files/P4A%20Advertisement%20Updated%20final%20_%2019-12-2026_0.pdf'), ('Punjab Jobs Portal', 'https://jobs.punjab.gov.pk/')]),
+
+ dict(id='bpsc-advertisement-10-2026', title='BPSC Consolidated Advertisement 10/2026: 102 posts', org='Balochistan Public Service Commission',
+      region='Balochistan', close='2027-01-12', seats=102,
+      summary='Sixteen serials: speech therapists, engineers, pharmacists, drug analyst and inspectors, nurses, social welfare officers, special education teachers, Braille instructors, an Assistant District Public Prosecutor and an Anti-Corruption investigation officer.',
+      onsite=('bpsc-jobs-advt-10-2026.html', 'Full details, post by post, with zones, tests and interview'),
+      prep=[('judicial/prosecutor-balochistan.html', 'Assistant District Public Prosecutor: preparation'), ('css-current-affairs.html', 'Current affairs (Investigation Officer paper)')],
+      fee='Rs 800 for a BPS-16 or BPS-17 application, by PSID through 1Link.',
+      how='Apply through the Jobs tab on the BPSC website, pay by the generated PSID and keep the receipt. Download the admission certificate and take it with your original CNIC to the test.',
+      links=[('BPSC website', 'https://bpsc.gob.pk/'), ('Advertisement (PDF)', 'https://bpsc.gob.pk/uploads/Jobs/1796814893.pdf')]),
+
+ dict(id='sessi-sindh-hospital-posts', title='362 posts, Sindh Employees’ Social Security Institution', org='Sindh Employees’ Social Security Institution (SESSI)',
+      region='Sindh', close='2027-01-15', seats=362,
+      summary='Thirty kinds of hospital and support post in SESSI hospitals across Sindh. Sindh domicile; provincial quotas apply. Test or interview.',
+      tables=[('Support and paramedical posts', ['Post', 'BPS', 'Seats', 'Qualification', 'Experience'], [
+          ['Assistant Cook', '2', '5', 'Literate', '1 year'], ['Lady Attendant', '2', '37', 'Literate', '1 year'], ['Cook', '3', '3', 'Literate', '2 years'],
+          ['Ward Boy', '4', '4', 'Matric', '1 year'], ['Nurse Aid', '5', '3', 'Science + one-year course', '3 years'],
+          ['X-Ray Assistant', '6', '1', 'Science + SMF diploma', '–'], ['Midwife', '6', '20', 'Science + PNC midwifery diploma', '–'],
+          ['Lab Assistant', '6', '9', 'Science + SMF diploma', '–'], ['Assistant OT Technician', '6', '12', 'Science + relevant diploma', '–'],
+          ['Refractionist', '6', '2', 'Science + eye specialist’s certificate', '3 years'], ['Dispenser', '6', '141', 'Science + SMF diploma', '–'],
+          ['Endoscopy Technician', '9', '1', 'Science + SMF endoscopy diploma', '2 years'], ['CSSD Technician', '9', '4', 'Science + CSSD diploma', '2 years'],
+          ['NICU Technician', '9', '7', 'Science + SMF diploma', '–'], ['ICU Technician', '9', '43', 'Science + SMF diploma', '–']]),
+              ('Technician and nutrition posts', ['Post', 'BPS', 'Seats', 'Qualification', 'Experience'], [
+          ['Physio Technician', '9', '2', 'Science + SMF diploma', '–'], ['Audiometrician', '9', '1', 'Science + SMF diploma', '3 years'],
+          ['ECG Technician', '9', '8', 'Science + SMF diploma', '3 years'], ['Dialysis Technician', '9', '2', 'Science + SMF diploma', '3 years'],
+          ['Echo Technician', '9', '2', 'Science + SMF diploma', '3 years'], ['X-Ray Technician', '9', '11', 'Science + SMF diploma', '3 years'],
+          ['ETT Technician', '9', '1', 'Science + SMF diploma', '3 years'], ['Phaco YAG Technician', '9', '1', 'Science + SMF diploma', '3 years'],
+          ['Dental Technician', '9', '6', 'Science + dentistry diploma', '3 years'], ['Lab Technician', '9', '12', 'Science + SMF diploma', '3 years'],
+          ['OT Technician', '9', '13', 'Science + SMF diploma', '3 years'], ['Anaesthesia Technician', '9', '6', 'Science + SMF diploma', '3 years'],
+          ['Blood Bank Technician', '9', '2', 'Intermediate (2nd div.) + blood banking diploma', '3 years'], ['CT Scan Technician', '9', '1', 'Intermediate (2nd div.) + relevant diploma', '3 years'],
+          ['Assistant Diet Supervisor', '11', '2', 'Second-division bachelor’s in home economics or nutrition', '2 years']])],
+      notes='“Science” means second-division Intermediate (Science); SMF is the Sindh Medical Faculty. Experience must be in the relevant field. No upper age was shown on the post pages.',
+      how='Register on the SESSI portal, choose the post and upload your CNIC and academic records. For the interview bring original documents, CNIC, Sindh domicile and PRC, a set of attested copies and two photographs.',
+      links=[('SESSI recruitment portal', 'https://www.sessi.gov.pk/jobs.sessi.gov.pk/opportunities')]),
+
+ dict(id='punjab-agriculture-food-drug-authority', title='12 posts, Punjab Agriculture, Food and Drug Authority', org='Punjab Agriculture, Food and Drug Authority (PAFDA), Home Department',
+      region='Punjab', close='2027-01-15', seats=12,
+      summary='Three-year contracts, extendable. Senior financial, strategy, technical and quality posts; only experience after the required qualification counts.',
+      tables=[('Posts', ['Post', 'Seats', 'Age', 'Requirement'], [
+          ['Chief Financial Officer', '1', '35–57', 'Accountancy membership and 10 years, or a finance master’s/MBA Finance and 12 years (see the leadership clause). Pay up to Rs 1.5 million a month.'],
+          ['Chief Strategy Officer', '1', '35–55', 'Master’s in business, policy, economics or management sciences; 10 years in strategy and a record of securing funding. Rs 1 million a month.'],
+          ['Senior Technical Manager, Medical Devices', '1', '35–50', 'Biomedical, mechanical or another listed engineering discipline; 5 or 7 years of device testing by route.'],
+          ['Senior Technical Manager, Vaccines', '1', '35–50', 'Pharmacy, pharmacology, biotechnology or a listed discipline; 7 or 10 years of vaccine testing.'],
+          ['Senior Technical Manager, Drugs', '1', '35–50', 'Pharmacy or analytical discipline; 7 or 10 years of testing.'],
+          ['Senior Technical Manager, Agriculture', '3', '35–50', 'Agricultural sciences such as genetics, entomology or plant pathology; 7 or 10 years of laboratory work.'],
+          ['Senior Technical Manager, Food', '2', '35–50', 'Food or analytical science; 7 or 10 years of testing.'],
+          ['Quality Assurance Manager, Drug Lab', '1', '35–55', 'Relevant PhD and 7 years, or another postgraduate route and 10 (ISO/IEC 17025 laboratory work).'],
+          ['Quality Assurance Manager, Food Lab', '1', '35–55', 'Food science or testing qualification; 7 or 10 years.']])],
+      notes='The scientific posts pay Rs 725,000 a month. The routes are condensed here: confirm the degree, subject and laboratory conditions in the advertisement.',
+      fee='Rs 5,000 per application, by a separate PSID.',
+      how='Apply online only. Upload your CV, photograph, attested degrees and results, experience evidence, CNIC and any NOC. Serving government staff apply through proper channel. Shortlisted candidates are interviewed.',
+      links=[('PAFDA advertisement (PDF)', 'https://www.pafda.gop.pk/sites/default/files/2026-12/PAFDA-Job-Advertisement-December-2026.pdf'), ('PAFDA careers', 'https://www.pafda.gop.pk/careers')]),
+
+ # ---- listed by NTS or a department, with details still to be confirmed (the report keeps them out of its totals) ----
+ dict(id='nts-punjab-health-internal-audit', title='Internal audit posts, Punjab Health Department (NTS)', org='Health and Population Department, Punjab (through NTS)',
+      region='Punjab', close='2026-12-31', confirm=True,
+      summary='NTS lists the project. Reported posts: Planning Assistant, Budget and Accounts Officer, Deputy Director Audit and Accounts.',
+      prep=[('exams/ppsc-accounts-officer-2027.html', 'Accounts and audit mock')],
+      links=[('NTS projects', 'https://www.nts.org.pk/new/projectsnew.php')]),
+ dict(id='nts-digital-communication-data-centre', title='Data Centre Technician IT (PPS-5), Federal Digital Communication Department (NTS screening II)', org='Federal government (through NTS)',
+      region='Federal', close='2026-12-31', confirm=True,
+      summary='Reported requirement: a DAE or a relevant 14-year computing degree; three years of data centre or network work preferred. Check the shift duties.',
+      links=[('NTS projects', 'https://www.nts.org.pk/new/projectsnew.php')]),
+ dict(id='nts-punjab-drug-testing-laboratories', title='Posts at the Punjab Drug Testing Laboratories (NTS)', org='Health and Population Department, Punjab (through NTS)',
+      region='Punjab', close='2027-01-05', confirm=True,
+      summary='Reported posts include pharmacologist, quality systems manager, microbiologists, assistant bacteriologist, analytical chemist, biochemist, biomedical engineer, budget and accounts officer, pharmacist or analyst and data processing officer.',
+      links=[('NTS projects', 'https://www.nts.org.pk/new/projectsnew.php')]),
+ dict(id='nts-punjab-corporate-finance', title='Senior Accounts Officer, Budget and Accounts Officer, Data Analyst, Punjab Corporate Finance (NTS, IPL-13405)', org='Health and Population Department, Punjab (through NTS)',
+      region='Punjab', close='2027-01-05', confirm=True,
+      summary='These three posts go through NTS; the CFO and Deputy Director posts of the same unit use the department’s own portal (listed above).',
+      prep=[('exams/ppsc-accounts-officer-2027.html', 'Accounts and audit mock')],
+      links=[('NTS projects', 'https://www.nts.org.pk/new/projectsnew.php')]),
+ dict(id='punjab-health-sheikhupura-hospital', title='Consultant Surgeon, nurses, District Hospital Sheikhupura (IPL-13257)', org='Health and Population Department, Punjab',
+      region='Punjab', close='2026-12-31', confirm=True,
+      summary='Consultant Surgeon, Registered Nurses and an IPC Nurse. Check the hospital’s notice for registration, specialty, experience and where to send documents.',
+      links=[('Health Department jobs', 'https://pshealthpunjab.gov.pk/Home/Jobs/')]),
+ dict(id='punjab-quality-control-board', title='Budget and Accounts Officer, Law Officer, Provincial Quality Control Board', org='Health and Population Department, Punjab',
+      region='Punjab', close='2027-01-05', confirm=True,
+      summary='Reported: finance, commerce or economics for the accounts post; for the law post an LLM with Punjab Bar registration, or an LLB with two years of advocacy. Confirm the NTS procedure before you pay.',
+      prep=[('law.html', 'Law and Judiciary corner'), ('exams/ppsc-accounts-officer-2027.html', 'Accounts and audit mock')],
+      links=[('Health Department jobs', 'https://pshealthpunjab.gov.pk/Home/Jobs/')]),
+ dict(id='punjab-community-health-supervisor', title='Community Health Supervisor (IPL-13696)', org='Health and Population Department, Punjab',
+      region='Punjab', close='2027-01-10', confirm=True,
+      summary='Reported: women aged 20–30 with nursing, midwifery or public health credentials; an associate midwifery or LHV route needs one year of work. Check the district, registration and how to apply.',
+      links=[('Health Department jobs', 'https://pshealthpunjab.gov.pk/Home/Jobs/')]),
+ dict(id='ayub-college-of-dentistry', title='Faculty and staff posts, Ayub College of Dentistry, Abbottabad', org='Ayub Teaching Hospital / Ayub Medical College',
+      region='Khyber Pakhtunkhwa', close='2027-01-31', confirm=True,
+      summary='A dentistry professor and assistant professors in several specialties, demonstrators or lecturers (registered BDS), dental surgery assistants (matric, dental assisting diploma, 3 years) and a biomedical engineer (BE/BSc Biomedical, PEC where it applies, 3 years). Serials 2–4: upper age 40. ETEA gives 31 January for serial 4; other posts may have a different window and fee.',
+      links=[('Hospital notice', 'https://ath.gov.pk/media/133'), ('Ayub Medical College', 'https://www.ayubmed.edu.pk/'), ('ETEA', 'https://www.etea.edu.pk/')]),
+ dict(id='ecp-assistant-election-commissioner', title='Assistant Election Commissioner (BS-17), Election Commission of Pakistan', org='Election Commission of Pakistan',
+      region='Federal', close='2026-12-31', confirm=True,
+      summary='14 posts (12 merit, 1 women, 1 minority). Reports of the age limit and domicile differ, so follow the ECP’s own notice.',
+      onsite=('ecp-assistant-election-commissioner-2026.html', 'Syllabus, mock test and Elections Act notes'),
+      prep=[('exams/ecp-assistant-election-commissioner.html', 'AEC mock test'), ('elections-act-2017.html', 'Elections Act 2017 notes and MCQs'), ('past-papers/ecp-aec-2025.html', 'ECP AEC 2025 past paper')],
+      links=[('ECP jobs portal', 'https://jobs.ecp.gov.pk/')]),
+ dict(id='ajkpsc-advertisement-03-2026', title='AJK Public Service Commission Advertisement 03/2026', org='AJK Public Service Commission',
+      region='AJK', close='2027-01-05', confirm=True,
+      summary='Reported posts: Agriculture Officer BS-17 (8; BSc/MSc (Hons) Agriculture; 18–40), Veterinary Officer BS-17 (1; DVM and council registration; 18–40), Psychologist BS-17 (1; MS/MPhil Clinical Psychology; 21–40) and Lady Manager BS-16 (1; women 18–40; home economics, fine arts or textile design bachelor’s).',
+      links=[('AJKPSC website', 'https://www.ajkpsc.gov.pk/')]),
+]}]
+
+REGIONS = ['Federal', 'Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan', 'Islamabad', 'AJK', 'Gilgit-Baltistan']
+
+
+def all_jobs():
+    """Every job of every batch, newest batch first; a later batch replaces a job with the same id."""
+    seen, out = set(), []
+    for b in sorted(BATCHES, key=lambda b: b['date'], reverse=True):
+        for j in b['jobs']:
+            if j['id'] in seen: continue
+            seen.add(j['id']); out.append(dict(j, added=b['date']))
+    return out
+
+
+def check():
+    import re
+    for j in all_jobs():
+        assert j['region'] in REGIONS, j['id']
+        assert re.match(r'\d{4}-\d\d-\d\d(T\d\d:\d\d)?$', j['close']), j['id']
+        for _, url in j.get('links', []):
+            assert re.match(r'https://([a-z0-9-]+\.)*(gov\.pk|gob\.pk|gop\.pk|edu\.pk|nts\.org\.pk|njp\.gov\.pk)(/|$)', url), (j['id'], url)
+        for h, cols, rows in j.get('tables', []):
+            for r in rows: assert len(r) == len(cols), (j['id'], h, r)
+        # seats in a table with a Seats column must add up to the job's seats (when the job's tables cover every post)
+        tot = [sum(int(r[cols.index('Seats')]) for r in rows) for h, cols, rows in j.get('tables', []) if 'Seats' in cols and not h.startswith('Seats by')]
+        if j.get('seats') and tot and j['id'] not in ('punjab-cdc-disease-control-programmes', 'ministry-of-planning-contract-posts'):
+            assert sum(tot) == j['seats'], (j['id'], tot, j['seats'])
+    cdc = next(j for j in all_jobs() if j['id'] == 'punjab-cdc-disease-control-programmes')
+    by = cdc['tables'][0][2]
+    assert sum(int(r[2]) for r in by) == cdc['seats']
+    assert sum(int(r[1]) for r in cdc['tables'][2][2]) == 118 and sum(int(r[1]) for r in cdc['tables'][3][2]) == 85
+    mp = next(j for j in all_jobs() if j['id'] == 'ministry-of-planning-contract-posts')
+    assert len(mp['tables'][0][2]) + sum(int(r[1]) for r in mp['tables'][1][2]) == 33
+
+
+if __name__ == '__main__':
+    check(); print(len(all_jobs()), 'jobs ok')

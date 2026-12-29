@@ -1309,6 +1309,7 @@ def exam_cat(slug):
     if slug.startswith('gre-'): return ('gre.html', 'GRE', 'jobs')   # listed with the other exams; menu tab GRE (_cat_active)
     return ('job-tests.html', 'Other exams and job tests', 'jobs')
 def _cat_active(path):
+    if path == 'govt-jobs.html': return 'govjobs'
     if path.startswith('exams/gre-'): return 'gre'
     if path.startswith('exams/'): return exam_cat(path[6:-5])[2]
     if path in ('pms.html', 'pms-syllabus.html', 'pms-mental-ability.html', 'pms-mental-ability-guide.html', 'pms-urdu.html', 'pms-ethics.html', 'pms-international-affairs.html'): return 'pms'
@@ -1385,14 +1386,14 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
     if ca and active not in ('pmsgk', 'english', 'home'): active = ca
     # menu (owner's directions, 23 Dec 2026): the six main categories in the strip, then MCQs, Ask and Feedback; the rest under "More"
     main = [nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'css-corner.html', 'CSS', 'css'), nav(root + 'pms.html', 'PMS', 'pms'),
-            nav(root + 'job-tests.html', 'Other exams and jobs', 'jobs'), nav(root + 'law.html', 'Law and Judiciary', 'law'), nav(root + 'english.html', 'English', 'english'),
+            nav(root + 'job-tests.html', 'Other exams and jobs', 'jobs'), nav(root + 'govt-jobs.html', '🏛️ Govt jobs', 'govjobs'), nav(root + 'law.html', 'Law and Judiciary', 'law'), nav(root + 'english.html', 'English', 'english'),
             nav(root + 'gk-current-affairs.html', 'GK and Current Affairs', 'gk'), nav(root + 'gre.html', 'GRE', 'gre'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'ask.html', '🙋 Ask a question', 'ask'), nav(root + 'feedback.html', 'Feedback', 'feedback')]
-    navs = ''.join(main[:9])   # GRE joined the strip 28 Dec 2026 (owner)   # owner, 24 Dec 2026 (simplify the menu): Home, PMS GK and the six categories; MCQs, Ask and Feedback are under More
-    navs_all = ''.join(main[:9] + [nav(root + 'exam-calendar.html', '📅 Exam calendar', 'cal'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[9],
+    navs = ''.join(main[:10])   # Govt jobs board joined the strip 29 Dec 2026 (owner)   # GRE joined the strip 28 Dec 2026 (owner)   # owner, 24 Dec 2026 (simplify the menu): Home, PMS GK and the six categories; MCQs, Ask and Feedback are under More
+    navs_all = ''.join(main[:10] + [nav(root + 'exam-calendar.html', '📅 Exam calendar', 'cal'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[10],
                        nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), nav(root + ECS_PAGE, '📊 Economy in numbers', 'notes'),
                        nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'hec-tests.html', 'HEC tests: LAW-GAT, LAT, HAT', 'hec'),
                        nav(root + 'skills.html', 'Practise by skill', 'skills'), nav(root + 'revision.html', 'My revision', 'rev'),
-                       nav(root + 'search.html', 'Search', 'search'), nav(root + 'app.html', 'Get the app', 'app'), main[10], main[11], nav(YT, 'YouTube', 'yt', True)])
+                       nav(root + 'search.html', 'Search', 'search'), nav(root + 'app.html', 'Get the app', 'app'), main[11], main[12], nav(YT, 'YouTube', 'yt', True)])
     appbar = '' if path != 'index.html' else (f'<div class="appbar" role="region" aria-label="Justujuu app"><div class="wrap">'
               f'<img src="{root}assets/icons/icon-192.png" alt="" width="40" height="40">'
               f'<p><b>📲 Get the free Justujuu app</b><span>All MCQs, notes and mocks on your phone · practise without internet</span></p>'
@@ -6473,6 +6474,7 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <p class="lead">MCQs, notes, past papers and mock tests, sorted by exam. Every test ends with a topic-wise analysis. No fees, ever.</p>
 <div class="xdoors">{DOORS}</div>
 <div class="grehero" role="region" aria-label="GRE preparation"><span class="ic" aria-hidden="true">🌐</span><div class="t"><b>New: complete GRE preparation, free</b><span>A diagnostic test, every question format, a full adaptive simulator with ten mock tests, a writing studio and study plans.</span></div><div class="b"><a class="btn red" href="gre/diagnostic.html">Free diagnostic</a><a class="btn ghost" href="gre.html">GRE course</a></div></div>
+<div class="grehero govhero" role="region" aria-label="Government jobs"><span class="ic" aria-hidden="true">🏛️</span><div class="t"><b>New: Government jobs board</b><span>Jobs announced by federal and provincial departments, with last dates, eligibility and official links. Jobs we prepare for are marked.</span></div><div class="b"><a class="btn red" href="govt-jobs.html">See government jobs</a></div></div>
 <div class="askhero slim" role="region" aria-label="Ask Justujuu"><span class="ic" aria-hidden="true">🙋</span>
 <div class="t"><b>Ask Justujuu</b><span>Ask about any exam, your preparation or your career. The team answers on the site.</span><span class="ur" lang="ur" dir="rtl">{ASK_UR}</span></div>
 <div class="b"><a class="btn red" href="ask.html">Ask a question</a><a class="btn ghost" href="ask.html#qaall">Read answers</a></div></div>
@@ -6606,6 +6608,86 @@ jobs_body = _corner_head('Other exams and job tests', 'Other exams and job tests
 </div>
 <section class="band"><div class="wrap"><h2>Looking for something else?</h2><div class="xdoors">{DOORS.replace(DOORS[DOORS.index("<a class=\"xdoor x-job"):DOORS.index("<a class=\"xdoor x-law")], "")}</div></div></section>
 {wa_band()}"""
+# ---------- Government jobs board govt-jobs.html (owner, 29 Dec 2026: "Henceforth I will upload the government jobs announced by
+# various departments ... create a job section; note the jobs already on the preparation side"). Data: source/scripts/govjobs.py.
+import govjobs as GJ
+from urllib.parse import quote as _q
+GJ.check()
+_gj_today = _dt.date.today()
+GJOBS = sorted((j for j in GJ.all_jobs() if _dt.date.fromisoformat(j['close'][:10]) + _dt.timedelta(days=30) >= _gj_today), key=lambda j: (j['close'], j['title']))
+GJ_UPDATED = max(b['date'] for b in GJ.BATCHES)
+def _gj_when(c):
+    d = _fmt_day(c)
+    if len(c) > 10:
+        hh, mm = int(c[11:13]), c[14:16]
+        d += f', {12 if hh % 12 == 0 else hh % 12}{":" + mm if mm != "00" else ""} {"am" if hh < 12 else "pm"}' if not (hh == 23 and mm == '59') else ', 11:59 pm'
+    return d
+def _gj_card(j):
+    closed = j['close'][:10] < _gj_today.isoformat()
+    q = ' '.join([j['title'], j['org'], j['region'], j['summary']] + [' '.join(r) for h, c, rows in j.get('tables', []) for r in rows]).lower()
+    h = [f'<article class="gjob{" gjconf" if j.get("confirm") else ""}" id="{j["id"]}" data-close="{j["close"]}" data-region="{e(j["region"])}" data-q="{e(re.sub(r"\s+", " ", q))}">',
+         f'<div class="gj-top"><span class="gj-reg">{e(j["region"])}</span>' + ('<span class="gj-tag">Check the official notice</span>' if j.get('confirm') else '')
+         + f'<span class="gj-left" data-gjleft>{"Closed" if closed else ""}</span></div>',
+         f'<h3>{e(j["title"])}</h3><p class="gj-org">{e(j["org"])}</p>',
+         f'<p class="gj-meta"><span><b>Last date:</b> {_gj_when(j["close"])}</span>' + (f'<span><b>Seats:</b> {j["seats"]:,}</span>' if j.get('seats') else '') + f'<span>Added {_fmt_day(j["added"])}</span></p>']
+    if j.get('onsite'):
+        h.append(f'<p class="gj-onsite">✓ <b>Already on Justujuu’s preparation side:</b> <a href="{j["onsite"][0]}">{e(j["onsite"][1])}</a></p>')
+    h.append(f'<p>{e(j["summary"])}</p>')
+    det = ''.join(f'<h4>{e(t)}</h4>' + tbl(cols, [[e(c) for c in r] for r in rows]) for t, cols, rows in j.get('tables', []))
+    for lab, k in (('Note', 'notes'), ('How to apply', 'how'), ('Test and selection', 'test'), ('Fee', 'fee')):
+        if j.get(k): det += f'<p><b>{lab}:</b> {e(j[k])}</p>'
+    if det: h.append(f'<details class="gj-det"><summary>{"Posts, eligibility and how to apply" if j.get("tables") else "How to apply"}</summary>{det}</details>')
+    if j.get('prep'): h.append('<p class="gj-prep"><b>Prepare on Justujuu:</b> ' + ' · '.join(f'<a href="{a}">{e(t)}</a>' for a, t in j['prep']) + '</p>')
+    if j.get('links'): h.append('<p class="gj-links"><b>Official:</b> ' + ' · '.join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)} ↗</a>' for t, u in j['links']) + '</p>')
+    _msg = f'{j["title"]} · last date {_gj_when(j["close"])}. Details: {DOMAIN}/govt-jobs#{j["id"]}'
+    h.append(f'<p class="gj-share"><a href="https://wa.me/?text={_q(_msg)}" target="_blank" rel="noopener">💬 Share on WhatsApp</a> · <button type="button" class="gj-copy" data-copy="{DOMAIN}/govt-jobs#{j["id"]}">🔗 Copy link</button></p></article>')
+    return ''.join(h)
+_gj_open = [j for j in GJOBS if not j.get('confirm') and j['close'][:10] >= _gj_today.isoformat()]
+_gj_conf = [j for j in GJOBS if j.get('confirm') and j['close'][:10] >= _gj_today.isoformat()]
+_gj_past = sorted((j for j in GJOBS if j['close'][:10] < _gj_today.isoformat()), key=lambda j: j['close'], reverse=True)
+_gj_on = [j for j in GJ.all_jobs() if j.get('onsite')]
+_gj_regs = [r for r in GJ.REGIONS if any(j['region'] == r for j in GJOBS)]
+GJ_BOX = ('<section class="band" id="govjobs-link"><div class="wrap"><div class="grehero govhero" role="region" aria-label="Government jobs"><span class="ic" aria-hidden="true">🏛️</span>'
+          '<div class="t"><b>Government jobs board</b><span>Every government job we have checked, federal and provincial, with last dates, seats, eligibility and the official link to apply.</span></div>'
+          '<div class="b"><a class="btn red" href="govt-jobs.html">See all government jobs</a></div></div></div></section>')
+gj_body = _corner_head('Government jobs', 'Government Jobs in Pakistan',
+    'Jobs announced by federal and provincial departments, commissions and testing services: last dates, seats, who can apply, how to apply and the official link. '
+    'Where Justujuu already prepares students for a job’s test, the job says so and links the preparation.',
+    '<a class="btn red" href="#open">Open now</a><a class="btn ghost" href="#onsite">Jobs with preparation on Justujuu</a><a class="btn ghost" href="job-tests.html">Job test preparation</a><a class="btn ghost" href="exam-calendar.html">Exam calendar</a>',
+    f'Updated {_fmt_day(GJ_UPDATED)} · nearest last date first') + f"""
+<section class="band"><div class="wrap">
+<div class="notice gj-warn"><b>Apply only through the official link.</b> Justujuu lists jobs and helps you prepare; it does not recruit and takes no applications. Pay a fee only by the route the advertisement gives (PSID, 1Bill, challan). No one can get you a government job for money. Before you apply, open the official notice: dates and conditions can change.</div>
+<div class="gj-onsitebox" id="onsite"><h2>Already on Justujuu’s preparation side</h2><p class="note">These jobs have their own pages here, with the posts in detail and mock tests or notes for their tests.</p><ul>
+{''.join(f'<li><a href="{j["onsite"][0]}">{e(j["title"])}</a> · {e(j["onsite"][1])} · last date {_gj_when(j["close"])}</li>' for j in _gj_on)}
+<li><a href="job-tests.html">All job tests we prepare for</a>: PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, ETC and others.</li></ul></div>
+<div class="gj-tools" role="search"><div class="chips gj-chips"><button type="button" class="on" data-gjr="">All</button>{''.join(f'<button type="button" data-gjr="{e(r)}">{e(r)}</button>' for r in _gj_regs)}</div>
+<input type="search" id="gjq" placeholder="Search posts, departments, degrees…" aria-label="Search jobs"></div>
+<p class="gj-none" hidden>No job matches. Try another word or region.</p>
+</div></section>
+<section class="band soft" id="open"><div class="wrap"><h2><span class="dot dgreen"></span>Open now</h2><div class="gjgrid">{''.join(_gj_card(j) for j in _gj_open)}</div></div></section>
+<section class="band" id="confirm"><div class="wrap"><h2><span class="dot damber"></span>Listed, but details to confirm</h2>
+<p class="note">A testing service or department lists these, but the full advertisement could not be checked, or reports differ. Use them as leads and confirm every detail on the official site before you apply or pay.</p>
+<div class="gjgrid">{''.join(_gj_card(j) for j in _gj_conf)}</div></div></section>
+<section class="band soft" id="past"{'' if _gj_past else ' hidden'}><div class="wrap"><h2>Recently closed</h2><p class="note">The last date has passed. If you applied, keep preparing: <a href="job-tests.html#closed">tests coming up</a>.</p>
+<div class="gjgrid" id="gjpast">{''.join(_gj_card(j) for j in _gj_past)}</div></div></section>
+<section class="band"><div class="wrap"><h2>How this board is made</h2><p>Each job is read from the department’s or commission’s own notice, the National Jobs Portal or the testing service, and written here in short. Dates are Pakistan time; a job moves to “Recently closed” on its last date and leaves the board a month later. Seat numbers, fees, tests and age limits are given only where the notice states them: a missing fee does not mean there is none. Found a mistake? Use the Feedback button.</p></div></section>
+{wa_band()}
+<script>(function(){{
+var T=new Date();T.setHours(0,0,0,0);var past=document.getElementById('gjpast'),ps=document.getElementById('past');
+document.querySelectorAll('.gjob').forEach(function(a){{var c=a.dataset.close,d=new Date(c.slice(0,10)+'T00:00:00'),n=Math.round((d-T)/864e5),l=a.querySelector('[data-gjleft]');
+ if(n<0){{l.textContent='Closed';a.classList.add('gjclosed');if(past&&a.parentNode!==past){{past.appendChild(a);ps.hidden=false;}}return;}}
+ l.textContent=n===0?'Last day today':n===1?'1 day left':n+' days left';if(n<=3)a.classList.add('gjsoon');}});
+var reg='',q=document.getElementById('gjq'),none=document.querySelector('.gj-none');
+function run(){{var w=(q.value||'').toLowerCase().split(' ').filter(Boolean),k=0;document.querySelectorAll('.gjob').forEach(function(a){{var ok=(!reg||a.dataset.region===reg)&&w.every(function(x){{return a.dataset.q.indexOf(x)>=0;}});a.hidden=!ok;if(ok)k++;}});
+ document.querySelectorAll('.gjgrid').forEach(function(g){{var s=g.closest('section');if(s&&s.id!=='past')s.hidden=!g.querySelector('.gjob:not([hidden])');}});none.hidden=k>0;}}
+document.querySelectorAll('[data-gjr]').forEach(function(b){{b.onclick=function(){{reg=b.dataset.gjr;document.querySelectorAll('[data-gjr]').forEach(function(x){{x.classList.toggle('on',x===b);}});run();}};}});
+q.addEventListener('input',run);
+function hit(){{if(!location.hash)return;var t=document.getElementById(location.hash.slice(1));if(t&&t.classList.contains('gjob')){{t.hidden=false;var dd=t.querySelector('details');if(dd)dd.open=true;t.classList.add('gjhit');t.scrollIntoView();}}}}
+hit();window.addEventListener('hashchange',hit);
+}})();</script>"""
+write('govt-jobs.html', page('govt-jobs.html', 'Government Jobs in Pakistan: Latest Federal and Provincial Jobs and Last Dates | Justujuu',
+      'Latest government jobs in Pakistan: federal ministries, PPSC, BPSC, SESSI, Punjab Health, NTS and others, with last dates, seats, eligibility, how to apply and official links.', gj_body, 'govjobs'))
+jobs_body = jobs_body.replace('</section>', '</section>' + GJ_BOX, 1)
 # audit J50: advertisements whose last date has passed stay reachable from the jobs area, in a dated list
 _arch = sorted(((d, h) for h, d in JOB_CLOSE.items() if d[:10] < _dt.date.today().isoformat() and os.path.exists(os.path.join(PUB, h))), reverse=True)
 def _arch_title(h):
@@ -6865,6 +6947,7 @@ app_screen('start-exams.html', 'Other exams | Justujuu app', 'PMS, CSS, CSS Engl
 {_ico('css-corner.html', '🎓', 'CSS', 'CSS 2027 papers', '#1fb598', '#0b5a4c')}
 {_ico('english.html', '✍️', 'CSS English', 'Essay and Precis', '#6f8cff', '#364fc7')}
 {_ico('job-tests.html', '💼', 'Job tests', 'Apply now or prepare', '#5bc0eb', '#1d6fa3')}
+{_ico('govt-jobs.html', '🏛️', 'Govt jobs', 'Latest jobs, last dates', '#f5b942', '#b57400')}
 {_ico('hat.html', '🧩', 'HAT', 'Verbal, analytical, quant', '#8f78ff', '#4a35c0')}
 {_ico('gre.html', '🌐', 'GRE', 'Study abroad', '#f08a5d', '#b4472a')}
 {_ico('pms-mental-ability.html', '🧠', 'Mental ability', 'PMS Paper II', '#ff7fb0', '#c2306b')}
