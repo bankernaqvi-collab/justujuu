@@ -1,0 +1,160 @@
+pu17.133|C1|Where oxygen is scarce, haemoglobin lets go of it. This is just what a working tissue needs.
+pu17.134|R2|Bronchioles are tubes of 1 mm or less. They have smooth muscle but no cartilage.
+pu17.135|R1|A capillary wall is one layer of endothelial cells, so that substances can pass through it.
+pu17.136|R1|Basophils release heparin, which stops clotting, and histamine, which widens the vessels.
+pu17.137|R2|The thoracic duct joins the left subclavian vein, so the lymph returns to the blood there.
+pu17.138|R2|The ascending limb pumps out salt but keeps the water in. The descending limb lets water out.
+pu17.139|R1|"Afferent" means leading to. The efferent arteriole takes the blood away.
+pu17.140|R1|The P wave shows the atria, the QRS complex the ventricles, and the T wave the recovery of the ventricles.
+pu17.141|C1|Without ADH the collecting ducts take back little water, so the urine is dilute and the extra water leaves.
+pu17.142|C3|The salt content of the tissue rises towards the inner medulla. Water is drawn out of the collecting duct all the way down. ADH only decides how much may pass.
+pu17.143|C2|Filtration pushes out everything that is small enough. Reabsorption and secretion choose their substances with carriers.
+pu17.144|R1|From Latin "saltare", to jump. The action potential forms only at the nodes of Ranvier.
+pu17.145|R1|From outside to inside they are the dura mater, the arachnoid and the pia mater.
+pu17.146|R1|The fatty myelin gives the white colour. Grey matter has the cell bodies.
+pu17.147|R2|The textbook mentions aluminium in the brains of some Alzheimer patients. Later research has not proved that it is a cause.
+pu17.148|R1|The egg can be fertilised only for about a day, so it happens in the upper oviduct.
+pu17.149|R1|The spermatid grows a tail and loses most of its cytoplasm. No further division takes place.
+pu17.150|R2|Oestrogen rebuilds the lining of the uterus, and in the anterior pituitary it slows down FSH and later brings about the LH surge.
+pu17.151|R1|Higher plants have no centrioles. The other three are found in plant and animal cells.
+pu17.152|R2|If syphilis is not treated, it can harm the heart, the aorta and the brain many years later. It is caused by Treponema pallidum.
+pu17.153|R1|The hard outer layer carries the load, and the spongy inside keeps the bone light and holds marrow.
+pu17.154|R1|Calcium phosphate gives hardness, and collagen gives toughness.
+pu17.155|R1|There are 8 bones in the cranium and 14 in the face.
+pu17.156|R1|The human spine is a row of 33 vertebrae, or 26 bones in an adult after some have fused. The key says 23, perhaps a slip for 33, so none of the options is right.
+pu17.157|C2|The thin filaments slide in, so the Z lines move closer and the I band gets shorter. The A band keeps its length, and so do the filaments.
+pu17.158|R1|Thyroxine makes nearly all cells burn more fuel, so the basal metabolic rate rises.
+pu17.159|C2|A tropic hormone acts on another gland. Growth hormone (somatotrophin) acts on the body tissues directly.
+pu17.160|R1|It sends digestive juice through a duct and insulin and glucagon into the blood.
+pu17.161|R2|Progesterone stops the LH surge, and without it no egg is set free. The key names only LH, though FSH is held back as well.
+pu17.162|R1|Two heavy and two light chains form a Y.
+pu17.163|R1|Plasma cells make thousands of antibodies in a second but live only a few days. Memory cells stay for years.
+pu17.164|C1|Ready-made antibodies (antivenom) work at once. The body's own response would come too late.
+pu17.165|R1|A magnesium ion stands in the middle of the ring, as iron does in haem.
+pu17.166|R1|The long phytol tail hates water and fixes the molecule in the thylakoid membrane. Our copy had printed "thyroid" by mistake.
+pu17.167|C1|They take in blue-violet light and send back yellow, orange and red, which we see.
+pu17.168|R1|At the same place chlorophyll b has –CHO.
+pu17.169|R2|ATP and NADPH turn it into glyceraldehyde 3-phosphate, a sugar with three carbon atoms.
+pu17.170|R1|The enzymes are dissolved in the stroma. The light reactions run in the grana.
+pu17.171|R1|EcoRI cuts the two strands at different places, which leaves short single strands that can pair again.
+pu17.172|R1|With them bacteria cut up the DNA of invading phages.
+pu17.173|R1|DNA is negative and moves to the positive pole. Short pieces get farther through the gel.
+pu17.174|R1|It comes from Thermus aquaticus, a bacterium of hot springs, so it survives the 95 °C step.
+pu17.175|R1|The carrier CFTR does not move chloride ions out, so too little water follows and the mucus stays thick.
+pu17.176|R1|They include insecticides, herbicides and fungicides against what harms or competes with crops.
+pu17.177|R1|Bacteria such as Pseudomonas use nitrate in place of oxygen where air is lacking.
+pu17.178|C1|For example the shark and the dolphin have the same shape because both swim fast.
+pu17.179|C1|The closer two species are related, the more alike their DNA and proteins. The other choices are evidence from embryos, geography and anatomy.
+pu17.180|R1|Under these conditions the gene frequencies do not change: p² + 2pq + q² = 1.
+pu17.181|C1|All F₁ are Rr and look round, so R hides r.
+pu17.182|R1|Only one or a few bases of the DNA change. Aneuploidy and euploidy are changes in the number of chromosomes.
+pu17.183|R1|Red and white four o'clock plants give pink flowers.
+pu17.184|R1|One gene hides or changes the effect of another, as in the Bombay blood group.
+pu17.185|R2|The locus is the place of a gene, and so of its alleles, along the DNA of a chromosome.
+pu17.186|A2|The ratio is 9 : 3 : 3 : 1. The two mixed kinds are 3/16 each.
+pu17.187|C1|Purple is dominant, and both parents are pure, so all F₁ are Pp and purple.
+pu17.188|R1|A man has only one X, so one defective allele is enough. This is why the condition is far more common in men.
+pu17.189|R1|Microtubules form the spindle and the cytoskeleton of all eukaryotes. Centrioles are missing in higher plants.
+pu17.190|C1|A virus is not a cell and has no organelles of movement.
+pu17.191|R1|The ring lies free in the cytoplasm in a region called the nucleoid.
+pu17.192|C1|Goblet cells are human cells with a true nucleus. The others are prokaryotes.
+pu17.193|C2|This is peptidoglycan (murein), found only in bacteria. Fungi have chitin and plants cellulose.
+pu17.194|R1|They have a 50S and a 30S subunit. The cytoplasm of eukaryotes has 80S ribosomes.
+pu17.195|R2|Our textbooks give respiration as a job of these folds of the membrane, as in mitochondria. Many biologists now think that mesosomes arise when the cell is prepared for the microscope.
+pu17.196|C1|Lactobacillus is a bacterium and has no nucleus. The others are protists.
+pu17.197|R2|Euglena divides lengthwise by mitosis. The other three are bacteria.
+pu17.198|R2|A monosaccharide has either a keto group or an aldehyde group. Fructose is itself a monosaccharide, not a structure in one.
+pu17.199|R1|The liver keeps glycogen for the blood sugar and the muscles for their own work.
+pu17.200|R1|About 170 kinds are known in cells and tissues, but only 20 build proteins.
+pu17.201|R1|The genetic code has words for these 20.
+pu17.202|C1|Double bonds bend the chains, so they cannot pack closely, and the lipid is liquid.
+pu17.203|R1|One turn has ten base pairs, each 0.34 nm from the next.
+pu17.204|C1|The drawing is not in our copy. Cytosine has one ring with an NH₂ group and one C=O. Uracil and thymine have two C=O, and guanine has two rings.
+pu17.205|R1|Their chains are folded into balls, and this gives the active site its shape. The option was printed as "Soibur" in our copy. A few RNA molecules (ribozymes) also act as enzymes.
+pu17.206|R1|The substrate fits into the active site and leaves as the product.
+pu17.207|R1|Ions such as Mg²⁺ and Zn²⁺ are activators. Coenzymes are organic, and the apoenzyme is the protein part.
+pu17.208|C1|A virus has no cell. Mycoplasma, E. coli and Diplococcus are bacteria.
+pu17.209|C1|Viruses need the machinery of a living cell. Bacteriophages use bacteria.
+pu17.210|R1|The cell bursts (lysis) after about half an hour and sets some 200 new phages free.
+pu17.211|R1|E. coli is a rod, a bacillus, about 2 μm long.
+pu17.212|R1|The walls of fungi contain chitin, those of plants cellulose and those of bacteria peptidoglycan.
+pu17.213|R1|The liver fluke Fasciola passes through a snail, but so does Schistosoma. Two options are therefore right.
+pu17.215|R1|The epiglottis closes the opening of the windpipe while we swallow.
+pu17.216|C1|The label is described at the upper end near the oesophagus, where the cardiac sphincter lies. The key says pyloric, which is at the lower end. Without the picture we cannot settle it.
+pu17.217|R1|Pepsin breaks some peptide bonds inside the protein and leaves shorter chains. The arrows between the words are lost in our copy.
+pu17.218|R1|A gastric gland has mucous, zymogen (chief) and oxyntic (parietal) cells. The oxyntic cells give hydrochloric acid.
+pu17.219|R1|The dome under the lungs is the diaphragm. It flattens when we breathe in.
+pu17.220|C1|Poor food weakens the defence, so the bacteria of tuberculosis can multiply more easily.
+pu17.1|R1|Physical quantities can be measured and given as a number with a unit. Base and derived quantities are two kinds of them.
+pu17.2|C2|The eye is placed differently each time, so the readings are now too large and now too small. A zero error would always go the same way.
+pu17.3|A2|After one full circle the distance is 2πr, and the diameter is 2r: 2r : 2πr = 1 : π.
+pu17.4|A1|150 ÷ 18 = 8.33 m/s.
+pu17.5|A2|S = vt + ½at² = 15 × 2 − ½ × 2 × 4 = 26 m.
+pu17.6|A2|The work done over a closed loop in a force–displacement graph is the area inside it, and this is zero only if the way back is the same line. The key says zero, and we cannot check it without the picture.
+pu17.7|A1|W = Fd cos θ, and cos 270° = 0.
+pu17.8|C2|The potential energy lost becomes kinetic energy plus the work done against friction.
+pu17.9|A1|r = v/ω = 81 ÷ 27 = 3 cm.
+pu17.10|A3|r³ = GMT²/4π² with T = 27.4 days = 2.37 × 10⁶ s gives r = 8.86 × 10⁷ m.
+pu17.11|A2|T = 2π√(m/k), so twice the mass gives √2 times the period.
+pu17.12|A2|sin φ = 1 at t = 0, so φ = π/2.
+pu17.13|A2|sin θ = 8.66/10 = 0.866, so θ = 60°.
+pu17.14|A1|f = v/λ = 130 ÷ 5 = 26 Hz.
+pu17.15|A2|v = √(10/0.004) = 50 m/s, and f = v/2l = 50 ÷ 4 = 12.5 Hz.
+pu17.16|C3|Dark means that crest meets trough: a phase difference of an odd multiple of π. The key gives (n + ½)π, but n + ½ belongs to the path difference (n + ½)λ, which is a phase of (2n + 1)π.
+pu17.17|A2|d = 1/5000 cm = 2 × 10⁻⁶ m, and λ = d sin 30°/2 = 5 × 10⁻⁷ m.
+pu17.18|A2|P = ⅓ρ⟨v²⟩ = ⅓ × 6 × 500 = 1000 Pa.
+pu17.19|A2|T = PV/nR = 2.50 × 10⁵ × 1.00 × 10⁻² ÷ 8.31 = 300 K.
+pu17.20|A2|T = 273.16 × (1.1 × 1.2) = 361 K.
+pu17.21|C2|F is proportional to 1/x² (Coulomb's law), so against 1/x² it is a straight line through the origin.
+pu17.22|A2|q₂ = Fr²/(kq₁) = 2 × 9 ÷ (9 × 10⁹) = 2 × 10⁻⁹ C. The key says 1 × 10⁻⁹ C, and the right value is not among the options as printed.
+pu17.23|A3|r = 5 m, so E = kq r/r³ = 45 000/125 × (4i + 3j) = 1440i + 1080j V/m.
+pu17.24|A2|I = ne/t = 2.00 × 10⁶ × 1.6 × 10⁻¹⁹ ÷ 10⁻³ = 3.2 × 10⁻¹⁰ A.
+pu17.25|A1|R = 50/2 = 25 Ω, and 75/25 = 3 A.
+pu17.26|A2|The bridge is balanced, so the middle resistor carries no current. Two branches of 20 Ω in parallel give 10 Ω.
+pu17.27|C2|Hold the wire with the right hand, the thumb along the current: the fingers show the way of the field lines. Without the picture the direction cannot be found, so we only give the key.
+pu17.28|R1|Φ = NBA cos θ, and the turns lie across the field, so θ = 0 between B and the normal.
+pu17.29|A2|q = F/(vB sin 60°) = 2.78 × 10⁻¹⁷ ÷ (10 × 10 × 0.866) = 3.2 × 10⁻¹⁹ C.
+pu17.30|A2|10 = 1 × 10 × cos θ, so cos θ = 1 and θ = 0° or 360°. The key says 180°, but that gives −10 Wb.
+pu17.31|A2|ε = NB ΔA/Δt = 5 × 0.5 × 10 = 25 V.
+pu17.32|R1|The sine is +1 at π/2, 0 at π and −1 at 3π/2.
+pu17.33|A3|F = 2500 × 9.8 = 24 500 N and A = π(0.00625)² = 1.23 × 10⁻⁴ m², so the stress is about 2 × 10⁸ Pa. The key says 2 × 10⁵ Pa, and the right value is not among the options.
+pu17.34|R1|A capacitor fills the gaps between the humps, sometimes together with a coil.
+pu17.35|A1|Δl = strain × l = 0.3 × 10⁻³ × 2 m = 0.6 mm.
+pu17.36|C2|In each half-cycle two opposite diodes of the bridge conduct. Which pair it is depends on the numbers in the picture, which our copy lacks.
+pu17.37|A2|Gain = 1 + R₂/R₁ = 1 + 10/100 = 1.1.
+pu17.38|A2|p = hf/c, so f = 4.42 × 10⁻²⁶ × 3 × 10⁸ ÷ (6.63 × 10⁻³⁴) = 2.0 × 10¹⁶ Hz.
+pu17.39|C2|The greatest energy depends only on the frequency. More light gives more electrons, not faster ones.
+pu17.40|A2|p = h/λ = 6.63 × 10⁻³⁴ ÷ (1.32 × 10⁻⁹) = 5.0 × 10⁻²⁵ N s.
+pu17.41|R1|The electron must be lifted from −13.6 eV to zero.
+pu17.42|C1|In γ decay an excited nucleus only loses energy, so its mass number and atomic number stay the same.
+pu17.43|A1|400 → 200 → 100 → 50 g.
+pu17.44|A2|E = mc² = 8.6 × 10⁻³⁰ × 9 × 10¹⁶ = 7.7 × 10⁻¹³ J = 4.84 MeV. The mass was printed as 8.6 × 10⁻³ kg in our copy, which would be far more than an atom can lose.
+pu17.103|R2|To hail someone is to call out to him from a distance.
+pu17.104|R2|Amenities are things that make life comfortable, such as water and light.
+pu17.105|C1|A system has the ability to do something. Acumen is sharp judgement, and it belongs to people.
+pu17.106|R3|Hermetic means closed off from the world outside.
+pu17.107|R2|For events that take place we use the plural: "the proceedings".
+pu17.108|C1|Of two hands we say "one … the other", so "in the other".
+pu17.109|C1|The office belongs to the mayor: "the mayor's office".
+pu17.110|C2|A condition that is only imagined takes "were": "if the post … were created".
+pu17.111|C2|We hew something "out of" a mountain, not "out from" it.
+pu17.112|C2|The condition is not real, so "If it were possible".
+pu17.113|R1|The phrase is "acquainted with".
+pu17.114|R1|The oil is inside the pan while it is heated.
+pu17.116|R1|"In favour of" is the fixed phrase. A king abdicates in favour of the one who follows him.
+pu17.117|R2|To abet someone in a crime is to help him in it.
+pu17.118|C1|We step back "from" an edge.
+pu17.119|R1|The phrase is "to live in style".
+pu17.120|C1|"He" takes "has", and he decided himself, so the verb is active.
+pu17.121|C1|"A lot of" needs its article, and the words stand "in" a newspaper.
+pu17.122|R2|A horse rears up when it stands on its hind legs.
+pu17.123|R1|"Centum" is Latin for hundred.
+pu17.124|R2|A cobble is a round stone once used for streets.
+pu17.125|R1|The coccyx is the small bone at the lower end of the spine.
+pu17.126|R3|A complacent person is too pleased with himself. "Self-regarding" is the key's choice.
+pu17.127|R3|An accessory is an extra part that is fitted to something.
+pu17.128|R2|An affinity is a natural liking or leaning, as a propensity is.
+pu17.129|R2|Both mean without a clear shape. "Nebula" is Latin for cloud.
+pu17.130|R3|An admonition is a warning or scolding. "Bashing" (harsh criticism) is the only choice in that direction.
+pu17.131|R3|Audacious can mean bold and without respect, like "pert". Our copy had misprinted the word.
+pu17.132|R2|A posy is a small bunch of flowers.

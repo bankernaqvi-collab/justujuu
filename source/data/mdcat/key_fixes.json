@@ -546,9 +546,17 @@
   ]
  },
  "sindh-2017": {
-  "85": [
-   "B",
-   "Boyle's law holds at constant temperature, so ΔT must be zero."
+  "53": [
+   "C",
+   "."
+  ],
+  "56": [
+   "A",
+   "."
+  ],
+  "59": [
+   "-",
+   "K = x²/(1 − x)² = 1.80 gives x = 0.573 mol, so 0.573 M. The key says 0.531 M, and 0.573 M is not among the options."
   ]
  },
  "sindh-2016": {
@@ -1641,6 +1649,318 @@
   "196": [
    "-",
    "Metanil yellow has a sulphonic acid group and an –NH– group between two rings, but no –OH and no free –NH₂. So the question has no single right answer."
+  ]
+ },
+ "sindh-2018": {
+  "25": [
+   "C",
+   "."
+  ],
+  "40": [
+   "B",
+   "."
+  ],
+  "92": [
+   "C",
+   "."
+  ]
+ },
+ "punjab-2018": {
+  "6": [
+   "A",
+   "."
+  ],
+  "7": [
+   "C",
+   "."
+  ],
+  "8": [
+   "D",
+   "."
+  ],
+  "168": [
+   "-",
+   "The photon energy goes from E to 4E, so the greatest kinetic energy rises by three times the energy of the first photon. The key says four times, and no option gives three times."
+  ]
+ },
+ "balochistan-2017": {
+  "49": [
+   "D",
+   "."
+  ],
+  "63": [
+   "C",
+   "."
+  ],
+  "66": [
+   "A",
+   "."
+  ],
+  "69": [
+   "-",
+   "K = x²/(1 − x)² = 1.80 gives x = 0.573 mol, so 0.573 M. The key says 0.531 M, and 0.573 M is not among the options."
+  ]
+ },
+ "punjab-2017": {
+  "16": [
+   "D",
+   "."
+  ],
+  "22": [
+   "-",
+   "q₂ = Fr²/(kq₁) = 2 × 10⁻⁹ C. The key says 1 × 10⁻⁹ C, and the right value is not among the options as printed."
+  ],
+  "30": [
+   "A",
+   "."
+  ],
+  "40": [
+   "A",
+   "."
+  ],
+  "44": [
+   "B",
+   "."
+  ],
+  "6": [
+   "-",
+   "The work over a closed loop in a force–displacement graph is the area inside it. The key says zero, and we cannot check it without the picture."
+  ],
+  "33": [
+   "-",
+   "The stress is F/A = 24 500 N ÷ 1.23 × 10⁻⁴ m², about 2 × 10⁸ Pa. The key says 2 × 10⁵ Pa, and the right value is not among the options."
+  ],
+  "156": [
+   "-",
+   "The human spine is a row of 33 vertebrae, or 26 bones in an adult after some have fused. The key says 23, perhaps a slip for 33, so none of the options is right."
+  ],
+  "213": [
+   "-",
+   "Snails carry the young stages of both Fasciola and Schistosoma, so two options are right. The key names Fasciola."
+  ],
+  "216": [
+   "-",
+   "The label is described at the upper end near the oesophagus, where the cardiac sphincter lies. The key says pyloric, which is at the lower end. Without the picture we cannot settle it."
+  ]
+ },
+ "kp-2017": {
+  "15": [
+   "-",
+   "Humans have the XX–XY pattern, but so does Drosophila, so two options are right. The key names humans."
+  ],
+  "20": [
+   "-",
+   "The right sentence would be \"Naila was so exhausted that she lay down for a nap.\" None of the options says this."
+  ],
+  "22": [
+   "-",
+   "The printed orders are damaged in our copy. Besides, the order differs: for O₂ and F₂ the sigma 2p lies below the pi 2p, and for B₂ to N₂ above it. The question does not say which molecule is meant."
+  ],
+  "23": [
+   "-",
+   "The chain breaks beside the C=O group and gives ethanoic acid and propanoic acid together. Both are among the options. The key names ethanoic acid."
+  ],
+  "64": [
+   "-",
+   "f = Φ/h = 3.26 × 1.6 × 10⁻¹⁹ ÷ (6.63 × 10⁻³⁴) = 7.9 × 10¹⁴ Hz, which is not among the options."
+  ],
+  "80": [
+   "-",
+   "Ethanol forms hydrogen bonds with water, but so do the amine and the ether, whose lone pairs accept them. The key names ethanol."
+  ],
+  "84": [
+   "-",
+   "Honeybee workers are sterile females, but the workers of most ants are too. The key names the honeybee."
+  ],
+  "92": [
+   "-",
+   "The key says propene. By heats of formation hex-1-ene lies lower, and the question does not say how the four should be compared."
+  ],
+  "103": [
+   "-",
+   "The compound is 2-nitrobenzoic acid (o-nitrobenzoic acid). The key gives \"o-nitro benzene methanoic acid\", which names the same substance, so two options fit."
+  ],
+  "135": [
+   "-",
+   "The ratio is √h₁ : √h₂. The third option seems to be this one with its letters damaged in our copy, so the key \"none of the above\" is doubtful."
+  ],
+  "146": [
+   "-",
+   "An acinus is a small sac of gland cells or a cluster at the end of the airways. We found no source for the numbers in the options."
+  ],
+  "170": [
+   "-",
+   "Cyanosis, a blue skin, comes from much haemoglobin without oxygen. Haemoglobin that has taken up carbon monoxide is cherry red, so the key (cyanosis) does not fit the question as printed."
+  ],
+  "189": [
+   "-",
+   "Intermediate filaments only give strength, but microtubules do move things in the cell. So the keyed pair is wrong, and no option names intermediate filaments alone."
+  ],
+  "196": [
+   "-",
+   "The water gets ½ × 40 × 3² = 180 J in each second, so 0.18 kW. The key, 1.2 kW, multiplies the weight 400 N by 3 m s⁻¹, which would need a lift of 3 m in each second."
+  ]
+ },
+ "punjab-2017-retake": {
+  "1": [
+   "B",
+   "."
+  ],
+  "3": [
+   "D",
+   "."
+  ],
+  "7": [
+   "A",
+   "."
+  ],
+  "8": [
+   "A",
+   "."
+  ],
+  "13": [
+   "D",
+   "."
+  ],
+  "14": [
+   "D",
+   "."
+  ],
+  "18": [
+   "B",
+   "."
+  ],
+  "20": [
+   "A",
+   "."
+  ],
+  "22": [
+   "A",
+   "."
+  ],
+  "23": [
+   "D",
+   "."
+  ],
+  "25": [
+   "C",
+   "."
+  ],
+  "32": [
+   "A",
+   "."
+  ],
+  "33": [
+   "B",
+   "."
+  ],
+  "34": [
+   "C",
+   "."
+  ],
+  "35": [
+   "B",
+   "."
+  ],
+  "36": [
+   "A",
+   "."
+  ],
+  "38": [
+   "C",
+   "."
+  ],
+  "39": [
+   "C",
+   "."
+  ],
+  "42": [
+   "A",
+   "."
+  ],
+  "45": [
+   "A",
+   "."
+  ],
+  "50": [
+   "B",
+   "."
+  ],
+  "51": [
+   "B",
+   "."
+  ],
+  "52": [
+   "A",
+   "."
+  ],
+  "58": [
+   "A",
+   "."
+  ],
+  "68": [
+   "C",
+   "."
+  ],
+  "74": [
+   "C",
+   "."
+  ],
+  "181": [
+   "A",
+   "."
+  ],
+  "6": [
+   "-",
+   "The question is not clear. Tracy (born 1990) was a transgenic sheep and Dolly a cloned one. The other two are kinds of animals."
+  ],
+  "9": [
+   "-",
+   "Carbon, phosphorus, nitrogen and hydrogen are all macronutrients of plants. So no option fits."
+  ],
+  "12": [
+   "-",
+   "All four fix nitrogen: Rhizobium in root nodules, Azotobacter and Clostridium freely in the soil, and Nostoc, a cyanobacterium."
+  ],
+  "19": [
+   "-",
+   "The rough ER makes proteins, the smooth ER makes lipids, and both carry materials. So three options are right."
+  ],
+  "46": [
+   "-",
+   "A virus has DNA or RNA, but never both. The options do not say this."
+  ],
+  "47": [
+   "-",
+   "The picture is not in our copy. The antigen binds at the tips of the two arms of the Y."
+  ],
+  "80": [
+   "-",
+   "The question and its answer say the same thing, so words must have been lost in our copy."
+  ],
+  "89": [
+   "-",
+   "10.6 g of Na₂CO₃ is 0.1 mol. It holds 0.3 mol of oxygen atoms, which is the key, but that is 0.15 mol of O₂."
+  ],
+  "128": [
+   "-",
+   "An alcohol and HCl give an alkyl chloride and water. This is not among the options, and the key (aldehyde) is wrong."
+  ],
+  "169": [
+   "-",
+   "The sign only tells which way the energy goes. By size 1000 J is the most, and by number +200 J, which the key wants. The question does not say which is meant."
+  ],
+  "180": [
+   "-",
+   "The words and the picture do not agree in our copy (charges given in microfarads), so the question cannot be checked."
+  ],
+  "185": [
+   "-",
+   "At this energy an electron is only just set free and has no energy left to move away. The first three options say nearly the same, so there is no single right answer."
+  ],
+  "186": [
+   "-",
+   "The work function that this question needs is not printed in our copy."
   ]
  }
 }

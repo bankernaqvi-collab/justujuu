@@ -1,0 +1,220 @@
+pu18.1|R1|The left ventricle pumps blood to the whole body against a high pressure, so its wall is about three times as thick as that of the right ventricle.
+pu18.2|R1|The Krebs cycle runs in the matrix of the mitochondrion. The F1 particles on the cristae make ATP.
+pu18.3|R1|The coccyx is made of four fused vertebrae at the lower end of the spine, below the sacrum, in the pelvic region.
+pu18.4|R1|T lymphocytes attack infected and foreign cells directly. B lymphocytes give antibodies, which is the humoral response.
+pu18.5|R1|In the pachytene stage of prophase I the paired homologous chromosomes exchange pieces at the chiasmata.
+pu18.6|R1|From the pharynx air passes through the larynx into the trachea, then the bronchi, the bronchioles and last the alveoli. The printed key gave the alveoli, but the trachea is the only one of the four that follows the pharynx.
+pu18.7|R2|In emphysema smoke makes white cells release enzymes that break the alveolar walls, so the surface for gas exchange shrinks. Asthma is a narrowing of the bronchioles, so the printed key (asthma) is wrong.
+pu18.8|R1|A hydrogen bond between the C=O of one amino acid and the N–H of the fourth one further on holds each turn of the helix. The printed key (amino group) names only one end of this bond.
+pu18.9|R2|A non-competitive inhibitor joins the enzyme away from the active site and changes its shape. More substrate cannot overcome it.
+pu18.10|R1|The Calvin cycle runs in the stroma, where its enzymes are. The thylakoids hold the light reactions.
+pu18.11|R1|Myelin blocks the ion flow, so the action potential forms again only at the nodes. Jumping makes the impulse much faster.
+pu18.12|R1|Resolution is the least distance at which two points still look separate. Magnification only makes the picture larger.
+pu18.13|R1|Anorexia is loss of appetite. In anorexia nervosa a person refuses food out of fear of gaining weight. In bulimia nervosa overeating is followed by vomiting.
+pu18.14|R1|The smooth ER has no ribosomes. It makes lipids and steroids and removes poisons in liver cells.
+pu18.15|R1|Amylase cuts starch into dextrins and then maltose. Maltase in the small intestine makes glucose of it later.
+pu18.16|R2|In the laboratory two short pieces of single-stranded DNA are used as primers. A cell uses RNA primers in its own replication.
+pu18.17|R1|Nucleic acid and capsid together are the nucleocapsid. Capsomeres are the protein units of the capsid.
+pu18.18|R1|These bones lie along the axis of the body: 80 bones in all. The limbs and girdles form the appendicular skeleton.
+pu18.19|R2|In G2 the cell makes tubulin and builds microtubules for the spindle that it needs in mitosis.
+pu18.20|R1|A gene is a stretch of DNA with the information for one product. Its place on the chromosome is the locus.
+pu18.21|R1|The liver joins ammonia with CO₂ and makes urea, which is far less poisonous.
+pu18.22|R2|Chitin alone is tough but soft. Our textbook names protein and calcium carbonate as the hardening materials. Lime is common in crabs, while insects depend mostly on hardened protein.
+pu18.23|R1|There are three pairs: parotid, submandibular and sublingual, so six glands.
+pu18.24|R1|Flatworms have no body cavity: the space between gut and body wall is filled with mesenchyme. Aschelminthes have a false coelom, and annelids and molluscs a true one.
+pu18.25|R1|One OH and one H leave as water when two sugars join (condensation). Hydrolysis is the reverse.
+pu18.26|C2|Myoglobin holds oxygen in the muscle and lets go only when its pressure is very low. This lets it take oxygen over from haemoglobin.
+pu18.27|R1|Nitrosomonas turns ammonium into nitrite and Nitrobacter turns nitrite into nitrate. Denitrification sends nitrogen back to the air.
+pu18.28|C1|Soil is already there, so plants return quickly, as after a fire. Primary succession starts on bare rock or in a new pond, where there was no life.
+pu18.29|R1|Sperm meets egg in the upper part of the oviduct (fallopian tube). The embryo reaches the uterus some days later.
+pu18.30|R2|FSH makes the follicles grow, and the growing follicles release oestrogen. LH and the corpus luteum lead to progesterone.
+pu18.31|R1|The pattern is 9 + 0: nine triplets of microtubules round an empty centre.
+pu18.32|R1|Sulphur atoms of cysteine in the chains join as –S–S– bridges and hold the Y shape together.
+pu18.33|R1|Acetylcholine and other neurotransmitters cross the synapse. Hormones travel in the blood.
+pu18.34|R1|The small intestine opens into the caecum, which carries the appendix. The colon and the rectum follow.
+pu18.35|R1|The scapula or shoulder blade forms the shoulder girdle with the clavicle.
+pu18.36|R1|One turn has ten base pairs that are 0.34 nm apart: 3.4 nm, which is 34 Å.
+pu18.37|R1|All ten steps of glycolysis take place in the cytosol, so even cells without mitochondria can do them.
+pu18.38|C2|In a triglyceride all three OH groups of glycerol are used up by fatty acids, so no polar part is free. A phospholipid keeps a polar head. Waxes repel water too, but the paper wants triglycerides.
+pu18.39|R1|The hypothalamus makes ADH and oxytocin, and the posterior lobe stores and releases them. FSH and TSH come from the anterior lobe.
+pu18.40|R1|A ribosome is rRNA plus proteins. Its two subunits are made in the nucleolus.
+pu18.41|R1|A cofactor can be a metal ion or an organic molecule (coenzyme). Without it the protein part, the apoenzyme, does not work.
+pu18.42|R1|For example the human insulin gene joined into a bacterial plasmid.
+pu18.43|R1|Aldosterone from the adrenal cortex makes the distal part of the nephron take back Na⁺ and let K⁺ go.
+pu18.44|C2|Both have their own DNA and ribosomes, but many of their proteins are coded in the nucleus. So neither can live outside a cell. Both have two membranes.
+pu18.45|R1|The efferent arteriole is narrower than the afferent one. This keeps the pressure in the glomerulus high.
+pu18.46|R1|The Na⁺/K⁺ pump uses one ATP to move three Na⁺ out and two K⁺ in.
+pu18.47|C1|The farther apart two genes lie, the more places there are between them for a break. That is why crossing over can be used to map genes.
+pu18.48|R1|Reproduction replaces those who die. An individual can live without it, a species cannot.
+pu18.49|R2|In the lysogenic cycle the DNA of a temperate phage lies in the bacterial chromosome, where it is called a prophage. Virulent phages kill the cell at once.
+pu18.50|R1|The arm of man, the wing of a bat and the flipper of a whale have the same bones. Analogous organs have the same work but another structure.
+pu18.51|R1|A chain reaction, because the copies of each round serve as patterns in the next, so the DNA doubles every time.
+pu18.52|C2|Lipopolysaccharides lie in the outer membrane, which only Gram-negative bacteria have.
+pu18.53|R1|Without enough surfactant the surface tension makes the alveoli collapse. It is common in babies born too early.
+pu18.54|R2|Without adenosine deaminase a poison builds up that kills lymphocytes. SCID was the first disease treated by gene therapy, in 1990.
+pu18.55|R1|Ribosomes join amino acids in the order given by the mRNA. The rough ER only carries ribosomes on its surface.
+pu18.56|R1|The kidneys do most of this work under the control of ADH and aldosterone.
+pu18.57|R1|The number of linkage groups equals the haploid number of chromosomes: 23 for man.
+pu18.58|R1|Fossils can be bones, shells, prints or whole bodies kept in amber or ice.
+pu18.59|R1|Platelets are bits broken off large marrow cells. The other three are white blood cells with a lobed nucleus.
+pu18.60|R1|Lysosomes digest worn-out organelles with their enzymes: autophagy.
+pu18.61|R1|These joints move in all directions. Knee and elbow are hinge joints.
+pu18.62|R2|With oxygen the pyruvate loses all its carbon as CO₂ and its hydrogen ends in water. Without oxygen yeast makes ethanol and CO₂ of it.
+pu18.63|R2|Yeast can form ascospores in a sac, the ascus, which is the mark of Ascomycota.
+pu18.64|R1|These enzymes cut inside the DNA at fixed sequences. The bacterium protects its own DNA with methyl groups. The usual name is restriction endonuclease.
+pu18.65|R1|The order of amino acids is the primary structure. It decides how the chain will coil and fold.
+pu18.66|R1|A bacillus is a rod, a coccus a ball and a spirillum a spiral.
+pu18.67|R1|Alleles of one gene sit at the same locus on the two homologous chromosomes.
+pu18.68|C1|When Ca²⁺ in the blood falls, the parathyroids release the hormone. When it is high again, they stop: negative feedback.
+pu18.69|R1|The SA node in the wall of the right atrium starts each beat, about 72 times a minute.
+pu18.70|R1|Thymine, cytosine and uracil have one ring. Adenine and guanine are purines with two rings.
+pu18.71|R2|The ABO gene has three alleles, Iᴬ, Iᴮ and i. Each of Mendel's pea characters has only two.
+pu18.72|C1|Atrial systole takes about 0.1 s and pushes the last blood into the relaxed ventricles.
+pu18.73|C1|The hard exoskeleton does not grow, so the larva has to shed it (ecdysis) to get larger.
+pu18.74|R1|Phosphoenolpyruvate gives its phosphate to ADP, and pyruvate is left. Lactic acid and ethanol form afterwards if there is no oxygen.
+pu18.75|R1|NADP⁺ takes up two electrons and one H⁺ in the light reactions and carries them to the Calvin cycle as NADPH.
+pu18.76|R1|The order is Bowman's capsule, proximal tubule, loop of Henle, distal tubule, collecting tubule.
+pu18.77|C2|Vasopressin (ADH) makes the collecting tubules take back water, so the blood becomes more dilute.
+pu18.78|R1|For human enzymes this is about 37 °C. Above it the enzyme loses its shape.
+pu18.79|C1|Related species change in different directions from one ancestor, so their organs share a plan but do different work. Convergent evolution gives analogous organs.
+pu18.80|R1|The tonoplast is the single membrane round the large vacuole of a plant cell.
+pu18.81|C1|Ready-made antibodies are given, so the immunity is passive, and by injection, so it is artificial. It works at once but does not last.
+pu18.82|R2|Vesicles from the ER join the convex forming (cis) face. New vesicles leave from the concave maturing (trans) face.
+pu18.83|R1|Oxytocin makes the uterus contract. Stronger contractions release more of it: positive feedback.
+pu18.84|R1|Oleic acid (C₁₈) has one double bond, so it is liquid at room temperature. The other three have none.
+pu18.85|R1|Carotenes and xanthophylls absorb blue light and look yellow to orange-red, as in carrots.
+pu18.86|R1|In blood group AB both antigens are present. In incomplete dominance a mixed form is seen, such as pink flowers.
+pu18.87|R1|They react to chemicals dissolved in saliva. The smell cells of the nose are chemoreceptors too.
+pu18.88|C1|Oestrogen rebuilds the lining, and progesterone from the corpus luteum thickens it further and keeps it ready for the embryo.
+pu18.89|C2|Only in a first order reaction is the half-life independent of the concentration: t½ = 0.693/k.
+pu18.90|R1|Concentrated H₂SO₄ gives H⁺ and also binds the water, which shifts the balance towards the ester.
+pu18.91|R2|Halothane is CF₃–CHBrCl, 2-bromo-2-chloro-1,1,1-trifluoroethane. It was much used as an anaesthetic.
+pu18.92|R1|A nucleophile gives an electron pair to an atom that is poor in electrons. Not only anions do this: NH₃ and H₂O do too.
+pu18.93|R1|For AgCl, Ksp = [Ag⁺][Cl⁻]. The smaller Ksp is, the less of the salt dissolves.
+pu18.94|R1|V₂O₅ speeds up 2SO₂ + O₂ ⇌ 2SO₃ at 400–500 °C. Platinum also works but is dear and easily poisoned.
+pu18.95|R1|Ethane-1,2-diamine and the oxalate ion hold the metal at two points. Such ligands form chelates.
+pu18.96|R1|The dotted lines are hydrogen bonds between C=O and N–H of the backbone.
+pu18.97|R1|The double bond of chloroethene, CH₂=CHCl, opens and gives –CH₂–CHCl– again and again.
+pu18.98|R1|It forms from a diamine and a dicarboxylic acid with six carbons each, joined by –CO–NH– links.
+pu18.99|R1|An aldehyde takes up one oxygen atom: CH₃CHO → CH₃COOH. The orange dichromate turns green.
+pu18.100|R1|An example is 2-methyl-2-propanol. It is not oxidised by acidified dichromate, because that carbon has no H.
+pu18.101|C2|The melting point rises from sodium to silicon, a giant covalent solid, and drops sharply at phosphorus, which has small molecules. The ionisation energy would end high at argon.
+pu18.102|R1|All other electrodes are compared with it at 298 K, 1 M H⁺ and 1 atm H₂.
+pu18.103|R1|A voltmeter with a high resistance is joined across the cell, so that almost no current flows.
+pu18.104|R1|The lone pair of nitrogen attacks the carbon that carries the halogen. The product is an amine.
+pu18.105|A1|70 + 273 = 343 K.
+pu18.106|R1|The empirical formula of glucose is CH₂O, and its molecular formula is C₆H₁₂O₆.
+pu18.107|C2|Three chlorine atoms pull electrons away and spread the negative charge of the anion, so H⁺ leaves more easily.
+pu18.108|R1|Six ligands stand at the corners of an octahedron, with angles of 90°.
+pu18.109|R1|The –CO–NH– group is the peptide link. One molecule of water is lost for each.
+pu18.110|A1|3.0 × 40 = 120 g.
+pu18.111|A2|PV = nRT with n = m/M gives PV = mRT/M, so M = mRT/PV.
+pu18.112|C1|CaO + H₂O → Ca(OH)₂ gives out so much heat that the water may boil.
+pu18.113|R1|It gives the H⁺ that makes the acid's C=O carbon ready for attack, and it removes water.
+pu18.114|C1|Carbon and silicon form giant networks of covalent bonds. All of these must be broken to melt them.
+pu18.115|R1|An aldehyde gives a silver mirror. 2,4-DNPH gives an orange solid with both, so it cannot tell them apart.
+pu18.116|C1|The faster molecules push the piston out until the pressure is the same again (Charles's law).
+pu18.117|R1|Coal contains sulphur. SO₂ ends as H₂SO₄ in the rain. NO forms mainly in hot car engines.
+pu18.118|R1|It offers a path with a lower activation energy. The yield at equilibrium stays the same.
+pu18.119|C1|Roots take up only ions that are dissolved in the water of the soil.
+pu18.120|C2|These three have four bonding pairs and no lone pair, so they are regular tetrahedra. NH₃ (107.5°), PH₃ and H₂O (104.5°) have lone pairs, and BeCl₂ is linear.
+pu18.121|R2|The metal ions get larger and hold the oxide less firmly. BeO is amphoteric, and BaO is strongly basic.
+pu18.122|R1|n-Butane and 2-methylpropane (isobutane).
+pu18.123|R1|CH₃CH₂OH has an OH group on a saturated carbon. The others are a halide, an ether and an acid.
+pu18.124|R1|One 4s electron moves to 3d, because a half-filled 3d⁵ subshell is more stable.
+pu18.125|R1|Teflon is made from tetrafluoroethene, CF₂=CF₂. The strong C–F bonds make it unreactive.
+pu18.126|C1|Burning always gives out heat. Formation and solution can go either way, and atomisation always takes in heat.
+pu18.127|R1|One atomic mass unit is one-twelfth of the mass of a carbon-12 atom.
+pu18.128|A1|With alcoholic KOH bromopropane loses HBr: C₃H₇Br → CH₃CH=CH₂.
+pu18.129|R1|RCOOH + R′OH ⇌ RCOOR′ + H₂O. Esters often smell of fruit.
+pu18.130|R1|The COOH group has given its H⁺ to the NH₂ group, so one molecule carries both charges.
+pu18.131|R1|Light splits the halogen into free atoms, and a chain follows: initiation, propagation, termination.
+pu18.132|C2|Removing the aldehyde at once by distillation keeps it away from the dichromate, which would turn it into the acid.
+pu18.133|R1|For example Cl(g) + e⁻ → Cl⁻(g), −349 kJ/mol. Removing an electron needs the ionisation energy.
+pu18.134|R1|The C=O carbon is slightly positive, so nucleophiles such as CN⁻ attack it. Alkenes show electrophilic addition.
+pu18.135|R2|Phenol melts at about 41 °C. Ethanol and methanol are liquids and butane is a gas.
+pu18.136|R1|Chlorine with water forms HOCl, which kills germs.
+pu18.137|R2|Br₂ + FeBr₃ → Br⁺ + FeBr₄⁻. The Br⁺ attacks the electron cloud of the ring.
+pu18.138|C1|Water gives H⁺ to ammonia but takes H⁺ from HCl. A species that can do both is amphoteric.
+pu18.139|C1|Its OH carbon holds three CH₃ groups. 2-Methyl-1-propanol is primary and 2-propanol secondary.
+pu18.140|A2|C₂H₄ has four C–H bonds and one C=C, so 6 shared pairs. CO₂ has 4, N₂ 3 and NH₃ 3.
+pu18.141|C1|The N≡N bond needs about 945 kJ/mol to break, and the molecule has no dipole that could attract others.
+pu18.142|R1|Vinegar is a solution of about 5% ethanoic (acetic) acid.
+pu18.143|R1|Air has about 78% nitrogen, 21% oxygen and 0.9% argon by volume.
+pu18.144|R1|The red-brown bromine loses its colour as it adds to C=C.
+pu18.145|C2|The C–X bond gets weaker from C–F to C–I, so the iodoalkane reacts fastest.
+pu18.146|C2|It is the free chlorine atom, Cl•, from CFCs that attacks ozone: Cl• + O₃ → ClO• + O₂. The option was printed as Cl⁻, but no other choice comes near.
+pu18.147|A3|Light power is 0.8 × 5 = 4 W. One photon has hc/λ = 3.0 × 10⁻¹⁹ J, and 4 ÷ (3.0 × 10⁻¹⁹) = 1.3 × 10¹⁹.
+pu18.148|A1|Cp = Cv + R = 5/2 R + R = 7/2 R.
+pu18.149|R1|Its unit is the watt: one joule in one second.
+pu18.150|A2|The gain is 10 kΩ ÷ 2.0 kΩ = 5 in size, so the output is 0.50 × 5 = 2.5 V in size. With an inverting circuit it has the opposite sign, −2.5 V, which the option leaves out.
+pu18.151|A2|Gain = −75/3 = −25, and −25 × (−80 mV) = +2000 mV = 2 V.
+pu18.152|R1|At resonance energy goes over best, so the swing becomes largest.
+pu18.153|R1|F = ma: kg × m s⁻² = kg m s⁻², the newton.
+pu18.154|R2|From ½mv² = eV and r = mv/eB follows e/m = 2V/(B²r²).
+pu18.155|C1|The induced current works against its cause, so work must be done to get electrical energy. If it helped its cause, energy would come from nothing.
+pu18.156|C2|The graph is nearly straight right up to the break, without a long bend. This is a brittle material such as glass. Copper, iron and lead stretch plastically.
+pu18.157|A2|ω² = 2αθ: 36 = 2 × 2 × θ, so θ = 9 rad.
+pu18.158|R1|k = 1/(4πε₀) = 9 × 10⁹ N m² C⁻².
+pu18.159|C2|In the middle (x = 0) the speed is greatest, so K is right. At the ends (x = ±x₀) all the energy is potential, so M is right.
+pu18.160|R1|A point farther from the axis covers more distance in the same time: v = rω.
+pu18.161|A2|Q = It = 0.25 × 1 = 0.25 C. The potential difference of 2.2 V means 2.2 J for each coulomb.
+pu18.162|A1|60 W × 120 s = 7200 J = 7.2 kJ.
+pu18.163|C2|Q = ΔU + W: at constant pressure Q = CpΔT, ΔU = CvΔT and W = PΔV.
+pu18.164|A2|λ = h/mv = 6.6 × 10⁻³⁴ ÷ (9.1 × 10⁻³¹ × 10⁷) = 7.3 × 10⁻¹¹ m.
+pu18.165|A2|(3/2)kT = 1.5 × 1.38 × 10⁻²³ × 290 = 6.0 × 10⁻²¹ J. The value 6.21 × 10⁻²¹ J belongs to 27 °C.
+pu18.166|A2|A = λN = 8.3 × 10⁻¹⁰ × 6.7 × 10²¹ = 5.6 × 10¹² Bq.
+pu18.167|A1|f = 1/T = 1 ÷ (20 × 10⁻⁶ s) = 50 000 Hz.
+pu18.168|A3|At λ/4 a photon has 4E instead of E, so the greatest kinetic energy grows by 4E − E = 3E. The key says four times, which is only the new photon energy, and no option gives 3E.
+pu18.169|A2|a = v²/2S = 225 ÷ 36 = 6.25, about 6.3 m s⁻².
+pu18.170|C1|Some energy is lost as heat in the coils and the iron core. Only in an ideal transformer are the two equal.
+pu18.171|C1|The slope of a velocity–time graph is the acceleration. If it differs from point to point, the acceleration changes. "Increasing" is the only option with a changing one, though it could also decrease.
+pu18.172|A1|V = kq/r = 9 × 10⁹ × 2 × 10⁻⁶ ÷ 1 = 1.8 × 10⁴ V.
+pu18.173|R1|Charge does not pile up at a junction: what flows in flows out. The second law rests on energy.
+pu18.174|A2|KE = 0.25 × 1.6 × 10⁻¹⁹ = 0.4 × 10⁻¹⁹ J, and Φ = 3.5 × 10⁻¹⁹ − 0.4 × 10⁻¹⁹ = 3.1 × 10⁻¹⁹ J.
+pu18.175|A1|d = 1 mm ÷ 500 = 2 × 10⁻³ mm = 2 × 10⁻⁶ m.
+pu18.176|R1|For change of volume the ratio is the bulk modulus, and for change of shape the shear modulus.
+pu18.177|R1|The same amount of energy would be needed to pull the particles apart again. It equals the mass defect times c².
+pu18.178|A2|T½ = 0.693/λ = 0.693 ÷ (4.3 × 10⁻³) = 161 s.
+pu18.179|C1|Light must stay in the core. Total internal reflection does this, because the core has a higher refractive index than the cladding.
+pu18.180|C1|Each wire lies in the field of the other, and currents in the same direction attract.
+pu18.181|A2|It has fallen 2.0 m: v = √(2 × 9.8 × 2.0) = 6.3 m/s. The mass does not matter.
+pu18.182|C1|The diode is then reverse biased, so almost no current passes.
+pu18.183|R1|Inertia is the property of a body to resist a change of its motion.
+pu18.184|A2|R = ρL/A: twice the length and four times the area give half the resistance, so twice the current.
+pu18.185|C1|The ground moves back and forth along the line in which the wave travels, as in sound.
+pu18.186|C2|F = qvB sin θ, and a neutron has no charge.
+pu18.187|R1|There the displacement and the potential energy are zero and the speed is greatest.
+pu18.188|R1|To measure is to compare with a standard unit, such as the metre.
+pu18.189|R1|E = F/q in N C⁻¹. The potential is work per unit charge.
+pu18.190|A1|ε = BLv = 0.20 × 0.100 × 0.5 = 1.0 × 10⁻² V.
+pu18.191|R1|We complain of or about something and to a person.
+pu18.192|R1|"Pass through" a region means to cross it from one side to the other. "Pass by" would mean staying outside.
+pu18.193|R2|To expose a throat is to make it visible. The line is from the story "The Use of Force", in which a doctor does this.
+pu18.194|R1|"To" is followed by the first form of the verb: to die.
+pu18.195|R2|A desire shared by many people is "among individuals". "Between" is mostly for two.
+pu18.196|C3|The things in the list are named for the first time: "a dimly-lit bus station, a storm accompanied by flashes". So "the storm" needs "a".
+pu18.197|C1|The second verb, "could not", is in the past, so the first must be "felt".
+pu18.198|R2|We expect something of a person: "jests were expected of him".
+pu18.199|R2|The fixed phrase is "turn one's attention to something".
+pu18.200|R1|A superlative takes "the": "in the lowest form".
+pu18.201|C3|We look at a person, so "on" is wrong. The paper takes its sentence from the textbook, which has "in some alarm" (in a state of alarm). "With some alarm" is also good English.
+pu18.202|C3|"There is no … nor is there …" is the right pair. "Neither" would need "a clearly defined plot" and "nor", not "not".
+pu18.203|C2|Crying went on until the plough was made, so both verbs stand in the simple past.
+pu18.204|C2|An adjective is needed before "ambition": a mistaken ambition, one that is wrong for the boy.
+pu18.205|C3|"A clear judgement as to what …" and "not as difficult as is often supposed" are the right forms. "That clear judgement" and "as for what" do not fit.
+pu18.206|C2|The air was heavy "with" the storm that was coming. The word order puts "oppressive" first for effect.
+pu18.207|C3|We lean against a wall when it holds us, and the official key wants this. "Leaned over the parapet" is also good English, so do not take the question as a rule.
+pu18.208|R2|"Took to his bed" means that he fell ill and stayed in bed. Before "end" and "month" the article is needed.
+pu18.209|C1|"The fashion" means what is popular. The other three words only look or sound like it.
+pu18.210|C1|A singular subject takes "becomes" and "feels". After "becomes" the adjective "depressed" is needed.
+pu18.211|R2|"Of that ilk" means of that kind or breed.
+pu18.212|R2|A dunce is slow at learning, and an oaf is a stupid, clumsy person.
+pu18.213|R2|A hiatus is a break in something, and a lull is a quiet pause.
+pu18.214|R2|A buffer softens a blow and so protects, as a shield does.
+pu18.215|R3|To encumber is to load with a burden. "Strained", under a heavy load, is the only choice in that direction. The others mean free and easy.
+pu18.216|R3|To hector someone is to bully or harass him with loud words. It comes from Hector, the hero of Troy.
+pu18.217|R2|A nexus is a point where many things are linked together.
+pu18.218|R2|To perpetuate is to make something last for ever: eternize. "Perish" is the opposite.
+pu18.219|R2|As an adjective with a small a, "august" means worthy of deep respect.
+pu18.220|R3|A lampoon attacks someone by making fun of him, and a burlesque makes a thing look ridiculous.

@@ -1,0 +1,185 @@
+kp17.1|C2|Adding to benzene would break its stable ring of shared electrons, so it prefers substitution. Only strong conditions, such as hydrogen with nickel and heat, force an addition.
+kp17.2|C1|An electrophile takes the place of one H, and the aromatic ring stays whole.
+kp17.3|R1|With auxin and cytokinin in balance the cells divide without forming organs. More auxin gives roots and more cytokinin gives shoots.
+kp17.4|R1|Myeloma cells divide without end. Joined with a B cell they form a hybridoma, which makes one antibody for ever.
+kp17.5|R1|New nucleotides can only be joined to the free 3′ OH end, so the new strand grows from 5′ to 3′.
+kp17.6|C1|R = v² sin 2θ/g is the same for θ and 90° − θ, for example 30° and 60°.
+kp17.7|A2|Intensity goes with the square of the amplitude: (20/5)² = 16.
+kp17.8|R1|In most thermistors the resistance falls when they get warmer. In an LDR it is light that counts.
+kp17.9|R1|"Enjoy" is followed by the -ing form.
+kp17.10|R1|Platinum, palladium and rhodium turn CO into CO₂, NO into N₂, and unburnt fuel into CO₂ and water.
+kp17.11|C1|The chain has five carbon atoms with a COOH group at each end: pentanedioic acid.
+kp17.12|C3|In alcohol the OH⁻ takes a proton, and HBr is lost, so it acts as a base. In water it would act as a nucleophile.
+kp17.13|C1|Inhibin slows down FSH, and fewer sperms are made: negative feedback.
+kp17.14|R2|The blastocyst sinks into the uterus lining from about day 6 to day 10 or 12, so mostly in the second week.
+kp17.15|R1|Man has the XX–XY pattern, but so does Drosophila.
+kp17.16|A1|Q = It = 0.005 A × 200 s = 1 C.
+kp17.17|A2|I = 1.5 ÷ (2.0 + 3.0) = 0.3 A, and 0.3 × 3.0 = 0.9 V.
+kp17.18|A2|λ = 2 × 25 cm = 0.5 m, and f = 300 ÷ 0.5 = 600 Hz.
+kp17.19|C2|The paving came before the walk in the past, so the past perfect passive is used.
+kp17.21|R1|To split one mole of H₂ into atoms, 436 kJ are needed. The same amount is given out when they join.
+kp17.24|R1|The medulla holds the centres for breathing, heartbeat, swallowing and vomiting. Thirst belongs to the hypothalamus.
+kp17.25|R1|"Otitis" is inflammation of the ear and "media" means middle. It is common in children.
+kp17.26|R2|In spondylosis the vertebrae and discs wear down with age, and bony spurs can press on the spinal cord.
+kp17.27|A3|The momentum before is zero, so 1 × v = (A − 1) × u.
+kp17.28|A2|The first part takes 90/80 = 1.125 h. The remaining 110 km in 0.875 h need 126 km/h.
+kp17.29|A2|The total momentum is zero, so both stop. All the kinetic energy, 2 × ½mv² = mv², is lost.
+kp17.30|C2|In direct speech the past goes back to the present, "I" becomes "you", and the questions get their own word order.
+kp17.31|R1|Phenol gives 2,4,6-tribromophenol, a white solid, at once and without a catalyst.
+kp17.32|R1|AgCl dissolves in dilute ammonia as [Ag(NH₃)₂]⁺. AgBr needs concentrated ammonia.
+kp17.33|C2|The amine loses water with the C=O group and gives an imine, C=N, also called a Schiff base.
+kp17.34|C2|At 94 °C the strands of DNA come apart, so the primers cannot stay on. Annealing needs about 50–65 °C.
+kp17.35|C2|Strong acids give all their H⁺ to water, so in water they all look equally strong. HF is a weak acid.
+kp17.36|R2|The DNA of the phage was marked with ³²P and its coat with ³⁵S. Only the ³²P entered the bacteria.
+kp17.37|A1|Each codon has three nucleotides: 12 × 3 = 36.
+kp17.38|C1|Larger pieces need vectors that can hold them, such as phages or artificial chromosomes. Without an origin of replication no copies are made.
+kp17.39|C2|The value 10 lies near the true 9.8, so it is accurate. The uncertainty of ±2 is large, so it is not precise.
+kp17.40|C2|A zero error shifts every reading by the same amount. Repeating and averaging only reduce random errors.
+kp17.41|A2|k = F/(rv): kg m s⁻² ÷ (m × m s⁻¹) = kg m⁻¹ s⁻¹.
+kp17.42|C1|"How long" with something that began in the past and still goes on takes the present perfect continuous.
+kp17.43|A2|The efficiency is 1 − 200/400 = 0.5, so the heat taken in is 600 ÷ 0.5 = 1200 J.
+kp17.44|C2|The equal charges push each other apart, so the bubble grows a little.
+kp17.45|R3|To abrogate a law is to end it. To ratify it is to confirm it.
+kp17.46|C1|Scandium loses three electrons and reaches the structure of argon. Lithium forms Li⁺, barium Ba²⁺ and sodium Na⁺.
+kp17.47|R2|Colloid particles (1–1000 nm) pass through ordinary filter paper, so the pores must be very small.
+kp17.48|A2|The balanced equation has 2 + 6 = 8 particles, and the powers in the rate law add up to 1 + 2 = 3.
+kp17.49|R2|Molybdenum is needed by the enzymes that use nitrate and nitrogen. Permeability of the membrane depends on calcium.
+kp17.50|R1|Companion cells load the sugar, and it flows through the sieve tubes. Vessels and tracheids carry water.
+kp17.51|R1|Ripe fruit gives off ethylene gas, and the bag keeps it in.
+kp17.52|R1|A probe is a short marked piece of DNA that pairs with the gene that is looked for.
+kp17.53|R1|Ethidium bromide slips between the base pairs and glows orange under UV light.
+kp17.54|C2|The shift grows with the speed. The pitch is higher while the car comes near and lower when it leaves.
+kp17.55|C2|His speed is constant, so his kinetic energy does not change. The energy goes into moving and warming the air and himself.
+kp17.56|A2|T is proportional to √l: √4 = 2, so 2 × 2 s = 4 s.
+kp17.57|C1|"Folk" means people and takes a plural verb. "Folks was" and "folk was" do not agree.
+kp17.58|A3|In 5-bromo-3-chlorohexan-2-ol the carbons 2, 3 and 5 each carry four different groups.
+kp17.59|C2|The nitrogen of the amino group gives its lone pair to the ring. NH₃⁺, CN and COR pull electrons out.
+kp17.60|C1|Si(OH)₄ is silicic acid, the hydroxide of a non-metal. Mg(OH)₂ is basic and Al(OH)₃ amphoteric.
+kp17.61|R1|The three stop codons are UAA, UAG and UGA.
+kp17.62|R2|"De novo" means new: the mutation arose in the egg, the sperm or the early embryo and is not found in the parents.
+kp17.63|C2|All codons after the lost base are read wrongly (frameshift), so another protein forms.
+kp17.65|C2|h has the unit J s = kg m² s⁻¹, and so has mvr.
+kp17.66|A2|Three half-lives leave 12.5%, so 87.5% has decayed.
+kp17.67|C1|"It" takes "lags", and the adverb "still" stands before the verb.
+kp17.68|C2|Silicon has empty 3d orbitals that can take the lone pair of water. Carbon has none, so CCl₄ does not react.
+kp17.69|C1|Larger molecules attract each other more. Cyclopropane and cyclobutane are gases at room temperature, and cycloalkanes do not dissolve in water.
+kp17.70|C2|C₂H₅ pushes electrons to the oxygen of the ethoxide ion. In phenoxide the charge is spread over the ring.
+kp17.71|R1|From long to short waves: radio, microwave, infrared, visible, ultraviolet.
+kp17.72|R1|The enzymes for copying start only at this place. An antibiotic resistance gene only helps to find the right cells.
+kp17.73|C1|A grasshopper eats grass, so it is a primary consumer. The producers make their own food.
+kp17.74|C1|Different enzymes leave different sticky ends that do not pair, so the ligase has nothing to join.
+kp17.75|A2|t = √(2h/g), and g is six times smaller, so the time is √6 times longer.
+kp17.76|A2|E = mg/q = 0.50 × 10⁻⁶ × 9.8 ÷ 10⁻¹² = 4.9 × 10⁶ N C⁻¹.
+kp17.77|A2|Both lamps need 0.25 A (60/240 and 2.5/10), and their voltages add up to 250 V.
+kp17.78|C1|"Learn" is followed by "to" and the first form, and "make use of" is the right phrase.
+kp17.79|R2|Iron(III) with thiocyanate gives this deep red ion. It is also the test for Fe³⁺.
+kp17.81|C2|Both ions carry two charges, and O²⁻ is small. In the others at least one ion has a single charge.
+kp17.82|R1|"Sarx" means flesh. The sarcolemma carries the impulse along the muscle fibre.
+kp17.83|R2|Calcitonin lowers the calcium in the blood. Our textbook says that without it calcium can settle in the kidneys as stones.
+kp17.85|C1|The phage had brought a gene over from its last host. In transformation the bacterium takes up free DNA.
+kp17.86|R1|Reverse transcriptase makes DNA from RNA. HIV brings this enzyme with it.
+kp17.87|C1|The destruction of the immune system is the cause, and the opportunistic diseases are its results.
+kp17.88|A3|A is 276 or 284 Hz. Wax lowers its frequency, and the beats become fewer, so A was above 280: 284 Hz.
+kp17.89|R1|Bats and hospital scanners use them. "Supersonic" describes a speed above that of sound.
+kp17.90|R1|n = tan θₚ. For glass the angle is about 57°.
+kp17.91|C2|After "told" in the past, "is" becomes "was" and the offer becomes "asked".
+kp17.93|R2|Glass is made from silica, and boric acid, alumina or phosphorus pentoxide are added for special kinds.
+kp17.94|R1|Si + 2Cl₂ → SiCl₄, a liquid that boils at 58 °C and fumes in moist air.
+kp17.95|C1|The large Na⁺ ion with one charge hardly pulls at the carbonate ion. Li₂CO₃ breaks up on heating, and nitrates do too.
+kp17.96|C1|More CO₂ warms the earth. Ice on land melts and sea water expands.
+kp17.97|R2|The textbook figure is 114 kcal per mole of CO₂. The unit is kilocalories, not calories.
+kp17.98|R2|It holds only a part of the germ, such as the surface protein of hepatitis B, so there is little that could do harm.
+kp17.99|R1|A wound-up watch spring stores energy because its shape has been changed.
+kp17.100|A2|½kx² = ½k(x₀² − x²) gives x = x₀/√2.
+kp17.101|A1|tan θ = 1/√3, so θ = 30°.
+kp17.102|C1|The amino group gives electrons to the ring. Br, CHO and NO₂ slow the reaction down.
+kp17.104|R1|They split water and set oxygen free more than two billion years ago.
+kp17.105|C2|With oxygen a cell can gain far more energy from food. Bacteria that could do this became mitochondria.
+kp17.106|R1|A cilium is about 5–10 μm long, a flagellum up to 200 μm. A pellicle is a covering, not an organ of movement.
+kp17.108|C1|Only transverse waves can be polarised. Ultrasonic waves are longitudinal.
+kp17.109|C2|The speed falls in glass and the frequency stays, so the wavelength gets shorter.
+kp17.110|R3|What is untenable cannot be defended or upheld.
+kp17.111|R1|All of these break the weak bonds that hold the chain in shape. A boiled egg is an example.
+kp17.112|A2|Each ion loses CO₂, and two propyl groups join: 2 × 3 = 6 carbon atoms, hexane.
+kp17.113|R1|Chlorine water is pale yellow (with a touch of green). It holds HCl and HOCl.
+kp17.114|R2|Two hyphae join, but the nuclei stay apart for a long time, so each cell has two nuclei.
+kp17.115|R1|The spore of a moss grows into this green thread, and buds on it become the leafy plants.
+kp17.116|R1|Dead Sphagnum packs down to peat, which is dried and burnt. It grows again only very slowly.
+kp17.117|A3|d = 1.25 × 10⁻⁶ m, so n = d/λ = 2.5. Orders 0, ±1 and ±2 can be seen, five images at most. The question should say "maximum".
+kp17.118|C2|Pressure and density grow together, so v = √(γP/ρ) stays the same. Only temperature changes it.
+kp17.119|A2|Each loop is 2 m, so λ = 4 m and f = 20 ÷ 4 = 5 Hz.
+kp17.120|C2|The past simple "did … take" becomes "was … taken", and the helping verb stands before the subject.
+kp17.121|A2|The larger Ka, the stronger the acid: 10⁻⁵ > 10⁻¹⁰ > 10⁻¹⁴ > 10⁻¹⁸.
+kp17.122|C2|Acid halides, anhydrides and amides can all be hydrolysed, the amide slowest and with heat and acid.
+kp17.123|C1|In alcohol KOH takes away HBr, and an alkene forms.
+kp17.124|R1|P₄ + 5O₂ → P₄O₁₀, a white smoke. With little air P₄O₆ also forms.
+kp17.125|R1|Six orbitals (two d, one s, three p) point to the corners of an octahedron.
+kp17.126|C2|In CH₃–CH=CH–CH₂–C≡CH the CH₃ and CH₂ are sp³, the double-bonded carbons sp² and the triple-bonded ones sp.
+kp17.127|R1|The SEM scans the surface with an electron beam. The TEM gives a flat picture of a thin slice.
+kp17.128|R1|Animal cells and lower plants have centrioles, and higher plants have none.
+kp17.129|C1|All bonds between the carbon atoms are single, so each carbon already holds as much hydrogen as it can.
+kp17.130|A2|½kx² = ½ × ½kA² gives x = ±A/√2.
+kp17.131|A2|PE is (½)² = 1/4 of the total, so KE is 3/4.
+kp17.132|C1|The squeezing and stretching are too fast for heat to flow. So the pressure must be multiplied by γ.
+kp17.133|R2|Rhizobium lives in the root nodules of legumes and fixes nitrogen. It belongs to the alpha group of proteobacteria.
+kp17.134|R1|Some dinoflagellates such as Gonyaulax make strong nerve poisons that collect in shellfish.
+kp17.136|A2|Momentum before is mv, and after it (M + m)V, so V = mv/(M + m).
+kp17.137|C1|Without a force a body keeps its velocity (Newton's first law).
+kp17.138|R1|We grieve for a person who has died. We may grieve over a loss.
+kp17.139|C2|The higher the charge, the more strongly the atom pulls electrons.
+kp17.140|C1|H₂²⁺ has no electrons at all, so nothing holds the two protons together.
+kp17.141|R2|Anisotropic means different in different directions. Crystals expand differently along their axes.
+kp17.142|R1|Acetabularia is a green alga of a single large cell. Experiments with it showed what the nucleus does.
+kp17.143|A2|Ag₂CrO₄ gives 2Ag⁺ and one CrO₄²⁻, so Ksp = [Ag⁺]²[CrO₄²⁻] with [Ag⁺] = 2.6 × 10⁻⁴.
+kp17.144|R1|Only flowering plants do this: one sperm joins the egg and the other forms the endosperm.
+kp17.145|R1|Kelps are brown algae and can grow longer than 50 m.
+kp17.147|A3|KE = ½Iω² = ½ × ½MR² × v²/R² = ¼Mv², where v is the speed of the rim.
+kp17.148|C1|I = Σmr² depends on the mass, on how it is spread and on the axis, not on how fast the body turns.
+kp17.149|C2|The body and the spring fall together with a = g, so the spring is not stretched.
+kp17.150|C1|The driver leaves his line suddenly to miss something, so he turns sharply.
+kp17.151|A2|Partial pressure is the mole fraction times the total: 0.2 × 50, 0.3 × 50 and 0.5 × 50.
+kp17.152|A2|The displacement is √2 vt in a time of 2t, so v/√2.
+kp17.153|A3|With F₁ + F₂ = 16 and F₂² − F₁² = 8² = 64 it follows that F₂ − F₁ = 4: 6 N and 10 N.
+kp17.154|A2|The time is 6/3 + 6/2 = 5 h for 12 km, so 2.4 km/h.
+kp17.155|R1|Our grammar books pair "though" with "yet", never with "but".
+kp17.156|C2|Tin has the states +2 and +4. Sn³⁺ at once changes into these two.
+kp17.157|C1|Paint, zinc or alloys slow rust down, but nothing stops it for ever.
+kp17.158|C2|Aluminium has only six electrons round it, so it accepts a pair (Lewis acid). It comes out unchanged, so it is a catalyst.
+kp17.159|A1|Each FADH₂ gives 2 ATP by the textbook count, so two give 4.
+kp17.160|R1|There are three alleles, and Iᴬ and Iᴮ both show in group AB.
+kp17.161|A2|Aa × Aa gives 1 AA : 2 Aa : 1 aa, and the aa die, so 1 : 2 : 0 is seen.
+kp17.162|A2|KE = qV = 2e × 20 V = 40 eV.
+kp17.163|A2|V = 10 − (−10) = 20 V, and C = 40/20 = 2 F.
+kp17.164|A2|P = I²R: 2 × (0.05/2.50 = 2%) + 2% = 6%.
+kp17.165|R2|An abridged book is a shortened one. It has nothing to do with bridges.
+kp17.166|C2|The nitrile gives the acid and ammonia, and the ammonia joins with HCl.
+kp17.167|R2|The green manganate ion changes into purple MnO₄⁻ and brown MnO₂. It lasts only in strongly basic solution.
+kp17.168|C2|SO₂ has two resonance structures, and the real molecule lies between them.
+kp17.169|A3|Put the two C=O carbons together: (CH₃)₂C= and =CH–CH₂CH₃ give 2-methylpent-2-ene.
+kp17.171|R2|Arterial blood holds about 20 ml of oxygen in 100 ml, and at rest the tissues take 5 ml.
+kp17.172|R1|It makes the heart beat faster and widens the pupils. The parasympathetic system calms the body again.
+kp17.173|C1|The layer that touches the wall sticks to it. The speed is greatest in the middle.
+kp17.174|A3|Eight times the volume means twice the radius. The terminal velocity goes with r²: 4 × 8 = 32 cm s⁻¹.
+kp17.175|A1|Its period is 2 s, one second for each swing, so its frequency is 0.5 Hz.
+kp17.176|R2|Callous means hardened and without feeling for others.
+kp17.177|C1|Both pairs have the same size of charge and the same distance, so the forces are equal.
+kp17.178|A2|Losing electrons leaves a positive charge: 10¹² × 1.6 × 10⁻¹⁹ C = 0.16 μC.
+kp17.179|C2|A moving charge has both fields, and when it accelerates it also sends out waves, as in an aerial.
+kp17.180|R3|To attenuate is to make thinner or weaker, as germs are for some vaccines.
+kp17.181|A2|By Graham's law √(64/4) = 4, so hydrogen is four times as fast.
+kp17.182|C2|The higher the oxidation state, the more acidic the oxide: CrO is basic, Cr₂O₃ amphoteric and CrO₃ acidic.
+kp17.183|R1|A mercaptan (thiol) is like an alcohol with S in place of O.
+kp17.184|C1|Grey lies between black and white, so neither allele is fully dominant.
+kp17.185|C1|The object of the sentence stands in the plural: passengers are forbidden.
+kp17.186|C1|The complex gives an H⁺ to a water molecule. This is why such solutions are acidic.
+kp17.188|C2|Each of these has photons that can lift electrons to a higher level, so none fits "cannot".
+kp17.190|R2|Thylakoids are flat discs in ordered stacks (grana), not a maze.
+kp17.191|R2|gag, pol and env code for the core proteins, the enzymes and the envelope. The others, such as rev and vpu, are helper genes.
+kp17.192|C1|There is no air between the moon and the earth, so sound cannot travel.
+kp17.193|R1|Plants need these in large amounts. Cu and Mn are micronutrients.
+kp17.194|R1|Sphenopsida are horsetails, and club mosses are Lycopsida.
+kp17.195|A2|Δp = 2 × 2 × 100 = 400 N s, and t = 400 ÷ (2 × 10⁴) = 1/50 s.
+kp17.197|A2|P = mgh/t: (4/5) ÷ (5/4) = 16/25.
+kp17.198|R2|A thrifty person is careful with money.
+kp17.199|A2|10.0 dm³ = 10 000 cm³. The part is 50/10 000, and times 10⁹ this gives ppb.
+kp17.200|R2|Nickel is used for adding hydrogen, and iron made from its oxide for the Haber process.

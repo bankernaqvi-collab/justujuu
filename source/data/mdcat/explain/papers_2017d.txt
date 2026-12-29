@@ -1,0 +1,192 @@
+pu17r.1|R1|Nyctalopia is night blindness. Vitamin A is needed for rhodopsin, the pigment of the rods. Pellagra comes from a lack of niacin, so the key of our copy was wrong.
+pu17r.2|R1|Air has about 78% nitrogen, 21% oxygen and 0.04% carbon dioxide.
+pu17r.3|C1|This idea came from Lamarck. Darwin's theory rests on overproduction, variation, struggle for existence and natural selection.
+pu17r.4|R1|Lysosomes hold digesting enzymes. The process is called autophagy.
+pu17r.5|R1|Oryza sativa is rice, Zea mays maize and Gossypium hirsutum cotton.
+pu17r.7|C1|In group AB both the A and the B antigen show. Albinism is recessive, and colour blindness and haemophilia are recessive and X-linked.
+pu17r.8|R1|The stomach digests protein with pepsin and acid. Food is absorbed in the small intestine and water mostly in the large one.
+pu17r.10|R1|This is true for plants. Bacteria have peptidoglycan and fungi chitin.
+pu17r.11|R1|Bacteria have no nuclear membrane. Amoeba, Paramecium and yeast are eukaryotes.
+pu17r.13|C1|A hypothesis must rest on observation and must be open to a test that could prove it wrong. Feelings have no place in it.
+pu17r.14|C1|It starts from a hypothesis, has a control and gives the same result when repeated.
+pu17r.15|R1|The nucleus holds the DNA, whose instructions run the cell.
+pu17r.16|R1|It receives proteins from the ER, changes them, packs them into vesicles and sends them off.
+pu17r.17|R1|Mitochondria make most of the ATP of a cell.
+pu17r.18|R1|Ribosomes join amino acids in the order given by the mRNA. The key of our copy, photosynthesis, belongs to the chloroplast.
+pu17r.20|R1|The large vacuole of a plant cell stores water, salts and sugars and keeps the cell firm.
+pu17r.21|R1|Its thylakoids catch the light and its stroma makes sugar.
+pu17r.22|R2|Pox viruses are large and have double-stranded DNA. HIV, paramyxoviruses and the tobacco mosaic virus have RNA.
+pu17r.23|C1|A plasmid is a small ring of DNA in a bacterium. Capsomeres build the capsid, and lysogenic is a kind of viral life cycle.
+pu17r.24|C1|Cellulose is a carbohydrate made of glucose. Proteins build tissue and enzymes and can also give energy.
+pu17r.25|R1|2H₂O → 4H⁺ + 4e⁻ + O₂. Nitrogen takes no part in it.
+pu17r.26|R2|This is the value for one mole of ATP that becomes ADP: 7.3 kcal or about 31 kJ. A single molecule gives far less.
+pu17r.27|R1|Without vitamin C collagen is weak, so gums bleed and wounds heal slowly.
+pu17r.28|R1|It takes back water and salts, and the rest becomes firm.
+pu17r.29|R1|The hypothalamus works like a thermostat and starts sweating or shivering.
+pu17r.30|R1|Insulin lowers the blood sugar and glucagon raises it.
+pu17r.31|R1|It comes from the anterior pituitary. Thyroxine comes from the thyroid, insulin from the pancreas and adrenaline from the adrenal medulla.
+pu17r.32|R1|Their haemoglobin carries oxygen. Dissolved food travels in the plasma.
+pu17r.33|R1|Some white cells eat germs and others make antibodies.
+pu17r.34|R1|Platelets form a plug and release substances that start clotting.
+pu17r.35|R1|With light, chlorophyll, CO₂ and water plants make sugar.
+pu17r.36|R1|The vapour leaves mostly through the stomata.
+pu17r.37|R1|The energy of glucose is stored in ATP.
+pu17r.38|R1|Enzymes break large molecules into small ones that can be absorbed.
+pu17r.39|R1|Water moves through the membranes of the root hairs towards the lower water potential.
+pu17r.40|C1|Water lost by the leaves pulls up the whole column in the xylem (transpiration pull).
+pu17r.41|R1|The pollen grains form in the pollen sacs of the anther.
+pu17r.42|R1|The sticky stigma at the top of the style catches the pollen.
+pu17r.43|R1|The result is a zygote with two sets of chromosomes.
+pu17r.44|R1|Wind, insects or water carry the pollen. Fertilisation comes later.
+pu17r.45|C1|The antigen fits at the tips of the two arms of the Y, regions 1 and 2. The question means an antibody, not an antibiotic.
+pu17r.48|R1|If a lysosome bursts, its enzymes digest the cell.
+pu17r.49|R1|The Krebs cycle and the electron transport chain are there.
+pu17r.50|R1|Meiosis halves the number of chromosomes, so the zygote gets the full number again.
+pu17r.51|R1|A body cell has 23 pairs: 44 autosomes and 2 sex chromosomes.
+pu17r.52|R1|An egg or a sperm has 22 autosomes and one sex chromosome.
+pu17r.53|R1|Each strand serves as a pattern for a new one.
+pu17r.54|R1|RNA polymerase copies one strand of the gene into RNA. Translation makes protein from this.
+pu17r.55|R1|The clavicle and the scapula form the pectoral girdle.
+pu17r.56|R1|It has the two girdles and the limbs. Skull, spine, ribs and sternum are the axial skeleton.
+pu17r.57|R1|The first is the atlas, which carries the skull. The axis lets it turn from side to side.
+pu17r.58|C2|The I band has only thin filaments. The A band is as long as the thick filaments, so the key of our copy was wrong.
+pu17r.59|R1|Effectors are muscles and glands. Receptors only notice the stimulus.
+pu17r.60|R1|It lets the two halves of the brain exchange messages. The corpus luteum is in the ovary.
+pu17r.61|R1|The midbrain controls, for example, the narrowing of the pupil in bright light.
+pu17r.62|R1|They are the dura mater, the arachnoid and the pia mater.
+pu17r.63|C2|Cortisol raises the blood sugar, as glucagon does. Insulin lowers it.
+pu17r.64|R2|Too little thyroxine in a child stops the growth of body and mind. Goitre is mostly due to a lack of iodine, and Graves' disease to too much hormone.
+pu17r.65|R1|In the male LH makes the interstitial (Leydig) cells of the testis produce testosterone.
+pu17r.66|R1|Glucose then stays in the blood and passes into the urine. Diabetes insipidus is a lack of ADH.
+pu17r.67|R1|It holds back FSH and LH. Contraceptive pills use this.
+pu17r.68|R1|The surge of LH at about day 14 sets the egg free. FSH makes the follicle grow.
+pu17r.69|R1|The cervix is the neck of the uterus.
+pu17r.70|C1|Meiosis belongs to the making of eggs (oogenesis), which is the female gametogenesis.
+pu17r.71|R1|EcoRI comes from Escherichia coli and cuts at GAATTC.
+pu17r.72|R1|The enzyme reads a DNA strand and adds matching nucleotides.
+pu17r.73|R1|Taq polymerase comes from this bacterium of hot springs.
+pu17r.74|R2|Micropropagation grows many tiny plants from bits of tissue in little space. PCR copies DNA, not plants, so the key of our copy was wrong.
+pu17r.75|R1|This enzyme writes DNA from RNA, and the product is called cDNA.
+pu17r.76|R1|Drift is strongest in small populations.
+pu17r.77|R1|The arm of man and the wing of a bat are examples.
+pu17r.78|R1|He thought that the giraffe's neck grew by use and was passed on in that length.
+pu17r.79|C1|Where living things were before, as on a burnt field, soil and seeds are left, so recovery is quick.
+pu17r.81|R1|Meselson and Stahl proved it with heavy nitrogen.
+pu17r.82|R1|From the RNA the ribosome then makes the protein (translation).
+pu17r.83|R1|A new nucleotide can only join the free 3′ end.
+pu17r.84|R1|The male has one X and no partner for it (XO), and the female has XX.
+pu17r.85|R1|The Bombay phenotype is only one example of this.
+pu17r.86|C1|Both alleles show side by side, as in blood group AB. A mixture would be incomplete dominance.
+pu17r.88|R1|Woman is XX and man XY.
+pu17r.90|A2|CH₄ + 2O₂ → CO₂ + 2H₂O: 8 g is 0.5 mol of CH₄ and gives 1 mol of water, 18 g.
+pu17r.91|R1|This is Avogadro's number.
+pu17r.92|A2|CH₂Cl has a mass of 49.5, and 99 ÷ 49.5 = 2, so C₂H₄Cl₂.
+pu17r.93|R1|With pressure in atm and volume in dm³ R is 0.0821. In SI units it is 8.314 J K⁻¹ mol⁻¹.
+pu17r.94|R2|In this form for one mole, b is the volume that the molecules of one mole keep closed to others, about four times their own volume.
+pu17r.95|C1|Hydrogen bonds hold the molecules in open rings with empty spaces, so ice floats.
+pu17r.96|R1|A p orbital has two lobes on opposite sides of the nucleus.
+pu17r.97|R1|Two parallel p orbitals overlap above and below the line between the nuclei.
+pu17r.98|R1|Boron has three bonding pairs and no lone pair: a flat triangle.
+pu17r.99|R3|This is the tabulated value, used in our textbook's example of the Born–Haber type of cycle.
+pu17r.100|R1|These are the standard conditions for heats of reaction.
+pu17r.101|R1|Hydrogen and oxygen give electricity in a fuel cell, and the only product is water.
+pu17r.102|R1|The impure copper dissolves at the anode, and pure copper settles on the cathode.
+pu17r.103|A3|Ksp = 4s³, so s = ∛(6.5 × 10⁻⁶ ÷ 4) = 1.17 × 10⁻² mol dm⁻³.
+pu17r.104|A1|Rate = k[A], so k = mol dm⁻³ s⁻¹ ÷ mol dm⁻³ = s⁻¹.
+pu17r.105|R1|If this concentration doubles, the rate doubles too.
+pu17r.106|R1|¹²C and ¹⁴C are examples. Isobars have the same mass number.
+pu17r.107|C1|In larger atoms the outer electrons are farther away, so the metallic bond is weaker.
+pu17r.108|C1|More protons pull the same shell closer.
+pu17r.109|C1|Beryllium is the smallest and holds its electrons most firmly. It does not even react with steam.
+pu17r.110|R1|Manganese goes from +2 to +7.
+pu17r.111|R1|Six cyanide ions surround the iron. The potassium ions stand outside.
+pu17r.112|R1|Argon does not react with the hot tungsten, and it is cheap.
+pu17r.113|R1|It speeds up the change of SO₂ to SO₃.
+pu17r.114|R1|Lower would be too slow, and higher would push the balance back.
+pu17r.115|R2|Nitrogen is needed for proteins and chlorophyll, so roots and leaves grow. Phosphorus helps early growth and potassium the making of starch.
+pu17r.116|C2|In both, each carbon of the double bond holds two different groups. In 2,3-dimethylpropene one carbon has two hydrogens.
+pu17r.117|R1|It is a ring of carbon that behaves like an open chain. A heterocyclic ring has another element in it.
+pu17r.118|R2|The catalyst of silica and alumina lets it work at a lower temperature and pressure than thermal cracking.
+pu17r.119|R2|The OH group makes the ring very active, so nitro groups enter at places 2 and 4. With hot concentrated acid even picric acid forms.
+pu17r.120|R1|AlCl₃ or FeBr₃ accepts a halide ion and makes the attacking Cl⁺ or Br⁺.
+pu17r.121|C2|The C=O group takes electrons from the ring by resonance. The amino groups give electrons.
+pu17r.122|R2|Long alkanes burnt slowly with a catalyst give fatty acids, which are used for soap. Alcohol and aldehyde are steps on the way.
+pu17r.123|R1|The halide leaves first, and the carbocation is then attacked.
+pu17r.124|C1|Their carbon is least crowded, so the nucleophile can come in from behind.
+pu17r.125|R1|OH⁻ has lone pairs to give. H⁺ and Ca²⁺ are poor in electrons.
+pu17r.126|R1|It takes HX away from the alkyl halide, and an alkene forms.
+pu17r.127|R1|PCl₅ replaces the OH of the acid by Cl and gives ethanoyl chloride.
+pu17r.129|C2|The negative charge of phenoxide is spread over the ring, so H⁺ leaves more easily.
+pu17r.130|R1|C₆H₅ONa + HCl → C₆H₅OH + NaCl. The stronger acid sets the weaker one free.
+pu17r.131|R1|It gives hydride ions to the C=O carbon. LiAlH₄ would work too.
+pu17r.132|R1|The orange solid shows the C=O group. Tollens' and Benedict's reagents react only with aldehydes.
+pu17r.133|R1|An aldehyde gives a red solid of Cu₂O, and a ketone gives nothing.
+pu17r.134|R1|It needs a CH₃–CO– group. In 3-hexanol and propanal it is missing.
+pu17r.135|R1|–COOH has a C=O and an OH on the same carbon atom.
+pu17r.136|R1|RC≡N first becomes the amide and then the acid and ammonia.
+pu17r.137|R2|Tests with heavy oxygen show that the alcohol keeps its oxygen and loses only H. The acid loses OH.
+pu17r.138|R1|2-Propanol is a secondary alcohol and gives propanone.
+pu17r.140|R1|Alanine is 2-aminopropanoic acid: its side chain is CH₃.
+pu17r.141|R1|CH₂=CHCl. The double bond opens and the units join.
+pu17r.142|R1|The double bond of styrene opens. Polyester and nylon form by condensation and lose water.
+pu17r.143|R1|A phosphate group is joined to the protein, as in casein of milk.
+pu17r.144|R1|They come from SO₂ and the oxides of nitrogen.
+pu17r.145|R1|The light splits the halogen molecule into free atoms.
+pu17r.147|A2|½ × stress × strain = ½ × F × F/Y = F²/2Y.
+pu17r.148|R1|It is a property of the material and falls when it gets hot. Thickness does not matter.
+pu17r.149|A3|The pair gives 4 + 4 = 8 μF. 1/C = 1/2 + 1/8 + 1/2 = 9/8, so C = 8/9 μF.
+pu17r.150|A2|Two halves of 2 Ω each are in parallel: 1 Ω. In our copy the letter W stood for Ω.
+pu17r.151|R1|These are the units of plane and solid angle. Since 1995 they count as derived units.
+pu17r.152|C2|In the middle all colours meet and give white. Blue has the shorter wavelength, so its fringes lie closer.
+pu17r.153|A2|T = 2π√(x/g) = 2π√(0.098/9.8) = 2π/10 s.
+pu17r.154|C2|The velocity is greatest in the middle and the acceleration at the end, a quarter of a period apart.
+pu17r.155|R1|½m⟨v²⟩ = (3/2)kT gives this.
+pu17r.156|C1|No heat flows, so all the work done on the gas goes into its internal energy.
+pu17r.157|A2|ΔU = −100 + 400 = +300 J.
+pu17r.158|C1|F = BIL sin θ, and sin 0° = 0.
+pu17r.159|R3|The highest photon energy is that of an electron that loses everything in one stop. This is the edge of the continuous spectrum.
+pu17r.160|R2|A jump from L to K happens most often, so the Kα line is the strongest.
+pu17r.161|A2|100 → 50 → 25 is two half-lives: 3200 years.
+pu17r.162|A2|Two α take away 8 from A and 4 from Z, and one β adds 1 to Z: 172 and 69.
+pu17r.163|A2|The errors are 0.6 and 0.4, together 1.0 in 10 Ω: 10%.
+pu17r.164|C1|The displacement is the shortest way, so it is never larger than the distance.
+pu17r.165|C2|Each graph is a straight line, so its slope does not change. For the level line the acceleration is constantly zero.
+pu17r.166|A1|2π in 60 minutes is π/30 rad per minute.
+pu17r.167|C2|The torque is Fd cos q, so a small angle to the perpendicular gives the most.
+pu17r.168|C1|The speed does not change, so there is no tangential part. The direction changes all the time.
+pu17r.170|R1|W = Fd cos θ, and cos 0° = 1 is the greatest value.
+pu17r.171|A2|10 × 1 − 10 × 1 + 10 × 1 = 10 J.
+pu17r.172|C2|In one oscillation the body passes the middle twice, so the kinetic energy peaks twice.
+pu17r.173|A2|f′ = f v/(v − v/3) = 100 × 3/2 = 150 Hz.
+pu17r.174|A3|The frequencies are 5, 7 and 9 times 85 Hz. Only odd multiples mean a closed pipe. Its length is v/(4 × 85), which is 1 m for v = 340 m/s (with the printed 300 m/s only 0.88 m).
+pu17r.175|C2|The induced current works against the approach (Lenz's law), so the ring is pushed away.
+pu17r.176|R1|Faraday: ε = −N ΔΦ/Δt.
+pu17r.177|C1|Between parallel plates the field is the same everywhere, and so is F = qE.
+pu17r.178|C2|Then the wires cut the field lines at right angles, and the flux changes fastest although it is zero.
+pu17r.179|C1|F = kq₁q₂/r² is positive for equal signs. A minus sign means attraction.
+pu17r.181|R1|Without a current there is no voltage drop inside the source, so the terminal voltage equals the emf.
+pu17r.182|C2|B = μ₀nI depends on the turns per metre, and this is the same in both pieces.
+pu17r.183|C1|The proton moves along the field, so the angle is 0° and F = qvB sin 0° = 0.
+pu17r.184|A2|p = √(2mE), and λ = h/p.
+pu17r.187|R1|The α particle is slow and has two charges, so it knocks out most electrons.
+pu17r.188|R1|The output has the same sign as the input. At the inverting input it would be turned by 180°.
+pu17r.189|C2|All three statements are true: holes are the majority in p-type, the region gets thinner in forward bias, and leakage is carried by the minority carriers.
+pu17r.191|R2|Indolence is laziness, so nothing moves: static.
+pu17r.192|R3|Latent means hidden inside and not yet shown. It is the only choice that can describe enthusiasm.
+pu17r.193|R2|To relegate something is to move it to a less important place.
+pu17r.194|R2|To procure is to get something with some effort.
+pu17r.195|C1|"As … as" needs the simple form: "almost as young as".
+pu17r.196|C3|After "only" at the beginning the order changes: "Only twice did my father stop".
+pu17r.197|C1|The verb is "lean": the tree leaned against something.
+pu17r.198|C1|In a question inside another sentence the subject comes first: "how it is".
+pu17r.199|C1|The phrase is "no longer".
+pu17r.200|C1|One is entitled "to" something.
+pu17r.201|C2|"Your" shows ownership, "conscience" is the inner voice, and a "cheque" is a paper for the bank.
+pu17r.202|C3|The key's sentence is the only one with "no post of" and a verb that fits "they". "Never had had" would be better after "had no post".
+pu17r.203|R2|We are drenched in or with something. The sentence comes from the textbook, which has "in".
+pu17r.204|C2|"To" is a preposition here, so both verbs take -ing: fishing and making.
+pu17r.205|R1|We stuff something "with" things.
+pu17r.206|C1|"Sat" is the past of sit, "remained" of remain, and "quiet" means silent. "Quite" means fairly.
+pu17r.207|C1|One raises a thing "to" one's face.
+pu17r.208|C1|Rings come "off" fingers, and it is "five times a day".
+pu17r.209|C2|"Much" goes with the comparative "happier", and it is fun "for" me.

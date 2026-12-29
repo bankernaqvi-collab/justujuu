@@ -614,5 +614,110 @@
    "",
    ""
   ]
+ ],
+ "sindh-2017": [
+  [
+   "Biology",
+   1,
+   "The following sequence of events occurs at the neuromuscular junction. nerve impulse → release of V → end plate potential → W produced in muscle fibre → X released from sarcoplasmic reticulum → formation of Y → muscle contraction Which one of the following shows the correct sequence from V - Y? [Table - columns: V | W | X | Y]",
+   [
+    "acetylcholine | action potential | calcium ions | actomyosin",
+    "acetylcholine | action potential | actomyosin | calcium ions",
+    "actomyosin | acetylcholine | calcium ions | action potential",
+    "calcium ions | action potential | acetylcholine | actomyosin",
+    "calcium ions | actomyosin | acetylcholine | action potential"
+   ],
+   0,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   32,
+   "What would be the product of the below reaction? [Figure: CH3CH2CH2COOH --SOCl2--> ?]",
+   [
+    "CH3CH2CH2CO-OCl",
+    "ClCH=CHCH2COOH",
+    "CH3CH(Cl)CH2COOH",
+    "CH3CH2CH2COCl"
+   ],
+   3,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   43,
+   "The molecular structure of a hydrocarbon is shown below. [Figure: displayed structure of n-butane, CH3-CH2-CH2-CH3.] Which structure is an isomer of this hydrocarbon?",
+   [
+    "[Figure: displayed structure of 2-methylbutane]",
+    "[Figure: displayed structure of 2-methylpropane (isobutane)]",
+    "[Figure: displayed structure of n-pentane]",
+    "[Figure: displayed structure of 2-methylprop-1-ene]"
+   ],
+   1,
+   "",
+   ""
+  ],
+  [
+   "Physics",
+   90,
+   "Charges of +2 μC and -2 μC are situated at points P and Q respectively, as shown below. X is midway between P and Q. [Figure: +2 μC at P, -2 μC at Q, X midway on the dotted line.] Which of the following correctly describes the electric field and the electric potential at point X? [Table - columns: Electric field | Electric potential]",
+   [
+    "Towards Q | zero",
+    "Towards Q | negative",
+    "Towards P | zero",
+    "Towards P | positive"
+   ],
+   0,
+   "",
+   ""
+  ]
+ ],
+ "balochistan-2017": [
+  [
+   "Physics",
+   37,
+   "The circuit diagram shows a network of resistors each of resistance R. What is the effective resistance between the points X and Y? [circuit diagram: network of resistors of resistance R between points X and Y]",
+   [
+    "2R/7",
+    "R/2",
+    "5R/8",
+    "2R/3",
+    "3R/4"
+   ],
+   2,
+   "",
+   ""
+  ],
+  [
+   "Physics",
+   38,
+   "A row of 25 decorative lights, connected in series, is connected to a main transformer. When the supply is switched on, the lights do not work. The owner uses a voltmeter to test the circuit. When the voltmeter is connected across the third bulb in the row, a reading of zero is obtained. Which of the following cannot be the only fault in the circuit?",
+   [
+    "The filament of one of the other bulbs has broken",
+    "The filament of the third bulb has broken.",
+    "The fuse in the mains transformer has blown.",
+    "There is a break in the wire from the supply to the transformer."
+   ],
+   1,
+   "",
+   ""
+  ],
+  [
+   "Physics",
+   39,
+   "A fixed mass of gas in a thermally insulated container is compressed. After compression, the temperature of the gas will have:",
+   [
+    "Fallen, since more molecules bombarded the container and so they must be moving slower",
+    "Fallen, since more molecules collide more frequently with one another and so their average speed is lower",
+    "Remained constant if the compression is very slow",
+    "Risen, since doing work on the gas increases the kinetic energy of the molecules.",
+    "Risen, since there are more intermolecular collisions and so more heat is produced by them"
+   ],
+   3,
+   "",
+   ""
+  ]
  ]
 }

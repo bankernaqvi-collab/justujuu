@@ -153,7 +153,7 @@
 7¦A3¦A projectile is thrown at 40 m s⁻¹ at 30° (g = 10 m s⁻²). Its time of flight is¦4 s¦2 s¦8 s¦6.9 s¦T = 2v sin θ/g = 2 × 40 × 0.5 ÷ 10.
 7¦A3¦A 0.5 kg ball falls 5 m and sinks 0.1 m into sand (g = 10 m s⁻²). The mean force of the sand is about¦255 N¦25 N¦50 N¦125 N¦Energy: mg × 5.1 = F × 0.1, so F = 25.5 ÷ 0.1.
 7¦A3¦A solid disc and a ring of equal mass and radius roll down the same slope from rest. At the bottom¦the disc arrives first¦the ring arrives first¦both arrive together¦neither turns¦The ring has the larger moment of inertia, so more of its energy goes into turning.
-7¦A3¦Water stands 5 m above a small hole in a tank (g = 10 m s⁻²). It leaves the hole at¦10 m s⁻¹¦5 m s⁻¹¦50 m s⁻¹¦100 m s⁻¹¦Torricelli: √(2gh) = √100.
+7¦A3¦Water stands 5 m above a small hole in a tank (g = 10 m s⁻²). It leaves the hole at¦10 m s⁻¹¦5 m s⁻¹¦50 m s⁻¹¦100 m s⁻¹¦By Torricelli’s theorem v = √(2gh) = √100 = 10 m s⁻¹.
 7¦A3¦A body in simple harmonic motion has its greatest speed 2 m s⁻¹. At half its amplitude the speed is about¦1.73 m s⁻¹¦1 m s⁻¹¦0.5 m s⁻¹¦1.41 m s⁻¹¦v = ω√(A² − A²/4) = 0.866 × 2.
 7¦A3¦A source of 600 Hz moves towards a listener at 20 m s⁻¹. With sound at 320 m s⁻¹ he hears¦640 Hz¦565 Hz¦620 Hz¦637.5 Hz¦600 × 320 ÷ (320 − 20) = 640 Hz.
 7¦A3¦Two moles of an ideal gas expand at a constant pressure and get 10 K warmer (R = 8.3 J mol⁻¹ K⁻¹). The work done is¦166 J¦83 J¦415 J¦249 J¦W = PΔV = nRΔT = 2 × 8.3 × 10.

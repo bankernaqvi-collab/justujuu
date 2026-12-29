@@ -201,6 +201,11 @@ _T = [(re.compile(r'(?<![\w-])' + re.escape(a) + r'(?!\w)', re.I), b) for a, b i
 
 
 NOTE = {
+ 'punjab-2017-retake': 'The key of our copy was often wrong in Biology, so on 29 December 2026 we worked out every answer again. Many of the first 54 questions are simpler than UHS questions usually are, and we could not confirm that they were in the real test.',
+ 'sindh-2018': 'Sindh and Balochistan used the same paper in 2018, with its parts in another order. We compared both copies question by question and corrected slips of one from the other.',
+ 'balochistan-2018': 'Balochistan and Sindh used the same paper in 2018, with its parts in another order. We compared both copies question by question and corrected slips of one from the other.',
+ 'sindh-2017': 'Sindh and Balochistan used the same paper in 2017, with its parts in another order. We compared both copies question by question and corrected slips of one from the other.',
+ 'balochistan-2017': 'Balochistan and Sindh used the same paper in 2017, with its parts in another order. We compared both copies question by question and corrected slips of one from the other.',
  'sindh-2019': 'Sindh and Balochistan used the same paper in 2019, with its parts in another order. We compared both copies question by question; slips in this one were corrected from the Balochistan copy, which carries the official key.',
  'balochistan-2019': 'Balochistan and Sindh used the same paper in 2019, with its parts in another order. We compared both copies question by question.',
  'punjab-2020': 'This is the national MDCAT of 29 November 2020. We hold three copies of it, and they agree question by question. Questions 93 to 101 were missing in this copy and come from the others; the unclear start of questions 36 and 120 was read from them too.',
@@ -211,7 +216,7 @@ NOTE = {
 
 
 # Papers whose every question carries an explanation: qa_check.py stops the build if one of them loses it. Add a paper here when its last explanation is written.
-EXPLAINED = ['punjab-2026', 'punjab-2025', 'sindh-2026', 'sindh-2025', 'kp-2026', 'kp-2025', 'balochistan-2026', 'balochistan-2025', 'islamabad-2026', 'islamabad-2025', 'nums-2026', 'nums-2025', 'punjab-2024', 'kp-2024', 'balochistan-2024', 'islamabad-2024', 'sindh-2024-first', 'sindh-2024-retake', 'nums-2024', 'sindh-2023', 'punjab-2023', 'kp-2023', 'kp-2023-retake', 'balochistan-2023', 'islamabad-2023', 'nums-2023', 'punjab-2022', 'sindh-2022', 'kp-2022', 'balochistan-2022', 'islamabad-2022', 'nums-2022', 'nums-2021', 'nums-2020', 'national-2020', 'punjab-2020', 'sindh-2020', 'punjab-2019', 'sindh-2019', 'kp-2019', 'balochistan-2019']
+EXPLAINED = ['kp-2017', 'punjab-2017-retake', 'punjab-2018', 'sindh-2018', 'balochistan-2018', 'punjab-2017', 'sindh-2017', 'balochistan-2017', 'punjab-2026', 'punjab-2025', 'sindh-2026', 'sindh-2025', 'kp-2026', 'kp-2025', 'balochistan-2026', 'balochistan-2025', 'islamabad-2026', 'islamabad-2025', 'nums-2026', 'nums-2025', 'punjab-2024', 'kp-2024', 'balochistan-2024', 'islamabad-2024', 'sindh-2024-first', 'sindh-2024-retake', 'nums-2024', 'sindh-2023', 'punjab-2023', 'kp-2023', 'kp-2023-retake', 'balochistan-2023', 'islamabad-2023', 'nums-2023', 'punjab-2022', 'sindh-2022', 'kp-2022', 'balochistan-2022', 'islamabad-2022', 'nums-2022', 'nums-2021', 'nums-2020', 'national-2020', 'punjab-2020', 'sindh-2020', 'punjab-2019', 'sindh-2019', 'kp-2019', 'balochistan-2019']
 _AD = re.compile(r'\s*(?:Mechanics & Circular Motion Based on|FASTEST WAY|Based on 5-Year|ALSO PREPARING FOR|MDCAT Past Papers Book|See source PDF|\+?92 ?3\d\d ?\d{7}).*$', re.S)
 _JUNK = re.compile(r'not printed|illegible|glyph|not visible|x{5}|-{6}|Solvent Vapour|source scan|courier|for delivery|book name \(|5-Year Topic|combined resources|past papers book|\+?92 ?\d{3} ?\d{7}|\b0?3\d\d[ -]\d{7}\b|[a-z] \d{2,3}\. .{20,}A\) ', re.I)
 
@@ -235,7 +240,7 @@ def paper_faults(PAP):
     return F
 
 
-SHORT = {'kp-2024': 'question 12: only one of its options is printed in our copy', 'punjab-2023': 'questions 1 to 15, 189 and 190 are missing in our copy', 'sindh-2024-first': 'question 184 is missing in our copy', 'sindh-2024-retake': 'our copy has only part of the paper', 'sindh-2022': 'questions 83, 137, 167 and 180 are missing in our copy', 'kp-2023': 'our copy ends at question 132', 'kp-2022': 'question 136 is missing in our copy', 'balochistan-2023': 'questions 48, 144, 166 to 176, 180 and 195 to 197 are missing in our copy', 'balochistan-2022': 'questions 177, 180 and 198 to 200 are missing in our copy', 'islamabad-2023': 'question 90 is missing in our copy', 'islamabad-2022': 'questions 123 and 191 are missing in our copy', 'nums-2023': 'questions 15, 40 and 105 are missing in our copy', 'nums-2022': 'questions 40, 80 and 149 are missing in our copy', 'nums-2021': 'questions 40, 81 and 107 are missing in our copy', 'nums-2020': 'questions 34 and 89 are missing in our copy', 'punjab-2019': 'questions 18, 199 and 200 are missing in our copy', 'kp-2019': 'question 200 is missing in our copy'}      # papers in EXPLAINED that are known to be incomplete: {slug: why}
+SHORT = {'kp-2017': 'questions 107 and 187 are missing in our copy', 'punjab-2017-retake': 'questions 87, 139, 146 and 190 are missing in our copy', 'punjab-2017': 'the Chemistry part (questions 45 to 102) and questions 115 and 214 are missing in our copy', 'kp-2024': 'question 12: only one of its options is printed in our copy', 'punjab-2023': 'questions 1 to 15, 189 and 190 are missing in our copy', 'sindh-2024-first': 'question 184 is missing in our copy', 'sindh-2024-retake': 'our copy has only part of the paper', 'sindh-2022': 'questions 83, 137, 167 and 180 are missing in our copy', 'kp-2023': 'our copy ends at question 132', 'kp-2022': 'question 136 is missing in our copy', 'balochistan-2023': 'questions 48, 144, 166 to 176, 180 and 195 to 197 are missing in our copy', 'balochistan-2022': 'questions 177, 180 and 198 to 200 are missing in our copy', 'islamabad-2023': 'question 90 is missing in our copy', 'islamabad-2022': 'questions 123 and 191 are missing in our copy', 'nums-2023': 'questions 15, 40 and 105 are missing in our copy', 'nums-2022': 'questions 40, 80 and 149 are missing in our copy', 'nums-2021': 'questions 40, 81 and 107 are missing in our copy', 'nums-2020': 'questions 34 and 89 are missing in our copy', 'punjab-2019': 'questions 18, 199 and 200 are missing in our copy', 'kp-2019': 'question 200 is missing in our copy'}      # papers in EXPLAINED that are known to be incomplete: {slug: why}
 
 
 def _typo(s):
@@ -251,6 +256,10 @@ def papers(PAP):
             k, t, x = l.rstrip('\n').split('|', 2); y = k.split('.'); k = (f'{PROV[y[0][:2]]}-20{y[0][2:4]}' + {'': '', 'f': '-first', 'r': '-retake'}[y[0][4:]], int(y[1])); assert k not in EX, k; EX[k] = (t, x)
     A = js('paper_add.json')
     for p in PAP:
+        if p['slug'] == 'punjab-2017' and max(q['n'] for t in p['secs'] for q in t['qs']) < 100:       # our copy counts each subject from 1: back to the numbers of the booklet (Physics 1-44, Chemistry 45-102, English 103-132, Biology 133-220)
+            for t in p['secs']:
+                for q in t['qs']: q['n'] += {'Physics': 0, 'English': 102, 'Biology': 132}[t['name']]
+            p['secs'].sort(key=lambda t: t['qs'][0]['n'])
         for sec, n, t, o, a, sub, nt in A.get(p['slug'], []):          # questions the parser had to leave out, put back by hand
             s = next(x for x in p['secs'] if x['name'].lower() == sec.lower()); assert n not in [q['n'] for q in s['qs']], (p['slug'], n)
             r = {'n': n, 'q': t, 'o': list(o), 'a': a}

@@ -1,0 +1,200 @@
+si18.1|R1|In the log phase every cell divides as fast as it can. In the lag phase the cells only get ready, and in the stationary phase as many die as are formed.
+si18.2|R2|Prions are proteins without any nucleic acid. A virus has nucleic acid and a coat. Mad cow disease is caused by prions.
+si18.3|R1|Autotrophs make food from CO₂ and water with light or chemical energy. Heterotrophs live on food made by others.
+si18.4|R1|Palaeontology studies the remains of ancient life. Archaeology studies the remains of human culture.
+si18.5|R1|Genes are cut, joined and moved into another organism, for example to make insulin in bacteria.
+si18.6|R1|Glycolysis runs in the cytoplasm and needs no oxygen. The Krebs cycle follows in the mitochondrion.
+si18.7|R1|The lengths of repeated DNA pieces differ from person to person, so a drop of blood can point to its owner.
+si18.8|R1|Cyanobacteria have chlorophyll a and split water as plants do. They first filled the air with oxygen.
+si18.9|R1|RNA has ribose. Deoxyribose, with one oxygen atom less, is found in DNA.
+si18.10|R1|The young grow inside the mother and are born alive. Oviparous animals lay eggs.
+si18.11|R1|Proteins are made on ribosomes. The membrane protects, controls the passage and receives signals.
+si18.12|R1|Three bases in a row stand for one amino acid. The sugar and the phosphate are the same all along the strand.
+si18.13|R1|The centromere lies in the middle. In a submetacentric chromosome it is a little away, and in an acrocentric one near the end.
+si18.14|R1|Alzheimer's disease is a slow loss of memory that is mostly seen after 65. The others are infections or a lack of vitamin B₁.
+si18.15|C2|Some bacteria, such as those of tuberculosis and typhoid, live and multiply inside our cells. Leeches live outside the body, and worms in the gut, blood or tissues, not in cells.
+si18.16|R1|Plasmodium is a protozoan carried by the female Anopheles mosquito. Beriberi, rickets and goitre are caused by a lack in the diet.
+si18.17|R1|A bacterium copies its DNA and splits in two. Viruses and viroids are only copied inside a living cell.
+si18.18|C2|Each time the host cell divides, the recombinant DNA is copied with it. Ligase joins DNA and restriction enzymes cut it.
+si18.19|R1|Beriberi comes from a lack of vitamin B₁ (thiamine). It harms nerves and heart.
+si18.20|R1|Quaternary structure means several chains joined into one protein. Haemoglobin has four, each with a haem group.
+si18.21|R1|Taxonomy names organisms and puts them into groups. Linnaeus is called its father.
+si18.22|C1|Atherosclerosis is a disease in which fat narrows the arteries. Phagocytes, complement proteins and cytokines all take part in defence.
+si18.23|R1|It works with white blood cells, antibodies and other proteins.
+si18.24|R1|The Krebs cycle and the electron transport chain are in the mitochondria.
+si18.25|R2|Animals are the living things that we notice most, because they are large, move about and are found everywhere. The two printed copies of this paper differ: one marks Protista, whose members are mostly too small to see.
+si18.26|R1|Man has had a notochord, a hollow nerve cord and pharyngeal pouches as an embryo.
+si18.27|R1|Rubisco joins CO₂ to RuBP in the Calvin cycle. The light reactions only make ATP and NADPH.
+si18.28|R1|Salivary amylase turns starch into maltose. Lysozyme in the saliva kills bacteria.
+si18.29|R1|One glucose gives two pyruvate, two ATP (net) and two NADH.
+si18.30|R1|Malaria is caused by the protozoan Plasmodium. The other four are caused by viruses.
+si18.31|A2|In HNO₃ nitrogen is +5. In NH₂OH it is −1, in N₂H₄ −2 and in NH₃ −3.
+si18.32|C1|The molecules are then far apart and fast, so their size and attraction hardly count.
+si18.33|R1|2,4,6-Trinitrophenol is called picric acid. Its three NO₂ groups make it a strong acid.
+si18.34|C1|The C–F bond is the strongest of the four, so it is the hardest to break.
+si18.35|R1|Vitamin A is needed for the pigment rhodopsin in the eye. Its lack causes night blindness and dry skin.
+si18.36|R1|Coke is what is left when coal is heated without air. In the blast furnace it takes the oxygen from iron ore.
+si18.37|R2|Duralumin has about 95% aluminium, 4% copper and a little magnesium and manganese. It is light and strong, so aircraft are built of it.
+si18.38|A1|The molar mass is 46 + 12 + 48 = 106, so 106 g in 1 dm³ is 1 M. As a base it would be 2 N.
+si18.39|R2|The X-ray frequency of an element depends on its nuclear charge. Moseley published this in 1913, not 1911 as the question says.
+si18.40|C2|An extensive property depends on the amount of matter, as Gibbs free energy does. Density, pressure and temperature stay the same if half is taken away. One copy marks density, which is wrong.
+si18.41|R1|–COOH gives its proton to –NH₂, so the molecule has –COO⁻ and –NH₃⁺.
+si18.42|C1|Cooling favours the side that gives out heat (Le Chatelier). Here this is the formation of NO₂.
+si18.43|A1|Zeros at the beginning do not count: 4, 7, 9 and 3.
+si18.44|R1|OH pushes electrons into the ring and directs to ortho and para. The other three pull electrons out and direct to meta.
+si18.45|R1|Guldberg and Waage stated it in 1864. Active mass means the concentration in mol dm⁻³.
+si18.46|R1|The test needs a CH₃CO– group or CH₃CH(OH)–. Methanol has only one carbon atom.
+si18.47|R1|Each molecule can give two hydrogen atoms and take two with its two lone pairs.
+si18.48|R1|2H₂O → 2H₂ + O₂. Hydrogen forms at the cathode, in twice the volume of oxygen.
+si18.49|C1|A high activation energy means that few collisions succeed. In cars platinum lowers it.
+si18.50|C1|A small ion with the same charge has a stronger field, so it pulls the electron cloud of the anion. Their compounds are therefore partly covalent.
+si18.51|R1|James Chadwick found it in 1932 by firing α particles at beryllium.
+si18.52|R1|Blood is kept between 7.35 and 7.45, mainly by the bicarbonate buffer.
+si18.53|R1|Fehling's solution is reduced by aldehydes but not by simple ketones.
+si18.54|R1|A mixture melts at a lower temperature. This saves fuel and keeps the sodium from boiling off.
+si18.55|R1|Becquerel found it in 1896 with uranium salts. The radiations are α, β and γ.
+si18.56|R1|In –C≡N the triple bond has one σ and two π bonds.
+si18.57|R2|Perspex is poly(methyl methacrylate), a clear plastic also used in place of glass. Bakelite is dark and hard.
+si18.58|C2|The more negative the reduction potential, the more reactive the metal: Na −2.71, Al −1.66, Pb −0.13, Cu +0.34 V.
+si18.59|R1|It is red below pH 3.1 and yellow above 4.4.
+si18.60|A1|They are pentane, 2-methylbutane and 2,2-dimethylpropane.
+si18.61|A1|Q = It = 2 A × 600 s = 1200 C.
+si18.62|C2|By Newton's third law the two forces are equal. The fly suffers more because its mass is tiny, so its acceleration is huge.
+si18.63|R1|hν = Φ + KE. The work function Φ is the least energy that frees an electron.
+si18.64|C1|The two metals expand differently, so the strip bends when it warms and opens the circuit.
+si18.65|R1|The free charges in the moving rod are pushed to its ends: ε = vBL when all are at right angles.
+si18.66|C1|The dielectric weakens the field between the plates, so more charge fits at the same voltage: C = ε_r C₀.
+si18.67|R1|The missing mass Δm has been given out as binding energy, E = Δmc².
+si18.68|R2|Universal Time is based on the rotation of the earth, counted from midnight at Greenwich.
+si18.69|C2|More intense light has more photons, and each can free one electron. A higher frequency only makes the electrons faster.
+si18.70|R1|The diode lets current through in one direction only.
+si18.71|R1|Diffraction is clear when the slit or obstacle is about as large as the wavelength.
+si18.72|R1|T½ = 0.693/λ, and it does not depend on N₀.
+si18.73|R1|Two photons of 0.51 MeV each fly off in opposite directions. Pair production is the reverse.
+si18.74|R1|They are changing electric and magnetic fields and travel through empty space at 3 × 10⁸ m/s.
+si18.75|A2|x = x₀ + vt + ½at² = 5 + 15 × 2 + ½ × 4 × 4 = 43 m.
+si18.76|R1|A trace of phosphorus gives n-type and a trace of boron p-type material.
+si18.77|C2|The torque of a couple is force times the distance between the two lines, wherever the origin is chosen.
+si18.78|R1|Violet is near 400 nm and red near 700 nm.
+si18.79|R1|v = u + at and the other two equations are derived for constant acceleration along a line.
+si18.80|R1|Nuclei with Z above 82 are unstable and give out α, β or γ rays by themselves.
+si18.81|C1|PV is constant at constant temperature (Boyle's law).
+si18.82|R1|In a neutral atom it is also the number of electrons. The mass number counts protons and neutrons.
+si18.83|C1|An emf is induced only while the flux changes.
+si18.84|C1|At the ends the body stops for a moment, so all its energy, ½kx₀², is potential.
+si18.85|C1|R = ρL/A, so a thicker wire has less resistance.
+si18.86|A2|T₁ = 450 K and T₂ = 350 K: 1 − 350/450 = 0.2222.
+si18.87|C1|The line stands upright in the P–V graph, so the volume does not change and no work is done.
+si18.88|R1|Interference and diffraction show waves. The photoelectric and Compton effects show particles.
+si18.89|R1|Heat lost by the hot body equals heat gained by the cold one. The unknown specific heat follows from this in a calorimeter.
+si18.90|C1|A neutron turns into a proton and an electron. Z grows by one and A stays.
+si18.91|C2|Every part is right: "too late to go", "besides" (in addition) and "it's" for "it is".
+si18.92|C1|After "a dozen" the noun is plural: a dozen glasses.
+si18.93|R1|"Would like" is followed by "to" and the first form of the verb.
+si18.94|C2|"Must have been" gives a firm guess about the past from what we see now.
+si18.95|R1|Shabby means worn and not cared for. Untidy comes nearest.
+si18.96|R1|To forbid is not to allow. "Permit" is the opposite.
+si18.97|C1|The passage says it: "tele" is Greek and "vision" comes from Latin.
+si18.98|R1|The passage gives it: "tele" means far, as in telephone, a voice from far away.
+si18.99|R1|Supremacy is the highest position. Inferiority is a lower one.
+si18.100|R1|Patriotism is love of one's country and loyalty to it.
+ba18.11|R1|In the log phase every cell divides as fast as it can. In the lag phase the cells only get ready, and in the stationary phase as many die as are formed.
+ba18.12|R2|Prions are proteins without any nucleic acid. A virus has nucleic acid and a coat. Mad cow disease is caused by prions.
+ba18.13|R1|Autotrophs make food from CO₂ and water with light or chemical energy. Heterotrophs live on food made by others.
+ba18.14|R1|Palaeontology studies the remains of ancient life. Archaeology studies the remains of human culture.
+ba18.15|R1|Genes are cut, joined and moved into another organism, for example to make insulin in bacteria.
+ba18.16|R1|Glycolysis runs in the cytoplasm and needs no oxygen. The Krebs cycle follows in the mitochondrion.
+ba18.17|R1|The lengths of repeated DNA pieces differ from person to person, so a drop of blood can point to its owner.
+ba18.18|R1|Cyanobacteria have chlorophyll a and split water as plants do. They first filled the air with oxygen.
+ba18.19|R1|RNA has ribose. Deoxyribose, with one oxygen atom less, is found in DNA.
+ba18.20|R1|The young grow inside the mother and are born alive. Oviparous animals lay eggs.
+ba18.21|R1|Proteins are made on ribosomes. The membrane protects, controls the passage and receives signals.
+ba18.22|R1|Three bases in a row stand for one amino acid. The sugar and the phosphate are the same all along the strand.
+ba18.23|R1|The centromere lies in the middle. In a submetacentric chromosome it is a little away, and in an acrocentric one near the end.
+ba18.24|R1|Alzheimer's disease is a slow loss of memory that is mostly seen after 65. The others are infections or a lack of vitamin B₁.
+ba18.25|C2|Some bacteria, such as those of tuberculosis and typhoid, live and multiply inside our cells. Leeches live outside the body, and worms in the gut, blood or tissues, not in cells.
+ba18.26|R1|Plasmodium is a protozoan carried by the female Anopheles mosquito. Beriberi, rickets and goitre are caused by a lack in the diet.
+ba18.27|R1|A bacterium copies its DNA and splits in two. Viruses and viroids are only copied inside a living cell.
+ba18.28|C2|Each time the host cell divides, the recombinant DNA is copied with it. Ligase joins DNA and restriction enzymes cut it.
+ba18.29|R1|Beriberi comes from a lack of vitamin B₁ (thiamine). It harms nerves and heart.
+ba18.30|R1|Quaternary structure means several chains joined into one protein. Haemoglobin has four, each with a haem group.
+ba18.31|R1|Taxonomy names organisms and puts them into groups. Linnaeus is called its father.
+ba18.32|C1|Atherosclerosis is a disease in which fat narrows the arteries. Phagocytes, complement proteins and cytokines all take part in defence.
+ba18.33|R1|It works with white blood cells, antibodies and other proteins.
+ba18.34|R1|The Krebs cycle and the electron transport chain are in the mitochondria.
+ba18.35|R2|Animals are the living things that we notice most, because they are large, move about and are found everywhere. The two printed copies of this paper differ: one marks Protista, whose members are mostly too small to see.
+ba18.36|R1|Man has had a notochord, a hollow nerve cord and pharyngeal pouches as an embryo.
+ba18.37|R1|Rubisco joins CO₂ to RuBP in the Calvin cycle. The light reactions only make ATP and NADPH.
+ba18.38|R1|Salivary amylase turns starch into maltose. Lysozyme in the saliva kills bacteria.
+ba18.39|R1|One glucose gives two pyruvate, two ATP (net) and two NADH.
+ba18.40|R1|Malaria is caused by the protozoan Plasmodium. The other four are caused by viruses.
+ba18.71|A2|In HNO₃ nitrogen is +5. In NH₂OH it is −1, in N₂H₄ −2 and in NH₃ −3.
+ba18.72|C1|The molecules are then far apart and fast, so their size and attraction hardly count.
+ba18.73|R1|2,4,6-Trinitrophenol is called picric acid. Its three NO₂ groups make it a strong acid.
+ba18.74|C1|The C–F bond is the strongest of the four, so it is the hardest to break.
+ba18.75|R1|Vitamin A is needed for the pigment rhodopsin in the eye. Its lack causes night blindness and dry skin.
+ba18.76|R1|Coke is what is left when coal is heated without air. In the blast furnace it takes the oxygen from iron ore.
+ba18.77|R2|Duralumin has about 95% aluminium, 4% copper and a little magnesium and manganese. It is light and strong, so aircraft are built of it.
+ba18.78|A1|The molar mass is 46 + 12 + 48 = 106, so 106 g in 1 dm³ is 1 M. As a base it would be 2 N.
+ba18.79|R2|The X-ray frequency of an element depends on its nuclear charge. Moseley published this in 1913, not 1911 as the question says.
+ba18.80|C2|An extensive property depends on the amount of matter, as Gibbs free energy does. Density, pressure and temperature stay the same if half is taken away. One copy marks density, which is wrong.
+ba18.81|R1|–COOH gives its proton to –NH₂, so the molecule has –COO⁻ and –NH₃⁺.
+ba18.82|C1|Cooling favours the side that gives out heat (Le Chatelier). Here this is the formation of NO₂.
+ba18.83|A1|Zeros at the beginning do not count: 4, 7, 9 and 3.
+ba18.84|R1|OH pushes electrons into the ring and directs to ortho and para. The other three pull electrons out and direct to meta.
+ba18.85|R1|Guldberg and Waage stated it in 1864. Active mass means the concentration in mol dm⁻³.
+ba18.86|R1|The test needs a CH₃CO– group or CH₃CH(OH)–. Methanol has only one carbon atom.
+ba18.87|R1|Each molecule can give two hydrogen atoms and take two with its two lone pairs.
+ba18.88|R1|2H₂O → 2H₂ + O₂. Hydrogen forms at the cathode, in twice the volume of oxygen.
+ba18.89|C1|A high activation energy means that few collisions succeed. In cars platinum lowers it.
+ba18.90|C1|A small ion with the same charge has a stronger field, so it pulls the electron cloud of the anion. Their compounds are therefore partly covalent.
+ba18.91|R1|James Chadwick found it in 1932 by firing α particles at beryllium.
+ba18.92|R1|Blood is kept between 7.35 and 7.45, mainly by the bicarbonate buffer.
+ba18.93|R1|Fehling's solution is reduced by aldehydes but not by simple ketones.
+ba18.94|R1|A mixture melts at a lower temperature. This saves fuel and keeps the sodium from boiling off.
+ba18.95|R1|Becquerel found it in 1896 with uranium salts. The radiations are α, β and γ.
+ba18.96|R1|In –C≡N the triple bond has one σ and two π bonds.
+ba18.97|R2|Perspex is poly(methyl methacrylate), a clear plastic also used in place of glass. Bakelite is dark and hard.
+ba18.98|C2|The more negative the reduction potential, the more reactive the metal: Na −2.71, Al −1.66, Pb −0.13, Cu +0.34 V.
+ba18.99|R1|It is red below pH 3.1 and yellow above 4.4.
+ba18.100|A1|They are pentane, 2-methylbutane and 2,2-dimethylpropane.
+ba18.41|A1|Q = It = 2 A × 600 s = 1200 C.
+ba18.42|C2|By Newton's third law the two forces are equal. The fly suffers more because its mass is tiny, so its acceleration is huge.
+ba18.43|R1|hν = Φ + KE. The work function Φ is the least energy that frees an electron.
+ba18.44|C1|The two metals expand differently, so the strip bends when it warms and opens the circuit.
+ba18.45|R1|The free charges in the moving rod are pushed to its ends: ε = vBL when all are at right angles.
+ba18.46|C1|The dielectric weakens the field between the plates, so more charge fits at the same voltage: C = ε_r C₀.
+ba18.47|R1|The missing mass Δm has been given out as binding energy, E = Δmc².
+ba18.48|R2|Universal Time is based on the rotation of the earth, counted from midnight at Greenwich.
+ba18.49|C2|More intense light has more photons, and each can free one electron. A higher frequency only makes the electrons faster.
+ba18.50|R1|The diode lets current through in one direction only.
+ba18.51|R1|Diffraction is clear when the slit or obstacle is about as large as the wavelength.
+ba18.52|R1|T½ = 0.693/λ, and it does not depend on N₀.
+ba18.53|R1|Two photons of 0.51 MeV each fly off in opposite directions. Pair production is the reverse.
+ba18.54|R1|They are changing electric and magnetic fields and travel through empty space at 3 × 10⁸ m/s.
+ba18.55|A2|x = x₀ + vt + ½at² = 5 + 15 × 2 + ½ × 4 × 4 = 43 m.
+ba18.56|R1|A trace of phosphorus gives n-type and a trace of boron p-type material.
+ba18.57|C2|The torque of a couple is force times the distance between the two lines, wherever the origin is chosen.
+ba18.58|R1|Violet is near 400 nm and red near 700 nm.
+ba18.59|R1|v = u + at and the other two equations are derived for constant acceleration along a line.
+ba18.60|R1|Nuclei with Z above 82 are unstable and give out α, β or γ rays by themselves.
+ba18.61|C1|PV is constant at constant temperature (Boyle's law).
+ba18.62|R1|In a neutral atom it is also the number of electrons. The mass number counts protons and neutrons.
+ba18.63|C1|An emf is induced only while the flux changes.
+ba18.64|C1|At the ends the body stops for a moment, so all its energy, ½kx₀², is potential.
+ba18.65|C1|R = ρL/A, so a thicker wire has less resistance.
+ba18.66|A2|T₁ = 450 K and T₂ = 350 K: 1 − 350/450 = 0.2222.
+ba18.67|C1|The line stands upright in the P–V graph, so the volume does not change and no work is done.
+ba18.68|R1|Interference and diffraction show waves. The photoelectric and Compton effects show particles.
+ba18.69|R1|Heat lost by the hot body equals heat gained by the cold one. The unknown specific heat follows from this in a calorimeter.
+ba18.70|C1|A neutron turns into a proton and an electron. Z grows by one and A stays.
+ba18.1|C2|Every part is right: "too late to go", "besides" (in addition) and "it's" for "it is".
+ba18.2|C1|After "a dozen" the noun is plural: a dozen glasses.
+ba18.3|R1|"Would like" is followed by "to" and the first form of the verb.
+ba18.4|C2|"Must have been" gives a firm guess about the past from what we see now.
+ba18.5|R1|Shabby means worn and not cared for. Untidy comes nearest.
+ba18.6|R1|To forbid is not to allow. "Permit" is the opposite.
+ba18.7|C1|The passage says it: "tele" is Greek and "vision" comes from Latin.
+ba18.8|R1|The passage gives it: "tele" means far, as in telephone, a voice from far away.
+ba18.9|R1|Supremacy is the highest position. Inferiority is a lower one.
+ba18.10|R1|Patriotism is love of one's country and loyalty to it.

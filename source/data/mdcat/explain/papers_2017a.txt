@@ -1,0 +1,198 @@
+si17.1|R2|The impulse sets acetylcholine free, and the muscle fibre gets its own action potential. This lets calcium ions out of the sarcoplasmic reticulum, and actin and myosin join as actomyosin.
+si17.2|R1|Three pairs of legs and one pair of antennae mean an insect. Arachnids have four pairs of legs and no antennae, and crustaceans have two pairs of antennae.
+si17.3|C1|A reptile has scales and usually legs, but no fins and no hair. Row A is a fish, row C an amphibian and row D a mammal.
+si17.4|C2|Amylase is made in the salivary glands (mouth) and the pancreas, and starch is also digested in the small intestine. The stomach has none.
+si17.5|R1|The elbow is a hinge joint between the humerus and the ulna. It moves only back and forth, like a door.
+si17.6|R1|Two units join and one molecule of water leaves. Hydrolysis is the reverse.
+si17.7|C2|Ribosomes make protein, lysosomes destroy foreign particles, peroxisomes break down alcohol, centrioles form the astral rays, and the smooth ER works on lipids such as cholesterol.
+si17.8|R1|One glucose gives two pyruvic acid. With oxygen this goes on to the Krebs cycle.
+si17.9|R1|B-cells turn into plasma cells, which send antibodies into the body fluids (humours).
+si17.10|C1|The biosphere is the part of the earth where life exists. Denitrifying bacteria turn nitrate into nitrogen gas, and the lithosphere is only the rocky crust.
+si17.11|A2|Each base pairs with its partner, A with U, T with A, G with C and C with G: ATGCCTAGGAC gives UACGGAUCCUG.
+si17.12|C2|Sodium goes from the side with much of it (outside) to the side with little (inside). It needs a channel protein but no energy, so this is facilitated diffusion.
+si17.13|C2|Curve X has a sharp peak just before the middle of the cycle. This is the LH surge, which sets the egg free and is what the test strips find.
+si17.14|C1|The peak of LH lies at about day 13 to 14, and ovulation follows within about a day and a half.
+si17.15|C2|Curve Y is high in the second half of the cycle, when the corpus luteum makes progesterone to keep the lining thick.
+si17.16|C1|The nucleus holds the DNA and so controls the cell. Storage is the work of vacuoles, and transport that of the ER.
+si17.17|R1|"Amphi" means on both sides. Lophotrichous bacteria have a tuft at one end, and peritrichous ones have flagella all round.
+si17.18|R1|The gene CFTR makes a chloride channel. Without it, the mucus in the lungs becomes thick and sticky.
+si17.19|C1|Both have cytoplasm, a nucleus and mitochondria. Animal cells have no chloroplasts.
+si17.20|R1|From Greek "platys", flat, and "helmins", worm. The tapeworm and the liver fluke are examples.
+si17.21|R1|A shark is a fish with gills and a skeleton of cartilage. The others breathe with lungs and feed their young on milk.
+si17.22|C2|Blue is recessive, so Juhi must have two alleles for it. Both parents are therefore heterozygous, and twins with different eye colours cannot be identical.
+si17.23|C1|A virus can multiply inside a living cell. It has no cells, no movement of its own, and can be crystallised like a chemical.
+si17.24|C1|The liver makes bile and sends it through a duct, but food never enters it. The trachea is no part of the digestive system.
+si17.25|C1|Red blood cells carry oxygen. Tears hold lysozyme, mucus and cilia trap germs, and white cells destroy them.
+si17.26|C2|The karyotype has three chromosomes of number 21 (47 in all). The other three diseases come from a single gene and do not show in a karyotype.
+si17.27|C1|The drawing shows an Amoeba: one cell with a nucleus. Such organisms belong to Protista. Monera have no nucleus.
+si17.28|R1|Pseudopodia are "false feet", pushed out by the flowing cytoplasm.
+si17.29|C1|Only about 10% of the energy passes on to the next level, so the producers hold the most.
+si17.30|R1|It happens in prophase I of meiosis between homologous chromosomes and mixes the genes.
+si17.31|C3|The OH group of the alcohol adds to the C=O of the aldehyde. The product has an OH and an OR group on one carbon: a hemiacetal.
+si17.32|A2|SOCl₂ replaces the OH of the acid group by Cl and gives butanoyl chloride, CH₃CH₂CH₂COCl. SO₂ and HCl leave as gases.
+si17.33|C2|The more heat is taken in when a compound forms, the more energy it holds and the less stable it is.
+si17.34|C2|ΔH changes with temperature only if the heat capacities of products and reactants differ (Kirchhoff). Here they are equal.
+si17.35|R1|Sea water has about 2.7% of it, and there are thick beds of rock salt, as at Khewra.
+si17.36|C2|CO₂ is an acidic oxide: CaO + CO₂ → CaCO₃. It does not react with NaHCO₃, which is already the acid salt.
+si17.37|C3|H₃PO₃ has two OH groups and one H bound directly to phosphorus. The two OH hydrogens are acidic, and the P–H bond makes it a reducing agent.
+si17.38|C2|In water H₂S is a weak acid: H₂S ⇌ H⁺ + HS⁻.
+si17.39|A2|3.01 × 10²³ molecules are 0.5 mol, and 0.5 × 22 400 = 11 200 cm³.
+si17.40|R1|Molarity and molality are two special ways to state a concentration. Solubility is the largest amount that can dissolve.
+si17.41|C1|Iron goes from 0 to +3, so it loses electrons. The equation needs 3Cl₂ to be balanced.
+si17.42|R1|It is used to make aluminium, sodium and chlorine. A galvanic cell does the opposite.
+si17.43|C1|Butane has four carbon atoms and ten hydrogen atoms, and so has 2-methylpropane. The others have five carbons or fewer hydrogens.
+si17.44|R1|Gypsum, CaSO₄·2H₂O, loses most of its water on heating. With water plaster of Paris sets hard again as gypsum.
+si17.45|C2|N–H bonds are covalent, one of them was formed as a coordinate bond by the lone pair of N, and NH₄⁺ is held to OH⁻ by an ionic bond.
+si17.46|R1|The names say it: "amino" for NH₂ and "acid" for COOH.
+si17.47|R1|Alanine is a neutral, lysine a basic and tryptophan an aromatic amino acid.
+si17.48|C2|The chlorine molecule must first be split into atoms by light or strong heat. In the dark at room temperature this does not happen.
+si17.49|C2|The positive nitrogen pulls electrons out of the ring. This slows down attack, most of all at the ortho and para places.
+si17.50|C3|DMSO is polar but has no O–H group, so it dissolves the salt without wrapping the nucleophile in hydrogen bonds.
+si17.51|R2|A formula must agree with the valencies of its elements. Coefficients belong to equations, and not every formula has subscripts.
+si17.52|A2|N: 28/14 = 2 and O: 80/16 = 5, so N₂O₅.
+si17.53|C2|The foil's atoms are nearly all empty space, so most particles meet nothing. This was the conclusion from the scattering experiments. The printed key names their speed, but fast particles would also be stopped if atoms were solid.
+si17.54|A2|The ion has 24 electrons, so the atom has 26 (iron), and 56 − 26 = 30 neutrons.
+si17.55|R3|Spin is a property of quantum mechanics. The picture of a ball turning clockwise or anticlockwise is only a help.
+si17.56|A3|From PV = (m/M)RT: T₂ = T₁ × (P₂/P₁) × (m₁/m₂) = 300 × 0.75 × 2 = 450 K. The pressure is printed as 75 atm in our copies; only 0.75 atm leads to one of the options.
+si17.57|A2|By Graham's law equal molar masses give equal rates: CO₂ and N₂O are both 44.
+si17.58|C1|The forward reaction gives out heat, so heating favours the way back to brown NO₂.
+si17.59|A3|K = x²/(1 − x)² = 1.80 gives x/(1 − x) = 1.34 and x = 0.573 M. The key has 0.531 M, and 0.573 M is not among the options.
+si17.60|C2|This is a Friedel–Crafts acylation. CH₃ directs to ortho and para, and the bulky acyl group goes mostly to para.
+si17.61|A2|W = PΔV = 20 000 × 0.025 = 500 J, and ΔU = 1000 − 500 = +500 J.
+si17.62|A2|The image distance is 4 × 25 = 100 cm. 1/f = 1/25 + 1/100 = 5/100, so f = 20 cm.
+si17.63|C2|A small force leaves it at rest, a force equal to the sliding friction keeps it at constant speed, and a larger one accelerates it. It never moves against F.
+si17.64|A1|60 × 9.8 = 588 N, about 600 N. The other figures are not needed.
+si17.65|A1|P₂ = 760 × 500/300 = 1267 mm Hg (Boyle's law).
+si17.66|A2|k = mg/x is the same for both springs, so T is proportional to √m: 1 : √2.
+si17.67|R1|This is the definition of the unit of magnetic field: 1 tesla is 1 N on 1 C that moves at 1 m/s across the field.
+si17.68|R1|The α particle has 4 units of mass and 2 of charge. The proton has 1 and 1.
+si17.69|R1|Pitch goes with frequency, loudness with amplitude, and quality with the mixture of overtones.
+si17.70|R2|Glass and water polarise by reflection, calcite by double refraction, and the light of the blue sky by scattering.
+si17.71|R1|This is how the principal focus of a convex lens is defined.
+si17.72|C2|At the same temperature the speed is the same. With v = fλ equal wavelengths mean equal frequencies.
+si17.73|R1|1 volt = 1 joule in one coulomb.
+si17.74|C1|T = 2π√(l/g): a shorter pendulum swings faster, and the mass of the bob does not matter.
+si17.75|R1|It is the sum of the kinetic and potential energies of all molecules.
+si17.76|R1|The positron has the mass of an electron but a positive charge.
+si17.77|R1|They have the same number of protons but different numbers of neutrons. They can be separated by physical means.
+si17.78|R1|Mass and energy count together (E = mc²). Momentum and charge are conserved too.
+si17.79|R1|Tritium, ³H, gives out β particles with a half-life of 12.3 years.
+si17.80|C1|A neutron turns into a proton, and an electron leaves as a β⁻ particle. An excess of protons leads to positron emission.
+si17.81|C1|Force has a direction, energy has none. Displacement and acceleration are both vectors.
+si17.82|C2|These two forces are action and reaction (Newton's third law). To throw the ball back up, the ground must push more than the weight at that moment.
+si17.83|A2|v² − u² = 2as: 400 − 100 = 200a, so a = 1.5 m/s².
+si17.84|C2|Adiabatic means that no heat goes in or out. In an isothermal expansion the heat taken in equals the work done.
+si17.86|C2|The radius is mv/qB. The electron has by far the smallest mass, so its path is bent most.
+si17.87|A3|The picture is not in our copy. The key fits one resistor R in parallel with a branch of R + 2R/3 = 5R/3: (R × 5R/3) ÷ (8R/3) = 5R/8.
+si17.88|C3|If the third bulb itself were broken, the full voltage would lie across it and the meter would show it. Zero means that the break is somewhere else.
+si17.89|C2|No heat can leave, so the work done on the gas raises its internal energy and its temperature.
+si17.90|C2|A positive test charge at X is pushed away from +2 μC and pulled by −2 μC, so the field points towards Q. The potentials of the two equal and opposite charges cancel.
+si17.91|C1|"Who" is the subject of "claim" and stands for people. "Whom" would be an object.
+si17.92|C1|"Students" is plural, so "are". "There have" is not possible here.
+si17.93|C2|"Because of" stands before a noun, "were" fits "twins", and "mistaken for each other" is right for two.
+si17.94|C1|The subject is "two guards", so it must be "there are".
+si17.95|R2|Threatening means showing that one may do harm, and aggressive comes nearest.
+si17.96|R2|To provoke is to make someone angry, and to aggravate can also mean to annoy.
+si17.97|R1|The prefix dis- makes the opposite.
+si17.98|R1|What is mandatory must be done, and what is voluntary is a free choice. "Obligatory" means the same as mandatory.
+si17.99|C1|The passage says that this will lower the total demand and prevent a shutdown of the whole city.
+si17.100|C1|"Will not be out longer than two hours" means two hours at most.
+ba17.71|R2|The impulse sets acetylcholine free, and the muscle fibre gets its own action potential. This lets calcium ions out of the sarcoplasmic reticulum, and actin and myosin join as actomyosin.
+ba17.72|R1|Three pairs of legs and one pair of antennae mean an insect. Arachnids have four pairs of legs and no antennae, and crustaceans have two pairs of antennae.
+ba17.73|C1|A reptile has scales and usually legs, but no fins and no hair. Row A is a fish, row C an amphibian and row D a mammal.
+ba17.74|C2|Amylase is made in the salivary glands (mouth) and the pancreas, and starch is also digested in the small intestine. The stomach has none.
+ba17.75|R1|The elbow is a hinge joint between the humerus and the ulna. It moves only back and forth, like a door.
+ba17.76|R1|Two units join and one molecule of water leaves. Hydrolysis is the reverse.
+ba17.77|C2|Ribosomes make protein, lysosomes destroy foreign particles, peroxisomes break down alcohol, centrioles form the astral rays, and the smooth ER works on lipids such as cholesterol.
+ba17.78|R1|One glucose gives two pyruvic acid. With oxygen this goes on to the Krebs cycle.
+ba17.79|R1|B-cells turn into plasma cells, which send antibodies into the body fluids (humours).
+ba17.80|C1|The biosphere is the part of the earth where life exists. Denitrifying bacteria turn nitrate into nitrogen gas, and the lithosphere is only the rocky crust.
+ba17.81|A2|Each base pairs with its partner, A with U, T with A, G with C and C with G: ATGCCTAGGAC gives UACGGAUCCUG.
+ba17.82|C2|Sodium goes from the side with much of it (outside) to the side with little (inside). It needs a channel protein but no energy, so this is facilitated diffusion.
+ba17.83|C2|Curve X has a sharp peak just before the middle of the cycle. This is the LH surge, which sets the egg free and is what the test strips find.
+ba17.84|C1|The peak of LH lies at about day 13 to 14, and ovulation follows within about a day and a half.
+ba17.85|C2|Curve Y is high in the second half of the cycle, when the corpus luteum makes progesterone to keep the lining thick.
+ba17.86|C1|The nucleus holds the DNA and so controls the cell. Storage is the work of vacuoles, and transport that of the ER.
+ba17.87|R1|"Amphi" means on both sides. Lophotrichous bacteria have a tuft at one end, and peritrichous ones have flagella all round.
+ba17.88|R1|The gene CFTR makes a chloride channel. Without it, the mucus in the lungs becomes thick and sticky.
+ba17.89|C1|Both have cytoplasm, a nucleus and mitochondria. Animal cells have no chloroplasts.
+ba17.90|R1|From Greek "platys", flat, and "helmins", worm. The tapeworm and the liver fluke are examples.
+ba17.91|R1|A shark is a fish with gills and a skeleton of cartilage. The others breathe with lungs and feed their young on milk.
+ba17.92|C2|Blue is recessive, so Juhi must have two alleles for it. Both parents are therefore heterozygous, and twins with different eye colours cannot be identical.
+ba17.93|C1|A virus can multiply inside a living cell. It has no cells, no movement of its own, and can be crystallised like a chemical.
+ba17.94|C1|The liver makes bile and sends it through a duct, but food never enters it. The trachea is no part of the digestive system.
+ba17.95|C1|Red blood cells carry oxygen. Tears hold lysozyme, mucus and cilia trap germs, and white cells destroy them.
+ba17.96|C2|The karyotype has three chromosomes of number 21 (47 in all). The other three diseases come from a single gene and do not show in a karyotype.
+ba17.97|C1|The drawing shows an Amoeba: one cell with a nucleus. Such organisms belong to Protista. Monera have no nucleus.
+ba17.98|R1|Pseudopodia are "false feet", pushed out by the flowing cytoplasm.
+ba17.99|C1|Only about 10% of the energy passes on to the next level, so the producers hold the most.
+ba17.100|R1|It happens in prophase I of meiosis between homologous chromosomes and mixes the genes.
+ba17.41|C3|The OH group of the alcohol adds to the C=O of the aldehyde. The product has an OH and an OR group on one carbon: a hemiacetal.
+ba17.42|A2|SOCl₂ replaces the OH of the acid group by Cl and gives butanoyl chloride, CH₃CH₂CH₂COCl. SO₂ and HCl leave as gases.
+ba17.43|C2|The more heat is taken in when a compound forms, the more energy it holds and the less stable it is.
+ba17.44|C2|ΔH changes with temperature only if the heat capacities of products and reactants differ (Kirchhoff). Here they are equal.
+ba17.45|R1|Sea water has about 2.7% of it, and there are thick beds of rock salt, as at Khewra.
+ba17.46|C2|CO₂ is an acidic oxide: CaO + CO₂ → CaCO₃. It does not react with NaHCO₃, which is already the acid salt.
+ba17.47|C3|H₃PO₃ has two OH groups and one H bound directly to phosphorus. The two OH hydrogens are acidic, and the P–H bond makes it a reducing agent.
+ba17.48|C2|In water H₂S is a weak acid: H₂S ⇌ H⁺ + HS⁻.
+ba17.49|A2|3.01 × 10²³ molecules are 0.5 mol, and 0.5 × 22 400 = 11 200 cm³.
+ba17.50|R1|Molarity and molality are two special ways to state a concentration. Solubility is the largest amount that can dissolve.
+ba17.51|C1|Iron goes from 0 to +3, so it loses electrons. The equation needs 3Cl₂ to be balanced.
+ba17.52|R1|It is used to make aluminium, sodium and chlorine. A galvanic cell does the opposite.
+ba17.53|C1|Butane has four carbon atoms and ten hydrogen atoms, and so has 2-methylpropane. The others have five carbons or fewer hydrogens.
+ba17.54|R1|Gypsum, CaSO₄·2H₂O, loses most of its water on heating. With water plaster of Paris sets hard again as gypsum.
+ba17.55|C2|N–H bonds are covalent, one of them was formed as a coordinate bond by the lone pair of N, and NH₄⁺ is held to OH⁻ by an ionic bond.
+ba17.56|R1|The names say it: "amino" for NH₂ and "acid" for COOH.
+ba17.57|R1|Alanine is a neutral, lysine a basic and tryptophan an aromatic amino acid.
+ba17.58|C2|The chlorine molecule must first be split into atoms by light or strong heat. In the dark at room temperature this does not happen.
+ba17.59|C2|The positive nitrogen pulls electrons out of the ring. This slows down attack, most of all at the ortho and para places.
+ba17.60|C3|DMSO is polar but has no O–H group, so it dissolves the salt without wrapping the nucleophile in hydrogen bonds.
+ba17.61|R2|A formula must agree with the valencies of its elements. Coefficients belong to equations, and not every formula has subscripts.
+ba17.62|A2|N: 28/14 = 2 and O: 80/16 = 5, so N₂O₅.
+ba17.63|C2|The foil's atoms are nearly all empty space, so most particles meet nothing. This was the conclusion from the scattering experiments. The printed key names their speed, but fast particles would also be stopped if atoms were solid.
+ba17.64|A2|The ion has 24 electrons, so the atom has 26 (iron), and 56 − 26 = 30 neutrons.
+ba17.65|R3|Spin is a property of quantum mechanics. The picture of a ball turning clockwise or anticlockwise is only a help.
+ba17.66|A3|From PV = (m/M)RT: T₂ = T₁ × (P₂/P₁) × (m₁/m₂) = 300 × 0.75 × 2 = 450 K. The pressure is printed as 75 atm in our copies; only 0.75 atm leads to one of the options.
+ba17.67|A2|By Graham's law equal molar masses give equal rates: CO₂ and N₂O are both 44.
+ba17.68|C1|The forward reaction gives out heat, so heating favours the way back to brown NO₂.
+ba17.69|A3|K = x²/(1 − x)² = 1.80 gives x/(1 − x) = 1.34 and x = 0.573 M. The key has 0.531 M, and 0.573 M is not among the options.
+ba17.70|C2|This is a Friedel–Crafts acylation. CH₃ directs to ortho and para, and the bulky acyl group goes mostly to para.
+ba17.11|A2|W = PΔV = 20 000 × 0.025 = 500 J, and ΔU = 1000 − 500 = +500 J.
+ba17.12|A2|The image distance is 4 × 25 = 100 cm. 1/f = 1/25 + 1/100 = 5/100, so f = 20 cm.
+ba17.13|C2|A small force leaves it at rest, a force equal to the sliding friction keeps it at constant speed, and a larger one accelerates it. It never moves against F.
+ba17.14|A1|60 × 9.8 = 588 N, about 600 N. The other figures are not needed.
+ba17.15|A1|P₂ = 760 × 500/300 = 1267 mm Hg (Boyle's law).
+ba17.16|A2|k = mg/x is the same for both springs, so T is proportional to √m: 1 : √2.
+ba17.17|R1|This is the definition of the unit of magnetic field: 1 tesla is 1 N on 1 C that moves at 1 m/s across the field.
+ba17.18|R1|The α particle has 4 units of mass and 2 of charge. The proton has 1 and 1.
+ba17.19|R1|Pitch goes with frequency, loudness with amplitude, and quality with the mixture of overtones.
+ba17.20|R2|Glass and water polarise by reflection, calcite by double refraction, and the light of the blue sky by scattering.
+ba17.21|R1|This is how the principal focus of a convex lens is defined.
+ba17.22|C2|At the same temperature the speed is the same. With v = fλ equal wavelengths mean equal frequencies.
+ba17.23|R1|1 volt = 1 joule in one coulomb.
+ba17.24|C1|T = 2π√(l/g): a shorter pendulum swings faster, and the mass of the bob does not matter.
+ba17.25|R1|It is the sum of the kinetic and potential energies of all molecules.
+ba17.26|R1|The positron has the mass of an electron but a positive charge.
+ba17.27|R1|They have the same number of protons but different numbers of neutrons. They can be separated by physical means.
+ba17.28|R1|Mass and energy count together (E = mc²). Momentum and charge are conserved too.
+ba17.29|R1|Tritium, ³H, gives out β particles with a half-life of 12.3 years.
+ba17.30|C1|A neutron turns into a proton, and an electron leaves as a β⁻ particle. An excess of protons leads to positron emission.
+ba17.31|C1|Force has a direction, energy has none. Displacement and acceleration are both vectors.
+ba17.32|C2|These two forces are action and reaction (Newton's third law). To throw the ball back up, the ground must push more than the weight at that moment.
+ba17.33|A2|v² − u² = 2as: 400 − 100 = 200a, so a = 1.5 m/s².
+ba17.34|C2|Adiabatic means that no heat goes in or out. In an isothermal expansion the heat taken in equals the work done.
+ba17.36|C2|The radius is mv/qB. The electron has by far the smallest mass, so its path is bent most.
+ba17.37|A3|The picture is not in our copy. The key fits one resistor R in parallel with a branch of R + 2R/3 = 5R/3: (R × 5R/3) ÷ (8R/3) = 5R/8.
+ba17.38|C3|If the third bulb itself were broken, the full voltage would lie across it and the meter would show it. Zero means that the break is somewhere else.
+ba17.39|C2|No heat can leave, so the work done on the gas raises its internal energy and its temperature.
+ba17.40|C2|A positive test charge at X is pushed away from +2 μC and pulled by −2 μC, so the field points towards Q. The potentials of the two equal and opposite charges cancel.
+ba17.1|C1|"Who" is the subject of "claim" and stands for people. "Whom" would be an object.
+ba17.2|C1|"Students" is plural, so "are". "There have" is not possible here.
+ba17.3|C2|"Because of" stands before a noun, "were" fits "twins", and "mistaken for each other" is right for two.
+ba17.4|C1|The subject is "two guards", so it must be "there are".
+ba17.5|R2|Threatening means showing that one may do harm, and aggressive comes nearest.
+ba17.6|R2|To provoke is to make someone angry, and to aggravate can also mean to annoy.
+ba17.7|R1|The prefix dis- makes the opposite.
+ba17.8|R1|What is mandatory must be done, and what is voluntary is a free choice. "Obligatory" means the same as mandatory.
+ba17.9|C1|The passage says that this will lower the total demand and prevent a shutdown of the whole city.
+ba17.10|C1|"Will not be out longer than two hours" means two hours at most.
