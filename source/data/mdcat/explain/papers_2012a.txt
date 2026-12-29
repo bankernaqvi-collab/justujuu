@@ -1,0 +1,196 @@
+si12.1|R1|“Bring down” means to make something fall, here by shooting. The past tense “brought” is right, so nothing needs a change.
+si12.2|A1|The subject is “the noise”, which is singular, so the verb must be “makes”.
+si12.3|R1|To wheel a bicycle is to push it while walking beside it.
+si12.4|R1|We turn a tap on or off.
+si12.5|R1|The passage names truth, goodness and beauty as the ideals that lighted his way. Saints are not mentioned.
+si12.6|R1|The last sentence calls property, outward success and luxury contemptible, that is, worthy of no respect.
+si12.7|R1|Freight is the goods that a ship, train or lorry carries.
+si12.8|R1|Hardship is a difficult condition of life, with pain or want.
+si12.9|R1|Negligible means too small to matter; significant means large enough to matter.
+si12.10|R1|Elegant means graceful and pleasing in style.
+si12.11|R1|All three stay at rest while the forces on them cancel. A car at constant speed is in dynamic equilibrium.
+si12.12|A2|g = GM/R² gives M = gR²/G = 9.8 × (6.4 × 10⁶)² ÷ (6.67 × 10⁻¹¹) ≈ 6 × 10²⁴ kg.
+si12.13|R1|A little of the mass of the nuclei is changed into energy: E = mc².
+si12.14|A1|The weight is already in newtons: 7000 × 300 = 2.1 × 10⁶ J.
+si12.15|A2|½kx² = 0.002 J and ½mv² = 0.002 J. The total is 4 × 10⁻³ J.
+si12.16|R1|It is one of the seven base units. The lumen is for the flow of light.
+si12.17|A3|A = √14 and B = √24. The unit vector of A times √24 gives √(24/14) = √(12/7) as the factor.
+si12.18|A1|The length of A is √(9 + 36 + 4) = 7, and each part is divided by it.
+si12.19|R1|The time is made so small that we get the velocity at one instant. Over a long time it is the average velocity.
+si12.20|A1|h = v²/2g = 98² ÷ 19.6 = 490 m.
+si12.21|A1|R = v² sin 2θ/g = 9.8² × 1 ÷ 9.8 = 9.8 m.
+si12.22|A1|A full circle is 2π radians: 360° ÷ 6.283 = 57.3°.
+si12.23|R1|Its unit is kg m² s⁻¹. The torque is r × F.
+si12.24|R1|Where two crests meet the light is bright, and where a crest meets a trough it is dark.
+si12.25|A2|For an erect image twice as large q = −2p: 1/p − 1/(2p) = 1/20, so p = 10 cm.
+si12.26|A2|ΔU = 1000 − 600 − 100 = 300 J.
+si12.27|R1|The changing current in the primary coil makes a changing flux in the secondary.
+si12.28|A2|e = L ΔI/Δt, so L = 200 × 0.1 ÷ 5 = 4 H.
+si12.29|R2|Callendar and Griffiths built such a bridge to measure temperature with a platinum wire.
+si12.30|A2|S = IgRg/(I − Ig) = 0.81 ÷ 9 = 0.09 Ω.
+si12.31|C2|A changing electric field makes a magnetic field and the other way round. The source is an accelerated charge.
+si12.32|A2|E = hc/λ = 6.63 × 10⁻³⁴ × 3 × 10⁸ ÷ 10⁻¹⁰ = 1.99 × 10⁻¹⁵ J.
+si12.33|A2|The series limit is a fall from infinity to n = 2: λ = 4/R = 364.6 nm.
+si12.34|R1|Water, heavy water or liquid sodium carries the heat to the steam boiler.
+si12.35|R1|It is used to find the age of old wood, bones and cloth.
+si12.36|C1|At constant volume W = 0, so all the heat goes into internal energy.
+si12.37|A1|3 × 6 ÷ (3 + 6) = 2 μF. In series the result is smaller than the smallest one.
+si12.38|A2|10 J = q × (200 − 100) V, so q = 0.1 C.
+si12.39|A1|I = P/V = 100 ÷ 240 = 0.416 A.
+si12.40|A1|I = V/R = 225 ÷ 150 = 1.5 A.
+si12.41|C1|Rate = k[P]⁰: any number to the power zero is 1, so P does not appear in the rate law.
+si12.42|R1|Molality counts moles per kilogram of solvent and does not change with temperature.
+si12.43|R1|Atoms of the same element share electrons equally, as in O₂.
+si12.44|R1|It is found by experiment and not from the balanced equation.
+si12.45|R1|Moseley’s X-ray work of 1913 led to it. Mendeleev had used the atomic mass.
+si12.46|A1|2 g ÷ 2 g/mol = 1 mole.
+si12.47|A2|Graham’s law: √(64/4) = √16 = 4. Helium is four times faster.
+si12.48|R1|1 poise = 1 g cm⁻¹ s⁻¹ = 0.1 N s m⁻².
+si12.49|R1|For n = 3 it gives 18 electrons.
+si12.50|R1|Energy is given out when a gaseous atom takes up an electron. Chlorine has the highest value of all elements.
+si12.51|A3|0.8 mole of O₂ comes with 1.6 of NO, and 1.6 of NO₂ is used up, so 2.4 is left. Kc = [NO]²[O₂]/[NO₂]².
+si12.52|C1|Sulfur is a non-metal and shares electrons with hydrogen. NaH is ionic.
+si12.53|R1|It is mined at Khewra in Pakistan.
+si12.54|C1|In MX the metal is +1, as in NaCl. An alkaline earth metal would give MX₂.
+si12.55|C2|HNO₃ gives the NO₂ group. H₂SO₄ only helps it by taking up water.
+si12.57|R1|C=C is 1.34 Å and C≡C 1.20 Å.
+si12.58|C1|The chain is the same, and only the place of the OH group differs.
+si12.59|C2|A hydrogen on a triple-bonded carbon can be replaced by a metal, as in an acid.
+si12.60|C2|The lone pair of nitrogen feeds electrons into the ring.
+si12.61|C2|Each alkyl group pushes electrons to the positive carbon and spreads the charge.
+si12.62|R1|Its formula is R–Mg–X. Victor Grignard received the Nobel Prize of 1912 for it.
+si12.63|R1|It is about 40% methanal in water and hardens proteins.
+si12.64|R1|It is 2,4,6-trinitrophenol, a yellow solid that is a strong acid.
+si12.65|R1|A lack of iodine makes the gland swell: goitre. Iodised salt prevents it.
+si12.66|R1|All angles are 109.5°.
+si12.67|R1|It is the heat that warms 1 g of water by 1 °C.
+si12.68|R1|At constant volume the heat is equal to ΔE instead.
+si12.69|R1|A solid has a constant concentration, so AgCl is left out.
+si12.70|R1|It holds the metal with six atoms, two N and four O.
+si12.71|C1|They eat other animals. Primary consumers are herbivores.
+si12.72|R1|Phosphorus is a part of ATP, DNA and phospholipids.
+si12.73|R1|The epiglottis closes the glottis when we swallow.
+si12.74|R1|It is made by the adrenal cortex and acts on the kidney tubules.
+si12.75|R1|The tendrils of peas coil round a support in this way.
+si12.77|R1|Cholesterol, the parent of the sex hormones, has this skeleton of four joined rings.
+si12.78|R1|The enzyme is not used up, and the equilibrium does not change.
+si12.79|R1|If they burst, their enzymes can digest the cell itself. De Duve found them.
+si12.80|R1|A genus is the group next above the species: the cat and the wild cat are both Felis.
+si12.81|R1|It is a net of sugar chains joined by short peptides. Penicillin stops its making.
+si12.82|R1|Bread mould and other moulds are Fungi. Slime moulds are protists.
+si12.83|R1|They enter the host cell but do not break its membrane.
+si12.84|R1|Cassia fistula is amaltas, and Rosa indica the rose.
+si12.85|R1|Musci are the mosses, which belong to the bryophytes.
+si12.86|R1|A sea horse has gills, fins and a backbone. The cuttlefish is a mollusc.
+si12.87|R1|It takes place in the cytoplasm and needs no oxygen.
+si12.88|R1|He has 46 chromosomes in all, and his sperm decides the sex of the child.
+si12.89|R1|It was first tried in 1990 in a girl who lacked the enzyme ADA.
+si12.90|R1|They are the only cells that divide by meiosis.
+si12.91|A2|A = T = 36%, so G + C = 28% and G = 14%. The isotope of nitrogen does not change the share of the bases.
+si12.92|R1|They fix nitrogen, make nitrate and also set nitrogen free again.
+si12.93|R1|It has scattered trees and a long dry season, as in East Africa.
+si12.94|A3|F₁: XᴮY male and XᴮXᴳ female. Their young are XᴮXᴮ, XᴮXᴳ, XᴮY and XᴳY in equal numbers.
+si12.95|R1|A chemical, such as acetylcholine, crosses the narrow gap.
+si12.96|R1|A hypha is a thread of a fungus.
+si12.97|R1|A lizard grows a new tail, and Planaria grows a whole body from a piece.
+si12.98|R2|This is the number of the textbook; other sources give up to 630 pairs for Ophioglossum.
+si12.99|C2|When the ventricles press harder than the arteries, blood pushes these valves open and closes the bicuspid and tricuspid.
+si12.100|R1|The person is a male with small testes who usually has no sperms.
+ba12.1|R1|“Bring down” means to make something fall, here by shooting. The past tense “brought” is right, so nothing needs a change.
+ba12.2|A1|The subject is “the noise”, which is singular, so the verb must be “makes”.
+ba12.3|R1|To wheel a bicycle is to push it while walking beside it.
+ba12.4|R1|We turn a tap on or off.
+ba12.5|R1|The passage names truth, goodness and beauty as the ideals that lighted his way. Saints are not mentioned.
+ba12.6|R1|The last sentence calls property, outward success and luxury contemptible, that is, worthy of no respect.
+ba12.7|R1|Freight is the goods that a ship, train or lorry carries.
+ba12.8|R1|Hardship is a difficult condition of life, with pain or want.
+ba12.9|R1|Negligible means too small to matter; significant means large enough to matter.
+ba12.10|R1|Elegant means graceful and pleasing in style.
+ba12.11|R1|All three stay at rest while the forces on them cancel. A car at constant speed is in dynamic equilibrium.
+ba12.12|A2|g = GM/R² gives M = gR²/G = 9.8 × (6.4 × 10⁶)² ÷ (6.67 × 10⁻¹¹) ≈ 6 × 10²⁴ kg.
+ba12.13|R1|A little of the mass of the nuclei is changed into energy: E = mc².
+ba12.14|A1|The weight is already in newtons: 7000 × 300 = 2.1 × 10⁶ J.
+ba12.15|A2|½kx² = 0.002 J and ½mv² = 0.002 J. The total is 4 × 10⁻³ J.
+ba12.16|R1|It is one of the seven base units. The lumen is for the flow of light.
+ba12.17|A3|A = √14 and B = √24. The unit vector of A times √24 gives √(24/14) = √(12/7) as the factor.
+ba12.18|A1|The length of A is √(9 + 36 + 4) = 7, and each part is divided by it.
+ba12.19|R1|The time is made so small that we get the velocity at one instant. Over a long time it is the average velocity.
+ba12.20|A1|h = v²/2g = 98² ÷ 19.6 = 490 m.
+ba12.21|A1|R = v² sin 2θ/g = 9.8² × 1 ÷ 9.8 = 9.8 m.
+ba12.22|A1|A full circle is 2π radians: 360° ÷ 6.283 = 57.3°.
+ba12.23|R1|Its unit is kg m² s⁻¹. The torque is r × F.
+ba12.24|R1|Where two crests meet the light is bright, and where a crest meets a trough it is dark.
+ba12.25|A2|For an erect image twice as large q = −2p: 1/p − 1/(2p) = 1/20, so p = 10 cm.
+ba12.26|A2|ΔU = 1000 − 600 − 100 = 300 J.
+ba12.27|R1|The changing current in the primary coil makes a changing flux in the secondary.
+ba12.28|A2|e = L ΔI/Δt, so L = 200 × 0.1 ÷ 5 = 4 H.
+ba12.29|R2|Callendar and Griffiths built such a bridge to measure temperature with a platinum wire.
+ba12.30|A2|S = IgRg/(I − Ig) = 0.81 ÷ 9 = 0.09 Ω.
+ba12.31|C2|A changing electric field makes a magnetic field and the other way round. The source is an accelerated charge.
+ba12.32|A2|E = hc/λ = 6.63 × 10⁻³⁴ × 3 × 10⁸ ÷ 10⁻¹⁰ = 1.99 × 10⁻¹⁵ J.
+ba12.33|A2|The series limit is a fall from infinity to n = 2: λ = 4/R = 364.6 nm.
+ba12.34|R1|Water, heavy water or liquid sodium carries the heat to the steam boiler.
+ba12.35|R1|It is used to find the age of old wood, bones and cloth.
+ba12.36|C1|At constant volume W = 0, so all the heat goes into internal energy.
+ba12.37|A1|3 × 6 ÷ (3 + 6) = 2 μF. In series the result is smaller than the smallest one.
+ba12.38|A2|10 J = q × (200 − 100) V, so q = 0.1 C.
+ba12.39|A1|I = P/V = 100 ÷ 240 = 0.416 A.
+ba12.40|A1|I = V/R = 225 ÷ 150 = 1.5 A.
+ba12.41|C1|Rate = k[P]⁰: any number to the power zero is 1, so P does not appear in the rate law.
+ba12.42|R1|Molality counts moles per kilogram of solvent and does not change with temperature.
+ba12.43|R1|Atoms of the same element share electrons equally, as in O₂.
+ba12.44|R1|It is found by experiment and not from the balanced equation.
+ba12.45|R1|Moseley’s X-ray work of 1913 led to it. Mendeleev had used the atomic mass.
+ba12.46|A1|2 g ÷ 2 g/mol = 1 mole.
+ba12.47|A2|Graham’s law: √(64/4) = √16 = 4. Helium is four times faster.
+ba12.48|R1|1 poise = 1 g cm⁻¹ s⁻¹ = 0.1 N s m⁻².
+ba12.49|R1|For n = 3 it gives 18 electrons.
+ba12.50|R1|Energy is given out when a gaseous atom takes up an electron. Chlorine has the highest value of all elements.
+ba12.51|A3|0.8 mole of O₂ comes with 1.6 of NO, and 1.6 of NO₂ is used up, so 2.4 is left. Kc = [NO]²[O₂]/[NO₂]².
+ba12.52|C1|Sulfur is a non-metal and shares electrons with hydrogen. NaH is ionic.
+ba12.53|R1|It is mined at Khewra in Pakistan.
+ba12.54|C1|In MX the metal is +1, as in NaCl. An alkaline earth metal would give MX₂.
+ba12.55|C2|HNO₃ gives the NO₂ group. H₂SO₄ only helps it by taking up water.
+ba12.57|R1|C=C is 1.34 Å and C≡C 1.20 Å.
+ba12.58|C1|The chain is the same, and only the place of the OH group differs.
+ba12.59|C2|A hydrogen on a triple-bonded carbon can be replaced by a metal, as in an acid.
+ba12.60|C2|The lone pair of nitrogen feeds electrons into the ring.
+ba12.61|C2|Each alkyl group pushes electrons to the positive carbon and spreads the charge.
+ba12.62|R1|Its formula is R–Mg–X. Victor Grignard received the Nobel Prize of 1912 for it.
+ba12.63|R1|It is about 40% methanal in water and hardens proteins.
+ba12.64|R1|It is 2,4,6-trinitrophenol, a yellow solid that is a strong acid.
+ba12.65|R1|A lack of iodine makes the gland swell: goitre. Iodised salt prevents it.
+ba12.66|R1|All angles are 109.5°.
+ba12.67|R1|It is the heat that warms 1 g of water by 1 °C.
+ba12.68|R1|At constant volume the heat is equal to ΔE instead.
+ba12.69|R1|A solid has a constant concentration, so AgCl is left out.
+ba12.70|R1|It holds the metal with six atoms, two N and four O.
+ba12.71|C1|They eat other animals. Primary consumers are herbivores.
+ba12.72|R1|Phosphorus is a part of ATP, DNA and phospholipids.
+ba12.73|R1|The epiglottis closes the glottis when we swallow.
+ba12.74|R1|It is made by the adrenal cortex and acts on the kidney tubules.
+ba12.75|R1|The tendrils of peas coil round a support in this way.
+ba12.77|R1|Cholesterol, the parent of the sex hormones, has this skeleton of four joined rings.
+ba12.78|R1|The enzyme is not used up, and the equilibrium does not change.
+ba12.79|R1|If they burst, their enzymes can digest the cell itself. De Duve found them.
+ba12.80|R1|A genus is the group next above the species: the cat and the wild cat are both Felis.
+ba12.81|R1|It is a net of sugar chains joined by short peptides. Penicillin stops its making.
+ba12.82|R1|Bread mould and other moulds are Fungi. Slime moulds are protists.
+ba12.83|R1|They enter the host cell but do not break its membrane.
+ba12.84|R1|Cassia fistula is amaltas, and Rosa indica the rose.
+ba12.85|R1|Musci are the mosses, which belong to the bryophytes.
+ba12.86|R1|A sea horse has gills, fins and a backbone. The cuttlefish is a mollusc.
+ba12.87|R1|It takes place in the cytoplasm and needs no oxygen.
+ba12.88|R1|He has 46 chromosomes in all, and his sperm decides the sex of the child.
+ba12.89|R1|It was first tried in 1990 in a girl who lacked the enzyme ADA.
+ba12.90|R1|They are the only cells that divide by meiosis.
+ba12.91|A2|A = T = 36%, so G + C = 28% and G = 14%. The isotope of nitrogen does not change the share of the bases.
+ba12.92|R1|They fix nitrogen, make nitrate and also set nitrogen free again.
+ba12.93|R1|It has scattered trees and a long dry season, as in East Africa.
+ba12.94|A3|F₁: XᴮY male and XᴮXᴳ female. Their young are XᴮXᴮ, XᴮXᴳ, XᴮY and XᴳY in equal numbers.
+ba12.95|R1|A chemical, such as acetylcholine, crosses the narrow gap.
+ba12.96|R1|A hypha is a thread of a fungus.
+ba12.97|R1|A lizard grows a new tail, and Planaria grows a whole body from a piece.
+ba12.98|R2|This is the number of the textbook; other sources give up to 630 pairs for Ophioglossum.
+ba12.99|C2|When the ventricles press harder than the arteries, blood pushes these valves open and closes the bicuspid and tricuspid.
+ba12.100|R1|The person is a male with small testes who usually has no sperms.

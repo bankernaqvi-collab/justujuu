@@ -581,12 +581,6 @@
    "With a plus sign x must be a product whose concentration grows. The options call x a reactant, and the key speaks of solubility. So no option fits."
   ]
  },
- "sindh-2012": {
-  "76": [
-   "E",
-   "The human body has more than 600 muscles."
-  ]
- },
  "sindh-2008": {
   "95": [
    "C",
@@ -2593,6 +2587,168 @@
   "191": [
    "-",
    "Pattern baldness is influenced by sex hormones but its main gene is autosomal, and albinism is autosomal too. None of the options is a clear sex-linked trait such as colour blindness."
+  ]
+ },
+ "sindh-2012": {
+  "1": [
+   "E",
+   "."
+  ],
+  "2": [
+   "B",
+   "."
+  ],
+  "16": [
+   "D",
+   "."
+  ],
+  "56": [
+   "-",
+   "Both a variable oxidation state and a suitable surface help catalysis: compounds such as V₂O₅ work by the first and metals such as nickel by the second. The key names the surface."
+  ],
+  "76": [
+   "E",
+   "The human body has more than 600 muscles."
+  ]
+ },
+ "balochistan-2012": {
+  "1": [
+   "E",
+   "."
+  ],
+  "2": [
+   "B",
+   "."
+  ],
+  "16": [
+   "D",
+   "."
+  ],
+  "56": [
+   "-",
+   "Both a variable oxidation state and a suitable surface help catalysis: compounds such as V₂O₅ work by the first and metals such as nickel by the second. The key names the surface."
+  ],
+  "76": [
+   "E",
+   "The human body has more than 600 muscles."
+  ]
+ },
+ "punjab-2012": {
+  "36": [
+   "B",
+   "."
+  ],
+  "44": [
+   "A",
+   "."
+  ],
+  "147": [
+   "B",
+   "."
+  ],
+  "213": [
+   "B",
+   "."
+  ],
+  "3": [
+   "-",
+   "Between two opposite currents the two fields add, so Y has the strongest field, and X and Z are equal by symmetry. None of the options says this; the key names X."
+  ],
+  "148": [
+   "-",
+   "β-cells lie in the pancreas and not in the liver; there they secrete insulin. The official key has no answer for this question: UHS cancelled it."
+  ]
+ },
+ "kp-2012": {
+  "85": [
+   "D",
+   "."
+  ],
+  "163": [
+   "C",
+   "."
+  ],
+  "18": [
+   "-",
+   "Bile salts are sodium salts such as glycocholate. Bilirubin and biliverdin are bile pigments, so none of the options is right as asked. The key names the two pigments."
+  ],
+  "19": [
+   "-",
+   "The aromatic character of benzene is the delocalization of its electrons, so two options say the same. The key names the aromatic character."
+  ],
+  "20": [
+   "-",
+   "KEmax = hf − φ depends on the frequency and on the work function. No option names both; the key says “frequency only”."
+  ],
+  "25": [
+   "-",
+   "“Hard hit” and “severely hit” both mean badly damaged and both sentences are correct. The key names the first."
+  ],
+  "46": [
+   "-",
+   "“Complain about somebody” is standard English and “complain against” is also used, mostly in South Asia. The key names against."
+  ],
+  "105": [
+   "-",
+   "Cholera and rabies vaccines are usually made from killed germs, as are those for typhoid and plague. So two options fit; the key names typhoid and plague."
+  ],
+  "108": [
+   "-",
+   "Lactose is a disaccharide and glucose a monosaccharide, so neither is a polysaccharide. The key names glucose."
+  ],
+  "116": [
+   "-",
+   "In vacuum the speed is the same for all these waves, and a given wave keeps its frequency and wavelength too. The key names frequency."
+  ],
+  "119": [
+   "-",
+   "In a spring the extension is the displacement, and for a wire the law joins stress and strain. More than one option is right; the key names force and extension."
+  ],
+  "146": [
+   "-",
+   "“Each of them”, “Each one of them” and “Every one of them” all take “deserves” and are correct. The key names the first."
+  ],
+  "158": [
+   "-",
+   "The first two options are the same in our copy, [Ag(NH3)2]Cl, which is the right formula."
+  ],
+  "178": [
+   "-",
+   "NH₃, ether and I⁻ have lone pairs and are Lewis bases, and so is the cyanide ion. The key names CN, whose charge is lost in our copy."
+  ],
+  "189": [
+   "-",
+   "More water molecules mean a higher water potential, so this is a direct relation. It is the osmotic (solute) potential that rises when water becomes less. The key names water potential."
+  ],
+  "196": [
+   "-",
+   "The centre of thirst is the hypothalamus, which is not among the options. The key names the pituitary gland."
+  ]
+ },
+ "islamabad-2012": {
+  "24": [
+   "B",
+   "."
+  ],
+  "35": [
+   "B",
+   "."
+  ],
+  "27": [
+   "-",
+   "Blowing harder gives a higher harmonic, but it also makes the sound louder (amplitude and intensity). So the key, “III only”, is not complete."
+  ],
+  "41": [
+   "-",
+   "Antibodies are found in blood, plasma, lymph and also saliva (IgA). None of the options is right; the key names lymph."
+  ],
+  "45": [
+   "-",
+   "All daughters get his affected X and are carriers, and all sons are normal. The first option comes nearest, but our copy says 0% in place of 100% carriers."
+  ],
+  "48": [
+   "-",
+   "Progesterone prepares the uterus and also holds back LH. So two options are right; the key names the first."
   ]
  }
 }

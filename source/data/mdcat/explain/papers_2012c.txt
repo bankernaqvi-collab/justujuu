@@ -1,0 +1,182 @@
+kp12.1|C1|Each mole fraction is a part of the whole, and all parts together make 1.
+kp12.2|A1|The sum lies between 20 − 10 = 10 N and 20 + 10 = 30 N.
+kp12.3|A1|Four are made and two are used.
+kp12.4|C2|The molecules attract each other less in the mixture, so they leave the liquid more easily.
+kp12.5|C1|A force changes motion or shape. The mass stays the same.
+kp12.6|R1|We bring something to the place where the speaker is.
+kp12.7|R1|EcoRI, for example, cuts only at GAATTC.
+kp12.8|R1|It stays inside the glass by total internal reflection.
+kp12.9|C1|A double bond is shorter and stronger than a single one.
+kp12.10|R1|It is the stress hormone and also closes the stomata.
+kp12.12|R1|It is very large, about 10⁵.
+kp12.13|A1|“This jug” becomes the subject, which is singular: has been broken.
+kp12.14|R1|From there the blood carries urea to the kidneys.
+kp12.15|R1|Fats are esters of glycerol and fatty acids.
+kp12.16|C1|Light sets electrons free in the material. LDRs switch on street lamps in the evening.
+kp12.17|R1|“Remember to …” is reported with “remind”.
+kp12.21|C1|T = 2π√(m/k): a larger mass moves more slowly.
+kp12.22|R1|Glycogenesis is the making of glycogen.
+kp12.23|R1|FeSO₄ and conc. H₂SO₄ give a brown ring of [Fe(NO)]²⁺.
+kp12.24|R1|A photodiode does the opposite.
+kp12.26|R1|It has very many mitochondria and rests between beats.
+kp12.27|R1|Too much bilirubin turns the skin and eyes yellow.
+kp12.28|R1|A shorter wavelength means more energy.
+kp12.29|C1|Light from the outer and the inner side of the thin film meets.
+kp12.30|A1|Did not kill → was not killed.
+kp12.31|R1|Tt is an example. A homozygous one has two equal alleles.
+kp12.32|C2|Three chlorine atoms pull electrons away and make the ion stable.
+kp12.33|C1|Gravity acts, but the satellite and all in it fall with the same acceleration.
+kp12.34|R2|Zmₚ + Nmₙ minus the mass of the nucleus is the mass defect, and times c² it is energy.
+kp12.35|A1|The names of subjects are singular, and “is” in the second part shows the present.
+kp12.36|R1|Red marrow makes blood cells and yellow marrow stores fat.
+kp12.37|R1|A few RNA molecules, called ribozymes, also act as enzymes.
+kp12.38|A1|A half-life is the time to reach 50%, so 44 years. This is not among the choices.
+kp12.39|R1|It means to talk without coming to the point.
+kp12.40|R1|In the stratosphere it protects us from UV light.
+kp12.41|R1|The rest is water. The two boil together as one mixture.
+kp12.42|C1|Faraday’s law: e.m.f. = −ΔΦ/Δt.
+kp12.43|R1|Neurons are cells of nervous tissue.
+kp12.44|R1|It tells primary, secondary and tertiary alcohols apart.
+kp12.45|C1|Sound, a longitudinal wave, cannot be polarised.
+kp12.47|R1|In most people Broca’s and Wernicke’s areas lie there.
+kp12.48|C1|They are held by –CO–NH– links, as in proteins.
+kp12.49|R1|It is used in glass and in the borax bead test.
+kp12.50|A1|Can → could, you → I/he, this → that.
+kp12.51|R1|They have a red and a far-red form and measure the night.
+kp12.52|A1|1 ÷ 1.661 × 10⁻²⁴ = 6.022 × 10²³.
+kp12.53|C2|Equal charges on its surface push each other apart.
+kp12.54|A1|AA, Aa and aa.
+kp12.55|A1|n = Q/e = 1 ÷ 1.602 × 10⁻¹⁹ = 6.24 × 10¹⁸. Our copy printed 6.42.
+kp12.56|R1|He studied plants, and Schwann, a zoologist, animals (1838–39).
+kp12.57|C2|Rate = k(a − x)²: the power 2 is the order.
+kp12.58|R1|This was the definition until 2019. Now the mole is fixed by the number 6.02214076 × 10²³.
+kp12.59|R1|Proteins are made on the rough one.
+kp12.60|R1|Samples are titrated at fixed times. The others are physical methods.
+kp12.61|A1|Area is proportional to r², so the percentage is doubled.
+kp12.62|C1|Ribose has an OH where deoxyribose has only H.
+kp12.63|R1|It is a hard plastic that does not melt again.
+kp12.64|C2|Le Chatelier: heat drives the reaction that takes it in.
+kp12.65|C2|The bullet falls a little on its way.
+kp12.66|R1|Nitrosomonas makes the nitrite first.
+kp12.67|C2|These compounds hold much carbon, and a part of it stays behind as soot.
+kp12.68|A1|CH₃COOH + CH₃OH → CH₃COOCH₃ + H₂O.
+kp12.69|R1|Power stays the same in the ideal case.
+kp12.70|R1|It is the natural auxin and makes cells longer.
+kp12.71|C2|Only Cl⁻ gives an electron readily. The others already have a noble-gas shell and hold it tightly.
+kp12.72|A1|From R/3 each is R, and R + R + R = 3R.
+kp12.73|R1|“For” is used with a length of time and “since” with a starting point.
+kp12.74|R1|Cortisol, aldosterone and testosterone are examples.
+kp12.75|C1|Its unit is the volt, energy per charge, without a direction in space.
+kp12.76|R1|It protects from tuberculosis and is given soon after birth.
+kp12.77|R2|The word means a group of three powerful ones.
+kp12.78|C1|The vertical part is zero there, and only the horizontal part is left.
+kp12.79|R1|“Ought to” + base form, and we join a club without a preposition.
+kp12.80|R1|It takes place in the S phase.
+kp12.81|R1|The phrase is “to bless someone with”.
+kp12.82|R1|Its inner cells become chondroblasts. Cartilage has no blood vessels.
+kp12.83|R2|2CH₄ + O₂ → 2CH₃OH. In plenty of air CO₂ would be formed.
+kp12.84|R1|Glass has no such order.
+kp12.85|R2|In fungi the nuclear envelope stays, and the spindle forms inside the nucleus. The key said Protista.
+kp12.87|C1|The induced current works against the change, so work must be done to make it.
+kp12.88|R1|The centre lies in the temporal lobe.
+kp12.89|R1|Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O: the oxide is amphoteric.
+kp12.90|A2|Zeros between other digits and zeros at the end after the point count.
+kp12.91|R1|It means in the shortest time.
+kp12.92|R1|It empties into the left subclavian vein.
+kp12.93|C1|Both atoms of a C=O group are sp².
+kp12.94|R1|A driver uses one on the steering wheel.
+kp12.95|C1|Glucose is oxidised in the first and CO₂ is reduced in the second.
+kp12.96|R1|Bacteria make it where air is missing, as in deep rubbish heaps.
+kp12.97|C1|Two equal and opposite forces along one line can cancel. One alone never can.
+kp12.98|A1|t = √(2h/g) = √(156.8 ÷ 9.8) = 4 s.
+kp12.99|A2|6 C–H and 3 C–C bonds. The other two bonds are π.
+kp12.100|R1|Both are also at right angles to the direction of travel.
+kp12.101|R1|E = −ΔV/Δr, in volts per metre.
+kp12.102|R1|The vagus is the tenth pair.
+kp12.103|C2|Ethyne has an acidic H and gives a white solid. Bromine and KMnO₄ act on both.
+kp12.104|A2|The electron must be lifted from −13.6 eV to zero.
+kp12.106|R2|The meant word is “knocking”. All three make the petrol burn evenly.
+kp12.107|A2|1/λ = R(1/9 − 0), so λ = 9/R = 820 nm.
+kp12.109|R1|It has the CH₃–CO group.
+kp12.110|R1|These lines end at n = 1.
+kp12.111|C1|It has 22 other chromosomes and one X.
+kp12.112|C1|Much energy is needed to pull the ions apart.
+kp12.113|A2|F = mv²/r becomes 2F, which is a rise of 100%.
+kp12.114|A2|AABB, AAbb, aaBB and aabb, one of each in 16.
+kp12.115|R1|They exist between all particles and grow with the number of electrons.
+kp12.117|C1|She has a second X with the normal gene. A man with the gene is colour-blind.
+kp12.118|R1|4s takes two electrons and 3d the other eight.
+kp12.120|R1|“The” before a name makes it a type: the great poet of Pashto.
+kp12.121|R1|It is formed when succinyl CoA becomes succinate.
+kp12.122|A1|Products over reactants, and every coefficient is 1.
+kp12.123|R1|Radio waves of just the right frequency turn the protons in a magnetic field.
+kp12.124|C1|It has one chain with one haem. Haemoglobin has four.
+kp12.125|R1|Moist air collects in the pits, so less water is lost.
+kp12.126|A1|r is proportional to n², and 2² = 4.
+kp12.127|R1|CRO stands for cathode ray oscilloscope.
+kp12.128|C1|AB has no antibodies in the plasma and can receive from all groups.
+kp12.129|R1|Heat is either stored as internal energy or changed into work.
+kp12.130|C1|A man has only one X, so one gene is enough.
+kp12.131|A1|3.2 ÷ 32 = 0.1 mole, and 0.1 × 22.4 = 2.24 dm³.
+kp12.132|C1|Protons stay fixed in the nucleus.
+kp12.133|R1|It is Penicillium.
+kp12.134|C2|It is nitrogen, with a stable half-filled 2p. Phosphorus is larger and holds its electrons less.
+kp12.135|C1|The magnetic force is at right angles to the motion and does no work.
+kp12.136|R1|They lie in the islets of Langerhans. Alpha cells make glucagon.
+kp12.137|C1|CO hardly reacts with water. CO₂ gives a weak acid, the other two strong ones.
+kp12.138|C1|Two bond pairs lie opposite each other: 180°.
+kp12.139|R1|Millikan found e = 1.6 × 10⁻¹⁹ C in 1909.
+kp12.140|A1|Did … buy → was … bought.
+kp12.141|R1|This holds for the stable form, such as graphite for carbon.
+kp12.142|A2|The sum and the difference are the diagonals of a rectangle.
+kp12.143|R1|Green light is mostly sent back.
+kp12.144|R1|For NaCl it is about 787 kJ/mol.
+kp12.145|A1|Both move together: a = 40 ÷ (1 + 3) = 10 m s⁻².
+kp12.147|R1|They have smooth muscle, which can narrow them in asthma.
+kp12.148|R1|Fibres belong to it too. Sieve tubes and companion cells are phloem.
+kp12.149|C1|Only the acid is stronger than carbonic acid.
+kp12.151|R1|To approve OF something, and “does” takes the base form.
+kp12.152|R1|The delay lets the atria empty first.
+kp12.153|R1|It is alum: its Al³⁺ gathers the fine mud into lumps.
+kp12.154|R1|Guldberg and Waage gave it in 1864.
+kp12.155|C1|They are longitudinal in air.
+kp12.156|R1|A wish with “may” is reported with “prayed” and “might”.
+kp12.157|R1|A cross with the homozygous recessive shows the hidden genotype.
+kp12.159|C2|Half the length stretches half as much under the same force.
+kp12.160|R1|They protect chlorophyll and pass light energy to it.
+kp12.161|C1|Zinc has the more negative electrode potential.
+kp12.162|A2|a = 3 m/s², v = 12 m/s, and ½ × 2 × 144 = 144 J.
+kp12.163|R1|“If” + past simple takes “would” + base form. The key named the form of the third conditional.
+kp12.164|A2|The second derivative of 2At² is 4A.
+kp12.165|R1|Cohesion is the attraction of water molecules to each other.
+kp12.166|C1|Hydrogen must be joined to N, O or F.
+kp12.167|R1|At steady temperature their V–I graph is a straight line.
+kp12.168|R1|It flowers when the night is long enough.
+kp12.169|R1|One ripe apple in a bag ripens the others.
+kp12.170|C1|It has two units, glucose and fructose. Oligosaccharides have two to ten.
+kp12.171|A1|A stays 24 and Z rises by one: beta decay.
+kp12.173|C1|Sodium ethoxide, C₂H₅O⁻Na⁺, is formed with hydrogen gas.
+kp12.174|A1|360° ÷ 60 × 5 = 30°.
+kp12.175|R1|Twice the amplitude carries four times the energy.
+kp12.176|R1|A red blood cell, 7 to 8 microns, just passes through.
+kp12.177|R1|TT and Tt plants are both tall.
+kp12.179|R1|Diodes let the current pass in one direction only.
+kp12.180|R1|Kurosawa found it in Gibberella, which makes rice plants too tall.
+kp12.181|R1|NH₂ and COOH stand on the same carbon.
+kp12.182|C1|Both are measured in volts.
+kp12.183|R1|Osteoblasts lay down the new bone.
+kp12.184|R1|Three molecules join in a hot tube: 3C₂H₂ → C₆H₆.
+kp12.185|A1|1 Ci = 3.7 × 10¹⁰ Bq.
+kp12.186|R1|Ligaments join bone to bone.
+kp12.187|C1|They are solids with high melting points because of their ionic form.
+kp12.188|A2|f₀ = φ/h = 6.63 × 1.6 × 10⁻¹⁹ ÷ (6.63 × 10⁻³⁴) = 1.6 × 10¹⁵ Hz.
+kp12.190|C1|The difference in electronegativity is the smallest.
+kp12.191|C2|Both feet stand on the same wire, so no current flows through the body.
+kp12.192|R1|A flight that leaves late is delayed. Detained means kept in custody.
+kp12.193|R1|It makes the collecting ducts take back water.
+kp12.194|R1|Primary alcohols give aldehydes, and tertiary ones resist.
+kp12.195|A1|In I = I₀ sin ωt the peak is I₀.
+kp12.197|C1|Water is given off when its two monomers join.
+kp12.198|R1|In metals only electrons move.
+kp12.199|R1|This is apical dominance. Cutting the tip makes a plant bushy.
+kp12.200|R1|Its monomer is isoprene, 2-methyl-1,3-butadiene. Vulcanising with sulfur makes it stronger.

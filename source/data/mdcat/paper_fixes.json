@@ -9366,5 +9366,1476 @@
     "v ∝ 1/r²"
    ]
   }
+ },
+ "sindh-2012": {
+  "1": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: He brought down the tiger with his first shot.",
+   "o": [
+    "brought",
+    "down",
+    "with",
+    "first shot",
+    "No error"
+   ]
+  },
+  "2": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: The noise of the traffic make it impossible for us to work with the windows open.",
+   "o": [
+    "The noise",
+    "make",
+    "for us",
+    "with the",
+    "No error"
+   ]
+  },
+  "3": {
+   "q": "Complete the sentence with the most appropriate word: He got off his bicycle and ______ it through the gate."
+  },
+  "4": {
+   "q": "Complete the sentence with the most appropriate word: Somebody has not turned the tap ______."
+  },
+  "5": {
+   "q": "Read the passage and answer the question. To inquire after the meaning or object of one's own existence or of creation generally, has always seemed to me absurd from an objective point of view. And yet everybody has certain ideals which determine the direction of his endeavors and his judgments. In this sense, I have never looked upon ease and happiness as ends in themselves: such an ethical basis I call more proper for a herd of swine. The ideals which have lighted me on my way and time after time given me new courage to face life cheerfully, have been Truth, Goodness, and Beauty. Without the sense of fellowship with men of like mind, of preoccupation with the objective, the eternally unattainable in the field of art and scientific research, life would have seemed to me empty. The ordinary objects of human endeavor (property, outward success, luxury) have always seemed to me contemptible. The author of the passage followed which of the following objectives? I. Truth II. Goodness III. Beauty IV. Saints",
+   "o": [
+    "I Only",
+    "II Only",
+    "I & II Only",
+    "I, II & III Only",
+    "I, II, III, IV"
+   ]
+  },
+  "6": {
+   "q": "Read the passage and answer the question. To inquire after the meaning or object of one's own existence or of creation generally, has always seemed to me absurd from an objective point of view. And yet everybody has certain ideals which determine the direction of his endeavors and his judgments. In this sense, I have never looked upon ease and happiness as ends in themselves: such an ethical basis I call more proper for a herd of swine. The ideals which have lighted me on my way and time after time given me new courage to face life cheerfully, have been Truth, Goodness, and Beauty. Without the sense of fellowship with men of like mind, of preoccupation with the objective, the eternally unattainable in the field of art and scientific research, life would have seemed to me empty. The ordinary objects of human endeavor (property, outward success, luxury) have always seemed to me contemptible. Which of the following is contemptible for the author?"
+  },
+  "7": {
+   "q": "Choose the word most similar in meaning to the word in capital letters. FREIGHT:"
+  },
+  "8": {
+   "q": "Choose the word most similar in meaning to the word in capital letters. HARDSHIP:"
+  },
+  "9": {
+   "q": "Choose the word that is most nearly opposite in meaning to the word in capital letters. NEGLIGIBLE:"
+  },
+  "10": {
+   "q": "Choose the word that is most nearly opposite in meaning to the word in capital letters. ELEGANT:"
+  },
+  "11": {
+   "o": [
+    "I only",
+    "II only",
+    "III only",
+    "II and III only",
+    "I, II and III"
+   ]
+  },
+  "12": {
+   "o": [
+    "M = 9.1 x 10⁻³¹ kg",
+    "M = 1.6027 x 10⁻²⁷ kg",
+    "M = 5.98 x 10²⁴ kg",
+    "M = 6.02 x 10²³ kg",
+    "M = 3 x 10⁸ kg"
+   ]
+  },
+  "14": {
+   "q": "What is the change in gravitational potential energy when 7000 N elevator moves from street level to the top of building 300 m above the street level?"
+  },
+  "15": {
+   "q": "A body of mass 0.025 kg attached to a spring is displaced through 0.1 m to the right of equilibrium position. If the spring constant is 0.4 N/m and its velocity at the end of displacement is 0.4 m/sec then its total energy will be:",
+   "o": [
+    "4 x 10⁻³ J",
+    "0.0002 J",
+    "0.000001 J",
+    "0.2 J",
+    "0.04 J"
+   ]
+  },
+  "16": {
+   "q": "The unit of luminous intensity is __________."
+  },
+  "17": {
+   "q": "If A = 2i + 3j − k and B = 4i + 2j − 2k, find a vector X which is parallel to A but has the magnitude of B.",
+   "o": [
+    "√(12/7) (2i + 3j − k)",
+    "√(7/12) (4i + 2j − 2k)",
+    "√(7/12) (2i + 3j + k)",
+    "√(3/5) (i + 2j − 3k)",
+    "√(5/12) (3i + 5j − 2k)"
+   ]
+  },
+  "18": {
+   "q": "If A = 3i + 6j − 2k then the unit vector parallel to A will be:",
+   "o": [
+    "(3i + 6j + 2k)/7",
+    "3/7 i + 6/7 j − 2/7 k",
+    "3/7 i + 6/7 j + 2/7 k",
+    "7/(3i + 6j − 2k)",
+    "7/(3i + 6j + 2k)"
+   ]
+  },
+  "21": {
+   "q": "A particle is projected at an angle of 45° with a velocity of 9.8m/s. The horizontal range will be: (g=9.8 m/s²).",
+   "o": [
+    "9.8/√2 m",
+    "9.8√2 m",
+    "9.8 m",
+    "4.9 m",
+    "3.1 m"
+   ]
+  },
+  "22": {
+   "q": "1 radian = __________ degrees."
+  },
+  "23": {
+   "q": "If l = r × p, where r = position vector and p = linear momentum, then l in the equation will be:",
+   "o": [
+    "current",
+    "length",
+    "angular momentum",
+    "torque",
+    "displacement"
+   ]
+  },
+  "25": {
+   "q": "A convex lens of focal length 20 cm, is used to form an erect image which is twice as large as the object, the position of the object will be ______ from the lens."
+  },
+  "26": {
+   "q": "A system absorbs 1000 Joules of heat and delivers 600 Joules of work, while losing 100 Joules of heat by conduction to the atmosphere, the change in the internal energy of the system will be:"
+  },
+  "27": {
+   "q": "__________ Is a device which makes use of mutual induction for stepping up or down an alternating e.m.f.",
+   "o": [
+    "Sonometer",
+    "Transformer",
+    "Ammeter",
+    "Voltmeter",
+    "Potentiometer"
+   ]
+  },
+  "28": {
+   "q": "In a circuit, there is a current of 5 amp which is changed such that the current falls to zero in 0.1 sec. If an average e.m.f. of 200 volts is induced, the self inductance of the circuit will be:",
+   "o": [
+    "4 henrys",
+    "5 henrys",
+    "6 henrys",
+    "7 henrys",
+    "8 henrys"
+   ]
+  },
+  "29": {
+   "q": "The instrument(s) which work on the principle of Wheatstone bridge is/are:"
+  },
+  "30": {
+   "q": "An ammeter reads up to 1 A. Its internal resistance is 0.81 Ω. To increase the range to 10 A, the value of the required shunt is:",
+   "o": [
+    "0.3 Ω",
+    "0.9 Ω",
+    "0.09 Ω",
+    "0.03 Ω",
+    "1.3 Ω"
+   ]
+  },
+  "32": {
+   "q": "The energy of an X-ray quantum of wavelength 1.0 x 10⁻¹⁰ m is:",
+   "o": [
+    "1.99 x 10⁻¹⁵ J",
+    "3x10⁸ J",
+    "6.6 x 10⁻³⁴ J",
+    "19.89 x 10⁻²⁶ J",
+    "1.99 Joules"
+   ]
+  },
+  "33": {
+   "o": [
+    "1.0974 x 10⁻⁷ m",
+    "4 nm",
+    "364.6 nm",
+    "3.64 m",
+    "480 nm"
+   ]
+  },
+  "34": {
+   "q": "To remove the huge amount of heat energy in nuclear reactor, __________ are used."
+  },
+  "35": {
+   "q": "The half life of C¹⁴ is about:"
+  },
+  "36": {
+   "q": "The equation ΔU = ΔQ refers to:",
+   "o": [
+    "Isothermal process",
+    "Adiabatic process",
+    "Isochoric process",
+    "Isobaric process",
+    "Carnot cycle"
+   ]
+  },
+  "37": {
+   "q": "Two capacitors C₁ = 3μf and C₂ = 6μf are in series across a 90 volts D.C supply. The total capacitance is given by:"
+  },
+  "38": {
+   "o": [
+    "10⁻³ C",
+    "10⁻² C",
+    "10⁻¹ C",
+    "10⁵ C",
+    "10⁻⁹ C"
+   ]
+  },
+  "39": {
+   "o": [
+    "2.4 A",
+    "240 A",
+    "0.416 A",
+    "41.6 A",
+    "416 A"
+   ]
+  },
+  "40": {
+   "q": "A bulb having a resistance of 150 Ω is connected to a 225 volt source, the current in the bulb will be:"
+  },
+  "41": {
+   "q": "If the reaction: P + Q → R + S is described as being of zero order with respect to P, it means that:",
+   "o": [
+    "P is a catalyst in this reaction",
+    "No P molecules possess sufficient energy to react",
+    "the concentration of P does not change during the reaction",
+    "The rate of reaction is independent of the concentration of P",
+    "The rate of reaction is proportional to the concentration of Q"
+   ]
+  },
+  "43": {
+   "q": "The oxidation number of all the elements in free state is __________."
+  },
+  "44": {
+   "q": "Sum of all the exponents of molar concentration of the reactants present in the rate equation is known as __________.",
+   "o": [
+    "molecularity",
+    "order of reaction",
+    "rate of reaction",
+    "Gradient",
+    "slope"
+   ]
+  },
+  "46": {
+   "q": "2 grams of H₂ contain ______ molecules.",
+   "o": [
+    "12.04 x10²³",
+    "6.02 x 10²³",
+    "3.01x10²³",
+    "1.008",
+    "2"
+   ]
+  },
+  "47": {
+   "q": "The comparative rates of diffusion of He and SO₂ will be ______ (He : SO₂)."
+  },
+  "48": {
+   "q": "The unit of viscosity is __________."
+  },
+  "50": {
+   "q": "Cl + e⁻ → Cl⁻, ΔH = −348 kJ/mol. The value −348 kJ/mol in this case will be:"
+  },
+  "51": {
+   "q": "Nitrogen dioxide decomposes on heating according to the following equation 2NO₂(g) ⇌ 2NO(g) + O₂(g). When 4 moles of nitrogen dioxide were put into a 1 dm³ container and heated to a constant temperature, the equilibrium mixture contained 0.8 moles of oxygen. What is the numerical value of the equilibrium constant, Kc, at the temperature of the experiment?",
+   "o": [
+    "0.8² x 0.8 / 4²",
+    "1.6 x 0.8 / 2.4²",
+    "1.6² x 0.8 / 4²",
+    "1.6² x 0.8/ 2.4²"
+   ]
+  },
+  "52": {
+   "q": "H₂S is an example of __________ hydride."
+  },
+  "53": {
+   "o": [
+    "NaOH",
+    "NaHCO₃",
+    "Na₂CO₃",
+    "CuSO₄",
+    "NaCl"
+   ]
+  },
+  "54": {
+   "q": "For the reaction (where X is a halogen) 2M + X₂ → 2MX, if M is metal, it is more likely to be:"
+  },
+  "55": {
+   "q": "Which one is not true for H₂SO₄?."
+  },
+  "57": {
+   "q": "The C-C bond distance is",
+   "o": [
+    "1.10 Å",
+    "1.20 Å",
+    "1.30 Å",
+    "1.54 Å",
+    "1.34 Å"
+   ]
+  },
+  "58": {
+   "q": "CH₃–CH₂–CH₂–OH (1-propanol) and CH₃–CH(OH)–CH₃ (2-propanol) are examples of ______."
+  },
+  "59": {
+   "q": "CH≡CH + 2AgNO₃ → AgC≡CAg + 2HNO₃ represents the ______ property of acetylene."
+  },
+  "60": {
+   "q": "The –NH₂ group on a benzene ring is:",
+   "o": [
+    "meta-directing and deactivating group",
+    "ortho-para directing and deactivating group",
+    "ortho-para directing and activating group",
+    "ortho-directing and activating only",
+    "para-directing and deactivating only"
+   ]
+  },
+  "61": {
+   "o": [
+    "CH₃⁺ > RCH₂⁺ > R₂CH⁺ > R₃C⁺",
+    "R₃C⁺ > R₂CH⁺ > RCH₂⁺ > CH₃⁺",
+    "R₃C⁺ > CH₃⁺ > R₂CH⁺ > RCH₂⁺",
+    "R₂CH⁺ > CH₃⁺ > RCH₂⁺ > R₃C⁺",
+    "R₃C⁺ > R₂CH⁺ > CH₃⁺ > RCH₂⁺"
+   ]
+  },
+  "62": {
+   "q": "RMgX is an organometallic compound, generally known as:"
+  },
+  "63": {
+   "q": "__________ is used as preservative for life specimens.",
+   "o": [
+    "H₂SO₄",
+    "Ammonia",
+    "Methanol",
+    "NaOH",
+    "Formalin"
+   ]
+  },
+  "64": {
+   "q": "The structural formula of picric acid is:",
+   "o": [
+    "CH₃ – COOH",
+    "[benzene ring with two -COOH groups]",
+    "[benzene ring with -OH and -COOH groups]",
+    "[benzene ring with -OH and -NO₂ groups]",
+    "[benzene ring with -OH and three -NO₂ groups]"
+   ]
+  },
+  "65": {
+   "q": "______is needed in thyroxine, the hormone of thyroid gland.",
+   "o": [
+    "Mg⁺⁺",
+    "K⁺",
+    "Ca⁺⁺",
+    "Iodine",
+    "Zinc"
+   ]
+  },
+  "66": {
+   "q": "Sp³ hybridization in CH₄ gives it ______ geometry.",
+   "o": [
+    "Linear",
+    "Coplanar",
+    "Tetrahedral",
+    "Trigonal pyramid",
+    "Octahedral"
+   ]
+  },
+  "67": {
+   "q": "1 calorie = ______ Joules."
+  },
+  "68": {
+   "q": "The amount of heat provided to a system at constant pressure (qₚ) is equal to __________."
+  },
+  "69": {
+   "q": "AgCl ⇌ Ag⁺ + Cl⁻. The Ksp for the reaction will be:",
+   "o": [
+    "Ksp = [AgCl] / [Ag⁺][Cl⁻]",
+    "Ksp = [Ag⁺][Cl⁻] / [AgCl]",
+    "Ksp = [Ag⁺][Cl⁻]",
+    "Ksp = [AgCl]",
+    "Ksp = [Ag⁺] / [Cl⁻]"
+   ]
+  },
+  "70": {
+   "q": "EDTA ion is a ______ ligand."
+  },
+  "71": {
+   "q": "The secondary and tertiary consumers are also known as:"
+  },
+  "72": {
+   "q": "Plants absorb it in the form of soluble phosphates. It is present abundantly in growing and storage organs of plants. What is it?",
+   "o": [
+    "H₂O",
+    "CO₂",
+    "K",
+    "P",
+    "N"
+   ]
+  },
+  "73": {
+   "q": "Pharynx leads air into ______ through glottis."
+  },
+  "74": {
+   "q": "The concentration of Na ions in the body fluids is controlled by ______hormone."
+  },
+  "75": {
+   "q": "The movement of plants in response to touch stimulus is called:"
+  },
+  "77": {
+   "q": "Steroids consist of ______ 6-membered carbon rings and one 5-membered carbon ring."
+  },
+  "80": {
+   "q": "Closely related species are grouped together into __________."
+  },
+  "81": {
+   "q": "The cell wall of most of the bacteria has a unique macromolecule called __________."
+  },
+  "83": {
+   "q": "Parasitic fungi absorb nutrients directly from the living host with the help of special hyphal tips called __________."
+  },
+  "86": {
+   "q": "Which one of the following is a fish?"
+  },
+  "87": {
+   "q": "Glucose → 2 pyruvic acid + 2H₂O; 2ADP + 2Pi → 2ATP; 2NAD⁺ + 4H → 2NADH + 2H⁺. These three reactions collectively constitute ______."
+  },
+  "88": {
+   "q": "The genotype of normal male in humans is __________ chromosomes."
+  },
+  "89": {
+   "o": [
+    "allele transplant",
+    "physiotherapy",
+    "Gene therapy",
+    "mutation",
+    "cloning"
+   ]
+  },
+  "91": {
+   "q": "Cells from a bacterial clone were grown for many generations on a medium in which all the nitrogen compounds contained only the isotope nitrogen 15 (¹⁵N). Adenine comprised 36% of the nitrogen bases present. A sample of these bacteria was transferred to a medium in which the only nitrogen source was ¹⁴N and was provided with conditions suitable for asexual reproduction. What was the percentage of guanine in the DNA?"
+  },
+  "92": {
+   "q": "Nitrogen-cycle is facilitated by ______.",
+   "o": [
+    "Algae",
+    "Fungi",
+    "Bacteria",
+    "Virus",
+    "Earthquakes"
+   ]
+  },
+  "93": {
+   "q": "Savannah is an example of __________ ecosystem."
+  },
+  "94": {
+   "q": "In cats, the genes controlling coat-colour are co-dominant (incompletely dominant) and are carried on the X chromosomes. When a black female was mated with a ginger male the resulting litter consisted of black male and tortoise-shell female kittens. What phenotypic ratio would be expected in the F₂ generation?",
+   "o": [
+    "1 black male: 1 ginger male: 2 tortoise-shell females",
+    "1 black male: 1 ginger male: 1 tortoise-shell female 1 black female",
+    "2 black males: 1 tortoise-shell female: 1 ginger female black female",
+    "1 black male: 1 tortoise-shell female: 1 ginger female: 1 black female",
+    "2 black males: 1 tortoise-shell female: 1 black female"
+   ]
+  },
+  "95": {
+   "q": "The region where the impulse moves from one neuron to another __________ is called",
+   "o": [
+    "Axon",
+    "Dendrites",
+    "Synapse",
+    "Thalamus",
+    "Cerebellum"
+   ]
+  },
+  "97": {
+   "q": "__________ is the reconstruction of the lost part of the body.",
+   "o": [
+    "Growth",
+    "Development",
+    "Regeneration",
+    "Blastulation",
+    "Gastrulation"
+   ]
+  },
+  "98": {
+   "q": "Fern has __________ pairs of chromosomes."
+  }
+ },
+ "balochistan-2012": {
+  "1": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: He brought down the tiger with his first shot."
+  },
+  "2": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: The noise of the traffic make it impossible for us to work with the windows open.",
+   "o": [
+    "The noise",
+    "make",
+    "for us",
+    "with the",
+    "No error"
+   ]
+  },
+  "3": {
+   "q": "Complete the sentence with the most appropriate word: He got off his bicycle and ______ it through the gate."
+  },
+  "4": {
+   "q": "Complete the sentence with the most appropriate word: Somebody has not turned the tap ______."
+  },
+  "5": {
+   "q": "Read the passage and answer the question. To inquire after the meaning or object of one's own existence or of creation generally, has always seemed to me absurd from an objective point of view. And yet everybody has certain ideals which determine the direction of his endeavors and his judgments. In this sense, I have never looked upon ease and happiness as ends in themselves: such an ethical basis I call more proper for a herd of swine. The ideals which have lighted me on my way and time after time given me new courage to face life cheerfully, have been Truth, Goodness, and Beauty. Without the sense of fellowship with men of like mind, of preoccupation with the objective, the eternally unattainable in the field of art and scientific research, life would have seemed to me empty. The ordinary objects of human endeavor (property, outward success, luxury) have always seemed to me contemptible. The author of the passage followed which of the following objectives? I. Truth II. Goodness III. Beauty IV. Saints",
+   "o": [
+    "I Only",
+    "II Only",
+    "I & II Only",
+    "I, II & III Only",
+    "I, II, III, IV"
+   ]
+  },
+  "6": {
+   "q": "Read the passage and answer the question. To inquire after the meaning or object of one's own existence or of creation generally, has always seemed to me absurd from an objective point of view. And yet everybody has certain ideals which determine the direction of his endeavors and his judgments. In this sense, I have never looked upon ease and happiness as ends in themselves: such an ethical basis I call more proper for a herd of swine. The ideals which have lighted me on my way and time after time given me new courage to face life cheerfully, have been Truth, Goodness, and Beauty. Without the sense of fellowship with men of like mind, of preoccupation with the objective, the eternally unattainable in the field of art and scientific research, life would have seemed to me empty. The ordinary objects of human endeavor (property, outward success, luxury) have always seemed to me contemptible. Which of the following is contemptible for the author?"
+  },
+  "7": {
+   "q": "Choose the word most similar in meaning to the word in capital letters. FREIGHT:"
+  },
+  "8": {
+   "q": "Choose the word most similar in meaning to the word in capital letters. HARDSHIP:"
+  },
+  "9": {
+   "q": "Choose the word that is most nearly opposite in meaning to the word in capital letters. NEGLIGIBLE:"
+  },
+  "10": {
+   "q": "Choose the word that is most nearly opposite in meaning to the word in capital letters. ELEGANT:"
+  },
+  "12": {
+   "o": [
+    "M = 9.1 x 10⁻³¹ kg",
+    "M = 1.6027 x 10⁻²⁷ kg",
+    "M = 5.98 x 10²⁴ kg",
+    "M = 6.02 x 10²³ kg",
+    "M = 3 x 10⁸ kg"
+   ]
+  },
+  "15": {
+   "q": "A body of mass 0.025 kg attached to a spring is displaced through 0.1 m to the right of equilibrium position. If the spring constant is 0.4 N/m and its velocity at the end of displacement is 0.4 m/sec then its total energy will be:"
+  },
+  "17": {
+   "q": "If A = 2i + 3j − k and B = 4i + 2j − 2k, find a vector X which is parallel to A but has the magnitude of B.",
+   "o": [
+    "√(12/7) (2i + 3j − k)",
+    "√(7/12) (4i + 2j − 2k)",
+    "√(7/12) (2i + 3j + k)",
+    "√(3/5) (i + 2j − 3k)",
+    "√(5/12) (3i + 5j − 2k)"
+   ]
+  },
+  "18": {
+   "q": "If A = 3i + 6j − 2k then the unit vector parallel to A will be:",
+   "o": [
+    "(3i + 6j + 2k)/7",
+    "3/7 i + 6/7 j − 2/7 k",
+    "3/7 i + 6/7 j + 2/7 k",
+    "7/(3i + 6j − 2k)",
+    "7/(3i + 6j + 2k)"
+   ]
+  },
+  "19": {
+   "q": "If V = lim Δr/Δt (as Δt → 0), then V will be:"
+  },
+  "21": {
+   "o": [
+    "9.8/√2 m",
+    "9.8√2 m",
+    "9.8 m",
+    "4.9 m",
+    "3.1 m"
+   ]
+  },
+  "22": {
+   "o": [
+    "360°",
+    "180°",
+    "100°",
+    "57.3°",
+    "0.01745°"
+   ]
+  },
+  "23": {
+   "q": "If l = r × p, where r = position vector and p = linear momentum, then l in the equation will be:",
+   "o": [
+    "current",
+    "length",
+    "angular momentum",
+    "torque",
+    "displacement"
+   ]
+  },
+  "24": {
+   "o": [
+    "Diffraction",
+    "Polarization",
+    "Interference",
+    "Reflection",
+    "Absorption"
+   ]
+  },
+  "25": {
+   "q": "A convex lens of focal length 20 cm, is used to form an erect image which is twice as large as the object, the position of the object will be ______ from the lens."
+  },
+  "26": {
+   "q": "A system absorbs 1000 Joules of heat and delivers 600 Joules of work, while losing 100 Joules of heat by conduction to the atmosphere, the change in the internal energy of the system will be:"
+  },
+  "27": {
+   "q": "__________ Is a device which makes use of mutual induction for stepping up or down an alternating e.m.f.",
+   "o": [
+    "Sonometer",
+    "Transformer",
+    "Ammeter",
+    "Voltmeter",
+    "Potentiometer"
+   ]
+  },
+  "28": {
+   "q": "In a circuit, there is a current of 5 amp which is changed such that the current falls to zero in 0.1 sec. If an average e.m.f. of 200 volts is induced, the self inductance of the circuit will be:",
+   "o": [
+    "4 henrys",
+    "5 henrys",
+    "6 henrys",
+    "7 henrys",
+    "8 henrys"
+   ]
+  },
+  "29": {
+   "q": "The instrument(s) which work on the principle of Wheatstone bridge is/are:"
+  },
+  "30": {
+   "q": "An ammeter reads up to 1 A. Its internal resistance is 0.81 Ω. To increase the range to 10 A, the value of the required shunt is:"
+  },
+  "32": {
+   "q": "The energy of an X-ray quantum of wavelength 1.0 x 10⁻¹⁰ m is:",
+   "o": [
+    "1.99 x 10⁻¹⁵ J",
+    "3x10⁸ J",
+    "6.6 x 10⁻³⁴ J",
+    "19.89 x 10⁻²⁶ J",
+    "1.99 Joules"
+   ]
+  },
+  "33": {
+   "q": "The shortest wavelength photon emitted in Balmer series is:"
+  },
+  "37": {
+   "q": "Two capacitors C₁ = 3μf and C₂ = 6μf are in series across a 90 volts D.C supply. The total capacitance is given by:"
+  },
+  "41": {
+   "q": "If the reaction: P + Q → R + S is described as being of zero order with respect to P, it means that:",
+   "o": [
+    "P is a catalyst in this reaction",
+    "No P molecules possess sufficient energy to react",
+    "the concentration of P does not change during the reaction",
+    "The rate of reaction is independent of the concentration of P",
+    "The rate of reaction is proportional to the concentration of Q"
+   ]
+  },
+  "44": {
+   "q": "Sum of all the exponents of molar concentration of the reactants present in the rate equation is known as __________."
+  },
+  "46": {
+   "q": "2 grams of H₂ contain ______ molecules."
+  },
+  "47": {
+   "q": "The comparative rates of diffusion of He and SO₂ will be ______ (He : SO₂)."
+  },
+  "49": {
+   "q": "The maximum possible number of electrons a shell 'n' can accommodate is given by:"
+  },
+  "50": {
+   "q": "Cl + e⁻ → Cl⁻, ΔH = −348 kJ/mol. The value −348 kJ/mol in this case will be:"
+  },
+  "51": {
+   "q": "Nitrogen dioxide decomposes on heating according to the following equation 2NO₂(g) ⇌ 2NO(g) + O₂(g). When 4 moles of nitrogen dioxide were put into a 1 dm³ container and heated to a constant temperature, the equilibrium mixture contained 0.8 moles of oxygen. What is the numerical value of the equilibrium constant, Kc, at the temperature of the experiment?",
+   "o": [
+    "0.8² x 0.8 / 4²",
+    "1.6 x 0.8 / 2.4²",
+    "1.6² x 0.8 / 4²",
+    "1.6² x 0.8/ 2.4²"
+   ]
+  },
+  "52": {
+   "q": "H₂S is an example of __________ hydride."
+  },
+  "53": {
+   "o": [
+    "NaOH",
+    "NaHCO₃",
+    "Na₂CO₃",
+    "CuSO₄",
+    "NaCl"
+   ]
+  },
+  "54": {
+   "q": "For the reaction (where X is a halogen) 2M + X₂ → 2MX, if M is metal, it is more likely to be:"
+  },
+  "55": {
+   "q": "Which one is not true for H₂SO₄?."
+  },
+  "56": {
+   "q": "Transition elements and their compounds are commonly used as catalysts due to:"
+  },
+  "58": {
+   "q": "CH₃–CH₂–CH₂–OH (1-propanol) and CH₃–CH(OH)–CH₃ (2-propanol) are examples of ______."
+  },
+  "59": {
+   "q": "CH≡CH + 2AgNO₃ → AgC≡CAg + 2HNO₃ represents the ______ property of acetylene."
+  },
+  "60": {
+   "q": "The –NH₂ group on a benzene ring is:",
+   "o": [
+    "meta-directing and deactivating group",
+    "ortho-para directing and deactivating group",
+    "ortho-para directing and activating group",
+    "ortho-directing and activating only",
+    "para-directing and deactivating only"
+   ]
+  },
+  "61": {
+   "q": "The stability of carbonium ions follows the order:",
+   "o": [
+    "CH₃⁺ > RCH₂⁺ > R₂CH⁺ > R₃C⁺",
+    "R₃C⁺ > R₂CH⁺ > RCH₂⁺ > CH₃⁺",
+    "R₃C⁺ > CH₃⁺ > R₂CH⁺ > RCH₂⁺",
+    "R₂CH⁺ > CH₃⁺ > RCH₂⁺ > R₃C⁺",
+    "R₃C⁺ > R₂CH⁺ > CH₃⁺ > RCH₂⁺"
+   ]
+  },
+  "62": {
+   "q": "RMgX is an organometallic compound, generally known as:"
+  },
+  "63": {
+   "q": "__________ is used as preservative for life specimens."
+  },
+  "65": {
+   "o": [
+    "Mg⁺⁺",
+    "K⁺",
+    "Ca⁺⁺",
+    "Iodine",
+    "Zinc"
+   ]
+  },
+  "66": {
+   "o": [
+    "Linear",
+    "Coplanar",
+    "Tetrahedral",
+    "Trigonal pyramid",
+    "Octahedral"
+   ]
+  },
+  "67": {
+   "q": "1 calorie = ______ Joules."
+  },
+  "69": {
+   "q": "AgCl ⇌ Ag⁺ + Cl⁻. The Ksp for the reaction will be:",
+   "o": [
+    "Ksp = [AgCl] / [Ag⁺][Cl⁻]",
+    "Ksp = [Ag⁺][Cl⁻] / [AgCl]",
+    "Ksp = [Ag⁺][Cl⁻]",
+    "Ksp = [AgCl]",
+    "Ksp = [Ag⁺] / [Cl⁻]"
+   ]
+  },
+  "70": {
+   "q": "EDTA ion is a ______ ligand.",
+   "o": [
+    "Monodentate",
+    "Bidentate",
+    "Tridentate",
+    "Polydentate",
+    "None of the above"
+   ]
+  },
+  "71": {
+   "q": "The secondary and tertiary consumers are also known as:"
+  },
+  "72": {
+   "q": "Plants absorb it in the form of soluble phosphates. It is present abundantly in growing and storage organs of plants. What is it?"
+  },
+  "74": {
+   "q": "The concentration of Na ions in the body fluids is controlled by ______hormone."
+  },
+  "77": {
+   "q": "Steroids consist of ______ 6-membered carbon rings and one 5-membered carbon ring."
+  },
+  "81": {
+   "q": "The cell wall of most of the bacteria has a unique macromolecule called __________."
+  },
+  "83": {
+   "q": "Parasitic fungi absorb nutrients directly from the living host with the help of special hyphal tips called __________."
+  },
+  "86": {
+   "q": "Which one of the following is a fish?"
+  },
+  "87": {
+   "q": "Glucose → 2 pyruvic acid + 2H₂O; 2ADP + 2Pi → 2ATP; 2NAD⁺ + 4H → 2NADH + 2H⁺. These three reactions collectively constitute ______."
+  },
+  "88": {
+   "q": "The genotype of normal male in humans is __________ chromosomes."
+  },
+  "91": {
+   "q": "Cells from a bacterial clone were grown for many generations on a medium in which all the nitrogen compounds contained only the isotope nitrogen 15 (¹⁵N). Adenine comprised 36% of the nitrogen bases present. A sample of these bacteria was transferred to a medium in which the only nitrogen source was ¹⁴N and was provided with conditions suitable for asexual reproduction. What was the percentage of guanine in the DNA?"
+  },
+  "92": {
+   "o": [
+    "Algae",
+    "Fungi",
+    "Bacteria",
+    "Virus",
+    "Earthquakes"
+   ]
+  },
+  "93": {
+   "q": "Savannah is an example of __________ ecosystem."
+  },
+  "94": {
+   "q": "In cats, the genes controlling coat-colour are co-dominant (incompletely dominant) and are carried on the X chromosomes. When a black female was mated with a ginger male the resulting litter consisted of black male and tortoise-shell female kittens. What phenotypic ratio would be expected in the F₂ generation?"
+  },
+  "95": {
+   "o": [
+    "Axon",
+    "Dendrites",
+    "Synapse",
+    "Thalamus",
+    "Cerebellum"
+   ]
+  },
+  "97": {
+   "q": "__________ is the reconstruction of the lost part of the body."
+  },
+  "98": {
+   "q": "Fern has __________ pairs of chromosomes."
+  }
+ },
+ "punjab-2012": {
+  "3": {
+   "q": "Two long straight parallel wires held vertically have equal but opposite currents as shown in the figure. [Figure] Two vertical wires; the left wire carries current upward and the right wire carries current downward; points X (left of the left wire), Y (between the wires) and Z (right of the right wire). Which of the following effects will be observed?"
+  },
+  "9": {
+   "q": "Which of the following properties must be there in a substance so that it can be used as target in X-ray tube?"
+  },
+  "13": {
+   "q": "The half-life of sodium-24 is ____________ which is used to estimate the volume of blood in a patient:"
+  },
+  "14": {
+   "q": "Which of the following is the unit of absorbed dose?"
+  },
+  "33": {
+   "q": "The ratio of tensile stress to tensile strain is called"
+  },
+  "31": {
+   "q": "In the diagram below, the displacement of an oscillating particle is plotted against time. What does the length 'PR' on the time axis represent? [Figure] Displacement-time graph: a sine wave starting at the origin; P is a point on the time axis at a trough, R is a point at a later peak."
+  },
+  "43": {
+   "q": "10 V potential difference is applied across the plates of a 1 μF capacitor. What is the energy stored in the capacitor?"
+  },
+  "46": {
+   "q": "When ethanoyl chloride reacts with methylamine, an amide is formed. What is the structure of the amide formed?"
+  },
+  "48": {
+   "o": [
+    "H₂N—CH(CH₃)—COOH",
+    "H₂N—CH₂—CH(NH₂)—COOH",
+    "HOOC—CH₂—CH(NH₂)—COOH",
+    "H₂N—CH₂—(CH₂)₃—CH(NH₂)—COOH"
+   ]
+  },
+  "53": {
+   "q": "The principal energy storage carbohydrate in animals is"
+  },
+  "54": {
+   "o": [
+    "β–D–glucose",
+    "α–D–glucose",
+    "γ–D–glucose",
+    "α–L–glucose"
+   ]
+  },
+  "56": {
+   "q": "Adipic acid and hexamethylene diamine both have ____________ carbon atoms:"
+  },
+  "67": {
+   "q": "The angle between unhybridized p-orbital and three sp² hybrid orbitals of each carbon atom in ethene is:"
+  },
+  "90": {
+   "o": [
+    "Cl⁻",
+    "Cl⁺",
+    "Cl₂",
+    "Cl•"
+   ]
+  },
+  "93": {
+   "q": "In the reaction of ethene with bromine the intermediate formed is"
+  },
+  "94": {
+   "o": [
+    "SN1 mechanism",
+    "SN2 mechanism",
+    "Both E1 and E2",
+    "Both SN1 and SN2"
+   ]
+  },
+  "103": {
+   "q": "He had a heart attack and all attempts to ____________ him failed."
+  },
+  "104": {
+   "q": "The ____________ stench of dead animals and plants made Mumtaz ill."
+  },
+  "105": {
+   "q": "While going up the hills, by bus, she felt ____________ inside."
+  },
+  "106": {
+   "q": "The crafty statesman manipulated the situation by making false promises and declaring sports festivities as a ____________ to fool the public."
+  },
+  "131": {
+   "o": [
+    "Plastic",
+    "Superfluity",
+    "Measure",
+    "Malleable"
+   ]
+  },
+  "146": {
+   "o": [
+    "Endocrine glands",
+    "Exocrine glands",
+    "Salivary glands",
+    "Bile glands"
+   ]
+  },
+  "159": {
+   "o": [
+    "Fumarate → Malate",
+    "Succinate → Fumarate",
+    "Malate → Oxaloacetate",
+    "α-Ketoglutarate → Succinate"
+   ]
+  },
+  "160": {
+   "q": "In recombinant DNA technology ____________ are tools for manipulating DNA"
+  },
+  "161": {
+   "q": "In DNA finger printing process, the use of ____________ produces distinctive pattern on autoradiography or X-ray film"
+  },
+  "166": {
+   "o": [
+    "Trophic levels",
+    "Food web",
+    "Energy pyramid",
+    "Food chain"
+   ]
+  },
+  "187": {
+   "q": "In which stage of Interphase, there is increase in cell size and many biochemicals are formed?"
+  },
+  "188": {
+   "q": "In Down's syndrome, which one of the following pairs of chromosomes fails to segregate?"
+  },
+  "190": {
+   "o": [
+    "Ribose and heptulose",
+    "Glyceraldehyde and dihydroxyacetone",
+    "Glucose and galactose",
+    "Fructose and ribulose"
+   ]
+  },
+  "207": {
+   "o": [
+    "Bolus",
+    "Bolus or chyme",
+    "Mucus",
+    "Chyme"
+   ]
+  },
+  "212": {
+   "q": "In a normal person plasma constitutes about ____________ by volume of blood"
+  }
+ },
+ "kp-2012": {
+  "10": {
+   "q": "Abscisic acid (ABA) promotes:"
+  },
+  "12": {
+   "o": [
+    "Current gain",
+    "Voltage gain",
+    "Open-loop gain",
+    "Close-loop gain"
+   ]
+  },
+  "16": {
+   "q": "The resistance of light dependent resistor LDR:"
+  },
+  "25": {
+   "q": "Choose the correct sentence out of the following:"
+  },
+  "26": {
+   "q": "Fatigue free muscles are:"
+  },
+  "30": {
+   "q": "You did not kill a lion in the forest. Passive form of the sentence is:",
+   "o": [
+    "A lion is not killed by you in the forest.",
+    "A lion was not killed by you in the forest.",
+    "A lion is killed not by you in the forest.",
+    "A lion has not killed by you in the forest."
+   ]
+  },
+  "54": {
+   "q": "How many genotypes will be produced by crossing of two alleles \"A\" and \"a\"?"
+  },
+  "56": {
+   "o": [
+    "Schleiden",
+    "Schwann",
+    "Robert Hooke",
+    "Robert Brown"
+   ]
+  },
+  "57": {
+   "q": "For a certain chemical reaction the slope of the plot was determined and plotted against the concentration (a − x)² and a straight line was obtained. It indicates that the reaction is of:"
+  },
+  "63": {
+   "o": [
+    "Adipic acid and hexamethylenediamine",
+    "Dimethyl terephthalate and ethyl glycol",
+    "Neoprene",
+    "Phenol and formaldehyde"
+   ]
+  },
+  "64": {
+   "q": "Consider the following endothermic reaction: N2(g) + O2(g) ⇌ 2NO(g). What will happen to the equilibrium if the temperature of the system is raised?",
+   "o": [
+    "The equilibrium will shift in the backward direction",
+    "The equilibrium position will suffer no change",
+    "The equilibrium will shift in the forward direction",
+    "All of the above"
+   ]
+  },
+  "65": {
+   "q": "A hunter aiming at a bird in a tree should aim:"
+  },
+  "66": {
+   "q": "A bacterium that converts NO2 to NO3 is:",
+   "o": [
+    "Rhizobium",
+    "Bacillus",
+    "Nitrosomanas",
+    "Nitrobacter"
+   ]
+  },
+  "67": {
+   "q": "Why is it so that aromatic compounds, burned in air, produce a very smoky flame?"
+  },
+  "70": {
+   "o": [
+    "F.A.D",
+    "Chlorophyll a",
+    "I.A.A",
+    "ABA"
+   ]
+  },
+  "71": {
+   "o": [
+    "Cl⁻¹",
+    "Ne",
+    "Na⁺",
+    "Ca⁺²"
+   ]
+  },
+  "74": {
+   "q": "Steroid hormones are produced by:"
+  },
+  "83": {
+   "q": "CH4 on complete oxidation in the presence of Cu as catalyst under 200 atm yield:",
+   "o": [
+    "Methanol",
+    "Formaldehyde",
+    "Formic acid",
+    "Carbon dioxide gas"
+   ]
+  },
+  "92": {
+   "o": [
+    "Abdominal duct",
+    "Thoracic duct",
+    "Femoral duct",
+    "Subclavian duct"
+   ]
+  },
+  "101": {
+   "o": [
+    "Potential energy",
+    "Electric field intensity",
+    "Electric potential difference",
+    "Electron volt"
+   ]
+  },
+  "103": {
+   "o": [
+    "Br2 in organic solvent",
+    "Baeyer's reagent",
+    "Phenyl Hydrazine",
+    "Tollens' reagent"
+   ],
+   "q": "Ethene and ethyne can be distinguished by employing the test:"
+  },
+  "109": {
+   "q": "Select the compound that will give positive iodoform test:"
+  },
+  "119": {
+   "q": "Hooke's law correlates the:"
+  },
+  "121": {
+   "q": "The number of ATP formed directly by a single Krebs cycle is:"
+  },
+  "122": {
+   "q": "Select the correct equilibrium constant expression, Kc for the following reversible reaction. Ce⁴⁺(aq) + Fe²⁺(aq) ⇌ Ce³⁺(aq) + Fe³⁺(aq)"
+  },
+  "136": {
+   "q": "Insulin is produced by:"
+  },
+  "141": {
+   "q": "The enthalpy of the elements at 1 atm pressure and 298 K is arbitrarily given the value of:"
+  },
+  "144": {
+   "o": [
+    "The energy absorbed when 1 mole of ionic crystal lattice is formed from its constituent ions in the gaseous state.",
+    "The energy liberated when 1 mole of an ionic crystal lattice is formed from its constituent ions in the gaseous state",
+    "The energy liberated when 1 mole of an ionic crystal lattice is split into its constituent ions in the gaseous state",
+    "None of the above"
+   ]
+  },
+  "147": {
+   "q": "The following air passages are composed of cartilage except:",
+   "o": [
+    "Trachea",
+    "Bronchus",
+    "Bronchioles",
+    "Tracheoles"
+   ]
+  },
+  "149": {
+   "o": [
+    "CH3COOH",
+    "C2H5NH2",
+    "CH3COCH3",
+    "CH3CH2OH"
+   ]
+  },
+  "152": {
+   "q": "The interval of pacemaker signals from S.A.N to AV.N is:"
+  },
+  "160": {
+   "o": [
+    "Carotenes",
+    "Xanthophylls",
+    "Chlorophyll-c",
+    "Both A) and B)"
+   ]
+  },
+  "161": {
+   "o": [
+    "Zn + Cu²⁺ → Zn²⁺ + Cu",
+    "Zn²⁺ + Cu → Cu²⁺ + Zn",
+    "2 Fe (OH)3 → 2 Fe + 3/2 O2 + 3 H2O",
+    "2NaCl → 2Na + Cl2"
+   ]
+  },
+  "170": {
+   "o": [
+    "Monosaccharide",
+    "Oligosaccharides",
+    "Polysaccharides",
+    "All of the above"
+   ]
+  },
+  "173": {
+   "o": [
+    "CH3 CH2 OH + PCl5 →",
+    "CH3 CH2 OH + Na →",
+    "CH3 CH2 OH + PCl3 →",
+    "CH3 CH2 OH + SOCl2 →"
+   ]
+  },
+  "186": {
+   "q": "Biceps muscle is attached to the humerus by:"
+  },
+  "192": {
+   "q": "They arrived at about midnight"
+  },
+  "200": {
+   "o": [
+    "Natural rubber is hydrocarbon",
+    "Natural rubber is isoprene",
+    "Natural rubber is polymer of 1, 3 Butadiene",
+    "Natural rubber can be vulcanized"
+   ]
+  },
+  "34": {
+   "o": [
+    "Eb = hf",
+    "Eb = [(Z·mp + N·mn) − M]c²",
+    "Eb = Z·mp·c² + N·mn·M·c²",
+    "Eb = Z·mp + N·mn − Mc²"
+   ]
+  },
+  "55": {
+   "o": [
+    "3.21 x 10¹⁸",
+    "2.2 x 10¹⁶",
+    "1.602 x 10¹⁹",
+    "6.24 x 10¹⁸"
+   ]
+  },
+  "89": {
+   "o": [
+    "NaAlO3",
+    "Na3AlO6",
+    "NaAlO2",
+    "NaAl2O3"
+   ]
+  },
+  "106": {
+   "q": "Knocking problem of fuel combustion can be avoided by:"
+  },
+  "112": {
+   "o": [
+    "Ionic solids exist in the form of molecules",
+    "Ionic solids have high volatility",
+    "Ionic solids exist in the form of liquids and gases",
+    "Ionic solids have high melting points and boiling points"
+   ]
+  },
+  "126": {
+   "q": "Bohr predicted the radius of the orbit of the electron in hydrogen atom to be r = n²ε₀h²/(πme²). If the electron moves from n = 1 to n = 2, how many times larger will the radius of the orbit be?"
+  },
+  "52": {
+   "q": "1 amu is equal to 1.661 x 10⁻²⁴ g. Then 1.0 g will be equal to:"
+  },
+  "58": {
+   "o": [
+    "0.12 kg of ¹²₆C",
+    "1.2 kg of ¹²₆C",
+    "0.012 kg of ¹²₆C",
+    "0.12 kg of ¹⁶₈O"
+   ]
+  }
+ },
+ "islamabad-2012": {
+  "1": {
+   "q": "Ambition is one of those ______ which is never satisfied.",
+   "o": [
+    "Ideas",
+    "Fancies",
+    "Energies",
+    "Passions"
+   ]
+  },
+  "2": {
+   "q": "The opponents were outnumbered, but still the commander refused to give ______."
+  },
+  "6": {
+   "q": "Choose the opposite meaning: uncertain"
+  },
+  "8": {
+   "q": "He was very polite ______ me."
+  },
+  "10": {
+   "q": "“Patients visit doctors” means (see the passage: when patients visit doctors, the doctors examine them)"
+  },
+  "11": {
+   "q": "Two masses of 7 kg and 3 kg respectively are hanging on a frictionless pulley. Calculate the acceleration of the masses."
+  },
+  "13": {
+   "q": "A ball is thrown vertically upward with a velocity of 98 m/s. How high does the ball rise? (g = 9.8 m/s²)"
+  },
+  "14": {
+   "q": "Which quantity can be described in terms of only two base quantities?"
+  },
+  "17": {
+   "q": "A stone is whirled on a string. The inward force that the stone experiences from the string is:",
+   "o": [
+    "centrifugal force",
+    "proportional to the square of the speed",
+    "along the tangent",
+    "proportional to the inverse of the square of the speed"
+   ]
+  },
+  "18": {
+   "q": "One volt can be defined as:",
+   "o": [
+    "1 J of work done in moving a unit positive charge from one point to another",
+    "ratio of energy dissipated at one and the other point",
+    "ratio of power dissipated at one and the other point"
+   ]
+  },
+  "19": {
+   "q": "The work done by a constant source of 1 kW power, that is 1000 J per second, in one hour is:"
+  },
+  "20": {
+   "q": "If in a parallel plate capacitor we insert a metal sheet of half the thickness as compared with the spacing between the plates of the capacitor, the capacitance becomes:"
+  },
+  "23": {
+   "q": "For which of the following electromagnetic phenomena is the wave nature not enough as an explanation?"
+  },
+  "24": {
+   "q": "A freely falling object is an example of:",
+   "o": [
+    "Newton's first law",
+    "Newton's second law",
+    "Archimedes principle"
+   ]
+  },
+  "25": {
+   "q": "If the resulting intensity is greater than the individual intensities of two waves then it is:",
+   "o": [
+    "Constructive interference",
+    "Destructive interference",
+    "Instinctive interference",
+    "None"
+   ]
+  },
+  "26": {
+   "q": "For a rise in temperature from 0 to 10 degrees Celsius, the volume of water will:"
+  },
+  "32": {
+   "q": "A racing car accelerates uniformly through three gear changes with the following average speeds: 20 m/s for 2.0 s, 40 m/s for 2.0 s and 60 m/s for 6.0 s. What is the overall average speed of the car (in m/s)?"
+  },
+  "35": {
+   "o": [
+    "Mitochondria (the function is missing in our copy)",
+    "Golgi bodies: formation of polysaccharides",
+    "Lysosome: a single-celled organelle for packing",
+    "Ribosome: works more efficiently in acidic medium",
+    "None"
+   ]
+  },
+  "36": {
+   "q": "Which of the following hormones of the endocrine system is not paired correctly?",
+   "o": [
+    "Anterior pituitary gland = LH",
+    "Adrenal cortex = Glucocorticoids",
+    "Posterior pituitary gland = FSH",
+    "Adrenal medulla = Epinephrine",
+    "Parathyroid = Parathormone"
+   ]
+  },
+  "43": {
+   "q": "Apple trees, oaks and palm trees are:"
+  },
+  "44": {
+   "q": "The cerebellum causes:"
+  },
+  "46": {
+   "q": "Pepsin is a/an ______ and is secreted by the ______.",
+   "o": [
+    "acid, intestine",
+    "enzyme, stomach",
+    "protein, jejunum",
+    "secretion, pancreas"
+   ]
+  },
+  "48": {
+   "q": "Progesterone:",
+   "o": [
+    "Makes the uterus ready for implantation",
+    "Releases FSH",
+    "Produces a follicle",
+    "inhibits LH"
+   ]
+  },
+  "49": {
+   "q": "Which one is not a respiratory organ of arthropods?",
+   "o": [
+    "Gills",
+    "Book lung",
+    "Trachea",
+    "Antenna"
+   ]
+  },
+  "50": {
+   "q": "What is that response in which an organism stops reacting to a repeated harmless stimulus?",
+   "o": [
+    "Imprinting",
+    "Habituation",
+    "Instinct learning",
+    "Learning"
+   ]
+  },
+  "51": {
+   "q": "Which one is the correct order for the theory of Darwin? I. Struggle for existence II. Survival III. Overproduction IV. Evolution",
+   "o": [
+    "I, II, III, IV",
+    "III, I, II, IV",
+    "IV, III, II, I",
+    "II, I, III, IV"
+   ]
+  },
+  "52": {
+   "q": "Which one is not a sexually transmitted disease?",
+   "o": [
+    "Gonorrhoea",
+    "Syphilis",
+    "AIDS",
+    "Meningitis",
+    "Herpes simplex"
+   ]
+  },
+  "54": {
+   "q": "The [motor] nerve cell transmits impulses from the"
+  },
+  "57": {
+   "q": "The pH of 1 molar KOH is:"
+  },
+  "60": {
+   "q": "If two atoms of different elements having different electronegativities combine in such a way that they share electrons, then the bond between them is:"
+  },
+  "61": {
+   "q": "Shiny, electrically non-conducting and brittle: these characteristics show that the element under consideration is a/an:"
+  },
+  "62": {
+   "q": "Which of the following is a most highly reactive metal?"
+  },
+  "63": {
+   "q": "There is a chemical under consideration. We don't know if it is HCl or H2SO4. Which of the following compounds will react with it to produce a precipitate, confirming that the chemical is H2SO4?"
+  },
+  "64": {
+   "q": "Give the IUPAC name of CH3–CH(C6H5)–CH2–CH3",
+   "o": [
+    "Neobutane",
+    "Hexobutane",
+    "2-Phenylbutane",
+    "2-Hexobutane"
+   ]
+  },
+  "66": {
+   "q": "A gaseous organic compound, X, was burnt in an excess of oxygen. A 0.112 dm³ sample of X, measured at s.t.p., produced 0.88 g of carbon dioxide. How many carbon atoms are there in one molecule of X?"
+  },
+  "68": {
+   "q": "α-rays (alpha) are:",
+   "o": [
+    "fast moving electrons",
+    "protons",
+    "neutrons",
+    "positively charged helium nuclei"
+   ]
+  },
+  "45": {
+   "q": "If a man is colour-blind and marries a normal woman, what will be correct?"
+  },
+  "27": {
+   "q": "In an organ pipe, if a person blows it fast, then what change will occur in the sound waves? I. Speed II. Amplitude III. Frequency IV. Intensity"
+  }
  }
 }

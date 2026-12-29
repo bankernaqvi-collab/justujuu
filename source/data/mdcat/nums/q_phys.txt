@@ -202,6 +202,6 @@
 7¦A3¦The work function of a metal is 2 eV. Light with photons of 5 eV falls on it. The stopping potential is¦3 V¦5 V¦2 V¦7 V¦The fastest electrons have 5 − 2 = 3 eV.
 7¦C2¦In the photoelectric effect a brighter light of the same colour gives¦more electrons with the same highest energy¦the same number of faster electrons¦fewer electrons¦electrons of greater mass¦Each photon still has the same energy, but there are more of them.
 7¦A3¦An electron and a proton have the same speed. Compared with the proton, the de Broglie wavelength of the electron is about¦1836 times longer¦1836 times shorter¦equal¦43 times longer¦λ = h/mv, and the proton is 1836 times heavier.
-7¦A3¦A radioactive sample has a half-life of 8 days. After 32 days the share that has decayed is¦15/16¦1/16¦3/4¦7/8¦Four half-lives leave 1/16.
+7¦A3¦A radioactive sample has a half-life of 8 days. After 32 days the share that has decayed is¦15/16¦1/16¦3/4¦7/8¦Four half-lives leave 1/16 of the nuclei, so 15/16 are gone.
 7¦A2¦The mass defect of a nucleus is 0.1 u. Its binding energy is about (1 u = 931 MeV)¦93.1 MeV¦9.31 MeV¦931 MeV¦0.1 MeV¦E = 0.1 × 931 = 93.1 MeV.
 7¦C2¦In a nuclear reactor the control rods of cadmium or boron¦take up neutrons¦slow down neutrons¦give out neutrons¦cool the reactor¦The moderator, such as heavy water or graphite, slows neutrons down.

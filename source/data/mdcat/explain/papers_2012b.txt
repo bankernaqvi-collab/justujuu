@@ -1,0 +1,217 @@
+pu12.1|C2|The iron core makes the field much stronger, so the magnet, whose near pole is opposite, is pulled in.
+pu12.2|A2|n = 100 ÷ 0.1 m = 1000 per metre. B = 4π × 10⁻⁷ × 1000 × 10⁻⁶ = 4π × 10⁻¹⁰ T.
+pu12.4|R1|The work of the electric field, charge × voltage, becomes kinetic energy.
+pu12.5|R1|Maiman built the first one in 1960 with a ruby rod.
+pu12.6|R1|Fast electrons are stopped by the metal, and a part of their energy leaves as X-rays.
+pu12.7|R1|It is also coherent and moves in a narrow, parallel beam.
+pu12.8|C1|The energy of the photon is the difference of the two levels, higher minus lower.
+pu12.9|C2|Such atoms, like tungsten (Z = 74), stop electrons well. The metal must also have a high melting point.
+pu12.10|R1|A strong flash lamp lifts more atoms to the metastable state than are left below.
+pu12.11|R1|An alpha particle is a helium nucleus with two protons.
+pu12.12|A1|Only the alpha particle carries nucleons away, and it has four.
+pu12.13|R1|It is injected as salt, and the dilution shows the volume.
+pu12.14|R1|1 Gy = 1 J/kg. The sievert also takes the kind of radiation into account.
+pu12.15|C2|It is about 7000 times heavier than an electron, so the same kind of force turns it much less.
+pu12.16|R1|The thyroid takes up iodine, so the radiation acts just there.
+pu12.17|C1|A neutron changes to a proton and an electron: Z + 1, while the sum stays the same.
+pu12.18|A1|Q = It, so 1 C = 1 A s, and micro means 10⁻⁶.
+pu12.19|A1|kg × (m s⁻¹)² = kg m² s⁻². These are the dimensions of energy.
+pu12.20|A2|Only the part of F at right angles to the rod turns it. With θ measured from the vertical it is F cos θ.
+pu12.21|A1|w = m(g − a) = m(g − g) = 0.
+pu12.22|R1|η is the viscosity of the fluid, r the radius of the ball and v its speed.
+pu12.23|A1|h = v²/2g = 9.8² ÷ 19.6 = 4.9 m.
+pu12.24|A2|ΔP = ½ρ(v₂² − v₁²) = 500 × (9 − 1) = 4000 N/m².
+pu12.25|C1|Only a transverse wave has a direction of vibration that can be selected.
+pu12.26|R1|The sugar turns the plane of the light, more so when it is more concentrated.
+pu12.27|R1|Light stays inside by total internal reflection and is not disturbed by electric noise.
+pu12.28|C2|There the image is seen under the largest angle without strain, 25 cm from the eye.
+pu12.29|A1|a = −ω²x with ω = 2π/T = 2π/10.
+pu12.30|A1|f is proportional to 1/√l.
+pu12.31|C1|From a trough to the next peak is half of one full vibration.
+pu12.32|A2|The waves in front of the moving source are closer together: f is larger, so the divisor is v − uₛ.
+pu12.33|R1|Young’s modulus = tensile stress ÷ tensile strain. For steel it is about 2 × 10¹¹ Pa.
+pu12.34|C1|The force grows from 0 to F, so its mean is ½F.
+pu12.35|A2|The rms speed is proportional to 1/√m: √16 = 4.
+pu12.36|A1|Square each speed, add, and divide by N. The printed key chose the mean speed, without squares.
+pu12.37|R1|This is the first law of thermodynamics.
+pu12.38|A1|Efficiency = 1 − ¼ = 75%.
+pu12.39|C1|Q = 0, so a gas that does work cools down.
+pu12.40|R1|The small circle means that the signal is reversed.
+pu12.41|R1|Its saw-tooth voltage moves the spot steadily from left to right.
+pu12.42|A1|C = εA/d: 2 ÷ ½ = 4.
+pu12.43|A2|½CV² = ½ × 10⁻⁶ × 100 = 5 × 10⁻⁵ J = 0.05 mJ.
+pu12.44|C2|A diode conducts well only in one direction, so its graph is a curve with a tiny reverse current. The straight line of the printed key belongs to a resistor.
+pu12.45|R2|PCl₅ takes the OH away, and Cl⁻ goes to the carbon of the C=O group.
+pu12.46|A2|CH₃COCl + CH₃NH₂ → CH₃CONHCH₃ + HCl: N-methylethanamide.
+pu12.47|R1|About twenty kinds of them build our proteins.
+pu12.48|R1|It has one NH₂ and one COOH group. The others have two of one kind.
+pu12.49|C2|Its NH₂ stands on carbon 5 and not next to the COOH group.
+pu12.50|A2|Carboxyl, amino, amide and ester groups. The compound is the sweetener aspartame.
+pu12.51|C2|OH⁻ takes the proton away, and only the COO⁻ charge is left.
+pu12.52|C1|The name begins at the end with the free NH₂: glycine first, then alanine.
+pu12.53|R1|It is stored in the liver and muscles and has many branches.
+pu12.54|R1|Cellulose is the polymer of β-glucose.
+pu12.55|R1|It gives soap and glycerol.
+pu12.56|R1|This is why their polymer is called nylon 6,6.
+pu12.57|R1|It splits into glucose and galactose.
+pu12.58|R1|Ethene, for example, is the monomer of polythene.
+pu12.59|R1|Sunlight makes them from nitrogen oxides and unburnt fuel.
+pu12.60|R1|Acid rain washes aluminium ions out of the soil into lakes.
+pu12.61|A2|C₃H₃O has a mass of 55. 110 ÷ 55 = 2, so all numbers are doubled.
+pu12.62|A2|2H₂ + O₂ → 2H₂O: 4 moles of H₂ need just 2 of O₂ and give 4 of water.
+pu12.63|A1|22.4 dm³ at 0 °C and 1 atm is one mole. In our copy the power in this option was misprinted as 22.
+pu12.64|C2|H₂O 100 °C, HF 20 °C, NH₃ −33 °C, HCl −85 °C. Water has the most hydrogen bonds.
+pu12.65|R2|The n + l values are 4, 5 and 5. For equal sums the lower n comes first.
+pu12.66|R1|2s is larger than 1s and has one node.
+pu12.67|C2|Each carbon in ethene is sp². The p orbital stands upright on the plane of the three hybrids and makes the π bond.
+pu12.68|C1|Electrons are shared but lie nearer to fluorine.
+pu12.69|R1|The products hold less energy than the reactants.
+pu12.70|R1|It is the energy given out when gaseous ions form one mole of the crystal.
+pu12.71|C1|This is why salt is spread on icy roads.
+pu12.72|C2|ΔT = K × m. From the measured rise we find the moles and so the molar mass.
+pu12.73|R1|Cu²⁺ + 2e⁻ → Cu. Chlorine is set free at the anode.
+pu12.74|A1|Mg is +2, so each Cl is −1.
+pu12.75|C2|Le Chatelier: cooling favours the reaction that gives out heat.
+pu12.76|R1|It contains a weak acid and its salt, or a weak base and its salt.
+pu12.77|R1|Mn²⁺ does so when KMnO₄ oxidises oxalic acid: the colour fades faster and faster.
+pu12.78|C1|Fewer particles are left to collide.
+pu12.79|R1|The number of the period is the number of shells.
+pu12.80|C1|An atom that holds its electrons tightly does not behave like a metal.
+pu12.81|R1|Ca(OH)₂ → CaO + H₂O. The hydroxide of barium needs the most heat.
+pu12.82|R1|The strong C–C bond makes it possible.
+pu12.83|A2|O counts −2 and K +1. In MnSO₄ the sulfate is −2.
+pu12.84|R1|Cr is 3d⁵ 4s¹ and Cu 3d¹⁰ 4s¹.
+pu12.85|R1|Normal rain has about 5.6.
+pu12.86|C2|The heat makes a fog of acid drops that cannot be collected. So SO₃ is dissolved in H₂SO₄ to oleum.
+pu12.87|C2|Lower heat would give more ammonia, but too slowly.
+pu12.88|R1|Air has 78% nitrogen. The hydrogen comes from natural gas.
+pu12.89|C1|The double bonds open, and nothing is given off.
+pu12.90|R1|A chlorine atom has one unpaired electron. UV light makes it from Cl₂.
+pu12.91|R1|An acid chloride with AlCl₃ is used.
+pu12.92|C2|Water with OH⁻ gives substitution. KOH in alcohol would give ethene.
+pu12.93|R2|Ethene, not ethane, adds bromine in this way. Br⁻ then attacks from the other side.
+pu12.94|R1|Primary ones react by SN2 and tertiary by SN1.
+pu12.95|C2|At 170 °C ethene is formed instead.
+pu12.96|R1|Acidified K₂Cr₂O₇ turns from orange to green.
+pu12.97|R1|The carbon with OH carries three alkyl groups.
+pu12.98|C3|Work with ¹⁸O shows that the acid loses its OH and the alcohol only its H.
+pu12.99|R1|Propan-2-ol, for example, gives propanone.
+pu12.100|C1|HCN adds to the C=O group. Methanal has two H atoms there.
+pu12.101|C2|The test needs CH₃–CO or CH₃–CH(OH). 3-Pentanone has an ethyl group on both sides.
+pu12.102|R1|Ethanal is formed first and is oxidised further.
+pu12.103|R1|To resuscitate is to bring someone back to life or breath.
+pu12.104|R1|Putrid means rotten and foul-smelling.
+pu12.105|R1|Queasy means feeling sick in the stomach.
+pu12.106|R1|A red herring is something that draws attention away from the real matter.
+pu12.107|R1|Evidence is given IN favour of something.
+pu12.108|R1|A demand that is refused is turned DOWN.
+pu12.109|R1|In the passive the doer follows BY.
+pu12.110|R1|We extend an invitation TO someone.
+pu12.111|R2|After “a relative of” English uses the possessive: a close relative of mine.
+pu12.112|C1|The antibiotic destroys and causes: both verbs are singular.
+pu12.113|R1|After “did” the verb takes its base form: remain.
+pu12.114|R1|We long FOR something.
+pu12.115|C1|“As” joins two actions that happen at the same time.
+pu12.116|R1|“One of the” + superlative + plural noun.
+pu12.117|R1|The letter S is spoken “ess”, with a vowel sound, so it takes “an”.
+pu12.118|C1|The subject “instruments” is plural and the time is past.
+pu12.119|R1|One dies OF an illness.
+pu12.120|R1|We tell the truth; we do not “speak in” it.
+pu12.121|R1|To hand over is to give something to a person. To hand down is to pass on to later generations.
+pu12.122|R1|“Have” + third form makes the present perfect.
+pu12.123|R1|Dissonance is a lack of agreement, in sounds or in ideas.
+pu12.124|R1|A trifle is a thing of little importance; it is also a sweet dish.
+pu12.125|R1|Murky water is dark and dirty.
+pu12.126|R1|The word is French for false, as in faux fur.
+pu12.127|R1|A myriad is a very great number, in Greek ten thousand.
+pu12.128|R1|A facile answer comes easily and leaves out the difficulties.
+pu12.129|R2|Magnum opus means a great work, the best of an artist.
+pu12.130|R1|To sidle is to move quietly and sideways.
+pu12.131|R1|A plethora is more than is needed. The option should read superfluity.
+pu12.132|R1|The vertex is the highest point, for example of a cone.
+pu12.133|R1|Dendrites carry impulses to the cell body.
+pu12.134|R1|Spinal nerves are 31 pairs.
+pu12.135|R1|It also controls coughing, sneezing and vomiting.
+pu12.136|R1|Penicillin still cures it. Gonorrhoea comes from Neisseria.
+pu12.137|R1|It happens about day 14 of a 28-day cycle, after a sudden rise of LH.
+pu12.138|R1|It is finished only when a sperm enters.
+pu12.139|R1|It grows a tail and loses most of its cytoplasm.
+pu12.140|R1|The cervix opens to about 10 cm during birth.
+pu12.141|R1|It sends T-tubules into the fibre.
+pu12.142|R1|Then the sites for myosin on the actin become free.
+pu12.143|R1|It is made of the limbs with their girdles: 126 bones.
+pu12.144|R1|Above it lie the five joined vertebrae of the sacrum.
+pu12.145|R1|They are the ilium, ischium and pubis.
+pu12.146|R1|They pass hormones straight into the blood.
+pu12.147|R1|It makes the stomach glands secrete gastric juice. The printed key said adrenal gland.
+pu12.149|R1|They are made in the hypothalamus and only stored there.
+pu12.150|R1|The part of it that an antibody fits is called the epitope.
+pu12.151|R1|T lymphocytes kill infected cells or help the B cells.
+pu12.152|R1|The thymus lies above the heart and shrinks after childhood.
+pu12.153|R1|They are the first line of defence.
+pu12.154|C1|Ready antibodies (antivenom) must act at once.
+pu12.155|C1|The electrons return to photosystem I, so NADP is not reduced and no water is split.
+pu12.156|A1|3 in each turn and two turns for one glucose.
+pu12.157|R1|It becomes water.
+pu12.158|R1|Two molecules with three carbons each come from one glucose.
+pu12.159|R1|The enzyme is succinate dehydrogenase of the inner membrane.
+pu12.160|R1|Restriction enzymes cut DNA, and ligase joins it.
+pu12.161|R1|A probe is a short piece of marked DNA that finds its matching sequence.
+pu12.162|R1|They are small rings of DNA that carry a gene into a bacterium.
+pu12.163|R1|Kary Mullis invented it in 1983.
+pu12.164|R1|Such children have no working immune system.
+pu12.165|R1|The habitat is the address and the niche the profession of an organism.
+pu12.166|R1|Only about 10% of the energy passes from one level to the next.
+pu12.167|R2|The exact word for this kind of symbiosis is mutualism.
+pu12.168|R1|They return minerals to the soil.
+pu12.169|R1|SO₂ comes mostly from coal, and nitrogen oxides from engines.
+pu12.170|R1|The Bombay blood group is an example.
+pu12.171|R1|Its three alleles are Iᴬ, Iᴮ and i.
+pu12.172|R1|Phenylketonuria affects the brain and also the colour of the hair.
+pu12.173|R1|In fishes they become gills, and in man parts of the ear and throat.
+pu12.174|C1|He makes two kinds of sperms, with X and with Y.
+pu12.175|R1|Together with the non-living surroundings they make an ecosystem.
+pu12.176|R1|The stomach and the leaf are examples.
+pu12.177|R1|Ladybirds are used against aphids.
+pu12.178|R1|Fleming found the first, penicillin, in 1928.
+pu12.179|R2|Some protists such as Euglena have them too.
+pu12.180|R1|There are also a few carbohydrates on its outer side.
+pu12.181|R1|Cristae are the folds of a mitochondrion.
+pu12.182|R1|It also breaks down poisons in the liver.
+pu12.183|R1|Free ribosomes make proteins for use inside the cell.
+pu12.184|R1|It takes place in prophase I and gives new combinations of genes.
+pu12.185|R1|In Turner’s syndrome one X is missing: 44 + X.
+pu12.186|R1|It has no membrane and vanishes during division.
+pu12.187|R1|G₁ comes just after mitosis. The DNA doubles in the S phase.
+pu12.188|R1|The risk rises with the age of the mother.
+pu12.189|R1|Hydrogen and oxygen usually stand in the ratio 2 : 1.
+pu12.190|R2|Both have three carbons and occur, with phosphate, in glycolysis and in the Calvin cycle.
+pu12.191|R1|It joins the C=O of one amino acid to the NH of the next.
+pu12.193|R1|Uracil occurs only in RNA.
+pu12.194|C2|More substrate does not remove it, and the maximum rate falls.
+pu12.195|R1|Nerve gases and heavy metals are examples.
+pu12.196|R1|Malonic acid blocks this enzyme.
+pu12.197|R1|Examples are Zn²⁺, Mg²⁺ and Cl⁻.
+pu12.198|R1|It goes against the usual flow from DNA to RNA; the name of the process is reverse transcription.
+pu12.199|R1|They also take part in cell division and carry enzymes of respiration.
+pu12.200|C1|Weak doses kill the sensitive germs, and the resistant ones remain.
+pu12.201|R1|It is also the material of insect skeletons.
+pu12.202|R1|It is the whorl of stamens. The carpels make the gynoecium.
+pu12.203|R1|It lives in the bile ducts of sheep.
+pu12.204|R1|It is a roundworm with a false body cavity.
+pu12.205|R1|Blood, heart and kidneys come from it as well.
+pu12.206|R1|The same species occurs as polyp and medusa, as in Obelia.
+pu12.207|R1|It leaves the stomach in small portions through the pylorus.
+pu12.208|R1|The enzyme is secreted by the wall of the duodenum.
+pu12.209|C1|They receive food and a warm place, and we receive the vitamin.
+pu12.210|R1|It protects the wall of the gut and the airways.
+pu12.211|R1|This leaves more room for haemoglobin.
+pu12.212|R1|The other 45% are cells. Plasma is 90% water.
+pu12.213|R1|It brings blood from the lungs to the left atrium. The printed key said subclavian vein.
+pu12.214|R1|The book gives 1.5 litres. It keeps the alveoli open.
+pu12.215|R1|About two-thirds of the water and salt and all glucose are taken back there.
+pu12.216|C1|The control system may answer by negative or by positive feedback.
+pu12.217|R1|The thermostat of an oven has the same three parts.
+pu12.218|R1|The efferent arteriole, which leaves, is narrower, and this raises the pressure.
+pu12.219|R1|ADH opens water channels there.
+pu12.220|R1|These cells lie in the midbrain (substantia nigra).

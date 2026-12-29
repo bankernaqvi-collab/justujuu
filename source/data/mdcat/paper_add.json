@@ -839,5 +839,21 @@
    "",
    ""
   ]
+ ],
+ "punjab-2012": [
+  [
+   "Chemistry",
+   63,
+   "The number of molecules in 22.4 dm³ of H2 gas at 0 °C and 1 atm are",
+   [
+    "60.2 x 10²³",
+    "6.02 x 10²²",
+    "6.02 x 10²⁵",
+    "6.02 x 10²³"
+   ],
+   3,
+   "",
+   ""
+  ]
  ]
 }

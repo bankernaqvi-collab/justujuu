@@ -1,0 +1,49 @@
+1¦A3¦Two vectors of 3 units and 4 units have a resultant of 5 units. Their vector product has a magnitude of¦12¦0¦7¦5¦3² + 4² = 5² shows that they are at right angles, so AB sin 90° = 12.
+1¦A2¦A force of 10 N makes 60° with the x-axis. Its components along x and y are¦5 N and 8.7 N¦8.7 N and 5 N¦10 N and 0 N¦5 N and 5 N¦10 cos 60° = 5 and 10 sin 60° = 8.66.
+1¦C3¦A tall narrow vase falls over more easily than a flat bowl, because a small tilt¦moves the line of its weight outside the base¦makes the vase heavier¦takes away its centre of gravity¦stops the normal force¦A low centre of gravity and a wide base make a body stable.
+2¦A3¦A body starts from rest. The distances it covers in the 1st, 2nd and 3rd second with uniform acceleration are in the ratio¦1 : 3 : 5¦1 : 2 : 3¦1 : 4 : 9¦1 : 1 : 1¦The total distances are 1, 4 and 9 parts; the differences are 1, 3 and 5.
+2¦A3¦A balloon rises at 10 m/s. At a height of 40 m a stone is let go (g = 10 m/s²). It reaches the ground after¦4 s¦2 s¦2.8 s¦8 s¦−40 = 10t − 5t² gives t = 4 s. The stone first moves up with the balloon.
+2¦A3¦A 5 kg block lies on a floor with a friction coefficient of 0.4 (g = 10 m/s²). A horizontal force of 15 N acts on it. The friction force is¦15 N¦20 N¦5 N¦50 N¦The greatest friction is 20 N, so the block stays at rest, and friction just balances the 15 N.
+2¦C2¦A boy jumps from a small boat to the shore, and the boat moves back. The total momentum of boy and boat just after the jump is¦the same as before¦twice that of the boy¦equal to that of the boat¦larger than before¦The two momenta are equal and opposite, so the sum stays zero.
+3¦A3¦A 1 kg body has a kinetic energy of 8 J. Its momentum is¦4 kg m/s¦8 kg m/s¦16 kg m/s¦2 kg m/s¦p = √(2mE) = √16 = 4.
+3¦A3¦A force on a body rises evenly from 0 to 20 N over a distance of 5 m. The work done is¦50 J¦100 J¦25 J¦4 J¦It is the area of the triangle: ½ × 20 × 5.
+3¦C2¦A ball bounces to a smaller height after each fall. The lost mechanical energy becomes¦heat and sound¦mass¦momentum¦gravity¦The total energy is still conserved.
+4¦A3¦A disc of moment of inertia 0.5 kg m² speeds up from rest to 20 rad/s in 4 s. The torque is¦2.5 N m¦10 N m¦40 N m¦5 N m¦α = 5 rad/s² and τ = Iα = 2.5 N m.
+4¦A3¦The radius of the orbit of a satellite is made four times larger. Its orbital speed becomes¦half¦one-fourth¦twice¦four times¦v = √(GM/r), so v is proportional to 1/√r.
+4¦C2¦Mud flies off a turning car wheel along the tangent, because each piece of mud¦keeps its velocity when nothing holds it¦is pushed outwards by the axle¦is attracted by the ground only¦has no mass¦This is inertia: the force towards the centre is missing.
+5¦A3¦Air flows over a wing of 10 m² at 60 m/s above and 50 m/s below (density 1.2 kg/m³). The lift is¦6600 N¦660 N¦12 000 N¦1320 N¦ΔP = ½ × 1.2 × (3600 − 2500) = 660 Pa, times 10 m².
+5¦A2¦A ball of radius 1 mm falls with a terminal speed v in oil. A ball of the same material with radius 3 mm falls with¦9v¦3v¦v¦27v¦v is proportional to r².
+5¦C2¦The narrow end of a garden hose makes the water jet faster, because¦the same volume must pass through a smaller area each second¦the water becomes lighter¦gravity is weaker there¦the pressure outside is zero¦This is the equation of continuity.
+6¦A3¦A body in simple harmonic motion has amplitude A. Its kinetic and potential energies are equal at a displacement of¦0.71 A¦0.5 A¦0.25 A¦A¦½kx² = half of ½kA² gives x = A/√2.
+6¦A3¦A spring with a mass m has a period T. With a mass of 4m its period is¦2T¦4T¦T/2¦16T¦T = 2π√(m/k), and √4 = 2.
+6¦A3¦A car sounds its horn of 500 Hz and drives away from a listener at 20 m/s (sound 340 m/s). The listener hears about¦472 Hz¦531 Hz¦500 Hz¦520 Hz¦f = 500 × 340 ÷ (340 + 20) = 472 Hz.
+6¦C2¦Two waves of the same frequency meet with a path difference of 1.5 wavelengths. At this point there is¦destructive interference¦constructive interference¦no wave from either source¦a beat¦Crest meets trough whenever the difference is an odd number of half wavelengths.
+7¦A3¦A gas takes in 400 J of heat at constant pressure (Cp = 5R/2). The part that goes into work is¦160 J¦400 J¦240 J¦0 J¦The share is R/Cp = 2/5, and 2/5 × 400 = 160 J.
+7¦A2¦An engine with an efficiency of 40% gives out 600 J to the cold body in each cycle. It takes in¦1000 J¦1500 J¦840 J¦240 J¦60% of the heat is given out: 600 ÷ 0.6.
+7¦C2¦A refrigerator with an open door cannot cool a closed kitchen, because it¦gives the room more heat than it takes from inside¦uses no energy¦works without a cold body¦makes the air lighter¦The heat given out is the heat taken in plus the electrical energy used.
+8¦A3¦Two equal positive charges are fixed. A third charge half-way between them feels¦no net force, whatever its sign¦a force only if it is negative¦a force towards the left one¦twice the force of one of them¦The two forces are equal and opposite.
+8¦A3¦A 3 µF capacitor charged to 200 V is joined to an uncharged 1 µF capacitor. Their common voltage is¦150 V¦100 V¦200 V¦50 V¦The charge 600 µC spreads over 4 µF.
+8¦C2¦No work is done when a charge moves on a circle round a point charge, because all points of the circle¦have the same potential¦have zero field¦are neutral¦lie outside the field¦The force always stands at right angles to the path.
+9¦A3¦Two cells of 1.5 V with 0.5 Ω each are joined in series to a 5 Ω resistor. The current is¦0.5 A¦0.6 A¦0.27 A¦3 A¦3 V ÷ (5 + 0.5 + 0.5) Ω.
+9¦A3¦A copper wire of 2 m has a resistance of 4 Ω. Another copper wire has the same mass but is 4 m long. Its resistance is¦16 Ω¦8 Ω¦4 Ω¦2 Ω¦Twice the length means half the area, so R is 2 × 2 = 4 times larger.
+9¦C2¦A voltmeter should have a very high resistance, so that it¦takes almost no current from the circuit¦carries the whole current¦makes the voltage larger¦can be put in series¦An ammeter, in series, should have a very low resistance.
+10¦A3¦An electron and a proton enter the same magnetic field at right angles with equal momentum. The radii of their paths are¦equal¦1 : 1836¦1836 : 1¦1 : 43¦r = p/(qB), and p, q and B are the same in size.
+10¦A3¦A galvanometer of 100 Ω shows full scale at 1 mA. To make an ammeter of 1 A the shunt is about¦0.1 Ω¦1 Ω¦10 Ω¦99 900 Ω¦S = IgRg/(I − Ig) = 0.1 ÷ 0.999.
+10¦C2¦A long spring hangs loosely, and a strong current is sent through it. The spring¦becomes shorter¦becomes longer¦does not change¦begins to turn¦The currents in neighbouring turns flow in the same direction, so the turns attract each other.
+11¦A3¦A coil of 50 turns and 0.02 m² turns from facing a field of 0.4 T to lying along it in 0.1 s. The mean e.m.f. is¦4 V¦0.4 V¦8 V¦0.08 V¦The flux changes by 0.008 Wb: 50 × 0.008 ÷ 0.1.
+11¦A2¦The energy stored in a coil of 2 H with a current of 3 A is¦9 J¦6 J¦18 J¦3 J¦½LI² = ½ × 2 × 9.
+11¦C2¦An electric motor takes a much larger current when it is just starting than at full speed, because at the start¦there is no back e.m.f.¦its coil has no resistance¦the supply voltage is higher¦its magnet is weaker¦A turning coil also works as a generator against the supply.
+12¦A3¦A pure capacitor is joined to an a.c. supply. The mean power over a full cycle is¦zero¦VI¦½VI¦2VI¦It takes energy in one quarter of the cycle and gives it back in the next.
+12¦A2¦At 50 Hz a coil of 0.1 H has a reactance of about¦31 Ω¦5 Ω¦0.002 Ω¦500 Ω¦X = 2πfL = 6.28 × 50 × 0.1.
+12¦C2¦A choke coil is used with a tube light instead of a resistor, because the choke¦limits the current with little loss of heat¦changes a.c. to d.c.¦stores light¦works only on d.c.¦In a pure inductor voltage and current are 90° out of step.
+13¦A2¦A full-wave rectifier works on a supply of 50 Hz. The number of pulses in its output each second is¦100¦50¦25¦200¦Both halves of each wave are used.
+13¦A3¦The inputs A and B of an AND gate go through NOT gates first. The output is 1 when¦both A and B are 0¦both A and B are 1¦only A is 1¦only B is 1¦NOT A and NOT B together are the same as a NOR gate.
+13¦C2¦The resistance of pure silicon falls when it is heated, because¦more electrons break free from their bonds¦its atoms stop vibrating¦it becomes a metal¦holes disappear¦In a metal the number of free electrons is fixed, and its resistance rises.
+14¦A3¦Light of 400 nm frees electrons with a stopping potential of 0.6 V. The work function is about (hc = 1240 eV nm)¦2.5 eV¦3.1 eV¦3.7 eV¦0.6 eV¦1240/400 = 3.1 eV, and 3.1 − 0.6 = 2.5 eV.
+14¦A3¦The kinetic energy of an electron is made four times larger. Its de Broglie wavelength becomes¦half¦one-fourth¦twice¦four times¦p = √(2mE) doubles, and λ = h/p.
+14¦C2¦We do not notice the wave nature of a moving cricket ball because its wavelength is¦far too small to be measured¦longer than the field¦equal to that of light¦zero, since it has no momentum¦For 0.15 kg at 30 m/s it is about 10⁻³⁴ m.
+15¦A3¦In the hydrogen atom the energy of the state n = 4 is¦−0.85 eV¦−3.4 eV¦−1.51 eV¦−54.4 eV¦E = −13.6 ÷ n² = −13.6 ÷ 16 eV.
+15¦C2¦The line spectrum of an element is like a fingerprint, because each element has¦its own set of energy levels¦the same energy levels as hydrogen¦only one electron¦no excited states¦In this way helium was found in the Sun before it was found on Earth.
+16¦A3¦A mixture has equal numbers of nuclei of X (half-life 2 h) and Y (half-life 4 h). After 8 h the ratio X : Y is¦1 : 4¦1 : 2¦4 : 1¦1 : 1¦X falls to 1/16 and Y to 1/4.
+16¦A2¦The number of neutrons set free in ²³⁵U + n → ¹⁴¹Ba + ⁹²Kr + neutrons is¦3¦2¦1¦4¦236 = 141 + 92 + 3.
+16¦C2¦Fusion needs very high temperatures, because the nuclei¦push each other away with their positive charge¦have no mass¦attract each other from far away¦contain no neutrons¦Only very fast nuclei come so close that the strong nuclear force can join them.

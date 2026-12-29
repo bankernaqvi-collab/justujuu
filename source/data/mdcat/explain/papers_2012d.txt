@@ -1,0 +1,54 @@
+is12.1|R1|Ambition is a strong desire, so it belongs to the passions.
+is12.2|R1|To give in is to surrender.
+is12.6|R1|Uncertain means not sure.
+is12.8|R1|One is polite TO someone.
+is12.9|R1|The passage says that patients visit the doctors in their clinics.
+is12.10|R1|They go there to be examined and treated.
+is12.11|A2|a = (7 − 3)g ÷ (7 + 3) = 0.4 × 9.8 ≈ 4 m s⁻². It is the acceleration of the two masses, not of gravity.
+is12.13|A1|h = v²/2g = 98² ÷ 19.6 = 490 m.
+is12.14|A1|Charge = current × time: ampere and second. Current itself is one base quantity.
+is12.16|R1|Momentum has a direction, and energy has none.
+is12.17|A1|F = mv²/r, towards the centre.
+is12.18|R1|1 V = 1 J/C: one joule of work for each coulomb moved.
+is12.19|A1|1 kW × 1 h = 1 kWh = 3.6 × 10⁶ J.
+is12.20|C3|Inside the metal there is no field, so only half the gap is left: C = εA/(d/2).
+is12.23|C1|Light has to act as photons here. The other three are typical of waves.
+is12.24|C2|It has an acceleration g because its weight acts on it: F = ma. The key said the first law, which needs a net force of zero.
+is12.25|R1|The crests meet in the same place.
+is12.26|R1|Water is densest at 4 °C, so lakes freeze from the top.
+is12.29|C2|The three values lie close together but far from the true one.
+is12.30|C1|No work is done, so all the heat raises the internal energy and with it the temperature.
+is12.31|C2|Each slit spreads the light, and the two spread waves overlap.
+is12.32|A2|(40 + 80 + 360) m ÷ 10 s = 48 m s⁻¹.
+is12.33|C1|There is no matter in between for conduction or convection.
+is12.34|R1|They make proteins, so the rough one is large in gland cells.
+is12.35|C2|The Golgi apparatus makes polysaccharides such as pectin for the plant cell wall. The key named the lysosome line, but a lysosome is not a cell and does not pack.
+is12.36|R1|FSH comes from the anterior lobe. The posterior one gives ADH and oxytocin.
+is12.37|R1|It lives in the human intestine and may be 30 cm long.
+is12.38|R1|RNA polymerase does this work.
+is12.39|R1|It happens at night when the roots push water up. Transpiration gives off vapour.
+is12.40|R1|It is the socket in the shoulder blade for the arm bone.
+is12.42|R1|All members of one species make a population.
+is12.43|R1|Their seeds are enclosed in a fruit.
+is12.44|R2|It does not start movements but makes the muscles contract at the right time.
+is12.46|R1|It digests proteins and is released as pepsinogen.
+is12.47|R2|The acceptor is RuBP, and the hydrogen comes by way of NADPH.
+is12.49|R1|Antennae feel and smell.
+is12.50|R1|Birds soon ignore a scarecrow that never moves.
+is12.51|C1|Too many young, struggle, survival of the fittest, and slow change.
+is12.52|R1|It is an infection of the membranes round the brain.
+is12.53|R1|The gums bleed because collagen cannot be made properly.
+is12.54|C1|This is the motor neuron; the word is missing in our copy. Sensory neurons lead to the spinal cord.
+is12.55|R1|They are called carpals.
+is12.56|R1|Yeast has single cells, and moulds have hyphae.
+is12.57|A1|[OH⁻] = 1, so pOH = 0 and pH = 14.
+is12.58|A1|The electrons add up to 27, the number of cobalt.
+is12.60|C1|The shared pair lies nearer to one atom, as in HCl.
+is12.61|C2|Iodine is a shiny solid of this kind. Metals conduct and can be bent.
+is12.62|C1|It has one loosely held outer electron. Chlorine is not a metal.
+is12.63|C2|Ba²⁺ + SO₄²⁻ → BaSO₄, a white solid. HCl gives none.
+is12.64|A2|The longest chain has four carbons, and the C₆H₅ group is on carbon 2.
+is12.66|A2|0.112 dm³ is 0.005 mole of X, and 0.88 g is 0.02 mole of CO₂: ratio 1 : 4.
+is12.67|C1|H⁺ and OH⁻ join to water, and the other ions make the salt.
+is12.68|R1|They have two protons and two neutrons.
+is12.69|A1|n + l is 4 for both 3p and 4s, and the smaller n is lower.
