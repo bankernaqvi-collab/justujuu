@@ -136,8 +136,9 @@ const Fire = {
   },
   async engLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'english', 'progress')); return d.exists() ? d.data() : null; },
   async engSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'english', 'progress'), p); },
-  async greLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress')); return d.exists() ? d.data() : null; },
-  async greSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress'), p); }
+  async greLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress')); if (!d.exists()) return null; const x = d.data(); return x.j ? JSON.parse(x.j) : x; },
+  // kept as one piece of text: Firestore refuses a list inside a list (the answers of an unfinished mock) and limits indexed fields
+  async greSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress'), {j: JSON.stringify(p), ts: p.ts || Date.now()}); }
 };
 
 let S = mode === 'firebase' ? Fire : Local;

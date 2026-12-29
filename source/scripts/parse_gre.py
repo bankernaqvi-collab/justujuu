@@ -119,6 +119,9 @@ ANS_H2 = re.compile(r'^(Solutions|Answers)\b')
 
 
 COUNT_RE = [   # no question counts on the site (owner's rule), whatever the edition of the notes
+    (r'\b(Easy|Medium|Hard) \(\d+\):', r'\1:'), (r'\bThe other \d+ are (Easy|Medium|Hard)\b', r'The others are \1'),
+    (r'\bAll \d+ questions are (Easy|Medium|Hard)\b', r'These questions are \1'), (r'\bThese are my judgments\b', 'These are our judgments'),
+    (r'\bthe writer(’|&#8217;|\')s judgment\b', 'our judgment'),
     (r'\bThese \d+ (original |graded |new )?(questions|problems)', r'These \1\2'),
     (r'\b\d+ words to learn\b', 'Words to learn'), (r'\b\d+ questions by topic\b', 'Questions by topic'),
     (r'\b\d+ applied problems and data sets\b', 'Applied problems and data sets'),
@@ -470,7 +473,7 @@ def build_mocks(mt, bank=None):
         q = p['q']; secs = p['secs']; sec, order, seen = {}, [], {'V': 0, 'Q': 0}
         for i, (num, m, mins, at) in enumerate(secs):
             end = secs[i + 1][3] if i + 1 < len(secs) else len(q)
-            its = GI.items(q[at:end], p['a'], f'Mock test {n}', measure=m, lv=3 if n == 4 else 2)
+            its = GI.items(q[at:end], p['a'], f'Mock test {n}', measure=m, lv=3 if n == 4 else 2, levels=GI.read_levels(p['a']) if '\nLevels.' in p['a'] else None)
             for it in its:
                 k = f'M{n}#' + it['src'].split()[-1]
                 if k in gre_explain.EX: it['ex'] = gre_explain.EX[k]
@@ -501,7 +504,7 @@ def practice_items(txt):
     a, b = part('Reading practice', 'Model essays', 'Answers'); out += GI.items(a, b, 'Reading practice', measure='V')
     a, b = part('Drills', 'Planner and formulas', 'Answers')
     for it in GI.items(a, b, 'Drills', warn=False):
-        if int(it['src'].split()[-1]) in range(41, 61): it['lv'] = 3
+        if '\nDifficulty levels' not in a + b and int(it['src'].split()[-1]) in range(41, 61): it['lv'] = 3
         out.append(it)
     return out
 
@@ -533,6 +536,10 @@ def main():
     qs += from_tab(txt, 'Drills', 'Planner and formulas', ['Answers'], 'Drills')
     # GRE audit (28 Dec 2026): mock questions are no longer in the practice banks; the simulator alone uses them
     items = practice_items(txt) + bank
+    for it in items:   # a follow-up question gets its facts back, because practice sets shuffle the questions
+        if it['s'].startswith('Among the same guests, how many had salad but no soup'):
+            it['s'] = 'Each of 60 guests had soup, salad or both. Twice as many had salad as had soup, and 12 had both. How many had salad but no soup?'
+            it['ex'] = 'Let s have soup. Then s + 2s − 12 = 60, so s = 24 and 48 had salad. ' + it['ex']
     for it in bank:   # one-answer questions of the new banks also go to the topic pages (reading passages stay in format practice)
         if it.get('tbl') or it.get('psg') or it['t'] not in ('mc', 'qc'): continue
         if it['t'] == 'qc':

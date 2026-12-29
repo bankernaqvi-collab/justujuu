@@ -47,14 +47,39 @@ const LV = {1: 'Easier', 2: 'Medium', 3: 'Harder'};
 
 /* ---------------- progress (browser + Firebase) ---------------- */
 const PK = 'jj_gre_p';
-// att[id] = [last result 1/0, time, average seconds over attempts, attempts, right, area, level, measure, times skipped]
+// att[id] = [last result 1/0, time, average seconds over timed attempts, attempts, right, area, level, measure, times skipped,
+//            timed attempts, results from before v2 that were right, results from before v2 that were 'not right' (wrong or skipped)]
 // miss[id] = {ts, due, k} or {ts, done: 1} (a tombstone, so a learnt mistake does not come back from another copy)
 // run = {ts, S} the unfinished mock, shared between devices; {ts, none: 1} when there is none
-const blank = () => ({v: 2, sims: [], prac: [], att: {}, miss: {}, essays: {}, plan: {}, run: null, ts: 0});
-let P = Object.assign(blank(), ls.get(PK, {}));
-if ((P.v || 1) < 2) { if (Object.keys(P.att).length || P.sims.length) P.legacy = 1; P.v = 2; }
-let pushT = null, onSync = [], lastPull = 0;
-const live = () => Object.entries(P.miss).filter(([, v]) => !v.done);
+const blank = () => ({v: 3, sims: [], prac: [], att: {}, miss: {}, essays: {}, plan: {}, run: null, ts: 0});
+// Version 3 (29 Dec 2026, technical review): corrects records kept by earlier versions, in this browser and in the account copy.
+//  - before v2 a skipped question was stored as a wrong answer. A right answer is certain, a 'not right' one is not, so both are
+//    moved out of the attempts (columns 10 and 11): they no longer touch accuracy, weak areas or advice. recover() puts back
+//    exactly what can still be proved from saved answers.
+//  - before v3 the simulator restarted a question's clock at every tap, so stored times were far too short: they are dropped.
+function mig(p) {
+  if (!p) return p;
+  const v = p.v || 1; if (v >= 3) return p;
+  p = Object.assign(blank(), p);
+  const old = v < 2 || p.legacy;
+  for (const [id, x] of Object.entries(p.att)) {
+    const a = x.slice(); while (a.length < 12) a.push(0);
+    a[2] = 0; a[9] = 0;
+    if (old) {
+      // a row that version 2 has added an attempt to keeps that last attempt; everything before it is old
+      const keep = x.length >= 9 && !a[8] && a[3] > 1 ? 1 : 0, r = keep && a[0] === 1 ? 1 : 0;
+      a[10] = a[4] - r; a[11] = (a[3] - keep) - a[10]; a[3] = keep; a[4] = r;
+      if (!keep) { a[0] = -1; const m = p.miss[id]; if (m && !m.done) p.miss[id] = Object.assign({}, m, {u: 1}); }
+    }
+    p.att[id] = a;
+  }
+  p.v = 3; if (old && (Object.keys(p.att).length || p.sims.length)) p.legacy = 1;
+  return p;
+}
+let P = mig(Object.assign({v: 3}, blank(), ls.get(PK, {})));
+let pushT = null, onSync = [], lastPull = 0, syncBad = false, onRemote = null;   // onRemote: the simulator looks at the account copy before it is merged
+const live = () => Object.entries(P.miss).filter(([, v]) => !v.done);   // u: 1 = from the old records, may only have been skipped
+const sure = () => live().filter(([, v]) => !v.u);
 const redraw = () => onSync.forEach(f => { try { f(); } catch (e) { /* keep the others */ } });
 function trim() {
   P.sims = P.sims.slice(-40); P.prac = P.prac.slice(-150);
@@ -64,7 +89,7 @@ function trim() {
   const old = Date.now() - 90 * DAY;
   Object.keys(P.miss).forEach(k => { if (P.miss[k].done && P.miss[k].ts < old) delete P.miss[k]; });
   // the account copy is one Firebase document (1 MB at most): keep the newest 40 essays' text if it grows large
-  if (JSON.stringify(P).length > 800000) Object.entries(P.essays).sort((x, y) => y[1].ts - x[1].ts).slice(40).forEach(([, e]) => { e.txt = ''; });
+  if (new Blob([JSON.stringify(P)]).size > 800000) Object.entries(P.essays).sort((x, y) => y[1].ts - x[1].ts).slice(40).forEach(([, e]) => { e.txt = ''; });
 }
 function save() {
   const cur = ls.get(PK, null);
@@ -76,19 +101,22 @@ function save() {
 async function push() {
   const S = J.Store; if (!S || !S.user || !S.greSave) return;
   try {
-    const r = S.greLoad ? await S.greLoad() : null; lastPull = Date.now();
+    const r = S.greLoad ? await S.greLoad() : null; lastPull = Date.now(); if (r && onRemote) onRemote(r);
     if (r) { const before = JSON.stringify(P); P = merge(P, r); if (JSON.stringify(P) !== before) { ls.set(PK, P); redraw(); } }
     await S.greSave(JSON.parse(JSON.stringify(P)));
-  } catch (e) { /* rules not published yet or offline: the browser copy is kept and sent next time */ }
+    if (syncBad) { syncBad = false; redraw(); }
+  } catch (e) { console.warn('GRE account copy not saved', e); if (!syncBad) { syncBad = true; redraw(); } }   // the browser copy is kept and sent next time
 }
+const pushNow = () => { clearTimeout(pushT); push(); };   // a phone may freeze a hidden page before a delayed save runs
 async function pull() {
   const S = J.Store; if (!S || !S.user || !S.greLoad || Date.now() - lastPull < 60000) return;
   lastPull = Date.now();
-  try { const r = await S.greLoad(); if (r) { const before = JSON.stringify(P); P = merge(P, r); if (JSON.stringify(P) !== before) { ls.set(PK, P); redraw(); } } } catch (e) { /* offline */ }
+  try { const r = await S.greLoad(); if (r && onRemote) onRemote(r); if (r) { const before = JSON.stringify(P); P = merge(P, r); if (JSON.stringify(P) !== before) { ls.set(PK, P); redraw(); } } } catch (e) { /* offline */ }
 }
 window.addEventListener('storage', ev => { if (ev.key === PK && ev.newValue) { try { P = merge(P, JSON.parse(ev.newValue)); redraw(); } catch (e) { /* ignore */ } } });
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') pull(); });
 function merge(a, b) {
+  a = mig(a); b = mig(b);
   const o = blank();
   const byTs = (x, y) => { const m = new Map(); [...(x || []), ...(y || [])].forEach(r => m.set(r.ts, r)); return [...m.values()].sort((p, q) => p.ts - q.ts); };
   o.sims = byTs(a.sims, b.sims); o.prac = byTs(a.prac, b.prac);
@@ -115,18 +143,41 @@ function merge(a, b) {
 // r: 1 right, 0 wrong (answered, or partly answered, and not right), -1 skipped (nothing entered)
 const outcome = (it, a) => status(it, a) === 'no' ? -1 : isRight(it, a) ? 1 : 0;
 function record(it, r, secs) {
-  const a = P.att[it.id] || [-1, 0, 0, 0, 0, it.cat, it.lv || 2, it.m, 0];
+  const a = P.att[it.id] || [-1, 0, 0, 0, 0, it.cat, it.lv || 2, it.m, 0, 0, 0, 0];
   const sk = a[8] || 0;
-  if (r < 0) { P.att[it.id] = [a[0], Date.now(), a[2], a[3], a[4], it.cat, it.lv || 2, it.m, sk + 1]; return; }   // not a mistake, no time
-  P.att[it.id] = [r, Date.now(), Math.round((a[2] * a[3] + (secs || 0)) / (a[3] + 1)), a[3] + 1, a[4] + r, it.cat, it.lv || 2, it.m, sk];
+  const n = a[9] || 0, t = secs > 0 ? 1 : 0, old = [a[10] || 0, a[11] || 0];
+  if (r < 0) { P.att[it.id] = [a[0], Date.now(), a[2], a[3], a[4], it.cat, it.lv || 2, it.m, sk + 1, n, ...old]; return; }   // not a mistake, no time
+  P.att[it.id] = [r, Date.now(), t ? Math.round(10 * (a[2] * n + secs) / (n + 1)) / 10 : a[2], a[3] + 1, a[4] + r, it.cat, it.lv || 2, it.m, sk, n + t, ...old];
   const m = P.miss[it.id];
   if (!r) P.miss[it.id] = {ts: Date.now(), due: Date.now() + DAY, k: 0};
   else if (m && !m.done) { P.miss[it.id] = m.k >= 1 ? {ts: Date.now(), done: 1} : {ts: Date.now(), due: Date.now() + 3 * DAY, k: m.k + 1}; }
 }
-// rows by area/format/level: [right, questions, seconds on attempted, attempted, skipped]
-const addRow = (o, k, r, t) => { const x = o[k] = o[k] || [0, 0, 0, 0, 0]; x[0] += r === 1 ? 1 : 0; x[1]++; if (r >= 0) { x[2] += t; x[3]++; } else x[4]++; };
+// Exact correction of an old mock whose answers are still saved in this browser: right, wrong and skipped are worked out again
+async function recover() {
+  const SV = ls.get('jj_gre_sim', null); if (!SV || SV.stage !== 'done' || !SV.secs) return false;
+  const r = P.sims.find(x => x.ts === SV.ts); if (!r || r.Vx) return false;
+  let D; try { D = await load('gre-sim.json'); } catch (e) { return false; }
+  const m = D.mocks.find(x => x.n === SV.mock); if (!m) return false;
+  const x = {V: [0, 0, 0], Q: [0, 0, 0]}, todo = [];
+  for (const s of SV.secs) {
+    if (s.key === 'AW') continue;
+    const its = (m.sec[s.key] || {})[s.var]; if (!its) return false;
+    its.forEach((it, i) => { const o = outcome(it, s.ans[i]); x[s.key[0]][o === 1 ? 0 : o === 0 ? 1 : 2]++; todo.push([it, o]); });
+  }
+  if (x.V[0] !== r.V[0] || x.Q[0] !== r.Q[0]) return false;   // the questions have changed since: do not guess
+  r.Vx = x.V; r.Qx = x.Q; r.fixed = 1;
+  todo.forEach(([it, o]) => {
+    const a = P.att[it.id]; if (!a || a[3] || a[8] || (a[10] || 0) + (a[11] || 0) !== 1) return;   // only a single old result
+    a[10] = a[11] = 0; if (o < 0) a[8] = 1; else { a[3] = 1; a[4] = o; a[0] = o; }
+    const k = P.miss[it.id]; if (k && k.u) { if (o < 0) P.miss[it.id] = {ts: Date.now(), done: 1}; else P.miss[it.id] = {ts: Date.now(), due: k.due, k: k.k}; }
+  });
+  save(); redraw(); return true;
+}
+// rows by area/format/level: [right, questions, seconds on attempted, attempted, skipped, attempts with a time]
+const addRow = (o, k, r, t) => { const x = o[k] = o[k] || [0, 0, 0, 0, 0, 0]; x[0] += r === 1 ? 1 : 0; x[1]++; if (r >= 0) { x[2] += t; x[3]++; if (t > 0) x[5]++; } else x[4]++; };
 const acc = v => (v[3] != null ? v[3] : v[1]) ? pct(v[0], v[3] != null ? v[3] : v[1]) + '%' : '–';
-const each = v => { const n = v[3] != null ? v[3] : v[1]; return n ? Math.round(v[2] / n) + ' s' : '–'; };
+const secT = t => t > 0 && t < 1 ? 'under 1 s' : Math.round(t || 0) + ' s';
+const each = v => { const n = v[5] != null ? v[5] : v[3] != null ? v[3] : v[1]; return n ? secT(v[2] / n) : '–'; };
 const wrongOf = v => (v[3] != null ? v[3] : v[1]) - v[0];
 
 /* ---------------- data ---------------- */
@@ -312,11 +363,17 @@ function reviewItem(it, a, extra) {
 function wireReports(box, find) { box.addEventListener('click', ev => { const b = ev.target.closest('[data-rep]'); if (b) reportForm(b.closest('.grev'), find(b.dataset.rep)); }); }
 
 /* ---------------- in-page confirm (no browser dialogs) ---------------- */
+let askShut = null;   // closes an open question with 'no': when the time runs out, a late tap must not act on the next section
 function ask(host, html, yes, no) {
+  if (askShut) askShut();
   const d = document.createElement('div'); d.className = 'gask'; d.setAttribute('role', 'alertdialog');
   d.innerHTML = `<div class="gaskb"><p>${html}</p><div class="btns"><button type="button" class="btn red" data-y>${yes}</button><button type="button" class="btn ghost" data-n>${no || 'Return'}</button></div></div>`;
   document.body.appendChild(d); $('[data-y]', d).focus();
-  return new Promise(r => d.addEventListener('click', ev => { if (ev.target.closest('[data-y]')) { d.remove(); r(true); } else if (ev.target.closest('[data-n]') || ev.target === d) { d.remove(); r(false); } }));
+  return new Promise(r => {
+    const end = v => { d.remove(); askShut = null; r(v); };
+    askShut = () => end(false);
+    d.addEventListener('click', ev => { if (ev.target.closest('[data-y]')) end(true); else if (ev.target.closest('[data-n]') || ev.target === d) end(false); });
+  });
 }
 
 /* ================================================================ SIMULATOR */
@@ -326,7 +383,7 @@ async function simulator(mount) {
   let D;
   try { D = await load('gre-sim.json'); } catch (e) { mount.innerHTML = '<p class="notice">The simulator could not load. Check your connection and reload the page.</p>'; return; }
   const mocks = D.mocks;
-  let S = ls.get(SK, null), tick = null, qT = 0, here = true;
+  let S = ls.get(SK, null), tick = null, qT = 0, here = true, flush = null;   // flush: adds the running seconds to the question on the screen
   const TAB = Math.random().toString(36).slice(2);
   const mock = () => mocks.find(m => m.n === S.mock);
   const secItems = s => s.key === 'AW' ? [] : mock().sec[s.key][s.var];
@@ -334,26 +391,49 @@ async function simulator(mount) {
   // the unfinished test also goes into the progress record (and so to the account) at each section and when the page is hidden
   const share = () => { if (!S || !here) return; persist(); P.run = S.stage === 'done' ? {ts: Date.now(), none: 1} : {ts: S.at, S: JSON.parse(JSON.stringify(S))}; save(); };
   const unshare = () => { P.run = {ts: Date.now(), none: 1}; save(); };
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && S && tick) share(); });
-  window.addEventListener('pagehide', () => { if (S && tick) persist(); });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && S && tick) { if (flush) flush(); share(); pushNow(); } });
+  window.addEventListener('pagehide', () => { if (S && tick) { if (flush) flush(); persist(); } });
   // the same test opened in a second tab: the clock stops here, so two clocks never run at once
   window.addEventListener('storage', ev => {
     if (ev.key !== SK || !S || !here) return;
     let o = null; try { o = JSON.parse(ev.newValue || 'null'); } catch (e) { return; }
     if (!o || o.tab === TAB || o.ts !== S.ts || !tick) return;
-    stop(); here = false;
-    mount.innerHTML = `<div class="panel"><p class="notice"><b>This test is now open in another tab or window.</b> Its clock has stopped here so that two clocks never run at once. Carry on in the other tab, or move the test back to this one.</p><div class="btns"><button class="btn red" data-here>Continue here</button></div></div>`;
-    $('[data-here]', mount).onclick = () => { S = ls.get(SK, S); here = true; persist(); resume(); };
+    freeze('in another tab or window', () => ls.get(SK, S));
   });
+  function freeze(where, get) {
+    stop(); here = false;
+    mount.innerHTML = `<div class="panel"><p class="notice"><b>This test is now open ${where}.</b> Its clock has stopped here so that two clocks never run at once. Carry on there, or move the test back to this one.</p><div class="btns"><button class="btn red" data-here>Continue here</button></div></div>`;
+    $('[data-here]', mount).onclick = () => { S = get(); here = true; claim(); resume(); };
+  }
+  // the same test on a second device (seen in the account copy): the device that took it over last keeps the clock
+  let claimed = Date.now();
+  const claim = () => { claimed = Date.now(); share(); pushNow(); };
+  onRemote = r => {
+    if (!S || !here || S.stage === 'done') return;
+    if ((r.sims || []).some(x => x.ts === S.ts)) { stop(); S = null; ls.del(SK); P.run = {ts: Date.now(), none: 1}; intro(); mount.insertAdjacentHTML('afterbegin', '<p class="notice">This test was finished on another device. The result is on <a href="my-progress.html">My GRE progress</a>.</p>'); return; }
+    const o = r.run && r.run.S;
+    if (tick && o && o.ts === S.ts && o.tab && o.tab !== TAB && o.at > claimed) { P.run = r.run; freeze('on another device', () => { const f = P.run && P.run.S; return f && f.ts === o.ts && f.at > o.at ? f : o; }); }
+  };
   const resume = () => (S.stage === 'review' ? review() : S.stage === 'run' ? run() : S.stage === 'essay' ? (S.secs[S.si].started ? essay() : secIntro()) : secIntro());
   const started = n => P.sims.filter(r => r.mock === n).length;
   const nextMock = () => [1, 2, 3, 5, 6, 7, 8, 9, 10, 4].find(n => mocks.some(m => m.n === n) && !P.sims.some(r => r.mock === n)) || 1;
+  // a section begun before the question file changed: keep each answer with its own question
+  function align() {
+    if (!S || S.stage === 'done') return;
+    S.secs.forEach(s => {
+      if (s.key === 'AW' || !s.ids) return;
+      const now = secItems(s).map(x => x.id); if (now.join() === s.ids.join()) return;
+      ['ans', 'time', 'mark'].forEach(k => { const o = s[k]; s[k] = now.map(id => { const j = s.ids.indexOf(id); return j < 0 || o[j] === undefined ? null : o[j]; }); });
+      s.ids = now;
+    });
+  }
   function intro() {
     stop();
     const q = new URLSearchParams(location.search), pre = +q.get('mock') || 0;
     // an unfinished test saved on another device (or later than this browser's copy) is offered for resuming here
     const far = P.run && P.run.S && P.run.S.stage !== 'done' && mocks.some(m => m.n === P.run.S.mock) ? P.run.S : null;
     if (far && (!S || S.stage === 'done' || (far.ts !== S.ts ? far.at > (S.at || 0) : far.at > (S.at || 0) + 5000))) { S = far; S.fromFar = 1; }
+    align();
     mount.innerHTML = `<div class="panel gsimintro">
       ${S && S.stage !== 'done' ? `<div class="notice"><b>You have an unfinished test${S.fromFar ? ' (saved from another device or tab)' : ''}:</b> ${esc(mocks.find(m => m.n === S.mock).title)}, ${esc(S.secs[S.si] ? (S.secs[S.si].key === 'AW' ? NAME.AW : NAME[S.secs[S.si].key[0]] + ', section ' + S.secs[S.si].key[1]) : '')}, ${fmtT(S.secs[S.si] ? S.secs[S.si].left : 0)} left in that section.<div class="btns"><button class="btn red" data-resume>Resume the test</button><button class="btn ghost" data-discard>Discard it</button></div></div>` : ''}
       <h2>Choose a mock test</h2>
@@ -376,11 +456,11 @@ async function simulator(mount) {
         secs: [...(aw ? [{key: 'AW', mins: 30}] : []), ...m.order.map(k => ({key: k, mins: m.sec[k].mins}))].map(s => Object.assign(s, {var: 'std', ans: [], mark: [], time: [], left: s.mins * 60000, done: false, idx: 0})), essay: ''};
       persist(); ga('gre_sim_start', {mock: n}); secIntro();
     };
-    const r = $('[data-resume]', mount); if (r) r.onclick = () => { delete S.fromFar; persist(); resume(); };
+    const r = $('[data-resume]', mount); if (r) r.onclick = () => { delete S.fromFar; claim(); resume(); };
     const d = $('[data-discard]', mount); if (d) d.onclick = () => { S = null; ls.del(SK); unshare(); intro(); };
   }
   onSync.push(() => { if (here && $('.gsimintro', mount) && !tick) intro(); });
-  function stop() { clearInterval(tick); tick = null; calc(false); }
+  function stop() { clearInterval(tick); tick = null; calc(false); if (askShut) askShut(); }
   function route(sec) {
     if (sec.key === 'AW' || sec.key[1] !== '2') return 'std';
     const first = S.secs.find(s => s.key === sec.key[0] + '1');
@@ -399,11 +479,11 @@ async function simulator(mount) {
       ${s.key !== 'AW' && s.key[1] === '2' ? '<p class="note">This is the second section of the measure. Its difficulty was set by your first section; you will see which version you had in the results.</p>' : ''}
       ${s.key !== 'AW' && s.key[0] === 'Q' ? '<p class="note">The calculator button is in the toolbar.</p>' : ''}
       <div class="btns"><button class="btn red" data-begin>Begin section</button></div></div>`;
-    $('[data-begin]', mount).onclick = () => { s.started = true; S.stage = s.key === 'AW' ? 'essay' : 'run'; persist(); s.key === 'AW' ? essay() : run(); };
+    $('[data-begin]', mount).onclick = () => { s.started = true; s.ids = secItems(s).map(x => x.id); S.stage = s.key === 'AW' ? 'essay' : 'run'; persist(); s.key === 'AW' ? essay() : run(); };
     if (S.stage === 'essay' || (s.key === 'AW' && s.started)) { /* resumed straight into the essay */ }
   }
-  function clock(s, el, done) {
-    stop();
+  function clock(s, el, done, onTick) {
+    stop(); flush = onTick || null;
     let end = Date.now() + s.left, warned = s.left < 300000;
     const t = () => {
       s.left = Math.max(0, end - Date.now());
@@ -411,8 +491,9 @@ async function simulator(mount) {
       if (!warned && s.left <= 300000) { warned = true; const w = $('.gwarn', mount); if (w) { w.hidden = false; setTimeout(() => { w.hidden = true; }, 6000); } }
       if (s.left <= 0) { stop(); done(); }
     };
-    let last = 0;
-    tick = setInterval(() => { t(); if (Date.now() - last > 2000) { last = Date.now(); persist(); } }, 250);
+    let last = 0, sent = Date.now();
+    // saved in this browser every 2 seconds and, for a second device, with the account every 2 minutes
+    tick = setInterval(() => { t(); if (tick && Date.now() - last > 2000) { last = Date.now(); if (onTick) onTick(); persist(); if (last - sent > 120000) { sent = last; share(); } } }, 250);
     t();
     return () => { end = Date.now() + s.left; };
   }
@@ -452,19 +533,24 @@ async function simulator(mount) {
       $('[data-mark]', mount).classList.toggle('on', !!s.mark[s.idx]);
       $('[data-back]', mount).disabled = s.idx === 0;
       $('[data-nextq]', mount).textContent = s.idx === its.length - 1 ? 'Review and finish' : 'Next';
-      wire(box, it, () => s.ans[s.idx], a => { s.ans[s.idx] = a; persist(); const f = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.ne : null; if (!f) show(); });
+      wire(box, it, () => s.ans[s.idx], a => { stamp(); s.ans[s.idx] = a; persist(); const f = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.ne : null; if (!f) show(); });
       calcTarget = v => { const inp = $('[data-ne=v]', box) || $('[data-ne=n]', box); if (inp) { inp.value = v; inp.dispatchEvent(new Event('input', {bubbles: true})); } };
-      qT = Date.now();
       box.scrollIntoView({block: 'nearest'});
     };
-    const stamp = () => { s.time[s.idx] = (s.time[s.idx] || 0) + (Date.now() - qT) / 1000; qT = Date.now(); };
+    // time on the question shown: added up at every tap, move and 2-second save; never more than the section clock has used
+    // (a laptop that sleeps through the end of a section must not give one question an hour)
+    qT = Date.now();
+    const stamp = () => {
+      const now = Date.now(), used = s.mins * 60 - s.left / 1000 + 0.5, sum = s.time.reduce((x, y) => x + (y || 0), 0);
+      s.time[s.idx] = (s.time[s.idx] || 0) + Math.max(0, Math.min((now - qT) / 1000, used - sum)); qT = now;
+    };
     $('[data-tt]', mount).onclick = toggleTime;
     $('[data-mark]', mount).onclick = () => { s.mark[s.idx] = !s.mark[s.idx]; persist(); $('[data-mark]', mount).classList.toggle('on', !!s.mark[s.idx]); };
     $('[data-back]', mount).onclick = () => { stamp(); if (s.idx > 0) { s.idx--; persist(); show(); } };
     $('[data-nextq]', mount).onclick = () => { stamp(); if (s.idx < its.length - 1) { s.idx++; persist(); show(); } else review(); };
     $('[data-rev]', mount).onclick = () => { stamp(); review(); };
     if (isQ) $('[data-calc]', mount).onclick = () => calc();
-    clock(s, $('[data-time]', mount), () => { stamp(); endSection(true); });
+    clock(s, $('[data-time]', mount), () => { stamp(); endSection(true); }, stamp);
     show();
   }
   function review() {
@@ -510,7 +596,7 @@ async function simulator(mount) {
         res[mm][0] += r === 1 ? 1 : 0; res[mm][1]++;
         const slot = r === 1 ? 0 : r === 0 ? 1 : 2; res[mm + 'x'][slot]++; sec[slot]++;
         addRow(res.cat, it.cat, r, t); addRow(res.type, typeOf(it), r, t); addRow(res.lv, it.lv || 2, r, t);
-        if (r >= 0) { res.time[mm][0] += t; res.time[mm][1]++; }
+        if (r >= 0 && t > 0) { res.time[mm][0] += t; res.time[mm][1]++; }
         record(it, r, t);
       });
       res['s' + s.key] = [sec[0], its.length, sec[0] + sec[1]];
@@ -546,13 +632,13 @@ async function simulator(mount) {
       <h3>By difficulty</h3><div class="scroll"><table class="gtab">${head('Level')}<tbody>${rows(r.lv, k => LV[k])}</tbody></table></div>
       ${r.words ? `<h3>Your essay</h3><details class="gessayout"><summary>Show your essay and an outline to compare</summary><div class="gessaytxt">${esc(S.essay).replace(/\n/g, '<br>')}</div><h4>An outline to compare</h4><ul>${m.outline.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>
         <p>Score it against the six-level descriptions in the <a href="${ROOT}gre/writing.html#rubric">Analytical Writing studio</a>, where you can also write more essays with a timer.</p>` : ''}
-      <h3>Every question with its answer</h3>${secs.map(s => `<h4>${NAME[s.key[0]]}, section ${s.key[1]}${s.key[1] === '2' ? (s.var === 'hard' ? ' (harder version)' : ' (standard version)') : ''}</h4>` + secItems(s).map((it, i) => reviewItem(it, s.ans[i], ` · ${Math.round(s.time[i] || 0)} s${s.mark[i] ? ' · marked' : ''}`)).join('')).join('')}
+      <h3>Every question with its answer</h3>${secs.map(s => `<h4>${NAME[s.key[0]]}, section ${s.key[1]}${s.key[1] === '2' ? (s.var === 'hard' ? ' (harder version)' : ' (standard version)') : ''}</h4>` + secItems(s).map((it, i) => reviewItem(it, s.ans[i], ` · ${secT(s.time[i])}${s.mark[i] ? ' · marked' : ''}`)).join('')).join('')}
       <div class="btns"><a class="btn red" href="${ROOT}gre/my-progress.html">See all my GRE progress</a><button class="btn ghost" data-again>Take another mock</button></div></div>`;
     wireReports(mount, id => all.find(x => x.it.id === id).it);
     $('[data-again]', mount).onclick = () => { S = null; ls.del(SK); unshare(); intro(); mount.scrollIntoView({block: 'start'}); };
     mount.scrollIntoView({block: 'start'});
   }
-  if (S && S.stage === 'done') { S = null; ls.del(SK); }
+  if (S && S.stage === 'done') { await recover(); S = null; ls.del(SK); }
   intro();
   if (S && new URLSearchParams(location.search).get('resume')) $('[data-resume]', mount) && $('[data-resume]', mount).click();
   window.__greSim = {state: () => S, setLeft: ms => { if (S && S.secs[S.si]) { stop(); S.secs[S.si].left = ms; persist(); resume(); } }};   // for automated tests
@@ -578,7 +664,7 @@ async function practice(mount) {
   try { D = await load('gre-formats.json'); } catch (e) { mount.innerHTML = '<p class="notice">Practice questions could not load. Check your connection and reload.</p>'; return; }
   const pool = D.items;
   let extra = [];
-  const missDue = () => live().filter(([, v]) => v.due <= Date.now()).map(([k]) => k);
+  const missDue = () => { const now = Date.now(), d = live().filter(([, v]) => v.due <= now), s = d.filter(([, v]) => !v.u); return (s.length ? s : d).map(([k]) => k); };   // proved mistakes first, then the old uncertain ones
   const q = new URLSearchParams(location.search);
   let opt = {set: SETS.some(x => x[0] === q.get('set')) || q.get('set') === 'miss' ? q.get('set') : 'mixQ', n: 10, lv: [1, 3].includes(+q.get('lv')) ? +q.get('lv') : 0, mode: 'learn'};
   async function withMock() { if (extra.length) return; try { const s = await load('gre-sim.json'); extra = s.mocks.flatMap(m => Object.values(m.sec).flatMap(x => [...x.std, ...(x.hard || [])])); } catch (e) { /* offline */ } }
@@ -607,7 +693,7 @@ async function practice(mount) {
     src.forEach(it => { const k = it.psg ? 'p:' + it.psg.slice(0, 80) : it.id; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(it); });
     let gs = [...groups.values()].sort(() => Math.random() - 0.5);
     if (opt.lv) gs.sort((a, b) => opt.lv === 1 ? (a[0].lv || 2) - (b[0].lv || 2) : (b[0].lv || 2) - (a[0].lv || 2));
-    const unseen = g => g.every(it => !P.att[it.id] || !P.att[it.id][3]);   // only skipped before counts as unseen
+    const unseen = g => g.every(it => !P.att[it.id] || !(P.att[it.id][3] || P.att[it.id][10]));   // only skipped before counts as unseen
     gs.sort((a, b) => unseen(b) - unseen(a));
     const out = [], fams = new Set();
     for (const g of gs) {
@@ -623,6 +709,10 @@ async function practice(mount) {
     const ans = [], tm = [], checked = [];
     let i = 0, t0 = Date.now(), lim = opt.mode === 'timed' ? qs.reduce((s, it) => s + (it.m === 'V' ? 90 : 105), 0) * 1000 : 0, end = Date.now() + lim, tick = null;
     ga('gre_practice_start', {set: opt.set, n: qs.length});
+    // time on question i until it is checked or left; reading the explanation is not counted, nor (in Learn mode) time with the page hidden
+    const stamp = () => { const now = Date.now(); if (!checked[i]) tm[i] = (tm[i] || 0) + (now - t0) / 1000; t0 = now; };
+    const vis = () => { if (lim) return; if (document.visibilityState === 'hidden') stamp(); else t0 = Date.now(); };
+    document.addEventListener('visibilitychange', vis);
     const show = () => {
       const it = qs[i], chk = checked[i];
       mount.innerHTML = `<div class="gsim"><div class="gbar"><div class="gbarl"><b>${esc(opt.set === 'miss' ? 'My mistakes' : SETS.find(s => s[0] === opt.set)[1])}</b> · Question ${i + 1} of ${qs.length}</div><div class="gbarr">${lim ? '<span class="gtime" data-time></span>' : ''}</div></div>
@@ -633,13 +723,13 @@ async function practice(mount) {
       else wireReports(box, () => it);
       calcTarget = v => { const inp = $('[data-ne=v]', box) || $('[data-ne=n]', box); if (inp) { inp.value = v; inp.dispatchEvent(new Event('input', {bubbles: true})); } };
       const c = $('[data-calc]', mount); if (c) c.onclick = () => calc();
-      const stamp = () => { tm[i] = (tm[i] || 0) + (Date.now() - t0) / 1000; t0 = Date.now(); };
       const b = $('[data-back]', mount); if (b) b.onclick = () => { stamp(); i--; show(); };
       const k = $('[data-check]', mount); if (k) k.onclick = () => { stamp(); checked[i] = true; show(); };
       const n = $('[data-nxt]', mount); if (n) n.onclick = () => { stamp(); if (i < qs.length - 1) { i++; show(); } else done(); };
-      if (lim && !tick) { const el = () => $('[data-time]', mount); tick = setInterval(() => { const l = end - Date.now(); if (el()) el().textContent = fmtT(l); if (l <= 0) { clearInterval(tick); done(true); } }, 250); }
+      if (lim && !tick) { const el = () => $('[data-time]', mount); tick = setInterval(() => { const l = end - Date.now(); if (el()) el().textContent = fmtT(l); if (l <= 0) { clearInterval(tick); stamp(); done(true); } }, 250); }
     };
     const done = up => {
+      document.removeEventListener('visibilitychange', vis);
       clearInterval(tick); calc(false);
       let c = 0, w = 0, sk = 0, ts = 0; const byCat = {};
       qs.forEach((it, j) => {
@@ -653,7 +743,7 @@ async function practice(mount) {
       mount.innerHTML = `<div class="panel gres"><h2>${c} of ${qs.length} right</h2><div class="gsum gsum3"><div><span>Right</span><b>${c}</b></div><div><span>Wrong</span><b>${w}</b></div><div><span>Skipped</span><b>${sk}</b></div></div>
         <p>${nA ? `Accuracy on the ${nA} question${nA > 1 ? 's' : ''} you answered: <b>${pct(c, nA)}%</b>. Average time: ${Math.round(ts / nA)} s a question.` : 'You did not answer any question in this set.'}${sk ? ' Skipped questions are not counted as mistakes and are left out of the accuracy and the time.' : ''}</p>${up ? '<p class="notice">Time ran out.</p>' : ''}
         <div class="btns"><button class="btn red" data-again>Practise again</button><a class="btn ghost" href="${ROOT}gre/my-progress.html">My GRE progress</a></div>
-        ${qs.map((it, j) => reviewItem(it, ans[j], ` · ${Math.round(tm[j] || 0)} s`)).join('')}</div>`;
+        ${qs.map((it, j) => reviewItem(it, ans[j], ` · ${secT(tm[j])}`)).join('')}</div>`;
       wireReports(mount, id => qs.find(x => x.id === id));
       $('[data-again]', mount).onclick = () => setup();
       mount.scrollIntoView({block: 'start'});
@@ -718,7 +808,10 @@ async function writing(mount) {
           for (;;) { const {done, value} = await rd.read(); if (done) break; buf += dec.decode(value, {stream: true}); let k; while ((k = buf.indexOf('\n\n')) >= 0) { const evs = buf.slice(0, k); buf = buf.slice(k + 2); const line = evs.split('\n').find(l => l.startsWith('data:')); if (!line) continue; try { const j = JSON.parse(line.slice(5)); if (j.type === 'content_block_delta' && j.delta && j.delta.text) { acc += j.delta.text; o.textContent = `Reading your essay… (${acc.length} characters of feedback so far)`; } } catch (e) { /* skip */ } } }
           let f; try { f = JSON.parse(acc.slice(acc.indexOf('{'), acc.lastIndexOf('}') + 1)); } catch (e) { f = null; }
           if (!f) { o.textContent = 'The feedback could not be read. Please try again later.'; return; }
-          const tot = (f.scores || []).reduce((s, x) => s + (+x.score || 0), 0);
+          const top = [2, 2, 1, 1];   // the rubric's maximum marks: a mark outside its scale is brought back to it
+          f.scores = (f.scores || []).slice(0, 4).map((x, i) => Object.assign({}, x, {max: top[i], score: Math.round(2 * Math.min(top[i], Math.max(0, +x.score || 0))) / 2}));
+          if (f.scores.length < 4) { o.textContent = 'The feedback came back incomplete. Please try again.'; return; }
+          const tot = f.scores.reduce((s, x) => s + x.score, 0);
           o.innerHTML = `<h4>Estimated score: ${tot} of 6 (an AI estimate for practice, not an ETS score)</h4>${(f.scores || []).map(x => `<p><b>${esc(x.criterion)}: ${esc(x.score)}/${esc(x.max)}</b> ${esc(x.comment)}</p>`).join('')}<p>${esc(f.summary || '')}</p>
             ${(f.strengths || []).length ? `<h4>Strengths</h4><ul>${f.strengths.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${(f.improvements || []).length ? `<h4>To improve</h4><ul>${f.improvements.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
             ${(f.errors || []).length ? `<h4>Language</h4><ul>${f.errors.map(x => `<li>“${esc(x.wrong)}” → “${esc(x.right)}”: ${esc(x.why)}</li>`).join('')}</ul>` : ''}${f.better ? `<h4>A stronger version of one passage</h4><p>${esc(f.better)}</p>` : ''}`;
@@ -736,11 +829,12 @@ function progress(mount) {
     const diag = ls.get('jj_gre_diag', null);
     const att = Object.values(P.att);
     // rows: [right, questions, seconds on attempted, attempted, skipped] (the same shape as a mock's rows)
-    const agg = f => { const o = {}; att.forEach(a => { const k = f(a); if (k == null) return; const r = o[k] = o[k] || [0, 0, 0, 0, 0]; r[0] += a[4]; r[1] += a[3] + (a[8] || 0); r[2] += a[2] * a[3]; r[3] += a[3]; r[4] += a[8] || 0; }); return o; };
+    const agg = f => { const o = {}; att.forEach(a => { const k = f(a); if (k == null) return; if (!a[3] && !a[8]) return; const r = o[k] = o[k] || [0, 0, 0, 0, 0, 0]; r[0] += a[4]; r[1] += a[3] + (a[8] || 0); r[2] += a[2] * (a[9] || 0); r[3] += a[3]; r[4] += a[8] || 0; r[5] += a[9] || 0; }); return o; };
     const byCat = agg(a => a[5]), byLv = agg(a => a[6]), byM = agg(a => a[7]);
     const total = att.reduce((s, a) => s + a[3], 0), right = att.reduce((s, a) => s + a[4], 0), skipped = att.reduce((s, a) => s + (a[8] || 0), 0);
+    const oldR = att.reduce((s, a) => s + (a[10] || 0), 0), oldU = att.reduce((s, a) => s + (a[11] || 0), 0);   // before 29 Dec 2026: right, and 'wrong or skipped'
     const sims = P.sims, prac = P.prac;
-    const due = live().filter(([, v]) => v.due <= Date.now()).length, nmiss = live().length;
+    const due = sure().filter(([, v]) => v.due <= Date.now()).length, nmiss = sure().length;
     const ar = v => v[3] ? v[0] / v[3] : 2;
     const tbl = (o, f, link) => Object.entries(o).sort((a, b) => ar(a[1]) - ar(b[1])).map(([k, v]) => `<tr><td>${link ? `<a href="${ROOT}gre/${CHAP[k]}.html">${esc(f(k))}</a>` : esc(f(k))}</td><td>${v[0]}</td><td>${v[3] - v[0]}</td><td>${v[4]}</td><td>${v[3] ? `<span class="gbarm"><i style="width:${pct(v[0], v[3])}%"></i></span> ` : ''}${acc(v)}</td><td>${each(v)}</td></tr>`).join('');
     const head = n => `<thead><tr><th>${n}</th><th>Right</th><th>Wrong</th><th>Skipped</th><th>Accuracy</th><th>Time each</th></tr></thead>`;
@@ -762,19 +856,19 @@ function progress(mount) {
     if (untaken.length) recs.push(`Next full test: <a href="${ROOT}gre/simulator.html?mock=${untaken[0]}">Mock test ${untaken[0]}</a> in the simulator.`);
     if (!Object.keys(P.essays).length) recs.push(`Write one timed essay in the <a href="${ROOT}gre/writing.html">writing studio</a>.`);
     const tV = byM.V, tQ = byM.Q;
-    const xl = (x, r) => x ? `<br><small>${x[1]} wrong · ${x[2]} skipped</small>` : '';
+    const xl = (x, r) => `<br><small>${x ? `${x[1]} wrong · ${x[2]} skipped` : `${r[1] - r[0]} wrong or skipped`}</small>`;
     mount.innerHTML = `<div class="gstats"><div><b>${diag ? diag.pct + '%' : '–'}</b><span>diagnostic${diag ? ' (' + new Date(diag.ts).toLocaleDateString() + ')' : ''}</span></div><div><b>${sims.length}</b><span>mock tests</span></div><div><b>${total}</b><span>questions answered</span></div><div><b>${right}</b><span>right</span></div><div><b>${total - right}</b><span>wrong</span></div><div><b>${skipped}</b><span>skipped</span></div><div><b>${total ? pct(right, total) + '%' : '–'}</b><span>accuracy</span></div><div><b>${Object.keys(P.essays).length}</b><span>essays</span></div><div><b>${nmiss}</b><span>mistakes to redo</span></div></div>
-      <p class="note">${J.Store && J.Store.user ? 'Your progress is saved with your account and appears on any device where you log in; it is merged, so work done in two tabs or on two devices is kept.' : 'Your progress is saved in this browser. <a href="' + ROOT + 'login.html">Log in</a> to keep it with your account on every device.'} These are practice marks; no GRE score is predicted. Accuracy and time are worked out on the questions you answered; skipped questions are counted on their own and never as mistakes or weak areas.${P.legacy ? ' Results saved before 29 December 2026 counted unanswered questions as wrong, so older figures may show a few more wrong answers than you gave.' : ''}</p>
+      <p class="note">${J.Store && J.Store.user ? 'Your progress is saved with your account and appears on any device where you log in; it is merged, so work done in two tabs or on two devices is kept.' : 'Your progress is saved in this browser. <a href="' + ROOT + 'login.html">Log in</a> to keep it with your account on every device.'} These are practice marks; no GRE score is predicted. Accuracy and time are worked out on the questions you answered; skipped questions are counted on their own and never as mistakes or weak areas.</p>${syncBad ? '<p class="notice">Your progress could not be saved with your account just now. It is safe in this browser and will be sent again.</p>' : ''}${oldR + oldU ? `<p class="notice"><b>Your older results have been corrected.</b> Before 29 December 2026 a skipped question was saved as a wrong answer. From that time you have ${oldR} right answer${oldR === 1 ? '' : 's'} and ${oldU} saved as “not right”, and the record does not say which of those were only skipped. So none of them count any more in your accuracy, weak areas, times or advice. The older questions stay in My mistakes, to try again.</p>` : ''}
       <section><h2>What to do next</h2>${recs.length ? `<ul>${recs.map(r => `<li>${r}</li>`).join('')}</ul>` : '<p>You are on track. Keep a mix of timed mocks and format practice.</p>'}</section>
-      <section><h2>Mock tests over time</h2>${chart()}${sims.length ? `<div class="scroll"><table class="gtab"><thead><tr><th>Date</th><th>Mock</th><th>Verbal</th><th>Quant</th><th>Second sections</th><th>Essay</th></tr></thead><tbody>${sims.slice().reverse().map(r => `<tr><td>${new Date(r.ts).toLocaleDateString()}</td><td>${esc(r.title)}</td><td>${r.V[0]}/${r.V[1]}${xl(r.Vx)}</td><td>${r.Q[0]}/${r.Q[1]}${xl(r.Qx)}</td><td>V ${r.route.V === 'hard' ? 'harder' : 'standard'}, Q ${r.route.Q === 'hard' ? 'harder' : 'standard'}</td><td>${r.words || 0} words</td></tr>`).join('')}</tbody></table></div>` : ''}</section>
+      <section><h2>Mock tests over time</h2>${chart()}${sims.length ? `<div class="scroll"><table class="gtab"><thead><tr><th>Date</th><th>Mock</th><th>Verbal</th><th>Quant</th><th>Second sections</th><th>Essay</th></tr></thead><tbody>${sims.slice().reverse().map(r => `<tr><td>${new Date(r.ts).toLocaleDateString()}</td><td>${esc(r.title)}</td><td>${r.V[0]}/${r.V[1]}${xl(r.Vx, r.V)}</td><td>${r.Q[0]}/${r.Q[1]}${xl(r.Qx, r.Q)}</td><td>V ${r.route.V === 'hard' ? 'harder' : 'standard'}, Q ${r.route.Q === 'hard' ? 'harder' : 'standard'}</td><td>${r.words || 0} words</td></tr>`).join('')}</tbody></table></div>` : ''}</section>
       ${total ? `<section><h2>Verbal and Quantitative</h2><div class="scroll"><table class="gtab">${head('Measure')}<tbody>${tbl(byM, k => k === 'V' ? 'Verbal Reasoning' : 'Quantitative Reasoning')}</tbody></table></div>
-        <p class="note">Test pace: about ${90} seconds a Verbal question and ${105} a Quantitative one. ${tV && tV[3] && tV[2] / tV[3] > 100 ? 'Your Verbal pace is slow: practise timed sets. ' : ''}${tQ && tQ[3] && tQ[2] / tQ[3] > 120 ? 'Your Quantitative pace is slow: practise timed sets.' : ''}</p></section>
+        <p class="note">Test pace: about ${90} seconds a Verbal question and ${105} a Quantitative one. ${tV && tV[5] && tV[2] / tV[5] > 100 ? 'Your Verbal pace is slow: practise timed sets. ' : ''}${tQ && tQ[5] && tQ[2] / tQ[5] > 120 ? 'Your Quantitative pace is slow: practise timed sets.' : ''}</p></section>
       <section><h2>By chapter and area</h2><div class="scroll"><table class="gtab">${head('Area (chapter)')}<tbody>${tbl(byCat, k => CAT[k] || k, true)}</tbody></table></div>
         ${weak.length ? `<p><b>Weak:</b> ${weak.map(([k]) => esc(CAT[k])).join(', ')}.</p>` : ''}${strong.length ? `<p><b>Strong:</b> ${strong.map(([k]) => esc(CAT[k])).join(', ')}.</p>` : ''}</section>
       <section><h2>By difficulty</h2><div class="scroll"><table class="gtab">${head('Level')}<tbody>${tbl(byLv, k => LV[k])}</tbody></table></div></section>` : '<p>Answer some questions in the simulator or the format practice and your analysis appears here.</p>'}
-      ${prac.length ? `<section><h2>Recent practice sets</h2><div class="scroll"><table class="gtab"><thead><tr><th>Date</th><th>Set</th><th>Right</th><th>Wrong</th><th>Skipped</th><th>Time</th></tr></thead><tbody>${prac.slice(-15).reverse().map(r => `<tr><td>${new Date(r.ts).toLocaleDateString()}</td><td>${esc((SETS.find(s => s[0] === r.set) || [0, 'My mistakes'])[1])}</td><td>${r.c} of ${r.n}</td><td>${r.w != null ? r.w : r.n - r.c}</td><td>${r.s != null ? r.s : '–'}</td><td>${Math.round(r.time / 60)} min</td></tr>`).join('')}</tbody></table></div></section>` : ''}`;
+      ${prac.length ? `<section><h2>Recent practice sets</h2><div class="scroll"><table class="gtab"><thead><tr><th>Date</th><th>Set</th><th>Right</th><th>Wrong</th><th>Skipped</th><th>Time</th></tr></thead><tbody>${prac.slice(-15).reverse().map(r => `<tr><td>${new Date(r.ts).toLocaleDateString()}</td><td>${esc((SETS.find(s => s[0] === r.set) || [0, 'My mistakes'])[1])}</td><td>${r.c} of ${r.n}</td><td>${r.w != null ? r.w : `${r.n - r.c} wrong or skipped`}</td><td>${r.s != null ? r.s : '–'}</td><td>${Math.round(r.time / 60)} min</td></tr>`).join('')}</tbody></table></div></section>` : ''}`;
   };
-  draw(); onSync.push(draw);
+  draw(); onSync.push(draw); recover();
 }
 
 /* ================================================================ STUDY-PLAN CHECKBOXES */
@@ -793,5 +887,5 @@ const m2 = $('#grepractice'); if (m2) practice(m2);
 const m3 = $('#grewrite'); if (m3) writing(m3);
 const m4 = $('#greprogress'); if (m4) progress(m4);
 plans();
-window.JJGRE = {P: () => P, save, isRight, numVal, calcEval, outcome, merge, math};
+window.JJGRE = {P: () => P, save, isRight, numVal, calcEval, outcome, merge, math, mig};
 })();

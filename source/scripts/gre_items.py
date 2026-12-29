@@ -124,8 +124,27 @@ def join_tables(t):
     return '\n'.join(out)
 
 
-def items(qpart, apart, src, measure=None, lv=2, warn=True):
-    qpart = join_tables(qpart)
+def read_levels(t):
+    """'Easy (13): 1, 2, 19–21. Hard (8): …. The other 33 are Medium.', 'All 25 questions are Easy' or a Level table -> ({number: level}, default)"""
+    L = {'Easy': 1, 'Medium': 2, 'Hard': 3}; out = {}; dflt = None
+    def put(name, nums):
+        for a, b in re.findall(r'(\d+)(?:[–-](\d+))?', nums):
+            for n in range(int(a), int(b or a) + 1): out[n] = L[name]
+    for m in re.finditer(r'\b(Easy|Medium|Hard)(?: \(\d+\))?:\s*([\d][\d–,\s-]*)', t): put(m.group(1), m.group(2))
+    for m in re.finditer(r'^\s*(Easy|Medium|Hard)\s{2,}([\dN][^\n]*)$', t, re.M): put(m.group(1), m.group(2))
+    m = re.search(r'(?:The other \d+|All \d+ questions) are (Easy|Medium|Hard)', t)
+    if m: dflt = L[m.group(1)]
+    return out, dflt
+
+
+def cut_levels(t):
+    """the question text without the closing note on levels (it is not part of the last question)"""
+    return re.split(r'\n\s*(?:Difficulty levels\s*\n|Levels\. (?:Easy|Medium|Hard))', t)[0]
+
+
+def items(qpart, apart, src, measure=None, lv=2, warn=True, levels=None):
+    lvs, dflt = levels or read_levels(qpart[len(cut_levels(qpart)):] + '\n' + apart[:len(apart) if '\nLevels.' in apart or '\nDifficulty levels' in apart else 0])
+    qpart = join_tables(cut_levels(qpart))
     key = answer_key(apart)
     out, psg, tbl, rng, m, qc_sec = [], None, None, None, measure, False
     ps = paras(qpart)
@@ -241,7 +260,7 @@ def items(qpart, apart, src, measure=None, lv=2, warn=True):
         it['cat'] = cat
         it['ex'] = (k[2] if k[0] != 'T' else k[1]).strip()
         it['src'] = f'{src}, question {n}'
-        it['lv'] = LV.get(n) or lv
+        it['lv'] = LV.get(n) or lvs.get(n) or dflt or lv
         it['id'] = iid(norm(s + it.get('qa', '') + it.get('psg', '')[:60]), it['a'])
         it.pop('ex_pre', None)
         out.append(it)

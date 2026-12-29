@@ -56,7 +56,7 @@ EXTRA = {
 
 
 PLANS = {
- '4': ('Four weeks, about 2 hours a day', 'For students with a month and a good base. Six days a week; on day six, a timed mixed set instead of new material.', [
+ '4': ('Four weeks, about 2 hours a day', 'For students with a month and a good base. Six days a week; on day six, a timed mixed set instead of new material. With about 90 minutes a day, take only Mock tests 1, 2 and 3 of the full mocks; with about 2½ hours a day you can use all ten.', [
   [DIAG, c('test-overview', 'Test overview'), c('how-to-apply', 'How to apply'), c('foundations', 'Foundations') + ' self-test (study the chapter if you score below 22)',
    c('arithmetic', 'Arithmetic') + ' and ' + c('algebra', 'Algebra') + ', with ' + c('practice-bank', 'practice bank') + ' questions 1–30',
    c('reading-comprehension', 'Reading comprehension') + ' and ' + c('vocabulary', 'Vocabulary') + '; ' + W('A–F'),
@@ -202,7 +202,7 @@ def revise_chapters(chaps):
     sp = by.get('study-plan'); pf = by.get('planner-and-formulas'); to = by.get('test-overview')
     if sp:
         h = sp['html']
-        a = h.find('<p>Four weeks at about 90 minutes')
+        a = next((x for x in (h.find('<p>Four weeks at six days a week'), h.find('<p>Four weeks at about 90 minutes')) if x >= 0), -1)
         b = h.find('</table>', a)
         if a < 0 or b < 0: print('GRE PLAN WARNING: four-week plan not found')
         else:

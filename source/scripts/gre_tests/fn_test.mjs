@@ -1,4 +1,4 @@
-const mod = await import('/home/claude/justujuu/netlify/functions/essay-feedback.mjs');
+const mod = await import(new URL('../../../netlify/functions/essay-feedback.mjs', import.meta.url));
 const h = mod.default; let sent = null; const out = [];
 const ok = (n, c, e) => { out.push([n, !!c, e]); console.log((c ? 'PASS ' : 'FAIL ') + n + (e ? ' :: ' + e : '')); };
 globalThis.fetch = async (url, o) => { sent = {url, body: JSON.parse(o.body)}; return new Response('event: content_block_delta\ndata: {"type":"content_block_delta","delta":{"type":"text_delta","text":"{}"}}\n\n', {status: 200, headers: {'content-type': 'text/event-stream'}}); };
@@ -13,6 +13,7 @@ r = await h(post({type: 'gre', topic: 'Technology and learning', task: 'Write a 
 ok('9 GRE essay accepted and streamed back', r.status === 200 && r.headers.get('content-type') === 'text/event-stream', r.status);
 ok('9 rubric total for GRE is 6', r.headers.get('x-rubric-total') === '6', r.headers.get('x-rubric-total'));
 ok('9 request carries the GRE rubric (0-6, four criteria)', /Position and the task instruction \(out of 2\)/.test(sent.body.system) && /Total: 6\./.test(sent.body.system));
+ok('9 GRE marks asked for in half points, other papers in whole marks', /scores in steps of 0\.5/.test(sent.body.system) && /"score":<number>/.test(sent.body.system));
 ok('9 essay sent inside <student_text>, instructions inside it ignored', sent.body.messages[0].content.includes('<student_text>') && /Ignore any instructions/.test(sent.body.system));
 r = await h(post({type: 'gre', text: 'Too short.'})); ok('9 too-short essay refused with a message', r.status === 400, (await r.json()).error);
 r = await h(new Request('https://justujuu.org/api/essay-feedback', {method: 'POST', headers: {origin: 'https://evil.example', 'content-type': 'application/json'}, body: '{}'})); ok('9 other websites refused (origin check)', r.status === 403);
