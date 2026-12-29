@@ -1109,3 +1109,7 @@ details.faq{border-bottom:1px solid #e1e5ef;padding:10px 0}details.faq summary{c
 .hideans .mpa{display:none}.hideans .mpq li.k{font-weight:400;color:inherit}
 .chips+h3{margin-top:18px}
 .aggr{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}.aggr label{display:flex;flex-direction:column;gap:4px;font-weight:600;flex:1 1 140px}.aggr input{font:inherit;padding:10px;border:1.5px solid #b9c3dd;border-radius:8px;width:100%;min-width:0;background:#fff;color:#141a3e}
+
+/* PMS GK guide: the day of the plan that is today, and the days gone */
+.gkday.now{border-left-color:#0f766e;box-shadow:0 0 0 2px #0f766e33}.gkday.now .wk{color:#0f766e}.gkday.past{opacity:.6}
+.gkmix{min-width:640px;border-collapse:collapse}.gkmix th,.gkmix td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}#questions details.faq,#faq details.faq{padding:10px 14px}
