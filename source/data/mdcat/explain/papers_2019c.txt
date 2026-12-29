@@ -1,0 +1,193 @@
+kp19.1|R1|It lies in eight pieces, which can mix when two strains meet. So new forms appear often.
+kp19.2|R2|It is an alkaloid used in Alzheimer's disease. Yew gives taxol, a medicine against cancer.
+kp19.3|C1|It gives about 72 beats a minute. Haemophilia is a clotting disease, ECG is for the heart, and alpha cells give glucagon.
+kp19.4|R1|They kill cells infected by viruses and cancer cells with perforin.
+kp19.5|R1|It is a chain of N-acetylglucosamine found in fungi and insects.
+kp19.6|R1|Each has antenna pigments and a reaction centre of chlorophyll a.
+kp19.7|C1|Their body gets as cold as the air, so they rest in mud. Resting in summer is called aestivation.
+kp19.8|C1|Copper is needed only in traces, for example in plastocyanin.
+kp19.9|C1|Dry feet are the result of the boots. "However" and "still" would show a contrast.
+kp19.10|A1|The past tense "did see" becomes "had seen", and "last night" changes to a night before.
+kp19.11|C1|Water is an example, with an angle of 104.5°. The two lone pairs press the bonds together.
+kp19.12|R1|It has the values from −l to +l, so p orbitals have three directions.
+kp19.13|C1|By Graham's law the lightest gas is the fastest: 26, against 30, 36.5 and 44.
+kp19.14|C1|A liquid boils when its vapour pressure equals the air pressure, and this happens earlier there.
+kp19.15|C2|Only a regular crystal melts at one fixed temperature. Glass and coal tar soften slowly.
+kp19.16|C1|CS₂ is non-polar and lies as a layer under water. Ether dissolves in water a little.
+kp19.17|C1|N s = kg m/s, the unit of mass × velocity.
+kp19.18|A1|The dipole moment is charge × distance = AT × L.
+kp19.19|A1|KE depends on v², and (1/2)² = 1/4.
+kp19.20|C1|The hand turns steadily with π/30 rad/s, so its angular acceleration is zero.
+kp19.21|R1|They carry the impulse quickly through the walls of the ventricles.
+kp19.22|R1|About 300 million alveoli in the two lungs give this area, some 40 times that of the skin.
+kp19.23|R1|Sharks have it. It gives off a strong salt solution into the gut.
+kp19.24|C1|The poison of Clostridium tetani stops the nerves that relax muscles, so the muscles lock.
+kp19.25|R1|It compares the blood with 37 °C and starts sweating or shivering.
+kp19.26|R1|They come from the adrenal medulla and prepare the body for fight or flight.
+kp19.27|R1|This stalk holds nerve fibres to the back part and blood vessels to the front part.
+kp19.28|C1|The oocyte waits in metaphase II. The entry of a sperm makes it go on.
+kp19.29|A1|It happens just now, so the present continuous is used.
+kp19.30|A1|Past simple passive: was + third form.
+kp19.31|C1|Work depends on the path taken, the other three only on the state.
+kp19.32|R1|From sodium to argon the 3s and 3p orbitals are filled.
+kp19.33|R1|They are n-pentane, isopentane and neopentane.
+kp19.34|C2|HCN is a weaker acid than NH₄OH is a base, so CN⁻ takes up more H⁺ than NH₄⁺ gives.
+kp19.35|R1|Ptyalin is the old name of salivary amylase. It makes maltose.
+kp19.36|C1|Heat is given out and four moles become two. Le Chatelier's principle favours cold and pressure.
+kp19.37|R1|Stokes' law: F = 6πηrυ.
+kp19.38|C1|Only transverse waves can be polarised. Interference and refraction are shown by sound too.
+kp19.39|C1|The electron moves along the field lines, and sin 0° = 0.
+kp19.40|R1|ε = BLv sin θ contains all three.
+kp19.41|A1|F1 is all Tt, and Tt × Tt gives 1 TT : 2 Tt : 1 tt.
+kp19.42|A1|There are 31 pairs: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal.
+kp19.43|R1|The poison of the bacterium is made harmless but still teaches the immune system.
+kp19.44|C2|There are 4 floating ribs, 6 ear bones and 8 cranial bones, so the other numbers are wrong.
+kp19.45|C1|It gives parathormone, which raises blood calcium. Calcitonin comes from the thyroid.
+kp19.46|C1|An animal stops answering to a harmless stimulus that is repeated.
+kp19.47|R1|All main organs have begun to form by then.
+kp19.48|R1|The pea has 2n = 14. Mendel's seven characters lie on some of them.
+kp19.49|A1|It is going on at this moment: is + having.
+kp19.50|R1|An enigma is something hard to explain.
+kp19.51|C1|Zinc gives its electrons and is oxidised. Cu²⁺ takes them at the copper electrode.
+kp19.52|C1|Freon is the trade name of a chlorofluorocarbon. Smog lies near the ground.
+kp19.53|C1|Six CN⁻ ions give one electron pair each.
+kp19.54|C1|It has the largest molecule with the most electrons, so its London forces are strongest.
+kp19.55|C1|Both come from monomers with C=C. Nylon loses water when it forms.
+kp19.56|C1|Sunlight splits it into NO and O, and the O makes ozone.
+kp19.57|C1|Strain is change of length ÷ length, so it has no unit.
+kp19.58|R1|For silicon it is 0.7 V.
+kp19.59|C1|The wave of a fast electron is thousands of times shorter than light, so finer detail is seen.
+kp19.60|A2|v² sin 2θ/g = v² sin² θ/2g gives tan θ = 4, so θ = tan⁻¹ 4 = 76°.
+kp19.61|R1|Most of it is ice. Less than 1% can be used from rivers, lakes and wells.
+kp19.62|C1|For example the DNA of a bacterial plasmid and a human gene are joined by ligase.
+kp19.63|R1|The renal artery enters here, and the vein and the ureter leave.
+kp19.64|R1|The nephron is the unit of the kidney.
+kp19.65|R1|The word means "eater of bacteria". Its tail fits only on bacterial walls.
+kp19.66|R1|It is kept in the liver and muscles. The others are found in plants.
+kp19.67|R1|The word is lophotrichous. Amphitrichous has flagella at both ends, and peritrichous all around.
+kp19.68|C2|In most lycopods the small gametophyte lives in the soil and gets food with the help of a fungus. The key says photosynthetic, which is not the usual case.
+kp19.69|A1|The changes came before another past action, so the past perfect is used.
+kp19.70|A1|"Lack" tells of a state and is not used in the continuous. Both verbs must be in the present.
+kp19.71|C1|It is a solution of ammonia from coal, and ammonia is inorganic.
+kp19.72|C1|It uses the volume of the solution, which grows on heating. Molality and mole fraction use mass.
+kp19.73|C1|The carbon that carries OH has no hydrogen to lose, so a C–C bond would have to break.
+kp19.74|C1|Its carbonyl carbon has no alkyl group to give electrons or stand in the way.
+kp19.75|C1|Its molecules form pairs with two hydrogen bonds. It boils at 118 °C and ethanol at 78 °C.
+kp19.76|R1|Long use of water with arsenic gives dark and light spots on the skin.
+kp19.77|A1|½(2m)(v/2)² = ½ × (½mv²).
+kp19.78|A1|v = λ/T = 2 cm ÷ 2 s.
+kp19.79|A1|V = E − Ir = 12 − 60 × 0.05 = 9 V.
+kp19.80|C1|evB = mv²/r gives v/r = eB/m, and f = v/2πr.
+kp19.81|R1|Their young are born very early and grow on in a pouch.
+kp19.82|C2|The mother's antibodies pass through the placenta and in her milk. The child does not make them itself, so this is passive.
+kp19.83|C1|It hardly dissolves in water, so birds and reptiles give it off almost dry.
+kp19.84|C1|Insulin is a protein, cortisone a steroid. Some others, such as adrenaline, come from amino acids.
+kp19.85|R1|It can add nucleotides only to the 3′ end, so one strand is made in pieces.
+kp19.86|R1|Dung and water ferment in it without air and give mostly methane.
+kp19.87|C1|Green light is mostly sent back, so leaves look green.
+kp19.88|R1|This is the time from infection to the first signs. For hepatitis A it is only about 2–6 weeks.
+kp19.89|A1|"Look!" shows that it is happening now, and the hamster suffers the action: is being + third form.
+kp19.90|R1|Vociferous means loud and noisy in giving opinions.
+kp19.91|A1|Mg 7/24 = 0.29, Na 8/23 = 0.35, Al 9/27 = 0.33 mol.
+kp19.92|A1|28 of 44 is 64%. NO has 47%, NO₂ 30% and N₂O₅ 26%.
+kp19.93|C1|Fluorine has the highest electronegativity, and its small ion is hard to distort.
+kp19.94|C2|The barrier depends on the bonds of the reactants that must break. Temperature changes the number of molecules that can cross it, not its height.
+kp19.95|C1|A small ion with a high charge pulls electrons from the carbonate ion, which then breaks easily: Li₂CO₃ and MgCO₃ show this.
+kp19.96|C1|Chloride is a very good leaving group. Order: halide > anhydride > ester > amide.
+kp19.97|A1|A·B = AB cos θ, so cos θ = ½.
+kp19.98|A1|36 km/h = 10 m/s, and the way is 1000 + 200 = 1200 m.
+kp19.99|C1|v = √(2GM/R) has only the mass and radius of the planet in it.
+kp19.100|C1|eV₀ = hf − Φ. Intensity changes only the number of electrons.
+kp19.101|R1|The purple sulphur bacteria belong here. They use H₂S in place of water.
+kp19.102|C2|The nuclear envelope stays whole and the spindle forms inside it.
+kp19.103|C1|Insulin lowers blood sugar. Glucagon does the opposite.
+kp19.104|C1|A pump that needs ATP carries them back, and tropomyosin covers actin again.
+kp19.105|R1|The name means interstitial cell stimulating hormone. It makes these cells give testosterone.
+kp19.106|R1|There is one such enzyme for each of the 20 amino acids, and it uses ATP.
+kp19.107|C1|Like dissolves like: O₂, CO₂ and steroids pass the fatty middle.
+kp19.108|C1|It is asexual and gives two equal cells. In the other three new genes come in.
+kp19.109|A1|The sale has just been finished and its result matters now.
+kp19.110|C1|"To lean on the side of" means to prefer.
+kp19.111|C1|Its single 2p electron is held weakly by five protons. The value is 801 kJ/mol.
+kp19.112|A1|2HClO₄ − H₂O = Cl₂O₇, and chlorine is +7 in both.
+kp19.113|A1|Rates go as 1/√M: (2)² × 2 = 8.
+kp19.114|A1|It has 2 electrons, 1 proton and no neutron.
+kp19.115|C1|Water takes less room than ice, so pressure favours melting.
+kp19.116|C1|Each gram of steam gives 2260 J more when it turns into water on the skin.
+kp19.117|A1|v = √(2gh) = √(2 × 9.8 × 1) = 4.43 m/s.
+kp19.119|A2|U = F²/2K for equal forces. Half the constant gives twice the energy.
+kp19.120|A1|A path of one wavelength is a phase of 2π, so mλ gives 2mπ.
+kp19.121|C1|The alga makes food and the fungus gives water and shelter.
+kp19.123|R1|The thyroid needs it for thyroxin and swells when it is short. Salt is iodised for this reason.
+kp19.124|C1|They use water to split off a phosphate group.
+kp19.125|C1|Free ribosomes make proteins for the cell itself, bound ones mostly for export.
+kp19.126|C1|It can only add to an existing chain. Primase first makes a short piece of RNA.
+kp19.127|C1|H1 sits outside on the linker. The core has two each of H2A, H2B, H3 and H4.
+kp19.128|R1|A molecule of water is lost when it forms.
+kp19.129|A2|Both actions lie in the past, so both verbs are in the past: repaired and made.
+kp19.130|A1|After "I" only this form fits. "Spends" and "is spending" do not agree with "I".
+kp19.131|A1|K₂O has one O for two K, K₂O₂ two, and KO₂ four.
+kp19.132|C1|It has a double bond but no acidic hydrogen as in a terminal alkyne.
+kp19.133|C1|A stronger base takes H⁺ more completely, so more acid is ionised.
+kp19.134|C2|Fe²⁺ gives an electron to persulphate, and the Fe³⁺ formed takes one from iodide.
+kp19.135|C2|Sulphur is larger, and its outer electrons are easily moved towards carbon.
+kp19.136|C1|The second electron would come from the full neon shell: 4562 kJ/mol.
+kp19.137|A1|K = qV = 2e × 10⁶ V.
+kp19.138|A1|The total capacitance is nC, and U = ½C_total V².
+kp19.139|A1|E = V/d: 4 ÷ 2 = 2 times.
+kp19.140|A1|v = √(GM/r) does not depend on the satellite's mass: √(3r/r) = √3.
+kp19.141|R1|It splits urea into ammonia and carbon dioxide.
+kp19.142|C2|It has a flat porphyrin head with magnesium and a long phytol tail. It does not end in a carbonyl group.
+kp19.143|C1|The germs multiply fastest in this phase and give much poison.
+kp19.144|C2|In this brown alga both look alike and live on their own. In mosses the sporophyte stays on the gametophyte.
+kp19.145|R1|Psilotum is the other living genus. They have no true roots.
+kp19.146|R1|It swims with bands of cilia. Molluscs have the same kind of larva.
+kp19.147|R1|It begins the breakdown of fat, which goes on in the stomach.
+kp19.148|R1|There are two heavy and two light chains, joined by disulphide bonds.
+kp19.149|C1|Winning is the condition for the prize.
+kp19.150|A1|After "was" comes the third form.
+kp19.151|C2|O₂ has two, O₂⁺ and O₂⁻ one each and O₂²⁻ none, by molecular orbital theory.
+kp19.152|A2|10 cm³ of O₂ take 20 cm³ of H₂, and the water formed is liquid.
+kp19.153|A1|In NH₄⁺: x + 4 = +1. In NO₃⁻: x − 6 = −1.
+kp19.154|R1|One electron leaves a single atom in the gas.
+kp19.155|C1|Each "en" holds with two nitrogen atoms: 2 × 2 + 2 = 6.
+kp19.156|A2|Put the two pieces together at their C=O carbons: CH₃CH₂C(CH₃)=C(CH₃)₂.
+kp19.157|A2|ΔL goes as L/d². For B it is 2 ÷ (1/4) = 8 times as much.
+kp19.158|C1|The breaking force depends on the thickness, not on the length.
+kp19.159|C1|Sound needs a medium and is a longitudinal wave.
+kp19.160|A1|mv = (3m/4)v′, so v′ = 4v/3.
+kp19.161|R1|Flatworms have three germ layers but no body cavity.
+kp19.162|R1|Mytilus lives in the sea, and Loligo is a squid.
+kp19.163|R1|It is pondweed. Air spaces in the leaves keep it up.
+kp19.164|R1|It is a gas, so one ripe fruit makes others ripen.
+kp19.165|R1|It is a sign of diabetes. Polydipsia is great thirst.
+kp19.167|R1|When these cells get few, other diseases attack the body: AIDS.
+kp19.168|R1|A. mediterranea has a regular, umbrella-like cap. Hammerling grafted them to show the role of the nucleus.
+kp19.169|R1|To confide in someone is to tell him a secret.
+kp19.170|A1|"Need not" stays as it is, and "you" becomes "I", the person spoken to.
+kp19.171|C2|They still have an N–H to form hydrogen bonds with water, which tertiary amines lack.
+kp19.172|C2|CH₃–CH₂–SH has hydrogen atoms in three different places.
+kp19.174|C1|Strong attraction makes a gas easy to liquefy and usually more soluble, as with NH₃.
+kp19.175|C2|Mn reaches +7 in Mn₂O₇, and oxides get more acidic as the oxidation number rises.
+kp19.176|C1|An alkyne takes up water with H₂SO₄ and HgSO₄. Ethyne gives ethanal.
+kp19.177|C2|Potential is energy for each kilogram, gh, and the height is the same. The energies would be as 3 : 4.
+kp19.178|C1|Rubbing the hands or pumping a tyre shows it. Joule measured it with a paddle wheel.
+kp19.179|C2|The key reads this from the graph, which our copy lacks. Displacement is zero when the areas above and below the time axis are equal.
+kp19.180|C2|No energy crosses the nodes, so each part keeps its own. In a travelling wave energy passes from part to part.
+kp19.181|R1|It colours woody walls red. Fast green or light green is used for cellulose.
+kp19.182|R1|The parietal and temporal bones of the cranium come in pairs.
+kp19.183|R1|3 + 5 + 4 = 12 pairs. The vagus nerve is a mixed one.
+kp19.184|C1|Parts of the DNA differ in length from person to person. It has nothing to do with the skin of the fingers.
+kp19.185|A1|Each acetyl group gives 12 ATP in the Krebs cycle and the electron chain: 9 × 12 = 108.
+kp19.186|R1|Equisetum is the only living genus. Its stems are jointed.
+kp19.187|R1|The lower jaw hangs by a joint in front of the ear.
+kp19.188|C1|LH turns the burst follicle into this yellow body. Later the placenta takes over.
+kp19.190|C1|"Please" shows a request.
+kp19.191|C2|Initiation breaks a bond and takes in much heat, so almost no radicals form at equilibrium. Termination makes a bond and has the largest Kc.
+kp19.192|A1|Two nitrogen atoms and two COO⁻ groups can bind the metal.
+kp19.193|A2|(CH₃)₂C–CH₂ with oxygen opens to (CH₃)₂C(OH)–CH₂OH.
+kp19.194|R1|This is the Lassaigne test: Fe³⁺ meets ferrocyanide, Fe(CN)₆⁴⁻.
+kp19.195|C2|Oxygen pulls the shared pairs close to itself, so they repel each other more: 104.5° against 92°.
+kp19.197|C2|ΔU = ΔQ − ΔW, with W the work done by the system. Internal energy depends only on the state.
+kp19.198|A2|(√10)² = 4 + 2 + 4√2 cos θ gives cos θ = 1/√2, so θ = 45°.
+kp19.199|A1|U = 70 + 20 − 40 = 50 J.

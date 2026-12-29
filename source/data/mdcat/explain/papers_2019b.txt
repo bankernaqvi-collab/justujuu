@@ -1,0 +1,388 @@
+si19.1|R1|Meiosis halves the number, in man from 46 to 23. Fertilisation makes it full again.
+ba19.81|R1|Meiosis halves the number, in man from 46 to 23. Fertilisation makes it full again.
+si19.2|R1|The spindle fibres hold on to it and pull the chromatids apart.
+ba19.82|R1|The spindle fibres hold on to it and pull the chromatids apart.
+si19.3|R1|FSH and LH come from the front part of the pituitary and act on the ovary.
+ba19.83|R1|FSH and LH come from the front part of the pituitary and act on the ovary.
+si19.4|C2|The stiff wall presses back, so a plant cell can stand in a weaker solution without bursting.
+ba19.84|C2|The stiff wall presses back, so a plant cell can stand in a weaker solution without bursting.
+si19.5|C1|We move the skeleton at will. The other three go on without thinking.
+ba19.85|C1|We move the skeleton at will. The other three go on without thinking.
+si19.6|C1|It gets a set of chromosomes but almost no cytoplasm, and it soon breaks down.
+ba19.86|C1|It gets a set of chromosomes but almost no cytoplasm, and it soon breaks down.
+si19.7|R1|Their mucus traps dust and germs, and cilia sweep it up to the throat.
+ba19.87|R1|Their mucus traps dust and germs, and cilia sweep it up to the throat.
+si19.8|C1|It has no ribosomes and makes no ATP. Bacteria, plants and animals can all be hosts.
+ba19.88|C1|It has no ribosomes and makes no ATP. Bacteria, plants and animals can all be hosts.
+si19.9|C1|One gene acts on several characters. In epistasis one gene hides another gene.
+ba19.89|C1|One gene acts on several characters. In epistasis one gene hides another gene.
+si19.10|R1|Each chromatid is called a chromosome as soon as it separates.
+ba19.90|R1|Each chromatid is called a chromosome as soon as it separates.
+si19.11|C1|His genotype is IᴬIᴮ. A child of group O would need an i from both parents.
+ba19.91|C1|His genotype is IᴬIᴮ. A child of group O would need an i from both parents.
+si19.12|R1|Purines have two rings (adenine, guanine) and pyrimidines one (thymine, cytosine, uracil).
+ba19.92|R1|Purines have two rings (adenine, guanine) and pyrimidines one (thymine, cytosine, uracil).
+si19.13|A2|Black and tan are codominant. Tabby (BT) × black (BB) gives only BB and BT, so no tan kitten.
+ba19.93|A2|Black and tan are codominant. Tabby (BT) × black (BB) gives only BB and BT, so no tan kitten.
+si19.14|C1|The conditions of life decide which form survives and has more young.
+ba19.94|C1|The conditions of life decide which form survives and has more young.
+si19.15|C1|One normal allele is enough for clotting, so women are mostly carriers.
+ba19.95|C1|One normal allele is enough for clotting, so women are mostly carriers.
+si19.16|C1|Crossing over and the free sorting of chromosomes bring new combinations.
+ba19.96|C1|Crossing over and the free sorting of chromosomes bring new combinations.
+si19.17|A2|Three dominant alleles out of six lie halfway between the lightest and the darkest skin.
+ba19.97|A2|Three dominant alleles out of six lie halfway between the lightest and the darkest skin.
+si19.18|C1|The equilibrium needs random mating. Here the partners are chosen.
+ba19.98|C1|The equilibrium needs random mating. Here the partners are chosen.
+si19.19|C1|Metal ions such as Zn²⁺ are examples. An organic one is called a coenzyme.
+ba19.99|C1|Metal ions such as Zn²⁺ are examples. An organic one is called a coenzyme.
+si19.20|C1|A fern is a plant. The other three are protists.
+ba19.100|C1|A fern is a plant. The other three are protists.
+si19.21|C1|Salt makes the water potential outside lower than in the cells, and water moves out to it.
+ba19.101|C1|Salt makes the water potential outside lower than in the cells, and water moves out to it.
+si19.22|R1|DNA is wound around histones in nucleosomes.
+ba19.102|R1|DNA is wound around histones in nucleosomes.
+si19.23|R2|The filaments slide over each other but do not get shorter. This lets the sarcomere shorten by about a third.
+ba19.103|R2|The filaments slide over each other but do not get shorter. This lets the sarcomere shorten by about a third.
+si19.24|R1|The pairing is called synapsis. Crossing over follows in pachytene.
+ba19.104|R1|The pairing is called synapsis. Crossing over follows in pachytene.
+si19.25|C1|Pyruvic acid takes the hydrogen of NADH when oxygen is short. The muscle then feels tired.
+ba19.105|C1|Pyruvic acid takes the hydrogen of NADH when oxygen is short. The muscle then feels tired.
+si19.26|R1|The core has two each of H2A, H2B, H3 and H4. A linker with H1 lies between two cores.
+ba19.106|R1|The core has two each of H2A, H2B, H3 and H4. A linker with H1 lies between two cores.
+si19.27|R1|They sit on the surface of the membrane. Integral proteins go deep into it or through it.
+ba19.107|R1|They sit on the surface of the membrane. Integral proteins go deep into it or through it.
+si19.28|R1|The flow of H⁺ through the complex turns it, and ADP and phosphate join.
+ba19.108|R1|The flow of H⁺ through the complex turns it, and ADP and phosphate join.
+si19.29|C1|These bacteria are found in nature. The others were given new genes by man.
+ba19.109|C1|These bacteria are found in nature. The others were given new genes by man.
+si19.30|C2|Palms compete with other palms, with other kinds of plants and with the conditions of the place.
+ba19.110|C2|Palms compete with other palms, with other kinds of plants and with the conditions of the place.
+si19.31|C2|RNA polymerase works in transcription. The other three take part in translation.
+ba19.111|C2|RNA polymerase works in transcription. The other three take part in translation.
+si19.32|C1|Most cell parts are colourless. A stain takes to some parts more than to others.
+ba19.112|C1|Most cell parts are colourless. A stain takes to some parts more than to others.
+si19.33|C2|Creatine phosphate is the quick reserve of muscle: it gives its phosphate to ADP, and ATP is formed.
+ba19.113|C2|Creatine phosphate is the quick reserve of muscle: it gives its phosphate to ADP, and ATP is formed.
+si19.34|C1|Yeast is an example. An obligate anaerobe is killed by oxygen.
+ba19.114|C1|Yeast is an example. An obligate anaerobe is killed by oxygen.
+si19.35|C2|The Ti plasmid carries the gene, a restriction enzyme and ligase build it in, and the protoplast has no wall in the way.
+ba19.115|C2|The Ti plasmid carries the gene, a restriction enzyme and ligase build it in, and the protoplast has no wall in the way.
+si19.36|C1|HIV passes through blood, sexual contact and from mother to child, not through touch.
+ba19.116|C1|HIV passes through blood, sexual contact and from mother to child, not through touch.
+si19.37|A2|Bb × bb gives half Bb and half bb. The Bb parent must have received its b from a bb mother.
+ba19.117|A2|Bb × bb gives half Bb and half bb. The Bb parent must have received its b from a bb mother.
+si19.38|R1|It opens the helix at the promoter and needs no primer.
+ba19.118|R1|It opens the helix at the promoter and needs no primer.
+si19.39|R1|DNA is negative and moves to the positive end, and small pieces move faster.
+ba19.119|R1|DNA is negative and moves to the positive end, and small pieces move faster.
+si19.40|R1|The vacuole sets its enzymes free, and they digest the cell.
+ba19.120|R1|The vacuole sets its enzymes free, and they digest the cell.
+si19.41|C1|The fatty middle of the bilayer keeps out ions and large polar molecules.
+ba19.121|C1|The fatty middle of the bilayer keeps out ions and large polar molecules.
+si19.42|C1|The test looks at the chromosomes and chemistry of the baby's cells, not at the form of its organs.
+ba19.122|C1|The test looks at the chromosomes and chemistry of the baby's cells, not at the form of its organs.
+si19.43|R1|Auxin from the tip holds the side buds back. When the tip is cut, they grow.
+ba19.123|R1|Auxin from the tip holds the side buds back. When the tip is cut, they grow.
+si19.44|C1|This is a test cross. Any red young show that the brown fish is heterozygous.
+ba19.124|C1|This is a test cross. Any red young show that the brown fish is heterozygous.
+si19.45|C1|It is the other way round: hormones go into the blood, and nerve transmitters into the narrow synapse.
+ba19.125|C1|It is the other way round: hormones go into the blood, and nerve transmitters into the narrow synapse.
+si19.46|R1|Carrots and ripe tomatoes show them. In leaves they are hidden by chlorophyll until autumn.
+ba19.126|R1|Carrots and ripe tomatoes show them. In leaves they are hidden by chlorophyll until autumn.
+si19.47|C1|It starts at a receptor and carries the message towards the brain and spinal cord.
+ba19.127|C1|It starts at a receptor and carries the message towards the brain and spinal cord.
+si19.48|C1|ADH rises and thirst follows, so the salt level comes back to normal.
+ba19.128|C1|ADH rises and thirst follows, so the salt level comes back to normal.
+si19.49|R1|It opens water channels in the wall of the duct.
+ba19.129|R1|It opens water channels in the wall of the duct.
+si19.50|A2|The daughter gets his X and is a carrier. Half of her sons receive this X.
+ba19.130|A2|The daughter gets his X and is a carrier. Half of her sons receive this X.
+si19.51|C1|We keep 37 °C by heat from our own metabolism, by sweating, shivering and changes of blood flow.
+ba19.131|C1|We keep 37 °C by heat from our own metabolism, by sweating, shivering and changes of blood flow.
+si19.52|A1|AUG is always the start and UAA a stop codon.
+ba19.132|A1|AUG is always the start and UAA a stop codon.
+si19.53|C1|Its polar molecules surround ions and other polar substances.
+ba19.133|C1|Its polar molecules surround ions and other polar substances.
+si19.54|C2|Each has forms that suit its way of life. The beaks of the finches are the best-known case.
+ba19.134|C2|Each has forms that suit its way of life. The beaks of the finches are the best-known case.
+si19.55|C1|The cell is busy all the same: it grows and copies its DNA.
+ba19.135|C1|The cell is busy all the same: it grows and copies its DNA.
+si19.56|R1|Their long loops of Henle reach deep into the medulla and make the urine concentrated.
+ba19.136|R1|Their long loops of Henle reach deep into the medulla and make the urine concentrated.
+si19.57|C1|The arrow passes through the cells and their plasmodesmata. The apoplast path runs in the walls.
+ba19.137|C1|The arrow passes through the cells and their plasmodesmata. The apoplast path runs in the walls.
+si19.58|C1|In the tissues oxygen is low and CO₂ high, so haemoglobin lets its oxygen go.
+ba19.138|C1|In the tissues oxygen is low and CO₂ high, so haemoglobin lets its oxygen go.
+si19.59|C1|The cut DNA and the cut plasmid are joined by ligase.
+ba19.139|C1|The cut DNA and the cut plasmid are joined by ligase.
+si19.60|R1|Macrophages and dendritic cells show pieces of the germ to T cells.
+ba19.140|R1|Macrophages and dendritic cells show pieces of the germ to T cells.
+si19.61|R1|The centromere is near one end. In a telocentric chromosome it is at the very end.
+ba19.141|R1|The centromere is near one end. In a telocentric chromosome it is at the very end.
+si19.62|R1|Of these 2 come from glycolysis, 2 from the Krebs cycle and the rest from the electron chain.
+ba19.142|R1|Of these 2 come from glycolysis, 2 from the Krebs cycle and the rest from the electron chain.
+si19.63|C1|A thick layer of blubber keeps whales and seals warm in cold water.
+ba19.143|C1|A thick layer of blubber keeps whales and seals warm in cold water.
+si19.64|R1|It happens in prophase I between chromatids that are not sisters.
+ba19.144|R1|It happens in prophase I between chromatids that are not sisters.
+si19.65|C2|Swallowing is started by will, when the tongue pushes the food back. Only its later part goes on by reflex.
+ba19.145|C2|Swallowing is started by will, when the tongue pushes the food back. Only its later part goes on by reflex.
+si19.66|R1|p + q = 1, and q² is the share of people who show the recessive trait.
+ba19.146|R1|p + q = 1, and q² is the share of people who show the recessive trait.
+si19.67|C1|A virus has one of the two, never both. HIV has RNA and herpes virus DNA.
+ba19.147|C1|A virus has one of the two, never both. HIV has RNA and herpes virus DNA.
+si19.68|C2|RuBP takes up the CO₂ in the Calvin cycle, with the help of the slow enzyme rubisco.
+ba19.148|C2|RuBP takes up the CO₂ in the Calvin cycle, with the help of the slow enzyme rubisco.
+si19.69|C1|The membrane closes around solid food and forms a food vacuole.
+ba19.149|C1|The membrane closes around solid food and forms a food vacuole.
+si19.70|C1|This is genetic drift: a chance event changes the allele frequencies in a small population.
+ba19.150|C1|This is genetic drift: a chance event changes the allele frequencies in a small population.
+si19.71|C1|A gene is a part of a chromosome and gives RNA or protein.
+ba19.151|C1|A gene is a part of a chromosome and gives RNA or protein.
+si19.72|C1|They beat upwards and move mucus with dust and germs to the throat.
+ba19.152|C1|They beat upwards and move mucus with dust and germs to the throat.
+si19.73|R1|Glycogen is kept in liver and muscles. Cellulose is for building, not for storage.
+ba19.153|R1|Glycogen is kept in liver and muscles. Cellulose is for building, not for storage.
+si19.74|R1|It binds to troponin in muscle and makes vesicles open at synapses.
+ba19.154|R1|It binds to troponin in muscle and makes vesicles open at synapses.
+si19.75|C1|Both lie at the same place on homologous chromosomes and stand for the same character.
+ba19.155|C1|Both lie at the same place on homologous chromosomes and stand for the same character.
+si19.76|C2|Insulin was the first protein with a known primary sequence; hair is an α-helix, lysozyme a folded ball, and haemoglobin has four chains.
+ba19.156|C2|Insulin was the first protein with a known primary sequence; hair is an α-helix, lysozyme a folded ball, and haemoglobin has four chains.
+si19.77|C1|It stores Ca²⁺. A wave of it after the first sperm makes the egg coat close to others.
+ba19.157|C1|It stores Ca²⁺. A wave of it after the first sperm makes the egg coat close to others.
+si19.78|R1|It holds only in a large population without mutation, migration, selection and chosen partners.
+ba19.158|R1|It holds only in a large population without mutation, migration, selection and chosen partners.
+si19.79|C1|It is used to identify people. Gene therapy brings a healthy gene into cells, often with a virus.
+ba19.159|C1|It is used to identify people. Gene therapy brings a healthy gene into cells, often with a virus.
+si19.80|R1|Acetylcholine crosses the gap here and starts the contraction.
+ba19.160|R1|Acetylcholine crosses the gap here and starts the contraction.
+si19.81|R1|Burnt with oxygen it gives a flame of about 3000 °C.
+ba19.21|R1|Burnt with oxygen it gives a flame of about 3000 °C.
+si19.82|R1|This is bauxite. Cryolite, Na₃AlF₆, helps to lower its melting point.
+ba19.22|R1|This is bauxite. Cryolite, Na₃AlF₆, helps to lower its melting point.
+si19.83|R1|They point to the corners of a tetrahedron, at 109.5°.
+ba19.23|R1|They point to the corners of a tetrahedron, at 109.5°.
+si19.84|R1|It is 946 kJ/mol, so nitrogen hardly reacts at room temperature.
+ba19.24|R1|It is 946 kJ/mol, so nitrogen hardly reacts at room temperature.
+si19.85|C1|All four outer electrons of each carbon atom are fixed in bonds.
+ba19.25|C1|All four outer electrons of each carbon atom are fixed in bonds.
+si19.86|C1|The two alkyl groups on oxygen can differ, as in diethyl ether and methyl propyl ether.
+ba19.26|C1|The two alkyl groups on oxygen can differ, as in diethyl ether and methyl propyl ether.
+si19.88|C1|They are ions of the gas in the tube, so their e/m changes with the gas.
+ba19.28|C1|They are ions of the gas in the tube, so their e/m changes with the gas.
+si19.89|R1|It lets us find heats that cannot be measured directly.
+ba19.29|R1|It lets us find heats that cannot be measured directly.
+si19.90|A1|1.4 ÷ 28 = 0.05 mol, and 0.05 × 22.4 = 1.12 dm³.
+ba19.30|A1|1.4 ÷ 28 = 0.05 mol, and 0.05 × 22.4 = 1.12 dm³.
+si19.91|A1|1000 g in one dm³ ÷ 18 = 55.5 mol.
+ba19.31|A1|1000 g in one dm³ ÷ 18 = 55.5 mol.
+si19.92|A1|R = PV/nT = 1 atm × 22.4 dm³ ÷ 273 K for one mole.
+ba19.32|A1|R = PV/nT = 1 atm × 22.4 dm³ ÷ 273 K for one mole.
+si19.93|C1|³H has one proton, two neutrons and one electron.
+ba19.33|C1|³H has one proton, two neutrons and one electron.
+si19.94|C1|The reaction gives out heat, so a higher temperature moves it back. Pressure does not change Kp.
+ba19.34|C1|The reaction gives out heat, so a higher temperature moves it back. Pressure does not change Kp.
+si19.95|C1|Zn + 4(−1) = −2 gives Zn +2. The ending "-ate" is used for a negative complex.
+ba19.35|C1|Zn + 4(−1) = −2 gives Zn +2. The ending "-ate" is used for a negative complex.
+si19.96|R1|By the n + l rule 6p (6 + 1 = 7) follows 5d (5 + 2 = 7), because its n is larger.
+ba19.36|R1|By the n + l rule 6p (6 + 1 = 7) follows 5d (5 + 2 = 7), because its n is larger.
+si19.97|C1|Both pull electrons from the ring. NH₂, OR and OH send new groups to ortho and para.
+ba19.37|C1|Both pull electrons from the ring. NH₂, OR and OH send new groups to ortho and para.
+si19.99|R1|The rate is k[NO]²[O₂], and 2 + 1 = 3.
+ba19.39|R1|The rate is k[NO]²[O₂], and 2 + 1 = 3.
+si19.100|R1|It warms 1 g of water by 1 °C. The food Calorie is a thousand times larger.
+ba19.40|R1|It warms 1 g of water by 1 °C. The food Calorie is a thousand times larger.
+si19.101|C1|Unpaired electrons act as tiny magnets, so the substance is drawn into a magnetic field.
+ba19.41|C1|Unpaired electrons act as tiny magnets, so the substance is drawn into a magnetic field.
+si19.102|A1|1050 ÷ 760 = 1.38 atm.
+ba19.42|A1|1050 ÷ 760 = 1.38 atm.
+si19.103|R1|It is about 1/1836 of the mass of a proton.
+ba19.43|R1|It is about 1/1836 of the mass of a proton.
+si19.104|C1|The slow step is the loss of the halide ion from one molecule of the substrate.
+ba19.44|C1|The slow step is the loss of the halide ion from one molecule of the substrate.
+si19.105|R1|The σ bond forms head-on, and the two π bonds sideways.
+ba19.45|R1|The σ bond forms head-on, and the two π bonds sideways.
+si19.106|C1|A must lose its electron easily and B must gain one with much energy given out, as in NaCl.
+ba19.46|C1|A must lose its electron easily and B must gain one with much energy given out, as in NaCl.
+si19.108|A1|Cr + 2(−1) = +1 gives +3. Chlorine outside the bracket is named as chloride.
+ba19.48|A1|Cr + 2(−1) = +1 gives +3. Chlorine outside the bracket is named as chloride.
+si19.109|C1|The nucleophile attacks from behind, and small groups leave it room.
+ba19.49|C1|The nucleophile attacks from behind, and small groups leave it room.
+si19.110|C1|The chain closes to a ring and loses hydrogen: C₇H₁₆ → C₆H₅CH₃ + 4H₂.
+ba19.50|C1|The chain closes to a ring and loses hydrogen: C₇H₁₆ → C₆H₅CH₃ + 4H₂.
+si19.111|A2|Each H₂SO₄ gives two H⁺: 2 × 10⁻³ M, and −log of this is 2.7.
+ba19.51|A2|Each H₂SO₄ gives two H⁺: 2 × 10⁻³ M, and −log of this is 2.7.
+si19.112|A1|1 + x + 4(−2) = 0, so x = +7.
+ba19.52|A1|1 + x + 4(−2) = 0, so x = +7.
+si19.113|C1|Rate = k. A photochemical reaction, such as H₂ + Cl₂ in light, is an example.
+ba19.53|C1|Rate = k. A photochemical reaction, such as H₂ + Cl₂ in light, is an example.
+si19.114|C1|Boron has only six electrons, so it takes a pair: it is an electrophile.
+ba19.54|C1|Boron has only six electrons, so it takes a pair: it is an electrophile.
+si19.115|C1|It is flat with three equal bonds at 120°, and their dipoles cancel.
+ba19.55|C1|It is flat with three equal bonds at 120°, and their dipoles cancel.
+si19.116|R1|In an octahedral complex these two point straight at the ligands. The other three point between them.
+ba19.56|R1|In an octahedral complex these two point straight at the ligands. The other three point between them.
+si19.117|R1|It is written ΔH and is negative when heat is given out.
+ba19.57|R1|It is written ΔH and is negative when heat is given out.
+si19.118|C1|It offers another path with a lower barrier and is not used up.
+ba19.58|C1|It offers another path with a lower barrier and is not used up.
+si19.119|R1|All three sides are different and one angle is not 90°. Sugar and monoclinic sulphur are examples.
+ba19.59|R1|All three sides are different and one angle is not 90°. Sugar and monoclinic sulphur are examples.
+si19.120|C1|It is the smallest ion here with a double charge, so it holds water most strongly.
+ba19.60|C1|It is the smallest ion here with a double charge, so it holds water most strongly.
+si19.121|C1|The electron takes one colour out of white light, and we see the rest.
+ba19.61|C1|The electron takes one colour out of white light, and we see the rest.
+si19.122|R1|Zeros in front only fix the decimal point: 8 and 5 count.
+ba19.62|R1|Zeros in front only fix the decimal point: 8 and 5 count.
+si19.123|R1|The three 2p orbitals are an example.
+ba19.63|R1|The three 2p orbitals are an example.
+si19.124|A2|Counting from the CH end gives triple bonds at 1 and 4 and the ethyl group at 3.
+ba19.64|A2|Counting from the CH end gives triple bonds at 1 and 4 and the ethyl group at 3.
+si19.125|C1|Copper is [Ar]3d¹⁰4s¹: one 4s electron fills the d subshell.
+ba19.65|C1|Copper is [Ar]3d¹⁰4s¹: one 4s electron fills the d subshell.
+si19.126|R1|It boils at about 40–180 °C and is the fuel of cars.
+ba19.66|R1|It boils at about 40–180 °C and is the fuel of cars.
+si19.127|R1|An element on its own always has the number zero.
+ba19.67|R1|An element on its own always has the number zero.
+si19.128|A1|32 g of oxygen are in one mole of CO₂, and 8 ÷ 32 = 0.25.
+ba19.68|A1|32 g of oxygen are in one mole of CO₂, and 8 ÷ 32 = 0.25.
+si19.129|R1|Dots show that it is weaker than a real bond, about 20 kJ/mol.
+ba19.69|R1|Dots show that it is weaker than a real bond, about 20 kJ/mol.
+si19.130|R1|The molecules must pass one by one, without collisions in the hole.
+ba19.70|R1|The molecules must pass one by one, without collisions in the hole.
+si19.131|A1|Ksp = [Pb²⁺][Cl⁻]² = (mol dm⁻³)³.
+ba19.71|A1|Ksp = [Pb²⁺][Cl⁻]² = (mol dm⁻³)³.
+si19.132|C1|(CH₃)₃C–OH: three carbon atoms and the OH group are joined to it.
+ba19.72|C1|(CH₃)₃C–OH: three carbon atoms and the OH group are joined to it.
+si19.133|R1|All other electrodes are compared with it.
+ba19.73|R1|All other electrodes are compared with it.
+si19.134|R1|Molten NaCl with some CaCl₂ is electrolysed at about 600 °C.
+ba19.74|R1|Molten NaCl with some CaCl₂ is electrolysed at about 600 °C.
+si19.135|C1|Fluorine has the highest electronegativity. The bond is about 43% ionic.
+ba19.75|C1|Fluorine has the highest electronegativity. The bond is about 43% ionic.
+si19.138|C1|It is used up first and so stops the reaction. The mass alone does not decide this.
+ba19.78|C1|It is used up first and so stops the reaction. The mass alone does not decide this.
+si19.139|R1|It is raw borax, found in some dried-up lakes.
+ba19.79|R1|It is raw borax, found in some dried-up lakes.
+si19.140|C1|It has one outer electron as IA, a half-filled shell as IVA, and needs one electron as VIIA.
+ba19.80|C1|It has one outer electron as IA, a half-filled shell as IVA, and needs one electron as VIIA.
+si19.141|C1|The change depends only on the angle. It is zero at 0° and largest, 2h/m₀c, at 180°.
+ba19.161|C1|The change depends only on the angle. It is zero at 0° and largest, 2h/m₀c, at 180°.
+si19.142|A1|v = u + gt = 20 + 10 × 3 = 50 m/s.
+ba19.162|A1|v = u + gt = 20 + 10 × 3 = 50 m/s.
+si19.143|C1|The path difference d sin θ must be a whole number of wavelengths.
+ba19.163|C1|The path difference d sin θ must be a whole number of wavelengths.
+si19.144|R1|The crystal lets through only the vibration along its axis and absorbs the other.
+ba19.164|R1|The crystal lets through only the vibration along its axis and absorbs the other.
+si19.145|C1|Constant velocity means no net force, and constant angular velocity no net torque.
+ba19.165|C1|Constant velocity means no net force, and constant angular velocity no net torque.
+si19.146|A2|Two α: A = 235 − 8 = 227 and Z = 92 − 4 = 88. One β⁻ raises Z to 89. γ changes nothing.
+ba19.166|A2|Two α: A = 235 − 8 = 227 and Z = 92 − 4 = 88. One β⁻ raises Z to 89. γ changes nothing.
+si19.147|R1|In mutual induction the emf arises in a second coil.
+ba19.167|R1|In mutual induction the emf arises in a second coil.
+si19.148|C1|The flux through a turning coil changes all the time, so an emf is induced.
+ba19.168|C1|The flux through a turning coil changes all the time, so an emf is induced.
+si19.149|C2|Control rods of cadmium or boron take up neutrons and so slow the chain reaction.
+ba19.169|C2|Control rods of cadmium or boron take up neutrons and so slow the chain reaction.
+si19.150|R1|2d sin θ is the extra path of the ray from the next layer.
+ba19.170|R1|2d sin θ is the extra path of the ray from the next layer.
+si19.151|A1|c = v/t³ = LT⁻¹ ÷ T³ = LT⁻⁴.
+ba19.171|A1|c = v/t³ = LT⁻¹ ÷ T³ = LT⁻⁴.
+si19.152|A2|An erect image is virtual: 1/10 = 1/p − 1/2p = 1/2p, so p = 5 cm.
+ba19.172|A2|An erect image is virtual: 1/10 = 1/p − 1/2p = 1/2p, so p = 5 cm.
+si19.153|A1|(3)(2) + (−2)(2) + (4)(−3) = 6 − 4 − 12 = −10.
+ba19.173|A1|(3)(2) + (−2)(2) + (4)(−3) = 6 − 4 − 12 = −10.
+si19.155|A1|C = ε₀A/d: a third of the distance gives three times the capacitance.
+ba19.175|A1|C = ε₀A/d: a third of the distance gives three times the capacitance.
+si19.156|A1|a = v²/2s = 64 ÷ 32 = 2 m/s², and F = 1200 × 2 = 2400 N.
+ba19.176|A1|a = v²/2s = 64 ÷ 32 = 2 m/s², and F = 1200 × 2 = 2400 N.
+si19.157|R1|The system has seven base units. The others are ampere, kelvin, mole and candela.
+ba19.177|R1|The system has seven base units. The others are ampere, kelvin, mole and candela.
+si19.158|R1|By E = mc² it equals the binding energy of the nucleus.
+ba19.178|R1|By E = mc² it equals the binding energy of the nucleus.
+si19.159|R1|Here the electron falls to the third orbit, and the lines are infrared.
+ba19.179|R1|Here the electron falls to the third orbit, and the lines are infrared.
+si19.160|R1|PV is constant only when temperature and mass do not change.
+ba19.180|R1|PV is constant only when temperature and mass do not change.
+si19.161|C1|Part of the kinetic energy becomes heat or sound. Without an outside force momentum stays the same.
+ba19.181|C1|Part of the kinetic energy becomes heat or sound. Without an outside force momentum stays the same.
+si19.162|R1|ΔV = W/q₀, so one volt is one joule per coulomb.
+ba19.182|R1|ΔV = W/q₀, so one volt is one joule per coulomb.
+si19.163|A1|The lost third has become potential energy: mgx = (1/3)mgh.
+ba19.183|A1|The lost third has become potential energy: mgx = (1/3)mgh.
+si19.164|C1|Q = 0, so ΔU = −W. The gas expands, does work and cools.
+ba19.184|C1|Q = 0, so ΔU = −W. The gas expands, does work and cools.
+si19.165|R1|Maxwell found 3 × 10⁸ m/s in this way, which showed that light is an electromagnetic wave.
+ba19.185|R1|Maxwell found 3 × 10⁸ m/s in this way, which showed that light is an electromagnetic wave.
+si19.166|C1|Power stays nearly the same, so a higher voltage means a smaller current.
+ba19.186|C1|Power stays nearly the same, so a higher voltage means a smaller current.
+si19.167|R1|For air Newton took B = P and got 280 m/s, which is too low.
+ba19.187|R1|For air Newton took B = P and got 280 m/s, which is too low.
+si19.168|R1|It is the rest energy of an electron and a positron, 0.51 MeV each. The rest becomes kinetic energy.
+ba19.188|R1|It is the rest energy of an electron and a positron, 0.51 MeV each. The rest becomes kinetic energy.
+si19.169|R1|Only whole multiples of h/2π are allowed for the angular momentum.
+ba19.189|R1|Only whole multiples of h/2π are allowed for the angular momentum.
+si19.170|A2|In the 4th second S = ½a(2 × 4 − 1) = 3.5a = 21, so a = 6 m/s².
+ba19.190|A2|In the 4th second S = ½a(2 × 4 − 1) = 3.5a = 21, so a = 6 m/s².
+si19.171|A1|Mass: 9 + 4 − 12 = 1. Charge: 4 + 2 − 6 = 0. Chadwick found the neutron in this way.
+ba19.191|A1|Mass: 9 + 4 − 12 = 1. Charge: 4 + 2 − 6 = 0. Chadwick found the neutron in this way.
+si19.172|A1|λ = h/p = 6.63 × 10⁻³⁴ ÷ 3 × 10⁻²⁶ = 2.21 × 10⁻⁸ m.
+ba19.192|A1|λ = h/p = 6.63 × 10⁻³⁴ ÷ 3 × 10⁻²⁶ = 2.21 × 10⁻⁸ m.
+si19.173|C1|They are too quick for heat to flow. So v = √(γP/ρ), which gives 332 m/s in air.
+ba19.193|C1|They are too quick for heat to flow. So v = √(γP/ρ), which gives 332 m/s in air.
+si19.174|A1|F = mv²/r = 500 × 81 ÷ 100 = 405 N.
+ba19.194|A1|F = mv²/r = 500 × 81 ÷ 100 = 405 N.
+si19.175|C1|This is the Doppler effect: waves are pressed together in front and spread out behind.
+ba19.195|C1|This is the Doppler effect: waves are pressed together in front and spread out behind.
+si19.176|C1|The right-hand rule gives its direction, and its size is AB sin θ.
+ba19.196|C1|The right-hand rule gives its direction, and its size is AB sin θ.
+si19.177|C1|F = I(L × B), a vector product.
+ba19.197|C1|F = I(L × B), a vector product.
+si19.178|A1|In parallel each resistor has the full 12 V: 12 ÷ 3 = 4 A.
+ba19.198|A1|In parallel each resistor has the full 12 V: 12 ÷ 3 = 4 A.
+si19.179|R1|t is always larger than t₀: a moving clock runs slow.
+ba19.199|R1|t is always larger than t₀: a moving clock runs slow.
+si19.180|R1|Sound in air is an example, with compressions and rarefactions.
+ba19.200|R1|Sound in air is an example, with compressions and rarefactions.
+si19.181|R1|To demonstrate is to show clearly how something works.
+ba19.1|R1|To demonstrate is to show clearly how something works.
+si19.182|R1|To flee is to run away from danger.
+ba19.2|R1|To flee is to run away from danger.
+si19.183|R1|Ambiguous means having two meanings, and "un-" turns it round.
+ba19.3|R1|Ambiguous means having two meanings, and "un-" turns it round.
+si19.184|R1|A legend is an old story that may not be true.
+ba19.4|R1|A legend is an old story that may not be true.
+si19.185|C1|Something outworn is out of date. The writer says that freedom must mean more than this.
+ba19.5|C1|Something outworn is out of date. The writer says that freedom must mean more than this.
+si19.186|C2|"This is the main task … if we are to take our rightful place in the modern world" names the aim just before.
+ba19.6|C2|"This is the main task … if we are to take our rightful place in the modern world" names the aim just before.
+si19.187|R1|Brilliant means very bright or clever.
+ba19.7|R1|Brilliant means very bright or clever.
+si19.188|R1|To enfeeble is to make weak, and powerful is the opposite.
+ba19.8|R1|To enfeeble is to make weak, and powerful is the opposite.
+si19.189|R1|Invaders come from outside, and inhabitants live there.
+ba19.9|R1|Invaders come from outside, and inhabitants live there.
+si19.190|R1|Unlikely means that it will probably not happen.
+ba19.10|R1|Unlikely means that it will probably not happen.
+si19.191|C1|No people speak it as their mother tongue today. Latin is another example.
+ba19.11|C1|No people speak it as their mother tongue today. Latin is another example.
+si19.192|C1|French brought many new words into English.
+ba19.12|C1|French brought many new words into English.
+si19.193|A1|After "get" comes the third form: I get frightened.
+ba19.13|A1|After "get" comes the third form: I get frightened.
+si19.194|A2|It should read "I'd never been out". "Never" stands after the first helping verb.
+ba19.14|A2|It should read "I'd never been out". "Never" stands after the first helping verb.
+si19.195|A1|"Enormously" already says how long the waves are, so "greatly" is not needed.
+ba19.15|A1|"Enormously" already says how long the waves are, so "greatly" is not needed.
+si19.196|A2|"Quite" means fully. The noun "resistance" needs the adjective "quiet".
+ba19.16|A2|"Quite" means fully. The noun "resistance" needs the adjective "quiet".
+si19.197|C1|A house does not paint itself, so the passive is needed: was + painted.
+ba19.17|C1|A house does not paint itself, so the passive is needed: was + painted.
+si19.198|R1|Hair falls downwards along the back.
+ba19.18|R1|Hair falls downwards along the back.
+si19.199|A1|"Must" is followed by the first form without "to".
+ba19.19|A1|"Must" is followed by the first form without "to".
+si19.200|R1|Lay – laid – laid means to put down, also for eggs. Lie – lay – lain means to rest.
+ba19.20|R1|Lay – laid – laid means to put down, also for eggs. Lie – lay – lain means to rest.

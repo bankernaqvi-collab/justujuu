@@ -1317,5 +1317,330 @@
    ],
    "q": "Which traits are most likely to affect men than women?"
   }
+ },
+ "punjab-2019": {},
+ "sindh-2019": {
+  "33": {
+   "q": "Pathway of energy used by muscles converted from food is:",
+   "o": [
+    "Food-ATP-creatine phosphate- protein",
+    "Food- glycogen- ATP-creatine phosphate",
+    "Food- glycogen-creatine phosphate- ATP",
+    "Food- protein-creatine phosphate- ATP"
+   ]
+  },
+  "35": {
+   "q": "Choose the best group from the following to produce transgenic plants in the laboratory: [Figure: Group a: Ti-plasmid, protoplast, restriction enzymes, ligase; Group b: reverse transcriptase, restriction enzymes, plastids, ligase; Group c: ligase, ribosomal RNA, restriction enzymes, autoradiograph]",
+   "o": [
+    "Group a",
+    "Group b",
+    "Group b and c",
+    "Group c"
+   ]
+  },
+  "121": {
+   "q": "The colour of transition metal complexes is due to:",
+   "o": [
+    "d-d transition of electrons",
+    "Paramagnetic nature of transition elements",
+    "Loss of s-electrons",
+    "Refraction phenomenon"
+   ]
+  },
+  "146": {
+   "q": "If U²³⁵_92 decays by emitting two α one β and two γ-rays the new daughter element y is = _________.",
+   "o": [
+    "y²²⁷_88",
+    "y²²⁷_89",
+    "y²²⁷_90",
+    "y²³¹_89"
+   ]
+  },
+  "151": {
+   "q": "The velocity of particle is related to time according to equation v = ct³. The dimensions of constant c are _________.",
+   "o": [
+    "L⁻¹T⁻¹",
+    "LT⁻³",
+    "LT⁻⁴",
+    "L⁻²T⁻²"
+   ]
+  },
+  "169": {
+   "q": "The Bohr's postulate for stationary orbits of Hydrogen atom is _________. Here m is mass of electron, v velocity, r orbital radius and h is Planck's constant.",
+   "o": [
+    "mr = nhv/(2π)",
+    "mvr = nh/(2π)",
+    "mvr = nh/(2πr)",
+    "mv = nhr/(2π)"
+   ]
+  },
+  "171": {
+   "q": "Which particle (marked A) is obtained in following nuclear reaction? 9/4Be + 4/2He -> 12/6C + A",
+   "o": [
+    "A 1/1H",
+    "A 1/0n",
+    "A 2/1H",
+    "A 2/2He"
+   ]
+  },
+  "182": {
+   "q": "Choose the word most similar in meaning to the capitalized one. FLEE:",
+   "o": [
+    "Escape",
+    "Face",
+    "Fear",
+    "Flow"
+   ]
+  },
+  "183": {
+   "q": "Choose the word most similar in meaning to the capitalized one. UNAMBIGUOUS:",
+   "o": [
+    "Exact",
+    "Clear",
+    "Interesting",
+    "Sufficient"
+   ]
+  },
+  "184": {
+   "q": "Choose the word most similar in meaning to the capitalized one. LEGEND:",
+   "o": [
+    "History",
+    "Outburst",
+    "Place",
+    "Story"
+   ]
+  },
+  "186": {
+   "q": "Questions 5-6 That freedom means freedom only from foreign domination, is an outworn idea. It is not merely governments that should be free but the people themselves who should be free; and no freedom has any real value for the common man or woman unless it means freedom from want, freedom from disease, freedom from ignorance. This is the main task which confronts us if we are to take our rightful place in the modern world. We cannot hold the clock back, and therefore it is we who must go forward at a double pace, bending all our resources and all our energies to this great purpose. \"The great purpose\" mentioned by the writer at the end of the passage refers to _________.",
+   "o": [
+    "Freedom from foreign domination",
+    "People themselves should be free",
+    "The real value of freedom",
+    "Taking our rightful place in the modern world"
+   ]
+  },
+  "188": {
+   "q": "Choose the lettered word or phrase that is most nearly opposite in meaning to the word in capital letters. ENFEEBLED:",
+   "o": [
+    "Distanced",
+    "Dominant",
+    "Mistaken",
+    "Powerful"
+   ]
+  },
+  "189": {
+   "q": "Choose the lettered word or phrase that is most nearly opposite in meaning to the word in capital letters. INVADERS:",
+   "o": [
+    "Characteristics",
+    "Historians",
+    "Inhabitants",
+    "Results"
+   ]
+  },
+  "190": {
+   "q": "Choose the lettered word or phrase that is most nearly opposite in meaning to the word in capital letters. UNLIKELY:",
+   "o": [
+    "Familiar",
+    "Possible",
+    "Powerful",
+    "Take for granted"
+   ]
+  },
+  "192": {
+   "q": "Questions 11-12 Anglo-Saxon is now, of course, a dead language, but a good deal of its vocabulary has survived, in one form or another to the present day. Most of the very common words in modern English are Anglo-Saxon in origin: nouns like father, mother, food, drink, bed, hunger; most of the prepositions and conjunctions; and nearly all the strong verbs. When it was mixed with Norman French, there were three main results: the grammar was simplified, the pronunciation and spellings became much more complicated and the vocabulary was enormously extended. French is a Latin language, so the major part of our vocabulary is now Latin in origin. The vocabulary was \"enormously extended\" means vocabulary has _________.",
+   "o": [
+    "Increased",
+    "Reduced",
+    "Simplified",
+    "Survived"
+   ]
+  },
+  "194": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct. The fact of the matter is never I'd been out to the theatre that night, had supper afterwards, and came in late.",
+   "o": [
+    "Never",
+    "That",
+    "Afterwards",
+    "Late"
+   ]
+  },
+  "195": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct. In Maxwell's days no instruments had been made which could register the greatly enormously long waves of electricity.",
+   "o": [
+    "No",
+    "Could",
+    "Greatly",
+    "Long"
+   ]
+  },
+  "196": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct. This long experience of European domination has naturally produced a mood of quite resistance.",
+   "o": [
+    "This",
+    "Long",
+    "European",
+    "Quite"
+   ]
+  },
+  "197": {
+   "q": "The house _________ before we moved in.",
+   "o": [
+    "paint",
+    "painted",
+    "has painted",
+    "was painted"
+   ]
+  },
+  "200": {
+   "q": "Birds usually _________ eggs in their nests.",
+   "o": [
+    "laid",
+    "lain",
+    "lay",
+    "lie"
+   ]
+  },
+  "84": {
+   "o": [
+    "C=C",
+    "C≡C",
+    "N≡N",
+    "H–F"
+   ]
+  },
+  "110": {
+   "q": "Name the main product formed when n-heptane, CH3–(CH2)5–CH3, is heated at 480–550 °C and 150–300 psi with V2O5."
+  }
+ },
+ "kp-2019": {
+  "14": {
+   "q": "At high altitude the boiling point of water is less than 100 °C. This is because of"
+  },
+  "20": {
+   "o": [
+    "π rad/s²",
+    "2π rad/s²",
+    "π/2 rad/s²",
+    "None of the above"
+   ]
+  },
+  "22": {
+   "o": [
+    "10–30 m²",
+    "30–60 m²",
+    "70–90 m²",
+    "90–110 m²"
+   ]
+  },
+  "36": {
+   "q": "Consider the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ + heat. The yield of NH₃ will be maximum at"
+  },
+  "37": {
+   "o": [
+    "υ",
+    "√υ",
+    "1/√υ",
+    "υ²"
+   ]
+  },
+  "60": {
+   "o": [
+    "tan⁻¹ 45",
+    "tan⁻¹ 60",
+    "tan⁻¹ 30",
+    "None"
+   ]
+  },
+  "78": {
+   "o": [
+    "0.1 cm/s",
+    "0.2 cm/s",
+    "11 cm/s",
+    "1 cm/s"
+   ]
+  },
+  "79": {
+   "q": "A car battery has EMF of 12 volts and internal resistance 5 × 10⁻² ohm. If it draws 60 ampere current, then terminal voltage of the battery will be"
+  },
+  "85": {
+   "o": [
+    "5′ to 2′ direction",
+    "5′ to 3′ direction",
+    "3′ to 5′ direction",
+    "2′ to 5′ direction"
+   ]
+  },
+  "97": {
+   "q": "If A·B = ½ AB, the angle between A and B is",
+   "o": [
+    "0°",
+    "30°",
+    "60°",
+    "90°"
+   ]
+  },
+  "110": {
+   "o": [
+    "Over",
+    "On",
+    "Towards",
+    "About"
+   ]
+  },
+  "119": {
+   "q": "Two springs A and B (K_A = 2K_B) are stretched by applying forces of equal magnitudes at the four ends. If the energy stored in A is E, that in B is"
+  },
+  "120": {
+   "q": "The general form of path difference in Young’s double slit experiment is “mλ”. Its corresponding phase shift (in radians) is"
+  },
+  "137": {
+   "q": "An α-particle is accelerated through a potential difference of 10⁶ volts. Its K.E. is"
+  },
+  "138": {
+   "o": [
+    "CV",
+    "½ nCV²",
+    "CV²",
+    "CV²/2n"
+   ]
+  },
+  "151": {
+   "o": [
+    "O₂",
+    "O₂⁺",
+    "O₂⁻",
+    "O₂²⁻"
+   ]
+  },
+  "176": {
+   "o": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "both b and c"
+   ]
+  },
+  "152": {
+   "q": "A mixture of 10 cm³ of oxygen and 50 cm³ of hydrogen is sparked continuously. What is the maximum theoretical decrease in volume?",
+   "o": [
+    "10 cm³",
+    "15 cm³",
+    "20 cm³",
+    "30 cm³"
+   ]
+  }
+ },
+ "balochistan-2019": {
+  "24": {
+   "o": [
+    "C=C",
+    "C≡C",
+    "N≡N",
+    "H–F"
+   ]
+  },
+  "50": {
+   "q": "Name the main product formed when n-heptane, CH3–(CH2)5–CH3, is heated at 480–550 °C and 150–300 psi with V2O5."
+  }
  }
 }

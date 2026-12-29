@@ -1,0 +1,197 @@
+pu19.1|C2|Electron flow pumps H⁺ from the stroma into the thylakoid space. The ions then flow back through ATP synthase and ATP is made.
+pu19.2|R1|Tubulin for the spindle is made in G2, just before mitosis begins.
+pu19.3|R1|The threshold is about −55 mV. A weaker stimulus gives no impulse at all.
+pu19.4|R1|They come from germs or white blood cells and act on the thermostat of the brain, so fever follows.
+pu19.5|C1|The diaphragm gets flat and the external intercostals lift the ribs. The chest grows and its pressure falls.
+pu19.6|R1|A sudden rise of LH near day 14 makes the ripe follicle burst.
+pu19.7|R1|One molecule of water is lost when it forms. In maltose it joins C-1 to C-4.
+pu19.8|R1|Ribosomes read the mRNA and join the amino acids.
+pu19.9|R1|Here water passes from cell to cell through the living cytoplasm. In the apoplast it moves in the cell walls.
+pu19.10|R1|It is the coiled part after the loop of Henle, and it opens into the collecting duct.
+pu19.11|C1|Less surface means less evaporation. A thick cuticle and sunken stomata help too.
+pu19.12|C1|Mitochondria also have it. This supports the idea that both were once free bacteria.
+pu19.13|A1|Ss × Ss gives 1 SS : 2 Ss : 1 ss, so one in four is ill.
+pu19.14|R1|Two ureters lead to the bladder, and one urethra leads out.
+pu19.15|R1|The centromeres divide and the spindle fibres shorten.
+pu19.16|R1|The two genes help to find the bacteria that took up the plasmid and the inserted DNA.
+pu19.17|R1|Purines have two rings. Cytosine, thymine and uracil have one ring.
+pu19.19|C1|These bacteria live in hot springs, so their enzyme survives heating to about 95 °C in every cycle.
+pu19.20|R1|A lower energy barrier lets more molecules react at body temperature.
+pu19.21|C1|Troponin then pulls tropomyosin aside, and myosin can bind to actin.
+pu19.22|C2|In both the inhibitor is held by weak bonds and can leave again. They differ in the place where it binds.
+pu19.23|C1|The division of the cytoplasm is unequal, so the oocyte keeps nearly all the food.
+pu19.24|R1|Examples are TT and tt.
+pu19.25|C1|Oestrogen rebuilds the lining after menstruation, and progesterone keeps it thick and rich in blood.
+pu19.26|R1|It has more branches than starch, so glucose can be set free quickly.
+pu19.27|C1|Weakened or killed viruses act as antigens. The child then makes its own antibodies and memory cells.
+pu19.28|R1|They stop blood from flowing back, above all in the legs. Arteries have them only where they leave the heart.
+pu19.29|R1|It works, for example, between motor nerves and muscles and is broken down by acetylcholinesterase.
+pu19.30|R1|The heads of myosin make the cross bridges. The thin filaments are made of actin.
+pu19.31|R1|It has a 50S and a 30S part. Eukaryotes have 80S ribosomes in the cytoplasm.
+pu19.32|R1|The DNA of a prokaryote lies free in the cytoplasm, in the nucleoid.
+pu19.33|R1|The mRNA then leaves the nucleus and is read by ribosomes in translation.
+pu19.34|C1|Acid + alcohol ⇌ ester + water. Ethanol gives ethyl acetate, with a fruity smell.
+pu19.35|R1|Both alleles of a gene lie at the same locus on the two homologous chromosomes.
+pu19.36|A1|Magnification is 5 × 10 = 50, and 15 × 50 = 750 μm.
+pu19.37|R1|Without ADA, poisonous products kill the lymphocytes. It was also the first disease treated by gene therapy, in 1990.
+pu19.38|C1|It is strongest in small populations. Natural selection is not a matter of chance.
+pu19.39|R1|They give a large surface for the electron transport chain and ATP synthase.
+pu19.40|R1|It is made in the liver from ammonia and carbon dioxide and is much less poisonous.
+pu19.41|R1|It makes steroids and phospholipids and also breaks down drugs in the liver.
+pu19.42|R1|They cross the synaptic cleft and carry the message to the next cell.
+pu19.43|C1|The message goes through the spinal cord without waiting for the brain, so the answer is quick.
+pu19.44|C1|Linked genes stay together unless crossing over separates them, and this is rare when they are close.
+pu19.45|C1|His own body met the germ in a natural way and made antibodies and memory cells.
+pu19.46|R1|Spermatids lose most of their cytoplasm and grow a tail.
+pu19.47|R1|Such mice carried the gene for human growth hormone and gave the hormone off, for example in their urine.
+pu19.48|R1|So there is a struggle for life, and the best adapted survive.
+pu19.49|R1|The centre has special chlorophyll a: P680 in photosystem II and P700 in photosystem I.
+pu19.50|A2|After one round all DNA is hybrid. After two rounds two of the four molecules are hybrid and two are light.
+pu19.51|R1|Na⁺ then rushes in, and the inside of the membrane becomes positive.
+pu19.52|R1|DNA was already doubled in the S phase. G2 gets the cell ready for mitosis.
+pu19.53|R1|Two actin chains are twisted around each other, with tropomyosin and troponin on them.
+pu19.54|R1|It packs proteins into vesicles, which open at the cell membrane.
+pu19.55|R1|The genetic code has 61 codons for these 20 amino acids.
+pu19.56|C1|The surface for gas exchange gets smaller, so the patient is short of breath. Smoking is the main cause.
+pu19.57|A1|C pairs with G, T with A, and A with U in RNA.
+pu19.58|R1|The groups get larger from species to phylum, and kingdom comes last.
+pu19.59|R1|Reverse transcriptase makes it. It has no introns, so bacteria can use it.
+pu19.60|R1|Their number is fixed for each virus, for example 162 in herpes virus.
+pu19.61|R1|Sucrose does not react easily on the way. It is split into glucose and fructose where it is used.
+pu19.62|A1|X^H X^h × X^h Y gives X^H X^h, X^h X^h, X^H Y and X^h Y in equal parts.
+pu19.63|R1|Meselson and Stahl ruled it out: after two rounds they found a separate light band.
+pu19.64|C2|More substrate pushes a competitive inhibitor out of the active site. It would not help against the other kinds.
+pu19.65|C1|Warm air takes up more vapour, and wind carries the moist air away from the leaf.
+pu19.66|A2|993 ÷ 3 = 331 codons, and the stop codon adds no amino acid.
+pu19.67|R1|They also give off histamine, which causes inflammation. Neutrophils and monocytes do the phagocytosis.
+pu19.68|R1|The thoracic duct opens on the left side and the right lymph duct on the right side, so lymph returns to the blood.
+pu19.69|C1|Both antigens, A and B, are formed side by side.
+pu19.70|C1|Both need no ATP. Pinocytosis, phagocytosis and exocytosis need energy.
+pu19.71|R1|Glycine is the simplest amino acid and the only one of the 20 without a chiral carbon.
+pu19.72|R1|It needs no oxygen and gives a net 2 ATP. The Krebs cycle follows in the mitochondria.
+pu19.73|C1|C–H bonds give much energy on oxidation. Fat gives 9 kcal per gram and sugar 4.
+pu19.74|C1|Each gram that evaporates takes away about 2.4 kJ, so sweating and transpiration cool well.
+pu19.75|R1|Hexokinase and phosphofructokinase use one each. Four are made later, so the net gain is two.
+pu19.76|R1|It copies the RNA of the virus into DNA, which then enters the chromosome of the host.
+pu19.77|R1|Examples are keratin and collagen. Globular proteins are the ones rolled up like a ball.
+pu19.78|R1|It is made of glucose and galactose. Fructose is a single sugar.
+pu19.79|C1|ATP has a base, ribose and phosphates. Adenosine has no phosphate, and NAD is made of two nucleotides.
+pu19.80|C1|Electrons from P700 return to it. ATP is made, but no NADPH and no oxygen.
+pu19.81|C1|OH⁻ replaces Cl by SN2. With alcoholic alkali 1-butene would form.
+pu19.82|C1|Ethyl hydrogen sulphate forms first, and boiling water splits it into ethanol and the acid.
+pu19.83|A1|10x + 11(1 − x) = 10.8 gives x = 0.2.
+pu19.84|C2|SO₃ is first dissolved in 98% sulphuric acid and gives oleum, H₂S₂O₇. Water is then added to the oleum. SO₃ with water directly makes a mist of acid.
+pu19.85|C2|Two moles of water form in it, so twice as much heat is given out as for one mole.
+pu19.86|C1|Only the slow step decides the rate, and it uses one PCl₅ and one H₂O.
+pu19.87|C1|The carbon with OH is joined to two carbons, C≡N is a nitrile, and there is no OH on the ring.
+pu19.88|C1|More molecules then have enough energy to react when they collide.
+pu19.89|C1|Propanone gives 2-propanol. NaBH₄ does not reduce acids and esters, and aldehydes give primary alcohols.
+pu19.90|C1|Cu²⁺ is 3d⁹. Cu and Cu⁺ both have a full 3d¹⁰.
+pu19.91|A1|CH₃COOH + PCl₅ → CH₃COCl + POCl₃ + HCl. HCl alone does not work.
+pu19.92|C1|The products have less energy, so the difference is given out and ΔH is negative.
+pu19.93|C1|The outer electron is also farther away, so the nucleus holds it less.
+pu19.94|C1|The triple bond of N₂ needs 946 kJ/mol to break. Lightning supplies this energy.
+pu19.95|C1|CH₃ pushes electrons into the ring. The groups in the other three take electrons away.
+pu19.96|R1|Ethene and steam react over phosphoric acid at about 300 °C and 60–70 atm.
+pu19.97|A1|pOH = 2, so pH = 14 − 2 = 12.
+pu19.98|A2|Propene forms first. Water adds by Markownikoff's rule, so OH goes to the middle carbon.
+pu19.99|C2|The products lie higher, so the way back is shorter: Ea(back) = Ea(forward) − ΔH.
+pu19.100|C1|The double bond cannot turn, so the two COOH groups stay on one side or on opposite sides.
+pu19.101|C1|The π electrons attract electrophiles such as H⁺ or Br⁺, and the double bond opens.
+pu19.102|A1|RCN + 2H₂O + HCl → RCOOH + NH₄Cl. An amide forms on the way.
+pu19.103|A1|A larger Ka means a stronger acid: 10⁷ > 10² > 6.7 × 10⁻⁵ > 1.85 × 10⁻⁵.
+pu19.104|C1|Aldehydes are easily oxidised and reduce Ag⁺ to a silver mirror.
+pu19.105|C1|A secondary alcohol is oxidised to a ketone, and the orange dichromate turns green.
+pu19.106|C1|Sunlight sets chlorine atoms free from them. HFCs have no chlorine and do not harm ozone.
+pu19.107|C1|Vinyl chloride has a double bond that opens. Nylon and polyester form with loss of water.
+pu19.108|C1|Primary alcohols give aldehydes and acids. Tertiary ones have no hydrogen on the carbon with OH.
+pu19.109|R1|It is –CO–NH–. Disulphide bonds only hold parts of the folded chain together.
+pu19.110|C1|Ag⁺ is reduced to metal, which coats the glass, and the aldehyde becomes an acid.
+pu19.111|C2|Xe has three bonding directions and one lone pair, as in NH₃.
+pu19.112|C1|Isotopes have the same number of protons, here 8, but different mass numbers.
+pu19.113|R1|Two hold A to T and three hold G to C.
+pu19.114|C1|It acts between N–H and O=C groups in proteins and between the base pairs in DNA.
+pu19.115|C1|Carbon has four single bonds in it. C₂H₂ and CO₂ are sp, C₂H₄ is sp².
+pu19.116|C1|Group I shows +1, group II +2 and group VII often −1.
+pu19.117|C2|CH₄, NH₄⁺ and MnO₄⁻ are tetrahedral, and NF₃ is a pyramid. Each other set has a flat or linear member.
+pu19.118|C1|By Hund's rule the three p electrons sit singly. The 7 in the question is the atomic number.
+pu19.119|R1|They contain only carbon, fluorine and chlorine, for example CF₂Cl₂.
+pu19.120|A1|Three different units can be arranged in 3! = 3 × 2 × 1 = 6 ways.
+pu19.121|C1|CN⁻ attacks the slightly positive carbon of C=O, and a cyanohydrin forms.
+pu19.122|C1|Styrene has a C=C bond. The units join without losing anything.
+pu19.123|C1|Atoms are neither made nor lost, so the masses on both sides are equal.
+pu19.124|R1|Iron is a transition metal. The halogens are group VII.
+pu19.125|R1|It is the heat needed to form one mole of gaseous atoms from the element, 108 kJ for sodium.
+pu19.126|C1|Hydrogen bonds need H joined to N, O or F.
+pu19.127|A1|Ethanoyl chloride has two carbons, so the acid is CH₃COOH, and the equation must balance. The other products are gases.
+pu19.128|A1|1000 g ÷ 18 g/mol = 55.5 mol.
+pu19.129|C1|Heat acts like a product here. More heat pushes the reaction back to SO₂ and O₂.
+pu19.130|C2|E = 0.00 − (−2.37) = +2.37 V. The other three have a negative value.
+pu19.131|R1|Moseley showed this in 1913 with X-rays.
+pu19.132|C1|Nitrogen has three single p electrons, a stable half-filled set. In oxygen one p orbital holds a pair.
+pu19.133|C2|Cl· + O₃ → ClO· + O₂, then ClO· + O → Cl· + O₂. One chlorine atom destroys many ozone molecules.
+pu19.134|A1|85.5 ÷ 342 = 0.25 mol in 0.25 dm³.
+pu19.135|C1|A half-filled 3d⁵ is more stable, so one 4s electron moves over.
+pu19.136|R1|The total kinetic energy stays the same, though one molecule can give energy to another.
+pu19.137|C1|Iodine goes from 0 to −1 in NaI and to +5 in NaIO₃: it is oxidised and reduced at once.
+pu19.138|C1|It is a strong reducing agent. The others are oxidising agents or acids.
+pu19.139|A1|The molar mass is 100 g, and 1750 ÷ 100 = 17.5 mol.
+pu19.140|C1|In CHBr=CHBr each carbon has two different groups. C₂HCl₃ has two Cl on one carbon, and C₂H₂Cl₄ has no double bond.
+pu19.141|C2|Middle-sized nuclei have about 8.5 MeV per nucleon and uranium 7.6. The difference is set free.
+pu19.142|C1|Gravity acts only downwards, so nothing changes the horizontal speed.
+pu19.143|C1|The height grows with sin²θ up to 90°, but the range v² sin 2θ/g is largest at 45°.
+pu19.144|A1|λ = c/f = 3 × 10⁸ ÷ 3 × 10³ = 10⁵ m.
+pu19.145|A1|ω = 2πf = 100π, so f = 50 Hz.
+pu19.146|A2|The least count is 0.01 mm = 0.001 cm, so a reading in cm has three decimal places: 0.067 cm = 0.67 mm.
+pu19.147|C1|The pull of the earth is at right angles to the path, so W = Fd cos 90° = 0.
+pu19.148|A1|T = 2π√(l/g), so T is proportional to √l.
+pu19.149|C1|Both halves of the a.c. are sent through the load in the same direction. It pulsates but does not turn round.
+pu19.150|A1|½kx² = ½ × 5 × 10⁴ × (1.4 × 10⁻³)² = 4.9 × 10⁻² J.
+pu19.151|C1|mv + (−mv) = 0 before, so it is zero after the collision too.
+pu19.152|A1|300 K becomes 600 K, and mean kinetic energy is proportional to the kelvin temperature.
+pu19.153|A1|P = Fv. With v constant, twice the force gives twice the power.
+pu19.154|C1|Δy = λL/d. A larger slit distance or a nearer screen makes the fringes closer.
+pu19.155|C1|Force × extension is work, and it is stored in the wire: ½Fx for a straight line.
+pu19.156|R1|For sodium it is about 2.3 eV. Energy above it becomes the kinetic energy of the electron.
+pu19.157|A1|F = BIL gives B = F/IL, that is N A⁻¹ m⁻¹.
+pu19.158|R1|When quantities are multiplied, their percentage uncertainties are added.
+pu19.159|A1|The charge is 2/3 + 2/3 − 1/3 = +1. A neutron is made of one up and two down quarks.
+pu19.160|C1|The waves in front are pressed together, so the frequency is higher: the denominator gets smaller.
+pu19.161|C1|The force points to the centre and the motion is along the tangent, at 90°.
+pu19.162|C1|A steady current gives a steady flux, and without a change of flux nothing is induced.
+pu19.163|R1|From E = hf, h has the unit joule × second.
+pu19.164|C1|It is some megaohms, so almost no current enters.
+pu19.165|C1|F = BIL sin θ, and sin 0° = 0.
+pu19.166|A1|F/L = BI = 1.8 × 10⁻⁶ × 160 = 2.88 × 10⁻⁴ N/m.
+pu19.167|R1|Faraday's law: ε = −NΔΦ/Δt.
+pu19.168|A2|E falls with 1/r², so E/4 means twice the distance. V falls with 1/r and becomes V/2.
+pu19.169|C1|a = −ω²x is largest at the ends, where the speed is zero.
+pu19.170|A1|E = hf = 6.63 × 10⁻³⁴ × 3.0 × 10¹⁸ = 19.89 × 10⁻¹⁶ J.
+pu19.171|R1|It is the chance that a nucleus decays in a unit of time. A large λ means a short half-life.
+pu19.172|R1|Crest meets trough when the paths differ by an odd number of half wavelengths.
+pu19.173|A2|λ = Δy·d/L = (2 × 10⁻³ × 1 × 10⁻³) ÷ 2 = 1 × 10⁻⁶ m.
+pu19.174|R1|For an ideal gas it is only the kinetic energy. Heat is energy on its way from hot to cold.
+pu19.175|A1|P = VI = 220 × 0.1 = 22 W.
+pu19.176|A1|Energy = qV = 5 × 1.6 × 10⁻¹⁹ × 25 J = 125 eV.
+pu19.177|A1|Half the diameter gives a quarter of the area: (1/2) ÷ (1/4) = 2 times.
+pu19.178|C1|Charge cannot pile up at a point, so the current that enters equals the current that leaves. The second rule is about energy.
+pu19.179|C1|E = V/d. With the same battery voltage, half the distance gives twice the field.
+pu19.180|A1|θ = S/r = 14 ÷ 4 = 3.5 rad.
+pu19.181|R1|Negligence is lack of proper care. A nuisance is something annoying.
+pu19.182|R1|A yearning is a strong longing.
+pu19.183|R1|"To urge caution" means to advise strongly to be careful.
+pu19.184|R1|Groggy means weak and dizzy, as after sleep or medicine.
+pu19.185|R1|Qualms are doubts about whether something is right.
+pu19.186|R1|Mayhem is great disorder.
+pu19.187|A1|A verb is needed, and to mumble is to speak in a low, unclear voice. The other words are adjectives.
+pu19.188|A1|A comma comes before the quoted words, and the question mark stands inside the quotation marks.
+pu19.189|A1|"I" takes "have", and the third form "been" follows.
+pu19.190|A1|The opening phrase ends with a comma, and the spoken words begin with a capital letter in quotation marks.
+pu19.191|A1|"It" takes "is", and "to" is followed by the first form "eat".
+pu19.192|A1|The idiom is "not have the foggiest notion". "Who" is the subject of "tried", and both verbs are in the past.
+pu19.193|R1|"Used to" + first form tells of a past habit. "Are used to" would need "playing".
+pu19.194|C2|It should be "She was one of those picture children", because the sentence tells what she was.
+pu19.195|R1|The noun "thought" takes "of": the mere thought of being confined.
+pu19.196|R1|One leaves for a place: "leaving for the last stop".
+pu19.197|A1|After "could" comes the first form: could not attain.
+pu19.198|A2|Education and economic progress are two things, so it should be "are the factors". "Take" is then right.

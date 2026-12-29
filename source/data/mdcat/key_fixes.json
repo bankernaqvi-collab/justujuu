@@ -667,12 +667,48 @@
   "137": [
    "-",
    "[Ag⁺] = √(2.0 × 10⁻¹⁰) = 1.4 × 10⁻⁵ mol dm⁻³. The powers of ten in the printed options are wrong."
+  ],
+  "146": [
+   "B",
+   "."
+  ],
+  "87": [
+   "-",
+   "Metals get more metallic down a group and less metallic across a period. So two options are right."
+  ],
+  "98": [
+   "-",
+   "HNO₃ + 3HCl → 2H₂O + NOCl + Cl₂ is balanced. The key writes the chlorine as two free atoms, 2Cl. Both options describe the same change, so we do not count this question."
+  ],
+  "107": [
+   "-",
+   "Most textbooks name SO₃ as the electrophile, and some name its protonated form SO₃H⁺. Both are among the options."
+  ],
+  "154": [
+   "-",
+   "The total stays constant whenever there is no friction, and ideal simple harmonic motion is one such case. So two options are right."
   ]
  },
  "balochistan-2019": {
   "77": [
    "-",
    "[Ag⁺] = √(2.0 × 10⁻¹⁰) = 1.4 × 10⁻⁵ mol dm⁻³. The powers of ten in the printed options are wrong."
+  ],
+  "27": [
+   "-",
+   "Metals get more metallic down a group and less metallic across a period. So two options are right."
+  ],
+  "38": [
+   "-",
+   "HNO₃ + 3HCl → 2H₂O + NOCl + Cl₂ is balanced. The key writes the chlorine as two free atoms, 2Cl. Both options describe the same change, so we do not count this question."
+  ],
+  "47": [
+   "-",
+   "Most textbooks name SO₃ as the electrophile, and some name its protonated form SO₃H⁺. Both are among the options."
+  ],
+  "174": [
+   "-",
+   "The total stays constant whenever there is no friction, and ideal simple harmonic motion is one such case. So two options are right."
   ]
  },
  "balochistan-2025": {
@@ -1541,6 +1577,70 @@
   "190": [
    "A",
    "."
+  ]
+ },
+ "punjab-2019": {
+  "84": [
+   "B",
+   "."
+  ],
+  "146": [
+   "A",
+   "."
+  ],
+  "198": [
+   "B",
+   "."
+  ]
+ },
+ "kp-2019": {
+  "68": [
+   "C",
+   "."
+  ],
+  "82": [
+   "B",
+   "."
+  ],
+  "94": [
+   "B",
+   "."
+  ],
+  "129": [
+   "B",
+   "."
+  ],
+  "191": [
+   "A",
+   "."
+  ],
+  "197": [
+   "D",
+   "."
+  ],
+  "118": [
+   "-",
+   "In a vacuum both would land together. In air the rain drop, a little heavier than ice of the same size, would be slightly faster. The key says it lands after the hail, which does not follow."
+  ],
+  "122": [
+   "-",
+   "Cyanosis is a blue colour of the skin caused by too much haemoglobin without oxygen in the blood. That is not among the options; carboxyhaemoglobin, which the key names, is bright red."
+  ],
+  "166": [
+   "-",
+   "These glands give a clear mucus that is alkaline and clears acid from the urethra. So two options are right."
+  ],
+  "173": [
+   "-",
+   "Diethylamine and methylpropylamine are metamers, but 2-butanamine, also C₄H₁₁N, has a chiral carbon and shows optical isomerism. So two options are right."
+  ],
+  "189": [
+   "-",
+   "Both \"exult in\" and \"exult at\" are correct English. So two options are right."
+  ],
+  "196": [
+   "-",
+   "Metanil yellow has a sulphonic acid group and an –NH– group between two rings, but no –OH and no free –NH₂. So the question has no single right answer."
   ]
  }
 }
