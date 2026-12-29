@@ -359,8 +359,8 @@ details.more{margin:10px 0}details.more>summary{cursor:pointer;color:var(--blue)
 .gatband{background:linear-gradient(135deg,#0f3d3e,#165a5b);color:#fff}.gatband h2{color:#fff}.gatband .note{color:#d7efee}
 .gatband .btn.ghost{color:#fff;border-color:#fff}
 .caselist{display:grid;gap:6px;padding-left:1.4em}.caselist li{padding:4px 0}
-.nav a[href$="feedback.html"]{background:var(--omr);color:#fff}
-.nav a[href$="feedback.html"]:hover,.nav a[href$="feedback.html"][aria-current]{background:#b8324c;color:#fff}
+.nav a:is([href$="feedback.html"],[href$="/feedback"]){background:var(--omr);color:#fff}
+.nav a:is([href$="feedback.html"],[href$="/feedback"]):hover,.nav a:is([href$="feedback.html"],[href$="/feedback"])[aria-current]{background:#b8324c;color:#fff}
 h2[id],h3[id]{scroll-margin-top:110px}
 .scband{background:linear-gradient(135deg,#1d2b5c,#30458f)}.scband .note{color:#dfe5fb}
 /* diagnostic test and essay examiner (theme colours, so dark mode stays readable) */
@@ -411,9 +411,9 @@ ul.cols{columns:2;column-gap:32px}@media(min-width:900px){ul.cols{columns:3}}ul.
 .gkweek{background:var(--bg);border:1px solid var(--line);border-left:5px solid #d23f5a;border-radius:10px;padding:14px 18px;margin:12px 0}
 .gkweek .wk{margin:0;font-weight:700;color:#d23f5a;font-size:14px}.gkweek h3{margin:4px 0 6px}
 .up.pin{border:2px solid #d23f5a;box-shadow:0 0 0 3px rgba(210,63,90,.15)}
-.nav a[href$="pms-gk.html"]{background:#f4c542;color:#1b1f3b;font-weight:700}.nav a[href$="pms-gk.html"]:hover,.nav a[href$="pms-gk.html"][aria-current]{background:#ffd75e;color:#1b1f3b}
+.nav a:is([href$="pms-gk.html"],[href$="/pms-gk"]){background:#f4c542;color:#1b1f3b;font-weight:700}.nav a:is([href$="pms-gk.html"],[href$="/pms-gk"]):hover,.nav a:is([href$="pms-gk.html"],[href$="/pms-gk"])[aria-current]{background:#ffd75e;color:#1b1f3b}
 .cssband{background:linear-gradient(135deg,#1b1f3b,#0b6e4f);color:#fff}.cssband h2{color:#fff}.cssband .note{color:#e3f5ec}.cssband .btn.ghost{color:#fff;border-color:#fff}
-.nav a[href$="css-corner.html"]{background:#0b6e4f;color:#fff;font-weight:700}
+.nav a:is([href$="css-corner.html"],[href$="/css-corner"]){background:#0b6e4f;color:#fff;font-weight:700}
 .negline{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#fff6e5;border:1px solid #f0d28a;font-size:15px}.negline .c{color:var(--ok)}.negline .w{color:var(--omr)}
 .pmsgrid .card:nth-child(7){background:#ffe0c7}
 .martgrid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.card.mart .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.card.mart .chips a{font-size:13px;padding:4px 10px;border-radius:999px;background:#eef1fb;color:#1b1f3b;text-decoration:none}
@@ -644,8 +644,8 @@ body.standalone .fbfloat{bottom:12px}
 .up:not(.pin) .btn.red:hover{background:#1a2252}
 .up{border-bottom-color:#e3e6f2}
 /* nav tabs: same owner colours, softer tones */
-.nav a[href$="pms-gk.html"]{background:var(--amber)}
-.nav a[href$="css-corner.html"]{background:var(--teal)}
+.nav a:is([href$="pms-gk.html"],[href$="/pms-gk"]){background:var(--amber)}
+.nav a:is([href$="css-corner.html"],[href$="/css-corner"]){background:var(--teal)}
 /* PMS cards: softer tints from the same family */
 .pmsgrid .card:nth-child(2){background:#fdf0cf}.pmsgrid .card:nth-child(3){background:#d9f1ea}
 .pmsgrid .card:nth-child(4){background:#dfe6fb}.pmsgrid .card:nth-child(5){background:#f8e1e6}.pmsgrid .card:nth-child(6){background:#ebe4f7}
@@ -894,7 +894,7 @@ html,body{background:#fff}
 .brand{color:#141a3e}.top .brand svg [stroke="#fff"]{stroke:#141a3e}
 .nav a{color:#2f3a6e}
 .nav a:hover,.nav a[aria-current]{background:#eef1fb;color:#141a3e}
-.nav a[href$="css-corner.html"]{color:#fff}
+.nav a:is([href$="css-corner.html"],[href$="/css-corner"]){color:#fff}
 .revlink{color:#141a3e}.revlink:hover{background:#eef1fb}
 .navmore summary{color:#141a3e;border-color:#c9cff0}
 .navmore[open] summary,.navmore summary:hover{background:#eef1fb}
@@ -926,7 +926,7 @@ footer a,footer h3{color:#1f2a5c}footer a:hover{color:var(--blue)}
  .tabbar a{color:#5a638f}
 }
 .motto-f{color:#141a3e}
-.nav a[href$="css-corner.html"]:hover,.nav a[href$="css-corner.html"][aria-current]{background:var(--teal2);color:#fff}
+.nav a:is([href$="css-corner.html"],[href$="/css-corner"]):hover,.nav a:is([href$="css-corner.html"],[href$="/css-corner"])[aria-current]{background:var(--teal2);color:#fff}
 .bub{color:#a8404f;border-color:#d98393}
 .btn.wa{background:#17804a;border-color:#17804a}
 /* light doors and tiles: pale card, coloured edge and title, dark text */
