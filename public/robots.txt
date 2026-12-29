@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /account
-Disallow: /login
 Sitemap: https://justujuu.org/sitemap.xml

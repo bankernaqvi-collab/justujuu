@@ -1341,12 +1341,21 @@ _FC_SRC = os.path.join(SRC, 'firebase-config.js')
 _FC_INLINE = re.sub(r'/\*.*?\*/', '', open(_FC_SRC).read(), flags=re.S).strip() if os.path.exists(_FC_SRC) else ''
 JOB_CLOSE = {}   # job-advertisement page -> last date (ISO), filled from UPCOMING
 _DESC_SEEN = {}   # SEO (24 Dec 2026): no two pages share a description
+# Search visibility (owner, 29 Dec 2026). NOINDEX: tools, personal screens and app screens with no study text; Google may
+# read them (never block them in robots.txt, or it cannot see the tag) but does not list them, and they stay out of the sitemap.
+NOINDEX = {'login.html', 'account.html', '404.html', 'answer-desk.html', 'offline.html', 'start.html', 'start-exams.html', 'start-more.html',
+           'search.html', 'revision.html', 'english/my-progress.html', 'gre/my-progress.html', 'exams/supreme-court-ldc-protocol-2026.html'}
+# CANON: a page that is over 90% the same text as another page names that page as the original (both stay open to students).
+CANON = {'notes/judicial-law-specific-relief-act-1877/chapter-9-receivers.html': 'notes/judicial-law-code-of-civil-procedure-1908/chapter-11-interim-relief-arrest-and-attachment-before-judgment-injunc',
+         'notes/judicial-law-code-of-criminal-procedure-1898/chapter-7-confessions-and-statements-of-the-accused.html': 'notes/judicial-law-qanun-e-shahadat-order-1984/chapter-5-confessions',
+         'mcqs/international-affairs-for-pms/contemporary-global-and-regional-issues-affecting-pakistan-notes.html': 'mcqs/international-relations/contemporary-issues-great-power-policies-kashmir-and-notes'}
 def page(path, title, desc, body, active='', urdu=False, head_extra='', og='assets/og.png'):
     depth = path.count('/')
     root = '/' if path == '404.html' else '../' * depth
     canon = DOMAIN + '/' + ('' if path == 'index.html' else path[:-5])
-    if path not in ('login.html', 'account.html', '404.html', 'answer-desk.html'):
-        urls.append(canon)
+    if path in CANON: canon = DOMAIN + '/' + CANON[path]
+    elif path not in NOINDEX: urls.append(canon)
+    if path in NOINDEX and 'name="robots"' not in head_extra: head_extra = '<meta name="robots" content="noindex">' + head_extra
     fonts = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap'
     ur_font = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">' if urdu else
                '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=' + UR_TEXT + '">')
@@ -3750,7 +3759,6 @@ if SCP:
           'The Supreme Court LDC and Protocol mock is now two separate mock tests.',
           '<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../supreme-court.html">Supreme Court jobs</a></p><h1>LDC and Protocol mock tests</h1><p>This mock is now two separate tests, each following its own post\'s syllabus.</p>'
           '<div class="btns"><a class="btn red" href="supreme-court-ldc-2026.html">Lower Division Clerk mock</a><a class="btn red" href="supreme-court-protocol-2026.html">Protocol Assistant mock</a><a class="btn ghost" href="../supreme-court.html">All Supreme Court posts</a></div></div></section>', 'exams'))
-    urls.pop()
 
 # ---------- HAT hub ----------
 if HAT:
@@ -7116,7 +7124,6 @@ for _root, _dirs, _files in os.walk(PUB):
         _rel = os.path.relpath(os.path.join(_root, _fn), PUB).replace(os.sep, '/')
         if _SKIP.search(_rel): continue
         _h = open(os.path.join(_root, _fn), encoding='utf-8').read()
-        if 'name="robots" content="noindex' in _h: continue
         _m = re.search(r'<main[^>]*>(.*)</main>', _h, re.S)
         if not _m: continue
         _main = re.sub(r'<(script|style|nav|form|button)\b.*?</\1>', ' ', _m.group(1), flags=re.S)
@@ -7150,7 +7157,7 @@ json.dump([[sj['name'], sj['slug'], [t['path'] for t in sj['topics']]] for sj in
 if _CD_NEW != CONTENT_DATES:
     json.dump(dict(sorted(_CD_NEW.items())), open(_CD_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print('content dates: changed topics', sum(1 for k, v in _CD_NEW.items() if CONTENT_DATES.get(k) != v))
-open(os.path.join(PUB, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /account\nDisallow: /login\nSitemap: {DOMAIN}/sitemap.xml\n')
+open(os.path.join(PUB, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n')
 # audit J47: each page's last-modified date changes only when its own content changes (a fingerprint of <main>, without the
 # asset versions, dates and review lines that every build rewrites), kept in source/data/page_dates.json (commit it).
 _PD_FILE = os.path.join(os.path.dirname(SRC_JSON), 'page_dates.json')
@@ -7168,8 +7175,20 @@ def _page_day(u):
     day = old[1] if old and old[0] == fp else _today
     _PD_NEW[rel] = [fp, day]
     return day
-open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    ''.join(f'<url><loc>{u}</loc><lastmod>{_page_day(u)}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+# One sitemap per section under the index sitemap.xml (29 Dec 2026), so Search Console shows how much of each section is indexed.
+def _smsec(u):
+    r = u[len(DOMAIN) + 1:]
+    if r.startswith('mcqs/'): return 'topic-notes' if r.endswith('-notes') else 'mcqs'
+    if r.startswith('notes/'): return 'judicial-notes' if r.startswith('notes/judicial-') else 'books'
+    if r.startswith(('english/', 'gre/', 'mdcat/')): return r.split('/')[0]
+    return 'main'
+_SMS = {}
+for u in dict.fromkeys(urls): _SMS.setdefault(_smsec(u), []).append((u, _page_day(u)))
+for _k, _v in _SMS.items():
+    open(os.path.join(PUB, f'sitemap-{_k}.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+        ''.join(f'<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in _v) + '</urlset>\n')
+open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    ''.join(f'<sitemap><loc>{DOMAIN}/sitemap-{_k}.xml</loc><lastmod>{max(d for _, d in _v)}</lastmod></sitemap>\n' for _k, _v in sorted(_SMS.items())) + '</sitemapindex>\n')
 if _PD_NEW != _PD: json.dump(dict(sorted(_PD_NEW.items())), open(_PD_FILE, 'w', encoding='utf-8'), indent=0)
 
 # ---------- Firebase project files ----------

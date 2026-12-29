@@ -161,9 +161,32 @@ if len(broken) > 200: H(f'... and {len(broken) - 200} more broken links')
 for t, ps in titles.items():
     if len(ps) > 1: W(f'{len(ps)} pages share the title "{t[:80]}": {", ".join(ps[:3])}')
 # ---- sitemap
-sm = open(os.path.join(PUB, 'sitemap.xml'), encoding='utf-8').read()
-for u in re.findall(r'<loc>https://justujuu\.org/?([^<]*)</loc>', sm):
-    if u and u + '.html' not in files and u not in files: H(f'sitemap lists a missing page: /{u}')
+smi = open(os.path.join(PUB, 'sitemap.xml'), encoding='utf-8').read()
+sm = ''.join(open(os.path.join(PUB, x), encoding='utf-8').read() for x in re.findall(r'<loc>https://justujuu\.org/(sitemap-[^<]+)</loc>', smi))
+sml = [u for u in re.findall(r'<loc>https://justujuu\.org/?([^<]*)</loc>', sm)]
+if len(sml) < 1000: H(f'sitemaps list only {len(sml)} pages')
+if len(sml) != len(set(sml)): H('a page is listed twice in the sitemaps')
+# search visibility (29 Dec 2026): robots.txt must not block a listed page; a listed page must be its own canonical and carry no
+# noindex; every page that may be listed must be in a sitemap
+dis = [x.strip() for x in re.findall(r'^Disallow:(.*)$', open(os.path.join(PUB, 'robots.txt'), encoding='utf-8').read(), re.M) if x.strip()]
+smset = set(sml)
+for u in sml:
+    if u and u + '.html' not in files: H(f'sitemap lists a missing page: /{u}'); continue
+    if any(('/' + u).startswith(d) for d in dis): H(f'robots.txt blocks a page in the sitemap: /{u}')
+nx = 0
+for r_, _, fs_ in os.walk(PUB):
+    for f_ in fs_:
+        if not f_.endswith('.html'): continue
+        rel_ = os.path.relpath(os.path.join(r_, f_), PUB).replace(os.sep, '/'); u_ = '' if rel_ == 'index.html' else rel_[:-5]
+        h_ = open(os.path.join(r_, f_), encoding='utf-8').read(20000)
+        ni_ = bool(re.search(r'<meta name="robots" content="[^"]*noindex', h_)); nx += ni_
+        c_ = re.search(r'<link rel="canonical" href="https://justujuu\.org/([^"]*)"', h_)
+        c_ = c_.group(1) if c_ else None
+        if c_ is None: H(f'no canonical address on {rel_}')
+        elif c_ != u_ and c_ not in smset: H(f'canonical of {rel_} is not a listed page: /{c_}')
+        if u_ in smset and (ni_ or c_ != u_): H(f'sitemap lists a page Google is told not to index: /{u_}')
+        if u_ not in smset and not ni_ and c_ == u_: H(f'page is in no sitemap: /{u_}')
+if nx > 20: H(f'{nx} pages carry noindex: more than expected')
 # ---- central facts
 facts = json.load(open(os.path.join(OUT, 'source', 'data', 'facts.json'), encoding='utf-8'))
 conf = collections.Counter()
