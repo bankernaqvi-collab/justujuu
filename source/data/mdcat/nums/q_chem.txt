@@ -141,3 +141,43 @@
 6¦A3¦CH₃CH₂Br → X with KCN, then X → Y with acid and water. Y is¦propanoic acid¦ethanoic acid¦propanamine¦butanoic acid¦X is CH₃CH₂CN with three carbons, and the nitrile group becomes COOH.
 6¦C3¦Which acid is the strongest?¦CF₃COOH¦CH₃COOH¦CH₂ClCOOH¦HCOOH¦Three fluorine atoms pull electrons and make the anion stable.
 6¦A3¦A peptide is made from one glycine (75) and one alanine (89). Its molar mass is¦146¦164¦182¦128¦One water is lost: 75 + 89 − 18 = 146.
+6¦A2¦How many moles of HCl react fully with 5.3 g of Na₂CO₃ (molar mass 106)?¦0.1¦0.05¦0.2¦0.5¦0.05 mol of carbonate needs 2 × 0.05 mol of acid.
+6¦A3¦A hydrocarbon has 80% carbon and 20% hydrogen by mass. Its empirical formula is¦CH₃¦CH₂¦CH₄¦CH¦80/12 = 6.67 and 20/1 = 20: ratio 1 : 3. The compound is ethane.
+6¦A3¦0.46 g of sodium is dropped into water. The volume of hydrogen at STP is¦224 cm³¦448 cm³¦112 cm³¦2240 cm³¦0.02 mol Na gives 0.01 mol H₂, and 0.01 × 22.4 dm³ = 224 cm³.
+6¦A2¦An electron falls to n = 2 in the hydrogen atom. The line belongs to the series of¦Balmer¦Lyman¦Paschen¦Brackett¦Some of its lines are visible. Lyman lines end at n = 1 and are ultraviolet.
+6¦C2¦Chromium has the configuration 3d⁵ 4s¹ and not 3d⁴ 4s², because¦a half-filled d subshell is more stable¦the 4s orbital can hold one electron only¦the 3d orbital lies outside the atom¦chromium has 23 electrons¦Copper, 3d¹⁰ 4s¹, is a similar case.
+6¦A3¦A gas of 0.02 mol exerts 0.5 atm in a vessel at 27 °C (R = 0.082 dm³ atm mol⁻¹ K⁻¹). The volume of the vessel is about¦1 dm³¦0.1 dm³¦10 dm³¦2.7 dm³¦V = nRT/P = 0.02 × 0.082 × 300 ÷ 0.5 = 0.98 dm³.
+6¦C2¦A weather balloon grows as it rises, although the air becomes colder. The reason is that¦the pressure outside falls strongly¦gas enters the balloon¦the gas becomes heavier¦helium turns into hydrogen¦The fall of pressure has more effect than the fall of temperature.
+6¦A2¦At 80 °C the vapour pressure of a liquid is 760 torr. This liquid¦boils at 80 °C at sea level¦freezes at 80 °C¦cannot evaporate below 80 °C¦is water¦A liquid boils when its vapour pressure equals the outer pressure.
+6¦C2¦Honey is thicker than water mostly because its sugar molecules¦have many OH groups that form hydrogen bonds¦are lighter than water¦do not attract each other¦are ions¦Strong attraction makes layers slide slowly over each other.
+6¦A2¦In the unit cell of a face-centred cubic metal the number of atoms is¦4¦2¦1¦6¦8 corners × 1/8 + 6 faces × 1/2 = 4.
+6¦A3¦For A + B ⇌ C the concentrations at equilibrium are A 0.2, B 0.5 and C 0.4 mol dm⁻³. Kc is¦4¦0.25¦0.04¦1.1¦0.4 ÷ (0.2 × 0.5) = 4 dm³ mol⁻¹.
+6¦A3¦The solubility product of a salt MX is 1 × 10⁻¹⁰. In a 0.1 M solution of KX its solubility is¦1 × 10⁻⁹ M¦1 × 10⁻⁵ M¦1 × 10⁻¹¹ M¦1 × 10⁻¹ M¦[M⁺] = 10⁻¹⁰ ÷ 0.1. In pure water it would be 10⁻⁵ M.
+6¦A2¦The pH of 0.005 M H₂SO₄, taken as fully split into ions, is¦2¦5¦3¦1¦[H⁺] = 2 × 0.005 = 10⁻² M.
+6¦C3¦Increasing the volume of the vessel has no effect on the equilibrium of¦H₂ + I₂ ⇌ 2HI¦N₂ + 3H₂ ⇌ 2NH₃¦PCl₅ ⇌ PCl₃ + Cl₂¦2SO₂ + O₂ ⇌ 2SO₃¦Both sides have two moles of gas.
+6¦A3¦The rate of a reaction doubles for every rise of 10 °C. From 20 °C to 50 °C the rate becomes¦8 times¦6 times¦3 times¦16 times¦Three steps of 10 °C: 2 × 2 × 2.
+6¦A2¦A first-order reaction is 75% complete after 40 minutes. Its half-life is¦20 minutes¦30 minutes¦10 minutes¦53 minutes¦One-fourth is left, which is two half-lives.
+6¦C2¦A catalyst makes a reaction faster because it¦offers a path with a lower activation energy¦raises the temperature¦raises the energy of the products¦changes ΔH¦It works for the forward and the backward reaction alike.
+6¦A2¦4 g of NaOH dissolve in 100 g of water and the temperature rises by 10 °C. The heat set free (specific heat 4.2 J g⁻¹ K⁻¹, mass of the water only) is¦4.2 kJ¦0.42 kJ¦42 kJ¦10 kJ¦q = 100 × 4.2 × 10 = 4200 J.
+6¦C2¦The heat of neutralisation of a strong acid by a strong base is nearly always −57 kJ/mol, because the real reaction is always¦H⁺ + OH⁻ → H₂O¦Na⁺ + Cl⁻ → NaCl¦the splitting of the salt¦the evaporation of water¦The other ions only watch. Weak acids give a smaller value.
+6¦A3¦How long must 2 A flow to deposit 0.02 mol of silver from AgNO₃ (F = 96 500 C)?¦965 s¦1930 s¦482 s¦96.5 s¦Q = 0.02 × 96 500 = 1930 C, and t = 1930 ÷ 2.
+6¦A2¦In the reaction 2Fe²⁺ + Cl₂ → 2Fe³⁺ + 2Cl⁻ the substance that is reduced is¦Cl₂¦Fe²⁺¦Fe³⁺¦Cl⁻¦Chlorine gains electrons and goes from 0 to −1.
+6¦C3¦Iron nails are put into a solution of copper sulfate. The solution slowly turns from blue to pale green because¦Fe²⁺ ions replace the Cu²⁺ ions¦copper dissolves¦iron takes up sulfur¦water is split¦Iron has the more negative electrode potential, so it gives electrons to copper ions.
+6¦A2¦The shape of the SF₆ molecule is¦octahedral¦tetrahedral¦trigonal bipyramidal¦square planar¦Six bond pairs and no lone pair give angles of 90°.
+6¦A3¦The bond order of O₂⁻ (superoxide) by molecular orbital theory is¦1.5¦2¦2.5¦1¦(10 bonding − 7 antibonding) ÷ 2 = 1.5. In O₂ it is 2.
+6¦C2¦The boiling point of H₂O is higher than that of H₂S, although H₂S is heavier, because water¦forms hydrogen bonds¦has ionic bonds¦is a bent molecule¦has fewer electrons¦Sulfur is too little electronegative for strong hydrogen bonds.
+6¦A2¦Which gas is given out when calcium nitrate is heated strongly?¦a brown gas, NO₂, with oxygen¦chlorine¦carbon dioxide¦ammonia¦2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂. Sodium nitrate gives only oxygen.
+6¦C2¦Down group II the hydroxides become more soluble in water, and the sulfates become¦less soluble¦more soluble¦equally soluble¦explosive¦BaSO₄ is so insoluble that patients can drink it before an X-ray.
+6¦A2¦Bromine water is added to potassium iodide solution. The colour becomes brown because¦iodine is set free¦bromine evaporates¦potassium is formed¦HBr is a brown gas¦A halogen that stands higher in the group pushes out the one below.
+6¦A3¦The number of unpaired electrons in Fe³⁺ (Z = 26) is¦5¦4¦3¦0¦Fe³⁺ is 3d⁵, with one electron in each orbital.
+6¦C2¦Which complex ion is colourless?¦[Zn(NH₃)₄]²⁺¦[Cu(NH₃)₄]²⁺¦[Ti(H₂O)₆]³⁺¦[Ni(H₂O)₆]²⁺¦Zn²⁺ is 3d¹⁰, so no jump between d-orbitals is possible.
+6¦A3¦The number of alcohols with the formula C₄H₁₀O, without mirror images, is¦4¦2¦3¦7¦1-butanol, 2-butanol, 2-methyl-1-propanol and 2-methyl-2-propanol. With the ethers there are 7 isomers.
+6¦A2¦Ethyne is passed into water with HgSO₄ and H₂SO₄. The product is¦ethanal¦ethanol¦ethanoic acid¦propanone¦The enol that is formed first changes at once into the aldehyde.
+6¦C2¦Nitration of methylbenzene is faster than nitration of benzene because the CH₃ group¦pushes electrons into the ring¦takes electrons from the ring¦is an acid¦blocks the ring¦It directs the new group to the ortho and para places.
+6¦A3¦2-Bromo-2-methylpropane reacts with aqueous NaOH. If the NaOH concentration is doubled, the rate¦does not change¦doubles¦becomes four times larger¦falls to half¦It is an SN1 reaction: the slow step uses only the halide.
+6¦C2¦Phenol is a stronger acid than ethanol because¦the phenoxide ion is stabilised by the ring¦phenol has more hydrogen atoms¦phenol is a solid¦ethanol has no OH group¦The negative charge is spread over the ring.
+6¦A2¦Which alcohol does not change the colour of acidified potassium dichromate?¦2-methyl-2-propanol¦1-butanol¦ethanol¦2-propanol¦The carbon with the OH group has no hydrogen, so it is hard to oxidise.
+6¦A2¦Propanone reacts with 2,4-dinitrophenylhydrazine and gives¦an orange-yellow solid¦a silver mirror¦a brown gas¦a green solution¦The test shows the C=O group of aldehydes and ketones.
+6¦C3¦Benzaldehyde with concentrated NaOH gives an alcohol and a salt of an acid. Ethanal does not do this, because ethanal has¦α-hydrogen atoms¦no C=O group¦a benzene ring¦an OH group¦It is the Cannizzaro reaction. Ethanal undergoes the aldol reaction instead.
+6¦A3¦A solution contains glycine at a pH far above its isoelectric point. In an electric field glycine moves to the¦positive pole¦negative pole¦neither pole¦both poles equally¦At high pH it is NH₂–CH₂–COO⁻, a negative ion.
+6¦C2¦Soap does not foam well in hard water because¦calcium and magnesium ions form a solid with it¦the water has too much oxygen¦soap is an acid¦hard water is too cold¦The scum is calcium stearate. Detergents do not form it.

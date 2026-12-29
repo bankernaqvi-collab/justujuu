@@ -163,3 +163,45 @@
 7¦A3¦A coil of 100 turns and 0.01 m² turns 50 times a second in a field of 0.1 T. The greatest emf is about¦31 V¦5 V¦314 V¦0.1 V¦NBAω = 100 × 0.1 × 0.01 × 314 = 31.4 V.
 7¦A3¦Light of 4.0 eV falls on a metal and the fastest electrons are stopped by 1.5 V. The longest wavelength that frees electrons is (hc = 1240 eV nm)¦496 nm¦310 nm¦827 nm¦225 nm¦Φ = 4.0 − 1.5 = 2.5 eV, and 1240 ÷ 2.5 = 496.
 7¦A3¦A sample has 8 × 10¹⁰ atoms and a half-life of 3 days. The number that has decayed after 9 days is¦7 × 10¹⁰¦1 × 10¹⁰¦4 × 10¹⁰¦6 × 10¹⁰¦Three half-lives leave 1/8, that is 1 × 10¹⁰, so 7 × 10¹⁰ are gone.
+7¦A3¦A car covers the first half of a road at 40 km/h and the second half at 60 km/h. Its average speed is¦48 km/h¦50 km/h¦52 km/h¦45 km/h¦2 × 40 × 60 ÷ 100 = 48. More time is spent at the lower speed.
+7¦A2¦The slope of a velocity–time graph is 3 m s⁻². For a body of 4 kg the net force is¦12 N¦0.75 N¦7 N¦1.33 N¦The slope is the acceleration, and F = ma.
+7¦A3¦A shell is fired at 60° with 40 m/s (g = 10 m/s²). The greatest height is¦60 m¦80 m¦20 m¦120 m¦(40 sin 60°)² ÷ 20 = 1200 ÷ 20 = 60 m.
+7¦C2¦A projectile is at its highest point. Its acceleration there is¦g downwards¦zero¦g upwards¦g along the path¦Only the vertical velocity is zero. Gravity still acts.
+7¦A3¦A 2 kg trolley at 6 m/s hits a 4 kg trolley at rest and sticks to it. The kinetic energy lost is¦24 J¦12 J¦36 J¦0 J¦v = 2 m/s. Before 36 J, after ½ × 6 × 4 = 12 J.
+7¦A2¦A force of 20 N acts on a wall for 5 minutes, and the wall does not move. The work done is¦zero¦100 J¦6000 J¦4 J¦Without displacement there is no work.
+7¦A3¦A spring of 200 N/m is pressed together by 0.1 m. The energy stored in it is¦1 J¦20 J¦2 J¦10 J¦½kx² = ½ × 200 × 0.01.
+7¦A2¦A man of 60 kg climbs stairs 5 m high in 6 s (g = 10 m/s²). His power is¦500 W¦300 W¦50 W¦1800 W¦3000 J ÷ 6 s.
+7¦C2¦A skater turning on ice pulls in her arms and turns faster. What stays the same is her¦angular momentum¦moment of inertia¦kinetic energy¦angular velocity¦Iω is constant without an outer torque. Her kinetic energy grows, because she does work.
+7¦A3¦A car of 1000 kg goes round a bend of radius 50 m at 10 m/s. The friction needed is¦2000 N¦200 N¦5000 N¦20 000 N¦mv²/r = 1000 × 100 ÷ 50.
+7¦A3¦Water flows at 2 m/s in a pipe of 6 cm diameter. Where the diameter is 3 cm its speed is¦8 m/s¦4 m/s¦1 m/s¦6 m/s¦Half the diameter means one-fourth of the area, so the speed is 4 times larger.
+7¦C2¦A falling raindrop reaches a steady speed because then¦the drag equals its weight¦gravity stops acting¦its mass becomes zero¦the air pushes it down¦This is the terminal velocity. For small drops it grows with r².
+7¦A2¦The displacement of a body in simple harmonic motion is x = 0.05 cos(4πt) in SI units. Its frequency is¦2 Hz¦4 Hz¦0.5 Hz¦4π Hz¦ω = 2πf = 4π.
+7¦A3¦A pendulum has a period of 2 s. If its length is made four times larger, the period is¦4 s¦8 s¦2 s¦1 s¦T is proportional to √l.
+7¦A2¦Water waves of wavelength 0.5 m travel at 2 m/s. The number of waves passing a post in 10 s is¦40¦10¦4¦20¦f = v/λ = 4 Hz, and 4 × 10 = 40.
+7¦A3¦A pipe closed at one end is 0.25 m long. With sound at 340 m/s its first overtone is¦1020 Hz¦340 Hz¦680 Hz¦1360 Hz¦The fundamental is 340 ÷ (4 × 0.25) = 340 Hz, and only odd harmonics occur: 3 × 340.
+7¦C2¦Sunglasses with a polarising film reduce glare from water because light reflected from water is¦partly polarised¦of one colour only¦not a wave¦always circular¦The film blocks the direction in which most of it vibrates.
+7¦A3¦In a double-slit experiment the light is changed from 450 nm to 600 nm. A fringe spacing of 3 mm becomes¦4 mm¦2.25 mm¦3 mm¦6 mm¦It is proportional to the wavelength: 3 × 600 ÷ 450.
+7¦C2¦A gas expands without taking in heat. Its temperature¦falls, because it does work¦rises, because it does work¦stays the same¦falls to absolute zero¦The work comes from its internal energy.
+7¦A3¦An engine takes 1000 J from a hot body and gives 700 J to a cold one. In 20 cycles it does work of¦6 kJ¦14 kJ¦20 kJ¦0.3 kJ¦300 J in each cycle.
+7¦A3¦A gas at 27 °C and 1 atm is heated in a closed vessel to 327 °C. The pressure is¦2 atm¦12 atm¦0.5 atm¦1.5 atm¦The temperature in kelvin doubles from 300 to 600.
+7¦A2¦The charge on a body is 3.2 × 10⁻¹⁸ C. It has lost¦20 electrons¦2 electrons¦200 electrons¦32 electrons¦3.2 × 10⁻¹⁸ ÷ 1.6 × 10⁻¹⁹ = 20.
+7¦A3¦Two charges 0.3 m apart push each other with 1 N. At 0.1 m the force is¦9 N¦3 N¦1/9 N¦6 N¦One-third of the distance gives 3² times the force.
+7¦C2¦A charged capacitor is cut off from the battery, and its plates are pulled apart. The quantity that stays the same is the¦charge¦potential difference¦capacitance¦stored energy¦C falls, so V = Q/C and the energy rise.
+7¦A3¦An electron rests between two plates, where the electric force balances its weight. If the voltage is doubled, the electron¦moves up with acceleration g¦stays at rest¦moves up with 2g¦falls with g¦The force is now 2mg upwards, so the net force is mg.
+7¦A2¦A wire of 10 Ω is cut into two equal parts, which are joined in parallel. The resistance is¦2.5 Ω¦5 Ω¦10 Ω¦20 Ω¦Two parts of 5 Ω in parallel.
+7¦A3¦Two lamps, 60 W and 100 W for 220 V, are joined in series to 220 V. The brighter one is¦the 60 W lamp¦the 100 W lamp¦neither, both are equal¦neither, both stay dark¦The current is the same, and the 60 W lamp has the higher resistance: P = I²R.
+7¦C2¦A fuse protects a circuit because¦its thin wire melts when the current is too high¦it stores the extra charge¦it raises the voltage¦it changes a.c. into d.c.¦It must be put into the live wire.
+7¦A3¦An electron moves at 2 × 10⁶ m/s at right angles to a field of 0.5 T (e = 1.6 × 10⁻¹⁹ C). The force on it is¦1.6 × 10⁻¹³ N¦3.2 × 10⁻¹³ N¦8 × 10⁻¹⁴ N¦zero¦F = qvB = 1.6 × 10⁻¹⁹ × 2 × 10⁶ × 0.5.
+7¦C2¦A charged particle moves in a circle in a magnetic field. The field does no work on it, because the force¦is at right angles to the motion¦is zero¦points along the motion¦changes its charge¦The speed stays the same and only the direction changes.
+7¦A2¦A straight wire of 0.5 m moves at 4 m/s at right angles to a field of 0.3 T. The e.m.f. between its ends is¦0.6 V¦6 V¦0.15 V¦2.4 V¦ε = vBL = 4 × 0.3 × 0.5 = 0.6 V.
+7¦C2¦A strong magnet falls slowly through a copper pipe, although copper is not magnetic. The reason is that¦induced currents work against its fall¦copper becomes a permanent magnet¦the air in the pipe is thick¦gravity is weaker in the pipe¦This is Lenz’s law at work.
+7¦A2¦The mains voltage is 220 V (rms). Its peak value is about¦311 V¦220 V¦156 V¦440 V¦220 × √2 = 311.
+7¦A3¦The reactance of a capacitor at 50 Hz is 100 Ω. At 200 Hz it is¦25 Ω¦400 Ω¦100 Ω¦50 Ω¦Xc = 1/(2πfC): four times the frequency gives one-fourth.
+7¦A2¦A transistor has a base current of 0.05 mA and a collector current of 5 mA. Its current gain β is¦100¦0.01¦25¦250¦β = Ic/Ib = 5 ÷ 0.05 = 100.
+7¦A2¦Both inputs of a NOR gate are 0. Its output is¦1¦0¦undefined¦2¦NOR gives 1 only when all inputs are 0.
+7¦A3¦The work function of a metal is 2 eV. Light with photons of 5 eV falls on it. The stopping potential is¦3 V¦5 V¦2 V¦7 V¦The fastest electrons have 5 − 2 = 3 eV.
+7¦C2¦In the photoelectric effect a brighter light of the same colour gives¦more electrons with the same highest energy¦the same number of faster electrons¦fewer electrons¦electrons of greater mass¦Each photon still has the same energy, but there are more of them.
+7¦A3¦An electron and a proton have the same speed. Compared with the proton, the de Broglie wavelength of the electron is about¦1836 times longer¦1836 times shorter¦equal¦43 times longer¦λ = h/mv, and the proton is 1836 times heavier.
+7¦A3¦A radioactive sample has a half-life of 8 days. After 32 days the share that has decayed is¦15/16¦1/16¦3/4¦7/8¦Four half-lives leave 1/16.
+7¦A2¦The mass defect of a nucleus is 0.1 u. Its binding energy is about (1 u = 931 MeV)¦93.1 MeV¦9.31 MeV¦931 MeV¦0.1 MeV¦E = 0.1 × 931 = 93.1 MeV.
+7¦C2¦In a nuclear reactor the control rods of cadmium or boron¦take up neutrons¦slow down neutrons¦give out neutrons¦cool the reactor¦The moderator, such as heavy water or graphite, slows neutrons down.

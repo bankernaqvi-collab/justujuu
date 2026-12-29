@@ -1,0 +1,205 @@
+pu13.2|A2|kg m² s⁻³ = J/s, the watt, so it is power. Work is kg m² s⁻². The printed key said work.
+pu13.3|A1|τ = Iα. With equal α the torques are in the same ratio as the moments of inertia.
+pu13.4|C1|In free fall the floor does not push on the man: w = m(g − a) = 0.
+pu13.5|R1|It holds for a small sphere that moves slowly through a fluid.
+pu13.6|R1|A₁v₁ = A₂v₂, the equation of continuity: the volume that flows in a second stays the same.
+pu13.7|A1|v = √(2gh) = √(2 × 9.8 × 10) = 14 m/s.
+pu13.8|R1|It is about 25 cm for a healthy eye and moves away with age.
+pu13.9|C2|Longer waves bend more: sin θ is proportional to λ. Amplitude changes only the brightness.
+pu13.10|A1|1/f = 1/15 + 1/30 = 3/30, so f = +10 cm. A real image means a converging lens.
+pu13.11|A2|n₁ sin C = n₂ sin 90°, so sin C = n₂/n₁.
+pu13.13|C2|Doubling the pressure doubles the density too, so P/ρ and the speed stay the same.
+pu13.14|R2|The curve is first straight, then still elastic, and then it yields.
+pu13.15|C1|If the amplitude stays y₀ all the time, no energy is lost. The figure is not in our copy.
+pu13.16|A1|0.40 m ÷ 4.0 m × 100 = 10%.
+pu13.18|A2|(1² + 2² + 3²) ÷ 3 = 14/3 m² s⁻². Its square root, 2.16 m/s, is the rms speed.
+pu13.19|C1|Ideal molecules do not attract each other, so their internal energy is only kinetic and depends on T.
+pu13.20|C2|The graph shows an isothermal change. ΔU is zero, so all the heat becomes work. The figure is not in our copy.
+pu13.21|A2|An engine gives out less heat than it takes in, so 2/3 and 1/3 must both mean heat out ÷ heat in. ηA = 1/3 and ηB = 2/3: ratio 1 : 2.
+pu13.22|A1|Q = CV = 5 μF × 12 V = 60 μC.
+pu13.23|C2|The voltage moves the spot up and down (Y), and the time base moves it sideways at a steady rate.
+pu13.24|A1|V = IR = 1 × 6 = 6 V.
+pu13.25|C2|B = μ₀nI depends on turns per metre, and each half has the same n.
+pu13.26|C2|Seen from above, the lines round an upward current go anticlockwise (right-hand rule). From below the same circles look clockwise.
+pu13.29|A2|F = I L × B is at right angles to both the wire and the field, so it is up or down and never towards a pole. The figure, not in our copy, decides which.
+pu13.30|C2|λmin = hc/eV: a higher voltage gives shorter X-rays. The filament only controls how many electrons there are.
+pu13.31|R2|Its thin, straight, red beam is used as a line for building tunnels and pipelines.
+pu13.32|R2|K-beta: from M to K. K-alpha is from L to K.
+pu13.33|A1|KE = eV, so the energies are in the ratio of the voltages.
+pu13.34|A2|½mv² = Ve gives v = √(2Ve/m). The root signs were lost in our copy and are put back.
+pu13.35|R1|A computer builds a picture of a slice of the body from many X-ray views.
+pu13.36|R1|Pumping lifts the atoms to a metastable state, where they stay long enough for this.
+pu13.37|C2|Beta particles are light: they ionise little (thin track), go far (long), and are easily knocked aside (wavy).
+pu13.38|R1|Several centimetres of lead are needed to weaken it. Paper stops alpha and thin aluminium stops beta.
+pu13.39|R1|An alpha particle is a helium nucleus: 2 protons and 2 neutrons.
+pu13.40|A1|D = E/m = 10 J ÷ 0.010 kg = 1000 J/kg = 1000 Gy.
+pu13.41|R1|They have the same protons and different neutrons, such as ¹H, ²H and ³H.
+pu13.42|A1|Z rises by one (90 → 91), which is the sign of beta decay. The mass number stays 234; our copy printed 232.
+pu13.43|C1|Decay is a change in the nucleus, which heat and pressure do not reach.
+pu13.44|A2|v = ω√(x₀² − x²): greatest at the middle, zero at the ends. The key marked the option with the terms the other way round.
+pu13.45|A1|2 g of H₂ react with 71 g of Cl₂: 1 : 35.5.
+pu13.46|A2|(20 × 90.92 + 21 × 0.26 + 22 × 8.82) ÷ 100 = 20.18. The printed key said 20.28.
+pu13.47|R1|Each Na⁺ has six Cl⁻ around it, and each Cl⁻ six Na⁺.
+pu13.48|C2|CO₂ has the most electrons and the strongest forces between its molecules, and it becomes a liquid most easily.
+pu13.49|A2|n + l: 5s = 5, 3d = 5, 4s = 4, 3p = 4. For equal sums the higher n has more energy.
+pu13.50|A1|2, 8, 8: chlorine has 7 outer electrons and gains one.
+pu13.51|R1|Lone pairs belong to one nucleus only and spread more, so they push harder.
+pu13.52|R1|Two are joined by covalent bonds and two by hydrogen bonds, in a tetrahedral shape.
+pu13.53|R2|It is the same as the heat of combustion of graphite.
+pu13.54|C1|The energy that is lost goes to the surroundings as heat, so ΔH is negative.
+pu13.55|A2|18 g ÷ 180 = 0.1 mol in 1 kg. ΔT = 0.52 × 0.1 = 0.052 °C.
+pu13.56|R1|One mole of particles in 1 kg of water lowers the freezing point by 1.86 °C.
+pu13.57|C1|Zinc is oxidised and gives electrons, which go through the wire to the copper.
+pu13.58|C2|log k = log A − Ea/(2.303RT): a straight line with a negative slope.
+pu13.59|C2|Sodium loses electrons and chlorine gains them. Two of the others are only half reactions, and the silver chloride reaction only exchanges ions.
+pu13.60|R1|This is the idea of Arrhenius. A base gives OH⁻.
+pu13.61|R1|It is slightly basic and is kept steady mainly by the H₂CO₃/HCO₃⁻ buffer.
+pu13.62|R1|Rate = k. An example is a reaction on a metal surface that is fully covered.
+pu13.63|C2|They rise to group IV, where giant structures such as silicon are found, and then fall sharply with small molecules.
+pu13.64|C1|The number of shells stays the same in a period. More protons pull the electrons closer. The printed key named the number of shells.
+pu13.65|C1|Solubility rises down the group, so the first one in the list dissolves least.
+pu13.66|R2|In :C≡O: two bonds are ordinary, and the third pair comes from oxygen.
+pu13.67|A1|Iron is +2 in both FeSO₄ and FeCl₂.
+pu13.68|A2|3(+1) + x + 6(−1) = 0 gives x = +3. The +2 of the printed key belongs to K₄[Fe(CN)₆].
+pu13.69|R1|NH₃ + H₂O ⇌ NH₄⁺ + OH⁻: hydroxide ions make it basic. The printed key said amphoteric.
+pu13.70|R1|Dissolved CO₂ makes weak carbonic acid. Below this value rain is called acid rain.
+pu13.72|R1|The promoters MgO, Al₂O₃ and SiO₂ keep the iron active.
+pu13.73|C2|Cis needs the two equal groups on the same side of C=C: the first option shows both CH₃ on one side. The option of the key has them on opposite sides, which is trans.
+pu13.74|R1|Its lone pair can be given to a positive carbon. NO₂⁺ is an electrophile.
+pu13.75|R1|This is Friedel–Crafts alkylation: R–Cl with AlCl₃ gives R⁺. An acyl chloride would bring in an R–CO group.
+pu13.76|C1|Markownikov’s rule: H goes to the carbon with more hydrogens, so 2-bromopropane is formed.
+pu13.77|C2|The C–I bond is the weakest and breaks first.
+pu13.78|C2|Reaction I replaces Br by OH (aqueous KOH). Reaction II takes out HBr and forms C=C (alcoholic KOH).
+pu13.79|R2|C₂H₅OH + PCl₅ → C₂H₅Cl + POCl₃ + HCl. The key left out POCl₃.
+pu13.80|R1|Its full name is 2,4,6-trinitrophenol. Three NO₂ groups make it a strong acid.
+pu13.81|R1|The iodoform test needs CH₃–CO– or CH₃–CH(OH)–.
+pu13.82|R1|2,4,6-Tribromophenol. The OH group makes the ring so active that no catalyst is needed.
+pu13.83|R2|pKa: acids about 5, phenol 10, water 15.7, ethanol 16. The list runs from strongest to weakest.
+pu13.84|A2|A secondary alcohol gives a ketone: C₆H₅–CH(OH)–CH₃ becomes C₆H₅–CO–CH₃.
+pu13.85|R1|In a ketone the C=O stands between two carbon groups. The others are an acid, an amide and an acid chloride.
+pu13.86|C2|Ethanol attacks the carbon of C=O as a nucleophile, and the OH of the acid leaves as water.
+pu13.87|R2|CH₃CN + 2H₂O → CH₃COOH + NH₃. The carbon chain keeps its two carbons.
+pu13.88|C2|The NH₂ takes up the H⁺ of the COOH group of the same molecule.
+pu13.89|R2|CH₃COOH + NH₃ → CH₃COONH₄, which loses water on heating and gives acetamide.
+pu13.90|C2|The COOH of one acid and the NH₂ of the other lose water and make a –CO–NH– link. The CH₃ group stays on its carbon.
+pu13.91|R1|The bond is –CO–NH–, between the carbonyl carbon and nitrogen.
+pu13.93|R1|⁺NH₃–CH(R)–COO⁻ has one plus and one minus charge. The option of the key has CO⁻ without its second oxygen.
+pu13.94|R1|With R = H it would be glycine.
+pu13.95|R2|Small drops of PVA in water dry to a clear film that holds the colour.
+pu13.96|R1|Both are pentoses; deoxyribose lacks one oxygen, at carbon 2.
+pu13.97|R1|The narrow coronary artery gets blocked and a part of the heart muscle dies.
+pu13.98|C1|CH₂=CHCl molecules add to each other and nothing is lost.
+pu13.99|R1|It has a triple helix and is the most abundant protein of mammals.
+pu13.100|R1|Liver glycogen keeps up the blood sugar. Muscle glycogen serves the muscle itself.
+pu13.101|R2|Methane (marsh gas) is formed where oxygen is missing, so the word should be anaerobic.
+pu13.102|R1|NO₂ is brown, and sunlight splits it to start the formation of ozone.
+pu13.106|R1|To rue is to regret.
+pu13.107|R1|One is conscious OF something.
+pu13.108|R1|One is gifted WITH a quality.
+pu13.109|R1|To deprive takes OF: deprived him of his money.
+pu13.110|R1|The idiom is “up to the mark”.
+pu13.111|R1|Possession needs “whose”: the diva whose performance is peerless.
+pu13.113|R1|An accolade is praise, and we pay it TO somebody.
+pu13.114|R2|After “does” the verb takes its base form, and “anybody” is singular: does anybody know.
+pu13.115|R1|The passive needs “is” + third form.
+pu13.116|R2|To forge a lead is to build one: “forged an impregnable lead”. “Forged on lead” of the printed key makes no sense.
+pu13.117|R2|“Whose” shows possession, and “person” takes “is called”.
+pu13.118|R1|Addled means confused. Both actions are past, so “refused”.
+pu13.119|R1|“During” stands before a noun; “while” needs a clause.
+pu13.120|R1|After “should” comes the base form “have”.
+pu13.121|R1|The idiom is to cast aspersions ON someone, to attack his good name.
+pu13.122|R1|“One of the” is followed by a plural noun.
+pu13.123|R1|Both mean hateful and very wicked, as in a heinous crime.
+pu13.124|R1|Illicit means not allowed by law. Licentious, the word of the printed key, means without moral control.
+pu13.125|R1|A motif is a pattern or theme that comes again and again.
+pu13.126|R1|To inculcate is to fix an idea in the mind by teaching it often.
+pu13.127|R2|Iniquity is great wickedness; it is also used for gross unfairness.
+pu13.128|R1|An intransigent person refuses to change his position.
+pu13.129|R1|A lampoon is a sharp, mocking attack in words.
+pu13.130|R1|The word comes from Franz Mesmer, an early hypnotist.
+pu13.131|R1|To obliterate is to wipe out completely.
+pu13.132|R1|Male- means bad and vol- means wish: ill will.
+pu13.133|R1|A virus is not a cell and cannot live alone.
+pu13.134|R1|Auto means self and phagy eating. In this way worn-out organelles are recycled.
+pu13.135|R1|Bt cotton is an example grown in Pakistan.
+pu13.136|R1|Milk is heated, for example to 72 °C for 15 seconds, and cooled quickly.
+pu13.137|R1|Cuttings and tissue culture give clones of plants.
+pu13.138|R1|Singer and Nicolson proposed it in 1972.
+pu13.140|R1|It makes lipids and steroids and has no ribosomes.
+pu13.141|C1|Enzymes are proteins, so ribosomes of the RER make them. The Golgi apparatus then packs them.
+pu13.142|A1|Nine triplets: 9 × 3 = 27.
+pu13.143|R1|Higher plants form their spindle without centrioles.
+pu13.144|R1|It is about 90% water, with ions and small molecules.
+pu13.145|R1|The outer membrane passes over into the endoplasmic reticulum and also carries ribosomes. The printed key said Golgi apparatus.
+pu13.146|R1|The child has 47 chromosomes (trisomy 21).
+pu13.147|R1|Cotton is nearly pure cellulose, and all plant cell walls contain it.
+pu13.148|R1|Its C=O stands on the middle carbon. The others are aldo sugars.
+pu13.149|R1|It is the smallest amino acid and has no optical isomers.
+pu13.150|R1|Three fatty acids join one glycerol, and three water molecules leave.
+pu13.151|R1|Adenine and guanine have two rings. The pyrimidines have one.
+pu13.152|R1|Haem in catalase is an example. A coenzyme such as NAD is loosely held.
+pu13.153|R2|Pancreatic juice is alkaline because of its hydrogencarbonate.
+pu13.154|R1|Koshland proposed it in 1958 as a change of Fischer’s lock and key.
+pu13.156|C1|Reverse transcriptase reads RNA and builds DNA, so the pattern is viral RNA. The printed key said viral DNA.
+pu13.157|R1|Streptomyces of this group gives streptomycin.
+pu13.158|R1|They have an outer membrane of lipids over a thin murein layer, so they lose the violet stain.
+pu13.159|R2|Oral thrush is candidiasis, caused by Candida albicans. The option names the disease, not the fungus.
+pu13.160|R1|Taenia saginata: its cysts lie in the muscles of cattle.
+pu13.161|R1|The tsetse fly carries it from person to person.
+pu13.162|R1|It is the blood fluke; its young stages live in water snails.
+pu13.163|R1|It is lined by mesoderm and lets the gut move freely.
+pu13.164|R1|Ectoderm gives skin and nerves, and mesoderm muscles and blood.
+pu13.165|R1|Vitamin K is needed for clotting of the blood.
+pu13.166|R1|Trypsin then activates the other enzymes of the pancreas.
+pu13.167|R1|If this fails, diarrhoea results; if too much is absorbed, constipation.
+pu13.168|R1|It keeps the pH near 7, which suits amylase.
+pu13.169|R1|The book gives 5 litres; other sources give about 6 litres for a man.
+pu13.170|R1|120 days. Old cells are broken down in the liver and spleen.
+pu13.171|R1|The thoracic duct opens into the left one.
+pu13.173|R1|Blood pressure pushes water and small molecules through the capillary walls into the capsule.
+pu13.174|R1|It makes the collecting ducts permeable to water. Without it, diabetes insipidus follows.
+pu13.175|R1|Aldosterone comes from the adrenal cortex.
+pu13.176|R1|Body temperature, water and sugar are kept within narrow limits.
+pu13.177|R2|The salt pumped out makes the medulla concentrated, and the loop can work as a multiplier.
+pu13.178|R1|They are muscles and glands.
+pu13.179|R1|The cerebellum and medulla belong to the hind brain.
+pu13.180|R2|This is the statement of the textbook. Later studies have not proved that aluminium causes the disease.
+pu13.181|R1|The brain changes it into dopamine, which is short in this disease.
+pu13.182|R1|The primary ones then go through meiosis I.
+pu13.183|R1|It is a spiral bacterium, a spirochaete.
+pu13.184|R1|They lie in the tissue between the tubules, near blood capillaries.
+pu13.185|R1|They are also called Leydig cells and are controlled by LH.
+pu13.186|R1|It keeps the lining of the uterus ready for the embryo.
+pu13.187|R1|It is the unit that becomes shorter when a muscle contracts.
+pu13.188|R1|Troponin then moves tropomyosin away, and myosin can bind to actin.
+pu13.189|R1|The shoulder and hip are examples.
+pu13.190|R1|It has only thick filaments and disappears in full contraction.
+pu13.191|R1|It carries the skull. The second one, the axis, lets the head turn.
+pu13.192|R1|Insulin has 51 amino acids and glucagon 29.
+pu13.193|R1|Examples are TSH, ACTH, FSH and LH.
+pu13.194|R1|It raises the blood sugar. Beta cells secrete insulin.
+pu13.195|R1|This happens in the liver and is called glycogenolysis.
+pu13.196|R1|Ready-made antibodies act at once but last only a few weeks.
+pu13.197|R1|Its amino acids differ from antibody to antibody, so each fits one antigen.
+pu13.198|R1|They are S–S bonds between cysteine units.
+pu13.199|R1|B-lymphocytes turn into plasma cells, which secrete them.
+pu13.200|R1|The tips of the two arms of the Y bind the antigen.
+pu13.201|R1|FADH₂ enters later in the chain and gives 2.
+pu13.202|R1|It takes up electrons and H⁺ and becomes water.
+pu13.203|R1|It gathers in muscles during hard work. Yeast makes ethanol.
+pu13.204|R1|Breaking down food molecules for energy is respiration. Oxidation-reduction is only the type of reaction in it.
+pu13.205|R1|The ring holds magnesium. The phytol tail fixes the molecule in the membrane.
+pu13.206|R1|cDNA has no introns, so bacteria can use the gene.
+pu13.207|R1|About 95 °C breaks the hydrogen bonds. In a living cell helicase does this work.
+pu13.208|R1|The thick mucus that results blocks the lungs and the pancreas.
+pu13.209|R1|It infects E. coli and can carry longer pieces of DNA than a plasmid.
+pu13.210|R1|With them bacteria cut the DNA of phages. EcoRI is from E. coli.
+pu13.212|R1|More UV means more skin cancer and cataract.
+pu13.213|R1|Algae grow fast, and their decay uses up the oxygen of the water.
+pu13.214|R1|The living part of an ecosystem is its community. The biosphere, named in the printed key, is the whole of all ecosystems.
+pu13.215|R1|An example is Rhizobium in the roots of peas.
+pu13.216|R1|The human appendix and the hip bones of whales are examples.
+pu13.217|R1|In the Bombay phenotype the hh gene hides the ABO blood group.
+pu13.218|R1|A single changed gene makes the enzyme phenylalanine hydroxylase useless.
+pu13.219|R1|The sickle-cell gene, for example, affects the blood, the kidneys and the spleen.
+pu13.220|R1|One base or a few are changed, as in sickle-cell anaemia.

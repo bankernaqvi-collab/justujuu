@@ -1,0 +1,192 @@
+si13.1|R1|With “I”, older grammar uses “shall” for the plain future: I shall have to get up early.
+si13.2|A1|A person who can neither play nor sing is hardly a musician: the sentence is ironic.
+si13.3|A2|The subject, verb, “these” with a plural noun and the time phrase are all right, so nothing needs a change.
+si13.4|R1|“Too” means also or more than enough. The preposition of direction is “to”: on my way to work.
+si13.5|R1|To grieve is to feel deep sorrow, and to rejoice is to feel great joy.
+si13.6|R1|To blaze is to burn strongly; to quench is to put a fire out.
+si13.7|R1|Someone gentle is mild and calm. Rough and heartless are opposites.
+si13.8|R1|To squash is to crush by pressing, much like squeeze.
+si13.9|C2|The writer says that values make “the good personal life”, and that people differ on their nature and importance.
+si13.10|R1|The passage says science has nothing to do with values “save those of truth and accuracy”.
+si13.11|A2|a = F/3m for both blocks. X must push Y with 2m × F/3m = 2F/3, and Y pushes back on X with the same force.
+si13.12|A2|Momentum before is 6 × 4 = 24. After: 2 × 8 + 4v = 24, so v = 2 m/s.
+si13.13|A2|The lost volts are 80 − 75 = 5 V, and I = 5 ÷ 0.04 = 125 A.
+si13.14|C2|The object stands inside the focal length (10 cm < 20 cm). A converging lens then works as a magnifying glass: virtual, erect and larger.
+si13.15|A1|α = (10 − 5) ÷ 5 = 1 rad/s². The radius is not needed for the angular acceleration.
+si13.16|A2|W = Fd cos θ = 210 × 3 × cos 30° = 630 × √3/2 = 315√3 J, about 546 J.
+si13.17|A1|2 × 8 + 4 × 2 = 24 = 6v, so v = 4 m s⁻¹.
+si13.18|A2|The range is greatest at 45°: R = v²/g = 160² ÷ 10 = 2560 m.
+si13.19|A2|The distance from the centre becomes 1.02R, so the force is W ÷ 1.02² = 0.96 W.
+si13.20|A2|v²/(rg) = 650² ÷ (80 000 × 9.8) = 0.54.
+si13.21|C2|At constant volume a gas does no work, so all the heat goes to its internal energy: Qv = ΔU.
+si13.22|A2|nλ is equal for the two: 2 × 600 = 3 × λ, so λ = 400 nm.
+si13.23|A2|f is proportional to √g. For f to be 4 times larger, g must be 4² = 16 times larger.
+si13.24|A2|The sound reaches the bottom in half the time, 1.15 s: 1490 × 1.15 ≈ 1700 m.
+si13.25|C2|The total energy does not change in the fall: mgh = 40 × 10 × 5 = 2000 J, also at 2 m.
+si13.26|R2|All three happen: the photoelectric effect at low, Compton scattering at middle and pair production at high energy (above 1.02 MeV).
+si13.27|C2|Adiabatic means Q = 0. So the internal energy can rise only if work is done on the system.
+si13.28|A1|Heat = power × time = 2000 × 600 s = 1.2 × 10⁶ J, which is 12 × 10⁵ J.
+si13.29|R1|Z = 19 protons and A = 19 + 20 = 39: potassium-39.
+si13.30|R1|m = size of the image ÷ size of the object. It also equals q/p.
+si13.31|A2|75% of the normal ratio is left. One half-life would bring it down to 50%, so less time has passed (about 2,400 years).
+si13.32|C1|When an electron falls to a lower level it gives out a photon. It absorbs one only when it rises.
+si13.33|C1|One kelvin and one Celsius degree are equal in size, so a change has the same number on both scales.
+si13.34|R1|In normal adjustment this length is f₀ + fₑ.
+si13.35|C3|P = V²/R. Both resistors in parallel give the most heat; the larger resistor R₂ alone gives the least.
+si13.36|R2|This is the definition used until 1979. The present one uses green light of 540 × 10¹² Hz.
+si13.37|A2|d = −i − 3j + 5k, and F·d = −4 + 9 + 10 = 15.
+si13.38|A1|a = (7 − 2) ÷ 10 = 0.5 m/s², and F = 5 × 0.5 = 2.5 N.
+si13.40|R1|Changing electric and magnetic fields carry each other forward, so light crosses empty space.
+si13.41|C2|Endothermic: the solution takes heat from itself and cools. Left in the room, it then warms up again to room temperature. The key marked the graph that stays cold.
+si13.42|R2|Carbon dioxide dissolves well in water under pressure and hydrogen hardly at all.
+si13.43|R1|C₁ to C₄ are gases, C₅ to C₁₇ liquids, and the higher ones waxy solids.
+si13.44|R1|Diethyl ether and methyl propyl ether are metamers: the same group stands between different alkyl parts.
+si13.45|R2|Transition metals have several oxidation states, so a compound can have a ratio that is not whole, such as Fe₀.₉₄O.
+si13.46|R1|Their shells are full, so as elements they stand alone as single atoms with oxidation number 0.
+si13.47|C2|A solid separates when the product of the ion concentrations passes its Ksp. Mg(OH)₂ has a much smaller Ksp than Ca(OH)₂, so it comes out first.
+si13.48|C2|With a catalyst such as FeBr₃ the bromine enters the ring. The CH₃ group directs it to the ortho and para places.
+si13.49|A3|hc/λ = 5.42 × 10⁻¹⁹ J is the energy needed from n = 2, one-fourth of the full value. So from n = 1 it is 4 × 5.42 × 10⁻¹⁹ = 21.7 × 10⁻¹⁹ J.
+si13.50|R2|Hot KMnO₄ turns any side chain with a benzylic hydrogen into –COOH: benzoic acid.
+si13.51|A2|HI breaks the bond between oxygen and the CH₃ group, because the O–ring bond has some double-bond nature. Phenol and CH₃I are formed.
+si13.52|C2|Lithium has the smallest atoms and the strongest metallic bond of the group, so it is the hardest.
+si13.53|R1|Allotropes are different forms of one element. In diamond each carbon has four sp³ bonds, in graphite three sp² bonds.
+si13.54|R1|Borax is sodium tetraborate decahydrate. In Tibet it was known as tincal.
+si13.55|R1|The f-block elements are called inner transition elements.
+si13.56|C2|Ligands split the d-orbitals into two levels. Electrons jump between them by absorbing part of the visible light.
+si13.57|R1|One s and two p orbitals give three sp² orbitals. The p orbital left over makes the π bond.
+si13.59|R1|For chlorine it is 349 kJ/mol, the highest of all elements.
+si13.60|C1|The power of the concentration in the rate law is 1.
+si13.61|C2|More shared pairs pull the atoms closer: C–C 154 pm, C=C 134 pm, C≡C 120 pm.
+si13.62|R2|Barium has a density of about 3.6 g/cm³. Lithium, 0.53, is the lightest metal.
+si13.63|R1|The same atoms are joined or arranged differently, so the structural formulas differ.
+si13.64|A2|Rate = k[A]²[B]. If [A] is three times larger, the rate is 3² = 9 times larger.
+si13.65|R2|Menadione is vitamin K₃. The two C=O groups in one ring make it a quinone.
+si13.67|A3|CO₂: 2.2/44 = 0.05 mol C. N: 0.01 mol. S: 0.03 mol. So C : N : S = 5 : 1 : 3.
+si13.68|C1|Le Chatelier’s principle: the system moves so as to reduce each of these changes. A catalyst does not shift it.
+si13.69|A2|By the n + l rule: 3d has 5, 4s has 4, 3p has 4 and 3s has 3.
+si13.70|A2|Take 16 g of each: 1 mol CH₄ and 8 mol H₂. The hydrogen gives 8/9 of the pressure. The key said 1/9, which is the share of methane.
+si13.71|C3|P turns nitrate into nitrogen: a reduction by anaerobic bacteria. Q is fixation by bacteria in root nodules. Nitrifying bacteria, named in the row of the key, do not fix nitrogen.
+si13.72|R1|The gene is put into a plasmid, and E. coli then makes human insulin (since 1982).
+si13.73|C2|Leaves make sugar, so they are the concentrated bulb Y, and roots are Z. The solution flows from Y to Z through W, the phloem; water comes back through X, the xylem.
+si13.74|R1|Plants, animals and fungi all came from protists. The key named algae, but these gave rise only to plants.
+si13.75|R1|The hepatic portal vein brings blood from the gut to the liver first.
+si13.76|R1|Incisors bite and canines tear. Premolars and molars grind.
+si13.77|R1|The order in a reflex is receptor, sensory neuron, inter neuron, motor neuron, effector.
+si13.78|R1|X is the ureter. All glucose is taken back in the proximal tubule, so urine of a healthy person has none.
+si13.79|C1|Gametes of two parents fuse, so it is sexual and the young differ from each other.
+si13.80|R1|Amphibians have a moist, naked skin, and mammals have hair.
+si13.81|R1|Salivary and pancreatic amylase break starch down to maltose.
+si13.82|R1|It had feathers and wings like a bird, but teeth, claws and a long bony tail like a reptile.
+si13.83|R3|Succinyl CoA gives its energy to GDP + Pi (or ADP), and succinate is left.
+si13.84|C2|The quadriceps in front of the thigh contracts and pulls the leg forward, while the hamstrings relax.
+si13.85|R1|Virchow said that cells come only from cells. The fluid mosaic model is by Singer and Nicolson (1972).
+si13.86|R1|This is why starfish are placed among the Bilateria.
+si13.87|R2|Acacia nilotica is the kikar, a source of gum arabic.
+si13.88|A3|A free assortment would give 1 : 1 : 1 : 1. Here 46 of 55 plants are like the parents, so the genes are linked and only a few crossed over.
+si13.89|R1|One stands behind each finger and the thumb. The wrist has 8 carpals.
+si13.90|C1|Plant and fungal cells are eukaryotic and also have a wall, so the wall does not tell the two kinds apart.
+si13.91|R1|Apoenzyme + cofactor = holoenzyme, the active form.
+si13.93|R1|Its single vein carries blood with oxygen to the fetus, and two arteries carry waste back.
+si13.94|R3|The many stamens (A∞ or 10) are the mark of Mimosaceae. The flower is regular.
+si13.95|R1|It is the folding of one whole chain, as in myoglobin.
+si13.96|R1|The internal intercostals and the relaxed diaphragm make the chest smaller, and the air is pushed out.
+si13.97|C1|A gamete is haploid, so the diploid number is twice the number of chromosomes seen in the cell. The picture is not in our copy, so only the key can be given.
+si13.98|C3|A little inhibitor slows enzyme 2, which uses up X. Enzyme 1 goes on making X, so X collects. Our two copies marked two other options.
+si13.99|C2|Proteins of the dead plant are broken down and lose their amino groups as ammonia (deamination, ammonification), and nitrification makes nitrate. Fixation uses nitrogen of the air, not of dead material.
+si13.100|C1|Water goes from the side with more free water (left) to the side with more solute (right). The dissolved molecules cannot cross.
+ba13.1|R1|With “I”, older grammar uses “shall” for the plain future: I shall have to get up early.
+ba13.2|A1|A person who can neither play nor sing is hardly a musician: the sentence is ironic.
+ba13.3|A2|The subject, verb, “these” with a plural noun and the time phrase are all right, so nothing needs a change.
+ba13.4|R1|“Too” means also or more than enough. The preposition of direction is “to”: on my way to work.
+ba13.5|R1|To grieve is to feel deep sorrow, and to rejoice is to feel great joy.
+ba13.6|R1|To blaze is to burn strongly; to quench is to put a fire out.
+ba13.7|R1|Someone gentle is mild and calm. Rough and heartless are opposites.
+ba13.8|R1|To squash is to crush by pressing, much like squeeze.
+ba13.9|C2|The writer says that values make “the good personal life”, and that people differ on their nature and importance.
+ba13.10|R1|The passage says science has nothing to do with values “save those of truth and accuracy”.
+ba13.11|A2|a = F/3m for both blocks. X must push Y with 2m × F/3m = 2F/3, and Y pushes back on X with the same force.
+ba13.12|A2|Momentum before is 6 × 4 = 24. After: 2 × 8 + 4v = 24, so v = 2 m/s.
+ba13.13|A2|The lost volts are 80 − 75 = 5 V, and I = 5 ÷ 0.04 = 125 A.
+ba13.14|C2|The object stands inside the focal length (10 cm < 20 cm). A converging lens then works as a magnifying glass: virtual, erect and larger.
+ba13.15|A1|α = (10 − 5) ÷ 5 = 1 rad/s². The radius is not needed for the angular acceleration.
+ba13.16|A2|W = Fd cos θ = 210 × 3 × cos 30° = 630 × √3/2 = 315√3 J, about 546 J.
+ba13.17|A1|2 × 8 + 4 × 2 = 24 = 6v, so v = 4 m s⁻¹.
+ba13.18|A2|The range is greatest at 45°: R = v²/g = 160² ÷ 10 = 2560 m.
+ba13.19|A2|The distance from the centre becomes 1.02R, so the force is W ÷ 1.02² = 0.96 W.
+ba13.20|A2|v²/(rg) = 650² ÷ (80 000 × 9.8) = 0.54.
+ba13.21|C2|At constant volume a gas does no work, so all the heat goes to its internal energy: Qv = ΔU.
+ba13.22|A2|nλ is equal for the two: 2 × 600 = 3 × λ, so λ = 400 nm.
+ba13.23|A2|f is proportional to √g. For f to be 4 times larger, g must be 4² = 16 times larger.
+ba13.24|A2|The sound reaches the bottom in half the time, 1.15 s: 1490 × 1.15 ≈ 1700 m.
+ba13.25|C2|The total energy does not change in the fall: mgh = 40 × 10 × 5 = 2000 J, also at 2 m.
+ba13.26|R2|All three happen: the photoelectric effect at low, Compton scattering at middle and pair production at high energy (above 1.02 MeV).
+ba13.27|C2|Adiabatic means Q = 0. So the internal energy can rise only if work is done on the system.
+ba13.28|A1|Heat = power × time = 2000 × 600 s = 1.2 × 10⁶ J, which is 12 × 10⁵ J.
+ba13.29|R1|Z = 19 protons and A = 19 + 20 = 39: potassium-39.
+ba13.30|R1|m = size of the image ÷ size of the object. It also equals q/p.
+ba13.31|A2|75% of the normal ratio is left. One half-life would bring it down to 50%, so less time has passed (about 2,400 years).
+ba13.32|C1|When an electron falls to a lower level it gives out a photon. It absorbs one only when it rises.
+ba13.33|C1|One kelvin and one Celsius degree are equal in size, so a change has the same number on both scales.
+ba13.34|R1|In normal adjustment this length is f₀ + fₑ.
+ba13.35|C3|P = V²/R. Both resistors in parallel give the most heat; the larger resistor R₂ alone gives the least.
+ba13.36|R2|This is the definition used until 1979. The present one uses green light of 540 × 10¹² Hz.
+ba13.37|A2|d = −i − 3j + 5k, and F·d = −4 + 9 + 10 = 15.
+ba13.38|A1|a = (7 − 2) ÷ 10 = 0.5 m/s², and F = 5 × 0.5 = 2.5 N.
+ba13.40|R1|Changing electric and magnetic fields carry each other forward, so light crosses empty space.
+ba13.41|C2|Endothermic: the solution takes heat from itself and cools. Left in the room, it then warms up again to room temperature. The key marked the graph that stays cold.
+ba13.42|R2|Carbon dioxide dissolves well in water under pressure and hydrogen hardly at all.
+ba13.43|R1|C₁ to C₄ are gases, C₅ to C₁₇ liquids, and the higher ones waxy solids.
+ba13.44|R1|Diethyl ether and methyl propyl ether are metamers: the same group stands between different alkyl parts.
+ba13.45|R2|Transition metals have several oxidation states, so a compound can have a ratio that is not whole, such as Fe₀.₉₄O.
+ba13.46|R1|Their shells are full, so as elements they stand alone as single atoms with oxidation number 0.
+ba13.47|C2|A solid separates when the product of the ion concentrations passes its Ksp. Mg(OH)₂ has a much smaller Ksp than Ca(OH)₂, so it comes out first.
+ba13.48|C2|With a catalyst such as FeBr₃ the bromine enters the ring. The CH₃ group directs it to the ortho and para places.
+ba13.49|A3|hc/λ = 5.42 × 10⁻¹⁹ J is the energy needed from n = 2, one-fourth of the full value. So from n = 1 it is 4 × 5.42 × 10⁻¹⁹ = 21.7 × 10⁻¹⁹ J.
+ba13.50|R2|Hot KMnO₄ turns any side chain with a benzylic hydrogen into –COOH: benzoic acid.
+ba13.51|A2|HI breaks the bond between oxygen and the CH₃ group, because the O–ring bond has some double-bond nature. Phenol and CH₃I are formed.
+ba13.52|C2|Lithium has the smallest atoms and the strongest metallic bond of the group, so it is the hardest.
+ba13.53|R1|Allotropes are different forms of one element. In diamond each carbon has four sp³ bonds, in graphite three sp² bonds.
+ba13.54|R1|Borax is sodium tetraborate decahydrate. In Tibet it was known as tincal.
+ba13.55|R1|The f-block elements are called inner transition elements.
+ba13.56|C2|Ligands split the d-orbitals into two levels. Electrons jump between them by absorbing part of the visible light.
+ba13.57|R1|One s and two p orbitals give three sp² orbitals. The p orbital left over makes the π bond.
+ba13.59|R1|For chlorine it is 349 kJ/mol, the highest of all elements.
+ba13.60|C1|The power of the concentration in the rate law is 1.
+ba13.61|C2|More shared pairs pull the atoms closer: C–C 154 pm, C=C 134 pm, C≡C 120 pm.
+ba13.62|R2|Barium has a density of about 3.6 g/cm³. Lithium, 0.53, is the lightest metal.
+ba13.63|R1|The same atoms are joined or arranged differently, so the structural formulas differ.
+ba13.64|A2|Rate = k[A]²[B]. If [A] is three times larger, the rate is 3² = 9 times larger.
+ba13.65|R2|Menadione is vitamin K₃. The two C=O groups in one ring make it a quinone.
+ba13.67|A3|CO₂: 2.2/44 = 0.05 mol C. N: 0.01 mol. S: 0.03 mol. So C : N : S = 5 : 1 : 3.
+ba13.68|C1|Le Chatelier’s principle: the system moves so as to reduce each of these changes. A catalyst does not shift it.
+ba13.69|A2|By the n + l rule: 3d has 5, 4s has 4, 3p has 4 and 3s has 3.
+ba13.70|A2|Take 16 g of each: 1 mol CH₄ and 8 mol H₂. The hydrogen gives 8/9 of the pressure. The key said 1/9, which is the share of methane.
+ba13.71|C3|P turns nitrate into nitrogen: a reduction by anaerobic bacteria. Q is fixation by bacteria in root nodules. Nitrifying bacteria, named in the row of the key, do not fix nitrogen.
+ba13.72|R1|The gene is put into a plasmid, and E. coli then makes human insulin (since 1982).
+ba13.73|C2|Leaves make sugar, so they are the concentrated bulb Y, and roots are Z. The solution flows from Y to Z through W, the phloem; water comes back through X, the xylem.
+ba13.74|R1|Plants, animals and fungi all came from protists. The key named algae, but these gave rise only to plants.
+ba13.75|R1|The hepatic portal vein brings blood from the gut to the liver first.
+ba13.76|R1|Incisors bite and canines tear. Premolars and molars grind.
+ba13.77|R1|The order in a reflex is receptor, sensory neuron, inter neuron, motor neuron, effector.
+ba13.78|R1|X is the ureter. All glucose is taken back in the proximal tubule, so urine of a healthy person has none.
+ba13.79|C1|Gametes of two parents fuse, so it is sexual and the young differ from each other.
+ba13.80|R1|Amphibians have a moist, naked skin, and mammals have hair.
+ba13.81|R1|Salivary and pancreatic amylase break starch down to maltose.
+ba13.82|R1|It had feathers and wings like a bird, but teeth, claws and a long bony tail like a reptile.
+ba13.83|R3|Succinyl CoA gives its energy to GDP + Pi (or ADP), and succinate is left.
+ba13.84|C2|The quadriceps in front of the thigh contracts and pulls the leg forward, while the hamstrings relax.
+ba13.85|R1|Virchow said that cells come only from cells. The fluid mosaic model is by Singer and Nicolson (1972).
+ba13.86|R1|This is why starfish are placed among the Bilateria.
+ba13.87|R2|Acacia nilotica is the kikar, a source of gum arabic.
+ba13.88|A3|A free assortment would give 1 : 1 : 1 : 1. Here 46 of 55 plants are like the parents, so the genes are linked and only a few crossed over.
+ba13.89|R1|One stands behind each finger and the thumb. The wrist has 8 carpals.
+ba13.90|C1|Plant and fungal cells are eukaryotic and also have a wall, so the wall does not tell the two kinds apart.
+ba13.91|R1|Apoenzyme + cofactor = holoenzyme, the active form.
+ba13.93|R1|Its single vein carries blood with oxygen to the fetus, and two arteries carry waste back.
+ba13.94|R3|The many stamens (A∞ or 10) are the mark of Mimosaceae. The flower is regular.
+ba13.95|R1|It is the folding of one whole chain, as in myoglobin.
+ba13.96|R1|The internal intercostals and the relaxed diaphragm make the chest smaller, and the air is pushed out.
+ba13.97|C1|A gamete is haploid, so the diploid number is twice the number of chromosomes seen in the cell. The picture is not in our copy, so only the key can be given.
+ba13.98|C3|A little inhibitor slows enzyme 2, which uses up X. Enzyme 1 goes on making X, so X collects. Our two copies marked two other options.
+ba13.99|C2|Proteins of the dead plant are broken down and lose their amino groups as ammonia (deamination, ammonification), and nitrification makes nitrate. Fixation uses nitrogen of the air, not of dead material.
+ba13.100|C1|Water goes from the side with more free water (left) to the side with more solute (right). The dissolved molecules cannot cross.

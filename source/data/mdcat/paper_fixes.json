@@ -7642,5 +7642,1729 @@
   "191": {
    "q": "Providing heat to the following reaction causes it to shift to the right: CO2(g) + 2H2O(g) ⇌ CH4(g) + 2O2(g). The reaction can therefore be described as:"
   }
+ },
+ "sindh-2013": {
+  "1": {
+   "q": "I ______ have to get up early tomorrow morning."
+  },
+  "3": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: The secretary must type these letters before lunch.",
+   "o": [
+    "The",
+    "must",
+    "these letters",
+    "lunch",
+    "No error"
+   ]
+  },
+  "4": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: I go by the post office every morning on my way too work."
+  },
+  "5": {
+   "q": "Choose the word that is most nearly opposite in meaning to the word in capital letters. GRIEVE:"
+  },
+  "6": {
+   "q": "Choose the word that is most nearly opposite in meaning to the word in capital letters. BLAZE:"
+  },
+  "7": {
+   "q": "Choose the word most similar in meaning to the word in capital letters. GENTLE:"
+  },
+  "8": {
+   "q": "Choose the word most similar in meaning to the word in capital letters. SQUASH:"
+  },
+  "9": {
+   "q": "Read the passage and answer the question. However, it must be recognized that science has its limitations. Its methods apply only to those things which can be observed, measured, and treated mathematically. It has nothing to do with values - save those of truth and accuracy. It has nothing to do with happiness, goodness, beauty, courage, adventure, justice, altruism, friendship, love of family, love of country. Yet all these values enter into a man's conception of what is the good personal life within a good society. It is possible for honest and intelligent men to differ profoundly on the nature of these values and their respective degrees of importance. Hence the contrast between the modern world's command of material things and its tragic failure to organize a harmonious world society. It can be inferred from the passage that the author thinks:",
+   "o": [
+    "science to be the necessary element of life",
+    "science brings happiness, goodness, beauty, adventure, justice, altruism, friendship, love and love of country to a man's life",
+    "science has successfully brought a balance between world's command of material things and a harmonious world society",
+    "a good personal life can be achieved by recognizing the nature of values and their degree of importance",
+    "the limitations of science are negligible"
+   ]
+  },
+  "10": {
+   "q": "Read the passage and answer the question. However, it must be recognized that science has its limitations. Its methods apply only to those things which can be observed, measured, and treated mathematically. It has nothing to do with values - save those of truth and accuracy. It has nothing to do with happiness, goodness, beauty, courage, adventure, justice, altruism, friendship, love of family, love of country. Yet all these values enter into a man's conception of what is the good personal life within a good society. It is possible for honest and intelligent men to differ profoundly on the nature of these values and their respective degrees of importance. Hence the contrast between the modern world's command of material things and its tragic failure to organize a harmonious world society. According to the paragraph science applies certain values. Which of the following describes these values?",
+   "o": [
+    "truth and justice",
+    "love of country and accuracy",
+    "truth and accuracy",
+    "justice and accuracy",
+    "truth and love of country"
+   ]
+  },
+  "11": {
+   "o": [
+    "0",
+    "F/3",
+    "F/2",
+    "2F/3",
+    "F"
+   ]
+  },
+  "12": {
+   "q": "A box of mass m = 6 kg slides with speed v = 4 m/s across a frictionless floor. It suddenly explodes into two pieces. One piece, with mass m1 = 2 kg moves in the same direction with speed V1 = 8 m/s. Find the velocity of the second piece.",
+   "o": [
+    "2 m/s",
+    "4 m/s",
+    "8 m/s",
+    "9 m/s",
+    "11 m/s"
+   ]
+  },
+  "13": {
+   "q": "A generator of e.m.f. 80 V has an internal resistance of 0.04 Ω. If its terminal voltage is 75 V, determine the current."
+  },
+  "15": {
+   "q": "A rotating wheel of radius 0.5 m has an angular velocity of 5 rad/s at some instant and 10 rad/s after 5 s. Find the angular acceleration of a point on its rim.",
+   "o": [
+    "1 rad/s²",
+    "3 rad/s²",
+    "5 rad/s²",
+    "7 rad/s²",
+    "9 rad/s²"
+   ]
+  },
+  "16": {
+   "q": "A block of mass 50 kg is pulled on a frictionless floor by a force of 210 N directed at 30° to the horizontal. If the block moves 3.0 m, what is the work done on it by the applied force?",
+   "o": [
+    "115√2 J",
+    "215√2 J",
+    "315√3 J",
+    "415√2 J",
+    "515√3 J"
+   ]
+  },
+  "17": {
+   "q": "A ball of mass 2 kg travelling at 8 ms⁻¹ strikes a ball of mass 4 kg travelling at 2 ms⁻¹. Both balls are moving along the same straight line as shown. After collision, both balls move at the same velocity v. What is the magnitude of the velocity v?",
+   "o": [
+    "4 ms⁻¹",
+    "5 ms⁻¹",
+    "6 ms⁻¹",
+    "8 ms⁻¹",
+    "10 ms⁻¹"
+   ]
+  },
+  "18": {
+   "q": "A shot leaves a gun at the rate of 160 m/s. Calculate the greatest distance to which it could be projected. (Take g = 10 m/s²)"
+  },
+  "19": {
+   "q": "On the ground, the gravitational force on a satellite is W. What is the gravitational force on the satellite when at a height R/50, where R is the radius of the Earth?",
+   "o": [
+    "1.04 W",
+    "1.02 W",
+    "0.98 W",
+    "0.96 W",
+    "2.13 W"
+   ]
+  },
+  "20": {
+   "q": "When the aircraft Concorde is moving in a horizontal plane at a constant speed of 650 ms⁻¹, its turning circle has a radius of 80 km. What is the ratio of the centripetal force to the weight of the aircraft? (g = 9.8 m/s²)",
+   "o": [
+    "8.3 x 10⁻⁴",
+    "0.54",
+    "1.9",
+    "52",
+    "540"
+   ]
+  },
+  "22": {
+   "o": [
+    "300 nm",
+    "400 nm",
+    "600 nm",
+    "900 nm",
+    "950 nm"
+   ]
+  },
+  "23": {
+   "q": "If the frequency of a pendulum is four times greater on an unknown planet than it is on earth then the gravitational constant (g) on that planet is:"
+  },
+  "24": {
+   "q": "A submarine sends out a sonar signal (sound wave) in a direction directly downward. It takes 2.3 s for the sound wave to travel from the submarine to the ocean bottom and back to the submarine. How high (approx.) above the ocean bottom is the submarine? (The speed of sound in water is 1,490 m/s.)"
+  },
+  "25": {
+   "q": "A 40 kg block is resting at a height of 5 m off the ground. If the block is released and falls to the ground, what is its total energy at a height of 2 m? (g = 10 m/s²)",
+   "o": [
+    "0J",
+    "400J",
+    "2 kJ",
+    "6 kJ",
+    "It cannot be determined from the information given"
+   ]
+  },
+  "27": {
+   "q": "The internal energy of an object increases in an adiabatic process. Which of the following must be true regarding this process?",
+   "o": [
+    "The kinetic energy of the system is changing",
+    "The potential energy of the system is changing",
+    "Work is done on the system",
+    "Heat flows into the system",
+    "No work is done on the system"
+   ]
+  },
+  "29": {
+   "q": "A nucleus consists of 19 protons and 20 neutrons. The conventional symbol of this nucleus is:",
+   "o": [
+    "₁₁Na¹²",
+    "₁₉K¹⁹",
+    "₁₉K³⁹",
+    "₁₀K²⁰"
+   ]
+  },
+  "30": {
+   "q": "The linear magnification produced by a lens is defined as the ratio of the: I. Size of the image to the size of object II. Size of the lens to the size of object III. Size of the lens to the size of the image",
+   "o": [
+    "I only",
+    "II only",
+    "III only",
+    "II and III only",
+    "I, II and III"
+   ]
+  },
+  "32": {
+   "o": [
+    "Energy levels of the electrons are stable and discrete.",
+    "An electron emits or absorbs radiation only when making a transition from one energy level to another.",
+    "To jump from a lower energy to a higher energy, an electron must absorb a photon of precisely the right frequency such that the photon's energy equals the energy difference between the two orbits.",
+    "To jump from a higher energy to a lower energy, an electron absorbs a photon of a frequency such that photon's energy is exactly the energy difference between the two orbits.",
+    "None of the above"
+   ]
+  },
+  "33": {
+   "q": "The temperature of a body at 100 °C is increased by Δθ as measured on the Celsius scale. How is this temperature change expressed on the Kelvin scale?",
+   "o": [
+    "Δθ + 373",
+    "Δθ + 273",
+    "Δθ + 100",
+    "Δθ",
+    "Δθ +212"
+   ]
+  },
+  "35": {
+   "q": "[Circuit: an AC source joined to R₁ and R₂ in parallel, with switch S₁ in series with R₁ and switch S₂ in series with R₂.] An electric heater can be represented as two resistors of resistances R₁ and R₂ and two switches S₁ and S₂. The resistance R₂ is greater than that of R₁. Which switches must be closed so that the heater produces the maximum possible power and minimum non-zero power?",
+   "o": [
+    "Maximum: S₁ and S₂, Minimum: S₂",
+    "Maximum: S₁ and S₂, Minimum: S₁",
+    "Maximum: S₁, Minimum: S₂",
+    "Maximum: S₂, Minimum: S₁",
+    "Maximum: S₁, Minimum: S₁"
+   ]
+  },
+  "37": {
+   "q": "The work done in moving an object along a straight line from (3, 2, -1) to (2, -1, 4) in a force field which is given by F = 4i - 3j + 2k, is:"
+  },
+  "38": {
+   "q": "A constant force acting on a body of mass 5 kg changes its speed from 2 m/s to 7 m/s in 10 s, the direction of motion of the body remains unchanged. Find the magnitude of the force, (Take g = 10 m/s²)",
+   "o": [
+    "0.5 N",
+    "1.5 N",
+    "2.5 N",
+    "3.5 N",
+    "4.5 N"
+   ]
+  },
+  "39": {
+   "q": "What force should be applied on a 10 kg body so that it moves down in vacuum with an acceleration of 3 m/s²? (Take g=9.8 m/s²)"
+  },
+  "41": {
+   "o": [
+    "[Graph: temperature rises above room temperature, then returns to room temperature]",
+    "[Graph: temperature falls below room temperature, then returns to room temperature]",
+    "[Graph: temperature falls below room temperature and remains below room temperature]",
+    "[Graph: temperature rises from below room temperature to above room temperature and remains above it]"
+   ]
+  },
+  "42": {
+   "q": "From a mixture of CO₂ and H₂ gases, CO₂ can be separated by passing the mixture through:"
+  },
+  "44": {
+   "q": "Which type of isomerism depends on distribution of carbon atoms on each side of functional group?"
+  },
+  "46": {
+   "q": "Which statement is correct about noble gases?",
+   "o": [
+    "Their oxidation state is zero",
+    "They react easily with alkali metals",
+    "They exist in form of molecules",
+    "They are also known as halogens",
+    "None of the above"
+   ]
+  },
+  "47": {
+   "q": "Magnesium oxide is used in the making of the lining of blast furnaces. It is extracted from sea water as follows. Aqueous calcium hydroxide is added to sea water: Ca(OH)₂(aq) + MgCl₂(aq) → Mg(OH)₂(s) + CaCl₂(aq). The magnesium hydroxide is then filtered off and roasted. Which of the following comparisons between calcium and magnesium explains why magnesium hydroxide forms?",
+   "o": [
+    "Magnesium is less electropositive than calcium.",
+    "Magnesium is lower than calcium in the reactivity series.",
+    "The enthalpy change of hydration for Mg²⁺ is less exothermic than for Ca²⁺.",
+    "The solubility product for Mg(OH)₂ is lower than that for Ca(OH)₂.",
+    "The magnitude of the lattice energy of Mg(OH)₂ is less than that of Ca(OH)₂."
+   ]
+  },
+  "48": {
+   "o": [
+    "[Diagram: benzyl bromide (CH₂Br) + 2-bromotoluene (CH₃ and Br ortho)]",
+    "[Diagram: benzyl bromide (CH₂Br) + methylbenzene (CH₃ only)]",
+    "[Diagram: 2-bromotoluene (CH₃ and Br ortho) + 3-bromotoluene (CH₃ and Br meta)]",
+    "[Diagram: 2-bromotoluene (CH₃ and Br ortho) + 4-bromotoluene (CH₃ and Br para)]",
+    "[Diagram: 3-bromotoluene (CH₃ and Br meta) + 4-bromotoluene (CH₃ and Br para)]"
+   ]
+  },
+  "49": {
+   "q": "The series limit for the Balmer series of hydrogen spectrum occurs at 3664Å. Calculate Ionization energy of hydrogen atom."
+  },
+  "50": {
+   "o": [
+    "[Diagram: phenol — benzene ring with OH]",
+    "[Diagram: benzyl alcohol — benzene ring with CH₂OH]",
+    "[Diagram: benzene ring with CH₂OH and OH (ortho)]",
+    "[Diagram: benzaldehyde — benzene ring with CHO]",
+    "[Diagram: benzoic acid — benzene ring with COOH]"
+   ]
+  },
+  "51": {
+   "q": "Anisole (methoxybenzene) reacts with HI: C₆H₅–OCH₃ + HI → A + B. A and B are:",
+   "o": [
+    "Iodobenzene and CH₃OH",
+    "Phenol and CH₃I",
+    "Benzene and CH₃I",
+    "Iodobenzene and CH₄"
+   ]
+  },
+  "54": {
+   "q": "Borax exists in nature as:",
+   "o": [
+    "Na₂B₄O₇. 10H₂O",
+    "Na₂B₄O₇.7H₂O",
+    "Na₂B₄O₇. 5 H₂O",
+    "Na₂B₄O₇. 3H₂O",
+    "Na₂B₄O₇. H₂O"
+   ]
+  },
+  "56": {
+   "o": [
+    "Their bond energy is low",
+    "they easily absorb energy",
+    "splitting of the five degenerate d-orbitals take place",
+    "d-orbitals are very close to p-orbitals",
+    "degenerate p-orbitals are present"
+   ]
+  },
+  "57": {
+   "o": [
+    "hybridization occurs between the s-orbital and one p orbital",
+    "hybridization occurs between the s-orbital and two p- orbitals",
+    "hybridization occurs between the s-orbital and three p orbitals",
+    "no hybridization occurs between the s-and p-orbitals",
+    "hybridization occurs between two s-orbitals and one p orbital"
+   ]
+  },
+  "58": {
+   "q": "The radius of the second orbit of the hydrogen atom calculated from Bohr's model is:",
+   "o": [
+    "0.529 Å",
+    "4.8 Å",
+    "2.41 Å",
+    "3.4 Å",
+    "1 Å"
+   ]
+  },
+  "59": {
+   "o": [
+    "Ionisation Energy",
+    "Electron Affinity",
+    "Electronegativity",
+    "Atomic Radius",
+    "Atomisation Energy"
+   ]
+  },
+  "60": {
+   "q": "Rate = k[N₂O₅]. This is a reaction of:"
+  },
+  "61": {
+   "q": "Which one of the following molecules has the shortest distance between its carbon atoms?",
+   "o": [
+    "CH₃–CH₃",
+    "CH₂=CH₂",
+    "CH≡CH",
+    "CH₃–CH₂–CH₃",
+    "CH₂=CH–CH₃"
+   ]
+  },
+  "62": {
+   "q": "The most dense element is:"
+  },
+  "63": {
+   "o": [
+    "Physical properties",
+    "Molecular Formula",
+    "Structural Formula",
+    "Chemical properties",
+    "Both B and C"
+   ]
+  },
+  "64": {
+   "q": "For a reaction 2A + B → C + D the active mass of B is kept constant and that of A is tripled. It is observed that the rate of reaction",
+   "o": [
+    "decreases three times",
+    "decreases nine times",
+    "increases six times",
+    "increases nine times"
+   ]
+  },
+  "65": {
+   "q": "Given below is a structure of: [Diagram: a benzene ring joined to a second ring that has two C=O groups and one CH₃ group]"
+  },
+  "66": {
+   "q": "In the final answer of the expression: - (29 - 20.2) (1.79 x 10⁵) / 1.37 the number of significant figures is:"
+  },
+  "67": {
+   "q": "If we take 2.2 grams of CO₂, 6.02 x 10²¹ atoms of nitrogen and 0.03 gram atoms of sulphur, then the molar ratio of C, N and S atoms will be:"
+  },
+  "69": {
+   "o": [
+    "n = 3, l = 2, m = 0, S = +1/2",
+    "n = 4, l = 0, m = 0, S = -1/2",
+    "n = 3, l = 1, m = 1, S = -1/2",
+    "n = 3, l = 0, m = 0, s = -1/2"
+   ]
+  },
+  "70": {
+   "q": "Equal weights of methane and hydrogen are mixed in an empty container at 25°C. The fraction of total pressure exerted by hydrogen is:",
+   "o": [
+    "1/2",
+    "8/9",
+    "1/9",
+    "16/17"
+   ]
+  },
+  "71": {
+   "q": "[Diagram: simplified nitrogen cycle with nitrate, legume, ammonia, nitrogen and nitrogen in primary consumers linked by arrows labelled P (nitrate to nitrogen), Q (nitrogen to legume), R (legume to ammonia) and S (nitrogen in primary consumers to ammonia).] The diagram shows a simplified nitrogen cycle. Which row shows the correct labels for P, Q, R and S?",
+   "o": [
+    "P: Denitrification by anaerobic bacteria; Q: Nitrogen fixation by nitrifying bacteria; R: Decay of leaf tissue by saprotrophic fungi; S: Ammonification by saprotrophic fungi",
+    "P: Lightning action on soil nitrates; Q: Nitrogen fixation by nitrogen fixing bacteria; R: Decomposition using nitrogenase enzyme; S: Decomposition by root nodule bacteria",
+    "P: Nitrification by anaerobic bacteria; Q: Nitrification using nitrogenase enzyme; R: Decay of leaf tissue by saprotrophic fungi; S: Assimilation of organic nitrogen",
+    "P: Reduction by anaerobic bacteria; Q: Nitrogen fixation by root nodule bacteria; R: Decomposition of organic nitrogen; S: Decay of urea by saprotrophic bacteria"
+   ]
+  },
+  "72": {
+   "q": "In the commercial manufacture of insulin, a human gene is inserted into which of these?"
+  },
+  "73": {
+   "o": [
+    "Phloem: W; Xylem: X; Roots: Y; Leaves: Z; Direction: From z to y",
+    "Phloem: W; Xylem: X; Roots: Z; Leaves: Y; Direction: From y to z",
+    "Phloem: W; Xylem: W; Roots: Y; Leaves: Z; Direction: From y to z",
+    "Phloem: w; Xylem: w; Roots: Z; Leaves: Y; Direction: From z to y"
+   ]
+  },
+  "75": {
+   "o": [
+    "aorta",
+    "kidneys",
+    "liver",
+    "lungs",
+    "spleen"
+   ]
+  },
+  "76": {
+   "q": "The diagram shows the four types of human tooth. [Diagram: 1 incisor, 2 canine, 3 premolar, 4 molar] Which teeth are used for cutting rather than grinding food?"
+  },
+  "77": {
+   "o": [
+    "Inter neuron: to connect neurons within the central nervous system; Motor neuron: to conduct impulses to the effector from the central nervous system; Sensory neuron: To conduct impulses from the receptor to the central nervous system",
+    "Inter neuron: To conduct impulses to the effector; Motor neuron: To connect neurons within the central nervous system; Sensory neuron: To receive the stimulus",
+    "Inter neuron: To conduct impulses from the central nervous system to the effector; Motor neuron: To conduct impulses from the receptor to the central nervous system; Sensory neuron: To connect neurons within the central nervous system",
+    "Inter neuron: To conduct impulses from the receptor to the central nervous system; Motor neuron: To conduct impulses from the receptor to the central nervous system; Sensory neuron: To conduct impulses to the effector"
+   ]
+  },
+  "78": {
+   "q": "The diagram shows the human urinary system. [Diagram: kidneys, ureters, bladder; X marks the ureter] Which substance is not found in the liquid at X in a healthy person?"
+  },
+  "79": {
+   "q": "Male and female sea urchins release their sperm and eggs into the water where fertilization takes place. How can their reproduction be described?"
+  },
+  "81": {
+   "q": "The following reaction occurs in the human alimentary canal. starch —enzyme→ products. What is the enzyme and the product?",
+   "o": [
+    "Enzyme: acid; Product: glucose",
+    "Enzyme: alkali; Product: energy",
+    "Enzyme: amylase; Product: maltose",
+    "Enzyme: bile; Product: amino acid"
+   ]
+  },
+  "82": {
+   "q": "Archaeopteryx is a transitional stage between the members of which one of the following pairs?",
+   "o": [
+    "amphibian ... bird",
+    "fish ... amphibian",
+    "reptile ... mammal",
+    "reptile ... bird",
+    "mammal ... man"
+   ]
+  },
+  "84": {
+   "q": "When a physician elicits the knee-jerk reflex by tapping deep tendons in the knee, the normal response is for the lower leg to swing forward. When this happens:",
+   "o": [
+    "Muscles in the front of the thigh are contracting and muscles in the back of the thigh are relaxing",
+    "Muscles in the front of the lower leg are contracting and muscles in the back of the lower leg are relaxing",
+    "Muscles in the back of the thigh are contracting and muscles in the front of the thigh are relaxing",
+    "Muscles in the back of the lower leg are contracting and muscles in the front of the lower leg are relaxing",
+    "None of the above"
+   ]
+  },
+  "85": {
+   "q": "Of the following, which is the incorrectly paired one?",
+   "o": [
+    "Robert Hooke ... cell wall",
+    "Schleiden and Schwann ... cell theory",
+    "Robert Brown ... nucleus",
+    "Watson and Crick ... DNA model",
+    "Virchow ... mosaic model of plasma membrane"
+   ]
+  },
+  "86": {
+   "o": [
+    "Ctenophora",
+    "Coelenterata",
+    "Echinodermata",
+    "Sipunculoidea"
+   ]
+  },
+  "87": {
+   "o": [
+    "Acacia nilotica",
+    "Mimosa pudica",
+    "Acacia catechu",
+    "Prosopis glandulosa",
+    "Albizia lebbeck"
+   ]
+  },
+  "88": {
+   "q": "A pure-breeding plant with the dominant phenotype of character P and the recessive phenotype of character Q was crossed with another pure-breeding plant with the recessive phenotype of character P and the dominant phenotype of Q. The offspring of this cross were crossed with a double homozygous recessive for P and Q and the following results obtained: 22 were phenotypically dominant for P and recessive for Q. 5 were phenotypically dominant for both P and Q. 4 were phenotypically recessive for both P and Q. 24 were phenotypically recessive for P and dominant for Q. Which one of the following types of inheritance is illustrated by these results?",
+   "o": [
+    "gene linkage of P and Q",
+    "independent segregation of P and Q",
+    "Mendelian dihybrid inheritance",
+    "multiple alleles",
+    "polygenic inheritance"
+   ]
+  },
+  "90": {
+   "q": "Which of the following is NOT a difference that would allow one to distinguish between a prokaryotic and a eukaryotic cell? I. Presence or absence of the nucleus II. Presence or absence of the cell wall III. Membrane-bound versus no membrane-bound organelles",
+   "o": [
+    "I only",
+    "II only",
+    "III only",
+    "I and II only",
+    "I, II and III"
+   ]
+  },
+  "91": {
+   "q": "Some enzymes require the presence of a nonprotein molecule to behave catalytically. An enzyme devoid of this molecule is called a(n)"
+  },
+  "93": {
+   "o": [
+    "The amniotic fluid",
+    "The amniotic sac",
+    "The lining of the uterus",
+    "The umbilical cord"
+   ]
+  },
+  "94": {
+   "q": "The floral formula of family Mimosaceae is:",
+   "o": [
+    "⊕, K₍₅₎, C₍₅₎, A₅, G₍₂₎",
+    "+, K₍₅₎, C₁₊₂₊₍₂₎, A₍₉₎₊₁, G₁",
+    "+, K₍₅₎ or ₅, C₅, A₁₀, G₁",
+    "⊕, K₍₅₎, C₅ or ₍₅₎, A∞ or ₁₀, G₁",
+    "None of the above"
+   ]
+  },
+  "96": {
+   "o": [
+    "Ribs: down and in; Diaphragm: downwards",
+    "Ribs: down and in; Diaphragm: upwards",
+    "Ribs: up and out; Diaphragm: downwards",
+    "Ribs: up and out; Diaphragm: upwards"
+   ]
+  },
+  "97": {
+   "q": "The diagram shows a cell of an organism formed by reduction division. [Diagram: cell with a nucleus containing chromosomes] What is the diploid number for this organism?"
+  },
+  "98": {
+   "q": "The diagram shows a metabolic pathway. Reactant —enzyme 1→ substance X —enzyme 2→ substance Y —enzyme 3→ end product. What would be the effect of adding a small amount of a non competitive inhibitor of enzyme 2?"
+  },
+  "99": {
+   "o": [
+    "I, II and III only",
+    "I, II and IV only",
+    "I, III and IV only",
+    "II, III and IV only"
+   ]
+  },
+  "100": {
+   "q": "The diagram represents two liquids, separated by a membrane through which osmosis can occur. [Diagram: left and right compartments separated by a membrane; key: small circle = molecule of water, large circle = molecule of dissolved substance] What movement of molecules will occur?"
+  }
+ },
+ "balochistan-2013": {
+  "3": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: The secretary must type these letters before lunch."
+  },
+  "4": {
+   "q": "Identify the word or phrase that needs to be changed for the sentence to be correct: I go by the post office every morning on my way too work."
+  },
+  "5": {
+   "q": "Choose the word that is most nearly opposite in meaning to the word in capital letters. GRIEVE:"
+  },
+  "6": {
+   "q": "Choose the word that is most nearly opposite in meaning to the word in capital letters. BLAZE:"
+  },
+  "7": {
+   "q": "Choose the word most similar in meaning to the word in capital letters. GENTLE:"
+  },
+  "8": {
+   "q": "Choose the word most similar in meaning to the word in capital letters. SQUASH:"
+  },
+  "9": {
+   "q": "Read the passage and answer the question. However, it must be recognized that science has its limitations. Its methods apply only to those things which can be observed, measured, and treated mathematically. It has nothing to do with values - save those of truth and accuracy. It has nothing to do with happiness, goodness, beauty, courage, adventure, justice, altruism, friendship, love of family, love of country. Yet all these values enter into a man's conception of what is the good personal life within a good society. It is possible for honest and intelligent men to differ profoundly on the nature of these values and their respective degrees of importance. Hence the contrast between the modern world's command of material things and its tragic failure to organize a harmonious world society. It can be inferred from the passage that the author thinks:",
+   "o": [
+    "science to be the necessary element of life",
+    "science brings happiness, goodness, beauty, adventure, justice, altruism, friendship, love and love of country to a man's life",
+    "science has successfully brought a balance between world's command of material things and a harmonious world society",
+    "a good personal life can be achieved by recognizing the nature of values and their degree of importance",
+    "the limitations of science are negligible"
+   ]
+  },
+  "10": {
+   "q": "Read the passage and answer the question. However, it must be recognized that science has its limitations. Its methods apply only to those things which can be observed, measured, and treated mathematically. It has nothing to do with values - save those of truth and accuracy. It has nothing to do with happiness, goodness, beauty, courage, adventure, justice, altruism, friendship, love of family, love of country. Yet all these values enter into a man's conception of what is the good personal life within a good society. It is possible for honest and intelligent men to differ profoundly on the nature of these values and their respective degrees of importance. Hence the contrast between the modern world's command of material things and its tragic failure to organize a harmonious world society. According to the paragraph science applies certain values. Which of the following describes these values?"
+  },
+  "11": {
+   "q": "[Diagram: a force F pushes block X (mass m) against block Y (mass 2m) on a smooth horizontal surface.] Two blocks, X and Y, of masses m and 2 m respectively, are accelerated along a smooth horizontal surface by a force F applied to block X, as shown in the diagram. What is the magnitude of the force exerted by block Y on block X during this acceleration?"
+  },
+  "15": {
+   "q": "A rotating wheel of radius 0.5 m has an angular velocity of 5 rad/s at some instant and 10 rad/s after 5 s. Find the angular acceleration of a point on its rim.",
+   "o": [
+    "1 rad/s²",
+    "3 rad/s²",
+    "5 rad/s²",
+    "7 rad/s²",
+    "9 rad/s²"
+   ]
+  },
+  "16": {
+   "q": "A block of mass 50 kg is pulled on a frictionless floor by a force of 210 N directed at 30° to the horizontal. If the block moves 3.0 m, what is the work done on it by the applied force?"
+  },
+  "17": {
+   "q": "A ball of mass 2 kg travelling at 8 ms⁻¹ strikes a ball of mass 4 kg travelling at 2 ms⁻¹. Both balls are moving along the same straight line as shown. After collision, both balls move at the same velocity v. What is the magnitude of the velocity v?"
+  },
+  "18": {
+   "q": "A shot leaves a gun at the rate of 160 m/s. Calculate the greatest distance to which it could be projected. (Take g = 10 m/s²)"
+  },
+  "19": {
+   "q": "On the ground, the gravitational force on a satellite is W. What is the gravitational force on the satellite when at a height R/50, where R is the radius of the Earth?",
+   "o": [
+    "1.04 W",
+    "1.02 W",
+    "0.98 W",
+    "0.96 W",
+    "2.13 W"
+   ]
+  },
+  "23": {
+   "q": "If the frequency of a pendulum is four times greater on an unknown planet than it is on earth then the gravitational constant (g) on that planet is:"
+  },
+  "24": {
+   "q": "A submarine sends out a sonar signal (sound wave) in a direction directly downward. It takes 2.3 s for the sound wave to travel from the submarine to the ocean bottom and back to the submarine. How high (approx.) above the ocean bottom is the submarine? (The speed of sound in water is 1,490 m/s.)"
+  },
+  "27": {
+   "q": "The internal energy of an object increases in an adiabatic process. Which of the following must be true regarding this process?",
+   "o": [
+    "The kinetic energy of the system is changing",
+    "The potential energy of the system is changing",
+    "Work is done on the system",
+    "Heat flows into the system",
+    "No work is done on the system"
+   ]
+  },
+  "29": {
+   "q": "A nucleus consists of 19 protons and 20 neutrons. The conventional symbol of this nucleus is:",
+   "o": [
+    "₁₁Na¹²",
+    "₁₉K¹⁹",
+    "₁₉K³⁹",
+    "₁₀K²⁰"
+   ]
+  },
+  "30": {
+   "q": "The linear magnification produced by a lens is defined as the ratio of the: I. Size of the image to the size of object II. Size of the lens to the size of object III. Size of the lens to the size of the image"
+  },
+  "31": {
+   "q": "The half life of C¹⁴ is approximately 5,730 years, while the half life of C¹² is essentially infinite. If the ratio of C¹⁴ to C¹² in a certain sample is 25% less than the normal ratio in nature, how old is the sample?",
+   "o": [
+    "Less than 5,730 years",
+    "Approximately 5,730 years",
+    "Significantly greater than 5,730 years, but less than 11,460 years",
+    "Approximately 11,460 years",
+    "Approximately 15,730 years"
+   ]
+  },
+  "32": {
+   "o": [
+    "Energy levels of the electrons are stable and discrete.",
+    "An electron emits or absorbs radiation only when making a transition from one energy level to another.",
+    "To jump from a lower energy to a higher energy, an electron must absorb a photon of precisely the right frequency such that the photon's energy equals the energy difference between the two orbits.",
+    "To jump from a higher energy to a lower energy, an electron absorbs a photon of a frequency such that photon's energy is exactly the energy difference between the two orbits.",
+    "None of the above"
+   ]
+  },
+  "35": {
+   "q": "[Circuit: an AC source joined to R₁ and R₂ in parallel, with switch S₁ in series with R₁ and switch S₂ in series with R₂.] An electric heater can be represented as two resistors of resistances R₁ and R₂ and two switches S₁ and S₂. The resistance R₂ is greater than that of R₁. Which switches must be closed so that the heater produces the maximum possible power and minimum non-zero power?"
+  },
+  "42": {
+   "q": "From a mixture of CO₂ and H₂ gases, CO₂ can be separated by passing the mixture through:"
+  },
+  "44": {
+   "q": "Which type of isomerism depends on distribution of carbon atoms on each side of functional group?"
+  },
+  "46": {
+   "q": "Which statement is correct about noble gases?"
+  },
+  "47": {
+   "q": "Magnesium oxide is used in the making of the lining of blast furnaces. It is extracted from sea water as follows. Aqueous calcium hydroxide is added to sea water: Ca(OH)₂(aq) + MgCl₂(aq) → Mg(OH)₂(s) + CaCl₂(aq). The magnesium hydroxide is then filtered off and roasted. Which of the following comparisons between calcium and magnesium explains why magnesium hydroxide forms?",
+   "o": [
+    "Magnesium is less electropositive than calcium.",
+    "Magnesium is lower than calcium in the reactivity series.",
+    "The enthalpy change of hydration for Mg²⁺ is less exothermic than for Ca²⁺.",
+    "The solubility product for Mg(OH)₂ is lower than that for Ca(OH)₂.",
+    "The magnitude of the lattice energy of Mg(OH)₂ is less than that of Ca(OH)₂."
+   ]
+  },
+  "50": {
+   "q": "Which one of the following formulae represents the organic compound formed when methylbenzene is heated under reflux with alkaline potassium manganate (VII) solution and the mixture then acidified?"
+  },
+  "51": {
+   "q": "Anisole (methoxybenzene) reacts with HI: C₆H₅–OCH₃ + HI → A + B. A and B are:",
+   "o": [
+    "Iodobenzene and CH₃OH",
+    "Phenol and CH₃I",
+    "Benzene and CH₃I",
+    "Iodobenzene and CH₄"
+   ]
+  },
+  "54": {
+   "q": "Borax exists in nature as:",
+   "o": [
+    "Na₂B₄O₇. 10H₂O",
+    "Na₂B₄O₇.7H₂O",
+    "Na₂B₄O₇. 5 H₂O",
+    "Na₂B₄O₇. 3H₂O",
+    "Na₂B₄O₇. H₂O"
+   ]
+  },
+  "56": {
+   "o": [
+    "Their bond energy is low",
+    "they easily absorb energy",
+    "splitting of the five degenerate d-orbitals take place",
+    "d-orbitals are very close to p-orbitals",
+    "degenerate p-orbitals are present"
+   ]
+  },
+  "58": {
+   "q": "The radius of the second orbit of the hydrogen atom calculated from Bohr's model is:"
+  },
+  "60": {
+   "q": "Rate = k[N₂O₅]. This is a reaction of:"
+  },
+  "61": {
+   "q": "Which one of the following molecules has the shortest distance between its carbon atoms?",
+   "o": [
+    "CH₃–CH₃",
+    "CH₂=CH₂",
+    "CH≡CH",
+    "CH₃–CH₂–CH₃",
+    "CH₂=CH–CH₃"
+   ]
+  },
+  "62": {
+   "o": [
+    "Li",
+    "K",
+    "Ca",
+    "Ba",
+    "Rb"
+   ]
+  },
+  "64": {
+   "q": "For a reaction 2A + B → C + D the active mass of B is kept constant and that of A is tripled. It is observed that the rate of reaction"
+  },
+  "65": {
+   "q": "Given below is a structure of: [Diagram: a benzene ring joined to a second ring that has two C=O groups and one CH₃ group]",
+   "o": [
+    "Menadione",
+    "α-Tocopherol",
+    "Calciferol",
+    "Thiamine",
+    "Pyridoxine"
+   ]
+  },
+  "67": {
+   "q": "If we take 2.2 grams of CO₂, 6.02 x 10²¹ atoms of nitrogen and 0.03 gram atoms of sulphur, then the molar ratio of C, N and S atoms will be:"
+  },
+  "68": {
+   "q": "A system at equilibrium can be disturbed by:"
+  },
+  "71": {
+   "q": "[Diagram: simplified nitrogen cycle with nitrate, legume, ammonia, nitrogen and nitrogen in primary consumers linked by arrows labelled P (nitrate to nitrogen), Q (nitrogen to legume), R (legume to ammonia) and S (nitrogen in primary consumers to ammonia).] The diagram shows a simplified nitrogen cycle. Which row shows the correct labels for P, Q, R and S?",
+   "o": [
+    "P: Denitrification by anaerobic bacteria; Q: Nitrogen fixation by nitrifying bacteria; R: Decay of leaf tissue by saprotrophic fungi; S: Ammonification by saprotrophic fungi",
+    "P: Lightning action on soil nitrates; Q: Nitrogen fixation by nitrogen fixing bacteria; R: Decomposition using nitrogenase enzyme; S: Decomposition by root nodule bacteria",
+    "P: Nitrification by anaerobic bacteria; Q: Nitrification using nitrogenase enzyme; R: Decay of leaf tissue by saprotrophic fungi; S: Assimilation of organic nitrogen",
+    "P: Reduction by anaerobic bacteria; Q: Nitrogen fixation by root nodule bacteria; R: Decomposition of organic nitrogen; S: Decay of urea by saprotrophic bacteria"
+   ]
+  },
+  "72": {
+   "q": "In the commercial manufacture of insulin, a human gene is inserted into which of these?",
+   "o": [
+    "a chromosome of a human cell",
+    "a protein molecule in a yeast cell",
+    "the DNA of a bacterium",
+    "the nucleic acid in a virus"
+   ]
+  },
+  "73": {
+   "q": "[Diagram: model of the mass flow hypothesis with two bulbs Y (concentrated sucrose solution) and Z (dilute sucrose solution) joined by a tube W at the top and a connecting tube X at the bottom; each bulb has a partially permeable membrane.] The diagram shows a model to demonstrate the mass flow hypothesis of translocation. In a plant, what are the structures W, X, Y and Z and what is the direction of flow of solution along W?"
+  },
+  "78": {
+   "q": "The diagram shows the human urinary system. [Diagram: kidneys, ureters, bladder; X marks the ureter] Which substance is not found in the liquid at X in a healthy person?"
+  },
+  "79": {
+   "q": "Male and female sea urchins release their sperm and eggs into the water where fertilization takes place. How can their reproduction be described?"
+  },
+  "82": {
+   "q": "Archaeopteryx is a transitional stage between the members of which one of the following pairs?"
+  },
+  "84": {
+   "q": "When a physician elicits the knee-jerk reflex by tapping deep tendons in the knee, the normal response is for the lower leg to swing forward. When this happens:",
+   "o": [
+    "Muscles in the front of the thigh are contracting and muscles in the back of the thigh are relaxing",
+    "Muscles in the front of the lower leg are contracting and muscles in the back of the lower leg are relaxing",
+    "Muscles in the back of the thigh are contracting and muscles in the front of the thigh are relaxing",
+    "Muscles in the back of the lower leg are contracting and muscles in the front of the lower leg are relaxing",
+    "None of the above"
+   ]
+  },
+  "85": {
+   "o": [
+    "Robert Hooke ... cell wall",
+    "Schleiden and Schwann ... cell theory",
+    "Robert Brown ... nucleus",
+    "Watson and Crick ... DNA model",
+    "Virchow ... mosaic model of plasma membrane"
+   ]
+  },
+  "86": {
+   "o": [
+    "Ctenophora",
+    "Coelenterata",
+    "Echinodermata",
+    "Sipunculoidea"
+   ]
+  },
+  "87": {
+   "o": [
+    "Acacia nilotica",
+    "Mimosa pudica",
+    "Acacia catechu",
+    "Prosopis glandulosa",
+    "Albizia lebbeck"
+   ]
+  },
+  "88": {
+   "q": "A pure-breeding plant with the dominant phenotype of character P and the recessive phenotype of character Q was crossed with another pure-breeding plant with the recessive phenotype of character P and the dominant phenotype of Q. The offspring of this cross were crossed with a double homozygous recessive for P and Q and the following results obtained: 22 were phenotypically dominant for P and recessive for Q. 5 were phenotypically dominant for both P and Q. 4 were phenotypically recessive for both P and Q. 24 were phenotypically recessive for P and dominant for Q. Which one of the following types of inheritance is illustrated by these results?",
+   "o": [
+    "gene linkage of P and Q",
+    "independent segregation of P and Q",
+    "Mendelian dihybrid inheritance",
+    "multiple alleles",
+    "polygenic inheritance"
+   ]
+  },
+  "90": {
+   "q": "Which of the following is NOT a difference that would allow one to distinguish between a prokaryotic and a eukaryotic cell? I. Presence or absence of the nucleus II. Presence or absence of the cell wall III. Membrane-bound versus no membrane-bound organelles"
+  },
+  "94": {
+   "q": "The floral formula of family Mimosaceae is:",
+   "o": [
+    "⊕, K₍₅₎, C₍₅₎, A₅, G₍₂₎",
+    "+, K₍₅₎, C₁₊₂₊₍₂₎, A₍₉₎₊₁, G₁",
+    "+, K₍₅₎ or ₅, C₅, A₁₀, G₁",
+    "⊕, K₍₅₎, C₅ or ₍₅₎, A∞ or ₁₀, G₁",
+    "None of the above"
+   ]
+  },
+  "96": {
+   "o": [
+    "Ribs: down and in; Diaphragm: downwards",
+    "Ribs: down and in; Diaphragm: upwards",
+    "Ribs: up and out; Diaphragm: downwards",
+    "Ribs: up and out; Diaphragm: upwards"
+   ]
+  },
+  "98": {
+   "q": "The diagram shows a metabolic pathway. Reactant —enzyme 1→ substance X —enzyme 2→ substance Y —enzyme 3→ end product. What would be the effect of adding a small amount of a non competitive inhibitor of enzyme 2?"
+  }
+ },
+ "punjab-2013": {
+  "2": {
+   "q": "Name the quantity which can be measured by using base unit ‘kg m² s⁻³’"
+  },
+  "4": {
+   "q": "Due to some mechanical fault, a lift falls freely from the top of a multistory building. Which of the following is the apparent weight of a man inside the lift, if mass of man is 80 kg while value of 'g' is 10 ms⁻²?"
+  },
+  "5": {
+   "o": [
+    "F = 6πηr²v",
+    "F = 6πηrv",
+    "F = 6πηrv⁻¹",
+    "F = 6π²ηr³v"
+   ]
+  },
+  "15": {
+   "q": "Variation of amplitude with respect to time for an oscillating object is shown in the figure. [Figure: a wave between +y₀ and −y₀ against time] Identify the oscillation:",
+   "o": [
+    "Damped",
+    "Critical",
+    "Undamped",
+    "Heavily damped"
+   ]
+  },
+  "17": {
+   "o": [
+    "8314 J mol⁻¹ K⁻¹",
+    "83.14 J mol⁻¹ K⁻²",
+    "831.4 J mol⁻¹ K⁻¹",
+    "8.314 J mol⁻¹ K⁻²"
+   ]
+  },
+  "21": {
+   "q": "For a heat engine ‘A’ ratio of Q1 to Q2 is 2/3 while that of heat engine ‘B’, ratio of Q2 to Q1 is 1/3. What is the value of ηA : ηB?"
+  },
+  "33": {
+   "o": [
+    "3:2",
+    "4:9",
+    "9:4",
+    "2:3"
+   ]
+  },
+  "34": {
+   "o": [
+    "v = √(2Ve/m)",
+    "v = √(2me/V)",
+    "v = √(2V/me)",
+    "v = √(2meV)"
+   ]
+  },
+  "42": {
+   "q": "Which one of the following emissions takes place in the nuclear reaction ²³⁴₉₀Th → ²³⁴₉₁Pa + ___ ?"
+  },
+  "43": {
+   "o": [
+    "Dependent on both temperature and pressure",
+    "Independent of temperature but dependent on pressure",
+    "Independent of both temperature and pressure",
+    "Independent of pressure but dependent on temperature"
+   ]
+  },
+  "44": {
+   "q": "In a simple harmonic motion with a radius ‘x₀’, the velocity of the particle at any point is:",
+   "o": [
+    "v = ω√(x₀² − x²)",
+    "v = ω(x² − x₀²)",
+    "v = ω(x₀ − x)",
+    "v = ω(x − x₀)"
+   ]
+  },
+  "45": {
+   "q": "Hydrogen burns in chlorine to produce hydrogen chloride. The ratio of masses of reactants in the chemical reaction H2 + Cl2 → 2HCl is:"
+  },
+  "46": {
+   "q": "A sample of Neon is found to exist as ²⁰Ne, ²¹Ne, ²²Ne. The mass spectrum of ‘Ne’ gives the relative abundances ²⁰Ne 90.92%, ²¹Ne 0.26% and ²²Ne 8.82%. What is the relative atomic mass (Ar value) of Neon?"
+  },
+  "50": {
+   "q": "Number of electrons in the outermost shell of chloride ion (Cl⁻) is:"
+  },
+  "51": {
+   "o": [
+    "Lone Pair - Lone-Pair > Lone Pair - Bond Pair > Bond Pair - Bond Pair",
+    "Lone Pair - Bond Pair > Lone Pair - Lone Pair > Bond Pair - Bond Pair",
+    "Bond Pair - Bond Pair > Lone Pair - Lone Pair > Lone Pair - Bond Pair",
+    "Lone Pair - Bond Pair > Bond Pair - Bond Pair > Lone Pair - Lone Pair"
+   ]
+  },
+  "53": {
+   "q": "Heat of formation (ΔHf°) for CO2 is:"
+  },
+  "56": {
+   "o": [
+    "1.86",
+    "2.86",
+    "11.86",
+    "0.52"
+   ]
+  },
+  "57": {
+   "q": "In a zinc-copper cell (zinc in ZnSO4 solution and copper in CuSO4 solution, with a porous partition), the electron flow in the external circuit is from:"
+  },
+  "58": {
+   "q": "By considering the Arrhenius equation, the graph between ‘1/T’ and ‘log K’ gives a curve of the type:"
+  },
+  "59": {
+   "o": [
+    "NaCl + AgNO3 → NaNO3 + AgCl",
+    "2Cl⁻ → Cl2 + 2e⁻",
+    "2Na + Cl2 → 2NaCl",
+    "Na⁺ + 1e⁻ → Na"
+   ]
+  },
+  "60": {
+   "q": "The chemical substance which, when dissolved in water, gives “H⁺” is called:"
+  },
+  "62": {
+   "o": [
+    "Concentration of the product",
+    "Concentration of the reactant",
+    "Temperature of the reaction",
+    "Surface area of the product"
+   ]
+  },
+  "63": {
+   "o": [
+    "Melting and boiling points first decrease then increase",
+    "Melting and boiling points increase gradually",
+    "Melting and boiling points first increase then decrease",
+    "Melting and boiling points decrease gradually"
+   ]
+  },
+  "66": {
+   "o": [
+    "[Drawing] :C≡O: with one bond of the three an arrow from O to C",
+    "[Drawing] :C≡O with two lone pairs on oxygen",
+    "[Drawing] C≡O with one bond an arrow from C to O and two lone pairs on oxygen",
+    "[Drawing] C≡O with a single electron on carbon"
+   ]
+  },
+  "73": {
+   "o": [
+    "[Drawing: CH3–CH=CH–CH3 with both CH3 groups on the same side]",
+    "[Drawing: (CH3)2C=CH–CH3]",
+    "[Drawing: CH3–CH=CH–CH3 with the CH3 groups on opposite sides]",
+    "[Drawing: CH2=CH–CH3]"
+   ]
+  },
+  "74": {
+   "o": [
+    "NO2",
+    "NH3",
+    "NO2⁺",
+    "NH4⁺"
+   ]
+  },
+  "75": {
+   "o": [
+    "R–COOH",
+    "R–Cl",
+    "R–COCl",
+    "R–COO⁻"
+   ]
+  },
+  "76": {
+   "o": [
+    "CH3–CH2–CH2Br",
+    "CH2Br–CH=CHBr",
+    "CH2Br–CHBr–CH3",
+    "CH3–CHBr–CH3"
+   ]
+  },
+  "77": {
+   "q": "The order of reactivity of alkyl halides towards a nucleophile is:"
+  },
+  "78": {
+   "q": "Consider the reactions given below: (I) CH3CH2CH2CH2Br → CH3CH2CH2CH2OH; (II) CH3CH2CH2CH2Br → CH3CH2CH=CH2. Which statement is true?"
+  },
+  "79": {
+   "q": "Consider the following reaction: C2H5OH + PCl5 → ? What product(s) may be formed?"
+  },
+  "81": {
+   "o": [
+    "An amide group, CH3–CO–NH2",
+    "Ethyl ketone group, C2H5–CO–R",
+    "A primary alcohol group as in propanol, CH3–CH2–CH2–OH",
+    "Methyl ketone group, CH3–CO–R"
+   ]
+  },
+  "82": {
+   "o": [
+    "[Drawing: benzene ring with OH and three Br]",
+    "[Drawing: benzene ring with OH and one Br next to it]",
+    "[Drawing: benzene ring with OH and one Br opposite to it]",
+    "[Drawing: benzene ring with three Br and no OH]"
+   ]
+  },
+  "84": {
+   "q": "What is the structure of the alcohol which on oxidation with acidified Na2Cr2O7 gives C6H5–CO–CH3?",
+   "o": [
+    "C6H5–CHOH–CH3",
+    "[Drawing: benzene ring with OH and two CH3 groups]",
+    "C6H5–CH2–CH2OH",
+    "C6H5–C(CH3)2–OH"
+   ]
+  },
+  "85": {
+   "o": [
+    "CH3–COOH",
+    "CH3–CO–CH3",
+    "CH3–CO–NH2",
+    "CH3–CO–Cl"
+   ]
+  },
+  "89": {
+   "q": "CH3COOH + NH3 –(heat)→ ? The final products formed are:",
+   "o": [
+    "CH3CONH2 + CO2",
+    "CH3CONH2 + H2O",
+    "CH3CONH2 + H2",
+    "CH3CONH2 + HCl"
+   ]
+  },
+  "90": {
+   "q": "The reaction of alanine, CH3–CH(NH2)–COOH, with glycine, NH2–CH2–COOH, gives a product called dipeptide molecule represented by:",
+   "o": [
+    "[Drawing: H2N–CH(CH3)–CO–NH–CH2–COOH]",
+    "[Drawing: a chain with CH2–NH–NH–H]",
+    "[Drawing: a chain with CH2–NH–NH2]",
+    "[Drawing: a chain with the two acids joined at another place]"
+   ]
+  },
+  "91": {
+   "q": "Two or more amino acids condense to form protein by a peptide linkage which is present between two atoms:"
+  },
+  "93": {
+   "o": [
+    "⁺NH3–CH(R)–CO⁻",
+    "⁺NH4–CH(R)–CO2⁻",
+    "⁺NH3–CH(R)–CO2⁻",
+    "⁺NH2–CH(R)–COO⁻"
+   ]
+  },
+  "94": {
+   "q": "What is the name of the amino acid NH2–CH(R)–COOH, where ‘R’ is a CH3 group?"
+  },
+  "95": {
+   "o": [
+    "Toys",
+    "Gramophone records",
+    "Compact discs",
+    "Emulsion paints"
+   ]
+  },
+  "122": {
+   "o": [
+    "This is one of the bifurcated road.",
+    "This is one of the bifurcated roads.",
+    "This is one of them bifurcated road.",
+    "This is one off the bifurcated road."
+   ]
+  },
+  "131": {
+   "o": [
+    "Sanctify",
+    "Obscure",
+    "Annihilate",
+    "Opiate"
+   ]
+  },
+  "154": {
+   "q": "The view that the active site of an enzyme is flexible and that a substrate combining with it causes changes in the enzyme structure is known as:",
+   "o": [
+    "Lock and key model",
+    "Induced fit model",
+    "Sliding filament model",
+    "Specificity model"
+   ]
+  },
+  "108": {
+   "q": "Late Agha Shahi was an outstanding genius in the international affairs. He was gifted of the acumen."
+  },
+  "107": {
+   "q": "Amjad was not conscious to the aberration he had committed in the public meeting. It was disliked."
+  },
+  "175": {
+   "o": [
+    "K⁺",
+    "Cl⁻",
+    "Ca⁺⁺",
+    "Na⁺"
+   ]
+  },
+  "180": {
+   "q": "There is also evidence that high levels of ______ may contribute to the onset of Alzheimer's disease:"
+  },
+  "181": {
+   "q": "L-dopa or Levodopa is used to get some relief from?"
+  },
+  "206": {
+   "q": "The DNA molecule formed from messenger-RNA by reverse transcriptase is called?"
+  },
+  "207": {
+   "q": "The agent which separates the two strands of DNA in PCR is?"
+  },
+  "208": {
+   "q": "Cystic fibrosis patient lack a gene that codes for trans-membrane carrier of?",
+   "o": [
+    "Na⁺ ions",
+    "Cl⁻ ions",
+    "Ca⁺⁺ ions",
+    "K⁺ ions"
+   ]
+  },
+  "197": {
+   "o": [
+    "Heavy part",
+    "Variable part",
+    "Light part",
+    "Constant part"
+   ]
+  },
+  "189": {
+   "o": [
+    "Hinge joint",
+    "Ball and socket joint",
+    "Cartilaginous joint",
+    "Fibrous joint"
+   ]
+  },
+  "20": {
+   "q": "What will be the mathematical form of the first law of thermodynamics for a system whose variation of volume with pressure is shown? [Figure: pressure against volume]"
+  }
+ },
+ "kp-2013": {
+  "1": {
+   "q": "Selaginella is the living member of:",
+   "o": [
+    "Psilopsida",
+    "Lycopsida",
+    "Sphenopsida",
+    "Pteropsida"
+   ]
+  },
+  "2": {
+   "q": "Which of the following is misnamed?"
+  },
+  "4": {
+   "o": [
+    "Skeletal muscles",
+    "Smooth muscles",
+    "Cardiac muscles",
+    "All of the above"
+   ]
+  },
+  "8": {
+   "q": "The smaller the value of pKb:"
+  },
+  "14": {
+   "o": [
+    "Zygomycota",
+    "Ascomycota",
+    "Basidiomycota",
+    "Deuteromycota"
+   ]
+  },
+  "22": {
+   "q": "Drinking water should be odorless, tasteless and free from turbidity and its pH should range between:"
+  },
+  "23": {
+   "q": "A racing car accelerates uniformly through three gear changes with the following average speeds: 20 ms⁻¹ for 2.0s; 40ms⁻¹ for 2.0 s and 60 ms⁻¹ for 6.0 s. What is the overall average speed of the car?"
+  },
+  "24": {
+   "o": [
+    "Gene pool",
+    "Genetic drift",
+    "Gene mutation",
+    "Gene flow"
+   ]
+  },
+  "25": {
+   "o": [
+    "Keq increases with increase in temperature",
+    "Keq decreases with increase in temperature",
+    "Keq decreases with increase in pressure",
+    "Keq increases with decrease in pressure"
+   ],
+   "q": "N2(g) + 3H2(g) ⇌ 2NH3(g), ΔH = −46.1 kJ/mole. For the reaction above which statement is true about the equilibrium constant (Keq):"
+  },
+  "26": {
+   "o": [
+    "Mass, acceleration, temperature, kinetic energy",
+    "Mass, volume, electrical potential, kinetic energy",
+    "Acceleration, temperature, volume, electric charge",
+    "Momentum, electric intensity, density, magnetic flux"
+   ]
+  },
+  "28": {
+   "o": [
+    "(0.20/1.008) x 6.02x 10²³",
+    "0.20x 2.016",
+    "(0.20/2.016) x 6.02x 10²³",
+    "(1.008/0.20) x 6.02 x 10²³"
+   ]
+  },
+  "30": {
+   "o": [
+    "In the fridge the butter is kept by me.",
+    "By me is the butter kept in the fridge.",
+    "The butter is kept by me in the fridge.",
+    "Kept in the fridge by me is the butter."
+   ]
+  },
+  "43": {
+   "q": "A student measures a current as 0.5 A. Which of the following correctly expresses this result?"
+  },
+  "44": {
+   "o": [
+    "Crustacea",
+    "Myriapoda",
+    "Arachnida",
+    "Hexapoda"
+   ]
+  },
+  "51": {
+   "o": [
+    "Myriapoda",
+    "Arachnida",
+    "Hexapoda",
+    "Crustacea"
+   ]
+  },
+  "53": {
+   "q": "The function of a mains transformer is to convert:"
+  },
+  "54": {
+   "o": [
+    "Slime mold",
+    "Water mold",
+    "Cyanobacteria",
+    "Pond algae"
+   ]
+  },
+  "63": {
+   "q": "If a hole is bored through the center of the earth and a pebble is dropped in it, then it will:"
+  },
+  "66": {
+   "q": "In a vibrating cord the point where the particles are stationary is called:",
+   "o": [
+    "Node",
+    "Anti-node",
+    "Crest",
+    "Trough"
+   ]
+  },
+  "68": {
+   "q": "Benzene reacts with acetyl chloride in the presence of Lewis acid forming:",
+   "o": [
+    "Chlorobenzene",
+    "Acetophenone",
+    "Benzoic acid",
+    "Benzophenone"
+   ]
+  },
+  "70": {
+   "q": "In a composition writing exercise, 'PRECIS' means:"
+  },
+  "71": {
+   "o": [
+    "Bony fishes",
+    "Cartilaginous fishes",
+    "Lung fishes",
+    "Jawless fishes"
+   ]
+  },
+  "73": {
+   "q": "When lead, 82Pb214, emits a β- particle, the resultant nucleus will be:",
+   "o": [
+    "83Bi214",
+    "84Po214",
+    "82Pb213",
+    "81Tl214"
+   ]
+  },
+  "74": {
+   "q": "A sporophyte that depends on gametophyte is:",
+   "o": [
+    "Adiantum",
+    "Pinus",
+    "Marchantia",
+    "Mustard-plant"
+   ]
+  },
+  "79": {
+   "q": "When released from a height a ball falls 5m in 1 s. In 4 s after release it will fall:"
+  },
+  "81": {
+   "o": [
+    "Stroma",
+    "Grana",
+    "Thylakoid membrane",
+    "Crista"
+   ]
+  },
+  "87": {
+   "q": "In chlorophyll-b, the porphyrin ring is attached to the:",
+   "o": [
+    "Methyl group",
+    "Carboxyl group",
+    "Aldehyde group",
+    "Hydroxyl group"
+   ]
+  },
+  "88": {
+   "o": [
+    "K2Cr2O7",
+    "Iodine",
+    "KMnO4",
+    "H2O2"
+   ]
+  },
+  "89": {
+   "q": "An organ pipe is open at both ends at its fundamental frequency. Neglecting any end effects, what wavelength is formed by this pipe in this mode of vibration, if the pipe is two metres long?"
+  },
+  "90": {
+   "q": "Fire destroyed the top floor of the building. Select the correct passive voice:"
+  },
+  "92": {
+   "o": [
+    "1s2 2s2 2p6 3s2 3p6 3d3",
+    "1s2 2s2 2p6 3s2 3p6 3d2 4s1",
+    "1s2 2s2 2p6 3s2 3p6 3d1 4s2",
+    "1s2 2s2 2p6 3s2 3p6 3d3 4p1"
+   ]
+  },
+  "95": {
+   "q": "The differences in energy between different states of bond vibrations in a molecule correspond to which electromagnetic region?",
+   "o": [
+    "Microwave",
+    "Infrared",
+    "Visible",
+    "X-rays"
+   ]
+  },
+  "98": {
+   "o": [
+    "(298)(750)(50) / (40)(765)",
+    "(298)(750)(40) / (50)(765)",
+    "(298)(765)(50) / (750)(40)",
+    "(750)(40) / (298)(765)(50)"
+   ]
+  },
+  "99": {
+   "o": [
+    "Thermistor",
+    "Bulb filament",
+    "Metals",
+    "Semiconductors"
+   ]
+  },
+  "111": {
+   "o": [
+    "Perichondrium",
+    "Prostomium",
+    "Perimysium",
+    "Periosteum"
+   ]
+  },
+  "115": {
+   "o": [
+    "0.001 M",
+    "0.01 M",
+    "1.0 M",
+    "10.0 M"
+   ]
+  },
+  "116": {
+   "q": "The internal energy of a fixed mass of an ideal gas depends on:"
+  },
+  "117": {
+   "q": "Meissner's corpuscles are the receptors for:"
+  },
+  "124": {
+   "o": [
+    "Pavlov",
+    "E.L. Thorndike",
+    "Konrad Lorenz",
+    "Kohler"
+   ]
+  },
+  "127": {
+   "o": [
+    "Greenish, tasteless and light",
+    "Greenish blue, bitter in taste",
+    "Blue, poisonous and explosive",
+    "Purple yellow, non poisonous, non explosive"
+   ]
+  },
+  "128": {
+   "q": "Which one of the following is a Lewis acid?"
+  },
+  "130": {
+   "o": [
+    "Farid and Javed both are good swimmers.",
+    "Both Farid and Javed are good swimmers.",
+    "Good swimmers are Farid and Javed both.",
+    "Swimmers are good both Farid and Javed."
+   ]
+  },
+  "132": {
+   "o": [
+    "N2",
+    "O2",
+    "F2",
+    "He₂²⁺"
+   ]
+  },
+  "134": {
+   "q": "Cristae of mitochondria are the sites of:"
+  },
+  "137": {
+   "q": "Muscles develop from:"
+  },
+  "138": {
+   "q": "Which one of the following has a covalent bonding by the overlap of sp² hybridized orbital with p orbital?"
+  },
+  "139": {
+   "q": "Radioactivity is affected by:"
+  },
+  "144": {
+   "q": "Avery, MacLeod and McCarty repeated the Griffith experiment in the year:"
+  },
+  "145": {
+   "q": "Considering the standard reduction chart, the strong reducing agents have:"
+  },
+  "147": {
+   "q": "Microvilli are also called:"
+  },
+  "150": {
+   "q": "My children don't approve ..... my smoking."
+  },
+  "152": {
+   "q": "You are required to test the presence of NH4⁺ ion in water. Which of the following reagent will solve your problem?"
+  },
+  "153": {
+   "q": "Drops X and Y, of the same oil, remained stationary in air in the same electric field. After the field was switched off, X fell more quickly than Y. Which deduction can be made?",
+   "o": [
+    "X had a greater charge than Y",
+    "Y had a greater charge than X",
+    "Parallel but opposite",
+    "Parallel, opposite and folded spirally."
+   ]
+  },
+  "157": {
+   "o": [
+    "Co-dominance",
+    "Over dominance",
+    "Epistasis",
+    "Incomplete dominance"
+   ]
+  },
+  "158": {
+   "q": "The variable oxidation states of transition elements is attributed to the involvement of s as well as:",
+   "o": [
+    "Unpaired d Electrons",
+    "Unpaired p electrons",
+    "Unpaired f electrons",
+    "Paired up d electrons"
+   ]
+  },
+  "159": {
+   "q": "A sample of carbon-12 has a mass of 3.0 g. Which expression gives the number of atoms in the sample? (N_A is the symbol for the Avogadro constant)"
+  },
+  "160": {
+   "o": [
+    "Walk on ice-sheet",
+    "Swallow ice-cubes",
+    "Chisel an ice-block",
+    "To make a beginning."
+   ]
+  },
+  "162": {
+   "q": "In contact process for the manufacture of sulphuric acid, sulphur trioxide is dissolved in sulphuric acid to form oleum. Oleum molecular formula is:"
+  },
+  "167": {
+   "o": [
+    "Atrichous",
+    "Lophotrichous",
+    "Amphitrichous",
+    "Peritrichous"
+   ]
+  },
+  "169": {
+   "q": "Two monochromatic radiations X and Y are incident normally on a diffraction grating. The second order intensity maximum for X coincides with the third order intensity maximum for Y. What is the ratio wavelength of X / wavelength of Y?"
+  },
+  "171": {
+   "o": [
+    "Waldeyer",
+    "T.H. Morgan",
+    "Robert Brown",
+    "Kohler"
+   ]
+  },
+  "180": {
+   "o": [
+    "To reject straight away",
+    "To praise in a meeting",
+    "To condemn publicly",
+    "To negotiate secretly"
+   ]
+  },
+  "181": {
+   "q": "Potato plastids, which store starch, are known as:",
+   "o": [
+    "Paramylum",
+    "Amyloplasts",
+    "Leucoplasts",
+    "Glycoplasts"
+   ]
+  },
+  "182": {
+   "q": "A salt AB ionizes as AB ⇌ A⁺ + B⁻. The solubility product for the salt AB is 4.0 x 10⁻⁴. The molar solubility of the salt is:"
+  },
+  "184": {
+   "q": "The primers used in polymerase chain reaction have a sequence of bases numbering:"
+  },
+  "187": {
+   "o": [
+    "Photoperiodism",
+    "Vernalization",
+    "Dormancy",
+    "Phytochrome"
+   ]
+  },
+  "193": {
+   "o": [
+    "Copper",
+    "Thermistor",
+    "Soft iron",
+    "Platinum"
+   ]
+  },
+  "194": {
+   "q": "Pulvinus tissues are present at:"
+  },
+  "197": {
+   "q": "The valve between the left atrium and left ventricle is called:",
+   "o": [
+    "Semi lunar valve",
+    "Bicuspid valve",
+    "Tricuspid valve",
+    "Pulmonary valve"
+   ]
+  },
+  "198": {
+   "o": [
+    "Baeyer's test",
+    "Fehling's test",
+    "Silver mirror test",
+    "Both (B) and (C)"
+   ]
+  },
+  "199": {
+   "q": "One way of expressing the equation of state for an ideal gas is by the equation pV = NkT. What do 'N' and 'k' represent respectively?"
+  },
+  "9": {
+   "q": "In the nuclear reaction shown below what is the value of coefficient 'y'? ²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₆Ba + ⁸⁹₃₆Kr + y ¹₀n + 200 MeV"
+  },
+  "10": {
+   "q": "\"Have you got a computer?\" she said. Select the correct indirect speech:"
+  },
+  "19": {
+   "q": "A zirconium nucleus, ¹⁰⁰₄₀Zr, is a β-emitter. The product nucleus is also a β-emitter. What is the final resulting nucleus of these two decays?",
+   "o": [
+    "¹⁰⁰₃₈Sr",
+    "¹⁰⁰₄₂Mo",
+    "⁹⁸₄₀Zr",
+    "¹⁰²₄₀Zr"
+   ]
+  },
+  "33": {
+   "q": "A body of mass 'm' moves at constant speed 'v' for a distance 's' against a constant force 'F'. What is the power required to sustain this motion?",
+   "o": [
+    "Fv",
+    "1/3 mv²",
+    "1/3 Fs",
+    "Fs"
+   ]
+  },
+  "48": {
+   "o": [
+    "HC≡CH",
+    "H2C=CH2",
+    "H2C=C=CH2",
+    "CH2=CHCH3"
+   ]
+  },
+  "58": {
+   "q": "Which type of isomerism is being exhibited by FCH=CHF?"
+  },
+  "67": {
+   "q": "Microsporum furfur causes:",
+   "o": [
+    "Athlete's foot",
+    "Ringworm",
+    "Ergot",
+    "Dandruff"
+   ]
+  },
+  "84": {
+   "o": [
+    "Teeth",
+    "Sycon",
+    "Fresh water mussel",
+    "Jelly fish"
+   ]
+  },
+  "110": {
+   "q": "Please help someone, the house is .... fire."
+  },
+  "125": {
+   "q": "A neutral atom A has the electronic configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹. It will gain or lose electron(s) to form most probably an ion of valence:"
+  },
+  "35": {
+   "o": [
+    "-R",
+    "-COR",
+    "-NH2",
+    "-NR2"
+   ]
+  },
+  "172": {
+   "o": [
+    "NH3",
+    "HO⁻",
+    "HC≡C⁻",
+    "Br2"
+   ]
+  },
+  "175": {
+   "q": "Half cell reactions and standard reduction potentials, E° (V): Fe²⁺ + 2e⁻ → Fe, −0.41; Cu²⁺ + 2e⁻ → Cu, +0.34; Ni²⁺ + 2e⁻ → Ni, −0.25; Zn²⁺ + 2e⁻ → Zn, −0.76. Referring to the table above, which metal could be used to prevent iron from corrosion?"
+  },
+  "179": {
+   "q": "Satellites revolve around the earth in circular orbits. What is the relationship between the radius r of their orbits and their speeds v?",
+   "o": [
+    "v ∝ r²",
+    "v ∝ r",
+    "v² ∝ 1/r",
+    "v ∝ 1/r²"
+   ]
+  }
  }
 }

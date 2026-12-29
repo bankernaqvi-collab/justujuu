@@ -1,0 +1,174 @@
+kp13.1|R1|Selaginella is a club moss with small leaves (microphylls). Psilotum is the living psilopsid.
+kp13.2|R1|A benzene ring with a COOH group is called benzoic acid.
+kp13.3|A2|The distance from the centre is 1.02R, and W ÷ 1.02² = 0.96W.
+kp13.4|R1|Smooth muscle works slowly and hardly tires. Skeletal muscle tires soon.
+kp13.6|C1|Polarisation picks one direction of vibration at right angles to the motion, so only transverse waves have it.
+kp13.7|R2|The table of the textbook gives DNA as 1% of the total weight of a bacterial cell and 0.25% of a mammalian cell. The key said 3%.
+kp13.8|R1|pKb = −log Kb: a small pKb means a large Kb and more OH⁻ ions.
+kp13.9|A2|Mass numbers: 235 + 1 = 144 + 89 + y, so y = 3.
+kp13.10|R1|A yes/no question is reported with “whether” or “if”, and “have” becomes “had”.
+kp13.11|R1|Keratin makes the outer layer of the skin tough and waterproof.
+kp13.12|C2|The straight chain touches its neighbours along its whole length, so London forces are stronger than between the round molecules.
+kp13.14|R1|Their spores stand on club-shaped basidia under the cap.
+kp13.15|C2|A tertiary alcohol has no hydrogen on the carbon with the OH group, so it cannot lose H₂.
+kp13.16|R1|Plastics are made of long chains such as polyethene.
+kp13.19|A2|Each β decay raises Z by one: 40 → 41 → 42, and A stays 100. The product is molybdenum-100.
+kp13.20|R1|We add one thing TO another.
+kp13.21|R1|Clean rain has pH 5.6 because of dissolved CO₂. SO₂ and NO₂ bring it lower.
+kp13.22|R2|These are the limits of the textbook. The WHO now gives about 6.5 to 8.5.
+kp13.23|A2|Distance = 40 + 80 + 360 = 480 m in 10 s: 48 m s⁻¹. The mean of the three speeds would be wrong.
+kp13.24|R1|It is strongest in small groups, for example after a natural disaster.
+kp13.25|C2|The reaction gives out heat (ΔH is negative), so heating shifts it back and lowers K. Pressure does not change K.
+kp13.26|R1|Acceleration, momentum and electric intensity are vectors.
+kp13.27|R1|Nicotiana tabacum has 2n = 48. Humans have 46.
+kp13.28|A1|Moles = mass ÷ molar mass of H₂ (2.016), then times Avogadro’s number.
+kp13.29|A2|I = P/V = 100 000 ÷ 10 000 = 10 A, and I²R = 100 × 5 = 500 W.
+kp13.30|R1|Object first, then “is” + third form: the butter is kept.
+kp13.31|R1|Its wall contains much lymphoid tissue.
+kp13.33|A1|P = force × velocity. The distance is not needed.
+kp13.34|R1|Two α and two β chains, each with one haem group.
+kp13.35|R2|A C=O group next to the ring pulls electrons out, so it is deactivating and directs to meta.
+kp13.36|R1|Glass and rubber are amorphous: their particles have no long-range order.
+kp13.37|R1|The ornithine cycle joins ammonia and CO₂. The kidneys only remove the urea.
+kp13.38|C2|Fluorine pulls electrons and makes the negative ion stable.
+kp13.39|R1|X-rays have shorter waves and higher frequency. Both can be diffracted and polarised, and both blacken film.
+kp13.40|R1|An allusion hints at something without naming it. The last two options were copied from the question before it.
+kp13.41|R1|They hold digestive enzymes that work at low pH.
+kp13.42|R1|With HCl and ZnCl₂, tertiary alcohols turn cloudy at once, secondary in minutes and primary only on heating.
+kp13.43|A1|0.5 × 1000 = 500 mA. MA would be mega-ampere.
+kp13.44|R1|They have four pairs of legs and no antennae.
+kp13.45|C1|It needs H joined to N, O or F. Methylamine has an N–H bond.
+kp13.47|R1|Cellulose fibres lie crossed in it, with pectin and hemicellulose between them. The middle lamella is of pectin.
+kp13.48|C2|In allene the outer carbons are sp² and the middle one is sp.
+kp13.49|R1|ΔU = Q − W: heat is either stored or changed into work.
+kp13.50|R1|It means to control one’s feelings.
+kp13.51|R1|They have two pairs of antennae and mostly live in water.
+kp13.52|R1|Each carbon is sp³ and tetrahedral.
+kp13.53|R1|It works by mutual induction and needs a changing current.
+kp13.54|R1|Species such as Anabaena and Microcystis form blooms with a pigpen smell, here printed as “pigeon odour”.
+kp13.55|R1|CH₃COOH + PCl₅ → CH₃COCl + POCl₃ + HCl.
+kp13.56|A2|d = nλ/sin θ = 2 × 5 × 10⁻⁷ ÷ 0.5 = 2 × 10⁻⁶ m, so 1 mm has 500 lines.
+kp13.57|R1|They give alkaline mucus that protects the wall from stomach acid.
+kp13.58|C1|Each carbon of C=C has two different groups, H and F, so cis and trans forms exist.
+kp13.60|R1|“Hardly” stands before the main verb.
+kp13.61|R1|It normally lives as a parasite but can also use dead matter.
+kp13.62|R1|2ROH + 2Na → 2RONa + H₂.
+kp13.63|C3|Inside the Earth the pull is proportional to the distance from the centre and always points there: the rule of SHM.
+kp13.64|R2|The textbook says that aminopeptidase breaks polypeptides to dipeptides, and erepsin dipeptides to amino acids. The key said polypeptides.
+kp13.66|R1|Between two nodes the cord swings most at an antinode.
+kp13.67|R2|Dandruff goes with a yeast now called Malassezia furfur. Athlete’s foot and ringworm come from other fungi.
+kp13.68|R1|This is Friedel–Crafts acylation: C₆H₆ + CH₃COCl → C₆H₅COCH₃ + HCl.
+kp13.70|R1|A precis is usually about one-third of the passage.
+kp13.71|R1|Sharks have open gill slits instead.
+kp13.73|A1|β decay raises Z by one: lead (82) becomes bismuth (83). A stays 214.
+kp13.74|C1|In a liverwort the green plant is the gametophyte and feeds the sporophyte.
+kp13.75|C1|PVC is made of one monomer, CH₂=CHCl, so it is a homopolymer.
+kp13.76|A1|For opposite directions the speeds add: 10 − (−5) = 15 m/s.
+kp13.77|R2|In bacteria the rate is about 1000 base pairs per second.
+kp13.78|R3|The product is CH₂=CH–OCOCH₃, the starting material of PVA.
+kp13.79|A1|s = ½gt² is proportional to t²: 5 × 4² = 80 m.
+kp13.80|R1|In reported speech “yesterday” becomes “the day before”.
+kp13.82|R2|Heat changes the waste into gas, oil or solid products of use, besides making it smaller.
+kp13.83|A2|KE is proportional to p²: 0.8² = 0.64, a fall of 36%.
+kp13.85|R1|Triple phosphate, Ca(H₂PO₄)₂, gives only phosphorus.
+kp13.86|R1|It has the same mass and the opposite charge. Anderson found it in 1932.
+kp13.87|R1|Chlorophyll a has a methyl group at the same place.
+kp13.88|R1|One drop too much turns the colourless solution pink.
+kp13.89|A1|L = λ/2 for a pipe open at both ends: λ = 4 m.
+kp13.90|R1|Object first, then “was” + third form + “by”.
+kp13.91|R1|It stores oxygen there and gives the red colour.
+kp13.92|R1|4s fills before 3d: [Ar] 3d¹ 4s².
+kp13.93|C1|It may still move at constant velocity, so only acceleration must be zero.
+kp13.94|R1|In chlorophyll the same place is taken by magnesium.
+kp13.95|R1|Infrared spectra therefore tell which bonds a molecule has. Microwaves change rotation.
+kp13.96|A1|From R/3 in parallel each is R, and in series R + R + R = 3R.
+kp13.97|R1|Thomas Cooley described it in 1925. The body makes too little β-chain.
+kp13.98|A2|T₂ = T₁P₂V₂/(P₁V₁), with T₁ = 25 + 273 = 298 K: about 380 K.
+kp13.99|R1|At steady temperature V/I of a metal is constant. A bulb filament heats up.
+kp13.100|R1|To appraise is to judge the value of something.
+kp13.101|R2|This is the deficiency sign given in the textbook. Lack of magnesium and iron shows first as yellow leaves.
+kp13.104|R1|It hardly dissolves, so birds lose very little water.
+kp13.105|R1|They run from cerium to lutetium. The actinides fill 5f.
+kp13.106|A2|Length × 2 and area ÷ 4 give R × 2 × 4 = 8R.
+kp13.107|R1|They lose water in dry weather and the leaf rolls up.
+kp13.108|A1|2l + 1 = 9, from −4 to +4.
+kp13.109|C1|E = V/d, so only the distance is missing.
+kp13.110|R1|A house is ON fire. In our copy the word fire was misread as “life”, and the key said “in”.
+kp13.111|R1|Perichondrium covers cartilage.
+kp13.112|R1|Its oxidation number of chlorine is +1. HClO₄ is perchloric acid, +7.
+kp13.113|R1|C = Q/V. One farad is very large; common capacitors are in μF.
+kp13.114|R1|Cytokinins keep leaves green longer. Abscisic acid does the opposite.
+kp13.115|A1|C₂ = 0.5 × 20 ÷ 1000 = 0.01 M.
+kp13.116|C1|Ideal molecules have only kinetic energy, which depends on temperature.
+kp13.117|R1|Meissner’s corpuscles lie high in the skin and feel light touch. Pacinian corpuscles feel pressure.
+kp13.118|R1|ZnO dissolves in HCl and also in NaOH. The other three are basic.
+kp13.120|R1|Cranky means easily annoyed.
+kp13.121|R1|The leaves sense the length of the night, and the signal moves to the buds.
+kp13.122|C1|The carbonate ion takes H⁺ from water and leaves OH⁻. NH₄Cl gives an acidic solution.
+kp13.124|R1|Cats learned by trial and error to open the box.
+kp13.125|C1|It is potassium: it loses its single outer electron.
+kp13.127|R1|At −112 °C it becomes a dark blue liquid.
+kp13.128|C1|Boron has only six electrons round it and takes a lone pair.
+kp13.130|R1|“Both … and” stands directly before the two names.
+kp13.131|R2|The rat has a true placenta. The kangaroo’s young finish their growth in the pouch, and the other two lay eggs.
+kp13.132|R2|They stand one each in the two π* orbitals, so oxygen is attracted by a magnet.
+kp13.134|R1|The folds give more area for the carriers and ATP synthase. The Krebs cycle is in the matrix.
+kp13.135|C1|The electronegativities of silicon and iodine differ little.
+kp13.136|C1|Newton’s second law: Δp/Δt = F, here mg.
+kp13.137|R1|The mesoderm also gives the skeleton, blood and kidneys.
+kp13.138|C2|Boron in BF₃ is sp², and each orbital overlaps a p orbital of fluorine.
+kp13.139|C1|It comes from the nucleus, which these conditions do not reach.
+kp13.141|R1|They survive heat and dryness for years. Akinetes and hormogonia belong to cyanobacteria.
+kp13.142|R1|At constant pressure this heat change is qp.
+kp13.143|A2|Squares: 64 + 36 + 36 + 8 = 144. 144 ÷ 4 = 36, and √36 = 6.0.
+kp13.144|R1|They showed that DNA is the substance that changes harmless bacteria.
+kp13.145|C1|A very negative E° means that the metal gives up electrons easily, like lithium (−3.04 V).
+kp13.146|C3|L = λ/4, but the antinode lies a little outside the open end, so λ is slightly more than 4l.
+kp13.148|C2|On the other plate PbSO₄ becomes PbO₂, and sulfuric acid is formed again.
+kp13.149|A3|The extension is proportional to L/d². For Y it is 2/4 = 1/2 of X, so the ratio is 2.
+kp13.150|R1|To approve OF something is to think it right.
+kp13.152|R1|It gives a brown colour or solid with ammonia.
+kp13.153|C3|X falls faster, so it is heavier. To hold it still in the same field, qE = mg needs more charge. The last two options were copied from the next question.
+kp13.154|R1|One chain runs 5′ to 3′ and the other 3′ to 5′: antiparallel.
+kp13.155|R1|The carbon of pig iron is burnt out there by the lining of haematite.
+kp13.158|R2|3d and 4s have nearly equal energy, so both can take part in bonding.
+kp13.159|A1|3.0 ÷ 12 = 0.25 mol.
+kp13.160|R1|It is said of the first friendly words between strangers.
+kp13.161|R1|Murein (peptidoglycan) is found in bacteria. Fungi have chitin.
+kp13.162|R1|H₂SO₄ + SO₃ → H₂S₂O₇. With water it gives two H₂SO₄.
+kp13.163|R1|The full order is radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.
+kp13.164|R1|It carries a gene of another organism.
+kp13.165|R1|Two N and four O atoms: it is hexadentate.
+kp13.166|A1|One-eighth is left after three half-lives, so 7/8 have decayed.
+kp13.167|R1|Lophotrichous means a tuft at one end; atrichous means none.
+kp13.168|C2|The P–X bond gets weaker from F to I, so it breaks more easily.
+kp13.169|A2|2λx = 3λy, so λx/λy = 3/2.
+kp13.170|R1|“Certainly” stands after the verb “is”.
+kp13.171|R1|He saw it in 1831 in cells of orchids.
+kp13.172|C1|Bromine takes electrons and is an electrophile. The others have a lone pair or a negative charge.
+kp13.173|A2|λ = 320 ÷ 400 = 0.8 m, and 0.2 m is a quarter of it: 2π/4 = π/2.
+kp13.174|R1|Rubisco there joins CO₂ to RuBP.
+kp13.175|C2|Only zinc has a more negative potential than iron, so it corrodes first and protects it. Our copy repeated the iron line three times; the usual values are put in.
+kp13.176|A1|Pressure = force ÷ area = kg m s⁻² ÷ m².
+kp13.177|A1|A pairs with U, U with A and G with C.
+kp13.178|R1|Fats are esters of glycerol and fatty acids.
+kp13.179|C2|mv²/r = GMm/r² gives v² = GM/r.
+kp13.180|R1|To denounce is to say openly that something is wrong.
+kp13.181|R1|They are the leucoplasts that store starch.
+kp13.182|A2|s² = 4.0 × 10⁻⁴, so s = 2.0 × 10⁻².
+kp13.183|C1|Speed, frequency and wavelength are tied by v = fλ. The amplitude depends only on the energy given.
+kp13.184|R1|The book says 20 bases. In practice 18 to 25 are used.
+kp13.185|R1|It falls there to about −90 °C, near 85 km.
+kp13.186|R1|1 THz = 10¹² Hz. Giga is 10⁹.
+kp13.187|R1|A hard coat or abscisic acid can cause it.
+kp13.189|C1|F = qvB sin θ, and sin 0° = 0.
+kp13.190|R2|“By the police” belongs next to “arrested”. In the option of the key the police seem to do the driving.
+kp13.192|R2|Radii fall slowly from left to right to about 124 pm and rise again at copper, 128 pm.
+kp13.193|R1|Its resistance falls when it gets warmer. That is useful in thermometers.
+kp13.194|R1|Changes in the water pressure of its cells move the leaves of Mimosa.
+kp13.195|C1|Ethanol and dimethyl ether both are C₂H₆O, but only one reacts with sodium.
+kp13.196|C1|Their waves have no fixed phase difference.
+kp13.197|R1|It is also called the mitral valve and stops blood from going back to the left atrium.
+kp13.198|R1|Fehling’s and Tollens’ reagents both oxidise aldehydes but not ordinary ketones.
+kp13.199|R1|k = R/N_A = 1.38 × 10⁻²³ J/K.
+kp13.200|R1|“Have been” becomes “had been” in reported speech.
