@@ -109,3 +109,57 @@
 7¦A3¦A step-down transformer with an efficiency of 80% takes 2 A at 250 V and gives 50 V. The output current is¦8 A¦10 A¦0.4 A¦12.5 A¦Output power = 0.8 × 500 = 400 W, and 400 ÷ 50 = 8 A.
 7¦A3¦An X-ray tube works at 25 kV. The shortest wavelength it gives is about (hc = 1240 eV nm)¦0.05 nm¦0.5 nm¦5 nm¦0.31 nm¦λ = 1240 ÷ 25 000 = 0.0496 nm.
 7¦A3¦The activity of a source falls from 960 to 60 counts a minute in 2 hours. Its half-life is¦30 minutes¦15 minutes¦40 minutes¦60 minutes¦960 → 480 → 240 → 120 → 60 is four half-lives in 120 minutes.
+7¦A2¦A ball is dropped from rest. How far does it fall in the first 3 s (g = 10 m s⁻²)?¦45 m¦30 m¦90 m¦15 m¦S = ½ × 10 × 3² = 45 m.
+7¦A2¦Two forces of 6 N and 8 N act at right angles. Their resultant is¦10 N¦14 N¦2 N¦48 N¦√(36 + 64) = 10 N.
+7¦C2¦A lift goes up with constant speed. A man in it presses on the floor with a force¦equal to his weight¦greater than his weight¦smaller than his weight¦of zero¦Without acceleration the net force is zero, so the floor carries just his weight.
+7¦A2¦A 60 kg man stands in a lift that goes up with an acceleration of 2 m s⁻² (g = 10). The floor pushes him with¦720 N¦600 N¦480 N¦120 N¦N = m(g + a) = 60 × 12.
+7¦A2¦A 1500 kg car travels at 20 m s⁻¹. The mean force that stops it in 5 s is¦6000 N¦300 N¦30 000 N¦7500 N¦a = 20 ÷ 5 = 4 m s⁻², and 1500 × 4 = 6000 N.
+7¦C2¦An air bag lowers the force on a driver because it¦makes the time of stopping longer¦makes his momentum larger¦stops the car sooner¦takes away his mass¦The change of momentum is the same, and F = Δp/Δt gets smaller.
+7¦A2¦A force of 50 N pulls a box 4 m along the floor at 60° to it. The work done is¦100 J¦200 J¦173 J¦50 J¦W = Fd cos 60° = 50 × 4 × 0.5.
+7¦C2¦A body falls freely. During the fall its total mechanical energy¦stays the same¦increases¦decreases¦becomes zero¦Potential energy turns into kinetic energy, as long as the air does not slow it.
+7¦A2¦An engine of 2 kW works for 5 minutes. The energy it gives is¦600 kJ¦10 kJ¦400 kJ¦6 kJ¦2000 W × 300 s = 600 000 J.
+7¦C2¦A stone tied to a string is whirled in a circle, and the string breaks. The stone flies off¦along the tangent¦towards the centre¦straight away from the centre¦in a smaller circle¦Without the pull it keeps the velocity that it had at that moment.
+7¦A2¦A fly-wheel speeds up from rest to 30 rad s⁻¹ in 6 s. Its angular acceleration is¦5 rad s⁻²¦180 rad s⁻²¦36 rad s⁻²¦0.2 rad s⁻²¦30 ÷ 6 = 5.
+7¦C2¦An astronaut in a satellite feels weightless because¦he and the satellite fall towards the earth together¦there is no gravity at that height¦his mass becomes zero¦the satellite stands still¦At 400 km gravity is still about 90% of its value on the ground.
+7¦C2¦A liquid flows through a pipe with a narrow part. In the narrow part¦the speed is higher and the pressure lower¦the speed and the pressure are higher¦the speed is lower and the pressure higher¦both are unchanged¦The same amount must pass each second, and Bernoulli's equation gives the lower pressure.
+7¦A2¦A body moves in simple harmonic motion with an angular frequency of 4 rad s⁻¹ and an amplitude of 0.5 m. Its greatest acceleration is¦8 m s⁻²¦2 m s⁻²¦4 m s⁻²¦16 m s⁻²¦ω²A = 16 × 0.5 = 8.
+7¦C2¦Soldiers break step on a bridge because of the danger of¦resonance¦refraction¦beats¦inertia¦If the steps fit the bridge's own frequency, its swing grows more and more.
+7¦A2¦Two tuning forks of 256 Hz and 260 Hz sound together. The number of beats heard in a second is¦4¦2¦516¦258¦The beat frequency is the difference of the two.
+7¦A2¦A string 1 m long fixed at both ends vibrates in one loop. The wavelength of the wave is¦2 m¦1 m¦0.5 m¦4 m¦One loop is half a wavelength.
+7¦C2¦Light from two ordinary lamps gives no interference pattern because the lamps¦have no fixed phase relation¦are too bright¦give longitudinal waves¦give only one colour¦Interference that can be seen needs coherent sources.
+7¦A2¦A diffraction grating has 5000 lines in a centimetre. The distance between two lines is¦2 × 10⁻⁶ m¦5 × 10⁻³ m¦2 × 10⁻⁴ m¦5 × 10⁻⁷ m¦0.01 m ÷ 5000 = 2 × 10⁻⁶ m.
+7¦A2¦A gas takes in 500 J of heat and does 200 J of work. Its internal energy¦rises by 300 J¦falls by 300 J¦rises by 700 J¦does not change¦ΔU = Q − W = 500 − 200.
+7¦C2¦When a gas is compressed quickly in a bicycle pump, it gets hot because¦work is done on it and little heat escapes¦heat flows in from the hand¦its molecules get larger¦its mass increases¦The change is nearly adiabatic, so the work raises its internal energy.
+7¦A2¦An ideal heat engine works between 400 K and 300 K. Its efficiency is¦25%¦75%¦33%¦100%¦1 − 300/400 = 0.25.
+7¦A2¦The mean kinetic energy of gas molecules is doubled when a gas at 27 °C is heated to¦327 °C¦54 °C¦600 °C¦127 °C¦It is proportional to the kelvin temperature: 300 K → 600 K.
+7¦A2¦The force between two charges is 8 N. If both charges are halved at the same distance, the force is¦2 N¦4 N¦1 N¦16 N¦F is proportional to q₁q₂: ½ × ½ = ¼.
+7¦C2¦A person inside a closed metal car is safe in lightning mainly because¦the field inside a hollow conductor is zero¦the tyres are full of air¦metal does not conduct¦glass stops all charges¦The charge stays on the outer surface.
+7¦A2¦The energy stored in a 10 μF capacitor at 200 V is¦0.2 J¦0.4 J¦2 J¦0.002 J¦½CV² = ½ × 10⁻⁵ × 40 000 = 0.2 J.
+7¦A2¦A charge of 120 C passes through a lamp in 1 minute. The current is¦2 A¦120 A¦0.5 A¦7200 A¦I = Q/t = 120 ÷ 60.
+7¦A2¦Resistors of 3 Ω and 6 Ω in parallel are joined to 12 V. The total current is¦6 A¦1.33 A¦4 A¦2 A¦The total is 2 Ω, and 12 ÷ 2 = 6 A.
+7¦C2¦The lamps in a house are joined in parallel so that¦each gets the full voltage and works alone¦the total resistance is as large as possible¦the same current flows in all¦no fuse is needed¦If one lamp fails, the others go on.
+7¦A2¦A heater of 1.5 kW is used for 4 hours a day. The units (kWh) used in 30 days are¦180¦45¦6¦1800¦1.5 × 4 × 30 = 180 kWh.
+7¦A2¦A wire of 0.5 m carries 4 A at right angles to a field of 0.3 T. The force on it is¦0.6 N¦6 N¦0.15 N¦2.4 N¦F = BIL = 0.3 × 4 × 0.5.
+7¦C2¦Two long parallel wires carry currents in the same direction. They¦attract each other¦repel each other¦do not affect each other¦turn at right angles¦Each lies in the field of the other. The ampere was once defined in this way.
+7¦A2¦The flux through a coil of 50 turns changes by 0.02 Wb in 0.5 s. The induced emf is¦2 V¦1 V¦0.5 V¦50 V¦50 × 0.02 ÷ 0.5 = 2 V.
+7¦C2¦A transformer does not work with a battery because¦a steady current gives no change of flux¦the battery has too much voltage¦iron cannot be magnetised by a battery¦the secondary has no turns¦An emf is induced only while the flux changes.
+7¦A2¦An alternating current has a peak value of 10 A. Its rms value is about¦7.1 A¦14.1 A¦5 A¦10 A¦10 ÷ √2 = 7.07 A.
+7¦C2¦A diode is used in a phone charger to¦let the current pass in one direction only¦raise the voltage¦store charge¦measure the current¦It changes alternating into direct current: rectification.
+7¦A2¦The energy of a photon of light with a wavelength of 620 nm is (hc = 1240 eV nm)¦2 eV¦0.5 eV¦4 eV¦20 eV¦1240 ÷ 620 = 2 eV.
+7¦C2¦In the photoelectric effect a brighter light of the same colour gives¦more electrons with the same greatest energy¦the same number of faster electrons¦fewer electrons¦no electrons at all¦More photons arrive, but each carries the same energy hf.
+7¦A2¦A nucleus with Z = 90 and A = 234 gives out a β⁻ particle. The new nucleus has¦Z = 91 and A = 234¦Z = 89 and A = 234¦Z = 88 and A = 230¦Z = 90 and A = 233¦A neutron turns into a proton, so Z grows by one and A stays.
+7¦C2¦In a nuclear reactor the job of graphite or heavy water is to¦slow the neutrons down¦take up all neutrons¦carry the electric current¦stop the gamma rays¦Slow neutrons split uranium-235 much better. Control rods absorb neutrons.
+7¦A3¦A shell of 4 kg at rest bursts into parts of 1 kg and 3 kg. The small part flies off at 90 m s⁻¹. The other moves at¦30 m s⁻¹¦90 m s⁻¹¦270 m s⁻¹¦60 m s⁻¹¦1 × 90 = 3 × v, in the opposite direction.
+7¦A3¦A projectile is thrown at 40 m s⁻¹ at 30° (g = 10 m s⁻²). Its time of flight is¦4 s¦2 s¦8 s¦6.9 s¦T = 2v sin θ/g = 2 × 40 × 0.5 ÷ 10.
+7¦A3¦A 0.5 kg ball falls 5 m and sinks 0.1 m into sand (g = 10 m s⁻²). The mean force of the sand is about¦255 N¦25 N¦50 N¦125 N¦Energy: mg × 5.1 = F × 0.1, so F = 25.5 ÷ 0.1.
+7¦A3¦A solid disc and a ring of equal mass and radius roll down the same slope from rest. At the bottom¦the disc arrives first¦the ring arrives first¦both arrive together¦neither turns¦The ring has the larger moment of inertia, so more of its energy goes into turning.
+7¦A3¦Water stands 5 m above a small hole in a tank (g = 10 m s⁻²). It leaves the hole at¦10 m s⁻¹¦5 m s⁻¹¦50 m s⁻¹¦100 m s⁻¹¦Torricelli: √(2gh) = √100.
+7¦A3¦A body in simple harmonic motion has its greatest speed 2 m s⁻¹. At half its amplitude the speed is about¦1.73 m s⁻¹¦1 m s⁻¹¦0.5 m s⁻¹¦1.41 m s⁻¹¦v = ω√(A² − A²/4) = 0.866 × 2.
+7¦A3¦A source of 600 Hz moves towards a listener at 20 m s⁻¹. With sound at 320 m s⁻¹ he hears¦640 Hz¦565 Hz¦620 Hz¦637.5 Hz¦600 × 320 ÷ (320 − 20) = 640 Hz.
+7¦A3¦Two moles of an ideal gas expand at a constant pressure and get 10 K warmer (R = 8.3 J mol⁻¹ K⁻¹). The work done is¦166 J¦83 J¦415 J¦249 J¦W = PΔV = nRΔT = 2 × 8.3 × 10.
+7¦A3¦Three charges of +q sit at the corners of an equal-sided triangle. The electric field at its centre is¦zero¦three times that of one charge¦that of one charge¦twice that of one charge¦The three equal fields stand at 120° to each other and cancel. The potentials add up.
+7¦A3¦A 12 V battery with 1 Ω inside drives a current through 5 Ω. The power given to the 5 Ω is¦20 W¦24 W¦28.8 W¦4 W¦I = 12 ÷ 6 = 2 A, and 2² × 5 = 20 W.
+7¦A3¦An electron moves in a straight line through crossed fields E = 6000 V m⁻¹ and B = 0.002 T. Its speed is¦3 × 10⁶ m s⁻¹¦12 m s⁻¹¦3 × 10³ m s⁻¹¦1.2 × 10⁷ m s⁻¹¦eE = evB, so v = E/B.
+7¦A3¦A coil of 100 turns and 0.01 m² turns 50 times a second in a field of 0.1 T. The greatest emf is about¦31 V¦5 V¦314 V¦0.1 V¦NBAω = 100 × 0.1 × 0.01 × 314 = 31.4 V.
+7¦A3¦Light of 4.0 eV falls on a metal and the fastest electrons are stopped by 1.5 V. The longest wavelength that frees electrons is (hc = 1240 eV nm)¦496 nm¦310 nm¦827 nm¦225 nm¦Φ = 4.0 − 1.5 = 2.5 eV, and 1240 ÷ 2.5 = 496.
+7¦A3¦A sample has 8 × 10¹⁰ atoms and a half-life of 3 days. The number that has decayed after 9 days is¦7 × 10¹⁰¦1 × 10¹⁰¦4 × 10¹⁰¦6 × 10¹⁰¦Three half-lives leave 1/8, that is 1 × 10¹⁰, so 7 × 10¹⁰ are gone.

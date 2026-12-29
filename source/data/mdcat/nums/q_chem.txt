@@ -83,3 +83,61 @@
 6¦C3¦Which change makes more SO₃ from 2SO₂ + O₂ ⇌ 2SO₃ (heat is given out)?¦Higher pressure and lower temperature¦Lower pressure and higher temperature¦Higher pressure and higher temperature¦Adding a catalyst only¦Three moles become two, so pressure helps, and an exothermic reaction is favoured by cold. A catalyst only saves time.
 6¦A3¦An organic compound C₄H₈ gives the same product with HBr with or without peroxide. It is¦but-2-ene¦but-1-ene¦2-methylpropene¦butane¦But-2-ene is symmetrical, so both ways of adding give 2-bromobutane.
 6¦C3¦Aniline, benzene, nitrobenzene and toluene are brominated. The fastest is¦aniline¦benzene¦nitrobenzene¦toluene¦–NH₂ gives its lone pair to the ring and makes it far richer in electrons than –CH₃ does.
+6¦A2¦A sample of a gas of 4.4 g has a volume of 2.24 dm³ at STP. Its molar mass is¦44 g/mol¦22 g/mol¦4.4 g/mol¦88 g/mol¦2.24 ÷ 22.4 = 0.1 mol, and 4.4 ÷ 0.1 = 44.
+6¦A2¦How many grams of NaOH (molar mass 40) are needed for 250 cm³ of a 0.4 M solution?¦4 g¦16 g¦10 g¦1.6 g¦0.4 × 0.25 = 0.1 mol, and 0.1 × 40 = 4 g.
+6¦A2¦The percentage of nitrogen in urea, CO(NH₂)₂ (molar mass 60), is about¦47%¦28%¦23%¦60%¦28 of 60 is 46.7%. This is why urea is the main nitrogen fertiliser.
+6¦A2¦Magnesium burns: 2Mg + O₂ → 2MgO. The mass of oxygen used by 4.8 g of magnesium (Mg = 24) is¦3.2 g¦1.6 g¦6.4 g¦4.8 g¦4.8 ÷ 24 = 0.2 mol of Mg needs 0.1 mol of O₂, that is 3.2 g.
+6¦C2¦Two samples of water from a river and from a burning candle have the same share of hydrogen and oxygen by mass. This shows the law of¦constant composition¦mass action¦partial pressures¦octaves¦A pure compound always has its elements in the same proportion by mass.
+6¦A2¦An atom has 17 protons and 20 neutrons. Its symbol is¦³⁷Cl¦²⁰Cl¦³⁷Ca¦¹⁷Ne¦The protons decide the element, and 17 + 20 = 37 is the mass number.
+6¦C2¦When an electron in an atom jumps from a higher to a lower orbit, the atom¦gives out a photon¦takes in a photon¦loses the electron¦gains a proton¦The energy of the photon equals the gap between the two orbits.
+6¦A2¦The number of unpaired electrons in an atom of oxygen (Z = 8) is¦2¦0¦1¦4¦In 2p⁴ one orbital holds a pair and the other two hold one electron each.
+6¦A2¦The set of quantum numbers that is not possible is¦n = 2, l = 2, m = 0¦n = 3, l = 2, m = −1¦n = 2, l = 1, m = +1¦n = 1, l = 0, m = 0¦l can be at most n − 1, so for n = 2 it is 0 or 1.
+6¦A2¦A gas at 2 atm has a volume of 6 dm³. At the same temperature and 3 atm its volume is¦4 dm³¦9 dm³¦12 dm³¦1 dm³¦PV = constant: 2 × 6 ÷ 3 = 4 dm³.
+6¦A2¦Helium (4) and methane (16) escape through the same tiny hole. Helium is faster by a factor of¦2¦4¦16¦8¦By Graham's law √(16/4) = 2.
+6¦C2¦Real gases behave most like an ideal gas at¦low pressure and high temperature¦high pressure and low temperature¦high pressure and high temperature¦low pressure and low temperature¦The molecules are then far apart and move so fast that their attraction hardly matters.
+6¦C2¦Liquid air is separated into nitrogen and oxygen by slow warming, because the two have different¦boiling points¦colours¦smells¦charges¦Nitrogen boils off first at −196 °C and oxygen at −183 °C.
+6¦C2¦Ether feels colder on the skin than water because it¦evaporates faster and takes heat from the skin¦is a colder liquid when stored¦reacts with the skin¦has stronger hydrogen bonds¦Weak forces between its molecules let it evaporate quickly.
+6¦C2¦Iodine crystals melt easily but sodium chloride does not. In solid iodine the molecules are held by¦London forces¦ionic bonds¦a network of covalent bonds¦metallic bonds¦These forces between I₂ molecules are weak. Ions attract each other much more strongly.
+6¦C2¦Copper can be drawn into a wire, but a crystal of salt breaks when hit. In copper¦layers of ions slide while the free electrons still hold them¦the atoms are joined by fixed directed bonds¦positive and negative ions stand in turn¦there are no bonds¦In salt a shift brings equal charges together, and they push the crystal apart.
+6¦A2¦For N₂ + 3H₂ ⇌ 2NH₃ the relation between the two constants is¦Kp = Kc(RT)⁻²¦Kp = Kc(RT)²¦Kp = Kc¦Kp = Kc(RT)⁴¦Δn = 2 − 4 = −2.
+6¦A2¦The pOH of a solution is 4. Its pH and nature are¦10 and basic¦4 and acidic¦10 and acidic¦18 and basic¦pH + pOH = 14 at 25 °C, and above 7 a solution is basic.
+6¦C2¦Blood keeps its pH near 7.4 although acids are formed all the time. The main pair that does this is¦H₂CO₃ and HCO₃⁻¦HCl and Cl⁻¦NaOH and Na⁺¦H₂SO₄ and SO₄²⁻¦HCO₃⁻ takes up extra H⁺, and the CO₂ formed is breathed out.
+6¦C2¦Aqueous sodium carbonate is basic because¦the carbonate ion takes H⁺ from water¦the sodium ion takes OH⁻ from water¦it contains OH groups¦carbon dioxide is a base¦CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻. It is the salt of a weak acid and a strong base.
+6¦A2¦A first order reaction has k = 0.0693 min⁻¹. Its half-life is¦10 min¦0.1 min¦6.93 min¦20 min¦t½ = 0.693/k = 0.693 ÷ 0.0693 = 10.
+6¦C2¦Food in a pressure cooker is ready sooner mainly because¦water boils there at a higher temperature¦the activation energy becomes zero¦the pressure breaks the food¦less water is present¦At about 120 °C many more molecules have the energy to react.
+6¦C2¦In a multi-step reaction the rate is set by¦the slowest step¦the first step in every case¦the fastest step¦the last step in every case¦It is like a narrow gate through which all must pass: the rate-determining step.
+6¦C2¦Dissolving ammonium nitrate in water makes the beaker cold. The process is¦endothermic¦exothermic¦without any heat change¦a combustion¦Heat is taken from the water. Instant cold packs use this.
+6¦A2¦C + O₂ → CO₂ has ΔH = −394 kJ and CO + ½O₂ → CO₂ has −283 kJ. ΔH for C + ½O₂ → CO is¦−111 kJ¦−677 kJ¦+111 kJ¦+677 kJ¦By Hess's law −394 − (−283) = −111 kJ.
+6¦A2¦In the reaction Zn + CuSO₄ → ZnSO₄ + Cu the oxidising agent is¦Cu²⁺¦Zn¦SO₄²⁻¦Zn²⁺¦It takes two electrons from zinc and is itself reduced to copper.
+6¦A2¦The oxidation number of manganese in K₂MnO₄ is¦+6¦+7¦+4¦+2¦2(+1) + x + 4(−2) = 0. In KMnO₄ it would be +7.
+6¦C2¦When molten sodium chloride is electrolysed, the product at the anode is¦chlorine¦sodium¦hydrogen¦oxygen¦Cl⁻ ions give their electrons there. Without water no hydrogen or oxygen can form.
+6¦C2¦The bond angle falls from CH₄ to NH₃ to H₂O because of the growing number of¦lone pairs¦hydrogen atoms¦π bonds¦protons in hydrogen¦Lone pairs repel more than bonding pairs: 109.5°, 107.5° and 104.5°.
+6¦C2¦Carbon dioxide has polar bonds but no dipole moment, because¦its two equal dipoles point in opposite directions¦oxygen and carbon have the same electronegativity¦it is a gas¦it has ionic bonds¦The molecule is straight, O=C=O, so the two effects cancel.
+6¦A2¦The number of σ and π bonds in ethyne, C₂H₂, is¦3 and 2¦2 and 3¦5 and 0¦4 and 1¦There are two C–H σ bonds, and the triple bond has one σ and two π.
+6¦C2¦The first ionisation energy of nitrogen is higher than that of oxygen because nitrogen has¦a half-filled 2p subshell¦a larger atom¦more protons¦a filled 2p subshell¦Three single p electrons are a stable set. In oxygen a pair in one orbital repels itself.
+6¦C2¦Which oxide reacts with both acids and bases?¦Al₂O₃¦Na₂O¦SO₃¦MgO¦It is amphoteric. Metal oxides on the left are basic, and non-metal oxides are acidic.
+6¦C2¦Zinc ions are colourless but copper(II) ions are blue in water, because zinc ions have¦a full d subshell¦no electrons at all¦one unpaired d electron¦a half-filled d subshell¦With 3d¹⁰ no electron can jump between d orbitals. Cu²⁺ is 3d⁹.
+6¦A2¦The charge on the complex ion made of one Fe³⁺ and six CN⁻ ions is¦−3¦+3¦−6¦−4¦+3 + 6(−1) = −3. This is the ferricyanide ion.
+6¦A2¦The number of structural isomers of pentane, C₅H₁₂, is¦3¦2¦5¦4¦They are pentane, 2-methylbutane and 2,2-dimethylpropane.
+6¦A2¦Propene reacts with HBr without peroxide. The main product is¦2-bromopropane¦1-bromopropane¦1,2-dibromopropane¦propane¦H goes to the carbon with more hydrogen atoms (Markownikoff), through the more stable carbocation.
+6¦C2¦Benzene prefers substitution to addition because addition would¦destroy its stable ring of shared electrons¦need no energy¦make it more aromatic¦break all its C–H bonds¦The delocalised electrons make it about 150 kJ/mol more stable than expected.
+6¦A2¦2-Chlorobutane is heated with alcoholic KOH. The main product is¦2-butene¦1-butene¦2-butanol¦butane¦HCl is lost, and the alkene with more alkyl groups on the double bond forms in greater amount.
+6¦C2¦Ethanol dissolves in water in any amount, but ethane hardly at all. Ethanol¦forms hydrogen bonds with water¦has a larger mass¦is an ionic compound¦reacts with water to a gas¦Its OH group fits in among the water molecules.
+6¦A2¦Which compound gives a yellow solid with iodine and sodium hydroxide?¦Ethanol¦Methanol¦1-Propanol¦Methanoic acid¦The iodoform test needs CH₃CO– or CH₃CH(OH)–. Ethanol has the second.
+6¦A2¦Tollens' reagent tells apart¦propanal and propanone¦ethanol and methanol¦propanone and butanone¦ethane and propane¦The aldehyde gives a silver mirror and the ketone does not.
+6¦C2¦Ethanoic acid boils at a higher temperature than 1-propanol, though both have a molar mass of 60. The acid¦forms pairs of molecules with two hydrogen bonds¦has more carbon atoms¦is fully ionised as a liquid¦has no OH group¦These dimers need more energy to separate: 118 °C against 97 °C.
+6¦A2¦Ethyl ethanoate is boiled with sodium hydroxide solution. The products are¦sodium ethanoate and ethanol¦ethanoic acid and ethane¦sodium ethoxide and water¦ethanal and ethanol¦This is saponification, the way in which soap is made from fats.
+6¦A3¦A mixture of 20 g CaCO₃ and SiO₂ gives 1.12 dm³ of CO₂ at STP with acid (CaCO₃ = 100). The share of CaCO₃ is¦25%¦50%¦5%¦75%¦1.12 ÷ 22.4 = 0.05 mol, so 5 g of CaCO₃, and 5 of 20 is 25%.
+6¦A3¦25 cm³ of an acid H₂X needs 50 cm³ of 0.1 M NaOH. The molarity of the acid is¦0.1 M¦0.2 M¦0.05 M¦0.4 M¦NaOH: 0.005 mol, so H₂X: 0.0025 mol in 0.025 dm³.
+6¦A3¦Two flasks at the same temperature are joined: 1 dm³ of N₂ at 3 atm and 2 dm³ of O₂ at 6 atm. The final pressure is¦5 atm¦9 atm¦4.5 atm¦3 atm¦(1 × 3 + 2 × 6) ÷ 3 = 15 ÷ 3 = 5 atm.
+6¦A3¦The pH of a solution rises from 3 to 6. The concentration of H⁺ has become¦1000 times smaller¦2 times smaller¦3 times smaller¦1000 times larger¦Each step of one unit is a factor of ten: 10³.
+6¦A3¦PCl₅ ⇌ PCl₃ + Cl₂. One mole of PCl₅ is 50% split in a 1 dm³ flask. Kc is¦0.5¦0.25¦1¦2¦At equilibrium there are 0.5, 0.5 and 0.5 mol: 0.5 × 0.5 ÷ 0.5.
+6¦A3¦For a reaction ΔH = −50 kJ and the activation energy is 80 kJ. The activation energy of the reverse reaction is¦130 kJ¦30 kJ¦80 kJ¦50 kJ¦The products lie 50 kJ lower, so the way back is 80 + 50.
+6¦A3¦The bond energies are H–H 436, Cl–Cl 242 and H–Cl 431 kJ/mol. ΔH for H₂ + Cl₂ → 2HCl is¦−184 kJ¦+184 kJ¦−247 kJ¦+247 kJ¦Broken: 436 + 242 = 678. Made: 2 × 431 = 862. 678 − 862 = −184.
+6¦A3¦Mg²⁺/Mg is −2.37 V and Cu²⁺/Cu is +0.34 V. The emf of a Mg–Cu cell is¦2.71 V¦2.03 V¦−2.71 V¦1.36 V¦0.34 − (−2.37) = 2.71 V.
+6¦C3¦Which chloride has the most covalent bond?¦AlCl₃¦NaCl¦MgCl₂¦KCl¦The small Al³⁺ ion with three charges pulls the electrons of chloride most strongly (Fajans' rules).
+6¦C3¦The atoms of zirconium and hafnium are almost equal in size although hafnium lies below. The cause is¦the poor shielding by the 4f electrons¦the loss of protons in hafnium¦the full 5p subshell of zirconium¦the liquid state of hafnium¦Fourteen protons are added while the 4f electrons shield badly: the lanthanide contraction.
+6¦A3¦A compound C₄H₁₀O does not react with sodium. It is most likely¦an ether¦a primary alcohol¦a tertiary alcohol¦a secondary alcohol¦All alcohols set hydrogen free with sodium. An ether has no O–H group.
+6¦A3¦CH₃CH₂Br → X with KCN, then X → Y with acid and water. Y is¦propanoic acid¦ethanoic acid¦propanamine¦butanoic acid¦X is CH₃CH₂CN with three carbons, and the nitrile group becomes COOH.
+6¦C3¦Which acid is the strongest?¦CF₃COOH¦CH₃COOH¦CH₂ClCOOH¦HCOOH¦Three fluorine atoms pull electrons and make the anion stable.
+6¦A3¦A peptide is made from one glycine (75) and one alanine (89). Its molar mass is¦146¦164¦182¦128¦One water is lost: 75 + 89 − 18 = 146.
