@@ -1,0 +1,113 @@
+ba25.85|C1|Heat makes the molecules move more and stay a little farther apart, so a liquid expands. This is how a thermometer works.
+ba25.91|C2|NaOH melts without breaking up. Hydroxides of Li, Mg and Ca change to the oxide and water on heating, because their small ions pull strongly on OH⁻.
+ba26.97|C2|The COOH group mixes with water, but the hydrocarbon chain does not. As the chain gets longer, solubility falls; acids with more than five carbons hardly dissolve.
+is25.123|C1|Reactants are used up as time passes, so collisions become fewer and the rate falls.
+is26.96|R1|Electronegativity falls down a group and rises across a period, so caesium, at the bottom left, is the lowest (0.79) and fluorine the highest (4.0).
+is26.98|R1|d-block elements are the outer transition elements. f-block elements, whose inner f orbitals fill, are the inner transition elements.
+is26.121|A2|The ion has 18 electrons, three of them gained, so the atom has 15: phosphorus, 3s² 3p³. Three shells mean Period III and five outer electrons mean Group VA.
+kp26.126|C2|Carbon has no d orbitals to accept a lone pair from water, and its four chlorine atoms cover it, so CCl₄ does not react. Si, Ge and Pb have d orbitals and are hydrolysed.
+nu25.61|C1|All four are in period 3, where ionisation energy generally rises to the right. Mg, farthest left, has the lowest (738 kJ mol⁻¹, against 786 for Si).
+nu25.62|C1|Each step down a group adds a shell, so the radius grows: Be < Mg < Ca < Sr < Ba.
+nu26.76|C2|Ar has a full outer shell of 8, whose electrons repel one another. Its radius is also measured between atoms that are not bonded (van der Waals radius), which makes it look larger than Cl.
+nu26.79|C1|Electronegativity falls down the group as atoms grow, so the rising order is Ba < Sr < Ca < Mg < Be.
+pu26.100|C2|Across a period positive ions become smaller and carry more charge, so they attract the negative ions more strongly.
+pu26.126|C2|P³⁻ has 18 electrons held by only 15 protons, so it is the largest (212 pm). Cl⁻ has 17 protons for the same 18 electrons; Na⁺ has only 10 electrons.
+si25.91|A3|32 g O₂ = 1 mol, which needs 2 mol Mg = 48 g (2Mg + O₂ → 2MgO). 50 − 48 = 2 g Mg is left.
+si26.95|C1|A longer bond has its nuclei farther from the shared electrons, so it is weaker: H–I is longer and weaker than H–F.
+si26.99|R1|2Na + 2H₂O → 2NaOH + H₂. The hydroxide makes the water alkaline, hence “alkali metals”.
+si26.117|C1|Each step adds a proton and an electron in the same shell. The stronger nucleus pulls the shell in, so the radius falls.
+si26.118|C2|The 3d electrons go into an inner shell and shield the 4s electrons a little more each time. This partly cancels the growing nuclear charge, so the radii hardly change.
+pu25.88|A1|Boron (Z = 5) is 1s² 2s² 2p¹. Only the 2p electron is unpaired.
+ba25.106|C2|A chiral molecule has no plane or centre of symmetry, so it cannot be placed on its mirror image. A carbon with four different groups is the usual reason.
+is25.89|R1|(+) and (−) tartaric acid are mirror images that do not match when placed on each other: enantiomers. The meso form is a diastereomer of both.
+is25.109|C2|Both are ethers C₄H₁₀O, but the carbon atoms are shared differently on the two sides of the oxygen (2 + 2 and 1 + 3): metamerism.
+is26.104|R1|In homolytic cleavage the bond breaks evenly, and each part keeps one electron: free radicals. Heterolytic cleavage gives ions.
+pu26.112|C1|Each carbon of the double bond in CH₃–CH=CH–CH₃ carries two different groups, and the double bond cannot turn, so cis and trans forms exist.
+si25.85|C2|Metamers differ in the way atoms are joined, so metamerism is structural isomerism. The other three differ only in the arrangement in space.
+si26.124|R1|–CHO at the end of a chain is the aldehyde group; this compound is propanal. A ketone has CO between two carbons.
+ba25.103|C2|The alkylating agent is an electrophile, so the ring richest in electrons reacts best. CH₃ gives electrons (toluene); NO₂ and CHO take them away and stop this reaction.
+ba25.110|C2|With a Lewis acid, chlorine enters the ring at the ortho and para positions. Two ortho places against one para make ortho the larger product, about 58% to 42%.
+ba25.117|C2|UV light makes bromine radicals, which attack the side chain, not the ring: C₆H₅CH₃ → C₆H₅CH₂Br, benzyl bromide. With FeBr₃ in the dark the ring would react.
+ba26.95|C3|NH₃ (nucleophile) adds to the C=O carbon, then Cl⁻ leaves and the C=O comes back: CH₃COCl + NH₃ → CH₃CONH₂ + HCl. Addition, then elimination.
+ba26.122|R2|In UV light benzene adds three Cl₂ and loses its double bonds: C₆H₆Cl₆, 1,2,3,4,5,6-hexachlorocyclohexane. With FeCl₃ it would give chlorobenzene.
+is25.105|R2|Benzene with OH at 1,3 is resorcinol. 1,2 is catechol and 1,4 hydroquinone; pyrogallol has three OH groups.
+is25.107|C1|Each C=C takes up one Cl₂. Three molecules are added, so the ring has the equivalent of three double bonds.
+is26.102|C1|In CH₂=CH–CH=CH₂ the double bonds are separated by one single bond, so the pi electrons spread over four carbons (conjugation), which adds stability.
+is26.103|C1|Four ethyl groups sit on one carbon, which is named as methane: tetraethyl methane. The IUPAC name is 3,3-diethylpentane.
+kp25.118|R1|Propagation: Cl• + CH₄ → •CH₃ + HCl, then •CH₃ + Cl₂ → CH₃Cl + Cl•. Initiation is the splitting of Cl₂ by light.
+kp25.122|C1|The pi electrons of ethene lie above and below the plane, are loosely held and are open to attack by Br₂. Ethane has only strong sigma bonds.
+kp25.123|C1|The electrophile takes the place of one H⁺ on the ring, so the aromatic system is kept.
+kp25.162|R1|The six p orbitals overlap all round the ring, so the pi electrons belong to the whole molecule: delocalised.
+kp26.128|C1|With plenty of chlorine the four hydrogens are replaced one after another: CH₃Cl → CH₂Cl₂ → CHCl₃ → CCl₄. With excess methane, CH₃Cl is the main product.
+kp26.130|R1|Removing water is dehydration, done with conc. H₂SO₄ or hot Al₂O₃. Removing HX from an alkyl halide is dehydrohalogenation.
+kp26.132|C1|Addition would break the stable ring of electrons, so benzene prefers substitution. Alkenes have no such stability to lose and add easily.
+nu26.84|C1|The weak pi bond opens and takes up two new atoms or groups, so alkenes mostly give addition reactions (electrophilic).
+pu25.89|C1|FeCl₃ helps to make the electrophile Cl⁺, which replaces H⁺ on the ring: electrophilic substitution. Free radicals need UV light.
+pu25.108|C2|An sp carbon has 50% s character, so it pulls the C–H electrons strongly and lets H⁺ go. So 1-alkynes react with sodium and ammoniacal AgNO₃.
+si25.111|C2|CH₂=CH–C≡CH: numbering from the double-bond end or the triple-bond end gives the same numbers (1 and 3), so the double bond gets the lower one: but-1-en-3-yne.
+si25.118|R1|Every carbon in benzene is sp² hybridised, so “sp³ hybridisation” is the untrue statement.
+si26.85|C1|The OH group feeds electrons into the ring, which makes it attractive to electrophiles. Phenol therefore gives electrophilic substitution, easily and at ortho/para.
+si26.103|C3|Halogens pull electrons through the sigma bond (so the ring reacts more slowly) but share a lone pair with the ring, which favours ortho/para. COOH and CN direct to meta; OH activates.
+si26.115|R1|UV light splits Cl₂ into radicals and starts the chain reaction. In the dark and cold nothing happens.
+ba25.125|C2|Iodine is the largest and least electronegative halogen; its electrons are loosely held and the C–I bond is the weakest, so R–I reacts most easily.
+ba26.87|R1|E2 means elimination, bimolecular: base and halide take part in one step, with second-order kinetics and no carbocation. First order and a carbocation belong to E1.
+is25.121|C2|Alcoholic KOH removes HBr (elimination). By Zaitsev’s rule the alkene with more groups on the double bond is the main product: 2-butene. Aqueous KOH would give 2-butanol.
+is26.106|C1|Markovnikov’s rule: H goes to the carbon with more hydrogens, so the more stable secondary carbocation forms.
+is26.108|C1|R–X + KCN → R–CN + KX: the CN group brings one more carbon. Hydrolysis then gives an acid with a longer chain.
+kp26.135|R1|Fluorine is small, so the C–F bond is short and strong (about 485 kJ mol⁻¹). The order is C–F > C–Cl > C–Br > C–I.
+nu26.75|C1|Down the halogen group atoms get larger and the outer electron is held less tightly, so F > Cl > Br. In period 2, N is above O and C is above B, so the other orders fail.
+nu26.86|C1|Breaking the C–X bond decides the speed. C–I is the weakest and C–F the strongest: R–I > R–Br > R–Cl > R–F.
+nu26.87|C1|The carbon with the OH group is joined to three other carbons, so it is a tertiary alcohol (tert-butyl alcohol).
+pu26.94|C1|In E1 the slow step is R–X → R⁺ + X⁻, with only the halide in it. So rate = k[R–X], and the base has no effect.
+si26.125|R3|A mild reducing agent in the cold stops at the aldehyde. LiAlH₄ is stronger and goes on to the alcohol.
+ba25.87|C1|Diethyl ether has only weak forces between its molecules and boils at 35 °C. Methanol boils at 65, benzene at 80 and water at 100 °C.
+ba26.120|C1|Dehydration needs something that removes water: hot alumina, H₂SO₄ or H₃PO₄. Carbon monoxide does not do this.
+is25.92|C2|Water adds across C=O: H to the oxygen and OH to the carbon. So (CH₃)₂CO becomes (CH₃)₂C(OH)₂, propane-2,2-diol.
+is26.109|R1|Phenol + 3Br₂ → 2,4,6-tribromophenol, a white precipitate, at once and without a catalyst. This is a test for phenol.
+kp25.142|C1|By Markovnikov’s rule H joins the end carbon and OH the middle one: propan-2-ol.
+nu26.88|R1|Phenol and formaldehyde join to make bakelite, one of the first plastics.
+pu25.93|C2|When phenol loses H⁺, the negative charge of the phenoxide ion spreads into the ring (resonance), so phenol is a weak acid and reacts with NaOH. An alkoxide ion has no such help.
+pu26.84|R1|Bromine water loses its colour and a white precipitate of 2,4,6-tribromophenol appears.
+pu26.116|R1|“Aqueous” means dissolved in water, so water is the solvent and methanol the solute.
+si26.87|R1|Concentrated HNO₃ puts in three NO₂ groups: 2,4,6-trinitrophenol, called picric acid. Dilute acid gives o- and p-nitrophenol.
+ba25.104|C1|LiAlH₄ adds hydrogen to C=O. A ketone has two carbon groups on that carbon, so it gives a secondary alcohol: R₂C=O → R₂CHOH.
+ba26.102|C2|Ammonia adds to C=O and water leaves, giving C=N, an imine: CH₃CHO + NH₃ → CH₃CH=NH + H₂O.
+is25.90|C2|C₆H₅–CO–CH₃ has a two-carbon chain with C=O at carbon 1 and a phenyl group on it: 1-phenylethanone. “Methyl phenyl ketone” and acetophenone are common names.
+is25.93|C2|Fehling’s solution is reduced by aliphatic aldehydes such as acetaldehyde, giving red Cu₂O. Aromatic aldehydes (benzaldehyde) and ketones do not react.
+is26.112|C1|The silver mirror (Tollens’) test is given by aldehydes. CH₃CHO is ethanal; the others are an alcohol, an acid and a ketone.
+is26.114|C1|R–CHO → R–CH₂OH (primary) and R₂CO → R₂CHOH (secondary). Tertiary alcohols need a Grignard reagent.
+kp26.137|C1|LiAlH₄ is strong enough to split an ester and reduce it: RCOOR′ → RCH₂OH + R′OH. Both products are alcohols.
+kp26.138|C2|An aldehyde has only one alkyl group, so its carbon is less crowded and more positive than that of a ketone, and nucleophiles add faster.
+kp26.139|R1|Tollens’ reagent, ammoniacal silver nitrate, gives a mirror of silver with aldehydes. Fehling’s and Benedict’s give a red precipitate.
+nu26.89|C2|Strong oxidation breaks propanone between the carbonyl carbon and a methyl carbon, giving acetic acid (2 C) and formic acid (1 C).
+pu25.83|C1|Formaldehyde, HCHO, has one carbon, and so does methanol: HCHO + 2[H] → CH₃OH. The carbon number does not change on reduction.
+pu25.106|C1|Acidified K₂Cr₂O₇ is an oxidising agent and turns from orange to green. LiAlH₄, NaBH₄ and HI are reducing agents.
+pu26.96|C1|RMgX + HCHO, then acid, gives RCH₂OH, a primary alcohol. Other aldehydes give secondary and ketones tertiary alcohols.
+pu26.103|C1|I₂ with NaOH gives yellow iodoform, CHI₃, only if CH₃CO– (or CH₃CHOH–) is present. The Lucas test is for alcohols.
+pu26.120|A3|2-oxopentanal is CH₃CH₂CH₂–CO–CHO. NaBH₄ reduces both carbonyl groups, so the product is pentane-1,2-diol, CH₃CH₂CH₂CH(OH)CH₂OH.
+si26.98|C1|RCOCl + H₂ over poisoned palladium (Rosenmund reduction) gives RCHO. The poison stops it going on to the alcohol.
+ba25.96|R2|Pentanoic acid, C₄H₉COOH, is valeric acid. Caproic acid has 6 carbons, stearic acid 18, and oxalic acid is a diacid with 2.
+ba25.102|C1|C₆H₅OH + CH₃COCl → CH₃COOC₆H₅ + HCl. The product, phenyl acetate, is an ester.
+ba26.103|C1|CH₃CH₂CO– comes from propanoic acid and –OCH₃ from methanol. The part with C=O is always the acid part.
+ba26.104|C1|Acid + alcohol ⇌ ester + water: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. This is Fischer esterification.
+kp25.149|C1|Phenylhydrazine reacts with C=O of aldehydes and ketones to form crystals of phenylhydrazone. Butanal is the only aldehyde here.
+nu25.56|C1|An ester needs an acid and an alcohol. Ethanol is the only alcohol listed.
+nu26.92|R2|P₂O₅ takes one water molecule from two of acetic acid: 2CH₃COOH → (CH₃CO)₂O + H₂O.
+pu25.91|C1|RCOOH + NH₃ → RCOONH₄; on heating it loses water to give the amide RCONH₂.
+pu26.119|R1|CH₃COOH + SOCl₂ → CH₃COCl + SO₂ + HCl. The side products are gases, so the acyl chloride is easy to purify. PCl₅ and PCl₃ also work.
+si25.86|R1|HCOOH + C₂H₅OH ⇌ HCOOC₂H₅ + H₂O: ethyl formate, an ester.
+ba26.92|C1|Heat unfolds the protein (denaturation) and the chains stick together in lumps, as in a boiled egg.
+is26.116|R1|A conjugated protein = protein + a non-protein (prosthetic) group, such as haem in haemoglobin. Simple proteins give only amino acids.
+kp25.137|C1|The alpha helix is a secondary structure held by hydrogen bonds, which heat breaks easily. The primary structure (peptide bonds) survives.
+nu25.57|C2|Collagen, 25 to 35% of the protein in animals, gives only amino acids on hydrolysis, so it is a simple protein.
+nu25.58|R1|Collagen is the strong fibre of skin, tendon, cartilage and bone. Lecithin and cholesterol are lipids.
+nu26.94|R1|Myosin (with actin) slides to shorten the muscle. Albumin and globulin are blood proteins and collagen gives strength.
+pu25.95|R1|Lipase splits fats into fatty acids and glycerol. Amylase acts on starch, protease on protein and urease on urea.
+ba25.95|R1|Nylon 6,6 is made from hexamethylene diamine (6 C) and adipic acid (6 C) with loss of water.
+ba25.114|R1|Casein glue is made from milk protein. The other three are synthetic.
+is26.117|R1|Acrylate polymers stay sticky and hold when pressed, as on tapes and labels: pressure-sensitive adhesives.
+kp26.141|R1|Hot-melt adhesive is applied as a hot liquid and sets as it cools, so it is quick for packing and binding books.
+kp26.142|C1|Condensation polymers lose a small molecule at every link; nylon-6,6 loses water. The others form by simple addition of C=C units.
+si25.113|R1|Super glue (cyanoacrylate) sets in seconds in a very thin layer, which suits small metal and stone pieces.
+si25.115|C1|PVC forms by adding vinyl chloride units with nothing lost. Nylons and polyesters are condensation polymers.
+si25.88|A2|CH₃Cl has four sigma bonds. Three C–H bonds are sp³–s overlap, but the C–Cl bond is sp³–p. So the number due to sp³–s overlap is 3.

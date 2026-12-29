@@ -1,0 +1,255 @@
+B1.1|R1|=
+B1.2|R1|=
+B1.3|R1|=
+B1.4|R2|Herpes viruses have double-stranded DNA. Mumps, polio and influenza viruses all carry RNA.
+B1.5|C2|=
+B1.6|R1|=
+B1.7|C1|=
+B1.8|R1|An adenovirus capsid is an icosahedron with 20 faces and 252 capsomeres. The herpes virus capsid has 162.
+B1.9|R2|A prion is only a misfolded protein that makes normal proteins misfold (mad cow disease). A viroid is the opposite: naked RNA without protein.
+B1.10|C1|Antibiotics attack bacterial structures such as the peptidoglycan wall and 70S ribosomes. A virus has neither, because it uses the machinery of the host cell.
+B1.11|C2|=
+B1.12|C2|The body needs about 3 to 12 weeks to make enough antibodies to detect: the window period. In that time the person can already pass on the virus.
+B1.13|C2|HIV first fuses with the T cell and releases its RNA. The RNA is copied into DNA, the DNA joins the host chromosome (integration), and new viruses leave by budding.
+B1.14|C2|Lysozyme breaks the peptidoglycan wall from inside, so the cell bursts and frees the new phages. The other choices belong to HIV.
+B2.1|R1|=
+B2.2|A2|=
+B2.3|R1|=
+B2.4|R1|=
+B2.5|R2|=
+B2.6|R2|=
+B2.7|A2|=
+B2.8|R1|=
+B2.9|A2|=
+B2.10|R1|β-oxidation takes place in the matrix of the mitochondrion, so its acetyl CoA is formed exactly where the Krebs cycle works.
+B2.11|R3|Glutamic acid has five carbons. When its amino group is removed, the five-carbon α-ketoglutarate of the Krebs cycle is left.
+B2.12|A2|Add the stages: glycolysis 2, pyruvate oxidation 2 and Krebs cycle 6, which makes 10 NADH (with 2 FADH₂).
+B2.13|C2|Cyanide binds cytochrome oxidase, the last carrier, so electrons cannot reach oxygen. The chain stops, no ATP is made and the cells die although the blood has oxygen.
+B2.14|C2|NADH and FADH₂ give their hydrogen to the electron transport chain, which needs O₂ at its end. Without it they stay loaded, and there is no free NAD⁺ or FAD for the cycle.
+B2.15|C1|Fat gives about 9 kcal (38 kJ) per gram, against 4 kcal (17 kJ) for carbohydrate or protein, because it has more hydrogen and less oxygen.
+B3.1|C2|=
+B3.2|A2|=
+B3.3|C2|In cellulose β-glucose units are joined by 1,4 bonds, which gives straight chains that form fibres. Starch has α-glucose, which gives coiled chains that amylase can digest.
+B3.4|R1|=
+B3.5|R1|=
+B3.6|A1|=
+B3.7|R1|Ribosomal RNA makes up about 80% of the RNA of a cell, because every cell has thousands of ribosomes. mRNA is only 3 to 4%.
+B3.8|C1|=
+B3.9|R1|Nucleoside = base + sugar. Add a phosphate and it becomes a nucleotide: adenosine + phosphate = AMP.
+B3.10|A2|=
+B3.11|A3|=
+B3.12|A2|Pair each base of the template and write U in place of T: T→A, A→U, C→G, G→C, G→C, A→U gives 5′-AUGCCU-3′. An mRNA never contains T.
+B3.13|R1|A phosphate links carbon 3′ of one sugar to carbon 5′ of the next by two ester bonds, hence “phosphodiester”. Hydrogen bonds join the two strands to each other.
+B3.14|R1|“Deoxy” means one oxygen less: at carbon 2 ribose has –OH and deoxyribose has –H. Both are pentoses.
+B3.15|C2|Oleic acid has a double bond that bends the chain, so its molecules pack loosely and it is liquid at room temperature. Palmitic and stearic acids are saturated, straight and solid.
+B3.16|R1|Biuret reagent turns violet with peptide bonds, so it shows protein. Starch turns iodine blue-black, and reducing sugar turns Benedict’s solution brick red.
+B3.17|A3|=
+B3.18|C1|Glycogen, cellulose and chitin are long chains of many units. The other groups each contain a disaccharide: maltose, lactose or sucrose.
+B4.1|C1|=
+B4.2|R1|Smooth ER of liver cells holds enzymes that add oxygen or other groups to drugs, so that they dissolve in water and can be excreted.
+B4.3|R1|=
+B4.4|R2|The octamer has two each of H2A, H2B, H3 and H4. H1 sits outside, where the DNA enters and leaves, and helps the beads pack together.
+B4.5|C1|Rough ER makes the protein and the Golgi packs it for export. Both are large in cells such as those of the pancreas.
+B4.6|R2|=
+B4.7|R1|Peptidoglycan (murein) is a network of sugar chains tied by short peptides. Plants have cellulose walls and fungi chitin.
+B4.8|R2|=
+B4.9|A3|In G₂ the DNA has already been copied: 46 chromosomes, each with two chromatids, and one DNA molecule per chromatid: 46 × 2 = 92.
+B4.10|R1|A ribosome is made of rRNA and protein and has no membrane. Golgi body, lysosome and peroxisome each have a single membrane.
+B4.11|R2|A certain level of Mg²⁺ holds the large and small subunits together. If it falls, the ribosome comes apart.
+B4.12|C1|Only 70S ribosomes and circular DNA mean a prokaryote, and the wall makes it a bacterium. Plant and fungal cells have 80S ribosomes and a nucleus as well.
+B4.13|R1|The tonoplast surrounds the large central vacuole and controls what enters the cell sap. Cristae are folds in a mitochondrion.
+B4.14|C1|The nucleolus makes rRNA and ribosomal subunits. Packing proteins is the work of the Golgi apparatus.
+B4.15|C2|Euchromatin is loosely coiled, so enzymes can reach its genes and copy them. Heterochromatin is tightly packed and mostly silent.
+B5.1|C1|=
+B5.2|R1|=
+B5.3|R1|The cerebellum compares the movement planned with the movement made and corrects it. When it is damaged, a person walks unsteadily.
+B5.4|C2|It is inborn (unconditioned), and the sensory neuron meets the motor neuron directly at a single synapse, so it is monosynaptic.
+B5.5|R1|=
+B5.6|R1|=
+B5.7|R1|The medulla has the cardiac and respiratory centres, so injury there can kill at once.
+B5.8|C2|=
+B5.9|R1|The brain stem is midbrain + pons + medulla. The cerebellum is joined to it from behind but is a separate part.
+B5.10|R1|=
+B5.11|C2|Every action potential has the same size (all-or-none law). The body reads strength from how many impulses arrive each second and how many neurons fire.
+B5.12|C2|Vesicles with the transmitter are only in the presynaptic knob, and its receptors are only on the next membrane, so the message can go one way only.
+B5.13|R1|The arriving impulse opens Ca²⁺ channels in the knob. Ca²⁺ makes the vesicles join the membrane and empty their transmitter into the cleft.
+B5.14|C2|The sympathetic system prepares for “fight or flight”: wider bronchi, faster heart, wide pupils and less digestion. The other three are parasympathetic effects.
+B5.15|R1|There are 31 pairs: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal. Cranial nerves are 12 pairs.
+B5.16|C1|The hippocampus turns new experiences into long-term memories. Old memories, stored in the cortex, stay.
+B5.17|R1|The occipital lobe at the back of the head receives signals from the eyes. The temporal lobe deals with hearing.
+B5.18|C2|Acetylcholinesterase normally breaks acetylcholine down. If it is blocked, the transmitter stays in the cleft and keeps stimulating the muscle. Nerve gases and some insecticides work this way.
+B5.19|R1|Parathormone releases calcium from bone and saves it in the kidney. Calcitonin lowers calcium, and insulin deals with glucose.
+B6.1|C1|Malonate is shaped like succinate and competes for the active site. Adding much succinate pushes it out.
+B6.2|C1|An enzyme gives the reaction an easier path with a lower energy barrier. It does not change ΔG or the final equilibrium.
+B6.3|R1|A prosthetic group stays firmly attached, as FAD or haem does. A coenzyme such as NAD⁺ is loosely bound and moves from enzyme to enzyme.
+B6.4|C3|=
+B6.5|R1|Koshland (1958) said that the active site changes shape as the substrate enters. Emil Fischer (1890) had proposed the rigid lock and key.
+B6.6|C1|Every enzyme molecule is busy, so more substrate has to wait. This greatest rate is Vmax, and only more enzyme can raise it.
+B6.7|R1|Pepsin works in the acid of the stomach at about pH 2. Pancreatic enzymes work best at about pH 8.
+B6.8|R2|Km is read from the graph at half of Vmax. A small Km means that the enzyme holds its substrate strongly.
+B6.9|C2|Sulpha drugs look like PABA, from which bacteria make folic acid. They take its place in the enzyme, so the bacteria cannot grow. Humans get folic acid from food.
+B6.10|A2|If extra substrate cannot bring the rate back, the inhibitor is not competing for the active site. A lower Vmax is the sign of non-competitive inhibition.
+B6.11|A2|From 15 to 35 °C is two steps of 10 °C. The rate doubles in each step: 4 → 8 → 16 units.
+B6.12|C1|Pepsin digests protein and cells are made of protein. It is therefore made as harmless pepsinogen and switched on by HCl only in the stomach cavity.
+B6.13|C2|Cold only slows the molecules, so the shape of the enzyme is unharmed and activity returns on warming. Great heat destroys the shape for good.
+B6.14|R1|NAD⁺ is made from niacin (vitamin B₃). It picks up hydrogen as NADH and carries it to the electron transport chain.
+B7.1|R1|Lamarck (1809) thought that changes gained by use or lost by disuse are passed to the young. Darwin’s idea is natural selection.
+B7.2|C1|Weismann cut the tails of mice for many generations, yet the young always had tails. Changes in body cells do not reach the gametes.
+B7.3|C2|Mitochondria have circular DNA, 70S ribosomes and a double membrane and divide on their own, all like bacteria.
+B7.4|C1|They do the same work (flying) but are built differently and have a different origin: a bird’s wing has bones and an insect’s has none. Such organs are analogous.
+B7.5|C2|Darwin did not know about genes, so he could not say how variations arise or are inherited. Mendel’s laws and mutation filled this gap.
+B7.6|R1|The early air had methane, ammonia, hydrogen and water vapour but almost no free oxygen. Oxygen came later, from photosynthesis.
+B7.7|A2|q = √0.09 = 0.3 and p = 1 − 0.3 = 0.7. Heterozygotes = 2pq = 2 × 0.7 × 0.3 = 0.42.
+B7.8|C2|A few insects already had a resistance gene by chance. The spray killed the others, and the survivors bred. The spray selects; it does not create the gene.
+B7.9|C1|The strong arm comes from use during life, an acquired character. Only Lamarck’s theory says that it is inherited.
+B7.10|C1|Both have the same bones in the same order (humerus, radius, ulna, carpals), inherited from a common ancestor, though they do different work.
+B7.11|C2|When the average is favoured and both extremes die more often, selection is stabilising. Directional selection favours one extreme and disruptive selection both.
+B7.12|R1|In 1953 they passed sparks through methane, ammonia, hydrogen and steam and found amino acids. This supported the idea that simple organic molecules arose first.
+B7.13|A2|q² = 0.16, so q = 0.4. The dominant allele is p = 1 − 0.4 = 0.6. The trap is to stop at 0.4.
+B7.14|C3|=
+B8.1|C1|A sudden rise of LH about day 13 breaks open the ripe follicle and frees the egg.
+B8.2|R1|Leydig cells, between the seminiferous tubules, make testosterone when LH acts on them. Sertoli cells feed the sperms.
+B8.3|R1|=
+B8.4|R1|hCG is made by the young placenta (chorion) soon after implantation and passes into the urine. Only a pregnant woman normally has it.
+B8.5|R1|Treponema pallidum is a spiral bacterium (spirochaete). Neisseria causes gonorrhoea and Chlamydia causes chlamydia.
+B8.6|R1|The corpus luteum gives progesterone, with some estrogen, and keeps the uterus lining ready for an embryo.
+B8.7|R2|The egg leaves the ovary as a secondary oocyte, stopped in metaphase of meiosis II. It finishes the division only if a sperm enters.
+B8.8|R1|In the 5 to 6 m long coiled epididymis sperms become able to swim, and they wait there until ejaculation.
+B8.9|A2|Each primary oocyte gives only one egg; the other products are small polar bodies. So 20 oocytes give 20 eggs.
+B8.10|A2|Each primary spermatocyte gives four sperms by meiosis: 25 × 4 = 100.
+B8.11|C1|Progesterone holds the endometrium in place. When it falls, the lining breaks down and menstruation begins.
+B8.12|R1|The acrosome, a cap on the sperm head, contains enzymes that digest a way through the covering of the egg. The middle piece holds mitochondria.
+B8.13|C2|Oxytocin strengthens contractions, and contractions cause more oxytocin. The effect increases its own cause until birth: positive feedback.
+B8.14|A2|=
+B8.15|C1|Syphilis is caused by a bacterium, so penicillin cures it. AIDS, herpes and warts are caused by viruses, which antibiotics cannot kill.
+B8.16|C2|Low estrogen holds LH back, but very high estrogen from the ripe follicle does the opposite and releases a burst of LH.
+B8.17|R1|Sertoli cells in the tubule wall support and feed developing sperms. Granulosa cells do similar work round the egg.
+B9.1|C2|=
+B9.2|R1|Ca²⁺ binds troponin, which pulls tropomyosin off the binding sites of actin, so that myosin can attach.
+B9.3|R1|Fibrocartilage has thick collagen fibres and can bear great pressure, as in the discs between vertebrae.
+B9.4|R1|Osteoclasts dissolve bone with acid and enzymes. Osteoblasts build it. Chondrocytes are cells of cartilage.
+B9.5|R1|Intercalated discs join cardiac cells end to end and let the impulse pass quickly, so that the heart beats as one.
+B9.6|C2|=
+B9.7|R1|The ring-like atlas turns round a peg on the axis, a pivot, and lets us shake the head for “no”.
+B9.8|R1|In gout, extra uric acid forms needle-like crystals in joints, often in the big toe. Osteoporosis is loss of bone mass.
+B9.9|R1|The 33 vertebrae are 7 cervical, 12 thoracic, 5 lumbar, 5 sacral (fused) and 4 coccygeal (fused). Each thoracic one carries a pair of ribs.
+B9.10|C1|A single fibre obeys the all-or-none law. A whole muscle pulls harder by using more fibres, not by stronger fibres.
+B9.11|C2|Long races need steady aerobic ATP, so slow (red) fibres with many mitochondria and much myoglobin suit them. Sprinters use fast white fibres.
+B9.12|R2|The H zone is the middle of the A band, where actin does not reach. The I band has only thin filaments.
+B9.13|A2|The A band is the length of the myosin filaments, which never shorten, so it stays 1.6 µm. Only the I band and H zone shrink.
+B9.14|R1|Without vitamin D little calcium is absorbed, so growing bones stay soft and bend: rickets. In adults it is called osteomalacia.
+B9.15|C2|Relaxation also costs energy: ATP pumps Ca²⁺ back into the sarcoplasmic reticulum and frees the myosin heads from actin.
+B9.16|R1|Tendon joins muscle to bone, here biceps to radius. Ligament joins bone to bone.
+B9.17|R1|The elbow is a hinge joint and moves like a door, in one plane. Shoulder and hip move in all planes, and sutures do not move.
+B10.1|A2|=
+B10.2|A2|Only Aa, Bb and Dd are heterozygous; CC gives one kind. Number of gametes = 2³ = 8.
+B10.3|C1|A father gives his sons only the Y chromosome. With a non-carrier mother, no son can be haemophiliac.
+B10.4|R1|Exchange takes place between non-sister chromatids of a homologous pair in prophase I. Sister chromatids are identical, so their exchange changes nothing.
+B10.5|A1|1% recombination = 1 map unit. 170 ÷ 1000 × 100 = 17%, so 17 map units.
+B10.6|R1|Haemophilia A: factor VIII, about 80% of cases. Haemophilia B: factor IX. Haemophilia C: factor XI.
+B10.7|A1|P(aa) = ¼ and P(bb) = ¼. Independent chances multiply: ¼ × ¼ = 1/16.
+B10.8|C1|Genes close together on one chromosome are linked and travel as a block. The law needs genes on different chromosomes or far apart.
+B10.9|A1|Neither colour is dominant (incomplete dominance). Rr × Rr gives 1 RR red : 2 Rr pink : 1 rr white.
+B10.10|A2|A child of group O is ii and needs one i from each parent. An AB parent (IᴬIᴮ) has no i to give.
+B10.11|A2|P(A–) = ¾ and P(bb) = ¼, so ¾ × ¼ = 3/16.
+B10.12|C1|=
+B10.13|A3|=
+B10.14|C2|Four classes in equal numbers mean that AaBb made four kinds of gamete equally, so the genes assort independently. Complete linkage would give only two classes.
+B10.15|A3|=
+B10.16|C2|With no crossing over, AB/ab gives only AB and ab gametes, so only the two parental types appear, 1 : 1.
+B10.17|C2|Without anti-A and anti-B in the plasma, donated A, B or O red cells are not clumped. The red cells of an AB person do carry both antigens.
+B10.18|R2|“Hemi” means half. A male has one X, so for X-linked genes he has only half of the usual pair.
+B11.1|R1|“Lub” is the closing of the tricuspid and bicuspid valves as the ventricles start to contract. “Dub” comes from the semilunar valves.
+B11.2|R1|The pulmonary veins bring blood with oxygen from the lungs to the left atrium. The aorta also has oxygenated blood but carries it away from the heart.
+B11.3|R1|The SA node in the wall of the right atrium starts each beat, about 72 a minute. The other parts pass the impulse on.
+B11.4|A1|=
+B11.5|C2|Capillaries are narrow but there are billions of them, so their total area is the largest and the flow is slowest. This gives time for exchange.
+B11.6|R1|P = atria depolarise, QRS = ventricles depolarise, T = ventricles repolarise. The QRS is tall because the ventricles have most muscle.
+B11.7|R1|The lymph ducts open into the subclavian veins near the neck, where the pressure of the blood is low.
+B11.8|R1|The bicuspid (mitral) valve is on the left and the tricuspid on the right. Memory aid: “Tri before Bi”, the order in which blood meets them.
+B11.9|R2|=
+B11.10|C1|The pause of about 0.1 second lets the atria finish emptying, so the ventricles are full when they contract.
+B11.11|R2|The liver needs vitamin K to make prothrombin and some other factors. Without prothrombin there is no thrombin, and fibrinogen does not turn into fibrin.
+B11.12|C1|When the ventricles relax, blood in the arteries is at a higher pressure and falls back, filling the cups of the valves and shutting them.
+B11.13|C2|At the arterial end blood pressure (about 32 mm Hg) is greater than the osmotic pull of the plasma proteins (about 25), so fluid goes out. At the venous end it is the reverse.
+B11.14|C1|Narrowed coronary arteries cannot supply enough oxygen during effort, and the heart muscle hurts. If the supply stops, the muscle dies: heart attack.
+B11.15|A1|One cycle = 60 s ÷ 100 beats = 0.6 s. At 75 beats a minute it is 0.8 s.
+B11.16|R1|Blood in veins has little pressure, so valves stop it from flowing back, above all in the legs.
+B11.17|R1|The spleen, under the left ribs, is the largest lymphatic organ. It filters blood and removes old red cells.
+B12.1|R1|A B cell that meets its antigen becomes a plasma cell, full of rough ER, which pours out antibodies.
+B12.2|R1|IgG is small enough and is carried across by special receptors, so it protects the baby for the first months. IgM is far too large.
+B12.3|C1|Serum contains ready-made antibodies (passive) and is given by injection (artificial). A vaccine contains antigen and gives active immunity.
+B12.4|R1|T is for thymus, where T cells mature; B cells mature in the bone marrow. Both are first formed in the marrow.
+B12.5|C1|Memory cells left from the first infection are many and ready, so antibodies appear sooner and in larger amounts.
+B12.6|R1|Cytotoxic T cells recognise viral pieces on the infected cell and kill it with perforin. Antibodies cannot reach a virus hidden inside a cell.
+B12.7|R2|IgM comes first in the primary response and is the largest antibody. IgG follows and is the most abundant.
+B12.8|C2|Helper T cells give out cytokines that switch on both B cells and cytotoxic T cells. This is why HIV, which kills them, weakens the whole defence.
+B12.9|C1|Venom acts in minutes to hours, but a vaccine needs weeks. Antivenom supplies antibodies that neutralise the poison at once.
+B12.10|R2|Every nucleated cell shows samples of its proteins on MHC I, so killer T cells can check it. MHC II is only on antigen-presenting cells.
+B12.11|R2|Among millions of lymphocytes the antigen fits the receptor of only a few. Those are chosen and multiply into a clone.
+B12.12|C1|Histamine widens small vessels and makes their walls leak, which causes the redness, heat and swelling of inflammation.
+B12.13|R1|IgG is Y-shaped, with one binding site at the tip of each arm: two in all. IgM, made of five units, has ten.
+B12.14|C1|IgG crosses the placenta before birth, and the first milk (colostrum) is rich in IgA. This is natural passive immunity.
+B13.1|R1|About 70% travels as HCO₃⁻ in plasma, about 23% joined to haemoglobin and about 7% dissolved.
+B13.2|R1|Contraction pulls the dome down flat, the chest gets deeper, its pressure falls and air flows in.
+B13.3|C2|=
+B13.4|C1|When the walls between alveoli break, many small sacs become a few large ones with much less surface for diffusion.
+B13.5|R1|About 1.2 litres can never be breathed out. This residual volume keeps the alveoli open.
+B13.6|R1|Carbonic anhydrase makes H₂CO₃ from CO₂ and water very fast. The acid then splits into H⁺ and HCO₃⁻.
+B13.7|R1|Surfactant is a film of lipid and protein that lowers surface tension, so the wet walls do not stick together. Babies born too early may lack it.
+B13.8|C2|CO₂ forms an acid in the blood and brain fluid, and the medulla is very sensitive to it. Low oxygen matters only when it is very low.
+B13.9|A1|Vital capacity = tidal + inspiratory reserve + expiratory reserve = 500 + 3000 + 1100 = 4600 cm³. The residual volume is not included.
+B13.10|R1|Inspired air has about 21% O₂ and expired air 16%. CO₂ rises from 0.04% to about 4%.
+B13.11|C2|A curve to the left means a stronger hold on O₂. Myoglobin keeps its oxygen as a reserve and releases it only when the muscle is very short of it.
+B13.12|C1|CO binds haemoglobin more than 200 times as strongly as O₂ does and takes its place, so the blood carries too little oxygen.
+B13.13|R1|C-shaped cartilage rings hold the trachea open. The gap at the back lets the oesophagus swell when food passes.
+B13.14|C1|Quiet breathing out needs no muscle work. In forced breathing out the internal intercostals pull the ribs down and the abdominal muscles push the diaphragm up.
+B14.1|R1|Parietal (oxyntic) cells give HCl and intrinsic factor, chief cells pepsinogen, mucous cells mucus and G cells gastrin.
+B14.2|C1|=
+B14.3|R1|Enterokinase from the duodenal wall changes trypsinogen into trypsin, which then activates more trypsinogen and the other enzymes.
+B14.4|R1|Cholecystokinin (CCK) is released when fat enters the duodenum. It squeezes the gall bladder and calls for pancreatic enzymes.
+B14.5|C1|In the cells of the villus fatty acids become chylomicrons, too large for blood capillaries, so they enter the lacteals (lymph).
+B14.6|R1|Intrinsic factor from the stomach carries vitamin B₁₂ to the ileum, where it is absorbed. Its lack causes pernicious anaemia.
+B14.7|R1|Pepsin in the stomach starts to cut proteins into shorter chains. Starch digestion begins in the mouth.
+B14.8|R1|β-cells of the islets of Langerhans make insulin; α-cells make glucagon. Acinar cells make digestive juice.
+B14.9|C2|Salivary amylase works at about pH 7. The acid of the stomach (pH 1 to 2) stops it, and starch digestion starts again in the duodenum.
+B14.10|C2|Bile salts emulsify fat, so without bile much fat stays undigested. Bile pigments (bilirubin) give stools their brown colour.
+B14.11|R1|The hepatic portal vein carries food-rich blood from the gut to the liver before it goes to the rest of the body.
+B14.12|R1|Acid in the duodenum releases secretin, which makes the pancreas pour out alkaline bicarbonate.
+B14.13|A1|An adult has 32 teeth with formula 2, 1, 2, 3 in each half jaw. 3 molars × 4 half jaws = 12.
+B14.14|R2|Lactase, sucrase and maltase are fixed on the microvilli and finish the digestion of sugars there. The other enzymes work in the cavity of the gut.
+B14.15|C1|The liver still makes bile, but there is no store to release in quantity, so a large fatty meal is poorly digested.
+B14.16|R1|The pyloric sphincter lets chyme into the duodenum in small amounts. The cardiac sphincter is at the top of the stomach.
+B15.1|R1|=
+B15.2|R1|ADH puts water channels in the collecting duct (and the end of the distal tubule), so more water returns to the blood.
+B15.3|C1|Proteins such as albumin are too large to pass the glomerular filter. If they appear in the urine, the filter is damaged.
+B15.4|R1|The ascending limb pumps out salt but holds water in. The descending limb lets water out.
+B15.5|R1|About 70% of stones are calcium salts, chiefly calcium oxalate. Calcium phosphate, uric acid and cystine stones are rarer.
+B15.6|R1|The liver makes urea from ammonia and CO₂ in the ornithine cycle. The kidney only removes it.
+B15.7|C1|Narrow arterioles keep warm blood away from the skin, so less heat is lost. In heat they widen.
+B15.8|C2|Blood enters by a wide vessel and leaves by a narrower one, so pressure builds up (about 60 mm Hg) and filters the blood.
+B15.9|C1|Uric acid hardly dissolves and is passed as a paste with almost no water. Ammonia needs the most.
+B15.10|C2|The carriers in the proximal tubule can handle only a limited amount (up to about 180 mg per 100 ml of blood). What is beyond this stays in the urine and draws water with it.
+B15.11|C1|With less ADH the collecting ducts take back less water, so much pale urine is passed and the person becomes dehydrated.
+B15.12|C2|The wall of this limb pumps out Na⁺ and Cl⁻ but does not let water follow, so the fluid left inside loses salt and becomes dilute.
+B15.13|C2|Diffusion needs a difference in concentration. With equal glucose on both sides none is lost, while urea, absent from the fluid, diffuses out.
+B15.14|R1|Aldosterone from the adrenal cortex makes the distal tubule keep Na⁺ (water follows) and lose K⁺, which raises blood pressure.
+B15.15|A1|Reabsorbed = 125 − 1 = 124 cm³ per minute. 124 ÷ 125 × 100 = 99.2%, about 99%.
+B15.16|C2|After the glomerulus the pressure has dropped and the blood is rich in proteins, so water is pulled back into these capillaries.
+B15.17|C1|Normal water intake protects the kidneys. Diabetes, high blood pressure and glomerulonephritis slowly destroy the glomeruli.
+B15.18|C1|Each gram of sweat takes about 2.4 kJ from the skin to turn into vapour. In humid air it evaporates slowly, so we feel hotter.
+B15.19|R3|The order is ornithine → citrulline → arginine → urea + ornithine. The enzyme arginase makes the last split.
+B16.1|R1|The B cell brings the ability to make one antibody, and the myeloma (cancer) cell brings endless division. The hybridoma does both.
+B16.2|R1|Ligase seals the sugar–phosphate backbone. EcoRI cuts DNA, Taq polymerase copies it and helicase unwinds it.
+B16.3|C2|Yeast carries only the gene for the surface protein of the virus. This harmless piece (subunit) is the vaccine; no virus is present.
+B16.4|R1|The probe is a short single strand with a radioactive or glowing label. It pairs only with its complementary sequence and marks its place.
+B16.5|A1|DNA doubles in every cycle: 2ⁿ = 2⁵ = 32 copies.
+B16.6|R1|tPA changes plasminogen into plasmin, which dissolves the fibrin of a clot. It is given soon after a heart attack or stroke.
+B16.7|C2|Bacteria cannot cut out introns. cDNA is made from finished mRNA, so it has only coding parts and is read correctly.
+B16.8|C1|DNA is negative and moves to the positive end. Small pieces slip through the gel faster and go farther.
+B16.9|C1|PCR heats the DNA to about 94 °C in every cycle. Taq polymerase, from a hot-spring bacterium, is not destroyed by this heat.
+B16.10|C2|Bacteria are grown with the antibiotic. Only those that took up the plasmid, with its resistance gene, survive and form colonies.
+B16.11|R1|“Mono” means one: all the antibodies come from one clone of identical cells, so each is the same and binds the same site.
+B16.12|C2|Pair the bases: G–C, A–T, A–T, T–A, T–A, C–G gives 3′-CTTAAG-5′. Read from its own 5′ end it is again GAATTC, which is why it is a palindrome.
+B16.13|A2|A coronary clot must be dissolved quickly, which tPA does. Factor VIII would help clotting and make matters worse; erythropoietin raises red cells.
+B16.14|C1|A subunit vaccine has only a piece of the pathogen, so it cannot multiply or cause the disease. It often needs booster doses.

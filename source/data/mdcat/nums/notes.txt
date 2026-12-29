@@ -1,0 +1,283 @@
+#1|Photosynthesis|NUMS outcomes 2.1–2.3: role of light, water and carbon dioxide; light-dependent and light-independent reactions
+## Start here: explained from zero
+A plant is a kitchen that runs on sunlight. It takes carbon dioxide from the air through its **stomata** and water from the soil through its roots. With the energy of light it joins them into sugar, and it lets oxygen go. Nearly all the food and all the oxygen we use come from this one process.
+6CO₂ + 12H₂O + light → C₆H₁₂O₆ + 6O₂ + 6H₂O
+The kitchen is the **chloroplast**. It has two work areas. In the **thylakoids**, stacked like coins into **grana**, light is caught. In the fluid around them, the **stroma**, sugar is made.
+**Two stages.** First light charges two “batteries”: ATP and NADPH. Then these batteries drive the making of sugar from carbon dioxide. The second stage does not use light itself, but it stops soon in the dark, because the batteries run out.
+**Where does the oxygen come from?** From water, not from carbon dioxide. Water is split to replace the electrons that chlorophyll loses.
+@ur خلاصہ: پودا روشنی، پانی اور کاربن ڈائی آکسائیڈ سے خوراک بناتا ہے۔ پہلے مرحلے میں روشنی سے ATP اور NADPH بنتے ہیں، دوسرے مرحلے میں ان سے شکر بنتی ہے۔ آکسیجن پانی کے ٹوٹنے سے نکلتی ہے۔
+## Difficult words in Urdu
+|Word|Meaning|
+|Photosynthesis|ضیائی تالیف|
+|Chlorophyll|سبز مادہ، کلوروفل|
+|Pigment|رنگ دار مادہ|
+|Stomata|پتوں کے مسام|
+|Light-dependent|روشنی پر منحصر|
+|Fixation of carbon|کاربن کو مرکب میں باندھنا|
+|Limiting factor|رفتار روکنے والا عنصر|
+## Detailed notes
+!|nums-photosynthesis.svg|The two stages of photosynthesis and what passes between them
+### The role of light
+- Visible light from about 400 to 700 nm is used. Chlorophyll absorbs mostly **blue-violet and red** and reflects green, which is why leaves look green.
+- **Absorption spectrum**: how much light of each colour a pigment absorbs. **Action spectrum**: how fast photosynthesis runs in each colour. The two curves are close but not the same, because carotenoids also pass on energy.
+- **Chlorophyll a** (C₅₅H₇₂O₅N₄Mg) is the main pigment. Its head is a porphyrin ring with **Mg** in the middle, and its tail is phytol. Chlorophyll b has –CHO where a has –CH₃. Chlorophyll b and carotenoids are accessory pigments.
+- A **photosystem** has an antenna of many pigments and a reaction centre: **P680** in photosystem II and **P700** in photosystem I.
+### The role of water
+- Water gives electrons, H⁺ and oxygen: 2H₂O → 4H⁺ + 4e⁻ + O₂. This is **photolysis**.
+- Van Niel first suggested that the oxygen comes from water. Work with the heavy isotope ¹⁸O confirmed it in the 1940s.
+### The role of carbon dioxide
+- It supplies the carbon of sugar. Air holds only about 0.04% of it, so it often limits the rate.
+- It enters by stomata, which cover only 1 to 2% of the leaf surface but let through most of the gas and about 90% of the water vapour lost.
+### Light-dependent reactions (thylakoid membrane)
+- **Non-cyclic flow (Z-scheme).** Light excites P680. Its electrons pass down a chain (plastoquinone, cytochrome complex, plastocyanin) to P700. Light excites them again and they reach ferredoxin and then **NADP⁺**, giving NADPH. Water refills P680.
+- **Products**: ATP, NADPH and O₂.
+- **Cyclic flow.** Electrons of P700 return to the chain. It gives **ATP only**: no NADPH and no oxygen.
+- **Chemiosmosis.** The chain pumps H⁺ into the thylakoid space. H⁺ flows back through ATP synthase and drives the making of ATP. This is photophosphorylation.
+### Light-independent reactions: the Calvin cycle (stroma)
+- **1. Carbon fixation.** CO₂ joins the 5-carbon **RuBP** with the enzyme **Rubisco**. The 6-carbon product splits at once into two molecules of 3-PGA (3 carbons).
+- **2. Reduction.** ATP and NADPH change 3-PGA into G3P, a 3-carbon sugar.
+- **3. Regeneration.** Most of the G3P is used to rebuild RuBP, which costs more ATP.
+- For **one G3P**: 3 CO₂, 9 ATP and 6 NADPH. For one glucose, double each: 6 CO₂, 18 ATP and 12 NADPH.
+- Plants in which the first stable product has three carbons are called **C₃ plants**. Melvin Calvin worked the cycle out with ¹⁴C and received the Nobel Prize in 1961.
+### Comparison
+|Point|Light-dependent reactions|Calvin cycle|
+|Place|Thylakoid membrane|Stroma|
+|Needs|Light, water, ADP, NADP⁺|CO₂, ATP, NADPH|
+|Gives|ATP, NADPH, O₂|G3P (sugar), ADP, NADP⁺|
+|Key names|P680, P700, photolysis|Rubisco, RuBP, 3-PGA|
+### Respiration and photosynthesis
+|Point|Photosynthesis|Respiration|
+|Organelle|Chloroplast|Mitochondrion (after glycolysis)|
+|When|In light|Day and night|
+|Uses|CO₂ and water|Glucose and O₂|
+|Last electron acceptor|NADP⁺|Oxygen|
+At the **compensation point** both run at the same rate, so no gas is given out or taken in overall.
+### Common misconceptions
+- “Plants breathe only at night.” Plants respire all the time. By day photosynthesis hides it.
+- “The dark reaction needs darkness.” It needs ATP and NADPH, so it runs mainly in the day.
+- “Oxygen comes from carbon dioxide.” It comes from water.
+### Solved numerical
+**How many molecules of ATP and NADPH are needed to fix 12 CO₂?** Three CO₂ need 9 ATP and 6 NADPH. 12 ÷ 3 = 4, so 36 ATP and 24 NADPH.
+## References
+- Biology 11 (Punjab, Sindh, KP and Federal textbooks): chapter Bioenergetics
+- NUMS, Updated MDCAT TOS 2026, Biology, unit 2
+- [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/8-introduction), chapter 8, Photosynthesis
+#2|Plant nutrition, water and transport|NUMS outcomes 9.1–9.3: carnivorous plants, osmotic pressure, uptake by roots, xylem and phloem
+## Start here: explained from zero
+A tree has no heart, yet water climbs from its roots to its top. Think of drinking through a straw. The sun evaporates water from the leaves, and this **pulls** the whole thread of water up from the soil. The thread does not break because water molecules hold on to each other.
+Water travels up in the **xylem**, made of dead, empty tubes. Sugar travels in the **phloem**, made of living cells, from the leaves to wherever it is needed: roots, fruits or seeds.
+**Osmosis** is the movement of water through a membrane that lets water pass but holds the solute back. Water goes to the side with more solute. The pressure needed to stop it is the **osmotic pressure**.
+Some plants grow in wet, poor soil with little nitrogen. They make their own sugar like others, but they catch insects to get nitrogen. These are the **carnivorous plants**.
+@ur خلاصہ: پانی جڑوں سے زائلم کے ذریعے اوپر جاتا ہے، خوراک فلوئم کے ذریعے پورے پودے میں پہنچتی ہے۔ گوشت خور پودے نائٹروجن کی کمی پوری کرنے کے لیے کیڑے پکڑتے ہیں۔
+## Difficult words in Urdu
+|Word|Meaning|
+|Osmosis|نفوذ، آب گزاری|
+|Transpiration|پتوں سے پانی کا بخارات بن کر نکلنا|
+|Root hair|جڑ کا باریک بال|
+|Translocation|خوراک کی منتقلی|
+|Carnivorous|گوشت خور|
+|Turgid|پانی سے بھرا ہوا، تنا ہوا|
+## Detailed notes
+!|nums-water-path.svg|Path of water across a root: three routes to the xylem
+### Carnivorous plants
+|Plant|How it catches insects|
+|Pitcher plant (*Nepenthes*, *Sarracenia*)|The leaf forms a jug with a slippery rim and digestive fluid inside|
+|Venus flytrap (*Dionaea*)|The leaf has two lobes that snap shut when trigger hairs are touched twice|
+|Sundew (*Drosera*)|Hairs with sticky drops that look like dew; they bend over the insect|
+- They are green and photosynthesise. Insects give them **nitrogen compounds**, not their main energy.
+### Osmosis and osmotic pressure
+- **Hypotonic** solution outside: water enters and a plant cell becomes **turgid**. **Hypertonic** outside: water leaves and the cell is **plasmolysed**. **Isotonic**: no overall movement.
+- Water moves from high to low **water potential** (ψ). Pure water has ψ = 0, and solute makes it negative. ψ = solute potential + pressure potential.
+- Osmotic pressure of a dilute solution: π = MRT.
+### Uptake by roots
+- **Root hairs** and fungi (mycorrhizae) give a very large surface.
+- Minerals enter mostly by **active transport**, against the gradient, and use ATP. Water then follows by osmosis.
+- Three routes: **apoplast** (through cell walls), **symplast** (cell to cell through plasmodesmata) and **vacuolar** (through vacuoles).
+- At the **endodermis** the waxy **Casparian strip** blocks the wall route, so everything must pass a membrane. The plant can therefore choose what enters the xylem.
+### Water moves up the xylem
+- Xylem has **tracheids** and **vessels**, dead cells with lignin in the walls.
+- **Cohesion–tension theory** (Dixon and Joly): transpiration pulls; **cohesion** (hydrogen bonds) holds the water column; **adhesion** to the walls helps it.
+- **Root pressure** pushes a little and causes **guttation**, drops at leaf edges in the early morning.
+- Transpiration rises with light, heat, wind and dry air. Stomata open when **guard cells** take in K⁺ and become turgid.
+### Sugar moves in the phloem
+- Phloem has **sieve tubes** (living, no nucleus) and **companion cells**, which keep them alive.
+- **Pressure-flow theory** (Münch, 1930). At the **source** (leaf) sucrose is loaded actively, water follows and pressure rises. At the **sink** (root, fruit) sucrose is removed and pressure falls. Sap flows from high to low pressure.
+|Point|Xylem|Phloem|
+|Carries|Water and minerals|Mostly sucrose, also amino acids|
+|Direction|Upwards|Up or down, source to sink|
+|Cells|Dead, lignified|Living|
+|Force|Transpiration pull|Pressure flow, uses ATP to load|
+### Common misconceptions
+- “Carnivorous plants cannot make their own food.” They do. They need the nitrogen of insects.
+- “The root pushes water to the top of a tall tree.” Root pressure is far too small. The pull from the leaves does the work.
+- “Phloem only carries sugar downwards.” It carries it from source to sink in either direction.
+### Solved numerical
+**Find the osmotic pressure of 0.1 M glucose at 27 °C (R = 0.0821 dm³ atm K⁻¹ mol⁻¹).** π = 0.1 × 0.0821 × 300 = 2.46 atm.
+## References
+- Biology 11: chapters Nutrition and Transport
+- NUMS, Updated MDCAT TOS 2026, Biology, unit 9
+- [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants), section 30.5
+#3|Prokaryotes: bacteria|NUMS outcomes 10.1–10.3: cell structure, diversity in shape and size, importance and control
+## Start here: explained from zero
+Bacteria are the oldest and simplest cells. A bacterium is one small room without inner walls. Its DNA lies open as a ring, with no nucleus around it. It has no mitochondria, but it does have ribosomes and can do everything that life needs.
+They are everywhere: in soil, in water, on skin and in the gut. A few cause disease. Most are harmless and many help us: they rot dead matter, make yoghurt and give plants nitrogen.
+**The wall matters in medicine.** Penicillin stops bacteria from building their wall. Our cells have no wall, so the drug harms them and not us.
+@ur خلاصہ: بیکٹیریا سادہ ترین خلیے ہیں جن میں مرکزہ نہیں ہوتا۔ زیادہ تر بے ضرر یا مفید ہیں اور کچھ بیماری پیدا کرتے ہیں۔ پنسلین ان کی دیوار بننے سے روکتی ہے۔
+## Difficult words in Urdu
+|Word|Meaning|
+|Prokaryote|بغیر مرکزے والا جاندار|
+|Decomposer|گلانے سڑانے والا جاندار|
+|Sterilization|جراثیم سے مکمل پاک کرنا|
+|Antiseptic|جراثیم کش دوا جو جلد پر لگائی جائے|
+|Resistance|مزاحمت|
+|Spore|تخمک، سخت حالت کا خول دار جسم|
+## Detailed notes
+!|nums-bacterium.svg|A bacterial cell with its parts labelled
+### Structure of a bacterial cell
+|Part|Made of|Work|
+|Capsule or slime|Mostly polysaccharide|Protects from drying and from phagocytes; makes strains more harmful|
+|Cell wall|**Peptidoglycan** (murein)|Shape, protection from bursting|
+|Cell membrane|Phospholipid and protein|Transport; site of respiration, as there are no mitochondria|
+|Nucleoid|One circular DNA|Heredity|
+|Plasmid|Small extra ring of DNA|Extra genes, for example drug resistance|
+|Ribosome|70S (50S + 30S)|Protein synthesis|
+|Flagellum|Flagellin|Movement|
+|Pilus|Pilin|Attachment, conjugation|
+|Endospore|Thick coat, little water|Survives heat and drying (*Bacillus*, *Clostridium*)|
+### Gram stain
+|Point|Gram positive|Gram negative|
+|Colour|Purple|Pink or red|
+|Peptidoglycan|Thick|Thin|
+|Outer membrane|Absent|Present, with lipopolysaccharide|
+|Examples|*Staphylococcus*, *Streptococcus*|*E. coli*, *Salmonella*|
+### Shape and size
+- **Cocci** (round): diplococci in pairs, streptococci in chains, staphylococci in bunches, tetrads in fours, sarcinae in cubes of eight.
+- **Bacilli** (rods): single, in pairs or in chains. *E. coli* is a rod.
+- **Spiral**: vibrio (comma), spirillum (rigid spiral) and spirochaete (flexible spiral).
+- Size is about 0.1 to 600 µm. *Mycoplasma* is among the smallest and has **no wall**. *Epulopiscium fishelsoni* reaches about 600 µm.
+- **Flagella**: monotrichous (one), lophotrichous (a tuft at one end), amphitrichous (both ends), peritrichous (all round), atrichous (none).
+### Growth
+- They divide by **binary fission**. *E. coli* can double in about 20 minutes.
+- Four phases: **lag, log, stationary, death**.
+### Importance
+- **Useful**: decay and recycling, nitrogen fixing (*Rhizobium*), yoghurt and cheese, vitamins B and K in the gut, insulin by recombinant bacteria, antibiotics (*Streptomyces*).
+- **Harmful**: tuberculosis (*Mycobacterium tuberculosis*), cholera (*Vibrio cholerae*), typhoid (*Salmonella* Typhi), tetanus (*Clostridium tetani*), food spoilage.
+### Control
+- **Physical**: steam under pressure (autoclave, 121 °C for 15 minutes), dry heat (about 160 °C for 2 hours), filtration, UV and gamma rays, pasteurisation (71.7 °C for 15 seconds, or 62.8 °C for 30 minutes).
+- **Chemical**: **disinfectants** for objects, **antiseptics** for skin, **antibiotics** inside the body.
+- **Misuse of antibiotics** (too short, too often, against viruses) selects resistant strains.
+### Common misconceptions
+- “All bacteria cause disease.” Only a small share do.
+- “Antibiotics cure colds and flu.” These are caused by viruses.
+- “Pasteurisation kills all microbes.” It kills the dangerous ones and lowers the rest. Sterilisation kills all.
+- “Bacteria have no ribosomes.” They have many, of the 70S kind.
+### Solved numerical
+**One bacterium divides every 20 minutes. How many are there after 3 hours?** 3 hours = 9 divisions, and 2⁹ = 512.
+## References
+- Biology 11: chapter Kingdom Prokaryotae (Monera)
+- NUMS, Updated MDCAT TOS 2026, Biology, unit 10
+- [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/22-introduction), chapter 22, Prokaryotes
+#4|Animal diversity: general characteristics|NUMS outcome 6.1: general characteristics of animals
+## Start here: explained from zero
+What makes an animal an animal? It is made of **many cells** with a nucleus, its cells have **no wall**, and it must **eat** other living things, because it cannot make its own food. Most animals move at some stage and have nerves and muscles.
+There are over a million kinds, so we sort them by simple questions. Does it have tissues? Is its body round like a wheel or does it have a left and a right side? Is there a space around the gut? Does the first opening of the embryo become the mouth or the anus?
+@ur خلاصہ: جانور کثیر خلوی ہوتے ہیں، ان کے خلیوں میں دیوار نہیں ہوتی اور وہ اپنی خوراک خود نہیں بناتے۔ انہیں تناظر، جسمانی خلا اور جنینی تہوں کی بنیاد پر تقسیم کیا جاتا ہے۔
+## Difficult words in Urdu
+|Word|Meaning|
+|Heterotroph|دوسروں سے خوراک لینے والا|
+|Symmetry|تناظر، ہم شکلی|
+|Coelom|جسمانی خلا|
+|Vertebrate|ریڑھ کی ہڈی والا|
+|Embryo|جنین|
+|Notochord|جنین کی پشت کی لچکدار سلاخ|
+## Detailed notes
+!|nums-animals.svg|Sorting the main animal phyla by simple questions
+### General characteristics
+- Eukaryotic, multicellular, no cell wall, no chloroplasts.
+- Heterotrophic: food is taken in (ingestive) and digested inside.
+- Glycogen is the stored carbohydrate.
+- Mostly diploid; sexual reproduction with a small moving sperm and a large egg. The zygote forms a **blastula** and then a **gastrula**.
+- Muscle and nerve tissue are found only in animals.
+### How animals are sorted
+|Question|Groups|
+|Tissues?|**Parazoa** (sponges): none. **Eumetazoa**: all others|
+|Symmetry?|**Radiata**: cnidarians. **Bilateria**: the rest; adult echinoderms look radial, but their larvae are bilateral|
+|Germ layers?|**Diploblastic** (2): cnidarians. **Triploblastic** (3): flatworms onwards|
+|Body cavity?|**Acoelomate**: flatworms. **Pseudocoelomate**: roundworms. **Coelomate**: annelids onwards|
+|First opening?|**Protostomes** (mouth first): annelids, molluscs, arthropods. **Deuterostomes** (anus first): echinoderms, chordates|
+### Phyla at a glance
+|Phylum|Marks|Examples|
+|Porifera|Pores, choanocytes, no tissues|Sponges|
+|Cnidaria|Stinging cells (cnidocytes), polyp and medusa|*Hydra*, jellyfish, coral|
+|Platyhelminthes|Flat, flame cells, one opening to the gut|Tapeworm, liver fluke, *Planaria*|
+|Nematoda|Round, tapering, complete gut|*Ascaris*|
+|Annelida|Rings, nephridia, closed blood system|Earthworm, leech|
+|Mollusca|Soft body, mantle, foot, often a shell|Snail, octopus|
+|Arthropoda|Jointed legs, chitin skeleton, the largest phylum|Insects, spiders, crabs|
+|Echinodermata|Spiny skin, tube feet, only in the sea|Starfish|
+|Chordata|Notochord, hollow dorsal nerve cord, gill slits, tail after the anus|Fish to mammals|
+### Classes of vertebrates
+|Class|Marks|Heart chambers|
+|Fishes|Gills, scales, fins|2|
+|Amphibians|Moist skin, live in water and on land|3|
+|Reptiles|Dry scaly skin, eggs with shell|3 with a partly divided ventricle; 4 in crocodiles|
+|Birds|Feathers, warm-blooded|4|
+|Mammals|Hair, milk glands, warm-blooded|4|
+### Common misconceptions
+- “Sponges are plants because they do not move.” They have no chlorophyll or wall and they eat.
+- “A whale is a fish.” It has lungs, milk and warm blood: it is a mammal.
+- “Spiders are insects.” Spiders have eight legs and two body parts; insects have six legs and three parts.
+## References
+- Biology 11: chapter Kingdom Animalia
+- NUMS, Updated MDCAT TOS 2026, Biology, unit 6
+- [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/27-introduction), chapter 27, Introduction to Animal Diversity
+#5|Short topics: discovery of viruses, spinal cord, surfactant|NUMS outcomes 1.1, 5.5–5.6 and 9.10, which PMDC’s curriculum does not name
+## Start here: explained from zero
+These are small points that NUMS lists by name. Each needs about ten minutes.
+**Discovery of viruses.** Scientists searched for the germ of a tobacco disease. The juice still gave the disease after it passed through a filter that stops bacteria. Something smaller than bacteria was there.
+**The spinal cord** is the cable between the brain and the body. It carries messages up and down, and it answers quick dangers by itself through reflexes.
+**Surfactant** is a soapy film inside the alveoli. It keeps them from sticking together, like the soap that lets a bubble stay open.
+@ur خلاصہ: وائرس بیکٹیریا سے چھوٹے ہوتے ہیں اور فلٹر سے گزر جاتے ہیں۔ حرام مغز دماغ اور جسم کے درمیان پیغام پہنچاتا ہے۔ سرفیکٹنٹ پھیپھڑوں کی تھیلیوں کو پچکنے سے بچاتا ہے۔
+## Difficult words in Urdu
+|Word|Meaning|
+|Filterable|چھلنی سے گزر جانے والا|
+|Spinal cord|حرام مغز|
+|Reflex|غیر ارادی فوری ردعمل|
+|Ascending / descending|اوپر جانے والا / نیچے آنے والا|
+|Surface tension|سطحی تناؤ|
+## Detailed notes
+### Discovery of viruses: dates
+|Year|Scientist|Work|
+|1796|Edward Jenner|Vaccinated against smallpox with cowpox, long before viruses were known|
+|1884|Charles Chamberland|Made a porcelain filter that holds back bacteria|
+|1892|Dmitri Ivanowski|Showed that the agent of tobacco mosaic passes the filter|
+|1898|Martinus Beijerinck|Called it a contagious living fluid, a “virus”|
+|1901|Walter Reed|Yellow fever: the first human disease traced to a virus|
+|1915, 1917|Twort; d’Herelle|Discovered bacteriophages|
+|1935|Wendell Stanley|Crystallised tobacco mosaic virus|
+### Spinal cord: levels
+!|nums-spinal-cord.svg|Cross-section of the spinal cord with a reflex arc
+- It runs from the medulla to about the first or second lumbar vertebra and is about 45 cm long in an adult.
+- **31 pairs of spinal nerves**: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal.
+- **Grey matter** inside (cell bodies, H shape), **white matter** outside (myelinated axons). In the brain cortex it is the other way round.
+- **Dorsal root**: sensory fibres enter, with their cell bodies in the dorsal root ganglion. **Ventral root**: motor fibres leave.
+|Level|Supplies, for example|Injury here can cause|
+|Upper cervical (C1–C4)|Diaphragm (C3–C5), neck|Loss of breathing and paralysis of all four limbs|
+|Lower cervical (C5–C8)|Arms and hands|Weak hands, paralysed legs|
+|Thoracic|Chest and abdominal wall|Paralysed legs (paraplegia)|
+|Lumbar and sacral|Legs, bladder, bowel|Weak legs, loss of bladder control|
+### Spinal cord: functions
+- **Conduction**: ascending tracts carry sensation up, descending tracts carry orders down.
+- **Reflex centre**: for example the knee jerk (two neurons, one synapse) and withdrawal from pain (three neurons).
+### Surfactant
+- A mixture of phospholipid and protein made by **type II cells** of the alveoli.
+- It lowers **surface tension**, so alveoli do not collapse when we breathe out and less work is needed to open them.
+- It is made in quantity only in the last weeks of pregnancy. Babies born too early may have **respiratory distress syndrome**.
+### Common misconceptions
+- “Every reflex needs the brain.” Spinal reflexes happen before the brain is told.
+- “Surfactant kills germs.” Its main work is to lower surface tension.
+- “Ivanowski saw the virus.” He only showed that it passes a filter. Viruses were first seen with the electron microscope, about 1939.
+## References
+- Biology 11: chapters Variety of Life and Gaseous Exchange; Biology 12: chapter Coordination and Control
+- NUMS, Updated MDCAT TOS 2026, Biology, units 1, 5 and 9
+- [OpenStax Biology 2e](https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification), sections 21.1 and 35.3

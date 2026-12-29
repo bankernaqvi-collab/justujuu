@@ -1,0 +1,391 @@
+@Biology 1
+1.1|Viruses by structure|icosahedr|polyhedr|helical
+1.2|AIDS: cause, spread and symptoms|HIV
+@Biology 2
+2.1|Respiration of glucose, proteins and fats compared|fatty acid|fats
+@Biology 3
+3.1|Biological molecules: meaning and classes|carbohydrate
+3.2|Why they matter|energy|storage|store
+3.3|Properties of water|specific heat|heat capacity|vaporisation
+3.4|Carbohydrates: mono-, oligo-, polysaccharides|glycogen|sucrose
+3.5|Proteins: amino acids and structure|primary structure|amino acid
+3.6|Lipids: triglycerides, phospholipids, esters|triglycerid|phospholipid
+3.7|RNA: structure and function|tRNA|mRNA
+3.8|Conjugated molecules|glycolipid|glycoprotein|conjugated
+3.9|Double helix of DNA|double helix|antiparallel|helix
+3.10|The gene|codon|gene
+@Biology 4
+4.1|Animal and plant cells compared|plant cell
+4.2|Prokaryotic and eukaryotic cells|prokaryot
+4.3|Nucleus, ER, Golgi, mitochondria|Golgi
+4.4|Chromosomes|histone|chromosome
+@Biology 5
+5.1|Receptors as transducers|transduc|receptor
+5.2|Structure of a neuron|axon
+5.3|Nerve impulse|impulse|action potential
+5.4|Kinds of reflexes|reflex
+5.5|Parts of a reflex arc|reflex arc|interneuron|effector
+5.6|Parts of the brain|midbrain|cerebellum
+5.7|Work of each part|hypothalamus|medulla
+@Biology 6
+6.1|Characteristics of enzymes|specific
+6.2|How enzymes act|induced fit|lock and key|active site
+6.3|Temperature, pH and concentration|optimum
+6.4|Inhibitors|competitive
+@Biology 7
+7.1|Origin of life|origin of life|endosymb|Miller
+7.2|Lamarck|Lamarck
+7.3|Darwin and natural selection|natural selection
+@Biology 8
+8.1|Male and female systems and their hormones|testosterone|FSH
+8.2|Menstrual cycle|menstrual|ovulat
+8.3|Sexually transmitted diseases|syphilis|gonorrh
+@Biology 9
+9.1|Cartilage, muscle and bone|cartilage
+9.2|Cartilage and bone: marks and functions|osteo
+9.3|Smooth, cardiac and skeletal muscle|cardiac muscle|smooth muscle|cardiac
+9.4|Ultrastructure of skeletal muscle|sarcomere
+9.5|Contraction|sliding|cross.bridge
+9.6|Joints|hinge
+9.7|Arthritis|arthritis
+@Biology 10
+10.1|Mendel’s laws|segregation|Mendel
+10.2|Independent assortment|independent assortment|9 ?: ?3
+10.3|Linkage and crossing over|crossing.over|linkage|linked
+10.4|Linkage against assortment; recombination|recombin
+10.5|Sex linkage|sex.link|X.link
+10.6|Inheritance of sex-linked traits|carrier
+10.7|Haemophilia|ha?emophili
+@Biology 11
+11.1|Structure of the heart|atri|ventricle
+11.2|Phases of the heartbeat|systole|diastole
+11.3|Arteries, veins and capillaries|capillar
+11.4|Lymphatic system|lymph
+@Biology 12
+12.1|Specific defence|antibod|lymphocyte
+@Biology 13
+13.1|Parts of the respiratory system|larynx|trachea|bronchi
+13.2|Gas exchange|alveol
+13.3|Effects of smoking|smok
+@Biology 14
+14.1|Parts of the digestive system|duodenum
+14.2|Functions of parts and glands|bile|pepsin
+@Biology 15
+15.1|Urinary system and kidney|nephron
+15.2|Filtration, reabsorption, secretion|filtration
+15.3|Excretion and osmoregulation|ADH|osmoregul
+15.4|Glomerular and peritubular capillaries|peritubular
+15.5|Kidney stones|stone
+15.6|Kidney failure|kidney failure|renal failure|dialysis
+15.7|Thermoregulation|temperature|shiver
+15.8|Nitrogenous wastes|urea|uric acid
+@Biology 16
+16.1|Vaccines from biotechnology|vaccine
+16.2|Diagnosis: probes and monoclonal antibodies|probe|monoclonal
+16.3|Products for treatment|insulin
+@Chemistry 1
+1.1|Mole ratios|ratio
+1.2|Calculations with moles, mass, particles, volume|Avogadro|6\.02
+1.3|Limiting reactant|limiting
+1.4|Product formed and excess left|excess|left
+1.5|Theoretical, actual and percentage yield|yield
+1.6|Yield from a balanced equation|yield
+@Chemistry 2
+2.1|Proton and positive rays|positive ray|proton
+2.2|Photon and Planck’s theory|photon|Planck
+2.3|Orbitals|orbital
+2.4|Shells, sub-shells and orbitals|quantum number
+2.5|Shapes of s, p and d orbitals|dumb.?bell|spherical
+2.6|Hydrogen atom and its spectrum|Bohr|Balmer|hydrogen
+2.7|Aufbau, Pauli and Hund|Hund|Pauli
+2.8|Electronic configuration|3d
+@Chemistry 3
+3.1|Postulates of kinetic theory|kinetic
+3.2|Motion of gas particles|speed|random
+3.3|STP|STP|standard temperature
+3.4|Boyle’s law|Boyle
+3.5|Charles’s law|Charles
+3.6|Absolute zero|absolute zero|273
+3.7|Ideal gas equation|nRT
+3.8|Gas constant and its units|8\.31|0\.0821
+3.9|Real and ideal gases|real gas|Waals|ideal
+@Chemistry 4
+4.1|Properties of liquids by kinetic theory|kinetic|diffus
+4.2|Evaporation, vapour pressure, boiling point|vapour pressure
+4.3|Hydrogen bonding in H₂O, NH₃, HF|hydrogen bond
+4.4|Water is densest at 4 °C|4 ?°C|densest|ice
+@Chemistry 5
+5.1|Crystalline solids|crystal
+5.2|What decides the shape of ionic crystals|radius ratio|coordination|packing
+5.3|Ionic and molecular crystals|molecular
+5.4|Crystal lattice|unit cell|lattice
+5.5|Lattice energy|lattice energ
+@Chemistry 6
+6.1|Reversible reactions and equilibrium|equilibrium
+6.2|Forward and reverse reactions|reverse|backward
+6.3|Le Chatelier’s principle|Chatelier
+6.4|Solubility product|Ksp|solubility product
+6.5|Common ion effect|common ion
+6.6|Buffers|buffer
+6.7|Haber process|Haber
+@Chemistry 7
+7.1|Chemical kinetics|rate
+7.2|Rate and rate equation|rate (law|equation)
+7.3|Factors that change the rate|catalyst
+7.4|Order of reaction|order
+7.5|Activation energy, activated complex|activated complex|transition state|activation energy
+7.6|Activation energy and rate|Arrhenius|activation energy
+7.7|Rate constant|rate constant
+@Chemistry 8
+8.1|Thermodynamics|thermo|energy
+8.2|Exothermic and endothermic|endothermic
+8.3|System, surroundings, state function|surrounding
+8.4|Internal energy|internal energy
+8.5|First law|first law
+8.6|Hess’s law|Hess
+8.7|Enthalpy of reaction|enthalp
+@Chemistry 9
+9.1|Redox reactions|redox
+9.2|Oxidation numbers|oxidation number
+9.3|Balancing redox equations|balanc|oxidi
+9.4|Cathode, anode, SHE|hydrogen electrode|SHE|S\.H\.E
+9.5|Standard electrode potential|electrode potential|E°
+@Chemistry 10
+10.1|VSEPR and shapes|VSEPR
+10.2|Sigma and pi bonds|sigma
+10.3|Hybridisation|sp³
+10.4|Shape from bonded pairs|lone pair
+10.5|Polarity from shape|dipole
+10.6|Ionic character|ionic character|electronegativity difference|electronegativ
+10.7|Polarity and properties|polar
+10.8|Bond energy|bond energ|bond strength|kJ
+@Chemistry 11
+11.1|Radii, ionisation energy, electronegativity|ioni[sz]ation energ
+11.2|s, p, d and f blocks|f.block|p.block
+11.3|Group I with water, oxygen, chlorine|sodium|Na₂O
+11.4|Group II with water, oxygen, chlorine|magnesium|Mg
+11.5|Group IV reactions|Group IV|silicon|CO₂
+@Chemistry 12
+12.1|Electronic structure of d-block elements and ions|3d
+@Chemistry 13
+13.1|Organic chemistry and compounds|organic
+13.2|Classes by structure|alicyclic|aromatic|acyclic
+13.3|Functional groups|functional group
+13.4|Stereoisomerism|cis|chiral
+@Chemistry 14
+14.1|Naming alkanes|alkane|methylbutane
+14.2|Free radicals: three steps|propagation|initiation
+14.3|Radical substitution in methane, ethane|radical
+14.4|Naming alkenes|but-2-ene|alkene
+14.5|Shape of ethene|sigma|sp²
+14.6|Reactions of alkenes|Markovnikov|addition
+14.7|Making alkenes|dehydrat|dehydrohalogen
+14.8|Shape of benzene, molecular orbitals|139|delocalis
+14.9|Resonance energy|resonance
+14.10|Reactivity of benzene, alkanes, alkenes|benzene
+14.11|Addition to benzene and methylbenzene|cyclohexane|BHC|addition
+14.12|Electrophilic substitution|electrophil
+14.13|Nitration, sulphonation, Friedel–Crafts|nitration|Friedel
+14.14|Directing effects|meta|ortho
+14.15|Naming alkynes|alkyne|ethyne
+14.16|Making alkynes|dibrom|KOH|elimination
+14.17|Acidity of alkynes|acid
+14.18|Hydrogenation and hydration of alkynes|hydration|HgSO₄
+14.19|Substitution and addition compared|substitution
+@Chemistry 15
+15.1|Naming alkyl halides|chloro|bromo
+15.2|Structure and reactivity|C–I|bond energ
+15.3|SN1 and SN2|SN2
+15.4|E1 and E2|E2|elimination
+@Chemistry 16
+16.1|Naming and structure of alcohols|propan|primary
+16.2|Reactivity of alcohols|Lucas|reactiv
+16.3|Ethers and esters from alcohols|ester
+16.4|Structure and reactivity of phenol|phenol
+16.5|Phenol: electrophilic substitution|tribromophenol|nitrophenol
+16.6|Alcohol and phenol told apart|FeCl₃|acidic
+@Chemistry 17
+17.1|Naming aldehydes and ketones|propanone
+17.2|Preparation|oxidation|ozonolysis
+17.3|Reactivity compared|reactiv|faster
+17.4|Nucleophilic addition, acid and base|nucleophil
+17.5|Reduction to alcohols|NaBH₄|LiAlH₄|reduc
+17.6|Oxidation|Tollens
+@Chemistry 18
+18.1|Naming, structure, preparation|ethanoic|nitrile
+18.2|Reactivity|acid
+18.3|Acid derivatives|acyl|anhydride|ester
+@Chemistry 19
+19.1|Classification and structure of proteins|globular|fibrous
+19.2|Role of proteins in the body|haemoglobin|collagen|insulin
+19.3|Enzymes as biocatalysts|enzyme
+@Chemistry 20
+20.1|Adhesives|adhesive
+20.2|Dyes|dye
+20.3|Condensation and addition polymers|condensation
+@Physics 1
+1.1|Adding by components|component
+1.2|Scalar product|scalar product|dot
+1.3|Vector product|cross|vector product
+@Physics 2
+2.1|Displacement|displacement
+2.2|Average velocity|average velocity|average speed|velocity
+2.3|Displacement–time graphs|graph
+2.4|Acceleration|acceleration
+2.5|Uniform and variable acceleration|uniform
+2.6–2.11|Projectile motion: height, range, time|projectile|range
+2.12|Newton’s laws|Newton
+2.13|Second law and momentum|momentum
+2.14|Third law and momentum|third law|reaction
+2.15|Collisions in one dimension|collision
+2.16|Conservation of momentum|conserv
+2.17|Speed of approach and separation|approach|separation
+@Physics 3
+3.1|Work|work
+3.2|Energy|energy
+3.3|Kinetic energy|½mv²|kinetic
+3.4|Potential energy|potential
+3.5|Reference level|reference|zero level|negative
+3.6|Power as F · v|F ?· ?v|Fv|scalar
+3.7|Work against friction|friction
+3.8|Efficiency and losses|efficien
+@Physics 4
+4.1|Angular displacement|radian
+4.2|Revolution, degree, radian|revolution
+4.3|Angular velocity|angular velocity|ω
+4.4|Linear and angular quantities|rω|linear
+@Physics 5
+5.1|Terminal velocity|terminal
+5.2|Fluid drag|drag|Stokes
+5.3|Ideal flow|laminar|streamline
+5.4|Laminar to turbulent|turbulen
+5.5|Turbulence in practice|turbulen
+5.6|Equation of continuity|continuity|A₁v₁
+5.7|Continuity as conservation of mass|mass
+5.8|Bernoulli in blood flow|blood
+5.9|Bernoulli’s equation|Bernoulli
+5.10|Pressure from speed|pressure
+@Physics 6
+6.1|Wave motion|wave
+6.2|Mechanical and electromagnetic waves|medium
+6.3|Terms of a wave|amplitude
+6.4|v = fλ|fλ
+6.5|Waves carry energy|energy
+6.6|Transverse and longitudinal|longitudinal
+6.7|Newton’s formula|Newton
+6.8|Laplace’s correction|Laplace
+6.9|What changes the speed of sound|temperature|humid
+6.10|Superposition|superposition
+6.11|Interference of sound|interference|constructive
+6.12|Stationary waves|stationary
+6.13|Nodes and antinodes|antinode
+6.14|Vibrating strings|string
+6.15|Organ pipes|pipe
+6.16|Superposition principle|superposition
+6.17|Simple harmonic motion|harmonic motion|SHM
+6.18|SHM as projection of circular motion|circle|projection
+@Physics 7
+7.1|Heat flows from hot to cold|temperature
+7.2|Specific and molar specific heat|molar
+7.3|Work done by a gas|PΔV|work
+7.4|First law|first law
+7.5|First law as conservation|conserv
+7.6|Molar heats of a gas|Cᵥ|Cv|constant volume
+7.7|Cp − Cv = R|= R|Cₚ|Cp|constant pressure
+@Physics 8
+8.1|Coulomb’s law, medium|Coulomb|permittivity
+8.2|Electric field|field
+8.3|Field of point charges|kq|field
+8.4|Field lines|line
+8.5|Field of a charged sheet and plates|sheet|plate
+8.6|Electric potential|potential
+8.7|The volt|volt|J/C
+8.8|Potential of a point charge|kq/r|potential
+8.9|Charging and discharging a capacitor|time constant|RC
+@Physics 9
+9.1|Steady current|current
+9.2|Ohm’s law|Ohm
+9.3|Resistivity and temperature|resistivity
+9.4|Internal resistance|internal resistance
+9.5|Maximum power transfer|maximum power
+@Physics 10
+10.1|Magnetic flux density|tesla
+10.2|Magnetic flux|flux
+10.3|Path of a charge in a field|circle|circular
+10.4|Force on a moving charge|qvB
+@Physics 11
+11.1|Faraday’s law|Faraday
+11.2|Lenz’s law|Lenz
+11.3|Transformer|transformer
+11.4|Step-up and step-down in transmission|step.up
+@Physics 12
+12.1|Phase, lag and lead|lag|phase
+12.2|a.c. through R, C and L|reactance|inductor
+12.3|Electromagnetic spectrum|gamma|microwave|infrared
+@Physics 13
+13.1|Rectification|rectif
+13.2|p–n junction and biasing|bias
+@Physics 14
+14.1|Photons|photon
+@Physics 15
+15.1|Atomic spectra|spectr
+@Physics 16
+16.1|Model of the atom|neutron
+16.2|Decay is random|random|spontaneous
+16.3|Half-life|half-li
+16.4|Radiation: effects and medical use|medical|cancer|tumour|tracer
+@English 1
+1.1|Scanning for answers|scan|passage
+1.2, 2.1|Meaning from context|context
+1.3|Figurative language|simile|metaphor
+2.2|Synonyms and shades of meaning|synonym|shade
+@English 2
+2.3|Pronoun and antecedent|pronoun|antecedent
+2.4|Tenses|tense
+2.5|Infinitives|infinitive
+2.6|Gerunds|gerund|answering
+3.3|Subject and verb|subject
+@English 3
+2.7|Place of adverbs|adverb
+2.8|Prepositions|preposition|since
+2.9|Transitional devices|transition|however
+2.10|Punctuation|comma|punctuat
+@English 4
+2.11|Clauses, phrases and sentences|clause|sentence
+2.12|Inversion|inversion
+2.13|Active and passive|passive
+2.14|Direct and indirect speech|indirect
+@English 5
+3.1|Finding errors|error
+3.2|Faulty sentence structure|fragment|run-on|structure
+3.4|Function and spelling|spelling
+@Logical Reasoning 1
+5.1.1–5.1.3|Arguments, reasons and false beliefs|argument
+@Logical Reasoning 2
+5.2.1–5.2.3|Number, letter and symbol series|series
+@Logical Reasoning 3
+5.3.1–5.3.3|New relations from given statements|syllogism|conclusion
+@Logical Reasoning 4
+5.4.1–5.4.2|Puzzles|puzzle|shortest|in a row
+@Logical Reasoning 5
+5.5.1–5.5.3|Judging courses of action|action
+@Logical Reasoning 6
+5.6.1–5.6.2|Cause and effect|cause
+@NUMS 1
+2.1|Role of light, water and carbon dioxide|stomata|photolysis
+2.2|Light-dependent reactions|NADPH
+2.3|Light-independent reactions|Rubisco
+@NUMS 2
+9.1|Carnivorous plants|Pitcher|sundew
+9.2|Osmotic pressure|osmotic
+9.3|Roots, xylem and phloem|xylem
+@NUMS 3
+10.1|Structure of bacteria|peptidoglycan
+10.2|Shape and size|cocci
+10.3|Importance and control|antibiotic
+@NUMS 4
+6.1|General characteristics of animals|heterotroph
+@NUMS 5
+1.1|Discovery of viruses|Ivanowski
+5.5–5.6|Spinal cord: levels and functions|spinal
+9.10|Surfactant|surfactant

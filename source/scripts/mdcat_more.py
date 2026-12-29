@@ -1,0 +1,226 @@
+"""MDCAT academic audit (owner, 29 Dec 2026): corrections and additions laid over mdcat.json and mdcat_papers.json at build time.
+
+The parsers that made those two files need the owner's originals, so nothing here is written back into them. Data, all in source/data/mdcat/:
+  explain/units_*.txt    B1.3|A2|explanation   one line per question of mdcat.json (subject letter, unit, place); '=' keeps the old explanation
+  explain/papers_*.txt   pu25.112|C2|explanation   past-paper questions (province, year, number); all sample-paper questions have one
+  paper_fixes.json       typing slips in our copies of the papers; key_fixes.json: corrected answers ('-' = no single right answer)
+  bank/*.txt             new Justujuu questions: unit¦type+level¦stem¦RIGHT¦wrong¦wrong¦wrong¦explanation  (right answer first; the build spreads it)
+  nums/notes.txt, nums/q_*.txt    the subject 'MDCAT NUMS Extra' (what NUMS asks and PMDC does not; exclusive practice; Paper II)
+  extra/units.txt        per unit: x|wrong idea|right idea, s|problem|solution, t|title|head;head|cell;cell
+  extra/quick.txt        revision sheets for English and Logical Reasoning
+  sample_picks.json      the six sample papers, fixed: [paper, subject, slug, number]
+  outcomes.txt           every PMDC and NUMS outcome with words that must appear in our notes (check in mdcat_pages.py)
+Type letters: R recall, C understanding of a concept, A application. Levels 1 easy, 2 moderate, 3 difficult."""
+import collections, glob, html as H, json, os, re
+
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'mdcat')
+AB = {'B': 'Biology', 'C': 'Chemistry', 'P': 'Physics', 'E': 'English', 'L': 'Logical Reasoning'}
+PROV = {'pu': 'punjab', 'si': 'sindh', 'kp': 'kp', 'ba': 'balochistan', 'is': 'islamabad', 'nu': 'nums'}
+TYNAME = {'R': 'Recall', 'C': 'Concept', 'A': 'Application'}
+NUMS = 'NUMS Extra'
+NUMS_CHECKED = '29 December 2026'
+rd = lambda *p: open(os.path.join(D, *p), encoding='utf-8').read()
+js = lambda *p: json.loads(rd(*p))
+e = H.escape
+
+
+def bank_line(l, where):
+    p = l.split('¦'); assert len(p) == 8 and re.match('[RCA][123]$', p[1]) and len({x.strip() for x in p[3:7]}) == 4, (where, l[:90])
+    return int(p[0]), {'q': p[2], 'o': p[3:7], 'a': 0, 'ex': p[7], 'ty': p[1][0], 'lv0': int(p[1][1])}
+
+
+# ---------- light markup -> the notes' HTML ----------
+def inline(s):
+    s = e(s, quote=False)
+    s = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'<a href="\2" target="_blank" rel="noopener">\1</a>', s)
+    s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s); s = re.sub(r'(?<![\w*])\*([^*]+)\*(?![\w*])', r'<em>\1</em>', s)
+    return re.sub(r'[\u0600-\u06ff][\u0600-\u06ff\s،۔/()-]*[\u0600-\u06ff۔]|[\u0600-\u06ff]+', lambda m: f'<span dir="rtl" lang="ur">{m[0]}</span>', s) if re.search('[\u0600-\u06ff]', s) else s
+
+
+def table(rows):
+    hd, *bd = rows
+    return ('<table>\n<thead>\n<tr>' + ''.join(f'<th>{inline(c)}</th>' for c in hd) + '</tr>\n</thead>\n<tbody>\n'
+            + ''.join('<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in r) + '</tr>\n' for r in bd) + '</tbody>\n</table>')
+
+
+def markup(t):
+    out, L, i = [], t.strip().split('\n'), 0
+    while i < len(L):
+        l = L[i]
+        if l.startswith('!|'):
+            _, f, cap = l.split('|'); w, h = re.search(r'width="(\d+)" height="(\d+)"', open(os.path.join(D, '..', '..', 'assets', 'img', 'mdcat', f), encoding='utf-8').read()).groups()
+            out.append(f'<figure class="mdfig"><img src="@UP@assets/img/mdcat/{f}" width="{w}" height="{h}" loading="lazy" alt="{e(cap)}"><figcaption>{e(cap)}</figcaption></figure>'); i += 1
+        elif l.startswith('|'):
+            r = []
+            while i < len(L) and L[i].startswith('|'): r.append([c.strip() for c in L[i].strip().strip('|').split('|')]); i += 1
+            assert len({len(x) for x in r}) == 1, r
+            out.append(table(r))
+        elif l.startswith('- '):
+            r = []
+            while i < len(L) and L[i].startswith('- '): r.append(f'<li>{inline(L[i][2:])}</li>'); i += 1
+            out.append('<ul>\n' + '\n'.join(r) + '\n</ul>')
+        elif l.startswith('### '): out.append(f'<h3>{inline(l[4:])}</h3>'); i += 1
+        elif l.startswith('## '): out.append(f'<h2>{inline(l[3:])}</h2>'); i += 1
+        elif l.startswith('@ur '): out.append(f'<p><span dir="rtl" lang="ur">{e(l[4:])}</span></p>'); i += 1
+        else:
+            if l.strip(): out.append(f'<p>{inline(l)}</p>')
+            i += 1
+    return '\n'.join(out)
+
+
+# ---------- unit questions, notes and the NUMS subject ----------
+def units(MD):
+    """Lay the audit's explanations, tags, new questions and note sections over MD (mdcat.json); return the NUMS subject."""
+    ab = {v: k for k, v in AB.items()}; U = {f'{ab[s["name"]]}{u["num"]}': u for s in MD for u in s['units']}
+    seen = 0
+    for f in sorted(glob.glob(os.path.join(D, 'explain', 'units_*.txt'))):
+        for l in open(f, encoding='utf-8'):
+            if not l.strip(): continue
+            k, t, x = l.rstrip('\n').split('|', 2); un, i = k.split('.'); q = U[un]['qs'][int(i) - 1]
+            assert 'ty' not in q, ('two explanations', k)
+            q['ty'], q['lv0'] = t[0], int(t[1]); seen += 1
+            if x != '=': q['ex'] = x
+    assert seen == sum(len(u['qs']) for u in U.values()), 'a unit question has no explanation line'
+    held = []                                       # shared Biology questions kept for NUMS only
+    for f in sorted(glob.glob(os.path.join(D, 'bank', '*.txt'))):
+        nm = re.sub(r'\d', '', os.path.basename(f)[:-4]); sub = {'biology': 'B', 'chemistry': 'C', 'physics': 'P', 'english': 'E', 'logicalreasoning': 'L'}[nm]; cnt = collections.Counter()
+        for l in open(f, encoding='utf-8'):
+            if not l.strip(): continue
+            n, q = bank_line(l.rstrip('\n'), f); cnt[n] += 1
+            if sub == 'B' and n <= 14 and cnt[n] in (3, 4): held.append(q)
+            else: U[f'{sub}{n}']['qs'].append(q)
+    for b in re.split(r'^@', rd('extra', 'units.txt'), flags=re.M)[1:]:
+        k, *L = b.strip().split('\n'); X = [l.split('|') for l in L]; add = ''
+        for x in X:
+            if x[0] == 't': add += f'<h3>{inline(x[1])}</h3>' + table([c.split(';') for c in x[2:]])
+        sv = [x for x in X if x[0] == 's']
+        if sv: add += '<h3>Solved step by step</h3>' + ''.join(f'<p><strong>{inline(q)}</strong></p><p>{inline(a)}</p>' for _, q, a in sv)
+        ms = [x[1:] for x in X if x[0] == 'x']
+        if ms: add += '<h3>Common misconceptions</h3>' + table([['Many students think', 'In fact']] + ms)
+        u = U[k]; i = u['notes'].rfind('<h2>References</h2>'); assert i > 0, k
+        u['notes'] = u['notes'][:i] + add + '\n' + u['notes'][i:]
+    qk = dict((b.split('\n', 1)[0].strip(), b.split('\n', 1)[1]) for b in re.split(r'^#(?=\w)', rd('extra', 'quick.txt'), flags=re.M)[1:])
+    for s in MD:
+        if s['name'] in qk: s['quick'] = markup(qk[s['name']])
+    # NUMS
+    un = []
+    for b in re.split(r'^#(?=\d)', rd('nums', 'notes.txt'), flags=re.M)[1:]:
+        hd, body = b.split('\n', 1); n, name, oc = hd.split('|'); un.append({'num': int(n), 'name': name, 'outcomes': oc, 'notes': markup(body), 'qs': []})
+    for n, name, oc in [(6, 'Biology practice for NUMS: shared units', 'Units that NUMS and PMDC share'), (7, 'Chemistry practice for NUMS', 'NUMS Chemistry syllabus, mostly recall'), (8, 'Physics practice for NUMS', 'NUMS Physics syllabus, mostly recall'), (9, 'English practice for NUMS', 'NUMS English syllabus')]:
+        un.append({'num': n, 'name': name, 'outcomes': oc, 'notes': '', 'qs': []})
+    un.append({'num': 10, 'name': 'Paper II: aptitude and situations', 'outcomes': 'NUMS Paper II: aptitude and mental robustness', 'notes': markup(rd('nums', 'paper2.txt')), 'qs': []})
+    un[5]['qs'] = held
+    for f, sh in (('q_bio', 0), ('q_chem', 1), ('q_phys', 1), ('q_eng', 1), ('q_psy', 1)):
+        for l in rd('nums', f + '.txt').strip().split('\n'):
+            n, q = bank_line(l, f); un[n - 1 + sh]['qs'].append(q)
+    for q in un[9]['qs']: q['local'] = True
+    return {'name': NUMS, 'quick': '', 'units': un}
+
+
+# ---------- past papers ----------
+TYPO = [l.split('→') for l in '''leutinizing→luteinizing|hormonic→harmonic|corticufrotric→corticotropic|isopotes→isotopes|brachett→Brackett|plathehelminthes→Platyhelminthes|plylum→phylum|chatlier→Chatelier|chatleir→Chatelier|quardruple→quadruple|venome→venom|chordae tendinae→chordae tendineae|ammonical→ammoniacal|schwan→Schwann|erypsin→erepsin|tolcene→toluene|toulene→toluene|forfollowing→for following|xaxis→x-axis|baucher→Gaucher|ventrical→ventricle|flow of bood→flow of blood|friedal→Friedel|carbonn→carbon|traches→trachea|fabceae→Fabaceae|lamark→Lamarck|meosis→meiosis|nocireceptors→nociceptors|phylakoid→thylakoid|progesteron→progesterone|comparision→comparison|lusaac→Lussac|dysentry→dysentery|flourine→fluorine|stearic hindrance→steric hindrance|principle quantum→principal quantum|ferridoxin→ferredoxin|plastocyanine→plastocyanin|poxivirus→poxvirus|picornovirus→picornavirus|gonorrhaeae→gonorrhoeae|its one sale→it is on sale|on-viscous→non-viscous|of of→of|the the→the|nost basic→most basic|intro benzene→into benzene|non planner→non-planar|plannar→planar|trigonal planner→trigonal planar|secretary cells→secretory cells|if5→If 5|c andd→C and D|ishemophiliac→is hemophiliac|monohyderic→monohydric|dihyderic→dihydric|aldosteron→aldosterone|krebs's→Krebs|plank's→Planck's|lh secretin→LH secretion'''.split('|')]
+TYPO1 = {('sindh-2023', 50): ('Nost', 'Nostoc'), ('sindh-2023', 172): ('streat', 'stretched'), ('punjab-2025', 150): ('canon', 'cannon')}
+_T = [(re.compile(r'(?<![\w-])' + re.escape(a) + r'(?!\w)', re.I), b) for a, b in TYPO]
+
+
+NOTE = {
+ 'punjab-2025': 'The paper had 180 questions. Question 112 cannot be read in our copy, so it is missing here: we do not make up a question. In questions 22 and 130 our copy prints one option twice, so you see it once.',
+ 'sindh-2026': 'This paper is not complete, and it cannot be made complete honestly. The question paper was not given to candidates in 2026: they kept only a carbon copy of the answer sheet, and the university published answer keys without the questions. The questions here were remembered by candidates, so some of the 180 are missing, and those without an agreed answer are left out of the test.'}
+
+
+def _typo(s):
+    for r, b in _T: s = r.sub(lambda m: b[0].upper() + b[1:] if m[0][0].isupper() else b, s)
+    return s
+
+
+def papers(PAP):
+    fx = js('paper_fixes.json'); kf = js('key_fixes.json'); EX = {}; st = collections.Counter()
+    for f in sorted(glob.glob(os.path.join(D, 'explain', 'papers_*.txt'))):
+        for l in open(f, encoding='utf-8'):
+            if not l.strip(): continue
+            k, t, x = l.rstrip('\n').split('|', 2); y = k.split('.'); k = (f'{PROV[y[0][:2]]}-20{y[0][2:]}', int(y[1])); assert k not in EX, k; EX[k] = (t, x)
+    for p in PAP:
+        for s in p['secs']:
+            keep = []
+            for q in s['qs']:
+                k = (p['slug'], q['n']); F = fx.get(p['slug'], {}).get(str(q['n']))
+                if F and 'q' in F: q['q'] = F['q']; st['text'] += 1
+                if F and 'o' in F: q['o'] = F['o']; st['options'] += 1
+                if not re.search('spel', q['q'], re.I):
+                    old = [q['q'], *q['o']]; q['q'], *q['o'] = map(_typo, old); st['typing slips'] += old != [q['q'], *q['o']]
+                if k in TYPO1: a, b = TYPO1[k]; r = re.compile(rf'\b{a}\b', re.I); q['q'] = r.sub(b, q['q']); q['o'] = [r.sub(b, o) for o in q['o']]
+                K = kf.get(p['slug'], {}).get(str(q['n']))
+                if K:
+                    a = -1 if K[0] == '-' else 'ABCDE'.index(K[0])
+                    if a != q['a']: q.setdefault('p', q['a']); q['a'] = a; st['keys'] += 1
+                    q['why'] = K[1]
+                if k in EX:
+                    q['ty'], q['lv'] = EX[k][0][0], int(EX[k][0][1])
+                    if q['a'] >= 0 and not (K and len(K[1]) > len(EX[k][1])): q['why'] = EX[k][1]
+                # an option printed twice in our copy: keep one (the keyed one)
+                sn = {}; drop = []
+                for i, o in enumerate(q['o']):
+                    o2 = o.strip().rstrip('.')
+                    if o2 in sn: drop.append(sn[o2] if i == q['a'] else i); sn[o2] = i if i == q['a'] else sn[o2]
+                    else: sn[o2] = i
+                if drop:
+                    keepi = [i for i in range(len(q['o'])) if i not in drop]; q['o'] = [q['o'][i] for i in keepi]
+                    q['a'] = keepi.index(q['a']) if q['a'] in keepi else -1
+                    if q.get('p', -1) >= 0: q['p'] = keepi.index(q['p']) if q['p'] in keepi else -1
+                    q['dup'] = 1; st['repeated options'] += 1
+                bl = [i for i, o in enumerate(q['o']) if not re.sub(r'[-\s_.]', '', o)]       # an option our copy left blank
+                if bl and q['a'] not in bl:
+                    keepi = [i for i in range(len(q['o'])) if i not in bl]; q['o'] = [q['o'][i] for i in keepi]
+                    q['a'] = keepi.index(q['a']) if q['a'] >= 0 else -1
+                    if q.get('p', -1) >= 0: q['p'] = keepi.index(q['p']) if q['p'] in keepi else -1
+                if len(q['o']) < 2: st['unusable'] += 1; continue
+                keep.append(q)
+            s['qs'] = keep
+    for p in PAP: p['note'] = (p['note'] + ' ' + NOTE.get(p['slug'], '')).strip()
+    slugs = {p['slug'] for p in PAP}; assert {k[0] for k in EX} <= slugs
+    print('mdcat papers corrected:', dict(st)); return PAP
+
+
+# ---------- kinds of past questions in English and Logical Reasoning ----------
+def _kind(rules, text):
+    return next((k for k, r in rules if re.search(r, text, re.I | re.S)), None)
+
+
+ENG = [('Synonyms and meanings', 'Choose the word nearest in meaning.'), ('Antonyms', 'Choose the word opposite in meaning.'), ('Idioms and phrases', 'What does the expression mean?'), ('Prepositions', 'Fill the gap with the right preposition.'),
+       ('Tenses and verb forms', 'Fill the gap with the right form of the verb.'), ('Active and passive voice', 'Change the voice.'), ('Direct and indirect speech', 'Change the narration.'), ('Punctuation and spelling', 'Commas, apostrophes, capitals and spelling.'),
+       ('Finding the error', 'Which part of the sentence is wrong?'), ('Choosing the correct sentence', 'Grammar, order and style in one question.'), ('Words in a sentence', 'Fill the gap with the word that fits.')]
+SCI = re.compile(r'\b(mole|atom|molecule|spin|ion|volt|cell|enzyme|DNA|sheep|water is expanded|wavelength|velocity|acid|gene|plant|virus|bacteria|protein|kidney|electron|current|angle|bond|organ|hormone|blood)s?\b')
+PREP = {'in', 'on', 'at', 'to', 'of', 'for', 'from', 'with', 'by', 'after', 'about', 'over', 'into', 'upon', 'against', 'towards', 'toward', 'across', 'beyond', 'before', 'until', 'under', 'through', 'since', 'off', 'up', 'down', 'between', 'among', 'without', 'within', 'behind', 'around', 'along', 'than', 'out', 'above', 'below', 'beside', 'besides', 'onto', 'during', 'as', 'no preposition', 'none', 'none of these'}
+AUX = {'is', 'are', 'was', 'were', 'am', 'has', 'have', 'had', 'will', 'would', 'shall', 'should', 'been', 'being', 'be', 'do', 'does', 'did', 'may', 'might', 'can', 'could', 'must', 'to', 'has been', 'have been', 'had been', 'will have', 'would have'}
+
+
+def eng_kind(q):
+    t = q['q']; O = [o.strip().strip('.').lower() for o in q['o']]; T = t.lower()
+    if re.search(r'passage|\[figure|underlined', T): return None
+    if re.search(r'antonym|opposite', T): return 'Antonyms'
+    if 'capitalized one' in T or 'prefix' in T: return 'Synonyms and meanings'
+    if re.search(r'indirect|reported speech|narration', T): return 'Direct and indirect speech'
+    if re.search(r'passive|active voice|change (?:of |the )?voice', T): return 'Active and passive voice'
+    if re.search(r'punctuat|spelling|spelt|spelled', T): return 'Punctuation and spelling'
+    if re.search(r'idiom|phrasal|expression', T): return 'Idioms and phrases'
+    gap = re.search(r'_{2,}|\.{4,}|…|-{4,}', t)
+    if gap and sum(o in PREP for o in O) >= len(O) - 1 and sum(o in AUX for o in O) < len(O) - 1 or 'preposition' in T and gap: return 'Prepositions'
+    if re.search(r'identify the (?:error|word or phrase|part)|find the error|spot the error|which part|contains? (?:an? )?error|no error', T) or any('no error' == o for o in O): return 'Finding the error'
+    if re.search(r'synonym|similar in meaning|nearest in meaning|closest in meaning|same meaning|\bmeans\b|meaning of|the meaning|\bmeans?:?$', T): return None if SCI.search(t) else 'Idioms and phrases' if len(re.findall(r'\w+', re.sub(r'means?.*|meaning.*|the |of ', '', T))) > 2 and not gap else 'Synonyms and meanings'
+    if re.fullmatch(r'[A-Z][A-Z\s-]{2,}[:.]?', t.strip()): return 'Synonyms and meanings'
+    if re.search(r'(correct|right|following) (?:\w+ )?(sentence|statement|option)|correct one|correctly structured|sentences? (?:is|are) correct', T) and not gap and all(len(o.split()) >= 4 for o in O): return 'Choosing the correct sentence'
+    if gap and not SCI.search(t):
+        base = [set(re.sub(r'(ing|ed|en|es|s|d|t)$', '', w) for w in re.findall(r'[a-z]+', o)) for o in O]
+        if all(any(w in AUX for w in o.split()) for o in O) or len(O) > 2 and set.intersection(*[{w[:3] for w in b if w not in AUX} or {''} for b in base]) - {''}: return 'Tenses and verb forms'
+        if all(len(o.split()) <= 3 for o in O): return 'Words in a sentence'
+    return None
+
+
+LRK = [('Cause and effect', r'cause|(?:statement )?\(?I+\)?.*effect'), ('Course of action', r'course of action|courses of action|suggested courses|first course|most appropriate (?:approach|action|response)|no-parking|complaint about|should be the|how can schools'),
+       ('Series and patterns', r'series|sequence|comes? next|next number|missing (?:term|place|alphabets)|observe the pattern|odd one|M, N, P|the missing|1, 3, |coded|pattern'), ('Deductions', r'conclusion|deduced|all \w+ are|some \w+ are|syllog|third statement|assumption|argument|a>b|in light of'),
+       ('Arithmetic and quantity', r'weigh|lit(?:er|re)s?\b|\bcosts?\b|price|percent|\bRs\b|discount|twice his'), ('Relations, order and seating', r'daughter|\bson\b|mother|father|brother|sister|related|older|younger|taller|faster|boxes|seated|ranks?\b|in a row|\bstand in|five friends|wore|wearing|east|north|turned|cousin|cities'), ('Arithmetic and quantity', r'\d')]
+LRT = {'Cause and effect': 6, 'Course of action': 5, 'Series and patterns': 2, 'Deductions': 3, 'Relations, order and seating': 4, 'Arithmetic and quantity': 4}
+
+
+def lr_kind(q):
+    return None if re.search(r'\[figure|symbols|picture|sequence of shapes|triangle|■|passage', q['q'], re.I) else _kind(LRK, q['q'])

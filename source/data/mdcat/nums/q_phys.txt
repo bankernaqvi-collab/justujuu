@@ -1,0 +1,45 @@
+7¦R1¦The SI unit of force is the¦newton¦joule¦watt¦pascal¦1 N = 1 kg m s⁻². The joule is for work and the pascal for pressure.
+7¦R1¦The rate of change of velocity is¦acceleration¦speed¦displacement¦momentum¦It is a vector and is measured in m s⁻².
+7¦R1¦Newton’s first law is also called the law of¦inertia¦gravitation¦momentum¦energy¦A body keeps its state of rest or uniform motion unless a net force acts.
+7¦R1¦The rate of change of momentum of a body equals the¦applied net force¦kinetic energy¦impulse¦power¦This is the general form of Newton’s second law: F = Δp/Δt.
+7¦A1¦A net force of 12 N acts on a 3 kg body. Its acceleration is¦4 m/s²¦36 m/s²¦9 m/s²¦0.25 m/s²¦a = F/m = 12 ÷ 3 = 4 m/s².
+7¦R1¦A projectile has the greatest range when thrown at¦45°¦30°¦60°¦90°¦R = v² sin 2θ / g, and sin 2θ is greatest (1) at θ = 45°.
+7¦R1¦In a perfectly elastic collision¦kinetic energy and momentum are both conserved¦only momentum is conserved¦only kinetic energy is conserved¦neither is conserved¦In an inelastic collision momentum is conserved but some kinetic energy becomes heat.
+7¦R1¦One kilowatt-hour is equal to¦3.6 × 10⁶ J¦3.6 × 10³ J¦1000 J¦746 J¦1000 W × 3600 s = 3.6 million joules. 746 W is one horsepower.
+7¦R1¦The capacity to do work is¦energy¦power¦force¦momentum¦Power is the rate of doing work.
+7¦A1¦A body of mass 4 kg moves at 3 m/s. Its kinetic energy is¦18 J¦12 J¦36 J¦6 J¦½mv² = ½ × 4 × 9 = 18 J.
+7¦A1¦A 5 kg body is lifted through 4 m (g = 10 m/s²). Its gain in potential energy is¦200 J¦20 J¦50 J¦2000 J¦mgh = 5 × 10 × 4 = 200 J.
+7¦R1¦The SI unit of angular velocity is¦rad s⁻¹¦m s⁻¹¦rad s⁻²¦Hz m¦Angle in radians divided by time.
+7¦R1¦The force that keeps a body moving in a circle acts¦towards the centre¦away from the centre¦along the tangent¦upwards¦It is the centripetal force, mv²/r, and is supplied by tension, gravity or friction.
+7¦R1¦The rotational partner of mass is¦moment of inertia¦torque¦angular momentum¦angular acceleration¦Torque = Iα, just as F = ma.
+7¦A1¦A wheel makes 5 revolutions per second. Its angular velocity is¦10π rad/s¦5π rad/s¦5 rad/s¦2.5π rad/s¦ω = 2πf = 2π × 5 = 10π rad/s.
+7¦R1¦Sound waves in air are¦longitudinal¦transverse¦electromagnetic¦stationary only¦The air moves to and fro along the direction of the wave, as compressions and rarefactions.
+7¦R1¦The number of waves passing a point in one second is the¦frequency¦wavelength¦amplitude¦period¦Its unit is the hertz. The period is 1/f.
+7¦R1¦Points of zero amplitude on a stationary wave are¦nodes¦antinodes¦crests¦troughs¦Two neighbouring nodes are half a wavelength apart.
+7¦R1¦Sound cannot travel through¦a vacuum¦water¦steel¦air¦It is a mechanical wave and needs a medium. Light does not.
+7¦R1¦The apparent change in pitch when a source of sound moves is the¦Doppler effect¦Compton effect¦photoelectric effect¦resonance¦An approaching ambulance sounds higher and a leaving one lower.
+7¦A1¦The period of a wave of frequency 20 Hz is¦0.05 s¦20 s¦0.5 s¦2 s¦T = 1/f = 1 ÷ 20 = 0.05 s.
+7¦R1¦The first law of thermodynamics is a form of the law of conservation of¦energy¦momentum¦mass¦charge¦Heat given to a system goes into internal energy and work.
+7¦R1¦A change at constant volume is called¦isochoric¦isobaric¦isothermal¦adiabatic¦No work is done, so all the heat goes into internal energy.
+7¦R1¦The difference Cp − Cv for one mole of an ideal gas is¦R¦2R¦zero¦R/2¦R = 8.314 J mol⁻¹ K⁻¹ is the work done when the gas is warmed by 1 K at constant pressure.
+7¦R1¦No heat engine can change all its heat into work. This is a statement of the¦second law of thermodynamics¦first law of thermodynamics¦law of Boyle¦law of Coulomb¦Some heat must always be passed to a colder body.
+7¦R1¦The force between two charges is given by¦Coulomb’s law¦Ohm’s law¦Lenz’s law¦Faraday’s law¦F = kq₁q₂/r²: it grows with the charges and falls with the square of the distance.
+7¦R1¦The SI unit of capacitance is the¦farad¦ohm¦tesla¦weber¦1 F = 1 C/V. Practical capacitors are measured in µF and pF.
+7¦R1¦Electric field strength is the force per unit¦positive charge¦mass¦length¦area¦E = F/q, in N/C, which is the same as V/m.
+7¦A1¦Capacitors of 2 µF and 4 µF are joined in parallel. Their total capacitance is¦6 µF¦1.33 µF¦8 µF¦2 µF¦In parallel they simply add: 2 + 4 = 6 µF.
+7¦R1¦The conventional direction of electric current is that of¦positive charge¦electrons¦neutrons¦the magnetic field¦Electrons in a wire move the opposite way.
+7¦R1¦The SI unit of electrical resistance is the¦ohm¦volt¦ampere¦siemens¦1 Ω = 1 V/A. The siemens is for conductance.
+7¦A1¦A lamp of 60 W works on 240 V. The current through it is¦0.25 A¦4 A¦0.4 A¦2.5 A¦I = P/V = 60 ÷ 240 = 0.25 A.
+7¦R1¦The SI unit of magnetic flux density is the¦tesla¦weber¦henry¦gauss metre¦1 T = 1 N A⁻¹ m⁻¹. The weber is for flux.
+7¦R1¦The magnetic field inside a long solenoid is¦uniform and strong¦zero¦weaker than outside¦circular round each end¦B = µ₀nI, and the lines inside are parallel to the axis.
+7¦R1¦A device that changes mechanical energy into electrical energy is a¦generator¦motor¦transformer¦battery¦A motor does the opposite.
+7¦R1¦The induced e.m.f. depends on the rate of change of¦magnetic flux¦resistance¦temperature¦charge¦This is Faraday’s law: E = −NΔΦ/Δt.
+7¦R1¦A transformer works on the principle of¦mutual induction¦electrostatic induction¦self-heating¦the photoelectric effect¦A changing current in the primary coil induces an e.m.f. in the secondary.
+7¦R1¦A step-up transformer increases the¦voltage¦power¦energy¦frequency¦The current falls in the same ratio, so power stays the same in an ideal transformer.
+7¦R1¦A half-wave rectifier can be made with¦one diode¦four diodes¦two transistors¦one capacitor only¦A bridge for full-wave rectification needs four diodes.
+7¦R1¦The particle nature of light is shown by¦the photoelectric effect¦interference¦diffraction¦polarisation¦The other three are explained by waves.
+7¦R1¦The spectrum of hydrogen consists of¦separate bright lines¦a continuous band¦dark bands only¦one line¦Each line belongs to a jump between two fixed energy levels.
+7¦R1¦Which radiation has the greatest penetrating power?¦Gamma¦Alpha¦Beta¦All are equal¦Alpha is stopped by paper, beta by a few millimetres of aluminium, and gamma needs thick lead.
+7¦R1¦Atoms with the same atomic number but different mass numbers are¦isotopes¦isobars¦isotones¦ions¦They have the same protons but different numbers of neutrons, for example ¹H, ²H and ³H.
+7¦R1¦The joining of two light nuclei into a heavier one is¦fusion¦fission¦ionisation¦excitation¦It powers the Sun. Fission is the splitting of a heavy nucleus.
+7¦R1¦The SI unit of radioactivity is the¦becquerel¦curie¦gray¦sievert¦1 Bq is one decay per second. Gray measures absorbed dose and sievert its effect on the body.

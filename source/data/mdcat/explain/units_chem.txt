@@ -1,0 +1,261 @@
+C1.1|A2|=
+C1.2|A2|=
+C1.3|A2|=
+C1.4|A1|Percentage yield = actual ÷ theoretical × 100 = 20 ÷ 25 × 100 = 80%. It can never be more than 100%, so 125% goes at once.
+C1.5|A2|=
+C1.6|C2|=
+C1.7|A2|=
+C1.8|A2|=
+C1.9|A2|2H₂ + O₂ → 2H₂O. 64 g O₂ = 2 mol, which uses 4 mol H₂ = 8 g. Left over: 10 − 8 = 2 g.
+C1.10|A2|=
+C1.11|A3|=
+C1.12|A2|25 g CaCO₃ = 0.25 mol gives 0.25 × 56 = 14 g CaO in theory. Yield = 8.4 ÷ 14 × 100 = 60%.
+C1.13|R1|This is Avogadro’s law. The number of atoms may differ: one dm³ of O₂ has twice as many atoms as one dm³ of helium.
+C2.1|C2|A positive ray is made of ions of the gas in the tube. Hydrogen gives the lightest ion, H⁺ (one proton), so its e/m is the highest.
+C2.2|R1|=
+C2.3|R1|The Balmer series ends at n = 2 and lies in the visible region. n = 1 is Lyman, 3 Paschen and 4 Brackett.
+C2.4|R2|One 4s electron moves to 3d to make it half-filled (3d⁵), which is more stable. Copper does the same to get 3d¹⁰.
+C2.5|A1|The number of orbitals in a shell is n² = 3² = 9: one 3s, three 3p and five 3d. They hold 18 electrons.
+C2.6|C2|=
+C2.7|A1|E = hc/λ, so energy and wavelength are inversely proportional. Half the wavelength means twice the energy.
+C2.8|C2|l can be only 0 to n − 1. For n = 2, l is 0 or 1, so l = 2 is not allowed.
+C2.9|A1|l = 1 is a p sub-shell with three orbitals (m = −1, 0, +1). Three orbitals × 2 electrons = 6.
+C2.10|A2|Cr is [Ar] 3d⁵ 4s¹: five single electrons in 3d and one in 4s make six.
+C2.11|C2|The longest wavelength means the smallest energy, which is the shortest jump ending at n = 2: from n = 3. It is the red line at 656 nm.
+C2.12|R1|A few alpha particles bounced back from gold foil, so the mass and positive charge must be packed in a tiny nucleus.
+C2.13|A1|rₙ = 0.529 n² Å, so r₂ is 2² = 4 times r₁, that is 2.1 Å.
+C2.14|R1|Electrons in one orbital share n, l and m. Pauli’s principle allows no two identical sets, so their spins are +½ and −½.
+C2.15|A1|Ar has 18 electrons, and K⁺ has 19 − 1 = 18. Na⁺, F⁻ and Mg²⁺ all have 10, like neon.
+C3.1|A1|P₁V₁ = P₂V₂: 2 × 6 = 3 × V, so V = 4 dm³. Higher pressure gives a smaller volume.
+C3.2|A2|V ∝ T in kelvin: 27 °C = 300 K, doubled to 600 K = 327 °C. Doubling 27 to 54 °C is the usual mistake.
+C3.3|C1|At low pressure the molecules are far apart, and at high temperature they move too fast to attract one another. Then volume and attraction hardly matter.
+C3.4|R1|R = PV/nT = 101 325 Pa × 0.0224 m³ ÷ (1 mol × 273 K) = 8.314 J mol⁻¹ K⁻¹. 0.0821 is in atm dm³ and 1.987 in calories.
+C3.5|R1|a corrects the pressure for the attraction between molecules and b corrects the volume for their own size.
+C3.6|A1|Density = molar mass ÷ molar volume = 44 ÷ 22.4 = 1.96 g/dm³, about 1.5 times that of air.
+C3.7|C2|Average kinetic energy depends only on temperature (3/2 kT). The light H₂ molecules must then move faster, four times as fast as O₂.
+C3.8|A2|P ∝ T at constant volume: 273 K doubles to 546 K, which is 546 − 273 = 273 °C.
+C3.9|A2|Graham’s law: r₁/r₂ = √(M₂/M₁) = √(64/16) = √4 = 2. The lighter gas is faster.
+C3.10|A1|Mole fraction of H₂ = 3 ÷ 5 = 0.6. Partial pressure = 0.6 × 10 = 6 atm.
+C3.11|A2|At STP 0.5 mol takes 11.2 dm³. Doubling the pressure halves it: 5.6 dm³.
+C3.12|C1|Equal temperature means equal average kinetic energy for every gas, whatever its mass.
+C3.13|C1|NH₃ is polar and forms hydrogen bonds, so its molecules attract strongly. H₂, He and N₂ are small or non-polar.
+C4.1|C2|Each H–F···H bond is stronger, but a water molecule can form four hydrogen bonds and HF only two, so water needs more heat to boil.
+C4.2|C2|At equilibrium as many molecules return as leave. Only temperature changes this balance; more surface or volume only alters how fast it is reached.
+C4.3|C1|Steam raises the pressure inside, so water boils at about 120 °C instead of 100 °C, and the food cooks faster.
+C4.4|R1|Argon atoms are neutral and non-polar, so only momentary dipoles (London forces) attract them.
+C4.5|R1|From 0 to 4 °C the open ice-like groups break up and the volume shrinks; above 4 °C ordinary expansion takes over. Ponds therefore freeze from the top.
+C4.6|C1|The fastest molecules escape first, so the average energy of those left, and so the temperature, falls.
+C4.7|C1|HF molecules are joined by hydrogen bonds and HCl only by weaker dipole forces, so HF boils at 20 °C and HCl at −85 °C, although HCl is heavier.
+C4.8|C1|Glycerine boils at 290 °C, where it breaks up. At about 50 mm Hg it boils near 210 °C and stays unharmed.
+C4.9|C1|Ether has the weakest forces between its molecules, so most molecules escape. Glycerol, with three OH groups, has the lowest vapour pressure.
+C4.10|C1|A larger electron cloud is more easily distorted (polarisability), so London forces grow from He to Xe.
+C4.11|C2|In CH₃OCH₃ every H is joined to carbon, so there is no N–H, O–H or F–H to offer. It can still accept a hydrogen bond from water.
+C5.1|C2|Lattice energy rises with charge and falls with size. Mg²⁺O²⁻ has charges 2 × 2, about four times the pull of 1 × 1.
+C5.2|R1|Each Na⁺ is touched by six Cl⁻ (four around, one above, one below), and each Cl⁻ by six Na⁺: 6 : 6.
+C5.3|R1|Glass has no long-range order and softens over a range of temperature, so it is amorphous, a supercooled liquid.
+C5.4|R1|When a property depends on direction the crystal is anisotropic. Free electrons in graphite move within a layer, not between layers.
+C5.5|C1|=
+C5.6|A2|8 corners × ⅛ = 1 and 6 faces × ½ = 3, so 1 + 3 = 4 atoms.
+C5.7|A2|Ranges: 0.225 to 0.414 gives 4 (tetrahedral), 0.414 to 0.732 gives 6, above 0.732 gives 8. 0.35 falls in the first.
+C5.8|A2|Cl⁻: 8 × ⅛ + 6 × ½ = 4. Na⁺: 12 edges × ¼ + 1 centre = 4. So there are 4 NaCl units.
+C5.9|C1|Isomorphs are different substances with the same crystal shape and the same type of formula. Sulphur and carbon forms are polymorphs (allotropes) of one substance.
+C5.10|C1|I₂ molecules are held only by London forces, so it melts at 114 °C. The others have ionic, metallic or covalent networks.
+C5.11|C1|Lattice energy ∝ charge product ÷ distance. Larger ions are farther apart, so their attraction is weaker.
+C6.1|C1|There are 2 moles of gas on each side, so pressure favours neither side. Kc changes only with temperature.
+C6.2|R1|Kc depends on temperature alone. The other factors shift the position or the speed but not the constant.
+C6.3|A2|AgCl → Ag⁺ + Cl⁻, so Ksp = s × s = (1 × 10⁻⁵)² = 1 × 10⁻¹⁰.
+C6.4|A2|pH = pKa + log([salt]/[acid]) = 4.74 + log 10 = 4.74 + 1 = 5.74. More salt makes the pH higher.
+C6.5|C1|A buffer needs a weak acid (or base) with its own salt. HCl, HNO₃ and NaOH are strong, so they do not qualify.
+C6.6|C1|The reaction gives out heat (−92 kJ), so heating drives it back to N₂ and H₂.
+C6.7|C1|NaCl supplies extra Cl⁻ (common ion). The product [Ag⁺][Cl⁻] passes Ksp, and some AgCl settles out.
+C6.8|A3|Reversing the reaction gives 1/4; doubling it squares the constant: (1/4)² = 1/16.
+C6.9|A2|Kp = Kc(RT)^Δn. For H₂ + I₂ ⇌ 2HI, Δn = 2 − 2 = 0, so the two are equal.
+C6.10|A1|HCl is fully ionised: [H⁺] = 10⁻³ M and pH = −log 10⁻³ = 3.
+C6.11|A2|AB₂ → A²⁺ + 2B⁻: Ksp = s(2s)² = 4s³ = 4 × (10⁻³)³ = 4 × 10⁻⁹.
+C6.12|C1|Q > Kc means that there is too much product, so the reaction runs backward until Q = Kc.
+C6.13|C2|The volume is the same, so the concentrations (and partial pressures) of the reacting gases do not change and nothing shifts.
+C6.14|A1|log 1 = 0 in pH = pKa + log([salt]/[acid]), so pH = pKa. The buffer works best here.
+C7.1|A1|(2)² for A × 2 for B = 8 times.
+C7.2|A1|k = rate ÷ [A] = (mol dm⁻³ s⁻¹) ÷ (mol dm⁻³) = s⁻¹.
+C7.3|R1|The catalyst offers another path with a lower barrier, so more collisions succeed. ΔH and the equilibrium stay the same.
+C7.4|A1|30 min is three half-lives: ½ × ½ × ½ = 1/8.
+C7.5|R1|The slowest step controls the whole reaction, just as the narrowest part of a road controls the traffic.
+C7.6|C2|Collisions themselves increase by only about 2%, but the share of molecules with energy above Ea roughly doubles.
+C7.7|R1|Order must be measured. The balanced equation shows only the overall change, not the steps.
+C7.8|A1|Rate ∝ [A]ⁿ and 2ⁿ = 1 only when n = 0, so the reaction is zero order in A.
+C7.9|A2|Unit of k = (mol dm⁻³)^(1−n) s⁻¹. dm³ mol⁻¹ s⁻¹ means 1 − n = −1, so n = 2.
+C7.10|A2|75% complete leaves 25% = ¼, which is two half-lives. 40 ÷ 2 = 20 min.
+C7.11|A2|Ea(reverse) = Ea(forward) − ΔH = 50 − (−30) = 80 kJ. For an exothermic reaction the way back is higher.
+C7.12|C1|k = A e^(−Ea/RT) rises with temperature. Concentration and pressure change the rate but not k.
+C7.13|R1|An intermediate is made and then used up, so it is not in the overall equation. A catalyst is used first and then given back.
+C8.1|C1|The heat passed depends on the path. Internal energy, enthalpy and volume depend only on the state.
+C8.2|A1|ΔE = q + w = 100 + (−40) = 60 J. Work done by the system is negative.
+C8.3|C1|Strong acids and bases are fully ionised, so every time the only change is H⁺ + OH⁻ → H₂O, about −57.4 kJ per mole.
+C8.4|R1|The enthalpy of formation of an element in its standard state is taken as zero.
+C8.5|A2|ΔH = ΔE + ΔnRT. In H₂ + Cl₂ → 2HCl the gas moles are 2 on both sides, so Δn = 0.
+C8.6|A1|q = mcΔT = 100 × 4.18 × 10 = 4180 J.
+C8.7|C1|If two paths gave different energies, energy could be made from nothing by going up one way and down the other.
+C8.8|A2|Subtract the second equation from the first: −394 − (−283) = −111 kJ.
+C8.9|R1|The sealed steel bomb cannot expand, so no work is done and the heat measured is ΔE. A glass (coffee-cup) calorimeter works at constant pressure.
+C8.10|C1|Acetic acid is weak, so part of the heat is spent on breaking its O–H bond. About 55 kJ comes out instead of 57.
+C8.11|R1|Atoms in a bond attract each other, so energy must be put in to separate them. Making bonds releases energy.
+C8.12|C1|Compression is work done on the gas, so its energy rises: w = −PΔV is positive because ΔV is negative.
+C8.13|C1|=
+C9.1|A1|2(+1) + 2x + 7(−2) = 0, so 2x = 12 and Cr = +6.
+C9.2|R1|Oxidation is always at the anode. In a galvanic cell it releases electrons, so it is negative.
+C9.3|A1|E°cell = E°cathode − E°anode = 0.80 − (−0.76) = 1.56 V. Zinc, with the lower value, is the anode.
+C9.4|C1|Copper is below hydrogen in the series (E° +0.34 V), so it cannot push H₂ out of an acid.
+C9.5|C2|S in SO₂ goes from +4 to 0: it is reduced, so SO₂ is the oxidising agent. S in H₂S goes from −2 to 0 and is oxidised.
+C9.6|A1|2(+1) + 2x = 0, so x = −1. This is the rule for all peroxides.
+C9.7|A1|Mn goes from +7 to +2: it gains 7 − 2 = 5 electrons (in acid).
+C9.8|A2|x + 3(+1) + (−2) = 0, so N = −1.
+C9.9|C2|Water is easier to reduce than Na⁺, so H₂ forms at the cathode and NaOH stays in the solution. Cl₂ forms at the anode.
+C9.10|A1|Cu²⁺ + 2e⁻ → Cu: one mole of copper needs 2 F, so 1 F gives 0.5 mol (31.75 g).
+C9.11|C1|The lower the reduction potential, the more easily the metal gives electrons away. Lithium has the lowest.
+C9.12|C1|Fe²⁺ becomes Fe³⁺ by losing an electron: oxidation. Dichromate is reduced from +6 to +3.
+C9.13|A2|Fe has the lower potential, so it is oxidised: E° = 0.34 − (−0.44) = +0.78 V. A positive value means that the reaction goes by itself.
+C9.14|C1|Platinum does not take part; it conducts and offers a large surface where H₂ ⇌ 2H⁺ + 2e⁻ can happen.
+C10.1|C1|N has three bond pairs and one lone pair: four pairs in a tetrahedral arrangement, but the atoms form a pyramid with 107°.
+C10.2|C1|BF₃ is flat with bonds at 120°, so the three equal dipoles cancel. The other molecules are not symmetrical.
+C10.3|A1|H–C≡C–H: two C–H and one C–C are σ (3), and the triple bond adds two π.
+C10.4|C1|CO₂ is linear: carbon has two groups round it and no lone pair, so sp, 180°.
+C10.5|C1|Lone pairs belong to one nucleus only and spread wider, so they press the bond pairs together to 104.5°.
+C10.6|C1|The smallest halogen makes the shortest bond: H–F needs 567 kJ/mol to break and H–I only 299.
+C10.7|A1|One s and two p orbitals are mixed: 1 of 3 parts is s = 33%. sp has 50% and sp³ 25%.
+C10.8|C2|Xe has four bond pairs and two lone pairs. The lone pairs sit opposite each other, which leaves a square plane.
+C10.9|C2|Molecular orbital theory shows one electron in each of two π* orbitals. The simple dot structure cannot explain why O₂ is pulled by a magnet.
+C10.10|A1|6 C–C and 6 C–H bonds = 12 σ. The six other electrons form the π cloud.
+C10.11|C1|H₂O 104.5° < NH₃ 107° < CH₄ 109.5° < BF₃ 120°. More lone pairs mean a smaller angle.
+C10.12|C1|N gives its lone pair into the empty orbital of B: a coordinate covalent (dative) bond.
+C10.13|C1|N in NH₄⁺ has four equal bonds and no lone pair: sp³, tetrahedral.
+C10.14|R1|More shared pairs pull the atoms closer: C≡C 120 pm, C=C 134 pm, C–C 154 pm.
+C11.1|R1|Li gives the oxide Li₂O, Na the peroxide Na₂O₂, and K, Rb and Cs the superoxides such as KO₂.
+C11.2|C1|All four ions have 10 electrons. Mg has the most protons (12), so it pulls them closest.
+C11.3|C2|The half-filled 2p³ is specially stable. In oxygen the fourth 2p electron is paired and repelled, so it leaves more easily.
+C11.4|C2|Carbon has no d orbital to accept water’s lone pair, so CCl₄ is not hydrolysed. Si, Ge and Sn can accept it.
+C11.5|R2|Beryllium is covered by a tough oxide film and does not react even with steam. Mg reacts with steam, Ca and Ba with cold water.
+C11.6|R2|Down the group the outer s² pair becomes unwilling to join in bonding (inert pair effect), so +2 becomes more stable than +4.
+C11.7|R1|Solubility of Group II hydroxides rises down the group: Mg(OH)₂ is almost insoluble and Ba(OH)₂ dissolves well.
+C11.8|A2|The big jump comes after the second electron (1451 → 7733), so two electrons are in the outer shell: Group II (magnesium).
+C11.9|R2|4KO₂ + 2CO₂ → 2K₂CO₃ + 3O₂. It removes CO₂ and supplies oxygen, so it is used by mountaineers and in submarines.
+C11.10|R2|NaNO₃ gives only NaNO₂ + O₂. LiNO₃ and Group II nitrates break down to the oxide with brown NO₂.
+C11.11|R1|Al₂O₃ reacts with both HCl and NaOH. Na₂O and MgO are basic and SO₃ is acidic.
+C11.12|R1|Because of the inert pair effect lead is most stable as Pb²⁺; PbO₂, with Pb⁴⁺, is a strong oxidising agent.
+C11.13|C1|All have 18 electrons. Sulphur has the fewest protons (16), so it holds them most loosely: S²⁻ is largest.
+C11.14|C2|Fluorine should be highest, but it is so small that its crowded electrons repel the new one. So chlorine has the highest value (−349 against −328 kJ/mol).
+C12.1|A1|Fe is [Ar] 3d⁶ 4s². Two 4s electrons go first and then one 3d electron, leaving 3d⁵.
+C12.2|C1|Colour needs a d-electron that can jump to an empty place in d. Zn²⁺ is 3d¹⁰, full, so it is colourless.
+C12.3|A1|Mn is 3d⁵ 4s². Losing the two 4s electrons leaves 3d⁵, five single electrons.
+C12.4|C1|A full 3d¹⁰ is more stable than 3d⁹, so one electron moves from 4s to 3d.
+C12.5|R1|Zn has a full 3d sub-shell as an atom and as an ion, so it shows no variable oxidation state or colour. Sc is the other one usually named.
+C12.6|R1|Mn uses all seven 3d and 4s electrons and reaches +7, as in KMnO₄.
+C12.7|A2|μ = √(n(n + 2)) = √(3 × 5) = √15 = 3.87 BM, where n is the number of unpaired electrons.
+C12.8|A2|NH₃ is neutral, one Cl⁻ is inside and two outside: x − 1 = +2, so Co = +3.
+C12.9|C1|Cu⁺ is 3d¹⁰, with no gap for a d-electron to jump into. Cu²⁺ is 3d⁹ and absorbs orange-red light, so it looks blue.
+C12.10|C2|4s fills before 3d, but once filled it is the outer shell, so it is emptied first.
+C12.11|A1|Six CN⁻ ions are joined directly to iron. The four K⁺ are outside the complex and do not count.
+C13.1|C1|Each double-bonded carbon must have two different groups. In but-2-ene each has H and CH₃; in the others one carbon has two H (or two CH₃).
+C13.2|C1|Both are C₂H₆O, but one has –OH (alcohol) and the other –O– (ether): different functional groups.
+C13.3|R1|Four different groups on one carbon make a molecule that is not the same as its mirror image.
+C13.4|R1|A ring with an atom other than carbon is heterocyclic. Pyridine has one nitrogen in its ring of six.
+C13.5|C1|It has equal amounts of (+) and (−) forms, whose rotations cancel. A meso compound cancels inside one molecule.
+C13.6|R1|In 1828 Wöhler heated ammonium cyanate and got urea, which ended the “vital force” theory.
+C13.7|A1|n-pentane, 2-methylbutane (isopentane) and 2,2-dimethylpropane (neopentane): three.
+C13.8|A2|In butan-2-ol, carbon 2 holds H, OH, CH₃ and C₂H₅: four different groups. The others have two alike.
+C13.9|C1|An electrophile needs electrons. Boron in BF₃ has only six, so it accepts a pair. The other three have lone pairs to give.
+C13.10|C1|They have the same functional group but a different share of carbons on the two sides of oxygen (2, 2 and 1, 3): metamers.
+C13.11|C2|In the cis form the two CH₃ groups are on one side and their dipoles add; in the trans form they cancel.
+C13.12|A1|Number = 2ⁿ, where n is the number of different chiral carbons: 2² = 4 (two pairs of mirror images).
+C14.1|R1|HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻. The nitronium ion NO₂⁺ attacks the ring.
+C14.2|C1|In this propagation step a new Cl• is set free and carries on the chain.
+C14.3|C1|NO₂ pulls electrons out of the ring, most from ortho and para, so the next group goes to meta. The other three direct to ortho/para.
+C14.4|C1|Markovnikov: H goes to the CH₂ end, so the more stable secondary carbocation forms. With a peroxide the product would be 1-bromopropane.
+C14.5|C1|Propyne has an acidic ≡C–H, which silver replaces. But-2-yne has no such hydrogen.
+C14.6|R1|All six bonds are equal at 139 pm, between a single bond (154) and a double bond (134).
+C14.7|C2|Water adds to give ethenol, which changes at once into ethanal: HC≡CH + H₂O → CH₃CHO. Other alkynes give ketones.
+C14.8|C1|Sunlight makes Cl•, which attacks the side chain: C₆H₅CH₂Cl. The ring reacts only with a Lewis acid catalyst.
+C14.9|C1|Alcoholic KOH acts as a base and removes HBr: CH₃CH₂Br → CH₂=CH₂. Aqueous KOH gives ethanol.
+C14.10|A2|Join two propanone molecules at their C=O carbons with a double bond: (CH₃)₂C=C(CH₃)₂.
+C14.11|C3|CH₃ directs to para, so nitrate first and then oxidise CH₃ to COOH. If oxidised first, COOH would send NO₂ to meta.
+C14.12|R2|AlCl₃ takes Cl⁻ from RCOCl and leaves the acylium ion RCO⁺. In alkylation it is R⁺.
+C14.13|A2|Hückel’s rule needs 4n + 2 π electrons: 2, 6, 10 … Cyclobutadiene has 4, so it is not aromatic.
+C14.14|C2|The longest chain with the double bond is butene, numbered from the end nearer the double bond, so the two CH₃ groups are on carbon 3.
+C14.15|C1|Ethene adds Br₂ but has no acidic hydrogen. Ethyne would give the silver precipitate as well.
+C14.16|C1|NO₂ takes electrons from the ring, so the electrophile NO₂⁺ is attracted least. Order: phenol > toluene > benzene > nitrobenzene.
+C14.17|R2|On Lindlar’s catalyst both H atoms add from the same side, giving the cis alkene. Sodium in liquid ammonia gives trans.
+C14.18|C1|When two radicals join, no radical is left and the chain ends.
+C15.1|C1|C–I is the longest and weakest bond, so it breaks most easily: RI > RBr > RCl > RF.
+C15.2|C1|The slow step is R–X → R⁺ + X⁻, with only the halide in it, so the nucleophile has no effect on the rate.
+C15.3|C2|The nucleophile enters from the back while the halide leaves from the front, and the molecule turns inside out like an umbrella in wind.
+C15.4|C1|Zaitsev’s rule: the alkene with more alkyl groups on the double bond is more stable, so but-2-ene is the main product.
+C15.5|C1|A tertiary carbocation is the most stable, because three alkyl groups push electrons to it.
+C15.6|C1|CN⁻ brings a carbon of its own: R–X → R–CN. Hydrolysis then gives an acid.
+C15.7|C1|RMgX + H₂O → R–H + Mg(OH)X. The reagent is destroyed by any O–H, so dry ether is used.
+C15.8|C2|C₂H₅OH + SOCl₂ → C₂H₅Cl + SO₂ + HCl. Both by-products are gases and leave the product pure.
+C15.9|C1|Three bulky groups block the back of the carbon, so the nucleophile cannot reach it.
+C15.10|C2|The first, higher peak is the ionisation, the valley is the carbocation, and the second, small peak is the attack of the nucleophile.
+C15.11|C1|The longest chain is butane; count from the end nearer to Br, so Br is on carbon 2.
+C15.12|C1|I⁻ is a very weak base and holds its charge easily over its large size, so it leaves best. OH⁻ is the poorest.
+C16.1|C2|The charge of the phenoxide ion spreads into the ring, so the ion is stable. In ethoxide the C₂H₅ group pushes electrons to oxygen and makes it less stable.
+C16.2|C1|Tertiary alcohols react at once, secondary in 5 to 10 minutes, primary only on heating. 2-methylpropan-2-ol is tertiary.
+C16.3|R2|At 140 °C two alcohol molecules lose one water: ether. At 170 °C one molecule loses water: ethene.
+C16.4|R1|OH strongly activates the ring, so three Br atoms enter at 2, 4 and 6 at once, without a catalyst.
+C16.5|C2|Phenol is a weaker acid than carbonic acid, so it cannot free CO₂ from NaHCO₃. This separates phenols from carboxylic acids.
+C16.6|C1|A secondary alcohol loses two H and gives a ketone: CH₃CHOHCH₃ → CH₃COCH₃.
+C16.7|C1|When C–O breaks a carbocation forms, and the tertiary one is the most stable. When O–H breaks the order is reversed.
+C16.8|C1|Acid strength: carbonic acid (pKa 6.4) > phenol (10) > water (15.7) > ethanol (16). p-Cresol is slightly weaker than phenol.
+C16.9|C1|Three NO₂ groups pull electrons and spread the charge of the ion, so picric acid is almost as strong as mineral acids.
+C16.10|C1|The test needs CH₃–CH(OH)– or CH₃–CO–. Propan-2-ol has it; methanol and propan-1-ol do not.
+C16.11|R1|Absolute alcohol is 100%, rectified spirit 95%, methylated spirit is ethanol made undrinkable with methanol, and wood spirit is methanol.
+C16.12|R1|Zymase, from yeast: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Diastase acts on starch, maltase on maltose and invertase on sucrose.
+C16.13|C1|The carbon with OH has no hydrogen to lose, so a tertiary alcohol resists oxidation.
+C16.14|C1|Williamson synthesis: C₂H₅ONa + CH₃I → C₂H₅–O–CH₃ + NaI, methoxyethane.
+C17.1|C2|Only the aldehyde reduces Ag⁺ to a silver mirror. Both give 2,4-DNPH, both give iodoform and both are reduced by NaBH₄.
+C17.2|C2|Cannizzaro’s reaction needs an aldehyde with no hydrogen on the α-carbon. Methanal has no α-carbon at all.
+C17.3|C1|R₂C=O + 2[H] → R₂CHOH, with two carbon groups on the carbon: a secondary alcohol.
+C17.4|C2|=
+C17.5|C1|The ketone carbon already has two groups, and the reagent adds a third: tertiary alcohol. Methanal gives primary, other aldehydes secondary.
+C17.6|C1|Pentan-3-one is C₂H₅–CO–C₂H₅, with no CH₃–CO group. Ethanol is first oxidised to ethanal, so it does react.
+C17.7|R1|Dilute NaOH takes an α-hydrogen, and the carbanion attacks a second molecule: 2CH₃CHO → CH₃CH(OH)CH₂CHO.
+C17.8|A3|Orange with DNPH: carbonyl. Silver mirror: aldehyde. Iodoform: CH₃CO–. The only aldehyde with CH₃CO– is ethanal.
+C17.9|R2|Fehling’s solution is too mild for aromatic aldehydes. Tollens’ reagent, HCN and 2,4-DNPH all react with benzaldehyde.
+C17.10|C2|CH₃CHO + HCN → CH₃CH(OH)CN; on hydrolysis the CN becomes COOH: 2-hydroxypropanoic (lactic) acid.
+C17.11|C1|Of two molecules one gains hydrogen (methanol) and the other gains oxygen (methanoate): self oxidation–reduction, or disproportionation.
+C17.12|C2|H⁺ joins the oxygen and makes the carbon more positive, so even a weak nucleophile can attack.
+C17.13|C2|Number from the end nearer to C=O: C1 CH₃, C2 C=O, C3 CH₂, C4 CH(CH₃), C5 CH₃. So 4-methylpentan-2-one.
+C18.1|C1|Chlorine pulls electrons away and stabilises the ion. Three Cl atoms do so most, so CCl₃COOH is the strongest.
+C18.2|C1|Carboxylic acids are stronger than carbonic acid and free CO₂ from NaHCO₃. Phenols and alcohols are not.
+C18.3|C1|Cl is electronegative and leaves easily: acyl chloride > anhydride > ester > amide.
+C18.4|C1|CH₃MgBr + CO₂ → CH₃COOMgBr, then acid gives CH₃COOH. The chain gains one carbon.
+C18.5|R1|CH₃COONa + NaOH → CH₄ + Na₂CO₃. Decarboxylation gives an alkane with one carbon less.
+C18.6|C1|Two acid molecules hold each other by two hydrogen bonds, so they act as one of double mass. Alcohols form only one at a time.
+C18.7|R2|Experiments with alcohol containing ¹⁸O showed the heavy oxygen in the ester, so the acid loses its OH and the alcohol only H.
+C18.8|C2|=
+C18.9|R1|Methanoic (formic) acid is named after Formica, the ant. Lactic acid is in sour milk and ethanoic in vinegar.
+C18.10|C1|P₂O₅ takes one water molecule out of two molecules of acid: 2CH₃COOH → (CH₃CO)₂O + H₂O.
+C18.11|C2|The negative carboxylate ion repels nucleophiles, so the alcohol cannot attack it and the reaction does not go back. Acid hydrolysis is reversible.
+C18.12|C1|pKa values: ethanoic acid 4.8, phenol 10, ethanol 16. The lower the pKa, the stronger the acid.
+C18.13|C1|LiAlH₄ is strong enough to take the acid all the way to a primary alcohol: CH₃COOH → CH₃CH₂OH.
+C19.1|C1|Heat or acid breaks weak bonds, so the folding (secondary and tertiary) is lost, but the peptide bonds, the primary structure, stay.
+C19.2|C1|Haemoglobin = globin (protein) + haem (non-protein), so it is conjugated. It is globular, not fibrous.
+C19.3|C1|Lipase splits fats with water, so it is a hydrolase, like other digestive enzymes.
+C19.4|R1|At the isoelectric point the + and − charges are equal (zwitterion), so the net charge is zero and it does not move in an electric field.
+C19.5|R1|Keratin, of hair and nails, has long insoluble threads. The others are globular and dissolve in water.
+C19.6|R1|Casein of milk carries phosphate groups. Haemoglobin is a chromoprotein and histone with DNA a nucleoprotein.
+C19.7|C2|Low pH means much H⁺, so the amino acid takes it up, becomes positive and moves to the negative electrode, the cathode.
+C19.8|C1|Glycine has two H atoms on its α-carbon, so that carbon is not chiral.
+C19.9|C1|Two –SH groups join to form –S–S–, a covalent bridge that holds the fold. Perming hair breaks and remakes these bonds.
+C19.10|C1|Rice is short of lysine and lentils of methionine. Together they supply all the essential amino acids.
+C19.11|R2|This is the xanthoproteic test: HNO₃ nitrates the benzene ring of tyrosine and tryptophan. It also stains the skin yellow.
+C20.1|C1|Hexamethylene diamine and adipic acid, 6 carbons each, join by –CONH– links and lose water.
+C20.2|R1|Bakelite has cross-links in three dimensions, so once set it cannot be melted again. The other three soften on heating.
+C20.3|R1|The chromophore, such as –N=N–, absorbs light. The auxochrome, such as –OH or –NH₂, deepens the colour and helps the dye to stick.
+C20.4|C1|=
+C20.5|R2|Polyester repels water, so fine particles of a disperse dye enter the fibre at high temperature.
+C20.6|R1|Epoxy resin and its hardener form a network with cross-links that sticks to metal, glass and wood.
+C20.7|C1|Bridges of sulphur between chains stop them from slipping, so rubber becomes stronger, more elastic and less sticky.
+C20.8|C1|Straight chains lie close and attract each other more. Branches keep the chains of low-density polythene apart, so it is soft.
+C20.9|R1|Nylon 6 comes from one monomer with six carbons, caprolactam, whose ring opens. Nylon 6,6 needs two monomers.
+C20.10|R2|C₆H₅NH₂ + HNO₂ + HCl → C₆H₅N₂⁺Cl⁻ at 0 to 5 °C. When warm the salt breaks up into phenol and nitrogen.
+C20.11|C1|The thin film of water on any surface starts its polymerisation. This is why it also sticks to fingers.
+C20.12|C1|A copolymer has two or more monomers, here styrene and butadiene. The other three have one.

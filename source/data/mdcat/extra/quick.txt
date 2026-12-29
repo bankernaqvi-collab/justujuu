@@ -1,0 +1,112 @@
+#English
+## Subject and verb
+|Rule|Example|
+|Each, every, either, neither, one of + singular verb|Each of the boys **has** a pen|
+|Neither … nor, either … or: verb follows the nearer subject|Neither he nor his friends **were** there|
+|As well as, along with do not change the subject|The nurse, as well as the doctors, **is** here|
+|The number of + singular; a number of + plural|The number of cases **is** rising; a number of cases **are** new|
+|Uncountable: advice, information, furniture, news, equipment|The news **is** good|
+## Tenses
+|Signal|Tense|Example|
+|every day, usually|Present simple|She **works** here|
+|now, at the moment|Present continuous|She **is working**|
+|since, for, already, yet|Present perfect|She **has worked** here since 2020|
+|yesterday, ago, in 2019|Past simple|She **worked** here in 2019|
+|by the time, before + past|Past perfect|The train **had left**|
+|If + present → will|First conditional|If it rains, we **will stay**|
+|If + past → would|Second conditional|If I **were** you, I **would** go|
+|If + had + third form → would have|Third conditional|If he **had studied**, he **would have passed**|
+## Gerund or infinitive
+|-ing after|to + verb after|
+|avoid, enjoy, finish, mind, deny, suggest, practise|decide, hope, want, refuse, promise, agree, plan|
+|all prepositions: good **at swimming**|adjectives: easy **to learn**|
+## Prepositions to know
+|Preposition|Words|
+|of|die of, afraid of, fond of, capable of, accused of|
+|to|injurious to, prefer … to, similar to, superior to, addicted to|
+|for|famous for, responsible for, blame for|
+|from|suffer from, prevent from, abstain from, differ from|
+|on|insist on, depend on, congratulate on|
+|in|believe in, succeed in, interested in|
+|at|good at, surprised at, arrive at (a place)|
+|with|satisfied with, comply with, covered with|
+## Punctuation
+- **Comma** after an opening clause: When he came, we left.
+- **Semicolon** between two full sentences: He was ill; he stayed at home.
+- **Colon** before a list or an explanation.
+- **Apostrophe**: the boy’s (one), the boys’ (many), it’s = it is, its = of it.
+## Active to passive
+|Tense|Passive|
+|writes|is written|
+|is writing|is being written|
+|wrote|was written|
+|was writing|was being written|
+|has written|has been written|
+|will write|will be written|
+|can write|can be written|
+## Direct to indirect
+|Direct|Indirect|
+|am, is → was; are → were|He said that he **was** tired|
+|did → had done; will → would|She said that she **would** come|
+|today → that day; tomorrow → the next day; yesterday → the day before|here → there; this → that; now → then|
+|Question|asked + if or a question word + statement order|
+|Order|told, ordered or advised + to + verb|
+## Figures of speech
+|Name|Example|
+|Simile|as brave as a lion|
+|Metaphor|He is a lion in battle|
+|Personification|The wind sang|
+|Hyperbole|I have told you a million times|
+|Alliteration|Peter picked peppers|
+|Irony|“Lovely weather,” she said in the storm|
+## On the paper
+- Nine questions in PMDC’s test, and about one minute each is plenty.
+- Read the whole sentence with your answer in place before you mark it.
+- In error questions look first at the verb, then nouns, then prepositions.
+#Logical Reasoning
+## Series: try in this order
+- Differences between numbers: 2, 5, 10, 17, 26 → +3, +5, +7, +9.
+- Ratios: 3, 6, 12, 24 → ×2.
+- Squares and cubes: 1, 4, 9, 16; 1, 8, 27, 64.
+- Sum of the two before: 1, 1, 2, 3, 5, 8.
+- Two series woven together: 2, 10, 4, 20, 6, 30.
+|Letters as numbers|A 1, E 5, J 10, O 15, T 20, Z 26|
+|Opposite letters|A–Z, B–Y, C–X: the two numbers add up to 27|
+## Deductions
+|Given|You may say|You may not say|
+|All A are B|Some B are A|All B are A|
+|No A is B|No B is A|–|
+|Some A are B|Some B are A|All A are B; some A are not B|
+|All A are B, all B are C|All A are C|All C are A|
+|If P then Q; P is true|Q is true|–|
+|If P then Q; Q is false|P is false|–|
+|If P then Q; Q is true|Nothing about P|P is true|
+## Relations and directions
+- My father’s only son = me (if I am male). My mother’s brother = my uncle. My father’s father = my grandfather.
+- Facing north, right is east. Facing south, right is west.
+- Straight distance after two turns at right angles: √(a² + b²).
+## Order and place
+- Place from the other end = total − place + 1.
+- Circle: decide first whether all face the centre.
+- Days: divide by 7 and use the remainder.
+## Clocks and work
+- The minute hand moves 6° a minute and the hour hand 0.5°.
+- Angle = |30 × hour − 5.5 × minutes|.
+- Work: add the rates. 6 days and 3 days → 1/6 + 1/3 = 1/2, so 2 days.
+## Course of action
+- Take the step that is **connected** with the problem, **practical** and **not extreme**.
+- Reject steps that punish everyone or do nothing.
+## Cause and effect
+- Ask: which came first, and does it explain the other?
+- If both have the same reason, they are effects of a common cause.
+- Happening together is not proof.
+## Critical thinking: common faults
+|Fault|Example|
+|Hasty conclusion|Two rude nurses, so all nurses are rude|
+|Attack on the person|He is young, so his plan is bad|
+|False choice|Either ban cars or accept accidents|
+|Wrong cause|The cock crows, so the sun rises|
+|Appeal to the crowd|Everyone buys it, so it is good|
+## On the paper
+- Nine questions in PMDC’s test. Give a puzzle one minute; if it does not open, mark it and come back.
+- Judge only by what is written, not by what you know.

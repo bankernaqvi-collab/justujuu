@@ -1,0 +1,42 @@
+6¦R1¦One mole of any gas at 0 °C and 1 atm has a volume of¦22.414 dm³¦24.0 cm³¦2.24 dm³¦6.02 dm³¦This is the molar volume. At room temperature (about 20 °C) it is roughly 24 dm³.
+6¦R1¦The number of particles in one mole is¦6.02 × 10²³¦6.02 × 10²²¦3.01 × 10²³¦1.6 × 10⁻¹⁹¦This is Avogadro’s number. The last value is the charge of an electron in coulombs.
+6¦A1¦The mass of 0.5 mol of calcium carbonate (Ca = 40, C = 12, O = 16) is¦50 g¦100 g¦25 g¦200 g¦M = 40 + 12 + 48 = 100, and 0.5 × 100 = 50 g.
+6¦R1¦The neutron was discovered by¦Chadwick¦Rutherford¦Thomson¦Bohr¦Chadwick bombarded beryllium with alpha particles in 1932.
+6¦R1¦The shape of an s orbital is¦spherical¦dumb-bell¦double dumb-bell¦a flat ring¦p orbitals are dumb-bell shaped and lie along the x, y and z axes.
+6¦A1¦The electronic configuration of the chloride ion (Z = 17) is¦1s² 2s² 2p⁶ 3s² 3p⁶¦1s² 2s² 2p⁶ 3s² 3p⁵¦1s² 2s² 2p⁶¦1s² 2s² 2p⁶ 3s² 3p⁴¦Cl⁻ has 18 electrons, one more than the atom, the same as argon.
+6¦R1¦At constant temperature the volume of a gas is inversely proportional to its pressure. This is¦Boyle’s law¦Charles’s law¦Avogadro’s law¦Graham’s law¦PV = constant for a fixed amount of gas.
+6¦R1¦The temperature −273.16 °C is called¦absolute zero¦the critical temperature¦the boiling point of helium¦room temperature¦The volume of an ideal gas would become zero here. Real gases turn liquid before that.
+6¦R1¦The strongest of these forces between molecules is¦hydrogen bonding¦London dispersion force¦dipole–induced dipole force¦Debye force¦It needs H bound to F, O or N. It is still much weaker than a covalent bond.
+6¦R2¦Ice floats on water because ice has¦an open structure with more volume¦stronger covalent bonds¦a higher density¦no hydrogen bonds¦Each molecule is held by four others in a cage with empty spaces, so ice takes about 9% more room.
+6¦R1¦Metals conduct electricity because of¦a sea of free electrons¦fixed ions¦shared electron pairs¦weak nuclei¦The outer electrons belong to the whole crystal and drift when a voltage is applied.
+6¦R1¦For a reaction at equilibrium¦forward and backward rates are equal¦both reactions have stopped¦only products are present¦the concentrations are all equal¦It is a dynamic balance. The concentrations stay constant but need not be equal.
+6¦A1¦The pH of a solution with [H⁺] = 10⁻⁹ M is¦9¦5¦−9¦14¦pH = −log[H⁺] = 9, so the solution is basic.
+6¦R2¦A buffer solution can be made from¦ethanoic acid and sodium ethanoate¦hydrochloric acid and sodium chloride¦sodium hydroxide and sodium chloride¦nitric acid and water¦A buffer needs a weak acid with its salt (or a weak base with its salt).
+6¦R2¦The best temperature used in the Haber process is about¦400–450 °C¦25 °C¦1000 °C¦100 °C¦Lower temperature favours ammonia but is slow. This is the compromise, with an iron catalyst at 200 atm or more.
+6¦R1¦The minimum energy that colliding particles need to react is the¦activation energy¦heat of reaction¦lattice energy¦bond energy¦Collisions with less energy only make the particles bounce apart.
+6¦R1¦A zero-order reaction has a rate that¦does not depend on concentration¦doubles when concentration doubles¦is always zero¦falls with temperature¦Rate = k. Some photochemical reactions and saturated enzymes behave in this way.
+6¦R1¦A catalyst in the same phase as the reactants is¦homogeneous¦heterogeneous¦negative¦an inhibitor¦Acid in the hydrolysis of an ester is an example. Iron in the Haber process is heterogeneous.
+6¦R1¦The heat change in a reaction does not depend on the path. This is¦Hess’s law¦Boyle’s law¦Faraday’s law¦Dalton’s law¦It lets us find heats that cannot be measured directly.
+6¦R1¦The standard enthalpy of formation of an element in its normal state is¦zero¦one¦always positive¦always negative¦Nothing has to be formed, so by definition it is zero.
+6¦R1¦The standard hydrogen electrode has a potential of¦0.00 V¦1.00 V¦−0.76 V¦+0.34 V¦It is the zero with which all other electrodes are compared.
+6¦R1¦Reduction means¦gain of electrons¦loss of electrons¦gain of oxygen¦loss of hydrogen¦Remember OIL RIG: oxidation is loss, reduction is gain.
+6¦R2¦The reaction in a lead storage battery while it gives current uses up¦sulfuric acid¦water¦sodium chloride¦ammonia¦Both plates turn into lead sulfate and the acid becomes weaker. Charging reverses this.
+6¦R1¦The bond angle in methane is¦109.5°¦120°¦180°¦104.5°¦Four equal bond pairs point to the corners of a tetrahedron.
+6¦R1¦The most electronegative element is¦fluorine¦oxygen¦chlorine¦caesium¦Its value is 4.0 on Pauling’s scale. It is small and has a high nuclear pull.
+6¦R1¦The hybridisation of boron in BF₃ is¦sp²¦sp³¦sp¦dsp²¦Three equal orbitals lie in one plane at 120°.
+6¦R1¦Which of these elements is an alkaline earth metal?¦Calcium¦Potassium¦Aluminium¦Iodine¦Group II is Be, Mg, Ca, Sr, Ba and Ra.
+6¦R1¦The halogen with the greatest electron affinity is¦chlorine¦fluorine¦bromine¦iodine¦Fluorine is so small that its electrons repel the newcomer, so chlorine releases slightly more energy.
+6¦R2¦Which metal of group I burns in air to give mainly the superoxide?¦Potassium¦Lithium¦Sodium¦None of the group¦Lithium gives the normal oxide Li₂O, sodium the peroxide Na₂O₂ and potassium KO₂.
+6¦R1¦Transition elements are found in the¦d-block¦s-block¦p-block¦f-block only¦Their last electrons enter a d subshell. Lanthanides and actinides belong to the f-block.
+6¦R1¦The catalyst used in the hydrogenation of vegetable oil is¦nickel¦iron¦vanadium pentoxide¦platinum chloride¦Iron serves the Haber process, and V₂O₅ the making of sulfuric acid.
+6¦R1¦The functional group of alcohols is¦–OH¦–CHO¦–COOH¦–NH₂¦–CHO is an aldehyde, –COOH a carboxylic acid and –NH₂ an amine.
+6¦R1¦The general formula of alkenes is¦CₙH₂ₙ¦CₙH₂ₙ₊₂¦CₙH₂ₙ₋₂¦CₙHₙ¦Alkanes are CₙH₂ₙ₊₂ and alkynes CₙH₂ₙ₋₂.
+6¦R1¦The gas used to ripen fruit artificially and also as a plant hormone is¦ethene¦methane¦ethane¦butane¦Ripe fruit gives it out itself, which is why one ripe banana ripens the others.
+6¦R1¦Friedel–Crafts alkylation uses as catalyst¦AlCl₃¦NaCl¦MnO₂¦CuSO₄¦This Lewis acid pulls the chloride away and leaves a carbocation, which attacks the ring.
+6¦R1¦Ethanol is made from sugar by¦fermentation with yeast¦cracking¦polymerisation¦saponification¦The enzyme zymase changes glucose into ethanol and CO₂.
+6¦R1¦Formalin is a solution in water of¦methanal¦ethanal¦propanone¦methanol¦It has about 40% methanal and is used to preserve specimens.
+6¦R1¦The product of oxidation of an aldehyde is a¦carboxylic acid¦ketone¦primary alcohol¦ether¦RCHO gains oxygen and becomes RCOOH, for example ethanal to ethanoic acid.
+6¦R1¦Vinegar contains¦ethanoic acid¦methanoic acid¦citric acid¦oxalic acid¦About 4 to 6% in water. Methanoic acid is found in ant stings.
+6¦R1¦The simplest amino acid is¦glycine¦alanine¦valine¦lysine¦Its side group is only H, so it has no chiral carbon.
+6¦R2¦The number of naturally occurring amino acids that build proteins is about¦20¦4¦64¦100¦Their order decides the protein. The number of codons is 64.
+6¦R1¦Which compound is aromatic?¦Toluene¦Cyclohexane¦Hexane¦Ethyne¦Toluene is methylbenzene and has a ring of delocalised electrons.

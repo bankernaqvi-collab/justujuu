@@ -1,0 +1,164 @@
+ba25.40|C1|HIV spreads through blood, sexual contact, and from mother to baby across the placenta or in breast milk. Mosquitoes do not spread it: the virus is digested in the insect and does not multiply there.
+ba25.64|C1|HIV cannot be seen in donated blood, so every unit is tested (screened) for it first. Freezing does not kill the virus, and boiling would destroy the blood.
+ba26.4|R1|Every virus has a nucleic acid genome inside a protein capsid. The envelope is an outer lipid layer taken from the host membrane; naked viruses such as poliovirus and adenovirus have none.
+ba26.28|R2|Order in HIV: reverse transcriptase copies RNA into DNA, then integrase inserts this DNA into the host chromosome as a provirus. Protease cuts the new proteins later.
+is25.26|R1|Adenovirus has an icosahedral (polyhedral) capsid of 252 capsomeres. Tobacco mosaic virus is helical, and T-phages are tadpole-shaped.
+is25.49|C1|Viruses are also grouped by host. Birds are animals, so a virus that infects only birds is an animal virus. Bacterial viruses are called bacteriophages.
+is26.63|R1|Normal transcription runs DNA → RNA. HIV does the reverse, RNA → cDNA, with its own enzyme reverse transcriptase, inside the helper T cell.
+is26.64|R1|HIV is a retrovirus: its genome is RNA, which is copied “backwards” into DNA. Viroids are naked RNA of plants and bacteriophages infect bacteria.
+kp25.27|R2|Influenza virus has a lipid envelope with spikes around its capsid. Poliovirus, hepatitis A virus and the cotton leaf curl virus are non-enveloped.
+kp25.36|R2|Influenza virus carries an envelope taken from the host cell membrane, so by shape it is placed with the enveloped viruses. The nucleocapsid inside it is helical.
+kp26.62|C2|A bacteriophage of the T series has a head and a tail, like a tadpole. TMV is rod-shaped (helical) and poliovirus is polyhedral, so the other pairs are wrong.
+nu25.145|R3|Rotavirus, a common cause of diarrhoea in children, has double-stranded RNA. Smallpox virus has double-stranded DNA, and rubella virus single-stranded RNA.
+nu25.148|R2|In the first (asymptomatic carrier) stage the lymph glands may swell and then settle after some months. Weight loss, night sweats and memory loss belong to the later stages.
+nu26.4|R1|The capsid of an adenovirus has many flat faces (an icosahedron), so it is polyhedral. It has no envelope.
+pu26.1|R1|HIV means Human Immunodeficiency Virus: it infects humans and causes a lack (deficiency) of immunity by destroying helper T cells.
+pu26.42|R1|Viruses are not cells, so they are classified by the structure of the particle (shape, envelope), by the nucleic acid (DNA or RNA, one or two strands) and by host. They are too small to have a colour.
+si25.57|R1|Influenza, measles and rabies are diseases of humans and other animals, so their viruses are animal viruses.
+ba26.52|R3|Removing the amino group from glycine, serine, alanine or cysteine leaves a carbon skeleton that enters respiration as pyruvate. Other amino acids enter as acetyl CoA or as Krebs acids.
+ba26.75|R2|The link reaction (pyruvate → acetyl CoA + CO₂ + NADH) takes place in the mitochondrial matrix. Glycolysis is in the cytoplasm and the electron transport chain is on the inner membrane.
+is26.66|C2|Anaerobic respiration gives only 2 ATP per glucose, but it is fast and needs no oxygen, so it supports a short sprint. It cannot go on for long because lactic acid builds up.
+is26.67|R1|Pyruvate loses CO₂, gives up hydrogen to NAD⁺ and joins coenzyme A: the product is acetyl CoA, which then enters the Krebs cycle.
+kp25.44|C2|If glucose were burnt in one step, its energy would come out as a burst of heat and be wasted. Respiration releases it in small steps and stores part of it in ATP, a usable amount at a time.
+nu25.149|C2|Photosystem II loses electrons when light strikes it. It replaces them by splitting water (photolysis), which also gives oxygen and H⁺. Photosystem I is the one linked to making NADPH.
+nu25.150|R1|One 6-carbon glucose is oxidised to two 3-carbon pyruvic acid molecules. Hydrogen is removed and taken up by NAD⁺, so glucose is oxidised, not reduced.
+nu26.5|C2|In very hard exercise the muscle runs short of oxygen and respires anaerobically. Only glycolysis works, giving a net 2 ATP per glucose (4 made, 2 spent).
+nu26.6|R2|In non-cyclic flow electrons pass from water through both photosystems to NADP⁺, giving ATP and NADPH (and oxygen). Cyclic flow gives ATP only.
+nu26.7|C2|Pyruvic acid (3 carbons) becomes acetaldehyde (2 carbons) by losing one carbon as CO₂: decarboxylation. NADH then reduces acetaldehyde to ethanol.
+nu26.10|A3|One glucose gives two acetyl CoA, so the cycle turns twice. Each turn gives 2 CO₂, 3 NADH, 1 FADH₂ and 1 ATP; for two turns double these: 4 CO₂, 6 NADH, 2 FADH₂, 2 ATP.
+nu26.11|R1|The electron carriers (cytochromes, coenzyme Q) are fixed in the inner mitochondrial membrane, whose folds (cristae) give room for many chains. Stroma belongs to the chloroplast.
+pu25.29|C2|Glycolysis needs no oxygen and no mitochondria, and it is found in almost every living cell. This suggests that it evolved first, before the air had oxygen.
+pu26.60|C2|The Krebs cycle removes hydrogen from its acids and loads it on NAD⁺ and FAD. NADH and FADH₂ then carry the energy to the electron transport chain; only a little ATP is made directly.
+si25.40|R1|Cellular respiration oxidises food and releases its energy as ATP. Photosynthesis does the opposite: it uses energy to make food.
+si25.41|R2|Each turn of the Krebs cycle oxidises one acetyl CoA and gives 3 NADH, 1 FADH₂ and 1 ATP (or GTP). Six NADH is the figure for one glucose, that is, two turns.
+si26.52|R2|Glycerol (3 carbons) is changed into a 3-carbon phosphate (G3P), a substance of glycolysis. The fatty acids of the fat enter later, as acetyl CoA.
+ba25.5|R1|Genetic information goes DNA → mRNA (transcription, in the nucleus) → protein (translation, on ribosomes).
+ba25.7|R1|Glucose is a monosaccharide, the simplest sugar unit, so it cannot be hydrolysed. Sucrose and lactose split into two sugars and starch into many.
+ba25.35|R1|A chromosome is DNA wound around histone proteins (chromatin). It is about 40% DNA and 60% protein.
+ba25.38|C2|Ribosomes, the site of protein synthesis, are built of rRNA and proteins. mRNA carries the message and tRNA brings the amino acids.
+ba25.41|C2|Proteins contain C, H, O and N (sometimes S). DNA, RNA and phospholipids all contain phosphorus, so the missing phosphorus rules them out.
+ba25.43|R1|A fat is a triglyceride: glycerol joined to three fatty acids by ester bonds. Lipase adds water across these bonds and gives them back.
+ba25.47|R1|“Glyco” means sugar, so a glycolipid is a lipid joined to a carbohydrate. Glycoprotein is protein + carbohydrate; lipoprotein is lipid + protein.
+ba25.67|C2|Each tRNA carries one kind of amino acid. Twenty different amino acids therefore need at least 20 kinds of tRNA. The cell has about 45, because some amino acids have more than one.
+ba25.70|C1|All DNA nucleotides have the same sugar (deoxyribose) and phosphate. They differ only in the base: A, T, G or C.
+ba25.71|R2|Acylglycerols are esters of fatty acids with an alcohol, glycerol. One water molecule comes out for every ester bond formed.
+ba26.8|R1|Fats and oils, the body’s energy store, are acylglycerols (triglycerides), and they are the most abundant lipids. Phospholipids come mainly in membranes.
+ba26.21|C2|A gene is a stretch of DNA, but its message appears in the body as a protein: an enzyme, a pigment or a structural protein produces the trait. So the information is expressed as proteins.
+ba26.27|R1|Pyrimidines have one ring: cytosine, thymine and uracil (“CUT”). Purines, adenine and guanine, have two rings.
+ba26.37|A2|One codon of three bases codes for one amino acid. 300 amino acids need about 300 codons (900 bases), plus one stop codon.
+ba26.49|C1|Membranes, ribosomes, cytoskeleton and enzymes all contain proteins. Proteins make up more than half of a cell’s dry weight.
+ba26.53|C2|Steroids are lipids with four fused carbon rings and are not linked with protein. Choline is a part of lecithin (a phospholipid), glucose and fructose are both hexoses, and proteins are peptide chains.
+ba26.57|C2|In an ester bond (–CO–O–) atoms share electrons, so it is covalent. Peptide and glycosidic bonds are covalent too.
+is25.42|C2|Water climbs a narrow tube because it sticks to the wall (adhesion), its molecules hold together (cohesion) and its surface pulls (surface tension). Density does not make it rise; it works against it.
+is25.59|R3|Arachidonic acid is written 20:4, that is 20 carbons with four double bonds (tetra-unsaturated). The body makes prostaglandins from it; aspirin blocks this step.
+is25.76|C2|Sucrose, lactose and maltose are isomers with the same formula, C₁₂H₂₂O₁₁. Their sugar units differ, and sucrose is not a reducing sugar while the other two are.
+is25.77|R1|Ribozymes are RNA molecules that act as catalysts. All other enzymes are proteins.
+is25.80|C2|Water is polar: its δ⁺ hydrogen and δ⁻ oxygen pull ions and polar molecules apart and surround them. High specific heat is true of water but has nothing to do with dissolving.
+is26.24|R3|Troponin on the thin filament has three polypeptides: one binds actin, one tropomyosin and one Ca²⁺. So “binds to actin only” is wrong, and the ATPase is in the myosin head.
+is26.52|R1|Amylase breaks starch and glycogen (polysaccharides) into maltose, a disaccharide of two glucose units. Maltase then finishes the work.
+is26.69|C2|A nucleotide has one base, one pentose and one to three phosphates: AMP has one, ADP two and ATP three.
+is26.70|R1|Purines have two rings: adenine and guanine. Cytosine, thymine and uracil are single-ring pyrimidines.
+is26.73|C1|A biopolymer is a long chain of repeating units. Histone is a protein, a chain of amino acids. Water, phospholipids and waxes are not made of repeating units.
+kp25.18|R1|Cytosine pairs with guanine by three hydrogen bonds, and adenine pairs with thymine by two.
+kp25.34|R1|Glycogen is the animal store of glucose, highly branched and kept in liver and muscle. Cellulose and amylose are unbranched plant polysaccharides; chitin is structural.
+kp25.42|C2|Sucrose gives glucose + fructose, and lactose gives glucose + galactose. Both send glucose into the blood, which a diabetic patient cannot control well.
+kp25.45|C2|Cohesion keeps water in an unbroken column and adhesion holds it to the vessel wall, so it can flow through narrow tubes and carry dissolved substances.
+kp25.47|C2|There is water on both sides of the membrane, so the water-loving heads face outwards on both sides and the water-hating tails hide in the middle.
+kp25.48|R1|RNA has uracil in place of thymine, ribose in place of deoxyribose, and is usually single-stranded with four kinds of nucleotide.
+kp25.49|C2|A two-ring purine always faces a one-ring pyrimidine, so every rung has the same width: 2 nm. Two purines would be too wide and two pyrimidines too narrow.
+kp25.50|R3|Ribose is an aldopentose (5 carbons, –CHO). Glyceraldehyde and galactose are also aldehydes, while ribulose is a ketone, so the other three pairs are wrong.
+kp26.66|R1|Organic molecules are built on carbon with hydrogen: carbohydrates, proteins, lipids and nucleic acids. Water, minerals, O₂ and CO₂ are inorganic.
+kp26.68|C1|Water takes up a lot of heat when it evaporates (high heat of vaporisation). Sweating and transpiration use this to cool the body and the leaf.
+kp26.71|C1|Haemoglobin is made of four polypeptide chains (two alpha, two beta) held together. More than one chain means quaternary structure.
+kp26.73|A2|Neighbouring base pairs are 0.34 nm apart. Number of base pairs = 340 ÷ 0.34 = 1000.
+kp26.74|C1|Fatty acids and glycerol are the parts of lipids; amino acids are the parts of proteins.
+nu25.98|C2|The substrate is held in the active site by weak bonds, mainly hydrogen bonds, so that the product can leave easily. A strong covalent bond would trap it.
+nu25.130|C2|The phospholipid bilayer behaves like a thin film of oil in which the molecules can move sideways, and this makes the membrane fluid. Saturated fatty acids would make it stiffer.
+nu26.12|R1|Fructose is a single sugar unit (a ketohexose). Sucrose, maltose and lactose are disaccharides of two units.
+nu26.15|C2|Heat given to water is first spent on breaking its many hydrogen bonds, so the temperature rises slowly. This is why its heat capacity is high.
+nu26.16|C1|Haemoglobin in red cells and myoglobin in muscle carry oxygen, and both are proteins.
+pu25.40|R2|The alpha helix and beta sheet are held by hydrogen bonds between the C=O and N–H groups of the chain. Disulfide and ionic bonds hold the tertiary structure.
+pu25.45|R1|Enzymes are globular proteins, which is why heat and extreme pH destroy them. The few exceptions made of RNA are called ribozymes.
+pu25.55|C1|Water needs 4.18 J to warm 1 g by 1 °C, so seas and lakes heat and cool slowly and keep the climate steady.
+pu25.62|R1|RNA has the sugar ribose and the base uracil. Deoxyribose and thymine belong to DNA.
+pu25.63|R2|Ribosomal RNA is about 80% of the RNA of a cell, transfer RNA about 10 to 15% and messenger RNA only 3 to 4%.
+pu25.66|R1|Glycogen is a polysaccharide of thousands of glucose units. Sucrose and lactose have two units, and a pentose is one unit.
+pu26.69|A3|The coding (sense) strand has the same sequence as the mRNA, 5′ to 3′, with T in place of U: Y = ACT, X = TCA, Z = GTC. Y-X-Y-Y-X-Z-Z-X-Z-Y then gives ACT TCA ACT ACT TCA GTC GTC TCA GTC ACT. DNA has no U, so two options go at once.
+si25.13|R1|Acylglycerols (fats and oils) are the main stored lipids of animals and plants, so they are the most abundant.
+si25.14|R1|The –CO–NH– link between two amino acids is the peptide bond. It is a kind of covalent bond, but “peptide” is the exact name.
+si25.33|C1|G and C are joined by three hydrogen bonds, A and T by two. DNA rich in G–C needs a higher temperature to separate.
+si25.55|C2|Because water is polar, its molecules hold each other (cohesion) and the walls of vessels (adhesion). So it moves as one column through the body.
+si26.27|R1|Most simple carbohydrates have carbon, hydrogen and oxygen in the ratio 1 : 2 : 1, CₙH₂ₙOₙ; glucose is C₆H₁₂O₆. CₙH₂ₙ₊₂ is the formula of alkanes.
+si26.38|R1|Glucose is a single sugar unit. Sucrose, lactose and maltose are disaccharides.
+si26.51|R2|HIV carries two copies of single-stranded RNA. The DNA appears only after reverse transcription inside the host cell.
+si26.53|R1|Lipids are mostly non-polar chains of carbon and hydrogen, so they dissolve in organic solvents such as acetone and ether but not in water.
+ba25.10|C2|A piece of the ER membrane bulges out, closes round its contents and pinches off. The membrane itself becomes the wall of the vesicle, which then travels to the Golgi.
+ba25.28|R1|After replication a chromosome has two identical threads joined at the centromere. Each thread, one DNA molecule with its proteins, is a chromatid.
+ba25.59|R2|Smooth ER makes lipids: phospholipids, cholesterol and steroids. Rough ER carries ribosomes and makes proteins.
+ba25.73|R3|There are 61 codons for amino acids, but one tRNA can read more than one codon, so human cells manage with about 45 kinds. This is the textbook figure.
+ba26.17|C2|The ER is a network of channels (cisternae) that runs through the cytoplasm and is continuous with the nuclear membrane. Flattened stacks of sacs describe the Golgi.
+ba26.70|R1|Red–green colour blindness is X-linked recessive. A man has only one X, so one faulty gene is enough; this is why it is more common in men.
+ba26.80|R3|A satellite is the small end piece beyond the secondary constriction; it is linked with highly repeated “satellite” DNA that does not code for proteins. The centromere is for the spindle and the telomere protects the end.
+is25.30|C2|Proteins and lipids made on the ER travel in vesicles to the Golgi, which finishes, sorts and packs them. So the ER comes before the Golgi.
+is25.48|C2|The ribosome has no membrane; it is made of rRNA and protein. Cristae mean mitochondrion, packing means Golgi and digestive enzymes mean lysosome, all with membranes.
+is25.51|C1|Like a post office, the Golgi receives material from the ER, changes and sorts it, packs it in vesicles and sends each to its address.
+is25.65|R1|A metacentric chromosome has its centromere in the middle, so both arms are equal and it looks like a V in anaphase. “Mesocentric” is not a term.
+is26.72|C1|Every cell, prokaryotic or eukaryotic, has a plasma membrane, ribosomes and genetic material (DNA). Membrane-bound organelles are found only in eukaryotes.
+is26.76|C1|Transcription copies DNA into RNA, so it happens where the DNA is: in the nucleus. Ribosomes carry out translation.
+is26.78|R1|Mitochondria carry the Krebs cycle and the electron transport chain, which make most of the cell’s ATP.
+is26.79|R2|The F₁ particles are the heads of ATP synthase. They stand on the matrix side of the inner membrane.
+kp25.24|R2|Smooth ER, plentiful in liver cells, has enzymes that make drugs and poisons harmless. Lysosomes digest particles and worn-out organelles.
+kp25.29|R1|Nuclear pores control what passes the nuclear envelope: mRNA and ribosome parts go out, proteins and nucleotides come in.
+kp25.31|R1|The centromere is the primary constriction. Spindle fibres attach there through the kinetochore. Telomeres are the tips.
+kp25.33|R1|Haploid (n) means one set of chromosomes. In humans, gametes have 23, half of the 46 in body cells.
+kp26.75|C1|Stroma and thylakoids are found only in chloroplasts. A mitochondrion also has a double membrane, but it has cristae and matrix.
+nu25.131|C2|Chloroplasts and mitochondria have their own circular DNA and 70S ribosomes, so they can divide on their own inside the cell.
+nu25.132|C2|Prokaryotic ribosomes are 70S, made of 50S and 30S parts; eukaryotic ribosomes are 80S, made of 60S and 40S. The other pairs are the wrong way round or not true.
+nu26.21|C1|Training raises the demand for ATP, so muscle fibres make more mitochondria. This improves stamina.
+nu26.24|C1|The Golgi modifies, sorts and packs proteins, so a poison acting on it stops this work. ATP comes from mitochondria and lipids from smooth ER.
+nu26.25|R1|Secretory cells, such as those of the pancreas, have a large Golgi apparatus that finishes and packs the product into granules before release.
+nu26.41|C3|A few genes lie on the matching tips of both X and Y. Both sexes have two copies, so they are inherited like genes of ordinary chromosomes (autosomes): pseudoautosomal.
+pu25.19|R1|The centromere holds the two sister chromatids together until anaphase and is where spindle fibres attach. Telomeres protect the ends.
+pu25.20|R1|Lysosomes hold about 40 digestive enzymes: they digest food particles, clear waste and break down old organelles (autophagy). Lipids are made on smooth ER.
+pu25.49|C1|Stamina needs a steady supply of ATP from aerobic respiration, so an athlete’s muscle cells have more mitochondria.
+pu25.74|C2|Bacteria have one circular chromosome and no spindle, so they split by binary fission. Eukaryotes line up their chromosomes on a spindle in mitosis.
+pu26.20|A1|A sperm is haploid: n = 8. A body cell is diploid: 2n = 2 × 8 = 16.
+pu26.21|R1|The Golgi receives proteins from the ER, modifies them and packs them. Energy comes from mitochondria and proteins from ribosomes.
+pu26.28|C2|mRNA copied from DNA in the nucleus leaves through the pores and is read by a ribosome. tRNA only brings amino acids; it carries no message out of the nucleus.
+pu26.34|R1|Prokaryotes have no membrane-bound organelles, so no mitochondria; their respiratory enzymes are on the cell membrane. They do have circular DNA, ribosomes and a membrane.
+pu26.41|C1|Active transport spends ATP, and most ATP is made in mitochondria. Cells that pump a lot, such as kidney tubule cells, are full of them.
+si25.3|R1|The flat sacs of the Golgi are cisternae. Grana are in chloroplasts and cristae in mitochondria.
+si25.12|R2|Chitin is a chain of one repeating unit (N-acetylglucosamine), found in fungal walls and in the outer skeleton of insects. Cellulose is in plant walls.
+si26.21|R1|“Sarco” means flesh. Sarcolemma is the membrane of the muscle fibre, sarcoplasm its cytoplasm, and sarcomere the unit between two Z-lines.
+si26.55|R2|A centriole is a small hollow cylinder of nine triplets of microtubules. It helps to form the spindle in animal cells.
+si26.56|C1|Only the Golgi pair is right. Mitochondria respire, chloroplasts make food and ribosomes make proteins.
+si26.76|R2|In an acrocentric chromosome the centromere is close to one end, giving one very short arm. In a telocentric one it is at the very end.
+ba25.15|R1|The medulla controls automatic actions: breathing, heartbeat, blood pressure and swallowing. Memory and vision belong to the cerebrum.
+ba25.23|R1|The axon carries impulses away from the cell body; dendrites bring them towards it. Remember: Axon = Away.
+ba25.39|R1|Pacinian corpuscles lie deep in the skin and respond to pressure and vibration. Free nerve endings sense pain.
+ba25.58|R1|Myelin insulates the axon, so the impulse can form only at the gaps (nodes of Ranvier). It jumps from node to node, which is much faster.
+ba25.66|R1|A nerve impulse is a wave of electrical and chemical change along the membrane, caused by Na⁺ moving in and K⁺ moving out.
+ba25.77|R1|The cerebellum is part of the hindbrain, with the medulla and pons. The hypothalamus, hippocampus and amygdala are in the forebrain.
+ba26.34|C2|The amygdala, in the limbic system, gives feelings such as fear, shame, anger and comfort. The hippocampus stores memories and the pons joins parts of the brain.
+is25.21|C2|The limbic system (hypothalamus, amygdala, hippocampus) deals with emotion, drives and memory. Reflex movements of the eyes are controlled by the midbrain.
+is25.46|R1|The cerebrum, the largest part of the brain, controls thinking, memory, the senses and voluntary movement. The cerebellum balances the body.
+is25.52|C2|A reflex arc must bring a message in (sensory neuron) and take an order out (motor neuron). The intermediate neuron may be missing, as in the knee jerk.
+is25.58|R1|At the nodes of Ranvier the axon has no myelin, so ions can cross and the impulse jumps from node to node: saltatory conduction.
+is25.64|R2|Osmoreceptors in the hypothalamus notice when the blood is too concentrated. They cause thirst and the release of ADH, so that the kidney saves water.
+is25.72|R1|Dendrites are short branches that receive signals from other neurons and send them to the cell body. The axon terminal passes signals on.
+is26.1|C1|A motor neuron carries orders to the organ that acts, so its axon ends on an effector: a muscle or a gland.
+is26.5|R1|The brain stem is made of midbrain, pons and medulla. The cerebrum is the large upper part of the brain.
+is26.81|C2|The receptors for smell are in the nose, but the olfactory bulb that receives their fibres lies in the brain, just above the nasal cavity.
+kp25.20|R1|A synapse is the tiny gap where one neuron passes its message to the next with a neurotransmitter. A node of Ranvier is a gap in the myelin of one axon.
+kp25.38|R1|At rest the inside of the membrane is about −70 mV compared with the outside. This separation of charge is called polarisation.
+kp25.43|C1|The medulla controls breathing. The pons helps with breathing and sleep, the cerebellum with balance, and the midbrain with reflexes of sight and hearing.
+kp26.2|C2|Pulling the hand away is inborn, very fast and runs through the spinal cord before the brain knows, so it is a spinal reflex. A conditioned reflex is learnt.
+kp26.3|R2|The pons takes part in sleep and dreaming (REM sleep) and in the rhythm of breathing, so damage there disturbs sleep.
+kp26.4|R2|Dopamine neurons of the substantia nigra lie in the midbrain. Their loss causes Parkinson’s disease.
+kp26.5|R1|The amygdala is a small almond-shaped mass in the limbic system of the forebrain. It deals with fear and anger.
+kp26.80|R2|Each ATP drives 3 Na⁺ out and 2 K⁺ in. One more positive charge leaves than enters, which helps to keep the inside negative.
+nu25.134|C2|Inside a neuron the impulse goes dendrite → cell body → axon → presynaptic terminal. The postsynaptic membrane belongs to the next cell.
+nu25.138|C3|When the impulse arrives, Ca²⁺ enters the presynaptic knob and makes vesicles release the transmitter. The transmitter then opens Na⁺ channels in the next neuron.
+nu25.139|R1|The order is receptor → sensory neuron → associative (inter) neuron → motor neuron → effector (muscle).
+nu25.141|C2|Insulin is a protein made by the pancreas. Cortisone comes from the adrenal cortex, estrogen is a steroid of the ovary, and thyroxine comes from the thyroid, so the other rows are mixed up.
+nu26.27|C1|Extra CO₂ makes the blood more acidic. Chemoreceptors in the medulla sense this and speed up breathing, which removes the CO₂.

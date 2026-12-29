@@ -158,9 +158,20 @@
       const b = ev.target.closest('[data-lvf]'); if (!b) return;
       $$('[data-lvf]', bar).forEach(x => x.setAttribute('aria-pressed', x === b));
       const k = b.dataset.lvf;
-      $$('.mcq', list).forEach(m => m.classList.toggle('lvoff', !!k && m.dataset.lv !== k));
+      list.dataset.flv = k; shut();
     });
+    const shut = () => $$('.mcq', list).forEach(m => m.classList.toggle('lvoff', !!(list.dataset.flv && m.dataset.lv !== list.dataset.flv) || !!(list.dataset.fty && m.dataset.ty !== list.dataset.fty)));
     list.before(bar);
+    /* kind of question: recall, concept, application (MDCAT audit, 29 Dec 2026) */
+    if ($('.mcq[data-ty]', list)) {
+      const kb = document.createElement('div');
+      kb.className = 'lvbar'; kb.setAttribute('role', 'group'); kb.setAttribute('aria-label', 'Show questions by kind');
+      kb.innerHTML = '<span>Kind:</span>' + [['', 'All'], ['R', 'Recall'], ['C', 'Concept'], ['A', 'Application']].filter(([k]) => !k || $(`.mcq[data-ty="${k}"]`, list))
+        .map(([k, t]) => `<button type="button" data-tyf="${k}" aria-pressed="${!k}">${t}</button>`).join('') +
+        '<small style="flex-basis:100%;opacity:.8">Recall: remember a fact · Concept: know why or how · Application: use it in a new case or a sum</small>';
+      kb.addEventListener('click', ev => { const b = ev.target.closest('[data-tyf]'); if (!b) return; $$('[data-tyf]', kb).forEach(x => x.setAttribute('aria-pressed', x === b)); list.dataset.fty = b.dataset.tyf; shut(); });
+      list.before(kb);
+    }
   }
 
   /* ---------- tests: wrong or skipped answers go to the mistakes bank; tools on every reviewed answer ---------- */

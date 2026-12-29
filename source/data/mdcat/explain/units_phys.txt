@@ -1,0 +1,216 @@
+P1.1|A2|AB sinθ = AB cosθ gives tanθ = 1, so θ = 45°. The two products are equal only at this angle.
+P1.2|A1|At right angles use Pythagoras: R = √(3² + 4²) = √25 = 5 N.
+P1.3|A3|=
+P1.4|A2|A resultant lies between the difference and the sum. For 2 N and 2 N it is 0 to 4 N, so 5 N is impossible.
+P1.5|A1|Multiply like components and add: (2)(4) + (3)(−1) = 8 − 3 = 5.
+P1.6|A2|=
+P1.7|C2|Squaring both sides leaves 4A·B = 0, so the vectors are perpendicular. The two diagonals of a rectangle are equal.
+P1.8|A1|Projection = F cosθ = 10 × cos60° = 10 × ½ = 5 N.
+P1.9|A1|Both components are negative, which means left and down: the third quadrant.
+P1.10|A1|Area = |A × B| = 4 × 3 × sin90° = 12 m².
+P1.11|C3|A·B = 0 needs θ = 90° and A × B = 0 needs θ = 0° or 180°. Both cannot be true for real vectors, so one of them must be zero.
+P1.12|C2|Three equal forces in balance form a closed equilateral triangle when joined head to tail, so they point 120° apart.
+P2.1|A1|Angles that add to 90° have equal range: 90° − 20° = 70°.
+P2.2|C1|Only the vertical velocity is zero at the top. The horizontal velocity stays, and gravity (g) never stops acting.
+P2.3|A1|2 × 6 = (2 + 4) v, so v = 12 ÷ 6 = 2 m/s.
+P2.4|R1|Slope = change of velocity ÷ time = acceleration. The area under the same graph gives the displacement.
+P2.5|A2|=
+P2.6|A2|At 45°, R = v²/g and H = v² sin²45° ÷ 2g = v²/4g, so H = R/4.
+P2.7|A2|N − mg = ma, so N = m(g + a) = 60 × 12 = 720 N. Going up faster, he feels heavier.
+P2.8|C1|Momentum is conserved in every collision and total energy always. Only kinetic energy is partly turned into heat and sound.
+P2.9|A1|s = ½at² = ½ × 4 × 3² = 18 m.
+P2.10|A2|At the top the speed is v cos60° = v/2, and KE depends on v², so it is E/4.
+P2.11|A3|=
+P2.12|C1|Vertical motion does not depend on horizontal motion. Both start with zero vertical velocity and fall the same height with g.
+P2.13|A1|Momentum of gun = momentum of bullet: 5 × V = 0.05 × 400 = 20, so V = 4 m/s.
+P2.14|A3|R/H = 4 cotθ = 4√3, so cotθ = √3 and θ = 30°.
+P2.15|C2|Equal masses exchange velocities in a head-on elastic collision, as billiard balls nearly do.
+P2.16|A1|Change of momentum = Ft = 10 × 3 = 30 kg m/s. The mass is not needed.
+P2.17|A2|It rises for half the time, 2 s, and falls for 2 s: H = ½gt² = ½ × 10 × 2² = 20 m.
+P2.18|A2|For equal distances use 2v₁v₂ ÷ (v₁ + v₂) = 2 × 30 × 60 ÷ 90 = 40 km/h. It is not 45, because more time is spent at the lower speed.
+P2.19|C1|A straight line means constant velocity, and the negative slope means that the body moves back towards the start.
+P3.1|A1|KE = p²/2m, so doubling p gives 2² = 4 times the energy.
+P3.2|C1|The force points to the centre and the motion is along the tangent. W = Fd cos90° = 0, so the speed does not change.
+P3.3|A1|P = mgh/t = 200 × 10 × 6 ÷ 10 = 1200 W.
+P3.4|A1|P = Fv = 500 × 20 = 10 000 W = 10 kW.
+P3.5|R1|At infinity the Earth no longer attracts the body, so the potential energy is taken as zero. Nearer the Earth it is negative.
+P3.6|A2|PE lost = 2 × 10 × 10 = 200 J. KE gained = ½ × 2 × 12² = 144 J. The missing 56 J went to the air.
+P3.7|A1|E = ½kx², so three times the stretch stores 3² = 9 times the energy.
+P3.8|A2|KE ∝ p²: (1.2)² = 1.44, an increase of 44%.
+P3.9|A2|p = √(2mE). For equal E, p ∝ √m, so the ratio is √1 : √4 = 1 : 2.
+P3.10|A2|Fd = ½mv², so d ∝ v². Double the speed needs four times the distance; this is why speeding is dangerous.
+P3.11|C1|v = √(2GM/R) contains the mass of the Earth but not that of the body, so it is the same for all.
+P3.12|C1|Work = force × distance moved along the force. The box does not move up or down, so the work against gravity is zero.
+P3.13|A1|Useful power = 0.80 × 500 = 400 W. Energy = 400 × 10 = 4000 J.
+P4.1|R1|360° = 2π rad, so 90° is a quarter of it: π/2 = 1.57 rad.
+P4.2|A1|v = rω = 0.5 × 10 = 5 m/s.
+P4.3|A2|The minute hand makes one turn (2π) in 60 minutes = 3600 s, so ω = 2π/3600 rad/s.
+P4.4|A1|F = mv²/r: twice the speed needs 2² = 4 times the force.
+P4.5|C1|Every point turns through the same angle in the same time, but a point on the rim covers a longer path: v = rω.
+P4.6|A1|θ = ½αt² = ½ × 2 × 4² = 16 rad.
+P4.7|A1|120 rev/min = 2 rev/s, and each revolution is 2π rad: 4π rad/s.
+P4.8|C1|Without the pull of the string nothing bends the path, so the stone goes straight on along the tangent.
+P4.9|A1|θ = s/r = 3 ÷ 1.5 = 2 rad.
+P4.10|A1|a = v²/r: half the radius doubles the acceleration.
+P4.11|A2|Angular momentum Iω is conserved. If I falls to ⅓, ω must become 3 times.
+P4.12|C1|Curl the fingers of the right hand anticlockwise: the thumb points out of the page towards you.
+P5.1|A1|v = 2r²ρg/9η, so v ∝ r²: twice the radius gives 4 times the speed.
+P5.2|A2|A ∝ d². The diameter falls to one third, so the area falls to 1/9 and the speed rises 9 times: 18 m/s.
+P5.3|R1|Each term, P, ½ρv² and ρgh, is energy per unit volume, and their sum is constant.
+P5.4|A1|Torricelli: v = √(2gh) = √(2 × 10 × 5) = 10 m/s.
+P5.5|C1|Weight is balanced by upthrust and drag, so there is no net force and the speed is constant.
+P5.6|C1|In the narrowest part the fluid is fastest, and by Bernoulli’s principle its pressure is lowest.
+P5.7|C2|kg m⁻³ × m² s⁻² = kg m⁻¹ s⁻² = N/m², the unit of pressure.
+P5.8|A3|27 drops have 27 times the volume, so the radius is ∛27 = 3 times. v ∝ r², so 9v.
+P5.9|A1|The term contains v², so doubling the speed makes it 4 times.
+P5.10|C1|Fast wind above lowers the pressure there. The still air inside has a higher pressure and pushes the roof up.
+P5.11|R2|When the cuff pressure just drops to systolic, blood spurts through in turbulent flow and can be heard. The sound vanishes at diastolic pressure.
+P5.12|C1|In a hot liquid the molecules hold each other less strongly, so it flows more easily. In gases viscosity rises with temperature.
+P5.13|A2|6 litres = 6 × 10⁻³ m³ in 60 s = 10⁻⁴ m³/s. v = 10⁻⁴ ÷ 10⁻⁴ m² = 1 m/s.
+P6.1|C2|v = √(γP/ρ), but when pressure rises density rises in the same proportion, so P/ρ stays the same.
+P6.2|A2|A closed pipe gives only odd harmonics: 1, 3, 5 … The next after 200 Hz is 3 × 200 = 600 Hz.
+P6.3|R1|One loop, node to node, is λ/2. The antinode is in its middle, λ/4 from each node.
+P6.4|R1|Newton took the changes as isothermal and got 280 m/s. Laplace took them as adiabatic and got 333 m/s, close to the measured 332.
+P6.5|A1|T = 2π√(l/g), so T ∝ √l. To double T the length must be 4 times.
+P6.6|A2|½kx² must be half of ½kx₀², so x² = x₀²/2 and x = x₀/√2 = 0.71x₀.
+P6.7|A1|v = fλ = 500 × 0.6 = 300 m/s.
+P6.8|C1|The source sets the frequency. Speed and wavelength both increase in water.
+P6.9|A1|f = (1/2l)√(T/μ), so f ∝ √T: √4 = 2 times.
+P6.10|A1|Beats per second = difference of the frequencies = 260 − 256 = 4 Hz.
+P6.11|C1|g is smaller on the mountain, so T = 2π√(l/g) is longer and each swing takes more time: the clock loses time.
+P6.12|A2|Two springs in parallel act as 2k. T = 2π√(m/k), so T becomes 1/√2 times.
+P6.13|A3|PE ∝ x²: at x₀/2 it is ¼ of the total. KE is the remaining ¾, so KE : PE = 3 : 1.
+P6.14|A2|For a closed pipe f = v/4L, so L = 340 ÷ (4 × 170) = 0.5 m.
+P6.15|A3|v ∝ √T in kelvin. For double speed T is 4 times: 4 × 273 = 1092 K = 819 °C.
+P6.16|C2|Particles of one loop go up and down together, but the one in the middle moves farthest. The next loop is in opposite phase.
+P6.17|A1|E = ½kx₀², so doubling the amplitude gives 4 times the energy.
+P6.18|A1|v = ωx₀ = 20 × 0.05 m = 1 m/s. Change cm to m first.
+P6.19|C2|The heavier string acts like a fixed end, so the pulse comes back upside down: a phase change of 180°. Its frequency is the same.
+P6.20|A1|The crest of one meets the trough of the other: A − A = 0, complete destructive interference.
+P7.1|A1|ΔU = Q − W = 500 − 200 = 300 J.
+P7.2|C1|No heat comes in, so the gas pays for the work from its own internal energy and cools. Clouds form in this way.
+P7.3|C1|The internal energy of an ideal gas depends only on temperature, so ΔU = 0 and all the heat becomes work (Q = W).
+P7.4|C1|At constant volume all the heat raises the temperature. At constant pressure some is also spent on pushing the surroundings back.
+P7.5|A1|W = PΔV = 10⁵ × (5 − 2) = 3 × 10⁵ J.
+P7.6|R1|γ = Cp/Cv = (7/2 R) ÷ (5/2 R) = 1.40 for O₂, N₂ and air. Monatomic gases have 1.67.
+P7.7|A1|Q = 0, so ΔU = work done on the gas = +150 J.
+P7.8|A1|Efficiency = 1 − T₂/T₁ = 1 − 300/600 = 0.5 = 50%. Temperatures must be in kelvin.
+P7.9|C1|After a full cycle the gas is back in its first state, and internal energy depends only on the state. So ΔU = 0 and Q = W.
+P7.10|A1|Cp = Cv + R = 20.8 + 8.3 = 29.1 J/mol K.
+P7.11|A1|Q = nCvΔT = 2 × 12.5 × 5 = 125 J.
+P7.12|C1|Quick compression gives no time for heat to escape, so the work done on the air raises its temperature.
+P8.1|A1|F ∝ 1/r²: half the distance gives 2² = 4 times the force.
+P8.2|A1|F(vacuum) = εᵣ × F(medium) = 4 × 5 = 20 N.
+P8.3|C2|E = σ/2ε₀ has no distance in it: the field of an infinite sheet is uniform.
+P8.4|R1|q = q₀(1 − e⁻¹) = 0.632 q₀. While discharging, 36.8% is left after one time constant.
+P8.5|C2|Potentials +kq/r and −kq/r cancel, but both fields point from + to −, so they add.
+P8.6|A1|W = qV = 1.6 × 10⁻¹⁹ × 100 = 1.6 × 10⁻¹⁷ J, or 100 eV.
+P8.7|C1|N/C = N m ÷ (C m) = J ÷ (C m) = V/m. Both units are used for electric field.
+P8.8|A1|The product of the charges is 4 times and r² is 4 times, so the force is the same.
+P8.9|A1|1/C = 1/3 + 1/6 = 3/6, so C = 2 µF. In series the result is smaller than the smallest one.
+P8.10|A1|W = q(V₁ − V₂) = 2 × (12 − 5) = 14 J.
+P8.11|C1|Ω × F = (V/A) × (C/V) = C/A = second. RC is the time constant.
+P8.12|C2|The charge cannot leave, C rises, and V = Q/C, so the voltage falls.
+P8.13|A2|E = V/r for a point charge: 60 ÷ 3 = 20 V/m.
+P8.14|C1|All the charge sits on the outer surface, so by Gauss’s law there is no field inside. The potential inside is the same as at the surface.
+P8.15|A1|n = Q/e = 1 ÷ (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ electrons.
+P9.1|A2|The volume is fixed, so twice the length means half the area. R = ρL/A becomes 2 ÷ ½ = 4 times.
+P9.2|A2|I = 6 ÷ (11 + 1) = 0.5 A. V = E − Ir = 6 − 0.5 = 5.5 V.
+P9.3|R1|The power in the load is greatest when its resistance equals the internal resistance, though half the energy is then lost in the cell.
+P9.4|C1|Heat frees more electrons and holes, so the current passes more easily. In metals resistance rises with heat.
+P9.5|A1|I = Q/t = 120 C ÷ 60 s = 2 A.
+P9.6|A1|For n equal resistors in parallel R/n = 6 ÷ 3 = 2 Ω.
+P9.7|R1|Resistance changes with temperature, so V ∝ I only when temperature and the physical state stay the same.
+P9.8|A3|=
+P9.9|A1|With no outer resistance I = E/r = 2 ÷ 0.5 = 4 A.
+P9.10|R1|Resistivity is the resistance of a 1 m cube of the material. Length and area change the resistance, not the resistivity.
+P9.11|A1|Energy = 0.060 kW × 5 h = 0.3 kWh (0.3 unit).
+P9.12|A2|Each half has 4 Ω. Two of 4 Ω in parallel give 2 Ω, a quarter of the first value.
+P9.13|C2|The charger pushes current in against the emf, so V = E + Ir. When the cell gives current, V = E − Ir.
+P9.14|R1|The charge that enters a junction each second must leave it. The second rule (loops) is conservation of energy.
+P10.1|A1|F = qvB sin0° = 0, so nothing bends its path.
+P10.2|C2|T = 2πm/qB has no speed in it: a faster particle runs on a larger circle in the same time. The cyclotron uses this.
+P10.3|R1|B = Φ/A, so tesla = weber per square metre = N A⁻¹ m⁻¹. It equals 10⁴ gauss.
+P10.4|C1|Work = F·d, and the force is always at 90° to the motion. It changes the direction, not the speed.
+P10.5|A2|If the plane is parallel to the field, no lines pass through the coil: Φ = BA cos90° = 0.
+P10.6|A1|r = mv/qB. The charges are equal, and the proton is 1836 times heavier, so its circle is larger.
+P10.7|A2|r ∝ m/q: proton 1/1 and alpha 4/2 = 2, so the ratio is 1 : 2.
+P10.8|A1|Electric and magnetic forces balance: v = E/B = 6000 ÷ 0.02 = 3 × 10⁵ m/s.
+P10.9|C1|The low resistance (shunt) takes most of the current past the coil. For a voltmeter a high resistance is put in series.
+P10.10|R1|Each wire lies in the field of the other. Currents in the same direction attract and in opposite directions repel.
+P10.11|C2|The part of the velocity along B carries the particle forward, and the part across B turns it in a circle: together a helix.
+P10.12|A1|F = qvB sinθ, and with v = 0 the force is zero.
+P11.1|C1|If the induced current helped the change, energy would come from nothing. It opposes it, so work must be done.
+P11.2|A1|ε = NΔΦ/Δt = 100 × 0.02 ÷ 0.1 = 20 V.
+P11.3|A1|Vs = Vp × Ns/Np = 220 × 1000/200 = 1100 V (step-up).
+P11.4|R1|Thin insulated sheets break up the paths of eddy currents. Soft iron is used to cut hysteresis loss.
+P11.5|C1|A transformer works only with changing flux. Steady DC makes a steady flux, so nothing is induced, and the primary may burn.
+P11.6|C1|P = VI, so a high voltage needs a small current, and the loss I²R becomes much smaller.
+P11.7|C2|The falling magnet changes the flux in the copper, and the eddy currents make a field that pulls it back (Lenz’s law).
+P11.8|A2|VpIp = VsIs: 220 × Ip = 22 × 5, so Ip = 0.5 A.
+P11.9|C2|When the plane is parallel to B its sides cut the field lines at the greatest rate, though the flux at that moment is zero.
+P11.10|A1|ε = LΔI/Δt: 20 = L × 4 ÷ 0.1 = 40L, so L = 0.5 H.
+P11.11|A2|The current falls to 1/5, and the loss I²R falls to (1/5)² = 1/25.
+P11.12|C1|ε = ΔΦ/Δt, so Wb/s is the unit of emf, the volt.
+P12.1|R1|A capacitor must be charged before its voltage can build up, so the current comes first by a quarter cycle.
+P12.2|A1|V₀ = √2 × Vrms = 1.414 × 220 = 311 V.
+P12.3|C1|XL = 2πfL is proportional to frequency. For a capacitor it is the opposite.
+P12.4|C2|An inductor stores energy in one quarter-cycle and gives it back in the next. P = VI cos90° = 0.
+P12.5|R1|Gamma rays have the highest frequency and so the shortest wavelength, below about 10⁻¹¹ m.
+P12.6|C1|XL and XC are equal and cancel, so Z = R, its smallest value, and the current is greatest.
+P12.7|A1|Compare with V = V₀ sin 2πft: 2πf = 200π, so f = 100 Hz.
+P12.8|C2|Xc = 1/2πfC falls as f rises, so more current flows and the lamp gets brighter.
+P12.9|A2|Z = √(8² + 6²) = 10 Ω. cosθ = R/Z = 8/10 = 0.8.
+P12.10|C2|The core increases L, so XL = 2πfL rises, the current falls and the lamp gets dimmer.
+P12.11|R1|Only an accelerating (for example, oscillating) charge sends out waves. A steady one has only a steady field.
+P12.12|R1|All electromagnetic waves move at 3 × 10⁸ m/s in vacuum. They differ only in frequency and wavelength.
+P13.1|C1|The battery pulls holes and electrons away from the junction, so the layer without carriers becomes wider.
+P13.2|R1|Silicon needs about 0.7 V and germanium 0.3 V before the current rises.
+P13.3|R1|Two opposite diodes conduct in one half-cycle and the other two in the next.
+P13.4|A1|Both halves of each cycle give a pulse, so there are 2 × 50 = 100 pulses a second.
+P13.5|C1|Boron has three outer electrons, one fewer than silicon, and so leaves holes: p-type. Phosphorus (five) gives n-type.
+P13.6|R1|Rectification changes AC into DC with diodes. An inverter does the opposite, and a transformer changes voltage.
+P13.7|C2|The impurity atoms bring extra electrons but also an equal number of extra protons, so the whole crystal is neutral.
+P13.8|C2|Electrons from the n side have crossed over, leaving fixed positive donor ions. The p side holds negative ions.
+P13.9|R1|A Zener diode works in reverse breakdown, where its voltage stays the same while the current changes.
+P13.10|A1|β = IC/IB = 5 × 10⁻³ ÷ 50 × 10⁻⁶ = 100.
+P13.11|A2|Average of a half-wave = V₀/π = 10 ÷ 3.14 = 3.2 V. For full-wave it is 2V₀/π = 6.4 V.
+P13.12|C1|More covalent bonds break as it gets warmer, giving more electrons and holes to carry current.
+P14.1|A1|E = hc/λ = 1240 eV nm ÷ 620 nm = 2 eV.
+P14.2|C1|More intensity means more photons, and each can free one electron. The energy of each electron depends only on frequency.
+P14.3|C2|KEmax = hf − Φ is a straight line of the form y = mx + c, so its slope is h and its intercept −Φ.
+P14.4|R1|A photon always moves at the speed of light and has no rest mass. It does have momentum, h/λ.
+P14.5|A1|KEmax = 5 − 2 = 3 eV, so 3 V is needed to stop the electrons.
+P14.6|A2|An electron and a positron are made, each of 0.51 MeV: 2 × 0.51 = 1.02 MeV.
+P14.7|A1|λ₀ = hc/Φ = 1240 ÷ 3.1 = 400 nm. Longer waves free no electrons.
+P14.8|A2|KEmax = h(2f₀) − hf₀ = hf₀.
+P14.9|C2|Farther away there are fewer photons (one quarter), but each has the same energy, so the maximum KE is the same.
+P14.10|R1|From E = hf and p = E/c, p = h/λ. De Broglie used the same relation for matter.
+P14.11|A1|Stefan’s law: E ∝ T⁴, so 2⁴ = 16 times.
+P15.1|A2|Number of lines = n(n − 1)/2 = 4 × 3 ÷ 2 = 6.
+P15.2|R1|Lyman jumps end at n = 1 and release most energy, so they are ultraviolet. Balmer is visible and the rest infrared.
+P15.3|A1|E₂ − E₁ = −3.4 − (−13.6) = 10.2 eV.
+P15.4|C1|In a thin gas the atoms are independent and give sharp lines. Hot solids give a continuous spectrum and molecules bands.
+P15.5|C1|The cooler gas round the Sun takes out its own wavelengths from the white light, leaving Fraunhofer lines.
+P15.6|A2|1/λ = R(1/1² − 1/n²) is greatest at n = ∞, giving 1/λ = R, so λ = 1/R = 91 nm.
+P15.7|A1|−13.6 + 10.2 = −3.4 eV, which is the level n = 2.
+P15.8|A1|E₂ = −13.6 ÷ 2² = −3.4 eV, so 3.4 eV sets the electron free.
+P15.9|C2|KE = −(total energy) = +13.6 eV, and PE = −27.2 eV. Kinetic energy can never be negative.
+P15.10|C1|The smallest jump, n = 3 to 2, gives the longest wave: 656 nm, red.
+P15.11|A1|Bohr: mvr = nh/2π, so for n = 3 it is 3h/2π.
+P15.12|C1|The levels depend on the number of protons and electrons, so each element has its own set of lines, like a fingerprint.
+P16.1|A1|20 ÷ 5 = 4 half-lives: (½)⁴ = 1/16.
+P16.2|C1|A neutron changes into a proton and an electron. The electron leaves as β⁻, Z rises by 1 and A stays the same.
+P16.3|A1|λ = 0.693 ÷ T½ = 0.693 ÷ 10 = 0.0693 s⁻¹.
+P16.4|C1|Each nucleus has a fixed chance to decay in a given time, but nobody can say which one is next.
+P16.5|C1|Alpha has a charge of 2+, is heavy and slow, and knocks out many electrons. For the same reason it is stopped by paper.
+P16.6|R1|The thyroid collects iodine, so I-131 reaches it and destroys the overactive cells from inside.
+P16.7|A1|An alpha particle takes away A = 4 and Z = 2: 238 − 4 = 234 and 92 − 2 = 90 (thorium).
+P16.8|R1|Gray is absorbed dose: 1 joule per kilogram = 100 rad. One decay per second is a becquerel.
+P16.9|A2|640 → 320 → 160 → 80 is three half-lives in 24 days, so 8 days each.
+P16.10|A3|=
+P16.11|R1|Cadmium and boron swallow neutrons and slow the chain reaction. Graphite and heavy water are moderators, and uranium is fuel.
+P16.12|A2|16 days = 2 half-lives, so 25% is left and 75% has decayed. The question asks for the part that has decayed.
+P16.13|C2|=
+P16.14|R2|Iron has about 8.8 MeV per nucleon, the top of the curve. Lighter nuclei gain by fusion and heavier ones by fission.
+P16.15|C1|β⁻ raises Z from 6 to 7 and leaves A at 14, so carbon-14 becomes nitrogen-14.

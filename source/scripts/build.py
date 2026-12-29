@@ -1078,12 +1078,15 @@ if GRE:
 _MD_F = os.path.join(os.path.dirname(SRC_JSON), 'mdcat.json')
 MDCAT = json.load(open(_MD_F, encoding='utf-8')) if os.path.exists(_MD_F) else None
 if MDCAT:
-    for _ms in MDCAT:
+    import mdcat_more   # academic audit of 29 Dec 2026: explanations, tags, new questions, NUMS subject
+    MDCAT_NUMS = mdcat_more.units(MDCAT)
+    for _ms in MDCAT + [MDCAT_NUMS]:
+        _nu = _ms['name'] == mdcat_more.NUMS
         _mn = 'MDCAT ' + _ms['name']
         data.append({'name': _mn, 'mdcat': _ms['name'], 'topics': [{'name': u['name'], 'qs': u['qs'], 'num': u['num'], 'outcomes': u['outcomes'],
-                     'notice': f'Practice questions on MDCAT {_ms["name"]}, unit {u["num"]}, written for the PMDC syllabus, each with an explanation. They are not past-paper questions: those are in the MDCAT past papers section.'} for u in _ms['units']],
-                     'notes_intro': f'MDCAT {_ms["name"]} notes on the PMDC syllabus. Start with the simple explanation, learn the difficult words with their Urdu meanings, read the detailed notes, then test yourself.'})
-        for u in _ms['units']: NOTES[f"{_mn}|{u['name']}"] = {'title': u['name'], 'html': u['notes'].replace('@UP@', '../../')}
+                     'notice': ('Practice for the NUMS MDCAT, written by Justujuu for the 2026 NUMS syllabus. These questions are not in our PMDC units or mock tests, and they are not past-paper questions.' if _nu else f'Practice questions on MDCAT {_ms["name"]}, unit {u["num"]}, written for the PMDC syllabus, each with an explanation. They are not past-paper questions: those are in the MDCAT past papers section.')} for u in _ms['units']],
+                     'notes_intro': 'Notes for the NUMS MDCAT on points that the PMDC curriculum does not name. Start with the simple explanation, learn the difficult words with their Urdu meanings, then read the detailed notes.' if _nu else f'MDCAT {_ms["name"]} notes on the PMDC syllabus. Start with the simple explanation, learn the difficult words with their Urdu meanings, read the detailed notes, then test yourself.'})
+        for u in [x for x in _ms['units'] if x['notes']]: NOTES[f"{_mn}|{u['name']}"] = {'title': u['name'], 'html': u['notes'].replace('@UP@', '../../')}
 def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
     if sj.get('mart'): return (up + 'pms-mental-ability.html', 'PMS Paper II: Mental Ability', 'pms')
     if sj.get('gre'): return (up + 'gre.html', 'GRE', 'gre')
@@ -1619,15 +1622,17 @@ LVNAME = {1: 'Basic', 2: 'Intermediate', 3: 'Advanced'}
 def lvchip(q):
     """Estimated difficulty chip shown after the question (bank_audit.level)."""
     lv = q.get('lv')
-    return f'<span class="lv lv{lv}" title="Estimated level">{LVNAME[lv]}</span>' if lv else ''
+    ty = q.get('ty')
+    return (f'<span class="lv lvt" title="Kind of question">{_TYNAME[ty]}</span>' if ty else '') + (f'<span class="lv lv{lv}" title="Estimated level">{LVNAME[lv]}</span>' if lv else '')
+_TYNAME = {'R': 'Recall', 'C': 'Concept', 'A': 'Application'}
 def lvattr(q):
-    return f' data-lv="{q["lv"]}"' if q.get('lv') else ''
+    return (f' data-lv="{q["lv"]}"' if q.get('lv') else '') + (f' data-ty="{q["ty"]}"' if q.get('ty') else '')
 # ---------- Sources and review line on every topic and notes page (owner, 24 Dec 2026, item 8) ----------
 # "Last updated" is the day the page's questions or notes last changed: source/data/content_dates.json keeps a fingerprint of
 # each topic and the day it changed (updated by every build; commit it with the rest). REVIEWED records the day a subject's
 # answer keys and dated facts were last checked against sources (the dates logged in CLAUDE.md); subjects not listed say nothing.
 REVIEWED = {
- 'GRE Practice': '28 December 2026', 
+ 'GRE Practice': '28 December 2026', **{'MDCAT ' + x: '29 December 2026' for x in ('Biology', 'Chemistry', 'Physics', 'English', 'Logical Reasoning', 'NUMS Extra')},
  'Political Science': '10 December 2026', 'International Relations': '11 December 2026', 'English Precis and Composition': '11 December 2026',
  'Ethics for Non-Muslim Candidates': '11 December 2026', 'International Affairs for PMS': '11 December 2026', 'Pakistan Studies II': '10 December 2026',
  'Islamic Studies for CSS and PMS': '10 December 2026', 'Islamic Studies for CSS': '14 December 2026', 'General Science and Ability for CSS': '10 December 2026',
@@ -2791,6 +2796,7 @@ if ELA:
 
 if MDCAT:   # MDCAT mocks: a new paper every time, from the unit questions (every one with an explanation)
     def _mk(sub, a=1, b=99): return [('MDCAT ' + sub, u['name']) for x in MDCAT if x['name'] == sub for u in x['units'] if a <= u['num'] <= b]
+    def _nx(a, b): return [('MDCAT ' + MDCAT_NUMS['name'], u['name']) for u in MDCAT_NUMS['units'] if a <= u['num'] <= b]
     EXAMS.append({'slug': 'mdcat-mock-test', 'short': 'MDCAT', 'org': 'PMDC', 'title': 'MDCAT Full Mock Test', 'badge': 'MDCAT 2027: date awaited', 'closing': '', 'site': 'pmdc.pk',
       'intro': 'A full MDCAT in the official pattern: 180 MCQs in 3 hours, with Biology 81, Chemistry 45, Physics 36, English 9 and Logical Reasoning 9. Every start gives you a new paper, every answer has an explanation, and the report shows which units to study next.',
       'facts': [('Questions', '180 MCQs, one mark each'), ('Time', '3 hours'), ('Biology', '81 (45%)'), ('Chemistry', '45 (25%)'), ('Physics', '36 (20%)'), ('English and Logical Reasoning', '9 each (5% each)'), ('Negative marking', 'None'), ('To pass', '55% for MBBS (99 marks), 50% for BDS (90 marks)')],
@@ -2804,8 +2810,8 @@ if MDCAT:   # MDCAT mocks: a new paper every time, from the unit questions (ever
       'facts': [('Paper I', '150 MCQs in 2 hours 45 minutes'), ('Biology', '55'), ('Chemistry', '40'), ('Physics', '40'), ('English', '15'), ('Paper II', '50 psychological questions in 15 minutes (not in this mock)'), ('Negative marking', 'None'), ('To pass', '55% for MBBS, 50% for BDS')],
       'source': 'National University of Medical Sciences, MDCAT 2026 information (numspak.edu.pk).', 'extra': '', 'full': 150, 'mins': 165, 'pass': 55,
       'pnote': 'Paper I of the NUMS MDCAT: 150 MCQs in 165 minutes, with no negative marking. Shorter tests keep the same balance.',
-      'areas': [('Biology', 55, _mk('Biology'), []), ('Chemistry', 40, _mk('Chemistry'), []), ('Physics', 40, _mk('Physics'), []), ('English', 15, _mk('English'), [])],
-      'note': 'Section weights are those NUMS gave for 2026. Confirm the next pattern on numspak.edu.pk.'})
+      'areas': [('Biology', 55, _nx(1, 6) + _mk('Biology', 1, 14), []), ('Chemistry', 40, _nx(7, 7) + _mk('Chemistry', 1, 19), []), ('Physics', 40, _nx(8, 8) + [x for x in _mk('Physics') if x[1] not in ('Vectors and equilibrium', 'Fluid dynamics', 'Alternating current')], []), ('English', 15, _nx(9, 9) + _mk('English'), [])],
+      'note': 'This mock mixes questions written only for NUMS with questions from the units that NUMS shares with PMDC. Units that NUMS leaves out (homeostasis, biotechnology, industrial chemistry, vectors, fluids and alternating current) are not used. For a paper with no PMDC question at all, take the NUMS practice paper in the NUMS section. Section weights are those NUMS gave for 2026. Confirm the next pattern on numspak.edu.pk.'})
 # (GRE audit, 28 Dec 2026: the mixed 54-question 'GRE practice test' is replaced by the GRE simulator, gre/simulator.html)
 
 for ex in EXAMS:   # the economy statistics page, highlighted on the economy exam pages
@@ -2912,7 +2918,8 @@ def _etc_phases(test, first=0, extra_first=()):
 ETC_NOTE = 'Dates from ETC’s Test Calendar January–December 2027; ETC says they may be revised, so check etc.hec.gov.pk and hec.gov.pk.'
 UPCOMING = [
  {'org': 'PMDC', 'cat': 'mdcat', 'title': 'MDCAT 2027', 'sub': 'Entry test for MBBS and BDS, all Pakistan',
-  'phases': [('2026-12-31', 'Admissions 2026-27: public medical colleges close on 31 December 2026'), ('2027-01-31', 'Admissions 2026-27: private medical colleges close on 31 January 2027'),
+  'phases': [('2027-01-15', 'Admissions 2026-27: public medical colleges must finish by 15 January 2027 (extended)'), ('2027-02-28', 'Admissions 2026-27: private medical colleges must finish by 28 February 2027 (extended)'),
+             ('2027-03-02', 'Admissions 2026-27: public dental colleges must finish by 2 March 2027 (extended)'), ('2027-03-31', 'Admissions 2026-27: private dental colleges must finish by 31 March 2027 (extended)'),
              ('2027-12-31', 'MDCAT 2027: date to be announced by PMDC')],
   'links': [('mdcat.html', 'Start preparing'), ('mdcat/past-papers.html', 'Past papers'), ('exams/mdcat-mock-test.html', 'Mock test')]},
  {'org': 'HEC (ETC)', 'title': 'HAT: Higher Education Aptitude Test', 'sub': 'For MS/MPhil and PhD admission and HEC scholarships · 100 MCQs, 120 minutes · five tests in 2027',

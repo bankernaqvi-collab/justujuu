@@ -1,0 +1,103 @@
+1¦R1¦The oxygen given out in photosynthesis comes from¦water¦carbon dioxide¦glucose¦chlorophyll¦Water is split by light in photosystem II. Work with the heavy isotope of oxygen confirmed this.
+1¦R1¦The light-dependent reactions take place in the¦thylakoid membranes¦stroma¦cytosol¦mitochondrial matrix¦The pigments, electron carriers and ATP synthase sit in the thylakoid membrane.
+1¦R1¦The Calvin cycle takes place in the¦stroma¦thylakoid space¦outer membrane¦nucleus¦The stroma holds Rubisco and the other enzymes of sugar making.
+1¦R1¦The metal at the centre of the chlorophyll molecule is¦magnesium¦iron¦copper¦zinc¦Mg sits in the porphyrin ring. In haemoglobin a similar ring holds iron.
+1¦R1¦Which enzyme joins carbon dioxide to RuBP?¦Rubisco¦Catalase¦Amylase¦Hexokinase¦Rubisco is short for ribulose bisphosphate carboxylase-oxygenase, the most abundant enzyme on Earth.
+1¦R2¦The first stable product of the Calvin cycle has¦three carbon atoms¦six carbon atoms¦five carbon atoms¦two carbon atoms¦It is 3-phosphoglycerate (3-PGA). Plants that begin in this way are called C₃ plants.
+1¦R2¦The reaction centre of photosystem I is¦P700¦P680¦P450¦P600¦P700 absorbs best at 700 nm. Photosystem II has P680.
+1¦R1¦The products of the light reactions used by the Calvin cycle are¦ATP and NADPH¦ADP and NADP⁺¦oxygen and water¦glucose and oxygen¦ATP gives energy and NADPH gives hydrogen to change 3-PGA into sugar.
+1¦R1¦Which colour of light is absorbed least by chlorophyll?¦Green¦Red¦Blue¦Violet¦Green light is mostly reflected or passed through, so leaves look green.
+1¦R2¦The final electron acceptor of the non-cyclic light reactions is¦NADP⁺¦oxygen¦carbon dioxide¦FAD¦Ferredoxin passes the electrons to NADP⁺, which becomes NADPH.
+1¦R2¦Cyclic photophosphorylation produces¦ATP only¦ATP and NADPH¦NADPH and oxygen¦oxygen only¦The electrons of P700 come back to the chain, so water is not split and NADP⁺ is not reduced.
+1¦R1¦Carbon dioxide enters a leaf mainly through the¦stomata¦cuticle¦veins¦root hairs¦Stomata are small pores, mostly on the lower surface, opened and closed by guard cells.
+1¦R2¦The five-carbon acceptor of carbon dioxide in the Calvin cycle is¦RuBP¦G3P¦3-PGA¦PEP¦RuBP is rebuilt at the end of each turn so that the cycle can go on.
+1¦R1¦Stacks of thylakoids are called¦grana¦cristae¦stroma¦cisternae¦The single is granum. The grana are joined by stroma lamellae.
+1¦A2¦How many molecules of carbon dioxide are fixed to make one molecule of glucose?¦6¦3¦12¦1¦Glucose has six carbons, and each comes from one CO₂.
+1¦A2¦How many NADPH are used in the Calvin cycle for one molecule of glucose?¦12¦6¦18¦2¦Two for each CO₂: 6 × 2 = 12. ATP is three for each, 18.
+1¦A2¦A plant is kept in bright light, but the carbon dioxide is removed. What happens soon?¦Sugar making stops¦Oxygen is taken from CO₂¦More glucose is made¦Chlorophyll turns red¦Without CO₂ nothing can join RuBP, so the Calvin cycle stops, and then NADPH piles up and the light reactions slow down too.
+1¦A2¦A leaf gives out no oxygen and takes in no CO₂ overall in dim light. The leaf is¦at its compensation point¦dead¦without chlorophyll¦in complete darkness¦Photosynthesis and respiration run at equal rates and hide each other.
+1¦C2¦The Calvin cycle stops soon after the light is turned off because¦ATP and NADPH run out¦Rubisco is destroyed¦CO₂ leaves the leaf¦water stops moving¦Its enzymes do not need light themselves, but it depends on the products of the light reactions.
+1¦C2¦The action spectrum differs a little from the absorption spectrum of chlorophyll a because¦other pigments also pass on energy¦chlorophyll a absorbs only green¦light has no effect on enzymes¦leaves absorb no blue light¦Chlorophyll b and carotenoids catch other colours and hand the energy to chlorophyll a.
+1¦R1¦Splitting of water by light is called¦photolysis¦hydrolysis¦glycolysis¦plasmolysis¦It gives electrons, H⁺ ions and oxygen.
+1¦R2¦The path of carbon in photosynthesis was worked out with radioactive carbon by¦Melvin Calvin¦Hans Krebs¦Van Niel¦Robert Hooke¦He used ¹⁴C in green algae and received the Nobel Prize for Chemistry in 1961.
+2¦R1¦Which plant catches insects with a jug-shaped leaf?¦Pitcher plant¦Venus flytrap¦Sundew¦Dodder¦The insect slips from the rim into the fluid and is digested. Dodder is a parasite on other plants.
+2¦R1¦The sundew catches insects by¦sticky drops on its hairs¦a snapping leaf¦a jug full of water¦poisonous spines¦The drops shine like dew. The hairs then bend over the insect.
+2¦R1¦Carnivorous plants take from insects mainly¦nitrogen¦oxygen¦starch¦water¦They live in soils poor in nitrogen. They make their own sugar by photosynthesis.
+2¦R1¦Water moves up a tall tree mainly by¦transpiration pull¦root pressure¦pumping by phloem¦gravity¦Evaporation from the leaves pulls the water column. Root pressure is much too weak for tall trees.
+2¦R1¦Xylem vessels are cells that are¦dead and lignified¦living and thin-walled¦full of cytoplasm¦without any wall¦They lose their contents and end walls and so form open tubes.
+2¦R1¦Food is transported in a plant through the¦phloem¦xylem¦cortex¦pith¦Sucrose is the main sugar carried, from source to sink.
+2¦R2¦The Casparian strip is found in the¦endodermis¦epidermis¦xylem¦cuticle¦This waxy band blocks the wall route, so water and minerals must cross a living membrane.
+2¦R2¦Movement of water through cell walls without entering the cells is the¦apoplast route¦symplast route¦vacuolar route¦phloem route¦Symplast means through the cytoplasm from cell to cell by plasmodesmata.
+2¦R1¦The cells that help sieve tubes to stay alive are¦companion cells¦guard cells¦root hairs¦tracheids¦Sieve tubes lose their nucleus. The companion cell beside them controls their work and loads sugar.
+2¦R1¦Water molecules hold on to each other in the xylem by¦cohesion¦adhesion¦diffusion¦friction¦Hydrogen bonds between water molecules cause cohesion. Adhesion is the attraction to the wall.
+2¦R1¦The pressure needed to stop the entry of water by osmosis is¦osmotic pressure¦atmospheric pressure¦vapour pressure¦root pressure¦The more concentrated the solution, the higher its osmotic pressure.
+2¦R2¦Loss of water as drops from the edges of leaves is¦guttation¦transpiration¦translocation¦imbibition¦It is caused by root pressure when the air is moist, usually at night.
+2¦R2¦The pressure-flow theory of phloem transport was given by¦Münch¦Dixon¦Calvin¦Went¦Ernst Münch proposed it in 1930. Dixon explained the rise of water.
+2¦R1¦The water potential of pure water at atmospheric pressure is¦zero¦always negative¦one¦highly positive¦Dissolved substances make it negative, so water flows from pure water into a solution.
+2¦C2¦Minerals can enter root cells even when their concentration in the soil is lower, because of¦active transport¦simple diffusion¦osmosis¦transpiration¦Carrier proteins use ATP to move ions against the gradient.
+2¦A2¦A potato strip becomes soft and shorter in a solution. The solution is¦hypertonic¦hypotonic¦isotonic¦pure water¦Water left the cells, so the solution outside is more concentrated than the cell sap.
+2¦A2¦A ring of bark with phloem is removed from a stem. After some weeks the stem swells above the ring because¦sugar from the leaves collects there¦water rises faster¦xylem was removed¦the roots send more sugar¦Sugar coming down cannot pass the gap. The leaves stay fresh, since the xylem is unharmed.
+2¦A2¦Which condition makes transpiration fastest?¦Hot, dry and windy air¦Cool and moist air¦A dark and still night¦Rain¦Heat gives water energy to evaporate, and wind carries the moist air away.
+2¦A2¦The osmotic pressure of a 0.2 M sugar solution at 300 K is about (R = 0.082 dm³ atm K⁻¹ mol⁻¹)¦4.9 atm¦2.5 atm¦24.6 atm¦0.49 atm¦π = MRT = 0.2 × 0.082 × 300 = 4.92 atm.
+2¦C2¦Stomata open when guard cells¦take in K⁺ and water¦lose K⁺ and water¦become plasmolysed¦die¦K⁺ lowers the water potential, water enters, the cells become turgid and bend apart.
+3¦R1¦Bacteria that are round in shape are called¦cocci¦bacilli¦spirilla¦vibrios¦Bacilli are rods and spirilla are spirals.
+3¦R1¦Bacteria in a bunch like grapes are¦staphylococci¦streptococci¦diplococci¦sarcinae¦Streptococci form chains, because they divide in one plane only.
+3¦R1¦Ribosomes of bacteria are of the type¦70S¦80S¦60S¦40S¦They are made of 50S and 30S subunits. Some antibiotics attack them without harming our 80S ribosomes.
+3¦R1¦Gram-positive bacteria appear after staining¦purple¦pink¦green¦colourless¦Their thick peptidoglycan holds the crystal violet–iodine complex.
+3¦R1¦A bacterium with flagella all over its surface is¦peritrichous¦monotrichous¦lophotrichous¦atrichous¦Monotrichous has one flagellum, lophotrichous a tuft at one end, and atrichous none.
+3¦R1¦Bacteria usually multiply by¦binary fission¦meiosis¦spores with two parents¦budding only¦The DNA is copied and the cell divides into two equal cells.
+3¦R2¦Which genus of bacteria has no cell wall?¦Mycoplasma¦Streptococcus¦Escherichia¦Bacillus¦Without a wall it has no fixed shape, and penicillin cannot act on it.
+3¦R1¦Resistant bodies formed by Bacillus and Clostridium in bad conditions are¦endospores¦gametes¦pili¦mesosomes¦They have a thick coat and little water and may survive boiling for some time.
+3¦R2¦The phase of bacterial growth in which cells divide fastest is the¦log phase¦lag phase¦stationary phase¦death phase¦Food is plentiful and wastes are few, so numbers double regularly.
+3¦R1¦Tuberculosis is caused by¦Mycobacterium tuberculosis¦Vibrio cholerae¦Salmonella Typhi¦Clostridium tetani¦It usually attacks the lungs. The other three cause cholera, typhoid and tetanus.
+3¦R2¦An autoclave sterilises instruments with¦steam at 121 °C under pressure¦dry air at 60 °C¦ultraviolet light¦alcohol vapour¦About 15 minutes at this temperature kills even endospores.
+3¦R1¦A chemical used on living skin to stop microbes is¦an antiseptic¦a disinfectant¦an antibiotic¦a vaccine¦Disinfectants are stronger and are used on floors and instruments.
+3¦R2¦The bacterial capsule increases the power to cause disease because it¦protects from phagocytes¦digests DNA¦makes ATP¦carries plasmids¦White cells cannot easily hold a slippery capsule. Smooth pneumococci have it and rough ones do not.
+3¦R1¦A small extra ring of DNA in bacteria is a¦plasmid¦nucleoid¦mesosome¦ribosome¦It often carries genes of drug resistance and can pass from one cell to another.
+3¦R2¦Rhizobium bacteria living in the roots of peas¦fix nitrogen¦cause wilting¦make chlorophyll¦destroy the root¦They change N₂ of the air into ammonia, and the plant gives them sugar.
+3¦A2¦A bacterium divides every 20 minutes. Starting with one, how many are there after 2 hours?¦64¦32¦12¦128¦2 hours = 6 divisions, and 2⁶ = 64.
+3¦C2¦A patient stops an antibiotic as soon as he feels better. The danger is that¦the more resistant bacteria survive and multiply¦the antibiotic becomes a poison¦the bacteria turn into viruses¦immunity is lost for ever¦The weak ones die first. The survivors are the hardest to kill, and their offspring are too.
+3¦C2¦Penicillin harms bacteria and not human cells because human cells¦have no peptidoglycan wall¦have no membrane¦have thicker walls¦do not divide¦The drug blocks an enzyme of wall making, which we do not possess.
+3¦R1¦Milk is made safer by heating it for a short time and cooling it quickly. This is¦pasteurisation¦sterilisation¦fermentation¦filtration¦It kills the germs of tuberculosis and typhoid but not every microbe, so milk must still be kept cold.
+4¦R1¦Animals obtain their food as¦heterotrophs¦autotrophs¦producers¦chemosynthesisers¦They eat other organisms, since they have no chlorophyll.
+4¦R1¦Which feature is absent in animal cells?¦Cell wall¦Cell membrane¦Nucleus¦Mitochondria¦No animal cell has a wall, which allows movement and phagocytosis.
+4¦R1¦The largest phylum of animals is¦Arthropoda¦Mollusca¦Annelida¦Chordata¦Most known animal species are arthropods, and most of these are insects.
+4¦R1¦Stinging cells are a feature of¦Cnidaria¦Porifera¦Annelida¦Mollusca¦Cnidocytes hold a coiled thread that shoots out and paralyses the prey.
+4¦R1¦Animals without true tissues belong to¦Porifera¦Cnidaria¦Nematoda¦Echinodermata¦Sponges are loose groups of cells, so they are called Parazoa.
+4¦R1¦The earthworm belongs to the phylum¦Annelida¦Nematoda¦Platyhelminthes¦Arthropoda¦Its body is divided into rings (segments) and it has a true coelom.
+4¦R2¦Animals with two germ layers in the embryo are¦cnidarians¦flatworms¦annelids¦chordates¦They are diploblastic: ectoderm and endoderm with jelly in between.
+4¦R2¦Flatworms are acoelomate, which means that they have¦no body cavity¦no mouth¦no nerves¦a true coelom¦The space between gut and body wall is filled with loose tissue.
+4¦R1¦Tube feet are found in¦starfish¦jellyfish¦snails¦earthworms¦They are part of the water vascular system of echinoderms.
+4¦R1¦Animals with hair and milk glands are¦mammals¦birds¦reptiles¦amphibians¦Feathers mark birds, dry scales reptiles, and a moist skin amphibians.
+4¦R1¦The heart of an amphibian has¦three chambers¦two chambers¦four chambers¦one chamber¦Two atria and one ventricle. Fishes have two chambers, birds and mammals four.
+4¦R2¦In deuterostomes the first opening of the embryo becomes the¦anus¦mouth¦gill¦heart¦Echinoderms and chordates are deuterostomes. In protostomes it becomes the mouth.
+4¦R1¦The supporting rod found in all chordates at some stage is the¦notochord¦sternum¦femur¦exoskeleton¦In vertebrates it is replaced by the vertebral column.
+4¦R2¦The skeleton of insects is made of¦chitin¦bone¦cartilage¦cellulose¦It lies outside the body and must be shed when the insect grows.
+4¦R1¦An animal that can be cut into two equal halves in only one way has¦bilateral symmetry¦radial symmetry¦no symmetry¦spherical symmetry¦It has a left and a right side and usually a head. A jellyfish has radial symmetry.
+4¦A2¦An animal has jointed legs, a hard outer skeleton and eight legs. It is most likely¦a spider¦an insect¦a crab¦a snail¦Jointed legs show an arthropod. Eight legs belong to arachnids; insects have six.
+4¦A2¦A sea animal breathes with lungs, is warm-blooded and feeds its young on milk. It is a¦mammal¦fish¦reptile¦amphibian¦These are marks of mammals such as whales and dolphins, whatever the shape of the body.
+4¦C2¦Adult starfish look radial but are placed among Bilateria because¦their larvae are bilateral¦they have a backbone¦they have jointed legs¦their cells have walls¦The early stages show their true relationship. The radial form comes later, with their slow life.
+4¦R1¦The carbohydrate stored by animals is¦glycogen¦starch¦cellulose¦sucrose¦It is kept in the liver and muscles. Plants store starch.
+4¦R2¦Which group has a pseudocoelom?¦Nematoda¦Annelida¦Mollusca¦Porifera¦The cavity of roundworms is not fully lined by mesoderm.
+4¦R1¦The octopus is a member of¦Mollusca¦Cnidaria¦Arthropoda¦Chordata¦It is a cephalopod: its foot is divided into arms, and it has no outer shell.
+4¦R2¦The hollow ball of cells formed early in the development of an animal is the¦blastula¦gastrula¦zygote¦larva¦It folds inwards and becomes the gastrula, in which the germ layers appear.
+5¦R1¦Who showed in 1892 that the agent of tobacco mosaic disease passes through a bacterial filter?¦Ivanowski¦Stanley¦Jenner¦Fleming¦The sap still caused disease after filtering, so the agent had to be smaller than bacteria.
+5¦R2¦Who called the infectious agent of tobacco mosaic a “contagious living fluid”?¦Beijerinck¦Pasteur¦Reed¦Koch¦Beijerinck repeated the work in 1898 and used the word virus for it.
+5¦R2¦The first human disease shown to be due to a virus was¦yellow fever¦influenza¦AIDS¦measles¦Walter Reed and his team showed it in 1901, and that mosquitoes carry it.
+5¦R1¦Bacteriophages were discovered by¦Twort and d’Herelle¦Watson and Crick¦Singer and Nicolson¦Dixon and Joly¦They found them independently in 1915 and 1917.
+5¦R1¦Jenner used material from cowpox to protect people from¦smallpox¦rabies¦polio¦chickenpox¦This was the first vaccination, in 1796. The word comes from vacca, a cow.
+5¦R1¦How many pairs of spinal nerves does a human have?¦31¦12¦33¦24¦8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal. The cranial nerves are 12 pairs.
+5¦R1¦In the spinal cord, grey matter lies¦inside¦outside¦only at the top¦only in nerves¦It has the shape of an H. In the cerebrum grey matter lies outside.
+5¦R1¦Sensory fibres enter the spinal cord through the¦dorsal root¦ventral root¦central canal¦white matter only¦Their cell bodies lie in the dorsal root ganglion. Motor fibres leave by the ventral root.
+5¦R2¦The number of cervical spinal nerves is¦8 pairs¦7 pairs¦5 pairs¦12 pairs¦There are seven cervical vertebrae but eight nerves, because the first leaves above the first vertebra.
+5¦A2¦A man breaks his back at the lower chest level and the cord is cut. He will most likely lose movement of¦both legs¦both arms¦the face¦the diaphragm¦Nerves to the arms and diaphragm leave higher up, in the neck. Everything below the cut is affected.
+5¦C2¦An injury high in the neck (above C3) can stop breathing because¦the nerves to the diaphragm leave at C3 to C5¦the lungs lie in the neck¦the medulla is in the chest¦the ribs are broken¦The phrenic nerve carries the order to breathe. A cut above it separates it from the brain.
+5¦R1¦The knee jerk is an example of a¦spinal reflex¦voluntary action¦hormonal response¦learned habit¦A tap stretches the thigh muscle, and the cord makes it contract at once.
+5¦R2¦The knee jerk uses only¦two neurons and one synapse¦three neurons and three synapses¦one neuron¦ten neurons¦The sensory neuron joins the motor neuron directly, without an interneuron.
+5¦R1¦Surfactant is produced by¦type II alveolar cells¦goblet cells of the trachea¦red blood cells¦the diaphragm¦Type I cells are flat and serve gas exchange.
+5¦R1¦The main work of surfactant is to¦lower surface tension in the alveoli¦carry oxygen¦kill bacteria¦warm the air¦Water molecules pull the wet walls together. Surfactant breaks this pull.
+5¦R2¦Lack of surfactant in premature babies causes¦respiratory distress syndrome¦asthma¦pneumonia¦emphysema¦The alveoli collapse after each breath and must be opened again with great effort.
+5¦R1¦Surfactant is chemically a mixture of¦phospholipids and proteins¦starch and water¦nucleic acids¦salts and glucose¦One end of the phospholipid likes water and the other avoids it, as in a soap.
+5¦R2¦The spinal cord of an adult ends at about the level of the¦first or second lumbar vertebra¦last sacral vertebra¦tenth thoracic vertebra¦coccyx¦Below it only nerve roots go on. A doctor can therefore take fluid lower down without touching the cord.
+5¦R1¦White matter of the spinal cord is white because of¦myelin¦cell bodies¦blood¦calcium¦The fatty sheath of the axons looks white. Grey matter has mostly cell bodies.
+5¦R1¦Ascending tracts of the spinal cord carry¦sensory messages to the brain¦motor orders to muscles¦blood to the brain¦hormones¦Descending tracts bring the orders of the brain down.

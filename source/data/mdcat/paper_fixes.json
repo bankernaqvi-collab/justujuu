@@ -1,0 +1,62 @@
+{
+ "_note": "Corrections to typing slips in the past papers (our copies), keyed paper -> question number. q/o replace the text; 'note' is shown under the answer when the printed wording was changed in a way that matters. Applied by mdcat_more.py. Answers are corrected in key_fixes.json.",
+ "nums-2025": {
+  "95": {
+   "q": "Clive had been only a few months in the army when it was announced that peace had been concluded between great britain and france. The sentence contains errors of:"
+  },
+  "111": {
+   "q": "Which lymphocytes do not directly attack invading microbes?"
+  }
+ },
+ "sindh-2026": {
+  "162": {
+   "o": [
+    "Momentum only",
+    "Total energy",
+    "Velocity",
+    "Temperature"
+   ]
+  },
+  "34": {
+   "q": "Constriction of the efferent arteriole generally causes:"
+  },
+  "126": {
+   "o": [
+    "Ester and water",
+    "Ester and hydrogen gas",
+    "Alkane and water",
+    "Aldehyde and water"
+   ]
+  }
+ },
+ "punjab-2025": {
+  "129": {
+   "o": [
+    "Path difference = λ/2",
+    "Path difference = λ",
+    "Path difference = λ/4",
+    "Path difference = 3λ/4"
+   ]
+  },
+  "159": {
+   "q": "The energy of a simple harmonic oscillation depends upon the"
+  }
+ },
+ "islamabad-2026": {
+  "112": {
+   "o": [
+    "(CH₃)₂CHOH",
+    "CH₃CHO",
+    "CH₃COOH",
+    "CH₃COCH₃"
+   ]
+  },
+  "162": {
+   "q": "Half-life of a radioactive element is 2 minutes. In how much time will one-eighth (1/8th) of this sample remain?"
+  },
+  "175": {
+   "q": "If 5 is subtracted from 30, what will be the square root of the remaining?"
+  },
+  "147": {}
+ }
+}

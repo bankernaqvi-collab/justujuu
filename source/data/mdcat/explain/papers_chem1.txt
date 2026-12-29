@@ -1,0 +1,152 @@
+ba26.113|A2|Moles of H₂SO₄ = 9.8 ÷ 98 = 0.1. Each molecule can give 2 H⁺, so H⁺ = 2 × 0.1 = 0.2 mol.
+ba26.121|C1|The theoretical yield assumes that everything changes to product with no loss. In practice side reactions, reversibility and handling losses make the actual yield smaller.
+kp25.150|A2|2H₂ + O₂ → 2H₂O. 4 g of H₂ is 4 ÷ 2 = 2 mol, which needs 1 mol of O₂. There are 2 mol of O₂, so 1 mol of O₂ is left over.
+kp25.151|A2|2Mg + O₂ → 2MgO, so 10 mol Mg gives 10 mol MgO. Mass = 10 × (24 + 16) = 400 g.
+kp25.154|A2|4 mol of Na need 4 ÷ 2 = 2 mol of Cl₂. Exactly 2 mol are present, so nothing is left.
+kp25.159|A3|A needs half as many B₂. 300 atoms of A need only 150 B₂ but 400 are there, so A runs out first. In the other three mixtures the ratio is exactly 2 : 1 and neither is limiting.
+kp26.143|A1|Molar mass = 40 + 12 + (3 × 16) = 100, so one mole weighs 100 g.
+kp26.144|C1|The limiting reagent is used up first and stops the reaction, so it gives the smallest number of moles of product. It need not be the smallest mass.
+pu25.100|A2|4 g H₂ = 2 mol and 32 g O₂ = 1 mol: the exact ratio for 2 mol of water = 36 g. Percentage yield = 28 ÷ 36 × 100 = 77.8%.
+pu25.122|A1|Percentage yield = actual ÷ theoretical × 100 = 20 ÷ 25 × 100 = 80%.
+pu26.91|A2|25 g CaCO₃ = 0.25 mol, which should give 0.25 × 56 = 14 g CaO. Yield = 12 ÷ 14 × 100 = 85.7%, about 86%.
+pu26.110|A1|Mass = moles × molar mass = 0.5 × 100 = 50 g.
+si25.120|A3|N₂: 56 ÷ 28 = 2 mol; H₂: 12 ÷ 2 = 6 mol, the exact ratio 1 : 3. They give 4 mol NH₃ = 4 × 17 = 68 g. Percentage yield = 51 ÷ 68 × 100 = 75%.
+si26.90|A2|C₂H₄ + 3O₂ → 2CO₂ + 2H₂O. Oxygen atoms on the right: 4 + 2 = 6, which is 3 O₂.
+si26.97|C1|By Avogadro’s law, equal volumes at the same T and P hold equal numbers of molecules. The largest volume, 3 dm³, therefore has the most, whatever the gas.
+ba25.82|A1|For 4d, n = 4 and l = 2 (s = 0, p = 1, d = 2, f = 3). n + l = 6.
+ba25.88|C2|By the n + l rule: 3d has 3 + 2 = 5 and 4p has 4 + 1 = 5; the one with smaller n fills first. So the order is 4s, 3d, 4p.
+ba26.90|R1|E = hf: energy rises with frequency. In terms of wavelength E = hc/λ, so it is inversely proportional to wavelength.
+ba26.108|C2|Bohr’s orbits are described by one number, n (the shell). The other three quantum numbers came later, with the wave model.
+is25.100|A2|l = 2 means d. Element 23 (vanadium) is [Ar] 3d³ 4s², so it has 3 d-electrons.
+is25.117|C1|E = hf, and of these ultraviolet has the highest frequency: microwave < infrared < visible < ultraviolet.
+is26.122|A2|m runs from −l to +l, and the largest l is n − 1. For n = 4, l = 3, so the largest m is +3.
+kp25.125|R1|An orbital with a smaller n + l has less energy; if equal, the smaller n is lower. Hund’s and Pauli’s rules say how electrons share the orbitals.
+kp25.135|C1|h is Planck’s constant, 6.63 × 10⁻³⁴ J s, and never changes. Doubling the frequency doubles the energy, not h.
+kp25.139|R1|Five series: Lyman (UV), Balmer (visible), Paschen, Brackett and Pfund (all infrared).
+kp26.146|R1|The azimuthal quantum number l gives the shape: 0 sphere (s), 1 dumb-bell (p), 2 mostly double dumb-bell (d). n gives size, m direction and s spin.
+kp26.147|R1|Two electrons in one orbital share n, l and m, so their spins must differ. No two electrons have all four numbers the same.
+nu25.73|C2|After 5d (n + l = 7) comes 6p (n + l = 7 with larger n). 6s (6) was filled earlier, before 4f and 5d.
+pu25.103|C2|l can only go from 0 to n − 1. For n = 2, l may be 0 or 1, so l = 2 (a “2d” orbital) is impossible.
+pu26.88|C1|n = 4 is the fourth shell and l = 0 means s, so the electron is in 4s. The spin does not change the name.
+si26.82|R1|n tells the main shell and the size of the orbital: larger n means farther from the nucleus. Shape comes from l and direction from m.
+si26.121|R1|Hund’s rule: electrons spread out singly, with the same spin, over orbitals of equal energy before pairing. This keeps repulsion low.
+ba25.115|R1|Boyle’s law: at constant temperature V is inversely proportional to P, that is V ∝ 1/P = P⁻¹. V ∝ n is Avogadro’s law.
+ba25.120|A1|PV is constant, so when P becomes 3P, V becomes V/3.
+ba26.89|C1|One mole of an ideal gas at 0 °C and 1 atm takes 22.4 dm³ = 22 400 cm³ = 0.0224 m³. All three are the same volume.
+ba26.110|A3|n = 64 ÷ 16 = 4 mol. P = nRT/V = 4 × 0.0821 × 546 ÷ 22.4 = 8 atm. Check: 4 times the moles and 2 times the temperature of STP give 8 times the pressure.
+is25.96|C2|More pressure squeezes the same mass into a smaller volume, so density (d = PM/RT) increases. It doubles only if the pressure doubles, which is not stated.
+is25.125|C3|At high pressure the molecules are so close that repulsion and their own volume matter most, and PV/RT rises above 1 (positive deviation).
+is25.126|C2|Molecules of every gas move all the time at random. Zero size and perfectly elastic collisions are assumed only for ideal gases; attraction exists only in real ones.
+is26.126|R1|V ∝ 1/P (Boyle), V ∝ T (Charles) and V ∝ n (Avogadro) join to give PV = nRT.
+kp25.133|R1|R = 1 atm × 22.4 dm³ ÷ (1 mol × 273 K) = 0.0821 atm dm³ mol⁻¹ K⁻¹. The value 8.314 is in J mol⁻¹ K⁻¹.
+kp25.138|C1|The pressure of a gas is made by its molecules hitting the walls, so the statement that they exert no pressure is not a postulate.
+kp26.152|R1|0 K = −273 °C (more exactly −273.15 °C). There an ideal gas would have zero volume.
+pu25.115|C2|−273 °C is 0 K. From PV = nRT, when T = 0 the pressure is zero: the molecules have stopped hitting the walls.
+pu26.89|C2|A gas is nearly ideal at high temperature and low pressure, when the molecules are fast and far apart. Of the choices, 1000 °C and 1 atm fits best.
+pu26.122|A2|R = 760 torr × 22.4 dm³ ÷ 273 K = 62.36 dm³ torr K⁻¹ mol⁻¹. Only the unit of pressure has changed from 0.0821 (× 760).
+si26.91|R1|1 atm = 101.325 kPa = 760 mm Hg = 760 torr. The value 760 cm Hg would be ten times too large.
+si26.112|A3|n = 64 ÷ 16 = 4 mol. T = PV/nR = (2 × 44.8) ÷ (4 × 0.0821) = 273 K.
+si26.113|A2|Change to kelvin: 226 °C = 499 K and 127 °C = 400 K. V₂ = 400 × 400 ÷ 499 = 321 mL. Using °C directly is the common mistake.
+si26.122|A2|T₁ = 446 K and T₂ = 510 K. V₂ = 400 × 510 ÷ 446 = 457 mL.
+ba25.97|C2|HF has hydrogen bonds, so it boils highest (20 °C). Among the others dispersion forces grow with size, so the smallest, HCl (−85 °C), boils lowest.
+ba25.113|C2|Water has the strongest forces here (hydrogen bonds), so few molecules escape and its vapour pressure is the lowest.
+is25.103|C1|Melting needs heat, and the particles that were held in place start to move about, so their energy rises. Freezing and condensing take energy away.
+is26.92|C2|Methane molecules are held to one another only by weak dispersion forces, so liquid methane flows easily. The strong covalent bonds are inside the molecules and play no part in flow.
+is26.93|C2|Below 4 °C water molecules begin the open arrangement of ice. The volume grows, so the density falls as it cools from 4 °C to 0 °C.
+kp25.120|R1|Moving electrons make a momentary dipole that induces another in the next atom. This London dispersion force is the only one between non-polar molecules.
+kp25.124|C2|As a real gas cools, its molecules slow down and attraction wins, so it turns to liquid or solid before reaching 0 K.
+kp26.153|C1|Liquid particles slide past one another, while those of a solid only vibrate. So on melting the energy of the particles becomes greater.
+kp26.154|C1|At the boiling point the heat goes into pulling molecules apart, that is, breaking intermolecular forces; so the temperature stays constant.
+nu25.54|C2|Two acid molecules join by two hydrogen bonds to form a dimer, so more heat is needed to separate them.
+nu25.75|R1|Plasma is a very hot, ionised gas of free electrons and ions, as in the sun, lightning and fluorescent tubes.
+nu25.76|C2|The rate per second depends on surface area, temperature and the forces between molecules. A larger amount only takes longer; it does not evaporate faster.
+nu25.77|C1|Ether molecules have no O–H, so they cannot hydrogen-bond with each other. Their weak forces let ether boil at 35 °C, water at 100 °C. High vapour pressure is a result, not the cause.
+pu25.123|C2|In H₂ + Cl₂ → 2HCl hydrogen goes from 0 to +1 and chlorine from 0 to −1: a redox reaction. The other three are physical changes with no change of oxidation number.
+pu26.82|C1|Noble gas atoms are single, neutral and non-polar, so only London dispersion forces act between them. They grow from He to Rn.
+si26.83|C1|Each gram of sweat takes about 2.4 kJ from the skin as it evaporates, because the heat of vaporisation of water is high.
+ba26.88|A1|Radius ratio = radius of cation ÷ radius of anion = 18 ÷ 36 = 0.5. The cation goes on top.
+is25.113|R1|The unit cell is the smallest part that, repeated in three directions, builds the whole crystal lattice.
+is26.84|C1|The particle at the body centre lies wholly inside one cell and is not shared. Corner particles are shared by 8 cells and face particles by 2.
+kp26.159|R1|Opposite ions attract, so energy is released when the lattice forms. The same amount must be given to break it.
+nu25.41|C1|Only weak forces hold the molecules in the crystal, so molecular solids such as iodine, sugar and naphthalene melt at low temperatures, mostly below 200 °C.
+nu25.79|C2|Lattice energy grows with the charge of the ions and falls with their size, so the ratio of charge to size decides it: MgO is far above NaCl.
+nu25.80|C1|The lattice is the pattern of points in space, so its shape depends on how the particles are arranged.
+nu26.63|C1|In the solid each ion is locked in place and can only vibrate, so no charge is carried. Melting or dissolving frees the ions.
+pu25.85|C2|Graphite conducts electricity along its layers but hardly across them, so its property depends on direction: anisotropy.
+pu25.86|R2|By convention α is between b and c, β between c and a, and γ between a and b. Each angle is named after the axis it leaves out.
+pu25.87|C1|Copper atoms are in a regular (cubic) pattern, as in all metals. Cement, ceramics and concrete are mixtures or partly amorphous.
+pu26.90|R1|A crystalline solid has a regular pattern that repeats over long distances and a sharp melting point. The others describe amorphous solids or liquids.
+pu26.102|C1|d-electrons join the outer s-electrons in metallic bonding, so most transition metals are hard, strong and high-melting. (Mercury and zinc are exceptions.)
+pu26.114|C2|X has ions that are fixed in the solid and free when melted: ionic. Y has no charged particles in any state: molecular.
+si25.122|C2|All four have charges of 1+ and 1−, so size decides. Li⁺ and F⁻ are the smallest ions, sit closest and attract most: LiF.
+ba25.93|R1|Only temperature changes Kc. Pressure and concentration move the position of equilibrium but leave Kc the same.
+ba25.111|C2|Forward and backward reactions climb the same peak from different levels, so their activation energies differ by ΔH. A catalyst lowers both.
+ba26.117|C1|Adding a reactant (1) or removing a product (3) upsets the balance, and the system moves forward to restore it. The other two move it backward.
+is25.115|C2|N₂ + 3H₂ ⇌ 2NH₃ + heat: 4 moles of gas become 2, so high pressure helps, and because it is exothermic, low temperature helps. In industry about 400 to 450 °C is used so that it is not too slow.
+kp25.121|C1|Kc = products ÷ reactants. A very large value means that at equilibrium nearly everything is product. Kc is never negative.
+kp25.141|C2|Positive ΔH means endothermic: heat acts like a reactant. Cooling removes heat, so the reaction moves in reverse.
+kp25.158|R1|Higher pressure moves the equilibrium to the side with fewer gas moles, which takes up less volume.
+kp26.160|R1|Added heat is used up by the endothermic direction, so that one is favoured.
+kp26.162|C1|Heat is a product of ammonia formation. Taking heat away moves the equilibrium towards ammonia.
+pu25.117|C3|NH₄OH ⇌ NH₄⁺ + OH⁻. Added H⁺ removes OH⁻ as water, so more NH₄OH ionises: the reaction moves forward and the pH hardly changes.
+pu26.115|A2|Ksp = [Ag⁺][Br⁻] = (7.1 × 10⁻⁷)² = 50.41 × 10⁻¹⁴ = 5.041 × 10⁻¹³.
+si26.96|A3|CaCl₂ → Ca²⁺ + 2Cl⁻, so [Ca²⁺] = 0.02 and [Cl⁻] = 0.04. Ksp = 0.02 × (0.04)² = 3.2 × 10⁻⁵ (or 4s³). The figure is only for practice: real CaCl₂ is very soluble.
+si26.110|C1|A catalyst speeds up both directions equally, so equilibrium comes sooner but at the same position.
+ba25.116|C1|k changes with temperature (and with a catalyst). Concentration changes the rate, not k.
+ba26.100|C2|Molecularity only counts the molecules meeting in one step; it is not a factor that changes the rate. The other three are.
+is25.101|C1|With a high energy barrier few collisions succeed, so the reaction is slow.
+is26.87|C2|In an elementary (one-step) reaction the molecules that collide are exactly those in the rate equation, so order = molecularity.
+is26.105|C2|The CH₃ group gives electrons to the ring and activates it, so toluene is nitrated about 25 times faster than benzene, at the ortho and para places.
+kp25.136|C1|k is the rate when every concentration is 1 mol dm⁻³, so it does not depend on the concentrations used.
+kp25.160|C2|Heating makes molecules move faster and collide more often, and many more collisions now have the activation energy. Activation energy itself does not change.
+kp26.118|R1|Activation energy is the minimum extra energy that colliding molecules need to start reacting. Not every bond has to break first.
+nu25.45|A2|Rate ∝ [A]ⁿ. Doubling A gives 2ⁿ = 4, so n = 2: second order.
+nu26.67|A2|For zero order, rate = k, so both have the unit mol dm⁻³ s⁻¹. First order has s⁻¹.
+si25.87|C2|If every concentration is 1 mol dm⁻³, rate = k. So k is the rate at unit concentration, called the specific rate constant. It does change with temperature.
+si25.117|C2|At the start the reactants are most concentrated, so the rate at that instant is greatest. The average rate over the whole time is lower.
+si26.107|R1|A catalyst gives another path with a lower activation energy. Temperature and concentration only increase the successful collisions.
+ba25.118|C1|Strong attraction between molecules means that more heat is needed to separate them into vapour, so the heat of vaporisation is high.
+ba26.109|R1|One mole of water is formed from H⁺ of the acid and OH⁻ of the base: enthalpy of neutralisation, about −57.4 kJ mol⁻¹ for any strong acid and strong base.
+kp25.161|A3|Born–Haber cycle: ΔHf = sublimation + ionisation + ½ × bond energy + electron affinity + lattice energy. −411 = 108 + 496 + 60.5 − 349 + U, so U = −411 − 315.5 = −726.5, about −727 kJ mol⁻¹. (With the true bond energy of Cl₂, 242, the real value is −787.)
+kp26.121|R1|Enthalpy is a state function: ΔH depends only on where the reaction starts and ends. This is Hess’s law.
+nu26.70|R1|First law: ΔE = q + w, the heat given to the system plus the work done on it.
+pu25.98|C1|A negative ΔH means that heat leaves the system: exothermic. Many reactions that go at room temperature are of this kind.
+pu25.101|C1|This is the activation energy: the energy that weakens the bonds enough to reach the transition state. Bond energy breaks a bond fully in one mole of gas.
+si25.84|C1|Work (like heat) depends on the path taken, so it is not a state function. Enthalpy, internal energy and pressure depend only on the state.
+si25.109|C1|Reactants must take in energy to climb to the activated complex, so its formation is always endothermic, even in an exothermic reaction.
+si25.116|C2|A change that happens first is the one that needs less energy. If the substance breaks up before it boils, decomposition needs less energy than evaporation.
+ba25.83|A1|N in NO₂⁻: x − 4 = −1, so +3. In NO₃⁻: x − 6 = −1, so +5. It loses 5 − 3 = 2 electrons.
+ba25.94|C2|In CuO + H₂SO₄ → CuSO₄ + H₂O, Cu stays +2, S +6, O −2 and H +1: an acid–base reaction. In the other three, oxidation numbers change.
+ba26.85|R1|Oxidation always takes place at the anode. In a galvanic cell the electrons left there make it negative; in an electrolytic cell the anode is positive.
+is25.119|C1|Platinum does not react. It gives a surface where H₂ and H⁺ exchange electrons, and it carries the current.
+is25.122|A2|Na₂CO₃: 2(+1) + x + 3(−2) = 0, so C = +4. Cr in CrO₄²⁻, Mn in MnO₄²⁻ and S in H₂SO₄ are all +6.
+is26.90|C2|A low (negative) reduction potential means that the element is unwilling to gain electrons and ready to lose them, so it is oxidised, as zinc is.
+is26.91|R1|The reducing agent gives electrons to the other species and is itself oxidised, so its oxidation number rises.
+kp25.129|C1|In an electrolytic cell the battery makes the anode positive. Negative ions go to it and lose electrons: oxidation.
+nu26.71|A3|S goes from +4 to +6, so 2 e⁻ are released: H₂SO₃ + H₂O → HSO₄⁻ + 3H⁺ + 2e⁻. Check: H 4 = 4, charge 0 = −1 + 3 − 2.
+nu26.72|A1|K is +1 and four O make −8: 1 + x − 8 = 0, so Mn = +7.
+si26.119|C1|A higher positive reduction potential means a stronger pull on electrons, so the species is reduced and is a good oxidising agent.
+ba25.86|C1|Three atoms can lie only in a straight line or at an angle. Lone pairs on the middle atom bend the molecule, as in H₂O.
+ba25.89|C2|Al gives 3 electrons per atom and has a small 3+ ion, so its metallic bond is stronger than that of Mg (2) or Na (1). P is a non-metal.
+ba25.90|C2|NH₃ is a pyramid with a lone pair, so its bond dipoles add up. BF₃ is flat and symmetrical, so its three dipoles cancel.
+ba25.98|R1|In homolysis each atom keeps one electron of the bond, giving free radicals. Heterolysis gives ions.
+ba26.82|C1|Three shared pairs hold the atoms tighter than two or one: N≡N needs 941 kJ mol⁻¹. A hydrogen bond needs only about 20.
+ba26.91|R1|The py orbital has its two lobes along the y-axis, so it is symmetrical about that axis. An s orbital is symmetrical about all axes.
+ba26.99|C3|The three carbons lie in one plane with C–C–C angles of 60°. The strain pushes the hydrogens out, so the C–C–H angles are about 118°, not 109.5°.
+is25.85|A2|H–C≡C–H: 2 C–H + 1 C–C = 3 sigma. H₂C=CH₂: 4 C–H + 1 C–C = 5 sigma. The remaining bonds are pi.
+is25.86|C2|H₂S has a bond angle of about 92°, since sulphur is large and less electronegative. NH₃ has 107°; C₂H₂ and BeCl₂ are linear, 180°.
+is26.101|C2|An sp carbon (alkyne) has 50% s character and holds its electrons closer, so H⁺ leaves more easily. An sp² carbon has only 33%.
+kp25.131|R1|Three sp² orbitals lie in one plane at 120°. The unhybridised p orbital stands at right angles and makes the pi bond.
+kp26.123|R1|VSEPR says that electron pairs round the central atom repel one another and stay as far apart as possible; this fixes the shape.
+kp26.125|C1|Percentage ionic character = observed dipole moment ÷ dipole moment for a fully ionic bond × 100.
+kp26.131|R1|All six carbons are sp², so the ring is flat, and the six p electrons are spread over it. All C–C bonds are equal, 139 pm.
+nu25.49|R1|Bond order = (bonding − antibonding electrons) ÷ 2. For O₂: (10 − 6) ÷ 2 = 2.
+pu25.94|R1|A pi bond forms when two parallel p orbitals overlap sideways. sp² orbitals overlap head-on and make sigma bonds.
+pu25.120|C2|More p character makes a hybrid orbital longer: sp³ (75% p) > sp² (67%) > sp (50%).
+pu26.99|C1|The six pi electrons are spread over the whole ring. This delocalisation makes benzene about 150 kJ mol⁻¹ more stable than a ring with three separate double bonds.
+si25.101|A3|Electronegativity difference = 4.0 − 1.2 = 2.8, far above 1.7, so the bond is mostly ionic. The textbook formula 16(2.8) + 3.5(2.8)² = 72%, nearest to 75%.
+si25.108|A2|Count the unpaired electrons: Li 1, Be 0, B 1, C 2 (2p²). More unpaired electrons means more paramagnetic: carbon.
+si25.112|A1|Dumb-bell means a p orbital. B is 1s² 2s² 2p¹; H, He and Li have only s electrons.
+si26.84|C2|The carbonyl carbon is sp² and flat. After the nucleophile adds, it has four single bonds, so it becomes sp³ and tetrahedral.
+si26.93|C1|A triple bond is one sigma and two pi bonds. The whole molecule has 3 sigma, but only 1 between the two carbons.
+si26.94|R1|Three sp² orbitals spread as far apart as they can in a plane: trigonal planar, 120°.

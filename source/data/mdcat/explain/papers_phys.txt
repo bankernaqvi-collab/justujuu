@@ -1,0 +1,214 @@
+ba25.143|A2|Perpendicular vectors have A·B = 0: (2)(1) + (1)(1) + (3)(x) = 0, so 3 + 3x = 0 and x = −1.
+ba25.158|C1|A·B = AB cosθ. For unit vectors A = B = 1, so the product is just cosθ. It is 1 only when they are parallel.
+ba26.155|A1|Fx = F cos60°, so F = 100 ÷ 0.5 = 200 N.
+is25.159|R1|A full circle is 2π rad = 360°, so π rad = 180°.
+kp26.102|C1|Vector addition is commutative: the two orders are the two halves of the same parallelogram, with the same diagonal as resultant.
+si26.137|C1|A fan that slows down has angular acceleration opposite to its angular velocity, so the angle is 180°. When it speeds up the angle is 0°.
+si26.154|R1||A × B| = AB sinθ = base × height of the parallelogram whose sides are A and B.
+si26.155|C2|F·v gives power (joules per second), not energy. Energy or work is F·d.
+ba25.138|A2|Speed on the circle is v = rω, so ω = 4 ÷ 4 = 1 rad/s. Maximum acceleration of the projection = rω² = 4 × 1² = 4 cm/s².
+ba25.144|A2|a = F/m = 8 ÷ 4 = 2 m/s²; v = at = 2 × 15 = 30 m/s; KE = ½ × 4 × 30² = 1800 J.
+ba25.146|C2|Average speed uses distance and average velocity uses displacement. They are equal only when the body goes along a straight line without turning back.
+ba25.161|C1|Forces between the carts are internal and cancel. With no external force the total momentum stays the same; kinetic energy is lost here because they stick together.
+ba26.145|C1|Without air resistance no force acts horizontally, so the horizontal acceleration is zero. Gravity acts only downward.
+ba26.146|C1|Gravity has no horizontal part. No force along X means no acceleration along X, so vₓ stays constant.
+ba26.162|C1|The explosion comes from internal forces, so the momenta of the fragments add up to the momentum before. Kinetic energy increases, because chemical energy is released.
+is25.148|A2|H = v² sin²θ ÷ 2g = 400 × (½)² ÷ 20 = 5 m (g = 10 m/s²).
+is25.153|A1|Two angles that add up to 90° give the same range, because sin 2θ is the same. 90° − 40° = 50°.
+is26.151|A2|Vertical motion starts from rest: h = ½gt², so t = √(2 × 45 ÷ 10) = √9 = 3 s. The horizontal speed does not matter.
+kp25.93|A2|Momentum before = momentum after: 0.02 × 300 = (2 + 0.02) v, so v = 6 ÷ 2.02 ≈ 3 m/s.
+kp25.94|C1|At the top the vertical velocity is zero for an instant, while the horizontal velocity stays the same. The acceleration is still g, downward.
+kp25.114|C2|Each charge pulls or pushes the other with an equal and opposite force, just as Newton’s third law says.
+kp26.103|R1|p = mv, and mass has no direction, so momentum points along the velocity. The change of momentum points along the force.
+kp26.104|R1|Uniform acceleration means that velocity changes by equal amounts in equal times, for example 5 m/s every second.
+kp26.106|A1|a = F/m: with the same force, half the mass has double the acceleration.
+nu26.96|A2|H = R gives tanθ = 4, so θ = tan⁻¹(4) = 76°.
+nu26.97|R1|R = v² sin2θ ÷ g is largest when sin2θ = 1, that is 2θ = 90° and θ = 45°.
+pu25.136|C2|In a perfectly elastic collision in one line the relative speed of separation equals that of approach, whatever the masses. Here 5 − 1 = 4 m/s. (If the collision were not elastic, it would be less.)
+pu25.149|C2|At the top the vertical part is zero but v cosθ remains, so the speed is at its minimum, not zero.
+pu25.150|C1|The cannon pushes the shell forward and the shell pushes the cannon back with an equal force: action and reaction.
+pu26.132|R1|Newton’s second law: F = Δp/Δt. Impulse is force × time, the change in momentum itself.
+si25.157|A1|R = v² sin2θ ÷ g, so R ∝ v². Doubling the speed makes the range 2² = 4 times.
+si26.146|C2|When two equal masses collide elastically in one line, they exchange velocities. Check: total momentum 7m and kinetic energy stay the same.
+si26.162|C2|Energy cannot enter or leave an isolated system, so its total stays constant. Momentum is conserved too, so “momentum only” is wrong.
+ba26.131|C1|mgh treats g as constant, which is nearly true close to the ground. Far away g becomes smaller and −GMm/r must be used.
+is25.154|C1|Work is a transfer of energy, so work done on a body is stored in it as energy, for example potential energy when it is lifted.
+kp25.97|C1|Work = mgh is the same for both (20 × 10 × 10 = 2000 J). A takes half the time, so A’s power, 200 W, is double B’s 100 W.
+kp26.110|A1|P = W/t = 2400 J ÷ 120 s = 20 W. Change minutes to seconds first.
+nu26.102|R3|A dry cell changes chemical energy to electrical energy with little loss; the textbook table gives about 90%. A petrol engine gives only about 25%.
+nu26.103|C2|U = −GMm/r. As r grows the value moves up towards zero, so it becomes less negative (it increases).
+pu25.128|C1|Going up, gravity points down, opposite to the motion, so its work is −mgh. It does not depend on the path.
+pu25.137|C1|KE = ½mv² and p = mv, so KE = (mv)² ÷ 2m = P²/2m.
+pu26.142|A1|PE = mgh, so for equal masses it is proportional to height: h : 2h = 1 : 2.
+si25.128|C1|The drill works against friction, and this work turns into heat.
+si25.140|C1|A stretched or pressed spring stores ½kx². Releasing it makes x smaller, so the stored energy falls and becomes kinetic.
+si25.141|C1|Potential energy is measured from the reference level. The diver is a distance h below it, so U = −mgh.
+si25.144|R1|W = Fd cos180° = −Fd. Friction does negative work in this way.
+si26.139|C1|PE = mgh, and h is getting smaller. The lost potential energy becomes kinetic energy.
+si26.140|C2|Like charges repel, so energy must be spent to bring them closer. It is stored as potential energy, while their kinetic energy falls.
+si26.145|A1|Output = efficiency × input = 0.80 × 1000 = 800 W. The remaining 200 W is lost, mostly as heat.
+ba25.140|A1|One turn is 2π rad, so three turns are 6π = 6 × 3.14 = 18.8 rad.
+ba26.140|C1|aₜ = rα, so it rises when the angular acceleration (or the radius) rises.
+is26.130|C1|Angular velocity points along the axis, at right angles to the plane of turning, by the right-hand rule. Anticlockwise means towards the viewer.
+is26.131|A2|v = rω, so v/ω = r. If the distance from the centre is tripled, the ratio is tripled.
+is26.146|C2|By the right-hand rule v = ω × r. The order matters: r × ω would point the opposite way.
+kp25.98|A1|a = rα = 0.4 × 6 = 2.4 m/s². The unit m/s² shows that it is an acceleration, not a speed.
+kp25.100|R1|By the definition of the radian θ = s/r, so s = rθ.
+kp26.112|C1|Without the string there is no centripetal force. By inertia the ball goes straight on in the direction it had: along the tangent.
+kp26.113|R1|θ = s/r = 1 when the arc s equals the radius r. One radian is about 57.3°.
+nu26.107|R1|Torque does in rotation what force does in a straight line: τ = Iα matches F = ma.
+pu25.143|A1|One revolution is 360°, so 90° is 90 ÷ 360 = one-fourth of a revolution.
+pu26.160|A1|ω = 2πf = 2π × 2 = 4π rad/s. The SI unit is radian per second.
+si26.156|C1|The speed is constant, but the direction changes at every point, so the velocity, a vector, changes.
+ba26.150|C2|Flow becomes turbulent when the speed passes the critical value. High viscosity works the other way and keeps flow smooth.
+ba26.158|A2|Change the area: 2 cm² = 2 × 10⁻⁴ m². Flow rate = Av = 2 × 10⁻⁴ × 100 = 0.02 m³/s.
+is25.133|C1|Blood speeds up and swirls where a vessel is partly blocked. The noise of this turbulence can be heard with a stethoscope.
+is26.134|C1|The equation A₁v₁ = A₂v₂ is for an ideal fluid: steady, non-viscous and incompressible. Turbulent flow is not steady.
+kp25.102|C1|Above the critical velocity the layers mix and eddies form. Real flows in rivers and pipes are usually faster than that.
+kp25.104|C1|By Bernoulli’s equation, where a fluid moves faster its pressure is lower. The narrow end has the higher speed, so the lower pressure.
+kp25.110|R1|Heat flows by itself from the hotter body to the colder one, whatever their total internal energies.
+kp26.82|C2|A small drop in radius greatly cuts the flow (flow ∝ r⁴), so the heart must raise the pressure to keep the same flow. This is one cause of high blood pressure.
+pu25.132|R1|Below the critical velocity flow is laminar; above it, turbulent.
+pu25.152|C1|What enters must leave: A₁v₁ = A₂v₂. A smaller area needs a greater speed so that the mass passing per second stays the same.
+pu25.153|C1|Continuity gives a higher speed in the narrow part, and Bernoulli then gives a lower pressure there.
+pu25.154|C1|Faster air over the wing means lower pressure there (Bernoulli). The higher pressure below gives lift.
+pu26.140|C1|The fast air lowers the pressure above the tube, and the normal air pressure in the bottle pushes the liquid up.
+pu26.144|C1|In one second the fluid moves a distance v, filling a volume A × v. Its unit is m² × m/s = m³/s.
+si25.131|R1|In laminar (streamline) flow each layer slides past the next without mixing. Mixing is turbulence.
+si25.137|C1|At terminal velocity the speed is constant, so a = 0 and the net force is zero: weight is balanced by drag.
+si25.146|C1|Terminal velocity is constant, and acceleration is change of velocity, so it is zero.
+si25.160|C1|In a horizontal pipe P + ½ρv² is constant: as kinetic energy rises, pressure falls. This is Bernoulli’s principle.
+si26.131|C2|Stokes’ law, F = 6πηrv, is about drag caused by viscosity, so it cannot assume a non-viscous fluid. The other three do.
+si26.132|R1|Bernoulli’s equation is conservation of energy per unit volume. The equation of continuity is conservation of mass.
+ba25.145|A2|Open pipe: f = v/2L. Closed pipe: f = v/4L. For equal lengths the ratio is (1/2) : (1/4) = 2 : 1.
+ba25.156|C1|In a progressive wave particles vibrate about their places and pass energy on. Nodes and antinodes belong to stationary waves; particles never travel with the wave.
+ba26.144|R1|Sound makes compressions and rarefactions along its own direction. Light and radio waves are transverse.
+ba26.149|C2|Pushed once and left alone, for a small angle, its restoring force is proportional to displacement: simple harmonic motion. Forced oscillation needs a repeated push.
+ba26.157|R1|E = hf = hc/λ, so a longer wavelength means less energy.
+ba26.160|A3|First overtone = second harmonic, with two loops, so λ = L = 0.5 m. f = v/λ = 350 ÷ 0.5 = 700 Hz. (The fundamental would be 350 Hz.)
+is25.139|R1|By the principle of superposition the displacements add. In phase they give double the displacement: constructive interference.
+is25.157|A1|v = fλ = 500 × 0.6 = 300 m/s.
+is25.160|A1|Displacement = 600 − 300 = 300 m; distance = 600 + 300 = 900 m. Ratio = 300 : 900 = 1 : 3.
+is25.161|C2|A node never moves, so its acceleration is always zero. An antinode has the largest acceleration.
+is25.162|C2|v = √(γP/ρ). On a mountain pressure and density fall in the same proportion, so only temperature matters, and it is the same.
+is26.135|A2|f = v/λ = 2 ÷ 0.05 = 40 Hz. The “50 waves” is extra information.
+is26.137|C2|Sound is longitudinal. It is reflected at the closed end and forms a stationary wave; the tube is loudest at resonance.
+kp25.105|C1|A mechanical wave travels because each displaced particle is pulled back and pulls its neighbour. This needs an elastic medium.
+kp25.106|R1|A progressive (travelling) wave carries energy from one place to another. A stationary wave does not.
+kp25.107|C2|Warm air gives v ∝ √T, and moist air is lighter than dry air, so both raise the speed. Pressure alone has no effect.
+kp25.109|C1|At the mean position KE is greatest; as the particle moves out it changes to PE, and at the extreme the speed is zero.
+kp26.83|R1|By definition a wave moves one wavelength in one period: v = λ/T.
+kp26.84|R1|Transverse = across the direction of travel (waves on a string); longitudinal = along it (sound).
+kp26.85|A2|v = fλ = 25 × 1.6 = 40 m/s. Distance = vt = 40 × 8 = 320 m.
+kp26.86|R1|Near 0 °C the speed in air is 332 + 0.6t, so it gains about 0.6 m/s for every °C.
+kp26.87|C1|Compressions follow one another so fast that heat has no time to flow: the change is adiabatic. So v = √(γP/ρ).
+nu25.29|R1|Two identical waves meeting in the same medium add up: interference. Diffraction is bending round an edge.
+nu26.110|R1|Each loop of a stationary wave is half a wavelength, so nodes are λ/2 apart. From node to antinode is λ/4.
+nu26.111|C1|The source fixes the frequency. In water sound is faster, so its wavelength becomes longer.
+nu26.113|A1|Intensity ∝ amplitude². Doubling the amplitude gives 2² = 4 times the intensity.
+pu25.129|C1|Loud sound (constructive interference) needs a path difference of 0, λ, 2λ and so on. A difference of λ/2 gives silence.
+pu25.156|C1|A mechanical wave passes from particle to particle. In empty space there is nothing to vibrate, so it cannot travel.
+pu25.159|C1|E = ½kA²: for a given oscillator the energy depends on the square of the amplitude.
+pu26.127|R1|Distance per unit time is speed: v = λ/T = fλ.
+pu26.129|R1|Particles moving at right angles to the travel of the wave make a transverse wave. If the spring were pushed along its length the wave would be longitudinal.
+pu26.152|A1|10 waves a second means f = 10 Hz. λ = v/f = 10 ÷ 10 = 1 m.
+si26.141|C1|fₙ = n × f₁. Three loops is the third harmonic, with three times the lowest frequency.
+si26.148|C1|A higher frequency has a shorter wavelength, so more half-wavelengths (loops) fit in the same length.
+ba25.131|R1|At constant pressure some heat is spent on expansion, R per mole per kelvin, so Cp = Cv + R.
+ba26.130|A2|Specific heat = molar specific heat ÷ molar mass. If the molar mass is doubled, the specific heat is halved.
+is25.129|C1|Laplace corrected Newton’s formula for sound in a gas by using an adiabatic process instead of an isothermal one. That is number 3.
+is25.137|C1|The hot body loses energy, so its internal energy and temperature fall. The cold body gains the same amount.
+is26.139|C1|Q = ΔU + W. If Q = W, then ΔU = 0, so the temperature is constant: isothermal.
+kp26.88|A1|ΔU = Q − W = 1500 − 500 = 1000 J = 1.0 × 10³ J.
+kp26.89|A3|Cp = Cv + R = 21 + 8.315 = 29.3 J mol⁻¹ K⁻¹. Q = nCpΔT = 1 × 29.3 × 20 = 586 J.
+nu25.12|C1|The air rushes out so quickly that no heat can enter. This is an adiabatic expansion, and the air cools.
+nu26.116|R1|Cp − Cv = R = 8.314 J mol⁻¹ K⁻¹, the universal gas constant.
+pu25.161|C1|ΔU = Q − W. With W = 0, all the heat goes into internal energy, so it increases.
+pu26.146|C1|The internal energy of an ideal gas depends only on temperature. Isothermal means constant temperature, so it stays the same.
+si25.153|A1|W = PΔV = 2 × (3 − 1) = 4 J.
+si26.135|C1|Adiabatic means Q = 0, so W = −ΔU: the gas works at the cost of its own internal energy and cools.
+si26.153|C1|Heating at constant pressure also has to supply the work of expansion, so Cp is larger than Cv by R.
+ba25.148|A2|A capacitor reaches 63% of its full charge in one time constant: RC = 1 × 10⁶ × 2 × 10⁻⁶ = 2 s. The voltage does not matter.
+ba26.153|A2|The charge stays the same, and V falls to V/8, so C = Q/V becomes 8 times. Dielectric constant = 8.
+is25.150|A1|F(medium) = F(vacuum) ÷ εr. If F falls to one-fourth, εr = 4.
+is25.151|A1|E = F/q with the same charge: 100/2 : 200/2 = 50 : 100 = 1 : 2.
+is26.141|A2|In the medium F = F₀/M, so in vacuum the force is F₀ = F × M. Removing a dielectric makes the force larger.
+kp25.115|R1|Work per unit positive charge is potential difference: V = W/q, in volts (J/C). “In equilibrium” means moved slowly, without gaining kinetic energy.
+nu25.5|R2|By Gauss’s law an infinite sheet gives E = σ/2ε₀, the same at every distance. Between two oppositely charged plates it is σ/ε₀.
+nu25.22|R1|V = kq/r. Potential falls as 1/r, but the field falls as 1/r².
+nu26.117|C1|Coulomb’s law holds for charges that are at rest and very small compared with the distance between them.
+pu25.139|A1|A dielectric reduces the force: F = F₀/εr = F₀/2.5, a decrease by a factor of 2.5.
+pu26.138|R1|Work done per unit positive charge between two points, against the field, is the electric potential difference.
+si25.148|C2|Between a positive and a negative charge both fields point the same way, so they add and never cancel. The zero point, if any, lies outside.
+si25.161|A2|The field comes from the source charge, so it stays 200 N/C. Force = qE = 4 × 200 = 800 N, opposite to the field because the charge is negative.
+ba25.133|C1|Resistivity belongs to the material and depends on temperature, not on length. It is the resistance R = ρL/A that increases.
+ba25.157|C1|Resistance doubles, but resistivity is a property of copper itself and remains the same.
+is25.127|C1|By Ohm’s law, doubling V doubles I, so R = V/I does not change while the temperature is constant.
+is25.149|C2|V = E − Ir. A heavy load draws a large current, so with a large r much of the voltage is lost inside the battery.
+kp25.116|A1|P = V²/R. With R constant, doubling V makes P four times.
+nu25.17|R1|Conductance G = 1/R, in ohm⁻¹, called siemens (older name mho).
+nu25.24|R1|α = (Rₜ − R₀) ÷ (R₀ t): the fractional change in resistance per kelvin.
+nu26.122|C1|A metal conductor at constant temperature has a straight-line V–I graph. In a lamp the filament heats up, and thermistors and semiconductors change with temperature.
+pu25.127|A1|α = ΔR ÷ (R₀ΔT). The ohms cancel, leaving 1/K.
+pu25.157|C1|V = E − Ir. When I = 0 (open circuit), no voltage is lost inside, so V = E.
+pu25.162|A1|R = ρL/A. For the same thickness, 4 times the length gives 4 times the resistance. (If one wire is stretched to 4 times its length, it also gets thinner and R becomes 16 times.)
+si25.162|C1|The current also passes through the cell’s own resistance, where I²r is lost as heat, so less voltage reaches the terminals.
+si26.134|C1|Resistivity depends only on the material and temperature. Resistance would increase.
+is26.144|A2|r = mv/qB. With equal q, v and B, the lighter particle has the smaller radius.
+kp25.82|R1|Lenz’s law: the induced current opposes the change of flux that makes it. This follows from conservation of energy.
+nu25.1|C1|The magnetic force is always at right angles to the velocity and acts as a centripetal force: a circle. If the particle enters at another angle, the path is a helix.
+nu26.118|C1|F = qE. For a positive charge the force is along the field, so it speeds up in that direction.
+nu26.125|R1|F = qvB sinθ: charge, velocity and field (and the angle between v and B).
+nu26.126|A1|F = qvB sinθ is greatest at sin 90° = 1 and zero when the particle moves along the field.
+nu26.134|C2|λ = h/mv, so at the same speed the heaviest particle, the alpha particle, has the shortest wavelength.
+si25.134|A2|r = mv/qB. An alpha particle has 4 times the mass and 2 times the charge of a proton, so its radius is 4/2 = 2 times larger.
+si25.135|A3|F = q(v × B). With v along x and the useful part of B along z, x × z = −y. The electron’s negative charge reverses this to +y.
+si25.136|A2|Φ = BA cosθ = 0.5 × 1 = 0.5 Wb. For 0.5 m²: 1.0 × 0.5 × cos0° = 0.5 Wb, the same. At 90° the flux is zero.
+ba25.154|C1|Heat lost = I²R. This is why power is sent at high voltage and low current.
+is26.154|R1|ε = −N ΔΦ/Δt: the faster the flux changes, the larger the emf. A large flux that does not change gives none.
+kp26.96|A1|ε = N ΔΦ/Δt, so doubling the turns N doubles the emf.
+nu25.9|C1|There is an induced emf only while the flux through the coil is changing. A steady flux gives nothing.
+nu25.34|R1|Flux Φ is measured in weber (Wb). Tesla is Wb/m², the unit of flux density; henry is for inductance and farad for capacitance.
+nu26.127|C1|In a generator a coil turns in a magnetic field, so the emf comes from motion: motional (dynamic) emf.
+pu26.134|R1|Faraday’s law gives the size of the emf, and Lenz’s law its direction: the minus sign.
+pu26.137|C2|The field is uniform, so the flux through the coil stays the same while it moves. No change of flux, no emf.
+si25.145|A2|Power in = power out: VpIp = VsIs. If the voltage rises 10 times, the current falls to one-tenth of the primary current.
+si26.144|C1|P + ½ρv² + ρgh is energy per unit volume, so Bernoulli’s principle is conservation of energy for a flowing fluid.
+si26.152|R1|Thin insulated sheets break the path of eddy currents. Hysteresis loss is cut by using soft iron, and copper loss by thick wire.
+ba26.132|R1|From long to short: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma ray.
+is25.136|A2|Xc = 1/(2πfC). Doubling f halves Xc, so the current I = V/Xc doubles.
+is25.142|C1|Infrasonic waves are sound below 20 Hz, which is a mechanical wave. The other three are electromagnetic and cross a vacuum.
+is26.156|R1|In a capacitor the current leads and the voltage lags by 90°. Remember CIVIL: in C, I before V; V before I in L.
+is26.157|C1|XL = 2πfL. A lower frequency gives a smaller reactance; it is zero only for DC.
+pu26.154|C1|A battery keeps a constant potential difference, which drives a steady current. A switch only closes the path and an ammeter only measures.
+si26.159|R1|In phase means that both waves have the same frequency and reach their crests at the same moment.
+is26.158|C1|In reverse bias the depletion layer becomes wider, so hardly any current passes and the resistance is very high.
+kp25.84|C1|In one half-cycle D1 is forward biased and conducts; in the next half D2 does. They work in turn.
+kp26.98|C1|Reverse bias widens the depletion layer, so only a tiny leakage current flows.
+nu25.23|R1|Silicon (Group IV) conducts between a metal and an insulator. Iron, zinc and tungsten are metals.
+nu26.130|R1|A bridge rectifier is made of four diodes, two of which conduct in each half-cycle.
+nu26.131|R1|A diode conducts in one direction only, so it changes AC into DC.
+si26.157|R1|P to negative and N to positive pulls the carriers away from the junction: reverse biased. P to positive is forward biased.
+ba25.139|C1|E = hf. Gamma rays have a higher frequency than X-rays, so each gamma photon has more energy and a shorter wavelength.
+is25.130|A2|Number of photons = total energy ÷ hf. Violet has the highest frequency, so each photon carries most and the fewest are needed.
+kp25.85|R1|Planck: energy comes in packets, E = hf. E = mc² gives the energy of mass and ½mv² kinetic energy.
+nu25.25|R1|Bohr’s second postulate: the angular momentum of the electron is quantised, mvr = nh/2π.
+nu25.32|C2|eV₀ = hf − Φ, so the stopping potential rises with frequency. Intensity changes only the number of electrons.
+nu26.133|C1|In these devices light falling on a surface frees electrons, which is the photoelectric effect.
+is25.138|C1|Each line has energy hf = E₂ − E₁. Lines close together have nearly equal frequencies, so their energies differ only a little.
+is26.160|C1|Electrons that fall from higher to lower levels give out photons of fixed energies, each a coloured line. Rising electrons absorb light.
+nu25.16|C2|Atoms of a gas are far apart and have separate energy levels, so they give separate lines. Hot solids give a continuous and molecules a band spectrum.
+nu25.28|R1|Light given out or absorbed by separate atoms makes the atomic (line) spectrum. Molecules give band spectra.
+nu26.135|C2|Lyman lines end at n = 1, where the energy drop is greatest, so they have the shortest wavelength (ultraviolet).
+pu25.148|R1|The Balmer series ends at n = 2 and its main lines are visible. Lyman is ultraviolet; Paschen, Brackett and Pfund are infrared.
+pu26.139|C1|Each line is made by photons of one energy, from one jump between two levels of the neon atom.
+si26.160|A1|The electron falls from E₁ (higher) to E₂ (lower) and the difference leaves as a photon: hν = E₁ − E₂.
+ba26.152|C1|Gamma rays have no charge, so a field cannot bend them. Alpha (+) and beta (−) bend in opposite directions.
+is25.131|R2|Sodium-24, given as a salt solution, travels in the blood, and its gamma rays show where the flow is blocked. Iodine-131 is for the thyroid and cobalt-60 for treating cancer.
+is26.161|C1|Radioactive decay happens inside the nucleus, so pressure, temperature and chemical state do not change it.
+is26.162|A2|1 → ½ → ¼ → ⅛ takes three half-lives: 3 × 2 = 6 minutes for one-eighth to remain. (The paper printed “will decay”, but its answer fits “will remain”.)
+pu25.140|A1|Each half-life leaves half of what was there: ½ × ½ × ½ = (½)³ = 1/8.
+pu25.155|C1|The strong nuclear force holds the nucleons at very short distances and is stronger than the electric repulsion between protons.
+pu26.136|A2|50% → 25% → 12.5% is two half-lives in 10 s, so one half-life is 5 s.
+pu26.155|C1|Gamma rays from cobalt-60 are aimed at the tumour to kill cancer cells: radiotherapy.
+pu26.156|C2|We cannot say which nucleus will decay next, but each unstable nucleus has the same fixed chance in each second.

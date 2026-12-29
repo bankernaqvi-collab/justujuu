@@ -12,7 +12,7 @@ def H(msg): hard.append(msg)
 def W(msg): warn.append(msg)
 norm = lambda s: re.sub(r'\s+', ' ', str(s).strip().lower()).rstrip('.')
 # ---- questions
-subs = [f for f in glob.glob(DATA + '/*.json') if not re.search(r'/(exam-|skill-|english|search-|syllabus|daily|mdcat-(paper|q|sample|diagnostic))', f)]
+subs = [f for f in glob.glob(DATA + '/*.json') if not re.search(r'/(exam-|skill-|english|search-|syllabus|daily|mdcat-(paper|q-|sample|diagnostic|nums-paper))', f)]
 seen = collections.Counter(); noex = collections.Counter(); texts = []
 for f in subs:
     d = json.load(open(f, encoding='utf-8'))
@@ -48,16 +48,34 @@ for f in subs:
             if _ids.setdefault(i, k) != k: H(f'two questions share the ID {i}: {k[0][:50]} / {_ids[i][0][:50]}')
 # ---- MDCAT papers, unit questions, sample papers, diagnostic (29 Dec 2026)
 _samp = {}
-for f in glob.glob(DATA + '/mdcat-paper-*.json') + glob.glob(DATA + '/mdcat-q-*.json') + glob.glob(DATA + '/mdcat-sample-*.json') + [x for x in (DATA + '/mdcat-diagnostic.json',) if os.path.exists(x)]:
+for f in glob.glob(DATA + '/mdcat-paper-*.json') + glob.glob(DATA + '/mdcat-q-*.json') + glob.glob(DATA + '/mdcat-sample-*.json') + glob.glob(DATA + '/mdcat-nums-paper-*.json') + [x for x in (DATA + '/mdcat-diagnostic.json',) if os.path.exists(x)]:
     d = json.load(open(f, encoding='utf-8')); b = os.path.basename(f); qq = [q for a in d.get('areas', d['topics'] if 'areas' not in d else []) for q in a['qs']]
     for q in qq:
         if not (isinstance(q[2], int) and 0 <= q[2] < len(q[1])) or not q[0].strip() or not all(str(o).strip() for o in q[1]): H(f'MDCAT question invalid: {b} | {q[0][:60]}')
     if 'areas' in d and (len(qq) != d['full'] or [q[8] for q in sorted(qq, key=lambda q: q[8])] != sorted({q[8] for q in qq})): H(f'MDCAT paper order or count wrong: {b}')
     if 'sample' in b:
+        for q in qq:
+            if len(q[1]) != 4 or len(str(q[4]).split()) < 6: H(f'MDCAT sample question without four options or a full explanation: {b} | {q[0][:60]}')
         if [len(a['qs']) for a in d['areas']] != [81, 45, 36, 9, 9]: H(f'MDCAT sample paper weights wrong: {b}')
         for q in qq:
             if norm(q[0]) in _samp: H(f'MDCAT question in two sample papers: {b}, {_samp[norm(q[0])]} | {q[0][:60]}')
             _samp[norm(q[0])] = b
+# the NUMS practice papers must share nothing with the PMDC units, the past papers or the sample papers (audit of 29 Dec 2026)
+_pm = {}
+for f in [x for s in ('biology', 'chemistry', 'physics', 'english', 'logical-reasoning') for x in glob.glob(DATA + f'/mdcat-{s}.json')] + glob.glob(DATA + '/mdcat-paper-*.json'):
+    d = json.load(open(f, encoding='utf-8'))
+    for a in d.get('areas') or d['topics']:
+        for q in a['qs']: _pm[norm(q[0]) + '|' + norm(q[1][q[2]])] = os.path.basename(f)
+for f in glob.glob(DATA + '/mdcat-nums-paper-*.json'):
+    for a in json.load(open(f, encoding='utf-8'))['areas']:
+        for q in a['qs']:
+            k = norm(q[0]) + '|' + norm(q[1][q[2]])
+            if k in _pm: H(f'NUMS paper repeats a question of {_pm[k]}: {q[0][:70]}')
+for f in glob.glob(DATA + '/mdcat-*.json'):
+    if re.search('mdcat-(biology|chemistry|physics|english|logical-reasoning|nums-extra)', f):
+        for t in json.load(open(f, encoding='utf-8'))['topics']:
+            for q in t['qs']:
+                if len(str(q[4] if len(q) > 4 else '').split()) < 5: W(f'MDCAT explanation under five words: {t["name"]} | {q[0][:60]}')
 # ---- mocks
 for f in glob.glob(DATA + '/exam-*.json'):
     d = json.load(open(f, encoding='utf-8')); used = set()
