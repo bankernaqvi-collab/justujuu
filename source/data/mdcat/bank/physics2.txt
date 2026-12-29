@@ -1,0 +1,10 @@
+1¦A3¦A ladder rests against a smooth wall. For equilibrium of a uniform ladder of weight W at angle θ to the ground, the force of the wall is¦(W/2) cot θ¦W tan θ¦W/2¦W sin θ¦Take moments about the foot: N × L sinθ = W × (L/2) cosθ, so N = (W/2) cot θ.
+3¦A3¦A 1000 kg car climbs a slope of 1 in 20 at a steady 10 m s⁻¹ against friction of 300 N (g = 10 m s⁻²). The power is¦8 kW¦5 kW¦3 kW¦100 kW¦Force = 300 + 10 000 ÷ 20 = 800 N. P = Fv = 800 × 10 = 8000 W.
+4¦A3¦A stone on a string goes round in a vertical circle of radius r. The least speed at the top that keeps the string tight is¦√(gr)¦√(2gr)¦√(5gr)¦2gr¦At the top the weight alone gives the centripetal force: mg = mv²/r.
+7¦A3¦An ideal monatomic gas has Cv = 3R/2. The ratio Cp/Cv is¦5/3¦7/5¦3/2¦4/3¦Cp = Cv + R = 5R/2. Divide by 3R/2: 5/3.
+8¦A3¦Charges +4q and +q are a distance d apart. The electric field is zero at a point whose distance from +q is¦d/3¦d/2¦2d/3¦d/4¦4q/(d − x)² = q/x² gives d − x = 2x, so x = d/3.
+9¦A3¦Two resistors in parallel take 4 A in all. One is 6 Ω and the other 3 Ω. The current in the 6 Ω resistor is¦1.33 A¦2.67 A¦2 A¦4 A¦The voltage is the same, so the current divides as 3 : 6. The 6 Ω resistor takes 4 × 3/9 = 1.33 A.
+10¦A3¦A proton and an alpha particle enter the same magnetic field at right angles with the same speed. The ratio of their radii, proton to alpha, is¦1 : 2¦2 : 1¦1 : 4¦1 : 1¦r = mv/qB. The alpha particle has four times the mass and twice the charge, so its radius is twice as large.
+11¦A3¦A rod 0.5 m long moves at 4 m s⁻¹ at right angles to a field of 0.6 T. In a circuit of 3 Ω the current is¦0.4 A¦1.2 A¦3.6 A¦0.1 A¦ε = BLv = 0.6 × 0.5 × 4 = 1.2 V. I = 1.2 ÷ 3 = 0.4 A.
+14¦A3¦Light of frequency f frees electrons with maximum kinetic energy K. With light of frequency 2f it is¦more than 2K¦2K¦less than 2K¦K¦K = hf − φ. For 2f: 2hf − φ = 2K + φ, which is more than 2K.
+16¦A3¦The activity of a sample falls from 800 to 100 counts a second in 24 hours. Its half-life is¦8 hours¦3 hours¦12 hours¦6 hours¦800 → 400 → 200 → 100 is three half-lives, so one is 24 ÷ 3 = 8 hours.

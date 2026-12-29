@@ -40,3 +40,38 @@
 6¦R1¦The simplest amino acid is¦glycine¦alanine¦valine¦lysine¦Its side group is only H, so it has no chiral carbon.
 6¦R2¦The number of naturally occurring amino acids that build proteins is about¦20¦4¦64¦100¦Their order decides the protein. The number of codons is 64.
 6¦R1¦Which compound is aromatic?¦Toluene¦Cyclohexane¦Hexane¦Ethyne¦Toluene is methylbenzene and has a ring of delocalised electrons.
+6¦A3¦The number of moles of oxygen atoms in 9.8 g of H₂SO₄ (molar mass 98) is¦0.4¦0.1¦4¦0.2¦9.8 g is 0.1 mol, and each molecule has four oxygen atoms.
+6¦A3¦3 g of H₂ react with 29 g of O₂ to form water. The reactant left over is¦5 g of O₂¦1 g of H₂¦26 g of O₂¦nothing¦3 g of H₂ is 1.5 mol and needs 0.75 mol = 24 g of O₂, so 5 g of oxygen is left.
+6¦A3¦The pressure of a fixed amount of gas is doubled and its kelvin temperature is made three times. The volume becomes¦1.5 times¦6 times¦2/3 of the first¦the same¦V = nRT/P, so it changes by 3/2 = 1.5.
+6¦A3¦Equal volumes of 0.02 M HCl and pure water are mixed. The pH of the solution is¦2¦1¦12¦0.02¦The volume doubles, so [H⁺] falls to 0.01 = 10⁻² mol dm⁻³ and the pH is 2.
+6¦A3¦The oxidation number of chromium in Cr₂O₇²⁻ is¦+6¦+7¦+3¦+12¦2x + 7(−2) = −2, so 2x = 12 and x = +6.
+6¦C3¦AlCl₃ exists as Al₂Cl₆ in the vapour. The bond that joins the two units is a¦coordinate covalent bond from Cl to Al¦hydrogen bond¦metallic bond¦pure ionic bond¦Aluminium has only six electrons around it. A chlorine atom of the other unit gives a lone pair.
+6¦A3¦The rate constant of a reaction has the unit dm³ mol⁻¹ s⁻¹. The order of the reaction is¦2¦0¦1¦3¦Rate (mol dm⁻³ s⁻¹) = k × concentration². This gives k in dm³ mol⁻¹ s⁻¹.
+6¦C3¦The boiling point of HF is much higher than that of HCl although its molecules are lighter because HF has¦strong hydrogen bonds¦stronger London forces¦a larger molar mass¦free ions¦Fluorine is small and the most electronegative element, so hydrogen bonds are strong. HCl has only weaker dipole forces.
+6¦A3¦Methylbenzene is oxidised by hot KMnO₄ and the product is nitrated once. The final product is¦3-nitrobenzoic acid¦2-nitrotoluene¦4-nitrobenzoic acid¦nitrobenzene¦–CH₃ becomes –COOH, which takes electrons away and sends the next group to the meta position.
+6¦A3¦Which of these gives a primary alcohol with CH₃MgBr followed by acid and water?¦Methanal¦Ethanal¦Propanone¦Butanone¦HCHO gives CH₃CH₂OH. Other aldehydes give secondary and ketones tertiary alcohols.
+6¦A2¦The number of molecules in 11 g of CO₂ (molar mass 44) is¦1.5 × 10²³¦6.02 × 10²³¦3 × 10²³¦2.4 × 10²⁴¦11 ÷ 44 = 0.25 mol, and 0.25 × 6.02 × 10²³ = 1.5 × 10²³.
+6¦A2¦The volume at STP of 8.5 g of ammonia (molar mass 17) is¦11.2 dm³¦22.4 dm³¦5.6 dm³¦8.5 dm³¦8.5 ÷ 17 = 0.5 mol, and 0.5 × 22.4 = 11.2 dm³.
+6¦A2¦A reaction should give 40 g of product but gives 30 g. The percentage yield is¦75%¦133%¦25%¦70%¦30 ÷ 40 × 100 = 75%. A yield cannot be more than 100%.
+6¦A2¦The number of orbitals in the shell n = 3 is¦9¦3¦18¦6¦A shell has n² orbitals: one 3s, three 3p and five 3d.
+6¦C2¦Two electrons in one orbital must have¦opposite spins¦the same spin¦different values of n¦different values of l¦This is Pauli's exclusion principle: no two electrons of an atom have all four quantum numbers the same.
+6¦A2¦A gas has a volume of 300 cm³ at 27 °C. At the same pressure its volume at 127 °C is¦400 cm³¦1411 cm³¦225 cm³¦600 cm³¦V/T is constant: 300 × 400/300 = 400 cm³. Temperatures must be in kelvin.
+6¦C2¦Water kept in an earthen pot stays cool because¦the fastest molecules leave by evaporation¦clay gives out cold¦the pot keeps out air¦water loses its hydrogen bonds¦Water seeps out and evaporates. The molecules left behind have a lower average energy.
+6¦C2¦Sulphuric acid is thick and flows slowly because its molecules¦form many hydrogen bonds¦are ionic solids¦have no attraction¦are very light¦Each molecule has two O–H groups and more oxygen atoms, so the molecules hold one another strongly.
+6¦C2¦Graphite conducts electricity but diamond does not, because graphite has¦delocalised electrons between its carbon layers¦free ions¦metal atoms¦weaker nuclei¦In graphite each carbon is sp² and keeps one free electron. In diamond all four electrons are in sigma bonds.
+6¦C2¦In the Haber process for ammonia, a temperature of about 450 °C is used although the reaction is exothermic, because at lower temperatures¦the reaction is too slow¦the yield is lower¦ammonia explodes¦the catalyst melts¦Low temperature would favour ammonia, but it would take too long to form. The value chosen is a compromise.
+6¦C2¦Adding NaCl to a saturated solution of AgCl¦makes some AgCl settle out¦dissolves more AgCl¦changes the Ksp¦has no effect¦The common ion Cl⁻ raises the ionic product above Ksp, so AgCl precipitates.
+6¦A2¦The rate equation is rate = k[A]²[B]. If [B] is made three times and [A] is kept, the rate becomes¦3 times¦9 times¦6 times¦27 times¦The rate is first order in B.
+6¦C2¦Finely powdered zinc reacts faster with acid than a lump of the same mass because the powder has¦a larger surface area¦a lower activation energy¦more moles¦a higher oxidation number¦Reaction happens at the surface, and the powder has much more of it.
+6¦A2¦ΔH for H₂ + ½O₂ → H₂O(l) is −286 kJ mol⁻¹. The heat given out by burning 4 g of hydrogen is¦572 kJ¦286 kJ¦1144 kJ¦143 kJ¦4 g of H₂ is 2 mol, and 2 × 286 = 572 kJ.
+6¦C2¦Zinc protects iron from rusting even when the coating is scratched because zinc¦gives up electrons more easily than iron¦is harder than iron¦does not react with air¦forms an alloy with rust¦Zinc has the lower reduction potential, so it is oxidised in place of iron.
+6¦C2¦The molecule with a linear shape is¦BeCl₂¦H₂O¦NH₃¦SO₂¦Beryllium has two bond pairs and no lone pair, so the angle is 180°.
+6¦C2¦In group VII the boiling points rise from fluorine to iodine because¦London forces become stronger¦the covalent bonds become stronger¦hydrogen bonds form¦the molecules become ionic¦Larger molecules have more electrons and are more easily polarised.
+6¦C2¦Beryllium differs from the other elements of its group mainly because of its¦small size and high charge density¦large atomic radius¦radioactivity¦completely filled d subshell¦Be²⁺ would be so small that it pulls electrons towards itself, so its compounds are mainly covalent.
+6¦A2¦Ethene is changed into ethanol by¦adding H₂SO₄ and then water¦adding bromine¦heating with Ni and H₂¦treating with alcoholic KOH¦Ethyl hydrogen sulphate forms first, and water changes it into ethanol: hydration.
+6¦A2¦Which test tells ethene from ethane?¦Bromine water loses its colour with ethene¦Litmus turns red with ethane¦Ethane gives a silver mirror¦Ethene turns lime water milky¦The double bond of ethene adds bromine. Ethane has no double bond.
+6¦C2¦In the nitration of benzene the attacking particle is¦NO₂⁺¦NO₃⁻¦NO₂⁻¦HNO₃¦Concentrated H₂SO₄ takes –OH from HNO₃ and leaves the nitronium ion, a strong electrophile.
+6¦C2¦Alkyl iodides react faster than alkyl chlorides with NaOH because¦the C–I bond is weaker¦iodine is more electronegative¦the C–I bond is shorter¦iodides are gases¦Iodine is large, so its bond with carbon is long and breaks easily.
+6¦A2¦Ethanol and ethanoic acid can be told apart with¦sodium hydrogencarbonate solution¦sodium metal¦water¦blue ink¦The acid gives bubbles of CO₂. Sodium gives hydrogen with both of them.
+6¦A2¦Ethanal is changed into ethanol by¦NaBH₄¦acidified K₂Cr₂O₇¦Tollens' reagent¦concentrated H₂SO₄¦NaBH₄ is a reducing agent that adds hydrogen to the C=O group. The others here oxidise or dehydrate.
+6¦C2¦Glycine in a neutral solution exists mainly as¦a zwitterion¦a positive ion only¦a negative ion only¦an uncharged molecule¦The –COOH gives its proton to the –NH₂, so the molecule has both charges and no net charge.

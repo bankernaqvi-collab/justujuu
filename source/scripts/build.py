@@ -1346,7 +1346,7 @@ def _cat_active(path):
 # Code version tag (13 Dec 2026): a phone with an old saved app.js or firebase-config.js ran in preview mode after the Firebase
 # switch. Every page now carries the Firebase settings inline and links the code as file?v=<hash>, so a new build is always fresh.
 import hashlib as _hl
-_ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'gre.js', 'community-lib.js', 'community.js', 'community-desk.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
+_ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'gre.js', 'mdcat.js', 'community-lib.js', 'community.js', 'community-desk.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
 _FC_SRC = os.path.join(SRC, 'firebase-config.js')
 _FC_INLINE = re.sub(r'/\*.*?\*/', '', open(_FC_SRC).read(), flags=re.S).strip() if os.path.exists(_FC_SRC) else ''
 JOB_CLOSE = {}   # job-advertisement page -> last date (ISO), filled from UPCOMING
@@ -1354,7 +1354,7 @@ _DESC_SEEN = {}   # SEO (24 Dec 2026): no two pages share a description
 # Search visibility (owner, 29 Dec 2026). NOINDEX: tools, personal screens and app screens with no study text; Google may
 # read them (never block them in robots.txt, or it cannot see the tag) but does not list them, and they stay out of the sitemap.
 NOINDEX = {'login.html', 'account.html', '404.html', 'answer-desk.html', 'offline.html', 'start.html', 'start-exams.html', 'start-more.html',
-           'search.html', 'revision.html', 'community-ask.html', 'community-me.html', 'community-desk.html', 'community-shell.html', 'english/my-progress.html', 'gre/my-progress.html', 'exams/supreme-court-ldc-protocol-2026.html'}
+           'search.html', 'revision.html', 'community-ask.html', 'community-me.html', 'community-desk.html', 'community-shell.html', 'english/my-progress.html', 'gre/my-progress.html', 'mdcat/my-progress.html', 'mdcat/my-plan.html', 'exams/supreme-court-ldc-protocol-2026.html'}
 # CANON: a page that is over 90% the same text as another page names that page as the original (both stay open to students).
 CANON = {'notes/judicial-law-specific-relief-act-1877/chapter-9-receivers.html': 'notes/judicial-law-code-of-civil-procedure-1908/chapter-11-interim-relief-arrest-and-attachment-before-judgment-injunc',
          'notes/judicial-law-code-of-criminal-procedure-1898/chapter-7-confessions-and-statements-of-the-accused.html': 'notes/judicial-law-qanun-e-shahadat-order-1984/chapter-5-confessions',
@@ -1362,6 +1362,14 @@ CANON = {'notes/judicial-law-specific-relief-act-1877/chapter-9-receivers.html':
 def page(path, title, desc, body, active='', urdu=False, head_extra='', og='assets/og.png'):
     depth = path.count('/')
     root = '/' if path in ('404.html', 'community-shell.html') else '../' * depth
+    if re.match(r'(mdcat[./]|mcqs/mdcat|exams/mdcat)', path): body += f'<script src="{root}assets/mdcat.js?v={_ASSET_V}" defer></script>'
+    if path.startswith(('mdcat', 'mcqs/mdcat', 'exams/mdcat')) and 'class="crumb"' in body:   # MDCAT technical audit, 29 Dec 2026 (item 14)
+        _cr = re.search(r'<p class="crumb">(.*?)</p>', body, re.S).group(1); _it = []
+        for _pt in _cr.split(' › '):
+            _hm = re.search(r'href="([^"]+)"', _pt); _nm = html.unescape(re.sub(r'<[^>]+>', '', _pt)).strip()
+            _u = DOMAIN + '/' + re.sub(r'(^|/)index$', '', re.sub(r'\.html(?=#|$)', '', os.path.normpath(os.path.join(os.path.dirname(path), _hm.group(1))))) if _hm else ''
+            if _nm: _it.append({'@type': 'ListItem', 'position': len(_it) + 1, 'name': _nm, **({'item': _u} if _u else {})})
+        head_extra += '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': _it}, ensure_ascii=False).replace('</', '<\\/') + '</script>'
     canon = DOMAIN + '/' + ('' if path == 'index.html' else path[:-5])
     if path in CANON: canon = DOMAIN + '/' + CANON[path]
     elif path not in NOINDEX: urls.append(canon)
@@ -2802,16 +2810,16 @@ if MDCAT:   # MDCAT mocks: a new paper every time, from the unit questions (ever
       'facts': [('Questions', '180 MCQs, one mark each'), ('Time', '3 hours'), ('Biology', '81 (45%)'), ('Chemistry', '45 (25%)'), ('Physics', '36 (20%)'), ('English and Logical Reasoning', '9 each (5% each)'), ('Negative marking', 'None'), ('To pass', '55% for MBBS (99 marks), 50% for BDS (90 marks)')],
       'source': 'Pakistan Medical and Dental Council (PMDC), notice of MDCAT 2026 and the MDCAT curriculum.',
       'extra': '', 'full': 180, 'mins': 180, 'pass': 55,
-      'pnote': 'Section weights are PMDC’s. The full mock is 180 MCQs in 180 minutes, like the real paper; shorter tests keep the same balance. There is no negative marking, so answer every question.',
+      'pnote': 'Section weights are PMDC’s. The full mock is 180 MCQs in 180 minutes with PMDC’s mix of 15% easy, 70% moderate and 15% difficult questions; shorter tests keep the same balance. There is no negative marking, so answer every question.',
       'areas': [('Biology', 81, _mk('Biology'), []), ('Chemistry', 45, _mk('Chemistry'), []), ('Physics', 36, _mk('Physics'), []), ('English', 9, _mk('English'), []), ('Logical Reasoning', 9, _mk('Logical Reasoning'), [])],
       'note': 'Section weights are PMDC’s for MDCAT 2025 and 2026. PMDC had not announced a new pattern for 2027 when this page was written (29 December 2026).'})
     EXAMS.append({'slug': 'mdcat-nums-mock-test', 'short': 'NUMS MDCAT', 'org': 'NUMS', 'title': 'NUMS MDCAT Mock Test (Paper I)', 'badge': 'NUMS 2027: date awaited', 'closing': '', 'site': 'numspak.edu.pk',
       'intro': 'The National University of Medical Sciences (NUMS) holds its own MDCAT for the Army medical colleges. This mock follows Paper I of 2026: 150 MCQs in 2 hours 45 minutes, with Biology 55, Chemistry 40, Physics 40 and English 15. A new paper every time, with explanations.',
       'facts': [('Paper I', '150 MCQs in 2 hours 45 minutes'), ('Biology', '55'), ('Chemistry', '40'), ('Physics', '40'), ('English', '15'), ('Paper II', '50 psychological questions in 15 minutes (not in this mock)'), ('Negative marking', 'None'), ('To pass', '55% for MBBS, 50% for BDS')],
       'source': 'National University of Medical Sciences, MDCAT 2026 information (numspak.edu.pk).', 'extra': '', 'full': 150, 'mins': 165, 'pass': 55,
-      'pnote': 'Paper I of the NUMS MDCAT: 150 MCQs in 165 minutes, with no negative marking. Shorter tests keep the same balance.',
-      'areas': [('Biology', 55, _nx(1, 6) + _mk('Biology', 1, 14), []), ('Chemistry', 40, _nx(7, 7) + _mk('Chemistry', 1, 19), []), ('Physics', 40, _nx(8, 8) + [x for x in _mk('Physics') if x[1] not in ('Vectors and equilibrium', 'Fluid dynamics', 'Alternating current')], []), ('English', 15, _nx(9, 9) + _mk('English'), [])],
-      'note': 'This mock mixes questions written only for NUMS with questions from the units that NUMS shares with PMDC. Units that NUMS leaves out (homeostasis, biotechnology, industrial chemistry, vectors, fluids and alternating current) are not used. For a paper with no PMDC question at all, take the NUMS practice paper in the NUMS section. Section weights are those NUMS gave for 2026. Confirm the next pattern on numspak.edu.pk.'})
+      'pnote': 'Paper I of the NUMS MDCAT: 150 MCQs in 165 minutes, with no negative marking, 20% easy, 60% moderate and 20% difficult. Shorter tests keep the same balance.',
+      'areas': [('Biology', 55, _nx(1, 6), []), ('Chemistry', 40, _nx(7, 7), []), ('Physics', 40, _nx(8, 8), []), ('English', 15, _nx(9, 9), [])],
+      'note': 'This mock has its own question bank: questions written only for NUMS, and questions asked in the NUMS papers of 2025 and 2026, each with an explanation. None of them is in our PMDC mock, unit tests or diagnostic. The mix is NUMS’s own: 20% easy, 60% moderate and 20% difficult. Section weights are those NUMS gave for 2026. Confirm the next pattern on numspak.edu.pk.'})
 # (GRE audit, 28 Dec 2026: the mixed 54-question 'GRE practice test' is replaced by the GRE simulator, gre/simulator.html)
 
 for ex in EXAMS:   # the economy statistics page, highlighted on the economy exam pages
@@ -6332,6 +6340,7 @@ shutil.copy(os.path.join(SRC, 'style.css'), os.path.join(PUB, 'assets', 'style.c
 shutil.copy(os.path.join(SRC, 'app.js'), os.path.join(PUB, 'assets', 'app.js'))
 shutil.copy(os.path.join(SRC, 'revise.js'), os.path.join(PUB, 'assets', 'revise.js'))
 if os.path.exists(os.path.join(SRC, 'english.js')): shutil.copy(os.path.join(SRC, 'english.js'), os.path.join(PUB, 'assets', 'english.js'))
+if os.path.exists(os.path.join(SRC, 'mdcat.js')): shutil.copy(os.path.join(SRC, 'mdcat.js'), os.path.join(PUB, 'assets', 'mdcat.js'))
 if os.path.exists(os.path.join(SRC, 'gre.js')): shutil.copy(os.path.join(SRC, 'gre.js'), os.path.join(PUB, 'assets', 'gre.js'))
 for _f in ('community-lib.js', 'community.js', 'community-desk.js'): shutil.copy(os.path.join(SRC, _f), os.path.join(PUB, 'assets', _f))
 if os.path.exists(os.path.join(SRC, 'og.png')): shutil.copy(os.path.join(SRC, 'og.png'), os.path.join(PUB, 'assets', 'og.png'))   # share image for WhatsApp and Facebook
@@ -7125,6 +7134,12 @@ service cloud.firestore {
       match /english/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
       }
+      // MDCAT corner: one progress document per student (units done, test history, plan, admission reminders), stored as text.
+      match /mdcat/{doc} {
+        allow read, delete: if request.auth != null && request.auth.uid == uid && doc == 'progress';
+        allow write: if request.auth != null && request.auth.uid == uid && doc == 'progress'
+          && request.resource.data.keys().hasOnly(['j', 'ts']) && request.resource.data.j is string && request.resource.data.j.size() < 700000;
+      }
       // GRE corner: one progress document per student (simulator results, practice, essays, study plan).
       match /gre/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
@@ -7210,7 +7225,7 @@ service cloud.firestore {
         && request.resource.data.email == request.auth.token.email
         && request.resource.data.name is string && request.resource.data.name.size() <= 60
         && request.resource.data.topics is list && request.resource.data.topics.size() >= 1 && request.resource.data.topics.size() <= 5
-        && request.resource.data.topics.hasOnly(['judicial', 'pms', 'css', 'jobs', 'hec'])
+        && request.resource.data.topics.hasOnly(['judicial', 'pms', 'css', 'jobs', 'hec', 'mdcat'])
         && request.resource.data.at == request.time;
       allow delete: if request.auth != null && request.auth.uid == uid;
     }

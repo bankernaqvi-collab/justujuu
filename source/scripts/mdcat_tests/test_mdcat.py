@@ -37,7 +37,7 @@ with sync_playwright() as p:
         pg.wait_for_selector('#testmount .big'); T(f'{url}: score {good}/{d["full"]}', pg.locator('#testmount .big').inner_text() == f'{good}/{d["full"]}')
         T(f'{url}: subject analysis', all(s in pg.locator('#testmount').inner_text() for s in {x[1] for x in Q}))
         if SH: pg.screenshot(path=f'{SH}/result.png', full_page=False)
-    take('mdcat/papers/punjab-2025.html', 'mdcat-paper-punjab-2025.json', 180); take('mdcat/papers/kp-2022.html', 'mdcat-paper-kp-2022.json', 200); take('mdcat/sample-paper-1.html', 'mdcat-sample-1.json', 180); take('mdcat/diagnostic.html', 'mdcat-diagnostic.json', 63, 1)
+    take('mdcat/papers/punjab-2025.html', 'mdcat-paper-punjab-2025.json', 180); take('mdcat/papers/kp-2022.html', 'mdcat-paper-kp-2022.json', 200); take('mdcat/sample-paper-1.html', 'mdcat-sample-1.json', 180); take('mdcat/diagnostic.html', 'mdcat-diagnostic-a.json', 63, 1)
     go('mdcat/papers/nums-2026.html', 'paper'); T('answers hidden first', not pg.locator('.mpa').first.is_visible()); pg.click('#mpt'); T('answers shown', pg.locator('.mpa').first.is_visible())
     if SH: pg.locator('#read').scroll_into_view_if_needed(); pg.screenshot(path=f'{SH}/read.png')
     rel = pg.goto(B + 'mdcat/questions.html') and pg.locator('.topic a.t').first.get_attribute('href'); go('mdcat/' + rel, 'uq'); pg.wait_for_selector('#tStart'); T('unit test loads', True)

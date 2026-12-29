@@ -1,0 +1,108 @@
+nu26.1|R2|gp120 on the outside of HIV binds the CD4 receptor. gp41, which crosses the envelope, then fuses the virus with the cell.
+nu26.2|R1|Reverse transcriptase copies RNA into DNA. The copy is called cDNA because it is complementary to the RNA.
+nu26.3|R1|In 1796 Jenner used matter from a cowpox sore to protect a boy against smallpox.
+nu26.8|R2|Electrons pass from coenzyme Q to cytochromes b, c, a and a₃, and then to oxygen.
+nu26.13|R1|Water is about 85% of brain cells and only about 20% of bone cells.
+nu26.17|R2|Cellulose is the most abundant organic compound on earth. Chitin, in arthropods and fungi, comes second.
+nu26.19|C2|The middle lamella is made of calcium and magnesium pectates, so it cannot form without these ions.
+nu26.23|R2|An onion root-tip cell has 16 chromosomes (2n = 16), which is why it is used to show mitosis.
+nu26.26|C2|The hypothalamus senses the concentration of the blood and makes ADH. Damage to it upsets the water balance.
+nu26.28|R2|Cerebrospinal fluid fills the subarachnoid space, between the arachnoid mater and the pia mater.
+nu26.29|R1|After growth stops, growth hormone still promotes protein synthesis and repair of tissues.
+nu26.37|R2|Urease acts on urea only: absolute specificity. Hexokinase acts on several hexoses.
+nu26.48|C2|Actin slides inwards over myosin, so the I band becomes shorter and the H zone disappears. The A band stays the same.
+nu26.49|R1|Rhizobium in the root nodules of legumes fixes nitrogen. Nitrosomonas oxidizes ammonia.
+nu26.51|R1|Sperms form best at about 2°C below body temperature, which the scrotum provides.
+nu26.52|C3|Without a zygote there is no hCG. LH falls, the corpus luteum breaks down, and progesterone falls with it, so menstruation begins.
+nu26.54|R1|Pepsin and trypsin cut proteins into shorter chains and erepsin finishes the work. Amylase acts on starch and lipase on fat.
+nu25.97|R2|Hexokinase uses ATP as a complex with Mg²⁺, so magnesium is its activator.
+nu25.104|C2|Homologous organs have the same basic plan with different work, like the forelimb of a bird and the flipper of a whale.
+nu25.105|R1|The fossil record shows fishes first, then amphibians, reptiles and birds.
+nu25.108|R1|The mitral (bicuspid) valve lies between the left atrium and left ventricle. The tricuspid is on the right.
+nu25.116|R2|Lophotrichous bacteria have a tuft of flagella at one pole. Peritrichous ones have them all round.
+nu25.117|R2|The BCG vaccine is a weakened strain of Mycobacterium bovis.
+nu25.118|R1|A facultative anaerobe uses oxygen when it is present and ferments or respires without it when it is absent.
+nu25.126|C1|The wall of the stomach has smooth muscle. The heart has cardiac muscle and the tongue has skeletal muscle.
+nu25.127|C2|Linked genes lie on one chromosome and are inherited together, against the law of independent assortment.
+nu25.129|R1|In autophagy a lysosome digests worn-out parts of its own cell. In autolysis the whole cell is destroyed.
+nu25.136|R2|During the refractory period the pumps restore the resting distribution of ions, and the neuron cannot be excited normally.
+nu25.140|R1|The cerebellum stores and coordinates learned movements, such as cycling.
+nu25.142|R2|Annelids have a body cavity fully lined by mesoderm: a true coelom. Flatworms are acoelomate.
+nu26.56|R1|One mole of any particle is 6.02 × 10²³ of it. Na⁺ is an ion, so we count ions.
+nu26.58|C2|By the n + l rule: 4s = 4, 3d = 5, 4p = 5 with the larger n, 5s = 5 with the largest n. So 4s < 3d < 4p < 5s.
+nu26.59|R1|At constant temperature the product PV of a fixed mass of gas is constant, so P₁V₁ = P₂V₂.
+nu26.60|R1|0 K is −273.16°C on the Celsius scale used by the textbook.
+nu26.61|C1|At a height the external pressure is lower, so water boils below 100°C and the egg cooks more slowly.
+nu26.62|C2|Both are non-polar. The large electron cloud of iodine is easily polarized, so its London forces are strong enough to make it a solid.
+nu26.64|R3|Habit modification: sodium chloride crystallises as cubes from pure water, but as octahedra when 10% urea is present.
+nu26.65|C1|Kp = Kc(RT)^Δn. When Δn is zero, (RT)⁰ = 1 and the two are equal.
+nu26.66|R1|Buffers, mainly HCO₃⁻ and H₂CO₃, keep the blood at about pH 7.35 to 7.4.
+nu26.68|R2|The Arrhenius equation is k = Ae^(−Ea/RT). A is the frequency factor and the power has a negative sign.
+nu26.69|R2|By Hess's law the total enthalpy change round a closed cycle is zero.
+nu26.73|C1|Bonding lowers the potential energy of the atoms, and this makes the molecule stable.
+nu26.74|R1|O=O has one sigma bond by end-on overlap and one pi bond by sideways overlap.
+nu26.78|C3|Going down, the atoms get larger and the electrons are held less tightly by the nuclei, so the metallic bond gets weaker. The other three properties increase.
+nu26.80|C2|Pyrrole has nitrogen in its ring, so it is a heterocyclic compound. The others are rings of carbon only.
+nu26.82|R1|Concentrated H₂SO₄ at 170°C removes one water molecule from one alcohol molecule and gives an alkene. At 140°C an ether forms.
+nu26.83|A2|The chain has six carbons. Counting from the left, the double bond begins at carbon 2: hex-2-ene.
+nu26.90|A3|The CHO carbon is number 1. The longest chain through it has five carbons, with ethyl on carbon 2 and methyl on carbon 3: 2-ethyl-3-methylpentanal.
+nu26.93|C1|2RCOOH + 2Na → 2RCOONa + H₂. An active metal displaces hydrogen from an acid.
+nu25.42|R1|A hydrogen atom is about 1837 times as heavy as an electron.
+nu25.44|C1|Each concentration takes its own order as a power: first order in A and third in B gives k[A][B]³.
+nu25.48|A2|H is +1 and two O are −4, so Cl must be +3 for the sum to be zero.
+nu25.51|C2|This is the Lucas test. A tertiary alcohol, 2-methyl-2-butanol, reacts fastest and gives an oily layer of the chloride.
+nu25.52|R2|Formalin is 40% formaldehyde, 8% methanol and 52% water. The methanol stops it from polymerizing.
+nu25.55|C1|Acids give carbon dioxide with carbonates and hydrogencarbonates. This is a test for the –COOH group.
+nu25.59|R1|Ferritin stores iron, mainly in the liver.
+nu25.60|R3|Ceruloplasmin carries most of the copper in the blood. Iron is carried by transferrin.
+nu25.63|C2|Metallic bonds get weaker down group IA, so caesium, with the largest atoms here, boils at the lowest temperature.
+nu25.66|R2|SO₃ is short of electrons at sulphur, so it attacks the benzene ring as an electrophile.
+nu25.67|C3|The first HBr gives CH₂=CHBr. By Markovnikov's rule the second bromine goes to the same carbon: 1,1-dibromoethane.
+nu25.68|C2|Alkenes react fastest with electrophiles. The pi electrons of alkynes are held more tightly, and alkanes have none.
+nu25.69|C3|The carbocation is flat, with an empty p orbital. The nucleophile can enter from either side, so a racemic mixture forms.
+nu25.70|C2|When the C–O bond breaks a carbocation forms, and it is most stable when tertiary.
+nu25.71|A3|2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. 40 g is 1 mol of NaOH and 49 g is 0.5 mol of acid, an exact match, so 1 mol of water forms.
+nu25.72|R2|A subshell has 2l + 1 orbitals with two electrons each: 2(2l + 1).
+nu25.74|R2|The average kinetic energy of one molecule is 3RT/2N(A), so it depends on temperature only.
+nu25.78|C2|Hydrogen bonding needs H joined to F, O or N. Silicon is not electronegative enough.
+nu26.101|A1|K.E. is proportional to v², so twice the speed gives four times the energy.
+nu26.104|A2|1 kWh = 3.6 MJ, so 3 kWh = 10.8 MJ.
+nu26.106|R1|Torque does for rotation what force does for straight-line motion: τ = Iα.
+nu26.108|R1|180° = π rad, so 1° = π/180 rad.
+nu26.109|C1|Velocity is along the tangent and centripetal acceleration along the radius, so the angle is 90° = π/2.
+nu26.112|R1|Light from a star coming nearer is shifted to a shorter wavelength: blue shift. A receding star shows red shift.
+nu26.114|C2|In metabolism the energy of food changes into work, heat and stored energy, and the total is conserved. This is the first law.
+nu26.119|C1|Half-life is fixed for each isotope. Temperature, pressure and amount do not change it.
+nu26.120|C2|Ohm × farad = (V/A) × (C/V) = C/A = second. RC is the time constant.
+nu26.121|R1|α = (Rₜ − R₀) ÷ R₀t: the fractional change in resistance per kelvin.
+nu26.123|R1|In semiconductors heat frees more charge carriers, so the resistance falls: a negative temperature coefficient.
+nu26.128|A1|ε = N ΔΦ/Δt. Twice the turns gives twice the emf for the same change of flux.
+nu26.132|C2|A photon has zero rest mass but has momentum p = h/λ.
+nu25.2|A1|F = qvB sinθ. With v = 0 the force is zero.
+nu25.3|A2|f = qB ÷ 2πm. Doubling the mass halves the frequency.
+nu25.7|A1|1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J = 3.6 MJ.
+nu25.10|R1|Impulse F × t equals the change in momentum, from Newton's second law.
+nu25.13|R1|Curl the fingers of the right hand in the sense of rotation. The thumb shows the direction of the angular velocity.
+nu25.15|A1|R = v² sin2θ ÷ g is greatest when sin2θ = 1, so θ = 45°.
+nu25.18|C1|Work done against friction becomes internal energy, so the hands get warm.
+nu25.21|C2|W = Fd cosθ, and cosθ is positive for angles below 90°.
+nu25.27|C3|When the plane of the coil is perpendicular to B the flux is greatest, but its rate of change is zero, so the emf is zero.
+nu25.30|C2|The centripetal force is always at right angles to the motion, so W = Fd cos90° = 0.
+nu25.31|R1|Water needs 4200 J to warm 1 kg by 1 K, far more than metals or glass.
+nu25.33|R1|The power of a lens is 1/f with f in metres. Its unit is the dioptre.
+nu25.35|A2|30 days are three half-lives: ½ × ½ × ½ = 1/8.
+nu25.36|C1|Only transverse waves can be polarized, and sound is longitudinal.
+nu25.37|R2|The potential rises from 0 to V during charging, so the average is V/2 and the energy is ½QV.
+nu25.38|C1|Polarization is possible only with transverse waves. Interference and diffraction occur with both kinds.
+nu25.40|R1|A diode passes current in one direction only and changes AC into pulsating DC: rectification.
+nu26.136|C1|Clarity is clearness. Its opposite is vagueness.
+nu26.137|C1|To evict is to force a tenant to leave a house, here because the rent was not paid.
+nu26.140|C2|It has one main clause (we feel …) and one dependent clause (each time one of us touches the soil), so it is complex.
+nu26.141|C2|The words "the great English poet" only add information about Milton, so a comma stands on each side, and "poet" is a common noun here.
+nu26.146|C3|"Anything but" means "certainly not": he is certainly not a liar.
+nu26.149|C1|Profoundly means deeply: to think hard about something, not on the surface.
+nu26.150|C2|To take something with a pinch of salt is not to believe it fully or not to take it seriously.
+nu25.83|C2|The clause does the work of a noun: it is the subject of "is fine".
+nu25.86|C2|"Had he been there" means "If he had been there", so the main clause needs "would have seen".
+nu25.90|C2|The clause "(that) you have already read this book" is the object of "know", so it is a noun clause.
+nu25.92|C1|We abstain from something, are accused of it, desirous of it and ignorant of it.

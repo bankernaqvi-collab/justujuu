@@ -48,7 +48,7 @@ for f in subs:
             if _ids.setdefault(i, k) != k: H(f'two questions share the ID {i}: {k[0][:50]} / {_ids[i][0][:50]}')
 # ---- MDCAT papers, unit questions, sample papers, diagnostic (29 Dec 2026)
 _samp = {}
-for f in glob.glob(DATA + '/mdcat-paper-*.json') + glob.glob(DATA + '/mdcat-q-*.json') + glob.glob(DATA + '/mdcat-sample-*.json') + glob.glob(DATA + '/mdcat-nums-paper-*.json') + [x for x in (DATA + '/mdcat-diagnostic.json',) if os.path.exists(x)]:
+for f in glob.glob(DATA + '/mdcat-paper-*.json') + glob.glob(DATA + '/mdcat-q-*.json') + glob.glob(DATA + '/mdcat-sample-*.json') + glob.glob(DATA + '/mdcat-nums-paper-*.json') + glob.glob(DATA + '/mdcat-diagnostic-*.json'):
     d = json.load(open(f, encoding='utf-8')); b = os.path.basename(f); qq = [q for a in d.get('areas', d['topics'] if 'areas' not in d else []) for q in a['qs']]
     for q in qq:
         if not (isinstance(q[2], int) and 0 <= q[2] < len(q[1])) or not q[0].strip() or not all(str(o).strip() for o in q[1]): H(f'MDCAT question invalid: {b} | {q[0][:60]}')
@@ -76,6 +76,69 @@ for f in glob.glob(DATA + '/mdcat-*.json'):
         for t in json.load(open(f, encoding='utf-8'))['topics']:
             for q in t['qs']:
                 if len(str(q[4] if len(q) > 4 else '').split()) < 5: W(f'MDCAT explanation under five words: {t["name"]} | {q[0][:60]}')
+# ---- MDCAT technical audit (29 Dec 2026, items 3, 4 and 6): repeated questions, repeated options, invalid answers, missing explanations,
+# missing pictures, separate banks and the official difficulty mix. The figures go to qa-report.txt under "MDCAT bank".
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mdcat_more as _MM
+_mq = lambda t: re.sub(r'[^a-z0-9²³⁰-⁹₀-₉⁺⁻+=αβγθλπ.\-/]', '', re.sub(r'<[^>]+>', '', t.lower()))
+_opt = lambda o: re.sub(r'\s+', ' ', str(o)).strip().rstrip('.')
+_grams = lambda t: {t[i:i + 4] for i in range(len(t) - 3)}
+_banks = {}; _rep = collections.Counter()
+def _load(name, files, key='areas'):
+    L = []
+    for f in files:
+        d = json.load(open(f, encoding='utf-8'))
+        for a in d.get('areas') or d['topics']:
+            for q in a['qs']: L.append((os.path.basename(f), a.get('name', ''), q))
+    _banks[name] = L
+_load('PMDC mock', [DATA + '/exam-mdcat-mock-test.json']); _load('NUMS mock', [DATA + '/exam-mdcat-nums-mock-test.json']); _load('diagnostic', sorted(glob.glob(DATA + '/mdcat-diagnostic-*.json')))
+_load('units', [DATA + f'/mdcat-{s}.json' for s in ('biology', 'chemistry', 'physics', 'english', 'logical-reasoning')]); _load('NUMS units', [DATA + '/mdcat-nums-extra.json']); _load('sample papers', sorted(glob.glob(DATA + '/mdcat-sample-*.json'))); _load('past papers', sorted(glob.glob(DATA + '/mdcat-paper-*.json')))
+for n, L in _banks.items():
+    seen = {}
+    for f, a, q in L:
+        _rep[n + ': questions'] += 1; where = f'{n} | {f} | {q[0][:70]}'; o = [_opt(x) for x in q[1]]
+        if not (isinstance(q[2], int) and 0 <= q[2] < len(q[1])): H('MDCAT invalid answer: ' + where)
+        if len(set(o)) < len(o): H('MDCAT option given twice: ' + where)
+        if n != 'past papers' and len(o) != 4: H('MDCAT question without four options: ' + where)
+        ex = str(q[4] if len(q) > 4 else '')
+        if len(ex.split()) < 4:
+            _rep[n + ': without an explanation'] += 1
+            if n != 'past papers': H('MDCAT question without an explanation: ' + where)
+        k = _mq(q[0]) + '|' + '|'.join(sorted(_mq(x) for x in o)); k = (f if n == 'past papers' else '') + k
+        if k in seen: H('MDCAT question twice in one bank: ' + where)
+        seen[k] = 1
+        if n != 'past papers' and _MM.FIGW.search(q[0]) and '[' not in q[0] and not (len(q) > 3 and isinstance(q[3], str) and q[3]): H('MDCAT question speaks of a picture that is not there: ' + where)
+        if n in ('units', 'NUMS units') and len(q) > 3 and q[3] and not os.path.exists(os.path.join(PUB, 'assets/img/maths', q[3])): H('MDCAT picture file missing: ' + where)
+# (a past question that speaks of a picture must be in figs.json: mdcat_more.papers() stops the build)
+# separate banks: no question of one in another, not even reworded slightly
+_key = lambda q: _mq(q[0]) + '|' + _mq(q[1][q[2]])
+for x, y in (('PMDC mock', 'NUMS mock'), ('PMDC mock', 'diagnostic'), ('NUMS mock', 'diagnostic'), ('units', 'NUMS mock'), ('units', 'diagnostic'), ('sample papers', 'NUMS mock'), ('sample papers', 'diagnostic'), ('sample papers', 'PMDC mock'), ('past papers', 'diagnostic')):
+    A = {_key(q): q for _, _, q in _banks[x]}; ga = [(_grams(_mq(q[0])), _mq(q[1][q[2]]), q) for q in A.values() if len(_mq(q[0])) > 24]
+    ix = collections.defaultdict(list)
+    for i, (_, an, _) in enumerate(ga): ix[an].append(i)
+    for _, _, q in _banks[y]:
+        if _key(q) in A: H(f'MDCAT banks not separate: {x} and {y} share | {q[0][:80]}'); continue
+        g = _grams(_mq(q[0]))
+        for i in ix.get(_mq(q[1][q[2]]), []):
+            b = ga[i][0]
+            if len(g) > 20 and len(g & b) / len(g | b) >= .72: H(f'MDCAT banks: nearly the same question in {x} and {y} | {q[0][:80]} / {ga[i][2][0][:80]}')
+# near repeats inside a bank
+for n in ('PMDC mock', 'NUMS mock', 'diagnostic'):
+    ix = collections.defaultdict(list)
+    for _, _, q in _banks[n]:
+        g = _grams(_mq(q[0])); an = _mq(q[1][q[2]])
+        for b, q2 in ix[an]:
+            if len(g) > 20 and len(g & b) / len(g | b) >= .8: H(f'MDCAT near repeat inside {n}: {q[0][:80]} / {q2[0][:80]}')
+        ix[an].append((g, q))
+# the official mix must be possible in every section of a full mock
+for f in ('exam-mdcat-mock-test', 'exam-mdcat-nums-mock-test'):
+    d = json.load(open(DATA + f'/{f}.json', encoding='utf-8')); cum = e0 = h0 = 0
+    for a in d['areas']:
+        cum += a['n']; e1 = int(cum * d['mix'][0] / 100 + .5) - e0; h1 = int(cum * d['mix'][2] / 100 + .5) - h0; e0 += e1; h0 += h1; c = collections.Counter(q[6] for q in a['qs']); w = {1: e1, 2: a['n'] - e1 - h1, 3: h1}
+        for lv in (1, 2, 3):
+            if c[lv] < w[lv]: H(f"MDCAT mix: {f} {a['name']} level {lv}: {c[lv]} in the bank, {w[lv]} needed")
+        _rep[f"{f[5:]} {a['name']}: full papers before a repeat"] = min(c[lv] // w[lv] for lv in w if w[lv])
+MDREP = [f'{k}: {v}' for k, v in _rep.items()]
 # ---- mocks
 for f in glob.glob(DATA + '/exam-*.json'):
     d = json.load(open(f, encoding='utf-8')); used = set()
@@ -221,6 +284,7 @@ for fct in facts:
                 if conf[fct['id']] <= 5: W(f"fact '{fct['what']}' reads {v} (central list: {fct['accept'][0]}) in {where[:90]}: …{t[max(0, m.start()-40):m.end()+20].strip()[:160]}…")
 # ---- report
 lines = [f'Justujuu quality check, {datetime.datetime.now():%d %B %Y %H:%M}', f'Stops: {len(hard)}', *hard, '', f'Warnings: {len(warn)}', *warn, '', f'Repeated paragraphs in notes: {len(rep)}', *rep]
+lines += ['', '== MDCAT bank'] + MDREP
 open(os.path.join(OUT, 'qa-report.txt'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 print(f'quality check: {len(hard)} stop(s), {len(warn)} warning(s), {len(rep)} repeated note paragraph(s); details in qa-report.txt')
 for x in hard[:15]: print('  STOP:', x)

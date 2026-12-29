@@ -43,3 +43,56 @@
 7¦R1¦Atoms with the same atomic number but different mass numbers are¦isotopes¦isobars¦isotones¦ions¦They have the same protons but different numbers of neutrons, for example ¹H, ²H and ³H.
 7¦R1¦The joining of two light nuclei into a heavier one is¦fusion¦fission¦ionisation¦excitation¦It powers the Sun. Fission is the splitting of a heavy nucleus.
 7¦R1¦The SI unit of radioactivity is the¦becquerel¦curie¦gray¦sievert¦1 Bq is one decay per second. Gray measures absorbed dose and sievert its effect on the body.
+7¦A3¦A body moves with an acceleration of 2 m s⁻² from rest. The distance covered in the fifth second is¦9 m¦25 m¦10 m¦5 m¦After 5 s: ½ × 2 × 25 = 25 m. After 4 s: 16 m. The fifth second covers 25 − 16 = 9 m.
+7¦A3¦A ball falls from 20 m and bounces to 5 m. The ratio of its speeds just before and just after the bounce is¦2 : 1¦4 : 1¦1 : 2¦1 : 1¦v = √(2gh), so the ratio is √20 : √5 = 2 : 1.
+7¦A3¦A pump lifts 100 kg of water through 12 m in 10 s (g = 10 m s⁻²). If it is 60% efficient, the input power is¦2 kW¦1.2 kW¦0.72 kW¦12 kW¦Output = 100 × 10 × 12 ÷ 10 = 1200 W. Input = 1200 ÷ 0.6 = 2000 W.
+7¦A3¦The period of a simple pendulum on a planet where g is one-fourth of that on earth is¦twice as long¦four times as long¦half as long¦the same¦T = 2π√(l/g), so one-fourth of g makes T √4 = 2 times.
+7¦A3¦Three resistors of 6 Ω each: two are in parallel and the third is in series with them. The total is¦9 Ω¦18 Ω¦2 Ω¦4 Ω¦Two in parallel give 3 Ω. With 6 Ω in series: 9 Ω.
+7¦A3¦Two capacitors of 3 μF and 6 μF are joined in series. The total capacitance is¦2 μF¦9 μF¦4.5 μF¦0.5 μF¦1/C = 1/3 + 1/6 = 1/2, so C = 2 μF.
+7¦A3¦An electron accelerated through 200 V gains an energy of¦3.2 × 10⁻¹⁷ J¦1.6 × 10⁻¹⁹ J¦200 J¦8 × 10⁻²² J¦E = eV = 1.6 × 10⁻¹⁹ × 200 = 3.2 × 10⁻¹⁷ J.
+7¦A3¦The de Broglie wavelength of a particle whose momentum is doubled becomes¦half¦twice¦four times¦the same¦λ = h/p, so twice the momentum means half the wavelength.
+7¦A3¦Photons of light have a wavelength of 600 nm in one beam and 300 nm in another. The ratio of their momenta is¦1 : 2¦2 : 1¦1 : 4¦1 : 1¦p = h/λ, so the photon of 600 nm has half the momentum.
+7¦A3¦An organ pipe open at both ends is 0.5 m long. With sound at 340 m s⁻¹ its lowest frequency is¦340 Hz¦170 Hz¦680 Hz¦85 Hz¦f = v ÷ 2L = 340 ÷ 1 = 340 Hz.
+7¦A2¦A car slows from 20 m s⁻¹ to 10 m s⁻¹ in 5 s. Its acceleration is¦−2 m s⁻²¦2 m s⁻²¦−6 m s⁻²¦−10 m s⁻²¦a = (10 − 20) ÷ 5 = −2 m s⁻². The minus sign shows slowing down.
+7¦A2¦A bus starts from rest and reaches 12 m s⁻¹ in 6 s with constant acceleration. The distance covered is¦36 m¦72 m¦2 m¦18 m¦The average velocity is 6 m s⁻¹, and 6 × 6 = 36 m.
+7¦A2¦A 0.2 kg ball at 10 m s⁻¹ hits a wall and comes back at 10 m s⁻¹. The change in its momentum has the size¦4 N s¦2 N s¦0 N s¦20 N s¦The velocity changes from +10 to −10, that is by 20 m s⁻¹: 0.2 × 20 = 4 N s.
+7¦C2¦A gun moves back when a bullet is fired. This follows from the conservation of¦linear momentum¦energy only¦charge¦angular momentum¦The total momentum was zero before firing, so the gun gets a momentum equal and opposite to that of the bullet.
+7¦C2¦In a perfectly elastic collision¦both momentum and kinetic energy are conserved¦only momentum is conserved¦only kinetic energy is conserved¦the bodies stick together¦In an inelastic collision momentum is still conserved, but part of the kinetic energy changes form.
+7¦A2¦A stone is thrown horizontally from a tower 45 m high (g = 10 m s⁻²). It reaches the ground after¦3 s¦4.5 s¦9 s¦2 s¦The vertical motion begins from rest: 45 = ½ × 10 × t², so t = 3 s. The horizontal speed does not matter.
+7¦A2¦A body of mass 5 kg is raised slowly through 2 m (g = 10 m s⁻²). The work done against gravity is¦100 J¦10 J¦25 J¦50 J¦W = mgh = 5 × 10 × 2 = 100 J.
+7¦C2¦A satellite moves in a circle round the earth. The work done on it by gravity in one revolution is¦zero¦positive¦negative¦infinite¦The force of gravity points to the centre and is always at right angles to the motion.
+7¦A2¦A machine takes in 500 J and gives 400 J of useful work. Its efficiency is¦80%¦125%¦20%¦40%¦Efficiency = useful output ÷ input = 400 ÷ 500 = 0.8.
+7¦A2¦A wheel of radius 0.4 m turns at 10 rad s⁻¹. A point on its rim moves at¦4 m s⁻¹¦25 m s⁻¹¦0.04 m s⁻¹¦10.4 m s⁻¹¦v = rω = 0.4 × 10 = 4 m s⁻¹.
+7¦A2¦The angular speed of the second hand of a clock is¦π/30 rad s⁻¹¦π/60 rad s⁻¹¦2π rad s⁻¹¦π/1800 rad s⁻¹¦It turns through 2π in 60 s: 2π/60 = π/30 rad s⁻¹.
+7¦C2¦When a road bends, its outer edge is raised so that¦part of the normal force gives the centripetal force¦the weight of the car becomes less¦friction becomes zero on every car¦the car moves faster by itself¦On a banked road the normal force leans towards the centre, so the car depends less on friction.
+7¦A2¦A mass on a spring vibrates 20 times in 10 s. Its period is¦0.5 s¦2 s¦200 s¦10 s¦T = time ÷ number of vibrations = 10 ÷ 20 = 0.5 s.
+7¦C2¦A simple pendulum is taken from the plains to a high mountain. Its period¦becomes a little longer¦becomes a little shorter¦stays the same¦becomes zero¦g is a little smaller there, and T = 2π√(l/g).
+7¦C2¦At the mean position of simple harmonic motion the energy of the body is¦all kinetic¦all potential¦half kinetic and half potential¦zero¦The displacement is zero, so there is no potential energy of the vibration, and the speed is greatest.
+7¦A2¦Two points of a wave are half a wavelength apart. Their phase difference is¦π rad¦π/2 rad¦2π rad¦π/4 rad¦One wavelength is 2π, so half of it is π: the points move in opposite directions.
+7¦C2¦Sound travels faster in moist air than in dry air at the same temperature because moist air is¦less dense¦more dense¦hotter¦at a higher pressure¦Water vapour is lighter than the nitrogen and oxygen that it replaces, and v = √(γP/ρ).
+7¦C2¦The whistle of a train coming towards you sounds higher because¦the waves reach you closer together¦the sound moves faster¦the whistle gets louder¦the air gets warmer¦This is the Doppler effect. The source follows its own waves, so the wavelength in front of it is shorter.
+7¦A2¦In a stationary wave the distance between two neighbouring nodes is 0.4 m. The wavelength is¦0.8 m¦0.4 m¦0.2 m¦1.6 m¦Neighbouring nodes are half a wavelength apart.
+7¦A2¦How much heat raises the temperature of 2 kg of water by 5 K (c = 4200 J kg⁻¹ K⁻¹)?¦42 kJ¦21 kJ¦8.4 kJ¦420 kJ¦Q = mcΔT = 2 × 4200 × 5 = 42 000 J.
+7¦C2¦For the same rise in temperature, a gas needs more heat at constant pressure than at constant volume because¦it also does work in expanding¦its molecules become heavier¦its internal energy rises less¦no work is done¦At constant volume all the heat raises the internal energy. At constant pressure some of it is used for work.
+7¦A2¦A gas expands by 0.002 m³ at a constant pressure of 1 × 10⁵ Pa. The work it does is¦200 J¦500 J¦2 J¦20 000 J¦W = PΔV = 10⁵ × 0.002 = 200 J.
+7¦A2¦A charge of 3 C moves through a potential difference of 12 V. The work done is¦36 J¦4 J¦15 J¦0.25 J¦W = qV = 3 × 12 = 36 J.
+7¦A2¦Two parallel plates 2 cm apart have a potential difference of 100 V. The field between them is¦5000 V m⁻¹¦50 V m⁻¹¦200 V m⁻¹¦2 V m⁻¹¦E = V/d = 100 ÷ 0.02 = 5000 V m⁻¹.
+7¦C2¦A sheet of plastic is put between the plates of a charged capacitor joined to a battery. The capacitance¦increases¦decreases¦does not change¦becomes zero¦The dielectric is polarised and weakens the field, so the plates can hold more charge at the same voltage.
+7¦A2¦A capacitor holds 60 μC at 12 V. Its capacitance is¦5 μF¦720 μF¦0.2 μF¦48 μF¦C = Q/V = 60 ÷ 12 = 5 μF.
+7¦A2¦A bulb is marked 60 W, 240 V. The current through it in normal use is¦0.25 A¦4 A¦0.4 A¦2.5 A¦I = P/V = 60 ÷ 240 = 0.25 A.
+7¦C2¦The resistance of a metal wire rises on heating because¦the vibrating atoms scatter the electrons more often¦the number of free electrons falls to zero¦the wire becomes shorter¦the charge of the electron changes¦More collisions slow the drift of the electrons, so the same voltage gives less current.
+7¦A2¦A battery of emf 12 V has a terminal voltage of 10 V when it gives 4 A. Its internal resistance is¦0.5 Ω¦2 Ω¦2.5 Ω¦3 Ω¦r = (E − V)/I = 2 ÷ 4 = 0.5 Ω.
+7¦A2¦A coil of area 0.05 m² lies with its face at right angles to a field of 0.4 T. The flux through one turn is¦0.02 Wb¦8 Wb¦0.125 Wb¦0.2 Wb¦Φ = BA = 0.4 × 0.05 = 0.02 Wb.
+7¦C2¦An electron and a proton enter a magnetic field with the same velocity at right angles to it. They¦bend in opposite directions¦bend in the same direction¦both go straight¦both speed up¦Their charges have opposite signs, so the forces point opposite ways. The lighter electron bends much more.
+7¦C2¦A magnet is pushed into a coil faster than before. The induced emf is¦larger¦smaller¦the same¦zero¦The emf depends on the rate of change of flux, which is greater when the magnet moves faster.
+7¦C2¦The core of a transformer is made of thin insulated sheets in order to¦reduce eddy currents¦increase the weight¦raise the resistance of the coils¦change a.c. into d.c.¦The insulation breaks the paths of the eddy currents, so less energy is lost as heat.
+7¦C2¦Electric power is sent over long distances at high voltage because¦the current, and so the loss as heat, is then small¦the wires become shorter¦the resistance of the wires becomes zero¦electrons move at the speed of light¦The loss is I²R. For the same power, a higher voltage means a lower current.
+7¦A2¦In a transformer without losses the primary takes 2 A at 220 V. If the secondary gives 22 V, its current is¦20 A¦0.2 A¦2 A¦200 A¦The power is the same: 220 × 2 = 22 × I, so I = 20 A.
+7¦C2¦In a p-type semiconductor most of the current is carried by¦holes¦free electrons¦protons¦negative ions¦It is doped with a group III element, which leaves holes. Electrons are the minority carriers.
+7¦A2¦The wavelength of a photon is halved. Its energy¦doubles¦is halved¦becomes four times¦does not change¦E = hc/λ, so energy and wavelength are inversely proportional.
+7¦C2¦Electrons are set free from a metal only by light above a certain frequency. This is best explained by saying that¦light comes in photons, each of energy hf¦light is a longitudinal wave¦electrons have no mass¦metals reflect all light¦One electron takes one photon. If hf is smaller than the work function, more photons do not help.
+7¦A2¦In the hydrogen atom an electron falls from −3.4 eV to −13.6 eV. The energy of the photon is¦10.2 eV¦17 eV¦3.4 eV¦13.6 eV¦The difference is −3.4 − (−13.6) = 10.2 eV. It is the first line of the Lyman series.
+7¦A2¦When ²²⁶Ra (Z = 88) gives out an α particle, the new nucleus has¦A = 222, Z = 86¦A = 226, Z = 89¦A = 224, Z = 86¦A = 222, Z = 88¦The α particle takes away 4 nucleons and 2 protons, and radon is formed.
+7¦A2¦A radioactive source falls to one-fourth of its activity in 10 days. Its half-life is¦5 days¦2.5 days¦20 days¦40 days¦One-fourth is two half-lives, so one is 5 days.
+7¦C2¦Of α, β and γ radiation of similar energy, the one that ionises air most strongly is¦α¦β¦γ¦all equally¦The α particle is heavy and doubly charged, so it makes many ions in a short path and is soon stopped.
+7¦C2¦Radiation is more harmful to¦cells that divide quickly¦dead skin cells¦bone mineral¦water outside the body¦Radiation damages DNA, and dividing cells have no time to repair it. This is also why it can treat cancer.

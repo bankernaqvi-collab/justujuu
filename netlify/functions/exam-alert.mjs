@@ -18,8 +18,8 @@ const PROJECT = 'justujuu-df48f';
 const FS = `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents`;
 const SITE = 'https://justujuu.org';
 const ORIGIN_OK = /^https:\/\/([a-z0-9-]+\.)*(justujuu\.org|netlify\.app)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
-const TOPIC_NAME = { judicial: 'judicial exams', pms: 'PMS', css: 'CSS', jobs: 'job tests', hec: 'LAW-GAT, LAT and HAT' };
-const TOPIC_PAGE = { judicial: '/judicial#alerts', pms: '/pms', css: '/css-corner', jobs: '/job-tests', hec: '/hec-tests' };
+const TOPIC_NAME = { judicial: 'judicial exams', pms: 'PMS', css: 'CSS', jobs: 'job tests', hec: 'LAW-GAT, LAT and HAT', mdcat: 'MDCAT and medical college admissions' };
+const TOPIC_PAGE = { judicial: '/judicial#alerts', pms: '/pms', css: '/css-corner', jobs: '/job-tests', hec: '/hec-tests', mdcat: '/mdcat/admissions' };
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 

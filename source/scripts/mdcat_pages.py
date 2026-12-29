@@ -6,6 +6,7 @@ past questions by unit, sample papers. Facts checked 29 December 2026 (PMDC noti
 Update FACTS when PMDC announces MDCAT 2027."""
 import json, os, re, random, collections, html as H
 import mdcat_more as MM
+import mdcat_tools as MT
 
 FACTS = {
  'next': 'PMDC has not announced the date of MDCAT 2027 yet. In March 2026 the health minister said that from 2027 the test would be held soon after the FSc examinations, so do not wait for the date: prepare together with your FSc.',
@@ -24,6 +25,7 @@ GWHO = {'Punjab': 'University of Health Sciences (UHS), Lahore', 'Sindh': 'in 20
         'Balochistan': 'Bolan University of Medical and Health Sciences (BUMHS), Quetta', 'Islamabad, AJK and Gilgit-Baltistan': 'Shaheed Zulfiqar Ali Bhutto Medical University (SZABMU), Islamabad',
         'National test 2020': 'one national paper', 'NUMS (Army medical colleges)': 'National University of Medical Sciences, Rawalpindi'}
 nk = lambda t: re.sub(r'[^a-z0-9]', '', t.lower())
+PROVP = {'Punjab': 'uhs-punjab-past-papers', 'Sindh': 'sindh-mdcat-past-papers', 'Khyber Pakhtunkhwa': 'kp-etea-kmu-past-papers', 'Balochistan': 'balochistan-mdcat-past-papers'}
 
 
 def build(G):
@@ -60,7 +62,7 @@ def build(G):
     FIG = re.compile(r'figure|diagram|graph|picture|shown (?:above|below|in)|following structure|given structure|\[|image|underlined', re.I)
     for g, ps in bygrp.items():
         for pi, p in enumerate(ps):
-            T, get = topic_list(); areas = collections.OrderedDict(); no = 0; rows = ''
+            T, get = topic_list(); areas = collections.OrderedDict(); no = 0; rows = ''; nkey = nfig = 0
             for s in p['secs']:
                 if len(p['secs']) > 1: rows += f'<h3>{e(s["name"])}</h3>'
                 for q in s['qs']:
@@ -70,12 +72,14 @@ def build(G):
                     if 'why' in q:
                         was = f'The key with this paper says {LET[q["p"]]}. ' if q.get('p', -1) >= 0 and q['p'] != a else ''
                         ex = ex + (' ' + was.strip() if was else '')
-                    if a >= 0:
-                        areas.setdefault(sub, []).append([q['q'], q['o'], a, get(sub, q.get('u', 0)), ex, '', q.get('lv', 1), 1, no])
+                    nkey += a < 0; nfig += a >= 0 and bool(q.get('nofig'))
+                    if a >= 0 and not q.get('nofig'):
+                        areas.setdefault(sub, []).append([q['q'], q['o'], a, get(sub, q.get('u', 0)), ex, '', q.get('lv', 1), 1, no, q.get('ty', '')])
                     ops = ''.join(f'<li{" class=k" if i == a else ""}>{e(o)}</li>' for i, o in enumerate(q['o']))
                     ans = f'Answer: {LET[a]}' if a >= 0 else 'No agreed answer: this question is left out of the test'
+                    if q.get('nofig'): ans += '. The picture for this question is missing in our copy, so it is left out of the test'
                     rows += f'<div class="mpq"><p><b>{q["n"]}.</b> {e(q["q"])}{tag(q)}</p><ol type="A">{ops}</ol><p class="mpa">{ans}{". " + e(ex) if ex else ""}</p></div>'
-                    if a >= 0:
+                    if a >= 0 and not q.get('nofig'):
                         k = nk(q['q']) + '|' + nk(q['o'][a]); seen_multi[k].append((p['slug'], q, sub, p))
                         if q.get('u') and sub in ('Biology', 'Chemistry', 'Physics'): unitq[(sub, q['u'])].append((p, q))
             order = [s for s, _, _ in SUBS if s in areas] if p.get('mixed') else [s['name'] for s in p['secs'] if s['name'] in areas]
@@ -94,12 +98,16 @@ def build(G):
             body = head('../../', f'<a href="../../mdcat.html">MDCAT</a> › <a href="../past-papers.html#{GID[g]}">Past papers</a> › {e(p["title"])}', f'{e(p["title"])}: Past Paper with Answers',
                         f'{"Conducted by " + e(p["by"]) + ". " if p["by"] else ""}Take it as a timed test with a report by subject and unit, or read the questions first and open the answers when you are ready.',
                         '<a class="btn red" href="#testmount">Take this paper</a><a class="btn ghost" href="#read">Read the questions</a>')
-            body += band(f'<div class="notice"><p><b>About this copy.</b> {e(kn)} {e(p["note"])} This is an unofficial copy typed from the paper, so small printing slips are possible.</p>{f"<p>{e(old)}</p>" if old else ""}</div>'
+            _c, here, exp = MT.status(p, READ)
+            cnt = [['Questions in the real paper', str(exp) if exp else 'Not known to us'], ['Questions on this page', str(here)]] + ([['Without a safe answer: shown, not counted', str(nkey)]] if nkey else []) + ([['Picture missing: shown, not counted', str(nfig)]] if nfig else []) + [['Questions in the timed test', str(full)]]
+            body += band(f'<p>{MT.badges(p, READ)}</p>' + tbl(['This paper', 'Number'], cnt) + (f'<p class="note">Our copy had {p["twice"]} question{"s" if p["twice"] > 1 else ""} typed twice. We kept one of each.</p>' if p.get('twice') else '')
+                         + f'<div class="notice"><p><b>About this copy.</b> {e(kn)} {e(p["note"])} This is an unofficial copy typed from the paper, so small printing slips are possible.</p>{f"<p>{e(old)}</p>" if old else ""}</div>'
                          f'<div id="testmount" data-src="../../data/mdcat-paper-{p["slug"]}.json" data-title="{e(p["title"])}" data-subject="MDCAT past papers" data-path="mdcat/papers/{p["slug"]}.html" data-ur="0" data-pnote="The full paper keeps its own order{"" if not p.get("mixed") else " (subjects mixed, as printed)"}. {mins} minutes is {"the time of the real test" if y >= 2025 and full in (180, 150) else "our time limit for the questions we have"}. There is no negative marking."></div>', True)
             body += band(f'<h2>The questions</h2><p class="note">Sections: {e(secs)}. Answers are hidden so that you can try first.</p><p><button type="button" class="btn" id="mpt" aria-pressed="false">Show answers</button></p><div class="mplist hideans" id="mplist">{rows}</div>{nav}'
                          '<p class="note">Found a mistake? <a href="../../feedback.html">Tell us</a> the paper and the question number.</p>', False, 'read') + SHOWJS
             write(f'mdcat/papers/{p["slug"]}.html', page(f'mdcat/papers/{p["slug"]}.html', f'{p["title"]} Past Paper with Answers: Solved MCQs | Justujuu',
-                  f'{p["title"]} past paper: the questions in the order of the paper, with answers and a free timed test that reports your result by subject and unit.', body, 'mdcat'))
+                  f'{p["title"]} past paper: the questions in the order of the paper, with answers and a free timed test that reports your result by subject and unit.', body, 'mdcat', head_extra='<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'LearningResource', 'name': p['title'] + ' past paper with answers', 'learningResourceType': 'Past examination paper', 'educationalLevel': 'HSSC / FSc Pre-Medical', 'inLanguage': 'en', 'isAccessibleForFree': True,
+                  'url': f'https://justujuu.org/mdcat/papers/{p["slug"]}', 'about': [{'@type': 'Thing', 'name': x} for x in ['MDCAT', *order]], 'provider': {'@type': 'Organization', 'name': 'Justujuu', 'url': 'https://justujuu.org/'}}, ensure_ascii=False) + '</script>'))
 
     # ---------- past papers index ----------
     chips = lambda ps, up='': ''.join(f'<a href="{up}papers/{p["slug"]}.html">{e(re.sub(r"^(Punjab|Sindh|KP|Balochistan|Islamabad .SZABMU.|National|NUMS) (MDCAT|entry test|medical entry test) |^Islamabad medical entry test |^Sindh medical entry test ", "", p["title"]))}</a>' for p in ps)
@@ -109,13 +117,17 @@ def build(G):
                 '<li><b>Then the papers of 2025 and 2026.</b> They have today’s pattern: 180 questions, 81 of them Biology. Take your own province’s first, then the others: all provinces follow the same syllabus.</li>'
                 '<li><b>Then 2022 to 2024.</b> These had 200 questions, with more Physics and Chemistry, on nearly the same syllabus.</li><li><b>Older papers last.</b> They are good practice for Physics, Chemistry and English, but part of their Biology is no longer in the syllabus.</li>'
                 '<li><b>After every paper</b>, read the notes of each unit where you lost marks, then redo the wrong questions with “Retest wrong or skipped”.</li></ol>', False, 'order')
+    st = [MT.status(p, READ)[0] for p in PAP]
+    idx += band('<h2>What the badges mean</h2><div class="chips pbf" role="group" aria-label="Show papers">' + '<button type="button" aria-pressed="true" data-pbf="">All</button>' + ''.join(f'<button type="button" aria-pressed="false" data-pbf="{c}">{MT.BADGE[c][1]}</button>' for c in ('full', 'part', 'rec', 'official', 'read')) + '</div>'
+                + tbl(['Badge', 'Meaning'], [['Complete', 'Our copy has as many questions as the real paper.'], ['Incomplete', 'Some questions are missing. The table shows how many we have.'], ['Full size not known', 'An old paper: we do not know how many questions it had.'], ['Recalled by candidates', 'No copy of the paper was released. Candidates remembered the questions.'], ['Official key', 'The answers follow the key of the university that held the test.'], ['Key printed with our copy', 'The key came with the paper and we could not compare it with an official one.'], ['No official key', 'The answers were worked out unofficially.'], ['Answers read through', 'Justujuu checked every answer one by one in December 2026.']])
+                + '<p id="pbn" class="note" role="status"></p>', True, 'badges')
     for i, g in enumerate(GROUPS):
         ps = bygrp[g]; new = [p for p in ps if p['year'] >= 2022]; oldp = [p for p in ps if p['year'] < 2022]
-        idx += band(f'<h2>{e(g)}</h2><p class="note">{e(GWHO[g][:1].upper() + GWHO[g][1:])}.</p>' + (f'<h3>Present syllabus: 2022 to 2026</h3><div class="chips">{chips(new)}</div>' if new else '') + (f'<h3>{"Older papers" if new else "Paper"}</h3><div class="chips">{chips(oldp)}</div>' if oldp else ''), i % 2 == 0, GID[g])
+        idx += band(f'<h2>{e(g)}</h2><p class="note">{e(GWHO[g][:1].upper() + GWHO[g][1:])}.</p>' + (f'<h3>Present syllabus: 2022 to 2026</h3>{MT.paper_table(new, READ, e)}' if new else '') + (f'<details{"" if new else " open"}><summary><b>{"Older papers" if new else "Paper"}</b></summary>{MT.paper_table(oldp, READ, e)}</details>' if oldp else '') + (f'<p><a class="btn ghost" href="{PROVP[g]}.html">{e(g)}: what is asked most</a></p>' if g in PROVP else ''), i % 2 == 0, GID[g])
     idx += band('<h2>How reliable are the answers?</h2><p>Every paper’s page says where its answers come from: the official key, a key printed with the paper, or answers worked out without a key. We compared papers that share questions and read through the papers of 2025 and 2026 one by one; where a key is clearly wrong, the page gives our answer and the reason. Some copies lack a few questions, and the page says so.</p>'
                 '<p>Not here: papers whose copies were too damaged to use, such as KP 2018, Sindh’s second test of 2023 and the older NUMS papers.</p>', False)
     write('mdcat/past-papers.html', page('mdcat/past-papers.html', 'MDCAT Past Papers with Answers: Punjab, Sindh, KP, Balochistan, Islamabad, NUMS | Justujuu',
-          'Free MDCAT past papers up to 2026 for every province and NUMS, with answers, as timed online tests with a report by subject and unit.', idx + yt(), 'mdcat'))
+          'Free MDCAT past papers up to 2026 for every province and NUMS, with answers, as timed online tests with a report by subject and unit.', idx + yt() + PBFJS, 'mdcat'))
 
     # ---------- past questions by unit ----------
     rnk = {'official': 0, 'printed': 1, 'worked': 1}
@@ -204,7 +216,7 @@ def build(G):
         T, get = topic_list(); ar = []; no = 0
         for s, part in d:
             qs = []
-            for p, q in part: no += 1; qs.append([q['q'], q['o'], q['a'], get(s, q.get('u', 0)), q.get('why', ''), f'{p["title"]}, question {q["n"]}', q['lv'], 1, no])
+            for p, q in part: no += 1; qs.append([q['q'], q['o'], q['a'], get(s, q.get('u', 0)), q.get('why', ''), f'{p["title"]}, question {q["n"]}', q['lv'], 1, no, q['ty']])
             ar.append({'name': s, 'id': slugify(s), 'n': len(qs), 'qs': qs})
         dump(f'mdcat-sample-{i}.json', {'name': f'MDCAT Sample Paper {i}', 'full': 180, 'mins': 180, 'pass': 55, 'seq': 1, 'areas': ar, 'topics': T})
         nav = '<div class="navrow">' + (f'<a class="btn ghost" href="sample-paper-{i-1}.html">‹ Sample Paper {i-1}</a>' if i > 1 else '<span></span>') + (f'<a class="btn" href="sample-paper-{i+1}.html">Sample Paper {i+1} ›</a>' if i < NS else '<a class="btn" href="sample-papers.html">All sample papers ›</a>') + '</div>'
@@ -223,24 +235,18 @@ def build(G):
         ['<a href="nums.html">NUMS practice papers</a>', 'Paper I and Paper II in the NUMS pattern', 'If you also apply to NUMS']]) + '<p class="note">The sample papers use questions that also appear in the past papers of 2025 and 2026. If you want them to be new to you, sit the sample papers first.</p>', True)
     write('mdcat/sample-papers.html', page('mdcat/sample-papers.html', 'MDCAT Sample Papers: Free Full-Length Tests in the PMDC Pattern | Justujuu', 'Free full-length MDCAT sample papers in the PMDC pattern of 180 MCQs, timed, with answers and a report by unit.', b + yt(), 'mdcat'))
 
-    # ---------- diagnostic: one question from every unit ----------
-    T, get = topic_list(); ar = []; no = 0; drnd = random.Random(63)
-    for s in MD:
-        qs = []
-        for u in s['units']:
-            t = tp(s['name'], u['num']); c = [q for q in t['qs'] if not q.get('img') and 'Read the passage' not in q['q']]
-            c = [q for q in c if q.get('lv', 1) >= 2] or c; q = drnd.choice(c); no += 1
-            qs.append([q['q'], q['o'], q['a'], get(s['name'], u['num']), q.get('ex', ''), '', 1, 0, no])
-        ar.append({'name': s['name'], 'id': slugify(s['name']), 'n': len(qs), 'qs': qs})
-    dump('mdcat-diagnostic.json', {'name': 'MDCAT Diagnostic Test', 'full': no, 'mins': no, 'seq': 1, 'areas': ar, 'topics': T})
-    b = head('../', MC + 'Diagnostic test', 'MDCAT Diagnostic Test: Where Do You Stand?', f'One question from every unit of the PMDC syllabus, about one hour. Your result shows your level in each subject and lists the units to study first, with links to their notes.', '<a class="btn red" href="#testmount">Start the diagnostic</a><a class="btn ghost" href="study-plan.html">Study plans</a>')
-    b += band('<div id="testmount" data-src="../data/mdcat-diagnostic.json" data-title="MDCAT Diagnostic Test" data-subject="MDCAT" data-path="mdcat/diagnostic.html" data-ur="0" data-pnote="One question from every unit, in syllabus order. Do not look anything up. If you have not studied a unit, skip it: a skipped question tells you the same thing as a wrong one."></div>', True)
-    b += band('<h2>How to read your result</h2>' + tbl(['Your marks', 'What it means', 'What to do'], [
+    # ---------- question banks and the diagnostic (three versions, own questions) ----------
+    no = MT.banks(G, {**globals(), **locals()})
+    b = head('../', MC + 'Diagnostic test', 'MDCAT Diagnostic Test: Where Do You Stand?', 'One question from every unit of the PMDC syllabus, about one hour. Your result is weighted like the real paper and lists the units to study first, with links to their notes.', '<a class="btn red" href="#testmount">Start the diagnostic</a><a class="btn ghost" href="study-plan.html">Study plans</a>')
+    b += band('<h2>Three versions</h2><p>Version A is for your first day. Take B in the middle of your preparation and C about six weeks before the test. The three have no question in common, and none of their questions is used in our mocks, so a better result means that you have really learnt more.</p>'
+              '<div class="chips dvs" role="group" aria-label="Version"><a href="diagnostic.html" data-dv="a">Version A: first day</a><a href="diagnostic.html?v=b" data-dv="b">Version B: halfway</a><a href="diagnostic.html?v=c" data-dv="c">Version C: near the test</a></div>'
+              '<div id="testmount" data-src="../data/mdcat-diagnostic-a.json" data-title="MDCAT Diagnostic Test A" data-subject="MDCAT" data-path="mdcat/diagnostic.html" data-ur="0" data-pnote="One question from every unit, in syllabus order. Do not look anything up. If you have not studied a unit, skip it: a skipped question tells you the same thing as a wrong one."></div>' + DVJS, True)
+    b += band('<h2>How to read your result</h2>' + tbl(['Weighted result', 'What it means', 'What to do'], [
         ['Below 40%', 'The basics are not firm yet. That is normal at the start of FSc.', 'Take the long plan. In every unit begin with “Start here: explained from zero”.'],
         ['40% to 60%', 'You know part of each subject.', 'Take the 12-week plan. Start with the units you got wrong or skipped.'],
         ['60% to 80%', 'A good base.', 'Study only the weak units, then move to past papers early.'],
         ['Above 80%', 'You are close to a merit score.', 'Go straight to <a href="past-papers.html">past papers</a> and <a href="sample-papers.html">sample papers</a>, and polish the units where you slip.']])
-        + '<p class="note">One question cannot prove that you know a unit. Treat a right answer as “probably fine” and a wrong or skipped one as “study this”.</p>')
+        + '<p><b>How the result is weighted.</b> In the real paper Biology gives 45% of the marks, Chemistry 25%, Physics 20%, English 5% and Logical Reasoning 5%. The diagnostic has one question for each unit, so we multiply your share in each subject by the real marks of that subject. The answer is a mark out of 180. It is an estimate, not a promise.</p><p class="note">One question cannot prove that you know a unit. Treat a right answer as “probably fine” and a wrong or skipped one as “study this”.</p>')
     write('mdcat/diagnostic.html', page('mdcat/diagnostic.html', 'MDCAT Diagnostic Test: Free, One Question from Every Unit | Justujuu', 'Free MDCAT diagnostic test: one question from every unit of the PMDC syllabus, with your level in each subject and the units to study first.', b, 'mdcat'))
 
     # ---------- quick-revision sheets ----------
@@ -280,7 +286,7 @@ def build(G):
     fast_last = [[S(1), S(2), P('punjab-2025'), REV, WEAK], [P('punjab-2026'), P('kp-2026'), P('islamabad-2026'), REV, 'Two light days before the test: only the revision sheets and your mistake list']]
     b = head('../', MC + 'Study plans', 'MDCAT Study Plans: Week by Week', 'Pick the plan that fits your time. Every plan covers all units of the PMDC syllabus, then turns to sample and past papers. Tick what you finish: this browser remembers it, and the MDCAT page shows your next step.',
              '<a class="btn red" href="#p24">24 weeks, with FSc</a><a class="btn ghost" href="#p12">12 weeks</a><a class="btn ghost" href="#p6">6 weeks</a>')
-    b += band('<h2>How to study one unit</h2><ol class="mdol"><li><b>Read “Start here: explained from zero”.</b> It gives the idea in plain words, with a short Urdu summary.</li><li><b>Learn the difficult words.</b> Each unit has a table with Urdu meanings.</li><li><b>Read the detailed notes</b> with your textbook open, and write one page of your own.</li>'
+    b += band('<div class="notice"><p><b>Do you miss days?</b> Then use <a href="my-plan.html">My plan</a>. You give a date and your free hours, and it moves unfinished work forward by itself. The three plans on this page stay the same for everyone.</p></div><h2>How to study one unit</h2><ol class="mdol"><li><b>Read “Start here: explained from zero”.</b> It gives the idea in plain words, with a short Urdu summary.</li><li><b>Learn the difficult words.</b> Each unit has a table with Urdu meanings.</li><li><b>Read the detailed notes</b> with your textbook open, and write one page of your own.</li>'
               '<li><b>Take the unit test.</b> Below 70%? Read the explanations, then test again the next day.</li><li><b>Try the unit’s past questions</b> to see how it is asked.</li><li><b>Come back.</b> Wrong answers return by themselves on <a href="../revision.html">My revision</a> after 1, 3, 7 and 14 days.</li></ol>'
               '<p><b>Where the marks are:</b> Biology 45%, Chemistry 25%, Physics 20%, English 5%, Logical Reasoning 5%. Give Biology nearly half your time, but do not leave out the small parts: 18 easy marks can decide a seat.</p>')
     b += band(plan('p24', '24 weeks, alongside FSc', 'About two hours a day beside college. Best if you are in second year now. Three or four units a week for eighteen weeks, then six weeks of papers.', 24, 18, long_last), True)
@@ -315,7 +321,7 @@ def build(G):
               '<h2>How merit is made</h2>' + tbl(['Part', 'Weight'], [['MDCAT', '50%'], ['FSc (HSSC) or equivalent', '40%'], ['Matric (SSC) or equivalent', '10%']]) + '<p>Example: matric 90%, FSc 88%, MDCAT 85% gives 9 + 35.2 + 42.5 = <b>86.7%</b>. Try yours in the <a href="aggregate-calculator.html">aggregate calculator</a>.</p>')
     b += band('<h2>Three hours in the hall</h2><ol class="mdol"><li><b>Biology first, about 70 minutes.</b> Most of it is recall: under a minute each.</li><li><b>Chemistry, about 45 minutes.</b></li><li><b>Physics, about 40 minutes.</b> Mark the long numericals and come back to them.</li><li><b>English and Logical Reasoning, about 15 minutes.</b></li><li><b>Last ten minutes:</b> fill every empty bubble. A guess costs nothing.</li></ol><p>Fill the bubbles page by page, not all at the end, and check the question number each time you turn a page.</p>'
               '<h2>Mistakes that cost seats</h2><ul><li>Reading only, without tests. Marks come from practice.</li><li>Leaving English and Logical Reasoning for the last week.</li><li>Learning facts outside the syllabus while units inside it are weak.</li><li>Sitting paper after paper without studying the mistakes.</li><li>Waiting for the date before starting.</li></ul>', True)
-    b += band('<h2>NUMS: the Army medical colleges</h2><p>The National University of Medical Sciences holds a separate MDCAT. In 2026 it was on 23 August. Registration ran from 18 May to 8 June, with a late period to 15 June. The fee was Rs 7,500, or Rs 8,500 late. Paper I has 150 MCQs in 2 hours 45 minutes: Biology 55, Chemistry 40, Physics 40, English 15. Paper II has 50 psychological questions in 15 minutes. There is no negative marking, and the pass marks are 55% (MBBS) and 50% (BDS).</p><p>A NUMS result counts only for NUMS colleges and only for that year.</p><p><a class="btn" href="nums.html">NUMS section: syllabus, notes and practice papers</a> <a class="btn ghost" href="../exams/mdcat-nums-mock-test.html">NUMS mock test</a> <a class="btn ghost" href="past-papers.html#nums">NUMS past papers</a></p>', False, 'nums')
+    b += band('<h2>NUMS: the Army medical colleges</h2><p>The National University of Medical Sciences holds a separate MDCAT. In 2026 it was advertised for 23 August and held on Sunday 13 September. Registration ran from 18 May to 8 June, with a late period to 15 June. The fee was Rs 7,500, or Rs 8,500 late. Paper I has 150 MCQs in 2 hours 45 minutes: Biology 55, Chemistry 40, Physics 40, English 15. Paper II has 50 psychological questions in 15 minutes. There is no negative marking, and the pass marks are 55% (MBBS) and 50% (BDS).</p><p>A NUMS result counts only for NUMS colleges and only for that year.</p><p><a class="btn" href="nums.html">NUMS section: syllabus, notes and practice papers</a> <a class="btn ghost" href="../exams/mdcat-nums-mock-test.html">NUMS mock test</a> <a class="btn ghost" href="past-papers.html#nums">NUMS past papers</a></p>', False, 'nums')
     b += band('<h2>Common questions</h2>' + ''.join(f'<details><summary><b>{e(q)}</b></summary><p>{e(a)}</p></details>' for q, a in faq) + '<p class="note">Checked on 29 December 2026 against PMDC’s notice of MDCAT 2026 and its curriculum, NUMS’s website and news reports. Rules change every year: the notice on <a href="https://pmdc.pk" target="_blank" rel="noopener">pmdc.pk</a> is final. Official syllabus: <a href="https://www.pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf" target="_blank" rel="noopener">PMDC’s MDCAT curriculum (PDF)</a>, used for 2025 and 2026.</p>', True, 'faq')
     X = lambda u, x: f'<a href="{u}" target="_blank" rel="noopener">{x}</a>'
     b += band('<h2>Sources for the facts on this page</h2><p class="note">All read on 29 December 2026.</p>' + tbl(['Fact', 'Source', 'Kind'], [
@@ -341,11 +347,11 @@ def build(G):
 function run(){var m=g('m1')/g('m2'),f=g('f1')/g('f2'),t=g('t1')/g('t2'),bad=[m,f,t].some(function(x){return x>1||x<0});
 if(bad){o('aggo','');o('aggn','Marks cannot be more than the total. Please check.');o('aggw','');return}
 if(m>=0&&f>=0&&t>=0){o('aggo','Aggregate: '+(m*10+f*40+t*50).toFixed(2)+'%');o('aggn','Matric gives '+(m*10).toFixed(2)+', FSc '+(f*40).toFixed(2)+', MDCAT '+(t*50).toFixed(2)+'. '+(t>=.55?'Your MDCAT marks pass for MBBS and BDS.':t>=.5?'Your MDCAT marks pass for BDS (50%) but not for MBBS (55%).':'Your MDCAT marks are below the pass mark (50% BDS, 55% MBBS).'))}else{o('aggo','');o('aggn','')}
-var w=g('w1');if(w>0&&m>=0&&f>=0){var n=(w-m*10-f*40)/50,tt=g('t2')||180;o('aggw',n>1?'With these matric and FSc marks, '+w+'% cannot be reached: the highest possible is '+(m*10+f*40+50).toFixed(2)+'%.':n<=0?'You already have that much from matric and FSc.':'You need '+Math.ceil(n*tt)+' of '+tt+' in MDCAT ('+(n*100).toFixed(1)+'%).')}else o('aggw','')}
+var w=g('w1');if(w>0&&m>=0&&f>=0){var n=(w-m*10-f*40)/50,tt=g('t2')||180;o('aggw',n>1+1e-9?'With these matric and FSc marks, '+w+'% cannot be reached: the highest possible is '+(m*10+f*40+50).toFixed(2)+'%.':n<=1e-9?'You already have that much from matric and FSc.':'You need '+Math.ceil(n*tt-1e-6)+' of '+tt+' in MDCAT ('+(n*100).toFixed(1)+'%).')}else o('aggw','')}
 document.getElementById('agg').addEventListener('input',run);document.getElementById('agg').addEventListener('submit',function(e){e.preventDefault()})})();</script>''')
     write('mdcat/aggregate-calculator.html', page('mdcat/aggregate-calculator.html', 'MDCAT Aggregate Calculator: MBBS and BDS Merit | Justujuu', 'Free MDCAT aggregate calculator for MBBS and BDS merit: matric 10%, FSc 40%, MDCAT 50%, and the MDCAT marks you need for a target aggregate.', b, 'mdcat'))
 
-    nums_pages(G, locals()); syllabus_page(G, locals())
+    nums_pages(G, locals()); syllabus_page(G, locals()); MT.admissions(G, {**globals(), **locals()}); MT.student_pages(G, {**globals(), **locals()}); MT.provinces(G, {**globals(), **locals()})
     # ---------- hub ----------
     def urow(s, u):
         t = tp(s, u['num']); q = has_uq.get((s, u['num']))
@@ -358,21 +364,22 @@ document.getElementById('agg').addEventListener('input',run);document.getElement
     tool = lambda h, t, d: f'<a class="gtool" href="{h}"><b>{t}</b><span>{d}</span></a>'
     b = head('', 'MDCAT', 'MDCAT Preparation: From Zero to the Medical College Merit List', 'Everything for the Medical and Dental College Admission Test in one place, free: what the test is, notes on every unit of the PMDC syllabus with Urdu help, tests with explanations, past papers of every province, sample papers and a week-by-week plan.',
              '<a class="btn red" href="#start">New here? Start with step 1</a><a class="btn ghost" href="#course">All units</a><a class="btn ghost" href="mdcat/past-papers.html">Past papers</a><a class="btn ghost" href="mdcat/sample-papers.html">Sample papers</a>')
-    b += band(f'<div id="mdnow" class="notice" hidden></div><h2>Start here: five steps</h2><ol class="mdsteps">'
+    b += band(f'<div id="mdtoday" class="notice" hidden></div><div id="mdnow" class="notice" hidden></div><h2>Start here: five steps</h2><ol class="mdsteps">'
               '<li><b>Know the test (10 minutes).</b><span>180 MCQs in 3 hours, no negative marking, 55% to pass for MBBS. The <a href="mdcat/guide.html">complete guide</a> explains the pattern, who can apply, fees, merit and dates.</span></li>'
               '<li><b>Find your level (1 hour).</b><span>The <a href="mdcat/diagnostic.html">diagnostic test</a> asks one question from every unit and shows where to begin.</span></li>'
-              '<li><b>Choose a plan.</b><span><a href="mdcat/study-plan.html#p24">24 weeks beside FSc</a>, <a href="mdcat/study-plan.html#p12">12 weeks</a> or <a href="mdcat/study-plan.html#p6">6 weeks</a>, with every task listed and a box to tick.</span></li>'
+              '<li><b>Choose a plan.</b><span><a href="mdcat/my-plan.html">My plan</a> gives you a list for each day and adjusts when you miss one. Or follow a fixed plan: <a href="mdcat/study-plan.html#p24">24 weeks beside FSc</a>, <a href="mdcat/study-plan.html#p12">12 weeks</a> or <a href="mdcat/study-plan.html#p6">6 weeks</a>, with a box to tick.</span></li>'
               '<li><b>Study unit by unit.</b><span>For each unit below: notes, then the test, then past questions. Tick it when you score 70% or more.</span></li>'
               '<li><b>Sit full papers.</b><span><a href="exams/mdcat-mock-test.html">Mock tests</a>, <a href="mdcat/sample-papers.html">sample papers</a>, then <a href="mdcat/past-papers.html">past papers</a>. After each one, go back to the units where you lost marks.</span></li></ol>', False, 'start')
     b += band(f'<div class="notice"><p><b>MDCAT 2027.</b> {e(FACTS["next"])}</p></div><div class="facts"><div class="fact"><span>Questions</span><b>180 MCQs</b></div><div class="fact"><span>Time</span><b>3 hours</b></div><div class="fact"><span>Negative marking</span><b>None</b></div><div class="fact"><span>To pass</span><b>55% MBBS, 50% BDS</b></div><div class="fact"><span>Merit</span><b>MDCAT 50, FSc 40, matric 10</b></div></div>'
-              '<h2>Your tools</h2><div class="gtools4">' + tool('mdcat/guide.html', '📘 Complete guide', 'Pattern, eligibility, registration, fee, merit, test day and common questions.') + tool('mdcat/diagnostic.html', '🩺 Diagnostic test', 'One question from every unit; your level by subject.') + tool('mdcat/study-plan.html', '🗓 Study plans', '24, 12 or 6 weeks, with boxes to tick.')
+              '<h2>Your tools</h2><div class="gtools4">' + tool('mdcat/my-plan.html', '📅 My plan', 'Today’s tasks for your date and hours. Missed work moves forward by itself.') + tool('mdcat/my-progress.html', '📈 My progress', 'Syllabus done, accuracy, weak units, mocks, target and revision.') + tool('mdcat/admissions.html', '🏛 Admission tracker', 'Last dates, merit lists and official portals of every province.') + tool('mdcat/guide.html', '📘 Complete guide', 'Pattern, eligibility, registration, fee, merit, test day and common questions.') + tool('mdcat/diagnostic.html', '🩺 Diagnostic test', 'One question from every unit, in three versions, weighted like the real paper.') + tool('mdcat/study-plan.html', '🗓 Study plans', '24, 12 or 6 weeks, with boxes to tick.')
               + tool('mdcat/questions.html', '🎯 Past questions by topic', 'Real questions sorted by unit, with the papers they came from.') + tool('exams/mdcat-mock-test.html', '⏱ Full mock test', 'A new 180-question paper every time, with explanations.') + tool('mdcat/sample-papers.html', '📝 Sample papers', 'Fixed full papers of real questions in PMDC’s pattern.')
               + tool('mdcat/past-papers.html', '🗂 Past papers', 'Punjab, Sindh, KP, Balochistan, Islamabad and NUMS, up to 2026.') + tool('mdcat/nums.html', '🎖 NUMS section', 'For the Army medical colleges: its own syllabus, notes, practice papers and Paper II.') + tool('mdcat/syllabus.html', '✅ Syllabus checklist', 'Every PMDC and NUMS learning outcome, with its notes and practice.') + tool('mdcat/aggregate-calculator.html', '🧮 Aggregate calculator', 'Your merit, and the MDCAT marks you need.')
               + tool('revision.html', '🔁 My mistakes', 'Every wrong answer comes back after 1, 3, 7 and 14 days.') + '</div>', True)
     b += band(f'<h2>The course: every unit of the syllabus</h2><p class="note">Open a subject. Each unit’s notes begin from zero and give Urdu meanings of the difficult words. Tick a unit when you have finished it.</p><p id="mdprog" role="status"></p>{course}', False, 'course')
-    b += band('<h2>Past papers</h2>' + ''.join(f'<h3><a href="mdcat/past-papers.html#{GID[g]}">{e(g)}</a></h3><div class="chips">{chips([p for p in bygrp[g] if p["year"] >= 2020][:8], "mdcat/")}</div>' for g in GROUPS) + '<p><a class="btn" href="mdcat/past-papers.html">All papers, back to 2000</a></p>', True)
+    b += band('<h2>Past papers</h2><p>By province, with the topics asked most: ' + ', '.join(f'<a href="mdcat/{v}.html">{e(k)}</a>' for k, v in PROVP.items()) + '.</p>' + ''.join(f'<h3><a href="mdcat/past-papers.html#{GID[g]}">{e(g)}</a></h3><div class="chips">{chips([p for p in bygrp[g] if p["year"] >= 2020][:8], "mdcat/")}</div>' for g in GROUPS) + '<p><a class="btn" href="mdcat/past-papers.html">All papers, back to 2000</a></p>', True)
     b += band('<h2>How this section was made</h2><p>The notes, unit questions and explanations are Justujuu’s own, written for PMDC’s curriculum with references to the textbooks at the end of each unit. The past papers are unofficial copies, and each page says where its answers come from. The facts about the test were checked on 29 December 2026. On 29 December 2026 we also checked the section against an outside academic audit: see <a href="mdcat/syllabus.html#audit">what was corrected</a>. Justujuu is independent of PMDC, NUMS and the universities. If you find a mistake, use “Report a mistake” under the question or the <a href="feedback.html">feedback page</a>.</p>') + TICKJS
-    write('mdcat.html', page('mdcat.html', 'MDCAT Preparation Free: Notes, Past Papers, Sample Papers and Mock Tests | Justujuu', 'Free MDCAT preparation from zero: notes on every PMDC unit with Urdu help, MCQs with explanations, past papers of all provinces, sample papers, mocks and study plans.', b + wa('MDCAT dates, registration and results: get them first on the Justujuu WhatsApp channel. Free, one tap to follow.') + yt(), 'mdcat'))
+    write('mdcat.html', page('mdcat.html', 'MDCAT Preparation Free: Notes, Past Papers, Sample Papers and Mock Tests | Justujuu', 'Free MDCAT preparation from zero: notes on every PMDC unit with Urdu help, MCQs with explanations, past papers of all provinces, sample papers, mocks and study plans.', b + wa('MDCAT dates, registration and results: get them first on the Justujuu WhatsApp channel. Free, one tap to follow.') + yt(), 'mdcat', head_extra='<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'Course', 'name': 'MDCAT preparation: complete free course', 'description': 'Notes, tests, past papers, mocks and study plans on the PMDC syllabus for the Medical and Dental College Admission Test.', 'url': 'https://justujuu.org/mdcat', 'inLanguage': ['en', 'ur'], 'isAccessibleForFree': True,
+          'provider': {'@type': 'Organization', 'name': 'Justujuu', 'url': 'https://justujuu.org/'}, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'PKR', 'category': 'Free'}, 'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'online', 'courseWorkload': 'PT240H'}}, ensure_ascii=False) + '</script>'))
     print('mdcat pages:', len(PAP), 'papers,', len(has_uq), 'units with past questions,', NS, 'sample papers')
 
 
@@ -445,6 +452,8 @@ def syllabus_page(G, L):
     print('mdcat outcomes checked:', sum(map(len, R.values())), 'gaps:', gaps)
 
 
+PBFJS = '''<script>(function(){var B=[].slice.call(document.querySelectorAll('[data-pbf]')),R=[].slice.call(document.querySelectorAll('[data-pbs]'));B.forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.pbf,n=0;B.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});R.forEach(function(r){var s=!f||(' '+r.dataset.pbs+' ').indexOf(' '+f+' ')>=0;r.hidden=!s;if(s)n++});if(f)document.querySelectorAll('details').forEach(function(d){if(d.querySelector('[data-pbs]'))d.open=true});document.getElementById('pbn').textContent=f?'Showing papers with “'+b.textContent+'” below.':''})})})();</script>'''
+DVJS = '''<script>(function(){var v=(location.search.match(/[?&]v=([abc])/)||[])[1]||'a',t=document.getElementById('testmount');t.dataset.src='../data/mdcat-diagnostic-'+v+'.json';t.dataset.title='MDCAT Diagnostic Test '+v.toUpperCase();document.querySelectorAll('[data-dv]').forEach(function(a){if(a.dataset.dv===v)a.setAttribute('aria-current','true')})})();</script>'''
 SHOWJS = '''<script>(function(){var b=document.getElementById('mpt'),l=document.getElementById('mplist');b.addEventListener('click',function(){var h=l.classList.toggle('hideans');b.textContent=h?'Show answers':'Hide answers';b.setAttribute('aria-pressed',String(!h))})})();</script>'''
 TICKJS = '''<script>(function(){var K='jj_mdcat',d={};function load(){try{d=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){d={}}}load();
 var A=[].slice.call(document.querySelectorAll('input[data-mk]'));

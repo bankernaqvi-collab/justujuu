@@ -9,6 +9,8 @@ The parsers that made those two files need the owner's originals, so nothing her
   extra/units.txt        per unit: x|wrong idea|right idea, s|problem|solution, t|title|head;head|cell;cell
   extra/quick.txt        revision sheets for English and Logical Reasoning
   sample_picks.json      the six sample papers, fixed: [paper, subject, slug, number]
+  diag/<subject>.txt     the diagnostic bank: three questions a unit, one for each version (A, B, C); used nowhere else on the site
+  figs.json              past questions whose picture our copy lacks
   outcomes.txt           every PMDC and NUMS outcome with words that must appear in our notes (check in mdcat_pages.py)
 Type letters: R recall, C understanding of a concept, A application. Levels 1 easy, 2 moderate, 3 difficult."""
 import collections, glob, html as H, json, os, re
@@ -117,7 +119,32 @@ def units(MD):
     return {'name': NUMS, 'quick': '', 'units': un}
 
 
+def diag(MD):
+    """The diagnostic bank: [version A, version B, version C], each {subject: [(unit, question), ...]} with one question per unit, in syllabus order."""
+    V = [collections.OrderedDict() for _ in range(3)]
+    for s in MD:
+        by = collections.defaultdict(list)
+        for l in rd('diag', s['name'].lower().replace(' ', '') + '.txt').strip().split('\n'): n, q = bank_line(l, 'diag ' + s['name']); by[n].append(q)
+        for u in s['units']:
+            assert len(by[u['num']]) == 3, ('diagnostic bank', s['name'], u['num'])
+            for v, q in zip(V, by[u['num']]): v.setdefault(s['name'], []).append((u['num'], q))
+    return V
+
+
 # ---------- past papers ----------
+# What a full paper had, by year. None: not known to us, so the page does not claim that the copy is complete.
+def expected(p):
+    g, y, sl = p['group'], p['year'], p['slug']
+    if g.startswith('NUMS'): return 200 if y == 2020 else 150
+    if g == 'National test 2020' or y == 2020: return 200
+    if y >= 2025: return 180
+    if 2022 <= y <= 2024 or y == 2019: return 200
+    if g == 'Punjab': return 220
+    if g == 'Khyber Pakhtunkhwa': return 200 if y >= 2010 else None
+    if g in ('Sindh', 'Balochistan'): return 100 if sl not in ('sindh-2005', 'sindh-2006') else None
+    return None
+RECALLED = {'sindh-2026': 'The questions of this paper were remembered by candidates.'}
+FIGW = re.compile(r'(shown|given|mentioned|depicted|illustrated|below|above|following|this|the|refer to the) (?:\w+ ){0,2}?(figure|diagram|picture|sketch)s?\b(?! of speech)|(figure|diagram|picture)s? (shown|given|below|above|mentioned)|(structure|compound|molecule)s? (shown|given) (below|above)|as shown\b', re.I)
 TYPO = [l.split('→') for l in '''leutinizing→luteinizing|hormonic→harmonic|corticufrotric→corticotropic|isopotes→isotopes|brachett→Brackett|plathehelminthes→Platyhelminthes|plylum→phylum|chatlier→Chatelier|chatleir→Chatelier|quardruple→quadruple|venome→venom|chordae tendinae→chordae tendineae|ammonical→ammoniacal|schwan→Schwann|erypsin→erepsin|tolcene→toluene|toulene→toluene|forfollowing→for following|xaxis→x-axis|baucher→Gaucher|ventrical→ventricle|flow of bood→flow of blood|friedal→Friedel|carbonn→carbon|traches→trachea|fabceae→Fabaceae|lamark→Lamarck|meosis→meiosis|nocireceptors→nociceptors|phylakoid→thylakoid|progesteron→progesterone|comparision→comparison|lusaac→Lussac|dysentry→dysentery|flourine→fluorine|stearic hindrance→steric hindrance|principle quantum→principal quantum|ferridoxin→ferredoxin|plastocyanine→plastocyanin|poxivirus→poxvirus|picornovirus→picornavirus|gonorrhaeae→gonorrhoeae|its one sale→it is on sale|on-viscous→non-viscous|of of→of|the the→the|nost basic→most basic|intro benzene→into benzene|non planner→non-planar|plannar→planar|trigonal planner→trigonal planar|secretary cells→secretory cells|if5→If 5|c andd→C and D|ishemophiliac→is hemophiliac|monohyderic→monohydric|dihyderic→dihydric|aldosteron→aldosterone|krebs's→Krebs|plank's→Planck's|lh secretin→LH secretion'''.split('|')]
 TYPO1 = {('sindh-2023', 50): ('Nost', 'Nostoc'), ('sindh-2023', 172): ('streat', 'stretched'), ('punjab-2025', 150): ('canon', 'cannon')}
 _T = [(re.compile(r'(?<![\w-])' + re.escape(a) + r'(?!\w)', re.I), b) for a, b in TYPO]
@@ -176,6 +203,26 @@ def papers(PAP):
                 if len(q['o']) < 2: st['unusable'] += 1; continue
                 keep.append(q)
             s['qs'] = keep
+    # audit of 29 Dec 2026 (item 3): a question copied twice into one paper is kept once; a missing picture is marked; an explanation serves every copy of the same question
+    nk = lambda t: re.sub(r'[^a-z0-9]', '', t.lower()); miss = js('figs.json')['missing']; okf = js('figs.json')['ok']; WHY = {}
+    for p in PAP:
+        sn = set(); p['twice'] = 0
+        for s in p['secs']:
+            keep = []
+            for q in s['qs']:
+                k = nk(q['q']) + '|' + '|'.join(sorted(map(nk, q['o'])))
+                if k in sn: p['twice'] += 1; st['copied twice'] += 1; continue
+                sn.add(k); keep.append(q)
+                if q['n'] in miss.get(p['slug'], []): q['nofig'] = 1; st['picture missing'] += 1
+                elif FIGW.search(q['q']) and '[' not in q['q'] + ' '.join(q['o']): assert q['n'] in okf.get(p['slug'], []), ('a past question speaks of a picture: read it and add it to figs.json', p['slug'], q['n'], q['q'][:90])
+                if q['a'] >= 0 and q.get('why'): WHY.setdefault((nk(q['q']), nk(q['o'][q['a']])), (q['why'], q.get('ty'), q.get('lv')))
+            s['qs'] = keep
+    for p in PAP:
+        for s in p['secs']:
+            for q in s['qs']:
+                if q['a'] >= 0 and not q.get('why') and len(nk(q['q'])) > 14 and (nk(q['q']), nk(q['o'][q['a']])) in WHY and not re.search(r'\b[A-D]\)|\boption [A-D]\b', WHY[(nk(q['q']), nk(q['o'][q['a']]))][0]):
+                    w = WHY[(nk(q['q']), nk(q['o'][q['a']]))]; q['why'] = w[0]; st['explained from another paper'] += 1
+                    if w[1] and not q.get('ty'): q['ty'], q['lv'] = w[1], w[2]
     for p in PAP: p['note'] = (p['note'] + ' ' + NOTE.get(p['slug'], '')).strip()
     slugs = {p['slug'] for p in PAP}; assert {k[0] for k in EX} <= slugs
     print('mdcat papers corrected:', dict(st)); return PAP

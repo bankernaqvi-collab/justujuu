@@ -84,7 +84,9 @@ const Local = {
   async engLoad() { return LS.get('jj_eng_' + user.uid, null); },
   async engSave(p) { LS.set('jj_eng_' + user.uid, p); },
   async greLoad() { return LS.get('jj_gre_' + user.uid, null); },
-  async greSave(p) { LS.set('jj_gre_' + user.uid, p); }
+  async greSave(p) { LS.set('jj_gre_' + user.uid, p); },
+  async mdLoad() { return LS.get('jj_mdp_' + user.uid, null); },
+  async mdSave(p) { LS.set('jj_mdp_' + user.uid, p); }
 };
 
 const Fire = {
@@ -138,7 +140,10 @@ const Fire = {
   async engSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'english', 'progress'), p); },
   async greLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress')); if (!d.exists()) return null; const x = d.data(); return x.j ? JSON.parse(x.j) : x; },
   // kept as one piece of text: Firestore refuses a list inside a list (the answers of an unfinished mock) and limits indexed fields
-  async greSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress'), {j: JSON.stringify(p), ts: p.ts || Date.now()}); }
+  async greSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress'), {j: JSON.stringify(p), ts: p.ts || Date.now()}); },
+  // MDCAT progress (29 Dec 2026): one document, kept as text for the same reasons
+  async mdLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'mdcat', 'progress')); return d.exists() ? JSON.parse(d.data().j || 'null') : null; },
+  async mdSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'mdcat', 'progress'), {j: JSON.stringify(p), ts: Date.now()}); }
 };
 
 let S = mode === 'firebase' ? Fire : Local;
@@ -147,7 +152,7 @@ const Store = {
   get user() { return user; },
   get mode() { return mode; },
   signUp: (...a) => S.signUp(...a), signIn: (...a) => S.signIn(...a), google: () => S.google(),
-  reset: e => S.reset(e), signOut: () => S.signOut(), save: r => S.save(r), results: () => S.results(), engLoad: () => S.engLoad(), engSave: p => S.engSave(p), greLoad: () => S.greLoad(), greSave: p => S.greSave(p)
+  reset: e => S.reset(e), signOut: () => S.signOut(), save: r => S.save(r), results: () => S.results(), engLoad: () => S.engLoad(), engSave: p => S.engSave(p), greLoad: () => S.greLoad(), greSave: p => S.greSave(p), mdLoad: () => S.mdLoad(), mdSave: p => S.mdSave(p)
 };
 (async () => {
   if (mode === 'firebase') {
@@ -341,7 +346,7 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 
 function Test(mount, pool, meta) {
   const ex = meta.areas;
-  let opts = ex ? {n: meta.full, t: meta.pace, l: 0} : {n: Math.min(25, pool.length), t: 0, l: 0}, qs = [], ans = [], idx = 0, t0 = 0, limit = 0, tick = null, confirming = false, last = null;
+  let opts = ex ? {n: meta.full, t: meta.pace, l: 0, m: 0} : {n: Math.min(25, pool.length), t: 0, l: 0, m: 0}, qs = [], ans = [], idx = 0, t0 = 0, limit = 0, tick = null, confirming = false, last = null;
   const practice = $('#practice');
   const guard = e => { e.preventDefault(); e.returnValue = ''; };
   // Review of 25 Dec 2026: a shorter test must still touch every section, so it is never shorter than the number of sections.
@@ -351,11 +356,20 @@ function Test(mount, pool, meta) {
   /* Level: 0 mixed, 1 beginner (basic questions first), 2 advanced (harder questions first) */
   const hasLv = pool.filter(q => q.lv >= 2).length >= 10 && pool.filter(q => q.lv === 1).length >= 10;
   const LVN = ['Mixed', 'Beginner', 'Advanced'];
+  /* MDCAT (audit of 29 Dec 2026, items 5 and 6): questions this student has not met come first, then those met longest ago
+     (jj_md_seen = {question ID: day number}); and a mock keeps the official share of easy, moderate and difficult questions
+     in every section (meta.mix, e.g. [15, 70, 15]). */
+  const seen = meta.md ? LS.get('jj_md_seen', {}) : null, sid = q => qid(q.q, q.o[q.a]).slice(3);
+  const fresh = list => { const l = shuffle(list); return seen ? l.map(q => [seen[sid(q)] || 0, q]).sort((x, y) => x[0] - y[0]).map(x => x[1]) : l; };
   function byLv(list) {
-    if (!opts.l) return shuffle(list);
+    if (!opts.l) return fresh(list);
     const hard = q => q.lv >= 2;
-    const a = shuffle(list.filter(q => q.lv === 3)), b = shuffle(list.filter(q => q.lv === 2)), c = shuffle(list.filter(q => !hard(q)));
-    return opts.l === 2 ? a.concat(b, c) : c.concat(shuffle(b.concat(a)));
+    const a = fresh(list.filter(q => q.lv === 3)), b = fresh(list.filter(q => q.lv === 2)), c = fresh(list.filter(q => !hard(q)));
+    return opts.l === 2 ? a.concat(b, c) : c.concat(fresh(b.concat(a)));
+  }
+  function byMix(list, k, want) {
+    const out = []; [1, 2, 3].forEach((lv, i) => out.push(...fresh(list.filter(q => q.lv === lv)).slice(0, want[i])));
+    return out.length < k ? out.concat(fresh(list.filter(q => !out.includes(q))).slice(0, k - out.length)) : out;
   }
   function pick(n) {
     if (!ex) return shuffle(byLv(pool).slice(0, n));
@@ -366,8 +380,13 @@ function Test(mount, pool, meta) {
     let sum = k.reduce((s, x) => s + x, 0);
     while (sum > n) { let j = -1; k.forEach((x, i) => { if (x > 1 && (j < 0 || x - quota[i] > k[j] - quota[j])) j = i; }); if (j < 0) break; k[j]--; sum--; }
     while (sum < n) { let j = 0; k.forEach((x, i) => { if (quota[i] - x > quota[j] - k[j]) j = i; }); k[j]++; sum++; }
-    let out = [];
-    ex.forEach((a, i) => { out = out.concat(byLv(pool.filter(q => q.g === a.name)).slice(0, k[i])); });
+    let out = [], cum = 0, eas = 0, dif = 0;
+    ex.forEach((a, i) => {
+      if (meta.mix && !opts.l) {   // running totals, so the whole paper has the exact share and every section is as near to it as whole questions allow
+        cum += k[i]; const e = Math.round(cum * meta.mix[0] / 100) - eas, h = Math.round(cum * meta.mix[2] / 100) - dif; eas += e; dif += h;
+        out = out.concat(byMix(pool.filter(q => q.g === a.name), k[i], [e, k[i] - e - h, h])); return;
+      }
+      out = out.concat(byLv(pool.filter(q => q.g === a.name)).slice(0, k[i])); });
     return meta.seq ? out.sort((x, y) => x.no - y.no) : shuffle(out);
   }
 
@@ -378,15 +397,19 @@ function Test(mount, pool, meta) {
       <div class="label" id="lbn">Number of questions</div>
       <div class="choice" role="group" aria-labelledby="lbn" data-k="n">${counts.map(n => `<button type="button" data-v="${n}" aria-pressed="${n === opts.n}">${ex && n === meta.full ? n + (meta.seq ? ' (full paper)' : meta.practice ? ' (full set)' : ' (full mock)') : n === pool.length && n > 100 ? 'All' : n}</button>`).join('')}</div>
       ${hasLv ? `<div class="label" id="lbl">Level</div>
-      <div class="choice" role="group" aria-labelledby="lbl" data-k="l">${[[0, 'Mixed (like the real paper)'], [1, 'Beginner'], [2, 'Advanced']].map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${v === opts.l}">${t}</button>`).join('')}</div>
+      <div class="choice" role="group" aria-labelledby="lbl" data-k="l">${[[0, meta.mix ? `Official mix: ${meta.mix[0]}% easy, ${meta.mix[1]}% moderate, ${meta.mix[2]}% difficult` : 'Mixed (like the real paper)'], [1, 'Beginner'], [2, 'Advanced']].map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${v === opts.l}">${t}</button>`).join('')}</div>
       <p class="note" style="margin-top:-4px">Beginner: basic questions first. Advanced: harder questions first (reasoning, figures, close options); basic ones fill a gap only where the bank has too few.</p>` : ''}
       <div class="label" id="lbt">Timer</div>
       <div class="choice" role="group" aria-labelledby="lbt" data-k="t">${timers.map(([v, l]) => `<button type="button" data-v="${v}" aria-pressed="${v === opts.t}">${l}</button>`).join('')}</div>
+      ${ex && meta.md ? `<div class="label" id="lbm">How to answer</div>
+      <div class="choice" role="group" aria-labelledby="lbm" data-k="m">${[[0, 'On the question'], [1, 'OMR sheet, pencil'], [2, 'OMR sheet, pen']].map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${v === opts.m}">${t}</button>`).join('')}</div>
+      <p class="note" style="margin-top:-4px">OMR sheet: read the question above and fill the bubble on a separate answer sheet below, as in the hall. With a pen a filled bubble cannot be changed.</p>` : ''}
       <div class="btns"><button class="btn red" type="button" id="tStart">Start test</button></div>
+      ${meta.md ? '<p class="note">Questions you have not met before come first. Your answers are saved in this browser after every tap, so a closed page or a flat battery does not lose them.</p>' : ''}
       <p class="note" id="tLogin" style="margin-top:12px"></p></div>`;
     const sv = loadRun();
-    if (sv) mount.insertAdjacentHTML('afterbegin', `<div class="warn" id="tResume"><b>You have an unfinished test here</b> (${sv.ans.filter(x => x >= 0).length} of ${sv.qs.length} answered${sv.limit ? ', ' + fmtTime(sv.limit - (Date.now() - sv.t0) / 1000) + ' left' : ''}).
-      <div class="btns" style="margin-top:10px"><button type="button" class="btn red" id="tRes">Resume it</button><button type="button" class="btn ghost" id="tDis">Discard it</button></div></div>`);
+    if (sv) mount.insertAdjacentHTML('afterbegin', `<div class="warn" id="tResume"><b>You have an unfinished test here</b> (${sv.ans.filter(x => x >= 0).length} of ${sv.qs.length} answered${sv.over ? '; its time ran out while you were away' : sv.limit ? ', ' + fmtTime(sv.limit - (Date.now() - sv.t0) / 1000) + ' left' : ''}).
+      <div class="btns" style="margin-top:10px"><button type="button" class="btn red" id="tRes">${sv.over ? 'See the result' : 'Resume it'}</button><button type="button" class="btn ghost" id="tDis">Discard it</button></div></div>`);
     if (sv) { $('#tRes', mount).onclick = () => resume(sv); $('#tDis', mount).onclick = () => { clearRun(); $('#tResume', mount).remove(); }; }
     $$('.choice', mount).forEach(g => g.addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
@@ -400,25 +423,27 @@ function Test(mount, pool, meta) {
 
   // audit J30: an unfinished test is kept in this browser (order, answers, position, timer) so it can be resumed after leaving the page
   const RUNKEY = 'jj_run_' + location.pathname;
-  function saveRun() { try { if (tick) localStorage.setItem(RUNKEY, JSON.stringify({qs, ans, idx, t0, limit, l: opts.l, ts: Date.now()})); } catch (e) {} }
+  function saveRun() { try { if (tick) localStorage.setItem(RUNKEY, JSON.stringify({qs, ans, idx, t0, limit, l: opts.l, m: opts.m, qt, ts: Date.now()})); } catch (e) {} }
   function clearRun() { try { localStorage.removeItem(RUNKEY); } catch (e) {} }
   function loadRun() {
     try {
       const s = JSON.parse(localStorage.getItem(RUNKEY) || 'null');
       if (!s || !Array.isArray(s.qs) || !s.qs.length) return null;
-      if ((s.limit && Date.now() - s.t0 > s.limit * 1000) || Date.now() - s.ts > 3 * 864e5) { clearRun(); return null; }   // timed out, or older than three days
+      if (Date.now() - s.ts > 3 * 864e5) { clearRun(); return null; }   // older than three days
+      if (s.limit && Date.now() - s.t0 > s.limit * 1000) { if (!s.ans.some(x => x >= 0)) { clearRun(); return null; } s.over = 1; }   // the time ran out while the page was closed: the answers given are still marked
       return s;
     } catch (e) { return null; }
   }
   function resume(s) {
-    qs = s.qs; ans = s.ans; idx = s.idx || 0; t0 = s.t0; limit = s.limit || 0; opts.l = s.l || 0; confirming = false;
+    qs = s.qs; ans = s.ans; idx = s.idx || 0; t0 = s.t0; limit = s.limit || 0; opts.l = s.l || 0; opts.m = s.m || 0; qt = s.qt || new Array(qs.length).fill(0); cur = -1; confirming = false;
+    if (s.over) { tick = setInterval(() => {}, 36e5); finish(true); return; }
     practice && practice.classList.add('hide');
     addEventListener('beforeunload', guard);
     tick = setInterval(() => { timer(); }, 1000);
     show('q'); mount.scrollIntoView({block: 'start'});
   }
   function start(list) {
-    qs = list.map(q => mixOpts(q, meta.ur)); ans = new Array(qs.length).fill(-1); idx = 0; t0 = Date.now(); confirming = false;
+    qs = list.map(q => mixOpts(q, meta.ur)); ans = new Array(qs.length).fill(-1); idx = 0; t0 = Date.now(); qt = new Array(qs.length).fill(0); cur = -1; confirming = false;
     // exam timing: the official minutes for a full set (a rounded pace times the count gave e.g. 88:12 for 88 minutes), a matching share for a shorter set
     limit = opts.t ? (ex && opts.t === meta.pace ? Math.round(meta.mins * 60 * qs.length / meta.full) : opts.t * qs.length) : 0;
     practice && practice.classList.add('hide');
@@ -427,6 +452,11 @@ function Test(mount, pool, meta) {
     show(); saveRun(); mount.scrollIntoView({block: 'start'});
     ga('test_start', {test_type: ex ? (meta.practice ? 'mcq_practice' : 'mock') : 'topic_test', test_name: String(meta.title || '').slice(0, 100), questions: qs.length});
   }
+  // time spent on each question: counted up at every move, while the page is in view
+  let qt = [], cur = -1, curT = 0;
+  function lap(next) { const n = Date.now(); if (cur >= 0 && cur < qt.length) qt[cur] += Math.max(0, n - curT); curT = n; cur = next; }
+  addEventListener('pagehide', () => { if (tick) { lap(cur); saveRun(); } });
+  document.addEventListener('visibilitychange', () => { if (!tick) return; if (document.hidden) { lap(-1); saveRun(); } else { curT = Date.now(); cur = idx; } });
   function stop() { clearInterval(tick); tick = null; removeEventListener('beforeunload', guard); }
   function timer() {
     const el = $('.timer', mount), used = (Date.now() - t0) / 1000;
@@ -437,7 +467,8 @@ function Test(mount, pool, meta) {
   // audit J34: the student chooses whether a test moves on by itself after an answer; keyboard focus follows the question
   let auto = true; try { auto = localStorage.getItem('jj_autoadv') !== '0'; } catch (e) {}
   function show(focus) {
-    saveRun();
+    lap(idx); saveRun();
+    if (opts.m) return showOmr(focus);
     const q = qs[idx], done = ans.filter(a => a >= 0).length;
     mount.innerHTML = `<div class="panel" ${meta.ur ? 'lang="ur"' : ''}>
       <div class="tbar"><span role="status">Question ${idx + 1} of ${qs.length}</span><label class="autoadv"><input type="checkbox" data-auto ${auto ? 'checked' : ''}> Next question after I answer</label><span class="timer" aria-live="off"></span></div>
@@ -457,6 +488,33 @@ function Test(mount, pool, meta) {
     if (focus === 'q') { const h = $('.qn', mount); h && h.focus({preventScroll: true}); }
     else if (focus === 'sel') { const s = $('.opt.sel', mount); s && s.focus({preventScroll: true}); }
   }
+  /* OMR practice (MDCAT, item 13): the question booklet above, one answer sheet for all questions below. The sheet is drawn once. */
+  function showOmr(focus) {
+    const q = qs[idx], pen = opts.m === 2;
+    if (!$('.omr', mount)) {
+      mount.innerHTML = `<div class="panel"><div class="tbar"><span role="status" class="omrst"></span><span class="timer" aria-live="off"></span></div><div class="omrq"></div>
+        <h3 class="omrh">Answer sheet <small>(${pen ? 'pen: a filled bubble stays' : 'pencil: tap again to change'})</small></h3><p class="note omrm" role="status"></p>
+        <div class="omr" tabindex="0" aria-label="Answer sheet">${qs.map((x, i) => `<div class="omrr" role="group" aria-label="Row ${i + 1}"><b>${i + 1}</b>${x.o.map((_, j) => `<button type="button" data-bub="${i}:${j}" aria-pressed="${ans[i] === j}" aria-label="Row ${i + 1}, ${L[j]}">${L[j]}</button>`).join('')}</div>`).join('')}</div>
+        <div class="navrow" style="align-items:center"><span class="note omrn"></span><button type="button" class="btn red" data-act="submit">Submit test</button></div><div class="omrc"></div></div>`;
+    }
+    $('.omrst', mount).textContent = `Question ${idx + 1} of ${qs.length}`;
+    $('.omrq', mount).innerHTML = `${q.g ? `<p class="note">${esc(q.g)}</p>` : ''}<div class="qn" tabindex="-1"><span class="no">${idx + 1}.</span><span dir="auto">${esc(q.q)}</span></div>${q.img ? `<img class="qimg" src="${esc(q.img)}" alt="Diagram for this question">` : ''}
+      <ol type="A" class="omro">${q.o.map(o => `<li dir="auto">${esc(o)}</li>`).join('')}</ol>
+      <div class="navrow"><button type="button" class="btn ghost" data-act="prev" ${idx ? '' : 'disabled'}>Previous</button><button type="button" class="btn ghost" data-act="row">Row ${idx + 1}</button><button type="button" class="btn" data-act="next" ${idx < qs.length - 1 ? '' : 'disabled'}>Next</button></div>`;
+    const done = ans.filter(a => a >= 0).length;
+    $('.omrn', mount).textContent = `${done} of ${qs.length} rows filled`;
+    $('.omrc', mount).innerHTML = confirming ? `<div class="warn">${qs.length - done} row${qs.length - done === 1 ? ' is' : 's are'} empty. Submit anyway?<div class="btns" style="margin-top:10px"><button type="button" class="btn red" data-act="yes">Yes, submit</button><button type="button" class="btn ghost" data-act="no">Keep going</button></div></div>` : '';
+    timer();
+    if (focus === 'q') { const h = $('.qn', mount); h && h.focus({preventScroll: true}); }
+  }
+  mount.addEventListener('click', e => {
+    const b = tick && e.target.closest('[data-bub]'); if (!b) return;
+    const [i, j] = b.dataset.bub.split(':').map(Number), m = $('.omrm', mount);
+    if (opts.m === 2 && ans[i] >= 0) { m.textContent = `Row ${i + 1} is already filled with ${L[ans[i]]}. A pen mark cannot be changed.`; return; }
+    ans[i] = ans[i] === j ? -1 : j;
+    $$('button', b.parentElement).forEach((x, k) => x.setAttribute('aria-pressed', ans[i] === k));
+    m.textContent = ans[i] < 0 ? `Row ${i + 1} is empty again.` : `Row ${i + 1}: ${L[j]} filled.`; $('.omrn', mount).textContent = `${ans.filter(a => a >= 0).length} of ${qs.length} rows filled`; saveRun();
+  });
   mount.addEventListener('change', e => { if (e.target.matches('[data-auto]')) { auto = e.target.checked; try { localStorage.setItem('jj_autoadv', auto ? '1' : '0'); } catch (x) {} } });
   mount.addEventListener('click', e => {
     if (!tick) return;
@@ -465,6 +523,7 @@ function Test(mount, pool, meta) {
     if (!b) return;
     if (b.dataset.go) { idx = +b.dataset.go; confirming = false; show('q'); return; }
     const act = b.dataset.act;
+    if (act === 'row') { const s = $('.omr', mount), r = s.children[idx]; s.scrollTop = r.offsetTop - s.offsetTop - s.clientHeight / 3; return; }
     if (act === 'prev' && idx) idx--;
     if (act === 'next' && idx < qs.length - 1) idx++;
     if (act === 'submit') { if (ans.includes(-1)) confirming = true; else return finish(); }
@@ -474,8 +533,10 @@ function Test(mount, pool, meta) {
   });
 
   async function finish(timeUp) {
-    const secs = Math.round((Date.now() - t0) / 1000);
-    stop(); clearRun();
+    let secs = Math.round((Date.now() - t0) / 1000); if (limit) secs = Math.min(secs, limit);
+    lap(-1); stop(); clearRun();
+    let nw = 0;
+    if (seen) { const day = Math.floor(Date.now() / 864e5); qs.forEach(q => { const k = sid(q); if (!seen[k]) nw++; seen[k] = day; }); LS.set('jj_md_seen', seen); }
     const correct = qs.filter((q, i) => ans[i] === q.a).length, skipped = ans.filter(a => a < 0).length, wrong = qs.length - correct - skipped;
     const raw = Math.round((correct / qs.length) * 100);
     // With negative marking the exam-style score is the headline; the raw count is shown under it.
@@ -507,7 +568,7 @@ function Test(mount, pool, meta) {
         <div dir="auto">${g < 0 ? `<span class="y">Not answered</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>` : g === q.a ? `<span class="k">✓ ${L[g]}) ${esc(q.o[g])}</span>` : `<span class="y">✗ Your answer: ${L[g]}) ${esc(q.o[g])}</span><br><span class="k">Correct: ${L[q.a]}) ${esc(q.o[q.a])}</span>`}${q.ex ? `<div class="note">Explanation: ${esc(q.ex)}</div>` : ''}${q.ref ? `<div class="note">Reference: ${esc(q.ref)}</div>` : ''}</div></div>`; }).join('')}
       </div>`;
     mount.scrollIntoView({block: 'start'});
-    document.dispatchEvent(new CustomEvent('jj:testdone', {detail: {qs, ans, mount, title: meta.title}}));
+    document.dispatchEvent(new CustomEvent('jj:testdone', {detail: {qs, ans, mount, title: meta.title, meta, r, secs, qt: qt.slice(), omr: opts.m, lvl: opts.l, fresh: nw, timeUp: !!timeUp}}));
     ga('test_complete', {test_type: ex ? (meta.practice ? 'mcq_practice' : 'mock') : 'topic_test', test_name: String(meta.title || '').slice(0, 100), questions: qs.length, answered: qs.length - skipped, score_pct: pct, time_up: timeUp ? 1 : 0});
     if (qs.length - skipped) ga('mcq_attempt', {mode: 'test', value: qs.length - skipped});
     const sm = $('#saveMsg', mount);
@@ -532,14 +593,14 @@ function Test(mount, pool, meta) {
 const tm = $('#testmount');
 if (tm) {
   const D = tm.dataset;
-  const meta = {title: D.title, subject: D.subject, ur: D.ur === '1', mixed: !!D.src, path: D.path, practice: D.practice === '1', pnote: D.pnote || ''};
+  const meta = {title: D.title, subject: D.subject, ur: D.ur === '1', mixed: !!D.src, path: D.path, practice: D.practice === '1', pnote: D.pnote || '', md: /^(mdcat\/|exams\/mdcat|mcqs\/mdcat)/.test(D.path || '')};
   const fail = () => { tm.innerHTML = '<p class="notice">Could not load the questions. Please check your internet connection and refresh the page.</p>'; };
   if (D.src) {
     tm.innerHTML = '<p class="note">Loading questions…</p>';
     fetch(D.src).then(r => r.json()).then(d => {
       if (d.areas) {  // exam mock: questions grouped by syllabus area
-        Object.assign(meta, {areas: d.areas.map(a => ({name: a.name, n: a.n})), full: d.full, mins: d.mins, pace: Math.round(d.mins * 60 / d.full), neg: d.neg || 0, pass: d.pass || 0, seq: d.seq || 0});
-        Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti, ex, ref, lv, keep, no]) => { const t = d.topics[ti]; return {q, o, a: a2, ex: ex || '', ref: ref || '', lv: lv || 1, keep: keep || 0, no: no || 0, g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
+        Object.assign(meta, {areas: d.areas.map(a => ({name: a.name, n: a.n})), full: d.full, mins: d.mins, pace: Math.round(d.mins * 60 / d.full), neg: d.neg || 0, pass: d.pass || 0, seq: d.seq || 0, mix: d.mix || null, w: d.w || null});
+        Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti, ex, ref, lv, keep, no, ty]) => { const t = d.topics[ti]; return {q, o, a: a2, ex: ex || '', ref: ref || '', lv: lv || 1, ty: ty || '', keep: keep || 0, no: no || 0, g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
       } else {
         Test(tm, d.topics.flatMap(t => { const tu = t.url || ('mcqs/' + d.slug + '/' + t.slug + '.html'); return t.qs.map(([q, o, a, img, ex, ref, keep]) => ({q, o, a, img: img ? ROOT + 'assets/img/maths/' + img : '', ex: ex || '', ref: ref || '', keep: keep || 0, t: t.name, tu, nu: t.notes ? tu.replace(/\.html$/, '-notes.html') : ''})); }), meta);
       }
@@ -604,7 +665,7 @@ if (lm) {
 /* ---------- My results ---------- */
 let confirmDelete = false;
 async function deleteAccount() {
-  if (Store.mode !== 'firebase' || !fb) { const u = Store.user; ['jj_res_', 'jj_eng_', 'jj_gre_'].forEach(k => localStorage.removeItem(k + u.uid)); localStorage.removeItem('jj_gre_p'); await Store.signOut(); return; }
+  if (Store.mode !== 'firebase' || !fb) { const u = Store.user; ['jj_res_', 'jj_eng_', 'jj_gre_', 'jj_mdp_'].forEach(k => localStorage.removeItem(k + u.uid)); ['jj_gre_p', 'jj_md_p', 'jj_md_seen', 'jj_mdcat'].forEach(k => localStorage.removeItem(k)); await Store.signOut(); return; }
   const s = fb.fs, uid = fb.au.currentUser.uid;
   for (;;) {   // results in batches
     const snap = await s.getDocs(s.query(s.collection(fb.db, 'users', uid, 'results'), s.limit(200)));
@@ -613,6 +674,7 @@ async function deleteAccount() {
   }
   await s.deleteDoc(s.doc(fb.db, 'users', uid, 'english', 'progress')).catch(() => {});
   await s.deleteDoc(s.doc(fb.db, 'users', uid, 'gre', 'progress')).catch(() => {}); localStorage.removeItem('jj_gre_p');
+  await s.deleteDoc(s.doc(fb.db, 'users', uid, 'mdcat', 'progress')).catch(() => {}); ['jj_md_p', 'jj_md_seen', 'jj_mdcat'].forEach(k => localStorage.removeItem(k));
   await s.deleteDoc(s.doc(fb.db, 'alerts', uid)).catch(() => {});
   // Justujuu Community: follows, notifications, saved list and posts still waiting go; published posts stay under the username (see the privacy page)
   for (const c of ['cffollows', 'cfnotes', 'cfsubs']) { try { const d = await s.getDocs(s.query(s.collection(fb.db, c), s.where('uid', '==', uid))); await Promise.all(d.docs.map(x => s.deleteDoc(x.ref).catch(() => {}))); } catch (e) {} }
@@ -684,7 +746,7 @@ if (am) {
       try {
         const eng = await Store.engLoad().catch(() => null), gre = await Store.greLoad().catch(() => null);
         const com = {}; if (fb) for (const c of ['cfsubs', 'cffollows', 'cfnotes']) { try { com[c] = (await fb.fs.getDocs(fb.fs.query(fb.fs.collection(fb.db, c), fb.fs.where('uid', '==', u.uid)))).docs.map(d => ({id: d.id, ...d.data()})); } catch (e) {} }
-        const blob = new Blob([JSON.stringify({account: {name: u.name, email: u.email}, community: com, results: rs, english: eng, gre: gre || LS.get('jj_gre_p', null), revision: LS.get('jj_rev', {}), saved: LS.get('jj_saved', {}), exported: new Date().toISOString()}, null, 1)], {type: 'application/json'});
+        const blob = new Blob([JSON.stringify({account: {name: u.name, email: u.email}, community: com, results: rs, english: eng, gre: gre || LS.get('jj_gre_p', null), mdcat: (await Store.mdLoad().catch(() => null)) || LS.get('jj_md_p', null), revision: LS.get('jj_rev', {}), saved: LS.get('jj_saved', {}), exported: new Date().toISOString()}, null, 1)], {type: 'application/json'});
         const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'justujuu-my-data.json'; a.click(); m.textContent = 'Downloaded.';
       } catch (e) { m.textContent = 'Could not prepare the file: ' + friendly(e); }
     };
@@ -1010,16 +1072,16 @@ if (sm) {
         <div class="btns">${kind === 'new' ? '<button class="btn red" data-do="publish">Approve and publish</button><button class="btn ghost" data-do="decline">Decline</button>'
           : kind === 'pub' ? `<button class="btn red" data-do="save">Save answer</button><a class="btn ghost" href="${ROOT}ask.html#qa-${esc(x.id)}" target="_blank">View on site</a><button class="btn ghost" data-do="unpublish">Remove from site</button>`
           : '<button class="btn ghost" data-do="restore">Move back to New</button>'}</div><p class="dmsg"></p></form>`;
-    let N = [], W = [], A = [], D = [], REP = [], REPERR = '', SUBS = null, SENDS = [], ALERR = '';
+    let N = [], W = [], A = [], D = [], REP = [], REPERR = '', SUBS = null, SUBM = null, SENDS = [], ALERR = '';
     /* Exam alerts: how many students asked for the judicial alert, the form to send one, and earlier sends (a send that hit
        the daily email limit can be continued the next day with "Send next batch"). */
     const sendItem = x => `<div class="qa desk" data-send="${esc(x.id)}"><p class="qa-meta">${when(x.at)} · ${esc(x.by || '')} · sent to ${x.sent || 0}${x.left ? ` · <b>${x.left} still to send</b>` : ''}</p><p><b>${esc(x.subject)}</b></p>
         ${x.left ? '<div class="btns"><button class="btn red" type="button" data-sendmore>Send next batch</button></div>' : ''}<p class="dmsg"></p></div>`;
-    const alertForm = () => `<form class="qa desk" id="alertform"><p>Students who asked for an email when a judicial exam is announced: <b>${SUBS == null ? '…' : SUBS}</b></p>
-        <label>Subject<input name="subject" maxlength="120" required value="Judicial exam announced: "></label>
+    const alertForm = () => `<form class="qa desk" id="alertform"><p>Students who asked for an email: judicial exams <b>${SUBS == null ? '…' : SUBS}</b> · MDCAT and admissions <b>${SUBM == null ? '…' : SUBM}</b></p>
+        <label>Subject<input name="subject" maxlength="120" required placeholder="For example: Judicial exam announced"></label>
         <label>Message (post, province, last date, where to apply)<textarea name="body" rows="5" required placeholder="For example: The Lahore High Court has advertised posts of Civil Judge-cum-Magistrate. Last date: … Apply at lhc.gov.pk/jobs."></textarea></label>
         <label>Link on Justujuu (optional)<input name="link" maxlength="200" placeholder="justujuu.org/judicial/civil-judge-punjab"></label>
-        <input type="hidden" name="topic" value="judicial">
+        <label>Send to<select name="topic"><option value="judicial">Judicial exam alerts</option><option value="mdcat">MDCAT and admission alerts</option></select></label>
         <div class="btns"><button class="btn red" type="submit">Send to all of them</button></div><p class="dmsg"></p>
         <p class="note">One email per student. The free email plan sends about 300 emails a day (answer emails included), so a long list goes out in batches: press “Send next batch” below the next day.</p></form>`;
     async function sendAlert(id, msg) {
@@ -1049,6 +1111,7 @@ if (sm) {
         try {
           const aq = s.query(s.collection(fb.db, 'alerts'), s.where('topics', 'array-contains', 'judicial'));
           SUBS = s.getCountFromServer ? (await s.getCountFromServer(aq)).data().count : (await s.getDocs(aq)).size;
+          const am = s.query(s.collection(fb.db, 'alerts'), s.where('topics', 'array-contains', 'mdcat')); SUBM = s.getCountFromServer ? (await s.getCountFromServer(am)).data().count : (await s.getDocs(am)).size;
           SENDS = (await s.getDocs(s.query(s.collection(fb.db, 'alertsends'), s.orderBy('at', 'desc'), s.limit(10)))).docs.map(d => ({id: d.id, ...d.data()}));
           ALERR = '';
         } catch (e) { SUBS = null; SENDS = []; ALERR = e.code || e.message; }
@@ -1061,7 +1124,7 @@ if (sm) {
         <h2 id="d-dec">Declined (last 30)</h2>${D.map(x => edit(x, 'dec')).join('') || '<p class="note">None.</p>'}
         <h2 id="d-rep">⚑ Reported errors, oldest first</h2><p class="note">Mistakes students reported on MCQs and study notes. Check each against a source, correct the question or note in the site's data (the developer rebuilds the site), then mark it resolved. Copies also arrive in Netlify → Forms → report.</p>
         ${REPERR ? `<p class="notice">Could not load the reports (${esc(REPERR)}). Publish the new database rules in Firebase (they include a "reports" section).</p>` : REP.map(repItem).join('') || '<p class="note">No open reports.</p>'}
-        <h2 id="d-alerts">📣 Exam alerts</h2><p class="note">When a judicial exam is announced, write a short message here and send it to every student who asked for an email.</p>
+        <h2 id="d-alerts">📣 Exam alerts</h2><p class="note">When an exam or an admission date is announced, choose the list, write a short message and send it to every student who asked for an email.</p>
         ${ALERR ? `<p class="notice">Could not load the alert list (${esc(ALERR)}). Publish the new database rules in Firebase (they include "alerts" and "alertsends").</p>` : alertForm() + (SENDS.length ? '<h3>Sent before</h3>' + SENDS.map(sendItem).join('') : '')}
         <h2 id="d-backup">💾 Backup</h2><p class="note">Download a copy of the questions, answers, reports, alert list and team list (a JSON file). Keep it somewhere safe; do this once a week. Students' own results stay in their accounts (each student can download or delete them on My results).</p>
         <div class="btns"><button type="button" class="btn" data-backup>Download a backup</button></div><p class="note" data-backupmsg></p>`;
@@ -1184,7 +1247,8 @@ if (sm) {
    Boxes: [data-alertbox="judicial"] on judicial.html, every judicial/<slug>.html and My results. "Register free" remembers
    the wish (jj_alert_want) so the alert is turned on as soon as the student comes back signed in.
    The team sends the email from answer-desk.html (#d-alerts) through /api/exam-alert (Brevo). ---------- */
-const ALERT_TOPICS = {judicial: 'judicial exams (Civil Judge, AD&SJ and prosecutors)'};
+const ALERT_TOPICS = {judicial: 'judicial exams (Civil Judge, AD&SJ and prosecutors)', mdcat: 'MDCAT dates and medical college admissions'};
+const ALERT_BTN = {judicial: 'Email me when a judicial exam is announced', mdcat: 'Email me MDCAT and admission dates'};
 async function drawAlerts(root) {
   const boxes = $$('[data-alertbox]', root || document); if (!boxes.length) return;
   await new Promise(res => Store.onAuth(() => res()));
@@ -1216,7 +1280,7 @@ async function drawAlerts(root) {
     const t = b.dataset.alertbox, on = ((cur && cur.topics) || []).includes(t);
     if (!u.email) { draw(b, '', 'Your account has no email address, so alerts cannot be sent to it.'); return; }
     draw(b, on ? `<span class="on">✓ Alerts are on</span><button class="btn ghost" type="button" data-alertset="0">Stop alerts</button>`
-               : `<button class="btn red" type="button" data-alertset="1">Email me when a judicial exam is announced</button>`,
+               : `<button class="btn red" type="button" data-alertset="1">${ALERT_BTN[t] || 'Email me'}</button>`,
       on ? `We will email <b>${esc(u.email)}</b> when ${esc(ALERT_TOPICS[t] || 'an exam')} are announced.` : `Signed in as ${esc(u.email)}.`);
     const btn = $('[data-alertset]', b);
     if (btn) btn.onclick = async () => {

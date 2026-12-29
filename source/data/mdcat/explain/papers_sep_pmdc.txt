@@ -1,0 +1,131 @@
+pu26.3|R1|Pacinian corpuscles are pressure receptors deep in the dermis of the skin. They answer to deep pressure and vibration.
+pu26.6|R1|Skeletal muscle is the only voluntary muscle, and it makes up about 40% of body weight. Cardiac and smooth muscles are involuntary.
+pu26.9|R1|Lamarck called the changes that an individual gains by using or not using its organs acquired characters, and he thought they passed to the offspring.
+pu26.12|R1|One full turn of the double helix is 3.4 nm long and holds 10 base pairs, 0.34 nm apart.
+pu26.26|C1|Deamination in the liver gives ammonia, which is toxic. The urea cycle joins it with carbon dioxide to make urea, which the kidneys excrete.
+pu26.29|C2|Uric acid is almost insoluble, so it leaves the body as a paste with very little water. Ammonia needs the most water and urea a moderate amount.
+is26.3|C2|The hypothalamus holds the body's thermostat. Coordination belongs to the cerebellum, and memory and decisions to the cerebrum.
+is26.4|C2|The blink reflex runs through cranial nerves and the brain stem, not the spinal cord, so it is a cranial reflex.
+is26.9|R1|Activation energy is the least energy the reactants need before they can react. An enzyme lowers it.
+is26.21|C2|Calcium binds to troponin, which moves tropomyosin aside. This uncovers the myosin-binding sites on actin.
+kp26.1|R1|When sodium ions rush in, the inside changes from about −70 mV to +50 mV. This reversal of polarity is depolarization.
+kp26.6|C1|An enzyme is a catalyst: it speeds the reaction and comes out chemically unchanged, ready to be used again.
+kp26.7|R1|In the lock and key model the active site has a fixed, rigid shape. The induced fit model makes it flexible.
+kp26.10|C1|A competitive inhibitor resembles the substrate, so it competes for the active site. The others bind elsewhere.
+kp26.11|C2|Populations grow geometrically, but food, water and space do not grow at the same rate, so individuals must compete. This was Malthus's idea, used by Darwin.
+kp26.16|A2|Vasectomy only blocks the path of sperms. Testosterone comes from Leydig cells and enters the blood directly, so its secretion does not change.
+ba26.5|R1|Lamarck proposed that characters acquired during life are inherited. Natural selection is Darwin's theory.
+ba26.6|R1|HIV enters helper T-lymphocytes through the CD4 receptor and destroys them, so the whole immune response becomes weak.
+ba26.7|C2|A main objection is that organs do not change because an organism needs or wishes it. Somatic changes are also not inherited.
+ba26.10|R1|Euchromatin is loosely packed, so its genes can be transcribed. Heterochromatin is tightly packed and inactive.
+ba26.16|R1|T cells attack infected cells directly, which is cell-mediated immunity. B cells work through antibodies: humoral immunity.
+si25.1|R1|Ribosomes read mRNA and join amino acids into a protein: translation. Transcription makes the mRNA from DNA.
+si25.2|R1|Syphilis is caused by the bacterium Treponema pallidum and spreads by sexual contact.
+si25.9|C2|At rest the sodium-potassium pump keeps many sodium ions outside, so the outer surface is positive.
+si25.10|R1|Animals that excrete mainly ammonia, such as most aquatic animals, are ammonotelic. Ureotelic animals excrete urea and uricotelic ones uric acid.
+si25.15|R2|Collagen is a long, insoluble, fibrous protein. Enzymes, protein hormones and channel proteins are globular.
+si25.16|R1|Kupffer cells are the macrophages of the liver. They remove old red cells and bacteria.
+si25.17|R1|Darwin's mechanism is natural selection: individuals with favourable variations survive and reproduce more.
+si25.18|R1|The cilia and muscles of the fallopian tube carry the ovum or zygote towards the uterus. Implantation is in the uterus.
+is25.2|C2|A purine has two rings and a pyrimidine has one, so every purine–pyrimidine pair has the same width and the helix keeps a constant diameter of 2 nm.
+is25.6|R1|Primary lysosomes bud off from the Golgi cisternae. Their enzymes are made on the rough ER.
+is25.7|A2|Hair and nails are made of keratin, which gets its strength from disulphide bonds. Without these bonds it becomes weak.
+is25.8|C2|T-tubules carry the impulse from the sarcolemma deep into the fibre, so all the sarcoplasmic reticulum releases calcium at once.
+is25.10|R2|Histones are rich in arginine and lysine, basic amino acids whose positive charges hold the negative DNA.
+is25.11|C2|A budding virus wraps itself in a piece of the host cell membrane, into which its own glycoproteins have been put.
+is25.12|R1|Myelin is a fatty layer that stops ions from leaking, so it insulates the axon and the impulse jumps from node to node.
+pu25.3|R1|The embryo is implanted in the endometrium, whose glands and blood vessels feed it until the placenta forms.
+pu25.4|R1|mRNA carries the code of the gene from the DNA to the ribosome. tRNA brings the amino acids and rRNA helps to build the ribosome.
+pu25.5|R1|A glycoprotein is a protein joined to carbohydrate. Lipid with protein gives a lipoprotein.
+pu25.10|A2|The walls of the intestine and of blood vessels have smooth, non-striated muscle. The biceps and the heart are striated.
+pu25.11|A2|ADH makes the collecting ducts take back more water, so the urine is concentrated (hypertonic) and small in volume.
+pu25.15|C2|The 9:3:3:1 ratio needs genes that assort independently. Linked genes on one chromosome travel together and change the ratio.
+kp25.5|R2|The long loops of Henle of juxtamedullary nephrons go deep into the medulla and build its osmotic gradient.
+kp25.7|R1|Aldosterone from the adrenal cortex raises sodium reabsorption and potassium secretion in the distal tubule by activating these pumps.
+kp25.12|R1|Humans excrete nitrogen mainly as urea, so they are ureotelic.
+kp25.13|A2|Too much parathyroid hormone raises blood calcium, so calcium phosphate and oxalate stones can form.
+kp25.15|C2|A probe is a short, labelled, single strand that pairs with its complementary sequence and so shows where that sequence is.
+kp25.19|C2|Beta-oxidation cuts a fatty acid into many acetyl groups, which enter the Krebs cycle and give much ATP. Fats are highly reduced, not oxidized.
+kp25.21|C1|Cellular respiration takes place in the cytosol and mitochondria. The Golgi processes proteins and forms lysosomes and membrane.
+kp25.22|R1|Sodium is about ten times more concentrated outside the resting neuron. Potassium is more concentrated inside.
+pu26.83|R2|Two molecules of ethyl chloride with dry Ag₂O give diethyl ether and AgCl. Moist silver oxide would give ethanol.
+pu26.85|R1|Lyman ends at orbit 1, Balmer at 2, Paschen at 3, Brackett at 4 and Pfund at 5.
+pu26.86|C1|A hydrogen atom has one electron. H⁻ has gained one more, so its configuration is 1s², like helium.
+pu26.87|R2|RMgX adds to carbon dioxide, and acid hydrolysis then gives RCOOH, with one carbon more than R.
+pu26.92|A1|Percentage yield = actual ÷ theoretical × 100 = 20 ÷ 25 × 100 = 80%.
+is26.82|A1|By Charles's law, volume is directly proportional to kelvin temperature at constant pressure, so it doubles.
+is26.85|C2|An endothermic reaction absorbs heat. By Le Chatelier's principle, heating moves it forward and raises the yield. A catalyst does not change the yield.
+is26.86|A2|The forward reaction gives out heat (ΔH is negative), so cooling moves the equilibrium towards methanol. Lower pressure would favour the side with more moles, the reactants.
+is26.88|R2|Rate = k[A]ˣ[B]ʸ. When every concentration is 1 mol dm⁻³, the rate equals k, the rate constant.
+is26.89|C2|A negative ΔH means the forward reaction is exothermic. Heating favours the endothermic direction, which is the reverse.
+kp26.119|C1|With a lower activation energy, more molecules have enough energy at a given temperature, so the reaction is faster.
+kp26.120|R1|Heat absorbed by the system is positive and heat given out is negative.
+kp26.122|C1|Reduction is a fall in oxidation number: +2 to 0 means a gain of two electrons. The other changes are rises.
+kp26.124|C2|One 2s electron moves to the empty 2p orbital, giving 2s¹2p³: four half-filled orbitals, so carbon forms four bonds.
+kp26.127|C2|Copper is [Ar]3d¹⁰4s¹, not 3d⁹4s², because a completely filled d subshell is more stable.
+ba26.83|C2|Iodide is the largest and weakest base, and the C–I bond is the weakest, so iodine leaves most easily: R–I > R–Br > R–Cl.
+ba26.86|C2|In a conjugated system double and single bonds alternate, as in 1,3,5,7. In 1,4 and 2,5,8 the double bonds are isolated, and in 1,2 they are cumulated.
+ba26.94|C2|As the halogen gets larger the H–X bond gets longer and weaker, so the strength rises from HI to HF.
+si25.92|C3|Alkyl groups give electrons to the carbonyl carbon, and the –OH of an acid does so by resonance. HCHO has neither, so its carbon is the most electrophilic.
+si25.93|A2|CO + ½O₂ → CO₂, so ΔH = −94.0 − (−26.4) = −67.6 kcal.
+si25.94|C2|Dehydration goes through a carbocation, and a tertiary carbocation is the most stable, so tertiary alcohols lose water fastest.
+is25.82|R1|LiAlH₄ reduces a carboxylic acid to a primary alcohol.
+is25.83|A3|Both vessels hold the same moles, but the smaller vessel has the higher pressure. High pressure favours the side with fewer moles, ammonia.
+is25.84|R2|Instantaneous dipole–induced dipole (London) forces are the weakest in general. Hydrogen bonds are the strongest of these.
+is25.87|C2|Sodium is a very electropositive metal and forms ionic NaH. The chlorides of B, P and Al are mainly covalent because their cations would be small and highly charged.
+pu25.82|R1|In a redox reaction electrons move from the substance oxidized to the substance reduced. Transfer of a proton is an acid–base reaction.
+pu25.84|A2|The longest chain with the C–Br carbon as number 1 has three carbons, with two methyl groups on carbon 2: 1-bromo-2,2-dimethylpropane (neopentyl bromide).
+pu25.90|C2|Ionization energy falls down a group and is low for large metal atoms. Barium, in period 6, holds its outer electrons least tightly of these.
+pu25.92|R1|R = 8.314 J mol⁻¹ K⁻¹. The value 0.0821 is in dm³ atm mol⁻¹ K⁻¹ and 62.4 in dm³ torr mol⁻¹ K⁻¹.
+pu25.97|C2|A strong base with heat removes HX twice, so the change is an elimination. Nothing is added.
+pu26.128|A1|f = v ÷ λ = 4 ÷ 0.5 = 8 Hz.
+pu26.130|R1|J mol⁻¹ K⁻¹ is energy per mole per kelvin: molar specific heat. Specific heat is per kilogram.
+pu26.131|C1|With constant acceleration velocity rises equally in equal times, so the graph is a straight line whose slope is the acceleration.
+pu26.133|C2|The slope of the tangent at a point gives the rate of change of displacement at that instant: the instantaneous velocity.
+pu26.135|A2|For a simple pendulum ω² = g/l, and ω = 2πf, so 4π²f² = g/l.
+pu26.141|A1|a = F ÷ m = 10 ÷ 2 = 5 m s⁻².
+is26.127|A1|From the mean position to one extreme, back, to the other extreme and back again is A + A + A + A = 4A.
+is26.128|A1|K.E. = ½mv². Doubling v multiplies the energy by 2² = 4.
+is26.129|C1|W = Fd cosθ. When θ = 0°, cosθ = 1, its largest value.
+is26.132|C2|Pressure × volume = (F/A)(A × d) = F × d, which is work done on the fluid.
+is26.133|R1|Stokes' law, F = 6πηrv, contains the speed, the viscosity and the size, and the 6π holds for a sphere, so shape matters too.
+is26.136|R1|Sound and water waves need a material medium. Electromagnetic waves travel through a vacuum.
+kp26.90|C2|In a sudden expansion no heat enters. The gas does work at the cost of its internal energy, so it cools.
+kp26.91|A1|F is proportional to 1/r². When r is doubled, F becomes one-fourth.
+kp26.92|A1|Energy = QV = 5000 × 12 = 60 000 J = 6.0 × 10⁴ J.
+kp26.93|A2|E = σ ÷ 2ε₀ = 8.85 × 10⁻⁶ ÷ (2 × 8.85 × 10⁻¹²) = 0.5 × 10⁶ N C⁻¹.
+kp26.94|C1|An electric field adds a slow drift in one direction to the random motion of free electrons. The drift is the current.
+kp26.95|R2|From F = BIL, B = F ÷ IL, so its unit is N A⁻¹ m⁻¹, called the tesla.
+ba26.127|C2|k = 1 ÷ 4πε₀εᵣ, so it depends on the medium. Its number also changes with the system of units.
+ba26.128|C3|Power is greatest when the load resistance equals the internal resistance. Above that value the current falls so much that the power drops.
+ba26.129|C1|α is the fractional change in resistance per kelvin. No change in resistance means α = 0.
+ba26.134|A2|θ = S ÷ r = 2R ÷ R = 2 rad.
+ba26.135|A2|Plastic is a poor conductor of heat, so less heat escapes to the surroundings and more of it warms the water.
+si25.127|R1|The angle at the centre swept by a body moving in a circle is its angular displacement.
+si25.129|A1|V = W ÷ q = 2 J ÷ 2 C = 1 J C⁻¹ = 1 volt.
+si25.130|R1|In a transverse wave the particles vibrate at right angles to the direction in which the wave travels.
+si25.132|A1|One revolution is 2π rad, so half is π rad.
+si25.138|C1|A zero temperature coefficient means that the resistance does not change with temperature.
+is25.128|A3|At the centre the projection has its maximum velocity, ωA. So the two velocities are equal and the ratio is 1 : 1.
+is25.132|A2|By continuity A₁v₁ = A₂v₂: 0.02 × 3 = 0.01 × v, so v = 6 m s⁻¹.
+is25.134|C2|By Lenz's law the induced current opposes the change that makes it, here the growing flux.
+is25.135|C2|Particles only vibrate about their mean positions and pass the energy on. They do not travel with the wave.
+is25.141|A3|Potential is energy per unit charge and belongs to the point, so it stays the same. Potential energy, U = qV, doubles.
+pu25.131|A1|K.E. = ½mv² = ½ × 0.5 × 36 = 9 J.
+pu25.134|C2|Going up, gravity reduces the vertical part of the velocity, so the speed is greatest at projection, and again when it comes back to that level.
+pu25.135|A2|F = kq₁q₂/r². Both charges doubled gives ×4 and half the distance gives ×4: 16 times.
+pu25.141|A3|R = R(max) sin2θ. Half the maximum needs sin2θ = ½, so 2θ = 30° and θ = 15°. (75° also works, but it is not in the list.)
+pu26.166|C2|The words "he claimed that he could" come from the present tense "I can". The pronoun changes to "I" and the statement goes inside quotation marks.
+pu26.168|C1|"Break down" said of a person means to lose control and cry.
+is26.167|R2|The right spelling is n-u-i-s-a-n-c-e. It means a thing or person that annoys.
+is26.168|C2|Third conditional: "if" + had + third form, then would have + third form. It speaks of a past chance that was missed.
+kp26.163|C1|We use "at" for a point on a route: at the traffic signal, at the corner.
+kp26.165|C2|"The number of" takes a singular verb because the subject is "number". "A number of" takes a plural verb.
+kp26.166|C2|"Stay out late" means until a late hour. "Lately" means recently, and "later" needs a comparison.
+ba26.164|C2|Equivocal means having two possible meanings, often on purpose. The clue is that the jury could not tell his position.
+ba26.166|C1|Grave concern is serious concern. As a noun, grave is a place of burial, but here it is an adjective.
+si25.165|C2|"Will approve" becomes "will be approved" and "verifies" becomes "are verified". Only these two verbs change form.
+is25.169|R2|The sentence has the right verb (completes) and the right spellings of homework and assignments. Each other option has one misspelt word.
+pu25.169|C1|The rain is the cause and the flooded roads are the effect, so the link is "as a result".
+pu25.171|C1|To unearth is to dig up, and so to discover or expose something hidden.
+kp25.126|A2|For a salt AB, Ksp = s × s = s². So s = √(9 × 10⁻⁶) = 3 × 10⁻³ mol dm⁻³.

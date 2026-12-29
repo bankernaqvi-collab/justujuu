@@ -1,0 +1,48 @@
+1¦A1¦Two perpendicular forces of 6 N and 8 N have a resultant of¦10 N¦14 N¦2 N¦48 N¦R = √(6² + 8²) = √100 = 10 N.
+1¦A2¦A force of 20 N makes 60° with the horizontal. Its horizontal component is¦10 N¦17.3 N¦20 N¦40 N¦Fₓ = F cos60° = 20 × 0.5 = 10 N.
+1¦C2¦Two non-zero vectors have A × B = 0. The vectors are¦parallel or antiparallel¦perpendicular¦equal in magnitude¦at 45°¦AB sinθ = 0 needs θ = 0° or 180°.
+2¦A2¦A ball is thrown up at 20 m s⁻¹ (g = 10 m s⁻²). The greatest height is¦20 m¦40 m¦10 m¦2 m¦h = v² ÷ 2g = 400 ÷ 20 = 20 m.
+2¦C2¦At the highest point of its path a projectile has¦zero vertical velocity and downward acceleration g¦zero velocity and zero acceleration¦zero horizontal velocity¦maximum speed¦Gravity never stops acting, and the horizontal velocity stays the same all the time.
+2¦A3¦A 2 kg body at 6 m s⁻¹ hits a 4 kg body at rest and they stick together. The kinetic energy lost is¦24 J¦36 J¦12 J¦0 J¦Common velocity = 12 ÷ 6 = 2 m s⁻¹. Before: 36 J. After: ½ × 6 × 4 = 12 J. Lost: 24 J.
+3¦A1¦The work done by a force of 50 N that moves a body 4 m in its own direction is¦200 J¦12.5 J¦54 J¦0 J¦W = Fd = 50 × 4 = 200 J.
+3¦A2¦An engine of power 30 kW moves a car at a steady 15 m s⁻¹. The driving force is¦2000 N¦450 N¦2 N¦4500 N¦F = P ÷ v = 30 000 ÷ 15 = 2000 N.
+3¦A2¦A body falls from rest from height h. At height h/4 above the ground, its kinetic energy is what part of its total energy?¦3/4¦1/4¦1/2¦1¦At h/4 the potential energy is one-fourth of the total, so the rest, 3/4, is kinetic.
+4¦R1¦The arc length S, radius r and angle θ in radian are related by¦S = rθ¦S = r/θ¦S = θ/r¦S = r²θ¦The radian is defined so that an arc equal to the radius has an angle of 1 rad, so S = rθ.
+4¦A2¦A wheel makes 120 revolutions a minute. Its angular velocity is¦4π rad s⁻¹¦2π rad s⁻¹¦120 rad s⁻¹¦60π rad s⁻¹¦120 per minute is 2 per second, and 2 × 2π = 4π rad s⁻¹.
+4¦A2¦A car goes round a curve at twice its earlier speed. The centripetal force needed becomes¦four times¦twice¦half¦the same¦F = mv²/r, so it grows with the square of the speed.
+5¦A2¦Water flows at 2 m s⁻¹ in a pipe whose radius then becomes half. The new speed is¦8 m s⁻¹¦4 m s⁻¹¦1 m s⁻¹¦16 m s⁻¹¦Half the radius means one-fourth of the area, so by A₁v₁ = A₂v₂ the speed is four times.
+5¦C2¦The lift on the wing of an aeroplane is explained by the fact that where the air moves faster its pressure is¦lower¦higher¦zero¦unchanged¦By Bernoulli's principle, the faster air above the wing has a lower pressure than the air below.
+5¦C1¦A small ball falling in oil reaches a constant speed when¦drag and upthrust balance its weight¦its weight becomes zero¦the oil stops flowing¦drag becomes zero¦The net force is then zero, so the acceleration is zero. This speed is the terminal velocity.
+6¦A1¦A wave of frequency 50 Hz has a wavelength of 6 m. Its speed is¦300 m s⁻¹¦8.3 m s⁻¹¦56 m s⁻¹¦3 m s⁻¹¦v = fλ = 50 × 6 = 300 m s⁻¹.
+6¦C2¦In simple harmonic motion the acceleration is greatest at the¦extreme positions¦mean position¦point halfway¦same size everywhere¦a = −ω²x, so its size is greatest where the displacement is greatest.
+6¦A3¦A string 1 m long, fixed at both ends, vibrates in three loops at 150 Hz. The speed of the wave is¦100 m s⁻¹¦150 m s⁻¹¦50 m s⁻¹¦450 m s⁻¹¦Three loops: 3λ/2 = 1 m, so λ = 2/3 m. v = 150 × 2/3 = 100 m s⁻¹.
+7¦A2¦A gas takes in 500 J of heat and does 200 J of work. Its internal energy rises by¦300 J¦700 J¦200 J¦500 J¦ΔU = Q − W = 500 − 200 = 300 J.
+7¦R1¦For one mole of an ideal gas, Cp − Cv is equal to¦R¦zero¦2R¦Cp/Cv¦At constant pressure the gas also does work, R joules per mole per kelvin.
+7¦C2¦In an isothermal expansion of an ideal gas¦the internal energy stays the same¦the gas takes in no heat¦no work is done¦the temperature falls¦U depends only on temperature. So all the heat taken in goes into work.
+8¦A2¦Two charges repel with a force F. If the distance is made three times, the force is¦F/9¦F/3¦3F¦9F¦F ∝ 1/r², and 3² = 9.
+8¦C2¦Two parallel plates carry equal and opposite charges. Between them, away from the edges, the electric field is¦the same everywhere¦strongest in the middle¦zero¦strongest near the negative plate¦The field lines are parallel and equally spaced, which means a uniform field, E = V/d.
+8¦A2¦A 10 μF capacitor is charged to 100 V. The energy stored is¦0.05 J¦0.5 J¦0.1 J¦5 J¦E = ½CV² = ½ × 10⁻⁵ × 10⁴ = 0.05 J.
+9¦A1¦The current through a 12 Ω resistor joined to 6 V is¦0.5 A¦2 A¦72 A¦18 A¦I = V/R = 6 ÷ 12 = 0.5 A.
+9¦A2¦A cell of emf 1.5 V and internal resistance 0.5 Ω is joined to 2.5 Ω. The terminal voltage is¦1.25 V¦1.5 V¦0.25 V¦1.0 V¦I = 1.5 ÷ 3 = 0.5 A. V = E − Ir = 1.5 − 0.25 = 1.25 V.
+9¦A3¦A wire is stretched to twice its length with the same volume. Its resistance becomes¦four times¦twice¦half¦the same¦The length doubles and the area halves, and R = ρL/A, so R is 2 × 2 = 4 times.
+10¦C2¦A charged particle enters a uniform magnetic field at right angles. Its path is a¦circle¦straight line¦parabola¦helix¦The force is always at right angles to the velocity, so it only changes the direction.
+10¦R1¦The magnetic flux through a flat surface is greatest when the field is¦at right angles to the surface¦parallel to the surface¦at 45° to the surface¦zero at its centre¦Φ = BA cosθ, where θ is measured from the normal to the surface. It is greatest when θ = 0.
+10¦A2¦A charge of 2 μC moves at 5 × 10³ m s⁻¹ at right angles to a field of 0.3 T. The force on it is¦3 × 10⁻³ N¦3 N¦1.2 × 10⁻³ N¦7.5 × 10⁻³ N¦F = qvB = 2 × 10⁻⁶ × 5 × 10³ × 0.3 = 3 × 10⁻³ N.
+11¦R1¦Lenz's law follows from the conservation of¦energy¦charge¦mass¦momentum¦If the induced current helped the change, it would give energy from nothing.
+11¦A2¦The flux through a coil of 100 turns changes by 0.02 Wb in 0.1 s. The emf is¦20 V¦2 V¦0.2 V¦200 V¦ε = N ΔΦ/Δt = 100 × 0.02 ÷ 0.1 = 20 V.
+11¦A2¦A transformer has 200 primary and 1000 secondary turns. With 220 V on the primary the secondary voltage is¦1100 V¦44 V¦220 V¦5500 V¦Vs = Vp × Ns/Np = 220 × 5 = 1100 V.
+12¦A2¦The peak value of an a.c. voltage is 311 V. Its rms value is about¦220 V¦440 V¦311 V¦156 V¦V(rms) = V₀ ÷ √2 = 0.707 × 311 = 220 V.
+12¦C2¦In a circuit with only a capacitor, the current¦leads the voltage by 90°¦lags the voltage by 90°¦is in phase with the voltage¦leads by 180°¦The capacitor must take charge before its voltage rises, so the current comes first.
+12¦R1¦Which electromagnetic wave has the shortest wavelength?¦Gamma rays¦X-rays¦Ultraviolet¦Radio waves¦In order of falling wavelength: radio, micro, infrared, visible, ultraviolet, X-rays, gamma rays.
+13¦R1¦A p–n junction conducts well when it is¦forward biased¦reverse biased¦not joined to a battery¦cooled to 0 K¦Forward bias (p to positive) makes the depletion layer narrow, so the carriers can cross.
+13¦C2¦A full-wave bridge rectifier uses¦four diodes¦one diode¦two transistors¦one capacitor only¦Two of the four diodes conduct in each half cycle, so both halves appear at the output.
+13¦A2¦A half-wave rectifier works from a 50 Hz supply. The number of output pulses in one second is¦50¦100¦25¦200¦Only one half of each cycle passes, so there is one pulse per cycle. A full-wave rectifier would give 100.
+14¦R1¦The energy of a photon is given by¦hf¦h/f¦mc¦hλ¦E = hf = hc/λ, where h is Planck's constant.
+14¦C2¦In the photoelectric effect, making the light brighter at the same frequency increases¦the number of electrons set free per second¦the maximum energy of each electron¦the work function¦the threshold frequency¦Brighter light has more photons, not photons of greater energy.
+14¦A2¦The work function of a metal is 2 eV. Light of photon energy 5 eV sets free electrons with a maximum kinetic energy of¦3 eV¦7 eV¦2.5 eV¦10 eV¦K(max) = hf − φ = 5 − 2 = 3 eV.
+15¦R1¦The series of the hydrogen spectrum that lies in the visible region is the¦Balmer series¦Lyman series¦Paschen series¦Pfund series¦Its electrons fall to n = 2. The Lyman series is ultraviolet and the others are infrared.
+15¦A2¦The energy of the electron in the ground state of hydrogen is −13.6 eV. In the second orbit it is¦−3.4 eV¦−6.8 eV¦−27.2 eV¦−1.51 eV¦Eₙ = −13.6 ÷ n² = −13.6 ÷ 4 = −3.4 eV.
+15¦C2¦A line spectrum is evidence that the energies of electrons in an atom are¦fixed at certain values only¦all equal¦changing continuously¦zero¦Each line has one photon energy, equal to the gap between two fixed levels.
+16¦A2¦A sample has a half-life of 4 hours. After 12 hours the part that has decayed is¦7/8¦1/8¦3/4¦1/3¦Three half-lives leave (½)³ = 1/8, so 7/8 has decayed.
+16¦C2¦When a nucleus gives out a β⁻ particle, its atomic number¦rises by 1¦falls by 1¦falls by 2¦stays the same¦A neutron changes into a proton and an electron, so Z rises by 1 and A does not change.
+16¦R1¦Which radiation is used to kill cancer cells deep in the body?¦Gamma rays¦Alpha particles¦Infrared¦Radio waves¦Gamma rays from cobalt-60 go deep into tissue. Alpha particles are stopped by the skin.

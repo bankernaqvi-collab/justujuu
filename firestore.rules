@@ -13,6 +13,12 @@ service cloud.firestore {
       match /english/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
       }
+      // MDCAT corner: one progress document per student (units done, test history, plan, admission reminders), stored as text.
+      match /mdcat/{doc} {
+        allow read, delete: if request.auth != null && request.auth.uid == uid && doc == 'progress';
+        allow write: if request.auth != null && request.auth.uid == uid && doc == 'progress'
+          && request.resource.data.keys().hasOnly(['j', 'ts']) && request.resource.data.j is string && request.resource.data.j.size() < 700000;
+      }
       // GRE corner: one progress document per student (simulator results, practice, essays, study plan).
       match /gre/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
@@ -98,7 +104,7 @@ service cloud.firestore {
         && request.resource.data.email == request.auth.token.email
         && request.resource.data.name is string && request.resource.data.name.size() <= 60
         && request.resource.data.topics is list && request.resource.data.topics.size() >= 1 && request.resource.data.topics.size() <= 5
-        && request.resource.data.topics.hasOnly(['judicial', 'pms', 'css', 'jobs', 'hec'])
+        && request.resource.data.topics.hasOnly(['judicial', 'pms', 'css', 'jobs', 'hec', 'mdcat'])
         && request.resource.data.at == request.time;
       allow delete: if request.auth != null && request.auth.uid == uid;
     }
