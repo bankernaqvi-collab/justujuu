@@ -614,6 +614,10 @@ async function deleteAccount() {
   await s.deleteDoc(s.doc(fb.db, 'users', uid, 'english', 'progress')).catch(() => {});
   await s.deleteDoc(s.doc(fb.db, 'users', uid, 'gre', 'progress')).catch(() => {}); localStorage.removeItem('jj_gre_p');
   await s.deleteDoc(s.doc(fb.db, 'alerts', uid)).catch(() => {});
+  // Justujuu Community: follows, notifications, saved list and posts still waiting go; published posts stay under the username (see the privacy page)
+  for (const c of ['cffollows', 'cfnotes', 'cfsubs']) { try { const d = await s.getDocs(s.query(s.collection(fb.db, c), s.where('uid', '==', uid))); await Promise.all(d.docs.map(x => s.deleteDoc(x.ref).catch(() => {}))); } catch (e) {} }
+  await s.deleteDoc(s.doc(fb.db, 'users', uid, 'community', 'state')).catch(() => {});
+  await s.deleteDoc(s.doc(fb.db, 'cfmembers', uid)).catch(() => {});
   await s.deleteDoc(s.doc(fb.db, 'users', uid)).catch(() => {});
   await fb.auth.deleteUser(fb.au.currentUser);
 }
@@ -679,7 +683,8 @@ if (am) {
       const m = $('#datamsg'); m.textContent = 'Preparing…';
       try {
         const eng = await Store.engLoad().catch(() => null), gre = await Store.greLoad().catch(() => null);
-        const blob = new Blob([JSON.stringify({account: {name: u.name, email: u.email}, results: rs, english: eng, gre: gre || LS.get('jj_gre_p', null), revision: LS.get('jj_rev', {}), saved: LS.get('jj_saved', {}), exported: new Date().toISOString()}, null, 1)], {type: 'application/json'});
+        const com = {}; if (fb) for (const c of ['cfsubs', 'cffollows', 'cfnotes']) { try { com[c] = (await fb.fs.getDocs(fb.fs.query(fb.fs.collection(fb.db, c), fb.fs.where('uid', '==', u.uid)))).docs.map(d => ({id: d.id, ...d.data()})); } catch (e) {} }
+        const blob = new Blob([JSON.stringify({account: {name: u.name, email: u.email}, community: com, results: rs, english: eng, gre: gre || LS.get('jj_gre_p', null), revision: LS.get('jj_rev', {}), saved: LS.get('jj_saved', {}), exported: new Date().toISOString()}, null, 1)], {type: 'application/json'});
         const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'justujuu-my-data.json'; a.click(); m.textContent = 'Downloaded.';
       } catch (e) { m.textContent = 'Could not prepare the file: ' + friendly(e); }
     };
@@ -703,7 +708,7 @@ async function fileReport(r) {
   await s.addDoc(s.collection(fb.db, 'reports'), {kind: r.kind === 'notes' ? 'notes' : 'mcq', q: cut(r.q, 1500), opts: cut(r.opts, 1500), ans: cut(r.ans, 500),
     page: cut(r.page, 300), ptitle: cut(r.ptitle, 200), topic: cut(r.topic, 200), problem: cut(r.problem, 1500), name: cut(r.name, 60), at: s.serverTimestamp(), status: 'open'});
 }
-window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly, fileReport, drawAlerts: r => drawAlerts(r), ga, qid};
+window.JJ = {Store, LS, SS, esc, goLogin, ROOT, $, $$, fmtDate, previewNote, friendly, fileReport, drawAlerts: r => drawAlerts(r), ga, qid, get fb() { return fb; }, cf: {open: false, p: {}, q: {}}};
 
 /* ---------- Universal search (owner, 24 Dec 2026, item 4): MCQs, notes and lessons, past papers, mock tests, lectures and pages.
    Indexes: data/search-mcq.json (every MCQ) and data/search-pages.json (every page, CSS paper PDF and lecture), made by build.py.
@@ -1141,6 +1146,38 @@ if (sm) {
     load();
   })();
 }
+
+/* ---------- Justujuu Community on every page (owner, 29 Dec 2026) ----------
+   /api/community/state (small, kept five minutes) says whether the community is open and how many discussions each page and MCQ has.
+   Until the owner opens it nothing changes on the site: links marked [data-cf] stay hidden and "Ask about this" stays as it was. */
+(async () => {
+  if (/^\/(login|start|offline|answer-desk)/.test(location.pathname)) return;
+  await new Promise(r => document.readyState === 'complete' ? r() : addEventListener('load', r));
+  let st = null; try { st = JSON.parse(SS.get('jj_cf_state')); } catch (e) {}
+  if (!st || Date.now() - st.t > 3e5) {
+    try { const r = await fetch('/api/community/state'); if (!r.ok) return; st = Object.assign(await r.json(), {t: Date.now()}); SS.set('jj_cf_state', JSON.stringify(st)); } catch (e) { return; }
+  }
+  if (!st.open) return;
+  Object.assign(window.JJ.cf, st); document.documentElement.classList.add('cfopen');
+  $$('[data-cf]').forEach(x => { x.hidden = false; });
+  document.dispatchEvent(new Event('jj:cf'));
+  const blk = $('[data-qablock]');
+  if (blk) {
+    const pk = location.pathname.replace(/\.html$/, '').replace(/\/index$/, '/') || '/', n = st.p[pk] || 0, q = new URLSearchParams({from: pk, t: document.title.split('|')[0].trim().slice(0, 180), cat: blk.dataset.cfcat || ''});
+    const a = document.createElement('div'); a.className = 'qaask'; a.innerHTML = `<p><b>Discuss this page</b> with other students. ${n ? `<b>${n}</b> discussion${n === 1 ? '' : 's'} so far.` : 'Start the first discussion.'}</p><button type="button" class="btn red">Discuss</button>`;
+    $('button', a).onclick = () => { location.href = '/community-ask?' + q; };
+    $('.qaask', blk).before(a);
+    if (n) try { const d = await (await fetch('/api/community/page?p=' + encodeURIComponent(pk))).json();
+      a.insertAdjacentHTML('beforebegin', `<h3>Discussions about this page</h3><ul class="cf-more">${d.list.slice(0, 8).map(x => `<li dir="auto"><a href="/community/${esc(x.id)}">${esc(x.t)}</a>${x.n ? ` (${x.n} answer${x.n === 1 ? '' : 's'})` : ''}</li>`).join('')}</ul>`); } catch (e) {}
+  }
+  // unread notifications: looked up at most every 30 minutes, and only for members of the community
+  if (LS.get('jj_cf', 0)) Store.onAuth(async u => {
+    const l = $('#authLink'); if (!u || !fb || !l) return;
+    let c = LS.get('jj_cf_n', {t: 0, n: 0});
+    if (Date.now() - c.t > 18e5) { try { const d = await fb.fs.getDocs(fb.fs.query(fb.fs.collection(fb.db, 'cfnotes'), fb.fs.where('uid', '==', u.uid), fb.fs.where('read', '==', false), fb.fs.limit(20))); c = {t: Date.now(), n: d.docs.length}; LS.set('jj_cf_n', c); } catch (e) { return; } }
+    if (c.n && !$('.cf-bell')) { const b = document.createElement('a'); b.className = 'revlink cf-bell'; b.href = '/community-me'; b.setAttribute('aria-label', c.n + ' community notifications'); b.innerHTML = `🔔<b>${c.n}</b>`; l.before(b); }
+  });
+})();
 
 /* ---------- Exam alerts (owner, 24 Dec 2026): a registered student asks for an email when an exam is announced.
    Firestore alerts/{uid} = {email (their sign-in address, checked by the rules), name, topics: ['judicial', ...], at}.

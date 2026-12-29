@@ -69,10 +69,12 @@
     d.className = 'qtools';
     const on = Saved.has(q);
     const id = qidOf(q);
-    d.innerHTML = `<span class="qt-id" title="Question ID: quote it when you report a mistake">ID ${id}</span><button type="button" class="qt-save" aria-pressed="${on}">${on ? '★ Saved' : '☆ Save'}</button><button type="button" class="qt-rep">⚑ Report a mistake</button><a class="qt-ask" href="${askHref(q)}">❓ Ask about this</a>`;
+    d.innerHTML = `<span class="qt-id" title="Question ID: quote it when you report a mistake">ID ${id}</span><button type="button" class="qt-save" aria-pressed="${on}">${on ? '★ Saved' : '☆ Save'}</button><button type="button" class="qt-rep">⚑ Report a mistake</button><a class="qt-ask" href="${askHref(q)}">❓ Ask about this</a><button type="button" class="qt-dis">💬 Discuss</button><button type="button" class="qt-chal">⚖ Challenge answer</button>`;
+    const lab = () => { const n = window.JJ && window.JJ.cf && window.JJ.cf.q[id]; if (n) $('.qt-dis', d).textContent = `💬 Discuss (${n})`; }; lab(); document.addEventListener('jj:cf', lab);
     d.addEventListener('click', ev => {
       const b = ev.target.closest('button'); if (!b) return;
       ev.stopPropagation();
+      if (b.classList.contains('qt-dis') || b.classList.contains('qt-chal')) { location.href = talkHref(q, b.classList.contains('qt-chal')); return; }
       if (b.classList.contains('qt-save')) {
         const now = Saved.toggle(q);
         b.textContent = now ? '★ Saved' : '☆ Save'; b.setAttribute('aria-pressed', now);
@@ -80,6 +82,12 @@
       } else report(d, q);
     });
     return d;
+  }
+  // Justujuu Community (shown only while it is open): the discussion form with this MCQ's ID, text, topic and page filled in.
+  // The answer is included only in a challenge, so a discussion opened during practice does not give it away.
+  function talkHref(q, ch) {
+    const about = (q.q + '  ' + q.o.map((o, i) => L[i] + ') ' + o).join('  ') + (ch ? '  Answer on the site: ' + L[q.a] + ') ' + q.o[q.a] : '')).slice(0, 880), bl = $('[data-qablock]');
+    return '/community-ask?' + new URLSearchParams({about, qid: qidOf(q), from: location.pathname, t: document.title.split('|')[0].trim().slice(0, 180), topic: (q.t || '').slice(0, 180), cat: (bl && bl.dataset.cfcat) || '', ...(ch ? {ch: 1} : {})});
   }
   // "Ask about this": opens Ask Justujuu with the question (and its options) attached, so the answer appears under this page too.
   function askHref(q) {

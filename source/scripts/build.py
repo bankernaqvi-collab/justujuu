@@ -1343,7 +1343,7 @@ def _cat_active(path):
 # Code version tag (13 Dec 2026): a phone with an old saved app.js or firebase-config.js ran in preview mode after the Firebase
 # switch. Every page now carries the Firebase settings inline and links the code as file?v=<hash>, so a new build is always fresh.
 import hashlib as _hl
-_ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'gre.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
+_ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'gre.js', 'community-lib.js', 'community.js', 'community-desk.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
 _FC_SRC = os.path.join(SRC, 'firebase-config.js')
 _FC_INLINE = re.sub(r'/\*.*?\*/', '', open(_FC_SRC).read(), flags=re.S).strip() if os.path.exists(_FC_SRC) else ''
 JOB_CLOSE = {}   # job-advertisement page -> last date (ISO), filled from UPCOMING
@@ -1351,14 +1351,14 @@ _DESC_SEEN = {}   # SEO (24 Dec 2026): no two pages share a description
 # Search visibility (owner, 29 Dec 2026). NOINDEX: tools, personal screens and app screens with no study text; Google may
 # read them (never block them in robots.txt, or it cannot see the tag) but does not list them, and they stay out of the sitemap.
 NOINDEX = {'login.html', 'account.html', '404.html', 'answer-desk.html', 'offline.html', 'start.html', 'start-exams.html', 'start-more.html',
-           'search.html', 'revision.html', 'english/my-progress.html', 'gre/my-progress.html', 'exams/supreme-court-ldc-protocol-2026.html'}
+           'search.html', 'revision.html', 'community-ask.html', 'community-me.html', 'community-desk.html', 'community-shell.html', 'english/my-progress.html', 'gre/my-progress.html', 'exams/supreme-court-ldc-protocol-2026.html'}
 # CANON: a page that is over 90% the same text as another page names that page as the original (both stay open to students).
 CANON = {'notes/judicial-law-specific-relief-act-1877/chapter-9-receivers.html': 'notes/judicial-law-code-of-civil-procedure-1908/chapter-11-interim-relief-arrest-and-attachment-before-judgment-injunc',
          'notes/judicial-law-code-of-criminal-procedure-1898/chapter-7-confessions-and-statements-of-the-accused.html': 'notes/judicial-law-qanun-e-shahadat-order-1984/chapter-5-confessions',
          'mcqs/international-affairs-for-pms/contemporary-global-and-regional-issues-affecting-pakistan-notes.html': 'mcqs/international-relations/contemporary-issues-great-power-policies-kashmir-and-notes'}
 def page(path, title, desc, body, active='', urdu=False, head_extra='', og='assets/og.png'):
     depth = path.count('/')
-    root = '/' if path == '404.html' else '../' * depth
+    root = '/' if path in ('404.html', 'community-shell.html') else '../' * depth
     canon = DOMAIN + '/' + ('' if path == 'index.html' else path[:-5])
     if path in CANON: canon = DOMAIN + '/' + CANON[path]
     elif path not in NOINDEX: urls.append(canon)
@@ -1413,13 +1413,14 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
             closebar = (f'<div class="closebar" data-closebar="{jc}" data-closetext="{_jf}"><div class="wrap"><b>Last date to apply: {_jf}.</b> '
                         f'<span data-dleft="{jc}"></span> <a href="{root}job-tests.html">All jobs open now</a></div></div>\n')
     ca = _cat_active(path)
+    _CFCAT = {'css': 'css', 'pms': 'pms', 'pmsgk': 'pms', 'jobs': 'jobs', 'govjobs': 'jobs', 'law': 'law', 'english': 'english', 'gre': 'gre', 'mdcat': 'mdcat', 'gk': 'general'}   # community category of a page
     if ca and active not in ('pmsgk', 'english', 'home'): active = ca
     # menu (owner's directions, 23 Dec 2026): the six main categories in the strip, then MCQs, Ask and Feedback; the rest under "More"
     main = [nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'css-corner.html', 'CSS', 'css'), nav(root + 'pms.html', 'PMS', 'pms'), nav(root + 'mdcat.html', '🩺 MDCAT', 'mdcat'),
             nav(root + 'job-tests.html', 'Other exams and jobs', 'jobs'), nav(root + 'govt-jobs.html', '🏛️ Govt jobs', 'govjobs'), nav(root + 'law.html', 'Law and Judiciary', 'law'), nav(root + 'english.html', 'English', 'english'),
             nav(root + 'gk-current-affairs.html', 'GK and Current Affairs', 'gk'), nav(root + 'gre.html', 'GRE', 'gre'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'ask.html', '🙋 Ask a question', 'ask'), nav(root + 'feedback.html', 'Feedback', 'feedback')]
     navs = ''.join(main[:11])   # MDCAT joined the strip 29 Dec 2026 (owner)   # Govt jobs board joined the strip 29 Dec 2026 (owner)   # GRE joined the strip 28 Dec 2026 (owner)   # owner, 24 Dec 2026 (simplify the menu): Home, PMS GK and the six categories; MCQs, Ask and Feedback are under More
-    navs_all = ''.join(main[:11] + [nav(root + 'exam-calendar.html', '📅 Exam calendar', 'cal'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[11],
+    navs_all = '<a href="/community" data-cf hidden>💬 Community</a>' + ''.join(main[:11] + [nav(root + 'exam-calendar.html', '📅 Exam calendar', 'cal'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[11],
                        nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), nav(root + ECS_PAGE, '📊 Economy in numbers', 'notes'),
                        nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'hec-tests.html', 'HEC tests: LAW-GAT, LAT, HAT', 'hec'),
                        nav(root + 'skills.html', 'Practise by skill', 'skills'), nav(root + 'revision.html', 'My revision', 'rev'),
@@ -1431,16 +1432,16 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
               f'<button type="button" class="ax" data-appbar-close aria-label="Hide">✕</button></div></div>\n')
     # Ask Justujuu (owner, 16 Dec 2026): a banner under the header on every page (✕ hides it for 3 days), and at the foot of content pages
     # the questions students asked from that page + an "Ask" link (filled in by app.js from Firestore qa/).
-    no_ask = path in ('ask.html', 'answer-desk.html', 'login.html', 'account.html', '404.html', 'offline.html') or path.startswith('start')
+    no_ask = path in ('ask.html', 'answer-desk.html', 'login.html', 'account.html', '404.html', 'offline.html') or path.startswith(('start', 'community'))
     # owner's directions, 23 Dec 2026 (item 1): this bar repeated the menu tab, the home-page box and the box at the foot of each page, so it is off.
     askbar = '' if True else (f'<div class="askbar" role="region" aria-label="Ask Justujuu"><div class="wrap"><i aria-hidden="true">🙋</i>'
               f'<p><b>New: Ask Justujuu</b><span>Ask any question about competitive exams, your preparation or your career. The Justujuu team answers.</span><span lang="ur">{ASK_UR}</span></p>'
               f'<a class="abtn" href="{root}ask.html">Ask a question</a><button type="button" class="ax" data-askbar-close aria-label="Hide">✕</button></div></div>\n')
     qa_block = '' if (no_ask or path in ('index.html', 'privacy.html', 'about.html', 'feedback.html', 'app.html', 'search.html', 'revision.html')) else (
-        f'<section class="band qablock" data-qablock><div class="wrap"><h2>Questions from students</h2><div data-qalist></div>'
+        f'<section class="band qablock" data-qablock data-cfcat="{_CFCAT.get(ca or active, "")}"><div class="wrap"><h2>Questions from students</h2><div data-qalist></div>'
         f'<div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p>'
         f'<a class="btn" href="{root}ask.html?{e(urlencode({"from": "/" + path, "t": title.split("|")[0].strip()[:180]}))}">Ask a question</a></div></div></section>')
-    eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js?v={_ASSET_V}"></script>') if active == 'english' else ('' if active == 'feedback' else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
+    eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js?v={_ASSET_V}"></script>') if active == 'english' else ('' if active in ('feedback', 'community') else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
     foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:8])
     foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
     return f'''<!DOCTYPE html>
@@ -3945,6 +3946,9 @@ if GAT:
 # ---------- feedback ----------
 FEEDBACK_ALL = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'feedback.json'), encoding='utf-8')) if os.path.exists(os.path.join(os.path.dirname(SRC_JSON), 'feedback.json')) else []
 fb_all = ''.join(f'<figure class="fbq"><blockquote>{e(f["text"])}</blockquote><figcaption>{e(f.get("name") or "A student")}{(" · " + e(f["where"])) if f.get("where") else ""}</figcaption></figure>' for f in FEEDBACK_ALL if f.get('approved'))
+# ---------- Justujuu Community (owner, 29 Dec 2026): community_page.py; public pages come from netlify/functions/community.mjs ----------
+import community_page
+community_page.write_all(page, write, SRC, os.path.join(OUT, 'netlify', 'lib'), DOMAIN, _ASSET_V, _FC_INLINE)
 # ---------- Ask Justujuu (owner, 16 Dec 2026): students ask, the team approves and answers (Firestore; code in app.js, rules in firestore.rules) ----------
 _QA_CATS = [('pms', 'PMS'), ('css', 'CSS'), ('jobs', 'Job tests and commissions'), ('hec', 'LAW-GAT, LAT and HAT'), ('study', 'Subjects and preparation'), ('career', 'Career guidance'), ('other', 'Other')]
 write('ask.html', page('ask.html', 'Ask Justujuu: Questions and Answers on CSS, PMS, Job Tests and Careers | Justujuu',
@@ -6306,6 +6310,7 @@ write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Jus
 <h2>Where it is stored</h2><p>Accounts and results are stored with Google Firebase, which keeps the data secure. Only you can read your results.</p>
 <h2>Visitor statistics</h2><p>We use Google Analytics to count visits and see which pages are most useful (for example, which pages are opened, from which country or city, and on what kind of device). Google Analytics uses cookies; it does not tell us who you are. You can block it with your browser\'s privacy settings or Google\'s opt-out add-on.</p>
 <h2>Ask Justujuu</h2><p>When you ask a question, it is kept private until the Justujuu team checks it; your question, the first name you give and our answer are then shown on the site. If you tick “Email me when my question is answered”, the address you signed in with is kept with the question (never shown on the site) and used once, to tell you that the answer is ready. The email is sent through Brevo, an email service. We send nothing else to that address.</p>
+<h2>Justujuu Community</h2><p>You need an account to post. Other people see only the username you choose, never your name or email. What you send stays private to you and the Justujuu team until a moderator approves it; approved posts are public and can appear in Google. We keep who sent each post, the moderation decision and the text before each edit, so that disputes can be settled. If you ask for emails, your sign-in address is kept with the post or the discussion you follow; the team can see it, other students cannot. You can ask to edit or withdraw a post on <b>My discussions</b>. If you delete your account, posts still waiting, follows and notifications are deleted; published posts stay under your username unless you withdraw them first or ask us to remove them.</p>
 <h2>Essay examiner</h2><p>When the Essay examiner is switched on and you ask for feedback, the text you submit (your essay, outline, precis or answer) is sent through our server to an artificial-intelligence service run by Anthropic, which writes the feedback. Our server passes the text on and does not keep a copy. Anthropic processes it under its own privacy terms and may keep it for a limited period for safety checks. The marks and feedback are then saved with your progress, in your browser or in your account. Do not put your name, roll number, phone number or other personal details in an essay.</p>
 <h2>Saved in your browser</h2><p>Saved questions, your mistakes list, the daily challenge streak and, until you make an account, your results are kept only in your own browser. Clearing your browser data removes them.</p>
 <h2>Cookies and advertising</h2><p>The site uses your browser's storage to keep you logged in. If we show advertisements in the future, ad providers such as Google may use cookies to show relevant ads, and this policy will be updated.</p>
@@ -6321,6 +6326,7 @@ shutil.copy(os.path.join(SRC, 'app.js'), os.path.join(PUB, 'assets', 'app.js'))
 shutil.copy(os.path.join(SRC, 'revise.js'), os.path.join(PUB, 'assets', 'revise.js'))
 if os.path.exists(os.path.join(SRC, 'english.js')): shutil.copy(os.path.join(SRC, 'english.js'), os.path.join(PUB, 'assets', 'english.js'))
 if os.path.exists(os.path.join(SRC, 'gre.js')): shutil.copy(os.path.join(SRC, 'gre.js'), os.path.join(PUB, 'assets', 'gre.js'))
+for _f in ('community-lib.js', 'community.js', 'community-desk.js'): shutil.copy(os.path.join(SRC, _f), os.path.join(PUB, 'assets', _f))
 if os.path.exists(os.path.join(SRC, 'og.png')): shutil.copy(os.path.join(SRC, 'og.png'), os.path.join(PUB, 'assets', 'og.png'))   # share image for WhatsApp and Facebook
 if os.path.isdir(os.path.join(SRC, 'img')): shutil.copytree(os.path.join(SRC, 'img'), os.path.join(PUB, 'assets', 'img'))
 if os.path.isdir(os.path.join(SRC, 'files')): shutil.copytree(os.path.join(SRC, 'files'), os.path.join(PUB, 'assets', 'files'))
@@ -6423,6 +6429,7 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <div class="askhero slim" role="region" aria-label="Ask Justujuu"><span class="ic" aria-hidden="true">🙋</span>
 <div class="t"><b>Ask Justujuu</b><span>Ask about any exam, your preparation or your career. The team answers on the site.</span><span class="ur" lang="ur" dir="rtl">{ASK_UR}</span></div>
 <div class="b"><a class="btn red" href="ask.html">Ask a question</a><a class="btn ghost" href="ask.html#qaall">Read answers</a></div></div>
+<div class="askhero slim" data-cf hidden role="region" aria-label="Justujuu Community"><span class="ic" aria-hidden="true">💬</span><div class="t"><b>Justujuu Community</b><span>Discuss MCQs, share exam experience and learn from other students. Every post is checked before it appears.</span></div><div class="b"><a class="btn red" href="/community">Open the community</a></div></div>
 <p class="motto">A completely free educational and professional resource<span lang="ur">تعلیم اور پیشہ ورانہ رہنمائی، سب کے لیے مفت</span></p></div>
 {KEYDATES}
 </div></section>
@@ -6911,6 +6918,7 @@ app_screen('start-exams.html', 'Other exams | Justujuu app', 'PMS, CSS, CSS Engl
 app_screen('start-more.html', 'More | Justujuu app', 'Daily challenge, results, offline pack, skills, typing test and our channels.',
   _sub('More', 'Tools and channels') + f"""<div class="atiles">
 <a class="atile" href="ask.html" style="--c1:#ffcf4d;--c2:#d9890f;grid-column:1/-1"><i>🙋</i><b>Ask a question</b><span>Exams, preparation, career</span></a>
+<a class="atile" href="/community" data-cf hidden style="--c1:#5ec8c0;--c2:#0b5f59;grid-column:1/-1"><i>💬</i><b>Community</b><span>Discuss with other students</span></a>
 {_ico('revision.html#daily', '🔥', 'Daily challenge', '10 questions every day', '#ff8a55', '#d23f5a')}
 {_ico('account.html', '📊', 'My results', 'Scores by subject', '#ffad5c', '#d9601a')}
 {_ico('pms-gk.html#offline', '📥', 'Offline pack', 'PMS GK without internet', '#4fd58c', '#1c7d49')}
@@ -7087,6 +7095,7 @@ for _k, _v in _SMS.items():
     open(os.path.join(PUB, f'sitemap-{_k}.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         ''.join(f'<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in _v) + '</urlset>\n')
 open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    f'<sitemap><loc>{DOMAIN}/sitemap-community.xml</loc></sitemap>\n' +
     ''.join(f'<sitemap><loc>{DOMAIN}/sitemap-{_k}.xml</loc><lastmod>{max(d for _, d in _v)}</lastmod></sitemap>\n' for _k, _v in sorted(_SMS.items())) + '</sitemapindex>\n')
 if _PD_NEW != _PD: json.dump(dict(sorted(_PD_NEW.items())), open(_PD_FILE, 'w', encoding='utf-8'), indent=0)
 
@@ -7112,6 +7121,10 @@ service cloud.firestore {
       // GRE corner: one progress document per student (simulator results, practice, essays, study plan).
       match /gre/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
+      }
+      // Justujuu Community: saved discussions.
+      match /community/{doc} {
+        allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'state';
       }
       match /results/{rid} {
         allow read: if request.auth != null && request.auth.uid == uid;
@@ -7198,7 +7211,7 @@ service cloud.firestore {
     match /alertsends/{id} {
       allow read, write: if isStaff();
     }
-  }
+''' + open(os.path.join(os.path.dirname(SRC), 'rules', 'community.rules'), encoding='utf-8').read() + '''  }
 }
 ''')
 print('pages', len(urls) + 3, 'MCQs', TOTAL, 'topics', NTOP)

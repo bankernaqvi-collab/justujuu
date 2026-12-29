@@ -17,6 +17,10 @@ service cloud.firestore {
       match /gre/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
       }
+      // Justujuu Community: saved discussions.
+      match /community/{doc} {
+        allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'state';
+      }
       match /results/{rid} {
         allow read: if request.auth != null && request.auth.uid == uid;
         allow create: if request.auth != null && request.auth.uid == uid
@@ -101,6 +105,175 @@ service cloud.firestore {
     // alertsends/{id}: each alert the team sends (subject, message, who has been emailed so far). Team only.
     match /alertsends/{id} {
       allow read, write: if isStaff();
+    }
+    // ---------- Justujuu Community (owner's directions, 29 Dec 2026) ----------
+    // Nothing a student sends is public. It goes to cfsubs/ (private: the author and the moderators) and only a person with the
+    // "approve" permission can copy it to cfthreads/ or cfreplies/ (public). staff/{uid} = Super Admin. Other roles are the field
+    // "role" of cfmembers/{uid}; what each role may do is the list cfsettings/main.perms[role]. "expert" is a separate field and
+    // gives no moderation power.
+    function cfSet() { return get(/databases/$(database)/documents/cfsettings/main).data; }
+    function cfMe() { return get(/databases/$(database)/documents/cfmembers/$(request.auth.uid)).data; }
+    function cfActive() {
+      return request.auth != null && exists(/databases/$(database)/documents/cfmembers/$(request.auth.uid)) && (cfMe().status in ['ok', 'warned'] || (cfMe().status == 'suspended' && cfMe().until < request.time));
+    }
+    function cfMod() { return isStaff() || (request.auth != null && exists(/databases/$(database)/documents/cfmembers/$(request.auth.uid)) && cfMe().role in ['moderator', 'admin'] && cfActive()); }
+    function cfCan(p) { return isStaff() || (request.auth != null && exists(/databases/$(database)/documents/cfmembers/$(request.auth.uid)) && cfMe().role in ['moderator', 'admin'] && cfActive() && p in cfSet().perms[cfMe().role]); }
+    // No phone numbers, emails or CNICs in anything students send (the page checks too; this is the check that cannot be skipped).
+    function cfClean(s) {
+      return !s.matches('(?s).*([+]?92|0)[ -]?3[0-9]{2}[ -]?[0-9]{3}[ -]?[0-9]{4}.*')
+        && !s.matches('(?s).*[A-Za-z0-9._-]+@[A-Za-z0-9-]+[.][A-Za-z].*')
+        && !s.matches('(?s).*[0-9]{5}-?[0-9]{7}-?[0-9].*');
+    }
+    function cfOpenThread(t) {
+      let d = get(/databases/$(database)/documents/cfthreads/$(t)).data;
+      return d.locked == false && d.closed == false;
+    }
+
+    match /cfsettings/{id} {
+      allow read: if true;
+      allow write: if cfCan('settings');
+    }
+    // One short list of all published discussions, so the feed costs one read.
+    match /cfindex/{id} {
+      allow read: if true;
+      allow write: if cfMod();
+    }
+    match /cfmembers/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || cfMod());
+      allow create: if isStaff() && request.auth.uid != uid || request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'role', 'status', 'expert', 'until', 'joined'])
+        && request.resource.data.role == 'member' && request.resource.data.status == 'ok' && request.resource.data.expert == ''
+        && request.resource.data.until == null && request.resource.data.joined == request.time
+        && request.resource.data.name is string && request.resource.data.name.matches('^[A-Za-z][A-Za-z0-9_]{2,19}$')
+        && (isStaff() || !request.resource.data.name.lower().matches('.*(justujuu|admin|moderator|official|fpsc|ppsc).*'))
+        && getAfter(/databases/$(database)/documents/cfnames/$(request.resource.data.name.lower())).data.uid == uid;
+      allow update: if isStaff()
+        || (cfCan('members') && request.auth.uid != uid && resource.data.role in ['member', 'trusted']
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'until', 'why']))
+        || (cfCan('roles') && request.auth.uid != uid && resource.data.role != 'admin' && request.resource.data.role in ['member', 'trusted', 'moderator']
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['role']))
+        || (cfCan('experts') && request.auth.uid != uid && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['expert']));
+      // Closing an account. A member who was warned, suspended or banned cannot wipe that record.
+      allow delete: if isStaff() || (request.auth != null && request.auth.uid == uid && resource.data.status == 'ok' && resource.data.role in ['member', 'trusted']);
+    }
+    match /cfnames/{name} {
+      allow read: if cfMod();
+      allow create: if isStaff() && request.resource.data.uid != request.auth.uid || request.auth != null && request.resource.data.keys().hasOnly(['uid']) && request.resource.data.uid == request.auth.uid
+        && getAfter(/databases/$(database)/documents/cfmembers/$(request.auth.uid)).data.name.lower() == name;
+      allow update, delete: if isStaff();
+    }
+    match /cfquota/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['last', 'n']) && request.resource.data.last == request.time && request.resource.data.n == 1;
+      allow update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['last', 'n']) && request.resource.data.last == request.time
+        && resource.data.last < request.time - duration.value(cfSet().gap, 's')
+        && (resource.data.last.date() == request.time.date()
+          ? request.resource.data.n == resource.data.n + 1 && request.resource.data.n <= (cfMe().role == 'member' ? cfSet().daily : cfSet().dailyTrusted)
+          : request.resource.data.n == 1);
+      allow delete: if false;
+    }
+    match /cfsubs/{id} {
+      allow read: if cfMod() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow create: if cfCan('approve') || (request.auth != null && id.matches('^[a-z0-9-]{8,90}$') && cfSet().open == true && cfActive()
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'kind', 'type', 'thread', 'parent', 'target', 'tk', 'title', 'body', 'cat', 'page', 'ptitle', 'topic', 'qid', 'ctx', 'lang', 'src', 'flags', 'notify', 'email', 'ev', 'at', 'status'])
+        && request.resource.data.uid == request.auth.uid && request.resource.data.name == cfMe().name
+        && request.resource.data.status == 'pending' && request.resource.data.at == request.time
+        && request.resource.data.ev == (request.auth.token.email_verified == true)
+        && request.resource.data.kind in ['thread', 'answer', 'comment', 'edit', 'withdraw']
+        && request.resource.data.type in ['question', 'discussion', 'experience', 'challenge', '']
+        && request.resource.data.title is string && request.resource.data.title.size() <= 150
+        && request.resource.data.body is string && request.resource.data.body.size() >= 3 && request.resource.data.body.size() <= cfSet().maxBody
+        && request.resource.data.src is string && request.resource.data.src.size() <= 500
+        && request.resource.data.page is string && request.resource.data.page.size() <= 200 && request.resource.data.page.matches('^(/[A-Za-z0-9_-][A-Za-z0-9_/.-]*)?$')
+        && request.resource.data.ptitle is string && request.resource.data.ptitle.size() <= 200
+        && request.resource.data.topic is string && request.resource.data.topic.size() <= 200
+        && request.resource.data.qid is string && request.resource.data.qid.size() <= 20
+        && request.resource.data.ctx is string && request.resource.data.ctx.size() <= 900
+        && request.resource.data.flags is list && request.resource.data.flags.size() <= 12
+        && (request.resource.data.email == '' || request.resource.data.email == request.auth.token.email)
+        && cfClean(request.resource.data.title) && cfClean(request.resource.data.body) && cfClean(request.resource.data.src)
+        && (request.resource.data.kind == 'thread' ? request.resource.data.cat in cfSet().catIds && request.resource.data.title.size() >= 10
+          : request.resource.data.kind in ['answer', 'comment'] ? cfOpenThread(request.resource.data.thread)
+          : get(/databases/$(database)/documents/cfsubs/$(request.resource.data.target)).data.uid == request.auth.uid)
+        && getAfter(/databases/$(database)/documents/cfquota/$(request.auth.uid)).data.last == request.time);
+      allow update: if cfCan('approve') || cfCan('delete')
+        || (request.auth != null && resource.data.uid == request.auth.uid && resource.data.status == 'pending'
+          && request.resource.data.status == 'withdrawn' && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']));
+      allow delete: if isStaff() || (request.auth != null && resource.data.uid == request.auth.uid && resource.data.status in ['pending', 'withdrawn']);
+    }
+
+    // Public. A vote changes "up" by exactly one and only together with that member's own vote document; no voting for oneself.
+    function cfVoteOk(id) {
+      return cfActive() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['up'])
+        && get(/databases/$(database)/documents/cfsubs/$(id)).data.uid != request.auth.uid
+        && ((request.resource.data.up == resource.data.up + 1
+            && !exists(/databases/$(database)/documents/cfvotes/$(request.auth.uid + '_' + id))
+            && existsAfter(/databases/$(database)/documents/cfvotes/$(request.auth.uid + '_' + id)))
+          || (request.resource.data.up == resource.data.up - 1
+            && exists(/databases/$(database)/documents/cfvotes/$(request.auth.uid + '_' + id))
+            && !existsAfter(/databases/$(database)/documents/cfvotes/$(request.auth.uid + '_' + id))));
+    }
+    match /cfthreads/{id} {
+      allow read: if true;
+      allow create: if cfCan('approve') && (request.resource.data.label != 'official' || cfCan('official'));
+      allow update: if cfCan('approve') || cfCan('threads')
+        || (cfCan('review') && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['verdict', 'vnote', 'vby']))
+        || (request.auth != null && cfVoteOk(id))
+        || (cfActive() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['accepted'])
+          && get(/databases/$(database)/documents/cfsubs/$(id)).data.uid == request.auth.uid
+          && (request.resource.data.accepted == ''
+            || get(/databases/$(database)/documents/cfreplies/$(request.resource.data.accepted)).data.thread == id));
+      allow delete: if cfCan('delete');
+    }
+    match /cfreplies/{id} {
+      allow read: if true;
+      allow create: if cfCan('approve') && (request.resource.data.label != 'official' || cfCan('official'));
+      allow update: if cfCan('approve') || cfCan('threads') || (request.auth != null && cfVoteOk(id));
+      allow delete: if cfCan('delete');
+    }
+    match /cfvotes/{vid} {
+      allow read: if isStaff() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow create: if cfActive() && request.resource.data.keys().hasOnly(['uid', 't', 'k', 'th'])
+        && request.resource.data.uid == request.auth.uid && vid == request.auth.uid + '_' + request.resource.data.t
+        && (request.resource.data.k == 't'
+          ? getAfter(/databases/$(database)/documents/cfthreads/$(request.resource.data.t)).data.up == get(/databases/$(database)/documents/cfthreads/$(request.resource.data.t)).data.up + 1
+          : getAfter(/databases/$(database)/documents/cfreplies/$(request.resource.data.t)).data.up == get(/databases/$(database)/documents/cfreplies/$(request.resource.data.t)).data.up + 1);
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid
+        && (resource.data.k == 't'
+          ? getAfter(/databases/$(database)/documents/cfthreads/$(resource.data.t)).data.up == get(/databases/$(database)/documents/cfthreads/$(resource.data.t)).data.up - 1
+          : getAfter(/databases/$(database)/documents/cfreplies/$(resource.data.t)).data.up == get(/databases/$(database)/documents/cfreplies/$(resource.data.t)).data.up - 1);
+      allow update: if false;
+    }
+    match /cffollows/{fid} {
+      allow read: if cfMod() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow create, update: if cfActive() && request.resource.data.keys().hasOnly(['uid', 't', 'mail', 'email', 'at'])
+        && request.resource.data.uid == request.auth.uid && request.resource.data.t is string && request.resource.data.t.size() <= 100
+        && fid == request.auth.uid + '_' + request.resource.data.t && request.resource.data.mail is bool
+        && (request.resource.data.email == '' || request.resource.data.email == request.auth.token.email);
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+    match /cfnotes/{id} {
+      allow read, delete: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow create: if cfMod();
+      allow update: if request.auth != null && resource.data.uid == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+    }
+    match /cfreports/{id} {
+      allow create: if isStaff() || cfActive() && request.resource.data.keys().hasOnly(['uid', 'name', 't', 'k', 'th', 'why', 'text', 'at', 'status'])
+        && request.resource.data.uid == request.auth.uid && request.resource.data.name == cfMe().name
+        && id == request.auth.uid + '_' + request.resource.data.t && request.resource.data.status == 'open' && request.resource.data.at == request.time
+        && request.resource.data.why is string && request.resource.data.why.size() <= 60
+        && request.resource.data.text is string && request.resource.data.text.size() <= 1000;
+      allow read, update: if cfMod();
+      allow delete: if isStaff();
+    }
+    // Moderation history: moderators can add to it and read it; nobody can change or delete it from the site.
+    match /cflog/{id} {
+      allow read: if cfMod();
+      allow create: if cfMod() && request.resource.data.byUid == request.auth.uid && request.resource.data.at == request.time;
+      allow update, delete: if false;
     }
   }
 }

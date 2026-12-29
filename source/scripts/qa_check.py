@@ -144,6 +144,7 @@ for rel in sorted(x for x in files if x.endswith('.html')):
     for href in re.findall(r'<[a-zA-Z][^<>]*?\s(?:href|src)="([^"#?]+)', h):   # real tags only, not escaped code samples (&lt;a href=...)
         if href.startswith(('http:', 'https:', 'mailto:', 'tel:', 'data:', 'javascript:', '//', 'whatsapp:')) or href.startswith('/api/'): continue
         if '{' in href or '$' in href or "'" in href or '+' in href: continue
+        if href == '/community' or href.startswith('/community/'): continue   # built by netlify/functions/community.mjs
         p = os.path.normpath(href.lstrip('/') if href.startswith('/') else os.path.join(base, href)).replace(os.sep, '/')
         if p in files or p + '.html' in files or p + '/index.html' in files or p == '.' : continue
         broken[(rel, href)] += 1
@@ -162,7 +163,8 @@ for t, ps in titles.items():
     if len(ps) > 1: W(f'{len(ps)} pages share the title "{t[:80]}": {", ".join(ps[:3])}')
 # ---- sitemap
 smi = open(os.path.join(PUB, 'sitemap.xml'), encoding='utf-8').read()
-sm = ''.join(open(os.path.join(PUB, x), encoding='utf-8').read() for x in re.findall(r'<loc>https://justujuu\.org/(sitemap-[^<]+)</loc>', smi))
+sm = ''.join(open(os.path.join(PUB, x), encoding='utf-8').read() for x in re.findall(r'<loc>https://justujuu\.org/(sitemap-[^<]+)</loc>', smi) if x != 'sitemap-community.xml')   # that one is made by the community function
+if 'sitemap-community.xml' not in smi: H('the community sitemap is missing from sitemap.xml')
 sml = [u for u in re.findall(r'<loc>https://justujuu\.org/?([^<]*)</loc>', sm)]
 if len(sml) < 1000: H(f'sitemaps list only {len(sml)} pages')
 if len(sml) != len(set(sml)): H('a page is listed twice in the sitemaps')
