@@ -1830,7 +1830,7 @@ if ISL:   # Islamic Studies: CSS (20 MCQs, 30 min, no negative mark) and PMS Pap
     _ixtra = '<h3>Study notes and guide</h3><p>Notes on all nine topics of the combined CSS and PMS syllabus, with verses and references, summary boxes, past questions and answer outlines.</p><p><a class="btn" href="../islamic-studies-css-pms.html">Islamic Studies for CSS and PMS: guide, notes and MCQs</a></p>'
     EXAMS.append(
      {'slug': 'css-islamic-studies', 'short': 'CSS Islamic Studies', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Islamic Studies: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Islamic Studies: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Islamic Studies is a compulsory CSS paper of 100 marks (Comparative Study of Major Religions for non-Muslim candidates). It opens with 20 MCQs in 30 minutes, followed by written questions for 80 marks, and a candidate needs 40 to pass. This practice has 20 MCQs in 30 minutes, like the objective part, with no negative marking.',
       'facts': [('Paper', 'Islamic Studies, 100 marks: 20 MCQs + 80 written'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking'), ('Pass mark', '40 out of 100')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Islamic Studies.', 'extra': ('<h3>Study notes</h3><p>Notes on the seven topics of the FPSC syllabus, with Quran extracts, past CSS questions and model outlines.</p><p><a class="btn" href="../islamic-studies-css.html">Islamic Studies for CSS: notes, MCQs and guide</a> <a class="btn light" href="../islamic-studies-css-pms.html">Combined CSS and PMS notes</a></p>' if ISLC else _ixtra),
@@ -1861,7 +1861,7 @@ if CSCA:   # CSS Current Affairs: 20 MCQs (20 marks, 30 minutes, no negative mar
     _cs = lambda part: [(CSCA_NAME, t['name']) for t in CSCA['topics'] if t['part'] == part and (CSCA_NAME, t['name']) in TOPIC]
     EXAMS.append(
      {'slug': 'css-current-affairs', 'short': 'CSS Current Affairs', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Current Affairs: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Current Affairs: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Current Affairs is one of the three CSS General Knowledge papers: 100 marks, opening with 20 MCQs of one mark each, attempted in the first 30 minutes, with no negative marking. FPSC divides the syllabus into Pakistan’s domestic affairs (20 marks), Pakistan’s external affairs (40) and global issues (40). This MCQ practice has 20 questions in the same proportion; questions from past CSS papers show their year.',
       'facts': [('Paper', 'General Knowledge Paper II, compulsory, 100 marks'), ('MCQs', '20 MCQs, 20 marks, 30 minutes, no negative marking'),
                 ('Pass mark', '120 out of 300 in the three General Knowledge papers together (General Science and Ability, Current Affairs and Pakistan Affairs)')],
@@ -1875,7 +1875,7 @@ if PAF:   # CSS Pakistan Affairs: 20 MCQs (20 marks, 30 minutes, no negative mar
     _pf = lambda *nums: [(PAF_NAME, PAF['topics'][n - 1]['name']) for n in nums if (PAF_NAME, PAF['topics'][n - 1]['name']) in TOPIC]
     EXAMS.append(
      {'slug': 'css-pakistan-affairs', 'short': 'CSS Pakistan Affairs', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Pakistan Affairs: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Pakistan Affairs: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Pakistan Affairs is one of the three CSS General Knowledge papers: 100 marks, opening with 20 MCQs of one mark each, attempted in the first 30 minutes, with no negative marking. The FPSC syllabus has 28 topics, from the Ideology of Pakistan to the economy, security, foreign relations and social problems. This MCQ practice has 20 questions like the objective part; questions from past CSS papers show their year.',
       'facts': [('Paper', 'General Knowledge Paper III, compulsory, 100 marks'), ('MCQs', '20 MCQs, 20 marks, 30 minutes, no negative marking'),
                 ('Pass mark', '120 out of 300 in the three General Knowledge papers together (General Science and Ability, Current Affairs and Pakistan Affairs)')],
@@ -1890,7 +1890,7 @@ if GSA:   # CSS General Science and Ability: 20 MCQs (20 marks, 30 minutes, no n
     _ga = lambda area: [(GSA_NAME, t['name']) for t in GSA['topics'] if t['area'] == area]
     EXAMS.append(
      {'slug': 'css-general-science-ability', 'short': 'CSS General Science', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS General Science and Ability: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS General Science and Ability: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'General Science and Ability (General Knowledge Paper I) is a compulsory CSS paper of 100 marks: General Science (physical, biological, environmental and food science, and information technology) for 60 marks and General Ability (quantitative, logical and mental ability) for 40. It opens with 20 MCQs in 30 minutes, followed by written questions for 80 marks. This practice has 20 MCQs in 30 minutes, like the objective part, with no negative marking.',
       'facts': [('Paper', 'General Science and Ability, 100 marks: 20 MCQs + 80 written'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking'),
                 ('Pass mark', '120 out of 300 in the three General Knowledge papers together (this paper, Current Affairs and Pakistan Affairs)')],
@@ -1903,7 +1903,7 @@ if GSA:   # CSS General Science and Ability: 20 MCQs (20 marks, 30 minutes, no n
       'note': 'The real paper has 20 MCQs and written questions for 80 marks, so this is MCQ practice, not a mock of the whole paper. The split between areas follows the syllabus weights (science 60, ability 40) as our estimate; FPSC gives none.'})
 if POLSCI:   # CSS Political Science: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark)
     _P = lambda *names: [(POLSCI_NAME, n) for n in names]
-    _CSS_PS = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
+    _CSS_PS = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January', 'closing': '', 'full': 20, 'mins': 30,
                'source': 'FPSC scheme of the Competitive Examination and its syllabus for Political Science (optional Group I, two papers of 100 marks).',
                'extra': '<h3>Study notes and exam guide</h3><p>Notes on every syllabus topic, with extracts, summary boxes, past CSS questions and answer outlines, and a guide to how the papers are set.</p><p><a class="btn" href="../political-science.html">Political Science: guide, notes and MCQs</a></p>',
                'note': 'The real paper has 20 MCQs in the first 30 minutes and seven written questions for 80 marks, so this is MCQ practice, not a mock of the whole paper. The split between topics is our estimate; FPSC gives none.'}
@@ -1930,7 +1930,7 @@ if POLSCI:   # CSS Political Science: each paper opens with 20 MCQs (20 marks, 3
 if EPC:   # CSS English (Precis and Composition): Part I has 20 MCQs (20 marks, 30 minutes, no negative mark)
     _P = lambda *names: [(EPC_NAME, n) for n in names if (EPC_NAME, n) in TOPIC]
     EXAMS.append({'slug': 'css-english-precis-composition', 'short': 'CSS English (Precis and Composition)', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS English (Precis and Composition): MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
+      'title': 'CSS English (Precis and Composition): MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '', 'full': 20, 'mins': 30,
       'intro': 'English (Precis and Composition) is a compulsory 100-mark CSS paper. Part I has 20 MCQs in 30 minutes with no negative marking; in 2026 all twenty were synonyms and antonyms. Part II (80 marks) is written: precis, comprehension, sentence correction, punctuation and prepositions, pairs of words and translation from Urdu. This practice puts vocabulary first and adds grammar and usage from the written part.',
       'facts': [('Paper', 'English (Precis and Composition): 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking'), ('Pass mark', '40%')],
       'source': 'FPSC scheme and syllabus of the Competitive Examination; the CSS 2026 paper of English (Precis and Composition).',
@@ -1977,7 +1977,7 @@ if USA:   # CSS History of USA: one paper, 20 MCQs (20 marks, 30 minutes, no neg
     _U = lambda *nums: [(USA_NAME, USA['topics'][n - 1]['name']) for n in nums]
     EXAMS.append(
      {'slug': 'css-history-of-usa', 'short': 'CSS History of USA', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS History of USA: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS History of USA: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'History of USA is a 100-mark optional subject in Group IV of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all 21 syllabus topics, from Native America to the separation of powers; questions from past CSS papers show their year.',
       'facts': [('Subject', 'CSS optional Group IV: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for History of USA.',
@@ -1994,7 +1994,7 @@ if ENV:   # CSS Environmental Science: one paper, 20 MCQs (20 marks, 30 minutes,
     _EV = lambda *nums: [(ENV_NAME, ENV['topics'][n - 1]['name']) for n in nums]
     EXAMS.append(
      {'slug': 'css-environmental-science', 'short': 'CSS Environmental Science', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Environmental Science: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Environmental Science: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Environmental Science is a 100-mark optional subject in Group V of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all eight syllabus topics, from the history of environmental thought to environmental assessment; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group V: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Environmental Sciences.',
@@ -2006,7 +2006,7 @@ if GOV:   # CSS Governance and Public Policies: one paper, 20 MCQs (20 marks, 30
     _GV = lambda n: [(GOV_NAME, GOV['topics'][n - 1]['name'])]
     EXAMS.append(
      {'slug': 'css-governance-public-policies', 'short': 'CSS Governance and Public Policies', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Governance and Public Policies: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Governance and Public Policies: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Governance and Public Policies is a 100-mark optional subject in Group III of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all eleven sections of the syllabus, from the basic concepts of governance to good governance in Islam; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group III: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Governance and Public Policies.',
@@ -2018,7 +2018,7 @@ if PAD:   # CSS Public Administration: one paper, 20 MCQs (20 marks, 30 minutes,
     _PA2 = lambda n: [(PAD_NAME, PAD['topics'][n - 1]['name'])]
     EXAMS.append(
      {'slug': 'css-public-administration', 'short': 'CSS Public Administration', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Public Administration: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Public Administration: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Public Administration is a 100-mark optional subject in Group III of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all twelve sections of the syllabus, from the concepts of public administration to development administration; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group III: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Public Administration.',
@@ -2030,7 +2030,7 @@ if IHC:   # CSS Islamic History and Culture: one paper, 20 MCQs (20 marks, 30 mi
     _IH = lambda n: [(IHC_NAME, IHC['topics'][n - 1]['name'])]
     EXAMS.append(
      {'slug': 'css-islamic-history-culture', 'short': 'CSS Islamic History and Culture', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Islamic History and Culture: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Islamic History and Culture: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Islamic History and Culture is a 100-mark optional subject in Group IV of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all twelve sections of the syllabus, from the pre-Islamic Near East to Islam in the modern world; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group IV: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Islamic History and Culture.',
@@ -2042,7 +2042,7 @@ if EUH:   # CSS European History: one paper, 20 MCQs (20 marks, 30 minutes, no n
     _EU = lambda n: [(EUH_NAME, EUH['topics'][n - 1]['name'])]
     EXAMS.append(
      {'slug': 'css-european-history', 'short': 'CSS European History', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS European History: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS European History: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'European History is a 100-mark optional subject in Group IV of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all thirteen sections of the syllabus, from the French Revolution to Europe in 2012; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group IV: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for European History.',
@@ -2054,7 +2054,7 @@ if ELT:   # CSS English Literature: one paper, 20 MCQs (20 marks, 30 minutes, no
     _EL = lambda n: [(ELT_NAME, ELT['topics'][n - 1]['name'])]
     EXAMS.append(
      {'slug': 'css-english-literature', 'short': 'CSS English Literature', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS English Literature: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS English Literature: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'English Literature is a 100-mark optional subject in Group V of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all twelve sections of the syllabus, from the prescribed essays and stories to poetry, drama, novels and literary theory; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group V: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for English Literature.',
@@ -2070,7 +2070,7 @@ for _c in CSL:   # the CSL optionals: one practice per paper, 20 MCQs (20 marks,
         _xt = [_ts[i] for i in x['rng']]; _lab = (' ' + x['label']) if x['label'] else ''
         EXAMS.append(
          {'slug': x['slug'], 'short': 'CSS ' + _c['short'] + _lab, 'org': 'FPSC', 'practice': True,
-          'title': f'CSS {_c["short"]}{_lab}: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+          'title': f'CSS {_c["short"]}{_lab}: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
           'intro': (f'{_c["short"]} is a 100-mark optional subject in Group {_c.get("group", "VI")} of the CSS examination, in one written paper with no MCQ part. These MCQs check the definitions, theorems and methods that the written answers rely on, about one and a half minutes each. This practice has 20 of them from'
                     if _c.get('nomcq') else f'{_subj} with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from') + f' {("the " + str(len(_xt)) + " sections of " + x["label"]) if _two else ("all " + str(len(_xt)) + " sections of the syllabus")}; questions from past CSS papers carry their year.',
           'facts': ([('Subject', f'CSS optional Group {_c.get("group", "VI")}: 100 marks, one written paper of three hours'), ('MCQ part', 'None: five of eight written questions of 20 marks each'), ('This practice', '20 concept MCQs in 30 minutes')]
@@ -2088,7 +2088,7 @@ if PHL:   # CSS Philosophy: one paper, 20 MCQs (20 marks, 30 minutes, no negativ
     _phn = [20 // len(_phs) + (1 if i < 20 % len(_phs) else 0) for i in range(len(_phs))]
     EXAMS.append(
      {'slug': 'css-philosophy', 'short': 'CSS Philosophy', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Philosophy: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Philosophy: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Philosophy is a 100-mark optional subject in Group VI of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from the sections of the syllabus now on the site; questions from past CSS papers carry their year. More sections are being added.',
       'facts': [('Subject', f'CSS optional Group {_c.get("group", "VI")}: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Philosophy.',
@@ -2100,7 +2100,7 @@ if ANT:   # CSS Anthropology: one paper, 20 MCQs (20 marks, 30 minutes, no negat
     _AN = lambda n: [(ANT_NAME, ANT['topics'][n - 1]['name'])]
     EXAMS.append(
      {'slug': 'css-anthropology', 'short': 'CSS Anthropology', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Anthropology: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Anthropology: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Anthropology is a 100-mark optional subject in Group VII of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all twelve sections of the syllabus, from culture and kinship to theory and research methods; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group VII: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Anthropology.',
@@ -2112,7 +2112,7 @@ if SOC:   # CSS Sociology: one paper, 20 MCQs (20 marks, 30 minutes, no negative
     _SC = lambda n: [(SOC_NAME, SOC['topics'][n - 1]['name'])]
     EXAMS.append(
      {'slug': 'css-sociology', 'short': 'CSS Sociology', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Sociology: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Sociology: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Sociology is a 100-mark optional subject in Group VII of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all twelve sections of the syllabus, from general sociology to theory and research methods; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group VII: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Sociology.',
@@ -2124,7 +2124,7 @@ if GND:   # CSS Gender Studies: one paper, 20 MCQs (20 marks, 30 minutes, no neg
     _GN = lambda n: [(GND_NAME, GND['topics'][n - 1]['name'])]
     EXAMS.append(
      {'slug': 'css-gender-studies', 'short': 'CSS Gender Studies', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Gender Studies: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Gender Studies: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Gender Studies is a 100-mark optional subject in Group V of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all nine sections of the syllabus, from the field of gender studies to the case studies; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group V: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Gender Studies.',
@@ -2136,7 +2136,7 @@ if PSY:   # CSS Psychology: one paper, 20 MCQs (20 marks, 30 minutes, no negativ
     _PY = lambda n: [(PSY_NAME, PSY['topics'][n - 1]['name'])]
     EXAMS.append(
      {'slug': 'css-psychology', 'short': 'CSS Psychology', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Psychology: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Psychology: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Psychology is a 100-mark optional subject in Group VII of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs from all fourteen sections of the syllabus, from the nature and scope of psychology to forensic psychology; questions from past CSS papers carry their year.',
       'facts': [('Subject', 'CSS optional Group VII: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Psychology.',
@@ -2146,7 +2146,7 @@ if PSY:   # CSS Psychology: one paper, 20 MCQs (20 marks, 30 minutes, no negativ
       'note': 'The real paper has 20 MCQs in the first 30 minutes and written questions for 80 marks, so this is MCQ practice, not a mock of the whole paper. The split between sections is our estimate; FPSC gives none.'})
 if PHY:   # CSS Physics: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark; calculator allowed)
     _PH = lambda n: [(PHY_NAME, PHY['topics'][n - 1]['name'])]
-    _CSS_PH = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
+    _CSS_PH = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January', 'closing': '', 'full': 20, 'mins': 30,
                'source': 'FPSC scheme of the Competitive Examination and its syllabus for Physics (optional Group II, two papers of 100 marks).',
                'extra': '<h3>Study notes</h3><p>Notes on all eight topics with derivations, worked problems, summary boxes, past CSS questions and model outlines.</p><p><a class="btn" href="../physics-css.html">Physics for CSS: notes, MCQs and guide</a></p>',
                'note': 'The real paper has 20 MCQs in the first 30 minutes and written questions for 80 marks, so this is MCQ practice, not a mock of the whole paper. Keep a calculator and the standard constants at hand. The split between topics is our estimate; FPSC gives none.'}
@@ -2163,7 +2163,7 @@ if PHY:   # CSS Physics: each paper opens with 20 MCQs (20 marks, 30 minutes, no
       areas=[(f"{PHY['topics'][i]['num']}. {PHY['topics'][i]['name']}", 5, _PH(i + 1), []) for i in range(4, 8)]))
 if ECN:   # CSS Economics: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark)
     _EC = lambda n: [(ECN_NAME, ECN['topics'][n - 1]['name'])]
-    _CSS_EC = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
+    _CSS_EC = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January', 'closing': '', 'full': 20, 'mins': 30,
                'source': 'FPSC scheme of the Competitive Examination and its syllabus for Economics (optional Group I, two papers of 100 marks).',
                'extra': '<h3>Study notes</h3><p>Notes on all sixteen topics with diagrams explained in words, Pakistan’s latest figures, past CSS questions and model outlines.</p><p><a class="btn" href="../economics-css.html">Economics for CSS: notes, MCQs and guide</a></p>',
                'note': 'The real paper has 20 MCQs in the first 30 minutes and written questions for 80 marks, so this is MCQ practice, not a mock of the whole paper. The split between topics is our estimate; FPSC gives none.'}
@@ -2180,7 +2180,7 @@ if ECN:   # CSS Economics: each paper opens with 20 MCQs (20 marks, 30 minutes, 
       areas=[(f"{ECN['topics'][i]['num']}. {ECN['topics'][i]['name']}", 2, _EC(i + 1), []) for i in range(6, 16)]))
 if CHM:   # CSS Chemistry: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark); ten syllabus topics per paper, two MCQs each
     _CH = lambda n: [(CHM_NAME, CHM['topics'][n - 1]['name'])]
-    _CSS_CH = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
+    _CSS_CH = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January', 'closing': '', 'full': 20, 'mins': 30,
                'source': 'FPSC scheme of the Competitive Examination and its syllabus for Chemistry (optional Group II, two papers of 100 marks).',
                'extra': '<h3>Study notes</h3><p>Notes on all twenty topics with equations, mechanisms, worked problems, past CSS questions and model outlines.</p><p><a class="btn" href="../chemistry-css.html">Chemistry for CSS: notes, MCQs and guide</a></p>',
                'note': 'The real paper has 20 MCQs in the first 30 minutes and written questions for 80 marks, so this is MCQ practice, not a mock of the whole paper. The split between topics (two MCQs each) is our estimate; FPSC gives none.'}
@@ -2199,7 +2199,7 @@ if PJ:   # CSS Punjabi: 20 MCQs, one section per syllabus part, in the FPSC mark
     _PJT = lambda n: [(PJ_NAME, PJ_TN[n])]
     EXAMS.append(
      {'slug': 'css-punjabi', 'short': 'CSS Punjabi', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Punjabi: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Punjabi: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Punjabi is a 100-mark optional subject in Group VII of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs in Punjabi from all seven parts of the FPSC syllabus, from the history of the language to folk literature; questions drawn from past CSS papers say so in their explanation.',
       'facts': [('Subject', 'CSS optional Group VII: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking'), ('Language', 'Questions in Punjabi (Shahmukhi)')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Punjabi.',
@@ -2214,7 +2214,7 @@ if PSH:   # CSS Pashto: 20 MCQs, two from each of the ten syllabus parts (FPSC g
     _PST = lambda n: [(PSH_NAME, PSH_TN[n])]
     EXAMS.append(
      {'slug': 'css-pashto', 'short': 'CSS Pashto', 'org': 'FPSC', 'practice': True,
-      'title': 'CSS Pashto: MCQ Practice', 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '',
+      'title': 'CSS Pashto: MCQ Practice', 'badge': 'CSS 2027: from 27 January', 'closing': '',
       'intro': 'Pashto is a 100-mark optional subject in Group VII of the CSS examination. The paper opens with 20 MCQs of one mark each in the first 30 minutes, with no negative marking. This practice has 20 MCQs in Pashto, two from each of the ten parts of the FPSC syllabus, from the origin of the language to folk literature and proverbs; questions drawn from past CSS papers say so in their explanation.',
       'facts': [('Subject', 'CSS optional Group VII: 100 marks (20 MCQs + 80 written)'), ('MCQ part', '20 MCQs, 30 minutes, no negative marking'), ('Language', 'Questions in Pashto')],
       'source': 'FPSC scheme of the Competitive Examination and its syllabus for Pashto.',
@@ -2224,7 +2224,7 @@ if PSH:   # CSS Pashto: 20 MCQs, two from each of the ten syllabus parts (FPSC g
       'note': 'FPSC gives no marks for each part, so each of the ten parts has two questions. The questions are practice questions written for the syllabus, not an official FPSC key.'})
 if IR:   # CSS International Relations: each paper opens with 20 MCQs (20 marks, 30 minutes, no negative mark)
     _R = lambda *nums: [(IR_NAME, IR['topics'][n - 1]['name']) for n in nums]
-    _CSS_IR = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January (tentative)', 'closing': '', 'full': 20, 'mins': 30,
+    _CSS_IR = {'org': 'FPSC', 'practice': True, 'badge': 'CSS 2027: from 27 January', 'closing': '', 'full': 20, 'mins': 30,
                'source': 'FPSC scheme of the Competitive Examination and its syllabus for International Relations (optional Group I, two papers of 100 marks).',
                'extra': '<h3>Study notes and exam guide</h3><p>Notes on every syllabus topic, with past CSS questions and answer outlines, and a short guide to the papers.</p><p><a class="btn" href="../international-relations.html">International Relations: guide, notes and MCQs</a></p>',
                'note': 'The real paper has 20 MCQs in the first 30 minutes and written questions for 80 marks, so this is MCQ practice, not a mock of the whole paper. The split between topics is our estimate; FPSC gives none.'}
@@ -2935,8 +2935,8 @@ UPCOMING = [
   'phases': [('2026-12-14', 'Last date to apply: 14 December 2026'), ('2027-06-30', 'Test: date to be announced by FPSC')],
   'links': [('exams/fpsc-senior-auditor-2026.html', 'Senior Auditor mock test'), ('mcqs/accounting-auditing-and-public-finance.html', 'Accounting MCQs'), ('mcqs/english.html', 'English MCQs')]},
  {'org': 'FPSC', 'title': 'CSS 2027 written examination', 'sub': 'Written exam in 19 cities',
-  'phases': [('2026-12-04', 'Applications closed. Signed hard copies and requisite documents were required to reach FPSC before 4 December 2026.'), ('2027-01-27', 'Written exam starts 27 January 2027 (tentative; watch for the FPSC date sheet)'), ('2027-02-20', 'Written exam in progress')],
-  'links': [('css-written.html', '7-week plan'), ('english.html', 'CSS English'), ('css-past-papers.html', 'Past papers'), ('css.html', 'CSS at a glance')]},
+  'phases': [('2026-12-04', 'Applications closed. Signed hard copies and requisite documents were required to reach FPSC before 4 December 2026.'), ('2027-01-27', 'Written exam: 27 January to 7 February 2027 (FPSC date sheet)'), ('2027-02-07', 'Written exam in progress: ends 7 February 2027')],
+  'links': [('css-written.html', 'Date sheet and plan'), ('english.html', 'CSS English'), ('css-past-papers.html', 'Past papers'), ('css.html', 'CSS at a glance')]},
  {'org': 'KPPSC', 'title': 'ASI (Traffic Warden System), KP Police', 'sub': '123 posts · BPS-11 · Advertisement 07/2026 · for candidates who passed the physical test',
   'phases': [('2027-02-12', 'Written exam 9–12 February 2027: Urdu, English, GK and Current Affairs, Computer Literacy (10–11 am daily; call letters about 15 days before)'), ('2027-06-30', 'Psychological test and viva for those with 40% in every paper: dates by KPPSC')],
   'links': [('exams/kppsc-asi-traffic-warden-2027.html', 'ASI mock and syllabus'), ('mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html', 'Khyber Pakhtunkhwa GK'), ('mcqs/computer-science-and-information-technology.html', 'Computer MCQs')]},
@@ -3237,7 +3237,7 @@ ex = [
   ['Screening tests often include English, general knowledge, current affairs, Pakistan affairs, Islamic studies and basic maths', 'Official website: fpsc.gov.pk']),
 ]
 exb = ''.join(f'''<section class="band{"" if i % 2 else " soft"}" id="{k}"><div class="wrap prose"><h2>{n}</h2><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul><a class="btn" href="mcqs.html">Practise MCQs</a></div></section>''' if k != 'css' else
-    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css-corner.html">CSS corner</a><a class="btn" href="css-written.html">CSS 2027 written exam: 7-week plan</a><a class="btn" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
+    f'''<section class="band soft" id="css"><div class="wrap prose"><h2>CSS: Central Superior Services</h2><p>Conducted by FPSC for BS-17 posts in 12 occupational groups: MPT screening test, a 1,200-mark written exam, medical and psychological assessment, and a 300-mark interview.</p><div class="btns"><a class="btn red" href="css-corner.html">CSS corner</a><a class="btn" href="css-written.html">CSS 2027 written exam: date sheet and plan</a><a class="btn" href="css.html">CSS examination at a glance</a><a class="btn" href="css-syllabus.html">CSS syllabus</a><a class="btn" href="css-past-papers.html">CSS past papers</a><a class="btn" href="english.html">CSS English module</a><a class="btn ghost" href="law.html">Law papers</a></div></div></section>''' for i, (k, n, d, li) in enumerate(ex))
 # exams.html is written near the end of this file, sorted into the exam corners (owner, 13 Dec 2026).
 
 # ---------- past papers ----------
@@ -3988,7 +3988,7 @@ CSS_BASIC = [('Conducting authority', 'FPSC'), ('Qualification', 'Bachelor degre
              ('Maximum attempts', '3'), ('Cut-off date', '31 December of preceding year'), ('Nationality', 'Pakistani, or nationality from Jammu and Kashmir'), ('Appointment', 'BS-17')]
 css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › At a glance</p>
 <h1>CSS Examination: At a Glance</h1><p>Everything about the Central Superior Services exam on one page: eligibility, stages, papers, passing marks, groups and merit.</p>
-<div class="btns"><a class="btn red" href="css-written.html">Written exam 2027: 7-week plan</a><a class="btn ghost" href="css-syllabus.html">Full CSS syllabus</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
+<div class="btns"><a class="btn red" href="css-written.html">CSS 2027 date sheet and plan</a><a class="btn ghost" href="css-syllabus.html">Full CSS syllabus</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
 <div class="chips" style="margin-top:14px"><a href="#basic">Requirements</a><a href="#stages">Stages</a><a href="#mpt">MPT</a><a href="#written">Written exam</a><a href="#passing">Passing marks</a><a href="#groups">Groups</a><a href="#facts">Other facts</a></div></div></section>
 <section class="band" id="basic"><div class="wrap prose" style="max-width:1000px"><h2>1. Basic requirements</h2><div class="facts">{"".join(f'<div class="fact"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in CSS_BASIC)}</div>
 <div class="sumbox" style="margin-top:14px"><p><b>Exceptions in the rules (FPSC CSS Competitive Examination Rules 2019, Rules 8 to 10):</b></p><ul>
@@ -4013,7 +4013,7 @@ css_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <section class="band soft" id="groups"><div class="wrap prose"><h2>6. Occupational groups (12)</h2>
 <ol class="groups"><li>Pakistan Administrative Service (PAS)</li><li>Police Service of Pakistan (PSP)</li><li>Foreign Service of Pakistan (FSP)</li><li>Inland Revenue Service (IRS)</li><li>Pakistan Customs Service (PCS)</li><li>Pakistan Audit and Accounts Service (PAAS)</li><li>Office Management Group (OMG)</li><li>Information Group (IG)</li><li>Commerce and Trade Group (CTG)</li><li>Military Lands and Cantonments Group (MLCG)</li><li>Postal Group</li><li>Railways Commercial and Transportation Group</li></ol></div></section>
 <section class="band" id="facts"><div class="wrap prose"><h2>7. Other important facts</h2>
-<ul><li><b>Final merit:</b> 1,500 marks (Written 1,200 + Interview 300).</li><li><b>Allocation:</b> merit, domicile, quota, preferences, suitability and vacancies.</li><li><b>Quota:</b> open merit 7.5%; regional quota 92.5%.</li><li><b>Reservations:</b> women 10%; minorities 5% within applicable quotas.</li><li><b>Attempt:</b> appearing in one written paper consumes an attempt.</li><li><b>Training:</b> Common Training Programme (CTP) and Specialised Training Programme (STP).</li><li><b>Psychological assessment:</b> no separate marks.</li><li><b>CSS 2027:</b> written examination tentatively starts on 27 January 2027.</li></ul>
+<ul><li><b>Final merit:</b> 1,500 marks (Written 1,200 + Interview 300).</li><li><b>Allocation:</b> merit, domicile, quota, preferences, suitability and vacancies.</li><li><b>Quota:</b> open merit 7.5%; regional quota 92.5%.</li><li><b>Reservations:</b> women 10%; minorities 5% within applicable quotas.</li><li><b>Attempt:</b> appearing in one written paper consumes an attempt.</li><li><b>Training:</b> Common Training Programme (CTP) and Specialised Training Programme (STP).</li><li><b>Psychological assessment:</b> no separate marks.</li><li><b>CSS 2027:</b> written examination from 27 January to 7 February 2027.</li></ul>
 <p class="notice" style="margin-top:18px">Official sources: <a href="https://cp.fpsc.gov.pk/mpt/Final_Approved_Rules_CE-2019_and_onwards.pdf" target="_blank" rel="noopener">CSS Rules</a> · <a href="https://www.fpsc.gov.pk/assets/media/2024-06-13-MPT-rules.pdf" target="_blank" rel="noopener">MPT Rules</a> · <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">FPSC</a>. Always confirm dates and rules with FPSC before applying.</p></div></section>
 {yt_band()}"""
 write('css.html', page('css.html', 'CSS Examination at a Glance: Eligibility, MPT, Papers, Marks | Justujuu', 'CSS exam at a glance: eligibility, age and attempts, MPT screening test, compulsory and optional papers, passing marks, 12 occupational groups and final merit.', css_body, 'css'))
@@ -6227,61 +6227,12 @@ if MART:
     write('pms-mental-ability.html', page('pms-mental-ability.html', 'PMS Mental Ability and Reasoning Test (Paper II): Free Preparation and Mock Test | Justujuu',
           'Prepare free for PPSC PMS Paper II, the new Mental Ability and Reasoning Test: logical, quantitative, verbal and problem-solving MCQs with explanations, a study guide and a mock test with negative marking.', mart_body, 'exams'))
 
-# ---------- CSS 2027 written exam (from 27 Jan 2027) preparation page ----------
-CSSWEEKS = [
- ('Week 1', '6 to 12 December', 'Start: diagnostic test and Pakistan Affairs', ['<a href="english/diagnostic.html">English diagnostic test</a>', '<a href="english/essay-corner.html">Essay corner, level 1</a>', *(['<a href="pakistan-affairs.html">Pakistan Affairs notes and MCQs</a>'] if PAF else []), sjl('Pre-Partition History', 'Pre-partition history'), sjl('Pakistan Studies'), sjl('Constitutional Law')],
-  'Take the diagnostic test first: it shows which parts of English need the most work. Then read Pakistan Affairs: ideology, the freedom movement (the pre-partition history notes include answers to past CSS questions), constitutional history and the amendments.'),
- ('Week 2', '13 to 19 December', 'Current Affairs: Pakistan at home and abroad', (['<a href="css-current-affairs.html">CSS Current Affairs notes and MCQs</a>'] if CSCA else []) + [sjl(CA, 'Current Affairs topics')] + [f'<a href="{TOPIC[(CA, t)][1]["path"]}">2026: {e(t.split(": ", 1)[1])}</a>' for t in GK26_TOPICS.get(CA, [])[:3]] + [sjl('International Organizations')],
-  'Domestic politics and economy, and Pakistan’s relations with India, China, Afghanistan, Iran, the Gulf, Russia and the United States. Note two or three recent facts for each.'),
- ('Week 3', '20 to 26 December', 'Global issues, economy and the region', ['<a href="international-events.html">International Events explained</a>', sjl('Pakistan Economy and Development', 'Pakistan Economy'), sjl('Geography', 'Geography of Pakistan and the world')],
-  'The Middle East, Russia–Ukraine, climate, energy, terrorism, Kashmir and Palestine. Each International Events page has a “Why it matters for Pakistan” section: use it to end your answers.'),
- ('Week 4', '27 December to 2 January', 'General Science', (['<a href="general-science-ability.html">General Science and Ability notes</a>', '<a href="exams/css-general-science-ability.html">MCQ practice</a>'] if GSA else []) + [sjl('Physical Sciences'), sjl('Biological Sciences'), sjl('Environment Studies'), sjl('Food Sciences'), sjl('Computer Science and Information Technology', 'Computer and IT')],
-  'Read the notes and practise the MCQs, then write short answers with a labelled diagram where it helps (eclipse, cell, ozone layer, a computer network).'),
- ('Week 5', '3 to 9 January', 'General Ability and Islamic Studies', ([f'<a href="{TOPIC[(GSA_NAME, t["name"])][1]["path"]}">{e(t["name"])}</a>' for t in GSA['topics'] if t['area'] == 'General Ability'] if GSA else []) + [sjl('Basic Mathematics'), sjl('HAT Analytical Reasoning', 'Logical reasoning')] + (['<a href="islamic-studies-css.html">Islamic Studies for CSS notes</a>'] if ISLC else []) + (['<a href="islamic-studies-css-pms.html">Combined Islamic Studies notes</a>', '<a href="exams/css-islamic-studies.html">Islamic Studies MCQ practice</a>'] if ISL else [sjl('Islamic Studies')]),
-  'Solve maths and reasoning questions every day with a timer; show working step by step. Start Islamic Studies: beliefs, Seerah, governance in Islam and the Islamic code of life.'),
- ('Week 6', '10 to 16 January', 'Islamic Studies and English mock papers', [sjl('Islamic Studies'), '<a href="english/mock-paper-1.html">English mock paper 1</a>', '<a href="english/mock-paper-2.html">English mock paper 2</a>', '<a href="english/mock-essays.html">Mock essays</a>'],
-  'Finish Islamic Studies with Quranic verses and Hadith you can quote. Sit both Precis and Composition mock papers in three hours each.'),
- ('Week 7', '17 to 26 January', 'Past papers, revision and rest', ['<a href="css-past-papers.html">FPSC past papers 2023 to 2026</a>', '<a href="notes.html">Study notes for revision</a>', '<a href="english/my-progress.html">My English progress</a>'],
-  'Answer one past paper of each compulsory subject in three hours. Revise your weak areas from the progress page. Keep 26 January light and check your roll number slip and centre.'),
-]
-CSS_TIPS = {'essay': 'Write an outline every day (15 minutes) and one full essay every Sunday in three hours. Mark it against the rubric.',
-            'precis': 'One precis or comprehension passage a day, plus grammar, correction and pairs of words in short bursts.',
-            'gsa': 'Facts from the notes and MCQs, written as short answers with diagrams; maths and reasoning with working shown.',
-            'ca': 'Organise notes by country and issue: background, latest facts, Pakistan’s position, way forward.',
-            'pa': 'History, constitution, economy, security and foreign policy, with recent figures from the Economic Survey and the budget.',
-            'is': 'Learn the topics with references: verses, Hadith and examples from the Seerah and the Rightly Guided Caliphs.'}
-css_rows = ''.join(f'<div class="gkweek"><p class="wk">{w} · {d}</p><h3>{e(t)}</h3><p>{e(tip)}</p><p class="pract"><b>Use:</b> {" · ".join(ls)}</p></div>' for w, d, t, ls, tip in CSSWEEKS)
-css_papers = ''.join(f'<h3>{e(n)}</h3><p>{e(CSS_TIPS[k])}</p><p class="pract"><b>Prepare:</b> {lk} · <a href="css-syllabus.html#{k}">syllabus</a></p>' for k, n, _b, lk in CSS_COMP)
-csw_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="css-corner.html">CSS</a> › Written exam 2027</p>
-<h1>CSS 2027 Written Exam: Prepare in 7 Weeks, Free</h1><p>FPSC’s schedule puts the start of the CSS 2027 written examination on <b>Wednesday 27 January 2027</b>. The date is tentative until FPSC issues the date sheet, so check <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">fpsc.gov.pk</a>. Candidates who passed the MPT and applied for the written exam sit six compulsory papers and their optional subjects.</p>
-<p class="wupd"><span data-countdown="2027-01-27">Coming soon</span> · FPSC schedule for CE-2027</p>
-<div class="btns"><a class="btn red" href="#plan">See the 7-week plan</a><a class="btn ghost" href="english.html">CSS English module</a><a class="btn ghost" href="css-past-papers.html">CSS past papers</a></div>
-<div class="chips" style="margin-top:14px"><a href="#plan">7-week plan</a><a href="#papers">Paper by paper</a><a href="#optional">Optional subjects</a><a href="#day">Exam days</a></div></div></section>
-<section class="band" id="late"><div class="wrap"><div class="sumbox"><p><b>Starting late? A plan from today</b> (<span data-countdown="2027-01-27">a few days left</span>)</p><ol>
-<li><b>Today:</b> take the <a href="english/diagnostic.html">English diagnostic</a> and one 20-MCQ practice for each compulsory paper (<a href="exams/css-general-science-ability.html">GSA</a>, <a href="exams/css-current-affairs.html">Current Affairs</a>, <a href="exams/css-pakistan-affairs.html">Pakistan Affairs</a>, <a href="exams/css-islamic-studies.html">Islamic Studies</a>) to see where you stand.</li>
-<li><b>Every day:</b> one essay outline or precis (English papers carry the 40% hurdles), one weak compulsory topic and one optional-subject section.</li>
-<li><b>Every fourth day:</b> write one full answer under time for each paper you sit first in the date sheet.</li>
-<li><b>Last three days:</b> your mistakes list, the quick-revision sheets and the outlines you have already written; no new topics. Follow FPSC's date sheet and admission certificate.</li></ol></div></div></section>
-<section class="band"><div class="wrap"><h2>The written exam in brief</h2><div class="facts">
-<div class="fact"><span>Starts</span><b>Wed 27 January 2027 (tentative)</b></div><div class="fact"><span>Who sits</span><b>MPT passers who applied</b></div>
-<div class="fact"><span>Total marks</span><b>1,200</b></div><div class="fact"><span>Compulsory</span><b>6 papers, 600 marks</b></div>
-<div class="fact"><span>Optional</span><b>600 marks</b></div><div class="fact"><span>To pass</span><b>600 of 1,200 overall</b></div></div>
-<p class="note" style="margin-top:12px">Also needed: 40% in Essay, in Precis and Composition and in Islamic Studies; 120 of 300 in General Science and Ability, Current Affairs and Pakistan Affairs together; 33% in each optional subject. <a href="css.html#passing">More on passing marks</a>.</p></div></section>
-<section class="band soft"><div class="wrap"><h2>Why prepare CSS on Justujuu</h2><div class="gkwhy light">
-<div><b>English, step by step</b><span>Essay and Precis corners that open level by level, with exercises, mock papers and a progress report that shows weak areas.</span></div>
-<div><b>FPSC syllabus in plain words</b><span>All six compulsory papers explained, each linked to the notes and practice on this site.</span></div>
-<div><b>Notes for every paper</b><span>Pakistan Affairs, Current Affairs, General Science and Islamic Studies: read the notes, then test yourself.</span></div>
-<div><b>World issues explained</b><span>International Events: the background, the latest news and why it matters for Pakistan.</span></div>
-<div><b>FPSC’s own past papers</b><span>The compulsory papers 2023 to 2026, to practise in three hours.</span></div>
-<div><b>Completely free</b><span>No fees and no sign-up needed to practise; works on your phone.</span></div></div></div></section>
-<section class="band" id="plan"><div class="wrap"><h2>Your 7-week plan to 27 January (tentative date)</h2><p class="note">Every day: 45 minutes of writing (an essay outline one day, a precis or comprehension passage the next), then two hours on the week’s paper: read the notes, practise the MCQs, and write one short answer in your own words. Every Sunday: one full essay in three hours.</p>{css_rows}</div></section>
-<section class="band soft" id="papers"><div class="wrap prose"><h2>Paper by paper</h2><p class="note">The written papers are answered in writing. Use the MCQs to fix the facts, then practise writing them up: a heading, an introduction, facts and figures, and a conclusion.</p>{css_papers}</div></section>
-<section class="band" id="optional"><div class="wrap prose"><h2>Optional subjects (600 marks)</h2><p>Keep about a third of each day for your optional subjects. For Constitutional Law, use the <a href="law.html">Law section</a> (chapters and the leading cases); for Political Science, the <a href="political-science.html">Political Science notes, MCQs and exam guide</a>; for International Relations, the <a href="international-relations.html">International Relations notes, MCQs and guide</a>; for History of USA, the <a href="history-of-usa.html">History of USA notes, MCQs and guide</a>; for Punjabi, the <a href="punjabi-css.html">Punjabi notes and MCQs in Punjabi</a>; for Pashto, the <a href="pashto-css.html">Pashto notes and MCQs in Pashto</a>; for Psychology, the <a href="psychology-css.html">Psychology notes and MCQs</a>; for Gender Studies, the <a href="gender-studies-css.html">Gender Studies notes and MCQs</a>; for Sociology, the <a href="sociology-css.html">Sociology notes and MCQs</a>; for Anthropology, the <a href="anthropology-css.html">Anthropology notes and MCQs</a>; for Philosophy, the <a href="philosophy-css.html">Philosophy notes and MCQs</a>; for English Literature, the <a href="english-literature-css.html">English Literature notes and MCQs</a>;{''.join(f' for {c["short"]}, the <a href="{c["hub"]}">{c["short"]} notes and MCQs</a>;' for c in CSL)} for Environmental Science, the <a href="environmental-science-css.html">Environmental Science notes and MCQs</a>; for Physics, the <a href="physics-css.html">Physics notes and MCQs</a> for both papers; for Chemistry, the <a href="chemistry-css.html">Chemistry notes and MCQs</a> for both papers; for Economics, the <a href="economics-css.html">Economics notes and MCQs</a> for both papers; for Governance and Public Policies, the <a href="governance-css.html">Governance and Public Policies notes and MCQs</a>; for Public Administration, the <a href="public-administration-css.html">Public Administration notes and MCQs</a>; for Islamic History and Culture, the <a href="islamic-history-css.html">Islamic History and Culture notes and MCQs</a>; for European History, the <a href="european-history-css.html">European History notes and MCQs</a>. For every other optional, practise with FPSC’s <a href="{FPSC_PAPERS}" target="_blank" rel="noopener">previous question papers</a> and see the <a href="css-syllabus.html#optional">optional groups</a>.</p></div></section>
-<section class="band soft" id="day"><div class="wrap prose"><h2>On the exam days</h2><ul><li>Each paper is three hours. Spend the first ten minutes choosing questions and planning answers.</li><li>Divide the time by marks, and attempt every required question; an unanswered question scores nothing.</li><li>Write headings, short paragraphs and a conclusion; underline key facts sparingly.</li><li>Check the date sheet, roll number slip and centre on the <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener">FPSC website</a>. FPSC’s announcements are the authority.</li></ul></div></section>
-{wa_band("Follow the Justujuu WhatsApp channel for CSS updates, the date sheet and roll number notices.")}
-{yt_band()}"""
-write('css-written.html', page('css-written.html', 'CSS 2027 Written Exam (tentatively from 27 January): 7-Week Plan | Justujuu',
-      'CSS 2027 written examination is tentatively set to start on 27 January 2027: a free 7-week plan for the six compulsory papers (Essay, Precis, General Science, Current Affairs, Pakistan Affairs, Islamic Studies) with notes, practice and FPSC past papers.', csw_body, 'css'))
+# ---------- CSS 2027 written exam (27 Jan to 7 Feb 2027): date sheet, timetable maker, past questions, plan (css_written_page.py) ----------
+import css_written_page as _CWP
+_cw_paths = {t['path'] for sj in data for t in sj['topics']} | {'notes/css-pakistan-affairs-notes/recent-constitutional-and-legal-debates-amendments-legislati.html'}
+csw_body = _CWP.body(e, tbl, _cw_paths, CSS_COMP, wa_band("Follow the Justujuu WhatsApp channel for CSS updates and admission certificate notices."), yt_band())
+write('css-written.html', page('css-written.html', 'CSS 2027 Date Sheet: Written Exam Timetable, Past Questions and Plan | Justujuu',
+      'CSS 2027 written exam date sheet, 27 January to 7 February: every compulsory and optional paper with its time, a personal timetable maker, what FPSC asked since 2023, and a free plan.', csw_body, 'css'))
 
 # ---------- International Events corner (source/data/world.json, written by hand from news reports) ----------
 WORLD = json.load(open(os.path.join(os.path.dirname(SRC_JSON), 'world.json'), encoding='utf-8'))
@@ -6442,7 +6393,7 @@ def phase_text(ph, cls='xs'):
     return f'<span class="{cls}" data-phase-text data-phases="{e(_phs(ph))}">{e(cur)}</span>'
 DOOR_PH = {
  'pms': [('2027-01-10', 'GK paper (Phase I): Sunday 10 January 2027 (tentative)'), ('2027-12-31', 'Phase II papers: dates to be announced by PPSC')],
- 'css': [('2027-01-27', 'CSS 2027 written exam from 27 January (tentative)'), ('2027-02-20', 'CSS 2027 written exam in progress'), ('2027-12-31', "CSS 2028: watch for FPSC's notice")],
+ 'css': [('2027-01-27', 'CSS 2027 written exam from 27 January'), ('2027-02-07', 'CSS 2027 written exam in progress'), ('2027-12-31', "CSS 2028: watch for FPSC's notice")],
  'law': [('2026-12-28', 'LAT: apply by 28 December; test Sunday 31 January 2027 (tentative)'), ('2027-01-31', 'LAT on Sunday 31 January 2027 (tentative)'), ('2027-03-01', 'LAW-GAT: apply by 1 March; test Sunday 28 March 2027 (tentative)'), ('2027-03-28', 'LAW-GAT on Sunday 28 March 2027 (tentative)'), ('2027-12-31', 'LAW-GAT and LAT 2027: dates in the ETC calendar')],
  'hec': [('2026-12-28', 'LAT: apply by 28 December; test 31 January 2027 (tentative)'), ('2027-01-15', 'HAT: apply by 15 January; test 7 February 2027 (tentative)'), ('2027-02-07', 'HAT on Sunday 7 February 2027 (tentative)'), ('2027-03-01', 'LAW-GAT: apply by 1 March; test 28 March 2027 (tentative)'), ('2027-12-31', 'LAT, LAW-GAT and HAT 2027: dates in the ETC calendar')],
 }
@@ -6594,7 +6545,7 @@ if PJ: _oc.append(_pcard('Punjabi <span class="mk">Group VII · 100</span>', 'On
 _oc.append(_pcard('Constitutional Law <span class="mk">Group VI · 100</span>', 'Six chapters and the leading constitutional cases.', [_a('law.html', 'Notes (Law module)'), _a('mcqs/constitutional-law.html', 'MCQs'), _a('notes/constitutional-cases.html', 'Leading cases'), _a('css-syllabus.html#opt-constitutional-law', 'Syllabus')]))
 css_body2 = _corner_head('CSS', 'CSS: Central Superior Services',
     'FPSC holds CSS every year for BS-17 posts in 12 occupational groups: a screening test (MPT), a 1,200-mark written exam of six compulsory papers and optional subjects, then medical and psychological assessment and a 300-mark interview.',
-    '<a class="btn red" href="css-written.html">CSS 2027: 7-week plan</a><a class="btn ghost" href="css.html">CSS at a glance</a><a class="btn ghost" href="css-syllabus.html">Syllabus</a><a class="btn ghost" href="css-past-papers.html">Past papers</a>',
+    '<a class="btn red" href="css-written.html">CSS 2027: date sheet and plan</a><a class="btn ghost" href="css.html">CSS at a glance</a><a class="btn ghost" href="css-syllabus.html">Syllabus</a><a class="btn ghost" href="css-past-papers.html">Past papers</a>',
     phase_text(DOOR_PH['css'], 'xs') + ' · <span data-countdown="2027-01-27">soon</span>') + f"""
 <section class="band jumpband"><div class="wrap"><div class="chips"><a href="#compulsory">Compulsory papers</a><a href="#english">CSS English</a><a href="#optional"><b>Optional subjects:</b></a><a href="political-science.html">Political Science</a><a href="international-relations.html">International Relations</a><a href="history-of-usa.html">History of USA</a><a href="islamic-history-css.html">Islamic History</a><a href="european-history-css.html">European History</a><a href="law.html">Constitutional Law</a><a href="physics-css.html">Physics</a><a href="chemistry-css.html">Chemistry</a><a href="economics-css.html">Economics</a><a href="governance-css.html">Governance</a><a href="public-administration-css.html">Public Administration</a><a href="environmental-science-css.html">Environmental Science</a><a href="punjabi-css.html">Punjabi</a><a href="pashto-css.html">Pashto</a><a href="psychology-css.html">Psychology</a><a href="gender-studies-css.html">Gender Studies</a><a href="sociology-css.html">Sociology</a><a href="anthropology-css.html">Anthropology</a><a href="philosophy-css.html">Philosophy</a><a href="english-literature-css.html">English Literature</a>{''.join(f'<a href="{c["hub"]}">{c["short"]}</a>' for c in CSL)}<a href="css-syllabus.html#optional">Syllabus of every optional subject</a></div></div></section>
 <section class="band" id="compulsory"><div class="wrap"><h2>The six compulsory papers (600 marks)</h2><div class="grid">{''.join(_cc)}</div></div></section>

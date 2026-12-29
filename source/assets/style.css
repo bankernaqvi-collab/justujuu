@@ -1113,3 +1113,10 @@ details.faq{border-bottom:1px solid #e1e5ef;padding:10px 0}details.faq summary{c
 /* PMS GK guide: the day of the plan that is today, and the days gone */
 .gkday.now{border-left-color:#0f766e;box-shadow:0 0 0 2px #0f766e33}.gkday.now .wk{color:#0f766e}.gkday.past{opacity:.6}
 .gkmix{min-width:640px;border-collapse:collapse}.gkmix th,.gkmix td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}#questions details.faq,#faq details.faq{padding:10px 14px}
+
+/* CSS written exam: timetable maker */
+.ttpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2px 14px;margin:12px 0}.ttpick label{display:flex;gap:9px;align-items:center;min-height:40px;cursor:pointer}.ttpick input{width:20px;height:20px;flex:none}
+.ttlist{list-style:none;padding:0;margin:10px 0}.ttlist li{display:grid;grid-template-columns:140px 130px 1fr auto;gap:4px 12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.ttclash,.ttok{padding:10px 14px;border-radius:8px;border-left:5px solid #0f766e;background:var(--soft)}.ttclash{border-left-color:#d23f5a}
+@media(max-width:640px){.ttlist li{grid-template-columns:1fr 1fr}.ttlist li span:nth-of-type(2){grid-column:1}.ttlist li a{text-align:right}}
+@media(max-width:640px){.ttpick{grid-template-columns:1fr 1fr;gap:2px 10px}.ttpick label{font-size:14.5px;line-height:1.25}}.prose table+h3,.prose .scroll+h3{margin-top:26px}
