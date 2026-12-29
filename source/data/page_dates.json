@@ -700,7 +700,7 @@
 "2026-12-29"
 ],
 "exams": [
-"2db383f8ad3f7187",
+"73d57066bb7a1d42",
 "2026-12-29"
 ],
 "exams/ajk-ese-computer-assistant-2026": [
@@ -972,24 +972,24 @@
 "2026-12-29"
 ],
 "exams/ppsc-accounts-officer-2027": [
-"a9f31b6517ae9c18",
-"2026-12-25"
+"f279ed3b4eff68e3",
+"2026-12-29"
 ],
 "exams/ppsc-assistant-general-ability-2027": [
-"7846bb19de80b671",
-"2026-12-25"
+"609c57a898a02d72",
+"2026-12-29"
 ],
 "exams/ppsc-junior-clerk-2027": [
-"cb37975505f790f6",
-"2026-12-25"
+"1d2730eecf6359be",
+"2026-12-29"
 ],
 "exams/ppsc-junior-computer-operator-ctd-2026": [
-"67c1c6b47e20d577",
-"2026-12-25"
+"4f39ded55a31a7e7",
+"2026-12-29"
 ],
 "exams/ppsc-junior-patrol-officer-2026": [
-"daa569382b51ab57",
-"2026-12-25"
+"80e49518e4f1ab1c",
+"2026-12-29"
 ],
 "exams/ppsc-pms-english": [
 "f7abb20a6932a2e7",
@@ -1030,6 +1030,10 @@
 "exams/ppsc-pms-urdu": [
 "92f4009f14b88ca5",
 "2026-12-25"
+],
+"exams/ppsc-probation-parole-officer-2027": [
+"89155266bed44dc9",
+"2026-12-29"
 ],
 "exams/psca-police-communication-officer-2026": [
 "20d9bbec5a5c4374",
@@ -1092,7 +1096,7 @@
 "2026-12-25"
 ],
 "govt-jobs": [
-"c24ed8a17ca1b390",
+"aff821e43b86cea7",
 "2026-12-29"
 ],
 "gre": [
@@ -1340,7 +1344,7 @@
 "2026-12-27"
 ],
 "index": [
-"2e33fcd26942b3a8",
+"b1bac29842cd5e99",
 "2026-12-29"
 ],
 "international-events": [
@@ -1368,7 +1372,7 @@
 "2026-12-25"
 ],
 "job-tests": [
-"ebdf1c1505cd9444",
+"ee52c1ba5a671453",
 "2026-12-29"
 ],
 "journalism-mass-communication-css": [
@@ -1468,7 +1472,7 @@
 "2026-12-27"
 ],
 "mcqs": [
-"6e14a4dede6f4bcd",
+"0ef420355f834cf7",
 "2026-12-29"
 ],
 "mcqs/accountancy-and-auditing-for-css": [
@@ -9143,6 +9147,26 @@
 "0e5676a17bdf17c6",
 "2026-12-25"
 ],
+"mcqs/social-work-and-probation": [
+"7400fe0f68e78c4a",
+"2026-12-29"
+],
+"mcqs/social-work-and-probation/probation-and-parole-laws-and-practice-in-punjab": [
+"0ad336290be00b2d",
+"2026-12-29"
+],
+"mcqs/social-work-and-probation/probation-and-parole-laws-and-practice-in-punjab-notes": [
+"15884045b3caf04a",
+"2026-12-29"
+],
+"mcqs/social-work-and-probation/social-work-and-social-welfare-methods-principles-and": [
+"429a262fd0d53e09",
+"2026-12-29"
+],
+"mcqs/social-work-and-probation/social-work-and-social-welfare-methods-principles-and-notes": [
+"b01bf66b36004c28",
+"2026-12-29"
+],
 "mcqs/sociology-for-css": [
 "8543fe4539c75eee",
 "2026-12-25"
@@ -10576,7 +10600,7 @@
 "2026-12-25"
 ],
 "notes": [
-"15d983c3dba73a03",
+"4d6fcf267d74a27f",
 "2026-12-29"
 ],
 "notes/arabic-css/andalusian-literature-ibn-zaydun-and-the-muwashshahat": [
@@ -14588,8 +14612,8 @@
 "2026-12-25"
 ],
 "ppsc-jobs-advt-14-2026": [
-"fc7eb99775e7dc70",
-"2026-12-25"
+"a34807cb955a1a3c",
+"2026-12-29"
 ],
 "privacy": [
 "194510c9245b7301",
@@ -14620,7 +14644,7 @@
 "2026-12-27"
 ],
 "skills": [
-"7dbe4ddaa34ccb3a",
+"29a4ae1d5a444da8",
 "2026-12-29"
 ],
 "skills/accountancy-css": [
@@ -14640,8 +14664,8 @@
 "2026-12-25"
 ],
 "skills/algebra": [
-"b14bcd5434ac9192",
-"2026-12-25"
+"6284a7b419724398",
+"2026-12-29"
 ],
 "skills/analogies": [
 "f3b6635828dba896",
@@ -14652,24 +14676,24 @@
 "2026-12-25"
 ],
 "skills/arithmetic": [
-"ffc2456613341675",
-"2026-12-25"
+"cde57a864a0f25c9",
+"2026-12-29"
 ],
 "skills/auditing": [
 "eb041838737f73f6",
 "2026-12-25"
 ],
 "skills/awards": [
-"200b40de2e70d48b",
-"2026-12-25"
+"613e02d2ff51b5cd",
+"2026-12-29"
 ],
 "skills/biological-sciences": [
-"9b634df133a653f5",
-"2026-12-25"
+"12759b9f67b548d4",
+"2026-12-29"
 ],
 "skills/books-authors": [
-"c4cae0b1c3a54808",
-"2026-12-25"
+"a75d3b6da170e8f3",
+"2026-12-29"
 ],
 "skills/botany": [
 "2e7b61dc1d29c99f",
@@ -14688,12 +14712,12 @@
 "2026-12-25"
 ],
 "skills/computer": [
-"913b4c71089c9589",
-"2026-12-25"
+"597e2d00e55d7a89",
+"2026-12-29"
 ],
 "skills/computer-basics": [
-"8b75c1cc0d09dd57",
-"2026-12-25"
+"3b1897fff2cc7e3d",
+"2026-12-29"
 ],
 "skills/computer-science-css": [
 "465f224211f06623",
@@ -14716,12 +14740,12 @@
 "2026-12-25"
 ],
 "skills/current-affairs": [
-"97b569d6fd508d70",
-"2026-12-25"
+"001616e71477d3ea",
+"2026-12-29"
 ],
 "skills/current-affairs-2026": [
-"8e89a18d705c838c",
-"2026-12-25"
+"0c8e3420473647d4",
+"2026-12-29"
 ],
 "skills/decision-making": [
 "a106d52944d554d4",
@@ -14732,72 +14756,72 @@
 "2026-12-25"
 ],
 "skills/economy": [
-"efc0342f43b901c9",
-"2026-12-25"
+"d86bb9ca582fd419",
+"2026-12-29"
 ],
 "skills/elections-law": [
 "efaaf8f71e389406",
 "2026-12-25"
 ],
 "skills/english": [
-"b5a84a610b96075c",
-"2026-12-25"
+"78a2ed3f5ad96411",
+"2026-12-29"
 ],
 "skills/english-grammar": [
-"14f1e2f860ec5ebe",
-"2026-12-25"
+"c02fec34173beb00",
+"2026-12-29"
 ],
 "skills/english-literature": [
 "63685be860964557",
 "2026-12-25"
 ],
 "skills/english-vocabulary": [
-"94af279606222a83",
-"2026-12-25"
+"86ef893ff06d5159",
+"2026-12-29"
 ],
 "skills/environment": [
-"e64b18134f2d00fe",
-"2026-12-25"
+"85299744e26a97ee",
+"2026-12-29"
 ],
 "skills/ethics": [
 "69784bfdd7b51a50",
 "2026-12-25"
 ],
 "skills/everyday-science": [
-"df258c68f6539d42",
-"2026-12-25"
+"1228b6686afbfb6c",
+"2026-12-29"
 ],
 "skills/food-sciences": [
-"98f733de0e2da892",
-"2026-12-25"
+"094112cd042343bd",
+"2026-12-29"
 ],
 "skills/gender-studies": [
 "cb97d5da762317b5",
 "2026-12-25"
 ],
 "skills/general-knowledge": [
-"0fb7756e7dcef599",
-"2026-12-25"
+"65f8c3252cdc992d",
+"2026-12-29"
 ],
 "skills/geography": [
-"8b5e5991c972f73f",
-"2026-12-25"
+"8e06e5d37c8941c0",
+"2026-12-29"
 ],
 "skills/geography-css": [
 "2ba9436ca6b30ebf",
 "2026-12-25"
 ],
 "skills/geography-pakistan": [
-"c9eb6f0aab7edcf9",
-"2026-12-25"
+"a6e1763b28e7343b",
+"2026-12-29"
 ],
 "skills/geology": [
 "742c1c693fdeea29",
 "2026-12-25"
 ],
 "skills/geometry": [
-"30e341fb339b697c",
-"2026-12-25"
+"c1413e36ab8f9618",
+"2026-12-29"
 ],
 "skills/governance": [
 "1fe3673c0f6a0ea7",
@@ -14808,20 +14832,20 @@
 "2026-12-29"
 ],
 "skills/information-security": [
-"8d8a047aa3138961",
-"2026-12-25"
+"89d5010bcec191ed",
+"2026-12-29"
 ],
 "skills/international-organizations": [
-"405147da66e68598",
-"2026-12-25"
+"d65b03d8177773fc",
+"2026-12-29"
 ],
 "skills/international-relations": [
 "8dded9c7a45cef99",
 "2026-12-25"
 ],
 "skills/islamic-studies": [
-"954eb17d8158bb2f",
-"2026-12-25"
+"adf2d16b1da97966",
+"2026-12-29"
 ],
 "skills/latest-it": [
 "491cf9c704a2075e",
@@ -14876,20 +14900,20 @@
 "2026-12-25"
 ],
 "skills/maths": [
-"1267436d2381b4b5",
-"2026-12-25"
+"8a8f2a54fca41bd5",
+"2026-12-29"
 ],
 "skills/mdcat": [
 "a337bae1e520b522",
 "2026-12-29"
 ],
 "skills/ms-office": [
-"d60ee9ae0fdc2103",
-"2026-12-25"
+"7f072a8ea5ece6f0",
+"2026-12-29"
 ],
 "skills/networking": [
-"14a843908e17d792",
-"2026-12-25"
+"97655913571bf129",
+"2026-12-29"
 ],
 "skills/office-procedure": [
 "c459cca926ace04f",
@@ -14900,8 +14924,8 @@
 "2026-12-25"
 ],
 "skills/pakistan-affairs": [
-"358dd214bda0369b",
-"2026-12-25"
+"896cba2ab046169a",
+"2026-12-29"
 ],
 "skills/pashto": [
 "d72f758be5443581",
@@ -14912,8 +14936,8 @@
 "2026-12-25"
 ],
 "skills/physical-sciences": [
-"2f08a8ceae3ed64d",
-"2026-12-25"
+"f3f10789f6dd2e47",
+"2026-12-29"
 ],
 "skills/physics": [
 "7742ca5ce764e7da",
@@ -14924,8 +14948,8 @@
 "2026-12-25"
 ],
 "skills/probability-statistics": [
-"d947b75ec3a8de7a",
-"2026-12-25"
+"c292317fad265c70",
+"2026-12-29"
 ],
 "skills/protocol": [
 "f056ac9f435a56ba",
@@ -14952,16 +14976,20 @@
 "2026-12-25"
 ],
 "skills/sequences": [
-"329594a079f3e4a9",
-"2026-12-25"
+"fe826e2c8e5463c5",
+"2026-12-29"
+],
+"skills/social-work": [
+"db9cab841f019dc5",
+"2026-12-29"
 ],
 "skills/sociology": [
-"8a34bfa62c6d6c68",
-"2026-12-25"
+"29fc0d39b554daa4",
+"2026-12-29"
 ],
 "skills/sports": [
-"762fc7ba534f3eea",
-"2026-12-25"
+"675b9b385bc3841f",
+"2026-12-29"
 ],
 "skills/statistics-css": [
 "d6ef038c322daf38",
@@ -14972,12 +15000,12 @@
 "2026-12-25"
 ],
 "skills/urdu": [
-"4d3fcc21d3006ca9",
-"2026-12-25"
+"4b5feef8fa39d602",
+"2026-12-29"
 ],
 "skills/world-history": [
-"57ae7af6d22a9910",
-"2026-12-25"
+"728e72df45707f33",
+"2026-12-29"
 ],
 "skills/zoology": [
 "a75bb97c2553c510",

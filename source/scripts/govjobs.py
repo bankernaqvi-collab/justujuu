@@ -84,7 +84,7 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
       summary='Fourteen cases: Deputy Director Statistics, Assistant Director Agriculture, accounts and audit officers, Stenographers, Assistants, Junior Clerks, Probation/Parole Officers, Civil Defence Officers, GIS Programmer and Network Administrator.',
       onsite=('ppsc-jobs-advt-14-2026.html', 'Full details, post by post, with practice for the tests'),
       prep=[('exams/ppsc-assistant-general-ability-2027.html', 'General ability mock (Assistant, Civil Defence Officer)'), ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock'),
-            ('exams/ppsc-accounts-officer-2027.html', 'Accounts and audit officer mock'), ('typing-test.html', 'Typing speed test')],
+            ('exams/ppsc-accounts-officer-2027.html', 'Accounts and audit officer mock'), ('exams/ppsc-probation-parole-officer-2027.html', 'Probation / Parole Officer mock'), ('typing-test.html', 'Typing speed test')],
       how='Apply on the PPSC portal with the case number followed by /2026.',
       test='Written MCQ papers of 100 marks in 90 minutes; skill tests for stenographers and clerks.',
       links=[('PPSC portal', 'https://www.ppsc.gop.pk/')]),

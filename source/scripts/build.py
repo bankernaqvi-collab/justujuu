@@ -1005,6 +1005,12 @@ if SCP:
     data.append({'name': SCP_NAME, 'scp': True, 'topics': st,
                  'notes_intro': 'Study notes for the Supreme Court of Pakistan jobs 2026 (through ETC-HEC). Read the notes, then test yourself on the practice MCQs.'})
     for t in SCP['topics']: NOTES[f'{SCP_NAME}|{t["name"]}'] = {'title': t['name'], 'html': t['notes']}
+# ---------- Social Work and Probation (Justujuu, 29 Dec 2026; text in social_work.py): PPSC Probation / Parole Officer and social welfare posts ----------
+import social_work as _SWK
+SWK_NAME = _SWK.SUBJECT
+data.append({'name': SWK_NAME, 'swk': True, 'topics': [{'name': t['name'], 'qs': t['qs'], 'notice': t['notice']} for t in _SWK.TOPICS],
+             'notes_intro': 'Notes for the Social Work part of PPSC’s Probation / Parole Officer test, and on the probation and parole laws of the Punjab.'})
+for t in _SWK.TOPICS: NOTES[f'{SWK_NAME}|{t["name"]}'] = {'title': t['name'], 'html': t['notes']}
 # ---------- HEC Law Admission Test (LAT): recalled 2026 questions, by part ----------
 LAT = json.load(open(sys.argv[10], encoding='utf-8')) if len(sys.argv) > 10 else None
 LAT_NAME = 'LAT Past Questions'
@@ -1090,6 +1096,7 @@ def SEC(sj, up):   # breadcrumb section and active nav tab for a subject
     if sj.get('polsci'): return (up + 'political-science.html', 'Political Science', 'css')
     if sj.get('epc'): return (up + 'english-precis-composition.html', 'English Precis and Composition', 'english')
     if sj.get('eth'): return (up + 'pms-ethics.html', 'Ethics (PMS)', 'pms')
+    if sj.get('swk'): return (up + 'job-tests.html', 'Other exams and job tests', 'jobs')
     if sj.get('ela'): return (up + 'elections-act-2017.html', 'Elections Act 2017', 'jobs')
     if sj.get('jud'): return (up + 'judicial.html', 'Judicial and legal exams', 'law')
     if sj.get('pmsu'): return (up + 'pms-urdu.html', 'Urdu (PMS)', 'pms')
@@ -1630,7 +1637,7 @@ REVIEWED = {
  'Gender Studies for CSS': '17 December 2026', 'Sociology for CSS': '18 December 2026', 'Anthropology for CSS': '18 December 2026',
  'Philosophy for CSS': '19 December 2026', 'English Literature for CSS': '19 December 2026', 'Law for CSS': '24 December 2026',
  'Mercantile Law for CSS': '24 December 2026', 'Muslim Law and Jurisprudence for CSS': '24 December 2026', 'Pre-Partition History': '9 December 2026',
- 'Elections Act 2017': '13 December 2026', 'Punjabi for CSS': '14 December 2026', 'Pashto for CSS': '15 December 2026', 'Urdu for PMS': '11 December 2026',
+ 'Elections Act 2017': '13 December 2026', 'Social Work and Probation': '29 December 2026', 'Punjabi for CSS': '14 December 2026', 'Pashto for CSS': '15 December 2026', 'Urdu for PMS': '11 December 2026',
  'LAT Past Questions': '13 December 2026', 'Business Administration for CSS': '24 December 2026', 'Geography for CSS': '24 December 2026', 'Accountancy and Auditing for CSS': '24 December 2026', 'Computer Science for CSS': '24 December 2026', 'Statistics for CSS': '24 December 2026', 'Town Planning and Urban Management for CSS': '24 December 2026', 'Agriculture and Forestry for CSS': '25 December 2026', 'Applied Mathematics for CSS': '25 December 2026', 'Botany for CSS': '25 December 2026', 'Geology for CSS': '25 December 2026', 'Pure Mathematics for CSS': '25 December 2026', 'Zoology for CSS': '25 December 2026', 'Criminology for CSS': '27 December 2026',
 }
 _CD_FILE = os.path.join(os.path.dirname(SRC_JSON), 'content_dates.json')
@@ -1684,9 +1691,9 @@ EXAMS = [
   'intro': 'PPSC has advertised 187 posts of Junior Patrol Officer (JPO), BS-11, for the Punjab Ring Road Authority (C&W Department). The written test is a General Ability paper on ten subjects, and all ten are covered on this site.',
   'facts': [('Advertisement', 'No. 13/2026, case 07-RK/2026'), ('Posts', '187: Open merit 150, Women 28, Minority 9'), ('Scale', 'BS-11, contract for 3 years (extendable)'),
             ('Qualification', 'Graduation from a recognised university'), ('Age', '22 to 25 years, no relaxation'), ('Domicile', 'Punjab'),
-            ('Written test', '100 MCQs, 100 marks, 90 minutes'), ('Last date to apply', '07 December 2026')],
+            ('Written test', '100 MCQs, 100 marks, 90 minutes'), ('Marking', '0.25 off for each wrong answer; 40% to pass (PPSC Important Instructions)'), ('Last date to apply', '07 December 2026')],
   'extra': '<h3>Physical standard</h3><ul><li>Height: 5 ft 7 in for men, 5 ft 2 in for women</li><li>Chest (men only): 33 × 34.5 inches</li><li>Eyesight: distant vision 6/9 in each eye, with or without glasses; near vision not less than J-1</li></ul><p>Posting: Lahore, Rawalpindi and other places as directed.</p>',
-  'full': 100, 'mins': 90,
+  'neg': 0.25, 'pass': 40, 'full': 100, 'mins': 90,
   'areas': [('General Knowledge', 10, every('General')),
             ('Pakistan Studies', 10, every('Pakistan Studies') + [(CA, t) for t in ('Political Issues', 'Economic Issues', 'Social Issues', 'Regional Disparities', 'Water Scarcity')]),
             ('Current Affairs', 10, [(CA, t) for t in docs(CA) if t not in ('Political Issues', 'Economic Issues', 'Social Issues', 'Regional Disparities', 'Water Scarcity')] + [(CA, 'Mixed Current Affairs')] + [(CA, t) for t in GK26_TOPICS.get(CA, [])]),
@@ -1705,9 +1712,9 @@ EXAMS = [
   'facts': [('Advertisement', 'No. 13/2026, case 18-RH/2026'), ('Posts', '17: Open merit 3, Women 11, Special persons 2, Minority 1'), ('Scale', 'BS-12, contract for 3 years'),
             ('Qualification', 'Intermediate (2nd division) with a 3-month MS Office diploma, or ICS (2nd division); English typing at 40 words per minute'),
             ('Age', '18 to 25 years, upper limit 30 for men and 33 for women with general relaxation'), ('Domicile', 'All Punjab basis'),
-            ('Written test', '100 MCQs, 100 marks, 90 minutes'), ('Last date to apply', '07 December 2026')],
+            ('Written test', '100 MCQs, 100 marks, 90 minutes'), ('Marking', '0.25 off for each wrong answer; 40% to pass (PPSC Important Instructions)'), ('Last date to apply', '07 December 2026')],
   'extra': '<p>Only candidates who pass the written test are called for the English typing test and proficiency test. This site covers the written test only.</p>',
-  'full': 100, 'mins': 90,
+  'neg': 0.25, 'pass': 40, 'full': 100, 'mins': 90,
   'areas': [('MS Word, Excel and PowerPoint', 40, [(CS, 'Data Processing; MS Word, MS Excel and MS PowerPoint')]),
             ('Computer basics', 25, [(CS, 'Basic Computer Studies'), (CS, 'Computer Hardware and Software Fundamentals')]),
             ('Internet, networking and email', 15, [(CS, 'Communication Technology: Networking, Email and Social Media'), (CS, 'Telecommunication: Telephone, Mobile, Satellite, GPS and Fibre Optics')]),
@@ -2500,25 +2507,25 @@ EXAMS.append(
 _JPO_A = {a[0]: a[2] for a in next(x for x in EXAMS if x['slug'] == 'ppsc-junior-patrol-officer-2026')['areas']}
 _JCO_A = {a[0]: a[2] for a in next(x for x in EXAMS if x['slug'] == 'ppsc-junior-computer-operator-ctd-2026')['areas']}
 PP14_NOTE = 'Islamic Studies is replaced by General Knowledge for non-Muslim candidates. The advertisement gives no marks for each subject, so the split above is our estimate.'
-PP14_SRC = 'PPSC Advertisement No. 14/2026, published 17 December 2026.'
+PP14_SRC = 'PPSC Advertisement No. 14/2026, published 17 December 2026; pass mark and negative marking from PPSC’s Important Instructions to Candidates (October 2026), as reported.'
 EXAMS += [
  {'slug': 'ppsc-assistant-general-ability-2027', 'short': 'PPSC Assistant / Civil Defence Officer', 'org': 'PPSC',
   'title': 'PPSC Assistant and Civil Defence Officer 2027: General Ability Test', 'badge': 'Applications open', 'closing': '01 January 2027',
   'intro': 'PPSC Advertisement 14/2026 sets the same General Ability test, 100 MCQs in 90 minutes on ten subjects, for three posts: Assistant (BS-16) at the Board of Revenue, Lahore; Assistant (BS-16) at the Deputy Commissioner Office, Multan; and Civil Defence Officer / Chief Staff Officer / Provincial Rescue Officer (BS-16), Civil Defence Punjab. All ten subjects are covered on this site.',
   'facts': [('Advertisement', 'No. 14/2026 (published 17 December 2026)'), ('Posts', 'Assistant, Board of Revenue (case 50-RJ/2026): 10 · Assistant, DC Office Multan (52-RJ/2026): 5 · Civil Defence Officer and allied posts (11-RB/2026): 7'),
             ('Written test', '100 MCQs, 100 marks, 90 minutes'), ('Subjects', 'General Knowledge, Pakistan Studies, Current Affairs, Islamic Studies, Geography, Basic Mathematics, English, Urdu, Everyday Science, Basic Computer Studies'),
-            ('After the test', 'Board of Revenue Assistants: English typing test on computer (25 words a minute) at a ratio of 1:20'), ('Last date to apply', '01 January 2027')],
+            ('After the test', 'Board of Revenue Assistants: English typing test on computer (25 words a minute) at a ratio of 1:20'), ('Marking', '0.25 off for each wrong answer; 40% to pass (PPSC Important Instructions)'), ('Last date to apply', '01 January 2027')],
   'source': PP14_SRC, 'extra': '<p><a class="btn ghost" href="../ppsc-jobs-advt-14-2026.html">All posts of Advertisement 14/2026</a> <a class="btn ghost" href="../typing-test.html">Typing speed test</a></p>',
-  'full': 100, 'mins': 90, 'areas': [(k, 10, v) for k, v in _JPO_A.items()], 'note': PP14_NOTE},
+  'neg': 0.25, 'pass': 40, 'full': 100, 'mins': 90, 'areas': [(k, 10, v) for k, v in _JPO_A.items()], 'note': PP14_NOTE},
  {'slug': 'ppsc-junior-clerk-2027', 'short': 'PPSC Junior Clerk (Rawalpindi, Multan, Murree)', 'org': 'PPSC',
   'title': 'PPSC Junior Clerk (BS-11) 2027: Rawalpindi, Multan and Murree', 'badge': 'Applications open', 'closing': '01 January 2027',
   'intro': 'PPSC Advertisement 14/2026 has 76 posts of Junior Clerk (BS-11) in the Deputy Commissioner Offices of Rawalpindi, Multan and Murree (Board of Revenue). The written test is 100 MCQs in 90 minutes: about 80 percent General Ability and about 20 percent MS Office and computer skills. Everything in it is covered on this site.',
   'facts': [('Advertisement', 'No. 14/2026 (published 17 December 2026)'), ('Posts', 'Rawalpindi (case 51-RJ/2026): 31 · Multan (55-RJ/2026): 28 · Murree (54-RJ/2026): 17; domicile of that district only'),
             ('Qualification', 'Intermediate (HSSC, second division); English typing at 25 words a minute; MS Office'), ('Age', '18 to 25 years (up to 30 for men and 33 for women with general relaxation)'),
             ('Written test', '100 MCQs, 100 marks, 90 minutes: General Ability about 80%, MS Office and computer skills about 20%'),
-            ('After the test', 'English typing and proficiency test on computer at a ratio of 1:20'), ('Last date to apply', '01 January 2027')],
+            ('After the test', 'English typing and proficiency test on computer at a ratio of 1:20'), ('Marking', '0.25 off for each wrong answer; 40% to pass (PPSC Important Instructions)'), ('Last date to apply', '01 January 2027')],
   'source': PP14_SRC, 'extra': '<p><a class="btn ghost" href="../ppsc-jobs-advt-14-2026.html">All posts of Advertisement 14/2026</a> <a class="btn ghost" href="../typing-test.html">Typing speed test</a></p>',
-  'full': 100, 'mins': 90,
+  'neg': 0.25, 'pass': 40, 'full': 100, 'mins': 90,
   'areas': [(k, 8 if k == 'General Knowledge' else 9, v) for k, v in _JPO_A.items() if k != 'Basic Computer Studies']
            + [('MS Office and computer skills: MS Word, Excel and PowerPoint', 12, _JCO_A['MS Word, Excel and PowerPoint']),
               ('MS Office and computer skills: computer basics and internet', 8, _JCO_A['Computer basics'] + _JCO_A['Internet, networking and email'])],
@@ -2528,12 +2535,31 @@ EXAMS += [
   'intro': 'PPSC Advertisement 14/2026 has 63 posts of Assistant Director Accounts / Budget and Accounts Officer / Accounts Officer / Audit Officer (BS-17) in the Specialized Healthcare and Medical Education Department. The written test is 100 MCQs in 90 minutes, all on audit, accounts and finance, covered by the Accounting, Auditing and Public Finance section of this site.',
   'facts': [('Advertisement', 'No. 14/2026, case 40-RD/2026 (published 17 December 2026)'), ('Posts', '63: open merit 60, minority 3; contract for 3 years (extendable)'),
             ('Qualification', 'M.Com, B.Com (Hons), or sixteen years of education in Commerce, Finance or Accounting'), ('Age', '21 to 30 years (up to 35 for men and 38 for women with general relaxation)'), ('Domicile', 'Punjab'),
-            ('Written test', '100 MCQs, 100 marks, 90 minutes: questions on audit, accounts and finance'), ('Last date to apply', '01 January 2027')],
+            ('Written test', '100 MCQs, 100 marks, 90 minutes: questions on audit, accounts and finance'), ('Marking', '0.25 off for each wrong answer; 40% to pass (PPSC Important Instructions)'), ('Last date to apply', '01 January 2027')],
   'source': PP14_SRC, 'extra': '<p><a class="btn ghost" href="../ppsc-jobs-advt-14-2026.html">All posts of Advertisement 14/2026</a></p>',
-  'full': 100, 'mins': 90, 'areas': [(t, w, [(ACC, t)]) for t, w in zip(acc_t, [12, 6, 6, 9, 9, 6, 8, 6, 8, 8, 9, 6, 4, 3])],
+  'neg': 0.25, 'pass': 40, 'full': 100, 'mins': 90, 'areas': [(t, w, [(ACC, t)]) for t, w in zip(acc_t, [12, 6, 6, 9, 9, 6, 8, 6, 8, 8, 9, 6, 4, 3])],
   'note': 'The advertisement says only "questions relating to audit, accounts and finance"; the split across topics is our practice guide.'},
 ]
 assert sum(a[1] for x in EXAMS[-3:] for a in x['areas']) == 300
+if SOC:   # Probation / Parole Officer (73 posts): 30 Social Work, 30 Sociology, 40 General Ability, as the advertisement gives it
+    _SOW = [3, 3, 2, 3, 3, 2, 2, 2, 3, 3, 2, 2]
+    assert len(SOC['topics']) == len(_SOW) and sum(_SOW) == 30
+    _SG = [('Sociology: the individual, culture and society', (0, 1, 2)), ('Sociology: stratification, control and change', (3, 4, 5, 6)), ('Sociology: community, institutions and problems of Pakistan', (7, 8, 9)), ('Sociology: thinkers and research methods', (10, 11))]
+    EXAMS.append(
+     {'slug': 'ppsc-probation-parole-officer-2027', 'short': 'PPSC Probation / Parole Officer', 'org': 'PPSC',
+      'title': 'PPSC Probation / Parole Officer (BS-17) 2027', 'badge': 'Applications open', 'closing': '01 January 2027',
+      'intro': 'PPSC Advertisement 14/2026 has 73 posts of Probation / Parole Officer (BS-17) in the Punjab Probation and Parole Service, Home Department. The written test has three parts: Social Work or Social Welfare 30%, Sociology or Rural Sociology 30%, and General Ability 40%. This mock follows that split, and notes for all three parts are free on this site.',
+      'facts': [('Advertisement', 'No. 14/2026, case 10-RB/2026 (published 17 December 2026)'), ('Posts', '73: open merit 57, women 10, minority 4, special persons 2; contract for 3 years'),
+                ('Qualification', 'Master’s in Social Work, Social Welfare, Sociology or Rural Sociology'), ('Age', '23 to 30 years (up to 35 for men and 38 for women with general relaxation)'), ('Domicile', 'Punjab'),
+                ('Written test', '100 MCQs: Social Work / Social Welfare 30%, Sociology / Rural Sociology 30%, General Ability 40%'), ('Marking', '0.25 off for each wrong answer; 40% to pass (PPSC Important Instructions)'), ('Last date to apply', '01 January 2027')],
+      'source': PP14_SRC,
+      'extra': '<h3>How to prepare for each part</h3><ul><li><b>Social Work, 30 marks:</b> <a href="../mcqs/social-work-and-probation.html">Social Work notes and MCQs</a>. If your degree is in sociology, begin here.</li><li><b>Sociology, 30 marks:</b> <a href="../sociology-css.html">Sociology notes and MCQs</a>. They are written for the CSS paper, so they go a little deeper than you need. If your degree is in social work, begin here.</li><li><b>General Ability, 40 marks:</b> the largest part, and the one most candidates neglect. Practise it alone with the <a href="ppsc-assistant-general-ability-2027.html">General Ability mock</a>.</li></ul><p>For the interview, also read the <a href="../' + (TOPIC[(SWK_NAME, _SWK.T_PP)][1].get('npath') or TOPIC[(SWK_NAME, _SWK.T_PP)][1]['path']) + '">probation and parole laws of the Punjab</a>, with the community service rule added in 2025.</p><p><a class="btn ghost" href="../ppsc-jobs-advt-14-2026.html">All posts of Advertisement 14/2026</a></p>',
+      'neg': 0.25, 'pass': 40, 'full': 100, 'mins': 90,
+      'areas': [('Social Work and Social Welfare', 30, [(SWK_NAME, _SWK.T_SW)], [])]
+               + [(n, sum(_SOW[i] for i in ii), [('Sociology for CSS', SOC['topics'][i]['name']) for i in ii], []) for n, ii in _SG]
+               + [('General Ability: ' + k, 4, v, BL.AREA_LABELS['ppsc-junior-patrol-officer-2026'][k if k != 'Basic Computer Studies' else 'Basic Computer']) for k, v in _JPO_A.items()],
+      'note': 'The 30/30/40 split is from the advertisement; the split inside each part is our estimate. The advertisement does not give the time for this paper, so we use PPSC’s usual 90 minutes. Islamic Studies is replaced by General Knowledge for non-Muslim candidates.'})
+    assert sum(a[1] for a in EXAMS[-1]['areas']) == 100
 # ---------- AJK Elementary and Secondary Education, NTS screening test (owner's syllabus PDF, 25 Dec 2026) ----------
 # Department's "Syllabus for the Screening Test (NTS)": 100 marks per post, weights per head; NTS gives no number of questions or time:
 # one MCQ per mark and one minute per MCQ (our assumption); pass 50% (advertisement). Heads with no material on the site yet
@@ -2899,7 +2925,7 @@ UPCOMING = [
   'links': [('hec-tests.html#etc2027', 'ETC test calendar 2027'), ('skills.html', 'Practise English, maths and reasoning')]},
  {'org': 'PPSC', 'title': 'PPSC Advertisement 14/2026: 266 posts', 'sub': 'Junior Clerks (Rawalpindi, Multan, Murree), Probation Officers, Accounts and Audit Officers, Assistants, Civil Defence Officers and more · mock tests ready', 'new': True,
   'phases': [('2027-01-01', 'Last date to apply: Friday 1 January 2027 (online on ppsc.gop.pk)'), ('2027-06-30', 'PPSC tests: schedules on ppsc.gop.pk')],
-  'links': [('ppsc-jobs-advt-14-2026.html', 'All posts and how to apply'), ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock'), ('exams/ppsc-assistant-general-ability-2027.html', 'General Ability mock'), ('exams/ppsc-accounts-officer-2027.html', 'Accounts Officer mock')]},
+  'links': [('ppsc-jobs-advt-14-2026.html', 'All posts and how to apply'), ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock'), ('exams/ppsc-assistant-general-ability-2027.html', 'General Ability mock'), ('exams/ppsc-accounts-officer-2027.html', 'Accounts Officer mock'), ('exams/ppsc-probation-parole-officer-2027.html', 'Probation Officer mock')]},
  {'org': 'Punjab CNF', 'title': 'Punjab Counter Narcotics Force: 54 posts', 'sub': 'Sub-Inspector (IT/AI), Assistant Director (Legal), Deputy Director (IT/AI), Lady Constable, Junior Computer Operator, Driver, Cook and more · practice tests ready', 'new': True,
   'phases': [('2027-01-02', 'Last date to apply: 2 January 2027 for support staff (officer posts until 3 January), by post or by hand at CNF headquarters, Lahore'), ('2027-01-03', 'Last date to apply: 3 January 2027 for officer posts (support staff closed on 2 January)'), ('2027-04-30', 'Tests and interviews in Lahore: schedule on punjabcnf.gop.pk')],
   'links': [('punjab-cnf-jobs-2027.html', 'All posts and how to apply'), ('exams/punjab-cnf-general-part-2027.html', 'General part practice'), ('exams/punjab-cnf-assistant-director-legal-2027.html', 'AD Legal law practice')]},
@@ -5722,9 +5748,9 @@ _PB, _PH = 'Board of Revenue, Punjab', 'Home Department, Punjab'
 PP14_POSTS = [
  (210, '61-RG/2026', 'Crop Reporting Service, Agriculture Department', 'Deputy Director (Statistics)', 18, 6, [('Open merit', 6)], (30, 45), '5 years', 'Punjab',
   'PhD in Statistics, Mathematics or Economics; or MPhil/MS (second division) in one of them with three years’ experience (after the degree) of crop-cut data and agricultural statistics through sample surveys in BS-17 or equivalent',
-  '100 MCQs, 90 minutes: questions on the qualification (16 years’ education)', 'soon'),
+  '100 MCQs, 90 minutes: questions on the qualification (16 years’ education)', 'stat'),
  (211, '62-RG/2026', 'Pest Warning and Quality Control of Pesticides, Agriculture Department', 'Assistant Director Agriculture (Plant Protection)', 17, 10, [('Open merit', 9), ('Minority', 1)], (21, 30), '5 years', 'Punjab',
-  'B.Sc. (Hons) Agriculture, second division, in Agricultural Entomology or Plant Pathology', '100 MCQs, 90 minutes: questions on the qualification (16 years’ education)', 'soon'),
+  'B.Sc. (Hons) Agriculture, second division, in Agricultural Entomology or Plant Pathology', '100 MCQs, 90 minutes: questions on the qualification (16 years’ education)', 'agri'),
  (212, '40-RD/2026', 'Specialized Healthcare and Medical Education Department', 'Assistant Director Accounts / Budget and Accounts Officer / Accounts Officer / Audit Officer', 17, 63, [('Open merit', 60), ('Minority', 3)], (21, 30), '3 years (extendable)', 'Punjab',
   'M.Com, B.Com (Hons), or sixteen years of education in Commerce, Finance or Accounting', '100 MCQs, 90 minutes: audit, accounts and finance', 'acc'),
  (213, '49-RJ/2026', _PB + ' (Lahore)', 'Stenographer', 15, 5, [('Open merit', 5)], (18, 30), '5 years', 'Punjab',
@@ -5740,67 +5766,23 @@ PP14_POSTS = [
  (218, '55-RJ/2026', 'Deputy Commissioner Office, Multan (Board of Revenue)', 'Junior Clerk', 11, 28, [('Open merit', 9), ('Women', 15), ('Minority', 1), ('Special persons', 3)], (18, 25), '3 years', 'District Multan only',
   'Intermediate (HSSC, second division); typing 25 words a minute; proficient in MS Office', '100 MCQs, 90 minutes: General Ability about 80%, MS Office and computer about 20%; then typing and proficiency test at 1:20', 'jc'),
  (219, '10-RB/2026', 'Punjab Probation and Parole Service, ' + _PH, 'Probation / Parole Officer', 17, 73, [('Open merit', 57), ('Women', 10), ('Minority', 4), ('Special persons', 2)], (23, 30), '3 years', 'Punjab',
-  'Master’s in Social Work, Social Welfare, Sociology or Rural Sociology', '100 MCQs: Social Work / Social Welfare 30%, Sociology / Rural Sociology 30%, General Ability 40%', 'soon'),
+  'Master’s in Social Work, Social Welfare, Sociology or Rural Sociology', '100 MCQs: Social Work / Social Welfare 30%, Sociology / Rural Sociology 30%, General Ability 40%', 'prob'),
  (220, '11-RB/2026', 'Civil Defence Punjab, ' + _PH, 'Civil Defence Officer / Chief Staff Officer / Provincial Rescue Officer', 16, 7, [('Open merit', 6), ('Minority', 1)], (21, 28), '3 years', 'Punjab',
   'Graduate (at least second division)', '100 MCQs, 90 minutes: General Ability (ten subjects)', 'ga'),
  (221, '54-RJ/2026', 'Deputy Commissioner Office, Murree (Board of Revenue)', 'Junior Clerk', 11, 17, [('Open merit', 9), ('Women', 3), ('Minority', 1), ('Special persons', 1), ('Children of BOR employees', 3)], (18, 25), '3 years (likely to be extended)', 'District Murree only',
   'Intermediate (HSSC, second division); typing 25 words a minute; proficient in MS Office', '100 MCQs, 90 minutes: General Ability about 80%, MS Office and computer about 20%; then typing and proficiency test at 1:20', 'jc'),
  (222, '08-RK/2026', 'Forestry and Wildlife Department (GIS Lab, Lahore)', 'GIS Programmer', 17, 1, [('Open merit', 1)], (21, 30), '5 years', 'Punjab',
-  'Master’s (second division) in GIS, Remote Sensing and GIS, or Geo-Informatics, with one year’s experience in GIS programming, ArcGIS/open-source server applications and HTML, JavaScript, PHP', '100 MCQs, 90 minutes: questions on GIS, remote sensing and geo-informatics', 'soon'),
+  'Master’s (second division) in GIS, Remote Sensing and GIS, or Geo-Informatics, with one year’s experience in GIS programming, ArcGIS/open-source server applications and HTML, JavaScript, PHP', '100 MCQs, 90 minutes: questions on GIS, remote sensing and geo-informatics', 'gis'),
  (223, '09-RK/2026', 'Forestry and Wildlife Department (GIS Lab, Lahore)', 'Network Administrator', 16, 1, [('Open merit', 1)], (23, 30), '5 years', 'Punjab',
-  'Master’s (second division) in Information Technology or Computer Science, with one year’s experience in computer networking or data-centre handling', '100 MCQs, 90 minutes: questions on IT and computer science (16 years’ education)', 'soon'),
+  'Master’s (second division) in Information Technology or Computer Science, with one year’s experience in computer networking or data-centre handling', '100 MCQs, 90 minutes: questions on IT and computer science (16 years’ education)', 'net'),
 ]
 for _p in PP14_POSTS: assert sum(n for _, n in _p[6]) == _p[5], _p[:4]
 PP14_TOTAL = sum(p[5] for p in PP14_POSTS)
 assert PP14_TOTAL == 266 and len(PP14_POSTS) == 14, PP14_TOTAL
-PP14_PREP = {'ga': ('exams/ppsc-assistant-general-ability-2027.html', 'General Ability mock test'),
-             'jc': ('exams/ppsc-junior-clerk-2027.html', 'Junior Clerk mock test'),
-             'acc': ('exams/ppsc-accounts-officer-2027.html', 'Accounts / Audit Officer mock test')}
-def _pp14_prep(k, short=False):
-    if k in PP14_PREP:
-        h, l = PP14_PREP[k]
-        return f'<a class="prepok" href="{h}">✓ {e(l)}</a>'
-    if k == 'type':
-        return '<a class="prepok" href="typing-test.html">✓ Typing speed test</a>' + ('' if short else ' <span class="prepsoon">Shorthand practice: will be developed soon</span>')
-    return '<span class="prepsoon">Preparation: will be developed soon</span>'
-_pp14_rows = [[str(n), f'<b>{e(t)}</b><br><span class="note">{e(d)}</span>', f'BS-{b}', str(c), e(dom), _pp14_prep(k, True)] for n, cs, d, t, b, c, q, a, ct, dom, ql, ts, k in PP14_POSTS]
-_pp14_det = ''.join(
-    f'<details id="post-{n}"><summary><b>{n}. {e(t)}</b> · BS-{b} · {c} post{"s" if c > 1 else ""}</summary><ul>'
-    f'<li><b>Department:</b> {e(d)}</li><li><b>Case:</b> {e(cs)}</li><li><b>Seats:</b> {e(", ".join(f"{l} {x}" for l, x in q))}</li>'
-    f'<li><b>Qualification:</b> {e(ql)}</li><li><b>Age:</b> {lo} to {hi} years (up to {hi + 5} for men and {hi + 8} for women with general relaxation)</li>'
-    f'<li><b>Domicile:</b> {e(dom)}</li><li><b>Contract:</b> {e(ct)}</li><li><b>Test:</b> {e(ts)}</li>'
-    f'<li><b>Prepare on Justujuu:</b> {_pp14_prep(k)}' + (' <span class="note">Meanwhile, practise the General Ability part (40%) with the <a href="exams/ppsc-assistant-general-ability-2027.html">General Ability mock</a>.</span>' if n == 219 else '') + '</li></ul></details>'
-    for n, cs, d, t, b, c, q, (lo, hi), ct, dom, ql, ts, k in PP14_POSTS)
-pp14_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › PPSC Advertisement 14/2026</p>
-<h1>PPSC Jobs 2026: Advertisement No. 14/2026 ({PP14_TOTAL} Posts, Last Date 1 January 2027)</h1><p>The Punjab Public Service Commission has advertised {PP14_TOTAL} posts under 14 serials (210 to 223): Junior Clerks for Rawalpindi, Multan and Murree, Probation and Parole Officers, Accounts and Audit Officers for the Specialized Healthcare Department, Assistants, Stenographers, Civil Defence Officers and specialist posts in Agriculture and Forestry. All are on contract. Apply online on ppsc.gop.pk by <b>1 January 2027</b>.</p>
-<div class="btns"><a class="btn red" href="https://www.ppsc.gop.pk" target="_blank" rel="noopener">Apply on ppsc.gop.pk</a><a class="btn ghost" href="#prep">Prepare for your test</a><a class="btn ghost" href="#posts">All posts</a></div></div></section>
-<section class="band" id="prep"><div class="wrap" style="max-width:1000px"><h2>Prepare for your test</h2>
-<div class="prepgrid">
-<a class="prepcard" href="exams/ppsc-junior-clerk-2027.html"><b>Junior Clerk mock test</b><span>Rawalpindi, Multan and Murree (76 posts): General Ability 80% + MS Office 20%, 100 MCQs in 90 minutes</span><em>Start the mock ›</em></a>
-<a class="prepcard" href="exams/ppsc-assistant-general-ability-2027.html"><b>General Ability mock test</b><span>Assistant (Board of Revenue; DC Office Multan) and Civil Defence Officer: ten subjects, 100 MCQs in 90 minutes</span><em>Start the mock ›</em></a>
-<a class="prepcard" href="exams/ppsc-accounts-officer-2027.html"><b>Accounts / Audit Officer mock test</b><span>Assistant Director Accounts, Accounts Officer, Audit Officer (63 posts): audit, accounts and finance</span><em>Start the mock ›</em></a>
-<a class="prepcard" href="typing-test.html"><b>Typing speed test</b><span>For Stenographers, Assistants and Junior Clerks: the typing test comes after the written test</span><em>Test your speed ›</em></a>
-</div>
-<div class="soonbox" style="margin-top:18px"><b>📢 Will be developed soon on Justujuu</b><p>Preparation for Deputy Director (Statistics), Assistant Director Agriculture (Plant Protection), Probation / Parole Officer, GIS Programmer, Network Administrator, and shorthand practice for Stenographers. Follow our <a href="{WA}" target="_blank" rel="noopener">WhatsApp channel</a> to hear first.</p></div>
-<h2 id="posts" style="margin-top:26px">Posts at a glance</h2>
-{tbl(["Sr.", "Post and department", "Scale", "Posts", "Domicile", "Prepare on Justujuu"], _pp14_rows + [["", "<b>Total</b>", "", f"<b>{PP14_TOTAL}</b>", "", ""]])}
-<h2 style="margin-top:26px">Post by post: qualification, seats, age and test</h2><p class="note">Tap a post to see the details.</p>
-{_pp14_det}
-<h2 style="margin-top:26px">How to apply and main conditions</h2><ul>
-<li>Apply online on <a href="https://www.ppsc.gop.pk" target="_blank" rel="noopener">www.ppsc.gop.pk</a> by <b>1 January 2027</b>. Read PPSC’s “Important Instructions” on fees, tests and interviews first.</li>
-<li>Pay the fee online only: ATM, mobile or internet banking, over the counter at a 1Link member bank, JazzCash, Easypaisa, UPaisa or a micro-finance bank.</li>
-<li>Test schedules and any syllabus are issued only on PPSC’s website; check it often.</li>
-<li>Government servants need a Departmental Permission Certificate or NOC issued on or before the closing date (or proof of having applied by then).</li>
-<li>Bring marks obtained / total marks or percentage certificates of all degrees to the interview: CGPA is not accepted. A claimed equivalent qualification needs an HEC or departmental equivalence certificate.</li>
-<li>Private-sector experience counts only from a firm registered with SECP, the Registrar of Firms or another regulator.</li>
-<li>Shorthand, typing and proficiency tests are held only in Lahore.</li>
-<li>Board of Revenue Junior Clerk posts (Rawalpindi, Murree) include seats reserved for children of serving or retired BOR employees in BS-1 to 5, Junior Clerks and Patwaris; unfilled reserved seats go to open merit.</li>
-<li>Federal government employees get no age concession for their federal service.</li></ul>
-<p class="notice">From PPSC Advertisement No. 14/2026, published in newspapers on 17 December 2026 (Secretary, PPSC, LDA Plaza, Egerton Road, Lahore; UAN 042-111-988-722). Always confirm on <a href="https://www.ppsc.gop.pk" target="_blank" rel="noopener">ppsc.gop.pk</a> before you apply.</p>
-</div></section>
-{wa_band()}{yt_band()}"""
+import ppsc14_page as _P14
 write('ppsc-jobs-advt-14-2026.html', page('ppsc-jobs-advt-14-2026.html', f'PPSC Jobs Advertisement 14/2026: {PP14_TOTAL} Posts, Last Date 1 January 2027 | Justujuu',
-      f'PPSC Advertisement No. 14/2026: {PP14_TOTAL} posts including Junior Clerk (Rawalpindi, Multan, Murree), Probation Officer, Accounts and Audit Officer, Assistant, Stenographer and Civil Defence Officer; qualification, age, seats, test syllabus and mock tests. Last date 1 January 2027.', pp14_body, 'exams'))
+      f'PPSC Advertisement No. 14/2026: {PP14_TOTAL} posts including Junior Clerk (Rawalpindi, Multan, Murree), Probation Officer, Accounts and Audit Officer, Assistant, Stenographer and Civil Defence Officer. Check which posts you can apply for, documents, fee, test pattern, marking and free mock tests.',
+      _P14.body(e, tbl, set(TOPIC[k][1]['path'] for k in TOPIC), PP14_POSTS, PP14_TOTAL, WA, wa_band(), yt_band(), {k: [(TOPIC[t][1]['name'], TOPIC[t][1]['path']) for t in v] for k, v in _JPO_A.items()}), 'exams'))
 
 # ---------- Punjab CNF vacancies (owner's screenshots, 23 Dec 2026): 3 officer posts (English advertisement, last date 3 Jan 2027)
 # and 6 support posts (Urdu advertisement, last date 2 Jan 2027); 54 posts. Ages from the advertisements: (min, max, relaxation for men, for women).
