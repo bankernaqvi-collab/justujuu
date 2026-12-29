@@ -4,7 +4,7 @@ their basic details. Create a job section.").
 One BATCH per file the owner sends (his research reports, e.g. "Pakistan Government Jobs 29 Dec 2026.docx", kept git-ignored in
 source/inputs/govjobs/). Each job is written here in our own words from that file. Rules:
 - only official links (gov.pk / gob.pk / gop.pk / edu.pk / org.pk testing services, NJP, the commission's portal); never the
-  third-party job or preparation sites the reports cite;
+  third-party job or preparation sites the reports cite; a bank owned by a government: its own site (bok.com.pk);
 - `confirm: True` for items the report itself marks as not confirmed or taken from secondary listings (shown apart, excluded
   from no total, with a "check the official notice" label);
 - `onsite` = the job already has a page on our preparation side (PPSC, BPSC, ECP ...): the board says so and links it;
@@ -359,6 +359,24 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
       region='AJK', close='2027-01-05', confirm=True,
       summary='Reported posts: Agriculture Officer BS-17 (8; BSc/MSc (Hons) Agriculture; 18–40), Veterinary Officer BS-17 (1; DVM and council registration; 18–40), Psychologist BS-17 (1; MS/MPhil Clinical Psychology; 21–40) and Lady Manager BS-16 (1; women 18–40; home economics, fine arts or textile design bachelor’s).',
       links=[('AJKPSC website', 'https://www.ajkpsc.gov.pk/')]),
+]},
+
+ # ---- owner's screenshot of the Bank of Khyber advertisement, 29 Dec 2026, afternoon (dates and conditions agree with other listings) ----
+ {'date': '2026-12-29', 'jobs': [
+ dict(id='bank-of-khyber-batch-trainee-officers', title='Batch Trainee Officers (BTOs), Bank of Khyber', org='Bank of Khyber',
+      region='Khyber Pakhtunkhwa', close='2027-01-10',
+      summary='Training programme for fresh graduates, with posting in Khyber Pakhtunkhwa, Islamabad, Karachi, Lahore and other cities. Applications opened on 27 December 2026. The advertisement does not give the number of seats or the pay.',
+      tables=[('Eligibility', ['Requirement', 'Detail'], [
+          ['Education', '16 years of education with at least 60% marks or an equivalent CGPA, from a university or college recognised by the HEC. Commerce, business, economics, computer science and IT are preferred; other subjects relevant to banking are accepted.'],
+          ['Age, men', 'Not more than 26 years on the closing date.'],
+          ['Age, women', 'Not more than 29 years on the closing date.'],
+          ['Degree', 'It must be complete, with the final transcript or degree in original at the final interview. A foreign degree needs an HEC equivalence certificate at the interview.']])],
+      notes='Verify your CNIC first: without it ETEA’s website does not let you apply. Do not give a ported or converted mobile number: ETEA sends its messages by SMS. Passing the test is not the end: the bank then checks your eligibility and can disqualify you at any stage. The bank encourages women and persons with disabilities to apply.',
+      how='Create a profile on ETEA’s website, print the E-Sahulat token and have your CNIC verified at a NADRA E-Sahulat franchise. Then apply online, print the deposit slip and pay the fee through 1Link. Keep your stamped copy of the slip. Download your roll number slip from ETEA’s website when the SMS comes; no letter is posted.',
+      test='ETEA screening test. The date, time and place will be on the roll number slip. The advertisement does not give a syllabus.',
+      fee='Non-refundable. The advertisement does not give the amount.',
+      prep=[('exams/ppsc-assistant-general-ability-2027.html', 'General ability mock (general practice)'), ('economics-css.html', 'Economics: money and banking')],
+      links=[('Apply: ETEA', 'https://www.etea.edu.pk/'), ('Bank of Khyber', 'https://www.bok.com.pk/')]),
 ]}]
 
 REGIONS = ['Federal', 'Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan', 'Islamabad', 'AJK', 'Gilgit-Baltistan']
@@ -380,7 +398,7 @@ def check():
         assert j['region'] in REGIONS, j['id']
         assert re.match(r'\d{4}-\d\d-\d\d(T\d\d:\d\d)?$', j['close']), j['id']
         for _, url in j.get('links', []):
-            assert re.match(r'https://([a-z0-9-]+\.)*(gov\.pk|gob\.pk|gop\.pk|edu\.pk|nts\.org\.pk|njp\.gov\.pk)(/|$)', url), (j['id'], url)
+            assert re.match(r'https://([a-z0-9-]+\.)*(gov\.pk|gob\.pk|gop\.pk|edu\.pk|nts\.org\.pk|njp\.gov\.pk|bok\.com\.pk)(/|$)', url), (j['id'], url)
         for h, cols, rows in j.get('tables', []):
             for r in rows: assert len(r) == len(cols), (j['id'], h, r)
         # seats in a table with a Seats column must add up to the job's seats (when the job's tables cover every post)
