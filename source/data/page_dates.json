@@ -700,11 +700,11 @@
 "2026-12-25"
 ],
 "exam-calendar": [
-"dbbc81acbd1d6dbb",
+"b4c4a8d0f5eaeccd",
 "2026-12-29"
 ],
 "exams": [
-"edd9aeb7dda77b87",
+"b4e117f6a0b3e0b4",
 "2026-12-29"
 ],
 "exams/ajk-ese-computer-assistant-2026": [
@@ -966,6 +966,14 @@
 "exams/kppsc-asi-traffic-warden-2027": [
 "3f3f7afb2a6c793f",
 "2026-12-25"
+],
+"exams/mdcat-mock-test": [
+"1638f41bcb971d98",
+"2026-12-29"
+],
+"exams/mdcat-nums-mock-test": [
+"8672fc3d688fa573",
+"2026-12-29"
 ],
 "exams/ppsc-accounts-officer-2027": [
 "a9f31b6517ae9c18",
@@ -1340,7 +1348,7 @@
 "2026-12-27"
 ],
 "index": [
-"34b50d88ccc6170f",
+"3abe4635bc63488e",
 "2026-12-29"
 ],
 "international-events": [
@@ -1468,7 +1476,7 @@
 "2026-12-27"
 ],
 "mcqs": [
-"5a8b1fc2816081b1",
+"6e14a4dede6f4bcd",
 "2026-12-29"
 ],
 "mcqs/accountancy-and-auditing-for-css": [
@@ -6935,6 +6943,530 @@
 "0c0427463eb4d1c8",
 "2026-12-25"
 ],
+"mcqs/mdcat-biology": [
+"51a6ab21e5c646b9",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/acellular-life-viruses-and-aids": [
+"c033d04e17b565d2",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/acellular-life-viruses-and-aids-notes": [
+"f105584722e58ecb",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/bioenergetics-cellular-respiration": [
+"670d2e298f2f56b3",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/bioenergetics-cellular-respiration-notes": [
+"0ff8196ea61ff3e5",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/biological-molecules": [
+"f990f36ca5545209",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/biological-molecules-notes": [
+"5adf32f2fae97b08",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/biotechnology-and-health-care": [
+"d5ed761d22b74f02",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/biotechnology-and-health-care-notes": [
+"1d0af0ba31613863",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/cell-structure-and-function": [
+"215312f510a36a92",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/cell-structure-and-function-notes": [
+"deb12aadc0e6147e",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/circulation": [
+"4f160ccc56d1fdad",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/circulation-notes": [
+"a8db9934d51a650b",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/coordination-receptors-neurons-and-brain": [
+"b605742cae654aea",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/coordination-receptors-neurons-and-brain-notes": [
+"a1c7876dc554fc30",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/digestion": [
+"90702ef531e842c5",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/digestion-notes": [
+"290e2aa8e32fa3b4",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/enzymes": [
+"f208b996469180a2",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/enzymes-notes": [
+"40cd410f35fe66bd",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/evolution": [
+"65b0560f2f6804b9",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/evolution-notes": [
+"e6e2da350ca78388",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/homeostasis-kidney-excretion-temperature": [
+"142f76a776839735",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/homeostasis-kidney-excretion-temperature-notes": [
+"0f3bd50177611e8f",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/immunity-specific-defence": [
+"1dc8fc3497da50ca",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/immunity-specific-defence-notes": [
+"28bd257647aab5d9",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/inheritance": [
+"2e7e446623672e37",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/inheritance-notes": [
+"96ffc0d0010ba28f",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/reproduction": [
+"7e6ffbdc387ef87a",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/reproduction-notes": [
+"131e4de7e74a464a",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/respiration-gas-exchange": [
+"480ab3ea98e92af5",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/respiration-gas-exchange-notes": [
+"fccbba767021792d",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/support-and-movement": [
+"13c2c000ca0033e9",
+"2026-12-29"
+],
+"mcqs/mdcat-biology/support-and-movement-notes": [
+"59e73bf2744557af",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry": [
+"54484446cc247bfb",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/alcohols-and-phenols": [
+"3f9b965cf8240461",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/alcohols-and-phenols-notes": [
+"64b02dd03d8227c3",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/aldehydes-and-ketones": [
+"fbd514014f7c005a",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/aldehydes-and-ketones-notes": [
+"6b1a76f976540634",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/alkyl-halides": [
+"0cce486feaa1f899",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/alkyl-halides-notes": [
+"e709244b28a823fc",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/atomic-structure": [
+"fda230738c219c2e",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/atomic-structure-notes": [
+"87f5ae94670bae3e",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/carboxylic-acids": [
+"a2295e675b3ec1f2",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/carboxylic-acids-notes": [
+"57ec18cb48847a7f",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/chemical-bonding": [
+"7eff232d439aa3c0",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/chemical-bonding-notes": [
+"49e08ef829265e5d",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/chemical-equilibrium": [
+"9cd830e1fdcd222d",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/chemical-equilibrium-notes": [
+"3c10c5f3c336f962",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/electrochemistry": [
+"2605240cf6d3e27f",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/electrochemistry-notes": [
+"b2b3615e12ba90a1",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/fundamental-concepts-moles-and-yield": [
+"9509fd9225eba99d",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/fundamental-concepts-moles-and-yield-notes": [
+"76cd11cc2e7e83f1",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/fundamental-principles-of-organic-chemistry": [
+"47320e8057be8504",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/fundamental-principles-of-organic-chemistry-notes": [
+"1d63ad34ad69381f",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/gases": [
+"a85cdd0501175718",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/gases-notes": [
+"d3e31a9822c2d612",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/hydrocarbons": [
+"2dff73b67767a3bc",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/hydrocarbons-notes": [
+"3ab89d5c433e5240",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/industrial-chemistry-adhesives-dyes-polymers": [
+"acce393ee3ee080f",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/industrial-chemistry-adhesives-dyes-polymers-notes": [
+"cb23ae594cd2f2bc",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/liquids": [
+"d6989150f6ab22fb",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/liquids-notes": [
+"f876cb429dd1513f",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/macromolecules-proteins-and-enzymes": [
+"6c67d647908510cc",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/macromolecules-proteins-and-enzymes-notes": [
+"0e85045b46df8661",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/reaction-kinetics": [
+"f35b3d486961a862",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/reaction-kinetics-notes": [
+"2bd9058db322fd03",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/s-and-p-block-elements": [
+"09e8855e54241c8c",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/s-and-p-block-elements-notes": [
+"d45cc8994217a874",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/solids": [
+"1682537f5186a9f5",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/solids-notes": [
+"c6e21ba7efe3739f",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/thermochemistry": [
+"b55c30a01be30148",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/thermochemistry-notes": [
+"fdec5b71e9f05fad",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/transition-elements": [
+"d1bc88a323dca468",
+"2026-12-29"
+],
+"mcqs/mdcat-chemistry/transition-elements-notes": [
+"6e94dd62b3625982",
+"2026-12-29"
+],
+"mcqs/mdcat-english": [
+"ed61dfffa69f9372",
+"2026-12-29"
+],
+"mcqs/mdcat-english/adverbs-prepositions-transitions-and-punctuation": [
+"60c57584ac11a38e",
+"2026-12-29"
+],
+"mcqs/mdcat-english/adverbs-prepositions-transitions-and-punctuation-notes": [
+"bb7744095a9971e6",
+"2026-12-29"
+],
+"mcqs/mdcat-english/agreement-tenses-infinitives-and-gerunds": [
+"70b947f9bf68330a",
+"2026-12-29"
+],
+"mcqs/mdcat-english/agreement-tenses-infinitives-and-gerunds-notes": [
+"785c72688d2fef67",
+"2026-12-29"
+],
+"mcqs/mdcat-english/reading-vocabulary-and-figurative-language": [
+"f86e3595c335ef5e",
+"2026-12-29"
+],
+"mcqs/mdcat-english/reading-vocabulary-and-figurative-language-notes": [
+"764d5727472c9acb",
+"2026-12-29"
+],
+"mcqs/mdcat-english/sentences-inversion-voice-and-narration": [
+"6c3ef0724eab74c5",
+"2026-12-29"
+],
+"mcqs/mdcat-english/sentences-inversion-voice-and-narration-notes": [
+"d164fae4498014a0",
+"2026-12-29"
+],
+"mcqs/mdcat-english/writing-skills-finding-errors": [
+"c1332398aef2f2d3",
+"2026-12-29"
+],
+"mcqs/mdcat-english/writing-skills-finding-errors-notes": [
+"ef81610849e87db3",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning": [
+"5efaf246f40d9189",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/cause-and-effect": [
+"c0a87587848afc85",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/cause-and-effect-notes": [
+"0860fdd79f5737ab",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/course-of-action": [
+"3d144c85c3f28232",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/course-of-action-notes": [
+"ee5c6325cebc0eb1",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/critical-thinking": [
+"c089090073e5b615",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/critical-thinking-notes": [
+"34d8aa0dff10af30",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/letter-and-symbol-series": [
+"5da6ae0cdc156c94",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/letter-and-symbol-series-notes": [
+"be653ea3a8a68355",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/logical-deductions": [
+"9f42b9ebab09303c",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/logical-deductions-notes": [
+"48664770480305d2",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/logical-problems-and-puzzles": [
+"3b54ff21130a9da3",
+"2026-12-29"
+],
+"mcqs/mdcat-logical-reasoning/logical-problems-and-puzzles-notes": [
+"413280263cdab9b6",
+"2026-12-29"
+],
+"mcqs/mdcat-physics": [
+"c5a5c29b1a3f45e7",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/alternating-current": [
+"1526a036d5f7a268",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/alternating-current-notes": [
+"76bc5653998fcc57",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/atomic-spectra": [
+"a5ebff60d1ea122c",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/atomic-spectra-notes": [
+"7bd852be51f68362",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/current-electricity": [
+"e8fd551e2f0f7edf",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/current-electricity-notes": [
+"2e56953fe1cd8a8d",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/dawn-of-modern-physics": [
+"1fd62b500a6fda23",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/dawn-of-modern-physics-notes": [
+"a80b2ecd4a058bd6",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/electromagnetic-induction": [
+"fa1afe58b3639201",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/electromagnetic-induction-notes": [
+"b7dda0c10e892d5d",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/electromagnetism": [
+"484327d12eca9d93",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/electromagnetism-notes": [
+"defc8d3ad85d083a",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/electronics": [
+"41199f4211e0870d",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/electronics-notes": [
+"fdd5097739282275",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/electrostatics": [
+"e3531fd5566c8e38",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/electrostatics-notes": [
+"c95dd7f723b757ae",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/fluid-dynamics": [
+"741598f8c6c86ea6",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/fluid-dynamics-notes": [
+"c0c9b112d244e409",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/force-and-motion": [
+"2c932d49da14bd9a",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/force-and-motion-notes": [
+"c3977d4559a54f44",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/nuclear-physics": [
+"dc8336a237129c3f",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/nuclear-physics-notes": [
+"ec43fc6b02cdd157",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/rotational-and-circular-motion": [
+"418c885c1ac259d6",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/rotational-and-circular-motion-notes": [
+"58f52746f49aa350",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/thermodynamics": [
+"b6586780c2c3f558",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/thermodynamics-notes": [
+"2f7836c1a93e9b2f",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/vectors-and-equilibrium": [
+"14be37dbeaf07692",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/vectors-and-equilibrium-notes": [
+"a49b136f370df0da",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/waves-and-simple-harmonic-motion": [
+"a5f4fc6f64300a62",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/waves-and-simple-harmonic-motion-notes": [
+"5fc7f5af2a14e5e5",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/work-and-energy": [
+"3fc8aba804a43632",
+"2026-12-29"
+],
+"mcqs/mdcat-physics/work-and-energy-notes": [
+"ce4332ad11d1701b",
+"2026-12-29"
+],
 "mcqs/mercantile-law-for-css": [
 "acf5dc8f7d77a42b",
 "2026-12-25"
@@ -9359,6 +9891,694 @@
 "c08bc447288a71a7",
 "2026-12-27"
 ],
+"mdcat": [
+"f3cae7f36d0e11fe",
+"2026-12-29"
+],
+"mdcat/aggregate-calculator": [
+"64aaeaf57c9bdcbf",
+"2026-12-29"
+],
+"mdcat/diagnostic": [
+"ce653970cc2da068",
+"2026-12-29"
+],
+"mdcat/guide": [
+"0c52be734ce450ea",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2002": [
+"da17d7a70057208d",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2003": [
+"1479d54c2f4efc1e",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2004": [
+"7df150c27f649c27",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2005": [
+"7bee579f41093c8e",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2006": [
+"1e8a52a26e7fb94a",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2007": [
+"f223e96e16b3e2fe",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2009": [
+"4cb5653c576372d7",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2010": [
+"a394b67b18d832ea",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2011": [
+"a918fc255291d93a",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2012": [
+"1df5592c0ca065a0",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2013": [
+"33b53dce48615183",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2014": [
+"166183dde4d7cbc9",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2015": [
+"5c3768a3de1677c3",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2016": [
+"ffc4a536a1ae85d3",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2017": [
+"f961e42883437db1",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2018": [
+"c3f6c2fbce3703b2",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2019": [
+"f3e7be63fb5478d6",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2022": [
+"a9d9a747412f2fa1",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2023": [
+"8d6d177575c21a6a",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2024": [
+"6779836fe7102488",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2025": [
+"ec51ec59c3f8bd7c",
+"2026-12-29"
+],
+"mdcat/papers/balochistan-2026": [
+"6b052fc91825cc94",
+"2026-12-29"
+],
+"mdcat/papers/islamabad-2012": [
+"d450cee719f577a3",
+"2026-12-29"
+],
+"mdcat/papers/islamabad-2015": [
+"cd90bbceaae0f28c",
+"2026-12-29"
+],
+"mdcat/papers/islamabad-2022": [
+"aa2726d1542239ca",
+"2026-12-29"
+],
+"mdcat/papers/islamabad-2023": [
+"43c0bb0adc06693b",
+"2026-12-29"
+],
+"mdcat/papers/islamabad-2024": [
+"e1bedc4bd5537bd1",
+"2026-12-29"
+],
+"mdcat/papers/islamabad-2025": [
+"51d31eb4a0b094ca",
+"2026-12-29"
+],
+"mdcat/papers/islamabad-2026": [
+"749d0061d5d625d7",
+"2026-12-29"
+],
+"mdcat/papers/kp-2005": [
+"6ce2c8ac7e80e3a4",
+"2026-12-29"
+],
+"mdcat/papers/kp-2006": [
+"1e26bc11521f6539",
+"2026-12-29"
+],
+"mdcat/papers/kp-2007": [
+"1807b39068db6bf0",
+"2026-12-29"
+],
+"mdcat/papers/kp-2008": [
+"ba392af9e4c2a4b6",
+"2026-12-29"
+],
+"mdcat/papers/kp-2009": [
+"75c84624ef35236f",
+"2026-12-29"
+],
+"mdcat/papers/kp-2010": [
+"23a005e04a3ba5c4",
+"2026-12-29"
+],
+"mdcat/papers/kp-2011": [
+"a1937bce5160049f",
+"2026-12-29"
+],
+"mdcat/papers/kp-2012": [
+"4784460677279a85",
+"2026-12-29"
+],
+"mdcat/papers/kp-2013": [
+"ad5deb3945caac8c",
+"2026-12-29"
+],
+"mdcat/papers/kp-2014": [
+"aba3d2d8a49bdbc9",
+"2026-12-29"
+],
+"mdcat/papers/kp-2015": [
+"99253b39436eb776",
+"2026-12-29"
+],
+"mdcat/papers/kp-2016": [
+"12b7b9ef06954aa0",
+"2026-12-29"
+],
+"mdcat/papers/kp-2017": [
+"eff05bd3b5562e11",
+"2026-12-29"
+],
+"mdcat/papers/kp-2019": [
+"76c3165158a082f2",
+"2026-12-29"
+],
+"mdcat/papers/kp-2022": [
+"8216d7bcc1ad2c0b",
+"2026-12-29"
+],
+"mdcat/papers/kp-2023": [
+"7e95348072992448",
+"2026-12-29"
+],
+"mdcat/papers/kp-2023-retake": [
+"f9c0c42b66382d8b",
+"2026-12-29"
+],
+"mdcat/papers/kp-2024": [
+"8ad0207ddacf2a34",
+"2026-12-29"
+],
+"mdcat/papers/kp-2025": [
+"3476c6993514e509",
+"2026-12-29"
+],
+"mdcat/papers/kp-2026": [
+"ce09649079c91470",
+"2026-12-29"
+],
+"mdcat/papers/national-2020": [
+"02f846ac7e772d19",
+"2026-12-29"
+],
+"mdcat/papers/nums-2020": [
+"c3b0a3709a8bf9f2",
+"2026-12-29"
+],
+"mdcat/papers/nums-2021": [
+"8336f4cf169eff92",
+"2026-12-29"
+],
+"mdcat/papers/nums-2022": [
+"ab9c6d8b3e6acc02",
+"2026-12-29"
+],
+"mdcat/papers/nums-2023": [
+"82f9e4c76a889b72",
+"2026-12-29"
+],
+"mdcat/papers/nums-2024": [
+"7b8f1bb2b54451ac",
+"2026-12-29"
+],
+"mdcat/papers/nums-2025": [
+"c7f5763b02939cf2",
+"2026-12-29"
+],
+"mdcat/papers/nums-2026": [
+"1e8c06a82d6169b7",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2008": [
+"705ec22e73f6d82f",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2009": [
+"74cb7741eee0afdd",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2010": [
+"87c85efc415b1343",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2011": [
+"a301d7d8766fe9c5",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2012": [
+"be2bea0f20c1bc5e",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2013": [
+"cebe2f3e6f7bc28e",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2014": [
+"d80e27d892d0edb1",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2015": [
+"848cd10dffb5d970",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2016": [
+"c58359ff381ef9ac",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2017": [
+"59e0192172a4e0db",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2017-retake": [
+"31c192082af9f39f",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2018": [
+"d01e7ba8faf78501",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2019": [
+"7a1991f2943f3de2",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2020": [
+"2b7959029648f1da",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2022": [
+"a10a3fa7a680d6a2",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2023": [
+"37318ce4b50995e3",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2024": [
+"0362ea42969a9d64",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2025": [
+"c85ff7817cd5bd57",
+"2026-12-29"
+],
+"mdcat/papers/punjab-2026": [
+"8a959864321f5e03",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2000": [
+"508654b40c9c5e44",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2001": [
+"efc704cef6159538",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2002": [
+"c38aee5951a8fe7d",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2003": [
+"139a845193615f9d",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2004": [
+"c0167e71adec2598",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2005": [
+"8d108f3da9d28cf5",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2006": [
+"095e684d228cbfe3",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2007": [
+"1ec22da5b8af0383",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2008": [
+"743a96ab3d7a671c",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2009": [
+"896514aa9dbe5b04",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2010": [
+"39e8a1ac48206d16",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2011": [
+"b8291e66dc0d28e2",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2012": [
+"d750e9f478f25462",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2013": [
+"a984269dfd107c81",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2014": [
+"267389edeca57df6",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2015": [
+"a1613323ab5a14ab",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2016": [
+"19ee67d8ee7fd33b",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2017": [
+"c0b7d093d55bbfd9",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2018": [
+"498db91c09b37e88",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2019": [
+"4c59cd4fefb6c5bb",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2020": [
+"b404538716df3b3f",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2022": [
+"7a6fe51ea3633c26",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2023": [
+"e634ffcfbb35d18c",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2024-first": [
+"41f893e5d36c355c",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2024-retake": [
+"3fbf6dca69cf92c0",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2025": [
+"f490b3abdf1a36ae",
+"2026-12-29"
+],
+"mdcat/papers/sindh-2026": [
+"93507e2d1d31c775",
+"2026-12-29"
+],
+"mdcat/past-papers": [
+"69417e004de233b7",
+"2026-12-29"
+],
+"mdcat/questions": [
+"8b031d29433b7f04",
+"2026-12-29"
+],
+"mdcat/questions/biology-acellular-life-viruses-and-aids": [
+"a77a88d79dacfcf5",
+"2026-12-29"
+],
+"mdcat/questions/biology-bioenergetics-cellular-respiration": [
+"17bfbf906106afd0",
+"2026-12-29"
+],
+"mdcat/questions/biology-biological-molecules": [
+"966d4ccf551e9b27",
+"2026-12-29"
+],
+"mdcat/questions/biology-biotechnology-and-health-care": [
+"806bc25b09ab4b01",
+"2026-12-29"
+],
+"mdcat/questions/biology-cell-structure-and-function": [
+"dce3ee6b53d84c34",
+"2026-12-29"
+],
+"mdcat/questions/biology-circulation": [
+"b43d6a5e09e208f6",
+"2026-12-29"
+],
+"mdcat/questions/biology-coordination-receptors-neurons-and-brain": [
+"81235b2ab36e9be0",
+"2026-12-29"
+],
+"mdcat/questions/biology-digestion": [
+"bd6d81e97dd27398",
+"2026-12-29"
+],
+"mdcat/questions/biology-enzymes": [
+"5e5b4f39d4a6c10d",
+"2026-12-29"
+],
+"mdcat/questions/biology-evolution": [
+"2ccb1333a854b5ea",
+"2026-12-29"
+],
+"mdcat/questions/biology-homeostasis-kidney-excretion-temperature": [
+"86050e11084ffab8",
+"2026-12-29"
+],
+"mdcat/questions/biology-immunity-specific-defence": [
+"f402cf657100195a",
+"2026-12-29"
+],
+"mdcat/questions/biology-inheritance": [
+"d54e24f350df3096",
+"2026-12-29"
+],
+"mdcat/questions/biology-reproduction": [
+"ce101ce1ba6db5bb",
+"2026-12-29"
+],
+"mdcat/questions/biology-respiration-gas-exchange": [
+"ae0145563bc927e7",
+"2026-12-29"
+],
+"mdcat/questions/biology-support-and-movement": [
+"24ba2e256caa9f09",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-alcohols-and-phenols": [
+"b56346c639b7847c",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-aldehydes-and-ketones": [
+"1259a57e9446a6cb",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-alkyl-halides": [
+"738d223ef9e0c06c",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-atomic-structure": [
+"03236b28c53459d2",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-carboxylic-acids": [
+"181359573c119866",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-chemical-bonding": [
+"d3972befc7e2555c",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-chemical-equilibrium": [
+"82ea952c32ac7ee4",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-electrochemistry": [
+"648ddca70b0772a5",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-fundamental-concepts-moles-and-yield": [
+"a65b3fcd8f7dd371",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-fundamental-principles-of-organic-chemistry": [
+"e79b836b5f301751",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-gases": [
+"ab9c9f316ccee37e",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-hydrocarbons": [
+"d091618139f2e901",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-industrial-chemistry-adhesives-dyes-polymers": [
+"2623ae6e12fb22ab",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-liquids": [
+"a1766c7ac6e19f24",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-macromolecules-proteins-and-enzymes": [
+"8d4f05276668d923",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-reaction-kinetics": [
+"7363f76d3433a7e5",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-s-and-p-block-elements": [
+"31dc96aae84df71b",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-solids": [
+"f2ce6a7bc60c3cbe",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-thermochemistry": [
+"51d00fdc331e6fa8",
+"2026-12-29"
+],
+"mdcat/questions/chemistry-transition-elements": [
+"ff2c2a64586e9017",
+"2026-12-29"
+],
+"mdcat/questions/physics-alternating-current": [
+"31047b24c49f270f",
+"2026-12-29"
+],
+"mdcat/questions/physics-atomic-spectra": [
+"308ca020ddbadb61",
+"2026-12-29"
+],
+"mdcat/questions/physics-current-electricity": [
+"410eefad1d333316",
+"2026-12-29"
+],
+"mdcat/questions/physics-dawn-of-modern-physics": [
+"3795c27d735d94a5",
+"2026-12-29"
+],
+"mdcat/questions/physics-electromagnetic-induction": [
+"fb45b96be7af8da4",
+"2026-12-29"
+],
+"mdcat/questions/physics-electromagnetism": [
+"6323252ecca17028",
+"2026-12-29"
+],
+"mdcat/questions/physics-electronics": [
+"8a06868423bbc910",
+"2026-12-29"
+],
+"mdcat/questions/physics-electrostatics": [
+"dbe0de994efd86fa",
+"2026-12-29"
+],
+"mdcat/questions/physics-fluid-dynamics": [
+"2f29bc6298863cae",
+"2026-12-29"
+],
+"mdcat/questions/physics-force-and-motion": [
+"7a90cf80c6a3d693",
+"2026-12-29"
+],
+"mdcat/questions/physics-nuclear-physics": [
+"5f91153957675c43",
+"2026-12-29"
+],
+"mdcat/questions/physics-rotational-and-circular-motion": [
+"aa664a71c79d1c6c",
+"2026-12-29"
+],
+"mdcat/questions/physics-thermodynamics": [
+"cb42040896bef2b6",
+"2026-12-29"
+],
+"mdcat/questions/physics-vectors-and-equilibrium": [
+"e6e0d1b9116219c4",
+"2026-12-29"
+],
+"mdcat/questions/physics-waves-and-simple-harmonic-motion": [
+"fab03075c88706b7",
+"2026-12-29"
+],
+"mdcat/questions/physics-work-and-energy": [
+"f8d5f7029e06da86",
+"2026-12-29"
+],
+"mdcat/quick-revision-biology": [
+"c0e05668fcb2784c",
+"2026-12-29"
+],
+"mdcat/quick-revision-chemistry": [
+"921e359f4e0c7c99",
+"2026-12-29"
+],
+"mdcat/quick-revision-physics": [
+"d67e0ced41feb589",
+"2026-12-29"
+],
+"mdcat/sample-paper-1": [
+"33bc7291d7ed4e91",
+"2026-12-29"
+],
+"mdcat/sample-paper-2": [
+"bb544592d9613428",
+"2026-12-29"
+],
+"mdcat/sample-paper-3": [
+"29f45bed3df363f4",
+"2026-12-29"
+],
+"mdcat/sample-paper-4": [
+"4212619b06f20841",
+"2026-12-29"
+],
+"mdcat/sample-paper-5": [
+"3660ead77b56905d",
+"2026-12-29"
+],
+"mdcat/sample-paper-6": [
+"8324b0c088ea91a9",
+"2026-12-29"
+],
+"mdcat/sample-papers": [
+"abb789af1aa88e5c",
+"2026-12-29"
+],
+"mdcat/study-plan": [
+"59c99e8bfbe346bf",
+"2026-12-29"
+],
 "mercantile-law-css": [
 "4309ca2f71bd1917",
 "2026-12-25"
@@ -9368,8 +10588,8 @@
 "2026-12-25"
 ],
 "notes": [
-"ae0e8a415199a28e",
-"2026-12-27"
+"15d983c3dba73a03",
+"2026-12-29"
 ],
 "notes/arabic-css/andalusian-literature-ibn-zaydun-and-the-muwashshahat": [
 "21d68aa2a797c14f",
@@ -13424,16 +14644,16 @@
 "2026-12-25"
 ],
 "search": [
-"782d8a32ef8a26c4",
-"2026-12-28"
+"02ee77c96219b739",
+"2026-12-29"
 ],
 "sindhi-css": [
 "6c1d6da13c74e0cc",
 "2026-12-27"
 ],
 "skills": [
-"427f70e49e48ab9e",
-"2026-12-28"
+"7dbe4ddaa34ccb3a",
+"2026-12-29"
 ],
 "skills/accountancy-css": [
 "b934107906290e3a",
@@ -13691,6 +14911,10 @@
 "1267436d2381b4b5",
 "2026-12-25"
 ],
+"skills/mdcat": [
+"a337bae1e520b522",
+"2026-12-29"
+],
 "skills/ms-office": [
 "d60ee9ae0fdc2103",
 "2026-12-25"
@@ -13804,7 +15028,7 @@
 "2026-12-25"
 ],
 "start-exams": [
-"1c0e48213b8022b7",
+"a267862e1308a431",
 "2026-12-29"
 ],
 "start-more": [

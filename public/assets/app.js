@@ -358,6 +358,7 @@ function Test(mount, pool, meta) {
   }
   function pick(n) {
     if (!ex) return shuffle(byLv(pool).slice(0, n));
+    if (meta.seq && n >= meta.full) return pool.slice().sort((x, y) => x.no - y.no);   // a past or sample paper: every question, in the paper's own order
     // Largest-remainder split of n over the sections in their official weights, with at least one question per section.
     const tot = ex.reduce((s, a) => s + a.n, 0), quota = ex.map(a => n * a.n / tot);
     const k = quota.map(x => Math.max(1, Math.floor(x)));
@@ -366,15 +367,15 @@ function Test(mount, pool, meta) {
     while (sum < n) { let j = 0; k.forEach((x, i) => { if (quota[i] - x > quota[j] - k[j]) j = i; }); k[j]++; sum++; }
     let out = [];
     ex.forEach((a, i) => { out = out.concat(byLv(pool.filter(q => q.g === a.name)).slice(0, k[i])); });
-    return shuffle(out);
+    return meta.seq ? out.sort((x, y) => x.no - y.no) : shuffle(out);
   }
 
   function setup() {
     stop(); practice && practice.classList.remove('hide');
-    mount.innerHTML = `<div class="panel"><h2>${ex ? (meta.practice ? 'MCQ practice' : 'Mock test') : 'Take a test'}</h2>
+    mount.innerHTML = `<div class="panel"><h2>${ex ? (meta.seq ? 'Take this paper' : meta.practice ? 'MCQ practice' : 'Mock test') : 'Take a test'}</h2>
       <p class="note">${ex && meta.pnote ? esc(meta.pnote) : ex && meta.practice ? `This is MCQ practice, not a mock of the paper: the real paper is mostly written. Questions are drawn from every part of the syllabus; the full set is ${meta.full} MCQs in ${meta.mins} minutes.` : ex ? `Questions are drawn from every part of the syllabus. Section weights follow the official pattern where the examining body publishes one; otherwise they are our estimate for practice. The full mock is ${meta.full} MCQs in ${meta.mins} minutes.` : `Questions are picked at random${meta.mixed ? ' from all topics of this subject' : ' from this topic'}.`} At the end you get your score, a topic-wise analysis and every correct answer.</p>
       <div class="label" id="lbn">Number of questions</div>
-      <div class="choice" role="group" aria-labelledby="lbn" data-k="n">${counts.map(n => `<button type="button" data-v="${n}" aria-pressed="${n === opts.n}">${ex && n === meta.full ? n + (meta.practice ? ' (full set)' : ' (full mock)') : n === pool.length && n > 100 ? 'All' : n}</button>`).join('')}</div>
+      <div class="choice" role="group" aria-labelledby="lbn" data-k="n">${counts.map(n => `<button type="button" data-v="${n}" aria-pressed="${n === opts.n}">${ex && n === meta.full ? n + (meta.seq ? ' (full paper)' : meta.practice ? ' (full set)' : ' (full mock)') : n === pool.length && n > 100 ? 'All' : n}</button>`).join('')}</div>
       ${hasLv ? `<div class="label" id="lbl">Level</div>
       <div class="choice" role="group" aria-labelledby="lbl" data-k="l">${[[0, 'Mixed (like the real paper)'], [1, 'Beginner'], [2, 'Advanced']].map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${v === opts.l}">${t}</button>`).join('')}</div>
       <p class="note" style="margin-top:-4px">Beginner: basic questions first. Advanced: harder questions first (reasoning, figures, close options); basic ones fill a gap only where the bank has too few.</p>` : ''}
@@ -536,8 +537,8 @@ if (tm) {
     tm.innerHTML = '<p class="note">Loading questions…</p>';
     fetch(D.src).then(r => r.json()).then(d => {
       if (d.areas) {  // exam mock: questions grouped by syllabus area
-        Object.assign(meta, {areas: d.areas.map(a => ({name: a.name, n: a.n})), full: d.full, mins: d.mins, pace: Math.round(d.mins * 60 / d.full), neg: d.neg || 0, pass: d.pass || 0});
-        Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti, ex, ref, lv, keep]) => { const t = d.topics[ti]; return {q, o, a: a2, ex: ex || '', ref: ref || '', lv: lv || 1, keep: keep || 0, g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
+        Object.assign(meta, {areas: d.areas.map(a => ({name: a.name, n: a.n})), full: d.full, mins: d.mins, pace: Math.round(d.mins * 60 / d.full), neg: d.neg || 0, pass: d.pass || 0, seq: d.seq || 0});
+        Test(tm, d.areas.flatMap(a => a.qs.map(([q, o, a2, ti, ex, ref, lv, keep, no]) => { const t = d.topics[ti]; return {q, o, a: a2, ex: ex || '', ref: ref || '', lv: lv || 1, keep: keep || 0, no: no || 0, g: a.name, gid: a.id, t: t[0], tu: t[1], nu: t[2]}; })), meta);
       } else {
         Test(tm, d.topics.flatMap(t => { const tu = t.url || ('mcqs/' + d.slug + '/' + t.slug + '.html'); return t.qs.map(([q, o, a, img, ex, ref, keep]) => ({q, o, a, img: img ? ROOT + 'assets/img/maths/' + img : '', ex: ex || '', ref: ref || '', keep: keep || 0, t: t.name, tu, nu: t.notes ? tu.replace(/\.html$/, '-notes.html') : ''})); }), meta);
       }

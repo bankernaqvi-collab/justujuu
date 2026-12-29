@@ -12,7 +12,7 @@ def H(msg): hard.append(msg)
 def W(msg): warn.append(msg)
 norm = lambda s: re.sub(r'\s+', ' ', str(s).strip().lower()).rstrip('.')
 # ---- questions
-subs = [f for f in glob.glob(DATA + '/*.json') if not re.search(r'/(exam-|skill-|english|search-|syllabus|daily)', f)]
+subs = [f for f in glob.glob(DATA + '/*.json') if not re.search(r'/(exam-|skill-|english|search-|syllabus|daily|mdcat-(paper|q|sample|diagnostic))', f)]
 seen = collections.Counter(); noex = collections.Counter(); texts = []
 for f in subs:
     d = json.load(open(f, encoding='utf-8'))
@@ -46,6 +46,18 @@ for f in subs:
             if not (0 <= q[2] < len(q[1])): continue
             k = (q[0], str(q[1][q[2]])); i = _qid(*k)
             if _ids.setdefault(i, k) != k: H(f'two questions share the ID {i}: {k[0][:50]} / {_ids[i][0][:50]}')
+# ---- MDCAT papers, unit questions, sample papers, diagnostic (29 Dec 2026)
+_samp = {}
+for f in glob.glob(DATA + '/mdcat-paper-*.json') + glob.glob(DATA + '/mdcat-q-*.json') + glob.glob(DATA + '/mdcat-sample-*.json') + [x for x in (DATA + '/mdcat-diagnostic.json',) if os.path.exists(x)]:
+    d = json.load(open(f, encoding='utf-8')); b = os.path.basename(f); qq = [q for a in d.get('areas', d['topics'] if 'areas' not in d else []) for q in a['qs']]
+    for q in qq:
+        if not (isinstance(q[2], int) and 0 <= q[2] < len(q[1])) or not q[0].strip() or not all(str(o).strip() for o in q[1]): H(f'MDCAT question invalid: {b} | {q[0][:60]}')
+    if 'areas' in d and (len(qq) != d['full'] or [q[8] for q in sorted(qq, key=lambda q: q[8])] != sorted({q[8] for q in qq})): H(f'MDCAT paper order or count wrong: {b}')
+    if 'sample' in b:
+        if [len(a['qs']) for a in d['areas']] != [81, 45, 36, 9, 9]: H(f'MDCAT sample paper weights wrong: {b}')
+        for q in qq:
+            if norm(q[0]) in _samp: H(f'MDCAT question in two sample papers: {b}, {_samp[norm(q[0])]} | {q[0][:60]}')
+            _samp[norm(q[0])] = b
 # ---- mocks
 for f in glob.glob(DATA + '/exam-*.json'):
     d = json.load(open(f, encoding='utf-8')); used = set()
@@ -118,7 +130,7 @@ if os.path.exists(_gs) and os.path.exists(_gp):
 files = set()
 for r, _, fs in os.walk(PUB):
     for fn in fs: files.add(os.path.relpath(os.path.join(r, fn), PUB).replace(os.sep, '/'))
-titles = collections.defaultdict(list); broken = collections.Counter(); BANNED = re.compile(r'cssprep|csshub|css ?forum|ilmkidunya|pakmcqs|testpoint', re.I)
+titles = collections.defaultdict(list); broken = collections.Counter(); BANNED = re.compile(r'cssprep|csshub|css ?forum|ilmkidunya|pakmcqs|testpoint|dani ?medico|mdcat ?guide|perfect ?24 ?u|pak learning spot|mbbs\.com\.pk', re.I)
 today = datetime.date.today().isoformat()
 notes_texts = []
 for rel in sorted(x for x in files if x.endswith('.html')):
