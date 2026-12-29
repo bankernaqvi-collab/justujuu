@@ -1,0 +1,163 @@
+nu20.1|C1|The pull of the earth keeps turning the satellite towards its centre: GMm/r² = mv²/r.
+nu20.2|A1|v = fλ = 40 × 0.05 m = 2 m/s.
+nu20.3|C1|T = 1/f, so f × T = 1.
+nu20.4|C2|In a ripple tank the light spreads after passing a trough, as after a concave lens. A crest acts as a convex lens and gives a bright line.
+nu20.5|C1|The listener meets more waves in each second, so he hears a higher pitch.
+nu20.6|C1|Heat goes from cold to hot only when work is done. This is Clausius' form of the second law.
+nu20.7|A1|ΔU = Q − W = 400 − 150 = 250 J.
+nu20.8|C1|It is so quick that no heat can enter. The air does work from its own energy and cools.
+nu20.10|C2|Potential is a scalar. Both charges give a positive potential at the middle, and the two add up to double. It is the electric field that cancels there.
+nu20.11|A2|v² sin 2θ/g = v² sin² θ/2g gives tan θ = 4, so θ = 76°.
+nu20.14|C1|The force points to the centre and the motion is along the tangent. At 90° no work is done.
+nu20.15|A2|It has fallen 10 m: v = √(2 × 9.8 × 10) = √196 = 14 m/s. The mass does not matter.
+nu20.16|R1|Force × displacement is work, so the area under the graph is the work, also for a changing force.
+nu20.17|R1|Power × time is energy: 1 kWh = 3.6 × 10⁶ J.
+nu20.18|R2|Textbooks give the energy of a day's food as equal to about one third of a litre of petrol, near 10⁷ J.
+nu20.19|A1|A circle is 2π = 6.28 radians, and 6 is the nearest whole number.
+nu20.20|R1|L = mvr has the unit kg × m/s × m = kg·m²/s, the same as J·s.
+nu20.21|R1|Then the rays spread after reflection, and the upright, enlarged image seems to lie behind the mirror.
+nu20.22|R1|The newton is the unit of force. A newton times a metre is a joule.
+nu20.23|R1|From S = rθ, dividing by time gives v = rω.
+nu20.25|C1|At resonance XL = XC. They cancel, so Z = √(R² + 0) = R and the current is largest.
+nu20.29|A1|20 → 10 → 5 mg after two half-lives (16 days).
+nu20.31|A1|U = Q²/2C, so twice the charge gives four times the energy.
+nu20.32|C1|C = ε₀A/d grows with the area and with a smaller distance.
+nu20.33|A1|F is proportional to 1/r², and 1/2² = 1/4.
+nu20.35|C1|When a battery is being charged, V = E + Ir. When it gives current, V = E − Ir.
+nu20.36|C1|Heat frees more electrons and holes, so the resistance falls as the temperature rises.
+nu20.37|A1|R = ρL/A: 2L ÷ (A/2) = 4 times.
+nu20.39|A1|1000 W × 3600 s = 3.6 × 10⁶ J.
+nu20.40|R1|At balance the galvanometer shows zero and no current is taken from the source, so the true emf is found.
+nu20.41|C2|In our textbooks the first electron affinity has a minus sign, because energy is given out. The second is positive. A few atoms, such as the noble gases, do not follow this.
+nu20.42|R1|An example is Na⁺ and Cl⁻, formed when electrons pass from metal to non-metal.
+nu20.43|C1|Large atoms have their shared electrons far from the nuclei, so their bonds are long and weak.
+nu20.44|C1|Li⁺ is very small and holds the carbonate strongly. In this it is like magnesium.
+nu20.45|A1|Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃.
+nu20.46|R1|Calcium salts give an orange-red (brick red) flame. Sodium gives golden yellow.
+nu20.47|C1|Down group II the metal ion gets larger and disturbs the carbonate ion less, so more heat is needed to break it.
+nu20.48|C2|The number of unpaired d electrons that take part in the metallic bond rises up to groups VB and VIB. After that they pair, and binding energy falls to group IIB.
+nu20.50|C1|(CH₃)₂CH–CH₂–OH: the carbon with the OH group is joined to only one other carbon.
+nu20.51|C1|A primary alcohol gives an aldehyde and then an acid. A secondary one gives a ketone.
+nu20.52|A2|CH₃CO–CH₂CH₃ breaks mainly beside C=O on the ethyl side, and both halves become acetic acid.
+nu20.54|C1|Two molecules of acetic acid lose one molecule of water, for example over P₂O₅.
+nu20.55|R1|Bone-building cells are overactive in rickets, and this enzyme passes from them into the blood.
+nu20.56|C2|Higher pressure drives the system to the side with fewer moles of gas, which takes less volume.
+nu20.57|R1|An example is CH₃COOH with CH₃COONa.
+nu20.58|R1|The bicarbonate buffer and the lungs and kidneys keep it there. Below 7.35 is acidosis.
+nu20.60|C1|The reaction moves to make up for the lost CO₂, which stands on the left.
+nu20.61|C1|Both reactions go on at the same speed, so the amounts stay constant. They need not be equal.
+nu20.62|R1|k = Ae^(−Ea/RT). A higher temperature gives a larger k.
+nu20.63|C1|The new path has a lower peak for both directions, so equilibrium comes sooner but in the same place.
+nu20.65|A1|0.5 mol × 40 g/mol = 20 g in each dm³.
+nu20.66|R1|Ions move to the electrodes and are changed there, for example molten NaCl into sodium and chlorine.
+nu20.67|A1|Atoms and charge must both agree: 3+ on the left and 3 × 1+ on the right.
+nu20.68|C1|An oxidising agent takes electrons and is itself reduced. Fluorine has the highest value, +2.87 V.
+nu20.69|R1|Positive ions of sodium are held together by a sea of free electrons.
+nu20.70|C2|Cl₂ has 242 kJ/mol. In the small F₂ molecule the lone pairs repel each other, so its bond is weak.
+nu20.71|A1|1 atm = 101 325 Pa, and half of it is about 50 662 Pa, or 380 torr.
+nu20.72|R1|One mole of an ideal gas then fills 22.414 dm³.
+nu20.73|R1|It joins the laws of Boyle, Charles and Avogadro in one equation.
+nu20.75|C1|By Charles's law the volume would become zero at −273 °C, the absolute zero.
+nu20.76|C2|In effusion molecules pass one by one through a tiny hole. If they collided on the way, it would be diffusion or flow.
+nu20.77|C1|A larger surface speeds up evaporation and condensation equally, so the vapour pressure is unchanged.
+nu20.79|R1|It is 40.7 kJ/mol for water at 100 °C. Changing a solid into liquid needs the heat of fusion.
+nu20.80|R1|For sulphur it is 95.5 °C, where rhombic and monoclinic sulphur exist side by side.
+nu20.81|C1|Glass has no regular order, so it softens slowly over a range and has no sharp melting point.
+nu20.86|C1|Chlorine, with 75% ³⁵Cl and 25% ³⁷Cl, has 35.5.
+nu20.87|A1|One mole, 32 g, contains 6.02 × 10²³ molecules, so one has 5.3 × 10⁻²³ g.
+nu20.88|A1|One mole of CO₂ holds 32 g of oxygen, and 8 ÷ 32 = 0.25.
+nu20.90|R1|This is Avogadro's number. The particles may be atoms, molecules or ions.
+nu20.91|A1|0.25 × 6.02 × 10²³ = 1.505 × 10²³ molecules.
+nu20.92|C1|This is the e/m value of the electron that Thomson found, in coulombs per kilogram.
+nu20.93|R1|Proton 1.6726 × 10⁻²⁷ kg and neutron 1.6750 × 10⁻²⁷ kg are nearly the same.
+nu20.94|C1|Hydrogen has the lightest atom, so its positive ray is a single proton with the highest e/m.
+nu20.98|R1|By Pauli's principle the two must have opposite spins.
+nu20.99|R1|An electron has only 1/1836 of the mass of a proton.
+nu20.100|R1|It is the absolute zero, −273.15 °C. Nothing can be colder.
+nu20.101|A1|Each girl has her own card, so both names take 's.
+nu20.102|A1|The plural "students" already ends in s, so only an apostrophe follows.
+nu20.103|A2|Two full clauses without a joining word need a semicolon: "The gang was rounded up; during the raid the leader escaped."
+nu20.104|A2|An amount of time is taken as one whole, so it has a singular verb: "Fifteen minutes is allowed."
+nu20.105|A1|Past simple passive in a question: how + was + subject + past participle. "By her" names the doer.
+nu20.106|A1|"Spar" means to box, and "spare" is needed. The other choices also have wrong verbs.
+nu20.107|A1|The subject is the plural "lions". The words between the commas do not change the verb.
+nu20.108|A1|"Cattle" is always plural, so "have", and "eaten away" shows the finished damage.
+nu20.109|R1|A labyrinth is a net of paths in which one easily gets lost.
+nu20.110|A1|Two complete sentences on one idea are joined by a semicolon.
+nu20.111|R1|The fixed phrase is "according to".
+nu20.112|A1|A name and a country take capitals, and "the" stands before "United States".
+nu20.113|A2|Usual order of adjectives: size, shape, colour, material. So square, red, wooden.
+nu20.114|R2|"Farther" is the usual word for distance, "further" for something additional. Many people use both for distance.
+nu20.115|R1|To say something to a person's face means to say it openly in front of him.
+nu20.116|A1|The title of one book is singular, and the passive needs "written".
+nu20.117|C2|"Their house" is the object, and "purple" tells what the object became. That is a complex transitive verb.
+nu20.118|R1|"By" names the doer and "with" the tool.
+nu20.119|A2|"Well" and "no" at the beginning are set off by commas.
+nu20.120|R1|To mumble is to speak in a low, unclear voice.
+nu20.122|C1|They pull on the chordae tendineae, so that the valve flaps are not pushed back into the atria.
+nu20.125|R1|The guard cells open and close these pores, mostly on the lower side of the leaf.
+nu20.126|R1|Sieve tubes of the phloem carry sugar; companion cells help them. Vessels carry water.
+nu20.127|R1|The pulmonary veins bring blood from the lungs to the left atrium.
+nu20.128|R1|B and T lymphocytes recognise antigens and remember them.
+nu20.129|C1|The aorta receives blood straight from the strong left ventricle, at about 120 mm Hg.
+nu20.130|C1|The immune system attacks the body's own cells, as in rheumatoid arthritis.
+nu20.131|R1|Each kidney has one ureter to the bladder. The urethra leads out of the bladder.
+nu20.132|R1|Salivary amylase starts to break starch.
+nu20.133|C2|They are droplets of fat with a thin coat of protein. Lacteals of the villi take them up.
+nu20.134|R1|The enzymes of the Calvin cycle are dissolved in the stroma. "Stomata" in the original is a printing slip.
+nu20.135|C2|Glucagon binds to a receptor on liver cells, and cyclic AMP inside starts the breakdown of glycogen. Blood glucose rises.
+nu20.136|C1|They keep the salt of their body different from that of the water around them.
+nu20.137|R2|Marine bony fish get rid of magnesium and sulphate through the kidney; most Na⁺ and Cl⁻ leave through the gills.
+nu20.138|R1|It compares the temperature of the blood with 37 °C and starts sweating or shivering.
+nu20.139|R1|This hormone of the adrenal cortex raises sodium uptake. ADH works on water.
+nu20.141|C1|Cellulose in plants, chitin in fungi and murein in bacteria are all built on sugar chains.
+nu20.142|R1|Amyloplasts store starch, proteinoplasts protein, and elaioplasts oil.
+nu20.143|C1|Water moves by itself from high to low water potential.
+nu20.145|R1|They hold on to membrane proteins such as integrins, often through fibronectin.
+nu20.146|C1|Its vesicles bring pectin and other matter to the cell plate after division.
+nu20.148|R1|The young cell pushes its nucleus out, and so has more room for haemoglobin.
+nu20.149|C1|Proteins make up about 18% of the cell. Water is more abundant, but it is inorganic.
+nu20.151|R1|Lecithin is phosphatidylcholine, a common phospholipid of membranes.
+nu20.152|C1|It has two nucleotides, one with nicotinamide and one with adenine.
+nu20.153|A1|Three nucleotides stand for each amino acid: 142 × 3 = 426, without the stop codon.
+nu20.154|C1|Lipids and proteins together form all membranes, as in the fluid mosaic model.
+nu20.156|C1|More substrate does not help, because the two do not compete for one place.
+nu20.157|R1|Cyanide binds to the last enzyme of the electron transport chain, so oxygen can no longer be used.
+nu20.158|C1|The end product binds there and changes the shape of the active site.
+nu20.159|C2|Pepsin is made of protein only. Hexokinase needs Mg²⁺, and the other two need Zn²⁺.
+nu20.160|C1|It blocks the active site. This is competitive inhibition.
+nu20.161|R1|The heads of the thick myosin filaments pull on the thin actin filaments.
+nu20.162|R1|There are seven of them, and the first two are the atlas and the axis.
+nu20.163|R1|Five sacral bones fuse into the sacrum and four coccygeal ones into the coccyx.
+nu20.165|R1|Epinephrine makes the heart beat more strongly and narrows the vessels, so blood pressure rises.
+nu20.166|R1|Lack of it in part of the brain leads to Parkinson's disease.
+nu20.168|R1|Prostaglandins act near the cells that make them, for example in pain, fever and swelling.
+nu20.169|R1|It makes movements smooth and keeps the balance. The medulla controls breathing and heartbeat.
+nu20.170|R1|FSH makes the follicle grow, and its cells give oestrogen.
+nu20.171|R1|Inhibin lowers the release of FSH. Leydig (interstitial) cells make testosterone.
+nu20.172|R1|Insects, spiders and crustaceans together make up most of the known animal species.
+nu20.173|R1|It gives only 2 ATP for one glucose and forms lactic acid or alcohol.
+nu20.174|C1|ADH opens water channels in the collecting ducts. Aldosterone mainly acts on sodium.
+nu20.175|R1|Meiosis halves 46 chromosomes to 23, and fertilisation restores the number.
+nu20.176|R1|Insulin is made by the beta cells of the pancreas.
+nu20.177|C1|Only the female takes blood, which she needs for her eggs.
+nu20.178|R1|Each chromatid is one long DNA double helix wound around histones.
+nu20.179|C2|The same five-fingered plan became wing, flipper and leg as groups spread into different ways of life.
+nu20.180|C1|A wrong chloride channel (CFTR gene) makes the mucus thick and sticky.
+nu20.181|C1|Photolysis of water gives it. Ruben and Kamen showed this with the heavy isotope ¹⁸O.
+nu20.182|C1|Glycolysis ends with pyruvate in all cells. Alcohol and CO₂ come from the steps that follow in yeast.
+nu20.183|R2|It was smallpox: Jenner's vaccine of 1796 was made from cowpox.
+nu20.185|C1|HIV destroys helper T cells, so usually harmless germs can cause illness.
+nu20.186|R2|This was the standard treatment of hepatitis C for years. Today tablets that act on the virus have replaced it.
+nu20.187|R1|Endospores can survive boiling. Cysts protect only against drying and some chemicals.
+nu20.190|C2|Chemosynthesis takes its energy from the oxidation of inorganic matter, such as ammonia, and photosynthesis from light. Both reduce CO₂ to food.
+nu20.191|C1|Paramecium swims with cilia. The other three move with pseudopodia.
+nu20.192|C2|It mostly attacks people with weak immunity, such as AIDS patients. "Only" in the question is too strong.
+nu20.193|R2|Choanoflagellates sit fixed on a stalk. They look like the collar cells of sponges.
+nu20.194|C1|Fresh water keeps entering the cell by osmosis, and the vacuole pumps it out.
+nu20.195|C1|In plants the sex organs are many-celled and protected; in green algae they are usually single cells.
+nu20.196|R1|Conidia are cut off at the ends of hyphae. The other three are formed after sexual fusion.
+nu20.197|C2|Two kinds of spores came first. The large one was then kept inside its sporangium and became the ovule.
+nu20.198|C1|Leaves with many veins arose by overtopping, planation and webbing. Heterospory belongs to the seed.
+nu20.199|C1|Flowers, fruits and vessels made them the largest group of plants, with about 300 000 species.
+nu20.200|R1|Flatworms such as planaria have flame cells at the ends of these tubes.

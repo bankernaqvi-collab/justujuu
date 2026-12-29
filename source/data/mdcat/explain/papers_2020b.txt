@@ -1,0 +1,466 @@
+na20.1|A1|F = mv²/r, so twice the speed gives 2² = 4 times the force.
+na20.2|C1|After one full round it is back at the start: the displacement is zero, but the distance is 2πr.
+na20.3|C1|Only transverse waves can be polarised, because they vibrate across the direction of travel in many planes.
+na20.4|A1|The speed rises by about 0.6 m/s for each °C: 332 + 0.6 × 22 = 345.2 m/s.
+na20.5|C1|The light of a star that moves away is shifted to red. The size of the shift gives its speed.
+na20.6|A1|v = fλ = 40 × 0.05 m = 2 m/s.
+na20.7|C1|At constant volume the gas does no work, so all the heat becomes internal energy.
+na20.9|A1|V is proportional to 1/r. At twice the distance it is half: 0.5 V.
+na20.10|C1|The molecules of the dielectric become polarised and set up an opposite field: E = E₀/εᵣ.
+na20.11|C1|Distance never gets smaller with time. The slope, which is the speed, is positive for a moving body and zero at rest.
+na20.16|A2|mgh = ½mv², so v = √(2 × 10 × 0.5) = √10 = 3.16 m/s. The mass cancels.
+na20.17|A1|KE depends on v², so half the speed leaves (1/2)² = 1/4 of the energy.
+na20.18|C1|Work against friction depends on the path and is lost as heat. The other three forces give the energy back.
+na20.19|A2|Angular momentum is conserved: ⅖MR²ω stays the same. Half of R makes ω four times as large, so a day lasts 24/4 = 6 h.
+na20.20|R1|360° ÷ 2π = 57.3°.
+na20.21|C1|For the same power, a higher voltage needs a smaller current, and the loss is I²R.
+na20.23|R1|It is the greatest reverse voltage that a diode can stand without breaking down.
+na20.26|C1|E = hf, and violet has the highest frequency of visible light.
+na20.28|C1|X-rays come from electrons, and γ rays from the nucleus. Their frequencies can overlap.
+na20.29|A1|400 → 200 → 100 → 50 after three half-lives.
+na20.30|R1|The thyroid collects iodine, so its radiation acts just there. The half-life is 8 days.
+na20.31|C1|The energy is stored in the electric field between the plates: ½ε₀εᵣE² in each unit of volume.
+na20.32|C1|R × C = (V/A) × (C/V) = C/A = second. RC is the time constant.
+na20.33|A1|1000 W × 3600 s = 3.6 × 10⁶ J.
+na20.34|A3|The volume stays the same. Twice the radius gives 4 times the area and 1/4 of the length, so R becomes (1/4)/4 = 1/16.
+na20.35|C1|Its current grows in step with the voltage, so the graph is a straight line through the origin.
+na20.36|C2|The resistance of a metal changes nearly in a straight line with temperature over a wide range, both above and below 0 °C. It bends only at very low temperatures.
+na20.37|C2|The question means the magnetic field. Between two parallel currents in the same direction the two fields are opposite, so the field there is weak and the wires attract.
+na20.39|R1|When the voltage goes up the current goes down, so the power stays nearly the same.
+na20.40|C1|A current is induced only while the flux changes. Here nothing moves, so there is none.
+na20.42|C1|The carbon with chlorine is joined to two other carbon atoms: 2-chloropropane.
+na20.43|C2|The OR group of the alcohol takes the place of the halogen and an ether forms. Sodium alkoxide is used in practice (Williamson synthesis).
+na20.44|C2|Of the names given, only this one has a ring with C=O and two methyl groups at its neighbours, carbons 2 and 6.
+na20.45|R1|It is a weak acid from coal tar. Lister used it as the first antiseptic.
+na20.46|C1|The phenoxide ion is stable, because the ring shares its negative charge. An alkoxide ion cannot do this.
+na20.47|A2|The carbon next to CHO is α and carries CH₃. The next one is β and carries Cl.
+na20.48|C1|Aldehydes and methyl ketones form a solid with sodium bisulphite. It is filtered off and split again with acid.
+na20.49|C1|Propanone gives 2-propanol. Aldehydes give primary alcohols, and methanal gives methanol.
+na20.50|C1|Three chlorine atoms pull electrons away and spread the charge of the ion. Its pKa is about 0.7.
+na20.51|A1|CH₃COCl + H₂O → CH₃COOH + HCl.
+na20.52|C1|Cl⁻ is the best leaving group. The order goes on to amide, the least reactive.
+na20.53|R1|Simple proteins give only amino acids; compound ones also have another part; derived ones form when proteins break down.
+na20.55|R1|It removes asparagine from the blood, which leukaemia cells need and cannot make.
+na20.56|C1|Large ions such as K⁺ make the large superoxide ion O₂⁻ stable. Lithium gives a normal oxide and sodium a peroxide.
+na20.57|A1|3Mg + N₂ → Mg₃N₂, from Mg²⁺ and N³⁻.
+na20.58|C1|In each period the alkali metal has the largest atom, so little mass fills much space. Li, Na and K float on water.
+na20.60|C1|A half-filled d subshell is more stable, so one 4s electron moves to 3d.
+na20.62|C1|Arenes contain a benzene ring. CH₂=CH₂ is an alkene.
+na20.63|C1|C₂H₆O can be ethanol, an alcohol, or dimethyl ether.
+na20.64|C2|The ring cannot turn, so two groups on different carbons can be on the same or on opposite sides: cis and trans.
+na20.65|R1|A ring has two hydrogen atoms less than the open chain CₙH₂ₙ₊₂.
+na20.66|R1|Sulphur in SO₃ is short of electrons, because three oxygen atoms pull on it.
+na20.67|A2|The longest chain has five carbons, with two methyl groups on C-2 and two on C-3.
+na20.69|R1|Four single bonds point to the corners of a tetrahedron at 109.5°.
+na20.70|C1|The methyl group pushes electrons into the ring, so electrophiles attack it more easily, at ortho and para places.
+na20.71|A2|Kp = Kc(RT)^Δn. Here two moles give three, so Δn = +1. In the others the number of moles falls.
+na20.72|R1|It works at about 200 atm and 400–500 °C with an iron catalyst.
+na20.73|C1|Rate = k[A]⁰ = k, so both have the unit mol dm⁻³ s⁻¹.
+na20.74|R1|It also shows the steps, that is the mechanism, of a reaction.
+na20.75|A1|Rate = k[A]ⁿ, and 2ⁿ = 4 gives n = 2.
+na20.76|C1|With a negative order, more of that substance makes the reaction slower.
+na20.78|C1|Lattice energy cannot be measured directly, so it is found from other heats by Hess's law.
+na20.80|A1|2x + 3(−2) = −2, so x = +2. This is the average of the two sulphur atoms.
+na20.81|C1|They have seven outer electrons and need one more.
+na20.82|R1|Loss of electrons makes the number go up, as Fe²⁺ → Fe³⁺.
+na20.83|R1|It is 4.0 on Pauling's scale, because the atom is small and its nucleus pulls strongly.
+na20.84|A1|sp has 50% s-character, sp² 33% and sp³ 25%.
+na20.85|C2|Magnesium has a full 3s² subshell. Aluminium loses its single 3p electron more easily.
+na20.86|R1|% yield = actual yield ÷ theoretical yield × 100.
+na20.87|A2|Moles of atoms: H 10/1 = 10, N 10/14 = 0.71, O 10/16 = 0.63. Oxygen has the heaviest atom, so it has the fewest.
+na20.88|A1|Dividing 6 : 12 : 6 by 6 gives 1 : 2 : 1.
+na20.90|R1|The number 2 is n, and p means l = 1.
+na20.91|C2|Na is [Ne]3s¹ and Cr is [Ar]3d⁵4s¹. Fe, Mn and He have two s electrons.
+na20.92|C2|e/m falls as the mass grows. The question gives no charge for He and Be; Be has the greatest mass of the four.
+na20.93|C1|d = PM/RT, so it rises with pressure and molar mass and falls with temperature.
+na20.94|C1|The lower the pressure, the larger the total volume, and the less the molecules themselves count.
+na20.95|C1|SO₂ is bent and has dipole–dipole forces. CO₂ is linear, so its dipoles cancel.
+na20.96|C1|Strong hydrogen bonds hold its molecules back, so its boiling point is the highest here.
+na20.97|C2|Bromine is a liquid at room temperature. The other three form molecular crystals when solid; dry ice is an example.
+na20.100|C1|The added Cl⁻ makes [Na⁺][Cl⁻] larger than Ksp, and pure NaCl separates.
+na20.101|R1|"Prefer" takes "to", not "than".
+na20.102|R1|It comes from "accent": ac-cen-tu-ate, to stress.
+na20.103|R1|It comes from "caution", a warning.
+na20.104|R1|It has a double c and means odd or unusual.
+na20.105|R1|Think of "finite" inside the word: de-finite.
+na20.107|A1|Two different things joined by "and" are plural.
+na20.109|A1|The travels belong to Gulliver, so an apostrophe is needed. The passive is "was written by".
+na20.110|A1|"Umbrella" begins with a vowel sound.
+na20.112|A1|A comparison needs "brighter than", and "the" stands before "moon".
+na20.113|A1|"Had he lived" is the third conditional, so the main clause has "would have" + past participle.
+na20.114|R1|"Carried" is the past simple. It can show a habit in the past.
+na20.116|A1|"Innings" has the same form in the singular and the plural.
+na20.117|A2|A comma stands before the person spoken to, and each exclamation takes its own mark.
+na20.118|A1|Two persons take "were", and as subjects they are "he and I".
+na20.119|A1|The subject is "every one", which is singular.
+na20.120|A2|With "not only … but also" the verb agrees with the nearer subject, "son". He did not call; he was called.
+na20.121|C1|More warm blood flows near the skin, so more heat is given off.
+na20.122|C2|It builds up the salty medulla, and this draws water out of the collecting ducts.
+na20.123|R1|It is the hypothalamus, a small part of the brain that also controls hunger and thirst.
+na20.124|C1|It changes ammonia into urea and makes poisons and drugs harmless. The kidneys then remove the products.
+na20.125|R1|This hormone of the adrenal cortex raises the uptake of Na⁺.
+na20.126|R1|We move them at will through motor nerves of the somatic system.
+na20.127|C1|The beat starts in the muscle itself, at the sinoatrial node. Nerves only change its speed.
+na20.129|R1|Endorphins act like morphine on the same receptors, for example during hard exercise.
+na20.130|C1|Oxytocin and contractions strengthen each other until the baby is born. The others are kept steady by negative feedback.
+na20.131|C1|Every neuron has a cell body with a nucleus. Many have no myelin, and so no nodes and no Schwann cell sheath.
+na20.132|R1|The axon carries impulses away from the cell body, sometimes over a metre.
+na20.133|R1|The impulse crosses the small gap with the help of a chemical transmitter.
+na20.134|R1|The word comes from the Latin for month. The uterine cycle is only the part in the uterus.
+na20.135|R1|HIV also passes through blood and from mother to child. Cholera spreads by water and dengue by mosquitoes.
+na20.138|C1|A man has only one X, so a single recessive allele already shows. Colour blindness is an example.
+na20.139|R1|An example is blood group AB, in which both A and B antigens are formed.
+na20.141|C1|Animal cells have no wall, only a membrane. Plants, fungi and most bacteria have one.
+na20.142|C1|The others are eukaryotes with 80S ribosomes in the cytoplasm; 70S ones occur only in their organelles.
+na20.146|C1|Its vesicles form the cell plate and bring pectin and other wall matter.
+na20.147|C2|Water pushes the fatty tails together, so the lipids stay in a double layer.
+na20.148|C1|The poles of water surround ions and polar molecules and pull them apart.
+na20.149|C1|C–H bonds give much energy when they are oxidised. Fats have little oxygen, so there is more to burn.
+na20.150|R1|Oleic acid, C₁₈H₃₄O₂, has one double bond.
+na20.151|R1|For glucose n = 6: C₆(H₂O)₆.
+na20.153|C1|The active site is stiff and fits only one kind of substrate, as a lock fits its key.
+na20.156|R1|CO₂ joins RuBP, and the 6-carbon product at once splits into two molecules of 3-PGA.
+na20.157|C1|As ribulose bisphosphate it takes up CO₂ in the Calvin cycle.
+na20.158|C1|The Calvin cycle uses CO₂, ATP and NADPH. The others start from pyruvic acid.
+na20.159|R1|It carries electrons from the cytochromes to photosystem I and is blue.
+na20.160|C1|On this way down the electrons lose energy. It pumps H⁺ across the thylakoid, and this drives ATP synthase.
+na20.161|R1|This is Mendel's second law, from the dihybrid cross with the ratio 9 : 3 : 3 : 1.
+na20.162|R1|Examples are tall or short. The set of alleles behind it is the genotype.
+na20.163|R1|Round peas show it: RR and Rr look the same.
+na20.164|C1|Both are chains of nucleotides. mRNA has ribose and uracil and is single-stranded.
+na20.165|C1|Meiosis mixes the genes, so each gamete is different. All body cells come from the zygote by mitosis.
+na20.166|R1|It binds to the promoter and builds RNA from the 5′ to the 3′ end.
+na20.167|R1|It is shown as a picture of the chromosomes in pairs by size. Man has 46.
+na20.168|R1|It takes place in zygotene of prophase I. Crossing over follows in pachytene.
+na20.169|R1|DNA is copied in the S phase of interphase.
+na20.170|C1|One strand of the gene is copied into RNA. Semi-conservative copying is the way of replication.
+na20.171|R1|Both have their own ring-shaped DNA, 70S ribosomes and a double membrane. Lynn Margulis made the idea known.
+na20.173|C1|Over many generations the better alleles become more common, and the population changes.
+na20.174|R1|An example is a plasmid that carries the human insulin gene.
+na20.175|R1|Each cycle of heating and cooling doubles the DNA; 30 cycles give about a billion copies.
+na20.176|C1|It makes the bonds of the sugar-phosphate chain. Cutting is done by restriction enzymes.
+na20.177|C1|Restriction enzymes are the scissors and ligase is the glue. A vector and a host cell are needed too.
+na20.178|C1|DNA is negative and moves to the positive end, and short pieces go faster. Its use in forensic work is only one application.
+na20.179|C1|An example is a bacterium that makes human insulin.
+na20.180|C2|PCR copies DNA and needs the four deoxyribonucleotides. Ribonucleotides belong to RNA.
+na20.181|C1|One glucose gives two pyruvates, with or without oxygen. What happens next depends on oxygen.
+na20.182|C2|The three others are true of enveloped viruses: their lipid coat comes from the host and is easily spoiled, so they do not last long outside. The odd one out is the tolerance.
+na20.183|C1|Helper T cells are lost, so germs that a healthy body controls can cause illness.
+na20.184|R1|It has its genome and its full capsid, and an envelope in some viruses. The capsid alone is only the protein coat.
+na20.185|C1|HIV is the cause of AIDS, because it destroys helper T cells.
+na20.187|C1|There is also a membrane and 70S ribosomes, but no nucleus.
+na20.188|C2|Coralline red algae lay down calcium carbonate, so they help to build reefs and limestone.
+na20.191|C1|The pigments and ATP synthase sit in the thylakoid membranes, which are stacked as grana.
+na20.192|C1|Its embryo has no amnion, so the eggs must be laid in water. Reptiles and birds are amniotes.
+na20.193|R1|The Casparian strip of the endodermis is waterproof, so water must pass through the living cells.
+na20.200|R1|They turn into plasma cells first. T cells act directly on cells.
+pu20.1|A1|F = mv²/r, so twice the speed gives 2² = 4 times the force.
+pu20.2|C1|After one full round it is back at the start: the displacement is zero, but the distance is 2πr.
+pu20.3|C1|Only transverse waves can be polarised, because they vibrate across the direction of travel in many planes.
+pu20.4|A1|The speed rises by about 0.6 m/s for each °C: 332 + 0.6 × 22 = 345.2 m/s.
+pu20.5|C1|The light of a star that moves away is shifted to red. The size of the shift gives its speed.
+pu20.6|A1|v = fλ = 40 × 0.05 m = 2 m/s.
+pu20.7|C1|At constant volume the gas does no work, so all the heat becomes internal energy.
+pu20.9|A1|V is proportional to 1/r. At twice the distance it is half: 0.5 V.
+pu20.10|C1|The molecules of the dielectric become polarised and set up an opposite field: E = E₀/εᵣ.
+pu20.11|C1|Distance never gets smaller with time. The slope, which is the speed, is positive for a moving body and zero at rest.
+pu20.16|A2|mgh = ½mv², so v = √(2 × 10 × 0.5) = √10 = 3.16 m/s. The mass cancels.
+pu20.17|A1|KE depends on v², so half the speed leaves (1/2)² = 1/4 of the energy.
+pu20.18|C1|Work against friction depends on the path and is lost as heat. The other three forces give the energy back.
+pu20.19|A2|Angular momentum is conserved: ⅖MR²ω stays the same. Half of R makes ω four times as large, so a day lasts 24/4 = 6 h.
+pu20.20|R1|360° ÷ 2π = 57.3°.
+pu20.21|C1|For the same power, a higher voltage needs a smaller current, and the loss is I²R.
+pu20.23|R1|It is the greatest reverse voltage that a diode can stand without breaking down.
+pu20.26|C1|E = hf, and violet has the highest frequency of visible light.
+pu20.28|C1|X-rays come from electrons, and γ rays from the nucleus. Their frequencies can overlap.
+pu20.29|A1|400 → 200 → 100 → 50 after three half-lives.
+pu20.30|R1|The thyroid collects iodine, so its radiation acts just there. The half-life is 8 days.
+pu20.31|C1|The energy is stored in the electric field between the plates: ½ε₀εᵣE² in each unit of volume.
+pu20.32|C1|R × C = (V/A) × (C/V) = C/A = second. RC is the time constant.
+pu20.33|A1|1000 W × 3600 s = 3.6 × 10⁶ J.
+pu20.34|A3|The volume stays the same. Twice the radius gives 4 times the area and 1/4 of the length, so R becomes (1/4)/4 = 1/16.
+pu20.35|C1|Its current grows in step with the voltage, so the graph is a straight line through the origin.
+pu20.36|C2|The resistance of a metal changes nearly in a straight line with temperature over a wide range, both above and below 0 °C. It bends only at very low temperatures.
+pu20.37|C2|The question means the magnetic field. Between two parallel currents in the same direction the two fields are opposite, so the field there is weak and the wires attract.
+pu20.39|R1|When the voltage goes up the current goes down, so the power stays nearly the same.
+pu20.40|C1|A current is induced only while the flux changes. Here nothing moves, so there is none.
+pu20.42|C1|The carbon with chlorine is joined to two other carbon atoms: 2-chloropropane.
+pu20.43|C2|The OR group of the alcohol takes the place of the halogen and an ether forms. Sodium alkoxide is used in practice (Williamson synthesis).
+pu20.44|C2|Of the names given, only this one has a ring with C=O and two methyl groups at its neighbours, carbons 2 and 6.
+pu20.45|R1|It is a weak acid from coal tar. Lister used it as the first antiseptic.
+pu20.46|C1|The phenoxide ion is stable, because the ring shares its negative charge. An alkoxide ion cannot do this.
+pu20.47|A2|The carbon next to CHO is α and carries CH₃. The next one is β and carries Cl.
+pu20.48|C1|Aldehydes and methyl ketones form a solid with sodium bisulphite. It is filtered off and split again with acid.
+pu20.49|C1|Propanone gives 2-propanol. Aldehydes give primary alcohols, and methanal gives methanol.
+pu20.50|C1|Three chlorine atoms pull electrons away and spread the charge of the ion. Its pKa is about 0.7.
+pu20.51|A1|CH₃COCl + H₂O → CH₃COOH + HCl.
+pu20.52|C1|Cl⁻ is the best leaving group. The order goes on to amide, the least reactive.
+pu20.53|R1|Simple proteins give only amino acids; compound ones also have another part; derived ones form when proteins break down.
+pu20.55|R1|It removes asparagine from the blood, which leukaemia cells need and cannot make.
+pu20.56|C1|Large ions such as K⁺ make the large superoxide ion O₂⁻ stable. Lithium gives a normal oxide and sodium a peroxide.
+pu20.57|A1|3Mg + N₂ → Mg₃N₂, from Mg²⁺ and N³⁻.
+pu20.58|C1|In each period the alkali metal has the largest atom, so little mass fills much space. Li, Na and K float on water.
+pu20.60|C1|A half-filled d subshell is more stable, so one 4s electron moves to 3d.
+pu20.62|C1|Arenes contain a benzene ring. CH₂=CH₂ is an alkene.
+pu20.63|C1|C₂H₆O can be ethanol, an alcohol, or dimethyl ether.
+pu20.64|C2|The ring cannot turn, so two groups on different carbons can be on the same or on opposite sides: cis and trans.
+pu20.65|R1|A ring has two hydrogen atoms less than the open chain CₙH₂ₙ₊₂.
+pu20.66|R1|Sulphur in SO₃ is short of electrons, because three oxygen atoms pull on it.
+pu20.67|A2|The longest chain has five carbons, with two methyl groups on C-2 and two on C-3.
+pu20.69|R1|Four single bonds point to the corners of a tetrahedron at 109.5°.
+pu20.70|C1|The methyl group pushes electrons into the ring, so electrophiles attack it more easily, at ortho and para places.
+pu20.71|A2|Kp = Kc(RT)^Δn. Here two moles give three, so Δn = +1. In the others the number of moles falls.
+pu20.72|R1|It works at about 200 atm and 400–500 °C with an iron catalyst.
+pu20.73|C1|Rate = k[A]⁰ = k, so both have the unit mol dm⁻³ s⁻¹.
+pu20.74|R1|It also shows the steps, that is the mechanism, of a reaction.
+pu20.75|A1|Rate = k[A]ⁿ, and 2ⁿ = 4 gives n = 2.
+pu20.76|C1|With a negative order, more of that substance makes the reaction slower.
+pu20.78|C1|Lattice energy cannot be measured directly, so it is found from other heats by Hess's law.
+pu20.80|A1|2x + 3(−2) = −2, so x = +2. This is the average of the two sulphur atoms.
+pu20.81|C1|They have seven outer electrons and need one more.
+pu20.82|R1|Loss of electrons makes the number go up, as Fe²⁺ → Fe³⁺.
+pu20.83|R1|It is 4.0 on Pauling's scale, because the atom is small and its nucleus pulls strongly.
+pu20.84|A1|sp has 50% s-character, sp² 33% and sp³ 25%.
+pu20.85|C2|Magnesium has a full 3s² subshell. Aluminium loses its single 3p electron more easily.
+pu20.86|R1|% yield = actual yield ÷ theoretical yield × 100.
+pu20.87|A2|Moles of atoms: H 10/1 = 10, N 10/14 = 0.71, O 10/16 = 0.63. Oxygen has the heaviest atom, so it has the fewest.
+pu20.88|A1|Dividing 6 : 12 : 6 by 6 gives 1 : 2 : 1.
+pu20.90|R1|The number 2 is n, and p means l = 1.
+pu20.91|C2|Na is [Ne]3s¹ and Cr is [Ar]3d⁵4s¹. Fe, Mn and He have two s electrons.
+pu20.92|C2|e/m falls as the mass grows. The question gives no charge for He and Be; Be has the greatest mass of the four.
+pu20.93|C1|d = PM/RT, so it rises with pressure and molar mass and falls with temperature.
+pu20.94|C1|The lower the pressure, the larger the total volume, and the less the molecules themselves count.
+pu20.95|C1|SO₂ is bent and has dipole–dipole forces. CO₂ is linear, so its dipoles cancel.
+pu20.97|C2|Bromine is a liquid at room temperature. The other three form molecular crystals when solid; dry ice is an example.
+pu20.100|C1|The added Cl⁻ makes [Na⁺][Cl⁻] larger than Ksp, and pure NaCl separates.
+pu20.101|R1|"Prefer" takes "to", not "than".
+pu20.102|R1|It comes from "accent": ac-cen-tu-ate, to stress.
+pu20.103|R1|It comes from "caution", a warning.
+pu20.104|R1|It has a double c and means odd or unusual.
+pu20.105|R1|Think of "finite" inside the word: de-finite.
+pu20.107|A1|Two different things joined by "and" are plural.
+pu20.109|A1|The travels belong to Gulliver, so an apostrophe is needed. The passive is "was written by".
+pu20.110|A1|"Umbrella" begins with a vowel sound.
+pu20.112|A1|A comparison needs "brighter than", and "the" stands before "moon".
+pu20.113|A1|"Had he lived" is the third conditional, so the main clause has "would have" + past participle.
+pu20.114|R1|"Carried" is the past simple. It can show a habit in the past.
+pu20.116|A1|"Innings" has the same form in the singular and the plural.
+pu20.117|A2|A comma stands before the person spoken to, and each exclamation takes its own mark.
+pu20.118|A1|Two persons take "were", and as subjects they are "he and I".
+pu20.119|A1|The subject is "every one", which is singular.
+pu20.120|A2|With "not only … but also" the verb agrees with the nearer subject, "son". He did not call; he was called.
+pu20.121|C1|More warm blood flows near the skin, so more heat is given off.
+pu20.122|C2|It builds up the salty medulla, and this draws water out of the collecting ducts.
+pu20.123|R1|It is the hypothalamus, a small part of the brain that also controls hunger and thirst.
+pu20.124|C1|It changes ammonia into urea and makes poisons and drugs harmless. The kidneys then remove the products.
+pu20.125|R1|This hormone of the adrenal cortex raises the uptake of Na⁺.
+pu20.126|R1|We move them at will through motor nerves of the somatic system.
+pu20.127|C1|The beat starts in the muscle itself, at the sinoatrial node. Nerves only change its speed.
+pu20.129|R1|Endorphins act like morphine on the same receptors, for example during hard exercise.
+pu20.130|C1|Oxytocin and contractions strengthen each other until the baby is born. The others are kept steady by negative feedback.
+pu20.131|C1|Every neuron has a cell body with a nucleus. Many have no myelin, and so no nodes and no Schwann cell sheath.
+pu20.132|R1|The axon carries impulses away from the cell body, sometimes over a metre.
+pu20.133|R1|The impulse crosses the small gap with the help of a chemical transmitter.
+pu20.134|R1|The word comes from the Latin for month. The uterine cycle is only the part in the uterus.
+pu20.135|R1|HIV also passes through blood and from mother to child. Cholera spreads by water and dengue by mosquitoes.
+pu20.138|C1|A man has only one X, so a single recessive allele already shows. Colour blindness is an example.
+pu20.139|R1|An example is blood group AB, in which both A and B antigens are formed.
+pu20.141|C1|Animal cells have no wall, only a membrane. Plants, fungi and most bacteria have one.
+pu20.142|C1|The others are eukaryotes with 80S ribosomes in the cytoplasm; 70S ones occur only in their organelles.
+pu20.146|C1|Its vesicles form the cell plate and bring pectin and other wall matter.
+pu20.147|C2|Water pushes the fatty tails together, so the lipids stay in a double layer.
+pu20.148|C1|The poles of water surround ions and polar molecules and pull them apart.
+pu20.149|C1|C–H bonds give much energy when they are oxidised. Fats have little oxygen, so there is more to burn.
+pu20.150|R1|Oleic acid, C₁₈H₃₄O₂, has one double bond.
+pu20.151|R1|For glucose n = 6: C₆(H₂O)₆.
+pu20.156|R1|CO₂ joins RuBP, and the 6-carbon product at once splits into two molecules of 3-PGA.
+pu20.157|C1|As ribulose bisphosphate it takes up CO₂ in the Calvin cycle.
+pu20.158|C1|The Calvin cycle uses CO₂, ATP and NADPH. The others start from pyruvic acid.
+pu20.159|R1|It carries electrons from the cytochromes to photosystem I and is blue.
+pu20.160|C1|On this way down the electrons lose energy. It pumps H⁺ across the thylakoid, and this drives ATP synthase.
+pu20.161|R1|This is Mendel's second law, from the dihybrid cross with the ratio 9 : 3 : 3 : 1.
+pu20.162|R1|Examples are tall or short. The set of alleles behind it is the genotype.
+pu20.163|R1|Round peas show it: RR and Rr look the same.
+pu20.164|C1|Both are chains of nucleotides. mRNA has ribose and uracil and is single-stranded.
+pu20.165|C1|Meiosis mixes the genes, so each gamete is different. All body cells come from the zygote by mitosis.
+pu20.166|R1|It binds to the promoter and builds RNA from the 5′ to the 3′ end.
+pu20.167|R1|It is shown as a picture of the chromosomes in pairs by size. Man has 46.
+pu20.168|R1|It takes place in zygotene of prophase I. Crossing over follows in pachytene.
+pu20.169|R1|DNA is copied in the S phase of interphase.
+pu20.170|C1|One strand of the gene is copied into RNA. Semi-conservative copying is the way of replication.
+pu20.171|R1|Both have their own ring-shaped DNA, 70S ribosomes and a double membrane. Lynn Margulis made the idea known.
+pu20.173|C1|Over many generations the better alleles become more common, and the population changes.
+pu20.174|R1|An example is a plasmid that carries the human insulin gene.
+pu20.175|R1|Each cycle of heating and cooling doubles the DNA; 30 cycles give about a billion copies.
+pu20.176|C1|It makes the bonds of the sugar-phosphate chain. Cutting is done by restriction enzymes.
+pu20.177|C1|Restriction enzymes are the scissors and ligase is the glue. A vector and a host cell are needed too.
+pu20.178|C1|DNA is negative and moves to the positive end, and short pieces go faster. Its use in forensic work is only one application.
+pu20.179|C1|An example is a bacterium that makes human insulin.
+pu20.180|C2|PCR copies DNA and needs the four deoxyribonucleotides. Ribonucleotides belong to RNA.
+pu20.182|C2|The three others are true of enveloped viruses: their lipid coat comes from the host and is easily spoiled, so they do not last long outside. The odd one out is the tolerance.
+pu20.183|C1|Helper T cells are lost, so germs that a healthy body controls can cause illness.
+pu20.184|R1|It has its genome and its full capsid, and an envelope in some viruses. The capsid alone is only the protein coat.
+pu20.185|C1|HIV is the cause of AIDS, because it destroys helper T cells.
+pu20.187|C1|There is also a membrane and 70S ribosomes, but no nucleus.
+pu20.188|C2|Coralline red algae lay down calcium carbonate, so they help to build reefs and limestone.
+pu20.191|C1|The pigments and ATP synthase sit in the thylakoid membranes, which are stacked as grana.
+pu20.192|C1|Its embryo has no amnion, so the eggs must be laid in water. Reptiles and birds are amniotes.
+pu20.193|R1|The Casparian strip of the endodermis is waterproof, so water must pass through the living cells.
+pu20.200|R1|They turn into plasma cells first. T cells act directly on cells.
+si20.141|A1|F = mv²/r, so twice the speed gives 2² = 4 times the force.
+si20.142|C1|After one full round it is back at the start: the displacement is zero, but the distance is 2πr.
+si20.143|C1|Only transverse waves can be polarised, because they vibrate across the direction of travel in many planes.
+si20.144|A1|The speed rises by about 0.6 m/s for each °C: 332 + 0.6 × 22 = 345.2 m/s.
+si20.145|C1|The light of a star that moves away is shifted to red. The size of the shift gives its speed.
+si20.146|A1|v = fλ = 40 × 0.05 m = 2 m/s.
+si20.147|C1|At constant volume the gas does no work, so all the heat becomes internal energy.
+si20.149|A1|V is proportional to 1/r. At twice the distance it is half: 0.5 V.
+si20.150|C1|The molecules of the dielectric become polarised and set up an opposite field: E = E₀/εᵣ.
+si20.151|C1|Distance never gets smaller with time. The slope, which is the speed, is positive for a moving body and zero at rest.
+si20.156|A2|mgh = ½mv², so v = √(2 × 10 × 0.5) = √10 = 3.16 m/s. The mass cancels.
+si20.157|A1|KE depends on v², so half the speed leaves (1/2)² = 1/4 of the energy.
+si20.158|C1|Work against friction depends on the path and is lost as heat. The other three forces give the energy back.
+si20.159|A2|Angular momentum is conserved: ⅖MR²ω stays the same. Half of R makes ω four times as large, so a day lasts 24/4 = 6 h.
+si20.160|R1|360° ÷ 2π = 57.3°.
+si20.161|C1|For the same power, a higher voltage needs a smaller current, and the loss is I²R.
+si20.163|R1|It is the greatest reverse voltage that a diode can stand without breaking down.
+si20.166|C1|E = hf, and violet has the highest frequency of visible light.
+si20.168|C1|X-rays come from electrons, and γ rays from the nucleus. Their frequencies can overlap.
+si20.169|A1|400 → 200 → 100 → 50 after three half-lives.
+si20.170|R1|The thyroid collects iodine, so its radiation acts just there. The half-life is 8 days.
+si20.171|C1|The energy is stored in the electric field between the plates: ½ε₀εᵣE² in each unit of volume.
+si20.172|C1|R × C = (V/A) × (C/V) = C/A = second. RC is the time constant.
+si20.173|A1|1000 W × 3600 s = 3.6 × 10⁶ J.
+si20.174|A3|The volume stays the same. Twice the radius gives 4 times the area and 1/4 of the length, so R becomes (1/4)/4 = 1/16.
+si20.175|C1|Its current grows in step with the voltage, so the graph is a straight line through the origin.
+si20.176|C2|The resistance of a metal changes nearly in a straight line with temperature over a wide range, both above and below 0 °C. It bends only at very low temperatures.
+si20.177|C2|The question means the magnetic field. Between two parallel currents in the same direction the two fields are opposite, so the field there is weak and the wires attract.
+si20.179|R1|When the voltage goes up the current goes down, so the power stays nearly the same.
+si20.180|C1|A current is induced only while the flux changes. Here nothing moves, so there is none.
+si20.82|C1|The carbon with chlorine is joined to two other carbon atoms: 2-chloropropane.
+si20.83|C2|The OR group of the alcohol takes the place of the halogen and an ether forms. Sodium alkoxide is used in practice (Williamson synthesis).
+si20.84|C2|Of the names given, only this one has a ring with C=O and two methyl groups at its neighbours, carbons 2 and 6.
+si20.85|R1|It is a weak acid from coal tar. Lister used it as the first antiseptic.
+si20.86|C1|The phenoxide ion is stable, because the ring shares its negative charge. An alkoxide ion cannot do this.
+si20.87|A2|The carbon next to CHO is α and carries CH₃. The next one is β and carries Cl.
+si20.88|C1|Aldehydes and methyl ketones form a solid with sodium bisulphite. It is filtered off and split again with acid.
+si20.89|C1|Propanone gives 2-propanol. Aldehydes give primary alcohols, and methanal gives methanol.
+si20.90|C1|Three chlorine atoms pull electrons away and spread the charge of the ion. Its pKa is about 0.7.
+si20.91|A1|CH₃COCl + H₂O → CH₃COOH + HCl.
+si20.92|C1|Cl⁻ is the best leaving group. The order goes on to amide, the least reactive.
+si20.93|R1|Simple proteins give only amino acids; compound ones also have another part; derived ones form when proteins break down.
+si20.95|R1|It removes asparagine from the blood, which leukaemia cells need and cannot make.
+si20.96|C1|Large ions such as K⁺ make the large superoxide ion O₂⁻ stable. Lithium gives a normal oxide and sodium a peroxide.
+si20.97|A1|3Mg + N₂ → Mg₃N₂, from Mg²⁺ and N³⁻.
+si20.98|C1|In each period the alkali metal has the largest atom, so little mass fills much space. Li, Na and K float on water.
+si20.100|C1|A half-filled d subshell is more stable, so one 4s electron moves to 3d.
+si20.102|C1|Arenes contain a benzene ring. CH₂=CH₂ is an alkene.
+si20.103|C1|C₂H₆O can be ethanol, an alcohol, or dimethyl ether.
+si20.104|C2|The ring cannot turn, so two groups on different carbons can be on the same or on opposite sides: cis and trans.
+si20.105|R1|A ring has two hydrogen atoms less than the open chain CₙH₂ₙ₊₂.
+si20.106|R1|Sulphur in SO₃ is short of electrons, because three oxygen atoms pull on it.
+si20.107|A2|The longest chain has five carbons, with two methyl groups on C-2 and two on C-3.
+si20.109|R1|Four single bonds point to the corners of a tetrahedron at 109.5°.
+si20.110|C1|The methyl group pushes electrons into the ring, so electrophiles attack it more easily, at ortho and para places.
+si20.111|A2|Kp = Kc(RT)^Δn. Here two moles give three, so Δn = +1. In the others the number of moles falls.
+si20.112|R1|It works at about 200 atm and 400–500 °C with an iron catalyst.
+si20.113|C1|Rate = k[A]⁰ = k, so both have the unit mol dm⁻³ s⁻¹.
+si20.114|R1|It also shows the steps, that is the mechanism, of a reaction.
+si20.115|A1|Rate = k[A]ⁿ, and 2ⁿ = 4 gives n = 2.
+si20.116|C1|With a negative order, more of that substance makes the reaction slower.
+si20.118|C1|Lattice energy cannot be measured directly, so it is found from other heats by Hess's law.
+si20.120|A1|2x + 3(−2) = −2, so x = +2. This is the average of the two sulphur atoms.
+si20.121|C1|They have seven outer electrons and need one more.
+si20.122|R1|Loss of electrons makes the number go up, as Fe²⁺ → Fe³⁺.
+si20.123|R1|It is 4.0 on Pauling's scale, because the atom is small and its nucleus pulls strongly.
+si20.124|A1|sp has 50% s-character, sp² 33% and sp³ 25%.
+si20.125|C2|Magnesium has a full 3s² subshell. Aluminium loses its single 3p electron more easily.
+si20.126|R1|% yield = actual yield ÷ theoretical yield × 100.
+si20.127|A2|Moles of atoms: H 10/1 = 10, N 10/14 = 0.71, O 10/16 = 0.63. Oxygen has the heaviest atom, so it has the fewest.
+si20.128|A1|Dividing 6 : 12 : 6 by 6 gives 1 : 2 : 1.
+si20.130|R1|The number 2 is n, and p means l = 1.
+si20.131|C2|Na is [Ne]3s¹ and Cr is [Ar]3d⁵4s¹. Fe, Mn and He have two s electrons.
+si20.132|C2|e/m falls as the mass grows. The question gives no charge for He and Be; Be has the greatest mass of the four.
+si20.133|C1|d = PM/RT, so it rises with pressure and molar mass and falls with temperature.
+si20.134|C1|The lower the pressure, the larger the total volume, and the less the molecules themselves count.
+si20.135|C1|SO₂ is bent and has dipole–dipole forces. CO₂ is linear, so its dipoles cancel.
+si20.137|C2|Bromine is a liquid at room temperature. The other three form molecular crystals when solid; dry ice is an example.
+si20.140|C1|The added Cl⁻ makes [Na⁺][Cl⁻] larger than Ksp, and pure NaCl separates.
+si20.181|R1|"Prefer" takes "to", not "than".
+si20.182|R1|It comes from "accent": ac-cen-tu-ate, to stress.
+si20.183|R1|It comes from "caution", a warning.
+si20.184|R1|It has a double c and means odd or unusual.
+si20.185|R1|Think of "finite" inside the word: de-finite.
+si20.187|A1|Two different things joined by "and" are plural.
+si20.189|A1|The travels belong to Gulliver, so an apostrophe is needed. The passive is "was written by".
+si20.190|A1|"Umbrella" begins with a vowel sound.
+si20.192|A1|A comparison needs "brighter than", and "the" stands before "moon".
+si20.193|A1|"Had he lived" is the third conditional, so the main clause has "would have" + past participle.
+si20.194|R1|"Carried" is the past simple. It can show a habit in the past.
+si20.196|A1|"Innings" has the same form in the singular and the plural.
+si20.197|A2|A comma stands before the person spoken to, and each exclamation takes its own mark.
+si20.198|A1|Two persons take "were", and as subjects they are "he and I".
+si20.199|A1|The subject is "every one", which is singular.
+si20.200|A2|With "not only … but also" the verb agrees with the nearer subject, "son". He did not call; he was called.
+si20.1|C1|More warm blood flows near the skin, so more heat is given off.
+si20.2|C2|It builds up the salty medulla, and this draws water out of the collecting ducts.
+si20.3|R1|It is the hypothalamus, a small part of the brain that also controls hunger and thirst.
+si20.4|C1|It changes ammonia into urea and makes poisons and drugs harmless. The kidneys then remove the products.
+si20.5|R1|This hormone of the adrenal cortex raises the uptake of Na⁺.
+si20.6|R1|We move them at will through motor nerves of the somatic system.
+si20.7|C1|The beat starts in the muscle itself, at the sinoatrial node. Nerves only change its speed.
+si20.9|R1|Endorphins act like morphine on the same receptors, for example during hard exercise.
+si20.10|C1|Oxytocin and contractions strengthen each other until the baby is born. The others are kept steady by negative feedback.
+si20.11|C1|Every neuron has a cell body with a nucleus. Many have no myelin, and so no nodes and no Schwann cell sheath.
+si20.12|R1|The axon carries impulses away from the cell body, sometimes over a metre.
+si20.13|R1|The impulse crosses the small gap with the help of a chemical transmitter.
+si20.14|R1|The word comes from the Latin for month. The uterine cycle is only the part in the uterus.
+si20.15|R1|HIV also passes through blood and from mother to child. Cholera spreads by water and dengue by mosquitoes.
+si20.18|C1|A man has only one X, so a single recessive allele already shows. Colour blindness is an example.
+si20.19|R1|An example is blood group AB, in which both A and B antigens are formed.
+si20.21|C1|Animal cells have no wall, only a membrane. Plants, fungi and most bacteria have one.
+si20.22|C1|The others are eukaryotes with 80S ribosomes in the cytoplasm; 70S ones occur only in their organelles.
+si20.26|C1|Its vesicles form the cell plate and bring pectin and other wall matter.
+si20.27|C2|Water pushes the fatty tails together, so the lipids stay in a double layer.
+si20.28|C1|The poles of water surround ions and polar molecules and pull them apart.
+si20.29|C1|C–H bonds give much energy when they are oxidised. Fats have little oxygen, so there is more to burn.
+si20.30|R1|Oleic acid, C₁₈H₃₄O₂, has one double bond.
+si20.31|R1|For glucose n = 6: C₆(H₂O)₆.
+si20.33|C1|The active site is stiff and fits only one kind of substrate, as a lock fits its key.
+si20.36|R1|CO₂ joins RuBP, and the 6-carbon product at once splits into two molecules of 3-PGA.
+si20.37|C1|As ribulose bisphosphate it takes up CO₂ in the Calvin cycle.
+si20.38|C1|The Calvin cycle uses CO₂, ATP and NADPH. The others start from pyruvic acid.
+si20.39|R1|It carries electrons from the cytochromes to photosystem I and is blue.
+si20.40|C1|On this way down the electrons lose energy. It pumps H⁺ across the thylakoid, and this drives ATP synthase.
+si20.41|R1|This is Mendel's second law, from the dihybrid cross with the ratio 9 : 3 : 3 : 1.
+si20.42|R1|Examples are tall or short. The set of alleles behind it is the genotype.
+si20.43|R1|Round peas show it: RR and Rr look the same.
+si20.44|C1|Both are chains of nucleotides. mRNA has ribose and uracil and is single-stranded.
+si20.45|C1|Meiosis mixes the genes, so each gamete is different. All body cells come from the zygote by mitosis.
+si20.46|R1|It binds to the promoter and builds RNA from the 5′ to the 3′ end.
+si20.47|R1|It is shown as a picture of the chromosomes in pairs by size. Man has 46.
+si20.48|R1|It takes place in zygotene of prophase I. Crossing over follows in pachytene.
+si20.49|R1|DNA is copied in the S phase of interphase.
+si20.50|C1|One strand of the gene is copied into RNA. Semi-conservative copying is the way of replication.
+si20.51|R1|Both have their own ring-shaped DNA, 70S ribosomes and a double membrane. Lynn Margulis made the idea known.
+si20.53|C1|Over many generations the better alleles become more common, and the population changes.
+si20.54|R1|An example is a plasmid that carries the human insulin gene.
+si20.55|R1|Each cycle of heating and cooling doubles the DNA; 30 cycles give about a billion copies.
+si20.56|C1|It makes the bonds of the sugar-phosphate chain. Cutting is done by restriction enzymes.
+si20.57|C1|Restriction enzymes are the scissors and ligase is the glue. A vector and a host cell are needed too.
+si20.58|C1|DNA is negative and moves to the positive end, and short pieces go faster. Its use in forensic work is only one application.
+si20.59|C1|An example is a bacterium that makes human insulin.
+si20.60|C2|PCR copies DNA and needs the four deoxyribonucleotides. Ribonucleotides belong to RNA.
+si20.61|C1|One glucose gives two pyruvates, with or without oxygen. What happens next depends on oxygen.
+si20.62|C2|The three others are true of enveloped viruses: their lipid coat comes from the host and is easily spoiled, so they do not last long outside. The odd one out is the tolerance.
+si20.63|C1|Helper T cells are lost, so germs that a healthy body controls can cause illness.
+si20.64|R1|It has its genome and its full capsid, and an envelope in some viruses. The capsid alone is only the protein coat.
+si20.65|C1|HIV is the cause of AIDS, because it destroys helper T cells.
+si20.67|C1|There is also a membrane and 70S ribosomes, but no nucleus.
+si20.68|C2|Coralline red algae lay down calcium carbonate, so they help to build reefs and limestone.
+si20.71|C1|The pigments and ATP synthase sit in the thylakoid membranes, which are stacked as grana.
+si20.72|C1|Its embryo has no amnion, so the eggs must be laid in water. Reptiles and birds are amniotes.
+si20.73|R1|The Casparian strip of the endodermis is waterproof, so water must pass through the living cells.
+si20.80|R1|They turn into plasma cells first. T cells act directly on cells.
+na20.8|C1|It depends on the temperature only, and that does not change here.
+si20.17|C2|All three are X-linked recessive traits, and that is not among the first four options.

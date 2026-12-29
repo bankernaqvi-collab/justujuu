@@ -368,6 +368,20 @@
    1,
    "",
    "dup"
+  ],
+  [
+   "English",
+   116,
+   "Pick the correct option: His first innings consists of four 6s and three 4s.",
+   [
+    "His first inning's consists of four 6 and three 4.",
+    "His first innings consists of four 6's and three 4's.",
+    "His first inning consists of four 6's and three 4's.",
+    "His first inning's consist of four 6's and three 4's."
+   ],
+   1,
+   "",
+   ""
   ]
  ],
  "balochistan-2023": [
@@ -424,6 +438,180 @@
    ],
    0,
    "Biology",
+   ""
+  ]
+ ],
+ "nums-2021": [
+  [
+   "Chemistry",
+   121,
+   "200 atm pressure in Haber's process used for:",
+   [
+    "Better yield",
+    "Lower yield",
+    "Lower rate",
+    "Cost decrease"
+   ],
+   0,
+   "",
+   ""
+  ]
+ ],
+ "punjab-2020": [
+  [
+   "Chemistry",
+   93,
+   "According to the general gas equation density of an ideal gas depends upon:",
+   [
+    "Pressure",
+    "Temperature",
+    "Molar mass of the gas",
+    "All of above"
+   ],
+   3,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   94,
+   "The actual volume of gas molecules is considered negligible at following pressures:",
+   [
+    "2 atm",
+    "4 atm",
+    "6 atm",
+    "8 atm"
+   ],
+   0,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   95,
+   "CO2 and SO2 both are triatomic molecules but heat of vaporization of SO2 is greater than that of CO2 due to:",
+   [
+    "High electronegativity of S",
+    "Greater size of SO2",
+    "SO2 is polar and CO2 is non-polar",
+    "SO2 is more acidic than CO2"
+   ],
+   2,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   96,
+   "Which of the following has the lowest vapour pressure at 20°C?",
+   [
+    "Diethyl ether",
+    "Chloroform",
+    "Carbon tetrachloride",
+    "Water"
+   ],
+   3,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   97,
+   "Which of the following is not a molecular solid?",
+   [
+    "Bromine",
+    "Sulphur",
+    "Phosphorus",
+    "Carbon dioxide"
+   ],
+   0,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   98,
+   "The lattice energy is also called as:",
+   [
+    "Energy of affinity",
+    "Bond energy",
+    "Crystal energy",
+    "Potential energy"
+   ],
+   1,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   99,
+   "For a gaseous phase reaction, when number of moles of reactants and products are equal:",
+   [
+    "The values of Kp and Kc are different",
+    "The values of Kp is greater than Kc",
+    "The values of Kc is greater than Kp",
+    "The values of Kp and Kc are the same"
+   ],
+   3,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   100,
+   "Purification of table salt (NaCl) by passing HCl gas through its saturated aqueous solution is an example of:",
+   [
+    "Law of mass action",
+    "Hess's law",
+    "Common ion effect",
+    "Henry's law"
+   ],
+   2,
+   "",
+   ""
+  ],
+  [
+   "English",
+   101,
+   "We prefer fruits ______ sweets.",
+   [
+    "To",
+    "On",
+    "Over",
+    "From"
+   ],
+   0,
+   "",
+   ""
+  ]
+ ],
+ "sindh-2020": [
+  [
+   "English",
+   196,
+   "Pick the correct option: His first innings consists of four 6s and three 4s.",
+   [
+    "His first inning's consists of four 6 and three 4.",
+    "His first innings consists of four 6's and three 4's.",
+    "His first inning consists of four 6's and three 4's.",
+    "His first inning's consist of four 6's and three 4's."
+   ],
+   1,
+   "",
+   ""
+  ],
+  [
+   "Chemistry",
+   104,
+   "Which of the following compounds show geometric isomerism?",
+   [
+    "[Figure] Cyclopropane triangle with CH3 above and CH3 below on the right-hand carbon (1,1-dimethylcyclopropane)",
+    "[Figure] Cyclopropane triangle with CH3 on the top carbon and CH3 on the left carbon, each with H on the opposite face (1,2-dimethylcyclopropane)",
+    "[Figure] Cyclopropane triangle with H above and H below on the right-hand carbon",
+    "[Figure] Plain cyclopropane triangle (no substituents)"
+   ],
+   1,
+   "",
    ""
   ]
  ]

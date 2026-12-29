@@ -1,0 +1,127 @@
+nu21.2|A1|ΔU = Q − W = 42 − 32 = 10 J. The gas used part of the heat to push outwards.
+nu21.3|R1|Heat given = rise of internal energy + work done: no energy is lost or made.
+nu21.4|R1|The product RC has the unit of time. In one time constant a capacitor charges to 63% of its full charge.
+nu21.5|R1|In parallel both have the same voltage and their charges add up, so the capacitances add up too.
+nu21.6|R1|One farad is one coulomb per volt.
+nu21.10|C1|R = v² sin 2θ / g is largest when sin 2θ = 1, that is, at 2θ = 90°.
+nu21.11|C1|Momentum p = mv has the direction of the velocity, so it is a vector.
+nu21.12|C1|Momentum and total energy are conserved in every collision. In an elastic one kinetic energy is conserved as well.
+nu21.13|R1|Slope = change of displacement ÷ time taken, which is velocity.
+nu21.14|C1|v = √(2gh) has no mass in it. Without air both reach about 44 m/s.
+nu21.15|A1|W = F × d = 10 × 250 = 2500 J. The weight is already in newtons.
+nu21.16|A1|KE depends on v², so half the speed leaves (1/2)² = 1/4 of the kinetic energy.
+nu21.17|C2|U = −GMm/r. With half the radius and the same mass, its size becomes twice as large.
+nu21.18|C1|P = W/t = F × d/t = F × v.
+nu21.19|A1|1° = π/180 = 0.0175 radian.
+nu21.20|A1|θ = S/r = 2 m ÷ 1 m = 2 rad.
+nu21.21|A2|F = mv²/r. The speed gives a factor 4 and the radius 1/2, so the force becomes 4 × 1/2 = 2 times.
+nu21.22|R1|From S = rθ, dividing by time gives v = rω. The relation for acceleration is a = rα.
+nu21.23|A1|v = fλ = 100 × 0.01 m = 1 m/s.
+nu21.24|A2|f is proportional to 1/√m. For 4 times the frequency the mass must be 1/4² = 1/16.
+nu21.25|R1|Each wavelength that passes is one complete wave, and waves per second is the frequency.
+nu21.26|A1|The speed rises by 0.61 m/s for each °C: 332 + 0.61 × 10 = 338.1 m/s.
+nu21.28|R1|At constant volume no work is done, so all the heat goes into internal energy.
+nu21.29|A1|In parallel C = C₁ + C₂ = 2 + 6 = 8 μF.
+nu21.30|C1|C = ε₀εᵣA/d contains the area, the distance and the medium, but not the temperature.
+nu21.31|R1|A source gives the greatest power when the load resistance equals its own internal resistance.
+nu21.32|A2|Half the radius gives 1/4 of the area. For the same wire drawn out the length becomes 4 times, so R becomes 4 × 4 = 16 times.
+nu21.33|C1|F = qvB sin θ, and sin 0° = 0. Without a force the path stays straight.
+nu21.34|C1|Φ = BA cos θ, and cos 0° = 1 is the largest value.
+nu21.35|R1|The current makes 50 complete cycles each second at about 220–230 V.
+nu21.36|R1|It changes an alternating voltage by mutual induction between two coils.
+nu21.37|R1|The minus sign in Faraday's law shows this. It follows from the conservation of energy.
+nu21.38|A1|One hour is 60/20 = 3 half-lives, and (1/2)³ = 1/8.
+nu21.39|C1|Gamma rays have no charge and no mass and the highest energy here. Thick lead or concrete is needed to weaken them.
+nu21.41|R1|The endometrium is the inner lining of the uterus, thick and rich in blood at that time.
+nu21.42|R1|These coiled tubes of the testis make the sperms, which then ripen in the epididymis.
+nu21.43|R1|FSH and LH come from the anterior pituitary. The hypothalamus gives only the releasing hormone, GnRH.
+nu21.44|R1|Hyaline cartilage is the most common kind. Elastic cartilage is in the ear flap, and fibrous cartilage in the discs of the spine.
+nu21.46|R1|The round head of the humerus turns in the socket of the shoulder blade. Elbow and knee are hinge joints.
+nu21.47|R1|The sodium–potassium pump keeps Na⁺ about ten times higher outside, and K⁺ about thirty times higher inside.
+nu21.49|C1|ADH makes the collecting ducts take back more water, so less urine is formed.
+nu21.50|R1|They are made in the presynaptic neuron, kept in its vesicles and released into the cleft.
+nu21.52|R1|It comes from the interstitial (Leydig) cells of the testis under the action of LH.
+nu21.54|R1|FSH makes the follicle grow, and the growing follicle gives oestrogen.
+nu21.55|C1|Oestrogen and progesterone also take part, but they come from the ovary, not from the pituitary.
+nu21.56|C1|Only sons get the Y chromosome of the father. An example is maleness itself through the SRY gene.
+nu21.57|R1|Examples are RR and rr. With two different alleles, as in Rr, it is heterozygous.
+nu21.58|C1|The wings of birds and insects are an example. Homologous organs have the same basic structure but may do different work.
+nu21.59|C1|Cytokines are given off by T cells and other cells. Antibodies are proteins and secrete nothing.
+nu21.60|C1|The acid opens the pepsinogen molecule. The first pepsin formed then changes more pepsinogen.
+nu21.61|C1|Labour is positive feedback: oxytocin makes contractions stronger, and these cause more oxytocin until the baby is born.
+nu21.62|C2|The cell bodies of sensory neurons lie outside the cord, in the dorsal root ganglia. The grey matter has interneurons with their axons and the bodies of motor neurons.
+nu21.63|C1|Above the best temperature the bonds that hold the enzyme's shape begin to break.
+nu21.64|C1|When enough product has formed, it binds to the first enzyme of its own pathway and slows it.
+nu21.66|C1|Heat breaks the weak bonds of the enzyme, so the active site loses its shape.
+nu21.67|C1|Darwin saw that individuals differ but did not know why. Mutations were described only later, by de Vries.
+nu21.68|C2|Lamarck explained such features by use and disuse and by the inheritance of acquired characters.
+nu21.69|C2|Interferons are signal proteins themselves. They warn nearby cells and call up immune cells, but secrete nothing.
+nu21.70|R1|It protects vitamin B12 until it is taken up in the ileum. Without it pernicious anaemia follows.
+nu21.71|C2|Sight, smell and taste start some flow. Protein in the stomach releases gastrin, which causes the largest share.
+nu21.72|C1|Immunoglobulins are made by plasma cells. The liver makes most other plasma proteins, such as albumin.
+nu21.73|R1|Pepsin comes from the stomach. The pancreas gives trypsinogen, lipase and amylase.
+nu21.74|R1|The left ventricle pumps blood into the aorta for the whole body, so it has the thickest wall.
+nu21.75|R1|Lungs belong to the respiratory system. The spleen is the largest lymphoid organ.
+nu21.76|C1|Collagen and elastic fibres support the thin wall. Haemoglobin is in the red cells, not in the wall.
+nu21.77|C1|They use up the space and food, so harmful bacteria find it hard to settle.
+nu21.78|R1|Endospores survive heat, drying and chemicals. Cysts resist drying but not heat.
+nu21.79|R1|B and T lymphocytes recognise antigens and form memory cells.
+nu21.80|R1|Salivary amylase starts to break starch into maltose.
+nu21.82|R1|Here fibrous cartilage joins the bones and lets them move only a little.
+nu21.83|C1|Without blood vessels, food and oxygen reach its cells only slowly by diffusion.
+nu21.84|C1|Its cells usually have one nucleus each. Many nuclei in one cell are typical of skeletal muscle.
+nu21.85|R1|It lets out Ca²⁺ for contraction and pumps it back for relaxation.
+nu21.86|R1|A small gap, the synaptic cleft, lies between the two neurons and is crossed by a transmitter.
+nu21.87|C1|Hormones of the adrenal cortex and the sex hormones are steroids. ADH and insulin are made of amino acids, and thyroxin comes from tyrosine.
+nu21.88|C1|Parathormone raises blood calcium by taking it from bone. Too little of it causes muscle cramps (tetany).
+nu21.89|R1|Collagen fibres give both tissues their toughness.
+nu21.90|R1|They bind away from the active site and change its shape, so more substrate does not help.
+nu21.91|R1|For human enzymes the best value is about 37 °C, which is nearest to 40 °C.
+nu21.92|C1|The inhibitor fits the active site and keeps the substrate out. More substrate can overcome it.
+nu21.93|C1|The excited P700 loses an electron, and loss of electrons is oxidation.
+nu21.94|R1|ATP gives energy and NADPH gives hydrogen to reduce carbon dioxide to sugar.
+nu21.95|R1|Oxygen is given off as well. Glucose forms only later, from the Calvin cycle.
+nu21.96|R1|They are only about 0.1–0.3 μm wide and have no cell wall.
+nu21.97|R1|The tonoplast is the single membrane around the large vacuole of a plant cell.
+nu21.99|A1|"Soup" is singular, so the verb takes -s. Verbs of sense like "taste" are not used in the continuous here.
+nu21.111|A2|Two full sentences that belong together are joined by a semicolon. A comma alone is a comma splice.
+nu21.113|A1|A yes-or-no question in reported speech begins with "whether" or "if".
+nu21.114|A1|With "neither … nor" the verb agrees with the nearer subject. "Teacher" is singular, so "was".
+nu21.115|C1|A larger surface makes evaporation and condensation faster by the same factor, so the vapour pressure stays the same.
+nu21.116|C1|Alcohol molecules are held together by hydrogen bonds; ether molecules have no O–H group to form them.
+nu21.117|C2|Pressing melts a little ice at the contact. The water freezes again and new hydrogen bonds join the cubes.
+nu21.118|R1|The coordination number of both ions is 6.
+nu21.119|C1|F⁻ is the smallest of the halide ions, so it comes closest to Na⁺ and is held most strongly.
+nu21.120|C1|The free electrons carry the energy of heat quickly from the hot end to the cold end.
+nu21.121|C1|N₂ + 3H₂ ⇌ 2NH₃ goes from 4 moles to 2. High pressure pushes it to the side with fewer moles, so more ammonia forms.
+nu21.122|C1|A catalyst speeds up both directions equally. The position of the equilibrium does not change.
+nu21.123|R1|This is a rough rule for many reactions near room temperature: the number of effective collisions about doubles.
+nu21.124|R1|Molecules that collide with less than this energy only bounce apart.
+nu21.125|C1|Work depends on the path taken. Pressure, volume and temperature depend only on the present state.
+nu21.126|R1|It is the energy given out when gaseous ions form one mole of the solid crystal.
+nu21.127|R2|NO + O₃ → NO₂ + O₂ has rate = k[NO][O₃], and 1 + 1 = 2.
+nu21.128|R1|Positive ions gain electrons at the cathode, and gain of electrons is reduction.
+nu21.129|C1|A small atom with a strong effective nuclear pull attracts the shared electrons best.
+nu21.130|R1|Electron pairs around the central atom stay as far apart as possible, and this fixes the shape.
+nu21.131|C1|Carbon in methane has four single bonds at 109.5°. BF₃ and C₂H₄ are sp², BeCl₂ is sp.
+nu21.132|C1|Bond length changes with the bond order, the s-character and the polarity, not with the ionisation energy.
+nu21.133|C1|Solid metals can be beaten and drawn. Mercury is a metal too, but liquid at room temperature.
+nu21.134|R1|In a body-centred cube the atom in the middle touches the eight at the corners.
+nu21.135|R1|A catalyst works at lower temperature and gives more branched and aromatic hydrocarbons, so a higher octane number.
+nu21.136|R1|Both have rings of carbon atoms only. Cyclohexane is alicyclic, benzene aromatic.
+nu21.137|C1|Benzene + CH₃COCl with AlCl₃ gives C₆H₅COCH₃, a Friedel–Crafts acylation.
+nu21.138|R1|A ring needs one more C–C bond than a chain, so it has two hydrogen atoms less.
+nu21.139|C2|Lucas reagent (HCl with ZnCl₂) replaces the OH of alcohols, at once for tertiary ones. The C–O bond of phenol is too strong.
+nu21.140|C2|When C–O breaks a carbocation forms, and the tertiary one is the most stable.
+nu21.141|C1|Propanone, C₃H₆O, fits. Aldehydes have the same general formula.
+nu21.142|C1|Hydrogen adds to C=O: aldehydes give primary and ketones secondary alcohols.
+nu21.143|C1|Acid + alcohol ⇌ ester + water, with a little concentrated H₂SO₄.
+nu21.145|A1|24.5 g ÷ 98 = 0.25 mol of acid, and 0.25 × 32 = 8 g of sulphur.
+nu21.146|A1|One mole of N₂ gives two of NH₃: 2.5 × 2 = 5 moles.
+nu21.147|R1|E = hν. With wavelength the relation is inverse.
+nu21.148|A1|m runs from −l to +l, that is 2l + 1 = 5 values.
+nu21.149|A1|For f, l = 3, and 2 × 3 + 1 = 7 orbitals.
+nu21.150|R2|The equation gives n, l and m. Spin was added later to explain double lines in spectra.
+nu21.152|R1|It explains pressure as the result of collisions of moving molecules with the walls.
+nu21.153|R1|One pascal is one newton per square metre; 1 atm = 101 325 Pa.
+nu21.154|A1|P = nRT/V. Doubling both T (in kelvin) and V leaves the ratio as it was.
