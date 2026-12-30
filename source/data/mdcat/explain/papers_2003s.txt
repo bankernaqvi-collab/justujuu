@@ -1,0 +1,91 @@
+si03.1|R1|Pepsin comes from the stomach and cholecystokinin from the duodenum.
+si03.2|R2|This is shisham, known as Indian rosewood.
+si03.3|R1|From Greek “autos”, self, and “phagein”, to eat.
+si03.4|R1|Conifers grow in the cold north and high on mountains. The key says low.
+si03.5|R2|Moniliasis, or candidiasis, comes from the yeast Candida. Warts are viral, and leishmaniasis is caused by a protozoan.
+si03.6|R1|One chlorine atom can break thousands of ozone molecules.
+si03.7|R1|The embryo then travels to the uterus.
+si03.8|R1|From Greek “oligos”, few, and “lekithos”, yolk.
+si03.9|R1|It also makes the outer skin. The gut lining comes from endoderm.
+si03.10|R1|From Greek “geron”, old man.
+si03.12|R1|The group is also called Cnidaria because of its stinging cells.
+si03.13|R1|The word is “snail”. Gastropoda means belly foot.
+si03.14|R1|It is a roundworm that takes digested food from the small intestine.
+si03.15|R1|They work by water pressure.
+si03.16|R1|Pike and trout have a skeleton of bone. Sharks are cartilaginous. The key names cartilaginous fishes.
+si03.17|R2|To be exact, the cell is the cnidocyte and the nematocyst is the sting in it.
+si03.18|R2|Chemicals from the ovule guide the tube. Growth of this kind is called chemotropic.
+si03.19|R1|Gymnosperm wood has tracheids but, with few exceptions, no vessels. The key names parenchyma, which both have.
+si03.20|R1|The child stays short, and the mind develops poorly.
+si03.21|R1|They read mRNA and join amino acids.
+si03.23|A1|Dry air draws water out of the leaf faster.
+si03.24|R1|Water leaves the cell, and the membrane comes away from the wall.
+si03.25|R1|Two carbons and four carbons give citric acid with six.
+si03.26|R1|It collects in muscles during hard work.
+si03.27|R1|The word is “parthenocarpic”. Banana is an example.
+si03.28|R1|Cold only slows enzymes down, and they work again when warmed. Heat destroys them.
+si03.29|R1|Large quill feathers on wings and tail carry the bird. Plumules, or down feathers, keep it warm. The key names plumulae.
+si03.30|R1|Excess glucose is joined to glycogen under the action of insulin.
+si03.32|R1|s, p, d and f have l = 0, 1, 2 and 3.
+si03.33|C1|1000 = 10³, so log 1000 = 3.000.
+si03.34|R1|They reported it in 1898. They also discovered polonium.
+si03.35|R2|His work on electrolysis showed that charge comes in fixed units. J. J. Thomson found the electron in 1897.
+si03.36|C1|Force/area divided by velocity/distance gives N s/m².
+si03.37|R2|In full it is 1 g cm⁻¹ s⁻¹. The second is lost in the options.
+si03.38|R1|One 2s electron has moved to the empty 2p orbital, so there are four unpaired electrons.
+si03.39|R2|Common disaccharides such as maltose and lactose have a free group. In sucrose both are used up.
+si03.40|R2|Ketones need a strong oxidising agent, and a C–C bond breaks.
+si03.41|R2|Beryllium lacks electrons, and hydrogen atoms bridge many BeH₂ units.
+si03.42|R1|They give up their outer electrons easily.
+si03.43|R1|Aufbau is German for building up.
+si03.44|R1|The hydrogen of one molecule is drawn to the oxygen of another.
+si03.45|R1|NaNO₃ and KNO₃ do not share a form at room temperature, but NaF and MgO do.
+si03.46|C1|10/40 = 0.25 mole in 1 dm³.
+si03.47|R1|Glass is called a supercooled liquid.
+si03.48|R1|A weak acid with its salt is an example.
+si03.49|R2|It makes the reaction slower. Such a substance is now called an inhibitor.
+si03.51|C1|Two protons and two neutrons leave: Z falls by 2 and A by 4.
+si03.52|R1|The hydrate is MgCl₂·6H₂O.
+si03.54|R1|A triple bond pulls the carbon atoms closest, 1.20 Å.
+si03.55|R1|It is a ring made only of carbon and is not aromatic.
+si03.56|A1|Both changes make a gas, so disorder rises.
+si03.57|R1|It is red in acid and violet in strong alkali.
+si03.60|R1|Rust is hydrated iron oxide.
+si03.61|C1|v = u + at = 0 + 4 × 5.
+si03.62|C1|1000 W × 3600 s.
+si03.63|R1|Gravitational and electrostatic fields are examples.
+si03.64|C1|Its size is GMm/R, and its sign is negative because the zero is at infinity.
+si03.65|C1|The force is at right angles to the motion, and cos 90° = 0.
+si03.66|A1|It lies in the plane between the two axes.
+si03.67|A2|The ball, the boy and the lift all fall with g, so the ball stays beside him.
+si03.68|R1|The body moves as if all its mass were there.
+si03.69|R1|This is Stokes' law for a small ball; η is the viscosity.
+si03.70|C1|E = F/q: force in newtons divided by charge in coulombs.
+si03.71|R1|They have two protons and two neutrons.
+si03.72|C1|1.6 × 10⁻¹⁹/9.1 × 10⁻³¹ = 1.76 × 10¹¹.
+si03.73|C1|A × A = A² sin 0° = 0.
+si03.74|A1|Friction pulls the car toward the centre and gives the centripetal force. The key says centrifugal.
+si03.75|R1|It is 550 foot-pounds per second.
+si03.76|R1|A steering wheel is turned with a couple.
+si03.77|R1|Antinodes have the largest amplitude.
+si03.78|R1|They have fixed nodes and antinodes.
+si03.79|C1|3² + 4² = 5².
+si03.80|R1|Light from the upper and the lower side of the film adds up.
+si03.81|R1|Here m = 0, 1, 2, 3 and so on.
+si03.82|C1|T goes as √L, and √4 = 2.
+si03.83|A1|No force acts sideways.
+si03.84|C1|238 − 235 = 3, with 92 protons in both.
+si03.85|C1|P = VI = 120 × 4.
+si03.86|C1|Impulse = F × t, and force is a vector.
+si03.87|C2|H/R = tan θ/4, so tan θ = 1.
+si03.88|R1|From Latin “findere”, to split.
+si03.90|C1|1 volt = 1 joule per coulomb, not coulomb per joule. The last statement is correct: 6.24 × 10¹⁸ electrons carry one coulomb.
+si03.91|A1|“Last year” needs the past simple, and “since” the present perfect.
+si03.93|R1|“Excellent” begins with a vowel sound.
+si03.94|R1|The insect is spelt “flea”. To flee is to run away.
+si03.95|R1|It is to walk about with no fixed aim.
+si03.96|R1|Both mean a beginner.
+si03.97|R1|An incendiary is a person who sets fire to property.
+si03.98|R1|To incense someone is to make him very angry. The key says irritated, which is weaker and in another form.
+si03.99|R1|Extol means to praise highly, so its opposite is defame. The key says alienate.
+si03.100|R1|Efface means to rub out.

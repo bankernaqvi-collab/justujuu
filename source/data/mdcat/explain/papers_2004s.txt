@@ -1,0 +1,94 @@
+si04.1|R1|The body of a fungus is a mycelium made of fine threads, the hyphae. Fungi have no chlorophyll.
+si04.2|R1|They form 23 pairs, 22 of autosomes and one of sex chromosomes.
+si04.3|R2|Leonard Hayflick showed that body cells divide only about 50 times. After that they slowly fail.
+si04.4|R1|Amoeba pushes out false feet. Euglena uses a flagellum and ciliates use cilia.
+si04.5|R1|Sessile flowers have no stalk. Mulberry and willow have catkins.
+si04.6|R2|Read “meiolecithal”: these eggs have very little yolk. Telolecithal eggs, as in birds, have much yolk at one end.
+si04.7|R1|Trisomic means 2n + 1, as in Down syndrome. The key says disomic, which is the normal state of two.
+si04.8|R1|Many species living together make a community. A population has members of one species only. The key says population.
+si04.9|R1|Maple, oak and beech shed their leaves in autumn. Pine, fir and spruce are evergreen conifers.
+si04.11|R2|Rhynia is a fossil plant with simple vascular tissue and no leaves or roots.
+si04.12|R2|The question means the sporophyte. It is diploid with 26 chromosomes, and the gametophyte has 13.
+si04.13|R1|The spelling is Brassica campestris.
+si04.14|R1|Dandelion is a well-known example. The third option is only another spelling.
+si04.15|R1|In a grasshopper the blood flows through body spaces and not only in vessels.
+si04.16|R1|It is cell eating. Pinocytosis is the taking in of liquid drops.
+si04.17|R1|Laveran, a French army doctor, saw them in 1880. Ross later found the role of the mosquito.
+si04.18|R1|Chloroplasts have their own circular DNA and ribosomes.
+si04.19|R1|The Krebs cycle and the electron transport chain take place in it.
+si04.20|R1|This fold gives more area for absorbing food.
+si04.21|R1|Sarcodina, such as Amoeba, move by pseudopodia.
+si04.22|R1|The retina is the layer at the back of the eye that is sensitive to light.
+si04.23|R1|A spider makes its web without being taught.
+si04.24|R1|The nucleus simply pinches into two.
+si04.25|R1|Magnesium is needed in larger amounts. Iron, manganese and copper are micronutrients.
+si04.26|R1|Water is by far the largest part, and proteins come next.
+si04.27|R1|From Greek “angeion”, a vessel, and “sperma”, seed.
+si04.28|R1|The wall presses back with an equal wall pressure.
+si04.29|R1|A protractor pulls a part forward and a retractor pulls it back.
+si04.30|R1|They have no colour and store food, for example starch in potato tubers.
+si04.31|C1|2 + 2 + 6 + 1 = 11 electrons.
+si04.32|R1|Borax is Na₂B₄O₇·10H₂O.
+si04.34|R1|This is the modern form of the law, after Moseley's work of 1913.
+si04.35|R1|It resembles the alkali metals, carbon and the halogens in different ways.
+si04.36|R1|They lose their outer electrons easily.
+si04.38|R1|Two carbon atoms and an OH group: ethan + ol.
+si04.40|C1|The powers add up: 2 + 1 = 3.
+si04.41|R2|This is bleaching powder, CaOCl₂, or Ca(OCl)Cl.
+si04.42|C1|2n² = 2 × 3² = 18.
+si04.43|R1|Only the first and the last state count, not the path.
+si04.44|R1|For example, C + O₂ → CO₂ gives the heat of formation of CO₂.
+si04.45|R2|Their hydrates ZnSO₄·7H₂O and NiSO₄·7H₂O have the same crystal form.
+si04.46|R1|For sulphur it is 95.5 °C.
+si04.47|R2|This small amount is enough to bring the stomach to a pH of about 2.
+si04.48|R1|It includes thiamine, riboflavin, niacin and others.
+si04.49|R1|Urea and phosphates are common fertilizers.
+si04.50|R2|This is the figure of the key. Books differ and give from 20 to 25.
+si04.51|A2|Phosphorus gives a lone pair to oxygen in POCl₃.
+si04.52|R1|For example, OH makes an alcohol and COOH an acid.
+si04.53|C1|√(64/4) = 4.
+si04.54|R2|“en” is ethylenediamine. Three of them join to cobalt, and the nitrate ions stay outside: [Co(en)₃](NO₃)₃.
+si04.55|R2|Hall's and Bayer's methods are for bauxite with iron oxide.
+si04.56|A1|Heat is given out, so ΔH is −45 kcal. The minus sign is lost in our copy.
+si04.58|R1|This is the main step of the Solvay process.
+si04.59|C2|Five oxalate ions have ten carbon atoms, so they give 10CO₂.
+si04.60|R1|Electrons stay apart as long as empty orbitals of the same energy are there.
+si04.61|R1|A small molecule is about 3 Å across, or 3 × 10⁻¹⁰ m.
+si04.62|C1|I = P/V = 100/240 = 0.416 A.
+si04.63|R1|It compares an unknown resistance with three known ones.
+si04.64|R1|It holds when no outside force acts.
+si04.65|C1|Flux density is the flux through each unit of area at right angles to the field.
+si04.66|C1|Its size is λL/d.
+si04.67|R1|The electric and magnetic fields vibrate at right angles to the direction of travel.
+si04.68|R1|A tiny amount of impurity is added.
+si04.69|R1|Uranium-235 is the usual example.
+si04.70|R2|Alpha particles leave at about 10⁷ m/s, which is 0.1 × 10⁸ m/s.
+si04.71|R1|From Greek “isos”, equal, and “baros”, weight.
+si04.72|C1|v = 1/√(με).
+si04.73|C1|Φ = EA cos θ, where θ is the angle between the field and the normal of the surface. cos 90° = 0.
+si04.74|R1|From Greek “ge”, earth, and “therme”, heat.
+si04.75|C1|Vs/Vp = Ns/Np.
+si04.76|C1|From F = BIL, B = F/IL.
+si04.77|R2|If the beats come faster, the ear cannot separate them. Some books give 10.
+si04.78|R1|They are too quick for heat to flow in or out. Newton had thought they were isothermal.
+si04.79|C1|v = √(E/ρ): E stands for the elasticity and ρ for the inertia.
+si04.80|R1|One jerk of a rope makes a pulse.
+si04.81|C1|1 dioptre is the power of a lens of focal length 1 m.
+si04.82|C1|At the top v₀ sin θ − gt = 0.
+si04.83|R1|Here the kinetic energy too stays the same.
+si04.84|R1|It is one of the seven base units.
+si04.85|C1|Two neighbouring nodes are λ/2 apart, and the antinode is halfway.
+si04.86|R1|It can be moved parallel to itself. A position vector is fixed to the origin.
+si04.87|R1|Its direction is given by the right hand rule.
+si04.88|C1|Total energy = ½Kx₀², where x₀ is the amplitude.
+si04.89|R1|This is the Avogadro number.
+si04.90|R1|Infrared rays are a little longer than visible light of 0.4 to 0.7 × 10⁻⁶ m.
+si04.91|A1|“Always” shows a habit, so we use the simple present.
+si04.92|A1|The action is going on now. With “I” we use “am”.
+si04.93|A1|The noise is heard now, and we “make” a noise.
+si04.94|A2|The long action takes the past continuous and the short one the past simple.
+si04.95|A1|“No one” is singular: was watching.
+si04.96|R1|To recoil is to spring or draw back.
+si04.97|R1|A cynic does not believe that people are good or sincere. The key says bad person.
+si04.98|R1|It is skill in finding new ways.
+si04.99|R1|It is water that runs very fast.

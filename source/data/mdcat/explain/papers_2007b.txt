@@ -1,0 +1,100 @@
+ba07.1|R1|After birth red cells are made in the bone marrow. The spleen stores blood and destroys old red cells.
+ba07.2|C2|Each gene gives three genotypes (BB, Bb, bb), so there are 3 × 3 = 9.
+ba07.3|R2|In the simplest arc, such as the knee jerk, there is only one synapse. Most reflexes also have an interneuron.
+ba07.4|A2|A haploid cell has no pairs of homologous chromosomes, so it cannot halve them. It can divide by mitosis.
+ba07.5|R1|Flexion bends a joint, and extension straightens it.
+ba07.6|A1|The embryo sac, the female gametophyte, lies inside the ovule. The key says it was number 12 in the drawing, which our copy lacks.
+ba07.7|A1|Pollen grains develop in the anther. The key says it was number 4 in the drawing, which our copy lacks.
+ba07.8|R1|The zygote divides (cleavage) into a solid ball, the morula, then a hollow ball, the blastula, and then the layers form in the gastrula.
+ba07.9|R1|Many species living together form a community. With the non-living surroundings it is an ecosystem.
+ba07.10|A2|A sperm has 23 chromosomes, one of which is X or Y. No single one of the two is a must.
+ba07.11|R1|The solid ball is the morula. The blastula has a hollow space.
+ba07.12|R1|Photosynthesis needs light and chlorophyll, and a root under the ground has neither.
+ba07.13|R1|Adenine is joined to thymine by two hydrogen bonds, which break in replication.
+ba07.14|R1|Uracil takes the place of thymine in RNA.
+ba07.15|R1|Hydrogen bonds are weak one by one, so the strands can be opened, but strong together.
+ba07.16|R1|Mitosis keeps the number of chromosomes the same.
+ba07.17|A3|A cross with a short plant (tt) or with a tall plant that carries the short gene can give short offspring if the plant is Tt. Two tall parents tell us nothing.
+ba07.18|A2|DNA is copied before both kinds of division, so II is no difference.
+ba07.19|R1|The energy of the electrons pumps H⁺, and the H⁺ flowing back makes ATP.
+ba07.20|A2|If the parents are Iᴬi and Iᴮi, the child can be A, B, AB or O.
+ba07.21|R1|Ribosomal RNA is made in the nucleolus.
+ba07.22|A2|The man gives his only X, with the gene, to every daughter and his Y to every son.
+ba07.23|A2|Selection acts on phenotypes. New alleles come from mutation, and many mutations have no effect.
+ba07.24|R1|Inheritance of acquired characters was the idea of Lamarck.
+ba07.25|A1|The squirrel eats plants, so it is the primary consumer, and the snake that eats it is the secondary.
+ba07.26|R1|Energy flows in from the sun all the time, while the materials go round.
+ba07.27|R1|Genetic information is held in nucleic acids.
+ba07.28|A2|A mutation can change the amino acids of an enzyme and so its activity.
+ba07.29|R1|Osmosis is the movement of water through a membrane from a weaker to a stronger solution.
+ba07.30|R1|DNA is copied and passed on in the gametes. The RNAs only help to use it.
+ba07.31|A2|Class is a smaller group than phylum, so its members have more in common.
+ba07.32|R1|All four have flowers and bear seeds in fruits.
+ba07.33|R1|Insects and crustaceans have compound eyes made of many small units.
+ba07.34|R1|Sweat takes heat from the skin when it evaporates. Huddling keeps heat in.
+ba07.35|R1|Crayfish are crustaceans, in the phylum Arthropoda.
+ba07.36|R1|Larvae are found in animals such as insects and frogs.
+ba07.37|R1|The leathery shell keeps the egg from drying, so reptiles can breed on land.
+ba07.38|A2|Plants are eaten by grasshoppers (primary), these by frogs (secondary), and these by the snake (tertiary).
+ba07.39|R1|Water is split in the light reactions and gives O₂.
+ba07.40|A2|The dark reactions do not need light directly, but they go on in the daytime too.
+ba07.41|R1|One glycerol is joined to three fatty acids.
+ba07.42|A2|Acid stops amylase. It is pepsin, which digests proteins, that needs the low pH.
+ba07.43|A2|Air moves from higher to lower pressure. If the pressure in the lungs is lower, air flows in.
+ba07.44|R1|It carries blood from the heart to the lungs to get oxygen.
+ba07.45|R1|Both have a chain of sugar and phosphate. The sugar is deoxyribose in DNA and ribose in RNA.
+ba07.46|C1|20/200 = 0.1 mole in 0.5 litre gives 0.2 molar.
+ba07.47|C1|Two moles of H₂ give one of N₂, so one mole gives 0.5.
+ba07.48|R1|Melting takes place at a constant temperature, so only the latent heat counts: Q = nΔH.
+ba07.49|C1|pOH = 14 − 10 = 4, so [OH⁻] = 10⁻⁴ M.
+ba07.50|C2|V = nRT/P = 0.5 × 0.0821 × 303/3 = 4.1 L, so 5 L is the nearest value. The key says less than 1 L.
+ba07.51|R1|The carbon that holds the OH has only one H, so oxidation stops at C=O.
+ba07.52|A2|Vapour pressure depends on the liquid and its temperature, not on the air above it.
+ba07.53|A2|The three values are close to each other (precise) but far from 2.37 (not accurate).
+ba07.54|R1|Mercury is the only liquid metal and bromine the only liquid non-metal at 25 °C.
+ba07.55|A2|Ba²⁺ with SO₄²⁻ gives white BaSO₄, which does not dissolve. AgNO₃ gives a precipitate with HCl.
+ba07.56|A2|6.02 × 10²³ atomic mass units make one gram.
+ba07.57|C1|560/140 = 4 half-lives: 1 → 1/2 → 1/4 → 1/8 → 1/16 g.
+ba07.58|R1|Even a little water destroys the reagent, so the ether must be dry.
+ba07.59|R1|Bond energies are given for one mole of bonds, 6.02 × 10²³ molecules.
+ba07.60|C3|Efficiency = 1 − 273/373 = 0.268. Work = 0.268 × 453.6 = 121.6 kcal, and × 4.186 gives 509 kJ.
+ba07.61|R1|The number of protons (11) makes the atom sodium.
+ba07.62|R1|Isotopes have the same number of protons and different numbers of neutrons.
+ba07.63|C2|2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O. The coefficient of O₂ is 5. The key gives 3, which does not balance.
+ba07.64|C2|2 moles of sodium give 822 kJ, so 0.5 mole gives 822/4 = 205.5 kJ.
+ba07.65|C1|2 + 2 + 6 + 2 + 6 + 2 + 7 = 27 electrons, which is cobalt.
+ba07.66|R1|Sodium reacts even with cold water. Chlorine is not a metal.
+ba07.67|R1|O=C=O has two double bonds.
+ba07.68|R1|Warm water dissolves a little more NaCl, though the effect is small.
+ba07.69|C1|[H⁺] = 1.0 M, and −log 1 = 0.
+ba07.70|R1|Its ions, Ca²⁺ and Cl⁻, carry the current.
+ba07.71|R1|Vinegar has about 5% of acetic acid.
+ba07.72|R2|This is Lewis's idea of a base. Ammonia is a base without OH in its formula.
+ba07.73|R1|An alkene has two H less than the alkane, for example C₂H₄.
+ba07.74|C1|Chlorine has 17 protons, and one extra electron makes 18.
+ba07.75|C1|Two moles of O₂ give 800 kJ, so one mole gives 400 kJ.
+ba07.76|C3|a_c = v²/r = 25/25 = 1, and a_t = 1 m/s². The total is √2, so F = 500√2 N.
+ba07.77|C3|Before: ½ × 60 × 100 = 3000 J. Common speed = 600/100 = 6 m/s, and ½ × 100 × 36 = 1800 J. The loss is 1200 J.
+ba07.78|C3|T² = 4π²r³/GM with M = (4/3)πr³D gives T² = 3π/GD, so 3π/G = T²D.
+ba07.79|A3|Floating, the lead pushes aside water of its own weight. On the bottom it displaces only its own small volume, so the level falls.
+ba07.80|R1|Work depends on the path, so it is not a property of the state.
+ba07.81|A1|After a full period the particle is back where it started.
+ba07.82|C1|f = (1/2L)√(T/μ), so it goes as 1/L. It depends on the square root of the tension.
+ba07.83|C1|q = ΔK.E./ΔV = 10/100 = 0.1 C.
+ba07.84|C3|The charge stays the same and C becomes C/2, so the energy Q²/2C doubles: 2 × ½CV₀² = CV₀².
+ba07.85|A2|Light bends round a very fine point, so its edge is blurred.
+ba07.86|C1|100 cos 45° = 70.7 N.
+ba07.87|C1|a = v²/2s = 200²/4 = 10,000 m/s².
+ba07.88|C1|P = F/A = 2000/10 = 200 N/cm².
+ba07.89|R1|Condensing gives back the latent heat.
+ba07.90|C2|Q = mcΔT = 2 × 4186 × 10 ≈ 84,000 J, so 80,000 J is the nearest.
+ba07.91|C2|y = λL/d = 5 × 10⁻⁷ × 1/10⁻³ = 5 × 10⁻⁴ m.
+ba07.92|C2|E = V/d = 80/0.2 = 400 V/m, and F = qE = 6.4 × 10⁻¹⁷ N.
+ba07.93|C2|The branch has 10 + 20 = 30 ohm across 60 V, so I = 2 A.
+ba07.94|A2|Only lengths along the direction of motion become shorter.
+ba07.95|C3||A| = √14 and |B| = √24. So X = √(24/14) A = √(12/7)(2i + 3j − k).
+ba07.96|A1|“Helps conserve … and prevent”: both verbs must have the same form.
+ba07.97|A2|It says that cake flour, or corn starch in place of one part of the flour, gives a better texture.
+ba07.98|R1|We complain of an illness and complain about a thing or person.
+ba07.99|R1|A misnomer is a name that does not fit, like “jellyfish” for an animal that is no fish.
+ba07.100|A2|Only the first sentence is good English. “It was impossible to win him the case” and the others are not.

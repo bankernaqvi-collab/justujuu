@@ -1,0 +1,89 @@
+si00.1|R1|These are lymph vessels. Sugars and amino acids go into the blood capillaries.
+si00.2|R1|Ribosomes make proteins.
+si00.3|R1|Sucrose is glucose + fructose, and lactose is glucose + galactose.
+si00.4|R2|Pepsin comes from the stomach and trypsin from the pancreas. Other enzymes finish the work to amino acids.
+si00.6|R1|The rings of the trachea are open at the back, and it divides into two bronchi.
+si00.8|R1|The breathing centre in the medulla feels the CO₂ and H⁺ of the blood.
+si00.9|R1|The sinoatrial node in the right atrium is the natural pacemaker.
+si00.10|R1|The skin makes vitamin D in sunlight.
+si00.11|R1|Sensory cells carry messages the other way.
+si00.12|A2|Without thyroxine nothing checks the pituitary, so it sends out more TSH.
+si00.13|R1|So the blood sugar falls.
+si00.15|R2|This is the work of the fluid in the amnion.
+si00.17|R1|It has most of the chloroplasts.
+si00.18|R1|Transpiration depends on evaporation and on the opening of stomata.
+si00.19|R1|Oxygen and carbon dioxide pass through them.
+si00.20|R1|They belong to Annelida, the segmented worms.
+si00.21|R1|Their blood flows openly in the body cavity.
+si00.22|R1|Cocci are round and spirilla spiral.
+si00.23|R1|They have flowers, fruits and true vessels.
+si00.24|C1|Tt × Tt gives TT, 2 Tt and tt. The ratio 3 : 1 is that of the appearance.
+si00.26|R1|An electron microscope needs a vacuum, which kills cells.
+si00.27|A2|Its cells pack insulin and glucagon for export.
+si00.28|R1|Anaerobic respiration takes place in the cytoplasm.
+si00.29|R1|A molecule of water leaves at each bond.
+si00.30|R1|The ribosome reads mRNA with the help of ATP and enzymes.
+si00.31|C1|The rate goes as 1/√M, and methane is only 16.
+si00.32|A1|Calcium chloride forms a compound with ammonia, and the acid reacts with it.
+si00.33|A2|Air has about 21% oxygen. As oxygen dissolves better than nitrogen, the dissolved air is richer in it.
+si00.34|R1|The solvent carries them up the paper at different speeds.
+si00.35|R1|Sugar is the product.
+si00.36|R1|Petrol comes off first and lubricating oil late.
+si00.37|R1|Air, steel and tap water are mixtures.
+si00.38|R1|Beta rays are fast electrons.
+si00.40|C1|10 electrons with one plus charge means 11 protons, and 23 − 11 = 12 neutrons.
+si00.41|C1|The empirical mass is 44. Dividing the molecular mass by it gives n.
+si00.42|R1|This reaction gives out much heat.
+si00.43|R1|It forms carbonic acid, H₂CO₃.
+si00.44|R1|It burns to CO₂ and blocks haemoglobin.
+si00.45|A2|It shows that both are carbon and nothing else.
+si00.46|R1|It sets hydrogen free from both OH and COOH.
+si00.47|C1|Each has taken one extra electron, as Cl⁻ with 17 protons and 18 electrons.
+si00.48|C1|Y²⁺ and O²⁻ balance one to one.
+si00.49|C1|2SO₂ + O₂ → 2SO₃.
+si00.50|R1|Each of the four C–H bonds is a shared pair.
+si00.51|C1|This paper takes the volume of one mole as 24 dm³, which is right at room temperature. At exact STP it is 22.4 dm³.
+si00.52|C1|0.24/24 = 0.01 mole of H₂, and 0.01 × 24,000 = 240 cm³. This takes 24 dm³ for a mole; at exact STP it would be 224 cm³.
+si00.53|R1|There is less than one part in a million.
+si00.54|R1|It makes up about three quarters of the ordinary matter by mass.
+si00.55|R1|It boils at −183 °C and nitrogen at −196 °C.
+si00.57|C1|10/40 = 0.25 mole needs 0.5 mole of electrons, so the ion is M²⁺.
+si00.58|A2|As much copper dissolves at the anode as settles on the cathode.
+si00.59|R1|2Cl⁻ → Cl₂ + 2e⁻ at the anode, and Na⁺ + e⁻ → Na at the cathode.
+si00.60|R1|It is a strong acid, and its pH is 0.
+si00.61|C1|Force × distance = MLT⁻² × L.
+si00.62|C1|√(30² + 40²) = 50.
+si00.63|C1|K.E. = p²/2m.
+si00.64|R1|He used a torsion balance in 1798.
+si00.65|C1|s = ½gt² = ½ × 9.8 × 1².
+si00.66|R1|One full turn is 2π radians.
+si00.67|A2|At its highest point the speed of the bob is zero.
+si00.68|R1|He is back at the starting point.
+si00.69|A1|Both fall with g from rest in the vertical direction.
+si00.71|R1|We notice it only because the earth is so large.
+si00.72|R1|It is 550 foot-pounds per second.
+si00.73|R1|Sound needs a medium.
+si00.74|R1|The bel is named after Alexander Graham Bell.
+si00.75|A2|The wave reflected from the glass below turns over, so the two waves cancel.
+si00.76|C1|Its period is 2 s, and 1/2 = 0.5.
+si00.77|R1|There g = 0, because the earth pulls equally from all sides.
+si00.78|C1|2 × 2/2² = 1.
+si00.79|C1|g on the moon is one sixth of that on the earth.
+si00.80|C1|P = 1/f with f in metres.
+si00.82|R1|This is the charge of an electron or a proton.
+si00.84|R1|At balance it draws no current from the cell.
+si00.85|C1|1 J/C = 1 volt.
+si00.86|C1|40 × 10 = 400 J, and half of it is 200 J.
+si00.87|C1|In parallel, 6 × 12/18 = 4 Ω.
+si00.88|C1|5 × 10/15 = 3.3 μF.
+si00.89|A1|Farad measures capacitance and coulomb charge, so they cannot be compared.
+si00.90|R1|Diodes let the current pass in one direction only.
+si00.91|A1|“Prolonged” goes with drought, which is a long time without rain.
+si00.92|A1|“Labour intensive” means much effort, and the money earned is small.
+si00.93|A2|A novelist is one kind of writer, and an astronomer is one kind of scientist.
+si00.94|A1|A calf is a young cow, and a lamb is a young sheep.
+si00.95|A1|“Everyone” is singular: “was closed”.
+si00.97|R1|Present continuous passive: are being + third form.
+si00.98|R1|The past simple passive “were confessed” becomes “did … confess”.
+si00.99|R1|“Is not doing” goes back to “was not doing”.
+si00.100|R1|A general truth keeps the present tense.

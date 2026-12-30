@@ -1,0 +1,155 @@
+kp05.1|R1|Balmer lines lie in the visible region, Lyman in the ultraviolet and Brackett and Pfund in the infrared.
+kp05.2|A2|The solid cylinder has I = ½mr² and the hollow one mr². Less energy goes into turning, so the solid one is faster.
+kp05.3|R1|In a grasshopper the blood flows freely in the body spaces.
+kp05.4|R1|Reforming turns straight chains into branched ones. Isooctane, 2,2,4-trimethylpentane, has the octane number 100.
+kp05.5|C2|At constant speed mg sin θ = μ mg cos θ, so μ = tan θ.
+kp05.6|R2|In birds the allantois takes up oxygen through the shell and also stores uric acid.
+kp05.7|R2|The hydrogen sits in the gaps of the metal lattice, so the numbers are not whole.
+kp05.8|A1|A beta particle comes out when a neutron changes into a proton, so Z goes up by one.
+kp05.9|C1|Mass: 7 + 2 = 8 + 1. Charge: 3 + 1 = 4 + 0. The particle has mass 1 and no charge.
+kp05.10|R1|The chest becomes larger, the pressure in the lungs falls, and air flows in.
+kp05.11|A2|“Have” needs the third form “been”, and this is the shortest clear sentence.
+kp05.12|A2|Nuclei that are too close repel each other strongly, and the energy rises.
+kp05.13|C2|Mean life is 1/λ and half-life is ln 2/λ, so their ratio is 1/ln 2 = 1.44.
+kp05.16|C1|“1.6 times faster than” means r(NH₃) : r(CO₂) = 1.6 : 1. Graham's law gives √(44/17) = 1.6.
+kp05.17|R1|An event is fixed by three numbers for place and one for time.
+kp05.18|R1|Hydrochloric acid belongs to the stomach. Pancreatic juice is alkaline.
+kp05.20|A2|The electric force is conservative, and the tension in a string is not. Friction and the push of a motor are both non-conservative.
+kp05.21|R2|Grapes, mango and oats have branched racemes, called panicles. The willow has catkins.
+kp05.23|C1|The rate goes as 1/√M, and hydrogen has the lowest mass.
+kp05.24|C1|F = ma, and the change of momentum is FΔt = maΔt. The third option is the force, not the change of momentum.
+kp05.25|A1|With too little water the blood gets thick, and the kidneys make less urine to carry wastes away.
+kp05.26|A2|Two chlorine atoms next to COOH pull electrons strongly. A chlorine one carbon further away has less effect.
+kp05.28|R1|Twenty amino acids can be put in countless orders.
+kp05.29|A2|“Along with her parents” does not change the number: the subject is “her brother”. “Insist that she remain” is the subjunctive.
+kp05.30|R2|2C₆H₆ + 9O₂ → 2C₄H₂O₃ (maleic anhydride) + 4CO₂ + 4H₂O.
+kp05.31|C1|Efficiency = 1 − Tc/Th. The working substance does not matter.
+kp05.32|R1|All the glucose is normally taken back there by active transport.
+kp05.33|R2|C₂H₄ + H₂O → C₂H₅OH.
+kp05.35|R2|Sporozoites form in the mosquito and enter man with its bite. Oocysts and ookinetes are found only in the mosquito.
+kp05.36|R1|They digest food in a gut cavity. Protozoa do it inside the cell, in food vacuoles.
+kp05.37|R2|It is aluminium salts such as alum that are used as mordants, not the metal.
+kp05.38|A2|The shuttle and the astronaut fall together, so the seat does not push on her.
+kp05.39|R1|Carbon atoms link with each other in long chains and rings.
+kp05.40|A1|When the drag equals the weight, there is no net force and the speed stays constant.
+kp05.41|C1|πr² = 2πr gives r = 2.
+kp05.42|A1|Cu + 2Ag⁺ → Cu²⁺ + 2Ag. Copper loses electrons, and its Cu²⁺ ions are blue.
+kp05.43|C1|I = V/R = 6 × 10³/(2 × 10⁶) = 3 × 10⁻³ A.
+kp05.45|A1|Like dissolves like: both are non-polar.
+kp05.47|R1|In Ulva the haploid and the diploid plant look the same.
+kp05.49|C1|FΔt = Δp, so t = 120/2 = 60 s.
+kp05.50|R1|RNA has uracil in place of thymine.
+kp05.51|R1|Both are tetrahedral. CO₂ is linear and SO₂ is bent.
+kp05.52|R1|The wave turns over when it comes back from a denser medium, as at the fixed end of a string.
+kp05.53|A1|Past simple passive: was + third form.
+kp05.54|C2|H₂: 25 moles, He: 12.5 moles. The share of H₂ is 2/3, and 2/3 × 1.5 = 1.0 atm.
+kp05.68|A2|The loss of weight equals the weight of liquid pushed aside, and this depends on the volume only.
+kp05.69|R2|Fish have only an internal ear. The middle ear came with land animals.
+kp05.70|C2|2.0/40 = 0.05 mole in 1 kg of water is 0.05 molal.
+kp05.71|C1|λ = v/f = 340/1000 = 0.34 m.
+kp05.72|R1|To misinterpret is to understand wrongly.
+kp05.73|R1|The aldehyde reduces Cu²⁺ to Cu₂O and becomes an acid.
+kp05.74|R1|In order of rising wavelength: gamma, X-rays, ultraviolet, microwaves.
+kp05.75|R1|Each gives two simple sugars on hydrolysis.
+kp05.76|R2|Molecules have very many close levels, so their absorption lines run together. Atoms give separate lines.
+kp05.77|C1|F = Δp/Δt. Without a force the momentum stays the same.
+kp05.78|R1|Too much thyroxine speeds up metabolism, and the pulse is fast.
+kp05.79|R1|1 Pa = 1 N/m², and 1 bar is 100,000 Pa.
+kp05.81|R2|Only for small angles is sin θ nearly equal to θ, which the formula needs.
+kp05.82|R1|Quinine was the first medicine for malaria.
+kp05.83|R1|Hess gave this law of constant heat summation in 1840.
+kp05.84|C1|Energy goes as the square of the amplitude, and 2² = 4.
+kp05.85|R2|7 neck, 12 chest, 5 lumbar, 5 sacral and 4 coccyx vertebrae make 33. Some of them join in adults.
+kp05.86|R1|H⁺ looks for electrons and attacks the double bond first.
+kp05.87|C1|The emf goes as the speed, so half the speed gives 65 V.
+kp05.88|R2|Two kinds of spores, a megaspore kept inside its sporangium, and fertilisation on the plant were steps toward the seed.
+kp05.89|A2|Cl₂ + 2NaOH → NaCl + NaClO + H₂O. Chlorine is −1 in one and +1 in the other.
+kp05.90|A2|L = Iω stays the same. Stretching the legs makes I larger, so ω falls.
+kp05.91|A2|“Let me go” is a request, so “implored them to let him go”.
+kp05.92|C1|Na⁺ has 10 electrons, like neon. The plus sign was lost in our copy; the atom Na itself has 11.
+kp05.93|R1|In sound the air moves to and fro along the line of travel.
+kp05.94|R1|T and t, for example, are alleles of the gene for height.
+kp05.95|R1|Mg + H₂O (steam) → MgO + H₂. With hot water it gives Mg(OH)₂.
+kp05.96|R1|Torque = ΔL/Δt, so with no torque L does not change.
+kp05.97|R1|Polio is caused by a virus.
+kp05.98|C1|2(+1) + x + 4(−2) = 0 gives x = +6.
+kp05.99|C1|P = VI = 12 × 5 = 60 W.
+kp05.100|R1|Meiosis takes place only in the ovaries and testes, where gametes are made.
+kp05.101|A1|The reaction gives out heat, so cooling moves it forward.
+kp05.102|C1|1/q = 1/4 − 1/6 = 1/12, so q = 12 cm.
+kp05.103|R2|The spores of land fungi are carried by air and need no flagella.
+kp05.104|R1|Graphite conducts along its layers but hardly across them.
+kp05.105|R1|Radioactivity belongs to the nucleus, which ordinary heat does not reach.
+kp05.106|R2|The proctodaeum is the hindgut. The tubules open where the midgut meets it.
+kp05.107|C1|One man for one day costs 3360/(6 × 14) = 40, and 40 × 4 × 7 = 1120.
+kp05.108|R1|Barium burns apple green. Sodium gives yellow, calcium brick red and strontium crimson.
+kp05.110|R1|DNA goes nearly twice round eight histone molecules.
+kp05.111|R1|In NaH hydrogen has taken an electron and is H⁻.
+kp05.112|R1|A wave twice as high carries four times the energy.
+kp05.113|R2|Kidneys and their ducts develop from the nephrotome of the mesoderm.
+kp05.114|R1|Two molecules, NO₂ and CO, take part in the step.
+kp05.115|C1|√(4² + 3²) = 5 km.
+kp05.116|R1|The nucleus holds the DNA, which directs growth and division.
+kp05.117|A1|Silver is below copper in the activity series, and zinc and iron are above it.
+kp05.118|R1|The word is isochoric: the volume is the same, and no work is done.
+kp05.119|R1|The cortex makes steroid hormones, and the medulla makes adrenaline.
+kp05.120|R2|Neon glows orange-red to pink, as in advertising signs.
+kp05.121|C1|a = F/m = 2000/250 = 8 cm/s².
+kp05.122|R1|“Next to” means at his side. “Besides” means in addition to.
+kp05.123|C2|One formula unit has 9 oxygen atoms. 0.5 × 9 × 6.02 × 10²³ = 2.7 × 10²⁴.
+kp05.124|A2|L = Iω is constant. A curled body has a small I, so ω rises.
+kp05.125|R2|The usual rule is 71 °C for 15 seconds or about 62 °C for half an hour. The option gives minutes for the first, which is a slip.
+kp05.126|A2|F⁻ is small and holds Al³⁺ strongly, as in cryolite, Na₃AlF₆.
+kp05.127|C1|I = q/t = 2 × 1.6 × 10⁻¹⁹/2 = 1.6 × 10⁻¹⁹ A.
+kp05.128|R1|They are small and join to one bone.
+kp05.129|R1|Chlorine is reduced to Cl⁻, and Br⁻ is oxidised to Br₂.
+kp05.131|R1|TMV and most other plant viruses have RNA.
+kp05.132|A2|Molecules of SO₂ are polar and large, so they attract each other strongly.
+kp05.133|C3|Emf = E × 2πr = 50 × 2π × 0.01 = π volts, and this equals the change of flux per second.
+kp05.134|R2|Books give figures from 75 to 85%. Arthropods are by far the largest phylum.
+kp05.135|C1|−12 + 3 = −9 and −12 × 3 = −36.
+kp05.137|R2|Inside the focal length the rays leave the lens spreading out, and the image is virtual.
+kp05.138|R1|A thick cuticle cuts down the loss of water.
+kp05.139|C1|Each Na₂SO₄ gives two Na⁺ and one SO₄²⁻.
+kp05.140|C1|Angle = arc/radius = 2πr/r = 2π.
+kp05.141|R1|The gene of the ABO blood groups is an example.
+kp05.142|R1|Thermochemistry is a part of thermodynamics.
+kp05.143|C1|C = ε₀ε_r A/d, so a smaller distance gives a larger capacitance.
+kp05.144|R1|The large intestine holds billions of bacteria. Acid keeps the stomach nearly free of them.
+kp05.145|R1|Vestigial organs have lost their use. Leg muscles are in full use.
+kp05.146|R1|Corrosion makes new substances, so it is a chemical property.
+kp05.147|R1|This is Faraday's law. A current flows only if the circuit is closed.
+kp05.148|R1|“Letters” here means literature and learning.
+kp05.149|C2|Four H₂O hold 8 H atoms, and propane is C₃H₈.
+kp05.150|R2|Between 0 and 4 °C water shrinks when it is heated.
+kp05.151|R2|The textbook table gives carbohydrates 4% of a mammalian cell and 3% of a bacterial cell. The answer we were given, 2%, belongs to lipids of bacteria.
+kp05.153|R1|A wire wound as a helix on a cylinder has a uniform field inside.
+kp05.154|R1|They are small or thin and live in water or damp soil, so diffusion through the skin is enough.
+kp05.156|R1|Each photon has at least 0.51 MeV.
+kp05.158|C1|75.0/58.5 = 1.28 moles.
+kp05.159|C2|K.E. becomes 4 times, and p = √(2mE) becomes 2 times, a rise of 100%.
+kp05.160|R1|ADH makes the collecting ducts take back more water.
+kp05.161|R1|An unpaired electron acts as a small magnet.
+kp05.162|R1|Heat raises the energy of vibration until the solid melts.
+kp05.163|R1|The ribosomes on its surface make proteins. Smooth ER makes lipids.
+kp05.164|C2|H: 0.100/1 = 0.1 and N: 4.20/14 = 0.3. The ratio 1 : 3 is HN₃, hydrazoic acid.
+kp05.165|C1|x is positive and y is negative, so it lies in the fourth quadrant: 360° − 45°.
+kp05.167|R1|Each carbon of ethene makes three sigma bonds and one pi bond.
+kp05.168|C2|1/λ = R(1/1² − 1/∞²) = R.
+kp05.169|R1|It takes up digested food through its surface from the gut of the host.
+kp05.170|R1|An ester is an acid with the H of COOH replaced by an alkyl group.
+kp05.171|R1|The hollow blastula follows the morula and comes before the gastrula.
+kp05.172|R1|Leaves reflect green light, which is why they look green.
+kp05.174|C1|F = BIL = 0.5 × 2 × 1 = 1 N.
+kp05.176|R1|Valine stands in the sixth place of the β chain. (Valine is an amino acid; “valine acid” is not a usual name.)
+kp05.177|R1|Ulva is the sea lettuce. The others live mostly in fresh water.
+kp05.178|R1|Heat makes equal numbers of electrons and holes in a pure semiconductor.
+kp05.179|R1|From Greek “genos”, race, and Latin “caedere”, to kill.
+kp05.181|R1|Each Graafian follicle holds one egg.
+kp05.182|R1|The cell copies its DNA and splits into two.
+kp05.183|R1|Carbon and chlorine are both non-metals, so the bonds are covalent.
+kp05.184|R1|Flux = E·A, and it is counted in N m² per coulomb.
+kp05.185|R1|Linked genes are on one chromosome and tend to be inherited together.
+kp05.186|R1|The kachnar has pods like pea and bean.
+kp05.187|R1|Firs are conifers, which are gymnosperms.
+kp05.188|R1|Oxygen is the last acceptor. It takes electrons and H⁺ and becomes water.

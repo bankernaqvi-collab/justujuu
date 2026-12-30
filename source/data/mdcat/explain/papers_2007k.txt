@@ -1,0 +1,192 @@
+kp07.1|A2|“Few” without “a” means almost none, and this explains why the class was not held.
+kp07.2|R1|Oil, coal and gas still give most of the energy that the world uses.
+kp07.3|C1|j × k = i, and i × i = 0, because the angle between them is zero.
+kp07.4|C1|18 electrons with a charge of −1 means 17 protons. 17 + 20 = 37, which is chlorine.
+kp07.6|R1|Incisors cut, canines tear and molars grind.
+kp07.7|R1|Uranium-235 splits when it takes in a slow neutron. It is only 0.7% of natural uranium.
+kp07.8|R1|This is the chromyl chloride test for chlorides. The red-brown vapour is CrO₂Cl₂.
+kp07.9|R1|From Greek “misos”, hatred, and “anthropos”, man. A misogynist hates women.
+kp07.10|C1|An electron that crosses 13.6 volts gains exactly 13.6 eV.
+kp07.11|A2|Argon is the most common noble gas in air, about 0.93%. Helium is only a trace.
+kp07.12|R1|At low pressure a liquid boils at a lower temperature, so it does not break up.
+kp07.14|R1|In a sunflower the head is a capitulum made of many tiny flowers.
+kp07.15|R1|They add up to a pattern of nodes and antinodes that does not travel.
+kp07.16|R1|N–H…N hydrogen bonds hold the molecules together. PH₃ has none and boils much lower.
+kp07.17|R1|Mangroves grow in salty mud on the coast. Plants of salty places are halophytes.
+kp07.18|R1|The coil opposes the change of current, so the current lags a quarter of a cycle behind.
+kp07.19|R1|A changing current in the primary coil induces an emf in the secondary coil.
+kp07.20|R1|Kc = products/reactants, so a small value means few products.
+kp07.21|R1|Crocodiles have four chambers. Lizards have three and fishes two.
+kp07.22|C1|Green 5, yellow 4, red × 100 gives 5400 Ω, and gold means a tolerance of 5%.
+kp07.23|A2|Calcium carbide with water gives ethyne. Its acidic hydrogen forms a white silver salt.
+kp07.24|R1|Erratic means changing suddenly and not steady.
+kp07.25|R1|Only the kangaroo is a mammal and keeps its temperature constant.
+kp07.26|A2|The satellite and the body in it fall with the same acceleration, so nothing presses on anything.
+kp07.27|R2|The textbook gives all three: they do not lose electrons easily, are hard to vaporise, and give less energy when their ions are hydrated.
+kp07.28|R1|“In vitro” means in glass, that is, in the laboratory.
+kp07.29|A2|v = √(γP/ρ). When the pressure rises, the density rises in the same ratio, so the speed stays the same.
+kp07.30|R1|Scorpions and spiders are arachnids, with four pairs of walking legs.
+kp07.31|R1|Emf is energy per unit charge, J/C, which is the volt.
+kp07.32|R1|Concentrated acid gives NO₂ and dilute acid mostly NO.
+kp07.33|R1|Television as a system takes no article. “The television” is the set in the room.
+kp07.34|R1|Detritus is dead organic matter. Earthworms are an example.
+kp07.36|R2|The textbook does not list the peroxisome as a product of ER, though newer work shows that some of its membrane comes from there.
+kp07.37|C1|Density = mass/volume, so twice the volume gives half the density.
+kp07.38|R2|It is a mixture of calcium dihydrogen phosphate and gypsum.
+kp07.39|A2|H₂ + I₂ ⇌ 2HI has two moles of gas on each side, so pressure does not matter.
+kp07.40|R1|If the parent is the recessive one, the back cross is also a test cross.
+kp07.41|C1|h = ½gt², so t = √(2 × 490/9.8) = 10 s. The horizontal speed has no effect.
+kp07.42|R1|A capricious person or thing changes without reason.
+kp07.43|R1|Mendel worked with garden peas and published his laws in 1866.
+kp07.44|R1|Heat frees more electron–hole pairs.
+kp07.45|R1|A large lattice energy means that the ions hold each other strongly.
+kp07.46|R1|Rate = k. Light or the surface of a catalyst often limits such reactions.
+kp07.47|R1|The sea horse has gills, fins and a backbone. The cuttlefish is a mollusc, the silverfish an insect and the jellyfish a coelenterate.
+kp07.48|R1|An atom stays there about 10⁻³ s in place of 10⁻⁸ s. Lasers use such states.
+kp07.49|R1|PVC is made from vinyl chloride, CH₂=CHCl.
+kp07.50|C1|F goes as 1/r², so half the distance gives four times the force.
+kp07.51|A2|The reaction is always H⁺ + OH⁻ → H₂O, with about −57.4 kJ per mole.
+kp07.52|R1|English says “go to the cinema” for the activity in general.
+kp07.53|R1|They lie between the midgut and the hindgut and take wastes from the blood.
+kp07.54|R1|The coil turns in a magnetic field, the flux through it changes, and an emf is induced.
+kp07.55|A2|The longest chain with the OH has six carbons. Counting from the OH end gives OH on 2 and CH₃ on 4.
+kp07.56|R2|Women have a cycle all through the year, about every 28 days. The usual word in man is the menstrual cycle.
+kp07.57|R2|Microsporum is a fungus of the skin and hair. It causes ringworm of the scalp with scaling, which the book calls dandruff.
+kp07.58|R1|Impurities scatter some of the light, and the glass absorbs a little.
+kp07.59|A2|Be²⁺ is the smallest of these ions and has a double charge, so it pulls water most strongly.
+kp07.60|R2|By the textbook count two ATP and two NADPH form when two water molecules are split.
+kp07.61|A2|The gas takes in entropy at the hot source and gives the same amount to the cold sink.
+kp07.62|R1|E = hf, and gamma rays have the highest frequency.
+kp07.63|R1|Gas molecules move about by themselves and spread through the room.
+kp07.64|R1|“Breathe” is the verb and “breath” the noun. A fact takes the simple present.
+kp07.65|R1|Thrombin changes fibrinogen into threads of fibrin, which hold the clot.
+kp07.66|A2|The water between them moves faster, so its pressure is lower than on the outer sides (Bernoulli).
+kp07.67|R1|Neither heat nor matter passes the walls.
+kp07.68|R1|Homicide is the killing of a human being.
+kp07.69|R2|In an umbel stalks of equal length start from one point. In a corymb the lower stalks are longer, so its flowers come level because of unequal stalks.
+kp07.70|R1|Currents in the same direction attract each other, and opposite ones repel.
+kp07.71|A1|Carboxylic acids are weak. Mineral acids such as HCl are strong.
+kp07.72|R2|Panache means style and confidence, which impresses people. Ostentation is showing off, which does not.
+kp07.73|R1|Collenchyma cells are living, with thick corners. Sclerenchyma cells are dead.
+kp07.74|R1|The greatest stress before breaking is the strength.
+kp07.75|R1|The aldehyde reduces Cu²⁺ to red Cu₂O.
+kp07.76|R2|Potassium ions going in and out change the turgor. Sugar and pH of the guard cells also take part.
+kp07.77|R1|Wien's law: λ_max × T is constant.
+kp07.78|A2|Chlorine pulls electrons away through the bond, which deactivates the ring, but its lone pairs guide new groups to ortho and para.
+kp07.79|R1|Broca's area in the cerebrum controls speaking.
+kp07.80|R1|One curie is 3.7 × 10¹⁰ becquerel.
+kp07.81|R1|CH₃COCl + CH₃COONa → (CH₃CO)₂O + NaCl.
+kp07.82|R1|A hard taskmaster gives much work and wants it done well.
+kp07.83|R1|Mussels and sponges strain tiny food from the water that passes through them.
+kp07.84|R1|Gravity is nearly the same everywhere on Earth.
+kp07.85|A2|A neutron loses most energy when it hits a particle of its own mass.
+kp07.86|R1|Gas molecules move fastest and have taken in the latent heats.
+kp07.87|R1|A ratio of 9 : 3 : 3 : 1 appears only if the two pairs of genes are shared out independently.
+kp07.88|A1|Only internal forces act in the explosion, so the total momentum stays the same.
+kp07.89|A2|NH₃ is lighter (17) than HCl (36.5) and moves faster, so they meet nearer to the HCl bottle.
+kp07.90|R1|Then rubisco joins RuBP with oxygen in place of CO₂.
+kp07.91|A2|By Markownikov's rule H goes to the CH₂ and Cl to the carbon with fewer hydrogens.
+kp07.92|C1|A beta particle leaves the mass number 214 and raises the charge number from 82 to 83.
+kp07.93|R1|The aldehyde group is oxidised to COOH.
+kp07.94|R1|The gene that hides is epistatic, and the hidden one is hypostatic.
+kp07.95|C1|m = m₀/√(1 − v²/c²), and the bottom becomes zero at v = c.
+kp07.96|R1|It forms from two NH₃ and one CO₂, and on heating it gives urea.
+kp07.97|R1|From Greek “autos”, self, and “kratos”, power.
+kp07.98|R2|Ferns and their relatives of today have no secondary growth, so they lack a lateral meristem.
+kp07.99|R1|Falls to n = 3 give the Paschen series in the infrared. Balmer ends at n = 2 and Lyman at n = 1.
+kp07.100|R1|It comes from the last line of an account, which shows the result.
+kp07.101|R1|Sulphur dioxide causes acid rain.
+kp07.102|C1|R = v² sin 2θ/g is the same for θ and 90° − θ, for example 30° and 60°.
+kp07.103|R2|2C₂H₅Cl + Ag₂O → C₂H₅OC₂H₅ + 2AgCl. Moist silver oxide would give the alcohol.
+kp07.104|R2|Splitting fructose diphosphate into two trioses uses and gives no ATP or NADH.
+kp07.106|R1|Capsicum is the sweet pepper. The potato, Solanum tuberosum, is a stem.
+kp07.107|C1|E = ½LI² = ½ × 0.05 × 4 = 0.1 J.
+kp07.108|C1|About 10% passes to the next level: 2,320 kcal.
+kp07.109|C1|Reading = m(g − a) = 1 × (9.8 − 4) = 5.8 N.
+kp07.110|A2|A catalyst speeds both directions equally and does not change Kc.
+kp07.111|R1|The sound signal is then put on the carrier wave by modulation.
+kp07.112|R1|From Greek “seismos”, earthquake. The instrument is a seismograph.
+kp07.113|R1|Mercury atoms are held by metallic bonds, so very few escape.
+kp07.114|R1|A bidentate ligand holds the metal at two points, like a claw.
+kp07.115|R1|Red cells, platelets and most white cells come from the red marrow.
+kp07.116|C2|What counts is the number of particles: 0.1 BaCl₂ gives 0.3, MgSO₄ gives 0.2 and glucose 0.1.
+kp07.117|R1|The temperature changes because the gas does work or work is done on it.
+kp07.118|R1|CN⁻ is a nucleophile and takes the place of X⁻.
+kp07.119|R1|Setae are tiny bristles that grip the soil.
+kp07.121|R1|Calcium carbonate as calcite and aragonite is an example. For an element the word is allotropy.
+kp07.122|R1|The profundal zone is the dark deep part. Light reaches the bottom of a pond.
+kp07.123|R1|The pattern is “prefer to do one thing rather than do another”.
+kp07.124|R2|Solutes make the potential more negative, so it is low.
+kp07.126|R2|Helium is 1s² and belongs to the s-block, and the rest are in the p-block.
+kp07.127|R1|2H₃BO₃ → B₂O₃ + 3H₂O at red heat.
+kp07.128|R1|The spiny anteater (Echidna) is a monotreme.
+kp07.129|R1|In one case light frees electrons, and in the other fast electrons stopped by a metal give X-rays.
+kp07.130|C1|C₂H₄O₂ = 2 × CH₂O. This is acetic acid. The other two do not have the ratio 1 : 2 : 1.
+kp07.131|R1|NAND means NOT AND.
+kp07.132|R1|The OH group makes the ring very active, so three bromine atoms enter and a white precipitate forms.
+kp07.133|R1|Trypsin of the pancreas breaks proteins into smaller chains. Pepsin does the same in the stomach.
+kp07.134|C1|Both have [ML²T⁻²].
+kp07.135|R1|Cells that divide without control form a tumour.
+kp07.136|C1|W = qV = 1.6 × 10⁻¹⁹ J = 1 eV.
+kp07.137|R2|Metamers differ in the groups on both sides of an atom such as O or N, as in ethers and amines.
+kp07.138|R2|This is the figure of the key, in mg per 100 ml. The normal value before a meal is 70 to 100, and below about 50 the brain is already in danger.
+kp07.139|A2|A noun used before another noun stays singular: a five-thousand-rupee note.
+kp07.140|R1|Man, bears and monkeys put the whole sole on the ground.
+kp07.141|A2|The heating effect goes as I², so it does not depend on the direction.
+kp07.142|R1|C₆H₆ + 3H₂ → C₆H₁₂ over nickel.
+kp07.143|C1|F = qvB, so B is the force when q and v are both one unit.
+kp07.144|R1|Air is a mixture, brass an alloy and oxygen an element.
+kp07.145|R1|Pneumococci have no flagella.
+kp07.146|A1|The force is always at right angles to the path, so it does no work.
+kp07.147|A2|The ball keeps the horizontal speed of the train.
+kp07.148|R2|F. T. Bacon developed it, and it gave power to the Apollo spacecraft.
+kp07.149|R1|Ascospores form after two nuclei join and meiosis follows. The others are asexual spores.
+kp07.150|R1|Carbonates of sodium and potassium do not break up on heating.
+kp07.151|R1|Neisseria gonorrhoeae is the bacterium.
+kp07.152|C1|The smallest angle is 1.22λ/D, so a short wavelength helps.
+kp07.153|R2|In HClO₄ chlorine is bonded to four oxygens and the ion is very stable. HOCl gives up its oxygen most easily.
+kp07.154|R1|O=C=O is linear, and its two bond dipoles cancel.
+kp07.155|A2|“Looked” is a linking verb and takes an adjective, so “magnificent”.
+kp07.156|R1|Apoenzyme + cofactor = holoenzyme, the active form.
+kp07.157|C1|T = 2π√(l/g), and √4 = 2.
+kp07.158|A2|They are the same in single-step reactions. In others the order is found by experiment.
+kp07.159|R1|Proteins are studied in biochemistry.
+kp07.160|C1|Flux = Q/ε₀, and the total charge is zero.
+kp07.161|A2|The double bond needs 498 kJ per mole to break, and collisions at room temperature are too weak.
+kp07.162|R1|E°(cell) = E° of the cathode − E° of the anode (reduction potentials).
+kp07.163|R1|DNA holds the genes, and RNAs carry out its orders.
+kp07.164|C1|sin C = 1/n.
+kp07.165|C1|A full wave, λ, is 360°, so 180° is λ/2.
+kp07.166|R1|The same e/m came from every gas and every cathode.
+kp07.167|R2|HBV is a DNA virus. The other three have RNA.
+kp07.168|R1|Conductance = 1/R, and mho is ohm written backwards. The SI name is siemens.
+kp07.169|A2|g is smallest at the equator, so the period is longest there.
+kp07.170|A2|Both phases have the same temperature. The potential energies differ by the latent heat.
+kp07.171|R1|Shock waves break the stones, and the pieces pass out with urine.
+kp07.172|R2|An expedient act helps at the moment, whether or not it is right.
+kp07.173|R1|Utricularia, the bladderwort, catches them in small bladders under water.
+kp07.174|C2|A² = 2A² + 2A² cos θ, so cos θ = −½ and θ = 120°.
+kp07.175|C2|2 g in 98 g of water: (2/58.5)/0.098 = 0.35 mol/kg.
+kp07.176|R1|Iron is needed only in traces, so it is a micronutrient.
+kp07.177|R1|Light reflected from the two faces of a thin air film interferes.
+kp07.178|R1|In an open vessel a gas would escape, and the reaction could not go back.
+kp07.179|R1|Without iodine the thyroid cannot make thyroxine, and it swells.
+kp07.180|C1|β = 10 mA/0.04 mA = 250.
+kp07.181|R1|Cyclohexane has the formula CₙH₂ₙ. The open chain of six carbons is C₆H₁₄.
+kp07.182|R1|Glyoxisomes change stored fat into sugar in germinating oil seeds.
+kp07.183|R1|A photon makes an excited atom give out a second photon that is exactly like it.
+kp07.184|R1|Afferent means carrying toward, and efferent means carrying away.
+kp07.185|R1|More photons free more electrons. The frequency decides their energy.
+kp07.186|R2|They have a body-centred structure and only one bonding electron for each atom.
+kp07.187|A2|Otherwise they would have a turning effect about some point.
+kp07.188|R1|A compound always has the same elements in the same ratio by mass.
+kp07.189|R1|The right word is crepuscular. Such animals come out at dawn and dusk.
+kp07.190|C1|α = angle/time², and an angle has no dimensions.
+kp07.191|R2|They multiply very fast in warm water rich in nutrients and may poison fish.
+kp07.192|C1|P/Q = R/S with 50/50 = 50/S gives S = 50 Ω.
+kp07.193|C1|V₂ = V₁ × (P₁/P₂) × (T₂/T₁) = 2 × ½ × 2 = 2 litres.
+kp07.194|R1|The rings are C-shaped hyaline cartilage and keep the windpipe open.
+kp07.196|R1|Several species that live together form a community.
+kp07.197|C1|1 Ca + 2 O + 2 H = 5 atoms in each formula unit.
+kp07.198|A2|The past perfect is used for what had (not) happened before that time.
+kp07.199|R1|All the food then goes to the one bud that is left.

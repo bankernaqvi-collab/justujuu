@@ -1,0 +1,89 @@
+ba02.1|R1|Its fibres are more than 90% cellulose.
+ba02.3|R1|This is about 100 mg in 100 ml.
+ba02.4|R1|The hollow blastula follows the morula.
+ba02.5|R1|Binomial nomenclature is the giving of names in two words.
+ba02.6|R1|The kidneys only take urea out of the blood.
+ba02.7|R1|One fibre is a single long cell with many nuclei.
+ba02.8|R2|Fast enzymes such as carbonic anhydrase reach this speed and more. Many others are slower.
+ba02.9|R1|Rough ER has ribosomes. Mitochondria have their own small ones.
+ba02.10|R1|Maltase later splits maltose into glucose.
+ba02.11|R1|The other 95% is water.
+ba02.12|R1|From Greek “mesos”, middle.
+ba02.13|R1|It needs hardly any water to pass out.
+ba02.14|R2|This is the figure of the older textbook. A usual rule is 0.8 g for each kg of body weight.
+ba02.15|R1|The epiglottis covers it when we swallow.
+ba02.16|R1|Amylose and amylopectin are its two forms.
+ba02.17|A1|Hydra has only a simple sac. Planaria has a branched gut and a pharynx.
+ba02.18|R1|Each piece grows into a new filament, as in Nostoc.
+ba02.19|R2|This is the textbook figure. Newer counts are close to 300,000.
+ba02.20|R1|It is also called lecithin and is found in cell membranes.
+ba02.21|R1|It controls breathing, heartbeat and blood pressure.
+ba02.22|R1|The lungs have no muscle of their own to pump air.
+ba02.24|R1|After fertilisation it becomes the seed.
+ba02.25|R1|Each 100 ml of blood then carries nearly 20 ml of oxygen.
+ba02.26|R1|Farming takes about 70% and industry about 20% of the water used in the world.
+ba02.27|R1|The usual value is about 6.
+ba02.28|R2|Red light changes phytochrome to its active form, and far-red light changes it back.
+ba02.29|R1|This holds for E. coli in the best conditions.
+ba02.30|C1|At 75 beats a minute, 60/75 = 0.8 second.
+ba02.31|R1|Water is heaviest near 4 °C and sinks.
+ba02.32|R1|Longer chains attract each other more strongly. Fats are hardly soluble in water at any length.
+ba02.33|R1|This is the quick method of pasteurization.
+ba02.34|R1|It is the part of the earth where life exists.
+ba02.36|R2|This is the textbook figure. Many arterioles are much finer.
+ba02.37|R1|A mother without Rh may form antibodies against an Rh-positive baby.
+ba02.38|R1|Potato, tomato and brinjal belong to it.
+ba02.39|R1|Ions and proteins are dissolved in it.
+ba02.40|R1|It has three flaps.
+ba02.41|R1|It makes up 78%.
+ba02.42|R1|The inferior vena cava comes from the lower part.
+ba02.43|R2|The new cell wall forms in it. Books place this at the end of anaphase and in telophase.
+ba02.44|R1|Their body temperature changes with the surroundings.
+ba02.45|R1|They are small rings of DNA from bacteria.
+ba02.46|R1|Carbon and sulphur are examples. In compounds it is called polymorphism.
+ba02.47|R1|The atoms are the same but are joined differently.
+ba02.48|C1|CₙH₂ₙ₊₂ with n = 4.
+ba02.51|A2|Iodide has five shells (2.20 Å), and O²⁻ has only two (1.40 Å). The key names O²⁻.
+ba02.52|C1|2(+1) + 2x + 7(−2) = 0 gives x = +6.
+ba02.53|R1|Molality is counted per kilogram of solvent.
+ba02.54|C1|V/T is constant at constant pressure.
+ba02.56|R2|Of these it is nearest to the body temperature. Many enzymes of man work best at about 37 °C.
+ba02.57|R1|Water is the best example. It surrounds the ions and carries them away.
+ba02.58|R1|Na₂CO₃ is washing soda.
+ba02.59|R1|Boron, aluminium and gallium are in group IIIA.
+ba02.60|R1|The shape is given by the azimuthal quantum number l.
+ba02.61|R1|HCHO + RMgX and then water give RCH₂OH.
+ba02.62|R1|It is an alloy of iron with chromium and nickel.
+ba02.63|R1|Each double bond has two π electrons, and benzene has six in its ring.
+ba02.64|R1|Its π electrons attack positive reagents. The acetyl ion, CH₃CO⁺, looks for electrons.
+ba02.66|R1|They change their oxidation state and hold gases on their surface.
+ba02.67|R1|Water molecules surround the Na⁺ ions.
+ba02.68|R1|The nitrogen of the amino groups leaves as urea.
+ba02.69|R1|It gives its CH₃ group, as in the Friedel–Crafts reaction.
+ba02.70|R1|It has the value 4.0 on Pauling's scale.
+ba02.71|R1|The acid takes away water, and black carbon is left.
+ba02.72|R1|Fe²⁺ changes easily to Fe³⁺ and leaves a brown deposit.
+ba02.73|R1|K₄[Fe(CN)₆] gives K⁺ and [Fe(CN)₆]⁴⁻ in water.
+ba02.74|R1|It is the raw material of most plastics, solvents and fuels.
+ba02.75|R1|The carbon with OH holds two other carbon groups and one H.
+ba02.76|R1|The electrons cannot cross the wide gap.
+ba02.77|R1|This is only a rule that we agree on.
+ba02.79|C1|F = qvB sin θ, and sin 90° = 1.
+ba02.80|C1|Both are ML²T⁻².
+ba02.81|C1|v = 2r²(ρ − σ)g/9η. The key says radius.
+ba02.82|C1|100 steps of Celsius cover the same range as 180 of Fahrenheit.
+ba02.83|C1|180° = π radians.
+ba02.84|C1|V = V₀ sin ωt.
+ba02.86|C1|sin 270° = −1.
+ba02.87|R1|A near object looks large because this angle is large.
+ba02.88|C1|g = GM/R², so four times the mass gives four times g.
+ba02.90|R1|Their ends are joined to the same two points.
+ba02.91|R1|The atoms vibrate more and hinder the electrons. In semiconductors it falls. The key says decreases.
+ba02.93|R1|It balances an unknown emf against the drop along a wire.
+ba02.94|C1|β = 3α, because a solid grows in three directions.
+ba02.95|R1|Phosphorus or arsenic gives the extra electrons.
+ba02.96|A1|The third layer, the outermost, is called soft and thin.
+ba02.97|R1|A shop refunds the price of a faulty article.
+ba02.98|R1|“Who” is the subject of “was”.
+ba02.99|A2|The comma stands between two complete short statements.
+ba02.100|A1|“Everything but cooking” means everything except cooking.

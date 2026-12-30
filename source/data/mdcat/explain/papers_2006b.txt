@@ -1,0 +1,96 @@
+ba06.1|R1|From Greek “histos”, tissue.
+ba06.2|R1|The mosquito carries it, but the parasite Plasmodium is the cause.
+ba06.3|R1|Cells of higher plants build the spindle without a centrosome.
+ba06.4|R2|The chromosomes begin to thicken in prophase and are thickest in metaphase.
+ba06.5|R1|Cinchona is a tree of South America.
+ba06.6|R1|DNA has deoxyribose, and RNA has ribose.
+ba06.7|R2|Every amino acid has C, H, O and N. Only cysteine and methionine contain sulphur.
+ba06.8|R1|Coccus comes from a Greek word for berry.
+ba06.9|R2|The key takes all three. Moisture is the most important, and most fungi do not need light.
+ba06.10|R1|In self pollination the pollen stays on the same plant.
+ba06.11|R1|The leaf of Acacia is divided into many small leaflets.
+ba06.12|R1|Planaria is a free-living flatworm. Tapeworms are flatworms too, but parasites.
+ba06.14|R1|The tracheae bring air straight to the cells.
+ba06.15|R1|Gills take oxygen that is dissolved in water.
+ba06.16|R1|The female lays eggs in water, and the male sheds sperms over them.
+ba06.17|R1|The tadpole has gills and a tail.
+ba06.18|R1|Mammals and birds keep a constant body temperature.
+ba06.19|R1|From Latin “carnis”, flesh.
+ba06.20|R1|It goes on until the concentrations are equal or pressure stops it.
+ba06.21|R1|About 90% of the water goes out through the stomata.
+ba06.22|R1|6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O.
+ba06.23|R1|Part of the glucose is stored as starch. Oxygen is a by-product.
+ba06.24|R1|The folds, called cristae, give it a large area.
+ba06.25|R1|Pseudopodia flow round the food, and their membranes join to make the vacuole.
+ba06.26|R1|The liver makes bile, and the gall bladder stores and thickens it.
+ba06.27|R1|Axilla is another word for armpit.
+ba06.28|R1|High pressure in this knot of capillaries presses water and small molecules out.
+ba06.29|R1|A nerve is a bundle of many axons.
+ba06.30|R1|It is quick, needs no thought and goes through the spinal cord.
+ba06.31|R1|The nerve fibres cross to the other side in the medulla.
+ba06.32|R1|FSH stands for follicle stimulating hormone. TSH acts on the thyroid and ACTH on the adrenal cortex.
+ba06.33|R1|Each earthworm has both testes and ovaries.
+ba06.34|R1|Only one feature, the colour, is followed.
+ba06.35|C2|TtRr × ttrr is a test cross and gives 1 : 1 : 1 : 1, so short and wrinkled is 1/4. The value 1/16 belongs to TtRr × TtRr.
+ba06.36|R1|Vitamin A is needed to make rhodopsin, the pigment of the rods.
+ba06.37|R1|He visited them in 1835 and studied their finches.
+ba06.38|R1|The animal that is eaten is the prey.
+ba06.39|R1|Soot and gases harm the lungs and blacken buildings.
+ba06.40|R1|It takes blood from the right ventricle to the lungs.
+ba06.41|R1|Platelets stick to the wound and start the clot.
+ba06.42|R1|The eye spot helps the cell to swim toward light.
+ba06.43|R1|Plasma of group O has antibodies against both A and B.
+ba06.44|R1|It comes from an extra chromosome 21.
+ba06.45|R1|Photosynthesis splits water and sets the oxygen free.
+ba06.46|C1|For glucose CH₂O × 6 = C₆H₁₂O₆.
+ba06.47|R1|Then the molecules are close and slow, and they attract each other.
+ba06.48|C1|r goes as 1/√M.
+ba06.49|R1|Millions of hits each second add up to a steady force.
+ba06.50|R1|In a sigma bond the orbitals overlap head on. In a pi bond the density is above and below the line.
+ba06.51|R1|It gives the reaction an easier path.
+ba06.52|R1|The number of the period is the number of the outermost shell.
+ba06.53|A1|Its single outer electron is the farthest from the nucleus.
+ba06.54|R1|Their outer shell is ns¹.
+ba06.55|C1|98 g is 1 mole, and 1/0.5 = 2 M.
+ba06.56|R1|Hematite is Fe₂O₃. Bauxite is the ore of aluminium and malachite of copper.
+ba06.57|R1|Electrons of both the s and the d orbitals can take part.
+ba06.58|R2|Bubbles of SO₂ leave blisters on its surface. Electrolysis then makes it 99.99% pure.
+ba06.59|R2|The share changes from field to field. The textbooks give about 85%.
+ba06.60|R1|Paraffin means having little affinity, because alkanes react with few things.
+ba06.61|R1|C₂H₄ has the smallest number of carbons that can hold a double bond.
+ba06.62|R1|Alcoholic KOH does this and gives an alkene.
+ba06.63|R1|Reduction is the opposite in all three ways.
+ba06.64|R1|The name comes from Greek “chloros”, yellowish green.
+ba06.65|A1|Carbonate ions take H⁺ from water and leave OH⁻.
+ba06.67|R1|They are ¹H, ²H and ³H.
+ba06.68|R1|C₆H₅OH + Zn → C₆H₆ + ZnO.
+ba06.69|C1|H : O is 2 : 1. Its empirical formula is CH₂O, and oxygen has the largest share by mass, 53%.
+ba06.70|R2|Sublimation is solid to gas, and older books use the word for both ways. The exact word here is deposition.
+ba06.71|R1|Copper atoms are held by metallic bonds. Ice has covalent bonds inside its molecules.
+ba06.72|R1|It is the acid of vinegar.
+ba06.73|R1|The others are changes that make new substances.
+ba06.74|R1|CH₃–CO–CH₃. The others are aldehydes and an acid.
+ba06.75|R1|The outer electron is farther from the nucleus in each next period.
+ba06.76|R2|Very exact tests have found no difference between them.
+ba06.78|R1|The wave going in and the wave coming back in the air column add up.
+ba06.79|R1|The wavelength becomes half. Speed depends on the medium.
+ba06.80|C1|K = °C + 273.
+ba06.81|R1|It has size and direction.
+ba06.82|R1|The fingers turn from the first vector to the second, and the thumb shows the direction.
+ba06.83|R1|Its direction can be taken as any we like.
+ba06.84|C2|P = mgh/t = 15 × 9.8 × 10/300 = 4.9 W, about 5 watts. The key gives 0, but the mass is lifted, so work is done.
+ba06.85|R1|Both are electromagnetic waves of very short wavelength.
+ba06.86|R1|He used this idea in 1905 to explain the photoelectric effect.
+ba06.87|R1|The aperture decides how much light enters.
+ba06.88|C1|PV is constant.
+ba06.89|C1|R = ρL/A, and ρ depends on the material and its state.
+ba06.90|R2|The option is only partly right: a positron has the same tiny mass as an electron, about 1/1836 of a proton.
+ba06.91|A2|The total energy is the same everywhere. Kinetic and potential energy change into each other.
+ba06.92|C1|Density = mass/volume.
+ba06.93|R1|Real images can be larger, smaller or of the same size, but always upside down.
+ba06.94|C1|E = F/q, in N/C.
+ba06.96|R1|A superlative takes “the”.
+ba06.97|R1|A solitary person lives or acts alone.
+ba06.98|A2|After left, right and up we expect “down”.
+ba06.99|A2|Good programmes do much good and bad ones much harm, so the quality matters.
+ba06.100|R1|Birds utter sweet sounds, and a reader reads silently.

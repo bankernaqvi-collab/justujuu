@@ -1,0 +1,90 @@
+ba03.1|R1|The fever comes when red cells burst. 106 °F is about 41 °C.
+ba03.2|R2|The textbook says that fresh saliva has a pH of nearly 8 and soon falls to about 6 as CO₂ escapes. Doctors usually measure 6.2 to 7.6.
+ba03.3|R2|It was thought to help in DNA copying and cell division.
+ba03.4|R1|They are at the tips of root and shoot and in the cambium.
+ba03.5|R1|It has three flaps. The left side has the bicuspid valve.
+ba03.6|R1|It is the step that gives most of the ATP.
+ba03.7|R1|The usual value is about 6.
+ba03.8|R1|Their body temperature changes with the surroundings.
+ba03.9|R1|Such fruits have no seeds, as in banana.
+ba03.10|R1|It lies under the nerve cord and is the first support.
+ba03.11|R1|It is a tough polysaccharide with nitrogen.
+ba03.12|R1|It happens in a hypertonic solution.
+ba03.14|R2|Boreal forest, or taiga, is the belt of conifers at high latitudes. Those on high mountains are called alpine.
+ba03.15|R1|They make four pairs.
+ba03.16|R1|The cuticle keeps water in.
+ba03.17|R1|Instinct is inborn.
+ba03.18|R1|Longer chains attract each other more strongly.
+ba03.19|R1|When both partners gain, it is mutualism. Symbiosis is the wider word for living together. The key says symbiosis.
+ba03.20|R1|Each kidney has about a million.
+ba03.21|R1|It also makes the shell.
+ba03.22|R1|The niche is the role that the organism plays there.
+ba03.23|R1|A nitrogen base such as choline is joined to it.
+ba03.24|R2|The spelling is apomixis. Often the word is kept for seeds formed without fertilisation.
+ba03.25|R1|It pushes the embryo into the food tissue.
+ba03.26|R1|It needs ATP and carrier proteins.
+ba03.27|R2|1 g of haemoglobin binds about 1.34 ml, and 100 ml of blood has 15 g.
+ba03.28|R1|The alleles of the ABO blood groups are an example.
+ba03.29|R1|The two chromosomes 21 fail to separate in meiosis.
+ba03.30|R2|Drift is such a change by chance. Selection, mutation and migration also change it.
+ba03.31|R1|They formed from living things millions of years ago.
+ba03.33|R1|Smooth ER makes lipids.
+ba03.34|R1|It shoots out a poisonous thread.
+ba03.36|R1|It is quickly changed to urea in the liver of man.
+ba03.38|R1|This is the quick method of pasteurization.
+ba03.39|R1|They are muscles and glands.
+ba03.40|R1|They lower the energy of activation.
+ba03.41|R1|Species, genus, family, order, class, phylum, kingdom.
+ba03.42|R2|Clouds and air send back or absorb the rest. Other books say that about half reaches the ground.
+ba03.43|R1|DNA goes nearly twice round the eight histones.
+ba03.44|R1|They hold the plant and take up water.
+ba03.45|R1|It binds haemoglobin more than 200 times as strongly as oxygen.
+ba03.46|R1|The angle between the four orbitals is 109.5°.
+ba03.47|R1|It is sodium hydrogen carbonate. The key names CaCO₃, which is limestone.
+ba03.48|R1|Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O.
+ba03.49|R1|The thin layer of Al₂O₃ keeps air away.
+ba03.50|C1|Both are C₂H₆O: CH₃–O–CH₃.
+ba03.51|R1|Iodine and dry ice do this.
+ba03.52|C1|PV is constant.
+ba03.53|R1|It gives its first H⁺ completely.
+ba03.54|R1|Glass is amorphous.
+ba03.56|R1|It has the highest reduction potential, +2.87 V.
+ba03.57|R1|Changing the concentration makes no difference.
+ba03.58|R1|Their one outer electron is far from the nucleus.
+ba03.59|R1|It gives petrol from heavy oil.
+ba03.60|A1|Sodium reacts at once with cold water. Iron needs red heat and steam. The key names iron.
+ba03.61|C1|14 − 10 = 4.
+ba03.62|R2|The longest chain with CHO has four carbons, and both ethyl groups are on carbon 2: 2,2-diethylbutanal.
+ba03.63|A2|Water takes electrons more easily than Na⁺.
+ba03.64|R1|Only aldehydes give the red precipitate.
+ba03.65|R1|Iron and six cyanide ions form the complex [Fe(CN)₆]⁴⁻.
+ba03.66|R1|It slows neutrons down in a nuclear reactor.
+ba03.67|R2|This is addition in sunlight and gives C₆H₆Cl₆. With an iron catalyst chlorobenzene forms.
+ba03.68|R1|A compound has no net charge.
+ba03.69|R1|Ammonia takes one H⁺ and becomes NH₄⁺.
+ba03.70|R1|BF₃ is an example. Proton donor is Brønsted's definition of an acid. The key gives that one.
+ba03.71|R1|More energy is needed before the vapour pressure reaches the outer pressure.
+ba03.72|R1|It has the value 4.0 on Pauling's scale.
+ba03.73|R1|A metal gives electrons to a non-metal.
+ba03.74|R1|It is usually written –CHO.
+ba03.76|R1|Then no heat flows between them.
+ba03.77|R1|Lasers need such states.
+ba03.78|R1|Indium, for example, leaves holes.
+ba03.79|C1|r = s/θ = 1/4 = 0.25 cm, when the angle is 4 radians. Our copy prints 4 cm.
+ba03.80|R1|This is so when the collision is elastic.
+ba03.81|R1|Rectangular means at right angles.
+ba03.82|R1|Their wavelength is about the distance between atoms.
+ba03.83|C1|I = P/V = 100/500.
+ba03.84|C1|It is force × moment arm.
+ba03.85|R1|This holds for small swings.
+ba03.86|C1|W = Fd cos θ = 100 × 5 × 0.866 = 433 J.
+ba03.87|R1|The whistle of a train drops as it passes.
+ba03.88|C1|m = m₀/√(1 − v²/c²).
+ba03.89|C1|d = V/E = 4/2.
+ba03.91|R1|Iron has a high permeability.
+ba03.92|C1|cos 90° = 0.
+ba03.93|C1|g = GM/R², so g goes up in step with G.
+ba03.94|R1|On a wet road there is too little of it, and the car slips.
+ba03.95|R1|It depends on the overtones.
+ba03.98|R1|We go by train, by bus and by air.
+ba03.100|R1|“Tired of” means fed up with. “Tired from” is used for a cause, as in tired from work. The key says from.

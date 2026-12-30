@@ -1,0 +1,94 @@
+ba04.1|R1|From Greek “bios”, life, and “logos”, study.
+ba04.2|R1|Plasmodium is the parasite. The mosquito only carries it.
+ba04.3|R1|He saw them in cork in 1665.
+ba04.5|R1|In animal cells centrioles help to set up the spindle.
+ba04.6|R1|The cristae carry the enzymes that make ATP.
+ba04.7|R1|Plant cells respire in mitochondria just as animal cells do.
+ba04.8|A1|Fats give about 9 kcal per gram, and sugars and proteins about 4.
+ba04.9|R1|Other molecules may even enter the active site, but no reaction follows.
+ba04.10|R1|Water goes in and out at the same rate.
+ba04.11|R1|Support comes from the skeleton.
+ba04.12|R1|Synapsis is the name of the pairing, and bivalent of the pair.
+ba04.13|C1|n from the sperm + n from the egg = 2n.
+ba04.14|A2|During synapsis homologous chromosomes lie side by side and exchange pieces by crossing over.
+ba04.15|R1|They reproduce only inside a living cell.
+ba04.16|R1|One cell splits into two equal cells.
+ba04.17|R1|It is caused by a fungus.
+ba04.18|R1|They are prokaryotes with chlorophyll but no chloroplasts.
+ba04.19|R1|It is a cyanobacterium and has no nucleus.
+ba04.20|A2|The ribosomes of bacteria are also 70S, while those of the cytoplasm are 80S.
+ba04.21|R1|They carry the sporangia with the spores.
+ba04.22|R1|Most fungi are made of hyphae. Yeast is a common unicellular one.
+ba04.23|R1|These mammals have a placenta. Kangaroos are Metatheria.
+ba04.25|A1|It resists the pressure when water enters, so the cell does not burst.
+ba04.26|R1|Water lost from the leaves pulls up the whole column.
+ba04.27|R1|Animals store glycogen.
+ba04.28|R1|It also needs ATP from the light reaction.
+ba04.29|A1|The air is already full of water vapour, so little more evaporates.
+ba04.30|R1|Its meristem adds length. Cambium adds thickness.
+ba04.31|R1|Amylase of the saliva starts on starch.
+ba04.32|R1|Maltase later changes maltose into glucose.
+ba04.33|R1|It carries oxygen, food, wastes and hormones.
+ba04.34|R1|Its tracheae carry air straight to the cells.
+ba04.35|R1|The word is wider than temperature: water, salts and sugar are controlled too.
+ba04.36|A1|They are undigested food that was never a part of the cells.
+ba04.38|R1|The thyroid needs iodine to make thyroxine and grows larger without it.
+ba04.39|R1|The two muscles are antagonists.
+ba04.40|R1|It is a bag filled with fluid.
+ba04.41|R1|The blood of the two comes very close there but does not mix.
+ba04.42|R1|The tadpole changes into an adult.
+ba04.43|A2|mRNA gives the order of amino acids.
+ba04.44|A1|Fur and a bulky body save heat, and there is no need to sweat.
+ba04.45|R1|Lions live in open grassland.
+ba04.46|R1|Democritus named them “atomos”, which cannot be cut.
+ba04.47|C1|11 protons and 12 neutrons.
+ba04.49|A2|Its atoms are very small and attract each other least.
+ba04.50|R1|A cube, for example, has all three.
+ba04.51|R1|These depend on the number of dissolved particles, not on their kind.
+ba04.52|R1|It has two lobes with the nucleus between them.
+ba04.53|R1|In a coordinate bond one atom gives both electrons.
+ba04.54|R1|Both reactions go on at the same rate.
+ba04.55|R1|It is usually given in grams.
+ba04.56|R1|It ionises completely even when it is dilute.
+ba04.57|R1|Cations move to the cathode and anions to the anode.
+ba04.58|R1|At a higher temperature more molecules have the energy of activation.
+ba04.59|R1|He published it in 1808.
+ba04.60|R1|Their outer shell is complete.
+ba04.61|R1|Examples are H₂O, H₂S, NH₃ and CH₄.
+ba04.62|R2|Boron and aluminium form ions such as BH₄⁻ and AlH₄⁻, as in NaBH₄ and LiAlH₄.
+ba04.63|A2|NO₂ has 17 outer electrons, so one stays unpaired.
+ba04.64|R1|It is CaSO₄·2H₂O. Epsom salt is MgSO₄·7H₂O.
+ba04.65|R1|Arsenic also belongs to it.
+ba04.66|R1|SO₂ is oxidised to SO₃ on V₂O₅.
+ba04.67|R1|Three orbitals hold two electrons each.
+ba04.68|R1|It stopped knocking in engines but is poisonous and no longer used in cars.
+ba04.69|R1|It comes from heating coal without air.
+ba04.70|R1|C₆H₆ + 3H₂ → C₆H₁₂.
+ba04.71|R1|It is a plant hormone and also a raw material.
+ba04.72|R2|Primary gives a red, secondary a blue colour, and tertiary gives none.
+ba04.73|R1|C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy.
+ba04.74|R2|Of the terms given this fits best. If it is bound firmly, it is called a prosthetic group.
+ba04.75|R1|Compost comes from plants and manure from animals.
+ba04.76|R1|It has no direction.
+ba04.77|C1|Impulse = F × t, and force is a vector.
+ba04.78|R1|A point in space has three coordinates.
+ba04.79|R1|Displacement goes from the first to the last position, and they are the same.
+ba04.81|C2|H/R = tan θ/4, so tan θ = 1.
+ba04.82|R1|Its value is −GMm/R.
+ba04.83|C1|Torque = force × moment arm.
+ba04.84|R1|The sound becomes loud and soft in turn.
+ba04.85|R1|Radar for speeding cars uses it with electromagnetic waves.
+ba04.86|R1|A small piece of a very large sphere is almost flat.
+ba04.87|R1|Total flux through the closed surface = Q/ε₀.
+ba04.88|R1|Turning the plates changes the area that overlaps.
+ba04.89|C1|I²R does not depend on the direction of the current.
+ba04.91|R1|One chip may hold billions of them.
+ba04.92|R1|The photon lost momentum like a ball in a collision.
+ba04.93|R1|Fast electrons stop in a metal target.
+ba04.94|R2|It is about 7.6 MeV for U-235 and about 8.7 MeV for Kr-83.
+ba04.95|R1|Uranium-235 splits after it takes up a neutron.
+ba04.96|R1|It means completely against reason.
+ba04.97|A1|A conjecture is a guess, so the truth is its opposite here.
+ba04.98|A2|After “if” we use the past perfect: “if she had played better”.
+ba04.99|A2|“Wishes that he were” shows that he is not healthy now.
+ba04.100|R1|“Since” names the moment when the time began.

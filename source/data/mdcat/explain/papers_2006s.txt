@@ -1,0 +1,87 @@
+si06.1|R1|Most animals eat more than one kind of food, so the chains cross and make a web.
+si06.2|R1|T. H. Huxley called protoplasm the physical basis of life. The cell is the unit of life. The key names the cell.
+si06.3|R1|The ribosomes on it make proteins.
+si06.5|R1|The skin of an earthworm is thin, moist and full of blood capillaries.
+si06.6|A2|Amoeba is one complete cell with a true nucleus. So it is unicellular and eukaryotic, and has one nucleus.
+si06.8|R1|Only eukaryotes have mitochondria. Bacteria and Nostoc are prokaryotes.
+si06.9|R1|They have a nerve ring round the mouth in place of a brain.
+si06.10|R2|A drone develops from an egg that was not fertilised, so it is haploid. The key says diploid.
+si06.11|R1|Spores form by meiosis, so they have one set of chromosomes. The key says diploid.
+si06.12|R1|Fungi grow best where it is damp and warm.
+si06.13|R1|One sperm joins two polar nuclei, so the endosperm is triploid. The key says diploid.
+si06.14|R2|The red juicy part of a pomegranate is the outer coat of each seed. In guava we eat the fruit wall.
+si06.15|R1|Plasmodium is a protozoan. The mosquito only carries it.
+si06.16|R1|Both are viral diseases.
+si06.18|R1|The green cells of the leaf have most chloroplasts.
+si06.19|R1|Root pressure pushes drops of water out at the leaf tips when there is little transpiration.
+si06.20|R1|The reflex goes through the spinal cord only. The brain learns of it a little later.
+si06.21|A2|If the parents are Iᴬi and Iᴮi, all four groups are possible.
+si06.22|C2|If blue is recessive, q² = 0.36 and q = 0.6, or 60%. The key gives the share of people.
+si06.23|R1|Abscisic acid keeps seeds asleep.
+si06.24|R1|Homologous chromosomes part in anaphase I, and this halves the number.
+si06.25|R1|The first cells formed in the early seas, where water protected them from ultraviolet rays.
+si06.26|R2|Robertson's unit membrane has a layer of lipid between two layers of protein. The key says “cellulo-protein”.
+si06.27|R1|The electron transport chain is in the inner membrane.
+si06.28|R1|Xanthophylls show in leaves that turn yellow in autumn.
+si06.29|R2|Both are thin membranes of lipids and proteins of a similar kind.
+si06.30|R2|Chlorophylls a, b, c, d and e are known, so the full list is the better answer. Higher plants have only a and b.
+si06.31|R2|Tellurium melts at 450 °C and boils at 988 °C. Polonium comes lower (254 °C and 962 °C), and bromine is not in this group.
+si06.32|R1|Astatine is the radioactive halogen, and it is not listed.
+si06.33|A2|At the same temperature all gases have the same average kinetic energy per molecule.
+si06.34|R1|The other three are the methods used to break large hydrocarbons.
+si06.35|R1|It takes electrons and is itself reduced.
+si06.36|C1|1 + ½ = 1.5. Our copy prints ¼ for the power ½.
+si06.37|R1|Boron in BF₃ lacks a pair of electrons, so it is an electrophile.
+si06.38|R1|R₂CHOH loses two hydrogens and becomes R₂C=O.
+si06.39|R1|Methane is a compound, CH₄.
+si06.40|R2|Urea is made from ammonia and carbon dioxide, and no option has this pair.
+si06.41|A2|There are fewer moles on the right, and heat is given out.
+si06.42|R1|Oppose is the word meant. An inhibitor blocks the active site or changes its shape.
+si06.43|R1|Rusting of iron is the best-known example.
+si06.44|C1|18/180 = 0.1 mole in about one litre.
+si06.45|C1|1/2.016 = 0.5 mole, and 0.5 × 6.02 × 10²³ = 3.01 × 10²³.
+si06.47|R1|The proton number is the same, so the chemical properties are the same too.
+si06.49|R1|Helium, 1s², is the only exception.
+si06.50|R1|Both give electrons easily. Halogens take them.
+si06.51|R1|Bauxite is Al₂O₃·2H₂O. Galena is an ore of lead.
+si06.53|R2|It is a mild antiseptic, washes eyes and helps to glaze tiles.
+si06.54|C1|V₂ = 95 × 9.961/10.13 = 93.4 cm³.
+si06.55|R1|Biotin belongs to the B group. A, D and K dissolve in fat.
+si06.56|R1|Bees split sucrose from the nectar into these two sugars.
+si06.57|C2|M₁/M₂ = (r₂/r₁)² = 3² = 9.
+si06.58|A1|Fluorine is the most electronegative element.
+si06.59|R1|Equilibrium can be reached from either side.
+si06.60|A2|A catalyst cannot make a reaction go that is not possible thermodynamically. It only lowers the energy barrier. The key says “chemically”.
+si06.61|R1|The emitter must send out most of the charge carriers.
+si06.62|R1|Accelerating frames belong to the general theory.
+si06.63|C2|The fall takes 1 s, so v_x = 10 m/s and v_y = 10 m/s. Together 10√2 m/s.
+si06.64|R1|It goes as the average translational kinetic energy, and this is not listed correctly.
+si06.65|R1|They are electromagnetic waves.
+si06.66|R2|Charges at rest obey all three laws. Coulomb forces, for example, are equal and opposite.
+si06.67|A1|Two equal vectors in the same direction add up to twice either of them.
+si06.68|A2|g is a little smaller at the equator, so the weight falls. The mass does not change. The key says that it stays the same.
+si06.69|A1|A larger amplitude makes a louder sound. The frequency decides the pitch. The key names frequency.
+si06.70|R1|The film is thinnest at the point of contact and grows thicker outwards.
+si06.71|C1|v = gt = 10 × 3 = 30 m/s = 3000 cm/s.
+si06.72|R1|Faraday's law: emf = −N Δφ/Δt.
+si06.73|R1|The minus sign, from Lenz, shows that the emf opposes the change.
+si06.74|R1|A coil turns in a magnetic field. A transformer only changes the voltage.
+si06.75|C1|V = IR, so the graph passes through zero and is straight.
+si06.76|R1|It takes in the other colours of white light.
+si06.79|C1|ΔU = Q − W = 42 − 32 = 10 J.
+si06.80|C1|It is the change of angular velocity per second.
+si06.81|C1|Both are ML²T⁻². Power is ML²T⁻³.
+si06.82|A2|AB cos θ is zero if A = 0, if B = 0 or if θ = 90°, so any of these may be the case.
+si06.83|R1|This is its definition.
+si06.84|R1|The angle of a vector with itself is 0°, and sin 0° = 0.
+si06.85|R1|Boyle's law needs a constant temperature.
+si06.86|C1|V = Q/C = 6 μC/4 μF = 1.5 V. The capacitance must be in microfarads.
+si06.87|R1|Work must be done against the induced current, and this work becomes electrical energy.
+si06.88|R1|It works only with a changing current and cannot add power.
+si06.89|R1|The universe is expanding.
+si06.90|R1|Its lines end at n = 2.
+si06.91|R1|Loathsome means causing disgust.
+si06.92|R1|A team comprises eleven players: it consists of them.
+si06.93|R1|Bliss is perfect happiness.
+si06.94|R1|To exhibit is to show openly.
+si06.95|R1|To inflict is to make someone suffer something.

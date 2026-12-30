@@ -1,0 +1,82 @@
+si07.1|R1|We move the biceps at will. The heart and the wall of the stomach work without our will.
+si07.2|R1|Succulents such as cacti and aloe keep water in large thin-walled parenchyma cells.
+si07.3|R2|The lungs take in most of the oxygen of an active frog. The skin helps all the time and does most in winter sleep.
+si07.4|R2|Hepatitis is an inflammation of the liver. A loss of immunity is the mark of AIDS.
+si07.5|R1|Red cells of group O carry no A or B antigen, so the antibodies of the receiver do not attack them.
+si07.6|R1|Apple, pear, peach, plum, apricot and strawberry are all in Rosaceae, the rose family.
+si07.7|R2|With oxygen RuBP gives one PGA and one two-carbon phosphoglycolate. This is the start of photorespiration.
+si07.8|A2|Amoeba is one complete cell with a true nucleus. So it is unicellular and eukaryotic, and has one nucleus.
+si07.9|R1|It is a fungus infection of the skin, in spite of its name.
+si07.10|R2|Gibberellins make fruits set without seeds and end the rest of buds.
+si07.11|R1|All sporozoans, such as Plasmodium, live as parasites and have no organs of movement in the adult.
+si07.12|R1|The capsule is a slimy coat outside the wall. It protects the bacterium from white cells too.
+si07.14|R1|Guanine and cytosine are held by three hydrogen bonds, adenine and thymine by two.
+si07.15|R1|RNA polymerase copies one strand of DNA into mRNA. Translation is the making of protein from it.
+si07.16|R2|In the sixth place of the β chain, glutamic acid is replaced by valine. The key has the two the wrong way round.
+si07.17|R1|They split H₂S and give sulphur in place of oxygen.
+si07.18|R1|Clostridium tetani causes it. Measles and polio are viral, and leishmaniasis comes from a protozoan.
+si07.19|R1|“In vitro” means in glass. The embryo is then put into the uterus.
+si07.21|R2|Its straight parts have 1,4 links, and each branch starts with a 1,6 link.
+si07.22|R2|The rings are layers of wood made each year by the vascular cambium. The cork cambium only makes bark, so the option is only partly right.
+si07.23|R1|Arteries have thick, elastic and muscular walls, because the blood in them is under high pressure.
+si07.24|R1|Alzheimer's destroys neurons of the brain step by step. Parkinson's mainly affects movement.
+si07.25|R2|Of these only proteins always contain nitrogen, which leaves the body as urea.
+si07.26|R1|Lycopodium and Selaginella are examples, with small leaves on true stems.
+si07.27|R1|The butterfly has egg, larva, pupa and adult. The grasshopper has no pupa.
+si07.28|R2|The leaves get a mosaic of yellow or light green patches, which gives the virus its name. The key says wrinkling, which may follow later.
+si07.29|R2|Their body temperature changes with the surroundings, so in the cold they become slow and may hibernate.
+si07.30|R1|Many genes add up to one feature, so there are all steps between two extremes.
+si07.31|R1|Stearic acid is C₁₇H₃₅COOH: 17 + 1 = 18 carbons.
+si07.32|C1|(J per g per K) × (g per mol) = J per mol per K, the heat for one mole.
+si07.33|R1|Benzene is an aromatic ring compound. The other three are alkanes.
+si07.34|R2|Hydrogen sulphide stops breathing, and a little carbon dioxide in the air (or oxygen) stimulates the breathing centre again.
+si07.35|R1|Becquerel saw in 1896 that a uranium salt darkened a covered photographic plate.
+si07.39|R1|Oxygen has six outer electrons. Two are used in bonds, and four remain as two pairs.
+si07.40|R1|Valeric acid is pentanoic acid, C₄H₉COOH.
+si07.41|R1|Boron oxide makes the glass expand little on heating, so it does not crack.
+si07.44|A1|HCl is a strong acid and ionises fully in water. Chloroacetic and formic acids are weak. The key names chloroacetic acid.
+si07.45|C1|The middle element is the mean of the other two: (35.5 + 126.5)/2 = 81.
+si07.46|R1|At 100 °C the protein loses its shape for good. The value 98.6 °F is the normal body temperature, 37 °C.
+si07.47|R1|The table follows the atomic number, which in a neutral atom equals the number of electrons.
+si07.48|R2|An s orbital is a sphere, so its charge is not directed toward the other atom, and the overlap is small.
+si07.49|R2|The total heat is the same by any route, so we can add the known steps.
+si07.52|R1|NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. Ammonia takes a proton from water.
+si07.54|R2|Zinc loses its two 4s electrons. The full 3d set is very stable and stays.
+si07.55|R1|It is the extra energy above the average that molecules need for a collision to work.
+si07.56|R1|In the Castner–Kellner cell mercury is the cathode and holds the sodium as an amalgam.
+si07.58|C1|(J per g per K) × (g per mol) = J per mol per K.
+si07.59|A2|The reaction takes in heat, so a higher temperature helps. Pressure has no effect, because there are two moles of gas on each side.
+si07.60|R2|A solvent of low polarity favours elimination, and a strongly polar one favours substitution.
+si07.61|R1|A·B = B·A: the order does not matter. This holds for the scalar product and not for the vector product.
+si07.62|R1|It goes from the higher to the lower potential, the way positive charges would move. Read “concentration” as “potential”.
+si07.63|A2|The heavy ball goes on almost unchanged, and the light one leaves with about twice its speed.
+si07.64|A1|In a series circuit the same current flows through every part, so it is 3 A. The key, 15 A, is not possible.
+si07.65|R1|Lines are named after the shell in which the electron lands. Falls into the K shell give Kα, Kβ and Kγ.
+si07.66|C1|m = q/p, so p = 24/4 = 6 cm.
+si07.67|R1|A thing looks bigger when it covers a larger angle at the eye. The two grow together in simple proportion.
+si07.69|C2|With one end closed, f = nv/4L with n = 1, 3, 5.
+si07.71|C1|Impulse = change of momentum, so N s = kg m s⁻¹.
+si07.72|R1|Torque is the rate of change of angular momentum.
+si07.73|R1|The frequencies of a string are whole multiples of the first one: fₙ = nf₁.
+si07.74|A1|It moves, so it has kinetic energy, and it is above the floor, so it has potential energy too.
+si07.75|C2|c = st³, so its dimensions are [LT³].
+si07.76|R1|This is Archimedes' principle: the body seems lighter by the weight of the water it displaces.
+si07.77|C1|t = v/g = 19.6/9.8 = 2 s.
+si07.78|R2|It is −kZe²/r. The minus sign means that the electron is attracted. The key leaves out the constant k.
+si07.79|R1|Right-hand rule: the fingers show the turning, and the thumb shows the direction of the angular velocity.
+si07.81|R1|An oscillator makes electric oscillations of high frequency, and an aerial sends them out as waves.
+si07.82|C2|K.E. = ½mv², so m = 2 × 4.5 × 10¹⁶/(3 × 10⁸)² = 1 kg.
+si07.83|A2|U = −GMm/r is zero at infinity and becomes more negative on the way in, so it decreases. The key says that it stays the same.
+si07.84|C1|X + (−X) = 0, a null vector.
+si07.85|A2|Mass does not change. Only the apparent weight becomes larger, here 2mg.
+si07.86|R1|In one second the angle grows by ω radians, and the arc is s = rθ, so the distance is rω.
+si07.87|R1|The force is at right angles to both the wire and the field, so it is a cross product.
+si07.88|R1|The Carey Foster (Meri) bridge, post office box and the others compare an unknown resistance with a known one.
+si07.89|R1|The battery then pushes holes and electrons toward the junction, and current flows.
+si07.91|R1|A competent person has the skill to do a job well.
+si07.92|A1|It says that both common people and psychologists worry, that is, everyone.
+si07.93|A2|After “was” we need an adjective (correct), and “explained” needs an adverb (correctly).
+si07.97|A2|The speaker heard it on TV, so “They say that we should not go out”.
+si07.98|R2|An impassive face shows no feeling, so “unemotional” is the meaning. The key gives “toneless”.
+si07.99|A1|“We must not smoke” is correct. “Have not to” is not good English here.
+si07.100|A2|The passage says that they should improve their own style of work.

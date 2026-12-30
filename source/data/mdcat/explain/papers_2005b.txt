@@ -1,0 +1,99 @@
+ba05.1|R2|A bacterial cell has 70% water, 15% protein, 6% RNA and 1% DNA.
+ba05.2|R1|It studies all living things that need a microscope to be seen.
+ba05.3|R1|From atoms to the biosphere each level is more complex and has its own controls.
+ba05.4|R1|Rays and drugs kill cells that divide fast.
+ba05.5|R1|The active site fits only certain substrates.
+ba05.6|R2|The key takes all three. Moisture is the most important, and most fungi do not need light.
+ba05.7|R1|Spores form by meiosis, so they are haploid. The key says triploid, which is true of endosperm.
+ba05.8|R1|Virchow said this in 1855.
+ba05.9|R1|Water leaves through the large opening, the osculum.
+ba05.10|R1|They have a nerve ring round the mouth.
+ba05.11|R1|Pseudopodia flow round the food, and their membranes join to make the vacuole.
+ba05.12|R1|Roots take up ions dissolved in soil water.
+ba05.13|R1|The cells make up the other 45%.
+ba05.14|R1|The hepatitis C virus has a lipid envelope round its capsid.
+ba05.15|R1|The polymerase chain reaction doubles the DNA in every cycle.
+ba05.16|R1|It happens in zygotene of prophase I. The usual spelling for chromosomes is synapsis.
+ba05.17|R2|Only one nucleotide is changed. Chromosomal changes affect whole pieces.
+ba05.18|R1|Eyes, ears and skin have them. Effectors are muscles and glands.
+ba05.19|R1|The inside is about −70 mV compared with the outside.
+ba05.21|A2|Meiosis mixes alleles but does not change how common they are. Genetic drift does change them, so the key is wrong.
+ba05.22|R1|All of them contain carbon.
+ba05.23|R1|Useful substances are taken back, and what is left is urine.
+ba05.24|R1|Drones develop from eggs that were not fertilised.
+ba05.25|R2|This was found by Morgan in Drosophila. In man the main genes for eye colour are on chromosome 15.
+ba05.26|R1|In red blood cells of man it divides and causes the fever.
+ba05.27|R1|They form a double layer in which the proteins float.
+ba05.28|R1|Phospholipids have a phosphate group in place of the third fatty acid.
+ba05.29|R2|Seeds are of all sizes. Protection, food and toughness were the advantages.
+ba05.30|R1|Ascaris is an example.
+ba05.31|R1|Moving ions against the gradient needs ATP.
+ba05.32|R1|Light splits water into oxygen, H⁺ and electrons.
+ba05.33|R1|This is a triglyceride.
+ba05.34|R2|Garner and Allard discovered it in tobacco in 1920.
+ba05.35|R1|Bile breaks the fat into droplets, and pancreatic lipase digests it.
+ba05.36|R1|Glands release juices. Villi and their vessels take up food.
+ba05.37|R1|Hydra has only two layers of cells, and diffusion is enough.
+ba05.38|R1|The blood gives it to the air of the alveoli.
+ba05.39|R1|They change the amount of water and salts in the urine.
+ba05.40|R2|It is made by the cells in respiration. Faeces are mostly undigested food that was never inside the cells.
+ba05.41|R1|The reflex does not need the brain.
+ba05.42|R1|Adrenaline prepares the body for fight or flight.
+ba05.43|R1|Smooth muscles work in the walls of inner organs.
+ba05.44|R1|Greenhouse gases hold back the heat.
+ba05.45|R2|Eutrophication comes from too many nutrients in a lake, mostly from fertilisers and sewage.
+ba05.46|R1|New substances form.
+ba05.47|C1|r₁/r₂ = √(M₂/M₁).
+ba05.48|R1|Carbohydrates and proteins give about 4 kcal.
+ba05.49|R1|Many ethene molecules, for example, make polythene.
+ba05.50|R2|At about 100 to 120 °C it first becomes plaster of Paris, (CaSO₄)₂·H₂O.
+ba05.51|C1|89 − 39 = 50 neutrons.
+ba05.52|R1|The neutron is only about 0.1% heavier.
+ba05.53|A1|Dissolved particles lower the vapour pressure, so more heat is needed.
+ba05.54|R1|Triple bonds are the strongest and shortest.
+ba05.55|C1|P₂ = 6 × 200/300 = 4 atm.
+ba05.56|R1|Beryllium has two bond pairs and no lone pair.
+ba05.57|A1|CO₂ + H₂O ⇌ H₂CO₃, a weak acid.
+ba05.58|R1|The lost energy leaves as a photon.
+ba05.59|C1|25% is two half-lives, and 40/2 = 20.
+ba05.60|R1|It gives up only a part of its H⁺.
+ba05.61|R1|Frost forms in this way.
+ba05.62|R1|Fluorine has 9 protons, and 19 is its mass number.
+ba05.63|R1|The bond of H₂ gives out 436 kJ for each mole.
+ba05.64|R2|Li⁺ is small and holds H⁻ strongly, so LiH melts without breaking up.
+ba05.65|R1|It was once used in flash bulbs.
+ba05.66|R1|PCl₅ + 4H₂O → H₃PO₄ + 5HCl.
+ba05.67|A1|The C–I bond is the weakest and breaks first.
+ba05.68|R1|OH of the alcohol is replaced by Cl. Anhydrous ZnCl₂ helps.
+ba05.69|R1|Na₂Cr₂O₇ with H₂SO₄ takes away two hydrogens. The aldehyde is distilled off at once.
+ba05.70|R1|Bacteria oxidise alcohol to acetic acid, which gives vinegar. Ozonolysis is a test for double bonds.
+ba05.71|R1|The C=C bonds open, and nothing is lost.
+ba05.72|R2|This is the textbook's statement about plasters made with gypsum: glue or oils slow down the setting.
+ba05.73|R1|Silicones have methyl groups on the outside, which water does not wet.
+ba05.74|R1|Sulphur burns with a blue flame. Oxygen only helps burning.
+ba05.75|R1|It needs about 700 °C and 7 atm. A catalyst lowers both.
+ba05.76|C1|In the same direction 10 + 7 = 17.
+ba05.77|A1|No force acts sideways, so v_x does not change.
+ba05.78|A2|Beats and thin-film colours come from waves adding up. Leaves reflect green light, and a mirror works by reflection.
+ba05.79|R1|From Greek “isos”, equal, and “baros”, weight.
+ba05.80|C1|T goes as √L, so twice T needs four times L.
+ba05.81|C2|I = P/V = 1500/120 = 12.5 A, and R = 120/12.5 = 9.6 Ω.
+ba05.82|C1|238 − 235 = 3, with 92 protons in both.
+ba05.83|R1|Pitch depends on frequency and loudness on amplitude.
+ba05.84|R1|They are fast electrons.
+ba05.85|A1|Two points are in phase when they are a whole wavelength apart. The key gives D; the drawing is lost in our copy.
+ba05.86|R1|The image is always virtual, erect and smaller.
+ba05.87|C1|Sound needs one second for this, and light covers 3 × 10⁸ m in a second.
+ba05.88|C2|f = 6 cm. 1/q = 1/6 − 1/10 = 1/15.
+ba05.89|C1|I = 80/20 = 4.0 A, and in series the current is the same everywhere.
+ba05.90|C1|P = VI = 120 × 4 = 480 W.
+ba05.91|C1|300 + 273 = 573 K.
+ba05.92|C1|W = Fd = 5 × 20 = 100 J. The weight is not needed.
+ba05.93|C1|F = mv²/r. It is called the centripetal force.
+ba05.94|R1|1 calorie = 4.18 J, and 1 J = 10⁷ erg.
+ba05.95|C1|F = evB, so the force doubles when B doubles.
+ba05.96|R2|Sedulous means hard-working, and diligence is the noun with this meaning.
+ba05.97|R2|Immutable means never changing, which fits “never will have”.
+ba05.98|R1|A benign smile is kind. A benign tumour is harmless.
+ba05.99|A2|“Fruits” is plural, so it must be “their trees”.
+ba05.100|A2|The passage says that a sick man naturally thinks of himself.

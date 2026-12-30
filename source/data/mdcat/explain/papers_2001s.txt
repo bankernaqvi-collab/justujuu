@@ -1,0 +1,81 @@
+si01.1|R1|All living cells have both DNA and RNA. Cocci are round, and bacilli are rods. The key says none.
+si01.2|R1|It has an eye spot, two flagella and contractile vacuoles.
+si01.4|R1|Molluscs breathe with gills or a lung.
+si01.5|R1|An oyster is a mollusc.
+si01.6|R1|Enzymes there fix CO₂ into sugar. Lactic acid belongs to respiration without oxygen. The key names lactic acid.
+si01.7|R1|Calcitonin comes from the thyroid. The posterior pituitary releases oxytocin. The key names oxytocin.
+si01.8|A2|Little thyroxine means little check on the pituitary, so it sends out more TSH.
+si01.9|R2|Epiboly, involution and invagination are the movements of gastrulation. The key names invagination.
+si01.10|R1|Heart, blood, muscles and bones come from mesoderm. The lining of the liver comes from endoderm. The key names the liver.
+si01.11|R1|Its body is flat and thin, so gases pass through the skin. The key says active transport.
+si01.12|R1|Rods work in dim light and cones see colour. The key names the optic nerve, which only carries the message.
+si01.13|R1|They open into the gut and remove uric acid.
+si01.14|R1|Its feeding and reproductive polyps are joined on one stem.
+si01.15|R1|Trypanosoma causes sleeping sickness and Entamoeba dysentery. The key names Entamoeba.
+si01.18|R1|Glucose is joined to it under the action of insulin.
+si01.19|R1|A starfish walks with them, holds to rocks and pulls open shells. The key names only locomotion.
+si01.20|R1|It is needed to make prothrombin. The key speaks of skin disorders.
+si01.21|A2|Without thyroxine nothing checks the pituitary, so it sends out more TSH.
+si01.23|R1|The shape of the active site fits only certain substrates. The key says hydrogen bonding.
+si01.24|C1|G pairs with C, A with U and T with A.
+si01.25|R1|Sex has no steps in between. Height and weight are continuous, and yellow plants in the dark are an effect of the surroundings. The key names those.
+si01.26|R2|Books give 7 to 10 nm. The key says 1 nm.
+si01.27|R1|The pericarp is the wall of the fruit. The key names the plumule, which is a part of the embryo.
+si01.28|R1|Entamoeba histolytica causes amoebic dysentery. The key says gangrene, which comes from bacteria.
+si01.29|R1|The calcium then lets actin and myosin slide. The key names the sarcolemma, which carries the impulse.
+si01.30|R1|Vorticella is a ciliate. The key names moulds, which are fungi.
+si01.32|C1|0.1 mole of H₂SO₄ needs 0.2 mole of NaOH, and 0.2 × 40 = 8 g. Our copy prints NaCl.
+si01.33|R1|A ring has two hydrogens less than hexane, C₆H₁₄.
+si01.34|C1|Four C–H bonds and one C–C bond are sigma.
+si01.35|R1|Ethyl acetate, CH₃COOC₂H₅, is an example. The key gives R–OH, an alcohol.
+si01.36|R1|Their last electron enters a d orbital. The f-block is called inner transition.
+si01.38|R2|Books give 83 to 86 °C. The key says 40.
+si01.39|R1|One mole always has 6.02 × 10²³ molecules.
+si01.41|R1|4H⁺ + 4e⁻ → 2H₂. Oxygen forms at the anode.
+si01.43|C1|The solid does not enter the expression.
+si01.44|C1|pH = −log 10⁻⁴ = 4. The key says −3.
+si01.45|R1|Hess's law is one result of it for the heat of reactions. The key names Hess.
+si01.46|R1|It is 25 °C, at a pressure of 1 atm. The key prints °F.
+si01.47|R1|Nitrates of the alkali metals, except lithium, give the nitrite and oxygen. The key gives another equation, which is not balanced.
+si01.48|R1|Its lines from 6563 Å to about 4100 Å are visible.
+si01.49|R1|Both need AlCl₃ as a catalyst. The key names another pair.
+si01.51|R1|Isobars have the same mass number but different atomic numbers. The key says isobars.
+si01.52|A1|Four moles of gas become two, so pressure moves it forward.
+si01.53|R1|It is used for salts that dissolve very little.
+si01.55|R1|It says ΔU = Q − W: heat goes into internal energy and work.
+si01.56|A1|Like sodium it forms a sulphate of the type M₂SO₄. It reacts violently with water.
+si01.57|R1|Sodium with water gives out so much heat that the metal melts.
+si01.59|R1|From “hydrate of carbon”.
+si01.60|C2|Ti: 60/48 = 1.25 and O: 40/16 = 2.5, so 1 : 2. The key gives Ti₂O₃, which has 67% Ti.
+si01.61|C1|If each charge is doubled, the force becomes 4 times, and twice the distance makes it 1/4.
+si01.62|C1|C = ε₀ε_r A/d. The key names only the dielectric.
+si01.63|C1|Equal resistances in series share the 12 volts equally. The key gives 12 V.
+si01.64|C1|1 volt = 1 joule per coulomb.
+si01.65|C1|mv²/r = Bqv.
+si01.67|R1|They come from the nucleus.
+si01.68|R1|Pfund ends at n = 5, Brackett at 4 and Lyman at 1. The key names Lyman.
+si01.69|R1|They pass right through sealed packets.
+si01.72|C1|P = VI = 1 × 1. The key gives 1 A at 10 V, which is 10 watts.
+si01.73|C1|0.5 kW × 0.5 h = 0.25 kWh, and 0.25 × 2 = Rs 0.50.
+si01.75|R1|A photon has no rest mass and always moves with the speed of light. The key gives the mass of an electron.
+si01.77|C1|Q = Pt = 1000 × 8 × 60. The key gives 4800.
+si01.78|C1|The same current I = V/R flows through each resistor, so both statements hold. The key names only the third.
+si01.79|R1|The red line, 6563 Å, comes from n = 3 to n = 2. The key gives 3 and 1.
+si01.80|R1|It is reverse biased, and a particle makes a pulse of current.
+si01.81|C1|2d = mλ. The key names frequency.
+si01.82|A2|Every part of the lens forms the whole image, so it is only dimmer. The key says that half is cut off.
+si01.83|R1|This is how a magnifying glass works. The key says beyond 2f.
+si01.84|R1|Water takes less room than ice, so pressure helps ice to melt. The key says increases.
+si01.85|R1|From Greek “isos”, equal, and “baros”, weight.
+si01.86|C1|No heat flows, so ΔU equals the work done on the gas. The key names the ratio of specific heats.
+si01.87|C1|½LI² = ½ × 0.05 × 2² = 0.1 J.
+si01.88|R1|The audio signal changes the amplitude of the carrier. The key says light waves.
+si01.90|C1|mvr = nh/2π.
+si01.91|R1|“Each other” is used for two sides.
+si01.92|R1|“Two” needs the plural, and “of” joins the words.
+si01.93|A1|“Unless” needs a complete clause.
+si01.94|A2|A hoof is the foot of a horse, and a paw is the foot of a cat.
+si01.95|A2|A ship is put in a dock, and a car in a car park.
+si01.98|R1|Hamper means to make difficult.
+si01.99|R1|Gaunt means very thin, and rotund means round and fat.
+si01.100|R1|Unwary means not careful of danger.

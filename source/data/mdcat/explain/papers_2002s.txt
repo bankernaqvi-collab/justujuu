@@ -1,0 +1,96 @@
+si02.1|R1|Pathology studies disease, and histology studies tissues.
+si02.2|R1|T. H. Huxley said this in 1868. The word protoplasm in its present sense comes from Purkinje.
+si02.3|R1|They carry the enzymes that make ATP.
+si02.4|R1|It forms when two sugar units lose a molecule of water. A peptide bond joins amino acids.
+si02.5|R1|Laveran did this in 1880. Ross later found the role of the mosquito.
+si02.6|R1|Stored starch, oil drops and crystals are examples.
+si02.7|R1|It carries food and organelles round the cell.
+si02.8|R1|From Greek “sapros”, rotten. Parasites live on living hosts.
+si02.9|R1|Two bacteria join, and DNA passes from one to the other.
+si02.10|R1|They are the blue-green algae.
+si02.11|R1|It hides the green of the chlorophyll and gives them their name.
+si02.12|R1|Bread has starch, which salivary amylase breaks into maltose.
+si02.13|R1|It makes bile and urea, stores glycogen and destroys poisons.
+si02.14|R1|Rods work in dim light and cones see colour.
+si02.15|R1|It carries oxygen in red blood cells.
+si02.16|R1|They open into the gut and remove uric acid. Flame cells belong to flatworms.
+si02.17|R1|The liver makes bile.
+si02.19|R1|The windpipe comes first and then divides into two bronchi.
+si02.20|R1|Food moves in the phloem, mostly as sucrose.
+si02.21|R1|Water leaves the cell by osmosis. This is called plasmolysis.
+si02.22|R1|It makes melatonin in the dark.
+si02.23|R1|The cerebrum belongs to the telencephalon, and the thalamus and hypothalamus to the diencephalon.
+si02.24|R1|Insulin lowers the sugar, and glucagon raises it.
+si02.25|R1|In pachytene the paired chromatids break and exchange pieces. In diplotene we only see the chiasmata. The key says diplotene.
+si02.26|R1|Skull, vertebral column, ribs and sternum make the axial skeleton.
+si02.27|R1|An adductor pulls it back toward the body.
+si02.28|R2|It makes the uterus contract and the breast let out milk. The making of milk is the work of prolactin.
+si02.29|R1|Bones, blood and kidneys come from it too.
+si02.30|R1|From Greek “geron”, old man.
+si02.31|C1|Tt gives T and t in equal numbers, and tt gives only t.
+si02.32|R1|Morgan studied it in Drosophila.
+si02.33|R1|They are joined by two hydrogen bonds. Guanine and cytosine have three.
+si02.34|R1|Little light reaches this zone, so there are no green plants.
+si02.35|R1|The alga makes food, and the fungus gives water and shelter.
+si02.36|R1|It often carries genes for resistance to antibiotics.
+si02.37|R1|There are three copies of chromosome 21, so 47 in all.
+si02.38|R1|The lining of the uterus is shed with some blood.
+si02.39|R1|It helps Euglena to swim to the light it needs for photosynthesis.
+si02.40|R2|The usual word is “retrogressive”: parts of the larva disappear.
+si02.42|R1|In the A band the thick myosin filaments lie together with the ends of the thin actin filaments.
+si02.43|R2|Beadle and Tatum used it to show that genes control enzymes.
+si02.44|R1|The other two are the sex chromosomes.
+si02.45|R1|Chromosomes that fail to separate give 47 or 45 in place of 46.
+si02.46|R1|Iodine and dry ice do this.
+si02.47|R1|One is in NH₄⁺ and one in NO₃⁻.
+si02.48|R1|Each dye moves up the paper at its own speed.
+si02.49|R1|Diamond and graphite both burn to CO₂.
+si02.50|R1|They are helium nuclei with two protons.
+si02.51|R1|Its mass is about 1/1836 of a proton.
+si02.52|R1|So an orbital holds at most two electrons, with opposite spins.
+si02.53|R1|Hydrogen joined to F, O or N is strongly positive.
+si02.54|R1|Methane is the usual example: 109.5°.
+si02.55|R1|Mass and volume are extensive. Temperature and density are intensive.
+si02.56|R1|It is written H, and only its change can be measured.
+si02.57|R1|Iodine goes from solid to violet vapour.
+si02.58|R1|The substance is chlorine, Cl₂: 2Cl⁻ → Cl₂ + 2e⁻. Copper forms on the cathode.
+si02.59|R2|Enthalpy is a property of the reaction and is not something that we change to shift it.
+si02.60|C1|It joins the laws of Boyle and Charles.
+si02.61|R1|These are the noble gases. Helium, 1s², is the exception.
+si02.62|R1|The nuclear charge rises while the atom gets smaller.
+si02.63|R1|The others change slowly into it below 95.5 °C.
+si02.64|R1|They are metals themselves, so they form salts with non-metals.
+si02.65|R2|The d electrons also take part in the metallic bond and make it strong.
+si02.66|R1|CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.
+si02.67|R1|D, E and K also dissolve in fat.
+si02.68|R1|Relative numbers means the simplest ratio, as CH₂O for glucose. The molecular formula gives the actual numbers. The key names the molecular formula.
+si02.69|R2|CH₃COONa + NaOH → CH₄ + Na₂CO₃. Electrolysis of the acetate gives ethane.
+si02.70|R1|Two hydrogen atoms are replaced by chlorine.
+si02.71|R1|The slow step is the breaking of the halide alone.
+si02.72|R1|It is C₆H₅OH.
+si02.73|R1|C₂H₂ + HCl → CH₂=CHCl (vinyl chloride), which then joins to PVC.
+si02.74|R1|It was once made by heating wood.
+si02.75|R1|The name is Ostwald. Platinum is the catalyst for 4NH₃ + 5O₂ → 4NO + 6H₂O.
+si02.76|R1|Both need a direction.
+si02.77|C2|K.E. goes as p², and 1.2² = 1.44.
+si02.78|A2|On a circle the speed can stay the same while the direction changes.
+si02.79|C1|The force points to the centre.
+si02.80|R1|G is very small, so we notice gravity only near large masses.
+si02.81|C1|The distance from the centre is 2R, and 1/2² = 1/4.
+si02.82|R1|It is measured from infinity, where gravity is zero.
+si02.83|R1|Force is derived: mass × length/time².
+si02.84|R1|From Greek “akouein”, to hear.
+si02.85|R1|There must be relative motion.
+si02.86|R1|If the mirror moves by λ/2, one fringe passes: 2d = mλ.
+si02.89|C1|This is Newton's second law, F = Δp/Δt.
+si02.90|C1|W = F d cos θ.
+si02.91|C1|1 watt = 1 joule per second.
+si02.92|C1|1 erg = 1 dyne × 1 cm = 10⁻⁷ J.
+si02.93|R1|It is counted in hertz.
+si02.94|R1|Without friction, kinetic and potential energy only change into each other.
+si02.95|R1|Sound in air is an example.
+si02.96|A2|The passage speaks of studies, noble qualities and activities together, and this option covers them all.
+si02.97|R1|We find pleasure in something.
+si02.98|R1|A bane causes great trouble.
+si02.99|R1|Tenuous means thin and weak.
+si02.100|R1|From Latin “lucrum”, gain.

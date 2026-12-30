@@ -1,0 +1,81 @@
+si05.1|R1|It is a skin infection by fungi such as Trichophyton and Microsporum.
+si05.2|R1|One lies on top of each kidney.
+si05.3|R1|Aphids, for example, produce young from eggs that were not fertilised.
+si05.4|R1|The average temperature has risen by more than 1 °C since the 1800s.
+si05.5|R1|They give the root a very large surface.
+si05.6|R1|The root grows with gravity and the stem against it.
+si05.7|R1|The body keeps its temperature, water and sugar nearly constant.
+si05.8|R1|Its blood fills the body spaces and bathes the organs.
+si05.10|R1|A receptor turns a stimulus into a nerve message, and a neuron only carries it. The key names the neuron.
+si05.11|R1|This is a triglyceride.
+si05.12|A2|Pavlov's dog had learnt to do this, so it is a conditioned response and not an inborn reflex.
+si05.13|R1|Plasma makes about 55% and the cells about 45%.
+si05.15|R1|It is a sugar of three carbons, (CH₂O)₃.
+si05.16|R1|Euglena has chloroplasts and swims with a flagellum.
+si05.17|R1|Those on the ER make proteins for export. Others lie free in the cytoplasm.
+si05.18|R1|Leaves that carry spore cases on the underside are called sporophylls.
+si05.19|R1|Potato, tomato, brinjal and nightshade are members.
+si05.20|R1|Mitosis keeps the number the same.
+si05.21|R1|No echinoderm lives on land or in fresh water.
+si05.22|R1|Its skin is thin, moist and rich in blood vessels.
+si05.23|R1|One glucose gives two pyruvic acids.
+si05.24|R1|The two bacteria are joined by a thin tube.
+si05.25|R1|He thought that organs changed by use pass to the young.
+si05.26|R1|It is kept between 7.35 and 7.45.
+si05.29|R2|Theories that need living cells, such as Bose's pulsation theory, are vital force theories. The key names the physical ones.
+si05.30|R2|A cough leaves through the mouth, and a sneeze through the nose and often the mouth too.
+si05.31|R1|The salt splits into ions, which carry the current. Sugar stays as molecules.
+si05.32|R1|It deals with the composition and changes of all substances.
+si05.33|R1|PV is constant only at a constant temperature.
+si05.34|R1|Fluorine has 9 protons, and 19 is its mass number.
+si05.35|R1|C₂H₂ has a triple bond, 1.20 Å long.
+si05.36|A2|At low pressure electrons gain enough speed between collisions to ionise the gas. The key says high pressure.
+si05.37|R1|More molecules then have enough energy to react.
+si05.39|R1|n is 3 for all their outer electrons.
+si05.40|R1|The blocks of the table follow the order in which subshells are filled.
+si05.41|C1|K.E. = (3/2)kT.
+si05.42|R1|The theory says that ideal gas molecules do not attract each other.
+si05.43|R1|Water rises because it sticks to the glass and its surface pulls the column up.
+si05.44|R1|In a group electronegativity falls downwards, so Cl is above Br.
+si05.45|C1|Atomic masses: N 14, O 16, Cl 35.5, Ar 40. The words “period three” do not fit, since N and O are in period two.
+si05.46|C1|P = nRT/V, so twice the moles give twice the pressure.
+si05.47|R1|Methane is a compound of carbon and hydrogen.
+si05.48|R2|Alkenes have a double bond, so they can add hydrogen.
+si05.49|A1|Water forms the most hydrogen bonds and boils at 100 °C.
+si05.50|R1|CH₄ has one carbon.
+si05.52|R1|Steam is still water, so boiling is a physical change.
+si05.53|R1|Ice is lighter and floats.
+si05.54|R1|Each has 8 elements.
+si05.55|R1|Lithium, sodium, potassium and the others of group IA have ns¹.
+si05.56|R1|It is like the alkali metals in some ways and like the halogens in others.
+si05.57|R1|It boils at 77 K. The value −252 °C belongs to hydrogen.
+si05.58|R1|A mixture melts at a lower temperature than the pure salt.
+si05.59|R1|They have 3, 11 and 19 protons: lithium, sodium and potassium. Our copy prints 10 for 19 by mistake.
+si05.60|C2|4(+1) + x + 6(−1) = 0 gives x = +2. The exact name is potassium hexacyanoferrate(II).
+si05.61|R1|The thin middle layer is the base.
+si05.62|R1|A changing current in one coil induces an emf in the other.
+si05.63|C1|Both are newton × metre.
+si05.64|C2|a = 10 × 980/130 = 75 cm/s², and 80 is the nearest value.
+si05.65|R1|A photon hits an electron like a ball and loses energy.
+si05.66|R1|There is no air in space to carry the sound.
+si05.67|R1|Sound needs a medium.
+si05.68|A2|The frequency is fixed by the source. Speed and wavelength change with temperature. The key names intensity.
+si05.69|C1|τ = Iα, so a torque produces angular acceleration.
+si05.70|R1|Freezing gives out latent heat to the surroundings, while an adiabatic process exchanges none.
+si05.71|R1|Nuclei give out alpha, beta and gamma rays.
+si05.72|C1|V = IR = 4.0 × 60 = 240 V.
+si05.73|R1|The angular velocity points along the axis, and the linear velocity lies in the plane of the circle. The key gives 270°.
+si05.74|R1|The red shift of distant galaxies is an example for light.
+si05.75|C1|Intensity goes as 1/r², and 1/3² = 1/9. The key gives 1/3.
+si05.76|R1|Two protons and two neutrons.
+si05.77|A1|Light can travel through empty space, so nothing is needed. The key names elasticity, which sound needs.
+si05.79|C1|The emf is NBAω, so the field strength matters. The thickness of the armature does not come into the formula.
+si05.81|C2|The object is at 2f, so the image is at 2f on the other side and of equal size.
+si05.82|R1|This is how a magnifying glass works.
+si05.83|R1|There all the energy is kinetic.
+si05.85|R1|A + B = B + A, (A + B) + C = A + (B + C), and k(A + B) = kA + kB.
+si05.86|R1|Jubilant means full of joy, and dejected means sad. The key gives “rejected”, which looks similar.
+si05.87|R1|Transitory means lasting only a short time.
+si05.88|R1|An elegant person or movement is graceful.
+si05.89|R1|With “I” in a question asking for advice we use “shall”.
+si05.90|R1|The cause is mostly CO₂ and other greenhouse gases.
