@@ -119,6 +119,13 @@ async def main():
         n0 = ctl()['reads']; get('/community/' + T1); ok('one discussion page costs few database reads', ctl()['reads'] - n0 <= 14, ctl()['reads'] - n0)
         await ali.goto(B + '/community-rules'); ok('rules page fits a phone', await wide(ali) <= 0); await boss.set_viewport_size({'width': 360, 'height': 800})
         for v in ('queue', 'threads', 'people', 'settings', 'history', 'figures'): await boss.click(f'[data-v0={v}]'); await boss.wait_for_timeout(500); w = await wide(boss); ok(f'desk {v} fits a phone', w <= 0, w)
+        # ---- the status line, new posts without a reload, and a public list that lost its discussions
+        X = ctl(dump='cfsubs/')['db']; ctl(put={'cfindex/main': {'j': '[]', 'at': {'__t': 1}}, 'questions/q-wait': {'uid': 'u_sara', 'name': 'Sara', 'q': 'Which books for PMS?', 'cat': 'pms', 'status': 'pending', 'at': {'__t': 1}}})
+        await boss.goto(B + '/community-desk'); await boss.wait_for_selector('[data-again]'); L = await boss.inner_text('#cfstat'); ok('the desk says what is going on', 'community is open' in L and 'Ask Justujuu: 1 waiting' in L and 'could not' not in L, L)
+        ok('a lost public list is made again', len(json.loads(ctl(dump='cfindex/main')['db']['cfindex/main']['j'])) > 0 and 'No discussion' not in L, L)
+        k0 = next(v for v in X.values() if v['kind'] == 'thread'); ctl(put={'cfsubs/live-post-aaaa': {**k0, 'status': 'pending', 'title': 'A post that came while the desk was open', 'uid': 'u_sara', 'at': {'__t': 2}}})
+        await boss.click('[data-again]'); await boss.wait_for_selector('.cf-item[data-id=live-post-aaaa]', timeout=4000); ok('a new post shows without a reload', True); await boss.set_viewport_size({'width': 360, 'height': 800}); ok('the status line fits a phone', await wide(boss) <= 0)
+        await boss.fill('.cf-item[data-id=live-post-aaaa] [name=reason]', 'Not clear'); await boss.click('.cf-item[data-id=live-post-aaaa] [data-d=reject]'); await boss.wait_for_timeout(900)
         # ---- welcome posts from the team
         await boss.goto(B + '/community-desk'); await boss.wait_for_selector('[data-welcome]'); await boss.click('[data-wel] summary'); w = await wide(boss); ok('the desk offers the welcome posts and shows them first; fits a phone', 'Welcome to the MDCAT corner' in await boss.inner_text('[data-wel]') and w <= 0, w)
         if SHOT: await boss.screenshot(path=SHOT + '/welcome-desk.png')
