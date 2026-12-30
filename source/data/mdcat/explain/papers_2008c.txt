@@ -1,0 +1,173 @@
+kp08.1|A2|“Few” without “a” means almost none, and this explains why the class was not held.
+kp08.2|R1|Oil, coal and gas still give most of the energy that the world uses.
+kp08.3|C1|j × k = i, and i · i = 1.
+kp08.4|C1|18 electrons with a charge of −1 means 17 protons. 17 + 20 = 37, which is chlorine.
+kp08.6|R1|Incisors cut, canines tear and molars grind.
+kp08.7|R1|Uranium-235 splits when it takes in a slow neutron. It is only 0.7% of natural uranium.
+kp08.8|R1|This is the chromyl chloride test for chlorides. The red-brown vapour is CrO₂Cl₂.
+kp08.9|R1|From Greek “misos”, hatred, and “anthropos”, man. A misogynist hates women.
+kp08.10|C1|An electron that crosses 13.6 volts gains exactly 13.6 eV.
+kp08.11|A2|Argon is the most common noble gas in air, about 0.93%. Helium is only a trace.
+kp08.15|R1|They add up to a pattern of nodes and antinodes that does not travel.
+kp08.17|R1|Mangroves grow in salty mud on the coast. Plants of salty places are halophytes.
+kp08.18|R1|The current is largest when the voltage changes fastest, a quarter of a cycle before its peak.
+kp08.19|R1|A changing current in the primary coil induces an emf in the secondary coil.
+kp08.21|A2|A two-chambered heart is found in fishes. The leopard and the crocodile both have four chambers.
+kp08.22|C1|Green 5, yellow 4, red × 100 gives 5400 Ω, and silver means a tolerance of 10%.
+kp08.23|A2|Calcium carbide with water gives ethyne. Its acidic hydrogen forms a white silver salt.
+kp08.25|R1|Only the kangaroo is a mammal and keeps its temperature constant.
+kp08.29|A2|The spores spread the plant widely, and the sexual stage gives variety. Both help it to survive.
+kp08.30|R2|“To blow one's own trumpet” means to praise oneself.
+kp08.31|A1|Ammonia gives its hydrogen to the methyl group: CH₃MgCl + NH₃ → CH₄ + Mg(NH₂)Cl.
+kp08.32|A1|It is −13.6 eV. The minus sign shows that the electron is bound.
+kp08.33|R2|Both come from parts of the face that did not join before birth, and they often appear together.
+kp08.34|R1|Chemoreceptors in the nose answer to molecules in the air.
+kp08.35|A2|Zinc is more active than copper, so copper cannot replace it. Silver, gold and platinum are less active.
+kp08.36|R1|Heisenberg gave one relation for momentum and position and another for energy and time.
+kp08.37|R1|Adrenaline speeds up the heart and raises the blood sugar: “fight or flight”.
+kp08.38|A1|Lithium (3) and sodium (11) each have one outer electron.
+kp08.39|R1|To flourish is to grow and do well.
+kp08.41|R2|Cytochrome b takes part in the electron transport of both the thylakoid and the mitochondrion.
+kp08.42|C2|Ca(OH)₂ has a molar mass of 74 g. One mole gives 2 moles of OH⁻ = 34 g.
+kp08.43|R1|The heat supplied goes partly into internal energy and partly into work.
+kp08.44|C1|Cl⁻ has 17 + 1 = 18 electrons, the same as argon.
+kp08.45|C3|Twice the diameter gives four times the mass per length. v = √(T/μ), so the speed becomes half.
+kp08.46|R1|–COOH of one amino acid joins –NH₂ of the next, and water leaves.
+kp08.47|C2|Ca is +2 and six O make −12. So two Cl make +10, or +5 each.
+kp08.48|C1|a = v²/r = (ωr)²/r = ω²r.
+kp08.50|A1|A pairs with U, U with A and G with C, so AUG pairs with UAC.
+kp08.51|R1|Slow cooling lets the glass settle, so no strain is left to crack it.
+kp08.52|C2|a = (5 − 3)g/(5 + 3) = 2 × 9.8/8 = 2.45, about 2.5 m s⁻².
+kp08.53|R1|Spongilla lives in ponds and streams. The other three live in the sea.
+kp08.54|C2|28 g of N₂ is 1 mole and needs 3 moles of H₂. There are 4 moles (8 g), so nitrogen runs out first.
+kp08.55|C2|Kc = [NO₂]²/[N₂O₄] = (mol dm⁻³)²/(mol dm⁻³) = mol dm⁻³.
+kp08.56|C1|E = m₀c² = 9.11 × 10⁻³¹ × 9 × 10¹⁶ = 8.2 × 10⁻¹⁴ J = 0.511 MeV.
+kp08.57|R2|The pharynx of the earthworm has gland cells that make mucin and a protein-digesting enzyme.
+kp08.58|R1|“Do” helps to make questions and negatives: Do you know? I do not know.
+kp08.59|R1|Teflon is polytetrafluoroethylene. It is used on non-stick pans.
+kp08.60|R1|Time dilation: t = t₀/√(1 − v²/c²), so a moving clock seems to run slow.
+kp08.61|R1|Plants go on making food from sunlight, so it can be renewed.
+kp08.62|A1|Fluorine is the most electronegative element, so in its compounds it is always −1.
+kp08.63|R1|It is written A. A = Z + N, where Z counts the protons and N the neutrons.
+kp08.64|A1|CO₂ is linear and has no overall dipole, so only London forces act between its molecules.
+kp08.65|R1|From crest to crest is λ, and the trough lies halfway.
+kp08.66|R1|A bivalent is a pair of homologous chromosomes in prophase I. It has four chromatids.
+kp08.67|R1|v = fλ, so λ = v/f.
+kp08.68|R1|Water has its greatest density at 4 °C, so ice forms at the top of a lake.
+kp08.69|C2|H₂ + Cl₂ → 2HCl. 10 L of chlorine is used up and gives 20 L of HCl.
+kp08.70|A1|Apparent weight = m(g − a) = 0 when a = g: free fall.
+kp08.71|R1|Filicinae are the ferns, which have xylem and phloem.
+kp08.72|R1|Triticum aestivum is wheat. Capsicum is the pepper and Pisum sativum the pea.
+kp08.74|R1|The gas must be thin, about 0.01 torr, so that electrons can travel, and thousands of volts are needed.
+kp08.75|C1|E = hf = 6.63 × 10⁻³⁴ × 10¹⁵ = 6.63 × 10⁻¹⁹ J. The power of ten in the frequency was lost in our copy.
+kp08.76|R1|Oxygen is the last acceptor. It takes electrons and H⁺ and becomes water.
+kp08.77|R1|Esters, amides and anhydrides are made from the –COOH group. Amines are derived from ammonia.
+kp08.78|R1|As v comes near c the bottom goes to zero, and the mass grows without limit.
+kp08.79|R1|In a grasshopper the blood flows freely in the body spaces.
+kp08.81|R1|Alcoholic KOH removes HX and gives an alkene. Aqueous KOH replaces X by OH.
+kp08.82|R2|Cellulose is a chain of glucose rings with single bonds only. Cholesterol has one C=C and vitamin A has five.
+kp08.83|R1|1 Pa = 1 N m⁻², and the atmosphere, 101,325 Pa, is also used as a unit.
+kp08.84|R1|The light reactions take place in the grana, and the Calvin cycle in the stroma.
+kp08.85|R1|A windfall is money or luck that comes without being expected.
+kp08.86|R1|Ptyalin is the amylase of saliva. Diastase is the amylase of germinating seeds, and pepsin digests proteins.
+kp08.87|R1|In a metal at constant temperature I goes as V. The other three do not give a straight line.
+kp08.88|R1|The upward velocity is v sin θ, and H = (v sin θ)²/2g.
+kp08.89|R1|They have the same bones but different work.
+kp08.90|R1|To reproach is to blame someone in a sad or angry way.
+kp08.91|R1|The parasite gains and the host suffers.
+kp08.92|R2|A gaunt person is very thin from hunger or illness.
+kp08.93|R1|Ethyne gives a red precipitate of copper acetylide, because its hydrogen is acidic.
+kp08.94|R1|Ax is along the x-axis, with the unit vector i, and Ay along the y-axis, with j.
+kp08.95|R1|Eohippus was the oldest, and Mesohippus and Merychippus came between.
+kp08.96|R2|A strongly active metal such as potassium or magnesium takes the oxygen away from B₂O₃.
+kp08.97|R1|This definition has been in use since 1967. The mean solar day was used before that.
+kp08.98|C1|The powers add up to 1 + 1 = 2, and two particles take part.
+kp08.99|A2|The flux through the loop does not change, so no emf is induced.
+kp08.100|R1|The openings of its air tubes, the spiracles, lie on its sides.
+kp08.101|R1|To proscribe is to forbid or condemn. To prescribe is to advise or order.
+kp08.102|A2|The reaction gives out heat, so cooling helps. Three volumes become two, so pressure helps too.
+kp08.103|A1|The force is upward and the motion is sideways, at 90°, so the work is zero.
+kp08.104|A2|Contour farming, ploughing across the slope, slows the water and saves the soil. The first word is misprinted in our copy.
+kp08.105|R2|It means to work from early morning till late at night until one is worn out.
+kp08.106|C2|1 mole of ethanol in 1000 g of water, which is 55.5 moles. 1/56.5 = 0.0177.
+kp08.107|R1|G is a universal constant. It is g that is smaller on the moon.
+kp08.108|R1|Five vertebrae join to form the sacrum and four to form the coccyx.
+kp08.109|R1|Levity is treating a serious matter lightly. The opposite is gravity.
+kp08.110|A1|Boron in BCl₃ has only six outer electrons.
+kp08.111|A2|Inside the focal length the lens works as a magnifying glass.
+kp08.112|R1|The vascular cambium is a lateral meristem and makes xylem, the wood, on its inner side.
+kp08.113|R1|Fluorine is in the second period.
+kp08.115|R1|Ligaments join bone to bone, and tendons join muscle to bone.
+kp08.116|R1|Against takes a noun after it: against the wall.
+kp08.117|R1|The molecules join by opening their double bonds, and nothing is lost.
+kp08.118|R1|Mercury is a metal, and its ions are held by free electrons.
+kp08.119|R1|A trivalent atom leaves one bond incomplete, which is a hole.
+kp08.120|R2|It is the radish. Cabbage, turnip and mustard are in the same family.
+kp08.121|R1|The embryo floats in amniotic fluid, which takes up shocks.
+kp08.122|C2|Moles of atoms: H 4/1 = 4, Mg 4/24 = 0.17, Cl 71/35.5 = 2 and I 127/127 = 1.
+kp08.123|A1|The voltage goes up and the current comes down. The power does not increase.
+kp08.125|R1|To motivate is to give someone a reason to work.
+kp08.126|A2|Free ions meet and react at once, so reactions in solution are fast.
+kp08.129|R1|Neither colour is dominant, so Rr is pink. The 1 : 2 : 1 ratio comes in F₂.
+kp08.130|R2|As a verb, incense means to make very angry. As a noun it is a substance burnt for its smell.
+kp08.131|R2|Arsenic compounds spoil the platinum catalyst, so the gases are cleaned first. V₂O₅ is less easily poisoned.
+kp08.132|R1|Crest then falls on crest. A difference of half a wavelength gives darkness.
+kp08.133|R1|Cadmium takes in neutrons. Moving the rods in or out controls the rate of the fission.
+kp08.134|R1|The tube grows toward chemicals made by the ovule.
+kp08.135|R1|A prodigal son is one who wastes his money.
+kp08.137|R1|B = μ₀nI, and n = N/l is the number of turns per unit length.
+kp08.138|R1|The young of a kangaroo is born very early and completes its growth in the pouch.
+kp08.139|C2|For zero order, rate = k, so k has the unit of the rate, mol dm⁻³ s⁻¹.
+kp08.140|R2|We are apprehensive of (or about) something that may go wrong. “Reluctant” is followed by “to”.
+kp08.141|R1|It is sodium palmitate, the sodium salt of a fatty acid.
+kp08.142|R1|1.02 MeV is the rest energy of an electron and a positron together, 2 × 0.51.
+kp08.143|R1|The niche is the role of an organism in its community, and the habitat is its place.
+kp08.144|A1|A pairs with T and G with C, one by one.
+kp08.145|C1|Ag⁺ + e⁻ → Ag. Four moles of electrons give 4 × 108 = 432 g.
+kp08.146|C1|Equal capacitors in series share the voltage equally: 6/3 = 2 V.
+kp08.147|R1|Root pressure pushes water out at the leaf edges when there is little transpiration.
+kp08.148|R1|A full 3d set with one 4s electron is more stable than 3d⁹ 4s².
+kp08.149|R2|Hyoscyamus niger is a long day plant and flowers when the day is longer than about 11 hours.
+kp08.150|R1|Strong NaOH swells the fibres and makes them round and shiny.
+kp08.151|A2|A small base current controls a large collector current. With a resistor in the output this also gives a larger voltage.
+kp08.154|R1|For one gram of water it is 1 calorie, or 4.18 J. Read “1 Calorie of substance” as 1 gram.
+kp08.155|R1|Two eggs with two sperms give fraternal twins. One zygote that splits gives identical twins.
+kp08.156|A2|HCl is a strong acid and ionises fully, so its pH is 0. HF and acetic acid are weak, and NaOH is a base.
+kp08.157|C1|GMm/R² = mv²/R gives v = √(GM/R).
+kp08.158|R2|Horses and deer run on hooves at the tips of their toes. A dog runs on its toes, and man walks on the whole foot.
+kp08.159|A1|The ions are fixed in the solid. They can move only when it is melted or dissolved.
+kp08.160|C1|l = l₀√(1 − v²/c²), which is zero when v = c.
+kp08.161|R1|The objective makes a real inverted image, and the eyepiece enlarges it as a virtual image, still inverted.
+kp08.162|R2|The limnetic zone is the open, lighted water of a lake. The littoral zone is near the shore, and the profundal is dark.
+kp08.163|A2|NH₄⁺ has covalent bonds and one formed as a coordinate bond, and its bond with Cl⁻ is ionic.
+kp08.166|A2|Potassium succinate gives ethene at the anode, along with CO₂. This is Kolbe's method.
+kp08.167|R1|A gamma photon has no charge and no mass number.
+kp08.168|R1|The sporozoites go to the liver. The mosquito itself takes in gametocytes from an infected person.
+kp08.169|A1|HCHO has one carbon and CH₃MgI adds one more, so water then gives ethanol, a primary alcohol.
+kp08.170|R1|L = mvr = nh/2π. The radius goes as n², and the energy as 1/n².
+kp08.171|R1|Nereis is an annelid, and its body has segments.
+kp08.172|C1|Six CN⁻ make −6. x − 6 = −4, so x = +2.
+kp08.173|R1|Power is the rate of doing work.
+kp08.174|R1|Daphnia, the water flea, lives in ponds and has a hard outer cover and jointed legs.
+kp08.175|A1|Iodine is the largest of the four atoms, so its bond with hydrogen is the longest.
+kp08.177|C1|5, 0 and 5 count. The power of ten does not.
+kp08.178|R2|These hairs, called paraphyses, hold moisture around the sex organs.
+kp08.179|R1|An interjection shows a sudden feeling.
+kp08.180|R2|n is the amount of gas in moles. The option speaks of kilomoles, which go with R = 8314 J per kmol per K.
+kp08.181|R1|Bacteria work on the waste without oxygen and give biogas, mostly methane.
+kp08.182|A1|Unpaired electrons make a substance weakly attracted by a magnet.
+kp08.183|C1|τ = force × distance = MLT⁻² × L = ML²T⁻².
+kp08.184|R1|A predilection is a special liking for something.
+kp08.185|R1|These forces act between all particles, and they are the only ones in noble gases.
+kp08.187|R1|Pulses in the rotation add nitrogen to the soil.
+kp08.188|R2|Hypo dissolves the silver bromide that light has not changed. Hydroquinone is a developer.
+kp08.189|C1|Δλ = (h/m₀c)(1 − cos 90°) = h/m₀c = 2.43 × 10⁻¹² m.
+kp08.190|R2|The textbook gives diabetes as recessive. In fact many genes and the way of life together decide it.
+kp08.191|R1|RMgX + CO₂ → RCOOMgX, and acid gives RCOOH, with one carbon more than R.
+kp08.194|C1|M₁V₁ = M₂V₂: 3.50 × 50.0/2 = 87.5 ml.
+kp08.195|C2|R = ρl/A. Length × 2 and area ÷ 2 make it four times: 200 Ω.
+kp08.196|R1|Phages live on bacteria, and the intestine is full of them.
+kp08.197|A2|Secondary wall, primary wall, middle lamella, primary wall, secondary wall: five in all.
+kp08.198|A2|Kc is extremely small, so almost no ozone is present, and the balance lies far to the left.
+kp08.199|A1|The two hands pull with equal forces in opposite directions along different lines, and this makes a couple.
+kp08.200|R1|Insulin comes from the islets of Langerhans and goes into the blood, not into the juice.

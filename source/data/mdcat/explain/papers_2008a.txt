@@ -1,0 +1,87 @@
+si08.3|R1|RNA has uracil where DNA has thymine. Both pair with adenine.
+si08.5|R2|The lungs take in most of the oxygen when a frog is active. The skin works all the time and does most of the work in winter sleep.
+si08.6|R1|Light energy is first stored in the bonds of ATP, and ATP then drives the making of sugar.
+si08.7|R1|Oxytocin from the posterior pituitary makes the muscles of the uterus contract at birth.
+si08.8|A2|Seals are warm-blooded and live in cold water, so they need a thick layer of fat, called blubber. A shark is a cold-blooded fish and has no such layer.
+si08.9|R1|The leech puts hirudin into the wound, so the blood keeps flowing while it feeds.
+si08.10|R1|Euglena has chloroplasts like a plant, and it has no cell wall and moves with a flagellum like an animal.
+si08.11|R1|In transduction a virus (phage) carries the DNA. In conjugation two bacteria join, and in transformation a cell takes up free DNA.
+si08.12|R1|Apoenzyme (the protein part) + prosthetic group = holoenzyme, the complete enzyme.
+si08.13|A1|Meiosis is a way of dividing the nucleus. Making hormones is the work of gland cells.
+si08.14|A2|The tall plant may be TT or Tt. Crossing it with the recessive dwarf (tt) shows which it is, and this is called a test cross.
+si08.15|R2|The mesoderm splits into a somatic and a splanchnic layer, and the space between them is the coelom.
+si08.16|R2|The abyssal zone is the deep sea floor. Remains and shells of dead organisms sink and collect there.
+si08.17|A2|A facultative parasite can also live without a host, so it grows on an artificial medium. An obligate parasite cannot. The key names the endoparasite, but most of these need their host.
+si08.18|R1|Haemoglobin is a blood pigment. The antenna complex has chlorophylls and carotenoids.
+si08.19|R1|More CO₂ and H⁺ in the blood stimulate the breathing centre in the medulla.
+si08.20|R1|Lacteals lie in the villi of the intestine, whose smooth muscle presses the lymph forward.
+si08.21|R1|Lamarck said this in 1809, with the long neck of the giraffe as his example.
+si08.22|R1|The hippocampus forms long-term memories from new ones.
+si08.23|R1|The hypothalamus sends releasing and inhibiting hormones to the pituitary.
+si08.24|R1|Cold calcium chloride makes the bacteria able to take up DNA.
+si08.25|R2|A chromosome with its centromere at the very end is telocentric. In an acrocentric one it is only near the end.
+si08.26|R1|Vesicles from the Golgi bodies bring the material that forms the cell plate.
+si08.27|R1|Fibrinogen is a large protein and stays in the blood plasma. Small molecules and some white cells do pass out.
+si08.29|R1|Restriction enzymes cut DNA at fixed sequences, and ligase joins the pieces.
+si08.30|R1|Human body cells have 46 chromosomes, in 23 pairs.
+si08.31|A2|Methanol gives its OH hydrogen to the alkyl group, so an alkane forms. Ethane comes from an ethyl Grignard reagent.
+si08.33|R1|Each gas hits the walls as if it were alone, so its pressure adds to that of the others.
+si08.34|A2|Aluminium is more metallic because it has one more shell and holds its outer electrons less strongly. Neither reason given says this.
+si08.35|C2|2NaNO₃ → 2NaNO₂ + O₂ has one mole of gas on the right and none on the left. So Kp = Kc(RT), and RT is more than 1.
+si08.37|R1|Both reactions still go on, but at equal rates, so the amounts do not change.
+si08.38|R1|Eₙ = −13.6/n² eV, and n = 1 gives −13.6 eV.
+si08.39|R2|Nickel, platinum and palladium take up hydrogen on their surface. Carbon monoxide does not; it is itself held by these metals and poisons them.
+si08.40|R2|A large bond energy means a strong bond, and it also tells us about its polar character.
+si08.41|C2|A mole of any gas at STP fills 22.4 dm³, and 1 m³ = 1000 dm³, so this is 0.0224 m³. The key forgets to change the unit. Read the question as “1 mole”.
+si08.42|R2|Lack of vitamin B₂ (riboflavin) causes a sore, red tongue, cracks at the mouth and sore eyes.
+si08.43|R1|Each of the two monomers has six carbon atoms, so it is called nylon-6,6.
+si08.44|C1|By Döbereiner's rule the middle one is the mean: (35.5 + 126.5)/2 = 81.
+si08.45|R1|In the electric refining of blister copper, silver, gold and other less active metals fall below the anode as mud.
+si08.46|R1|Reforming changes straight chains into branched ones, and this raises the octane number of petrol.
+si08.48|R1|l gives the shape: 0 is s, 1 is p and 2 is d. The size comes from n and the orientation from m.
+si08.49|A2|Each carbon in ethane is sp³: one s and three p orbitals mix. The key says that they are not hybridised, which cannot explain four equal bonds.
+si08.50|R1|SN2 has one step in which both take part: Rate = k[substrate][nucleophile].
+si08.51|A1|Elimination takes away two atoms or groups from neighbouring carbons, and a double bond forms.
+si08.52|R2|In sucrose carbon 1 of glucose is joined to carbon 2 of fructose.
+si08.53|R1|Polymorphism is one compound in more than one crystal form. For an element the word is allotropy.
+si08.54|A1|At constant volume no work of expansion is done, so all the heat goes into internal energy, ΔE.
+si08.55|R1|When the two rates are equal, the amounts stay constant.
+si08.56|A2|Molecularity only counts the particles that take part in a step. The other three change how often they meet or how hard they hit.
+si08.57|A1|They have less energy than the reactants, so they are more stable.
+si08.58|R1|Cathode rays are electrons, which are the same whatever gas or cathode is used.
+si08.59|R1|All the noble gases except helium (1s²) end in ns² np⁶.
+si08.60|R1|A few alpha particles bounced back, so the positive charge must sit in a tiny nucleus.
+si08.61|C1|v = √(T/μ), so four times the tension gives twice the speed.
+si08.62|R1|For a real image all the quantities are taken as positive: 1/p + 1/q = 1/f.
+si08.63|R2|One sone is the loudness of a 1000 Hz tone at an intensity level of 40 dB.
+si08.64|C1|In series the emfs add up: 3 × 1.5 = 4.5 V.
+si08.65|R1|The speed is 1/√(με), so both properties of the medium matter.
+si08.66|A1|Speed and wavelength both become n times smaller, because the frequency stays the same. The key says that it increases, which is wrong.
+si08.68|C1|A·B = AB cos θ is zero for non-zero vectors only when θ = 90°.
+si08.70|C1|E₁ = −13.6 eV. The value −0.85 eV belongs to n = 4.
+si08.71|A1|F·v = F·d/t is work done per second, and this is power. “Rate of power” in the key is not correct.
+si08.72|C1|N = N₀/2 gives λT = ln 2 = 0.693, so T = 0.693/λ.
+si08.73|A1|The part of the weight along the plane, W sin θ, pulls it down, and friction acts up the plane.
+si08.75|A1|No work is done at constant volume, so all the heat raises the internal energy.
+si08.76|R1|v = √(γRT/M), so it goes as √T. Pressure alone has no effect.
+si08.77|R1|The Earth spins on its axis, and it orbits round the sun.
+si08.78|C1|g = GM/R². With R/2 it becomes four times.
+si08.79|R1|In a cloud chamber a charged particle leaves a visible track of tiny drops.
+si08.80|R1|Visible light runs from about 7.6 × 10⁻⁵ cm (red) to 4.0 × 10⁻⁵ cm (violet).
+si08.81|R1|From s = rθ, dividing by time gives v = rω.
+si08.82|R1|A compound microscope has two lenses, and their magnifications multiply.
+si08.83|R1|Gauss's law is easy to use wherever the charge is spread evenly on a sphere, a sheet or two plates.
+si08.84|R1|E₁/E₂ = l₁/l₂, because the potential drop is even along the wire.
+si08.85|R2|Flux is the total number of lines, and flux density is the number for each unit of area.
+si08.86|R1|A particle makes electron–hole pairs in the depletion region of a reverse-biased p-n junction, and a pulse of current flows.
+si08.87|R2|Alpha particles leave the nucleus at about 10⁷ m/s, roughly a thirtieth of the speed of light or more.
+si08.88|R1|The first harmonic is the fundamental, so the second harmonic is the first overtone.
+si08.89|R2|When the signal is larger than the carrier (index above 1), part of it is cut off and the sound is distorted.
+si08.90|C2|f = (1/2π)√(g/R). For a radius of 10 m this is 0.158 rev/s, or 9.5 rev/min.
+si08.91|R1|A destitute person has no money, food or home.
+si08.92|R1|Orthodox means following the accepted ideas, so unconventional is the opposite.
+si08.93|R2|Economical is said of a person or a habit that does not waste. Its opposite is extravagant. Expensive only means costing a lot.
+si08.94|R1|A limitation is something that limits or restricts.
+si08.96|R1|Voracious means wanting very large amounts, as in a voracious appetite.
+si08.97|R1|To hamper is to make something difficult, so to assist is the opposite.
+si08.99|R2|Intensive means with great effort and attention. Casual means without much care or effort.

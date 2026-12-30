@@ -206,21 +206,6 @@
    "dup"
   ]
  ],
- "kp-2008": [
-  [
-   "Mixed",
-   134,
-   "The growth of the pollen tube through style to the ovary is a type of movement called:",
-   [
-    "geotropism",
-    "chemotropism",
-    "phototropism"
-   ],
-   1,
-   "Biology",
-   "dup"
-  ]
- ],
  "kp-2007": [
   [
    "Mixed",
@@ -917,6 +902,21 @@
    3,
    "",
    ""
+  ]
+ ],
+ "kp-2008": [
+  [
+   "Mixed",
+   134,
+   "The growth of the pollen tube through the style to the ovary is a type of movement called:",
+   [
+    "geotropism",
+    "chemotropism",
+    "phototropism"
+   ],
+   1,
+   "Biology",
+   "dup"
   ]
  ]
 }
