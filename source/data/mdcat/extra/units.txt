@@ -79,6 +79,7 @@ x|PCR needs living cells|It works in a tube with DNA, primers, nucleotides and T
 x|Transgenic means dangerous|It means carrying a gene from another species. Each product is tested on its own
 s|How many PCR cycles give more than one million copies from one molecule?|2ⁿ > 10⁶. 2²⁰ = 1 048 576, so 20 cycles.
 @C1
+s|6.5 g of zinc (65) is put in 100 cm³ of 1 M HCl. How much hydrogen forms at STP?|Zn: 0.1 mol. HCl: 0.1 mol, but 0.2 mol would be needed, so HCl is limiting. It gives 0.05 mol of H₂ = 1.12 dm³.
 f|fig-moles.svg|The mole map: change what you have into moles first, then into what you need.
 x|The reactant with the smaller mass is limiting|Compare moles divided by the coefficients
 x|Equal masses have equal molecules|Equal moles have equal molecules
@@ -88,6 +89,7 @@ x|Electrons move round the nucleus like planets|We can only give the region wher
 x|Electrons are lost first from 3d in iron|4s electrons leave first
 x|n = 3 has only s and p|It also has d (l = 2)
 @C3
+s|A 5 dm³ vessel holds 0.2 mol of N₂ and 0.3 mol of O₂ at 27 °C. Find the pressure (R = 0.082).|n = 0.5. P = nRT/V = 0.5 × 0.082 × 300/5 = 2.46 atm. The share of O₂ is 0.6 × 2.46 = 1.48 atm.
 x|Celsius can be put into the gas laws|Always change to kelvin first
 x|Heavier molecules are slower because they are bigger|They are slower because of their mass, at the same temperature
 x|PV = nRT is exact for every gas|It fails at high pressure and low temperature
@@ -103,18 +105,22 @@ x|NaCl has molecules|It is a lattice. NaCl is only the simplest ratio (formula u
 x|Graphite and diamond are different elements|Both are carbon, with different arrangements (allotropes)
 s|How many Na⁺ and Cl⁻ ions belong to one unit cell of NaCl?|Cl⁻: 8 corners × ⅛ + 6 faces × ½ = 4. Na⁺: 12 edges × ¼ + 1 centre = 4. So 4 formula units.
 @C6
+s|Find the pH of 0.1 M ethanoic acid (Ka = 1.8 × 10⁻⁵).|[H⁺] = √(Ka × c) = √(1.8 × 10⁻⁶) = 1.34 × 10⁻³. pH = 2.87. The same concentration of HCl has a pH of 1.
 x|At equilibrium the amounts are equal|The rates are equal. The amounts are only constant
 x|A catalyst increases the yield|It brings equilibrium sooner, with the same yield
 x|Kc changes with concentration|Only temperature changes Kc
 @C7
+s|With [A] doubled a rate doubles, and with [B] tripled it becomes 9 times. Write the rate equation.|2¹ = 2 gives order 1 for A, and 3² = 9 gives order 2 for B. Rate = k[A][B]², third order in all.
 x|Order can be read from the balanced equation|It must be found by experiment
 x|A catalyst lowers ΔH|It lowers the activation energy only
 x|All collisions lead to a reaction|They need enough energy and the right direction
 @C8
+s|Find ΔH of C₂H₄ + H₂ → C₂H₆ from the heats of formation +52 and −85 kJ/mol.|ΔH = −85 − (52 + 0) = −137 kJ/mol. Hydrogen is an element, so it counts as zero.
 x|ΔH negative means heat is absorbed|Negative means heat is given out
 x|Breaking bonds gives energy|Breaking needs energy. Forming bonds gives it
 x|Exothermic reactions are always spontaneous|Entropy and temperature also count
 @C9
+s|A current of 3 A flows for 32 min 10 s through AgNO₃ solution. What mass of silver (108) settles?|t = 1930 s. Q = 3 × 1930 = 5790 C = 0.06 F. Silver needs one electron: 0.06 mol = 6.48 g.
 x|The anode is always positive|It is where oxidation happens: negative in a galvanic cell, positive in electrolysis
 x|Oxidation always needs oxygen|It is loss of electrons
 x|A more negative E° means a better oxidising agent|It means a better reducing agent
@@ -162,6 +168,7 @@ x|Every aldehyde gives the iodoform test|Only ethanal does among aldehydes
 x|Methanal undergoes aldol condensation|It has no alpha hydrogen, so it gives Cannizzaro’s reaction
 s|A compound C₃H₆O gives an orange precipitate with 2,4-DNPH but no silver mirror. Name it.|C=O is present and it is not an aldehyde, so it is propanone.
 @C18
+s|0.37 g of a monobasic acid needs 50 cm³ of 0.1 M NaOH. Which acid is it?|NaOH: 0.005 mol, so the acid is 0.005 mol. M = 0.37/0.005 = 74 g/mol. CH₃CH₂COOH, propanoic acid, has 74.
 x|All carboxylic acids are strong acids|Most are weak. Only a small part ionises
 x|The –OH of the acid loses H in making an ester|The acid loses OH and the alcohol loses H
 x|A longer chain makes the acid stronger|Alkyl groups push electrons and make it weaker
@@ -177,71 +184,88 @@ x|A pigment and a dye are the same|A dye dissolves and bonds to the fibre. A pig
 x|Addition polymers give out water|Condensation polymers do
 s|How many monomers are in a polyethene chain of mass 56 000?|56 000 ÷ 28 = 2000.
 @P1
+s|A uniform beam of 60 N and 4 m is hinged to a wall and held level by an upright cable at its free end. Find the tension.|Take moments about the hinge: T × 4 = 60 × 2, so T = 30 N. The hinge carries the other 30 N.
 x|The resultant is always larger than each vector|It can be smaller, even zero
 x|A body in equilibrium must be at rest|It may move at constant velocity
 x|Torque and work are the same because both are N m|Torque is a vector (r × F), work a scalar (F · d)
 @P2
+s|A car at 20 m/s brakes and stops in 40 m. Find the deceleration and the time.|v² = u² + 2as: 0 = 400 − 2a × 40, so a = 5 m/s². t = 20/5 = 4 s.
+s|A 3 kg trolley at 4 m/s hits a 1 kg trolley at rest, and they move on together. Find the speed and the energy lost.|Momentum: 3 × 4 = 4v, so v = 3 m/s. Energy before: ½ × 3 × 16 = 24 J. After: ½ × 4 × 9 = 18 J. Lost: 6 J.
 x|A moving body needs a force to keep moving|It needs a force only to change its motion
 x|Action and reaction cancel|They act on different bodies
 x|Heavier bodies fall faster|Without air all fall with the same g
 @P3
+s|A 5 kg box slides from rest down a slope 3 m high and reaches the foot at 6 m/s (g = 10). Find the work done against friction.|Energy at the top: 5 × 10 × 3 = 150 J. At the foot: ½ × 5 × 36 = 90 J. The other 60 J went to friction.
 x|Carrying a bag along a level road does work against gravity|The force is at 90° to the motion, so that work is zero
 x|Doubling the speed doubles kinetic energy|It makes it four times
 x|A machine can give out more energy than it takes|Useful output is always less than input
 @P4
+s|A car of 1000 kg takes a bend of 50 m radius at 15 m/s. How much friction is needed?|F = mv²/r = 1000 × 225/50 = 4500 N, toward the centre of the bend.
 x|A centrifugal force pushes the body outwards|Seen from outside, the only net force is inwards
 x|Weightless astronauts feel no gravity|Gravity holds them in orbit. They fall freely together with the ship
 x|Angular speed is larger at the rim|All points have the same ω. The rim has a larger v
 @P5
+s|Water flows at 1.5 m/s in a pipe of 6 cm² and then in one of 2 cm². Find the new speed and the fall of pressure (density 1000).|Speed: 1.5 × 6/2 = 4.5 m/s. Fall of pressure: ½ × 1000 × (4.5² − 1.5²) = 500 × 18 = 9000 Pa.
 x|Fast fluid has high pressure|It has low pressure (Bernoulli)
 x|Terminal velocity means no forces|The forces balance
 x|Water slows down in a narrow pipe|It speeds up: A₁v₁ = A₂v₂
 @P6
+s|A body moves in simple harmonic motion with an amplitude of 5 cm and a period of 2 s. Find its greatest speed.|ω = 2π/2 = 3.14 rad/s. v = ωA = 3.14 × 0.05 = 0.157 m/s, at the middle.
 x|The period of a pendulum depends on its mass|It depends on length and g
 x|Waves carry matter along|They carry energy
 x|A closed pipe gives all harmonics|It gives only the odd ones
 @P7
+s|An engine takes in 1500 J from a hot body at 500 K and gives out 1050 J to a body at 300 K. Compare it with an ideal engine.|Work: 450 J, so the efficiency is 450/1500 = 30%. The ideal value is 1 − 300/500 = 40%.
 f|fig-pv.svg|An isothermal and an adiabatic expansion from the same start. The adiabatic curve is steeper because the gas also cools. The area under a curve is the work done.
 x|Heat and temperature are the same|Heat is energy that flows. Temperature is a measure of average kinetic energy
 x|Isothermal means no heat flows|Temperature is constant, but heat does flow. Adiabatic means no heat flows
 x|A perfect engine can be 100% efficient|Only if the cold body were at 0 K
 @P8
+s|Capacitors of 4 μF and 12 μF are in series on 24 V. Find the charge and each voltage.|C = 4 × 12/16 = 3 μF. Q = 3 × 24 = 72 μC on each. Voltages: 72/4 = 18 V and 72/12 = 6 V. Check: 18 + 6 = 24.
 x|Field lines can cross|They cannot: a field has one direction at each point
 x|Capacitors in series add up|They add in parallel. In series the total is smaller
 x|Zero field means zero potential|Inside a charged sphere the field is zero but the potential is not
 @P9
+s|A cell of 6 V and 1 Ω feeds 4 Ω and 12 Ω in parallel. Find the current of the cell and in each resistor.|Parallel: 4 × 12/16 = 3 Ω. In all 4 Ω, so I = 1.5 A. Voltage outside: 1.5 × 3 = 4.5 V. Currents: 4.5/4 = 1.125 A and 4.5/12 = 0.375 A.
 x|Current is used up in a lamp|The same current leaves. Energy is given out
 x|Adding a resistor in parallel raises the resistance|It lowers it
 x|A battery stores electrons|It stores chemical energy and pushes charge round
 @P10
+s|A proton (1.67 × 10⁻²⁷ kg) moves at 10⁶ m/s across a field of 0.1 T. Find the radius of its path.|r = mv/qB = 1.67 × 10⁻²⁷ × 10⁶/(1.6 × 10⁻¹⁹ × 0.1) = 0.104 m.
 x|A magnetic field speeds up a charge|It only turns it. No work is done
 x|A charge at rest feels a magnetic force|Only a moving charge does
 x|Parallel currents repel|Currents in the same direction attract
 @P11
+s|A coil of 200 turns and 0.01 m² faces a field that falls from 0.5 T to 0.1 T in 0.02 s. Find the e.m.f.|Change of flux in one turn: 0.4 × 0.01 = 0.004 Wb. E.m.f. = 200 × 0.004/0.02 = 40 V.
 x|A steady flux induces an e.m.f.|Only a changing flux does
 x|A transformer raises power|It raises voltage and lowers current
 x|A motor has no e.m.f. of its own|Its turning coil makes a back e.m.f.
 @P12
+s|R = 40 Ω and X_L = 30 Ω are in series on 200 V a.c. Find the current and the power.|Z = √(40² + 30²) = 50 Ω. I = 200/50 = 4 A. P = I²R = 16 × 40 = 640 W.
 x|Mains 220 V is the peak value|It is the r.m.s. value. The peak is about 311 V
 x|A capacitor blocks a.c.|It blocks d.c. and passes a.c., better at high frequency
 x|An inductor uses up power|An ideal one takes and returns energy. Only R uses it
 @P13
+s|In a transistor I_E = 5.1 mA and I_B = 0.1 mA. Find I_C and the current gain.|I_C = 5.1 − 0.1 = 5.0 mA. Gain β = 5.0/0.1 = 50.
 x|An n-type crystal is negatively charged|It is neutral. It only has more free electrons
 x|A diode obeys Ohm’s law|Its graph is a curve
 x|Holes are particles like protons|A hole is an empty place where an electron is missing
 s|A half-wave and a full-wave rectifier work on 60 Hz. Find the output frequency of each.|Half-wave: one pulse a cycle, 60 Hz. Full-wave: two pulses a cycle, 120 Hz.
 s|For a transistor I_B = 50 µA and I_C = 5 mA. Find β and I_E.|β = 5 ÷ 0.05 = 100. I_E = 5 + 0.05 = 5.05 mA.
 @P14
+s|Light of 310 nm falls on a metal with a work function of 2.5 eV. Find the stopping potential (hc = 1240 eV nm).|Photon: 1240/310 = 4.0 eV. Greatest kinetic energy: 4.0 − 2.5 = 1.5 eV, so 1.5 V stops the electrons.
 f|fig-photoelectric.svg|The largest kinetic energy of photoelectrons against frequency. The line cuts the axis at the threshold frequency, and its slope is Planck’s constant.
 x|Brighter light gives faster photoelectrons|It gives more of them. Higher frequency gives faster ones
 x|Photons have rest mass|They have none
 x|Only electrons have a wavelength|Every moving body has λ = h/p. For large bodies it is far too small to notice
 @P15
+s|Find the wavelength of the light when hydrogen falls from n = 4 to n = 2.|Energies: −0.85 and −3.40 eV. Photon: 2.55 eV. λ = 1240/2.55 = 486 nm, a blue-green line.
 f|fig-hydrogen.svg|Energy levels of hydrogen. A fall to n = 1 gives the Lyman series, to n = 2 the Balmer series and to n = 3 the Paschen series.
 x|The electron radiates while it circles|In Bohr’s model it radiates only when it falls to a lower orbit
 x|Energy −3.4 eV is less than −13.6 eV|−3.4 is higher. The ground state is the lowest
 x|Lyman lines are visible|They are ultraviolet. Balmer lines are visible
 @P16
+s|A source of 2000 Bq has a half-life of 6 h. What is its activity after a day?|24/6 = 4 half-lives. 2000/2⁴ = 125 Bq.
 x|After two half-lives everything has decayed|One quarter is left
 x|Beta particles come from the electron shells|They are made in the nucleus when a neutron changes
 x|Irradiated food becomes radioactive|Gamma rays kill germs and leave no radioactivity behind
