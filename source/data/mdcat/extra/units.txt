@@ -28,6 +28,7 @@ x|Cold destroys enzymes|Cold only slows them. High heat denatures them
 x|An enzyme changes the energy of the products|It lowers only the activation energy
 s|In 5 minutes an enzyme uses up 40 µmol of substrate. Find the rate. What is it 10 °C higher if Q₁₀ = 2, below the optimum?|40 ÷ 5 = 8 µmol/min. At 10 °C more it doubles to 16 µmol/min.
 @B7
+f|fig-selection.svg|The three kinds of natural selection. The dashed line is the population before, the red line after many generations.
 x|Humans came from today’s monkeys|Both share an ancestor that lived millions of years ago
 x|An animal evolves during its life|Populations evolve over generations. An individual does not
 x|The environment gives an animal the mutation it needs|Mutations are random. The environment only selects
@@ -105,6 +106,7 @@ x|NaCl has molecules|It is a lattice. NaCl is only the simplest ratio (formula u
 x|Graphite and diamond are different elements|Both are carbon, with different arrangements (allotropes)
 s|How many Na⁺ and Cl⁻ ions belong to one unit cell of NaCl?|Cl⁻: 8 corners × ⅛ + 6 faces × ½ = 4. Na⁺: 12 edges × ¼ + 1 centre = 4. So 4 formula units.
 @C6
+f|fig-titration.svg|25 cm³ of a 0.1 M acid with 0.1 M NaOH. Halfway to the end point the pH of a weak acid equals its pKa.
 s|Find the pH of 0.1 M ethanoic acid (Ka = 1.8 × 10⁻⁵).|[H⁺] = √(Ka × c) = √(1.8 × 10⁻⁶) = 1.34 × 10⁻³. pH = 2.87. The same concentration of HCl has a pH of 1.
 x|At equilibrium the amounts are equal|The rates are equal. The amounts are only constant
 x|A catalyst increases the yield|It brings equilibrium sooner, with the same yield
@@ -189,6 +191,7 @@ x|The resultant is always larger than each vector|It can be smaller, even zero
 x|A body in equilibrium must be at rest|It may move at constant velocity
 x|Torque and work are the same because both are N m|Torque is a vector (r × F), work a scalar (F · d)
 @P2
+f|fig-incline.svg|Forces on a block at rest on a rough slope. The part of the weight along the slope pulls it down, and friction acts up the slope.
 s|A car at 20 m/s brakes and stops in 40 m. Find the deceleration and the time.|v² = u² + 2as: 0 = 400 − 2a × 40, so a = 5 m/s². t = 20/5 = 4 s.
 s|A 3 kg trolley at 4 m/s hits a 1 kg trolley at rest, and they move on together. Find the speed and the energy lost.|Momentum: 3 × 4 = 4v, so v = 3 m/s. Energy before: ½ × 3 × 16 = 24 J. After: ½ × 4 × 9 = 18 J. Lost: 6 J.
 x|A moving body needs a force to keep moving|It needs a force only to change its motion
@@ -241,6 +244,7 @@ x|A steady flux induces an e.m.f.|Only a changing flux does
 x|A transformer raises power|It raises voltage and lowers current
 x|A motor has no e.m.f. of its own|Its turning coil makes a back e.m.f.
 @P12
+f|fig-impedance.svg|The impedance triangle. At resonance the two reactances are equal, so Z = R and the current is greatest.
 s|R = 40 Ω and X_L = 30 Ω are in series on 200 V a.c. Find the current and the power.|Z = √(40² + 30²) = 50 Ω. I = 200/50 = 4 A. P = I²R = 16 × 40 = 640 W.
 x|Mains 220 V is the peak value|It is the r.m.s. value. The peak is about 311 V
 x|A capacitor blocks a.c.|It blocks d.c. and passes a.c., better at high frequency

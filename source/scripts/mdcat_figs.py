@@ -48,4 +48,31 @@ save('dsplit', 'Splitting of d orbitals in an octahedral complex', 400, lev(25, 
 # alcohols
 save('alcohols', 'What acidified dichromate does to the three kinds of alcohol', 410, tx(320, 34, 'Warm with acidified K₂Cr₂O₇ (orange)', 22, b=1), box(15, 60, 180, 76, 'Primary|RCH₂OH'), box(240, 60, 170, 76, 'Aldehyde|RCHO', '#e9f5e4'), box(455, 60, 170, 76, 'Acid|RCOOH', '#fde8e4'), ln(197, 98, 236, 98, ar=1), ln(412, 98, 451, 98, ar=1), box(15, 175, 180, 76, 'Secondary|R₂CHOH'), box(240, 175, 170, 76, 'Ketone|R₂C=O', '#e9f5e4'), ln(197, 213, 236, 213, ar=1), tx(540, 208, 'stops here', 20, G), tx(540, 232, 'turns green', 20, T),
      box(15, 290, 180, 76, 'Tertiary|R₃COH'), tx(255, 322, 'no reaction, stays orange:', 20, a='start'), tx(255, 348, 'no H on the C that holds –OH', 20, a='start'))
+# three kinds of selection
+def bell(cx, base, h, s, c, d=''):
+    P = [(cx + x, base - h * math.exp(-(x / s) ** 2 / 2)) for x in range(-85, 86, 5)]
+    return f'<path d="M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in P) + f'" stroke="{c}" stroke-width="4" fill="none"' + (f' stroke-dasharray="{d}"' if d else '') + '/>'
+two = curve([(530 + x, 270 - 125 * (math.exp(-((x + 45) / 17) ** 2 / 2) + math.exp(-((x - 45) / 17) ** 2 / 2))) for x in range(-85, 86, 5)], R)
+save('selection', 'Directional, stabilising and disruptive selection', 400, *[ln(x - 90, 270, x + 90, 270, w=2) + tx(x, 298, 'feature →', 18, G) for x in (110, 320, 530)], bell(110, 270, 125, 28, G, '7 6'), curve([(110 + x, 270 - 125 * math.exp(-((x - 35) / 22) ** 2 / 2)) for x in range(-85, 86, 5)], R),
+     bell(320, 270, 110, 34, G, '7 6'), bell(320, 270, 165, 15, R), bell(530, 270, 125, 28, G, '7 6'), two, tx(110, 44, 'Directional', 21, b=1), tx(320, 44, 'Stabilising', 21, b=1), tx(530, 44, 'Disruptive', 21, b=1), tx(110, 70, 'one end wins', 19), tx(320, 70, 'the middle wins', 19), tx(530, 70, 'both ends win', 19),
+     ln(150, 345, 200, 345, G, 4, d='7 6'), tx(210, 351, 'before', 20, a='start'), ln(360, 345, 410, 345, R, 4), tx(420, 351, 'after', 20, a='start'))
+# titration of 25 cm3 of 0.1 M acid with 0.1 M NaOH; pH computed
+def ph(v, ka=None):
+    lo, hi = 0.0, 14.0; c = 0.1 * 25 / (25 + v); na = 0.1 * v / (25 + v)
+    for _ in range(60):
+        m = (lo + hi) / 2; h = 10 ** -m; f = h + na - 1e-14 / h - (c if ka is None else c * ka / (ka + h))
+        if f > 0: lo = m
+        else: hi = m
+    return m
+XT = lambda v: 80 + v * 10; YT = lambda p: 390 - p * 24
+VT = [i * .1 for i in range(0, 481)]
+save('titration', 'pH during a titration with a strong base', 470, ln(80, 390, 600, 390, ar=1) + ln(80, 390, 80, 30, ar=1) + tx(470, 445, 'cm³ of NaOH added', 21, b=1) + tx(94, 42, 'pH', 21, a='start', b=1), ln(330, 390, 330, 60, G, 2, d='7 6'), ln(80, YT(7), 590, YT(7), G, 2, d='7 6'), tx(60, YT(7) + 7, '7', 20), tx(60, YT(1) + 7, '1', 20), tx(56, YT(13) + 7, '13', 20), tx(330, 416, '25', 20),
+     curve([(XT(v), YT(ph(v))) for v in VT], T), curve([(XT(v), YT(ph(v, 1.8e-5))) for v in VT], R), tx(200, 325, 'strong acid (HCl)', 20, T, b=1), tx(190, 185, 'weak acid', 20, R, b=1), tx(190, 209, '(ethanoic)', 20, R), tx(345, 215, 'HCl: turns at pH 7', 20, T, a='start'), tx(345, 160, 'weak: at about 8.7', 20, R, a='start'))
+# impedance triangle
+save('impedance', 'Impedance triangle of a series RLC circuit', 390, f'<path d="M90 300L450 300L450 90Z" fill="#e3eefb" stroke="none"/>', ln(90, 300, 450, 300, T, 6), ln(450, 300, 450, 90, R, 6), ln(90, 300, 450, 90, N, 6), tx(270, 334, 'R', 26, T, b=1), tx(465, 195, 'X<tspan font-size="17" dy="6">L</tspan><tspan dy="-6"> − X</tspan><tspan font-size="17" dy="6">C</tspan>', 26, R, 'start', 1), tx(250, 172, 'Z', 28, N, b=1), tx(150, 290, 'φ', 24), tx(320, 40, 'Z² = R² + (X' + '<tspan font-size="16" dy="5">L</tspan><tspan dy="-5"> − X</tspan><tspan font-size="16" dy="5">C</tspan><tspan dy="-5">)²</tspan>', 25, b=1), tx(320, 374, 'cos φ = R ÷ Z  (power factor)', 22))
+# forces on an incline of 30 degrees
+c, s = math.cos(math.radians(30)), math.sin(math.radians(30)); bx, by = 340, 330 - 240 * s / c
+q = [(-45, 0), (45, 0), (45, -56), (-45, -56)]; bl = [(bx + x * c + y * s * 1, by - x * s + y * c) for x, y in q]; mx, my = bx - 28 * s, by - 28 * c
+save('incline', 'Forces on a block on a slope', 470, f'<path d="M100 330L520 330L520 {330 - 420 * s / c:.0f}Z" fill="#e9f5e4" stroke="{N}" stroke-width="3"/>', '<path d="M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in bl) + f'Z" fill="#fff3c4" stroke="{N}" stroke-width="3"/>', ln(mx, my, mx, my + 115, R, 4, 1), tx(mx + 14, my + 108, 'W = mg', 22, R, 'start', 1), ln(mx, my, mx - 100 * s, my - 100 * c, T, 4, 1), tx(mx - 58, my - 92, 'N = mg cos θ', 21, T, 'end', 1), ln(mx, my, mx + 110 * c, my - 110 * s, N, 4, 1), tx(mx + 80, my - 78, 'friction', 21, N, 'end', 1),
+     ln(mx, my, mx - 100 * c, my + 100 * s, '#7c3aed', 4, 1), tx(mx - 95, my + 28, 'mg sin θ', 21, '#7c3aed', 'end', 1), tx(168, 322, 'θ', 24), tx(320, 420, 'Smooth slope: a = g sin θ', 22, b=1), tx(320, 450, 'Just starts to slide: tan θ = μ', 21))
 print('figures drawn')
