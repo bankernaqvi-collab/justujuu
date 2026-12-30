@@ -45,7 +45,9 @@ const jac = (a, b) => { const B = new Set(b); let n = 0; for (const x of new Set
 const score = (a, b) => { const x = words(a), y = words(b); if (!x.length || !y.length) return 0;
   const c = x.filter(w => y.includes(w)).length / Math.min(x.length, y.length);
   return Math.max(jac(x, y), Math.min(x.length, y.length) >= 3 ? c * 0.8 : 0, jac([...grams(a)], [...grams(b)])); };
-const similar = (title, list, min = 0.34, not = '') => list.filter(x => x.id !== not).map(x => ({x, s: score(title, x.t)})).filter(y => y.s >= min).sort((a, b) => b.s - a.s).slice(0, 5);
+/* The team's own welcome post of a category has the fixed address welcome-<category>. */
+const isWelcome = x => x.id === 'welcome-' + (x.c || x.cat);
+const similar = (title, list, min = 0.34, not = '') => list.filter(x => x.id !== not && !isWelcome(x)).map(x => ({x, s: score(title, x.t)})).filter(y => y.s >= min).sort((a, b) => b.s - a.s).slice(0, 5);
 
 /* ---------- checks before submission (the desk runs them again; they only help the moderator, except "block") ---------- */
 const dec = s => (g.atob ? decodeURIComponent(escape(g.atob(s))) : s);
@@ -95,12 +97,12 @@ const FILTERS = [['latest', 'Latest'], ['trending', 'Trending'], ['unanswered', 
 function arrange(list, f, now = Date.now(), o = {}) {
   let a = list.slice(); const byLast = (x, y) => (y.la || y.at) - (x.la || x.at);
   if (f === 'trending') a.sort((x, y) => trend(y, now) - trend(x, now));
-  else if (f === 'unanswered') a = a.filter(x => !x.n && !x.lk).sort((x, y) => y.at - x.at);
+  else if (f === 'unanswered') a = a.filter(x => !x.n && !x.lk && !isWelcome(x)).sort((x, y) => y.at - x.at);
   else if (f === 'helpful') a = a.filter(x => x.u > 0 || x.ac).sort((x, y) => (y.u + (y.ac ? 2 : 0)) - (x.u + (x.ac ? 2 : 0)) || byLast(x, y));
   else if (f === 'expert') a = a.filter(x => x.ex || x.of).sort(byLast);
   else if (f === 'following') a = a.filter(x => (o.follow || []).includes(x.id) || (o.follow || []).includes('cat:' + x.c)).sort(byLast);
   else if (f === 'mine') a = a.filter(x => (o.mine || []).includes(x.id)).sort(byLast);
-  else a.sort((x, y) => (y.pin ? 1 : 0) - (x.pin ? 1 : 0) || byLast(x, y));
+  else { const top = x => x.pin ? 2 : o.cat && isWelcome(x) ? 1 : 0; a.sort((x, y) => top(y) - top(x) || byLast(x, y)); }
   return a;
 }
 const find = (list, q) => { const w = words(q); if (!w.length) return []; return list.map(x => { const T = ' ' + words(x.t).join(' ') + ' ', B = ' ' + words([x.x, x.tp, x.pt, x.by].join(' ')).join(' ') + ' ';
@@ -108,11 +110,11 @@ const find = (list, q) => { const w = words(q); if (!w.length) return []; return
 const LABEL = {official: ['Official Justujuu Response', 'of'], expert: ['Expert answer', 'ex'], trusted: ['Trusted contributor', 'tr']};
 const TYPE = {question: 'Question', discussion: 'Discussion', experience: 'Experience', challenge: 'Disputed answer'};
 const VERDICT = {open: 'Under review', corrected: 'Answer corrected', stands: 'Answer stands'};
-const plural = (n, w) => `${n} ${w}${n === 1 ? '' : w.endsWith('y') ? '' : 's'}`;
+const plural = (n, w) => w === 'reply' ? `${n} repl${n === 1 ? 'y' : 'ies'}` : `${n} ${w}${n === 1 ? '' : w.endsWith('y') ? '' : 's'}`;
 const card = (x, st) => `<article class="cf-card"><h3 dir="auto"${isUr(x.t) ? ' lang="ur"' : ''}>${x.pin ? '<span class="cf-pin">Pinned</span> ' : ''}<a href="/community/${esc(x.id)}">${esc(x.t)}</a></h3>
 <p class="cf-x" dir="auto"${isUr(x.x) ? ' lang="ur"' : ''}>${esc(x.x || '')}</p>
 <p class="cf-meta"><a href="/community/c/${esc(x.c)}">${esc(catName(st, x.c))}</a> · ${esc(x.by)} · ${day(x.la || x.at)}${x.ty === 'challenge' ? ` · <b class="cf-v">${VERDICT[x.v] || 'Disputed answer'}</b>` : x.ty === 'experience' ? ' · Experience' : ''}</p>
-<p class="cf-nums"><span class="${x.n ? 'has' : ''}">${x.n ? plural(x.n, 'answer') : 'No answer yet'}</span>${x.ac ? '<span class="ok">✓ Accepted</span>' : ''}${x.of ? '<span class="of">Official response</span>' : x.ex ? '<span class="ex">Expert answer</span>' : ''}${x.u ? `<span>${x.u} found this useful</span>` : ''}</p></article>`;
+<p class="cf-nums"><span class="${x.n ? 'has' : ''}">${x.n ? plural(x.n, isWelcome(x) ? 'reply' : 'answer') : isWelcome(x) ? 'Be the first to reply' : 'No answer yet'}</span>${x.ac ? '<span class="ok">✓ Accepted</span>' : ''}${x.of ? '<span class="of">Official response</span>' : x.ex ? '<span class="ex">Expert answer</span>' : ''}${x.u ? `<span>${x.u} found this useful</span>` : ''}</p></article>`;
 
 /* ---------- a discussion ---------- */
 const tag = r => r.label && LABEL[r.label] ? `<span class="cf-lab ${LABEL[r.label][1]}">${LABEL[r.label][0]}${r.label === 'expert' && r.xt ? ': ' + esc(r.xt) : ''}</span>` : '';
@@ -126,14 +128,14 @@ function threadHtml(t, rs, st) {
   const A = rs.filter(r => r.kind === 'answer').sort((a, b) => (b.id === t.accepted) - (a.id === t.accepted) || (b.label === 'official') - (a.label === 'official') || (b.label === 'expert') - (a.label === 'expert') || b.up - a.up || a.at - b.at);
   const ur = isUr(t.title);
   return `<section class="band pagehead cf-head"><div class="wrap cf-w"><p class="crumb"><a href="/index.html">Home</a> › <a href="/community">Community</a> › <a href="/community/c/${esc(t.cat)}">${esc(catName(st, t.cat))}</a></p>
-<h1 dir="auto"${ur ? ' lang="ur"' : ''}>${esc(t.title)}</h1><p class="cf-meta">${TYPE[t.type] || 'Discussion'} by <b>${esc(t.by)}</b> ${tag(t)} · ${day(t.at)} · ${plural(A.length, 'answer')}</p></div></section>
+<h1 dir="auto"${ur ? ' lang="ur"' : ''}>${esc(t.title)}</h1><p class="cf-meta">${TYPE[t.type] || 'Discussion'} by <b>${esc(t.by)}</b> ${t.label === 'official' ? '<span class="cf-lab of">Justujuu team</span>' : tag(t)} · ${day(t.at)} · ${plural(A.length, isWelcome(t) ? 'reply' : 'answer')}</p></div></section>
 <section class="band"><div class="wrap cf-w" id="cfthread" data-id="${esc(t.id)}" data-shut="${shut ? 1 : 0}" data-cat="${esc(t.cat)}" data-accepted="${esc(t.accepted || '')}">
 ${t.type === 'challenge' ? `<div class="cf-verdict ${esc(t.verdict || 'open')}"><b>${VERDICT[t.verdict] || VERDICT.open}</b><p>${t.vnote ? esc(t.vnote) : 'A student disputes this answer. The Justujuu team is checking it against a source.'}</p></div>` : ''}
 ${t.ctx ? `<div class="cf-ref"><b>About this MCQ${t.qid ? ' (ID ' + esc(t.qid) + ')' : ''}</b><p dir="auto">${esc(t.ctx)}</p>${t.page ? `<a href="${esc(t.page)}">Open the page: ${esc(t.ptitle || t.topic || 'Justujuu')}</a>` : ''}</div>`
     : t.page ? `<div class="cf-ref"><b>About:</b> <a href="${esc(t.page)}">${esc(t.ptitle || t.topic || 'a Justujuu page')}</a></div>` : ''}
 <article class="cf-post"><div class="cf-b"${isUr(t.body) ? ' lang="ur"' : ''}>${rich(t.body)}</div>${t.src ? `<p class="cf-src"><b>Source given:</b> ${rich(t.src).replace(/<\/?p[^>]*>/g, '')}</p>` : ''}${fixes(t)}
 ${acts(t.id, 't', t.up, `${shut ? '' : '<button type="button" data-a="comment">Comment</button>'}<button type="button" data-a="save" aria-pressed="false">Save</button><button type="button" data-a="follow" aria-pressed="false">Follow</button><button type="button" data-a="share">Share</button>`)}${tree(t.id)}</article>
-<h2>${A.length ? plural(A.length, 'answer') : 'No answer yet'}</h2>
+<h2>${isWelcome(t) ? (A.length ? plural(A.length, 'reply') : 'Be the first to reply') : A.length ? plural(A.length, 'answer') : 'No answer yet'}</h2>
 ${A.map(r => `<article class="cf-ans${r.id === t.accepted ? ' acc' : ''}">${r.id === t.accepted ? '<p class="cf-acc">✓ Accepted by the person who asked</p>' : ''}${reply(r, tree(r.id), shut)}</article>`).join('')}
 <p class="note">Answers without a label are students’ own opinions, checked for good conduct but not for accuracy. <a href="/community-rules">What the labels mean</a></p>
 ${shut ? `<p class="notice">This discussion is ${t.closed ? 'closed' : 'locked'}. You can still read it.</p>` : '<div id="cfreply"></div>'}
@@ -177,5 +179,5 @@ function stats(subs, now = Date.now()) {
     unanswered: T.filter(t => !ans.some(r => r.thread === t.id)).length, pending: S.filter(s => s.status === 'pending').length,
     approved: done.filter(s => s.status !== 'rejected').length, rejected: done.filter(s => s.status === 'rejected').length, modTime: avg(done.map(s => s.doneAt - s.at)), respTime: avg(resp), subjects: tally(T, 'cat').slice(0, 8)};
 }
-g.CF = {esc, CATS, PERMS, DEFAULTS, settings, catName, isUr, langOf, SAFE, links, rich, excerpt, rnd, slug, threadId, day, similar, score, check, FILTERS, arrange, find, card, threadHtml, jsonld, worth, okPage, pageKey, row, stats, plural, TYPE, VERDICT, LABEL};
+g.CF = {isWelcome, esc, CATS, PERMS, DEFAULTS, settings, catName, isUr, langOf, SAFE, links, rich, excerpt, rnd, slug, threadId, day, similar, score, check, FILTERS, arrange, find, card, threadHtml, jsonld, worth, okPage, pageKey, row, stats, plural, TYPE, VERDICT, LABEL};
 })(typeof window !== 'undefined' ? window : globalThis);

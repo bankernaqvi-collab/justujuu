@@ -155,7 +155,7 @@ if (feed) (async () => {
       try { const u = me().uid, [a, b] = await Promise.all([s().getDocs(s().query(s().collection(db(), 'cffollows'), s().where('uid', '==', u))), s().getDocs(s().query(s().collection(db(), 'cfsubs'), s().where('uid', '==', u)))]);
         O = {follow: a.docs.map(x => x.data().t), mine: b.docs.map(x => { const y = x.data(); return y.kind === 'thread' ? x.id : y.thread; })}; } catch (e) { box.innerHTML = `<p class="notice">${err(e)}</p>`; return; }
     }
-    let L = cat ? d.list.filter(x => x.c === cat) : d.list; L = q ? C.find(L, q) : C.arrange(L, f, Date.now(), O);
+    let L = cat ? d.list.filter(x => x.c === cat) : d.list; L = q ? C.find(L, q) : C.arrange(L, f, Date.now(), {...O, cat});
     box.innerHTML = (q ? `<p class="note">${L.length ? 'Results' : 'Nothing found'} for “${esc(q)}”. <button type="button" class="cf-link" data-clear>Clear search</button></p>` : f === 'mine' ? '<p class="note">Posts still waiting for approval are in <a href="/community-me">My discussions</a>.</p>' : '')
       + (L.slice(0, shown).map(x => C.card(x, d.st)).join('') || (q ? '<p><a class="btn red" href="/community-ask">Ask this question</a></p>' : '<p class="note">Nothing here yet.</p>')) + (L.length > shown ? '<p><button type="button" class="btn ghost" data-more>Show more</button></p>' : '');
   }

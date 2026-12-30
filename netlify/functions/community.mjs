@@ -44,7 +44,7 @@ function html({ title, desc, body, canon, noindex, ld, status = 200, ttl = 60 })
 const crumbs = a => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: a.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + u })) });
 
 function feed(st, list, cat) {
-  const L = C.arrange(cat ? list.filter(x => x.c === cat) : list, 'latest'), used = new Set(list.map(x => x.c));
+  const L = C.arrange(cat ? list.filter(x => x.c === cat) : list, 'latest', Date.now(), { cat }), used = new Set(list.map(x => x.c));
   const name = cat ? C.catName(st, cat) : 'Justujuu Community';
   const chips = st.cats.filter(c => c.on !== false && used.has(c.id)).map(c => `<a href="/community/c/${c.id}"${c.id === cat ? ' aria-current="page"' : ''}>${C.esc(c.name)}</a>`).join('');
   return html({ canon: cat ? '/community/c/' + cat : '/community', noindex: cat ? L.length < 3 : !L.length,
