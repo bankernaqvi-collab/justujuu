@@ -1,0 +1,93 @@
+si09.1|R1|Uric acid is C₅H₄N₄O₃. The key gives the same atoms in another order. The first two options are both urea.
+si09.2|R1|Metacarpals are the five bones of the palm, so they are in the upper limb. The foot has five metatarsals instead.
+si09.3|R1|Cardiac muscle works without our will, but its fibres show stripes like skeletal muscle.
+si09.4|R1|The umbilical cord joins the embryo to the placenta and carries the blood vessels between them.
+si09.5|R2|During birth the bacteria of gonorrhea can infect the eyes of the baby and may destroy the sight.
+si09.6|R1|Sperms are made in the seminiferous tubules, and then mature and are stored in the epididymis.
+si09.7|R2|Crossing over, the exchange of pieces between homologous chromosomes, takes place in pachytene. In diplotene the chromosomes start to separate and the chiasmata become visible.
+si09.8|R1|A woman with Turner's syndrome has 45 chromosomes with only one X. XXY is Klinefelter's syndrome and trisomy 21 is Down's syndrome.
+si09.10|R1|Semen is slightly alkaline, so it neutralises the acid left in the urethra by urine.
+si09.12|R2|The upper outer quarter of the hip is safe because the sciatic nerve and the large vessels lie away from it.
+si09.13|R1|An abductor moves a part away from the midline of the body, and an adductor brings it back.
+si09.14|R1|The hilus is the notch on the inner side of the kidney, where the renal artery, renal vein and ureter pass.
+si09.15|R2|Urine is about 95% water, and urea makes up about 2% of it.
+si09.16|A2|The man gives his sons a Y chromosome, and the homozygous normal mother gives each a normal X. No son is colour blind (0%), and 0% is not listed.
+si09.18|R2|Growth of the pollen tube is a chemotropism, and calcium ions in the pistil help to guide it to the micropyle.
+si09.19|R1|Alpha cells make glucagon, which raises blood glucose. Beta cells make insulin.
+si09.20|R1|At a synapse two neurons come very close, and a neurotransmitter carries the message across the gap.
+si09.21|R1|The scapula belongs to the pectoral girdle, which is in the appendicular skeleton.
+si09.22|R1|H. E. Huxley and A. F. Huxley, with their co-workers, proposed the sliding filament theory in 1954.
+si09.23|R2|The textbooks give 6 to 10 hours for one session of dialysis. Modern machines usually need about four hours.
+si09.24|R1|The ureter carries urine from the renal pelvis to the bladder, and the urethra carries it out of the body.
+si09.25|R1|A dog has very few sweat glands. It pants, and water evaporating from its tongue and airways cools it.
+si09.26|R1|In parthenocarpy the fruit forms without fertilisation, so it has no seeds, as in the banana. Read “privation” as “formation”.
+si09.27|A1|Fraternal twins come from two eggs and two sperms, so their genotypes are different.
+si09.28|R2|Only in the male does the urethra carry both urine and semen. In the female the urinary and genital openings are separate.
+si09.29|A2|The inner lining, the endometrium, breaks down and comes out with blood. The myometrium is the muscle of the uterus and stays.
+si09.30|R1|Amitosis is direct division without a spindle. The books give bacteria as the example, whose own division is called binary fission.
+si09.31|R1|Zeros written at the end after a decimal point show how exact the measurement is, so 2.50 has three significant figures.
+si09.32|R1|Mass is the quantity of matter and is the same everywhere. Weight changes with g, and volume and density change with temperature.
+si09.33|A2|These elements lose their outer electrons easily, and in doing so they become cations.
+si09.35|C1|NH₃ has a mass of 14 + 3 = 17, of which 14 is nitrogen. So the percentage is (14/17) × 100 = 82.4%.
+si09.36|R1|In an elastic collision the total kinetic energy is the same before and after.
+si09.37|R2|Natural gas is mostly methane. The share changes from field to field, and 80% or a little more is the usual textbook figure.
+si09.38|C2|N: 30.4/14 = 2.17 and O: 69.6/16 = 4.35. The ratio is 1 : 2, so there are 2 moles of oxygen atoms for each mole of nitrogen (NO₂).
+si09.39|R1|Non-metals are at the upper right of the table and metals at the left and the bottom.
+si09.40|C1|Mass = density × volume = 1.5 × 100 = 150 g.
+si09.41|R1|Elements of one group have the same number of valence electrons, so their chemical properties are alike.
+si09.42|R1|Chlorides and sulphates of calcium and magnesium cause permanent hardness. The bicarbonates cause the temporary kind, which boiling removes.
+si09.43|C2|8.0 g of oxygen is 8/16 = 0.5 mole of O atoms. Each CO₂ has two of them, so there is 0.25 mole of CO₂.
+si09.44|A2|A revolving electron should lose energy all the time and fall into the nucleus, but atoms are stable. The model could not explain this.
+si09.45|R1|The first period has 2 elements, the second and third 8 each, and the fourth and fifth 18 each.
+si09.46|R1|The rays are electrons. They leave the cathode and move toward the anode.
+si09.47|R1|An s subshell has one orbital, p has three, d has five and f has seven.
+si09.48|R1|An amalgam is an alloy of mercury with another metal.
+si09.49|R1|The noble gases have a complete outer shell, so they hardly react.
+si09.50|R1|Washing soda is sodium carbonate with ten molecules of water of crystallisation. Without water, Na₂CO₃ is called soda ash.
+si09.51|R1|Standard temperature is 0 °C, which is 273 K. For the last option, minus zero is just zero again.
+si09.52|R1|Solid carbon dioxide changes straight into gas and leaves no liquid, so it is called dry ice.
+si09.53|C1|The atomic mass of sodium is 23. So 23 g is one gram atom, which is the same as one mole of sodium atoms: both statements are right.
+si09.54|R1|They lose their single outer electron very easily, and a substance that gives electrons is a reducing agent.
+si09.55|R1|The metals of groups IA and IIA (except beryllium and magnesium) give electrons to hydrogen and form ionic hydrides with H⁻.
+si09.56|R2|A superoxide has the ion O₂⁻, that is, two oxygen atoms sharing one negative charge, as in KO₂.
+si09.57|R1|In the hexagonal system two axes are equal and the third is different, with angles of 90°, 90° and 120°.
+si09.58|R1|The whole regular array is the crystal lattice, and the unit cell is its smallest repeating part.
+si09.59|R1|One atmosphere, 760 mmHg and 760 torr are three ways to write the same pressure.
+si09.60|R1|SiO₂ is silicon dioxide, and sand is mostly this compound. Rust is hydrated iron(III) oxide.
+si09.61|A1|The word centripetal means toward the centre, and the friction on the tyres gives this force.
+si09.62|A1|Work against friction = force of friction × distance. The friction hardly depends on speed or time.
+si09.63|C2|The displacement is 90 − 40 = 50 m to the north and the time is 20 s, so the average velocity is 2.5 m/s.
+si09.64|A2|At the top the velocity is horizontal, and the acceleration g still points straight down.
+si09.65|A2|The bag keeps the horizontal velocity of the aeroplane, so both move forward equally and the aeroplane is always above it.
+si09.66|R1|This is the definition of one radian, which is about 57.3°.
+si09.67|C1|ω = v/r = 2/0.4 = 5 rad/s.
+si09.68|R1|On a flat road the friction between tyres and road pushes the car toward the centre of the turn.
+si09.69|A2|Tangential acceleration changes the speed. The speed is constant here, so it is zero. V²/r is the centripetal acceleration.
+si09.70|A2|The centripetal force is at 90° to the motion at every moment, so W = Fd cos 90° = 0.
+si09.71|R1|A rigid body keeps its shape, so the distance between any two of its points does not change.
+si09.72|A1|The moment arm is zero, so torque = force × 0 = 0.
+si09.73|A2|When the forces add up to zero there is no linear acceleration. The body may still move with a constant velocity.
+si09.74|A2|When the torques add up to zero there is no angular acceleration. The body may still rotate at a steady rate.
+si09.75|A1|The force goes as 1/r². With 2r it becomes 1/4 of the first value.
+si09.76|A1|The force goes as 1/r². With r/2 it becomes four times. The word “half” before “particles” is a slip in the question.
+si09.77|C2|The masses make it 2 × 2 = 4 times, and the distance makes it 1/4. Together the force stays the same.
+si09.78|R1|It is √(2gR), about 11.2 km/s at the surface of the Earth.
+si09.79|R1|The Earth is a little flat, so the poles are nearer to its centre, and g is largest there.
+si09.80|C2|Inside a uniform Earth, g falls in step with the distance from the centre. At a depth of R/2 it is g/2, so the weight is 50 N.
+si09.81|R1|At the centre the pulls from all sides cancel, so g is zero.
+si09.82|A2|In a rotating ship the floor pushes the astronaut toward the axis, and this feels like weight.
+si09.83|A2|The ship and everything in it fall toward the Earth with the same acceleration, so nothing presses on the floor.
+si09.84|A1|W = Fd cos 90° = 0.
+si09.85|C3|The force changes with position, so we integrate: ∫2X dX = X₂² − X₁². The first option treats the force as if it were constant.
+si09.87|C1|P = Fv = 45 × 2 = 90 W.
+si09.88|C2|K.E. = ½mv² = ½ × 0.1 × 100² = 500 J.
+si09.89|R1|It is the energy an electron gains in crossing one volt, 1.6 × 10⁻¹⁹ J. Potential difference is measured in volts.
+si09.90|C1|Power × time is energy: 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J.
+si09.92|R1|Bennet is a surname, as in the Bennet family of “Pride and Prejudice”. It has no other meaning in common use.
+si09.93|R1|A mob is a large, noisy crowd that may become violent.
+si09.94|R1|To dabble in painting, for example, is to try it in a light way without real effort.
+si09.95|R1|A vise (British spelling: vice) holds a piece of work between two jaws. “Wise” is the word for sensible.
+si09.96|A2|A negative order in the passive is “Don't let + object + be + third form”.
+si09.97|A2|“Was going” in the report comes from “are going”, and in a direct question the helping verb stands before the subject.
+si09.98|A2|Present continuous passive: is/are + being + third form. So “What is being done by you?”
+si09.99|R1|We say “known to” a person, “known for” a quality and “known as” a name.

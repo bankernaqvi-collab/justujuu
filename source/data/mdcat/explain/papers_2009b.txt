@@ -1,0 +1,98 @@
+ba09.1|R1|Carbon has four outer electrons and shares all of them, so it makes four bonds.
+ba09.2|A2|CO₂ is linear, 180°. The angles are about 109.5° in CH₄, 107° in NH₃ and 104.5° in H₂O.
+ba09.3|A2|By the rule the last electron goes to 4s, which fills before 3d. Without the rule it would stay in the third shell, in 3d, and potassium would be a d-block element.
+ba09.4|R1|Asbestos is a natural silicate mineral that splits into fibres.
+ba09.5|R1|Most reactors use ordinary water as the coolant, and some use heavy water. Liquid sodium is used only in a few fast reactors.
+ba09.6|R2|Technetium-99m gives gamma rays that a camera can follow, and it has a short half-life of six hours.
+ba09.7|C1|[H⁺] = 10⁻¹⁴/10⁻¹⁰ = 10⁻⁴ mol/dm³, so the solution is acidic.
+ba09.8|A2|Cellulose, starch and proteins are broken down by living things. They too are built from monomers. Teflon is man-made, and polonium is a metal.
+ba09.9|C2|Moles of Mg = 0.05/24 = 0.0021. It gives equal moles of H₂: 0.0021 × 22.4 = 0.047 L.
+ba09.10|R1|Concentrated sulphuric acid pulls the water out of sugar and leaves black carbon.
+ba09.11|A2|Sunlight makes chlorine radicals, which attack the CH₃ side chain and not the ring. The first product is benzyl chloride.
+ba09.12|A2|Gamma rays and X-rays have no mass, but gamma photons usually carry more energy, and they come from the nucleus.
+ba09.13|A3|The measured values are about 1.87 D for CH₃Cl and 1.85 D for CH₃F. Fluorine is more electronegative, but the C–F bond is much shorter, and the moment is charge × distance.
+ba09.14|R1|Hydrogen bonds need H joined to F, O or N. Water has two O–H bonds and two lone pairs.
+ba09.15|C2|The base has 10 × 0.1 = 1.0 and the acid 10 × 0.05 = 0.5 milliequivalent. Base is left over, so the mixture is basic.
+ba09.16|R1|A battery changes chemical energy into electrical energy. Electrochemical cell is the widest correct name; a battery in use is of the galvanic type.
+ba09.17|R1|Benzene, C₆H₆, has one ring and no side chain, so it is the simplest aromatic hydrocarbon.
+ba09.18|C2|Mass: 14 + 4 = 17 + 1. Charge: 7 + 2 = 8 + 1. The particle has mass 1 and charge 1, a proton. This was Rutherford's reaction of 1919.
+ba09.19|A2|An indicator is usually a weak organic acid or base, not a protein. Its colour changes with pH and so shows the end point.
+ba09.20|A2|Magnesium is above hydrogen in the activity series, so it frees H₂ from acid. Copper, silver, gold and mercury are below it.
+ba09.21|R1|Hardness comes from calcium and magnesium ions. Sodium salts do not make water hard.
+ba09.22|R1|In condensation polymerisation two groups join and a small molecule such as water leaves, as in nylon.
+ba09.23|A2|A catalyst speeds up the forward and the backward reactions equally, so the position of equilibrium stays the same.
+ba09.24|R1|Three carbons in an alkane is propane. Butane is the first alkane that can branch.
+ba09.25|A1|A metal is a lattice of positive ions in a sea of free electrons. It has metallic bonds and not ionic ones.
+ba09.26|A2|CCl₄ is symmetrical and has no overall dipole, so only London forces act between its molecules.
+ba09.27|R1|The unit cell is the smallest part that builds the whole crystal when it is repeated.
+ba09.28|R1|This is the definition of the heat (enthalpy) of formation, usually given for one mole.
+ba09.29|A1|All the noble gases except helium have eight outer electrons as free atoms. A cation or an anion may have an octet, but not always.
+ba09.30|A2|Butane has the largest molecules, the strongest London forces and the highest boiling point (about 0 °C), so it condenses first.
+ba09.31|R1|A population is made of members of one species. Different species together make a community.
+ba09.32|R2|Darwin knew that individuals differ, but genes and mutations were not known, so he could not say how variation arises.
+ba09.33|R1|The ureters bring urine to the bladder, and the urethra carries it out.
+ba09.34|A2|Sons get their X from the mother, who is normal here, and only the Y from the father. So no son has the disease.
+ba09.35|R2|Bacteria (Monera), Amoeba and Euglena (Protista) and yeast (Fungi) are all unicellular.
+ba09.36|R1|Memory belongs to the cerebrum. The autonomic system runs the actions that we do not control by will.
+ba09.37|R2|The body of Spirogyra is haploid and only the zygote is diploid, so there is no separate diploid generation. Ulva, mosses, liverworts and Equisetum have two.
+ba09.38|R1|Water is split, which gives oxygen, and the energy is stored in ATP and NADPH₂ for the dark reactions.
+ba09.39|R1|The sensory neuron brings the message to the spinal cord, an interneuron passes it on, and the motor neuron makes the muscle contract.
+ba09.40|A1|U (uracil) is found in RNA. DNA has T in its place.
+ba09.41|R1|Sutures are the fixed joints between the flat bones of the skull.
+ba09.42|A1|The two strands are held by hydrogen bonds between paired bases: A with T, and G with C. These bonds break in replication.
+ba09.43|R1|Evolution does not say that humans came from today's apes, but that both came from an older common ancestor.
+ba09.44|R1|Blue-green algae are prokaryotes in the kingdom Monera. Protists have a true nucleus.
+ba09.45|R1|Bowman's capsule is the cup at the start of each nephron. The pelvis collects urine from all of them.
+ba09.46|R1|Acetylcholine is a neurotransmitter. Insulin, ADH and TSH are hormones, and trypsin is an enzyme.
+ba09.47|R1|In angiosperms the ovary becomes a fruit around the seeds. In gymnosperms such as Pinus the seeds are naked.
+ba09.48|R2|Both have a porphyrin ring, with magnesium at the centre of chlorophyll and iron in haem.
+ba09.49|R1|Clostridium tetani, a bacterium, causes tetanus. Smallpox and polio are caused by viruses.
+ba09.50|A1|Cellular respiration takes place in the mitochondrion. The key says it was number 7 in the drawing, which our copy lacks.
+ba09.51|A1|Proteins are made on the ribosomes. The key says they were number 3 in the drawing, which our copy lacks.
+ba09.52|A1|The endoplasmic reticulum carries materials inside the cell. The key says it was number 4 in the drawing, which our copy lacks.
+ba09.53|A2|An organelle is a structure with its own work inside the cell. The key gives number 2, but without the drawing we cannot say which part that was.
+ba09.54|R1|Crabs and spiders are arthropods, a name that means jointed feet. A snail is a mollusc with one soft foot.
+ba09.55|A2|From warm to cold: tropical rain forest, grassland, taiga and tundra. Tundra is the coldest, so it must come last.
+ba09.56|R1|Haemoglobin takes up oxygen in the capillaries around the alveoli of the lungs.
+ba09.57|R2|In the Mesozoic era reptiles, above all the dinosaurs, ruled the land. Reptiles themselves had appeared earlier, in the Palaeozoic.
+ba09.58|A2|Evolution means a change in gene frequencies. If they stay the same, the population is not evolving.
+ba09.59|R1|Endocrine glands have no ducts and release hormones into the blood.
+ba09.60|R1|Maple is a flowering plant with broad leaves and fruits. The others are conifers.
+ba09.61|A1|Organs with the same basic structure but different work are homologous, and they point to a common ancestor.
+ba09.62|R1|In rising order: species, genus, family, order, class, phylum. The phylum is the largest here.
+ba09.63|R1|The fittest are those best suited to their surroundings. They need not be the largest or the strongest.
+ba09.64|A2|Such vestigial organs are left from ancestors that needed them. The ancestors of whales walked on land.
+ba09.65|R1|It is the tiny gap that a nerve message crosses, usually with the help of a chemical.
+ba09.66|R1|In a scientific name the genus comes first (Felis) and the species second (domesticus).
+ba09.67|R1|Most water leaves through the stomata by transpiration, so closing them saves water.
+ba09.68|R1|Thinking is a voluntary act of the brain. The others happen at once without thought.
+ba09.69|R1|A population is all the members of one species that live in one area at one time.
+ba09.70|A2|Between high and low tide a place is under water for some hours and dry for others. Its algae photosynthesise, and its living things stand drying and changes of temperature.
+ba09.71|R1|Moving against the gradient needs energy from ATP, so it is active transport. The other processes go with the gradient.
+ba09.72|R1|Smooth muscle lies in the walls of the gut, the bladder and the blood vessels. The biceps and triceps are skeletal muscles.
+ba09.74|R1|Bicarbonate from the pancreas is alkaline. It neutralises the acid that comes from the stomach into the duodenum.
+ba09.75|R1|Vitamin C is needed to make collagen. Without it the gums bleed, a disease called scurvy.
+ba09.76|C1|V = IR = 1.5 × 150 = 225 V.
+ba09.77|C1|I = V/R. X has twice the resistance of Y at the same voltage, so it gets half the current. Read “resistance of V” as “resistance of X”.
+ba09.78|C3|m = 9800/9.8 = 1000 kg and v = 40 km/h = 11.11 m/s. F = −mv²/2s = −(1000 × 123.5)/100 ≈ −1234.6 N.
+ba09.79|A2|The speed is constant, so K.E. is constant. The direction changes all the time, so the momentum, a vector, changes.
+ba09.80|R1|A simple magnifier has the object inside the focal length, and its image is virtual, erect and enlarged. The others throw real images on a screen or film.
+ba09.81|C1|V = IR₁ = 4 × 30 = 120 V. Only R₁ and its own current matter.
+ba09.82|C1|At the top the speed is zero, so t = v/g = 14.7/9.8 = 1.5 s.
+ba09.83|C2|Total distance = 40 + 80 + 360 = 480 m in 10 s, so the average is 48 m/s. The simple mean of the three speeds would be wrong.
+ba09.84|R1|T = 2π√(l/g). The mass does not appear in the formula.
+ba09.85|A1|The weight does not move, so the displacement is zero and the work is zero.
+ba09.86|C2|C = 10⁻⁶ μF = 10⁻¹² F. Q = CV = 10⁻¹² × 12,000 = 1.2 × 10⁻⁸ C.
+ba09.87|C2|Sound travels about 333 m/s in air (the 3330 printed is a slip). λ = 333/440 = 0.757 m, and a tube closed at one end needs λ/4 = 0.19 m.
+ba09.88|A2|a = −ω²x, so it is largest at the ends of the motion. There the block stops for a moment, and its speed is the least.
+ba09.89|R2|A star shines because mass changes into energy in fusion, E = mc². The lost mass gives the energy sent out.
+ba09.90|A2|If both move the same way with the same speed, the distance between them does not change and there is no shift.
+ba09.91|R1|A gamma ray has no charge and no mass number, so Z and A stay the same. The nucleus only loses energy.
+ba09.92|R1|τ = r × F. It is a vector at right angles to both the force and the lever arm.
+ba09.93|A1|Only transverse waves can be polarised. Sound is longitudinal; light and X-rays are transverse.
+ba09.94|R1|Light bends as it enters and leaves the glass, and the lens brings the rays to a focus.
+ba09.96|R2|Extrinsic means coming from outside. Inherent means being a natural part of the thing.
+ba09.98|A2|“Effect” is mostly a noun. The verb that means to influence is “affect”, so “was severely affected by”.
+ba09.99|A3|A bolt is a large roll in which fabric is sold, and a roll is the form in which film is sold.
+ba09.100|A2|A trowel is the tool that spreads cement, and a brush is the tool that spreads paint.
+ba09.95|A2|The work that speeds the body up gives it kinetic energy, and this energy shows as extra mass, Δm = K.E./c².

@@ -2996,5 +2996,181 @@
    "-",
    "The new temperature is lost in our copy, so the volume cannot be found. The way: V₂ = 450 × T₂/300 with T₂ in kelvin."
   ]
+ },
+ "sindh-2009": {
+  "7": [
+   "D",
+   "."
+  ],
+  "16": [
+   "D",
+   "."
+  ],
+  "53": [
+   "E",
+   "."
+  ],
+  "85": [
+   "C",
+   "."
+  ],
+  "89": [
+   "B",
+   "."
+  ],
+  "9": [
+   "-",
+   "The word is used in two ways. Fertilisation takes place in the fallopian tube, but some textbooks call the implanting of the embryo in the uterus conception. The key follows the second use."
+  ],
+  "11": [
+   "-",
+   "The joints between the small bones of the wrist and between the arches of the vertebrae are both gliding joints. The key names the vertebrae."
+  ],
+  "17": [
+   "-",
+   "The telencephalon is the cerebrum, so two options name the same part. The key gives telencephalon."
+  ],
+  "34": [
+   "-",
+   "Newlands (1864) and Mendeleev (1869) both arranged the elements by rising atomic mass, and Moseley by atomic number. The question does not say which quantity is meant. The key names Newlands."
+  ],
+  "91": [
+   "-",
+   "A nexus is a connection or a link between things. Two of the options are lost in our copy, and one of them held the answer."
+  ],
+  "100": [
+   "-",
+   "“Punjab is a fertile province” is common today, and older English in Pakistan writes “the Punjab”. Both forms can be found, so there are two right answers. The key leaves the first gap empty."
+  ]
+ },
+ "balochistan-2009": {
+  "13": [
+   "C",
+   "."
+  ],
+  "73": [
+   "-",
+   "The right ventricle and the pulmonary artery (I and III) carry blood poor in oxygen, and no option has this pair. The pulmonary vein brings blood rich in oxygen from the lungs."
+  ],
+  "97": [
+   "-",
+   "“About” is repeated after “second” but not after “first”, so the two parts do not match, and “his” may mean Charles or the father. Two underlined words can be marked. The answer given is “his”."
+  ]
+ },
+ "punjab-2009": {
+  "39": [
+   "B",
+   "."
+  ],
+  "82": [
+   "C",
+   "."
+  ],
+  "150": [
+   "C",
+   "."
+  ],
+  "151": [
+   "A",
+   "."
+  ],
+  "152": [
+   "D",
+   "."
+  ],
+  "169": [
+   "D",
+   "."
+  ],
+  "170": [
+   "A",
+   "."
+  ],
+  "174": [
+   "C",
+   "."
+  ],
+  "3": [
+   "-",
+   "The Stefan–Boltzmann constant is 5.67 × 10⁻⁸ W m⁻² K⁻⁴. The key names 5.67 × 10⁻⁵, which has the right figures but a wrong power of ten."
+  ],
+  "11": [
+   "-",
+   "From G = Fr²/m² the dimensions are [M⁻¹L³T⁻²]. The option in the key has T⁻¹, so none is exactly right."
+  ],
+  "67": [
+   "-",
+   "The vapours are kept at a very low pressure of about 10⁻⁶ to 10⁻⁷ torr. The first and the last option in our copy give the same value. The key names the first."
+  ],
+  "78": [
+   "-",
+   "Phenol decolourises bromine water with a white precipitate, and it turns violet with ferric chloride. An alcohol does neither, so both tests work. The key names bromine water."
+  ],
+  "81": [
+   "-",
+   "Acetic acid is used in making some plastics, and carbolic acid (phenol) in making Bakelite. The key names carbonic acid, which is not used for this."
+  ],
+  "91": [
+   "-",
+   "The textbook, like the key, says 27 amino acid units for each turn. By measurement an alpha helix has 3.6 amino acid units in a turn, and this value is not among the options."
+  ],
+  "100": [
+   "-",
+   "The figures given are those for finding the molarity: 36 × 1.19 × 10/36.5 = 11.73 mol/dm³. The key gives 36.5 g/mol, which is the molar mass of HCl itself, and a solution has no molar mass."
+  ],
+  "109": [
+   "-",
+   "Calcium, strontium and barium combine with hydrogen when heated, and magnesium needs high pressure too. The key names high pressure, but the question does not say which metal is meant."
+  ],
+  "200": [
+   "-",
+   "The malaria parasite belongs to the Apicomplexa (sporozoans). None of the options is a group of protozoa, and Aschelminthes, the key, are roundworms."
+  ],
+  "202": [
+   "-",
+   "Starch decays most easily, and chitin and lignin resist decay strongly. The key names chitin, which would answer “more resistant”, so a word in the question is probably wrong."
+  ],
+  "219": [
+   "-",
+   "Antibodies are globular proteins. The word printed is “antibiotics”, and these are not proteins as a class. The key fits antibodies only."
+  ]
+ },
+ "kp-2009": {
+  "21": [
+   "-",
+   "The speed is v = √(GM/r), where r is measured from the centre of the earth. The options cannot be read in our copy, which also runs question 22 into them."
+  ],
+  "30": [
+   "-",
+   "The range is R = (v²/g) sin 2θ, which is the same as (2v²/g) sin θ cos θ. As printed in our copy, no option is right; the last one has 2g in place of g."
+  ],
+  "56": [
+   "-",
+   "Old white blood cells die in the tissues and in the blood, and macrophages of the spleen, liver and other organs remove them. The options do not say this clearly. The answer given is “inside various cells of body”."
+  ],
+  "60": [
+   "-",
+   "“Any magazine he can lay his hands on” and “every magazine he can lay his hands on” are both good English. The answer given is “every”."
+  ],
+  "90": [
+   "-",
+   "The underline is lost in our copy, so we cannot tell which word is asked about. “They” is a pronoun, and “had” is the main verb here."
+  ],
+  "122": [
+   "-",
+   "The sign of the ion is lost. H⁻ and helium both have two electrons, but H⁺ has none, and then nothing is equal. The answer given takes it as H⁺."
+  ],
+  "129": [
+   "-",
+   "Fishes breathe with gills and have no alveoli. The lungs of birds have fine open tubes (parabronchi) and no alveoli either, so two options are right. The answer given is fishes."
+  ],
+  "141": [
+   "-",
+   "100 eV = 100 × 1.6 × 10⁻¹⁹ = 1.6 × 10⁻¹⁷ J. Two options give the same energy in different units. The answer given is 100 electron volt."
+  ],
+  "170": [
+   "-",
+   "Eight outer electrons, ns²np⁶, are found in the noble gases, group VIII (0). This is not among the options."
+  ]
  }
 }

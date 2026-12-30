@@ -1,0 +1,158 @@
+kp09.1|R2|Of the four, cosmic rays carry the most energy and so have the shortest wavelength.
+kp09.2|R1|RX + Mg → RMgX, in dry ether.
+kp09.3|R1|Steroids are lipids. Hooves are made of keratin, a protein.
+kp09.4|A1|The frequency is fixed by the source. Speed and wavelength both change when light enters another medium.
+kp09.5|A2|Chlorine pulls electrons away and makes it easier to lose H⁺. Two chlorines do this more than one.
+kp09.6|R1|The virus joins the CD4 receptor of helper T-cells. These cells are a kind of lymphocyte, and T-cell is the more exact answer.
+kp09.7|R1|n = speed in vacuum/speed in the medium = c/v, so it is always more than 1.
+kp09.8|A2|Alcohol molecules are held by hydrogen bonds, which the others do not have.
+kp09.9|R1|Sunken stomata lie in pits where the air stays moist, so plants of dry places lose less water.
+kp09.10|A2|“It is useless” and “it is no use” are followed by the -ing form.
+kp09.11|C1|Energy = qV = 2 × 1.6 × 10⁻¹⁹ × 3 = 9.6 × 10⁻¹⁹ J.
+kp09.12|R1|The carbon of C=O makes three sigma bonds and one pi bond, so it is sp².
+kp09.13|R1|Monotremes such as the duck-billed platypus lay eggs like reptiles and feed their young on milk like mammals.
+kp09.14|A2|For a Carnot engine Q₁/Q₂ = T₁/T₂. So the ratio of the heats defines a scale of temperature.
+kp09.15|C1|Rate = k[A], so k = (mol dm⁻³ s⁻¹)/(mol dm⁻³) = s⁻¹.
+kp09.16|R1|Spiders and scorpions breathe with book lungs, whose thin leaves look like the pages of a book.
+kp09.17|C1|The speed rises by 5 km/h in each second, so the acceleration is 5 km per hour per second.
+kp09.18|R1|An unpaired electron acts like a tiny magnet, and in pairs the effects cancel.
+kp09.19|R2|Protozoa have one cell. Tissues are found in the metazoa, while sponges (parazoa) have no true tissues.
+kp09.20|A2|Invaluable means so valuable that no price can be fixed. “Highly expensive” is the nearest here, and “worthless” is a trap.
+kp09.23|R1|FAD, flavin adenine dinucleotide, has two nucleotides. AMP, ADP and ATP have one each.
+kp09.24|R1|A vector divided by its own length has length 1 and keeps its direction.
+kp09.25|A1|Fluorine is the smallest halogen, so its bond with carbon is the shortest.
+kp09.26|R1|The two subunits join when the concentration of Mg²⁺ is high and separate when it is low.
+kp09.28|R1|K depends only on temperature. Changes in concentration or pressure do not alter it.
+kp09.29|A2|The middle lamella is made first and lies outside, then the primary wall, and the secondary wall comes last on the inside.
+kp09.31|R2|The SO₃H group pulls electrons out of the ring. Alkyl and NH₂ groups give electrons and activate it.
+kp09.32|R1|One strand runs from 5′ to 3′ and the other from 3′ to 5′.
+kp09.33|R1|Heat frees more electrons and holes, so the resistance falls.
+kp09.34|R1|They stand on the border between metals and non-metals and show properties of both.
+kp09.36|A1|A constant velocity means no acceleration, so the net force is zero. The air pushes up with 800 N, equal to his weight.
+kp09.37|R1|Benzene is the parent of all the aromatic compounds.
+kp09.38|R2|Bacteria in the large intestine break down urea and leftover proteins and release ammonia.
+kp09.39|A2|Third conditional: if + had + third form, then would have + third form. The verb is “have a celebration”, so “would have had”.
+kp09.40|A1|“Tell someone not to do something”, so “not to let”.
+kp09.41|A2|The drag depends on speed and viscosity, and the weight on the density of the body. Together they fix the acceleration.
+kp09.42|C1|Na⁺ has 11 − 1 = 10 electrons, and F⁻ has 9 + 1 = 10.
+kp09.44|C1|A + B = 45 and A − B = 5, so A = 25 N and B = 20 N.
+kp09.45|R1|At constant pressure the heat equals ΔH. At constant volume it equals ΔE.
+kp09.46|R1|τ = r × F, and a cross product is at right angles to both vectors.
+kp09.47|R2|Dolly's nucleus came from an udder cell of one sheep. The egg cell had lost its own nucleus, and a third sheep carried her.
+kp09.48|R1|2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂. The product is sodium ethoxide.
+kp09.49|R2|The diploid numbers are pea 14, onion 16 and tobacco 48.
+kp09.50|A2|The rain came before he got up, so the earlier action takes the past perfect.
+kp09.51|C2|R² = 2A² + 2A² cos θ. For R = A, cos θ = −½, so θ = 120°.
+kp09.52|R1|Aluminium takes oxygen from iron oxide and gives out so much heat that the iron melts. It is used to join rails.
+kp09.53|A2|Cleavage is the quick series of mitotic divisions of the zygote. The cells become smaller because they do not grow in between.
+kp09.54|A1|When the drag of the air equals the weight, the drop falls at a steady speed.
+kp09.55|R1|A volumetric flask has a mark for one exact volume.
+kp09.57|A2|The unknown emf is balanced against the potential drop on a wire, until no current flows. This is the loop rule, Kirchhoff's second law.
+kp09.58|R1|Hund's rule: electrons go singly into orbitals of equal energy before they pair. So the three 2p electrons of nitrogen are unpaired.
+kp09.61|C2|ρ = m/V and V goes as d³. The errors add up: 1% + 3 × 3% = 10%.
+kp09.62|A2|In diamond every electron is held in a strong bond, so it reacts least.
+kp09.63|R2|Each HIV particle carries about 50 molecules of the enzyme, by the figure given in textbooks.
+kp09.64|A2|If A·B = 0, both lengths are √(A² + B²). So the vectors are at right angles.
+kp09.65|A2|Light gases pass through a porous wall faster than heavy ones, so they can be separated. Fractional distillation works for gases only after they are made liquid.
+kp09.66|R1|Collagen is a protein of skin, tendons and bones.
+kp09.67|A1|Fringe width = λL/d, and orange light has a longer wavelength than green.
+kp09.68|A2|Oxides of non-metals are acidic. P₄O₁₀ gives phosphoric acid, while SiO₂ is only weakly acidic.
+kp09.69|R2|The liver makes roughly 600 to 1000 ml of bile in a day.
+kp09.70|A2|In an indirect question the subject comes before the verb. “Belong” is not used in the continuous.
+kp09.71|A2|Momentum = √(2mE). With equal E the ratio is √m₁ : √m₂.
+kp09.72|A2|Against zinc the hydrogen electrode is the cathode, and against copper it is the anode.
+kp09.73|R1|Daphnia, the water flea, is a small crustacean of ponds.
+kp09.74|A3|K.E. = hf − φ. With 2f it is 2hf − φ, which is 2(hf − φ) + φ, more than twice the first value.
+kp09.75|A2|A high reduction potential means the substance holds its electrons strongly, so it is hard to oxidise.
+kp09.76|R1|Genetic drift is change by chance, and it matters most in small populations. Gene flow is by movement of individuals.
+kp09.77|R1|Zeros between non-zero digits count, and so do zeros at the end after the point.
+kp09.79|R1|The bird spreads oil from the preen gland near its tail over its feathers.
+kp09.80|A2|“Made up of” is used for a whole that has several parts. “Made of” is used for a material.
+kp09.81|C2|Lines = n(n − 1)/2 = 4 × 3/2 = 6.
+kp09.82|R1|The equation gives the most that can form, the theoretical yield. The actual yield is found by experiment and is less.
+kp09.83|R1|A fish has a single circulation. Its heart gets blood without oxygen and sends it to the gills.
+kp09.84|A2|The satellite and the object fall together. Gravity still acts, and it is what keeps them in orbit.
+kp09.85|R1|A substance moves from one liquid into another in which it dissolves better. The other three are not ways to separate.
+kp09.86|R1|Prokaryotes have 70S ribosomes (50S + 30S), and the cytoplasm of eukaryotes has 80S.
+kp09.87|A1|p = √(2mE). For the same energy, the larger mass has the larger momentum.
+kp09.88|R2|The fibres of paper hold water, which is the stationary phase. The solvent that moves over it is the mobile phase.
+kp09.89|R2|Chlorophyll b is C₅₅H₇₀O₆N₄Mg. The first option is the nearest, with N₉ printed for N₄ in our copy.
+kp09.91|A1|An open pipe has an antinode at each end, so its length is half a wavelength.
+kp09.92|C2|For n = 3 the largest l is 2, and m runs from −2 to +2.
+kp09.93|R1|The larva of a sponge swims, and the adult stays fixed.
+kp09.94|R1|It goes round once in 24 hours with the Earth, so it stays above one place.
+kp09.95|R1|Oxygen gives both electrons of the bond to H⁺, which has none.
+kp09.96|R2|Primers are short pieces of about 20 bases.
+kp09.97|A2|At the centre the air film has no thickness, but one of the two reflected waves is turned by half a wavelength. So they cancel.
+kp09.98|A1|Then the molecules are close and slow, and their attraction and volume can no longer be ignored.
+kp09.99|R1|The bicuspid or mitral valve is on the left. The tricuspid valve is on the right.
+kp09.100|R1|“Wait until” a time. “Unless” means “if not”.
+kp09.101|A1|E = V/d gives V/m, and E = F/q gives N/C. Since a volt is J/C, J/(C m) is the same unit.
+kp09.102|R1|Atoms give, take or share electrons. The nucleus does not change.
+kp09.103|R1|An apothecium is open like a cup, a perithecium is shaped like a flask, and a cleistothecium is closed.
+kp09.104|R1|Only a transverse wave has vibrations at right angles to its motion that can be limited to one plane.
+kp09.105|R1|The molecules use their own kinetic energy to pull away from each other, so the gas cools.
+kp09.106|R1|By the textbook count NADH₂ gives 3 ATP and FADH₂ gives 2. Newer measurements give about 2.5 and 1.5.
+kp09.107|R1|This is Rayleigh's limit for a round lens: α_min = 1.22λ/D.
+kp09.108|R1|CO₂ + H₂O ⇌ H₂CO₃, which gives fizzy drinks their slightly sour taste.
+kp09.109|A2|The question is loosely worded. Myoglobin is like one unit of haemoglobin, a single coiled chain with one haem.
+kp09.110|R2|To forgo a thing is to give it up or do without it. “Forego” means to go before.
+kp09.111|C2|The unit of h is J s = kg m² s⁻¹, the same as that of mvr, angular momentum.
+kp09.112|R1|Soap lowers the surface tension, so water can wet the cloth and lift the grease.
+kp09.113|R1|A chromosome has DNA and histone proteins, and the DNA carries the genes.
+kp09.114|C1|λ = v/f = 330/330 = 1 m.
+kp09.115|R1|Many small monomers join to make one very large molecule.
+kp09.116|C2|XʰY × XᴴXʰ gives a normal son, an affected son, a carrier daughter and an affected daughter. Two in four is 50%.
+kp09.117|R2|PV = (2/3) × total kinetic energy of the molecules.
+kp09.118|R1|e = 1.6022 × 10⁻¹⁹ C. The figure 1.7588 × 10¹¹ C/kg is e/m of the electron.
+kp09.120|R1|The proverb means that a foolish person soon loses or spends his money.
+kp09.121|C2|v = 2πfA = 2 × 3.14 × 2.5 × 0.02 = 0.314 m/s.
+kp09.123|R1|The male gametophyte of a flowering plant is the germinated pollen grain with its tube.
+kp09.124|A1|In a head-on elastic collision of equal masses the two exchange their velocities, so the first one stops.
+kp09.125|A2|Both have three atoms in a straight line. SnCl₂ and NO₂ are bent, and C₂H₂ is linear but has four atoms.
+kp09.126|R2|Club-mosses are Lycopsida, which are vascular plants, in spite of their name.
+kp09.127|R1|The saw-tooth voltage on the X-plates moves the spot across the screen, and the signal goes to the Y-plates.
+kp09.128|R1|They are 3s, 3p and 3d. The number of subshells equals n.
+kp09.130|A1|First conditional: if + present, then will.
+kp09.131|C1|Q = It. One ampere-hour is 1 A × 3600 s = 3600 C.
+kp09.132|R1|Urea is an organic compound. Carbonates, carbides and cyanides are counted as inorganic, though they have carbon.
+kp09.133|R2|Sharks keep urea in their blood, so it is about as concentrated as sea water.
+kp09.134|C2|F = BIL = 0.5 × 2 × 100 = 100 N, and 1 N = 10⁵ dynes. So F = 10⁷ dynes.
+kp09.135|A2|By molecular orbital theory O₂ has two unpaired electrons in its antibonding π* orbitals.
+kp09.137|R1|Any charge has an electric field, and a moving charge has a magnetic field too.
+kp09.138|A2|More oxygen atoms pull more electrons away from the O–H bond, so HClO₄ gives up H⁺ most easily.
+kp09.139|R1|The opossum is a marsupial, and marsupials are the Metatheria.
+kp09.140|R1|“Come to one's senses” means to become conscious or sensible again.
+kp09.142|A2|TiCl₄ with triethylaluminium is the Ziegler–Natta catalyst for making polyethylene, which is not listed.
+kp09.143|R1|Poaceae, also called Gramineae, is the grass family.
+kp09.144|R1|L = μ₀N²A/l, so all three matter.
+kp09.145|R1|Crystal habit is the outer shape, and the lattice is the pattern of particles inside.
+kp09.146|R1|It is growth toward a chemical. The word chemotactic is used when a whole cell moves.
+kp09.147|A1|The positive half of the cycle cancels the negative half. This is why the rms value is used.
+kp09.148|A1|Each carbon of ethyne makes two sigma bonds, so it is sp.
+kp09.149|R1|An enzyme lowers the activation energy.
+kp09.150|R1|We get off a bus or a train, and get out of a car.
+kp09.151|A2|A voltmeter is joined in parallel. With a high resistance it takes almost no current and does not disturb the circuit.
+kp09.152|R1|SO₂ becomes sulphuric acid in moist air and falls with the rain.
+kp09.153|R2|The textbook says that crocodiles have a muscular structure that works like a diaphragm.
+kp09.154|A1|T = 2π√(l/g), so four times the length gives twice the period. The mass has no effect.
+kp09.155|A2|The OH can move, the chain can branch, and ethers such as C₂H₅–O–C₃H₇ have the same formula, C₅H₁₂O.
+kp09.156|R1|The body of an earthworm is divided into many like segments, inside and outside.
+kp09.158|A2|Sodium nitrate gives only oxygen and sodium nitrite. The other three give brown NO₂; lithium behaves like group II.
+kp09.160|C1|N_p = N_s × V_p/V_s = 6000 × 12/18,000 = 4.
+kp09.161|R1|Shotgun pellets are made mostly of lead, which is a slow poison.
+kp09.162|R2|Alternaria solani causes early blight, and Phytophthora infestans causes late blight.
+kp09.163|A2|In a pure capacitor current and voltage are 90° apart. The energy stored in one quarter of the cycle is given back in the next.
+kp09.164|R1|The group is –COOH, called carboxyl.
+kp09.165|R1|Adenine and guanine are purines with two rings. The pyrimidines have one.
+kp09.166|R1|It lists the output for every possible set of inputs.
+kp09.167|A1|A powder has much more surface than a lump, and the reaction takes place on the surface.
+kp09.168|R2|Psilopsida had no true roots or leaves. Lycopsida were the first to have both, with small leaves called microphylls.
+kp09.169|A1|“Memory” is singular and mentioned for the first time, so it takes “a”.
+kp09.171|R1|Rennin curdles milk. Renin, with one n in the middle, is an enzyme of the kidney.
+kp09.172|C2|λ = h/mv = 6.63 × 10⁻³⁴/(10⁻³ × 10³) = 6.63 × 10⁻³⁴ m, with v read as 10³ m/s.
+kp09.173|R1|Anhydrous calcium chloride takes up water strongly. The salts that already hold water cannot dry much.
+kp09.174|R1|They are the stinging cells of Hydra, jellyfish and their relatives.
+kp09.175|R1|In a magnetic field its atoms become weak magnets that oppose the field, so both poles push it away.
+kp09.176|R2|Rock phosphate treated with sulphuric acid gives calcium dihydrogen phosphate, which dissolves in water.
+kp09.177|R1|These membranes made it possible to lay eggs on dry land. Read “extract” as “extra” and “chorine” as “chorion”.

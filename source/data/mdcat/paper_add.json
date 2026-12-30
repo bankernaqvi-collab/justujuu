@@ -901,5 +901,22 @@
    "",
    ""
   ]
+ ],
+ "balochistan-2009": [
+  [
+   "Physics",
+   95,
+   "The mass of an object increases as its speed increases. This increase in mass comes from:",
+   [
+    "Nuclear binding energy",
+    "Electron energy in the ground state",
+    "Potential energy being converted into mass by E = mc²",
+    "Kinetic energy being converted into mass by E = mc²",
+    "The lower pressure on the mass"
+   ],
+   3,
+   "",
+   ""
+  ]
  ]
 }

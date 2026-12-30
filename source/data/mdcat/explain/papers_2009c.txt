@@ -1,0 +1,202 @@
+pu09.1|C1|Gain = −R₂/R₁ = −100/10 = −10. The minus sign shows that the output is inverted.
+pu09.2|A2|NAND gives 0 only when both inputs are 1. With 1 and 0, the AND, NOR and XNOR gates all give 0.
+pu09.4|R1|The energy of the photon, hf, pays the work function φ first, and the rest is the kinetic energy of the electron: hf − φ = ½mv².
+pu09.5|C1|h/m₀c = 6.63 × 10⁻³⁴/(9.11 × 10⁻³¹ × 3 × 10⁸) = 2.43 × 10⁻¹² m, the Compton wavelength.
+pu09.6|C2|m = 5.0 mg = 5.0 × 10⁻⁶ kg. λ = h/mv = 6.63 × 10⁻³⁴/(4.0 × 10⁻⁵) = 1.66 × 10⁻²⁹ m.
+pu09.7|R1|Laser light is intense, has one colour, and all its waves are in step.
+pu09.8|A2|Where more X-rays reach the film it becomes darker, so a crack shows as a dark area.
+pu09.9|A2|A gamma ray takes away only energy. The excited nucleus (marked with a star) keeps its A and Z and falls to its ground state.
+pu09.10|R1|At low energy the photoelectric effect is the main one, at middle energy the Compton effect, and at high energy pair production. Read “dormant” as “dominant”.
+pu09.12|R1|Ultraviolet rays harm crops, skin and eyes, and also kill microorganisms.
+pu09.13|C1|The length is √(4 + 16) = √20 = 2√5. Dividing 2i − 4j by it gives (i − 2j)/√5.
+pu09.14|C1|Fx = 8 cos 30° = 4√3 N and Fy = 8 sin 30° = 4 N.
+pu09.15|R1|The loudness rises and falls as the waves go in and out of step. The number of beats a second equals the difference of the frequencies.
+pu09.16|R1|The light of a star that moves away is shifted toward red, and the size of the shift gives its speed.
+pu09.17|A1|Fringe spacing = λL/d, so it doubles when L is doubled.
+pu09.18|C2|λ = 2l/m = 2 × 0.233 × 10⁻³/792 = 5.88 × 10⁻⁷ m = 588 nm.
+pu09.19|C2|The eight-sided mirror turns 1/8 of a turn while light travels the distance 2d. The time is 1/(8f), so c = 2d × 8f = 16fd.
+pu09.20|R1|Parts of the signal take different paths or speeds, so the pulse spreads as it travels.
+pu09.21|R1|Pascal's law: pressure put on an enclosed liquid is passed on equally in all directions.
+pu09.22|R1|R = 8.314 J mol⁻¹ K⁻¹. The figure 1.38 × 10⁻²³ J K⁻¹ is Boltzmann's constant.
+pu09.23|A1|In an adiabatic process Q = 0, so 0 = ΔU + W and W = −ΔU.
+pu09.24|R1|Every natural process is irreversible, and it adds to the total entropy.
+pu09.25|R1|Potential difference is the work done per unit positive charge, ΔV = W/q.
+pu09.26|A2|At terminal speed the weight equals the drag: (4/3)πr³ρg = 6πηrv. So r² = 9ηv/2ρg.
+pu09.27|C1|i and k are at 90°, and cos 90° = 0.
+pu09.28|A1|τ = Iα. With a uniform angular velocity α = 0, so the torque is zero.
+pu09.29|R1|All electromagnetic waves travel at 3 × 10⁸ m/s in vacuum.
+pu09.30|C2|a = (1500 − 2000)/50 = −10 m s⁻². The minus sign shows that it slows down. The options give only the size, with a wrong unit.
+pu09.31|A1|v = v₀ + at is a straight line, and its slope is the constant acceleration.
+pu09.32|A2|The heavy body goes on almost unchanged, and the light one moves off with about twice its speed.
+pu09.33|C1|Work = change in K.E. = 130 − 65 = 65 J.
+pu09.34|R1|A maglev train floats on magnetic force, and its speed can be about 500 km/h.
+pu09.35|C1|β = I_C/I_B = 10 mA/0.05 mA = 200.
+pu09.36|R1|The inverting input turns the signal upside down, which is a phase shift of 180°.
+pu09.37|R1|This is the solar constant, about 1.4 kW on each square metre.
+pu09.38|C1|v = rω = 2 × 8 = 16 m/s.
+pu09.39|A1|τ = Iα, and for a particle I = mr², so τ = mr²α.
+pu09.40|A1|T = 2π√(m/k). Four times the mass gives √4 = 2 times the period.
+pu09.41|C2|The energies always add up to 480 J. With a mass of 6 kg (the g is a slip) and B 3 m above the ground, as the figure marked it, P.E. = 6 × 10 × 3 = 180 J and K.E. = 300 J.
+pu09.42|A2|At terminal velocity 6πηrv = (4/3)πr³ρg, which gives v = 2gr²ρ/9η.
+pu09.43|A1|The speed of the liquid leaving a hole is that of a body falling through the height h₁ − h₂.
+pu09.45|C2|f = c/λ = 3 × 10⁸/0.12 = 2.5 × 10⁹ Hz. So the number 2450 is in MHz, and the unit in the options is a slip.
+pu09.46|R1|v = fλ, and since f = 1/T it is also λ/T.
+pu09.47|C1|Energy = qV = 2 × 1.6 × 10⁻¹⁹ × 3 = 9.6 × 10⁻¹⁹ J.
+pu09.48|A1|The current heats the wire, its resistance rises, and the graph bends away from the straight line.
+pu09.49|R1|α = (R_t − R₀)/(R₀t). It is the change in resistance per ohm for each kelvin.
+pu09.50|R1|The chemical reactions in the cell do work on the charges.
+pu09.51|R1|F = q(v × B). F = I(L × B) is the force on a wire that carries a current.
+pu09.52|R1|μ₀ = 4π × 10⁻⁷ Wb A⁻¹ m⁻¹.
+pu09.53|C2|Shunt = I_gR_g/(I − I_g) = 2 × 20/(10 − 2) = 5 Ω.
+pu09.54|A1|A low resistance in parallel takes most of the current, so only a small part passes through the galvanometer.
+pu09.55|A2|F = qvB sin θ. The charge moves along the field, so sin 0° = 0.
+pu09.56|A2|The flux changes only while the current in the primary is growing. When it is steady, nothing is induced, and the needle goes back to zero.
+pu09.57|R1|Thin insulated sheets in the core stop eddy currents. A core with a small hysteresis loop also helps, and not a large one.
+pu09.58|R2|The voltage of the inductor is IωL and of the resistor IR, at 90° to each other. So tan θ = ωL/R.
+pu09.59|A2|f = 1/(2π√(LC)). A radio is tuned by changing the value of its variable capacitor.
+pu09.60|R1|A trivalent atom such as boron has one electron too few, which makes a hole.
+pu09.61|A2|Neutralisation gives out about 57 kJ for each mole of water. The others break a bond or remove an electron, so they need energy.
+pu09.62|R2|Water also takes part, but there is so much of it that its concentration hardly changes. So the reaction behaves like first order.
+pu09.63|R1|Kc is the product of the concentrations on the right divided by that on the left: [H⁺][OH⁻]/[H₂O].
+pu09.65|R2|Haemoglobin has about 10,000 atoms and a molecular mass of about 68,000.
+pu09.66|R1|The limiting reactant is used up first, and the reaction stops there.
+pu09.68|R1|Benzoic acid changes from solid straight to vapour on heating, and its impurities stay behind.
+pu09.69|R1|It separates the parts of a mixture so that each can be identified, which is qualitative analysis.
+pu09.70|A1|Oxygen passes from the air of the lungs, where its partial pressure is higher, into the blood, where it is lower. Partial pressures belong to Dalton's law.
+pu09.71|R1|Acrylonitrile is CH₂=CH–CN. Our copy prints CH₃ at the start, which cannot be right with a double bond.
+pu09.72|R1|H₂SO₄ takes OH away from HNO₃ and leaves the nitronium ion, NO₂⁺.
+pu09.73|A2|In ethene the pi electrons are easy to reach. In ethyne they are held closer to the carbons, and benzene is made stable by delocalisation.
+pu09.75|A1|Water gives its H to the alkyl group of a Grignard reagent, so C₄H₉MgI gives C₄H₁₀.
+pu09.77|R2|The OH group directs new groups to the ortho and para positions.
+pu09.79|R2|Palladium(II) chloride is the catalyst. Cupric chloride helps it by turning the palladium formed back into its active form.
+pu09.80|R2|A ketone is oxidised only by strong agents, and the C–C bond next to C=O breaks. Acetone gives acetic acid (2 C) and formic acid (1 C).
+pu09.82|A1|Tollens' reagent oxidises aldehydes and gives a silver mirror. Acetaldehyde is the only aldehyde here; two of the others are ketones.
+pu09.83|R1|Haem, for example, is the prosthetic group of haemoglobin.
+pu09.84|R2|Plants need boron, zinc, copper and similar elements only in traces, 6 to 200 g for an acre.
+pu09.85|R2|The textbook names tobacco, coffee, potato and corn as crops that need potassium most.
+pu09.86|R1|NO₂ is a brown gas, and it gives the smog its colour.
+pu09.87|R2|Incineration burns waste at high temperature and cuts its volume by about two thirds. Read “incarnation … water” as “incineration … waste”.
+pu09.88|R1|The sun and the stars are plasma, so nearly all the visible matter of the universe is in this state.
+pu09.89|R2|The textbook gives 10⁻⁵ K. Later experiments have gone even lower, but never to zero.
+pu09.90|R1|Metal atoms give their outer electrons to a common “gas” that holds the positive ions together.
+pu09.92|R1|The two charges are equal in size (1.6 × 10⁻¹⁹ C) and opposite in sign.
+pu09.93|A2|A shorter wavelength bends more, so violet bends more than red. Frequency and energy change along with it, but the textbooks speak of the wavelength.
+pu09.94|R1|Zeeman effect is the splitting in a magnetic field, and Stark effect in an electric field.
+pu09.95|A1|A bond needs a fall in energy. When repulsion is stronger than attraction, the energy rises and the atoms move apart.
+pu09.96|R1|Both atoms pull the shared pair equally, as in H₂ and Cl₂.
+pu09.97|R1|Electron pairs around the central atom stay as far apart as they can, and this gives the shape.
+pu09.98|A1|Splitting water needs energy. Burning carbon and making ammonia both give out heat.
+pu09.99|A2|KCl adds K⁺, an ion already in the solution. The equilibrium moves toward solid KClO₃: the common ion effect.
+pu09.101|A2|A larger cation has a weaker pull on water molecules, so less heat is given out.
+pu09.102|R1|An oxidising agent takes electrons, that is, it is itself reduced. So its reduction potential is high.
+pu09.103|R1|The voltage between the two electrodes is called the cell potential, or emf.
+pu09.104|R2|In this cell cadmium is the anode and NiO₂ is the cathode, with KOH as the electrolyte.
+pu09.105|R1|Invertase splits sucrose into glucose and fructose. Zymase then turns glucose into alcohol.
+pu09.106|R1|Group II-B has zinc, cadmium and mercury.
+pu09.107|R1|A hydrogen atom has one electron. Without it only the nucleus, H⁺, is left.
+pu09.108|R1|The shell of an egg is mostly calcium carbonate.
+pu09.110|R2|Lithium reacts directly with carbon to give Li₂C₂. In this it differs from the rest of its group.
+pu09.111|R2|The textbook describes asbestos as hydrated calcium magnesium silicate, CaMg₃(SiO₃)₄.
+pu09.112|R2|A suboxide has less oxygen than normal. Pb₂O has two lead atoms for one oxygen.
+pu09.113|A2|Phosphorus is +3 in H₃PO₃ and −3 in PH₃, so it is reduced.
+pu09.114|R2|The textbook gives xenon for bactericidal lamps, along with electronic flash guns.
+pu09.115|A2|Zinc is more active than iron, so it protects the iron even where the coating is scratched. Tin protects only while it is unbroken.
+pu09.116|R1|An electron jumps between d orbitals and takes in some visible light, and we see the colours that are left.
+pu09.117|R1|A chloride heated with K₂Cr₂O₇ and concentrated H₂SO₄ gives red vapours of chromyl chloride, CrO₂Cl₂.
+pu09.118|R1|Two sp orbitals point in opposite directions, at 180°.
+pu09.119|A2|Each carbon of the double bond must carry two different groups, and in 1-bromo-2-chloropropene both do. Our copy prints “propane”, which has no double bond.
+pu09.120|A1|The ethyl group takes H from water: C₂H₅MgBr + H₂O → C₂H₆ + Mg(OH)Br.
+pu09.121|R1|The usual phrase is “to make a detour”, which means to go by a longer way.
+pu09.122|A2|The key is “founded”. In plain modern English we would say that he built the mosque.
+pu09.123|R1|“Accused” goes with “of”. We say “charged with” and “blamed for”.
+pu09.124|A2|“Hit on” (or “hit upon”) means to think of something suddenly.
+pu09.125|A3|He is one of the boys himself, so it must be “better than all the other boys”. “Various field” should also be “various fields”.
+pu09.126|A2|The noun is needed: “providence”, the care of God. “Provident” is an adjective that means careful about the future.
+pu09.127|A1|“Round the world” is enough, and “through” is extra.
+pu09.128|A1|We use “for” with a length of time (for five years) and “since” with a starting point (since 2004).
+pu09.129|A1|“Reach” takes no preposition: he reached Lahore.
+pu09.130|A2|A crowd disperses. “Disintegrate” is for a thing that breaks into pieces.
+pu09.132|A2|“As” joins clauses. “Like” should come before a noun, not before “she said”.
+pu09.134|A1|After “as soon as” we use the present tense for the future.
+pu09.135|A2|In the first two sentences the ladder seems to be reaching for the book. The last one says clearly who was reaching.
+pu09.136|A2|The main verbs are in the past, so “set” (past of set) fits. “Has set” and “would set” do not.
+pu09.137|A3|The other three mix “would” with a present tense. The best English is “if he were in my position”, and the plural is “salesmen”.
+pu09.138|A3|The key takes “over”, as in “grieve over”. “Washed away” should be “wasted away”.
+pu09.139|A2|“Feel” is a linking verb here and takes an adjective: they felt bad. “Feel badly” means to have a poor sense of touch.
+pu09.140|A2|We say “fell to the earth”, and to “fell” a man is to knock him down. Read “bow” as “blow”.
+pu09.141|R1|Aghast means filled with horror or shock.
+pu09.142|R2|Invidious means unpleasant because it is unfair and likely to cause anger or envy.
+pu09.143|R1|An impromptu speech is given without preparation.
+pu09.144|R1|A person of discernment can judge well what is good or true.
+pu09.145|R2|From Greek “neo”, new, and “logos”, word.
+pu09.146|R1|A furtive look is a quick, secret one.
+pu09.147|R1|The bourgeoisie is the middle class.
+pu09.148|R1|A cow ruminates when it chews again. For a person it means to think about something for a long time.
+pu09.149|R1|To embellish is to make more beautiful by adding ornaments.
+pu09.150|R2|A parable is a short story that teaches a moral lesson, so “allegory” is the nearest. The key names “suitable”, which has no link with it.
+pu09.151|A2|G pairs with C, C with G, T with A, and A with U in RNA: CGAUACC. The option in the key has T, which RNA does not have.
+pu09.152|A2|At rest the inside is negative. In the active state sodium ions rush in, so the inside becomes positive and the outside negative. The key names the picture of the resting state.
+pu09.153|R2|T-lymphocytes attack the foreign cells of a graft directly. This is cell-mediated immunity.
+pu09.154|R1|The SA node is the pacemaker in the wall of the right atrium, and both atria contract at its signal.
+pu09.155|R1|The pelvis is the hollow part of the kidney that leads into the ureter.
+pu09.156|R2|The textbook names the ascending limb of the loop of Henle. Later work places most of the action in the distal and collecting tubules.
+pu09.157|R1|Shock waves from outside break the stone into small bits that pass out with urine.
+pu09.158|R2|The textbook lists microcephaly as a genetic defect. Infections such as Zika can also cause it.
+pu09.159|R1|The hip and the shoulder are ball and socket joints. A hinge joint moves in one plane only.
+pu09.160|R1|Calcium phosphate makes the bone hard, and collagen keeps it from being brittle.
+pu09.161|R2|Acetylcholine is the chief transmitter at synapses outside the brain and spinal cord, as between nerve and muscle.
+pu09.162|R2|One hormone of the hypothalamus, GnRH, makes the pituitary release both FSH and LH.
+pu09.163|R1|Without pregnancy the corpus luteum breaks down, progesterone falls, and menstruation begins.
+pu09.164|R1|The bacteria reach the eyes of the baby in the birth canal.
+pu09.165|R2|Hensen's node lies at the front end of the primitive streak in the chick embryo.
+pu09.166|R2|The textbook says that red light favours elongation of cells and blue light favours cell division.
+pu09.167|R1|A molecule of water is removed for each bond that is made, so it is dehydration synthesis.
+pu09.168|R1|Ligase joins the pieces. Helicase opens the strands, and primase lays the primers.
+pu09.169|A2|The missing enzyme is phenylalanine hydroxylase, which changes phenylalanine into tyrosine. It is not among the first three options.
+pu09.170|R1|XXY is Klinefelter's syndrome. Jacob's syndrome is XYY, Down's is trisomy 21 and Edward's is trisomy 18.
+pu09.171|R1|Apoptosis is planned cell death. Necrosis is death of cells by injury.
+pu09.172|R1|Vesicles from the Golgi complex line up at the middle of the plant cell and join to form the cell plate.
+pu09.173|R1|Red and white four o'clock flowers, for example, give pink ones.
+pu09.174|R1|Rh⁺ means that the Rh antigen is on the red cells. Such a person does not make antibodies against his own antigen, so the key is wrong.
+pu09.175|R1|Taq polymerase comes from Thermus aquaticus, a bacterium of hot springs, and it survives the heating steps.
+pu09.177|R2|The textbook gives tobacco plants that were changed to make antigens for treating this cancer.
+pu09.178|R1|Those whose genes suit the surroundings live and leave more young.
+pu09.179|R1|The closer two species are, the more alike their DNA and proteins are.
+pu09.180|R2|When every member has the same allele twice, no other allele is left in the gene pool, and we call it fixed.
+pu09.181|R2|Infection is by microorganisms such as bacteria, and infestation is by parasites such as worms and lice.
+pu09.182|R1|The nutrients move between living things (bio) and the earth (geo) as chemicals.
+pu09.183|R2|Water is plenty there. Light is short in deep water and nutrients are short near the surface.
+pu09.184|R1|Its waste stays radioactive for thousands of years.
+pu09.185|R1|The walls of the arteries become thick and hard with age, so it is counted as degenerative.
+pu09.186|R1|Antibiotics act on parts of bacteria such as the cell wall. Viruses do not have these parts.
+pu09.187|R1|Food is first used to make ATP, and the cell spends ATP directly.
+pu09.188|R1|It has four chains that fit together, which is quaternary structure.
+pu09.189|R1|An active pepsin would digest the proteins of the cell that makes it, so it is made as pepsinogen.
+pu09.190|R1|An enzyme leaves the reaction in the same form and can work again.
+pu09.191|R1|Several ribosomes read one mRNA at the same time and make many copies of the protein.
+pu09.192|R1|Smooth ER, above all in liver cells, changes drugs and poisons into harmless forms.
+pu09.193|R2|An enzyme of lipid breakdown is missing, so a lipid collects in the brain cells. Read “inverted” as “involved”.
+pu09.194|R2|One copy of the gene is enough in a male, because male hormones help it to act. A woman needs two.
+pu09.195|R1|It gives small blisters on the skin and lips. Failure of the immune system belongs to AIDS.
+pu09.196|R1|HIV joins the CD4 receptor on helper T-cells and slowly destroys them.
+pu09.197|R1|A plasmid is a small ring of DNA that can carry a new gene into a bacterium.
+pu09.198|R1|Pseudomonas needs oxygen. E. coli can live with or without it.
+pu09.199|R2|The giant amoeba Pelomyxa has no mitochondria. The methanogenic bacteria inside it supply its energy.
+pu09.201|R1|Fleming found it in Penicillium notatum in 1928. Today it is made from high-yield strains of P. chrysogenum.
+pu09.203|R1|Lichens die where there is sulphur dioxide in the air.
+pu09.204|R1|Their ovules are not inside an ovary, so the seeds are naked too.
+pu09.205|R2|The ovule is a megasporangium inside integuments that does not open. After fertilisation it becomes the seed.
+pu09.206|R1|Gram, pea, lentil and bean are all in Fabaceae.
+pu09.207|R1|A tapeworm lives as an adult in the human gut and as a larva in the muscles of cattle or pigs.
+pu09.208|R1|The fly is only the carrier, and Trypanosoma is the parasite.
+pu09.209|R1|A true coelom lies within the mesoderm and is lined by it on all sides.
+pu09.210|R2|1,3-bisphosphoglycerate takes hydrogen from NADPH and becomes glyceraldehyde-3-phosphate.
+pu09.211|R1|Hexokinase adds a phosphate from ATP to glucose at carbon 6.
+pu09.212|R1|The enzymes of the cycle are in the matrix, and the electron carriers are in the inner membrane.
+pu09.213|R1|It stops the food and acid of the stomach from going back up.
+pu09.214|R1|Secretin is released by the duodenum when acid food comes from the stomach.
+pu09.215|R1|Enterokinase, made by the wall of the duodenum, turns trypsinogen into trypsin.
+pu09.216|R2|Glycolate made in the chloroplast goes to the peroxisome and becomes glycine there. Two glycines form serine in the mitochondrion.
+pu09.217|R1|Myoglobin takes oxygen from haemoglobin and stores it in the muscles.
+pu09.218|R1|About 70% of the CO₂ travels as bicarbonate ions.
+pu09.220|R1|Basophils release heparin, which stops clotting, and histamine, which takes part in inflammation.
