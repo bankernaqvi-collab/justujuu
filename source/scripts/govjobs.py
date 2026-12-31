@@ -14,6 +14,32 @@ source/inputs/govjobs/). Each job is written here in our own words from that fil
 Each table is (heading, [column names], rows); a row is a list of cells in that order.
 """
 
+# Air University lists its posts one by one on its portal, each with its own last date: one card per date. (post, campus, portal number)
+_M, _H, _F, _K, _KH = 'Main Campus, Islamabad', 'H-11 Campus, Islamabad', 'Fazaia Medical College, Islamabad', 'Karachi Campus', 'Kharian Campus'
+AIR = [
+ ('2026-12-31', 'seven medical faculty posts', [('Senior Registrar, Nephrology', _F, 3321), ('Assistant Professor, Anatomy', _F, 3226), ('Senior Registrar, Accident and Emergency', _F, 2982),
+    ('Assistant Professor, Accident and Emergency', _F, 2981), ('Assistant Professor, Critical Care', _F, 2924), ('Senior Registrar, Critical Care', _F, 2922), ('Senior Registrar, Family Medicine', _F, 2141)]),
+ ('2027-01-01', 'Lecturer, Computer Science', [('Lecturer, Computer Science', _M, 3402)]),
+ ('2027-01-03', 'visiting faculty, lecturer, laboratory and office posts', [('Visiting Faculty, Psychology', _H, 3452), ('Visiting Faculty, Statistics and Data Analytical Sciences', _M, 3450), ('Visiting Faculty, English', _H, 3451),
+    ('Manager Marketing and Media Affairs', _M, 3421), ('Consultant', _H, 3407), ('Laboratory Assistant', _F, 3401), ('Lecturer (Solid Mechanics / Thermofluids / Vibrations and Controls)', _M, 3403), ('Registration Assistant', _H, 1970)]),
+ ('2027-01-04', 'Associate Professor, Cyber Security', [('Associate Professor, Cyber Security', _M, 2716)]),
+ ('2027-01-08', 'seven AUCETS posts (finance, product, sales, office)', [('Finance Manager', _M, 3447), ('Junior Account Officer', _M, 3443), ('SOC Manager', _M, 3406), ('Product Manager', _M, 3405),
+    ('Quality Assurance Lead', _M, 3344), ('Sales Executive', _M, 3141), ('Personal Assistant', _M, 3129)]),
+ ('2027-01-11', 'business and aviation faculty', [('Assistant Professor, Business Analytics', _H, 3048), ('Lecturer, Accounting', _H, 2708), ('Lecturer, Finance', _H, 2704), ('Lecturer, Fintech', _H, 2336), ('Lecturer, Aviation Management', _H, 2335)]),
+ ('2027-01-12', 'examination, registration, business and faculty posts', [('Registration Assistant', _M, 3453), ('Examination Assistant', _M, 3441), ('Examination Officer', _M, 3442), ('Business Development Manager, AUCETS', _M, 3404),
+    ('Business Development Officer', _K, 3446), ('Lecturer', _KH, 3449), ('Associate Professor', _KH, 3448)]),
+ ('2027-01-14', 'Carpenter and Driver, Karachi', [('Carpenter', _K, 3444), ('Driver', _K, 3445)]),
+]
+
+
+def _air(close, what, posts):
+    return dict(id='air-university-' + close, title=f'Air University: {what}', org='Air University', region='Sindh' if all(p[1] == _K for p in posts) else 'Islamabad', close=close,
+                summary='Listed on the university’s own jobs portal. The list does not give the number of seats; open a post for its education, experience and pay.',
+                tables=[('Posts', ['Post', 'Campus'], [[a, b] for a, b, _ in posts])],
+                how='Make a profile on the university’s jobs portal and apply for each post there. If a link below does not open, choose the post on the portal.',
+                links=[('University jobs portal', 'https://portals.au.edu.pk/Jobs')] + [(a, f'https://portals.au.edu.pk/Jobs/job/detail/{n}') for a, _, n in posts])
+
+
 BATCHES = [{'date': '2026-12-29', 'jobs': [
 
  dict(id='pakistan-digital-authority-member', title='Member, Pakistan Digital Authority', org='Ministry of IT and Telecommunication',
@@ -377,7 +403,166 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
       fee='Non-refundable. The advertisement does not give the amount.',
       prep=[('exams/ppsc-assistant-general-ability-2027.html', 'General ability mock (general practice)'), ('economics-css.html', 'Economics: money and banking')],
       links=[('Apply: ETEA', 'https://www.etea.edu.pk/'), ('Bank of Khyber', 'https://www.bok.com.pk/')]),
-]}]
+]},
+
+ # ---- owner's file "Pakistan Jobs by Deadline, 31 Dec 2026", 31 Dec 2026: only what the 29 December file did not have, plus the
+ # corrected closing time for the Ayub colleges. The rest of that file repeats the 29 December jobs unchanged. Checked by search the
+ # same day: Punjab Police's own jobs page (both notices, 18 January) and ath.gov.pk (39 posts, 1 January 4:30 pm). Left out: the
+ # report's "unverified leads" for Balochistan districts (no post or notice named). ----
+ {'date': '2026-12-31', 'jobs': [
+ dict(id='punjab-police-17-districts', title='1,960 posts, Punjab Police: Constable, Lady Constable, Driver Constable, Traffic Assistant (BS-7)', org='Punjab Police',
+      region='Punjab', close='2027-01-18', seats=1960,
+      summary='Recruitment in 17 districts. Apply in the district where you live and hold domicile. Applications opened on 30 December 2026.',
+      tables=[('Who can apply (age on 18 January 2027)', ['Post', 'Age', 'Education'], [
+          ['Constable / Lady Constable', '18–22', 'Matric with at least 50% marks.'],
+          ['Driver Constable', '21–30', 'Matric, an LTV licence and 2 years of driving after getting it.'],
+          ['Traffic Assistant', '18–22', 'Second-division Intermediate.']]),
+              ('Physical standard', ['Check', 'Men', 'Women'], [
+          ['Height', 'at least 5 ft 7 in', 'at least 5 ft 2 in'], ['Chest', '33 in, 34½ in expanded', '–'], ['Run of 1.6 km', 'in 7 minutes', 'in 10 minutes']]),
+              ('Seats by district (constable includes lady constable)', ['District', 'Seats'], [
+          ['Lahore', 'Constable 200 · Driver 35 · Traffic 210'],
+          ['Sheikhupura', 'Constable 44 · Driver 10 · Traffic 30'],
+          ['Kasur', 'Constable 28 · Driver 10 · Traffic 30'],
+          ['Gujranwala', 'Constable 143 · Driver 20 · Traffic 47'],
+          ['Sialkot', 'Constable 77 · Driver 10 · Traffic 30'],
+          ['Gujrat', 'Constable 67 · Driver 10 · Traffic 38'],
+          ['Mandi Bahauddin', 'Constable 30 · Driver 10 · Traffic 29'],
+          ['Rawalpindi', 'Constable 49 · Driver 20 · Traffic 50'],
+          ['Attock', 'Constable 41 · Driver 10 · Traffic 30'],
+          ['Faisalabad', 'Constable 67 · Driver 20 · Traffic 30'],
+          ['Sargodha', 'Constable 41 · Driver 10 · Traffic 40'],
+          ['Sahiwal', 'Constable 44 · Driver 10 · Traffic 25'],
+          ['Multan', 'Constable 64 · Driver 20 · Traffic 30'],
+          ['Vehari', 'Constable 32 · Driver 10 · Traffic 20'],
+          ['Kot Addu', 'Constable 23 · Driver 10 · Traffic 25'],
+          ['Bahawalpur', 'Constable 38 · Driver 10 · Traffic 30'],
+          ['Bahawalnagar', 'Constable 21 · Driver 10 · Traffic 22'],
+          ['Total', 'Constable 1,009 · Driver 235 · Traffic 716']])],
+      notes='Quotas: minorities 5%; women 15% of constable posts and 5% of traffic assistant posts; ex-servicemen 10% of constable and driver posts (see the notice for their age and service rules). Read the eyesight rule in the Urdu advertisement.',
+      how='Download the form and affidavit, attach attested copies of your records and hand them in at your district Police Lines by 18 January. Public employees need an NOC. Ask there for the test schedule.',
+      test='Physical checks and running, a driving test for drivers, a written examination and an interview. No syllabus is given.',
+      fee='Rs 300, paid with the form.',
+      prep=[('exams/ppsc-assistant-general-ability-2027.html', 'General ability mock (general practice)'), ('mcqs/pakistan-studies.html', 'Pakistan Studies MCQs')],
+      links=[('Official notice', 'https://punjabpolice.gov.pk/node/28261'), ('Advertisement in Urdu (PDF)', 'https://punjabpolice.gov.pk/system/files/Add_job.pdf'),
+             ('Form and affidavit (PDF)', 'https://punjabpolice.gov.pk/system/files/Application%20Form%20and%20Half%20Nama%20for%2017%20districts%2029.12.2026.pdf')]),
+
+ dict(id='punjab-police-special-protection-unit-drivers', title='49 Driver Constables (BPS-7), Special Protection Unit, Punjab Police', org='Punjab Police, Special Protection Unit (SPU)',
+      region='Punjab', close='2027-01-18', seats=49,
+      summary='For men and women with domicile in any district of Punjab. These posts are separate from the 17-district recruitment.',
+      tables=[('Eligibility', ['Requirement', 'Men', 'Women'], [
+          ['Age on 18 January 2027', '21–30', '21–30'], ['Education', 'Matric and a driving licence', 'Matric and a driving licence'],
+          ['Height', 'at least 5 ft 7 in', 'at least 5 ft 2 in'], ['Chest', '33 in, 34½ in expanded', '–'], ['Run of 1.6 km', 'in 7 minutes', 'in 10 minutes']])],
+      notes='Women have a 15% quota and minorities 5%. Press reports add an LTV licence, two years of driving after getting it and a fee of Rs 300: check these three points in the advertisement (IPL-13680).',
+      how='Download the form and affidavit, attach copies of your records and hand them in at the police office named in the notice. Confirm the office and how to pay before you travel. Public employees apply through their department with an NOC.',
+      links=[('Official notice', 'https://punjabpolice.gov.pk/node/28250'), ('Advertisement in Urdu (PDF)', 'https://punjabpolice.gov.pk/system/files/SPU%20Advertisement_0.pdf'),
+             ('Form and affidavit (PDF)', 'https://punjabpolice.gov.pk/system/files/Application%20Form%20and%20Half%20Nama%20for%20SPU%2C%20Punjab%20dated%2028.12.2026.pdf')]),
+
+ dict(id='ayub-college-of-dentistry', title='39 faculty posts, Ayub Medical College and Ayub College of Dentistry, Abbottabad', org='Ayub Teaching Hospital / Ayub Medical College',
+      region='Khyber Pakhtunkhwa', close='2027-01-01T16:30', seats=39,
+      summary='Corrected on 31 December: the hospital’s site gives 1 January 2027, 4:30 pm, as the last date (advertisement ATH/JOB/DEC/001), not 31 January. Clinical and basic sciences faculty for both colleges.',
+      notes='The dentistry notice names a professor and assistant professors in basic sciences, general medicine and surgery, dental education, oral and maxillofacial surgery, orthodontics, prosthodontics, operative dentistry, periodontics and oral pathology. Check your specialty and the PMDC conditions. An earlier advertisement gives 31 January for its serial 4, Biomedical Engineer; to be safe, apply by 1 January unless the college tells you otherwise.',
+      how='Open the notice on the hospital’s site and use the form for your own post.',
+      links=[('Notice and forms', 'https://ath.gov.pk/content/applications-invited-for-clinical-and-basic-sciences-faculty-positions-at-ayub-medical-college-and-ayub-college-of-dentistry'),
+             ('College advertisement', 'https://ath.gov.pk/media/133'), ('Hospital website', 'https://ath.gov.pk/')]),
+
+ dict(id='tesco-chief-internal-audit-dg-mirad', title='Chief Internal Audit, Director General MIRAD, Tribal Areas Electric Supply Company', org='Tribal Areas Electric Supply Company (TESCO)',
+      region='Khyber Pakhtunkhwa', close='2027-01-01', seats=2,
+      summary='Two Level C contract posts at the Peshawar headquarters. Upper age 55.',
+      tables=[('Posts', ['Post', 'Seats', 'Requirement'], [
+          ['Chief Internal Audit', '1', 'Member of a recognised accounting body, CIA, Certified Internal Control Auditor, Certified Fraud Examiner, or an HEC-recognised finance master’s; 10 years in audit, 3 of them in senior management of a comparable organisation; knowledge of SOE governance, risk and controls.'],
+          ['Director General, MIRAD', '1', 'Bachelor’s in engineering, finance, accounting, law or management sciences (MBA an advantage); 15 years, 10 of them in power or related utilities, with senior leadership and regulatory, contract and legal expertise.']])],
+      how='Apply on the National Jobs Portal (NJP).',
+      links=[('Chief Internal Audit (NJP)', 'https://www.njp.gov.pk/jobs/10865'), ('DG MIRAD (NJP)', 'https://www.njp.gov.pk/jobs/10867')]),
+
+ dict(id='university-of-peshawar-advertisement-07-2026', title='21 contract Lecturers, University of Peshawar (Advertisement 07/2026)', org='University of Peshawar (screening through ETEA)',
+      region='Khyber Pakhtunkhwa', close='2027-01-05', seats=21,
+      summary='The university raised the number of posts and extended the last date from 31 December to 5 January. Check that ETEA’s own page also shows the new date before you rely on it.',
+      tables=[('Posts', ['Subject', 'Seats'], [['Computer Science', '12'], ['Radiology', '3'], ['Medical Laboratory Technology', '1'], ['Cardiology Technology', '1'],
+          ['Dental Technology', '1'], ['Surgical Technology', '1'], ['Optometry', '1'], ['Emergency and Clinical Technology', '1']])],
+      notes='Needed: a relevant MS, MPhil or recognised equivalent after 18 years of education, normally with no third division. See the notice for the PhD exception.',
+      how='Have your CNIC verified through NADRA e-Sahulat, apply on ETEA and pay through 1Bill. If you score 50% in the screening test, apply separately to the university (fee Rs 2,100) and send attested documents and any registration within 15 days of the result.',
+      test='ETEA screening test with 50% to qualify, then a demonstration or interview for those shortlisted.',
+      prep=[('computer-science-css.html', 'Computer Science notes and MCQs')],
+      links=[('Signed amendment', 'https://www.uop.edu.pk/uploads/media/1797677322958-9j97ng-Screenshot_2026-12-19-15-46-09.jpg'), ('Original advertisement', 'https://www.uop.edu.pk/uploads/media/1797251908271-b4zc65-ADVERTISEMENT.jpeg'),
+             ('University jobs', 'https://www.uop.edu.pk/jobs'), ('ETEA', 'https://www.etea.edu.pk/')]),
+
+ dict(id='district-court-mansehra', title='11 posts (BPS-3), District and Sessions Court, Mansehra', org='District and Sessions Court, Mansehra',
+      region='Khyber Pakhtunkhwa', close='2027-01-05T14:00', seats=11,
+      summary='Naib Qasid, Sweeper and Chowkidar. Mansehra district domicile, literate, age 18–40 on the last date (INF (AD) 200/2026).',
+      tables=[('Posts', ['Post', 'Seats', 'Allocation'], [['Naib Qasid', '8', '7 open merit, 1 women'], ['Sweeper', '1', 'Minority'], ['Chowkidar', '2', 'Open merit']])],
+      how='Download the court’s form and send a separate application for each post to the District and Sessions Judge, Kachehri Road, Mansehra, to arrive before 2 pm on 5 January. Attach attested education records, CNIC, domicile and photographs as the notice says. Public employees apply through proper channel. Enquiries: 0997-301848.',
+      test='The notice does not give the test, syllabus or fee. Look on the court’s site for the schedule and bring original documents.',
+      links=[('Court jobs page', 'https://www.dscmansehra.gov.pk/jobs.php'), ('Advertisement in Urdu', 'https://www.dscmansehra.gov.pk/uploads/jobs/2483782.jpg'), ('Application form', 'https://www.dscmansehra.gov.pk/uploads/jobs/2492500.jpg')]),
+
+ dict(id='district-court-mansehra-internships', title='15 paid internships, record digitisation, District and Sessions Court, Mansehra', org='District and Sessions Court, Mansehra',
+      region='Khyber Pakhtunkhwa', close='2027-01-04', seats=15,
+      summary='An internship, not a regular job: three months, which may be extended, at Rs 30,000 a month. Age 20–30, with computer, typing and scanning skills.',
+      notes='Read the education requirement, the district preference and the confidentiality agreement first. The notice also asks for a surety bond of Rs 300,000.',
+      how='Apply online on the court’s jobs portal.',
+      prep=[('typing-test.html', 'Typing speed test')],
+      links=[('Internship notice', 'https://www.dscmansehra.gov.pk/uploads/jobs/2503851.jpg'), ('Apply online', 'https://jobs.dscmansehra.gov.pk/')]),
+
+ dict(id='smeda-chief-executive-officer', title='Chief Executive Officer, SMEDA', org='Small and Medium Enterprises Development Authority (SMEDA)',
+      region='Federal', close='2027-01-13', seats=1,
+      summary='One post in Islamabad for a Pakistani national aged at least 40.',
+      tables=[('Eligibility', ['Requirement', 'Detail'], [
+          ['Education', '16 years in business, management, marketing, HR, public administration, policy, economics, engineering, finance, accounting, law, social sciences or equivalent; a relevant master’s, CA, ACCA or CFA preferred.'],
+          ['Experience', '18 years after the degree, 8 of them in SME development, development finance, guarantees, corporate finance, microfinance, fintech, enterprise development, technology change or management; experience as CEO or one level below.']])],
+      how='Apply on the National Jobs Portal (NJP).',
+      links=[('NJP listing', 'https://www.njp.gov.pk/jobs/10868')]),
+
+ dict(id='engineering-development-board', title='Three accounts, audit and finance posts, Engineering Development Board', org='Engineering Development Board (EDB)',
+      region='Federal', close='2027-01-14', seats=3,
+      summary='Three contract posts on lump-sum pay, one seat each.',
+      tables=[('Posts', ['Post', 'Seats', 'Education', 'Experience'], [
+          ['Accounts / Audit Specialist', '1', '16 years in accounting and finance; CA, ACCA, CMA or MBA Finance preferred', '4–7 years in accounting, audit or financial compliance'],
+          ['Assistant, Accounts / Audit', '1', '16 years in accounting and finance or equivalent', '2–3 years; office coordination and record keeping preferred'],
+          ['Assistant, Finance and Banking', '1', '16 years in finance or equivalent', '2–3 years; office coordination and record keeping preferred']])],
+      notes='The records seen do not give the pay scale, age limit, quota, test or fee. Check them in the NJP record.',
+      how='Open the record of your post on the National Jobs Portal, sign in and apply. Keep the confirmation.',
+      prep=[('exams/ppsc-accounts-officer-2027.html', 'Accounts and audit mock')],
+      links=[('Specialist (NJP)', 'https://www.njp.gov.pk/jobs/10860'), ('Assistant, Accounts / Audit (NJP)', 'https://www.njp.gov.pk/jobs/10861'), ('Assistant, Finance and Banking (NJP)', 'https://www.njp.gov.pk/jobs/10862')]),
+
+ dict(id='daanish-schools-principals', title='Five Principals, Daanish Schools (AJK and Gilgit-Baltistan)', org='Daanish Schools',
+      region='Federal', close='2027-01-15', seats=5,
+      summary='OG-III, equal to BS-19, with one extra basic salary a month. One post each at Bagh and Bhimber (AJK) and Ghanche, Sultanabad and Astore (Gilgit-Baltistan). Two years, extendable by up to two more; transferable anywhere in Pakistan.',
+      tables=[('Eligibility', ['Requirement', 'Detail'], [
+          ['Education', 'HEC-recognised BS or master’s (16 years); MS, MPhil or PhD preferred.'],
+          ['Experience', '12 years in education, 5 of them as principal or head; boarding school experience preferred.'],
+          ['Age', 'Up to 63, with no general relaxation.']])],
+      how='Apply on the National Jobs Portal (NJP). Serving employees apply through their department with an NOC.',
+      test='A test, an interview or both, in Islamabad, for those shortlisted.',
+      links=[('NJP listing', 'https://www.njp.gov.pk/jobs/10869')]),
+
+ # ---- listed by ETEA or reported, with details to confirm ----
+ dict(id='kp-police-constable-etea-914', title='Constable (BPS-7), Khyber Pakhtunkhwa Police (ETEA project 914)', org='Khyber Pakhtunkhwa Police (through ETEA)',
+      region='Khyber Pakhtunkhwa', close='2027-01-03', confirm=True,
+      summary='For men and women with KP domicile; the number of seats has not been announced. Reported: matric, age 18–25; for the merged districts, middle and age 18–30. Reported height: men 5 ft 7 in, women 5 ft 1 in. Confirm the physical standard, your district’s quota and the syllabus on ETEA.',
+      how='Online only, on ETEA’s website, after your CNIC is verified. Keep the proof of payment.',
+      prep=[('exams/kppsc-asi-traffic-warden-2027.html', 'KP Police ASI mock (GK and computer, general practice)')],
+      links=[('ETEA', 'https://www.etea.edu.pk/')]),
+ dict(id='etea-906-senior-civil-judge-charsadda', title='Three Process Servers (BPS-5), Senior Civil Judge, Charsadda (ETEA project 906)', org='Senior Civil Judge, Charsadda (through ETEA)',
+      region='Khyber Pakhtunkhwa', close='2026-12-31', confirm=True,
+      summary='Three posts on merit, age 18–35 on 1 January. The wording on the school certificate is not clear, so confirm it before you pay.',
+      links=[('ETEA', 'https://www.etea.edu.pk/')]),
+ dict(id='etea-915-swat-irrigation-circle', title='Junior Clerk (BPS-11), minority quota, Swat Irrigation Circle (ETEA project 915)', org='Irrigation Department, Swat Circle (through ETEA)',
+      region='Khyber Pakhtunkhwa', close='2026-12-31', confirm=True,
+      summary='Reported: age 18–30, second-division SSC, office skills and typing at 30 words a minute. Confirm which districts can apply.',
+      prep=[('typing-test.html', 'Typing speed test')], links=[('ETEA', 'https://www.etea.edu.pk/')]),
+ dict(id='etea-917-district-judge-lower-kohistan', title='Two Stenotypists (BPS-14) and a Junior Clerk (BPS-11), District and Sessions Judge, Lower Kohistan (ETEA project 917)', org='District and Sessions Judge, Lower Kohistan (through ETEA)',
+      region='Khyber Pakhtunkhwa', close='2027-01-05', confirm=True,
+      summary='Reported: stenotypists need Intermediate, shorthand and office skills; the clerk needs matric and typing. Reported age 18–30.',
+      prep=[('typing-test.html', 'Typing speed test')], links=[('ETEA', 'https://www.etea.edu.pk/')]),
+ dict(id='etea-911-district-judge-tank', title='Posts under the District Judge, Tank (ETEA project 911)', org='District Judge, Tank (through ETEA)',
+      region='Khyber Pakhtunkhwa', close='2027-01-08', confirm=True,
+      summary='ETEA gives this last date. Other reports name different districts or dates, so confirm the posts and the domicile in project 911.',
+      links=[('ETEA', 'https://www.etea.edu.pk/')]),
+ dict(id='gilgit-baltistan-eti-land-titling', title='ETI Land Titling Project, Board of Revenue, Gilgit-Baltistan', org='Board of Revenue, Gilgit-Baltistan (through GB Testing Service)',
+      region='Gilgit-Baltistan', close='2027-01-02', confirm=True,
+      summary='A report says the last date was extended to 2 January and that those who have already applied need not apply again. The official amendment and the list of posts could not be seen.',
+      links=[('Gilgit-Baltistan government', 'https://gilgitbaltistan.gov.pk/')]),
+ ] + [_air(*x) for x in AIR]},
+]
 
 REGIONS = ['Federal', 'Punjab', 'Sindh', 'Khyber Pakhtunkhwa', 'Balochistan', 'Islamabad', 'AJK', 'Gilgit-Baltistan']
 
@@ -409,6 +594,8 @@ def check():
     by = cdc['tables'][0][2]
     assert sum(int(r[2]) for r in by) == cdc['seats']
     assert sum(int(r[1]) for r in cdc['tables'][2][2]) == 118 and sum(int(r[1]) for r in cdc['tables'][3][2]) == 85
+    pp = [[int(x.replace(',', '')) for x in re.findall(r'[\d,]+', r[1])] for r in next(j for j in all_jobs() if j['id'] == 'punjab-police-17-districts')['tables'][-1][2]]
+    assert [sum(c) for c in zip(*pp[:-1])] == pp[-1] and sum(pp[-1]) == 1960, pp
     mp = next(j for j in all_jobs() if j['id'] == 'ministry-of-planning-contract-posts')
     assert len(mp['tables'][0][2]) + sum(int(r[1]) for r in mp['tables'][1][2]) == 33
 
