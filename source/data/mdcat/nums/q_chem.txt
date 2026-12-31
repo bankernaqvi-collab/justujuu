@@ -218,3 +218,65 @@
 6¦A3¦A gas mixture has 2 mol of H₂ and 3 mol of He at 10 atm. One mole of H₂ is taken out at the same volume and temperature. The pressure becomes¦8 atm¦5 atm¦9 atm¦6 atm¦Pressure goes with the total moles: 10 × 4/5 = 8 atm.
 6¦A3¦100 cm³ of 0.2 M HCl is mixed with 100 cm³ of 0.1 M NaOH. The [H⁺] in the mixture is¦0.05 M¦0.1 M¦0.01 M¦0.15 M¦0.02 − 0.01 = 0.01 mol of acid is left in 0.2 dm³.
 6¦A3¦The Ksp of CaF₂ is 4 × 10⁻¹¹ (the units left out). Its solubility in water in mol dm⁻³ is about¦2.2 × 10⁻⁴¦6.3 × 10⁻⁶¦4 × 10⁻¹¹¦1 × 10⁻²¦Ksp = s(2s)² = 4s³, so s³ = 10⁻¹¹ and s = 2.2 × 10⁻⁴.
+6¦A2¦A drip bag holds 500 cm³ of 0.9% (mass by volume) sodium chloride. The mass of salt in it is¦4.5 g¦0.9 g¦9 g¦45 g¦0.9 g is in each 100 cm³, so 500 cm³ holds 5 × 0.9 = 4.5 g.
+6¦A3¦A blood sample contains 90 mg of glucose (180 g/mol) in 100 cm³. In mmol/dm³ this is¦5¦0.5¦50¦9¦90 mg is 0.5 mmol in 0.1 dm³, so 5 mmol/dm³. This is a normal fasting value.
+6¦A2¦What volume of 12 M acid is needed to make 600 cm³ of 1 M acid?¦50 cm³¦72 cm³¦20 cm³¦500 cm³¦M₁V₁ = M₂V₂: 12 × V = 1 × 600. Add the acid to the water, not the water to the acid.
+6¦A3¦Boron has two isotopes, ¹⁰B and ¹¹B, and a relative atomic mass of 10.8. The share of ¹¹B is¦80%¦20%¦50%¦90%¦10(1 − x) + 11x = 10.8 gives x = 0.8.
+6¦A2¦The empirical formula of a compound is CH₂O and its molar mass is 90. Its molecular formula is¦C₃H₆O₃¦C₂H₄O₂¦C₆H₁₂O₆¦CH₂O¦CH₂O weighs 30, and 90/30 = 3. Lactic acid has this formula.
+6¦A2¦Haemoglobin (about 67,200 g/mol) contains 0.333% iron (56). The number of iron atoms in one molecule is¦4¦1¦2¦8¦0.333% of 67,200 is about 224, and 224/56 = 4.
+6¦C2¦In the experiment of Rutherford a few alpha particles bounced straight back. This showed that the atom has¦a tiny and heavy positive centre¦electrons spread evenly in it¦no empty space inside¦neutrons moving round the outside¦Most particles went through, so the atom is mostly empty.
+6¦A2¦The number of electrons in the 3p subshell of phosphorus (Z = 15) is¦3¦2¦5¦6¦1s² 2s² 2p⁶ 3s² 3p³. They sit singly in the three orbitals.
+6¦C2¦Which of these has the same number of electrons as neon (Z = 10)?¦Mg²⁺ (Z = 12)¦Cl⁻ (Z = 17)¦K⁺ (Z = 19)¦Li⁺ (Z = 3)¦12 − 2 = 10. Such particles are called isoelectronic.
+6¦A3¦The energy of a photon of the light of 300 nm is E. Light of 450 nm has photons of energy¦0.67 E¦1.5 E¦0.33 E¦2.25 E¦The energy goes as 1/λ: 300/450 = 2/3.
+6¦C2¦Which quantum number tells the direction of an orbital in space?¦Magnetic (m)¦Principal (n)¦Azimuthal (l)¦Spin (s)¦A p subshell has m = −1, 0 and +1, so p orbitals lie along three axes.
+6¦A3¦A diver's air tank holds 12 dm³ at 200 atm. At a depth where the pressure is 4 atm, its air would fill (same temperature)¦600 dm³¦2400 dm³¦800 dm³¦50 dm³¦P₁V₁ = P₂V₂: 200 × 12/4 = 600.
+6¦A3¦The density of a gas at STP is 1.25 g/dm³. The gas could be (22.4 dm³/mol)¦nitrogen (28)¦oxygen (32)¦methane (16)¦carbon dioxide (44)¦1.25 × 22.4 = 28 g/mol.
+6¦A3¦Gas X moves out through a small hole 4 times as slowly as hydrogen (2). The molar mass of X is¦32¦8¦16¦64¦The square of 4 is 16, and 16 × 2 = 32. X may be oxygen.
+6¦C2¦Which gas is the easiest to turn into a liquid?¦Ammonia¦Helium¦Hydrogen¦Nitrogen¦Its molecules form hydrogen bonds, so its critical temperature is high (132 °C).
+6¦C2¦Small insects can walk on water because of its¦surface tension¦low density¦high vapour pressure¦high boiling point¦Molecules at the surface are pulled inwards, so the surface acts like a stretched skin.
+6¦C2¦A liquid in an open dish evaporates faster when a fan blows over it, because the moving air¦carries the vapour away¦lowers the boiling point of the liquid¦gives the molecules a charge¦raises the outside pressure¦Fewer molecules return to the liquid.
+6¦R1¦Solids like glass, which have no regular order of particles, are called¦amorphous¦crystalline¦metallic¦isomorphous¦They soften over a range of temperature and have no sharp melting point.
+6¦C2¦Sodium chloride conducts electricity when molten but not when solid, because in the melt the¦ions are free to move¦electrons leave the ions¦ions become atoms¦bonds become covalent¦In the crystal every ion is held in its place.
+6¦A3¦In a mixture at equilibrium for 2X ⇌ Y the concentrations are X = 0.5 M and Y = 1 M. Then more X is added until X = 1 M. The reaction now¦goes forward, since Q = 1 is below Kc = 4¦goes back, since Q = 4 is above Kc = 1¦stays at rest, since Kc is constant¦goes back, since Q = 2 is above Kc¦Kc = 1/0.25 = 4 and Q = 1/1 = 1.
+6¦A3¦A buffer has equal concentrations of an acid (pKa = 4.74) and its salt. Its pH is¦4.74¦7.00¦2.37¦9.26¦pH = pKa + log(salt/acid), and log 1 = 0.
+6¦A3¦In blood the ratio of HCO₃⁻ to dissolved CO₂ is 20 : 1 and the pKa is 6.1. The pH is (log 20 = 1.3)¦7.4¦6.1¦4.8¦8.1¦6.1 + 1.3 = 7.4, the normal pH of blood.
+6¦C2¦Milk of magnesia helps against acid in the stomach, but does not burn the throat like sodium hydroxide, because it¦is a base that dissolves very little¦is an acid¦does not react with acids¦contains no OH⁻ ions¦Mg(OH)₂ gives few OH⁻ ions at a time.
+6¦A2¦Which salt gives an acidic solution in water?¦NH₄Cl¦NaCl¦CH₃COONa¦KNO₃¦It comes from a weak base and a strong acid. NH₄⁺ gives H⁺ to water.
+6¦C2¦At a high altitude a person's blood makes more red cells. In terms of Hb + O₂ ⇌ HbO₂, the lack of oxygen at first¦shifts the balance to the left¦shifts the balance to the right¦changes Hb into CO₂¦raises the value of Kc¦Less HbO₂ is formed, and the body answers with more haemoglobin.
+6¦A3¦A drug is broken down by a first order process with a half-life of 4 hours. Of a dose of 400 mg, after 12 hours there is left¦50 mg¦100 mg¦133 mg¦25 mg¦12 hours are three half-lives: 400 → 200 → 100 → 50.
+6¦A2¦In the reaction rate = k[A][B]² both concentrations are doubled. The rate becomes¦8 times¦4 times¦6 times¦16 times¦2 × 2² = 8.
+6¦C2¦Milk turns sour more slowly in a refrigerator, because at a low temperature¦fewer molecules have the activation energy¦the activation energy becomes zero¦the reactions change their direction¦molecules stop moving¦The reactions in bacteria slow down as well.
+6¦C2¦Hydrogen peroxide is kept in dark bottles with a little acid. The acid acts as¦a negative catalyst (inhibitor)¦an autocatalyst¦a positive catalyst¦a dehydrating agent¦It slows down the break-up into water and oxygen.
+6¦A2¦A cold pack takes in 5.2 kJ when 16 g of a salt (80 g/mol) dissolves. The heat of solution is¦+26 kJ/mol¦−26 kJ/mol¦+5.2 kJ/mol¦+1.04 kJ/mol¦16 g is 0.2 mol, and 5.2/0.2 = 26. Heat taken in has a plus sign.
+6¦A3¦Burning 1 g of glucose (180 g/mol) gives 15.6 kJ. The heat of combustion is about¦−2808 kJ/mol¦−15.6 kJ/mol¦+2808 kJ/mol¦−281 kJ/mol¦15.6 × 180 = 2808, and heat is given out.
+6¦C2¦The lattice energy of MgO is much larger than that of NaCl, mainly because its ions have¦higher charges¦larger sizes¦fewer protons¦no attraction¦The product of charges is 4 against 1, and the ions are also smaller.
+6¦A2¦The oxidation number of nitrogen in NO₃⁻ is¦+5¦+3¦−3¦+6¦x + 3(−2) = −1 gives x = +5.
+6¦A3¦One faraday is passed through a solution of Al³⁺ (27) ions. The mass of aluminium set free would be¦9 g¦27 g¦81 g¦13.5 g¦Three electrons are needed for one Al: 27/3 = 9.
+6¦C2¦Iron rusts faster near the sea, because salt water¦carries the current of the tiny cells better¦takes the oxygen away from iron¦covers iron with a layer of zinc¦changes iron into an ionic salt of sodium¦Rusting is an electrochemical process, and ions help it.
+6¦A2¦Silver ornaments turn black in air that contains hydrogen sulfide. In this change silver is¦oxidised to Ag⁺ in Ag₂S¦reduced to Ag⁻¦left as an element¦changed into silver oxide only¦4Ag + 2H₂S + O₂ → 2Ag₂S + 2H₂O.
+6¦A2¦The hybridisation of each carbon atom in ethyne is¦sp¦sp²¦sp³¦dsp²¦Two σ bonds need two hybrid orbitals. The molecule is straight.
+6¦C2¦Which bond is the most polar?¦H–F¦H–Cl¦H–Br¦H–I¦The difference in electronegativity is the greatest: 4.0 − 2.1 = 1.9.
+6¦C2¦NH₃ and BF₃ join to form H₃N–BF₃. In this bond¦nitrogen gives both electrons¦boron gives both electrons¦each atom gives one electron¦an electron moves fully to fluorine¦BF₃ has only six electrons round boron and takes up the lone pair of nitrogen.
+6¦A2¦Which molecule has a dipole moment?¦CHCl₃¦CCl₄¦BF₃¦CO₂¦The three C–Cl dipoles are not cancelled by C–H. The other molecules are fully symmetric.
+6¦C2¦Lithium shows some properties like magnesium. Such a likeness is called¦a diagonal relationship¦allotropy¦isomorphism¦lanthanide contraction¦Both have small ions with a similar pull on electrons. For example, both form nitrides with N₂.
+6¦C2¦A white solid is used as a plaster for broken bones, since it sets hard with water. It is¦plaster of Paris¦limestone¦slaked lime¦Epsom salt¦CaSO₄·½H₂O takes up water and becomes gypsum, CaSO₄·2H₂O.
+6¦C2¦Barium sulfate can be swallowed for an X-ray of the gut, although barium ions are poisonous, because it¦hardly dissolves at all¦is quickly digested¦is not a salt¦has a covalent bond¦So almost no Ba²⁺ reaches the blood. Barium stops X-rays well.
+6¦C2¦Carbon monoxide is poisonous because it binds strongly to the¦iron of haemoglobin¦calcium of bones¦sodium of plasma¦zinc of insulin¦It acts as a ligand and holds the place of oxygen about 200 times more firmly.
+6¦R1¦The metal ion at the centre of vitamin B₁₂ is¦cobalt¦iron¦magnesium¦copper¦Iron is in haem, and magnesium is in chlorophyll.
+6¦A2¦The coordination number and the oxidation number of platinum in [Pt(NH₃)₂Cl₂] are¦4 and +2¦4 and +4¦2 and +2¦6 and +2¦Four ligands are bound. NH₃ is neutral, and two Cl⁻ give −2. The cis form is a cancer drug.
+6¦A2¦The number of σ bonds in propene, CH₃–CH=CH₂, is¦8¦9¦7¦6¦Six C–H bonds and two C–C σ bonds. There is also one π bond.
+6¦C2¦Which of these compounds has a chiral carbon atom?¦2-hydroxypropanoic acid¦Propanoic acid¦Propan-2-ol¦Propanone¦Carbon 2 of lactic acid holds H, OH, CH₃ and COOH, four different groups.
+6¦A3¦Ozone followed by zinc and water turns an alkene into only propanone. The alkene is¦2,3-dimethylbut-2-ene¦but-2-ene¦2-methylpropene¦hex-3-ene¦Two (CH₃)₂C= halves join: (CH₃)₂C=C(CH₃)₂.
+6¦A2¦The number of hydrogen atoms in an alkane with 7 carbon atoms is¦16¦14¦12¦18¦CₙH₂ₙ₊₂ gives 2 × 7 + 2 = 16.
+6¦C2¦The –NO₂ group on a benzene ring sends the next group mostly to the¦meta position¦ortho position¦para position¦side chain¦It pulls electrons out of the ring, and most from the ortho and para places.
+6¦C2¦Chlorofluorocarbons harm the ozone layer, because ultraviolet light sets free from them¦chlorine atoms¦fluorine molecules¦carbon dioxide¦hydrogen ions¦Cl + O₃ → ClO + O₂. The chlorine atom comes back and acts again.
+6¦A2¦Methanol is dangerous to drink, because the body changes it into¦methanal and methanoic acid¦ethanal and ethanoic acid¦methane and water¦glucose and water¦These harm the nerve of the eye. Doctors may give ethanol to slow the change.
+6¦A2¦Butan-2-ol is warmed with acidified K₂Cr₂O₇. The product is¦butanone¦butanal¦butanoic acid¦but-1-ene¦A secondary alcohol gives a ketone, and the orange colour turns green.
+6¦A3¦Compound P, C₃H₆O, gives a silver mirror. With NaBH₄ it gives¦propan-1-ol¦propan-2-ol¦propanoic acid¦propane¦The mirror shows an aldehyde, so P is propanal, which is reduced to a primary alcohol.
+6¦C2¦Aspirin is made when the –OH group of salicylic acid reacts with ethanoic anhydride. The new group is an¦ester¦amide¦ether¦aldehyde¦Its water solution slowly breaks up again and then smells of vinegar.
+6¦A3¦A diprotic organic acid of 0.45 g needs 100 cm³ of 0.1 M NaOH. Its molar mass is¦90¦45¦180¦60¦0.01 mol of NaOH meets 0.005 mol of the acid, and 0.45/0.005 = 90. It is ethanedioic acid.
+6¦C2¦An egg white turns solid in boiling water. The part of the protein that stays unchanged is its¦primary structure¦secondary structure¦tertiary structure¦quaternary structure¦Heat breaks weak bonds, not peptide bonds.
+6¦C2¦Olive oil is liquid and butter fat is solid at room temperature, because the oil has more¦double bonds in its chains¦glycerol in its molecules¦nitrogen in its chains¦hydrogen in its chains¦Bent chains do not pack closely, so the melting point is lower.
+6¦R1¦The bond that joins two glucose units in maltose is called¦glycosidic¦peptide¦ester¦hydrogen¦One molecule of water is lost when it forms.
+6¦C2¦Acid rain is formed mostly when these gases dissolve in water:¦SO₂ and NO₂¦O₂ and N₂¦CO and CH₄¦H₂ and NH₃¦They give sulfuric and nitric acids, which bring the pH below 5.6.
+6¦R1¦Nylon-6,6 is formed by condensation of a diamine with a¦dicarboxylic acid¦diol¦dialdehyde¦diene¦Hexanedioic acid and 1,6-diaminohexane join through amide links and lose water.
