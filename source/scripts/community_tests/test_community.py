@@ -53,6 +53,13 @@ async def main():
         S = ctl(dump='cfsubs/')['db']; pend = [k for k, v in S.items() if v['status'] == 'pending']; T1 = pend[0].split('/')[1]
         ok('the post waits for approval and is not public', len(pend) == 1 and get('/community/' + T1)[0] == 404 and T1 not in get('/community')[1] and T1 not in get('/sitemap-community.xml')[1])
         await ali.goto(B + '/community-me'); await ali.wait_for_selector('.st-pending'); ok('the student sees it as waiting', True)
+        # ---- not logged in: the text is kept and the sending goes on after login (1 Jan 2027: a student thought the post was sent)
+        nn = await who(''); await nn.goto(B + '/community-ask?cat=pms'); await nn.wait_for_selector('#cfask form'); await nn.fill('[name=title]', 'Which newspaper is best for PMS preparation?'); await nn.fill('[name=body]', 'I have one hour a day for the newspaper.'); await nn.wait_for_timeout(6200); await nn.click('#cfask button[type=submit]'); await nn.wait_for_selector('#loginmount form')
+        ok('the login page says the post is not sent yet', 'not been sent' in await nn.inner_text('#loginmount')); ctl(user={'uid': 'u_new', 'token': {'email': 'new@x.com', 'email_verified': True}})
+        await nn.evaluate('localStorage.setItem("fakeuser", %s)' % json.dumps(json.dumps({'uid': 'u_new', 'name': 'New Student', 'email': 'new@x.com', 'v': True}))); await nn.goto(B + '/community-ask?cat=pms'); await nn.wait_for_selector('dialog [name=u]')
+        ok('after login the username step opens by itself', 'not sent until' in await nn.inner_text('dialog')); await nn.click('dialog [data-x]'); await nn.wait_for_timeout(300); ok('cancelling says plainly that nothing was sent', 'NOT been sent' in await nn.inner_text('#cfask .cf-msg'))
+        await nn.click('#cfask button[type=submit]'); await nn.wait_for_selector('dialog [name=u]'); await nn.fill('[name=u]', 'New_S'); await nn.check('[name=r]'); await nn.click('dialog .btn.red'); await nn.wait_for_selector('.okbox')
+        W = [k for k, v in ctl(dump='cfsubs/')['db'].items() if v['name'] == 'New_S']; ok('the post then arrives', len(W) == 1, W); await nn.goto(B + '/community-me'); await nn.wait_for_selector('[data-m=cancel]'); await nn.click('[data-m=cancel]'); await nn.wait_for_timeout(300)
         # ---- desk: approve
         await boss.goto(B + '/community-desk'); await boss.wait_for_selector('.cf-item'); 
         if SHOT: await boss.screenshot(path=SHOT + '/desk.png')
@@ -61,6 +68,9 @@ async def main():
         s, h, hd = get('/community/' + T1); ok('approved: the page is public at a readable address', s == 200 and T1.startswith('why-is-this-option-right') and '<h1' in h and 'Ali_K' in h, (s, T1)); ok('no real name, email or account ID on the page', not any(x in h for x in ('Ali Khan', 'ali@x.com', 'u_ali')))
         ok('an unanswered short question is kept out of Google', 'content="noindex"' in h and T1 not in get('/sitemap-community.xml')[1]); ok('CDN caching is set', 's-maxage' in hd.get('netlify-cdn-cache-control', ''), hd)
         await boss.wait_for_timeout(300); ok('the author gets the approval email', any('Your post is on' in m['subject'] for m in ctl()['mails']), ctl()['mails'])
+        n2 = await who(''); await n2.goto(B + '/community/' + T1); await n2.wait_for_selector('#cfreply textarea'); await n2.fill('#cfreply textarea', 'My reply was written before login.'); await n2.wait_for_timeout(6200); await n2.click('#cfreply button[type=submit]'); await n2.wait_for_selector('#loginmount form')
+        await n2.evaluate('localStorage.setItem("fakeuser", %s)' % json.dumps(json.dumps({'uid': 'u_new2', 'name': 'Second Student', 'email': 'new2@x.com', 'v': True}))); ctl(user={'uid': 'u_new2', 'token': {'email': 'new2@x.com', 'email_verified': True}}); await n2.goto(B + '/community/' + T1); await n2.wait_for_selector('dialog [name=u]'); await n2.fill('[name=u]', 'Second_S'); await n2.check('[name=r]'); await n2.click('dialog .btn.red'); await n2.wait_for_selector('#cfreply .okbox')
+        W = [k for k, v in ctl(dump='cfsubs/')['db'].items() if v['name'] == 'Second_S' and v['body'] == 'My reply was written before login.']; ok('a reply written before login arrives after it', len(W) == 1, W); await n2.goto(B + '/community-me'); await n2.wait_for_selector('[data-m=cancel]'); await n2.click('[data-m=cancel]'); await n2.wait_for_timeout(300)
         # ---- answer, comment, votes, accept
         await sara.goto(B + '/community'); await sara.wait_for_timeout(500); ok('the feed lists it; page fits a phone', T1 in await sara.content() and await wide(sara) <= 0)
         ok('only categories in use are shown', await sara.locator('.cf-cats a').count() == 3, await sara.inner_text('.cf-cats'))

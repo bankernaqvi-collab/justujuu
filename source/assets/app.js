@@ -630,7 +630,7 @@ if (lm) {
     location.href = back && back.indexOf('login') < 0 ? back : ROOT + 'account.html';
   };
   const draw = () => {
-    lm.innerHTML = `${previewNote()}<div class="tabs" role="tablist"><button type="button" role="tab" data-t="in" aria-selected="${tab === 'in'}">Log in</button><button type="button" role="tab" data-t="up" aria-selected="${tab === 'up'}">Sign up</button></div>
+    lm.innerHTML = `${previewNote()}${SS.get('jj_cf_go') ? '<p class="notice"><b>Your community post has not been sent yet.</b> Log in or register free, and it goes on by itself. What you wrote is kept.</p>' : ''}<div class="tabs" role="tablist"><button type="button" role="tab" data-t="in" aria-selected="${tab === 'in'}">Log in</button><button type="button" role="tab" data-t="up" aria-selected="${tab === 'up'}">Sign up</button></div>
       <form class="f" id="lf" novalidate>
         ${tab === 'up' ? '<label>Your name<input id="fName" autocomplete="name" required></label>' : ''}
         <label>Email<input id="fEmail" type="email" autocomplete="email" required></label>

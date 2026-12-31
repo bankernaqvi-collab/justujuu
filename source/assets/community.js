@@ -12,6 +12,10 @@ const err = e => /permission/i.test((e && (e.code || e.message)) || '') ? 'Justu
 let idx = null; const index = () => idx || (idx = fetch('/api/community/index').then(r => r.json()).then(d => { d.st = C.settings(d.st); return d; }).catch(() => { idx = null; return {open: false, st: C.settings(), list: [], fail: 1}; }));
 let member; const loadMember = async () => { if (member !== undefined) return member; if (!me() || !db()) return null; const d = await s().getDoc(s().doc(db(), 'cfmembers', me().uid)); return (member = d.exists() ? d.data() : null); };
 const login = () => { try { SS.set('jj_return', location.href); } catch (e) {} J.goLogin(); };
+/* A student who is not logged in leaves for the login page in the middle of sending. What was written is kept, and the sending goes on by itself after login. */
+let resumed = false; const goSave = o => { try { SS.set('jj_cf_go', JSON.stringify({p: location.pathname, at: Date.now(), ...o})); } catch (e) {} };
+const goTake = () => { let g = null; try { g = JSON.parse(SS.get('jj_cf_go') || 'null'); } catch (e) {} if (!g || g.p !== location.pathname || Date.now() - g.at > 36e5 || !me()) return null; try { SS.set('jj_cf_go', ''); } catch (e) {} return (resumed = true, g); };
+const NOTSENT = 'Your post has NOT been sent yet. ';
 
 /* A username is chosen once, at the first post or vote. The real name and email are never shown. */
 function sheet(html) { const d = document.createElement('dialog'); d.className = 'cf-dialog'; d.innerHTML = html; document.body.appendChild(d); d.addEventListener('close', () => d.remove()); d.showModal(); return d; }
@@ -26,8 +30,8 @@ async function need() {
   }
   return new Promise(res => {
     const sug = ((me().name || '').replace(/[^A-Za-z]/g, '').slice(0, 10) || 'student') + Math.floor(100 + Math.random() * 900);
-    const d = sheet(`<form class="askform"><h2>Choose your username</h2><p>This is the only name other people see. Do not use your phone number or full name. It cannot be changed later.</p><label>Username<input name="u" maxlength="20" autocomplete="off" value="${esc(sug)}"></label>
-      <label class="chkline"><input type="checkbox" name="r"> <span>I have read the <a href="/community-rules" target="_blank">community rules</a>.</span></label><p class="cf-msg" role="alert"></p><div class="btns"><button class="btn red" type="submit">Save</button><button class="btn ghost" type="button" data-x>Cancel</button></div></form>`);
+    const d = sheet(`<form class="askform"><h2>One last step: choose your username</h2><p><b>Your post is not sent until you press Save here.</b> This is the only name other people see. Do not use your phone number or full name. It cannot be changed later.</p><label>Username<input name="u" maxlength="20" autocomplete="off" value="${esc(sug)}"></label>
+      <label class="chkline"><input type="checkbox" name="r"> <span>I have read the <a href="/community-rules" target="_blank">community rules</a>.</span></label><p class="cf-msg" role="alert"></p><div class="btns"><button class="btn red" type="submit">Save and continue</button><button class="btn ghost" type="button" data-x>Cancel</button></div></form>`);
     let done = false; d.addEventListener('close', () => { if (!done) res(false); }); $('[data-x]', d).onclick = () => d.close();
     $('form', d).onsubmit = async ev => {
       ev.preventDefault(); const f = ev.target, n = f.u.value.trim(), msg = $('.cf-msg', d);
@@ -36,7 +40,7 @@ async function need() {
       const b = s().writeBatch(db()), m2 = {name: n, role: 'member', status: 'ok', expert: '', until: null, joined: s().serverTimestamp()};
       b.set(s().doc(db(), 'cfmembers', me().uid), m2); b.set(s().doc(db(), 'cfnames', n.toLowerCase()), {uid: me().uid});
       try { await b.commit(); member = m2; LS.set('jj_cf', 1); done = true; d.close(); ga('community_join', {}); res(m2); }
-      catch (e) { msg.textContent = /permission/i.test(e.code || e.message || '') ? 'That username is taken or not allowed. Please try another.' : err(e); }
+      catch (e) { ga('community_error', {step: 'username', code: String(e.code || e.message).slice(0, 60)}); msg.textContent = NOTSENT + (/permission/i.test(e.code || e.message || '') ? 'That username is taken or not allowed. Please try another.' : err(e)) + ` (${e.code || 'error'})`; }
     };
   });
 }
@@ -47,13 +51,14 @@ const born = Date.now();
 async function suspicious(form) {   // a small human check, shown only when something looks automatic
   if (form && form.website && form.website.value) return 'no';
   const n = LS.get('jj_cf_times', []).filter(t => t > Date.now() - 36e5).length;
-  if (Date.now() - born > 6000 && n < 4) return '';
+  if ((resumed || Date.now() - born > 6000) && n < 4) return '';
   const a = 2 + Math.floor(Math.random() * 7), b = 2 + Math.floor(Math.random() * 7);
   return new Promise(res => { const d = sheet(`<form class="askform"><h2>Quick check</h2><label>What is ${a} plus ${b}?<input name="v" inputmode="numeric" autocomplete="off"></label><div class="btns"><button class="btn red">Continue</button></div></form>`); let ok = 'no';
     d.addEventListener('close', () => res(ok)); $('form', d).onsubmit = ev => { ev.preventDefault(); if (+ev.target.v.value === a + b) ok = 'fast'; d.close(); }; });
 }
 async function submit(x, form) {
-  const m = await need(); if (!m) return null;
+  await ready; if (!me()) goSave({kind: x.kind, parent: x.parent || '', body: x.kind === 'thread' ? '' : (form && form.body.value) || '', src: x.kind === 'thread' ? '' : (form && form.src && form.src.value) || ''});
+  const m = await need(); if (!m) { if (me()) throw {show: NOTSENT + 'Press the red button again and choose a username.'}; return null; }
   const {st, list} = await index(), mine = LS.get('jj_cf_sent', []);
   const c0 = C.check(x.title || '', x.body, {kind: x.kind, src: x.src, words: st.words});
   if (c0.block.length) throw {show: c0.block.join(' ')};
@@ -70,7 +75,7 @@ async function submit(x, form) {
   b.set(s().doc(db(), 'cfsubs', id), {uid: me().uid, name: m.name, kind: x.kind, type: x.type || '', thread: x.thread || '', parent: x.parent || '', target: x.target || '', tk: x.tk || '', title: x.title || '', body: x.body, cat: x.cat || '',
     page: x.page || '', ptitle: x.ptitle || '', topic: x.topic || '', qid: x.qid || '', ctx: x.ctx || '', lang: C.langOf((x.title || '') + x.body), src: x.src || '', flags: c.flags, notify: mail, email: mail ? me().email : '', ev: tok.claims.email_verified === true, at: now, status: 'pending'});
   if (x.kind === 'thread') b.set(s().doc(db(), 'cffollows', me().uid + '_' + id), {uid: me().uid, t: id, mail, email: mail ? me().email : '', at: now});
-  await b.commit();
+  try { await b.commit(); } catch (e) { ga('community_error', {step: 'send', code: String(e.code || e.message).slice(0, 60)}); throw {show: NOTSENT + err(e) + ` (${e.code || 'error'})`}; }
   LS.set('jj_cf_sent', [(x.title || '') + ' ' + x.body.slice(0, 400), ...mine].slice(0, 6)); LS.set('jj_cf_times', [Date.now(), ...LS.get('jj_cf_times', [])].slice(0, 20));
   ga('community_submit', {kind: x.kind, category: x.cat || ''});
   J.fb.au.currentUser.getIdToken().then(t => fetch('/api/community-mail', {method: 'POST', headers: {'content-type': 'application/json', authorization: 'Bearer ' + t}, body: JSON.stringify({alert: id})})).catch(() => {});
@@ -86,7 +91,7 @@ function replyForm(box, kind, parent, label) {
   f.onsubmit = async ev => { ev.preventDefault(); const btn = $('button', f), msg = $('.cf-msg', f), body = f.body.value.trim(); if (body.length < 3) return; btn.disabled = true; msg.textContent = '';
     try { const src = f.src ? f.src.value.trim() : ''; const id = await submit({kind, thread: thr.dataset.id, parent, body: body + (src ? '\n\nSource: ' + src : ''), notify: f.notify.checked, cat: thr.dataset.cat}, f); if (id) f.outerHTML = `<p class="okbox">${thanks}</p>`; else btn.disabled = false; }
     catch (e) { btn.disabled = false; msg.textContent = e.show || err(e); } };
-  box.appendChild(f); if (kind !== 'answer') f.body.focus();
+  box.appendChild(f); if (kind !== 'answer') f.body.focus(); return f;
 }
 
 /* ---------- a discussion ---------- */
@@ -120,6 +125,10 @@ if (thr) (async () => {
     b.disabled = false;
   });
   await ready; if (!me() || !db()) return;
+  const go = goTake(); if (go && go.body) {
+    const at = go.parent && $(`.cf-acts[data-t="${CSS.escape(go.parent)}"]`, thr), f = go.kind === 'answer' ? $('#cfreply form') : at && replyForm(at.parentNode, 'comment', go.parent, 'Your comment');
+    if (f) { f.body.value = go.body; if (f.src) f.src.value = go.src || ''; f.scrollIntoView({block: 'center'}); f.requestSubmit(); }
+  }
   try {
     const u = me().uid, [vs, st, fo, own] = await Promise.all([s().getDocs(s().query(s().collection(db(), 'cfvotes'), s().where('uid', '==', u), s().where('th', '==', T))), s().getDoc(s().doc(db(), 'users', u, 'community', 'state')),
       s().getDocs(s().query(s().collection(db(), 'cffollows'), s().where('uid', '==', u), s().where('t', '==', T))), s().getDocs(s().query(s().collection(db(), 'cfsubs'), s().where('uid', '==', u)))]);
@@ -178,7 +187,7 @@ if (askp) (async () => {
   if (!d.open) { askp.innerHTML = '<p class="notice">Justujuu Community is not open yet. You can <a href="/ask">ask the Justujuu team</a> now.</p>'; return; }
   const draft = LS.get('jj_cf_draft', null) || {}, cats = d.st.cats.filter(c => c.on !== false), cat = cats.some(c => c.id === g('cat')) ? g('cat') : '';
   if (ch) $('h1').textContent = 'Challenge an answer';
-  askp.innerHTML = `${!me() ? '<p class="notice">You can write now; you will be asked to <a href="/login">log in or register free</a> before it is sent. Your draft is kept.</p>' : ''}
+  askp.innerHTML = `${!me() ? '<p class="notice">You can write now; you will be asked to <a href="/login" data-li>log in or register free</a> before it is sent. Your draft is kept.</p>' : ''}
   <form class="askform card cf-form" style="padding:18px">${x0.ctx || x0.page ? `<div class="cf-ref"><b>About:</b> ${esc(x0.topic || x0.ptitle)}${x0.qid ? ' (ID ' + esc(x0.qid) + ')' : ''}${x0.ctx ? `<p dir="auto">${esc(x0.ctx)}</p>` : ''}</div>` : ''}
   ${ch ? '' : `<label>What is it?<select name="type"><option value="question">A question</option><option value="experience">My exam or interview experience</option><option value="discussion">A topic to discuss</option></select></label>`}
   <label>${ch ? 'What is wrong, in one line' : 'Title'}<input name="title" maxlength="140" dir="auto" required placeholder="${ch ? 'For example: The answer should be B, Article 63A' : 'For example: How many hours a day are enough for CSS Pakistan Affairs?'}"></label><div id="cfsim" aria-live="polite"></div>
@@ -188,11 +197,11 @@ if (askp) (async () => {
   <input name="website" tabindex="-1" autocomplete="off" class="cf-hp" aria-hidden="true"><label class="chkline"><input type="checkbox" name="notify" checked> <span>Email me when it is checked and when someone answers</span></label>
   <p class="note">Everyone can read it once it is approved. No phone numbers, emails, adverts or leaked papers. <a href="/community-rules" target="_blank">Rules</a></p><p class="cf-msg" role="alert"></p>
   <div class="btns"><button class="btn red" type="submit">${ch ? 'Send challenge' : 'Send for approval'}</button><button class="btn ghost" type="button" data-pre>Preview</button></div><div id="cfpre"></div></form>`;
-  const f = $('form', askp), sim = $('#cfsim'); let seen = false;
-  if (draft.k === (x0.qid || x0.page) && !f.title.value) { f.title.value = draft.title || ''; f.body.value = draft.body || ''; f.src.value = draft.src || ''; if (draft.cat) f.cat.value = draft.cat; }
+  const f = $('form', askp), sim = $('#cfsim'), li = $('[data-li]', askp); let seen = false; if (li) li.onclick = ev => { ev.preventDefault(); login(); };
+  if (draft.k === (x0.qid || x0.page) && !f.title.value) { f.title.value = draft.title || ''; f.body.value = draft.body || ''; f.src.value = draft.src || ''; if (draft.cat) f.cat.value = draft.cat; if (draft.type && f.type) f.type.value = draft.type; }
   const close = () => C.similar(f.title.value + (x0.qid ? '' : ''), d.list).concat(x0.qid ? d.list.filter(y => y.q === x0.qid).map(x => ({x, s: 1})) : []).filter((y, i, a) => a.findIndex(z => z.x.id === y.x.id) === i);
   const look = () => { const L = f.title.value.trim().length > 7 || x0.qid ? close() : []; sim.innerHTML = L.length ? `<div class="cf-sim"><b>Already discussed? Please look first.</b><ul>${L.map(y => `<li dir="auto"><a href="/community/${y.x.id}" target="_blank">${esc(y.x.t)}</a>${y.x.n ? ' (' + C.plural(y.x.n, 'answer') + ')' : ''}</li>`).join('')}</ul></div>` : ''; return L; };
-  const keep = () => { LS.set('jj_cf_draft', {k: x0.qid || x0.page, title: f.title.value, body: f.body.value, src: f.src.value, cat: f.cat.value}); $('#cfcount').textContent = `${f.body.value.length} / ${d.st.maxBody}`; };
+  const keep = () => { LS.set('jj_cf_draft', {k: x0.qid || x0.page, title: f.title.value, body: f.body.value, src: f.src.value, cat: f.cat.value, type: f.type ? f.type.value : ''}); $('#cfcount').textContent = `${f.body.value.length} / ${d.st.maxBody}`; };
   let tm; f.addEventListener('input', () => { keep(); clearTimeout(tm); tm = setTimeout(look, 350); }); keep(); look();
   $('[data-pre]', f).onclick = () => { $('#cfpre').innerHTML = `<div class="cf-post"><h3 dir="auto">${esc(f.title.value)}</h3><div class="cf-b">${C.rich(f.body.value)}</div></div>`; };
   f.onsubmit = async ev => {
@@ -204,6 +213,7 @@ if (askp) (async () => {
       if (id) { LS.set('jj_cf_draft', null); askp.innerHTML = `<p class="okbox">${thanks}</p><p><a class="btn" href="/community">Back to the community</a></p>`; } else btn.disabled = false; }
     catch (e) { btn.disabled = false; msg.textContent = e.show || err(e); }
   };
+  if (goTake() && f.title.value && f.body.value) { seen = true; f.scrollIntoView({block: 'end'}); f.requestSubmit(); }
 })();
 
 /* ---------- my discussions, saved, following, notifications ---------- */
