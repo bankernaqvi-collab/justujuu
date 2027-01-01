@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(poppins-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:P;src:url(poppins-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:P;src:url(poppins-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:P;src:url(poppins-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:U;src:url(noto-nastaliq-urdu-arabic-700-normal.woff2);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:P;color:#141a3e;background:#999}
+.c{position:relative;width:1080px;overflow:hidden;background:#ffcf3f;margin-bottom:20px}
+.brand{position:absolute;left:64px;top:54px;display:flex;align-items:center;gap:18px;font-weight:700;font-size:40px}.brand img{width:76px;border-radius:19px}
+.free{position:absolute;right:64px;top:62px;background:#141a3e;color:#fff;font-weight:700;font-size:28px;border-radius:99px;padding:12px 28px}
+h1{position:absolute;left:64px;font-weight:800;letter-spacing:-3.5px;line-height:1.06}
+.ur{position:absolute;font-family:U;font-weight:700;direction:rtl;line-height:1.9}
+.opts{position:absolute;left:64px;display:grid}
+.o{display:flex;align-items:center;gap:22px;font-weight:600}
+.o i{font-style:normal;flex:none;border:5px solid #141a3e;border-radius:50%;display:grid;place-items:center;font-weight:700}
+.o.y{font-weight:800}.o.y i{background:#c8102e;border-color:#c8102e;color:#fff}
+.o.n{opacity:.78}
+.phone{position:absolute;border-radius:58px;padding:14px;background:#141a3e;box-shadow:0 30px 60px -18px rgba(70,40,0,.55)}.phone div{border-radius:45px;overflow:hidden}.phone img{display:block;width:100%}
+.foot{position:absolute;left:0;right:0;bottom:0;background:#141a3e;color:#fff;padding:0 64px}
+.foot ol{list-style:none;display:grid}.foot li{display:flex;gap:20px;align-items:center;font-weight:600}.foot li b{flex:none;width:26px;color:#ffcf3f;font-weight:800}
+.cta{display:flex;align-items:center;justify-content:space-between;background:#c8102e;border-radius:24px;font-weight:800;white-space:nowrap}
+.cta span{font-weight:600}.tiny{color:#c9d0ea;font-weight:500}
+#feed{height:1350px}#feed h1{top:158px;font-size:114px}#feed .ur{right:64px;top:560px;font-size:34px;display:none}
+#feed .opts{top:600px;gap:16px;width:560px}#feed .o{font-size:31px;line-height:1.15}#feed .o i{width:62px;height:62px;font-size:28px}
+#feed .phone{width:392px;right:52px;top:548px}#feed .phone div{height:520px}
+#feed .foot{height:368px;padding-top:34px}#feed .foot li{font-size:29px;line-height:1.5}#feed .foot li b{font-size:32px}#feed .cta{margin-top:20px;padding:16px 32px;font-size:42px}#feed .cta span{font-size:27px}#feed .tiny{font-size:20px;margin-top:12px}
+#story{height:1920px}#story .brand{top:120px}#story .free{top:128px}#story h1{top:232px;font-size:122px}#story .ur{display:block;right:64px;top:660px;font-size:46px}
+#story .opts{top:860px;gap:26px;width:560px}#story .o{font-size:32px;line-height:1.15}#story .o i{width:74px;height:74px;font-size:33px}
+#story .phone{width:430px;right:44px;top:830px}#story .phone div{height:600px}
+#story .foot{height:540px;padding-top:48px}#story .foot li{font-size:34px;line-height:1.6}#story .foot li b{font-size:38px}#story .cta{margin-top:30px;padding:24px 34px;font-size:46px}#story .cta span{font-size:28px}#story .tiny{font-size:23px;margin-top:18px}
+</style></head><body>
+<script>
+const B=`<div class="brand"><img src="icon-512.png">Justujuu</div><div class="free">100% free</div>
+<h1>Degree done.<br>Which govt<br>job is yours?</h1><p class="ur">ڈگری مل گئی۔ اب کون سی سرکاری نوکری آپ کی ہے؟</p>
+<div class="opts"><div class="o n"><i>A</i>Ask every uncle</div><div class="o n"><i>B</i>Apply everywhere</div><div class="o n"><i>C</i>Wait for luck</div><div class="o y"><i>D</i>Make my Career Profile</div></div>
+<div class="phone"><div><img src="shot.png"></div></div>
+<div class="foot"><ol><li><b>1</b>Fill in one short form</li><li><b>2</b>Test your skills: know your weak subjects</li><li><b>3</b>See the jobs that fit you, and get new ones by email</li></ol>
+<div class="cta">justujuu.org/career<span>Start today</span></div><p class="tiny">Guidance only: the official advertisement decides who is eligible.</p></div>`;
+for(const i of['feed','story'])document.body.insertAdjacentHTML('beforeend',`<div class="c" id="${i}">${B}</div>`);
+</script></body></html>
