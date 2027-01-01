@@ -1543,12 +1543,17 @@ document.querySelectorAll('.newsline').forEach(function (n) {
   });
   if (!ul.children.length) { n.remove(); return; }
   var btn = n.querySelector('.nl-btn');
-  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var set = function (stop) { n.classList.toggle('stop', stop); btn.textContent = stop ? '\u25B6' : '\u275A\u275A'; btn.setAttribute('aria-label', stop ? 'Start the moving line' : 'Stop the moving line'); };
+  try { if (localStorage.getItem('jj_nlstop')) set(true); } catch (e) {}
+  btn.onclick = function () { var s = !n.classList.contains('stop'); set(s); try { if (s) localStorage.setItem('jj_nlstop', '1'); else localStorage.removeItem('jj_nlstop'); } catch (e) {} };
+  // phones and laptops with animations switched off: one item at a time, changed every five seconds without any sliding
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var li = ul.children, at = 0; n.classList.add('flip'); li[0].classList.add('on');
+    setInterval(function () { if (n.classList.contains('stop') || (matchMedia('(hover: hover)').matches && ul.matches(':hover')) || ul.contains(document.activeElement)) return; li[at].classList.remove('on'); at = (at + 1) % li.length; li[at].classList.add('on'); }, 5000);
+    return;
+  }
   var one = ul.scrollWidth, times = Math.max(1, Math.ceil(n.clientWidth / one)), base = [].slice.call(ul.children);
   for (var k = 1; k < times * 2; k++) base.forEach(function (li) { var c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); var a = c.querySelector('a'); if (a) a.tabIndex = -1; ul.appendChild(c); });
   n.style.setProperty('--nl', Math.round(one * times / 65) + 's');
   n.classList.add('run');
-  var set = function (stop) { n.classList.toggle('stop', stop); btn.textContent = stop ? '\u25B6' : '\u275A\u275A'; btn.setAttribute('aria-label', stop ? 'Start the moving line' : 'Stop the moving line'); };
-  try { if (localStorage.getItem('jj_nlstop')) set(true); } catch (e) {}
-  btn.onclick = function () { var s = !n.classList.contains('stop'); set(s); try { if (s) localStorage.setItem('jj_nlstop', '1'); else localStorage.removeItem('jj_nlstop'); } catch (e) {} };
 });

@@ -1441,6 +1441,9 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
               f'<p><b>📲 Get the free Justujuu app</b><span>All MCQs, notes and mocks on your phone · practise without internet</span></p>'
               f'<button type="button" class="abtn" data-install hidden>Install now</button><a class="abtn" href="{root}app.html" data-install-alt>Get the app</a>'
               f'<button type="button" class="ax" data-appbar-close aria-label="Hide">✕</button></div></div>\n')
+    # the running line of urgent items goes above everything else on the page (owner, 1 Jan 2027)
+    _nl = re.search(r'<section class="newsline".*?</section>', body, re.S)
+    if _nl: body = body[:_nl.start()] + body[_nl.end():]; appbar = _nl.group(0) + '\n' + appbar
     # Ask Justujuu (owner, 16 Dec 2026): a banner under the header on every page (✕ hides it for 3 days), and at the foot of content pages
     # the questions students asked from that page + an "Ask" link (filled in by app.js from Firestore qa/).
     no_ask = path in ('ask.html', 'answer-desk.html', 'login.html', 'account.html', '404.html', 'offline.html') or path.startswith(('start', 'community'))
@@ -6658,7 +6661,7 @@ def news_line():
         it.append(f'<li data-job data-from="{(d - _dt.timedelta(days=10 if big(j) else 4)).isoformat()}" data-until="{d.isoformat()}" hidden><a href="{h}">⏰ {e(re.sub(r"\bcontract (?=posts|Lecturers)", "", re.sub(r" *[(](?:ETEA project [0-9]+|IPL-[0-9]+|NTS)[)]", "", j["title"])))}: <b data-lastday>last date {d.day} {d:%B}</b></a></li>')
     k = len([1 for n in NEWSLINE if n[1] >= _gj_today.isoformat()])
     first = [x for x in it[:k] if 'href' not in x]; it = first + it[k:] + [x for x in it[:k] if x not in first]   # greeting, jobs by date, exam dates
-    return ('<section class="newsline" aria-label="Urgent news and last dates"><span class="nl-tag">Latest</span><div class="nl-win"><ul>' + ''.join(it) + '</ul></div>'
+    return ('<section class="newsline" aria-label="Urgent news and last dates"><span class="nl-tag"><i aria-hidden="true"></i>Latest</span><div class="nl-win"><ul>' + ''.join(it) + '</ul></div>'
             '<button type="button" class="nl-btn" aria-label="Stop the moving line" title="Stop or start">❚❚</button></section>')
 gj_body = _corner_head('Government jobs', 'Government Jobs in Pakistan',
     'Jobs announced by federal and provincial departments, commissions and testing services: last dates, seats, who can apply, how to apply and the official link. '
@@ -6943,7 +6946,7 @@ def app_screen(path, title, desc, inner):
     write(path, page(path, title, desc, f'<div class="ahome"><span class="ablob b1"></span><span class="ablob b2"></span>{inner}<p class="amotto">Completely free · <span lang="ur">سب کے لیے مفت</span></p></div>', 'home', head_extra=_APPCSS))
 # Front screen: the minimum (owner: "minimum at front, then next"): greeting, PMS card, eight tiles; two tiles open a second screen.
 app_screen('start.html', 'Justujuu app: PMS, CSS and PPSC preparation | Justujuu', 'The Justujuu app home screen.',
-  f"""<div class="atop"><a class="abrand" href="start.html">{LOGO}<b>Justujuu</b><small lang="ur">جستجو</small></a><span class="aright"><a class="astreak" href="revision.html#daily" data-streak hidden>🔥 <b>0</b></a><a class="alog" id="authLink2" href="login.html" aria-label="My account">👤</a></span></div>
+  news_line() + f"""<div class="atop"><a class="abrand" href="start.html">{LOGO}<b>Justujuu</b><small lang="ur">جستجو</small></a><span class="aright"><a class="astreak" href="revision.html#daily" data-streak hidden>🔥 <b>0</b></a><a class="alog" id="authLink2" href="login.html" aria-label="My account">👤</a></span></div>
 <p class="agreet"><span data-greet>Assalam-o-Alaikum</span> 👋<b>What will you study today?</b></p>
 <div class="ahero"><span class="atarget">🎯</span><span class="ahk">PMS GK · Phase I · Sunday 10 January (tentative)</span>
 <p class="adays"><b data-days="2027-01-10">–</b><span>days left<br>to the GK paper</span></p>
