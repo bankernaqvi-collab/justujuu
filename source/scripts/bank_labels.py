@@ -403,3 +403,44 @@ PAST_LABELS = {
  'Everyday Science': ['everyday-science', 'physical-sciences'], 'Basic Computer Studies': ['computer'], 'General Knowledge': ['general-knowledge', 'world-history'],
  'Elections Act 2017': ['elections-law'],
 }
+
+# ---------- questions of mixed topics (audit of 1 Jan 2027: the Analogies drill held calendars, gears and percentages) ----------
+# A broad topic can carry several labels, but each of its questions only tests some of them. (label, subject, start of the topic name)
+# -> (regular expression on "stem | answer", True = only matching questions carry the label, False = all except the matching ones).
+# Used by the skill tests and by mock sections that borrow through a label.
+import re as _re
+_VOC = r'synonym|antonym|idiom|opposite|closest (?:in )?mean|closest meaning|meaning of|\bmeans?\b|proverb|one who|person who|is called|are called|spelt|spelling|inscribed|contrasts with|describe|denote|convey|refers to|::|parallels|is to '
+_WHO = r'who (?:wrote|authored|created)|author of|wrote |which (?:writer|poet|author)|autobiography|memoir of|Turabian'
+ONLY = {
+ ('analogies', 'General Science and Ability for CSS', 'Mental Abilities'): (r'::', True),
+ ('logical-reasoning', 'General Science and Ability for CSS', 'Mental Abilities'): (r'::|odd one out|\bgears?\b|clock|on which day|leap year|\bdie\b|\bcube\b|mirror|letters RTEAH', True),
+ ('sports', 'Current Affairs', 'Sports, Music'): (r'chess|cricket|olympic|world cup|commonwealth games|asian games|athlet|javelin|hockey|polo\b|medal|\bTest (?:win|innings|runs)|batsman|first-class|super league|euro 20|french open|K2|summit|winter ascent|trophy|football|squash|champion|wicket|IOC|Twenty20|T20', True),
+ ('english-vocabulary', 'English', 'Grammar, Usage'): (_VOC, True),
+ ('english-grammar', 'English', 'Grammar, Usage'): (r'synonym|antonym|idiom|\bmeans\b|one who|person who|inscribed|::', False),
+ ('english-vocabulary', 'Past PPSC papers', 'English'): (r'(?!.*(?:' + _WHO + r'|clause))(?:.*(?:' + _VOC + r'))', True),
+ ('english-grammar', 'Past PPSC papers', 'English'): (_WHO + r'|synonym|antonym|idiom|opposite|closest|does .* mean|meaning of|borrow', False),
+ ('english', 'Past PPSC papers', 'English'): (_WHO, False),
+ ('algebra', 'HAT Quantitative Reasoning', 'Past HAT'): (r'f\(x\)', True),
+ ('geometry', 'HAT Quantitative Reasoning', 'Past HAT'): (r'angle|symmetry|area|cube', True),
+ ('probability-statistics', 'HAT Quantitative Reasoning', 'Past HAT'): (r'probability', True),
+ ('geometry', 'Basic Mathematics', 'Mathematical Formulas'): (r'interest|series|0\.004|prime number|kilomet|factoris', False),
+ ('probability-statistics', 'General Science and Ability for CSS', 'Quantitative Ability'): (r'probab|average|median|\bmean\b|\bmode\b|sampl|in how many ways|standard deviation|drawn', True),
+ ('arithmetic', 'General Science and Ability for CSS', 'Quantitative Ability'): (r'probab|angle|circle|polygon|hexagon|diagonal|ladder|hypotenuse|median|sampl|in how many ways|subsets|roots of|then x', False),
+ ('latest-it', 'General Science and Ability for CSS', 'Computers, Networks'): (r'artificial|\bAI\b|machine learning|deepfake|knowledge graph|expert system|inference engine|chatbot|ChatGPT|rewards and penalties|can machines think|neural|language model|2025|2026', True),
+ ('ms-office', 'Computer Science and Information Technology', 'Computer Abbreviations'): (r'keyboard shortcut', True),
+ ('law-international', 'International Relations', 'Approaches to Peace'): (r'international law|treaty|convention|charter|protocol|court|ICC|ICJ|UNCLOS|territorial sea|continental shelf|norm|custom|NPT|article|persona non grata|aggression|self-defence', True),
+ ('books-authors', 'Political Science', 'Western Political'): (r'written by|work of|who wrote|wrote ', True),
+ ('books-authors', 'Political Science', 'Muslim Political'): (r'written by|work of|author of|lectures by|first draft', True),
+}
+ONLY_USED = set()
+def fits(labels, subject, topic, q):
+    """Does this question test at least one of these labels?"""
+    txt = None
+    for l in labels:
+        r = None
+        for (a, b, c), v in ONLY.items():
+            if a == l and b == subject and topic.startswith(c): r = v; ONLY_USED.add((a, b, c)); break
+        if r is None: return True
+        if txt is None: txt = f"{q['q']} | {q['o'][q['a']]}".replace('\n', ' ')
+        if bool(_re.search(r[0], txt, _re.I)) == r[1]: return True
+    return not labels

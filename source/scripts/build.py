@@ -819,8 +819,21 @@ if ELA:
 # One MCQ subject with a topic per law (54 laws + everyday science); each law's notes page lists the chapters of its exam
 # package (a book under notes/judicial-law-...) and the written questions asked on it. Six topic-note books, 54 law books and
 # the mock papers are books with section 'judicial'.
+def _ju_clean(x):
+    """The owner's source file pointed at his working files ("a copy is saved in the project at /mnt/…", "the project's PPC exam
+    package"): readers see Justujuu's notes instead. Also the EUAA report's present address (audit of 1 Jan 2027: the old one gave 404)."""
+    for a, b in [(r' ?(?:A copy is saved|The Pakistan Code text is also saved) (?:in the project )?at [^ ]*judicial-notes/[^ ]*?\.md\.', ''),
+                 (r',? (?:and )?saved (?:at|in|as) [^ ]*?judicial-notes/(?:[^ ]*?\.(?:md|pdf)|sources/)', ''),
+                 (r'Study guide prepared for this project(?:, “13_[^”]*”)?', 'Justujuu study guide'), (r'the study guide prepared for this project', 'the Justujuu study guide'),
+                 (r',? collected in this project', ''), (r'papers as reported used for this project', 'papers as reported'), (r' used for this project', ' we used'),
+                 (r'including some in this project', 'including some on this site'), (r' in this project\b', ' on this site'), (r' in the project\b(?!’)', ' on this site'),
+                 (r'the project’s federal source', 'the federal Pakistan Code'), (r'the project’s ([A-Z][\w-]*(?: [A-Z][\w-]*)*) exam package', r'Justujuu’s \1 law package'),
+                 (r'the project PPC package', 'Justujuu’s PPC law package'), (r'the project notes', 'Justujuu’s notes'), (r'the project’s', 'Justujuu’s'), (r'The project’s', 'Justujuu’s'),
+                 (r'pakistan-country-focus/221-relations-afghanistan', 'pakistan-country-focus/22-regional-context')]:
+        x = re.sub(a, b, x)
+    return x
 _JUF = os.path.join(os.path.dirname(SRC_JSON), 'judicial.json')
-JUD = json.load(open(_JUF, encoding='utf-8')) if os.path.exists(_JUF) else None
+JUD = json.loads(_ju_clean(open(_JUF, encoding='utf-8').read())) if os.path.exists(_JUF) else None
 JUD_NAME = 'Judicial Exams'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import judicial_exams as JX
@@ -2769,13 +2782,13 @@ def _lvmix(lst):
     for row in itertools.zip_longest(h, b):
         out += [x for x in row if x is not None]
     return out
-def _interleave(keys, tidx, tlist, borrow=False):
+def _interleave(keys, tidx, tlist, borrow=False, labs=None):
     """Equal share for every topic: shuffle each topic, then take one question from each in turn."""
     lists = []
     for k in keys:
         sj, t = TOPIC[k]
         if k not in tidx: tidx[k] = len(tlist); tlist.append([t['name'], t['path'], t['npath']])
-        qs = [[q['q'], q['o'], q['a'], tidx[k], q.get('ex', ''), q.get('ref', ''), q.get('lv') or 1] + ([1] if _isp(q) else []) for q in t['qs'] if not q.get('img') and not (borrow and q.get('local'))]
+        qs = [[q['q'], q['o'], q['a'], tidx[k], q.get('ex', ''), q.get('ref', ''), q.get('lv') or 1] + ([1] if _isp(q) else []) for q in t['qs'] if not q.get('img') and not (borrow and q.get('local')) and (not labs or BL.fits([l for l in labs if l in t['labels']], *k, q))]
         rnd.shuffle(qs); lists.append(qs)
     out = []
     for row in itertools.zip_longest(*lists):
@@ -2865,7 +2878,7 @@ for ex in EXAMS:
             return out
         vary = _vary if ex['slug'].startswith('hec-hat') else (lambda x: x)
         own = _lvmix(_fresh(vary(_interleave(keys, tidx, tlist))))
-        rel = _lvmix(_fresh(vary(_interleave(extra, tidx, tlist, True)))) if extra else []
+        rel = _lvmix(_fresh(vary(_interleave(extra, tidx, tlist, True, labs)))) if extra else []
         take = POOL - min(len(rel), int(POOL * 0.4)) if rel else POOL
         qs = own[:take]; qs += rel[:POOL - len(qs)]
         kept = {q[0] for q in qs}
@@ -3249,7 +3262,7 @@ for l, (lname, ldesc) in BL.LABELS.items():
     _sk_seen = set()   # audit J29: the same question and answer from two subjects appears once in a skill test
     for sn, tn in keys:
         sj, t = TOPIC[(sn, tn)]
-        qs = [q for q in t['qs'] if not q.get('img') and not q.get('local')]; srnd.shuffle(qs)
+        qs = [q for q in t['qs'] if not q.get('img') and not q.get('local') and BL.fits([l], sn, tn, q)]; srnd.shuffle(qs)
         _qq = []
         for q in qs:
             _k = (re.sub(r'\s+', ' ', re.sub(r' \[[^\]]*\]$', '', q['q'])).strip().lower(), str(q['o'][q['a']]).strip().lower())
@@ -3277,6 +3290,9 @@ sk_cards = ''.join(f'<section class="band{" soft" if i % 2 else ""}"><div class=
 write('skills.html', page('skills.html', 'Practise by Skill: MCQs from the Whole Question Bank | Justujuu',
       'Practise MCQs by skill across every subject on Justujuu: current affairs, synonyms, reasoning, arithmetic, law and more, each with a mixed test.',
       '<section class="band pagehead"><div class="wrap"><h1>Practise by skill</h1><p>Justujuu keeps one central question bank. Every topic, in whatever subject or exam it was added, is labelled with the skills it tests. Pick a skill to practise everything on it in one place. The same labels feed every mock test, so new material reaches each exam that needs it.</p></div></section>' + sk_cards + yt_band(), 'mcqs'))
+
+for _k in BL.ONLY:
+    if _k not in BL.ONLY_USED: print('WARNING: bank_labels.ONLY rule matches no topic:', _k)
 
 # ---------- search ----------
 write('search.html', page('search.html', 'Search MCQs | Justujuu', 'Search all MCQs with answers by keyword.',
@@ -4034,8 +4050,8 @@ write('feedback.html', page('feedback.html', 'Feedback | Justujuu', 'Tell Justuj
 <p class="note" id="fbcopy" hidden>Please give the address of the page, say which work is yours (or whom you represent) and what you want us to do. We read complaints privately and reply to the email address you give.</p>
 <p class="note" id="fbpriv" hidden>Privacy and account requests are read only by the site owner and are never published. Give the email address you use on Justujuu (or any address where we can reach you) so that we can reply; please do not write your password, CNIC or phone number. To delete your account yourself, log in and use <b>Delete my account</b> on <a href="account.html">My results</a>.</p>
 <div class="btns"><button type="submit" class="btn red">Send feedback</button></div><p class="fbmsg note" role="status"></p></form></div></section>
-<script>(function(){{var k=document.getElementById('fbkind');if(!k)return;var f=k.form,p=document.getElementById('fbpub'),n=document.getElementById('fbpriv');function u(){{var v=k.value,pr=v!=='feedback';p.hidden=pr;n.hidden=v!=='privacy';document.getElementById('fbcopy').hidden=v!=='copyright';document.getElementById('fbmail').hidden=!pr;document.getElementById('fbmsglab').textContent=pr?'Your request or complaint':'Your feedback';f.querySelectorAll('[data-fbopen]').forEach(function(x){{x.hidden=pr;}});if(pr){{f.may_publish.checked=false;f.section.value='';f.rating.value='';}}}}k.addEventListener('change',u);var h={{'#private':'privacy','#copyright':'copyright'}}[location.hash];if(h){{k.value=h;u();k.scrollIntoView();}}}})();</script>
-<script>document.querySelectorAll('form.fbform').forEach(f=>f.addEventListener('submit',async ev=>{{ev.preventDefault();const m=f.querySelector('.fbmsg'),b=f.querySelector('button[type=submit]');if(!f.message.value.trim()){{m.textContent='Please write your feedback first.';return}}b.disabled=true;m.textContent='Sending…';try{{const r=await fetch('/',{{method:'POST',headers:{{'Content-Type':'application/x-www-form-urlencoded'}},body:new URLSearchParams(new FormData(f)).toString()}});if(!r.ok)throw 0;f.reset();m.textContent='Thank you! Your feedback has been sent. If you allowed it, it may appear here after approval.'}}catch(e){{m.textContent='Sorry, your feedback could not be sent just now. Please try again later.'}}b.disabled=false}}));</script>
+<script>(function(){{var k=document.getElementById('fbkind');if(!k)return;var f=k.form,p=document.getElementById('fbpub'),n=document.getElementById('fbpriv');function u(){{var v=k.value,pr=v!=='feedback';p.hidden=pr;n.hidden=v!=='privacy';document.getElementById('fbcopy').hidden=v!=='copyright';document.getElementById('fbmail').hidden=!pr;document.getElementById('fbmsglab').textContent=pr?'Your request or complaint':'Your feedback';f.querySelectorAll('[data-fbopen]').forEach(function(x){{x.hidden=pr;}});if(pr){{f.may_publish.checked=false;f.section.value='';f.rating.value='';}}}}k.addEventListener('change',u);function g(){{var h={{'#private':'privacy','#copyright':'copyright','#feedback':'feedback'}}[location.hash];if(h){{k.value=h;u();k.scrollIntoView();}}}}g();window.addEventListener('hashchange',g);window.addEventListener('popstate',g);window.addEventListener('pageshow',function(){{g();u();}});f.addEventListener('reset',function(){{setTimeout(u);}});}})();</script>
+<script>document.querySelectorAll('form.fbform').forEach(f=>f.addEventListener('submit',async ev=>{{ev.preventDefault();const m=f.querySelector('.fbmsg'),b=f.querySelector('button[type=submit]');if(f.kind&&f.kind.value!=='feedback'&&f.may_publish)f.may_publish.checked=false;if(!f.message.value.trim()){{m.textContent='Please write your feedback first.';return}}b.disabled=true;m.textContent='Sending…';try{{const r=await fetch('/',{{method:'POST',headers:{{'Content-Type':'application/x-www-form-urlencoded'}},body:new URLSearchParams(new FormData(f)).toString()}});if(!r.ok)throw 0;f.reset();m.textContent='Thank you! Your feedback has been sent. If you allowed it, it may appear here after approval.'}}catch(e){{m.textContent='Sorry, your feedback could not be sent just now. Please try again later.'}}b.disabled=false}}));</script>
 <section class="band" id="report-help"><div class="wrap" style="max-width:820px"><h2>Found a mistake in a question?</h2><p>Every question on Justujuu has a <b>⚑ Report a mistake</b> button under it. Tap it, say what is wrong (a source helps), and send. We check each report against a source and correct the question.</p></div></section>
 <form name="report" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="question"><input name="options"><input name="answer"><input name="page"><input name="topic"><textarea name="problem"></textarea><input name="name"><input name="bot-field"></form>
 {yt_band()}""", 'feedback'))
@@ -6661,7 +6677,9 @@ jobs_body = _corner_head('Other exams and job tests', 'Other exams and job tests
 import govjobs as GJ
 from urllib.parse import quote as _q
 GJ.check()
-_gj_today = _dt.date.today()
+_gj_now = _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=5))).strftime('%Y-%m-%dT%H:%M')   # Pakistan time
+_gj_today = _dt.date.fromisoformat(_gj_now[:10])
+def _gj_closed(c): return (c if len(c) > 10 else c + 'T23:59') < _gj_now   # a stated hour counts (audit of 1 Jan 2027)
 GJOBS = sorted((j for j in GJ.all_jobs() if _dt.date.fromisoformat(j['close'][:10]) + _dt.timedelta(days=30) >= _gj_today), key=lambda j: (j['close'], j['title']))
 GJ_UPDATED = max(b['date'] for b in GJ.BATCHES)
 def _gj_when(c):
@@ -6671,9 +6689,9 @@ def _gj_when(c):
         d += f', {12 if hh % 12 == 0 else hh % 12}{":" + mm if mm != "00" else ""} {"am" if hh < 12 else "pm"}' if not (hh == 23 and mm == '59') else ', 11:59 pm'
     return d
 def _gj_card(j):
-    closed = j['close'][:10] < _gj_today.isoformat()
+    closed = _gj_closed(j['close'])
     q = ' '.join([j['title'], j['org'], j['region'], j['summary']] + [' '.join(r) for h, c, rows in j.get('tables', []) for r in rows]).lower()
-    h = [f'<article class="gjob{" gjconf" if j.get("confirm") else ""}" id="{j["id"]}" data-close="{j["close"]}" data-region="{e(j["region"])}" data-q="{e(re.sub(r"\s+", " ", q))}">',
+    h = [f'<article class="gjob{" gjconf" if j.get("confirm") else ""}" id="{j["id"]}" data-last="{j["close"]}" data-region="{e(j["region"])}" data-q="{e(re.sub(r"\s+", " ", q))}">',
          f'<div class="gj-top"><span class="gj-reg">{e(j["region"])}</span>' + ('<span class="gj-tag">Check the official notice</span>' if j.get('confirm') else '')
          + f'<span class="gj-left" data-gjleft>{"Closed" if closed else ""}</span></div>',
          f'<h3>{e(j["title"])}</h3><p class="gj-org">{e(j["org"])}</p>',
@@ -6690,9 +6708,9 @@ def _gj_card(j):
     _msg = f'{j["title"]} · last date {_gj_when(j["close"])}. Details: {DOMAIN}/govt-jobs#{j["id"]}'
     h.append(f'<p class="gj-share"><a href="https://wa.me/?text={_q(_msg)}" target="_blank" rel="noopener">💬 Share on WhatsApp</a> · <button type="button" class="gj-copy" data-copy="{DOMAIN}/govt-jobs#{j["id"]}">🔗 Copy link</button></p></article>')
     return ''.join(h)
-_gj_open = [j for j in GJOBS if not j.get('confirm') and j['close'][:10] >= _gj_today.isoformat()]
-_gj_conf = [j for j in GJOBS if j.get('confirm') and j['close'][:10] >= _gj_today.isoformat()]
-_gj_past = sorted((j for j in GJOBS if j['close'][:10] < _gj_today.isoformat()), key=lambda j: j['close'], reverse=True)
+_gj_open = [j for j in GJOBS if not j.get('confirm') and not _gj_closed(j['close'])]
+_gj_conf = [j for j in GJOBS if j.get('confirm') and not _gj_closed(j['close'])]
+_gj_past = sorted((j for j in GJOBS if _gj_closed(j['close'])), key=lambda j: j['close'], reverse=True)
 _gj_on = [j for j in GJ.all_jobs() if j.get('onsite')]
 _gj_regs = [r for r in GJ.REGIONS if any(j['region'] == r for j in GJOBS)]
 GJ_BOX = ('<section class="band" id="govjobs-link"><div class="wrap"><div class="grehero govhero" role="region" aria-label="Government jobs"><span class="ic" aria-hidden="true">🏛️</span>'
@@ -6711,9 +6729,9 @@ def news_line():
     big = lambda j: bool(j.get('onsite') or (j.get('seats') or 0) >= 50 or j['id'] in NEWS_BIG)   # most students want these: first, and ten days ahead
     for j in sorted(GJOBS, key=lambda j: (not big(j), j['close'])):
         d = _dt.date.fromisoformat(j['close'][:10])
-        if j.get('confirm') or not 0 <= (d - _gj_today).days <= 45: continue
+        if j.get('confirm') or _gj_closed(j['close']) or not 0 <= (d - _gj_today).days <= 45: continue
         h = j['onsite'][0] if j.get('onsite') else 'govt-jobs.html#' + j['id']
-        it.append(f'<li data-job data-from="{(d - _dt.timedelta(days=10 if big(j) else 4)).isoformat()}" data-until="{d.isoformat()}" hidden><a href="{h}">⏰ {e(re.sub(r"\bcontract (?=posts|Lecturers)", "", re.sub(r" *[(](?:ETEA project [0-9]+|IPL-[0-9]+|NTS)[)]", "", j["title"])))}: <b data-lastday>last date {d.day} {d:%B}</b></a></li>')
+        it.append(f'<li data-job data-from="{(d - _dt.timedelta(days=10 if big(j) else 4)).isoformat()}" data-until="{j["close"]}" hidden><a href="{h}">⏰ {e(re.sub(r"\bcontract (?=posts|Lecturers)", "", re.sub(r" *[(](?:ETEA project [0-9]+|IPL-[0-9]+|NTS)[)]", "", j["title"])))}: <b data-lastday>last date {d.day} {d:%B}</b></a></li>')
     k = len([1 for n in NEWSLINE if n[1] >= _gj_today.isoformat()])
     first = [x for x in it[:k] if 'href' not in x]; it = first + it[k:] + [x for x in it[:k] if x not in first]   # greeting, jobs by date, exam dates
     return ('<section class="newsline" aria-label="Urgent news and last dates"><span class="nl-tag"><i aria-hidden="true"></i>Latest</span><div class="nl-win"><ul>' + ''.join(it) + '</ul></div>'
@@ -6741,13 +6759,15 @@ gj_body = _corner_head('Government jobs', 'Government Jobs in Pakistan',
 {tbl(['Job', 'Tested by', 'Pattern and subjects', 'Prepare'], [[e(a), e(b), e(c), ' · '.join(f'<a href="{h}">{e(l)}</a>' for h, l in L) or 'Not possible yet: no subjects published'] for a, b, c, L in GJ.TESTS])}</div></section>
 <section class="band soft" id="past"{'' if _gj_past else ' hidden'}><div class="wrap"><h2>Recently closed</h2><p class="note">The last date has passed. If you applied, keep preparing: <a href="job-tests.html#closed">tests coming up</a>.</p>
 <div class="gjgrid" id="gjpast">{''.join(_gj_card(j) for j in _gj_past)}</div></div></section>
-<section class="band"><div class="wrap"><h2>How this board is made</h2><p>Each job is read from the department’s or commission’s own notice, the National Jobs Portal or the testing service, and written here in short. Dates are Pakistan time; a job moves to “Recently closed” on its last date and leaves the board a month later. Seat numbers, fees, tests and age limits are given only where the notice states them: a missing fee does not mean there is none. Found a mistake? Use the Feedback button.</p></div></section>
+<section class="band"><div class="wrap"><h2>How this board is made</h2><p>Each job is read from the department’s or commission’s own notice, the National Jobs Portal or the testing service, and written here in short. Dates are Pakistan time; a job moves to “Recently closed” when its last date, or the closing time the notice gives, has passed, and leaves the board a month later. Seat numbers, fees, tests and age limits are given only where the notice states them: a missing fee does not mean there is none. Found a mistake? Use the Feedback button.</p></div></section>
 {wa_band()}
 <script>(function(){{
-var T=new Date();T.setHours(0,0,0,0);var past=document.getElementById('gjpast'),ps=document.getElementById('past');
-document.querySelectorAll('.gjob').forEach(function(a){{var c=a.dataset.close,d=new Date(c.slice(0,10)+'T00:00:00'),n=Math.round((d-T)/864e5),l=a.querySelector('[data-gjleft]');
- if(n<0){{l.textContent='Closed';a.classList.add('gjclosed');if(past&&a.parentNode!==past){{past.appendChild(a);ps.hidden=false;}}return;}}
- l.textContent=n===0?'Last day today':n===1?'1 day left':n+' days left';if(n<=3)a.classList.add('gjsoon');}});
+var past=document.getElementById('gjpast'),ps=document.getElementById('past');
+function tick(){{var now=Date.now(),T=Date.parse(new Date(now+18e6).toISOString().slice(0,10));   // Pakistan time everywhere
+document.querySelectorAll('.gjob').forEach(function(a){{var c=a.dataset.last,end=Date.parse(c.length>10?c+':00+05:00':c+'T23:59:59+05:00'),n=Math.round((Date.parse(c.slice(0,10))-T)/864e5),l=a.querySelector('[data-gjleft]');
+ if(end<now){{l.textContent='Closed';a.classList.remove('gjsoon');a.classList.add('gjclosed');if(past&&a.parentNode!==past){{past.insertBefore(a,past.firstChild);ps.hidden=false;}}return;}}
+ var h=+c.slice(11,13);l.textContent=n===0?'Last day today'+(c.length>10?': until '+(h%12||12)+(c.slice(14,16)==='00'?'':':'+c.slice(14,16))+(h<12?' am':' pm'):''):n===1?'1 day left':n+' days left';if(n<=3)a.classList.add('gjsoon');}});}}
+tick();setInterval(tick,30000);
 var reg='',q=document.getElementById('gjq'),none=document.querySelector('.gj-none');
 function run(){{var w=(q.value||'').toLowerCase().split(' ').filter(Boolean),k=0;document.querySelectorAll('.gjob').forEach(function(a){{var ok=(!reg||a.dataset.region===reg)&&w.every(function(x){{return a.dataset.q.indexOf(x)>=0;}});a.hidden=!ok;if(ok)k++;}});
  document.querySelectorAll('.gjgrid').forEach(function(g){{var s=g.closest('section');if(s&&s.id!=='past')s.hidden=!g.querySelector('.gjob:not([hidden])');}});none.hidden=k>0;}}

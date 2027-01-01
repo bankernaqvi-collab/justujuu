@@ -1109,7 +1109,7 @@ details.faq{border-bottom:1px solid #e1e5ef;padding:10px 0}details.faq summary{c
 .aggr{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}.aggr label{display:flex;flex-direction:column;gap:4px;font-weight:600;flex:1 1 140px}.aggr input{font:inherit;padding:10px;border:1.5px solid #b9c3dd;border-radius:8px;width:100%;min-width:0;background:#fff;color:#141a3e}
 
 /* PMS GK guide: the day of the plan that is today, and the days gone */
-.gkday.now{border-left-color:#0f766e;box-shadow:0 0 0 2px #0f766e33}.gkday.now .wk{color:#0f766e}.gkday.past{opacity:.6}
+.gkday.now{border-left-color:#0f766e;box-shadow:0 0 0 2px #0f766e33}.gkday.now .wk{color:#0f766e}.gkday.past{background:#f3f4f8}.gkday.past .wk{color:#4a5578}
 .gkmix{min-width:640px;border-collapse:collapse}.gkmix th,.gkmix td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}#questions details.faq,#faq details.faq{padding:10px 14px}
 
 /* CSS written exam: timetable maker */
@@ -1260,3 +1260,10 @@ body:has(#careermount) .fbfloat{display:none}.cpbars{margin-bottom:16px}.cpmail 
 .cpdone .cpcard,.cpdone .cpcard .btn.cpgo,.cpdone .nav a,.cpdone .atile.cptile,.nav a[aria-current][href*="career"]{animation:none}.cpdone .cpnew{display:none}
 @media(prefers-reduced-motion:reduce){.cpcard,.cpnew,.cpcard .btn.cpgo,.nav a,.atile.cptile{animation:none!important}}
 .cpcard .btns{margin-bottom:16px}.cpnew{margin-right:4px}
+
+/* Audit of 1 Jan 2027: long web addresses, citations and formulas break inside the page on phones; only wide tables scroll, in their own box */
+main{overflow-wrap:break-word}main article,main .prose,main li,main td,main th,main summary,main h1,main h2,main h3{overflow-wrap:break-word}
+.notes a,.prose a,.fns,.fns li{overflow-wrap:anywhere}.grid>*,.facts>*,.xdoors>*{min-width:0}
+.scroll:focus-visible,.tscroll:focus-visible,.gtbl:focus-visible{outline:3px solid #2a3cb0;outline-offset:2px}
+pre{max-width:100%;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}pre code{white-space:inherit}.board-head{flex-wrap:wrap}.board-head>*{min-width:0}.board-head a{white-space:normal}
+.gjob.gjclosed{opacity:1;background:#f6f7fa}.dsheet td a{display:inline-block;padding:4px 0}

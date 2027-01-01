@@ -119,7 +119,7 @@ const card = (x, st) => `<article class="cf-card"><h3 dir="auto"${isUr(x.t) ? ' 
 /* ---------- a discussion ---------- */
 const tag = r => r.label && LABEL[r.label] ? `<span class="cf-lab ${LABEL[r.label][1]}">${LABEL[r.label][0]}${r.label === 'expert' && r.xt ? ': ' + esc(r.xt) : ''}</span>` : '';
 const fixes = r => (r.fixes || []).length ? `<p class="cf-fix">${r.fixes.map(f => `Corrected ${day(f.at)}: ${esc(f.why)}`).join('<br>')}</p>` : r.edited ? `<p class="cf-fix">Edited ${day(r.edited)}</p>` : '';
-const acts = (id, k, up, extra = '') => `<div class="cf-acts" data-t="${esc(id)}" data-k="${k}"><button type="button" data-a="vote" aria-pressed="false" aria-label="Useful">▲ Useful <b>${up || 0}</b></button>${extra}<button type="button" data-a="report">Report</button></div>`;
+const acts = (id, k, up, extra = '') => `<div class="cf-acts" data-t="${esc(id)}" data-k="${k}"><button type="button" data-a="vote" aria-pressed="false">▲ Useful <b>${up || 0}</b></button>${extra}<button type="button" data-a="report">Report</button></div>`;
 const reply = (r, kids, shut) => `<div class="cf-c" id="${esc(r.id)}"><p class="cf-meta"><b>${esc(r.by)}</b> ${tag(r)} · ${day(r.at)}</p><div class="cf-b"${isUr(r.body) ? ' lang="ur"' : ''}>${rich(r.body)}</div>${fixes(r)}${acts(r.id, 'r', r.up, shut ? '' : '<button type="button" data-a="comment">Reply</button>')}${kids}</div>`;
 function threadHtml(t, rs, st) {
   if (!okPage(t.page)) t = {...t, page: ''};

@@ -190,6 +190,9 @@ const goLogin = () => { SS.set('jj_return', location.href); location.href = ROOT
    [data-phase-text] shows the current stage of its own data-phases; [data-jobcount] counts jobs still open for applications. */
 // A stage date is "YYYY-MM-DD" (the whole day, Pakistan time) or "YYYY-MM-DDTHH:MM" (that time, Pakistan time), e.g. SPSC's 5 pm closing.
 var endT = d => Date.parse(d.length > 10 ? d + ':00+05:00' : d + 'T23:59:59+05:00');
+var clock = d => { const h = +d.slice(11, 13), m = d.slice(14, 16); return (h % 12 || 12) + (m === '00' ? '' : ':' + m) + (h < 12 ? ' am' : ' pm'); };
+// calendar days from today to a date, both in Pakistan, wherever the visitor's phone is
+var pkDays = d => Math.round((Date.parse(d.slice(0, 10)) - Date.parse(new Date(Date.now() + 18e6).toISOString().slice(0, 10))) / 864e5);
 {
   const now = Date.now();
   const phaseOf = el => {
@@ -1357,7 +1360,7 @@ drawAlerts();
 
 // days-left countdowns (PMS GK etc.)
 document.querySelectorAll('[data-countdown]').forEach(el => {
-  const d = (() => { const t = new Date(el.dataset.countdown + 'T00:00:00'), n = new Date(); n.setHours(0, 0, 0, 0); return Math.round((t - n) / 864e5); })();   // calendar days, the same count as the key-dates board
+  const d = pkDays(el.dataset.countdown);   // calendar days, the same count as the key-dates board
   el.textContent = d > 1 ? d + ' days left' : d === 1 ? 'tomorrow' : d === 0 ? 'today' : 'date passed: check the official notice';
 });
 
@@ -1365,7 +1368,8 @@ document.querySelectorAll('[data-countdown]').forEach(el => {
 (function () {
   const now = Date.now();
   document.querySelectorAll('[data-close]').forEach(b => {
-    if (new Date(b.dataset.close + 'T23:59:59').getTime() < now) {
+    if (!b.classList.contains('badge')) return;   // only a status label: never a card or any element with content (audit of 1 Jan 2027)
+    if (endT(b.dataset.close) < now) {
       b.textContent = 'Applications closed · prepare for the test';
       b.classList.add('ok');
     }
@@ -1488,7 +1492,7 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
   const g = document.querySelector('[data-greet]');
   if (g) { const h = new Date().getHours(); g.textContent = h < 5 ? 'Studying late' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : h < 21 ? 'Good evening' : 'Assalam-o-Alaikum'; }
   document.querySelectorAll('[data-days]').forEach(el => {
-    const d = (() => { const t = new Date(el.dataset.days + 'T00:00:00'), n = new Date(); n.setHours(0, 0, 0, 0); return Math.round((t - n) / 864e5); })();   // calendar days, the same count as the key-dates board
+    const d = pkDays(el.dataset.days);   // calendar days, the same count as the key-dates board
     const box = el.closest('.adays');
     if (d > 0) el.textContent = d; else if (box) box.innerHTML = '<span style="font-size:22px;font-weight:700;padding:8px 0">' + (d === 0 ? 'The GK paper is today. Best of luck!' : 'The date has passed: check PPSC for the paper and the result') + '</span>';
   });
@@ -1572,9 +1576,8 @@ Store.onAuth(u => {
 // Job-advertisement pages (owner, 24 Dec 2026, item 5): the closing bar counts the days left and turns into
 // "Applications closed" by itself after the last date, even before the site is rebuilt.
 (function () {
-  const n = new Date(); n.setHours(0, 0, 0, 0);
   document.querySelectorAll('[data-closebar]').forEach(bar => {
-    const d = Math.round((new Date(bar.dataset.closebar.slice(0, 10) + 'T00:00:00') - n) / 864e5), root = document.body.dataset.root || '';
+    const d = pkDays(bar.dataset.closebar), root = document.body.dataset.root || '';
     if (endT(bar.dataset.closebar) < Date.now()) { bar.classList.add('closed'); bar.querySelector('.wrap').innerHTML = `<b>Applications closed on ${bar.dataset.closetext}.</b> This page stays up so that you can prepare for the test; it is updated when the commission announces the test. <a href="${root}job-tests.html">Jobs open now</a>`; return; }
     const s = bar.querySelector('[data-dleft]'); if (s) s.textContent = d === 0 ? (bar.dataset.closebar.length > 10 ? `Today is the last day (until ${bar.dataset.closebar.slice(11)}, Pakistan time).` : 'Today is the last day.') : `${d} day${d === 1 ? '' : 's'} left.`;
   });
@@ -1600,15 +1603,15 @@ document.addEventListener('click', ev => {
 
 // Running line of urgent items (owner, 1 Jan 2027): shows what is current today, then moves; the button, a finger or the mouse stops it
 document.querySelectorAll('.newsline').forEach(function (n) {
-  var d = new Date(), p = function (x) { return (x < 10 ? '0' : '') + x; }, iso = function (x) { return x.getFullYear() + '-' + p(x.getMonth() + 1) + '-' + p(x.getDate()); };
-  var T = iso(d), M = iso(new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1)), ul = n.querySelector('ul'), jobs = 0;
+  var pk = function (x) { return new Date(Date.now() + 18e6 + x * 864e5).toISOString().slice(0, 10); };   // Pakistan's date
+  var T = pk(0), M = pk(1), ul = n.querySelector('ul'), jobs = 0;
   [].slice.call(ul.children).forEach(function (li) {
-    var ok = li.dataset.from <= T && T <= li.dataset.until;
+    var U = li.dataset.until.slice(0, 10), ok = li.dataset.from <= T && endT(li.dataset.until) >= Date.now();
     if (ok && li.hasAttribute('data-job')) ok = ++jobs <= 7;
     if (!ok) { li.remove(); return; }
     li.hidden = false;
     var b = li.querySelector('[data-lastday]');
-    if (b && li.dataset.until === T) b.textContent = 'last date TODAY'; else if (b && li.dataset.until === M) b.textContent = 'last date TOMORROW';
+    if (b && U === T) b.textContent = 'last date TODAY' + (li.dataset.until.length > 10 ? ', until ' + clock(li.dataset.until) : ''); else if (b && U === M) b.textContent = 'last date TOMORROW';
   });
   if (!ul.children.length) { n.remove(); return; }
   var btn = n.querySelector('.nl-btn');
@@ -1626,3 +1629,17 @@ document.querySelectorAll('.newsline').forEach(function (n) {
   n.style.setProperty('--nl', Math.round(one * times / 65) + 's');
   n.classList.add('run');
 });
+
+// Wide tables scroll inside their own box: give that box keyboard focus and a name, but only while it really scrolls (audit of 1 Jan 2027).
+(function () {
+  const set = el => {
+    const wide = el.scrollWidth > el.clientWidth + 1 || (el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY));
+    if (wide && !el.hasAttribute('tabindex')) {
+      let h = el; while (h && !/^H[1-6]$/.test(h.tagName)) h = h.previousElementSibling || (h.parentElement && h.parentElement.tagName !== 'MAIN' ? h.parentElement : null);
+      el.tabIndex = 0; el.setAttribute('role', 'region'); el.dataset.sc = '1';
+      el.setAttribute('aria-label', 'Table' + (h ? ': ' + h.textContent.trim().slice(0, 80) : '') + ' (scroll sideways to see all of it)');
+    } else if (!wide && el.dataset.sc && el !== document.activeElement) ['tabindex', 'role', 'aria-label', 'data-sc'].forEach(a => el.removeAttribute(a));
+  };
+  const all = document.querySelectorAll('.scroll, .tscroll, .gtbl'); if (!all.length || !window.ResizeObserver) return;
+  const ro = new ResizeObserver(es => es.forEach(x => set(x.target))); all.forEach(el => ro.observe(el));
+})();

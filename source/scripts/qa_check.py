@@ -238,6 +238,8 @@ for rel in sorted(x for x in files if x.endswith('.html')):
     m = re.search(r'<title>(.*?)</title>', h, re.S)
     if m and 'noindex' not in h: titles[html.unescape(m.group(1))].append(rel)
     if BANNED.search(re.sub(r'<script.*?</script>', '', h, flags=re.S)): H(f'name of another preparation website on {rel}: {BANNED.search(h).group(0)}')
+    if re.search(r'project-files|judicial-notes/sources|the project’s \w', h): H(f'working-file note of the author left on {rel}')
+    if re.search(r'<(?:article|section|div|li)\b[^>]*\sdata-close=', h): H(f'data-close on a whole card ({rel}): only a badge may carry it, its text is replaced after the date')
     for c, txt in re.findall(r'data-close="([0-9-]+)"[^>]*>([^<]*)<', h):
         if c < today and 'Applications open' in txt: W(f'"Applications open" shown after the last date ({c}) on {rel}')
     base = os.path.dirname(rel)
