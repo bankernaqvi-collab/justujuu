@@ -61680,13 +61680,13 @@
 "t": "ne",
 "m": "Q",
 "s": "$5,000 is invested for 2 years at 5% a year. How many dollars more does compound interest (compounded yearly) earn than simple interest?",
-"a": "12",
-"ex": "Simple interest: 5,000 × 0.05 × 2 = 500. Compound: 5,000 × 1.05² = 5,512, interest 512. Difference = 12: the interest on the first year’s interest (250 × 0.05).",
+"a": "12.5",
+"ex": "Simple interest: 5,000 × 0.05 × 2 = 500. Compound: 5,000 × 1.05² = 5,512.50, interest 512.50. Difference = 12.50: the interest on the first year’s interest (250 × 0.05).",
 "cat": "arith",
 "lv": 2,
 "unit": "$",
 "src": "Justujuu practice, computed (interest diff 2)",
-"id": "GDCA3FFCF1",
+"id": "GF53AAC6E3",
 "fam": "e4cb91"
 },
 {

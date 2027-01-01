@@ -1689,6 +1689,555 @@
    "a": "Good conduct",
    "ex": "Section 562 was headed “Power of Court to release certain convicted offenders on probation of good conduct instead of sentencing to punishment”. Note for your written answers: section 16 of the Probation of Offenders Ordinance 1960 repealed sections 380 and 562 to 564 in the provinces of the then West Pakistan from 1 July 1961, so probation there is now ordered under the Ordinance (sections 4 and 5), not under section 562.",
    "ref": "CrPC s. 562 (repealed in the provinces); Probation of Offenders Ordinance 1960, s. 16"
+  },
+  {
+   "q": "Section 12(2) was added to the CPC in Pakistan in:",
+   "a": "1980",
+   "ex": "Ordinance X of 1980 added section 12(2). A person who challenges a decree for fraud, misrepresentation or want of jurisdiction must apply to the court that passed the final decree; a separate suit does not lie."
+  },
+  {
+   "q": "The Supreme Court held that the officer in charge of a police station must register an FIR on information of a cognizable offence, without first inquiring into its truth, in:",
+   "a": "Muhammad Bashir v SHO Okara Cantt (PLD 2007 SC 539)",
+   "ex": "In Muhammad Bashir the Supreme Court read section 154 CrPC strictly: if the information discloses a cognizable offence, the officer must record it. Whether it is true is a matter for the investigation that follows."
+  },
+  {
+   "q": "The leading recent Supreme Court judgment consolidating the safeguards for identification parades is:",
+   "a": "Kanwar Anwaar Ali (PLD 2019 SC 488)",
+   "ex": "Kanwar Anwaar Ali (PLD 2019 SC 488) brought the earlier rules together: a prior description of the accused, enough similar-looking persons in the line, a separate parade for each accused, and a record of the part each one played."
+  },
+  {
+   "q": "Res judicata is described as:",
+   "a": "Estoppel by record",
+   "ex": "The matter is closed because a competent court has already decided it and the decision stands on the record. In civil suits the rule is in section 11 CPC."
+  },
+  {
+   "q": "\"Res gestae\" (facts forming part of the same transaction) are relevant under:",
+   "a": "Art.19",
+   "ex": "Article 19 covers facts so connected with a fact in issue that they form part of the same transaction, whether they happened at the same time and place or not, such as words cried out during an assault."
+  },
+  {
+   "q": "Facts necessary to establish the identity of any thing or person (the basis of an identification parade) are relevant under:",
+   "a": "Art.22",
+   "ex": "Article 22 makes relevant the facts needed to explain or introduce a fact in issue, or to fix the identity of a person or thing. An identification parade is evidence of that kind; it supports the witness's statement in court."
+  },
+  {
+   "q": "Things said, done or written by a conspirator in reference to the common intention are relevant against each conspirator under:",
+   "a": "Art.23",
+   "ex": "Article 23 first needs reasonable ground to believe that there was a conspiracy. After that, what any one of them said, did or wrote about the common design may be proved against all of them."
+  },
+  {
+   "q": "\"No confession made to a police-officer shall be proved as against a person accused of any offence.\" This is:",
+   "a": "Art.38",
+   "ex": "Article 38 is a complete bar: whatever the officer's rank, a confession made to him cannot be proved against the accused. Article 39 deals with confessions made in police custody, and Article 40 with facts discovered in consequence."
+  },
+  {
+   "q": "A statement by a deceased person as to the cause of his death is relevant under:",
+   "a": "Art.46(1)",
+   "ex": "Article 46(1) lets in a dying declaration about the cause of death or the circumstances that led to it. In Pakistan the maker need not have been expecting death when he spoke."
+  },
+  {
+   "q": "A final judgment of a competent court in probate, matrimonial, admiralty or insolvency jurisdiction is relevant under:",
+   "a": "Art.55",
+   "ex": "Such judgments operate in rem: they fix a legal character or title against everyone, not only against the parties. That is why Article 55 makes them conclusive proof of that character."
+  },
+  {
+   "q": "A party may show that a judgment relevant under Arts.54–56 was delivered by a court not competent, or was obtained by fraud or collusion, under:",
+   "a": "Art.58",
+   "ex": "Article 58 keeps the door open against a judgment obtained by fraud or collusion, or given without competence. The party may prove this in the later case without first having the judgment set aside."
+  },
+  {
+   "q": "\"Oral evidence must, in all cases whatever, be direct\" is the rule in:",
+   "a": "Art.71",
+   "ex": "Article 71 requires the witness who saw, heard or perceived the fact himself. This is the basis of the rule against hearsay. Article 70 says that facts other than the contents of documents may be proved by oral evidence."
+  },
+  {
+   "q": "A document purporting or proved to be thirty years old and produced from proper custody attracts a presumption under:",
+   "a": "Art.100",
+   "ex": "Under Article 100 the court may presume that the signature, handwriting, execution and attestation are genuine. The presumption is discretionary, and it does not prove that the contents are true."
+  },
+  {
+   "q": "When the terms of a contract have been reduced to writing, no evidence of those terms is admissible except the document itself (or secondary evidence where admissible). This is:",
+   "a": "Art.102",
+   "ex": "Article 102 makes the document the only proof of its terms. Article 103 then shuts out oral evidence to contradict, vary, add to or take away from those terms, with listed exceptions such as fraud or mistake."
+  },
+  {
+   "q": "Facts of which the Court must take judicial notice are listed in:",
+   "a": "Art.112",
+   "ex": "Article 111 says that a fact judicially noticed needs no proof, and Article 112 lists the facts the court must notice, such as the laws of Pakistan and the seals of courts."
+  },
+  {
+   "q": "Facts admitted by the parties at the hearing need not be proved under:",
+   "a": "Art.113",
+   "ex": "Article 113 covers facts that the parties agree to admit at the hearing, admit in writing before it, or are taken to have admitted by their pleadings. The court may still ask for other proof."
+  },
+  {
+   "q": "A tenant during the continuance of the tenancy cannot deny the title of his landlord. This rule is in:",
+   "a": "Art.115",
+   "ex": "Article 115 estops the tenant from denying that the landlord had title when the tenancy began. It also binds a licensee who came in by leave of the person in possession."
+  },
+  {
+   "q": "The burden of proof in a suit lies on the person who would fail if no evidence at all were given on either side. This is:",
+   "a": "Art.118",
+   "ex": "Article 117 states the general rule that whoever asserts must prove. Article 118 gives the working test: ask who would lose if neither side led any evidence."
+  },
+  {
+   "q": "When a fact is especially within the knowledge of any person, the burden of proving it is on him under:",
+   "a": "Art.122",
+   "ex": "Article 122 is an exception to the general burden of proof. In criminal cases it does not relieve the prosecution: the prosecution must first prove its own case."
+  },
+  {
+   "q": "A party may put to his own witness questions which might be put in cross-examination by the adverse party, with the Court's permission, under:",
+   "a": "Art.150",
+   "ex": "Article 150 covers the witness usually called hostile. Permission lies in the court's discretion, and the evidence of such a witness is not thrown out as a whole."
+  },
+  {
+   "q": "A witness may refresh his memory by referring to a writing made by himself at the time of the transaction, under:",
+   "a": "Art.155",
+   "ex": "The writing must have been made at the time of the event, or so soon after it that the facts were fresh in memory. Under Article 155 a witness may also use a writing made by another person that he read at that time and knew to be correct."
+  },
+  {
+   "q": "The improper admission or rejection of evidence is not of itself a ground for a new trial or reversal of a decision under:",
+   "a": "Art.162",
+   "ex": "Article 162 applies where the other evidence was enough to justify the decision, or where the rejected evidence would not have changed it. An error of admission matters only if it affected the result."
+  },
+  {
+   "q": "Production of evidence recorded through modern devices such as video link is allowed by:",
+   "a": "Art.164",
+   "ex": "Article 164 lets the court allow evidence that has become available through modern devices or techniques. Article 46-A and Article 78-A deal with electronic information and the proof of electronic signatures and documents."
+  },
+  {
+   "q": "\"When a criminal act is done by several persons in furtherance of the common intention of all, each is liable as if it were done by him alone.\" This is:",
+   "a": "s.34",
+   "ex": "Section 34 creates no separate offence. It makes each person liable for the act done in furtherance of the intention they shared. Section 149 is different: it rests on membership of an unlawful assembly of five or more."
+  },
+  {
+   "q": "Causing death by an act which, in the ordinary course of nature, is NOT likely to cause death, with intent to cause harm, is:",
+   "a": "Qatl shibh-i-amd (s.315)",
+   "ex": "Section 315 needs an intention to cause harm to the body or mind, and a weapon or act that does not ordinarily cause death. Qatl-i-amd under section 300 needs an intention to kill, or an injury likely to cause death."
+  },
+  {
+   "q": "\"Whoever by force compels, or by any deceitful means induces, any person to go from any place\" commits:",
+   "a": "Abduction (s.362)",
+   "ex": "Section 362 covers a person of any age moved by force or deceit. Abduction is not punishable by itself: it is punished when done with a purpose named in sections such as 364 or 365."
+  },
+  {
+   "q": "\"A dishonest concealment of facts is a deception.\" This is the Explanation to:",
+   "a": "s.415 (cheating)",
+   "ex": "Section 415 defines cheating as deceiving a person so that he delivers property or acts to his harm. The Explanation makes clear that hiding a fact dishonestly deceives as much as a false statement."
+  },
+  {
+   "q": "House-trespass committed after taking precautions to conceal it from the person entitled to exclude the trespasser is:",
+   "a": "Lurking house-trespass (s.443)",
+   "ex": "The mark of section 443 is concealment from the person who has a right to keep the trespasser out. House-breaking under section 445 depends instead on the six listed ways of entering or leaving."
+  },
+  {
+   "q": "A \"public nuisance\" is defined in:",
+   "a": "s.268",
+   "ex": "Section 268 defines it as an act or illegal omission that causes common injury, danger or annoyance to the public or to people living nearby. Section 290 only gives the punishment where no other is provided."
+  },
+  {
+   "q": "The two-limb rule of remoteness was laid down in:",
+   "a": "Hadley v Baxendale (1854)",
+   "ex": "The damages that may be recovered are those arising naturally from the breach, and those that both parties could reasonably have contemplated when they made the contract. Section 73 of the Contract Act 1872 follows the same rule."
+  },
+  {
+   "q": "Performance of the conditions of a proposal is an acceptance of the proposal under:",
+   "a": "s.8",
+   "ex": "Section 8 covers acceptance by conduct: no separate communication is needed when the offeree does what the proposal asks, or accepts the consideration offered with it. A claimed public reward is the usual example."
+  },
+  {
+   "q": "\"Two or more persons are said to consent when they agree upon the same thing in the same sense.\" This is:",
+   "a": "s.13",
+   "ex": "Section 13 is the rule of consensus ad idem. Where the parties have different things in mind, there is no consent at all, which is different from consent that is not free under section 14."
+  },
+  {
+   "q": "A contract is not voidable merely because it was caused by one party being under a mistake as to a matter of fact. This is:",
+   "a": "s.22",
+   "ex": "Section 22 covers a mistake made by one party only. The agreement is void under section 20 when both parties are mistaken about a fact essential to it."
+  },
+  {
+   "q": "When an agreement is discovered to be void, any person who has received any advantage under it is bound to restore it. This is:",
+   "a": "s.65",
+   "ex": "Section 65 applies when an agreement is discovered to be void or a contract becomes void. The benefit must be returned, or compensation paid to the person from whom it was received."
+  },
+  {
+   "q": "Money paid by mistake or under coercion must be repaid under:",
+   "a": "s.72",
+   "ex": "Section 72 prevents unjust enrichment. The duty to repay does not depend on any contract between the parties. Section 70 covers a different case: benefit from a non-gratuitous act."
+  },
+  {
+   "q": "A surety who pays the guaranteed debt is invested with all the rights of the creditor against the principal debtor. This is:",
+   "a": "Subrogation (s.140)",
+   "ex": "Under section 140 the surety steps into the creditor's place once he has paid or performed all that he is liable for. Contribution under section 146 is the claim between co-sureties."
+  },
+  {
+   "q": "Ratification of an act done without authority is provided for in:",
+   "a": "s.196",
+   "ex": "Under section 196 the person for whom the act was done may adopt it or disown it. If he ratifies it, the same effects follow as if he had authorised it beforehand."
+  },
+  {
+   "q": "In the absence of a contract to that effect, an agent cannot personally enforce contracts entered into by him on behalf of his principal, nor is he personally bound by them. This is:",
+   "a": "s.230",
+   "ex": "Section 230 also presumes a contrary contract in three cases: the agent sells for a merchant living abroad, the principal is not disclosed, or the principal cannot be sued."
+  },
+  {
+   "q": "Where a principal, by words or conduct, induces third persons to believe that unauthorised acts of the agent were within his authority, the principal is bound. This is:",
+   "a": "s.237",
+   "ex": "Section 237 is agency by holding out (ostensible authority). The principal is bound because the third person relied on the appearance that the principal himself created."
+  },
+  {
+   "q": "\"A contract is not wholly impossible of performance because a portion of its subject matter, existing at its date, has ceased to exist at the time of performance.\" This is provided by:",
+   "a": "s.13",
+   "ex": "Section 13 of the Specific Relief Act 1877 keeps the contract alive for the rest. Section 56 of the Contract Act applies only when performance as a whole becomes impossible."
+  },
+  {
+   "q": "A vendor with imperfect title who later acquires an interest in the property may be compelled to make good the contract out of that interest under:",
+   "a": "s.18(a)",
+   "ex": "Section 18(a) makes a seller or lessor with a defective title complete the bargain out of the interest he gains later. The other clauses deal with concurrence of other persons, mortgaged property and return of the deposit."
+  },
+  {
+   "q": "Specific performance cannot be enforced against a party whose consideration is so grossly inadequate, judged at the date of the contract, as to be evidence of fraud or undue advantage. This is:",
+   "a": "s.28(a)",
+   "ex": "Section 28(a) protects a party where the price, taken with the circumstances at the date of the contract, points to fraud or undue advantage. An ordinary bad bargain is not enough."
+  },
+  {
+   "q": "A contract in writing may first be rectified and then specifically enforced if the plaintiff has so prayed and the court thinks fit. This is:",
+   "a": "s.34",
+   "ex": "Section 34 lets one suit do both jobs: the court first corrects the writing and then enforces it as corrected. Rectification itself is allowed under section 31 for fraud or mutual mistake."
+  },
+  {
+   "q": "An injunction cannot be granted to stay proceedings in any criminal matter. This is:",
+   "a": "s.56(e)",
+   "ex": "Section 56(e) is one of the listed cases in which an injunction must be refused. A civil court does not stop a criminal case; the remedy lies under the criminal law."
+  },
+  {
+   "q": "The period of a statutory notice before suit (such as s.80 CPC) is:",
+   "a": "Excluded under s.15(2)",
+   "ex": "Section 15(2) of the Limitation Act 1908 leaves out the period of a notice that the law requires before the suit can be filed. Section 13, by contrast, leaves out the defendant's absence from Pakistan."
+  },
+  {
+   "q": "A suit for compensation for breach of a contract in writing registered is governed by:",
+   "a": "Art.116: six years",
+   "ex": "Registration doubles the ordinary period: Article 115 gives three years for breach of a contract that is not in writing registered, and Article 116 gives six."
+  },
+  {
+   "q": "A suit for possession of immovable property by a plaintiff who, while in possession, was dispossessed:",
+   "a": "Twelve years from the dispossession (Art.142)",
+   "ex": "Article 142 counts the twelve years from the date of dispossession or discontinuance of possession. Section 9 of the Specific Relief Act gives a quicker suit based on possession alone, within six months."
+  },
+  {
+   "q": "A suit for redemption of a mortgage is governed by:",
+   "a": "Art.148: sixty years from when the right to redeem accrues",
+   "ex": "Article 148 starts the sixty years when the right to redeem or to recover possession accrues, not on the date of the mortgage deed."
+  },
+  {
+   "q": "Where a person fraudulently or erroneously represents that he can transfer property and later acquires it, the transferee may claim the interest. This is:",
+   "a": "Feeding the grant by estoppel (s.43)",
+   "ex": "Under section 43 the later interest passes at the option of the transferee, as long as the contract of transfer still stands. A later buyer in good faith without notice of that option is protected."
+  },
+  {
+   "q": "A person other than the mortgagor who redeems the mortgage acquires the rights of the mortgagee. This is:",
+   "a": "Subrogation (s.92)",
+   "ex": "Section 92 puts the person who pays into the mortgagee's place for redemption, foreclosure and sale. Marshalling and contribution (sections 81 and 82) settle claims between several securities or several owners."
+  },
+  {
+   "q": "Where immovable property is made security for payment of money without amounting to a mortgage, the transaction is:",
+   "a": "A charge (s.100)",
+   "ex": "Under section 100 a charge transfers no interest in the property; it only makes the property answerable for the money. It may arise by act of the parties or by operation of law."
+  },
+  {
+   "q": "Limitation for a suit for prompt dower is:",
+   "a": "Three years from demand and refusal (Art.103)",
+   "ex": "Prompt dower is payable on demand, so Article 103 counts three years from the demand and refusal. If no demand was made during the marriage, time runs from its end by death or divorce."
+  },
+  {
+   "q": "Limitation for a suit for deferred dower is:",
+   "a": "Three years from dissolution (Art.104)",
+   "ex": "Deferred dower falls due when the marriage ends, so under Article 104 the three years begin when it is dissolved by death or divorce."
+  },
+  {
+   "q": "A Family Court may issue an injunction staying proceedings before a Chairman or Arbitration Council:",
+   "a": "Never; s.22 bars it",
+   "ex": "Section 22 of the Family Courts Act 1964 bars the Family Court from issuing an injunction to, or staying proceedings before, a Chairman or Arbitration Council. The two forums work side by side."
+  },
+  {
+   "q": "The Supreme Court case requiring the pre-emptor to plead the date, time and place of talb-e-muwathibat and the informer is:",
+   "a": "Mian Pir Muhammad v Faqir Muhammad (PLD 2007 SC 302)",
+   "ex": "Each talb must be made within its own time, so the court must know exactly when the pre-emptor learnt of the sale and from whom. A plaint that leaves this out cannot be repaired by evidence later."
+  },
+  {
+   "q": "A District Judge distributes civil business among the courts under his control under:",
+   "a": "Section 15, by written order",
+   "ex": "Section 15 of the Civil Courts Ordinance 1962 needs a written order, so that each court's share of the work is on record. Section 24 CPC is a different power: to transfer or withdraw a particular case."
+  },
+  {
+   "q": "The provisions of the JJSA have overriding effect over other laws by virtue of:",
+   "a": "Section 23",
+   "ex": "Section 23 makes the Juvenile Justice System Act prevail where another law in force says something different, so the ordinary rules of the CrPC give way to it in a child's case."
+  },
+  {
+   "q": "Rape under s.376 PPC is listed in:",
+   "a": "Schedule-II",
+   "ex": "Schedule-II holds the core sexual offences of the Act, which go through its special investigation and special courts. Schedule-I lists connected offences."
+  },
+  {
+   "q": "Offences under ss.21 and 22 of PECA 2016 are listed in:",
+   "a": "Schedule-I",
+   "ex": "Sections 21 and 22 of PECA deal with offences against the modesty of a person and with child pornography. They are placed in Schedule-I, item 3, among the connected offences."
+  },
+  {
+   "q": "Acid attack offences under ss.336A and 336B PPC are listed in:",
+   "a": "Schedule-II",
+   "ex": "Sections 336-A and 336-B PPC punish hurt caused by a corrosive substance. The Act puts them in Schedule-II, item 1, beside rape and gang rape, so its special procedure covers them."
+  },
+  {
+   "q": "Detaining a woman to extract information about the whereabouts of an accused is:",
+   "a": "prohibited by s.4(1)",
+   "ex": "Section 4(1) of the Torture and Custodial Death Act 2022 forbids holding a woman to find out where an accused person is, or to draw evidence from her. Neither a Magistrate's order nor the gravity of the case makes it lawful."
+  },
+  {
+   "q": "The Anti-Money Laundering Act, 2010 is Act number:",
+   "a": "VII of 2010",
+   "ex": "Act VII of 2010 made the earlier Ordinances on money laundering a permanent law. It defines the offence, allows property to be attached and works through the Financial Monitoring Unit."
+  },
+  {
+   "q": "The Protection against Harassment of Women at the Workplace Act, 2010 is Act number:",
+   "a": "IV of 2010",
+   "ex": "Act IV of 2010 requires every organisation to set up an inquiry committee of three members, at least one of them a woman, and provides for an Ombudsperson. It was widened by an amendment in 2022."
+  },
+  {
+   "q": "The 2022 amendment expressly added to s.2(h)(i):",
+   "a": "Stalking or cyber stalking",
+   "ex": "The amendment of 2022 wrote stalking and cyber stalking into the definition of harassment, so messages and online conduct are plainly covered. It also widened the meaning of workplace and employee."
+  },
+  {
+   "q": "The Enforcement of Women's Property Rights Act, 2020 is Act number:",
+   "a": "XII of 2020",
+   "ex": "Act XII of 2020 lets a woman in the Islamabad Capital Territory who is denied ownership or possession of her property complain to the Ombudsperson, instead of starting with a civil suit."
+  },
+  {
+   "q": "The Islamabad Capital Territory Child Protection Act, 2018 is Act number:",
+   "a": "XXI of 2018",
+   "ex": "Act XXI of 2018 deals with the care and protection of children under eighteen in Islamabad, through child protection institutions and officers. It is separate from the Juvenile Justice System Act of the same year."
+  },
+  {
+   "q": "The Zainab Alert, Response and Recovery Act, 2020 is Act number:",
+   "a": "XV of 2020",
+   "ex": "Act XV of 2020 followed the murder of Zainab Ansari in Kasur in 2018. It set up an agency, ZARRA, to raise alerts and trace missing and abducted children."
+  },
+  {
+   "q": "The ICT Prohibition of Corporal Punishment Act, 2021 is Act number:",
+   "a": "XLIX of 2021",
+   "ex": "Act XLIX of 2021 bans corporal punishment of children at school, at work and in care institutions in Islamabad, whatever section 89 PPC may say about punishment in good faith."
+  },
+  {
+   "q": "The ICT Child Marriage Restraint Act, 2025 is Act number:",
+   "a": "XI of 2025",
+   "ex": "Act XI of 2025 fixes eighteen as the minimum age of marriage for both boys and girls in Islamabad. There it replaced the Child Marriage Restraint Act 1929, which allowed sixteen for girls."
+  },
+  {
+   "q": "The Succession Act, 1925 is Act number:",
+   "a": "XXXIX of 1925",
+   "ex": "Act XXXIX of 1925 brought the scattered laws on wills, probate, letters of administration and succession certificates into one Act. Much of it on intestate succession does not apply to Muslims."
+  },
+  {
+   "q": "A person who has paid duty or penalty that another was bound to bear may recover it under:",
+   "a": "section 44",
+   "ex": "Section 44 of the Stamp Act 1899 gives the person who paid a right to recover the amount from the one who, by agreement or by law, should have borne it. The Collector's certificate is conclusive proof of the matters stated in it."
+  },
+  {
+   "q": "The Trusts Act, 1882 was repealed in the Province of Sindh by:",
+   "a": "section 120 of the Sindh Trusts Act, 2020",
+   "ex": "Section 120 of the Sindh Trusts Act 2020 (Sindh Act XXIX of 2020) repealed the old Act only to the extent of Sindh. The other provinces passed Trusts Acts of their own in the same year."
+  },
+  {
+   "q": "After a preliminary decree for partition, the court may issue a commission under:",
+   "a": "O.XXVI r.13",
+   "ex": "Under Order XXVI rule 13 the commissioner makes the partition according to the rights declared in the preliminary decree; the court then acts on his report under rule 14. Land paying revenue is left to the Collector (section 54 CPC)."
+  },
+  {
+   "q": "A substantially true report of the proceedings of a Court of Justice falls within the:",
+   "a": "Fourth Exception",
+   "ex": "The Fourth Exception to section 499 PPC protects a substantially true report of court proceedings, or of their result. Proof that publication was for the public good is not required, as it is under the First Exception."
+  },
+  {
+   "q": "The rule of strict liability for the escape of dangerous things was laid down in:",
+   "a": "Rylands v Fletcher (1868)",
+   "ex": "A person who brings on his land, for a non-natural use, something likely to do harm if it escapes must answer for the damage even without negligence. Donoghue v Stevenson, by contrast, is a case on negligence."
+  },
+  {
+   "q": "\"No tenant shall be evicted from the premises in his possession except in accordance with the provisions of this Ordinance\" is:",
+   "a": "section 13",
+   "ex": "Section 13 of the Sindh Rented Premises Ordinance 1979 makes the Ordinance the only road to eviction: the landlord must go to the Controller on a ground under section 14 or 15, and cannot use force or an ordinary civil suit."
+  },
+  {
+   "q": "The Supreme Court judgment that required consultation with the Chief Justice in appointing judges (the Judges' case) is:",
+   "a": "Al-Jehad Trust v Federation (PLD 1996 SC 324)",
+   "ex": "In the Judges' case the Court held that consultation must be meaningful, and that the Chief Justice's opinion ordinarily binds the executive. Appointments now go through the Judicial Commission under Article 175A."
+  },
+  {
+   "q": "The Supreme Court judgment that directed the separation of the judiciary from the executive is:",
+   "a": "Government of Sindh v Sharaf Faridi (PLD 1994 SC 105)",
+   "ex": "The Court applied Article 175(3), which orders the judiciary to be separated progressively from the executive. It tied independence to financial and administrative freedom from the executive."
+  },
+  {
+   "q": "\"No person shall be compelled to do that which the law does not require him to do\" is found in:",
+   "a": "Article 4(2)(c)",
+   "ex": "Article 4 gives everyone the right to be dealt with according to law, and clause (2)(c) adds that no one can be made to do what the law does not require. It protects every person for the time being in Pakistan, not citizens only."
+  },
+  {
+   "q": "A law that takes away or abridges fundamental rights is void under:",
+   "a": "Article 8(2)",
+   "ex": "Article 8(1) makes existing laws void so far as they conflict with fundamental rights. Article 8(2) looks ahead: the State may not make such a law, and one so made is void to that extent."
+  },
+  {
+   "q": "Protection against being prosecuted or punished for the same offence more than once is in:",
+   "a": "Article 13(a)",
+   "ex": "Article 13 has two limbs: clause (a) on double punishment and clause (b) on self-incrimination. Section 403 CrPC gives the detailed rule on a second trial."
+  },
+  {
+   "q": "Torture for the purpose of extracting evidence is prohibited by:",
+   "a": "Article 14(2)",
+   "ex": "Article 14(1) protects the dignity of man and the privacy of the home; clause (2) forbids torture to extract evidence. The clause contains no exception."
+  },
+  {
+   "q": "The right of access to information in matters of public importance is in:",
+   "a": "Article 19A",
+   "ex": "The 18th Amendment (2010) inserted Article 19A. The right is subject to regulation and reasonable restrictions imposed by law. Article 19 itself deals with freedom of speech and of the press."
+  },
+  {
+   "q": "Most freedoms in Articles 15–19 may be limited only by:",
+   "a": "reasonable restrictions imposed by law for stated purposes",
+   "ex": "The restriction must come from a law, not from an executive order alone; it must be reasonable; and it must serve a purpose named in the Article, such as public order or morality."
+  },
+  {
+   "q": "Judges of the superior courts are appointed through the:",
+   "a": "Judicial Commission of Pakistan under Article 175A",
+   "ex": "Article 175A, added by the 18th Amendment and changed by later amendments, gives the Commission the task of nominating judges. The Supreme Judicial Council has another job: inquiry into a judge's conduct under Article 209."
+  },
+  {
+   "q": "Proceedings of the Supreme Judicial Council cannot be called in question in any court under:",
+   "a": "Article 211",
+   "ex": "Article 211 protects the Council's proceedings, its report to the President and the removal of a judge under Article 209(6). Courts have nevertheless examined claims of mala fides or want of jurisdiction."
+  },
+  {
+   "q": "\"Each High Court shall supervise and control all courts subordinate to it\" is:",
+   "a": "Article 203",
+   "ex": "Article 203 makes the High Court responsible for the subordinate courts of its province. Article 175(2) is different: a court has only the jurisdiction given to it by the Constitution or by law."
+  },
+  {
+   "q": "Scandalising the Court is contempt under:",
+   "a": "Article 204(2)(b)",
+   "ex": "Clause (2)(a) covers interfering with or obstructing the process of the Court or disobeying its order. Clause (2)(b) covers scandalising it, or bringing the Court or a judge into hatred, ridicule or contempt."
+  },
+  {
+   "q": "A court may hold that an alienation purporting to be other than a sale is in fact a sale under:",
+   "a": "section 5(2)",
+   "ex": "Under section 5(2) of the Khyber Pakhtunkhwa Pre-emption Act the court looks at the true nature of the deal, not at its name. A sale written up as a gift or an exchange can therefore still be pre-empted."
+  },
+  {
+   "q": "Facts which support or are inconsistent with an expert's opinion are made relevant by:",
+   "a": "Art.60 QSO",
+   "ex": "Article 59 makes the expert's opinion itself relevant. Article 60 goes further and lets in facts that are not otherwise relevant, if they support his opinion or do not fit with it."
+  },
+  {
+   "q": "The Federal Shariat Court case that held women can be appointed as judges is:",
+   "a": "Ansar Burney v Federation (PLD 1983 FSC 73)",
+   "ex": "The Court held that what the Quran and Sunnah do not forbid is allowed, and that the absence of a precedent is no prohibition. It added that the office of a qazi does not depend on the rules for witnesses."
+  },
+  {
+   "q": "The Quranic verse on women witnesses in financial transactions is:",
+   "a": "Al-Baqarah 2:282",
+   "ex": "Verse 2:282, the verse of debt, asks the parties to write down a debt for a fixed term and to call two men, or a man and two women, as witnesses. Article 17 of the Qanun-e-Shahadat 1984 follows it for financial matters in writing."
+  },
+  {
+   "q": "“Behave with the members of the public with due decorum and courtesy” is a duty under Article:",
+   "a": "3",
+   "ex": "Article 3(a) of the Police Order 2002 opens the list of duties towards the public. Clauses (b) to (d) add promoting amity, guiding the poor, disabled and weak, and helping people in danger. Article 4 lists the general duties of police."
+  },
+  {
+   "q": "A form of residence in which the couple may live with the family of either spouse is:",
+   "a": "Ambilocal",
+   "o": [
+    "Patrilocal",
+    "Neolocal",
+    "Ambilocal",
+    "None of these"
+   ],
+   "ans": "Ambilocal",
+   "ex": "Ambilocal (also called bilocal) residence leaves the couple free to live with or near the family of either spouse. In patrilocal residence they join the husband’s family, and in neolocal residence they set up a new home. The printed paper of CSS 2024 offered “Bilocal” in place of “Patrilocal”; the two words are often used for the same thing, so it had two defensible answers."
+  },
+  {
+   "q": "The legal sources of the Shariah agreed upon by all the jurists are:",
+   "a": "Four",
+   "nq": "In the standard framework of the four Sunni schools, the number of agreed primary sources of the Shariah is:",
+   "o": [
+    "Two",
+    "Four",
+    "Nine",
+    "None of these"
+   ],
+   "ans": "Four",
+   "ex": "They are the Quran, the Sunnah, ijma and qiyas. The printed paper of CSS 2024 said “agreed upon by all the jurists”, which is too wide: the Zahiris reject qiyas, and the Shia Jafari school counts reason (aql) instead. Istihsan, maslahah, urf and istishab are among the disputed sources."
+  },
+  {
+   "q": "Strict liability of a manufacturer to a consumer, without privity of contract, has its roots in:",
+   "a": "Donoghue v. Stevenson (1932)",
+   "nq": "A manufacturer’s duty to take reasonable care towards the ultimate consumer, without any contract between them, was laid down in:",
+   "o": [
+    "Donoghue v. Stevenson (1932)",
+    "Salomon v. Salomon (1897)",
+    "Hadley v. Baxendale (1854)",
+    "None of these"
+   ],
+   "ans": "Donoghue v. Stevenson (1932)",
+   "ex": "The House of Lords held that the maker of a bottled drink owed a duty of care to the person who drank it, although she had not bought it herself. This is liability in negligence: fault must be shown. Strict product liability, where fault need not be proved, came later and mainly through statutes. Salomon is about the separate personality of a company, and Hadley about remoteness of damage."
+  },
+  {
+   "q": "The probability that a leap year selected at random has 53 Sundays is:",
+   "a": "2/7",
+   "nq": "If all seven starting weekdays are taken as equally likely, the probability that a leap year has 53 Sundays is:",
+   "ex": "A leap year has 52 weeks and 2 extra days. The extra pair can begin on any of 7 days, and 2 of the 7 pairs (Saturday–Sunday and Sunday–Monday) include a Sunday: 2/7. In the real calendar the starting days are not exactly equal: of the 97 leap years in a 400-year cycle, 28 have 53 Sundays. Exams expect 2/7."
+  },
+  {
+   "q": "Pakistan's largest gas-producing province today is:",
+   "a": "Sindh",
+   "nq": "In 2026, Pakistan's largest gas-producing province was:",
+   "ex": "Sindh gave about 62 per cent of the country's natural gas in August 2026, ahead of Balochistan (about 20), Khyber Pakhtunkhwa (about 15) and Punjab (about 3). Khyber Pakhtunkhwa led in crude oil.",
+   "ref": "Pakistan Oil and Gas Exploration Activity Report, September 2026, as reported by Profit (checked 1 January 2027)"
+  },
+  {
+   "q": "Pakistan's largest gas-producing field today is:",
+   "a": "Mari",
+   "nq": "In fiscal year 2025–26, Pakistan's largest gas-producing field was:",
+   "ex": "The Mari field at Daharki, Ghotki district, Sindh, has overtaken the ageing Sui field. Its operator, Mari Energies, gave about 32 per cent of the country's gas in 2025–26.",
+   "ref": "Business Recorder, BR Research, December 2026 (checked 1 January 2027)"
+  },
+  {
+   "q": "Pakistan was placed on the FATF grey list (most recently) in:",
+   "a": "June 2018",
+   "nq": "Before its removal in October 2022, Pakistan had last been placed on the FATF grey list in:"
+  },
+  {
+   "q": "Pakistan's latest general elections were held on:",
+   "a": "8 February 2024",
+   "nq": "The general elections that produced Pakistan's sixteenth National Assembly were held on:"
+  },
+  {
+   "q": "The latest text revision of the DSM appeared in:",
+   "a": "2022",
+   "nq": "The text revision of DSM-5, known as DSM-5-TR, appeared in:",
+   "ex": "DSM-5 itself appeared in 2013. A text revision updates the descriptions and adds some items, such as prolonged grief disorder, without a full new edition."
+  },
+  {
+   "q": "In WMO records, the warmest year on record so far is:",
+   "a": "2024",
+   "nq": "In WMO records up to the end of 2025, the warmest year was:"
+  },
+  {
+   "q": "The largest annual emitter of CO2 at present is:",
+   "a": "China",
+   "nq": "In 2024, the largest annual emitter of CO2 was:"
   }
  ],
  "relabel_topics": "Pakistan Current Affairs 2026: ",

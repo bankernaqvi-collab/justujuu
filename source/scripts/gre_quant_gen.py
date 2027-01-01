@@ -193,9 +193,10 @@ def num_factors(r):
 @fam(6)
 def interest_diff(r):
     P = r.choice([1000, 2000, 4000, 5000, 8000, 10000]); rt = r.choice([5, 10, 20])
-    si = P * rt * 2 // 100; ci = P * ((100 + rt) ** 2) // 10000 - P
+    si = F(P * rt * 2, 100); ci = F(P * (100 + rt) ** 2, 10000) - P   # exact: whole-number division had cut $12.50 to $12 (review of 1 Jan 2027)
+    money = lambda x: fm(int(x)) if F(x).denominator == 1 else f'{float(x):,.2f}'
     return NE(f'${fm(P)} is invested for 2 years at {rt}% a year. How many dollars more does compound interest (compounded yearly) earn than simple interest?', ci - si,
-              f'Simple interest: {fm(P)} × {rt/100:g} × 2 = {fm(si)}. Compound: {fm(P)} × {1 + rt/100:g}² = {fm(P + ci)}, interest {fm(ci)}. Difference = {fm(ci - si)}: the interest on the first year’s interest ({fm(P * rt // 100)} × {rt/100:g}).', 'arith', 2, unit='$')
+              f'Simple interest: {fm(P)} × {rt/100:g} × 2 = {money(si)}. Compound: {fm(P)} × {1 + rt/100:g}² = {money(P + ci)}, interest {money(ci)}. Difference = {money(ci - si)}: the interest on the first year’s interest ({money(F(P * rt, 100))} × {rt/100:g}).', 'arith', 2, unit='$')
 
 
 @fam(7)

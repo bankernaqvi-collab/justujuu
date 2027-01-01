@@ -46,6 +46,18 @@ for f in subs:
             if not (0 <= q[2] < len(q[1])): continue
             k = (q[0], str(q[1][q[2]])); i = _qid(*k)
             if _ids.setdefault(i, k) != k: H(f'two questions share the ID {i}: {k[0][:50]} / {_ids[i][0][:50]}')
+# ---- question bank review of 1 Jan 2027: an explanation must say more than the answer (the judicial bank had 93 that only repeated it)
+_nz = lambda s: re.sub(r'[^a-z0-9]+', ' ', str(s).lower()).strip()
+_echo = [(os.path.basename(f), q[0]) for f in glob.glob(DATA + '/judicial-exams.json') for t in json.load(open(f, encoding='utf-8'))['topics'] for q in t['qs']
+         if len(q) > 4 and _nz(q[4]) and _nz(q[4]) in _nz(q[1][q[2]])]
+if _echo: W(f'{len(_echo)} explanation(s) that only repeat the answer, e.g. {_echo[0][0]}: {_echo[0][1][:70]}')
+# the computed GRE interest questions are worked out again here with exact fractions (one key had lost its 50 cents)
+from fractions import Fraction as _Fr
+_gi = 0
+for m in re.finditer(r'\$([\d,]+) is invested for 2 years at (\d+)% a year\. How many dollars more[^"]*", "a": ?"([\d.]+)"', json.dumps(json.load(open(DATA + '/gre-formats.json', encoding='utf-8')))):
+    _gi += 1
+    if _Fr(m.group(3)) != int(m.group(1).replace(',', '')) * _Fr(int(m.group(2)), 100) ** 2: H(f'GRE interest answer wrong: {m.group(0)[:70]} -> {m.group(3)}')
+if not _gi: W('GRE interest check found no questions: has their wording changed?')
 # ---- MDCAT papers, unit questions, sample papers, diagnostic (29 Dec 2026)
 _samp = {}
 for f in glob.glob(DATA + '/mdcat-paper-*.json') + glob.glob(DATA + '/mdcat-q-*.json') + glob.glob(DATA + '/mdcat-sample-*.json') + glob.glob(DATA + '/mdcat-nums-paper-*.json') + glob.glob(DATA + '/mdcat-diagnostic-*.json'):
