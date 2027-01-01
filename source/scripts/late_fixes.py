@@ -134,6 +134,7 @@ NONE_USED = set()
 
 PAST_SRC = re.compile(r'^Past paper', re.I)
 ADAPTED = set(json.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'past_adapted.json'), encoding='utf-8'))['stems'])
+PRINTED = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'past_adapted.json'), encoding='utf-8')).get('printed', {})
 ADAPTED_USED = set()
 
 def past_label(q):
@@ -141,7 +142,7 @@ def past_label(q):
     'Adapted from past paper', so no changed question is shown as the paper's own."""
     if q['q'] in ADAPTED and PAST_SRC.match(q.get('src') or ''):
         q['src'] = 'Adapted from p' + q['src'][1:]; ADAPTED_USED.add(q['q'])
-        q['ex'] = (q.get('ex') or '').rstrip() + ' (Adapted: the wording or options differ from the printed paper so that the question has one clear answer.)'; STAT['past-paper questions labelled adapted'] += 1
+        q['ex'] = (q.get('ex') or '').rstrip() + ' (Adapted: the wording or options differ from the printed paper so that the question has one clear answer.)' + (f" As printed in the CSS {PRINTED[q['q']]['year']} paper: “{PRINTED[q['q']]['text']}”" if q['q'] in PRINTED else ''); STAT['past-paper questions labelled adapted'] += 1
 
 def none_fix(q):
     o = [str(x) for x in q['o']]

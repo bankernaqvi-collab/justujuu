@@ -21,5 +21,76 @@
   "Why is countercurrent exchange in fish gills so efficient?",
   "A form of residence in which the couple may live with the family of either spouse is:",
   "In the standard framework of the four Sunni schools, the number of agreed primary sources of the Shariah is:"
- ]
+ ],
+ "printed": {
+  "A form of residence in which the couple may live with the family of either spouse is:": {
+   "year": "2024",
+   "text": "A residence form gives a couple the option of living with either their husband’s or wife’s family is known as: Bilocal residence / Neolocal / Ambilocal / None of these"
+  },
+  "In C++, a function must change the variable passed to it without using pointer syntax. The parameter should be passed:": {
+   "year": "2026",
+   "text": "A function needs to modify an input variable. How should the parameter be passed? By value / By reference / By pointer / None of these"
+  },
+  "Which language cannot express all four common forms of inheritance through classes?": {
+   "year": "2024",
+   "text": "Which language does not allow for inheritance in all four forms? Kotlin / Java / C++ / None of these"
+  },
+  "Which normal form removes transitive dependencies of non-key attributes on the key?": {
+   "year": "2025",
+   "text": "Which forms are based on the concept of functional dependency? 1NF / 2NF / 3NF / 4NF"
+  },
+  "Boundaries at which earthquakes are only shallow (under about 20 km), with no intermediate or deep ones, are:": {
+   "year": "2024",
+   "text": "Shallow earthquakes, less than 20 km deep, are normally associated with: Convergent plate boundaries / Divergent plate boundaries / Both of them / None of these"
+  },
+  "The leading causes of death in the world in the WHO estimates for 2019 are:": {
+   "year": "2024",
+   "text": "According to WHO, … are the leading causes of death at global level. Cancer, Ischemic heart disease and stroke / AIDs, Ischemic heart disease and Cancer / Ischemic heart disease, stroke and chronic obstructive pulmonary disease / None of these"
+  },
+  "In the standard framework of the four Sunni schools, the number of agreed primary sources of the Shariah is:": {
+   "year": "2024",
+   "text": "Agreed upon legal sources of Shariah among all jurists are: Two / Four / Nine / None of these"
+  },
+  "The term “Khabar Wahid” is used for a hadith:": {
+   "year": "2024",
+   "text": "Term “Khabar Wāḥid” is used for Ḥadīth: Which is narrated by single narrator / In which Tauḥīd is stated / Which is Mutawātir / Other than Mutawātir"
+  },
+  "In the view of the Mutazila, the Will of Allah can be traced:": {
+   "year": "2024",
+   "text": "According to the Mu’tazila, the Will of Allah Almighty can be traced: Only by reasoning (Aqal) / Based on both revelation (Waḥī) and reasoning (Aqal) / Only by revelation (Waḥī) / None of these"
+  },
+  "In the classical Hanafi view, A fires at his enemy with intent to kill, but the shot kills another person by accident. A is liable for:": {
+   "year": "2024",
+   "text": "A fired at his enemy with the intention of murder, which accidentally hit someone else and killed him. A is liable to punishment for: Qatl-i-‘Amad / Qatl-i-Khaṭā / Qatl Shibh-i-‘Amad / None of these"
+  },
+  "Two coaxial coils, P and Q, carry equal currents in the same direction and are pushed toward each other. The currents:": {
+   "year": "2024",
+   "text": "Two identical coaxial coils P and Q carrying equal amount of current in the same direction are brought nearer. The current in: P increases while in Q decreases / Q increases while in P decreases / Both P and Q increases / Both P and Q decreases"
+  },
+  "The Bohr model of the atom is based on:": {
+   "year": "2026",
+   "text": "Bohr’s Atomic Model is based upon: Einstein’s relativistic theory / Classical theory / Planks quantum theory / Both of the last two"
+  },
+  "On the four scales of measurement, data from a five-point Likert scale are:": {
+   "year": "2026",
+   "text": "Five-point Likert scales (Strongly Disagree, Disagree, Neutral, Agree, Strongly Agree) are frequently used to measure motivations and attitudes. A Likert scale is a: Discrete variable / Ordinal variable / Categorical variable / All of these"
+  },
+  "The sample mean is called a:": {
+   "year": "2026",
+   "text": "A numerical value used as a summary measure for a sample, such as sample mean, is known as a: Parameter / Estimator / Estimate / Statistic"
+  },
+  "The probability that the 5th success occurs on a given trial follows the:": {
+   "year": "2026",
+   "text": "In a random experiment of n trials, with fixed probability of success, the probability to observe at 5th success is modeled by the following distribution: Binomial / Poisson / Uniform / Normal"
+  },
+  "Why is countercurrent exchange in fish gills so efficient?": {
+   "year": "2026",
+   "text": "A counter-current exchange mechanism in gill respiration increases efficiency because: Blood and water flow in the same direction / It prevents CO₂ diffusion / Blood meets water with decreasing oxygen concentrations / None of these"
+  },
+  "Fixed costs are $200,000, variable cost $20 a unit and price $50. Break-even units are:": {
+   "year": "2025",
+   "text": "A company has an annual fixed cost of $200,000/-, a variable cost of $20 per unit, and a selling price of $50 per unit. How many units must the company sell to break even? 8,000 / 7,000 / 6,000 / 10,000"
+  }
+ },
+ "_note_printed": "printed = FPSC's own wording and options, copied from the paper on our site (options separated by /), shown under the answer. Not yet found: Spanish Islam (2023 special exam), Evidence without oath (Law 2024), Hearsay (Law 2025): we do not hold those papers."
 }

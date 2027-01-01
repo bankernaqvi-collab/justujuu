@@ -343,3 +343,24 @@
   from = "/exams/gre-practice-test.html"
   to = "/gre/simulator"
   status = 301
+
+# 1 Jan 2027: these four files were International Law papers filed under Law by mistake
+[[redirects]]
+  from = "/assets/files/css-papers/law-2022.pdf"
+  to = "/assets/files/css-papers/international-law-2022.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/assets/files/css-papers/law-2023.pdf"
+  to = "/assets/files/css-papers/international-law-2023.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/assets/files/css-papers/law-2024.pdf"
+  to = "/assets/files/css-papers/international-law-2024.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/assets/files/css-papers/law-2025.pdf"
+  to = "/assets/files/css-papers/international-law-2025.pdf"
+  status = 301

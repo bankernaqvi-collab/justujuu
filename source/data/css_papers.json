@@ -1741,22 +1741,6 @@
        "file": "law-2021.pdf",
        "pages": 1
       },
-      "2022": {
-       "file": "law-2022.pdf",
-       "pages": 1
-      },
-      "2023": {
-       "file": "law-2023.pdf",
-       "pages": 1
-      },
-      "2024": {
-       "file": "law-2024.pdf",
-       "pages": 2
-      },
-      "2025": {
-       "file": "law-2025.pdf",
-       "pages": 2
-      },
       "2026": {
        "file": "law-2026.pdf",
        "pages": 2
@@ -1839,6 +1823,10 @@
       },
       "2021": {
        "file": "international-law-2021.pdf",
+       "pages": 1
+      },
+      "2022": {
+       "file": "international-law-2022.pdf",
        "pages": 1
       },
       "2023": {
