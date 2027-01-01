@@ -1421,7 +1421,7 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
   document.querySelectorAll('[data-days]').forEach(el => {
     const d = (() => { const t = new Date(el.dataset.days + 'T00:00:00'), n = new Date(); n.setHours(0, 0, 0, 0); return Math.round((t - n) / 864e5); })();   // calendar days, the same count as the key-dates board
     const box = el.closest('.adays');
-    if (d > 0) el.textContent = d; else if (box) box.innerHTML = '<span style="font-size:22px;font-weight:700;padding:8px 0">' + (d === 0 ? 'The GK paper is today. Best of luck!' : 'The tentative date has passed: check PPSC for the paper and the result') + '</span>';
+    if (d > 0) el.textContent = d; else if (box) box.innerHTML = '<span style="font-size:22px;font-weight:700;padding:8px 0">' + (d === 0 ? 'The GK paper is today. Best of luck!' : 'The date has passed: check PPSC for the paper and the result') + '</span>';
   });
   try {
     const s = JSON.parse(localStorage.getItem('jj_daily') || '{}'), chip = document.querySelector('[data-streak]');

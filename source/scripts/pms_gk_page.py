@@ -64,11 +64,11 @@ DAYS = [
  ('2027-01-07', 'Thu 7 Jan', 'People, books and firsts, then a mock', 'Read in the morning; sit the third full mock in the evening.', [(GE, 'books-and-authors', 'Books and authors'), (GE, 'famous-scientists-and-their-contributions', 'Scientists'), (GE, 'famous-firsts-world-and-pakistan', 'Famous firsts'), ('*', MOCK, 'Full GK mock')]),
  ('2027-01-08', 'Fri 8 Jan', 'Quick marks', 'Computer full forms and shortcuts, ten short sums, English, Urdu and Islamic Studies.', [(CS, 'computer-abbreviations-shortcuts-and-units', 'Computer abbreviations'), (MA, 'mathematical-formulas-and-terms', 'Maths formulas'), (EN, 'vocabulary-synonyms-and-antonyms', 'Synonyms and antonyms'), (UR, 'correct-usage-grammar-idioms-proverbs-and-literature', 'Urdu usage'), (IS, 'quran-hadith-seerah-khulafa-e-rashideen-pillars-beliefs-and', 'Quran, Hadith and Seerah')]),
  ('2027-01-09', 'Sat 9 Jan', 'Light revision', 'Only your mistakes list and a past paper. No new topic. Check your centre and slip, pack your things and sleep early.', [('*', 'revision.html', 'My mistakes'), ('*', 'past-papers.html#pms', 'PMS past papers')]),
- ('2027-01-10', 'Sun 10 Jan', 'The paper (tentative date)', 'Reach the centre early. Answer what you know first, then return to the rest.', []),
+ ('2027-01-10', 'Sun 10 Jan', 'The paper', 'Reach the centre early. Answer what you know first, then return to the rest.', []),
 ]
 
 FAQ = [
- ('When is the PMS GK paper?', 'Sunday 10 January 2027. PPSC’s public notice of 4 December 2026 gave the date as tentative, and newspapers repeated it on 28 and 29 December. Check PPSC’s website before you travel.'),
+ ('When is the PMS GK paper?', 'Sunday 10 January 2027. The date is final: it is on the exam schedule on PPSC’s website (1 January 2027). Your time and centre are on your admission letter, which you print from PPSC’s website.'),
  ('How many marks do I need to pass?', '40 out of 100, after the marks for wrong answers are taken away. Only candidates who pass are called for the remaining papers.'),
  ('Is there negative marking?', 'Yes. Each wrong answer costs a quarter of a mark. A question left blank costs nothing.'),
  ('How long is the paper?', '90 minutes for 100 questions, by PPSC’s syllabus: a little under a minute for each question.'),
@@ -114,7 +114,7 @@ def body(e, tbl, paths, papers, ps_url, weights, wa, yt, econ):
     days = ''.join(f'<div class="gkweek gkday" data-day="{d}"><p class="wk">{e(s)}<span class="gknow" hidden> · Today</span></p><h3>{e(f)}</h3><p>{e(t)}</p>' + (f'<p class="pract"><b>Use:</b> {dots(a(x) for x in ls)}</p>' if ls else '') + '</div>'
                    for d, s, f, t, ls in DAYS)
     score = tbl(['Right', 'Wrong', 'Left blank', 'Score', 'Result'], [['60', '20', '20', '60 − 5 = <b>55</b>', 'Pass'], ['50', '40', '10', '50 − 10 = <b>40</b>', 'Pass, with nothing to spare'], ['45', '30', '25', '45 − 7.5 = <b>37.5</b>', 'Fail'], ['42', '0', '58', '<b>42</b>', 'Pass']])
-    facts = [('Date', 'Sunday 10 January 2027 (tentative)'), ('Questions', '100 MCQs, 100 marks'), ('Time', '90 minutes'), ('To pass', '40 marks'), ('Wrong answer', 'Minus 0.25'), ('Posts', '48 in BS-17 (45 PMS)'), ('Candidates', '30,997 (press, 29 December 2026)'), ('What it decides', 'Only those who pass sit the other papers')]
+    facts = [('Date', 'Sunday 10 January 2027'), ('Questions', '100 MCQs, 100 marks'), ('Time', '90 minutes'), ('To pass', '40 marks'), ('Wrong answer', 'Minus 0.25'), ('Posts', '48 in BS-17 (45 PMS)'), ('Candidates', '30,997 (press, 29 December 2026)'), ('What it decides', 'Only those who pass sit the other papers')]
     faq = ''.join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(x)}</p></details>' for q, x in FAQ)
     return f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="pms.html">PMS</a> › GK paper</p>
 <h1>PMS GK Paper 2027: Syllabus, Past Papers and Daily Plan</h1><p>The General Knowledge paper is Phase I of PPSC’s Combined Competitive Examination 2026. This page tells you what it asks, shows real questions from past papers, and gives you something to do each day until <b>Sunday 10 January 2027</b>. Everything is free.</p>
