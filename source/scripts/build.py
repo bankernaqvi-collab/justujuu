@@ -2555,6 +2555,22 @@ EXAMS += [
   'note': 'The advertisement says only "questions relating to audit, accounts and finance"; the split across topics is our practice guide.'},
 ]
 assert sum(a[1] for x in EXAMS[-3:] for a in x['areas']) == 300
+# KP Police Constable through ETEA, project 914 (owner's file "Jobs, tests and syllabi", 1 Jan 2027; pattern from the Urdu notice).
+EXAMS.append(
+ {'slug': 'kp-police-constable-etea-2027', 'short': 'KP Police Constable (ETEA)', 'org': 'ETEA',
+  'title': 'KP Police Constable (BPS-7) 2027: ETEA Test', 'badge': 'Applications open', 'closing': '03 January 2027',
+  'intro': 'Khyber Pakhtunkhwa Police is recruiting constables through ETEA (project 914). The computer-based test has two parts: 80 MCQs in 60 minutes, then 20 short written questions in 15 minutes. You need 40% in each part separately. This mock practises the first part; its subjects are English, Urdu, general knowledge with Pakistan studies, and Islamic studies, at matric level.',
+  'facts': [('Post', 'Constable (BPS-7), men and women; the number of seats has not been announced'), ('Domicile', 'Khyber Pakhtunkhwa, merged districts included'), ('Qualification', 'Matric (Middle for the merged-district groups named in the notice)'),
+            ('Age', '18 to 25 years; 18 to 30 for the merged-district groups named in the notice'), ('Height', 'Men 5 ft 7 in; women 5 ft 1 in'), ('Running', 'Men one mile, women one kilometre, in 7 minutes (9 minutes for merged districts)'),
+            ('First part of the test', '80 MCQs, 60 minutes'), ('Second part', '20 short written questions, 15 minutes'), ('To pass', '40% in each part separately'), ('Last date to apply', '03 January 2027, on ETEA’s site')],
+  'source': 'KP Police advertisement, ETEA project 914 (in Urdu). Confirm dates and your centre on etea.edu.pk.',
+  'extra': '<h3>The second part: 20 short written questions</h3><ul><li>You have 45 seconds for each answer, so write one clear line and move on.</li><li>Practise by covering the options in the topics below and saying or writing the answer first.</li><li>The subjects are the same as in the first part.</li></ul>'
+           '<h3>The physical test</h3><p>Measurement and running come at a separate centre. Start running now, a little more each day, and time yourself over the full distance twice a week.</p>'
+           '<p><a class="btn ghost" href="../govt-jobs.html#kp-police-constable-etea-914">Who can apply and how</a> <a class="btn ghost" href="../mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html">Khyber Pakhtunkhwa facts</a></p>',
+  'pass': 40, 'full': 80, 'mins': 60,
+  'areas': [('English', 20, _JPO_A['English']), ('Urdu', 20, _JPO_A['Urdu']), ('General Knowledge', 8, _JPO_A['General Knowledge']), ('Khyber Pakhtunkhwa', 4, [KP_T], []),
+            ('Pakistan Studies', 8, every('Pakistan Studies')), ('Islamic Studies', 20, _JPO_A['Islamic Studies'])],
+  'note': 'The notice names the subjects but gives no marks for each, so the split above is our estimate. It does not say that marks are cut for wrong answers. For candidates of other faiths, see the exemption from Islamic studies in the notice. Choose the Beginner level if you have just finished matric.'})
 if SOC:   # Probation / Parole Officer (73 posts): 30 Social Work, 30 Sociology, 40 General Ability, as the advertisement gives it
     _SOW = [3, 3, 2, 3, 3, 2, 2, 2, 3, 3, 2, 2]
     assert len(SOC['topics']) == len(_SOW) and sum(_SOW) == 30
@@ -2982,6 +2998,9 @@ UPCOMING = [
  {'org': 'KPPSC', 'title': 'ASI (Traffic Warden System), KP Police', 'sub': '123 posts · BPS-11 · Advertisement 07/2026 · for candidates who passed the physical test',
   'phases': [('2027-02-12', 'Written exam 9–12 February 2027: Urdu, English, GK and Current Affairs, Computer Literacy (10–11 am daily; call letters about 15 days before)'), ('2027-06-30', 'Psychological test and viva for those with 40% in every paper: dates by KPPSC')],
   'links': [('exams/kppsc-asi-traffic-warden-2027.html', 'ASI mock and syllabus'), ('mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html', 'Khyber Pakhtunkhwa GK'), ('mcqs/computer-science-and-information-technology.html', 'Computer MCQs')]},
+ {'org': 'ETEA', 'title': 'Constable (BPS-7), Khyber Pakhtunkhwa Police', 'sub': 'ETEA project 914 · men and women · matric', 'new': True,
+  'phases': [('2027-01-03', 'Last date to apply: 3 January 2027 (online, ETEA)'), ('2027-06-30', 'Physical test and computer-based test: dates to be announced by ETEA')],
+  'links': [('exams/kp-police-constable-etea-2027.html', 'Constable mock test'), ('govt-jobs.html#kp-police-constable-etea-914', 'Who can apply'), ('mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html', 'Khyber Pakhtunkhwa GK')]},
  {'org': 'KPPSC', 'title': 'KP PMS written examination', 'sub': 'PMS Officer BPS-17',
   'phases': [('2026-12-30', 'Compulsory papers from 30 December 2026'), ('2027-01-16', 'Exam in progress: optional papers until 16 January 2027')],
   # owner's directions, 23 Dec 2026 (item 4): this card led only to the general MCQs page. KP PMS has the six CSS-style compulsory
@@ -6626,7 +6645,7 @@ GJ_BOX = ('<section class="band" id="govjobs-link"><div class="wrap"><div class=
 gj_body = _corner_head('Government jobs', 'Government Jobs in Pakistan',
     'Jobs announced by federal and provincial departments, commissions and testing services: last dates, seats, who can apply, how to apply and the official link. '
     'Where Justujuu already prepares students for a job’s test, the job says so and links the preparation.',
-    '<a class="btn red" href="#open">Open now</a><a class="btn ghost" href="#onsite">Jobs with preparation on Justujuu</a><a class="btn ghost" href="job-tests.html">Job test preparation</a><a class="btn ghost" href="exam-calendar.html">Exam calendar</a>',
+    '<a class="btn red" href="#open">Open now</a><a class="btn ghost" href="#tests">Tests and subjects</a><a class="btn ghost" href="#onsite">Jobs with preparation on Justujuu</a><a class="btn ghost" href="job-tests.html">Job test preparation</a><a class="btn ghost" href="exam-calendar.html">Exam calendar</a>',
     f'Updated {_fmt_day(GJ_UPDATED)} · nearest last date first') + f"""
 <section class="band"><div class="wrap">
 <div class="notice gj-warn"><b>Apply only through the official link.</b> Justujuu lists jobs and helps you prepare; it does not recruit and takes no applications. Pay a fee only by the route the advertisement gives (PSID, 1Bill, challan). No one can get you a government job for money. Before you apply, open the official notice: dates and conditions can change.</div>
@@ -6641,6 +6660,8 @@ gj_body = _corner_head('Government jobs', 'Government Jobs in Pakistan',
 <section class="band" id="confirm"><div class="wrap"><h2><span class="dot damber"></span>Listed, but details to confirm</h2>
 <p class="note">A testing service or department lists these, but the full advertisement could not be checked, or reports differ. Use them as leads and confirm every detail on the official site before you apply or pay.</p>
 <div class="gjgrid">{''.join(_gj_card(j) for j in _gj_conf)}</div></div></section>
+<section class="band" id="tests"><div class="wrap"><h2>Who holds the test, and what it covers</h2><p class="note">Only what the notices themselves say. Where a notice gives no subjects, we say so: be careful with any “syllabus” sold for it.</p>
+{tbl(['Job', 'Tested by', 'Pattern and subjects', 'Prepare'], [[e(a), e(b), e(c), ' · '.join(f'<a href="{h}">{e(l)}</a>' for h, l in L) or 'Not possible yet: no subjects published'] for a, b, c, L in GJ.TESTS])}</div></section>
 <section class="band soft" id="past"{'' if _gj_past else ' hidden'}><div class="wrap"><h2>Recently closed</h2><p class="note">The last date has passed. If you applied, keep preparing: <a href="job-tests.html#closed">tests coming up</a>.</p>
 <div class="gjgrid" id="gjpast">{''.join(_gj_card(j) for j in _gj_past)}</div></div></section>
 <section class="band"><div class="wrap"><h2>How this board is made</h2><p>Each job is read from the department’s or commission’s own notice, the National Jobs Portal or the testing service, and written here in short. Dates are Pakistan time; a job moves to “Recently closed” on its last date and leaves the board a month later. Seat numbers, fees, tests and age limits are given only where the notice states them: a missing fee does not mean there is none. Found a mistake? Use the Feedback button.</p></div></section>

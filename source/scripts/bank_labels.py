@@ -360,6 +360,7 @@ AREA_LABELS = {
  'ppsc-assistant-general-ability-2027': {'General Knowledge': ['general-knowledge', 'sports', 'awards'], 'Pakistan Studies': ['pakistan-affairs'], 'Current Affairs': ['current-affairs'],
                                          'Islamic Studies': ['islamic-studies'], 'Geography': ['geography'], 'Basic Mathematics': ['maths', 'arithmetic'], 'English': ['english-vocabulary', 'english-grammar'],
                                          'Urdu': ['urdu'], 'Everyday Science': ['everyday-science'], 'Basic Computer': ['computer']},
+ 'kp-police-constable-etea-2027': {'English': ['english-vocabulary', 'english-grammar'], 'Urdu': ['urdu'], 'General Knowledge': ['general-knowledge', 'sports', 'awards'], 'Pakistan Studies': ['pakistan-affairs'], 'Islamic Studies': ['islamic-studies']},
  'ppsc-junior-clerk-2027': {'General Knowledge': ['general-knowledge', 'sports', 'awards'], 'Pakistan Studies': ['pakistan-affairs'], 'Current Affairs': ['current-affairs'],
                             'Islamic Studies': ['islamic-studies'], 'Geography': ['geography'], 'Basic Mathematics': ['maths', 'arithmetic'], 'English': ['english-vocabulary', 'english-grammar'],
                             'Urdu': ['urdu'], 'Everyday Science': ['everyday-science'], 'MS Office and computer skills: MS Word': ['ms-office'], 'MS Office and computer skills: computer basics': ['computer-basics', 'networking']},
