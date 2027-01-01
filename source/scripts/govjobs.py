@@ -769,14 +769,21 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
       summary='One seat for minorities, age 18–30. Second-division Intermediate. Height 5 ft 6 in, chest 34–36 in, and 2 km in 20 minutes. The notice names the local areas that can apply.',
       how='Apply on ETEA’s site.', links=[('Advertisement', 'https://etea.online/advertisement/926_dfo_mansehra_2027.jpeg'), ('ETEA projects', 'https://etea.online/')]),
 
- dict(id='ajkpsc-advertisement-03-2026', title='11 posts, AJK Public Service Commission Advertisement 03/2026', org='AJK Public Service Commission',
-      region='AJK', close='2027-01-05', seats=11, confirm=True,
-      summary='Taken from reports: the commission’s own notice could not be opened. Check the case number and any correction on its website.',
-      tables=[('Posts as reported', ['Post', 'Seats', 'Age', 'Requirement'], [
-          ['Agriculture Officer, BS-17', '8', '18–40', 'BSc or MSc (Hons) Agriculture'], ['Veterinary Officer, BS-17', '1', '18–40', 'DVM and council registration'],
-          ['Psychologist, BS-17', '1', '21–40', 'MS or MPhil Clinical Psychology with personnel testing and psychometrics'],
-          ['Lady Manager, BS-16', '1', '18–40', 'Women; bachelor’s in home economics, fine arts or textile design, or a bachelor’s with the two-year vocational diploma']])],
-      links=[('AJKPSC website', 'https://www.ajkpsc.gov.pk/')]),
+ # the commission's own advertisement (owner's PDF, 1 Jan 2027)
+ dict(id='ajkpsc-advertisement-03-2026', title='11 posts, AJK Public Service Commission Advertisement 3-2026', org='Azad Jammu & Kashmir Public Service Commission (AJKPSC)',
+      region='AJK', close='2027-01-05', seats=11,
+      summary='Only First-Class State Subjects of Jammu & Kashmir can apply. All posts are on open merit, and your age is counted on the closing date.',
+      tables=[('Posts', ['Post', 'Department', 'Seats', 'Who', 'Age', 'Qualification', 'Test'], [
+          ['Agriculture Officer, BS-17', 'Agriculture, Livestock, Dairy Development, Irrigation and Small Dams', '8', 'Men and women', '18–40', 'MSc (Hons) or BSc (Hons) Agriculture, or an equivalent recognised by the HEC', 'Two MCQ papers'],
+          ['Veterinary Officer (Production), BS-17', 'Agriculture, Livestock, Dairy Development, Irrigation and Small Dams', '1', 'Men and women', '18–40', 'DVM from a recognised university, with a valid registration of the Pakistan Veterinary Medical Council', 'Two MCQ papers'],
+          ['Psychologist, BS-17', 'Services and General Administration (the commission itself)', '1', 'Men and women', '21–40', 'MS or MPhil in Clinical Psychology from an HEC-recognised university, with emphasis on test construction, measurement, personnel selection and job analysis, and specialisation in personnel psychology and psychometrics', 'One MCQ paper'],
+          ['Lady Manager, BS-16', 'Social Welfare', '1', 'Women only', '18–40', 'Bachelor’s in Home Economics, Fine Arts or Textile Designing; or a bachelor’s with a two-year diploma from a government vocational training institute', 'One MCQ paper']])],
+      notes='Complete your degree and any required registration by 5 January: what comes later does not count. Government servants need a departmental permission certificate. Someone who has already used three chances for a post cannot apply for it again. Age relaxation is given only under the government’s rules, with proof. An objection to the advertisement can be sent within 30 days of the closing date.',
+      how='Make an account on the Candidate Portal of the commission’s website, complete your profile, upload your photograph and documents, and apply online. No other way of applying is accepted. Check everything before you submit, because nothing can be changed after the closing date. Keep your originals for the scrutiny or interview.',
+      fee='Rs 500 for each post, not refundable. Pay only against the PSID that the portal makes for your application: Easypaisa, JazzCash, mobile or internet banking, or a branch of MCB or another participating bank.',
+      test='Two MCQ papers for Agriculture Officer and Veterinary Officer, one MCQ paper for Psychologist and Lady Manager, then an interview for those shortlisted. The advertisement does not give the subjects or marks of the papers.',
+      prep=[('agriculture-forestry-css.html', 'Agriculture notes and MCQs'), ('zoology-css.html', 'Zoology notes and MCQs'), ('psychology-css.html', 'Psychology notes and MCQs'), ('exams/ppsc-assistant-general-ability-2027.html', 'General subjects practice')],
+      links=[('AJKPSC website and Candidate Portal', 'https://www.ajkpsc.gov.pk/')]),
 
  dict(id='pnsc-seagoing-posts', title='Seagoing posts, Pakistan National Shipping Corporation', org='Pakistan National Shipping Corporation (PNSC)',
       region='Federal', close='2027-09-03', confirm=True,
@@ -796,6 +803,7 @@ TESTS = [
  ('BPSC Advertisement 10/2026', 'BPSC', 'MCQs in your own subject for most posts. Prosecutor: English 40 and criminal law 60. Investigation Officer: English composition and current affairs. Viva on current affairs, general knowledge, Islamic studies and Pakistan studies.', [('bpsc-jobs-advt-10-2026.html', 'Test of each post')]),
  ('Punjab Health: CDC, Planning Wing, Corporate Finance, Drugs Testing Laboratories, Quality Control Board', 'NTS', 'At least 50% to qualify; the department may ask for more. The subjects are not published.', []),
  ('Punjab Police: constables, drivers and traffic assistants', 'Punjab Police', 'Physical measurement, running, written examination and interview; a driving test for drivers. The subjects are not published, so do not rely on the KP Police pattern.', [('exams/ppsc-assistant-general-ability-2027.html', 'General practice')]),
+ ('AJKPSC Advertisement 3-2026', 'AJKPSC', 'Agriculture Officer and Veterinary Officer: two MCQ papers. Psychologist and Lady Manager: one MCQ paper. The subjects and marks are not given in the advertisement.', [('agriculture-forestry-css.html', 'Agriculture'), ('zoology-css.html', 'Zoology'), ('psychology-css.html', 'Psychology')]),
  ('University of Peshawar lecturers', 'ETEA', 'Screening test with 50% to qualify, then a demonstration or interview.', []),
 ]
 
