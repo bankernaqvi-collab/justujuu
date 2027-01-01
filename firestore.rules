@@ -23,6 +23,12 @@ service cloud.firestore {
       match /gre/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
       }
+      // My Career Profile: details and skills test results, one document, readable only by the student.
+      match /career/{doc} {
+        allow read, delete: if request.auth != null && request.auth.uid == uid && doc == 'profile';
+        allow create, update: if request.auth != null && request.auth.uid == uid && doc == 'profile'
+          && request.resource.data.keys().hasOnly(['j', 'ts']) && request.resource.data.j is string && request.resource.data.j.size() < 200000;
+      }
       // Justujuu Community: saved discussions.
       match /community/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'state';
@@ -107,6 +113,22 @@ service cloud.firestore {
         && request.resource.data.topics.hasOnly(['judicial', 'pms', 'css', 'jobs', 'hec', 'mdcat'])
         && request.resource.data.at == request.time;
       allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+    // ---------- Jobs by email (owner, 1 Jan 2027) ----------
+    // jobalerts/{uid}: a student asks for emails about jobs that fit; the facts that decide a match, with only their own sign-in
+    // address. The student and the team can read it; the student can change or delete it. jobsends/{uid}: jobs already emailed, team only.
+    match /jobalerts/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isStaff());
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['email', 'name', 'm', 'at'])
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.name is string && request.resource.data.name.size() <= 60
+        && request.resource.data.m is string && request.resource.data.m.size() <= 6000
+        && request.resource.data.at == request.time;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+    match /jobsends/{uid} {
+      allow read, write: if isStaff();
     }
     // alertsends/{id}: each alert the team sends (subject, message, who has been emailed so far). Team only.
     match /alertsends/{id} {

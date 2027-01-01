@@ -1332,7 +1332,7 @@ def exam_cat(slug):
     if slug.startswith('gre-'): return ('gre.html', 'GRE', 'jobs')   # listed with the other exams; menu tab GRE (_cat_active)
     return ('job-tests.html', 'Other exams and job tests', 'jobs')
 def _cat_active(path):
-    if path == 'govt-jobs.html': return 'govjobs'
+    if path in ('govt-jobs.html', 'career.html'): return 'govjobs'
     if path.startswith('exams/gre-'): return 'gre'
     if path.startswith('exams/'): return exam_cat(path[6:-5])[2]
     if path in ('pms.html', 'pms-syllabus.html', 'pms-mental-ability.html', 'pms-mental-ability-guide.html', 'pms-urdu.html', 'pms-ethics.html', 'pms-international-affairs.html'): return 'pms'
@@ -1346,7 +1346,7 @@ def _cat_active(path):
 # Code version tag (13 Dec 2026): a phone with an old saved app.js or firebase-config.js ran in preview mode after the Firebase
 # switch. Every page now carries the Firebase settings inline and links the code as file?v=<hash>, so a new build is always fresh.
 import hashlib as _hl
-_ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'gre.js', 'mdcat.js', 'community-lib.js', 'community.js', 'community-desk.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
+_ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'gre.js', 'mdcat.js', 'community-lib.js', 'community.js', 'community-desk.js', 'career-match.js', 'career.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
 _FC_SRC = os.path.join(SRC, 'firebase-config.js')
 _FC_INLINE = re.sub(r'/\*.*?\*/', '', open(_FC_SRC).read(), flags=re.S).strip() if os.path.exists(_FC_SRC) else ''
 JOB_CLOSE = {}   # job-advertisement page -> last date (ISO), filled from UPCOMING
@@ -1431,7 +1431,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
             nav(root + 'job-tests.html', 'Other exams and jobs', 'jobs'), nav(root + 'govt-jobs.html', '🏛️ Govt jobs', 'govjobs'), nav(root + 'law.html', 'Law and Judiciary', 'law'), nav(root + 'english.html', 'English', 'english'),
             nav(root + 'gk-current-affairs.html', 'GK and Current Affairs', 'gk'), nav(root + 'gre.html', 'GRE', 'gre'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'ask.html', '🙋 Ask a question', 'ask'), nav(root + 'feedback.html', 'Feedback', 'feedback')]
     navs = ''.join(main[:11])   # MDCAT joined the strip 29 Dec 2026 (owner)   # Govt jobs board joined the strip 29 Dec 2026 (owner)   # GRE joined the strip 28 Dec 2026 (owner)   # owner, 24 Dec 2026 (simplify the menu): Home, PMS GK and the six categories; MCQs, Ask and Feedback are under More
-    navs_all = '<a href="/community" data-cf hidden>💬 Community</a>' + ''.join(main[:11] + [nav(root + 'exam-calendar.html', '📅 Exam calendar', 'cal'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[11],
+    navs_all = '<a href="/community" data-cf hidden>💬 Community</a>' + ''.join(main[:8] + [nav(root + 'career.html', '🧭 My Career Profile', 'career')] + main[8:11] + [nav(root + 'exam-calendar.html', '📅 Exam calendar', 'cal'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[11],
                        nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), nav(root + ECS_PAGE, '📊 Economy in numbers', 'notes'),
                        nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'hec-tests.html', 'HEC tests: LAW-GAT, LAT, HAT', 'hec'),
                        nav(root + 'skills.html', 'Practise by skill', 'skills'), nav(root + 'revision.html', 'My revision', 'rev'),
@@ -6340,7 +6340,7 @@ write('editorial-policy.html', page('editorial-policy.html', 'How We Check Conte
 <p>Justujuu is not part of, and does not speak for, FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, ETC/HEC or any court or government office. Exam dates and rules on this site are taken from their notices, which you should always confirm on the commission's own website. Everything here is free.</p>
 </div></section>''', 'about'))
 write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Justujuu handles your account and test data.',
-  f'''<section class="band pagehead"><div class="wrap"><h1>Privacy policy</h1><p>Last updated: December {YEAR}</p></div></section>
+  f'''<section class="band pagehead"><div class="wrap"><h1>Privacy policy</h1><p>Last updated: 1 January 2027</p></div></section>
 <section class="band"><div class="wrap prose">
 <h2>What we collect</h2><p>You can practise MCQs and take tests without an account. If you create an account, we store your name, email address, your test results (score, topic, date and time taken) and, if you use the CSS English module, your exercise scores, essay and precis marks and the mistakes you choose to save. If you sign in with Google, we receive your name and email from Google.</p>
 <h2>How we use it</h2><p>Only to run your account and show your results and progress. We do not sell your personal information.</p>
@@ -6348,6 +6348,7 @@ write('privacy.html', page('privacy.html', 'Privacy Policy | Justujuu', 'How Jus
 <h2>Visitor statistics</h2><p>We use Google Analytics to count visits and see which pages are most useful (for example, which pages are opened, from which country or city, and on what kind of device). Google Analytics uses cookies; it does not tell us who you are. You can block it with your browser\'s privacy settings or Google\'s opt-out add-on.</p>
 <h2>Ask Justujuu</h2><p>When you ask a question, it is kept private until the Justujuu team checks it; your question, the first name you give and our answer are then shown on the site. If you tick “Email me when my question is answered”, the address you signed in with is kept with the question (never shown on the site) and used once, to tell you that the answer is ready. The email is sent through Brevo, an email service. We send nothing else to that address.</p>
 <h2>Justujuu Community</h2><p>You need an account to post. Other people see only the username you choose, never your name or email. What you send stays private to you and the Justujuu team until a moderator approves it; approved posts are public and can appear in Google. We keep who sent each post, the moderation decision and the text before each edit, so that disputes can be settled. If you ask for emails, your sign-in address is kept with the post or the discussion you follow; the team can see it, other students cannot. You can ask to edit or withdraw a post on <b>My discussions</b>. If you delete your account, posts still waiting, follows and notifications are deleted; published posts stay under your username unless you withdraw them first or ask us to remove them.</p>
+<h2 id="career">My Career Profile</h2><p>The form asks for your name, date of birth, gender, domicile, education, experience, registrations and skills and, only if you choose to give them, your quota (minority or disability) and height. We do not ask for your CNIC, phone number, address or documents. The profile and your test results are kept in your browser and, if you log in, in your own account; only you can read them there. If you ask for job emails, the facts that decide a match are also kept with your sign-in email address, so that our system can choose the jobs for you; the Justujuu team can see that copy, other students cannot. The emails go out through Brevo, an email service. Press <b>Stop the emails</b> on the page and that copy is deleted. We do not share it with employers or anyone else. Deleting your account deletes all of it.</p>
 <h2>Essay examiner</h2><p>When the Essay examiner is switched on and you ask for feedback, the text you submit (your essay, outline, precis or answer) is sent through our server to an artificial-intelligence service run by Anthropic, which writes the feedback. Our server passes the text on and does not keep a copy. Anthropic processes it under its own privacy terms and may keep it for a limited period for safety checks. The marks and feedback are then saved with your progress, in your browser or in your account. Do not put your name, roll number, phone number or other personal details in an essay.</p>
 <h2>Saved in your browser</h2><p>Saved questions, your mistakes list, the daily challenge streak and, until you make an account, your results are kept only in your own browser. Clearing your browser data removes them.</p>
 <h2>Cookies and advertising</h2><p>The site uses your browser's storage to keep you logged in. If we show advertisements in the future, ad providers such as Google may use cookies to show relevant ads, and this policy will be updated.</p>
@@ -6364,7 +6365,7 @@ shutil.copy(os.path.join(SRC, 'revise.js'), os.path.join(PUB, 'assets', 'revise.
 if os.path.exists(os.path.join(SRC, 'english.js')): shutil.copy(os.path.join(SRC, 'english.js'), os.path.join(PUB, 'assets', 'english.js'))
 if os.path.exists(os.path.join(SRC, 'mdcat.js')): shutil.copy(os.path.join(SRC, 'mdcat.js'), os.path.join(PUB, 'assets', 'mdcat.js'))
 if os.path.exists(os.path.join(SRC, 'gre.js')): shutil.copy(os.path.join(SRC, 'gre.js'), os.path.join(PUB, 'assets', 'gre.js'))
-for _f in ('community-lib.js', 'community.js', 'community-desk.js'): shutil.copy(os.path.join(SRC, _f), os.path.join(PUB, 'assets', _f))
+for _f in ('community-lib.js', 'community.js', 'community-desk.js', 'career-match.js', 'career.js'): shutil.copy(os.path.join(SRC, _f), os.path.join(PUB, 'assets', _f))
 if os.path.exists(os.path.join(SRC, 'og.png')): shutil.copy(os.path.join(SRC, 'og.png'), os.path.join(PUB, 'assets', 'og.png'))   # share image for WhatsApp and Facebook
 if os.path.isdir(os.path.join(SRC, 'img')): shutil.copytree(os.path.join(SRC, 'img'), os.path.join(PUB, 'assets', 'img'))
 if os.path.isdir(os.path.join(SRC, 'files')): shutil.copytree(os.path.join(SRC, 'files'), os.path.join(PUB, 'assets', 'files'))
@@ -6452,6 +6453,9 @@ KEYDATES = (f'<div class="board keydates" data-upboard="home" data-limit="5"><di
 DATE_NOTE = '<p class="note" style="margin-top:14px">Dates are taken from official announcements. Always confirm them, and apply, on the commission\'s own website.</p>'
 
 # ---------- Home page ----------
+CAREER_BOX = ('<div class="grehero careerhero" role="region" aria-label="My Career Profile"><span class="ic" aria-hidden="true">🧭</span><div class="t"><b>New: My Career Profile, free</b>'
+              '<span>Fill in one form, test your basic skills, see what to prepare and which government jobs fit you, and get new ones by email.</span></div>'
+              '<div class="b"><a class="btn red" href="career.html">Make my profile</a></div></div>')
 _chips = ''.join(f'<a href="mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data)
 home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p class="kicker">PMS GK paper · Sunday 10 January 2027 · <span data-countdown="2027-01-10">soon</span></p>
 <h2>PMS starts with General Knowledge. Pass it to reach the other papers.</h2>
@@ -6461,6 +6465,7 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <div><h1>Choose your exam</h1>
 <p class="lead">MCQs, notes, past papers and mock tests, sorted by exam. Every test ends with a topic-wise analysis. No fees, ever.</p>
 <div class="xdoors">{DOORS}</div>
+{CAREER_BOX}
 <div class="grehero" role="region" aria-label="GRE preparation"><span class="ic" aria-hidden="true">🌐</span><div class="t"><b>New: complete GRE preparation, free</b><span>A diagnostic test, every question format, a full adaptive simulator with ten mock tests, a writing studio and study plans.</span></div><div class="b"><a class="btn red" href="gre/diagnostic.html">Free diagnostic</a><a class="btn ghost" href="gre.html">GRE course</a></div></div>
 <div class="grehero mdhero" role="region" aria-label="MDCAT preparation"><span class="ic" aria-hidden="true">🩺</span><div class="t"><b>New: complete MDCAT preparation, free</b><span>Notes on every PMDC unit with Urdu help, past papers of all provinces, sample papers, full mocks and a study plan. Start from zero.</span></div><div class="b"><a class="btn red" href="mdcat.html">Start MDCAT</a><a class="btn ghost" href="mdcat/past-papers.html">Past papers</a></div></div>
 <div class="grehero govhero" role="region" aria-label="Government jobs"><span class="ic" aria-hidden="true">🏛️</span><div class="t"><b>New: Government jobs board</b><span>Jobs announced by federal and provincial departments, with last dates, eligibility and official links. Jobs we prepare for are marked.</span></div><div class="b"><a class="btn red" href="govt-jobs.html">See government jobs</a></div></div>
@@ -6670,6 +6675,7 @@ gj_body = _corner_head('Government jobs', 'Government Jobs in Pakistan',
     f'Updated {_fmt_day(GJ_UPDATED)} · nearest last date first') + f"""
 <section class="band"><div class="wrap">
 <div class="notice gj-warn"><b>Apply only through the official link.</b> Justujuu lists jobs and helps you prepare; it does not recruit and takes no applications. Pay a fee only by the route the advertisement gives (PSID, 1Bill, challan). No one can get you a government job for money. Before you apply, open the official notice: dates and conditions can change.</div>
+{CAREER_BOX}
 <div class="gj-onsitebox" id="onsite"><h2>Already on Justujuu’s preparation side</h2><p class="note">These jobs have their own pages here, with the posts in detail and mock tests or notes for their tests.</p><ul>
 {''.join(f'<li><a href="{j["onsite"][0]}">{e(j["title"])}</a> · {e(j["onsite"][1])} · last date {_gj_when(j["close"])}</li>' for j in _gj_on)}
 <li><a href="job-tests.html">All job tests we prepare for</a>: PPSC, FPSC, KPPSC, SPSC, BPSC, NTS, ETC and others.</li></ul></div>
@@ -6702,7 +6708,12 @@ hit();window.addEventListener('hashchange',hit);
 }})();</script>"""
 write('govt-jobs.html', page('govt-jobs.html', 'Government Jobs in Pakistan: Latest Federal and Provincial Jobs and Last Dates | Justujuu',
       'Latest government jobs in Pakistan: federal ministries, PPSC, BPSC, SESSI, Punjab Health, NTS and others, with last dates, seats, eligibility, how to apply and official links.', news_line() + gj_body, 'govjobs'))
-jobs_body = jobs_body.replace('</section>', '</section>' + GJ_BOX, 1)
+import career_page as _CR
+print('career profile: jobs, posts, missing questions', _CR.data_files(PUB, os.path.join(OUT, 'netlify', 'lib'), SRC, GJ.all_jobs(), data, _gj_today.isoformat()))
+write('career.html', page('career.html', 'My Career Profile: Free Skills Test and Government Jobs That Fit You | Justujuu',
+      'Fill in one free form, test your basic skills in nine subjects of government job tests, see what to prepare, and find the government jobs in Pakistan that fit your age, education and domicile.',
+      _CR.body(wa_band()), 'govjobs', urdu=True, head_extra=f'<script src="assets/career-match.js?v={_ASSET_V}" defer></script><script src="assets/career.js?v={_ASSET_V}" defer></script>'))
+jobs_body = jobs_body.replace('</section>', '</section>' + GJ_BOX.replace('<div class="grehero', CAREER_BOX + '<div class="grehero', 1), 1)
 jobs_body = news_line() + jobs_body
 home = news_line() + home
 write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
@@ -6969,6 +6980,7 @@ app_screen('start-exams.html', 'Other exams | Justujuu app', 'PMS, CSS, CSS Engl
 {_ico('english.html', '✍️', 'CSS English', 'Essay and Precis', '#6f8cff', '#364fc7')}
 {_ico('job-tests.html', '💼', 'Job tests', 'Apply now or prepare', '#5bc0eb', '#1d6fa3')}
 {_ico('govt-jobs.html', '🏛️', 'Govt jobs', 'Latest jobs, last dates', '#f5b942', '#b57400')}
+{_ico('career.html', '🧭', 'My career', 'Jobs that fit you', '#6fa8ff', '#1f5fa8')}
 {_ico('hat.html', '🧩', 'HAT', 'Verbal, analytical, quant', '#8f78ff', '#4a35c0')}
 {_ico('mdcat.html', '🩺', 'MDCAT', 'Medical entry test', '#2fb67c', '#0e6b4a')}
 {_ico('gre.html', '🌐', 'GRE', 'Study abroad', '#f08a5d', '#b4472a')}
@@ -6982,6 +6994,7 @@ app_screen('start-more.html', 'More | Justujuu app', 'Daily challenge, results, 
   _sub('More', 'Tools and channels') + f"""<div class="atiles">
 <a class="atile" href="ask.html" style="--c1:#ffcf4d;--c2:#d9890f;grid-column:1/-1"><i>🙋</i><b>Ask a question</b><span>Exams, preparation, career</span></a>
 <a class="atile" href="/community" data-cf hidden style="--c1:#5ec8c0;--c2:#0b5f59;grid-column:1/-1"><i>💬</i><b>Community</b><span>Discuss with other students</span></a>
+<a class="atile" href="career.html" style="--c1:#6fa8ff;--c2:#1f5fa8;grid-column:1/-1"><i>🧭</i><b>My Career Profile</b><span>Skills test and jobs that fit you</span></a>
 {_ico('revision.html#daily', '🔥', 'Daily challenge', '10 questions every day', '#ff8a55', '#d23f5a')}
 {_ico('account.html', '📊', 'My results', 'Scores by subject', '#ffad5c', '#d9601a')}
 {_ico('pms-gk.html#offline', '📥', 'Offline pack', 'PMS GK without internet', '#4fd58c', '#1c7d49')}
@@ -7191,6 +7204,12 @@ service cloud.firestore {
       match /gre/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'progress';
       }
+      // My Career Profile: details and skills test results, one document, readable only by the student.
+      match /career/{doc} {
+        allow read, delete: if request.auth != null && request.auth.uid == uid && doc == 'profile';
+        allow create, update: if request.auth != null && request.auth.uid == uid && doc == 'profile'
+          && request.resource.data.keys().hasOnly(['j', 'ts']) && request.resource.data.j is string && request.resource.data.j.size() < 200000;
+      }
       // Justujuu Community: saved discussions.
       match /community/{doc} {
         allow read, write: if request.auth != null && request.auth.uid == uid && doc == 'state';
@@ -7275,6 +7294,22 @@ service cloud.firestore {
         && request.resource.data.topics.hasOnly(['judicial', 'pms', 'css', 'jobs', 'hec', 'mdcat'])
         && request.resource.data.at == request.time;
       allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+    // ---------- Jobs by email (owner, 1 Jan 2027) ----------
+    // jobalerts/{uid}: a student asks for emails about jobs that fit; the facts that decide a match, with only their own sign-in
+    // address. The student and the team can read it; the student can change or delete it. jobsends/{uid}: jobs already emailed, team only.
+    match /jobalerts/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isStaff());
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['email', 'name', 'm', 'at'])
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.name is string && request.resource.data.name.size() <= 60
+        && request.resource.data.m is string && request.resource.data.m.size() <= 6000
+        && request.resource.data.at == request.time;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+    match /jobsends/{uid} {
+      allow read, write: if isStaff();
     }
     // alertsends/{id}: each alert the team sends (subject, message, who has been emailed so far). Team only.
     match /alertsends/{id} {

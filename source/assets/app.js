@@ -86,7 +86,9 @@ const Local = {
   async greLoad() { return LS.get('jj_gre_' + user.uid, null); },
   async greSave(p) { LS.set('jj_gre_' + user.uid, p); },
   async mdLoad() { return LS.get('jj_mdp_' + user.uid, null); },
-  async mdSave(p) { LS.set('jj_mdp_' + user.uid, p); }
+  async mdSave(p) { LS.set('jj_mdp_' + user.uid, p); },
+  async careerLoad() { return LS.get('jj_career_' + user.uid, null); },
+  async careerSave(p) { LS.set('jj_career_' + user.uid, p); }
 };
 
 const Fire = {
@@ -143,7 +145,10 @@ const Fire = {
   async greSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'gre', 'progress'), {j: JSON.stringify(p), ts: p.ts || Date.now()}); },
   // MDCAT progress (29 Dec 2026): one document, kept as text for the same reasons
   async mdLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'mdcat', 'progress')); return d.exists() ? JSON.parse(d.data().j || 'null') : null; },
-  async mdSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'mdcat', 'progress'), {j: JSON.stringify(p), ts: Date.now()}); }
+  async mdSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'mdcat', 'progress'), {j: JSON.stringify(p), ts: Date.now()}); },
+  // My Career Profile (1 Jan 2027): details, skills test results; one document, kept as text
+  async careerLoad() { const d = await fb.fs.getDoc(fb.fs.doc(fb.db, 'users', user.uid, 'career', 'profile')); return d.exists() ? JSON.parse(d.data().j || 'null') : null; },
+  async careerSave(p) { await fb.fs.setDoc(fb.fs.doc(fb.db, 'users', user.uid, 'career', 'profile'), {j: JSON.stringify(p), ts: Date.now()}); }
 };
 
 let S = mode === 'firebase' ? Fire : Local;
@@ -152,7 +157,7 @@ const Store = {
   get user() { return user; },
   get mode() { return mode; },
   signUp: (...a) => S.signUp(...a), signIn: (...a) => S.signIn(...a), google: () => S.google(),
-  reset: e => S.reset(e), signOut: () => S.signOut(), save: r => S.save(r), results: () => S.results(), engLoad: () => S.engLoad(), engSave: p => S.engSave(p), greLoad: () => S.greLoad(), greSave: p => S.greSave(p), mdLoad: () => S.mdLoad(), mdSave: p => S.mdSave(p)
+  reset: e => S.reset(e), signOut: () => S.signOut(), save: r => S.save(r), results: () => S.results(), engLoad: () => S.engLoad(), engSave: p => S.engSave(p), greLoad: () => S.greLoad(), greSave: p => S.greSave(p), mdLoad: () => S.mdLoad(), mdSave: p => S.mdSave(p), careerLoad: () => S.careerLoad(), careerSave: p => S.careerSave(p)
 };
 (async () => {
   if (mode === 'firebase') {
@@ -666,7 +671,7 @@ if (lm) {
 /* ---------- My results ---------- */
 let confirmDelete = false;
 async function deleteAccount() {
-  if (Store.mode !== 'firebase' || !fb) { const u = Store.user; ['jj_res_', 'jj_eng_', 'jj_gre_', 'jj_mdp_'].forEach(k => localStorage.removeItem(k + u.uid)); ['jj_gre_p', 'jj_md_p', 'jj_md_seen', 'jj_mdcat'].forEach(k => localStorage.removeItem(k)); await Store.signOut(); return; }
+  if (Store.mode !== 'firebase' || !fb) { const u = Store.user; ['jj_res_', 'jj_eng_', 'jj_gre_', 'jj_mdp_', 'jj_career_'].forEach(k => localStorage.removeItem(k + u.uid)); ['jj_gre_p', 'jj_md_p', 'jj_md_seen', 'jj_mdcat', 'jj_career'].forEach(k => localStorage.removeItem(k)); await Store.signOut(); return; }
   const s = fb.fs, uid = fb.au.currentUser.uid;
   for (;;) {   // results in batches
     const snap = await s.getDocs(s.query(s.collection(fb.db, 'users', uid, 'results'), s.limit(200)));
@@ -677,6 +682,7 @@ async function deleteAccount() {
   await s.deleteDoc(s.doc(fb.db, 'users', uid, 'gre', 'progress')).catch(() => {}); localStorage.removeItem('jj_gre_p');
   await s.deleteDoc(s.doc(fb.db, 'users', uid, 'mdcat', 'progress')).catch(() => {}); ['jj_md_p', 'jj_md_seen', 'jj_mdcat'].forEach(k => localStorage.removeItem(k));
   await s.deleteDoc(s.doc(fb.db, 'alerts', uid)).catch(() => {});
+  await s.deleteDoc(s.doc(fb.db, 'users', uid, 'career', 'profile')).catch(() => {}); await s.deleteDoc(s.doc(fb.db, 'jobalerts', uid)).catch(() => {}); localStorage.removeItem('jj_career');
   // Justujuu Community: follows, notifications, saved list and posts still waiting go; published posts stay under the username (see the privacy page)
   for (const c of ['cffollows', 'cfnotes', 'cfsubs']) { try { const d = await s.getDocs(s.query(s.collection(fb.db, c), s.where('uid', '==', uid))); await Promise.all(d.docs.map(x => s.deleteDoc(x.ref).catch(() => {}))); } catch (e) {} }
   await s.deleteDoc(s.doc(fb.db, 'users', uid, 'community', 'state')).catch(() => {});
@@ -724,6 +730,7 @@ if (am) {
     am.innerHTML = `${previewNote()}<h2>Assalam-o-Alaikum, ${esc(u.name)}</h2><p class="note">${esc(u.email || '')}</p>
       <div class="stats"><div class="stat"><b>${n}</b><span>Tests taken</span></div><div class="stat"><b>${qs.toLocaleString()}</b><span>MCQs attempted</span></div>
       <div class="stat"><b>${qs ? Math.round(cor / qs * 100) : 0}%</b><span>Overall accuracy</span></div><div class="stat"><b>${best}%</b><span>Best score</span></div></div>
+      <p class="cpnote">🧭 <a href="${ROOT}career.html"><b>My Career Profile</b></a>: your skills report and the government jobs that fit you.</p>
       <div id="dash"></div>
       ${n ? `<h3 style="margin-top:24px">Accuracy by subject</h3><div class="bars">${Object.entries(bySub).filter(([, b]) => b.t).sort((a, b) => b[1].t - a[1].t).map(([s, b]) => { const p = Math.round(b.c / b.t * 100); return `<div class="bar"><span>${esc(s)}</span><span class="tr"><i style="width:${p}%"></i></span><b>${p}%</b></div>`; }).join('')}</div>
       ${(() => {
@@ -747,7 +754,7 @@ if (am) {
       try {
         const eng = await Store.engLoad().catch(() => null), gre = await Store.greLoad().catch(() => null);
         const com = {}; if (fb) for (const c of ['cfsubs', 'cffollows', 'cfnotes']) { try { com[c] = (await fb.fs.getDocs(fb.fs.query(fb.fs.collection(fb.db, c), fb.fs.where('uid', '==', u.uid)))).docs.map(d => ({id: d.id, ...d.data()})); } catch (e) {} }
-        const blob = new Blob([JSON.stringify({account: {name: u.name, email: u.email}, community: com, results: rs, english: eng, gre: gre || LS.get('jj_gre_p', null), mdcat: (await Store.mdLoad().catch(() => null)) || LS.get('jj_md_p', null), revision: LS.get('jj_rev', {}), saved: LS.get('jj_saved', {}), exported: new Date().toISOString()}, null, 1)], {type: 'application/json'});
+        const blob = new Blob([JSON.stringify({account: {name: u.name, email: u.email}, community: com, results: rs, english: eng, gre: gre || LS.get('jj_gre_p', null), career: (await Store.careerLoad().catch(() => null)) || LS.get('jj_career', null), mdcat: (await Store.mdLoad().catch(() => null)) || LS.get('jj_md_p', null), revision: LS.get('jj_rev', {}), saved: LS.get('jj_saved', {}), exported: new Date().toISOString()}, null, 1)], {type: 'application/json'});
         const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'justujuu-my-data.json'; a.click(); m.textContent = 'Downloaded.';
       } catch (e) { m.textContent = 'Could not prepare the file: ' + friendly(e); }
     };
@@ -1118,7 +1125,7 @@ if (sm) {
         } catch (e) { SUBS = null; SENDS = []; ALERR = e.code || e.message; }
       } catch (e) { dm.innerHTML = `<p class="notice">Could not load: ${esc(e.code || e.message)}. Check that the new database rules are published in Firebase.</p>`; return; }
       dm.innerHTML = `<p>Signed in as <b>${esc(staffName)}</b>. Answers show “${esc(staffName)}” under them.</p>
-        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a><a href="#d-rep">⚑ Reported errors (${REP.length})</a><a href="#d-alerts">📣 Exam alerts</a><a href="#d-backup">💾 Backup</a></nav>
+        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a><a href="#d-rep">⚑ Reported errors (${REP.length})</a><a href="#d-alerts">📣 Exam alerts</a><a href="#d-career">🧭 Jobs by email</a><a href="#d-backup">💾 Backup</a></nav>
         <h2 id="d-new">New questions</h2>${N.map(x => edit(x, 'new')).join('') || '<p class="note">No new questions.</p>'}
         <h2 id="d-wait">Published, waiting for an answer</h2>${W.map(x => edit(x, 'pub')).join('') || '<p class="note">None.</p>'}
         <h2 id="d-ans">Answered</h2>${A.map(x => edit(x, 'pub')).join('') || '<p class="note">None yet.</p>'}
@@ -1127,6 +1134,8 @@ if (sm) {
         ${REPERR ? `<p class="notice">Could not load the reports (${esc(REPERR)}). Publish the new database rules in Firebase (they include a "reports" section).</p>` : REP.map(repItem).join('') || '<p class="note">No open reports.</p>'}
         <h2 id="d-alerts">📣 Exam alerts</h2><p class="note">When an exam or an admission date is announced, choose the list, write a short message and send it to every student who asked for an email.</p>
         ${ALERR ? `<p class="notice">Could not load the alert list (${esc(ALERR)}). Publish the new database rules in Firebase (they include "alerts" and "alertsends").</p>` : alertForm() + (SENDS.length ? '<h3>Sent before</h3>' + SENDS.map(sendItem).join('') : '')}
+        <h2 id="d-career">🧭 Jobs by email</h2><p class="note">After new government jobs are on the site, send each student one email with the jobs that fit his or her career profile. Nobody gets the same job twice. First press “Check”, then “Send”.</p>
+        <div class="qa desk"><div class="btns"><button type="button" class="btn ghost" data-career="check">Check how many</button><button type="button" class="btn red" data-career="send" disabled>Send the emails</button></div><p class="dmsg" data-careermsg></p></div>
         <h2 id="d-backup">💾 Backup</h2><p class="note">Download a copy of the questions, answers, reports, alert list and team list (a JSON file). Keep it somewhere safe; do this once a week. Students' own results stay in their accounts (each student can download or delete them on My results).</p>
         <div class="btns"><button type="button" class="btn" data-backup>Download a backup</button></div><p class="note" data-backupmsg></p>`;
     }
@@ -1154,6 +1163,20 @@ if (sm) {
         await sendAlert(ref.id, msg);
         setTimeout(load, 4000);
       } catch (e) { btn.disabled = false; msg.textContent = 'Could not save: ' + (e.code || e.message); }
+    });
+    dm.addEventListener('click', async ev => {
+      const b = ev.target.closest('[data-career]'); if (!b) return;
+      const m = $('[data-careermsg]', dm), snd = $('[data-career=send]', dm), dry = b.dataset.career === 'check';
+      b.disabled = true; m.textContent = dry ? 'Checking…' : 'Sending… please keep this page open.';
+      try {
+        const tok = await fb.au.currentUser.getIdToken();
+        const r = await fetch('/api/career-mail', {method: 'POST', headers: {'content-type': 'application/json', authorization: 'Bearer ' + tok}, body: JSON.stringify({dry})}), j = await r.json().catch(() => ({}));
+        if (j.reason === 'off') m.textContent = 'Emails are not switched on yet in Netlify (BREVO_API_KEY and MAIL_FROM).';
+        else if (!r.ok) m.textContent = (j.sent ? `Sent to ${j.sent}. ` : '') + 'Problem: ' + (j.error || r.status) + (/read the list/.test(j.error || '') ? '. Publish the new database rules in Firebase (they include "jobalerts" and "jobsends").' : '');
+        else if (dry) { m.textContent = `${j.students} student${j.students === 1 ? '' : 's'} asked for job emails; ${j.todo} ${j.todo === 1 ? 'has' : 'have'} new matching jobs now.`; snd.disabled = !j.todo; }
+        else { m.textContent = `Sent to ${j.sent || 0}.` + (j.left ? ` ${j.left} still to send: the free plan allows about 300 emails a day, so press “Check” and “Send” again tomorrow.` : ' All done.'); ga('job_email_sent', {value: j.sent || 0}); }
+      } catch (e) { m.textContent = 'Could not reach the server just now: ' + (e.message || e); }
+      if (dry) b.disabled = false;
     });
     dm.addEventListener('click', async ev => {
       if (!ev.target.closest('[data-backup]')) return;
