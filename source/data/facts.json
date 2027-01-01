@@ -430,5 +430,38 @@
     "a party that works against the sovereignty or integrity of Pakistan; since the 27th Amendment (2025) the reference goes to the Federal Constitutional Court."
    ]
   ]
+ },
+ {
+  "id": "probation-1960",
+  "what": "Probation law: s. 5 differs for men and women; s. 562 CrPC repealed in the provinces (wording fixes only)",
+  "accept": [],
+  "re": "(?!x)x",
+  "source": "Probation of Offenders Ordinance 1960, ss. 5(1)(a), 5(1)(b), 16 (Sindh Judicial Academy reading material; Code of Criminal Procedure footnote on ss. 380, 562 to 564), checked 1 January 2027",
+  "fix": [
+   [
+    "prisons; probation under section 562 Cr.P.C. and the Probation of Offenders Ordinance 1960;",
+    "prisons; probation under the Probation of Offenders Ordinance 1960 (which replaced section 562 Cr.P.C. in the provinces);"
+   ],
+   [
+    "Under <strong>section 562 Cr.P.C.</strong> a court may release a first offender on <strong>probation of good conduct</strong> (an MCQ of 2025). The <strong>Probation of Offenders Ordinance 1960</strong> allows release on probation, but <strong>section 5</strong> excludes certain grave offences, among them robbery under section 392 PPC (an MCQ of 2025).",
+    "<strong>Section 562 Cr.P.C.</strong> allowed release on <strong>probation of good conduct</strong> (an MCQ of 2025), but the <strong>Probation of Offenders Ordinance 1960</strong>, section 16, repealed it in the provinces, and probation is now ordered under that Ordinance. Its <strong>section 5</strong> has two rules: a <strong>male</strong> offender cannot get probation for certain grave offences, among them robbery under section 392 PPC (an MCQ of 2025), or for an offence punishable with death or life imprisonment; a <strong>female</strong> offender is left out only where the offence is punishable with death. In every case the court decides; probation is not a right."
+   ],
+   [
+    "- Probation: section 562 Cr.P.C.; Probation of Offenders Ordinance 1960 (section 5 excludes section 392);",
+    "- Probation: Probation of Offenders Ordinance 1960 (section 5: section 392 PPC is excluded for men; for women only offences punishable with death), in place of the repealed section 562 Cr.P.C.;"
+   ],
+   [
+    "The CrPC (s.562) and the Probation of Offenders Ordinance 1960 allow a court",
+    "The Probation of Offenders Ordinance 1960 (which repealed s.562 CrPC in the provinces) allows a court"
+   ],
+   [
+    "<li><strong>s.562:</strong> release on <strong>probation</strong> of first offenders (and the <strong>Probation of Offenders Ordinance 1960</strong>).</li>",
+    "<li><strong>Probation</strong> of first offenders: now the <strong>Probation of Offenders Ordinance 1960</strong>, which repealed s.562 in the provinces.</li>"
+   ],
+   [
+    "<td>Probation of Offenders Ordinance 1960; s.562 CrPC</td>",
+    "<td>Probation of Offenders Ordinance 1960 (it repealed s.562 CrPC in the provinces)</td>"
+   ]
+  ]
  }
 ]

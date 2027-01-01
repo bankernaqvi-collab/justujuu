@@ -1,12 +1,25 @@
 /* Justujuu service worker: offline practice. Written by build.py from source/assets/sw.template.js; do not edit public/sw.js by hand. */
-const VERSION = '20270101130524';
+const VERSION = '20270101132327';
 const PRE = 'jj-pre-' + VERSION;          // app shell, replaced on every build
 const RUN = 'jj-run';                      // pages and data the student opened or saved; kept across builds
 const PRECACHE = ["/", "/index.html", "/start.html", "/start-exams.html", "/start-more.html", "/pms-gk.html", "/pms.html", "/css-corner.html", "/job-tests.html", "/hec-tests.html", "/revision.html", "/offline.html", "/app.html", "/assets/style.css", "/assets/app.js", "/assets/revise.js", "/assets/firebase-config.js", "/assets/favicon.svg", "/assets/icons/icon-192.png", "/manifest.webmanifest", "/data/daily/2027-02.json", "/data/daily/2027-01.json"];
 const MAX_RUN = 900;                       // keeps the phone's storage in check
 
 self.addEventListener('install', ev => {
-  ev.waitUntil(caches.open(PRE).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  // Each file is tried three times. Only the files without which nothing works offline can stop the installation; one lost
+  // picture or page no longer does (QA of 1 Jan 2027). A redirected answer is stored clean, because browsers refuse it for a page.
+  const must = /^\/(offline\.html|start\.html|assets\/(style\.css|app\.js))$/;
+  const one = async (c, u) => {
+    for (let i = 0; i < 3; i++) {
+      try {
+        const r = await fetch(u, { cache: 'reload' });
+        if (r.ok) { await c.put(u, r.redirected ? new Response(await r.blob(), { headers: r.headers }) : r); return; }
+      } catch (e) {}
+      await new Promise(z => setTimeout(z, 500 * (i + 1)));
+    }
+    if (must.test(u)) throw new Error('not saved: ' + u);
+  };
+  ev.waitUntil(caches.open(PRE).then(c => Promise.all(PRECACHE.map(u => one(c, u)))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', ev => {
   ev.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('jj-pre-') && k !== PRE).map(k => caches.delete(k))))

@@ -163,7 +163,7 @@ async function vRun(V) {
   const tick = () => { const c = $('[data-clock]', V); if (!c || !R.run) { clearInterval(clock); return; } if (!document.hidden) R.run.secs++; c.textContent = '⏱ ' + Math.floor(R.run.secs / 60) + ':' + String(R.run.secs % 60).padStart(2, '0'); };
   clearInterval(clock); R.run.secs--; tick(); clock = setInterval(tick, 1000);
   const mv = d => { r.i = Math.max(0, Math.min(n - 1, r.i + d)); keep(); vRun(V).then(() => { const e = $('#cpq'); if (e) e.focus({preventScroll: true}); }); };
-  $$('[data-o]', V).forEach(b => b.onclick = () => { r.a[r.i] = +b.dataset.o; keep(); if (r.i < n - 1) { $$('[data-o]', V).forEach(x => x.setAttribute('aria-checked', x === b)); setTimeout(() => { if (R.run === r) mv(1); }, 220); } else vRun(V); });
+  $$('[data-o]', V).forEach(b => b.onclick = () => { r.a[r.i] = +b.dataset.o; keep(); if (r.i < n - 1) { $$('[data-o]', V).forEach(x => x.setAttribute('aria-checked', x === b)); const at = r.i; setTimeout(() => { if (R.run === r && r.i === at && b.isConnected) mv(1); }, 220); } else vRun(V); });
   $('[data-b]', V).onclick = () => mv(-1); const nx = $('[data-n]', V); if (nx) nx.onclick = () => mv(1);
   $('[data-stop]', V).onclick = async () => { clearInterval(clock); await save(); V.innerHTML = `<div class="cpcard"><h2>Saved</h2><p>Your answers in ${esc(SUB[r.k].n)} are kept. Open this page again to go on from here.</p><div class="btns"><button class="btn red" type="button" data-c>Continue now</button><button class="btn ghost" type="button" data-d>Leave this subject and choose another</button></div></div>`; $('[data-c]', V).onclick = () => vRun(V); $('[data-d]', V).onclick = () => { R.run = null; save(); draw(); }; };
   const fin = $('[data-f]', V); if (fin) fin.onclick = () => {

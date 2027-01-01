@@ -826,7 +826,7 @@ async function writing(mount) {
 /* ================================================================ PROGRESS REPORT */
 function progress(mount) {
   const draw = () => {
-    const diag = ls.get('jj_gre_diag', null);
+    const diag0 = ls.get('jj_gre_diag', null), dn = diag0 && diag0.ans && diag0.ans.length === 32 ? [diag0.ans.slice(0, 16), diag0.ans.slice(16)].map(x => x.filter(y => y >= 0).length) : [16, 16], diag = diag0 && diag0.pct != null && Math.min(...dn) >= 8 ? diag0 : null;   // an unfinished diagnostic is not a result (QA of 1 Jan 2027)
     const att = Object.values(P.att);
     // rows: [right, questions, seconds on attempted, attempted, skipped] (the same shape as a mock's rows)
     const agg = f => { const o = {}; att.forEach(a => { const k = f(a); if (k == null) return; if (!a[3] && !a[8]) return; const r = o[k] = o[k] || [0, 0, 0, 0, 0, 0]; r[0] += a[4]; r[1] += a[3] + (a[8] || 0); r[2] += a[2] * (a[9] || 0); r[3] += a[3]; r[4] += a[8] || 0; r[5] += a[9] || 0; }); return o; };

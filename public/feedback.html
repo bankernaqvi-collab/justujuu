@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
-<link rel="stylesheet" href="assets/style.css?v=9848d240">
+<link rel="stylesheet" href="assets/style.css?v=4bb82992">
 
 </head>
 <body data-root="" data-nolect="1">
@@ -46,15 +46,15 @@
 <p hidden><label>Leave this empty <input name="bot-field"></label></p>
 <label>What is this about?<select name="kind" id="fbkind"><option value="feedback">Feedback about the site</option><option value="privacy">Privacy or account request (private, never published)</option><option value="copyright">Copyright or legal complaint (private, never published)</option></select></label>
 <label>Your name (optional)<input type="text" name="name" maxlength="60" autocomplete="name"></label>
-<label>Which part of the site?<select name="section"><option value="">Choose</option><option>MCQs and tests</option><option>Past papers</option><option>Study notes</option><option>CSS English</option><option>Law and LAW-GAT</option><option>Exams and announcements</option><option>Something else</option></select></label>
-<label>How useful is Justujuu for you?<select name="rating"><option value="">Choose</option><option>5: Excellent</option><option>4: Good</option><option>3: Fair</option><option>2: Needs work</option><option>1: Poor</option></select></label>
-<label>Your feedback<textarea name="message" rows="5" maxlength="2000" required></textarea></label>
+<label data-fbopen>Which part of the site?<select name="section"><option value="">Choose</option><option>MCQs and tests</option><option>Past papers</option><option>Study notes</option><option>CSS English</option><option>Law and LAW-GAT</option><option>Exams and announcements</option><option>Something else</option></select></label>
+<label data-fbopen>How useful is Justujuu for you?<select name="rating"><option value="">Choose</option><option>5: Excellent</option><option>4: Good</option><option>3: Fair</option><option>2: Needs work</option><option>1: Poor</option></select></label>
+<label><span id="fbmsglab">Your feedback</span><textarea name="message" rows="5" maxlength="2000" required></textarea></label>
 <label class="chk" id="fbpub"><input type="checkbox" name="may_publish" value="yes"> You may show my feedback on the site (after approval)</label>
 <label id="fbmail" hidden>Your email address, so that we can reply<input type="email" name="reply_email" maxlength="120" autocomplete="email"></label>
 <p class="note" id="fbcopy" hidden>Please give the address of the page, say which work is yours (or whom you represent) and what you want us to do. We read complaints privately and reply to the email address you give.</p>
-<p class="note" id="fbpriv" hidden>Privacy and account requests are read only by the site owner and are never published. To delete your account yourself, log in and use <b>Delete my account</b> on <a href="account.html">My results</a>.</p>
+<p class="note" id="fbpriv" hidden>Privacy and account requests are read only by the site owner and are never published. Give the email address you use on Justujuu (or any address where we can reach you) so that we can reply; please do not write your password, CNIC or phone number. To delete your account yourself, log in and use <b>Delete my account</b> on <a href="account.html">My results</a>.</p>
 <div class="btns"><button type="submit" class="btn red">Send feedback</button></div><p class="fbmsg note" role="status"></p></form></div></section>
-<script>(function(){var k=document.getElementById('fbkind');if(!k)return;var f=k.form,p=document.getElementById('fbpub'),n=document.getElementById('fbpriv');function u(){var v=k.value,pr=v!=='feedback';p.hidden=pr;n.hidden=v!=='privacy';document.getElementById('fbcopy').hidden=v!=='copyright';document.getElementById('fbmail').hidden=!pr;if(pr)f.may_publish.checked=false;}k.addEventListener('change',u);var h={'#private':'privacy','#copyright':'copyright'}[location.hash];if(h){k.value=h;u();k.scrollIntoView();}})();</script>
+<script>(function(){var k=document.getElementById('fbkind');if(!k)return;var f=k.form,p=document.getElementById('fbpub'),n=document.getElementById('fbpriv');function u(){var v=k.value,pr=v!=='feedback';p.hidden=pr;n.hidden=v!=='privacy';document.getElementById('fbcopy').hidden=v!=='copyright';document.getElementById('fbmail').hidden=!pr;document.getElementById('fbmsglab').textContent=pr?'Your request or complaint':'Your feedback';f.querySelectorAll('[data-fbopen]').forEach(function(x){x.hidden=pr;});if(pr){f.may_publish.checked=false;f.section.value='';f.rating.value='';}}k.addEventListener('change',u);var h={'#private':'privacy','#copyright':'copyright'}[location.hash];if(h){k.value=h;u();k.scrollIntoView();}})();</script>
 <script>document.querySelectorAll('form.fbform').forEach(f=>f.addEventListener('submit',async ev=>{ev.preventDefault();const m=f.querySelector('.fbmsg'),b=f.querySelector('button[type=submit]');if(!f.message.value.trim()){m.textContent='Please write your feedback first.';return}b.disabled=true;m.textContent='Sending…';try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});if(!r.ok)throw 0;f.reset();m.textContent='Thank you! Your feedback has been sent. If you allowed it, it may appear here after approval.'}catch(e){m.textContent='Sorry, your feedback could not be sent just now. Please try again later.'}b.disabled=false}));</script>
 <section class="band" id="report-help"><div class="wrap" style="max-width:820px"><h2>Found a mistake in a question?</h2><p>Every question on Justujuu has a <b>⚑ Report a mistake</b> button under it. Tap it, say what is wrong (a source helps), and send. We check each report against a source and correct the question.</p></div></section>
 <form name="report" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="question"><input name="options"><input name="answer"><input name="page"><input name="topic"><textarea name="problem"></textarea><input name="name"><input name="bot-field"></form>
@@ -80,7 +80,7 @@
   messagingSenderId: "961319731223",
   appId: "1:961319731223:web:e2efcf755152976e3b5c52"
 };</script>
-<script src="assets/app.js?v=9848d240"></script>
-<script src="assets/revise.js?v=9848d240"></script>
+<script src="assets/app.js?v=4bb82992"></script>
+<script src="assets/revise.js?v=4bb82992"></script>
 </body>
 </html>

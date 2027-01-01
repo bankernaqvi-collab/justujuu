@@ -1456,7 +1456,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
         f'<section class="band qablock" data-qablock data-cfcat="{_CFCAT.get(ca or active, "")}"><div class="wrap"><h2>Questions from students</h2><div data-qalist></div>'
         f'<div class="qaask"><p><b>Have a question about this page, your exam or your career?</b> Ask the Justujuu team; the answer will appear here.</p>'
         f'<a class="btn" href="{root}ask.html?{e(urlencode({"from": "/" + path, "t": title.split("|")[0].strip()[:180]}))}">Ask a question</a></div></div></section>')
-    eng_js = (f'\n<a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a>\n<script src="{root}assets/english.js?v={_ASSET_V}"></script>') if active == 'english' else ('' if active in ('feedback', 'community') else f'\n<a class="fbfloat" href="{root}feedback.html">💬 Feedback</a>')
+    eng_js = (f'\n<aside aria-label="Feedback"><a class="fbfloat" href="{root}english.html#feedback">💬 Feedback</a></aside>\n<script src="{root}assets/english.js?v={_ASSET_V}"></script>') if active == 'english' else ('' if active in ('feedback', 'community') else f'\n<aside aria-label="Feedback"><a class="fbfloat" href="{root}feedback.html">💬 Feedback</a></aside>')
     foot_subj = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[:8])
     foot_subj2 = ''.join(f'<a href="{root}mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data[6:])
     return f'''<!DOCTYPE html>
@@ -4026,15 +4026,15 @@ write('feedback.html', page('feedback.html', 'Feedback | Justujuu', 'Tell Justuj
 <p hidden><label>Leave this empty <input name="bot-field"></label></p>
 <label>What is this about?<select name="kind" id="fbkind"><option value="feedback">Feedback about the site</option><option value="privacy">Privacy or account request (private, never published)</option><option value="copyright">Copyright or legal complaint (private, never published)</option></select></label>
 <label>Your name (optional)<input type="text" name="name" maxlength="60" autocomplete="name"></label>
-<label>Which part of the site?<select name="section"><option value="">Choose</option><option>MCQs and tests</option><option>Past papers</option><option>Study notes</option><option>CSS English</option><option>Law and LAW-GAT</option><option>Exams and announcements</option><option>Something else</option></select></label>
-<label>How useful is Justujuu for you?<select name="rating"><option value="">Choose</option><option>5: Excellent</option><option>4: Good</option><option>3: Fair</option><option>2: Needs work</option><option>1: Poor</option></select></label>
-<label>Your feedback<textarea name="message" rows="5" maxlength="2000" required></textarea></label>
+<label data-fbopen>Which part of the site?<select name="section"><option value="">Choose</option><option>MCQs and tests</option><option>Past papers</option><option>Study notes</option><option>CSS English</option><option>Law and LAW-GAT</option><option>Exams and announcements</option><option>Something else</option></select></label>
+<label data-fbopen>How useful is Justujuu for you?<select name="rating"><option value="">Choose</option><option>5: Excellent</option><option>4: Good</option><option>3: Fair</option><option>2: Needs work</option><option>1: Poor</option></select></label>
+<label><span id="fbmsglab">Your feedback</span><textarea name="message" rows="5" maxlength="2000" required></textarea></label>
 <label class="chk" id="fbpub"><input type="checkbox" name="may_publish" value="yes"> You may show my feedback on the site (after approval)</label>
 <label id="fbmail" hidden>Your email address, so that we can reply<input type="email" name="reply_email" maxlength="120" autocomplete="email"></label>
 <p class="note" id="fbcopy" hidden>Please give the address of the page, say which work is yours (or whom you represent) and what you want us to do. We read complaints privately and reply to the email address you give.</p>
-<p class="note" id="fbpriv" hidden>Privacy and account requests are read only by the site owner and are never published. To delete your account yourself, log in and use <b>Delete my account</b> on <a href="account.html">My results</a>.</p>
+<p class="note" id="fbpriv" hidden>Privacy and account requests are read only by the site owner and are never published. Give the email address you use on Justujuu (or any address where we can reach you) so that we can reply; please do not write your password, CNIC or phone number. To delete your account yourself, log in and use <b>Delete my account</b> on <a href="account.html">My results</a>.</p>
 <div class="btns"><button type="submit" class="btn red">Send feedback</button></div><p class="fbmsg note" role="status"></p></form></div></section>
-<script>(function(){{var k=document.getElementById('fbkind');if(!k)return;var f=k.form,p=document.getElementById('fbpub'),n=document.getElementById('fbpriv');function u(){{var v=k.value,pr=v!=='feedback';p.hidden=pr;n.hidden=v!=='privacy';document.getElementById('fbcopy').hidden=v!=='copyright';document.getElementById('fbmail').hidden=!pr;if(pr)f.may_publish.checked=false;}}k.addEventListener('change',u);var h={{'#private':'privacy','#copyright':'copyright'}}[location.hash];if(h){{k.value=h;u();k.scrollIntoView();}}}})();</script>
+<script>(function(){{var k=document.getElementById('fbkind');if(!k)return;var f=k.form,p=document.getElementById('fbpub'),n=document.getElementById('fbpriv');function u(){{var v=k.value,pr=v!=='feedback';p.hidden=pr;n.hidden=v!=='privacy';document.getElementById('fbcopy').hidden=v!=='copyright';document.getElementById('fbmail').hidden=!pr;document.getElementById('fbmsglab').textContent=pr?'Your request or complaint':'Your feedback';f.querySelectorAll('[data-fbopen]').forEach(function(x){{x.hidden=pr;}});if(pr){{f.may_publish.checked=false;f.section.value='';f.rating.value='';}}}}k.addEventListener('change',u);var h={{'#private':'privacy','#copyright':'copyright'}}[location.hash];if(h){{k.value=h;u();k.scrollIntoView();}}}})();</script>
 <script>document.querySelectorAll('form.fbform').forEach(f=>f.addEventListener('submit',async ev=>{{ev.preventDefault();const m=f.querySelector('.fbmsg'),b=f.querySelector('button[type=submit]');if(!f.message.value.trim()){{m.textContent='Please write your feedback first.';return}}b.disabled=true;m.textContent='Sending…';try{{const r=await fetch('/',{{method:'POST',headers:{{'Content-Type':'application/x-www-form-urlencoded'}},body:new URLSearchParams(new FormData(f)).toString()}});if(!r.ok)throw 0;f.reset();m.textContent='Thank you! Your feedback has been sent. If you allowed it, it may appear here after approval.'}}catch(e){{m.textContent='Sorry, your feedback could not be sent just now. Please try again later.'}}b.disabled=false}}));</script>
 <section class="band" id="report-help"><div class="wrap" style="max-width:820px"><h2>Found a mistake in a question?</h2><p>Every question on Justujuu has a <b>⚑ Report a mistake</b> button under it. Tap it, say what is wrong (a source helps), and send. We check each report against a source and correct the question.</p></div></section>
 <form name="report" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="question"><input name="options"><input name="answer"><input name="page"><input name="topic"><textarea name="problem"></textarea><input name="name"><input name="bot-field"></form>
@@ -4563,6 +4563,7 @@ if PHL:   # Philosophy hub: twelve sections in five groups (those still to come 
           'Free CSS Philosophy preparation: notes on the FPSC syllabus thinker by thinker, MCQs with explanations including past CSS questions, and a 20-MCQ practice.', phl_body, 'css'))
 # ---------- GRE diagnostic test (owner, 28 Dec 2026): 32 questions in eight areas, a report of strong and weak areas,
 # a strategy for each area and a preparation-time estimate from the student's target and daily hours ----------
+GRE_MIN = 8   # answers in a section (of 16) before the diagnostic rates it
 GRE_DIAG_AREAS = [   # key, section, name, picks (question sources; never mock-test questions, GRE audit 28 Dec 2026), advice, links
     ('vocab', 'Verbal', 'Vocabulary', ['Drills, question 64', 'Drills, question 71', 'Drills, question 78', 'Drills, question 80'],
      'Learn 10–15 words a day from the vocabulary bank in word groups, and test yourself on the word-meaning practice every second day. Words met in context stay longer: note each new word from your reading with its sentence.',
@@ -4610,6 +4611,7 @@ if GRE:
         return up + h
     _dareas = [{'k': k, 's': s, 'n': n, 'adv': a, 'l': [[_glink(h, '../'), lab] for h, lab in ls]} for k, s, n, p, a, ls in GRE_DIAG_AREAS]
     GRE_DIAG_N = _dn
+    assert [next(a[1] for a in GRE_DIAG_AREAS if a[0] == q['k']) for q in _dq] == ['Verbal'] * 16 + ['Quantitative'] * 16   # the hub counts answers by position
     _dj = json.dumps({'q': _dq, 'areas': _dareas}, ensure_ascii=False).replace('</', '<\\/')
     _dbody = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="../index.html">Home</a> › <a href="../gre.html">GRE</a> › Diagnostic test</p>
 <h1>GRE Diagnostic Test: Find Your Level and Your Study Time</h1><p>Answer questions in the GRE’s formats, eight areas of Verbal and Quantitative Reasoning, in about 45 minutes. At the end you get a report: your strong and weak areas, your starting level in each section, a strategy for each area, and an estimate of how many weeks of preparation you need for your target score.</p>
@@ -4633,6 +4635,7 @@ if GRE:
 var D={_dj};
 var $=function(s,r){{return (r||document).querySelector(s);}},esc=function(s){{return String(s).replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c];}});}};
 var KEY='jj_gre_diag',t0=0,tick=null;
+var MIN={GRE_MIN};   // answers needed in a section before it is rated or planned for (QA of 1 Jan 2027)
 function band(p){{return p<.25?[135,143]:p<.45?[142,149]:p<.6?[148,154]:p<.75?[153,158]:p<.9?[157,163]:[162,168];}}
 function level(p){{return p<.4?'Beginner':p<.6?'Developing':p<.8?'Intermediate':'Advanced';}}
 function status(o){{if(o.a<2)return ['Not judged: too few answered','gdna'];var p=o.c/o.a;return p>=.75?['Strong','gdok']:p>=.5?['Developing','gdmid']:['Weak','gdlow'];}}
@@ -4643,30 +4646,36 @@ function load(){{try{{return JSON.parse(localStorage.getItem(KEY)||'null');}}cat
 function sel(id,vals,def,suf){{return '<select id="'+id+'">'+vals.map(function(v){{return '<option value="'+v+'"'+(v==def?' selected':'')+'>'+v+(suf||'')+'</option>';}}).join('')+'</select>';}}
 function report(r,fresh){{
   var A=D.areas,by={{}},sec={{Verbal:[0,0],Quantitative:[0,0]}};
-  A.forEach(function(a){{by[a.k]={{c:r.areas[a.k]||0,t:4,a:4,sk:0}};sec[a.s][0]+=by[a.k].c;sec[a.s][1]+=4;}});
+  A.forEach(function(a){{by[a.k]={{c:r.areas[a.k]||0,t:4,a:4,sk:0}};}});
   if(r.ans)D.q.forEach(function(q,i){{if(r.ans[i]<0&&by[q.k]){{by[q.k].a--;by[q.k].sk++;}}}});   // skipped: not a mistake, not a weakness
+  A.forEach(function(a){{sec[a.s][0]+=by[a.k].c;sec[a.s][1]+=by[a.k].a;}});
+  var okv=sec.Verbal[1]>=MIN,okq=sec.Quantitative[1]>=MIN,ok=okv&&okq,div=function(x){{return x[1]?x[0]/x[1]:0;}};
   var skips=D.q.filter(function(q,i){{return r.ans&&r.ans[i]<0;}}).length;
-  var pv=sec.Verbal[0]/sec.Verbal[1],pq=sec.Quantitative[0]/sec.Quantitative[1],bv=band(pv),bq=band(pq),all=(sec.Verbal[0]+sec.Quantitative[0])/(sec.Verbal[1]+sec.Quantitative[1]);
+  var pv=div(sec.Verbal),pq=div(sec.Quantitative),bv=band(pv),bq=band(pq),all=div([sec.Verbal[0]+sec.Quantitative[0],sec.Verbal[1]+sec.Quantitative[1]]);
   var rate=function(a){{var o=by[a.k];return o.a<2?2:o.c/o.a;}};
   var order=A.slice().sort(function(x,y){{return rate(x)-rate(y);}});
   var weak=order.filter(function(a){{return status(by[a.k])[1]==='gdlow';}}),strong=order.filter(function(a){{return status(by[a.k])[1]==='gdok';}}),nj=order.filter(function(a){{return status(by[a.k])[1]==='gdna';}});
   var h='<h2>Your GRE diagnostic report</h2><p class="note">Taken '+new Date(r.ts).toLocaleDateString('en-GB',{{day:'numeric',month:'long',year:'numeric'}})+(r.secs?' · time taken '+fmt(r.secs):'')+'</p>';
-  h+='<div class="gdsum"><div><b>Verbal</b><span class="gdbig">'+sec.Verbal[0]+'/'+sec.Verbal[1]+'</span>'+level(pv)+'</div><div><b>Quantitative</b><span class="gdbig">'+sec.Quantitative[0]+'/'+sec.Quantitative[1]+'</span>'+level(pq)+'</div></div>';
+  var sbox=function(n,x,o,p){{return '<div><b>'+n+'</b>'+(o?'<span class="gdbig">'+x[0]+'/'+x[1]+'</span>right of answered · '+level(p):'<span class="gdbig">–</span>Insufficient answers: '+x[1]+' of 16 answered')+'</div>';}};
+  h+='<div class="gdsum">'+sbox('Verbal',sec.Verbal,okv,pv)+sbox('Quantitative',sec.Quantitative,okq,pq)+'</div>';
+  if(!ok)h+='<p class="notice"><b>Insufficient answers.</b> A section needs at least '+MIN+' answered questions before it gets a level, and both sections need them before we can estimate your study time. Your answers so far are kept.</p>';
+  if(skips)h+='<p><button class="btn'+(ok?' ghost':' red')+'" type="button" id="gdresume">Continue: answer the '+skips+' left</button></p>';
   h+='<p class="note">These are practice marks from a short test, not GRE scores (ETS scores each section 130–170). Only ETS’s free POWERPREP tests give an official estimate of your score.'+(skips?' You skipped '+skips+' question'+(skips>1?'s':'')+'. Skipped questions are shown on their own: an area is rated on the questions you answered, and a skip is never counted as a weakness.':'')+'</p>';
   h+='<h3>Area by area</h3><table class="gdtab"><thead><tr><th>Area</th><th>Correct</th><th>Status</th></tr></thead><tbody>'+A.map(function(a){{var s=status(by[a.k]);return '<tr><td>'+esc(a.s.charAt(0))+' · '+esc(a.n)+'</td><td>'+cell(by[a.k])+'</td><td><span class="gdst '+s[1]+'">'+s[0]+'</span></td></tr>';}}).join('')+'</tbody></table>';
-  h+='<p><b>Your strengths:</b> '+(strong.length?strong.map(function(a){{return esc(a.n);}}).join(', '):'none yet: every area needs work, so start with the foundations.')+'<br><b>Work on first:</b> '+(weak.length?weak.map(function(a){{return esc(a.n);}}).join(', '):'no area is weak; raise your developing areas and practise speed.')+(nj.length?'<br><b>Not judged</b> (you skipped most of these): '+nj.map(function(a){{return esc(a.n);}}).join(', ')+'. Try them again before you plan.':'')+'</p>';
-  h+='<h3>Your strategy, weakest area first</h3>';
-  if(all<.4) h+='<p class="gdtip"><b>Start with the basics.</b> Your overall score suggests building foundations first: work through <a href="foundations.html">Foundations: maths and English from the beginning</a> and its self-test before the GRE topics.</p>';
-  order.forEach(function(a){{var s=status(by[a.k]);h+='<div class="gdarea '+s[1]+'"><p><b>'+esc(a.n)+'</b> <span class="gdst '+s[1]+'">'+s[0]+' · '+cell(by[a.k])+'</span></p><p>'+esc(a.adv)+'</p><p class="gdlinks">'+a.l.map(function(l){{return '<a href="'+l[0]+'">'+esc(l[1])+'</a>';}}).join(' · ')+'</p></div>';}});
+  h+='<p><b>Your strengths:</b> '+(strong.length?strong.map(function(a){{return esc(a.n);}}).join(', '):nj.length?'none shown yet by the questions you answered.':'none yet: every area needs work, so start with the foundations.')+'<br><b>Work on first:</b> '+(weak.length?weak.map(function(a){{return esc(a.n);}}).join(', '):nj.length?'no weak area shows in the questions you answered.':'no area is weak; raise your developing areas and practise speed.')+(nj.length?'<br><b>Not judged</b> (you skipped most of these): '+nj.map(function(a){{return esc(a.n);}}).join(', ')+'. Try them again before you plan.':'')+'</p>';
+  var judged=order.filter(function(a){{return status(by[a.k])[1]!=='gdna';}});
+  if(judged.length)h+='<h3>Your strategy, weakest area first</h3>';
+  if(ok&&all<.4) h+='<p class="gdtip"><b>Start with the basics.</b> Your overall score suggests building foundations first: work through <a href="foundations.html">Foundations: maths and English from the beginning</a> and its self-test before the GRE topics.</p>';
+  judged.forEach(function(a){{var s=status(by[a.k]);h+='<div class="gdarea '+s[1]+'"><p><b>'+esc(a.n)+'</b> <span class="gdst '+s[1]+'">'+s[0]+' · '+cell(by[a.k])+'</span></p><p>'+esc(a.adv)+'</p><p class="gdlinks">'+a.l.map(function(l){{return '<a href="'+l[0]+'">'+esc(l[1])+'</a>';}}).join(' · ')+'</p></div>';}});
   h+='<div class="gdarea"><p><b>Analytical Writing</b> <span class="gdst gdmid">Not tested here</span></p><p>Write one timed Issue essay (30 minutes) this week and compare it with the model essays and their self-check list.</p><p class="gdlinks"><a href="analytical-writing.html">Analytical Writing</a> · <a href="model-essays.html">Model essays</a></p></div>';
-  h+='<h3>How long will your preparation take?</h3><p>Choose your target scores and the time you can study each day.</p><div class="gdplan">'
+  if(ok){{h+='<h3>How long will your preparation take?</h3><p>Choose your target scores and the time you can study each day.</p><div class="gdplan">'
     +'<label>Target Verbal '+sel('gdtv',[145,150,153,155,158,160,163,165,168,170],r.tv||Math.min(170,Math.max(150,bv[1]+3)))+'</label>'
     +'<label>Target Quantitative '+sel('gdtq',[145,150,153,155,158,160,163,165,168,170],r.tq||Math.min(170,Math.max(155,bq[1]+3)))+'</label>'
     +'<label>Study time a day '+sel('gdhd',[1,1.5,2,3,4,5],r.hd||2,' h')+'</label>'+'<label>Official Verbal score so far (POWERPREP or a real GRE) '+sel('gdov',['none',140,145,150,153,155,158,160,163,165],r.ov||'none')+'</label>'+'<label>Official Quantitative score so far '+sel('gdoq',['none',140,145,150,153,155,158,160,163,165],r.oq||'none')+'</label></div><div id="gdest"></div>';
-  h+='<p class="note">This is a planning estimate by Justujuu’s rule of thumb, not an ETS figure: about 25 hours to learn the test and take the mock tests, about 7 hours for each score point you need to gain in a section, and 8 more hours for each weak area, studying six days a week. Without an official score it starts from a rough level taken from your diagnostic marks, which is not shown as a score; enter your POWERPREP scores once you have them for a better plan.</p>';
+  h+='<p class="note">This is a planning estimate by Justujuu’s rule of thumb, not an ETS figure: about 25 hours to learn the test and take the mock tests, about 7 hours for each score point you need to gain in a section, and 8 more hours for each weak area, studying six days a week. Without an official score it starts from a rough level taken from your diagnostic marks, which is not shown as a score; enter your POWERPREP scores once you have them for a better plan.</p>';}}
   h+='<details class="gdrev"><summary>See the answers and explanations</summary>'+D.q.map(function(q){{var g=r.ans?r.ans[q.n-1]:-1,ok=g===q.a;return '<p><b>'+q.n+'.</b> '+(g<0?'<span class="gdst gdna">Skipped</span>':ok?'<span class="gdst gdok">Right</span>':'<span class="gdst gdlow">Wrong</span>')+' Answer: '+'ABCDE'.charAt(q.a)+') '+esc(q.o)+(q.ex?'<br><span class="note">'+esc(q.ex)+'</span>':'')+'</p>';}}).join('')+'</details>';
   h+='<div class="btns"><a class="btn red" href="../gre.html">Go to the GRE course</a><a class="btn ghost" href="study-plan.html#plans">Study plans</a><a class="btn ghost" href="simulator.html">GRE simulator</a><a class="btn ghost" href="my-progress.html">My GRE progress</a><button class="btn ghost" type="button" id="gdagain">Take the diagnostic again</button></div>';
-  var box=$('#gdreport');box.innerHTML=h;box.hidden=false;
+  var box=$('#gdreport');box.innerHTML=h;box.hidden=false;if(!ok){{delete r.wk;delete r.pct;}}r.n=[sec.Verbal[1],sec.Quantitative[1]];save(r);
   function est(){{
     var tv=+$('#gdtv').value,tq=+$('#gdtq').value,hd=+$('#gdhd').value,ov=$('#gdov').value,oq=$('#gdoq').value,mv=ov!=='none'?+ov:(bv[0]+bv[1])/2,mq=oq!=='none'?+oq:(bq[0]+bq[1])/2,gv=Math.max(0,tv-mv),gq=Math.max(0,tq-mq);
     var hrs=Math.round(25+7*gv+7*gq+8*weak.length),wk=Math.max(3,Math.ceil(hrs/(hd*6))),end=new Date(Date.now()+wk*7*864e5);
@@ -4679,13 +4688,18 @@ function report(r,fresh){{
       +'<li><b>Last '+p3+' week'+(p3>1?'s':'')+': mock tests.</b> Take the ten mock tests in the <a href="simulator.html">GRE simulator</a>, one or two a week, review every mistake, then ETS’s free POWERPREP Test 2 (timed) in the final week. Book your test date for after this stage; ETS online booking closes two days before the test.</li></ol>';
     $('#gdest').innerHTML=t;r.tv=tv;r.tq=tq;r.hd=hd;r.ov=ov;r.oq=oq;r.wk=wk;r.pct=Math.round(100*all);save(r);
   }}
-  ['#gdtv','#gdtq','#gdhd','#gdov','#gdoq'].forEach(function(s){{$(s).addEventListener('change',est);}});est();
+  if(ok){{['#gdtv','#gdtq','#gdhd','#gdov','#gdoq'].forEach(function(s){{$(s).addEventListener('change',est);}});est();}}
+  var rs=$('#gdresume');if(rs)rs.addEventListener('click',function(){{box.hidden=true;$('#gdstart').hidden=true;$('#gdlast').innerHTML='';$('#gdform').hidden=false;$('#gdwarn').hidden=true;delete $('#gdwarn').dataset.ok;
+    D.q.forEach(function(q,i){{var c=r.ans&&r.ans[i]>=0&&$('input[name="q'+q.n+'"][value="'+r.ans[i]+'"]');if(c)c.checked=true;}});
+    clock(r.secs||0);var f=D.q.filter(function(q,i){{return r.ans&&r.ans[i]<0;}})[0];if(f)$('#gq'+f.n).scrollIntoView({{block:'start'}});}});
   $('#gdagain').addEventListener('click',function(){{box.hidden=true;$('#gdform').reset();$('#gdform').hidden=true;$('#gdstart').hidden=false;$('#gdlast').innerHTML='';location.hash='gdstart';}});
-  if(fresh){{box.scrollIntoView({{block:'start'}});if(window.gtag)gtag('event','gre_diagnostic_complete',{{verbal:sec.Verbal[0],quant:sec.Quantitative[0],weeks:r.wk}});}}
+  if(fresh){{box.scrollIntoView({{block:'start'}});if(window.gtag&&!ok)gtag('event','gre_diagnostic_partial',{{verbal_answered:sec.Verbal[1],quant_answered:sec.Quantitative[1]}});if(window.gtag&&ok)gtag('event','gre_diagnostic_complete',{{verbal:sec.Verbal[0],quant:sec.Quantitative[0],weeks:r.wk}});}}
 }}
-$('#gdgo').addEventListener('click',function(){{$('#gdstart').hidden=true;$('#gdform').hidden=false;t0=Date.now();tick=setInterval(function(){{$('#gdt').textContent=fmt((Date.now()-t0)/1000);}},1000);$('#gq1').scrollIntoView({{block:'start'}});}});
+function clock(s){{clearInterval(tick);t0=Date.now()-s*1000;tick=setInterval(function(){{$('#gdt').textContent=fmt((Date.now()-t0)/1000);}},1000);}}
+$('#gdgo').addEventListener('click',function(){{$('#gdstart').hidden=true;$('#gdform').hidden=false;clock(0);$('#gq1').scrollIntoView({{block:'start'}});}});
 $('#gdform').addEventListener('submit',function(ev){{ev.preventDefault();
   var ans=D.q.map(function(q){{var c=$('input[name="q'+q.n+'"]:checked');return c?+c.value:-1;}}),blank=ans.filter(function(x){{return x<0;}}).length,w=$('#gdwarn');
+  if(blank===ans.length){{w.hidden=false;w.textContent='Insufficient answers: you have not answered any question yet, so there is nothing to report. Answer at least '+MIN+' in each part for a level and a study plan.';return;}}
   if(blank&&!w.dataset.ok){{w.hidden=false;w.dataset.ok=1;w.textContent=blank+' question'+(blank>1?'s are':' is')+' not answered. A guess costs nothing on the GRE: answer them, or press Finish again to see your report as it is.';return;}}
   clearInterval(tick);var areas={{}};D.q.forEach(function(q,i){{areas[q.k]=(areas[q.k]||0)+(ans[i]===q.a?1:0);}});
   var old=load()||{{}},r={{ts:Date.now(),secs:t0?(Date.now()-t0)/1000:0,areas:areas,ans:ans,tv:old.tv,tq:old.tq,hd:old.hd}};save(r);$('#gdform').hidden=true;report(r,true);}});
@@ -4737,7 +4751,7 @@ if GRE:
 <h1>GRE Preparation: Notes, Practice Questions and Mock Tests</h1><p>The GRE General Test, run by ETS, is used by graduate, business and law schools abroad to compare applicants for master’s, MBA and PhD programmes. Here is a complete course for it, free: what the test is and how to book it from Pakistan, every Quantitative and Verbal topic explained with worked examples, Analytical Writing with a timed writing studio, a vocabulary bank, practice in every GRE question format, a full-length adaptive simulator with ten mock tests, study plans and a progress report.</p>
 <div class="btns"><a class="btn red" href="gre/diagnostic.html">New here? Take the diagnostic test</a><a class="btn ghost" href="gre/how-to-apply.html">What the GRE is and how to apply</a><a class="btn ghost" href="gre/simulator.html">GRE simulator</a><a class="btn ghost" href="gre/practice.html">Practice by format</a><a class="btn ghost" href="gre/writing.html">Writing studio</a><a class="btn ghost" href="gre/my-progress.html">My GRE progress</a><a class="btn ghost" href="gre-preparation-pakistan.html">GRE in Pakistan</a></div></div></section>
 <section class="band"><div class="wrap"><div class="gdhub"><h2>Start with the diagnostic test</h2><p>About 45 minutes of questions in the GRE’s formats, across eight Verbal and Quantitative areas. Your report shows where you are strong and weak, a strategy for each area, and how many weeks of preparation you need for your target score.</p><div id="gdhublast"></div><p><a class="btn red" href="gre/diagnostic.html">Take the diagnostic test</a></p></div></div></section>
-<script>(function(){{try{{var r=JSON.parse(localStorage.getItem('jj_gre_diag')||'null');if(!r||!r.areas)return;var v=0,q=0;['vocab','tc','rc','arg'].forEach(function(k){{v+=r.areas[k]||0;}});['arith','alg','geo','data'].forEach(function(k){{q+=r.areas[k]||0;}});document.getElementById('gdhublast').innerHTML='<p class="note">Your last diagnostic: Verbal '+v+'/16, Quantitative '+q+'/16'+(r.wk?', about '+r.wk+' weeks of preparation for your target':'')+'. <a href="gre/diagnostic.html">See your report</a></p>';}}catch(e){{}}}})();</script>
+<script>(function(){{try{{var r=JSON.parse(localStorage.getItem('jj_gre_diag')||'null');if(!r||!r.areas)return;var v=0,q=0;['vocab','tc','rc','arg'].forEach(function(k){{v+=r.areas[k]||0;}});['arith','alg','geo','data'].forEach(function(k){{q+=r.areas[k]||0;}});var n=r.ans&&r.ans.length===32?[r.ans.slice(0,16),r.ans.slice(16)].map(function(x){{return x.filter(function(y){{return y>=0;}}).length;}}):[16,16];if(Math.min(n[0],n[1])<{GRE_MIN}){{document.getElementById('gdhublast').innerHTML='<p class="note">Your diagnostic is not finished: '+n[0]+' of 16 Verbal and '+n[1]+' of 16 Quantitative questions answered. <a href="gre/diagnostic.html">Continue it</a></p>';return;}}document.getElementById('gdhublast').innerHTML='<p class="note">Your last diagnostic: Verbal '+v+'/'+n[0]+', Quantitative '+q+'/'+n[1]+' right of answered'+(r.wk?', about '+r.wk+' weeks of preparation for your target':'')+'. <a href="gre/diagnostic.html">See your report</a></p>';}}catch(e){{}}}})();</script>
 <section class="band"><div class="wrap"><h2>Your GRE tools</h2><div class="gtools4">
 <a class="gtool" href="gre/simulator.html"><b>🖥 GRE simulator</b><span>Full test: essay, two Verbal and two Quant sections with their own timers, adaptive second sections, Mark and Review, calculator. Ten mocks.</span></a>
 <a class="gtool" href="gre/practice.html"><b>🎯 Practice by format</b><span>Text completion with 1–3 blanks, sentence equivalence, reading, arguments, comparison, numeric entry, select all, data.</span></a>
@@ -6737,7 +6751,11 @@ write('career.html', page('career.html', 'My Career Profile: Free Skills Test an
       _CR.body(wa_band()), 'govjobs', urdu=True, head_extra=f'<script src="assets/career-match.js?v={_ASSET_V}" defer></script><script src="assets/career.js?v={_ASSET_V}" defer></script>'))
 jobs_body = jobs_body.replace('</section>', '</section>' + GJ_BOX.replace('<div class="grehero', CAREER_BOX + '<div class="grehero', 1), 1)
 jobs_body = news_line() + jobs_body
-home = news_line() + home
+# QA of 1 Jan 2027: a short way to every exam at the top of the home page, above the PMS strip (PMS stays first)
+EXNAV = ('<nav class="exnav" aria-label="Go to your exam"><div class="wrap"><b>Your exam</b>' + ''.join(f'<a href="{h}">{t}</a>' for h, t in [
+    ('pms.html', 'PMS'), ('css-corner.html', 'CSS'), ('job-tests.html', 'PPSC, job tests'), ('mdcat.html', 'MDCAT'), ('gre.html', 'GRE'), ('law-gat.html', 'LAW-GAT'), ('lat.html', 'LAT'),
+    ('judicial.html', 'Judiciary'), ('hat.html', 'HAT'), ('exams.html', 'All exams ›')]) + '</div></nav>')
+home = news_line() + EXNAV + home
 write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
       'Free preparation for PMS, CSS, CSS English, PPSC and other job tests, LAW-GAT and LAT: MCQs with answers, study notes, past papers and mock tests.',
       home, 'home', head_extra='<script type="application/ld+json">' + jsonblob({"@context": "https://schema.org", "@type": "WebSite", "name": "Justujuu", "url": DOMAIN + "/", "sameAs": [YT]}) + '</script>'))
@@ -7079,7 +7097,7 @@ write('app.html', page('app.html', 'PMS GK in your pocket: the free Justujuu app
 <details><summary>Is it really free?</summary><p>Yes. Justujuu is a completely free educational resource. There is nothing to pay, now or later.</p></details>
 <details><summary>Why is it not on the Play Store?</summary><p>You do not need the Play Store: Chrome installs it straight from our website in seconds. A Play Store version is on its way.</p></details>
 <details><summary>How much space and data does it use?</summary><p>Very little. The app itself is smaller than a few photos. The PMS GK offline pack is about 9 MB, saved only if you choose to.</p></details>
-<details><summary>What works without internet?</summary><p>Every page you have opened once (topics, notes, mock tests, past papers), the whole PMS GK pack after you save it, and your saved questions, mistakes list and streak. Logging in and the WhatsApp and YouTube links need internet.</p></details>
+<p class="note" data-offline-ready role="status"></p><details><summary>What works without internet?</summary><p>Every page you have opened once (topics, notes, mock tests, past papers), the whole PMS GK pack after you save it, and your saved questions, mistakes list and streak. Logging in and the WhatsApp and YouTube links need internet.</p></details>
 <details><summary>Is it only for PMS GK?</summary><p>No. Everything on Justujuu is in the app: CSS, CSS English, LAW-GAT, LAT, HAT, Supreme Court jobs, past papers and more. PMS GK is simply at the front while that paper is coming up.</p></details>
 </div></section>
 ''' + yt_band(True), 'home', urdu=True, og='assets/promo/app-share.jpg'))
@@ -7118,6 +7136,12 @@ for _f in [sj['slug'] for sj in data] + (['past-papers'] if os.path.exists(os.pa
     for _t in _d['topics']:
         _ti = len(_SI['t']); _SI['t'].append([_si, _t['name'], _t.get('url') or f"mcqs/{_d['slug']}/{_t['slug']}.html"])
         for _q in _t['qs']: _SI['q'].append([_ti, _q[0], _q[1], _q[2]])
+os.makedirs(os.path.join(PUB, 'data', 'search'), exist_ok=True)   # QA of 1 Jan 2027: one small file per subject, for a search inside a subject
+for _sj in data:
+    if _sj['name'] not in _SI['s']: continue
+    _k = _SI['s'].index(_sj['name']); _tx = [i for i, t in enumerate(_SI['t']) if t[0] == _k]; _mp = {i: j for j, i in enumerate(_tx)}
+    json.dump({'s': [_sj['name']], 't': [[0] + _SI['t'][i][1:] for i in _tx], 'q': [[_mp[q[0]]] + q[1:] for q in _SI['q'] if q[0] in _mp]},
+              open(os.path.join(PUB, 'data', 'search', _sj['slug'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 open(os.path.join(PUB, 'data', 'search-mcq.json'), 'w', encoding='utf-8').write(json.dumps(_SI, ensure_ascii=False, separators=(',', ':')))
 _SKIP = re.compile(r'^(start|offline|404|login|account|answer-desk|search)\b')
 _slug2name = {sj['slug']: sj['name'] for sj in data}

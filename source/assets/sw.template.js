@@ -6,7 +6,20 @@ const PRECACHE = __PRECACHE__;
 const MAX_RUN = 900;                       // keeps the phone's storage in check
 
 self.addEventListener('install', ev => {
-  ev.waitUntil(caches.open(PRE).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  // Each file is tried three times. Only the files without which nothing works offline can stop the installation; one lost
+  // picture or page no longer does (QA of 1 Jan 2027). A redirected answer is stored clean, because browsers refuse it for a page.
+  const must = /^\/(offline\.html|start\.html|assets\/(style\.css|app\.js))$/;
+  const one = async (c, u) => {
+    for (let i = 0; i < 3; i++) {
+      try {
+        const r = await fetch(u, { cache: 'reload' });
+        if (r.ok) { await c.put(u, r.redirected ? new Response(await r.blob(), { headers: r.headers }) : r); return; }
+      } catch (e) {}
+      await new Promise(z => setTimeout(z, 500 * (i + 1)));
+    }
+    if (must.test(u)) throw new Error('not saved: ' + u);
+  };
+  ev.waitUntil(caches.open(PRE).then(c => Promise.all(PRECACHE.map(u => one(c, u)))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', ev => {
   ev.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('jj-pre-') && k !== PRE).map(k => caches.delete(k))))

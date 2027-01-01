@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap&text=%D8%8C%D8%A6%D8%A7%D8%A8%D8%AA%D8%AC%D8%AD%D8%B1%D8%B3%D8%B4%D8%B9%D9%81%D9%82%D9%84%D9%85%D9%86%D9%88%D9%BE%DA%86%DA%A9%DA%BA%DA%BE%DB%81%DB%8C%DB%92">
-<link rel="stylesheet" href="assets/style.css?v=9848d240">
+<link rel="stylesheet" href="assets/style.css?v=4bb82992">
 
 </head>
 <body data-root="" data-nolect="1">
@@ -41,7 +41,7 @@
 <h1>GRE Preparation: Notes, Practice Questions and Mock Tests</h1><p>The GRE General Test, run by ETS, is used by graduate, business and law schools abroad to compare applicants for master’s, MBA and PhD programmes. Here is a complete course for it, free: what the test is and how to book it from Pakistan, every Quantitative and Verbal topic explained with worked examples, Analytical Writing with a timed writing studio, a vocabulary bank, practice in every GRE question format, a full-length adaptive simulator with ten mock tests, study plans and a progress report.</p>
 <div class="btns"><a class="btn red" href="gre/diagnostic.html">New here? Take the diagnostic test</a><a class="btn ghost" href="gre/how-to-apply.html">What the GRE is and how to apply</a><a class="btn ghost" href="gre/simulator.html">GRE simulator</a><a class="btn ghost" href="gre/practice.html">Practice by format</a><a class="btn ghost" href="gre/writing.html">Writing studio</a><a class="btn ghost" href="gre/my-progress.html">My GRE progress</a><a class="btn ghost" href="gre-preparation-pakistan.html">GRE in Pakistan</a></div></div></section>
 <section class="band"><div class="wrap"><div class="gdhub"><h2>Start with the diagnostic test</h2><p>About 45 minutes of questions in the GRE’s formats, across eight Verbal and Quantitative areas. Your report shows where you are strong and weak, a strategy for each area, and how many weeks of preparation you need for your target score.</p><div id="gdhublast"></div><p><a class="btn red" href="gre/diagnostic.html">Take the diagnostic test</a></p></div></div></section>
-<script>(function(){try{var r=JSON.parse(localStorage.getItem('jj_gre_diag')||'null');if(!r||!r.areas)return;var v=0,q=0;['vocab','tc','rc','arg'].forEach(function(k){v+=r.areas[k]||0;});['arith','alg','geo','data'].forEach(function(k){q+=r.areas[k]||0;});document.getElementById('gdhublast').innerHTML='<p class="note">Your last diagnostic: Verbal '+v+'/16, Quantitative '+q+'/16'+(r.wk?', about '+r.wk+' weeks of preparation for your target':'')+'. <a href="gre/diagnostic.html">See your report</a></p>';}catch(e){}})();</script>
+<script>(function(){try{var r=JSON.parse(localStorage.getItem('jj_gre_diag')||'null');if(!r||!r.areas)return;var v=0,q=0;['vocab','tc','rc','arg'].forEach(function(k){v+=r.areas[k]||0;});['arith','alg','geo','data'].forEach(function(k){q+=r.areas[k]||0;});var n=r.ans&&r.ans.length===32?[r.ans.slice(0,16),r.ans.slice(16)].map(function(x){return x.filter(function(y){return y>=0;}).length;}):[16,16];if(Math.min(n[0],n[1])<8){document.getElementById('gdhublast').innerHTML='<p class="note">Your diagnostic is not finished: '+n[0]+' of 16 Verbal and '+n[1]+' of 16 Quantitative questions answered. <a href="gre/diagnostic.html">Continue it</a></p>';return;}document.getElementById('gdhublast').innerHTML='<p class="note">Your last diagnostic: Verbal '+v+'/'+n[0]+', Quantitative '+q+'/'+n[1]+' right of answered'+(r.wk?', about '+r.wk+' weeks of preparation for your target':'')+'. <a href="gre/diagnostic.html">See your report</a></p>';}catch(e){}})();</script>
 <section class="band"><div class="wrap"><h2>Your GRE tools</h2><div class="gtools4">
 <a class="gtool" href="gre/simulator.html"><b>🖥 GRE simulator</b><span>Full test: essay, two Verbal and two Quant sections with their own timers, adaptive second sections, Mark and Review, calculator. Ten mocks.</span></a>
 <a class="gtool" href="gre/practice.html"><b>🎯 Practice by format</b><span>Text completion with 1–3 blanks, sentence equivalence, reading, arguments, comparison, numeric entry, select all, data.</span></a>
@@ -86,8 +86,8 @@
   messagingSenderId: "961319731223",
   appId: "1:961319731223:web:e2efcf755152976e3b5c52"
 };</script>
-<script src="assets/app.js?v=9848d240"></script>
-<script src="assets/revise.js?v=9848d240"></script>
-<a class="fbfloat" href="feedback.html">💬 Feedback</a>
+<script src="assets/app.js?v=4bb82992"></script>
+<script src="assets/revise.js?v=4bb82992"></script>
+<aside aria-label="Feedback"><a class="fbfloat" href="feedback.html">💬 Feedback</a></aside>
 </body>
 </html>

@@ -2150,6 +2150,20 @@
    "a": 2,
    "ex": "SBP reserves rose by US$703 million to US$22.55 billion; with US$5.08 billion held by commercial banks, the country's total liquid reserves were US$27.63 billion. The IMF tranche (about US$1bn under the EFF and US$205m under the RSF) arrived on 15–16 December after the Board's reviews of 11 December.",
    "ref": "Express Tribune, 25 December 2026; Dawn, 16 December 2026 (checked 27 December 2026)"
+  },
+  {
+   "subject": "Criminology for CSS",
+   "topic": "The Criminal Justice System",
+   "q": "A man and a woman are each convicted of robbery under section 392 PPC. Under section 5 of the Probation of Offenders Ordinance 1960, for whom may the court consider a probation order?",
+   "o": [
+    "The woman only",
+    "The man only",
+    "Both of them",
+    "Neither of them"
+   ],
+   "a": 0,
+   "ex": "Clause (a) names section 392 among the offences for which a male offender cannot get probation. Clause (b) leaves out a female offender only where the offence is punishable with death, and robbery is not. The court still decides whether probation is suitable.",
+   "ref": "Probation of Offenders Ordinance 1960, s. 5(1)(a) and (b)"
   }
  ]
 }

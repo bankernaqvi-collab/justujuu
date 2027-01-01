@@ -25,7 +25,7 @@
   const maxMap = (a, b) => { const o = {...a}; for (const k in b || {}) if (!(o[k] > b[k])) o[k] = b[k]; return o; };
   function merge(a, b) {
     a = {...blank(), ...a}; b = {...blank(), ...b};
-    const h = new Map(); [...a.h, ...b.h].forEach(x => { if (x && x.ts) h.set(x.ts + '|' + x.t, x); });
+    const h = new Map(); [...a.h, ...b.h].forEach(x => { if (!x || !x.ts) return; const k = x.ts + '|' + x.t, o = h.get(k), z = y => Object.keys(y.un || {}).length; if (!o || z(x) >= z(o)) h.set(k, x); });
     const later = (x, y) => !x ? y : !y ? x : (y.ts || 0) > (x.ts || 0) ? y : x;
     return {v: 1, on: maxMap(a.on, b.on), off: maxMap(a.off, b.off), h: [...h.values()].sort((x, y) => y.ts - x.ts).slice(0, 200), set: later(a.set, b.set), done: maxMap(a.done, b.done), und: maxMap(a.und, b.und), rem: maxMap(a.rem, b.rem), seen: maxMap(a.seen, b.seen), day: later(a.day, b.day)};
   }
@@ -60,9 +60,13 @@
   const bar = p => `<span class="mini"><i style="width:${p}%"></i></span> <b>${p}%</b>`;
   const tab = (hd, rows) => `<table class="stack an"><thead><tr>${hd.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => `<td data-l="${hd[i].replace(/<[^>]+>/g, '')}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   const accRow = (n, [r, a, q], x) => [esc(n), `${r} right of ${a} answered${q > a ? `, ${q - a} skipped` : ''}`, a ? bar(pct(r, a)) : '–', ...(x || [])];
-  document.addEventListener('jj:testdone', async ev => {
-    const {qs, ans, mount, meta, r, secs, qt, omr, fresh, title} = ev.detail; if (!meta || !meta.md) return;
-    let D; try { D = await units(); } catch (e) { D = {path: {}, by: {}}; }
+  const grab = () => units().catch(e => { UN = null; throw e; });
+  document.addEventListener('jj:testdone', ev => { if (ev.detail.meta && ev.detail.meta.md) analyse(ev.detail); });
+  async function analyse(d) {
+    const {qs, ans, mount, meta, r, secs, qt, omr, fresh, title} = d;
+    const top = $('[data-mdw]', mount), rawLine = `Raw result: <b>${r.correct} of ${qs.length} (${pct(r.correct, qs.length)}%)</b>, where every question counts the same.`;
+    if (meta.w && top) top.innerHTML = `<p class="negline">${rawLine} Weighted result: working it out…</p>`;
+    let D, lost = false; try { D = await grab().catch(grab); } catch (e) { lost = true; D = {path: {}, by: {}}; }   // the raw score stays; the rest can be tried again
     const add = (o, k, i) => { if (!k) return; const x = o[k] || (o[k] = [0, 0, 0]); x[2]++; if (ans[i] >= 0) x[1]++; if (ans[i] === qs[i].a) x[0]++; };
     const ar = {}, un = {}, lv = {}, ty = {}, tm = {};
     qs.forEach((q, i) => {
@@ -70,16 +74,18 @@
       if (sub && qt) { const t = tm[sub] || (tm[sub] = [0, 0]); if (ans[i] >= 0) { t[0] += (qt[i] || 0) / 1000; t[1]++; } }
     });
     const path = meta.path || '', k = /diagnostic/.test(path) ? 'diag' : /sample-paper/.test(path) ? 'sample' : /papers\//.test(path) ? 'paper' : /nums/.test(path) ? 'nums' : /exams\//.test(path) ? 'mock' : 'unit';
-    let wt = null; if (meta.w) wt = Math.round(SUB.reduce((s, x) => s + (ar[x] ? ar[x][0] / ar[x][2] * meta.w[x] : 0), 0));
+    let wt = null; if (meta.w && Object.keys(ar).length) wt = Math.round(SUB.reduce((s, x) => s + (ar[x] ? ar[x][0] / ar[x][2] * meta.w[x] : 0), 0));
     const e = {ts: r.ts, t: title.slice(0, 80), u: path, k, n: qs.length, c: r.correct, w: r.wrong, s: r.skipped, sec: secs, ar: SUB.filter(x => ar[x]).map(x => [x, ...ar[x]]), un, lv, ty, ...(wt != null ? {wt} : {}), ...(omr ? {omr} : {}), ...(fresh != null ? {f: fresh} : {})};
-    P.h.unshift(e); P.seen = ls.get('jj_md_seen', {}); keep();
+    const was = P.h.findIndex(x => x.ts === e.ts && x.t === e.t); if (was >= 0) P.h[was] = e; else P.h.unshift(e); P.seen = ls.get('jj_md_seen', {}); keep();
     // OMR: were the answers filled one row off?
     let slip = '';
     if (omr && qs.length >= 20) [1, -1].forEach(d => { const s = qs.reduce((n, q, i) => n + (ans[i + d] != null && ans[i + d] >= 0 && ans[i + d] === q.a ? 1 : 0), 0); if (s > r.correct + qs.length * .12) slip = `<p class="notice"><b>Check your rows.</b> Your answers fit much better one row ${d > 0 ? 'higher' : 'lower'}. You probably filled a stretch of the sheet one row off. In the hall, compare the question number with the row number every time you turn a page.</p>`; });
     const slow = qt ? qs.map((q, i) => [qt[i] / 1000, i]).filter(x => x[0] > 90).sort((a, b) => b[0] - a[0]).slice(0, 5) : [];
     const weak = Object.entries(un).filter(([, x]) => x[2] - x[0] > 0).sort((a, b) => (a[1][0] / a[1][2]) - (b[1][0] / b[1][2]) || b[1][2] - a[1][2]).slice(0, 6);
+    if (meta.w && top) top.innerHTML = wt != null ? `<p class="negline">${rawLine}<br>Weighted result: <b>${wt} of 180 (${pct(wt, 180)}%)</b>, where each subject counts as much as in MDCAT. Both are right; the weighted one is closer to the real paper.</p>` : `<p class="negline">${rawLine}</p>`;
+    $$('.mdan', mount).forEach(x => x.remove());
     const box = document.createElement('div'); box.className = 'mdan';
-    box.innerHTML = `<h3 style="margin-top:26px">Detailed analysis</h3>${slip}
+    box.innerHTML = `<h3 style="margin-top:26px">Detailed analysis</h3>${lost ? '<p class="notice" role="status">The unit-by-unit analysis could not load. Your score above is complete. <button type="button" class="btn ghost" data-mdretry>Try again</button></p>' : ''}${slip}
       ${wt != null ? `<p class="mdwt">Weighted like the real paper: <b>${wt} of 180 (${pct(wt, 180)}%)</b></p><p class="note">Your share in each subject, multiplied by the marks of that subject in MDCAT. An estimate from one question a unit.${prevDiag(e)}</p>` : ''}
       ${Object.keys(ar).length > 1 ? tab(['Subject', 'Result', 'Accuracy', 'Time for each answer'], SUB.filter(x => ar[x]).map(x => accRow(x, ar[x], [tm[x] && tm[x][1] ? mmss(tm[x][0] / tm[x][1]) : '–']))) : tm && Object.values(tm)[0] && Object.values(tm)[0][1] ? `<p>Average time for each answer: <b>${mmss(Object.values(tm)[0][0] / Object.values(tm)[0][1])}</b>. The real paper gives one minute.</p>` : ''}
       ${Object.keys(lv).length > 1 ? '<h4>By difficulty</h4>' + tab(['Level', 'Result', 'Accuracy'], [1, 2, 3].filter(x => lv[x]).map(x => accRow(LV[x], lv[x]))) : ''}
@@ -89,8 +95,9 @@
       ${fresh != null && k !== 'diag' ? `<p class="note">${fresh} of these ${qs.length} questions were new to you.</p>` : ''}
       <div class="btns"><a class="btn" href="${ROOT}mdcat/my-progress.html">My progress</a><a class="btn ghost" href="${ROOT}mdcat/my-plan.html">My plan</a></div>`;
     const h = $$('h3', mount).find(x => /Review answers/.test(x.textContent)); h ? h.before(box) : mount.appendChild(box);
-    ga('mdcat_test_result', {kind: k, questions: qs.length, answered: qs.length - r.skipped, score_pct: pct(r.correct, qs.length), new_questions: fresh || 0, omr: omr || 0});
-  });
+    const rb = $('[data-mdretry]', box); if (rb) rb.onclick = () => { rb.disabled = true; rb.textContent = 'Trying…'; analyse({...d, again: 1}); };
+    if (!d.again) ga('mdcat_test_result', {kind: k, questions: qs.length, answered: qs.length - r.skipped, score_pct: pct(r.correct, qs.length), new_questions: fresh || 0, omr: omr || 0});
+  }
   function prevDiag(e) { const p = P.h.filter(x => x.k === 'diag' && x.ts < e.ts && x.wt != null)[0]; return p ? ` Last time (${new Date(p.ts).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'})}) it was ${p.wt}.` : ''; }
 
   /* ---------- figures used by the dashboard and the plan ---------- */

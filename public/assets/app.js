@@ -521,12 +521,16 @@ function Test(mount, pool, meta) {
     $$('button', b.parentElement).forEach((x, k) => x.setAttribute('aria-pressed', ans[i] === k));
     m.textContent = ans[i] < 0 ? `Row ${i + 1} is empty again.` : `Row ${i + 1}: ${L[j]} filled.`; $('.omrn', mount).textContent = `${ans.filter(a => a >= 0).length} of ${qs.length} rows filled`; saveRun();
   });
-  mount.addEventListener('change', e => { if (e.target.matches('[data-auto]')) { auto = e.target.checked; try { localStorage.setItem('jj_autoadv', auto ? '1' : '0'); } catch (x) {} } });
+  // QA of 1 Jan 2027: the pending automatic move is cancelled by any other tap, by submitting and by the switch, and it only ever
+  // leaves the question that was answered (Previous used to jump forward again).
+  let adv = 0; const noAdv = () => { clearTimeout(adv); adv = 0; };
+  mount.addEventListener('change', e => { if (e.target.matches('[data-auto]')) { noAdv(); auto = e.target.checked; try { localStorage.setItem('jj_autoadv', auto ? '1' : '0'); } catch (x) {} } });
   mount.addEventListener('click', e => {
     if (!tick) return;
     const o = e.target.closest('.opt'), b = e.target.closest('[data-act],[data-go]');
-    if (o) { ans[idx] = +o.dataset.i; show('sel'); if (auto && idx < qs.length - 1) setTimeout(() => { if (tick && idx < qs.length - 1 && ans[idx] >= 0) { idx++; show('q'); } }, 350); return; }
+    if (o) { noAdv(); ans[idx] = +o.dataset.i; show('sel'); if (auto && idx < qs.length - 1) { const at = idx, set = qs; adv = setTimeout(() => { adv = 0; if (tick && auto && qs === set && idx === at && ans[at] >= 0) { idx++; show('q'); } }, 350); } return; }
     if (!b) return;
+    noAdv();
     if (b.dataset.go) { idx = +b.dataset.go; confirming = false; show('q'); return; }
     const act = b.dataset.act;
     if (act === 'row') { const s = $('.omr', mount), r = s.children[idx]; s.scrollTop = r.offsetTop - s.offsetTop - s.clientHeight / 3; return; }
@@ -540,7 +544,7 @@ function Test(mount, pool, meta) {
 
   async function finish(timeUp) {
     let secs = Math.round((Date.now() - t0) / 1000); if (limit) secs = Math.min(secs, limit);
-    lap(-1); stop(); clearRun();
+    noAdv(); lap(-1); stop(); clearRun();
     let nw = 0;
     if (seen) { const day = Math.floor(Date.now() / 864e5); qs.forEach(q => { const k = sid(q); if (!seen[k]) nw++; seen[k] = day; }); LS.set('jj_md_seen', seen); }
     const correct = qs.filter((q, i) => ans[i] === q.a).length, skipped = ans.filter(a => a < 0).length, wrong = qs.length - correct - skipped;
@@ -564,6 +568,7 @@ function Test(mount, pool, meta) {
       <div class="stats"><div class="stat"><b style="color:var(--ok)">${correct}</b><span>Correct</span></div><div class="stat"><b style="color:var(--omr)">${wrong}</b><span>Wrong</span></div><div class="stat"><b>${skipped}</b><span>Skipped</span></div><div class="stat"><b>${fmtTime(secs)}</b><span>Time taken</span></div></div>
       ${meta.neg ? `<p class="negline">Exam-style score with negative marking: ${correct} correct − ${wrong} wrong × ${meta.neg} = ${correct - wrong * meta.neg < 0 ? `${Math.round((correct - wrong * meta.neg) * 100) / 100}, counted as <b>0/${qs.length} (0%)</b>` : `<b>${netR}/${qs.length} (${pct}%)</b>`}. Skipped questions lose nothing. Without negative marking: ${correct}/${qs.length} (${raw}%).</p>` : ''}
       ${meta.pass ? `<p class="negline">Qualifying mark ${meta.pass}%: <b class="${pct >= meta.pass ? 'c' : 'w'}">${pct >= meta.pass ? 'passed' : 'not yet'}</b>.</p>` : ''}
+      <div data-mdw></div>
       <p class="note" id="saveMsg">Saving…</p>
       <div class="btns"><button type="button" class="btn red" data-r="again">New test</button>
       ${wrongQs.length ? `<button type="button" class="btn" data-r="mistakes">Retest ${wrongQs.length} wrong or skipped</button>` : ''}
@@ -805,14 +810,21 @@ if (sm) {
     const want = NAME[P0.get('s') || ''];
     if (want) { $('#ssub').value = want; st.s = want; if (inp.value.trim() && typeof run === 'function') run(); }
   }).catch(() => {});
-  let M = null, PG = null, VOC = null;
-  const loadM = () => M || (M = fetch(ROOT + 'data/search-mcq.json').then(r => r.json()).then(d => {
-    const cnt = {}; return d.q.map(([ti, q, o, a]) => { const t = d.t[ti], n = cnt[ti] = (cnt[ti] || 0) + 1; return {q, o, a, s: d.s[t[0]], t: t[1], u: ROOT + t[2] + '#q' + n}; });
-  }).catch(e => { M = null; throw e; }));
+  let M = null, PG = null, VOC = null, VM = false, mReady = false, anyway = false; const MS = {};
+  const unpack = d => { const cnt = {}; return d.q.map(([ti, q, o, a]) => { const t = d.t[ti], n = cnt[ti] = (cnt[ti] || 0) + 1; return {q, o, a, s: d.s[t[0]], t: t[1], u: ROOT + t[2] + '#q' + n}; }); };
+  const getJ = u => fetch(ROOT + u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const loadM = () => M || (M = getJ('data/search-mcq.json').then(d => { mReady = true; return unpack(d); }).catch(e => { M = null; throw e; }));
+  // QA of 1 Jan 2027: with a subject chosen only that subject's questions are loaded (a small file), not the whole bank
+  const loadS = name => !name || mReady || !SLUG[name] ? loadM() : MS[name] || (MS[name] = getJ('data/search/' + SLUG[name] + '.json').then(unpack).catch(e => { delete MS[name]; throw e; }));
+  const slowNet = () => { const c = navigator.connection; return !!c && (c.saveData || /2g|3g/.test(c.effectiveType || '')); };
   const loadP = () => PG || (PG = fetch(ROOT + 'data/search-pages.json').then(r => r.json()).then(d => d.map(([k, title, u, s, h, b]) => ({k, title, u: /^https?:/.test(u) ? u : ROOT + u, s, h, b}))).catch(e => { PG = null; throw e; }));
   const rx = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const STOP = new Set(['the', 'of', 'in', 'a', 'an', 'and', 'is', 'to', 'for', 'on', 'at', 'by', 'was', 'what', 'which', 'who', 'mcqs', 'mcq']);
-  const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0655\u0670\u200c\u200d]/g, '').replace(/[\u064a\u0649]/g, 'ی').replace(/\u0643/g, 'ک').replace(/\u0629/g, 'ہ').replace(/\u0647/g, 'ہ');
+  // Urdu words for which most of our material is in English: used only when the Urdu word itself finds nothing
+  const URDU = {'جرم': 'crime', 'جرائم': 'crime', 'مجرم': 'criminal', 'سزا': 'punishment', 'پولیس': 'police', 'عدالت': 'court', 'قانون': 'law', 'آئین': 'constitution', 'دستور': 'constitution', 'معیشت': 'economy', 'معاشیات': 'economics', 'تاریخ': 'history', 'جغرافیہ': 'geography', 'سائنس': 'science', 'ریاضی': 'mathematics', 'طبیعیات': 'physics', 'کیمیا': 'chemistry', 'حیاتیات': 'biology', 'نفسیات': 'psychology', 'سیاسیات': 'political science', 'فلسفہ': 'philosophy', 'عمرانیات': 'sociology', 'ماحول': 'environment', 'ماحولیات': 'environment', 'آلودگی': 'pollution', 'زراعت': 'agriculture', 'تجارت': 'trade', 'بجٹ': 'budget', 'ٹیکس': 'tax', 'انتخابات': 'elections', 'الیکشن': 'election', 'صدر': 'president', 'وزیراعظم': 'prime minister', 'پارلیمنٹ': 'parliament', 'کشمیر': 'kashmir', 'پاکستان': 'pakistan', 'بھارت': 'india', 'چین': 'china', 'دریا': 'river', 'پہاڑ': 'mountain', 'نوکری': 'jobs', 'نوکریاں': 'jobs', 'ملازمت': 'jobs', 'امتحان': 'exam', 'تعلیم': 'education', 'صحت': 'health', 'خواتین': 'women', 'کمپیوٹر': 'computer', 'انگریزی': 'english', 'اسلام': 'islam', 'زکوٰۃ': 'zakat', 'نماز': 'prayer', 'روزہ': 'fasting', 'حج': 'hajj', 'غزوہ': 'ghazwa', 'خلافت': 'caliphate', 'وراثت': 'inheritance', 'نکاح': 'marriage', 'طلاق': 'divorce'};
+  const URD = {}; Object.keys(URDU).forEach(k => { URD[fold(k)] = URDU[k]; });
+  const fromUrdu = ws => { const o = ws.map(w => URD[fold(w)]); return o.length && o.every(Boolean) ? o.join(' ') : ''; };
   function terms(raw) {
     const ph = raw.match(/^"(.+)"$/);
     if (ph) return {list: [ph[1].trim()], phrase: true};
@@ -832,8 +844,8 @@ if (sm) {
   };
   const qidOf = x => window.JJ.qid(x.q, x.o[x.a]);
   function vocab(ms, ps) {
-    if (VOC) return VOC;
-    VOC = new Map();
+    if (VOC && (VM || !ms.length)) return VOC;
+    VOC = new Map(); VM = ms.length > 0;
     const add = s => { (fold(s).toLowerCase().match(/[a-z]{4,}/g) || []).forEach(w => VOC.set(w, (VOC.get(w) || 0) + 1)); };
     ms.forEach(x => { add(x.q); add(x.o[x.a]); }); ps.forEach(p => { add(p.title); add(p.h); });
     return VOC;
@@ -885,48 +897,57 @@ if (sm) {
     const raw = (forced || inp.value).trim(), my = ++seq;
     try { history.replaceState(null, '', raw ? '?q=' + encodeURIComponent(raw) + (st.k ? '&k=' + st.k : '') + (st.s && SLUG[st.s] ? '&s=' + SLUG[st.s] : '') + (st.x ? '&x=1' : '') : location.pathname); } catch (e) {}
     if (raw.length < 2) { out.innerHTML = '<p class="note">Type at least 2 letters, for example "UN", "IMF", "Indus", "precis" or "Article 25".</p>'; return; }
-    out.innerHTML = '<p class="note">Searching…</p>';
-    let ms, ps;
-    try { [ms, ps] = await Promise.all([st.k && st.k !== 'm' ? Promise.resolve([]) : loadM(), st.k === 'm' ? Promise.resolve([]) : loadP()]); }
-    catch (e) { out.innerHTML = '<p class="notice">Could not load the search index. Please check your connection and try again.</p>'; return; }
-    if (my !== seq) return;
-    const idm = raw.replace(/\s/g, '').match(/^JJ-?([0-9A-Z]{4,11})$/i);
-    if (idm) {   // a full ID (11 characters) or an older 7-character one, which is the first part of the new ID
-      const id = idm[1].toUpperCase(), want = 'JJ-' + (id.length > 8 ? id : id.padStart(7, '0')), all = await loadM();
-      hits = all.filter(x => id.length > 8 ? qidOf(x) === want : qidOf(x).slice(0, 10) === want); pages = []; res = [];
-    } else {
-      const T = terms(raw), exact = st.x || T.phrase;
-      res = T.list.map(w => finder(w, exact));
-      const has = (t, re) => { re.lastIndex = 0; return re.test(fold(t)); };
-      const all = (t) => res.every(re => has(t, re));
-      hits = [];
-      if (!st.k || st.k === 'm') ms.forEach((x, n) => {
-        if (st.s && x.s !== st.s) return;
-        const text = x.q + ' \n ' + x.o.join(' \n ');
-        if (!all(text)) return;
-        const inQ = all(x.q), inA = res.some(re => has(x.o[x.a], re));
-        hits.push({x, n, r: inQ && inA ? 0 : inQ ? 1 : inA ? 2 : 3});
-      });
-      hits.sort((p, q) => p.r - q.r || p.n - q.n); hits = hits.map(h => h.x);
-      pages = (st.k === 'm' ? [] : ps.filter(p => (!st.k || p.k === st.k) && (!st.s || p.s === st.s) && all(p.title + ' ' + p.s + ' ' + p.h + ' ' + p.b)))
+    // QA of 1 Jan 2027: pages first (small file), then the questions; on a slow or metered connection the whole question bank
+    // (about 3 MB, once) is loaded only when the student asks for it or chooses a subject.
+    const idm = raw.replace(/\s/g, '').match(/^JJ-?([0-9A-Z]{4,11})$/i), fail = () => '<p class="notice">Could not load this part of the search. Please check your connection. <button type="button" class="btn ghost" data-sagain>Try again</button></p>';
+    const wantP = !idm && st.k !== 'm', wantM = !!idm || !st.k || st.k === 'm';
+    out.innerHTML = `<p class="note" id="sfixnote"></p><div id="spages">${wantP ? '<p class="note" role="status">Searching notes, papers and pages…</p>' : ''}</div><div id="smcqs">${wantM ? '<p class="note" role="status">Searching the questions…</p>' : ''}</div>`;
+    const T = terms(raw), exact = st.x || T.phrase;
+    res = idm ? [] : T.list.map(w => finder(w, exact)); hits = []; pages = []; shown = 0;
+    const has = (x, re) => { re.lastIndex = 0; return re.test(fold(x)); }, all = x => res.every(re => has(x, re));
+    let ps = [], ms = [], waiting = false, bad = false;
+    if (wantP) {
+      try { ps = await loadP(); } catch (e) { bad = true; }
+      if (my !== seq) return;
+      pages = ps.filter(p => (!st.k || p.k === st.k) && (!st.s || p.s === st.s) && all(p.title + ' ' + p.s + ' ' + p.h + ' ' + p.b))
         .map(p => ({p, r: all(p.title) ? 0 : all(p.h) ? 1 : 2})).sort((a, b) => a.r - b.r).map(x => x.p);
-      if (!hits.length && !pages.length && !forced && !T.phrase) {
-        const fix = correct(T.list, vocab(await loadM().catch(() => []), await loadP().catch(() => [])));
-        if (fix && my === seq) {
-          await run(fix);
-          const n = $('#sfixnote', out); if (n) n.innerHTML = `Showing results for <b>${esc(fix)}</b>. No results for “${esc(raw)}”.`;
-          sendGA(raw, 0); return;
-        }
+      $('#spages', out).innerHTML = bad ? fail() : pages.length ? `<h2 class="sh2">Notes, papers, tests and pages <small>(${pages.length})</small></h2><div class="phits">${pages.slice(0, 12).map(pageCard).join('')}</div>${pages.length > 12 ? `<details><summary>Show ${pages.length - 12} more pages</summary><div class="phits">${pages.slice(12, 200).map(pageCard).join('')}</div></details>` : ''}` : '';
+    }
+    const box = $('#smcqs', out);
+    if (wantM && !idm && !st.k && !st.s && !mReady && !anyway && slowNet()) {
+      waiting = true;
+      box.innerHTML = '<h2 class="sh2">MCQs</h2><p class="note">Your connection is slow or set to save data. Searching every question needs about 3 MB, once. Choose a subject above to load much less.</p><p><button type="button" class="btn" data-sall>Search all the questions</button></p>';
+    } else if (wantM) {
+      try { ms = idm ? await loadM() : await loadS(st.s); } catch (e) { bad = true; if (my === seq) box.innerHTML = fail(); return; }
+      if (my !== seq) return;
+      if (idm) {   // a full ID (11 characters) or an older 7-character one, which is the first part of the new ID
+        const id = idm[1].toUpperCase(), want = 'JJ-' + (id.length > 8 ? id : id.padStart(7, '0'));
+        hits = ms.filter(x => id.length > 8 ? qidOf(x) === want : qidOf(x).slice(0, 10) === want);
+      } else {
+        ms.forEach((x, n) => {
+          if (st.s && x.s !== st.s) return;
+          if (!all(x.q + ' \n ' + x.o.join(' \n '))) return;
+          const inQ = all(x.q), inA = res.some(re => has(x.o[x.a], re));
+          hits.push({x, n, r: inQ && inA ? 0 : inQ ? 1 : inA ? 2 : 3});
+        });
+        hits.sort((p, q) => p.r - q.r || p.n - q.n); hits = hits.map(h => h.x);
+      }
+      box.innerHTML = hits.length ? `<h2 class="sh2">MCQs <small>(${hits.length})</small></h2><p class="note">Matches in the question or the correct answer come first.</p><div id="shits"></div><p style="margin-top:14px"><button type="button" class="btn" id="smore" hidden>Show more</button></p>` : '';
+      if (hits.length) { more(); $('#smore', out).addEventListener('click', more); }
+    }
+    const n = hits.length + pages.length;
+    if (!n && !bad && !idm && !forced && !T.phrase) {
+      const ur = fromUrdu(T.list), fix = ur || correct(T.list, vocab(ms, ps));
+      if (fix && my === seq) {
+        await run(fix);
+        const el = $('#sfixnote', out); if (el) el.innerHTML = `Showing results for <b>${esc(fix)}</b>. No results for “${esc(raw)}”.`;
+        sendGA(raw, 0); return;
       }
     }
-    shown = 0;
-    const n = hits.length + pages.length;
-    const pageBox = pages.length ? `<h3>Notes, papers, tests and pages <small>(${pages.length})</small></h3><div class="phits">${pages.slice(0, 12).map(pageCard).join('')}</div>${pages.length > 12 ? `<details><summary>Show ${pages.length - 12} more pages</summary><div class="phits">${pages.slice(12, 200).map(pageCard).join('')}</div></details>` : ''}` : '';
-    out.innerHTML = `<p class="note" id="sfixnote"></p>${n ? '' : `<p class="notice">Nothing found for “${esc(raw)}”${st.s ? ' in ' + esc(st.s) : ''}. Try fewer or shorter words${st.k || st.s ? ', or search everything' : ''}.</p>`}${pageBox}
-      ${hits.length ? `<h3>MCQs <small>(${hits.length})</small></h3><p class="note">Matches in the question or the correct answer come first.</p><div id="shits"></div><p style="margin-top:14px"><button type="button" class="btn" id="smore" hidden>Show more</button></p>` : ''}`;
-    if (hits.length) { more(); $('#smore', out).addEventListener('click', more); }
-    if (!forced) sendGA(raw, n);
+    if (!n && !bad && !waiting) box.innerHTML = `<p class="notice">Nothing found for “${esc(raw)}”${st.s ? ' in ' + esc(st.s) : ''}. Try fewer or shorter words${st.k || st.s ? ', or search everything' : ''}.</p>`;
+    if (!forced && !waiting) sendGA(raw, n);
   }
+  out.addEventListener('click', e => { if (e.target.closest('[data-sall]')) anyway = true; else if (!e.target.closest('[data-sagain]')) return; run(); });
   let timer;
   inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => run(), 300); });
   form.addEventListener('submit', e => { e.preventDefault(); run(); });
@@ -1393,6 +1414,18 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
   addEventListener('appinstalled', () => { ga('pwa_install', {where: location.pathname}); });
   addEventListener('appinstalled', () => { btns().forEach(x => { x.hidden = true; }); note('✓ Installed. Find Justujuu with your other apps.'); });
 
+  const verify = async L => { let miss = 0; for (const u of L) { try { if (!(await caches.match(u))) miss++; } catch (e) { miss++; } } return miss; };
+  // app.html: says whether the basic app files are on this phone, by looking for them
+  const or = document.querySelector('[data-offline-ready]');
+  if (or) (async () => {
+    if (!('serviceWorker' in navigator) || !('caches' in window)) { or.textContent = 'This browser cannot keep pages for offline use. Use Chrome on Android or Safari on iPhone.'; return; }
+    for (let i = 0; i < 20; i++) {
+      const r = await navigator.serviceWorker.getRegistration().catch(() => null), core = ['/start.html', '/offline.html', '/pms-gk.html'].map(x => location.origin + x);
+      if (r && r.active && !(await verify(core))) { or.textContent = '✓ Ready offline: the app’s main screens are saved on this phone. Save the PMS GK pack as well for its notes and mocks.'; return; }
+      or.textContent = 'Saving the app’s main screens on this phone…'; await new Promise(z => setTimeout(z, 3000));
+    }
+    or.textContent = 'Not ready offline yet. Keep this page open with the internet on, or reload it.';
+  })();
   // "Save for offline": saves this page and every page linked in the chosen area (with the test data they load).
   document.addEventListener('click', async ev => {
     const b = ev.target.closest('[data-offline-pack]'); if (!b) return;
@@ -1400,8 +1433,9 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
     const say = t => { out.textContent = t; };
     if (!('serviceWorker' in navigator) || !('caches' in window)) return say('This browser cannot save pages for offline use. Try Chrome.');
     if (!navigator.onLine) return say('You are offline. Connect to the internet to save the pack.');
-    const reg = await navigator.serviceWorker.ready.catch(() => null);
-    if (!reg || !reg.active) return say('Getting ready… please tap again in a few seconds.');
+    say('Getting ready…');   // .ready never answers while the first installation is unfinished: wait 20 seconds at most (QA of 1 Jan 2027)
+    const reg = await Promise.race([navigator.serviceWorker.ready.catch(() => null), new Promise(r => setTimeout(() => r(null), 20000))]);
+    if (!reg || !reg.active) return say('Not ready yet: the app files are still being saved on this phone. Stay on this page with the internet on, then tap again in a minute.');
     const area = document.querySelector(b.dataset.offlinePack) || document.body;
     const urls = [location.href.split('#')[0].split('?')[0]];
     area.querySelectorAll('a[href]').forEach(a => {
@@ -1411,14 +1445,19 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
     b.disabled = true; say('Saving… 0%');
     const ch = new MessageChannel();
     ch.port1.onmessage = m => {
-      const d = m.data; say(d.end ? (d.failed ? `Saved, except ${d.failed} item(s); tap again on a better connection.` : '✓ Saved on this phone. It now works without internet.') : `Saving… ${Math.round(100 * d.done / d.total)}%`);
-      if (d.end) { b.disabled = false; try { if (d.failed) localStorage.removeItem('jj_offline_' + location.pathname); else localStorage.setItem('jj_offline_' + location.pathname, Date.now()); } catch (e) {} }   // "saved" only when nothing failed
+      const d = m.data; if (!d.end) return say(`Saving… ${Math.round(100 * d.done / d.total)}%`);
+      b.disabled = false;
+      verify([...new Set(urls)]).then(miss => {   // "ready" only after every page is found again in the phone's storage
+        const ok = !d.failed && !miss;
+        say(ok ? '✓ Ready offline. Every page of the pack was checked on this phone.' : `Not complete: ${Math.max(d.failed, miss)} item(s) could not be saved. Tap again on a better connection.`);
+        try { if (ok) localStorage.setItem('jj_offline_' + location.pathname, Date.now()); else localStorage.removeItem('jj_offline_' + location.pathname); } catch (e) {}
+      });
     };
     reg.active.postMessage({ type: 'save', urls: [...new Set(urls)] }, [ch.port2]);
   });
   try {
     const t = localStorage.getItem('jj_offline_' + location.pathname);
-    if (t) document.querySelectorAll('[data-offline-status]').forEach(n => { n.textContent = '✓ Saved on this phone on ' + new Date(+t).toLocaleDateString() + '. Tap again to refresh it.'; });
+    if (t && 'caches' in window) verify([location.origin + location.pathname]).then(miss => document.querySelectorAll('[data-offline-status]').forEach(n => { n.textContent = miss ? 'The saved pack is no longer on this phone (the browser cleared it). Save it again.' : '✓ Saved on this phone on ' + new Date(+t).toLocaleDateString() + '. Tap again to refresh it.'; }));
   } catch (e) {}
 })();
 
