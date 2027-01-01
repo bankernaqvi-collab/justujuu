@@ -6487,9 +6487,7 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <details class="more" style="margin-top:22px"><summary><b>All subjects</b></summary><div class="chips" style="margin-top:12px">{_chips}</div></details></div></section>
 {wa_band()}
 {yt_band()}"""
-write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
-      'Free preparation for PMS, CSS, CSS English, PPSC and other job tests, LAW-GAT and LAT: MCQs with answers, study notes, past papers and mock tests.',
-      home, 'home', head_extra='<script type="application/ld+json">' + jsonblob({"@context": "https://schema.org", "@type": "WebSite", "name": "Justujuu", "url": DOMAIN + "/", "sameAs": [YT]}) + '</script>'))
+# (index.html is written after the government jobs board, because its running line needs the jobs)
 
 def _corner_head(crumb, h1, intro, btns, stat=''):
     return (f'<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › {crumb}</p><h1>{h1}</h1><p>{intro}</p>'
@@ -6642,6 +6640,26 @@ _gj_regs = [r for r in GJ.REGIONS if any(j['region'] == r for j in GJOBS)]
 GJ_BOX = ('<section class="band" id="govjobs-link"><div class="wrap"><div class="grehero govhero" role="region" aria-label="Government jobs"><span class="ic" aria-hidden="true">🏛️</span>'
           '<div class="t"><b>Government jobs board</b><span>Every government job we have checked, federal and provincial, with last dates, seats, eligibility and the official link to apply.</span></div>'
           '<div class="b"><a class="btn red" href="govt-jobs.html">See all government jobs</a></div></div></div></section>')
+# Running line of urgent items and blinking "last date" tags (owner, 1 Jan 2027). The browser shows only what is current:
+# data-from/data-until; jobs appear from four days before their last date, nearest first, at most eight.
+NEWSLINE = [   # (from, until, text, address): hand-written items; old ones disappear by themselves
+    ('2027-01-01', '2027-01-03', '🎉 Happy New Year 2027 · نیا سال مبارک! Best wishes for your exams from Justujuu', ''),
+    ('2027-01-01', '2027-01-10', '📅 PMS GK paper: Sunday 10 January (tentative). Open the daily plan', 'pms-gk.html'),
+    ('2027-01-01', '2027-01-27', '📅 CSS 2027 written exam starts Wednesday 27 January. Date sheet and plan', 'css-written.html'),
+]
+NEWS_BIG = {'kp-police-constable-etea-914'}   # popular jobs whose notice gives no seats
+def news_line():
+    it = [f'<li data-from="{a}" data-until="{b}">' + (f'<a href="{h}">{e(x)}</a>' if h else f'<span>{e(x)}</span>') + '</li>' for a, b, x, h in NEWSLINE if b >= _gj_today.isoformat()]
+    big = lambda j: bool(j.get('onsite') or (j.get('seats') or 0) >= 50 or j['id'] in NEWS_BIG)   # most students want these: first, and ten days ahead
+    for j in sorted(GJOBS, key=lambda j: (not big(j), j['close'])):
+        d = _dt.date.fromisoformat(j['close'][:10])
+        if j.get('confirm') or not 0 <= (d - _gj_today).days <= 45: continue
+        h = j['onsite'][0] if j.get('onsite') else 'govt-jobs.html#' + j['id']
+        it.append(f'<li data-job data-from="{(d - _dt.timedelta(days=10 if big(j) else 4)).isoformat()}" data-until="{d.isoformat()}" hidden><a href="{h}">⏰ {e(re.sub(r"\bcontract (?=posts|Lecturers)", "", re.sub(r" *[(](?:ETEA project [0-9]+|IPL-[0-9]+|NTS)[)]", "", j["title"])))}: <b data-lastday>last date {d.day} {d:%B}</b></a></li>')
+    k = len([1 for n in NEWSLINE if n[1] >= _gj_today.isoformat()])
+    first = [x for x in it[:k] if 'href' not in x]; it = first + it[k:] + [x for x in it[:k] if x not in first]   # greeting, jobs by date, exam dates
+    return ('<section class="newsline" aria-label="Urgent news and last dates"><span class="nl-tag">Latest</span><div class="nl-win"><ul>' + ''.join(it) + '</ul></div>'
+            '<button type="button" class="nl-btn" aria-label="Stop the moving line" title="Stop or start">❚❚</button></section>')
 gj_body = _corner_head('Government jobs', 'Government Jobs in Pakistan',
     'Jobs announced by federal and provincial departments, commissions and testing services: last dates, seats, who can apply, how to apply and the official link. '
     'Where Justujuu already prepares students for a job’s test, the job says so and links the preparation.',
@@ -6680,8 +6698,13 @@ function hit(){{if(!location.hash)return;var t=document.getElementById(location.
 hit();window.addEventListener('hashchange',hit);
 }})();</script>"""
 write('govt-jobs.html', page('govt-jobs.html', 'Government Jobs in Pakistan: Latest Federal and Provincial Jobs and Last Dates | Justujuu',
-      'Latest government jobs in Pakistan: federal ministries, PPSC, BPSC, SESSI, Punjab Health, NTS and others, with last dates, seats, eligibility, how to apply and official links.', gj_body, 'govjobs'))
+      'Latest government jobs in Pakistan: federal ministries, PPSC, BPSC, SESSI, Punjab Health, NTS and others, with last dates, seats, eligibility, how to apply and official links.', news_line() + gj_body, 'govjobs'))
 jobs_body = jobs_body.replace('</section>', '</section>' + GJ_BOX, 1)
+jobs_body = news_line() + jobs_body
+home = news_line() + home
+write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
+      'Free preparation for PMS, CSS, CSS English, PPSC and other job tests, LAW-GAT and LAT: MCQs with answers, study notes, past papers and mock tests.',
+      home, 'home', head_extra='<script type="application/ld+json">' + jsonblob({"@context": "https://schema.org", "@type": "WebSite", "name": "Justujuu", "url": DOMAIN + "/", "sameAs": [YT]}) + '</script>'))
 # audit J50: advertisements whose last date has passed stay reachable from the jobs area, in a dated list
 _arch = sorted(((d, h) for h, d in JOB_CLOSE.items() if d[:10] < _dt.date.today().isoformat() and os.path.exists(os.path.join(PUB, h))), reverse=True)
 def _arch_title(h):

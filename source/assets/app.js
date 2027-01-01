@@ -210,6 +210,7 @@ var endT = d => Date.parse(d.length > 10 ? d + ':00+05:00' : d + 'T23:59:59+05:0
       if (left && open && days <= 120) {
         left.textContent = days <= 0 ? (apply ? (cur.d.length > 10 ? 'Last day: until ' + cur.d.slice(11) : 'Last day to apply') : 'Today') : days === 1 ? (apply ? '1 day left to apply' : '1 day left') : `${days} days ${apply ? 'left to apply' : /starts|from/i.test(cur.m) ? 'to go' : 'left'}`;
         left.hidden = false;
+        if (apply && days <= 3) left.classList.add('blink');
       }
       // the home Key dates box is strictly by date (owner, 18 Dec 2026); other boards keep the pinned card first
       cards.push({c, apply, pin: !!c.dataset.pin, k: c.dataset.pin && board.dataset.upboard !== 'home' ? -1 : open ? cur.t : 9e15});
@@ -1527,3 +1528,27 @@ document.addEventListener('click', ev => {
   const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); if (window.JJ) window.JJ.ga('notes_read_end', {page_title: document.title.split('|')[0].trim().slice(0, 100)}); } });
   io.observe(end);
 })();
+
+// Running line of urgent items (owner, 1 Jan 2027): shows what is current today, then moves; the button, a finger or the mouse stops it
+document.querySelectorAll('.newsline').forEach(function (n) {
+  var d = new Date(), p = function (x) { return (x < 10 ? '0' : '') + x; }, iso = function (x) { return x.getFullYear() + '-' + p(x.getMonth() + 1) + '-' + p(x.getDate()); };
+  var T = iso(d), M = iso(new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1)), ul = n.querySelector('ul'), jobs = 0;
+  [].slice.call(ul.children).forEach(function (li) {
+    var ok = li.dataset.from <= T && T <= li.dataset.until;
+    if (ok && li.hasAttribute('data-job')) ok = ++jobs <= 7;
+    if (!ok) { li.remove(); return; }
+    li.hidden = false;
+    var b = li.querySelector('[data-lastday]');
+    if (b && li.dataset.until === T) b.textContent = 'last date TODAY'; else if (b && li.dataset.until === M) b.textContent = 'last date TOMORROW';
+  });
+  if (!ul.children.length) { n.remove(); return; }
+  var btn = n.querySelector('.nl-btn');
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var one = ul.scrollWidth, times = Math.max(1, Math.ceil(n.clientWidth / one)), base = [].slice.call(ul.children);
+  for (var k = 1; k < times * 2; k++) base.forEach(function (li) { var c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); var a = c.querySelector('a'); if (a) a.tabIndex = -1; ul.appendChild(c); });
+  n.style.setProperty('--nl', Math.round(one * times / 65) + 's');
+  n.classList.add('run');
+  var set = function (stop) { n.classList.toggle('stop', stop); btn.textContent = stop ? '\u25B6' : '\u275A\u275A'; btn.setAttribute('aria-label', stop ? 'Start the moving line' : 'Stop the moving line'); };
+  try { if (localStorage.getItem('jj_nlstop')) set(true); } catch (e) {}
+  btn.onclick = function () { var s = !n.classList.contains('stop'); set(s); try { if (s) localStorage.setItem('jj_nlstop', '1'); else localStorage.removeItem('jj_nlstop'); } catch (e) {} };
+});

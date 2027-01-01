@@ -1182,3 +1182,20 @@ details.faq{border-bottom:1px solid #e1e5ef;padding:10px 0}details.faq summary{c
 .adlist{list-style:none;padding:0;display:grid;gap:8px}.adi{display:grid;grid-template-columns:190px 1fr auto auto auto;gap:6px 12px;align-items:center;border:1px solid #d6dcec;border-left:5px solid #1f5fa8;border-radius:10px;background:#fff;padding:10px 12px}.adi[hidden]{display:none}.adi .btn{min-height:40px;padding:6px 12px;font-size:14px}.adi.soon{border-left-color:#c8102e;background:#fff6f5}.add{font-weight:700}.adt small{display:block;color:#4a5578}.adl{font-weight:700;color:#0b5a32;white-space:nowrap}.soon .adl{color:#b30f28}
 @media(max-width:760px){.adi{grid-template-columns:1fr 1fr}.add,.adt{grid-column:1/-1}.adl{grid-column:1/-1}}
 #mdprogress h2,#mdplanapp h2{margin-top:30px}.omrq .navrow{flex-wrap:nowrap;gap:8px}.omrq .navrow .btn{padding-left:14px;padding-right:14px}
+
+/* Running line and blinking last dates (owner, 1 Jan 2027) */
+.newsline{display:flex;align-items:center;background:#fff4d6;border-bottom:1px solid #ecd9a0;color:#141a3e;font-size:15px;min-height:44px}
+.nl-tag{flex:none;align-self:stretch;display:flex;align-items:center;background:#b3203a;color:#fff;font-weight:700;padding:0 12px;animation:jjblink 1.4s ease-in-out infinite}
+.nl-win{flex:1;min-width:0;overflow:hidden}.nl-win ul{display:flex;width:max-content;list-style:none;margin:0;padding:0}
+.nl-win li{flex:none;white-space:nowrap;padding:0 22px;border-right:1px solid #e0c878}.nl-win li[hidden]{display:none}
+.nl-win a{display:inline-flex;align-items:center;gap:5px;min-height:44px;color:#141a3e;font-weight:600;text-decoration:none}.nl-win a:hover{text-decoration:underline}.nl-win b{color:#a81c35}
+.nl-win span{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.newsline.run ul{animation:nlrun var(--nl,40s) linear infinite}.newsline.run .nl-win:hover ul,.newsline.run .nl-win:focus-within ul,.newsline.stop ul{animation-play-state:paused}
+.newsline.stop .nl-win{overflow-x:auto}.newsline.stop .nl-tag{animation:none}
+.nl-btn{flex:none;width:44px;height:44px;border:0;background:none;color:#141a3e;font-size:13px;cursor:pointer}
+@keyframes nlrun{to{transform:translateX(-50%)}}
+@keyframes jjblink{50%{background:#e5566f}}
+@keyframes jjtag{0%,100%{background:#b3203a}50%{background:#e04a64}}
+.gjsoon .gj-left,.left.blink{background:#b3203a;color:#fff!important;border-radius:999px;padding:2px 10px;animation:jjtag 1.3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.newsline ul,.nl-tag,.gjsoon .gj-left,.left.blink{animation:none!important}.nl-win{overflow-x:auto}.nl-btn{display:none}}
+@media print{.newsline{display:none}}
