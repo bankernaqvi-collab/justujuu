@@ -1431,7 +1431,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
     main = [nav(root + 'index.html', 'Home', 'home'), nav(root + 'pms-gk.html', 'PMS GK', 'pmsgk'), nav(root + 'css-corner.html', 'CSS', 'css'), nav(root + 'pms.html', 'PMS', 'pms'), nav(root + 'mdcat.html', '🩺 MDCAT', 'mdcat'),
             nav(root + 'job-tests.html', 'Other exams and jobs', 'jobs'), nav(root + 'govt-jobs.html', '🏛️ Govt jobs', 'govjobs'), nav(root + 'law.html', 'Law and Judiciary', 'law'), nav(root + 'english.html', 'English', 'english'),
             nav(root + 'gk-current-affairs.html', 'GK and Current Affairs', 'gk'), nav(root + 'gre.html', 'GRE', 'gre'), nav(root + 'mcqs.html', 'MCQs', 'mcqs'), nav(root + 'ask.html', '🙋 Ask a question', 'ask'), nav(root + 'feedback.html', 'Feedback', 'feedback')]
-    navs = ''.join(main[:11])   # MDCAT joined the strip 29 Dec 2026 (owner)   # Govt jobs board joined the strip 29 Dec 2026 (owner)   # GRE joined the strip 28 Dec 2026 (owner)   # owner, 24 Dec 2026 (simplify the menu): Home, PMS GK and the six categories; MCQs, Ask and Feedback are under More
+    navs = ''.join(main[:2] + [nav(root + 'career.html', '🧭 My Career', 'career')] + main[2:11])   # MDCAT joined the strip 29 Dec 2026 (owner)   # Govt jobs board joined the strip 29 Dec 2026 (owner)   # GRE joined the strip 28 Dec 2026 (owner)   # owner, 24 Dec 2026 (simplify the menu): Home, PMS GK and the six categories; MCQs, Ask and Feedback are under More
     navs_all = '<a href="/community" data-cf hidden>💬 Community</a>' + ''.join(main[:8] + [nav(root + 'career.html', '🧭 My Career Profile', 'career')] + main[8:11] + [nav(root + 'exam-calendar.html', '📅 Exam calendar', 'cal'), nav(root + 'exams.html', 'All exams and mocks', 'exams'), main[11],
                        nav(root + 'past-papers.html', 'Past Papers', 'past'), nav(root + 'notes.html', 'Notes', 'notes'), nav(root + ECS_PAGE, '📊 Economy in numbers', 'notes'),
                        nav(root + 'international-events.html', 'International Events', 'world'), nav(root + 'hec-tests.html', 'HEC tests: LAW-GAT, LAT, HAT', 'hec'),
@@ -6492,6 +6492,21 @@ DATE_NOTE = '<p class="note" style="margin-top:14px">Dates are taken from offici
 CAREER_BOX = ('<div class="grehero careerhero" role="region" aria-label="My Career Profile"><span class="ic" aria-hidden="true">🧭</span><div class="t"><b>New: My Career Profile, free</b>'
               '<span>Fill in one form, test your basic skills, see what to prepare and which government jobs fit you, and get new ones by email.</span></div>'
               '<div class="b"><a class="btn red" href="career.html">Make my profile</a></div></div>')
+# Front of the home page (owner, 1 Jan 2027, evening: "My Career at front, with all details, and it should blink")
+CAREER_BAND = '''<section class="band cpband" id="my-career" aria-labelledby="cpbandh"><div class="wrap"><div class="cpcard">
+<p class="cptop1"><span class="cpnew">NEW</span> <b>My Career Profile</b> · free</p>
+<h2 id="cpbandh">Which government jobs are you eligible for?</h2>
+<p class="cpur" lang="ur" dir="rtl">آپ کس گورنمنٹ جاب کے اہل ہیں؟</p>
+<div class="btns"><a class="btn red cpgo" href="career.html" data-cpgo>Make my free profile</a><a class="btn ghost" href="govt-jobs.html">All government jobs</a></div>
+<ol class="cpsteps">
+<li><b>Fill in one form</b><span>Age, domicile, education and experience. We never ask for your CNIC, phone number or address.</span></li>
+<li><b>Test your basic skills</b><span>English, Urdu, Islamic Studies or Ethics, Pakistan Studies, current affairs, general knowledge, science, maths and computer. Ten questions each; stop and continue any day.</span></li>
+<li><b>See what to prepare</b><span>A report shows your strong, average and weak subjects, with notes and MCQs for each.</span></li>
+<li><b>See the jobs that may suit you</b><span>We compare your profile with the jobs on our board and show the last dates. Log in to get new ones by email.</span></li>
+</ol>
+<p class="note">This is guidance only. The official advertisement and the department decide who is eligible.</p>
+</div></div></section>
+'''
 _chips = ''.join(f'<a href="mcqs/{s["slug"]}.html">{e(s["name"])}</a>' for s in data)
 home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p class="kicker">PMS GK paper · Sunday 10 January 2027 · <span data-countdown="2027-01-10">soon</span></p>
 <h2>PMS starts with General Knowledge. Pass it to reach the other papers.</h2>
@@ -6501,7 +6516,6 @@ home = f"""<section class="band pmsband pmsmini" id="pms"><div class="wrap"><p c
 <div><h1>Choose your exam</h1>
 <p class="lead">MCQs, notes, past papers and mock tests, sorted by exam. Every test ends with a topic-wise analysis. No fees, ever.</p>
 <div class="xdoors">{DOORS}</div>
-{CAREER_BOX}
 <div class="grehero" role="region" aria-label="GRE preparation"><span class="ic" aria-hidden="true">🌐</span><div class="t"><b>New: complete GRE preparation, free</b><span>A diagnostic test, every question format, a full adaptive simulator with ten mock tests, a writing studio and study plans.</span></div><div class="b"><a class="btn red" href="gre/diagnostic.html">Free diagnostic</a><a class="btn ghost" href="gre.html">GRE course</a></div></div>
 <div class="grehero mdhero" role="region" aria-label="MDCAT preparation"><span class="ic" aria-hidden="true">🩺</span><div class="t"><b>New: complete MDCAT preparation, free</b><span>Notes on every PMDC unit with Urdu help, past papers of all provinces, sample papers, full mocks and a study plan. Start from zero.</span></div><div class="b"><a class="btn red" href="mdcat.html">Start MDCAT</a><a class="btn ghost" href="mdcat/past-papers.html">Past papers</a></div></div>
 <div class="grehero govhero" role="region" aria-label="Government jobs"><span class="ic" aria-hidden="true">🏛️</span><div class="t"><b>New: Government jobs board</b><span>Jobs announced by federal and provincial departments, with last dates, eligibility and official links. Jobs we prepare for are marked.</span></div><div class="b"><a class="btn red" href="govt-jobs.html">See government jobs</a></div></div>
@@ -6755,7 +6769,7 @@ jobs_body = news_line() + jobs_body
 EXNAV = ('<nav class="exnav" aria-label="Go to your exam"><div class="wrap"><b>Your exam</b>' + ''.join(f'<a href="{h}">{t}</a>' for h, t in [
     ('pms.html', 'PMS'), ('css-corner.html', 'CSS'), ('job-tests.html', 'PPSC, job tests'), ('mdcat.html', 'MDCAT'), ('gre.html', 'GRE'), ('law-gat.html', 'LAW-GAT'), ('lat.html', 'LAT'),
     ('judicial.html', 'Judiciary'), ('hat.html', 'HAT'), ('exams.html', 'All exams ›')]) + '</div></nav>')
-home = news_line() + EXNAV + home
+home = news_line() + EXNAV + CAREER_BAND + home
 write('index.html', page('index.html', 'Justujuu: Free MCQs for PPSC, PMS and CSS with Answers',
       'Free preparation for PMS, CSS, CSS English, PPSC and other job tests, LAW-GAT and LAT: MCQs with answers, study notes, past papers and mock tests.',
       home, 'home', head_extra='<script type="application/ld+json">' + jsonblob({"@context": "https://schema.org", "@type": "WebSite", "name": "Justujuu", "url": DOMAIN + "/", "sameAs": [YT]}) + '</script>'))
@@ -7003,6 +7017,7 @@ app_screen('start.html', 'Justujuu app: PMS, CSS and PPSC preparation | Justujuu
 <p class="adays"><b data-days="2027-01-10">–</b><span>days left<br>to the GK paper</span></p>
 <div class="abtns"><a class="ab1" href="pms-gk.html">My daily plan ›</a><a class="ab2" href="revision.html#daily">🔥 Daily challenge</a></div></div>
 <div class="atiles">
+<a class="atile cptile" href="career.html" style="--c1:#1c8a5f;--c2:#064a3a;grid-column:1/-1"><i>🧭</i><b>My Career <em class="cpnew">NEW</em></b><span>Test your skills, see jobs that suit you</span></a>
 {_ico('mcqs.html', '📚', 'MCQs', 'All subjects', '#4f8cff', '#2a4fd0')}
 {_ico('exams.html', '📝', 'Mock tests', 'Timed, like the exam', '#ff5d7a', '#b8234a')}
 {_ico('notes.html', '📖', 'Notes', 'Short and topic-wise', '#1fc9a0', '#0c7a66')}

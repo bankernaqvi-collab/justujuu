@@ -1416,6 +1416,13 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
 
   const verify = async L => { let miss = 0; for (const u of L) { try { if (!(await caches.match(u))) miss++; } catch (e) { miss++; } } return miss; };
   // app.html: says whether the basic app files are on this phone, by looking for them
+  // My Career on the front (owner, 1 Jan 2027): it blinks until this student has made a profile
+  try {
+    if ((JSON.parse(localStorage.getItem('jj_career')) || {}).p) {
+      document.documentElement.classList.add('cpdone');
+      document.querySelectorAll('[data-cpgo]').forEach(a => { a.textContent = 'See my report and jobs'; a.href = a.getAttribute('href') + '#jobs'; });
+    }
+  } catch (e) {}
   const or = document.querySelector('[data-offline-ready]');
   if (or) (async () => {
     if (!('serviceWorker' in navigator) || !('caches' in window)) { or.textContent = 'This browser cannot keep pages for offline use. Use Chrome on Android or Safari on iPhone.'; return; }
