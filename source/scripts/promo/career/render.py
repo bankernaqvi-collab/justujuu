@@ -12,6 +12,6 @@ with sync_playwright() as p:
     pg.goto('http://localhost:8765/privacy.html'); pg.evaluate("r=>localStorage.setItem('jj_career',r)", json.dumps(rec)); pg.goto('http://localhost:8765/career.html#report'); pg.wait_for_selector('.cpplan', timeout=60000)
     pg.add_style_tag(content='header,.appbar,.notice,.fbfloat{display:none!important}#cpview h2:first-child{margin-top:0}'); pg.wait_for_timeout(600)
     pg.evaluate("document.querySelector('#cpview h2').textContent='Your skills report'")
-    y = pg.evaluate("document.querySelector('.cptabs').getBoundingClientRect().top+scrollY-22"); pg.screenshot(path='shot.png', full_page=True, clip={'x': 0, 'y': y, 'width': 364, 'height': 620})
+    y = pg.evaluate("document.querySelector('.cptabs').getBoundingClientRect().top+scrollY-22"); pg.screenshot(path='shot.png', full_page=True, clip={'x': 0, 'y': y, 'width': 364, 'height': 700})
     q = b.new_page(viewport={'width': 1080, 'height': 3400}); q.goto('file:///tmp/cad/poster.html'); q.wait_for_timeout(1200)
     for i in ('feed', 'story'): q.locator('#' + i).screenshot(path=i + '.png'); Image.open(i + '.png').convert('RGB').save(f'career-ad-{i}.jpg', quality=92)
