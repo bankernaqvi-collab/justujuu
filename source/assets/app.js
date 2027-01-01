@@ -645,7 +645,7 @@ if (lm) {
         <button class="btn red" type="submit">${tab === 'up' ? 'Create free account' : 'Log in'}</button>
         <button class="btn ghost" type="button" id="fGoogle">Continue with Google</button>
         ${tab === 'in' ? '<button class="btn ghost" type="button" id="fReset" style="border:0;text-decoration:underline">Forgot password?</button>' : ''}
-      </form>`;
+      <p class="note">By signing up or logging in you accept our <a href="${ROOT}terms.html">terms and disclaimer</a> and <a href="${ROOT}privacy.html">privacy policy</a>.</p></form>`;
     const msg = (t, ok) => { const m = $('#fMsg'); m.textContent = t; m.classList.toggle('ok', !!ok); };
     $$('[data-t]', lm).forEach(b => b.onclick = () => { tab = b.dataset.t; draw(); });
     $('#lf').onsubmit = async e => {
