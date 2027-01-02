@@ -61,7 +61,10 @@ def r(p, e, **k):
 PB, KP, SD, BL, ICT = 'Punjab', 'Khyber Pakhtunkhwa', 'Sindh', 'Balochistan', 'Islamabad'
 ENG = 'civil mech elec bioeng engo'; FIN = 'com bus econ'
 _J1 = '2027-01-01'
-_bp = lambda p, e, b=17, **k: r(p, e, b=b, dom=BL, **({'a': (18, 28)} | k))
+def _bp(p, e, b=17, **k):
+    """BPSC: every notice gives a general age relaxation up to 43 (50 for regular government servants of two years), so 43 is the limit we compare."""
+    lo, hi = k.pop('a', (18, 28)); n = k.pop('n', '')
+    return r(p, e, b=b, dom=BL, a=(lo, max(hi, 43)), n=(n + ' ' if n else '') + f'Age {lo} to {hi}, with Balochistan’s general relaxation up to 43 (up to 50 for regular government servants with two years of service).', **k)
 _ses = lambda p, b, s, x=None: r(p, [(12, 'premed meddip', 2)], b=b, s=s, x=x, dom=SD, n='The required technician diploma or certificate for this post (Sindh Medical Faculty or as named in the notice).')
 _st = lambda: dict(ty=35, sh=50)
 _au = lambda p, e, **k: r(p, e, g=1, n='The list gives no age, experience or other conditions: open the post on the university’s portal.', **k)

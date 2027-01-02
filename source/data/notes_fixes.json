@@ -53,5 +53,25 @@
   "key": "Public Administration for CSS|Administrative Law",
   "find": "<strong>Whistleblower Protection and Vigilance Commission Act 2019</strong>",
   "replace": "<strong>Public Interest Disclosures Act 2017</strong>; the Whistleblower Protection and Vigilance Commission Ordinance 2019 lapsed without becoming an Act"
+ },
+ {
+  "key": "CSS Current Affairs|Pakistan and Indonesia",
+  "find": "Pakistan stood by the Indonesian struggle against Dutch rule, Sukarno was the chief guest at the first Republic Day of Pakistan in 1956, and Indonesia",
+  "replace": "Pakistan stood by the Indonesian struggle against Dutch rule, and Indonesia"
+ },
+ {
+  "key": "CSS Current Affairs|Pakistan and Indonesia",
+  "find": "Bandung Conference (1955); Sukarno in Pakistan (1956); Indonesian",
+  "replace": "Bandung Conference (1955); Indonesian"
+ },
+ {
+  "key": "CSS Current Affairs|Pakistan and Indonesia",
+  "find": "Bandung (1955); Sukarno (1956); 1965 support",
+  "replace": "Bandung (1955); 1965 support"
+ },
+ {
+  "key": "CSS Current Affairs|Pakistan and Indonesia",
+  "find": "President Sukarno chief guest at the first Republic Day of Pakistan (23 March 1956); Indonesian",
+  "replace": "Indonesian"
  }
 ]

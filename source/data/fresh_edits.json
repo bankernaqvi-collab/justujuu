@@ -40497,5 +40497,4867 @@
    "Special Education and Skills Research Institute for the Children of Islamic Countries"
   ],
   "ans": "Statistical, Economic and Social Research and Training Centre for Islamic Countries"
+ },
+ {
+  "q": "What is a Senator's term?",
+  "a": "6 years, with half retiring every 3 years",
+  "o": [
+   "6 years, with half retiring every 3 years",
+   "5 years, with all members retiring together",
+   "3 years, with one-third retiring every year",
+   "4 years, with half retiring every 2 years"
+  ],
+  "ans": "6 years, with half retiring every 3 years"
+ },
+ {
+  "q": "Which feature distinguishes the state from the chiefdom?",
+  "a": "Monopoly of legitimate force through permanent specialized institutions",
+  "o": [
+   "Kinship as the main tie that holds every office and family together",
+   "Monopoly of legitimate force through permanent specialized institutions",
+   "Redistribution of goods by a leader who collects gifts from his followers",
+   "None of these"
+  ],
+  "ans": "Monopoly of legitimate force through permanent specialized institutions"
+ },
+ {
+  "q": "The seven elements of adequate housing are set out in:",
+  "a": "General Comment No. 4 (1991) of the UN Committee on Economic, Social and Cultural Rights",
+  "o": [
+   "The Athens Charter (1933) of the International Congresses of Modern Architecture",
+   "General Comment No. 4 (1991) of the UN Committee on Economic, Social and Cultural Rights",
+   "The Sendai Framework (2015) for Disaster Risk Reduction of the United Nations",
+   "None of these"
+  ],
+  "ans": "General Comment No. 4 (1991) of the UN Committee on Economic, Social and Cultural Rights"
+ },
+ {
+  "q": "Compared with Women Studies, Gender Studies focuses on:",
+  "a": "Gender as a system of relations among women, men and gender minorities",
+  "o": [
+   "Women alone, as a group whose history and work need recovery",
+   "Gender as a system of relations among women, men and gender minorities",
+   "The biology of sex, with the chromosomes and hormones behind it",
+   "None of these"
+  ],
+  "ans": "Gender as a system of relations among women, men and gender minorities"
+ },
+ {
+  "q": "The net reproduction rate allows for:",
+  "a": "Mortality of women before and during reproductive ages",
+  "o": [
+   "Mortality of women before and during reproductive ages",
+   "Births of sons as well as births of daughters",
+   "Migration of women into and out of the country",
+   "None of these"
+  ],
+  "ans": "Mortality of women before and during reproductive ages"
+ },
+ {
+  "q": "The World Bank defined governance in 1992 as the manner in which power is exercised in the management of:",
+  "a": "The economic and social resources of a country for development",
+  "o": [
+   "The armed forces of a country for its external defence",
+   "The political parties of a country at election time",
+   "The economic and social resources of a country for development",
+   "None of these"
+  ],
+  "ans": "The economic and social resources of a country for development"
+ },
+ {
+  "q": "Margaret Mead showed the cultural variety of sex roles in:",
+  "a": "Sex and Temperament in Three Primitive Societies",
+  "o": [
+   "Sex and Temperament in Three Primitive Societies",
+   "Gender Trouble: Feminism and the Subversion of Identity",
+   "The Second Sex, in its two French volumes",
+   "None of these"
+  ],
+  "ans": "Sex and Temperament in Three Primitive Societies"
+ },
+ {
+  "q": "The “price of forgiveness” in the title of the documentary refers to:",
+  "a": "The pardon of honour killers by the heirs of the victim under the Qisas and Diyat law",
+  "o": [
+   "The dowry that the family of a bride pays to the groom at a marriage",
+   "The sum that a wife returns to her husband to obtain a divorce by khula",
+   "The pardon of honour killers by the heirs of the victim under the Qisas and Diyat law",
+   "None of these"
+  ],
+  "ans": "The pardon of honour killers by the heirs of the victim under the Qisas and Diyat law"
+ },
+ {
+  "q": "The main effect of the 18th Amendment (2010) on environmental governance was:",
+  "a": "Abolition of the Concurrent List and transfer of environment to the provinces",
+  "o": [
+   "An end to compulsory EIA for public projects in all the provinces",
+   "Closure of all provincial EPAs and transfer of staff to the centre",
+   "Abolition of the Concurrent List and transfer of environment to the provinces",
+   "Insertion of Article 9A on the right to a clean environment"
+  ],
+  "ans": "Abolition of the Concurrent List and transfer of environment to the provinces"
+ },
+ {
+  "q": "The p-value is the probability, under H0, of:",
+  "a": "A result at least as extreme as the one observed",
+  "o": [
+   "H1 being true, given the result observed",
+   "H0 being true, given the result observed",
+   "A result at least as extreme as the one observed",
+   "None of these"
+  ],
+  "ans": "A result at least as extreme as the one observed"
+ },
+ {
+  "q": "What did s. 230(2A), added in 2023, allow caretakers to do?",
+  "a": "Act on existing bilateral/multilateral agreements and ongoing projects",
+  "o": [
+   "Act on existing bilateral/multilateral agreements and ongoing projects",
+   "Amend the election sections of the Constitution by ordinance",
+   "Appoint permanent judges to the High Courts and tribunals",
+   "Delay a general election for as long as they think fit"
+  ],
+  "ans": "Act on existing bilateral/multilateral agreements and ongoing projects"
+ },
+ {
+  "q": "The Green Revolution of the 1960s in Pakistan was based on:",
+  "a": "High-yield seeds, fertilizers, tractors and tube wells",
+  "o": [
+   "Cooperative farms run jointly by small owners",
+   "High-yield seeds, fertilizers, tractors and tube wells",
+   "Land reform that gave plots to all tenants",
+   "None of these"
+  ],
+  "ans": "High-yield seeds, fertilizers, tractors and tube wells"
+ },
+ {
+  "q": "The pooled variance in a two-sample t interval is:",
+  "a": "[(n1 − 1)s1² + (n2 − 1)s2²]/(n1 + n2 − 2)",
+  "o": [
+   "[n1s1² − n2s2²]/(n1 − n2 + 2)",
+   "[(n1 − 1)s1² + (n2 − 1)s2²]/(n1 + n2 − 2)",
+   "(s1² + s2²)/2 for all sample sizes",
+   "None of these"
+  ],
+  "ans": "[(n1 − 1)s1² + (n2 − 1)s2²]/(n1 + n2 − 2)"
+ },
+ {
+  "q": "ANOVA assumes that the errors are:",
+  "a": "Independent, normal and of equal variance",
+  "o": [
+   "Correlated, normal and of rising variance",
+   "Independent, normal and of equal variance",
+   "Independent, skewed and of unequal variance",
+   "None of these"
+  ],
+  "ans": "Independent, normal and of equal variance"
+ },
+ {
+  "q": "The Aarhus Convention (1998) deals with:",
+  "a": "Access to information, public participation and access to justice",
+  "o": [
+   "Phasing out of substances that deplete the ozone layer",
+   "Access to information, public participation and access to justice",
+   "Protection of migratory species and their habitats",
+   "Control of hazardous waste trade between states"
+  ],
+  "ans": "Access to information, public participation and access to justice"
+ },
+ {
+  "q": "The term WEIRD refers to:",
+  "a": "Samples from Western, educated, industrialized, rich and democratic societies",
+  "o": [
+   "Experiments in which the participants know the aims of the researcher",
+   "Samples from Western, educated, industrialized, rich and democratic societies",
+   "Projective tests that use strange and ambiguous pictures as stimuli",
+   "None of these"
+  ],
+  "ans": "Samples from Western, educated, industrialized, rich and democratic societies"
+ },
+ {
+  "q": "Election expenses must be paid through:",
+  "a": "An exclusive bank account, or an existing account dedicated to election expenses",
+  "o": [
+   "An exclusive bank account, or an existing account dedicated to election expenses",
+   "Cash payments only, recorded in a diary signed by the agent",
+   "The treasury account of the ECP, after approval by the RO",
+   "The central account of the party that awarded the ticket"
+  ],
+  "ans": "An exclusive bank account, or an existing account dedicated to election expenses"
+ },
+ {
+  "q": "At the time of her Nobel Peace Prize, Malala was:",
+  "a": "17 years old, the youngest laureate ever",
+  "o": [
+   "21 years old, the youngest laureate for Peace",
+   "15 years old, the youngest laureate from Asia",
+   "17 years old, the youngest laureate ever",
+   "None of these"
+  ],
+  "ans": "17 years old, the youngest laureate ever"
+ },
+ {
+  "q": "Senators are elected by:",
+  "a": "Proportional representation by single transferable vote",
+  "o": [
+   "First-past-the-post voting in single-member districts",
+   "Direct public vote in each province on one day",
+   "A show of hands in a joint sitting of Parliament",
+   "Proportional representation by single transferable vote"
+  ],
+  "ans": "Proportional representation by single transferable vote"
+ },
+ {
+  "q": "The Kolmogorov–Smirnov statistic is the largest difference between:",
+  "a": "Two cumulative distribution functions",
+  "o": [
+   "Two sample means and their grand mean",
+   "Two cumulative distribution functions",
+   "The variances of two normal samples",
+   "None of these"
+  ],
+  "ans": "Two cumulative distribution functions"
+ },
+ {
+  "q": "The displacement–time graph of a body is a straight line with negative slope. The body",
+  "a": "moves back at constant velocity",
+  "o": [
+   "speeds up in the backward direction",
+   "moves back at constant velocity",
+   "slows down at a constant rate",
+   "stays at rest at a fixed point"
+  ],
+  "ans": "moves back at constant velocity"
+ },
+ {
+  "q": "Von Thünen (1826) explained the arrangement of agricultural land uses in rings by:",
+  "a": "Transport cost and rent with distance from the market",
+  "o": [
+   "Rainfall and temperature with height above the sea",
+   "Soil fertility and slope with distance from the river",
+   "Transport cost and rent with distance from the market",
+   "None of these"
+  ],
+  "ans": "Transport cost and rent with distance from the market"
+ },
+ {
+  "q": "The first computerised GIS, built for land inventory in 1963, was the:",
+  "a": "Canada Geographic Information System",
+  "o": [
+   "Canada Geographic Information System",
+   "Quantum Geographic Information System",
+   "Environmental Systems ArcGIS package",
+   "None of these"
+  ],
+  "ans": "Canada Geographic Information System"
+ },
+ {
+  "q": "The Nairobi conference of 1985 adopted the:",
+  "a": "Forward-looking Strategies for the Advancement of Women",
+  "o": [
+   "World Plan of Action for the International Women's Year",
+   "Platform for Action on twelve critical areas of concern",
+   "Forward-looking Strategies for the Advancement of Women",
+   "None of these"
+  ],
+  "ans": "Forward-looking Strategies for the Advancement of Women"
+ },
+ {
+  "q": "Intellectual disability requires an IQ below about 70 together with:",
+  "a": "Deficits in adaptive behaviour before age 18",
+  "o": [
+   "A family history of the same condition",
+   "Visible damage on a scan of the brain",
+   "Deficits in adaptive behaviour before age 18",
+   "None of these"
+  ],
+  "ans": "Deficits in adaptive behaviour before age 18"
+ },
+ {
+  "q": "\"Bribery\" under the Act means:",
+  "a": "Giving or taking any benefit to vote, not vote, stand or withdraw",
+  "o": [
+   "Giving or taking any benefit to vote, not vote, stand or withdraw",
+   "Putting up posters or banners larger than the size allowed",
+   "Casting a vote twice or in the name of another voter",
+   "Spending more on a campaign than the legal limit allows"
+  ],
+  "ans": "Giving or taking any benefit to vote, not vote, stand or withdraw"
+ },
+ {
+  "q": "The 30 by 30 target, to conserve 30 percent of land and sea by 2030, comes from the:",
+  "a": "Kunming-Montreal Global Biodiversity Framework",
+  "o": [
+   "Kyoto Protocol to the UNFCCC, agreed in December 1997",
+   "Kunming-Montreal Global Biodiversity Framework",
+   "Ramsar Convention on Wetlands of International Importance",
+   "Paris Agreement on climate change, in its Article 6"
+  ],
+  "ans": "Kunming-Montreal Global Biodiversity Framework"
+ },
+ {
+  "q": "For Marx, class is defined by:",
+  "a": "Relation to the means of production",
+  "o": [
+   "Relation to the means of production",
+   "Level of education and prestige",
+   "Prestige and style of life",
+   "None of these"
+  ],
+  "ans": "Relation to the means of production"
+ },
+ {
+  "q": "The UNFCCC defines climate change as change attributed directly or indirectly to:",
+  "a": "Human activity that alters the global atmosphere",
+  "o": [
+   "Human activity that alters the global atmosphere",
+   "Changes in ocean currents such as the Gulf Stream",
+   "Volcanic eruptions that fill the sky with ash",
+   "Changes in the energy given out by the Sun"
+  ],
+  "ans": "Human activity that alters the global atmosphere"
+ },
+ {
+  "q": "Who may raise objections during scrutiny of nomination papers?",
+  "a": "Candidates, their agents and any voter of the constituency",
+  "o": [
+   "Candidates, their agents and any voter of the constituency",
+   "Political parties that have a reserved election symbol",
+   "Other candidates only, and only by a written affidavit",
+   "Officers of the ECP posted in that district only"
+  ],
+  "ans": "Candidates, their agents and any voter of the constituency"
+ },
+ {
+  "q": "Malala graduated from Oxford in 2020 in:",
+  "a": "Philosophy, Politics and Economics",
+  "o": [
+   "Law with Studies in Human Rights",
+   "Medicine and Public Health Sciences",
+   "Philosophy, Politics and Economics",
+   "None of these"
+  ],
+  "ans": "Philosophy, Politics and Economics"
+ },
+ {
+  "q": "A one-tailed test should be used when:",
+  "a": "The direction of the alternative is fixed in advance",
+  "o": [
+   "The direction of the alternative is fixed in advance",
+   "The sample is small and the variance unknown",
+   "The two-tailed p-value is a little above 0.05",
+   "None of these"
+  ],
+  "ans": "The direction of the alternative is fixed in advance"
+ },
+ {
+  "q": "A magnet dropped through a long vertical copper tube",
+  "a": "falls slower than g because induced currents oppose it",
+  "o": [
+   "comes to rest in the middle because the forces balance",
+   "falls with exactly g because copper is not magnetic",
+   "speeds up more than g because copper attracts it",
+   "falls slower than g because induced currents oppose it"
+  ],
+  "ans": "falls slower than g because induced currents oppose it"
+ },
+ {
+  "q": "The Orangi Pilot Project sanitation model divides work into:",
+  "a": "Internal development by residents and external development by government",
+  "o": [
+   "Internal development by residents and external development by government",
+   "Full construction by government and maintenance by donors",
+   "Private contractors for the lanes and residents for the drains",
+   "None of these"
+  ],
+  "ans": "Internal development by residents and external development by government"
+ },
+ {
+  "q": "The Anti-Rape (Investigation and Trial) Act 2021 provided for:",
+  "a": "Special courts and anti-rape crisis cells",
+  "o": [
+   "Special courts and anti-rape crisis cells",
+   "Public execution and payment of diyat",
+   "Trial by jirga with a right of appeal",
+   "None of these"
+  ],
+  "ans": "Special courts and anti-rape crisis cells"
+ },
+ {
+  "q": "Which travels fastest in vacuum?",
+  "a": "All travel at the same speed",
+  "o": [
+   "Radio waves, with the longest wavelength",
+   "All travel at the same speed",
+   "Gamma rays, with the highest energy",
+   "Visible light, seen by the human eye"
+  ],
+  "ans": "All travel at the same speed"
+ },
+ {
+  "q": "Which statement about IQ and EQ is best supported by research?",
+  "a": "IQ is among the strongest predictors of job performance, and EQ adds some incremental validity",
+  "o": [
+   "EQ always matters about twice as much as IQ for success at work, whatever the kind of job",
+   "IQ has no value beyond school marks, and it tells nothing about performance in any job",
+   "IQ is among the strongest predictors of job performance, and EQ adds some incremental validity",
+   "None of these"
+  ],
+  "ans": "IQ is among the strongest predictors of job performance, and EQ adds some incremental validity"
+ },
+ {
+  "q": "The Cramér–Rao inequality gives a lower bound for the:",
+  "a": "Variance of an unbiased estimator",
+  "o": [
+   "Variance of an unbiased estimator",
+   "Bias of a consistent estimator",
+   "Mean of a sufficient statistic",
+   "None of these"
+  ],
+  "ans": "Variance of an unbiased estimator"
+ },
+ {
+  "q": "A distribution function F(x) is always:",
+  "a": "Monotone (never falls) and right-continuous",
+  "o": [
+   "Strictly decreasing and left-continuous",
+   "Symmetric and continuous about the mean",
+   "Monotone (never falls) and right-continuous",
+   "None of these"
+  ],
+  "ans": "Monotone (never falls) and right-continuous"
+ },
+ {
+  "q": "Markhor trophy hunting in Gilgit-Baltistan and Chitral is an example of:",
+  "a": "Community-based natural resource management",
+  "o": [
+   "Urban renewal led by a provincial authority",
+   "Community-based natural resource management",
+   "Land readjustment with private developers",
+   "None of these"
+  ],
+  "ans": "Community-based natural resource management"
+ },
+ {
+  "q": "A catalytic converter in a vehicle converts:",
+  "a": "CO, hydrocarbons and NOx into CO2, water and nitrogen",
+  "o": [
+   "Methane and water vapour into hydrogen and carbon",
+   "CO, hydrocarbons and NOx into CO2, water and nitrogen",
+   "Carbon dioxide and water back into oxygen",
+   "SO2 and lime dust into gypsum and steam"
+  ],
+  "ans": "CO, hydrocarbons and NOx into CO2, water and nitrogen"
+ },
+ {
+  "q": "The base period of an index number should be:",
+  "a": "A normal year, neither boom nor slump",
+  "o": [
+   "The latest year for which data exist",
+   "A normal year, neither boom nor slump",
+   "A year of war or very high inflation",
+   "None of these"
+  ],
+  "ans": "A normal year, neither boom nor slump"
+ },
+ {
+  "q": "The adoption of mobile money services such as Easypaisa and JazzCash in Pakistan is an example of:",
+  "a": "Rapid diffusion of an innovation",
+  "o": [
+   "Assimilation of a minority culture",
+   "Rapid diffusion of an innovation",
+   "Cultural lag behind a new technology",
+   "None of these"
+  ],
+  "ans": "Rapid diffusion of an innovation"
+ },
+ {
+  "q": "The incidence rate measures:",
+  "a": "New cases in a period per population at risk",
+  "o": [
+   "All existing cases at one point of time",
+   "New cases in a period per population at risk",
+   "Deaths among the cases of a disease",
+   "None of these"
+  ],
+  "ans": "New cases in a period per population at risk"
+ },
+ {
+  "q": "The goal of the National Environment Policy 2005 is to:",
+  "a": "Protect, conserve and restore the environment for a better quality of life",
+  "o": [
+   "Protect, conserve and restore the environment for a better quality of life",
+   "Privatize water supply and sanitation in all large cities and towns",
+   "Plant ten billion trees in every province within a period of five years",
+   "Ban all industries that discharge any waste into rivers"
+  ],
+  "ans": "Protect, conserve and restore the environment for a better quality of life"
+ },
+ {
+  "q": "Postmodern feminists reject:",
+  "a": "Grand narratives and a universal category of woman",
+  "o": [
+   "The study of language, discourse and texts",
+   "The idea that power shapes knowledge and identity",
+   "Grand narratives and a universal category of woman",
+   "None of these"
+  ],
+  "ans": "Grand narratives and a universal category of woman"
+ },
+ {
+  "q": "The usual layout of a major Indus city was:",
+  "a": "A raised citadel on the west and a lower town on the east",
+  "o": [
+   "A single walled oval with one gate on the north side",
+   "A circle of houses around a royal palace and temple",
+   "A raised citadel on the west and a lower town on the east",
+   "None of these"
+  ],
+  "ans": "A raised citadel on the west and a lower town on the east"
+ },
+ {
+  "q": "A non-significant result means that:",
+  "a": "The data do not show evidence against H0",
+  "o": [
+   "The data do not show evidence against H0",
+   "H0 is proved true for the population",
+   "H1 is false at every level of significance",
+   "None of these"
+  ],
+  "ans": "The data do not show evidence against H0"
+ },
+ {
+  "q": "In Sex and Temperament (1935), Mead found that among the Tchambuli:",
+  "a": "Women were dominant and men concerned with art and appearance",
+  "o": [
+   "Women were dominant and men concerned with art and appearance",
+   "Both sexes were fierce and competitive in daily life",
+   "Both sexes were gentle and shared the care of children",
+   "None of these"
+  ],
+  "ans": "Women were dominant and men concerned with art and appearance"
+ },
+ {
+  "q": "The Cali Fund, set up at CBD COP16 (2024), concerns:",
+  "a": "Benefits from digital sequence information on genetic resources",
+  "o": [
+   "Money for recovery of the ozone layer over Antarctica",
+   "Loss and damage suffered by states after major floods",
+   "Benefits from digital sequence information on genetic resources",
+   "Loans to states for reclamation of deserts and drylands"
+  ],
+  "ans": "Benefits from digital sequence information on genetic resources"
+ },
+ {
+  "q": "Fluency, flexibility, originality and elaboration are measured by the:",
+  "a": "Torrance Tests of Creative Thinking",
+  "o": [
+   "Torrance Tests of Creative Thinking",
+   "Minnesota Multiphasic Personality Inventory",
+   "Wechsler Adult Intelligence Scale",
+   "None of these"
+  ],
+  "ans": "Torrance Tests of Creative Thinking"
+ },
+ {
+  "q": "Learning is best defined as:",
+  "a": "A relatively permanent change in behaviour due to experience",
+  "o": [
+   "Any change in behaviour, however brief, due to fatigue",
+   "A relatively permanent change in behaviour due to experience",
+   "A change in behaviour due to maturation of the body",
+   "None of these"
+  ],
+  "ans": "A relatively permanent change in behaviour due to experience"
+ },
+ {
+  "q": "Which property is NOT generally true of maximum likelihood estimators?",
+  "a": "Unbiasedness in finite samples",
+  "o": [
+   "Consistency in large samples",
+   "Unbiasedness in finite samples",
+   "Invariance under a transformation",
+   "None of these"
+  ],
+  "ans": "Unbiasedness in finite samples"
+ },
+ {
+  "q": "The Yates formula for a missing value in an RCBD is:",
+  "a": "(rB + tT − G)/[(r − 1)(t − 1)]",
+  "o": [
+   "(rB + tT − G)/[(r − 1)(t − 1)]",
+   "(rB − tT + G)/[(r + 1)(t + 1)]",
+   "(B + T − G)/[rt − 1]",
+   "None of these"
+  ],
+  "ans": "(rB + tT − G)/[(r − 1)(t − 1)]"
+ },
+ {
+  "q": "In Freud's topographic model, the preconscious contains:",
+  "a": "Material that can be recalled by deliberate effort",
+  "o": [
+   "Material of which a person is aware at this moment",
+   "Instincts and wishes that are kept out of awareness",
+   "Material that can be recalled by deliberate effort",
+   "None of these"
+  ],
+  "ans": "Material that can be recalled by deliberate effort"
+ },
+ {
+  "q": "Who can file an election petition?",
+  "a": "A contesting candidate of that constituency",
+  "o": [
+   "Any political party with a reserved symbol",
+   "The Election Commission of its own motion",
+   "A contesting candidate of that constituency",
+   "Any registered voter of the province"
+  ],
+  "ans": "A contesting candidate of that constituency"
+ },
+ {
+  "q": "Tell el-Amarna, the capital of Akhenaten, was laid out as a:",
+  "a": "Linear city along the east bank of the Nile",
+  "o": [
+   "Linear city along the east bank of the Nile",
+   "Grid town on a hill above the Nile delta",
+   "Round city with the palace at its centre",
+   "None of these"
+  ],
+  "ans": "Linear city along the east bank of the Nile"
+ },
+ {
+  "q": "Environmental psychology studies:",
+  "a": "The relation between people and their physical environment",
+  "o": [
+   "The chemistry of the brain and its effect on mood",
+   "The behaviour of animals in their natural setting",
+   "The relation between people and their physical environment",
+   "None of these"
+  ],
+  "ans": "The relation between people and their physical environment"
+ },
+ {
+  "q": "A common criticism of the shift from Women Studies to Gender Studies is that the term gender:",
+  "a": "Hides the subordination of women and depoliticizes the field",
+  "o": [
+   "Excludes men from classes and from the field of research",
+   "Hides the subordination of women and depoliticizes the field",
+   "Ignores social construction and rests on biology alone",
+   "None of these"
+  ],
+  "ans": "Hides the subordination of women and depoliticizes the field"
+ },
+ {
+  "q": "Which constitutional concept and article pair is correctly matched?",
+  "a": "Proclamation of emergency on account of war or internal disturbance — 232",
+  "o": [
+   "Equality of citizens before the law and protection of women and children — 18",
+   "Proclamation of emergency on account of war or internal disturbance — 232",
+   "National Finance Commission and its award — 251",
+   "Council of Common Interests and its composition — 16"
+  ],
+  "ans": "Proclamation of emergency on account of war or internal disturbance — 232"
+ },
+ {
+  "q": "Durkheim based The Elementary Forms of the Religious Life on a study of:",
+  "a": "Totemism among Australian Aboriginal clans",
+  "o": [
+   "Totemism among Australian Aboriginal clans",
+   "Village Hinduism and caste in southern India",
+   "Calvinism and early capitalism in Europe",
+   "None of these"
+  ],
+  "ans": "Totemism among Australian Aboriginal clans"
+ },
+ {
+  "q": "What is the Elections Act 2017?",
+  "a": "An Act of Parliament that combines election laws into one",
+  "o": [
+   "A set of rules made by the ECP for one general election",
+   "An Act of Parliament that combines election laws into one",
+   "A constitutional amendment about the term of Parliament",
+   "A presidential ordinance on local government elections"
+  ],
+  "ans": "An Act of Parliament that combines election laws into one"
+ },
+ {
+  "q": "Before the 2023 amendment, who announced the general election date?",
+  "a": "The President, after consulting the ECP",
+  "o": [
+   "The President, after consulting the ECP",
+   "The ECP alone, without consulting anyone",
+   "The Prime Minister, after a cabinet meeting",
+   "The Chief Justice, after a petition in court"
+  ],
+  "ans": "The President, after consulting the ECP"
+ },
+ {
+  "q": "Planning that seeks agreement among stakeholders through dialogue is:",
+  "a": "Communicative or collaborative planning",
+  "o": [
+   "Blueprint or master planning",
+   "Communicative or collaborative planning",
+   "Sectoral or ministerial planning",
+   "None of these"
+  ],
+  "ans": "Communicative or collaborative planning"
+ },
+ {
+  "q": "The book Garden Cities of To-morrow (1902) was first published in 1898 under the title:",
+  "a": "To-morrow: a Peaceful Path to Real Reform",
+  "o": [
+   "Cities in Evolution: an Introduction to Planning",
+   "To-morrow: a Peaceful Path to Real Reform",
+   "The City in History: its Origins and Prospects",
+   "None of these"
+  ],
+  "ans": "To-morrow: a Peaceful Path to Real Reform"
+ },
+ {
+  "q": "The total fertility rate is:",
+  "a": "5 × ΣASFR (five-year groups)",
+  "o": [
+   "CBR × 5 (all age groups)",
+   "5 × ΣASFR (five-year groups)",
+   "ΣASFR/5 (single-year ages)",
+   "None of these"
+  ],
+  "ans": "5 × ΣASFR (five-year groups)"
+ },
+ {
+  "q": "A social institution is best described as:",
+  "a": "An organized, durable system of norms and roles that meets a basic need",
+  "o": [
+   "An organized, durable system of norms and roles that meets a basic need",
+   "A group of people who happen to live or work in one building",
+   "A temporary crowd that gathers and breaks up without any rules",
+   "None of these"
+  ],
+  "ans": "An organized, durable system of norms and roles that meets a basic need"
+ },
+ {
+  "q": "A sanitary landfill differs from an open dump because it has:",
+  "a": "Liners, leachate collection and daily cover",
+  "o": [
+   "Open burning of waste to save space",
+   "A site chosen without any location criteria",
+   "Liners, leachate collection and daily cover",
+   "Free access for waste pickers and animals"
+  ],
+  "ans": "Liners, leachate collection and daily cover"
+ },
+ {
+  "q": "A choke coil is used with a tube light instead of a resistor, because the choke",
+  "a": "limits the current with little loss of heat",
+  "o": [
+   "works only when the supply is d.c.",
+   "changes the a.c. supply into d.c.",
+   "limits the current with little loss of heat",
+   "stores light and releases it slowly"
+  ],
+  "ans": "limits the current with little loss of heat"
+ },
+ {
+  "q": "The narrow end of a garden hose makes the water jet faster, because",
+  "a": "the same volume must pass through a smaller area each second",
+  "o": [
+   "the same volume must pass through a smaller area each second",
+   "the pressure outside the narrow end of the hose is zero",
+   "the water becomes lighter as it reaches the narrow end",
+   "the pull of gravity is weaker at the end of the hose"
+  ],
+  "ans": "the same volume must pass through a smaller area each second"
+ },
+ {
+  "q": "The Kula is best described as an example of:",
+  "a": "Balanced, ceremonial reciprocity",
+  "o": [
+   "Balanced, ceremonial reciprocity",
+   "Redistribution through a central chief",
+   "Market exchange with fixed prices",
+   "None of these"
+  ],
+  "ans": "Balanced, ceremonial reciprocity"
+ },
+ {
+  "q": "Urban heat islands are reduced by:",
+  "a": "Trees, cool roofs and water bodies",
+  "o": [
+   "Trees, cool roofs and water bodies",
+   "More asphalt roads and car parks",
+   "Taller glass towers and fewer parks",
+   "None of these"
+  ],
+  "ans": "Trees, cool roofs and water bodies"
+ },
+ {
+  "q": "Durkheim regarded crime as “normal” because:",
+  "a": "It is found in all societies and has social functions",
+  "o": [
+   "It is approved of by most members of a healthy society",
+   "It is caused by abnormal traits of a few individuals",
+   "It is found in all societies and has social functions",
+   "None of these"
+  ],
+  "ans": "It is found in all societies and has social functions"
+ },
+ {
+  "q": "The Multidimensional Poverty Index measures deprivation in:",
+  "a": "Health, education and standard of life",
+  "o": [
+   "Land, livestock and farm tools",
+   "Health, education and standard of life",
+   "Income, savings and household debt",
+   "None of these"
+  ],
+  "ans": "Health, education and standard of life"
+ },
+ {
+  "q": "A falling raindrop reaches terminal velocity when",
+  "a": "the drag and the upthrust balance its weight",
+  "o": [
+   "the pull of gravity on it becomes zero in the air",
+   "its mass becomes too small for gravity to act",
+   "the upthrust alone is greater than its weight",
+   "the drag and the upthrust balance its weight"
+  ],
+  "ans": "the drag and the upthrust balance its weight"
+ },
+ {
+  "q": "Marx described alienation in:",
+  "a": "The Economic and Philosophic Manuscripts of 1844",
+  "o": [
+   "The Economic and Philosophic Manuscripts of 1844",
+   "The Communist Manifesto of 1848, with Engels",
+   "The third volume of Capital, edited by Engels",
+   "None of these"
+  ],
+  "ans": "The Economic and Philosophic Manuscripts of 1844"
+ },
+ {
+  "q": "In the thought of Ibn Khaldun, asabiyyah means:",
+  "a": "Group feeling or solidarity",
+  "o": [
+   "Luxury and comfort of city life",
+   "Taxation beyond the lawful limit",
+   "Group feeling or solidarity",
+   "None of these"
+  ],
+  "ans": "Group feeling or solidarity"
+ },
+ {
+  "q": "The correlation coefficient is the geometric mean of the:",
+  "a": "Two regression coefficients",
+  "o": [
+   "Two sample variances",
+   "Two standard errors",
+   "Two regression coefficients",
+   "None of these"
+  ],
+  "ans": "Two regression coefficients"
+ },
+ {
+  "q": "Which feature is generally ABSENT from Indus cities?",
+  "a": "Grand palaces and royal tombs",
+  "o": [
+   "Covered drains along the streets",
+   "Brick-lined wells in the houses",
+   "Grand palaces and royal tombs",
+   "None of these"
+  ],
+  "ans": "Grand palaces and royal tombs"
+ },
+ {
+  "q": "“The Science of Muddling Through” (1959) set out the:",
+  "a": "Incremental model of planning",
+  "o": [
+   "Advocacy model of planning",
+   "Incremental model of planning",
+   "Rational model of planning",
+   "None of these"
+  ],
+  "ans": "Incremental model of planning"
+ },
+ {
+  "q": "Under s. 233, who frames the codes of conduct for parties, candidates and others?",
+  "a": "The ECP, after consulting political parties",
+  "o": [
+   "The Interior Ministry, after consulting the provinces",
+   "Parliament, by a resolution of both Houses",
+   "Each political party, for its own candidates only",
+   "The ECP, after consulting political parties"
+  ],
+  "ans": "The ECP, after consulting political parties"
+ },
+ {
+  "q": "Coming of Age in Samoa (1928) argued that adolescence in Samoa was:",
+  "a": "A smooth, low-stress transition shaped by culture",
+  "o": [
+   "A time of storm and stress, as in America",
+   "A smooth, low-stress transition shaped by culture",
+   "A stage fixed by biology in every society",
+   "None of these"
+  ],
+  "ans": "A smooth, low-stress transition shaped by culture"
+ },
+ {
+  "q": "In Sex and Temperament (1935), Mead found that among the Tchambuli:",
+  "a": "Roles were reversed compared with Western stereotypes",
+  "o": [
+   "Roles were reversed compared with Western stereotypes",
+   "Both sexes behaved in an aggressive and violent way",
+   "Both sexes behaved in a gentle and nurturing way",
+   "None of these"
+  ],
+  "ans": "Roles were reversed compared with Western stereotypes"
+ },
+ {
+  "q": "A major criticism of Gardner's theory is that:",
+  "a": "Most of his intelligences correlate, which supports g",
+  "o": [
+   "It leaves out music and bodily movement altogether",
+   "It rests only on scores from standard IQ tests",
+   "Most of his intelligences correlate, which supports g",
+   "None of these"
+  ],
+  "ans": "Most of his intelligences correlate, which supports g"
+ },
+ {
+  "q": "Section 104A, added in 2024, provides that:",
+  "a": "An independent's decision to join a party cannot be changed",
+  "o": [
+   "Senators are to be elected by a direct vote of the people",
+   "Women must be given one-third of all general seats",
+   "EVMs are compulsory at every polling station",
+   "An independent's decision to join a party cannot be changed"
+  ],
+  "ans": "An independent's decision to join a party cannot be changed"
+ },
+ {
+  "q": "In April 2011 the Supreme Court in the Mukhtaran Mai case:",
+  "a": "Upheld the acquittal of five men and the life sentence of one",
+  "o": [
+   "Sentenced all six of the accused to death on appeal",
+   "Ordered a new trial of all the accused in Lahore",
+   "Upheld the acquittal of five men and the life sentence of one",
+   "None of these"
+  ],
+  "ans": "Upheld the acquittal of five men and the life sentence of one"
+ },
+ {
+  "q": "The main risk of the autonomy approach is:",
+  "a": "The creation of a ghetto while other disciplines stay unchanged",
+  "o": [
+   "The loss of any department or staff to own the field of study",
+   "The creation of a ghetto while other disciplines stay unchanged",
+   "The dilution of gender content across too many courses",
+   "None of these"
+  ],
+  "ans": "The creation of a ghetto while other disciplines stay unchanged"
+ },
+ {
+  "q": "Which is a feature of class rather than caste?",
+  "a": "Open mobility through education and income",
+  "o": [
+   "Endogamy required by religious rule",
+   "Occupation fixed by the family at birth",
+   "Open mobility through education and income",
+   "None of these"
+  ],
+  "ans": "Open mobility through education and income"
+ },
+ {
+  "q": "An appeal against the RO's decision on a nomination paper goes to:",
+  "a": "An Appellate Tribunal of High Court judges",
+  "o": [
+   "A bench of three judges of the Supreme Court",
+   "The Election Tribunal formed after the poll",
+   "An Appellate Tribunal of High Court judges",
+   "The full Election Commission at Islamabad"
+  ],
+  "ans": "An Appellate Tribunal of High Court judges"
+ },
+ {
+  "q": "What is the punishment for a corrupt practice?",
+  "a": "Up to 3 years, or a fine up to Rs 100,000, or both",
+  "o": [
+   "Up to 7 years, with no option of a fine",
+   "Up to 1 year, or a fine up to Rs 50,000",
+   "A fine up to Rs 500,000 and no imprisonment",
+   "Up to 3 years, or a fine up to Rs 100,000, or both"
+  ],
+  "ans": "Up to 3 years, or a fine up to Rs 100,000, or both"
+ },
+ {
+  "q": "A refrigerator with an open door cannot cool a closed kitchen, because it",
+  "a": "gives the room more heat than it takes from inside",
+  "o": [
+   "gives the room more heat than it takes from inside",
+   "uses no energy while its door stays open",
+   "cannot work without a cold body outside",
+   "makes the air lighter, so the heat stays below"
+  ],
+  "ans": "gives the room more heat than it takes from inside"
+ },
+ {
+  "q": "A non-verbal test of matrices, considered a good measure of g and fluid intelligence, is:",
+  "a": "Raven's Progressive Matrices",
+  "o": [
+   "Raven's Progressive Matrices",
+   "The Stanford-Binet Intelligence Scale",
+   "The Thematic Apperception Test",
+   "None of these"
+  ],
+  "ans": "Raven's Progressive Matrices"
+ },
+ {
+  "q": "The treatment of choice for OCD is:",
+  "a": "Exposure and response prevention",
+  "o": [
+   "Free association and dream analysis",
+   "Exposure and response prevention",
+   "Psychosurgery on the frontal lobe",
+   "None of these"
+  ],
+  "ans": "Exposure and response prevention"
+ },
+ {
+  "q": "Flat affect, poverty of speech and lack of motivation are:",
+  "a": "Negative symptoms of schizophrenia",
+  "o": [
+   "Negative symptoms of schizophrenia",
+   "Positive symptoms of schizophrenia",
+   "Signs of a manic episode",
+   "None of these"
+  ],
+  "ans": "Negative symptoms of schizophrenia"
+ },
+ {
+  "q": "The distinction between urbanism and urbanization is that urbanism refers to:",
+  "a": "The distinctive way of life of city dwellers",
+  "o": [
+   "The growth in the share of people living in cities",
+   "The distinctive way of life of city dwellers",
+   "The planning of cities by public authorities",
+   "None of these"
+  ],
+  "ans": "The distinctive way of life of city dwellers"
+ },
+ {
+  "q": "The main source of vital rates in Pakistan, because registration is incomplete, is:",
+  "a": "Sample surveys (PDS, PDHS, MICS)",
+  "o": [
+   "Sample surveys (PDS, PDHS, MICS)",
+   "Hospital and clinic records (DHIS)",
+   "The population census taken every ten years",
+   "None of these"
+  ],
+  "ans": "Sample surveys (PDS, PDHS, MICS)"
+ },
+ {
+  "q": "Under s. 5 of the Elections Act 2017, who must assist the Election Commission in its work?",
+  "a": "All executive authorities in the Federation and the provinces",
+  "o": [
+   "The governments of the provinces, but not the Federal Government",
+   "The superior courts, on the order of the Chief Justice",
+   "The armed forces, and only on the day of polling",
+   "All executive authorities in the Federation and the provinces"
+  ],
+  "ans": "All executive authorities in the Federation and the provinces"
+ },
+ {
+  "q": "The illegal sale in Pakistan of goods imported duty-free for Afghanistan is a form of:",
+  "a": "Smuggling through misuse of transit trade",
+  "o": [
+   "Money laundering through an exchange company",
+   "Smuggling through misuse of transit trade",
+   "Bonded labour on both sides of the border",
+   "None of these"
+  ],
+  "ans": "Smuggling through misuse of transit trade"
+ },
+ {
+  "q": "Studies by Scott Atran and Marc Sageman found that many recruits join militant groups mainly through:",
+  "a": "Networks of friends and kin",
+  "o": [
+   "State schools and universities",
+   "Advertisements in newspapers",
+   "Networks of friends and kin",
+   "None of these"
+  ],
+  "ans": "Networks of friends and kin"
+ },
+ {
+  "q": "A \"challenged vote\" is one where:",
+  "a": "A polling agent questions the voter's identity",
+  "o": [
+   "The ballot paper is torn or marked twice",
+   "The voter has no CNIC or has lost it",
+   "A polling agent questions the voter's identity",
+   "The voter is found to be under 18 years"
+  ],
+  "ans": "A polling agent questions the voter's identity"
+ },
+ {
+  "q": "At resonance a series RLC circuit has",
+  "a": "its largest current, in phase with the voltage",
+  "o": [
+   "its largest current, in phase with the voltage",
+   "its smallest current, in phase with the voltage",
+   "a current that leads the voltage by 90°",
+   "no resistance, so the current is unlimited"
+  ],
+  "ans": "its largest current, in phase with the voltage"
+ },
+ {
+  "q": "The planning department of a province that approves the Annual Development Programme works through the:",
+  "a": "Provincial Development Working Party",
+  "o": [
+   "Executive Committee of the National Economic Council",
+   "Provincial Development Working Party",
+   "Council of Common Interests of the Federation",
+   "None of these"
+  ],
+  "ans": "Provincial Development Working Party"
+ },
+ {
+  "q": "The theory that emotion needs both physiological arousal and a cognitive label is the:",
+  "a": "Schachter-Singer two-factor theory",
+  "o": [
+   "Schachter-Singer two-factor theory",
+   "James-Lange theory of bodily change",
+   "Cannon-Bard thalamic theory",
+   "None of these"
+  ],
+  "ans": "Schachter-Singer two-factor theory"
+ },
+ {
+  "q": "A frequent criticism of the CDM is that:",
+  "a": "Projects were concentrated in a few countries and some lacked additionality",
+  "o": [
+   "It replaced the UNFCCC and ended the reporting duties of rich states",
+   "It paid only for nuclear power stations in developed countries",
+   "Projects were concentrated in a few countries and some lacked additionality",
+   "It placed binding emission caps on the poorest countries"
+  ],
+  "ans": "Projects were concentrated in a few countries and some lacked additionality"
+ },
+ {
+  "q": "The gap between what a child can do alone and with help is the:",
+  "a": "Zone of proximal development",
+  "o": [
+   "Critical period of attachment",
+   "Stage of formal operations",
+   "Zone of proximal development",
+   "None of these"
+  ],
+  "ans": "Zone of proximal development"
+ },
+ {
+  "q": "Gender refers to:",
+  "a": "The social and cultural roles and relations attached to the sexes",
+  "o": [
+   "The chromosomes and hormones with which a person is born",
+   "The social and cultural roles and relations attached to the sexes",
+   "The reproductive organs that mark a person as male or female",
+   "None of these"
+  ],
+  "ans": "The social and cultural roles and relations attached to the sexes"
+ },
+ {
+  "q": "Which statement about social support is correct?",
+  "a": "Perceived support matters more for health than received support",
+  "o": [
+   "Perceived support matters more for health than received support",
+   "Any support is helpful, whether or not it is wanted",
+   "Support affects mental health but not physical health",
+   "None of these"
+  ],
+  "ans": "Perceived support matters more for health than received support"
+ },
+ {
+  "q": "Leslie White described culture as:",
+  "a": "The extra-somatic means of adaptation, based on symbols",
+  "o": [
+   "A system of needs, based on human biology",
+   "The extra-somatic means of adaptation, based on symbols",
+   "A configuration of personality, writ large",
+   "None of these"
+  ],
+  "ans": "The extra-somatic means of adaptation, based on symbols"
+ },
+ {
+  "q": "The concept of “basic personality structure” is associated with:",
+  "a": "Abram Kardiner and Ralph Linton",
+  "o": [
+   "Ruth Benedict and Margaret Mead",
+   "Franz Boas and Edward Sapir",
+   "Abram Kardiner and Ralph Linton",
+   "None of these"
+  ],
+  "ans": "Abram Kardiner and Ralph Linton"
+ },
+ {
+  "q": "Milankovitch cycles relate to changes in:",
+  "a": "The orbit and tilt of the Earth",
+  "o": [
+   "The salt content of the oceans",
+   "The ash sent up by volcanoes",
+   "The flares on the surface of the Sun",
+   "The orbit and tilt of the Earth"
+  ],
+  "ans": "The orbit and tilt of the Earth"
+ },
+ {
+  "q": "Soldiers are told to break step when they cross a hanging bridge. Marching in step could",
+  "a": "drive the bridge at its own frequency and make it swing widely",
+  "o": [
+   "change the natural frequency of the bridge and turn it into a rigid body",
+   "make the bridge heavier, so that its cables carry a greater load",
+   "drive the bridge at its own frequency and make it swing widely",
+   "stop the bridge from moving, so that it cannot bear the soldiers"
+  ],
+  "ans": "drive the bridge at its own frequency and make it swing widely"
+ },
+ {
+  "q": "The use of a wax image of an enemy to harm him is an example of:",
+  "a": "Homeopathic (imitative) magic",
+  "o": [
+   "Contagious (contact) magic",
+   "Inherited (psychic) witchcraft",
+   "Homeopathic (imitative) magic",
+   "None of these"
+  ],
+  "ans": "Homeopathic (imitative) magic"
+ },
+ {
+  "q": "In March 2005 the Lahore High Court (Multan Bench) in the Mukhtaran Mai case:",
+  "a": "Acquitted five of the six and reduced one sentence to life",
+  "o": [
+   "Acquitted five of the six and reduced one sentence to life",
+   "Upheld the death sentences of all six of the accused",
+   "Ordered a fresh hearing before a jirga of elders",
+   "None of these"
+  ],
+  "ans": "Acquitted five of the six and reduced one sentence to life"
+ },
+ {
+  "q": "In the Global Gender Gap Report 2025, Pakistan ranked 147th of 148 in:",
+  "a": "Economic participation and opportunity",
+  "o": [
+   "Political empowerment of women",
+   "Economic participation and opportunity",
+   "Health and survival of women",
+   "None of these"
+  ],
+  "ans": "Economic participation and opportunity"
+ },
+ {
+  "q": "Which of the following is a cause of rural-urban convergence?",
+  "a": "Spread of mobile phones and television",
+  "o": [
+   "Spread of mobile phones and television",
+   "Decline of roads and bus services",
+   "Isolation of villages from markets",
+   "None of these"
+  ],
+  "ans": "Spread of mobile phones and television"
+ },
+ {
+  "q": "The perinatal mortality rate includes:",
+  "a": "Late foetal deaths and deaths in the first week",
+  "o": [
+   "Deaths of mothers within six weeks of birth",
+   "Late foetal deaths and deaths in the first week",
+   "All deaths of children under one year of age",
+   "None of these"
+  ],
+  "ans": "Late foetal deaths and deaths in the first week"
+ },
+ {
+  "q": "Which interim constitutional framework was used during Jinnah's tenure?",
+  "a": "Adapted Government of India Act 1935",
+  "o": [
+   "Adapted Government of India Act 1935",
+   "Constitution of 1956, in draft form",
+   "Objectives Resolution of 1949",
+   "Indian Councils Act 1909, as amended"
+  ],
+  "ans": "Adapted Government of India Act 1935"
+ },
+ {
+  "q": "A 2010 meta-analysis found that strong social relations raise the likelihood of survival by about 50 per cent. It was by:",
+  "a": "Holt-Lunstad and colleagues",
+  "o": [
+   "Kiecolt-Glaser and Glaser",
+   "Smith and Glass",
+   "Holt-Lunstad and colleagues",
+   "None of these"
+  ],
+  "ans": "Holt-Lunstad and colleagues"
+ },
+ {
+  "q": "Cultural relativism was developed above all by:",
+  "a": "Franz Boas and his students",
+  "o": [
+   "Herbert Spencer and his school",
+   "Auguste Comte and Saint-Simon",
+   "Franz Boas and his students",
+   "None of these"
+  ],
+  "ans": "Franz Boas and his students"
+ },
+ {
+  "q": "Jane Jacobs criticised modernist planning in:",
+  "a": "The Death and Life of Great American Cities (1961)",
+  "o": [
+   "The Image of the City (1960), with its five elements",
+   "The Death and Life of Great American Cities (1961)",
+   "The Concise Townscape (1961) of serial vision",
+   "None of these"
+  ],
+  "ans": "The Death and Life of Great American Cities (1961)"
+ },
+ {
+  "q": "In Pakistan, a major challenge of fieldwork for male researchers is:",
+  "a": "Limited access to women because of purdah",
+  "o": [
+   "Too many key informants in every village",
+   "Limited access to women because of purdah",
+   "Lack of any gatekeepers in rural areas",
+   "None of these"
+  ],
+  "ans": "Limited access to women because of purdah"
+ },
+ {
+  "q": "The resistance of pure silicon falls when it is heated, because",
+  "a": "more electrons break free from their bonds",
+  "o": [
+   "holes fill up and disappear at once",
+   "more electrons break free from their bonds",
+   "it changes from a solid into a metal",
+   "its atoms stop vibrating when heated"
+  ],
+  "ans": "more electrons break free from their bonds"
+ },
+ {
+  "q": "GNI equals:",
+  "a": "GDP + net factor income from abroad",
+  "o": [
+   "GDP − depreciation of capital",
+   "GDP + indirect taxes − subsidies",
+   "GDP + net factor income from abroad",
+   "None of these"
+  ],
+  "ans": "GDP + net factor income from abroad"
+ },
+ {
+  "q": "Radioactive decay is random, which means",
+  "a": "we cannot predict which nucleus will decay next",
+  "o": [
+   "all the nuclei in a sample decay together",
+   "the rate depends on the temperature",
+   "the half-life changes as time passes",
+   "we cannot predict which nucleus will decay next"
+  ],
+  "ans": "we cannot predict which nucleus will decay next"
+ },
+ {
+  "q": "LaPiere's 1934 study showed that:",
+  "a": "Attitudes did not predict behaviour toward a Chinese couple",
+  "o": [
+   "Attitudes always predicted how hotel staff behaved",
+   "Attitudes did not predict behaviour toward a Chinese couple",
+   "Obedience depended on the authority of the manager",
+   "None of these"
+  ],
+  "ans": "Attitudes did not predict behaviour toward a Chinese couple"
+ },
+ {
+  "q": "In a transistor amplifier the base region is made very thin and lightly doped so that",
+  "a": "most charge carriers pass on to the collector",
+  "o": [
+   "no current can flow from emitter to collector",
+   "light can enter the base and free more charge",
+   "the base becomes hot and gives out electrons",
+   "most charge carriers pass on to the collector"
+  ],
+  "ans": "most charge carriers pass on to the collector"
+ },
+ {
+  "q": "Line spectra are given by",
+  "a": "excited atoms of a gas at low pressure",
+  "o": [
+   "solids heated until they are white hot",
+   "the glowing filament of a bulb",
+   "dense gases at very high pressure",
+   "excited atoms of a gas at low pressure"
+  ],
+  "ans": "excited atoms of a gas at low pressure"
+ },
+ {
+  "q": "NDVI, derived from satellite data, measures:",
+  "a": "Vegetation health and greenness",
+  "o": [
+   "Ocean depth and currents",
+   "Salt content of soils",
+   "Vegetation health and greenness",
+   "Dust and smoke in air"
+  ],
+  "ans": "Vegetation health and greenness"
+ },
+ {
+  "q": "Which policy aims to reduce pressure on megacities through the growth of medium-sized cities?",
+  "a": "Development of secondary cities",
+  "o": [
+   "Safe City camera projects",
+   "High-rise housing in city centres",
+   "Development of secondary cities",
+   "None of these"
+  ],
+  "ans": "Development of secondary cities"
+ },
+ {
+  "q": "For Radcliffe-Brown, the function of a custom is its:",
+  "a": "Contribution to the maintenance of the social structure",
+  "o": [
+   "Contribution to the maintenance of the social structure",
+   "Expression of universal structures of the human mind",
+   "Satisfaction of the biological needs of individuals",
+   "None of these"
+  ],
+  "ans": "Contribution to the maintenance of the social structure"
+ },
+ {
+  "q": "Parsons held that the two basic and irreducible functions of the modern family are primary socialization and:",
+  "a": "Stabilization of adult personalities",
+  "o": [
+   "Production of goods for the market",
+   "Stabilization of adult personalities",
+   "Religious and moral instruction",
+   "None of these"
+  ],
+  "ans": "Stabilization of adult personalities"
+ },
+ {
+  "q": "The theory that societies move from high birth and death rates to low ones as they modernize is:",
+  "a": "Demographic transition theory",
+  "o": [
+   "Demographic transition theory",
+   "Dependency theory of development",
+   "Malthusian theory of population",
+   "None of these"
+  ],
+  "ans": "Demographic transition theory"
+ },
+ {
+  "q": "The weights of the CPI come from:",
+  "a": "Household expenditure surveys",
+  "o": [
+   "Customs records of exports",
+   "Household expenditure surveys",
+   "Surveys of industrial output",
+   "None of these"
+  ],
+  "ans": "Household expenditure surveys"
+ },
+ {
+  "q": "In Pakistan, town planners and architects are registered under the:",
+  "a": "Pakistan Council of Architects and Town Planners Ordinance 1983",
+  "o": [
+   "Pakistan Engineering Council Act 1976 (as amended)",
+   "Pakistan Council of Architects and Town Planners Ordinance 1983",
+   "Punjab Local Government Act 2013 and its rules",
+   "None of these"
+  ],
+  "ans": "Pakistan Council of Architects and Town Planners Ordinance 1983"
+ },
+ {
+  "q": "Mowrer's two-factor theory explains phobias by classical conditioning and:",
+  "a": "Operant reinforcement of avoidance",
+  "o": [
+   "Operant reinforcement of avoidance",
+   "Unconscious conflict from childhood",
+   "Genetic mutation in the family",
+   "None of these"
+  ],
+  "ans": "Operant reinforcement of avoidance"
+ },
+ {
+  "q": "The ice-albedo feedback amplifies the rise in temperature because:",
+  "a": "Loss of ice exposes darker surfaces that absorb more sunlight",
+  "o": [
+   "Ice increases cloud cover, which traps heat near the ground",
+   "Ice absorbs more sunlight than the dark water below it",
+   "Loss of ice exposes darker surfaces that absorb more sunlight",
+   "Ice sends out more heat at night than open water does"
+  ],
+  "ans": "Loss of ice exposes darker surfaces that absorb more sunlight"
+ },
+ {
+  "q": "Where in Lahore was the Lahore Resolution passed?",
+  "a": "Minto Park (now Iqbal Park)",
+  "o": [
+   "Shalimar Gardens (Baghbanpura)",
+   "Mochi Gate (the Walled City)",
+   "Minto Park (now Iqbal Park)",
+   "Islamia College (Railway Road)"
+  ],
+  "ans": "Minto Park (now Iqbal Park)"
+ },
+ {
+  "q": "If A · B = 0 and A × B = 0 for two vectors, then",
+  "a": "at least one of them is a null vector",
+  "o": [
+   "they are perpendicular to each other",
+   "they are parallel to each other",
+   "they are equal in size and direction",
+   "at least one of them is a null vector"
+  ],
+  "ans": "at least one of them is a null vector"
+ },
+ {
+  "q": "Which constitutional concept and article pair is correctly matched?",
+  "a": "Safeguards as to arrest and detention — 10",
+  "o": [
+   "Local government institutions — 19",
+   "Safeguards as to arrest and detention — 10",
+   "Proclamation of financial emergency — 14",
+   "Equality of citizens before law — 11"
+  ],
+  "ans": "Safeguards as to arrest and detention — 10"
+ },
+ {
+  "q": "Which educational institution in India did Jauhar attend?",
+  "a": "Muhammadan Anglo-Oriental College, Aligarh",
+  "o": [
+   "Muhammadan Anglo-Oriental College, Aligarh",
+   "Islamia College, Peshawar (Frontier)",
+   "Government College, Lahore",
+   "Aitchison College (Chiefs' College), Lahore"
+  ],
+  "ans": "Muhammadan Anglo-Oriental College, Aligarh"
+ },
+ {
+  "q": "In the study of Kassin and Kiechel (1996), students were falsely accused of:",
+  "a": "A key press that crashed a computer",
+  "o": [
+   "Theft of money from a desk",
+   "Dishonesty in a written exam",
+   "A key press that crashed a computer",
+   "None of these"
+  ],
+  "ans": "A key press that crashed a computer"
+ },
+ {
+  "q": "Which statement best summarizes Jauhar's public career?",
+  "a": "Journalist, educationist and anti-colonial Muslim political leader",
+  "o": [
+   "Chief justice and legal adviser of British India",
+   "Journalist, educationist and anti-colonial Muslim political leader",
+   "Governor-General and first statesman of independent Pakistan",
+   "Commander and military adviser of the Ottoman army"
+  ],
+  "ans": "Journalist, educationist and anti-colonial Muslim political leader"
+ },
+ {
+  "q": "The theory that older adults focus on fewer, emotionally meaningful relations is:",
+  "a": "Socioemotional selectivity theory",
+  "o": [
+   "Socioemotional selectivity theory",
+   "Disengagement theory of ageing",
+   "Activity theory of ageing",
+   "None of these"
+  ],
+  "ans": "Socioemotional selectivity theory"
+ },
+ {
+  "q": "The Leopold matrix is a method of:",
+  "a": "Impact identification in EIA",
+  "o": [
+   "Response to a disaster",
+   "Survey by remote sensing",
+   "Impact identification in EIA",
+   "Treatment of wastewater"
+  ],
+  "ans": "Impact identification in EIA"
+ },
+ {
+  "q": "The Feminine Mystique (1963) described a malaise of educated American housewives as:",
+  "a": "The problem that has no name",
+  "o": [
+   "The problem that has no name",
+   "The second shift at home",
+   "The double burden of work",
+   "None of these"
+  ],
+  "ans": "The problem that has no name"
+ },
+ {
+  "q": "Which of the following is NOT a characteristic of culture?",
+  "a": "It is biologically inherited",
+  "o": [
+   "It is learned from others",
+   "It is shared by a group",
+   "It is passed on by language",
+   "It is biologically inherited"
+  ],
+  "ans": "It is biologically inherited"
+ },
+ {
+  "q": "A planner who weighs alternatives against goals and selects the best course follows the:",
+  "a": "Rational comprehensive model",
+  "o": [
+   "Advocacy planning model",
+   "Rational comprehensive model",
+   "Disjointed incremental model",
+   "None of these"
+  ],
+  "ans": "Rational comprehensive model"
+ },
+ {
+  "q": "What was a principal political purpose of Jauhar's newspapers?",
+  "a": "Mobilizing public opinion on Muslim and anti-colonial concerns",
+  "o": [
+   "Winning support among Muslims for British imperial expansion",
+   "Advertising travel and education in Europe to students",
+   "Mobilizing public opinion on Muslim and anti-colonial concerns",
+   "Persuading Muslims to keep away from modern education"
+  ],
+  "ans": "Mobilizing public opinion on Muslim and anti-colonial concerns"
+ },
+ {
+  "q": "Which theme best captures Jauhar's famous declaration about freedom or a grave abroad?",
+  "a": "Refusal to return to a colonized homeland without freedom",
+  "o": [
+   "Support for colonial rule in return for higher office",
+   "A demand for a pension from the colonial government",
+   "Refusal to return to a colonized homeland without freedom",
+   "A request to retire from politics and live abroad"
+  ],
+  "ans": "Refusal to return to a colonized homeland without freedom"
+ },
+ {
+  "q": "The UNCCD defines desertification as land degradation in:",
+  "a": "Arid, semi-arid and dry sub-humid areas",
+  "o": [
+   "Polar, tundra and high mountain areas",
+   "Arid, semi-arid and dry sub-humid areas",
+   "Tropical rainforests and humid lowlands",
+   "Coastal wetlands and river deltas"
+  ],
+  "ans": "Arid, semi-arid and dry sub-humid areas"
+ },
+ {
+  "q": "Which source of party funding is banned under s. 204?",
+  "a": "Donations from a foreign government or foreign national",
+  "o": [
+   "Donations from Pakistani citizens living abroad",
+   "Membership fees paid by the workers of the party",
+   "Donations from Pakistani citizens of any province",
+   "Donations from a foreign government or foreign national"
+  ],
+  "ans": "Donations from a foreign government or foreign national"
+ },
+ {
+  "q": "The reserved seats for women in the National Assembly lapsed in the late 1980s because:",
+  "a": "The sunset clause expired after three general elections",
+  "o": [
+   "The sunset clause expired after three general elections",
+   "Women voters boycotted the general election of 1988",
+   "The Supreme Court struck them down as discriminatory",
+   "None of these"
+  ],
+  "ans": "The sunset clause expired after three general elections"
+ },
+ {
+  "q": "A ball falls vertically inside a train that runs at a steady speed. A person beside the track sees the ball move",
+  "a": "along a curve, forwards and downwards",
+  "o": [
+   "along a curve, backwards and downwards",
+   "along a curve, forwards and downwards",
+   "in a straight line, vertically downwards",
+   "in a straight line, forwards only"
+  ],
+  "ans": "along a curve, forwards and downwards"
+ },
+ {
+  "q": "Which constitutional concept and article pair is correctly matched?",
+  "a": "Freedom of trade, business or profession — 18",
+  "o": [
+   "Freedom of association and unions — 153",
+   "Freedom of trade, business or profession — 18",
+   "Right to free and compulsory education — 25",
+   "Election Commission of Pakistan — 18"
+  ],
+  "ans": "Freedom of trade, business or profession — 18"
+ },
+ {
+  "q": "The Environmental Samples Rules 2001 mainly deal with:",
+  "a": "The legal procedure to collect, seal and test samples",
+  "o": [
+   "Duties of hospital staff who handle infectious waste",
+   "The legal procedure to collect, seal and test samples",
+   "Licences to import and store hazardous substances",
+   "Fees for the review of IEE and EIA reports"
+  ],
+  "ans": "The legal procedure to collect, seal and test samples"
+ },
+ {
+  "q": "What was Liaquat's main contribution to the League in the late 1930s?",
+  "a": "Political organization and parliamentary coordination",
+  "o": [
+   "Legal drafting of the 1973 Constitution",
+   "Administration of the Muslim princely states",
+   "Command of Muslim units in the British army",
+   "Political organization and parliamentary coordination"
+  ],
+  "ans": "Political organization and parliamentary coordination"
+ },
+ {
+  "q": "The roof of a hut is lifted in a storm because",
+  "a": "fast air above lowers the pressure there",
+  "o": [
+   "wind pushes up on it from under the floor",
+   "the roof loses some of its mass in the rain",
+   "fast air above lowers the pressure there",
+   "the air inside the hut loses its pressure"
+  ],
+  "ans": "fast air above lowers the pressure there"
+ },
+ {
+  "q": "A voltmeter should have a very high resistance, so that it",
+  "a": "takes almost no current from the circuit",
+  "o": [
+   "makes the voltage of the cell larger",
+   "takes almost no current from the circuit",
+   "carries the whole current of the circuit",
+   "can be connected in series with the load"
+  ],
+  "ans": "takes almost no current from the circuit"
+ },
+ {
+  "q": "What is the principal role of the National Disaster Management Authority?",
+  "a": "Disaster management coordination",
+  "o": [
+   "Disaster management coordination",
+   "Management of national highways",
+   "Conduct of general elections",
+   "Daily weather forecasting"
+  ],
+  "ans": "Disaster management coordination"
+ },
+ {
+  "q": "Which issue contributed to opposition to the 1950 constitutional proposals in East Bengal?",
+  "a": "Representation between eastern and western wings",
+  "o": [
+   "Representation between eastern and western wings",
+   "Abolition of the provincial legislature at Dhaka",
+   "Partition of Balochistan into two new provinces",
+   "Transfer of the federal capital to Chittagong"
+  ],
+  "ans": "Representation between eastern and western wings"
+ },
+ {
+  "q": "According to MacIver, the two bases of community are:",
+  "a": "Locality and community sentiment",
+  "o": [
+   "Locality and community sentiment",
+   "Kinship and common religion",
+   "Language and written law",
+   "None of these"
+  ],
+  "ans": "Locality and community sentiment"
+ },
+ {
+  "q": "Technetium-99m suits diagnostic scans because it",
+  "a": "emits only γ rays and has a short half-life",
+  "o": [
+   "emits only γ rays and has a short half-life",
+   "emits only α particles and has a long half-life",
+   "stays in the body for years without decay",
+   "gives out no radiation outside the body"
+  ],
+  "ans": "emits only γ rays and has a short half-life"
+ },
+ {
+  "q": "Which of the following is a feature of public opinion?",
+  "a": "It arises from discussion of a public issue",
+  "o": [
+   "It arises from discussion of a public issue",
+   "It is always unanimous and permanent",
+   "It concerns the private life of a person",
+   "None of these"
+  ],
+  "ans": "It arises from discussion of a public issue"
+ },
+ {
+  "q": "In The Subjection of Women (1869), John Stuart Mill argued that:",
+  "a": "No one can know the nature of the sexes while one controls the other",
+  "o": [
+   "Women are by nature inferior to men in reason and in moral strength",
+   "No one can know the nature of the sexes while one controls the other",
+   "The vote should be given to married women but not to single women",
+   "None of these"
+  ],
+  "ans": "No one can know the nature of the sexes while one controls the other"
+ },
+ {
+  "q": "What protection for minorities appears in the Objectives Resolution?",
+  "a": "Freedom to profess and practise religion and develop culture",
+  "o": [
+   "Separate courts and a separate army for each religious minority",
+   "Exclusion of minorities from public schools and services",
+   "Loss of citizenship for members of religious minorities",
+   "Freedom to profess and practise religion and develop culture"
+  ],
+  "ans": "Freedom to profess and practise religion and develop culture"
+ },
+ {
+  "q": "EIA as a legal requirement began with the:",
+  "a": "US National Environmental Policy Act 1969",
+  "o": [
+   "US National Environmental Policy Act 1969",
+   "Stockholm Declaration of the UN Conference 1972",
+   "Rio Declaration on Environment and Development 1992",
+   "Pakistan Environmental Protection Act 1997"
+  ],
+  "ans": "US National Environmental Policy Act 1969"
+ },
+ {
+  "q": "The rules for REDD+ were set by the:",
+  "a": "Warsaw Framework for REDD+ (2013)",
+  "o": [
+   "Bali Action Plan of COP13 (2007)",
+   "Montreal Protocol on ozone (1987)",
+   "Kyoto Protocol, Article 3 (1997)",
+   "Warsaw Framework for REDD+ (2013)"
+  ],
+  "ans": "Warsaw Framework for REDD+ (2013)"
+ },
+ {
+  "q": "Electronic voting machines (EVMs) and internet voting for overseas Pakistanis were introduced in 2021. What happened in 2022?",
+  "a": "They were reversed; the ECP may run pilot projects instead",
+  "o": [
+   "They were reversed; the ECP may run pilot projects instead",
+   "They were used at every polling station in the 2024 election",
+   "They were written into the Constitution by an amendment",
+   "They were made compulsory nationwide from 2023"
+  ],
+  "ans": "They were reversed; the ECP may run pilot projects instead"
+ },
+ {
+  "q": "Through whom is state authority to be exercised under the Objectives Resolution?",
+  "a": "Chosen representatives of the people",
+  "o": [
+   "Officers of the civil service",
+   "Chosen representatives of the people",
+   "Officers of the armed forces",
+   "Hereditary rulers of the states"
+  ],
+  "ans": "Chosen representatives of the people"
+ },
+ {
+  "q": "Section 13 of PEPA 1997 prohibits:",
+  "a": "Import of hazardous waste into Pakistan",
+  "o": [
+   "Smoke and noise from motor vehicles",
+   "Import of hazardous waste into Pakistan",
+   "Discharge of effluent beyond the NEQS",
+   "Removal of trees from public land"
+  ],
+  "ans": "Import of hazardous waste into Pakistan"
+ },
+ {
+  "q": "Weber defined power as:",
+  "a": "The chance to realize one's will even against resistance",
+  "o": [
+   "The chance to realize one's will even against resistance",
+   "The right to command that rests on old customs and tradition",
+   "The ownership of the means of production in a society",
+   "None of these"
+  ],
+  "ans": "The chance to realize one's will even against resistance"
+ },
+ {
+  "q": "The correlation of IQ is highest for:",
+  "a": "Identical twins reared together",
+  "o": [
+   "Fraternal twins reared together",
+   "Brothers and sisters reared apart",
+   "Identical twins reared together",
+   "None of these"
+  ],
+  "ans": "Identical twins reared together"
+ },
+ {
+  "q": "Which quality is central to Iqbal's ideal of the self?",
+  "a": "Creative action and moral strength",
+  "o": [
+   "Passive resignation to one's fate",
+   "Creative action and moral strength",
+   "Quiet imitation of other nations",
+   "Love of wealth and worldly comfort"
+  ],
+  "ans": "Creative action and moral strength"
+ },
+ {
+  "q": "The term “town and country planning” entered British law in the:",
+  "a": "Town and Country Planning Act 1932",
+  "o": [
+   "Public Health Act 1848, after the cholera years",
+   "Housing of the Working Classes Act 1890",
+   "Town and Country Planning Act 1932",
+   "None of these"
+  ],
+  "ans": "Town and Country Planning Act 1932"
+ },
+ {
+  "q": "What does the idea of ijtihad signify in Iqbal's religious thought?",
+  "a": "Independent reasoning within Islamic law",
+  "o": [
+   "Hereditary rule by religious scholars",
+   "Rejection of reason in matters of faith",
+   "Independent reasoning within Islamic law",
+   "Exact imitation of the earlier jurists"
+  ],
+  "ans": "Independent reasoning within Islamic law"
+ },
+ {
+  "q": "A 1 kg ball at 10 m/s hits an identical ball at rest elastically, head-on. After collision",
+  "a": "the first stops, the second moves at 10 m/s",
+  "o": [
+   "both move on together at 5 m/s",
+   "the first stops, the second moves at 10 m/s",
+   "the first rebounds at 10 m/s, the second stays",
+   "both balls stop at the point of contact"
+  ],
+  "ans": "the first stops, the second moves at 10 m/s"
+ },
+ {
+  "q": "Gerald Berreman argued that caste should be compared with:",
+  "a": "Race in the American South",
+  "o": [
+   "Race in the American South",
+   "Class in Victorian England",
+   "Kinship among the Nuer",
+   "None of these"
+  ],
+  "ans": "Race in the American South"
+ },
+ {
+  "q": "Durkheim defined religion by the distinction between:",
+  "a": "The sacred and the profane",
+  "o": [
+   "The magical and the scientific",
+   "The divine and the human",
+   "The sacred and the profane",
+   "None of these"
+  ],
+  "ans": "The sacred and the profane"
+ },
+ {
+  "q": "The three components of urban growth are natural increase, net migration and:",
+  "a": "Reclassification of places",
+  "o": [
+   "Mechanisation of farms",
+   "Industrialisation of towns",
+   "Reclassification of places",
+   "None of these"
+  ],
+  "ans": "Reclassification of places"
+ },
+ {
+  "q": "In the hierarchy of controls for workplace hazards, the least effective measure is:",
+  "a": "Personal protective equipment",
+  "o": [
+   "Elimination of the hazard",
+   "Substitution of a safer material",
+   "Engineering controls at the source",
+   "Personal protective equipment"
+  ],
+  "ans": "Personal protective equipment"
+ },
+ {
+  "q": "Which constitutional principles are expressly envisaged in the Objectives Resolution?",
+  "a": "Democracy, freedom, equality, tolerance and social justice",
+  "o": [
+   "Military supremacy, censorship, emergency rule and one-party government",
+   "Monarchy, conquest, hereditary rule and a privileged nobility",
+   "Imperial rule, racial segregation, forced labour and press control",
+   "Democracy, freedom, equality, tolerance and social justice"
+  ],
+  "ans": "Democracy, freedom, equality, tolerance and social justice"
+ },
+ {
+  "q": "In a CRD a lost observation:",
+  "a": "Needs no estimation; the analysis uses unequal replication",
+  "o": [
+   "Must be estimated by the Yates formula before any analysis",
+   "Needs no estimation; the analysis uses unequal replication",
+   "Makes the analysis of variance impossible for that trial",
+   "None of these"
+  ],
+  "ans": "Needs no estimation; the analysis uses unequal replication"
+ },
+ {
+  "q": "Mauss described the gift as a “total social phenomenon” because it is:",
+  "a": "At once economic, legal, moral and religious",
+  "o": [
+   "At once economic, legal, moral and religious",
+   "Found only in small societies without any market",
+   "Only economic, like a sale with delayed payment",
+   "None of these"
+  ],
+  "ans": "At once economic, legal, moral and religious"
+ },
+ {
+  "q": "Under section 223 of the Companies Act 2017, financial statements must be laid before the annual general meeting within:",
+  "a": "One hundred and twenty days of the close of the financial year",
+  "o": [
+   "One hundred and twenty days of the close of the financial year",
+   "Sixty days of the close of the financial year of the company",
+   "One year of the date on which the auditors sign their report",
+   "None of these"
+  ],
+  "ans": "One hundred and twenty days of the close of the financial year"
+ },
+ {
+  "q": "The ML inequality gives ∣∫C f dz∣ ≤",
+  "a": "ML, where ∣f∣ ≤ M on C and L is the length of C",
+  "o": [
+   "ML, where ∣f∣ ≤ M on C and L is the length of C",
+   "M/L, where ∣f∣ ≤ M on C and L is the length of C",
+   "M + L, where ∣f∣ ≥ M on C and L is the length of C",
+   "None of these"
+  ],
+  "ans": "ML, where ∣f∣ ≤ M on C and L is the length of C"
+ },
+ {
+  "q": "Most soils of the Indus plain are:",
+  "a": "Transported alluvial soils, alkaline and low in organic matter",
+  "o": [
+   "Transported alluvial soils, alkaline and low in organic matter",
+   "Residual laterites, acid and rich in iron oxides",
+   "Acid podzols, grey and leached under conifer forests",
+   "None of these"
+  ],
+  "ans": "Transported alluvial soils, alkaline and low in organic matter"
+ },
+ {
+  "q": "The Paris Agreement of 2015 aims to hold global warming:",
+  "a": "Well below 2 degrees C, with efforts toward 1.5 degrees C",
+  "o": [
+   "Below 3 degrees C, with efforts toward 2.5 degrees C",
+   "Below 1 degree C, with no target for any later date",
+   "Well below 2 degrees C, with efforts toward 1.5 degrees C",
+   "None of these"
+  ],
+  "ans": "Well below 2 degrees C, with efforts toward 1.5 degrees C"
+ },
+ {
+  "q": "Cross-site scripting is prevented mainly by:",
+  "a": "Escape of output and a Content Security Policy",
+  "o": [
+   "Removal of CSS files from the pages of a site",
+   "Larger servers and a faster database engine",
+   "Escape of output and a Content Security Policy",
+   "None of these"
+  ],
+  "ans": "Escape of output and a Content Security Policy"
+ },
+ {
+  "q": "Which statement best describes the caliph in Sunni theory?",
+  "a": "A successor to the Prophet (PBUH) in leadership, bound by the law",
+  "o": [
+   "An infallible priest who can add new rules to the religion",
+   "A king who stands above the law and the scholars",
+   "A successor to the Prophet (PBUH) in leadership, bound by the law",
+   "None of these"
+  ],
+  "ans": "A successor to the Prophet (PBUH) in leadership, bound by the law"
+ },
+ {
+  "q": "A LEFT OUTER JOIN of departments with employees returns:",
+  "a": "All departments, with NULLs where there are no employees",
+  "o": [
+   "All employees, with NULLs where there is no department",
+   "All departments, with NULLs where there are no employees",
+   "Only the departments that have at least one employee",
+   "None of these"
+  ],
+  "ans": "All departments, with NULLs where there are no employees"
+ },
+ {
+  "q": "Register allocation is commonly modelled as:",
+  "a": "Graph colouring of an interference graph",
+  "o": [
+   "Hashing of the names in a symbol table",
+   "Graph colouring of an interference graph",
+   "Topological sorting of the basic blocks",
+   "None of these"
+  ],
+  "ans": "Graph colouring of an interference graph"
+ },
+ {
+  "q": "Under the Treaty of Ramla (1192), Jerusalem:",
+  "a": "Stayed under Muslim rule with access for Christian pilgrims",
+  "o": [
+   "Was divided into a Muslim half and a Frankish half",
+   "Passed to the Franks in return for Acre and Jaffa",
+   "Stayed under Muslim rule with access for Christian pilgrims",
+   "None of these"
+  ],
+  "ans": "Stayed under Muslim rule with access for Christian pilgrims"
+ },
+ {
+  "q": "The conditions of equilibrium of a rigid body under forces in space are:",
+  "a": "R = 0 and G = 0 (six scalar equations)",
+  "o": [
+   "R = 0 but G ≠ 0 (three scalar equations)",
+   "R = 0 and G = 0 (six scalar equations)",
+   "G = 0 but R ≠ 0 (three scalar equations)",
+   "None of these"
+  ],
+  "ans": "R = 0 and G = 0 (six scalar equations)"
+ },
+ {
+  "q": "The Green Revolution in Pakistan in the 1960s rested mainly on:",
+  "a": "High-yield varieties, fertilisers and tube-well irrigation",
+  "o": [
+   "High-yield varieties, fertilisers and tube-well irrigation",
+   "Shifting cultivation on newly cleared forest land",
+   "Ranching on large estates in the dry uplands",
+   "None of these"
+  ],
+  "ans": "High-yield varieties, fertilisers and tube-well irrigation"
+ },
+ {
+  "q": "Multistep methods such as Adams–Bashforth need:",
+  "a": "Initial values from a one-step method such as RK4",
+  "o": [
+   "Values of the derivatives of f up to order four",
+   "No values other than the single initial condition",
+   "Initial values from a one-step method such as RK4",
+   "None of these"
+  ],
+  "ans": "Initial values from a one-step method such as RK4"
+ },
+ {
+  "q": "Hume traced belief in the continued existence of bodies to the:",
+  "a": "Imagination, struck by constancy and coherence",
+  "o": [
+   "Senses, which perceive bodies all the time",
+   "Imagination, struck by constancy and coherence",
+   "Divine guarantee that God does not deceive",
+   "Reason, by a demonstrative argument"
+  ],
+  "ans": "Imagination, struck by constancy and coherence"
+ },
+ {
+  "q": "At a point of jump discontinuity, the Fourier series of a function that satisfies the Dirichlet conditions converges to:",
+  "a": "The average of the left and right limits",
+  "o": [
+   "The average of the left and right limits",
+   "The left limit of the function there",
+   "The larger of the two one-sided limits",
+   "None of these"
+  ],
+  "ans": "The average of the left and right limits"
+ },
+ {
+  "q": "The idiom \"to face the music\" means:",
+  "a": "To accept the unpleasant consequences of one's actions",
+  "o": [
+   "To attend a concert given by one's friends",
+   "To enjoy oneself without a thought for others",
+   "To avoid punishment by blaming someone else",
+   "To accept the unpleasant consequences of one's actions"
+  ],
+  "ans": "To accept the unpleasant consequences of one's actions"
+ },
+ {
+  "q": "\"Birds of a feather flock together\" means:",
+  "a": "People of similar character keep company with each other",
+  "o": [
+   "Unity among people gives them more strength",
+   "People who live together always quarrel",
+   "People of similar character keep company with each other",
+   "People of opposite nature attract each other"
+  ],
+  "ans": "People of similar character keep company with each other"
+ },
+ {
+  "q": "The idiom \"burn the midnight oil\" means:",
+  "a": "Work or study late into the night",
+  "o": [
+   "Go to bed early to save fuel",
+   "Spend money on useless things",
+   "Work or study late into the night",
+   "Start a quarrel late at night"
+  ],
+  "ans": "Work or study late into the night"
+ },
+ {
+  "q": "Parseval identity for the Fourier series of f on (−π, π) reads:",
+  "a": "(1/π)∫f² dx = a₀²/2 + Σ(aₙ² + bₙ²)",
+  "o": [
+   "(1/π)∫f dx = a₀ + Σ(aₙ + bₙ)",
+   "∫f² dx = π(a₀ − Σ aₙbₙ)",
+   "(1/π)∫f² dx = a₀²/2 + Σ(aₙ² + bₙ²)",
+   "None of these"
+  ],
+  "ans": "(1/π)∫f² dx = a₀²/2 + Σ(aₙ² + bₙ²)"
+ },
+ {
+  "q": "\"A bird in the hand is worth two in the bush\" means:",
+  "a": "Something certain is better than more that is uncertain",
+  "o": [
+   "Two small gains are better than a single large gain",
+   "A hunter should never leave a bird in the bush",
+   "It is wise to wait until a better chance comes",
+   "Something certain is better than more that is uncertain"
+  ],
+  "ans": "Something certain is better than more that is uncertain"
+ },
+ {
+  "q": "The distance from (x₁, y₁, z₁) to the plane ax + by + cz + d = 0 is:",
+  "a": "∣ax₁ + by₁ + cz₁ + d∣/√(a² + b² + c²)",
+  "o": [
+   "∣ax₁ + by₁ + cz₁ + d∣/√(a² + b² + c²)",
+   "(ax₁ + by₁ + cz₁ + d)²/(a² + b² + c²)",
+   "∣ax₁ + by₁ + cz₁∣/√(a + b + c)",
+   "None of these"
+  ],
+  "ans": "∣ax₁ + by₁ + cz₁ + d∣/√(a² + b² + c²)"
+ },
+ {
+  "q": "Newton proved the law of equal areas for central forces in:",
+  "a": "Book I, Prop. I of the Principia",
+  "o": [
+   "Law III of the Axioms of Motion",
+   "Book II, Part I of the Opticks",
+   "Book I, Prop. I of the Principia",
+   "None of these"
+  ],
+  "ans": "Book I, Prop. I of the Principia"
+ },
+ {
+  "q": "Free cash flow equals operating cash flow minus investment in:",
+  "a": "Fixed assets and working capital",
+  "o": [
+   "Dividends and share buybacks",
+   "Fixed assets and working capital",
+   "Interest and loan repayments",
+   "None of these"
+  ],
+  "ans": "Fixed assets and working capital"
+ },
+ {
+  "q": "Under the Trade Marks Ordinance 2001, a trade mark is a mark capable of graphic representation that can:",
+  "a": "Distinguish the goods or services of one undertaking from others",
+  "o": [
+   "Prove that the goods of one undertaking are of a fixed quality",
+   "Fix the price at which the goods or services may be sold",
+   "Distinguish the goods or services of one undertaking from others",
+   "None of these"
+  ],
+  "ans": "Distinguish the goods or services of one undertaking from others"
+ },
+ {
+  "q": "Which Islamic term and meaning pair is correctly matched?",
+  "a": "Iqamah — Call immediately before congregational prayer",
+  "o": [
+   "Ghusl — Words of gratitude said after a meal",
+   "Iqamah — Call immediately before congregational prayer",
+   "Salah — Washing of hands and face before prayer",
+   "Adl — Fasting from dawn until sunset"
+  ],
+  "ans": "Iqamah — Call immediately before congregational prayer"
+ },
+ {
+  "q": "A function that satisfies the Dirichlet conditions on (−π, π) must be:",
+  "a": "Bounded with finitely many maxima, minima and discontinuities",
+  "o": [
+   "Differentiable everywhere, with a continuous first derivative",
+   "Continuous everywhere, with equal values at both ends",
+   "Bounded with finitely many maxima, minima and discontinuities",
+   "None of these"
+  ],
+  "ans": "Bounded with finitely many maxima, minima and discontinuities"
+ },
+ {
+  "q": "Uthman (RA) is called Dhu al-Nurayn because he:",
+  "a": "Married two daughters of the Prophet (PBUH)",
+  "o": [
+   "Recited the whole Quran in a single night",
+   "Built two mosques in the city of Madinah",
+   "Married two daughters of the Prophet (PBUH)",
+   "None of these"
+  ],
+  "ans": "Married two daughters of the Prophet (PBUH)"
+ },
+ {
+  "q": "The angle θ between a line with direction (a, b, c) and a plane with normal (l, m, n) satisfies:",
+  "a": "sin θ = ∣al + bm + cn∣/(∣(a, b, c)∣∣(l, m, n)∣)",
+  "o": [
+   "cos θ = ∣al + bm + cn∣/(∣(a, b, c)∣∣(l, m, n)∣)",
+   "sin θ = ∣al + bm + cn∣/(∣(a, b, c)∣∣(l, m, n)∣)",
+   "tan θ = ∣al − bm − cn∣/(∣(a, b, c)∣ + ∣(l, m, n)∣)",
+   "None of these"
+  ],
+  "ans": "sin θ = ∣al + bm + cn∣/(∣(a, b, c)∣∣(l, m, n)∣)"
+ },
+ {
+  "q": "The idiom \"a wet blanket\" means:",
+  "a": "A person who spoils others' enjoyment",
+  "o": [
+   "A guest who gets a cold welcome",
+   "A person who spoils others' enjoyment",
+   "An object that is of no use",
+   "A day on which it rains a lot"
+  ],
+  "ans": "A person who spoils others' enjoyment"
+ },
+ {
+  "q": "The four criteria of statehood in the Montevideo Convention (1933) are population, territory, government and:",
+  "a": "Capacity to enter into relations with other states",
+  "o": [
+   "Membership of the United Nations or a regional body",
+   "Capacity to enter into relations with other states",
+   "A written constitution approved by the people",
+   "None of these"
+  ],
+  "ans": "Capacity to enter into relations with other states"
+ },
+ {
+  "q": "The PCB stores:",
+  "a": "The context of a process: state, registers, PC, memory maps",
+  "o": [
+   "The context of a process: state, registers, PC, memory maps",
+   "The code of a process: its text segment and its libraries only",
+   "The file system: directory entries, inodes and free blocks",
+   "None of these"
+  ],
+  "ans": "The context of a process: state, registers, PC, memory maps"
+ },
+ {
+  "q": "The image of the owl of Minerva that flies at dusk shows that, for Hegel, philosophy:",
+  "a": "Understands an age only when it has matured",
+  "o": [
+   "Changes the world before it understands it",
+   "Predicts the future course of world history",
+   "Rests on revelation rather than on thought",
+   "Understands an age only when it has matured"
+  ],
+  "ans": "Understands an age only when it has matured"
+ },
+ {
+  "q": "In the Theaetetus, which definition of knowledge became the classical analysis?",
+  "a": "True belief with an account",
+  "o": [
+   "True belief with an account",
+   "True belief alone",
+   "Recollection of Forms",
+   "Perception by the senses"
+  ],
+  "ans": "True belief with an account"
+ },
+ {
+  "q": "SQL injection is best prevented by:",
+  "a": "Parameterised (prepared) statements",
+  "o": [
+   "Parameterised (prepared) statements",
+   "Longer passwords for all users",
+   "Encryption of the network link",
+   "None of these"
+  ],
+  "ans": "Parameterised (prepared) statements"
+ },
+ {
+  "q": "The idiom \"to bell the cat\" means:",
+  "a": "To undertake a risky task for the sake of others",
+  "o": [
+   "To announce good news before anyone else does",
+   "To raise a false alarm and frighten everybody",
+   "To tame a wild animal by patient training",
+   "To undertake a risky task for the sake of others"
+  ],
+  "ans": "To undertake a risky task for the sake of others"
+ },
+ {
+  "q": "An ogive is a:",
+  "a": "Cumulative frequency curve",
+  "o": [
+   "Bar chart of the class frequencies",
+   "Pie chart of relative frequencies",
+   "Cumulative frequency curve",
+   "Scatter plot of two variables"
+  ],
+  "ans": "Cumulative frequency curve"
+ },
+ {
+  "q": "The Quran describes the Muslims as an “ummah wasat” (2:143), which means a:",
+  "a": "Middle and balanced nation",
+  "o": [
+   "Large and powerful nation",
+   "Middle and balanced nation",
+   "Nation chosen by its race",
+   "Nation of the Arabs alone"
+  ],
+  "ans": "Middle and balanced nation"
+ },
+ {
+  "q": "The roof of the house of quality shows:",
+  "a": "Correlations among technical requirements",
+  "o": [
+   "Complaints of customers in order of weight",
+   "Prices and ratings of the competitors",
+   "Correlations among technical requirements",
+   "None of these"
+  ],
+  "ans": "Correlations among technical requirements"
+ },
+ {
+  "q": "Which Islamic term and meaning pair is correctly matched?",
+  "a": "Ihsan — Excellence in worship and conduct",
+  "o": [
+   "Haram — Prophethood and its seal",
+   "Ihsan — Excellence in worship and conduct",
+   "Ijma — The call that begins the prayer",
+   "Iqamah — Belief in the life hereafter"
+  ],
+  "ans": "Ihsan — Excellence in worship and conduct"
+ },
+ {
+  "q": "The Council of Islamic Ideology in Pakistan:",
+  "a": "Advises the legislature on whether laws conform to Islam",
+  "o": [
+   "Advises the legislature on whether laws conform to Islam",
+   "Elects the head of state from among leading Muslim scholars",
+   "Decides appeals in all cases of blasphemy and apostasy",
+   "None of these"
+  ],
+  "ans": "Advises the legislature on whether laws conform to Islam"
+ },
+ {
+  "q": "Chernozem soils develop mainly under:",
+  "a": "Grassland in semi-arid continental climates",
+  "o": [
+   "Grassland in semi-arid continental climates",
+   "Tropical rain forest in hot and wet lowlands",
+   "Coniferous forest in cold and humid climates",
+   "None of these"
+  ],
+  "ans": "Grassland in semi-arid continental climates"
+ },
+ {
+  "q": "Stratified sampling means:",
+  "a": "Dividing the population into groups and sampling from each",
+  "o": [
+   "Choosing the people who are nearest to the researcher",
+   "Taking every tenth person from a complete list",
+   "Dividing the population into groups and sampling from each",
+   "Taking only those people who offer to take part"
+  ],
+  "ans": "Dividing the population into groups and sampling from each"
+ },
+ {
+  "q": "In the canonical-form method, the coefficients of u_ξξ and u_ηη vanish because:",
+  "a": "ξ and η are constant along the characteristics",
+  "o": [
+   "ξ and η are constant along the characteristics",
+   "The equation is linear with constant coefficients",
+   "ξ and η are orthogonal everywhere in the plane",
+   "None of these"
+  ],
+  "ans": "ξ and η are constant along the characteristics"
+ },
+ {
+  "q": "Socratic irony means that Socrates:",
+  "a": "Professes ignorance and asks others to teach him",
+  "o": [
+   "Professes ignorance and asks others to teach him",
+   "Mocks the gods in order to please the young",
+   "Speaks in riddles so that few understand him",
+   "Writes dialogues in which he always loses"
+  ],
+  "ans": "Professes ignorance and asks others to teach him"
+ },
+ {
+  "q": "The Cartesian circle refers to the charge that Descartes:",
+  "a": "Proves God by clear ideas and then uses God to guarantee clear ideas",
+  "o": [
+   "Begins with doubt about all things and ends with the same doubt about them all",
+   "Confuses deduction from axioms with induction from a number of observed cases",
+   "Proves God by clear ideas and then uses God to guarantee clear ideas",
+   "Proves the self from the body and then the body from the thinking self"
+  ],
+  "ans": "Proves God by clear ideas and then uses God to guarantee clear ideas"
+ },
+ {
+  "q": "The Cayley–Hamilton theorem states that every square matrix:",
+  "a": "Satisfies its own characteristic equation",
+  "o": [
+   "Satisfies its own characteristic equation",
+   "Has real eigenvalues and eigenvectors",
+   "Is similar to a diagonal matrix",
+   "None of these"
+  ],
+  "ans": "Satisfies its own characteristic equation"
+ },
+ {
+  "q": "The idiom \"a dark horse\" means:",
+  "a": "A little-known competitor who unexpectedly succeeds",
+  "o": [
+   "A wicked person who hides his real character",
+   "A secret enemy who pretends to be a friend",
+   "A little-known competitor who unexpectedly succeeds",
+   "A lazy worker who suddenly leaves his job"
+  ],
+  "ans": "A little-known competitor who unexpectedly succeeds"
+ },
+ {
+  "q": "A census collects data from:",
+  "a": "Every member of the population",
+  "o": [
+   "Adults of the population only",
+   "A random sample of households",
+   "Every member of the population",
+   "Volunteers from the population"
+  ],
+  "ans": "Every member of the population"
+ },
+ {
+  "q": "Primary data is data that is:",
+  "a": "Collected first-hand by the researcher",
+  "o": [
+   "Collected first-hand by the researcher",
+   "Published by another researcher",
+   "Estimated from a past census",
+   "Taken from official yearbooks"
+  ],
+  "ans": "Collected first-hand by the researcher"
+ },
+ {
+  "q": "Frequency means:",
+  "a": "The number of times a value occurs",
+  "o": [
+   "The number of times a value occurs",
+   "The largest value in the data",
+   "The gap between two values",
+   "The average of all values"
+  ],
+  "ans": "The number of times a value occurs"
+ },
+ {
+  "q": "A null hypothesis usually states that there is:",
+  "a": "No effect or no difference",
+  "o": [
+   "A large and positive effect",
+   "No effect or no difference",
+   "A causal link between both",
+   "A trend that rises with time"
+  ],
+  "ans": "No effect or no difference"
+ },
+ {
+  "q": "\"Empty vessels make the most noise\" means:",
+  "a": "Those who know least often talk the most",
+  "o": [
+   "Poor people complain more than rich people do",
+   "Those who stay silent have something to hide",
+   "People who talk a lot are usually generous",
+   "Those who know least often talk the most"
+  ],
+  "ans": "Those who know least often talk the most"
+ },
+ {
+  "q": "In the von Thunen model the ring next to the city is used for:",
+  "a": "Market gardening and dairy",
+  "o": [
+   "Forest for timber and fuel",
+   "Ranching and livestock",
+   "Market gardening and dairy",
+   "None of these"
+  ],
+  "ans": "Market gardening and dairy"
+ },
+ {
+  "q": "The term for the return from land after costs of production and transport in the von Thunen model is:",
+  "a": "Economic (locational) rent",
+  "o": [
+   "Threshold of the market",
+   "Range of the good sold",
+   "Economic (locational) rent",
+   "None of these"
+  ],
+  "ans": "Economic (locational) rent"
+ },
+ {
+  "q": "The method of concomitant variations is the basis of:",
+  "a": "Correlation and statistical method",
+  "o": [
+   "Syllogistic and formal logic",
+   "Phenomenology and description",
+   "Correlation and statistical method",
+   "Dialectic and historical method"
+  ],
+  "ans": "Correlation and statistical method"
+ },
+ {
+  "q": "Which evidence most directly shows the League converting grievances into organisation after 1937?",
+  "a": "Its inquiries into complaints and efforts to recruit wider political support",
+  "o": [
+   "The founding of the MAO College at Aligarh as a centre of modern education",
+   "Its inquiries into complaints and efforts to recruit wider political support",
+   "The transfer of rule from the Company to the Crown in the year 1858",
+   "The appointment of Radcliffe to draw the boundary lines in 1947"
+  ],
+  "ans": "Its inquiries into complaints and efforts to recruit wider political support"
+ },
+ {
+  "q": "For finite-dimensional subspaces U and W, dim(U + W) equals:",
+  "a": "dim U + dim W − dim(U ∩ W)",
+  "o": [
+   "dim U + dim W + dim(U ∩ W)",
+   "dim U · dim W − dim(U ∩ W)",
+   "dim U + dim W − dim(U ∩ W)",
+   "None of these"
+  ],
+  "ans": "dim U + dim W − dim(U ∩ W)"
+ },
+ {
+  "q": "The centre and radius of x² + y² + z² + 2ux + 2vy + 2wz + d = 0 are:",
+  "a": "(−u, −v, −w) and √(u² + v² + w² − d)",
+  "o": [
+   "(u, v, w) and √(u² + v² + w² + d)",
+   "(−2u, −2v, −2w) and √(d − u²)",
+   "(−u, −v, −w) and √(u² + v² + w² − d)",
+   "None of these"
+  ],
+  "ans": "(−u, −v, −w) and √(u² + v² + w² − d)"
+ },
+ {
+  "q": "The Milne–Thomson method constructs f(z) from u by:",
+  "a": "f′(z) = ux(z, 0) − iuy(z, 0)",
+  "o": [
+   "f(z) = ux(z, z) + iuy(0, z)",
+   "f′(z) = uy(0, z) − iux(0, z)",
+   "f′(z) = ux(z, 0) − iuy(z, 0)",
+   "None of these"
+  ],
+  "ans": "f′(z) = ux(z, 0) − iuy(z, 0)"
+ },
+ {
+  "q": "What distinguished the Aligarh educational model from a programme confined to traditional religious study?",
+  "a": "It combined modern subjects and English education with Muslim cultural and religious life",
+  "o": [
+   "It made military training the main subject and left religion to the home",
+   "It combined modern subjects and English education with Muslim cultural and religious life",
+   "It admitted only serving civil servants and the sons of landlords",
+   "It taught all its courses through Persian and left out English"
+  ],
+  "ans": "It combined modern subjects and English education with Muslim cultural and religious life"
+ },
+ {
+  "q": "Which nutrient and deficiency disorder pair is correctly matched?",
+  "a": "Megaloblastic anemia with neurological symptoms — Vitamin B12",
+  "o": [
+   "Scurvy with bleeding gums and slow healing of wounds — Iodine",
+   "Pellagra with dermatitis and diarrhoea — Iron",
+   "Megaloblastic anemia with neurological symptoms — Vitamin B12",
+   "Rickets with soft and bent bones in children — Vitamin A"
+  ],
+  "ans": "Megaloblastic anemia with neurological symptoms — Vitamin B12"
+ },
+ {
+  "q": "How did the Simla Deputation differ from the Muslim League?",
+  "a": "One was a delegation to the viceroy and the other a permanent political organisation",
+  "o": [
+   "One was a delegation to the viceroy and the other a permanent political organisation",
+   "One was a provincial legislature and the other an appellate court of British India",
+   "Both were bodies set up by the viceroy to administer the province of Bengal",
+   "Both were temporary commissions of British members sent out from London"
+  ],
+  "ans": "One was a delegation to the viceroy and the other a permanent political organisation"
+ },
+ {
+  "q": "The idiom \"a blessing in disguise\" means:",
+  "a": "Something good that at first seemed bad",
+  "o": [
+   "A friend who proves false in the end",
+   "A ceremony held for a religious purpose",
+   "Something good that at first seemed bad",
+   "An enemy who hides his real purpose"
+  ],
+  "ans": "Something good that at first seemed bad"
+ },
+ {
+  "q": "In the Hadith of Jibril, the Prophet defined ihsan as:",
+  "a": "Worship of Allah as though one sees Him",
+  "o": [
+   "Worship of Allah as though one sees Him",
+   "Kindness to one's parents in their old age",
+   "Charity to the poor given in secret",
+   "Belief in the angels and the scriptures"
+  ],
+  "ans": "Worship of Allah as though one sees Him"
+ },
+ {
+  "q": "f(x) = 1/x on (0, 1) is:",
+  "a": "Continuous but not uniformly continuous",
+  "o": [
+   "Continuous but not uniformly continuous",
+   "Uniformly continuous and bounded",
+   "Discontinuous at every rational point",
+   "None of these"
+  ],
+  "ans": "Continuous but not uniformly continuous"
+ },
+ {
+  "q": "The peace clause of the Bali Package protects:",
+  "a": "Public stockholding for food security",
+  "o": [
+   "Textile quotas of developing members",
+   "Export subsidies of developed members",
+   "Public stockholding for food security",
+   "Subsidies for deep-sea fishing fleets"
+  ],
+  "ans": "Public stockholding for food security"
+ },
+ {
+  "q": "Section 10 of the Competition Act 2010 prohibits:",
+  "a": "Deceptive marketing practices",
+  "o": [
+   "Mergers above a threshold",
+   "Discounts on retail prices",
+   "Deceptive marketing practices",
+   "None of these"
+  ],
+  "ans": "Deceptive marketing practices"
+ },
+ {
+  "q": "Where was the Ghurid dynasty’s homeland?",
+  "a": "The mountains of present-day Afghanistan",
+  "o": [
+   "The mountains of present-day Afghanistan",
+   "The northern part of the Deccan plateau",
+   "The lower Indus valley near Thatta",
+   "The river delta of eastern Bengal"
+  ],
+  "ans": "The mountains of present-day Afghanistan"
+ },
+ {
+  "q": "Which measures were invalidated in Sindh High Court Bar Association 2009?",
+  "a": "The 3 November 2007 emergency and associated unconstitutional measures",
+  "o": [
+   "The Indian Independence Act and every order made under it",
+   "Every ordinary law that Parliament had passed since 1973",
+   "The Seventeenth Amendment and the Legal Framework Order",
+   "The 3 November 2007 emergency and associated unconstitutional measures"
+  ],
+  "ans": "The 3 November 2007 emergency and associated unconstitutional measures"
+ },
+ {
+  "q": "A Court of Arbitration at The Hague held on 31 August 2026 that the Indus Waters Treaty:",
+  "a": "Remains in force and cannot be held in abeyance",
+  "o": [
+   "May be suspended by India on security grounds",
+   "Remains in force and cannot be held in abeyance",
+   "Has been void since the notice of April 2025",
+   "Must be renegotiated within two years"
+  ],
+  "ans": "Remains in force and cannot be held in abeyance"
+ },
+ {
+  "q": "Which two contributions to science did Aristotle credit to Socrates?",
+  "a": "Inductive arguments and universal definitions",
+  "o": [
+   "The theory of Forms and the doctrine of recollection",
+   "Inductive arguments and universal definitions",
+   "The theory of atoms and the idea of the void",
+   "The syllogism and the list of ten categories"
+  ],
+  "ans": "Inductive arguments and universal definitions"
+ },
+ {
+  "q": "Which of these developments came last?",
+  "a": "The grant of Bengal’s Diwani to the Company",
+  "o": [
+   "The victory of Clive at Plassey over Siraj-ud-Daulah",
+   "The grant of Bengal’s Diwani to the Company",
+   "The victory of Munro at Buxar over three allies",
+   "The defeat of the French at Wandiwash by Coote"
+  ],
+  "ans": "The grant of Bengal’s Diwani to the Company"
+ },
+ {
+  "q": "Which of these correctly describes or locates Tarbela Dam?",
+  "a": "Major Indus dam in Haripur and Swabi area",
+  "o": [
+   "Small island off the coast of Pasni",
+   "High pass on the Dir–Chitral route",
+   "Alpine lake near Naran in Kaghan",
+   "Major Indus dam in Haripur and Swabi area"
+  ],
+  "ans": "Major Indus dam in Haripur and Swabi area"
+ },
+ {
+  "q": "\"His apology was perfunctory.\" The writer suggests that the apology was",
+  "a": "made only as a duty, without real feeling",
+  "o": [
+   "long and full of tears and regret",
+   "made only as a duty, without real feeling",
+   "sent in a letter some weeks later",
+   "accepted with joy by everyone there"
+  ],
+  "ans": "made only as a duty, without real feeling"
+ },
+ {
+  "q": "The mode is the most suitable average for finding the:",
+  "a": "Most common shoe size sold",
+  "o": [
+   "Average salary of the staff",
+   "Middle value of a list",
+   "Spread of the marks in a test",
+   "Most common shoe size sold"
+  ],
+  "ans": "Most common shoe size sold"
+ },
+ {
+  "q": "What is the principal role of the Council of Islamic Ideology?",
+  "a": "Constitutionally assigned advice and recommendations",
+  "o": [
+   "Constitutionally assigned advice and recommendations",
+   "Election and removal of the Prime Minister",
+   "Trial of criminal cases under Hudood laws",
+   "Approval of every grant in the federal budget"
+  ],
+  "ans": "Constitutionally assigned advice and recommendations"
+ },
+ {
+  "q": "Why did Gandhi suspend the non-cooperation campaign after Chauri Chaura?",
+  "a": "Protesters had killed police officers, violating his commitment to nonviolence",
+  "o": [
+   "The Ottoman caliph had regained his full power, so the Khilafat demand was met",
+   "Protesters had killed police officers, violating his commitment to nonviolence",
+   "The British had granted dominion status, so the campaign had reached its aim",
+   "Congress had won every provincial election, so it wished to take office"
+  ],
+  "ans": "Protesters had killed police officers, violating his commitment to nonviolence"
+ },
+ {
+  "q": "Which right was introduced through Article 25A?",
+  "a": "Free and compulsory education for children aged five to sixteen",
+  "o": [
+   "Employment in public service for every graduate of a university",
+   "Free medical treatment for all citizens above the age of sixty",
+   "Automatic membership of a local council for every teacher",
+   "Free and compulsory education for children aged five to sixteen"
+  ],
+  "ans": "Free and compulsory education for children aged five to sixteen"
+ },
+ {
+  "q": "What was the main distinction between the NWFP and Sylhet referendums?",
+  "a": "One concerned a province’s dominion choice and the other a district’s future in Assam or East Bengal",
+  "o": [
+   "One concerned two districts of Punjab and the other the future of the whole province of Bengal",
+   "One concerned a province’s dominion choice and the other a district’s future in Assam or East Bengal",
+   "One elected a governor for the province and the other elected a premier for the district",
+   "One was held before the 3 June Plan and the other after the transfer of power"
+  ],
+  "ans": "One concerned a province’s dominion choice and the other a district’s future in Assam or East Bengal"
+ },
+ {
+  "q": "The idiom \"to nip in the bud\" means:",
+  "a": "To stop something at an early stage",
+  "o": [
+   "To encourage the growth of something",
+   "To take credit for another's work",
+   "To stop something at an early stage",
+   "To finish a task just before time"
+  ],
+  "ans": "To stop something at an early stage"
+ },
+ {
+  "q": "Some literate prisoners of Badr were offered freedom in return for:",
+  "a": "Teaching ten Muslim children to read and write",
+  "o": [
+   "Building a mosque in the city of Makkah",
+   "Paying one thousand dirhams each in cash",
+   "Teaching ten Muslim children to read and write",
+   "Fighting for the Muslims in the next battle"
+  ],
+  "ans": "Teaching ten Muslim children to read and write"
+ },
+ {
+  "q": "Which of these correctly describes or locates Sri Lanka?",
+  "a": "South of India across Palk Strait",
+  "o": [
+   "East of Africa across the Mozambique Channel",
+   "West of Italy across the Tyrrhenian Sea",
+   "North of Australia across Torres Strait",
+   "South of India across Palk Strait"
+  ],
+  "ans": "South of India across Palk Strait"
+ },
+ {
+  "q": "The UNFCCC principle that all states share the duty to act but rich states must do more is called:",
+  "a": "Common but differentiated responsibilities",
+  "o": [
+   "The precautionary principle in decision making",
+   "Prior informed consent between trading states",
+   "The polluter pays principle in national law",
+   "Common but differentiated responsibilities"
+  ],
+  "ans": "Common but differentiated responsibilities"
+ },
+ {
+  "q": "Relations of Pakistan and Saudi Arabia were strained in 2020 over:",
+  "a": "The Kashmir issue and the OIC",
+  "o": [
+   "The Kashmir issue and the OIC",
+   "The terms of oil supply on credit",
+   "The war in Yemen and troops",
+   "Relations with Iran and Turkey"
+  ],
+  "ans": "The Kashmir issue and the OIC"
+ },
+ {
+  "q": "The current that flows round Antarctica without a barrier is the:",
+  "a": "Antarctic Circumpolar Current",
+  "o": [
+   "Benguela Current of the Atlantic",
+   "Falkland (Malvinas) Current",
+   "Antarctic Circumpolar Current",
+   "None of these"
+  ],
+  "ans": "Antarctic Circumpolar Current"
+ },
+ {
+  "q": "Abu Bakr (RA) chose his successor by:",
+  "a": "Nomination after consultation",
+  "o": [
+   "Nomination after consultation",
+   "Hereditary right of his family",
+   "An open election in Makkah",
+   "None of these"
+  ],
+  "ans": "Nomination after consultation"
+ },
+ {
+  "q": "Pakistan was trusted by both Washington and Tehran in 2026 mainly due to:",
+  "a": "Its neutrality and the military channel of Field Marshal Asim Munir",
+  "o": [
+   "Its free trade agreement with the USA and its role in the Group of Seven",
+   "Its gas pipeline with Iran and the use of Gwadar by both of them",
+   "Its neutrality and the military channel of Field Marshal Asim Munir",
+   "Its membership of NATO and the military bases it gave to the USA"
+  ],
+  "ans": "Its neutrality and the military channel of Field Marshal Asim Munir"
+ },
+ {
+  "q": "Regula falsi differs from the secant method in that it:",
+  "a": "Keeps a bracket with a sign change",
+  "o": [
+   "Halves the interval at each step",
+   "Keeps a bracket with a sign change",
+   "Needs the derivative at each step",
+   "None of these"
+  ],
+  "ans": "Keeps a bracket with a sign change"
+ },
+ {
+  "q": "What makes a political ideology different from a single policy preference?",
+  "a": "It links several beliefs into an account of how society should be organised",
+  "o": [
+   "It comes into being only after a state has been founded and has an official party",
+   "It always takes the form of a written constitution approved by the voters",
+   "It has to be shared by every citizen before it can influence a government",
+   "It links several beliefs into an account of how society should be organised"
+  ],
+  "ans": "It links several beliefs into an account of how society should be organised"
+ },
+ {
+  "q": "Well-posed problems for elliptic equations such as Laplace equation require:",
+  "a": "Boundary conditions round a closed region",
+  "o": [
+   "Initial conditions at a single instant of time only",
+   "Boundary conditions round a closed region",
+   "Boundary conditions on one side of an open region",
+   "None of these"
+  ],
+  "ans": "Boundary conditions round a closed region"
+ },
+ {
+  "q": "“The hospital has a skeleton staff on Eid.” This means that on Eid the hospital has",
+  "a": "only the few workers it cannot do without",
+  "o": [
+   "only the doctors who treat broken bones",
+   "more workers than it has on other days",
+   "only the few workers it cannot do without",
+   "no workers at all, so it stays closed"
+  ],
+  "ans": "only the few workers it cannot do without"
+ },
+ {
+  "q": "In a multilevel feedback queue, starvation of long jobs is prevented by:",
+  "a": "Periodic priority boost or aging",
+  "o": [
+   "Smaller quanta in the top queue",
+   "First-come service in every queue",
+   "Periodic priority boost or aging",
+   "None of these"
+  ],
+  "ans": "Periodic priority boost or aging"
+ },
+ {
+  "q": "A semicolon is used mainly to join:",
+  "a": "Two closely related independent clauses",
+  "o": [
+   "The separate words in a list of two",
+   "A subject and the verb that follows it",
+   "A question and the answer given to it",
+   "Two closely related independent clauses"
+  ],
+  "ans": "Two closely related independent clauses"
+ },
+ {
+  "q": "Which of these correctly describes or locates Lake Superior?",
+  "a": "Largest freshwater lake by surface area",
+  "o": [
+   "Salt lake in the heart of Central Asia",
+   "Largest lake in Africa by surface area",
+   "Largest freshwater lake by surface area",
+   "Lake on the border of Rwanda and DR Congo"
+  ],
+  "ans": "Largest freshwater lake by surface area"
+ },
+ {
+  "q": "An outlier is a value that:",
+  "a": "Lies far from the other values",
+  "o": [
+   "Occurs most often in the data",
+   "Stands in the middle of the data",
+   "Lies far from the other values",
+   "Equals the mean of the values"
+  ],
+  "ans": "Lies far from the other values"
+ },
+ {
+  "q": "In the producer-consumer solution, the producer must call wait(empty) before wait(mutex) because otherwise:",
+  "a": "A deadlock may occur when the buffer is full",
+  "o": [
+   "The buffer would overflow as soon as it is full",
+   "A deadlock may occur when the buffer is full",
+   "The consumer would read the same item more than once",
+   "None of these"
+  ],
+  "ans": "A deadlock may occur when the buffer is full"
+ },
+ {
+  "q": "Which human organ or structure and function pair is correctly matched?",
+  "a": "Skin — Protecting the body from the external environment",
+  "o": [
+   "Skin — Protecting the body from the external environment",
+   "Retina — Producing antibodies for the defence of the body",
+   "Cerebellum — Transporting oxygen from the lungs to cells",
+   "Large intestine — Exchanging gases between air and blood"
+  ],
+  "ans": "Skin — Protecting the body from the external environment"
+ },
+ {
+  "q": "Locke defines knowledge as the perception of:",
+  "a": "The agreement or disagreement of two ideas",
+  "o": [
+   "The agreement or disagreement of two ideas",
+   "The Forms that lie behind things",
+   "Clear and distinct innate ideas",
+   "Impressions copied by the mind"
+  ],
+  "ans": "The agreement or disagreement of two ideas"
+ },
+ {
+  "q": "The leading causes of death in the world in the WHO estimates for 2019 are:",
+  "a": "Ischaemic heart disease, stroke and chronic obstructive pulmonary disease",
+  "o": [
+   "Ischaemic heart disease, stroke and chronic obstructive pulmonary disease",
+   "Lung cancer, ischaemic heart disease and diabetes mellitus",
+   "HIV/AIDS, tuberculosis and lower respiratory infections",
+   "None of these"
+  ],
+  "ans": "Ischaemic heart disease, stroke and chronic obstructive pulmonary disease"
+ },
+ {
+  "q": "The title al-Siddiq was given to Abu Bakr (RA) for his:",
+  "a": "Instant belief in the Isra",
+  "o": [
+   "Wealth and trade in Makkah",
+   "Courage in the battle of Badr",
+   "Instant belief in the Isra",
+   "None of these"
+  ],
+  "ans": "Instant belief in the Isra"
+ },
+ {
+  "q": "“He was a frugal man, yet his table was never bare for a guest.” The word “yet” shows that the writer sees a contrast between",
+  "a": "careful spending and generosity",
+  "o": [
+   "careful spending and generosity",
+   "hunger and illness",
+   "wealth and poverty",
+   "honesty and pride"
+  ],
+  "ans": "careful spending and generosity"
+ },
+ {
+  "q": "\"Too many cooks spoil the broth\" means:",
+  "a": "Too many people managing a task can ruin it",
+  "o": [
+   "Cooks who hurry are usually careless",
+   "Too many people managing a task can ruin it",
+   "Good broth can be made only at home",
+   "A large meal needs the help of many people"
+  ],
+  "ans": "Too many people managing a task can ruin it"
+ },
+ {
+  "q": "Which of these correctly describes or locates the Chihuahuan Desert?",
+  "a": "Northern Mexico and southwestern USA",
+  "o": [
+   "Northern Mexico and southwestern USA",
+   "Northwestern Peru and southern Ecuador",
+   "Northern Saudi Arabia and Jordan",
+   "Botswana and eastern Namibia"
+  ],
+  "ans": "Northern Mexico and southwestern USA"
+ },
+ {
+  "q": "What extra approval does Article 239(4) require for a bill altering a province’s limits?",
+  "a": "Two-thirds of the total membership of the affected Provincial Assembly",
+  "o": [
+   "A declaration by the Governor and the Chief Minister of the affected province",
+   "A referendum among the registered voters of the affected divisions",
+   "A simple majority of the members present in the affected Provincial Assembly",
+   "Two-thirds of the total membership of the affected Provincial Assembly"
+  ],
+  "ans": "Two-thirds of the total membership of the affected Provincial Assembly"
+ },
+ {
+  "q": "The idea that nuclear deterrence makes total war unlikely but leaves room for limited conflict is called the:",
+  "a": "Stability-instability paradox",
+  "o": [
+   "Security dilemma between rivals",
+   "Balance of terror theory",
+   "Commitment trap theory",
+   "Stability-instability paradox"
+  ],
+  "ans": "Stability-instability paradox"
+ },
+ {
+  "q": "Which human organ or structure and function pair is correctly matched?",
+  "a": "Cerebellum — Coordinating movement and balance",
+  "o": [
+   "Cerebellum — Coordinating movement and balance",
+   "Liver — Carrying oxygen to the tissues",
+   "Retina — Exchanging gases with the air",
+   "Stomach — Secreting insulin into blood"
+  ],
+  "ans": "Cerebellum — Coordinating movement and balance"
+ },
+ {
+  "q": "The idiom \"to get cold feet\" means:",
+  "a": "To become nervous and lose courage",
+  "o": [
+   "To become unfriendly towards someone",
+   "To walk a long way without shoes",
+   "To fall ill after getting wet in rain",
+   "To become nervous and lose courage"
+  ],
+  "ans": "To become nervous and lose courage"
+ },
+ {
+  "q": "Fisher's index is called 'ideal' because it satisfies the:",
+  "a": "Time reversal and factor reversal tests",
+  "o": [
+   "Time reversal and factor reversal tests",
+   "Circular test and the unit test only",
+   "Unit test but not the time reversal test",
+   "Base-shifting test and circular test only"
+  ],
+  "ans": "Time reversal and factor reversal tests"
+ },
+ {
+  "q": "Bargaining in which the parties seek mutual gains by a focus on interests rather than positions is:",
+  "a": "Integrative (interest-based) bargaining",
+  "o": [
+   "Integrative (interest-based) bargaining",
+   "Coercive (threat-based) bargaining",
+   "Distributive (fixed-pie) bargaining",
+   "None of these"
+  ],
+  "ans": "Integrative (interest-based) bargaining"
+ },
+ {
+  "q": "Hazrat Usman (RA) could not take part in the Battle of Badr because he was:",
+  "a": "Nursing his ailing wife Hazrat Ruqayyah (RA)",
+  "o": [
+   "Sent to Makkah as an envoy to the Quraysh",
+   "Nursing his ailing wife Hazrat Ruqayyah (RA)",
+   "Left in charge of the defence of Madinah",
+   "Still in Abyssinia with the other migrants"
+  ],
+  "ans": "Nursing his ailing wife Hazrat Ruqayyah (RA)"
+ },
+ {
+  "q": "Besides China, which countries claim parts of the Spratly Islands?",
+  "a": "Vietnam, the Philippines and Malaysia",
+  "o": [
+   "Vietnam, the Philippines and Malaysia",
+   "Japan, South Korea and Russia",
+   "India, Myanmar and Bangladesh",
+   "Singapore, Cambodia and Thailand"
+  ],
+  "ans": "Vietnam, the Philippines and Malaysia"
+ },
+ {
+  "q": "Which of these correctly describes or locates the Khyber Pass?",
+  "a": "Historic route between Peshawar and Afghanistan",
+  "o": [
+   "Federal capital near the Margalla Hills",
+   "Major dam on the Jhelum near Mirpur",
+   "Historic route between Peshawar and Afghanistan",
+   "Reservoir on the Korang River near Murree"
+  ],
+  "ans": "Historic route between Peshawar and Afghanistan"
+ },
+ {
+  "q": "Which of these correctly describes or locates the Panama Canal?",
+  "a": "Atlantic–Pacific artificial connection in Central America",
+  "o": [
+   "Natural strait between Greenland and Iceland",
+   "Strait between Taiwan and mainland China",
+   "Atlantic–Pacific artificial connection in Central America",
+   "Strait between the Malay Peninsula and Sumatra"
+  ],
+  "ans": "Atlantic–Pacific artificial connection in Central America"
+ },
+ {
+  "q": "What subject did Sir Syed address in Tabyin-ul-Kalam?",
+  "a": "The Bible and points of contact between Christianity and Islam",
+  "o": [
+   "The causes of the revolt of 1857 and the errors of the Company",
+   "The rules of the Permanent Settlement and its effect on Bengal",
+   "The Bible and points of contact between Christianity and Islam",
+   "The ancient buildings and monuments of the city of Delhi"
+  ],
+  "ans": "The Bible and points of contact between Christianity and Islam"
+ },
+ {
+  "q": "The magnitude ∣a × b∣ equals:",
+  "a": "The area of the parallelogram on a and b",
+  "o": [
+   "The area of the parallelogram on a and b",
+   "The projection of a on the direction of b",
+   "The volume of the box on a, b and a + b",
+   "None of these"
+  ],
+  "ans": "The area of the parallelogram on a and b"
+ },
+ {
+  "q": "A force F is conservative if:",
+  "a": "∇ × F = 0 (simply connected region)",
+  "o": [
+   "∇·F = 0 (any region of space)",
+   "∇ × F = 0 (simply connected region)",
+   "F is constant in time (any path)",
+   "None of these"
+  ],
+  "ans": "∇ × F = 0 (simply connected region)"
+ },
+ {
+  "q": "An example of discrete data is the:",
+  "a": "Number of children in a family",
+  "o": [
+   "Number of children in a family",
+   "Height of a person in metres",
+   "Temperature of a room at noon",
+   "Time taken to run a race"
+  ],
+  "ans": "Number of children in a family"
+ },
+ {
+  "q": "The Eid truce of 19 March 2026 between Pakistan and Afghanistan came at the request of:",
+  "a": "Qatar, Saudi Arabia and Turkey",
+  "o": [
+   "Qatar, Saudi Arabia and Turkey",
+   "Russia, China and Iran",
+   "The UN, the OIC and the EU",
+   "The USA, China and Japan"
+  ],
+  "ans": "Qatar, Saudi Arabia and Turkey"
+ },
+ {
+  "q": "The OIC was founded at the Rabat summit of September 1969 after the:",
+  "a": "Arson attack on Al-Aqsa Mosque",
+  "o": [
+   "Signing of the Camp David Accords",
+   "Arson attack on Al-Aqsa Mosque",
+   "Islamic revolution in Iran",
+   "Outbreak of the Six-Day War"
+  ],
+  "ans": "Arson attack on Al-Aqsa Mosque"
+ },
+ {
+  "q": "What did Hakim Khan establish about Article 2A?",
+  "a": "It could not be used to annul another constitutional provision as a superior text",
+  "o": [
+   "It gave the courts power to strike down any article of the Constitution",
+   "It made every constitutional case fall outside the power of the courts",
+   "It could not be used to annul another constitutional provision as a superior text",
+   "It repealed Article 45 on the President's power of pardon by itself"
+  ],
+  "ans": "It could not be used to annul another constitutional provision as a superior text"
+ },
+ {
+  "q": "The value of a local static variable:",
+  "a": "Persists between calls of the function",
+  "o": [
+   "Persists between calls of the function",
+   "Is reset at each call of the function",
+   "Is visible in every file of the program",
+   "None of these"
+  ],
+  "ans": "Persists between calls of the function"
+ },
+ {
+  "q": "What distinction is important in State v Zia ur Rahman?",
+  "a": "The Constitution and an asserted higher status for the Objectives Resolution",
+  "o": [
+   "The Constitution and an asserted higher status for the Objectives Resolution",
+   "The Federal Shariat Court and the Supreme Court as courts of appeal",
+   "The Federal and the Concurrent Legislative Lists in the Fourth Schedule",
+   "The powers of the President and of the Prime Minister over dissolution"
+  ],
+  "ans": "The Constitution and an asserted higher status for the Objectives Resolution"
+ },
+ {
+  "q": "A population pyramid with a wide base that narrows rapidly upward shows:",
+  "a": "High birth rate and a young population",
+  "o": [
+   "Low birth rate and long life expectancy",
+   "High birth rate and a young population",
+   "Equal birth and death rates for decades",
+   "None of these"
+  ],
+  "ans": "High birth rate and a young population"
+ },
+ {
+  "q": "Why should Mahmood Khan Achakzai be read carefully on amendment review?",
+  "a": "The opinions differed on enforceable limits despite discussion of constitutional features",
+  "o": [
+   "The opinions differed on enforceable limits despite discussion of constitutional features",
+   "The court unanimously adopted the Indian basic structure doctrine in full",
+   "The court held that Parliament has no power to amend the Constitution",
+   "The case concerned a private contract and not the Eighth Amendment"
+  ],
+  "ans": "The opinions differed on enforceable limits despite discussion of constitutional features"
+ },
+ {
+  "q": "The CAP theorem says a distributed store under network partition must choose between:",
+  "a": "Consistency and availability",
+  "o": [
+   "Security and low cost",
+   "Indexes and views",
+   "Consistency and availability",
+   "None of these"
+  ],
+  "ans": "Consistency and availability"
+ },
+ {
+  "q": "Which of these correctly describes or locates Lake Victoria?",
+  "a": "Largest African lake by area",
+  "o": [
+   "Longest African lake, in the Rift Valley",
+   "Salt lake in northern Kenya",
+   "Largest African lake by area",
+   "Shrinking lake on the edge of the Sahara"
+  ],
+  "ans": "Largest African lake by area"
+ },
+ {
+  "q": "The title \"Saifullah\" (Sword of Allah) belongs to:",
+  "a": "Hazrat Khalid bin Walid (RA)",
+  "o": [
+   "Hazrat Hamza bin Abdul Muttalib (RA)",
+   "Hazrat Ali bin Abi Talib (RA)",
+   "Hazrat Khalid bin Walid (RA)",
+   "Hazrat Saad bin Abi Waqqas (RA)"
+  ],
+  "ans": "Hazrat Khalid bin Walid (RA)"
+ },
+ {
+  "q": "Why did Ibrahim Lodhi face opposition from Afghan nobles?",
+  "a": "His centralising policies challenged their autonomy",
+  "o": [
+   "He gave the throne back to the Sayyid dynasty",
+   "He had joined Babur in an attack on Delhi",
+   "He shared his kingdom equally with them",
+   "His centralising policies challenged their autonomy"
+  ],
+  "ans": "His centralising policies challenged their autonomy"
+ },
+ {
+  "q": "Which of these correctly describes or locates the Red Sea?",
+  "a": "Between Africa and Arabian Peninsula",
+  "o": [
+   "Between Iran and the Arabian Peninsula",
+   "Between Africa and Arabian Peninsula",
+   "Between Italy and the Balkan Peninsula",
+   "Between Türkiye and the Crimean Peninsula"
+  ],
+  "ans": "Between Africa and Arabian Peninsula"
+ },
+ {
+  "q": "The problem of induction arises because the uniformity of nature:",
+  "a": "Cannot be proved without circularity",
+  "o": [
+   "Is an innate idea of the mind",
+   "Is a mere relation of ideas",
+   "Cannot be proved without circularity",
+   "Is a self-contradictory claim"
+  ],
+  "ans": "Cannot be proved without circularity"
+ },
+ {
+  "q": "The Umayyad dynasty of Spain was founded in 756 CE by:",
+  "a": "Abdur Rahman I (ad-Dakhil)",
+  "o": [
+   "Abdur Rahman III (an-Nasir)",
+   "Tariq bin Ziyad (the Berber)",
+   "Musa bin Nusair (governor)",
+   "Abdur Rahman I (ad-Dakhil)"
+  ],
+  "ans": "Abdur Rahman I (ad-Dakhil)"
+ },
+ {
+  "q": "What does “photosynthesis” mean?",
+  "a": "Conversion of light energy into chemical energy by organisms",
+  "o": [
+   "Release of energy from food by living cells",
+   "Loss of water vapour from the leaves of plants",
+   "Movement of water through a partly permeable membrane",
+   "Conversion of light energy into chemical energy by organisms"
+  ],
+  "ans": "Conversion of light energy into chemical energy by organisms"
+ },
+ {
+  "q": "The centre of gravity coincides with the centre of mass when:",
+  "a": "The gravitational field is uniform",
+  "o": [
+   "The body is a thin plane lamina",
+   "The body has an axis of symmetry",
+   "The gravitational field is uniform",
+   "None of these"
+  ],
+  "ans": "The gravitational field is uniform"
+ },
+ {
+  "q": "What does cohabitation describe in France?",
+  "a": "A President and parliamentary majority from opposing political camps",
+  "o": [
+   "Two Presidents elected for the same office at the same time",
+   "A President and parliamentary majority from opposing political camps",
+   "A constitutional court that takes the place of the government",
+   "A merger of the two chambers into a single legislature"
+  ],
+  "ans": "A President and parliamentary majority from opposing political camps"
+ },
+ {
+  "q": "The provinces of Pakistan most hit by terrorism in 2025 were:",
+  "a": "Khyber Pakhtunkhwa and Balochistan",
+  "o": [
+   "Khyber Pakhtunkhwa and Balochistan",
+   "Punjab and Khyber Pakhtunkhwa",
+   "Sindh and southern Punjab",
+   "Gilgit-Baltistan and Sindh"
+  ],
+  "ans": "Khyber Pakhtunkhwa and Balochistan"
+ },
+ {
+  "q": "If the higher-order bit planes of an image are set to zero, the result:",
+  "a": "Compresses the histogram into the dark end",
+  "o": [
+   "Spreads the histogram over the full range",
+   "Leaves the histogram of the image unchanged",
+   "Compresses the histogram into the dark end",
+   "None of these"
+  ],
+  "ans": "Compresses the histogram into the dark end"
+ },
+ {
+  "q": "Which geographical feature and location pair is correctly matched?",
+  "a": "Great Barrier Reef — Queensland coast",
+  "o": [
+   "Iguazu Falls — Tanzania and Kenya",
+   "Great Barrier Reef — Queensland coast",
+   "Dead Sea — Coast of East Africa",
+   "Aconcagua — Western Russia"
+  ],
+  "ans": "Great Barrier Reef — Queensland coast"
+ },
+ {
+  "q": "Two rules of the SAARC Charter that limit its work are:",
+  "a": "Decisions by unanimity and no bilateral or contentious issues",
+  "o": [
+   "Decisions by majority vote and a veto power for the largest member",
+   "Open membership for all Asian states and secret ballots",
+   "Weighted votes by population and annual change of seat",
+   "Decisions by unanimity and no bilateral or contentious issues"
+  ],
+  "ans": "Decisions by unanimity and no bilateral or contentious issues"
+ },
+ {
+  "q": "What was a principal purpose of the Legal Framework Order 1970?",
+  "a": "To arrange elections and constitution-making under prescribed conditions",
+  "o": [
+   "To set up the Federal Constitutional Court at Islamabad",
+   "To restore the President's power to dissolve the Assembly",
+   "To divide the country into two separate federations",
+   "To arrange elections and constitution-making under prescribed conditions"
+  ],
+  "ans": "To arrange elections and constitution-making under prescribed conditions"
+ },
+ {
+  "q": "“The vaccine is no silver bullet, but it has cut deaths by half.” The writer thinks that the vaccine",
+  "a": "helps a great deal but does not solve everything",
+  "o": [
+   "is made of a metal that kills the germs",
+   "should not be given to healthy people",
+   "is useless against the disease in most people",
+   "helps a great deal but does not solve everything"
+  ],
+  "ans": "helps a great deal but does not solve everything"
+ },
+ {
+  "q": "Which scientific quantity and SI unit pair is correctly matched?",
+  "a": "Electrical resistance — Ohm",
+  "o": [
+   "Magnetic flux density — Pascal",
+   "Electrical resistance — Ohm",
+   "Electrical capacitance — Henry",
+   "Frequency of a wave — Joule"
+  ],
+  "ans": "Electrical resistance — Ohm"
+ },
+ {
+  "q": "A scatter plot shows:",
+  "a": "The relationship between two variables",
+  "o": [
+   "The share of each part in a whole",
+   "The relationship between two variables",
+   "The running total of frequencies",
+   "The most common value of a variable"
+  ],
+  "ans": "The relationship between two variables"
+ },
+ {
+  "q": "What is meant by “El Niño”?",
+  "a": "Unusual warming of central and eastern equatorial Pacific",
+  "o": [
+   "Unusual cooling of the central and eastern equatorial Pacific",
+   "Seasonal reversal of winds over the Indian Ocean",
+   "Warm and dry wind down the eastern side of the Rockies",
+   "Unusual warming of central and eastern equatorial Pacific"
+  ],
+  "ans": "Unusual warming of central and eastern equatorial Pacific"
+ },
+ {
+  "q": "\"Every cloud has a silver lining\" means:",
+  "a": "There is some good in every bad situation",
+  "o": [
+   "Clouds always bring rain to dry fields",
+   "Bad weather never lasts for very long",
+   "There is some good in every bad situation",
+   "Rich people also have their own troubles"
+  ],
+  "ans": "There is some good in every bad situation"
+ },
+ {
+  "q": "The Charter of Madinah (Misaq-e-Madinah) is regarded as:",
+  "a": "The first written constitution of a state",
+  "o": [
+   "The peace treaty with the Quraysh of Makkah",
+   "The last sermon of the Holy Prophet (PBUH)",
+   "The first written constitution of a state",
+   "A trade agreement with the tribes of Syria"
+  ],
+  "ans": "The first written constitution of a state"
+ },
+ {
+  "q": "Which trio formed the Cabinet Mission?",
+  "a": "Pethick-Lawrence, Stafford Cripps and A.V. Alexander",
+  "o": [
+   "Pethick-Lawrence, Stafford Cripps and A.V. Alexander",
+   "Clement Attlee, Winston Churchill and Ernest Bevin",
+   "Lord Wavell, Lord Mountbatten and Cyril Radcliffe",
+   "John Morley, Lord Minto and Edwin Montagu"
+  ],
+  "ans": "Pethick-Lawrence, Stafford Cripps and A.V. Alexander"
+ },
+ {
+  "q": "In a normal distribution, about 99.7% of values lie within:",
+  "a": "3 standard deviations of the mean",
+  "o": [
+   "1 standard deviation of the mean",
+   "2 standard deviations of the mean",
+   "3 standard deviations of the mean",
+   "5 standard deviations of the median"
+  ],
+  "ans": "3 standard deviations of the mean"
+ },
+ {
+  "q": "A regression line is used to:",
+  "a": "Predict one variable from another",
+  "o": [
+   "Predict one variable from another",
+   "Show the parts that make a whole",
+   "Draw a pie chart of the data",
+   "Find the most common value"
+  ],
+  "ans": "Predict one variable from another"
+ },
+ {
+  "q": "\"Make hay while the sun shines\" means:",
+  "a": "Use an opportunity while it lasts",
+  "o": [
+   "Rest when the weather is too hot",
+   "Save money for the days to come",
+   "Use an opportunity while it lasts",
+   "Work only in the hours of daylight"
+  ],
+  "ans": "Use an opportunity while it lasts"
+ },
+ {
+  "q": "The hadith “Islam is built on five” is reported in:",
+  "a": "Sahih al-Bukhari and Sahih Muslim",
+  "o": [
+   "Sunan Abu Dawud and Sunan Ibn Majah only",
+   "Sahih al-Bukhari and Sahih Muslim",
+   "Musnad Ahmad and Sunan al-Darimi only",
+   "Muwatta of Imam Malik and no other book"
+  ],
+  "ans": "Sahih al-Bukhari and Sahih Muslim"
+ },
+ {
+  "q": "The idiom \"Hobson's choice\" means:",
+  "a": "A situation with no real alternative",
+  "o": [
+   "A situation with no real alternative",
+   "A wide range of good options",
+   "A choice made in great haste",
+   "A wise and careful decision"
+  ],
+  "ans": "A situation with no real alternative"
+ },
+ {
+  "q": "\"Barking dogs seldom bite\" means:",
+  "a": "Those who threaten loudly rarely act",
+  "o": [
+   "Those who make noise frighten their enemies",
+   "Those who threaten loudly rarely act",
+   "Those who are quiet are always harmless",
+   "Those who are trained well seldom fail"
+  ],
+  "ans": "Those who threaten loudly rarely act"
+ },
+ {
+  "q": "What does \"Coup d’état\" mean?",
+  "a": "A sudden seizure of government power",
+  "o": [
+   "A sudden seizure of government power",
+   "A plan to settle a dispute by talks",
+   "A formal visit by a head of state",
+   "A complete freedom to act as one likes"
+  ],
+  "ans": "A sudden seizure of government power"
+ },
+ {
+  "q": "Which of these correctly describes or locates the Sulu Sea?",
+  "a": "Between Palawan and Mindanao",
+  "o": [
+   "Between Java and Borneo",
+   "Between Cuba and Jamaica",
+   "Between Palawan and Mindanao",
+   "Between Yemen and Somalia"
+  ],
+  "ans": "Between Palawan and Mindanao"
+ },
+ {
+  "q": "Which countries dispute the Falkland Islands?",
+  "a": "United Kingdom and Argentina",
+  "o": [
+   "Spain and Morocco",
+   "Chile and Peru",
+   "United Kingdom and Argentina",
+   "France and Brazil"
+  ],
+  "ans": "United Kingdom and Argentina"
+ },
+ {
+  "q": "Which of these is a difference between shura and Western democracy?",
+  "a": "Shura cannot override the Quran and Sunnah",
+  "o": [
+   "Shura ignores the opinion of the people",
+   "Shura cannot override the Quran and Sunnah",
+   "Shura has no place for accountability",
+   "None of these"
+  ],
+  "ans": "Shura cannot override the Quran and Sunnah"
+ },
+ {
+  "q": "Popper preferred which approach to social reform?",
+  "a": "Piecemeal social engineering",
+  "o": [
+   "Revolution by one class",
+   "Utopian blueprints for society",
+   "Obedience to laws of history",
+   "Piecemeal social engineering"
+  ],
+  "ans": "Piecemeal social engineering"
+ },
+ {
+  "q": "What does vertical distribution under the NFC concern?",
+  "a": "Division between the Federation and provinces",
+  "o": [
+   "Division between the Federation and provinces",
+   "Division among the districts of a province",
+   "Division among the four provinces",
+   "Division among the ministries"
+  ],
+  "ans": "Division between the Federation and provinces"
+ },
+ {
+  "q": "In glacial stages of the Pleistocene, sea level fell and rivers near the coast:",
+  "a": "Cut down into their floodplains",
+  "o": [
+   "Cut down into their floodplains",
+   "Deposited thick fill at the mouths",
+   "Stopped all erosion of the beds",
+   "None of these"
+  ],
+  "ans": "Cut down into their floodplains"
+ },
+ {
+  "q": "In CSS Applied Mathematics papers, “modified Euler” follows the convention of:",
+  "a": "Burden and Faires (the Heun predictor–corrector)",
+  "o": [
+   "Most school textbooks (the midpoint method with half the step)",
+   "Burden and Faires (the Heun predictor–corrector)",
+   "Euler himself (one slope at the start of each full step)",
+   "None of these"
+  ],
+  "ans": "Burden and Faires (the Heun predictor–corrector)"
+ },
+ {
+  "q": "How did the 1945–46 elections strengthen Jinnah’s negotiating position?",
+  "a": "League victories in Muslim constituencies supported its claim to speak for Muslim voters",
+  "o": [
+   "The League won every provincial government, so no talks were needed",
+   "League victories in Muslim constituencies supported its claim to speak for Muslim voters",
+   "The voters approved the final boundary line drawn by Radcliffe",
+   "The results ended the separate electorates and gave him a veto in law"
+  ],
+  "ans": "League victories in Muslim constituencies supported its claim to speak for Muslim voters"
+ },
+ {
+  "q": "Why did the Cabinet Mission propose a union with limited powers?",
+  "a": "To preserve common services while giving provinces substantial autonomy",
+  "o": [
+   "To turn every province into a princely state under its own ruler",
+   "To preserve common services while giving provinces substantial autonomy",
+   "To abolish all the provincial legislatures and the central assembly",
+   "To put every subject under one elected governor at New Delhi"
+  ],
+  "ans": "To preserve common services while giving provinces substantial autonomy"
+ },
+ {
+  "q": "The captives of Badr could win freedom if each taught:",
+  "a": "Ten Muslim children to read and write",
+  "o": [
+   "Ten Muslim children to read and write",
+   "Five verses of the Quran to a child",
+   "A useful trade to a Muslim family",
+   "None of these"
+  ],
+  "ans": "Ten Muslim children to read and write"
+ },
+ {
+  "q": "In a district administration, a supervisor asks for a report that omits a material adverse finding. What is the most appropriate initial response?",
+  "a": "Provide an accurate report through the proper channel and record the concern.",
+  "o": [
+   "Release the whole confidential report to the press without any approval.",
+   "Omit the finding because it is unfavourable and may annoy the supervisor.",
+   "Include only the positive findings and keep no record of the request.",
+   "Provide an accurate report through the proper channel and record the concern."
+  ],
+  "ans": "Provide an accurate report through the proper channel and record the concern."
+ },
+ {
+  "q": "A corrigendum is issued to do what?",
+  "a": "Correct an error in a published document",
+  "o": [
+   "Correct an error in a published document",
+   "Extend the last date given in a notice",
+   "Announce a new appointment or transfer",
+   "Cancel a tender and call for new bids"
+  ],
+  "ans": "Correct an error in a published document"
+ },
+ {
+  "q": "A power-series solution about an ordinary point converges at least out to:",
+  "a": "The nearest singular point (in the complex plane)",
+  "o": [
+   "The nearest singular point (in the complex plane)",
+   "x = 1 on either side of the centre",
+   "The nearest zero of the solution itself",
+   "None of these"
+  ],
+  "ans": "The nearest singular point (in the complex plane)"
+ },
+ {
+  "q": "Which reform most directly addresses weak internal party democracy?",
+  "a": "Fair and transparent internal selection processes",
+  "o": [
+   "A ban on members taking part in party affairs",
+   "Permanent leadership within one family",
+   "Fair and transparent internal selection processes",
+   "Nomination of candidates without any record"
+  ],
+  "ans": "Fair and transparent internal selection processes"
+ },
+ {
+  "q": "\"The new nurse was meticulous in keeping the charts.\" The word \"meticulous\" means",
+  "a": "very careful about details",
+  "o": [
+   "slow and lazy at work",
+   "quick to forget things",
+   "very careful about details",
+   "proud of her hard work"
+  ],
+  "ans": "very careful about details"
+ },
+ {
+  "q": "The UN projects that the world population will peak at about:",
+  "a": "10.3 billion in the mid-2080s",
+  "o": [
+   "12 billion at the end of the century",
+   "8.5 billion in the early 2030s",
+   "9 billion in the middle of the century",
+   "10.3 billion in the mid-2080s"
+  ],
+  "ans": "10.3 billion in the mid-2080s"
+ },
+ {
+  "q": "What is the present name of the country formerly called Zaire?",
+  "a": "Democratic Republic of the Congo",
+  "o": [
+   "Democratic Republic of the Congo",
+   "Republic of the Congo (Brazzaville)",
+   "Central African Republic",
+   "United Republic of Tanzania"
+  ],
+  "ans": "Democratic Republic of the Congo"
+ },
+ {
+  "q": "JSON represents data as:",
+  "a": "Objects of name-value pairs and arrays",
+  "o": [
+   "Nested tags with attributes and text",
+   "Binary records of a fixed length",
+   "Objects of name-value pairs and arrays",
+   "None of these"
+  ],
+  "ans": "Objects of name-value pairs and arrays"
+ },
+ {
+  "q": "The idiom \"red tape\" means:",
+  "a": "Excessive official formality and delay",
+  "o": [
+   "An order of the government printed in red",
+   "Excessive official formality and delay",
+   "A sign that warns people of danger",
+   "A ceremony to open a new building"
+  ],
+  "ans": "Excessive official formality and delay"
+ },
+ {
+  "q": "Which of these correctly describes or locates the Bolan Pass?",
+  "a": "Historic route between Sibi and Quetta",
+  "o": [
+   "High plateau near the town of Skardu",
+   "Reservoir on the Korang River",
+   "Historic route between Swat and Chitral",
+   "Historic route between Sibi and Quetta"
+  ],
+  "ans": "Historic route between Sibi and Quetta"
+ },
+ {
+  "q": "Which geographical term and meaning pair is correctly matched?",
+  "a": "Latitude — Angular distance north or south of equator",
+  "o": [
+   "Equator — Large area of elevated and fairly flat land",
+   "Latitude — Angular distance north or south of equator",
+   "Strait — Wind that reverses its direction with the season",
+   "Basin — Line of latitude at about 23.5 degrees north"
+  ],
+  "ans": "Latitude — Angular distance north or south of equator"
+ },
+ {
+  "q": "What central issue divided Jinnah and Gandhi in their 1944 talks?",
+  "a": "Recognition of Muslim nationhood and the terms of partition",
+  "o": [
+   "Recognition of Muslim nationhood and the terms of partition",
+   "The future legal status of the Ottoman sultan and the Khilafat",
+   "The choice of a capital for Eastern Bengal and Assam",
+   "The share of seats for the princes in the Chamber of Princes"
+  ],
+  "ans": "Recognition of Muslim nationhood and the terms of partition"
+ },
+ {
+  "q": "In a district administration, a new policy produces unintended delays for eligible applicants. What is the most appropriate initial response?",
+  "a": "Identify the procedural step responsible and assess a targeted correction.",
+  "o": [
+   "Extend all the deadlines without any limit and without a review.",
+   "Identify the procedural step responsible and assess a targeted correction.",
+   "Remove every eligibility check at once so that no one has to wait.",
+   "Blame the applicants for the delays and make no change in the policy."
+  ],
+  "ans": "Identify the procedural step responsible and assess a targeted correction."
+ },
+ {
+  "q": "بولیاں عام طور تے کیہڑے موقعے اُتے گائیاں جاندیاں نیں؟",
+  "a": "گدھا تے بھنگڑا، ویاہ تے تیوہار",
+  "o": [
+   "گدھا تے بھنگڑا، ویاہ تے تیوہار",
+   "جنازے دے ویلے تے قبرستان دے راہ وچ",
+   "عدالت وچ مقدمے دی سنوائی ویلے",
+   "نماز توں پہلاں مسیت دے ویہڑے وچ"
+  ],
+  "ans": "گدھا تے بھنگڑا، ویاہ تے تیوہار"
+ },
+ {
+  "q": "وڼېڅي لهجه په کومه سیمه کې ویل کېږي؟",
+  "a": "د بلوچستان هرنايي او شاوخوا",
+  "o": [
+   "د کندهار ښار او شاوخوا",
+   "د باجوړ او مومندو په سیمه کې",
+   "د سوات او بونېر په درو کې",
+   "د بلوچستان هرنايي او شاوخوا"
+  ],
+  "ans": "د بلوچستان هرنايي او شاوخوا"
+ },
+ {
+  "q": "\"حجره\" په انګرېزي کې څنګه ژباړل کېږي؟",
+  "a": "hujra, the village guest house‎",
+  "o": [
+   "market, the main street of shops‎",
+   "school, the place of daily lessons‎",
+   "hujra, the village guest house‎",
+   "mosque, the house of prayer‎"
+  ],
+  "ans": "hujra, the village guest house‎"
+ },
+ {
+  "q": "پنجابی ادبی اکیڈمی دا وڈا کم کیہ سی؟",
+  "a": "کلاسیکی پنجابی شاعراں دیاں کتاباں دی ترتیب تے چھپائی",
+  "o": [
+   "کلاسیکی پنجابی شاعراں دیاں کتاباں دی ترتیب تے چھپائی",
+   "پنجابی فلماں بنانا تے اوہناں لئی گیت لکھوانا",
+   "روزانہ پنجابی اخبار کڈھنا تے خبراں چھاپنا",
+   "انگریزی لغت دا پنجابی وچ ترجمہ کرنا"
+  ],
+  "ans": "کلاسیکی پنجابی شاعراں دیاں کتاباں دی ترتیب تے چھپائی"
+ },
+ {
+  "q": "\"ننواتې\" څه معنا لري؟",
+  "a": "پناه یا بخښنه غوښتل د بل کور ته په ننوتلو سره",
+  "o": [
+   "د وژل شوي کس د وینې بدل له دښمن نه اخیستل",
+   "د جنګ په وخت کې د دواړو لورو تر منځ اوربند",
+   "د ناڅاپي مېلمه درناوی او پالنه په حجره کې",
+   "پناه یا بخښنه غوښتل د بل کور ته په ننوتلو سره"
+  ],
+  "ans": "پناه یا بخښنه غوښتل د بل کور ته په ننوتلو سره"
+ },
+ {
+  "q": "\"نے\" کن زمانوں میں آتا ہے؟",
+  "a": "متعدی فعل کے ماضیِ مطلق، قریب، بعید اور شکیہ میں",
+  "o": [
+   "متعدی فعل کے ماضیِ مطلق، قریب، بعید اور شکیہ میں",
+   "متعدی اور لازم دونوں کے تمام زمانوں میں",
+   "صرف حال مطلق، حال جاری اور امر میں",
+   "صرف مستقبل مطلق اور مضارع میں"
+  ],
+  "ans": "متعدی فعل کے ماضیِ مطلق، قریب، بعید اور شکیہ میں"
+ },
+ {
+  "q": "\"نجات المومنین\" کیہڑی قسم دی کتاب اے؟",
+  "a": "فقہی مسئلیاں دا منظوم رسالہ",
+  "o": [
+   "ہنسی مذاق والا ڈرامہ",
+   "ہیر رانجھے دا عشقیہ قصہ",
+   "فقہی مسئلیاں دا منظوم رسالہ",
+   "مکے دے سفر دا سفرنامہ"
+  ],
+  "ans": "فقہی مسئلیاں دا منظوم رسالہ"
+ },
+ {
+  "q": "انشائیے دی خاص پچھان کیہ اے؟",
+  "a": "عام موضوع اُتے غیر رسمی، ہلکا پھلکا انداز تے نواں معنی",
+  "o": [
+   "ردیف تے قافیے والی منظوم شکل تے مقطعے وچ تخلص",
+   "عام موضوع اُتے غیر رسمی، ہلکا پھلکا انداز تے نواں معنی",
+   "مکالمے، منظر تے کرداراں راہیں کہانی",
+   "لمی تحقیق، حوالے تے حاشیے نال علمی بحث"
+  ],
+  "ans": "عام موضوع اُتے غیر رسمی، ہلکا پھلکا انداز تے نواں معنی"
+ },
+ {
+  "q": "\"شاه او ګدا\" او \"نیرنګ عشق\" د کوم شاعر منظومې کیسې دي؟",
+  "a": "عبدالحمید ماشوخېل (حمید بابا)",
+  "o": [
+   "عبدالرحمان مومند (رحمان بابا)",
+   "عبدالحمید ماشوخېل (حمید بابا)",
+   "خوشحال خان خټک (خان بابا)",
+   "علي خان (د هشنغر شاعر)"
+  ],
+  "ans": "عبدالحمید ماشوخېل (حمید بابا)"
+ },
+ {
+  "q": "\"جنگ نامہ\" دی صنف وچ بہتا کیہدا بیان ہوندا اے؟",
+  "a": "اسلامی تاریخ دیاں جنگاں، خاص کر کربلا",
+  "o": [
+   "اسلامی تاریخ دیاں جنگاں، خاص کر کربلا",
+   "بارہ مہینیاں دے موسماں دا حال تے وچھوڑا",
+   "دور دیساں دے سفر تے اوتھوں دے تجربے",
+   "عاشق تے معشوق دے ملن دے قصے"
+  ],
+  "ans": "اسلامی تاریخ دیاں جنگاں، خاص کر کربلا"
+ },
+ {
+  "q": "\"آسمان سے گرا کھجور میں اٹکا\" کا مطلب:",
+  "a": "ایک مصیبت سے نکل کر دوسری میں پھنسنا",
+  "o": [
+   "ایک مصیبت سے نکل کر دوسری میں پھنسنا",
+   "درخت پر چڑھ کر نیچے اترنے سے ڈرنا",
+   "بلندی سے گر کر بھی بالکل بچ جانا",
+   "محنت کے بعد میٹھا پھل کھانا"
+  ],
+  "ans": "ایک مصیبت سے نکل کر دوسری میں پھنسنا"
+ },
+ {
+  "q": "\"چراغ تلے اندھیرا\" کا مطلب:",
+  "a": "جہاں سے دوسروں کو فیض پہنچے وہیں کمی ہونا",
+  "o": [
+   "جہالت کا علم پر غالب آ جانا ہر زمانے میں",
+   "بجلی نہ ہونے سے گھر میں اندھیرا رہنا",
+   "جہاں سے دوسروں کو فیض پہنچے وہیں کمی ہونا",
+   "رات کے وقت چراغ جلا کر سفر پر نکلنا"
+  ],
+  "ans": "جہاں سے دوسروں کو فیض پہنچے وہیں کمی ہونا"
+ },
+ {
+  "q": "\"ننواتې\" تر ټولو ښه انګرېزي بدل کوم دی؟",
+  "a": "sanctuary, plea for forgiveness‎",
+  "o": [
+   "council of elders, jirga‎",
+   "sanctuary, plea for forgiveness‎",
+   "feud between two families‎",
+   "hospitality for a guest‎"
+  ],
+  "ans": "sanctuary, plea for forgiveness‎"
+ },
+ {
+  "q": "لوری کیہ اے؟",
+  "a": "ماں دا بچے نوں سواؤن والا گیت",
+  "o": [
+   "کڑی دے ویاہ اُتے گایا جان والا گیت",
+   "کنک دی واڈھی ویلے دا گیت",
+   "ماں دا بچے نوں سواؤن والا گیت",
+   "سپاہیاں دا جنگی گیت"
+  ],
+  "ans": "ماں دا بچے نوں سواؤن والا گیت"
+ },
+ {
+  "q": "\"ہتھیلی پر سرسوں جمانا\" کا مطلب:",
+  "a": "مشکل کام فوراً کرنے کا مطالبہ",
+  "o": [
+   "جادو دکھا کر لوگوں کو حیران کرنا",
+   "کھیت میں سرسوں کی فصل اگانا",
+   "مشکل کام فوراً کرنے کا مطالبہ",
+   "کھانے سے پہلے ہاتھ دھونا"
+  ],
+  "ans": "مشکل کام فوراً کرنے کا مطالبہ"
+ },
+ {
+  "q": "په پښتو کلتور کې \"ګودر\" څه ته ویل کېږي؟",
+  "a": "هغه ځای چې پېغلې ترې اوبه راوړي",
+  "o": [
+   "هغه ځای چې ځوانان پکې ښکار کوي",
+   "هغه ځای چې مشران پکې جرګه کوي",
+   "هغه ځای چې پېغلې ترې اوبه راوړي",
+   "د جومات هغه انګړ چې لمونځ پکې کېږي"
+  ],
+  "ans": "هغه ځای چې پېغلې ترې اوبه راوړي"
+ },
+ {
+  "q": "\"ژرنده که د پلار ده، هم په وار ده\" څه مانا لري؟",
+  "a": "نوبت او قانون د ټولو لپاره یو شان دی",
+  "o": [
+   "پلار تر ټولو زیات په خپل زوی مهربان وي",
+   "هر کار باید ژر او بې ځنډه وشي",
+   "ژرنده تر کور او ځمکې ډېره ګرانه ده",
+   "نوبت او قانون د ټولو لپاره یو شان دی"
+  ],
+  "ans": "نوبت او قانون د ټولو لپاره یو شان دی"
+ },
+ {
+  "q": "کافی دی خاص پچھان کیہ اے؟",
+  "a": "ٹیپ دا مصرع جیہڑا وار وار آوے تے گاون والی لے",
+  "o": [
+   "چار مصرعیاں دے بیت جیہڑے ہمیشہ \"ھو\" اُتے مکدے نیں",
+   "ٹیپ دا مصرع جیہڑا وار وار آوے تے گاون والی لے",
+   "حروف تہجی دی ترتیب نال لکھے بند",
+   "جنگ دے میدان تے بہادری دا لما بیان"
+  ],
+  "ans": "ٹیپ دا مصرع جیہڑا وار وار آوے تے گاون والی لے"
+ },
+ {
+  "q": "لفظ \"ترنجن\" دا مطلب کیہ اے؟",
+  "a": "کڑیاں دی رل کے چرخہ کتن دی ٹولی",
+  "o": [
+   "ویاہ توں پہلاں مہندی لان دی رسم",
+   "دریا دے کنڈھے لگن والا میلہ",
+   "فصل دی کٹائی کرن والیاں دی ٹولی",
+   "کڑیاں دی رل کے چرخہ کتن دی ٹولی"
+  ],
+  "ans": "کڑیاں دی رل کے چرخہ کتن دی ٹولی"
+ },
+ {
+  "q": "\"دیوا تے دریا\" بارے کیہڑی گل صحیح اے؟",
+  "a": "ایہہ بھارت وچ چھپن والی کسے پاکستانی دی پہلی کتاب سی",
+  "o": [
+   "ایہہ پہلاں اردو وچ لکھی گئی تے مگروں پنجابی وچ ترجمہ ہوئی",
+   "ایہہ بھارت وچ چھپن والی کسے پاکستانی دی پہلی کتاب سی",
+   "ایہہ سجناں دے ناں لکھے خطاں دی شکل وچ اے",
+   "ایہہ بیتاں وچ لکھیا لما منظوم قصہ اے"
+  ],
+  "ans": "ایہہ بھارت وچ چھپن والی کسے پاکستانی دی پہلی کتاب سی"
+ },
+ {
+  "q": "\"پلاک\" (پنجاب انسٹی ٹیوٹ آف لینگوئج، آرٹ اینڈ کلچر) دا کم کیہ اے؟",
+  "a": "پنجابی بولی، ادب تے ثقافت دی ترقی",
+  "o": [
+   "پنجابی بولی، ادب تے ثقافت دی ترقی",
+   "سیاحت تے ہوٹلاں دی دیکھ بھال",
+   "دیسی کھیڈاں دے مقابلے کروانا",
+   "انگریزی زبان دی پڑھائی تے امتحان"
+  ],
+  "ans": "پنجابی بولی، ادب تے ثقافت دی ترقی"
+ },
+ {
+  "q": "محمد آصف خاں دے نظریے مطابق پنجابی:",
+  "a": "ایس دھرتی دی مقامی تے غیر آریائی بولی اے",
+  "o": [
+   "سنسکرت دی دھی تے خالص آریائی بولی اے",
+   "فارسی توں نکلی تے مغلاں نال آئی بولی اے",
+   "اردو دا اک لہجہ تے اوہدی نِکی شکل اے",
+   "ایس دھرتی دی مقامی تے غیر آریائی بولی اے"
+  ],
+  "ans": "ایس دھرتی دی مقامی تے غیر آریائی بولی اے"
+ },
+ {
+  "q": "\"اول خپل ګرېوان ته وګوره\" معنا څه ده؟",
+  "a": "د نورو پر عیبونو تر نیوکې مخکې خپل عیبونه وګوره",
+  "o": [
+   "د وتلو مخکې خپل ګرېوان وتړه او جامې سمې کړه",
+   "د خپل کور او کلي ساتنه تر نورو کارونو مخکې وکړه",
+   "د نورو پر عیبونو تر نیوکې مخکې خپل عیبونه وګوره",
+   "په اختر کې نوې جامې واغونده او خپلوانو ته ورشه"
+  ],
+  "ans": "د نورو پر عیبونو تر نیوکې مخکې خپل عیبونه وګوره"
+ },
+ {
+  "q": "\"دیوا تے دریا\" دا مرکزی خیال کیہ اے؟",
+  "a": "ذات، رواج تے قانون ہتھوں عشق دا قتل",
+  "o": [
+   "شہری مشینی جیون وچ بندے دی اکلاپا",
+   "سائنسی ترقی نال پنڈاں دی خوشحالی",
+   "ذات، رواج تے قانون ہتھوں عشق دا قتل",
+   "جنگ دے میدان وچ سپاہیاں دی بہادری"
+  ],
+  "ans": "ذات، رواج تے قانون ہتھوں عشق دا قتل"
+ },
+ {
+  "q": "علامہ اقبال کے مجموعے \"ضربِ کلیم\" کا ذیلی عنوان ہے:",
+  "a": "اعلانِ جنگ دورِ حاضر کے خلاف",
+  "o": [
+   "نوائے وقت اور پیامِ بیداری",
+   "ارمغانِ حجاز اور رموزِ بے خودی",
+   "پیامِ مشرق بجوابِ دیوانِ مغرب",
+   "اعلانِ جنگ دورِ حاضر کے خلاف"
+  ],
+  "ans": "اعلانِ جنگ دورِ حاضر کے خلاف"
+ },
+ {
+  "q": "A survey of readers of a farming magazine found that 80 percent support a new fertiliser subsidy. The magazine’s editor concludes that most citizens of the country support it.\n\nWhich of the following, if true, most weakens the editor’s conclusion?",
+  "a": "Readers of a farming magazine are far more likely than other citizens to benefit from the subsidy.",
+  "o": [
+   "Some readers of the magazine returned the form without answering every question on it.",
+   "The subsidy will cost the government more money in its second year than in its first year.",
+   "Readers of a farming magazine are far more likely than other citizens to benefit from the subsidy.",
+   "The survey was carried out online and its results were published in the next issue."
+  ],
+  "ans": "Readers of a farming magazine are far more likely than other citizens to benefit from the subsidy."
+ },
+ {
+  "q": "سی ایس ایس دے معروضی سوالاں وچ شاہ حسین تے بلھے شاہ دا آپسی رشتہ پچھیا گیا۔ صحیح گل کیہڑی اے؟",
+  "a": "دوویں کافی دے صوفی شاعر نیں، شاہ حسین پہلاں تے بلھے شاہ بعد وچ",
+  "o": [
+   "دوویں کافی دے صوفی شاعر نیں، شاہ حسین پہلاں تے بلھے شاہ بعد وچ",
+   "دوویں اکو صدی وچ قصور وچ جمے تے اکٹھے پڑھے",
+   "دوویں سکے بھرا سن تے دوہاں نے صرف قصے لکھے",
+   "بلھے شاہ پہلاں ہوئے تے شاہ حسین دے مرشد سن"
+  ],
+  "ans": "دوویں کافی دے صوفی شاعر نیں، شاہ حسین پہلاں تے بلھے شاہ بعد وچ"
+ },
+ {
+  "q": "\"ذخیرۂ الفاظ\" میں \"ۂ\" کیوں ہے؟",
+  "a": "ہ پر ختم ہونے والے لفظ کی اضافت",
+  "o": [
+   "مؤنث اسم کی علامت کے طور پر",
+   "جمع کے صیغے کی نشانی ہے",
+   "ہ پر ختم ہونے والے لفظ کی اضافت",
+   "غلط املا ہے، درست \"ہ\" ہے"
+  ],
+  "ans": "ہ پر ختم ہونے والے لفظ کی اضافت"
+ },
+ {
+  "q": "ترجمے کی آخری جانچ کیسے کی جائے؟",
+  "a": "اصل سے ملا کر پڑھیں، پھر صرف اردو پڑھ کر روانی دیکھیں",
+  "o": [
+   "صرف انگریزی عبارت کو دوبارہ پڑھ کر معنی پر غور کریں",
+   "ترجمے میں اپنی طرف سے نئے نکات اور مثالیں شامل کریں",
+   "اصل سے ملا کر پڑھیں، پھر صرف اردو پڑھ کر روانی دیکھیں",
+   "ترجمے کو مختصر کر کے ایک تہائی رہنے دیں"
+  ],
+  "ans": "اصل سے ملا کر پڑھیں، پھر صرف اردو پڑھ کر روانی دیکھیں"
+ },
+ {
+  "q": "محاورہ \"بغلیں جھانکنا\" کا مطلب ہے:",
+  "a": "جواب نہ بن پڑنے پر ادھر ادھر دیکھنا",
+  "o": [
+   "خوشی کے مارے ادھر ادھر اچھلنا کودنا",
+   "گم شدہ آدمی کو گلیوں میں تلاش کرنا",
+   "دروازے کے پیچھے چھپ کر باتیں سننا",
+   "جواب نہ بن پڑنے پر ادھر ادھر دیکھنا"
+  ],
+  "ans": "جواب نہ بن پڑنے پر ادھر ادھر دیکھنا"
+ },
+ {
+  "q": "د خدايي خدمتګار دورې ډرامې تر ډېره څه موخه درلوده؟",
+  "a": "تعلیم، ټولنیز اصلاح او استعمار ضد فکر",
+  "o": [
+   "تعلیم، ټولنیز اصلاح او استعمار ضد فکر",
+   "یوازې د خلکو ساعت تېري او خندا",
+   "د پاچاهانو او نوابانو ستاینه",
+   "د انګرېزي واکمنۍ ملاتړ او تبلیغ"
+  ],
+  "ans": "تعلیم، ټولنیز اصلاح او استعمار ضد فکر"
+ },
+ {
+  "q": "\"د وچو سره لامده هم سوځي\" څه مانا لري؟",
+  "a": "د ګناهکارانو سره بې ګناه هم زیانمن کېږي",
+  "o": [
+   "په وچ کال کې فصلونه نه کېږي او خلک زیانمن شي",
+   "د ګناهکارانو سره بې ګناه هم زیانمن کېږي",
+   "اور د ژوند لپاره ډېر ګټور او مهم شی دی",
+   "لامده لرګي تر وچو لرګو ښه او ژر سوځي"
+  ],
+  "ans": "د ګناهکارانو سره بې ګناه هم زیانمن کېږي"
+ },
+ {
+  "q": "ضرب المثل \"سو سنار کی ایک لوہار کی\" کا مطلب ہے:",
+  "a": "طاقتور کی ایک ضرب کمزور کی سو ضربوں پر بھاری",
+  "o": [
+   "لوہے کی چیز سونے کی چیز سے زیادہ مہنگی بکتی ہے",
+   "محنت کرنے والے کو اس کا پھل ضرور ملتا ہے",
+   "سنار اپنے کام میں اکثر بے ایمانی کرتا ہے",
+   "طاقتور کی ایک ضرب کمزور کی سو ضربوں پر بھاری"
+  ],
+  "ans": "طاقتور کی ایک ضرب کمزور کی سو ضربوں پر بھاری"
+ },
+ {
+  "q": "\"چِٹے دے اوہلے\" دے ناں دا اشارہ کیہدے ول اے؟",
+  "a": "سماج دے صاف ظاہر پچھے لکیا ظلم تے دکھ",
+  "o": [
+   "سیالے دی برف باری تے پہاڑاں دی سیر",
+   "چٹے کپڑیاں دی دکان تے اوہدا مالک",
+   "سماج دے صاف ظاہر پچھے لکیا ظلم تے دکھ",
+   "گجراں دا دودھ ویچن دا کاروبار"
+  ],
+  "ans": "سماج دے صاف ظاہر پچھے لکیا ظلم تے دکھ"
+ },
+ {
+  "q": "پنجابی وچ اسلامی ادب لکھن دی وڈی وجہ کیہ سی؟",
+  "a": "عام لوکاں تیک اوہناں دی بولی وچ دین اپڑاؤنا",
+  "o": [
+   "عام لوکاں تیک اوہناں دی بولی وچ دین اپڑاؤنا",
+   "عربی بولی دا رواج پنڈاں وچ ودھاؤنا",
+   "انگریزی کتاباں دا پنجابی ترجمہ کرنا",
+   "درباراں نوں خوش کر کے انعام لینا"
+  ],
+  "ans": "عام لوکاں تیک اوہناں دی بولی وچ دین اپڑاؤنا"
+ },
+ {
+  "q": "To reduce litter in a park, the council plans to double the number of rubbish bins there.\n\nWhich of the following, if true, most casts doubt on the plan?",
+  "a": "Most litter in the park is dropped within a few steps of a bin that is less than half full.",
+  "o": [
+   "The number of visitors to the park has risen in each of the last three summers.",
+   "Rubbish bins are cheap to buy, and the council has money left in this year's budget.",
+   "The park has several entrances, and each of them already has a notice about litter.",
+   "Most litter in the park is dropped within a few steps of a bin that is less than half full."
+  ],
+  "ans": "Most litter in the park is dropped within a few steps of a bin that is less than half full."
+ },
+ {
+  "q": "\"ټپه\" په انګرېزي کې څنګه بیانېږي؟",
+  "a": "tappa (landay), a two-line folk verse‎",
+  "o": [
+   "a long epic in many cantos‎",
+   "a prose story told at night‎",
+   "a four-line ballad with a refrain‎",
+   "tappa (landay), a two-line folk verse‎"
+  ],
+  "ans": "tappa (landay), a two-line folk verse‎"
+ },
+ {
+  "q": "شلوک تے دوہڑے وچ وڈا فرق کیہ اے؟",
+  "a": "شلوک بہتا اخلاقی روحانی، دوہڑا بہتا گاون والا تے عشقیہ",
+  "o": [
+   "دوہڑا صرف ڈرامے وچ آوندا اے تے شلوک صرف قصے وچ",
+   "دوویں بالکل اکو جیہے نیں تے کوئی فرق نہیں",
+   "شلوک بہتا اخلاقی روحانی، دوہڑا بہتا گاون والا تے عشقیہ",
+   "شلوک نثر دی صنف اے تے دوہڑا شاعری دی صنف"
+  ],
+  "ans": "شلوک بہتا اخلاقی روحانی، دوہڑا بہتا گاون والا تے عشقیہ"
+ },
+ {
+  "q": "\"گڑے مردے اکھاڑنا\" کا مطلب:",
+  "a": "پرانی رنجشیں یا باتیں دہرانا",
+  "o": [
+   "پرانی رنجشیں یا باتیں دہرانا",
+   "ماضی کو بھول کر آگے بڑھنا",
+   "پرانی عمارتوں پر تحقیق کرنا",
+   "قبرستان میں نئی قبریں کھودنا"
+  ],
+  "ans": "پرانی رنجشیں یا باتیں دہرانا"
+ },
+ {
+  "q": "\"کوا چلا ہنس کی چال اپنی چال بھی بھول گیا\" کس پر صادق آتی ہے؟",
+  "a": "اندھی نقالی میں اپنی اصل کھو دینے پر",
+  "o": [
+   "صبح سویرے چلنے کی مشق کرنے پر",
+   "اندھی نقالی میں اپنی اصل کھو دینے پر",
+   "کھیل میں دوسروں سے آگے نکلنے پر",
+   "پرندوں کی اونچی پرواز دیکھنے پر"
+  ],
+  "ans": "اندھی نقالی میں اپنی اصل کھو دینے پر"
+ },
+ {
+  "q": "ضرب المثل \"اب پچھتائے کیا ہوت جب چڑیاں چگ گئیں کھیت\" کا مطلب ہے:",
+  "a": "موقع گنوانے کے بعد پچھتانا بے کار ہے",
+  "o": [
+   "کھیتی باڑی میں بہت محنت کرنی پڑتی ہے",
+   "چڑیوں اور پرندوں کی حفاظت کرنی چاہیے",
+   "فصل وقت سے پہلے کاٹ لینی چاہیے",
+   "موقع گنوانے کے بعد پچھتانا بے کار ہے"
+  ],
+  "ans": "موقع گنوانے کے بعد پچھتانا بے کار ہے"
+ },
+ {
+  "q": "سلطان باہو دا بیت \"الف اللہ چنبے دی بوٹی\" کیہ آکھدا اے؟",
+  "a": "مرشد نے دل وچ اسم اللہ دی بوٹی لائی",
+  "o": [
+   "بادشاہ نے باغ وچ چنبے دی بوٹی لوائی",
+   "باغ دی سیر تے بہار دے پھلاں دا بیان",
+   "مرشد نے دل وچ اسم اللہ دی بوٹی لائی",
+   "مجازی محبوب دے وچھوڑے دا دکھ"
+  ],
+  "ans": "مرشد نے دل وچ اسم اللہ دی بوٹی لائی"
+ },
+ {
+  "q": "Over ten years a town’s population fell, yet the number of houses built there each year rose.\n\nWhich of the following, if true, best explains this?",
+  "a": "Families grew smaller, so the same number of people needed more separate homes.",
+  "o": [
+   "Building materials became more expensive in each of the ten years.",
+   "Families grew smaller, so the same number of people needed more separate homes.",
+   "Most residents rented their homes instead of buying one of their own.",
+   "Several of the town's schools closed because they had too few pupils."
+  ],
+  "ans": "Families grew smaller, so the same number of people needed more separate homes."
+ },
+ {
+  "q": "ضرب المثل \"اندھوں میں کانا راجا\" کا مطلب ہے:",
+  "a": "نااہلوں میں کم لائق بھی سردار بن جاتا ہے",
+  "o": [
+   "نااہلوں میں کم لائق بھی سردار بن جاتا ہے",
+   "بادشاہ اگر نابینا ہو تو رعایا دکھی رہتی ہے",
+   "معذور لوگوں کی مدد کرنا سب کا فرض ہے",
+   "راجا کو سب کے ساتھ انصاف کرنا چاہیے"
+  ],
+  "ans": "نااہلوں میں کم لائق بھی سردار بن جاتا ہے"
+ },
+ {
+  "q": "وارث شاہ دی ہیر نوں \"پنجاب دا انسائیکلوپیڈیا\" کیوں آکھیا جاندا اے؟",
+  "a": "ایہدے وچ پنجاب دی ثقافت، ریتاں تے سماج دی پوری تصویر اے",
+  "o": [
+   "ایہدے وچ پنجاب دی ثقافت، ریتاں تے سماج دی پوری تصویر اے",
+   "ایہدے وچ پنجاب دیاں جنگاں تے راجیاں دا پورا بیان اے",
+   "ایہہ لغت دی شکل وچ حروف تہجی دی ترتیب نال لکھی گئی",
+   "ایہہ پنجاب دے جغرافیے تے لکھی نثر دی وڈی کتاب اے"
+  ],
+  "ans": "ایہدے وچ پنجاب دی ثقافت، ریتاں تے سماج دی پوری تصویر اے"
+ },
+ {
+  "q": "In many villages, small dairy farmers once sold their milk to a single middleman who set the price, collected the milk late and paid weeks afterwards. When farmers in one district formed a cooperative, they pooled their milk at a shared chilling centre, which kept it fresh for longer and allowed it to be sold directly to a processing plant. Because the cooperative could promise a steady supply of chilled milk, it negotiated a higher price than any single farmer could have obtained, and members were paid every ten days. The benefits were not equal, however. Farmers who lived far from the chilling centre spent more on transport, and some of them continued to sell to the middleman, who still came to their doors.\n\nWhich phrase best describes the author’s view of the cooperative?",
+  "a": "balanced, noting gains and drawbacks",
+  "o": [
+   "balanced, noting gains and drawbacks",
+   "wholly enthusiastic, with no reservations",
+   "indifferent, with no interest in results",
+   "openly hostile, noting only the failures"
+  ],
+  "ans": "balanced, noting gains and drawbacks"
+ },
+ {
+  "q": "A school introduced a new management policy. Recorded attendance rose from 100 to 120 in the next month. The manager claims the policy caused the entire increase.\n\nWhich fact most weakens the claim?",
+  "a": "Comparable sites without the policy saw the same proportional rise",
+  "o": [
+   "Comparable sites without the policy saw the same proportional rise",
+   "The policy had been announced to all staff two weeks in advance",
+   "The figures were recorded every month by the same two clerks",
+   "The manager reviewed the records before making the claim"
+  ],
+  "ans": "Comparable sites without the policy saw the same proportional rise"
+ },
+ {
+  "q": "بیکن کے جملے \" Some books are to be tasted, others to be swallowed‎ \" کے ترجمے میں استعارے کے ساتھ کیا کیا جائے؟",
+  "a": "برقرار رکھا جائے، کیونکہ اردو میں بھی بامعنی ہے",
+  "o": [
+   "حذف کر دیا جائے، کیونکہ اردو میں استعارہ نہیں ہوتا",
+   "شعر میں بدل دیا جائے، تاکہ عبارت خوبصورت لگے",
+   "برقرار رکھا جائے، کیونکہ اردو میں بھی بامعنی ہے",
+   "انگریزی الفاظ ہی میں رہنے دیا جائے"
+  ],
+  "ans": "برقرار رکھا جائے، کیونکہ اردو میں بھی بامعنی ہے"
+ },
+ {
+  "q": "\"ہاتھوں کے طوطے اڑ جانا\" کا مطلب:",
+  "a": "اچانک بری خبر سے ہوش اڑ جانا",
+  "o": [
+   "اچانک بری خبر سے ہوش اڑ جانا",
+   "کام ختم کر کے ہاتھ جھاڑ لینا",
+   "پنجرے سے پرندے آزاد کر دینا",
+   "خوش خبری سن کر خوش ہو جانا"
+  ],
+  "ans": "اچانک بری خبر سے ہوش اڑ جانا"
+ },
+ {
+  "q": "Towns with more hospitals record more deaths each year. Therefore hospitals make towns less healthy.\n\nWhich of the following best describes the flaw in the argument?",
+  "a": "It overlooks that larger towns tend to have both more hospitals and more deaths.",
+  "o": [
+   "It ignores the cost of building and running the hospitals in the larger towns.",
+   "It uses figures from a single year, although the claim is about every year.",
+   "It assumes that every hospital in the country has the same number of beds.",
+   "It overlooks that larger towns tend to have both more hospitals and more deaths."
+  ],
+  "ans": "It overlooks that larger towns tend to have both more hospitals and more deaths."
+ },
+ {
+  "q": "محاورہ \"چکنا گھڑا\" کس کے لیے بولا جاتا ہے؟",
+  "a": "جس پر کسی بات کا اثر نہ ہو",
+  "o": [
+   "جو ابھی بازار سے نیا خریدا گیا ہو",
+   "جو ہمیشہ صاف ستھرا لباس پہنتا ہو",
+   "جس پر کسی بات کا اثر نہ ہو",
+   "جو ہر بات فوراً سمجھ جاتا ہو"
+  ],
+  "ans": "جس پر کسی بات کا اثر نہ ہو"
+ },
+ {
+  "q": "\"سچی سرکار\" ورگیاں کتاباں نے پنجابی نثر لئی کیہ کیتا؟",
+  "a": "دینی تے علمی موضوع لئی پنجابی نثر دا ورتارا ودھایا",
+  "o": [
+   "دینی تے علمی موضوع لئی پنجابی نثر دا ورتارا ودھایا",
+   "پنجابی شاعری دی تھاں صرف ڈرامہ رہن دتا",
+   "پنجابی نوں گورمکھی لپی وچ لکھن دا رواج پایا",
+   "نثر وچ انگریزی تے فرانسیسی لفظ بھر دتے"
+  ],
+  "ans": "دینی تے علمی موضوع لئی پنجابی نثر دا ورتارا ودھایا"
+ },
+ {
+  "q": "A school says its new reading programme has improved results, because pupils’ average reading score rose this year.\n\nWhich of the following would be most useful in evaluating the school’s claim?",
+  "a": "Whether reading scores also rose at similar schools without the programme.",
+  "o": [
+   "Whether the teachers at the school liked the new programme.",
+   "Whether reading scores also rose at similar schools without the programme.",
+   "How much the programme cost the school in its first year.",
+   "How many books on reading the school library now holds."
+  ],
+  "ans": "Whether reading scores also rose at similar schools without the programme."
+ },
+ {
+  "q": "ضرب المثل \"جو گرجتے ہیں وہ برستے نہیں\" کا مطلب ہے:",
+  "a": "زیادہ باتیں کرنے والے کام کم کرتے ہیں",
+  "o": [
+   "بادل گرجیں تو بارش کی دعا کرنی چاہیے",
+   "زیادہ باتیں کرنے والے کام کم کرتے ہیں",
+   "خاموش رہنے والے لوگ نقصان اٹھاتے ہیں",
+   "گرجتے بادل انسانوں کے لیے خطرناک ہوتے ہیں"
+  ],
+  "ans": "زیادہ باتیں کرنے والے کام کم کرتے ہیں"
+ },
+ {
+  "q": "In many villages, small dairy farmers once sold their milk to a single middleman who set the price, collected the milk late and paid weeks afterwards. When farmers in one district formed a cooperative, they pooled their milk at a shared chilling centre, which kept it fresh for longer and allowed it to be sold directly to a processing plant. Because the cooperative could promise a steady supply of chilled milk, it negotiated a higher price than any single farmer could have obtained, and members were paid every ten days. The benefits were not equal, however. Farmers who lived far from the chilling centre spent more on transport, and some of them continued to sell to the middleman, who still came to their doors.\n\nThe passage is mainly concerned with",
+  "a": "how a cooperative changed the way farmers sold milk, and the limits of that change.",
+  "o": [
+   "how a cooperative changed the way farmers sold milk, and the limits of that change.",
+   "why middlemen should be banned by law from every village that has a dairy.",
+   "how chilled milk is processed and packed for sale at a modern plant.",
+   "the history of dairy farming in one region, from early times until today."
+  ],
+  "ans": "how a cooperative changed the way farmers sold milk, and the limits of that change."
+ },
+ {
+  "q": "In a study of language learners, two groups of volunteers memorised the same list of fifty new words in the evening. One group then slept normally; the other stayed awake through the night under supervision. Both groups were tested at nine the next morning. The group that had slept recalled thirty-one words on average; the group kept awake recalled twenty-two. The researchers concluded that sleep soon after learning helps the brain to retain new material. They cautioned, however, that every volunteer was a university student between eighteen and twenty-four, and that the results might not hold for older learners.\n\nWhat did the researchers conclude?",
+  "a": "Sleep soon after learning helps people retain what they have learnt.",
+  "o": [
+   "Older learners remember fewer new words than young students do.",
+   "Students learn a list of words best when they study it at night.",
+   "Staying awake through the night improves concentration the next day.",
+   "Sleep soon after learning helps people retain what they have learnt."
+  ],
+  "ans": "Sleep soon after learning helps people retain what they have learnt."
+ },
+ {
+  "q": "په ۱۶۷۲ز پاڅون کې له خوشحال سره کوم مشران ملګري وو؟",
+  "a": "دریا خان اپریدي او ایمل خان مومند",
+  "o": [
+   "احمد شاه ابدالي او میرویس نیکه",
+   "بهرام خان او اشرف خان هجري",
+   "بایزید روښان او ملا ارزاني",
+   "دریا خان اپریدي او ایمل خان مومند"
+  ],
+  "ans": "دریا خان اپریدي او ایمل خان مومند"
+ },
+ {
+  "q": "نجم حسین سید دی انگریزی تنقیدی کتاب کیہڑی اے؟",
+  "a": "Recurrent Patterns in Punjabi Poetry‎",
+  "o": [
+   "A Short History of the Sikhs‎",
+   "A Grammar of the Panjabi Language‎",
+   "Recurrent Patterns in Punjabi Poetry‎",
+   "The Sufi Poets of the Punjab‎"
+  ],
+  "ans": "Recurrent Patterns in Punjabi Poetry‎"
+ },
+ {
+  "q": "غزل دی پچھان بنیادی طور تے کیہدے نال اے؟",
+  "a": "ہیئت یعنی ردیف، قافیہ، مطلع تے مقطع",
+  "o": [
+   "حروف تہجی دی ترتیب نال بنداں دا جوڑ",
+   "ہر بند وچ تِن مصرعے تے اک ٹیپ",
+   "صرف عشقیہ موضوع، بھاویں شکل کوئی ہووے",
+   "ہیئت یعنی ردیف، قافیہ، مطلع تے مقطع"
+  ],
+  "ans": "ہیئت یعنی ردیف، قافیہ، مطلع تے مقطع"
+ },
+ {
+  "q": "تحقیق تے تنقید وچ بنیادی فرق کیہ اے؟",
+  "a": "تحقیق حقیقتاں لبھدی، تنقید قدر دا فیصلہ کردی اے",
+  "o": [
+   "تحقیق حقیقتاں لبھدی، تنقید قدر دا فیصلہ کردی اے",
+   "تحقیق صرف شاعری دی ہوندی اے، تنقید صرف نثر دی",
+   "تنقید تاریخاں لبھدی، تحقیق پسند ناپسند دسدی اے",
+   "دوویں اکو شے نیں، صرف ناں دا فرق اے"
+  ],
+  "ans": "تحقیق حقیقتاں لبھدی، تنقید قدر دا فیصلہ کردی اے"
+ },
+ {
+  "q": "نواز کیہو جیہی پنجابی ورتن دے حامی سن؟",
+  "a": "پاکستانی شہری پنجاب دی بولی جان والی پنجابی",
+  "o": [
+   "فارسی تے عربی لفظاں نال بھری درباری پنجابی",
+   "صرف پوٹھوہار دے پنڈاں دی پرانی بولی",
+   "گورمکھی کتاباں دے لفظاں بھری پنجابی",
+   "پاکستانی شہری پنجاب دی بولی جان والی پنجابی"
+  ],
+  "ans": "پاکستانی شہری پنجاب دی بولی جان والی پنجابی"
+ },
+ {
+  "q": "بلھے شاہ دے دور وچ پنجاب دی سیاسی حالت کیہو جیہی سی؟",
+  "a": "مغلیہ زوال تے بیرونی حملیاں دا ہنیرا",
+  "o": [
+   "اکبری دور دی خوشحالی تے امن",
+   "مغلیہ زوال تے بیرونی حملیاں دا ہنیرا",
+   "رنجیت سنگھ دے راج دا امن",
+   "انگریزاں دی پکی حکومت تے ریلاں"
+  ],
+  "ans": "مغلیہ زوال تے بیرونی حملیاں دا ہنیرا"
+ },
+ {
+  "q": "ٹپے دی بناوٹ کیہو جیہی اے؟",
+  "a": "دو مصرعے؛ پہلا اکثر ٹیپ، دوجا اصل گل",
+  "o": [
+   "تِن مصرعے؛ پہلا چھوٹا تے باقی دو لمے",
+   "دو مصرعے؛ پہلا اکثر ٹیپ، دوجا اصل گل",
+   "چار مصرعے؛ چاراں دا اکو قافیہ",
+   "لمی منظوم کہانی؛ ہر بند اُتے ٹیپ"
+  ],
+  "ans": "دو مصرعے؛ پہلا اکثر ٹیپ، دوجا اصل گل"
+ },
+ {
+  "q": "\"یو لاس شپېلۍ نه وهي\" معنا څه ده؟",
+  "a": "یو کار یا شخړه دوه لوري غواړي",
+  "o": [
+   "یو کار یا شخړه دوه لوري غواړي",
+   "یو لاس تر بل لاس ډېر پیاوړی وي",
+   "شپېلۍ وهل تر سندرو ګران کار دی",
+   "ګډ کار تل بې ګټې او بې پایلې وي"
+  ],
+  "ans": "یو کار یا شخړه دوه لوري غواړي"
+ },
+ {
+  "q": "\"دودھ کا جلا چھاچھ بھی پھونک پھونک کر پیتا ہے\" کا مطلب:",
+  "a": "نقصان اٹھانے والا محتاط ہو جاتا ہے",
+  "o": [
+   "گرم دودھ پینا صحت کے لیے نقصان دہ ہے",
+   "نقصان اٹھانے والا محتاط ہو جاتا ہے",
+   "ڈرپوک آدمی ہر کام سے بھاگتا ہے",
+   "چھاچھ ہمیشہ ٹھنڈی کر کے پینی چاہیے"
+  ],
+  "ans": "نقصان اٹھانے والا محتاط ہو جاتا ہے"
+ },
+ {
+  "q": "\"ښه ښځه راغله\" کې ولې \"راغله\" سم دی؟",
+  "a": "ځکه چې فعل د ښځینه فاعل سره سمون خوري",
+  "o": [
+   "ځکه چې جمله مجهوله ده او فاعل نه لري",
+   "ځکه چې \"ښځه\" د جمع نوم دی او فعل هم جمع دی",
+   "ځکه چې په تېره زمانه کې هر فعل ښځینه وي",
+   "ځکه چې فعل د ښځینه فاعل سره سمون خوري"
+  ],
+  "ans": "ځکه چې فعل د ښځینه فاعل سره سمون خوري"
+ },
+ {
+  "q": "نصاب کے مطابق انگریزی اقتباس کا کیسا ترجمہ مطلوب ہے؟",
+  "a": "درست، بامحاورہ اور علمی و ادبی",
+  "o": [
+   "درست، بامحاورہ اور علمی و ادبی",
+   "لفظ بہ لفظ، انگریزی ترتیب کے ساتھ",
+   "صرف اہم نکات کی مختصر فہرست",
+   "آزاد خلاصہ، اپنی رائے کے ساتھ"
+  ],
+  "ans": "درست، بامحاورہ اور علمی و ادبی"
+ },
+ {
+  "q": "A school introduced a new management policy. Recorded attendance rose from 100 to 120 in the next month. The manager claims the policy caused the entire increase.\n\nWhich assumption is required by the claim?",
+  "a": "No other factor accounted for any of the increase",
+  "o": [
+   "All members of the staff supported the new policy from the start",
+   "No other factor accounted for any of the increase",
+   "The previous month had the same number of school days as most months",
+   "The policy was expensive and was paid for from the school's own funds"
+  ],
+  "ans": "No other factor accounted for any of the increase"
+ },
+ {
+  "q": "Cities are often several degrees warmer than the countryside around them, an effect known as the urban heat island. Concrete, asphalt and brick absorb sunlight during the day and release it slowly at night, so city streets cool far less after sunset than open fields do. Trees reduce this effect in two ways: their canopies shade surfaces that would otherwise store heat, and water evaporating from their leaves cools the surrounding air. Planting, however, is not a simple fix. A young tree needs regular watering for its first few years, and a species chosen only because it grows quickly may demand more water than a dry city can spare. Planners therefore increasingly prefer native species, which are adapted to local rainfall, even though they may take longer to provide shade.\n\nThe two ways in which trees cool a city, according to the passage, are",
+  "a": "shading surfaces and cooling the air as water evaporates from their leaves.",
+  "o": [
+   "reducing the traffic on streets and storing rainwater in their roots.",
+   "absorbing heat at night and blocking the wind from the open fields.",
+   "reflecting sunlight back into the sky and lowering the humidity of the air.",
+   "shading surfaces and cooling the air as water evaporates from their leaves."
+  ],
+  "ans": "shading surfaces and cooling the air as water evaporates from their leaves."
+ },
+ {
+  "q": "\" Once bitten, twice shy‎ \" کا اردو متبادل:",
+  "a": "دودھ کا جلا چھاچھ بھی پھونک پھونک کر پیتا ہے۔",
+  "o": [
+   "دودھ کا جلا چھاچھ بھی پھونک پھونک کر پیتا ہے۔",
+   "ایک بار کاٹا گیا آدمی دو بار شرماتا ہے۔",
+   "جیسی کرنی ویسی بھرنی، یہی دنیا کا دستور ہے۔",
+   "دیر آید درست آید، جلدی کا کام شیطان کا۔"
+  ],
+  "ans": "دودھ کا جلا چھاچھ بھی پھونک پھونک کر پیتا ہے۔"
+ },
+ {
+  "q": "The library will now open at 8 am instead of 10 am, so more students will use it before their classes.\n\nThe conclusion depends on which assumption?",
+  "a": "Some students would use the library before classes if it were open.",
+  "o": [
+   "Most students prefer to study at home rather than in the library.",
+   "Some students would use the library before classes if it were open.",
+   "Classes at the college begin at 8 am on every day of the week.",
+   "The library has enough books and seats for all of its members."
+  ],
+  "ans": "Some students would use the library before classes if it were open."
+ },
+ {
+  "q": "Paper was invented in China and, according to a well-known story, the craft reached the Islamic world after the Battle of Talas in 751, when Chinese prisoners taught it in Samarkand. Whatever the truth of the story, paper mills were working in Baghdad by the end of the eighth century. Paper was far cheaper than parchment, which was made from animal skins, and easier to produce in large quantities than papyrus, which grew only in Egypt. As a result, books became more affordable, government offices kept more records, and libraries grew. The change was gradual, however: parchment stayed in use for important documents for a long time, partly because it lasted longer.\n\nThe author’s attitude towards the story of the Battle of Talas is best described as",
+  "a": "cautious: the story is reported but not treated as certain.",
+  "o": [
+   "uninterested: the story is left out as a matter of no importance.",
+   "cautious: the story is reported but not treated as certain.",
+   "dismissive: the story is mocked as a tale that only children believe.",
+   "convinced: the story is presented as a fact proved beyond any doubt."
+  ],
+  "ans": "cautious: the story is reported but not treated as certain."
+ },
+ {
+  "q": "انشائیہ تے افسانے وچ فرق کیہ اے؟",
+  "a": "انشائیہ ذاتی ہلکا پھلکا مضمون، افسانہ کہانی",
+  "o": [
+   "انشائیہ ذاتی ہلکا پھلکا مضمون، افسانہ کہانی",
+   "دوویں منظوم صنفاں نیں، فرق صرف بحر دا اے",
+   "دوویں ڈرامے دیاں قسماں نیں، منظر وکھرے نیں",
+   "انشائیہ کرداراں والی کہانی، افسانہ ذاتی مضمون"
+  ],
+  "ans": "انشائیہ ذاتی ہلکا پھلکا مضمون، افسانہ کہانی"
+ },
+ {
+  "q": "په \"راکړه\" کې \"را\" څه ښيي؟",
+  "a": "چې کړنه لومړي کس (ما) ته ده",
+  "o": [
+   "چې کړنه په راتلونکې زمانه کې ده",
+   "چې کړنه لومړي کس (ما) ته ده",
+   "چې کړنه منفي ده او نه کېږي",
+   "چې کړنه درېیم کس (هغه) ته ده"
+  ],
+  "ans": "چې کړنه لومړي کس (ما) ته ده"
+ },
+ {
+  "q": "شاہ محمد دا جنگ نامہ کیہڑی جنگ بارے اے؟",
+  "a": "پہلی انگریز سکھ جنگ (۱۸۴۵-۴۶ء)",
+  "o": [
+   "کربلا دی جنگ (۶۱ ہجری)",
+   "پانی پت دی پہلی جنگ (۱۵۲۶ء)",
+   "پہلی انگریز سکھ جنگ (۱۸۴۵-۴۶ء)",
+   "جنگ آزادی (۱۸۵۷ء)"
+  ],
+  "ans": "پہلی انگریز سکھ جنگ (۱۸۴۵-۴۶ء)"
+ },
+ {
+  "q": "\"د سپي په غپا کاروان نه درېږي\" برابر انګرېزي متل کوم دی؟",
+  "a": "The dogs bark, but the caravan moves on.‎",
+  "o": [
+   "Let sleeping dogs lie in the sun.‎",
+   "Barking dogs seldom bite a traveller.‎",
+   "The dogs bark, but the caravan moves on.‎",
+   "Every dog has its day, sooner or later.‎"
+  ],
+  "ans": "The dogs bark, but the caravan moves on.‎"
+ },
+ {
+  "q": "ترجیع بند میں ہر بند کے آخر میں:",
+  "a": "ایک ہی شعر بار بار دہرایا جاتا ہے",
+  "o": [
+   "شاعر کا تخلص لازمی طور پر آتا ہے",
+   "ہر بار ایک نیا شعر لایا جاتا ہے",
+   "غزل کا مطلع اور مقطع آتا ہے",
+   "ایک ہی شعر بار بار دہرایا جاتا ہے"
+  ],
+  "ans": "ایک ہی شعر بار بار دہرایا جاتا ہے"
+ },
+ {
+  "q": "Cities are often several degrees warmer than the countryside around them, an effect known as the urban heat island. Concrete, asphalt and brick absorb sunlight during the day and release it slowly at night, so city streets cool far less after sunset than open fields do. Trees reduce this effect in two ways: their canopies shade surfaces that would otherwise store heat, and water evaporating from their leaves cools the surrounding air. Planting, however, is not a simple fix. A young tree needs regular watering for its first few years, and a species chosen only because it grows quickly may demand more water than a dry city can spare. Planners therefore increasingly prefer native species, which are adapted to local rainfall, even though they may take longer to provide shade.\n\nAccording to the passage, why do city streets stay warm after sunset?",
+  "a": "Concrete, asphalt and brick release the heat they stored during the day.",
+  "o": [
+   "Water evaporating from the leaves of trees warms the air after dark.",
+   "Cities receive more hours of direct sunlight than the open fields do.",
+   "Concrete, asphalt and brick release the heat they stored during the day.",
+   "Trees give off at night the warm air that they collected in the day."
+  ],
+  "ans": "Concrete, asphalt and brick release the heat they stored during the day."
+ },
+ {
+  "q": "Sixty adults who drank green tea every day for three months had lower blood pressure at the end than at the start. A doctor concludes that green tea lowers blood pressure.\n\nWhich of the following, if true, most strengthens the doctor’s conclusion?",
+  "a": "A similar group who drank plain hot water over the same three months showed no change in blood pressure.",
+  "o": [
+   "The participants said that they enjoyed the tea and would go on drinking it after the three months.",
+   "A similar group who drank plain hot water over the same three months showed no change in blood pressure.",
+   "Green tea is popular in many countries, and its sales have risen in each of the past ten years.",
+   "Several of the tea drinkers also began to exercise regularly during the three months of the study."
+  ],
+  "ans": "A similar group who drank plain hot water over the same three months showed no change in blood pressure."
+ },
+ {
+  "q": "\"علم بې عمله، ونه بې مېوې\" معنا څه ده؟",
+  "a": "هغه علم چې عمل پرې ونه شي، ګټه نه لري",
+  "o": [
+   "علم او مېوه دواړه په بازار کې ګران دي",
+   "مېوه بې ونې او ونه بې اوبو نه پیدا کېږي",
+   "د ونو کرل د علم تر زده کړې ښه کار دی",
+   "هغه علم چې عمل پرې ونه شي، ګټه نه لري"
+  ],
+  "ans": "هغه علم چې عمل پرې ونه شي، ګټه نه لري"
+ },
+ {
+  "q": "د بني اسرائیلي نظریې پر وړاندې تر ټولو قوي ژبپوهنیز دلیل کوم دی؟",
+  "a": "پښتو یوه ایراني ژبه ده او سامي ګرامر نه لري",
+  "o": [
+   "پښتو د عربي په څېر له ښي لوري لیکل کېږي",
+   "پښتانه مسلمانان دي او عربي نومونه لري",
+   "پښتانه له ډېرې مودې په غرونو کې اوسېږي",
+   "پښتو یوه ایراني ژبه ده او سامي ګرامر نه لري"
+  ],
+  "ans": "پښتو یوه ایراني ژبه ده او سامي ګرامر نه لري"
+ },
+ {
+  "q": "آزاد نظم دی پچھان کیہ اے؟",
+  "a": "وزن تے قافیے دی پابندی توں آزادی",
+  "o": [
+   "ہر بند وچ دو مصرعے تے اکو قافیہ",
+   "وزن تے قافیے دی پابندی توں آزادی",
+   "حروف تہجی دی ترتیب نال لکھے بند",
+   "ہر مصرعے دے اخیر \"ھو\" دا آؤنا"
+  ],
+  "ans": "وزن تے قافیے دی پابندی توں آزادی"
+ },
+ {
+  "q": "Ayesha will pass her driving test, because she has practised with an instructor for three months.\n\nThe argument depends on which assumption?",
+  "a": "Three months of practice with an instructor is enough to pass the test.",
+  "o": [
+   "Three months of practice with an instructor is enough to pass the test.",
+   "Ayesha owns a car and has driven it alone on a busy road.",
+   "Most people in the city fail the driving test at the first attempt.",
+   "The test is held every month at the same place and at the same time."
+  ],
+  "ans": "Three months of practice with an instructor is enough to pass the test."
+ },
+ {
+  "q": "Employees who took a company’s new online training course made fewer errors over the next month than employees who did not. The managers conclude that the course reduces errors.\n\nWhich of the following, if true, most strengthens the conclusion?",
+  "a": "Employees were assigned to the course at random, and both groups had made the same number of errors before it.",
+  "o": [
+   "Many of the employees enjoyed the course and said that they would recommend it to others in the company.",
+   "The course is much cheaper than classroom training and can be taken at any hour of the working day.",
+   "Employees were assigned to the course at random, and both groups had made the same number of errors before it.",
+   "The employees who chose to take the course were already the most careful workers before it began."
+  ],
+  "ans": "Employees were assigned to the course at random, and both groups had made the same number of errors before it."
  }
 ]
