@@ -1360,14 +1360,14 @@ def _cat_active(path):
 # Code version tag (13 Dec 2026): a phone with an old saved app.js or firebase-config.js ran in preview mode after the Firebase
 # switch. Every page now carries the Firebase settings inline and links the code as file?v=<hash>, so a new build is always fresh.
 import hashlib as _hl
-_ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'gre.js', 'mdcat.js', 'community-lib.js', 'community.js', 'community-desk.js', 'career-match.js', 'career.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
+_ASSET_V = _hl.md5(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('app.js', 'revise.js', 'style.css', 'english.js', 'gre.js', 'mdcat.js', 'community-lib.js', 'community.js', 'community-desk.js', 'career-match.js', 'career.js', 'quality-desk.js', 'firebase-config.js') if os.path.exists(os.path.join(SRC, f)))).hexdigest()[:8]
 _FC_SRC = os.path.join(SRC, 'firebase-config.js')
 _FC_INLINE = re.sub(r'/\*.*?\*/', '', open(_FC_SRC).read(), flags=re.S).strip() if os.path.exists(_FC_SRC) else ''
 JOB_CLOSE = {}   # job-advertisement page -> last date (ISO), filled from UPCOMING
 _DESC_SEEN = {}   # SEO (24 Dec 2026): no two pages share a description
 # Search visibility (owner, 29 Dec 2026). NOINDEX: tools, personal screens and app screens with no study text; Google may
 # read them (never block them in robots.txt, or it cannot see the tag) but does not list them, and they stay out of the sitemap.
-NOINDEX = {'login.html', 'account.html', '404.html', 'answer-desk.html', 'offline.html', 'start.html', 'start-exams.html', 'start-more.html',
+NOINDEX = {'login.html', 'account.html', '404.html', 'answer-desk.html', 'quality-desk.html', 'offline.html', 'start.html', 'start-exams.html', 'start-more.html',
            'search.html', 'revision.html', 'community-ask.html', 'community-me.html', 'community-desk.html', 'community-shell.html', 'english/my-progress.html', 'gre/my-progress.html', 'mdcat/my-progress.html', 'mdcat/my-plan.html', 'exams/supreme-court-ldc-protocol-2026.html'}
 # CANON: a page that is over 90% the same text as another page names that page as the original (both stay open to students).
 CANON = {'notes/judicial-law-specific-relief-act-1877/chapter-9-receivers.html': 'notes/judicial-law-code-of-civil-procedure-1908/chapter-11-interim-relief-arrest-and-attachment-before-judgment-injunc',
@@ -1460,7 +1460,7 @@ def page(path, title, desc, body, active='', urdu=False, head_extra='', og='asse
     if _nl: body = body[:_nl.start()] + body[_nl.end():]; appbar = _nl.group(0) + '\n' + appbar
     # Ask Justujuu (owner, 16 Dec 2026): a banner under the header on every page (✕ hides it for 3 days), and at the foot of content pages
     # the questions students asked from that page + an "Ask" link (filled in by app.js from Firestore qa/).
-    no_ask = path in ('ask.html', 'answer-desk.html', 'login.html', 'account.html', '404.html', 'offline.html') or path.startswith(('start', 'community'))
+    no_ask = path in ('ask.html', 'answer-desk.html', 'quality-desk.html', 'login.html', 'account.html', '404.html', 'offline.html') or path.startswith(('start', 'community'))
     # owner's directions, 23 Dec 2026 (item 1): this bar repeated the menu tab, the home-page box and the box at the foot of each page, so it is off.
     askbar = '' if True else (f'<div class="askbar" role="region" aria-label="Ask Justujuu"><div class="wrap"><i aria-hidden="true">🙋</i>'
               f'<p><b>New: Ask Justujuu</b><span>Ask any question about competitive exams, your preparation or your career. The Justujuu team answers.</span><span lang="ur">{ASK_UR}</span></p>'
@@ -1619,6 +1619,11 @@ for _s in data:
             _seen.add(_key); _keep.append(_q)
         _t['qs'] = _keep
 print('final pass: facts brought into line', sum(_ffix.values()), '· exact repeats left out', _dd)
+# 3. owner's "Fresh Directions" (2 Jan 2027): repeats and templates, the words of the law, the Act's name in front (fresh_fixes.py)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fresh_fixes as _FF, qa_status as _QS
+_JUDJ = json.load(open(_JUF, encoding='utf-8'))
+_FF.run(data, _JUDJ)
 for _f in _FACTS:
     for _a, _b2 in _f.get('fix', []):
         if _a not in _fused: print('FACTS WARNING: fix matched nothing:', _f['id'], '|', _a[:80].replace('\n', ' '))
@@ -1671,6 +1676,10 @@ REVIEWED = {
  'Elections Act 2017': '13 December 2026', 'Social Work and Probation': '29 December 2026', 'Punjabi for CSS': '14 December 2026', 'Pashto for CSS': '15 December 2026', 'Urdu for PMS': '11 December 2026',
  'LAT Past Questions': '13 December 2026', 'Business Administration for CSS': '24 December 2026', 'Geography for CSS': '24 December 2026', 'Accountancy and Auditing for CSS': '24 December 2026', 'Computer Science for CSS': '24 December 2026', 'Statistics for CSS': '24 December 2026', 'Town Planning and Urban Management for CSS': '24 December 2026', 'Agriculture and Forestry for CSS': '25 December 2026', 'Applied Mathematics for CSS': '25 December 2026', 'Botany for CSS': '25 December 2026', 'Geology for CSS': '25 December 2026', 'Pure Mathematics for CSS': '25 December 2026', 'Zoology for CSS': '25 December 2026', 'Criminology for CSS': '27 December 2026',
 }
+# check status of every question, for the team's quality desk (quality-desk.html)
+_qst, _qtot = _QS.statuses(data, _JUDJ, REVIEWED)
+json.dump({'date': _dt.date.today().isoformat(), 'names': _QS.NAMES, 's': _qst}, open(os.path.join(PUB, 'data', 'quality.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+print('check status:', {_QS.NAMES[k]: v for k, v in _qtot.most_common()})
 _CD_FILE = os.path.join(os.path.dirname(SRC_JSON), 'content_dates.json')
 CONTENT_DATES = json.load(open(_CD_FILE, encoding='utf-8')) if os.path.exists(_CD_FILE) else {}
 _CD_NEW = {}
@@ -4032,6 +4041,11 @@ write('answer-desk.html', page('answer-desk.html', 'Answer desk | Justujuu', 'Fo
   """<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="ask.html">Ask a question</a> › Answer desk</p><h1>Answer desk</h1>
 <p>For the Justujuu team. New questions wait here until you approve them. <b>Approve and publish</b> puts a question on the site (with your answer, if you have written one; otherwise it shows “Answer coming soon”). Edit spelling before you publish if needed.</p></div></section>
 <section class="band"><div class="wrap" style="max-width:900px"><div id="deskmount"><p class="note">Loading…</p></div></div></section>""", 'ask', head_extra='<meta name="robots" content="noindex">'))
+
+write('quality-desk.html', page('quality-desk.html', 'Quality desk | Justujuu', 'For the Justujuu team: check status of the question bank.',
+  """<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="answer-desk.html">Answer desk</a> › Quality desk</p><h1>Quality desk</h1>
+<p>For the Justujuu team. It shows how each question was checked, which are pending, flagged or corrected, and lets teachers check questions themselves.</p></div></section>
+<section class="band"><div class="wrap" style="max-width:1000px"><div id="qualmount"><p class="note">Loading…</p></div></div></section>""", 'ask', head_extra=f'<meta name="robots" content="noindex"><script src="assets/quality-desk.js?v={_ASSET_V}" defer></script>'))
 
 write('feedback.html', page('feedback.html', 'Feedback | Justujuu', 'Tell Justujuu what helps and what should improve. Approved feedback from students appears on this page.', f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › Feedback</p>
 <h1>Your feedback</h1><p>Justujuu is free and built for students. Tell us what helps you, what is missing and what should improve: a subject, a mistake in an answer, a new exam, anything.</p></div></section>
@@ -6417,7 +6431,7 @@ shutil.copy(os.path.join(SRC, 'revise.js'), os.path.join(PUB, 'assets', 'revise.
 if os.path.exists(os.path.join(SRC, 'english.js')): shutil.copy(os.path.join(SRC, 'english.js'), os.path.join(PUB, 'assets', 'english.js'))
 if os.path.exists(os.path.join(SRC, 'mdcat.js')): shutil.copy(os.path.join(SRC, 'mdcat.js'), os.path.join(PUB, 'assets', 'mdcat.js'))
 if os.path.exists(os.path.join(SRC, 'gre.js')): shutil.copy(os.path.join(SRC, 'gre.js'), os.path.join(PUB, 'assets', 'gre.js'))
-for _f in ('community-lib.js', 'community.js', 'community-desk.js', 'career-match.js', 'career.js'): shutil.copy(os.path.join(SRC, _f), os.path.join(PUB, 'assets', _f))
+for _f in ('community-lib.js', 'community.js', 'community-desk.js', 'career-match.js', 'career.js', 'quality-desk.js'): shutil.copy(os.path.join(SRC, _f), os.path.join(PUB, 'assets', _f))
 if os.path.exists(os.path.join(SRC, 'og.png')): shutil.copy(os.path.join(SRC, 'og.png'), os.path.join(PUB, 'assets', 'og.png'))   # share image for WhatsApp and Facebook
 if os.path.isdir(os.path.join(SRC, 'img')): shutil.copytree(os.path.join(SRC, 'img'), os.path.join(PUB, 'assets', 'img'))
 if os.path.isdir(os.path.join(SRC, 'files')): shutil.copytree(os.path.join(SRC, 'files'), os.path.join(PUB, 'assets', 'files'))
@@ -7184,7 +7198,7 @@ for _sj in data:
     json.dump({'s': [_sj['name']], 't': [[0] + _SI['t'][i][1:] for i in _tx], 'q': [[_mp[q[0]]] + q[1:] for q in _SI['q'] if q[0] in _mp]},
               open(os.path.join(PUB, 'data', 'search', _sj['slug'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 open(os.path.join(PUB, 'data', 'search-mcq.json'), 'w', encoding='utf-8').write(json.dumps(_SI, ensure_ascii=False, separators=(',', ':')))
-_SKIP = re.compile(r'^(start|offline|404|login|account|answer-desk|search)\b')
+_SKIP = re.compile(r'^(start|offline|404|login|account|answer-desk|quality-desk|search)\b')
 _slug2name = {sj['slug']: sj['name'] for sj in data}
 _pages = []
 def _txt(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
@@ -7353,6 +7367,10 @@ service cloud.firestore {
     }
     // reports/{id}: "Report a mistake" on an MCQ or a study note (owner's directions, 23 Dec 2026, item 9). Anyone may send one
     // (no sign-in needed), only in this shape; only the team can read them and mark them resolved on the answer desk.
+    // qareview/{question ID}: a teacher's own check of a question (quality-desk.html). Team only.
+    match /qareview/{id} {
+      allow read, write: if isStaff();
+    }
     match /reports/{id} {
       allow create: if request.resource.data.keys().hasOnly(['kind', 'q', 'opts', 'ans', 'page', 'ptitle', 'topic', 'problem', 'name', 'at', 'status'])
         && request.resource.data.kind in ['mcq', 'notes']

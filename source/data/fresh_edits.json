@@ -1,0 +1,60 @@
+[
+ {
+  "q": "The average age of a family of 5 is 24 years. If the youngest member is 8 years old, the average age of the family at the time of the youngest member's birth was:",
+  "a": "20 years",
+  "ex": "The total of the five ages is now 5 × 24 = 120 years. Without the youngest it is 120 − 8 = 112. Eight years ago the other four were 4 × 8 = 32 years younger in all: 112 − 32 = 80, and 80 ÷ 4 = 20 years."
+ },
+ {
+  "q": "Since the Earth turns through 360° in 24 hours, local time changes by how much for each degree of longitude?",
+  "a": "4 minutes",
+  "ex": "24 hours = 24 × 60 = 1,440 minutes for 360°, and 1,440 ÷ 360 = 4 minutes for each degree. Places to the east are ahead in time."
+ },
+ {
+  "q": "Evaluate (7 + 9)² − (7 − 9)².",
+  "a": "252",
+  "ex": "(a + b)² − (a − b)² = 4ab = 4 × 7 × 9 = 252. Check: 16² − (−2)² = 256 − 4 = 252."
+ },
+ {
+  "q": "Evaluate (4 + 15)² − (4 − 15)².",
+  "a": "240",
+  "ex": "(a + b)² − (a − b)² = 4ab = 4 × 4 × 15 = 240. Check: 19² − (−11)² = 361 − 121 = 240."
+ },
+ {
+  "q": "Evaluate (6 + 9)² − (6 − 9)².",
+  "a": "216",
+  "ex": "(a + b)² − (a − b)² = 4ab = 4 × 6 × 9 = 216. Check: 15² − (−3)² = 225 − 9 = 216."
+ },
+ {
+  "q": "Evaluate (2 + 4)² − (2 − 4)².",
+  "a": "32",
+  "ex": "(a + b)² − (a − b)² = 4ab = 4 × 2 × 4 = 32. Check: 6² − (−2)² = 36 − 4 = 32."
+ },
+ {
+  "q": "Evaluate (8 + 12)² − (8 − 12)².",
+  "a": "384",
+  "ex": "(a + b)² − (a − b)² = 4ab = 4 × 8 × 12 = 384. Check: 20² − (−4)² = 400 − 16 = 384."
+ },
+ {
+  "q": "Evaluate (9 + 13)² − (9 − 13)².",
+  "a": "468",
+  "ex": "(a + b)² − (a − b)² = 4ab = 4 × 9 × 13 = 468. Check: 22² − (−4)² = 484 − 16 = 468."
+ },
+ {
+  "q": "By the Woodward–Fieser rules, the base value for an acyclic conjugated diene is:",
+  "a": "214 nm",
+  "o": [
+   "253 nm",
+   "214 nm",
+   "239 nm",
+   "202 nm"
+  ],
+  "ans": "214 nm",
+  "ex": "Most tables give 214 nm for an acyclic or heteroannular diene (some books print 215 or 217 nm), and 253 nm for a homoannular one. Add 5 nm for each alkyl group or ring residue and for each exocyclic double bond, and 30 nm for each extra conjugated double bond."
+ },
+ {
+  "q": "Under Art.65 QSO, opinion expressed by conduct about the relationship of persons is relevant, but it is not sufficient to prove:",
+  "a": "A marriage in proceedings for divorce or for bigamy",
+  "nq": "Under Art.64 QSO, opinion expressed by conduct about the relationship of persons is relevant, but it is not sufficient to prove:",
+  "ex": "The proviso to Article 64 QSO: such an opinion is not enough to prove a marriage in proceedings under the Divorce Act, 1869, or in a prosecution for bigamy under sections 494 or 495 PPC, where strict proof is needed. Article 65 deals with the grounds of an opinion."
+ }
+]

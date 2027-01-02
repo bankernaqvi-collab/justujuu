@@ -23,7 +23,7 @@
   // different questions no longer share an ID. Same as app.js qid(). Old revision lists are re-keyed once (migrate()).
   const hash = s => { let h = 5381, f = 0x811c9dc5; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); h = ((h << 5) + h + c) | 0; f = Math.imul(f ^ c, 0x01000193); }
     return 'q' + (h >>> 0).toString(36).padStart(7, '0') + ((f >>> 0) & 0xfffff).toString(36).padStart(4, '0'); };
-  const keyOf = q => hash(q.q + '|' + q.o[q.a]);
+  const keyOf = q => hash(String(q.q).replace(/^\[[^\]]*(?:Act|Ordinance|Order|Code|Constitution|laws)\b[^\]]*\] /, '') + '|' + q.o[q.a]);   // without the Act's name in front, as app.js qid()
   const qidOf = q => 'JJ-' + keyOf(q).slice(1).toUpperCase();   // the question's ID, as app.js qid()
   (function migrate() {
     if (LS.get('jj_keys', 0) >= 2) return;

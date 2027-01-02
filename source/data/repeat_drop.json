@@ -1,0 +1,2714 @@
+[
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? A cost formula that assumes the earliest purchased or produced inventory is sold first.",
+"a": "FIFO",
+"keep": "Which inventory method assumes earliest purchases are sold first?"
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? Risk that audit procedures fail to detect an existing material misstatement.",
+"a": "Detection risk",
+"keep": "Which concept or standard corresponds to the following: risk that audit procedures fail to detect existing material misstatement?"
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? Checking the mathematical accuracy of a document or record.",
+"a": "Recalculation",
+"keep": "Which term or concept best matches this description? The auditor independently checks mathematical accuracy."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? Independent execution of a control or procedure originally performed by the entity.",
+"a": "Reperformance",
+"keep": "Which term or concept best matches this description? The auditor independently executes a control or procedure originally performed by the entity."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? Systematic allocation of the depreciable amount over useful life.",
+"a": "Depreciation",
+"keep": "Which term, standard or provision best matches this description? Systematic allocation of the depreciable amount of a tangible asset over its useful life."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? Systematic allocation of the depreciable amount of a finite-life intangible asset.",
+"a": "Amortisation",
+"keep": "Which term, standard or provision best matches this description? Systematic allocation of the depreciable amount of a finite-life intangible asset over its useful life."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term, standard or provision best matches this description? Estimated selling price less estimated completion and selling costs.",
+"a": "Net realisable value",
+"keep": "Which term or concept best matches this description? Estimated selling price less estimated completion costs and costs necessary to make the sale."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term, standard or provision best matches this description? A possible obligation or a present obligation not recognised because relevant recognition conditions are unmet.",
+"a": "Contingent liability",
+"keep": "Which term or concept best matches this description? A possible obligation or a present obligation not recognised because the relevant recognition criteria are unmet."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? A modified opinion arising from misstatements that are both material and pervasive.",
+"a": "Adverse opinion",
+"keep": "Which term or concept best matches this description? Opinion for identified misstatements that are both material and pervasive."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? The benchmark used to evaluate the audited subject matter.",
+"a": "Audit criteria",
+"keep": "Which term or concept best matches this description? Benchmarks used to evaluate the subject matter of an engagement."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? Susceptibility of an assertion to material misstatement before considering related controls.",
+"a": "Inherent risk",
+"keep": "Which concept, institution or provision matches this description? Susceptibility to material misstatement before considering related controls."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which concept, institution or provision matches this description? A private interest that could improperly influence official duties.",
+"a": "Conflict of interest",
+"keep": "Which term or concept best matches this description? Situation in which private interests could improperly influence official duties."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which concept, institution or provision matches this description? The extent to which intended objectives or outcomes are achieved.",
+"a": "Effectiveness",
+"keep": "Which term or concept best matches this description? Extent to which intended objectives and outcomes are achieved."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which concept, institution or provision matches this description? The international organisation of supreme audit institutions.",
+"a": "INTOSAI",
+"keep": "Which term or concept best matches this description? International Organization of Supreme Audit Institutions."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? The question or intended assurance that the audit seeks to address.",
+"a": "Audit objective",
+"keep": "Which term or concept best matches this description? Question or purpose that an engagement seeks to address."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? The quantity of supporting information needed to justify an audit conclusion.",
+"a": "Sufficiency of evidence",
+"keep": "Which term or concept best matches this description? Measure of the quantity of audit evidence."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? The actual or potential financial, operational or other consequence of an identified deficiency.",
+"a": "Effect",
+"keep": "Which term or concept best matches this description? Actual or potential consequence of a finding."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which concept, institution or provision matches this description? The constitutional provision requiring the federal annual budget statement.",
+"a": "Article 80",
+"keep": "Which term or concept best matches this description? The provision requiring the federal annual budget statement."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? The provision governing procedure concerning the federal annual budget statement.",
+"a": "Article 82",
+"keep": "Which concept, institution or provision matches this description? The constitutional provision governing the procedure relating to the federal annual budget statement."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which concept, institution or provision matches this description? The constitutional provision concerning federal supplementary and excess grants.",
+"a": "Article 84",
+"keep": "Which term or concept best matches this description? The provision concerning federal supplementary and excess grants."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which concept, institution or provision matches this description? The constitutional provision requiring the provincial annual budget statement.",
+"a": "Article 120",
+"keep": "Which term or concept best matches this description? The constitutional provision requiring a provincial annual budget statement."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which term or concept best matches this description? Statements comparing authorised budget provision with actual expenditure.",
+"a": "Appropriation accounts",
+"keep": "Which term or concept best matches this description? Accounts comparing authorised grants or appropriations with actual expenditure."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which concept, institution or provision matches this description? The constitutional provision concerning submission and legislative laying of Auditor-General reports.",
+"a": "Article 171",
+"keep": "Which term or concept best matches this description? The constitutional provision specifying submission and legislative presentation of Auditor-General reports."
+},
+{
+"s": "Accounting, Auditing and Public Finance",
+"q": "Which concept, institution or provision matches this description? An improper benefit offered, requested or accepted to influence an official act.",
+"a": "Bribery",
+"keep": "Which concept, institution or provision matches this description? Offering or accepting an improper benefit to influence a decision."
+},
+{
+"s": "Anthropology for CSS",
+"q": "Coming of Age in Samoa (1928) was written by:",
+"a": "Margaret Mead",
+"keep": "Coming of Age in Samoa (1928), a classic of the culture and personality school, was written by:"
+},
+{
+"s": "Anthropology for CSS",
+"q": "The view that national and ethnic ties rest on deep “givens” of blood, language and religion is:",
+"a": "Primordialism",
+"keep": "The view that ethnic ties rest on deep, emotional “givens” of blood, language and custom is:"
+},
+{
+"s": "Biological Sciences",
+"q": "The cell wall of fungi is made of:",
+"a": "Chitin",
+"keep": "The cell walls of fungi are made of:"
+},
+{
+"s": "Biological Sciences",
+"q": "Mature mammalian red blood cells lack a:",
+"a": "Nucleus",
+"keep": "Mature human red blood cells lack a:"
+},
+{
+"s": "Biological Sciences",
+"q": "The three-domain system was proposed by:",
+"a": "Carl Woese",
+"keep": "The three-domain system (Bacteria, Archaea, Eukarya) was proposed by:"
+},
+{
+"s": "Biological Sciences",
+"q": "Green fluorescent protein (GFP), widely used as a marker in biology, was first isolated from a:",
+"a": "Jellyfish",
+"keep": "Green fluorescent protein (GFP), widely used to tag proteins inside cells, was first isolated from a:"
+},
+{
+"s": "Biological Sciences",
+"q": "Diatoms are protists whose cell walls are made of:",
+"a": "Silica",
+"keep": "The cell walls of diatoms are made of:"
+},
+{
+"s": "Biological Sciences",
+"q": "The gene on the human Y chromosome that triggers the development of testes is:",
+"a": "SRY",
+"keep": "The gene on the Y chromosome that triggers male development in humans is:"
+},
+{
+"s": "Biological Sciences",
+"q": "The human genome (haploid) contains approximately:",
+"a": "3 billion base pairs",
+"keep": "The haploid human genome contains about:"
+},
+{
+"s": "Biological Sciences",
+"q": "The karyotype of a person with Turner syndrome is:",
+"a": "45,X",
+"keep": "Turner syndrome has the karyotype:"
+},
+{
+"s": "Biological Sciences",
+"q": "The karyotype of a person with Klinefelter syndrome is:",
+"a": "47,XXY",
+"keep": "Klinefelter syndrome has the karyotype:"
+},
+{
+"s": "Biological Sciences",
+"q": "The X-ray image \"Photo 51\" of DNA was produced in the lab of:",
+"a": "Rosalind Franklin",
+"keep": "\"Photo 51\", the X-ray image key to the DNA structure, was taken in the lab of:"
+},
+{
+"s": "Biological Sciences",
+"q": "Hair and nails are made mainly of the protein:",
+"a": "Keratin",
+"keep": "Hair and nails are made mainly of:"
+},
+{
+"s": "Biological Sciences",
+"q": "The total number of codons is:",
+"a": "64",
+"keep": "The total number of codons in the genetic code is:"
+},
+{
+"s": "Biological Sciences",
+"q": "The normal fasting blood glucose level in a healthy adult is about:",
+"a": "70–100 mg/dL",
+"keep": "The normal fasting blood glucose of a healthy adult is about:"
+},
+{
+"s": "Biological Sciences",
+"q": "Vitamin C is needed by the body for the synthesis of:",
+"a": "Collagen",
+"keep": "Vitamin C is needed for the proper synthesis of:"
+},
+{
+"s": "Biological Sciences",
+"q": "The enzyme that fixes carbon dioxide in the Calvin cycle is:",
+"a": "RuBisCO",
+"keep": "The enzyme that fixes carbon dioxide in the Calvin cycle, thought to be the most abundant protein on Earth, is:"
+},
+{
+"s": "Biological Sciences",
+"q": "Nucleic acids were first isolated in 1869, as \"nuclein\", by:",
+"a": "Friedrich Miescher",
+"keep": "Nucleic acid (called \"nuclein\") was first isolated in 1869 by:"
+},
+{
+"s": "Biological Sciences",
+"q": "The two strands of a DNA double helix run in opposite directions, so they are said to be:",
+"a": "Antiparallel",
+"keep": "The two strands of a DNA double helix run:"
+},
+{
+"s": "Biological Sciences",
+"q": "Humans have roughly how many protein-coding genes?",
+"a": "20,000",
+"keep": "The human genome contains about how many protein-coding genes?"
+},
+{
+"s": "Biological Sciences",
+"q": "The number of protein-coding genes in the human genome is estimated at about:",
+"a": "20,000",
+"keep": "The human genome contains about how many protein-coding genes?"
+},
+{
+"s": "Biological Sciences",
+"q": "The human genome is now thought to contain roughly how many protein-coding genes?",
+"a": "20,000",
+"keep": "The human genome contains about how many protein-coding genes?"
+},
+{
+"s": "Biological Sciences",
+"q": "In eukaryotes, the non-coding sequences removed from pre-mRNA during splicing are called:",
+"a": "Introns",
+"keep": "The non-coding intervening sequences removed from a pre-mRNA are called:"
+},
+{
+"s": "Biological Sciences",
+"q": "DNA fingerprinting was developed in 1984 by:",
+"a": "Alec Jeffreys",
+"keep": "The technique of DNA fingerprinting was developed in 1984 by:"
+},
+{
+"s": "Biological Sciences",
+"q": "Starfish belong to the phylum:",
+"a": "Echinodermata",
+"keep": "The starfish belongs to the phylum:"
+},
+{
+"s": "Biological Sciences",
+"q": "Deosai National Park is mainly known for protecting the:",
+"a": "Himalayan brown bear",
+"keep": "Deosai National Park is famous for protecting the:"
+},
+{
+"s": "Biological Sciences",
+"q": "Plants adapted to grow in salty soils, such as mangroves, are called:",
+"a": "Halophytes",
+"keep": "Plants adapted to salty soils are:"
+},
+{
+"s": "Biological Sciences",
+"q": "Insectivorous plants such as the pitcher plant trap insects mainly to obtain:",
+"a": "Nitrogen",
+"keep": "Insectivorous plants trap and digest insects mainly to obtain:"
+},
+{
+"s": "Biological Sciences",
+"q": "The smallest flowering plant in the world belongs to the genus:",
+"a": "Wolffia",
+"keep": "The smallest flowering plant in the world is:"
+},
+{
+"s": "Biological Sciences",
+"q": "Pakistan's national tree is the:",
+"a": "Deodar",
+"keep": "The national tree of Pakistan is the:"
+},
+{
+"s": "Biological Sciences",
+"q": "Roundworms such as Ascaris belong to the phylum:",
+"a": "Nematoda",
+"keep": "The roundworm Ascaris belongs to the phylum:"
+},
+{
+"s": "Biological Sciences",
+"q": "The largest phylum of the animal kingdom is:",
+"a": "Arthropoda",
+"keep": "The largest phylum of animals is:"
+},
+{
+"s": "Biological Sciences",
+"q": "In insects, the main excretory organs are the:",
+"a": "Malpighian tubules",
+"keep": "The main excretory organs of insects are the:"
+},
+{
+"s": "Biological Sciences",
+"q": "Hazarganji-Chiltan National Park near Quetta protects the:",
+"a": "Chiltan wild goat (markhor)",
+"keep": "Hazarganji-Chiltan National Park near Quetta was established mainly to protect the:"
+},
+{
+"s": "Biological Sciences",
+"q": "Kirthar National Park in Sindh is known for its population of:",
+"a": "Sindh ibex",
+"keep": "Kirthar National Park in Sindh is known for the:"
+},
+{
+"s": "Biological Sciences",
+"q": "Laying eggs in the nests of other birds (brood parasitism) is shown by the:",
+"a": "Cuckoo",
+"keep": "Laying eggs in the nests of other birds (brood parasitism) is a well-known habit of the:"
+},
+{
+"s": "Biological Sciences",
+"q": "Normal blood pressure is about:",
+"a": "120/80 mmHg",
+"keep": "The normal blood pressure of a healthy adult is about:"
+},
+{
+"s": "Biological Sciences",
+"q": "Elephantiasis (filariasis) is caused by the roundworm:",
+"a": "Wuchereria bancrofti",
+"keep": "Lymphatic filariasis (elephantiasis) is caused by:"
+},
+{
+"s": "Biological Sciences",
+"q": "The dominant mangrove species in the Indus Delta is:",
+"a": "Avicennia marina",
+"keep": "The dominant mangrove species of the Indus Delta is:"
+},
+{
+"s": "Biological Sciences",
+"q": "Pakistan has how many Ramsar sites?",
+"a": "19",
+"keep": "Pakistan has designated about how many wetlands as Ramsar sites?"
+},
+{
+"s": "Biological Sciences",
+"q": "Lal Suhanra National Park is located in district:",
+"a": "Bahawalpur",
+"keep": "Lal Suhanra National Park is in:"
+},
+{
+"s": "Biological Sciences",
+"q": "World Environment Day is observed every year on:",
+"a": "5 June",
+"keep": "World Environment Day is observed on:"
+},
+{
+"s": "Biological Sciences",
+"q": "The Pakistan Environmental Protection Act was enacted in:",
+"a": "1997",
+"keep": "The Pakistan Environmental Protection Act was passed in:"
+},
+{
+"s": "Biological Sciences",
+"q": "The national fish of Pakistan is the:",
+"a": "Mahseer",
+"keep": "Pakistan's national fish is the:"
+},
+{
+"s": "Biological Sciences",
+"q": "The scientist who announced the birth of gene-edited babies in 2018 was:",
+"a": "He Jiankui",
+"keep": "The scientist who announced gene-edited twin babies in 2018 was:"
+},
+{
+"s": "Biological Sciences",
+"q": "The Human Genome Project was formally launched in:",
+"a": "1990",
+"keep": "The Human Genome Project formally began in:"
+},
+{
+"s": "Biological Sciences",
+"q": "The Cas9 protein most commonly used in genome editing comes from the bacterium:",
+"a": "Streptococcus pyogenes",
+"keep": "The Cas9 enzyme most used in genome editing comes from:"
+},
+{
+"s": "Biological Sciences",
+"q": "The last known thylacine (Tasmanian tiger) died in captivity in:",
+"a": "1936",
+"keep": "The last known thylacine died in captivity in:"
+},
+{
+"s": "Computer Science and Information Technology",
+"q": "Herman Hollerith's punched-card tabulating machine was first used to process the United States census of:",
+"a": "1890",
+"keep": "Herman Hollerith's punched-card tabulating machine was first used on a large scale for the US census of:"
+},
+{
+"s": "Computer Science and Information Technology",
+"q": "Microsoft ended mainstream support for Windows 10 on:",
+"a": "14 October 2025",
+"keep": "Microsoft's end of support for Windows 10 fell on:"
+},
+{
+"s": "Computer Science and Information Technology",
+"q": "SSH, used for secure remote login, normally uses port:",
+"a": "22",
+"keep": "SSH, which provides secure remote login, uses the default port:"
+},
+{
+"s": "Computer Science and Information Technology",
+"q": "Microsoft's cloud platform is:",
+"a": "Azure",
+"keep": "Microsoft's cloud computing platform is called:"
+},
+{
+"s": "Computer Science and Information Technology",
+"q": "Under the PECA (Amendment) Act 2025, intentionally spreading fake or false information online is punishable with imprisonment of up to:",
+"a": "3 years",
+"keep": "Under the PECA (Amendment) Act 2025, intentionally spreading false information online can be punished with imprisonment of up to:"
+},
+{
+"s": "Computer Science and Information Technology",
+"q": "The ILOVEYOU worm of 2000 originated from:",
+"a": "The Philippines",
+"keep": "The 'ILOVEYOU' worm of 2000, which spread through email attachments, originated in:"
+},
+{
+"s": "Computer Science and Information Technology",
+"q": "The EU's AI Act entered into force on:",
+"a": "1 August 2024",
+"keep": "The European Union's AI Act entered into force on:"
+},
+{
+"s": "Computer Science and Information Technology",
+"q": "The UN General Assembly's first resolution on AI (March 2024) was led by:",
+"a": "The United States",
+"keep": "The UN General Assembly's first resolution on artificial intelligence, adopted in March 2024, was led by:"
+},
+{
+"s": "Computer Science and Information Technology",
+"q": "OpenAI's text-to-video model, first shown in 2024, is:",
+"a": "Sora",
+"keep": "OpenAI's text-to-video model first unveiled in February 2024 is called:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan and China established diplomatic relations on:",
+"a": "21 May 1951",
+"keep": "Pakistan and the People’s Republic of China established diplomatic relations on:"
+},
+{
+"s": "Current Affairs",
+"q": "The Pakistan–Afghanistan peace talks hosted by China in April 2026 were held in:",
+"a": "Urumqi",
+"keep": "The China-hosted talks between Pakistan and Afghanistan in March–April 2026 were held in:"
+},
+{
+"s": "Current Affairs",
+"q": "China hosted Pakistan-Afghanistan talks in April 2026 in:",
+"a": "Urumqi",
+"keep": "The China-hosted talks between Pakistan and Afghanistan in March–April 2026 were held in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Pakistan–China boundary agreement was signed on:",
+"a": "2 March 1963",
+"keep": "The Sino-Pakistan Boundary Agreement was signed on:"
+},
+{
+"s": "Current Affairs",
+"q": "In September 2024 the IMF approved for Pakistan a 37-month Extended Fund Facility worth:",
+"a": "$7 billion",
+"keep": "Pakistan’s 37-month Extended Fund Facility with the IMF, approved in September 2024, is worth about:"
+},
+{
+"s": "Current Affairs",
+"q": "The 2026 Commonwealth Games were held in:",
+"a": "Glasgow",
+"keep": "Where were the 2026 Commonwealth Games held?"
+},
+{
+"s": "Current Affairs",
+"q": "The planned full capacity of the Dasu hydropower project on the Indus is:",
+"a": "4,320 MW",
+"keep": "The planned capacity of Dasu Hydropower Project is:"
+},
+{
+"s": "Current Affairs",
+"q": "The capacity of the Neelum-Jhelum Hydropower Project is:",
+"a": "969 MW",
+"keep": "Pakistan's Neelum-Jhelum hydropower project has a capacity of:"
+},
+{
+"s": "Current Affairs",
+"q": "The installed capacity of Pakistan's Neelum–Jhelum hydropower project is:",
+"a": "969 MW",
+"keep": "Pakistan's Neelum-Jhelum hydropower project has a capacity of:"
+},
+{
+"s": "Current Affairs",
+"q": "Natural gas was discovered at Sui in:",
+"a": "1952",
+"keep": "Sui gas was discovered in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Islamic Development Bank is headquartered in:",
+"a": "Jeddah",
+"keep": "The headquarters of the Islamic Development Bank is in:"
+},
+{
+"s": "Current Affairs",
+"q": "Workers' remittances in FY2024-25 were about:",
+"a": "$38 billion",
+"keep": "In FY2024-25 Pakistan received record workers' remittances of about:"
+},
+{
+"s": "Current Affairs",
+"q": "The first Pakistan–China Free Trade Agreement was signed in:",
+"a": "2006",
+"keep": "Pakistan signed its free trade agreement with China in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Special Investment Facilitation Council (SIFC) was set up in:",
+"a": "2023",
+"keep": "Pakistan set up the Special Investment Facilitation Council (SIFC), largely to attract Gulf investment, in:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan's Special Investment Facilitation Council (SIFC) was set up in:",
+"a": "2023",
+"keep": "Pakistan set up the Special Investment Facilitation Council (SIFC), largely to attract Gulf investment, in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Roshan Digital Account scheme for overseas Pakistanis was launched in:",
+"a": "2020",
+"keep": "The Roshan Digital Account was launched in:"
+},
+{
+"s": "Current Affairs",
+"q": "Provinces' share of the divisible pool under the 7th NFC Award (from 2011-12):",
+"a": "57.5%",
+"keep": "Under the 7th NFC Award, the provinces' share in the divisible pool from 2011-12 onwards is:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the 7th NFC Award, Punjab's share in the provincial pool is:",
+"a": "51.74%",
+"keep": "Under the 7th NFC Award, Punjab's share among the provinces is:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the 7th NFC Award, the weight given to population in horizontal distribution is:",
+"a": "82%",
+"keep": "Weight given to population in the 7th NFC Award:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the 7th NFC Award, population was given a weight of:",
+"a": "82%",
+"keep": "Weight given to population in the 7th NFC Award:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the 7th NFC Award, Khyber Pakhtunkhwa received an additional 1% of the divisible pool on account of:",
+"a": "The war on terror",
+"keep": "Under the 7th NFC Award, Khyber Pakhtunkhwa gets an additional 1% for:"
+},
+{
+"s": "Current Affairs",
+"q": "Guddu Barrage was completed in:",
+"a": "1962",
+"keep": "Guddu Barrage on the Indus was completed in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Indus Waters Treaty of 1960 between Pakistan and India was brokered by the:",
+"a": "World Bank",
+"keep": "The Indus Waters Treaty of 1960 was brokered by the:"
+},
+{
+"s": "Current Affairs",
+"q": "Built under the Indus Basin Project after the Indus Waters Treaty, Mangla Dam is on the river:",
+"a": "Jhelum",
+"keep": "Mangla Dam is built on the river:"
+},
+{
+"s": "Current Affairs",
+"q": "The 720 MW Karot hydropower project is on the:",
+"a": "Jhelum",
+"keep": "The 720 MW Karot Hydropower Project, the first CPEC hydropower project, is on the river:"
+},
+{
+"s": "Current Affairs",
+"q": "Mirani Dam in Balochistan is built on the:",
+"a": "Dasht River",
+"keep": "Mirani Dam is built on the:"
+},
+{
+"s": "Current Affairs",
+"q": "The CPEC special economic zone Allama Iqbal Industrial City is located in:",
+"a": "Faisalabad",
+"keep": "Allama Iqbal Industrial City, a CPEC special economic zone, is located near:"
+},
+{
+"s": "Current Affairs",
+"q": "The K-2 and K-3 nuclear power units at Karachi are based on the Chinese reactor design:",
+"a": "Hualong One",
+"keep": "Pakistan's K-2 and K-3 nuclear power plants, built with Chinese help, use which reactor design?"
+},
+{
+"s": "Current Affairs",
+"q": "Karachi's K-2 and K-3 nuclear power units use the Chinese reactor design called:",
+"a": "Hualong One",
+"keep": "Pakistan's K-2 and K-3 nuclear power plants, built with Chinese help, use which reactor design?"
+},
+{
+"s": "Current Affairs",
+"q": "The TAPI gas pipeline originates in:",
+"a": "Turkmenistan",
+"keep": "TAPI is a gas pipeline from:"
+},
+{
+"s": "Current Affairs",
+"q": "The CASA-1000 project is designed to bring surplus electricity to Pakistan from:",
+"a": "Kyrgyzstan and Tajikistan",
+"keep": "The CASA-1000 project will bring electricity to Pakistan from:"
+},
+{
+"s": "Current Affairs",
+"q": "The Iran–Pakistan gas pipeline project is popularly called the:",
+"a": "Peace Pipeline",
+"keep": "The Iran–Pakistan gas pipeline is also called the:"
+},
+{
+"s": "Current Affairs",
+"q": "The Iran–Pakistan gas pipeline is popularly known as the:",
+"a": "Peace Pipeline",
+"keep": "The Iran–Pakistan gas pipeline is also called the:"
+},
+{
+"s": "Current Affairs",
+"q": "The company that mines Thar Coal Block-II is:",
+"a": "Sindh Engro Coal Mining Company",
+"keep": "Thar Coal Block-II is being developed by:"
+},
+{
+"s": "Current Affairs",
+"q": "The New Gwadar International Airport was built with grant assistance from:",
+"a": "China",
+"keep": "The New Gwadar International Airport was built mainly with a grant from:"
+},
+{
+"s": "Current Affairs",
+"q": "In May 2025, the IMF approved a Resilience and Sustainability Facility for Pakistan of about:",
+"a": "$1.4 billion",
+"keep": "In May 2025, the IMF approved climate financing for Pakistan under the Resilience and Sustainability Facility of about:"
+},
+{
+"s": "Current Affairs",
+"q": "The Post-Disaster Needs Assessment put total damages and losses from the 2022 floods at about:",
+"a": "$30 billion",
+"keep": "The post-disaster needs assessment put total damage and losses from Pakistan's 2022 floods at about:"
+},
+{
+"s": "Current Affairs",
+"q": "The Post-Disaster Needs Assessment of the 2022 floods estimated total damages and losses at about:",
+"a": "$30 billion",
+"keep": "The post-disaster needs assessment put total damage and losses from Pakistan's 2022 floods at about:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan's population according to Census 2023 is:",
+"a": "241.5 million",
+"keep": "Pakistan's population according to the 2023 census was about:"
+},
+{
+"s": "Current Affairs",
+"q": "The Ehsaas Programme was launched in:",
+"a": "2019",
+"keep": "The Ehsaas social protection programme was launched in:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan's population according to Census 2017 was:",
+"a": "207.7 million",
+"keep": "Pakistan's total population in Census 2017 was about:"
+},
+{
+"s": "Current Affairs",
+"q": "The urban share of the population in Census 2023 is about:",
+"a": "38.8%",
+"keep": "Pakistan's urban population share in Census 2023 is about:"
+},
+{
+"s": "Current Affairs",
+"q": "On which date is World Population Day observed annually?",
+"a": "11 July",
+"keep": "World Population Day is observed on:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan's literacy rate reported in the Economic Survey 2025-26 is:",
+"a": "63%",
+"keep": "Pakistan's literacy rate according to the Economic Survey 2025-26 is:"
+},
+{
+"s": "Current Affairs",
+"q": "Universal health insurance through the Sehat Card was first extended to an entire province's population in:",
+"a": "Khyber Pakhtunkhwa",
+"keep": "The first province to give universal health insurance through the Sehat Card was:"
+},
+{
+"s": "Current Affairs",
+"q": "The Prevention of Electronic Crimes Act (PECA) was enacted in:",
+"a": "2016",
+"keep": "The Prevention of Electronic Crimes Act (PECA) was first passed in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Faisal Mosque in Islamabad was designed by the Turkish architect:",
+"a": "Vedat Dalokay",
+"keep": "Faisal Mosque, Islamabad, was designed by:"
+},
+{
+"s": "Current Affairs",
+"q": "The Council of Common Interests approved the results of Census 2023 in:",
+"a": "August 2023",
+"keep": "The final results of Census 2023 were approved by the Council of Common Interests in:"
+},
+{
+"s": "Current Affairs",
+"q": "According to Census 2023, the population of Punjab is about:",
+"a": "127.7 million",
+"keep": "Punjab's population in Census 2023 is about:"
+},
+{
+"s": "Current Affairs",
+"q": "According to Census 2023, the population of Sindh is about:",
+"a": "55.7 million",
+"keep": "Sindh's population in Census 2023 is about:"
+},
+{
+"s": "Current Affairs",
+"q": "According to Census 2023, the single most populous district of Pakistan is:",
+"a": "Lahore",
+"keep": "Pakistan's most populous district in Census 2023 is:"
+},
+{
+"s": "Current Affairs",
+"q": "The Indus Hospital in Karachi, which provides free medical care, was founded by:",
+"a": "Dr Abdul Bari Khan",
+"keep": "The Indus Hospital, Karachi, which provides free treatment, was founded by:"
+},
+{
+"s": "Current Affairs",
+"q": "The Layton Rahmatulla Benevolent Trust (LRBT) is known for free treatment of:",
+"a": "Eye diseases",
+"keep": "The Layton Rahmatulla Benevolent Trust (LRBT) provides free treatment of:"
+},
+{
+"s": "Current Affairs",
+"q": "Seats reserved for women in the Punjab Assembly:",
+"a": "66",
+"keep": "The number of seats reserved for women in the Provincial Assembly of Punjab is:"
+},
+{
+"s": "Current Affairs",
+"q": "Benazir Bhutto became the first woman Prime Minister of a Muslim-majority country in:",
+"a": "1988",
+"keep": "Benazir Bhutto first became Prime Minister of Pakistan in:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan was granted the EU's GSP Plus status in:",
+"a": "2014",
+"keep": "Pakistan has enjoyed the EU's GSP Plus trade preference status since:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan's first official Multidimensional Poverty Index report (2016) put the national poverty headcount at about:",
+"a": "38.8%",
+"keep": "Pakistan's first official Multidimensional Poverty Index report (2016) put the share of the population in multidimensional poverty at:"
+},
+{
+"s": "Current Affairs",
+"q": "The Aga Khan Rural Support Programme (AKRSP), started in 1982 in the Northern Areas, was led by its founding General Manager:",
+"a": "Shoaib Sultan Khan",
+"keep": "The Aga Khan Rural Support Programme, started in 1982, was led by:"
+},
+{
+"s": "Current Affairs",
+"q": "The National Action Plan (2014) had:",
+"a": "20 points",
+"keep": "The National Action Plan adopted after the Army Public School attack (December 2014) has:"
+},
+{
+"s": "Current Affairs",
+"q": "The National Counter Terrorism Authority (NACTA) was given statutory status through the NACTA Act in:",
+"a": "2013",
+"keep": "The National Counter Terrorism Authority (NACTA) Act was passed in:"
+},
+{
+"s": "Current Affairs",
+"q": "General Asim Munir was promoted to the rank of Field Marshal in:",
+"a": "May 2025",
+"keep": "Asim Munir was promoted to Field Marshal in:"
+},
+{
+"s": "Current Affairs",
+"q": "Operation Radd-ul-Fasaad was launched in:",
+"a": "2017",
+"keep": "Operation Radd-ul-Fasaad began in:"
+},
+{
+"s": "Current Affairs",
+"q": "Net hydel profits are paid to the provinces under Article:",
+"a": "161",
+"keep": "Net profits from hydroelectric power stations are paid to the provinces under Article:"
+},
+{
+"s": "Current Affairs",
+"q": "Complaints by a province about interference with its water supplies are dealt with under Article:",
+"a": "155",
+"keep": "Complaints regarding interference with water supplies are dealt with under Article:"
+},
+{
+"s": "Current Affairs",
+"q": "Balochistan's share among provinces under the 7th NFC Award:",
+"a": "9.09%",
+"keep": "Balochistan's share in the provincial pool under the 7th NFC Award is:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the delimitation based on the 2023 census, Punjab has how many general seats in the National Assembly?",
+"a": "141",
+"keep": "Punjab's general seats in the National Assembly (2023 delimitation):"
+},
+{
+"s": "Current Affairs",
+"q": "Nawab Akbar Bugti was killed in a military operation in:",
+"a": "2006",
+"keep": "Nawab Akbar Bugti was killed in:"
+},
+{
+"s": "Current Affairs",
+"q": "The proposed Kalabagh Dam site lies in district:",
+"a": "Mianwali",
+"keep": "The proposed Kalabagh Dam site is in district:"
+},
+{
+"s": "Current Affairs",
+"q": "The Jaffar Express was hijacked by the Balochistan Liberation Army in March 2025 in the district of:",
+"a": "Bolan",
+"keep": "The Jaffar Express was hijacked in March 2025 in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Kachhi Canal, built to irrigate parts of Balochistan, takes off from:",
+"a": "Taunsa Barrage",
+"keep": "The Kachhi Canal takes off from:"
+},
+{
+"s": "Current Affairs",
+"q": "The Ghulam Khan border crossing with Afghanistan is in:",
+"a": "North Waziristan",
+"keep": "The Ghulam Khan border crossing is in:"
+},
+{
+"s": "Current Affairs",
+"q": "The length of the Durand Line is about:",
+"a": "2,640 km",
+"keep": "The length of the Durand Line (Pakistan–Afghanistan border) is commonly given as about:"
+},
+{
+"s": "Current Affairs",
+"q": "The Karot hydropower project (720 MW) is built on the:",
+"a": "Jhelum River",
+"keep": "The 720 MW Karot Hydropower Project, the first CPEC hydropower project, is on the:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the 1991 Water Apportionment Accord, Punjab's allocation is about:",
+"a": "55.94 MAF",
+"keep": "Under the 1991 Water Apportionment Accord, Punjab's share is:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the 1991 Water Apportionment Accord, Sindh's share is:",
+"a": "48.76 MAF",
+"keep": "Under the 1991 Water Apportionment Accord, Sindh's allocation is about:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the 1991 Water Apportionment Accord, Balochistan's allocation is about:",
+"a": "3.87 MAF",
+"keep": "Under the 1991 Water Apportionment Accord, Balochistan's share is:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan launched its Illegal Foreigners Repatriation Plan, mainly affecting undocumented Afghans, in:",
+"a": "2023",
+"keep": "The Illegal Foreigners Repatriation Plan, aimed mainly at undocumented Afghans, was launched in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Torkham border crossing is located in which district of Khyber Pakhtunkhwa?",
+"a": "Khyber",
+"keep": "The Torkham border crossing is in district:"
+},
+{
+"s": "Current Affairs",
+"q": "The Indus Waters Treaty was signed on:",
+"a": "19 September 1960",
+"keep": "The Indus Waters Treaty between Pakistan and India was signed on:"
+},
+{
+"s": "Current Affairs",
+"q": "The Indus Waters Treaty was signed in:",
+"a": "Karachi",
+"keep": "The Indus Waters Treaty was signed at:"
+},
+{
+"s": "Current Affairs",
+"q": "The Indus Waters Treaty was signed in the city of:",
+"a": "Karachi",
+"keep": "The Indus Waters Treaty was signed at:"
+},
+{
+"s": "Current Affairs",
+"q": "The Wular barrage (Tulbul project) is on the:",
+"a": "Jhelum",
+"keep": "India's Tulbul navigation project (Wular barrage) is on the:"
+},
+{
+"s": "Current Affairs",
+"q": "The Kabul River joins the Indus near:",
+"a": "Attock",
+"keep": "The Kabul River joins the Indus at:"
+},
+{
+"s": "Current Affairs",
+"q": "World Water Day is observed on:",
+"a": "22 March",
+"keep": "On which date is World Water Day observed annually?"
+},
+{
+"s": "Current Affairs",
+"q": "The Court of Arbitration gave its final award on the Kishenganga project in:",
+"a": "2013",
+"keep": "The Court of Arbitration gave its final award on Kishanganga in:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the Indus Waters Treaty, India may build storage on the western rivers up to a total of about:",
+"a": "3.6 MAF",
+"keep": "Under the Indus Waters Treaty, the total storage India may build on the western rivers is limited to about:"
+},
+{
+"s": "Current Affairs",
+"q": "India put the Indus Waters Treaty in abeyance after the April 2025 attack at:",
+"a": "Pahalgam",
+"keep": "India announced that it was holding the Indus Waters Treaty \"in abeyance\" after the April 2025 attack at:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the Indus Waters Treaty, a technical \"difference\" is decided by a:",
+"a": "Neutral Expert",
+"keep": "Under the Indus Waters Treaty, a technical \"difference\" between the parties is referred to a:"
+},
+{
+"s": "Current Affairs",
+"q": "In April 2025, Pakistan's National Security Committee declared that any attempt by India to stop or divert Pakistan's water would be treated as:",
+"a": "An act of war",
+"keep": "In April 2025, Pakistan's National Security Committee said any attempt to stop or divert its share of water would be treated as:"
+},
+{
+"s": "Current Affairs",
+"q": "Under the Indus Waters Treaty, India agreed to pay towards the cost of replacement works a sum of about:",
+"a": "£62 million",
+"keep": "For replacement works under the Indus Waters Treaty, India agreed to contribute about:"
+},
+{
+"s": "Current Affairs",
+"q": "The narrow strip of Afghan territory separating Tajikistan from Pakistan is the:",
+"a": "Wakhan Corridor",
+"keep": "The narrow strip of Afghan territory that separates Pakistan from Tajikistan is the:"
+},
+{
+"s": "Current Affairs",
+"q": "The Taliban took control of Kabul for the second time on:",
+"a": "15 August 2021",
+"keep": "The Taliban took over Kabul for the second time on:"
+},
+{
+"s": "Current Affairs",
+"q": "The Karakoram Highway was completed and formally inaugurated in:",
+"a": "1978",
+"keep": "The Karakoram Highway was completed in:"
+},
+{
+"s": "Current Affairs",
+"q": "The 2025 SCO Heads of State summit, attended by PM Shehbaz Sharif, was held in:",
+"a": "Tianjin",
+"keep": "The SCO Heads of State summit of 2025 was held in:"
+},
+{
+"s": "Current Affairs",
+"q": "The international institution that brokered and is a signatory to the Indus Waters Treaty is the:",
+"a": "World Bank",
+"keep": "The Indus Waters Treaty was brokered by the:"
+},
+{
+"s": "Current Affairs",
+"q": "The Pahalgam attack took place on:",
+"a": "22 April 2025",
+"keep": "The terrorist attack at Pahalgam in Indian Illegally Occupied Jammu and Kashmir took place on:"
+},
+{
+"s": "Current Affairs",
+"q": "The Pahalgam attack in Indian-occupied Kashmir took place on:",
+"a": "22 April 2025",
+"keep": "The terrorist attack at Pahalgam in Indian Illegally Occupied Jammu and Kashmir took place on:"
+},
+{
+"s": "Current Affairs",
+"q": "In May 2025, after the conflict with India, General Syed Asim Munir was elevated to the rank of:",
+"a": "Field Marshal",
+"keep": "After the May 2025 conflict, General Asim Munir was promoted to the rank of:"
+},
+{
+"s": "Current Affairs",
+"q": "The Kargil conflict between Pakistan and India took place in:",
+"a": "1999",
+"keep": "The Kargil conflict took place in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Battle of Chawinda, one of the largest tank battles of the 1965 war, was fought in the:",
+"a": "Sialkot sector",
+"keep": "The battle of Chawinda in the 1965 war was fought in the:"
+},
+{
+"s": "Current Affairs",
+"q": "Operation Grand Slam (1965) aimed to capture:",
+"a": "Akhnur",
+"keep": "Operation Grand Slam (1965) was aimed at capturing:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan and India signed the agreement on pre-notification of ballistic missile tests in:",
+"a": "2005",
+"keep": "The agreement on advance notification of ballistic missile tests was signed in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Pulwama attack on an Indian paramilitary convoy took place on:",
+"a": "14 February 2019",
+"keep": "The Pulwama attack took place on:"
+},
+{
+"s": "Current Affairs",
+"q": "The UN observer mission that monitors the ceasefire line in Kashmir is known as:",
+"a": "UNMOGIP",
+"keep": "The UN mission that monitors the ceasefire line in Kashmir is:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan observes Kashmir Solidarity Day on:",
+"a": "5 February",
+"keep": "Kashmir Solidarity Day is observed in Pakistan on:"
+},
+{
+"s": "Current Affairs",
+"q": "Kashmir Martyrs' Day (13 July) commemorates the killings of:",
+"a": "1931",
+"keep": "Kashmir Martyrs' Day, observed on 13 July, commemorates the killings at Srinagar in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Line of Control in Kashmir ends in the north at the map point:",
+"a": "NJ9842",
+"keep": "The Line of Control ends at the map grid point known as:"
+},
+{
+"s": "Current Affairs",
+"q": "The Radcliffe Award was made public on:",
+"a": "17 August 1947",
+"keep": "The Radcliffe Award demarcating the Pakistan–India boundary was made public on:"
+},
+{
+"s": "Current Affairs",
+"q": "The neutral expert who gave the 2007 decision on India's Baglihar Dam was:",
+"a": "Raymond Lafitte",
+"keep": "The Neutral Expert who gave a decision on India's Baglihar project in 2007 was:"
+},
+{
+"s": "Current Affairs",
+"q": "The attack on the Indian army camp at Uri took place in:",
+"a": "September 2016",
+"keep": "The Uri attack took place in:"
+},
+{
+"s": "Current Affairs",
+"q": "The US–Taliban agreement on the withdrawal of foreign troops was signed in Doha on:",
+"a": "29 February 2020",
+"keep": "The US–Taliban Doha Agreement was signed on:"
+},
+{
+"s": "Current Affairs",
+"q": "The first country to formally recognise the Taliban government (July 2025) is:",
+"a": "Russia",
+"keep": "The first country to formally recognise the Taliban's Islamic Emirate government, in July 2025, was:"
+},
+{
+"s": "Current Affairs",
+"q": "The first country to formally recognise the Taliban government of Afghanistan, in July 2025, was:",
+"a": "Russia",
+"keep": "The first country to formally recognise the Taliban's Islamic Emirate government, in July 2025, was:"
+},
+{
+"s": "Current Affairs",
+"q": "The Pakistan–China boundary agreement of 1963 was signed for Pakistan by Foreign Minister:",
+"a": "Zulfikar Ali Bhutto",
+"keep": "The 1963 boundary agreement with China was signed for Pakistan by:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan's China-built remote sensing satellite PRSS-1 was launched in:",
+"a": "2018",
+"keep": "Pakistan's first remote sensing satellite, PRSS-1, was launched from China in:"
+},
+{
+"s": "Current Affairs",
+"q": "Yemen's Houthi movement is formally called:",
+"a": "Ansar Allah",
+"keep": "The Houthi movement of Yemen is officially known as:"
+},
+{
+"s": "Current Affairs",
+"q": "Yemen's Houthi movement is officially known as:",
+"a": "Ansar Allah",
+"keep": "The Houthi movement of Yemen is officially known as:"
+},
+{
+"s": "Current Affairs",
+"q": "The armed group that led the offensive which toppled Bashar al-Assad in December 2024 was:",
+"a": "Hayat Tahrir al-Sham",
+"keep": "The rebel group that led the offensive which toppled the Assad government in December 2024 was:"
+},
+{
+"s": "Current Affairs",
+"q": "The \"Turkish Republic of Northern Cyprus\" is recognised as a state only by:",
+"a": "Turkey",
+"keep": "The only country that formally recognises the Turkish Republic of Northern Cyprus is:"
+},
+{
+"s": "Current Affairs",
+"q": "The UN General Assembly granted Palestine the status of non-member observer State in:",
+"a": "2012",
+"keep": "Palestine was accorded non-member observer state status by the General Assembly in:"
+},
+{
+"s": "Current Affairs",
+"q": "Palestinians commemorate the displacement of 1948 as the:",
+"a": "Nakba",
+"keep": "Palestinians mark the 1948 displacement as:"
+},
+{
+"s": "Current Affairs",
+"q": "South Africa filed its genocide case against Israel at the ICJ in:",
+"a": "December 2023",
+"keep": "South Africa filed its genocide case against Israel at the International Court of Justice in:"
+},
+{
+"s": "Current Affairs",
+"q": "Iraq invaded Kuwait on:",
+"a": "2 August 1990",
+"keep": "Kuwait was invaded by Iraq on:"
+},
+{
+"s": "Current Affairs",
+"q": "The UN Security Council resolution accepted by Iran in 1988 to end the Iran–Iraq war was Resolution:",
+"a": "598",
+"keep": "The Iran–Iraq war ended in 1988 on the basis of UN Security Council Resolution:"
+},
+{
+"s": "Current Affairs",
+"q": "The three countries that recognised the Taliban government in Kabul during 1996–2001 were Pakistan, Saudi Arabia and:",
+"a": "UAE",
+"keep": "During the first Taliban rule (1996–2001), their government was recognised by Pakistan, Saudi Arabia and:"
+},
+{
+"s": "Current Affairs",
+"q": "In May 2025, US President Trump announced the lifting of sanctions on Syria while visiting:",
+"a": "Riyadh",
+"keep": "US President Donald Trump announced the lifting of sanctions on Syria in May 2025 during a visit to:"
+},
+{
+"s": "Current Affairs",
+"q": "Hezbollah's Secretary-General chosen after Hassan Nasrallah was killed in 2024 is:",
+"a": "Naim Qassem",
+"keep": "After the killing of Hassan Nasrallah, Hezbollah named as its Secretary-General in October 2024:"
+},
+{
+"s": "Current Affairs",
+"q": "The Houthis seized Yemen's capital Sanaa in:",
+"a": "2014",
+"keep": "Yemen's Houthis captured the capital Sanaa in:"
+},
+{
+"s": "Current Affairs",
+"q": "Who presided over the 80th session of the UN General Assembly (2025–26)?",
+"a": "Annalena Baerbock",
+"keep": "The President of the 80th session of the UN General Assembly (2025–26) was:"
+},
+{
+"s": "Current Affairs",
+"q": "The International Court of Justice is located in:",
+"a": "The Hague",
+"keep": "Where is the headquarters of International Court of Justice?"
+},
+{
+"s": "Current Affairs",
+"q": "The Maastricht Treaty, which formally created the European Union, came into force in:",
+"a": "1993",
+"keep": "The European Union was created by the Maastricht Treaty, which came into force in:"
+},
+{
+"s": "Current Affairs",
+"q": "The EU High Representative for Foreign Affairs and Security Policy since December 2024 is:",
+"a": "Kaja Kallas",
+"keep": "The EU's High Representative for Foreign Affairs (from December 2024) is:"
+},
+{
+"s": "Current Affairs",
+"q": "EASA lifted its ban on PIA flights to Europe in:",
+"a": "November 2024",
+"keep": "EASA lifted its ban on PIA in:"
+},
+{
+"s": "Current Affairs",
+"q": "PIA's first flight to Europe after the EASA ban was lifted (January 2025) was to:",
+"a": "Paris",
+"keep": "PIA's first flight to Europe after the ban (January 2025) went to:"
+},
+{
+"s": "Current Affairs",
+"q": "Islamabad hosted the SCO Council of Heads of Government meeting in:",
+"a": "October 2024",
+"keep": "The SCO Council of Heads of Government met in Islamabad in:"
+},
+{
+"s": "Current Affairs",
+"q": "On which date is International Day of Peace observed annually?",
+"a": "21 September",
+"keep": "The International Day of Peace is observed on:"
+},
+{
+"s": "Current Affairs",
+"q": "The country that joined BRICS as a full member in January 2025 is:",
+"a": "Indonesia",
+"keep": "The country that became a full member of BRICS in January 2025 is:"
+},
+{
+"s": "Current Affairs",
+"q": "Which chapter of the UN Charter deals with action with respect to threats to the peace, breaches of the peace and acts of aggression?",
+"a": "Chapter VII",
+"keep": "The chapter of the UN Charter dealing with action with respect to threats to the peace, breaches of the peace and acts of aggression is:"
+},
+{
+"s": "Current Affairs",
+"q": "Which Article of the UN Charter recognises the inherent right of individual or collective self-defence?",
+"a": "Article 51",
+"keep": "The inherent right of individual or collective self-defence is recognised in which Article of the UN Charter?"
+},
+{
+"s": "Current Affairs",
+"q": "The headquarters of the International Civil Aviation Organization (ICAO) is in:",
+"a": "Montreal",
+"keep": "Where is the headquarters of the International Civil Aviation Organization?"
+},
+{
+"s": "Current Affairs",
+"q": "The headquarters of the International Maritime Organization (IMO) is in:",
+"a": "London",
+"keep": "Where is the headquarters of the International Maritime Organization?"
+},
+{
+"s": "Current Affairs",
+"q": "To keep GSP+ status under the current EU scheme, Pakistan must effectively implement how many core international conventions?",
+"a": "27",
+"keep": "To qualify for GSP Plus, Pakistan must ratify and implement how many core international conventions?"
+},
+{
+"s": "Current Affairs",
+"q": "To keep GSP Plus status, Pakistan must implement how many core international conventions?",
+"a": "27",
+"keep": "To qualify for GSP Plus, Pakistan must ratify and implement how many core international conventions?"
+},
+{
+"s": "Current Affairs",
+"q": "The second summit of the Organisation of Islamic Cooperation, held in Lahore, took place in:",
+"a": "1974",
+"keep": "The second summit of the Organisation of Islamic Cooperation was held in Lahore in:"
+},
+{
+"s": "Current Affairs",
+"q": "In 2025, Pakistan and the US agreed a trade deal setting a tariff on Pakistani goods of:",
+"a": "19%",
+"keep": "Under the US–Pakistan trade deal of July 2025, the US tariff on Pakistani goods was set at:"
+},
+{
+"s": "Current Affairs",
+"q": "The US-China trade war began with tariffs imposed by the Trump administration in:",
+"a": "2018",
+"keep": "The US–China trade war began with tariffs imposed in:"
+},
+{
+"s": "Current Affairs",
+"q": "US President Donald Trump announced sweeping \"reciprocal\" tariffs, calling it \"Liberation Day\", on:",
+"a": "2 April 2025",
+"keep": "The \"Liberation Day\" US tariffs were announced on:"
+},
+{
+"s": "Current Affairs",
+"q": "The \"Liberation Day\" tariffs announced by President Trump were unveiled on:",
+"a": "2 April 2025",
+"keep": "The \"Liberation Day\" US tariffs were announced on:"
+},
+{
+"s": "Current Affairs",
+"q": "The US special envoy who signed the 2020 Doha Agreement with the Taliban was:",
+"a": "Zalmay Khalilzad",
+"keep": "The US envoy who negotiated the 2020 Doha Agreement with the Afghan Taliban was:"
+},
+{
+"s": "Current Affairs",
+"q": "The Asian Infrastructure Investment Bank (AIIB), of which Pakistan is a founding member, is headquartered in:",
+"a": "Beijing",
+"keep": "Where is the headquarters of the Asian Infrastructure Investment Bank?"
+},
+{
+"s": "Current Affairs",
+"q": "The Asian Infrastructure Investment Bank (AIIB) is headquartered in:",
+"a": "Beijing",
+"keep": "Where is the headquarters of the Asian Infrastructure Investment Bank?"
+},
+{
+"s": "Current Affairs",
+"q": "Xi Jinping announced the \"Silk Road Economic Belt\", the land component of the Belt and Road Initiative, in September 2013 in:",
+"a": "Kazakhstan",
+"keep": "Chinese President Xi Jinping first announced the \"Silk Road Economic Belt\" in 2013 in:"
+},
+{
+"s": "Current Affairs",
+"q": "Xi Jinping first announced the \"Silk Road Economic Belt\" in September 2013 during a visit to:",
+"a": "Kazakhstan",
+"keep": "Chinese President Xi Jinping first announced the \"Silk Road Economic Belt\" in 2013 in:"
+},
+{
+"s": "Current Affairs",
+"q": "Pakistan and India became full members of the Shanghai Cooperation Organisation in:",
+"a": "2017",
+"keep": "Pakistan became a full member of the Shanghai Cooperation Organisation, along with India, in:"
+},
+{
+"s": "Current Affairs",
+"q": "The term \"soft power\" was coined by:",
+"a": "Joseph Nye",
+"keep": "The concept of \"soft power\" was coined by:"
+},
+{
+"s": "Current Affairs",
+"q": "International Migrants Day is observed on:",
+"a": "18 December",
+"keep": "On which date is International Migrants Day observed annually?"
+},
+{
+"s": "Current Affairs",
+"q": "World Refugee Day is observed on:",
+"a": "20 June",
+"keep": "On which date is World Refugee Day observed annually?"
+},
+{
+"s": "Current Affairs",
+"q": "The COVID-19 outbreak was declared a pandemic by WHO on:",
+"a": "11 March 2020",
+"keep": "The WHO declared COVID-19 a pandemic on:"
+},
+{
+"s": "Current Affairs",
+"q": "Where is the headquarters of the New Development Bank?",
+"a": "Shanghai",
+"keep": "The headquarters of the BRICS New Development Bank is in:"
+},
+{
+"s": "Current Affairs",
+"q": "The New Development Bank (BRICS Bank) is headquartered in:",
+"a": "Shanghai",
+"keep": "The headquarters of the BRICS New Development Bank is in:"
+},
+{
+"s": "Current Affairs",
+"q": "The militant group Al-Shabaab is mainly active in:",
+"a": "Somalia",
+"keep": "Al-Shabaab is active mainly in:"
+},
+{
+"s": "Current Affairs",
+"q": "The Nobel Peace Prize 2020 was awarded to:",
+"a": "World Food Programme",
+"keep": "The Nobel Peace Prize 2020 went to the:"
+},
+{
+"s": "Current Affairs",
+"q": "OPEC+ was formed in 2016 when OPEC joined with non-OPEC producers led by:",
+"a": "Russia",
+"keep": "OPEC+ was formed in 2016 through a \"Declaration of Cooperation\" between OPEC and non-OPEC producers led by:"
+},
+{
+"s": "Current Affairs",
+"q": "The 1997 Asian financial crisis began in:",
+"a": "Thailand",
+"keep": "The 1997 Asian Financial Crisis began with the collapse of the currency of:"
+},
+{
+"s": "Current Affairs",
+"q": "\"Peace, Justice and Strong Institutions\" is:",
+"a": "SDG 16",
+"keep": "Which UN Sustainable Development Goal concerns Peace, justice and strong institutions?"
+},
+{
+"s": "Current Affairs",
+"q": "The Human Development Index was devised in 1990 by Pakistani economist:",
+"a": "Mahbub ul Haq",
+"keep": "The Human Development Index, first published by UNDP in 1990, was devised by the Pakistani economist:"
+},
+{
+"s": "Current Affairs",
+"q": "The \"Battle of Seattle\" protests in 1999 were against the:",
+"a": "WTO",
+"keep": "The 1999 \"Battle of Seattle\" protests were directed against a ministerial conference of the:"
+},
+{
+"s": "Current Affairs",
+"q": "\"Globalization and Its Discontents\" (2002) was written by:",
+"a": "Joseph Stiglitz",
+"keep": "\"Globalization and Its Discontents\" (2002), a critique of the IMF, was written by:"
+},
+{
+"s": "Current Affairs",
+"q": "The UN Security Council resolution endorsing the Gaza peace plan (November 2025) is:",
+"a": "2803",
+"keep": "The UN Security Council endorsed the US peace plan for Gaza and an international stabilisation force in November 2025 through Resolution:"
+},
+{
+"s": "Current Affairs",
+"q": "Iran's new Supreme Leader chosen in 2026 is:",
+"a": "Mojtaba Khamenei",
+"keep": "After Ayatollah Ali Khamenei was killed in the US–Israeli strikes of February 2026, Iran's new Supreme Leader became:"
+},
+{
+"s": "Current Affairs",
+"q": "The Suez Canal was blocked for six days in March 2021 by the container ship:",
+"a": "Ever Given",
+"keep": "The container ship that blocked the Suez Canal in March 2021 was the:"
+},
+{
+"s": "Current Affairs",
+"q": "Mexico's first woman President, who took office in October 2024, is:",
+"a": "Claudia Sheinbaum",
+"keep": "Mexico's first woman President (2024) is:"
+},
+{
+"s": "Current Affairs",
+"q": "The 2024 Nobel Prize in Economics (Acemoglu, Johnson and Robinson) recognised research on:",
+"a": "Institutions and prosperity",
+"keep": "The Nobel Prize in Economics 2024 went to Acemoglu, Johnson and Robinson for work on:"
+},
+{
+"s": "Current Affairs",
+"q": "How many teams participated in the 2026 FIFA World Cup?",
+"a": "48",
+"keep": "The number of teams at the 2026 FIFA World Cup is:"
+},
+{
+"s": "Current Affairs",
+"q": "The chairman of the ICC (from December 2024) is:",
+"a": "Jay Shah",
+"keep": "The ICC chairman who took office in December 2024 is:"
+},
+{
+"s": "Current Affairs",
+"q": "The country that topped the medal table at the Paris 2024 Olympics was:",
+"a": "USA",
+"keep": "Which country topped the medal table at the Paris 2024 Olympics?"
+},
+{
+"s": "Current Affairs",
+"q": "The Nobel Prize in Literature 2024 went to:",
+"a": "Han Kang",
+"keep": "The 2024 Nobel Prize in Literature was awarded to:"
+},
+{
+"s": "Current Affairs",
+"q": "The World Test Championship final of 2025 was won by:",
+"a": "South Africa",
+"keep": "The ICC World Test Championship final of June 2025 at Lord's was won by:"
+},
+{
+"s": "Current Affairs",
+"q": "Who won the 2026 men's FIFA World Cup?",
+"a": "Spain",
+"keep": "The FIFA World Cup 2026 was won by:"
+},
+{
+"s": "Current Affairs",
+"q": "Who won the 2026 ICC Men's T20 World Cup?",
+"a": "India",
+"keep": "The ICC Men's T20 World Cup 2026 was won by:"
+},
+{
+"s": "Current Affairs",
+"q": "In which city was the 2026 ICC Men's T20 World Cup final played?",
+"a": "Ahmedabad",
+"keep": "The 2026 T20 World Cup final was played at:"
+},
+{
+"s": "Economics for CSS",
+"q": "The incidence of a tax falls mainly on the side of the market that is:",
+"a": "Less elastic",
+"keep": "The incidence of a tax falls more heavily on the side of the market that is:"
+},
+{
+"s": "Economics for CSS",
+"q": "Agricultural income tax in Pakistan is collected by:",
+"a": "The provinces",
+"keep": "Agricultural income tax in Pakistan is levied by:"
+},
+{
+"s": "Economics for CSS",
+"q": "The current account balance of Pakistan in FY2026 was:",
+"a": "A small deficit (about $0.4 billion)",
+"keep": "The current account of Pakistan in FY2026 showed:"
+},
+{
+"s": "Economics for CSS",
+"q": "The Benazir Income Support Programme began in:",
+"a": "2008",
+"keep": "The Benazir Income Support Programme was launched in:"
+},
+{
+"s": "Economics for CSS",
+"q": "Infant mortality in Pakistan fell to about:",
+"a": "47 per 1,000",
+"keep": "Infant mortality in Pakistan is about:"
+},
+{
+"s": "Economics for CSS",
+"q": "Load-shedding of up to 12–18 hours a day was worst in:",
+"a": "2008–2013",
+"keep": "Load-shedding of up to 12–18 hours a day hit industry around:"
+},
+{
+"s": "Environment Studies",
+"q": "A water molecule stays in the atmosphere for an average of about:",
+"a": "9 days",
+"keep": "The average residence time of a water molecule in the atmosphere is about:"
+},
+{
+"s": "Environment Studies",
+"q": "Pre-industrial atmospheric CO2 was about:",
+"a": "280 ppm",
+"keep": "The pre-industrial concentration of atmospheric CO2 was about:"
+},
+{
+"s": "Environment Studies",
+"q": "According to the WMO, the first calendar year in which global average temperature exceeded 1.5°C above pre-industrial levels was:",
+"a": "2024",
+"keep": "According to Copernicus and the WMO, the first calendar year with a global average temperature more than 1.5°C above pre-industrial levels was:"
+},
+{
+"s": "Environment Studies",
+"q": "The first calendar year to exceed 1.5°C above pre-industrial levels was:",
+"a": "2024",
+"keep": "According to Copernicus and the WMO, the first calendar year with a global average temperature more than 1.5°C above pre-industrial levels was:"
+},
+{
+"s": "Environment Studies",
+"q": "The Global Climate Risk Index, which has ranked Pakistan among the countries most affected by extreme weather, is published by:",
+"a": "Germanwatch",
+"keep": "The Global Climate Risk Index is published by:"
+},
+{
+"s": "Environment Studies",
+"q": "Temperature in the troposphere falls on average by about:",
+"a": "6.5°C per km",
+"keep": "In the troposphere, temperature falls with height at an average rate (environmental lapse rate) of about:"
+},
+{
+"s": "Environment Studies",
+"q": "Pakistan's updated NDC (2021) aims to cut projected emissions by 2030 by:",
+"a": "50%",
+"keep": "Pakistan's updated NDC (2021) pledges to cut its projected 2030 emissions by an overall:"
+},
+{
+"s": "Environment Studies",
+"q": "Pakistan's updated NDC (2021) pledged to cut its projected emissions by 2030 by:",
+"a": "50%",
+"keep": "Pakistan's updated NDC (2021) pledges to cut its projected 2030 emissions by an overall:"
+},
+{
+"s": "Environment Studies",
+"q": "On the IUCN Red List, the highest threat category for a species that still survives in the wild is:",
+"a": "Critically Endangered",
+"keep": "On the IUCN Red List, the highest category of threat for a species still surviving in the wild is:"
+},
+{
+"s": "Environment Studies",
+"q": "Since the Industrial Revolution, average surface ocean pH has fallen from about 8.2 to about:",
+"a": "8.1",
+"keep": "Since pre-industrial times, the average pH of the ocean surface has fallen from about 8.2 to about:"
+},
+{
+"s": "Environment Studies",
+"q": "Melting ice exposing darker surfaces that absorb more heat and cause further melting is an example of a:",
+"a": "Positive feedback",
+"keep": "Melting ice exposes darker surfaces that absorb more heat, causing more melting; this is an example of:"
+},
+{
+"s": "Environment Studies",
+"q": "The upper surface of the zone in which the ground is saturated with water is the:",
+"a": "Water table",
+"keep": "The upper surface of the zone saturated with groundwater is called the:"
+},
+{
+"s": "Environment Studies",
+"q": "The coal with the highest carbon content is:",
+"a": "Anthracite",
+"keep": "The highest grade of coal, with the most carbon content, is:"
+},
+{
+"s": "Environment Studies",
+"q": "A well from which water rises to the surface under natural pressure without pumping is called a/an:",
+"a": "Artesian well",
+"keep": "A well in which water rises under natural pressure without pumping is called an:"
+},
+{
+"s": "Environment Studies",
+"q": "The IPCC Chair elected in July 2023 for the seventh assessment cycle is:",
+"a": "Jim Skea",
+"keep": "In July 2023, the IPCC elected as its chair:"
+},
+{
+"s": "Environment Studies",
+"q": "The traditional underground water channels used for irrigation in Balochistan are called:",
+"a": "Karez",
+"keep": "The traditional underground water channels of Balochistan are called:"
+},
+{
+"s": "Environment Studies",
+"q": "A chemical commonly used for cloud seeding is:",
+"a": "Silver iodide",
+"keep": "A chemical commonly used in cloud seeding is:"
+},
+{
+"s": "Environment Studies",
+"q": "In 2021 UNEP declared the end of leaded petrol worldwide after the last country stopped selling it; that country was:",
+"a": "Algeria",
+"keep": "The last country to stop selling leaded petrol (2021) was:"
+},
+{
+"s": "Environment Studies",
+"q": "Leaded petrol was phased out worldwide in 2021 when the last country selling it stopped. That country was:",
+"a": "Algeria",
+"keep": "The last country to stop selling leaded petrol (2021) was:"
+},
+{
+"s": "Environment Studies",
+"q": "Minamata disease is caused by poisoning from:",
+"a": "Mercury",
+"keep": "Minamata disease is caused by poisoning with:"
+},
+{
+"s": "Environment Studies",
+"q": "PM10 particles are smaller than:",
+"a": "10 micrometres",
+"keep": "PM10 refers to airborne particles with a diameter smaller than:"
+},
+{
+"s": "Environment Studies",
+"q": "WHO's 2021 annual guideline for nitrogen dioxide is:",
+"a": "10 µg/m³",
+"keep": "WHO's 2021 air quality guideline for annual mean nitrogen dioxide is:"
+},
+{
+"s": "Environment Studies",
+"q": "Before its 2021 update, WHO's 2005 annual guideline for PM2.5 was:",
+"a": "10 µg/m³",
+"keep": "Before 2021, WHO's annual guideline for PM2.5 (set in 2005) was:"
+},
+{
+"s": "Environment Studies",
+"q": "WHO's 2021 air quality guideline for annual mean PM10 is:",
+"a": "15 µg/m³",
+"keep": "WHO's 2021 annual guideline for PM10 is:"
+},
+{
+"s": "Environment Studies",
+"q": "Carbon stored in coastal ecosystems such as mangroves, seagrasses and salt marshes is called:",
+"a": "Blue carbon",
+"keep": "Carbon stored in mangroves, seagrasses and salt marshes is called:"
+},
+{
+"s": "Environment Studies",
+"q": "The theme of World Environment Day 2019, hosted by China, was:",
+"a": "Beat Air Pollution",
+"keep": "World Environment Day 2019, hosted by China, had the theme:"
+},
+{
+"s": "Environment Studies",
+"q": "The ASEAN Agreement on Transboundary Haze Pollution (2002) was prompted mainly by:",
+"a": "Forest and peatland fires in Indonesia",
+"keep": "The ASEAN Agreement on Transboundary Haze Pollution (2002) deals with smoke mainly from:"
+},
+{
+"s": "Environment Studies",
+"q": "The word \"smog\" was coined in 1905 by:",
+"a": "Henry Antoine Des Voeux",
+"keep": "The term \"smog\" was coined in 1905 by:"
+},
+{
+"s": "Environment Studies",
+"q": "The UN Conference on Sustainable Development (Rio+20) was held in:",
+"a": "2012",
+"keep": "The Rio+20 conference was held in:"
+},
+{
+"s": "Environment Studies",
+"q": "Under the Paris Agreement, each party must communicate a new or updated NDC every:",
+"a": "Five years",
+"keep": "Under the Paris Agreement, countries must communicate new or updated NDCs every:"
+},
+{
+"s": "Environment Studies",
+"q": "The Powering Past Coal Alliance was launched in 2017 by the United Kingdom and:",
+"a": "Canada",
+"keep": "The Powering Past Coal Alliance was launched in 2017 by the UK and:"
+},
+{
+"s": "Environment Studies",
+"q": "The theme of World Environment Day 2021, hosted by Pakistan, was:",
+"a": "Ecosystem Restoration",
+"keep": "Pakistan was the global host of World Environment Day 2021, whose theme was:"
+},
+{
+"s": "Environment Studies",
+"q": "The Kigali Amendment (2016) to the Montreal Protocol phases down:",
+"a": "Hydrofluorocarbons (HFCs)",
+"keep": "The Kigali Amendment (2016) to the Montreal Protocol provides for the phase-down of:"
+},
+{
+"s": "Environment Studies",
+"q": "World Water Day is observed every year on:",
+"a": "22 March",
+"keep": "World Water Day is observed on:"
+},
+{
+"s": "Environment Studies",
+"q": "The UN General Assembly recognised safe drinking water and sanitation as a human right in:",
+"a": "2010",
+"keep": "The UN General Assembly recognised the human right to water and sanitation in:"
+},
+{
+"s": "Environment Studies",
+"q": "About what share of all water on Earth is fresh water?",
+"a": "2.5%",
+"keep": "Only about what share of the Earth's water is fresh water?"
+},
+{
+"s": "Environment Studies",
+"q": "Pakistan's first National Water Policy was approved by the Council of Common Interests in:",
+"a": "2018",
+"keep": "Pakistan's National Water Policy was approved in:"
+},
+{
+"s": "Environment Studies",
+"q": "The Water Apportionment Accord distributing Indus waters among Pakistan's provinces was signed in:",
+"a": "1991",
+"keep": "The Water Apportionment Accord among Pakistan's provinces was signed in:"
+},
+{
+"s": "Environment Studies",
+"q": "Singapore's brand of high-grade reclaimed water is called:",
+"a": "NEWater",
+"keep": "Singapore's brand of high-grade reclaimed water produced from treated used water is:"
+},
+{
+"s": "Environment Studies",
+"q": "The concept of the water footprint was introduced in 2002 by:",
+"a": "Arjen Hoekstra",
+"keep": "The \"water footprint\" concept was developed in 2002 by:"
+},
+{
+"s": "Environment Studies",
+"q": "Khanpur Dam, which supplies water to Islamabad and Rawalpindi, is built on the:",
+"a": "Haro River",
+"keep": "Khanpur Dam, which supplies Islamabad and Rawalpindi, is on the:"
+},
+{
+"s": "Environment Studies",
+"q": "The World Water Council, organiser of the World Water Forum, is headquartered in:",
+"a": "Marseille",
+"keep": "The World Water Council, which organises the World Water Forum, is headquartered in:"
+},
+{
+"s": "Environment Studies",
+"q": "Pakistan's National Electric Vehicle Policy (2019) set a target for EVs' share of new vehicle sales by 2030 of:",
+"a": "30%",
+"keep": "Pakistan's 2019 electric vehicle policy targets what share of new car sales by 2030?"
+},
+{
+"s": "Environment Studies",
+"q": "Pakistan's National Electric Vehicle Policy (2019) set a target for electric vehicles to make up what share of new car sales by 2030?",
+"a": "30%",
+"keep": "Pakistan's 2019 electric vehicle policy targets what share of new car sales by 2030?"
+},
+{
+"s": "Environmental Science for CSS",
+"q": "The use of plants to remove pollutants from soil and water is called:",
+"a": "Phytoremediation",
+"keep": "The use of plants to remove or stabilize pollutants in soil and water is:"
+},
+{
+"s": "Ethics for Non-Muslim Candidates",
+"q": "“Ought implies can” is the argument of Kant for:",
+"a": "Freedom of the will",
+"keep": "“Ought implies can” is an argument for:"
+},
+{
+"s": "Food Sciences",
+"q": "WHO recommends that adults consume less than how much salt a day?",
+"a": "5 g",
+"keep": "WHO recommends adults eat less than how much salt a day?"
+},
+{
+"s": "Food Sciences",
+"q": "According to the National Nutrition Survey 2018, the share of stunted children under five in Pakistan was about:",
+"a": "40%",
+"keep": "Pakistan's National Nutrition Survey 2018 reported stunting among children under five at about:"
+},
+{
+"s": "Food Sciences",
+"q": "Bitot's spots on the eye are a sign of deficiency of:",
+"a": "Vitamin A",
+"keep": "Bitot's spots on the white of the eye indicate deficiency of:"
+},
+{
+"s": "Food Sciences",
+"q": "In adults, the softening of bones due to vitamin D deficiency is called:",
+"a": "Osteomalacia",
+"keep": "Vitamin D deficiency in adults causes softening of bones known as:"
+},
+{
+"s": "Food Sciences",
+"q": "Angular stomatitis and cheilosis (cracking at the corners of the mouth) are classic signs of deficiency of:",
+"a": "Riboflavin",
+"keep": "Cracks at the corners of the mouth (angular stomatitis) are a sign of deficiency of:"
+},
+{
+"s": "Food Sciences",
+"q": "Golden Rice has been genetically engineered to produce:",
+"a": "Beta-carotene",
+"keep": "Golden rice is genetically engineered to contain:"
+},
+{
+"s": "Food Sciences",
+"q": "Spoon-shaped nails (koilonychia) are a sign of deficiency of:",
+"a": "Iron",
+"keep": "Koilonychia (spoon-shaped nails) is a clinical sign of deficiency of:"
+},
+{
+"s": "Food Sciences",
+"q": "WHO defines anaemia in non-pregnant women of reproductive age as a haemoglobin level below:",
+"a": "12 g/dL",
+"keep": "WHO defines anaemia in non-pregnant adult women as a haemoglobin level below:"
+},
+{
+"s": "Food Sciences",
+"q": "High-temperature short-time (HTST) pasteurisation of milk is done at about:",
+"a": "72°C for 15 seconds",
+"keep": "HTST pasteurisation of milk is done at:"
+},
+{
+"s": "Food Sciences",
+"q": "The Halphen test detects the presence of:",
+"a": "Cottonseed oil",
+"keep": "The Halphen test is used to detect the presence of:"
+},
+{
+"s": "Food Sciences",
+"q": "The Punjab Food Authority was created under an Act of:",
+"a": "2011",
+"keep": "The Punjab Food Authority was established under an Act passed in:"
+},
+{
+"s": "Food Sciences",
+"q": "The toxic alkaloid in argemone oil that causes epidemic dropsy is:",
+"a": "Sanguinarine",
+"keep": "The toxic alkaloid in argemone oil responsible for epidemic dropsy is:"
+},
+{
+"s": "Food Sciences",
+"q": "The HACCP system is based on how many principles?",
+"a": "Seven",
+"keep": "HACCP is based on how many principles?"
+},
+{
+"s": "Food Sciences",
+"q": "Iron filings mixed in semolina (sooji) or tea leaves can be detected with a:",
+"a": "Magnet",
+"keep": "Iron filings mixed into tea leaves or semolina can be detected using:"
+},
+{
+"s": "Food Sciences",
+"q": "ISO 22000, the international food safety management standard, was first published in:",
+"a": "2005",
+"keep": "ISO 22000 on food safety management was first published in:"
+},
+{
+"s": "Food Sciences",
+"q": "World Food Safety Day is observed on:",
+"a": "7 June",
+"keep": "World Food Safety Day is observed every year on:"
+},
+{
+"s": "Food Sciences",
+"q": "Aflatoxin M1 appears in milk when dairy animals eat feed contaminated with:",
+"a": "Aflatoxin B1",
+"keep": "Aflatoxin M1 appears in the milk of animals that have eaten feed contaminated with:"
+},
+{
+"s": "Food Sciences",
+"q": "The Baudouin test is used to detect the presence of:",
+"a": "Sesame oil",
+"keep": "The Baudouin test detects the presence of:"
+},
+{
+"s": "Food Sciences",
+"q": "The Codex Alimentarius Commission's secretariat is in:",
+"a": "Rome",
+"keep": "The secretariat of the Codex Alimentarius Commission is located in:"
+},
+{
+"s": "Food Sciences",
+"q": "Ethephon, a permitted fruit-ripening agent, works by releasing:",
+"a": "Ethylene",
+"keep": "Ethephon, an approved fruit-ripening agent, works by releasing:"
+},
+{
+"s": "Food Sciences",
+"q": "The World Food Programme was awarded the Nobel Peace Prize in:",
+"a": "2020",
+"keep": "The World Food Programme won the Nobel Peace Prize in:"
+},
+{
+"s": "Food Sciences",
+"q": "The Second International Conference on Nutrition (ICN2), organised by the FAO and the WHO, was held in Rome in:",
+"a": "2014",
+"keep": "The Second International Conference on Nutrition (ICN2), which adopted the Rome Declaration on Nutrition, was held in:"
+},
+{
+"s": "Food Sciences",
+"q": "The World Health Assembly's global nutrition targets for 2025 aimed to reduce the number of stunted children under five by:",
+"a": "40%",
+"keep": "One of WHO's Global Nutrition Targets for 2025 was to reduce the number of stunted children by:"
+},
+{
+"s": "Food Sciences",
+"q": "The World Health Assembly's 2025 target aimed to raise the rate of exclusive breastfeeding in the first six months to at least:",
+"a": "50%",
+"keep": "WHO's 2025 target for exclusive breastfeeding in the first six months was at least:"
+},
+{
+"s": "Food Sciences",
+"q": "For children aged 6–59 months, a mid-upper arm circumference (MUAC) indicating severe acute malnutrition is less than:",
+"a": "115 mm",
+"keep": "In children aged 6–59 months, severe acute malnutrition is indicated by a mid-upper arm circumference (MUAC) of less than:"
+},
+{
+"s": "Food Sciences",
+"q": "In a child aged 6–59 months, a MUAC of 115 mm to less than 125 mm indicates:",
+"a": "Moderate acute malnutrition",
+"keep": "A MUAC reading of 115 mm to less than 125 mm in a child aged 6–59 months indicates:"
+},
+{
+"s": "Food Sciences",
+"q": "The WHO Child Growth Standards, used to assess stunting and wasting, were released in:",
+"a": "2006",
+"keep": "The WHO Child Growth Standards were released in:"
+},
+{
+"s": "Food Sciences",
+"q": "Vitamin A supplements are given to children aged 6–59 months every:",
+"a": "Six months",
+"keep": "High-dose vitamin A supplements are usually given to children aged 6–59 months once every:"
+},
+{
+"s": "Food Sciences",
+"q": "Fortifying flour with folic acid aims mainly to prevent:",
+"a": "Neural tube defects",
+"keep": "Folic acid fortification of flour aims mainly to prevent:"
+},
+{
+"s": "Food Sciences",
+"q": "The Dutch Hunger Winter, whose effects on babies exposed to famine in the womb are studied to this day, took place in:",
+"a": "1944–45",
+"keep": "The Dutch \"Hunger Winter\" famine took place in:"
+},
+{
+"s": "Food Sciences",
+"q": "Pakistan's National Nutrition Survey 2018 reported wasting among children under five at about:",
+"a": "17.7%",
+"keep": "According to the National Nutrition Survey 2018, the prevalence of wasting among children under five in Pakistan was:"
+},
+{
+"s": "Food Sciences",
+"q": "The International Code of Marketing of Breast-milk Substitutes was adopted in:",
+"a": "1981",
+"keep": "The International Code of Marketing of Breast-milk Substitutes was adopted by the World Health Assembly in:"
+},
+{
+"s": "Food Sciences",
+"q": "The Nutri-Score front-of-pack nutrition label, graded from A to E, was first adopted in:",
+"a": "France",
+"keep": "The Nutri-Score front-of-pack label, graded A to E, was introduced in:"
+},
+{
+"s": "Gender Studies for CSS",
+"q": "The first country with self-rule to grant women the right to vote was:",
+"a": "New Zealand",
+"keep": "Which was the first country to grant women the right to vote?"
+},
+{
+"s": "General",
+"q": "The atomic nucleus was discovered through the gold-foil scattering experiment of:",
+"a": "Ernest Rutherford",
+"keep": "The atomic nucleus was discovered through the gold-foil experiment by:"
+},
+{
+"s": "General",
+"q": "Who is widely associated with Analytical Engine design?",
+"a": "Charles Babbage",
+"keep": "The Analytical Engine was designed by:"
+},
+{
+"s": "General",
+"q": "The world's first human heart transplant (1967) was performed by:",
+"a": "Christiaan Barnard",
+"keep": "The first human-to-human heart transplant (1967) was performed by:"
+},
+{
+"s": "General",
+"q": "The mercury thermometer was invented in 1714 by:",
+"a": "Daniel Gabriel Fahrenheit",
+"keep": "The mercury thermometer was introduced in 1714 by:"
+},
+{
+"s": "General",
+"q": "The 9th-century Andalusian scholar famous for an early attempt at human flight was:",
+"a": "Abbas ibn Firnas",
+"keep": "The 9th-century Andalusian inventor who made an early attempt at human flight was:"
+},
+{
+"s": "General",
+"q": "The theory of \"inheritance of acquired characteristics\" is associated with:",
+"a": "Jean-Baptiste Lamarck",
+"keep": "The theory of inheritance of acquired characteristics was proposed by:"
+},
+{
+"s": "General",
+"q": "The first working laser (1960) was built by:",
+"a": "Theodore Maiman",
+"keep": "The first laser (a ruby laser, 1960) was built by:"
+},
+{
+"s": "General",
+"q": "The word \"gene\" was coined in 1909 by:",
+"a": "Wilhelm Johannsen",
+"keep": "The term \"gene\" was coined in 1909 by:"
+},
+{
+"s": "General",
+"q": "Uranus was discovered in 1781 by:",
+"a": "William Herschel",
+"keep": "The planet Uranus was discovered in 1781 by:"
+},
+{
+"s": "General",
+"q": "The movable-type printing press (around 1440) was invented by:",
+"a": "Johannes Gutenberg",
+"keep": "The printing press with movable metal type was developed around 1440 by:"
+},
+{
+"s": "General",
+"q": "Einstein published the special theory of relativity in:",
+"a": "1905",
+"keep": "Einstein published his special theory of relativity in:"
+},
+{
+"s": "General",
+"q": "The practice of antiseptic surgery using carbolic acid was introduced by:",
+"a": "Joseph Lister",
+"keep": "Antiseptic surgery using carbolic acid was introduced by:"
+},
+{
+"s": "General",
+"q": "The Nobel Prize in Chemistry 2025 (Kitagawa, Robson and Yaghi) was for developing:",
+"a": "Metal–organic frameworks",
+"keep": "The 2025 Nobel Prize in Chemistry (Kitagawa, Robson and Yaghi) was awarded for the development of:"
+},
+{
+"s": "General",
+"q": "In which year did the Fall of Constantinople to Ottomans take place?",
+"a": "1453",
+"keep": "In which year did Constantinople fall to the Ottomans?"
+},
+{
+"s": "General",
+"q": "In which year was Magna Carta sealed?",
+"a": "1215",
+"keep": "In which year was the Magna Carta sealed in England?"
+},
+{
+"s": "General",
+"q": "In which year did Columbus reach the Americas?",
+"a": "1492",
+"keep": "In which year did Christopher Columbus reach the Americas?"
+},
+{
+"s": "General",
+"q": "Which country won the 1930 FIFA men’s World Cup?",
+"a": "Uruguay",
+"keep": "Which country hosted and won the first FIFA World Cup in 1930?"
+},
+{
+"s": "General Science and Ability for CSS",
+"q": "The axis of the Earth is tilted at about:",
+"a": "23.44 degrees",
+"keep": "The tilt of the axis of the Earth, which causes the seasons, is about:"
+},
+{
+"s": "General Science and Ability for CSS",
+"q": "A layer of warm air above cold air that traps pollutants near the ground is called:",
+"a": "Temperature inversion",
+"keep": "A layer of warm air above cooler air near the ground, which traps pollutants, is called:"
+},
+{
+"s": "General Science and Ability for CSS",
+"q": "The cell wall of fungi is made of:",
+"a": "Chitin",
+"keep": "The cell walls of fungi are made of:"
+},
+{
+"s": "Geography",
+"q": "What is the capital of the United Arab Emirates?",
+"a": "Abu Dhabi",
+"keep": "What is the capital of United Arab Emirates?"
+},
+{
+"s": "Geography",
+"q": "Which of these correctly describes or locates the Sahara Desert?",
+"a": "North Africa",
+"keep": "Where is Sahara Desert located?"
+},
+{
+"s": "Governance and Public Policies for CSS",
+"q": "“The Science of Muddling Through” (1959) was written by:",
+"a": "Charles Lindblom",
+"keep": "“The Science of Muddling Through” (1959), which explains incremental policy change, was written by:"
+},
+{
+"s": "History of USA",
+"q": "The number of members with a vote in the US House of Representatives is:",
+"a": "435",
+"keep": "The number of members of the US House of Representatives is:"
+},
+{
+"s": "History of USA",
+"q": "Hull House, a settlement house for the poor of Chicago, was founded in 1889 by:",
+"a": "Jane Addams",
+"keep": "Hull House, a settlement house in Chicago founded in 1889, was set up by:"
+},
+{
+"s": "International Relations",
+"q": "Man, the State and War (1959), which grouped the causes of war into three images, was written by:",
+"a": "Kenneth Waltz",
+"keep": "Man, the State and War (1959), which set out three images of the causes of war, was written by:"
+},
+{
+"s": "International Relations",
+"q": "The concept of soft power, the ability to attract rather than coerce, was introduced by:",
+"a": "Joseph Nye",
+"keep": "The concept of soft power was introduced by:"
+},
+{
+"s": "International Relations",
+"q": "The official nuclear doctrine of India, with no first use and massive retaliation, was announced in:",
+"a": "January 2003",
+"keep": "India announced its official nuclear doctrine, with a policy of no first use, in:"
+},
+{
+"s": "International Relations",
+"q": "The Pahalgam attack, which led to the crisis of May 2025, took place on:",
+"a": "22 April 2025",
+"keep": "The attack at Pahalgam that set off the crisis of May 2025 took place on:"
+},
+{
+"s": "International Relations",
+"q": "The Regional Comprehensive Economic Partnership (RCEP) came into force on:",
+"a": "1 January 2022",
+"keep": "The Regional Comprehensive Economic Partnership (RCEP), the largest trade bloc in the world, came into force on:"
+},
+{
+"s": "International Relations",
+"q": "China and Russia declared a partnership with no limits on:",
+"a": "4 February 2022",
+"keep": "Russia and China declared a partnership without limits on:"
+},
+{
+"s": "Islamic Studies",
+"q": "Which Caliph sent standard copies of the Quran to the provinces?",
+"a": "Hazrat Usman (RA)",
+"keep": "The caliph who issued standard copies of the Quran to the provinces is:"
+},
+{
+"s": "Islamic Studies",
+"q": "The title \"Al-Farooq\" belongs to:",
+"a": "Hazrat Umar (RA)",
+"keep": "Which Companion is known by the title \"Al-Farooq\"?"
+},
+{
+"s": "Islamic Studies",
+"q": "The Hijri calendar was introduced by:",
+"a": "Hazrat Umar (RA)",
+"keep": "Which Caliph introduced the Hijri calendar?"
+},
+{
+"s": "Islamic Studies",
+"q": "Which imam compiled al-Muwatta?",
+"a": "Imam Malik",
+"keep": "Al-Muwatta was compiled by:"
+},
+{
+"s": "Islamic Studies",
+"q": "The city of Baghdad was founded in 762 CE by the Abbasid caliph:",
+"a": "Al-Mansur",
+"keep": "Which Abbasid caliph founded Baghdad in 762 AD?"
+},
+{
+"s": "Islamic Studies",
+"q": "The Muslim conquest of Spain (711 CE) was led by:",
+"a": "Tariq bin Ziyad",
+"keep": "Who led the Muslim conquest of Spain in 711 AD?"
+},
+{
+"s": "Islamic Studies",
+"q": "Baghdad was sacked and the Abbasid caliphate there was ended in 1258 by the Mongol leader:",
+"a": "Hulagu Khan",
+"keep": "Which Mongol leader sacked Baghdad in 1258?"
+},
+{
+"s": "Islamic Studies",
+"q": "In which Hijri year did the Battle of the Trench take place?",
+"a": "5 AH",
+"keep": "In which year of the Hijrah did the Battle of the Trench (Khandaq) take place?"
+},
+{
+"s": "Islamic Studies",
+"q": "In which Hijri year did the Conquest of Makkah take place?",
+"a": "8 AH",
+"keep": "In which year of the Hijrah did the conquest of Makkah take place?"
+},
+{
+"s": "Islamic Studies",
+"q": "In which Hijri year did the Battle of Uhud take place?",
+"a": "3 AH",
+"keep": "In which year of the Hijrah did the Battle of Uhud take place?"
+},
+{
+"s": "Islamic Studies",
+"q": "In which Hijri year did Expedition of Tabuk take place?",
+"a": "9 AH",
+"keep": "In which year of the Hijrah did the expedition of Tabuk take place?"
+},
+{
+"s": "Islamic Studies",
+"q": "In which Hijri year did the Battle of Badr take place?",
+"a": "2 AH",
+"keep": "In which year of the Hijrah did the Battle of Badr take place?"
+},
+{
+"s": "Judicial Exams",
+"q": "Evidence recorded against an absconding accused is dealt with under:",
+"a": "s.512 CrPC",
+"keep": "Evidence may be recorded against an absconding accused under:"
+},
+{
+"s": "Judicial Exams",
+"q": "Leading questions may be asked as of right in:",
+"a": "Cross-examination",
+"keep": "Leading questions may be asked in:"
+},
+{
+"s": "Judicial Exams",
+"q": "Under Art.17(2)(a), an instrument relating to financial or future obligations, if reduced to writing, shall be attested by:",
+"a": "Two men, or one man and two women",
+"keep": "Under Art.17(2)(a) QSO, a financial or future obligation reduced to writing must be attested by:"
+},
+{
+"s": "Judicial Exams",
+"q": "Under Art.17(2)(a) QSO, an instrument of financial or future obligations is to be attested by:",
+"a": "two men, or one man and two women",
+"keep": "Under Art.17(2)(a) QSO, a financial or future obligation reduced to writing must be attested by:"
+},
+{
+"s": "Judicial Exams",
+"q": "Under s.323 PPC, diyat shall not be less than the value of:",
+"a": "30,630 grams of silver",
+"keep": "The minimum value of diyat under s.323 PPC is the value of:"
+},
+{
+"s": "Judicial Exams",
+"q": "\"Injury\" under s.44 PPC means any harm illegally caused to any person in:",
+"a": "Body, mind, reputation or property",
+"keep": "Under s.44 PPC, \"injury\" denotes harm illegally caused to a person in:"
+},
+{
+"s": "Judicial Exams",
+"q": "Wrongful restraint under s.341 PPC is punishable with simple imprisonment up to:",
+"a": "One month",
+"keep": "The punishment for simple wrongful restraint under s.341 is up to:"
+},
+{
+"s": "Judicial Exams",
+"q": "The arsh for shajjah-i-damighah is:",
+"a": "one-half of the diyat",
+"keep": "Shajjah-i-damighah (rupturing the membrane of the brain) carries arsh of:"
+},
+{
+"s": "Judicial Exams",
+"q": "A unlawfully digs a pit in a thoroughfare; B falls in and dies. A has committed:",
+"a": "Qatl-bis-sabab",
+"keep": "A unlawfully digs a pit in a thoroughfare and B falls in and dies. A commits:"
+},
+{
+"s": "Judicial Exams",
+"q": "Public nuisance is defined in the PPC in:",
+"a": "s.268",
+"keep": "A \"public nuisance\" is defined in:"
+},
+{
+"s": "Judicial Exams",
+"q": "Two persons consent when they agree upon the same thing in the same sense. This is defined in:",
+"a": "s.13",
+"keep": "\"Two or more persons are said to consent when they agree upon the same thing in the same sense.\" This is:"
+},
+{
+"s": "Judicial Exams",
+"q": "Mere silence as to facts likely to affect the willingness of a person to enter into a contract is:",
+"a": "Not fraud, unless there is a duty to speak",
+"keep": "Mere silence as to facts likely to affect the will of a person is:"
+},
+{
+"s": "Judicial Exams",
+"q": "Under s.185, no consideration is necessary to create:",
+"a": "An agency",
+"keep": "Under s.185 of the Contract Act, no consideration is necessary to create:"
+},
+{
+"s": "Judicial Exams",
+"q": "Under s.4 DMMA, the renunciation of Islam by a married Muslim woman:",
+"a": "Does not by itself dissolve the marriage",
+"keep": "Under DMMA s.4, the renunciation of Islam by a Muslim-born wife:"
+},
+{
+"s": "Judicial Exams",
+"q": "Under Hanafi law, when legacies exceed one-third and the heirs do not consent, they abate:",
+"a": "Rateably",
+"keep": "In Hanafi law, legacies exceeding one-third abate:"
+},
+{
+"s": "Judicial Exams",
+"q": "Which transfer is included in \"sale\" under s.2(d)?",
+"a": "hiba-bil-iwaz",
+"keep": "Which transfer is a \"sale\" for pre-emption under s.2(d)?"
+},
+{
+"s": "Judicial Exams",
+"q": "Excessive uncertainty in the subject matter of a contract is called:",
+"a": "gharar",
+"keep": "Excessive uncertainty in a contract is called:"
+},
+{
+"s": "LAT Past Questions",
+"q": "The largest earth-filled dam in Pakistan is:",
+"a": "Tarbela",
+"keep": "The largest dam in Pakistan is:"
+},
+{
+"s": "LAW-GAT",
+"q": "Which organ approves the UN budget?",
+"a": "General Assembly",
+"keep": "Which organ considers and approves the UN budget?"
+},
+{
+"s": "LAW-GAT",
+"q": "What is the term of an elected non-permanent Security Council member?",
+"a": "Two years",
+"keep": "How long is the term of a non-permanent Security Council member?"
+},
+{
+"s": "LAW-GAT",
+"q": "How many affirmative votes are required on Security Council procedural matters?",
+"a": "Nine",
+"keep": "How many affirmative votes are required for procedural decisions in the Security Council?"
+},
+{
+"s": "LAW-GAT",
+"q": "How many members constitute ECOSOC?",
+"a": "54",
+"keep": "How many members are elected to ECOSOC?"
+},
+{
+"s": "LAW-GAT",
+"q": "Which bodies independently elect ICJ judges?",
+"a": "General Assembly and Security Council",
+"keep": "Which two UN bodies independently elect ICJ judges?"
+},
+{
+"s": "LAW-GAT",
+"q": "Which article makes the Objectives Resolution a substantive constitutional part?",
+"a": "Article 2A",
+"keep": "Which constitutional article incorporates the Objectives Resolution as a substantive part of the Constitution?"
+},
+{
+"s": "LAW-GAT",
+"q": "Which UN organ considers reports submitted by other organs?",
+"a": "General Assembly",
+"keep": "Reports of other UN organs are considered by which body?"
+},
+{
+"s": "Pakistan Studies",
+"q": "In which year did Iqbal deliver his Allahabad Address?",
+"a": "1930",
+"keep": "In which year was the Allahabad Address delivered?"
+},
+{
+"s": "Pakistan Studies",
+"q": "Who was the last Viceroy of British India?",
+"a": "Lord Mountbatten",
+"keep": "Who was the last British viceroy of India, involved in partition negotiations with Jinnah?"
+},
+{
+"s": "Pakistan Studies II",
+"q": "PEMRA, which licenses private electronic media, was set up in:",
+"a": "2002",
+"keep": "PEMRA, which regulates electronic media, was set up in:"
+},
+{
+"s": "Pakistan Studies II",
+"q": "In the Human Development Report 2026, Pakistan was ranked:",
+"a": "166",
+"keep": "The rank of Pakistan in the UNDP Human Development Index of 2026 is:"
+},
+{
+"s": "Pakistan Studies II",
+"q": "The second highest mountain of the world, located in Gilgit-Baltistan, is:",
+"a": "K2",
+"keep": "The second highest mountain of the world, located in Pakistan, is:"
+},
+{
+"s": "Pakistan Studies II",
+"q": "In the Labour Force Survey 2024-25, agriculture provided what share of employment?",
+"a": "33.1 percent",
+"keep": "The share of agriculture in total employment in the Labour Force Survey 2024-25 was about:"
+},
+{
+"s": "Pakistan Studies II",
+"q": "The population of Pakistan in 1951 was about:",
+"a": "33.7 million",
+"keep": "The population of Pakistan in the first census of 1951 (present area) was about:"
+},
+{
+"s": "Pashto for CSS",
+"q": "د پښتو تر ټولو زوړ او مشهور ولسي صنف کوم دی؟",
+"a": "ټپه",
+"keep": "کوم صنف د پښتو تر ټولو زوړ شعري صنف دی؟"
+},
+{
+"s": "Physical Sciences",
+"q": "Kepler's first law states that planets move around the Sun in:",
+"a": "Elliptical orbits with the Sun at one focus",
+"keep": "Kepler's first law states that planets move in:"
+},
+{
+"s": "Physical Sciences",
+"q": "The escape velocity from the Earth's surface is about:",
+"a": "11.2 km/s",
+"keep": "Earth's escape velocity is about:"
+},
+{
+"s": "Physical Sciences",
+"q": "The solar constant (energy reaching the top of the atmosphere) is about:",
+"a": "1,361 W/m²",
+"keep": "The solar constant, the solar energy received at the top of the Earth's atmosphere, is about:"
+},
+{
+"s": "Physical Sciences",
+"q": "On the International Nuclear Event Scale (INES), both Chernobyl and Fukushima were rated at level:",
+"a": "7",
+"keep": "Chernobyl and Fukushima were both rated at the highest level of the International Nuclear Event Scale, which is level:"
+},
+{
+"s": "Physical Sciences",
+"q": "The coal with the highest carbon content is:",
+"a": "Anthracite",
+"keep": "The type of coal with the highest carbon content is:"
+},
+{
+"s": "Physical Sciences",
+"q": "Thar coal is mainly:",
+"a": "Lignite",
+"keep": "Thar coal belongs mainly to which rank of coal?"
+},
+{
+"s": "Physical Sciences",
+"q": "The coal reserves of the Thar coalfield are estimated at about:",
+"a": "175 billion tonnes",
+"keep": "The estimated coal resources of the Thar coalfield are about:"
+},
+{
+"s": "Physical Sciences",
+"q": "Tetraethyl lead was formerly added to petrol as an:",
+"a": "Anti-knock agent",
+"keep": "Tetraethyl lead was formerly added to petrol as a(n):"
+},
+{
+"s": "Physical Sciences",
+"q": "If the velocity of a moving body is doubled, its kinetic energy becomes:",
+"a": "Four times",
+"keep": "If the speed of a body is doubled, its kinetic energy becomes:"
+},
+{
+"s": "Physical Sciences",
+"q": "The 2019 Nobel Prize in Chemistry was awarded for the development of:",
+"a": "Lithium-ion batteries",
+"keep": "The 2019 Nobel Prize in Chemistry honoured the development of:"
+},
+{
+"s": "Physical Sciences",
+"q": "The energy of the Sun is produced mainly by:",
+"a": "Nuclear fusion of hydrogen into helium",
+"keep": "The Sun produces its energy by:"
+},
+{
+"s": "Physical Sciences",
+"q": "Einstein won the Nobel Prize (1921) for explaining the:",
+"a": "Photoelectric effect",
+"keep": "Albert Einstein won the 1921 Nobel Prize in Physics for explaining the:"
+},
+{
+"s": "Physical Sciences",
+"q": "Natural uranium contains about what percentage of uranium-235?",
+"a": "0.7%",
+"keep": "Natural uranium contains about what percentage of the fissile isotope U-235?"
+},
+{
+"s": "Physical Sciences",
+"q": "Natural uranium contains the isotope U-235 to the extent of only about:",
+"a": "0.7%",
+"keep": "Natural uranium contains about what percentage of the fissile isotope U-235?"
+},
+{
+"s": "Physical Sciences",
+"q": "The poisonous gas produced by incomplete burning of fuel is:",
+"a": "Carbon monoxide",
+"keep": "Incomplete combustion of fuels produces the poisonous gas:"
+},
+{
+"s": "Physical Sciences",
+"q": "The best conductor of electricity among these is:",
+"a": "Silver",
+"keep": "The best conductor of electricity among all metals is:"
+},
+{
+"s": "Physical Sciences",
+"q": "Graphene was first isolated in 2004 by Andre Geim and:",
+"a": "Konstantin Novoselov",
+"keep": "Graphene, a single layer of carbon atoms, was first isolated in 2004 by Andre Geim and:"
+},
+{
+"s": "Physical Sciences",
+"q": "Cobalt-60 is widely used in:",
+"a": "Cancer radiotherapy",
+"keep": "Cobalt-60 is widely used for:"
+},
+{
+"s": "Physical Sciences",
+"q": "The fissile isotope used as fuel in most nuclear power reactors is:",
+"a": "Uranium-235",
+"keep": "The fissile isotope of uranium used as fuel in most nuclear reactors is:"
+},
+{
+"s": "Physical Sciences",
+"q": "Galvanising protects iron by coating it with:",
+"a": "Zinc",
+"keep": "Galvanisation protects iron by coating it with:"
+},
+{
+"s": "Physical Sciences",
+"q": "Gypsum is added to cement to:",
+"a": "Slow down its setting",
+"keep": "Gypsum is added to cement clinker in order to:"
+},
+{
+"s": "Physical Sciences",
+"q": "Pitchblende (uraninite) is the main ore of:",
+"a": "Uranium",
+"keep": "Pitchblende (uraninite) is the chief ore of:"
+},
+{
+"s": "Physical Sciences",
+"q": "Quartz crystals are used in watches because they are:",
+"a": "Piezoelectric",
+"keep": "Quartz crystals are used in watches because quartz is:"
+},
+{
+"s": "Physics for CSS",
+"q": "Above the Curie temperature a ferromagnet becomes:",
+"a": "Paramagnetic",
+"keep": "Above its Curie temperature a ferromagnet becomes:"
+},
+{
+"s": "Political Science",
+"q": "Allama Iqbal delivered the Allahabad Address in:",
+"a": "1930",
+"keep": "Allama Iqbal delivered his Allahabad Address in:"
+},
+{
+"s": "Public Administration for CSS",
+"q": "The federal PSDP for 2026-27 is about:",
+"a": "Rs1 trillion",
+"keep": "The federal PSDP approved for 2026-27 was:"
+},
+{
+"s": "Public Administration for CSS",
+"q": "The Common Training Program for new CSS officers is held at the:",
+"a": "Civil Services Academy",
+"keep": "The Common Training Program for new officers of all groups is held at the:"
+},
+{
+"s": "Sociology for CSS",
+"q": "According to the 2023 census, the share of the urban population of Pakistan is about:",
+"a": "39 percent",
+"keep": "In the census of 2023, the urban share of the population of Pakistan was about:"
+}
+]

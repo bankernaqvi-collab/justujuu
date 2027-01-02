@@ -29,7 +29,9 @@ for s, n in noex.items(): W(f'{n} question(s) without an explanation in {s}')
 dups = [k for k, v in seen.items() if v > 1]
 if dups: W(f'{len(dups)} question(s) repeated within their subject, e.g. {dups[0][0]}: {dups[0][1][:70]}')
 # ---- question IDs (review of 25 Dec 2026): two different questions must never share an ID (same hash as app.js qid)
+_LAWPRE = re.compile(r'^\[[^\]]*(?:Act|Ordinance|Order|Code|Constitution|laws)\b[^\]]*\] ')      # the Act's name in front of a law question is not part of its ID
 def _qid(q, a):
+    q = _LAWPRE.sub('', q)
     b = (q + '|' + a).encode('utf-16-le'); h, f = 5381, 0x811c9dc5
     for i in range(0, len(b), 2):
         c = b[i] | (b[i + 1] << 8); h = (h * 33 + c) & 0xffffffff; f = ((f ^ c) * 0x01000193) & 0xffffffff
@@ -309,5 +311,41 @@ lines = [f'Justujuu quality check, {datetime.datetime.now():%d %B %Y %H:%M}', f'
 lines += ['', '== MDCAT bank'] + MDREP
 open(os.path.join(OUT, 'qa-report.txt'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 print(f'quality check: {len(hard)} stop(s), {len(warn)} warning(s), {len(rep)} repeated note paragraph(s); details in qa-report.txt')
+
+# ---- permanent checks for every upload (owner's "Fresh Directions", 2 Jan 2027)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sums as _sums, statute as _T, fresh_fixes as _F
+_SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data'); _okj = json.load(open(os.path.join(_SRC, 'qa_allowed.json'), encoding='utf-8'))
+_J = _T.index(json.load(open(os.path.join(_SRC, 'judicial.json'), encoding='utf-8'))); _cnt = collections.Counter(); _fam = collections.Counter(); _pk = collections.Counter(); _bad = collections.defaultdict(list)
+for f in subs:
+    d = json.load(open(f, encoding='utf-8')); sn = d.get('name') or ''
+    for t in d.get('topics', []):
+        for r in t['qs']:
+            q = dict(q=r[0], o=r[1], a=r[2], ex=(r[4] if len(r) > 4 else '') or '', ref=(r[5] if len(r) > 5 else '') or ''); pa = len(r) > 6 and r[6] == 1; a = str(q['o'][q['a']]); b = _F.bare(q['q'])
+            c = _sums.check(q)                                                       # 1. every sum is worked out again
+            if c is True: _cnt['sums'] += 1
+            elif c: _bad['sum'].append((b, a, c))
+            if sn == 'Judicial Exams':
+                x = _T.find(_J, t['name'], dict(q, q=b))                             # 2. figures of a legal answer stand in the section it cites
+                if x:
+                    _cnt['law'] += 1; sh, fig = _T.support(dict(q, q=b), x[2])
+                    if fig: _bad['law'].append((b, a, 'not in ' + _T.cite(t['name'], x[0], x[1]) + ': ' + ', '.join(sorted(fig))))
+                if _F.unnamed(q['q']) and _F.act_for(t['name'], q['q']) != '-': _bad['act'].append((b, a, 'cites a section without naming the law'))
+            if not pa:
+                if _F.computed(sn, q['q']): _fam[(sn, t['name'], _F.template(q['q']), _F.cap_of(q['q']))] += 1
+                p = _F.pattern_key(sn, q['q'])
+                if p: _pk[(sn, p, a.lower())] += 1
+            w = len(re.findall(r'[^\W_]+', q['ex']))                                # 3. a bare citation is not an explanation
+            if w <= 4 and d.get('slug') != 'past-papers' and not re.search(r'[=×÷−+]', q['ex']): _bad['short'].append((b, a, q['ex']))
+for k, v in _fam.items():
+    if v > k[3] + 3: H(f'{v} questions from one template in {k[0]} / {k[1]} (at most {k[3]}): {k[2][:60]}')
+for k, v in _pk.items():
+    if v > 1: H(f'the same question {v} times in {k[0]}: {k[1][:60]}')
+for kind, L in _bad.items():
+    L = [x for x in L if x[0] + '|' + x[1] not in _okj.get(kind, {})]; _cnt[kind + ' to read'] = len(L)
+    for x in L[:8]: (H if kind in ('sum', 'law') else W)(f'{kind}: {x[0][:80]} => {x[1][:40]} [{x[2][:60]}]')
+    if len(L) > 8: (H if kind in ('sum', 'law') else W)(f'{kind}: {len(L)} in all (read them; if the answer is right, add the key to source/data/qa_allowed.json with the reason)')
+NEWCHK = dict(_cnt); print('  sums worked out again', _cnt['sums'], '· legal answers compared with the law text', _cnt['law'])
+json.dump({k: [list(x) for x in v] for k, v in _bad.items()}, open('/tmp/qa_bad.json', 'w'), ensure_ascii=False) if os.path.isdir('/tmp') else None
 for x in hard[:15]: print('  STOP:', x)
 sys.exit(1 if hard else 0)

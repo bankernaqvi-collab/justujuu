@@ -336,7 +336,8 @@ const topicLinks = x => [x.tu ? `<a href="${esc(ROOT + x.tu)}">Practise</a>` : '
 /* ---------- Question IDs (owner, 24 Dec 2026, item 7): JJ- + a hash of the question and its correct answer, the same in
    every test, page, search result and report (revise.js uses the same hash for the revision lists). ---------- */
 // Review of 25 Dec 2026: djb2 (the old 7-character ID) + 20 bits of FNV-1a, so two different questions never share an ID.
-function qid(q, a) { const s = q + '|' + a; let h = 5381, f = 0x811c9dc5; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); h = ((h << 5) + h + c) | 0; f = Math.imul(f ^ c, 0x01000193); }
+function qid(q, a) { const s = q.replace(/^\[[^\]]*(?:Act|Ordinance|Order|Code|Constitution|laws)\b[^\]]*\] /, '') + '|' + a;  /* the Act's name put in front of a law question is not part of its ID */
+  let h = 5381, f = 0x811c9dc5; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); h = ((h << 5) + h + c) | 0; f = Math.imul(f ^ c, 0x01000193); }
   return 'JJ-' + ((h >>> 0).toString(36).padStart(7, '0') + ((f >>> 0) & 0xfffff).toString(36).padStart(4, '0')).toUpperCase(); }
 /* Options are shuffled in every test (item 3), so no answer position can be learnt. "None of these", "All of the above",
    "Both …" and the like stay last; a question is left as it is if an option or its explanation names a letter (A–D),
@@ -1149,7 +1150,7 @@ if (sm) {
         } catch (e) { SUBS = null; SENDS = []; ALERR = e.code || e.message; }
       } catch (e) { dm.innerHTML = `<p class="notice">Could not load: ${esc(e.code || e.message)}. Check that the new database rules are published in Firebase.</p>`; return; }
       dm.innerHTML = `<p>Signed in as <b>${esc(staffName)}</b>. Answers show “${esc(staffName)}” under them.</p>
-        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a><a href="#d-rep">⚑ Reported errors (${REP.length})</a><a href="#d-alerts">📣 Exam alerts</a><a href="#d-career">🧭 Jobs by email</a><a href="#d-backup">💾 Backup</a></nav>
+        <nav class="chips deskchips"><a href="#d-new">New (${N.length})</a><a href="#d-wait">Waiting for an answer (${W.length})</a><a href="#d-ans">Answered (${A.length})</a><a href="#d-dec">Declined</a><a href="#d-rep">⚑ Reported errors (${REP.length})</a><a href="#d-alerts">📣 Exam alerts</a><a href="#d-career">🧭 Jobs by email</a><a href="#d-backup">💾 Backup</a><a href="/quality-desk">✅ Quality desk</a></nav>
         <h2 id="d-new">New questions</h2>${N.map(x => edit(x, 'new')).join('') || '<p class="note">No new questions.</p>'}
         <h2 id="d-wait">Published, waiting for an answer</h2>${W.map(x => edit(x, 'pub')).join('') || '<p class="note">None.</p>'}
         <h2 id="d-ans">Answered</h2>${A.map(x => edit(x, 'pub')).join('') || '<p class="note">None yet.</p>'}
@@ -1451,7 +1452,7 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.q
     const urls = [location.href.split('#')[0].split('?')[0]];
     area.querySelectorAll('a[href]').forEach(a => {
       const u = new URL(a.getAttribute('href'), location.href);
-      if (u.origin === location.origin && (/\.html$/.test(u.pathname) || !/\.[a-z0-9]+$/i.test(u.pathname)) && !/login|account|feedback|answer-desk/.test(u.pathname)) urls.push(u.origin + u.pathname);   // the host may serve links without .html (audit J21)
+      if (u.origin === location.origin && (/\.html$/.test(u.pathname) || !/\.[a-z0-9]+$/i.test(u.pathname)) && !/login|account|feedback|answer-desk|quality-desk/.test(u.pathname)) urls.push(u.origin + u.pathname);   // the host may serve links without .html (audit J21)
     });
     b.disabled = true; say('Saving… 0%');
     const ch = new MessageChannel();

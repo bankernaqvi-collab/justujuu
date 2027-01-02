@@ -85,6 +85,10 @@ service cloud.firestore {
     }
     // reports/{id}: "Report a mistake" on an MCQ or a study note (owner's directions, 23 Dec 2026, item 9). Anyone may send one
     // (no sign-in needed), only in this shape; only the team can read them and mark them resolved on the answer desk.
+    // qareview/{question ID}: a teacher's own check of a question (quality-desk.html). Team only.
+    match /qareview/{id} {
+      allow read, write: if isStaff();
+    }
     match /reports/{id} {
       allow create: if request.resource.data.keys().hasOnly(['kind', 'q', 'opts', 'ans', 'page', 'ptitle', 'topic', 'problem', 'name', 'at', 'status'])
         && request.resource.data.kind in ['mcq', 'notes']
