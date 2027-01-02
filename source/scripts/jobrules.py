@@ -68,6 +68,24 @@ _au = lambda p, e, **k: r(p, e, g=1, n='The list gives no age, experience or oth
 _PP17 = 'Lahore,Sheikhupura,Kasur,Gujranwala,Sialkot,Gujrat,Mandi Bahauddin,Rawalpindi,Attock,Faisalabad,Sargodha,Sahiwal,Multan,Vehari,Kot Addu,Bahawalpur,Bahawalnagar'.split(',')
 
 RULES = {
+ 'punjab-agriculture-priat': [
+  r('Water Management Officer (PPS-7)', [(16, 'agri civil mech engo')], a=(0, 50), nr=1, s=73, dom=PB, x=5, n='Agricultural, mechanical or civil engineering, water management or agriculture; check the division asked for.'),
+  r('Assistant Director Technical (PPS-8)', [(16, '~agri civil engo', 2)], a=(0, 40), nr=1, s=6, dom=PB, x=5, n='A master’s in agricultural, water or irrigation engineering is needed, not only a BSc.'),
+  r('Accounts Officer (PPS-8)', [(14, 'com', 2)], a=(0, 45), nr=1, s=1, dom=PB, x=10, n='Five of the ten years on foreign-funded projects.'),
+  r('Deputy Project Director, HEIS and Solar (PPS-11)', [(16, '~agri civil engo', 2)], a=(0, 60), nr=1, s=1, dom=PB, x=15, n='A master’s is needed, not only a BSc; experience on ADP or donor projects.'),
+  r('Audit and Taxation Specialist (PPS-9)', [(16, 'com', 2)], a=(0, 45), nr=1, s=1, dom=PB, x=5, n='ACCA or ACMA is also accepted.'),
+  r('Agricultural Communication Specialist (PPS-9)', [(16, 'media', 2)], a=(0, 45), nr=1, s=1, dom=PB, x=5),
+  r('Female Trainer (PPS-9)', [(16, '~soc pubadm', 2)], a=(0, 45), nr=1, s=2, dom=PB, x=5, n='Women are preferred.'),
+  r('Horticulture Expert (PPS-9)', [(16, '~agri', 2)], a=(0, 45), nr=1, s=1, dom=PB, x=8),
+  r('RS and GIS Specialist (PPS-9)', [(16, '~geo agri engo', 2)], a=(0, 35), nr=1, s=1, dom=PB, x=5, n='Specialisation in remote sensing and GIS.'),
+  r('ICT Expert (PPS-9)', [(16, 'cs elec', 2)], a=(0, 35), nr=1, s=1, dom=PB, x=5)],
+ 'bpsc-advertisement-12-2026': [
+  _bp('Accountant (BPS-14)', [(14, 'com bus')], b=14, s=1, n='Kalat Zone only; office automation certificate of three months.'),
+  _bp('Investigator (BPS-14)', [(16, 'econ stat')], b=14, s=2, n='One seat for Sibi Zone and one for Quetta City.'),
+  _bp('Assistant Computer Operator (BPS-12)', [(12, 'ics'), (12, '~')], b=12, s=3, ty=60, n='Zhob, Nasirabad and Mekran Zones; ICS, or HSSC with a one-year computer diploma; typing in English and Urdu.'),
+  _bp('Data Entry Operator (BPS-12)', [(12, 'ics'), (12, '~')], b=12, s=1, ty=60, n='Zhob Zone only; ICS, or HSSC with a one-year computer diploma; typing in English and Urdu.'),
+  _bp('Junior Clerk (BPS-11)', [(12, '')], b=11, s=11, ty=30, n='Seats by zone: Kalat, Zhob, Nasirabad, Mekran, Quetta, and one each for women, minorities and persons with disabilities; typing in English and Urdu.'),
+  _bp('Care Taker (BPS-8)', [(12, '')], b=8, s=1, n='Nasirabad Zone only.')],
  'punjab-cnf-support-staff': [
   r('Junior Computer Operator', [(12, 'ics', 2), (12, '~', 2)], s=2, dom=PB, ty=30, n='Intermediate with computer science, or a computer diploma of at least three months.'),
   r('Lady Constable', [(10, '', 2)], sex='f', s=11, dom=PB, h=(0, 62)), r('Driver', [(10, '')], sex='m', s=6, dom=PB, lic='ltv', x=5),

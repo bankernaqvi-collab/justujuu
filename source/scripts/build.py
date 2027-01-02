@@ -6720,6 +6720,8 @@ GJ_BOX = ('<section class="band" id="govjobs-link"><div class="wrap"><div class=
 # data-from/data-until; jobs appear from four days before their last date, nearest first, at most eight.
 NEWSLINE = [   # (from, until, text, address): hand-written items; old ones disappear by themselves
     ('2027-01-01', '2027-01-03', '🎉 Happy New Year 2027 · نیا سال مبارک! Best wishes for your exams from Justujuu', ''),
+    ('2027-01-02', '2027-01-08', '🆕 New: 88 posts in Punjab Agriculture, last date 25 January', 'govt-jobs.html#punjab-agriculture-priat'),
+    ('2027-01-02', '2027-01-08', '🆕 New: BPSC 12/2026, 19 permanent posts for Balochistan, last date 8 February', 'govt-jobs.html#bpsc-advertisement-12-2026'),
     ('2027-01-01', '2027-01-10', '📅 PMS GK paper: Sunday 10 January. Open the daily plan', 'pms-gk.html'),
     ('2027-01-01', '2027-01-27', '📅 CSS 2027 written exam starts Wednesday 27 January. Date sheet and plan', 'css-written.html'),
 ]
