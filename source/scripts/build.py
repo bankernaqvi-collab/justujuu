@@ -2991,7 +2991,7 @@ UPCOMING = [
   'phases': [('2026-12-17', 'Last date to apply: 17 December 2026, 5:00 pm (online on kppsc.gov.pk)')],   # closed: off the boards from 18 Dec 2026 (owner)
   'links': [('kppsc-jobs-advt-10-2026.html', 'All posts and how to apply')]},
  {'org': 'AJK (NTS)', 'title': 'AJK Education Department: 92 posts', 'sub': 'Stenographer, Junior Clerk, Lab Assistant, Computer Assistant · NTS syllabus out, practice tests ready', 'new': True,
-  'phases': [('2026-12-25', 'Last date to apply: 25 December 2026 (online on nts.org.pk)'), ('2027-06-30', 'NTS screening test (100 marks, pass 50%): date to be announced on nts.org.pk')],
+  'phases': [('2027-01-04', 'Last date to apply: 4 January 2027, as shown on the NTS website (first announced as 25 December)'), ('2027-06-30', 'NTS screening test (100 marks, pass 50%): date to be announced on nts.org.pk')],
   'links': [('ajk-education-jobs-2026.html', 'Posts, syllabus and how to apply'), ('exams/ajk-ese-stenographer-2026.html', 'Stenographer practice'), ('exams/ajk-ese-junior-clerk-2026.html', 'Junior Clerk practice'),
             ('exams/ajk-ese-computer-assistant-2026.html', 'Computer Assistant practice'), ('exams/ajk-ese-lab-assistant-2026.html', 'Lab Assistant practice'), ('typing-test.html', 'Typing speed test')]},
  {'org': 'PSCA (NTS)', 'title': 'Police Communication Officer, Punjab Safe Cities Authority', 'sub': '294 posts · PKR 85,000 a month · apply on nts.org.pk',
@@ -5579,7 +5579,7 @@ _ajk_tot = [sum(r[i] for r in AJK_ROWS) for i in range(1, 8)]
 assert _ajk_tot == [4, 3, 36, 31, 2, 6, 10], _ajk_tot   # totals printed in the advertisement
 _z = lambda v: str(v) if v else '–'
 ajk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> › <a href="job-tests.html">Job tests</a> › AJK Education Department jobs</p>
-<h1>AJK Elementary and Secondary Education Jobs 2026 (NTS)</h1><p>The Department of Elementary and Secondary Education, Azad Government of the State of Jammu and Kashmir, has advertised 92 posts in its schools and offices: Stenographer, Junior Clerk, Laboratory Assistant and Computer Assistant. Applications are online through NTS until <b>25 December 2026</b>.</p>
+<h1>AJK Elementary and Secondary Education Jobs 2026 (NTS)</h1><p>The Department of Elementary and Secondary Education, Azad Government of the State of Jammu and Kashmir, has advertised 92 posts in its schools and offices: Stenographer, Junior Clerk, Laboratory Assistant and Computer Assistant. Applications are online through NTS until <b>4 January 2027</b>, as shown on the NTS website.</p>
 <div class="btns"><a class="btn red" href="https://www.nts.org.pk" target="_blank" rel="noopener">Apply on nts.org.pk</a><a class="btn ghost" href="#posts">Posts and seats</a><a class="btn ghost" href="typing-test.html">Typing speed test</a></div></div></section>
 <section class="band"><div class="wrap" style="max-width:1000px"><h2 id="syllabus">NTS screening test: syllabus and practice tests</h2>
 <p>The Department has published the syllabus of the screening test: 100 marks for each post, at least 50% to pass. Stenographers and Junior Clerks who are short-listed then take a qualifying typing test in English and Urdu.</p>
@@ -5599,7 +5599,7 @@ ajk_body = f"""<section class="band pagehead"><div class="wrap"><p class="crumb"
 <p class="note">M and F are the male and female wings (posts in boys' and girls' institutions and offices). Computer Assistant seats: Bagh (LA-16), Sudhnoti (LA-24), Kotli (LA-12), Mirpur (LA-1, LA-2, LA-4) and Bhimber (LA-5, LA-6, LA-7); Laboratory Assistant: Bagh (LA-14) and Bhimber (LA-6). Check your constituency in the advertisement.</p>
 <h2 style="margin-top:26px">How to apply</h2><ul>
 <li>Apply online only, on <a href="https://www.nts.org.pk" target="_blank" rel="noopener">www.nts.org.pk</a>; handwritten or posted applications are not accepted.</li>
-<li>Last date: <b>25 December 2026</b>.</li>
+<li>Last date: <b>4 January 2027</b>, as shown on the NTS website on 2 January (the advertisement had said 25 December 2026).</li>
 <li>Test fee: Rs 650 for each post, paid through 1Bill / 1Link (ATM, internet or mobile banking, Easypaisa, JazzCash or TCS counter). Apply and pay separately for each post.</li>
 <li>No documents by post; bring originals to the test or interview.</li></ul>
 <h2 style="margin-top:26px">Main conditions</h2><ul>
@@ -6723,6 +6723,8 @@ NEWSLINE = [   # (from, until, text, address): hand-written items; old ones disa
     ('2027-01-01', '2027-01-03', '🎉 Happy New Year 2027 · نیا سال مبارک! Best wishes for your exams from Justujuu', ''),
     ('2027-01-02', '2027-01-08', '🆕 New: 88 posts in Punjab Agriculture, last date 25 January', 'govt-jobs.html#punjab-agriculture-priat'),
     ('2027-01-02', '2027-01-08', '🆕 New: BPSC 12/2026, 19 permanent posts for Balochistan, last date 8 February', 'govt-jobs.html#bpsc-advertisement-12-2026'),
+    ('2027-01-02', '2027-01-04', '⏰ AJK Education Department, 92 posts: NTS now shows 4 January as the last date', 'ajk-education-jobs-2026.html'),
+    ('2027-01-02', '2027-01-12', '🆕 New: PNSC internship and management trainee programme, Karachi, last date 17 January', 'govt-jobs.html#pnsc-internship-management-trainee-2027'),
     ('2027-01-02', '2027-01-10', '🆕 New: 15 paid internships at NAVTTC Islamabad, Rs 60,000 a month. Apply early', 'govt-jobs.html#navttc-paid-internship-2027'),
     ('2027-01-01', '2027-01-10', '📅 PMS GK paper: Sunday 10 January. Open the daily plan', 'pms-gk.html'),
     ('2027-01-01', '2027-01-27', '📅 CSS 2027 written exam starts Wednesday 27 January. Date sheet and plan', 'css-written.html'),

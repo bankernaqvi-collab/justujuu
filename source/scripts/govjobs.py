@@ -590,6 +590,26 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
       prep=[('agriculture-forestry-css.html', 'Agriculture notes and MCQs'), ('geography-css.html', 'Geography notes and MCQs')],
       links=[('Full advertisement', 'https://agripunjab.punjab.gov.pk/system/files?file=Jobs+Details.pdf'), ('Application form', 'https://agripunjab.punjab.gov.pk/system/files/Application%20Form_8.pdf'), ('Department jobs page', 'https://agripunjab.punjab.gov.pk/jobs')]),
 
+ dict(id='pnsc-internship-management-trainee-2027', title='Internship and Management Trainee Programme, PNSC Karachi (Rs 60,000 a month)', org='Pakistan National Shipping Corporation (PNSC), through NTS',
+      region='Federal', close='2027-01-17',
+      summary='One year as an intern at PNSC Head Office, Karachi. Interns who perform well can be chosen on merit as management trainees for a second year, and after that be considered for officer-grade employment. Age up to 25, with 60% marks or a CGPA of 2.7 out of 4. Men and women can apply. The number of places is not given.',
+      tables=[('Who can apply', ['Field', 'Qualification'], [
+          ['Business', 'BBA or MBA, any specialisation'],
+          ['Engineering and computing', 'BE or BS in mechanical, electrical, mechatronics, naval architecture, civil, computer science, software, IT, cyber security, data science or artificial intelligence'],
+          ['Commerce, media and others', 'Bachelor’s or master’s in marketing, maritime, HR, finance, accounting, actuarial science, mass communication, media sciences, supply chain, procurement, or insurance and risk management'],
+          ['Accountancy', 'CA, CAF passed, ACMA (qualified or finalist) or ACCA (qualified or finalist)'],
+          ['Law', 'LLB or law graduate'],
+          ['Company secretary', 'Certification in corporate or chartered secretaries']]),
+        ('The path', ['Stage', 'Length', 'Stipend'], [
+          ['Intern', '1 year', 'Rs 60,000'],
+          ['Management trainee (high performers, on merit)', '1 year', 'At least Rs 80,000'],
+          ['Officer grade (high performers are eligible; not promised)', 'Not stated', 'Not stated']])],
+      notes=['The degree must be recognised by HEC.', 'Maximum age is 25 years. The advertisement does not mention any age relaxation.', 'No travel allowance or expenses are paid.'],
+      how='Apply through the NTS website, nts.org.pk, by 17 January. The fee and how to pay it are given there. Questions: NTS 021-34546930, PNSC 021-99204026.',
+      test='Shortlisted applicants sit a written test; NTS announces the details on its website and by SMS. If you have at least 50% marks in the GRE, GMAT, SAT or HAT, with a result not older than two years, and meet the other conditions, you are exempt from the written test and go on the merit list to be considered for interview. No syllabus is given.',
+      prep=[('hat.html', 'HAT practice'), ('gre.html', 'GRE practice'), ('pms-mental-ability.html', 'Mental ability and reasoning')],
+      links=[('Apply: NTS projects list', 'https://www.nts.org.pk/new/projectsnew.php'), ('PNSC', 'https://www.pnsc.com.pk/')]),
+
  dict(id='navttc-paid-internship-2027', title='15 paid internships at NAVTTC headquarters, Islamabad (Rs 60,000 a month)', org='National Vocational and Technical Training Commission (NAVTTC)',
       region='Federal', close='2027-01-15', about=True, seats=15,
       summary='An internship, not a job: six months for fresh graduates of universities in Islamabad and Rawalpindi division, with a CGPA of at least 3.5 and age up to 25. The advertisement prints no last date, only 15 days from its publication, so 15 January is our count: look at the date on the portal and apply in the first week.',

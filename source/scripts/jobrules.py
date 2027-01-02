@@ -79,6 +79,7 @@ RULES = {
   r('Horticulture Expert (PPS-9)', [(16, '~agri', 2)], a=(0, 45), nr=1, s=1, dom=PB, x=8),
   r('RS and GIS Specialist (PPS-9)', [(16, '~geo agri engo', 2)], a=(0, 35), nr=1, s=1, dom=PB, x=5, n='Specialisation in remote sensing and GIS.'),
   r('ICT Expert (PPS-9)', [(16, 'cs elec', 2)], a=(0, 35), nr=1, s=1, dom=PB, x=5)],
+ 'pnsc-internship-management-trainee-2027': [r('Intern (one year), then management trainee on merit', [(14, 'bus com media', 1), (16, 'mech elec civil cs law', 1), (16, '~engo stat math', 1)], a=(0, 25), n='60% marks or a CGPA of 2.7 out of 4. CA, CAF, ACMA, ACCA and corporate secretary candidates can also apply: see the card.')],
  'navttc-paid-internship-2027': [r('Paid internship (six months)', [(16, '~cs econ com law soc pol psy crim pubadm eng media ' + ENG), (16, '~')], a=(0, 25), s=15, n='Only graduates of universities in Islamabad or Rawalpindi division, with a CGPA of at least 3.5. An internship, not a job. Check the last date on jobs.gov.pk: 15 January is our count.')],
  'bpsc-advertisement-12-2026': [
   _bp('Accountant (BPS-14)', [(14, 'com bus')], b=14, s=1, n='Kalat Zone only; office automation certificate of three months.'),
