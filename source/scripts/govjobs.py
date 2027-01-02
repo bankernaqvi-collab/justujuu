@@ -590,6 +590,23 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
       prep=[('agriculture-forestry-css.html', 'Agriculture notes and MCQs'), ('geography-css.html', 'Geography notes and MCQs')],
       links=[('Full advertisement', 'https://agripunjab.punjab.gov.pk/system/files?file=Jobs+Details.pdf'), ('Application form', 'https://agripunjab.punjab.gov.pk/system/files/Application%20Form_8.pdf'), ('Department jobs page', 'https://agripunjab.punjab.gov.pk/jobs')]),
 
+ dict(id='navttc-paid-internship-2027', title='15 paid internships at NAVTTC headquarters, Islamabad (Rs 60,000 a month)', org='National Vocational and Technical Training Commission (NAVTTC)',
+      region='Federal', close='2027-01-15', about=True, seats=15,
+      summary='An internship, not a job: six months for fresh graduates of universities in Islamabad and Rawalpindi division, with a CGPA of at least 3.5 and age up to 25. The advertisement prints no last date, only 15 days from its publication, so 15 January is our count: look at the date on the portal and apply in the first week.',
+      tables=[('Who can apply', ['Condition', 'What the advertisement says'], [
+          ['Education', '16 years in IT, economics, finance, law, social sciences, engineering, English, media studies or a similar subject'],
+          ['CGPA', 'At least 3.5 in that subject, with good communication skills'],
+          ['University', 'Only graduates of universities situated in Islamabad and Rawalpindi division'],
+          ['Age', 'Not more than 25 years on the closing date'],
+          ['Stipend', 'Rs 60,000 a month for six months, paid as a lump sum after a satisfactory report from the officer in charge']])],
+      notes=['If you applied against the advertisement of 1 November 2026 and graduated from one of these universities, you need not apply again.',
+             'Interns write a report on the subject they covered, and their performance is assessed.',
+             'The internship is temporary and gives no right to a job in NAVTTC. NAVTTC may change the number of places. Men and women can both apply.'],
+      how='Apply online on the NEXT Job Portal, jobs.gov.pk. Incomplete applications are not considered. Questions: NAVTTC, 051-9044140.',
+      test='For each place, the twelve candidates with the highest CGPA in the relevant field are shortlisted for interview. The advertisement also speaks of a test/interview but gives no syllabus. No travel allowance is paid.',
+      prep=[('gk-current-affairs.html', 'Current affairs and GK'), ('english.html', 'English')],
+      links=[('Apply: NEXT Job Portal', 'https://jobs.gov.pk/'), ('NAVTTC', 'https://navttc.gov.pk/')]),
+
  dict(id='bpsc-advertisement-12-2026', title='BPSC Advertisement 12/2026: 19 permanent posts', org='Balochistan Public Service Commission (BPSC)',
       region='Balochistan', close='2027-02-08', seats=19,
       summary='Junior Clerks, Assistant Computer Operators, Data Entry Operator, Investigators, Accountant and Care Taker, for men and women with a Balochistan local or domicile certificate of the zone named. No experience is asked for.',

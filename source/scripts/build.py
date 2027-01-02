@@ -6695,7 +6695,7 @@ def _gj_card(j):
          f'<div class="gj-top"><span class="gj-reg">{e(j["region"])}</span>' + ('<span class="gj-tag">Check the official notice</span>' if j.get('confirm') else '')
          + f'<span class="gj-left" data-gjleft>{"Closed" if closed else ""}</span></div>',
          f'<h3>{e(j["title"])}</h3><p class="gj-org">{e(j["org"])}</p>',
-         f'<p class="gj-meta"><span><b>Last date:</b> {_gj_when(j["close"])}</span>' + (f'<span><b>Seats:</b> {j["seats"]:,}</span>' if j.get('seats') else '') + f'<span>Added {_fmt_day(j["added"])}</span></p>']
+         f'<p class="gj-meta"><span><b>Last date:</b> {"about " if j.get("about") else ""}{_gj_when(j["close"])}</span>' + (f'<span><b>Seats:</b> {j["seats"]:,}</span>' if j.get('seats') else '') + f'<span>Added {_fmt_day(j["added"])}</span></p>']
     if j.get('onsite'):
         h.append(f'<p class="gj-onsite">✓ <b>Already on Justujuu’s preparation side:</b> <a href="{j["onsite"][0]}">{e(j["onsite"][1])}</a></p>')
     h.append(f'<p>{e(j["summary"])}</p>')
@@ -6705,7 +6705,7 @@ def _gj_card(j):
     if det: h.append(f'<details class="gj-det"><summary>{"Posts, eligibility and how to apply" if j.get("tables") else "How to apply"}</summary>{det}</details>')
     if j.get('prep'): h.append('<p class="gj-prep"><b>Prepare on Justujuu:</b> ' + ' · '.join(f'<a href="{a}">{e(t)}</a>' for a, t in j['prep']) + '</p>')
     if j.get('links'): h.append('<p class="gj-links"><b>Official:</b> ' + ' · '.join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)} ↗</a>' for t, u in j['links']) + '</p>')
-    _msg = f'{j["title"]} · last date {_gj_when(j["close"])}. Details: {DOMAIN}/govt-jobs#{j["id"]}'
+    _msg = f'{j["title"]} · last date {"about " if j.get("about") else ""}{_gj_when(j["close"])}. Details: {DOMAIN}/govt-jobs#{j["id"]}'
     h.append(f'<p class="gj-share"><a href="https://wa.me/?text={_q(_msg)}" target="_blank" rel="noopener">💬 Share on WhatsApp</a> · <button type="button" class="gj-copy" data-copy="{DOMAIN}/govt-jobs#{j["id"]}">🔗 Copy link</button></p></article>')
     return ''.join(h)
 _gj_open = [j for j in GJOBS if not j.get('confirm') and not _gj_closed(j['close'])]
@@ -6722,6 +6722,7 @@ NEWSLINE = [   # (from, until, text, address): hand-written items; old ones disa
     ('2027-01-01', '2027-01-03', '🎉 Happy New Year 2027 · نیا سال مبارک! Best wishes for your exams from Justujuu', ''),
     ('2027-01-02', '2027-01-08', '🆕 New: 88 posts in Punjab Agriculture, last date 25 January', 'govt-jobs.html#punjab-agriculture-priat'),
     ('2027-01-02', '2027-01-08', '🆕 New: BPSC 12/2026, 19 permanent posts for Balochistan, last date 8 February', 'govt-jobs.html#bpsc-advertisement-12-2026'),
+    ('2027-01-02', '2027-01-10', '🆕 New: 15 paid internships at NAVTTC Islamabad, Rs 60,000 a month. Apply early', 'govt-jobs.html#navttc-paid-internship-2027'),
     ('2027-01-01', '2027-01-10', '📅 PMS GK paper: Sunday 10 January. Open the daily plan', 'pms-gk.html'),
     ('2027-01-01', '2027-01-27', '📅 CSS 2027 written exam starts Wednesday 27 January. Date sheet and plan', 'css-written.html'),
 ]
@@ -6733,7 +6734,7 @@ def news_line():
         d = _dt.date.fromisoformat(j['close'][:10])
         if j.get('confirm') or _gj_closed(j['close']) or not 0 <= (d - _gj_today).days <= 45: continue
         h = j['onsite'][0] if j.get('onsite') else 'govt-jobs.html#' + j['id']
-        it.append(f'<li data-job data-from="{(d - _dt.timedelta(days=10 if big(j) else 4)).isoformat()}" data-until="{j["close"]}" hidden><a href="{h}">⏰ {e(re.sub(r"\bcontract (?=posts|Lecturers)", "", re.sub(r" *[(](?:ETEA project [0-9]+|IPL-[0-9]+|NTS)[)]", "", j["title"])))}: <b data-lastday>last date {d.day} {d:%B}</b></a></li>')
+        it.append(f'<li data-job data-from="{(d - _dt.timedelta(days=10 if big(j) else 4)).isoformat()}" data-until="{j["close"]}" hidden><a href="{h}">⏰ {e(re.sub(r"\bcontract (?=posts|Lecturers)", "", re.sub(r" *[(](?:ETEA project [0-9]+|IPL-[0-9]+|NTS)[)]", "", j["title"])))}: <b data-lastday>last date {"about " if j.get("about") else ""}{d.day} {d:%B}</b></a></li>')
     k = len([1 for n in NEWSLINE if n[1] >= _gj_today.isoformat()])
     first = [x for x in it[:k] if 'href' not in x]; it = first + it[k:] + [x for x in it[:k] if x not in first]   # greeting, jobs by date, exam dates
     return ('<section class="newsline" aria-label="Urgent news and last dates"><span class="nl-tag"><i aria-hidden="true"></i>Latest</span><div class="nl-win"><ul>' + ''.join(it) + '</ul></div>'
