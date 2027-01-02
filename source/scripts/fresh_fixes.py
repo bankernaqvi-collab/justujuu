@@ -81,6 +81,16 @@ def quote(S, topic, q, force=False):
     h = e['h'].strip(' .'); h = T.clean(h)
     return f'{T.cite(topic, act, k)}, {T.name(topic, act)}' + (f' ({h})' if 2 < len(h) < 90 else '') + (f', in substance: {x.rstrip(".")}.' if topic.startswith(T.SOFT) else f': “{x.rstrip(".")}.”') + extra
 
+def no_distractor(ex):
+    """'1703 and 1805 are distractors.' tells a student nothing: such clauses are cut (never the whole explanation)."""
+    out = []
+    for x in re.split(r'(?<=[.!?])\s+', ex):
+        if 'distractor' in x:
+            x = '; '.join(c.strip() for c in x.rstrip('.').split(';') if 'distractor' not in c)
+            if not x: continue
+            x = x[0].upper() + x[1:] + '.'
+        out.append(x)
+    return ' '.join(out) or ex
 def run(data, J, STAT=None):
     C = collections.Counter(); S = T.index(J)
     drop = {(d['s'], d['q'], d['a']): d for d in _j('repeat_drop.json')}; hand = _j('fresh_ex.json'); edit = {(d['q'], d['a']): d for d in _j('fresh_edits.json')}
@@ -148,6 +158,10 @@ def run(data, J, STAT=None):
                     if act == '-': continue
                     if act: q['q'] = f'[{act}] {q["q"]}'; C['named'] += 1
                     else: C['unnamed left'] += 1; LEFT.append((tn, q['q'], ans(q), q.get('ex', '')))
+    for s in data:
+        for t in s['topics']:
+            for q in t['qs']:
+                if 'distractor' in str(q.get('ex') or '') and 'distractor' not in q['q']: q['ex'] = no_distractor(q['ex']); C['distractor remark cut'] += 1
     for k in set(drop) - usedd: print('FRESH WARNING: repeat_drop matched nothing:', k[0], '|', k[1][:80])
     for k in set(hand) - usedh: print('FRESH WARNING: fresh_ex matched nothing:', k[:100])
     for k in set(edit) - usede: print('FRESH WARNING: fresh_edits matched nothing:', k[0][:100])
