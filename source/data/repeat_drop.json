@@ -2710,5 +2710,23 @@
 "q": "According to the 2023 census, the share of the urban population of Pakistan is about:",
 "a": "39 percent",
 "keep": "In the census of 2023, the urban share of the population of Pakistan was about:"
+},
+{
+"s": "Biological Sciences",
+"q": "Antibodies are produced by:",
+"a": "Plasma cells (B lymphocytes)",
+"keep": "Antibodies are produced by:"
+},
+{
+"s": "Environment Studies",
+"q": "Ozone was discovered in 1840 by:",
+"a": "Christian Friedrich Schönbein",
+"keep": "Ozone was identified and named in 1840 by:"
+},
+{
+"s": "Food Sciences",
+"q": "The \"first 1,000 days\" in nutrition run from:",
+"a": "Conception to a child's second birthday",
+"keep": "The \"first 1,000 days\" window in nutrition covers the period from:"
 }
 ]

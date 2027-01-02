@@ -14623,17 +14623,6 @@
   "ans": "Christian Friedrich Schönbein"
  },
  {
-  "q": "Ozone was discovered in 1840 by:",
-  "a": "Christian Friedrich Schönbein",
-  "o": [
-   "Carl Wilhelm Scheele",
-   "Joseph Louis Gay-Lussac",
-   "Henry Cavendish of London",
-   "Christian Friedrich Schönbein"
-  ],
-  "ans": "Christian Friedrich Schönbein"
- },
- {
   "q": "Constructed wetlands treat wastewater by using:",
   "a": "Plants such as reeds, soil and microbes",
   "o": [
@@ -16722,5 +16711,3073 @@
    "Unlawful online content and its removal"
   ],
   "ans": "Limitation of liability of service providers"
+ },
+ {
+  "q": "A national park differs from a wildlife sanctuary mainly because it:",
+  "a": "Has stricter protection with limited human use",
+  "o": [
+   "Is always smaller and has no boundary",
+   "Is owned and managed by private clubs",
+   "Has stricter protection with limited human use",
+   "Allows farming, grazing and hunting"
+  ],
+  "ans": "Has stricter protection with limited human use"
+ },
+ {
+  "q": "A lacto-ovo vegetarian diet includes:",
+  "a": "Milk products and eggs but no meat or fish",
+  "o": [
+   "Only plant foods such as grains, fruit and pulses",
+   "Fish and seafood but no milk, eggs or red meat",
+   "Poultry and eggs but no milk or red meat",
+   "Milk products and eggs but no meat or fish"
+  ],
+  "ans": "Milk products and eggs but no meat or fish"
+ },
+ {
+  "q": "Commensalism is a relationship where:",
+  "a": "One benefits and the other is unaffected",
+  "o": [
+   "Both partners gain food or shelter",
+   "One benefits and the other is unaffected",
+   "One feeds on and harms the other",
+   "Both are harmed by competing"
+  ],
+  "ans": "One benefits and the other is unaffected"
+ },
+ {
+  "q": "Har Gobind Khorana's 1968 Nobel Prize was for work on:",
+  "a": "the genetic code and protein synthesis",
+  "o": [
+   "restriction enzymes and gene mapping",
+   "the double helix structure of DNA",
+   "the genetic code and protein synthesis",
+   "copying DNA by the chain reaction"
+  ],
+  "ans": "the genetic code and protein synthesis"
+ },
+ {
+  "q": "The Cartagena Protocol on Biosafety, adopted in 2000, deals with:",
+  "a": "Safe transfer and handling of living modified organisms",
+  "o": [
+   "Cross-border movement and disposal of hazardous waste",
+   "Trade in endangered species of wild plants and animals",
+   "Safe transfer and handling of living modified organisms",
+   "Conservation and wise use of wetlands as bird habitats"
+  ],
+  "ans": "Safe transfer and handling of living modified organisms"
+ },
+ {
+  "q": "Food self-sufficiency means that a country:",
+  "a": "Produces enough food domestically to meet its own needs",
+  "o": [
+   "Produces enough food domestically to meet its own needs",
+   "Exports more food than any other country in its region",
+   "Can buy all the food it needs on the world market",
+   "Receives enough food aid to feed its poorest people"
+  ],
+  "ans": "Produces enough food domestically to meet its own needs"
+ },
+ {
+  "q": "Deworming children improves nutrition because worms cause:",
+  "a": "Anaemia and poor nutrient absorption",
+  "o": [
+   "Anaemia and poor nutrient absorption",
+   "High blood pressure and swelling",
+   "Tooth decay and bleeding gums",
+   "Weight gain and high blood sugar"
+  ],
+  "ans": "Anaemia and poor nutrient absorption"
+ },
+ {
+  "q": "\"Gain-of-function\" experiments on pathogens involve:",
+  "a": "giving them new or enhanced abilities such as greater transmissibility",
+  "o": [
+   "removing genes so that the virus can no longer infect any cell",
+   "giving them new or enhanced abilities such as greater transmissibility",
+   "growing larger amounts of the same strain for vaccine production",
+   "reading their complete genome in order to trace an outbreak"
+  ],
+  "ans": "giving them new or enhanced abilities such as greater transmissibility"
+ },
+ {
+  "q": "In a genetic circuit, a promoter is the DNA sequence that:",
+  "a": "starts the transcription of a gene",
+  "o": [
+   "ends the translation of a protein",
+   "copies the plasmid in a new cell",
+   "cuts the strands at a fixed site",
+   "starts the transcription of a gene"
+  ],
+  "ans": "starts the transcription of a gene"
+ },
+ {
+  "q": "Paralytic shellfish poisoning is caused by:",
+  "a": "Saxitoxin produced by toxic algae (dinoflagellates)",
+  "o": [
+   "Histamine formed in tuna and mackerel that was not kept cold",
+   "Tetrodotoxin found in the liver and ovaries of puffer fish",
+   "Saxitoxin produced by toxic algae (dinoflagellates)",
+   "Ciguatoxin carried by large fish that live on coral reefs"
+  ],
+  "ans": "Saxitoxin produced by toxic algae (dinoflagellates)"
+ },
+ {
+  "q": "A gene drive is a technique that:",
+  "a": "Spreads a gene through a population faster than normal inheritance",
+  "o": [
+   "Removes a whole chromosome from every cell of an adult organism",
+   "Spreads a gene through a population faster than normal inheritance",
+   "Makes an exact copy of an animal from one of its body cells",
+   "Stops all natural mutations from being passed to offspring"
+  ],
+  "ans": "Spreads a gene through a population faster than normal inheritance"
+ },
+ {
+  "q": "The nutrition transition describes a shift towards:",
+  "a": "Processed, energy-dense diets and less activity",
+  "o": [
+   "Traditional, plant-based meals and more manual work",
+   "High-fibre, low-sugar diets and smaller portions",
+   "Home-grown food, seasonal diets and regular fasting",
+   "Processed, energy-dense diets and less activity"
+  ],
+  "ans": "Processed, energy-dense diets and less activity"
+ },
+ {
+  "q": "The first transplant of a gene-edited pig kidney into a living patient (March 2024) was done at:",
+  "a": "Massachusetts General Hospital",
+  "o": [
+   "Massachusetts General Hospital",
+   "University of Maryland Medical Center",
+   "NYU Langone Transplant Institute",
+   "Johns Hopkins Hospital, Baltimore"
+  ],
+  "ans": "Massachusetts General Hospital"
+ },
+ {
+  "q": "Walter Gilbert's 1980 Nobel Prize in Chemistry was for work on:",
+  "a": "determining base sequences in nucleic acids",
+  "o": [
+   "finding the three-dimensional shape of proteins",
+   "explaining how enzymes speed up reactions",
+   "discovering how viruses assemble themselves",
+   "determining base sequences in nucleic acids"
+  ],
+  "ans": "determining base sequences in nucleic acids"
+ },
+ {
+  "q": "\"Hurdle technology\" in food preservation means:",
+  "a": "Combining several mild preservation methods",
+  "o": [
+   "Using one very strong method alone",
+   "Combining several mild preservation methods",
+   "Skipping the packaging of dry foods",
+   "Checking products at random intervals"
+  ],
+  "ans": "Combining several mild preservation methods"
+ },
+ {
+  "q": "Antibodies are produced by:",
+  "a": "B lymphocytes (plasma cells)",
+  "o": [
+   "T lymphocytes (killer cells)",
+   "Platelets (thrombocytes)",
+   "Red cells (erythrocytes)",
+   "B lymphocytes (plasma cells)"
+  ],
+  "ans": "B lymphocytes (plasma cells)"
+ },
+ {
+  "q": "Phage display is a technique used to:",
+  "a": "select peptides and antibodies that bind a chosen target",
+  "o": [
+   "read the full sequence of a genome in one single run",
+   "grow large amounts of virus for the making of vaccines",
+   "select peptides and antibodies that bind a chosen target",
+   "separate cells in a sample according to their size"
+  ],
+  "ans": "select peptides and antibodies that bind a chosen target"
+ },
+ {
+  "q": "Aflatoxin contamination is common in:",
+  "a": "Groundnuts, maize and spices",
+  "o": [
+   "Fresh milk, butter and cheese",
+   "Groundnuts, maize and spices",
+   "Refined sugar, honey and salt",
+   "Leafy greens, onions and citrus"
+  ],
+  "ans": "Groundnuts, maize and spices"
+ },
+ {
+  "q": "A MUAC tape is used to screen children for:",
+  "a": "Acute malnutrition (wasting)",
+  "o": [
+   "Iron deficiency (anaemia)",
+   "Short height for age (stunting)",
+   "Iodine deficiency (goitre)",
+   "Acute malnutrition (wasting)"
+  ],
+  "ans": "Acute malnutrition (wasting)"
+ },
+ {
+  "q": "The large UK food recall of 2005 was triggered by the illegal dye Sudan I found in:",
+  "a": "Chilli powder used in sauces",
+  "o": [
+   "Infant formula made from milk",
+   "Frozen chicken and fish products",
+   "Chilli powder used in sauces",
+   "Bottled water and soft drinks"
+  ],
+  "ans": "Chilli powder used in sauces"
+ },
+ {
+  "q": "Food safety culture in a business means:",
+  "a": "Shared values and behaviour that put food safety first",
+  "o": [
+   "Shared values and behaviour that put food safety first",
+   "Written rules that are shown only to visiting inspectors",
+   "Hiring only cooks who hold a degree in food science",
+   "Regular price checks that keep the cost of cleaning low"
+  ],
+  "ans": "Shared values and behaviour that put food safety first"
+ },
+ {
+  "q": "A gene bank stores:",
+  "a": "Seeds and genetic material",
+  "o": [
+   "Fossils and ancient bones",
+   "Vaccines and blood samples",
+   "Maps of protected habitats",
+   "Seeds and genetic material"
+  ],
+  "ans": "Seeds and genetic material"
+ },
+ {
+  "q": "Cellulosic ethanol is made from:",
+  "a": "the cellulose of plant waste and stalks",
+  "o": [
+   "animal fat and used cooking oil",
+   "the cellulose of plant waste and stalks",
+   "the juice of sugar cane and beet",
+   "crude oil and natural gas liquids"
+  ],
+  "ans": "the cellulose of plant waste and stalks"
+ },
+ {
+  "q": "Food loss refers to food lost:",
+  "a": "Between harvest and retail",
+  "o": [
+   "Between harvest and retail",
+   "During meals in restaurants",
+   "At home after it is bought",
+   "On shelves in supermarkets"
+  ],
+  "ans": "Between harvest and retail"
+ },
+ {
+  "q": "HDL is called \"good cholesterol\" because it:",
+  "a": "Carries cholesterol away to the liver",
+  "o": [
+   "Deposits cholesterol in the arteries",
+   "Raises the level of sugar in blood",
+   "Carries cholesterol away to the liver",
+   "Stops the liver from making bile"
+  ],
+  "ans": "Carries cholesterol away to the liver"
+ },
+ {
+  "q": "A transgenic organism is one that:",
+  "a": "Carries a gene from another species",
+  "o": [
+   "Carries a gene from another species",
+   "Is an exact copy of its parent",
+   "Has lost one of its chromosomes",
+   "Is a cross of two wild varieties"
+  ],
+  "ans": "Carries a gene from another species"
+ },
+ {
+  "q": "The alkaline phosphatase test on milk checks:",
+  "a": "Whether pasteurisation was adequate",
+  "o": [
+   "Whether water has been added",
+   "Whether pasteurisation was adequate",
+   "How much fat the milk contains",
+   "Whether antibiotics are present"
+  ],
+  "ans": "Whether pasteurisation was adequate"
+ },
+ {
+  "q": "A \"minimal genome\" contains:",
+  "a": "Only the genes essential for life",
+  "o": [
+   "Every gene known in nature",
+   "Genes taken only from viruses",
+   "Only genes that do not code",
+   "Only the genes essential for life"
+  ],
+  "ans": "Only the genes essential for life"
+ },
+ {
+  "q": "The chief worry about \"gain-of-function\" research is:",
+  "a": "Creating more dangerous pathogens",
+  "o": [
+   "Slow progress in making vaccines",
+   "Too few trained laboratory staff",
+   "High cost of laboratory equipment",
+   "Creating more dangerous pathogens"
+  ],
+  "ans": "Creating more dangerous pathogens"
+ },
+ {
+  "q": "Potassium in the diet helps regulate:",
+  "a": "Nerve and muscle function and blood pressure",
+  "o": [
+   "Clotting of blood and healing of deep wounds",
+   "Nerve and muscle function and blood pressure",
+   "Growth of hair, nails and the outer layer of skin",
+   "Vision in dim light and the colour of the eyes"
+  ],
+  "ans": "Nerve and muscle function and blood pressure"
+ },
+ {
+  "q": "Food handlers use blue plasters on cuts mainly because blue:",
+  "a": "Is easy to spot if a plaster falls into food",
+  "o": [
+   "Kills the bacteria on the surface of a wound",
+   "Is easy to spot if a plaster falls into food",
+   "Matches the colour of most kitchen uniforms",
+   "Is cheaper to make than any other colour"
+  ],
+  "ans": "Is easy to spot if a plaster falls into food"
+ },
+ {
+  "q": "Saturated fats are usually:",
+  "a": "Solid at room temperature and from animals",
+  "o": [
+   "Liquid at room temperature and from seeds",
+   "Solid at room temperature and from animals",
+   "Found only in oily fish and shellfish",
+   "Solid at body temperature and free of calories"
+  ],
+  "ans": "Solid at room temperature and from animals"
+ },
+ {
+  "q": "The testes lie outside the abdomen in the scrotum mainly to:",
+  "a": "Keep them 2-3 degrees C cooler for sperm production",
+  "o": [
+   "Protect them from injury when a person is running or sitting",
+   "Keep them 2-3 degrees C cooler for sperm production",
+   "Increase the flow of blood that carries oxygen to them",
+   "Let hormones pass more quickly into the bloodstream"
+  ],
+  "ans": "Keep them 2-3 degrees C cooler for sperm production"
+ },
+ {
+  "q": "Linked genes are genes that:",
+  "a": "Lie on the same chromosome and tend to be inherited together",
+  "o": [
+   "Lie on the same chromosome and tend to be inherited together",
+   "Lie on different chromosomes and are sorted independently of each other",
+   "Are different forms of one gene that occupy the same position",
+   "Are found only in mitochondria and come from the mother alone"
+  ],
+  "ans": "Lie on the same chromosome and tend to be inherited together"
+ },
+ {
+  "q": "Alexander Fleming shared the 1945 Nobel Prize for penicillin with:",
+  "a": "Howard Florey and Ernst Chain",
+  "o": [
+   "James Watson and Maurice Wilkins",
+   "Gerhard Domagk and Paul Ehrlich",
+   "Selman Waksman and Albert Schatz",
+   "Howard Florey and Ernst Chain"
+  ],
+  "ans": "Howard Florey and Ernst Chain"
+ },
+ {
+  "q": "The main reservoir of phosphorus in nature is:",
+  "a": "Phosphate rocks and sediments",
+  "o": [
+   "Gases in the lower atmosphere",
+   "Phosphate rocks and sediments",
+   "Glaciers and polar ice sheets",
+   "Leaves and wood of forest trees"
+  ],
+  "ans": "Phosphate rocks and sediments"
+ },
+ {
+  "q": "Vaccines work by stimulating the body to produce:",
+  "a": "Antibodies and memory cells",
+  "o": [
+   "Red blood cells and platelets",
+   "Hormones and digestive enzymes",
+   "Antibodies and memory cells",
+   "Antibiotics and antiseptics"
+  ],
+  "ans": "Antibodies and memory cells"
+ },
+ {
+  "q": "Which biodiversity hotspot lies in India and Sri Lanka?",
+  "a": "Western Ghats and Sri Lanka",
+  "o": [
+   "Western Ghats and Sri Lanka",
+   "Sundaland and Nicobar Islands",
+   "Himalaya and Hindu Kush",
+   "Wallacea and New Guinea"
+  ],
+  "ans": "Western Ghats and Sri Lanka"
+ },
+ {
+  "q": "Margalla Hills National Park is located in:",
+  "a": "Islamabad Capital Territory",
+  "o": [
+   "Murree and Kotli Sattian, Punjab",
+   "Haripur and Abbottabad, KP",
+   "Islamabad Capital Territory",
+   "Chakwal and the Salt Range, Punjab"
+  ],
+  "ans": "Islamabad Capital Territory"
+ },
+ {
+  "q": "Gene drives have been proposed mainly to control:",
+  "a": "Malaria-carrying mosquitoes",
+  "o": [
+   "Rust fungi that attack wheat",
+   "Ticks that feed on dairy cattle",
+   "Malaria-carrying mosquitoes",
+   "Locusts that swarm over crops"
+  ],
+  "ans": "Malaria-carrying mosquitoes"
+ },
+ {
+  "q": "In United States law, \"select agents\" are:",
+  "a": "pathogens and toxins subject to special security rules",
+  "o": [
+   "officers who inspect licensed laboratories",
+   "enzymes approved for use in gene editing",
+   "pathogens and toxins subject to special security rules",
+   "universities given federal research funds"
+  ],
+  "ans": "pathogens and toxins subject to special security rules"
+ },
+ {
+  "q": "The \"chassis\" in a synthetic biology design is:",
+  "a": "the host cell into which the parts are placed",
+  "o": [
+   "the host cell into which the parts are placed",
+   "the set of enzymes used to cut the DNA",
+   "the computer model used to plan a circuit",
+   "the steel tank in which cells are grown"
+  ],
+  "ans": "the host cell into which the parts are placed"
+ },
+ {
+  "q": "The sensory quality attributes of food include:",
+  "a": "Colour, flavour and texture",
+  "o": [
+   "Colour, flavour and texture",
+   "Price, brand and packaging",
+   "Weight, volume and shelf life",
+   "Calories, protein and vitamins"
+  ],
+  "ans": "Colour, flavour and texture"
+ },
+ {
+  "q": "Cri-du-chat syndrome results from:",
+  "a": "Deletion in the short arm of chromosome 5",
+  "o": [
+   "Trisomy (an extra copy) of chromosome 18",
+   "Loss of one X chromosome in a female child",
+   "Deletion in the short arm of chromosome 5",
+   "Extra Y chromosome in a male child"
+  ],
+  "ans": "Deletion in the short arm of chromosome 5"
+ },
+ {
+  "q": "The \"pomato\" was produced by:",
+  "a": "Protoplast fusion (somatic hybridisation)",
+  "o": [
+   "Anther culture (haploid breeding)",
+   "Protoplast fusion (somatic hybridisation)",
+   "Gamma-ray treatment (induced mutation)",
+   "Grafting (union of stem and root)"
+  ],
+  "ans": "Protoplast fusion (somatic hybridisation)"
+ },
+ {
+  "q": "Zinc-finger nucleases and TALENs are best described as:",
+  "a": "genome-editing tools that pre-date CRISPR",
+  "o": [
+   "antibiotics made by soil bacteria",
+   "genome-editing tools that pre-date CRISPR",
+   "machines that read DNA sequences",
+   "circular DNA molecules in bacteria"
+  ],
+  "ans": "genome-editing tools that pre-date CRISPR"
+ },
+ {
+  "q": "Winter smog in cities like Lahore is made worse by a temperature inversion, in which:",
+  "a": "A layer of warm air lies above cooler air near the ground",
+  "o": [
+   "Cold air above sinks quickly and warms the ground below",
+   "Strong winds mix the air and carry pollutants upwards",
+   "A layer of warm air lies above cooler air near the ground",
+   "The ground heats up fast and air rises all day long"
+  ],
+  "ans": "A layer of warm air lies above cooler air near the ground"
+ },
+ {
+  "q": "Geckos are able to climb smooth walls because their toes have:",
+  "a": "Millions of tiny hair-like setae",
+  "o": [
+   "Small cups that work by suction",
+   "Glands that give out sticky glue",
+   "Millions of tiny hair-like setae",
+   "Long claws with hooked tips"
+  ],
+  "ans": "Millions of tiny hair-like setae"
+ },
+ {
+  "q": "An \"orthogonal\" ribosome is one that:",
+  "a": "translates only its own dedicated messenger RNAs",
+  "o": [
+   "is twice as large as the ribosome of a human cell",
+   "can work only inside the chloroplasts of plants",
+   "translates only its own dedicated messenger RNAs",
+   "reads every messenger RNA in the cell at random"
+  ],
+  "ans": "translates only its own dedicated messenger RNAs"
+ },
+ {
+  "q": "Conjugative Assembly Genome Engineering (CAGE) is used to:",
+  "a": "combine edits made in different strains into one genome",
+  "o": [
+   "read the whole genome of many strains at once",
+   "grow bacteria in a medium without nutrients",
+   "stop the exchange of genes between two strains",
+   "combine edits made in different strains into one genome"
+  ],
+  "ans": "combine edits made in different strains into one genome"
+ },
+ {
+  "q": "Food labelling helps public health by:",
+  "a": "Informing consumers of nutrient content",
+  "o": [
+   "Making food safe to keep for longer",
+   "Informing consumers of nutrient content",
+   "Lowering the price of healthy foods",
+   "Improving the taste of packed meals"
+  ],
+  "ans": "Informing consumers of nutrient content"
+ },
+ {
+  "q": "Trypsinogen is first activated into trypsin in the small intestine by:",
+  "a": "Enterokinase (enteropeptidase)",
+  "o": [
+   "Pancreatic lipase (steapsin)",
+   "Gastric pepsin (from pepsinogen)",
+   "Intestinal maltase (glucosidase)",
+   "Enterokinase (enteropeptidase)"
+  ],
+  "ans": "Enterokinase (enteropeptidase)"
+ },
+ {
+  "q": "The extinction of a species in one area but survival elsewhere is called:",
+  "a": "Local extinction (extirpation)",
+  "o": [
+   "Global extinction (complete loss)",
+   "Adaptive radiation (divergence)",
+   "Local extinction (extirpation)",
+   "Functional extinction (decline)"
+  ],
+  "ans": "Local extinction (extirpation)"
+ },
+ {
+  "q": "A major cause of hunger in Afghanistan since 2021 has been:",
+  "a": "Economic collapse and aid cuts",
+  "o": [
+   "Economic collapse and aid cuts",
+   "Overproduction and falling prices",
+   "Heavy rainfall in every province",
+   "Rapid growth of factory work"
+  ],
+  "ans": "Economic collapse and aid cuts"
+ },
+ {
+  "q": "Heavy metals such as lead and cadmium in food are commonly measured by:",
+  "a": "Atomic absorption spectroscopy",
+  "o": [
+   "Atomic absorption spectroscopy",
+   "Kjeldahl digestion and titration",
+   "Gerber centrifuge and butyrometer",
+   "Lactometer and hand refractometer"
+  ],
+  "ans": "Atomic absorption spectroscopy"
+ },
+ {
+  "q": "BirdLife International identifies key sites for bird conservation known as:",
+  "a": "Important Bird and Biodiversity Areas",
+  "o": [
+   "Ramsar Wetlands of Global Importance",
+   "Important Bird and Biodiversity Areas",
+   "Alliance for Zero Extinction Sites",
+   "UNESCO Natural World Heritage Sites"
+  ],
+  "ans": "Important Bird and Biodiversity Areas"
+ },
+ {
+  "q": "A 24-hour dietary recall records:",
+  "a": "Everything a person ate and drank in the previous 24 hours",
+  "o": [
+   "Every food a person has avoided because of taste, cost or religion",
+   "The amount of energy a person used in work and exercise that day",
+   "The weight, height and blood pressure of a person over one day",
+   "Everything a person ate and drank in the previous 24 hours"
+  ],
+  "ans": "Everything a person ate and drank in the previous 24 hours"
+ },
+ {
+  "q": "Viruses are not placed in any kingdom because they:",
+  "a": "Are not cells and need a host to reproduce",
+  "o": [
+   "Are larger than most bacteria and can move",
+   "Are not cells and need a host to reproduce",
+   "Make their own food by using sunlight",
+   "Have cells without any genetic material"
+  ],
+  "ans": "Are not cells and need a host to reproduce"
+ },
+ {
+  "q": "Nutrition-sensitive interventions address:",
+  "a": "Underlying causes such as water, sanitation, education and agriculture",
+  "o": [
+   "Direct causes such as low intake of vitamins, minerals and energy",
+   "Underlying causes such as water, sanitation, education and agriculture",
+   "Immediate treatment of severe wasting with therapeutic food at clinics",
+   "Prices of food only, such as subsidies on flour, sugar and edible oil"
+  ],
+  "ans": "Underlying causes such as water, sanitation, education and agriculture"
+ },
+ {
+  "q": "Mirror bacteria are considered dangerous mainly because:",
+  "a": "immune systems and natural predators could not recognise them",
+  "o": [
+   "they would feed only on the blood of human beings and cattle",
+   "they would give off strong radiation that damages nearby cells",
+   "immune systems and natural predators could not recognise them",
+   "they would grow to a size that could be seen by the naked eye"
+  ],
+  "ans": "immune systems and natural predators could not recognise them"
+ },
+ {
+  "q": "Membrane proteins that span the whole lipid bilayer are called:",
+  "a": "Integral (transmembrane) proteins",
+  "o": [
+   "Peripheral (extrinsic) proteins",
+   "Cytoskeletal (fibrous) proteins",
+   "Integral (transmembrane) proteins",
+   "Secretory (exported) proteins"
+  ],
+  "ans": "Integral (transmembrane) proteins"
+ },
+ {
+  "q": "Mangroves protect coasts mainly by:",
+  "a": "Reducing erosion and storm surges",
+  "o": [
+   "Raising the salt content of water",
+   "Blocking the mouths of rivers",
+   "Reducing erosion and storm surges",
+   "Warming the shallow coastal sea"
+  ],
+  "ans": "Reducing erosion and storm surges"
+ },
+ {
+  "q": "Favism (breakdown of red cells after eating fava beans) is associated with deficiency of:",
+  "a": "Glucose-6-phosphate dehydrogenase",
+  "o": [
+   "Phenylalanine hydroxylase enzyme",
+   "Hypoxanthine phosphoribosyl transferase",
+   "Glucose-6-phosphate dehydrogenase",
+   "Lysosomal hexosaminidase A"
+  ],
+  "ans": "Glucose-6-phosphate dehydrogenase"
+ },
+ {
+  "q": "The Pakistan Wetlands Programme was supported mainly by:",
+  "a": "WWF-Pakistan, UNDP and GEF",
+  "o": [
+   "China, AIIB and the Silk Road Fund",
+   "WWF-Pakistan, UNDP and GEF",
+   "The World Bank, IMF and the ADB",
+   "USAID, NASA and the US Forest Service"
+  ],
+  "ans": "WWF-Pakistan, UNDP and GEF"
+ },
+ {
+  "q": "Synthetic biologists build genetic \"logic gates\" in cells in order to:",
+  "a": "make cells compute and respond to combinations of signals",
+  "o": [
+   "make cells compute and respond to combinations of signals",
+   "remove all natural DNA from cells before they are put into storage",
+   "increase the size of cells so that they can be seen without a lens",
+   "stop all protein synthesis so that cells can no longer divide"
+  ],
+  "ans": "make cells compute and respond to combinations of signals"
+ },
+ {
+  "q": "Organoids are:",
+  "a": "small laboratory-grown three-dimensional models of organs",
+  "o": [
+   "small laboratory-grown three-dimensional models of organs",
+   "whole organs taken from donor animals and kept in cold storage",
+   "plastic devices that replace the work of a damaged organ",
+   "single-celled parasites that live inside organs of the body"
+  ],
+  "ans": "small laboratory-grown three-dimensional models of organs"
+ },
+ {
+  "q": "Marasmus results from:",
+  "a": "Severe lack of both energy and protein",
+  "o": [
+   "Lack of protein alone with enough energy",
+   "Excess of iodine and too little selenium",
+   "Severe lack of both energy and protein",
+   "Lack of vitamin C and folic acid"
+  ],
+  "ans": "Severe lack of both energy and protein"
+ },
+ {
+  "q": "Biological hazards in food include:",
+  "a": "Bacteria, viruses and parasites",
+  "o": [
+   "Glass, stones and metal pieces",
+   "Pesticide and detergent residues",
+   "Bacteria, viruses and parasites",
+   "Lead, arsenic and mercury"
+  ],
+  "ans": "Bacteria, viruses and parasites"
+ },
+ {
+  "q": "Spain's \"toxic oil syndrome\" of 1981 was caused by:",
+  "a": "Industrial rapeseed oil sold as cooking oil",
+  "o": [
+   "Industrial rapeseed oil sold as cooking oil",
+   "Olive oil contaminated by botulinum toxin",
+   "Sunflower oil mixed with mineral lubricant",
+   "Fish oil containing high levels of mercury"
+  ],
+  "ans": "Industrial rapeseed oil sold as cooking oil"
+ },
+ {
+  "q": "In bacteria, CRISPR-Cas systems naturally act as:",
+  "a": "an adaptive immune system against viruses",
+  "o": [
+   "a method of making food from sunlight",
+   "an adaptive immune system against viruses",
+   "an organ used for movement in liquids",
+   "a way of exchanging genes between cells"
+  ],
+  "ans": "an adaptive immune system against viruses"
+ },
+ {
+  "q": "The main function of vitamin D is to:",
+  "a": "Increase absorption of calcium and phosphorus from the gut",
+  "o": [
+   "Make the protein collagen needed in the skin, gums and bones",
+   "Form the pigment that lets the eye see in dim light conditions",
+   "Help the liver to make the proteins that clot blood after injury",
+   "Increase absorption of calcium and phosphorus from the gut"
+  ],
+  "ans": "Increase absorption of calcium and phosphorus from the gut"
+ },
+ {
+  "q": "The first heart sound 'lub' is produced by the closure of the:",
+  "a": "Atrioventricular (mitral and tricuspid) valves",
+  "o": [
+   "Semilunar (aortic and pulmonary) valves",
+   "Foramen ovale and the ductus arteriosus",
+   "Venous (inferior and superior caval) valves",
+   "Atrioventricular (mitral and tricuspid) valves"
+  ],
+  "ans": "Atrioventricular (mitral and tricuspid) valves"
+ },
+ {
+  "q": "The International Gene Synthesis Consortium exists mainly to:",
+  "a": "screen DNA synthesis orders for dangerous sequences",
+  "o": [
+   "set one common price for synthetic DNA in all countries",
+   "publish the genomes of endangered plants and animals",
+   "screen DNA synthesis orders for dangerous sequences",
+   "train teachers to run simple experiments in schools"
+  ],
+  "ans": "screen DNA synthesis orders for dangerous sequences"
+ },
+ {
+  "q": "The \"14-day rule\" in bioethics limits:",
+  "a": "how long human embryos may be cultured in the laboratory",
+  "o": [
+   "how long animals may be used in one laboratory experiment",
+   "how long human embryos may be cultured in the laboratory",
+   "how long a vaccine may be stored before it must be used",
+   "how long volunteers may stay in an early clinical trial"
+  ],
+  "ans": "how long human embryos may be cultured in the laboratory"
+ },
+ {
+  "q": "The Biological Weapons Convention prohibits the:",
+  "a": "development, production and stockpiling of biological weapons",
+  "o": [
+   "use of chemical pesticides in farms close to cities and rivers",
+   "sale of vaccines to countries that have not signed the treaty",
+   "development, production and stockpiling of biological weapons",
+   "cloning of farm animals for milk, meat and medical research"
+  ],
+  "ans": "development, production and stockpiling of biological weapons"
+ },
+ {
+  "q": "Industrial trans fats in the diet come mainly from:",
+  "a": "Partially hydrogenated vegetable oils",
+  "o": [
+   "Cold-pressed olive and seed oils",
+   "Oily fish such as salmon and sardines",
+   "Partially hydrogenated vegetable oils",
+   "Nuts, avocados and whole grains"
+  ],
+  "ans": "Partially hydrogenated vegetable oils"
+ },
+ {
+  "q": "Long-term excess intake of fluoride causes:",
+  "a": "Fluorosis (mottled teeth and bone changes)",
+  "o": [
+   "Goitre (swelling of the thyroid in the neck)",
+   "Scurvy (bleeding gums and slow healing)",
+   "Fluorosis (mottled teeth and bone changes)",
+   "Rickets (soft bones and bowed legs)"
+  ],
+  "ans": "Fluorosis (mottled teeth and bone changes)"
+ },
+ {
+  "q": "Mosquitoes released by the company Oxitec are:",
+  "a": "Genetically modified to reduce wild populations",
+  "o": [
+   "Treated with malaria parasites as a vaccine",
+   "Bred from two wild species of the same area",
+   "Made sterile by exposure to gamma radiation",
+   "Genetically modified to reduce wild populations"
+  ],
+  "ans": "Genetically modified to reduce wild populations"
+ },
+ {
+  "q": "The toxin of Staphylococcus aureus that causes food poisoning is:",
+  "a": "Heat-stable and not destroyed by normal cooking",
+  "o": [
+   "Heat-stable and not destroyed by normal cooking",
+   "Destroyed at once when food reaches 60°C",
+   "Produced only when food is deep frozen",
+   "Formed in the body after bacteria are swallowed"
+  ],
+  "ans": "Heat-stable and not destroyed by normal cooking"
+ },
+ {
+  "q": "Environmental enteric dysfunction, a gut condition linked to child stunting, is caused mainly by:",
+  "a": "Repeated exposure to faecal contamination from poor sanitation",
+  "o": [
+   "Long-term use of iron and vitamin supplements in healthy infants",
+   "Repeated exposure to faecal contamination from poor sanitation",
+   "High intake of dietary fibre from whole grains and vegetables",
+   "Allergy to proteins found in the milk of cows and buffaloes"
+  ],
+  "ans": "Repeated exposure to faecal contamination from poor sanitation"
+ },
+ {
+  "q": "Pharmacogenomics studies:",
+  "a": "How genes affect a person's response to drugs",
+  "o": [
+   "How medicines are priced in different markets",
+   "How drugs are extracted from medicinal plants",
+   "How bacteria become resistant to antibiotics",
+   "How genes affect a person's response to drugs"
+  ],
+  "ans": "How genes affect a person's response to drugs"
+ },
+ {
+  "q": "De-extinction means:",
+  "a": "Reviving extinct species or their traits",
+  "o": [
+   "Reviving extinct species or their traits",
+   "Moving rare species to new habitats",
+   "Breeding endangered species in zoos",
+   "Recording the songs of rare birds"
+  ],
+  "ans": "Reviving extinct species or their traits"
+ },
+ {
+  "q": "Probiotics are:",
+  "a": "Live beneficial microorganisms",
+  "o": [
+   "Plant fibres that feed gut bacteria",
+   "Drugs that kill harmful bacteria",
+   "Live beneficial microorganisms",
+   "Enzymes that digest milk sugar"
+  ],
+  "ans": "Live beneficial microorganisms"
+ },
+ {
+  "q": "Smoking preserves meat and fish by:",
+  "a": "Drying and depositing antimicrobial compounds",
+  "o": [
+   "Raising the moisture and the pH of the flesh",
+   "Sealing the surface with a layer of sugar",
+   "Drying and depositing antimicrobial compounds",
+   "Killing all bacterial spores by high heat"
+  ],
+  "ans": "Drying and depositing antimicrobial compounds"
+ },
+ {
+  "q": "Anaemia in pregnancy raises the risk of:",
+  "a": "Low birth weight and maternal death",
+  "o": [
+   "Twin pregnancy and premature teeth",
+   "High blood sugar in the newborn baby",
+   "Obesity and high blood pressure later",
+   "Low birth weight and maternal death"
+  ],
+  "ans": "Low birth weight and maternal death"
+ },
+ {
+  "q": "ISO/IEC 17025 sets requirements for:",
+  "a": "Competence of testing and calibration laboratories",
+  "o": [
+   "Environmental management in food factories",
+   "Health and safety of workers in industry",
+   "Information security in public offices",
+   "Competence of testing and calibration laboratories"
+  ],
+  "ans": "Competence of testing and calibration laboratories"
+ },
+ {
+  "q": "According to WHO guidelines, E. coli in drinking water should be:",
+  "a": "Not detectable in any 100 mL sample",
+  "o": [
+   "Below 10 in any sample of 100 mL",
+   "Below 100 in any sample of 100 mL",
+   "Not detectable in any 100 mL sample",
+   "Present only in samples from rivers"
+  ],
+  "ans": "Not detectable in any 100 mL sample"
+ },
+ {
+  "q": "Caustic soda or baking soda is illegally added to milk to:",
+  "a": "Neutralise acidity and hide souring",
+  "o": [
+   "Raise its fat and protein readings",
+   "Make it look thicker and creamier",
+   "Kill bacteria and destroy toxins",
+   "Neutralise acidity and hide souring"
+  ],
+  "ans": "Neutralise acidity and hide souring"
+ },
+ {
+  "q": "Editing the human germline is:",
+  "a": "Banned or tightly restricted in most countries",
+  "o": [
+   "Allowed without any limit in most countries",
+   "Banned or tightly restricted in most countries",
+   "Required by law in cases of inherited disease",
+   "Left without any rules in all countries"
+  ],
+  "ans": "Banned or tightly restricted in most countries"
+ },
+ {
+  "q": "Ecotourism aims to:",
+  "a": "Fund conservation while respecting nature",
+  "o": [
+   "Build large hotels inside national parks",
+   "Replace farming in all mountain valleys",
+   "Fund conservation while respecting nature",
+   "Raise visitor numbers at any cost"
+  ],
+  "ans": "Fund conservation while respecting nature"
+ },
+ {
+  "q": "Nitrites in cured meats:",
+  "a": "Prevent botulism and keep the pink colour",
+  "o": [
+   "Add sweetness and hide any bitter taste",
+   "Thicken the meat and hold added water",
+   "Prevent botulism and keep the pink colour",
+   "Supply vitamins lost in the cooking"
+  ],
+  "ans": "Prevent botulism and keep the pink colour"
+ },
+ {
+  "q": "Child wasting is a sign of:",
+  "a": "Recent, acute weight loss or illness",
+  "o": [
+   "Long-term poor growth since birth",
+   "Recent, acute weight loss or illness",
+   "Too much energy and too little play",
+   "Lack of iodine during pregnancy"
+  ],
+  "ans": "Recent, acute weight loss or illness"
+ },
+ {
+  "q": "TACCP in food safety management is used to protect against:",
+  "a": "Deliberate malicious attacks on food",
+  "o": [
+   "Accidental contact with food allergens",
+   "Natural spoilage during long storage",
+   "Deliberate malicious attacks on food",
+   "Mistakes in the temperature of ovens"
+  ],
+  "ans": "Deliberate malicious attacks on food"
+ },
+ {
+  "q": "A retort in food processing is a:",
+  "a": "Pressure vessel for heating sealed cans",
+  "o": [
+   "Freezer for storing sealed packs",
+   "Pressure vessel for heating sealed cans",
+   "Tunnel dryer for fruit and nuts",
+   "Mixer for dough and thick batter"
+  ],
+  "ans": "Pressure vessel for heating sealed cans"
+ },
+ {
+  "q": "In the United States, recombinant DNA experiments were for many years reviewed by the NIH's:",
+  "a": "Recombinant DNA Advisory Committee",
+  "o": [
+   "Office of Patents and Trademarks",
+   "National Biosafety Inspection Board",
+   "Council on Genetic Engineering Ethics",
+   "Recombinant DNA Advisory Committee"
+  ],
+  "ans": "Recombinant DNA Advisory Committee"
+ },
+ {
+  "q": "Food traceability means being able to:",
+  "a": "Track food through every stage \"from farm to fork\"",
+  "o": [
+   "Track food through every stage \"from farm to fork\"",
+   "Keep food frozen for several months without loss of taste",
+   "Predict the price of food from one season to the next",
+   "Measure the calories and vitamins in each packed meal"
+  ],
+  "ans": "Track food through every stage \"from farm to fork\""
+ },
+ {
+  "q": "The Wellcome classification of protein-energy malnutrition uses weight-for-age together with:",
+  "a": "Presence or absence of oedema",
+  "o": [
+   "Level of albumin in blood serum",
+   "Presence or absence of oedema",
+   "Ratio of head to chest size",
+   "Thickness of the triceps fold"
+  ],
+  "ans": "Presence or absence of oedema"
+ },
+ {
+  "q": "The ABO blood group system shows:",
+  "a": "Codominance and multiple alleles",
+  "o": [
+   "Incomplete dominance and epistasis",
+   "Sex linkage and crossing over",
+   "Polygenic inheritance and pleiotropy",
+   "Codominance and multiple alleles"
+  ],
+  "ans": "Codominance and multiple alleles"
+ },
+ {
+  "q": "A mutation is:",
+  "a": "A sudden heritable change in DNA",
+  "o": [
+   "The copying of DNA before division",
+   "The pairing of matching chromosomes",
+   "A sudden heritable change in DNA",
+   "The transfer of pollen to a stigma"
+  ],
+  "ans": "A sudden heritable change in DNA"
+ },
+ {
+  "q": "The 1980 US Supreme Court case Diamond v. Chakrabarty allowed the patenting of a:",
+  "a": "Genetically engineered bacterium",
+  "o": [
+   "Cloned sheep from adult cells",
+   "Hybrid maize with high yield",
+   "Human gene linked to cancer",
+   "Genetically engineered bacterium"
+  ],
+  "ans": "Genetically engineered bacterium"
+ },
+ {
+  "q": "Cas9 edits a gene by first making:",
+  "a": "a double-strand break in the DNA",
+  "o": [
+   "a double-strand break in the DNA",
+   "a chemical change in one RNA base",
+   "a cut in the protein made by a gene",
+   "an extra copy of the target gene"
+  ],
+  "ans": "a double-strand break in the DNA"
+ },
+ {
+  "q": "Oxitec's genetically engineered mosquitoes reduce wild numbers because the released males:",
+  "a": "pass on a gene that kills their female offspring",
+  "o": [
+   "carry a vaccine that protects people against dengue",
+   "feed on the eggs of other mosquitoes in the water",
+   "pass on a gene that kills their female offspring",
+   "live longer and drive wild males away from females"
+  ],
+  "ans": "pass on a gene that kills their female offspring"
+ },
+ {
+  "q": "The Food Insecurity Experience Scale (FIES) measures food insecurity using:",
+  "a": "Survey questions on people's experiences",
+  "o": [
+   "Satellite images of cropped land",
+   "Yearly food production per person",
+   "Survey questions on people's experiences",
+   "Weekly prices in the main markets"
+  ],
+  "ans": "Survey questions on people's experiences"
+ },
+ {
+  "q": "\"Rewilding\" as a conservation approach means:",
+  "a": "Restoring natural processes, often by bringing back missing species",
+  "o": [
+   "Turning damaged forests into farmland by clearing the remaining trees",
+   "Restoring natural processes, often by bringing back missing species",
+   "Planting one fast-growing kind of tree over a large area of open land",
+   "Moving all wild animals of a region into zoos and safari parks"
+  ],
+  "ans": "Restoring natural processes, often by bringing back missing species"
+ },
+ {
+  "q": "Biodiversity loss threatens food security mainly by reducing:",
+  "a": "Pollinators, soil health and crop genetic diversity",
+  "o": [
+   "Annual rainfall and the flow of major rivers in farming areas",
+   "The number of workers willing to take up jobs on farms",
+   "The price of wheat, rice and maize on world markets",
+   "Pollinators, soil health and crop genetic diversity"
+  ],
+  "ans": "Pollinators, soil health and crop genetic diversity"
+ },
+ {
+  "q": "Euchromatin is:",
+  "a": "Loosely packed and transcriptionally active",
+  "o": [
+   "Densely packed and not transcribed",
+   "Made of RNA and found in ribosomes",
+   "Found in mitochondria and plastids",
+   "Loosely packed and transcriptionally active"
+  ],
+  "ans": "Loosely packed and transcriptionally active"
+ },
+ {
+  "q": "Exclusive breastfeeding is important for food security of infants because it:",
+  "a": "Gives safe, complete nutrition and immunity",
+  "o": [
+   "Needs to be given together with clean boiled water",
+   "Contains far more iron than any other infant food",
+   "Lets solid foods be delayed until the first birthday",
+   "Gives safe, complete nutrition and immunity"
+  ],
+  "ans": "Gives safe, complete nutrition and immunity"
+ },
+ {
+  "q": "Hepatitis A and E spread mainly through:",
+  "a": "Contaminated food and water",
+  "o": [
+   "Contaminated food and water",
+   "Infected blood and needles",
+   "Bites of infected mosquitoes",
+   "Coughs and sneezes in crowds"
+  ],
+  "ans": "Contaminated food and water"
+ },
+ {
+  "q": "Amartya Sen famously argued that no major famine has ever occurred in a functioning:",
+  "a": "Democracy with a free press",
+  "o": [
+   "Kingdom with a strong army",
+   "State with a planned economy",
+   "Democracy with a free press",
+   "Federation of many provinces"
+  ],
+  "ans": "Democracy with a free press"
+ },
+ {
+  "q": "Corrective action in HACCP is taken when:",
+  "a": "A critical limit is not met",
+  "o": [
+   "A new product is launched",
+   "A critical limit is not met",
+   "An audit is due next month",
+   "All limits have been met"
+  ],
+  "ans": "A critical limit is not met"
+ },
+ {
+  "q": "Pigs are preferred as organ donors for humans largely because their organs are:",
+  "a": "similar in size and physiology to human organs",
+  "o": [
+   "free of every virus that is able to infect human beings",
+   "similar in size and physiology to human organs",
+   "not recognised as foreign by the human immune system",
+   "able to grow larger after they have been transplanted"
+  ],
+  "ans": "similar in size and physiology to human organs"
+ },
+ {
+  "q": "Food authorities in Pakistan use mobile food-testing laboratories mainly to:",
+  "a": "Test food on the spot for adulteration",
+  "o": [
+   "Collect food from donors for poor families",
+   "Teach cooking and hygiene to new chefs",
+   "Sell fruit and vegetables at fixed prices",
+   "Test food on the spot for adulteration"
+  ],
+  "ans": "Test food on the spot for adulteration"
+ },
+ {
+  "q": "Irrigating vegetables with untreated city wastewater mainly raises the risk of:",
+  "a": "Heavy metal and pathogen contamination",
+  "o": [
+   "Heavy metal and pathogen contamination",
+   "Loss of colour and lower water content",
+   "Too little nitrogen and potassium",
+   "Higher fibre and slower ripening"
+  ],
+  "ans": "Heavy metal and pathogen contamination"
+ },
+ {
+  "q": "DNA-based PCR testing in food control is widely used to:",
+  "a": "Identify meat species such as pork or donkey meat",
+  "o": [
+   "Measure the amount of fat and protein in milk powder",
+   "Count the calories and sugars in a ready-made meal",
+   "Find how much moisture is present in stored grain",
+   "Identify meat species such as pork or donkey meat"
+  ],
+  "ans": "Identify meat species such as pork or donkey meat"
+ },
+ {
+  "q": "The main electrolytes in the body are:",
+  "a": "Sodium, potassium and chloride",
+  "o": [
+   "Iron, zinc and copper",
+   "Sodium, potassium and chloride",
+   "Iodine, fluoride and selenium",
+   "Cobalt, nickel and chromium"
+  ],
+  "ans": "Sodium, potassium and chloride"
+ },
+ {
+  "q": "Paramecium has:",
+  "a": "A macronucleus and a micronucleus",
+  "o": [
+   "One nucleus and a cell wall",
+   "A macronucleus and a micronucleus",
+   "Many nuclei of equal size",
+   "No nucleus but a nucleoid"
+  ],
+  "ans": "A macronucleus and a micronucleus"
+ },
+ {
+  "q": "Grains and nuts contaminated with aflatoxin-producing moulds can be screened rapidly because they:",
+  "a": "Fluoresce under ultraviolet light",
+  "o": [
+   "Turn dark blue when iodine is added",
+   "Float on the surface of salt water",
+   "Smell of ammonia when they are warmed",
+   "Fluoresce under ultraviolet light"
+  ],
+  "ans": "Fluoresce under ultraviolet light"
+ },
+ {
+  "q": "The movement of sugars through phloem is explained by the:",
+  "a": "Pressure-flow (mass flow) hypothesis",
+  "o": [
+   "Pressure-flow (mass flow) hypothesis",
+   "Cohesion-tension (transpiration) theory",
+   "Root pressure (osmotic push) theory",
+   "Imbibition (colloidal swelling) theory"
+  ],
+  "ans": "Pressure-flow (mass flow) hypothesis"
+ },
+ {
+  "q": "Toxicity from excess intake (hypervitaminosis) is most likely with:",
+  "a": "Fat-soluble vitamins such as A and D",
+  "o": [
+   "Water-soluble vitamins such as C and B1",
+   "Fat-soluble vitamins such as A and D",
+   "B-group vitamins such as niacin and folate",
+   "Minerals such as sodium and potassium"
+  ],
+  "ans": "Fat-soluble vitamins such as A and D"
+ },
+ {
+  "q": "Ester Boserup argued in 1965 that population growth:",
+  "a": "Drives agricultural intensification and innovation",
+  "o": [
+   "Inevitably leads to famine and a fall in numbers",
+   "Drives agricultural intensification and innovation",
+   "Reduces the demand for food and the use of tools",
+   "Forces farmers to leave land fallow for longer"
+  ],
+  "ans": "Drives agricultural intensification and innovation"
+ },
+ {
+  "q": "The glycaemic index measures:",
+  "a": "How quickly a food raises blood glucose",
+  "o": [
+   "How much fat is found in a food",
+   "How quickly a food raises blood glucose",
+   "How much protein the body can use",
+   "How many vitamins survive cooking"
+  ],
+  "ans": "How quickly a food raises blood glucose"
+ },
+ {
+  "q": "The Cartagena Protocol deals with:",
+  "a": "Biosafety of living modified organisms (GMOs)",
+  "o": [
+   "Trade in endangered plants and animals",
+   "Movement of hazardous waste between states",
+   "Removal of persistent organic pollutants",
+   "Biosafety of living modified organisms (GMOs)"
+  ],
+  "ans": "Biosafety of living modified organisms (GMOs)"
+ },
+ {
+  "q": "LDL is often called \"bad cholesterol\" because high levels:",
+  "a": "Raise the risk of heart disease",
+  "o": [
+   "Slow the clotting of blood",
+   "Weaken the bones with age",
+   "Raise the risk of heart disease",
+   "Lower the blood pressure"
+  ],
+  "ans": "Raise the risk of heart disease"
+ },
+ {
+  "q": "Along with ORS, WHO recommends that children with diarrhoea receive:",
+  "a": "Zinc supplements for 10-14 days",
+  "o": [
+   "Vitamin K by injection for 3 days",
+   "Iodine drops for two full months",
+   "Antibiotic syrup for 10-14 days",
+   "Zinc supplements for 10-14 days"
+  ],
+  "ans": "Zinc supplements for 10-14 days"
+ },
+ {
+  "q": "Part of the body's vitamin K is produced by:",
+  "a": "Bacteria in the large intestine",
+  "o": [
+   "The thyroid gland in the neck",
+   "Bacteria in the large intestine",
+   "The skin when exposed to sunlight",
+   "The adrenal glands near the kidneys"
+  ],
+  "ans": "Bacteria in the large intestine"
+ },
+ {
+  "q": "Rancidity of fats is caused by:",
+  "a": "Oxidation or hydrolysis of fats",
+  "o": [
+   "Freezing and slow thawing of fats",
+   "Oxidation or hydrolysis of fats",
+   "Absorption of salt and sugar by fats",
+   "Loss of water from fats on drying"
+  ],
+  "ans": "Oxidation or hydrolysis of fats"
+ },
+ {
+  "q": "Bioelectrical impedance analysis (BIA) estimates body composition by:",
+  "a": "Passing a weak electric current through the body",
+  "o": [
+   "Taking a low-dose X-ray of the spine and hip bones",
+   "Passing a weak electric current through the body",
+   "Weighing the person first in air and then under water",
+   "Measuring the thickness of skin folds with a caliper"
+  ],
+  "ans": "Passing a weak electric current through the body"
+ },
+ {
+  "q": "The Pakistan Standards and Quality Control Authority works under the:",
+  "a": "Ministry of Science and Technology",
+  "o": [
+   "Ministry of Industries and Production",
+   "Ministry of Science and Technology",
+   "Ministry of National Health Services",
+   "Ministry of Commerce and Textile"
+  ],
+  "ans": "Ministry of Science and Technology"
+ },
+ {
+  "q": "The main threat to food security from climate change in Pakistan is:",
+  "a": "Floods, heatwaves and water shortages",
+  "o": [
+   "Colder winters and heavier snowfall",
+   "Stronger sea breezes along the coast",
+   "A longer growing season for every crop",
+   "Floods, heatwaves and water shortages"
+  ],
+  "ans": "Floods, heatwaves and water shortages"
+ },
+ {
+  "q": "The book's chapters are framed around:",
+  "a": "Stages in the history of life, from its origin to the future",
+  "o": [
+   "Countries of the world, each one shown through its native plants",
+   "Diseases of the human body, from head to foot",
+   "Stages in the history of life, from its origin to the future",
+   "Experiments in one laboratory, arranged by month and year"
+  ],
+  "ans": "Stages in the history of life, from its origin to the future",
+  "nq": "The chapters of George Church and Ed Regis's book \"Regenesis\" are framed around:"
+ },
+ {
+  "q": "The soils of tropical rainforests are generally:",
+  "a": "Poor in nutrients, as most nutrients are held in living biomass",
+  "o": [
+   "Very rich in nutrients, as fallen leaves form a deep layer of humus",
+   "Highly saline, as strong evaporation draws salts up to the surface",
+   "Permanently frozen below the surface, as little sunlight reaches the ground",
+   "Poor in nutrients, as most nutrients are held in living biomass"
+  ],
+  "ans": "Poor in nutrients, as most nutrients are held in living biomass"
+ },
+ {
+  "q": "Glyoxysomes, which convert stored fats into sugars, are found in:",
+  "a": "Germinating fat-rich seeds",
+  "o": [
+   "Muscle cells of mammals",
+   "Mature red cells of blood",
+   "Cells in the human liver",
+   "Germinating fat-rich seeds"
+  ],
+  "ans": "Germinating fat-rich seeds"
+ },
+ {
+  "q": "Gap junctions between animal cells:",
+  "a": "Allow ions and small molecules to pass between cells",
+  "o": [
+   "Seal the space between cells so that nothing leaks",
+   "Allow ions and small molecules to pass between cells",
+   "Anchor cells firmly to the layer that lies below",
+   "Make energy that is shared by all nearby cells"
+  ],
+  "ans": "Allow ions and small molecules to pass between cells"
+ },
+ {
+  "q": "Siberian birds reach Pakistan in winter along the:",
+  "a": "Indus Flyway (Green Route)",
+  "o": [
+   "Indus Flyway (Green Route)",
+   "East Atlantic Flyway (Blue Route)",
+   "Mississippi Flyway (Central Route)",
+   "Black Sea Flyway (Western Route)"
+  ],
+  "ans": "Indus Flyway (Green Route)"
+ },
+ {
+  "q": "Type 1 diabetes is caused by:",
+  "a": "Lack of insulin production",
+  "o": [
+   "Too much insulin in the blood",
+   "Eating sweet foods in childhood",
+   "Resistance of cells to insulin",
+   "Lack of insulin production"
+  ],
+  "ans": "Lack of insulin production"
+ },
+ {
+  "q": "In the human body, glycogen is stored mainly in the:",
+  "a": "Liver and skeletal muscles",
+  "o": [
+   "Liver and skeletal muscles",
+   "Brain and spinal cord",
+   "Bones and bone marrow",
+   "Skin and fatty tissue"
+  ],
+  "ans": "Liver and skeletal muscles"
+ },
+ {
+  "q": "Cousin marriages raise the risk mainly of:",
+  "a": "Autosomal recessive disorders",
+  "o": [
+   "Autosomal recessive disorders",
+   "Sex-linked dominant disorders",
+   "Infectious viral diseases",
+   "Extra copies of chromosomes"
+  ],
+  "ans": "Autosomal recessive disorders"
+ },
+ {
+  "q": "Glybera (2012), the first gene therapy approved in the Western world, treats:",
+  "a": "Lipoprotein lipase deficiency",
+  "o": [
+   "Severe combined immunodeficiency",
+   "Lipoprotein lipase deficiency",
+   "Haemophilia A (factor VIII lack)",
+   "Spinal muscular atrophy"
+  ],
+  "ans": "Lipoprotein lipase deficiency"
+ },
+ {
+  "q": "The HACCP concept was originally developed in the 1960s to provide safe food for:",
+  "a": "The US space programme (NASA)",
+  "o": [
+   "Crews of nuclear submarines (Navy)",
+   "The US space programme (NASA)",
+   "Patients in large public hospitals",
+   "Passengers of commercial airlines"
+  ],
+  "ans": "The US space programme (NASA)"
+ },
+ {
+  "q": "Newborns are routinely given an injection of vitamin K at birth to prevent:",
+  "a": "Vitamin K deficiency bleeding",
+  "o": [
+   "Jaundice caused by bilirubin",
+   "Rickets caused by soft bones",
+   "Vitamin K deficiency bleeding",
+   "Spina bifida at the time of birth"
+  ],
+  "ans": "Vitamin K deficiency bleeding"
+ },
+ {
+  "q": "\"Misbranding\" of food means:",
+  "a": "False or misleading labelling",
+  "o": [
+   "Selling food after its expiry date",
+   "Adding vitamins without permission",
+   "Packing food in recycled paper",
+   "False or misleading labelling"
+  ],
+  "ans": "False or misleading labelling"
+ },
+ {
+  "q": "In food safety management, prerequisite programmes (PRPs) are:",
+  "a": "Basic hygiene conditions such as cleaning and pest control",
+  "o": [
+   "Basic hygiene conditions such as cleaning and pest control",
+   "Steps at which a hazard must be measured and controlled",
+   "Plans for advertising new products to food shops",
+   "Records of every customer complaint in a year"
+  ],
+  "ans": "Basic hygiene conditions such as cleaning and pest control"
+ },
+ {
+  "q": "The \"pre-harvest interval\" for a pesticide is the time between:",
+  "a": "The last spraying and harvesting",
+  "o": [
+   "The last spraying and harvesting",
+   "Sowing and the first spraying",
+   "Buying and mixing the chemical",
+   "Harvesting and sale in the market"
+  ],
+  "ans": "The last spraying and harvesting"
+ },
+ {
+  "q": "Benzo[a]pyrene, formed when food is smoked or charcoal-grilled, belongs to the group:",
+  "a": "Polycyclic aromatic hydrocarbons",
+  "o": [
+   "Mycotoxins made by storage moulds",
+   "Polycyclic aromatic hydrocarbons",
+   "Heterocyclic aromatic amines",
+   "Organochlorine pesticide residues"
+  ],
+  "ans": "Polycyclic aromatic hydrocarbons"
+ },
+ {
+  "q": "Fungi are different from plants because they:",
+  "a": "Cannot photosynthesise and absorb food",
+  "o": [
+   "Cannot photosynthesise and absorb food",
+   "Have chloroplasts and make starch",
+   "Have cell walls made of cellulose",
+   "Store food as starch in their roots"
+  ],
+  "ans": "Cannot photosynthesise and absorb food"
+ },
+ {
+  "q": "A lactometer measures:",
+  "a": "The density (specific gravity) of milk",
+  "o": [
+   "The sugar (lactose) content of milk",
+   "The density (specific gravity) of milk",
+   "The acidity (sourness) of milk",
+   "The fat (cream) content of milk"
+  ],
+  "ans": "The density (specific gravity) of milk"
+ },
+ {
+  "q": "The Irish Potato Famine (1845–49) was caused by:",
+  "a": "Potato blight (Phytophthora infestans)",
+  "o": [
+   "Swarms of desert locusts (Schistocerca)",
+   "Potato beetles (Leptinotarsa decemlineata)",
+   "Potato blight (Phytophthora infestans)",
+   "Wheat stem rust (Puccinia graminis)"
+  ],
+  "ans": "Potato blight (Phytophthora infestans)"
+ },
+ {
+  "q": "The \"first 1,000 days\" window in nutrition covers the period from:",
+  "a": "Conception to the child's second birthday",
+  "o": [
+   "Birth to a child's first day at primary school",
+   "The sixth month to the fifth birthday",
+   "Conception to the child's second birthday",
+   "The first tooth to the third birthday"
+  ],
+  "ans": "Conception to the child's second birthday"
+ },
+ {
+  "q": "EU Regulation No 1169/2011 deals with:",
+  "a": "Food information to consumers (labelling)",
+  "o": [
+   "Food information to consumers (labelling)",
+   "Maximum limits for pesticide residues",
+   "Animal welfare at the time of slaughter",
+   "Organic farming and its certification"
+  ],
+  "ans": "Food information to consumers (labelling)"
+ },
+ {
+  "q": "The Zoological Society of London's EDGE programme focuses on species that are:",
+  "a": "Evolutionarily distinct and globally endangered",
+  "o": [
+   "Extinct in the wild but still living in zoos",
+   "Large, popular and useful for raising funds",
+   "Evolutionarily distinct and globally endangered",
+   "Valuable in trade and bred on farms"
+  ],
+  "ans": "Evolutionarily distinct and globally endangered"
+ },
+ {
+  "q": "Codex Alimentarius standards are:",
+  "a": "Voluntary, but used as a reference in WTO trade disputes",
+  "o": [
+   "Legally binding on every country that is a member of the United Nations",
+   "Applicable only within the European Union and the countries next to it",
+   "Used only for food that is exported to the United States and Canada",
+   "Voluntary, but used as a reference in WTO trade disputes"
+  ],
+  "ans": "Voluntary, but used as a reference in WTO trade disputes"
+ },
+ {
+  "q": "Resident earnings from foreign production factors exceed corresponding payments to nonresidents. Which term best fits?",
+  "a": "Net primary income from abroad",
+  "o": [
+   "Net transfers from migrant workers",
+   "Net primary income from abroad",
+   "Net capital account inflow",
+   "Gross value added at home"
+  ],
+  "ans": "Net primary income from abroad"
+ },
+ {
+  "q": "What role did the Pakistan Industrial Development Corporation play?",
+  "a": "Developing industrial capacity and promoting investment",
+  "o": [
+   "Developing industrial capacity and promoting investment",
+   "Conducting monetary policy and supervising banks",
+   "Setting the official poverty line and price index",
+   "Distributing tax revenue among the provinces"
+  ],
+  "ans": "Developing industrial capacity and promoting investment"
+ },
+ {
+  "q": "How can energy cross-subsidies affect export competitiveness?",
+  "a": "They may raise industrial costs relative to competitors",
+  "o": [
+   "They always lower the bills of large exporting industries",
+   "They increase the demand for exports in foreign markets",
+   "They may raise industrial costs relative to competitors",
+   "They have no effect on what it costs to make a unit"
+  ],
+  "ans": "They may raise industrial costs relative to competitors"
+ },
+ {
+  "q": "What distinguishes a debt stock from a fiscal deficit?",
+  "a": "Debt is measured at a point in time while a deficit is a flow over a period",
+  "o": [
+   "Debt is a flow over a period while a deficit is measured at a point in time",
+   "Debt counts only the interest paid in a year while a deficit counts the principal",
+   "Debt is measured at a point in time while a deficit is a flow over a period",
+   "Debt is owed by provinces while a deficit is owed by the federal government alone"
+  ],
+  "ans": "Debt is measured at a point in time while a deficit is a flow over a period"
+ },
+ {
+  "q": "Why is debt relief different from new borrowing?",
+  "a": "Relief changes existing obligations while borrowing creates new claims",
+  "o": [
+   "Relief creates new claims while borrowing changes existing obligations",
+   "Relief has to be repaid earlier while borrowing never has to be repaid",
+   "Relief is given by private banks while borrowing is done only from the IMF",
+   "Relief changes existing obligations while borrowing creates new claims"
+  ],
+  "ans": "Relief changes existing obligations while borrowing creates new claims"
+ },
+ {
+  "q": "Which transaction is an export of services?",
+  "a": "A resident software firm sells a service to a foreign client",
+  "o": [
+   "A resident software firm sells a service to a foreign client",
+   "A nonresident investor buys a bond issued by the government",
+   "A family receives money from a relative who works abroad",
+   "A resident trader buys machinery from a foreign company"
+  ],
+  "ans": "A resident software firm sells a service to a foreign client"
+ },
+ {
+  "q": "The Excel function =RAND() returns:",
+  "a": "A random number greater than or equal to 0 and less than 1",
+  "o": [
+   "A whole number greater than or equal to 1 and less than 100",
+   "A number between two limits that are typed by the user",
+   "A random number greater than or equal to 0 and less than 1",
+   "A different date between 1900 and the current year"
+  ],
+  "ans": "A random number greater than or equal to 0 and less than 1"
+ },
+ {
+  "q": "Diffusion models such as Stable Diffusion generate images by:",
+  "a": "Gradually removing noise from a random starting image",
+  "o": [
+   "Gradually removing noise from a random starting image",
+   "Searching the internet and copying the closest picture",
+   "Combining parts of two photographs given by the user",
+   "Drawing lines and shapes from a list of typed rules"
+  ],
+  "ans": "Gradually removing noise from a random starting image"
+ },
+ {
+  "q": "Steganography is:",
+  "a": "Hiding a message inside another file such as an image",
+  "o": [
+   "Writing a message in a system of short signs",
+   "Changing a message into code with a public key",
+   "Storing a password as a fixed-length value",
+   "Hiding a message inside another file such as an image"
+  ],
+  "ans": "Hiding a message inside another file such as an image"
+ },
+ {
+  "q": "What is an equalisation transfer intended to do?",
+  "a": "Reduce differences in service capacity across regions",
+  "o": [
+   "Reward the region that collects the most in taxes",
+   "Replace the budgets prepared by all the provinces",
+   "Increase the federal share of total tax revenue",
+   "Reduce differences in service capacity across regions"
+  ],
+  "ans": "Reduce differences in service capacity across regions"
+ },
+ {
+  "q": "What is a cross-border acquisition?",
+  "a": "Purchase of an existing enterprise or ownership stake",
+  "o": [
+   "Building of a completely new factory in another country",
+   "Short-term loan given by a bank to a foreign customer",
+   "Purchase of an existing enterprise or ownership stake",
+   "Sale of a year's crop to a buyer in another country"
+  ],
+  "ans": "Purchase of an existing enterprise or ownership stake"
+ },
+ {
+  "q": "Google's original PageRank algorithm ranked web pages mainly by:",
+  "a": "The number and quality of links pointing to them",
+  "o": [
+   "The age of the pages and how often they were updated",
+   "The number of times a search word appeared in the text",
+   "The amount that owners of the pages had paid for adverts",
+   "The number and quality of links pointing to them"
+  ],
+  "ans": "The number and quality of links pointing to them"
+ },
+ {
+  "q": "What is debt service?",
+  "a": "Interest and principal payments falling due",
+  "o": [
+   "New loans received during the year",
+   "Tax revenue set aside for defence",
+   "Total debt owed at the year's end",
+   "Interest and principal payments falling due"
+  ],
+  "ans": "Interest and principal payments falling due"
+ },
+ {
+  "q": "Which lesson best links the industrial periods?",
+  "a": "Ownership changes alone cannot replace reliable inputs and competitive incentives",
+  "o": [
+   "Private ownership alone is enough to make industries efficient and competitive",
+   "Ownership changes alone cannot replace reliable inputs and competitive incentives",
+   "State ownership alone is enough to protect workers and raise industrial output",
+   "Every decade faced the same world prices, so policy made no real difference"
+  ],
+  "ans": "Ownership changes alone cannot replace reliable inputs and competitive incentives"
+ },
+ {
+  "q": "In MS Excel, the shortcut Ctrl+T is used to:",
+  "a": "Create a table from the selected range",
+  "o": [
+   "Create a table from the selected range",
+   "Insert the current time in a cell",
+   "Swap the rows and columns of data",
+   "Open the thesaurus for a word"
+  ],
+  "ans": "Create a table from the selected range"
+ },
+ {
+  "q": "In MS Word, Shift+F3:",
+  "a": "Changes the case of selected text",
+  "o": [
+   "Changes the case of selected text",
+   "Checks the spelling of the word",
+   "Inserts a break after the page",
+   "Opens the list of recent files"
+  ],
+  "ans": "Changes the case of selected text"
+ },
+ {
+  "q": "Why does profit repatriation matter to investors?",
+  "a": "Investors need credible access to returns in transferable currency",
+  "o": [
+   "Investors need credible access to returns in transferable currency",
+   "Investors want all their profits to be taxed in two countries",
+   "Investors need a guarantee that exchange rates will never change",
+   "Investors are required to import machinery with their profits"
+  ],
+  "ans": "Investors need credible access to returns in transferable currency"
+ },
+ {
+  "q": "Card skimming is a fraud in which criminals:",
+  "a": "Copy card data using a hidden device on an ATM or card reader",
+  "o": [
+   "Copy card data using a hidden device on an ATM or card reader",
+   "Guess the security code by making many small payments online",
+   "Steal new cards from letter boxes before owners receive them",
+   "Call customers and pretend to be officers of their bank"
+  ],
+  "ans": "Copy card data using a hidden device on an ATM or card reader"
+ },
+ {
+  "q": "In MS Excel, Alt+F1 creates:",
+  "a": "An embedded chart of the selected data on the same sheet",
+  "o": [
+   "A chart of the selected data on a separate chart sheet",
+   "An embedded chart of the selected data on the same sheet",
+   "A PivotTable of the selected data on a new worksheet",
+   "A copy of the selected data in another open workbook"
+  ],
+  "ans": "An embedded chart of the selected data on the same sheet"
+ },
+ {
+  "q": "Narrow AI in Pakistan's banking is commonly used for:",
+  "a": "Fraud detection and chatbots",
+  "o": [
+   "Printing notes and minting coins",
+   "Setting the national policy rate",
+   "Fraud detection and chatbots",
+   "Designing and building branches"
+  ],
+  "ans": "Fraud detection and chatbots"
+ },
+ {
+  "q": "\"Data minimisation\" means:",
+  "a": "Collecting only the personal data that is necessary",
+  "o": [
+   "Collecting only the personal data that is necessary",
+   "Keeping personal data for as long as possible",
+   "Storing files in a compressed form to save space",
+   "Sharing personal data with as few banks as possible"
+  ],
+  "ans": "Collecting only the personal data that is necessary"
+ },
+ {
+  "q": "Which item belongs to net primary income from abroad?",
+  "a": "Investment income received from nonresidents less income paid to them",
+  "o": [
+   "Money sent home as gifts by relatives who live and work abroad",
+   "Investment income received from nonresidents less income paid to them",
+   "Value of goods exported less the value of goods that are imported",
+   "Foreign loans received by the government less the loans it repaid"
+  ],
+  "ans": "Investment income received from nonresidents less income paid to them"
+ },
+ {
+  "q": "Which body primarily regulates capital markets and insurance in Pakistan?",
+  "a": "Securities and Exchange Commission of Pakistan",
+  "o": [
+   "Competition Commission of Pakistan and the CDNS",
+   "Securities and Exchange Commission of Pakistan",
+   "Pakistan Stock Exchange's Board of Directors",
+   "Federal Board of Revenue and its field offices"
+  ],
+  "ans": "Securities and Exchange Commission of Pakistan"
+ },
+ {
+  "q": "A \"foundation model\" is a:",
+  "a": "Large AI model trained on broad data and adaptable to many tasks",
+  "o": [
+   "Large AI model trained on broad data and adaptable to many tasks",
+   "Small program written to perform one fixed calculation very fast",
+   "Set of rules written by experts for diagnosing a single disease",
+   "Drawing used by engineers before the building of a data centre"
+  ],
+  "ans": "Large AI model trained on broad data and adaptable to many tasks"
+ },
+ {
+  "q": "What is the main purpose of project appraisal?",
+  "a": "Assessing feasibility, benefits, costs and risks before approval",
+  "o": [
+   "Checking the accounts of a project after it has been completed",
+   "Announcing the amount that has been spent on a public project",
+   "Choosing the contractor who offers the lowest price for a project",
+   "Assessing feasibility, benefits, costs and risks before approval"
+  ],
+  "ans": "Assessing feasibility, benefits, costs and risks before approval"
+ },
+ {
+  "q": "Booting means:",
+  "a": "Starting the computer and loading the operating system",
+  "o": [
+   "Installing a new program from the internet",
+   "Starting the computer and loading the operating system",
+   "Closing all programs before switching off",
+   "Erasing the hard disk and its partitions"
+  ],
+  "ans": "Starting the computer and loading the operating system"
+ },
+ {
+  "q": "In MS Excel, the shortcut Ctrl+R is used to:",
+  "a": "Fill right from the cell on the left",
+  "o": [
+   "Fill right from the cell on the left",
+   "Repeat the last action on the cell",
+   "Refresh data from an outside source",
+   "Align the text to the right side"
+  ],
+  "ans": "Fill right from the cell on the left"
+ },
+ {
+  "q": "Office Open XML files such as .docx, .xlsx and .pptx are actually:",
+  "a": "ZIP-compressed packages of XML files",
+  "o": [
+   "Plain text files with hidden marks",
+   "ZIP-compressed packages of XML files",
+   "Encrypted files in a binary format",
+   "PDF pages with a different name"
+  ],
+  "ans": "ZIP-compressed packages of XML files"
+ },
+ {
+  "q": "\"Agentic AI\" refers to AI that can:",
+  "a": "Plan and carry out multi-step tasks with some autonomy",
+  "o": [
+   "Plan and carry out multi-step tasks with some autonomy",
+   "Answer one question at a time without any use of other tools",
+   "Create a picture from a short description typed by a user",
+   "Recognise faces and number plates in a live video feed"
+  ],
+  "ans": "Plan and carry out multi-step tasks with some autonomy"
+ },
+ {
+  "q": "What is the strongest case for time-limited infant industry support?",
+  "a": "Learning benefits may justify temporary help with review conditions",
+  "o": [
+   "Permanent protection may be given to every firm that asks for it",
+   "Foreign goods should be kept out even after firms become efficient",
+   "Learning benefits may justify temporary help with review conditions",
+   "Support should continue as long as firms report losses each year"
+  ],
+  "ans": "Learning benefits may justify temporary help with review conditions"
+ },
+ {
+  "q": "What is trade diversion?",
+  "a": "Preferences shift imports from an efficient outsider to a less efficient partner",
+  "o": [
+   "Preferences shift imports from an inefficient home producer to an efficient partner",
+   "Preferences shift exports from the partner countries to the rest of the world",
+   "Preferences raise the tariff that is charged on goods coming from all members",
+   "Preferences shift imports from an efficient outsider to a less efficient partner"
+  ],
+  "ans": "Preferences shift imports from an efficient outsider to a less efficient partner"
+ },
+ {
+  "q": "The Turing Award for reinforcement learning (announced 2025) went to:",
+  "a": "Andrew Barto and Richard Sutton",
+  "o": [
+   "Geoffrey Hinton and Yann LeCun",
+   "Andrew Barto and Richard Sutton",
+   "Demis Hassabis and David Silver",
+   "Fei-Fei Li and Andrew Ng"
+  ],
+  "ans": "Andrew Barto and Richard Sutton"
+ },
+ {
+  "q": "The floating-point unit (FPU) in a processor is used for:",
+  "a": "Calculations on real (decimal-point) numbers",
+  "o": [
+   "Drawing of images on the screen",
+   "Calculations on real (decimal-point) numbers",
+   "Storage of files on the hard disk",
+   "Control of the speed of the fan"
+  ],
+  "ans": "Calculations on real (decimal-point) numbers"
+ },
+ {
+  "q": "What does a backward linkage mean?",
+  "a": "An activity creates demand for its suppliers",
+  "o": [
+   "An activity supplies inputs to its customers",
+   "An activity moves from a city to a village",
+   "An activity pays more tax than its rivals",
+   "An activity creates demand for its suppliers"
+  ],
+  "ans": "An activity creates demand for its suppliers"
+ },
+ {
+  "q": "What is concessional borrowing?",
+  "a": "Finance on terms more favourable than market alternatives",
+  "o": [
+   "Finance on terms stricter than those of private banks",
+   "Finance on terms more favourable than market alternatives",
+   "Finance that never has to be repaid by the borrower",
+   "Finance raised by selling shares to foreign investors"
+  ],
+  "ans": "Finance on terms more favourable than market alternatives"
+ },
+ {
+  "q": "What attracts an efficiency-seeking investor?",
+  "a": "Competitive costs and reliable production conditions",
+  "o": [
+   "Competitive costs and reliable production conditions",
+   "Large numbers of rich customers in the home market",
+   "Rich deposits of oil, gas and metal ores",
+   "Well-known brands that are offered for sale"
+  ],
+  "ans": "Competitive costs and reliable production conditions"
+ },
+ {
+  "q": "What is food security?",
+  "a": "Reliable access to sufficient, safe and nutritious food",
+  "o": [
+   "Reliable access to sufficient, safe and nutritious food",
+   "Complete self-sufficiency in all food crops",
+   "Large public stocks of wheat and sugar",
+   "Equal ownership of farmland by all families"
+  ],
+  "ans": "Reliable access to sufficient, safe and nutritious food"
+ },
+ {
+  "q": "Why did the early industrial economy depend heavily on raw materials?",
+  "a": "The inherited production base was narrow and processing capacity was limited",
+  "o": [
+   "Most factories of undivided India had been located in the new country",
+   "World demand for raw materials had ended after the Second World War",
+   "The inherited production base was narrow and processing capacity was limited",
+   "Agriculture employed only a small part of the population at that time"
+  ],
+  "ans": "The inherited production base was narrow and processing capacity was limited"
+ },
+ {
+  "q": "In a \"mixture of experts\" model:",
+  "a": "Only some specialised sub-networks are activated for each input",
+  "o": [
+   "All the sub-networks are activated for each input and then averaged",
+   "Human experts check and correct each answer before it is shown",
+   "Only some specialised sub-networks are activated for each input",
+   "Several separate companies train one model on their private data"
+  ],
+  "ans": "Only some specialised sub-networks are activated for each input"
+ },
+ {
+  "q": "What is learning poverty?",
+  "a": "Inability to read and understand a simple text by about age ten",
+  "o": [
+   "Inability to pay the fees of a secondary school or college",
+   "Inability to read and understand a simple text by about age ten",
+   "Lack of a school building within two kilometres of home",
+   "Low scores of university graduates in tests for jobs"
+  ],
+  "ans": "Inability to read and understand a simple text by about age ten"
+ },
+ {
+  "q": "GPS receivers find position by:",
+  "a": "Trilateration using timing signals from satellites",
+  "o": [
+   "Measurement of the Earth's magnetic field at each place",
+   "Trilateration using timing signals from satellites",
+   "Comparison of camera images with maps that are stored",
+   "Strength of the signals received from the nearest towers"
+  ],
+  "ans": "Trilateration using timing signals from satellites"
+ },
+ {
+  "q": "What is multidimensional poverty?",
+  "a": "Overlapping deprivation in several aspects of life",
+  "o": [
+   "Income that falls below a fixed cash threshold",
+   "Overlapping deprivation in several aspects of life",
+   "Unemployment of several members of a family",
+   "Low income in more than one region of a country"
+  ],
+  "ans": "Overlapping deprivation in several aspects of life"
+ },
+ {
+  "q": "Pakistan's first cubesat, iCube-1 (2013), was built by:",
+  "a": "Institute of Space Technology",
+  "o": [
+   "Pakistan Navy Engineering College",
+   "National University of Sciences (NUST)",
+   "Institute of Space Technology",
+   "University of Engineering, Lahore"
+  ],
+  "ans": "Institute of Space Technology"
+ },
+ {
+  "q": "What is human capital?",
+  "a": "Productive knowledge, skills and health embodied in people",
+  "o": [
+   "Money that households keep in banks and shares",
+   "Machines, tools and buildings owned by companies",
+   "The number of people of working age in a country",
+   "Productive knowledge, skills and health embodied in people"
+  ],
+  "ans": "Productive knowledge, skills and health embodied in people"
+ },
+ {
+  "q": "In a client–server network:",
+  "a": "Servers provide services that clients request",
+  "o": [
+   "All computers have equal roles and share files",
+   "Clients provide services that servers request",
+   "Servers provide services that clients request",
+   "Every computer stores a copy of all the data"
+  ],
+  "ans": "Servers provide services that clients request"
+ },
+ {
+  "q": "In common Windows desktop applications, what does Alt+Tab do?",
+  "a": "Switch between open applications",
+  "o": [
+   "Close the window now in use",
+   "Copy the contents of a screen",
+   "Switch between open applications",
+   "Lock the computer with a password"
+  ],
+  "ans": "Switch between open applications"
+ },
+ {
+  "q": "Why can lower cotton output affect textile exports?",
+  "a": "Mills may need more imported fibre and face higher costs",
+  "o": [
+   "Mills can raise the quality of yarn by using less fibre",
+   "Mills may need more imported fibre and face higher costs",
+   "Mills can export the raw cotton that they no longer need",
+   "Mills face lower costs because the demand for cotton falls"
+  ],
+  "ans": "Mills may need more imported fibre and face higher costs"
+ },
+ {
+  "q": "What is labour force participation?",
+  "a": "The share of the stated population group working or seeking work",
+  "o": [
+   "The share of the labour force that cannot find any work",
+   "The share of the total population that is of working age",
+   "The share of employed persons who work in factories",
+   "The share of the stated population group working or seeking work"
+  ],
+  "ans": "The share of the stated population group working or seeking work"
+ },
+ {
+  "q": "What is the best use of a statistic in a CSS answer?",
+  "a": "Link a dated, defined figure to the argument it supports",
+  "o": [
+   "List as many figures as possible at the start of the answer",
+   "Give a figure without its year so that it does not look old",
+   "Combine yearly flows and total stocks in one single figure",
+   "Link a dated, defined figure to the argument it supports"
+  ],
+  "ans": "Link a dated, defined figure to the argument it supports"
+ },
+ {
+  "q": "What is a soft budget constraint?",
+  "a": "An entity expects outside support when it overspends or loses money",
+  "o": [
+   "An entity must close down as soon as it spends more than its income",
+   "An entity has to publish its accounts before it can ask for a loan",
+   "An entity expects outside support when it overspends or loses money",
+   "An entity sets aside part of its profit for use in future years"
+  ],
+  "ans": "An entity expects outside support when it overspends or loses money"
+ },
+ {
+  "q": "\"Humanity's Last Exam\", released in January 2025, is:",
+  "a": "A benchmark of very difficult expert-level questions for AI",
+  "o": [
+   "A benchmark of very difficult expert-level questions for AI",
+   "A yearly chess match between AI systems and human champions",
+   "A law school examination that is marked by AI in many countries",
+   "A drill that tests how governments respond to cyber attacks"
+  ],
+  "ans": "A benchmark of very difficult expert-level questions for AI"
+ },
+ {
+  "q": "What is a quantitative performance criterion?",
+  "a": "A measurable condition used to assess programme performance",
+  "o": [
+   "A general statement of the aims of an economic programme",
+   "A forecast of growth prepared by a private research company",
+   "A measurable condition used to assess programme performance",
+   "A survey of public opinion on the effects of a programme"
+  ],
+  "ans": "A measurable condition used to assess programme performance"
+ },
+ {
+  "q": "Why can heavy reliance on one investment partner be risky?",
+  "a": "It concentrates exposure to that partner and its conditions",
+  "o": [
+   "It spreads exposure over a large number of countries",
+   "It concentrates exposure to that partner and its conditions",
+   "It removes the need to repay foreign loans in dollars",
+   "It lowers the cost of projects by increasing competition"
+  ],
+  "ans": "It concentrates exposure to that partner and its conditions"
+ },
+ {
+  "q": "A Content Delivery Network (CDN) speeds up websites by:",
+  "a": "Serving content from servers located close to users",
+  "o": [
+   "Serving content from servers located close to users",
+   "Blocking adverts and pictures on every web page",
+   "Raising the speed of the user's own processor",
+   "Storing all pages on one very powerful server"
+  ],
+  "ans": "Serving content from servers located close to users"
+ },
+ {
+  "q": "ARP (Address Resolution Protocol) is used to find the:",
+  "a": "MAC address that matches a known IP address",
+  "o": [
+   "MAC address that matches a known IP address",
+   "IP address that matches a domain name",
+   "Shortest path between two networks",
+   "Port number used by a given service"
+  ],
+  "ans": "MAC address that matches a known IP address"
+ },
+ {
+  "q": "In symmetric encryption:",
+  "a": "The same key is used to encrypt and decrypt",
+  "o": [
+   "One key encrypts and a different key decrypts",
+   "The same key is used to encrypt and decrypt",
+   "No key is used because the text is only hashed",
+   "A new key is published for each message"
+  ],
+  "ans": "The same key is used to encrypt and decrypt"
+ },
+ {
+  "q": "Baiting in social engineering typically uses:",
+  "a": "Infected USB drives or tempting free offers",
+  "o": [
+   "Repeated calls from a false bank officer",
+   "Emails that carry a request from the boss",
+   "Infected USB drives or tempting free offers",
+   "Fake fire alarms that empty an office"
+  ],
+  "ans": "Infected USB drives or tempting free offers"
+ },
+ {
+  "q": "A compiler:",
+  "a": "Translates a whole high-level program into machine code before running",
+  "o": [
+   "Translates a whole high-level program into machine code before running",
+   "Runs a high-level program line by line without making a machine-code file",
+   "Finds and removes viruses that are hidden inside a computer program",
+   "Joins several computers so that they can share one printer and files"
+  ],
+  "ans": "Translates a whole high-level program into machine code before running"
+ },
+ {
+  "q": "What is a debt haircut?",
+  "a": "A reduction in the value creditors receive relative to original claims",
+  "o": [
+   "An increase in the interest that debtors pay when a payment is late",
+   "A delay in the date of payment without any loss to the creditors",
+   "A transfer of debt from the provinces to the federal government",
+   "A reduction in the value creditors receive relative to original claims"
+  ],
+  "ans": "A reduction in the value creditors receive relative to original claims"
+ },
+ {
+  "q": "Why is the social sector part of economic development?",
+  "a": "Health, education and inclusion affect welfare and productive capacity",
+  "o": [
+   "Health, education and inclusion affect welfare and productive capacity",
+   "Health and education matter to households but never to employers",
+   "Social spending is counted as part of the exports of a country",
+   "Social services create demand for imports and so reduce growth"
+  ],
+  "ans": "Health, education and inclusion affect welfare and productive capacity"
+ },
+ {
+  "q": "Shareware is software that is:",
+  "a": "Distributed free on trial, with payment expected later",
+  "o": [
+   "Free for ever with its source code open to all",
+   "Distributed free on trial, with payment expected later",
+   "Sold only to large companies under a contract",
+   "Made for one customer and not given to others"
+  ],
+  "ans": "Distributed free on trial, with payment expected later"
+ },
+ {
+  "q": "A \"script kiddie\" is:",
+  "a": "An unskilled attacker who uses tools written by others",
+  "o": [
+   "An expert who is paid to find flaws in a system",
+   "An unskilled attacker who uses tools written by others",
+   "A programmer who writes new tools for attackers",
+   "An insider who sells the secrets of a company"
+  ],
+  "ans": "An unskilled attacker who uses tools written by others"
+ },
+ {
+  "q": "Why is maintenance spending economically important?",
+  "a": "It preserves the services and value of existing assets",
+  "o": [
+   "It preserves the services and value of existing assets",
+   "It is counted as new investment in national accounts",
+   "It allows old assets to be replaced every single year",
+   "It raises the sale price of public land near cities"
+  ],
+  "ans": "It preserves the services and value of existing assets"
+ },
+ {
+  "q": "What is housing tenure security?",
+  "a": "Confidence in continued rights to occupy or use a home",
+  "o": [
+   "Confidence in continued rights to occupy or use a home",
+   "Ownership of more than one house in a city",
+   "Right to sell a house at a guaranteed price",
+   "Access to a housing loan at a low rate"
+  ],
+  "ans": "Confidence in continued rights to occupy or use a home"
+ },
+ {
+  "q": "A \"digital twin\" is:",
+  "a": "A virtual model of a physical object or system",
+  "o": [
+   "A virtual model of a physical object or system",
+   "A spare copy of all files on a hard drive",
+   "A second account opened in the same name",
+   "A mobile phone with a copied SIM card"
+  ],
+  "ans": "A virtual model of a physical object or system"
+ },
+ {
+  "q": "What is political economy analysis concerned with?",
+  "a": "How power and interests shape economic choices",
+  "o": [
+   "How prices are measured in different cities",
+   "How natural resources are mapped and valued",
+   "How power and interests shape economic choices",
+   "How firms record their costs and revenue"
+  ],
+  "ans": "How power and interests shape economic choices"
+ },
+ {
+  "q": "Why is agriculture important beyond its GDP contribution?",
+  "a": "It supplies food, industrial inputs and rural livelihoods",
+  "o": [
+   "It provides most of the tax revenue of the federal government",
+   "It uses less water than any other sector of the economy",
+   "It employs only those workers who have technical training",
+   "It supplies food, industrial inputs and rural livelihoods"
+  ],
+  "ans": "It supplies food, industrial inputs and rural livelihoods"
+ },
+ {
+  "q": "What is a local spillover from FDI?",
+  "a": "Domestic firms gain skills or knowledge through links with investors",
+  "o": [
+   "Domestic firms gain skills or knowledge through links with investors",
+   "Domestic firms lose skilled workers and close because of foreign rivals",
+   "Domestic firms send their profits to investors living in other countries",
+   "Domestic firms import finished goods in place of making them at home"
+  ],
+  "ans": "Domestic firms gain skills or knowledge through links with investors"
+ },
+ {
+  "q": "A VPN mainly:",
+  "a": "Creates an encrypted tunnel over a public network",
+  "o": [
+   "Blocks adverts and pop-ups on all websites",
+   "Creates an encrypted tunnel over a public network",
+   "Finds and removes viruses from a computer",
+   "Increases the speed of a slow connection"
+  ],
+  "ans": "Creates an encrypted tunnel over a public network"
+ },
+ {
+  "q": "What supports a viable digital export sector?",
+  "a": "Skills, reliable connectivity, payments and trust",
+  "o": [
+   "Skills, reliable connectivity, payments and trust",
+   "Publicity campaigns, slogans and trade fairs",
+   "Low wages, long hours and cheap office space",
+   "Limits on payments that arrive from abroad"
+  ],
+  "ans": "Skills, reliable connectivity, payments and trust"
+ },
+ {
+  "q": "AI assistants such as Siri, Alexa and Google Assistant are examples of:",
+  "a": "Voice-based virtual assistants",
+  "o": [
+   "Rule-based expert systems",
+   "Industrial robotic machines",
+   "Optical scanning programs",
+   "Voice-based virtual assistants"
+  ],
+  "ans": "Voice-based virtual assistants"
+ },
+ {
+  "q": "What is the difference between gross and net FDI?",
+  "a": "Net FDI accounts for relevant outward or disinvestment flows",
+  "o": [
+   "Net FDI includes only reinvested earnings of foreign companies",
+   "Gross FDI includes loans taken by the government from other states",
+   "Net FDI counts inflows of more than one year added together",
+   "Net FDI accounts for relevant outward or disinvestment flows"
+  ],
+  "ans": "Net FDI accounts for relevant outward or disinvestment flows"
+ },
+ {
+  "q": "Which example best illustrates a coordination failure?",
+  "a": "Firms await power connections while the utility awaits confirmed demand",
+  "o": [
+   "A bank lends to a firm after checking its accounts and its security",
+   "A farmer chooses between two crops that give nearly equal returns",
+   "A factory lowers its price because a rival has lowered its price",
+   "Firms await power connections while the utility awaits confirmed demand"
+  ],
+  "ans": "Firms await power connections while the utility awaits confirmed demand"
+ },
+ {
+  "q": "Japan's national AI project launched in 1982 was known as the:",
+  "a": "Fifth Generation Computer Systems project",
+  "o": [
+   "Fifth Generation Computer Systems project",
+   "Real World Computing Partnership",
+   "Tokyo Intelligent Machines Initiative",
+   "Advanced Robotics and Vision Programme"
+  ],
+  "ans": "Fifth Generation Computer Systems project"
+ },
+ {
+  "q": "What is the role of technological learning in industrial history?",
+  "a": "It helps firms sustain competitiveness after initial protection",
+  "o": [
+   "It allows firms to earn profits without any new investment",
+   "It makes training and good management less important for firms",
+   "It protects firms from all changes in demand and prices",
+   "It helps firms sustain competitiveness after initial protection"
+  ],
+  "ans": "It helps firms sustain competitiveness after initial protection"
+ },
+ {
+  "q": "Which assessment of IMF support is most balanced?",
+  "a": "It can ease external stress while reform outcomes depend on implementation",
+  "o": [
+   "It can ease external stress while reform outcomes depend on implementation",
+   "It solves the causes of each crisis whether or not reforms are carried out",
+   "It always makes a crisis worse and has never helped any country to recover",
+   "It replaces the policy choices of a government with grants from rich states"
+  ],
+  "ans": "It can ease external stress while reform outcomes depend on implementation"
+ },
+ {
+  "q": "Kerckhoffs's principle says a cryptosystem should stay secure even if:",
+  "a": "Everything about it except the key is public",
+  "o": [
+   "The secret key is known to everyone",
+   "The same key is used for many years",
+   "No key at all is used by either side",
+   "Everything about it except the key is public"
+  ],
+  "ans": "Everything about it except the key is public"
+ },
+ {
+  "q": "The UK's independent regulator for data protection is the:",
+  "a": "Information Commissioner's Office",
+  "o": [
+   "Office of Communications (Ofcom)",
+   "Information Commissioner's Office",
+   "Competition and Markets Authority",
+   "National Cyber Security Centre"
+  ],
+  "ans": "Information Commissioner's Office"
+ },
+ {
+  "q": "The 2025 Nobel Prize in Physics (John Clarke, Michel Devoret and John Martinis) was awarded for:",
+  "a": "Macroscopic quantum tunnelling and energy quantisation in an electric circuit",
+  "o": [
+   "Foundational discoveries that made machine learning with artificial neural networks possible",
+   "Experimental methods that produce attosecond pulses of light to study electrons in matter",
+   "Macroscopic quantum tunnelling and energy quantisation in an electric circuit",
+   "Invention of efficient blue light-emitting diodes, which made white light sources possible"
+  ],
+  "ans": "Macroscopic quantum tunnelling and energy quantisation in an electric circuit"
+ },
+ {
+  "q": "Why might a nominal exchange rate change fail to lift exports strongly?",
+  "a": "Supply, energy and market access constraints may remain",
+  "o": [
+   "Foreign buyers never respond to a change in the price of goods",
+   "Exporters receive fewer rupees for each dollar that they earn",
+   "Supply, energy and market access constraints may remain",
+   "Import tariffs in other countries fall at exactly the same time"
+  ],
+  "ans": "Supply, energy and market access constraints may remain"
+ },
+ {
+  "q": "What distinguishes rent seeking from productive enterprise?",
+  "a": "Gains depend on privileged access rather than added output",
+  "o": [
+   "Gains depend on new products that customers want to buy",
+   "Gains depend on privileged access rather than added output",
+   "Gains depend on lower costs through better use of machines",
+   "Gains depend on higher wages paid to more skilled workers"
+  ],
+  "ans": "Gains depend on privileged access rather than added output"
+ },
+ {
+  "q": "What is a supply-chain disruption?",
+  "a": "Interruption in the flow of inputs, production or delivery",
+  "o": [
+   "Increase in the number of suppliers available to a firm",
+   "Growth of stocks held in warehouses before a festival",
+   "Interruption in the flow of inputs, production or delivery",
+   "Fall in the price of inputs because of lower tariffs"
+  ],
+  "ans": "Interruption in the flow of inputs, production or delivery"
+ },
+ {
+  "q": "What does life expectancy at birth summarise?",
+  "a": "Expected years of life under prevailing mortality patterns",
+  "o": [
+   "Age of the oldest living person in a country",
+   "Average age of all the people now living",
+   "Number of years a person can expect to work",
+   "Expected years of life under prevailing mortality patterns"
+  ],
+  "ans": "Expected years of life under prevailing mortality patterns"
+ },
+ {
+  "q": "What does an agriculture target require beyond an output announcement?",
+  "a": "Water, inputs, incentives and delivery capacity",
+  "o": [
+   "A public speech that gives the target to farmers",
+   "A higher target that is announced in each new year",
+   "Water, inputs, incentives and delivery capacity",
+   "A fixed world price that is agreed with all buyers"
+  ],
+  "ans": "Water, inputs, incentives and delivery capacity"
+ },
+ {
+  "q": "A key advantage of optical fibre over copper cable is:",
+  "a": "Higher bandwidth and immunity to electromagnetic interference",
+  "o": [
+   "Higher bandwidth and immunity to electromagnetic interference",
+   "Lower weight and the ability to carry electric power",
+   "Lower cost and the ability to work without any repeaters",
+   "Greater strength and the ability to bend at sharp corners"
+  ],
+  "ans": "Higher bandwidth and immunity to electromagnetic interference"
+ },
+ {
+  "q": "Why can headcount fall while remaining poverty deepens?",
+  "a": "Some people cross the line while those left behind become poorer",
+  "o": [
+   "All poor households receive the same increase in their income",
+   "Some people cross the line while those left behind become poorer",
+   "The poverty line is raised each year in step with average income",
+   "The number of people living in rich households becomes smaller"
+  ],
+  "ans": "Some people cross the line while those left behind become poorer"
+ },
+ {
+  "q": "Why can import compression improve the current account without healthy growth?",
+  "a": "Lower demand and restricted inputs can reduce imports",
+  "o": [
+   "Lower demand and restricted inputs can reduce imports",
+   "Higher investment and productivity can raise exports",
+   "Lower tariffs and a strong currency can raise imports",
+   "Higher remittances and tourism can raise foreign income"
+  ],
+  "ans": "Lower demand and restricted inputs can reduce imports"
+ },
+ {
+  "q": "What is a vertical fiscal imbalance?",
+  "a": "A mismatch between revenue and spending responsibilities across government levels",
+  "o": [
+   "A difference in tax capacity between two provinces at the same level of government",
+   "A gap between the exports and the imports of a country over a financial year",
+   "A gap between savings and investment in the private sector of the economy",
+   "A mismatch between revenue and spending responsibilities across government levels"
+  ],
+  "ans": "A mismatch between revenue and spending responsibilities across government levels"
+ },
+ {
+  "q": "The BIOS or UEFI firmware is stored in:",
+  "a": "ROM/flash on the motherboard",
+  "o": [
+   "RAM (main memory) modules",
+   "The boot sector of a hard disk",
+   "ROM/flash on the motherboard",
+   "Level 1 cache of the processor"
+  ],
+  "ans": "ROM/flash on the motherboard"
+ },
+ {
+  "q": "The kernel is the:",
+  "a": "Core of the operating system",
+  "o": [
+   "Core of the operating system",
+   "Main window of the desktop",
+   "Largest file on a hard disk",
+   "First program a user installs"
+  ],
+  "ans": "Core of the operating system"
+ },
+ {
+  "q": "A generative adversarial network (GAN), introduced by Ian Goodfellow in 2014, uses:",
+  "a": "Two networks, a generator and a discriminator, competing",
+  "o": [
+   "Two networks, a generator and a discriminator, competing",
+   "One network that is trained on labelled data by human experts",
+   "Many small models whose votes are added to give one answer",
+   "Two copies of a network that are trained on the same labels"
+  ],
+  "ans": "Two networks, a generator and a discriminator, competing"
+ },
+ {
+  "q": "AI in healthcare is used for:",
+  "a": "Reading medical scans and aiding diagnosis",
+  "o": [
+   "Approving new medicines without trials",
+   "Setting the fees charged by hospitals",
+   "Replacing surgeons in every operation",
+   "Reading medical scans and aiding diagnosis"
+  ],
+  "ans": "Reading medical scans and aiding diagnosis"
+ },
+ {
+  "q": "What is relative poverty?",
+  "a": "Deprivation measured against prevailing social income or living standards",
+  "o": [
+   "Deprivation measured against a fixed minimum basket of basic needs",
+   "Deprivation measured by the number of calories that a person eats",
+   "Deprivation measured against prevailing social income or living standards",
+   "Deprivation that lasts only for a single season of the year"
+  ],
+  "ans": "Deprivation measured against prevailing social income or living standards"
+ },
+ {
+  "q": "What is an age dependency ratio?",
+  "a": "Dependants in specified age groups relative to the working-age population",
+  "o": [
+   "Dependants in specified age groups relative to the working-age population",
+   "Unemployed persons relative to the total labour force of a country",
+   "Retired officials relative to the number of serving government officers",
+   "Children in school relative to all children of school-going age"
+  ],
+  "ans": "Dependants in specified age groups relative to the working-age population"
+ },
+ {
+  "q": "Why was a temporary commodity windfall a weak development strategy?",
+  "a": "Prices could reverse before productive capacity diversified",
+  "o": [
+   "Prices stayed high for so long that industries became too large",
+   "Farmers refused to sell their crops in spite of very high prices",
+   "Foreign exchange could not be earned from the export of raw materials",
+   "Prices could reverse before productive capacity diversified"
+  ],
+  "ans": "Prices could reverse before productive capacity diversified"
+ },
+ {
+  "q": "Grover's quantum algorithm would roughly halve, in bits, the effective security of:",
+  "a": "Symmetric keys such as AES keys",
+  "o": [
+   "Hash functions such as MD5",
+   "Passwords sent in plain text",
+   "Random numbers from dice",
+   "Symmetric keys such as AES keys"
+  ],
+  "ans": "Symmetric keys such as AES keys"
+ },
+ {
+  "q": "The Diffie-Hellman method, published in 1976, is used for:",
+  "a": "Securely agreeing on a key over a public channel",
+  "o": [
+   "Hiding a secret message inside an image file",
+   "Turning a password into a fixed-length value",
+   "Checking a file for changes during transfer",
+   "Securely agreeing on a key over a public channel"
+  ],
+  "ans": "Securely agreeing on a key over a public channel"
+ },
+ {
+  "q": "What is the central purpose of the Resilience and Sustainability Facility?",
+  "a": "Support reforms addressing longer-term structural vulnerabilities",
+  "o": [
+   "Give emergency food aid to countries hit by a natural disaster",
+   "Finance large imports of oil when world prices rise suddenly",
+   "Insure private exporters against the loss of foreign customers",
+   "Support reforms addressing longer-term structural vulnerabilities"
+  ],
+  "ans": "Support reforms addressing longer-term structural vulnerabilities"
+ },
+ {
+  "q": "A school is built but has no teachers. What is the main problem?",
+  "a": "Capital expenditure lacks the recurrent inputs needed for service",
+  "o": [
+   "Recurrent spending on salaries was made before the building was complete",
+   "Parents in the area have no demand at all for the education of children",
+   "Capital expenditure lacks the recurrent inputs needed for service",
+   "Capital spending is always wasteful when it is used for social services"
+  ],
+  "ans": "Capital expenditure lacks the recurrent inputs needed for service"
+ },
+ {
+  "q": "A support vector machine (SVM) separates classes by finding a:",
+  "a": "Hyperplane with the maximum margin",
+  "o": [
+   "Group of nearby centres",
+   "Chain of yes-or-no rules",
+   "Hyperplane with the maximum margin",
+   "Reward for each action"
+  ],
+  "ans": "Hyperplane with the maximum margin"
+ },
+ {
+  "q": "Passkeys, promoted by the FIDO Alliance, replace passwords with:",
+  "a": "Cryptographic key pairs stored on the user's device",
+  "o": [
+   "One-time codes sent to the user by text message",
+   "Secret questions about the user's early life",
+   "Cryptographic key pairs stored on the user's device",
+   "Long passwords changed once in every month"
+  ],
+  "ans": "Cryptographic key pairs stored on the user's device"
+ },
+ {
+  "q": "A \"data centre\" is:",
+  "a": "A facility housing servers and networking equipment",
+  "o": [
+   "A room in a school with many computers for students",
+   "An office that answers telephone calls from customers",
+   "A facility housing servers and networking equipment",
+   "A website that publishes official statistics"
+  ],
+  "ans": "A facility housing servers and networking equipment"
+ },
+ {
+  "q": "What can raise female labour participation?",
+  "a": "Safer mobility, skills and affordable care services",
+  "o": [
+   "Longer travel, lower pay and fixed night shifts",
+   "Limits on bank accounts and property ownership",
+   "Fewer colleges and hostels in small towns",
+   "Safer mobility, skills and affordable care services"
+  ],
+  "ans": "Safer mobility, skills and affordable care services"
+ },
+ {
+  "q": "Why can reform create resistance even if total gains are positive?",
+  "a": "Losses may be concentrated among influential groups",
+  "o": [
+   "Gains may be shared equally by every group in the country",
+   "Losses may be concentrated among influential groups",
+   "Losses may be paid back in full before any reform begins",
+   "Gains may appear at once while costs appear after many years"
+  ],
+  "ans": "Losses may be concentrated among influential groups"
+ },
+ {
+  "q": "Which computing term and purpose pair is correctly matched?",
+  "a": "Open-source software — Software with source code available under a licence",
+  "o": [
+   "Open-source software — Software with source code available under a licence",
+   "Firewall — Software that turns source code into machine language",
+   "Cache — Permanent storage for files when a computer is switched off",
+   "Router — Device that converts printed pages into digital images"
+  ],
+  "ans": "Open-source software — Software with source code available under a licence"
+ },
+ {
+  "q": "What is a quality certification barrier?",
+  "a": "Inability to meet recognised product or process standards",
+  "o": [
+   "High cost of renting an office close to a port",
+   "Lack of a brand name that is known to foreign buyers",
+   "Inability to meet recognised product or process standards",
+   "Limit on the quantity that a country is allowed to export"
+  ],
+  "ans": "Inability to meet recognised product or process standards"
+ },
+ {
+  "q": "What is inclusive human development?",
+  "a": "Expansion of capabilities and opportunities across groups",
+  "o": [
+   "Rise in the average income of the largest city",
+   "Expansion of capabilities and opportunities across groups",
+   "Growth in the deposits and profits of banks",
+   "Improvement in the credit rating of a country"
+  ],
+  "ans": "Expansion of capabilities and opportunities across groups"
+ },
+ {
+  "q": "What is gross enrolment ratio?",
+  "a": "Enrolment at a level relative to the official age-group population",
+  "o": [
+   "Enrolment at a level relative to the official age-group population",
+   "Children of the official age enrolled at a level, divided by all such children",
+   "Number of pupils in a school divided by the number of its teachers",
+   "Pupils who complete a level divided by those who entered it"
+  ],
+  "ans": "Enrolment at a level relative to the official age-group population"
+ },
+ {
+  "q": "A higher policy rate normally works first through which route?",
+  "a": "The cost of borrowing and financial conditions",
+  "o": [
+   "The size of the labour force and its skills",
+   "The quantity of goods that ports can handle",
+   "The level of customs duty on imported goods",
+   "The cost of borrowing and financial conditions"
+  ],
+  "ans": "The cost of borrowing and financial conditions"
+ },
+ {
+  "q": "Asking a language model to work through a problem step by step before answering is called:",
+  "a": "Chain-of-thought prompting",
+  "o": [
+   "Retrieval-augmented generation",
+   "Chain-of-thought prompting",
+   "Zero-shot classification",
+   "Reinforcement fine-tuning"
+  ],
+  "ans": "Chain-of-thought prompting"
+ },
+ {
+  "q": "The GDPR applies to a company based outside the EU when it:",
+  "a": "Offers goods or services to, or monitors, people in the EU",
+  "o": [
+   "Offers goods or services to, or monitors, people in the EU",
+   "Has at least one shareholder who was born in the EU",
+   "Uses software that was written by a company in the EU",
+   "Owns a website that can be opened from inside the EU"
+  ],
+  "ans": "Offers goods or services to, or monitors, people in the EU"
+ },
+ {
+  "q": "Why can reform fail after correct diagnosis?",
+  "a": "Vested interests and weak enforcement block implementation",
+  "o": [
+   "Vested interests and weak enforcement block implementation",
+   "Correct diagnosis makes laws and institutions unnecessary",
+   "Benefits are shared so equally that no one asks for change",
+   "Plans are carried out too quickly by too many trained officers"
+  ],
+  "ans": "Vested interests and weak enforcement block implementation"
+ },
+ {
+  "q": "Why does public transport support inclusion?",
+  "a": "It connects people to jobs and services at lower access costs",
+  "o": [
+   "It makes every route profitable for private bus companies",
+   "It increases the sale of cars and motorcycles in large cities",
+   "It removes the need for planning of housing and roads",
+   "It connects people to jobs and services at lower access costs"
+  ],
+  "ans": "It connects people to jobs and services at lower access costs"
+ },
+ {
+  "q": "Unlike VGA, an HDMI cable carries:",
+  "a": "Digital video and audio together",
+  "o": [
+   "Analog video with no sound",
+   "Digital video and audio together",
+   "Electric power for the screen",
+   "Internet and telephone signals"
+  ],
+  "ans": "Digital video and audio together"
+ },
+ {
+  "q": "Which reform addresses energy sector governance?",
+  "a": "Better metering, billing, collections and accountable management",
+  "o": [
+   "Higher payments for losses without any change in management",
+   "New office buildings for companies that distribute electricity",
+   "Lower tariffs for all users, whatever the cost of supply",
+   "Better metering, billing, collections and accountable management"
+  ],
+  "ans": "Better metering, billing, collections and accountable management"
+ },
+ {
+  "q": "Calls via geostationary satellites have noticeable delay because:",
+  "a": "Signals travel a very long distance",
+  "o": [
+   "Signals are stored on board for a second",
+   "Signals travel a very long distance",
+   "The satellites move faster than the Earth",
+   "Signals are weakened by clouds and rain"
+  ],
+  "ans": "Signals travel a very long distance"
+ },
+ {
+  "q": "In PowerPoint, the shortcut Ctrl+D is used to:",
+  "a": "Duplicate the selected slide or object",
+  "o": [
+   "Duplicate the selected slide or object",
+   "Delete the selected slide from the file",
+   "Open the Design tab on the Ribbon bar",
+   "Insert the date in the slide's footer"
+  ],
+  "ans": "Duplicate the selected slide or object"
+ },
+ {
+  "q": "What is a vaccination externality?",
+  "a": "Protection can extend beyond the vaccinated person through reduced transmission",
+  "o": [
+   "Protection can extend beyond the vaccinated person through reduced transmission",
+   "A vaccinated person can avoid the private cost of future medical treatment",
+   "A hospital can earn more income from the sale of vaccines to its patients",
+   "A vaccine can become less effective in people who have received it before"
+  ],
+  "ans": "Protection can extend beyond the vaccinated person through reduced transmission"
+ },
+ {
+  "q": "Artificial general intelligence (AGI) refers to AI that:",
+  "a": "Matches human ability across a wide range of tasks",
+  "o": [
+   "Plays one board game better than any human champion",
+   "Matches human ability across a wide range of tasks",
+   "Runs on a small device without an internet connection",
+   "Produces images and videos from short descriptions"
+  ],
+  "ans": "Matches human ability across a wide range of tasks"
+ },
+ {
+  "q": "What is the main aim of a minimum wage?",
+  "a": "Provide a statutory wage floor for covered workers",
+  "o": [
+   "Provide a statutory wage floor for covered workers",
+   "Fix the highest wage that an employer may pay",
+   "Guarantee a job to every adult who wants to work",
+   "Replace agreements between unions and employers"
+  ],
+  "ans": "Provide a statutory wage floor for covered workers"
+ },
+ {
+  "q": "What is waterlogging?",
+  "a": "A high water table leaves the soil excessively saturated",
+  "o": [
+   "A low water table leaves the soil too dry for crops",
+   "A layer of salt forms on the surface of dry land",
+   "A flood carries away the fertile upper layer of soil",
+   "A high water table leaves the soil excessively saturated"
+  ],
+  "ans": "A high water table leaves the soil excessively saturated"
+ },
+ {
+  "q": "Which reform most directly improves transfer transparency?",
+  "a": "Published formulas, timely releases and audited accounts",
+  "o": [
+   "Larger grants decided case by case by senior officials",
+   "Faster payments to provinces that ask for them first",
+   "Published formulas, timely releases and audited accounts",
+   "Shorter reports that leave out delays and deductions"
+  ],
+  "ans": "Published formulas, timely releases and audited accounts"
+ },
+ {
+  "q": "Gradient descent is an optimisation method that:",
+  "a": "Adjusts parameters step by step to minimise a loss function",
+  "o": [
+   "Divides a set of data into training and testing parts",
+   "Adds labels to data that nobody has marked by hand",
+   "Removes neurons at random to prevent overfitting",
+   "Adjusts parameters step by step to minimise a loss function"
+  ],
+  "ans": "Adjusts parameters step by step to minimise a loss function"
+ },
+ {
+  "q": "What does inclusive growth require?",
+  "a": "Broader participation in productive opportunities and gains",
+  "o": [
+   "Faster growth in the sectors that employ the fewest people",
+   "Broader participation in productive opportunities and gains",
+   "Equal incomes for all, whatever work they choose to do",
+   "Limits on the movement of workers from villages to cities"
+  ],
+  "ans": "Broader participation in productive opportunities and gains"
+ },
+ {
+  "q": "A polymorphic virus:",
+  "a": "Changes its code with each infection to evade signature detection",
+  "o": [
+   "Hides in the boot sector and never changes its own code",
+   "Changes its code with each infection to evade signature detection",
+   "Infects only documents that contain macros written in Word",
+   "Spreads without copying itself to any other file or disk"
+  ],
+  "ans": "Changes its code with each infection to evade signature detection"
+ },
+ {
+  "q": "What is pro-poor growth?",
+  "a": "Growth that improves the situation of poor people under a stated criterion",
+  "o": [
+   "Growth that raises the income of rich and poor by the same amount",
+   "Growth that comes only from the export of goods made by large firms",
+   "Growth that lowers the number of jobs but raises the output per worker",
+   "Growth that improves the situation of poor people under a stated criterion"
+  ],
+  "ans": "Growth that improves the situation of poor people under a stated criterion"
+ },
+ {
+  "q": "About how many copies of the book were encoded in DNA?",
+  "a": "70 billion",
+  "nq": "About how many copies of the book \"Regenesis\" did George Church's team encode in DNA?"
+ },
+ {
+  "q": "Church's 2012 paper on storing the book in DNA appeared in the journal:",
+  "a": "Science",
+  "nq": "George Church's 2012 paper on storing the book \"Regenesis\" in DNA appeared in the journal:"
+ },
+ {
+  "q": "Which law provides the main Pakistani SEZ framework named in the book?",
+  "a": "Special Economic Zones Act 2012",
+  "nq": "Which law provides the main framework for special economic zones in Pakistan?"
+ },
+ {
+  "q": "Which programme is the main national cash support programme discussed in the book?",
+  "a": "Benazir Income Support Programme",
+  "nq": "Which programme is Pakistan's main national cash support programme for poor families?"
  }
 ]
