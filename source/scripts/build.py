@@ -6701,7 +6701,8 @@ def _gj_card(j):
     h.append(f'<p>{e(j["summary"])}</p>')
     det = ''.join(f'<h4>{e(t)}</h4>' + tbl(cols, [[e(c) for c in r] for r in rows]) for t, cols, rows in j.get('tables', []))
     for lab, k in (('Note', 'notes'), ('How to apply', 'how'), ('Test and selection', 'test'), ('Fee', 'fee')):
-        if j.get(k): det += f'<p><b>{lab}:</b> {e(j[k])}</p>'
+        if isinstance(j.get(k), list): det += f'<p><b>{lab}s:</b></p><ul>' + ''.join(f'<li>{e(x)}</li>' for x in j[k]) + '</ul>'
+        elif j.get(k): det += f'<p><b>{lab}:</b> {e(j[k])}</p>'
     if det: h.append(f'<details class="gj-det"><summary>{"Posts, eligibility and how to apply" if j.get("tables") else "How to apply"}</summary>{det}</details>')
     if j.get('prep'): h.append('<p class="gj-prep"><b>Prepare on Justujuu:</b> ' + ' · '.join(f'<a href="{a}">{e(t)}</a>' for a, t in j['prep']) + '</p>')
     if j.get('links'): h.append('<p class="gj-links"><b>Official:</b> ' + ' · '.join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)} ↗</a>' for t, u in j['links']) + '</p>')

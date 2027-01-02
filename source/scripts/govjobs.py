@@ -593,7 +593,7 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
  dict(id='navttc-paid-internship-2027', title='15 paid internships at NAVTTC headquarters, Islamabad (Rs 60,000 a month)', org='National Vocational and Technical Training Commission (NAVTTC)',
       region='Federal', close='2027-01-15', about=True, seats=15,
       summary='An internship, not a job: six months for fresh graduates of universities in Islamabad and Rawalpindi division, with a CGPA of at least 3.5 and age up to 25. The advertisement prints no last date, only 15 days from its publication, so 15 January is our count: look at the date on the portal and apply in the first week.',
-      tables=[('Who can apply', ['Condition', 'What the advertisement says'], [
+      tables=[('Who can apply', ['Condition', 'Rule'], [
           ['Education', '16 years in IT, economics, finance, law, social sciences, engineering, English, media studies or a similar subject'],
           ['CGPA', 'At least 3.5 in that subject, with good communication skills'],
           ['University', 'Only graduates of universities situated in Islamabad and Rawalpindi division'],

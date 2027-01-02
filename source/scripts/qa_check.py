@@ -240,6 +240,7 @@ for rel in sorted(x for x in files if x.endswith('.html')):
     if BANNED.search(re.sub(r'<script.*?</script>', '', h, flags=re.S)): H(f'name of another preparation website on {rel}: {BANNED.search(h).group(0)}')
     if re.search(r'project-files|judicial-notes/sources|the project’s \w', h): H(f'working-file note of the author left on {rel}')
     if re.search(r'<(?:article|section|div|li)\b[^>]*\sdata-close=', h): H(f'data-close on a whole card ({rel}): only a badge may carry it, its text is replaced after the date')
+    if rel == 'govt-jobs.html' and re.search(r"</b> \[(?:'|&#x27;|&#39;|&quot;)", h): H('a list printed raw (with brackets) on the jobs board')
     for c, txt in re.findall(r'data-close="([0-9-]+)"[^>]*>([^<]*)<', h):
         if c < today and 'Applications open' in txt: W(f'"Applications open" shown after the last date ({c}) on {rel}')
     base = os.path.dirname(rel)
