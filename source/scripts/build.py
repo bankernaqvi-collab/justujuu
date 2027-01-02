@@ -2585,18 +2585,18 @@ assert sum(a[1] for x in EXAMS[-3:] for a in x['areas']) == 300
 EXAMS.append(
  {'slug': 'kp-police-constable-etea-2027', 'short': 'KP Police Constable (ETEA)', 'org': 'ETEA',
   'title': 'KP Police Constable (BPS-7) 2027: ETEA Test', 'badge': 'Applications open', 'closing': '03 January 2027',
-  'intro': 'Khyber Pakhtunkhwa Police is recruiting constables through ETEA (project 914). The computer-based test has two parts: 80 MCQs in 60 minutes, then 20 short written questions in 15 minutes. You need 40% in each part separately. This mock practises the first part; its subjects are English, Urdu, general knowledge with Pakistan studies, and Islamic studies, at matric level.',
+  'intro': 'Khyber Pakhtunkhwa Police is recruiting constables through ETEA (project 914). The computer-based test has two parts: 80 MCQs in 60 minutes, then 20 short written questions in 15 minutes. You need 40% in each part separately. This mock practises the first part; it follows ETEA’s own marks: English 20, Urdu 15, general knowledge with Pakistan studies 25, and Islamic studies 20.',
   'facts': [('Post', 'Constable (BPS-7), men and women; the number of seats has not been announced'), ('Domicile', 'Khyber Pakhtunkhwa, merged districts included'), ('Qualification', 'Matric (Middle for the merged-district groups named in the notice)'),
             ('Age', '18 to 25 years; 18 to 30 for the merged-district groups named in the notice'), ('Height', 'Men 5 ft 7 in; women 5 ft 1 in'), ('Running', 'Men one mile, women one kilometre, in 7 minutes (9 minutes for merged districts)'),
-            ('First part of the test', '80 MCQs, 60 minutes'), ('Second part', '20 short written questions, 15 minutes'), ('To pass', '40% in each part separately'), ('Last date to apply', '03 January 2027, on ETEA’s site')],
+            ('First part of the test', '80 MCQs, 60 minutes'), ('Marks of the first part', 'English 20, Urdu 15, general knowledge with Pakistan studies 25, Islamic studies (ethics for minorities) 20'), ('Second part', '20 short written questions, 15 minutes: translation into English 10, Urdu sentences 10'), ('To pass', '40% in each part separately'), ('Last date to apply', '03 January 2027, on ETEA’s site')],
   'source': 'KP Police advertisement, ETEA project 914 (in Urdu). Confirm dates and your centre on etea.edu.pk.',
-  'extra': '<h3>The second part: 20 short written questions</h3><ul><li>You have 45 seconds for each answer, so write one clear line and move on.</li><li>Practise by covering the options in the topics below and saying or writing the answer first.</li><li>The subjects are the same as in the first part.</li></ul>'
+  'extra': '<h3>The second part: 20 short written questions</h3><ul><li>You have 45 seconds for each answer, so write one clear line and move on.</li><li>Ten are translations into English and ten ask you to make a sentence in Urdu.</li><li>Every day, turn ten short Urdu sentences into English and use ten Urdu words or idioms in sentences of your own.</li></ul><p><a class="btn ghost" href="../english/foundation-corner.html">English from zero</a> <a class="btn ghost" href="../mcqs/urdu.html">Urdu practice</a></p>'
            '<h3>The physical test</h3><p>Measurement and running come at a separate centre. Start running now, a little more each day, and time yourself over the full distance twice a week.</p>'
            '<p><a class="btn ghost" href="../govt-jobs.html#kp-police-constable-etea-914">Who can apply and how</a> <a class="btn ghost" href="../mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html">Khyber Pakhtunkhwa facts</a></p>',
   'pass': 40, 'full': 80, 'mins': 60,
-  'areas': [('English', 20, _JPO_A['English']), ('Urdu', 20, _JPO_A['Urdu']), ('General Knowledge', 8, _JPO_A['General Knowledge']), ('Khyber Pakhtunkhwa', 4, [KP_T], []),
-            ('Pakistan Studies', 8, every('Pakistan Studies')), ('Islamic Studies', 20, _JPO_A['Islamic Studies'])],
-  'note': 'The notice names the subjects but gives no marks for each, so the split above is our estimate. It does not say that marks are cut for wrong answers. For candidates of other faiths, see the exemption from Islamic studies in the notice. Choose the Beginner level if you have just finished matric.'})
+  'areas': [('English', 20, _JPO_A['English']), ('Urdu', 15, _JPO_A['Urdu']), ('General Knowledge', 10, _JPO_A['General Knowledge']), ('Khyber Pakhtunkhwa', 5, [KP_T], []),
+            ('Pakistan Studies', 10, every('Pakistan Studies')), ('Islamic Studies', 20, _JPO_A['Islamic Studies'])],
+  'note': 'The marks for English, Urdu, general knowledge with Pakistan studies (25) and Islamic studies are ETEA’s. Inside the 25, the split between general knowledge, Khyber Pakhtunkhwa and Pakistan studies is our estimate. The notice does not say that marks are cut for wrong answers. For candidates of other faiths, ethics takes the place of Islamic studies. Choose the Beginner level if you have just finished matric.'})
 if SOC:   # Probation / Parole Officer (73 posts): 30 Social Work, 30 Sociology, 40 General Ability, as the advertisement gives it
     _SOW = [3, 3, 2, 3, 3, 2, 2, 2, 3, 3, 2, 2]
     assert len(SOC['topics']) == len(_SOW) and sum(_SOW) == 30
@@ -6738,6 +6738,8 @@ NEWSLINE = [   # (from, until, text, address): hand-written items; old ones disa
     ('2027-01-02', '2027-01-08', '🆕 New: 88 posts in Punjab Agriculture, last date 25 January', 'govt-jobs.html#punjab-agriculture-priat'),
     ('2027-01-02', '2027-01-08', '🆕 New: BPSC 12/2026, 19 permanent posts for Balochistan, last date 8 February', 'govt-jobs.html#bpsc-advertisement-12-2026'),
     ('2027-01-02', '2027-01-04', '⏰ AJK Education Department, 92 posts: NTS now shows 4 January as the last date', 'ajk-education-jobs-2026.html'),
+    ('2027-01-03', '2027-01-10', '🆕 New: BPSC 13/2026, 11 permanent posts for Balochistan, last date 8 February', 'govt-jobs.html#bpsc-advertisement-13-2026'),
+    ('2027-01-03', '2027-01-15', '🆕 New: seven lecturers at FATA University through ETEA, last date 15 January', 'govt-jobs.html#etea-928-fata-university'),
     ('2027-01-02', '2027-01-12', '🆕 New: PNSC internship and management trainee programme, Karachi, last date 17 January', 'govt-jobs.html#pnsc-internship-management-trainee-2027'),
     ('2027-01-02', '2027-01-10', '🆕 New: 15 paid internships at NAVTTC Islamabad, Rs 60,000 a month. Apply early', 'govt-jobs.html#navttc-paid-internship-2027'),
     ('2027-01-01', '2027-01-10', '📅 PMS GK paper: Sunday 10 January. Open the daily plan', 'pms-gk.html'),

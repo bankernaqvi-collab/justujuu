@@ -644,6 +644,88 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
       fee='Rs 900 by PSID (1Link).',
       prep=[('typing-test.html', 'Typing speed test'), ('gk-current-affairs.html', 'Current affairs and GK'), ('pakistan-affairs.html', 'Pakistan Affairs'), ('statistics-css.html', 'Statistics (Investigator)'), ('economics-css.html', 'Economics (Investigator)')],
       links=[('Advertisement 12/2026', 'https://bpsc.gob.pk/uploads/Jobs/1798809229.pdf'), ('BPSC', 'https://bpsc.gob.pk/')]),
+
+ # ---- owner's evening file of 2 January 2027: only what was not on the board ----
+ dict(id='ajk-education-nts-2026', title='92 permanent posts, Elementary and Secondary Education Department, AJK (NTS)', org='Elementary and Secondary Education Department, Azad Jammu and Kashmir (through NTS)',
+      region='AJK', close='2027-01-04', seats=92,
+      summary='Junior Clerks, Computer Assistants, Stenographers and Laboratory Assistants, by district and constituency. The newspaper notice says 25 December, but NTS’s own project list shows 4 January 2027: check that the form for your post still opens before you pay.',
+      tables=[('Posts', ['Post', 'Seats', 'Requirement'], [
+          ['Stenographer, B-14', '7', 'Graduate; six-month MS Office diploma; typing 40 words a minute in English and in Urdu'],
+          ['Junior Clerk, B-11', '67', 'Graduate; typing 25 words a minute in English and in Urdu'],
+          ['Laboratory Assistant, B-7', '2', 'Women only; second-division science graduate; Bagh and Bhimber'],
+          ['Computer Assistant, B-7', '16', 'Second-division graduate with a one-year computer course; six seats for men, ten for women']])],
+      notes='Age up to 40 on the last date. Domicile and State Subject certificate of the district or constituency of the seat.',
+      how='Online only, on NTS’s site, with a separate application for each post.', test='NTS screening test with at least 50% to pass, then a typing test for stenographers and clerks.', fee='Rs 650 for each post, through 1Bill.',
+      onsite=('ajk-education-jobs-2026.html', 'Seats by district, syllabus and how to apply'),
+      prep=[('exams/ajk-ese-junior-clerk-2026.html', 'Junior Clerk practice'), ('exams/ajk-ese-stenographer-2026.html', 'Stenographer practice'), ('exams/ajk-ese-computer-assistant-2026.html', 'Computer Assistant practice'), ('exams/ajk-ese-lab-assistant-2026.html', 'Laboratory Assistant practice')],
+      links=[('NTS projects', 'https://www.nts.org.pk/new/projectsnew.php'), ('Department', 'https://www.ese.gok.pk/')]),
+
+ dict(id='bpsc-advertisement-13-2026', title='BPSC Advertisement 13/2026: 11 permanent posts', org='Balochistan Public Service Commission (BPSC)',
+      region='Balochistan', close='2027-02-08', seats=11,
+      summary='Assistant Directors, an Assistant and Assistant Office Coordinators in the Commission’s own office, for men and women with a Balochistan local or domicile certificate. This is separate from Advertisement 12/2026.',
+      tables=[('Posts', ['Post', 'Seats', 'Zone', 'Requirement'], [
+          ['Assistant Director, BPS-17', '3', 'Zhob 1, Nasirabad 1, Mekran 1', 'Master’s, BS or an equal 16-year degree'],
+          ['Assistant Director (Networking), BPS-17', '1', 'Kalat', 'Master’s in computer science or equal; 3 years of full-time network administration'],
+          ['Assistant Director (Database), BPS-17', '1', 'Kalat', 'Four-year BE Computer Systems or equal, PEC registration; 3 years of database development'],
+          ['Assistant, BPS-16', '1', 'All Balochistan, on merit', 'Bachelor’s and an office automation certificate of at least three months'],
+          ['Assistant Office Coordinator, BPS-16', '5', 'All Balochistan 1, Kalat 1, Zhob 1, Nasirabad 1, Mekran 1', 'Second-division bachelor’s and a three-month office automation certificate']])],
+      notes=['Age 18 to 28 on 8 February 2027. The notice mentions a general concession up to 43, and up to 50 for regular government employees with two years of service: confirm your case with BPSC.',
+             'The zone decides who can apply, not where you will be posted.'],
+      how='Apply online only on BPSC’s site. Make a PSID and pay through 1Link. No printed application is needed. Bring your original CNIC and the admission slip to the test.',
+      test='BPSC screens by a written or MCQ test; the written syllabus will be published later. Those who qualify have a viva: recent current affairs, general knowledge of Balochistan, Pakistan and the world, religious studies, and Pakistan studies since 1857.',
+      fee='Rs 1,100 by PSID (1Link).',
+      prep=[('gk-current-affairs.html', 'Current affairs and GK'), ('pakistan-affairs.html', 'Pakistan Affairs'), ('mcqs/computer-science-and-information-technology.html', 'Computer MCQs'), ('computer-science-css.html', 'Computer Science (Networking and Database)')],
+      links=[('Advertisement 13/2026', 'https://www.bpsc.gob.pk/uploads/Jobs/1798809314.pdf'), ('BPSC', 'https://bpsc.gob.pk/')]),
+
+ dict(id='etea-928-fata-university', title='Seven Lecturers, FATA University (ETEA project 928)', org='FATA University, FR Kohat (through ETEA)',
+      region='Khyber Pakhtunkhwa', close='2027-01-15', seats=7,
+      summary='Fixed-pay posts for one year, without extension. Open to all Pakistani nationals. The amount of pay and the age limit are not given.',
+      tables=[('Posts', ['Department', 'Seats', 'Requirement'], [
+          ['Allied Health Sciences', '4', 'Physical Therapy, Radiology and Medical Imaging, Anaesthesia, and Medical Laboratory Technology; valid registration with the Allied Health Professionals Council'],
+          ['Computer Science', '3', 'HEC’s criteria for lecturers; the notice does not list degrees']])],
+      how='First, apply on ETEA’s site by 15 January: make a profile, verify your CNIC at a NADRA e-Sahulat shop, choose project 928 and pay by 1Bill. Then, within 15 days of the result, those who pass send the university’s own form with documents and Rs 2,000.',
+      test='ETEA screening test with at least 50% to pass, then a demonstration or interview. No subject weights are published.',
+      fee='ETEA’s test fee (amount not given), and Rs 2,000 to the university after passing.',
+      prep=[('computer-science-css.html', 'Computer Science')],
+      links=[('University notice (PDF)', 'https://www.fu.edu.pk/uploads/news/5654acf121f647d3a7c65069cc1ee79e.pdf'), ('ETEA projects', 'https://etea.online/'), ('University forms', 'https://www.fu.edu.pk/Downloads/Index')]),
+
+ dict(id='hepatitis-c-programme-2027', title='Project Manager and Admin Officer, Prime Minister’s Hepatitis C Programme', org='Ministry of National Health Services, Regulations and Coordination',
+      region='Federal', close='2027-01-16', seats=2,
+      summary='Two contract posts in the Prime Minister’s Programme for the Elimination of Hepatitis C Infection.',
+      tables=[('Posts', ['Post', 'Seats', 'Age', 'Requirement'], [
+          ['Project Manager, PPS-10 / BPS-20', '1', '40–55', 'MBBS and a master’s in public health, social sciences or project management; 10 years of project management, health projects preferred'],
+          ['Admin Officer, PPS-7 / BPS-17', '1', '25–35', 'Bachelor’s or equal; the listing also mentions an MBA without saying whether it is required, so confirm it; 5 years of finance experience']])],
+      how='Sign in to the National Jobs Portal, complete your profile and apply for each post separately. Government employees apply through their department.',
+      test='Short-listed candidates for Project Manager are called for a test or interview. Nothing is said about the Admin Officer’s test.',
+      links=[('Project Manager (NJP)', 'https://www.njp.gov.pk/jobs/10879'), ('Admin Officer (NJP)', 'https://www.njp.gov.pk/jobs/10880')]),
+
+ dict(id='lumhs-histopathology-2027', title='Professor and Associate Professor, Histopathology, LUMHS Jamshoro', org='Liaquat University of Medical and Health Sciences (LUMHS), Jamshoro',
+      region='Sindh', close='2027-01-21',
+      summary='Regular posts for doctors with Sindh domicile. The number of seats and the age limit are not given.',
+      tables=[('Posts', ['Post', 'Requirement'], [
+          ['Professor, BPS-21', 'MBBS with PhD, FCPS or a Level III qualification; 10 years of teaching, research or professional work; 15 recognised papers, 5 of them in the last five years'],
+          ['Associate Professor, BPS-20', 'MBBS with PhD, FCPS or a Level III qualification; 10 years of teaching, research or professional work; 10 recognised papers, 4 of them in the last five years']])],
+      how='Send the university’s form with your documents to the Registrar, LUMHS, Jamshoro.', test='Short-listing, then a written test or interview.', fee='Rs 2,500 for each post.',
+      links=[('Notice (PDF)', 'https://lumhs.edu.pk/careers/docs2026/dec24/adv.pdf'), ('LUMHS careers', 'https://lumhs.edu.pk/careers/')]),
+
+ dict(id='lumhs-psychiatry-biochemistry-2027', title='Psychiatry and Biochemistry teaching posts, LUMHS Jamshoro', org='Liaquat University of Medical and Health Sciences (LUMHS), Jamshoro',
+      region='Sindh', close='2027-01-29',
+      summary='Regular posts for doctors with Sindh domicile. The number of seats and the age limit are not given.',
+      tables=[('Posts', ['Post', 'Requirement'], [
+          ['Associate Professor, Biochemistry, BPS-20', 'MBBS with PhD, FCPS or a Level III qualification; 10 years of teaching, research or professional work; 10 recognised papers, 4 of them in the last five years'],
+          ['Assistant Professor, Psychiatry, BPS-19', 'MBBS with MS, FCPS, PhD or the old four-year MPhil; 2 years of teaching; 2 recognised papers'],
+          ['Senior Registrar, Psychiatry, BPS-19', 'MBBS with MD, FCPS, PhD or the old four-year MPhil; no experience or papers needed']])],
+      how='Send the university’s form with two attested sets of documents to the Registrar, LUMHS, Jamshoro. Write the post on the envelope.', test='Short-listing, then a written test or interview.', fee='Rs 2,500 for each post.',
+      links=[('Notice and form', 'https://lumhs.edu.pk/careers/dec30-26.php'), ('Eligibility (PDF)', 'https://lumhs.edu.pk/careers/docs2026/dec30/Criteria.pdf')]),
+
+ dict(id='nspp-directing-staff-2027', title='Directing Staff (MP-I), Pakistan Administrative Staff College, Lahore', org='National School of Public Policy (NSPP)',
+      region='Federal', close='2027-01-18', confirm=True,
+      summary='Reported from a newspaper: two contracts of three years at first, age up to 62, with 22 years of professional work, teaching or research and a doctorate, MPhil or first-class master’s in policy, law, economics, management or social sciences. Confirm it with NSPP on 042-99202936.',
+      links=[('NSPP', 'https://www.nspp.gov.pk/')]),
+ dict(id='etea-927-dc-hangu', title='Posts under the Deputy Commissioner, Hangu (ETEA project 927)', org='Deputy Commissioner, Hangu (through ETEA)',
+      region='Khyber Pakhtunkhwa', close='2027-01-25', confirm=True,
+      summary='ETEA lists this project, but the advertisement could not be opened, so the posts, seats and conditions are not known yet. Open project 927 on ETEA’s site before you apply.',
+      links=[('ETEA projects', 'https://etea.online/')]),
  ]},
  {'date': '2027-01-01', 'jobs': [
  dict(id='punjab-cnf-support-staff', title='35 support and field posts, Punjab Counter Narcotics Force', org='Punjab Counter Narcotics Force (CNF)',
@@ -693,11 +775,11 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
           ['Age', '18–25 (18–30 for the merged-district groups named in the notice)', 'The same'], ['Height', '5 ft 7 in', '5 ft 1 in'], ['Chest', '33 in, expanding to 34½ in', 'Not required'],
           ['Run in 7 minutes', 'One mile', 'One kilometre'], ['Merged districts', 'One mile in 9 minutes', 'One kilometre in 9 minutes']]),
               ('Computer-based test', ['Part', 'Pattern'], [['First part', '80 MCQs in 60 minutes'], ['Second part', '20 short written questions in 15 minutes'],
-          ['To pass', 'At least 40% in each part separately'], ['Subjects', 'English, Urdu, general knowledge with Pakistan studies, and Islamic studies, at matric level; the notice gives no marks for each subject']])],
+          ['To pass', 'At least 40% in each part separately'], ['First part: marks', 'English 20, Urdu 15, general knowledge with Pakistan studies 25, Islamic studies (ethics for minorities) 20'], ['Second part: marks', 'Translation into English 10, making Urdu sentences 10']])],
       test='Physical test and computer-based test at separate centres, then psychological assessment, interview, verification and a medical.',
       how='Online only, on ETEA’s site, after your CNIC is verified. Pay against the ETEA invoice and keep the slip for each stage. Claim the extra marks for special categories only with the proof the notice asks for.',
       prep=[('exams/kp-police-constable-etea-2027.html', 'KP Police Constable mock test'), ('mcqs/pakistan-studies/khyber-pakhtunkhwa-places-people-and-facts.html', 'Khyber Pakhtunkhwa facts')],
-      links=[('Advertisement in Urdu', 'https://etea.online/advertisement/914_pc_2026.jpeg'), ('ETEA projects', 'https://etea.online/')]),
+      links=[('Advertisement in Urdu', 'https://etea.online/advertisement/914_pc_2026.jpeg'), ('Marks of each subject (ETEA)', 'https://etea.online/advertisement/course_content/914_0fed5373e17f9550ed2fb882853f357c.jpeg'), ('ETEA projects', 'https://etea.online/')]),
 
  dict(id='punjab-cdc-management', title='Eight management posts, Punjab Centre for Disease Control (direct applications)', org='Directorate of Centre for Disease Control and Prevention, Punjab',
       region='Punjab', close='2027-01-05T23:59', seats=8,
@@ -874,7 +956,7 @@ BATCHES = [{'date': '2026-12-29', 'jobs': [
 # Who holds the test and what the paper covers, for jobs whose notice says so (owner's file "Jobs, tests and syllabi", 1 Jan 2027).
 # (job, tested by, pattern, [(href, label)]). Say only what the notice gives; never guess a syllabus.
 TESTS = [
- ('KP Police Constable', 'ETEA, on computer', '80 MCQs in 60 minutes, then 20 short written questions in 15 minutes; 40% needed in each part. English, Urdu, general knowledge with Pakistan studies, Islamic studies.', [('exams/kp-police-constable-etea-2027.html', 'Mock test')]),
+ ('KP Police Constable', 'ETEA, on computer', '80 MCQs in 60 minutes, then 20 short written questions in 15 minutes; 40% needed in each part. First part: English 20, Urdu 15, general knowledge with Pakistan studies 25, Islamic studies (ethics for minorities) 20. Second part: translation into English 10, Urdu sentences 10.', [('exams/kp-police-constable-etea-2027.html', 'Mock test')]),
  ('PPSC Advertisement 14/2026', 'PPSC', '100 MCQs in 90 minutes. General ability, your own subject, or a mix, according to the post; typing and shorthand tests for clerks and stenographers.', [('ppsc-jobs-advt-14-2026.html', 'Paper of each post and mocks')]),
  ('Punjab CNF: IT/AI and legal posts', 'Punjab CNF', '100 marks in 90 minutes: 25% general subjects, 75% IT/AI or law.', [('exams/punjab-cnf-general-part-2027.html', 'General part'), ('exams/punjab-cnf-assistant-director-legal-2027.html', 'Legal part')]),
  ('District and Sessions Judge, Tank', 'ETEA', 'Assistant: English 24, computer 24, general knowledge 6, mathematics 6. Computer Operator: English 18, computer science 30, general knowledge 6, mathematics 6. Stenotypist: English 20%, computer 20%, typing and shorthand 60%.', [('mcqs/english.html', 'English'), ('mcqs/computer-science-and-information-technology.html', 'Computer'), ('mcqs/basic-mathematics.html', 'Mathematics')]),
@@ -882,6 +964,8 @@ TESTS = [
  ('Punjab Health: CDC, Planning Wing, Corporate Finance, Drugs Testing Laboratories, Quality Control Board', 'NTS', 'At least 50% to qualify; the department may ask for more. The subjects are not published.', []),
  ('Punjab Police: constables, drivers and traffic assistants', 'Punjab Police', 'Physical measurement, running, written examination and interview; a driving test for drivers. The subjects are not published, so do not rely on the KP Police pattern.', [('exams/ppsc-assistant-general-ability-2027.html', 'General practice')]),
  ('BPSC Advertisement 12/2026: clerks, computer operators and others', 'BPSC', 'Written or MCQ screening, then a viva. The written syllabus will be published separately. Viva: recent current affairs, general knowledge, religious studies, Pakistan studies from 1857.', [('typing-test.html', 'Typing test'), ('gk-current-affairs.html', 'Current affairs and GK')]),
+ ('BPSC Advertisement 13/2026: Assistant Directors and assistants', 'BPSC', 'Written or MCQ screening, then a viva. The written syllabus will be published later. Viva: recent current affairs, general knowledge, religious studies, Pakistan studies since 1857.', [('gk-current-affairs.html', 'Current affairs and GK'), ('pakistan-affairs.html', 'Pakistan Affairs')]),
+ ('FATA University lecturers', 'ETEA', 'Screening test with 50% to qualify, then a demonstration or interview. No subject weights are published.', []),
  ('AJKPSC Advertisement 3-2026', 'AJKPSC', 'Agriculture Officer and Veterinary Officer: two MCQ papers. Psychologist and Lady Manager: one MCQ paper. The subjects and marks are not given in the advertisement.', [('agriculture-forestry-css.html', 'Agriculture'), ('zoology-css.html', 'Zoology'), ('psychology-css.html', 'Psychology')]),
  ('University of Peshawar lecturers', 'ETEA', 'Screening test with 50% to qualify, then a demonstration or interview.', []),
 ]
@@ -905,7 +989,7 @@ def check():
         assert j['region'] in REGIONS, j['id']
         assert re.match(r'\d{4}-\d\d-\d\d(T\d\d:\d\d)?$', j['close']), j['id']
         for _, url in j.get('links', []):
-            assert re.match(r'https://([a-z0-9-]+\.)*(gov\.pk|gob\.pk|gop\.pk|edu\.pk|nts\.org\.pk|njp\.gov\.pk|bok\.com\.pk|pnsc\.com\.pk|etea\.online)(/|$)', url), (j['id'], url)
+            assert re.match(r'https://([a-z0-9-]+\.)*(gov\.pk|gob\.pk|gop\.pk|gok\.pk|edu\.pk|nts\.org\.pk|njp\.gov\.pk|bok\.com\.pk|pnsc\.com\.pk|etea\.online)(/|$)', url), (j['id'], url)
         for h, cols, rows in j.get('tables', []):
             for r in rows: assert len(r) == len(cols), (j['id'], h, r)
         # seats in a table with a Seats column must add up to the job's seats (when the job's tables cover every post)

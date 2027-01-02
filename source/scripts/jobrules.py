@@ -81,6 +81,30 @@ RULES = {
   r('ICT Expert (PPS-9)', [(16, 'cs elec', 2)], a=(0, 35), nr=1, s=1, dom=PB, x=5)],
  'pnsc-internship-management-trainee-2027': [r('Intern (one year), then management trainee on merit', [(14, 'bus com media', 1), (16, 'mech elec civil cs law', 1), (16, '~engo stat math', 1)], a=(0, 25), n='60% marks or a CGPA of 2.7 out of 4. CA, CAF, ACMA, ACCA and corporate secretary candidates can also apply: see the card.')],
  'navttc-paid-internship-2027': [r('Paid internship (six months)', [(16, '~cs econ com law soc pol psy crim pubadm eng media ' + ENG), (16, '~')], a=(0, 25), s=15, n='Only graduates of universities in Islamabad or Rawalpindi division, with a CGPA of at least 3.5. An internship, not a job. Check the last date on jobs.gov.pk: 15 January is our count.')],
+ 'ajk-education-nts-2026': [
+  r('Stenographer (B-14)', [(14, '')], a=(0, 40), b=14, s=7, ty=40, dist=['Neelum', 'Haveli', 'Poonch', 'Kotli', 'Mirpur'], n='Typing in English and Urdu; six-month MS Office diploma; State Subject certificate. Check on NTS that the form still opens.'),
+  r('Junior Clerk (B-11)', [(14, '')], a=(0, 40), b=11, s=67, ty=25, dom='AJK', n='Typing in English and Urdu; State Subject certificate. Check on NTS that the form still opens.'),
+  r('Laboratory Assistant (B-7)', [(14, '~phys chem bio micro biochem', 2)], sex='f', a=(0, 40), b=7, s=2, dist=['Bagh', 'Bhimber'], n='Constituencies LA-14 (Bagh) and LA-6 (Bhimber) only; State Subject certificate.'),
+  r('Computer Assistant (B-7)', [(14, '', 2)], a=(0, 40), b=7, s=16, dist=['Bagh', 'Sudhnoti', 'Kotli', 'Mirpur', 'Bhimber'], n='A one-year computer course. The six seats for men are all in Bhimber; seats are by constituency; State Subject certificate.')],
+ 'bpsc-advertisement-13-2026': [
+  _bp('Assistant Director (BPS-17)', [(16, '')], s=3, n='Zhob, Nasirabad and Mekran Zones, one seat each.'),
+  _bp('Assistant Director, Networking (BPS-17)', [(16, 'cs')], s=1, x=3, n='Kalat Zone only; network administration.'),
+  _bp('Assistant Director, Database (BPS-17)', [(16, '~elec cs')], s=1, x=3, reg='pec', n='Kalat Zone only; BE Computer Systems or equal; database development.'),
+  _bp('Assistant (BPS-16)', [(14, '')], b=16, s=1, n='Office automation certificate of three months.'),
+  _bp('Assistant Office Coordinator (BPS-16)', [(14, '', 2)], b=16, s=5, n='One seat for all Balochistan and one each for Kalat, Zhob, Nasirabad and Mekran; office automation certificate of three months.')],
+ 'etea-928-fata-university': [
+  r('Lecturer, Allied Health Sciences', [(18, '~allied ther')], s=4, n='Physical therapy, radiology, anaesthesia or laboratory technology; Allied Health Professionals Council registration. The age limit is not given.'),
+  r('Lecturer, Computer Science', [(18, '~cs')], s=3, n='HEC’s criteria for lecturers. The age limit is not given.')],
+ 'hepatitis-c-programme-2027': [
+  r('Project Manager (PPS-10)', [(18, '~med'), (18, '~pubh')], a=(40, 55), b=20, s=1, x=10, n='MBBS and a master’s in public health, social sciences or project management.'),
+  r('Admin Officer (PPS-7)', [(14, '')], a=(25, 35), b=17, s=1, x=5, n='Finance experience; confirm whether an MBA is required.')],
+ 'lumhs-histopathology-2027': [
+  r('Professor, Histopathology (BPS-21)', [(18, '~med')], b=21, x=10, dom=SD, n='PhD, FCPS or Level III in the subject; 15 recognised papers.'),
+  r('Associate Professor, Histopathology (BPS-20)', [(18, '~med')], b=20, x=10, dom=SD, n='PhD, FCPS or Level III in the subject; 10 recognised papers.')],
+ 'lumhs-psychiatry-biochemistry-2027': [
+  r('Associate Professor, Biochemistry (BPS-20)', [(18, '~med')], b=20, x=10, dom=SD, n='PhD, FCPS or Level III in the subject; 10 recognised papers.'),
+  r('Assistant Professor, Psychiatry (BPS-19)', [(18, '~med')], b=19, x=2, dom=SD, n='MS, FCPS, PhD or the old four-year MPhil in the subject; 2 recognised papers.'),
+  r('Senior Registrar, Psychiatry (BPS-19)', [(18, '~med')], b=19, dom=SD, n='MD, FCPS, PhD or the old four-year MPhil in the subject.')],
  'bpsc-advertisement-12-2026': [
   _bp('Accountant (BPS-14)', [(14, 'com bus')], b=14, s=1, n='Kalat Zone only; office automation certificate of three months.'),
   _bp('Investigator (BPS-14)', [(16, 'econ stat')], b=14, s=2, n='One seat for Sibi Zone and one for Quetta City.'),
