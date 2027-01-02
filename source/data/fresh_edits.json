@@ -56,5 +56,3394 @@
   "a": "A marriage in proceedings for divorce or for bigamy",
   "nq": "Under Art.64 QSO, opinion expressed by conduct about the relationship of persons is relevant, but it is not sufficient to prove:",
   "ex": "The proviso to Article 64 QSO: such an opinion is not enough to prove a marriage in proceedings under the Divorce Act, 1869, or in a prosecution for bigamy under sections 494 or 495 PPC, where strict proof is needed. Article 65 deals with the grounds of an opinion."
+ },
+ {
+  "q": "In simple random sampling:",
+  "a": "Every member has an equal chance of being chosen",
+  "o": [
+   "Only the members easiest to reach are chosen",
+   "The researcher picks the members he prefers",
+   "Members who volunteer first are always chosen",
+   "Every member has an equal chance of being chosen"
+  ],
+  "ans": "Every member has an equal chance of being chosen"
+ },
+ {
+  "q": "Measures of dispersion include:",
+  "a": "Range, variance and standard deviation",
+  "o": [
+   "Percentage, proportion and frequency",
+   "Range, variance and standard deviation",
+   "Mean, median and mode",
+   "Bar chart, pie chart and histogram"
+  ],
+  "ans": "Range, variance and standard deviation"
+ },
+ {
+  "q": "Sacred groves are an example of:",
+  "a": "Traditional community conservation",
+  "o": [
+   "Ex-situ conservation in zoos",
+   "State-run national park system",
+   "Seed banks for food crops",
+   "Traditional community conservation"
+  ],
+  "ans": "Traditional community conservation"
+ },
+ {
+  "q": "The most common type of genetic variation among people, a difference at a single base, is called a(n):",
+  "a": "Single nucleotide polymorphism (SNP)",
+  "o": [
+   "Single nucleotide polymorphism (SNP)",
+   "Aneuploidy (extra or missing chromosome)",
+   "Inversion (segment turned round)",
+   "Translocation (segment moved)"
+  ],
+  "ans": "Single nucleotide polymorphism (SNP)"
+ },
+ {
+  "q": "Giant polytene chromosomes are found in the:",
+  "a": "Salivary glands of Drosophila larvae",
+  "o": [
+   "Liver cells of adult humans",
+   "Salivary glands of Drosophila larvae",
+   "Red blood cells of frogs",
+   "Root tip cells of the onion"
+  ],
+  "ans": "Salivary glands of Drosophila larvae"
+ },
+ {
+  "q": "A central argument of \"Regenesis\" is that synthetic biology lets humans:",
+  "a": "Take control of their own evolution",
+  "o": [
+   "Return to a life without technology",
+   "Take control of their own evolution",
+   "Prove that evolution never took place",
+   "Stop all research on living things"
+  ],
+  "ans": "Take control of their own evolution"
+ },
+ {
+  "q": "The 1974 letter signed by Paul Berg and colleagues called for:",
+  "a": "a voluntary moratorium on certain recombinant DNA experiments",
+  "o": [
+   "a voluntary moratorium on certain recombinant DNA experiments",
+   "more public money for the sequencing of human DNA",
+   "the patenting of every gene found in the human body",
+   "a permanent ban on all research into genetics"
+  ],
+  "ans": "a voluntary moratorium on certain recombinant DNA experiments"
+ },
+ {
+  "q": "A plasmid is:",
+  "a": "a small circular DNA molecule separate from the chromosome",
+  "o": [
+   "a large linear DNA molecule inside the cell nucleus",
+   "a protein that copies DNA before the cell divides",
+   "a virus that infects bacteria and destroys them",
+   "a small circular DNA molecule separate from the chromosome"
+  ],
+  "ans": "a small circular DNA molecule separate from the chromosome"
+ },
+ {
+  "q": "An endemic species is one that:",
+  "a": "Is found naturally in only one region",
+  "o": [
+   "Is found naturally on every continent",
+   "Is found naturally in only one region",
+   "Has died out in all parts of the world",
+   "Was brought by people from another region"
+  ],
+  "ans": "Is found naturally in only one region"
+ },
+ {
+  "q": "Fungi in which no sexual stage is known were traditionally grouped as:",
+  "a": "Deuteromycetes (Fungi imperfecti)",
+  "o": [
+   "Ascomycetes (sac fungi)",
+   "Deuteromycetes (Fungi imperfecti)",
+   "Basidiomycetes (club fungi)",
+   "Phycomycetes (algal fungi)"
+  ],
+  "ans": "Deuteromycetes (Fungi imperfecti)"
+ },
+ {
+  "q": "The annual \"AI Index Report\" tracking global AI trends is published by:",
+  "a": "Stanford University's Human-Centered AI Institute",
+  "o": [
+   "The World Economic Forum's Centre for Cybersecurity",
+   "Stanford University's Human-Centered AI Institute",
+   "MIT Technology Review's editorial board",
+   "The OECD's Directorate for Education and Skills"
+  ],
+  "ans": "Stanford University's Human-Centered AI Institute"
+ },
+ {
+  "q": "In the k-nearest neighbours (k-NN) algorithm, \"k\" is the:",
+  "a": "Number of nearest data points consulted",
+  "o": [
+   "Number of passes through the data",
+   "Size of each learning step",
+   "Number of nearest data points consulted",
+   "Number of hidden layers in the model"
+  ],
+  "ans": "Number of nearest data points consulted"
+ },
+ {
+  "q": "Bluetooth is named after:",
+  "a": "A medieval Danish king, Harald Bluetooth",
+  "o": [
+   "A medieval Danish king, Harald Bluetooth",
+   "A Norwegian inventor, Harald Hansen",
+   "The blue light on early headsets",
+   "An antenna shaped like a tooth"
+  ],
+  "ans": "A medieval Danish king, Harald Bluetooth"
+ },
+ {
+  "q": "In a peer-to-peer network:",
+  "a": "Computers share resources directly without a central server",
+  "o": [
+   "One central server controls all the other computers",
+   "Computers share resources directly without a central server",
+   "Computers can share printers but not their files",
+   "Computers can work only when the internet is off"
+  ],
+  "ans": "Computers share resources directly without a central server"
+ },
+ {
+  "q": "Direct Memory Access (DMA) allows:",
+  "a": "Devices to transfer data to and from memory without continuous CPU involvement",
+  "o": [
+   "Devices to transfer data to and from memory without continuous CPU involvement",
+   "Programs to read files from another computer over the internet",
+   "Users to change the contents of memory by typing addresses by hand",
+   "The CPU to run programs without using any main memory"
+  ],
+  "ans": "Devices to transfer data to and from memory without continuous CPU involvement"
+ },
+ {
+  "q": "Magnetic tape is still widely used for backups and archives mainly because of its:",
+  "a": "Low cost per gigabyte for large volumes",
+  "o": [
+   "Very fast access to any single file",
+   "Small size compared with a memory card",
+   "Ability to run programs without a computer",
+   "Low cost per gigabyte for large volumes"
+  ],
+  "ans": "Low cost per gigabyte for large volumes"
+ },
+ {
+  "q": "A cell showing ##### in Excel usually means:",
+  "a": "The column is too narrow to show the value",
+  "o": [
+   "The column is too narrow to show the value",
+   "The formula refers to an empty cell",
+   "The cell is locked against changes",
+   "The file has been infected by a virus"
+  ],
+  "ans": "The column is too narrow to show the value"
+ },
+ {
+  "q": "The Excel error #N/A usually means that:",
+  "a": "A value is not available, for example a lookup value is not found",
+  "o": [
+   "A number has been divided by zero or by an empty cell",
+   "A formula contains text in place of a number",
+   "A column is too narrow to show the whole number",
+   "A value is not available, for example a lookup value is not found"
+  ],
+  "ans": "A value is not available, for example a lookup value is not found"
+ },
+ {
+  "q": "A botnet is:",
+  "a": "A network of infected computers controlled remotely",
+  "o": [
+   "A group of robots that work together in a factory",
+   "A set of programs that remove viruses automatically",
+   "A network of infected computers controlled remotely",
+   "A private network that hides the user's address"
+  ],
+  "ans": "A network of infected computers controlled remotely"
+ },
+ {
+  "q": "A brute-force attack:",
+  "a": "Tries every possible password combination",
+  "o": [
+   "Sends false emails to collect passwords",
+   "Floods a server with useless requests",
+   "Tries every possible password combination",
+   "Reads the keys pressed by the user"
+  ],
+  "ans": "Tries every possible password combination"
+ },
+ {
+  "q": "A national Computer Emergency Response Team (CERT) handles:",
+  "a": "Cyber incidents and threat alerts",
+  "o": [
+   "Licences for telecom companies",
+   "Repair of government computers",
+   "Medical and fire emergencies",
+   "Cyber incidents and threat alerts"
+  ],
+  "ans": "Cyber incidents and threat alerts"
+ },
+ {
+  "q": "An \"evil twin\" in wireless security is:",
+  "a": "A fake Wi-Fi access point imitating a legitimate one",
+  "o": [
+   "A second virus that copies the first one in a network",
+   "A stolen laptop that still has its owner's password",
+   "A fake Wi-Fi access point imitating a legitimate one",
+   "A cloned SIM card that receives the owner's calls"
+  ],
+  "ans": "A fake Wi-Fi access point imitating a legitimate one"
+ },
+ {
+  "q": "An \"air-gapped\" computer is one that is:",
+  "a": "Physically isolated from unsecured networks",
+  "o": [
+   "Physically isolated from unsecured networks",
+   "Connected to the internet only through Wi-Fi",
+   "Cooled by air and not by any liquid",
+   "Protected by two antivirus programs"
+  ],
+  "ans": "Physically isolated from unsecured networks"
+ },
+ {
+  "q": "Homomorphic encryption allows:",
+  "a": "Computation on encrypted data without decrypting it",
+  "o": [
+   "Computation on encrypted data without decrypting it",
+   "Recovery of data after the key has been lost",
+   "Storage of passwords without any hashing",
+   "Compression of files without loss of quality"
+  ],
+  "ans": "Computation on encrypted data without decrypting it"
+ },
+ {
+  "q": "The GDPR right to data portability allows individuals to:",
+  "a": "Receive their data in a usable format and move it to another provider",
+  "o": [
+   "Have all their data deleted from every website in the world",
+   "Receive their data in a usable format and move it to another provider",
+   "Be paid by companies that use their data for advertising",
+   "Carry a company's storage devices across a border"
+  ],
+  "ans": "Receive their data in a usable format and move it to another provider"
+ },
+ {
+  "q": "Bluetooth is named after:",
+  "a": "A Danish king, Harald Bluetooth",
+  "o": [
+   "A Danish king, Harald Bluetooth",
+   "An English dentist, Arthur Blue",
+   "A Swedish engineer, Jaap Haartsen",
+   "A Norwegian town, Blatann"
+  ],
+  "ans": "A Danish king, Harald Bluetooth"
+ },
+ {
+  "q": "Skimming refers to:",
+  "a": "Stealing card data using a device on an ATM",
+  "o": [
+   "Sending false emails that ask for a password",
+   "Locking a user's files until money is paid",
+   "Guessing a password by trying every word",
+   "Stealing card data using a device on an ATM"
+  ],
+  "ans": "Stealing card data using a device on an ATM"
+ },
+ {
+  "q": "A \"salami attack\" is a cybercrime in which:",
+  "a": "Many small, unnoticeable amounts are taken from numerous accounts",
+  "o": [
+   "One very large sum is stolen from a single bank account",
+   "The records of a server are deleted to hide an intrusion",
+   "Many small, unnoticeable amounts are taken from numerous accounts",
+   "A website is flooded with requests until it stops working"
+  ],
+  "ans": "Many small, unnoticeable amounts are taken from numerous accounts"
+ },
+ {
+  "q": "Under the \"impossible trinity\", a country cannot have a fixed exchange rate, free capital movement and:",
+  "a": "An independent monetary policy",
+  "o": [
+   "A surplus in foreign trade",
+   "A balanced government budget",
+   "A low rate of unemployment",
+   "An independent monetary policy"
+  ],
+  "ans": "An independent monetary policy"
+ },
+ {
+  "q": "Who was elected the 17th prime minister of Azad Jammu and Kashmir on 28 August 2026?",
+  "a": "Barrister Syed Iftikhar Ali Gillani",
+  "o": [
+   "Chaudhry Anwar-ul-Haq of Bhimber",
+   "Barrister Syed Iftikhar Ali Gillani",
+   "Sardar Tanveer Ilyas Khan",
+   "Raja Muhammad Farooq Haider Khan"
+  ],
+  "ans": "Barrister Syed Iftikhar Ali Gillani"
+ },
+ {
+  "q": "The canal water dispute of 1948 was temporarily settled through the:",
+  "a": "Inter-Dominion Agreement of May 1948",
+  "o": [
+   "Tashkent Declaration of 1966",
+   "Inter-Dominion Agreement of May 1948",
+   "Liaquat–Nehru Pact of April 1950",
+   "Karachi Agreement of July 1949"
+  ],
+  "ans": "Inter-Dominion Agreement of May 1948"
+ },
+ {
+  "q": "What does the word \"causeway\" denote?",
+  "a": "A raised road across low or wet ground",
+  "o": [
+   "A narrow pass between two mountains",
+   "A covered walk beside a building",
+   "A raised road across low or wet ground",
+   "A gate that raises boats in a canal"
+  ],
+  "ans": "A raised road across low or wet ground"
+ },
+ {
+  "q": "The idiom \"bite the bullet\" means:",
+  "a": "Face a painful situation bravely",
+  "o": [
+   "Get hurt through one's own mistake",
+   "Refuse to take part in a fight",
+   "Face a painful situation bravely",
+   "Speak in anger without thinking"
+  ],
+  "ans": "Face a painful situation bravely"
+ },
+ {
+  "q": "The idiom \"Achilles' heel\" means:",
+  "a": "A weak or vulnerable point",
+  "o": [
+   "A strong point that wins respect",
+   "A person who runs very fast",
+   "A weak or vulnerable point",
+   "An injury that heals slowly"
+  ],
+  "ans": "A weak or vulnerable point"
+ },
+ {
+  "q": "The idiom a white elephant means:",
+  "a": "A costly but useless possession",
+  "o": [
+   "A rare and valuable animal",
+   "A sacred object of worship",
+   "A leader loved by everyone",
+   "A costly but useless possession"
+  ],
+  "ans": "A costly but useless possession"
+ },
+ {
+  "q": "The idiom hand in glove means:",
+  "a": "In close, often secret, alliance",
+  "o": [
+   "In close, often secret, alliance",
+   "In open conflict with each other",
+   "Well protected from the cold",
+   "In a hurry to finish some work"
+  ],
+  "ans": "In close, often secret, alliance"
+ },
+ {
+  "q": "Dioxins and furans are released into the air mainly by:",
+  "a": "Burning plastics and waste",
+  "o": [
+   "Growing rice in flooded fields",
+   "Burning plastics and waste",
+   "Making electricity from dams",
+   "Using wind turbines at sea"
+  ],
+  "ans": "Burning plastics and waste"
+ },
+ {
+  "q": "Cogeneration (combined heat and power) improves efficiency by:",
+  "a": "Using waste heat from power generation",
+  "o": [
+   "Using waste heat from power generation",
+   "Burning more fuel at a higher temperature",
+   "Shutting the boilers down at night",
+   "Cooling the exhaust gases with river water"
+  ],
+  "ans": "Using waste heat from power generation"
+ },
+ {
+  "q": "The World Energy Council's \"energy trilemma\" balances energy security, energy equity and:",
+  "a": "Environmental sustainability",
+  "o": [
+   "National military power",
+   "Environmental sustainability",
+   "Growth of nuclear energy",
+   "Higher oil and gas exports"
+  ],
+  "ans": "Environmental sustainability"
+ },
+ {
+  "q": "Biomass energy is often described as \"carbon neutral\" because:",
+  "a": "Plants absorb CO2 while growing that is later released when they are burned",
+  "o": [
+   "Plants absorb CO2 while growing that is later released when they are burned",
+   "The ash of biomass locks up all its carbon for ever",
+   "The carbon in biomass comes from coal and oil in the ground",
+   "Burning biomass gives off heat but no gases at all"
+  ],
+  "ans": "Plants absorb CO2 while growing that is later released when they are burned"
+ },
+ {
+  "q": "Following the M.C. Mehta case, the Supreme Court of India ordered Delhi's buses and auto-rickshaws to switch to:",
+  "a": "Compressed natural gas (CNG)",
+  "o": [
+   "Diesel with less sulphur",
+   "Compressed natural gas (CNG)",
+   "Petrol mixed with ethanol",
+   "Liquefied petroleum gas (LPG)"
+  ],
+  "ans": "Compressed natural gas (CNG)"
+ },
+ {
+  "q": "Household air pollution in developing countries comes mainly from:",
+  "a": "Cooking and heating with solid fuels such as wood, dung and coal",
+  "o": [
+   "Dust that blows into rooms from unpaved roads and fields",
+   "Cooking and heating with solid fuels such as wood, dung and coal",
+   "Refrigerators and air conditioners that leak gas",
+   "Paint, varnish and glue used on walls and furniture"
+  ],
+  "ans": "Cooking and heating with solid fuels such as wood, dung and coal"
+ },
+ {
+  "q": "Which of these is an adaptation measure?",
+  "a": "Flood early-warning systems",
+  "o": [
+   "A tax on carbon emissions",
+   "Flood early-warning systems",
+   "Wind farms in place of coal",
+   "Planting trees to absorb CO2"
+  ],
+  "ans": "Flood early-warning systems"
+ },
+ {
+  "q": "SDG 17 deals mainly with:",
+  "a": "Finance, technology, trade and partnerships to implement the goals",
+  "o": [
+   "Protection of forests, deserts, mountains and other life on land",
+   "Conservation of oceans, seas and marine resources",
+   "Safe, resilient and sustainable cities and human settlements",
+   "Finance, technology, trade and partnerships to implement the goals"
+  ],
+  "ans": "Finance, technology, trade and partnerships to implement the goals"
+ },
+ {
+  "q": "The Global Shield against Climate Risks was launched at COP27 by the G7 and the:",
+  "a": "V20 group of climate-vulnerable countries",
+  "o": [
+   "OPEC group of oil-exporting countries",
+   "BRICS group of emerging economies",
+   "V20 group of climate-vulnerable countries",
+   "Arctic Council of northern states"
+  ],
+  "ans": "V20 group of climate-vulnerable countries"
+ },
+ {
+  "q": "\"Dry cooling\" in thermal power plants saves water by:",
+  "a": "Using air instead of water to cool steam",
+  "o": [
+   "Burning less fuel in the boiler",
+   "Shutting the plant in the summer",
+   "Using air instead of water to cool steam",
+   "Cooling the steam with sea water"
+  ],
+  "ans": "Using air instead of water to cool steam"
+ },
+ {
+  "q": "A tap aerator saves water by:",
+  "a": "Mixing air into the flow to reduce volume",
+  "o": [
+   "Heating the water as it leaves the tap",
+   "Raising the pressure of the supply",
+   "Mixing air into the flow to reduce volume",
+   "Closing the tap after a fixed time"
+  ],
+  "ans": "Mixing air into the flow to reduce volume"
+ },
+ {
+  "q": "Extended Producer Responsibility makes:",
+  "a": "Producers responsible for their products after use",
+  "o": [
+   "Consumers pay the full cost of waste collection",
+   "Producers responsible for their products after use",
+   "Retailers burn the waste that they create",
+   "Governments collect all waste free of charge"
+  ],
+  "ans": "Producers responsible for their products after use"
+ },
+ {
+  "q": "A Water Quality Index is:",
+  "a": "A single number summarising water quality",
+  "o": [
+   "A monthly charge for water used",
+   "A map of rain in a river basin",
+   "A single number summarising water quality",
+   "A rating of how safe a dam is"
+  ],
+  "ans": "A single number summarising water quality"
+ },
+ {
+  "q": "In the atmosphere, sulphur dioxide is oxidized fastest in:",
+  "a": "Cloud and fog droplets by hydrogen peroxide and ozone",
+  "o": [
+   "Dry air in the desert by sunlight acting alone",
+   "The stratosphere by chlorine released from CFCs",
+   "Surface soil by bacteria that feed on sulphur",
+   "Cloud and fog droplets by hydrogen peroxide and ozone"
+  ],
+  "ans": "Cloud and fog droplets by hydrogen peroxide and ozone"
+ },
+ {
+  "q": "Which statement about hazardous and toxic materials is correct?",
+  "a": "All toxic materials are hazardous, but not all hazardous materials are toxic",
+  "o": [
+   "All hazardous materials are toxic, but not all toxic materials are hazardous",
+   "Toxic and hazardous are two names for exactly the same property",
+   "A material is hazardous only if it is also radioactive",
+   "All toxic materials are hazardous, but not all hazardous materials are toxic"
+  ],
+  "ans": "All toxic materials are hazardous, but not all hazardous materials are toxic"
+ },
+ {
+  "q": "The “30 by 30” target belongs to the:",
+  "a": "Kunming-Montreal Global Biodiversity Framework",
+  "o": [
+   "Kunming-Montreal Global Biodiversity Framework",
+   "Ramsar Strategic Plan on wetlands",
+   "Aichi Biodiversity Targets of 2010",
+   "Paris Agreement on climate change"
+  ],
+  "ans": "Kunming-Montreal Global Biodiversity Framework"
+ },
+ {
+  "q": "The UNCCD concept that the amount of healthy land should stay stable or grow is called:",
+  "a": "Land Degradation Neutrality",
+  "o": [
+   "Net Zero Land Conversion",
+   "Wise Use of Wetlands",
+   "Land Degradation Neutrality",
+   "Carbon Neutral Farming"
+  ],
+  "ans": "Land Degradation Neutrality"
+ },
+ {
+  "q": "The hypothesis that pollution first rises and then falls as income grows is the:",
+  "a": "Environmental Kuznets Curve",
+  "o": [
+   "Phillips Curve of inflation",
+   "Laffer Curve of taxation",
+   "Lorenz Curve of inequality",
+   "Environmental Kuznets Curve"
+  ],
+  "ans": "Environmental Kuznets Curve"
+ },
+ {
+  "q": "The UN World Population Prospects 2024 projects that world population will peak at about:",
+  "a": "10.3 billion in the mid-2080s",
+  "o": [
+   "8.9 billion in the early 2040s",
+   "9.4 billion in the late 2050s",
+   "10.3 billion in the mid-2080s",
+   "12.4 billion by the year 2100"
+  ],
+  "ans": "10.3 billion in the mid-2080s"
+ },
+ {
+  "q": "Food irradiation uses:",
+  "a": "Gamma rays or electron beams",
+  "o": [
+   "Gamma rays or electron beams",
+   "Infrared heaters or hot air",
+   "Ultrasound or strong light",
+   "Microwaves or radio waves"
+  ],
+  "ans": "Gamma rays or electron beams"
+ },
+ {
+  "q": "The \"cold chain\" is:",
+  "a": "A temperature-controlled supply chain",
+  "o": [
+   "A temperature-controlled supply chain",
+   "A series of shops that sell ice",
+   "A tower that cools factory water",
+   "A brand of household freezers"
+  ],
+  "ans": "A temperature-controlled supply chain"
+ },
+ {
+  "q": "A high level of hydroxymethylfurfural (HMF) in honey indicates:",
+  "a": "Overheating, ageing or adulteration with invert syrup",
+  "o": [
+   "Fresh honey that has never been heated or stored",
+   "A high pollen content from a single flower",
+   "A high protein content added by the bees",
+   "Overheating, ageing or adulteration with invert syrup"
+  ],
+  "ans": "Overheating, ageing or adulteration with invert syrup"
+ },
+ {
+  "q": "Industrial-grade calcium carbide used illegally to ripen fruit is especially hazardous because it contains traces of:",
+  "a": "Arsenic and phosphorus compounds",
+  "o": [
+   "Sodium and potassium chloride",
+   "Arsenic and phosphorus compounds",
+   "Citric and tartaric acid",
+   "Vitamin C and other vitamins"
+  ],
+  "ans": "Arsenic and phosphorus compounds"
+ },
+ {
+  "q": "The Hagberg falling number test of wheat or flour indicates:",
+  "a": "Alpha-amylase activity due to sprout damage",
+  "o": [
+   "Protein content due to good soil",
+   "Alpha-amylase activity due to sprout damage",
+   "Gluten strength due to long kneading",
+   "Ash content due to coarse milling"
+  ],
+  "ans": "Alpha-amylase activity due to sprout damage"
+ },
+ {
+  "q": "Ghee is often adulterated with:",
+  "a": "Vegetable fats and animal fats",
+  "o": [
+   "Vegetable fats and animal fats",
+   "Refined sugar and syrup",
+   "Common salt and washing soda",
+   "Fine sand and chalk powder"
+  ],
+  "ans": "Vegetable fats and animal fats"
+ },
+ {
+  "q": "Food handlers in Pakistan are usually required to have:",
+  "a": "A medical fitness certificate",
+  "o": [
+   "A university degree in food",
+   "A valid driving licence",
+   "A current passport or visa",
+   "A medical fitness certificate"
+  ],
+  "ans": "A medical fitness certificate"
+ },
+ {
+  "q": "Food allergens must be declared on labels because:",
+  "a": "They can cause severe reactions in sensitive people",
+  "o": [
+   "They can cause severe reactions in sensitive people",
+   "They make the food go bad faster than other ingredients",
+   "They raise the price of the food for the consumer",
+   "They change the taste of the food in all recipes"
+  ],
+  "ans": "They can cause severe reactions in sensitive people"
+ },
+ {
+  "q": "Chemical hazards in food include:",
+  "a": "Pesticide residues and cleaning chemicals",
+  "o": [
+   "Pesticide residues and cleaning chemicals",
+   "Salmonella and other bacteria",
+   "Broken glass and metal pieces",
+   "Hair, nails and insect parts"
+  ],
+  "ans": "Pesticide residues and cleaning chemicals"
+ },
+ {
+  "q": "The Stockholm Convention of 2001 targets:",
+  "a": "Persistent organic pollutants such as DDT",
+  "o": [
+   "Gases that thin the ozone layer",
+   "Persistent organic pollutants such as DDT",
+   "Trade in hazardous waste across borders",
+   "Greenhouse gases such as methane"
+  ],
+  "ans": "Persistent organic pollutants such as DDT"
+ },
+ {
+  "q": "Saffron is commonly adulterated with:",
+  "a": "Safflower petals and dyed corn silk",
+  "o": [
+   "Cinnamon bark and clove stems",
+   "Safflower petals and dyed corn silk",
+   "Rock salt and sugar crystals",
+   "Black pepper and papaya seeds"
+  ],
+  "ans": "Safflower petals and dyed corn silk"
+ },
+ {
+  "q": "In HACCP, a \"critical limit\" is:",
+  "a": "A value that separates acceptable from unacceptable at a CCP",
+  "o": [
+   "The highest price that may be charged for a food by law",
+   "The largest stock that a cold store can keep safely",
+   "The smallest number of workers needed on one shift",
+   "A value that separates acceptable from unacceptable at a CCP"
+  ],
+  "ans": "A value that separates acceptable from unacceptable at a CCP"
+ },
+ {
+  "q": "Pakistan's Department of Plant Protection, which issues phytosanitary certificates, works under the:",
+  "a": "Ministry of National Food Security and Research",
+  "o": [
+   "Ministry of National Food Security and Research",
+   "Ministry of Commerce and Textile Industry",
+   "Ministry of National Health Services",
+   "Ministry of Science and Technology"
+  ],
+  "ans": "Ministry of National Food Security and Research"
+ },
+ {
+  "q": "Adulteration of honey with cane or corn syrup is detected by:",
+  "a": "Stable carbon isotope ratio analysis",
+  "o": [
+   "The iodine test for starch",
+   "Stable carbon isotope ratio analysis",
+   "The lactometer test for density",
+   "The Gerber test for butterfat"
+  ],
+  "ans": "Stable carbon isotope ratio analysis"
+ },
+ {
+  "q": "SDG 2 aims to:",
+  "a": "End hunger and achieve food security",
+  "o": [
+   "End poverty in all its forms everywhere",
+   "Ensure clean water and sanitation for all",
+   "Ensure healthy lives at all ages",
+   "End hunger and achieve food security"
+  ],
+  "ans": "End hunger and achieve food security"
+ },
+ {
+  "q": "Strategic grain reserves are held to:",
+  "a": "Stabilise supply and prices in emergencies",
+  "o": [
+   "Stabilise supply and prices in emergencies",
+   "Feed cattle and poultry through the winter",
+   "Export grain whenever prices fall",
+   "Make ethanol for cars and lorries"
+  ],
+  "ans": "Stabilise supply and prices in emergencies"
+ },
+ {
+  "q": "Dietary diversity refers to:",
+  "a": "Eating foods from a range of food groups",
+  "o": [
+   "Eating food imported from other countries",
+   "Eating foods from a range of food groups",
+   "Eating the same staple at every meal",
+   "Eating several small meals in a day"
+  ],
+  "ans": "Eating foods from a range of food groups"
+ },
+ {
+  "q": "Under Community-based Management of Acute Malnutrition (CMAM), uncomplicated cases of severe acute malnutrition are treated mainly:",
+  "a": "At home as outpatients with ready-to-use therapeutic food",
+  "o": [
+   "In intensive care units with fluids given through a vein",
+   "At school through a cooked midday meal for every child",
+   "At home as outpatients with ready-to-use therapeutic food",
+   "In hospital wards with injections of vitamins for a month"
+  ],
+  "ans": "At home as outpatients with ready-to-use therapeutic food"
+ },
+ {
+  "q": "A high-fibre diet helps mainly by:",
+  "a": "Preventing constipation and supporting heart health",
+  "o": [
+   "Preventing constipation and supporting heart health",
+   "Raising blood sugar quickly after a meal",
+   "Blocking the absorption of all vitamins",
+   "Supplying most of the energy that we need"
+  ],
+  "ans": "Preventing constipation and supporting heart health"
+ },
+ {
+  "q": "Resistant starch is starch that:",
+  "a": "Escapes digestion in the small intestine",
+  "o": [
+   "Is fully digested in the mouth",
+   "Is found only in meat and fish",
+   "Escapes digestion in the small intestine",
+   "Cannot be cooked at any heat"
+  ],
+  "ans": "Escapes digestion in the small intestine"
+ },
+ {
+  "q": "The omega-3 fatty acid concentrated in the brain and retina is:",
+  "a": "DHA (docosahexaenoic acid)",
+  "o": [
+   "LA (linoleic acid)",
+   "ARA (arachidonic acid)",
+   "OA (oleic acid, an omega-9 fat)",
+   "DHA (docosahexaenoic acid)"
+  ],
+  "ans": "DHA (docosahexaenoic acid)"
+ },
+ {
+  "q": "In the body, cholesterol is the starting material for:",
+  "a": "Vitamin D, bile acids and steroid hormones",
+  "o": [
+   "Vitamin D, bile acids and steroid hormones",
+   "Haemoglobin, myoglobin and bile pigments",
+   "Glycogen, starch and cellulose",
+   "Vitamin C, insulin and adrenaline"
+  ],
+  "ans": "Vitamin D, bile acids and steroid hormones"
+ },
+ {
+  "q": "Digested fats are absorbed in the intestinal villi mainly into the:",
+  "a": "Lacteals (lymphatic vessels)",
+  "o": [
+   "Hepatic artery (blood vessel)",
+   "Lacteals (lymphatic vessels)",
+   "Renal vein (blood vessel)",
+   "Bile duct (digestive duct)"
+  ],
+  "ans": "Lacteals (lymphatic vessels)"
+ },
+ {
+  "q": "A \"positive deviance\" approach in nutrition studies:",
+  "a": "Families who achieve good nutrition despite poverty",
+  "o": [
+   "Families whose children eat the least",
+   "Rich families who can buy any food they want",
+   "Families who achieve good nutrition despite poverty",
+   "Patients who are treated in hospital wards"
+  ],
+  "ans": "Families who achieve good nutrition despite poverty",
+  "nq": "The \"positive deviance\" approach to nutrition studies:"
+ },
+ {
+  "q": "ReSoMal is:",
+  "a": "A rehydration solution for severely malnourished children",
+  "o": [
+   "A peanut paste for severely malnourished children",
+   "A vitamin A capsule given twice a year",
+   "A rehydration solution for severely malnourished children",
+   "A tablet that removes intestinal worms"
+  ],
+  "ans": "A rehydration solution for severely malnourished children"
+ },
+ {
+  "q": "Biofortification means:",
+  "a": "Raising the nutrient content of crops through plant breeding or biotechnology",
+  "o": [
+   "Adding vitamins and minerals to flour and oil while they are processed in a mill",
+   "Giving tablets of iron and folic acid to women during pregnancy",
+   "Raising the nutrient content of crops through plant breeding or biotechnology",
+   "Cooking food in iron pots so that it takes up some of the metal"
+  ],
+  "ans": "Raising the nutrient content of crops through plant breeding or biotechnology"
+ },
+ {
+  "q": "Who wrote \"Freedom at Midnight\"?",
+  "a": "Larry Collins and Dominique Lapierre",
+  "o": [
+   "Stanley Wolpert and Ayesha Jalal",
+   "Mark Tully and Satish Jacob",
+   "H. V. Hodson and V. P. Menon",
+   "Larry Collins and Dominique Lapierre"
+  ],
+  "ans": "Larry Collins and Dominique Lapierre"
+ },
+ {
+  "q": "A spherometer measures the:",
+  "a": "Radius of curvature of a spherical surface",
+  "o": [
+   "Diameter of a thin piece of wire",
+   "Radius of curvature of a spherical surface",
+   "Volume of liquid in a spherical flask",
+   "Weight of a small metal ball"
+  ],
+  "ans": "Radius of curvature of a spherical surface"
+ },
+ {
+  "q": "Which event is generally taken as the immediate cause of the First World War?",
+  "a": "The assassination of Archduke Franz Ferdinand in Sarajevo",
+  "o": [
+   "The assassination of Archduke Franz Ferdinand in Sarajevo",
+   "The German invasion of neutral Belgium in August 1914",
+   "The sinking of the British liner Lusitania",
+   "The overthrow of the Tsar in the Russian Revolution"
+  ],
+  "ans": "The assassination of Archduke Franz Ferdinand in Sarajevo"
+ },
+ {
+  "q": "Nitrogen oxides are produced mainly by:",
+  "a": "High-temperature combustion in vehicle engines and power plants",
+  "o": [
+   "High-temperature combustion in vehicle engines and power plants",
+   "Rice paddies and other flooded fields",
+   "Evaporation of sea water in hot and dry regions",
+   "None of these"
+  ],
+  "ans": "High-temperature combustion in vehicle engines and power plants"
+ },
+ {
+  "q": "Under the Kyoto Protocol, mandatory emission cuts applied to:",
+  "a": "Only developed (Annex I) countries",
+  "o": [
+   "Only China, India and Brazil",
+   "All member states of the UN",
+   "Only developed (Annex I) countries",
+   "None of these"
+  ],
+  "ans": "Only developed (Annex I) countries"
+ },
+ {
+  "q": "Ice floats on water because of:",
+  "a": "Hydrogen bonds that give ice an open structure",
+  "o": [
+   "Ionic bonds that pull its molecules closer",
+   "Hydrogen bonds that give ice an open structure",
+   "Air bubbles that are always trapped inside ice",
+   "None of these"
+  ],
+  "ans": "Hydrogen bonds that give ice an open structure"
+ },
+ {
+  "q": "X-rays show bones in the body because:",
+  "a": "Bones absorb X-rays more than soft tissue",
+  "o": [
+   "Bones give off X-rays of their own",
+   "X-rays are reflected back by the skin",
+   "Bones absorb X-rays more than soft tissue",
+   "None of these"
+  ],
+  "ans": "Bones absorb X-rays more than soft tissue"
+ },
+ {
+  "q": "B20 fuel contains:",
+  "a": "20 percent biodiesel and 80 percent diesel",
+  "o": [
+   "20 percent biogas and 80 percent petrol",
+   "20 percent biodiesel and 80 percent diesel",
+   "20 percent diesel and 80 percent biodiesel",
+   "None of these"
+  ],
+  "ans": "20 percent biodiesel and 80 percent diesel"
+ },
+ {
+  "q": "Microalgae are attractive for biofuels because they:",
+  "a": "Grow fast, contain much oil and can use waste water",
+  "o": [
+   "Grow fast, contain much oil and can use waste water",
+   "Grow slowly and need no light or carbon dioxide",
+   "Need the same fertile land as food crops",
+   "None of these"
+  ],
+  "ans": "Grow fast, contain much oil and can use waste water"
+ },
+ {
+  "q": "Waste kitchen oil is a good feedstock for biodiesel because:",
+  "a": "It is a waste that would otherwise cause harm",
+  "o": [
+   "It is a food crop grown on fertile land",
+   "It is a waste that would otherwise cause harm",
+   "It contains no carbon and gives no CO2",
+   "None of these"
+  ],
+  "ans": "It is a waste that would otherwise cause harm"
+ },
+ {
+  "q": "The Nobel Prize in Chemistry 2024 was shared by Hassabis and Jumper for AlphaFold, which predicts the:",
+  "a": "Three-dimensional structure of proteins",
+  "o": [
+   "Three-dimensional structure of proteins",
+   "Order of bases in a strand of DNA",
+   "Path of storms several days ahead",
+   "None of these"
+  ],
+  "ans": "Three-dimensional structure of proteins"
+ },
+ {
+  "q": "The key treatment for dehydration from diarrhoea is:",
+  "a": "Oral rehydration solution (ORS)",
+  "o": [
+   "Oral rehydration solution (ORS)",
+   "Antibiotics given by injection",
+   "A vaccine against cholera",
+   "None of these"
+  ],
+  "ans": "Oral rehydration solution (ORS)"
+ },
+ {
+  "q": "The three main components of a DSS are a database, a model base and a:",
+  "a": "User interface (dialogue system)",
+  "o": [
+   "Network router and modem",
+   "User interface (dialogue system)",
+   "Printer and scanner set",
+   "Compiler for source code"
+  ],
+  "ans": "User interface (dialogue system)"
+ },
+ {
+  "q": "The Nobel Prize in Physics 2024 was awarded to Hopfield and Hinton for work on:",
+  "a": "Artificial neural networks",
+  "o": [
+   "Quantum entanglement",
+   "Artificial neural networks",
+   "Optical fibre networks",
+   "None of these"
+  ],
+  "ans": "Artificial neural networks"
+ },
+ {
+  "q": "Stars produce energy mainly by:",
+  "a": "Nuclear fusion of hydrogen into helium",
+  "o": [
+   "Nuclear fission of uranium into lighter nuclei",
+   "Nuclear fusion of hydrogen into helium",
+   "Burning of hydrogen in oxygen",
+   "None of these"
+  ],
+  "ans": "Nuclear fusion of hydrogen into helium"
+ },
+ {
+  "q": "Which factor does NOT reduce the output of a solar panel?",
+  "a": "Clean glass in strong sunlight",
+  "o": [
+   "Partial shade from a tree",
+   "Clean glass in strong sunlight",
+   "A thick layer of dust on the glass",
+   "High temperature of the cells"
+  ],
+  "ans": "Clean glass in strong sunlight"
+ },
+ {
+  "q": "Phytates, which lower the bioavailability of iron and zinc, are found mainly in:",
+  "a": "Whole grains, bran and pulses",
+  "o": [
+   "Milk, butter and cheese",
+   "Whole grains, bran and pulses",
+   "Meat, fish and eggs",
+   "Sugar, honey and syrup"
+  ],
+  "ans": "Whole grains, bran and pulses"
+ },
+ {
+  "q": "A balanced diet is one that:",
+  "a": "Provides all nutrients in the right amounts and proportions",
+  "o": [
+   "Provides all nutrients in the right amounts and proportions",
+   "Contains only proteins, with no fats or starch",
+   "Gives as much energy as possible in one meal",
+   "None of these"
+  ],
+  "ans": "Provides all nutrients in the right amounts and proportions"
+ },
+ {
+  "q": "Dietary fibre helps mainly to:",
+  "a": "Prevent constipation and lower cholesterol",
+  "o": [
+   "Build strong bones and teeth in children",
+   "Prevent constipation and lower cholesterol",
+   "Supply most of the energy that the body uses",
+   "None of these"
+  ],
+  "ans": "Prevent constipation and lower cholesterol"
+ },
+ {
+  "q": "Lack of folic acid in pregnancy can cause:",
+  "a": "Neural tube defects in babies",
+  "o": [
+   "Rickets in young children",
+   "Neural tube defects in babies",
+   "Scurvy in the mother",
+   "Goitre in the newborn"
+  ],
+  "ans": "Neural tube defects in babies"
+ },
+ {
+  "q": "Frozen food should be stored at:",
+  "a": "Minus 18 degrees C or below",
+  "o": [
+   "Plus 4 degrees C or above",
+   "Minus 18 degrees C or below",
+   "Zero degrees C exactly",
+   "None of these"
+  ],
+  "ans": "Minus 18 degrees C or below"
+ },
+ {
+  "q": "Quick freeze is better than slow freeze because it:",
+  "a": "Forms small ice crystals that keep texture",
+  "o": [
+   "Forms small ice crystals that keep texture",
+   "Kills every microbe that is in the food",
+   "Adds vitamins that the fresh food lacked",
+   "None of these"
+  ],
+  "ans": "Forms small ice crystals that keep texture"
+ },
+ {
+  "q": "In modified atmosphere packs, air is replaced mainly by:",
+  "a": "Nitrogen and carbon dioxide",
+  "o": [
+   "Nitrogen and carbon dioxide",
+   "Hydrogen and helium",
+   "Oxygen and ozone",
+   "Chlorine and ammonia"
+  ],
+  "ans": "Nitrogen and carbon dioxide"
+ },
+ {
+  "q": "UHT milk stays good for months without refrigeration because it is:",
+  "a": "Heated to ultra-high temperature and sealed in sterile packs",
+  "o": [
+   "Salted and dried before it is put in the packs",
+   "Heated to ultra-high temperature and sealed in sterile packs",
+   "Frozen at the factory and thawed in the shop",
+   "None of these"
+  ],
+  "ans": "Heated to ultra-high temperature and sealed in sterile packs"
+ },
+ {
+  "q": "HACCP is a system for:",
+  "a": "Food safety by control of hazards at critical points",
+  "o": [
+   "Food safety by control of hazards at critical points",
+   "Treatment of city water by chlorine and sunlight",
+   "Payment of farmers for food of high quality",
+   "None of these"
+  ],
+  "ans": "Food safety by control of hazards at critical points"
+ },
+ {
+  "q": "Pollution of groundwater is hard to remove mainly because:",
+  "a": "Its residence time can be very long",
+  "o": [
+   "It moves very fast to the sea",
+   "It evaporates before it can be treated",
+   "Its residence time can be very long",
+   "None of these"
+  ],
+  "ans": "Its residence time can be very long"
+ },
+ {
+  "q": "The Nobel Prize in Physiology or Medicine 2025 was awarded for discoveries about:",
+  "a": "Regulatory T cells and immune tolerance",
+  "o": [
+   "Regulatory T cells and immune tolerance",
+   "microRNA and its role in gene regulation",
+   "Receptors for temperature and touch",
+   "None of these"
+  ],
+  "ans": "Regulatory T cells and immune tolerance"
+ },
+ {
+  "q": "Under extended producer responsibility (EPR):",
+  "a": "Makers of products pay for collection and recycle of their waste",
+  "o": [
+   "Makers of products pay for collection and recycle of their waste",
+   "Consumers pay for the collection of all the waste they create",
+   "Waste is exported to countries that have cheap labour",
+   "None of these"
+  ],
+  "ans": "Makers of products pay for collection and recycle of their waste"
+ },
+ {
+  "q": "Which one is an application of remote sensing and GIS in environmental science?",
+  "a": "Maps of deforestation and land use change",
+  "o": [
+   "Diagnosis of blood groups in a hospital",
+   "Maps of deforestation and land use change",
+   "Repair of radio and television sets",
+   "None of these"
+  ],
+  "ans": "Maps of deforestation and land use change"
+ },
+ {
+  "q": "Tetracycline and streptomycin act on bacteria because they block:",
+  "a": "Protein synthesis on ribosomes",
+  "o": [
+   "Protein synthesis on ribosomes",
+   "Cell wall synthesis outside the cell",
+   "DNA replication in the nucleus",
+   "None of these"
+  ],
+  "ans": "Protein synthesis on ribosomes"
+ },
+ {
+  "q": "The model of middle latitude cyclones with warm and cold fronts was developed by the:",
+  "a": "Norwegian school (Bjerknes)",
+  "o": [
+   "American school (Rossby)",
+   "Japanese school (Fujita)",
+   "Norwegian school (Bjerknes)",
+   "None of these"
+  ],
+  "ans": "Norwegian school (Bjerknes)"
+ },
+ {
+  "q": "A fire of kitchen oil or fat should be put out with:",
+  "a": "A wet chemical extinguisher or fire blanket",
+  "o": [
+   "Water thrown from a safe distance",
+   "A wet chemical extinguisher or fire blanket",
+   "A strong fan or an open window",
+   "None of these"
+  ],
+  "ans": "A wet chemical extinguisher or fire blanket"
+ },
+ {
+  "q": "Viruses are not placed in any of the five kingdoms because they:",
+  "a": "Are not cells and reproduce only inside host cells",
+  "o": [
+   "Have cell walls made of several substances",
+   "Are not cells and reproduce only inside host cells",
+   "Are larger than the cells they infect",
+   "None of these"
+  ],
+  "ans": "Are not cells and reproduce only inside host cells"
+ },
+ {
+  "q": "Bryophytes are called amphibians of the plant kingdom because they:",
+  "a": "Live on land but need water for fertilisation",
+  "o": [
+   "Live on land but need water for fertilisation",
+   "Live only in water during their whole life",
+   "Catch and digest insects on their leaves",
+   "None of these"
+  ],
+  "ans": "Live on land but need water for fertilisation"
+ },
+ {
+  "q": "A feature shared by both plants and animals is:",
+  "a": "Mitochondria and respiration",
+  "o": [
+   "Chlorophyll and photosynthesis",
+   "Cell wall and large vacuole",
+   "Mitochondria and respiration",
+   "None of these"
+  ],
+  "ans": "Mitochondria and respiration"
+ },
+ {
+  "q": "Euglena is unusual because it:",
+  "a": "Has chloroplasts but can also move and take in food",
+  "o": [
+   "Has chloroplasts but can also move and take in food",
+   "Has no nucleus and divides like a bacterium",
+   "Is a virus that can live in pond water",
+   "None of these"
+  ],
+  "ans": "Has chloroplasts but can also move and take in food"
+ },
+ {
+  "q": "A long total solar eclipse on 2 August 2027 will cross:",
+  "a": "Southern Spain, North Africa, Saudi Arabia and Yemen",
+  "o": [
+   "Pakistan, India, Bangladesh and Myanmar",
+   "Australia, New Zealand and the Pacific islands",
+   "Southern Spain, North Africa, Saudi Arabia and Yemen",
+   "None of these"
+  ],
+  "ans": "Southern Spain, North Africa, Saudi Arabia and Yemen"
+ },
+ {
+  "q": "Most international Internet traffic travels through:",
+  "a": "Submarine fibre optic cables",
+  "o": [
+   "Satellites in high orbit",
+   "Submarine fibre optic cables",
+   "Microwave towers on land",
+   "None of these"
+  ],
+  "ans": "Submarine fibre optic cables"
+ },
+ {
+  "q": "Salt and sugar preserve food because they:",
+  "a": "Draw water out of microbes by osmosis",
+  "o": [
+   "Draw water out of microbes by osmosis",
+   "Kill microbes by heat as they dissolve",
+   "Add oxygen that microbes cannot use",
+   "None of these"
+  ],
+  "ans": "Draw water out of microbes by osmosis"
+ },
+ {
+  "q": "The WHO guideline value for arsenic in drinking water is:",
+  "a": "0.01 mg per litre (10 micrograms per litre)",
+  "o": [
+   "0.05 mg per litre (50 micrograms per litre)",
+   "0.5 mg per litre (500 micrograms per litre)",
+   "0.01 mg per litre (10 micrograms per litre)",
+   "None of these"
+  ],
+  "ans": "0.01 mg per litre (10 micrograms per litre)"
+ },
+ {
+  "q": "Under PEPA 1997, discharges and emissions must not exceed the:",
+  "a": "National Environmental Quality Standards",
+  "o": [
+   "Guidelines of the World Health Organization",
+   "National Environmental Quality Standards",
+   "Standards set by ISO in Geneva",
+   "None of these"
+  ],
+  "ans": "National Environmental Quality Standards"
+ },
+ {
+  "q": "Under section 12 of PEPA 1997, before construction a proponent must file:",
+  "a": "An initial environmental examination or an environmental impact assessment",
+  "o": [
+   "A census of the local people signed by the district council",
+   "An initial environmental examination or an environmental impact assessment",
+   "A building permit and proof that he owns the land",
+   "None of these"
+  ],
+  "ans": "An initial environmental examination or an environmental impact assessment"
+ },
+ {
+  "q": "PEPA 1997 defines sustainable development as development that meets the needs of the present generation without compromise of the ability of:",
+  "a": "Future generations to meet their needs",
+  "o": [
+   "Industry to grow at the same rate",
+   "The state to collect enough in taxes",
+   "Future generations to meet their needs",
+   "None of these"
+  ],
+  "ans": "Future generations to meet their needs"
+ },
+ {
+  "q": "The Abraham Accords of 2020, brokered by the first Trump administration, normalised relations between Israel and:",
+  "a": "The UAE, Bahrain, Morocco and Sudan",
+  "o": [
+   "Egypt, Jordan, Syria and Lebanon",
+   "Saudi Arabia, Oman, Qatar and Kuwait",
+   "The UAE, Bahrain, Morocco and Sudan",
+   "Turkey, Iran, Iraq and Libya"
+  ],
+  "ans": "The UAE, Bahrain, Morocco and Sudan"
+ },
+ {
+  "q": "Under the Paris Agreement, each state submits its own climate plan called a:",
+  "a": "Nationally determined contribution",
+  "o": [
+   "Binding national emission quota",
+   "National carbon budget treaty",
+   "National green climate bond",
+   "Nationally determined contribution"
+  ],
+  "ans": "Nationally determined contribution"
+ },
+ {
+  "q": "Anthony Giddens (1990) described globalization as:",
+  "a": "The intensification of worldwide social relations that link distant localities",
+  "o": [
+   "The highest stage of capitalism, in which banks divide the world",
+   "A clash of civilizations along lines of culture and religion",
+   "The intensification of worldwide social relations that link distant localities",
+   "The end of the nation-state and the rise of one world government"
+  ],
+  "ans": "The intensification of worldwide social relations that link distant localities"
+ },
+ {
+  "q": "The OIC was founded at Rabat in 1969 after:",
+  "a": "The arson attack on Al-Aqsa Mosque",
+  "o": [
+   "The fall of Dhaka in December 1971",
+   "The arson attack on Al-Aqsa Mosque",
+   "The Suez Crisis of October 1956",
+   "The start of the Iran–Iraq War"
+  ],
+  "ans": "The arson attack on Al-Aqsa Mosque"
+ },
+ {
+  "q": "The Nixon Doctrine, announced at Guam in 1969, held that:",
+  "a": "Allies in Asia should bear the main burden of their own defence",
+  "o": [
+   "The USA would send ground troops to every war in Asia",
+   "China must be contained by military force at any cost",
+   "The USA would leave NATO and close its bases abroad",
+   "Allies in Asia should bear the main burden of their own defence"
+  ],
+  "ans": "Allies in Asia should bear the main burden of their own defence"
+ },
+ {
+  "q": "Which Companion is known by the title \"Amin-ul-Ummah\"?",
+  "a": "Hazrat Abu Ubaidah bin al-Jarrah (RA)",
+  "o": [
+   "Hazrat Abu Ubaidah bin al-Jarrah (RA)",
+   "Hazrat Khalid bin al-Waleed (RA)",
+   "Hazrat Saad bin Abi Waqqas (RA)",
+   "Hazrat Zubair bin al-Awwam (RA)"
+  ],
+  "ans": "Hazrat Abu Ubaidah bin al-Jarrah (RA)"
+ },
+ {
+  "q": "The Quranic name \"Al-Furqan\" means:",
+  "a": "The criterion between right and wrong",
+  "o": [
+   "The book sent down in Arabic",
+   "The reminder for all mankind",
+   "The criterion between right and wrong",
+   "The light that guides the heart"
+  ],
+  "ans": "The criterion between right and wrong"
+ },
+ {
+  "q": "The Battle of Mu'tah (8 AH) was fought against the:",
+  "a": "Byzantines and their Arab allies",
+  "o": [
+   "Persians and their Yemeni allies",
+   "Jews of Khaybar and Fadak",
+   "Quraysh and their confederates",
+   "Byzantines and their Arab allies"
+  ],
+  "ans": "Byzantines and their Arab allies"
+ },
+ {
+  "q": "An example of ijma among the companions is:",
+  "a": "The compilation of the Quran in one volume",
+  "o": [
+   "The change of the qibla to the Kaaba",
+   "The fast of the month of Ramadan",
+   "The division of spoils by the Prophet (PBUH)",
+   "The compilation of the Quran in one volume"
+  ],
+  "ans": "The compilation of the Quran in one volume"
+ },
+ {
+  "q": "Umar decided that the conquered land of Iraq (Sawad) should:",
+  "a": "Stay with its farmers as state land for the whole Ummah",
+  "o": [
+   "Be divided among the soldiers who had conquered it",
+   "Stay with its farmers as state land for the whole Ummah",
+   "Be sold and the price shared among the Companions",
+   "None of these"
+  ],
+  "ans": "Stay with its farmers as state land for the whole Ummah"
+ },
+ {
+  "q": "The rule of two women witnesses in place of one man (2:282) applies to:",
+  "a": "Certain financial contracts",
+  "o": [
+   "Certain financial contracts",
+   "Every kind of case, including hudood",
+   "Marriage contracts and nothing else",
+   "None of these"
+  ],
+  "ans": "Certain financial contracts"
+ },
+ {
+  "q": "The Ummah is the best community because it:",
+  "a": "Enjoins right, forbids wrong and believes in Allah",
+  "o": [
+   "Is the largest of all the communities on earth",
+   "Was the first community to receive a book",
+   "Enjoins right, forbids wrong and believes in Allah",
+   "None of these"
+  ],
+  "ans": "Enjoins right, forbids wrong and believes in Allah"
+ },
+ {
+  "q": "Which is NOT a salient feature of the Islamic system?",
+  "a": "Separation of religion from life",
+  "o": [
+   "Separation of religion from life",
+   "Balance between this world and the next",
+   "Universality of its message",
+   "None of these"
+  ],
+  "ans": "Separation of religion from life"
+ },
+ {
+  "q": "The CSS Special 2023 question in this area concerned:",
+  "a": "Responsibilities and accountability of public officials",
+  "o": [
+   "Responsibilities and accountability of public officials",
+   "Salient features of the Ottoman divan system",
+   "Prohibition of riba in commercial loans",
+   "None of these"
+  ],
+  "ans": "Responsibilities and accountability of public officials"
+ },
+ {
+  "q": "The famous thought that economic dependence is the quietest threat to sovereignty is linked to the conditions of:",
+  "a": "IMF programmes and foreign loans",
+  "o": [
+   "Visas for students who go abroad",
+   "Sports tours and cultural shows",
+   "IMF programmes and foreign loans",
+   "Service in UN peacekeeping missions"
+  ],
+  "ans": "IMF programmes and foreign loans"
+ },
+ {
+  "q": "The Pylos shipwreck of 14 June 2023, which killed hundreds of Pakistanis, highlighted the threat of:",
+  "a": "Human trafficking and migrant smuggling",
+  "o": [
+   "Cyber crime and online fraud",
+   "Human trafficking and migrant smuggling",
+   "Drug trafficking by sea routes",
+   "Piracy and armed robbery at sea"
+  ],
+  "ans": "Human trafficking and migrant smuggling"
+ },
+ {
+  "q": "In the general election of 8 February 2024, the largest group in the National Assembly was formed by:",
+  "a": "Independents backed by the PTI",
+  "o": [
+   "Members elected on PML-N tickets",
+   "Members elected on PPP tickets",
+   "Members elected on MQM-P tickets",
+   "Independents backed by the PTI"
+  ],
+  "ans": "Independents backed by the PTI"
+ },
+ {
+  "q": "Ties between Pakistan and Bangladesh began to revive after:",
+  "a": "The fall of Sheikh Hasina in August 2024",
+  "o": [
+   "The SAARC summit planned for November 2016",
+   "The Simla Agreement signed in July 1972",
+   "The fall of Sheikh Hasina in August 2024",
+   "The election of Sheikh Hasina in January 2009"
+  ],
+  "ans": "The fall of Sheikh Hasina in August 2024"
+ },
+ {
+  "q": "The Beijing Declaration of July 2024 was signed by:",
+  "a": "Fatah, Hamas and other Palestinian groups",
+  "o": [
+   "Fatah, Hamas and other Palestinian groups",
+   "Israel, Egypt and Saudi Arabia",
+   "China, Israel and the United States",
+   "Hezbollah, Iran and the Houthis"
+  ],
+  "ans": "Fatah, Hamas and other Palestinian groups"
+ },
+ {
+  "q": "The charge on an electron is about:",
+  "a": "1.6 × 10⁻¹⁹ coulomb (negative)",
+  "o": [
+   "1.6 × 10¹⁹ coulomb (negative)",
+   "1.6 × 10⁻¹⁹ coulomb (negative)",
+   "1.6 × 10⁻¹⁹ coulomb (positive)",
+   "9.1 × 10⁻³¹ coulomb (negative)"
+  ],
+  "ans": "1.6 × 10⁻¹⁹ coulomb (negative)"
+ },
+ {
+  "q": "\"Green hydrogen\" is produced by:",
+  "a": "Electrolysis of water using renewable electricity",
+  "o": [
+   "Steam reforming of natural gas without carbon capture",
+   "Gasification of coal in large power plants",
+   "Electrolysis of water using renewable electricity",
+   "Heating of biomass with lignite and oxygen"
+  ],
+  "ans": "Electrolysis of water using renewable electricity"
+ },
+ {
+  "q": "The capacity factor of a power plant is:",
+  "a": "Its actual output compared with its maximum possible output",
+  "o": [
+   "Its output compared with the fuel it burns",
+   "The area of land needed for each megawatt",
+   "Its actual output compared with its maximum possible output",
+   "The number of hours it needs to start up"
+  ],
+  "ans": "Its actual output compared with its maximum possible output"
+ },
+ {
+  "q": "A \"smart grid\" mainly uses:",
+  "a": "Digital communication and control to manage electricity supply and demand",
+  "o": [
+   "Large coal-fired plants placed close to big cities to cut losses",
+   "Digital communication and control to manage electricity supply and demand",
+   "Underground cables laid in place of all the overhead lines",
+   "Diesel generators kept ready at every house and factory"
+  ],
+  "ans": "Digital communication and control to manage electricity supply and demand"
+ },
+ {
+  "q": "Misch metal, used in lighter flints, consists mainly of:",
+  "a": "Rare earth metals such as cerium and lanthanum",
+  "o": [
+   "Heavy metals such as lead, tin and antimony",
+   "Hard metals such as tungsten and cobalt",
+   "Coinage metals such as copper and silver",
+   "Rare earth metals such as cerium and lanthanum"
+  ],
+  "ans": "Rare earth metals such as cerium and lanthanum"
+ },
+ {
+  "q": "Iron food cans are plated with tin because tin:",
+  "a": "Is non-toxic and resists corrosion",
+  "o": [
+   "Is cheaper than iron and much easier to mine",
+   "Is non-toxic and resists corrosion",
+   "Is strongly magnetic and easy to sort",
+   "Is harder than iron and does not bend"
+  ],
+  "ans": "Is non-toxic and resists corrosion"
+ },
+ {
+  "q": "Pakistan Steel Mills is located at:",
+  "a": "Port Qasim (Bin Qasim), Karachi",
+  "o": [
+   "Hub Industrial Estate, Lasbela",
+   "Heavy Industries area, Taxila",
+   "Port Qasim (Bin Qasim), Karachi",
+   "Kot Lakhpat Industrial Area, Lahore"
+  ],
+  "ans": "Port Qasim (Bin Qasim), Karachi"
+ },
+ {
+  "q": "A wet-bulb temperature of about 35°C is regarded as:",
+  "a": "The limit of human survival under prolonged exposure",
+  "o": [
+   "The normal level for a summer day in the plains of Punjab",
+   "The point at which humid air begins to freeze at sea level",
+   "The limit of human survival under prolonged exposure",
+   "The highest temperature at which rain can still fall"
+  ],
+  "ans": "The limit of human survival under prolonged exposure"
+ },
+ {
+  "q": "The UN General Assembly declared the 1990s the:",
+  "a": "International Decade for Natural Disaster Reduction",
+  "o": [
+   "International Drinking Water Supply and Sanitation Decade",
+   "UN Decade of Education for Sustainable Development",
+   "UN Decade of Ocean Science for Sustainable Development",
+   "International Decade for Natural Disaster Reduction"
+  ],
+  "ans": "International Decade for Natural Disaster Reduction"
+ },
+ {
+  "q": "The Chicxulub crater, linked to the extinction of the dinosaurs about 66 million years ago, lies in:",
+  "a": "The Yucatán Peninsula, Mexico",
+  "o": [
+   "The Siberian plateau, Russia",
+   "The Arizona desert, United States",
+   "The Yucatán Peninsula, Mexico",
+   "The Kimberley region, Australia"
+  ],
+  "ans": "The Yucatán Peninsula, Mexico"
+ },
+ {
+  "q": "Passage: A court registry receives applications, checks procedural requirements and maintains case records. Registry staff do not decide the merits of disputes. Their administrative work nevertheless helps courts function efficiently. Question: Which task is expressly mentioned?",
+  "a": "Checking procedural requirements",
+  "o": [
+   "Deciding the merits of appeals",
+   "Appointing judges of the court",
+   "Checking procedural requirements",
+   "Drafting new laws for parliament"
+  ],
+  "ans": "Checking procedural requirements"
+ },
+ {
+  "q": "What does BCC do in an email?",
+  "a": "Hides listed BCC recipients from other recipients",
+  "o": [
+   "Sends the message again if it is not opened",
+   "Hides the sender's address from every recipient",
+   "Locks the attachments with a password",
+   "Hides listed BCC recipients from other recipients"
+  ],
+  "ans": "Hides listed BCC recipients from other recipients"
+ },
+ {
+  "q": "محاورہ \"دال میں کچھ کالا ہونا\" کا مطلب ہے:",
+  "a": "کسی بات میں شک یا گڑبڑ ہونا",
+  "o": [
+   "کسی بات میں شک یا گڑبڑ ہونا",
+   "کھانے کا جل کر خراب ہو جانا",
+   "گھر میں کھانے کی کمی ہونا",
+   "کسی کام میں بہت دیر لگانا"
+  ],
+  "ans": "کسی بات میں شک یا گڑبڑ ہونا"
+ },
+ {
+  "q": "ضرب المثل \"ڈوبتے کو تنکے کا سہارا\" کا مطلب ہے:",
+  "a": "مصیبت میں تھوڑی مدد بھی بڑی ہوتی ہے",
+  "o": [
+   "مصیبت میں صرف اپنی فکر کرنی چاہیے",
+   "مصیبت میں تھوڑی مدد بھی بڑی ہوتی ہے",
+   "کمزور آدمی کسی کی مدد نہیں کر سکتا",
+   "خطرے کے کام سے ہمیشہ دور رہنا چاہیے"
+  ],
+  "ans": "مصیبت میں تھوڑی مدد بھی بڑی ہوتی ہے"
+ },
+ {
+  "q": "محاورہ \"زمین آسمان کے قلابے ملانا\" کا مطلب ہے:",
+  "a": "بہت بڑھا چڑھا کر باتیں کرنا",
+  "o": [
+   "دن رات سخت محنت کرنا",
+   "بہت بڑھا چڑھا کر باتیں کرنا",
+   "بہت دور کا سفر طے کرنا",
+   "گڑگڑا کر دعائیں مانگنا"
+  ],
+  "ans": "بہت بڑھا چڑھا کر باتیں کرنا"
+ },
+ {
+  "q": "محاورہ \"کان بھرنا\" کا مطلب ہے:",
+  "a": "کسی کے خلاف باتیں کر کے بدگمان کرنا",
+  "o": [
+   "کسی کی بات بہت غور اور توجہ سے سننا",
+   "کسی کی نصیحت کو فوراً مان لینا",
+   "کسی کے خلاف باتیں کر کے بدگمان کرنا",
+   "اونچی آواز سے کسی کو پریشان کرنا"
+  ],
+  "ans": "کسی کے خلاف باتیں کر کے بدگمان کرنا"
+ },
+ {
+  "q": "غزل سے کیا مراد ہے؟",
+  "a": "وہ صنفِ سخن جس کا ہر شعر عموماً الگ مضمون رکھتا ہے اور موضوع زیادہ تر عشق و محبت ہوتا ہے",
+  "o": [
+   "وہ صنفِ سخن جس کے تمام اشعار ایک ہی واقعہ ترتیب سے بیان کرتے ہیں اور ہر شعر کا قافیہ الگ ہوتا ہے",
+   "وہ نظم جو رسولِ اکرم ﷺ کی تعریف میں کہی جائے اور جس میں عقیدت کا اظہار ہو",
+   "وہ صنفِ سخن جس کا ہر شعر عموماً الگ مضمون رکھتا ہے اور موضوع زیادہ تر عشق و محبت ہوتا ہے",
+   "وہ نظم جو کسی بادشاہ یا امیر کی تعریف میں کہی جائے اور جس کی ابتدا تشبیب سے ہو"
+  ],
+  "ans": "وہ صنفِ سخن جس کا ہر شعر عموماً الگ مضمون رکھتا ہے اور موضوع زیادہ تر عشق و محبت ہوتا ہے"
+ },
+ {
+  "q": "ضرب المثل کی پہچان:",
+  "a": "تجربے کی بات پر مبنی مکمل جملہ",
+  "o": [
+   "دو لفظوں کا مرکب جو اسم ہو",
+   "شاعر کا کہا ہوا ایک مصرع",
+   "تجربے کی بات پر مبنی مکمل جملہ",
+   "مصدر سے بنا ہوا ایک فعل"
+  ],
+  "ans": "تجربے کی بات پر مبنی مکمل جملہ"
+ },
+ {
+  "q": "\"ناچ نہ جانے آنگن ٹیڑھا\" کا مطلب:",
+  "a": "اپنی نااہلی کا الزام دوسروں پر",
+  "o": [
+   "گھر کی مرمت میں دیر کرنا",
+   "اپنی نااہلی کا الزام دوسروں پر",
+   "کسی فن کو شوق سے سیکھنا",
+   "دوسروں کی خوبی کا اعتراف کرنا"
+  ],
+  "ans": "اپنی نااہلی کا الزام دوسروں پر"
+ },
+ {
+  "q": "\"ہاتھ کنگن کو آرسی کیا\" کا مطلب:",
+  "a": "ظاہر بات کو ثبوت کی ضرورت نہیں",
+  "o": [
+   "قیمتی چیز کی حفاظت ضروری ہے",
+   "ظاہر بات کو ثبوت کی ضرورت نہیں",
+   "سچی بات چھپانا مشکل ہوتا ہے",
+   "خوبصورتی زیور سے بڑھتی ہے"
+  ],
+  "ans": "ظاہر بات کو ثبوت کی ضرورت نہیں"
+ },
+ {
+  "q": "حرف کی تعریف کیا ہے؟",
+  "a": "وہ کلمہ جو اکیلا مکمل معنی نہ دے بلکہ تعلق ظاہر کرے",
+  "o": [
+   "وہ کلمہ جو کسی شخص، جگہ یا چیز کا نام ظاہر کرے",
+   "وہ کلمہ جو کسی کام کا کرنا یا ہونا زمانے کے ساتھ بتائے",
+   "وہ کلمہ جو کسی اسم کی اچھائی یا برائی ظاہر کرے",
+   "وہ کلمہ جو اکیلا مکمل معنی نہ دے بلکہ تعلق ظاہر کرے"
+  ],
+  "ans": "وہ کلمہ جو اکیلا مکمل معنی نہ دے بلکہ تعلق ظاہر کرے"
+ },
+ {
+  "q": "\"وہ کھانا کھا چکا\" میں \"نے\" کیوں نہیں آیا؟",
+  "a": "مرکب فعل کا آخری جزو لازم ہے",
+  "o": [
+   "یہ جملہ فعلِ مستقبل کا ہے",
+   "\"کھانا\" ہمیشہ لازم فعل ہوتا ہے",
+   "مرکب فعل کا آخری جزو لازم ہے",
+   "فاعل واحد اور مذکر ہے"
+  ],
+  "ans": "مرکب فعل کا آخری جزو لازم ہے"
+ },
+ {
+  "q": "\" Sovereignty‎ \" کا اردو متبادل:",
+  "a": "خود مختاری (اقتدارِ اعلیٰ)",
+  "o": [
+   "آئین (دستورِ مملکت)",
+   "پارلیمان (مجلسِ شوریٰ)",
+   "خود مختاری (اقتدارِ اعلیٰ)",
+   "جمہوریت (عوامی حکومت)"
+  ],
+  "ans": "خود مختاری (اقتدارِ اعلیٰ)"
+ },
+ {
+  "q": "Sawdust is a known adulterant of:",
+  "a": "Spices such as chilli and coriander powder",
+  "o": [
+   "Spices such as chilli and coriander powder",
+   "Desi ghee and butter made at home",
+   "Fresh milk sold in open cans",
+   "Pure honey and sugar syrup"
+  ],
+  "ans": "Spices such as chilli and coriander powder"
+ },
+ {
+  "q": "The 1979 Convention on Long-range Transboundary Air Pollution was negotiated under the:",
+  "a": "UN Economic Commission for Europe (UNECE)",
+  "o": [
+   "UN Educational, Scientific and Cultural Organization",
+   "UN Economic Commission for Europe (UNECE)",
+   "World Meteorological Organization (WMO)",
+   "Organisation of Petroleum Exporting Countries"
+  ],
+  "ans": "UN Economic Commission for Europe (UNECE)"
+ },
+ {
+  "q": "Mirror-image organisms could in theory resist:",
+  "a": "Natural viruses and enzymes",
+  "o": [
+   "The force of gravity on earth",
+   "Natural viruses and enzymes",
+   "Heat, cold and strong sunlight",
+   "Water and dissolved salts"
+  ],
+  "ans": "Natural viruses and enzymes"
+ },
+ {
+  "q": "A riboswitch is:",
+  "a": "an RNA segment that controls gene expression when it binds a small molecule",
+  "o": [
+   "an RNA segment that controls gene expression when it binds a small molecule",
+   "a protein that cuts messenger RNA at fixed points during its transport",
+   "an artificial ribosome that reads codons of four bases",
+   "an enzyme that repairs breaks in DNA after damage by radiation"
+  ],
+  "ans": "an RNA segment that controls gene expression when it binds a small molecule"
+ },
+ {
+  "q": "In February 2025, the country that suspended its exports of cobalt was:",
+  "a": "Democratic Republic of Congo",
+  "o": [
+   "Democratic Republic of Congo",
+   "Federative Republic of Brazil",
+   "Commonwealth of Australia",
+   "Republic of Indonesia"
+  ],
+  "ans": "Democratic Republic of Congo"
+ },
+ {
+  "q": "The Stockholm International Peace Research Institute (SIPRI) is best known for its data on:",
+  "a": "Military expenditure and arms transfers",
+  "o": [
+   "Press freedom and attacks on reporters",
+   "Food security and crop prices",
+   "Military expenditure and arms transfers",
+   "Refugee flows and asylum claims"
+  ],
+  "ans": "Military expenditure and arms transfers"
+ },
+ {
+  "q": "\"SIM swap fraud\" involves:",
+  "a": "Obtaining a duplicate SIM of the victim's number to intercept one-time passwords",
+  "o": [
+   "Copying the magnetic strip of an ATM card by a device fixed on the machine",
+   "Obtaining a duplicate SIM of the victim's number to intercept one-time passwords",
+   "Selling stolen mobile phones after changing their identity numbers",
+   "Using two SIMs in one phone to avoid paying the call charges"
+  ],
+  "ans": "Obtaining a duplicate SIM of the victim's number to intercept one-time passwords"
+ },
+ {
+  "q": "Epigenetics studies:",
+  "a": "Heritable changes in gene activity without changing the DNA sequence",
+  "o": [
+   "Heritable changes in gene activity without changing the DNA sequence",
+   "Permanent changes in the order of bases in the DNA",
+   "The way in which proteins fold into their shapes",
+   "Changes in species shown by the fossil record"
+  ],
+  "ans": "Heritable changes in gene activity without changing the DNA sequence"
+ },
+ {
+  "q": "Tall chimneys lower local ground-level pollution but tend to increase:",
+  "a": "Long-range transport of pollutants, such as acid rain far away",
+  "o": [
+   "Long-range transport of pollutants, such as acid rain far away",
+   "Salt in the soil of nearby farms through seepage",
+   "Noise in the houses and schools near the factory",
+   "Loss of ground water below the industrial area"
+  ],
+  "ans": "Long-range transport of pollutants, such as acid rain far away"
+ },
+ {
+  "q": "A stroboscope is used to:",
+  "a": "Make a rotating or vibrating object appear stationary",
+  "o": [
+   "Turn a weak sound into a much louder one",
+   "Record the waves of a distant earthquake",
+   "Measure the flow of heat through a metal bar",
+   "Make a rotating or vibrating object appear stationary"
+  ],
+  "ans": "Make a rotating or vibrating object appear stationary"
+ },
+ {
+  "q": "Polylactic acid (PLA) bioplastic is produced from:",
+  "a": "lactic acid obtained by fermenting plant sugars",
+  "o": [
+   "methane captured from landfill sites",
+   "heavy crude oil by catalytic cracking",
+   "lactic acid obtained by fermenting plant sugars",
+   "cellulose fibres treated with strong acid"
+  ],
+  "ans": "lactic acid obtained by fermenting plant sugars"
+ },
+ {
+  "q": "Alexei Navalny, who died in an Arctic penal colony in February 2024, founded Russia's:",
+  "a": "Anti-Corruption Foundation (FBK)",
+  "o": [
+   "Open Russia movement (OR)",
+   "Anti-Corruption Foundation (FBK)",
+   "Yabloko political party (YP)",
+   "Memorial human rights group"
+  ],
+  "ans": "Anti-Corruption Foundation (FBK)"
+ },
+ {
+  "q": "Cretinism results from severe iodine deficiency during:",
+  "a": "Pregnancy and foetal development",
+  "o": [
+   "Pregnancy and foetal development",
+   "Adolescence and early youth",
+   "Middle age and menopause",
+   "Old age and frailty"
+  ],
+  "ans": "Pregnancy and foetal development"
+ },
+ {
+  "q": "Polycyclic aromatic hydrocarbons such as benzo[a]pyrene are found mainly in:",
+  "a": "Smoked and charcoal-grilled meat",
+  "o": [
+   "Raw milk and fresh cheese",
+   "Smoked and charcoal-grilled meat",
+   "Fresh fruit and green salad",
+   "Boiled rice and steamed pulses"
+  ],
+  "ans": "Smoked and charcoal-grilled meat"
+ },
+ {
+  "q": "The Hinglaj Mata temple is in:",
+  "a": "Lasbela (Hingol), Balochistan",
+  "o": [
+   "Katas (Choa Saidan Shah), Punjab",
+   "Nagarparkar (Tharparkar), Sindh",
+   "Lasbela (Hingol), Balochistan",
+   "Umerkot (Umarkot), Sindh"
+  ],
+  "ans": "Lasbela (Hingol), Balochistan"
+ },
+ {
+  "q": "Diabetes insipidus is caused by a deficiency of:",
+  "a": "Antidiuretic hormone (ADH)",
+  "o": [
+   "Insulin from the pancreas",
+   "Thyroxine (T4)",
+   "Glucagon (GCG) hormone",
+   "Antidiuretic hormone (ADH)"
+  ],
+  "ans": "Antidiuretic hormone (ADH)"
+ },
+ {
+  "q": "The core of an optical fibre is made of:",
+  "a": "Very pure glass or plastic",
+  "o": [
+   "Thin strands of copper wire",
+   "Aluminium coated with rubber",
+   "Steel covered with plastic",
+   "Very pure glass or plastic"
+  ],
+  "ans": "Very pure glass or plastic"
+ },
+ {
+  "q": "Behbood Savings Certificates of National Savings are meant for:",
+  "a": "Widows and senior citizens",
+  "o": [
+   "Widows and senior citizens",
+   "Students and new graduates",
+   "Farmers and small traders",
+   "Exporters and importers"
+  ],
+  "ans": "Widows and senior citizens"
+ },
+ {
+  "q": "Bernoulli's principle helps explain:",
+  "a": "The lift on aircraft wings",
+  "o": [
+   "The colours of a rainbow",
+   "The pull of a bar magnet",
+   "The rise and fall of tides",
+   "The lift on aircraft wings"
+  ],
+  "ans": "The lift on aircraft wings"
+ },
+ {
+  "q": "Acrylamide, a probable carcinogen, forms mainly in:",
+  "a": "Starchy foods fried or baked at high temperatures",
+  "o": [
+   "Raw vegetables washed in chlorinated water",
+   "Meat kept frozen for several months",
+   "Milk stored in a refrigerator",
+   "Starchy foods fried or baked at high temperatures"
+  ],
+  "ans": "Starchy foods fried or baked at high temperatures"
+ },
+ {
+  "q": "Which international observance falls on 26 June?",
+  "a": "International Day against Drug Abuse and Illicit Trafficking",
+  "o": [
+   "International Day of Peace and Non-Violence among Nations",
+   "International Day against Drug Abuse and Illicit Trafficking",
+   "World Day against Trafficking in Persons (UN)",
+   "International Day for the Preservation of the Ozone Layer"
+  ],
+  "ans": "International Day against Drug Abuse and Illicit Trafficking"
+ },
+ {
+  "q": "What distinguishes bilateral from multilateral debt?",
+  "a": "Bilateral lenders are individual governments, while multilateral lenders are institutions with multiple members",
+  "o": [
+   "Bilateral debt is always repaid in rupees, while multilateral debt is always repaid in gold",
+   "Multilateral loans carry no conditions, while bilateral loans always follow an IMF programme",
+   "Bilateral lenders are private banks, while multilateral lenders are private bondholders",
+   "Bilateral lenders are individual governments, while multilateral lenders are institutions with multiple members"
+  ],
+  "ans": "Bilateral lenders are individual governments, while multilateral lenders are institutions with multiple members"
+ },
+ {
+  "q": "A eudiometer is used to measure the:",
+  "a": "Change in volume of gases during chemical reactions",
+  "o": [
+   "Change in volume of gases during chemical reactions",
+   "Density of liquids at different temperatures",
+   "Intensity of light from a distant source",
+   "Heat given out when a fuel burns in oxygen"
+  ],
+  "ans": "Change in volume of gases during chemical reactions"
+ },
+ {
+  "q": "Weather and flood forecasts in Pakistan are issued by the:",
+  "a": "Pakistan Meteorological Department",
+  "o": [
+   "National Database and Registration Authority",
+   "Pakistan Meteorological Department",
+   "Space and Upper Atmosphere Research Commission",
+   "Council of Scientific and Industrial Research"
+  ],
+  "ans": "Pakistan Meteorological Department"
+ },
+ {
+  "q": "Severe acute malnutrition is treated in the community with:",
+  "a": "Ready-to-use therapeutic food such as Plumpy'Nut",
+  "o": [
+   "Ready-to-use therapeutic food such as Plumpy'Nut",
+   "High-dose vitamin C tablets for a month",
+   "Sugar water given every two hours",
+   "Antibiotics alone, without any special food"
+  ],
+  "ans": "Ready-to-use therapeutic food such as Plumpy'Nut"
+ },
+ {
+  "q": "GPS satellite clocks must be corrected for effects predicted by:",
+  "a": "Einstein's theory of relativity",
+  "o": [
+   "Boyle's law of gas pressure",
+   "Hooke's law of elasticity",
+   "Einstein's theory of relativity",
+   "Ohm's law of resistance"
+  ],
+  "ans": "Einstein's theory of relativity"
+ },
+ {
+  "q": "Synthetic biology became possible largely because of cheaper:",
+  "a": "DNA sequencing and synthesis",
+  "o": [
+   "DNA sequencing and synthesis",
+   "satellite communication links",
+   "steel and glass equipment",
+   "coal and electric power"
+  ],
+  "ans": "DNA sequencing and synthesis"
+ },
+ {
+  "q": "Hotmail was co-founded in 1996 by:",
+  "a": "Sabeer Bhatia and Jack Smith",
+  "o": [
+   "Larry Page and Sergey Brin",
+   "Sabeer Bhatia and Jack Smith",
+   "Jan Koum and Brian Acton",
+   "Jerry Yang and David Filo"
+  ],
+  "ans": "Sabeer Bhatia and Jack Smith"
+ },
+ {
+  "q": "Pillar One of the OECD/G20 international tax deal deals with:",
+  "a": "Reallocating taxing rights over the largest multinationals to market countries",
+  "o": [
+   "Reallocating taxing rights over the largest multinationals to market countries",
+   "Setting a minimum tax of 15% on the profits of large groups in every country",
+   "Taxing each transaction on the foreign exchange market at a low rate",
+   "Charging a common tax on carbon emissions from ships and aircraft"
+  ],
+  "ans": "Reallocating taxing rights over the largest multinationals to market countries"
+ },
+ {
+  "q": "The levelised cost of electricity (LCOE) is used to:",
+  "a": "Compare the lifetime cost per unit of electricity from different technologies",
+  "o": [
+   "Compare the lifetime cost per unit of electricity from different technologies",
+   "Count the hours of load shedding in each distribution company's area",
+   "Give household appliances a star rating for their use of energy",
+   "Measure small changes in the frequency of the national grid"
+  ],
+  "ans": "Compare the lifetime cost per unit of electricity from different technologies"
+ },
+ {
+  "q": "Iron-deficiency anaemia is especially common among:",
+  "a": "Women of reproductive age and young children",
+  "o": [
+   "Adult men who do heavy physical work",
+   "Athletes who train at high altitude",
+   "Men and women above the age of sixty",
+   "Women of reproductive age and young children"
+  ],
+  "ans": "Women of reproductive age and young children"
+ },
+ {
+  "q": "The 2013 Bihar mid-day meal tragedy in India, which killed 23 children, was caused by:",
+  "a": "An organophosphate pesticide (monocrotophos)",
+  "o": [
+   "An organophosphate pesticide (monocrotophos)",
+   "Cholera bacteria in the drinking water (Vibrio)",
+   "Botulism toxin from a damaged tin of food",
+   "Melamine added to the milk powder (tripolycyanamide)"
+  ],
+  "ans": "An organophosphate pesticide (monocrotophos)"
+ },
+ {
+  "q": "BHA and BHT are added to fats and oils as:",
+  "a": "Antioxidants that delay rancidity",
+  "o": [
+   "Thickeners that give body",
+   "Antioxidants that delay rancidity",
+   "Sweeteners without calories",
+   "Colours that hide fading"
+  ],
+  "ans": "Antioxidants that delay rancidity"
+ },
+ {
+  "q": "Pesticide residues on vegetables are best reduced by:",
+  "a": "Washing thoroughly and peeling",
+  "o": [
+   "Freezing for a week",
+   "Washing thoroughly and peeling",
+   "Adding salt and lemon",
+   "Keeping them in the dark"
+  ],
+  "ans": "Washing thoroughly and peeling"
+ },
+ {
+  "q": "Lathyrism, a crippling paralysis of the legs, is caused by excessive eating of:",
+  "a": "Khesari dal (Lathyrus sativus)",
+  "o": [
+   "Masoor dal (Lens culinaris)",
+   "Moong dal (Vigna radiata)",
+   "Chana dal (Cicer arietinum)",
+   "Khesari dal (Lathyrus sativus)"
+  ],
+  "ans": "Khesari dal (Lathyrus sativus)"
+ },
+ {
+  "q": "Magnesite is used mainly to make:",
+  "a": "Refractory bricks for furnaces",
+  "o": [
+   "Phosphate fertilisers for crops",
+   "Explosives for use in mines",
+   "Beads and stones for jewellery",
+   "Refractory bricks for furnaces"
+  ],
+  "ans": "Refractory bricks for furnaces"
+ },
+ {
+  "q": "The FATF-style regional body of which Pakistan is a member is the:",
+  "a": "Asia/Pacific Group on Money Laundering",
+  "o": [
+   "Middle East and North Africa Task Force",
+   "Eurasian Group on Combating Money Laundering",
+   "Asia/Pacific Group on Money Laundering",
+   "Eastern and Southern Africa Group"
+  ],
+  "ans": "Asia/Pacific Group on Money Laundering"
+ },
+ {
+  "q": "Wheat flour fortification in Pakistan adds mainly:",
+  "a": "Iron, folic acid, zinc and vitamin B12",
+  "o": [
+   "Salt, sugar, baking soda and yeast",
+   "Vitamin C, iodine and potassium",
+   "Fluoride, copper, sodium and starch",
+   "Iron, folic acid, zinc and vitamin B12"
+  ],
+  "ans": "Iron, folic acid, zinc and vitamin B12"
+ },
+ {
+  "q": "Newborn babies are given vitamin K at birth to prevent:",
+  "a": "Bleeding (haemorrhagic disease of the newborn)",
+  "o": [
+   "Bleeding (haemorrhagic disease of the newborn)",
+   "Yellow skin and eyes (neonatal jaundice)",
+   "Soft and bent bones (rickets of infancy)",
+   "Stiff muscles and spasms (neonatal tetanus)"
+  ],
+  "ans": "Bleeding (haemorrhagic disease of the newborn)"
+ },
+ {
+  "q": "Which international observance falls on 17 May?",
+  "a": "World Telecommunication and Information Society Day",
+  "o": [
+   "International Day for Monuments and Sites of the World",
+   "World Day for Cultural Diversity and Development",
+   "World Telecommunication and Information Society Day",
+   "World Intellectual Property and Innovation Day"
+  ],
+  "ans": "World Telecommunication and Information Society Day"
+ },
+ {
+  "q": "The insurer partnering in the federal Sehat Sahulat Programme is:",
+  "a": "State Life Insurance Corporation",
+  "o": [
+   "Jubilee Life Insurance Company",
+   "Adamjee Life Assurance Company",
+   "EFU Life Assurance Limited",
+   "State Life Insurance Corporation"
+  ],
+  "ans": "State Life Insurance Corporation"
+ },
+ {
+  "q": "The Global Sustainable Development Report, issued every four years, is prepared by:",
+  "a": "An independent group of scientists appointed by the UN Secretary-General",
+  "o": [
+   "The research department of the International Monetary Fund and World Bank",
+   "The country that holds the presidency of the G7 in that year",
+   "The secretariat of the World Trade Organization in Geneva",
+   "An independent group of scientists appointed by the UN Secretary-General"
+  ],
+  "ans": "An independent group of scientists appointed by the UN Secretary-General"
+ },
+ {
+  "q": "Clostridium botulinum is a particular risk in:",
+  "a": "Improperly canned low-acid foods",
+  "o": [
+   "Improperly canned low-acid foods",
+   "Dry biscuits kept in an open tin",
+   "Fresh fruit washed in cold water",
+   "Meat kept frozen at minus 18 °C"
+  ],
+  "ans": "Improperly canned low-acid foods"
+ },
+ {
+  "q": "What does the balance of payments record?",
+  "a": "Transactions between residents and nonresidents over a period",
+  "o": [
+   "Cash and gold held by the government at the end of a year",
+   "Only the value of goods exported in a period",
+   "Transactions between residents and nonresidents over a period",
+   "Loans given by the central bank to commercial banks"
+  ],
+  "ans": "Transactions between residents and nonresidents over a period"
+ },
+ {
+  "q": "What is export competitiveness?",
+  "a": "Ability to sell sustainably on price, quality and reliability",
+  "o": [
+   "A low nominal wage in every industry of the country",
+   "The presence of a deep-water port near factories",
+   "Ability to sell sustainably on price, quality and reliability",
+   "A fall in the value of the currency in one year"
+  ],
+  "ans": "Ability to sell sustainably on price, quality and reliability"
+ },
+ {
+  "q": "Digital public infrastructure (DPI) includes:",
+  "a": "Digital ID, payments and data-sharing systems",
+  "o": [
+   "Digital ID, payments and data-sharing systems",
+   "Roads, bridges and railway tracks",
+   "Dams, canals and power lines",
+   "Television studios and printing presses"
+  ],
+  "ans": "Digital ID, payments and data-sharing systems"
+ },
+ {
+  "q": "Birds have hollow bones mainly to:",
+  "a": "Reduce body weight for flight",
+  "o": [
+   "Reduce body weight for flight",
+   "Store extra food for winter",
+   "Keep the body warm at night",
+   "Hold water during long flights"
+  ],
+  "ans": "Reduce body weight for flight"
+ },
+ {
+  "q": "Tea leaves are adulterated with:",
+  "a": "Used tea leaves and colouring",
+  "o": [
+   "Used tea leaves and colouring",
+   "Milk powder and sugar",
+   "Salt and baking soda",
+   "Rice flour and starch"
+  ],
+  "ans": "Used tea leaves and colouring"
+ },
+ {
+  "q": "Soap is made by saponification of fats with:",
+  "a": "An alkali such as NaOH or KOH",
+  "o": [
+   "A strong acid such as H₂SO₄",
+   "A salt such as NaCl or KCl",
+   "An alkali such as NaOH or KOH",
+   "A sugar such as glucose"
+  ],
+  "ans": "An alkali such as NaOH or KOH"
+ },
+ {
+  "q": "Bentonite clay is used in:",
+  "a": "Drilling mud and foundry work",
+  "o": [
+   "Perfumes and hair oils",
+   "Electric wires and plugs",
+   "Drilling mud and foundry work",
+   "Rings and other jewellery"
+  ],
+  "ans": "Drilling mud and foundry work"
+ },
+ {
+  "q": "\"Zero waste\" means:",
+  "a": "Aiming to send nothing to landfill or incineration",
+  "o": [
+   "Burning all waste to make electricity for homes",
+   "Sending all waste abroad for treatment",
+   "Stopping people from buying new products",
+   "Aiming to send nothing to landfill or incineration"
+  ],
+  "ans": "Aiming to send nothing to landfill or incineration"
+ },
+ {
+  "q": "RISC-V is:",
+  "a": "An open-standard processor instruction set",
+  "o": [
+   "A virus that attacks processor chips",
+   "An open-standard processor instruction set",
+   "A social network for chip engineers",
+   "A web browser for mobile phones"
+  ],
+  "ans": "An open-standard processor instruction set"
+ },
+ {
+  "q": "HCFCs have a lower ozone-depleting potential than CFCs because they:",
+  "a": "Contain hydrogen and break down largely in the lower atmosphere",
+  "o": [
+   "Contain no chlorine or any other halogen that can reach ozone",
+   "Contain hydrogen and break down largely in the lower atmosphere",
+   "Are heavier than air and stay close to the ground for ever",
+   "Absorb ultraviolet light before it can reach the ozone layer"
+  ],
+  "ans": "Contain hydrogen and break down largely in the lower atmosphere"
+ },
+ {
+  "q": "Rare earth elements are vital for:",
+  "a": "Strong permanent magnets in motors and turbines",
+  "o": [
+   "Strong permanent magnets in motors and turbines",
+   "Urea and other nitrogen fertilisers",
+   "Portland cement and ready-mix concrete",
+   "Table salt with added iodine"
+  ],
+  "ans": "Strong permanent magnets in motors and turbines"
+ },
+ {
+  "q": "Tuberculosis is caused by:",
+  "a": "Mycobacterium tuberculosis",
+  "o": [
+   "Plasmodium falciparum",
+   "Mycobacterium tuberculosis",
+   "Vibrio cholerae O1",
+   "Salmonella enterica Typhi"
+  ],
+  "ans": "Mycobacterium tuberculosis"
+ },
+ {
+  "q": "Oral rehydration solution (ORS) is used to treat:",
+  "a": "Dehydration from diarrhoea",
+  "o": [
+   "Dehydration from diarrhoea",
+   "Fractures of the bones",
+   "High fever from malaria",
+   "Anaemia from low iron"
+  ],
+  "ans": "Dehydration from diarrhoea"
+ },
+ {
+  "q": "To add a non-standard amino acid to a protein, cells must be supplied with:",
+  "a": "an engineered transfer RNA and a matching synthetase",
+  "o": [
+   "a larger number of ribosomes in the cytoplasm",
+   "more copies of the enzyme DNA polymerase",
+   "heavy water in place of ordinary water",
+   "an engineered transfer RNA and a matching synthetase"
+  ],
+  "ans": "an engineered transfer RNA and a matching synthetase"
+ },
+ {
+  "q": "Algae are attractive for biofuel production because they:",
+  "a": "can yield far more oil per unit area than land crops",
+  "o": [
+   "need neither water nor light at any stage of growth",
+   "grow only in deserts where no crop can live",
+   "contain no oil, so the fuel burns without smoke",
+   "can yield far more oil per unit area than land crops"
+  ],
+  "ans": "can yield far more oil per unit area than land crops"
+ },
+ {
+  "q": "Under the 1963 Pakistan–China boundary agreement, the area that came under Chinese administration is the:",
+  "a": "Shaksgam Valley (Trans-Karakoram Tract)",
+  "o": [
+   "Aksai Chin (eastern part of Ladakh)",
+   "Shaksgam Valley (Trans-Karakoram Tract)",
+   "Siachen Glacier (eastern Karakoram)",
+   "Wakhan Corridor (Badakhshan)"
+  ],
+  "ans": "Shaksgam Valley (Trans-Karakoram Tract)"
+ },
+ {
+  "q": "The US facility that first achieved fusion \"ignition\" in December 2022 is:",
+  "a": "National Ignition Facility",
+  "o": [
+   "Fermi National Laboratory",
+   "National Ignition Facility",
+   "Los Alamos National Laboratory",
+   "Brookhaven National Laboratory"
+  ],
+  "ans": "National Ignition Facility"
+ },
+ {
+  "q": "The caliphate of Hazrat Abu Bakr (RA) lasted about:",
+  "a": "Two years and three months",
+  "o": [
+   "Ten years and six months",
+   "Twelve years and a few days",
+   "Two years and three months",
+   "Four years and nine months"
+  ],
+  "ans": "Two years and three months"
+ },
+ {
+  "q": "SDG target 13.2 calls for:",
+  "a": "Integrating climate change measures into national policies, strategies and planning",
+  "o": [
+   "Integrating climate change measures into national policies, strategies and planning",
+   "Ending the use of all fossil fuels in every country by the year 2025",
+   "Charging one carbon tax at the same rate in all member states",
+   "Building sea walls in all coastal states and small islands"
+  ],
+  "ans": "Integrating climate change measures into national policies, strategies and planning"
+ },
+ {
+  "q": "A \"logic bomb\" is:",
+  "a": "Malicious code that activates when a specific condition or date is met",
+  "o": [
+   "A program that copies itself from one computer to another through a network",
+   "A false antivirus program that asks the user to pay for cleaning",
+   "An email that threatens an attack on a building at a given time",
+   "Malicious code that activates when a specific condition or date is met"
+  ],
+  "ans": "Malicious code that activates when a specific condition or date is met"
+ },
+ {
+  "q": "The \"von Neumann bottleneck\" refers to:",
+  "a": "The limited data transfer rate between the CPU and memory",
+  "o": [
+   "The shortage of space on a hard disk",
+   "The limited data transfer rate between the CPU and memory",
+   "The heat produced by a fast processor",
+   "The slow speed at which a user can type"
+  ],
+  "ans": "The limited data transfer rate between the CPU and memory"
+ },
+ {
+  "q": "What is fertility rate concerned with?",
+  "a": "Childbearing patterns, commonly summarised as births per woman",
+  "o": [
+   "Movement of people from villages to cities in a year",
+   "Deaths of infants before the age of one per thousand births",
+   "Average number of years that a newborn can expect to live",
+   "Childbearing patterns, commonly summarised as births per woman"
+  ],
+  "ans": "Childbearing patterns, commonly summarised as births per woman"
+ },
+ {
+  "q": "Mica is valued for its:",
+  "a": "Electrical insulation and heat resistance",
+  "o": [
+   "Strong attraction to a magnet",
+   "Bright colour and sweet smell",
+   "Electrical insulation and heat resistance",
+   "High content of copper and zinc"
+  ],
+  "ans": "Electrical insulation and heat resistance"
+ },
+ {
+  "q": "Fluorite is used mainly in:",
+  "a": "Steelmaking and to make hydrofluoric acid",
+  "o": [
+   "Making paper and cardboard from wood pulp",
+   "Steelmaking and to make hydrofluoric acid",
+   "Giving colour to cement and floor tiles",
+   "Preserving food and soft drinks in cans"
+  ],
+  "ans": "Steelmaking and to make hydrofluoric acid"
+ },
+ {
+  "q": "The global agreement on biodiversity adopted in December 2022 is the:",
+  "a": "Kunming-Montreal Global Biodiversity Framework",
+  "o": [
+   "Cartagena Protocol on Biosafety",
+   "Kunming-Montreal Global Biodiversity Framework",
+   "Aichi Biodiversity Targets for 2020",
+   "Nagoya Protocol on Access and Benefit-sharing"
+  ],
+  "ans": "Kunming-Montreal Global Biodiversity Framework"
+ },
+ {
+  "q": "Golden Rice has been genetically engineered to provide:",
+  "a": "Beta-carotene (provitamin A)",
+  "o": [
+   "Ascorbic acid (vitamin C)",
+   "Cobalamin (vitamin B12)",
+   "Calciferol (vitamin D)",
+   "Beta-carotene (provitamin A)"
+  ],
+  "ans": "Beta-carotene (provitamin A)"
+ },
+ {
+  "q": "Acid rain mainly damages:",
+  "a": "Forests, lakes and buildings",
+  "o": [
+   "Deserts and dry hills",
+   "Forests, lakes and buildings",
+   "Polar ice and glaciers",
+   "Deep ocean trenches"
+  ],
+  "ans": "Forests, lakes and buildings"
+ },
+ {
+  "q": "What is studied or practised in \"Anthropology\"?",
+  "a": "Human societies and cultures",
+  "o": [
+   "Human societies and cultures",
+   "The eyes and their diseases",
+   "The making of maps",
+   "Fish and other sea life"
+  ],
+  "ans": "Human societies and cultures"
+ },
+ {
+  "q": "Al-Masudi, called the \"Herodotus of the Arabs\", wrote:",
+  "a": "Muruj al-Dhahab (Meadows of Gold)",
+  "o": [
+   "Kitab al-Ibar (Book of Lessons)",
+   "Kitab al-Hind (Book of India)",
+   "Muruj al-Dhahab (Meadows of Gold)",
+   "Rihla (The Travels)"
+  ],
+  "ans": "Muruj al-Dhahab (Meadows of Gold)"
+ },
+ {
+  "q": "Habib Bank Limited was privatised in 2004 to the:",
+  "a": "Aga Khan Fund for Economic Development",
+  "o": [
+   "Abu Dhabi Group of the United Arab Emirates",
+   "Bestway Group of the United Kingdom",
+   "Aga Khan Fund for Economic Development",
+   "Nishat Group and its partner companies"
+  ],
+  "ans": "Aga Khan Fund for Economic Development"
+ },
+ {
+  "q": "Which item is normally non-tax revenue?",
+  "a": "A dividend received from a state enterprise",
+  "o": [
+   "Sales tax collected on imported goods",
+   "A dividend received from a state enterprise",
+   "Customs duty on a shipment of cars",
+   "Income tax deducted from a salary"
+  ],
+  "ans": "A dividend received from a state enterprise"
+ },
+ {
+  "q": "Acrylamide, a probable human carcinogen, forms mainly when:",
+  "a": "Starchy foods are fried or baked at high temperatures",
+  "o": [
+   "Starchy foods are fried or baked at high temperatures",
+   "Vegetables are washed in chlorinated water",
+   "Milk is pasteurised at 72 °C for 15 seconds",
+   "Fruit is frozen soon after the harvest"
+  ],
+  "ans": "Starchy foods are fried or baked at high temperatures"
+ },
+ {
+  "q": "Undernourishment (prevalence of undernourishment) measures:",
+  "a": "The share of people whose food intake is too low in energy",
+  "o": [
+   "The share of children who do not receive vitamin drops",
+   "The rise in food prices in city markets in a year",
+   "The number of adults whose body weight is too high",
+   "The share of people whose food intake is too low in energy"
+  ],
+  "ans": "The share of people whose food intake is too low in energy"
+ },
+ {
+  "q": "A SIEM system:",
+  "a": "Collects and analyses security logs from across an organisation",
+  "o": [
+   "Collects and analyses security logs from across an organisation",
+   "Keeps the attendance and pay records of all employees",
+   "Builds and hosts websites for small businesses",
+   "Encrypts every email that leaves the organisation"
+  ],
+  "ans": "Collects and analyses security logs from across an organisation"
+ },
+ {
+  "q": "Malaria is classically confirmed by examining a:",
+  "a": "Blood smear under a microscope",
+  "o": [
+   "Urine sample in a test tube",
+   "Chest X-ray by a radiologist",
+   "Heart tracing (ECG) at rest",
+   "Blood smear under a microscope"
+  ],
+  "ans": "Blood smear under a microscope"
+ },
+ {
+  "q": "Ayubia National Park lies in the:",
+  "a": "Galyat region of Khyber Pakhtunkhwa",
+  "o": [
+   "Kaghan valley of Khyber Pakhtunkhwa",
+   "Galyat region of Khyber Pakhtunkhwa",
+   "Neelum valley of Azad Kashmir",
+   "Hunza valley of Gilgit-Baltistan"
+  ],
+  "ans": "Galyat region of Khyber Pakhtunkhwa"
+ },
+ {
+  "q": "Colossal's \"woolly mouse\" (2025) was engineered to show:",
+  "a": "Long, woolly mammoth-like hair",
+  "o": [
+   "Long, woolly mammoth-like hair",
+   "Skin that glows in the dark",
+   "Gills for life under water",
+   "Tusks like those of a mammoth"
+  ],
+  "ans": "Long, woolly mammoth-like hair"
+ },
+ {
+  "q": "SDG indicator 11.6.2 measures the annual mean level in cities of:",
+  "a": "Fine particulate matter (e.g. PM2.5 and PM10)",
+  "o": [
+   "Carbon dioxide and methane (CO₂ and CH₄)",
+   "Fine particulate matter (e.g. PM2.5 and PM10)",
+   "Road traffic noise (in decibels)",
+   "Annual rainfall and humidity levels"
+  ],
+  "ans": "Fine particulate matter (e.g. PM2.5 and PM10)"
+ },
+ {
+  "q": "Economic water scarcity occurs when:",
+  "a": "Water exists but investment or capacity to use it is lacking",
+  "o": [
+   "Rivers and lakes of a region dry up completely in a drought",
+   "The population falls faster than the demand for water",
+   "Water exists but investment or capacity to use it is lacking",
+   "Glaciers melt and all the water flows into the sea"
+  ],
+  "ans": "Water exists but investment or capacity to use it is lacking"
+ },
+ {
+  "q": "The iodine status of a population is best assessed by measuring:",
+  "a": "Median urinary iodine concentration",
+  "o": [
+   "Median urinary iodine concentration",
+   "Haemoglobin level in the blood",
+   "Serum ferritin concentration",
+   "Serum calcium and phosphate"
+  ],
+  "ans": "Median urinary iodine concentration"
+ },
+ {
+  "q": "The 2016 World Food Prize was awarded to four scientists for their work on:",
+  "a": "Biofortification, including orange-fleshed sweet potato",
+  "o": [
+   "Golden rice, a genetically engineered source of beta-carotene",
+   "Hybrid rice, developed for higher yield in China",
+   "Drought-tolerant maize for the farms of East Africa",
+   "Biofortification, including orange-fleshed sweet potato"
+  ],
+  "ans": "Biofortification, including orange-fleshed sweet potato"
+ },
+ {
+  "q": "What is unpaid care work?",
+  "a": "Unpaid work supporting household members and dependants",
+  "o": [
+   "Overtime in a factory for which the wage is paid late",
+   "Purchase of goods and services by government offices",
+   "Unpaid work supporting household members and dependants",
+   "Voluntary donations made by exporters to charities"
+  ],
+  "ans": "Unpaid work supporting household members and dependants"
+ },
+ {
+  "q": "What is the J-curve effect?",
+  "a": "The trade balance may initially worsen after depreciation before quantities adjust",
+  "o": [
+   "The fiscal deficit falls to zero soon after the exchange rate is allowed to float",
+   "Export volumes rise first and the exchange rate falls several years later",
+   "The trade balance may initially worsen after depreciation before quantities adjust",
+   "Foreign debt becomes smaller in rupees as soon as the currency loses value"
+  ],
+  "ans": "The trade balance may initially worsen after depreciation before quantities adjust"
+ },
+ {
+  "q": "Which comparison best evaluates stabilisation policy?",
+  "a": "Inflation and external stability alongside output, jobs and distribution",
+  "o": [
+   "The policy rate compared with that of the neighbouring countries",
+   "Inflation and external stability alongside output, jobs and distribution",
+   "The number of bank branches opened in cities and villages",
+   "The length of the budget speech and the size of the cabinet"
+  ],
+  "ans": "Inflation and external stability alongside output, jobs and distribution"
+ },
+ {
+  "q": "What is geo-economics?",
+  "a": "Use and significance of economic instruments in strategic relations",
+  "o": [
+   "Study of soils, rocks and minerals for use in agriculture",
+   "Collection of population figures for large cities and towns",
+   "Use and significance of economic instruments in strategic relations",
+   "Keeping of accounts by the central bank of a country"
+  ],
+  "ans": "Use and significance of economic instruments in strategic relations"
+ },
+ {
+  "q": "NASA's FIRMS system is widely used to track:",
+  "a": "Active fires and hotspots, including crop-residue burning",
+  "o": [
+   "Changes in the level of ground water under cities",
+   "Speed and direction of ocean currents in winter",
+   "Earthquakes and tremors along plate boundaries",
+   "Active fires and hotspots, including crop-residue burning"
+  ],
+  "ans": "Active fires and hotspots, including crop-residue burning"
+ },
+ {
+  "q": "\"The Military Balance\", an annual assessment of the world's armed forces, is published by the:",
+  "a": "International Institute for Strategic Studies (IISS)",
+  "o": [
+   "Stockholm International Peace Research Institute",
+   "International Institute for Strategic Studies (IISS)",
+   "Carnegie Endowment for International Peace",
+   "Center for Strategic and International Studies"
+  ],
+  "ans": "International Institute for Strategic Studies (IISS)"
+ },
+ {
+  "q": "In MS Word, Excel and PowerPoint, Alt+F11 opens the:",
+  "a": "Visual Basic for Applications (VBA) editor",
+  "o": [
+   "Spelling and grammar checking pane",
+   "Visual Basic for Applications (VBA) editor",
+   "Page setup and margins dialog box",
+   "Full-screen slide show or reading view"
+  ],
+  "ans": "Visual Basic for Applications (VBA) editor"
+ },
+ {
+  "q": "The Haugh unit, used in egg quality testing, is based on:",
+  "a": "Height of the thick albumen and egg weight",
+  "o": [
+   "Colour of the yolk on a fixed scale",
+   "Length and width of the whole egg",
+   "Height of the thick albumen and egg weight",
+   "Thickness and colour of the shell"
+  ],
+  "ans": "Height of the thick albumen and egg weight"
+ },
+ {
+  "q": "A mineral is defined as a naturally occurring, inorganic solid with a definite:",
+  "a": "Chemical composition and crystal structure",
+  "o": [
+   "Price and place in world markets",
+   "Colour and smell in sunlight",
+   "Chemical composition and crystal structure",
+   "Age and depth below the surface"
+  ],
+  "ans": "Chemical composition and crystal structure"
+ },
+ {
+  "q": "The first complete, gap-free human genome sequence was published in 2022 by the:",
+  "a": "Telomere-to-Telomere (T2T) Consortium",
+  "o": [
+   "Telomere-to-Telomere (T2T) Consortium",
+   "International HapMap Project (Phase III)",
+   "ENCODE Project Consortium (Encyclopedia)",
+   "Celera Genomics Corporation (Rockville)"
+  ],
+  "ans": "Telomere-to-Telomere (T2T) Consortium"
+ },
+ {
+  "q": "The State Bank’s Annual Report on the State of Pakistan’s Economy for FY26 (released 16 November 2026) carried a special chapter on:",
+  "a": "Structural challenges to job creation",
+  "o": [
+   "Growth of digital banking in Pakistan",
+   "Conversion to Islamic banking by 2027",
+   "Structural challenges to job creation",
+   "Climate finance and green bonds"
+  ],
+  "ans": "Structural challenges to job creation"
+ },
+ {
+  "q": "Gasification of waste mainly produces:",
+  "a": "Syngas (carbon monoxide and hydrogen)",
+  "o": [
+   "Compost (humus and mineral salts)",
+   "Chlorine gas and hydrochloric acid",
+   "Syngas (carbon monoxide and hydrogen)",
+   "Pure oxygen and nitrogen gas"
+  ],
+  "ans": "Syngas (carbon monoxide and hydrogen)"
+ },
+ {
+  "q": "Ultra-processed foods are linked to higher risk of:",
+  "a": "Obesity and non-communicable diseases",
+  "o": [
+   "Night blindness and dry eyes",
+   "Scurvy and bleeding gums",
+   "Goitre and iodine deficiency",
+   "Obesity and non-communicable diseases"
+  ],
+  "ans": "Obesity and non-communicable diseases"
+ },
+ {
+  "q": "What does stunting indicate?",
+  "a": "Low height for age linked to chronic undernutrition and related conditions",
+  "o": [
+   "Low weight for height caused by a sudden loss of food",
+   "High weight for age linked to a diet rich in fat and sugar",
+   "A short fever in childhood that slows growth for a few weeks",
+   "Low height for age linked to chronic undernutrition and related conditions"
+  ],
+  "ans": "Low height for age linked to chronic undernutrition and related conditions"
+ },
+ {
+  "q": "Coal gasification turns coal into:",
+  "a": "Syngas (carbon monoxide and hydrogen)",
+  "o": [
+   "Graphite and industrial diamonds",
+   "Coke and coal tar for steel",
+   "Petrol and diesel in one step",
+   "Syngas (carbon monoxide and hydrogen)"
+  ],
+  "ans": "Syngas (carbon monoxide and hydrogen)"
+ },
+ {
+  "q": "The world's largest recorded listeriosis outbreak (2017-18) in South Africa was traced to:",
+  "a": "Polony, a processed meat product",
+  "o": [
+   "Maize meal, a staple food",
+   "Ice cream made in a factory",
+   "Polony, a processed meat product",
+   "Bottled water sold in shops"
+  ],
+  "ans": "Polony, a processed meat product"
+ },
+ {
+  "q": "The 2008 melamine scandal in China mainly involved:",
+  "a": "Infant formula and milk products",
+  "o": [
+   "Green tea and herbal drinks",
+   "Infant formula and milk products",
+   "Rice and noodles for export",
+   "Bottled water and fruit juice"
+  ],
+  "ans": "Infant formula and milk products"
+ },
+ {
+  "q": "The Excel function IFERROR is used to:",
+  "a": "Return a specified value if a formula gives an error, otherwise return the formula's result",
+  "o": [
+   "Count how many errors a range has and show the total in the status bar below",
+   "Delete every cell that contains an error and move the other cells up",
+   "Show cells that contain errors in red so that the user can correct them by hand",
+   "Return a specified value if a formula gives an error, otherwise return the formula's result"
+  ],
+  "ans": "Return a specified value if a formula gives an error, otherwise return the formula's result"
+ },
+ {
+  "q": "Changa Manga is a large man-made:",
+  "a": "Irrigated forest plantation",
+  "o": [
+   "Freshwater lake for fish",
+   "Desert park for blackbuck",
+   "Irrigated forest plantation",
+   "Wetland for migratory birds"
+  ],
+  "ans": "Irrigated forest plantation"
+ },
+ {
+  "q": "HACCP was first developed in the 1960s for:",
+  "a": "NASA's space food programme",
+  "o": [
+   "NASA's space food programme",
+   "The US Army's field kitchens",
+   "Airline meals on long flights",
+   "Hospital kitchens in Europe"
+  ],
+  "ans": "NASA's space food programme"
+ },
+ {
+  "q": "Which agreement or conference is linked with this purpose: Women’s rights and gender equality?",
+  "a": "The Beijing Declaration and Platform for Action (1995)",
+  "o": [
+   "The Helsinki Final Act on Security in Europe (1975)",
+   "The Montreal Protocol on the Ozone Layer (1987)",
+   "The Beijing Declaration and Platform for Action (1995)",
+   "The Ottawa Treaty on Anti-personnel Mines (1997)"
+  ],
+  "ans": "The Beijing Declaration and Platform for Action (1995)"
+ },
+ {
+  "q": "The agency that replaced the FIA Cyber Crime Wing in Pakistan in 2024 is the:",
+  "a": "National Cyber Crime Investigation Agency (NCCIA)",
+  "o": [
+   "National Telecom and Information Security Board",
+   "Pakistan Telecommunication Authority's Cyber Unit",
+   "National Database Authority's Cyber Cell",
+   "National Cyber Crime Investigation Agency (NCCIA)"
+  ],
+  "ans": "National Cyber Crime Investigation Agency (NCCIA)"
+ },
+ {
+  "q": "A nutrition surveillance system is used to:",
+  "a": "Monitor a population's nutrition status over time",
+  "o": [
+   "Fix the prices of basic foods in city markets",
+   "Inspect the kitchens of hotels and restaurants",
+   "Monitor a population's nutrition status over time",
+   "Control the import of packed and frozen food"
+  ],
+  "ans": "Monitor a population's nutrition status over time"
+ },
+ {
+  "q": "What is trade finance?",
+  "a": "Financial support for transactions in goods and services across borders",
+  "o": [
+   "Money that a province gives to its districts for schools and roads",
+   "Pensions paid by the state to workers who have retired",
+   "A grant given to a statistics office to hold a census",
+   "Financial support for transactions in goods and services across borders"
+  ],
+  "ans": "Financial support for transactions in goods and services across borders"
+ },
+ {
+  "q": "A \"chiplet\" design means:",
+  "a": "Building a processor from several smaller dies in one package",
+  "o": [
+   "Making a very small laptop with no separate graphics card",
+   "Printing a security chip on a bank card or passport",
+   "Building a processor from several smaller dies in one package",
+   "Putting two SIM cards on one chip inside a phone"
+  ],
+  "ans": "Building a processor from several smaller dies in one package"
+ },
+ {
+  "q": "The safest place during an earthquake indoors is:",
+  "a": "Under a sturdy table, away from windows",
+  "o": [
+   "On a balcony, away from the walls",
+   "Inside a lift, holding the rail",
+   "Near a glass door, ready to run",
+   "Under a sturdy table, away from windows"
+  ],
+  "ans": "Under a sturdy table, away from windows"
+ },
+ {
+  "q": "In synthetic biology a \"living medicine\" usually means:",
+  "a": "an engineered microbe or cell that is itself the therapy",
+  "o": [
+   "a vaccine that is grown in fertilised hen's eggs",
+   "an engineered microbe or cell that is itself the therapy",
+   "a herbal extract used in traditional medicine",
+   "a vitamin supplement taken with food every day"
+  ],
+  "ans": "an engineered microbe or cell that is itself the therapy"
+ },
+ {
+  "q": "SDG target 13.3 focuses on improving:",
+  "a": "Education, awareness and capacity on climate change",
+  "o": [
+   "Military readiness and defence spending",
+   "Trade rules and access to world markets",
+   "Space research and satellite launches",
+   "Education, awareness and capacity on climate change"
+  ],
+  "ans": "Education, awareness and capacity on climate change"
+ },
+ {
+  "q": "A radiosonde is a:",
+  "a": "Balloon-borne instrument package measuring upper-air conditions",
+  "o": [
+   "Radar on the ground that shows rain clouds",
+   "Rain gauge that records the amount by itself",
+   "Balloon-borne instrument package measuring upper-air conditions",
+   "Portable instrument that records small earthquakes"
+  ],
+  "ans": "Balloon-borne instrument package measuring upper-air conditions"
+ },
+ {
+  "q": "Article 22 of the EU's General Data Protection Regulation (GDPR) gives individuals rights concerning:",
+  "a": "Decisions based solely on automated processing",
+  "o": [
+   "Decisions based solely on automated processing",
+   "Copyright in works of art made by machines",
+   "Export of advanced chips to other countries",
+   "Advertising cookies placed by websites"
+  ],
+  "ans": "Decisions based solely on automated processing"
+ },
+ {
+  "q": "Which international observance falls on 3 December?",
+  "a": "International Day of Persons with Disabilities",
+  "o": [
+   "International Day for the Elimination of Violence against Women",
+   "International Day for the Abolition of Slavery",
+   "International Day of Older Persons",
+   "International Day of Persons with Disabilities"
+  ],
+  "ans": "International Day of Persons with Disabilities"
+ },
+ {
+  "q": "Kaziranga National Park in Assam is famous for the:",
+  "a": "Greater one-horned rhinoceros",
+  "o": [
+   "Indian wild ass (khur)",
+   "Asiatic lion of the Gir type",
+   "Himalayan snow leopard",
+   "Greater one-horned rhinoceros"
+  ],
+  "ans": "Greater one-horned rhinoceros"
+ },
+ {
+  "q": "The Miller–Urey experiment (1953) produced:",
+  "a": "Amino acids from simple gases",
+  "o": [
+   "Living cells from amino acids",
+   "DNA from a mixture of sugars",
+   "Amino acids from simple gases",
+   "Proteins from ribosomes"
+  ],
+  "ans": "Amino acids from simple gases"
+ },
+ {
+  "q": "Converting coal into gas underground is called:",
+  "a": "Underground coal gasification",
+  "o": [
+   "Coal seam fracking",
+   "Underground coal gasification",
+   "Direct coal liquefaction",
+   "Open-pit pyrolysis of coal"
+  ],
+  "ans": "Underground coal gasification"
+ },
+ {
+  "q": "Trans fats in foods such as banaspati are formed by:",
+  "a": "Partial hydrogenation of oils",
+  "o": [
+   "Partial hydrogenation of oils",
+   "Slow fermentation of oils",
+   "Cold pressing of oil seeds",
+   "Freezing and thawing of oils"
+  ],
+  "ans": "Partial hydrogenation of oils"
+ },
+ {
+  "q": "The international body that sets food standards used in WTO disputes is the:",
+  "a": "Codex Alimentarius Commission",
+  "o": [
+   "World Health Assembly of the WHO",
+   "Council of the FAO in Rome",
+   "International Dairy Federation",
+   "Codex Alimentarius Commission"
+  ],
+  "ans": "Codex Alimentarius Commission"
+ },
+ {
+  "q": "Which sport or competition is associated with the Quaid-e-Azam Trophy?",
+  "a": "Pakistani first-class cricket",
+  "o": [
+   "Pakistani women's hockey",
+   "Pakistani amateur boxing",
+   "Pakistani club football",
+   "Pakistani first-class cricket"
+  ],
+  "ans": "Pakistani first-class cricket"
+ },
+ {
+  "q": "What is underemployment?",
+  "a": "Work that uses less labour time or capacity than available",
+  "o": [
+   "Complete absence of work in spite of looking for it",
+   "Work that uses less labour time or capacity than available",
+   "Work done in a factory under a written contract",
+   "Time spent at school without any payment"
+  ],
+  "ans": "Work that uses less labour time or capacity than available"
+ },
+ {
+  "q": "Carbon monoxide at monitoring stations is commonly measured by:",
+  "a": "Non-dispersive infrared (NDIR) absorption",
+  "o": [
+   "Gravimetry on a weighed filter paper",
+   "Ultraviolet fluorescence (UVF) analysis",
+   "Non-dispersive infrared (NDIR) absorption",
+   "Chemiluminescence with ozone (CLD)"
+  ],
+  "ans": "Non-dispersive infrared (NDIR) absorption"
+ },
+ {
+  "q": "Nutrition-specific interventions include:",
+  "a": "Micronutrient supplements and breastfeeding promotion",
+  "o": [
+   "Higher subsidies on fertiliser and seed",
+   "Micronutrient supplements and breastfeeding promotion",
+   "New rural roads and better transport",
+   "Bank loans and insurance for farmers"
+  ],
+  "ans": "Micronutrient supplements and breastfeeding promotion"
+ },
+ {
+  "q": "PulseNet, run by the US CDC, is a network that:",
+  "a": "Uses DNA fingerprinting of bacteria to detect foodborne outbreaks",
+  "o": [
+   "Visits restaurants each week to check whether the kitchens are clean",
+   "Fixes the largest amount of pesticide that is allowed on fruit",
+   "Gives certificates to companies that export meat and poultry",
+   "Uses DNA fingerprinting of bacteria to detect foodborne outbreaks"
+  ],
+  "ans": "Uses DNA fingerprinting of bacteria to detect foodborne outbreaks"
+ },
+ {
+  "q": "Barbara McClintock won the 1983 Nobel Prize for discovering:",
+  "a": "Transposable elements (\"jumping genes\") in maize",
+  "o": [
+   "Transposable elements (\"jumping genes\") in maize",
+   "The double helix structure of DNA in living cells",
+   "The inactive X chromosome (Barr body) in cats",
+   "The role of ribosomes in building proteins"
+  ],
+  "ans": "Transposable elements (\"jumping genes\") in maize"
+ },
+ {
+  "q": "The Panama Papers (2016) and Pandora Papers (2021) investigations were coordinated by the:",
+  "a": "International Consortium of Investigative Journalists (ICIJ)",
+  "o": [
+   "Organized Crime and Corruption Reporting Project (OCCRP)",
+   "Reporters Without Borders, based in Paris (RSF)",
+   "WikiLeaks and the newspapers that worked with it",
+   "International Consortium of Investigative Journalists (ICIJ)"
+  ],
+  "ans": "International Consortium of Investigative Journalists (ICIJ)"
+ },
+ {
+  "q": "A polarimeter measures the:",
+  "a": "Rotation of plane-polarised light by a substance",
+  "o": [
+   "Strength of the magnetic field around a wire",
+   "Rotation of plane-polarised light by a substance",
+   "Intensity of light from a distant lamp",
+   "Voltage of a cell in an open circuit"
+  ],
+  "ans": "Rotation of plane-polarised light by a substance"
+ },
+ {
+  "q": "What is a stock-flow adjustment in debt analysis?",
+  "a": "A change in debt not explained by the measured deficit alone",
+  "o": [
+   "A rise in debt that equals the budget deficit of the year",
+   "A change in debt not explained by the measured deficit alone",
+   "A fall in exports after the exchange rate has changed",
+   "A new estimate of population that changes debt per head"
+  ],
+  "ans": "A change in debt not explained by the measured deficit alone"
+ },
+ {
+  "q": "The Excel error #NAME? means:",
+  "a": "Excel does not recognise a function or name",
+  "o": [
+   "A number is divided by zero",
+   "A formula refers to its own cell",
+   "Excel does not recognise a function or name",
+   "A referenced cell has been deleted"
+  ],
+  "ans": "Excel does not recognise a function or name"
+ },
+ {
+  "q": "Physical activity guidance from WHO recommends adults do at least:",
+  "a": "150–300 minutes of moderate activity a week",
+  "o": [
+   "10–20 minutes of moderate activity a week",
+   "30–60 minutes of moderate activity a week",
+   "600–900 minutes of moderate activity a week",
+   "150–300 minutes of moderate activity a week"
+  ],
+  "ans": "150–300 minutes of moderate activity a week"
+ },
+ {
+  "q": "Xenon gas is used in:",
+  "a": "Photographic flash lamps and HID headlights",
+  "o": [
+   "Domestic refrigerators and freezers",
+   "Fire extinguishers for kitchens only",
+   "Fertilisers and insecticide sprays",
+   "Photographic flash lamps and HID headlights"
+  ],
+  "ans": "Photographic flash lamps and HID headlights"
+ },
+ {
+  "q": "Alpha-beta pruning speeds up game-playing programs by:",
+  "a": "Skipping branches of the minimax search tree that cannot affect the result",
+  "o": [
+   "Adding more layers to a neural network so that it can look further ahead",
+   "Skipping branches of the minimax search tree that cannot affect the result",
+   "Labelling the positions of earlier games by hand before the program is trained",
+   "Playing random moves from each position and counting the wins"
+  ],
+  "ans": "Skipping branches of the minimax search tree that cannot affect the result"
+ },
+ {
+  "q": "What is addressed in SAARC Charter Article X?",
+  "a": "General provisions including unanimity and exclusion of bilateral disputes",
+  "o": [
+   "Objectives of the Association and its principles of cooperation",
+   "Composition and duties of the Standing Committee of secretaries",
+   "General provisions including unanimity and exclusion of bilateral disputes",
+   "Financial arrangements and the contributions of members"
+  ],
+  "ans": "General provisions including unanimity and exclusion of bilateral disputes"
+ },
+ {
+  "q": "Manchar Lake has been badly polluted by saline effluent from the:",
+  "a": "Right Bank Outfall Drain (RBOD)",
+  "o": [
+   "Right Bank Outfall Drain (RBOD)",
+   "Left Bank Outfall Drain (LBOD)",
+   "Guddu Barrage canals (Kashmore)",
+   "Chashma Right Bank Canal (CRBC)"
+  ],
+  "ans": "Right Bank Outfall Drain (RBOD)"
+ },
+ {
+  "q": "The difference between privacy and security is that:",
+  "a": "Privacy concerns proper use of personal data; security protects data from threats",
+  "o": [
+   "Privacy is about locking buildings; security is about locking computer files",
+   "Privacy concerns proper use of personal data; security protects data from threats",
+   "Privacy applies only to companies; security applies only to government",
+   "Privacy and security are two names for the same set of rules"
+  ],
+  "ans": "Privacy concerns proper use of personal data; security protects data from threats"
+ },
+ {
+  "q": "CFCs were widely used in:",
+  "a": "Refrigerators, air conditioners and aerosol sprays",
+  "o": [
+   "Cement kilns, brick kilns and lime works",
+   "Steel furnaces, rolling mills and foundries",
+   "Urea, phosphate and potash fertilisers",
+   "Refrigerators, air conditioners and aerosol sprays"
+  ],
+  "ans": "Refrigerators, air conditioners and aerosol sprays"
+ },
+ {
+  "q": "Incomplete dominance is seen in:",
+  "a": "Four o'clock (Mirabilis) flower colour",
+  "o": [
+   "Inheritance of ABO blood groups",
+   "Shape of seeds in garden peas",
+   "Four o'clock (Mirabilis) flower colour",
+   "Haemophilia in human families"
+  ],
+  "ans": "Four o'clock (Mirabilis) flower colour"
+ },
+ {
+  "q": "The Cartagena Protocol is an international agreement dealing with:",
+  "a": "the safe handling and transfer of genetically modified organisms",
+  "o": [
+   "the control of trade in endangered wild animals and plants",
+   "the phase-out of gases that destroy the ozone layer",
+   "the payment of climate finance to developing countries",
+   "the safe handling and transfer of genetically modified organisms"
+  ],
+  "ans": "the safe handling and transfer of genetically modified organisms"
+ },
+ {
+  "q": "What is a Provincial Finance Commission meant to address?",
+  "a": "Distribution of resources within a province to local governments",
+  "o": [
+   "Distribution of federal taxes among the four provinces",
+   "Setting of the policy rate for the whole country",
+   "Collection of customs duty at the sea ports",
+   "Distribution of resources within a province to local governments"
+  ],
+  "ans": "Distribution of resources within a province to local governments"
+ },
+ {
+  "q": "In the energy transition, \"stranded assets\" usually refers to:",
+  "a": "Fossil fuel reserves or plants that lose their value before the end of their expected life",
+  "o": [
+   "Solar panels and wind turbines kept unsold in warehouses because of low demand",
+   "Oil tankers that wait outside ports until the price of oil rises",
+   "Ships left at sea by owners who cannot pay the crew or the port charges",
+   "Fossil fuel reserves or plants that lose their value before the end of their expected life"
+  ],
+  "ans": "Fossil fuel reserves or plants that lose their value before the end of their expected life"
+ },
+ {
+  "q": "The ATP synthase particles on the cristae of mitochondria are called:",
+  "a": "Oxysomes (F0-F1 particles)",
+  "o": [
+   "Thylakoids (grana discs)",
+   "Quantasomes (on grana)",
+   "Ribosomes (70S particles)",
+   "Oxysomes (F0-F1 particles)"
+  ],
+  "ans": "Oxysomes (F0-F1 particles)"
  }
 ]
