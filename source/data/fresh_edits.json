@@ -19779,5 +19779,3107 @@
   "q": "Which programme is the main national cash support programme discussed in the book?",
   "a": "Benazir Income Support Programme",
   "nq": "Which programme is Pakistan's main national cash support programme for poor families?"
+ },
+ {
+  "q": "An ionic bond forms most readily between:",
+  "a": "A metal of low ionization energy and a non-metal of high electron affinity",
+  "o": [
+   "Two non-metals of nearly equal electronegativity and small atomic size",
+   "Two metals that both have low ionization energy and large atomic radius",
+   "A noble gas of high ionization energy and a metal of low melting point",
+   "A metal of low ionization energy and a non-metal of high electron affinity"
+  ],
+  "ans": "A metal of low ionization energy and a non-metal of high electron affinity"
+ },
+ {
+  "q": "The main mechanism of separation in paper chromatography is:",
+  "a": "Partition between water on the cellulose and the mobile solvent",
+  "o": [
+   "Partition between water on the cellulose and the mobile solvent",
+   "Exchange of ions between the paper and the dissolved solute",
+   "Adsorption of the solute on dry cellulose without any water",
+   "Exclusion of large molecules from pores in the paper sheet"
+  ],
+  "ans": "Partition between water on the cellulose and the mobile solvent"
+ },
+ {
+  "q": "The catalyst in the Haber–Bosch synthesis of ammonia is:",
+  "a": "Iron (with K₂O and Al₂O₃ promoters)",
+  "o": [
+   "Iron (with K₂O and Al₂O₃ promoters)",
+   "Vanadium(V) oxide (with K₂SO₄ on silica)",
+   "Platinum–rhodium gauze (heated to 900 °C)",
+   "Finely divided nickel (on alumina support)"
+  ],
+  "ans": "Iron (with K₂O and Al₂O₃ promoters)"
+ },
+ {
+  "q": "Pasteur first separated enantiomers in 1848 by:",
+  "a": "Hand separation of mirror-image crystals of sodium ammonium tartrate",
+  "o": [
+   "Fractional distillation of the esters of racemic tartaric acid",
+   "Hand separation of mirror-image crystals of sodium ammonium tartrate",
+   "Fermentation of one enantiomer by a mould grown in solution",
+   "Passing a solution of the salt through a column of powdered sugar"
+  ],
+  "ans": "Hand separation of mirror-image crystals of sodium ammonium tartrate"
+ },
+ {
+  "q": "Guanidine is a very strong organic base because its conjugate acid:",
+  "a": "Is stabilized by three equivalent resonance structures",
+  "o": [
+   "Is stabilized by three equivalent resonance structures",
+   "Loses a proton to form a neutral aromatic ring",
+   "Is insoluble and so removed from the solution",
+   "Has three positive charges spread over nitrogen"
+  ],
+  "ans": "Is stabilized by three equivalent resonance structures"
+ },
+ {
+  "q": "Hyperconjugation involves delocalization of:",
+  "a": "σ electrons of C–H bonds adjacent to a π system or empty p orbital",
+  "o": [
+   "π electrons of a double bond into the ring current of an aromatic system",
+   "Lone pair electrons of a heteroatom into the σ* orbital of a distant bond",
+   "σ electrons of C–H bonds adjacent to a π system or empty p orbital",
+   "Core 1s electrons of carbon into the empty d orbitals of a metal ion"
+  ],
+  "ans": "σ electrons of C–H bonds adjacent to a π system or empty p orbital"
+ },
+ {
+  "q": "The main environmental problem of molasses distilleries is:",
+  "a": "Spent wash with very high BOD and COD",
+  "o": [
+   "Dust from the drying of the cane fibre",
+   "Mercury released from the distillation",
+   "Sulphur dioxide from the yeast tanks",
+   "Spent wash with very high BOD and COD"
+  ],
+  "ans": "Spent wash with very high BOD and COD"
+ },
+ {
+  "q": "TMS is used as the NMR reference because it:",
+  "a": "Gives one sharp, highly shielded signal from 12 equivalent protons",
+  "o": [
+   "Gives one sharp, highly shielded signal from 12 equivalent protons",
+   "Gives a wide multiplet at low field that is easy to recognise",
+   "Is a strong acid that exchanges its protons with the sample",
+   "Absorbs at the same position as most aromatic protons do"
+  ],
+  "ans": "Gives one sharp, highly shielded signal from 12 equivalent protons"
+ },
+ {
+  "q": "A racemic acid is commonly resolved by:",
+  "a": "Reaction with an optically active base to form diastereomeric salts",
+  "o": [
+   "Fractional distillation of the free acid under reduced pressure",
+   "Reaction with an achiral alcohol to form a pair of equal esters",
+   "Reaction with an optically active base to form diastereomeric salts",
+   "Repeated crystallization of its sodium salt from pure hot water"
+  ],
+  "ans": "Reaction with an optically active base to form diastereomeric salts"
+ },
+ {
+  "q": "Bromination of alkanes is more selective than chlorination because:",
+  "a": "The H-abstraction step by Br· is endothermic, with a late, radical-like transition state",
+  "o": [
+   "The H-abstraction step by Br· is endothermic, with a late, radical-like transition state",
+   "The H-abstraction step by Br· is strongly exothermic, with an early, reactant-like transition state",
+   "Bromine adds to the alkane first and then loses HBr in a fast ionic step",
+   "The bromine radical is smaller than the chlorine radical and reaches every hydrogen equally"
+  ],
+  "ans": "The H-abstraction step by Br· is endothermic, with a late, radical-like transition state"
+ },
+ {
+  "q": "Oils are liquid at room temperature mainly because their fatty acid chains:",
+  "a": "Contain cis double bonds that keep the chains apart",
+  "o": [
+   "Contain cis double bonds that keep the chains apart",
+   "Contain trans double bonds that pack closely together",
+   "Are fully saturated and carry no double bonds at all",
+   "Carry ionic end groups that repel each other strongly"
+  ],
+  "ans": "Contain cis double bonds that keep the chains apart"
+ },
+ {
+  "q": "PhCH=CHCN is nitrated mainly at the meta position because the side chain:",
+  "a": "Withdraws electrons by resonance through the conjugated C=C",
+  "o": [
+   "Donates electrons by resonance from a lone pair on the nitrogen",
+   "Withdraws electrons by resonance through the conjugated C=C",
+   "Donates electrons by hyperconjugation from its C–H bonds",
+   "Blocks the ortho and para positions by its large size alone"
+  ],
+  "ans": "Withdraws electrons by resonance through the conjugated C=C"
+ },
+ {
+  "q": "Phospholipids form bilayers in water because they are:",
+  "a": "Amphipathic, with a polar head and non-polar tails",
+  "o": [
+   "Amphipathic, with a polar head and non-polar tails",
+   "Fully ionic, with a charge at both of their ends",
+   "Fully non-polar, with four fused carbon rings",
+   "Hydrophilic, with many hydroxyl groups on each chain"
+  ],
+  "ans": "Amphipathic, with a polar head and non-polar tails"
+ },
+ {
+  "q": "In glass manufacture, soda ash acts as a:",
+  "a": "Flux that lowers the melting temperature",
+  "o": [
+   "Flux that lowers the melting temperature",
+   "Stabilizer that makes the glass insoluble",
+   "Refining agent that removes gas bubbles",
+   "Colouring agent that gives a green tint"
+  ],
+  "ans": "Flux that lowers the melting temperature"
+ },
+ {
+  "q": "In a competition experiment, relative rates are found by:",
+  "a": "Two substrates react with a limited amount of one reagent in one flask, then the product ratio is measured",
+  "o": [
+   "Each substrate reacts with an excess of the reagent in a separate flask, then the boiling points are compared",
+   "One substrate reacts at several temperatures in turn, then the activation energy is plotted against time",
+   "Two substrates react with a limited amount of one reagent in one flask, then the product ratio is measured",
+   "Both substrates are heated without a reagent in one flask, then the loss of mass is measured"
+  ],
+  "ans": "Two substrates react with a limited amount of one reagent in one flask, then the product ratio is measured"
+ },
+ {
+  "q": "Acetylacetone exists largely as its enol because:",
+  "a": "The enol is conjugated and held by an intramolecular hydrogen bond",
+  "o": [
+   "The keto form has no α-hydrogen and cannot exist in solution",
+   "The enol is a strong acid and is fully ionized in most solvents",
+   "The enol is conjugated and held by an intramolecular hydrogen bond",
+   "The enol is a six-membered aromatic ring with six π electrons"
+  ],
+  "ans": "The enol is conjugated and held by an intramolecular hydrogen bond"
+ },
+ {
+  "q": "NH₄Cl is added with NH₄OH in group III of qualitative analysis to:",
+  "a": "Suppress the ionization of NH₄OH so that Mg(OH)₂ does not precipitate",
+  "o": [
+   "Raise the ionization of NH₄OH so that all the hydroxides precipitate together",
+   "Oxidize Fe²⁺ to Fe³⁺ so that iron precipitates as its red-brown hydroxide",
+   "Suppress the ionization of NH₄OH so that Mg(OH)₂ does not precipitate",
+   "Form soluble ammine complexes so that Al(OH)₃ does not precipitate at all"
+  ],
+  "ans": "Suppress the ionization of NH₄OH so that Mg(OH)₂ does not precipitate"
+ },
+ {
+  "q": "Borosilicate (Pyrex) glass is used for laboratory ware because it:",
+  "a": "Has a low coefficient of thermal expansion",
+  "o": [
+   "Has a high coefficient of thermal expansion",
+   "Contains lead and has a high refractive index",
+   "Has a low coefficient of thermal expansion",
+   "Melts at a lower temperature than soda glass"
+  ],
+  "ans": "Has a low coefficient of thermal expansion"
+ },
+ {
+  "q": "Sugar syrup is crystallized in vacuum pans because:",
+  "a": "The lower boiling point prevents inversion and caramelization",
+  "o": [
+   "The higher boiling point makes the crystals larger and harder",
+   "The low pressure turns molasses into sucrose during boiling",
+   "The absence of air bleaches the syrup without any sulphur dioxide",
+   "The lower boiling point prevents inversion and caramelization"
+  ],
+  "ans": "The lower boiling point prevents inversion and caramelization"
+ },
+ {
+  "q": "The function of a salt bridge is to:",
+  "a": "Complete the circuit and keep the solutions neutral",
+  "o": [
+   "Supply electrons to the cathode through the solution",
+   "Raise the emf of the cell by adding a third electrode",
+   "Mix the two solutions so that they react directly",
+   "Complete the circuit and keep the solutions neutral"
+  ],
+  "ans": "Complete the circuit and keep the solutions neutral"
+ },
+ {
+  "q": "The large free energy of ATP hydrolysis arises partly from:",
+  "a": "Relief of charge repulsion and resonance stabilization of products",
+  "o": [
+   "Breaking of a P–O bond that releases energy by itself without any water",
+   "Formation of hydrogen bonds between adenine and the ribose sugar ring",
+   "Strong attraction between the three negative charges in the ATP molecule",
+   "Relief of charge repulsion and resonance stabilization of products"
+  ],
+  "ans": "Relief of charge repulsion and resonance stabilization of products"
+ },
+ {
+  "q": "SN1 reactions show little selectivity between nucleophiles because:",
+  "a": "The nucleophile is not involved in the rate-determining step and the carbocation is very reactive",
+  "o": [
+   "The nucleophile attacks in the slow step together with the departure of the leaving group",
+   "All the nucleophiles have the same charge, size, basicity and polarizability in water",
+   "The leaving group comes back quickly and blocks every other nucleophile in solution",
+   "The nucleophile is not involved in the rate-determining step and the carbocation is very reactive"
+  ],
+  "ans": "The nucleophile is not involved in the rate-determining step and the carbocation is very reactive"
+ },
+ {
+  "q": "Penta-2,3-diene (CH₃CH=C=CHCH₃) is chiral because:",
+  "a": "The two terminal planes are perpendicular, so no mirror plane exists",
+  "o": [
+   "It has one carbon atom that is bonded to four different groups of atoms",
+   "The two terminal planes are the same, so the whole molecule is flat",
+   "The two terminal planes are perpendicular, so no mirror plane exists",
+   "It rotates freely about its double bonds, so no form is ever fixed"
+  ],
+  "ans": "The two terminal planes are perpendicular, so no mirror plane exists"
+ },
+ {
+  "q": "Rosin and alum are added to paper as:",
+  "a": "Sizing agents for water resistance",
+  "o": [
+   "Fillers for smooth and opaque sheets",
+   "Bleaching agents for a white pulp",
+   "Dispersing agents for the fibres",
+   "Sizing agents for water resistance"
+  ],
+  "ans": "Sizing agents for water resistance"
+ },
+ {
+  "q": "Brownian motion of colloidal particles is caused by:",
+  "a": "Unequal impacts of the molecules of the medium",
+  "o": [
+   "Attraction of the particles toward the vessel's walls",
+   "Convection currents caused by uneven heating of the sol",
+   "Repulsion between particles that carry the same charge",
+   "Unequal impacts of the molecules of the medium"
+  ],
+  "ans": "Unequal impacts of the molecules of the medium"
+ },
+ {
+  "q": "To test whether a method gives a biased result on a certified reference material, one uses the:",
+  "a": "t-test of the mean against the certified value",
+  "o": [
+   "F-test of the variance against a second method",
+   "Q test of the lowest value against the range",
+   "Chi-square test of the counts against a table",
+   "t-test of the mean against the certified value"
+  ],
+  "ans": "t-test of the mean against the certified value"
+ },
+ {
+  "q": "Ester pyrolysis (acetate at 400–500 °C) is a:",
+  "a": "Syn elimination through a cyclic transition state",
+  "o": [
+   "Anti elimination through a free carbocation",
+   "Substitution through a five-coordinate carbon",
+   "Syn elimination through a cyclic transition state",
+   "Radical chain reaction begun by light"
+  ],
+  "ans": "Syn elimination through a cyclic transition state"
+ },
+ {
+  "q": "Finely ground waste glass in concrete acts mainly as a:",
+  "a": "Pozzolan that reacts with Ca(OH)₂",
+  "o": [
+   "Pozzolan that reacts with Ca(OH)₂",
+   "Retarder that slows down the setting",
+   "Accelerator that raises the early heat",
+   "Air-entraining agent that forms bubbles"
+  ],
+  "ans": "Pozzolan that reacts with Ca(OH)₂"
+ },
+ {
+  "q": "Conductance of electrolytic solutions is measured with alternating current to avoid:",
+  "a": "Electrolysis and polarization of the electrodes",
+  "o": [
+   "Evaporation of the solvent from the surface",
+   "Magnetic attraction between the two wires",
+   "Electrolysis and polarization of the electrodes",
+   "Hydrolysis of the ions by stray light and heat"
+  ],
+  "ans": "Electrolysis and polarization of the electrodes"
+ },
+ {
+  "q": "The transport number of an ion is:",
+  "a": "The fraction of the total current it carries",
+  "o": [
+   "The charge it carries divided by its radius",
+   "The distance it moves in one second",
+   "The number of water molecules it holds",
+   "The fraction of the total current it carries"
+  ],
+  "ans": "The fraction of the total current it carries"
+ },
+ {
+  "q": "Surfactant molecules remove grease because they form:",
+  "a": "Micelles that hold oily dirt inside",
+  "o": [
+   "Salts that precipitate the oily dirt",
+   "Gas bubbles that lift the dirt away",
+   "Hard crystals that scrape the dirt off",
+   "Micelles that hold oily dirt inside"
+  ],
+  "ans": "Micelles that hold oily dirt inside"
+ },
+ {
+  "q": "Diborane is called electron-deficient because it has:",
+  "a": "Too few valence electrons for a two-electron bond between every bonded pair",
+  "o": [
+   "Too many valence electrons for the bonding orbitals that are available to its atoms",
+   "Hydrogen atoms that take electrons completely away from both of the boron atoms",
+   "Ionic bonds in which each boron atom has lost all three of its valence electrons",
+   "Too few valence electrons for a two-electron bond between every bonded pair"
+  ],
+  "ans": "Too few valence electrons for a two-electron bond between every bonded pair"
+ },
+ {
+  "q": "The fall of molar conductivity of strong electrolytes with concentration is explained by:",
+  "a": "The relaxation and electrophoretic effects of the ionic atmosphere",
+  "o": [
+   "The incomplete ionization of the electrolyte, as given by the dilution law",
+   "The relaxation and electrophoretic effects of the ionic atmosphere",
+   "The rapid transfer of protons from one water molecule to the next one",
+   "The hydrolysis of the ions, which removes them from the solution"
+  ],
+  "ans": "The relaxation and electrophoretic effects of the ionic atmosphere"
+ },
+ {
+  "q": "Fine grinding of cement clinker mainly:",
+  "a": "Raises its surface area, which speeds hydration and early strength",
+  "o": [
+   "Removes gypsum from it, which delays setting and final strength",
+   "Raises its surface area, which speeds hydration and early strength",
+   "Lowers its surface area, which slows hydration and saves water",
+   "Burns off free lime, which prevents expansion in later years"
+  ],
+  "ans": "Raises its surface area, which speeds hydration and early strength"
+ },
+ {
+  "q": "Annealing of glass is done to:",
+  "a": "Remove internal stresses by slow cooling",
+  "o": [
+   "Remove internal stresses by slow cooling",
+   "Raise its strength by sudden cooling in air",
+   "Remove gas bubbles by heating under vacuum",
+   "Give it a colour by adding metal oxides"
+  ],
+  "ans": "Remove internal stresses by slow cooling"
+ },
+ {
+  "q": "Sickle-cell haemoglobin is detected by electrophoresis because HbS differs from HbA in:",
+  "a": "Charge, from one amino acid change",
+  "o": [
+   "Iron content, from the loss of one haem",
+   "Molar mass, from the loss of two chains",
+   "Colour, from a change in the porphyrin ring",
+   "Charge, from one amino acid change"
+  ],
+  "ans": "Charge, from one amino acid change"
+ },
+ {
+  "q": "Allyl and benzyl halides react fast by both SN1 and SN2 because:",
+  "a": "Their π systems stabilize the carbocation and the SN2 transition state",
+  "o": [
+   "Their aromatic rings attack the nucleophile before the halide has left",
+   "Their π systems stabilize the carbocation and the SN2 transition state",
+   "Their halides are bonded to sp² carbons that are easily attacked",
+   "Their large groups push the leaving halide out of the molecule"
+  ],
+  "ans": "Their π systems stabilize the carbocation and the SN2 transition state"
+ },
+ {
+  "q": "Substitution is favoured over elimination by a nucleophile that is:",
+  "a": "A good nucleophile but a weak base, such as I⁻ or N₃⁻",
+  "o": [
+   "A good nucleophile but a weak base, such as I⁻ or N₃⁻",
+   "A strong base with large groups, such as t-BuO⁻ or LDA",
+   "A strong base in hot alcohol, such as concentrated KOH",
+   "A weak nucleophile with a neutral charge, such as water"
+  ],
+  "ans": "A good nucleophile but a weak base, such as I⁻ or N₃⁻"
+ },
+ {
+  "q": "Tautomerism differs from resonance in that tautomers:",
+  "a": "Differ in the position of a hydrogen atom and can in principle be separated",
+  "o": [
+   "Differ only in the position of electrons and can never be separated at all",
+   "Have the same arrangement of atoms and always have the same energy",
+   "Differ in the position of a hydrogen atom and can in principle be separated",
+   "Are mirror images of each other and rotate polarized light equally"
+  ],
+  "ans": "Differ in the position of a hydrogen atom and can in principle be separated"
+ },
+ {
+  "q": "The C–Cl bond in chlorobenzene is shorter than in chloromethane because of:",
+  "a": "Partial double-bond character from resonance",
+  "o": [
+   "Hyperconjugation from the C–H bonds of the ring",
+   "Partial double-bond character from resonance",
+   "Ionic character caused by the −I effect of Cl",
+   "Larger size of the sp² carbon atom in the ring"
+  ],
+  "ans": "Partial double-bond character from resonance"
+ },
+ {
+  "q": "The peptide bond is planar because:",
+  "a": "It has partial double-bond character from resonance",
+  "o": [
+   "It is a pure σ bond about which the groups rotate freely",
+   "It is an ionic bond between the N and the C atoms",
+   "It has partial double-bond character from resonance",
+   "Its atoms are held flat by the side chains on each side"
+  ],
+  "ans": "It has partial double-bond character from resonance"
+ },
+ {
+  "q": "Benzamide differs from benzylamine in IR mainly by:",
+  "a": "A strong C=O band near 1660 cm⁻¹",
+  "o": [
+   "A broad S–H band near 2550 cm⁻¹",
+   "A sharp C≡N band near 2250 cm⁻¹",
+   "A strong aromatic C–H band near 3050 cm⁻¹",
+   "A strong C=O band near 1660 cm⁻¹"
+  ],
+  "ans": "A strong C=O band near 1660 cm⁻¹"
+ },
+ {
+  "q": "The step of glycolysis that produces NADH is catalysed by:",
+  "a": "Glyceraldehyde-3-phosphate dehydrogenase",
+  "o": [
+   "Glyceraldehyde-3-phosphate dehydrogenase",
+   "Phosphofructokinase-1 (with ATP)",
+   "Phosphoglycerate mutase enzyme",
+   "Triose phosphate isomerase enzyme"
+  ],
+  "ans": "Glyceraldehyde-3-phosphate dehydrogenase"
+ },
+ {
+  "q": "A buried steel pipeline is protected when it is joined to blocks of magnesium. This method is:",
+  "a": "Sacrificial anode cathodic protection",
+  "o": [
+   "Impressed-current cathodic protection",
+   "Galvanizing (hot-dip zinc coating)",
+   "Sacrificial anode cathodic protection",
+   "Anodizing (thickening of the oxide)"
+  ],
+  "ans": "Sacrificial anode cathodic protection"
+ },
+ {
+  "q": "Biphenyls with bulky ortho groups can be resolved because:",
+  "a": "Rotation about the central bond is blocked, so the rings stay non-coplanar",
+  "o": [
+   "Each ring carries a chiral carbon, so four stereoisomers are possible",
+   "The rings are held flat by resonance, so the molecule is planar",
+   "Rotation about the central bond is blocked, so the rings stay non-coplanar",
+   "The ortho groups ionize, so the two forms have opposite charges"
+  ],
+  "ans": "Rotation about the central bond is blocked, so the rings stay non-coplanar"
+ },
+ {
+  "q": "Individual lanthanides are separated industrially by:",
+  "a": "Ion exchange and countercurrent solvent extraction",
+  "o": [
+   "Fractional distillation of the molten metals",
+   "Ion exchange and countercurrent solvent extraction",
+   "Magnetic separation of the powdered oxides",
+   "Froth flotation with sodium ethyl xanthate"
+  ],
+  "ans": "Ion exchange and countercurrent solvent extraction"
+ },
+ {
+  "q": "Zn²⁺ compounds are colourless because:",
+  "a": "Zn²⁺ has a full 3d¹⁰ subshell, so no d–d transition is possible",
+  "o": [
+   "Zn²⁺ has a full 3d¹⁰ subshell, so no d–d transition is possible",
+   "Zn²⁺ has a half-filled 3d⁵ subshell, so every d–d transition is spin forbidden",
+   "Zn²⁺ has an empty 3d⁰ subshell, so it has no electrons that can be excited",
+   "Zn²⁺ absorbs all visible light, so nothing is left to be reflected"
+  ],
+  "ans": "Zn²⁺ has a full 3d¹⁰ subshell, so no d–d transition is possible"
+ },
+ {
+  "q": "Aldehydes are more reactive than ketones toward nucleophiles because they have:",
+  "a": "Less steric hindrance and less electron donation to C=O",
+  "o": [
+   "More steric hindrance and more electron donation to C=O",
+   "Less steric hindrance and less electron donation to C=O",
+   "A stronger C=O bond and a less polar carbonyl group",
+   "No partial positive charge on the carbonyl carbon atom"
+  ],
+  "ans": "Less steric hindrance and less electron donation to C=O"
+ },
+ {
+  "q": "The main advantage of FT-IR over dispersive IR is that it:",
+  "a": "Measures all frequencies at once with an interferometer",
+  "o": [
+   "Measures each frequency in turn with a prism",
+   "Measures all frequencies at once with an interferometer",
+   "Works without any source of infrared radiation",
+   "Needs no computer to produce the final spectrum"
+  ],
+  "ans": "Measures all frequencies at once with an interferometer"
+ },
+ {
+  "q": "Coordination numbers of 8 to 10 are most common for:",
+  "a": "Large lanthanide and actinide ions",
+  "o": [
+   "Small alkali metal ions such as Li⁺",
+   "First-row 3d metal ions in octahedra",
+   "Beryllium and boron in tetrahedra",
+   "Large lanthanide and actinide ions"
+  ],
+  "ans": "Large lanthanide and actinide ions"
+ },
+ {
+  "q": "Transition state theory has an advantage over collision theory because it:",
+  "a": "Explains the steric factor through the entropy of activation",
+  "o": [
+   "Explains the rate through the total number of collisions",
+   "Shows that the activation energy is zero for every reaction",
+   "Treats the reacting molecules as hard spheres without structure",
+   "Explains the steric factor through the entropy of activation"
+  ],
+  "ans": "Explains the steric factor through the entropy of activation"
+ },
+ {
+  "q": "Polar protic solvents favour SN1 because they:",
+  "a": "Stabilize the carbocation and the leaving anion by solvation",
+  "o": [
+   "Form strong bonds with the nucleophile and make it more reactive",
+   "Stabilize the carbocation and the leaving anion by solvation",
+   "Solvate only the cation and leave the nucleophile free to attack",
+   "Remove a proton from the substrate before the leaving group departs"
+  ],
+  "ans": "Stabilize the carbocation and the leaving anion by solvation"
+ },
+ {
+  "q": "Carbon uses only s and p orbitals in hybridization because:",
+  "a": "Its valence shell (n = 2) has no d orbitals, and 3d is too high in energy",
+  "o": [
+   "Its valence shell (n = 2) has five d orbitals that are already filled with electrons",
+   "Its d orbitals are used only when it forms bonds with metal atoms",
+   "Its 2s and 2p orbitals have the same energy as the 3d orbitals of the atom",
+   "Its valence shell (n = 2) has no d orbitals, and 3d is too high in energy"
+  ],
+  "ans": "Its valence shell (n = 2) has no d orbitals, and 3d is too high in energy"
+ },
+ {
+  "q": "Ice is less dense than liquid water because:",
+  "a": "Hydrogen bonds hold its molecules in an open hexagonal network",
+  "o": [
+   "Ice contains small bubbles of air that are trapped during freezing",
+   "Hydrogen bonds hold its molecules in an open hexagonal network",
+   "Ice has ions packed in a close cubic lattice with large gaps",
+   "Water molecules become larger and heavier when the liquid freezes"
+  ],
+  "ans": "Hydrogen bonds hold its molecules in an open hexagonal network"
+ },
+ {
+  "q": "Halogens are deactivating yet ortho/para directing because:",
+  "a": "−I lowers the rate while +R stabilizes the o/p arenium ions",
+  "o": [
+   "−I raises the rate while −R stabilizes the meta arenium ions",
+   "+I raises the rate while +R stabilizes the meta arenium ions",
+   "−I lowers the rate while +R stabilizes the o/p arenium ions",
+   "−R lowers the rate while +I stabilizes the o/p arenium ions"
+  ],
+  "ans": "−I lowers the rate while +R stabilizes the o/p arenium ions"
+ },
+ {
+  "q": "An optically active tertiary halide that reacts by SN1 gives:",
+  "a": "Racemization, often with some excess inversion",
+  "o": [
+   "Complete inversion, as in the SN2 reaction",
+   "Complete retention, as in neighbouring-group attack",
+   "A single alkene with no substitution product",
+   "Racemization, often with some excess inversion"
+  ],
+  "ans": "Racemization, often with some excess inversion"
+ },
+ {
+  "q": "The null hypothesis in a significance test states that:",
+  "a": "There is no real difference; any difference is due to random error",
+  "o": [
+   "There is a real difference; random error is too small to explain it",
+   "The population mean is zero; every value differs from it by error",
+   "There is no real difference; any difference is due to random error",
+   "The sample is too small; no conclusion can be drawn from the data"
+  ],
+  "ans": "There is no real difference; any difference is due to random error"
+ },
+ {
+  "q": "¹³C NMR is less sensitive than ¹H NMR mainly because ¹³C has:",
+  "a": "Low natural abundance (1.1 percent) and a smaller magnetogyric ratio",
+  "o": [
+   "High natural abundance (98.9 percent) and no magnetic moment",
+   "Low natural abundance (1.1 percent) and a smaller magnetogyric ratio",
+   "A nuclear spin of 1 (as in ¹⁴N) and a large quadrupole moment",
+   "A larger magnetogyric ratio and stronger coupling to protons"
+  ],
+  "ans": "Low natural abundance (1.1 percent) and a smaller magnetogyric ratio"
+ },
+ {
+  "q": "n-Butylbenzene is best made from benzene by:",
+  "a": "Butanoyl chloride/AlCl₃, then Clemmensen reduction",
+  "o": [
+   "1-Chlorobutane/AlCl₃, then removal of AlCl₃ by water",
+   "But-1-ene/HF, then hydrogenation over nickel",
+   "2-Chlorobutane/AlCl₃, then heating with zinc",
+   "Butanoyl chloride/AlCl₃, then Clemmensen reduction"
+  ],
+  "ans": "Butanoyl chloride/AlCl₃, then Clemmensen reduction"
+ },
+ {
+  "q": "Tertiary alcohols resist oxidation by dichromate because they:",
+  "a": "Have no H on the carbinol carbon",
+  "o": [
+   "Have no H on the carbinol carbon",
+   "Have two H atoms on the carbinol carbon",
+   "Form stable esters with the chromium ion",
+   "Are too acidic to react with an oxidant"
+  ],
+  "ans": "Have no H on the carbinol carbon"
+ },
+ {
+  "q": "By valence bond theory, a covalent bond forms by:",
+  "a": "Overlap of half-filled orbitals with opposite spins",
+  "o": [
+   "Transfer of an electron from one atom to the other",
+   "Attraction between two ions of opposite charge",
+   "Overlap of two filled orbitals with equal spins",
+   "Overlap of half-filled orbitals with opposite spins"
+  ],
+  "ans": "Overlap of half-filled orbitals with opposite spins"
+ },
+ {
+  "q": "Enantiomers differ in their:",
+  "a": "Direction of rotation of plane-polarized light",
+  "o": [
+   "Boiling points at the same pressure",
+   "Direction of rotation of plane-polarized light",
+   "Solubility in water and in ethanol",
+   "Infrared and ordinary NMR spectra"
+  ],
+  "ans": "Direction of rotation of plane-polarized light"
+ },
+ {
+  "q": "The boat form of cyclohexane is less stable than the chair because of:",
+  "a": "Eclipsed bonds and flagpole H–H repulsion",
+  "o": [
+   "Angle strain of 60° and ring resonance",
+   "Hydrogen bonds between axial groups",
+   "Too few hydrogen atoms on the ring",
+   "Eclipsed bonds and flagpole H–H repulsion"
+  ],
+  "ans": "Eclipsed bonds and flagpole H–H repulsion"
+ },
+ {
+  "q": "Fe(OH)₃ sol is prepared by:",
+  "a": "Hydrolysis of FeCl₃ in boiling water",
+  "o": [
+   "Double decomposition of As₂O₃ with H₂S",
+   "Hydrolysis of FeCl₃ in boiling water",
+   "An electric arc between iron rods in water",
+   "Oxidation of H₂S by sulphur dioxide"
+  ],
+  "ans": "Hydrolysis of FeCl₃ in boiling water"
+ },
+ {
+  "q": "Nitrogen does not form NCl₅ while phosphorus forms PCl₅ because nitrogen:",
+  "a": "Has no d orbitals in its valence shell",
+  "o": [
+   "Has five d orbitals that are already filled",
+   "Is larger than phosphorus and repels chlorine",
+   "Has no d orbitals in its valence shell",
+   "Has no lone pair to give to the chlorine atom"
+  ],
+  "ans": "Has no d orbitals in its valence shell"
+ },
+ {
+  "q": "In [Cu(H₂O)₆]²⁺, the Jahn–Teller effect causes:",
+  "a": "Tetragonal elongation: two long and four short Cu–O bonds",
+  "o": [
+   "Tetragonal elongation: two long and four short Cu–O bonds",
+   "Tetragonal compression: six short and equal Cu–O bonds",
+   "Change of shape: four Cu–O bonds in a regular tetrahedron",
+   "Loss of water: two long and two short Cu–O bonds in a plane"
+  ],
+  "ans": "Tetragonal elongation: two long and four short Cu–O bonds"
+ },
+ {
+  "q": "Pasteur found that Penicillium glaucum, grown on racemic tartaric acid:",
+  "a": "Consumes the (+) acid and leaves the (−) acid",
+  "o": [
+   "Consumes the (−) acid and leaves the (+) acid",
+   "Consumes both acids at exactly the same rate",
+   "Consumes the (+) acid and leaves the (−) acid",
+   "Turns both acids into the inactive meso form"
+  ],
+  "ans": "Consumes the (+) acid and leaves the (−) acid"
+ },
+ {
+  "q": "In the consecutive reaction A → B → C, the concentration of B:",
+  "a": "Rises to a maximum and then falls",
+  "o": [
+   "Rises steadily until all of A is used up",
+   "Falls steadily from the very beginning",
+   "Rises to a maximum and then falls",
+   "Stays constant until C begins to form"
+  ],
+  "ans": "Rises to a maximum and then falls"
+ },
+ {
+  "q": "As the number of measurements rises, the value of Student's t at a fixed confidence level:",
+  "a": "Falls toward the Gaussian z value",
+  "o": [
+   "Rises in proportion to the square root of n",
+   "Stays constant at the value found for n = 2",
+   "Falls to zero when n becomes larger than 30",
+   "Falls toward the Gaussian z value"
+  ],
+  "ans": "Falls toward the Gaussian z value"
+ },
+ {
+  "q": "Chloride ions speed up the corrosion of steel mainly because they:",
+  "a": "Break down the protective oxide film and cause pitting",
+  "o": [
+   "Form a hard protective layer that leaves cracks open",
+   "Raise the pH of the water until the steel dissolves",
+   "Break down the protective oxide film and cause pitting",
+   "Remove dissolved oxygen and release hydrogen gas"
+  ],
+  "ans": "Break down the protective oxide film and cause pitting"
+ },
+ {
+  "q": "Saponification of an ester is irreversible because:",
+  "a": "The carboxylic acid is converted to its carboxylate",
+  "o": [
+   "The alcohol formed is a stronger acid than water",
+   "The carboxylic acid is converted to its carboxylate",
+   "The ester is reformed as soon as the alcohol leaves",
+   "The hydroxide ion is set free again at the last step"
+  ],
+  "ans": "The carboxylic acid is converted to its carboxylate"
+ },
+ {
+  "q": "Toluene nitrates about 25 times faster than benzene because the methyl group:",
+  "a": "Donates electrons by +I and hyperconjugation",
+  "o": [
+   "Withdraws electrons by −I and resonance",
+   "Donates electrons by +I and hyperconjugation",
+   "Forms hydrogen bonds with the nitronium ion",
+   "Releases strain when it leaves the ring"
+  ],
+  "ans": "Donates electrons by +I and hyperconjugation"
+ },
+ {
+  "q": "A racemic mixture is optically inactive because:",
+  "a": "Equal amounts of enantiomers cancel their opposite rotations",
+  "o": [
+   "Each molecule has an internal plane of symmetry that cancels its rotation",
+   "The two enantiomers absorb polarized light before it can be rotated",
+   "Equal amounts of enantiomers cancel their opposite rotations",
+   "The two enantiomers change into each other very rapidly in solution"
+  ],
+  "ans": "Equal amounts of enantiomers cancel their opposite rotations"
+ },
+ {
+  "q": "Random (indeterminate) errors can be reduced by:",
+  "a": "Repeated measurements and their average",
+  "o": [
+   "Calibration of the glassware and balance",
+   "Repeated measurements and their average",
+   "Blank determination with all the reagents",
+   "Comparison with a certified standard"
+  ],
+  "ans": "Repeated measurements and their average"
+ },
+ {
+  "q": "Glycogen differs from amylopectin because it is:",
+  "a": "More highly branched (every 8–12 units)",
+  "o": [
+   "More highly branched (every 8–12 units)",
+   "Less branched (once in every 24–30 units)",
+   "A straight chain of β-glucose units in plants",
+   "Made of fructose joined by β(2→1) links"
+  ],
+  "ans": "More highly branched (every 8–12 units)"
+ },
+ {
+  "q": "Neopentyl bromide reacts very slowly by SN2 because:",
+  "a": "The tert-butyl group on the β-carbon blocks backside attack",
+  "o": [
+   "The bromide ion is a much poorer leaving group here than in ethyl bromide",
+   "The carbon that bears bromine is tertiary and cannot be attacked at all",
+   "The tert-butyl group on the β-carbon blocks backside attack",
+   "The molecule loses HBr so quickly that no substitution can take place"
+  ],
+  "ans": "The tert-butyl group on the β-carbon blocks backside attack"
+ },
+ {
+  "q": "In peptide synthesis, DCC is used to:",
+  "a": "Activate the carboxyl group for amide bond formation",
+  "o": [
+   "Protect the amino group against side reactions",
+   "Activate the carboxyl group for amide bond formation",
+   "Remove the Boc group at the end of a cycle",
+   "Attach the first amino acid to the resin bead"
+  ],
+  "ans": "Activate the carboxyl group for amide bond formation"
+ },
+ {
+  "q": "Systematic errors are best detected by the analysis of:",
+  "a": "A standard reference material of certified composition",
+  "o": [
+   "The same sample many times with one instrument",
+   "A larger portion of the same sample by one analyst",
+   "A second burette of the same make and same volume",
+   "A standard reference material of certified composition"
+  ],
+  "ans": "A standard reference material of certified composition"
+ },
+ {
+  "q": "A carbocation carbon is:",
+  "a": "sp² and planar with an empty p orbital",
+  "o": [
+   "sp³ and pyramidal with a lone pair of electrons",
+   "sp² and planar with an empty p orbital",
+   "sp and linear with two empty p orbitals",
+   "sp² and planar with one electron in a p orbital"
+  ],
+  "ans": "sp² and planar with an empty p orbital"
+ },
+ {
+  "q": "The Cori cycle links:",
+  "a": "Liver gluconeogenesis and muscle glycolysis via lactate and glucose",
+  "o": [
+   "The Krebs cycle and the urea cycle via fumarate and aspartate",
+   "Muscle protein breakdown and liver urea formation via alanine",
+   "Liver gluconeogenesis and muscle glycolysis via lactate and glucose",
+   "Adipose tissue lipolysis and liver ketogenesis via fatty acids"
+  ],
+  "ans": "Liver gluconeogenesis and muscle glycolysis via lactate and glucose"
+ },
+ {
+  "q": "Linoleic and linolenic acids are essential fatty acids because humans cannot:",
+  "a": "Insert double bonds beyond C9",
+  "o": [
+   "Shorten chains beyond C16",
+   "Remove double bonds before C9",
+   "Insert double bonds beyond C9",
+   "Build chains longer than C12"
+  ],
+  "ans": "Insert double bonds beyond C9"
+ },
+ {
+  "q": "Silver nitrate speeds substitution of alkyl halides because Ag⁺:",
+  "a": "Removes the halide as AgX and promotes ionization",
+  "o": [
+   "Adds to the carbon as a nucleophile and expels the halide",
+   "Removes a proton as a base and forms an alkene first",
+   "Gives one electron to the halide and starts a radical chain",
+   "Removes the halide as AgX and promotes ionization"
+  ],
+  "ans": "Removes the halide as AgX and promotes ionization"
+ },
+ {
+  "q": "The steroid nucleus consists of:",
+  "a": "Three six-membered rings and one five-membered ring",
+  "o": [
+   "Two six-membered rings and two five-membered rings",
+   "Three six-membered rings and one five-membered ring",
+   "Four six-membered rings joined in one straight line",
+   "Three five-membered rings and one six-membered ring"
+  ],
+  "ans": "Three six-membered rings and one five-membered ring"
+ },
+ {
+  "q": "O₂ is paramagnetic because:",
+  "a": "It has two unpaired electrons in π* orbitals",
+  "o": [
+   "It has two paired electrons in σ* orbitals",
+   "It has one unpaired electron in an sp² orbital",
+   "It has two unpaired electrons in π* orbitals",
+   "It has a full set of electrons in π* orbitals"
+  ],
+  "ans": "It has two unpaired electrons in π* orbitals"
+ },
+ {
+  "q": "In a modern NMR spectrometer, the strong stable field comes from a:",
+  "a": "Superconducting magnet cooled by liquid helium",
+  "o": [
+   "Permanent iron magnet kept at room temperature",
+   "Superconducting magnet cooled by liquid helium",
+   "Electromagnet cooled by a flow of running water",
+   "Ring of coils driven by a radio-frequency source"
+  ],
+  "ans": "Superconducting magnet cooled by liquid helium"
+ },
+ {
+  "q": "Polar aprotic solvents accelerate SN2 because they:",
+  "a": "Solvate cations but leave anions free and reactive",
+  "o": [
+   "Solvate anions strongly and leave the cations free",
+   "Solvate cations but leave anions free and reactive",
+   "Give protons to the nucleophile and make it stronger",
+   "Ionize the substrate to form a stable carbocation"
+  ],
+  "ans": "Solvate cations but leave anions free and reactive"
+ },
+ {
+  "q": "The rate-determining step in electrophilic aromatic substitution is:",
+  "a": "Attack of the ring on the electrophile to form the arenium ion",
+  "o": [
+   "Loss of H⁺ from the arenium ion to restore the aromatic ring",
+   "Formation of the electrophile from the reagent and its catalyst",
+   "Attack of the ring on the electrophile to form the arenium ion",
+   "Attack of a base on the ring carbon that carries the leaving group"
+  ],
+  "ans": "Attack of the ring on the electrophile to form the arenium ion"
+ },
+ {
+  "q": "A catalyst increases the rate of a reaction because it:",
+  "a": "Lowers the activation energy through a new path",
+  "o": [
+   "Raises the energy of the reacting molecules",
+   "Lowers the activation energy through a new path",
+   "Lowers the enthalpy change of the reaction",
+   "Shifts the equilibrium toward the products"
+  ],
+  "ans": "Lowers the activation energy through a new path"
+ },
+ {
+  "q": "Crystalline CO keeps some entropy at 0 K because:",
+  "a": "Its molecules can point either way in the lattice",
+  "o": [
+   "Its molecules go on rotating freely at 0 K",
+   "Its crystals always contain trapped molecules of CO₂",
+   "Its molecules separate into ions in the lattice",
+   "Its molecules can point either way in the lattice"
+  ],
+  "ans": "Its molecules can point either way in the lattice"
+ },
+ {
+  "q": "The main binder formed when cement hardens is:",
+  "a": "Calcium silicate hydrate (C–S–H) gel",
+  "o": [
+   "Calcium sulphoaluminate (ettringite) needles",
+   "Calcium hydroxide (portlandite) plates",
+   "Calcium carbonate (calcite) crystals",
+   "Calcium silicate hydrate (C–S–H) gel"
+  ],
+  "ans": "Calcium silicate hydrate (C–S–H) gel"
+ },
+ {
+  "q": "In the Hinsberg test, the sulphonamide of a primary amine:",
+  "a": "Dissolves in NaOH because it has an acidic N–H",
+  "o": [
+   "Is insoluble in NaOH because it has no N–H at all",
+   "Dissolves only in acid because it has a free NH₂",
+   "Dissolves in NaOH because it has an acidic N–H",
+   "Does not form because the amine is too weak a base"
+  ],
+  "ans": "Dissolves in NaOH because it has an acidic N–H"
+ },
+ {
+  "q": "3-Hydroxybutanal heated with base gives:",
+  "a": "Crotonaldehyde (but-2-enal)",
+  "o": [
+   "Butanoic acid (butyric acid)",
+   "Butan-1-ol (n-butyl alcohol)",
+   "Crotonaldehyde (but-2-enal)",
+   "Acetone (propan-2-one) and CO₂"
+  ],
+  "ans": "Crotonaldehyde (but-2-enal)"
+ },
+ {
+  "q": "Trans fats are harmful mainly because they:",
+  "a": "Raise LDL and lower HDL cholesterol",
+  "o": [
+   "Lower LDL and raise HDL cholesterol",
+   "Raise LDL and lower HDL cholesterol",
+   "Block the absorption of fat-soluble vitamins",
+   "Contain twice as much energy as other fats"
+  ],
+  "ans": "Raise LDL and lower HDL cholesterol"
+ },
+ {
+  "q": "The alkaline hydrolysis of ethyl acetate can be followed conductometrically because:",
+  "a": "OH⁻ is replaced by the slower CH₃COO⁻",
+  "o": [
+   "The slower CH₃COO⁻ is replaced by OH⁻",
+   "OH⁻ is replaced by the slower CH₃COO⁻",
+   "The ethanol formed conducts better than water",
+   "The Na⁺ ions are used up as the ester reacts"
+  ],
+  "ans": "OH⁻ is replaced by the slower CH₃COO⁻"
+ },
+ {
+  "q": "Harden found that soluble phosphate, added to yeast juice in fermentation:",
+  "a": "Greatly increases the rate for a time",
+  "o": [
+   "Greatly increases the rate for a time",
+   "Stops the fermentation at once and for good",
+   "Changes the product from ethanol to lactate",
+   "Has an effect only if the yeast cells are alive"
+  ],
+  "ans": "Greatly increases the rate for a time"
+ },
+ {
+  "q": "1-Bromonorbornane does not react by SN1 because:",
+  "a": "The bridgehead carbocation cannot become planar",
+  "o": [
+   "The bridgehead carbocation cannot become planar",
+   "The bridgehead carbocation is too stable to react",
+   "The bromide ion is held strongly by the two rings",
+   "The ring opens before the bromide ion can leave"
+  ],
+  "ans": "The bridgehead carbocation cannot become planar"
+ },
+ {
+  "q": "In one-way ANOVA, the test statistic F is the ratio of:",
+  "a": "Mean square between groups to mean square within groups",
+  "o": [
+   "Mean square between groups to mean square within groups",
+   "Mean square within groups to the total sum of squares",
+   "Largest group mean to the smallest group mean in the set",
+   "Sum of the observed counts to the sum of expected counts"
+  ],
+  "ans": "Mean square between groups to mean square within groups"
+ },
+ {
+  "q": "Non-polar solvents favour the enol form of 1,3-dicarbonyl compounds because:",
+  "a": "The intramolecular hydrogen bond of the enol stays intact",
+  "o": [
+   "The intramolecular hydrogen bond of the enol stays intact",
+   "The solvent forms strong hydrogen bonds with the keto form",
+   "The solvent removes a proton from the enol and keeps its anion",
+   "The solvent breaks the hydrogen bond and frees the OH of the enol"
+  ],
+  "ans": "The intramolecular hydrogen bond of the enol stays intact"
+ },
+ {
+  "q": "Surface tension of water is high mainly because of:",
+  "a": "Hydrogen bonds between its molecules",
+  "o": [
+   "Hydrogen bonds between its molecules",
+   "Ionic attraction between H₃O⁺ and OH⁻ ions",
+   "Dispersion forces between its oxygen atoms",
+   "Air molecules that dissolve at its surface"
+  ],
+  "ans": "Hydrogen bonds between its molecules"
+ },
+ {
+  "q": "Copper, lead and mercury occur in nature mainly as sulphides because:",
+  "a": "They are soft acids and S²⁻ is a soft base",
+  "o": [
+   "They are hard acids and S²⁻ is a hard base",
+   "Their sulphides are very soluble in sea water",
+   "They are soft bases and S²⁻ is a soft acid",
+   "They are soft acids and S²⁻ is a soft base"
+  ],
+  "ans": "They are soft acids and S²⁻ is a soft base"
+ },
+ {
+  "q": "trans-1,2-Dichloroethene has no dipole moment because:",
+  "a": "Its bond moments point in opposite directions and cancel",
+  "o": [
+   "Its C–Cl bonds are non-polar because of the double bond",
+   "Its bond moments point in opposite directions and cancel",
+   "Its chlorine atoms lie on the same side and share one charge",
+   "Its bond moments add up but are cancelled by the lone pairs"
+  ],
+  "ans": "Its bond moments point in opposite directions and cancel"
+ },
+ {
+  "q": "The correct order of δ, from low to high, is:",
+  "a": "methyl < acetylenic < ethylenic < aryl < aldehydic",
+  "o": [
+   "methyl < ethylenic < acetylenic < aldehydic < aryl",
+   "methyl < acetylenic < ethylenic < aryl < aldehydic",
+   "aldehydic < aryl < ethylenic < acetylenic < methyl",
+   "acetylenic < methyl < aryl < ethylenic < aldehydic"
+  ],
+  "ans": "methyl < acetylenic < ethylenic < aryl < aldehydic"
+ },
+ {
+  "q": "The catalytic activity of transition metals is mainly due to:",
+  "a": "Variable oxidation states and vacant d orbitals",
+  "o": [
+   "Variable oxidation states and vacant d orbitals",
+   "High densities and high melting points",
+   "Fixed oxidation states and filled d orbitals",
+   "Large atomic radii and low ionization energy"
+  ],
+  "ans": "Variable oxidation states and vacant d orbitals"
+ },
+ {
+  "q": "The chi-square test is used to compare:",
+  "a": "Observed and expected frequencies",
+  "o": [
+   "The variances of two sets of results",
+   "Observed and expected frequencies",
+   "The means of two small samples of data",
+   "The slope of a line with zero slope"
+  ],
+  "ans": "Observed and expected frequencies"
+ },
+ {
+  "q": "Aniline is a much weaker base than cyclohexylamine because:",
+  "a": "The nitrogen lone pair of aniline is delocalized into the ring",
+  "o": [
+   "The nitrogen lone pair of aniline is delocalized into the ring",
+   "The nitrogen of aniline carries a positive charge in neutral solution",
+   "The lone pair of cyclohexylamine is delocalized into its ring",
+   "The benzene ring pushes electrons toward the nitrogen atom"
+  ],
+  "ans": "The nitrogen lone pair of aniline is delocalized into the ring"
+ },
+ {
+  "q": "The distribution law holds only if the solute:",
+  "a": "Is in the same molecular form in both phases",
+  "o": [
+   "Reacts with one of the two solvents",
+   "Is fully ionized in the water phase",
+   "Is in the same molecular form in both phases",
+   "Forms dimers in the organic phase only"
+  ],
+  "ans": "Is in the same molecular form in both phases"
+ },
+ {
+  "q": "An explosion is treated as adiabatic because:",
+  "a": "It is too fast for heat to leave the system",
+  "o": [
+   "It takes place only in a well insulated vessel",
+   "Its products are at the same temperature as the air",
+   "It is too fast for heat to leave the system",
+   "It absorbs as much heat as it gives out in a cycle"
+  ],
+  "ans": "It is too fast for heat to leave the system"
+ },
+ {
+  "q": "A ketone with ethylene glycol and acid gives a:",
+  "a": "Cyclic ketal (1,3-dioxolane)",
+  "o": [
+   "Hemiacetal (2-hydroxyethyl ether)",
+   "Cyclic ester (five-membered lactone)",
+   "Unsaturated ether (vinyl ether)",
+   "Cyclic ketal (1,3-dioxolane)"
+  ],
+  "ans": "Cyclic ketal (1,3-dioxolane)"
+ },
+ {
+  "q": "The main advantage of the Corey–House synthesis over the Wurtz reaction is that it:",
+  "a": "Gives unsymmetrical alkanes in high yield",
+  "o": [
+   "Gives only alkenes with the trans geometry",
+   "Works without the use of any metal reagent",
+   "Gives unsymmetrical alkanes in high yield",
+   "Gives symmetrical alkanes at a lower cost"
+  ],
+  "ans": "Gives unsymmetrical alkanes in high yield"
+ },
+ {
+  "q": "An indicator that changes colour before the equivalence point causes a:",
+  "a": "Method (determinate) error",
+  "o": [
+   "Random (indeterminate) error",
+   "Method (determinate) error",
+   "Personal (colour-judgment) error",
+   "Gross error (spoiled result)"
+  ],
+  "ans": "Method (determinate) error"
+ },
+ {
+  "q": "In cane sugar manufacture, juice is clarified mainly with:",
+  "a": "Milk of lime (with SO₂ in sulphitation)",
+  "o": [
+   "Concentrated caustic soda (with bleach at the end)",
+   "Dilute hydrochloric acid (with steam heating)",
+   "Milk of lime (with SO₂ in sulphitation)",
+   "Activated carbon alone (with sand filtration)"
+  ],
+  "ans": "Milk of lime (with SO₂ in sulphitation)"
+ },
+ {
+  "q": "[Ti(H₂O)₆]³⁺ is purple because it:",
+  "a": "Absorbs green–yellow light by a d–d transition",
+  "o": [
+   "Emits violet light after it has been heated in a flame",
+   "Absorbs violet light by a charge-transfer transition",
+   "Reflects all colours because it has no d electrons",
+   "Absorbs green–yellow light by a d–d transition"
+  ],
+  "ans": "Absorbs green–yellow light by a d–d transition"
+ },
+ {
+  "q": "The Tyndall effect is due to:",
+  "a": "Scattering of light by colloidal particles",
+  "o": [
+   "Absorption of light by the solvent",
+   "Reflection of light by the glass walls",
+   "Scattering of light by colloidal particles",
+   "Emission of light by excited molecules"
+  ],
+  "ans": "Scattering of light by colloidal particles"
+ },
+ {
+  "q": "Compared with lanthanides, actinides:",
+  "a": "Show a wider range of oxidation states",
+  "o": [
+   "Show only the +3 oxidation state",
+   "Form fewer complexes with ligands",
+   "Show a wider range of oxidation states",
+   "Have no radioactive members at all"
+  ],
+  "ans": "Show a wider range of oxidation states"
+ },
+ {
+  "q": "The lanthanide contraction is caused by:",
+  "a": "Poor shielding by 4f electrons as nuclear charge rises",
+  "o": [
+   "Poor shielding by 4f electrons as nuclear charge rises",
+   "Good shielding by 4f electrons as nuclear charge rises",
+   "Gradual loss of the 6s electrons along the series",
+   "Addition of a new electron shell at each element"
+  ],
+  "ans": "Poor shielding by 4f electrons as nuclear charge rises"
+ },
+ {
+  "q": "In collision theory, the steric factor P accounts for:",
+  "a": "The orientation of molecules in a collision",
+  "o": [
+   "The energy of the molecules in a collision",
+   "The orientation of molecules in a collision",
+   "The number of collisions in each second",
+   "The pressure of the gas in the vessel"
+  ],
+  "ans": "The orientation of molecules in a collision"
+ },
+ {
+  "q": "H⁺ ions have unusually high mobility in water because of:",
+  "a": "The Grotthuss proton-hop mechanism",
+  "o": [
+   "The large charge on each hydrated proton",
+   "The Grotthuss proton-hop mechanism",
+   "The small number of water molecules present",
+   "The strong ion pairs formed with anions"
+  ],
+  "ans": "The Grotthuss proton-hop mechanism"
+ },
+ {
+  "q": "Gas chromatography is not suitable for:",
+  "a": "Non-volatile, heat-sensitive proteins",
+  "o": [
+   "Volatile hydrocarbons in petrol",
+   "Ethanol in samples of blood",
+   "Non-volatile, heat-sensitive proteins",
+   "Flavour esters from fresh fruit"
+  ],
+  "ans": "Non-volatile, heat-sensitive proteins"
+ },
+ {
+  "q": "In the lead–silver system, the eutectic point is:",
+  "a": "An invariant point where two solids and the melt coexist",
+  "o": [
+   "A univariant point where one solid and the melt coexist",
+   "A bivariant region where only the melt of both metals exists",
+   "An invariant point where two solids and the melt coexist",
+   "A critical point where the solid, melt and vapour are alike"
+  ],
+  "ans": "An invariant point where two solids and the melt coexist"
+ },
+ {
+  "q": "Aldolase splits fructose-1,6-bisphosphate into:",
+  "a": "DHAP and glyceraldehyde-3-phosphate",
+  "o": [
+   "Two molecules of pyruvate and two of water",
+   "Glucose-6-phosphate and free phosphate",
+   "3-Phosphoglycerate and phosphoenolpyruvate",
+   "DHAP and glyceraldehyde-3-phosphate"
+  ],
+  "ans": "DHAP and glyceraldehyde-3-phosphate"
+ },
+ {
+  "q": "Friedel–Crafts alkylation tends to give polyalkylation because:",
+  "a": "The alkylbenzene product is more reactive than benzene",
+  "o": [
+   "The alkylbenzene product is less reactive than benzene",
+   "The alkylbenzene product is more reactive than benzene",
+   "The alkyl group leaves the ring and attacks again",
+   "The catalyst is destroyed after the first alkylation"
+  ],
+  "ans": "The alkylbenzene product is more reactive than benzene"
+ },
+ {
+  "q": "In electrophoresis, the velocity of a particle is proportional to:",
+  "a": "Its charge-to-size ratio and the field strength",
+  "o": [
+   "Its charge-to-size ratio and the field strength",
+   "The viscosity of the medium and its depth",
+   "Its molecular mass and the time of the run",
+   "The square of its radius and the temperature"
+  ],
+  "ans": "Its charge-to-size ratio and the field strength"
+ },
+ {
+  "q": "1-Chloro-2,4-dinitrobenzene reacts readily with NaOH because:",
+  "a": "NO₂ groups stabilize the Meisenheimer complex",
+  "o": [
+   "NO₂ groups stabilize the Meisenheimer complex",
+   "NO₂ groups donate electrons to the ring carbon",
+   "The ring loses HCl first and forms a benzyne",
+   "OH⁻ removes the proton that lies between the NO₂ groups"
+  ],
+  "ans": "NO₂ groups stabilize the Meisenheimer complex"
+ },
+ {
+  "q": "A termolecular elementary reaction is rare because:",
+  "a": "Three molecules seldom collide at the same instant",
+  "o": [
+   "Three molecules always repel each other at close range",
+   "Its products break up before they can be separated",
+   "Its rate does not depend on any concentration",
+   "Three molecules seldom collide at the same instant"
+  ],
+  "ans": "Three molecules seldom collide at the same instant"
+ },
+ {
+  "q": "Amides are the least reactive acid derivatives mainly because:",
+  "a": "The N lone pair is strongly delocalized into C=O",
+  "o": [
+   "The N lone pair is held tightly and never leaves nitrogen",
+   "The N lone pair is strongly delocalized into C=O",
+   "NH₂⁻ is a weaker base than chloride or carboxylate",
+   "The carbonyl carbon of an amide carries no positive charge"
+  ],
+  "ans": "The N lone pair is strongly delocalized into C=O"
+ },
+ {
+  "q": "Glycerol added to hydrogen peroxide to slow its decomposition acts as a:",
+  "a": "Negative catalyst (inhibitor)",
+  "o": [
+   "Promoter (activator of a catalyst)",
+   "Negative catalyst (inhibitor)",
+   "Autocatalyst (formed in the reaction)",
+   "Positive catalyst (accelerator)"
+  ],
+  "ans": "Negative catalyst (inhibitor)"
+ },
+ {
+  "q": "Molecular masses of polymers are found by:",
+  "a": "Size-exclusion (gel permeation) chromatography",
+  "o": [
+   "Thin-layer (silica gel) chromatography",
+   "Ion-exchange (sulphonated resin) chromatography",
+   "Gas–liquid (capillary column) chromatography",
+   "Size-exclusion (gel permeation) chromatography"
+  ],
+  "ans": "Size-exclusion (gel permeation) chromatography"
+ },
+ {
+  "q": "The Gibbs–Helmholtz equation gives:",
+  "a": "The variation of G (or G/T) with temperature",
+  "o": [
+   "The variation of vapour pressure with volume",
+   "The variation of G (or G/T) with temperature",
+   "The change of the rate constant with pressure",
+   "The value of the entropy at absolute zero"
+  ],
+  "ans": "The variation of G (or G/T) with temperature"
+ },
+ {
+  "q": "Flat window glass is now made by the:",
+  "a": "Float process on molten tin",
+  "o": [
+   "Blowing of cylinders (split and flattened)",
+   "Casting between cold iron rollers",
+   "Float process on molten tin",
+   "Pressing in heated steel moulds"
+  ],
+  "ans": "Float process on molten tin"
+ },
+ {
+  "q": "Micelles form in a soap solution:",
+  "a": "Above the critical micelle concentration",
+  "o": [
+   "Above the critical micelle concentration",
+   "Below the Krafft temperature of the soap",
+   "Only after an acid has been added to it",
+   "At any concentration of soap in water"
+  ],
+  "ans": "Above the critical micelle concentration"
+ },
+ {
+  "q": "Soap forms scum in hard water because:",
+  "a": "Ca²⁺ and Mg²⁺ form insoluble fatty acid salts",
+  "o": [
+   "Ca²⁺ and Mg²⁺ form soluble sulphate complexes",
+   "Ca²⁺ and Mg²⁺ form insoluble fatty acid salts",
+   "Na⁺ and K⁺ form insoluble salts with the soap",
+   "Ca²⁺ and Mg²⁺ oxidize the fatty acid chains"
+  ],
+  "ans": "Ca²⁺ and Mg²⁺ form insoluble fatty acid salts"
+ },
+ {
+  "q": "A catalyst added to a system at equilibrium:",
+  "a": "Does not change the position of equilibrium",
+  "o": [
+   "Does not change the position of equilibrium",
+   "Shifts the equilibrium toward the products",
+   "Increases the value of the equilibrium constant",
+   "Stops the forward and the reverse reactions"
+  ],
+  "ans": "Does not change the position of equilibrium"
+ },
+ {
+  "q": "Ethanol boils at 78 °C but its isomer dimethyl ether at −24 °C because:",
+  "a": "Ethanol forms intermolecular hydrogen bonds",
+  "o": [
+   "Ethanol forms intermolecular hydrogen bonds",
+   "Dimethyl ether forms stronger hydrogen bonds",
+   "Ethanol has a larger molar mass than the ether",
+   "Ethanol is ionized completely in its liquid state"
+  ],
+  "ans": "Ethanol forms intermolecular hydrogen bonds"
+ },
+ {
+  "q": "meso-Tartaric acid is optically inactive because it:",
+  "a": "Has an internal plane of symmetry",
+  "o": [
+   "Has no carbon bonded to four different groups",
+   "Has an internal plane of symmetry",
+   "Is an equal mixture of two enantiomers",
+   "Changes rapidly into its mirror image"
+  ],
+  "ans": "Has an internal plane of symmetry"
+ },
+ {
+  "q": "In group II of qualitative analysis, H₂S is passed in the presence of HCl in order to:",
+  "a": "Lower [S²⁻] by the common-ion effect",
+  "o": [
+   "Raise [S²⁻] by making H₂S ionize completely",
+   "Dissolve the sulphides of copper and of mercury",
+   "Oxidize H₂S to sulphur before the test begins",
+   "Lower [S²⁻] by the common-ion effect"
+  ],
+  "ans": "Lower [S²⁻] by the common-ion effect"
+ },
+ {
+  "q": "The Krebs cycle is called amphibolic because it:",
+  "a": "Serves both catabolism and anabolism",
+  "o": [
+   "Works both with and without oxygen",
+   "Serves both catabolism and anabolism",
+   "Takes place in two different organs",
+   "Uses both NAD⁺ and NADP⁺ in turn"
+  ],
+  "ans": "Serves both catabolism and anabolism"
+ },
+ {
+  "q": "o-Nitrophenol is steam-volatile while p-nitrophenol is not because the ortho isomer has:",
+  "a": "An intramolecular hydrogen bond",
+  "o": [
+   "An intramolecular hydrogen bond",
+   "A much higher molar mass than the para isomer",
+   "A second hydroxyl group beside the nitro group",
+   "A strong ionic bond between its two groups"
+  ],
+  "ans": "An intramolecular hydrogen bond"
+ },
+ {
+  "q": "Pyruvate is converted to acetyl-CoA by:",
+  "a": "The pyruvate dehydrogenase complex",
+  "o": [
+   "The malate dehydrogenase enzyme",
+   "Pyruvate carboxylase (with biotin)",
+   "Lactate dehydrogenase (with NADH)",
+   "The pyruvate dehydrogenase complex"
+  ],
+  "ans": "The pyruvate dehydrogenase complex"
+ },
+ {
+  "q": "The method of least squares fits the line with the smallest sum of:",
+  "a": "The squares of the vertical deviations",
+  "o": [
+   "The perpendicular distances from the origin",
+   "The products of the x and the y values",
+   "The squares of the vertical deviations",
+   "The absolute values of the y intercepts"
+  ],
+  "ans": "The squares of the vertical deviations"
+ },
+ {
+  "q": "Phenol does not dissolve in aqueous NaHCO₃ because:",
+  "a": "It is a weaker acid than carbonic acid",
+  "o": [
+   "It is a stronger acid than carbonic acid",
+   "It is oxidized quickly by the HCO₃⁻ ion",
+   "It forms an insoluble salt with sodium ions",
+   "It is a weaker acid than carbonic acid"
+  ],
+  "ans": "It is a weaker acid than carbonic acid"
+ },
+ {
+  "q": "Cyclooctatetraene is non-aromatic because it:",
+  "a": "Is tub shaped and not planar",
+  "o": [
+   "Is planar and has 4n + 2 π electrons",
+   "Has an sp³ carbon in the middle of the ring",
+   "Loses two electrons to form a dication",
+   "Is tub shaped and not planar"
+  ],
+  "ans": "Is tub shaped and not planar"
+ },
+ {
+  "q": "Glucose + ATP → G6P + ADP has ΔG°′ = −16.7 kJ/mol, while glucose + Pᵢ → G6P has +13.8. The difference shows:",
+  "a": "Coupling with ATP hydrolysis",
+  "o": [
+   "Allosteric activation by ADP",
+   "Feedback inhibition by G6P",
+   "Catalysis without any coupling",
+   "Coupling with ATP hydrolysis"
+  ],
+  "ans": "Coupling with ATP hydrolysis"
+ },
+ {
+  "q": "2,4-Dinitrophenol acts as an uncoupler because it:",
+  "a": "Carries protons back across the inner membrane",
+  "o": [
+   "Blocks the flow of electrons at complex IV",
+   "Carries protons back across the inner membrane",
+   "Inhibits the ATP synthase enzyme directly",
+   "Stops the entry of pyruvate into mitochondria"
+  ],
+  "ans": "Carries protons back across the inner membrane"
+ },
+ {
+  "q": "The Dixon Q test is used to:",
+  "a": "Decide whether to reject a suspect result",
+  "o": [
+   "Compare the means of two sets of results",
+   "Calculate the confidence limits of a mean",
+   "Test the slope of a calibration line",
+   "Decide whether to reject a suspect result"
+  ],
+  "ans": "Decide whether to reject a suspect result"
+ },
+ {
+  "q": "The Freundlich isotherm fails at high pressure because it:",
+  "a": "Predicts that adsorption rises without limit",
+  "o": [
+   "Assumes that only one layer is ever formed",
+   "Predicts that adsorption falls to zero",
+   "Applies only to gases that react with the solid",
+   "Predicts that adsorption rises without limit"
+  ],
+  "ans": "Predicts that adsorption rises without limit"
+ },
+ {
+  "q": "A “nudge” in policy means:",
+  "a": "A change in the way choices are presented that keeps all options open",
+  "o": [
+   "A rule that removes the harmful choices and sets a fine for breaking it",
+   "A tax that raises the price of a harmful product and funds a public service",
+   "A change in the way choices are presented that keeps all options open",
+   "A subsidy that is paid in cash to all those who make the preferred choice"
+  ],
+  "ans": "A change in the way choices are presented that keeps all options open"
+ },
+ {
+  "q": "Recommendations of a national task force on population were approved in 2018 by the:",
+  "a": "Council of Common Interests",
+  "o": [
+   "Council of Common Interests",
+   "National Economic Council",
+   "National Finance Commission",
+   "Economic Coordination Committee"
+  ],
+  "ans": "Council of Common Interests"
+ },
+ {
+  "q": "The “death spiral” risk in the power sector arises when:",
+  "a": "Users leave the grid for solar, so fixed costs fall on fewer users and tariffs rise further",
+  "o": [
+   "Demand for power grows so fast that plants cannot supply it and load-shedding becomes longer",
+   "Line losses fall so quickly that companies earn large profits and the tariff is frozen",
+   "Users leave the grid for solar, so fixed costs fall on fewer users and tariffs rise further",
+   "Fuel prices fall so low that new plants are built and the grid cannot carry their power"
+  ],
+  "ans": "Users leave the grid for solar, so fixed costs fall on fewer users and tariffs rise further"
+ },
+ {
+  "q": "Economics, as defined by Lionel Robbins, studies the relation between ends and:",
+  "a": "Scarce means with alternative uses",
+  "o": [
+   "The causes of national wealth",
+   "Scarce means with alternative uses",
+   "Material welfare of households",
+   "Money as the measure of motive"
+  ],
+  "ans": "Scarce means with alternative uses"
+ },
+ {
+  "q": "Adam Smith held that a legal ban on interest:",
+  "a": "Increases hidden usury, since the lender charges for risk too",
+  "o": [
+   "Ends usury fully, since lenders turn to trade and farming instead",
+   "Increases hidden usury, since the lender charges for risk too",
+   "Lowers the price of goods, since producers pay less for their capital",
+   "Has no effect at all, since lenders and borrowers ignore interest"
+  ],
+  "ans": "Increases hidden usury, since the lender charges for risk too"
+ },
+ {
+  "q": "The largest import group of Pakistan is:",
+  "a": "Petroleum products, crude oil and LNG",
+  "o": [
+   "Petroleum products, crude oil and LNG",
+   "Machinery, vehicles and spare parts",
+   "Palm oil, pulses and other food items",
+   "Textile fibres, dyes and chemicals"
+  ],
+  "ans": "Petroleum products, crude oil and LNG"
+ },
+ {
+  "q": "Arrow's impossibility theorem concerns:",
+  "a": "The conversion of individual preferences into a consistent social order",
+  "o": [
+   "The conversion of individual preferences into a consistent social order",
+   "The effect of a cut in tax rates on the total revenue of a government",
+   "The burden of a tax shared between the buyers and sellers of a good",
+   "The limit beyond which public debt begins to slow down growth"
+  ],
+  "ans": "The conversion of individual preferences into a consistent social order"
+ },
+ {
+  "q": "The Green Pakistan Initiative (2023) mainly promotes:",
+  "a": "Corporate farming on state land and agricultural investment",
+  "o": [
+   "Corporate farming on state land and agricultural investment",
+   "Urban housing on private land through cheap mortgages",
+   "Import of wheat and pulses through private traders",
+   "Solar panels and batteries for homes in large cities"
+  ],
+  "ans": "Corporate farming on state land and agricultural investment"
+ },
+ {
+  "q": "Clower's dual decision hypothesis distinguishes notional demand from:",
+  "a": "Effective demand constrained by actual income",
+  "o": [
+   "Effective demand constrained by actual income",
+   "Demand that would exist if all markets were cleared",
+   "Demand for money held as a store of wealth",
+   "Demand for goods from buyers in other countries"
+  ],
+  "ans": "Effective demand constrained by actual income"
+ },
+ {
+  "q": "Economic development, unlike economic growth, implies:",
+  "a": "Growth plus structural change and less poverty, unemployment and inequality",
+  "o": [
+   "A rise in real GDP for many years with no change in the structure of the economy",
+   "Growth plus structural change and less poverty, unemployment and inequality",
+   "A rise in exports and reserves with a stable rate of exchange and low inflation",
+   "A fall in population growth with a constant level of income for each person"
+  ],
+  "ans": "Growth plus structural change and less poverty, unemployment and inequality"
+ },
+ {
+  "q": "The LM curve slopes upward because higher income:",
+  "a": "Raises money demand, so with fixed money supply the interest rate rises",
+  "o": [
+   "Lowers money demand, so with fixed money supply the interest rate falls",
+   "Raises money demand, so with fixed money supply the interest rate rises",
+   "Raises the money supply, so with fixed demand the interest rate falls",
+   "Raises saving, so with fixed investment the interest rate must fall"
+  ],
+  "ans": "Raises money demand, so with fixed money supply the interest rate rises"
+ },
+ {
+  "q": "Redistribution with growth (1974) is associated with:",
+  "a": "Chenery and the World Bank",
+  "o": [
+   "Rosenstein-Rodan and the ILO",
+   "Hirschman and the Brookings group",
+   "Chenery and the World Bank",
+   "Lewis and the University of Manchester"
+  ],
+  "ans": "Chenery and the World Bank"
+ },
+ {
+  "q": "Sialkot is known for exports of:",
+  "a": "Surgical instruments and sports goods",
+  "o": [
+   "Cement, marble and building stone",
+   "Cotton yarn, towels and bed linen",
+   "Electric fans and ceramic tiles",
+   "Surgical instruments and sports goods"
+  ],
+  "ans": "Surgical instruments and sports goods"
+ },
+ {
+  "q": "Hume's price–specie flow mechanism explains:",
+  "a": "Automatic adjustment of trade balances under the gold standard",
+  "o": [
+   "Protection of infant industries by tariffs for a limited period",
+   "Automatic adjustment of trade balances under the gold standard",
+   "Control of foreign exchange by a central bank during a war",
+   "Loss of colonial trade through the fall of silver prices"
+  ],
+  "ans": "Automatic adjustment of trade balances under the gold standard"
+ },
+ {
+  "q": "A key reason why unemployment persists despite youth schemes is that the schemes were:",
+  "a": "Small, short-lived and not linked to demand",
+  "o": [
+   "Too large, permanent and open to all age groups",
+   "Fully funded, but limited to government departments",
+   "Small, short-lived and not linked to demand",
+   "Designed only for workers who had retired early"
+  ],
+  "ans": "Small, short-lived and not linked to demand"
+ },
+ {
+  "q": "The Green Revolution is called growth rather than development mainly because:",
+  "a": "Gains went mostly to large farmers and irrigated regions",
+  "o": [
+   "Gains went mostly to large farmers and irrigated regions",
+   "Output of wheat and rice fell after the first few years",
+   "Gains went mostly to landless workers and dry regions",
+   "Farm taxes rose so much that the use of new seeds ended"
+  ],
+  "ans": "Gains went mostly to large farmers and irrigated regions"
+ },
+ {
+  "q": "Fiscal policy is most effective when the LM curve is:",
+  "a": "Horizontal (liquidity trap)",
+  "o": [
+   "Horizontal (liquidity trap)",
+   "Vertical (classical range)",
+   "Downward (unstable range)",
+   "Upward (intermediate range)"
+  ],
+  "ans": "Horizontal (liquidity trap)"
+ },
+ {
+  "q": "A key criticism of Islamic banking in Pakistan is that:",
+  "a": "Most financing is priced off KIBOR and genuine profit and loss sharing is small",
+  "o": [
+   "No Islamic bank has a Shariah board and contracts are not examined by any scholar",
+   "Most financing is priced off KIBOR and genuine profit and loss sharing is small",
+   "Islamic banks may not open branches outside Karachi and cannot take deposits",
+   "All financing is given as interest-free loans and banks earn no income from it"
+  ],
+  "ans": "Most financing is priced off KIBOR and genuine profit and loss sharing is small"
+ },
+ {
+  "q": "The three methods of national income measurement give the same result because:",
+  "a": "Every rupee of expenditure on final output becomes income for someone",
+  "o": [
+   "The government requires all three totals to be made equal before they are published",
+   "Exports of goods and services are always equal to imports over a full year",
+   "Prices of final goods and factors of production are held constant by law",
+   "Every rupee of expenditure on final output becomes income for someone"
+  ],
+  "ans": "Every rupee of expenditure on final output becomes income for someone"
+ },
+ {
+  "q": "The Kaldor–Hicks criterion counts a change as an improvement if:",
+  "a": "Gainers could compensate losers and still gain",
+  "o": [
+   "No one loses and at least one person gains",
+   "Everyone gains by exactly the same amount",
+   "Gainers could compensate losers and still gain",
+   "The poorest group gains more than the rest"
+  ],
+  "ans": "Gainers could compensate losers and still gain"
+ },
+ {
+  "q": "The body set up in 2023 to attract investment through one window is the:",
+  "a": "Special Investment Facilitation Council",
+  "o": [
+   "Board of Investment (1965)",
+   "Special Investment Facilitation Council",
+   "National Economic Council (NEC)",
+   "Privatization Commission Board"
+  ],
+  "ans": "Special Investment Facilitation Council"
+ },
+ {
+  "q": "Gharar in Islamic finance means:",
+  "a": "Excessive uncertainty in a contract",
+  "o": [
+   "Fixed increase on a loan of money",
+   "Sale with a known cost and profit",
+   "Excessive uncertainty in a contract",
+   "Hire of an asset for a fixed rent"
+  ],
+  "ans": "Excessive uncertainty in a contract"
+ },
+ {
+  "q": "The paradox of thrift states that an attempt by all to save more may:",
+  "a": "Leave total saving unchanged or lower, as income falls",
+  "o": [
+   "Leave total saving unchanged or lower, as income falls",
+   "Raise total saving and output, as banks lend more at lower rates",
+   "Lower prices only, with no change in either saving or income",
+   "Raise investment at once, as savers buy shares in new firms"
+  ],
+  "ans": "Leave total saving unchanged or lower, as income falls"
+ },
+ {
+  "q": "For an inferior good, the income consumption curve:",
+  "a": "Bends back toward the axis of the other good",
+  "o": [
+   "Slopes upward to the right, away from both axes",
+   "Is a straight line through the point of origin",
+   "Bends back toward the axis of the other good",
+   "Is parallel to the budget line at each income"
+  ],
+  "ans": "Bends back toward the axis of the other good"
+ },
+ {
+  "q": "A major obstacle to monetary policy in developing countries is:",
+  "a": "Fiscal dominance and a large informal sector",
+  "o": [
+   "Too much competition among commercial banks",
+   "Very low inflation and a large formal sector",
+   "Independent central banks and deep bond markets",
+   "Fiscal dominance and a large informal sector"
+  ],
+  "ans": "Fiscal dominance and a large informal sector"
+ },
+ {
+  "q": "The Roosevelt Hotel in New York, owned by PIA interests, is:",
+  "a": "Listed for privatization, with a financial adviser chosen in 2026",
+  "o": [
+   "Listed for privatization, with a financial adviser chosen in 2026",
+   "Demolished in 2015, with its site kept as a public park",
+   "Sold in 2010, with the proceeds paid to PIA's pilots",
+   "Taken over by New York City for unpaid property tax in 2021"
+  ],
+  "ans": "Listed for privatization, with a financial adviser chosen in 2026"
+ },
+ {
+  "q": "A main benefit claimed for bank nationalization was:",
+  "a": "Rural branch expansion and wider access to credit",
+  "o": [
+   "Lower operating cost and fewer bad loans",
+   "Rural branch expansion and wider access to credit",
+   "Entry of many foreign banks into small towns",
+   "Greater competition and higher deposit rates"
+  ],
+  "ans": "Rural branch expansion and wider access to credit"
+ },
+ {
+  "q": "BISP beneficiaries are identified through:",
+  "a": "The National Socio-Economic Registry (proxy means test)",
+  "o": [
+   "Lists prepared by elected local councillors",
+   "The National Socio-Economic Registry (proxy means test)",
+   "Income tax returns and bank statements of a family",
+   "Applications approved by district revenue officers"
+  ],
+  "ans": "The National Socio-Economic Registry (proxy means test)"
+ },
+ {
+  "q": "A main cost of depreciation for Pakistan is:",
+  "a": "Higher inflation and a larger rupee value of external debt",
+  "o": [
+   "Lower prices of imported fuel and cheaper foreign loans",
+   "Higher real wages and a smaller rupee value of exports",
+   "Lower inflation and a fall in the cost of debt service",
+   "Higher inflation and a larger rupee value of external debt"
+  ],
+  "ans": "Higher inflation and a larger rupee value of external debt"
+ },
+ {
+  "q": "The long-run aggregate supply curve is vertical because:",
+  "a": "Wages and prices adjust fully, so output is at its potential",
+  "o": [
+   "Wages and prices are fixed, so output changes with demand",
+   "Demand is fixed by policy, so the price level cannot change",
+   "Wages and prices adjust fully, so output is at its potential",
+   "Firms expect no inflation, so they supply any amount at one price"
+  ],
+  "ans": "Wages and prices adjust fully, so output is at its potential"
+ },
+ {
+  "q": "By the interest rate effect, a higher price level:",
+  "a": "Raises money demand and interest rates, which lowers investment",
+  "o": [
+   "Lowers money demand and interest rates, which raises investment",
+   "Raises the real value of money, which increases consumption",
+   "Raises money demand and interest rates, which lowers investment",
+   "Lowers the price of exports, which increases foreign demand"
+  ],
+  "ans": "Raises money demand and interest rates, which lowers investment"
+ },
+ {
+  "q": "A demographic dividend arises when:",
+  "a": "The working-age share is large and fertility falls, with jobs and skills",
+  "o": [
+   "The working-age share is large and fertility falls, with jobs and skills",
+   "The share of old people is large and the fertility rate rises, with few new workers",
+   "The share of children is large and the death rate falls, with schools and food",
+   "The total population falls each year and wages rise, with no need for training"
+  ],
+  "ans": "The working-age share is large and fertility falls, with jobs and skills"
+ },
+ {
+  "q": "Thar is important for energy because it has:",
+  "a": "One of the largest lignite coal reserves in the world",
+  "o": [
+   "The largest reserves of natural gas in Pakistan",
+   "The only uranium mines that are working in Sindh",
+   "Several large sites for hydropower on its rivers",
+   "One of the largest lignite coal reserves in the world"
+  ],
+  "ans": "One of the largest lignite coal reserves in the world"
+ },
+ {
+  "q": "The Social Action Programme, launched in 1992, focused on:",
+  "a": "Primary education, health, water and population",
+  "o": [
+   "Primary education, health, water and population",
+   "Privatization of banks and state-owned industries",
+   "Irrigation, drainage, roads and power transmission",
+   "Export finance, tax refunds and trade fairs"
+  ],
+  "ans": "Primary education, health, water and population"
+ },
+ {
+  "q": "The efficient supply of a public good requires that:",
+  "a": "The sum of the marginal benefits of all users equals marginal cost",
+  "o": [
+   "Each user pays the same price, equal to the average cost of the good",
+   "The sum of the marginal benefits of all users equals marginal cost",
+   "The marginal benefit of each user taken separately equals marginal cost",
+   "The price is set at zero and supply continues until no one wants more"
+  ],
+  "ans": "The sum of the marginal benefits of all users equals marginal cost"
+ },
+ {
+  "q": "The Marshall–Lerner condition states that devaluation improves the trade balance if:",
+  "a": "The sum of export and import demand elasticities exceeds one",
+  "o": [
+   "The sum of export and import demand elasticities is exactly equal to zero",
+   "Exports are price-inelastic and the demand for imports does not change at all",
+   "The sum of export and import demand elasticities exceeds one",
+   "The share of imports in national income is greater than the share of exports"
+  ],
+  "ans": "The sum of export and import demand elasticities exceeds one"
+ },
+ {
+  "q": "Crowding out in the IS-LM model occurs because fiscal expansion:",
+  "a": "Raises the interest rate and lowers private investment",
+  "o": [
+   "Lowers the interest rate and raises private investment",
+   "Raises the money supply and lowers the rate of saving",
+   "Lowers the price level and raises the real wage rate",
+   "Raises the interest rate and lowers private investment"
+  ],
+  "ans": "Raises the interest rate and lowers private investment"
+ },
+ {
+  "q": "The Triffin dilemma refers to the conflict between:",
+  "a": "Supply of dollar reserves and confidence in the dollar",
+  "o": [
+   "High tariffs at home and free access to markets abroad",
+   "Loans of the IMF and projects of the World Bank",
+   "Supply of dollar reserves and confidence in the dollar",
+   "Fixed exchange rates and a growing supply of gold"
+  ],
+  "ans": "Supply of dollar reserves and confidence in the dollar"
+ },
+ {
+  "q": "In the expectations-augmented Phillips curve, the long-run curve is:",
+  "a": "Vertical at the natural rate",
+  "o": [
+   "Horizontal at the target rate",
+   "Downward at all rates of inflation",
+   "Upward above the natural rate",
+   "Vertical at the natural rate"
+  ],
+  "ans": "Vertical at the natural rate"
+ },
+ {
+  "q": "The CDWP is chaired by the:",
+  "a": "Deputy Chairman of the Planning Commission",
+  "o": [
+   "Federal Minister for Finance and Revenue",
+   "Secretary of the Economic Affairs Division",
+   "Prime Minister as head of the Cabinet",
+   "Deputy Chairman of the Planning Commission"
+  ],
+  "ans": "Deputy Chairman of the Planning Commission"
+ },
+ {
+  "q": "The broad definition of privatization includes:",
+  "a": "Sale, management contracts, PPPs, concessions and leases",
+  "o": [
+   "Only the full sale of shares on the stock exchange",
+   "Transfer of private firms to the state and its agencies",
+   "Sale, management contracts, PPPs, concessions and leases",
+   "Removal of price controls without any change of ownership"
+  ],
+  "ans": "Sale, management contracts, PPPs, concessions and leases"
+ },
+ {
+  "q": "The income terms of trade measure:",
+  "a": "Capacity to import from export earnings",
+  "o": [
+   "Ratio of export prices to import prices",
+   "Share of tariff revenue in total imports",
+   "Capacity to import from export earnings",
+   "Capacity to borrow from foreign lenders"
+  ],
+  "ans": "Capacity to import from export earnings"
+ },
+ {
+  "q": "The 1985 reform was criticized mainly because:",
+  "a": "“Mark-up” and buy-back fixed a return on money like interest",
+  "o": [
+   "The change was announced, but no bank was ever told to apply it",
+   "“Mark-up” and buy-back fixed a return on money like interest",
+   "Profit and loss sharing replaced every kind of fixed return at once",
+   "All foreign banks were closed and their deposits were taken over"
+  ],
+  "ans": "“Mark-up” and buy-back fixed a return on money like interest"
+ },
+ {
+  "q": "New trade theory (Krugman) explains intra-industry trade mainly by:",
+  "a": "Economies of scale and product differentiation",
+  "o": [
+   "Differences in the supply of labour and capital",
+   "Economies of scale and product differentiation",
+   "Flows of gold that change national price levels",
+   "Lower tariffs given to neighbouring countries"
+  ],
+  "ans": "Economies of scale and product differentiation"
+ },
+ {
+  "q": "A Medium-Term Budgetary Framework helps planning mainly by:",
+  "a": "Finance for plan priorities over several years",
+  "o": [
+   "Control of prices over the whole plan period",
+   "Finance for plan priorities over several years",
+   "A ban on supplementary grants for three years",
+   "Loans from donors without any fixed conditions"
+  ],
+  "ans": "Finance for plan priorities over several years"
+ },
+ {
+  "q": "The National Industrial Revival Commission is meant to:",
+  "a": "Restructure sick industrial units and non-performing assets",
+  "o": [
+   "Nationalize large textile and sugar groups in the provinces",
+   "Restructure sick industrial units and non-performing assets",
+   "Fix the prices of goods made by state-owned enterprises",
+   "Set customs tariffs for imported industrial raw materials"
+  ],
+  "ans": "Restructure sick industrial units and non-performing assets"
+ },
+ {
+  "q": "A reason why the gas sector also has circular debt is:",
+  "a": "Gas sold to households below cost and unpaid bills",
+  "o": [
+   "Gas exported at high prices and paid for in advance",
+   "Gas sold to factories above cost and paid on time",
+   "Gas stored in winter and wasted in the summer",
+   "Gas sold to households below cost and unpaid bills"
+  ],
+  "ans": "Gas sold to households below cost and unpaid bills"
+ },
+ {
+  "q": "A main criticism of Fisher's quantity theory is that it:",
+  "a": "Assumes V and T constant and full employment",
+  "o": [
+   "Assumes V and T constant and full employment",
+   "Treats V and T as changing every day with income",
+   "Explains prices by the cost of production alone",
+   "Assumes that money is held only to earn interest"
+  ],
+  "ans": "Assumes V and T constant and full employment"
+ },
+ {
+  "q": "The functional distribution of income shows the shares of:",
+  "a": "Factors of production such as wages, rent, interest and profit",
+  "o": [
+   "Factors of production such as wages, rent, interest and profit",
+   "Provinces and regions such as Punjab, Sindh, KP and Balochistan",
+   "Households ranked from the poorest fifth to the richest fifth",
+   "Sectors of production such as farming, industry and services"
+  ],
+  "ans": "Factors of production such as wages, rent, interest and profit"
+ },
+ {
+  "q": "Indicative targets for agricultural credit are set each year by the:",
+  "a": "Agricultural Credit Advisory Committee of the SBP",
+  "o": [
+   "Agricultural Credit Advisory Committee of the SBP",
+   "Federal Committee on Agriculture of the ministry",
+   "Economic Coordination Committee of the Cabinet",
+   "Price Control Committees of the provinces"
+  ],
+  "ans": "Agricultural Credit Advisory Committee of the SBP"
+ },
+ {
+  "q": "Wagner's law states that as an economy grows, public expenditure:",
+  "a": "Rises as a share of national income",
+  "o": [
+   "Rises as a share of national income",
+   "Falls as a share of national income",
+   "Stays at the same share of national income",
+   "Rises first and then falls to zero"
+  ],
+  "ans": "Rises as a share of national income"
+ },
+ {
+  "q": "Ceiling-based land reform in Pakistan was largely ended by the:",
+  "a": "Qazalbash Waqf case of the Shariat Appellate Bench",
+  "o": [
+   "Qazalbash Waqf case of the Shariat Appellate Bench",
+   "Indus Waters Treaty signed with India in Karachi",
+   "Water Apportionment Accord among the provinces",
+   "Hakim Khan case of the Supreme Court (1992)"
+  ],
+  "ans": "Qazalbash Waqf case of the Shariat Appellate Bench"
+ },
+ {
+  "q": "In a fully Islamic system, open market operations would mainly use:",
+  "a": "Sukuk and other Shariah-compliant instruments",
+  "o": [
+   "Treasury bills sold at a discount",
+   "Sukuk and other Shariah-compliant instruments",
+   "Dollar bonds that carry a fixed coupon",
+   "Overnight loans at the policy rate"
+  ],
+  "ans": "Sukuk and other Shariah-compliant instruments"
+ },
+ {
+  "q": "The period 1972–77 in Pakistan is known for:",
+  "a": "Nationalization and annual plans",
+  "o": [
+   "Privatization and five-year plans",
+   "Import liberalization and deregulation",
+   "Nationalization and annual plans",
+   "Floating exchange rate and free trade"
+  ],
+  "ans": "Nationalization and annual plans"
+ },
+ {
+  "q": "Heavy reliance on indirect taxes makes a tax system:",
+  "a": "Regressive and inflationary",
+  "o": [
+   "Progressive and price-neutral",
+   "Elastic and easy to understand",
+   "Regressive and inflationary",
+   "Direct and hard to avoid"
+  ],
+  "ans": "Regressive and inflationary"
+ },
+ {
+  "q": "Reserve (base) money consists of:",
+  "a": "Currency in circulation + bank reserves with the central bank",
+  "o": [
+   "Currency in circulation + bank reserves with the central bank",
+   "Demand deposits + time deposits held at commercial banks",
+   "Gold + foreign exchange owned by the central bank abroad",
+   "M2 + government bonds held by the general public"
+  ],
+  "ans": "Currency in circulation + bank reserves with the central bank"
+ },
+ {
+  "q": "The slope of an isoquant is the:",
+  "a": "Marginal rate of technical substitution (MP_L/MP_K)",
+  "o": [
+   "Ratio of the prices of two inputs (w/r)",
+   "Marginal rate of technical substitution (MP_L/MP_K)",
+   "Marginal rate of substitution (MU_X/MU_Y)",
+   "Rate of change of total cost (MC)"
+  ],
+  "ans": "Marginal rate of technical substitution (MP_L/MP_K)"
+ },
+ {
+  "q": "SDG 16 concerns:",
+  "a": "Peace, justice and strong institutions",
+  "o": [
+   "Affordable and clean energy",
+   "Sustainable cities and communities",
+   "Peace, justice and strong institutions",
+   "Responsible consumption and production"
+  ],
+  "ans": "Peace, justice and strong institutions"
+ },
+ {
+  "q": "A strong argument to keep some enterprises public is that they are:",
+  "a": "Strategic or natural monopolies with public service roles",
+  "o": [
+   "Small textile mills that compete with private firms",
+   "Hotels and restaurants that serve mainly foreign tourists",
+   "Retail chains that earn a steady profit each year",
+   "Strategic or natural monopolies with public service roles"
+  ],
+  "ans": "Strategic or natural monopolies with public service roles"
+ },
+ {
+  "q": "The largest obstacle to a full riba-free system by 2028 is:",
+  "a": "Interest-based government domestic and external debt",
+  "o": [
+   "Shortage of scholars who can sit on Shariah boards",
+   "Lack of demand for Islamic accounts among depositors",
+   "Interest-based government domestic and external debt",
+   "Too many branches of Islamic banks in the small towns"
+  ],
+  "ans": "Interest-based government domestic and external debt"
+ },
+ {
+  "q": "In Stage II of the law of variable proportions:",
+  "a": "AP and MP fall but MP is positive",
+  "o": [
+   "AP and MP both rise together",
+   "AP and MP fall but MP is positive",
+   "MP is negative and TP falls",
+   "MP is zero and TP is constant"
+  ],
+  "ans": "AP and MP fall but MP is positive"
+ },
+ {
+  "q": "The Multidimensional Poverty Index measures deprivations in:",
+  "a": "Health, education and standard of living",
+  "o": [
+   "Income, saving and household wealth",
+   "Employment, wages and hours of work",
+   "Trade, finance and access to markets",
+   "Health, education and standard of living"
+  ],
+  "ans": "Health, education and standard of living"
+ },
+ {
+  "q": "The National Socio-Economic Registry is used for:",
+  "a": "Identification of poor households for transfers",
+  "o": [
+   "Assessment of income tax and property tax",
+   "Registration of farms and their land records",
+   "Count of factories and their employees",
+   "Identification of poor households for transfers"
+  ],
+  "ans": "Identification of poor households for transfers"
+ },
+ {
+  "q": "The canon of economy requires that:",
+  "a": "Collection costs and extra burdens be as small as possible",
+  "o": [
+   "Collection costs and extra burdens be as small as possible",
+   "Each taxpayer pay according to his ability and income",
+   "Taxes be collected when it is easiest to pay them",
+   "Revenue rise by itself when the national income grows"
+  ],
+  "ans": "Collection costs and extra burdens be as small as possible"
+ },
+ {
+  "q": "The Framework for Economic Growth (2011) stressed:",
+  "a": "Productivity, governance, markets and cities",
+  "o": [
+   "Productivity, governance, markets and cities",
+   "Nationalization, planning and price controls",
+   "Import substitution and heavy industry",
+   "Foreign aid, dams and irrigation canals"
+  ],
+  "ans": "Productivity, governance, markets and cities"
+ },
+ {
+  "q": "The 5Es of Uraan Pakistan are exports, E-Pakistan, environment, energy and infrastructure, and:",
+  "a": "Equity, ethics and empowerment",
+  "o": [
+   "Education, employment and enterprise",
+   "Efficiency, engineering and exploration",
+   "Exchange rate, excise and equity markets",
+   "Equity, ethics and empowerment"
+  ],
+  "ans": "Equity, ethics and empowerment"
+ },
+ {
+  "q": "A sharp depreciation can hurt banks mainly through:",
+  "a": "Currency mismatch, defaults and deposit flight",
+  "o": [
+   "Higher exports, lower inflation and new deposits",
+   "Currency mismatch, defaults and deposit flight",
+   "Lower interest rates and cheaper foreign loans",
+   "Lower prices of property held as security"
+  ],
+  "ans": "Currency mismatch, defaults and deposit flight"
+ },
+ {
+  "q": "After the 2022 judgment, the government and SBP:",
+  "a": "Withdrew their appeals in November 2022",
+  "o": [
+   "Won their appeals before the Appellate Bench in 2023",
+   "Abolished the Federal Shariat Court by an ordinance",
+   "Obtained a stay until the end of the year 2040",
+   "Withdrew their appeals in November 2022"
+  ],
+  "ans": "Withdrew their appeals in November 2022"
+ },
+ {
+  "q": "The Ninth Five-Year Plan (1998–2003) was replaced by:",
+  "a": "A Three-Year Development Framework",
+  "o": [
+   "The Medium Term Development Framework",
+   "A Three-Year Development Framework",
+   "The revised Eighth Five-Year Plan",
+   "The Vision 2030 document and its annexes"
+  ],
+  "ans": "A Three-Year Development Framework"
+ },
+ {
+  "q": "Ricardian equivalence holds that a tax cut financed by debt:",
+  "a": "Leaves consumption unchanged as people save for future taxes",
+  "o": [
+   "Raises consumption strongly as people feel richer than before",
+   "Lowers the interest rate as people buy more foreign bonds",
+   "Raises investment as firms expect lower taxes for ever",
+   "Leaves consumption unchanged as people save for future taxes"
+  ],
+  "ans": "Leaves consumption unchanged as people save for future taxes"
+ },
+ {
+  "q": "Mercantilists believed that a nation becomes rich by:",
+  "a": "Exports in excess of imports and accumulation of gold",
+  "o": [
+   "Imports in excess of exports and full use of foreign loans",
+   "Free trade and specialization by comparative advantage",
+   "Investment in agriculture as the only source of a surplus",
+   "Exports in excess of imports and accumulation of gold"
+  ],
+  "ans": "Exports in excess of imports and accumulation of gold"
+ },
+ {
+  "q": "A persistent BOP deficit under a fixed exchange rate leads to:",
+  "a": "Loss of reserves and possible speculative attack",
+  "o": [
+   "A rise in reserves and lower domestic interest rates",
+   "Loss of reserves and possible speculative attack",
+   "An automatic appreciation of the home currency",
+   "A surplus in the budget and higher money supply"
+  ],
+  "ans": "Loss of reserves and possible speculative attack"
+ },
+ {
+  "q": "Export promotion as a strategy relies mainly on:",
+  "a": "A competitive exchange rate and duty-free inputs",
+  "o": [
+   "High tariffs on all goods and import licences",
+   "An overvalued currency and export taxes",
+   "State ownership of the main exporting firms",
+   "A competitive exchange rate and duty-free inputs"
+  ],
+  "ans": "A competitive exchange rate and duty-free inputs"
+ },
+ {
+  "q": "The Lorenz curve plots:",
+  "a": "Cumulative share of income against cumulative share of population",
+  "o": [
+   "Cumulative share of income against cumulative share of population",
+   "Cumulative share of taxes against cumulative share of public spending",
+   "Rate of inflation against rate of unemployment in each year",
+   "Saving of each household against its yearly income"
+  ],
+  "ans": "Cumulative share of income against cumulative share of population"
+ },
+ {
+  "q": "Duty drawback for exporters means:",
+  "a": "Refund of import duty paid on inputs used in exports",
+  "o": [
+   "A cut in the income tax rate for firms that export",
+   "A cash grant paid for each dollar of export earnings",
+   "A loan at a low rate to buy machinery for exports",
+   "Refund of import duty paid on inputs used in exports"
+  ],
+  "ans": "Refund of import duty paid on inputs used in exports"
+ },
+ {
+  "q": "In the two-tier Mudaraba model, depositors are:",
+  "a": "Partners who share the profit of the bank",
+  "o": [
+   "Partners who share the profit of the bank",
+   "Lenders who receive a fixed rate from the bank",
+   "Owners who appoint the directors of the bank",
+   "Borrowers who share the losses of the bank"
+  ],
+  "ans": "Partners who share the profit of the bank"
+ },
+ {
+  "q": "Which is NOT a usual reason for low female employment in Pakistan?",
+  "a": "Excess demand for female workers in all sectors",
+  "o": [
+   "Excess demand for female workers in all sectors",
+   "Low wages and few opportunities for part-time work",
+   "Lack of safe transport between home and workplace",
+   "Social norms that limit movement outside the home"
+  ],
+  "ans": "Excess demand for female workers in all sectors"
+ },
+ {
+  "q": "Principal–agent problems in SOEs mean that:",
+  "a": "Managers pursue goals other than efficiency because owners (the state) monitor weakly",
+  "o": [
+   "Managers own most of the shares, so they always work to raise profit",
+   "The state watches managers so closely that no decision can ever be delayed",
+   "Workers elect the managers, so wages are kept below the market rate",
+   "Managers pursue goals other than efficiency because owners (the state) monitor weakly"
+  ],
+  "ans": "Managers pursue goals other than efficiency because owners (the state) monitor weakly"
+ },
+ {
+  "q": "Remittances from overseas workers are recorded in the balance of payments under:",
+  "a": "Secondary income (current transfers)",
+  "o": [
+   "Financial account (portfolio investment)",
+   "Capital account (capital transfers)",
+   "Primary income (investment income)",
+   "Secondary income (current transfers)"
+  ],
+  "ans": "Secondary income (current transfers)"
+ },
+ {
+  "q": "A major cause of losses in power DISCOs is:",
+  "a": "Theft, line losses and low bill recovery",
+  "o": [
+   "Too much staff training and research",
+   "Excess recovery from household consumers",
+   "High investment in new transmission lines",
+   "Theft, line losses and low bill recovery"
+  ],
+  "ans": "Theft, line losses and low bill recovery"
+ },
+ {
+  "q": "A good measure to reduce the budget deficit of Pakistan on the expenditure side is to:",
+  "a": "Replace untargeted power subsidies with targeted cash transfers",
+  "o": [
+   "Replace targeted cash transfers with power subsidies for all users",
+   "Replace untargeted power subsidies with targeted cash transfers",
+   "Raise the policy rate so that more is paid on domestic debt",
+   "Delay pension reform and expand the number of ministries"
+  ],
+  "ans": "Replace untargeted power subsidies with targeted cash transfers"
+ },
+ {
+  "q": "A main benefit of rooftop solar for Pakistan is:",
+  "a": "Lower fuel imports and cheaper power for users",
+  "o": [
+   "Higher capacity payments and higher tariffs",
+   "Higher fuel imports and more jobs at ports",
+   "Lower fuel imports and cheaper power for users",
+   "Lower exports of power to neighbouring states"
+  ],
+  "ans": "Lower fuel imports and cheaper power for users"
+ },
+ {
+  "q": "Barter is inefficient mainly because it requires:",
+  "a": "A double coincidence of wants",
+  "o": [
+   "A double coincidence of wants",
+   "A single measure of value",
+   "A legal limit on exchange",
+   "A central market for loans"
+  ],
+  "ans": "A double coincidence of wants"
+ },
+ {
+  "q": "GNI differs from GDP by:",
+  "a": "Net factor income from abroad",
+  "o": [
+   "Depreciation of fixed capital",
+   "Indirect taxes less subsidies",
+   "Transfer payments to households",
+   "Net factor income from abroad"
+  ],
+  "ans": "Net factor income from abroad"
+ },
+ {
+  "q": "The sale of Pakistan Steel Mills in 2006 was:",
+  "a": "Annulled by the Supreme Court",
+  "o": [
+   "Completed by the Privatization Commission",
+   "Annulled by the Supreme Court",
+   "Approved by the Supreme Court",
+   "Cancelled by the foreign buyer"
+  ],
+  "ans": "Annulled by the Supreme Court"
+ },
+ {
+  "q": "Most-favoured-nation treatment means that a WTO member must:",
+  "a": "Give all members the same trade terms",
+  "o": [
+   "Give lower tariffs to its neighbours only",
+   "Give all members the same trade terms",
+   "Treat foreign firms better than local firms",
+   "Remove all tariffs within a fixed period"
+  ],
+  "ans": "Give all members the same trade terms"
+ },
+ {
+  "q": "Rural development differs from agricultural development because it:",
+  "a": "Covers the whole life of rural people",
+  "o": [
+   "Covers only crops and livestock",
+   "Covers only towns in farming areas",
+   "Covers the whole life of rural people",
+   "Leaves out health and education"
+  ],
+  "ans": "Covers the whole life of rural people"
+ },
+ {
+  "q": "Under monopoly, marginal revenue is below price because:",
+  "a": "The firm must lower price on all units to sell one more",
+  "o": [
+   "The firm must raise price on all units in order to sell one more unit",
+   "The firm faces a demand curve that is perfectly elastic at all prices",
+   "The firm pays a higher tax on each additional unit that it sells",
+   "The firm must lower price on all units to sell one more"
+  ],
+  "ans": "The firm must lower price on all units to sell one more"
+ },
+ {
+  "q": "Friedman's restatement of the quantity theory treats the demand for money as:",
+  "a": "A stable function of permanent income and asset returns",
+  "o": [
+   "A fixed share of income that never changes with asset returns",
+   "An unstable function of expectations and current income",
+   "A function of the interest rate and of speculation only",
+   "A stable function of permanent income and asset returns"
+  ],
+  "ans": "A stable function of permanent income and asset returns"
+ },
+ {
+  "q": "The central bank acts as lender of last resort when it:",
+  "a": "Lends to sound banks in a liquidity crisis",
+  "o": [
+   "Buys government bonds to lower interest rates",
+   "Lends to the government to finance a deficit",
+   "Issues new notes to replace the old ones",
+   "Lends to sound banks in a liquidity crisis"
+  ],
+  "ans": "Lends to sound banks in a liquidity crisis"
+ },
+ {
+  "q": "Which is a non-tariff barrier?",
+  "a": "Sanitary and phytosanitary standards",
+  "o": [
+   "Sanitary and phytosanitary standards",
+   "Ad valorem duty on imported cars",
+   "Specific duty on each imported unit",
+   "Compound duty on processed food"
+  ],
+  "ans": "Sanitary and phytosanitary standards"
+ },
+ {
+  "q": "When it formulates plans, the NEC must ensure:",
+  "a": "Balanced development and regional equity",
+  "o": [
+   "Balanced development and regional equity",
+   "Fixed exchange rates and price stability",
+   "Export growth and lower import duties",
+   "Equal spending in each of the districts"
+  ],
+  "ans": "Balanced development and regional equity"
+ },
+ {
+  "q": "Circular debt in the power sector is:",
+  "a": "The stock of unpaid bills along the power supply chain",
+  "o": [
+   "The stock of unpaid bills along the power supply chain",
+   "The total foreign debt owed by private power producers",
+   "The yearly subsidy paid to all household consumers",
+   "The loans taken by K-Electric to build new plants"
+  ],
+  "ans": "The stock of unpaid bills along the power supply chain"
+ },
+ {
+  "q": "A main weakness of municipal finance in Pakistan is:",
+  "a": "Low property tax and weak local government",
+  "o": [
+   "High property tax and weak national government",
+   "Low property tax and weak local government",
+   "Surplus revenue and too few services to fund",
+   "Too much freedom to borrow from foreign banks"
+  ],
+  "ans": "Low property tax and weak local government"
+ },
+ {
+  "q": "Industries most suited to relocation from China to CPEC zones are:",
+  "a": "Labour-intensive goods such as garments, footwear and furniture",
+  "o": [
+   "Capital-intensive goods such as aircraft, ships and engines",
+   "High-technology goods such as chips, satellites and robots",
+   "Financial services such as banking, insurance and leasing",
+   "Labour-intensive goods such as garments, footwear and furniture"
+  ],
+  "ans": "Labour-intensive goods such as garments, footwear and furniture"
+ },
+ {
+  "q": "A tariff in a small country:",
+  "a": "Raises the domestic price and domestic production",
+  "o": [
+   "Lowers the domestic price and raises imports",
+   "Raises consumption and lowers domestic output",
+   "Raises the world price and the exporter's income",
+   "Raises the domestic price and domestic production"
+  ],
+  "ans": "Raises the domestic price and domestic production"
+ },
+ {
+  "q": "In the exchange rate channel of monetary policy, a cut in interest rates:",
+  "a": "Depreciates the currency and raises net exports",
+  "o": [
+   "Appreciates the currency and lowers net exports",
+   "Leaves the currency unchanged and raises imports",
+   "Depreciates the currency and lowers net exports",
+   "Depreciates the currency and raises net exports"
+  ],
+  "ans": "Depreciates the currency and raises net exports"
+ },
+ {
+  "q": "The Russia–Ukraine war of 2022 affected Pakistan mainly through:",
+  "a": "Higher prices of oil, gas, wheat and edible oil",
+  "o": [
+   "Lower prices of fertilizer, coal and cotton",
+   "Higher demand for Pakistani textiles in Russia",
+   "Loss of remittances from workers in Ukraine",
+   "Higher prices of oil, gas, wheat and edible oil"
+  ],
+  "ans": "Higher prices of oil, gas, wheat and edible oil"
+ },
+ {
+  "q": "Engel's law states that as family income rises:",
+  "a": "The share of income spent on food falls",
+  "o": [
+   "The share of income spent on food falls",
+   "The amount of money spent on food falls",
+   "The share of income spent on rent doubles",
+   "The share of income that is saved falls"
+  ],
+  "ans": "The share of income spent on food falls"
+ },
+ {
+  "q": "Fiat money has value because:",
+  "a": "It is declared legal tender and trusted",
+  "o": [
+   "It can be exchanged for gold on demand",
+   "It is declared legal tender and trusted",
+   "It is made of a metal that is scarce",
+   "It pays interest to those who hold it"
+  ],
+  "ans": "It is declared legal tender and trusted"
+ },
+ {
+  "q": "Money is neutral when a change in its quantity affects:",
+  "a": "Only nominal variables such as prices",
+  "o": [
+   "Only real variables such as output",
+   "Only nominal variables such as prices",
+   "Only employment and real wages in industry",
+   "Only the relative prices of two goods"
+  ],
+  "ans": "Only nominal variables such as prices"
+ },
+ {
+  "q": "The three dimensions of the HDI are:",
+  "a": "A long and healthy life, knowledge and a decent standard of living",
+  "o": [
+   "Income for each person, rate of unemployment and rate of inflation",
+   "A long and healthy life, knowledge and a decent standard of living",
+   "Share of industry, volume of exports and level of foreign reserves",
+   "Access to clean water, political freedom and a safe environment"
+  ],
+  "ans": "A long and healthy life, knowledge and a decent standard of living"
+ },
+ {
+  "q": "The Long-Term Financing Facility (2007) of the SBP finances:",
+  "a": "Machinery for export industries",
+  "o": [
+   "Machinery for export industries",
+   "Working capital for small shops",
+   "Houses for low-income families",
+   "Tube wells for small farmers"
+  ],
+  "ans": "Machinery for export industries"
+ },
+ {
+  "q": "The Jevons paradox states that:",
+  "a": "More efficient use of a fuel can raise its total consumption",
+  "o": [
+   "Less efficient use of a fuel can lower its total consumption",
+   "More efficient use of a fuel always lowers its total consumption",
+   "Higher prices of a fuel can raise the demand for that same fuel",
+   "More efficient use of a fuel can raise its total consumption"
+  ],
+  "ans": "More efficient use of a fuel can raise its total consumption"
+ },
+ {
+  "q": "The DISCOs with the highest losses include:",
+  "a": "PESCO, SEPCO, HESCO and QESCO",
+  "o": [
+   "FESCO, IESCO, GEPCO and LESCO",
+   "PESCO, SEPCO, HESCO and QESCO",
+   "MEPCO, FESCO and K-Electric",
+   "IESCO, GEPCO and MEPCO"
+  ],
+  "ans": "PESCO, SEPCO, HESCO and QESCO"
+ },
+ {
+  "q": "A production possibility frontier is concave to the origin because of:",
+  "a": "Increasing opportunity cost",
+  "o": [
+   "Constant returns to scale",
+   "Diminishing marginal utility",
+   "Falling cost of technology",
+   "Increasing opportunity cost"
+  ],
+  "ans": "Increasing opportunity cost"
+ },
+ {
+  "q": "Real GNP differs from nominal GNP because it values output at:",
+  "a": "Constant (base-year) prices",
+  "o": [
+   "Current (market) prices",
+   "World (dollar) prices",
+   "Wholesale (factory) prices",
+   "Constant (base-year) prices"
+  ],
+  "ans": "Constant (base-year) prices"
+ },
+ {
+  "q": "A levy imposed in 2025 to move industry from captive gas plants to the grid is the:",
+  "a": "Off-grid captive power levy",
+  "o": [
+   "Gas infrastructure development cess",
+   "Off-grid captive power levy",
+   "Carbon levy on motor fuel",
+   "Super tax on large industry"
+  ],
+  "ans": "Off-grid captive power levy"
+ },
+ {
+  "q": "The Physical Quality of Life Index (PQLI) combines:",
+  "a": "Life expectancy at age one, infant mortality and literacy",
+  "o": [
+   "Life expectancy at age one, infant mortality and literacy",
+   "Income per person, adult literacy and school enrolment",
+   "Calories per person, doctors and hospital beds",
+   "Birth rate, death rate and rate of urban growth"
+  ],
+  "ans": "Life expectancy at age one, infant mortality and literacy"
+ },
+ {
+  "q": "The petroleum levy is mainly:",
+  "a": "A non-tax revenue on petroleum products",
+  "o": [
+   "A provincial sales tax on fuel transport",
+   "A customs duty on imported crude oil",
+   "An income tax on petroleum companies",
+   "A non-tax revenue on petroleum products"
+  ],
+  "ans": "A non-tax revenue on petroleum products"
+ },
+ {
+  "q": "The law that limits federal debt and deficits in Pakistan is the:",
+  "a": "Fiscal Responsibility and Debt Limitation Act 2005",
+  "o": [
+   "Fiscal Responsibility and Debt Limitation Act 2005",
+   "State Bank of Pakistan (Amendment) Act 2022",
+   "Public Finance Management Act 2019 (Chapter II)",
+   "Banking Companies Ordinance 1962 (as amended)"
+  ],
+  "ans": "Fiscal Responsibility and Debt Limitation Act 2005"
+ },
+ {
+  "q": "The Jamaica Accords of 1976:",
+  "a": "Legalized floating exchange rates",
+  "o": [
+   "Fixed a new official price of gold",
+   "Legalized floating exchange rates",
+   "Created the International Monetary Fund",
+   "Set up the European Monetary System"
+  ],
+  "ans": "Legalized floating exchange rates"
+ },
+ {
+  "q": "The Third Five-Year Plan (1965–70) was disrupted mainly by:",
+  "a": "The 1965 war and the cut in aid",
+  "o": [
+   "The 1965 war and the cut in aid",
+   "The oil price shock of 1973 and inflation",
+   "The nuclear tests and the sanctions that followed",
+   "The separation of East Pakistan and the 1970 floods"
+  ],
+  "ans": "The 1965 war and the cut in aid"
+ },
+ {
+  "q": "The IS curve slopes downward because a lower interest rate:",
+  "a": "Raises investment and hence income",
+  "o": [
+   "Raises money demand and hence prices",
+   "Raises investment and hence income",
+   "Lowers investment and hence income",
+   "Raises saving and hence consumption"
+  ],
+  "ans": "Raises investment and hence income"
+ },
+ {
+  "q": "The impossible trinity says a country cannot have together:",
+  "a": "A fixed exchange rate, free capital flows and independent monetary policy",
+  "o": [
+   "A floating exchange rate, capital controls and independent monetary policy",
+   "High growth, low inflation and a surplus in the current account of the country",
+   "Free trade in goods, a customs union and a common external tariff",
+   "A fixed exchange rate, free capital flows and independent monetary policy"
+  ],
+  "ans": "A fixed exchange rate, free capital flows and independent monetary policy"
+ },
+ {
+  "q": "The 18th Amendment (2010) mainly:",
+  "a": "Abolished the Concurrent List and devolved subjects to provinces",
+  "o": [
+   "Abolished the Concurrent List and devolved subjects to provinces",
+   "Created the Concurrent List and gave more subjects to the centre",
+   "Ended the National Finance Commission and fixed provincial shares",
+   "Merged the former tribal areas with the province of Khyber Pakhtunkhwa"
+  ],
+  "ans": "Abolished the Concurrent List and devolved subjects to provinces"
+ },
+ {
+  "q": "The Auto Industry Development and Export Policy 2026–30 aims to:",
+  "a": "Cut auto protection and promote exports",
+  "o": [
+   "Raise auto protection and limit exports",
+   "Cut auto protection and promote exports",
+   "Ban the import of electric vehicles",
+   "Transfer car assembly to state ownership"
+  ],
+  "ans": "Cut auto protection and promote exports"
+ },
+ {
+  "q": "The Lewis turning point is reached when:",
+  "a": "Surplus labour is exhausted and wages begin to rise",
+  "o": [
+   "Agriculture has expanded its share of total output",
+   "Industry stops earning profits and closes its plants",
+   "Surplus labour is exhausted and wages begin to rise",
+   "The rate of population growth becomes equal to zero"
+  ],
+  "ans": "Surplus labour is exhausted and wages begin to rise"
+ },
+ {
+  "q": "A Giffen good is an inferior good whose:",
+  "a": "Income effect outweighs the substitution effect",
+  "o": [
+   "Substitution effect outweighs the income effect",
+   "Income effect outweighs the substitution effect",
+   "Income effect and substitution effect are both zero",
+   "Demand falls whenever its own price falls a little"
+  ],
+  "ans": "Income effect outweighs the substitution effect"
+ },
+ {
+  "q": "A main reason for the low tax-to-GDP ratio of Pakistan is:",
+  "a": "A narrow base and large informal economy",
+  "o": [
+   "Very low tax rates on salaries and companies",
+   "A large number of taxpayers in the farm sector",
+   "High revenue from taxes on farm income",
+   "A narrow base and large informal economy"
+  ],
+  "ans": "A narrow base and large informal economy"
+ },
+ {
+  "q": "GNP equals GDP plus:",
+  "a": "Net factor income from abroad",
+  "o": [
+   "Net factor income from abroad",
+   "Depreciation of fixed capital",
+   "Indirect taxes less subsidies",
+   "Transfer payments to households"
+  ],
+  "ans": "Net factor income from abroad"
+ },
+ {
+  "q": "Capacity payments are made to power producers:",
+  "a": "Whether or not their power is used",
+  "o": [
+   "Only for units that are actually used",
+   "Whether or not their power is used",
+   "Only when demand reaches its peak",
+   "Only to plants that run on water"
+  ],
+  "ans": "Whether or not their power is used"
+ },
+ {
+  "q": "Human capital refers to:",
+  "a": "The knowledge, skills and health of people",
+  "o": [
+   "The knowledge, skills and health of people",
+   "The machines, tools and buildings of firms",
+   "The money that people hold in banks",
+   "The number of people in a labour force"
+  ],
+  "ans": "The knowledge, skills and health of people"
+ },
+ {
+  "q": "A tax differs from a price mainly because a tax is:",
+  "a": "Compulsory without a direct quid pro quo",
+  "o": [
+   "Voluntary with a direct benefit in return",
+   "Fixed by agreement between buyer and seller",
+   "Compulsory without a direct quid pro quo",
+   "Paid only by those who use a service"
+  ],
+  "ans": "Compulsory without a direct quid pro quo"
+ },
+ {
+  "q": "The WTO principle that a member must give all members the same treatment as its most favoured partner is:",
+  "a": "Most-favoured-nation treatment",
+  "o": [
+   "National treatment of imports",
+   "Most-favoured-nation treatment",
+   "Special and differential treatment",
+   "Tariff binding commitment"
+  ],
+  "ans": "Most-favoured-nation treatment"
+ },
+ {
+  "q": "The Coase theorem states that, with clear property rights and low transaction costs:",
+  "a": "Private bargaining reaches the efficient outcome",
+  "o": [
+   "Government must tax the party that causes harm",
+   "The courts must ban every harmful activity",
+   "Private bargaining fails unless there is a subsidy",
+   "Private bargaining reaches the efficient outcome"
+  ],
+  "ans": "Private bargaining reaches the efficient outcome"
+ },
+ {
+  "q": "Economic profit differs from accounting profit because it deducts:",
+  "a": "Implicit (opportunity) costs",
+  "o": [
+   "Explicit (money) costs",
+   "Implicit (opportunity) costs",
+   "Indirect taxes and duties",
+   "Wages and salaries paid"
+  ],
+  "ans": "Implicit (opportunity) costs"
+ },
+ {
+  "q": "A person is multidimensionally poor under the global MPI if deprived in at least:",
+  "a": "One third of the weighted indicators",
+  "o": [
+   "One third of the weighted indicators",
+   "One half of the weighted indicators",
+   "Two thirds of the weighted indicators",
+   "One quarter of the weighted indicators"
+  ],
+  "ans": "One third of the weighted indicators"
+ },
+ {
+  "q": "The financing gap in the two-gap and Harrod–Domar framework is the difference between:",
+  "a": "Required investment and domestic saving",
+  "o": [
+   "Required investment and domestic saving",
+   "Actual exports and potential exports",
+   "Government revenue and public spending",
+   "Desired money stock and actual stock"
+  ],
+  "ans": "Required investment and domestic saving"
+ },
+ {
+  "q": "The canon of certainty of Adam Smith requires that:",
+  "a": "The amount, time and manner of payment be clear",
+  "o": [
+   "The amount, time and manner of payment be clear",
+   "The cost of collecting the tax be as low as possible",
+   "The tax be collected when it is easiest to pay",
+   "The tax rise with the income of the taxpayer"
+  ],
+  "ans": "The amount, time and manner of payment be clear"
+ },
+ {
+  "q": "The net barter terms of trade equal:",
+  "a": "(Export price index ÷ import price index) × 100",
+  "o": [
+   "(Export volume index ÷ import volume index) × 100",
+   "(Value of exports − value of imports) × 100",
+   "(Exports of goods ÷ gross domestic product) × 100",
+   "(Export price index ÷ import price index) × 100"
+  ],
+  "ans": "(Export price index ÷ import price index) × 100"
+ },
+ {
+  "q": "The Extended Fund Facility of the IMF is designed for:",
+  "a": "Longer-term structural BOP problems",
+  "o": [
+   "Short-term liquidity needs of one year",
+   "Longer-term structural BOP problems",
+   "Losses caused by natural disasters",
+   "Loans to private commercial banks"
+  ],
+  "ans": "Longer-term structural BOP problems"
+ },
+ {
+  "q": "The Prebisch–Singer thesis states that:",
+  "a": "Primary exports face a long-run fall in their terms of trade",
+  "o": [
+   "Industrial exports face a long-run fall in their terms of trade",
+   "Primary exports face a long-run fall in their terms of trade",
+   "Poor countries gain the most from completely free trade",
+   "Primary exports keep a stable share of world income"
+  ],
+  "ans": "Primary exports face a long-run fall in their terms of trade"
+ },
+ {
+  "q": "A natural monopoly forced to charge P = MC will:",
+  "a": "Make a loss, because MC < AC",
+  "o": [
+   "Make a loss, because MC < AC",
+   "Make a large profit, because MC > AC",
+   "Earn a normal profit, because MC = AC",
+   "Raise its output until MC becomes zero"
+  ],
+  "ans": "Make a loss, because MC < AC"
+ },
+ {
+  "q": "In a liquidity trap:",
+  "a": "More money cannot lower the interest rate further",
+  "o": [
+   "More money lowers the interest rate sharply",
+   "More money cannot lower the interest rate further",
+   "Fiscal policy has no effect on the income level",
+   "The demand for money is equal to zero"
+  ],
+  "ans": "More money cannot lower the interest rate further"
+ },
+ {
+  "q": "Under the Economic Reform Order of January 1972, the state took over management of:",
+  "a": "31 units in ten basic industries",
+  "o": [
+   "31 units in ten basic industries",
+   "All private textile and sugar mills",
+   "Flour, rice and cotton-ginning mills",
+   "All commercial banks and insurers"
+  ],
+  "ans": "31 units in ten basic industries"
+ },
+ {
+  "q": "Indifference curves are convex to the origin because:",
+  "a": "The marginal rate of substitution diminishes",
+  "o": [
+   "Income of the consumer is fixed",
+   "The two goods are perfect substitutes",
+   "Prices of both goods are constant",
+   "The marginal rate of substitution diminishes"
+  ],
+  "ans": "The marginal rate of substitution diminishes"
  }
 ]
