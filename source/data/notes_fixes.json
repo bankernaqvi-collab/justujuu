@@ -43,5 +43,15 @@
   "key": "Public Administration for CSS|Organization of Provincial and Local Government",
   "find": "the ECP scheduled polls under the 2015 Act for <strong>20 December 2026</strong>.",
   "replace": "the ECP scheduled polls under the 2015 Act for <strong>20 December 2026</strong>, but the Islamabad High Court suspended the schedule on 13 November 2026 on petitions against the delimitation, so they were not held on that date."
+ },
+ {
+  "key": "Governance and Public Policies for CSS|Accountability",
+  "find": "<strong>Whistleblower Protection and Vigilance Commission Act 2019</strong>",
+  "replace": "<strong>Public Interest Disclosures Act 2017</strong>; the Whistleblower Protection and Vigilance Commission Ordinance 2019 lapsed without becoming an Act"
+ },
+ {
+  "key": "Public Administration for CSS|Administrative Law",
+  "find": "<strong>Whistleblower Protection and Vigilance Commission Act 2019</strong>",
+  "replace": "<strong>Public Interest Disclosures Act 2017</strong>; the Whistleblower Protection and Vigilance Commission Ordinance 2019 lapsed without becoming an Act"
  }
 ]
