@@ -1,5 +1,5 @@
 """List published questions whose right answer is over 1.5 times longer than every wrong option.
-Use (after a build): python3 source/scripts/tools/giveaway_list.py "Subject A,Subject B" 150 /tmp/list.json
+Use (after a build): python3 source/scripts/tools/giveaway_list.py "Subject A,Subject B" 150 /tmp/list.json  (use ; between names when a name has a comma)
 Then write lines  n|wrong|wrong|wrong  (keep 'None of these' last) and run apply_options.py <list.json> <lines>.
 Past-paper questions are left out: they keep FPSC's or PPSC's own options."""
 import sys, os, json, re, collections
@@ -13,6 +13,6 @@ G = [x for x in load() if x['s'] != 'Past papers' and g(x) > 1.5 and not (len(x[
      and (BARE.sub('', x['q']), x['o'][x['a']]) not in done]
 print('left', len(G), collections.Counter(x['s'] for x in G).most_common())
 if len(sys.argv) > 3:
-    S = sys.argv[1].split(','); L = sorted((x for x in G if x['s'] in S), key=lambda x: -g(x))[:int(sys.argv[2])]
+    S = sys.argv[1].split(';' if ';' in sys.argv[1] else ','); L = sorted((x for x in G if x['s'] in S), key=lambda x: -g(x))[:int(sys.argv[2])]
     json.dump(L, open(sys.argv[3], 'w'), ensure_ascii=False)
     for n, x in enumerate(L): print(n, x['q'], '|| *', x['o'][x['a']], '|', ' | '.join(o for i, o in enumerate(x['o']) if i != x['a']))
